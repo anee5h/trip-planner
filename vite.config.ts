@@ -47,7 +47,12 @@ export default defineConfig({
     environment: "jsdom",
     testTimeout: 15000,
     setupFiles: ["./vitest.setup.ts"],
-    exclude: ["**/node_modules/**", "**/dist/**", "**/e2e/**"],
+    exclude: [
+      "**/node_modules/**",
+      "**/dist/**",
+      "**/e2e/**",
+      "**/e2e-prod/**",
+    ],
   },
 });
 // Version update trigger
