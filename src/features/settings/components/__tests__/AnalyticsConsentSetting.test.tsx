@@ -1,0 +1,70 @@
+import { act } from "react";
+import { createRoot, type Root } from "react-dom/client";
+import { I18nextProvider } from "react-i18next";
+import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import i18n from "@/i18n";
+import { ANALYTICS_CONSENT_STORAGE_KEY } from "@/shared/services/analytics/AnalyticsConsent";
+import AnalyticsConsentSetting from "../AnalyticsConsentSetting";
+
+let root: Root | undefined;
+let host: HTMLDivElement | undefined;
+
+function renderSetting() {
+  host = document.createElement("div");
+  document.body.appendChild(host);
+  root = createRoot(host);
+  act(() => {
+    root!.render(
+      <I18nextProvider i18n={i18n}>
+        <AnalyticsConsentSetting />
+      </I18nextProvider>,
+    );
+  });
+  return host;
+}
+
+beforeEach(async () => {
+  window.localStorage.removeItem(ANALYTICS_CONSENT_STORAGE_KEY);
+  await i18n.changeLanguage("en");
+});
+
+afterEach(async () => {
+  act(() => root?.unmount());
+  host?.remove();
+  root = undefined;
+  host = undefined;
+  window.localStorage.removeItem(ANALYTICS_CONSENT_STORAGE_KEY);
+  await i18n.changeLanguage("en");
+});
+
+describe("AnalyticsConsentSetting", () => {
+  it("persists the immediate opt-in and opt-out toggle state", () => {
+    const node = renderSetting();
+    const toggle = node.querySelector<HTMLInputElement>('input[role="switch"]');
+    expect(toggle).not.toBeNull();
+    expect(toggle?.checked).toBe(false);
+
+    act(() => toggle?.click());
+    expect(window.localStorage.getItem(ANALYTICS_CONSENT_STORAGE_KEY)).toBe(
+      "granted",
+    );
+    expect(toggle?.checked).toBe(true);
+    expect(node.textContent).toContain(
+      "On — GA4 may load on this production site.",
+    );
+
+    act(() => toggle?.click());
+    expect(window.localStorage.getItem(ANALYTICS_CONSENT_STORAGE_KEY)).toBe(
+      "denied",
+    );
+    expect(toggle?.checked).toBe(false);
+  });
+
+  it("uses Japanese labels and status text", async () => {
+    await i18n.changeLanguage("ja");
+    const node = renderSetting();
+
+    expect(node.textContent).toContain("Google アナリティクス 4");
+    expect(node.textContent).toContain("オフ — GA4 は読み込まれません。");
+  });
+});

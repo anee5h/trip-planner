@@ -5,11 +5,13 @@ import App from "./App.tsx";
 import { resolveInitialLanguage } from "./i18n";
 import { installGlobalErrorHandlers } from "./shared/utils/errorReporter";
 import { installChunkLoadRecovery } from "./shared/utils/chunkLoadRecovery";
+import { initializeGoogleAnalytics } from "./shared/services/analytics/GoogleAnalyticsLoader";
 
 // KAI-46: capture unhandled errors and unhandled rejections before the app
 // boots so no first-paint crash is lost.
 installChunkLoadRecovery();
 installGlobalErrorHandlers();
+initializeGoogleAnalytics();
 
 // Localized share previews require the locale to be visible in the URL (social
 // platforms fetch metadata from the shared URL). Whenever the resolved
@@ -26,10 +28,6 @@ if (shouldRedirectToJapanese) {
     `/ja${window.location.pathname}${window.location.search}${window.location.hash}`,
   );
 }
-
-// GA4 is initialized by the CSP-safe static document shell before this
-// application bootstrap. Keep analytics out of React so production tag
-// detection does not depend on application JavaScript executing first.
 
 if (import.meta.env.PROD && "serviceWorker" in navigator) {
   window.addEventListener("load", () => {

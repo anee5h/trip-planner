@@ -69,6 +69,20 @@ export default defineConfig({
     baseURL: "http://127.0.0.1:4173",
     locale: "en-US",
     timezoneId: "Asia/Tokyo",
+    // Existing product journeys use the accepted-consent state so the new
+    // first-visit banner does not obscure their unrelated assertions. The
+    // dedicated KAI-332 spec overrides this with an empty storage state.
+    storageState: {
+      cookies: [],
+      origins: [
+        {
+          origin: "http://127.0.0.1:4173",
+          localStorage: [
+            { name: "meguruto-analytics-consent", value: "granted" },
+          ],
+        },
+      ],
+    },
     screenshot: "only-on-failure",
     // KAI-126: keep traces for Allure diagnostics (retain-on-failure
     // preserves the last run's trace for failure analysis).

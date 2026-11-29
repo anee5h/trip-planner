@@ -44,6 +44,36 @@
     "cookies": "クッキー",
     "feedback": "フィードバック"
   },
+  "analyticsConsent": {
+    "title": "Megurutoの改善にご協力ください",
+    "description": "Google アナリティクス 4 によるページ閲覧、移動、流入元の計測を許可します。Google にページURLや参照元URL、ブラウザー・端末情報、おおよその位置情報、セッション統計が送信される場合があります。おすすめの操作情報は、製品改善のためこのブラウザー内のキューに保存される場合があります。",
+    "accept": "許可する",
+    "decline": "許可しない",
+    "dismiss": "分析に関する案内を閉じる",
+    "privacyLink": "プライバシーポリシー",
+    "settingsLabel": "Google アナリティクス 4",
+    "settingsHelp": "GA4 によるサイト利用状況の計測と、おすすめ分析情報のブラウザー内キューへの保存を許可します。この選択はこのブラウザーに保存され、いつでも変更できます。",
+    "enabled": "オン — 本番サイトで GA4 が読み込まれる場合があります。",
+    "disabled": "オフ — GA4 は読み込まれません。"
+  },
+  "privacyPolicy": {
+    "title": "プライバシーポリシー",
+    "lastUpdated": "最終更新日：2026年11月29日",
+    "intro": "このポリシーでは、旅行計画サービス Meguruto の利用時に情報をどのように取り扱うかを説明します。",
+    "informationTitle": "収集する情報",
+    "accountInformation": "アカウント情報：メールアドレスやプロフィール情報は、認証プロバイダーの Supabase で取り扱います。",
+    "usageInformation": "利用データ：保存した旅行プラン、お気に入り、訪問済みの場所、アプリの設定は、利用する機能を提供するために保存されます。",
+    "analyticsTitle": "Google アナリティクス 4",
+    "analyticsInformation": "分析を許可した場合、Meguruto は本番サイトで Google が提供する Google アナリティクス 4（GA4）を読み込みます。GA4 にはページURL、参照元URL、ブラウザー・端末情報、おおよその位置情報、セッション統計が送信される場合があります。許可後、Google が分析用識別子を Cookie に保存することがあります。アカウント名やメールアドレスを GA4 のイベント項目として追加することはありません。",
+    "recommendationAnalyticsInformation": "分析を許可した後、おすすめへの操作情報は製品分析のため、このブラウザー内のキューに保存される場合があります。現在のクライアントは、このキューを分析サーバーに送信しません。",
+    "choiceTitle": "分析に関する選択",
+    "choiceInformation": "選択内容を記憶するため、許可または拒否の選択をこのブラウザーに保存します。未選択または拒否の場合、GA4 は読み込まれません。GA4 データの保持期間は Google アナリティクスのプロパティで管理され、このクライアントコードでは設定していません。",
+    "withdrawInformation": "設定の「データ・エクスポート」から Google アナリティクス 4 をオフにすると、いつでも選択を変更できます。変更はすぐに反映され、このサイトから今後 GA4 イベントが送信されなくなります。すでに Google に送信された情報を取り消したり、設定済みの Google Cookie の削除を保証したりするものではありません。",
+    "googlePrivacyLink": "Google プライバシーポリシー",
+    "useTitle": "情報の利用方法",
+    "useInformation": "アカウント情報や旅行情報は、サービスの運営と希望された機能の提供に使用します。個人データを販売することはありません。",
+    "contact": "プライバシーに関するお問い合わせは info@meguruto.app までご連絡ください。"
+  },
   "footer": {
     "tagline": "日本の旅を、もっと楽しく、もっとスマートに。"
   },
@@ -939,8 +969,6 @@
     "travelDescription": "旅行プラン生成に使用するデフォルトの予算・交通手段・人数です。",
     "primaryTransport": "主な交通手段",
     "publicTransportModes": "公共交通機関",
-    "recommendationAnalytics": "おすすめ分析",
-    "recommendationAnalyticsHelp": "おすすめ品質向上のため、匿名の利用データを送信します。",
     "deleteAccountTitle": "アカウントを削除",
     "deleteAccountDescription": "アカウント、保存した旅行プラン、訪問履歴、プロフィールデータを完全に削除します。この操作は取り消せません。",
     "deleteAccountIrreversible": "この操作は取り消せません。旅行プラン、訪問した場所、プロフィールデータが完全に削除されます。",

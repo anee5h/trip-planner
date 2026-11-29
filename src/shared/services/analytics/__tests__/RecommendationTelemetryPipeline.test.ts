@@ -1,5 +1,6 @@
 import { beforeEach, describe, expect, it } from "vitest";
 import { recommendationAnalytics } from "../RecommendationAnalyticsService";
+import { setAnalyticsConsent } from "../AnalyticsConsent";
 import {
   MockTelemetrySink,
   telemetryPipeline,
@@ -9,6 +10,7 @@ describe("RecommendationTelemetryPipeline Unit Tests", () => {
   let mockSink: MockTelemetrySink;
 
   beforeEach(() => {
+    setAnalyticsConsent("granted");
     mockSink = new MockTelemetrySink();
     telemetryPipeline.setSink(mockSink);
     telemetryPipeline.setBackoffDelays([1, 2, 3]);

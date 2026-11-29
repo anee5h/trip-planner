@@ -1,10 +1,37 @@
-import { beforeEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { recommendationAnalytics } from "../RecommendationAnalyticsService";
 import { ANALYTICS_SCHEMA_VERSION } from "../RecommendationAnalyticsTypes";
+import { setAnalyticsConsent } from "../AnalyticsConsent";
 
 describe("RecommendationAnalyticsService Unit Tests", () => {
   beforeEach(() => {
+    setAnalyticsConsent("granted");
     recommendationAnalytics.resetForTesting();
+  });
+
+  afterEach(() => {
+    delete (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
+  });
+
+  it("does not collect, store, or send events without analytics consent", () => {
+    const gtag = vi.fn();
+    (window as Window & { gtag?: (...args: unknown[]) => void }).gtag = gtag;
+    setAnalyticsConsent("denied");
+    const localStorageWrite = vi.spyOn(window.localStorage, "setItem");
+    const sessionStorageWrite = vi.spyOn(window.sessionStorage, "setItem");
+
+    expect(recommendationAnalytics.trackFeedback("hakone", true)).toBe(false);
+    expect(
+      recommendationAnalytics.trackSignupCtaImpression("header", "en"),
+    ).toBe(false);
+    recommendationAnalytics.markPendingSignup("email", "auth_modal");
+
+    expect(recommendationAnalytics.getQueue()).toHaveLength(0);
+    expect(gtag).not.toHaveBeenCalled();
+    expect(localStorageWrite).not.toHaveBeenCalled();
+    expect(sessionStorageWrite).not.toHaveBeenCalled();
+    localStorageWrite.mockRestore();
+    sessionStorageWrite.mockRestore();
   });
 
   it("should record recommendation feedback event with schema version 1.0", () => {
