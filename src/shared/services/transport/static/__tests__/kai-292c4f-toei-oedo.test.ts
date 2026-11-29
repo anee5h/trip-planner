@@ -21,6 +21,10 @@ const ARTIFACT_PATH = join(
   ROOT,
   "src/shared/data/transit/toei-oedo-gtfs-20260314.json",
 );
+// Parse the large immutable fixture once; mutation cases clone from this source.
+const SOURCE_ARTIFACT = JSON.parse(
+  readFileSync(ARTIFACT_PATH, "utf8"),
+) as ScheduledTransitDatasetArtifact;
 
 type DeepMutable<T> = T extends readonly (infer Item)[]
   ? DeepMutable<Item>[]
@@ -29,9 +33,7 @@ type DeepMutable<T> = T extends readonly (infer Item)[]
     : T;
 
 function artifact(): ScheduledTransitDatasetArtifact {
-  return JSON.parse(
-    readFileSync(ARTIFACT_PATH, "utf8"),
-  ) as ScheduledTransitDatasetArtifact;
+  return SOURCE_ARTIFACT;
 }
 
 function mutableArtifact(): DeepMutable<ScheduledTransitDatasetArtifact> {
