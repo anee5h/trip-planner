@@ -15,7 +15,7 @@ jobs:
   upload-sourcemaps:
     if: github.repository == 'anee5h/trip-planner'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -59,6 +59,11 @@ jobs:
             exit 1
           fi
 
+      - name: Record built entry chunk
+        env:
+          GITHUB_SHA: ${{ github.sha }}
+        run: node scripts/check-sourcemap-parity.mjs record
+
       - name: Upload source-map artifact
         uses: actions/upload-artifact@v4
         with:
@@ -67,3 +72,11 @@ jobs:
           retention-days: 30
           include-hidden-files: true
           if-no-files-found: error
+
+      # Runs after upload so the artifact is kept even when parity fails.
+      - name: Compare with live bundle
+        env:
+          GITHUB_SHA: ${{ github.sha }}
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
+        run: node scripts/check-sourcemap-parity.mjs compare
