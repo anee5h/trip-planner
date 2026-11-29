@@ -28,9 +28,11 @@ describe("extractEntryFromHtml", () => {
     expect(extractEntryFromHtml(html)).toBe("assets/index-D7NOdUsn.js");
   });
   it("handles hashes with - and _", () => {
-    expect(extractEntryFromHtml('src="/assets/index-a_b-c.js"')).toBe(
-      "assets/index-a_b-c.js",
-    );
+    expect(
+      extractEntryFromHtml(
+        '<script type="module" src="/assets/index-a_b-c.js"></script>',
+      ),
+    ).toBe("assets/index-a_b-c.js");
   });
   it("returns null when absent", () => {
     expect(extractEntryFromHtml("<html></html>")).toBeNull();
