@@ -108,7 +108,9 @@ export function scanText(text) {
       // Narrowly exclude the trusted Playwright trace-source filename
       // shape (src@<40-hex>.txt) — it is a filename, not an email.
       if (name === "email" && isPlaywrightSrcFilename(val)) continue;
-      out.push(`${name} :: ${val.slice(0, 80)}`);
+      // Never echo a detected value into CI logs. The scan result is enough
+      // to block publication, and the value itself may be a real credential.
+      out.push(`${name} :: [REDACTED]`);
     }
   }
   return out;
@@ -155,8 +157,17 @@ function readText(fullPath, rel) {
           c.name.endsWith(".json") ||
           c.name.endsWith(".txt")
         ) {
-          // Full entry text — no truncation.
-          texts.push(`--- ${c.name} ---\n${c.data.toString("utf8")}`);
+          // Full entry text — no truncation. Local Vite source-module ETags
+          // are content hashes, not credentials; strip only those values
+          // before scanning while keeping every other header/body intact.
+          const entryText = c.data.toString("utf8");
+          texts.push(
+            `--- ${c.name} ---\n${
+              c.name.includes("network")
+                ? sanitizeLocalViteSourceEtags(entryText)
+                : entryText
+            }`,
+          );
         }
       }
       return texts.join("\n");
@@ -165,6 +176,78 @@ function readText(fullPath, rel) {
     return `UNPARSEABLE_TRACE ${rel}`;
   }
   return buf.toString("utf8");
+}
+
+/**
+ * Remove opaque validators from local Vite source-module responses before
+ * the credential scan. Vite derives these ETags from transformed source
+ * content; a hash can coincidentally look like an API key. Keep the rule
+ * narrow: only GETs to loopback `/src/` JavaScript with an ETag response
+ * header qualify. All other network entries remain byte-for-byte scanned.
+ */
+export function sanitizeLocalViteSourceEtags(text) {
+  return text
+    .split(/\r?\n/)
+    .map((line) => {
+      let entry;
+      try {
+        entry = JSON.parse(line);
+      } catch {
+        return line;
+      }
+
+      const snapshot = entry?.snapshot;
+      const request = snapshot?.request;
+      const response = snapshot?.response;
+      if (
+        request?.method !== "GET" ||
+        !Array.isArray(response?.headers) ||
+        typeof request?.url !== "string"
+      ) {
+        return line;
+      }
+
+      let url;
+      try {
+        url = new URL(request.url);
+      } catch {
+        return line;
+      }
+
+      const isLoopback = ["127.0.0.1", "localhost", "[::1]"].includes(
+        url.hostname,
+      );
+      const isViteSourceModule =
+        url.protocol === "http:" &&
+        isLoopback &&
+        url.pathname.startsWith("/src/");
+      const contentType = response.headers.find(
+        (header) => header.name?.toLowerCase() === "content-type",
+      )?.value;
+      const isJavaScript =
+        typeof contentType === "string" &&
+        /^(?:text|application)\/(?:javascript|ecmascript)(?:;|$)/i.test(
+          contentType,
+        );
+      if (!isViteSourceModule || !isJavaScript) return line;
+
+      let changed = false;
+      for (const header of response.headers) {
+        if (header.name?.toLowerCase() === "etag") {
+          header.value = "[local Vite source ETag omitted from scan]";
+          changed = true;
+        }
+      }
+      for (const header of request.headers ?? []) {
+        if (header.name?.toLowerCase() === "if-none-match") {
+          header.value = "[local Vite source validator omitted from scan]";
+          changed = true;
+        }
+      }
+
+      return changed ? JSON.stringify(entry) : line;
+    })
+    .join("\n");
 }
 
 /** Minimal ZIP decompressor (store + deflate) for trace inspection. */
