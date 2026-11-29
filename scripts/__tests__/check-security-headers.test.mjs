@@ -33,6 +33,16 @@ describe("production security smoke response classification", () => {
       }),
     ).toBe("application");
   });
+
+  it("classifies the Cloudflare challenge title even on HTTP 200", () => {
+    expect(
+      classifyResponse({
+        status: 200,
+        headers: new Headers(),
+        body: "<html><title>Just a moment...</title></html>",
+      }),
+    ).toBe("cloudflare-challenge");
+  });
 });
 
 describe("deployed asset discovery", () => {
