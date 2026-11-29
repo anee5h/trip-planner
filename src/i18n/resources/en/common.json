@@ -685,6 +685,11 @@
       "seasonal": "Typical conditions for {{month}}",
       "mixed": "Origin forecast for {{day}} · typical conditions for {{month}}"
     },
+    "newYearClosure": {
+      "possible": "May be closed for New Year (around Dec 28–Jan 4). Please check the official site.",
+      "known": "A closure period is recorded for {{start}}–{{end}}. Please check the official site before visiting.",
+      "source": "Official source"
+    },
     "wikipediaAttributionTooltip": "Overview sourced from {{source}} under {{license}} License",
     "betaConfidenceDisclaimer": "Travel estimates for this region are still being refined. Actual travel times may vary slightly.",
     "wikipediaLoading": "Loading Wikipedia summary…",

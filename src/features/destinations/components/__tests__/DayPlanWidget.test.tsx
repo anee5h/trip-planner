@@ -139,6 +139,30 @@ describe("DayPlanGeneratorService - Disclosures & Hub Routing", () => {
     });
   });
 
+  it("shows the selected-date closure note on planner destination steps", () => {
+    const museum = { ...mockPoi1, kind: "museum" } as Destination;
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+
+    act(() => {
+      root!.render(
+        <MemoryRouter>
+          <DayPlanWidget destination={museum} travelDate="2026-12-28" />
+        </MemoryRouter>,
+      );
+    });
+    act(() => {
+      Array.from(host!.querySelectorAll("button"))
+        .find((button) => button.textContent?.includes("Create day plan"))
+        ?.click();
+    });
+
+    expect(
+      host.querySelector('[data-testid="new-year-closure-notice"]'),
+    ).not.toBeNull();
+  });
+
   it("publishes null when a duration change resets a generated plan", () => {
     const published: Array<ReturnType<typeof generateDayPlan> | null> = [];
     const onPlanGenerated = (plan: ReturnType<typeof generateDayPlan> | null) =>

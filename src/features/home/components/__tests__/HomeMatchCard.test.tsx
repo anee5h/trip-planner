@@ -803,6 +803,35 @@ describe("KAI-275 overnight Personal-Car travel display", () => {
 });
 
 describe("HomeMatchCard — canonical journey scope", () => {
+  it("shows a possible New Year closure only for an in-window selected date", async () => {
+    const museum: Destination = { ...seikoMuseum, kind: "museum" };
+    const host = document.createElement("div");
+    document.body.appendChild(host);
+    const root = createRoot(host);
+
+    await act(async () => {
+      root.render(
+        <HomeMatchCard destination={museum} rank={1} travelDate="2026-12-28" />,
+      );
+    });
+    expect(
+      host.querySelector('[data-testid="new-year-closure-notice"]'),
+    ).not.toBeNull();
+    expect(host.textContent).toContain("destination.newYearClosure.possible");
+
+    await act(async () => {
+      root.render(
+        <HomeMatchCard destination={museum} rank={1} travelDate="2027-01-05" />,
+      );
+    });
+    expect(
+      host.querySelector('[data-testid="new-year-closure-notice"]'),
+    ).toBeNull();
+
+    act(() => root.unmount());
+    host.remove();
+  });
+
   it("keeps origin scope accessible without consuming compact card width", async () => {
     mockHomeStationCoords = YOKOHAMA;
     const host = document.createElement("div");

@@ -44,6 +44,8 @@ import {
 } from "lucide-react";
 import { recommendationAnalytics } from "@/shared/services/analytics/RecommendationAnalyticsService";
 import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
+import { visitDateForStep } from "@/shared/services/budget/GeneratedPlanCostService";
+import { NewYearClosureNotice } from "@/shared/components/travel/NewYearClosureNotice";
 import type { TripDuration } from "@/shared/types/tripDuration";
 import { useTranslation } from "react-i18next";
 
@@ -1130,6 +1132,17 @@ export function DayPlanWidget({
                                   <p className="text-xs text-slate-500 dark:text-slate-300">
                                     {step.description[locale]}
                                   </p>
+                                )}
+                                {step.destination && (
+                                  <NewYearClosureNotice
+                                    destination={step.destination}
+                                    tripDate={visitDateForStep(
+                                      travelDate,
+                                      step,
+                                    )}
+                                    locale={locale}
+                                    className="mt-1"
+                                  />
                                 )}
                               </div>
                             </div>
