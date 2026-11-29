@@ -99,6 +99,15 @@ export type DestinationKind =
   | "entertainment"
   | "cultural";
 
+/** Annual visitor closure window reviewed against an official source. */
+export interface DestinationClosurePeriod {
+  /** Month and day in MM-DD format; the range may cross December/January. */
+  start: string;
+  end: string;
+  sourceUrl: string;
+  checkedOn: string;
+}
+
 /** A standalone place is a deliberate root: regional, multi-municipality, or island-wide. */
 export type DestinationRole = "hub" | "poi" | "standalone";
 
@@ -540,6 +549,8 @@ export interface DestinationRelationships {
 
 export interface Destination {
   id: string;
+  /** Optional annual dates when a destination is closed to visitors. */
+  closurePeriods?: DestinationClosurePeriod[];
   /** Canonical official visitor information or booking website. */
   officialWebsite?: string;
   officialWebsiteRequirement?: OfficialWebsiteRequirement;
