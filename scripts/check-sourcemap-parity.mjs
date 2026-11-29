@@ -13,8 +13,12 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const ENTRY_IN_HTML = /\/assets\/index-[A-Za-z0-9_-]+\.js/;
-const VERSION_CHUNK = /version-[A-Za-z0-9_-]+\.js/;
+const SCRIPT_TAG = /<script\b[^>]*>/gi;
+const ENTRY_SRC = /\bsrc=["']\/(assets\/index-[A-Za-z0-9_-]+\.js)["']/i;
+const MODULE_TYPE = /\btype=["']module["']/i;
+// Not preceded by a name character, so `catalogue-version-x.js` cannot match.
+const VERSION_CHUNK = /(?<![A-Za-z0-9_.-])version-[A-Za-z0-9_-]+\.js/;
+const FETCH_TIMEOUT_MS = 15_000;
 
 /** Entry chunk `file` from a Vite manifest (prefers index.html). */
 export function findManifestEntry(manifest) {
@@ -27,10 +31,14 @@ export function findManifestEntry(manifest) {
   return preferred[1].file;
 }
 
-/** `/assets/index-*.js` from served HTML, as `assets/index-*.js`, or null. */
+/** Entry from the `<script type="module" src="/assets/index-*.js">` tag, as `assets/index-*.js`, or null. */
 export function extractEntryFromHtml(html) {
-  const match = ENTRY_IN_HTML.exec(html ?? "");
-  return match ? match[0].slice(1) : null;
+  for (const [tag] of String(html ?? "").matchAll(SCRIPT_TAG)) {
+    if (!MODULE_TYPE.test(tag)) continue;
+    const match = ENTRY_SRC.exec(tag);
+    if (match) return match[1];
+  }
+  return null;
 }
 
 /** `version-*.js` chunk file name referenced by the entry chunk source (or HTML). */
@@ -49,7 +57,10 @@ export function parseBuildEntry(text) {
 }
 
 async function getText(url) {
-  const res = await fetch(url, { headers: { "Cache-Control": "no-cache" } });
+  const res = await fetch(url, {
+    headers: { "Cache-Control": "no-cache" },
+    signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+  });
   if (!res.ok) throw new Error(`GET ${url} -> ${res.status}`);
   return res.text();
 }
