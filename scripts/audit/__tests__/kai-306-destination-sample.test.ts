@@ -10,7 +10,7 @@ import {
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { describe, expect, it } from "vitest";
-import { diffPaths } from "../kai-306-follow-up-diff.mjs";
+import { diffCatalogues, diffPaths } from "../kai-306-follow-up-diff.mjs";
 import {
   currentOutcomes,
   reconstructLedgerState,
@@ -556,6 +556,50 @@ describe("KAI-306 follow-up ledger", () => {
 });
 
 describe("KAI-373 catalogue-maintenance ledger entries", () => {
+  it("validates records emitted by diffCatalogues in a complete maintenance entry", () => {
+    const id = "catalogue-maintenance-diff-fixture";
+    const before = [{ id, name: "Before" }];
+    const after = [{ id, name: "After" }];
+    const beforeRaw = `${JSON.stringify(before, null, 2)}\n`;
+    const afterRaw = `${JSON.stringify(after, null, 2)}\n`;
+    const generated = diffCatalogues(before, after, [id]);
+    const manifest = {
+      ...fixtureManifest,
+      sampleIds: ["audit-cohort-fixture"],
+      candidate: { canonicalSha256: fixtureSha(beforeRaw) },
+    };
+    const ledger = {
+      schemaVersion: 1,
+      ticket: "KAI-306",
+      entries: [
+        {
+          id: "fixture-maintenance-from-diff",
+          kind: "catalogue-maintenance",
+          sequence: 1,
+          date: FIXTURE_DATE,
+          title: "Synthetic maintenance from generated diff",
+          baseCommit: "a".repeat(40),
+          pr: { label: "Synthetic fixture", status: "test only", url: null },
+          beforeCanonicalSha256: fixtureSha(beforeRaw),
+          afterCanonicalSha256: fixtureSha(afterRaw),
+          reason: "Exercise the authoring tool output shape.",
+          sources: [],
+          validation: {
+            automated: ["Synthetic validation."],
+            manual: ["Synthetic fixture only."],
+          },
+          records: generated,
+        },
+      ],
+    };
+
+    expect(Object.keys(generated[0]!)).toEqual(["id", "changes"]);
+    expect(() => validateLedger(ledger, manifest, after)).not.toThrow();
+    expect(reconstructLedgerState(afterRaw, ledger, manifest).raw).toBe(
+      beforeRaw,
+    );
+  });
+
   it("accepts a non-cohort destination and reverses the maintenance patch to the pinned candidate", () => {
     const fixture = makeMaintenanceFixture();
     expect(fixtureManifest.sampleIds).not.toContain(fixture.outsideId);
