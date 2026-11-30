@@ -1,10 +1,13 @@
 import { describe, expect, it } from "vitest";
 
 import {
+  DATA_CACHE_ROUTE,
   classifyResponse,
   discoverAssetPath,
   discoverVersionAssetPath,
   extractCommitSha,
+  hasRevalidatedDataCacheControl,
+  shouldEnforceDataCacheControl,
 } from "../check-security-headers.mjs";
 
 describe("production security smoke response classification", () => {
@@ -65,5 +68,30 @@ describe("deployed asset discovery", () => {
         'const COMMIT_SHA="e2906391b4400dac755e7b423c254e76d72096f9";',
       ),
     ).toBe("e2906391b4400dac755e7b423c254e76d72096f9");
+  });
+});
+
+describe("production data cache policy check", () => {
+  it("checks the lightweight catalogue file on production", () => {
+    expect(DATA_CACHE_ROUTE).toBe("/data/destinations-index.lite.json");
+  });
+
+  it("accepts revalidating Cache-Control and rejects immutable or missing max-age", () => {
+    expect(
+      hasRevalidatedDataCacheControl(
+        "public, max-age=600, stale-while-revalidate=86400",
+      ),
+    ).toBe(true);
+    expect(
+      hasRevalidatedDataCacheControl("public, max-age=31536000, immutable"),
+    ).toBe(false);
+    expect(hasRevalidatedDataCacheControl("public, no-cache")).toBe(false);
+    expect(hasRevalidatedDataCacheControl(null)).toBe(false);
+  });
+
+  it("enforces the policy only when the expected deployed commit matches", () => {
+    expect(shouldEnforceDataCacheControl("abc123", "abc123")).toBe(true);
+    expect(shouldEnforceDataCacheControl(null, "abc123")).toBe(false);
+    expect(shouldEnforceDataCacheControl("abc123", "def456")).toBe(false);
   });
 });
