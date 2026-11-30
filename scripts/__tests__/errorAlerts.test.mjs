@@ -177,7 +177,7 @@ describe("analyzeErrorEvents grouping", () => {
 });
 
 describe("alert thresholds", () => {
-  const events = (count, overrides = (i) => ({})) =>
+  const events = (count, overrides = () => ({})) =>
     Array.from({ length: count }, (_, i) =>
       row({ created_at: minutesAgo(120 + i * 20), ...overrides(i) }),
     );
