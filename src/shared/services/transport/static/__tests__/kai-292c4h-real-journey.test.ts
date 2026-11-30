@@ -1,6 +1,14 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import {
+  afterAll,
+  afterEach,
+  beforeEach,
+  describe,
+  expect,
+  it,
+  vi,
+} from "vitest";
 
 import { resolveFeasibilityEvidence } from "@/shared/services/recommendation/ScheduledFeasibilityService";
 import { getTransportDurationEvidence } from "@/shared/services/transport/TransportDurationEvidence";
@@ -35,12 +43,18 @@ const SAKATA_ASSET_PATH = join(
   "public/data/transit/sakata-runrunbus.json",
 );
 const TOEI_DATASET_KEY = "toei-oedo-gtfs-20260314" as const;
+// Keep the immutable built graph local while the shared loader cache is reset
+// between tests, so the real fixture only needs to be parsed once per file.
+let realToeiDatasetPromise:
+  ReturnType<typeof loadScheduledTransitDataset> | undefined;
 
 function committedAsset(path: string): string {
   return readFileSync(path, "utf8");
 }
 
 async function loadRealToeiDataset() {
+  if (realToeiDatasetPromise) return realToeiDatasetPromise;
+
   const body = committedAsset(TOEI_ASSET_PATH);
   vi.stubGlobal(
     "fetch",
@@ -54,7 +68,8 @@ async function loadRealToeiDataset() {
       });
     }),
   );
-  return loadScheduledTransitDataset(TOEI_DATASET_KEY);
+  realToeiDatasetPromise = loadScheduledTransitDataset(TOEI_DATASET_KEY);
+  return realToeiDatasetPromise;
 }
 
 describe("KAI-292C4H first real Toei Oedo Journey", () => {
@@ -65,6 +80,11 @@ describe("KAI-292C4H first real Toei Oedo Journey", () => {
   afterEach(() => {
     resetScheduledTransitDatasetCache();
     vi.unstubAllGlobals();
+  });
+
+  afterAll(() => {
+    resetScheduledTransitDatasetCache();
+    realToeiDatasetPromise = undefined;
   });
 
   it("loads the committed Toei dataset and routes the real corridor through C2, C3, C4B, and C4C", async () => {
