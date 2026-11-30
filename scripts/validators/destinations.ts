@@ -9,6 +9,7 @@ import { JAPAN_REGIONS } from "../config/regions";
 import { zoneById } from "../../src/shared/services/transport/TransportTopologyService";
 import type { TransportZoneId } from "../../src/shared/types/transportTopology";
 import type { TransportMode } from "../../src/shared/services/transport/types";
+import { isValidIsoDate } from "../../src/shared/services/recommendation/OpeningHoursPolicy";
 
 const VALID_TRANSPORT_OPTION_KEYS: Record<TransportMode, true> = {
   train: true,
@@ -36,6 +37,45 @@ const RAIL_LESS_ISLAND_ZONES: Record<TransportZoneId, true> =
       )
       .map((zone) => [zone.id, true] as const),
   ) as Record<TransportZoneId, true>;
+
+function isValidMonthDay(value: unknown): value is string {
+  if (typeof value !== "string" || !/^\d{2}-\d{2}$/.test(value)) {
+    return false;
+  }
+  const [month, day] = value.split("-").map(Number);
+  return (
+    month >= 1 &&
+    month <= 12 &&
+    day >= 1 &&
+    day <= new Date(Date.UTC(2000, month, 0)).getUTCDate()
+  );
+}
+
+function isHttpsUrl(value: unknown): value is string {
+  if (typeof value !== "string" || !/^https:\/\/\S+$/i.test(value)) {
+    return false;
+  }
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" && Boolean(url.hostname);
+  } catch {
+    return false;
+  }
+}
+
+function isValidClosurePeriod(value: unknown): boolean {
+  if (typeof value !== "object" || value === null || Array.isArray(value)) {
+    return false;
+  }
+  const period = value as Record<string, unknown>;
+  return (
+    isValidMonthDay(period.start) &&
+    isValidMonthDay(period.end) &&
+    isHttpsUrl(period.sourceUrl) &&
+    typeof period.checkedOn === "string" &&
+    isValidIsoDate(period.checkedOn)
+  );
+}
 
 export const destinationsValidator: ValidatorModule = {
   name: "Catalog Destinations",
@@ -67,6 +107,29 @@ export const destinationsValidator: ValidatorModule = {
     let totalChecked = destinations.length;
 
     for (const dest of destinations) {
+      const closurePeriods: unknown = dest.closurePeriods;
+      if (closurePeriods !== undefined) {
+        if (!Array.isArray(closurePeriods)) {
+          issues.push({
+            severity: "error",
+            code: "INVALID_CLOSURE_PERIOD",
+            message: `Destination '${dest.id}' has a non-array 'closurePeriods' field.`,
+            targetId: dest.id,
+          });
+        } else {
+          closurePeriods.forEach((period, index) => {
+            if (!isValidClosurePeriod(period)) {
+              issues.push({
+                severity: "error",
+                code: "INVALID_CLOSURE_PERIOD",
+                message: `Destination '${dest.id}' has an invalid closurePeriods[${index}]; expected valid MM-DD start/end dates, an https sourceUrl, and checkedOn in YYYY-MM-DD format.`,
+                targetId: dest.id,
+              });
+            }
+          });
+        }
+      }
+
       // 1. Unique ID check
       if (!dest.id) {
         issues.push({

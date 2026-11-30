@@ -51,6 +51,7 @@ import {
   type TripDuration,
 } from "@/shared/types/tripDuration";
 import { destinationSharesOriginAnchor } from "@/shared/services/transport/JourneyEndpoints";
+import { NewYearClosureNotice } from "@/shared/components/travel/NewYearClosureNotice";
 
 interface HomeMatchCardProps {
   destination: Destination;
@@ -476,6 +477,15 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
               <AlertTriangle className="size-3 shrink-0" aria-hidden="true" />
               <span className="truncate">{busyPeriodCueText}</span>
             </p>
+          )}
+
+          {travelDate && (
+            <NewYearClosureNotice
+              destination={destination}
+              tripDate={travelDate}
+              locale={locale}
+              className="mt-1"
+            />
           )}
 
           <p className="line-clamp-1 text-[11px] font-semibold text-slate-500 dark:text-slate-300 sm:text-xs">

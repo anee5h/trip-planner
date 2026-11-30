@@ -32,6 +32,7 @@ import {
 import { BUDGET_TIER_LIMITS } from "@/shared/types/planner";
 import type { Collection } from "@/shared/types/collection";
 import CollectionBadge from "@/shared/components/ui/CollectionBadge";
+import { NewYearClosureNotice } from "@/shared/components/travel/NewYearClosureNotice";
 import { getCollectionById } from "@/shared/data/collections";
 import { sortCollections } from "@/shared/utils/collections";
 import { getValidModes } from "@/shared/services/recommendation/RecommendationService";
@@ -1621,6 +1622,15 @@ export default function DestinationDetails() {
               </span>
             )}
           </h1>
+
+          {activeTravelDate && (
+            <NewYearClosureNotice
+              destination={destination}
+              tripDate={activeTravelDate}
+              locale={locale}
+              className="mb-2 max-w-2xl rounded-lg bg-amber-50/95 px-3 py-2 shadow-sm dark:bg-slate-950/90"
+            />
+          )}
 
           {/* 2. Location & Parent Container Badge */}
           <div className="flex flex-wrap items-center gap-3 text-sm text-slate-200/85 mb-3">

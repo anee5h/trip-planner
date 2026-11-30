@@ -173,6 +173,25 @@ const mockDestinations = [
 describe("RecommendationService Unit Tests", () => {
   const homeCoords = { lat: 35.6812, lng: 139.7671 }; // Tokyo Station
 
+  it("keeps a date-picked museum in recommendations during the possible New Year window", () => {
+    const museum = {
+      ...mockDestinations[0],
+      id: "new-year-museum",
+      kind: "museum",
+    } as Destination;
+    const results = getRecommendations([museum], {
+      budget: 50000,
+      carMode: "none",
+      publicModes: ["train"],
+      partySize: 2,
+      visitedIds: [],
+      homeStationCoords: homeCoords,
+      travelDates: { day1: "2026-12-28" },
+    });
+
+    expect(results.map(({ id }) => id)).toContain("new-year-museum");
+  });
+
   it("excludes conservative-only regional transport from recommendations", () => {
     const results = getRecommendations(mockDestinations, {
       tripType: "any",
