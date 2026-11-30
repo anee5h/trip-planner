@@ -15,6 +15,7 @@
  * Exit codes: 0 pass, 1 application/deployment failure, 2 Cloudflare challenge.
  */
 import { pathToFileURL } from "node:url";
+import { classifyCloudflareChallenge } from "./production-monitor-logic.mjs";
 
 const BASE_URL = (
   process.argv[2] ??
@@ -23,6 +24,9 @@ const BASE_URL = (
 ).replace(/\/+$/, "");
 const EXPECTED_DEPLOYMENT_SHA =
   process.env.EXPECTED_DEPLOYMENT_SHA?.trim() || null;
+const USER_AGENT =
+  "meguruto-monitor/1.0 (+https://github.com/anee5h/trip-planner)";
+const REQUEST_TIMEOUT_MS = 15_000;
 
 export const FUNCTION_404_ROUTE = "/destinations/this-path-does-not-exist-xyz";
 export const STATIC_404_ROUTE = "/this-path-does-not-exist-xyz";
@@ -102,14 +106,7 @@ const REQUIRED = [
 
 /** Classifies only recognizable Cloudflare challenge responses as challenges. */
 export function classifyResponse({ status, headers, body }) {
-  if (status !== 403) return "application";
-
-  const cfMitigated =
-    headers.get("cf-mitigated")?.toLowerCase() === "challenge";
-  const server = headers.get("server")?.toLowerCase() ?? "";
-  const challengeBody = /just a moment|challenge-platform|cf-chl-/i.test(body);
-
-  return cfMitigated || (server.includes("cloudflare") && challengeBody)
+  return classifyCloudflareChallenge({ status, headers, body })
     ? "cloudflare-challenge"
     : "application";
 }
@@ -146,7 +143,11 @@ function assert(condition, message) {
 }
 
 async function fetchProduction(route) {
-  const response = await fetch(`${BASE_URL}${route}`, { redirect: "manual" });
+  const response = await fetch(`${BASE_URL}${route}`, {
+    headers: { "user-agent": USER_AGENT },
+    redirect: "manual",
+    signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+  });
   const body = await response.text();
   const classification = classifyResponse({
     status: response.status,

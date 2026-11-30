@@ -140,6 +140,27 @@ The aggregate scripts in [`package.json`](../package.json) are useful local reci
 
 Additional non-PR or owner-triggered evidence includes [`catalogue-health.yml`](../.github/workflows/catalogue-health.yml) (weekly/manual full catalogue validation), [`editorial-freshness.yml`](../.github/workflows/editorial-freshness.yml) (weekly/manual report), and [`security-smoke.yml`](../.github/workflows/security-smoke.yml) (daily/manual build, bundle scan, and live `https://meguruto.app` security-header/404 smoke). The security smoke classifies a Cloudflare challenge separately; it does not turn a challenge into an application pass.
 
+### Scheduled production monitor
+
+[production-monitor.yml](../.github/workflows/production-monitor.yml) checks the live app every three hours at minute 17. Its plain-HTTP step checks the homepage, a content-hashed destinations route chunk discovered from the live HTML entry module, the Japanese homepage, and /api/odpt. A read-only GET to /api/odpt returns the documented 405 method_not_allowed, so that response is treated as healthy without spending an ODPT provider request. The browser step runs the English guest recommendation and day-plan path in desktop and mobile Chromium, stops at the save button, then opens one Japanese destination. It uses an empty browser context, blocks external analytics and any non-read request, and does not mock the weather provider. If the first dynamic recommendation lacks enough nearby places to build an itinerary, it records that catalogue finding and uses the release-smoke destination `shinjuku-city` for the plan-generation check.
+
+A failing run opens one issue labelled production-monitor. Further failures add a run link and scrubbed error lines to that issue; a passing run comments that the monitor recovered and closes it. A Cloudflare challenge fails the workflow with an inconclusive warning and does not open an outage issue. Open-Meteo unavailability is reported as a finding while the UI fallback continues through the journey. The daily security smoke remains in its own workflow and performs the only scheduled build; production-monitor does not build the app.
+
+For a local production-preview run, execute:
+
+~~~bash
+npm run build
+npm run preview -- --host 127.0.0.1 --port 4173
+~~~
+
+Then run the browser journey in another terminal:
+
+~~~bash
+PRODUCTION_BASE_URL=http://127.0.0.1:4173 npx playwright test --config=playwright.production.config.ts
+~~~
+
+To silence scheduled runs, disable Production monitor from the repository Actions page. Remove the optional BETTERSTACK_HEARTBEAT_URL secret to stop heartbeat pings. With no secret, the workflow skips heartbeat pings and creates no Better Stack monitors.
+
 ## 6. Security, privacy, and public artifacts
 
 - [`check-bundle-secrets.mjs`](../scripts/check-bundle-secrets.mjs) fails closed if `dist/` is missing and scans built JS/HTML/CSS/JSON/map files for service-role JWTs (including decoded JWT payloads), Supabase secret keys, server-key assignments, Resend keys, and generic long secret assignments. Publishable/anon client credentials are intentionally allowed by its pattern policy.
