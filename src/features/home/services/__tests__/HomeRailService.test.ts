@@ -348,6 +348,73 @@ describe("homepage discovery eligibility", () => {
         ids(getUnexploredNearbyDestinations(candidates, context, 3)),
       ).toEqual(["near-1", "near-2", "near-3"]);
     });
+
+    it("excludes the origin's own anchor from the Under-60 rail", () => {
+      const candidates = [
+        destination("tokyo-station-chiyoda", 0, {
+          coordinates: { ...TOKYO },
+        }),
+        destination("nihonbashi", 0, {
+          coordinates: { lat: 35.684, lng: 139.774 },
+        }),
+      ];
+      const context = { ...dayContext, homeStationCoords: TOKYO };
+
+      expect(ids(getUnder60Destinations(candidates, context))).toEqual([
+        "nihonbashi",
+      ]);
+    });
+
+    it("keeps an area-kind destination at the origin coordinates in Under-60", () => {
+      const candidates = [
+        destination("tokyo-city", 0, {
+          kind: "city",
+          coordinates: { ...TOKYO },
+        }),
+      ];
+      const context = { ...dayContext, homeStationCoords: TOKYO };
+
+      expect(ids(getUnder60Destinations(candidates, context))).toEqual([
+        "tokyo-city",
+      ]);
+    });
+
+    it("keeps Under-60 candidates when none shares the origin anchor", () => {
+      const candidates = [
+        destination("local-a", 0, {
+          coordinates: { lat: 35.684, lng: 139.774 },
+        }),
+        destination("local-b", 0, {
+          coordinates: { lat: 35.671, lng: 139.765 },
+        }),
+      ];
+      const context = { ...dayContext, homeStationCoords: TOKYO };
+
+      expect(ids(getUnder60Destinations(candidates, context))).toEqual([
+        "local-a",
+        "local-b",
+      ]);
+    });
+
+    it("fills the requested Under-60 count after excluding the origin anchor", () => {
+      const candidates = [
+        destination("origin-anchor", 0, {
+          coordinates: { ...TOKYO },
+        }),
+        ...[1, 2, 3].map((n) =>
+          destination(`near-${n}`, 0, {
+            coordinates: { lat: 35.6812 + n * 0.002, lng: 139.7671 },
+          }),
+        ),
+      ];
+      const context = { ...dayContext, homeStationCoords: TOKYO };
+
+      expect(ids(getUnder60Destinations(candidates, context, 3))).toEqual([
+        "near-1",
+        "near-2",
+        "near-3",
+      ]);
+    });
   });
 
   it("requires weekend fit and destination capacity, then separates longer journeys", () => {
