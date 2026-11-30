@@ -14,8 +14,12 @@
  * embedded deployment SHA check still proves the alias serves production.
  * Exit codes: 0 pass, 1 application/deployment failure, 2 Cloudflare challenge.
  */
+import { appendFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
-import { classifyCloudflareChallenge } from "./production-monitor-logic.mjs";
+import {
+  classifyCloudflareChallenge,
+  formatCloudflareChallenge,
+} from "./production-monitor-logic.mjs";
 
 const BASE_URL = (
   process.argv[2] ??
@@ -149,15 +153,19 @@ async function fetchProduction(route) {
     signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
   });
   const body = await response.text();
-  const classification = classifyResponse({
+  const signal = classifyCloudflareChallenge({
     status: response.status,
     headers: response.headers,
     body,
   });
 
-  if (classification === "cloudflare-challenge") {
+  if (signal) {
     const error = new Error(
-      `Cloudflare challenge intercepted ${route} (HTTP ${response.status})`,
+      `Cloudflare challenge intercepted ${route} (${formatCloudflareChallenge({
+        signal,
+        status: response.status,
+        headers: response.headers,
+      })})`,
     );
     error.code = "cloudflare-challenge";
     error.route = route;
@@ -316,6 +324,18 @@ if (invokedAsScript) {
   check().catch((error) => {
     if (error.code === "cloudflare-challenge") {
       console.error(`⚠️ CLOUDFLARE_CHALLENGE: ${error.message}`);
+      if (process.env.GITHUB_ACTIONS === "true") {
+        console.warn(
+          "::warning title=Security header smoke inconclusive::" +
+            error.message.replaceAll("%", "%25"),
+        );
+      }
+      if (process.env.GITHUB_STEP_SUMMARY) {
+        appendFileSync(
+          process.env.GITHUB_STEP_SUMMARY,
+          `- Security headers on ${new URL(BASE_URL).origin}: INCONCLUSIVE. ${error.message}\n`,
+        );
+      }
       console.error(
         "The edge challenge prevented application verification; this is not an application-header verdict.",
       );

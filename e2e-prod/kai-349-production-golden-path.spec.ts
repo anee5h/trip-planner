@@ -1,8 +1,8 @@
 import { expect, test, type Page, type Response } from "@playwright/test";
-import { existsSync, readFileSync, rmSync, writeFileSync } from "node:fs";
-import { tmpdir } from "node:os";
-import path from "node:path";
-import { classifyCloudflareChallenge } from "../scripts/production-monitor-logic.mjs";
+import {
+  classifyCloudflareChallenge,
+  formatCloudflareChallenge,
+} from "../scripts/production-monitor-logic.mjs";
 
 const TOKYO_ORIGIN = {
   label: "Tokyo Station",
@@ -11,105 +11,18 @@ const TOKYO_ORIGIN = {
   transportZoneId: "mainland-honshu",
 };
 
-const INCONCLUSIVE_FILE =
-  process.env.PRODUCTION_MONITOR_INCONCLUSIVE_FILE ??
-  path.join(tmpdir(), "meguruto-production-monitor-inconclusive.json");
-
-function readInconclusiveEntries(): Record<string, string> {
-  if (!existsSync(INCONCLUSIVE_FILE)) return {};
-  try {
-    const parsed = JSON.parse(readFileSync(INCONCLUSIVE_FILE, "utf8"));
-    return parsed.entries ?? {};
-  } catch {
-    return {};
-  }
-}
-
-function markInconclusive(projectName: string, reason: string) {
-  const entries = readInconclusiveEntries();
-  entries[projectName] = reason;
-  writeFileSync(INCONCLUSIVE_FILE, JSON.stringify({ entries }, null, 2) + "\n");
-}
-
-function clearInconclusive(projectName: string) {
-  const entries = readInconclusiveEntries();
-  delete entries[projectName];
-  if (Object.keys(entries).length === 0) {
-    rmSync(INCONCLUSIVE_FILE, { force: true });
-    return;
-  }
-  writeFileSync(INCONCLUSIVE_FILE, JSON.stringify({ entries }, null, 2) + "\n");
-}
-
-function recordChallenge(
-  projectName: string,
-  response: Pick<Response, "status" | "headers">,
-  body: string,
-) {
-  const headers = response.headers();
-  if (
-    !classifyCloudflareChallenge({
-      status: response.status(),
-      headers,
-      body,
-    })
-  ) {
-    return false;
-  }
-
-  const reason =
-    "Cloudflare challenge intercepted a browser request (HTTP " +
-    response.status() +
-    ")";
-  markInconclusive(projectName, reason);
-  return true;
-}
-
-async function checkRenderedPageForChallenge(
-  page: Page,
-  projectName: string,
-  challengeSeen: () => string | null,
-) {
-  const backgroundChallenge = challengeSeen();
-  if (backgroundChallenge) {
-    markInconclusive(projectName, backgroundChallenge);
-    throw new Error("INCONCLUSIVE: " + backgroundChallenge);
-  }
-
-  const title = await page.title().catch(() => "");
-  const body = await page
-    .locator("body")
-    .innerText()
-    .catch(() => "");
-  if (
-    classifyCloudflareChallenge({
-      status: 200,
-      headers: {},
-      body,
-      title,
-    })
-  ) {
-    const reason = "Cloudflare challenge page title or body was detected";
-    markInconclusive(projectName, reason);
-    throw new Error("INCONCLUSIVE: " + reason);
-  }
-}
+const browserChallenges = new WeakMap<Page, string>();
 
 async function gotoAndCheck(
   page: Page,
   route: string,
-  projectName: string,
-  challengeSeen: () => string | null,
+  checkChallenge: () => Promise<void>,
 ) {
   const response = await page.goto(route, { waitUntil: "domcontentloaded" });
-  if (response) {
-    const body = await response.text().catch(() => "");
-    if (recordChallenge(projectName, response, body)) {
-      throw new Error("INCONCLUSIVE: Cloudflare challenge page was detected");
-    }
+  await checkChallenge();
+  if (response && !response.ok()) {
+    throw new Error(route + " returned HTTP " + response.status());
   }
-
-  await checkRenderedPageForChallenge(page, projectName, challengeSeen);
 }
 
 function isMobile(page: Page) {
@@ -133,8 +46,7 @@ async function selectOvernight(page: Page) {
 
 async function chooseFirstRecommendation(
   page: Page,
-  projectName: string,
-  challengeSeen: () => string | null,
+  checkChallenge: () => Promise<void>,
 ) {
   await page
     .getByRole("button", {
@@ -152,7 +64,7 @@ async function chooseFirstRecommendation(
   await expect(firstCard).toBeVisible();
   await firstCard.click();
   await expect(page).toHaveURL(/\/destinations\/[^/?]+/);
-  await checkRenderedPageForChallenge(page, projectName, challengeSeen);
+  await checkChallenge();
 }
 
 async function generateReadOnlyDayPlan(page: Page) {
@@ -180,27 +92,67 @@ async function generateReadOnlyDayPlan(page: Page) {
   // opened and no plan is persisted.
 }
 
-test.beforeEach(async ({ page }, testInfo) => {
+test.beforeEach(async ({ page }) => {
   await page.context().clearCookies();
-  if (testInfo.retry === 0) {
-    clearInconclusive(testInfo.project.name);
-  }
 });
 
 test.afterEach(async ({ page }, testInfo) => {
+  const challenge = browserChallenges.get(page);
   if (testInfo.status === "passed") {
     await page.context().clearCookies();
-    clearInconclusive(testInfo.project.name);
+  } else if (challenge) {
+    await testInfo.attach("cloudflare-challenge", {
+      body: challenge,
+      contentType: "text/plain",
+    });
   }
 });
 
 test("production guest path stays available in English and Japanese", async ({
   page,
+  baseURL,
 }, testInfo) => {
-  const projectName = testInfo.project.name;
+  if (!baseURL) throw new Error("Production monitor base URL is required");
+  const origin = new URL(baseURL).origin;
   const unsafeRequests: string[] = [];
   const weatherFindings: string[] = [];
-  let backgroundChallenge: string | null = null;
+  let mainDocument: Response | undefined;
+
+  function inspectResponse(response: Response, body = "", title = "") {
+    if (browserChallenges.has(page)) return;
+    const status = response.status();
+    const headers = response.headers();
+    const signal = classifyCloudflareChallenge({
+      status,
+      headers,
+      body,
+      title,
+    });
+    if (signal) {
+      const diagnostic = formatCloudflareChallenge({ signal, status, headers });
+      const challenge =
+        "Chromium " +
+        testInfo.project.name +
+        " Cloudflare challenge (" +
+        diagnostic +
+        ")";
+      browserChallenges.set(page, challenge);
+      console.warn(challenge);
+    }
+  }
+
+  async function checkChallenge() {
+    if (new URL(page.url()).origin !== origin) {
+      throw new Error("Browser redirected away from the monitor target");
+    }
+    if (mainDocument && !browserChallenges.has(page)) {
+      const title = await page.title().catch(() => "");
+      const body = await mainDocument.text().catch(() => "");
+      inspectResponse(mainDocument, body, title);
+    }
+    const challenge = browserChallenges.get(page);
+    if (challenge) throw new Error("CHALLENGED: " + challenge);
+  }
 
   await page.route("**/*", async (route) => {
     const request = route.request();
@@ -223,45 +175,30 @@ test("production guest path stays available in English and Japanese", async ({
   });
 
   page.on("response", (response) => {
-    const headers = response.headers();
-    if (
-      classifyCloudflareChallenge({
-        status: response.status(),
-        headers,
-      })
-    ) {
-      backgroundChallenge = "Cloudflare challenge response was detected";
-      markInconclusive(projectName, backgroundChallenge);
-      return;
-    }
-
-    if (
-      response.request().resourceType() === "document" ||
-      response.status() >= 400 ||
-      headers["content-type"]?.toLowerCase().includes("text/html")
-    ) {
-      void response
-        .text()
-        .then((body) => {
-          if (
-            classifyCloudflareChallenge({
-              status: response.status(),
-              headers,
-              body,
-            })
-          ) {
-            backgroundChallenge =
-              "Cloudflare challenge response body was detected";
-            markInconclusive(projectName, backgroundChallenge);
-          }
-        })
-        .catch(() => {});
-    }
-
-    if (new URL(response.url()).hostname === "api.open-meteo.com") {
-      if (response.status() >= 400) {
-        weatherFindings.push("HTTP " + response.status());
+    const url = new URL(response.url());
+    if (url.origin === origin) {
+      inspectResponse(response);
+      const request = response.request();
+      if (
+        request.isNavigationRequest() &&
+        request.frame() === page.mainFrame()
+      ) {
+        mainDocument = response;
       }
+      if (
+        request.resourceType() === "document" ||
+        response.status() >= 400 ||
+        response.headers()["content-type"]?.toLowerCase().includes("text/html")
+      ) {
+        void response
+          .text()
+          .then((body) => inspectResponse(response, body))
+          .catch(() => {});
+      }
+    }
+
+    if (url.hostname === "api.open-meteo.com" && response.status() >= 400) {
+      weatherFindings.push("HTTP " + response.status());
     }
   });
 
@@ -279,12 +216,12 @@ test("production guest path stays available in English and Japanese", async ({
     localStorage.setItem("meguruto-guest-origin", JSON.stringify(origin));
   }, TOKYO_ORIGIN);
 
-  await gotoAndCheck(page, "/", projectName, () => backgroundChallenge);
+  await gotoAndCheck(page, "/", checkChallenge);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.getByTestId("home-headline")).toBeVisible();
   await expect(page.locator("[data-home-planner-ready]")).toBeVisible();
   await selectOvernight(page);
-  await chooseFirstRecommendation(page, projectName, () => backgroundChallenge);
+  await chooseFirstRecommendation(page, checkChallenge);
   await expect(page.getByRole("heading", { level: 1 }).first()).toBeVisible();
   await expect(page.getByTestId("trip-cost-breakdown")).toBeVisible();
 
@@ -309,26 +246,16 @@ test("production guest path stays available in English and Japanese", async ({
         "::warning title=Catalogue planning finding::The first recommendation has no day-plan controls; Shinjuku City is used for the generator check.",
       );
     }
-    await gotoAndCheck(
-      page,
-      "/destinations/shinjuku-city",
-      projectName,
-      () => backgroundChallenge,
-    );
+    await gotoAndCheck(page, "/destinations/shinjuku-city", checkChallenge);
     await expect(page.locator("html")).toHaveAttribute("lang", "en");
     await expect(page.getByRole("heading", { level: 1 }).first()).toBeVisible();
     await expect(page.getByTestId("trip-cost-breakdown")).toBeVisible();
   }
   await generateReadOnlyDayPlan(page);
 
-  await gotoAndCheck(page, "/ja/", projectName, () => backgroundChallenge);
+  await gotoAndCheck(page, "/ja/", checkChallenge);
   await expect(page.locator("html")).toHaveAttribute("lang", "ja");
-  await gotoAndCheck(
-    page,
-    "/ja/destinations",
-    projectName,
-    () => backgroundChallenge,
-  );
+  await gotoAndCheck(page, "/ja/destinations", checkChallenge);
   await expect(page.locator("html")).toHaveAttribute("lang", "ja");
   const firstJapaneseDestination = page
     .locator('main a[href^="/ja/destinations/"]')
@@ -336,15 +263,7 @@ test("production guest path stays available in English and Japanese", async ({
   await expect(firstJapaneseDestination).toBeVisible();
   await firstJapaneseDestination.click();
   await expect(page).toHaveURL(/\/ja\/destinations\/[^/?]+/);
-  await checkRenderedPageForChallenge(
-    page,
-    projectName,
-    () => backgroundChallenge,
-  );
-  if (backgroundChallenge) {
-    markInconclusive(projectName, backgroundChallenge);
-    throw new Error("INCONCLUSIVE: " + backgroundChallenge);
-  }
+  await checkChallenge();
   await expect(page.getByRole("heading", { level: 1 }).first()).toBeVisible();
   await expect(page.getByRole("heading", { level: 1 }).first()).toHaveText(
     /\S+/,
@@ -352,6 +271,7 @@ test("production guest path stays available in English and Japanese", async ({
 
   expect(unsafeRequests).toEqual([]);
   expect(pageErrors).toEqual([]);
+  await checkChallenge();
 
   if (weatherFindings.length > 0) {
     const summary =

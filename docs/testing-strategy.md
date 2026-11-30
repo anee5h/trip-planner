@@ -144,7 +144,19 @@ Additional non-PR or owner-triggered evidence includes [`catalogue-health.yml`](
 
 [production-monitor.yml](../.github/workflows/production-monitor.yml) checks the live app every three hours at minute 17. Its plain-HTTP step checks the homepage, a content-hashed destinations route chunk discovered from the live HTML entry module, the Japanese homepage, and /api/odpt. A read-only GET to /api/odpt returns the documented 405 method_not_allowed, so that response is treated as healthy without spending an ODPT provider request. The browser step runs the English guest recommendation and day-plan path in desktop and mobile Chromium, stops at the save button, then opens one Japanese destination. It uses an empty browser context, blocks external analytics and any non-read request, and does not mock the weather provider. If the first dynamic recommendation lacks enough nearby places to build an itinerary, it records that catalogue finding and uses the release-smoke destination `shinjuku-city` for the plan-generation check.
 
-A failing run opens one issue labelled production-monitor. Further failures add a run link and scrubbed error lines to that issue; a passing run comments that the monitor recovered and closes it. A Cloudflare challenge fails the workflow with an inconclusive warning and does not open an outage issue. Open-Meteo unavailability is reported as a finding while the UI fallback continues through the journey. The daily security smoke remains in its own workflow and performs the only scheduled build; production-monitor does not build the app.
+Each HTTP request has one retry. A Cloudflare challenge on the custom domain triggers the same HTTP and Chromium checks on `PRODUCTION_FALLBACK_BASE_URL` (default `https://tabimap-cld.pages.dev`, the Pages production alias also used by the daily security smoke).
+
+| Custom domain | Pages alias | Result | Outage issue |
+|---|---|---|---|
+| HTTP and Chromium pass | Skipped | **Success** | Close an existing issue as recovered |
+| HTTP or Chromium fails without a challenge | Skipped | **Failure** | Open or update |
+| Challenged | HTTP and Chromium pass | **Degraded** (green with a warning) | No action |
+| Challenged | HTTP or Chromium fails without a challenge | **Failure** | Open or update |
+| Challenged | Challenged | **Inconclusive** (red with a warning) | No action |
+
+The logs, warning and job summary identify the challenge signal (`header`, `title`, `script` or `403-body`), HTTP status, server and Cloudflare Ray ID. An ordinary Cloudflare JavaScript detection tag on a 200 response is not a challenge. Open issues use the `production-monitor` label and include a run link and scrubbed errors. Setup failures emit an error annotation without opening an outage issue. The optional Better Stack heartbeat sends success for verified custom-domain runs and sends `/fail` for HTTP or Chromium failures. Degraded and inconclusive runs send neither ping.
+
+Open-Meteo unavailability appears as a finding while the UI fallback continues. The daily security smoke runs separately and performs the only scheduled build.
 
 For a local production-preview run, execute:
 

@@ -46,6 +46,16 @@ describe("production security smoke response classification", () => {
       }),
     ).toBe("cloudflare-challenge");
   });
+
+  it("accepts a healthy page with Cloudflare JavaScript detection", () => {
+    expect(
+      classifyResponse({
+        status: 200,
+        headers: new Headers({ server: "cloudflare" }),
+        body: '<script src="/cdn-cgi/challenge-platform/scripts/jsd/main.js"></script>',
+      }),
+    ).toBe("application");
+  });
 });
 
 describe("deployed asset discovery", () => {

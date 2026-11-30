@@ -19,13 +19,10 @@ jobs:
     timeout-minutes: 20
     env:
       PRODUCTION_BASE_URL: https://meguruto.app
+      PRODUCTION_FALLBACK_BASE_URL: https://tabimap-cld.pages.dev
     steps:
-      - name: Set monitor file paths
-        run: |
-          {
-            echo "PRODUCTION_MONITOR_INCONCLUSIVE_FILE=$RUNNER_TEMP/production-monitor-inconclusive.json"
-            echo "PRODUCTION_MONITOR_LOG=$RUNNER_TEMP/production-monitor.log"
-          } >> "$GITHUB_ENV"
+      - name: Set monitor log path
+        run: echo "PRODUCTION_MONITOR_LOG=$RUNNER_TEMP/production-monitor.log" >> "$GITHUB_ENV"
 
       - name: Checkout
         id: checkout
@@ -46,32 +43,18 @@ jobs:
         id: browser_install
         run: npx playwright install chromium
 
-      - name: Check production HTTP routes
-        id: http
+      - name: Check production HTTP routes and Chromium journey
+        id: monitor
         shell: bash
-        run: |
-          set -o pipefail
-          node scripts/production-monitor-http.mjs 2>&1 | tee "$PRODUCTION_MONITOR_LOG"
+        run: node scripts/production-monitor.mjs 2>&1 | tee "$PRODUCTION_MONITOR_LOG"
 
-      - name: Run production Playwright journey
-        id: browser
-        shell: bash
+      - name: Report monitor setup failure
+        if: failure() && steps.monitor.outcome == 'skipped'
+        env:
+          FAILED_SETUP: ${{ steps.checkout.outcome == 'failure' && 'Checkout' || steps.setup_node.outcome == 'failure' && 'Set up Node' || steps.install.outcome == 'failure' && 'Install dependencies' || steps.browser_install.outcome == 'failure' && 'Install Chromium' || 'Set monitor log path' }}
         run: |
-          set -o pipefail
-          npx playwright test --config=playwright.production.config.ts 2>&1 | tee -a "$PRODUCTION_MONITOR_LOG"
-
-      - name: Classify monitor result
-        id: classify
-        if: always()
-        shell: bash
-        run: |
-          if [ -s "$PRODUCTION_MONITOR_INCONCLUSIVE_FILE" ]; then
-            echo "inconclusive=true" >> "$GITHUB_OUTPUT"
-            echo "::warning title=Production monitor inconclusive::Cloudflare challenged a monitor request. No outage issue will be opened."
-            echo "- Production monitor: INCONCLUSIVE because Cloudflare challenged a monitor request. No outage issue was opened." >> "$GITHUB_STEP_SUMMARY"
-          else
-            echo "inconclusive=false" >> "$GITHUB_OUTPUT"
-          fi
+          echo "::error title=Production monitor setup failed::$FAILED_SETUP failed before any production checks ran."
+          echo "- Production monitor: SETUP FAILED ($FAILED_SETUP). No outage issue was opened." >> "$GITHUB_STEP_SUMMARY"
 
       - name: Check optional heartbeat configuration
         id: heartbeat_config
@@ -87,7 +70,7 @@ jobs:
 
       - name: Send successful heartbeat
         id: heartbeat_success
-        if: success() && steps.heartbeat_config.outputs.enabled == 'true'
+        if: success() && steps.monitor.outputs.result == 'success' && steps.heartbeat_config.outputs.enabled == 'true'
         env:
           BETTERSTACK_HEARTBEAT_URL: ${{ secrets.BETTERSTACK_HEARTBEAT_URL }}
         run: |
@@ -97,7 +80,7 @@ jobs:
 
       - name: Send failed heartbeat
         id: heartbeat_failure
-        if: failure() && steps.heartbeat_config.outputs.enabled == 'true'
+        if: failure() && steps.monitor.outputs.result == 'failure' && steps.heartbeat_config.outputs.enabled == 'true'
         env:
           BETTERSTACK_HEARTBEAT_URL: ${{ secrets.BETTERSTACK_HEARTBEAT_URL }}
         run: |
@@ -107,9 +90,9 @@ jobs:
 
       - name: Open, update, or close production issue
         id: issue
-        if: always() && steps.classify.outputs.inconclusive != 'true'
+        if: "!cancelled() && steps.monitor.outputs.result != ''"
         env:
           GH_TOKEN: ${{ github.token }}
-          PRODUCTION_MONITOR_RESULT: ${{ job.status }}
-          PRODUCTION_MONITOR_FAILED_STEP: ${{ steps.checkout.outcome == 'failure' && 'Checkout' || steps.setup_node.outcome == 'failure' && 'Set up Node' || steps.install.outcome == 'failure' && 'Install dependencies' || steps.browser_install.outcome == 'failure' && 'Install Chromium' || steps.http.outcome == 'failure' && 'Production HTTP checks' || steps.browser.outcome == 'failure' && 'Production Playwright journey' || steps.heartbeat_success.outcome == 'failure' && 'Better Stack success heartbeat' || steps.heartbeat_failure.outcome == 'failure' && 'Better Stack failure heartbeat' || 'Monitor workflow' }}
+          PRODUCTION_MONITOR_RESULT: ${{ steps.monitor.outputs.result }}
+          PRODUCTION_MONITOR_FAILED_STEP: ${{ steps.monitor.outputs.failed_step }}
         run: node scripts/production-monitor-issues.mjs

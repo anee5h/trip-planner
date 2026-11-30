@@ -54,11 +54,8 @@ jobs:
           status=$?
           set -e
 
-          if [ "$status" -eq 2 ]; then
-            echo "::warning title=Cloudflare challenge::The custom-domain security check was challenged; the production-alias check above remains authoritative."
-            echo "- Custom-domain security headers: INCONCLUSIVE because Cloudflare challenged the monitor. The alias result above is still required." >> "$GITHUB_STEP_SUMMARY"
-          elif [ "$status" -ne 0 ]; then
+          if [ "$status" -ne 0 ] && [ "$status" -ne 2 ]; then
             exit "$status"
-          else
+          elif [ "$status" -eq 0 ]; then
             echo "- Custom-domain security headers: passed." >> "$GITHUB_STEP_SUMMARY"
           fi
