@@ -11,6 +11,13 @@ import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { diffPaths } from "../kai-306-follow-up-diff.mjs";
+import {
+  currentOutcomes,
+  reconstructLedgerState,
+  renderFollowUpMarkdown,
+  validateLedger,
+  verifyFollowUps,
+} from "../kai-306-destination-sample.mjs";
 import { currentManifestIdentityValue } from "../kai-306-identity-follow-up";
 
 const repoRoot = process.cwd();
@@ -26,6 +33,205 @@ const canonicalPath = resolve(
   repoRoot,
   "src/shared/data/destinations-index.json",
 );
+const followUpLedgerPath = resolve(
+  dirname(manifestPath),
+  "follow-up-ledger.json",
+);
+const followUpReportPath = resolve(dirname(manifestPath), "follow-up-audit.md");
+const FIXTURE_DATE = "2026-11-30";
+
+type FixtureChange = {
+  path: string[];
+  beforePresent: boolean;
+  before: unknown;
+  afterPresent: boolean;
+  after: unknown;
+  beforeParentKeys?: string[];
+  afterParentKeys?: string[];
+  orderOnly?: true;
+};
+
+type FixtureRecord = {
+  id: string;
+  changes: FixtureChange[];
+  note?: string;
+  [key: string]: unknown;
+};
+
+type FixtureEntry = {
+  id: string;
+  kind?: string;
+  sequence: number;
+  date: string;
+  sourceCheckedOn?: string;
+  title: string;
+  baseCommit: string;
+  pr: { label: string; status: string; url: string | null };
+  beforeCanonicalSha256: string;
+  afterCanonicalSha256: string;
+  reason?: string;
+  sources?: Array<{ url: string; checkedOn: string; observation?: string }>;
+  validation: { automated: string[]; manual: string[] };
+  records: FixtureRecord[];
+  reverts?: string;
+};
+
+type FixtureLedger = {
+  schemaVersion: number;
+  ticket: string;
+  entries: FixtureEntry[];
+};
+
+type FixtureManifest = {
+  sampleIds: string[];
+  candidate: { canonicalSha256: string };
+  scope: { finalResult: { PASS: number; FAIL: number } };
+  records: Array<{ id: string; outcomeAfter: "PASS" | "FAIL" }>;
+};
+
+const fixtureManifest = JSON.parse(
+  readFileSync(manifestPath, "utf8"),
+) as FixtureManifest;
+const fixtureLedger = JSON.parse(
+  readFileSync(followUpLedgerPath, "utf8"),
+) as FixtureLedger;
+const fixtureCanonicalRaw = readFileSync(canonicalPath, "utf8");
+const fixtureCatalogue = JSON.parse(fixtureCanonicalRaw) as Array<{
+  id: string;
+  name: string;
+  content?: Record<string, unknown>;
+}>;
+
+function fixtureSha(value: string | Buffer): string {
+  return createHash("sha256").update(value).digest("hex");
+}
+
+function makeMaintenanceFixture() {
+  const currentRaw = fixtureCanonicalRaw;
+  const current = structuredClone(fixtureCatalogue);
+  const after = structuredClone(fixtureCatalogue);
+  const outsideId =
+    current.find(
+      (record) =>
+        record.name === "Yubatake" &&
+        !fixtureManifest.sampleIds.includes(record.id),
+    )?.id ??
+    current.find((record) => !fixtureManifest.sampleIds.includes(record.id))
+      ?.id;
+  if (!outsideId) throw new Error("No destination outside the audit cohort");
+
+  const beforeRecord = current.find((record) => record.id === outsideId)!;
+  const afterRecord = after.find((record) => record.id === outsideId)!;
+  afterRecord.name = `${beforeRecord.name} (maintenance fixture)`;
+  const english = beforeRecord.content?.en;
+  if (english && typeof english === "object" && !Array.isArray(english)) {
+    const reorderedEnglish = Object.fromEntries(
+      Object.entries(english).reverse(),
+    );
+    if (typeof reorderedEnglish.description === "string") {
+      reorderedEnglish.description += " (maintenance fixture)";
+    }
+    afterRecord.content = {
+      ...beforeRecord.content,
+      en: reorderedEnglish,
+    };
+  }
+
+  const afterRaw = `${JSON.stringify(after, null, 2)}\n`;
+  const ledger = structuredClone(fixtureLedger);
+  const entry: FixtureEntry = {
+    id: "fixture-maintenance-1",
+    kind: "catalogue-maintenance",
+    sequence: ledger.entries.length + 1,
+    date: FIXTURE_DATE,
+    title: "Synthetic maintenance fixture",
+    baseCommit: "a".repeat(40),
+    pr: {
+      label: "Synthetic fixture",
+      status: "test only",
+      url: "https://github.com/anee5h/trip-planner/pull/9999",
+    },
+    beforeCanonicalSha256: fixtureSha(currentRaw),
+    afterCanonicalSha256: fixtureSha(afterRaw),
+    reason: "Exercise the catalogue-maintenance ledger path.",
+    sources: [
+      { url: "https://example.test/catalogue", checkedOn: FIXTURE_DATE },
+    ],
+    validation: {
+      automated: ["Synthetic check passed."],
+      manual: ["Synthetic fixture only."],
+    },
+    records: [
+      {
+        id: outsideId,
+        note: "Synthetic record note.",
+        changes: diffPaths(beforeRecord, afterRecord) as FixtureChange[],
+      },
+    ],
+  };
+  ledger.entries.push(entry);
+  return { currentRaw, afterRaw, current, after, ledger, entry, outsideId };
+}
+
+function inverseFixtureChange(change: FixtureChange): FixtureChange {
+  const inverse: FixtureChange = {
+    path: change.path,
+    beforePresent: change.afterPresent,
+    before: change.after,
+    afterPresent: change.beforePresent,
+    after: change.before,
+  };
+  if (change.beforeParentKeys) {
+    inverse.beforeParentKeys = change.afterParentKeys;
+    inverse.afterParentKeys = change.beforeParentKeys;
+  }
+  if (change.orderOnly) inverse.orderOnly = true;
+  return inverse;
+}
+
+function replayFixture(currentRaw: string, ledger: FixtureLedger): string {
+  const tempDir = mkdtempSync(join(tmpdir(), "kai373-ledger-"));
+  try {
+    const currentCopy = join(tempDir, "current-catalogue.json");
+    writeFileSync(currentCopy, currentRaw);
+    const currentSnapshot = readFileSync(currentCopy, "utf8");
+    return reconstructLedgerState(currentSnapshot, ledger, fixtureManifest).raw;
+  } finally {
+    rmSync(tempDir, { recursive: true, force: true });
+  }
+}
+
+function makeRevertFixture(fixture: ReturnType<typeof makeMaintenanceFixture>) {
+  const revertEntry: FixtureEntry = {
+    id: "fixture-maintenance-revert-1",
+    kind: "catalogue-maintenance",
+    sequence: fixture.ledger.entries.length + 1,
+    date: FIXTURE_DATE,
+    title: "Synthetic maintenance revert",
+    baseCommit: "b".repeat(40),
+    pr: {
+      label: "Synthetic revert fixture",
+      status: "test only",
+      url: null,
+    },
+    beforeCanonicalSha256: fixture.entry.afterCanonicalSha256,
+    afterCanonicalSha256: fixture.entry.beforeCanonicalSha256,
+    reason: "Exercise an append-only inverse entry.",
+    sources: [],
+    validation: {
+      automated: ["Inverse fixture check passed."],
+      manual: ["Synthetic fixture only."],
+    },
+    records: fixture.entry.records.map((record) => ({
+      id: record.id,
+      changes: record.changes.map(inverseFixtureChange),
+    })),
+    reverts: fixture.entry.id,
+  };
+  const ledger = structuredClone(fixture.ledger);
+  ledger.entries.push(revertEntry);
+  return { ledger, revertEntry };
+}
 
 type Change = {
   path: string[];
@@ -254,10 +460,11 @@ describe("KAI-306 follow-up ledger", () => {
   const ledgerPath = resolve(dirname(manifestPath), "follow-up-ledger.json");
   const ledger = JSON.parse(readFileSync(ledgerPath, "utf8")) as {
     entries: Array<{
+      kind?: string;
       sequence: number;
       beforeCanonicalSha256: string;
       afterCanonicalSha256: string;
-      records: Array<{ id: string; adjudicationBasis: string }>;
+      records: Array<{ id: string; adjudicationBasis?: string }>;
     }>;
   };
   const manifest = JSON.parse(readFileSync(manifestPath, "utf8")) as {
@@ -334,12 +541,249 @@ describe("KAI-306 follow-up ledger", () => {
     ).toThrow(/before does not match/);
   });
 
-  it("only touches the frozen 20-ID cohort with manual adjudications", () => {
-    for (const entry of ledger.entries) {
+  it("limits the frozen cohort assertion to audit follow-ups", () => {
+    const fixture = makeMaintenanceFixture();
+    const entries = [...ledger.entries, fixture.entry];
+    for (const entry of entries) {
+      const kind = entry.kind ?? "audit-follow-up";
+      if (kind !== "audit-follow-up") continue;
       for (const record of entry.records) {
         expect(manifest.sampleIds).toContain(record.id);
         expect(record.adjudicationBasis).toBe("manual");
       }
     }
+  });
+});
+
+describe("KAI-373 catalogue-maintenance ledger entries", () => {
+  it("accepts a non-cohort destination and reverses the maintenance patch to the pinned candidate", () => {
+    const fixture = makeMaintenanceFixture();
+    expect(fixtureManifest.sampleIds).not.toContain(fixture.outsideId);
+    expect(
+      fixture.entry.records[0]!.changes.some(
+        (change) => change.beforeParentKeys && change.afterParentKeys,
+      ),
+    ).toBe(true);
+    expect(() =>
+      validateLedger(fixture.ledger, fixtureManifest, fixture.after),
+    ).not.toThrow();
+
+    const pinned = replayFixture(fixture.afterRaw, fixture.ledger);
+    expect(fixtureSha(pinned)).toBe(fixtureManifest.candidate.canonicalSha256);
+  });
+
+  it("rejects a broken before hash, sequence gap, invalid date and unknown kind", () => {
+    const fixture = makeMaintenanceFixture();
+    const brokenHash = structuredClone(fixture.ledger);
+    brokenHash.entries.at(-1)!.beforeCanonicalSha256 = "0".repeat(64);
+    expect(() =>
+      validateLedger(brokenHash, fixtureManifest, fixture.after),
+    ).toThrow(/hash chain broken/);
+
+    const sequenceGap = structuredClone(fixture.ledger);
+    sequenceGap.entries.at(-1)!.sequence += 1;
+    expect(() =>
+      validateLedger(sequenceGap, fixtureManifest, fixture.after),
+    ).toThrow(/sequence gap/);
+
+    const invalidDate = structuredClone(fixture.ledger);
+    invalidDate.entries.at(-1)!.date = "2026-02-30";
+    expect(() =>
+      validateLedger(invalidDate, fixtureManifest, fixture.after),
+    ).toThrow(/invalid date/);
+
+    const unknownKind = structuredClone(fixture.ledger);
+    unknownKind.entries.at(-1)!.kind = "unrecognized-kind";
+    expect(() =>
+      validateLedger(unknownKind, fixtureManifest, fixture.after),
+    ).toThrow(/unknown kind/);
+  });
+
+  it("rejects an edited after value and a catalogue edit with no ledger entry", () => {
+    const fixture = makeMaintenanceFixture();
+    const editedValue = structuredClone(fixture.ledger);
+    const changedValue = editedValue.entries
+      .at(-1)!
+      .records[0]!.changes.find((change) => !change.orderOnly)!;
+    changedValue.after = "tampered after value";
+    expect(() => replayFixture(fixture.afterRaw, editedValue)).toThrow(
+      /Follow-up value mismatch/,
+    );
+
+    const unledgered = structuredClone(fixtureCatalogue);
+    unledgered[0]!.name = `${unledgered[0]!.name} (unledgered fixture)`;
+    const unledgeredRaw = `${JSON.stringify(unledgered, null, 2)}\n`;
+    expect(() => replayFixture(unledgeredRaw, fixtureLedger)).toThrow(
+      /Current canonical hash is not the last follow-up ledger hash/,
+    );
+  });
+
+  it("rejects unknown destination IDs and no-op changes", () => {
+    const fixture = makeMaintenanceFixture();
+    const unknownId = structuredClone(fixture.ledger);
+    unknownId.entries.at(-1)!.records[0]!.id = "missing-destination";
+    expect(() =>
+      validateLedger(unknownId, fixtureManifest, fixture.after),
+    ).toThrow(/unknown catalogue destination/);
+
+    const noOp = structuredClone(fixture.ledger);
+    const valueChange = noOp.entries
+      .at(-1)!
+      .records[0]!.changes.find((change) => !change.orderOnly)!;
+    valueChange.after = valueChange.before;
+    expect(() => validateLedger(noOp, fixtureManifest, fixture.after)).toThrow(
+      /before and after are identical/,
+    );
+  });
+
+  it("requires generated details to match maintenance changes", () => {
+    const fixture = makeMaintenanceFixture();
+    expect(() =>
+      verifyFollowUps(fixture.ledger, fixtureManifest, fixture.after),
+    ).toThrow(
+      /Generated detail .* differs from canonical; run npm run sync-destination-details/,
+    );
+  });
+
+  it("keeps audit records cohort-bound while allowing the same outside ID in maintenance", () => {
+    const fixture = makeMaintenanceFixture();
+    expect(() =>
+      validateLedger(fixture.ledger, fixtureManifest, fixture.after),
+    ).not.toThrow();
+
+    const auditEntry: FixtureEntry = {
+      id: "fixture-audit-outside-cohort",
+      sequence: fixture.ledger.entries.length + 1,
+      date: FIXTURE_DATE,
+      sourceCheckedOn: FIXTURE_DATE,
+      title: "Synthetic invalid audit fixture",
+      baseCommit: "c".repeat(40),
+      pr: {
+        label: "Synthetic audit fixture",
+        status: "test only",
+        url: null,
+      },
+      beforeCanonicalSha256: fixture.entry.afterCanonicalSha256,
+      afterCanonicalSha256: "d".repeat(64),
+      validation: { automated: [], manual: [] },
+      records: [
+        {
+          id: fixture.outsideId,
+          changes: fixture.entry.records[0]!.changes,
+          originalFinding: "Fixture finding.",
+          currentObservation: "Fixture observation.",
+          adjudicationNote: "Fixture adjudication.",
+          outcomeBefore: "FAIL",
+          adjudicatedOutcome: "PASS",
+          adjudicationBasis: "manual",
+          correctedFields: ["name"],
+          sources: [
+            {
+              url: "https://example.test/audit",
+              checkedOn: FIXTURE_DATE,
+              observation: "Synthetic source observation.",
+            },
+          ],
+        },
+      ],
+    };
+    const auditLedger = structuredClone(fixture.ledger);
+    auditLedger.entries.push(auditEntry);
+    expect(() =>
+      validateLedger(auditLedger, fixtureManifest, fixture.after),
+    ).toThrow(/outside the frozen 20-ID cohort/);
+  });
+
+  it("accepts an exact revert and restores the pinned candidate", () => {
+    const fixture = makeMaintenanceFixture();
+    const reverted = makeRevertFixture(fixture);
+    expect(() =>
+      validateLedger(reverted.ledger, fixtureManifest, fixture.current),
+    ).not.toThrow();
+
+    const pinned = replayFixture(fixture.currentRaw, reverted.ledger);
+    expect(fixtureSha(pinned)).toBe(fixtureManifest.candidate.canonicalSha256);
+    expect(reverted.revertEntry.records[0]!.changes).toEqual(
+      fixture.entry.records[0]!.changes.map(inverseFixtureChange),
+    );
+  });
+
+  it("rejects an inexact revert, a second revert, and reverting an audit entry", () => {
+    const fixture = makeMaintenanceFixture();
+    const reverted = makeRevertFixture(fixture);
+
+    const inexact = structuredClone(reverted.ledger);
+    const inverseValue = inexact.entries
+      .at(-1)!
+      .records[0]!.changes.find((change) => !change.orderOnly)!;
+    inverseValue.after = "not the original value";
+    expect(() =>
+      validateLedger(inexact, fixtureManifest, fixture.current),
+    ).toThrow(/not the exact inverse/);
+
+    const secondRevert: FixtureEntry = {
+      ...reverted.revertEntry,
+      id: "fixture-maintenance-revert-2",
+      sequence: reverted.ledger.entries.length + 1,
+      beforeCanonicalSha256: reverted.revertEntry.afterCanonicalSha256,
+      afterCanonicalSha256: "e".repeat(64),
+    };
+    const twiceReverted = structuredClone(reverted.ledger);
+    twiceReverted.entries.push(secondRevert);
+    expect(() =>
+      validateLedger(twiceReverted, fixtureManifest, fixture.current),
+    ).toThrow(/has already been reverted/);
+
+    const auditRevert = structuredClone(fixture.ledger);
+    const badTarget = structuredClone(fixture.entry);
+    badTarget.id = "fixture-reverts-audit-entry";
+    badTarget.sequence = auditRevert.entries.length + 1;
+    badTarget.beforeCanonicalSha256 = fixture.entry.afterCanonicalSha256;
+    badTarget.afterCanonicalSha256 = "f".repeat(64);
+    badTarget.reverts = fixtureLedger.entries[0]!.id;
+    auditRevert.entries.push(badTarget);
+    expect(() =>
+      validateLedger(auditRevert, fixtureManifest, fixture.after),
+    ).toThrow(/audit follow-ups cannot be reverted/);
+  });
+
+  it("keeps maintenance out of PASS/FAIL totals and renders it without audit adjudication copy", () => {
+    const renderedCommitted = renderFollowUpMarkdown(
+      fixtureLedger,
+      fixtureManifest,
+    );
+    expect(renderedCommitted).toBe(readFileSync(followUpReportPath, "utf8"));
+
+    const fixture = makeMaintenanceFixture();
+    expect([...currentOutcomes(fixture.ledger, fixtureManifest)]).toEqual([
+      ...currentOutcomes(fixtureLedger, fixtureManifest),
+    ]);
+    const rendered = renderFollowUpMarkdown(fixture.ledger, fixtureManifest);
+    const maintenanceSection = rendered.slice(
+      rendered.indexOf(`## ${fixture.entry.sequence}. ${fixture.entry.title}`),
+    );
+    expect(rendered).toContain(
+      "source-adjudicated follow-ups for the frozen 20-ID audit and catalogue-maintenance edits outside that cohort",
+    );
+    expect(maintenanceSection).toContain(`- Date: ${FIXTURE_DATE}.`);
+    expect(maintenanceSection).toContain(`- Reason: ${fixture.entry.reason}`);
+    expect(maintenanceSection).toContain(
+      `- Canonical SHA-256: \`${fixture.entry.beforeCanonicalSha256.slice(0, 12)}\` → \`${fixture.entry.afterCanonicalSha256.slice(0, 12)}\`.`,
+    );
+    expect(maintenanceSection).toContain("- Revert: no.");
+    expect(maintenanceSection).toContain("- Changed paths:");
+    expect(maintenanceSection).toContain("https://example.test/catalogue");
+    expect(maintenanceSection).not.toMatch(
+      /Original finding|Adjudication \(manual\)|Automated validation|Manual review/,
+    );
+
+    const reverted = makeRevertFixture(fixture);
+    const renderedRevert = renderFollowUpMarkdown(
+      reverted.ledger,
+      fixtureManifest,
+    );
+    expect(renderedRevert).toContain(
+      `- Revert: yes — reverses \`${fixture.entry.id}\`.`,
+    );
   });
 });

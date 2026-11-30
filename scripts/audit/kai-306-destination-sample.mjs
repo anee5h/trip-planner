@@ -331,20 +331,17 @@ function readLedger() {
  * reproduce the exact pinned candidate bytes; any unledgered change, edited
  * ledger value or broken chain link fails here instead of being tolerated.
  */
-function reconstructPinnedCandidate(manifest, ledger) {
-  const currentRaw = readFileSync(
-    resolveInside(repoRoot, manifest.base.canonicalPath),
-    "utf8",
-  );
+export function reconstructLedgerState(currentRaw, ledger, manifest) {
   const entries = ledger?.entries ?? [];
   if (!entries.length) return { raw: currentRaw, currentRaw };
-  validateLedger(ledger, manifest);
+  const current = readJson(currentRaw, "Current canonical catalogue");
+  validateLedger(ledger, manifest, current);
   assert.equal(
     sha256(currentRaw),
     entries.at(-1).afterCanonicalSha256,
     "Current canonical hash is not the last follow-up ledger hash",
   );
-  let data = readJson(currentRaw, "Current canonical catalogue");
+  let data = current;
   const byId = () => new Map(data.map((record) => [record.id, record]));
   for (const entry of [...entries].reverse()) {
     const index = byId();
@@ -392,6 +389,14 @@ function reconstructPinnedCandidate(manifest, ledger) {
   return { raw: stableJson(data), currentRaw };
 }
 
+function reconstructPinnedCandidate(manifest, ledger) {
+  const currentRaw = readFileSync(
+    resolveInside(repoRoot, manifest.base.canonicalPath),
+    "utf8",
+  );
+  return reconstructLedgerState(currentRaw, ledger, manifest);
+}
+
 const LEDGER_OUTCOMES = ["PASS", "FAIL"];
 const GENERATED_DETAIL_FIELDS = [
   "kind",
@@ -417,17 +422,271 @@ function isIsoDate(value) {
   );
 }
 
-function validateLedger(ledger, manifest) {
+const AUDIT_FOLLOW_UP_KIND = "audit-follow-up";
+const CATALOGUE_MAINTENANCE_KIND = "catalogue-maintenance";
+
+function ledgerEntryKind(entry) {
+  return entry.kind === undefined ? AUDIT_FOLLOW_UP_KIND : entry.kind;
+}
+
+function validateParentKeys(keys, label) {
+  assert.ok(
+    Array.isArray(keys) &&
+      keys.every((key) => typeof key === "string") &&
+      new Set(keys).size === keys.length,
+    `${label}: invalid parent key order`,
+  );
+}
+
+function validateMaintenanceChange(change, label) {
+  assert.ok(change && typeof change === "object" && !Array.isArray(change));
+  const allowedKeys = new Set([
+    "path",
+    "beforePresent",
+    "before",
+    "afterPresent",
+    "after",
+    "beforeParentKeys",
+    "afterParentKeys",
+    "orderOnly",
+  ]);
+  assert.ok(
+    Object.keys(change).every((key) => allowedKeys.has(key)),
+    `${label}: unexpected change field`,
+  );
+  assert.ok(
+    Array.isArray(change.path) &&
+      change.path.length > 0 &&
+      change.path.every(
+        (segment) =>
+          typeof segment === "string" &&
+          segment.length > 0 &&
+          !["__proto__", "prototype", "constructor"].includes(segment),
+      ),
+    `${label}: invalid field path`,
+  );
+  for (const key of ["beforePresent", "before", "afterPresent", "after"]) {
+    assert.ok(Object.hasOwn(change, key), `${label}: missing ${key}`);
+  }
+  assert.equal(
+    typeof change.beforePresent,
+    "boolean",
+    `${label}: beforePresent`,
+  );
+  assert.equal(typeof change.afterPresent, "boolean", `${label}: afterPresent`);
+  if (!change.beforePresent)
+    assert.equal(
+      change.before,
+      null,
+      `${label}: absent before value must be null`,
+    );
+  if (!change.afterPresent)
+    assert.equal(
+      change.after,
+      null,
+      `${label}: absent after value must be null`,
+    );
+
+  const hasBeforeParentKeys = Object.hasOwn(change, "beforeParentKeys");
+  const hasAfterParentKeys = Object.hasOwn(change, "afterParentKeys");
+  assert.equal(
+    hasBeforeParentKeys,
+    hasAfterParentKeys,
+    `${label}: incomplete parent key order`,
+  );
+  if (hasBeforeParentKeys) {
+    validateParentKeys(change.beforeParentKeys, `${label}: before`);
+    validateParentKeys(change.afterParentKeys, `${label}: after`);
+  }
+  if (Object.hasOwn(change, "orderOnly")) {
+    assert.equal(change.orderOnly, true, `${label}: invalid orderOnly marker`);
+    assert.ok(
+      hasBeforeParentKeys,
+      `${label}: orderOnly requires parent key order`,
+    );
+  }
+
+  const presenceOrValueChanged =
+    change.beforePresent !== change.afterPresent ||
+    !isDeepStrictEqual(change.before, change.after);
+  const keyOrderChanged =
+    hasBeforeParentKeys &&
+    !isDeepStrictEqual(change.beforeParentKeys, change.afterParentKeys);
+  assert.ok(
+    presenceOrValueChanged || keyOrderChanged,
+    `${label}: before and after are identical`,
+  );
+  if (change.orderOnly) {
+    assert.ok(
+      !presenceOrValueChanged && keyOrderChanged,
+      `${label}: orderOnly must represent only a parent key order change`,
+    );
+  }
+}
+
+function inverseChange(change) {
+  const inverse = {
+    path: change.path,
+    beforePresent: change.afterPresent,
+    before: change.after,
+    afterPresent: change.beforePresent,
+    after: change.before,
+  };
+  if (Object.hasOwn(change, "beforeParentKeys")) {
+    inverse.beforeParentKeys = change.afterParentKeys;
+    inverse.afterParentKeys = change.beforeParentKeys;
+  }
+  if (Object.hasOwn(change, "orderOnly")) inverse.orderOnly = change.orderOnly;
+  return inverse;
+}
+
+function validateRevertRecords(records, referencedRecords, label) {
+  assert.equal(
+    records.length,
+    referencedRecords.length,
+    `${label}: revert record set differs`,
+  );
+  const referencedById = new Map(
+    referencedRecords.map((record) => [record.id, record]),
+  );
+  for (const record of records) {
+    const referenced = referencedById.get(record.id);
+    assert.ok(
+      referenced,
+      `${label}: revert has unexpected record ${record.id}`,
+    );
+    assert.equal(
+      record.changes.length,
+      referenced.changes.length,
+      `${label}: revert paths differ for ${record.id}`,
+    );
+    const referencedByPath = new Map(
+      referenced.changes.map((change) => [JSON.stringify(change.path), change]),
+    );
+    for (const change of record.changes) {
+      const original = referencedByPath.get(JSON.stringify(change.path));
+      assert.ok(
+        original,
+        `${label}: revert has unexpected path ${record.id}.${change.path.join(".")}`,
+      );
+      assert.ok(
+        isDeepStrictEqual(change, inverseChange(original)),
+        `${label}: ${record.id}.${change.path.join(".")} is not the exact inverse`,
+      );
+    }
+  }
+}
+
+function validateMaintenanceEntry(entry, label, knownIds) {
+  assert.equal(entry.kind, CATALOGUE_MAINTENANCE_KIND);
+  for (const key of ["title", "reason", "baseCommit"]) {
+    assert.ok(
+      typeof entry[key] === "string" && entry[key].trim(),
+      `${label}: missing ${key}`,
+    );
+  }
+  assert.ok(
+    entry.pr &&
+      typeof entry.pr.label === "string" &&
+      entry.pr.label.trim() &&
+      typeof entry.pr.status === "string" &&
+      entry.pr.status.trim() &&
+      (entry.pr.url === null ||
+        (typeof entry.pr.url === "string" && /^https:\/\//.test(entry.pr.url))),
+    `${label}: invalid PR reference`,
+  );
+  assert.ok(Array.isArray(entry.sources), `${label}: sources must be an array`);
+  for (const source of entry.sources) {
+    assert.ok(
+      source &&
+        typeof source.url === "string" &&
+        /^https:\/\//.test(source.url),
+      `${label}: source URL must use https`,
+    );
+    assert.ok(
+      isIsoDate(source.checkedOn),
+      `${label}: invalid source check date`,
+    );
+  }
+  assert.ok(
+    entry.validation &&
+      Array.isArray(entry.validation.automated) &&
+      entry.validation.automated.every(
+        (item) => typeof item === "string" && item.trim(),
+      ) &&
+      Array.isArray(entry.validation.manual) &&
+      entry.validation.manual.every(
+        (item) => typeof item === "string" && item.trim(),
+      ),
+    `${label}: invalid validation record`,
+  );
+  assert.ok(
+    Array.isArray(entry.records) && entry.records.length,
+    `${label}: no records`,
+  );
+  const seenIds = new Set();
+  for (const record of entry.records) {
+    assert.ok(
+      record &&
+        Object.keys(record).every((key) =>
+          ["id", "changes", "note"].includes(key),
+        ) &&
+        Object.hasOwn(record, "id") &&
+        Object.hasOwn(record, "changes"),
+      `${label}: maintenance records allow only id, changes and optional note`,
+    );
+    assert.ok(
+      typeof record.id === "string" && knownIds.has(record.id),
+      `${label}: unknown catalogue destination ${record.id}`,
+    );
+    assert.ok(!seenIds.has(record.id), `${label}: duplicate ${record.id}`);
+    seenIds.add(record.id);
+    if (Object.hasOwn(record, "note"))
+      assert.equal(typeof record.note, "string", `${label}: ${record.id} note`);
+    assert.ok(
+      Array.isArray(record.changes) && record.changes.length,
+      `${label}: ${record.id} needs at least one change`,
+    );
+    const seenPaths = new Set();
+    for (const change of record.changes) {
+      validateMaintenanceChange(change, `${label}: ${record.id}`);
+      const pathKey = JSON.stringify(change.path);
+      assert.ok(
+        !seenPaths.has(pathKey),
+        `${label}: duplicate path ${record.id}.${change.path.join(".")}`,
+      );
+      seenPaths.add(pathKey);
+    }
+  }
+}
+
+export function validateLedger(ledger, manifest, currentCatalogue) {
   assert.equal(ledger.schemaVersion, 1, "Unsupported follow-up ledger version");
   assert.equal(ledger.ticket, "KAI-306");
   assert.ok(Array.isArray(ledger.entries), "Follow-up entries missing");
+  assert.ok(
+    Array.isArray(currentCatalogue),
+    "Current canonical catalogue missing",
+  );
   const cohort = new Set(manifest.sampleIds);
+  const knownIds = new Set(currentCatalogue.map((record) => record.id));
   let previousHash = manifest.candidate.canonicalSha256;
+  const entryById = new Map();
+  const revertedEntryIds = new Set();
   ledger.entries.forEach((entry, position) => {
-    const label = `follow-up ${entry.id}`;
+    const label = `follow-up ${entry?.id ?? position + 1}`;
+    assert.ok(
+      typeof entry.id === "string" && entry.id.trim(),
+      `${label}: missing id`,
+    );
+    assert.ok(!entryById.has(entry.id), `${label}: duplicate entry id`);
+    const kind = ledgerEntryKind(entry);
+    assert.ok(
+      [AUDIT_FOLLOW_UP_KIND, CATALOGUE_MAINTENANCE_KIND].includes(kind),
+      `${label}: unknown kind ${String(kind)}`,
+    );
     assert.equal(entry.sequence, position + 1, `${label}: sequence gap`);
     assert.ok(isIsoDate(entry.date), `${label}: invalid date`);
-    assert.ok(isIsoDate(entry.sourceCheckedOn), `${label}: invalid check date`);
     assert.equal(
       entry.beforeCanonicalSha256,
       previousHash,
@@ -435,83 +694,114 @@ function validateLedger(ledger, manifest) {
     );
     assert.match(entry.afterCanonicalSha256, /^[0-9a-f]{64}$/);
     previousHash = entry.afterCanonicalSha256;
-    assert.ok(entry.records?.length, `${label}: no records`);
-    const seen = new Set();
-    for (const record of entry.records) {
+    if (kind === CATALOGUE_MAINTENANCE_KIND) {
+      validateMaintenanceEntry(entry, label, knownIds);
+    } else {
       assert.ok(
-        cohort.has(record.id),
-        `${label}: ${record.id} is outside the frozen 20-ID cohort`,
+        isIsoDate(entry.sourceCheckedOn),
+        `${label}: invalid check date`,
       );
-      assert.ok(!seen.has(record.id), `${label}: duplicate ${record.id}`);
-      seen.add(record.id);
-      for (const key of [
-        "originalFinding",
-        "currentObservation",
-        "adjudicationNote",
-      ]) {
-        assert.ok(
-          typeof record[key] === "string" && record[key].trim(),
-          `${label}: ${record.id} missing ${key}`,
-        );
-      }
       assert.ok(
-        LEDGER_OUTCOMES.includes(record.outcomeBefore) &&
-          LEDGER_OUTCOMES.includes(record.adjudicatedOutcome),
-        `${label}: ${record.id} invalid outcome`,
+        Array.isArray(entry.records) && entry.records.length,
+        `${label}: no records`,
       );
-      assert.equal(
-        record.adjudicationBasis,
-        "manual",
-        `${label}: ${record.id} outcomes are manual adjudications`,
-      );
-      assert.ok(record.correctedFields?.length, `${label}: ${record.id}`);
-      assert.ok(record.sources?.length, `${label}: ${record.id} has no source`);
-      for (const source of record.sources) {
-        assert.match(source.url, /^https:\/\//, `${label}: ${record.id} URL`);
-        assert.ok(isIsoDate(source.checkedOn), `${label}: ${record.id} date`);
-        assert.ok(source.observation, `${label}: ${record.id} observation`);
-      }
-      assert.ok(record.changes?.length, `${label}: ${record.id} no changes`);
-      for (const override of record.editorialOverrides ?? []) {
+      const seen = new Set();
+      for (const record of entry.records) {
         assert.ok(
-          override.file && override.field && override.rationale,
-          `${label}: ${record.id} incomplete editorial override`,
+          cohort.has(record.id),
+          `${label}: ${record.id} is outside the frozen 20-ID cohort`,
         );
-        assert.ok(
-          Array.isArray(override.before) && Array.isArray(override.after),
-          `${label}: ${record.id} invalid editorial override values`,
-        );
-      }
-      for (const change of record.changes) {
-        if (change.beforeParentKeys === undefined) {
-          assert.equal(
-            change.afterParentKeys,
-            undefined,
-            `${label}: ${record.id} incomplete parent key order`,
+        assert.ok(!seen.has(record.id), `${label}: duplicate ${record.id}`);
+        seen.add(record.id);
+        for (const key of [
+          "originalFinding",
+          "currentObservation",
+          "adjudicationNote",
+        ]) {
+          assert.ok(
+            typeof record[key] === "string" && record[key].trim(),
+            `${label}: ${record.id} missing ${key}`,
           );
-          continue;
         }
         assert.ok(
-          Array.isArray(change.beforeParentKeys) &&
-            change.beforeParentKeys.every((key) => typeof key === "string") &&
-            new Set(change.beforeParentKeys).size ===
-              change.beforeParentKeys.length,
-          `${label}: ${record.id} invalid before parent key order`,
+          LEDGER_OUTCOMES.includes(record.outcomeBefore) &&
+            LEDGER_OUTCOMES.includes(record.adjudicatedOutcome),
+          `${label}: ${record.id} invalid outcome`,
         );
+        assert.equal(
+          record.adjudicationBasis,
+          "manual",
+          `${label}: ${record.id} outcomes are manual adjudications`,
+        );
+        assert.ok(record.correctedFields?.length, `${label}: ${record.id}`);
         assert.ok(
-          Array.isArray(change.afterParentKeys) &&
-            change.afterParentKeys.every((key) => typeof key === "string") &&
-            new Set(change.afterParentKeys).size ===
-              change.afterParentKeys.length,
-          `${label}: ${record.id} invalid after parent key order`,
+          record.sources?.length,
+          `${label}: ${record.id} has no source`,
         );
+        for (const source of record.sources) {
+          assert.match(source.url, /^https:\/\//, `${label}: ${record.id} URL`);
+          assert.ok(isIsoDate(source.checkedOn), `${label}: ${record.id} date`);
+          assert.ok(source.observation, `${label}: ${record.id} observation`);
+        }
+        assert.ok(record.changes?.length, `${label}: ${record.id} no changes`);
+        for (const override of record.editorialOverrides ?? []) {
+          assert.equal(
+            Boolean(override.file && override.field && override.rationale),
+            true,
+            `${label}: ${record.id} incomplete editorial override`,
+          );
+          assert.ok(
+            Array.isArray(override.before) && Array.isArray(override.after),
+            `${label}: ${record.id} invalid editorial override values`,
+          );
+        }
+        for (const change of record.changes) {
+          if (change.beforeParentKeys === undefined) {
+            assert.equal(
+              change.afterParentKeys,
+              undefined,
+              `${label}: ${record.id} incomplete parent key order`,
+            );
+            continue;
+          }
+          validateParentKeys(
+            change.beforeParentKeys,
+            `${label}: ${record.id} before`,
+          );
+          validateParentKeys(
+            change.afterParentKeys,
+            `${label}: ${record.id} after`,
+          );
+        }
       }
     }
+    if (entry.reverts !== undefined) {
+      assert.equal(
+        kind,
+        CATALOGUE_MAINTENANCE_KIND,
+        `${label}: only maintenance entries can be reverted`,
+      );
+      assert.ok(typeof entry.reverts === "string" && entry.reverts.trim());
+      const referenced = entryById.get(entry.reverts);
+      assert.ok(referenced, `${label}: revert target must be an earlier entry`);
+      assert.equal(
+        referenced.kind,
+        CATALOGUE_MAINTENANCE_KIND,
+        `${label}: audit follow-ups cannot be reverted as maintenance`,
+      );
+      assert.ok(
+        !revertedEntryIds.has(entry.reverts),
+        `${label}: entry ${entry.reverts} has already been reverted`,
+      );
+      validateRevertRecords(entry.records, referenced.entry.records, label);
+      revertedEntryIds.add(entry.reverts);
+    }
+    entryById.set(entry.id, { entry, kind });
   });
 }
 
-/** Ledgered corrections must be present in the generated detail files. */
-function verifyFollowUps(ledger, manifest, current) {
+/** Audit and catalogue-maintenance changes must reach generated detail files. */
+export function verifyFollowUps(ledger, manifest, current) {
   const byId = new Map(current.map((record) => [record.id, record]));
   for (const entry of ledger.entries) {
     for (const record of entry.records) {
@@ -541,11 +831,12 @@ function verifyFollowUps(ledger, manifest, current) {
   }
 }
 
-function currentOutcomes(ledger, manifest) {
+export function currentOutcomes(ledger, manifest) {
   const outcomes = new Map(
     manifest.records.map((record) => [record.id, record.outcomeAfter]),
   );
   for (const entry of ledger.entries) {
+    if (ledgerEntryKind(entry) === CATALOGUE_MAINTENANCE_KIND) continue;
     for (const record of entry.records) {
       outcomes.set(record.id, record.adjudicatedOutcome);
     }
@@ -553,18 +844,25 @@ function currentOutcomes(ledger, manifest) {
   return outcomes;
 }
 
-function renderFollowUpMarkdown(ledger, manifest) {
+export function renderFollowUpMarkdown(ledger, manifest) {
   const outcomes = currentOutcomes(ledger, manifest);
   const pass = [...outcomes.values()].filter((o) => o === "PASS").length;
   const failing = [...outcomes]
     .filter(([, o]) => o === "FAIL")
     .map(([id]) => id);
+  const hasMaintenance = ledger.entries.some(
+    (entry) => ledgerEntryKind(entry) === CATALOGUE_MAINTENANCE_KIND,
+  );
   const lines = [
     "# KAI-306: Follow-up Audit Ledger",
     "",
-    "This ledger is **append-only** and sits beside the frozen 2026-10-08 audit (`destination-sample-audit.json/.md`), which is unchanged. `npm run audit:kai-306` reverses every ledger patch from the live catalogue and requires the exact pinned October 8 candidate bytes, so the historical replay stays reproducible and no unledgered catalogue change passes silently.",
+    hasMaintenance
+      ? "This **append-only** ledger records source-adjudicated follow-ups for the frozen 20-ID audit and catalogue-maintenance edits outside that cohort. It sits beside the frozen 2026-10-08 audit (`destination-sample-audit.json/.md`), which is unchanged. `npm run audit:kai-306` reverses every ledger patch from the live catalogue and requires the exact pinned October 8 candidate bytes, so the historical replay stays reproducible and no unledgered catalogue change passes silently."
+      : "This ledger is **append-only** and sits beside the frozen 2026-10-08 audit (`destination-sample-audit.json/.md`), which is unchanged. `npm run audit:kai-306` reverses every ledger patch from the live catalogue and requires the exact pinned October 8 candidate bytes, so the historical replay stays reproducible and no unledgered catalogue change passes silently.",
     "",
-    "**Automated vs manual:** the script verifies the hash chain, the patch values, the 20-ID cohort and that generated detail files match canonical fields. It does **not** re-fetch sources. Each PASS/FAIL below is a manual adjudication against the cited source observation on the stated check date.",
+    hasMaintenance
+      ? "**Automated vs manual:** the script verifies kind-specific schemas, the hash chain, patch values and generated detail files. It does **not** re-fetch sources. PASS/FAIL results for the frozen 20-ID audit below remain manual adjudications against the cited source observations."
+      : "**Automated vs manual:** the script verifies the hash chain, the patch values, the 20-ID cohort and that generated detail files match canonical fields. It does **not** re-fetch sources. Each PASS/FAIL below is a manual adjudication against the cited source observation on the stated check date.",
     "",
     "## Current adjudicated state",
     "",
@@ -574,6 +872,36 @@ function renderFollowUpMarkdown(ledger, manifest) {
     "",
   ];
   for (const entry of ledger.entries) {
+    if (ledgerEntryKind(entry) === CATALOGUE_MAINTENANCE_KIND) {
+      lines.push(`## ${entry.sequence}. ${entry.title}`, "");
+      lines.push(
+        `- Date: ${entry.date}.`,
+        `- Reason: ${entry.reason}`,
+        `- Related PR: ${entry.pr.url ? `[${entry.pr.label}](${entry.pr.url})` : entry.pr.label} (${entry.pr.status}).`,
+        `- Canonical SHA-256: \`${entry.beforeCanonicalSha256.slice(0, 12)}\` → \`${entry.afterCanonicalSha256.slice(0, 12)}\`.`,
+        `- Revert: ${entry.reverts ? `yes — reverses \`${entry.reverts}\`` : "no"}.`,
+        "",
+      );
+      if (entry.sources.length) {
+        for (const source of entry.sources) {
+          lines.push(
+            `- Source (${source.checkedOn}): [${source.url}](${source.url}).`,
+          );
+        }
+      } else {
+        lines.push("- Sources: none.");
+      }
+      lines.push("");
+      for (const record of entry.records) {
+        const changedPaths = record.changes
+          .map((change) => `\`${change.path.join(".")}\``)
+          .join(", ");
+        lines.push(`### ${record.id}`, "", `- Changed paths: ${changedPaths}.`);
+        if (record.note) lines.push(`- Note: ${record.note}`);
+        lines.push("");
+      }
+      continue;
+    }
     lines.push(`## ${entry.sequence}. ${entry.title}`, "");
     lines.push(
       `- Date: ${entry.date} · sources checked: ${entry.sourceCheckedOn} · base \`${entry.baseCommit}\``,
@@ -1110,9 +1438,14 @@ function main() {
   }
 }
 
-try {
-  main();
-} catch (error) {
-  console.error(error instanceof Error ? error.message : String(error));
-  process.exitCode = 1;
+if (
+  process.argv[1] &&
+  path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)
+) {
+  try {
+    main();
+  } catch (error) {
+    console.error(error instanceof Error ? error.message : String(error));
+    process.exitCode = 1;
+  }
 }
