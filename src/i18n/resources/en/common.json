@@ -44,6 +44,51 @@
     "cookies": "Cookies",
     "feedback": "Feedback"
   },
+  "analyticsConsent": {
+    "title": "Help improve Meguruto",
+    "description": "Allow Google Analytics 4 to measure page views, navigation, and acquisition sources. Google may receive page and referral URLs, browser and device information, approximate location, and session statistics. Recommendation interactions may also be queued in this browser for product analytics.",
+    "accept": "Accept",
+    "decline": "Decline",
+    "dismiss": "Dismiss analytics notice",
+    "privacyLink": "Privacy policy",
+    "settingsLabel": "Google Analytics 4",
+    "settingsHelp": "Allow GA4 to measure site usage and keep recommendation analytics in a local browser queue. Your choice is stored on this device and can be changed at any time.",
+    "enabled": "On — GA4 may load on this production site.",
+    "disabled": "Off — GA4 does not load."
+  },
+  "privacyPolicy": {
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: November 29, 2026",
+    "intro": "This policy explains how Meguruto handles information when you use the trip-planning service.",
+    "informationTitle": "Information we collect",
+    "accountInformation": "Account information: your email address and profile details are handled by our authentication provider, Supabase.",
+    "usageInformation": "Usage data: saved trips, favorite destinations, visited places, and application preferences are stored to provide the features you choose to use.",
+    "analyticsTitle": "Google Analytics 4",
+    "analyticsInformation": "If you accept analytics, Meguruto loads Google Analytics 4 (GA4), provided by Google, on the production site. GA4 may receive page URLs, referring URLs, browser and device information, approximate location, and session statistics. Google may store analytics identifiers in cookies after you accept. We do not add account names or email addresses to GA4 event fields.",
+    "recommendationAnalyticsInformation": "After you accept analytics, recommendation interactions may be stored in a queue in this browser for product analytics. The current client does not send that queue to an analytics server.",
+    "choiceTitle": "Your analytics choice",
+    "choiceInformation": "The site stores your accept or decline choice in this browser so it can remember your preference. If you have not made a choice, or decline, GA4 does not load. GA4 data retention is controlled by the Google Analytics property and is not configured in this client code.",
+    "withdrawInformation": "You can change your choice at any time in Settings under Data & export by switching Google Analytics 4 off. The change applies immediately and stops future GA4 events from this site. It does not recall information already sent to Google or guarantee removal of Google cookies already set.",
+    "googlePrivacyLink": "Google Privacy Policy",
+    "performanceTitle": "Site performance monitoring",
+    "performanceInformation": "Cloudflare Web Analytics measures page performance separately from Google Analytics. Its performance beacon can load before you make a GA4 choice and uses browser timing information without cookies or browser storage.",
+    "useTitle": "How we use your information",
+    "useInformation": "We use account and trip information to operate the service and provide the features you request. We do not sell personal data.",
+    "contact": "For privacy questions, contact info@meguruto.app."
+  },
+  "cookiePolicy": {
+    "title": "Cookie Policy",
+    "lastUpdated": "Last updated: November 30, 2026",
+    "intro": "Cookies are small files a website can save in your browser. Meguruto also uses browser storage to remember your preferences.",
+    "useTitle": "How we use cookies and browser storage",
+    "essential": "Essential storage supports features such as account sign-in. We also use browser storage to save preferences such as your theme and your analytics choice.",
+    "analytics": "Google Analytics 4 loads only if you accept analytics. After you accept, it may set cookies to measure page views, navigation, and where visits come from.",
+    "controlsTitle": "Manage your cookie preferences",
+    "controls": "You can withdraw consent at any time under Settings → Data & export. Turning analytics off stops future GA4 events from Meguruto.",
+    "settingsLink": "Open analytics settings",
+    "browserControls": "Use your browser settings to delete cookies already set or block future cookies. Blocking essential storage can affect features such as sign-in.",
+    "contact": "For cookie questions, contact info@meguruto.app."
+  },
   "footer": {
     "tagline": "Discover and plan better trips across Japan."
   },
@@ -685,6 +730,11 @@
       "seasonal": "Typical conditions for {{month}}",
       "mixed": "Origin forecast for {{day}} · typical conditions for {{month}}"
     },
+    "newYearClosure": {
+      "possible": "May be closed for New Year (around Dec 28–Jan 4). Please check the official site.",
+      "known": "A closure period is recorded for {{start}}–{{end}}. Please check the official site before visiting.",
+      "source": "Official source"
+    },
     "wikipediaAttributionTooltip": "Overview sourced from {{source}} under {{license}} License",
     "betaConfidenceDisclaimer": "Travel estimates for this region are still being refined. Actual travel times may vary slightly.",
     "wikipediaLoading": "Loading Wikipedia summary…",
@@ -934,8 +984,6 @@
     "travelDescription": "Default budget, transport, and party size for trip generation.",
     "primaryTransport": "Primary transport",
     "publicTransportModes": "Public transport modes",
-    "recommendationAnalytics": "Recommendation analytics",
-    "recommendationAnalyticsHelp": "Send anonymous recommendation quality events to help improve suggestions.",
     "deleteAccountTitle": "Delete account",
     "deleteAccountDescription": "Permanently delete your account, saved trips, visited history and profile data. This cannot be undone.",
     "deleteAccountIrreversible": "This action is irreversible. Your trips, visited places and profile data will be permanently deleted.",

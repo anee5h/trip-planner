@@ -237,6 +237,20 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
     expect(text).toContain("浅草");
   });
 
+  it("shows the selected-date closure notice on destination detail", async () => {
+    render("/destinations/hakone-open-air-museum", {
+      travelDate: "2026-12-28",
+    });
+    await act(async () => {
+      await flush(80);
+    });
+
+    expect(
+      host.querySelector('[data-testid="new-year-closure-notice"]'),
+    ).not.toBeNull();
+    expect(host.textContent).toContain("destination.newYearClosure.possible");
+  });
+
   it("shows a safe unavailable state when no trusted Wikipedia article exists", async () => {
     render("/destinations/abashiri-city");
     await act(async () => {

@@ -97,6 +97,7 @@ import { PendingPersistenceResume } from "./shared/components/auth/PendingPersis
 import { isPasswordRecoveryRoute } from "./shared/services/auth/passwordRecovery";
 
 import BottomNav from "./shared/components/layout/BottomNav";
+import AnalyticsConsentBanner from "./shared/components/analytics/AnalyticsConsentBanner";
 
 function AppRoutes() {
   return (
@@ -140,12 +141,12 @@ function AppRoutes() {
 
 function RecoveryShell() {
   return (
-    <main
-      data-app-shell="password-recovery"
-      className="min-h-screen bg-background text-foreground"
-    >
-      <AppRoutes />
-    </main>
+    <div className="min-h-screen bg-background text-foreground">
+      <AnalyticsConsentBanner />
+      <main data-app-shell="password-recovery">
+        <AppRoutes />
+      </main>
+    </div>
   );
 }
 
@@ -161,6 +162,7 @@ function StandardShell() {
             className="flex min-h-screen flex-col bg-background text-foreground"
           >
             <Navbar />
+            <AnalyticsConsentBanner />
             <main className="flex-grow pb-[calc(5.5rem+env(safe-area-inset-bottom))] md:pb-0">
               <AppRoutes />
             </main>

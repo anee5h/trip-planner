@@ -48,10 +48,9 @@ describe("KAI-99 E2E shard manifest guard", () => {
 
   it("fails when a bin lists a spec that does not exist", () => {
     const guardSource = fs.readFileSync(GUARD, "utf8");
-    const patched = guardSource.replace(
-      '1: ["kai-89-data-safety"],',
-      '1: ["kai-89-data-safety", "kai-zz-ghost"],',
-    );
+    const patched = guardSource
+      .replace(/(const WEIGHTS = \{)/, '$1\n  "kai-zz-ghost": 1,')
+      .replace(/(const BINS = \{\s*1:\s*\[)/, '$1"kai-zz-ghost", ');
     const tmpGuard = path.join(
       process.cwd(),
       "scripts",
@@ -72,7 +71,9 @@ describe("KAI-99 E2E shard manifest guard", () => {
         }
       })();
       expect(result.ok).toBe(false);
-      expect(result.out).toContain("kai-zz-ghost");
+      expect(result.out).toContain(
+        "bin 1: manifest lists kai-zz-ghost but no such spec exists",
+      );
     } finally {
       fs.rmSync(tmpGuard, { force: true });
     }

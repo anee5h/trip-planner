@@ -11,7 +11,10 @@
  *     ZIP's decompressed text is scanned with the same rule).
  */
 import { describe, it, expect } from "vitest";
-import { scanText } from "../check-allure-privacy.mjs";
+import {
+  sanitizeLocalViteSourceEtags,
+  scanText,
+} from "../check-allure-privacy.mjs";
 
 // A realistic Playwright trace-source filename: src@<40 hex>.txt
 const TRACE_SRC = `src@${"a".repeat(40)}.txt`;
@@ -53,8 +56,43 @@ describe("check-allure-privacy Playwright trace-source exclusion", () => {
   });
 
   it("still flags an api-key-shaped secret", () => {
-    const findings = scanText(`token=sk${"A".repeat(24)}`);
+    const candidate = `sk${"A".repeat(24)}`;
+    const findings = scanText(`token=${candidate}`);
     expect(findings.some((f) => f.startsWith("api-key-ish"))).toBe(true);
+    expect(JSON.stringify(findings)).not.toContain(candidate);
+  });
+
+  it("ignores only ETags from local Vite JavaScript source responses", () => {
+    const candidate = `sk${"B".repeat(24)}`;
+    const event = {
+      type: "resource-snapshot",
+      snapshot: {
+        request: {
+          method: "GET",
+          url: "http://127.0.0.1:4173/src/shared/utils/chunkLoadRecovery.ts",
+          headers: [{ name: "If-None-Match", value: candidate }],
+        },
+        response: {
+          headers: [
+            { name: "Content-Type", value: "text/javascript; charset=utf-8" },
+            { name: "Etag", value: candidate },
+          ],
+        },
+      },
+    };
+
+    const localViteText = sanitizeLocalViteSourceEtags(JSON.stringify(event));
+    expect(scanText(localViteText)).toEqual([]);
+
+    // The same key-like value from an external response remains detectable.
+    event.snapshot.request.url =
+      "https://cdn.example.com/src/shared/utils/chunkLoadRecovery.ts";
+    const externalText = sanitizeLocalViteSourceEtags(JSON.stringify(event));
+    const findings = scanText(externalText);
+    expect(findings.some((finding) => finding.startsWith("api-key-ish"))).toBe(
+      true,
+    );
+    expect(JSON.stringify(findings)).not.toContain(candidate);
   });
 
   it("still flags a private key block", () => {

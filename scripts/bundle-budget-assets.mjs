@@ -1,12 +1,10 @@
 const LOCAL_ASSET_REFERENCE = /^\/?assets\//;
-const GOOGLE_TAG_REFERENCE = "https://www.googletagmanager.com/";
 
 /**
  * Return only local Vite asset references from the document shell.
  *
- * The HTML shell also contains the legitimate non-bundle Google tag loader.
- * It is deliberately excluded from the Vite bundle graph; unexpected local
- * references still fail closed.
+ * External scripts are rejected. The consent-gated Google tag is injected
+ * by the application bundle only after a stored grant.
  */
 export function readAssetsIndex(html) {
   const urls = [];
@@ -14,10 +12,6 @@ export function readAssetsIndex(html) {
   const addAssetReference = (reference) => {
     if (LOCAL_ASSET_REFERENCE.test(reference)) {
       if (!urls.includes(reference)) urls.push(reference);
-      return;
-    }
-
-    if (reference.startsWith(GOOGLE_TAG_REFERENCE)) {
       return;
     }
 

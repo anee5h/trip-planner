@@ -3,6 +3,7 @@
 // in the shape qa/kai-306/follow-up-ledger.json expects. Objects are descended;
 // arrays and scalars are replaced whole. Usage:
 //   node scripts/audit/kai-306-follow-up-diff.mjs <before.json> <after.json> <id,id,...>
+//   node scripts/audit/kai-306-follow-up-diff.mjs --maintenance <before.json> <after.json> <id,id,...> [--reverts <entry-id>]
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { isDeepStrictEqual } from "node:util";
@@ -63,6 +64,11 @@ export function diffPaths(before, after, prefix = []) {
 export function diffCatalogues(beforeRows, afterRows, ids) {
   const afterById = new Map(afterRows.map((row) => [row.id, row]));
   const beforeById = new Map(beforeRows.map((row) => [row.id, row]));
+  for (const id of ids) {
+    if (!beforeById.has(id) || !afterById.has(id)) {
+      throw new Error(`Requested ID must exist in both snapshots: ${id}`);
+    }
+  }
   const changedOutsideIds = afterRows
     .filter((row) => !ids.includes(row.id))
     .filter((row) => !isDeepStrictEqual(row, beforeById.get(row.id)))
@@ -77,20 +83,44 @@ export function diffCatalogues(beforeRows, afterRows, ids) {
 }
 
 if (process.argv[1]?.endsWith("kai-306-follow-up-diff.mjs")) {
-  const [beforeFile, afterFile, idList] = process.argv.slice(2);
+  const args = process.argv.slice(2);
+  const maintenance = args[0] === "--maintenance";
+  const offset = maintenance ? 1 : 0;
+  const [beforeFile, afterFile, idList, ...options] = args.slice(offset);
+  if (!beforeFile || !afterFile || !idList) {
+    throw new Error(
+      "Usage: kai-306-follow-up-diff.mjs [--maintenance] <before.json> <after.json> <id,id,...> [--reverts <entry-id>]",
+    );
+  }
+  let reverts;
+  for (let index = 0; index < options.length; index += 1) {
+    if (options[index] !== "--reverts" || !options[index + 1] || reverts) {
+      throw new Error("Expected at most one --reverts <entry-id> option");
+    }
+    reverts = options[index + 1];
+    index += 1;
+  }
+  if (reverts && !maintenance) {
+    throw new Error("--reverts is only valid with --maintenance");
+  }
   const read = (file) => JSON.parse(readFileSync(file, "utf8"));
-  const ids = idList.split(",");
+  const ids = idList.split(",").map((id) => id.trim());
+  if (ids.some((id) => !id) || new Set(ids).size !== ids.length) {
+    throw new Error("Requested IDs must be non-empty and unique");
+  }
   const hash = (file) =>
     createHash("sha256").update(readFileSync(file)).digest("hex");
-  console.log(
-    JSON.stringify(
-      {
-        beforeCanonicalSha256: hash(beforeFile),
-        afterCanonicalSha256: hash(afterFile),
-        records: diffCatalogues(read(beforeFile), read(afterFile), ids),
-      },
-      null,
-      2,
-    ),
-  );
+  const beforeCanonicalSha256 = hash(beforeFile);
+  const afterCanonicalSha256 = hash(afterFile);
+  const records = diffCatalogues(read(beforeFile), read(afterFile), ids);
+  const result = maintenance
+    ? {
+        kind: "catalogue-maintenance",
+        ...(reverts ? { reverts } : {}),
+        beforeCanonicalSha256,
+        afterCanonicalSha256,
+        records,
+      }
+    : { beforeCanonicalSha256, afterCanonicalSha256, records };
+  console.log(JSON.stringify(result, null, 2));
 }

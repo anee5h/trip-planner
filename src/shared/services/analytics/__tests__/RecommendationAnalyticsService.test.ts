@@ -1,10 +1,37 @@
-import { beforeEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { recommendationAnalytics } from "../RecommendationAnalyticsService";
 import { ANALYTICS_SCHEMA_VERSION } from "../RecommendationAnalyticsTypes";
+import { hasAnalyticsConsent, setAnalyticsConsent } from "../AnalyticsConsent";
 
 describe("RecommendationAnalyticsService Unit Tests", () => {
   beforeEach(() => {
+    setAnalyticsConsent("granted");
     recommendationAnalytics.resetForTesting();
+  });
+
+  afterEach(() => {
+    delete (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
+  });
+
+  it("does not collect, store, or send events without analytics consent", () => {
+    const gtag = vi.fn();
+    (window as Window & { gtag?: (...args: unknown[]) => void }).gtag = gtag;
+    setAnalyticsConsent("denied");
+    const localStorageWrite = vi.spyOn(window.localStorage, "setItem");
+    const sessionStorageWrite = vi.spyOn(window.sessionStorage, "setItem");
+
+    expect(recommendationAnalytics.trackFeedback("hakone", true)).toBe(false);
+    expect(
+      recommendationAnalytics.trackSignupCtaImpression("header", "en"),
+    ).toBe(false);
+    recommendationAnalytics.markPendingSignup("email", "auth_modal");
+
+    expect(recommendationAnalytics.getQueue()).toHaveLength(0);
+    expect(gtag).not.toHaveBeenCalled();
+    expect(localStorageWrite).not.toHaveBeenCalled();
+    expect(sessionStorageWrite).not.toHaveBeenCalled();
+    localStorageWrite.mockRestore();
+    sessionStorageWrite.mockRestore();
   });
 
   it("should record recommendation feedback event with schema version 1.0", () => {
@@ -47,12 +74,25 @@ describe("RecommendationAnalyticsService Unit Tests", () => {
   });
 
   it("should respect opt-out preference", () => {
-    recommendationAnalytics.setOptOut(true);
-    expect(recommendationAnalytics.getOptOut()).toBe(true);
+    setAnalyticsConsent("denied");
+    expect(hasAnalyticsConsent()).toBe(false);
 
     const emitted = recommendationAnalytics.trackFeedback("hakone", true);
     expect(emitted).toBe(false);
     expect(recommendationAnalytics.getQueue().length).toBe(0);
+  });
+
+  it("uses the explicit grant even when a browser has a legacy opt-out", () => {
+    const legacyKey = "tabimap_analytics_opt_out";
+    window.localStorage.setItem(legacyKey, "true");
+    try {
+      setAnalyticsConsent("denied");
+      expect(recommendationAnalytics.trackFeedback("hakone", true)).toBe(false);
+      setAnalyticsConsent("granted");
+      expect(recommendationAnalytics.trackFeedback("hakone", true)).toBe(true);
+    } finally {
+      window.localStorage.removeItem(legacyKey);
+    }
   });
 
   it("records the signup conversion funnel with stable safe dimensions", () => {

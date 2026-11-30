@@ -30,6 +30,26 @@ const REQUEST_TIMEOUT_MS = 15_000;
 
 export const FUNCTION_404_ROUTE = "/destinations/this-path-does-not-exist-xyz";
 export const STATIC_404_ROUTE = "/this-path-does-not-exist-xyz";
+export const DATA_CACHE_ROUTE = "/data/destinations-index.lite.json";
+
+/** The Pages data cache must revalidate rather than pin a fixed-name file. */
+export function hasRevalidatedDataCacheControl(value) {
+  return (
+    typeof value === "string" &&
+    /\bmax-age=\d+\b/i.test(value) &&
+    !/\bimmutable\b/i.test(value)
+  );
+}
+
+/** Only assert the new cache rule after a pinned deployment is live. */
+export function shouldEnforceDataCacheControl(
+  expectedDeploymentSha,
+  deployedCommitSha,
+) {
+  return Boolean(
+    expectedDeploymentSha && expectedDeploymentSha === deployedCommitSha,
+  );
+}
 
 /**
  * Must stay byte-identical (modulo whitespace) to the policy served by
@@ -230,9 +250,26 @@ async function check() {
     "/ja/",
     "/settings",
     deployment.asset,
+    DATA_CACHE_ROUTE,
   ];
+  let dataFile;
   for (const route of routes) {
-    await checkRoute(route);
+    const result = await checkRoute(route);
+    if (route === DATA_CACHE_ROUTE) dataFile = result;
+  }
+
+  if (
+    shouldEnforceDataCacheControl(EXPECTED_DEPLOYMENT_SHA, deployment.commitSha)
+  ) {
+    const cacheControl = dataFile.headers.get("cache-control");
+    assert(
+      hasRevalidatedDataCacheControl(cacheControl),
+      `${DATA_CACHE_ROUTE}: Cache-Control has max-age and no immutable (got ${cacheControl ?? "MISSING"})`,
+    );
+  } else {
+    console.log(
+      `ℹ️ skipped ${DATA_CACHE_ROUTE} cache-policy assertion until EXPECTED_DEPLOYMENT_SHA pins the deployed build`,
+    );
   }
 
   // Function-owned destination 404s carry the HTTP noindex contract. This is

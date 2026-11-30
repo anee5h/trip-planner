@@ -1,5 +1,6 @@
 import { beforeEach, describe, expect, it } from "vitest";
 import { recommendationAnalytics } from "../RecommendationAnalyticsService";
+import { hasAnalyticsConsent, setAnalyticsConsent } from "../AnalyticsConsent";
 import {
   MockTelemetrySink,
   telemetryPipeline,
@@ -9,6 +10,7 @@ describe("RecommendationTelemetryPipeline Unit Tests", () => {
   let mockSink: MockTelemetrySink;
 
   beforeEach(() => {
+    setAnalyticsConsent("granted");
     mockSink = new MockTelemetrySink();
     telemetryPipeline.setSink(mockSink);
     telemetryPipeline.setBackoffDelays([1, 2, 3]);
@@ -53,11 +55,11 @@ describe("RecommendationTelemetryPipeline Unit Tests", () => {
       recommendationAnalytics.trackClick(`dest-${i}`, i, 80, "en");
     }
 
-    recommendationAnalytics.setOptOut(true);
+    setAnalyticsConsent("denied");
 
     const metrics = telemetryPipeline.getMetrics();
     expect(metrics.pendingQueueCount).toBe(0);
-    expect(recommendationAnalytics.getOptOut()).toBe(true);
+    expect(hasAnalyticsConsent()).toBe(false);
   });
 
   it("should enforce strict 50KB payload size cap", () => {

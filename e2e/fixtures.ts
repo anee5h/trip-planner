@@ -26,6 +26,16 @@ const FULL_JSON = readFileSync(
 
 export const test = base.extend({
   page: async ({ page }, pg) => {
+    // Most E2E journeys exercise product behavior unrelated to analytics
+    // consent. Seed an explicit accepted choice before application scripts
+    // run; the dedicated KAI-332 spec uses the base Playwright fixture with
+    // an empty storage state to cover the first-visit prompt.
+    await page.addInitScript(() => {
+      const key = "meguruto-analytics-consent";
+      if (localStorage.getItem(key) === null) {
+        localStorage.setItem(key, "granted");
+      }
+    });
     await page.route("**/data/destinations-index.lite.json", async (route) => {
       await route.fulfill({
         status: 200,

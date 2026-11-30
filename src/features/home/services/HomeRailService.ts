@@ -257,7 +257,11 @@ export function getUnder60Destinations(
 ): RankedDestination[] {
   if (getTripNights(context.tripDuration) > 0) return [];
   return limit(
-    sortOriginCandidates(candidates, context, (maxMinutes) => maxMinutes <= 60),
+    sortOriginCandidates(
+      excludeOriginAnchor(candidates, context.homeStationCoords),
+      context,
+      (maxMinutes) => maxMinutes <= 60,
+    ),
     count,
   );
 }
