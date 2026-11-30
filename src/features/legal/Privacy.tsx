@@ -23,6 +23,9 @@ export default function Privacy() {
         <p className="mb-4">
           {t("privacyPolicy.recommendationAnalyticsInformation")}
         </p>
+        <h2 className="mb-4 mt-8 text-xl font-semibold">
+          {t("privacyPolicy.choiceTitle")}
+        </h2>
         <p className="mb-4">
           {t("privacyPolicy.choiceInformation")}{" "}
           <a

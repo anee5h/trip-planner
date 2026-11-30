@@ -74,6 +74,19 @@
     "useInformation": "We use account and trip information to operate the service and provide the features you request. We do not sell personal data.",
     "contact": "For privacy questions, contact info@meguruto.app."
   },
+  "cookiePolicy": {
+    "title": "Cookie Policy",
+    "lastUpdated": "Last updated: November 30, 2026",
+    "intro": "Cookies are small files a website can save in your browser. Meguruto also uses browser storage to remember your preferences.",
+    "useTitle": "How we use cookies and browser storage",
+    "essential": "Essential storage supports features such as account sign-in. We also use browser storage to save preferences such as your theme and your analytics choice.",
+    "analytics": "Google Analytics 4 loads only if you accept analytics. After you accept, it may set cookies to measure page views, navigation, and where visits come from.",
+    "controlsTitle": "Manage your cookie preferences",
+    "controls": "You can withdraw consent at any time under Settings → Data & export. Turning analytics off stops future GA4 events from Meguruto.",
+    "settingsLink": "Open analytics settings",
+    "browserControls": "Use your browser settings to delete cookies already set or block future cookies. Blocking essential storage can affect features such as sign-in.",
+    "contact": "For cookie questions, contact info@meguruto.app."
+  },
   "footer": {
     "tagline": "Discover and plan better trips across Japan."
   },

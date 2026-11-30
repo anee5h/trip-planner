@@ -15,7 +15,6 @@ import {
   subscribeToAnalyticsConsent,
 } from "./AnalyticsConsent";
 
-const OPT_OUT_STORAGE_KEY = "tabimap_analytics_opt_out";
 const SESSION_ID_STORAGE_KEY = "tabimap_analytics_session_id";
 const EVENT_QUEUE_STORAGE_KEY = "tabimap_analytics_event_queue";
 const DEDUP_WINDOW_MS = 2000;
@@ -27,15 +26,8 @@ const SIGNUP_CTA_IMPRESSION_STORAGE_KEY = "meguruto_signup_cta_impression";
 class RecommendationAnalyticsService {
   private eventQueue: AnyRecommendationAnalyticsEvent[] = [];
   private recentEvents: Map<string, number> = new Map();
-  private isOptedOut: boolean = false;
   private sessionId: string = "";
   private initialized: boolean = false;
-  private optOutInitialized: boolean = false;
-
-  constructor() {
-    // Do not create analytics identifiers or restore queued events before
-    // the visitor has granted analytics consent.
-  }
 
   private initSession(): void {
     try {
@@ -54,21 +46,8 @@ class RecommendationAnalyticsService {
     }
   }
 
-  private initOptOut(): void {
-    if (this.optOutInitialized) return;
-    this.optOutInitialized = true;
-    try {
-      if (typeof window !== "undefined" && window.localStorage) {
-        this.isOptedOut = localStorage.getItem(OPT_OUT_STORAGE_KEY) === "true";
-      }
-    } catch {
-      this.isOptedOut = false;
-    }
-  }
-
   private ensureInitialized(): void {
     if (this.initialized || !hasAnalyticsConsent()) return;
-    this.initOptOut();
     this.initSession();
     this.loadQueue();
     this.initialized = true;
@@ -100,26 +79,6 @@ class RecommendationAnalyticsService {
     }
   }
 
-  public getOptOut(): boolean {
-    this.initOptOut();
-    return this.isOptedOut;
-  }
-
-  public setOptOut(optOut: boolean): void {
-    this.isOptedOut = optOut;
-    if (optOut) {
-      telemetryPipeline.purge();
-      this.clearQueue();
-    }
-    try {
-      if (typeof window !== "undefined" && window.localStorage) {
-        localStorage.setItem(OPT_OUT_STORAGE_KEY, String(optOut));
-      }
-    } catch {
-      // Fail silent
-    }
-  }
-
   public getSessionId(): string {
     this.ensureInitialized();
     return this.sessionId;
@@ -138,8 +97,6 @@ class RecommendationAnalyticsService {
     this.recentEvents.clear();
     this.clearQueue();
     telemetryPipeline.purge();
-    this.isOptedOut = false;
-    this.optOutInitialized = true;
     this.clearPendingSignup();
     try {
       window.sessionStorage?.removeItem(SIGNUP_CTA_IMPRESSION_STORAGE_KEY);
@@ -188,10 +145,6 @@ class RecommendationAnalyticsService {
     }
 
     this.ensureInitialized();
-    if (this.isOptedOut) {
-      return false;
-    }
-
     try {
       const destId =
         (event as { destinationId?: string }).destinationId ||
@@ -644,7 +597,7 @@ class RecommendationAnalyticsService {
     }
   }
 
-  public purgeForConsentWithdrawal(): void {
+  public purgeForMissingConsent(): void {
     this.eventQueue = [];
     this.recentEvents.clear();
     this.sessionId = "";
@@ -653,19 +606,26 @@ class RecommendationAnalyticsService {
 
     try {
       window.localStorage?.removeItem(EVENT_QUEUE_STORAGE_KEY);
+    } catch {
+      // Clearing session storage is independent of local storage availability.
+    }
+    try {
       window.sessionStorage?.removeItem(SESSION_ID_STORAGE_KEY);
       window.sessionStorage?.removeItem(SIGNUP_CTA_IMPRESSION_STORAGE_KEY);
       window.sessionStorage?.removeItem(PENDING_SIGNUP_STORAGE_KEY);
     } catch {
-      // Ignore unavailable browser storage during consent withdrawal.
+      // Session storage can also be unavailable.
     }
   }
 }
 
 export const recommendationAnalytics = new RecommendationAnalyticsService();
 
-subscribeToAnalyticsConsent(() => {
-  if (!hasAnalyticsConsent()) {
-    recommendationAnalytics.purgeForConsentWithdrawal();
+function purgeWithoutConsent() {
+  if (typeof window !== "undefined" && !hasAnalyticsConsent()) {
+    recommendationAnalytics.purgeForMissingConsent();
   }
-});
+}
+
+purgeWithoutConsent();
+subscribeToAnalyticsConsent(purgeWithoutConsent);

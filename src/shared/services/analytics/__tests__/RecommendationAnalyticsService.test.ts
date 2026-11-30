@@ -1,7 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { recommendationAnalytics } from "../RecommendationAnalyticsService";
 import { ANALYTICS_SCHEMA_VERSION } from "../RecommendationAnalyticsTypes";
-import { setAnalyticsConsent } from "../AnalyticsConsent";
+import { hasAnalyticsConsent, setAnalyticsConsent } from "../AnalyticsConsent";
 
 describe("RecommendationAnalyticsService Unit Tests", () => {
   beforeEach(() => {
@@ -74,12 +74,25 @@ describe("RecommendationAnalyticsService Unit Tests", () => {
   });
 
   it("should respect opt-out preference", () => {
-    recommendationAnalytics.setOptOut(true);
-    expect(recommendationAnalytics.getOptOut()).toBe(true);
+    setAnalyticsConsent("denied");
+    expect(hasAnalyticsConsent()).toBe(false);
 
     const emitted = recommendationAnalytics.trackFeedback("hakone", true);
     expect(emitted).toBe(false);
     expect(recommendationAnalytics.getQueue().length).toBe(0);
+  });
+
+  it("uses the explicit grant even when a browser has a legacy opt-out", () => {
+    const legacyKey = "tabimap_analytics_opt_out";
+    window.localStorage.setItem(legacyKey, "true");
+    try {
+      setAnalyticsConsent("denied");
+      expect(recommendationAnalytics.trackFeedback("hakone", true)).toBe(false);
+      setAnalyticsConsent("granted");
+      expect(recommendationAnalytics.trackFeedback("hakone", true)).toBe(true);
+    } finally {
+      window.localStorage.removeItem(legacyKey);
+    }
   });
 
   it("records the signup conversion funnel with stable safe dimensions", () => {

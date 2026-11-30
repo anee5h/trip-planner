@@ -114,6 +114,17 @@ describe("consent-gated Google Analytics loader", () => {
       "consent",
       "config",
     ]);
+    targetWindow.gtag?.("event", "signup_started");
+    expect(
+      targetWindow.dataLayer?.map((entry) =>
+        Object.prototype.toString.call(entry),
+      ),
+    ).toEqual([
+      "[object Arguments]",
+      "[object Arguments]",
+      "[object Arguments]",
+      "[object Arguments]",
+    ]);
   });
 
   it("disables the tag and denies further analytics when consent is withdrawn", () => {
@@ -127,15 +138,33 @@ describe("consent-gated Google Analytics loader", () => {
     expect(targetWindow[GA_DISABLE_KEY]).toBe(true);
     expect(document.getElementById(GA_SCRIPT_ID)).not.toBeNull();
     expect(targetWindow.dataLayer?.length).toBe(queuedBeforeWithdrawal + 1);
-    expect(targetWindow.dataLayer?.at(-1)?.slice(0, 2)).toEqual([
-      "consent",
-      "update",
-    ]);
+    expect(
+      Array.from(targetWindow.dataLayer?.at(-1) ?? []).slice(0, 2),
+    ).toEqual(["consent", "update"]);
     expect(targetWindow.dataLayer?.at(-1)?.[2]).toMatchObject({
       analytics_storage: "denied",
       ad_storage: "denied",
       ad_user_data: "denied",
       ad_personalization: "denied",
+    });
+  });
+
+  it("re-enables analytics without configuring a second page view", () => {
+    const targetWindow = makeProductionWindow();
+    stopAnalytics = initializeGoogleAnalytics(targetWindow, document);
+    setAnalyticsConsent("granted");
+    const script = document.getElementById(GA_SCRIPT_ID);
+
+    setAnalyticsConsent("denied");
+    setAnalyticsConsent("granted");
+
+    expect(targetWindow[GA_DISABLE_KEY]).toBe(false);
+    expect(document.getElementById(GA_SCRIPT_ID)).toBe(script);
+    expect(
+      targetWindow.dataLayer?.filter((entry) => entry[0] === "config"),
+    ).toHaveLength(1);
+    expect(targetWindow.dataLayer?.at(-1)?.[2]).toMatchObject({
+      analytics_storage: "granted",
     });
   });
 });

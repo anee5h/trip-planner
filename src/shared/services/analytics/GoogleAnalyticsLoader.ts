@@ -8,7 +8,7 @@ const GOOGLE_TAG_URL = `https://www.googletagmanager.com/gtag/js?id=${MEASUREMEN
 const SCRIPT_ID = "meguruto-google-analytics";
 
 type AnalyticsWindow = Window & {
-  dataLayer?: unknown[][];
+  dataLayer?: IArguments[];
   gtag?: (...args: unknown[]) => void;
   [key: string]: unknown;
 };
@@ -58,6 +58,8 @@ function configureTag(
   targetWindow: AnalyticsWindow,
   targetDocument: Document,
 ): void {
+  if (targetWindow.location.hostname !== "meguruto.app") return;
+
   targetWindow[`ga-disable-${MEASUREMENT_ID}`] = !enabled;
 
   if (!enabled) {
@@ -72,10 +74,19 @@ function configureTag(
     return;
   }
 
+  const scriptInstalled = targetDocument.getElementById(SCRIPT_ID) !== null;
+  if (
+    !scriptInstalled &&
+    shouldSkipInitialPageView(targetWindow, targetDocument)
+  )
+    return;
+
   if (!targetWindow.dataLayer || typeof targetWindow.gtag !== "function") {
     targetWindow.dataLayer = [];
-    targetWindow.gtag = function gtag(...args: unknown[]) {
-      targetWindow.dataLayer?.push(args);
+    targetWindow.gtag = function gtag() {
+      // Google's tag reads Arguments objects from dataLayer.
+      // eslint-disable-next-line prefer-rest-params
+      targetWindow.dataLayer?.push(arguments);
     };
     targetWindow.gtag("js", new Date());
   }
@@ -89,16 +100,8 @@ function configureTag(
     });
   }
 
-  if (
-    targetWindow.location.hostname === "meguruto.app" &&
-    !shouldSkipInitialPageView(targetWindow, targetDocument)
-  ) {
+  if (!scriptInstalled) {
     targetWindow.gtag("config", MEASUREMENT_ID);
-  }
-
-  if (targetWindow.location.hostname !== "meguruto.app") return;
-
-  if (!targetDocument.getElementById(SCRIPT_ID)) {
     const script = targetDocument.createElement("script");
     script.id = SCRIPT_ID;
     script.async = true;
