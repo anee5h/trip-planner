@@ -142,7 +142,7 @@ Additional non-PR or owner-triggered evidence includes [`catalogue-health.yml`](
 
 ### Scheduled production monitor
 
-[production-monitor.yml](../.github/workflows/production-monitor.yml) checks the live app every three hours at minute 17. Its plain-HTTP step checks the homepage, a content-hashed destinations route chunk discovered from the live HTML entry module, the Japanese homepage, and /api/odpt. A read-only GET to /api/odpt returns the documented 405 method_not_allowed, so that response is treated as healthy without spending an ODPT provider request. The browser step runs the English guest recommendation and day-plan path in desktop and mobile Chromium, stops at the save button, then opens one Japanese destination. It uses an empty browser context, blocks external analytics and any non-read request, and does not mock the weather provider. If the first dynamic recommendation lacks enough nearby places to build an itinerary, it records that catalogue finding and uses the release-smoke destination `shinjuku-city` for the plan-generation check.
+[production-monitor.yml](../.github/workflows/production-monitor.yml) checks the live app once a day at 00:17 JST (15:17 UTC). Its plain-HTTP step checks the homepage, a content-hashed destinations route chunk discovered from the live HTML entry module, the Japanese homepage, and /api/odpt. A read-only GET to /api/odpt returns the documented 405 method_not_allowed, so that response is treated as healthy without spending an ODPT provider request. The browser step runs the English guest recommendation and day-plan path in desktop and mobile Chromium, stops at the save button, then opens one Japanese destination. It uses an empty browser context, blocks external analytics and any non-read request, and does not mock the weather provider. If the first dynamic recommendation lacks enough nearby places to build an itinerary, it records that catalogue finding and uses the release-smoke destination `shinjuku-city` for the plan-generation check.
 
 Each HTTP request has one retry. A Cloudflare challenge on the custom domain triggers the same HTTP and Chromium checks on `PRODUCTION_FALLBACK_BASE_URL` (default `https://tabimap-cld.pages.dev`, the Pages production alias also used by the daily security smoke).
 
@@ -171,7 +171,7 @@ Then run the browser journey in another terminal:
 PRODUCTION_BASE_URL=http://127.0.0.1:4173 npx playwright test --config=playwright.production.config.ts
 ~~~
 
-To silence scheduled runs, disable Production monitor from the repository Actions page. Remove the optional BETTERSTACK_HEARTBEAT_URL secret to stop heartbeat pings. With no secret, the workflow skips heartbeat pings and creates no Better Stack monitors.
+To silence scheduled runs, disable Production monitor from the repository Actions page. If you configure the optional Better Stack heartbeat, use a 24-hour interval with a grace period for GitHub Actions scheduling delays. Remove the optional BETTERSTACK_HEARTBEAT_URL secret to stop heartbeat pings. With no secret, the workflow skips heartbeat pings and creates no Better Stack monitors.
 
 ## 6. Security, privacy, and public artifacts
 
