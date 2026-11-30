@@ -11,6 +11,7 @@ import { pathToFileURL } from "node:url";
 import {
   decideIssueAction,
   redactMonitorErrorLine,
+  shouldManageMonitorIssue,
 } from "./production-monitor-logic.mjs";
 
 const ISSUE_TITLE = "Production monitor failing";
@@ -136,14 +137,12 @@ function ensureIssueHasLabel(repository, issueNumber) {
 
 function run() {
   const result = process.env.PRODUCTION_MONITOR_RESULT;
-  if (result === "cancelled" || result === "inconclusive") {
+  const failedStep = process.env.PRODUCTION_MONITOR_FAILED_STEP;
+  if (!shouldManageMonitorIssue(result, failedStep)) {
     console.log(
       "No production issue action for " + result + " monitor result.",
     );
     return;
-  }
-  if (result !== "success" && result !== "failure") {
-    throw new Error("PRODUCTION_MONITOR_RESULT must be success or failure");
   }
 
   const repository = process.env.GITHUB_REPOSITORY;
@@ -157,6 +156,7 @@ function run() {
   ]);
   const decision = decideIssueAction({
     result,
+    failedStep,
     issues: Array.isArray(issues) ? issues.flat() : [],
   });
   const runUrl =
@@ -174,7 +174,10 @@ function run() {
   if (decision.action === "create" || decision.action === "update") {
     const body = makeFailureBody({
       runUrl,
-      failedStep: process.env.PRODUCTION_MONITOR_FAILED_STEP ?? "monitor",
+      failedStep:
+        failedStep === "http"
+          ? "Production HTTP checks"
+          : "Production Playwright journey",
       logPath: process.env.PRODUCTION_MONITOR_LOG,
     });
     if (decision.action === "create") {

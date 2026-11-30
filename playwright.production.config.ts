@@ -4,6 +4,7 @@ const monitorSuffix =
   " meguruto-monitor/1.0 (+https://github.com/anee5h/trip-planner)";
 const productionBaseUrl =
   process.env.PRODUCTION_BASE_URL ?? "https://meguruto.app";
+const monitorReport = process.env.PRODUCTION_MONITOR_BROWSER_REPORT;
 
 export default defineConfig({
   testDir: "./e2e-prod",
@@ -14,7 +15,9 @@ export default defineConfig({
     timeout: 12_000,
   },
   retries: process.env.CI ? 1 : 0,
-  reporter: [["list"], ["github"]],
+  reporter: monitorReport
+    ? [["list"], ["github"], ["json", { outputFile: monitorReport }]]
+    : [["list"], ["github"]],
   use: {
     baseURL: productionBaseUrl,
     locale: "en-US",
