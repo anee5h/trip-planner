@@ -36,7 +36,12 @@ function apiJson(args) {
   return output ? JSON.parse(output) : null;
 }
 
-function ensureIssueLabel(repository) {
+function ensureIssueLabel(
+  repository,
+  labelName = ISSUE_LABEL,
+  color = "d4c5f9",
+  description = "Automated production golden-path monitor",
+) {
   const labels = apiJson([
     "repos/" + repository + "/labels?per_page=100",
     "--paginate",
@@ -44,7 +49,7 @@ function ensureIssueLabel(repository) {
   ]);
   if (
     Array.isArray(labels) &&
-    labels.flat().some((label) => label.name?.toLowerCase() === ISSUE_LABEL)
+    labels.flat().some((label) => label.name?.toLowerCase() === labelName)
   ) {
     return;
   }
@@ -55,11 +60,11 @@ function ensureIssueLabel(repository) {
       "POST",
       "repos/" + repository + "/labels",
       "--field",
-      "name=" + ISSUE_LABEL,
+      "name=" + labelName,
       "--field",
-      "color=d4c5f9",
+      "color=" + color,
       "--field",
-      "description=Automated production golden-path monitor",
+      "description=" + description,
     ]);
   } catch (error) {
     // A concurrent run may have created the label after our initial listing.
@@ -70,9 +75,7 @@ function ensureIssueLabel(repository) {
     ]);
     if (
       !Array.isArray(refreshed) ||
-      !refreshed
-        .flat()
-        .some((label) => label.name?.toLowerCase() === ISSUE_LABEL)
+      !refreshed.flat().some((label) => label.name?.toLowerCase() === labelName)
     ) {
       throw error;
     }
@@ -240,4 +243,10 @@ if (invokedAsScript) {
   }
 }
 
-export { makeFailureBody, makeRecoveryBody, readRecentErrorLines };
+export {
+  apiJson,
+  ensureIssueLabel,
+  makeFailureBody,
+  makeRecoveryBody,
+  readRecentErrorLines,
+};

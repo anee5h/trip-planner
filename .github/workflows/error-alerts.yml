@@ -1,0 +1,97 @@
+name: Error alerts
+
+# KAI-350: production error digest and alerts from public.error_events.
+# Uses the read-only error_alerts_reader Postgres role (secret
+# ERROR_ALERTS_DATABASE_URL). Never the service-role key. With the secret
+# absent the job ends green with a "not configured" notice and opens no issue.
+
+on:
+  schedule:
+    # Daily digest at 08:47 JST (23:47 UTC), offset from the production monitor.
+    - cron: "47 23 * * *"
+    # Hourly immediate-alert check (last hour only). The job is a few seconds
+    # of work: no npm install, no browser.
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "daily = 24 h digest and recovery counting; hourly = last-hour alert check"
+        type: choice
+        options:
+          - daily
+          - hourly
+        default: daily
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: error-alerts
+  cancel-in-progress: false
+
+jobs:
+  error-alerts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      ERROR_ALERTS_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || (github.event.schedule == '47 23 * * *' && 'daily' || 'hourly') }}
+    steps:
+      - name: Checkout scripts only
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+          sparse-checkout-cone-mode: true
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Query errors and evaluate alert rules
+        id: digest
+        env:
+          ERROR_ALERTS_DATABASE_URL: ${{ secrets.ERROR_ALERTS_DATABASE_URL }}
+        run: |
+          code=0
+          node scripts/error-alerts.mjs || code=$?
+          # Exit 3 means "not configured": stay green, the script already
+          # wrote a notice and a summary line.
+          if [ "$code" -eq 3 ]; then exit 0; fi
+          exit "$code"
+
+      - name: Check optional heartbeat configuration
+        id: heartbeat_config
+        if: always()
+        env:
+          BETTERSTACK_ERROR_ALERTS_HEARTBEAT_URL: ${{ secrets.BETTERSTACK_ERROR_ALERTS_HEARTBEAT_URL }}
+        run: |
+          if [ -n "$BETTERSTACK_ERROR_ALERTS_HEARTBEAT_URL" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Send successful heartbeat
+        if: success() && env.ERROR_ALERTS_MODE == 'daily' && (steps.digest.outputs.result == 'ok' || steps.digest.outputs.result == 'alert') && steps.heartbeat_config.outputs.enabled == 'true'
+        env:
+          BETTERSTACK_ERROR_ALERTS_HEARTBEAT_URL: ${{ secrets.BETTERSTACK_ERROR_ALERTS_HEARTBEAT_URL }}
+        run: |
+          curl --fail --silent --show-error --max-time 10 \
+            --user-agent "meguruto-error-alerts/1.0 (+https://github.com/anee5h/trip-planner)" \
+            "$BETTERSTACK_ERROR_ALERTS_HEARTBEAT_URL"
+
+      - name: Send failed heartbeat
+        if: failure() && env.ERROR_ALERTS_MODE == 'daily' && steps.digest.outputs.result == 'failure' && steps.heartbeat_config.outputs.enabled == 'true'
+        env:
+          BETTERSTACK_ERROR_ALERTS_HEARTBEAT_URL: ${{ secrets.BETTERSTACK_ERROR_ALERTS_HEARTBEAT_URL }}
+        run: |
+          curl --fail --silent --show-error --max-time 10 \
+            --user-agent "meguruto-error-alerts/1.0 (+https://github.com/anee5h/trip-planner)" \
+            "${BETTERSTACK_ERROR_ALERTS_HEARTBEAT_URL%/}/fail"
+
+      - name: Open, update, or close error-alert issue
+        if: "!cancelled() && (steps.digest.outputs.result == 'ok' || steps.digest.outputs.result == 'alert')"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/error-alerts-issues.mjs
