@@ -15,8 +15,9 @@ export default defineConfig({
     timeout: 12_000,
   },
   retries: process.env.CI ? 1 : 0,
+  // The monitor emits the final GitHub annotation after checking the alias.
   reporter: monitorReport
-    ? [["list"], ["github"], ["json", { outputFile: monitorReport }]]
+    ? [["list"], ["json", { outputFile: monitorReport }]]
     : [["list"], ["github"]],
   use: {
     baseURL: productionBaseUrl,

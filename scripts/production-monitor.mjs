@@ -137,11 +137,16 @@ const resultDescription = {
   degraded:
     "Custom domain challenged; Pages alias HTTP and Chromium checks passed.",
   inconclusive: "Custom domain and Pages alias were both challenged.",
-  failure: "Production monitor checks failed.",
 };
 
 function reportResult({ result, failedStep, custom, alias }) {
-  const description = resultDescription[result];
+  const description =
+    result === "failure"
+      ? (alias ? "Pages alias" : "Custom-domain") +
+        (failedStep === "http"
+          ? " HTTP checks failed."
+          : " Chromium checks failed.")
+      : resultDescription[result];
   const diagnostics = [
     ...(custom.challenges ?? []).map((message) => "Custom: " + message),
     ...(alias?.challenges ?? []).map((message) => "Alias: " + message),
