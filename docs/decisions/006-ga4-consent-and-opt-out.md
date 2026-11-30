@@ -5,7 +5,9 @@
 
 ## Context
 
-Meguruto's production HTML previously requested the GA4 script on every page load. The product also sends a limited set of signup events to GA4 and keeps an internal recommendation analytics queue. The future analytics direction is vendor-neutral; GA4 is the only currently installed external analytics provider, and PostHog work is tracked separately.
+Meguruto's production HTML previously requested the GA4 script on every page load. The product also sends a limited set of signup events to GA4 and keeps an internal recommendation analytics queue. This decision covers GA4 and the recommendation queue. PostHog work is tracked separately.
+
+The public English and Japanese homepages also serve the Cloudflare Web Analytics performance beacon. It can load before a visitor chooses whether to enable GA4. Cloudflare documents that its [performance beacon](https://developers.cloudflare.com/speed/observatory/rum-beacon/) does not access cookies or browser storage. The Privacy Policy discloses it separately.
 
 ## Options considered
 
@@ -19,7 +21,7 @@ Use **opt-in**. Unknown, corrupt, or inaccessible consent state means no analyti
 
 The browser stores an explicit `granted` or `denied` choice under `meguruto-analytics-consent`. The non-modal banner presents Accept and Decline with equal visual weight. Settings provides an immediate switch to review or withdraw the choice. GA4's script and configuration are created only after a stored grant. Withdrawal sets `ga-disable-G-5QKWZM9190`, sends denied Consent Mode v2 updates to the already-loaded tag, and blocks further calls from Meguruto. Advertising storage and personalization signals remain denied. No GA4 event types were added.
 
-The existing recommendation analytics service also no-ops until consent is granted. On withdrawal it purges queued analytics events and stored analytics identifiers. Account and trip functions continue to work independently of analytics.
+The existing recommendation analytics service also no-ops until consent is granted. It purges queued analytics events and app analytics identifiers on startup without consent and when consent is withdrawn. The new consent choice replaces the previous recommendation-only setting. An explicit grant enables recommendation analytics even if the browser still holds the old opt-out value. Account and trip functions continue to work independently of analytics.
 
 ## APPI and GDPR considerations — not legal advice
 
@@ -36,6 +38,6 @@ The owner may choose opt-out after reviewing the served jurisdictions, Google An
 ## Related work
 
 - [KAI-253 — Decide GA4 consent and opt-out requirements](https://linear.app/kaihatsu-studio/issue/KAI-253/decide-ga4-consent-and-opt-out-requirements-for-meguruto)
-- [KAI-332 — GA4 consent and opt-out](https://linear.app/kaihatsu-studio/issue/KAI-332)
-- [KAI-400 — PostHog analytics direction](https://linear.app/kaihatsu-studio/issue/KAI-400)
-- [KAI-401 — PostHog analytics follow-up](https://linear.app/kaihatsu-studio/issue/KAI-401)
+- [KAI-332 — Decide and ship GA4 consent and opt-out](https://app.notion.com/p/424184241fac81f39e24daa3f922f104?pvs=204)
+- [KAI-400 — Add PostHog product analytics, funnels and retention](https://app.notion.com/p/424184241fac813b8cfdcad6d7206d1f?pvs=204)
+- [KAI-401 — Gate analytics on consent and update the APPI privacy notice](https://app.notion.com/p/424184241fac81d2adadf932e6773c79?pvs=204)

@@ -70,6 +70,8 @@
     "choiceInformation": "The site stores your accept or decline choice in this browser so it can remember your preference. If you have not made a choice, or decline, GA4 does not load. GA4 data retention is controlled by the Google Analytics property and is not configured in this client code.",
     "withdrawInformation": "You can change your choice at any time in Settings under Data & export by switching Google Analytics 4 off. The change applies immediately and stops future GA4 events from this site. It does not recall information already sent to Google or guarantee removal of Google cookies already set.",
     "googlePrivacyLink": "Google Privacy Policy",
+    "performanceTitle": "Site performance monitoring",
+    "performanceInformation": "Cloudflare Web Analytics measures page performance separately from Google Analytics. Its performance beacon can load before you make a GA4 choice and uses browser timing information without cookies or browser storage.",
     "useTitle": "How we use your information",
     "useInformation": "We use account and trip information to operate the service and provide the features you request. We do not sell personal data.",
     "contact": "For privacy questions, contact info@meguruto.app."
