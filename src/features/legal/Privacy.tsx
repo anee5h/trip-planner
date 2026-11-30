@@ -1,48 +1,55 @@
+import { useTranslation } from "react-i18next";
+
 export default function Privacy() {
+  const { t } = useTranslation();
+
   return (
-    <div className="container mx-auto px-4 py-12 max-w-3xl">
-      <h1 className="text-3xl font-bold mb-6">Privacy Policy</h1>
+    <div className="container mx-auto max-w-3xl px-4 py-12">
+      <h1 className="mb-6 text-3xl font-bold">{t("privacyPolicy.title")}</h1>
       <div className="prose dark:prose-invert">
-        <p className="mb-4">Last updated: August 28, 2026</p>
-        <p className="mb-4">
-          At Meguruto, we take your privacy seriously. This Privacy Policy
-          explains how we collect, use, and protect your personal information.
-        </p>
+        <p className="mb-4">{t("privacyPolicy.lastUpdated")}</p>
+        <p className="mb-4">{t("privacyPolicy.intro")}</p>
 
-        <h2 className="text-xl font-semibold mt-8 mb-4">
-          Information We Collect
+        <h2 className="mb-4 mt-8 text-xl font-semibold">
+          {t("privacyPolicy.informationTitle")}
+        </h2>
+        <p className="mb-4">{t("privacyPolicy.accountInformation")}</p>
+        <p className="mb-4">{t("privacyPolicy.usageInformation")}</p>
+
+        <h2 className="mb-4 mt-8 text-xl font-semibold">
+          {t("privacyPolicy.analyticsTitle")}
+        </h2>
+        <p className="mb-4">{t("privacyPolicy.analyticsInformation")}</p>
+        <p className="mb-4">
+          {t("privacyPolicy.recommendationAnalyticsInformation")}
+        </p>
+        <h2 className="mb-4 mt-8 text-xl font-semibold">
+          {t("privacyPolicy.choiceTitle")}
         </h2>
         <p className="mb-4">
-          - <strong>Account Information:</strong> When you sign up, we collect
-          your email address and profile details through our authentication
-          provider (Supabase).
-          <br />- <strong>Usage Data:</strong> We store your saved trips,
-          favorite destinations, and application preferences to provide a
-          personalized experience.
-          <br />- <strong>Analytics Data:</strong> We use Google Analytics 4,
-          provided by Google, on the production site to understand page views,
-          navigation, and acquisition sources. It may collect page URLs,
-          referring URLs, browser/device information, and approximate location
-          through cookies and similar technologies. Meguruto does not send
-          account names or email addresses to Google Analytics.
+          {t("privacyPolicy.choiceInformation")}{" "}
+          <a
+            className="underline underline-offset-2"
+            href="https://policies.google.com/privacy"
+            rel="noreferrer"
+            target="_blank"
+          >
+            {t("privacyPolicy.googlePrivacyLink")}
+          </a>
+          .
         </p>
+        <p className="mb-4">{t("privacyPolicy.withdrawInformation")}</p>
 
-        <h2 className="text-xl font-semibold mt-8 mb-4">
-          How We Use Your Information
+        <h2 className="mb-4 mt-8 text-xl font-semibold">
+          {t("privacyPolicy.performanceTitle")}
         </h2>
-        <p className="mb-4">
-          We use the information we collect to operate, maintain, and improve
-          our services, as well as to personalize your trip planning experience.
-        </p>
+        <p className="mb-4">{t("privacyPolicy.performanceInformation")}</p>
 
-        <h2 className="text-xl font-semibold mt-8 mb-4">Data Protection</h2>
-        <p className="mb-4">
-          Your data is stored securely using industry-standard encryption. We do
-          not sell your personal data to third parties.
-        </p>
-        <p className="mb-4">
-          For privacy questions, contact info@meguruto.app.
-        </p>
+        <h2 className="mb-4 mt-8 text-xl font-semibold">
+          {t("privacyPolicy.useTitle")}
+        </h2>
+        <p className="mb-4">{t("privacyPolicy.useInformation")}</p>
+        <p className="mb-4">{t("privacyPolicy.contact")}</p>
       </div>
     </div>
   );

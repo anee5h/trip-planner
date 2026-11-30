@@ -102,14 +102,15 @@ function assertGa4DocumentShell(result, label) {
   const loaderCount = result.body.split(GA4_URL).length - 1;
   const inlineInitializerCount = [
     ...result.body.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi),
-  ].filter(([, body]) =>
-    body?.includes("window.dataLayer = window.dataLayer || [];"),
-  ).length;
+  ].filter(([, body]) => /(?:dataLayer|\bgtag\s*\()/.test(body ?? "")).length;
+  const staticHostCount =
+    result.body.split("https://www.googletagmanager.com").length - 1;
   assert(
-    loaderCount === 1 &&
-      inlineInitializerCount === 1 &&
+    loaderCount === 0 &&
+      staticHostCount === 0 &&
+      inlineInitializerCount === 0 &&
       !result.body.includes("/ga4-init.js"),
-    `${label} contains one static GA4 loader and one inline initializer (got ${loaderCount}/${inlineInitializerCount})`,
+    `${label} contains no GA4 loader or initializer before consent (got ${loaderCount}/${staticHostCount}/${inlineInitializerCount})`,
   );
 }
 

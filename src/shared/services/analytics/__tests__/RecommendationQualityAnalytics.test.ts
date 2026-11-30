@@ -1,9 +1,11 @@
 import { beforeEach, describe, expect, it } from "vitest";
 import { recommendationAnalytics } from "../RecommendationAnalyticsService";
 import { computeQualityMetrics } from "../RecommendationQualityAnalytics";
+import { setAnalyticsConsent } from "../AnalyticsConsent";
 
 describe("RecommendationQualityAnalytics Unit Tests", () => {
   beforeEach(() => {
+    setAnalyticsConsent("granted");
     recommendationAnalytics.resetForTesting();
   });
 

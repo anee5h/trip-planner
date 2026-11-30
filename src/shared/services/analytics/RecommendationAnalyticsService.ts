@@ -10,8 +10,11 @@ import type {
   DeviceClass,
 } from "./RecommendationAnalyticsTypes";
 import { telemetryPipeline } from "./RecommendationTelemetryPipeline";
+import {
+  hasAnalyticsConsent,
+  subscribeToAnalyticsConsent,
+} from "./AnalyticsConsent";
 
-const OPT_OUT_STORAGE_KEY = "tabimap_analytics_opt_out";
 const SESSION_ID_STORAGE_KEY = "tabimap_analytics_session_id";
 const EVENT_QUEUE_STORAGE_KEY = "tabimap_analytics_event_queue";
 const DEDUP_WINDOW_MS = 2000;
@@ -23,14 +26,8 @@ const SIGNUP_CTA_IMPRESSION_STORAGE_KEY = "meguruto_signup_cta_impression";
 class RecommendationAnalyticsService {
   private eventQueue: AnyRecommendationAnalyticsEvent[] = [];
   private recentEvents: Map<string, number> = new Map();
-  private isOptedOut: boolean = false;
   private sessionId: string = "";
-
-  constructor() {
-    this.initSession();
-    this.initOptOut();
-    this.loadQueue();
-  }
+  private initialized: boolean = false;
 
   private initSession(): void {
     try {
@@ -49,14 +46,11 @@ class RecommendationAnalyticsService {
     }
   }
 
-  private initOptOut(): void {
-    try {
-      if (typeof window !== "undefined" && window.localStorage) {
-        this.isOptedOut = localStorage.getItem(OPT_OUT_STORAGE_KEY) === "true";
-      }
-    } catch {
-      this.isOptedOut = false;
-    }
+  private ensureInitialized(): void {
+    if (this.initialized || !hasAnalyticsConsent()) return;
+    this.initSession();
+    this.loadQueue();
+    this.initialized = true;
   }
 
   private loadQueue(): void {
@@ -85,26 +79,8 @@ class RecommendationAnalyticsService {
     }
   }
 
-  public getOptOut(): boolean {
-    return this.isOptedOut;
-  }
-
-  public setOptOut(optOut: boolean): void {
-    this.isOptedOut = optOut;
-    if (optOut) {
-      telemetryPipeline.purge();
-      this.clearQueue();
-    }
-    try {
-      if (typeof window !== "undefined" && window.localStorage) {
-        localStorage.setItem(OPT_OUT_STORAGE_KEY, String(optOut));
-      }
-    } catch {
-      // Fail silent
-    }
-  }
-
   public getSessionId(): string {
+    this.ensureInitialized();
     return this.sessionId;
   }
 
@@ -121,7 +97,6 @@ class RecommendationAnalyticsService {
     this.recentEvents.clear();
     this.clearQueue();
     telemetryPipeline.purge();
-    this.isOptedOut = false;
     this.clearPendingSignup();
     try {
       window.sessionStorage?.removeItem(SIGNUP_CTA_IMPRESSION_STORAGE_KEY);
@@ -153,6 +128,7 @@ class RecommendationAnalyticsService {
     eventType: AnyRecommendationAnalyticsEvent["eventType"],
     locale: "en" | "ja" = "en",
   ): BaseAnalyticsEvent {
+    this.ensureInitialized();
     return {
       eventId: generateUUID(),
       eventType,
@@ -164,10 +140,11 @@ class RecommendationAnalyticsService {
   }
 
   public emitEvent(event: AnyRecommendationAnalyticsEvent): boolean {
-    if (this.isOptedOut) {
+    if (!hasAnalyticsConsent()) {
       return false;
     }
 
+    this.ensureInitialized();
     try {
       const destId =
         (event as { destinationId?: string }).destinationId ||
@@ -353,6 +330,8 @@ class RecommendationAnalyticsService {
     source: "header" = "header",
     locale: "en" | "ja" = "en",
   ): boolean {
+    if (!hasAnalyticsConsent()) return false;
+
     try {
       if (
         typeof window !== "undefined" &&
@@ -469,6 +448,8 @@ class RecommendationAnalyticsService {
     authProvider: SignupAuthProvider,
     source: SignupSource = "header",
   ): void {
+    if (!hasAnalyticsConsent()) return;
+
     try {
       if (typeof window === "undefined" || !window.sessionStorage) return;
       window.sessionStorage.setItem(
@@ -536,11 +517,13 @@ class RecommendationAnalyticsService {
    * would misclassify existing-user logins as conversions.
    */
   public trackPendingSignupCompletion(): boolean {
+    if (!hasAnalyticsConsent()) return false;
     this.consumePendingSignup();
     return false;
   }
 
   public trackPendingSignupError(errorType: SignupErrorType): boolean {
+    if (!hasAnalyticsConsent()) return false;
     const pending = this.consumePendingSignup();
     return pending
       ? this.trackSignupError(
@@ -582,6 +565,7 @@ class RecommendationAnalyticsService {
 
     try {
       if (typeof window === "undefined") return;
+      if (!hasAnalyticsConsent()) return;
       if (window.location.hostname !== "meguruto.app") return;
       const gtag = (
         window as Window & {
@@ -612,6 +596,36 @@ class RecommendationAnalyticsService {
       // Analytics must never block auth or navigation.
     }
   }
+
+  public purgeForMissingConsent(): void {
+    this.eventQueue = [];
+    this.recentEvents.clear();
+    this.sessionId = "";
+    this.initialized = false;
+    telemetryPipeline.purge();
+
+    try {
+      window.localStorage?.removeItem(EVENT_QUEUE_STORAGE_KEY);
+    } catch {
+      // Clearing session storage is independent of local storage availability.
+    }
+    try {
+      window.sessionStorage?.removeItem(SESSION_ID_STORAGE_KEY);
+      window.sessionStorage?.removeItem(SIGNUP_CTA_IMPRESSION_STORAGE_KEY);
+      window.sessionStorage?.removeItem(PENDING_SIGNUP_STORAGE_KEY);
+    } catch {
+      // Session storage can also be unavailable.
+    }
+  }
 }
 
 export const recommendationAnalytics = new RecommendationAnalyticsService();
+
+function purgeWithoutConsent() {
+  if (typeof window !== "undefined" && !hasAnalyticsConsent()) {
+    recommendationAnalytics.purgeForMissingConsent();
+  }
+}
+
+purgeWithoutConsent();
+subscribeToAnalyticsConsent(purgeWithoutConsent);

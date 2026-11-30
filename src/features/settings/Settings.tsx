@@ -15,13 +15,13 @@ import {
   Loader2,
 } from "lucide-react";
 import { personalizationService } from "@/shared/services/recommendation/PersonalizationService";
-import { recommendationAnalytics } from "@/shared/services/analytics/RecommendationAnalyticsService";
 import { Button } from "@/shared/components/ui/button";
 import { PageHeader } from "@/shared/components/ui/PageHeader";
 import { toast } from "sonner";
 import { useTranslation } from "react-i18next";
 import { SearchableDestinationPicker } from "@/shared/components/ui/SearchableDestinationPicker";
 import packageJson from "@/../package.json";
+import AnalyticsConsentSetting from "./components/AnalyticsConsentSetting";
 
 type SettingsSection = "account" | "travel" | "appearance" | "data";
 
@@ -563,26 +563,6 @@ export default function Settings() {
                       </div>
                     </div>
 
-                    <div className="flex items-center justify-between p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-800">
-                      <div>
-                        <div className="text-xs font-bold text-slate-900 dark:text-white">
-                          {t("settings.recommendationAnalytics")}
-                        </div>
-                        <div className="text-[11px] text-slate-500 dark:text-slate-300">
-                          {t("settings.recommendationAnalyticsHelp")}
-                        </div>
-                      </div>
-                      <input
-                        type="checkbox"
-                        aria-label={t("settings.recommendationAnalytics")}
-                        checked={!recommendationAnalytics.getOptOut()}
-                        onChange={(e) => {
-                          recommendationAnalytics.setOptOut(!e.target.checked);
-                        }}
-                        className="w-4 h-4 accent-emerald-600 rounded cursor-pointer"
-                      />
-                    </div>
-
                     <div className="pt-2">
                       <Button
                         type="button"
@@ -699,6 +679,7 @@ export default function Settings() {
                 </div>
 
                 <div className="space-y-3">
+                  <AnalyticsConsentSetting />
                   <p className="text-xs text-slate-500 dark:text-slate-300">
                     {t("settings.dataDescription")}
                   </p>
