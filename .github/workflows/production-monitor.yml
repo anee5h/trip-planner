@@ -19,9 +19,14 @@ jobs:
     timeout-minutes: 20
     env:
       PRODUCTION_BASE_URL: https://meguruto.app
-      PRODUCTION_MONITOR_INCONCLUSIVE_FILE: ${{ runner.temp }}/production-monitor-inconclusive.json
-      PRODUCTION_MONITOR_LOG: ${{ runner.temp }}/production-monitor.log
     steps:
+      - name: Set monitor file paths
+        run: |
+          {
+            echo "PRODUCTION_MONITOR_INCONCLUSIVE_FILE=$RUNNER_TEMP/production-monitor-inconclusive.json"
+            echo "PRODUCTION_MONITOR_LOG=$RUNNER_TEMP/production-monitor.log"
+          } >> "$GITHUB_ENV"
+
       - name: Checkout
         id: checkout
         uses: actions/checkout@v4
