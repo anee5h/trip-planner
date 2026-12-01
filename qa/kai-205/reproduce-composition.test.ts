@@ -1,22 +1,23 @@
 import fs from "node:fs";
 import path from "node:path";
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { describe, expect, it, vi } from "vitest";
+import { output } from "./reproduce-composition";
+
+// The recommendation scorer reads the current Japan calendar season, and the
+// committed artifact only matches the autumn it was generated in (2026-09-07).
+// Pin the default season to that date instead of faking the global clock.
+// Explicit dates are passed through unchanged. See KAI-298.
+vi.mock("@/shared/utils/season", async (importOriginal) => {
+  const actual = await importOriginal<typeof import("@/shared/utils/season")>();
+  return {
+    ...actual,
+    getFixedSeason: (date: Date | string = "2026-09-07") =>
+      actual.getFixedSeason(date),
+  };
+});
 
 describe("KAI-205 composition audit", () => {
-  afterEach(() => {
-    vi.useRealTimers();
-  });
-
-  it("preserves the measured composition invariants and committed artifact", async () => {
-    // The recommendation scorer reads the current Japan calendar season, so
-    // the committed artifact only matches while that season is the one it was
-    // generated in. Pin the clock to the script's referenceDate and import
-    // after pinning, because the module computes `output` at import time.
-    // See KAI-298.
-    vi.useFakeTimers({ toFake: ["Date"] });
-    vi.setSystemTime(new Date("2026-09-07T03:00:00Z"));
-    const { output } = await import("./reproduce-composition");
-
+  it("preserves the measured composition invariants and committed artifact", () => {
     expect(output.source.head).toBe("022373edce9dc24da6d03c70ce8471b8637e0590");
     expect(output.home.topMatches).toHaveLength(10);
     expect(output.home.topMatchUniqueIds).toBe(10);
