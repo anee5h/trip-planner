@@ -25,8 +25,11 @@ export default function CompareFloatingBar({
   if (!isCompareSurface || compareList.length === 0) return null;
 
   return (
-    <div className="fixed bottom-[calc(4.75rem+env(safe-area-inset-bottom))] md:bottom-6 left-1/2 -translate-x-1/2 z-40 animate-in slide-in-from-bottom-5 duration-300">
-      <div className="bg-slate-900/90 dark:bg-slate-950/90 text-white border border-slate-700/60 rounded-full px-5 py-3 shadow-2xl backdrop-blur-md flex items-center gap-4">
+    // KAI-419: sits on the shared --bottom-nav-offset (a gap above the
+    // floating nav on phones). No backdrop filter here: it is translated and
+    // animated, and the glass budget is two filtered layers (nav + header).
+    <div className="fixed bottom-[var(--bottom-nav-offset)] md:bottom-6 left-1/2 -translate-x-1/2 z-40 animate-in slide-in-from-bottom-5 duration-300">
+      <div className="bg-slate-900/95 dark:bg-slate-950/95 text-white border border-slate-700/60 rounded-full px-5 py-3 shadow-2xl flex items-center gap-4">
         <div className="flex items-center gap-2 font-extrabold text-xs tracking-wide">
           <div className="p-1.5 rounded-full bg-emerald-700 text-slate-950">
             <Scale className="w-3.5 h-3.5" />

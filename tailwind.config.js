@@ -54,6 +54,14 @@ module.exports = {
         warning: "#f59e0b",
         danger: "#ef4444",
         info: "#3b82f6",
+        // KAI-419: glass tokens (values live in src/index.css). Prefer the
+        // .glass classes / GlassSurface, which add the solid fallbacks;
+        // these exist for composing a matching border or tint by hand.
+        glass: {
+          DEFAULT: "rgb(var(--glass-tint) / var(--glass-alpha))",
+          solid: "rgb(var(--glass-solid))",
+          border: "var(--glass-border)",
+        },
       },
       spacing: {
         layout: "64px",
@@ -75,6 +83,8 @@ module.exports = {
           "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)",
         modal:
           "0 20px 25px -5px rgb(0 0 0 / 0.15), 0 8px 10px -6px rgb(0 0 0 / 0.15)",
+        // KAI-419: top highlight + drop shadow of a glass surface.
+        glass: "var(--glass-highlight), var(--glass-shadow)",
       },
     },
   },

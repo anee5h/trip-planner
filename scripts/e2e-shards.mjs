@@ -60,6 +60,7 @@ const WEIGHTS = {
   "kai-205-composition": 20, // cross-rail canonical IDs + card-height composition contract
   "kai-420-home-preferences-cleanup": 20, // homepage preference-action removal (EN/JA responsive)
   "kai-332-analytics-consent": 20, // first-visit consent and banner accessibility
+  "kai-419-glass-nav": 40, // floating glass nav geometry, contrast, fallbacks (mobile)
   "kai-64-pwa": 0, // skips without PWA_E2E=1 (owned by the PWA job)
   "kai-64-upgrade": 0, // same
   "kai-379-chunk-load-recovery": 0, // production-preview recovery check
@@ -72,6 +73,7 @@ const BINS = {
     "kai-89-score-surfaces",
     "kai-68-seo",
     "kai-307-destination-release-smoke",
+    "kai-419-glass-nav",
   ],
   3: [
     "kai-63-bus-eligibility",
