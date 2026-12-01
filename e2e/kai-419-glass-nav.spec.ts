@@ -473,14 +473,19 @@ test.describe("KAI-419 floating glass bottom nav", () => {
       ),
     );
     expect(reserved).toBe(64 + 24 + 34);
-    // At the end of the page the footer links clear the pill.
-    await page.evaluate(() =>
-      window.scrollTo(0, document.documentElement.scrollHeight),
+    // At the end of the page the footer links clear the pill. Measured in
+    // document coordinates rather than after a scroll: Home keeps loading
+    // rails, so a one-off scrollTo(bottom) can land before the page has
+    // grown. At maximum scroll the viewport bottom is the document bottom,
+    // so the footer clears the pill when the space below it is at least
+    // the distance from the pill's top to the viewport bottom.
+    const spaceBelowFooter = await page.locator("footer").evaluate((el) => {
+      const footerBottom = el.getBoundingClientRect().bottom + window.scrollY;
+      return document.documentElement.scrollHeight - footerBottom;
+    });
+    expect(spaceBelowFooter).toBeGreaterThanOrEqual(
+      nav.innerHeight - nav.rect.top,
     );
-    const footerBottom = await page
-      .locator("footer")
-      .evaluate((el) => el.getBoundingClientRect().bottom);
-    expect(footerBottom).toBeLessThanOrEqual(nav.rect.top);
   });
 
   test("glass layers: at most two blurred, none under a transform, yielded to modals", async ({

@@ -1031,12 +1031,15 @@ const newPois: NewPoiInput[] = [
     kind: "memorial",
     categories: ["History", "Culture"],
     tags: ["History", "Peace", "Memorial", "Nagasaki City"],
+    // 2026-12-01: the original Statue of Peace photo was deleted from
+    // Commons (Japanese freedom of panorama does not cover sculptures).
+    // Replaced with a photo of the park's flower stairway (no artwork).
     heroImage:
-      "https://upload.wikimedia.org/wikipedia/commons/f/f5/20190202_Nagasaki_Peace_Park_Statue_of_Peace-2.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/1/1c/Peace_park_-_panoramio_%281%29.jpg",
     commonsFilePage:
-      "https://commons.wikimedia.org/wiki/File:20190202_Nagasaki_Peace_Park_Statue_of_Peace-2.jpg",
-    imageAttribution: "Balon Greyjoy",
-    imageLicense: "CC0",
+      "https://commons.wikimedia.org/wiki/File:Peace_park_-_panoramio_(1).jpg",
+    imageAttribution: "Masoud Akbari",
+    imageLicense: "CC BY-SA 3.0",
     coordinates: { lat: 32.7763, lng: 129.8631 },
     budgetMin: 2000,
     budgetRecommended: 4000,
@@ -1301,10 +1304,12 @@ const newPois: NewPoiInput[] = [
     tags: ["Bridge", "History", "Stone Arch", "Nagasaki City"],
     heroImage:
       "https://upload.wikimedia.org/wikipedia/commons/6/6e/Nagasaki_Meganebashi_M5257.jpg",
+    // 2026-12-01: the credit described a different Commons file than the
+    // hero shows; corrected to the displayed file's author and licence.
     commonsFilePage:
-      "https://commons.wikimedia.org/wiki/File:Megane_Bridge_in_Nagasaki,_Japan,_20240815_1441_3704.jpg",
-    imageAttribution: "Jakub Hałun",
-    imageLicense: "CC BY 4.0",
+      "https://commons.wikimedia.org/wiki/File:Nagasaki_Meganebashi_M5257.jpg",
+    imageAttribution: "Fg2",
+    imageLicense: "Public domain",
     coordinates: { lat: 32.7472, lng: 129.8805 },
     budgetMin: 1000,
     budgetRecommended: 3000,

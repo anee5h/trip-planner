@@ -160,6 +160,8 @@ import {
   localizeRecommendationReason,
 } from "@/shared/utils/recommendationLabels";
 import { getWikimediaResponsiveImage } from "@/shared/utils/wikimediaImages";
+import { getPhotoCredit } from "@/shared/utils/photoCredit";
+import { PhotoCredit } from "@/features/destinations/components/PhotoCredit";
 
 import { toast } from "sonner";
 import {
@@ -539,6 +541,10 @@ export default function DestinationDetails() {
     compareList,
   } = useTripStore();
   const [destination, setDestination] = useState<Destination | null>(null);
+  // The hero URL that failed to load. Its catalogue photo credit is hidden
+  // then: the fallback (Wikipedia lead image) is a different photo. Keyed by
+  // URL so navigating to another destination starts clean.
+  const [failedHeroImage, setFailedHeroImage] = useState<string | null>(null);
   const [destLoading, setDestLoading] = useState(true);
   const hasPriceOptions = Boolean(destination?.admission?.priceOptions?.length);
 
@@ -1418,6 +1424,10 @@ export default function DestinationDetails() {
   // (isRatingVerified), independent of the hidden overall-score state.
   const showRatingsTab = isRatingVerified(destination);
   const heroImage = getWikimediaResponsiveImage(destination.heroImage);
+  const photoCredit =
+    failedHeroImage === destination.heroImage
+      ? null
+      : getPhotoCredit(destination.imageMetadata, destination.heroImage);
   const glanceMode = selectedTransport ?? defaultMode;
   const glanceTravelTime = (() => {
     if (sameOriginAnchorDestination) return copy.alreadyThere;
@@ -1595,6 +1605,7 @@ export default function DestinationDetails() {
             alt={formatPlaceName(localizedDestination || destination, locale)}
             decoding="async"
             onError={(e) => {
+              setFailedHeroImage(destination.heroImage);
               if (wikiSummary?.leadImage) {
                 const image = e.currentTarget;
                 image.parentElement
@@ -1827,6 +1838,8 @@ export default function DestinationDetails() {
               </button>
             </div>
           </div>
+          {/* Licence credit for the hero photo (most are CC BY / BY-SA). */}
+          {photoCredit && <PhotoCredit credit={photoCredit} />}
         </div>
       </div>
 

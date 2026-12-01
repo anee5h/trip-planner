@@ -2698,6 +2698,138 @@
           "adjudicationBasis": "manual"
         }
       ]
+    },
+    {
+      "id": "pr538-nagasaki-peace-park-hero-image",
+      "sequence": 5,
+      "date": "2026-12-01",
+      "title": "PR #538 — replace the deleted Nagasaki Peace Park hero image",
+      "baseCommit": "ebcc133bf63f5a8841efb96f0339ddfd4ba90be3",
+      "pr": {
+        "label": "PR #538",
+        "status": "Open; awaiting checks and review",
+        "url": "https://github.com/anee5h/trip-planner/pull/538"
+      },
+      "kind": "catalogue-maintenance",
+      "reason": "The hero photo was deleted from Wikimedia Commons on 2026-11-28 because its subject is a sculpture still under copyright and Japanese freedom of panorama does not cover sculptures; the URL returns HTTP 404 and failed the scheduled Catalog Image Monitor. Replaced with a reviewed CC BY-SA 3.0 photo of the park's flower stairway that has no artwork as its subject, and updated the licence, attribution and source page to match.",
+      "sources": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Commons:Deletion_requests/Files_in_Category:Peace,_Nagasaki_Peace_Park",
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Peace_park_-_panoramio_(1).jpg",
+          "checkedOn": "2026-12-01"
+        }
+      ],
+      "validation": {
+        "automated": [
+          "npm run sync-destination-details regenerated the detail file, lite index and relationship graph; npm run check:catalog-sync confirmed generated catalogue consistency.",
+          "npm run validate:images:changed verified the new image URL (1 checked, 1 verified, 0 broken).",
+          "npm run validate:catalog-fast, audit:catalog-integrity and check:catalog-warnings passed with zero errors; the existing warning baseline is unchanged.",
+          "npm run audit:kai-306 passed after recording this append-only entry, verifying the five-entry canonical hash chain."
+        ],
+        "manual": [
+          "The replacement file page was checked on 2026-12-01: CC BY-SA 3.0 by Masoud Akbari, Panoramio licence review passed, no deletion or freedom-of-panorama markers, and no artwork is the subject of the photo."
+        ]
+      },
+      "beforeCanonicalSha256": "7f96234e9e120dbdc74ccb563bce8be7393f9ac931e26b7fa4d51ae4cbabd30c",
+      "afterCanonicalSha256": "7ee829eb540966625c3fad3f14f2926225bc16e60ed3e8a6cc6616258491bceb",
+      "records": [
+        {
+          "id": "nagasaki-peace-park",
+          "changes": [
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/f/f5/20190202_Nagasaki_Peace_Park_Statue_of_Peace-2.jpg",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Peace_park_-_panoramio_%281%29.jpg"
+            },
+            {
+              "path": ["imageMetadata", "license"],
+              "beforePresent": true,
+              "before": "CC0",
+              "afterPresent": true,
+              "after": "CC BY-SA 3.0"
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Balon Greyjoy",
+              "afterPresent": true,
+              "after": "Masoud Akbari"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://commons.wikimedia.org/wiki/File:20190202_Nagasaki_Peace_Park_Statue_of_Peace-2.jpg",
+              "afterPresent": true,
+              "after": "https://commons.wikimedia.org/wiki/File:Peace_park_-_panoramio_(1).jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pr538-meganebashi-photo-credit-correction",
+      "sequence": 6,
+      "date": "2026-12-01",
+      "title": "PR #538 — correct the Meganebashi photo credit to the displayed file",
+      "baseCommit": "411d8b1d4f1c42a48b607a6790c4e5a05a466287",
+      "pr": {
+        "label": "PR #538",
+        "status": "Open; awaiting checks and review",
+        "url": "https://github.com/anee5h/trip-planner/pull/538"
+      },
+      "kind": "catalogue-maintenance",
+      "reason": "The hero shows File:Nagasaki_Meganebashi_M5257.jpg, but imageMetadata credited a different Commons file (Megane_Bridge_in_Nagasaki,_Japan,_20240815_1441_3704.jpg by Jakub Hałun, CC BY 4.0). With photo credits now visible on destination pages this would misattribute the photo. Corrected the licence, attribution and source page to the displayed file (Fg2, public domain); the hero image is unchanged. Raised in Devin's review of PR #538.",
+      "sources": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Nagasaki_Meganebashi_M5257.jpg",
+          "checkedOn": "2026-12-01"
+        }
+      ],
+      "validation": {
+        "automated": [
+          "npm run sync-destination-details regenerated the Meganebashi detail file; npm run check:catalog-sync confirmed generated catalogue consistency.",
+          "The catalogue photo-credit test asserts that no entry's hero file name differs from its imageMetadata source file name.",
+          "npm run audit:kai-306 passed after recording this append-only entry, verifying the six-entry canonical hash chain."
+        ],
+        "manual": [
+          "The Commons file page was checked on 2026-12-01: author Fg2, own work, public domain (attribution not required); no deletion or copyright markers."
+        ]
+      },
+      "beforeCanonicalSha256": "7ee829eb540966625c3fad3f14f2926225bc16e60ed3e8a6cc6616258491bceb",
+      "afterCanonicalSha256": "98a5058b0d10e5d27ab8eaa5a3e936821a65a25f2a42a3f808255471d827c961",
+      "records": [
+        {
+          "id": "meganebashi-bridge-nagasaki",
+          "changes": [
+            {
+              "path": ["imageMetadata", "license"],
+              "beforePresent": true,
+              "before": "CC BY 4.0",
+              "afterPresent": true,
+              "after": "Public domain"
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Jakub Hałun",
+              "afterPresent": true,
+              "after": "Fg2"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://commons.wikimedia.org/wiki/File:Megane_Bridge_in_Nagasaki,_Japan,_20240815_1441_3704.jpg",
+              "afterPresent": true,
+              "after": "https://commons.wikimedia.org/wiki/File:Nagasaki_Meganebashi_M5257.jpg"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

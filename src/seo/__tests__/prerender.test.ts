@@ -231,6 +231,58 @@ describe("KAI-68 prerender: destination HTML", () => {
     expect(html).toContain("A&amp;B &lt;Place&gt; &quot;Quoted&quot;");
   });
 
+  it("credits the hero photo in EN and JA from imageMetadata", () => {
+    const imageMetadata = {
+      source: "Wikimedia Commons",
+      license: "CC BY-SA 3.0",
+      attribution: "Masoud Akbari",
+      sourceUrl:
+        "https://commons.wikimedia.org/wiki/File:Peace_park_-_panoramio_(1).jpg",
+    };
+    const credit = (html: string) =>
+      html.match(/<p data-photo-credit[\s\S]*?<\/p>/)?.[0] ?? "";
+    const en = credit(
+      injectHead(SHELL, makeDestination({ imageMetadata }), "en").html,
+    );
+    const ja = credit(
+      injectHead(SHELL, makeDestination({ imageMetadata }), "ja").html,
+    );
+    expect(en).toContain(">Photo: <a ");
+    expect(ja).toContain(">写真: <a ");
+    for (const html of [en, ja]) {
+      expect(html).toContain(
+        'href="https://commons.wikimedia.org/wiki/File:Peace_park_-_panoramio_(1).jpg"',
+      );
+      expect(html).toContain(">Masoud Akbari</a> · <a ");
+      expect(html).toContain(
+        'href="https://creativecommons.org/licenses/by-sa/3.0/"',
+      );
+      expect(html).toContain(">CC BY-SA 3.0</a>");
+    }
+  });
+
+  it("omits the photo credit when the destination has no image metadata", () => {
+    const { html } = injectHead(SHELL, makeDestination({}));
+    expect(html).not.toContain("data-photo-credit");
+  });
+
+  it("escapes HTML in the photo credit and drops unsafe source links", () => {
+    const { html } = injectHead(
+      SHELL,
+      makeDestination({
+        imageMetadata: {
+          source: "x",
+          license: "CC BY 2.0",
+          attribution: '<img src=x onerror="alert(1)">',
+          sourceUrl: "javascript:alert(1)",
+        },
+      }),
+    );
+    expect(html).not.toContain('<img src=x onerror="alert(1)">');
+    expect(html).toContain("&lt;img src=x onerror=&quot;alert(1)&quot;&gt;");
+    expect(html).not.toContain("javascript:");
+  });
+
   it("uses canonical EN copy and never invents SEO copy", () => {
     const { html } = injectHead(SHELL, makeDestination({}));
     // Only known canonical fields appear: no keyword-stuffing, no fake

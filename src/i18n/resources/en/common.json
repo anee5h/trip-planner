@@ -735,6 +735,7 @@
       "known": "A closure period is recorded for {{start}}–{{end}}. Please check the official site before visiting.",
       "source": "Official source"
     },
+    "photoCredit": "Photo",
     "wikipediaAttributionTooltip": "Overview sourced from {{source}} under {{license}} License",
     "betaConfidenceDisclaimer": "Travel estimates for this region are still being refined. Actual travel times may vary slightly.",
     "wikipediaLoading": "Loading Wikipedia summary…",

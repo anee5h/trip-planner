@@ -1,8 +1,8 @@
 # KAI-306: Follow-up Audit Ledger
 
-This ledger is **append-only** and sits beside the frozen 2026-10-08 audit (`destination-sample-audit.json/.md`), which is unchanged. `npm run audit:kai-306` reverses every ledger patch from the live catalogue and requires the exact pinned October 8 candidate bytes, so the historical replay stays reproducible and no unledgered catalogue change passes silently.
+This **append-only** ledger records source-adjudicated follow-ups for the frozen 20-ID audit and catalogue-maintenance edits outside that cohort. It sits beside the frozen 2026-10-08 audit (`destination-sample-audit.json/.md`), which is unchanged. `npm run audit:kai-306` reverses every ledger patch from the live catalogue and requires the exact pinned October 8 candidate bytes, so the historical replay stays reproducible and no unledgered catalogue change passes silently.
 
-**Automated vs manual:** the script verifies the hash chain, the patch values, the 20-ID cohort and that generated detail files match canonical fields. It does **not** re-fetch sources. Each PASS/FAIL below is a manual adjudication against the cited source observation on the stated check date.
+**Automated vs manual:** the script verifies kind-specific schemas, the hash chain, patch values and generated detail files. It does **not** re-fetch sources. PASS/FAIL results for the frozen 20-ID audit below remain manual adjudications against the cited source observations.
 
 ## Current adjudicated state
 
@@ -219,3 +219,32 @@ This ledger is **append-only** and sits beside the frozen 2026-10-08 audit (`des
 - Adjudication (manual): The admission value remains verified_free at ¥0–¥0 for general entry; the explicit marker makes the cited free-entry evidence legible to the automated validator.
 - Source (2026-10-22): [https://www.the-kansai-guide.com/en/directory/item/11818/](https://www.the-kansai-guide.com/en/directory/item/11818/) — Official Kansai tourism listing explicitly says “[Fee] Free” and “Grounds open year-round”; the price field is scoped to general shrine entry.
 - Residual: Voluntary offerings and separate services remain excluded from the general-entry cost.
+
+## 5. PR #538 — replace the deleted Nagasaki Peace Park hero image
+
+- Date: 2026-12-01.
+- Reason: The hero photo was deleted from Wikimedia Commons on 2026-11-28 because its subject is a sculpture still under copyright and Japanese freedom of panorama does not cover sculptures; the URL returns HTTP 404 and failed the scheduled Catalog Image Monitor. Replaced with a reviewed CC BY-SA 3.0 photo of the park's flower stairway that has no artwork as its subject, and updated the licence, attribution and source page to match.
+- Related PR: [PR #538](https://github.com/anee5h/trip-planner/pull/538) (Open; awaiting checks and review).
+- Canonical SHA-256: `7f96234e9e12` → `7ee829eb5409`.
+- Revert: no.
+
+- Source (2026-12-01): [https://commons.wikimedia.org/wiki/Commons:Deletion_requests/Files_in_Category:Peace,_Nagasaki_Peace_Park](https://commons.wikimedia.org/wiki/Commons:Deletion_requests/Files_in_Category:Peace,_Nagasaki_Peace_Park).
+- Source (2026-12-01): [https://commons.wikimedia.org/wiki/File:Peace_park_-_panoramio_(1).jpg](<https://commons.wikimedia.org/wiki/File:Peace_park_-_panoramio_(1).jpg>).
+
+### nagasaki-peace-park
+
+- Changed paths: `heroImage`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+## 6. PR #538 — correct the Meganebashi photo credit to the displayed file
+
+- Date: 2026-12-01.
+- Reason: The hero shows File:Nagasaki_Meganebashi_M5257.jpg, but imageMetadata credited a different Commons file (Megane_Bridge_in_Nagasaki,_Japan,_20240815_1441_3704.jpg by Jakub Hałun, CC BY 4.0). With photo credits now visible on destination pages this would misattribute the photo. Corrected the licence, attribution and source page to the displayed file (Fg2, public domain); the hero image is unchanged. Raised in Devin's review of PR #538.
+- Related PR: [PR #538](https://github.com/anee5h/trip-planner/pull/538) (Open; awaiting checks and review).
+- Canonical SHA-256: `7ee829eb5409` → `98a5058b0d10`.
+- Revert: no.
+
+- Source (2026-12-01): [https://commons.wikimedia.org/wiki/File:Nagasaki_Meganebashi_M5257.jpg](https://commons.wikimedia.org/wiki/File:Nagasaki_Meganebashi_M5257.jpg).
+
+### meganebashi-bridge-nagasaki
+
+- Changed paths: `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.

@@ -735,6 +735,7 @@
       "known": "休業期間（{{start}}〜{{end}}）が登録されています。訪問前に公式サイトでご確認ください。",
       "source": "公式サイト"
     },
+    "photoCredit": "写真",
     "wikipediaAttributionTooltip": "{{source}}（{{license}}ライセンス）に基づく概要",
     "betaConfidenceDisclaimer": "この地域の移動目安時間は現在調整中です。実際の所要時間と若干異なる場合があります。",
     "wikipediaLoading": "Wikipediaの概要を読み込み中…",

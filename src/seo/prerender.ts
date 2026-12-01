@@ -32,6 +32,7 @@ import {
 import destinationsIndex from "../shared/data/destinations-index.json";
 import type { Destination } from "../shared/types/destination";
 import { getWikimediaResponsiveImage } from "../shared/utils/wikimediaImages";
+import { getPhotoCredit } from "../shared/utils/photoCredit";
 import {
   HOME_TITLE,
   MAX_META_DESCRIPTION_LENGTH,
@@ -106,6 +107,35 @@ function prerenderedHeroImage(image: string, alt: string): string {
   return `<picture class="absolute inset-0 block">${sources}<img src="${escapeHtml(responsive.src)}"${srcSet} alt="${escapeHtml(alt)}" decoding="async" class="absolute inset-0 w-full h-full object-cover" /></picture>`;
 }
 
+const CREDIT_LINK_CLASS =
+  "underline decoration-slate-400/70 underline-offset-2 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-solid focus-visible:outline-white rounded-sm";
+
+/** Same hero photo credit as the hydrated PhotoCredit component, built from
+ *  the shared getPhotoCredit helper. Empty when there is nothing to credit. */
+function prerenderedPhotoCredit(
+  destination: Destination,
+  locale: PageLocale,
+): string {
+  const credit = getPhotoCredit(
+    destination.imageMetadata,
+    destination.heroImage,
+  );
+  if (!credit) return "";
+  const link = (href: string | undefined, text: string, rel: string) =>
+    href
+      ? `<a href="${escapeHtml(href)}" target="_blank" rel="${rel}" class="${CREDIT_LINK_CLASS}">${escapeHtml(text)}</a>`
+      : escapeHtml(text);
+  const parts = [
+    credit.author
+      ? link(credit.sourceUrl, credit.author, "noopener noreferrer")
+      : "",
+    credit.license
+      ? link(credit.licenseUrl, credit.license, "noopener noreferrer license")
+      : "",
+  ].filter(Boolean);
+  return `<p data-photo-credit class="mt-3 text-right text-[11px] leading-4 text-slate-300">${locale === "ja" ? "写真" : "Photo"}: ${parts.join(" · ")}</p>`;
+}
+
 /** schema.org TouristDestination JSON-LD. Ratings/reviews/prices are never
  *  emitted: the visible page has no rating UI (KAI-89 hides the overall
  *  score), so no aggregateRating is invented. Canonical English copy is used
@@ -162,6 +192,7 @@ function prerenderedBody(destination: Destination, locale: PageLocale): string {
           : "",
     )}</div>`,
     `</div>`,
+    prerenderedPhotoCredit(canonical, locale),
     `</div>`,
     `</div>`,
     `<main class="container mx-auto px-4 py-6">`,
