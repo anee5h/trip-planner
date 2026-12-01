@@ -116,7 +116,10 @@ function prerenderedPhotoCredit(
   destination: Destination,
   locale: PageLocale,
 ): string {
-  const credit = getPhotoCredit(destination.imageMetadata);
+  const credit = getPhotoCredit(
+    destination.imageMetadata,
+    destination.heroImage,
+  );
   if (!credit) return "";
   const link = (href: string | undefined, text: string, rel: string) =>
     href

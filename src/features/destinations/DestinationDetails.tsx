@@ -1427,7 +1427,7 @@ export default function DestinationDetails() {
   const photoCredit =
     failedHeroImage === destination.heroImage
       ? null
-      : getPhotoCredit(destination.imageMetadata);
+      : getPhotoCredit(destination.imageMetadata, destination.heroImage);
   const glanceMode = selectedTransport ?? defaultMode;
   const glanceTravelTime = (() => {
     if (sameOriginAnchorDestination) return copy.alreadyThere;
