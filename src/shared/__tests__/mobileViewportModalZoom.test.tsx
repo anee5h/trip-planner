@@ -21,7 +21,9 @@ describe("KAI-95: Mobile viewport zoom prevention & modal typography", () => {
     const htmlContent = readFileSync(htmlPath, "utf-8");
 
     expect(htmlContent).toContain(
-      '<meta name="viewport" content="width=device-width, initial-scale=1.0" />',
+      // KAI-419: viewport-fit=cover lets the floating bottom nav read
+      // env(safe-area-inset-bottom); zoom stays unrestricted.
+      '<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />',
     );
     expect(htmlContent).not.toContain("user-scalable=no");
     expect(htmlContent).not.toContain("maximum-scale=1");

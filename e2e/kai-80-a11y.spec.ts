@@ -1002,3 +1002,178 @@ test.describe("KAI-80 authenticated state (fixture, no production mutation)", ()
     expect(viewAllUrl.searchParams.get("budget")).toBe("100000");
   });
 });
+
+// ---------------------------------------------------------------------------
+// KAI-419: floating glass bottom nav + glass sheet (production preview)
+// ---------------------------------------------------------------------------
+const MOBILE_NAV = 'nav[aria-label="Mobile Navigation"]';
+
+/** Elements on screen with a backdrop filter, tagged by glass variant. */
+async function blurredLayers(page: import("@playwright/test").Page) {
+  return page.evaluate(() =>
+    [...document.querySelectorAll<HTMLElement>("*")]
+      .filter((el) => {
+        const r = el.getBoundingClientRect();
+        return (
+          el.dataset.glass !== undefined &&
+          getComputedStyle(el).backdropFilter !== "none" &&
+          r.width > 0 &&
+          r.bottom > 0 &&
+          r.top < innerHeight
+        );
+      })
+      .map((el) => `${el.tagName}:${el.dataset.glass}`),
+  );
+}
+
+test.describe("KAI-419 glass surfaces", () => {
+  for (const colorScheme of ["light", "dark"] as const) {
+    test(`phone sheet (${colorScheme}) is the only blurred layer and passes axe`, async ({
+      page,
+    }, testInfo) => {
+      test.skip(
+        testInfo.project.name !== "chromium-mobile",
+        "phone bottom sheet",
+      );
+      await page.emulateMedia({ colorScheme });
+      await signInAsTestUser(page);
+      await page.goto("/my-trips");
+      expect((await blurredLayers(page)).sort()).toEqual([
+        "HEADER:chrome",
+        "NAV:chrome",
+      ]);
+      await page.locator("main .border-dashed button").first().click();
+      const sheet = page.locator("[data-trip-dialog]");
+      await expect(sheet).toBeVisible();
+      await expect(sheet).toHaveAttribute("data-glass", "sheet");
+      // Sheet over header: header and nav yield, the overlay only dims.
+      expect(await blurredLayers(page)).toEqual(["DIV:sheet"]);
+      const overlayFilter = await page
+        .locator("[data-trip-dialog-overlay]")
+        .evaluate((el) => getComputedStyle(el).backdropFilter);
+      expect(overlayFilter).toBe("none");
+      await expectNoA11yViolations(page);
+      await page.keyboard.press("Escape");
+      await expect(sheet).toHaveCount(0);
+      expect((await blurredLayers(page)).sort()).toEqual([
+        "HEADER:chrome",
+        "NAV:chrome",
+      ]);
+    });
+  }
+
+  test("--bottom-nav-offset is resolved on first paint, before scripts", async ({
+    browser,
+  }) => {
+    const context = await browser.newContext({
+      viewport: { width: 390, height: 844 },
+      javaScriptEnabled: false,
+    });
+    const page = await context.newPage();
+    await page.goto("/");
+    const offset = await page.evaluate(() => {
+      const probe = document.createElement("div");
+      probe.style.height = "var(--bottom-nav-offset)";
+      document.body.append(probe);
+      return probe.getBoundingClientRect().height;
+    });
+    expect(offset).toBe(88); // 4rem pill + 2 x 0.75rem gap, no inset
+    await context.close();
+  });
+
+  test("Home has no layout shift with the floating nav", async ({ page }) => {
+    await page.addInitScript(() => {
+      (window as unknown as { __cls: number }).__cls = 0;
+      new PerformanceObserver((list) => {
+        for (const entry of list.getEntries() as unknown as {
+          value: number;
+          hadRecentInput: boolean;
+        }[]) {
+          if (!entry.hadRecentInput)
+            (window as unknown as { __cls: number }).__cls += entry.value;
+        }
+      }).observe({ type: "layout-shift", buffered: true });
+    });
+    await page.goto("/");
+    await expect(page.locator("[data-home-planner-ready]")).toBeVisible();
+    await page.waitForTimeout(1500);
+    const cls = await page.evaluate(
+      () => (window as unknown as { __cls: number }).__cls,
+    );
+    expect(cls).toBeLessThan(0.01);
+  });
+});
+
+test.describe("KAI-419 nav with reduced motion", () => {
+  test.use({ reducedMotion: "reduce" });
+
+  test("bottom nav has no transforms or transitions", async ({
+    page,
+  }, testInfo) => {
+    test.skip(testInfo.project.name !== "chromium-mobile", "phone nav");
+    await page.goto("/");
+    await expect(page.locator(MOBILE_NAV)).toBeVisible();
+    const moving = await page.evaluate(
+      (selector) =>
+        [
+          ...document.querySelectorAll<HTMLElement>(
+            `${selector}, ${selector} *`,
+          ),
+        ]
+          .map((el) => getComputedStyle(el))
+          .filter(
+            (cs) =>
+              cs.transform !== "none" ||
+              cs.scale !== "none" ||
+              cs.rotate !== "none" ||
+              cs.translate !== "none" ||
+              cs.transitionDuration.split(",").some((d) => parseFloat(d) > 0) ||
+              cs.animationName !== "none",
+          ).length,
+      MOBILE_NAV,
+    );
+    expect(moving).toBe(0);
+  });
+});
+
+test.describe("KAI-419 nav reflow (320px)", () => {
+  test.use({ viewport: { width: 320, height: 640 } });
+
+  for (const route of ["/", "/ja/"]) {
+    test(`${route} nav keeps 44px targets and one-line 11px labels`, async ({
+      page,
+    }) => {
+      await page.goto(route);
+      const nav = page.locator(MOBILE_NAV);
+      await expect(nav).toBeVisible();
+      const items = await nav.locator("a, button").evaluateAll((els) =>
+        els.map((el) => {
+          const r = el.getBoundingClientRect();
+          const label = el.querySelector<HTMLElement>("span:last-child")!;
+          return {
+            w: r.width,
+            h: r.height,
+            font: getComputedStyle(label).fontSize,
+            fits: label.scrollWidth <= label.clientWidth + 0.5,
+            oneLine: label.getBoundingClientRect().height <= 15,
+          };
+        }),
+      );
+      expect(items).toHaveLength(5);
+      for (const item of items) {
+        expect(item.w).toBeGreaterThanOrEqual(44);
+        expect(item.h).toBeGreaterThanOrEqual(44);
+        expect(item.font).toBe("11px");
+        expect(item.fits).toBe(true);
+        expect(item.oneLine).toBe(true);
+      }
+      expect(
+        await page.evaluate(
+          () =>
+            document.documentElement.scrollWidth >
+            document.documentElement.clientWidth,
+        ),
+      ).toBe(false);
+    });
+  }
+});

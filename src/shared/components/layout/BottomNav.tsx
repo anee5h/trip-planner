@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ComponentType } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Home, Map, Search, Calendar, Compass } from "lucide-react";
 import { useTranslation } from "react-i18next";
@@ -6,6 +6,90 @@ import {
   dispatchOpenSearch,
   SEARCH_STATE_EVENT,
 } from "@/features/search/openSearch";
+import { GlassSurface } from "@/shared/components/ui/GlassSurface";
+
+// KAI-419: every cell fills its grid column and the pill height minus the
+// pill padding (about 71x56 at 390px, 59x56 at 320px), so each target is
+// at least 44x44. Below 360px the side inset tightens to 8px so the longest
+// JA label (パスポート, 55px at 11px) fits without truncating or wrapping. Focus uses an outline (not a box-shadow ring) so it
+// survives forced-colors mode; colour changes are the only transition and
+// only when motion is allowed.
+const ITEM_BASE =
+  "flex h-full min-w-0 flex-col items-center justify-center gap-0.5 rounded-full outline-none focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-solid focus-visible:outline-emerald-700 dark:focus-visible:outline-emerald-400 motion-safe:transition-colors";
+// Active items sit on an OPAQUE capsule so their contrast does not depend
+// on whatever is behind the glass. Forced colors drops backgrounds, so the
+// active item gets a system-colour outline there instead.
+const ITEM_ACTIVE =
+  "bg-emerald-50 font-bold text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300 forced-colors:outline-2 forced-colors:outline-solid forced-colors:outline-[Highlight]";
+const ITEM_IDLE =
+  "text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white";
+const LABEL =
+  "max-w-full truncate whitespace-nowrap text-center text-[11px] leading-[14px]";
+
+/** True while an in-page text field has focus on a touch device, i.e. the
+ *  on-screen keyboard is up. Fields inside a modal dialog are ignored: the
+ *  dialog already covers the nav, and the nav must stay rendered so focus
+ *  can return to its Search button when the dialog closes. */
+function useInPageTextEntry() {
+  const [isTyping, setIsTyping] = useState(false);
+
+  useEffect(() => {
+    const coarse = window.matchMedia?.("(hover: none) and (pointer: coarse)");
+    if (!coarse?.matches) return;
+
+    const isInPageTextField = (el: Element | null) => {
+      if (!(el instanceof HTMLElement)) return false;
+      if (el.closest('[aria-modal="true"]')) return false;
+      if (el.isContentEditable) return true;
+      if (el instanceof HTMLTextAreaElement) return true;
+      if (!(el instanceof HTMLInputElement)) return false;
+      return !/^(button|checkbox|color|file|hidden|image|radio|range|reset|submit)$/.test(
+        el.type,
+      );
+    };
+    const sync = () => setIsTyping(isInPageTextField(document.activeElement));
+    const handleFocusOut = () => {
+      // activeElement is still the old field during focusout.
+      window.setTimeout(sync, 0);
+    };
+
+    document.addEventListener("focusin", sync);
+    document.addEventListener("focusout", handleFocusOut);
+    return () => {
+      document.removeEventListener("focusin", sync);
+      document.removeEventListener("focusout", handleFocusOut);
+    };
+  }, []);
+
+  return isTyping;
+}
+
+function NavItem({
+  to,
+  active,
+  icon: Icon,
+  label,
+}: {
+  to: string;
+  active: boolean;
+  icon: ComponentType<{ className?: string; "aria-hidden"?: boolean }>;
+  label: string;
+}) {
+  return (
+    <Link
+      to={to}
+      aria-current={active ? "page" : undefined}
+      className={`${ITEM_BASE} ${active ? ITEM_ACTIVE : ITEM_IDLE}`}
+    >
+      {/* Same 36px box as the Search circle so all five labels share a
+          baseline. */}
+      <span className="flex size-9 shrink-0 items-center justify-center">
+        <Icon className="size-5" aria-hidden />
+      </span>
+      <span className={LABEL}>{label}</span>
+    </Link>
+  );
+}
 
 export default function BottomNav() {
   const location = useLocation();
@@ -14,6 +98,7 @@ export default function BottomNav() {
   const [isTripDetailOpen, setIsTripDetailOpen] = useState(
     () => document.body.dataset.tripDetailOpen === "true",
   );
+  const isTyping = useInPageTextEntry();
   const pathname = location.pathname;
   const isHomeActive = pathname === "/";
   const isExploreActive =
@@ -55,110 +140,67 @@ export default function BottomNav() {
     dispatchOpenSearch();
   };
 
+  // Content never moves when the nav hides: the space it needs is reserved
+  // by the CSS variable --bottom-nav-offset, not by the nav's presence.
   return (
-    <nav
+    <GlassSurface
+      as="nav"
+      variant="chrome"
       aria-label="Mobile Navigation"
-      className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 dark:bg-slate-950/95 backdrop-blur-xl border-t border-slate-200/80 dark:border-slate-800/80 shadow-lg pb-[env(safe-area-inset-bottom)]"
+      hidden={isTyping || undefined}
+      data-bottom-nav
+      className="fixed inset-x-3 max-[359px]:inset-x-2 bottom-[calc(var(--bottom-nav-gap)+env(safe-area-inset-bottom,0px))] z-40 mx-auto h-[var(--bottom-nav-height)] max-w-md rounded-full border p-1 md:hidden"
     >
-      <div className="grid grid-cols-5 h-16 items-center px-1 max-w-md mx-auto">
-        {/* 1. Home */}
-        <Link
+      <div className="grid h-full grid-cols-5">
+        <NavItem
           to="/"
-          aria-current={isHomeActive ? "page" : undefined}
-          className={`flex flex-col items-center justify-center gap-1 py-1 rounded-lg transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500/70 ${
-            isHomeActive
-              ? "text-emerald-700 dark:text-emerald-300 font-bold"
-              : "text-slate-600 dark:text-slate-300 hover:text-emerald-700 dark:hover:text-emerald-400"
-          }`}
-        >
-          <Home
-            className={`w-5 h-5 transition-transform ${isHomeActive ? "scale-110" : ""}`}
-          />
-          <span className="text-[11px] truncate max-w-[68px] text-center">
-            {t("navigation.home")}
-          </span>
-        </Link>
-
-        {/* 2. Explore */}
-        <Link
+          active={isHomeActive}
+          icon={Home}
+          label={t("navigation.home")}
+        />
+        <NavItem
           to="/destinations"
-          aria-current={isExploreActive ? "page" : undefined}
-          className={`flex flex-col items-center justify-center gap-1 py-1 rounded-lg transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500/70 ${
-            isExploreActive
-              ? "text-emerald-700 dark:text-emerald-300 font-bold"
-              : "text-slate-600 dark:text-slate-300 hover:text-emerald-700 dark:hover:text-emerald-400"
-          }`}
-        >
-          <Map
-            className={`w-5 h-5 transition-transform ${isExploreActive ? "scale-110" : ""}`}
-          />
-          <span className="text-[11px] truncate max-w-[68px] text-center">
-            {t("navigation.explore")}
-          </span>
-        </Link>
+          active={isExploreActive}
+          icon={Map}
+          label={t("navigation.explore")}
+        />
 
-        {/* 3. Search (Centered Primary Global Action) */}
-        <div className="flex flex-col items-center justify-center -mt-4">
-          <button
-            type="button"
-            onClick={handleOpenSearch}
-            aria-label={t("search.label")}
-            aria-expanded={isSearchOpen}
-            className={`group relative flex items-center justify-center w-12 h-12 rounded-full text-white hover:scale-105 active:scale-95 transition-all duration-200 ring-4 ring-white dark:ring-slate-950 focus:outline-none focus-visible:ring-4 focus-visible:ring-emerald-500/60 focus-visible:ring-offset-2 focus-visible:ring-offset-white dark:focus-visible:ring-offset-slate-950 ${
-              isSearchOpen
-                ? "bg-gradient-to-tr from-emerald-500 to-teal-600 shadow-lg shadow-emerald-500/30 hover:shadow-emerald-500/50"
-                : "bg-slate-800 shadow-md shadow-slate-900/20 hover:bg-slate-700 dark:bg-slate-700 dark:hover:bg-slate-600"
-            }`}
-          >
-            <Search className="w-5 h-5 transition-transform group-hover:rotate-12" />
-          </button>
+        {/* Primary global action. The filled circle stays inside the pill,
+            so it no longer needs a page-coloured ring to separate it. */}
+        <button
+          type="button"
+          onClick={handleOpenSearch}
+          aria-label={t("search.label")}
+          aria-expanded={isSearchOpen}
+          // The label stays neutral in both states: it sits directly on the
+          // glass, where emerald-700 would drop below 4.5:1 over a dark
+          // backdrop. The opaque circle carries the open state.
+          className={`group ${ITEM_BASE} font-semibold text-slate-700 dark:text-slate-200`}
+        >
           <span
-            className={`text-[11px] font-semibold mt-0.5 truncate max-w-[68px] text-center ${
-              isSearchOpen
-                ? "text-emerald-700 dark:text-emerald-300 font-bold"
-                : "text-slate-600 dark:text-slate-300"
+            data-search-indicator
+            className={`flex size-9 shrink-0 items-center justify-center rounded-full text-white shadow-sm motion-safe:transition-[background-color,transform] motion-safe:duration-150 motion-safe:group-active:scale-95 forced-colors:border forced-colors:border-[ButtonText] ${
+              isSearchOpen ? "bg-emerald-700" : "bg-slate-800 dark:bg-slate-700"
             }`}
           >
-            {t("search.label")}
+            <Search className="size-5" aria-hidden />
           </span>
-        </div>
+          <span className={LABEL}>{t("search.label")}</span>
+        </button>
 
-        {/* 4. Trips */}
-        <Link
+        <NavItem
           to="/my-trips"
-          aria-current={isTripsActive ? "page" : undefined}
-          className={`flex flex-col items-center justify-center gap-1 py-1 rounded-lg transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500/70 ${
-            isTripsActive
-              ? "text-emerald-700 dark:text-emerald-300 font-bold"
-              : "text-slate-600 dark:text-slate-300 hover:text-emerald-700 dark:hover:text-emerald-400"
-          }`}
-        >
-          <Calendar
-            className={`w-5 h-5 transition-transform ${isTripsActive ? "scale-110" : ""}`}
-          />
-          <span className="text-[11px] truncate max-w-[68px] text-center">
-            {t("navigation.trips")}
-          </span>
-        </Link>
-
-        {/* 5. Passport */}
-        <Link
+          active={isTripsActive}
+          icon={Calendar}
+          label={t("navigation.trips")}
+        />
+        <NavItem
           to="/passport"
-          aria-current={isPassportActive ? "page" : undefined}
-          className={`flex flex-col items-center justify-center gap-1 py-1 rounded-lg transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500/70 ${
-            isPassportActive
-              ? "text-emerald-700 dark:text-emerald-300 font-bold"
-              : "text-slate-600 dark:text-slate-300 hover:text-emerald-700 dark:hover:text-emerald-400"
-          }`}
-        >
-          <Compass
-            className={`w-5 h-5 transition-transform ${isPassportActive ? "scale-110" : ""}`}
-          />
-          <span className="text-[11px] truncate max-w-[68px] text-center">
-            {t("navigation.passport")}
-          </span>
-        </Link>
+          active={isPassportActive}
+          icon={Compass}
+          label={t("navigation.passport")}
+        />
       </div>
-    </nav>
+    </GlassSurface>
   );
 }
