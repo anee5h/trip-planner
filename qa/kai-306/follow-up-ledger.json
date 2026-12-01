@@ -2698,6 +2698,78 @@
           "adjudicationBasis": "manual"
         }
       ]
+    },
+    {
+      "id": "pr538-nagasaki-peace-park-hero-image",
+      "sequence": 5,
+      "date": "2026-12-01",
+      "title": "PR #538 — replace the deleted Nagasaki Peace Park hero image",
+      "baseCommit": "ebcc133bf63f5a8841efb96f0339ddfd4ba90be3",
+      "pr": {
+        "label": "PR #538",
+        "status": "Open; awaiting checks and review",
+        "url": "https://github.com/anee5h/trip-planner/pull/538"
+      },
+      "kind": "catalogue-maintenance",
+      "reason": "The hero photo was deleted from Wikimedia Commons on 2026-11-28 because its subject is a sculpture still under copyright and Japanese freedom of panorama does not cover sculptures; the URL returns HTTP 404 and failed the scheduled Catalog Image Monitor. Replaced with a reviewed CC BY-SA 3.0 photo of the park's flower stairway that has no artwork as its subject, and updated the licence, attribution and source page to match.",
+      "sources": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Commons:Deletion_requests/Files_in_Category:Peace,_Nagasaki_Peace_Park",
+          "checkedOn": "2026-12-01"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Peace_park_-_panoramio_(1).jpg",
+          "checkedOn": "2026-12-01"
+        }
+      ],
+      "validation": {
+        "automated": [
+          "npm run sync-destination-details regenerated the detail file, lite index and relationship graph; npm run check:catalog-sync confirmed generated catalogue consistency.",
+          "npm run validate:images:changed verified the new image URL (1 checked, 1 verified, 0 broken).",
+          "npm run validate:catalog-fast, audit:catalog-integrity and check:catalog-warnings passed with zero errors; the existing warning baseline is unchanged.",
+          "npm run audit:kai-306 passed after recording this append-only entry, verifying the five-entry canonical hash chain."
+        ],
+        "manual": [
+          "The replacement file page was checked on 2026-12-01: CC BY-SA 3.0 by Masoud Akbari, Panoramio licence review passed, no deletion or freedom-of-panorama markers, and no artwork is the subject of the photo."
+        ]
+      },
+      "beforeCanonicalSha256": "7f96234e9e120dbdc74ccb563bce8be7393f9ac931e26b7fa4d51ae4cbabd30c",
+      "afterCanonicalSha256": "7ee829eb540966625c3fad3f14f2926225bc16e60ed3e8a6cc6616258491bceb",
+      "records": [
+        {
+          "id": "nagasaki-peace-park",
+          "changes": [
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/f/f5/20190202_Nagasaki_Peace_Park_Statue_of_Peace-2.jpg",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Peace_park_-_panoramio_%281%29.jpg"
+            },
+            {
+              "path": ["imageMetadata", "license"],
+              "beforePresent": true,
+              "before": "CC0",
+              "afterPresent": true,
+              "after": "CC BY-SA 3.0"
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Balon Greyjoy",
+              "afterPresent": true,
+              "after": "Masoud Akbari"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://commons.wikimedia.org/wiki/File:20190202_Nagasaki_Peace_Park_Statue_of_Peace-2.jpg",
+              "afterPresent": true,
+              "after": "https://commons.wikimedia.org/wiki/File:Peace_park_-_panoramio_(1).jpg"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
