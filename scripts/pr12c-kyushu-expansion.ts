@@ -1031,12 +1031,15 @@ const newPois: NewPoiInput[] = [
     kind: "memorial",
     categories: ["History", "Culture"],
     tags: ["History", "Peace", "Memorial", "Nagasaki City"],
+    // 2026-12-01: the original Statue of Peace photo was deleted from
+    // Commons (Japanese freedom of panorama does not cover sculptures).
+    // Replaced with a photo of the park's flower stairway (no artwork).
     heroImage:
-      "https://upload.wikimedia.org/wikipedia/commons/f/f5/20190202_Nagasaki_Peace_Park_Statue_of_Peace-2.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/1/1c/Peace_park_-_panoramio_%281%29.jpg",
     commonsFilePage:
-      "https://commons.wikimedia.org/wiki/File:20190202_Nagasaki_Peace_Park_Statue_of_Peace-2.jpg",
-    imageAttribution: "Balon Greyjoy",
-    imageLicense: "CC0",
+      "https://commons.wikimedia.org/wiki/File:Peace_park_-_panoramio_(1).jpg",
+    imageAttribution: "Masoud Akbari",
+    imageLicense: "CC BY-SA 3.0",
     coordinates: { lat: 32.7763, lng: 129.8631 },
     budgetMin: 2000,
     budgetRecommended: 4000,
