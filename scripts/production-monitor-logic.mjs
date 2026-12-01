@@ -101,7 +101,7 @@ export function decideIssueAction({ result, failedStep, issues = [] }) {
   return { action: "noop" };
 }
 
-export function redactMonitorErrorLine(value) {
+export function redactMonitorErrorLine(value, maxLength = 280) {
   return String(value)
     .replace(/\u001b\[[0-9;]*m/g, "")
     .replace(/\b(cookie|set-cookie)\b\s*[:=][^\r\n]*/gi, "$1=[redacted]")
@@ -115,5 +115,5 @@ export function redactMonitorErrorLine(value) {
     )
     .replace(/\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b/gi, "[redacted email]")
     .replace(/https?:\/\/[^\s"'<>]+/gi, (url) => url.replace(/[?#].*$/, ""))
-    .slice(0, 280);
+    .slice(0, maxLength);
 }

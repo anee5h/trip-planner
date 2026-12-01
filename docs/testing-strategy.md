@@ -173,6 +173,39 @@ PRODUCTION_BASE_URL=http://127.0.0.1:4173 npx playwright test --config=playwrigh
 
 To silence scheduled runs, disable Production monitor from the repository Actions page. If you configure the optional Better Stack heartbeat, use a 24-hour interval with a grace period for GitHub Actions scheduling delays. Remove the optional BETTERSTACK_HEARTBEAT_URL secret to stop heartbeat pings. With no secret, the workflow skips heartbeat pings and creates no Better Stack monitors.
 
+#### Production error digest and alerts (KAI-350)
+
+[error-alerts.yml](../.github/workflows/error-alerts.yml) turns `public.error_events` into a daily digest and open-an-issue alerts. It runs daily at 08:47 JST (23:47 UTC, the digest) and hourly at minute 17 (immediate-alert check on the last hour only). `workflow_dispatch` takes a `mode` of `daily` or `hourly`. Each run is a few seconds: sparse checkout of `scripts/`, Node, and the `psql` preinstalled on `ubuntu-latest`. There is no `npm ci`, browser or new dependency.
+
+**What is queried.** One read-only transaction (`begin transaction read only`, `set local statement_timeout = '15s'`) through the pooler as the Postgres role `error_alerts_reader`, using the secret `ERROR_ALERTS_DATABASE_URL`. The service-role key is never used. The role has column-level `SELECT` on `created_at`, `message`, `feature`, `route`, `locale`, `app_version`, `commit_sha`, `browser` and `error_name`. It cannot read `user_id`, `stack_head` or `id`, and its only RLS policy is `error_events_alerts_reader_select` (`SELECT` for that role). The role is defined in [20261130232844_error_alerts_reader_kai_350.sql](../supabase/migrations/20261130232844_error_alerts_reader_kai_350.sql), which also holds the rollback SQL. The migration is committed, not applied, and sets no password.
+
+**How events are grouped.** Last 24 h grouped by feature, error name, normalized message and route family (`/destinations/*`, locale prefix dropped). Normalization replaces digit runs, UUIDs, hex hashes, hashed asset filenames and URL hosts and query strings with `{n}`, `{uuid}`, `{hash}` and `{url}`. A group is NEW when it has no occurrence in the 7 days before the window, otherwise KNOWN. `chunk-reload` rows (expected after deploys) are shown as one informational count and never alert. Issues and summaries show only normalized, redacted text, using the same redaction as the production monitor plus connection strings and bearer tokens.
+
+**Thresholds** (constants at the top of [error-alerts-logic.mjs](../scripts/error-alerts-logic.mjs); edit `ALERT_THRESHOLDS` to tune). Volume is tiny, so limits are absolute counts:
+
+| Rule | Default |
+|---|---|
+| NEW group | at least 3 events from at least 2 distinct browsers or 2 distinct app versions |
+| Surge | at least 10 events of one group in the last hour |
+| Crash loop | at least 5 events of one feature within 15 minutes |
+| Close after | 3 consecutive clean daily runs |
+| Hourly comment cooldown | 6 hours between comments on an open issue |
+
+The daily run evaluates the whole 24 h window. The hourly run evaluates only the last hour, so it never re-alerts on old events. A quiet day writes one line ("No errors in the last 24 h") to the job summary and opens nothing.
+
+**Reading the issue.** An alert opens or comments on one issue titled "Production errors need attention", labelled `error-alert`. The body is the scrubbed digest table (status, counts, first and last seen, browsers, app versions, short commit shas), the run link and the tuning hint. Clean daily runs add a marker comment ("Clean daily run 2 of 3"), and the third closes the issue as recovered. Any new alert resets the count.
+
+**Failure and not-configured behaviour.** If `ERROR_ALERTS_DATABASE_URL` is absent the job ends green with a `::notice::` "not configured" and a summary line, and opens no issue. A query failure fails the job with a scrubbed one-line error (host, user, project ref and password are removed) and opens no issue. The optional `BETTERSTACK_ERROR_ALERTS_HEARTBEAT_URL` secret pings on successful daily runs and `/fail` on failed ones; absent, nothing is sent. Use a 24-hour heartbeat interval with a grace period.
+
+**Manual setup (once).**
+
+1. Review, then apply the migration (SQL editor, or `supabase db push`). Set the role password in the dashboard (Database, Roles, `error_alerts_reader`).
+2. Store the pooler connection string as the repository secret. The pooler user is `error_alerts_reader.<project-ref>` and the host is the session pooler (port 5432): `gh secret set ERROR_ALERTS_DATABASE_URL`. The direct connection is IPv6-only and does not work from GitHub runners. URL-encode special characters in the password.
+3. Verify as the role: `select created_at, message from public.error_events limit 1` works; `select user_id from public.error_events` fails with permission denied; `insert`, `update`, `delete` and `create table` fail.
+4. Run the workflow once with `workflow_dispatch` (mode `daily`) and read the job summary.
+
+To stop alerts, disable "Error alerts" on the Actions page or delete the secret. To rotate the password, reset it in the dashboard and update the secret. To remove the role, run the rollback SQL in the migration header.
+
 ## 6. Security, privacy, and public artifacts
 
 - [`check-bundle-secrets.mjs`](../scripts/check-bundle-secrets.mjs) fails closed if `dist/` is missing and scans built JS/HTML/CSS/JSON/map files for service-role JWTs (including decoded JWT payloads), Supabase secret keys, server-key assignments, Resend keys, and generic long secret assignments. Publishable/anon client credentials are intentionally allowed by its pattern policy.
