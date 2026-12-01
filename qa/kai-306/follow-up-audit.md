@@ -234,3 +234,17 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### nagasaki-peace-park
 
 - Changed paths: `heroImage`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+## 6. PR #538 — correct the Meganebashi photo credit to the displayed file
+
+- Date: 2026-12-01.
+- Reason: The hero shows File:Nagasaki_Meganebashi_M5257.jpg, but imageMetadata credited a different Commons file (Megane_Bridge_in_Nagasaki,_Japan,_20240815_1441_3704.jpg by Jakub Hałun, CC BY 4.0). With photo credits now visible on destination pages this would misattribute the photo. Corrected the licence, attribution and source page to the displayed file (Fg2, public domain); the hero image is unchanged. Raised in Devin's review of PR #538.
+- Related PR: [PR #538](https://github.com/anee5h/trip-planner/pull/538) (Open; awaiting checks and review).
+- Canonical SHA-256: `7ee829eb5409` → `98a5058b0d10`.
+- Revert: no.
+
+- Source (2026-12-01): [https://commons.wikimedia.org/wiki/File:Nagasaki_Meganebashi_M5257.jpg](https://commons.wikimedia.org/wiki/File:Nagasaki_Meganebashi_M5257.jpg).
+
+### meganebashi-bridge-nagasaki
+
+- Changed paths: `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.

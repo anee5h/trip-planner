@@ -1304,10 +1304,12 @@ const newPois: NewPoiInput[] = [
     tags: ["Bridge", "History", "Stone Arch", "Nagasaki City"],
     heroImage:
       "https://upload.wikimedia.org/wikipedia/commons/6/6e/Nagasaki_Meganebashi_M5257.jpg",
+    // 2026-12-01: the credit described a different Commons file than the
+    // hero shows; corrected to the displayed file's author and licence.
     commonsFilePage:
-      "https://commons.wikimedia.org/wiki/File:Megane_Bridge_in_Nagasaki,_Japan,_20240815_1441_3704.jpg",
-    imageAttribution: "Jakub Hałun",
-    imageLicense: "CC BY 4.0",
+      "https://commons.wikimedia.org/wiki/File:Nagasaki_Meganebashi_M5257.jpg",
+    imageAttribution: "Fg2",
+    imageLicense: "Public domain",
     coordinates: { lat: 32.7472, lng: 129.8805 },
     budgetMin: 1000,
     budgetRecommended: 3000,
