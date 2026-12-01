@@ -1,4 +1,4 @@
-import { describe, it, expect } from "vitest";
+import { afterEach, describe, it, expect, vi } from "vitest";
 import type { Destination } from "@/shared/types/destination";
 import { runRecommendationPipeline } from "../RecommendationPipeline";
 import { TOKYO_WARDS_GROUP_ID } from "../TokyoWardsConsolidation";
@@ -846,7 +846,17 @@ describe("runRecommendationPipeline — origin-local exclusion (real fixtures)",
     expect(ids).not.toContain("nikko-city");
   });
 
+  afterEach(() => {
+    vi.useRealTimers();
+  });
+
   it("Chiba weekend ranking suppresses ordinary Tokyo rail results", () => {
+    // The seasonal score reads today's date, and this ranking assertion only
+    // holds outside Dec-Apr (shibuya-city enters the Chiba top three then).
+    // Pin an autumn date so the test is deterministic. Winter behaviour is
+    // tracked in KAI-298.
+    vi.useFakeTimers({ toFake: ["Date"] });
+    vi.setSystemTime(new Date("2026-10-15T03:00:00Z"));
     const CHIBA = { lat: 35.6131, lng: 140.1133 };
     const results = runRecommendationPipeline(
       destinationsIndex as Destination[],
