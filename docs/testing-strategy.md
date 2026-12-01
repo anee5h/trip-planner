@@ -193,6 +193,8 @@ To silence scheduled runs, disable Production monitor from the repository Action
 
 The daily run evaluates the whole 24 h window. The hourly run evaluates only the last hour, so it never re-alerts on old events. A quiet day writes one line ("No errors in the last 24 h") to the job summary and opens nothing.
 
+**Trust and abuse limits.** `/api/errors` is a public endpoint, so anyone can POST arbitrary `browser` and `app_version` values and fake the "at least 2 distinct browsers or app versions" condition on the NEW-group alert. This is accepted, not prevented. The damage is bounded: the alert only opens or comments on one deduplicated issue ("Production errors need attention"), the hourly comment cooldown and single-issue design cap the noise, and the endpoint's server-side abuse controls still apply. Stored values are redacted, and the issue shows only normalized, scrubbed text.
+
 **Reading the issue.** An alert opens or comments on one issue titled "Production errors need attention", labelled `error-alert`. The body is the scrubbed digest table (status, counts, first and last seen, browsers, app versions, short commit shas), the run link and the tuning hint. Clean daily runs add a marker comment ("Clean daily run 2 of 3"), and the third closes the issue as recovered. Any new alert resets the count.
 
 **Failure and not-configured behaviour.** If `ERROR_ALERTS_DATABASE_URL` is absent the job ends green with a `::notice::` "not configured" and a summary line, and opens no issue. A query failure fails the job with a scrubbed one-line error (host, user, project ref and password are removed) and opens no issue. The optional `BETTERSTACK_ERROR_ALERTS_HEARTBEAT_URL` secret pings on successful daily runs and `/fail` on failed ones; absent, nothing is sent. Use a 24-hour heartbeat interval with a grace period.
@@ -204,7 +206,7 @@ The daily run evaluates the whole 24 h window. The hourly run evaluates only the
 3. Verify as the role: `select created_at, message from public.error_events limit 1` works; `select user_id from public.error_events` fails with permission denied; `insert`, `update`, `delete` and `create table` fail.
 4. Run the workflow once with `workflow_dispatch` (mode `daily`) and read the job summary.
 
-To stop alerts, disable "Error alerts" on the Actions page or delete the secret. To rotate the password, reset it in the dashboard and update the secret. To remove the role, run the rollback SQL in the migration header.
+To stop alerts, disable "Error alerts" on the Actions page or delete the secret. To rotate the password, set the new password in the dashboard, update the secret immediately, then run the workflow with `workflow_dispatch` (mode `hourly`) to confirm. If the password is reset but `ERROR_ALERTS_DATABASE_URL` is not updated, the hourly run fails on every run (up to 24 times a day) plus the daily run. A failed query opens no issue, so the signal is the failed-run emails and the Actions page (and the Better Stack `/fail` ping if configured). To remove the role, run the rollback SQL in the migration header.
 
 ## 6. Security, privacy, and public artifacts
 

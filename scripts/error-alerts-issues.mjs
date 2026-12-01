@@ -31,7 +31,7 @@ function postComment(repository, issueNumber, body) {
     "--method",
     "POST",
     `repos/${repository}/issues/${issueNumber}/comments`,
-    "--field",
+    "--raw-field",
     "body=" + body,
   ]);
 }
@@ -82,11 +82,11 @@ export function runIssueStep(env = process.env, log = console.log) {
         "--method",
         "POST",
         `repos/${repository}/issues`,
-        "--field",
+        "--raw-field",
         "title=" + ISSUE_TITLE,
-        "--field",
+        "--raw-field",
         "body=" + renderIssueBody(analysis, { runUrl }),
-        "--field",
+        "--raw-field",
         "labels[]=" + ISSUE_LABEL,
       ]);
       log("Opened the error-alert issue.");
@@ -117,7 +117,7 @@ export function runIssueStep(env = process.env, log = console.log) {
         "--method",
         "PATCH",
         `repos/${repository}/issues/${decision.issueNumber}`,
-        "--field",
+        "--raw-field",
         "state=closed",
       ]);
       log("Commented that errors recovered and closed the issue.");
