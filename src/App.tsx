@@ -157,13 +157,16 @@ function StandardShell() {
     <>
       <TripContextProvider>
         <AuthModalProvider>
+          {/* KAI-419: the floating bottom nav's space is reserved after the
+              footer (not on <main>) so the footer links clear the pill too.
+              --bottom-nav-offset is 0 from md up. */}
           <div
             data-app-shell="standard"
-            className="flex min-h-screen flex-col bg-background text-foreground"
+            className="flex min-h-screen flex-col bg-background pb-[var(--bottom-nav-offset)] text-foreground"
           >
             <Navbar />
             <AnalyticsConsentBanner />
-            <main className="flex-grow pb-[calc(5.5rem+env(safe-area-inset-bottom))] md:pb-0">
+            <main className="flex-grow">
               <AppRoutes />
             </main>
             <Footer />
