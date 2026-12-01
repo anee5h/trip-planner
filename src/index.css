@@ -52,6 +52,42 @@
     --border-subtle: 214.3 31.8% 91.4%;
     --text-primary: 222.2 84% 4.9%;
     --text-secondary: 215.4 16.3% 40%;
+
+    /* KAI-419: glass tokens (locale-neutral). Use them through the .glass
+     * classes below, which carry the solid fallbacks; see docs/glass-ui.md.
+     * --glass-alpha is sized so slate-600 labels keep 4.5:1 over a PURE
+     * BLACK backdrop (worst case for light glass), not an average photo. */
+    --glass-tint: 255 255 255;
+    --glass-alpha: 0.84;
+    /* Sheets host arbitrary form text over the dimmed modal overlay, so
+       they use a thicker material. */
+    --glass-alpha-thick: 0.95;
+    --glass-solid: 255 255 255;
+    --glass-blur: 20px;
+    --glass-saturate: 180%;
+    --glass-border: rgb(15 23 42 / 0.08);
+    --glass-border-solid: rgb(226 232 240);
+    --glass-highlight: inset 0 1px 0 0 rgb(255 255 255 / 0.7);
+    --glass-shadow:
+      0 10px 30px -12px rgb(15 23 42 / 0.3), 0 2px 8px -2px rgb(15 23 42 / 0.1);
+
+    /* KAI-419: floating bottom nav geometry. --bottom-nav-offset is the
+     * space content must leave free at the bottom of the viewport on phones
+     * (pill height + gap below and above it + home indicator). It is pure
+     * CSS so it exists on first paint, before React mounts. It equals the
+     * old hard-coded 5.5rem when the safe-area inset is 0. */
+    --bottom-nav-height: 4rem;
+    --bottom-nav-gap: 0.75rem;
+    --bottom-nav-offset: calc(
+      var(--bottom-nav-height) + 2 * var(--bottom-nav-gap) +
+        env(safe-area-inset-bottom, 0px)
+    );
+  }
+
+  @media (min-width: 768px) {
+    :root {
+      --bottom-nav-offset: 0px;
+    }
   }
 
   .dark {
@@ -99,6 +135,18 @@
     --border-subtle: 217.2 24% 24%;
     --text-primary: 210 40% 98%;
     --text-secondary: 215 20.2% 70%;
+
+    /* KAI-419: dark glass (slate-900). Alpha keeps slate-300 labels at
+     * 4.5:1 over a PURE WHITE backdrop (worst case for dark glass). */
+    --glass-tint: 15 23 42;
+    --glass-alpha: 0.8;
+    --glass-alpha-thick: 0.92;
+    --glass-solid: 15 23 42;
+    --glass-border: rgb(255 255 255 / 0.1);
+    --glass-border-solid: rgb(51 65 85);
+    --glass-highlight: inset 0 1px 0 0 rgb(255 255 255 / 0.08);
+    --glass-shadow:
+      0 10px 30px -12px rgb(0 0 0 / 0.6), 0 2px 8px -2px rgb(0 0 0 / 0.4);
   }
 }
 
@@ -109,6 +157,11 @@
   body {
     background-color: hsl(var(--background));
     color: hsl(var(--foreground));
+    /* KAI-419: index.html uses viewport-fit=cover so the bottom nav can
+       respect the home indicator. Keep content out of the side insets
+       (notch in landscape); both are 0 in portrait. */
+    padding-left: env(safe-area-inset-left, 0px);
+    padding-right: env(safe-area-inset-right, 0px);
     font-family: "Geist", sans-serif;
     font-feature-settings:
       "rlig" 1,
@@ -135,6 +188,70 @@
     select,
     textarea {
       font-size: 16px !important;
+    }
+  }
+}
+
+/* KAI-419: glass surfaces. Apply through GlassSurface
+   (src/shared/components/ui/GlassSurface.tsx); docs/glass-ui.md has the
+   rules. Order matters: solid default -> translucent only where a
+   backdrop filter exists -> user-preference fallbacks last. */
+@layer components {
+  .glass-thick {
+    --glass-alpha: var(--glass-alpha-thick);
+  }
+
+  /* Solid, opaque default. This is what browsers without backdrop-filter
+     support render, regardless of reduced-transparency support. */
+  .glass {
+    background-color: rgb(var(--glass-solid));
+    border-color: var(--glass-border-solid);
+    box-shadow: var(--glass-highlight), var(--glass-shadow);
+  }
+
+  @supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+    .glass {
+      background-color: rgb(var(--glass-tint) / var(--glass-alpha));
+      border-color: var(--glass-border);
+    }
+
+    /* Only fixed chrome (bottom nav, top header, phone sheet) may blur.
+       Never on scrolling children, never on an animated or transformed
+       element or inside a transformed ancestor. */
+    .glass-blur {
+      -webkit-backdrop-filter: blur(var(--glass-blur))
+        saturate(var(--glass-saturate));
+      backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+    }
+
+    /* Two-layer cap: while any modal dialog is open, chrome that yields
+       (header, bottom nav) drops its filter and goes solid, so the dialog
+       is the only blurred layer. Both sit under the dialog's dimmed
+       overlay, so the switch is not visible. */
+    :root:has([aria-modal="true"]) .glass-yield {
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+      background-color: rgb(var(--glass-solid));
+    }
+  }
+
+  @media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+    .glass {
+      background-color: rgb(var(--glass-solid));
+      border-color: var(--glass-border-solid);
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+    }
+  }
+
+  @media (forced-colors: active) {
+    .glass {
+      background-color: Canvas;
+      color: CanvasText;
+      border-color: CanvasText;
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+      box-shadow: none;
     }
   }
 }
