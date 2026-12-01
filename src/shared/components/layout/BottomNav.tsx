@@ -9,12 +9,13 @@ import {
 import { GlassSurface } from "@/shared/components/ui/GlassSurface";
 
 // KAI-419: every cell fills its grid column and the pill height minus the
-// pill padding (about 71x56 at 390px, 57x56 at 320px), so each target is
-// at least 44x44. Focus uses an outline (not a box-shadow ring) so it
+// pill padding (about 71x56 at 390px, 59x56 at 320px), so each target is
+// at least 44x44. Below 360px the side inset tightens to 8px so the longest
+// JA label (パスポート, 55px at 11px) fits without truncating or wrapping. Focus uses an outline (not a box-shadow ring) so it
 // survives forced-colors mode; colour changes are the only transition and
 // only when motion is allowed.
 const ITEM_BASE =
-  "flex h-full min-w-0 flex-col items-center justify-center gap-0.5 rounded-full px-0.5 outline-none focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-solid focus-visible:outline-emerald-700 dark:focus-visible:outline-emerald-400 motion-safe:transition-colors";
+  "flex h-full min-w-0 flex-col items-center justify-center gap-0.5 rounded-full outline-none focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-solid focus-visible:outline-emerald-700 dark:focus-visible:outline-emerald-400 motion-safe:transition-colors";
 // Active items sit on an OPAQUE capsule so their contrast does not depend
 // on whatever is behind the glass. Forced colors drops backgrounds, so the
 // active item gets a system-colour outline there instead.
@@ -148,7 +149,7 @@ export default function BottomNav() {
       aria-label="Mobile Navigation"
       hidden={isTyping || undefined}
       data-bottom-nav
-      className="fixed inset-x-3 bottom-[calc(var(--bottom-nav-gap)+env(safe-area-inset-bottom,0px))] z-40 mx-auto h-[var(--bottom-nav-height)] max-w-md rounded-full border p-1 md:hidden"
+      className="fixed inset-x-3 max-[359px]:inset-x-2 bottom-[calc(var(--bottom-nav-gap)+env(safe-area-inset-bottom,0px))] z-40 mx-auto h-[var(--bottom-nav-height)] max-w-md rounded-full border p-1 md:hidden"
     >
       <div className="grid h-full grid-cols-5">
         <NavItem

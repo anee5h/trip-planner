@@ -59,9 +59,10 @@
      * BLACK backdrop (worst case for light glass), not an average photo. */
     --glass-tint: 255 255 255;
     --glass-alpha: 0.84;
-    /* Sheets host arbitrary form text over the dimmed modal overlay, so
-       they use a thicker material. */
-    --glass-alpha-thick: 0.95;
+    /* Sheets host arbitrary form text (down to slate-500 helper text) over
+       the dimmed modal overlay, so they use a much thicker material:
+       slate-500 needs 4.5:1 even if the overlay behind were black. */
+    --glass-alpha-thick: 0.98;
     --glass-solid: 255 255 255;
     --glass-blur: 20px;
     --glass-saturate: 180%;
