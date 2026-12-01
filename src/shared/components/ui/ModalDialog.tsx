@@ -1,4 +1,5 @@
 import { useEffect, useRef } from "react";
+import { GlassSurface } from "./GlassSurface";
 
 interface ModalDialogProps {
   titleId: string;
@@ -80,21 +81,25 @@ export default function ModalDialog({
   }, [opener]);
 
   return (
+    // KAI-419: the overlay only dims; it must not blur. The sheet is the
+    // single blurred layer while it is open (header and bottom nav yield
+    // their blur to any aria-modal dialog).
     <div
       data-trip-dialog-overlay
-      className="fixed inset-0 z-50 flex items-end justify-center bg-slate-950/60 p-4 backdrop-blur-sm sm:items-center"
+      className="fixed inset-0 z-50 flex items-end justify-center bg-slate-950/60 p-4 sm:items-center"
     >
-      <div
+      <GlassSurface
+        variant="sheet"
         ref={dialogRef}
         role="dialog"
         aria-modal="true"
         aria-labelledby={titleId}
         tabIndex={-1}
         data-trip-dialog
-        className={`max-h-[calc(100dvh-2rem)] w-full max-w-lg overflow-y-auto rounded-3xl border border-slate-200 bg-white p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] shadow-2xl focus:outline-none dark:border-slate-800 dark:bg-slate-950 sm:p-6 ${className}`}
+        className={`max-h-[calc(100dvh-2rem)] w-full max-w-lg overflow-y-auto rounded-3xl border p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] focus:outline-none sm:p-6 ${className}`}
       >
         {children}
-      </div>
+      </GlassSurface>
     </div>
   );
 }

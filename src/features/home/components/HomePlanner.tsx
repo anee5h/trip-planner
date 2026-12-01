@@ -37,6 +37,7 @@ import {
 import type { HomepageTripDuration } from "@/shared/types/homePlannerState";
 import type { CarMode } from "@/shared/utils/carMode";
 import { useTranslation } from "react-i18next";
+import { GlassSurface } from "@/shared/components/ui/GlassSurface";
 
 interface HomePlannerProps {
   vibe: string;
@@ -949,7 +950,12 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
       </div>
 
       <div className="space-y-2 lg:hidden">
-        <div className="home-planner-card rounded-2xl border border-slate-200 bg-white p-3 shadow-md dark:border-[hsl(var(--border-subtle))] dark:bg-[hsl(var(--surface-card))]">
+        {/* KAI-419: glass content card (tint, inner border, highlight and
+            shadow; never blurred because it scrolls with the page). */}
+        <GlassSurface
+          variant="content"
+          className="home-planner-card rounded-2xl border p-3"
+        >
           <div className="home-planner-rows divide-y divide-slate-100 dark:divide-slate-800">
             {/* Vibe row — always clickable */}
             <button
@@ -1077,7 +1083,7 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
               {t("home.surprise")}
             </Button>
           </div>
-        </div>
+        </GlassSurface>
         {mobileField === "transport" ? (
           <TransportOptionSheet
             title={t("home.transport")}
