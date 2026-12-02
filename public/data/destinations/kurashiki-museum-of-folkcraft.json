@@ -213,5 +213,13 @@
   "wikipediaLanguage": "ja",
   "wikipediaUrl": "https://ja.wikipedia.org/wiki/%E5%80%89%E6%95%B7%E6%B0%91%E8%97%9D%E9%A4%A8",
   "wikipediaPageId": 916845,
-  "wikidataId": "Q11386763"
+  "wikidataId": "Q11386763",
+  "closurePeriods": [
+    {
+      "start": "12-29",
+      "end": "01-01",
+      "sourceUrl": "https://www.callcenter-kurashiki-city.jp/faq/detail.aspx?id=1035",
+      "checkedOn": "2026-12-02"
+    }
+  ]
 }

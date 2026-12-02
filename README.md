@@ -229,3 +229,7 @@ The current `docs/` tree is intentionally focused on active Meguruto guidance. H
 **Aneesh Patil — independent developer**
 
 [anee5h.com](https://anee5h.com)
+
+## Automated review
+
+Pull requests get an automated Claude Code review via `.github/workflows/claude-code-review.yml`. Mention `@claude` in a PR comment to ask for help.

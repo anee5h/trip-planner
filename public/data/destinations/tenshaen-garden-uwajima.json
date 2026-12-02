@@ -199,5 +199,13 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://www.city.uwajima.ehime.jp/site/datehaku-top/datehaku-riyou.html",
     "verifiedAt": "2026-09-05"
-  }
+  },
+  "closurePeriods": [
+    {
+      "start": "12-28",
+      "end": "01-01",
+      "sourceUrl": "https://www.iyokannet.jp/spot/662",
+      "checkedOn": "2026-12-02"
+    }
+  ]
 }

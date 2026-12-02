@@ -201,5 +201,13 @@
     "detail": "Canonical arrival Morioka Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
-  }
+  },
+  "closurePeriods": [
+    {
+      "start": "12-29",
+      "end": "01-03",
+      "sourceUrl": "https://tezukurimura.com/qanda/",
+      "checkedOn": "2026-12-02"
+    }
+  ]
 }
