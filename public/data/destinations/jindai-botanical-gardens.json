@@ -209,5 +209,13 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://www.tokyo-park.or.jp/park/jindai/",
     "verifiedAt": "2026-09-05"
-  }
+  },
+  "closurePeriods": [
+    {
+      "start": "12-29",
+      "end": "01-01",
+      "sourceUrl": "https://www.tokyo-park.or.jp/park/jindai/assets/%E5%9C%92%E5%86%85%E3%83%9E%E3%83%83%E3%83%97%EF%BC%88English%EF%BC%89.pdf?date=20260203180911",
+      "checkedOn": "2026-12-02"
+    }
+  ]
 }

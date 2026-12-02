@@ -61,6 +61,7 @@ export const CLIENT_INDEX_FIELDS = [
   "comfort",
   "businessHours",
   "openingHours",
+  "closurePeriods",
   "relationships",
 ] as const;
 

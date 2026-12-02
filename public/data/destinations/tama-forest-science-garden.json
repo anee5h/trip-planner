@@ -203,5 +203,13 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://www.ffpri.go.jp/tmk/visit/index.html",
     "verifiedAt": "2026-09-05"
-  }
+  },
+  "closurePeriods": [
+    {
+      "start": "12-26",
+      "end": "01-06",
+      "sourceUrl": "https://www.ffpri.go.jp/tmk/visit/question2.html",
+      "checkedOn": "2026-12-02"
+    }
+  ]
 }
