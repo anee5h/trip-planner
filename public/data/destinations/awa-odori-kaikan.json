@@ -188,5 +188,13 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
-  }
+  },
+  "closurePeriods": [
+    {
+      "start": "12-28",
+      "end": "01-01",
+      "sourceUrl": "https://www.awaodori-kaikan.jp/",
+      "checkedOn": "2026-12-02"
+    }
+  ]
 }

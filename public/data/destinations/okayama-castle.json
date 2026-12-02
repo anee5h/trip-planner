@@ -236,5 +236,13 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://okayama-castle.jp/",
     "verifiedAt": "2026-09-05"
-  }
+  },
+  "closurePeriods": [
+    {
+      "start": "12-29",
+      "end": "12-31",
+      "sourceUrl": "https://okayama-castle.jp/guide/",
+      "checkedOn": "2026-12-02"
+    }
+  ]
 }

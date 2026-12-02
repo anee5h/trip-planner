@@ -203,5 +203,13 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://www.tokyo-zoo.net/zoo/ueno/",
     "verifiedAt": "2026-09-05"
-  }
+  },
+  "closurePeriods": [
+    {
+      "start": "12-29",
+      "end": "01-01",
+      "sourceUrl": "https://www.tokyo-zoo.net/ueno/visitor-info/tickets/",
+      "checkedOn": "2026-12-02"
+    }
+  ]
 }

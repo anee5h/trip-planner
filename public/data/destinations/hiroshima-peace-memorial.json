@@ -225,5 +225,13 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Hiroshima_Peace_Memorial_Museum",
   "wikipediaPageId": 6207496,
-  "wikidataId": "Q1200076"
+  "wikidataId": "Q1200076",
+  "closurePeriods": [
+    {
+      "start": "12-30",
+      "end": "12-31",
+      "sourceUrl": "https://www.pcf.city.hiroshima.jp/hpcf/oshirase/heiwagakushu/information.pdf?20251029=",
+      "checkedOn": "2026-12-02"
+    }
+  ]
 }

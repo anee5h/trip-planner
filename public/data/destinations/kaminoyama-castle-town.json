@@ -224,5 +224,13 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
-  }
+  },
+  "closurePeriods": [
+    {
+      "start": "12-29",
+      "end": "12-31",
+      "sourceUrl": "https://www.kaminoyama-castle.info/Original-HP/contact.html",
+      "checkedOn": "2026-12-02"
+    }
+  ]
 }
