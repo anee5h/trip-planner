@@ -4136,6 +4136,14 @@
     },
     "businessHours": "09:30-16:30, last entry 16:00, closed Wednesdays (Dec 29-Jan 1)",
     "openingHours": "09:30-16:30, last entry 16:00, closed Wednesdays (Dec 29-Jan 1)",
+    "closurePeriods": [
+      {
+        "start": "12-29",
+        "end": "01-01",
+        "sourceUrl": "https://www.city.chiba.jp/zoo/guide/index.html",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "chiba-city"
     }
@@ -11413,6 +11421,14 @@
       "walkingIntensity": 8
     },
     "businessHours": "Mar–Nov 07:30–19:00 (Aug until 20:00; Aug 5–6 until 21:00); Dec–Feb 07:30–18:00; last entry 30 min before close; closed Dec 30–31. Online reservation required for the 07:30–08:30 window and the last hour of the day.",
+    "closurePeriods": [
+      {
+        "start": "12-30",
+        "end": "12-31",
+        "sourceUrl": "https://www.pcf.city.hiroshima.jp/hpcf/oshirase/heiwagakushu/information.pdf?20251029=",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "hiroshima-city"
     }
@@ -18431,6 +18447,14 @@
       "walkingIntensity": 8
     },
     "businessHours": "09:00–17:00 (last admission 16:30); closed Dec 26–Jan 1",
+    "closurePeriods": [
+      {
+        "start": "12-26",
+        "end": "01-01",
+        "sourceUrl": "https://kochipark.jp/kochijyo/usage-fee/",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "kochi-city"
     }
@@ -27616,6 +27640,14 @@
       "walkingIntensity": 8
     },
     "businessHours": "09:00 - 17:00 (Daily)",
+    "closurePeriods": [
+      {
+        "start": "12-29",
+        "end": "12-31",
+        "sourceUrl": "https://nijo-jocastle.city.kyoto.lg.jp/guide/annai/?lang=zh-hans",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "featuredDestinationIds": [],
       "nearbyDestinationIds": [],
@@ -30511,6 +30543,14 @@
       "walkingIntensity": 8
     },
     "businessHours": "09:00 - 17:00 (Last admission 16:30)",
+    "closurePeriods": [
+      {
+        "start": "12-28",
+        "end": "01-01",
+        "sourceUrl": "https://osakacastle.net/guide/",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "featuredDestinationIds": [],
       "nearbyDestinationIds": ["kyoto-city", "uji-city", "miyazu-city"],
@@ -33468,6 +33508,14 @@
       "walkingIntensity": 8
     },
     "businessHours": "09:00 - 17:00 (Jun–Sep to 18:00)",
+    "closurePeriods": [
+      {
+        "start": "12-30",
+        "end": "01-01",
+        "sourceUrl": "https://sannaimaruyama.pref.aomori.jp/events/event/event-1426/",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "aomori-city"
     }
@@ -38060,6 +38108,14 @@
     },
     "businessHours": "09:30-17:00, closed Mon (Dec 29-Jan 1)",
     "openingHours": "09:30-17:00, closed Mon (Dec 29-Jan 1)",
+    "closurePeriods": [
+      {
+        "start": "12-29",
+        "end": "01-01",
+        "sourceUrl": "https://www.tokyo-zoo.net/tama/visitor-info/tickets/index.html",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "hino-city"
     }
@@ -42128,6 +42184,14 @@
     },
     "businessHours": "09:30 - 17:00 (Closed Mondays)",
     "openingHours": "09:30-17:00, closed Mon (Dec 29-Jan 1), last entry 16:00",
+    "closurePeriods": [
+      {
+        "start": "12-29",
+        "end": "01-01",
+        "sourceUrl": "https://www.tokyo-zoo.net/ueno/visitor-info/tickets/",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "ueno-taito"
     }
@@ -45551,6 +45615,14 @@
     },
     "businessHours": "09:00-17:00 (last entry 16:30), closed Dec 29-Jan 1",
     "openingHours": "09:00-17:00 (last entry 16:30), closed Dec 29-Jan 1",
+    "closurePeriods": [
+      {
+        "start": "12-29",
+        "end": "01-01",
+        "sourceUrl": "https://www.tokyo-park.or.jp/park/hama-rikyu/",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "chuo-city"
     }
@@ -46012,6 +46084,14 @@
     },
     "businessHours": "09:00 - 17:00 (Last entry 16:30; closed Dec 29 - Jan 1)",
     "openingHours": "09:00-17:00",
+    "closurePeriods": [
+      {
+        "start": "12-29",
+        "end": "01-01",
+        "sourceUrl": "https://www.tokyo-park.or.jp/park/kiyosumi/",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "koto-city"
     }
@@ -47632,6 +47712,14 @@
     },
     "businessHours": "09:30 - 16:00 (Last entry 15:30; opens 09:00 in April); closed Mondays (unless public holiday) and Dec 26 - Jan 6",
     "openingHours": "09:30-16:00, closed Mon (Dec 29-Jan 4)",
+    "closurePeriods": [
+      {
+        "start": "12-26",
+        "end": "01-06",
+        "sourceUrl": "https://www.ffpri.go.jp/tmk/visit/question2.html",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "hachioji-tokyo"
     }
@@ -48175,6 +48263,14 @@
     },
     "businessHours": "09:30-17:00, closed Mon (Dec 29-Jan 1)",
     "openingHours": "09:30-17:00, closed Mon (Dec 29-Jan 1)",
+    "closurePeriods": [
+      {
+        "start": "12-29",
+        "end": "01-01",
+        "sourceUrl": "https://www.tokyo-park.or.jp/park/jindai/assets/%E5%9C%92%E5%86%85%E3%83%9E%E3%83%83%E3%83%97%EF%BC%88English%EF%BC%89.pdf?date=20260203180911",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "chofu-tokyo"
     }
@@ -48881,6 +48977,14 @@
     },
     "businessHours": "09:30 - 17:00 (Mar–Oct), 09:30 - 16:30 (Nov–Feb), closed Dec 31 - Jan 1 + February maintenance period; extended hours during festivals (see official calendar)",
     "openingHours": "09:30-17:00 (Mar-Oct), 09:30-16:30 (Nov-Feb), closed Dec 31-Jan 1 + Feb maintenance",
+    "closurePeriods": [
+      {
+        "start": "12-31",
+        "end": "01-01",
+        "sourceUrl": "https://www.showakinen-koen.jp/park-information/schedule/",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "tachikawa-tokyo"
     }
@@ -49689,6 +49793,14 @@
       "walkingIntensity": 8
     },
     "businessHours": "09:00–18:00 (Mar 16–Sep 15); 09:00–17:00 (Sep 16–Mar 15); entry until 30 min before close; closed Dec 29–31",
+    "closurePeriods": [
+      {
+        "start": "12-29",
+        "end": "12-31",
+        "sourceUrl": "https://shukkeien.jp/pdf/guidemap_ja.pdf",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "hiroshima-city"
     }
@@ -50512,6 +50624,14 @@
     "walkingIntensity": "medium",
     "businessHours": "09:00 - 17:00 (Last entry 16:30; closed Dec 29 - 30)",
     "openingHours": "09:00 - 17:00 (Last entry 16:30)",
+    "closurePeriods": [
+      {
+        "start": "12-29",
+        "end": "12-30",
+        "sourceUrl": "https://www.himeji-machishin.jp/ryokka/kokoen/en/guidance/index.html",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "himeji-city"
     }
@@ -51797,6 +51917,14 @@
     },
     "walkingIntensity": "medium",
     "businessHours": "09:00 - 17:30 (Last entry 17:00; closed Dec 29 - 31)",
+    "closurePeriods": [
+      {
+        "start": "12-29",
+        "end": "12-31",
+        "sourceUrl": "https://wakayamajo.jp/",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "wakayama-city"
     }
@@ -59290,6 +59418,14 @@
       "walkingIntensity": 8
     },
     "businessHours": "Open year-round; gate hours vary by month; closed Dec 29–31",
+    "closurePeriods": [
+      {
+        "start": "12-29",
+        "end": "12-31",
+        "sourceUrl": "https://www.city.takamatsu.kagawa.jp/smph/kurashi/kurashi/shisetsu/park/tamamo/bunzai2018060.html",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "takamatsu-city"
     }
@@ -59551,6 +59687,14 @@
       "walkingIntensity": 5
     },
     "businessHours": "09:30–17:00 (last admission 16:30); special exhibitions may run to 19:00 Tue–Sat and holidays; closed Mondays and Dec 29–Jan 3",
+    "closurePeriods": [
+      {
+        "start": "12-29",
+        "end": "01-03",
+        "sourceUrl": "https://www.city.takamatsu.kagawa.jp/museum/takamatsu/index.html?site=pcz",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "takamatsu-city"
     }
@@ -60165,6 +60309,14 @@
       "walkingIntensity": 5
     },
     "businessHours": "09:40–18:00 (last admission 17:30); closed Mondays, except the first Monday of each month is open and the following Tuesday is closed (a holiday Monday closes the following day); closed Dec 29–Jan 3",
+    "closurePeriods": [
+      {
+        "start": "12-29",
+        "end": "01-03",
+        "sourceUrl": "https://www.ehime-art.jp/guide/",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "matsuyama-city"
     }
@@ -60252,6 +60404,14 @@
       "walkingIntensity": 3
     },
     "businessHours": "09:00–20:00; closed Dec 28–Jan 1 and on the 2nd Wednesday of Feb, Jun, Sep, and Dec (next day if a holiday)",
+    "closurePeriods": [
+      {
+        "start": "12-28",
+        "end": "01-01",
+        "sourceUrl": "https://www.awaodori-kaikan.jp/",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "tokushima-city"
     }
@@ -60426,6 +60586,14 @@
       "walkingIntensity": 3
     },
     "businessHours": "09:30–17:00 (last admission 16:30); closed Mondays (next day if a holiday), Dec 29–Jan 4, and during exhibition changes",
+    "closurePeriods": [
+      {
+        "start": "12-29",
+        "end": "01-04",
+        "sourceUrl": "https://art.bunmori.tokushima.jp/info/index_en.html",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "tokushima-city"
     }
@@ -60774,6 +60942,14 @@
       "walkingIntensity": 3
     },
     "businessHours": "09:30–17:00 (last admission 16:30); closed the 4th Monday (next day if a holiday) and Dec 28–31",
+    "closurePeriods": [
+      {
+        "start": "12-28",
+        "end": "12-31",
+        "sourceUrl": "https://doitsukan.com/",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "naruto-city"
     }
@@ -61905,6 +62081,14 @@
       "walkingIntensity": 3
     },
     "businessHours": "09:00–17:00 (last admission 16:30); closed Tuesdays and Dec 29–Jan 3; exhibition-change closures may apply",
+    "closurePeriods": [
+      {
+        "start": "12-29",
+        "end": "01-03",
+        "sourceUrl": "https://www.city.uwajima.ehime.jp/site/datehaku-top/datehaku-riyou.html",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "uwajima-city"
     }
@@ -62079,6 +62263,14 @@
       "walkingIntensity": 5
     },
     "businessHours": "08:30–16:30 (to 17:00 Apr–Jun); closed Mondays from the 2nd Monday of Dec through Feb and Dec 28–Jan 1",
+    "closurePeriods": [
+      {
+        "start": "12-28",
+        "end": "01-01",
+        "sourceUrl": "https://www.iyokannet.jp/spot/662",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "uwajima-city"
     }
@@ -62336,6 +62528,14 @@
       "walkingIntensity": 8
     },
     "businessHours": "09:00–17:30 (last admission 17:00); closed Dec 29–31; occasional closure for weather/inspection",
+    "closurePeriods": [
+      {
+        "start": "12-29",
+        "end": "12-31",
+        "sourceUrl": "https://okayama-castle.jp/guide/",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "okayama-city"
     }
@@ -62612,6 +62812,14 @@
       "walkingIntensity": 3
     },
     "businessHours": "09:00–17:00 (last entry 16:30); closed Mondays (or next weekday if Monday is a holiday), Dec 28–Jan 4, and during exhibition changes",
+    "closurePeriods": [
+      {
+        "start": "12-28",
+        "end": "01-04",
+        "sourceUrl": "https://www.city.okayama.jp/orientmuseum/0000022022.html",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "okayama-city"
     }
@@ -62972,6 +63180,14 @@
       "walkingIntensity": 3
     },
     "businessHours": "10:00–17:00 (last entry 16:30); closed Mondays (open on holidays; open during GW and Obon), Dec 29–Jan 1; shop entrance free",
+    "closurePeriods": [
+      {
+        "start": "12-29",
+        "end": "01-01",
+        "sourceUrl": "https://www.callcenter-kurashiki-city.jp/faq/detail.aspx?id=1035",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "kurashiki-city"
     }
@@ -63421,6 +63637,14 @@
       "walkingIntensity": 1
     },
     "businessHours": "Mar–Jul 08:30–18:00; Aug 08:30–19:00 (until 20:00 Aug 5–6); Sep–Nov 08:30–18:00; Dec–Feb 08:30–17:00. Free. Closed Dec 30–31.",
+    "closurePeriods": [
+      {
+        "start": "12-30",
+        "end": "12-31",
+        "sourceUrl": "https://www.pcf.city.hiroshima.jp/hpcf/oshirase/heiwagakushu/information.pdf?20251029=",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "hiroshima-city"
     }
@@ -67024,6 +67248,14 @@
       "walkingIntensity": 4
     },
     "businessHours": "09:00 - 17:00; closed year-end (Dec 31 – Jan 2)",
+    "closurePeriods": [
+      {
+        "start": "12-29",
+        "end": "01-03",
+        "sourceUrl": "https://tezukurimura.com/qanda/",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "morioka-city"
     }
@@ -68120,6 +68352,14 @@
       "walkingIntensity": 3
     },
     "businessHours": "09:00 - 16:30; closed 1st & 3rd Mondays (Tue if holiday) and Dec 29 – Jan 3; free",
+    "closurePeriods": [
+      {
+        "start": "12-29",
+        "end": "01-03",
+        "sourceUrl": "https://www.gakushubunka.jp/bunsyokan/access/",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "parentDestinationId": "yamagata-city"
     }
@@ -68219,6 +68459,14 @@
       "walkingIntensity": 8
     },
     "businessHours": "Keep 09:00 - 17:15 (last entry 16:45); closed Thursdays (preceding Wednesday if Thursday is a holiday) and Dec 29 – 31",
+    "closurePeriods": [
+      {
+        "start": "12-29",
+        "end": "12-31",
+        "sourceUrl": "https://www.kaminoyama-castle.info/Original-HP/contact.html",
+        "checkedOn": "2026-12-02"
+      }
+    ],
     "relationships": {
       "gatewayHubId": "yamagata-city"
     }

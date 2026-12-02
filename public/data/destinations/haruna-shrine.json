@@ -125,7 +125,7 @@
     "confidence": "unknown",
     "basis": "No stable crowd vector was verified; the value is neutralized rather than inferred."
   },
-  "reservation": "Reservation requirements are unverified; check the official source before visiting.",
+  "reservation": "Prayer applications are generally not taken in advance; apply in person at the shrine office.",
   "parking": "Parking availability is unverified; check the official source before visiting.",
   "notes": "The destination record is evidence-backed; current prices, opening hours, seasonality, and route times are intentionally not inferred.",
   "notesJa": "公式情報で確認できる範囲を記録しています。料金、営業時間、季節性、所要時間は推測していません。",
@@ -258,7 +258,7 @@
     },
     "noteKey": "destination.scoreEstimatedNote"
   },
-  "reservationJa": "予約の要否は未確認のため、訪問前に公式情報をご確認ください。",
+  "reservationJa": "ご祈祷は原則として予約受付がありません。授与所で直接お申し込みください。",
   "parkingJa": "駐車場の有無は未確認のため、訪問前に公式情報をご確認ください。",
   "bestSeason": "Spring & Autumn",
   "bestMonths": [5, 10],

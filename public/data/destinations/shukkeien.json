@@ -185,5 +185,13 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://shukkeien.jp/en/",
     "verifiedAt": "2026-09-05"
-  }
+  },
+  "closurePeriods": [
+    {
+      "start": "12-29",
+      "end": "12-31",
+      "sourceUrl": "https://shukkeien.jp/pdf/guidemap_ja.pdf",
+      "checkedOn": "2026-12-02"
+    }
+  ]
 }

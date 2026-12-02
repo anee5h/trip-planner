@@ -221,5 +221,13 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://www.tokyo-park.or.jp/park/hama-rikyu/",
     "verifiedAt": "2026-09-05"
-  }
+  },
+  "closurePeriods": [
+    {
+      "start": "12-29",
+      "end": "01-01",
+      "sourceUrl": "https://www.tokyo-park.or.jp/park/hama-rikyu/",
+      "checkedOn": "2026-12-02"
+    }
+  ]
 }

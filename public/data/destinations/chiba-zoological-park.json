@@ -274,5 +274,13 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://www.city.chiba.jp/zoo/",
     "verifiedAt": "2026-09-05"
-  }
+  },
+  "closurePeriods": [
+    {
+      "start": "12-29",
+      "end": "01-01",
+      "sourceUrl": "https://www.city.chiba.jp/zoo/guide/index.html",
+      "checkedOn": "2026-12-02"
+    }
+  ]
 }

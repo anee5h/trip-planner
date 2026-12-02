@@ -248,3 +248,195 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### meganebashi-bridge-nagasaki
 
 - Changed paths: `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+## 7. KAI-330 — source-backed annual closure periods
+
+- Date: 2026-12-02.
+- Reason: Reviewed all 31 records whose English businessHours, openingHours, notes, or reservation fields contain an explicit month/day closure range. Added source-backed annual windows for 29 of them. Iwami Ginzan was omitted because January 1 applies only to Ryugenji Mabu tunnel within the broad destination record; Hiroshima Castle was omitted because official dates conflict and the calendar range is year-specific. The KAI-306 frozen sample separately gains official windows for Nijo Castle and Osaka Castle.
+- Related PR: KAI-330 + KAI-338 closure and reservation data (Local branch ready; PR creation awaits user approval).
+- Canonical SHA-256: `98a5058b0d10` → `2d4ba6ff4867`.
+- Revert: no.
+
+- Source (2026-12-02): [https://www.city.chiba.jp/zoo/guide/index.html](https://www.city.chiba.jp/zoo/guide/index.html).
+- Source (2026-12-02): [https://kochipark.jp/kochijyo/usage-fee/](https://kochipark.jp/kochijyo/usage-fee/).
+- Source (2026-12-02): [https://sannaimaruyama.pref.aomori.jp/events/event/event-1426/](https://sannaimaruyama.pref.aomori.jp/events/event/event-1426/).
+- Source (2026-12-02): [https://www.tokyo-zoo.net/tama/visitor-info/tickets/index.html](https://www.tokyo-zoo.net/tama/visitor-info/tickets/index.html).
+- Source (2026-12-02): [https://www.tokyo-zoo.net/ueno/visitor-info/tickets/](https://www.tokyo-zoo.net/ueno/visitor-info/tickets/).
+- Source (2026-12-02): [https://www.tokyo-park.or.jp/park/hama-rikyu/](https://www.tokyo-park.or.jp/park/hama-rikyu/).
+- Source (2026-12-02): [https://www.tokyo-park.or.jp/park/kiyosumi/](https://www.tokyo-park.or.jp/park/kiyosumi/).
+- Source (2026-12-02): [https://www.ffpri.go.jp/tmk/visit/question2.html](https://www.ffpri.go.jp/tmk/visit/question2.html).
+- Source (2026-12-02): [https://www.tokyo-park.or.jp/park/jindai/assets/%E5%9C%92%E5%86%85%E3%83%9E%E3%83%83%E3%83%97%EF%BC%88English%EF%BC%89.pdf?date=20260203180911](https://www.tokyo-park.or.jp/park/jindai/assets/%E5%9C%92%E5%86%85%E3%83%9E%E3%83%83%E3%83%97%EF%BC%88English%EF%BC%89.pdf?date=20260203180911).
+- Source (2026-12-02): [https://www.showakinen-koen.jp/park-information/schedule/](https://www.showakinen-koen.jp/park-information/schedule/).
+- Source (2026-12-02): [https://www.city.takamatsu.kagawa.jp/museum/takamatsu/index.html?site=pcz](https://www.city.takamatsu.kagawa.jp/museum/takamatsu/index.html?site=pcz).
+- Source (2026-12-02): [https://www.ehime-art.jp/guide/](https://www.ehime-art.jp/guide/).
+- Source (2026-12-02): [https://www.awaodori-kaikan.jp/](https://www.awaodori-kaikan.jp/).
+- Source (2026-12-02): [https://art.bunmori.tokushima.jp/info/index_en.html](https://art.bunmori.tokushima.jp/info/index_en.html).
+- Source (2026-12-02): [https://www.city.uwajima.ehime.jp/site/datehaku-top/datehaku-riyou.html](https://www.city.uwajima.ehime.jp/site/datehaku-top/datehaku-riyou.html).
+- Source (2026-12-02): [https://www.city.okayama.jp/orientmuseum/0000022022.html](https://www.city.okayama.jp/orientmuseum/0000022022.html).
+- Source (2026-12-02): [https://www.callcenter-kurashiki-city.jp/faq/detail.aspx?id=1035](https://www.callcenter-kurashiki-city.jp/faq/detail.aspx?id=1035).
+- Source (2026-12-02): [https://tezukurimura.com/qanda/](https://tezukurimura.com/qanda/).
+- Source (2026-12-02): [https://www.gakushubunka.jp/bunsyokan/access/](https://www.gakushubunka.jp/bunsyokan/access/).
+- Source (2026-12-02): [https://www.pcf.city.hiroshima.jp/hpcf/oshirase/heiwagakushu/information.pdf?20251029=](https://www.pcf.city.hiroshima.jp/hpcf/oshirase/heiwagakushu/information.pdf?20251029=).
+- Source (2026-12-02): [https://shukkeien.jp/pdf/guidemap_ja.pdf](https://shukkeien.jp/pdf/guidemap_ja.pdf).
+- Source (2026-12-02): [https://www.himeji-machishin.jp/ryokka/kokoen/en/guidance/index.html](https://www.himeji-machishin.jp/ryokka/kokoen/en/guidance/index.html).
+- Source (2026-12-02): [https://wakayamajo.jp/](https://wakayamajo.jp/).
+- Source (2026-12-02): [https://www.city.takamatsu.kagawa.jp/smph/kurashi/kurashi/shisetsu/park/tamamo/bunzai2018060.html](https://www.city.takamatsu.kagawa.jp/smph/kurashi/kurashi/shisetsu/park/tamamo/bunzai2018060.html).
+- Source (2026-12-02): [https://doitsukan.com/](https://doitsukan.com/).
+- Source (2026-12-02): [https://okayama-castle.jp/guide/](https://okayama-castle.jp/guide/).
+- Source (2026-12-02): [https://www.kaminoyama-castle.info/Original-HP/contact.html](https://www.kaminoyama-castle.info/Original-HP/contact.html).
+- Source (2026-12-02): [https://nijo-jocastle.city.kyoto.lg.jp/guide/annai/?lang=zh-hans](https://nijo-jocastle.city.kyoto.lg.jp/guide/annai/?lang=zh-hans).
+- Source (2026-12-02): [https://osakacastle.net/guide/](https://osakacastle.net/guide/).
+- Source (2026-12-02): [https://www.iyokannet.jp/spot/662](https://www.iyokannet.jp/spot/662).
+
+### chiba-zoological-park
+
+- Changed paths: `closurePeriods`.
+
+### kochi-castle
+
+- Changed paths: `closurePeriods`.
+
+### sannai-maruyama-jomon-aomori
+
+- Changed paths: `closurePeriods`.
+
+### tama-zoological-park
+
+- Changed paths: `closurePeriods`.
+
+### ueno-zoo
+
+- Changed paths: `closurePeriods`.
+
+### hamarikyu-gardens
+
+- Changed paths: `closurePeriods`.
+
+### kiyosumi-gardens
+
+- Changed paths: `closurePeriods`.
+
+### tama-forest-science-garden
+
+- Changed paths: `closurePeriods`.
+
+### jindai-botanical-gardens
+
+- Changed paths: `closurePeriods`.
+
+### showa-kinen-park
+
+- Changed paths: `closurePeriods`.
+
+### takamatsu-art-museum
+
+- Changed paths: `closurePeriods`.
+
+### ehime-art-museum
+
+- Changed paths: `closurePeriods`.
+
+### awa-odori-kaikan
+
+- Changed paths: `closurePeriods`.
+
+### tokushima-modern-art-museum
+
+- Changed paths: `closurePeriods`.
+
+### uwajima-date-museum
+
+- Changed paths: `closurePeriods`.
+
+### orient-museum
+
+- Changed paths: `closurePeriods`.
+
+### kurashiki-museum-of-folkcraft
+
+- Changed paths: `closurePeriods`.
+
+### morioka-handiworks-square
+
+- Changed paths: `closurePeriods`.
+
+### yamagata-bunshokan
+
+- Changed paths: `closurePeriods`.
+
+### hiroshima-peace-memorial
+
+- Changed paths: `closurePeriods`.
+
+### shukkeien
+
+- Changed paths: `closurePeriods`.
+
+### koko-en-garden
+
+- Changed paths: `closurePeriods`.
+
+### wakayama-castle
+
+- Changed paths: `closurePeriods`.
+
+### takamatsu-castle-tamamo
+
+- Changed paths: `closurePeriods`.
+
+### naruto-german-house
+
+- Changed paths: `closurePeriods`.
+
+### okayama-castle
+
+- Changed paths: `closurePeriods`.
+
+### hiroshima-national-peace-memorial-hall
+
+- Changed paths: `closurePeriods`.
+
+### kaminoyama-castle-town
+
+- Changed paths: `closurePeriods`.
+
+### nijo-castle-kyoto
+
+- Changed paths: `closurePeriods`.
+
+### osaka-castle
+
+- Changed paths: `closurePeriods`.
+
+### tenshaen-garden-uwajima
+
+- Changed paths: `closurePeriods`.
+
+## 8. KAI-338 — official reservation guidance
+
+- Date: 2026-12-02.
+- Reason: Replaced the KAI-338 placeholder in four records where official guidance states the rule: shrine prayer applications at Haruna Shrine and Shorinzan Darumaji, bathing reservations at Takaragawa Onsen, and general bridge visits at Usui Third Bridge. The other seven placeholders remain because the official information reviewed did not establish a general visitor reservation requirement.
+- Related PR: KAI-330 + KAI-338 closure and reservation data (Local branch ready; PR creation awaits user approval).
+- Canonical SHA-256: `2d4ba6ff4867` → `0cbbe9585b50`.
+- Revert: no.
+
+- Source (2026-12-02): [https://www.haruna.or.jp/?page_id=25](https://www.haruna.or.jp/?page_id=25).
+- Source (2026-12-02): [https://www.daruma.or.jp/%E5%BE%A1%E7%A5%88%E7%A5%B7/%E5%BE%A1%E7%A5%88%E7%A5%B7%E3%81%8A%E7%94%B3%E3%81%97%E8%BE%BC%E3%81%BF/](https://www.daruma.or.jp/%E5%BE%A1%E7%A5%88%E7%A5%B7/%E5%BE%A1%E7%A5%88%E7%A5%B7%E3%81%8A%E7%94%B3%E3%81%97%E8%BE%BC%E3%81%BF/).
+- Source (2026-12-02): [https://www.takaragawa.com/e_onsen.html](https://www.takaragawa.com/e_onsen.html).
+- Source (2026-12-02): [https://www.city.annaka.lg.jp/page/2018.html](https://www.city.annaka.lg.jp/page/2018.html).
+
+### haruna-shrine
+
+- Changed paths: `reservation`, `reservationJa`.
+
+### shorinzan-darumaji
+
+- Changed paths: `reservation`, `reservationJa`.
+
+### takaragawa-onsen
+
+- Changed paths: `reservation`, `reservationJa`.
+
+### usui-third-bridge
+
+- Changed paths: `reservation`, `reservationJa`.

@@ -169,5 +169,13 @@
   "openingHoursMetadata": {
     "sourceUrl": "http://wakayamajo.jp/",
     "verifiedAt": "2026-09-05"
-  }
+  },
+  "closurePeriods": [
+    {
+      "start": "12-29",
+      "end": "12-31",
+      "sourceUrl": "https://wakayamajo.jp/",
+      "checkedOn": "2026-12-02"
+    }
+  ]
 }

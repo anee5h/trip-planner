@@ -199,5 +199,13 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://www.tokyo-park.or.jp/park/kiyosumi/",
     "verifiedAt": "2026-09-05"
-  }
+  },
+  "closurePeriods": [
+    {
+      "start": "12-29",
+      "end": "01-01",
+      "sourceUrl": "https://www.tokyo-park.or.jp/park/kiyosumi/",
+      "checkedOn": "2026-12-02"
+    }
+  ]
 }
