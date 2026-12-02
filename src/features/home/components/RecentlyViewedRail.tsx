@@ -38,7 +38,7 @@ export const RecentlyViewedRail: React.FC<RecentlyViewedRailProps> = ({
   duration,
 }) => {
   const { t } = useTranslation();
-  const translate = t as (
+  const translate = t as unknown as (
     key: string,
     options?: Record<string, unknown>,
   ) => string;

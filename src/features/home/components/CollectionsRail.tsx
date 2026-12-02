@@ -152,7 +152,7 @@ export const CollectionsRail: React.FC<CollectionsRailProps> = ({
 }) => {
   const { locale } = useLocale();
   const { t } = useTranslation();
-  const translate = t as (
+  const translate = t as unknown as (
     key: string,
     options?: Record<string, unknown>,
   ) => string;

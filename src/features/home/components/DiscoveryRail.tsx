@@ -99,7 +99,7 @@ export const DiscoveryRail: React.FC<DiscoveryRailProps> = ({
   const rail = meta[kind];
   const Icon = rail.Icon;
   const titleKey = titleKeyFor(kind, season);
-  const translate = t as (
+  const translate = t as unknown as (
     key: string,
     options?: Record<string, unknown>,
   ) => string;
