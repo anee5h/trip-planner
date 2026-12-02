@@ -253,7 +253,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Date: 2026-12-02.
 - Reason: Reviewed all 31 records whose English businessHours, openingHours, notes, or reservation fields contain an explicit month/day closure range. Added source-backed annual windows for 29 of them. Iwami Ginzan was omitted because January 1 applies only to Ryugenji Mabu tunnel within the broad destination record; Hiroshima Castle was omitted because official dates conflict and the calendar range is year-specific. The KAI-306 frozen sample separately gains official windows for Nijo Castle and Osaka Castle.
-- Related PR: KAI-330 + KAI-338 closure and reservation data (Local branch ready; PR creation awaits user approval).
+- Related PR: [KAI-330 + KAI-338 closure and reservation data](https://github.com/anee5h/trip-planner/pull/544) (Open for review).
 - Canonical SHA-256: `98a5058b0d10` → `2d4ba6ff4867`.
 - Revert: no.
 
@@ -415,9 +415,9 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ## 8. KAI-338 — official reservation guidance
 
 - Date: 2026-12-02.
-- Reason: Replaced the KAI-338 placeholder in four records where official guidance states the rule: shrine prayer applications at Haruna Shrine and Shorinzan Darumaji, bathing reservations at Takaragawa Onsen, and general bridge visits at Usui Third Bridge. The other seven placeholders remain because the official information reviewed did not establish a general visitor reservation requirement.
-- Related PR: KAI-330 + KAI-338 closure and reservation data (Local branch ready; PR creation awaits user approval).
-- Canonical SHA-256: `2d4ba6ff4867` → `0cbbe9585b50`.
+- Reason: Replaced the KAI-338 placeholder in four records where official guidance states the rule: shrine prayer applications at Haruna Shrine and Shorinzan Darumaji, bathing reservations at Takaragawa Onsen, and general bridge visits at Usui Third Bridge. The other seven placeholders remain because the official information reviewed did not establish a general visitor reservation requirement. The English and Japanese localized fields carry the same guidance so destination details and planning notices read the verified values.
+- Related PR: [KAI-330 + KAI-338 closure and reservation data](https://github.com/anee5h/trip-planner/pull/544) (Open for review).
+- Canonical SHA-256: `2d4ba6ff4867` → `f69e6d50f395`.
 - Revert: no.
 
 - Source (2026-12-02): [https://www.haruna.or.jp/?page_id=25](https://www.haruna.or.jp/?page_id=25).
@@ -427,16 +427,16 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### haruna-shrine
 
-- Changed paths: `reservation`, `reservationJa`.
+- Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
 
 ### shorinzan-darumaji
 
-- Changed paths: `reservation`, `reservationJa`.
+- Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
 
 ### takaragawa-onsen
 
-- Changed paths: `reservation`, `reservationJa`.
+- Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
 
 ### usui-third-bridge
 
-- Changed paths: `reservation`, `reservationJa`.
+- Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
