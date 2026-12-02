@@ -14,16 +14,13 @@ const PLACEHOLDER = /reservation requirements are unverified/i;
  * each still needs its reservation text verified against its source.
  */
 const MANUAL_CHECK_EXCEPTIONS: Record<string, string> = {
-  // Official Numata page says 見学自由 / 観覧料無料, so the reservation text can
-  // be verified. Pending the follow-up data PR (needs a KAI-306 ledger entry).
-  "fukiware-falls": "source found; data edit deferred to follow-up PR",
+  // Numata's official listing describes open viewing and free admission.
+  "fukiware-falls": "official listing does not state a reservation rule",
   // Official Gunma tourism listing says "Admission: Free" but states no
   // booking rule either way.
   "lake-okushima": "admission free per visit-gunma.jp; reservation not stated",
   // Official source retained, but its page gives only parking information.
   "lake-haruna": "official page covers parking only",
-  // Official city homepage has no page for this bridge.
-  "usui-third-bridge": "no usable official page found",
 };
 
 const destinations = catalogue as unknown as Destination[];
