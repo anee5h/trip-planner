@@ -21,10 +21,9 @@ export function localizeTravelConditionReason(
   const t = i18n.getFixedT(locale, "common");
   const params = formatTravelConditionParams(reason.params, locale);
   const translate = (key: string) =>
-    (t as (key: string, options?: Record<string, unknown>) => string)(
-      key,
-      params,
-    );
+    (
+      t as unknown as (key: string, options?: Record<string, unknown>) => string
+    )(key, params);
   return {
     title: translate(`recommendation.reasons.${reason.code}.title`),
     description: translate(`recommendation.reasons.${reason.code}.description`),
@@ -69,10 +68,9 @@ export function localizeDateConditionSummary(
 ): string {
   const t = i18n.getFixedT(locale, "common");
   const translate = (key: string, params?: Record<string, unknown>) =>
-    (t as (key: string, options?: Record<string, unknown>) => string)(
-      key,
-      params,
-    );
+    (
+      t as unknown as (key: string, options?: Record<string, unknown>) => string
+    )(key, params);
   const forecastDays = dates.filter((iso) => forecastMap?.has(iso) ?? false);
   const missing = dates.filter((iso) => !(forecastMap?.has(iso) ?? false));
 
@@ -134,10 +132,9 @@ export function localizeRecommendationReason(
   // i18next's typed overloads require a defaultValue for non-literal keys;
   // reason codes are template literals, so use the untyped options form.
   const translate = (key: string, params?: Record<string, unknown>) =>
-    (t as (key: string, options?: Record<string, unknown>) => string)(
-      key,
-      params,
-    );
+    (
+      t as unknown as (key: string, options?: Record<string, unknown>) => string
+    )(key, params);
   const params = formatTravelConditionParams(reason.params, locale);
   return {
     title: translate(`recommendation.reasons.${reason.code}.title`, params),
