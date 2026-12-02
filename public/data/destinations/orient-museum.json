@@ -199,5 +199,13 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Okayama_Orient_Museum",
   "wikipediaPageId": 35004808,
-  "wikidataId": "Q4707582"
+  "wikidataId": "Q4707582",
+  "closurePeriods": [
+    {
+      "start": "12-28",
+      "end": "01-04",
+      "sourceUrl": "https://www.city.okayama.jp/orientmuseum/0000022022.html",
+      "checkedOn": "2026-12-02"
+    }
+  ]
 }

@@ -195,5 +195,13 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
-  }
+  },
+  "closurePeriods": [
+    {
+      "start": "12-29",
+      "end": "01-03",
+      "sourceUrl": "https://www.city.takamatsu.kagawa.jp/museum/takamatsu/index.html?site=pcz",
+      "checkedOn": "2026-12-02"
+    }
+  ]
 }

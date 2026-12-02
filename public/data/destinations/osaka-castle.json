@@ -215,5 +215,13 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Osaka_Castle",
   "wikipediaPageId": 405359,
-  "wikidataId": "Q321242"
+  "wikidataId": "Q321242",
+  "closurePeriods": [
+    {
+      "start": "12-28",
+      "end": "01-01",
+      "sourceUrl": "https://osakacastle.net/guide/",
+      "checkedOn": "2026-12-02"
+    }
+  ]
 }

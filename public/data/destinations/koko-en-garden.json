@@ -154,5 +154,13 @@
   "openingHoursMetadata": {
     "sourceUrl": "http://himeji-machishin.jp/ryokka/kokoen/guidance/index.html",
     "verifiedAt": "2026-09-05"
-  }
+  },
+  "closurePeriods": [
+    {
+      "start": "12-29",
+      "end": "12-30",
+      "sourceUrl": "https://www.himeji-machishin.jp/ryokka/kokoen/en/guidance/index.html",
+      "checkedOn": "2026-12-02"
+    }
+  ]
 }

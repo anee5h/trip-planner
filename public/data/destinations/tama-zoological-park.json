@@ -203,5 +203,13 @@
   "openingHoursMetadata": {
     "sourceUrl": "https://www.tokyo-zoo.net/zoo/tama/",
     "verifiedAt": "2026-09-05"
-  }
+  },
+  "closurePeriods": [
+    {
+      "start": "12-29",
+      "end": "01-01",
+      "sourceUrl": "https://www.tokyo-zoo.net/tama/visitor-info/tickets/index.html",
+      "checkedOn": "2026-12-02"
+    }
+  ]
 }

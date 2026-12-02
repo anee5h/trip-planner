@@ -237,6 +237,82 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
     expect(text).toContain("浅草");
   });
 
+  describe.each(["en", "ja"] as const)(
+    "KAI-338 reservation guidance in %s",
+    (locale) => {
+      it.each([
+        {
+          id: "haruna-shrine",
+          en: "apply in person at the shrine office",
+          ja: "授与所で直接お申し込みください",
+          showNotice: false,
+        },
+        {
+          id: "shorinzan-darumaji",
+          en: "must be submitted by the day before",
+          ja: "前日までにお申し込みください",
+          showNotice: true,
+        },
+        {
+          id: "takaragawa-onsen",
+          en: "advance appointments for bathing",
+          ja: "入浴の予約は受け付けていません",
+          showNotice: false,
+        },
+        {
+          id: "usui-third-bridge",
+          en: "no reservation is needed",
+          ja: "見学に予約は必要ありません",
+          showNotice: false,
+        },
+      ])(
+        "displays verified guidance for $id",
+        async ({ id, en, ja, showNotice }) => {
+          localeState.locale = locale;
+          render(`/destinations/${id}`);
+          await act(async () => {
+            await flush(80);
+          });
+
+          const expected = locale === "ja" ? ja : en;
+          const heading = Array.from(host.querySelectorAll("h3")).find(
+            (element) =>
+              element.textContent ===
+              (locale === "ja"
+                ? "基本情報・アクセス"
+                : "Practical Information"),
+          );
+          const practicalDetails = heading?.closest("details");
+          expect(practicalDetails).toBeTruthy();
+          act(() => practicalDetails?.querySelector("summary")?.click());
+          expect(practicalDetails?.open).toBe(true);
+          expect(heading?.parentElement?.textContent).toContain(expected);
+          expect(heading?.parentElement?.textContent).not.toContain(
+            locale === "ja"
+              ? "予約の要否は未確認"
+              : "Reservation requirements are unverified",
+          );
+
+          const notice = host.querySelector(
+            locale === "ja"
+              ? 'aside[aria-label="重要なアクセス情報"]'
+              : 'aside[aria-label="Important access information"]',
+          );
+          const reservationLabel =
+            locale === "ja" ? "予約・許可の確認" : "Reservation/permit";
+          const reservationNotice = Array.from(
+            notice?.querySelectorAll("li") ?? [],
+          ).find((item) => item.textContent?.startsWith(reservationLabel));
+          if (showNotice) {
+            expect(reservationNotice?.textContent).toContain(expected);
+          } else {
+            expect(reservationNotice).toBeUndefined();
+          }
+        },
+      );
+    },
+  );
+
   it("shows the selected-date closure notice on destination detail", async () => {
     render("/destinations/hakone-open-air-museum", {
       travelDate: "2026-12-28",
