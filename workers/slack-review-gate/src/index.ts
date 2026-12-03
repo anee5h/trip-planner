@@ -113,29 +113,48 @@ async function approve(env: Env, p: Payload, t: Target) {
     }
   }
   if (selfAuthored) {
-    // Idempotent for double clicks: only label/comment the first time.
-    if (!pull.labels.some((l) => l.name === "slack-approved")) {
-      const lab = await gh.addApprovalLabel(t.r, t.n);
-      if (lab.status >= 300) {
-        log("approve", t.r, t.n, "label_failed", lab.status);
-        return say(
-          `Could not record the approval label (GitHub ${lab.status}).`,
-        );
+    // The label alone does not pin a SHA: a SHA-stamped comment is the record.
+    const stamp = `Approved from Slack at ${t.s}`;
+    const seen = await gh.hasComment(t.r, t.n, stamp);
+    if (!seen.ok) {
+      log("approve", t.r, t.n, "comment_lookup_failed");
+      return say("Could not check earlier approvals on this PR; try again.");
+    }
+    if (!seen.found) {
+      const labelled = pull.labels.some((l) => l.name === "slack-approved");
+      if (!labelled) {
+        const lab = await gh.addApprovalLabel(t.r, t.n);
+        if (lab.status !== 200 && lab.status !== 201) {
+          log("approve", t.r, t.n, "label_failed", lab.status);
+          return say(
+            `Could not record the approval label (GitHub ${lab.status}).`,
+          );
+        }
       }
-      await gh.comment(
+      const cm = await gh.comment(
         t.r,
         t.n,
-        "Approved from Slack (GitHub does not allow approving your own PR, so this label records the approval)",
+        `${stamp}\n\nApproved from Slack (GitHub does not allow approving your own PR, so this label and SHA-stamped comment record the approval)`,
       );
+      if (cm.status !== 201) {
+        log("approve", t.r, t.n, "comment_failed", cm.status);
+        // A fresh label is still the record; a stale label proves nothing for this SHA.
+        if (labelled)
+          return say(
+            `Could not record the approval for this commit (GitHub ${cm.status}).`,
+          );
+      }
     }
     log("approve", t.r, t.n, "label_fallback");
     await update(
-      `Approved by <@${p.user.id}> at ${slackTime()} (recorded as the slack-approved label; GitHub blocks self-approval)`,
+      `Approved by <@${p.user.id}> at ${slackTime()} (commit ${short(t.s)}; recorded as the slack-approved label and a SHA-stamped comment; GitHub blocks self-approval)`,
     );
     return;
   }
   log("approve", t.r, t.n, "approved");
-  await update(`Approved by <@${p.user.id}> at ${slackTime()}`);
+  await update(
+    `Approved by <@${p.user.id}> at ${slackTime()} (commit ${short(t.s)})`,
+  );
 }
 
 async function sendFeedback(
@@ -176,7 +195,9 @@ async function sendFeedback(
   log("feedback", meta.r, meta.n, "posted");
   const line = `Feedback sent by <@${userId}>: ${text.slice(0, 80)}`;
   // Metadata can't carry large messages; without the blocks, reply in the thread instead.
-  await (meta.b && meta.channel && meta.ts
+  // If already approved, the saved blocks would resurrect the retired buttons: reply in the thread.
+  const approved = pull?.labels.some((l) => l.name === "slack-approved");
+  await (meta.b && meta.channel && meta.ts && !approved
     ? slackCall(env.SLACK_BOT_TOKEN, "chat.update", {
         channel: meta.channel,
         ts: meta.ts,

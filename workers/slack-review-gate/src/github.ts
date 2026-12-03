@@ -10,7 +10,38 @@ export interface Pull {
 export type GhResult<T = unknown> = { status: number; json: T };
 
 export const APPROVAL_LABEL = "slack-approved";
-const FAILED = ["failure", "timed_out", "cancelled", "action_required"];
+const FAILED = [
+  "failure",
+  "timed_out",
+  "cancelled",
+  "action_required",
+  "stale",
+  "startup_failure",
+];
+const MAX_PAGES = 10;
+
+interface CheckRun {
+  name: string;
+  status: string;
+  conclusion: string | null;
+}
+
+/** Reads every page (100 per page, max 10). `problem` is set on any error or when the cap is hit. */
+async function pages<T>(
+  call: <R>(m: string, p: string) => Promise<GhResult<R>>,
+  path: string,
+  pick: (json: unknown) => T[],
+): Promise<{ items: T[]; problem?: string }> {
+  const items: T[] = [];
+  for (let page = 1; page <= MAX_PAGES; page++) {
+    const res = await call<unknown>("GET", `${path}?per_page=100&page=${page}`);
+    if (res.status !== 200) return { items, problem: `GitHub ${res.status}` };
+    const batch = pick(res.json) ?? [];
+    items.push(...batch);
+    if (batch.length < 100) return { items };
+  }
+  return { items, problem: "too many results to verify" };
+}
 
 export function github(token: string) {
   const call = async <T = unknown>(
@@ -49,15 +80,29 @@ export function github(token: string) {
       }),
     comment: (r: string, n: number, body: string) =>
       call("POST", `/repos/${r}/issues/${n}/comments`, { body }),
-    async addApprovalLabel(r: string, n: number) {
-      // 422 = label already exists, which is fine.
-      await call("POST", `/repos/${r}/labels`, {
+    async addApprovalLabel(r: string, n: number): Promise<GhResult> {
+      // 201 = created, 422 = already exists; anything else (0, 5xx) is a real failure.
+      const made = await call("POST", `/repos/${r}/labels`, {
         name: APPROVAL_LABEL,
         color: "0e8a16",
       });
+      if (made.status !== 201 && made.status !== 422) return made;
       return call("POST", `/repos/${r}/issues/${n}/labels`, {
         labels: [APPROVAL_LABEL],
       });
+    },
+    /** Whether any PR comment contains `needle`. Fails closed (ok:false) on errors. */
+    async hasComment(r: string, n: number, needle: string) {
+      const all = await pages<{ body?: string }>(
+        call,
+        `/repos/${r}/issues/${n}/comments`,
+        (j) => j as { body?: string }[],
+      );
+      if (all.problem) return { ok: false, found: false };
+      return {
+        ok: true,
+        found: all.items.some((c) => (c.body ?? "").includes(needle)),
+      };
     },
     /** Returns a human reason the PR must not be approved, or null. Fails closed. */
     async gateProblem(
@@ -65,21 +110,21 @@ export function github(token: string) {
       n: number,
       sha: string,
     ): Promise<string | null> {
-      const reviews = await call<
-        { user: { login: string } | null; state: string }[]
-      >("GET", `/repos/${r}/pulls/${n}/reviews?per_page=100`);
-      const checks = await call<{
-        check_runs: {
-          name: string;
-          status: string;
-          conclusion: string | null;
-        }[];
-      }>("GET", `/repos/${r}/commits/${sha}/check-runs?per_page=100`);
-      if (reviews.status !== 200 || checks.status !== 200) {
-        return `Could not verify the gate (GitHub ${reviews.status}/${checks.status}).`;
-      }
+      const reviews = await pages<{
+        user: { login: string } | null;
+        state: string;
+      }>(call, `/repos/${r}/pulls/${n}/reviews`, (j) => j as never);
+      const checks = await pages<CheckRun>(
+        call,
+        `/repos/${r}/commits/${sha}/check-runs`,
+        (j) => (j as { check_runs: CheckRun[] }).check_runs,
+      );
+      if (reviews.problem || checks.problem)
+        return `Could not verify the gate (${reviews.problem ?? checks.problem}).`;
+
+      // Reviews are chronological: the last state per user wins.
       const latest = new Map<string, string>();
-      for (const rv of reviews.json) {
+      for (const rv of reviews.items) {
         if (
           rv.user &&
           ["APPROVED", "CHANGES_REQUESTED", "DISMISSED"].includes(rv.state)
@@ -89,11 +134,14 @@ export function github(token: string) {
       const blockers = [...latest].filter(([, s]) => s === "CHANGES_REQUESTED");
       if (blockers.length)
         return `Changes requested by ${blockers.map(([u]) => u).join(", ")}.`;
-      const failed = checks.json.check_runs.filter(
+      const names = (l: CheckRun[]) => l.map((c) => c.name).join(", ");
+      const failed = checks.items.filter(
         (c) => c.status === "completed" && FAILED.includes(c.conclusion ?? ""),
       );
-      if (failed.length)
-        return `Failing checks: ${failed.map((c) => c.name).join(", ")}.`;
+      if (failed.length) return `Failing checks: ${names(failed)}.`;
+      const running = checks.items.filter((c) => c.status !== "completed");
+      if (running.length) return `Checks still running: ${names(running)}.`;
+      if (!checks.items.length) return "No checks reported yet.";
       return null;
     },
   };
