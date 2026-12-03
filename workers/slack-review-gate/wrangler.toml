@@ -1,0 +1,11 @@
+name = "meguruto-slack-review"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[vars]
+ALLOWED_REPO = "anee5h/trip-planner"
+FEEDBACK_PREFIX = "@codex"
+
+# Secrets (set with `npx wrangler secret put <NAME>`, never commit):
+# SLACK_SIGNING_SECRET, SLACK_BOT_TOKEN, ALLOWED_SLACK_USER_ID, GITHUB_TOKEN
