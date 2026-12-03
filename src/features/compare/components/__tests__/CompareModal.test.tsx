@@ -52,9 +52,11 @@ vi.mock("react-i18next", () => ({
 let root: Root | undefined;
 let host: HTMLDivElement | undefined;
 let detailRequests: string[] = [];
+let failedDetailIds = new Set<string>();
 
 beforeEach(() => {
   detailRequests = [];
+  failedDetailIds = new Set();
   vi.stubGlobal(
     "fetch",
     vi.fn((input: RequestInfo | URL) => {
@@ -63,6 +65,9 @@ beforeEach(() => {
       const match = url.match(/\/data\/destinations\/([^/?]+)\.json$/);
       if (!match) {
         return Promise.reject(new Error(`Unexpected data request: ${url}`));
+      }
+      if (failedDetailIds.delete(match[1])) {
+        return Promise.reject(new Error("temporary detail load failure"));
       }
       const destination = fullCatalogue.find((place) => place.id === match[1]);
       return Promise.resolve(
@@ -148,6 +153,30 @@ describe("CompareModal Component", () => {
     expect(detailRequests).toHaveLength(2);
     expect(detailRequests).not.toContain("/data/destinations-index.json");
     expect(node.textContent).toContain("Kyoto");
+  });
+
+  it("offers Retry after a selected detail fails and restores all selections", async () => {
+    failedDetailIds.add("kyoto-city");
+    const node = await renderCompareModal(true);
+
+    expect(node.querySelector('[role="alert"]')).not.toBeNull();
+    expect(node.textContent).toContain("home.matchesErrorBody");
+
+    const retry = Array.from(node.querySelectorAll("button")).find((button) =>
+      button.textContent?.includes("ui.retry"),
+    );
+    expect(retry).toBeDefined();
+    await act(async () => {
+      retry?.click();
+      await new Promise((resolve) => setTimeout(resolve, 0));
+    });
+
+    expect(node.textContent).toContain("Kyoto");
+    expect(node.textContent).toContain("Osaka");
+    expect(
+      detailRequests.filter((url) => url.endsWith("/kyoto-city.json")),
+    ).toHaveLength(2);
+    expect(detailRequests).not.toContain("/data/destinations-index.json");
   });
   it("renders both fixture destinations and their view links", async () => {
     const node = await renderCompareModal(true);
