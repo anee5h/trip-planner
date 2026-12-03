@@ -198,6 +198,34 @@ describe("runMerge", () => {
     expect(results.map((r) => r.number)).toEqual([7]);
     expect(merges(w)).toHaveLength(1);
   });
+  it.each(["abc", "7x", "-1", "0", "07", "1.5", "7 8", "99999999999"])(
+    "a mistyped PR number %j merges nothing and fails the job",
+    async (typed) => {
+      const w = world();
+      const { exitCode, results, logs } = await go(w, {
+        env: { ...ENV, PR_NUMBER: typed },
+        readEvent: () => ({}),
+      });
+      expect(exitCode).toBe(1);
+      expect(results).toEqual([]);
+      expect(w.calls).toHaveLength(0);
+      expect(logs.join("\n")).toContain("::error::");
+    },
+  );
+  it("a valid typed PR number (with spaces) evaluates only that PR", async () => {
+    const w = world({
+      labelled: [
+        { number: 7, pull_request: {} },
+        { number: 9, pull_request: {} },
+      ],
+    });
+    const { results } = await go(w, {
+      env: { ...ENV, PR_NUMBER: " 7 " },
+      readEvent: () => ({}),
+    });
+    expect(results.map((r) => r.number)).toEqual([7]);
+    expect(w.calls.some((c) => c.url.includes("/issues?"))).toBe(false);
+  });
   it("SLACK_AUTO_MERGE=false is a kill switch with no API calls", async () => {
     const w = world();
     const { exitCode, logs } = await go(w, {

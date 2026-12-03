@@ -125,6 +125,14 @@ export async function runMerge({
     return { number, decision: "wait", reason: `merge refused (${r.status})` };
   }
 
+  // A typed-in PR number must be valid: a typo must never turn into "sweep everything".
+  const typed = String(env.PR_NUMBER ?? "").trim();
+  if (typed && !/^[1-9]\d{0,8}$/.test(typed)) {
+    log(
+      "::error::slack-merge: PR_NUMBER must be a positive integer; nothing was merged.",
+    );
+    return { exitCode: 1, results: [] };
+  }
   const payload = env.GITHUB_EVENT_PATH ? readEvent() : {};
   let numbers = prNumbersFromEvent(payload, env.PR_NUMBER);
   const results = [];
