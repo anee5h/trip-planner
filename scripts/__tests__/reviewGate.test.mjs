@@ -1,0 +1,598 @@
+// @vitest-environment node
+import { spawnSync } from "node:child_process";
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import { ACTIONS_BLOCK_ID as WORKER_ACTIONS_BLOCK_ID } from "../../workers/slack-review-gate/src/slack.ts";
+import {
+  ACTIONS_BLOCK_ID,
+  ACTION_APPROVE,
+  ACTION_DIFF,
+  ACTION_FEEDBACK,
+  buildMessage,
+  groupPaths,
+  outdatedMessage,
+  slackText,
+  summaryBullets,
+} from "../review-gate-message.mjs";
+import {
+  parseState,
+  prNumbersFromEvent,
+  runGate,
+  stateBody,
+} from "../review-gate.mjs";
+
+const HEAD = "a".repeat(40);
+const NEW = "c".repeat(40);
+const REPO = "anee5h/trip-planner";
+const GH_TOKEN = "ghs_faketoken";
+const SLACK_TOKEN = "xoxb-fake-slack";
+const ENV = {
+  GITHUB_TOKEN: GH_TOKEN,
+  GITHUB_REPOSITORY: REPO,
+  GITHUB_EVENT_NAME: "pull_request",
+  GITHUB_EVENT_PATH: "unused",
+  SLACK_BOT_TOKEN: SLACK_TOKEN,
+  SLACK_REVIEW_CHANNEL_ID: "C123",
+};
+
+const pull = (o = {}) => ({
+  number: 12,
+  title: "feat: add thing",
+  state: "open",
+  draft: false,
+  body: "## Summary\n- first point\n- second point\n\n## Test plan\n- nope",
+  user: { login: "anee5h" },
+  base: { ref: "main" },
+  head: { sha: HEAD, ref: "feat/thing" },
+  labels: [],
+  changed_files: 2,
+  additions: 10,
+  deletions: 3,
+  ...o,
+});
+const decision = {
+  decision: "post",
+  escalation: false,
+  round: 1,
+  openThreads: 0,
+  missingReviewers: [],
+};
+const msgInput = (o = {}) => ({
+  repo: REPO,
+  pr: pull(),
+  files: [
+    { filename: "src/a.ts" },
+    { filename: "src/b.ts" },
+    { filename: "docs/c.md" },
+    { filename: "README.md" },
+    { filename: "scripts/d.mjs" },
+    { filename: "extra/e.ts" },
+  ],
+  checks: { passed: 20, skipped: 5 },
+  reviewers: [
+    { name: "Devin", status: "resolved" },
+    { name: "Claude", status: "resolved" },
+  ],
+  decision,
+  ...o,
+});
+const actions = (m) => m.blocks.find((b) => b.type === "actions");
+
+describe("message builder", () => {
+  it("matches the Worker contract: block id, action ids, button values", () => {
+    const m = buildMessage(msgInput());
+    expect(ACTIONS_BLOCK_ID).toBe(WORKER_ACTIONS_BLOCK_ID);
+    const a = actions(m);
+    expect(a.block_id).toBe("review_actions");
+    expect(a.elements.map((e) => e.action_id)).toEqual([
+      ACTION_DIFF,
+      ACTION_APPROVE,
+      ACTION_FEEDBACK,
+    ]);
+    const worker = readFileSync(
+      new URL("../../workers/slack-review-gate/src/index.ts", import.meta.url),
+      "utf8",
+    );
+    for (const id of [ACTION_DIFF, ACTION_APPROVE, ACTION_FEEDBACK])
+      expect(worker).toContain(`"${id}"`);
+    const [diff, approve, feedback] = a.elements;
+    expect(diff.url).toBe(`https://github.com/${REPO}/pull/12/files`);
+    expect(diff.value).toBeUndefined();
+    expect(approve.style).toBe("primary");
+    expect(approve.confirm.text.text).toBe("Approve this commit?");
+    for (const b of [approve, feedback]) {
+      const v = JSON.parse(b.value);
+      expect(v).toEqual({ r: REPO, n: 12, s: HEAD });
+      expect(v.s).toMatch(/^[0-9a-f]{40}$/);
+    }
+  });
+  it("has a header, summary lines, bullets, context and a text fallback", () => {
+    const m = buildMessage(msgInput());
+    expect(m.blocks.map((b) => b.type)).toEqual([
+      "header",
+      "section",
+      "section",
+      "context",
+      "actions",
+    ]);
+    expect(m.blocks[0].text.text).toBe("PR #12: feat: add thing");
+    const lines = m.blocks[1].text.text.split("\n");
+    expect(lines.length).toBeGreaterThanOrEqual(3);
+    expect(lines.length).toBeLessThanOrEqual(5);
+    expect(lines[0]).toContain("anee5h");
+    expect(lines[1]).toContain("2 files, +10 −3");
+    expect(lines[2]).toContain(
+      "src/ a.ts, b.ts · docs/ c.md · (root) README.md · scripts/ d.mjs",
+    );
+    expect(lines[2]).not.toContain("e.ts");
+    expect(lines[3]).toContain("20 passed, 5 skipped");
+    expect(lines[4]).toContain("Devin: resolved, Claude: resolved");
+    expect(m.blocks[2].text.text).toBe("• first point\n• second point");
+    expect(m.blocks[3].elements[0].text).toContain("aaaaaaa");
+    expect(m.text).toContain("PR #12");
+  });
+  it("marks missing reviewers and builds the escalation variant", () => {
+    const missing = buildMessage(
+      msgInput({
+        reviewers: [
+          { name: "Devin", status: "missing" },
+          { name: "Claude", status: "resolved" },
+        ],
+      }),
+    );
+    expect(missing.blocks[1].text.text).toContain("Devin: missing");
+    const esc = buildMessage(
+      msgInput({
+        decision: { ...decision, escalation: true, round: 3, openThreads: 4 },
+      }),
+    );
+    expect(esc.blocks[0].text.text).toMatch(
+      /^Escalation: reviewers still commenting after 3 rounds/,
+    );
+    expect(esc.blocks[1].text.text).toContain("*Open threads:* 4");
+    expect(actions(esc).elements).toHaveLength(3);
+  });
+  it("strips mentions and escapes markup", () => {
+    expect(
+      slackText("hi <!channel> <@U123> <#C1> @here @everyone a&b <x>"),
+    ).toBe("hi    here everyone a&amp;b &lt;x&gt;");
+    const m = buildMessage(
+      msgInput({
+        pr: pull({
+          body: "## Summary\n- ping <!here> & <@U999> done",
+          user: { login: "an<ee>" },
+        }),
+      }),
+    );
+    const text = JSON.stringify(m.blocks);
+    expect(text).not.toMatch(/<!here>|<@U999>/);
+    expect(text).toContain("&amp;");
+    expect(text).toContain("an&lt;ee&gt;");
+  });
+  it("caps lengths and never includes the raw PR body", () => {
+    const long = "x".repeat(900);
+    const m = buildMessage(
+      msgInput({
+        pr: pull({
+          title: long,
+          body: `## Summary\n- ${long}\n- b\n- c\n- d\n\n## Other\nSECRET-BODY-TEXT`,
+        }),
+      }),
+    );
+    expect(m.blocks[0].text.text.length).toBeLessThanOrEqual(150);
+    expect(m.blocks[2].text.text.split("\n")).toHaveLength(3);
+    for (const line of m.blocks[2].text.text.split("\n"))
+      expect(line.length).toBeLessThanOrEqual(302);
+    expect(JSON.stringify(m)).not.toContain("SECRET-BODY-TEXT");
+    expect(m.text.length).toBeLessThanOrEqual(200);
+  });
+  it("summaryBullets and groupPaths handle edge cases", () => {
+    expect(summaryBullets("no summary here")).toEqual([]);
+    expect(summaryBullets("## Summary\n\n* a\n- b\ntext\n- c\n- d")).toEqual([
+      "a",
+      "b",
+      "c",
+    ]);
+    expect(summaryBullets("### summary\n- only")).toEqual(["only"]);
+    expect(groupPaths(["a/b.ts", "a/c.ts", "top.md"])).toBe(
+      "a/ b.ts, c.ts · (root) top.md",
+    );
+  });
+  it("the outdated replacement has no buttons", () => {
+    const o = outdatedMessage(pull(), HEAD);
+    expect(JSON.stringify(o)).toContain("Outdated: new commits pushed");
+    expect(o.blocks.some((b) => b.type === "actions")).toBe(false);
+  });
+});
+
+/** Stubbed GitHub + Slack. `world` is mutable so a test can change it between runs. */
+function makeWorld(over = {}) {
+  const w = {
+    pr: pull(),
+    open: [],
+    comments: [],
+    reviews: [
+      {
+        user: { login: "devin-ai-integration[bot]", type: "Bot" },
+        state: "COMMENTED",
+        commit_id: HEAD,
+        body: "Devin Review",
+      },
+    ],
+    checkRuns: [
+      {
+        name: "build",
+        status: "completed",
+        conclusion: "success",
+        started_at: "2026-12-03T09:50:00Z",
+        completed_at: "2026-12-03T10:05:00Z",
+      },
+    ],
+    threads: [],
+    slack: () => ({ ok: true, ts: "100.1", channel: "C123" }),
+    calls: [],
+    nextId: 1,
+    ...over,
+  };
+  w.claudeComment = {
+    id: 900,
+    user: { login: "claude[bot]", type: "Bot" },
+    body: "## Code review\nNo issues",
+    created_at: "2026-12-03T10:06:00Z",
+    performed_via_github_app: { slug: "claude" },
+  };
+  if (!("withClaude" in over) || over.withClaude)
+    w.comments.push(w.claudeComment);
+  w.fetchImpl = async (input, init = {}) => {
+    const url = String(input);
+    const method = init.method ?? "GET";
+    const body = init.body ? JSON.parse(init.body) : undefined;
+    w.calls.push({ method, url, body });
+    const json = (x, status = 200) =>
+      new Response(JSON.stringify(x), { status });
+    if (url.startsWith("https://slack.com/api/")) {
+      const r = w.slack(url.split("/api/")[1], body);
+      if (r instanceof Error) throw r;
+      return json(r);
+    }
+    const path = url.replace("https://api.github.com", "").split("?")[0];
+    if (path === "/graphql")
+      return json({
+        data: {
+          repository: {
+            pullRequest: {
+              reviewThreads: {
+                pageInfo: { hasNextPage: false },
+                nodes: w.threads,
+              },
+            },
+          },
+        },
+      });
+    if (method === "GET" && path === `/repos/${REPO}/pulls`)
+      return json(w.open);
+    if (method === "GET" && path === `/repos/${REPO}/pulls/12`)
+      return json(w.pr);
+    if (path === `/repos/${REPO}/issues/12/comments`) {
+      if (method === "POST") {
+        const c = {
+          id: 100 + w.nextId++,
+          user: { login: "github-actions[bot]" },
+          body: body.body,
+          created_at: "x",
+        };
+        w.comments.push(c);
+        return json(c, 201);
+      }
+      return json(w.comments);
+    }
+    const patch = path.match(/\/issues\/comments\/(\d+)$/);
+    if (patch && method === "PATCH") {
+      w.comments.find((c) => c.id === +patch[1]).body = body.body;
+      return json({});
+    }
+    if (path.endsWith("/pulls/12/reviews")) return json(w.reviews);
+    if (path.endsWith("/check-runs")) return json({ check_runs: w.checkRuns });
+    if (path.endsWith("/pulls/12/files"))
+      return json([{ filename: "src/a.ts" }, { filename: "docs/b.md" }]);
+    if (path.includes("/commits/"))
+      return json({ commit: { committer: { date: "2026-12-03T09:55:00Z" } } });
+    return json({ message: "unexpected" }, 404);
+  };
+  return w;
+}
+const NOW = new Date("2026-12-03T10:40:00Z");
+const go = (w, o = {}) => {
+  const logs = [];
+  return runGate({
+    env: ENV,
+    fetchImpl: w.fetchImpl,
+    now: NOW,
+    log: (m) => logs.push(m),
+    readEvent: () => ({ pull_request: { number: 12 } }),
+    ...o,
+  }).then((r) => ({ ...r, logs }));
+};
+const slackCalls = (w, m) =>
+  w.calls.filter((c) => c.url === `https://slack.com/api/${m}`);
+const stateOf = (w) =>
+  w.comments.find((c) => c.user.login === "github-actions[bot]");
+
+describe("runGate", () => {
+  it("posts once, records state in a hidden comment, and never leaks tokens", async () => {
+    const w = makeWorld();
+    const { exitCode, results, logs } = await go(w);
+    expect(exitCode).toBe(0);
+    expect(results[0]).toMatchObject({ decision: "post", slack: "posted" });
+    const posts = slackCalls(w, "chat.postMessage");
+    expect(posts).toHaveLength(1);
+    expect(posts[0].body.channel).toBe("C123");
+    expect(actions(posts[0].body).block_id).toBe("review_actions");
+    const state = parseState(w.comments).state;
+    expect(state).toMatchObject({
+      lastPostedSha: HEAD,
+      slackTs: "100.1",
+      slackChannel: "C123",
+    });
+    expect(stateOf(w).body).toMatch(
+      /^<!-- review-gate-state \{.*\} -->\nReview gate: posted to Slack for aaaaaaa$/s,
+    );
+    const everything = JSON.stringify([logs, stateOf(w).body]);
+    expect(everything).not.toContain(SLACK_TOKEN);
+    expect(everything).not.toContain(GH_TOKEN);
+  });
+  it("a second run for the same sha does nothing", async () => {
+    const w = makeWorld();
+    await go(w);
+    w.calls.length = 0;
+    const { results } = await go(w);
+    expect(results[0]).toMatchObject({
+      decision: "skip",
+      reason: "already posted for this commit",
+    });
+    expect(slackCalls(w, "chat.postMessage")).toHaveLength(0);
+  });
+  it("creates the state comment while waiting, updates it in place, then posts after the timeout", async () => {
+    const w = makeWorld({ withClaude: false });
+    const early = await go(w, { now: new Date("2026-12-03T10:10:00Z") });
+    expect(early.results[0]).toMatchObject({
+      decision: "wait",
+      missingReviewers: ["Claude"],
+    });
+    expect(
+      w.comments.filter((c) => c.user.login === "github-actions[bot]"),
+    ).toHaveLength(1);
+    expect(parseState(w.comments).state.firstGreenAt[HEAD]).toBe(
+      "2026-12-03T10:10:00.000Z",
+    );
+    expect(stateOf(w).body).toContain("waiting for reviews (aaaaaaa)");
+    w.calls.length = 0;
+    await go(w, { now: new Date("2026-12-03T10:15:00Z") });
+    expect(
+      w.calls.filter((c) => c.method !== "GET" && !c.url.includes("graphql")),
+    ).toHaveLength(0);
+    const late = await go(w, { now: new Date("2026-12-03T10:41:00Z") });
+    expect(late.results[0]).toMatchObject({
+      decision: "post",
+      reason: "reviewer timeout",
+      slack: "posted",
+    });
+    expect(
+      w.comments.filter((c) => c.user.login === "github-actions[bot]"),
+    ).toHaveLength(1);
+    expect(w.calls.some((c) => c.method === "PATCH")).toBe(true);
+    expect(JSON.stringify(slackCalls(w, "chat.postMessage")[0].body)).toContain(
+      "Claude: missing",
+    );
+  });
+  it.each([
+    ["ok:false", () => ({ ok: false, error: "channel_not_found" })],
+    ["network error", () => new Error("down")],
+  ])(
+    "Slack failure (%s) does not throw and does not record lastPostedSha",
+    async (_n, slack) => {
+      const w = makeWorld({ slack });
+      const { exitCode, results, logs } = await go(w);
+      expect(exitCode).toBe(0);
+      expect(results[0].slack).toBe("failed");
+      expect(parseState(w.comments).state.lastPostedSha).toBeUndefined();
+      expect(logs.join("\n")).toContain(
+        "::warning::Slack chat.postMessage failed",
+      );
+      expect(logs.join("\n")).not.toContain(SLACK_TOKEN);
+    },
+  );
+  it("a new sha posts again and retires the old message", async () => {
+    const w = makeWorld();
+    await go(w);
+    w.pr = pull({ head: { sha: NEW, ref: "feat/thing" } });
+    w.reviews = w.reviews.map((r) => ({ ...r, commit_id: NEW }));
+    w.comments.push({
+      ...w.claudeComment,
+      id: 901,
+      created_at: "2026-12-03T10:30:00Z",
+    });
+    w.checkRuns = [
+      {
+        ...w.checkRuns[0],
+        started_at: "2026-12-03T10:20:00Z",
+        completed_at: "2026-12-03T10:25:00Z",
+      },
+    ];
+    w.calls.length = 0;
+    const { results } = await go(w);
+    expect(results[0].slack).toBe("posted");
+    expect(slackCalls(w, "chat.postMessage")).toHaveLength(1);
+    const upd = slackCalls(w, "chat.update")[0].body;
+    expect(upd).toMatchObject({ channel: "C123", ts: "100.1" });
+    expect(JSON.stringify(upd)).toContain("Outdated: new commits pushed");
+    expect(parseState(w.comments).state).toMatchObject({ lastPostedSha: NEW });
+  });
+  it("ignores a state marker posted by someone else", async () => {
+    const forged = {
+      id: 5,
+      user: { login: "mallory" },
+      body: `<!-- review-gate-state ${JSON.stringify({ lastPostedSha: HEAD })} -->`,
+      created_at: "x",
+    };
+    const w = makeWorld({ comments: [forged] });
+    const { results } = await go(w);
+    expect(results[0].slack).toBe("posted");
+  });
+  it("missing secrets end with a notice and no network calls", async () => {
+    for (const drop of ["SLACK_BOT_TOKEN", "SLACK_REVIEW_CHANNEL_ID"]) {
+      const w = makeWorld();
+      const { exitCode, logs } = await go(w, { env: { ...ENV, [drop]: "" } });
+      expect(exitCode).toBe(0);
+      expect(logs[0]).toContain("::notice");
+      expect(w.calls).toHaveLength(0);
+    }
+  });
+  it("a scheduled sweep evaluates only eligible open PRs", async () => {
+    const w = makeWorld({
+      open: [
+        {
+          number: 12,
+          state: "open",
+          draft: false,
+          base: { ref: "main" },
+          user: { login: "anee5h" },
+          labels: [],
+        },
+        {
+          number: 13,
+          state: "open",
+          draft: true,
+          base: { ref: "main" },
+          user: { login: "anee5h" },
+          labels: [],
+        },
+        {
+          number: 14,
+          state: "open",
+          draft: false,
+          base: { ref: "main" },
+          user: { login: "dependabot[bot]" },
+          labels: [],
+        },
+        {
+          number: 15,
+          state: "open",
+          draft: false,
+          base: { ref: "main" },
+          user: { login: "anee5h" },
+          labels: [{ name: "needs-human" }],
+        },
+      ],
+    });
+    const { results } = await go(w, {
+      env: { ...ENV, GITHUB_EVENT_NAME: "schedule" },
+      readEvent: () => ({}),
+    });
+    expect(results.map((r) => r.number)).toEqual([12]);
+  });
+  it("a GitHub error on one PR fails the job visibly without leaking tokens", async () => {
+    const w = makeWorld();
+    const inner = w.fetchImpl;
+    w.fetchImpl = (u, i) =>
+      String(u).includes("/pulls/12") && !String(u).includes("/pulls/12/")
+        ? Promise.resolve(new Response("{}", { status: 500 }))
+        : inner(u, i);
+    const { exitCode, logs } = await go(w);
+    expect(exitCode).toBe(1);
+    expect(logs.join("\n")).toContain("::error::");
+    expect(logs.join("\n")).not.toContain(GH_TOKEN);
+  });
+});
+
+describe("event parsing and state", () => {
+  it("finds the PR number for each event shape; schedule and bare dispatch sweep", () => {
+    expect(
+      prNumbersFromEvent("pull_request", { pull_request: { number: 3 } }),
+    ).toEqual([3]);
+    expect(
+      prNumbersFromEvent("pull_request_review", {
+        pull_request: { number: 4 },
+      }),
+    ).toEqual([4]);
+    expect(
+      prNumbersFromEvent("check_suite", {
+        check_suite: { pull_requests: [{ number: 5 }] },
+      }),
+    ).toEqual([5]);
+    expect(
+      prNumbersFromEvent("workflow_run", {
+        workflow_run: { pull_requests: [{ number: 6 }] },
+      }),
+    ).toEqual([6]);
+    expect(prNumbersFromEvent("workflow_dispatch", {}, "7")).toEqual([7]);
+    expect(prNumbersFromEvent("workflow_dispatch", {}, "")).toBeNull();
+    expect(
+      prNumbersFromEvent("check_suite", { check_suite: { pull_requests: [] } }),
+    ).toBeNull();
+    expect(prNumbersFromEvent("schedule", {})).toBeNull();
+  });
+  it("stateBody round-trips and contains no secrets", () => {
+    const s = {
+      rounds: [HEAD],
+      lastPostedSha: HEAD,
+      slackTs: "1.2",
+      slackChannel: "C1",
+    };
+    const c = {
+      user: { login: "github-actions[bot]" },
+      body: stateBody(s, HEAD),
+    };
+    expect(parseState([c]).state).toEqual(s);
+    expect(
+      parseState([{ ...c, body: "<!-- review-gate-state {bad -->" }]).state,
+    ).toEqual({});
+  });
+});
+
+describe("workflow file", () => {
+  const yml = readFileSync(
+    new URL("../../.github/workflows/pr-review-gate.yml", import.meta.url),
+    "utf8",
+  );
+  it("has the required triggers, permissions and concurrency", () => {
+    for (const t of [
+      "pull_request:",
+      "pull_request_review:",
+      "pull_request_review_thread:",
+      "check_suite:",
+      "schedule:",
+      "workflow_dispatch:",
+    ])
+      expect(yml).toContain(`\n  ${t}`);
+    expect(yml).toContain(
+      "types: [opened, ready_for_review, synchronize, labeled, unlabeled, reopened]",
+    );
+    expect(yml).toContain('cron: "*/10 * * * *"');
+    expect(yml).toMatch(
+      /permissions:\n {2}contents: read\n {2}pull-requests: write\n {2}issues: write\n {2}checks: read/,
+    );
+    expect(yml).toMatch(
+      /concurrency:\n {2}group: review-gate-\$\{\{[^}]*pr_number[^}]*\}\}\n {2}cancel-in-progress: false/,
+    );
+    expect(yml).toContain("name: review-gate");
+    expect(yml).toContain("sparse-checkout: scripts");
+  });
+  it("uses secrets only as env values, never in run scripts, and never traces", () => {
+    const lines = yml.split("\n");
+    for (const l of lines.filter((x) => x.includes("secrets.")))
+      expect(l).toMatch(/^\s+[A-Z_]+: \$\{\{ secrets\.[A-Z_]+ \}\}$/);
+    expect(yml).not.toMatch(/set -x|echo [^\n]*\$SLACK_BOT_TOKEN/);
+    expect(yml).toContain("steps.cfg.outputs.configured == 'true'");
+    expect(yml).toContain("::notice title=Review gate not configured");
+  });
+  it("passes actionlint when it is installed", () => {
+    const r = spawnSync(
+      "actionlint",
+      ["-no-color", ".github/workflows/pr-review-gate.yml"],
+      { encoding: "utf8" },
+    );
+    if (r.error) return; // not installed: skipped by design (no new dependency)
+    expect(r.stdout + r.stderr).toBe("");
+  });
+});

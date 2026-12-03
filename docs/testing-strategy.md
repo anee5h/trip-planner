@@ -121,6 +121,26 @@ The repository's current `main` branch-protection API lists only these required 
 - [`ci.yml`](../.github/workflows/ci.yml) runs on pushes to `main`, `dev`, or `release`, and PRs targeting those branches or `data/collections-*`; it runs `npm install`, Prettier check, and `npm run build`. Its `test-and-build` context is separate from the five currently required `main` contexts.
 - [`validate.yml`](../.github/workflows/validate.yml) runs Fast Validation on push/PR, adds a changed-image-only gate for direct pushes, and separates nightly/manual deterministic data quality from the remote image monitor.
 
+### PR review gate (Slack)
+
+[`pr-review-gate.yml`](../.github/workflows/pr-review-gate.yml) runs [`scripts/review-gate.mjs`](../scripts/review-gate.mjs) (decision logic in [`review-gate-logic.mjs`](../scripts/review-gate-logic.mjs), message in [`review-gate-message.mjs`](../scripts/review-gate-message.mjs)) on PR, review, review-thread and check-suite events plus a 10-minute sweep. It posts ONE Slack message per head commit (summary, "View diff", Approve, Feedback). The buttons are handled by the Worker in [`workers/slack-review-gate/`](../workers/slack-review-gate/README.md); the Worker also documents the message contract (`review_actions` block, action ids, button value). The gate never merges and is not a required status check.
+
+A PR is posted when all of these hold:
+
+- Not a draft, open, base `main`, not Dependabot, no `needs-human` or `no-slack-review` label.
+- Every check run is completed and green (`skipped`/`neutral` are fine; the gate's own `review-gate` job is ignored).
+- No review thread is unresolved (outdated ones count) and no user's latest review is `CHANGES_REQUESTED`.
+- Each required reviewer (Devin, Claude by default) responded on the current head: a review on that commit, or an issue comment created after the head was pushed. Reviewers are identified by matchers (login + bot type, app slug, content signature), never by login alone; the PR author's own comments never count.
+- Timeout: if only reviewer responses are missing and `REVIEW_WAIT_MINUTES` (default 30) passed since checks finished, it posts anyway and the message says "missing".
+- Round cap: a round is a head commit on which a required reviewer left an unresolved thread. At `REVIEW_MAX_ROUNDS` (default 3) rounds, with green checks, it posts an Escalation message even if threads are open.
+- A new head commit posts again and the old message is replaced by an "Outdated" notice without buttons.
+
+State lives in one hidden PR comment (`<!-- review-gate-state {...} -->`, authored by `github-actions[bot]`, no secrets), created when there is something to remember. Labels: `needs-human` and `no-slack-review` opt a PR out; `slack-approved` is added by the Worker when GitHub refuses self-approval (the record is the label plus a SHA-stamped comment by the token owner; read both and the head SHA, never the text alone).
+
+Configuration: secrets `SLACK_BOT_TOKEN` and `SLACK_REVIEW_CHANNEL_ID` (unset = the job ends green with a notice and does nothing, which is also what forks and Dependabot get); repository variables `REVIEW_GATE_REVIEWERS` (JSON array of `{name, matchers}` or comma separated `name:login|signature` entries; default Devin and Claude), `REVIEW_WAIT_MINUTES`, `REVIEW_MAX_ROUNDS`. To disable: delete either secret or the workflow file.
+
+Limits: reviewers that comment without review threads cannot be "resolved" (only their presence is checked); the sweep adds up to 10 minutes of latency when no event fires.
+
 ## 5. Fast PR versus nightly, manual, and release validation
 
 `validate.yml` is intentionally conditional:

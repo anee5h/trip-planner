@@ -1,0 +1,79 @@
+name: PR review gate
+
+# Posts ONE Slack message (summary, diff link, Approve/Feedback buttons) per
+# head commit once Devin and Claude reviews are resolved. With the secrets
+# SLACK_BOT_TOKEN and SLACK_REVIEW_CHANNEL_ID unset the job ends green and does
+# nothing (also on forks and Dependabot runs, which never get secrets). See
+# docs/testing-strategy.md and workers/slack-review-gate/README.md.
+
+on:
+  pull_request:
+    types: [opened, ready_for_review, synchronize, labeled, unlabeled, reopened]
+  pull_request_review:
+    types: [submitted, dismissed]
+  pull_request_review_thread:
+    types: [resolved, unresolved]
+  check_suite:
+    types: [completed]
+  schedule:
+    # Sweeper: reviewers that comment without triggering the events above.
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: "Evaluate one PR (empty = sweep all open PRs)"
+        required: false
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+  checks: read
+
+concurrency:
+  group: review-gate-${{ github.event.pull_request.number || github.event.check_suite.pull_requests[0].number || inputs.pr_number || 'sweep' }}
+  cancel-in-progress: false
+
+jobs:
+  review-gate:
+    name: review-gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check configuration
+        id: cfg
+        env:
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_REVIEW_CHANNEL_ID: ${{ secrets.SLACK_REVIEW_CHANNEL_ID }}
+        run: |
+          if [ -n "$SLACK_BOT_TOKEN" ] && [ -n "$SLACK_REVIEW_CHANNEL_ID" ]; then
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            echo "::notice title=Review gate not configured::SLACK_BOT_TOKEN or SLACK_REVIEW_CHANNEL_ID is not set; nothing was evaluated or posted."
+          fi
+
+      - name: Checkout scripts only
+        if: steps.cfg.outputs.configured == 'true'
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+          sparse-checkout-cone-mode: true
+
+      - name: Set up Node
+        if: steps.cfg.outputs.configured == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Evaluate review gate
+        if: steps.cfg.outputs.configured == 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_REVIEW_CHANNEL_ID: ${{ secrets.SLACK_REVIEW_CHANNEL_ID }}
+          REVIEW_GATE_REVIEWERS: ${{ vars.REVIEW_GATE_REVIEWERS }}
+          REVIEW_WAIT_MINUTES: ${{ vars.REVIEW_WAIT_MINUTES }}
+          REVIEW_MAX_ROUNDS: ${{ vars.REVIEW_MAX_ROUNDS }}
+          PR_NUMBER: ${{ inputs.pr_number }}
+        run: node scripts/review-gate.mjs
