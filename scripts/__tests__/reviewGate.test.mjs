@@ -844,6 +844,7 @@ describe("workflow file", () => {
       "pull_request_target:",
       "pull_request_review:",
       "check_suite:",
+      "workflow_run:",
       "schedule:",
       "workflow_dispatch:",
     ])
