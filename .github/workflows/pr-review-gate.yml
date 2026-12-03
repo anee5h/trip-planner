@@ -15,6 +15,11 @@ on:
     types: [submitted, dismissed]
   check_suite:
     types: [completed]
+  # check_suite never fires for GitHub Actions' own suites (loop protection), so the
+  # moment CI finishes is caught here instead. Always runs the default branch's copy.
+  workflow_run:
+    workflows: ["PR Checks", "CI", "Catalogue Integrity"]
+    types: [completed]
   schedule:
     # Sweeper: reviewers that comment without triggering the events above.
     - cron: "*/10 * * * *"
