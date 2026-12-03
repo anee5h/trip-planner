@@ -15,16 +15,18 @@ The actions block must have `block_id: "review_actions"` with buttons `review_ap
 ```sh
 cd workers/slack-review-gate
 npx wrangler login
-npx wrangler deploy
-npx wrangler secret put SLACK_SIGNING_SECRET
-npx wrangler secret put SLACK_BOT_TOKEN
-npx wrangler secret put ALLOWED_SLACK_USER_ID
-npx wrangler secret put GITHUB_TOKEN
+npx wrangler deploy --config wrangler.toml
+npx wrangler secret put SLACK_SIGNING_SECRET --config wrangler.toml
+npx wrangler secret put SLACK_BOT_TOKEN --config wrangler.toml
+npx wrangler secret put ALLOWED_SLACK_USER_ID --config wrangler.toml
+npx wrangler secret put GITHUB_TOKEN --config wrangler.toml
 ```
 
 Then in the Slack app: Interactivity & Shortcuts, on, Request URL `https://meguruto-slack-review.<your-subdomain>.workers.dev/slack/interactions`. Check `/healthz` in a browser. Missing secrets make the Worker answer 500 with no detail.
 
 `ALLOWED_REPO` and `FEEDBACK_PREFIX` are plain vars in `wrangler.toml`.
+
+Keep `--config wrangler.toml` on every command: the repo root has its own `wrangler.jsonc` (a test config) and without the flag Wrangler can pick that one, failing with "Missing entry-point" or, for `secret put`, targeting the wrong Worker.
 
 ## Finding the ids
 
@@ -38,7 +40,7 @@ Fine-grained PAT for this repo only: Pull requests: read/write, Issues: read/wri
 
 ## Rotation
 
-Re-run the matching `npx wrangler secret put <NAME>` (takes effect immediately, no redeploy). Rotate the GitHub PAT before it expires; an expired token shows up as GitHub 401 in Slack replies and Worker logs.
+Re-run the matching `npx wrangler secret put <NAME> --config wrangler.toml` (takes effect immediately, no redeploy). Rotate the GitHub PAT before it expires; an expired token shows up as GitHub 401 in Slack replies and Worker logs.
 
 ## What it cannot do
 
