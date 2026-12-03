@@ -191,6 +191,16 @@ function checksProblem(checkRuns, config) {
 
 const stampLine = (sha) => `Approved from Slack at ${sha}`;
 
+/** True when the approver (token owner) wrote the exact stamp line for this commit. */
+export function hasApprovalStamp(issueComments, sha, approverLogin) {
+  const approver = normLogin(approverLogin);
+  return issueComments.some(
+    (c) =>
+      normLogin(c.user?.login) === approver &&
+      (c.body ?? "").split("\n")[0].trimEnd() === stampLine(sha),
+  );
+}
+
 export function evaluateGate({
   pr,
   reviews = [],
@@ -222,14 +232,7 @@ export function evaluateGate({
   if (skip) return out("skip", skip);
 
   // Already approved from Slack for this exact commit: only the token owner's stamp counts.
-  const approver = normLogin(config.approverLogin);
-  if (
-    issueComments.some(
-      (c) =>
-        normLogin(c.user?.login) === approver &&
-        (c.body ?? "").split("\n")[0].trimEnd() === stampLine(head),
-    )
-  )
+  if (hasApprovalStamp(issueComments, head, config.approverLogin))
     return out("skip", "already approved from Slack");
   if (state.lastPostedSha && state.lastPostedSha === head)
     return out("skip", "already posted for this commit");
