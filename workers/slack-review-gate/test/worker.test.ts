@@ -101,6 +101,8 @@ const submit = (
 const find = (re: RegExp) =>
   calls.filter((c) => re.test(`${c.method} ${c.url}`));
 const updates = () => find(/slack\.com\/api\/chat\.update/);
+const COMMENTS_GET =
+  "GET /repos/anee5h/trip-planner/issues/7/comments?per_page=100&page=1";
 const reviewPosts = () => find(/POST .*\/pulls\/7\/reviews/);
 const ephemerals = () => find(/hooks\.slack\.com/);
 
@@ -110,9 +112,9 @@ beforeEach(() => {
   routes = {
     "GET /repos/anee5h/trip-planner/pulls/7": () => res(200, pull()),
     "GET /user": () => res(200, { login: "someone-else" }),
-    "GET /repos/anee5h/trip-planner/pulls/7/reviews?per_page=100": () =>
+    "GET /repos/anee5h/trip-planner/pulls/7/reviews?per_page=100&page=1": () =>
       res(200, []),
-    [`GET /repos/anee5h/trip-planner/commits/${SHA}/check-runs?per_page=100`]:
+    [`GET /repos/anee5h/trip-planner/commits/${SHA}/check-runs?per_page=100&page=1`]:
       () =>
         res(200, {
           check_runs: [
@@ -123,6 +125,7 @@ beforeEach(() => {
     "POST /repos/anee5h/trip-planner/labels": () => res(201),
     "POST /repos/anee5h/trip-planner/issues/7/labels": () => res(200),
     "POST /repos/anee5h/trip-planner/issues/7/comments": () => res(201),
+    [COMMENTS_GET]: () => res(200, []),
   };
   vi.stubGlobal("fetch", async (input: any, init: any = {}) => {
     const url = String(input);
@@ -324,7 +327,7 @@ describe("approve", () => {
   });
   it("failing check stops before review", async () => {
     routes[
-      `GET /repos/anee5h/trip-planner/commits/${SHA}/check-runs?per_page=100`
+      `GET /repos/anee5h/trip-planner/commits/${SHA}/check-runs?per_page=100&page=1`
     ] = () =>
       res(200, {
         check_runs: [
@@ -338,20 +341,23 @@ describe("approve", () => {
     expect(updates()).toHaveLength(0);
   });
   it("latest CHANGES_REQUESTED stops before review; a later approval from same user clears it", async () => {
-    routes["GET /repos/anee5h/trip-planner/pulls/7/reviews?per_page=100"] =
-      () => res(200, [{ user: { login: "bob" }, state: "CHANGES_REQUESTED" }]);
+    routes[
+      "GET /repos/anee5h/trip-planner/pulls/7/reviews?per_page=100&page=1"
+    ] = () =>
+      res(200, [{ user: { login: "bob" }, state: "CHANGES_REQUESTED" }]);
     await post(click("review_approve"));
     await flush();
     expect(reviewPosts()).toHaveLength(0);
     expect(JSON.stringify(ephemerals()[0].body)).toContain("bob");
 
     calls = [];
-    routes["GET /repos/anee5h/trip-planner/pulls/7/reviews?per_page=100"] =
-      () =>
-        res(200, [
-          { user: { login: "bob" }, state: "CHANGES_REQUESTED" },
-          { user: { login: "bob" }, state: "APPROVED" },
-        ]);
+    routes[
+      "GET /repos/anee5h/trip-planner/pulls/7/reviews?per_page=100&page=1"
+    ] = () =>
+      res(200, [
+        { user: { login: "bob" }, state: "CHANGES_REQUESTED" },
+        { user: { login: "bob" }, state: "APPROVED" },
+      ]);
     await post(click("review_approve"));
     await flush();
     expect(reviewPosts()).toHaveLength(1);
@@ -365,7 +371,7 @@ describe("approve", () => {
       { name: "slack-approved", color: "0e8a16" },
       { labels: ["slack-approved"] },
     ]);
-    expect(find(/issues\/7\/comments/)[0].body.body).toContain(
+    expect(find(/POST .*issues\/7\/comments/)[0].body.body).toContain(
       "GitHub does not allow approving your own PR",
     );
     expect(JSON.stringify(updates()[0].body.blocks)).toContain(
@@ -380,15 +386,19 @@ describe("approve", () => {
     expect(r.status).toBe(200);
     expect(reviewPosts()).toHaveLength(1);
     expect(find(/issues\/7\/labels/)).toHaveLength(1);
-    expect(find(/issues\/7\/comments/)).toHaveLength(1);
+    expect(find(/POST .*issues\/7\/comments/)).toHaveLength(1);
   });
   it("double click does not duplicate label or comment", async () => {
     routes["GET /user"] = () => res(200, { login: "anee5h" });
     routes["GET /repos/anee5h/trip-planner/pulls/7"] = () =>
       res(200, pull({ labels: [{ name: "slack-approved" }] }));
+    routes[COMMENTS_GET] = () =>
+      res(200, [{ body: `Approved from Slack at ${SHA}` }]);
     await post(click("review_approve"));
     await flush();
-    expect(find(/labels|comments/)).toHaveLength(0);
+    expect(find(/POST/).filter((c) => c.url.includes("github"))).toHaveLength(
+      0,
+    );
     expect(updates()).toHaveLength(1);
   });
   it("other 422 is reported, not treated as approval", async () => {
@@ -540,5 +550,220 @@ describe("response time and secrecy", () => {
     });
     const r = await post(click("review_feedback"));
     expect([r.status, await r.text()]).toEqual([200, ""]);
+  });
+});
+
+const own = () => {
+  routes["GET /user"] = () => res(200, { login: "anee5h" });
+};
+const LABELS_POST = "POST /repos/anee5h/trip-planner/issues/7/labels";
+const COMMENTS_POST = "POST /repos/anee5h/trip-planner/issues/7/comments";
+const REVIEWS =
+  "GET /repos/anee5h/trip-planner/pulls/7/reviews?per_page=100&page=";
+const CHECKS = `GET /repos/anee5h/trip-planner/commits/${SHA}/check-runs?per_page=100&page=`;
+const fillers = (n: number, state = "APPROVED") =>
+  Array.from({ length: n }, (_, i) => ({ user: { login: `u${i}` }, state }));
+const run = (status: string, conclusion: string | null, name = "c") => ({
+  name,
+  status,
+  conclusion,
+});
+const setChecks = (runs: unknown[]) => {
+  routes[CHECKS + "1"] = () => res(200, { check_runs: runs });
+};
+const noGithubWrites = () =>
+  expect(find(/POST .*api\.github\.com/)).toHaveLength(0);
+
+describe("approve: GitHub failures are not success", () => {
+  it.each([
+    [
+      "network failure (status 0)",
+      () => {
+        throw new Error("net");
+      },
+    ],
+    ["5xx", () => res(502)],
+  ])("label POST %s: no approved message", async (_n, fail) => {
+    own();
+    routes[LABELS_POST] = fail;
+    await post(click("review_approve"));
+    await flush();
+    expect(updates()).toHaveLength(0);
+    expect(find(/POST .*issues\/7\/comments/)).toHaveLength(0);
+    expect(JSON.stringify(ephemerals()[0].body)).toContain("label");
+  });
+  it("label creation failing (not 422) stops before labelling", async () => {
+    own();
+    routes["POST /repos/anee5h/trip-planner/labels"] = () => res(500);
+    await post(click("review_approve"));
+    await flush();
+    expect(find(/issues\/7\/labels/)).toHaveLength(0);
+    expect(updates()).toHaveLength(0);
+  });
+  it("label ok but comment fails: still approved", async () => {
+    own();
+    routes[COMMENTS_POST] = () => res(500);
+    const spy = vi.spyOn(console, "log").mockImplementation(() => {});
+    await post(click("review_approve"));
+    await flush();
+    expect(updates()).toHaveLength(1);
+    expect(JSON.stringify(spy.mock.calls)).toContain("comment_failed");
+  });
+  it("stale label and comment fails: not approved", async () => {
+    own();
+    routes["GET /repos/anee5h/trip-planner/pulls/7"] = () =>
+      res(200, pull({ labels: [{ name: "slack-approved" }] }));
+    routes[COMMENTS_POST] = () => res(500);
+    await post(click("review_approve"));
+    await flush();
+    expect(updates()).toHaveLength(0);
+  });
+  it("comment lookup failure fails closed", async () => {
+    own();
+    routes[COMMENTS_GET] = () => res(500);
+    await post(click("review_approve"));
+    await flush();
+    expect(updates()).toHaveLength(0);
+    noGithubWrites();
+  });
+});
+
+describe("approve: SHA-stamped record", () => {
+  it("stale label from an older SHA: posts a new stamped comment, keeps the label", async () => {
+    own();
+    routes["GET /repos/anee5h/trip-planner/pulls/7"] = () =>
+      res(200, pull({ labels: [{ name: "slack-approved" }] }));
+    routes[COMMENTS_GET] = () =>
+      res(200, [{ body: `Approved from Slack at ${NEW_SHA}` }]);
+    await post(click("review_approve"));
+    await flush();
+    const posts = find(/POST .*issues\/7\/comments/);
+    expect(posts).toHaveLength(1);
+    expect(posts[0].body.body).toContain(`Approved from Slack at ${SHA}`);
+    expect(find(/issues\/7\/labels/)).toHaveLength(0);
+    expect(JSON.stringify(updates()[0].body.blocks)).toContain(SHA.slice(0, 7));
+  });
+  it("same SHA double click posts nothing new", async () => {
+    own();
+    routes["GET /repos/anee5h/trip-planner/pulls/7"] = () =>
+      res(200, pull({ labels: [{ name: "slack-approved" }] }));
+    routes[COMMENTS_GET] = () =>
+      res(200, [{ body: `Approved from Slack at ${SHA}\n\nx` }]);
+    await post(click("review_approve"));
+    await flush();
+    noGithubWrites();
+    expect(updates()).toHaveLength(1);
+  });
+});
+
+describe("approve: gate checks", () => {
+  it("in-progress check blocks", async () => {
+    setChecks([
+      run("completed", "success", "a"),
+      run("in_progress", null, "slow"),
+    ]);
+    await post(click("review_approve"));
+    await flush();
+    expect(reviewPosts()).toHaveLength(0);
+    expect(JSON.stringify(ephemerals()[0].body)).toContain(
+      "Checks still running: slow",
+    );
+  });
+  it("zero check runs blocks", async () => {
+    setChecks([]);
+    await post(click("review_approve"));
+    await flush();
+    expect(reviewPosts()).toHaveLength(0);
+    expect(JSON.stringify(ephemerals()[0].body)).toContain(
+      "No checks reported yet",
+    );
+  });
+  it("skipped and neutral are fine", async () => {
+    setChecks([
+      run("completed", "skipped", "a"),
+      run("completed", "neutral", "b"),
+      run("completed", "success", "c"),
+    ]);
+    await post(click("review_approve"));
+    await flush();
+    expect(reviewPosts()).toHaveLength(1);
+  });
+  it.each(["stale", "startup_failure"])("%s blocks", async (c) => {
+    setChecks([run("completed", c, "bad")]);
+    await post(click("review_approve"));
+    await flush();
+    expect(reviewPosts()).toHaveLength(0);
+    expect(JSON.stringify(ephemerals()[0].body)).toContain("bad");
+  });
+  it("a failing check on page 2 is seen", async () => {
+    routes[CHECKS + "1"] = () =>
+      res(200, {
+        check_runs: Array.from({ length: 100 }, (_, i) =>
+          run("completed", "success", `ok${i}`),
+        ),
+      });
+    routes[CHECKS + "2"] = () =>
+      res(200, { check_runs: [run("completed", "failure", "late")] });
+    await post(click("review_approve"));
+    await flush();
+    expect(reviewPosts()).toHaveLength(0);
+    expect(JSON.stringify(ephemerals()[0].body)).toContain("late");
+  });
+});
+
+describe("approve: pagination", () => {
+  it("CHANGES_REQUESTED on page 2 blocks", async () => {
+    routes[REVIEWS + "1"] = () => res(200, fillers(100));
+    routes[REVIEWS + "2"] = () =>
+      res(200, [{ user: { login: "bob" }, state: "CHANGES_REQUESTED" }]);
+    await post(click("review_approve"));
+    await flush();
+    expect(reviewPosts()).toHaveLength(0);
+    expect(JSON.stringify(ephemerals()[0].body)).toContain("bob");
+  });
+  it("APPROVED on page 2 supersedes CHANGES_REQUESTED on page 1", async () => {
+    routes[REVIEWS + "1"] = () =>
+      res(200, [
+        { user: { login: "bob" }, state: "CHANGES_REQUESTED" },
+        ...fillers(99),
+      ]);
+    routes[REVIEWS + "2"] = () =>
+      res(200, [{ user: { login: "bob" }, state: "APPROVED" }]);
+    await post(click("review_approve"));
+    await flush();
+    expect(reviewPosts()).toHaveLength(1);
+  });
+  it("hitting the page cap blocks", async () => {
+    for (let i = 1; i <= 10; i++)
+      routes[REVIEWS + i] = () => res(200, fillers(100));
+    await post(click("review_approve"));
+    await flush();
+    expect(find(/reviews\?per_page=100&page=/)).toHaveLength(10);
+    expect(reviewPosts()).toHaveLength(0);
+    expect(updates()).toHaveLength(0);
+  });
+});
+
+describe("feedback after approval", () => {
+  it("does not write saved blocks back; replies in the thread", async () => {
+    routes["GET /repos/anee5h/trip-planner/pulls/7"] = () =>
+      res(200, pull({ labels: [{ name: "slack-approved" }] }));
+    await post(
+      submit("late note", {
+        r: REPO,
+        n: 7,
+        s: SHA,
+        channel: "C1",
+        ts: "1.2",
+        b: [{ type: "actions", block_id: "review_actions" }],
+      }),
+    );
+    await flush();
+    expect(find(/POST .*issues\/7\/comments/)).toHaveLength(1);
+    expect(updates()).toHaveLength(0);
+    expect(find(/chat\.postMessage/)[0].body).toMatchObject({
+      channel: "C1",
+      thread_ts: "1.2",
+    });
   });
 });
