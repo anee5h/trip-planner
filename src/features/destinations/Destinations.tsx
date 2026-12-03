@@ -173,37 +173,15 @@ export default function Destinations() {
   const { locale } = useLocale();
   const { t } = useTranslation();
   const [sortBy, setSortBy] = useState(initialExplorerState.sortBy);
-  // KAI-132: keep the summary catalogue available while the authoritative
-  // full catalogue needed by Least Walk is loading. The summary is the visible
-  // continuity snapshot; it is never used as the authoritative sort input.
-  const requiresFullSortCatalogue = sortBy === "walking";
   const summaryCatalogue = useCatalogue({
     need: "summary",
-    enabled: true,
   });
-  const fullSortCatalogue = useCatalogue({
-    need: "full",
-    enabled: requiresFullSortCatalogue,
-  });
-  const fullSortReady =
-    !requiresFullSortCatalogue || fullSortCatalogue.status === "ready";
-  const sortPreparationPending =
-    requiresFullSortCatalogue && fullSortCatalogue.status === "loading";
-  const activeCatalogue =
-    requiresFullSortCatalogue && fullSortReady
-      ? fullSortCatalogue
-      : summaryCatalogue;
-  const catalogueError = requiresFullSortCatalogue
-    ? (fullSortCatalogue.error ?? summaryCatalogue.error)
-    : summaryCatalogue.error;
-  const retryCatalogue =
-    requiresFullSortCatalogue && fullSortCatalogue.status === "error"
-      ? fullSortCatalogue.retry
-      : summaryCatalogue.retry;
+  const catalogueError = summaryCatalogue.error;
+  const retryCatalogue = summaryCatalogue.retry;
   const catalogueStillLoading =
     summaryCatalogue.status === "loading" &&
     summaryCatalogue.places.length === 0;
-  const { places: cataloguePlaces } = activeCatalogue;
+  const { places: cataloguePlaces } = summaryCatalogue;
   const allDestinations = cataloguePlaces.map((destination) =>
     getLocalizedPlace(destination, locale),
   );
@@ -1156,19 +1134,6 @@ export default function Destinations() {
       );
     }
 
-    // Keep the continuity snapshot in its existing catalogue/filter order while
-    // authoritative full records are loading. Never compute Least Walk metrics
-    // from the lite records and never expose a transient empty state.
-    if (sortPreparationPending) {
-      return {
-        destinations: result,
-        overnight: overnightConsolidation,
-        weekendTravelById,
-        conditionById,
-        budgetEstimatesById,
-      };
-    }
-
     // Score once per destination: the shared day-trip efficiency calculation
     // is origin-aware and should not repeat inside Array.sort's comparator.
     const recommendedScoreById = new Map<string, number>();
@@ -1250,7 +1215,6 @@ export default function Destinations() {
     query,
     maxBudget,
     sortBy,
-    sortPreparationPending,
     carMode,
     publicModes,
     resolvedPublicModes,
@@ -1311,7 +1275,7 @@ export default function Destinations() {
     filteredAndSortedDestinations.length / ITEMS_PER_PAGE,
   );
 
-  // A failed summary or full load is NOT ready — surface an explicit
+  // A failed summary load is NOT ready — surface an explicit
   // error/retry state instead of an empty grid that looks like a real
   // (empty) catalogue.
   if (catalogueError) {
@@ -1320,7 +1284,7 @@ export default function Destinations() {
         <div
           role="alert"
           data-catalogue-error
-          data-lite-error={!requiresFullSortCatalogue ? true : undefined}
+          data-lite-error
           className="flex flex-col items-center justify-center py-20 bg-red-50 dark:bg-red-950/30 rounded-2xl border border-red-200 dark:border-red-900/50 text-center px-4"
         >
           <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
@@ -1411,7 +1375,6 @@ export default function Destinations() {
         }
         sortBy={sortBy}
         setSortBy={setSortBy}
-        sortLoading={sortPreparationPending}
         carMode={carMode}
         setCarMode={setCarMode}
         publicModes={publicModes}

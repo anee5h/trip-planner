@@ -5,6 +5,8 @@
  */
 import { describe, expect, it } from "vitest";
 import type { Destination } from "@/shared/types/destination";
+import fullCatalogue from "@/shared/data/destinations-index.json";
+import liteCatalogue from "@/shared/data/destinations-index.lite.json";
 import {
   compareExploreNumericValues,
   computeExploreSortMetrics,
@@ -147,6 +149,24 @@ describe("Nakayama Explore regressions", () => {
       "abashiri-city",
       "junglia-okinawa",
     ]);
+  });
+
+  it("keeps Least Walk order identical when computed from the lite catalogue", () => {
+    const full = fullCatalogue as Destination[];
+    const lite = liteCatalogue as Destination[];
+    const context = { carMode: "none", publicModes: [], partySize: 2 };
+    const fullMetrics = computeExploreSortMetrics(full, context, "walking");
+    const liteMetrics = computeExploreSortMetrics(lite, context, "walking");
+
+    expect(
+      sortExploreDestinations(lite, "walking", liteMetrics).map(
+        (place) => place.id,
+      ),
+    ).toEqual(
+      sortExploreDestinations(full, "walking", fullMetrics).map(
+        (place) => place.id,
+      ),
+    );
   });
 
   it("recomputes origin-aware metrics when switching from Nakayama to Tokyo Station", () => {

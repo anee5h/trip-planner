@@ -2,7 +2,7 @@ import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, it, expect, vi } from "vitest";
-import * as PlaceCatalog from "@/shared/services/place/PlaceCatalog";
+import fullCatalogue from "@/shared/data/destinations-index.json";
 import CompareModal from "../CompareModal";
 
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
@@ -51,8 +51,28 @@ vi.mock("react-i18next", () => ({
 
 let root: Root | undefined;
 let host: HTMLDivElement | undefined;
+let detailRequests: string[] = [];
 
 beforeEach(() => {
+  detailRequests = [];
+  vi.stubGlobal(
+    "fetch",
+    vi.fn((input: RequestInfo | URL) => {
+      const url = String(input);
+      detailRequests.push(url);
+      const match = url.match(/\/data\/destinations\/([^/?]+)\.json$/);
+      if (!match) {
+        return Promise.reject(new Error(`Unexpected data request: ${url}`));
+      }
+      const destination = fullCatalogue.find((place) => place.id === match[1]);
+      return Promise.resolve(
+        new Response(JSON.stringify(destination), {
+          status: destination ? 200 : 404,
+          headers: { "Content-Type": "application/json" },
+        }),
+      );
+    }),
+  );
   compareState.compareList = ["kyoto-city", "osaka-city"];
   compareState.toggleCompare.mockClear();
   compareState.clearCompare.mockClear();
@@ -60,57 +80,55 @@ beforeEach(() => {
 
 afterEach(() => {
   act(() => root?.unmount());
+  vi.unstubAllGlobals();
   host?.remove();
   root = undefined;
   host = undefined;
 });
 
-function renderCompareModal(isOpen = true) {
+async function renderCompareModal(isOpen = true) {
   host = document.createElement("div");
   document.body.appendChild(host);
   root = createRoot(host);
-  act(() => {
+  await act(async () => {
     root!.render(
       <MemoryRouter>
         <CompareModal isOpen={isOpen} onClose={vi.fn()} />
       </MemoryRouter>,
     );
+    await new Promise((resolve) => setTimeout(resolve, 0));
   });
   return host;
 }
 
 describe("CompareModal Component", () => {
-  it("does not render when isOpen is false", () => {
-    const node = renderCompareModal(false);
+  it("does not render or request details when isOpen is false", async () => {
+    const node = await renderCompareModal(false);
     expect(node.children.length).toBe(0);
+    expect(detailRequests).toEqual([]);
   });
 
-  it("does not load the full catalogue while mounted closed", async () => {
-    const loadSpy = vi.spyOn(PlaceCatalog, "loadCatalogue");
-    loadSpy.mockClear();
-    const node = renderCompareModal(false);
-    await act(async () => {
-      await Promise.resolve();
-    });
+  it("loads only compared destination details when opened", async () => {
+    const node = await renderCompareModal(false);
     expect(node.children.length).toBe(0);
-    expect(loadSpy).not.toHaveBeenCalled();
+    expect(detailRequests).toEqual([]);
 
-    act(() => {
+    await act(async () => {
       root!.render(
         <MemoryRouter>
           <CompareModal isOpen={true} onClose={vi.fn()} />
         </MemoryRouter>,
       );
-    });
-    await act(async () => {
-      await Promise.resolve();
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve, 0));
     });
 
-    expect(loadSpy).toHaveBeenCalledWith("full");
+    expect(detailRequests).toEqual([
+      "/data/destinations/kyoto-city.json",
+      "/data/destinations/osaka-city.json",
+    ]);
     expect(node.textContent).toContain("Kyoto");
 
-    act(() => {
+    await act(async () => {
       root!.render(
         <MemoryRouter>
           <CompareModal isOpen={false} onClose={vi.fn()} />
@@ -119,22 +137,20 @@ describe("CompareModal Component", () => {
     });
     expect(node.children.length).toBe(0);
 
-    act(() => {
+    await act(async () => {
       root!.render(
         <MemoryRouter>
           <CompareModal isOpen={true} onClose={vi.fn()} />
         </MemoryRouter>,
       );
+      await new Promise((resolve) => setTimeout(resolve, 0));
     });
-    await act(async () => {
-      await Promise.resolve();
-    });
-    expect(loadSpy).toHaveBeenCalledTimes(2);
+    expect(detailRequests).toHaveLength(2);
+    expect(detailRequests).not.toContain("/data/destinations-index.json");
     expect(node.textContent).toContain("Kyoto");
-    loadSpy.mockRestore();
   });
-  it("renders both fixture destinations and their view links", () => {
-    const node = renderCompareModal(true);
+  it("renders both fixture destinations and their view links", async () => {
+    const node = await renderCompareModal(true);
 
     // Both fixture destinations render
     expect(node.textContent).toContain("Kyoto");
@@ -156,8 +172,8 @@ describe("CompareModal Component", () => {
     expect(node.textContent).not.toContain("ui.nothingToCompare");
   });
 
-  it("triggers toggleCompare with correct destination ID when remove button is clicked", () => {
-    const node = renderCompareModal(true);
+  it("triggers toggleCompare with correct destination ID when remove button is clicked", async () => {
+    const node = await renderCompareModal(true);
 
     const removeButtons = Array.from(
       node.querySelectorAll("button[aria-label*='compare.removeFromCompare']"),
@@ -171,8 +187,8 @@ describe("CompareModal Component", () => {
     expect(compareState.toggleCompare).toHaveBeenCalledWith("kyoto-city");
   });
 
-  it("triggers clearCompare when Clear All is clicked", () => {
-    const node = renderCompareModal(true);
+  it("triggers clearCompare when Clear All is clicked", async () => {
+    const node = await renderCompareModal(true);
 
     const clearButton = Array.from(node.querySelectorAll("button")).find((b) =>
       b.textContent?.includes("ui.clearAll"),
@@ -186,10 +202,11 @@ describe("CompareModal Component", () => {
     expect(compareState.clearCompare).toHaveBeenCalledTimes(1);
   });
 
-  it("displays empty state when compareList is empty", () => {
+  it("displays empty state when compareList is empty", async () => {
     compareState.compareList = [];
-    const node = renderCompareModal(true);
+    const node = await renderCompareModal(true);
 
     expect(node.textContent).toContain("ui.nothingToCompare");
+    expect(detailRequests).toEqual([]);
   });
 });
