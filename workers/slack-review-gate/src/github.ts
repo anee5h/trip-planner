@@ -91,17 +91,21 @@ export function github(token: string) {
         labels: [APPROVAL_LABEL],
       });
     },
-    /** Whether any PR comment contains `needle`. Fails closed (ok:false) on errors. */
-    async hasComment(r: string, n: number, needle: string) {
-      const all = await pages<{ body?: string }>(
-        call,
-        `/repos/${r}/issues/${n}/comments`,
-        (j) => j as { body?: string }[],
-      );
+    /** Whether the token owner already posted a comment whose first line is exactly `stamp`. Fails closed (ok:false) on errors. */
+    async hasComment(r: string, n: number, stamp: string, author: string) {
+      const all = await pages<{
+        body?: string;
+        user?: { login: string } | null;
+      }>(call, `/repos/${r}/issues/${n}/comments`, (j) => j as never);
       if (all.problem) return { ok: false, found: false };
+      const me = author.toLowerCase();
       return {
         ok: true,
-        found: all.items.some((c) => (c.body ?? "").includes(needle)),
+        found: all.items.some(
+          (c) =>
+            c.user?.login.toLowerCase() === me &&
+            (c.body ?? "").split("\n")[0].trimEnd() === stamp,
+        ),
       };
     },
     /** Returns a human reason the PR must not be approved, or null. Fails closed. */

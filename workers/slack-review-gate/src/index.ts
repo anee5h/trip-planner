@@ -101,8 +101,12 @@ async function approve(env: Env, p: Payload, t: Target) {
 
   // Normal path: the PR author is the token owner, so GitHub refuses the approval.
   const me = await gh.me();
-  let selfAuthored =
-    me.json?.login?.toLowerCase() === pull.user.login.toLowerCase();
+  const owner = me.status === 200 ? me.json?.login : undefined;
+  if (!owner) {
+    log("approve", t.r, t.n, "owner_lookup_failed", me.status);
+    return say("Could not check earlier approvals on this PR; try again.");
+  }
+  let selfAuthored = owner.toLowerCase() === pull.user.login.toLowerCase();
   if (!selfAuthored) {
     const rv = await gh.review(t.r, t.n, t.s);
     if (rv.status === 422 && /own pull request/i.test(rv.json?.message ?? "")) {
@@ -113,9 +117,9 @@ async function approve(env: Env, p: Payload, t: Target) {
     }
   }
   if (selfAuthored) {
-    // The label alone does not pin a SHA: a SHA-stamped comment is the record.
+    // The label alone does not pin a SHA: a SHA-stamped comment by the token owner is the record.
     const stamp = `Approved from Slack at ${t.s}`;
-    const seen = await gh.hasComment(t.r, t.n, stamp);
+    const seen = await gh.hasComment(t.r, t.n, stamp, owner);
     if (!seen.ok) {
       log("approve", t.r, t.n, "comment_lookup_failed");
       return say("Could not check earlier approvals on this PR; try again.");
@@ -138,11 +142,10 @@ async function approve(env: Env, p: Payload, t: Target) {
       );
       if (cm.status !== 201) {
         log("approve", t.r, t.n, "comment_failed", cm.status);
-        // A fresh label is still the record; a stale label proves nothing for this SHA.
-        if (labelled)
-          return say(
-            `Could not record the approval for this commit (GitHub ${cm.status}).`,
-          );
+        // Label stays, so a retry only has to post the missing comment.
+        return say(
+          `Could not record the approval for this commit (GitHub ${cm.status}). Try Approve again.`,
+        );
       }
     }
     log("approve", t.r, t.n, "label_fallback");

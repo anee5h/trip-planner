@@ -393,7 +393,7 @@ describe("approve", () => {
     routes["GET /repos/anee5h/trip-planner/pulls/7"] = () =>
       res(200, pull({ labels: [{ name: "slack-approved" }] }));
     routes[COMMENTS_GET] = () =>
-      res(200, [{ body: `Approved from Slack at ${SHA}` }]);
+      res(200, [owned(`Approved from Slack at ${SHA}`)]);
     await post(click("review_approve"));
     await flush();
     expect(find(/POST/).filter((c) => c.url.includes("github"))).toHaveLength(
@@ -553,6 +553,7 @@ describe("response time and secrecy", () => {
   });
 });
 
+const owned = (body: string, login = "Anee5h") => ({ body, user: { login } });
 const own = () => {
   routes["GET /user"] = () => res(200, { login: "anee5h" });
 };
@@ -600,14 +601,50 @@ describe("approve: GitHub failures are not success", () => {
     expect(find(/issues\/7\/labels/)).toHaveLength(0);
     expect(updates()).toHaveLength(0);
   });
-  it("label ok but comment fails: still approved", async () => {
+  it.each([
+    ["500", () => res(500)],
+    [
+      "network failure (status 0)",
+      () => {
+        throw new Error("net");
+      },
+    ],
+  ])("label ok but comment %s: not approved, error shown", async (_n, fail) => {
     own();
-    routes[COMMENTS_POST] = () => res(500);
+    routes[COMMENTS_POST] = fail;
     const spy = vi.spyOn(console, "log").mockImplementation(() => {});
     await post(click("review_approve"));
     await flush();
-    expect(updates()).toHaveLength(1);
+    expect(updates()).toHaveLength(0);
     expect(JSON.stringify(spy.mock.calls)).toContain("comment_failed");
+    const msg = JSON.stringify(ephemerals()[0].body);
+    expect(msg).toContain("Could not record the approval for this commit");
+    expect(msg).toContain("Try Approve again");
+  });
+  it("retry after a comment failure posts the comment and shows approved", async () => {
+    own();
+    routes[COMMENTS_POST] = () => res(500);
+    await post(click("review_approve"));
+    await flush();
+    expect(updates()).toHaveLength(0);
+    // Label is now on the PR; the comment succeeds on the second click.
+    calls = [];
+    routes[COMMENTS_POST] = () => res(201);
+    routes["GET /repos/anee5h/trip-planner/pulls/7"] = () =>
+      res(200, pull({ labels: [{ name: "slack-approved" }] }));
+    await post(click("review_approve"));
+    await flush();
+    expect(find(/issues\/7\/labels/)).toHaveLength(0);
+    expect(find(/POST .*issues\/7\/comments/)).toHaveLength(1);
+    expect(updates()).toHaveLength(1);
+  });
+  it("owner lookup failure fails closed", async () => {
+    routes["GET /user"] = () => res(500);
+    await post(click("review_approve"));
+    await flush();
+    expect(updates()).toHaveLength(0);
+    expect(reviewPosts()).toHaveLength(0);
+    noGithubWrites();
   });
   it("stale label and comment fails: not approved", async () => {
     own();
@@ -634,7 +671,7 @@ describe("approve: SHA-stamped record", () => {
     routes["GET /repos/anee5h/trip-planner/pulls/7"] = () =>
       res(200, pull({ labels: [{ name: "slack-approved" }] }));
     routes[COMMENTS_GET] = () =>
-      res(200, [{ body: `Approved from Slack at ${NEW_SHA}` }]);
+      res(200, [owned(`Approved from Slack at ${NEW_SHA}`)]);
     await post(click("review_approve"));
     await flush();
     const posts = find(/POST .*issues\/7\/comments/);
@@ -648,7 +685,7 @@ describe("approve: SHA-stamped record", () => {
     routes["GET /repos/anee5h/trip-planner/pulls/7"] = () =>
       res(200, pull({ labels: [{ name: "slack-approved" }] }));
     routes[COMMENTS_GET] = () =>
-      res(200, [{ body: `Approved from Slack at ${SHA}\n\nx` }]);
+      res(200, [owned(`Approved from Slack at ${SHA}\n\nx`)]);
     await post(click("review_approve"));
     await flush();
     noGithubWrites();
@@ -765,5 +802,51 @@ describe("feedback after approval", () => {
       channel: "C1",
       thread_ts: "1.2",
     });
+  });
+});
+
+describe("approve: stamp must be authored by the token owner", () => {
+  const labelled = () => {
+    own();
+    routes["GET /repos/anee5h/trip-planner/pulls/7"] = () =>
+      res(200, pull({ labels: [{ name: "slack-approved" }] }));
+  };
+  it.each([
+    [
+      "from a different login",
+      owned(`Approved from Slack at ${SHA}`, "stranger"),
+    ],
+    ["quoted mid-body", owned(`> quoting\nApproved from Slack at ${SHA}`)],
+    [
+      "with a trailing suffix on the first line",
+      owned(`Approved from Slack at ${SHA}0`),
+    ],
+    [
+      "without an author",
+      { body: `Approved from Slack at ${SHA}`, user: null },
+    ],
+  ])(
+    "a matching stamp %s does not count: new stamp is posted",
+    async (_n, forged) => {
+      labelled();
+      routes[COMMENTS_GET] = () => res(200, [forged]);
+      await post(click("review_approve"));
+      await flush();
+      const posts = find(/POST .*issues\/7\/comments/);
+      expect(posts).toHaveLength(1);
+      expect(posts[0].body.body.split("\n")[0]).toBe(
+        `Approved from Slack at ${SHA}`,
+      );
+      expect(updates()).toHaveLength(1);
+    },
+  );
+  it("a stamp from the token owner counts (any letter case), even with CRLF", async () => {
+    labelled();
+    routes[COMMENTS_GET] = () =>
+      res(200, [owned(`Approved from Slack at ${SHA}\r\nmore`, "ANEE5H")]);
+    await post(click("review_approve"));
+    await flush();
+    noGithubWrites();
+    expect(updates()).toHaveLength(1);
   });
 });
