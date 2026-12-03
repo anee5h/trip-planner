@@ -23,7 +23,7 @@ const THREADS_QUERY = `query($owner:String!,$name:String!,$number:Int!,$cursor:S
   repository(owner:$owner,name:$name){pullRequest(number:$number){
     reviewThreads(first:100,after:$cursor){
       pageInfo{hasNextPage endCursor}
-      nodes{isResolved isOutdated path
+      nodes{id isResolved isOutdated path
         first:comments(first:1){nodes{body originalCommit{oid} author{login __typename}}}
         last:comments(last:1){nodes{body author{login __typename}}}}}}}}`;
 
@@ -131,6 +131,7 @@ export async function runGate({
             ? { login: x.author.login, typename: x.author.__typename }
             : null;
         threads.push({
+          id: t.id,
           isResolved: t.isResolved,
           isOutdated: t.isOutdated,
           path: t.path,
@@ -228,9 +229,15 @@ export async function runGate({
     log(`review-gate: PR #${number} ${decision.decision} (${decision.reason})`);
     if (decision.decision === "skip") return { number, ...decision };
 
-    const baseline = state.postedOpenThreads ?? 0;
+    // Threads that were already open when the message was posted (escalation only).
+    // Old state without ids is the empty set: a retired message then waits for every thread.
+    const postedIds = new Set(
+      Array.isArray(state.postedOpenThreadIds) ? state.postedOpenThreadIds : [],
+    );
     const newTrouble =
-      decision.openThreads > baseline || decision.changesRequested.length > 0;
+      decision.unresolvedThreadIds.some((id) => !postedIds.has(id)) ||
+      decision.openThreads > decision.unresolvedThreadIds.length ||
+      decision.changesRequested.length > 0;
     const alreadyPosted = {
       number,
       decision: "skip",
@@ -277,7 +284,7 @@ export async function runGate({
       const msg = await render({
         ...decision,
         escalation: !!state.escalation,
-        openThreads: baseline,
+        openThreads: postedIds.size,
       });
       const ok = await slack("chat.update", {
         channel: state.slackChannel ?? env.SLACK_REVIEW_CHANNEL_ID,
@@ -348,7 +355,8 @@ export async function runGate({
         lastPostedSha: head,
         slackTs: sent.ts,
         slackChannel: sent.channel ?? env.SLACK_REVIEW_CHANNEL_ID,
-        postedOpenThreads: decision.openThreads,
+        // Ids only, no review text; capped so the state comment stays small.
+        postedOpenThreadIds: decision.unresolvedThreadIds.slice(0, 100),
         escalation: decision.escalation,
       },
       head,

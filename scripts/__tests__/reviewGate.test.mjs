@@ -207,12 +207,14 @@ describe("message builder", () => {
 });
 
 const gqlThread = ({
+  id = "T1",
   resolved = false,
   author = { login: "devin-ai-integration", __typename: "Bot" },
   body = "bug",
   latest,
   oid = HEAD,
 } = {}) => ({
+  id,
   isResolved: resolved,
   isOutdated: false,
   path: "a.ts",
@@ -674,27 +676,116 @@ describe("late reviewer threads after a post", () => {
     await go(w);
     expect(retired(w)).toHaveLength(1);
   });
-  it("an escalation with open threads is not retired until more threads appear", async () => {
-    const t = (path) => ({ ...gqlThread(), path });
-    const w = makeWorld({ threads: [t("a"), t("b")] });
-    const state = { rounds: ["1".repeat(40), "2".repeat(40)] };
+  const devin = { login: "devin-ai-integration", __typename: "Bot" };
+  const seedEscalation = (w, extra = {}) =>
     w.comments.push({
       id: 50,
       user: { login: "github-actions[bot]" },
-      body: stateBody(state, HEAD),
+      body: stateBody(
+        { rounds: ["1".repeat(40), "2".repeat(40)], ...extra },
+        HEAD,
+      ),
       created_at: "x",
     });
+  const slackQuiet = (w) =>
+    w.calls.filter((c) => c.url.includes("slack.com")).length === 0;
+
+  it("an escalation is not retired by its own open threads, only by new ones", async () => {
+    const w = makeWorld({
+      threads: [gqlThread({ id: "a" }), gqlThread({ id: "b" })],
+    });
+    seedEscalation(w);
     await go(w);
     expect(parseState(w.comments).state).toMatchObject({
       escalation: true,
-      postedOpenThreads: 2,
+      postedOpenThreadIds: ["a", "b"],
     });
+    expect(parseState(w.comments).state.postedOpenThreads).toBeUndefined();
     w.calls.length = 0;
     await go(w);
-    expect(w.calls.filter((c) => c.url.includes("slack.com"))).toHaveLength(0);
-    w.threads = [t("a"), t("b"), t("c")];
+    expect(slackQuiet(w)).toBe(true);
+    w.threads = [
+      gqlThread({ id: "a" }),
+      gqlThread({ id: "b" }),
+      gqlThread({ id: "c" }),
+    ];
     await go(w);
     expect(retired(w)).toHaveLength(1);
+  });
+  it("resolving an older thread cannot re-post Approve while a newer one is open (Devin's sequence)", async () => {
+    const w = makeWorld({ threads: [gqlThread({ id: "A" })] });
+    seedEscalation(w);
+    await go(w); // escalation posts with A open
+    expect(slackCalls(w, "chat.postMessage")).toHaveLength(1);
+    w.calls.length = 0;
+    w.threads = [gqlThread({ id: "A" }), gqlThread({ id: "B" })];
+    await go(w); // B opens: retired
+    expect(retired(w)).toHaveLength(1);
+    expect(parseState(w.comments).state.reopenedSha).toBe(HEAD);
+    w.calls.length = 0;
+    w.threads = [
+      gqlThread({ id: "A", resolved: true }),
+      gqlThread({ id: "B" }),
+    ];
+    await go(w); // A resolved, B still open: count looks like before, but no re-post
+    expect(slackQuiet(w)).toBe(true);
+    w.threads = [
+      gqlThread({ id: "A", resolved: true }),
+      gqlThread({ id: "B", resolved: true }),
+    ];
+    const { results } = await go(w); // everything resolved: one fresh message
+    expect(results[0]).toMatchObject({ decision: "post", slack: "posted" });
+    expect(slackCalls(w, "chat.postMessage")).toHaveLength(1);
+    w.calls.length = 0;
+    await go(w);
+    expect(slackQuiet(w)).toBe(true);
+  });
+  it("old-format state (count only, no ids) fails closed until every thread is resolved", async () => {
+    const w = makeWorld({ threads: [gqlThread({ id: "A" })] });
+    seedEscalation(w, {
+      lastPostedSha: HEAD,
+      slackTs: "99.1",
+      slackChannel: "C123",
+      reopenedSha: HEAD,
+      escalation: true,
+      postedOpenThreads: 1,
+    });
+    const { exitCode } = await go(w);
+    expect(exitCode).toBe(0);
+    expect(slackQuiet(w)).toBe(true);
+    w.threads = [gqlThread({ id: "A", resolved: true })];
+    await go(w);
+    expect(slackCalls(w, "chat.postMessage")).toHaveLength(1);
+  });
+  it("old-format state that was not yet retired is retired by any open thread", async () => {
+    const w = makeWorld({ threads: [gqlThread({ id: "A" })] });
+    seedEscalation(w, {
+      lastPostedSha: HEAD,
+      slackTs: "99.1",
+      slackChannel: "C123",
+      postedOpenThreads: 1,
+    });
+    await go(w);
+    expect(retired(w)).toHaveLength(1);
+  });
+  it("caps the stored thread ids at 100 and keeps no review text", async () => {
+    const many = Array.from({ length: 150 }, (_, i) =>
+      gqlThread({ id: `T${i}`, body: "SECRET review text" }),
+    );
+    const w = makeWorld({ threads: many });
+    seedEscalation(w);
+    await go(w);
+    const state = parseState(w.comments).state;
+    expect(state.postedOpenThreadIds).toHaveLength(100);
+    expect(stateOf(w).body).not.toContain("SECRET review text");
+  });
+  it("custom reviewer names do not hide Devin's Resolved reply in the script flow", async () => {
+    const reply = { body: "✅ **Resolved**: ok", author: devin };
+    const w = makeWorld({ threads: [gqlThread({ latest: reply })] });
+    const { results } = await go(w, {
+      env: { ...ENV, REVIEW_GATE_REVIEWERS: "devin-ai-integration" },
+    });
+    expect(results[0]).toMatchObject({ decision: "post", openThreads: 0 });
   });
 });
 
