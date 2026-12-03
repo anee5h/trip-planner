@@ -131,6 +131,9 @@ export function skipReason(pr, config = DEFAULT_CONFIG) {
   const author = pr.user?.login ?? "";
   if (pr.state !== "open") return "PR is not open";
   if (pr.draft) return "PR is a draft";
+  const from = pr.head?.repo?.full_name;
+  const into = pr.base?.repo?.full_name;
+  if (from && into && from !== into) return "PR from a fork";
   if ((pr.base?.ref ?? "") !== config.base) return `base is not ${config.base}`;
   if (labels.includes("needs-human") || labels.includes("no-slack-review"))
     return "opted out by label";
@@ -213,6 +216,9 @@ export function evaluateGate({
       requiredOnly({
         login: t.author?.login,
         isBot: t.author?.typename === "Bot",
+        // GraphQL has no app slug; a bot's login is its app slug (claude[bot] -> claude).
+        app:
+          t.author?.typename === "Bot" ? normLogin(t.author.login) : undefined,
         body: t.snippet,
       }),
   );
@@ -267,7 +273,11 @@ export function evaluateGate({
       0,
       ...checks.runs.map((c) => Date.parse(c.completed_at ?? "") || 0),
     );
-    const since = Date.parse(state.firstGreenAt?.[head] ?? "") || finished;
+    // A CI rerun moves `finished` forward: never wait less than the full period after it.
+    const since = Math.max(
+      Date.parse(state.firstGreenAt?.[head] ?? "") || 0,
+      finished,
+    );
     const waited = since ? (new Date(now).getTime() - since) / 60000 : 0;
     if (waited >= config.waitMinutes)
       return out("post", "reviewer timeout", {

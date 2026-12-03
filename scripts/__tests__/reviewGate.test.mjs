@@ -341,6 +341,13 @@ describe("runGate", () => {
     expect(everything).not.toContain(SLACK_TOKEN);
     expect(everything).not.toContain(GH_TOKEN);
   });
+  it("fetches only five changed files, so huge PRs still post", async () => {
+    const w = makeWorld();
+    await go(w);
+    const files = w.calls.filter((c) => c.url.includes("/pulls/12/files"));
+    expect(files).toHaveLength(1);
+    expect(files[0].url).toContain("per_page=5");
+  });
   it("a second run for the same sha does nothing", async () => {
     const w = makeWorld();
     await go(w);
@@ -557,14 +564,16 @@ describe("workflow file", () => {
   );
   it("has the required triggers, permissions and concurrency", () => {
     for (const t of [
-      "pull_request:",
+      "pull_request_target:",
       "pull_request_review:",
-      "pull_request_review_thread:",
       "check_suite:",
       "schedule:",
       "workflow_dispatch:",
     ])
       expect(yml).toContain(`\n  ${t}`);
+    // pull_request_review_thread is rejected by GitHub as a workflow trigger (verified on PR #550).
+    expect(yml).not.toMatch(/^ {2}pull_request_review_thread:/m);
+    expect(yml).not.toMatch(/^ {2}pull_request:/m);
     expect(yml).toContain(
       "types: [opened, ready_for_review, synchronize, labeled, unlabeled, reopened]",
     );
@@ -573,10 +582,15 @@ describe("workflow file", () => {
       /permissions:\n {2}contents: read\n {2}pull-requests: write\n {2}issues: write\n {2}checks: read/,
     );
     expect(yml).toMatch(
-      /concurrency:\n {2}group: review-gate-\$\{\{[^}]*pr_number[^}]*\}\}\n {2}cancel-in-progress: false/,
+      /concurrency:\n {2}group: review-gate\n {2}cancel-in-progress: false/,
     );
     expect(yml).toContain("name: review-gate");
+  });
+  it("only ever checks out the default branch scripts, never PR code", () => {
+    expect(yml).toContain("ref: ${{ github.event.repository.default_branch }}");
     expect(yml).toContain("sparse-checkout: scripts");
+    expect(yml).not.toContain("head.sha");
+    expect(yml).not.toContain("head.ref");
   });
   it("uses secrets only as env values, never in run scripts, and never traces", () => {
     const lines = yml.split("\n");

@@ -123,11 +123,11 @@ The repository's current `main` branch-protection API lists only these required 
 
 ### PR review gate (Slack)
 
-[`pr-review-gate.yml`](../.github/workflows/pr-review-gate.yml) runs [`scripts/review-gate.mjs`](../scripts/review-gate.mjs) (decision logic in [`review-gate-logic.mjs`](../scripts/review-gate-logic.mjs), message in [`review-gate-message.mjs`](../scripts/review-gate-message.mjs)) on PR, review, review-thread and check-suite events plus a 10-minute sweep. It posts ONE Slack message per head commit (summary, "View diff", Approve, Feedback). The buttons are handled by the Worker in [`workers/slack-review-gate/`](../workers/slack-review-gate/README.md); the Worker also documents the message contract (`review_actions` block, action ids, button value). The gate never merges and is not a required status check.
+[`pr-review-gate.yml`](../.github/workflows/pr-review-gate.yml) runs [`scripts/review-gate.mjs`](../scripts/review-gate.mjs) (decision logic in [`review-gate-logic.mjs`](../scripts/review-gate-logic.mjs), message in [`review-gate-message.mjs`](../scripts/review-gate-message.mjs)) on `pull_request_target`, review and check-suite events plus a 10-minute sweep (GitHub rejects `pull_request_review_thread` as a workflow trigger, so thread resolution is picked up by the sweep or the next event). The job always runs the default branch's scripts and never checks out PR code, because it holds the Slack token; runs are serialized repo-wide so two runs cannot both post for one commit. It posts ONE Slack message per head commit (summary, "View diff", Approve, Feedback). The buttons are handled by the Worker in [`workers/slack-review-gate/`](../workers/slack-review-gate/README.md); the Worker also documents the message contract (`review_actions` block, action ids, button value). The gate never merges and is not a required status check.
 
 A PR is posted when all of these hold:
 
-- Not a draft, open, base `main`, not Dependabot, no `needs-human` or `no-slack-review` label.
+- Not a draft, not from a fork, open, base `main`, not Dependabot, no `needs-human` or `no-slack-review` label.
 - Every check run is completed and green (`skipped`/`neutral` are fine; the gate's own `review-gate` job is ignored).
 - No review thread is unresolved (outdated ones count) and no user's latest review is `CHANGES_REQUESTED`.
 - Each required reviewer (Devin, Claude by default) responded on the current head: a review on that commit, or an issue comment created after the head was pushed. Reviewers are identified by matchers (login + bot type, app slug, content signature), never by login alone; the PR author's own comments never count.

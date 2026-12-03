@@ -206,6 +206,22 @@ describe("evaluateGate: reviewers", () => {
       ev({ config: cfg, issueComments: authored }).missingReviewers,
     ).toEqual(["Claude"]);
   });
+  it("a CI rerun finishing later restarts the wait instead of inheriting an old first-green time", () => {
+    const state = { firstGreenAt: { [HEAD]: "2026-12-03T10:00:00Z" } };
+    const rerun = [run({ completed_at: "2026-12-03T10:31:00Z" })];
+    const now = new Date("2026-12-03T10:32:00Z");
+    expect(ev({ reviews: [], state, checkRuns: rerun, now }).decision).toBe(
+      "wait",
+    );
+    expect(
+      ev({
+        reviews: [],
+        state,
+        checkRuns: rerun,
+        now: new Date("2026-12-03T11:02:00Z"),
+      }).decision,
+    ).toBe("post");
+  });
   it("posts on reviewer timeout with missingReviewers filled", () => {
     const late = new Date("2026-12-03T10:36:00Z");
     expect(ev({ reviews: [], now: late })).toMatchObject({
@@ -255,6 +271,25 @@ describe("evaluateGate: skip rules", () => {
     ["no-slack-review", withPr({ labels: [{ name: "no-slack-review" }] })],
   ])("skips: %s", (_n, o) => {
     expect(ev(o).decision).toBe("skip");
+  });
+  it("skips PRs from forks", () => {
+    const repo = (full_name) => ({ full_name });
+    expect(
+      ev(
+        withPr({
+          base: { ref: "main", repo: repo("a/b") },
+          head: { sha: HEAD, repo: repo("c/b") },
+        }),
+      ).reason,
+    ).toBe("PR from a fork");
+    expect(
+      ev(
+        withPr({
+          base: { ref: "main", repo: repo("a/b") },
+          head: { sha: HEAD, repo: repo("a/b") },
+        }),
+      ).decision,
+    ).toBe("post");
   });
   it("another bot without the dependencies label is not skipped", () => {
     expect(ev(withPr({ user: { login: "codex[bot]" } })).decision).toBe("post");
@@ -322,6 +357,20 @@ describe("evaluateGate: round cap", () => {
     expect(ev({ state, threads: [thread()], reviews: [cr] }).decision).toBe(
       "wait",
     );
+  });
+  it("an app-only matcher still counts that reviewer's inline threads as rounds", () => {
+    const config = {
+      ...DEFAULT_CONFIG,
+      maxRounds: 1,
+      reviewers: [{ name: "Claude", matchers: [{ app: "claude" }] }],
+    };
+    const claudeThread = thread({
+      author: { login: "claude", typename: "Bot" },
+    });
+    expect(ev({ config, threads: [claudeThread] })).toMatchObject({
+      decision: "post",
+      escalation: true,
+    });
   });
   it("honours a lower REVIEW_MAX_ROUNDS", () => {
     const config = buildConfig({ REVIEW_MAX_ROUNDS: "1" });

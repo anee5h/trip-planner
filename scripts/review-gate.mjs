@@ -240,7 +240,8 @@ export async function runGate({
         reason: "already posted for this commit",
       };
 
-    const files = await paginate(`/repos/${repo}/pulls/${number}/files`);
+    // Only the first five paths are shown, so never page through huge PRs.
+    const files = await gh(`/repos/${repo}/pulls/${number}/files?per_page=5`);
     const passed = checkRuns.filter(
       (c) =>
         !config.ignoreChecks.includes(c.name) && c.conclusion === "success",
