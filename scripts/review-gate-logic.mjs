@@ -10,10 +10,8 @@
  */
 
 // Devin posts PR reviews (state COMMENTED) and review threads.
-const DEVIN = {
-  name: "Devin",
-  matchers: [{ login: "devin-ai-integration", type: "Bot" }],
-};
+const DEVIN_IDENTITY = { login: "devin-ai-integration", type: "Bot" };
+const DEVIN = { name: "Devin", matchers: [DEVIN_IDENTITY] };
 // Claude posts an issue comment ("## Code review ..."), plus inline threads when it finds issues.
 const CLAUDE = {
   name: "Claude",
@@ -213,6 +211,7 @@ export function evaluateGate({
     responded: [],
     changesRequested: [],
     openThreads: 0,
+    unresolvedThreadIds: [],
     checksGreen: false,
     round: prior.length,
     rounds: prior,
@@ -246,15 +245,13 @@ export function evaluateGate({
     app: a?.typename === "Bot" ? normLogin(a.login) : undefined,
     body,
   });
-  const devin = known.find((r) => r.name === "Devin");
   // Devin replies "✅ **Resolved**" on a finding without always resolving the thread.
+  // The reply is recognised by Devin's bot identity, whatever REVIEW_GATE_REVIEWERS says.
   const resolved = (t) =>
     t.isResolved ||
-    (!!devin &&
-      !!t.latest &&
+    (!!t.latest &&
       (t.latest.snippet ?? "").trim().startsWith(RESOLVED_MARKER) &&
-      firedMatcher(devin, threadActor(t.latest.author, t.latest.snippet)) !==
-        -1);
+      matcherFires(DEVIN_IDENTITY, threadActor(t.latest.author)));
 
   // Rounds: heads on which a (required or optional) reviewer left an unresolved thread.
   const unresolved = threads.filter((t) => !resolved(t));
@@ -272,6 +269,7 @@ export function evaluateGate({
     round: rounds.length,
     rounds,
     openThreads: unresolved.length,
+    unresolvedThreadIds: unresolved.map((t) => t.id).filter(Boolean),
     changesRequested: blockers,
   };
 

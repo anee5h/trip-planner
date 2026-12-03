@@ -583,6 +583,54 @@ describe("Devin Resolved replies", () => {
       }).decision,
     ).toBe("wait");
   });
+  it("recognises Devin by bot identity whatever the reviewer list says", () => {
+    const resolvedByDevin = [replied(RESOLVED_MARKER)];
+    for (const reviewers of [
+      "devin-ai-integration",
+      "Devin:devin-ai-integration",
+      "Reviewer1:someone-else",
+      "Devin:devin-ai-integration|Devin Review",
+    ]) {
+      const config = buildConfig({ REVIEW_GATE_REVIEWERS: reviewers });
+      const r = ev({
+        config,
+        threads: resolvedByDevin,
+        reviews: [],
+        issueComments: [],
+      });
+      expect(r.openThreads, reviewers).toBe(0);
+    }
+    expect(
+      ev({ config: buildConfig({}), threads: resolvedByDevin }).openThreads,
+    ).toBe(0);
+    expect(ev({ threads: resolvedByDevin }).openThreads).toBe(0);
+  });
+  it("still rejects non-Devin authors and humans under a bare-login config", () => {
+    const config = buildConfig({
+      REVIEW_GATE_REVIEWERS: "devin-ai-integration",
+    });
+    for (const author of [
+      { login: "anee5h", typename: "User" },
+      { login: "devin-ai-integration", typename: "User" },
+      { login: "mallory", typename: "Bot" },
+    ])
+      expect(
+        ev({ config, threads: [replied(RESOLVED_MARKER, author)] }).openThreads,
+      ).toBe(1);
+    expect(
+      ev({ config, threads: [replied("not " + RESOLVED_MARKER)] }).openThreads,
+    ).toBe(1);
+  });
+  it("reports the ids of effectively unresolved threads", () => {
+    const r = ev({
+      threads: [
+        thread({ id: "x" }),
+        thread({ id: "y", isResolved: true }),
+        replied(RESOLVED_MARKER, devin, { id: "z" }),
+      ],
+    });
+    expect(r.unresolvedThreadIds).toEqual(["x"]);
+  });
   it("a resolved-by-marker thread does not start a round", () => {
     const state = { rounds: ["1".repeat(40), "2".repeat(40)] };
     expect(ev({ state, threads: [replied(RESOLVED_MARKER)] }).round).toBe(2);
