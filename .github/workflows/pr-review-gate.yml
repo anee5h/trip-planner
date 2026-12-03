@@ -11,8 +11,6 @@ on:
     types: [opened, ready_for_review, synchronize, labeled, unlabeled, reopened]
   pull_request_review:
     types: [submitted, dismissed]
-  pull_request_review_thread:
-    types: [resolved, unresolved]
   check_suite:
     types: [completed]
   schedule:
