@@ -1,0 +1,42 @@
+import type { Destination } from "@/shared/types/destination";
+
+const MIN_SOURCE_OUTDOOR_PERCENT = 50;
+const MIN_ALTERNATIVE_INDOOR_PERCENT = 70;
+
+/** WMO codes for heavy rain, violent rain showers, or rain-bearing storms. */
+export function isHeavyRainWeatherCode(code: number): boolean {
+  return [65, 82, 95, 96, 99].includes(code);
+}
+
+/**
+ * Selects at most three indoor alternatives from the source's existing
+ * relationship-backed nearby places. Unknown indoor scores stay unranked.
+ */
+export function selectRainPlanBPlaces(
+  source: Destination,
+  nearbyPlaces: Destination[],
+): Destination[] {
+  if (
+    source.indoorPercent === undefined ||
+    source.indoorPercent >= MIN_SOURCE_OUTDOOR_PERCENT
+  ) {
+    return [];
+  }
+
+  const selected = nearbyPlaces
+    .filter(
+      (place) =>
+        place.id !== source.id &&
+        place.role !== "hub" &&
+        place.indoorPercent !== undefined &&
+        place.indoorPercent >= MIN_ALTERNATIVE_INDOOR_PERCENT,
+    )
+    .sort(
+      (a, b) =>
+        (b.indoorPercent ?? 0) - (a.indoorPercent ?? 0) ||
+        b.ratings.rain - a.ratings.rain,
+    )
+    .slice(0, 3);
+
+  return selected.length >= 2 ? selected : [];
+}

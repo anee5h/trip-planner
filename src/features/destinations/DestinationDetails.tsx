@@ -181,6 +181,7 @@ import {
   useWeekendWeather,
   getWeatherDescription,
 } from "@/shared/hooks/useWeather";
+import RainPlanBRecommendations from "./components/RainPlanBRecommendations";
 import { calculateTripEstimateForVisit } from "@/shared/services/budget/tripEstimateEngine";
 import { resolveEstimateVisitDate } from "@/shared/services/budget/estimateVisitDate";
 import { selectionWithPartyComposition } from "@/shared/services/budget/admissionPricing";
@@ -3031,6 +3032,14 @@ export default function DestinationDetails() {
                     )}
                   </CardContent>
                 </Card>
+
+                {activeTravelDate && (
+                  <RainPlanBRecommendations
+                    destination={destination}
+                    date={activeTravelDate}
+                    locale={locale}
+                  />
+                )}
 
                 <Card>
                   <CardContent className="p-4 space-y-4">

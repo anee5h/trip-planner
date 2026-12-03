@@ -1,5 +1,9 @@
 const cache = new Map<string, { timestamp: number; data: WeatherForecast[] }>();
 const CACHE_DURATION_MS = 10 * 60 * 1000; // 10 minutes
+const dateForecastCache = new Map<
+  string,
+  { timestamp: number; data: WeatherForecast[] }
+>();
 
 export interface WeatherForecast {
   date: string;
@@ -53,4 +57,48 @@ export async function getWeekendWeather(
 
   cache.set(cacheKey, { timestamp: now, data: weekendData });
   return weekendData;
+}
+
+/** Returns the forecast for an exact YYYY-MM-DD date when Open-Meteo has it. */
+export async function getWeatherForDate(
+  lat: number,
+  lng: number,
+  date: string,
+): Promise<WeatherForecast | null> {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return null;
+
+  const cacheKey = `${lat.toFixed(2)},${lng.toFixed(2)}`;
+  const now = Date.now();
+  let forecast = dateForecastCache.get(cacheKey)?.data;
+  const cached = dateForecastCache.get(cacheKey);
+
+  if (!cached || now - cached.timestamp >= CACHE_DURATION_MS) {
+    const res = await fetch(
+      `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=Asia%2FTokyo&forecast_days=16`,
+    );
+    if (!res.ok) throw new Error(`Weather request failed: ${res.status}`);
+
+    const data = await res.json();
+    if (
+      !Array.isArray(data.daily?.time) ||
+      !Array.isArray(data.daily?.weathercode) ||
+      !Array.isArray(data.daily?.temperature_2m_max) ||
+      !Array.isArray(data.daily?.temperature_2m_min)
+    ) {
+      throw new Error("Invalid Open-Meteo response");
+    }
+
+    const fetchedForecast: WeatherForecast[] = data.daily.time.map(
+      (forecastDate: string, index: number) => ({
+        date: forecastDate,
+        maxTemp: Math.round(data.daily.temperature_2m_max[index]),
+        minTemp: Math.round(data.daily.temperature_2m_min[index]),
+        weatherCode: data.daily.weathercode[index],
+      }),
+    );
+    dateForecastCache.set(cacheKey, { timestamp: now, data: fetchedForecast });
+    forecast = fetchedForecast;
+  }
+
+  return forecast?.find((day) => day.date === date) ?? null;
 }

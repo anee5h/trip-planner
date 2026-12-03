@@ -1,6 +1,7 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { Trip, TripStop } from "@/shared/types/trip";
 import ItineraryPlanner from "./components/ItineraryPlanner";
+import RainPlanBRecommendations from "@/features/destinations/components/RainPlanBRecommendations";
 import { Button } from "@/shared/components/ui/button";
 import {
   ArrowLeft,
@@ -22,6 +23,7 @@ import { formatTripDateRange } from "@/shared/utils/date";
 import { getCanonicalTripDateRange } from "@/shared/services/trips/CalendarService";
 import TripDatesEditor from "./components/TripDatesEditor";
 import ModalDialog from "@/shared/components/ui/ModalDialog";
+import { useCatalogue } from "@/shared/hooks/useCatalogue";
 
 interface TripDetailsProps {
   trip: Trip;
@@ -44,6 +46,27 @@ export default function TripDetails({
   const canonicalDates = getCanonicalTripDateRange(trip);
   const locale = i18n.language === "ja" ? "ja" : "en";
   const dateLabel = formatTripDateRange(trip.startDate, trip.endDate, locale);
+  const hasDatedDestinationStops = Boolean(
+    trip.startDate || trip.stops.some((stop) => stop.date),
+  );
+  const { places: cataloguePlaces } = useCatalogue({
+    need: "summary",
+    enabled: hasDatedDestinationStops,
+  });
+  const rainPlanStops = useMemo(() => {
+    const placesById = new Map(
+      cataloguePlaces.map((place) => [place.id, place]),
+    );
+    return trip.stops.flatMap((stop) => {
+      const date = stop.date || trip.startDate;
+      const destination = stop.destinationId
+        ? placesById.get(stop.destinationId)
+        : undefined;
+      return stop.type === "destination" && destination && date
+        ? [{ stop, destination, date }]
+        : [];
+    });
+  }, [cataloguePlaces, trip.startDate, trip.stops]);
   const [journal, setJournal] = useState(trip.journalNotes || "");
   const [isEditingTitle, setIsEditingTitle] = useState(false);
   const [titleInput, setTitleInput] = useState(trip.title);
@@ -378,6 +401,18 @@ export default function TripDetails({
             onRemoveStop={onRemoveStop}
             onReorderStops={onReorderStops}
           />
+          {rainPlanStops.length > 0 && (
+            <div className="space-y-3">
+              {rainPlanStops.map(({ stop, destination, date }) => (
+                <RainPlanBRecommendations
+                  key={`${stop.id}-${date}`}
+                  destination={destination}
+                  date={date}
+                  locale={locale}
+                />
+              ))}
+            </div>
+          )}
         </div>
 
         {/* Journal Right Area */}
