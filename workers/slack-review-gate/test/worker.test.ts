@@ -644,6 +644,9 @@ describe("approve: GitHub failures are not success", () => {
     await flush();
     expect(updates()).toHaveLength(0);
     expect(reviewPosts()).toHaveLength(0);
+    expect(JSON.stringify(ephemerals()[0].body)).toContain(
+      "Could not verify the GitHub token owner; try again.",
+    );
     noGithubWrites();
   });
   it("stale label and comment fails: not approved", async () => {

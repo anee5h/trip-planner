@@ -33,6 +33,7 @@ const ENV = {
   GITHUB_EVENT_PATH: "unused",
   SLACK_BOT_TOKEN: SLACK_TOKEN,
   SLACK_REVIEW_CHANNEL_ID: "C123",
+  REVIEW_GATE_REQUIRE_CLAUDE: "true",
 };
 
 const pull = (o = {}) => ({
@@ -205,6 +206,20 @@ describe("message builder", () => {
   });
 });
 
+const gqlThread = ({
+  resolved = false,
+  author = { login: "devin-ai-integration", __typename: "Bot" },
+  body = "bug",
+  latest,
+  oid = HEAD,
+} = {}) => ({
+  isResolved: resolved,
+  isOutdated: false,
+  path: "a.ts",
+  first: { nodes: [{ body, originalCommit: { oid }, author }] },
+  last: { nodes: [latest ?? { body, author }] },
+});
+
 /** Stubbed GitHub + Slack. `world` is mutable so a test can change it between runs. */
 function makeWorld(over = {}) {
   const w = {
@@ -229,7 +244,12 @@ function makeWorld(over = {}) {
       },
     ],
     threads: [],
-    slack: () => ({ ok: true, ts: "100.1", channel: "C123" }),
+    slackN: 0,
+    slack: (m) => ({
+      ok: true,
+      ts: `${100 + (m === "chat.postMessage" ? w.slackN++ : 0)}.1`,
+      channel: "C123",
+    }),
     calls: [],
     nextId: 1,
     ...over,
@@ -348,6 +368,45 @@ describe("runGate", () => {
     expect(files).toHaveLength(1);
     expect(files[0].url).toContain("per_page=5");
   });
+  it("shows Claude as optional by default and as responded when it commented", async () => {
+    const w = makeWorld({ withClaude: false });
+    await go(w, { env: { ...ENV, REVIEW_GATE_REQUIRE_CLAUDE: "" } });
+    expect(JSON.stringify(slackCalls(w, "chat.postMessage")[0].body)).toContain(
+      "Devin: resolved, Claude: not required",
+    );
+    const w2 = makeWorld();
+    await go(w2, { env: { ...ENV, REVIEW_GATE_REQUIRE_CLAUDE: "" } });
+    expect(
+      JSON.stringify(slackCalls(w2, "chat.postMessage")[0].body),
+    ).toContain("Devin: resolved, Claude: responded");
+  });
+  it("skips a PR the approver already approved from Slack", async () => {
+    const w = makeWorld({
+      comments: [
+        {
+          id: 7,
+          user: { login: "anee5h" },
+          body: `Approved from Slack at ${HEAD}\n\nx`,
+          created_at: "x",
+        },
+      ],
+    });
+    const { results } = await go(w);
+    expect(results[0]).toMatchObject({
+      decision: "skip",
+      reason: "already approved from Slack",
+    });
+    expect(slackCalls(w, "chat.postMessage")).toHaveLength(0);
+  });
+  it("treats a Devin thread whose latest reply is Resolved as resolved", async () => {
+    const reply = {
+      body: "✅ **Resolved**: fixed",
+      author: { login: "devin-ai-integration", __typename: "Bot" },
+    };
+    const w = makeWorld({ threads: [gqlThread({ latest: reply })] });
+    const { results } = await go(w);
+    expect(results[0]).toMatchObject({ decision: "post", openThreads: 0 });
+  });
   it("a second run for the same sha does nothing", async () => {
     const w = makeWorld();
     await go(w);
@@ -359,25 +418,15 @@ describe("runGate", () => {
     });
     expect(slackCalls(w, "chat.postMessage")).toHaveLength(0);
   });
-  it("creates the state comment while waiting, updates it in place, then posts after the timeout", async () => {
+  it("waits quietly, then posts on timeout and records state in a new comment", async () => {
     const w = makeWorld({ withClaude: false });
     const early = await go(w, { now: new Date("2026-12-03T10:10:00Z") });
     expect(early.results[0]).toMatchObject({
       decision: "wait",
       missingReviewers: ["Claude"],
     });
-    expect(
-      w.comments.filter((c) => c.user.login === "github-actions[bot]"),
-    ).toHaveLength(1);
-    expect(parseState(w.comments).state.firstGreenAt[HEAD]).toBe(
-      "2026-12-03T10:10:00.000Z",
-    );
-    expect(stateOf(w).body).toContain("waiting for reviews (aaaaaaa)");
-    w.calls.length = 0;
-    await go(w, { now: new Date("2026-12-03T10:15:00Z") });
-    expect(
-      w.calls.filter((c) => c.method !== "GET" && !c.url.includes("graphql")),
-    ).toHaveLength(0);
+    // Nothing worth remembering yet: no state comment is created for a plain wait.
+    expect(stateOf(w)).toBeUndefined();
     const late = await go(w, { now: new Date("2026-12-03T10:41:00Z") });
     expect(late.results[0]).toMatchObject({
       decision: "post",
@@ -387,10 +436,20 @@ describe("runGate", () => {
     expect(
       w.comments.filter((c) => c.user.login === "github-actions[bot]"),
     ).toHaveLength(1);
-    expect(w.calls.some((c) => c.method === "PATCH")).toBe(true);
     expect(JSON.stringify(slackCalls(w, "chat.postMessage")[0].body)).toContain(
       "Claude: missing",
     );
+  });
+  it("persists a round while waiting, writing the state only when it changes", async () => {
+    const w = makeWorld({ threads: [gqlThread()] });
+    await go(w);
+    expect(parseState(w.comments).state.rounds).toEqual([HEAD]);
+    expect(stateOf(w).body).toContain("waiting for reviews (aaaaaaa)");
+    w.calls.length = 0;
+    await go(w);
+    expect(
+      w.calls.filter((c) => c.method !== "GET" && !c.url.includes("graphql")),
+    ).toHaveLength(0);
   });
   it.each([
     ["ok:false", () => ({ ok: false, error: "channel_not_found" })],
@@ -512,6 +571,133 @@ describe("runGate", () => {
   });
 });
 
+describe("late reviewer threads after a post", () => {
+  const retired = (w) =>
+    slackCalls(w, "chat.update").filter((c) =>
+      JSON.stringify(c.body).includes("Reopened"),
+    );
+  const postedWorld = async (over) => {
+    const w = makeWorld(over);
+    await go(w);
+    w.calls.length = 0;
+    return w;
+  };
+  it("retires the buttons, keeps every other block, and records reopenedSha", async () => {
+    const w = await postedWorld();
+    w.threads = [gqlThread()];
+    const { results } = await go(w);
+    expect(results[0]).toMatchObject({ reason: "reopened", slack: "retired" });
+    const upd = retired(w);
+    expect(upd).toHaveLength(1);
+    expect(upd[0].body).toMatchObject({ channel: "C123", ts: "100.1" });
+    const blocks = upd[0].body.blocks;
+    expect(blocks.some((b) => b.block_id === "review_actions")).toBe(false);
+    expect(
+      blocks.find((b) => b.block_id === "review_status").elements[0].text,
+    ).toContain(
+      "Reopened: reviewer thread(s) opened after this message. Waiting for them to be resolved.",
+    );
+    expect(blocks.map((b) => b.type)).toEqual([
+      "header",
+      "section",
+      "section",
+      "context",
+      "context",
+    ]);
+    expect(slackCalls(w, "chat.postMessage")).toHaveLength(0);
+    expect(parseState(w.comments).state).toMatchObject({
+      lastPostedSha: HEAD,
+      reopenedSha: HEAD,
+    });
+  });
+  it("posts one fresh message when the threads are resolved again, never twice", async () => {
+    const w = await postedWorld();
+    w.threads = [gqlThread()];
+    await go(w);
+    w.calls.length = 0;
+    // Still open: nothing happens.
+    await go(w);
+    expect(w.calls.filter((c) => c.url.includes("slack.com"))).toHaveLength(0);
+    w.threads = [gqlThread({ resolved: true })];
+    const { results } = await go(w);
+    expect(results[0]).toMatchObject({ decision: "post", slack: "posted" });
+    expect(slackCalls(w, "chat.postMessage")).toHaveLength(1);
+    expect(slackCalls(w, "chat.update")).toHaveLength(0);
+    const state = parseState(w.comments).state;
+    expect(state).toMatchObject({ lastPostedSha: HEAD, slackTs: "101.1" });
+    expect(state.reopenedSha).toBeUndefined();
+    w.calls.length = 0;
+    await go(w);
+    expect(w.calls.filter((c) => c.url.includes("slack.com"))).toHaveLength(0);
+  });
+  it("a failed chat.update leaves the state unchanged and does not fail the job", async () => {
+    const w = await postedWorld();
+    w.threads = [gqlThread()];
+    const ok = w.slack;
+    w.slack = (m, b) =>
+      m === "chat.update" ? { ok: false, error: "x" } : ok(m, b);
+    const before = stateOf(w).body;
+    const { exitCode, results } = await go(w);
+    expect(exitCode).toBe(0);
+    expect(results[0].slack).toBe("failed");
+    expect(stateOf(w).body).toBe(before);
+    expect(parseState(w.comments).state.reopenedSha).toBeUndefined();
+    w.slack = ok;
+    await go(w);
+    expect(parseState(w.comments).state.reopenedSha).toBe(HEAD);
+  });
+  it("does not touch the message when all threads are resolved", async () => {
+    const w = await postedWorld({ threads: [] });
+    w.threads = [
+      gqlThread({ resolved: true }),
+      gqlThread({
+        latest: {
+          body: "✅ **Resolved**",
+          author: { login: "devin-ai-integration", __typename: "Bot" },
+        },
+      }),
+    ];
+    await go(w);
+    expect(w.calls.filter((c) => c.url.includes("slack.com"))).toHaveLength(0);
+  });
+  it("changes requested after the post also retires the buttons", async () => {
+    const w = await postedWorld();
+    w.reviews = [
+      ...w.reviews,
+      {
+        user: { login: "bob" },
+        state: "CHANGES_REQUESTED",
+        commit_id: HEAD,
+        body: "",
+      },
+    ];
+    await go(w);
+    expect(retired(w)).toHaveLength(1);
+  });
+  it("an escalation with open threads is not retired until more threads appear", async () => {
+    const t = (path) => ({ ...gqlThread(), path });
+    const w = makeWorld({ threads: [t("a"), t("b")] });
+    const state = { rounds: ["1".repeat(40), "2".repeat(40)] };
+    w.comments.push({
+      id: 50,
+      user: { login: "github-actions[bot]" },
+      body: stateBody(state, HEAD),
+      created_at: "x",
+    });
+    await go(w);
+    expect(parseState(w.comments).state).toMatchObject({
+      escalation: true,
+      postedOpenThreads: 2,
+    });
+    w.calls.length = 0;
+    await go(w);
+    expect(w.calls.filter((c) => c.url.includes("slack.com"))).toHaveLength(0);
+    w.threads = [t("a"), t("b"), t("c")];
+    await go(w);
+    expect(retired(w)).toHaveLength(1);
+  });
+});
+
 describe("event parsing and state", () => {
   it("finds the PR number for each event shape; schedule and bare dispatch sweep", () => {
     expect(
@@ -599,6 +785,32 @@ describe("workflow file", () => {
     expect(yml).not.toMatch(/set -x|echo [^\n]*\$SLACK_BOT_TOKEN/);
     expect(yml).toContain("steps.cfg.outputs.configured == 'true'");
     expect(yml).toContain("::notice title=Review gate not configured");
+  });
+  it("passes the optional settings to the evaluate step", () => {
+    for (const v of ["REVIEW_GATE_REQUIRE_CLAUDE", "SLACK_APPROVER_LOGIN"])
+      expect(yml).toContain(`${v}: \${{ vars.${v} }}`);
+  });
+  it("secrets appear only under env in the configure and evaluate steps; no checkout uses PR refs", () => {
+    const steps = yml.split("\n      - name: ").slice(1);
+    for (const step of steps) {
+      const name = step.split("\n")[0];
+      const withSecrets = step
+        .split("\n")
+        .filter((l) => l.includes("secrets."));
+      if (!["Check configuration", "Evaluate review gate"].includes(name))
+        expect(withSecrets).toEqual([]);
+      const env = step.match(/ {8}env:\n((?: {10}\S.*\n?)+)/)?.[1] ?? "";
+      for (const l of withSecrets) expect(env).toContain(l);
+      if (step.includes("actions/checkout")) {
+        expect(step).not.toMatch(
+          /head\.(sha|ref)|pull_request\.head|refs\/pull/,
+        );
+        expect(step).toContain(
+          "ref: ${{ github.event.repository.default_branch }}",
+        );
+        expect(step).toContain("sparse-checkout: scripts");
+      }
+    }
   });
   it("passes actionlint when it is installed", () => {
     const r = spawnSync(

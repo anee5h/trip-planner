@@ -9,29 +9,36 @@
  * never a reviewer, whatever the matchers say.
  */
 
+// Devin posts PR reviews (state COMMENTED) and review threads.
+const DEVIN = {
+  name: "Devin",
+  matchers: [{ login: "devin-ai-integration", type: "Bot" }],
+};
+// Claude posts an issue comment ("## Code review ..."), plus inline threads when it finds issues.
+const CLAUDE = {
+  name: "Claude",
+  matchers: [
+    { login: "claude", type: "Bot" },
+    { app: "claude" },
+    { login: "github-actions", signature: "^\\s*## Code review" },
+  ],
+};
+
 export const DEFAULT_CONFIG = {
   base: "main",
   waitMinutes: 30,
   maxRounds: 3,
   // This workflow's own job name: it is always "in progress" while evaluating.
   ignoreChecks: ["review-gate"],
-  reviewers: [
-    // Devin posts PR reviews (state COMMENTED) and review threads.
-    {
-      name: "Devin",
-      matchers: [{ login: "devin-ai-integration", type: "Bot" }],
-    },
-    // Claude posts an issue comment ("## Code review ..."), plus inline threads when it finds issues.
-    {
-      name: "Claude",
-      matchers: [
-        { login: "claude", type: "Bot" },
-        { app: "claude" },
-        { login: "github-actions", signature: "^\\s*## Code review" },
-      ],
-    },
-  ],
+  // Required reviewers must respond; optional ones are only reported.
+  reviewers: [DEVIN],
+  optionalReviewers: [CLAUDE],
+  // Owner of the "Approved from Slack at <sha>" stamp comment written by the Worker.
+  approverLogin: "anee5h",
 };
+
+/** A Devin thread whose latest comment starts with this counts as resolved. */
+export const RESOLVED_MARKER = "✅ **Resolved**";
 
 const FAILING = ["failure", "timed_out", "cancelled", "action_required"];
 
@@ -115,11 +122,22 @@ export function parseReviewers(raw) {
 
 export function buildConfig(env = {}) {
   const int = (v, d) => (Number.isInteger(+v) && +v > 0 ? +v : d);
+  const requireClaude =
+    String(env.REVIEW_GATE_REQUIRE_CLAUDE ?? "")
+      .trim()
+      .toLowerCase() === "true";
+  const parsed = parseReviewers(env.REVIEW_GATE_REVIEWERS);
+  const custom = parsed !== DEFAULT_CONFIG.reviewers;
   return {
     ...DEFAULT_CONFIG,
     waitMinutes: int(env.REVIEW_WAIT_MINUTES, DEFAULT_CONFIG.waitMinutes),
     maxRounds: int(env.REVIEW_MAX_ROUNDS, DEFAULT_CONFIG.maxRounds),
-    reviewers: parseReviewers(env.REVIEW_GATE_REVIEWERS),
+    approverLogin:
+      String(env.SLACK_APPROVER_LOGIN ?? "").trim() ||
+      DEFAULT_CONFIG.approverLogin,
+    // An explicit REVIEW_GATE_REVIEWERS list replaces the defaults entirely.
+    reviewers: custom ? parsed : requireClaude ? [DEVIN, CLAUDE] : [DEVIN],
+    optionalReviewers: custom || requireClaude ? [] : [CLAUDE],
   };
 }
 
@@ -173,6 +191,8 @@ function checksProblem(checkRuns, config) {
   return { problem: null, runs };
 }
 
+const stampLine = (sha) => `Approved from Slack at ${sha}`;
+
 export function evaluateGate({
   pr,
   reviews = [],
@@ -190,6 +210,8 @@ export function evaluateGate({
     reason,
     escalation: false,
     missingReviewers: [],
+    responded: [],
+    changesRequested: [],
     openThreads: 0,
     checksGreen: false,
     round: prior.length,
@@ -199,95 +221,114 @@ export function evaluateGate({
 
   const skip = skipReason(pr, config);
   if (skip) return out("skip", skip);
+
+  // Already approved from Slack for this exact commit: only the token owner's stamp counts.
+  const approver = normLogin(config.approverLogin);
+  if (
+    issueComments.some(
+      (c) =>
+        normLogin(c.user?.login) === approver &&
+        (c.body ?? "").split("\n")[0].trimEnd() === stampLine(head),
+    )
+  )
+    return out("skip", "already approved from Slack");
   if (state.lastPostedSha && state.lastPostedSha === head)
     return out("skip", "already posted for this commit");
 
-  const checks = checksProblem(checkRuns, config);
+  const optional = config.optionalReviewers ?? [];
+  const known = [...config.reviewers, ...optional];
   const author = normLogin(pr.user?.login);
   const isAuthor = (user) => normLogin(user?.login) === author;
-  const requiredOnly = (actor) =>
-    config.reviewers.some((r) => firedMatcher(r, actor) !== -1);
+  const threadActor = (a, body) => ({
+    login: a?.login,
+    isBot: a?.typename === "Bot",
+    // GraphQL has no app slug; a bot's login is its app slug (claude[bot] -> claude).
+    app: a?.typename === "Bot" ? normLogin(a.login) : undefined,
+    body,
+  });
+  const devin = known.find((r) => r.name === "Devin");
+  // Devin replies "✅ **Resolved**" on a finding without always resolving the thread.
+  const resolved = (t) =>
+    t.isResolved ||
+    (!!devin &&
+      !!t.latest &&
+      (t.latest.snippet ?? "").trim().startsWith(RESOLVED_MARKER) &&
+      firedMatcher(devin, threadActor(t.latest.author, t.latest.snippet)) !==
+        -1);
 
-  // Rounds: heads on which a required reviewer left an unresolved thread.
-  const unresolved = threads.filter((t) => !t.isResolved);
+  // Rounds: heads on which a (required or optional) reviewer left an unresolved thread.
+  const unresolved = threads.filter((t) => !resolved(t));
   const reviewerThreadOnHead = unresolved.some(
     (t) =>
       t.commitOid === head &&
-      requiredOnly({
-        login: t.author?.login,
-        isBot: t.author?.typename === "Bot",
-        // GraphQL has no app slug; a bot's login is its app slug (claude[bot] -> claude).
-        app:
-          t.author?.typename === "Bot" ? normLogin(t.author.login) : undefined,
-        body: t.snippet,
-      }),
+      known.some(
+        (r) => firedMatcher(r, threadActor(t.author, t.snippet)) !== -1,
+      ),
   );
   const rounds =
     reviewerThreadOnHead && !prior.includes(head) ? [...prior, head] : prior;
+  const blockers = changesRequestedBy(reviews);
   const base = {
     round: rounds.length,
     rounds,
     openThreads: unresolved.length,
-    checksGreen: !checks.problem,
+    changesRequested: blockers,
   };
 
-  if (checks.problem) return out("wait", checks.problem, base);
-  const blockers = changesRequestedBy(reviews);
+  // Has each reviewer responded on the current head?
+  const headTime = pr.head_time ? new Date(pr.head_time) : null;
+  const hasResponded = (r) =>
+    reviews.some(
+      (rv) =>
+        rv.commit_id === head &&
+        rv.state !== "PENDING" &&
+        !isAuthor(rv.user) &&
+        firedMatcher(r, userActor(rv.user, rv.body)) !== -1,
+    ) ||
+    (!!headTime &&
+      issueComments.some(
+        (c) =>
+          new Date(c.created_at) > headTime &&
+          !isAuthor(c.user) &&
+          firedMatcher(
+            r,
+            userActor(c.user, c.body, c.performed_via_github_app?.slug),
+          ) !== -1,
+      ));
+  const responded = known.filter(hasResponded).map((r) => r.name);
+  const missing = config.reviewers
+    .filter((r) => !responded.includes(r.name))
+    .map((r) => r.name);
+  const info = { ...base, responded };
+
+  const checks = checksProblem(checkRuns, config);
+  if (checks.problem) return out("wait", checks.problem, info);
+  const green = { ...info, checksGreen: true };
   if (blockers.length)
-    return out("wait", `changes requested by ${blockers.join(", ")}`, base);
+    return out("wait", `changes requested by ${blockers.join(", ")}`, green);
 
   if (unresolved.length) {
     if (rounds.length >= config.maxRounds)
-      return out("post", "round cap reached", { ...base, escalation: true });
-    return out("wait", "unresolved review threads", base);
+      return out("post", "round cap reached", { ...green, escalation: true });
+    return out("wait", "unresolved review threads", green);
   }
 
-  // Has each required reviewer responded on the current head?
-  const headTime = pr.head_time ? new Date(pr.head_time) : null;
-  const missing = config.reviewers
-    .filter((r) => {
-      const byReview = reviews.some(
-        (rv) =>
-          rv.commit_id === head &&
-          rv.state !== "PENDING" &&
-          !isAuthor(rv.user) &&
-          firedMatcher(r, userActor(rv.user, rv.body)) !== -1,
-      );
-      const byComment =
-        headTime &&
-        issueComments.some(
-          (c) =>
-            new Date(c.created_at) > headTime &&
-            !isAuthor(c.user) &&
-            firedMatcher(
-              r,
-              userActor(c.user, c.body, c.performed_via_github_app?.slug),
-            ) !== -1,
-        );
-      return !byReview && !byComment;
-    })
-    .map((r) => r.name);
-
   if (missing.length) {
+    // The wait starts when the NEWEST check run finished, so a CI rerun restarts it.
     const finished = Math.max(
       0,
       ...checks.runs.map((c) => Date.parse(c.completed_at ?? "") || 0),
     );
-    // A CI rerun moves `finished` forward: never wait less than the full period after it.
-    const since = Math.max(
-      Date.parse(state.firstGreenAt?.[head] ?? "") || 0,
-      finished,
-    );
-    const waited = since ? (new Date(now).getTime() - since) / 60000 : 0;
+    const waited = finished ? (new Date(now).getTime() - finished) / 60000 : 0;
     if (waited >= config.waitMinutes)
       return out("post", "reviewer timeout", {
-        ...base,
+        ...green,
         missingReviewers: missing,
       });
     return out("wait", `waiting for ${missing.join(", ")}`, {
-      ...base,
+      ...green,
       missingReviewers: missing,
     });
   }
-  return out("post", "ready", base);
+  return out("post", "ready", green);
 }

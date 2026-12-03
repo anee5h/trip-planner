@@ -2,6 +2,7 @@
 import { describe, expect, it } from "vitest";
 import {
   DEFAULT_CONFIG,
+  RESOLVED_MARKER,
   buildConfig,
   evaluateGate,
   firedMatcher,
@@ -9,6 +10,8 @@ import {
   parseReviewers,
 } from "../review-gate-logic.mjs";
 
+// Claude required (the opt-in), so the shared fixtures exercise both reviewers.
+const BOTH = buildConfig({ REVIEW_GATE_REQUIRE_CLAUDE: "true" });
 const HEAD = "a".repeat(40);
 const OLD = "b".repeat(40);
 const DEVIN = { login: "devin-ai-integration[bot]", type: "Bot" };
@@ -51,7 +54,7 @@ const fixture = () => ({
   ],
   state: {},
   now: new Date("2026-12-03T10:10:00Z"),
-  config: DEFAULT_CONFIG,
+  config: BOTH,
 });
 const ev = (o = {}) => evaluateGate({ ...fixture(), ...o });
 const withPr = (p) => ({ pr: { ...fixture().pr, ...p } });
@@ -187,7 +190,7 @@ describe("evaluateGate: reviewers", () => {
     ];
     expect(ev({ issueComments: viaAction }).decision).toBe("post");
     const cfg = {
-      ...DEFAULT_CONFIG,
+      ...BOTH,
       reviewers: [
         {
           name: "Claude",
@@ -206,21 +209,23 @@ describe("evaluateGate: reviewers", () => {
       ev({ config: cfg, issueComments: authored }).missingReviewers,
     ).toEqual(["Claude"]);
   });
-  it("a CI rerun finishing later restarts the wait instead of inheriting an old first-green time", () => {
-    const state = { firstGreenAt: { [HEAD]: "2026-12-03T10:00:00Z" } };
-    const rerun = [run({ completed_at: "2026-12-03T10:31:00Z" })];
-    const now = new Date("2026-12-03T10:32:00Z");
-    expect(ev({ reviews: [], state, checkRuns: rerun, now }).decision).toBe(
-      "wait",
-    );
-    expect(
-      ev({
-        reviews: [],
-        state,
-        checkRuns: rerun,
-        now: new Date("2026-12-03T11:02:00Z"),
-      }).decision,
-    ).toBe("post");
+  it("a CI rerun restarts the wait from the newest check completion (green 10:00, rerun done 10:31)", () => {
+    // Even a stored first-green time must not matter: only check completion times do.
+    const state = { firstGreenAt: { [HEAD]: "2026-12-03T09:00:00Z" } };
+    const checkRuns = [
+      run({ name: "a", completed_at: "2026-12-03T10:00:00Z" }),
+      run({ name: "rerun", completed_at: "2026-12-03T10:31:00Z" }),
+    ];
+    const at = (t) => ev({ reviews: [], state, checkRuns, now: new Date(t) });
+    expect(at("2026-12-03T10:32:00Z")).toMatchObject({
+      decision: "wait",
+      missingReviewers: ["Devin"],
+    });
+    expect(at("2026-12-03T11:00:00Z").decision).toBe("wait");
+    expect(at("2026-12-03T11:02:00Z")).toMatchObject({
+      decision: "post",
+      reason: "reviewer timeout",
+    });
   });
   it("posts on reviewer timeout with missingReviewers filled", () => {
     const late = new Date("2026-12-03T10:36:00Z");
@@ -360,7 +365,7 @@ describe("evaluateGate: round cap", () => {
   });
   it("an app-only matcher still counts that reviewer's inline threads as rounds", () => {
     const config = {
-      ...DEFAULT_CONFIG,
+      ...BOTH,
       maxRounds: 1,
       reviewers: [{ name: "Claude", matchers: [{ app: "claude" }] }],
     };
@@ -401,7 +406,7 @@ describe("reviewer config", () => {
     expect(matcherFires({}, { login: "x" })).toBe(false);
     expect(matcherFires({ signature: "[" }, { body: "x" })).toBe(false);
     expect(
-      firedMatcher(DEFAULT_CONFIG.reviewers[1], {
+      firedMatcher(DEFAULT_CONFIG.optionalReviewers[0], {
         login: "github-actions",
         isBot: true,
         body: "## Code review",
@@ -433,5 +438,153 @@ describe("reviewer config", () => {
     expect(
       buildConfig({ REVIEW_WAIT_MINUTES: "5", REVIEW_MAX_ROUNDS: "x" }),
     ).toMatchObject({ waitMinutes: 5, maxRounds: 3 });
+  });
+});
+
+describe("optional Claude", () => {
+  it("by default only Devin is required and Claude's status is still reported", () => {
+    const cfg = buildConfig({});
+    expect(cfg.reviewers.map((r) => r.name)).toEqual(["Devin"]);
+    expect(cfg.optionalReviewers.map((r) => r.name)).toEqual(["Claude"]);
+    expect(ev({ config: cfg, issueComments: [] })).toMatchObject({
+      decision: "post",
+      missingReviewers: [],
+      responded: ["Devin"],
+    });
+    expect(ev({ config: cfg })).toMatchObject({
+      decision: "post",
+      responded: ["Devin", "Claude"],
+    });
+  });
+  it("REVIEW_GATE_REQUIRE_CLAUDE=true requires a Claude comment after the head commit", () => {
+    expect(
+      buildConfig({ REVIEW_GATE_REQUIRE_CLAUDE: "TRUE" }).reviewers.map(
+        (r) => r.name,
+      ),
+    ).toEqual(["Devin", "Claude"]);
+    expect(
+      buildConfig({ REVIEW_GATE_REQUIRE_CLAUDE: "yes" }).reviewers,
+    ).toHaveLength(1);
+    expect(ev({ issueComments: [] })).toMatchObject({
+      decision: "wait",
+      missingReviewers: ["Claude"],
+    });
+    const old = [
+      { ...fixture().issueComments[0], created_at: "2026-12-03T09:00:00Z" },
+    ];
+    expect(ev({ issueComments: old }).missingReviewers).toEqual(["Claude"]);
+    expect(ev().decision).toBe("post");
+  });
+  it("an explicit REVIEW_GATE_REVIEWERS list replaces the defaults", () => {
+    const cfg = buildConfig({
+      REVIEW_GATE_REVIEWERS: "Devin:devin-ai-integration",
+      REVIEW_GATE_REQUIRE_CLAUDE: "true",
+    });
+    expect(cfg.reviewers.map((r) => r.name)).toEqual(["Devin"]);
+    expect(cfg.optionalReviewers).toEqual([]);
+  });
+  it("an optional reviewer's unresolved thread still blocks and counts as a round", () => {
+    const cfg = buildConfig({ REVIEW_MAX_ROUNDS: "1" });
+    const t = thread({ author: { login: "claude", typename: "Bot" } });
+    expect(ev({ config: cfg, threads: [t] })).toMatchObject({
+      decision: "post",
+      escalation: true,
+      openThreads: 1,
+    });
+  });
+});
+
+describe("approval stamp", () => {
+  const stamp = (o = {}) => ({
+    user: { login: "anee5h", type: "User" },
+    body: `Approved from Slack at ${HEAD}\n\nGitHub does not allow...`,
+    created_at: "2026-12-03T10:20:00Z",
+    ...o,
+  });
+  it("skips when the approver already approved this exact commit", () => {
+    expect(
+      ev({ issueComments: [...fixture().issueComments, stamp()] }),
+    ).toMatchObject({
+      decision: "skip",
+      reason: "already approved from Slack",
+    });
+    expect(
+      ev({ issueComments: [stamp({ user: { login: "ANEE5H" } })] }).decision,
+    ).toBe("skip");
+  });
+  it("does not count a stranger, another sha, or the text mid-body", () => {
+    for (const c of [
+      stamp({ user: { login: "mallory", type: "User" } }),
+      stamp({ body: `Approved from Slack at ${OLD}` }),
+      stamp({ body: `note\nApproved from Slack at ${HEAD}` }),
+      stamp({ body: `Approved from Slack at ${HEAD}0` }),
+    ])
+      expect(
+        ev({ issueComments: [...fixture().issueComments, c] }).decision,
+      ).toBe("post");
+  });
+  it("uses the configured approver login", () => {
+    const config = buildConfig({ SLACK_APPROVER_LOGIN: "boss" });
+    expect(config.approverLogin).toBe("boss");
+    expect(ev({ config, issueComments: [stamp()] }).decision).toBe("post");
+    expect(
+      ev({ config, issueComments: [stamp({ user: { login: "boss" } })] })
+        .decision,
+    ).toBe("skip");
+    expect(buildConfig({ SLACK_APPROVER_LOGIN: "  " }).approverLogin).toBe(
+      "anee5h",
+    );
+  });
+});
+
+describe("Devin Resolved replies", () => {
+  const devin = { login: "devin-ai-integration", typename: "Bot" };
+  const replied = (snippet, author = devin, o = {}) =>
+    thread({ latest: { author, snippet }, ...o });
+  it("a thread whose latest Devin comment starts with the marker is resolved", () => {
+    expect(
+      ev({ threads: [replied(`  ${RESOLVED_MARKER}: fixed in abc`)] }),
+    ).toMatchObject({ decision: "post", openThreads: 0 });
+  });
+  it("without the marker the thread stays open", () => {
+    expect(ev({ threads: [replied("Still broken")] })).toMatchObject({
+      decision: "wait",
+      openThreads: 1,
+    });
+    expect(ev({ threads: [thread()] }).openThreads).toBe(1);
+  });
+  it("a marker in an earlier comment (not the latest) does not count", () => {
+    expect(
+      ev({
+        threads: [
+          replied("Reopened, see below", devin, {
+            snippet: `${RESOLVED_MARKER} first`,
+          }),
+        ],
+      }).decision,
+    ).toBe("wait");
+  });
+  it("a marker not at the start, or from a non-Devin author, does not count", () => {
+    expect(ev({ threads: [replied(`note ${RESOLVED_MARKER}`)] }).decision).toBe(
+      "wait",
+    );
+    expect(
+      ev({
+        threads: [
+          replied(RESOLVED_MARKER, { login: "mallory", typename: "User" }),
+        ],
+      }).decision,
+    ).toBe("wait");
+    expect(
+      ev({
+        threads: [
+          replied(RESOLVED_MARKER, { login: "claude", typename: "Bot" }),
+        ],
+      }).decision,
+    ).toBe("wait");
+  });
+  it("a resolved-by-marker thread does not start a round", () => {
+    const state = { rounds: ["1".repeat(40), "2".repeat(40)] };
+    expect(ev({ state, threads: [replied(RESOLVED_MARKER)] }).round).toBe(2);
   });
 });

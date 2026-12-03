@@ -104,7 +104,7 @@ async function approve(env: Env, p: Payload, t: Target) {
   const owner = me.status === 200 ? me.json?.login : undefined;
   if (!owner) {
     log("approve", t.r, t.n, "owner_lookup_failed", me.status);
-    return say("Could not check earlier approvals on this PR; try again.");
+    return say("Could not verify the GitHub token owner; try again.");
   }
   let selfAuthored = owner.toLowerCase() === pull.user.login.toLowerCase();
   if (!selfAuthored) {

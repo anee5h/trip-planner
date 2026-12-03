@@ -9,7 +9,11 @@
 import { appendFileSync, readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import { buildConfig, evaluateGate, skipReason } from "./review-gate-logic.mjs";
-import { buildMessage, outdatedMessage } from "./review-gate-message.mjs";
+import {
+  buildMessage,
+  outdatedMessage,
+  reopenedMessage,
+} from "./review-gate-message.mjs";
 
 const MARKER = /<!-- review-gate-state (\{.*?\}) -->/s;
 const STATE_AUTHOR = "github-actions[bot]";
@@ -19,8 +23,9 @@ const THREADS_QUERY = `query($owner:String!,$name:String!,$number:Int!,$cursor:S
   repository(owner:$owner,name:$name){pullRequest(number:$number){
     reviewThreads(first:100,after:$cursor){
       pageInfo{hasNextPage endCursor}
-      nodes{isResolved isOutdated path comments(first:1){nodes{
-        body originalCommit{oid} author{login __typename}}}}}}}}`;
+      nodes{isResolved isOutdated path
+        first:comments(first:1){nodes{body originalCommit{oid} author{login __typename}}}
+        last:comments(last:1){nodes{body author{login __typename}}}}}}}}`;
 
 export function prNumbersFromEvent(name, payload, inputPr) {
   const direct =
@@ -119,16 +124,22 @@ export async function runGate({
       const rt = json.data?.repository?.pullRequest?.reviewThreads;
       if (!rt) throw new Error("GitHub GraphQL returned no review threads");
       for (const t of rt.nodes) {
-        const c = t.comments.nodes[0];
+        const c = t.first?.nodes?.[0];
+        const l = t.last?.nodes?.[0];
+        const who = (x) =>
+          x?.author
+            ? { login: x.author.login, typename: x.author.__typename }
+            : null;
         threads.push({
           isResolved: t.isResolved,
           isOutdated: t.isOutdated,
           path: t.path,
           commitOid: c?.originalCommit?.oid,
-          author: c?.author
-            ? { login: c.author.login, typename: c.author.__typename }
-            : null,
+          author: who(c),
           snippet: (c?.body ?? "").slice(0, 200),
+          latest: l
+            ? { author: who(l), snippet: (l.body ?? "").slice(0, 200) }
+            : null,
         });
       }
       if (!rt.pageInfo.hasNextPage) return threads;
@@ -179,12 +190,8 @@ export async function runGate({
       `/repos/${repo}/issues/${number}/comments`,
     );
     const { comment: stateComment, state } = parseState(issueComments);
-    if (state.lastPostedSha === head)
-      return {
-        number,
-        decision: "skip",
-        reason: "already posted for this commit",
-      };
+    const posted = state.lastPostedSha === head;
+    const reopened = state.reopenedSha === head;
 
     const [reviews, checkRuns, threads, commit] = await Promise.all([
       paginate(`/repos/${repo}/pulls/${number}/reviews`),
@@ -203,6 +210,8 @@ export async function runGate({
       Date.parse(commit.commit?.committer?.date ?? "") || 0,
       starts.length ? Math.min(...starts) : 0,
     );
+    // For an already posted sha the idempotency skip is bypassed: we still need to
+    // notice reviewer threads that opened after the message was posted.
     const decision = evaluateGate({
       pr: {
         ...pr,
@@ -212,20 +221,99 @@ export async function runGate({
       threads,
       checkRuns,
       issueComments,
-      state,
+      state: posted ? { ...state, lastPostedSha: undefined } : state,
       now,
       config,
     });
     log(`review-gate: PR #${number} ${decision.decision} (${decision.reason})`);
+    if (decision.decision === "skip") return { number, ...decision };
 
-    const next = { ...state, rounds: decision.rounds };
-    if (decision.checksGreen && !next.firstGreenAt?.[head])
-      next.firstGreenAt = { ...next.firstGreenAt, [head]: now.toISOString() };
-    const changed = JSON.stringify(next) !== JSON.stringify(state);
+    const baseline = state.postedOpenThreads ?? 0;
+    const newTrouble =
+      decision.openThreads > baseline || decision.changesRequested.length > 0;
+    const alreadyPosted = {
+      number,
+      decision: "skip",
+      reason: "already posted for this commit",
+    };
+
+    // Builds the message for the current data (files: first five paths only).
+    const render = async (d) => {
+      const files = await gh(`/repos/${repo}/pulls/${number}/files?per_page=5`);
+      const counted = checkRuns.filter(
+        (c) => !config.ignoreChecks.includes(c.name),
+      );
+      const reviewers = [
+        ...config.reviewers.map((r) => ({
+          name: r.name,
+          status: d.missingReviewers.includes(r.name) ? "missing" : "resolved",
+        })),
+        ...(config.optionalReviewers ?? []).map((r) => ({
+          name: r.name,
+          status: decision.responded.includes(r.name)
+            ? "responded"
+            : "not required",
+        })),
+      ];
+      return buildMessage({
+        repo,
+        pr,
+        files,
+        checks: {
+          passed: counted.filter((c) => c.conclusion === "success").length,
+          skipped: counted.filter((c) =>
+            ["skipped", "neutral"].includes(c.conclusion),
+          ).length,
+        },
+        reviewers,
+        decision: d,
+      });
+    };
+
+    if (posted && !reopened) {
+      if (!newTrouble) return alreadyPosted;
+      // A reviewer opened a thread (or requested changes) after we posted: the
+      // live Approve button is no longer safe. Retire it, keep every other block.
+      const msg = await render({
+        ...decision,
+        escalation: !!state.escalation,
+        openThreads: baseline,
+      });
+      const ok = await slack("chat.update", {
+        channel: state.slackChannel ?? env.SLACK_REVIEW_CHANNEL_ID,
+        ts: state.slackTs,
+        ...reopenedMessage(msg),
+      });
+      // On failure nothing is recorded, so the next run tries again.
+      if (!ok)
+        return { number, ...decision, decision: "wait", slack: "failed" };
+      await writeState(
+        stateComment,
+        number,
+        { ...state, rounds: decision.rounds, reopenedSha: head },
+        head,
+      );
+      return {
+        number,
+        ...decision,
+        decision: "wait",
+        reason: "reopened",
+        slack: "retired",
+      };
+    }
+    // Retired earlier: wait until the extra threads are resolved, then repost.
+    if (reopened && (newTrouble || decision.decision !== "post"))
+      return { number, ...decision, decision: "wait" };
 
     if (decision.decision !== "post") {
-      if (changed && decision.decision === "wait")
-        await writeState(stateComment, number, next, head);
+      // Only a new round is worth a state write; a plain wait stays silent.
+      if (decision.rounds.length !== (state.rounds ?? []).length)
+        await writeState(
+          stateComment,
+          number,
+          { ...state, rounds: decision.rounds },
+          head,
+        );
       return { number, ...decision };
     }
 
@@ -233,60 +321,38 @@ export async function runGate({
     const fresh = parseState(
       await paginate(`/repos/${repo}/issues/${number}/comments`),
     );
-    if (fresh.state.lastPostedSha === head)
-      return {
-        number,
-        decision: "skip",
-        reason: "already posted for this commit",
-      };
+    if (fresh.state.slackTs !== state.slackTs) return alreadyPosted;
 
-    // Only the first five paths are shown, so never page through huge PRs.
-    const files = await gh(`/repos/${repo}/pulls/${number}/files?per_page=5`);
-    const passed = checkRuns.filter(
-      (c) =>
-        !config.ignoreChecks.includes(c.name) && c.conclusion === "success",
-    ).length;
-    const skipped = checkRuns.filter(
-      (c) =>
-        !config.ignoreChecks.includes(c.name) &&
-        ["skipped", "neutral"].includes(c.conclusion),
-    ).length;
-    const reviewers = config.reviewers.map((r) => ({
-      name: r.name,
-      status: decision.missingReviewers.includes(r.name)
-        ? "missing"
-        : "resolved",
-    }));
-    const msg = buildMessage({
-      repo,
-      pr,
-      files,
-      checks: { passed, skipped },
-      reviewers,
-      decision,
-    });
-    const posted = await slack("chat.postMessage", {
+    const msg = await render(decision);
+    const sent = await slack("chat.postMessage", {
       channel: env.SLACK_REVIEW_CHANNEL_ID,
       ...msg,
     });
-    if (!posted) return { number, ...decision, slack: "failed" };
+    if (!sent) return { number, ...decision, slack: "failed" };
 
-    if (state.slackTs && state.lastPostedSha) {
+    // A message for an older sha is retired; one for this sha was retired when it reopened.
+    if (state.slackTs && state.lastPostedSha && state.lastPostedSha !== head) {
       await slack("chat.update", {
         channel: state.slackChannel ?? env.SLACK_REVIEW_CHANNEL_ID,
         ts: state.slackTs,
         ...outdatedMessage(pr, state.lastPostedSha),
       });
     }
-    const done = {
-      ...fresh.state,
-      rounds: decision.rounds,
-      firstGreenAt: next.firstGreenAt,
-      lastPostedSha: head,
-      slackTs: posted.ts,
-      slackChannel: posted.channel ?? env.SLACK_REVIEW_CHANNEL_ID,
-    };
-    await writeState(fresh.comment, number, done, head);
+    const { reopenedSha: _r, firstGreenAt: _f, ...rest } = fresh.state;
+    await writeState(
+      fresh.comment,
+      number,
+      {
+        ...rest,
+        rounds: decision.rounds,
+        lastPostedSha: head,
+        slackTs: sent.ts,
+        slackChannel: sent.channel ?? env.SLACK_REVIEW_CHANNEL_ID,
+        postedOpenThreads: decision.openThreads,
+        escalation: decision.escalation,
+      },
+      head,
+    );
     return { number, ...decision, slack: "posted" };
   }
 

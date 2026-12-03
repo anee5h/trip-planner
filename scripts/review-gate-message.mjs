@@ -160,3 +160,27 @@ export function outdatedMessage(pr, oldSha) {
     ],
   };
 }
+
+/**
+ * The posted message with only the review_actions block replaced, because a reviewer
+ * thread opened after it was posted. Every other block is kept as built.
+ */
+export function reopenedMessage(msg) {
+  return {
+    text: msg.text,
+    blocks: msg.blocks.map((b) =>
+      b.block_id === ACTIONS_BLOCK_ID
+        ? {
+            type: "context",
+            block_id: "review_status",
+            elements: [
+              {
+                type: "mrkdwn",
+                text: "Reopened: reviewer thread(s) opened after this message. Waiting for them to be resolved.",
+              },
+            ],
+          }
+        : b,
+    ),
+  };
+}

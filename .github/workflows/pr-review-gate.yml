@@ -79,5 +79,7 @@ jobs:
           REVIEW_GATE_REVIEWERS: ${{ vars.REVIEW_GATE_REVIEWERS }}
           REVIEW_WAIT_MINUTES: ${{ vars.REVIEW_WAIT_MINUTES }}
           REVIEW_MAX_ROUNDS: ${{ vars.REVIEW_MAX_ROUNDS }}
+          REVIEW_GATE_REQUIRE_CLAUDE: ${{ vars.REVIEW_GATE_REQUIRE_CLAUDE }}
+          SLACK_APPROVER_LOGIN: ${{ vars.SLACK_APPROVER_LOGIN }}
           PR_NUMBER: ${{ inputs.pr_number }}
         run: node scripts/review-gate.mjs
