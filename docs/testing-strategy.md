@@ -143,6 +143,12 @@ Configuration: secrets `SLACK_BOT_TOKEN` and `SLACK_REVIEW_CHANNEL_ID` (unset = 
 
 Limits: reviewers that comment without review threads cannot be "resolved" (only their presence is checked); the sweep adds up to 10 minutes of latency when no event fires.
 
+### Slack approved merge
+
+[`slack-approved-merge.yml`](../.github/workflows/slack-approved-merge.yml) runs [`scripts/slack-approved-merge.mjs`](../scripts/slack-approved-merge.mjs) and squash-merges a PR once it was approved from Slack. The Worker still never merges; it only writes the approval record, and this workflow reads it: the `slack-approved` label plus a comment by the approver (`SLACK_APPROVER_LOGIN`, default `anee5h`) whose first line is exactly `Approved from Slack at <current head sha>`. It merges only when GitHub reports the PR as `clean` (required checks green, conversations resolved, branch up to date, which is why this works with the `main` branch protection) and pins the merge to the approved sha, so a later push is never merged on an old approval. Triggers: the approval comment, CI workflows finishing, a 15-minute sweep of open `slack-approved` PRs, and manual dispatch. It always runs the default branch's workflow and scripts, never PR code.
+
+Opt out per PR with the `no-auto-merge` or `needs-human` label; switch everything off with the repository variable `SLACK_AUTO_MERGE=false` or by deleting the workflow. Limits: a merge made with the workflow's `GITHUB_TOKEN` does not start push-triggered workflows on `main` (GitHub suppresses events from that token), and a PR whose branch is behind `main` waits until someone updates it (an update creates a new head that needs a new approval).
+
 ## 5. Fast PR versus nightly, manual, and release validation
 
 `validate.yml` is intentionally conditional:
