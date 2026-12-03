@@ -47,6 +47,7 @@
     "enrich:wikipedia-unmapped": "tsx scripts/enrich-wikipedia-unmapped.ts",
     "enrich:wikipedia-phase3": "tsx scripts/enrich-wikipedia-phase3.ts",
     "adjudicate:wikipedia-phase4": "tsx scripts/adjudicate-wikipedia-phase4.ts",
+    "typecheck:slack-worker": "tsc -p workers/slack-review-gate/tsconfig.json",
     "typecheck:kai256": "tsc -p tsconfig.kai256.json --noEmit",
     "check:catalog-warnings": "tsx scripts/check-catalog-warnings.ts",
     "check:catalog-warnings:update": "tsx scripts/check-catalog-warnings.ts --update",
