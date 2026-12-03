@@ -44,7 +44,7 @@ Re-run the matching `npx wrangler secret put <NAME>` (takes effect immediately, 
 
 - It never merges and never enables auto-merge.
 - It does not check review threads (the Actions gate does that).
-- A `slack-approved` label is not a GitHub approval; it cannot satisfy a required-review branch rule. The label also does not pin a SHA: it stays after new pushes. The record for a commit is the comment `Approved from Slack at <full sha>`. Any gate workflow that reads this approval must compare against the current head SHA (look for that comment), not just the label.
+- A `slack-approved` label is not a GitHub approval; it cannot satisfy a required-review branch rule. The label also does not pin a SHA: it stays after new pushes. The record for a commit is the label plus a comment whose first line is exactly `Approved from Slack at <full sha>`, authored by the token owner. Any gate workflow that reads this approval must check the comment author and the current head SHA, never the comment text alone (anyone can post the same text on a public repo).
 - The gate re-check fails closed: any check run still running, zero check runs, or more than 1000 reviews/check runs (10 pages) blocks approval.
 - It serves one Slack user and one repo; everything else is ignored.
 - No de-duplication store: a double click is harmless (label and comment are only added once; a second APPROVE review is idempotent in effect) but not blocked.
