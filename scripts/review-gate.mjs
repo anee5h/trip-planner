@@ -18,6 +18,30 @@ import {
 const MARKER = /<!-- review-gate-state (\{.*?\}) -->/s;
 const STATE_AUTHOR = "github-actions[bot]";
 const MAX_PAGES = 10;
+/** Longest the wake job may sleep; covers the default 30 minute review wait. */
+export const WAKE_MAX_MINUTES = 40;
+/** Slack after the deadline so the re-run lands just past it, not just before. */
+const WAKE_MARGIN_SECONDS = 60;
+
+/**
+ * GitHub's cron is best effort (on this repo it fired once in 23 hours), so a
+ * "waiting for reviewer" PR would otherwise sit until some unrelated event. Pick
+ * the earliest reviewer deadline among the results; the workflow's wake job
+ * sleeps that long and dispatches the gate for that PR. null = nothing to wake.
+ */
+export function wakePlan(results, { now = new Date(), enabled = true } = {}) {
+  if (!enabled) return null;
+  const due = results
+    .filter((r) => r.decision === "wait" && r.deadline)
+    .map((r) => ({ pr: r.number, at: Date.parse(r.deadline) }))
+    .filter((w) => Number.isFinite(w.at))
+    .sort((a, b) => a.at - b.at)[0];
+  if (!due) return null;
+  const seconds =
+    Math.max(0, Math.ceil((due.at - now.getTime()) / 1000)) +
+    WAKE_MARGIN_SECONDS;
+  return seconds <= WAKE_MAX_MINUTES * 60 ? { pr: due.pr, seconds } : null;
+}
 
 const THREADS_QUERY = `query($owner:String!,$name:String!,$number:Int!,$cursor:String){
   repository(owner:$owner,name:$name){pullRequest(number:$number){
@@ -389,10 +413,18 @@ export async function runGate({
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   const { exitCode, results } = await runGate({ env: process.env });
+  const wake = wakePlan(results, {
+    enabled: process.env.GATE_POLL_ENABLED?.trim().toLowerCase() !== "false",
+  });
+  if (wake && process.env.GITHUB_OUTPUT)
+    appendFileSync(
+      process.env.GITHUB_OUTPUT,
+      `wake_pr=${wake.pr}\nwake_seconds=${wake.seconds}\n`,
+    );
   if (process.env.GITHUB_STEP_SUMMARY)
     appendFileSync(
       process.env.GITHUB_STEP_SUMMARY,
-      `### Review gate\n${results.map((r) => `- #${r.number}: ${r.decision}${r.reason ? ` (${r.reason})` : ""}${r.slack ? `, Slack ${r.slack}` : ""}`).join("\n") || "- nothing to do"}\n`,
+      `### Review gate\n${results.map((r) => `- #${r.number}: ${r.decision}${r.reason ? ` (${r.reason})` : ""}${r.deadline ? `, timeout at ${r.deadline}` : ""}${r.slack ? `, Slack ${r.slack}` : ""}`).join("\n") || "- nothing to do"}\n${wake ? `- wake: re-run for #${wake.pr} in ${wake.seconds}s\n` : ""}`,
     );
   process.exit(exitCode);
 }

@@ -19,6 +19,8 @@ import {
   prNumbersFromEvent,
   runGate,
   stateBody,
+  WAKE_MAX_MINUTES,
+  wakePlan,
 } from "../review-gate.mjs";
 
 const HEAD = "a".repeat(40);
@@ -859,8 +861,10 @@ describe("workflow file", () => {
     expect(yml).toMatch(
       /permissions:\n {2}contents: read\n {2}pull-requests: write\n {2}issues: write\n {2}checks: read/,
     );
+    // Job level, so the sleeping wake job never holds the evaluation lock.
+    expect(yml).not.toMatch(/^concurrency:/m);
     expect(yml).toMatch(
-      /concurrency:\n {2}group: review-gate\n {2}cancel-in-progress: false/,
+      / {4}concurrency:\n {6}group: review-gate\n {6}cancel-in-progress: false/,
     );
     expect(yml).toContain("name: review-gate");
   });
@@ -904,6 +908,27 @@ describe("workflow file", () => {
       }
     }
   });
+  it("wake job: no checkout, no secrets, only actions: write, bounded sleep, one sleeper per PR", () => {
+    const wake = yml.slice(yml.indexOf("\n  review-gate-wake:"));
+    expect(wake.length).toBeGreaterThan(50);
+    expect(wake).not.toContain("actions/checkout");
+    expect(wake).not.toContain("secrets.");
+    expect(wake).toMatch(/permissions:\n {6}actions: write\n {4}concurrency:/);
+    expect(wake).toContain(
+      "group: review-gate-wake-${{ needs.review-gate.outputs.wake_pr }}",
+    );
+    expect(wake).toContain("cancel-in-progress: true");
+    expect(wake).toContain("if: needs.review-gate.outputs.wake_seconds != ''");
+    expect(wake).toContain("GH_TOKEN: ${{ github.token }}");
+    expect(wake).toContain('-f pr_number="$WAKE_PR"');
+    // Outputs go through env and a digits-only guard, never straight into the script.
+    expect(wake.split("run: |")[1]).not.toContain("${{");
+    expect(wake).toContain("*[!0-9]*");
+    const timeout = Number(wake.match(/timeout-minutes: (\d+)/)[1]);
+    expect(WAKE_MAX_MINUTES * 60 + 60).toBeLessThan(timeout * 60);
+    expect(yml).toContain("GATE_POLL_ENABLED: ${{ vars.GATE_POLL_ENABLED }}");
+    expect(yml).toContain("id: gate");
+  });
   it("passes actionlint when it is installed", () => {
     const r = spawnSync(
       "actionlint",
@@ -912,5 +937,55 @@ describe("workflow file", () => {
     );
     if (r.error) return; // not installed: skipped by design (no new dependency)
     expect(r.stdout + r.stderr).toBe("");
+  });
+});
+
+describe("wakePlan", () => {
+  const now = new Date("2026-12-04T10:42:53Z");
+  const wait = (number, deadline) => ({
+    number,
+    decision: "wait",
+    reason: "waiting for Devin",
+    deadline,
+  });
+  it("wakes the PR with the earliest deadline, 60s past it", () => {
+    expect(
+      wakePlan(
+        [
+          wait(9, "2026-12-04T11:20:00Z"),
+          wait(562, "2026-12-04T11:12:49Z"),
+          { number: 3, decision: "post", reason: "ready" },
+        ],
+        { now },
+      ),
+    ).toEqual({ pr: 562, seconds: 29 * 60 + 56 + 60 });
+  });
+  it("a deadline already passed wakes after the margin only", () => {
+    expect(wakePlan([wait(1, "2026-12-04T10:00:00Z")], { now })).toEqual({
+      pr: 1,
+      seconds: 60,
+    });
+  });
+  it("stops at its bound: exactly WAKE_MAX_MINUTES sleeps, one second more does not", () => {
+    const at = (s) => new Date(now.getTime() + s * 1000).toISOString();
+    const bound = WAKE_MAX_MINUTES * 60 - 60;
+    expect(wakePlan([wait(1, at(bound))], { now })?.seconds).toBe(
+      WAKE_MAX_MINUTES * 60,
+    );
+    expect(wakePlan([wait(1, at(bound + 1))], { now })).toBeNull();
+  });
+  it("does nothing when disabled, with no deadline, or for non-wait results", () => {
+    expect(
+      wakePlan([wait(1, "2026-12-04T11:00:00Z")], { now, enabled: false }),
+    ).toBeNull();
+    expect(wakePlan([wait(1, null)], { now })).toBeNull();
+    expect(wakePlan([wait(1, "not a date")], { now })).toBeNull();
+    expect(
+      wakePlan(
+        [{ number: 1, decision: "skip", deadline: "2026-12-04T11:00:00Z" }],
+        { now },
+      ),
+    ).toBeNull();
+    expect(wakePlan([], { now })).toBeNull();
   });
 });
