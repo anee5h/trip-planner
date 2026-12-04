@@ -439,21 +439,30 @@ export function buildShellPage(shell: string, locale: PageLocale): string {
 }
 
 /** Renders sitemap.xml for the public/indexable URL set. Deterministic:
- *  fixed order (hub paths, then destinations sorted by id), no lastmod.
+ *  fixed order (hub paths, then destinations sorted by id), with lastmod
+ *  sourced only from valid catalogue editorial review dates.
  *  KAI-97: the ENTIRE canonical catalogue is indexable (status is a quality
  *  signal, not an indexability gate). Canonical English URLs only — the
  *  /ja mirror is not separately indexed. Hreflang lives in the prerendered
  *  HTML heads (KAI-108), not in the sitemap. */
 export function renderSitemap(destinations: Destination[]): string {
-  const ids = destinations.map((d) => d.id).sort();
   const urls = [
-    ...SITEMAP_HUB_PATHS,
-    ...ids.map((id) => `/destinations/${id}`),
+    ...SITEMAP_HUB_PATHS.map((path) => ({ path, lastmod: null })),
+    ...[...destinations]
+      .sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0))
+      .map((destination) => ({
+        path: `/destinations/${destination.id}`,
+        lastmod: sitemapLastmod(destination.editorial?.reviewedAt),
+      })),
   ];
   const body = urls
-    .map(
-      (path) =>
-        `  <url>\n    <loc>${escapeXml(SITE_URL + path)}</loc>\n  </url>`,
+    .map(({ path, lastmod }) =>
+      [
+        `  <url>`,
+        `    <loc>${escapeXml(SITE_URL + path)}</loc>`,
+        ...(lastmod ? [`    <lastmod>${escapeXml(lastmod)}</lastmod>`] : []),
+        `  </url>`,
+      ].join("\n"),
     )
     .join("\n");
   return [
@@ -463,6 +472,34 @@ export function renderSitemap(destinations: Destination[]): string {
     `</urlset>`,
     ``,
   ].join("\n");
+}
+
+/** Keep valid date-only review values date-only; normalize zoned timestamps to
+ *  UTC so generation is independent of the runner's local timezone. */
+function sitemapLastmod(reviewedAt?: string): string | null {
+  if (!reviewedAt) return null;
+
+  const datePart = reviewedAt.slice(0, 10);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(datePart)) return null;
+  const parsedDatePart = Date.parse(`${datePart}T00:00:00.000Z`);
+  if (
+    !Number.isFinite(parsedDatePart) ||
+    new Date(parsedDatePart).toISOString().slice(0, 10) !== datePart
+  ) {
+    return null;
+  }
+
+  if (/^\d{4}-\d{2}-\d{2}$/.test(reviewedAt)) return reviewedAt;
+  if (
+    !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:\d{2})$/i.test(
+      reviewedAt,
+    )
+  ) {
+    return null;
+  }
+
+  const timestamp = Date.parse(reviewedAt);
+  return Number.isFinite(timestamp) ? new Date(timestamp).toISOString() : null;
 }
 
 /** Public-destination manifest for the Pages Function: every destination that

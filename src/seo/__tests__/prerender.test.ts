@@ -359,6 +359,39 @@ describe("KAI-68/KAI-97 prerender: sitemap", () => {
     ]);
     expect(sitemap).toContain("weird&amp;&lt;id&gt;");
   });
+
+  it("uses valid editorial review dates as lastmod and omits invalid dates", () => {
+    const sitemap = renderSitemap([
+      makeDestination({
+        id: "date-only",
+        editorial: { reviewedAt: "2026-08-03" } as Destination["editorial"],
+      }),
+      makeDestination({
+        id: "zoned-time",
+        editorial: {
+          reviewedAt: "2026-08-03T03:00:00+09:00",
+        } as Destination["editorial"],
+      }),
+      makeDestination({
+        id: "invalid-date",
+        editorial: { reviewedAt: "2026-02-30" } as Destination["editorial"],
+      }),
+      makeDestination({ id: "unreviewed" }),
+    ]);
+
+    expect(sitemap).toContain(
+      `<loc>${SITE_URL}/destinations/date-only</loc>\n    <lastmod>2026-08-03</lastmod>`,
+    );
+    expect(sitemap).toContain(
+      `<loc>${SITE_URL}/destinations/zoned-time</loc>\n    <lastmod>2026-08-02T18:00:00.000Z</lastmod>`,
+    );
+    const entryFor = (id: string) =>
+      sitemap
+        .split("  <url>")
+        .find((entry) => entry.includes(`/destinations/${id}</loc>`)) ?? "";
+    expect(entryFor("invalid-date")).not.toContain("<lastmod>");
+    expect(entryFor("unreviewed")).not.toContain("<lastmod>");
+  });
 });
 
 describe("KAI-68 prerender: manifest", () => {
