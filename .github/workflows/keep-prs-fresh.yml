@@ -1,0 +1,64 @@
+name: Keep PRs fresh
+
+# Main protection requires PR branches to be up to date, so every merge leaves
+# the other open PRs behind. This merges main into each behind PR branch through
+# GitHub's update-branch API (a merge commit, never a force push) using the PAT
+# AUTOMERGE_TOKEN, so the PR checks re-run. Conflicting PRs get the label
+# `needs-rebase` and one comment. Never merges a PR, never checks out or runs PR
+# code: it runs the default branch's scripts only. Stop: set the repository
+# variable KEEP_FRESH_ENABLED to false, add `no-auto-update` to a PR, or delete
+# the secret or this workflow. See docs/testing-strategy.md.
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # Safety net for merges that start no push run (e.g. made with GITHUB_TOKEN).
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only report what would be updated"
+        type: boolean
+        default: true
+      mode:
+        description: "all = every behind PR, head = only the next PR in the merge queue"
+        type: choice
+        options: [all, head]
+        default: all
+
+permissions:
+  contents: read
+  pull-requests: read
+  issues: write
+
+concurrency:
+  group: keep-prs-fresh
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: keep-prs-fresh
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout scripts only
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          sparse-checkout: scripts
+          sparse-checkout-cone-mode: true
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Update behind PRs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AUTOMERGE_TOKEN: ${{ secrets.AUTOMERGE_TOKEN }}
+          KEEP_FRESH_ENABLED: ${{ vars.KEEP_FRESH_ENABLED }}
+          UPDATE_MODE: ${{ inputs.mode || vars.KEEP_FRESH_MODE || 'all' }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        run: node scripts/update-open-prs.mjs
