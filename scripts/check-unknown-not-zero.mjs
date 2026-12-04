@@ -17,11 +17,17 @@ export const DIRS = [
   "src/shared/services/recommendation", // scorers live here
 ];
 export const BASELINE = "scripts/unknown-not-zero-baseline.json";
-// `\s` spans newlines, so a fallback wrapped onto the next line still counts;
-// `(0)` counts, `(0 < x ? …)` does not.
+// Deliberately over-inclusive: after `??` / `||`, skip whitespace, comments and
+// opening parens; a literal `0` there counts. Catches `?? (0 as const)`, `((0))`,
+// wrapped lines and `(/* c */ 0)`. A comparison such as `?? (0 < x ? x : null)`
+// counts too: mark it `// unknown-ok: <reason>`. A missed fallback is the costly
+// error; a flagged safe line costs one comment. (A real parser would be exact, but
+// TypeScript 7 has no stable JS API and the repo has no direct parser dependency.)
+const GAP = String.raw`(?:\s|\(|\/\*[\s\S]*?\*\/|\/\/[^\n]*\n)*`;
+const ZERO = String.raw`0(?![\d.xXbBoOeEn_])`;
 const PATTERNS = [
-  /\?\?\s*(?:0|\(\s*0\s*\))(?![\d.xXeEn])/g,
-  /\|\|\s*(?:0|\(\s*0\s*\))(?![\d.xXeEn])/g,
+  new RegExp(String.raw`\?\?(?!=)${GAP}${ZERO}`, "g"),
+  new RegExp(String.raw`\|\|(?!=)${GAP}${ZERO}`, "g"),
   /\bNumber\(/g,
 ];
 const OPT_OUT = /\/\/\s*unknown-ok:\s*\S/;
