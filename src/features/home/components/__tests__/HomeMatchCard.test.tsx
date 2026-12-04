@@ -582,6 +582,7 @@ describe("HomeMatchCard — canonical travel-time truth", () => {
         ],
       },
       estimatedCostRange: [8000, 12000],
+      estimatedCostQuality: "estimated",
     } as unknown as Destination;
 
     await act(async () => {
@@ -592,6 +593,9 @@ describe("HomeMatchCard — canonical travel-time truth", () => {
     expect(text).toContain("Nature Escape");
     expect(text).not.toContain("Within Budget");
     expect(text).toContain("¥8k–12k");
+    expect(
+      host.querySelector('[data-evidence-state="estimated"]'),
+    ).not.toBeNull();
   });
 
   it("does not foreground a generic rating reason when no contextual reason exists", async () => {

@@ -324,9 +324,9 @@ describe("DestinationCard responsive content", () => {
     );
     const grid = duration?.parentElement;
     const gridChildren = grid ? Array.from(grid.children) : [];
-    const budget = Array.from(host.querySelectorAll("span")).find((node) =>
-      node.textContent?.includes(" for 2"),
-    )?.parentElement;
+    const budget = host.querySelector(
+      '[data-testid="destination-card-cost-row"]',
+    );
 
     expect(grid).not.toBeNull();
     expect(gridChildren.indexOf(duration!)).toBe(1);

@@ -480,8 +480,7 @@ for (const runtimeCase of runtimeCases) {
         `${runtimeCase.id} ${runtimeCase.locale}: localized description missing`,
       ).toBeVisible();
     }
-    const warningText =
-      runtimeCase.locale === "ja" ? "未確認" : "Not yet verified";
+    const warningText = runtimeCase.locale === "ja" ? "未確認" : "Not verified";
     if (runtimeCase.warning) {
       await expect(
         atAGlance,
@@ -491,7 +490,7 @@ for (const runtimeCase of runtimeCases) {
       await expect(
         atAGlance,
         `${runtimeCase.id}: verified/venue-dependent hours show a stale warning`,
-      ).not.toContainText(/Not yet verified|未確認/);
+      ).not.toContainText(/Not verified|未確認/);
     }
     if (runtimeCase.locale === "ja" && copyCheck?.reservation) {
       const restrictionNotice = page.getByRole("complementary", {

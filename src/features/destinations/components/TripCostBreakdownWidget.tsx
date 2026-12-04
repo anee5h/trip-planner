@@ -10,6 +10,7 @@ import {
 import { calculateTripEstimateForVisit } from "@/shared/services/budget/tripEstimateEngine";
 import { Card, CardContent } from "@/shared/components/ui/card";
 import { Badge } from "@/shared/components/ui/badge";
+import { EvidenceStateBadge } from "@/shared/components/ui/EvidenceStateBadge";
 import { Button } from "@/shared/components/ui/button";
 import {
   JapaneseYen,
@@ -552,9 +553,12 @@ export function TripCostBreakdownWidget({
               {t("planner.budgetEstimate.onSiteEstimate")}
             </p>
           </div>
-          <span className="shrink-0 text-right text-xs font-bold text-slate-600 dark:text-slate-300">
-            {t("planner.budgetEstimate.costUnavailable")}
-          </span>
+          <div className="flex shrink-0 flex-col items-end gap-1 text-right">
+            <EvidenceStateBadge state="unavailable" />
+            <span className="text-xs font-bold text-slate-600 dark:text-slate-300">
+              {t("planner.budgetEstimate.costUnavailable")}
+            </span>
+          </div>
         </CardContent>
       </Card>
     );
@@ -579,14 +583,10 @@ export function TripCostBreakdownWidget({
                 </Badge>
               )}
               {badgeState === "estimated" && (
-                <Badge className="bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300 border-amber-200 dark:border-amber-800 text-[10px] font-bold">
-                  {locale === "ja" ? "推定概算" : "Estimated Fares"}
-                </Badge>
+                <EvidenceStateBadge state="estimated" />
               )}
               {badgeState === "partial" && (
-                <Badge className="bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300 border-slate-200 dark:border-slate-700 text-[10px] font-bold">
-                  {locale === "ja" ? "一部のみ判明" : "Partial"}
-                </Badge>
+                <EvidenceStateBadge state="partial" />
               )}
             </div>
             <p className="text-xs text-slate-500 dark:text-slate-300">

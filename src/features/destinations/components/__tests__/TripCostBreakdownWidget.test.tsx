@@ -32,6 +32,10 @@ vi.mock("react-i18next", () => ({
       }
       const ja = translationState.locale === "ja";
       const translations: Record<string, string> = {
+        "ui.evidenceStates.partial": ja ? "一部" : "Partial",
+        "ui.evidenceStates.estimated": ja ? "推定" : "Estimated",
+        "ui.evidenceStates.unverified": ja ? "未確認" : "Not verified",
+        "ui.evidenceStates.unavailable": ja ? "不明" : "Unavailable",
         "planner.stayAllowanceNote":
           "Inferred planning estimate, not a real hotel rate",
         "planner.budgetEstimate.estimatedTripTotal": ja
@@ -107,6 +111,10 @@ vi.mock("react-router-dom", () => ({
 }));
 
 vi.mock("lucide-react", () => ({
+  Calculator: () => null,
+  CircleDashed: () => null,
+  CircleHelp: () => null,
+  CircleMinus: () => null,
   JapaneseYen: () => "¥",
   Train: () => null,
   Car: () => null,
@@ -298,10 +306,17 @@ vi.mock("@/shared/components/ui/badge", () => ({
   Badge: ({
     children,
     className,
+    "data-evidence-state": evidenceState,
   }: {
     children: React.ReactNode;
     className?: string;
-  }) => <span className={className}>{children}</span>,
+    variant?: string;
+    "data-evidence-state"?: string;
+  }) => (
+    <span className={className} data-evidence-state={evidenceState}>
+      {children}
+    </span>
+  ),
 }));
 
 vi.mock("@/shared/components/ui/button", () => ({
@@ -562,7 +577,10 @@ describe("TripCostBreakdownWidget canonical duration", () => {
   });
 
   // ── Round-6 regressions: component-level semantics ─────────────────────────
-  async function renderWithEngine(engineResult: unknown) {
+  async function renderWithEngine(
+    engineResult: unknown,
+    compactUnavailableCost = false,
+  ) {
     const engineMock =
       (await import("@/shared/services/budget/tripEstimateEngine")) as unknown as {
         calculateTripEstimate: ReturnType<typeof vi.fn>;
@@ -581,6 +599,7 @@ describe("TripCostBreakdownWidget canonical duration", () => {
           partySize={2}
           activeTransportMode="train"
           defaultExpanded={true}
+          compactUnavailableCost={compactUnavailableCost}
         />,
       );
     });
@@ -609,6 +628,18 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     expect(text).not.toContain("Verified fixed ticket price");
     expect(text).not.toContain("Verified published range");
     expect(text).not.toContain("Estimated admission");
+  });
+
+  it("keeps an unavailable total visible with the shared state badge", async () => {
+    const text = await renderWithEngine(
+      { completeness: "unavailable", components: [], missingComponents: [] },
+      true,
+    );
+
+    expect(text).toContain("Cost unavailable");
+    expect(
+      host?.querySelector('[data-evidence-state="unavailable"]'),
+    ).not.toBeNull();
   });
 
   it("does not pass ticket-only choices to alternative destinations", () => {
@@ -771,7 +802,10 @@ describe("TripCostBreakdownWidget canonical duration", () => {
       ],
       total: { kind: "bounded", min: 3000, max: 3000 },
     });
-    expect(text).toContain("Estimated Fares");
+    expect(text).toContain("Estimated");
+    expect(
+      host?.querySelector('[data-evidence-state="estimated"]'),
+    ).not.toBeNull();
     expect(text).not.toContain("Verified Fares");
   });
 
@@ -794,6 +828,9 @@ describe("TripCostBreakdownWidget canonical duration", () => {
       ],
     });
     expect(text).toContain("Partial");
+    expect(
+      host?.querySelector('[data-evidence-state="partial"]'),
+    ).not.toBeNull();
     expect(text).not.toContain("Verified Fares");
   });
 });

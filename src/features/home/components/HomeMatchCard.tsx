@@ -27,6 +27,7 @@ import {
   localizePlaceLabel,
 } from "@/shared/utils/placeLabels";
 import { useTripStore } from "@/shared/hooks/useTripStore";
+import { EvidenceStateBadge } from "@/shared/components/ui/EvidenceStateBadge";
 import type { ScoredDestination } from "@/shared/services/recommendation/RecommendationTypes";
 import { getDayTripTravelDurationEvidence } from "@/shared/services/recommendation/TripDurationService";
 import { getValidModes } from "@/shared/services/recommendation/RecommendationScorer";
@@ -605,6 +606,10 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
                     )}
                   </span>
                 </span>
+                {scoredDestination.estimatedCostQuality &&
+                  scoredDestination.estimatedCostQuality !== "verified" && (
+                    <EvidenceStateBadge state="estimated" />
+                  )}
               </>
             )}
           </div>

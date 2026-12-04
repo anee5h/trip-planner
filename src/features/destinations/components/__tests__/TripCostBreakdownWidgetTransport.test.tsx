@@ -59,6 +59,10 @@ vi.mock("react-router-dom", () => ({
 }));
 
 vi.mock("lucide-react", () => ({
+  Calculator: () => null,
+  CircleDashed: () => null,
+  CircleHelp: () => null,
+  CircleMinus: () => null,
   JapaneseYen: () => "¥",
   Train: () => null,
   Car: () => null,
@@ -234,9 +238,14 @@ vi.mock("@/shared/components/ui/card", () => ({
 }));
 
 vi.mock("@/shared/components/ui/badge", () => ({
-  Badge: ({ children }: { children: React.ReactNode }) => (
-    <span>{children}</span>
-  ),
+  Badge: ({
+    children,
+    "data-evidence-state": evidenceState,
+  }: {
+    children: React.ReactNode;
+    variant?: string;
+    "data-evidence-state"?: string;
+  }) => <span data-evidence-state={evidenceState}>{children}</span>,
 }));
 
 const testDestination = {
