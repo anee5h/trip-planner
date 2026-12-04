@@ -26,6 +26,12 @@ describe("countHits", () => {
     ["a fallback wrapped after ||", "const toll = a.toll ||\n  0;", 1],
     ["a parenthesised zero", "const fare = a ?? (0);", 1],
     [
+      "a parenthesised comparison starting with 0",
+      "const fare = quotedFare ?? (0 < baseFare ? baseFare : null);",
+      0,
+    ],
+    ["a zero followed by arithmetic", "const total = (a ?? 0) + b;", 1],
+    [
       "an opted-out wrapped fallback",
       "const n = a ?? // unknown-ok: test fixture\n  0;",
       0,

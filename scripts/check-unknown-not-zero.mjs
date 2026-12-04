@@ -18,10 +18,10 @@ export const DIRS = [
 ];
 export const BASELINE = "scripts/unknown-not-zero-baseline.json";
 // `\s` spans newlines, so a fallback wrapped onto the next line still counts;
-// `[\s(]*` also catches `?? (0)`.
+// `(0)` counts, `(0 < x ? …)` does not.
 const PATTERNS = [
-  /\?\?[\s(]*0(?![\d.xXeEn])/g,
-  /\|\|[\s(]*0(?![\d.xXeEn])/g,
+  /\?\?\s*(?:0|\(\s*0\s*\))(?![\d.xXeEn])/g,
+  /\|\|\s*(?:0|\(\s*0\s*\))(?![\d.xXeEn])/g,
   /\bNumber\(/g,
 ];
 const OPT_OUT = /\/\/\s*unknown-ok:\s*\S/;
