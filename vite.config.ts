@@ -32,6 +32,17 @@ export default defineConfig({
     // Keep maps available to the build pipeline without adding a public
     // sourceMappingURL comment to the emitted JavaScript or CSS.
     sourcemap: "hidden",
+    rolldownOptions: {
+      output: {
+        codeSplitting: {
+          // EN+JA UI strings are needed on first paint but change rarely: keep
+          // them in their own cacheable chunk instead of growing `index`.
+          groups: [
+            { name: "i18n-resources", test: /src[\\/]i18n[\\/]resources[\\/]/ },
+          ],
+        },
+      },
+    },
   },
   resolve: {
     alias: {

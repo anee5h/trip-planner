@@ -8,6 +8,8 @@ import { recoverFromChunkLoadFailure } from "@/shared/utils/chunkLoadRecovery";
 
 interface Props {
   children?: ReactNode;
+  /** Rendered instead of the full-page error, e.g. `null` around a modal. */
+  fallback?: ReactNode;
 }
 
 interface State {
@@ -33,6 +35,7 @@ export class ErrorBoundary extends Component<Props, State> {
 
   public render() {
     if (this.state.hasError) {
+      if (this.props.fallback !== undefined) return this.props.fallback;
       const isJa = i18n.language === "ja";
       return (
         <div className="flex flex-col items-center justify-center min-h-[60vh] px-4 text-center">

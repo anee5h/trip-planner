@@ -36,13 +36,14 @@ const MANIFEST_PATH = path.join(DIST, ".vite", "manifest.json");
 // explicit consumers (Home, /destinations, Compare, search-on-demand). It
 // is NOT part of the cold-load closure — the bootstrap HTML never
 // references it (verified below: the chunk is absent from index.html's
-// script/preload set). The budgets are TIGHTENED to the measured post-lazy
-// numbers with headroom: 666 KB -> 720 KB cap (8% headroom) and
-// 368 KB -> 400 KB cap. Any regression that re-entangles the catalogue
-// (or any other large module) into the cold-load graph fails.
+// script/preload set). The budgets track the measured numbers with about
+// 8% headroom. KAI-343 (click-only modals lazy, UI strings in their own
+// chunk) measured 385 KB home gzip and a 156 KB largest chunk. Any
+// regression that re-entangles the catalogue (or any other large module)
+// into the cold-load graph fails.
 const BUDGETS = {
-  homeTotalGzipKb: 720, // measured 666 KB post-lazy; Leaflet negative = 732
-  largestChunkGzipKb: 400, // measured 368 KB post-lazy; Leaflet negative = 391
+  homeTotalGzipKb: 415, // measured 385 KB (KAI-343)
+  largestChunkGzipKb: 170, // measured 156 KB index chunk (KAI-343)
 };
 
 function readAssetsIndex() {

@@ -1,6 +1,7 @@
-import { useContext, useMemo, useState } from "react";
+import { lazy, useContext, useMemo, useState } from "react";
 import type { PropsWithChildren } from "react";
-import { AuthModal } from "@/shared/components/auth/AuthModal";
+import { useOpenedOnce } from "@/shared/hooks/useOpenedOnce";
+import { ModalBoundary } from "@/shared/components/layout/ModalBoundary";
 import { recommendationAnalytics } from "@/shared/services/analytics/RecommendationAnalyticsService";
 import { discardPendingPersistenceIntent } from "@/shared/services/auth/PendingPersistenceIntent";
 import {
@@ -11,11 +12,18 @@ import {
 
 export type { AuthModalMode, AuthModalSource } from "./authModalContextValue";
 
+const AuthModal = lazy(() =>
+  import("@/shared/components/auth/AuthModal").then((m) => ({
+    default: m.AuthModal,
+  })),
+);
+
 export function AuthModalProvider({ children }: PropsWithChildren) {
   const [isOpen, setIsOpen] = useState(false);
   const [mode, setMode] = useState<AuthModalMode>("signin");
   const [source, setSource] = useState<AuthModalSource>("auth_modal");
   const [openGeneration, setOpenGeneration] = useState(0);
+  const mounted = useOpenedOnce(isOpen);
   const openAuthModal = useMemo(
     () =>
       (
@@ -34,17 +42,21 @@ export function AuthModalProvider({ children }: PropsWithChildren) {
   return (
     <AuthModalContext.Provider value={openAuthModal}>
       {children}
-      <AuthModal
-        key={openGeneration}
-        isOpen={isOpen}
-        initialMode={mode}
-        source={source}
-        onClose={() => setIsOpen(false)}
-        onCancel={() => {
-          discardPendingPersistenceIntent();
-          setIsOpen(false);
-        }}
-      />
+      {mounted && (
+        <ModalBoundary>
+          <AuthModal
+            key={openGeneration}
+            isOpen={isOpen}
+            initialMode={mode}
+            source={source}
+            onClose={() => setIsOpen(false)}
+            onCancel={() => {
+              discardPendingPersistenceIntent();
+              setIsOpen(false);
+            }}
+          />
+        </ModalBoundary>
+      )}
     </AuthModalContext.Provider>
   );
 }
