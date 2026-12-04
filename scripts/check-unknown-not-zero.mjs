@@ -24,6 +24,8 @@ const PATTERNS = [
 ];
 const OPT_OUT = /\/\/\s*unknown-ok:\s*\S/;
 
+// shortcut: line-based, so `??` and `0` on different lines or `?? (0)` are not
+// counted; move to a TypeScript AST scan if a review finds one slipping through.
 /** Hits in one file's text. */
 export function countHits(text) {
   let n = 0;
@@ -54,7 +56,7 @@ function sourceFiles(dir) {
       (e) =>
         e.isFile() && /\.tsx?$/.test(e.name) && !/\.test\.tsx?$/.test(e.name),
     )
-    .map((e) => join(e.parentPath, e.name))
+    .map((e) => join(e.parentPath, e.name).replaceAll("\\", "/")) // baseline keys stay POSIX on Windows
     .filter((f) => !f.split("/").includes("__tests__"))
     .sort();
 }

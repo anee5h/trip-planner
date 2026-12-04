@@ -132,8 +132,15 @@ export function renderTable(results) {
 export const exitCode = (results) =>
   results.some((r) => r.result === "fail") ? 1 : 0;
 
+const WIN = process.platform === "win32";
+
 function realRun(step) {
-  const r = spawnSync(step.cmd[0], step.cmd.slice(1), {
+  // Windows: npm/npx are .cmd files, which Node only spawns through a shell.
+  const args = step.cmd
+    .slice(1)
+    .map((a) => (WIN && /\s/.test(a) ? `"${a}"` : a));
+  const r = spawnSync(step.cmd[0], args, {
+    shell: WIN,
     encoding: "utf8",
     maxBuffer: 512 * 1024 * 1024,
     env: { ...process.env, FORCE_COLOR: "0", NO_COLOR: "1" },
@@ -155,13 +162,21 @@ async function smokeReady() {
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   const args = process.argv.slice(2);
-  const git = (...a) => spawnSync("git", a, { encoding: "utf8" }).stdout ?? "";
+  const git = (...a) => spawnSync("git", a, { encoding: "utf8" });
+  const diff = git("diff", "--name-only", "origin/main");
   // Untracked files too: new files are what an agent runs --quick on before committing.
   const changed =
-    `${git("diff", "--name-only", "origin/main")}\n${git("ls-files", "--others", "--exclude-standard")}`
+    `${diff.stdout ?? ""}\n${git("ls-files", "--others", "--exclude-standard").stdout ?? ""}`
       .split("\n")
       .filter((f) => f && existsSync(f));
   const steps = selectSteps(args, changed);
+  // No origin/main (shallow clone, never fetched): fail the step visibly instead of "no related tests".
+  const related = steps.findIndex((s) => s.name === "related unit tests");
+  if (related >= 0 && diff.status !== 0)
+    steps[related] = {
+      name: "related unit tests (cannot diff origin/main; run git fetch origin main)",
+      cmd: ["git", "rev-parse", "--verify", "origin/main"],
+    };
   if (args.includes("--smoke") && !(await smokeReady()))
     steps[steps.length - 1] = {
       ...SMOKE,
