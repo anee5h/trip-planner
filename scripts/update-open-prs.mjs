@@ -18,7 +18,7 @@ const OPT_OUT_LABEL = "no-auto-update";
 const CONFLICT_LABEL = "needs-rebase";
 const PRIORITY = { "priority:p0": 0, "priority:p1": 1, "priority:p2": 2 };
 export const CONFLICT_COMMENT =
-  "@codex main moved and this branch conflicts with it. Please merge origin/main into this branch (a merge commit, no force push, no history rewrite), resolve the conflicts, run npm run verify, and push. Remove nothing else.";
+  "@codex main moved and this branch conflicts with it. Please merge origin/main into this branch (a merge commit, no force push, no history rewrite), resolve the conflicts, run npm run verify:pr, and push. Remove nothing else.";
 
 const labelsOf = (pr) => (pr.labels ?? []).map((l) => l.name);
 
