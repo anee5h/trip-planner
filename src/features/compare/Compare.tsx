@@ -1,9 +1,7 @@
 import { Link } from "react-router-dom";
-import type { Destination } from "@/shared/types/destination";
 import type { SavedOriginLocation } from "@/shared/hooks/useTripStore";
 import type { TransportZoneId } from "@/shared/types/transportTopology";
 import { useTripStore } from "@/shared/hooks/useTripStore";
-import { useCatalogue } from "@/shared/hooks/useCatalogue";
 import { Button } from "@/shared/components/ui/button";
 import {
   Table,
@@ -36,6 +34,7 @@ import { formatTravelEstimateLabel } from "@/shared/services/transport/formatter
 import { resolveOriginTransportZone } from "@/shared/services/transport/OriginTransportZone";
 
 import { getWalkingIntensity } from "@/shared/utils/walking";
+import { useComparedDestinations } from "./useComparedDestinations";
 
 const COMPARE_REFERENCE_MODES = ["train", "shinkansen", "bus"] as const;
 const COMPARE_SUPPORTED_MODES = [
@@ -152,22 +151,14 @@ export default function Compare() {
           ? "標準ルート・代表的な交通モード"
           : "Reference journey · typical modes"
         : undefined;
-  // Compare reads ratings/walking/budget/transport plus canonical cost facts.
-  // The full catalogue is runtime-loaded; loading is
-  // distinguished from empty so the empty state is not flashed while
-  // the loader resolves.
+  // Full data is fetched only for the selected destinations, from their
+  // per-destination detail assets.
   const {
-    status: catalogueStatus,
-    places: cataloguePlaces,
-    error: liteError,
-    retry: retryLite,
-  } = useCatalogue({ need: "full" });
-  const liteReady = catalogueStatus === "ready";
-  const allDestinations = cataloguePlaces as Destination[];
-
-  const compareDestinations = compareList
-    .map((id) => allDestinations.find((d) => d.id === id))
-    .filter((d): d is Destination => !!d);
+    status: comparedStatus,
+    places: compareDestinations,
+    error: compareError,
+    retry: retryCompare,
+  } = useComparedDestinations(compareList, locale);
 
   const compareTransportEstimates = compareDestinations.map((dest) =>
     compareOrigin.homeStationCoords && compareJourneyModes.length > 0
@@ -194,7 +185,7 @@ export default function Compare() {
       ? Math.min(...reliableCompareMinutes)
       : undefined;
 
-  if (liteError) {
+  if (compareError) {
     return (
       <div className="container mx-auto px-4 py-8">
         <h1 className="text-3xl font-bold tracking-tight mb-8">
@@ -202,7 +193,7 @@ export default function Compare() {
         </h1>
         <div
           role="alert"
-          data-lite-error
+          data-details-error
           className="flex flex-col items-center justify-center py-20 bg-red-50 dark:bg-red-950/30 rounded-2xl border border-red-200 dark:border-red-900/50 text-center px-4"
         >
           <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
@@ -211,12 +202,12 @@ export default function Compare() {
           <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">
             {t(
               "home.matchesErrorBody",
-              "The destination catalogue couldn't be loaded. Check your connection and try again.",
+              "The destination details couldn't be loaded. Check your connection and try again.",
             )}
           </p>
           <button
             type="button"
-            onClick={retryLite}
+            onClick={retryCompare}
             className="mt-4 rounded-xl bg-emerald-600 px-4 py-2 text-sm font-bold text-white hover:bg-emerald-700"
           >
             {t("ui.retry", "Retry")}
@@ -226,7 +217,7 @@ export default function Compare() {
     );
   }
 
-  if (!liteReady) {
+  if (comparedStatus !== "ready") {
     return (
       <div className="container mx-auto px-4 py-8">
         <h1 className="text-3xl font-bold tracking-tight mb-8">

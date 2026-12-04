@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import { useTripStore } from "@/shared/hooks/useTripStore";
-import { useCatalogue } from "@/shared/hooks/useCatalogue";
 import { Button } from "@/shared/components/ui/button";
 import { Badge } from "@/shared/components/ui/badge";
 import { WalkingIntensityBadge } from "./WalkingIntensityBadge";
@@ -17,6 +16,7 @@ import {
   formatPrefecture,
   localizePlaceLabel,
 } from "@/shared/utils/placeLabels";
+import { useComparedDestinations } from "../useComparedDestinations";
 
 interface CompareModalProps {
   isOpen: boolean;
@@ -28,19 +28,13 @@ export default function CompareModal({ isOpen, onClose }: CompareModalProps) {
   const { tripContext, hasExplicitTripContext } = useOptionalTripContext();
   const { t } = useTranslation();
   const { locale } = useLocale();
-  const { places: cataloguePlaces } = useCatalogue({
-    need: "full",
-    enabled: isOpen,
-  });
-  const allDestinations = cataloguePlaces;
+  const {
+    status,
+    places: compareDestinations,
+    retry,
+  } = useComparedDestinations(compareList.slice(0, 3), locale, isOpen);
 
   if (!isOpen) return null;
-
-  // Cap strictly at 3 destinations max
-  const compareDestinations = compareList
-    .slice(0, 3)
-    .map((id) => allDestinations.find((d) => d.id === id))
-    .filter((d): d is NonNullable<typeof d> => Boolean(d));
 
   // Best value helpers
   const getMin = (arr: number[]) => (arr.length > 0 ? Math.min(...arr) : 0);
@@ -126,7 +120,32 @@ export default function CompareModal({ isOpen, onClose }: CompareModalProps) {
 
         {/* Modal Body */}
         <div className="flex-1 overflow-y-auto p-4 sm:p-6 space-y-4">
-          {compareDestinations.length === 0 ? (
+          {status === "error" ? (
+            <div role="alert" className="py-16 text-center">
+              <p className="text-slate-600 dark:text-slate-300">
+                {t(
+                  "home.matchesErrorBody",
+                  "The destination details couldn't be loaded. Check your connection and try again.",
+                )}
+              </p>
+              <Button type="button" className="mt-4" onClick={retry}>
+                {t("ui.retry", "Retry")}
+              </Button>
+            </div>
+          ) : status === "loading" ? (
+            <div
+              aria-busy="true"
+              className="flex flex-col items-center justify-center py-16"
+            >
+              <div
+                aria-hidden="true"
+                className="h-10 w-10 animate-spin rounded-full border-4 border-emerald-500/30 border-t-emerald-500"
+              />
+              <p className="mt-4 text-slate-500 dark:text-slate-300">
+                {t("ui.loading", "Loading…")}
+              </p>
+            </div>
+          ) : compareDestinations.length === 0 ? (
             <div className="text-center py-16 bg-slate-50 dark:bg-slate-950/50 rounded-2xl border border-dashed border-slate-200 dark:border-slate-800">
               <Scale className="w-12 h-12 text-slate-300 dark:text-slate-700 mx-auto mb-3" />
               <p className="text-slate-700 dark:text-slate-300 font-bold text-base">

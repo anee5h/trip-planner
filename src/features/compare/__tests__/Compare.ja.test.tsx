@@ -4,19 +4,8 @@
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { MemoryRouter } from "react-router-dom";
-import {
-  beforeAll,
-  afterEach,
-  beforeEach,
-  describe,
-  it,
-  expect,
-  vi,
-} from "vitest";
-import {
-  loadLiteIndex,
-  loadDestinationsIndex,
-} from "@/shared/services/place/PlaceCatalog";
+import { afterEach, beforeEach, describe, it, expect, vi } from "vitest";
+import fullCatalogue from "@/shared/data/destinations-index.json";
 import Compare from "../Compare";
 import CompareModal from "../components/CompareModal";
 import {
@@ -114,15 +103,28 @@ vi.mock("react-i18next", () => ({
 
 let root: Root | undefined;
 let host: HTMLDivElement | undefined;
-
-// KAI-121: full catalogue is runtime-lazy; preload so
-// useFullCatalogue renders full data synchronously in tests.
-beforeAll(async () => {
-  await loadDestinationsIndex();
-  await loadLiteIndex();
-});
+let detailRequests: string[] = [];
 
 beforeEach(() => {
+  detailRequests = [];
+  vi.stubGlobal(
+    "fetch",
+    vi.fn((input: RequestInfo | URL) => {
+      const url = String(input);
+      detailRequests.push(url);
+      const match = url.match(/\/data\/destinations\/([^/?]+)\.json$/);
+      if (!match) {
+        return Promise.reject(new Error(`Unexpected data request: ${url}`));
+      }
+      const destination = fullCatalogue.find((place) => place.id === match[1]);
+      return Promise.resolve(
+        new Response(JSON.stringify(destination), {
+          status: destination ? 200 : 404,
+          headers: { "Content-Type": "application/json" },
+        }),
+      );
+    }),
+  );
   compareState.compareList = ["kyoto-city", "osaka-city"];
   compareState.toggleCompare.mockClear();
   compareState.clearCompare.mockClear();
@@ -136,6 +138,7 @@ beforeEach(() => {
 
 afterEach(() => {
   act(() => root?.unmount());
+  vi.unstubAllGlobals();
   host?.remove();
   root = undefined;
   host = undefined;
@@ -230,7 +233,7 @@ describe("Compare Page & Modal — Japanese Localization", () => {
           <Compare />
         </MemoryRouter>,
       );
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve, 0));
     });
 
     expect(
@@ -257,7 +260,7 @@ describe("Compare Page & Modal — Japanese Localization", () => {
           <Compare />
         </MemoryRouter>,
       );
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve, 0));
     });
 
     const text = host.textContent ?? "";
@@ -276,7 +279,7 @@ describe("Compare Page & Modal — Japanese Localization", () => {
           <Compare />
         </MemoryRouter>,
       );
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve, 0));
     });
 
     const text = host.textContent ?? "";
@@ -307,6 +310,10 @@ describe("Compare Page & Modal — Japanese Localization", () => {
     expect(text).toContain("比較情報なし");
     expect(text).not.toContain("130分（新幹線）");
     expect(text).not.toContain("(train)");
+    expect(detailRequests).toEqual([
+      "/data/destinations/kyoto-city.json",
+      "/data/destinations/osaka-city.json",
+    ]);
   });
 
   it("renders '比較情報なし' when destination travel time is unavailable", async () => {
@@ -322,7 +329,7 @@ describe("Compare Page & Modal — Japanese Localization", () => {
           <Compare />
         </MemoryRouter>,
       );
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve, 0));
     });
 
     const text = host.textContent ?? "";
@@ -341,7 +348,7 @@ describe("Compare Page & Modal — Japanese Localization", () => {
           <Compare />
         </MemoryRouter>,
       );
-      await Promise.resolve();
+      await new Promise((resolve) => setTimeout(resolve, 0));
     });
 
     const badges = Array.from(
@@ -373,6 +380,7 @@ describe("Compare Page & Modal — Japanese Localization", () => {
           <CompareModal isOpen={true} onClose={vi.fn()} />
         </MemoryRouter>,
       );
+      await new Promise((resolve) => setTimeout(resolve, 0));
     });
 
     const text = host.textContent ?? "";

@@ -149,6 +149,14 @@ Limits: reviewers that comment without review threads cannot be "resolved" (only
 
 Opt out per PR with the `no-auto-merge` or `needs-human` label; switch everything off with the repository variable `SLACK_AUTO_MERGE=false` or by deleting the workflow. Limits: a merge made with the workflow's `GITHUB_TOKEN` does not start push-triggered workflows on `main` (GitHub suppresses events from that token), and a PR whose branch is behind `main` waits until someone updates it (an update creates a new head that needs a new approval).
 
+### Keep PRs fresh
+
+[`keep-prs-fresh.yml`](../.github/workflows/keep-prs-fresh.yml) runs [`scripts/update-open-prs.mjs`](../scripts/update-open-prs.mjs) so open PRs do not stay "behind" after another PR merges (`main` requires branches to be up to date). It lists open PRs against `main` and skips drafts, forks, bot authors (Dependabot rebases itself) and PRs labelled `no-auto-update`. For each remaining PR that is behind `main`, it calls GitHub's update-branch API (a merge commit, never a force push), pinned to the head sha it just compared. A PR that conflicts gets the label `needs-rebase` and one comment asking `@codex` to merge `origin/main` by hand; the label is removed after the next successful update. Any other refusal (403, 404, head moved) is a warning and the run continues, so the job stays green. It never merges a PR and never checks out or runs PR code. Triggers: every push to `main`, an hourly sweep (merges made with a workflow's `GITHUB_TOKEN`, such as the Slack approved merge, start no push run, so those PRs wait for the sweep), and manual dispatch (dry run by default; inputs `dry_run` and `mode`).
+
+Configuration: secret `AUTOMERGE_TOKEN`, a fine-grained PAT (Contents, Pull requests and Issues read/write, Metadata read; Workflows read/write may be needed when `main` changes workflow files) used only for the update call, because a push made with `GITHUB_TOKEN` would not start the PR checks; unset = the job ends green with a warning and does nothing. `UPDATE_MODE` is `all` (every behind PR, 5 s apart) or `head` (only the next PR to merge: `priority:p0` < `p1` < `p2`, no label counts as `p1`, then the lowest KAI number from a `loop/KAI-<n>-...` branch, then the lowest PR number); manual runs take the `mode` input, other runs the repository variable `KEEP_FRESH_MODE` (default `all`). To stop: set the repository variable `KEEP_FRESH_ENABLED=false`, label a PR `no-auto-update`, or delete the secret or the workflow.
+
+Cost: every update is a new head commit, so it re-runs the whole PR check suite and invalidates any `slack-approved` stamp (the stamp names the old sha, so the PR needs a new Slack approval). With many open PRs, mode `all` re-runs every suite after each merge, most of them for PRs that will be behind again after the next merge; use mode `head` then.
+
 ## 5. Fast PR versus nightly, manual, and release validation
 
 `validate.yml` is intentionally conditional:
