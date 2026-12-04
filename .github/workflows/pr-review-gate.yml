@@ -1,4 +1,6 @@
 name: PR review gate
+# A wake re-check is titled with its token so the wake job can find and confirm it.
+run-name: ${{ inputs.wake_token && format('PR review gate wake {0}', inputs.wake_token) || 'PR review gate' }}
 
 # Posts ONE Slack message (summary, diff link, Approve/Feedback buttons) per
 # head commit once Devin and Claude reviews are resolved. With the secrets
@@ -26,7 +28,10 @@ on:
   workflow_dispatch:
     inputs:
       pr_number:
-        description: "Evaluate this PR first, then the other open PRs (empty = all open PRs)"
+        description: "Evaluate one PR (empty = sweep all open PRs)"
+        required: false
+      wake_token:
+        description: "Set only by the review-gate-wake job; leave empty"
         required: false
 
 permissions:
@@ -94,11 +99,13 @@ jobs:
 
   # The cron sweep is best effort (it fired once in 23 hours on this repo), so a PR
   # waiting on a silent reviewer was only re-checked by a manual dispatch. When the
-  # gate says "waiting for <reviewer>" with a timeout due within 40 minutes, sleep
-  # until just past it and dispatch the gate for that PR. A newer wait for the same
-  # PR replaces the sleeper. GATE_POLL_ENABLED=false turns this off. No checkout,
-  # no secrets: only the job token with actions: write (workflow_dispatch is the one
-  # event a GITHUB_TOKEN may start). Public repo, so the sleeping runner is free.
+  # gate says "waiting for <reviewer>" with a timeout due within 40 minutes, this job
+  # sleeps until just past it, dispatches the gate for that PR and confirms that
+  # run evaluated it: a queued re-check can be replaced by a newer event, so it
+  # dispatches again (max 3 tries, scripts/review-gate-wake.mjs). A newer wait for
+  # the same PR replaces the sleeper. GATE_POLL_ENABLED=false turns this off. No
+  # secrets: only the job token (workflow_dispatch is the one event a GITHUB_TOKEN
+  # may start). Public repo, so the sleeping runner is free.
   review-gate-wake:
     name: review-gate-wake
     needs: review-gate
@@ -106,19 +113,30 @@ jobs:
     # did compute must still get its re-run. Never after a cancel.
     if: ${{ !cancelled() && needs.review-gate.outputs.wake_seconds != '' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    # Up to 40 min sleep plus 3 tries of up to 8 min each.
+    timeout-minutes: 75
     permissions:
+      contents: read
       actions: write
     concurrency:
       group: review-gate-wake-${{ needs.review-gate.outputs.wake_pr }}
       cancel-in-progress: true
     steps:
+      - name: Checkout scripts only
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          sparse-checkout: scripts
+          sparse-checkout-cone-mode: true
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
       - name: Sleep until the review wait ends, then re-run the gate
         env:
-          GH_TOKEN: ${{ github.token }}
+          GITHUB_TOKEN: ${{ github.token }}
           WAKE_PR: ${{ needs.review-gate.outputs.wake_pr }}
           WAKE_SECONDS: ${{ needs.review-gate.outputs.wake_seconds }}
-        run: |
-          case "$WAKE_PR$WAKE_SECONDS" in *[!0-9]*) echo "::error::bad wake values"; exit 1 ;; esac
-          sleep "$WAKE_SECONDS"
-          gh workflow run pr-review-gate.yml --repo "$GITHUB_REPOSITORY" -f pr_number="$WAKE_PR"
+        run: node scripts/review-gate-wake.mjs

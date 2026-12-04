@@ -22,6 +22,11 @@ import {
   WAKE_MAX_MINUTES,
   wakePlan,
 } from "../review-gate.mjs";
+import {
+  MAX_ATTEMPTS,
+  RUN_WAIT_MINUTES,
+  runTitle,
+} from "../review-gate-wake.mjs";
 
 const HEAD = "a".repeat(40);
 const NEW = "c".repeat(40);
@@ -521,63 +526,37 @@ describe("runGate", () => {
       expect(w.calls).toHaveLength(0);
     }
   });
-  it("a run for another PR's event still evaluates a PR whose timeout passed (replaced wake re-check)", async () => {
-    const listed = (number, o = {}) => ({
+  it("a sweep where another PR fails still yields the wake for a waiting PR (the wake job runs after failure)", async () => {
+    const listed = (number) => ({
       number,
       state: "open",
       draft: false,
       base: { ref: "main" },
       user: { login: "anee5h" },
       labels: [],
-      ...o,
     });
-    // PR 12: Devin never reviewed, checks done 10:05, so the 30 min timeout passed at 10:35.
-    const w = makeWorld({
-      reviews: [],
-      open: [listed(12), listed(14)],
-      others: {
-        14: listed(14, { draft: true, head: { sha: "c".repeat(40) } }),
-      },
-    });
-    const { exitCode, results } = await go(w, {
-      readEvent: () => ({ workflow_run: { pull_requests: [{ number: 14 }] } }),
-    });
-    expect(exitCode).toBe(0);
-    expect(results.map((r) => r.number)).toEqual([14, 12]);
-    expect(results[1]).toMatchObject({
-      decision: "post",
-      reason: "reviewer timeout",
-      slack: "posted",
-    });
-    expect(slackCalls(w, "chat.postMessage")).toHaveLength(1);
-  });
-  it("a failing open-PR list still evaluates the event's PR and fails the run", async () => {
-    const w = makeWorld();
-    const base = w.fetchImpl;
-    w.fetchImpl = (input, init) =>
-      String(input).includes(`/repos/${REPO}/pulls?`)
-        ? Promise.resolve(new Response("{}", { status: 502 }))
-        : base(input, init);
-    const { exitCode, results, logs } = await go(w);
-    expect(exitCode).toBe(1);
-    expect(results[0]).toMatchObject({ number: 12, slack: "posted" });
-    expect(logs.join("\n")).toContain("review-gate open PR list");
-  });
-  it("a failed run still yields the wake for a waiting PR (the wake job runs after failure)", async () => {
-    const w = makeWorld({ reviews: [] });
-    const base = w.fetchImpl;
-    w.fetchImpl = (input, init) =>
-      String(input).includes(`/repos/${REPO}/pulls?`)
-        ? Promise.resolve(new Response("{}", { status: 502 }))
-        : base(input, init);
+    // PR 14 is listed but its fetch 404s; PR 12 waits for Devin until 10:35.
+    const w = makeWorld({ reviews: [], open: [listed(12), listed(14)] });
     const now = new Date("2026-12-03T10:20:00Z");
-    const { exitCode, results } = await go(w, { now });
+    const { exitCode, results } = await go(w, { now, readEvent: () => ({}) });
     expect(exitCode).toBe(1);
     expect(results[0]).toMatchObject({
+      number: 12,
       decision: "wait",
       deadline: "2026-12-03T10:35:00.000Z",
     });
     expect(wakePlan(results, { now })).toEqual({ pr: 12, seconds: 16 * 60 });
+  });
+  it("a dispatch for one PR evaluates only that PR", async () => {
+    const w = makeWorld({ open: [{ number: 14 }] });
+    const { results } = await go(w, {
+      env: { ...ENV, GITHUB_EVENT_NAME: "workflow_dispatch", PR_NUMBER: "12" },
+      readEvent: () => ({}),
+    });
+    expect(results.map((r) => r.number)).toEqual([12]);
+    expect(w.calls.some((c) => c.url.includes(`/repos/${REPO}/pulls?`))).toBe(
+      false,
+    );
   });
   it("a scheduled sweep evaluates only eligible open PRs", async () => {
     const w = makeWorld({
@@ -969,12 +948,13 @@ describe("workflow file", () => {
       }
     }
   });
-  it("wake job: no checkout, no secrets, only actions: write, bounded sleep, one sleeper per PR", () => {
+  it("wake job: default-branch scripts only, no secrets, actions: write, bounded, one sleeper per PR", () => {
     const wake = yml.slice(yml.indexOf("\n  review-gate-wake:"));
     expect(wake.length).toBeGreaterThan(50);
-    expect(wake).not.toContain("actions/checkout");
     expect(wake).not.toContain("secrets.");
-    expect(wake).toMatch(/permissions:\n {6}actions: write\n {4}concurrency:/);
+    expect(wake).toMatch(
+      /permissions:\n {6}contents: read\n {6}actions: write\n {4}concurrency:/,
+    );
     expect(wake).toContain(
       "group: review-gate-wake-${{ needs.review-gate.outputs.wake_pr }}",
     );
@@ -982,15 +962,19 @@ describe("workflow file", () => {
     expect(wake).toContain(
       "if: ${{ !cancelled() && needs.review-gate.outputs.wake_seconds != '' }}",
     );
-    expect(wake).toContain("GH_TOKEN: ${{ github.token }}");
-    expect(wake).toContain('-f pr_number="$WAKE_PR"');
-    // Outputs go through env and a digits-only guard, never straight into the script.
-    expect(wake.split("run: |")[1]).not.toContain("${{");
-    expect(wake).toContain("*[!0-9]*");
+    expect(wake).toContain("GITHUB_TOKEN: ${{ github.token }}");
+    expect(wake).toContain("run: node scripts/review-gate-wake.mjs");
     const timeout = Number(wake.match(/timeout-minutes: (\d+)/)[1]);
-    expect(WAKE_MAX_MINUTES * 60 + 60).toBeLessThan(timeout * 60);
+    expect(
+      WAKE_MAX_MINUTES * 60 + MAX_ATTEMPTS * RUN_WAIT_MINUTES * 60,
+    ).toBeLessThan(timeout * 60);
     expect(yml).toContain("GATE_POLL_ENABLED: ${{ vars.GATE_POLL_ENABLED }}");
     expect(yml).toContain("id: gate");
+    // The wake run is found by the title its token gives it.
+    expect(yml).toContain(
+      "run-name: ${{ inputs.wake_token && format('PR review gate wake {0}', inputs.wake_token) || 'PR review gate' }}",
+    );
+    expect(runTitle("5-1")).toBe("PR review gate wake 5-1");
   });
   it("passes actionlint when it is installed", () => {
     const r = spawnSync(
