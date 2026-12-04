@@ -38,3 +38,5 @@ Run these in order and do the FIRST that applies:
 3. Nothing eligible: report "queue empty or all blocked" with skipped tickets and why.
 
 Report (short): action (close-out / merge-main / fix round N / new ticket / waiting / paused / empty), ticket and PR links, verify table result, threads fixed or left open, ledger candidates seen twice, queued PRs, what the loop is waiting on, anything needing Aneesh. No secrets, no long logs.
+
+<!-- loop auto-merge end-to-end test, safe to delete -->
