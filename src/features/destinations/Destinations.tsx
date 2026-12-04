@@ -194,7 +194,7 @@ export default function Destinations() {
     (budgetTier !== "any" && budgetTier !== "luxury");
   const summaryCatalogue = useCatalogue({
     need: "summary",
-    enabled: !needsFullCatalogue,
+    enabled: true,
   });
   const fullCatalogue = useCatalogue({
     need: "full",
