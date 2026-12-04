@@ -61,6 +61,7 @@ const WEIGHTS = {
   "kai-420-home-preferences-cleanup": 20, // homepage preference-action removal (EN/JA responsive)
   "kai-332-analytics-consent": 20, // first-visit consent and banner accessibility
   "kai-419-glass-nav": 40, // floating glass nav geometry, contrast, fallbacks (mobile)
+  "kai-360-image-fallback": 10, // estimate: one test, 2.3s locally
   "kai-64-pwa": 0, // skips without PWA_E2E=1 (owned by the PWA job)
   "kai-64-upgrade": 0, // same
   "kai-379-chunk-load-recovery": 0, // production-preview recovery check
@@ -74,6 +75,7 @@ const BINS = {
     "kai-68-seo",
     "kai-307-destination-release-smoke",
     "kai-419-glass-nav",
+    "kai-360-image-fallback",
   ],
   3: [
     "kai-63-bus-eligibility",
