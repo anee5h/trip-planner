@@ -389,17 +389,24 @@ export async function runGate({
   }
 
   const payload = env.GITHUB_EVENT_PATH ? readEvent() : {};
-  let numbers = prNumbersFromEvent(
-    env.GITHUB_EVENT_NAME,
-    payload,
-    env.PR_NUMBER,
-  );
-  if (!numbers) {
-    const open = await paginate(`/repos/${repo}/pulls?state=open`);
-    numbers = open.filter((p) => !skipReason(p, config)).map((p) => p.number);
-  }
+  const targets =
+    prNumbersFromEvent(env.GITHUB_EVENT_NAME, payload, env.PR_NUMBER) ?? [];
   const results = [];
   let exitCode = 0;
+  // Every run also sweeps the other open PRs: a queued run (e.g. a wake re-check)
+  // can be replaced in the concurrency queue by another PR's event, and the
+  // replacement must still pick up the PR whose timeout passed. Targets go first.
+  let numbers = targets;
+  try {
+    const open = await paginate(`/repos/${repo}/pulls?state=open`);
+    const others = open
+      .filter((p) => !skipReason(p, config) && !targets.includes(p.number))
+      .map((p) => p.number);
+    numbers = [...targets, ...others];
+  } catch (e) {
+    exitCode = 1;
+    log(`::error::review-gate open PR list: ${e.message}`);
+  }
   for (const n of numbers) {
     try {
       results.push(await processPr(n));

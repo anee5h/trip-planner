@@ -297,6 +297,9 @@ function makeWorld(over = {}) {
       return json(w.open);
     if (method === "GET" && path === `/repos/${REPO}/pulls/12`)
       return json(w.pr);
+    const other = path.match(/\/pulls\/(\d+)$/);
+    if (method === "GET" && other && w.others?.[other[1]])
+      return json(w.others[other[1]]);
     if (path === `/repos/${REPO}/issues/12/comments`) {
       if (method === "POST") {
         const c = {
@@ -517,6 +520,48 @@ describe("runGate", () => {
       expect(logs[0]).toContain("::notice");
       expect(w.calls).toHaveLength(0);
     }
+  });
+  it("a run for another PR's event still evaluates a PR whose timeout passed (replaced wake re-check)", async () => {
+    const listed = (number, o = {}) => ({
+      number,
+      state: "open",
+      draft: false,
+      base: { ref: "main" },
+      user: { login: "anee5h" },
+      labels: [],
+      ...o,
+    });
+    // PR 12: Devin never reviewed, checks done 10:05, so the 30 min timeout passed at 10:35.
+    const w = makeWorld({
+      reviews: [],
+      open: [listed(12), listed(14)],
+      others: {
+        14: listed(14, { draft: true, head: { sha: "c".repeat(40) } }),
+      },
+    });
+    const { exitCode, results } = await go(w, {
+      readEvent: () => ({ workflow_run: { pull_requests: [{ number: 14 }] } }),
+    });
+    expect(exitCode).toBe(0);
+    expect(results.map((r) => r.number)).toEqual([14, 12]);
+    expect(results[1]).toMatchObject({
+      decision: "post",
+      reason: "reviewer timeout",
+      slack: "posted",
+    });
+    expect(slackCalls(w, "chat.postMessage")).toHaveLength(1);
+  });
+  it("a failing open-PR list still evaluates the event's PR and fails the run", async () => {
+    const w = makeWorld();
+    const base = w.fetchImpl;
+    w.fetchImpl = (input, init) =>
+      String(input).includes(`/repos/${REPO}/pulls?`)
+        ? Promise.resolve(new Response("{}", { status: 502 }))
+        : base(input, init);
+    const { exitCode, results, logs } = await go(w);
+    expect(exitCode).toBe(1);
+    expect(results[0]).toMatchObject({ number: 12, slack: "posted" });
+    expect(logs.join("\n")).toContain("review-gate open PR list");
   });
   it("a scheduled sweep evaluates only eligible open PRs", async () => {
     const w = makeWorld({
