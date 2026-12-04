@@ -9,7 +9,8 @@ name: Loop auto-merge
 # variable LOOP_ENABLED is `true` AND the secret AUTOMERGE_TOKEN is set.
 # Stop: set LOOP_ENABLED=false (or delete this workflow). Always runs the default
 # branch's workflow and scripts, never PR code (it holds AUTOMERGE_TOKEN).
-# Reviews and review threads do not start a run (they would run the PR's own
+# Every run evaluates every open loop PR (the event only starts it), one run at a
+# time. Reviews and review threads do not start a run (they would run the PR's own
 # workflow copy): the 10 minute sweep picks them up. See docs/testing-strategy.md.
 
 on:
@@ -37,7 +38,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     concurrency:
-      group: loop-automerge-${{ inputs.pr_number || github.event.pull_request.number || 'sweep' }}
+      group: loop-automerge
       cancel-in-progress: false
     steps:
       - name: Checkout scripts only

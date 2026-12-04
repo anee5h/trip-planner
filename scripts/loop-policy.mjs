@@ -122,6 +122,10 @@ export function decideMerge({
       ? disable("needs-human label", "disabled-needs-human")
       : wait("needs-human label");
 
+  // Soft paths turn P2 into "approval required".
+  const p = priorityOf(labels);
+  const priority = p === "p2" && soft.length ? "p1" : p;
+
   if (autoMergeOn) {
     if (enabledSha !== sha)
       return disable(
@@ -131,6 +135,12 @@ export function decideMerge({
     if (!clear) return disable(`reviews no longer clear: ${clearReason}`);
     if (queueHead && queueHead.number !== pr.number)
       return disable(`not queue head: PR #${queueHead.number} goes first`);
+    // A promotion from P2 (or a stale approval) after arming must not stay armed.
+    if (!approved && priority !== "p2")
+      return disable(
+        `Slack approval required (${priority})`,
+        "disabled-approval",
+      );
     return wait("auto-merge already enabled");
   }
 
@@ -140,18 +150,21 @@ export function decideMerge({
       `not queue head: PR #${queueHead.number} goes first (priority, then KAI number)`,
     );
 
-  // Soft paths turn P2 into "approval required".
-  const p = priorityOf(labels);
-  const priority = p === "p2" && soft.length ? "p1" : p;
   if (!approved) {
     if (priority !== "p2")
       return wait(
         `Slack approval required (${priority}${p === "p2" ? `, touches ${soft[0]}` : ""})`,
         `needs-approval:${sha}`,
       );
-    const merged = stats.p2MergedToday ?? 0;
-    if (merged >= cfg.dailyCap)
-      return wait(`P2 daily cap reached (${merged}/${cfg.dailyCap})`, "cap");
+    // Unknown is not zero: a missing count blocks like a reached cap.
+    const merged = stats.p2MergedToday;
+    if (!Number.isInteger(merged) || merged >= cfg.dailyCap)
+      return wait(
+        Number.isInteger(merged)
+          ? `P2 daily cap reached (${merged}/${cfg.dailyCap})`
+          : "P2 merged count unavailable",
+        "cap",
+      );
   }
   return { action: "enable", reason: "ready", sha };
 }

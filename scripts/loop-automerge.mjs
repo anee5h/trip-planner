@@ -3,14 +3,16 @@
  * Guarded auto-merge for loop PRs (loop/KAI-* branches labelled `loop`).
  * Order per run: classify and hold, then reviewsClear (the review gate's own
  * rules), then decide and act. The only merge-related call is "enable
- * auto-merge pinned to the head sha" (and disable); GitHub itself merges when the
- * required checks pass. This script never calls a merge endpoint. Needs
+ * auto-merge pinned to the head sha" (GraphQL enablePullRequestAutoMerge, which
+ * GitHub refuses for a PR that is already mergeable instead of merging it) and
+ * disable; GitHub itself merges when the required checks pass. This script never
+ * calls a merge endpoint. Needs
  * AUTOMERGE_TOKEN (a PAT, so the merge's push-to-main workflows run) and
  * LOOP_ENABLED=true; otherwise it is a visible but green no-op.
  * See docs/testing-strategy.md ("Loop auto-merge").
  */
 import { execFile } from "node:child_process";
-import { appendFileSync, readFileSync } from "node:fs";
+import { appendFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import { promisify } from "node:util";
 import {
@@ -19,12 +21,7 @@ import {
   reviewsClear,
 } from "./review-gate-logic.mjs";
 import { buildLoopMessage } from "./review-gate-message.mjs";
-import {
-  githubClient,
-  loadPrData,
-  prNumbersFromEvent,
-  slackClient,
-} from "./review-gate.mjs";
+import { githubClient, loadPrData, slackClient } from "./review-gate.mjs";
 import {
   classifyFiles,
   dataReason,
@@ -38,6 +35,8 @@ const marker = (key) => `<!-- loop-automerge:${key} -->`;
 const enabledMarker = (sha) => `<!-- loop-automerge-enabled:${sha} -->`;
 const ENABLED_RE = /<!-- loop-automerge-enabled:([0-9a-f]{40}) -->/;
 const run = promisify(execFile);
+const ENABLE_MUTATION =
+  "mutation($id:ID!,$sha:GitObjectID!){enablePullRequestAutoMerge(input:{pullRequestId:$id,mergeMethod:SQUASH,expectedHeadOid:$sha}){pullRequest{number}}}";
 
 /** Default gh CLI runner. Token only via env, never on the command line or in logs. */
 async function ghCli(args, token) {
@@ -65,7 +64,6 @@ export async function runLoopAutomerge({
   fetchImpl = fetch,
   log = (m) => console.log(m),
   now = new Date(),
-  readEvent = () => JSON.parse(readFileSync(env.GITHUB_EVENT_PATH, "utf8")),
   runGh = ghCli,
 }) {
   if (!env.AUTOMERGE_TOKEN?.trim()) {
@@ -77,10 +75,9 @@ export async function runLoopAutomerge({
   const enabled = env.LOOP_ENABLED?.trim().toLowerCase() === "true";
   const repo = env.GITHUB_REPOSITORY;
   const config = buildConfig(env);
-  const cap =
-    Number.isInteger(+env.LOOP_DAILY_CAP) && +env.LOOP_DAILY_CAP >= 0
-      ? +env.LOOP_DAILY_CAP
-      : 3;
+  // An unset repository variable arrives as "": that is the default, not 0.
+  const rawCap = env.LOOP_DAILY_CAP?.trim();
+  const cap = rawCap && Number.isInteger(+rawCap) && +rawCap >= 0 ? +rawCap : 3;
   const loopConfig = { dailyCap: cap, author: config.approverLogin };
   const client = githubClient({
     env,
@@ -105,9 +102,11 @@ export async function runLoopAutomerge({
     if (p2Merged !== undefined) return p2Merged;
     try {
       const q = `repo:${repo} is:pr is:merged label:loop label:priority:p2 merged:>=${now.toISOString().slice(0, 10)}`;
-      p2Merged = (
-        await gh(`/search/issues?q=${encodeURIComponent(q)}&per_page=1`)
-      ).total_count;
+      const { total_count } = await gh(
+        `/search/issues?q=${encodeURIComponent(q)}&per_page=1`,
+      );
+      if (!Number.isInteger(total_count)) throw new Error("no total_count");
+      p2Merged = total_count;
     } catch (e) {
       log(
         `::warning::loop-automerge: merged count unavailable (${e.message}); treating the P2 cap as reached`,
@@ -117,9 +116,8 @@ export async function runLoopAutomerge({
     return p2Merged;
   };
 
-  const open = (
-    await paginate(`/repos/${repo}/pulls?state=open&base=main`)
-  ).filter(isLoopPr);
+  const openAll = await paginate(`/repos/${repo}/pulls?state=open&base=main`);
+  const open = openAll.filter(isLoopPr);
   // Classify and hold first, for every loop PR: a PR that needs a human merge must not be the queue head.
   const filesOf = new Map();
   for (const pr of open)
@@ -159,6 +157,10 @@ export async function runLoopAutomerge({
         .map((c) => ENABLED_RE.exec(c.body ?? "")?.[1])
         .filter(Boolean)
         .at(-1) ?? null;
+    // The label alone does not pin a sha: the approver's stamp for THIS head does.
+    const approved =
+      labels.includes("slack-approved") &&
+      hasApprovalStamp(data.issueComments, head, config.approverLogin);
     const d = decideMerge({
       pr,
       labels,
@@ -166,14 +168,13 @@ export async function runLoopAutomerge({
       enabled,
       clear: rc.clear,
       clearReason: rc.reason,
-      approved:
-        labels.includes("slack-approved") &&
-        hasApprovalStamp(data.issueComments, head, config.approverLogin),
+      approved,
       autoMergeOn: !!pr.auto_merge,
       enabledSha,
       queueHead,
       config: loopConfig,
-      stats: enabled && !pr.auto_merge ? await maybeStats(labels) : {},
+      stats:
+        enabled && !pr.auto_merge ? await maybeStats(labels, approved) : {},
     });
     log(`loop-automerge: PR #${number} ${d.action} (${d.reason})`);
 
@@ -216,20 +217,27 @@ export async function runLoopAutomerge({
     } else if (d.action === "wait") {
       if (d.key) await comment(d.reason, d.key);
     } else if (d.action === "enable") {
+      // Enable-only: GitHub refuses a PR that is already mergeable instead of merging it
+      // (`gh pr merge --auto` would merge a clean PR at once, before Hold could be used).
       const r = await runGh(
         [
-          "pr",
-          "merge",
-          String(number),
-          "-R",
-          repo,
-          "--auto",
-          "--squash",
-          "--match-head-commit",
-          d.sha,
+          "api",
+          "graphql",
+          "-f",
+          `query=${ENABLE_MUTATION}`,
+          "-f",
+          `id=${pr.node_id}`,
+          "-f",
+          `sha=${d.sha}`,
         ],
         env.AUTOMERGE_TOKEN,
       );
+      if (!r.ok && /clean status/i.test(r.error)) {
+        const reason =
+          "already mergeable, so GitHub cannot enable auto-merge: merge it by hand";
+        await comment(reason, `clean:${head}`);
+        return { number, action: "wait", reason };
+      }
       if (!r.ok) throw new Error(`enable auto-merge failed: ${r.error}`);
       await gh(`/repos/${repo}/issues/${number}/comments`, {
         method: "POST",
@@ -252,9 +260,9 @@ export async function runLoopAutomerge({
     }
     return { number, action: d.action, reason: d.reason };
   }
-  // Only P2 PRs that are not approved are subject to the cap, so only they need the search call.
-  const maybeStats = async (labels) =>
-    priorityOf(labels) === "p2" && !labels.includes("slack-approved")
+  // Only P2 PRs without a valid approval are subject to the cap, so only they need the search call.
+  const maybeStats = async (labels, approved) =>
+    priorityOf(labels) === "p2" && !approved
       ? { p2MergedToday: await p2MergedToday() }
       : {};
 
@@ -263,12 +271,45 @@ export async function runLoopAutomerge({
     log("::error::loop-automerge: PR_NUMBER must be a positive integer.");
     return { exitCode: 1, results: [] };
   }
-  const payload = env.GITHUB_EVENT_PATH ? readEvent() : {};
-  const numbers =
-    prNumbersFromEvent(env.GITHUB_EVENT_NAME, payload, typed) ??
-    open.map((p) => p.number);
   const results = [];
   let exitCode = 0;
+  // A PR that stopped being a loop PR (label removed, made a draft) keeps its auto-merge
+  // armed on GitHub's side: turn it off. Only loop/KAI-* branches by the approver are touched.
+  for (const pr of openAll.filter(
+    (p) =>
+      p.auto_merge &&
+      !isLoopPr(p) &&
+      (p.head?.ref ?? "").startsWith("loop/KAI-") &&
+      (p.user?.login ?? "").toLowerCase() ===
+        config.approverLogin.toLowerCase(),
+  )) {
+    try {
+      const r = await runGh(
+        ["pr", "merge", String(pr.number), "-R", repo, "--disable-auto"],
+        env.AUTOMERGE_TOKEN,
+      );
+      if (!r.ok) throw new Error(`disable auto-merge failed: ${r.error}`);
+      results.push({
+        number: pr.number,
+        action: "disable",
+        reason: "no longer a loop PR",
+      });
+    } catch (e) {
+      exitCode = 1;
+      log(`::error::loop-automerge PR #${pr.number}: ${e.message}`);
+    }
+  }
+  // Every open loop PR is evaluated on every run, whatever started it: a queue change
+  // (a P0 arrives, a label moves) must reach the PR that was displaced, not just the one
+  // the event names. Armed PRs first, so a displaced PR is disarmed before the head is.
+  const numbers = typed
+    ? [Number(typed)]
+    : [
+        ...new Set([
+          ...open.filter((p) => p.auto_merge).map((p) => p.number),
+          ...open.map((p) => p.number),
+        ]),
+      ];
   for (const n of numbers) {
     try {
       results.push(await processPr(n));

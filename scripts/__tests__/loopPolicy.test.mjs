@@ -274,7 +274,25 @@ describe("decideMerge", () => {
       ).toBe("enable");
     });
     it("an unknown merged count never counts as zero for the cap", () => {
-      expect(decide({ stats: { p2MergedToday: 3 } }).action).toBe("wait");
+      for (const stats of [
+        {},
+        { p2MergedToday: undefined },
+        { p2MergedToday: NaN },
+      ])
+        expect(decide({ stats })).toMatchObject({ action: "wait", key: "cap" });
+    });
+    it("auto-merge on for a PR promoted to P1 loses it unless approved for this sha", () => {
+      const on = { autoMergeOn: true, enabledSha: SHA };
+      expect(decide({ ...on, labels: ["loop", "priority:p1"] })).toMatchObject({
+        action: "disable",
+        key: `disabled-approval:${SHA}`,
+      });
+      expect(
+        decide({ ...on, labels: ["loop", "priority:p1"], approved: true })
+          .action,
+      ).toBe("wait");
+      expect(decide({ ...on, labels: ["loop"] }).action).toBe("disable");
+      expect(decide(on).action).toBe("wait");
     });
   });
 

@@ -21,6 +21,7 @@ const ENV = {
 
 const pull = (number, o = {}) => ({
   number,
+  node_id: `PR_node_${number}`,
   title: `feat(ux): thing ${number}`,
   state: "open",
   draft: false,
@@ -38,7 +39,7 @@ const pull = (number, o = {}) => ({
 const lab = (...names) => names.map((name) => ({ name }));
 
 /** A fake GitHub + Slack. prs: [{ pr, files, comments }] */
-function world(prs, { search = 0, runGhFails = false } = {}) {
+function world(prs, { search = 0, runGhFails = false, ghError = "boom" } = {}) {
   const calls = [];
   const ghCalls = [];
   const by = new Map(prs.map((p) => [p.pr.number, p]));
@@ -114,7 +115,7 @@ function world(prs, { search = 0, runGhFails = false } = {}) {
   };
   const runGh = async (args, token) => {
     ghCalls.push({ args, token });
-    return runGhFails ? { ok: false, error: "boom" } : { ok: true };
+    return runGhFails ? { ok: false, error: ghError } : { ok: true };
   };
   return { fetchImpl, runGh, calls, ghCalls };
 }
@@ -170,22 +171,16 @@ describe("runLoopAutomerge", () => {
     const w = world([{ pr: pull(1), files: ["src/a.ts"] }]);
     const r = await go(w);
     expect(r.results[0]).toMatchObject({ number: 1, action: "enable" });
-    expect(w.ghCalls).toEqual([
-      {
-        args: [
-          "pr",
-          "merge",
-          "1",
-          "-R",
-          REPO,
-          "--auto",
-          "--squash",
-          "--match-head-commit",
-          SHA,
-        ],
-        token: ENV.AUTOMERGE_TOKEN,
-      },
-    ]);
+    expect(w.ghCalls).toHaveLength(1);
+    const [{ args, token }] = w.ghCalls;
+    expect(token).toBe(ENV.AUTOMERGE_TOKEN);
+    expect(args.slice(0, 2)).toEqual(["api", "graphql"]);
+    const query = args.find((x) => x.startsWith("query="));
+    expect(query).toContain("enablePullRequestAutoMerge");
+    expect(query).toContain("mergeMethod:SQUASH");
+    expect(query).toContain("expectedHeadOid:$sha");
+    expect(args).toContain("id=PR_node_1");
+    expect(args).toContain(`sha=${SHA}`);
     expect(posted(w).join()).toContain(
       `<!-- loop-automerge-enabled:${SHA} -->`,
     );
@@ -334,6 +329,145 @@ describe("runLoopAutomerge", () => {
     expect(w.logs.join()).not.toContain(ENV.AUTOMERGE_TOKEN);
   });
 
+  it("a PR that is already mergeable cannot be armed: reported once, nothing recorded or posted to Slack", async () => {
+    const w = world([{ pr: pull(1), files: ["src/a.ts"] }], {
+      runGhFails: true,
+      ghError: "GraphQL: Pull request Pull request is in clean status",
+    });
+    const r = await go(w);
+    expect(r.exitCode).toBe(0);
+    expect(r.results[0]).toMatchObject({ action: "wait" });
+    expect(r.results[0].reason).toContain("merge it by hand");
+    expect(posted(w).join()).toContain(`loop-automerge:clean:${SHA}`);
+    expect(posted(w).join()).not.toContain("loop-automerge-enabled");
+    expect(w.calls.filter((c) => c.url.includes("slack.com"))).toHaveLength(0);
+  });
+
+  it.each(["", "  "])(
+    "an unset LOOP_DAILY_CAP (%j) is the default 3, not 0",
+    async (v) => {
+      const w = world([{ pr: pull(1), files: ["src/a.ts"] }], { search: 2 });
+      expect((await go(w, { LOOP_DAILY_CAP: v })).results[0].action).toBe(
+        "enable",
+      );
+      const w2 = world([{ pr: pull(1), files: ["src/a.ts"] }], { search: 3 });
+      expect((await go(w2, { LOOP_DAILY_CAP: v })).results[0].action).toBe(
+        "wait",
+      );
+    },
+  );
+
+  it("an event for a new P0 still disarms the displaced P2 that is armed", async () => {
+    const w = world([
+      {
+        pr: pull(2, { auto_merge: { merge_method: "squash" } }),
+        files: ["src/a.ts"],
+        comments: [
+          {
+            user: { login: "github-actions[bot]" },
+            body: `<!-- loop-automerge-enabled:${SHA} -->`,
+          },
+        ],
+      },
+      {
+        pr: pull(1, { labels: lab("loop", "priority:p0") }),
+        files: ["src/b.ts"],
+      },
+    ]);
+    const r = await go(w, {
+      GITHUB_EVENT_NAME: "pull_request_target",
+      PR_NUMBER: "",
+    });
+    expect(r.results.find((x) => x.number === 2).action).toBe("disable");
+    expect(w.ghCalls[0].args).toEqual([
+      "pr",
+      "merge",
+      "2",
+      "-R",
+      REPO,
+      "--disable-auto",
+    ]);
+  });
+
+  it("removing the loop label (or drafting) disarms an armed loop branch; other PRs are untouched", async () => {
+    const w = world([
+      {
+        pr: pull(1, {
+          labels: lab("priority:p2"),
+          auto_merge: { merge_method: "squash" },
+        }),
+        files: ["src/a.ts"],
+      },
+      {
+        pr: pull(2, {
+          labels: [],
+          auto_merge: { merge_method: "squash" },
+          head: { sha: SHA, ref: "feat/mine", repo: { full_name: REPO } },
+        }),
+        files: ["src/a.ts"],
+      },
+      {
+        pr: pull(3, { draft: true, auto_merge: { merge_method: "squash" } }),
+        files: ["src/a.ts"],
+      },
+    ]);
+    const r = await go(w);
+    expect(r.results.map((x) => [x.number, x.action])).toEqual([
+      [1, "disable"],
+      [3, "disable"],
+    ]);
+    expect(w.ghCalls.map((c) => c.args[2])).toEqual(["1", "3"]);
+  });
+
+  it("a stale approval (stamp for another sha) does not skip the daily cap", async () => {
+    const w = world(
+      [
+        {
+          pr: pull(1, { labels: lab("loop", "priority:p2", "slack-approved") }),
+          files: ["src/a.ts"],
+          comments: [
+            {
+              user: { login: "anee5h" },
+              body: `Approved from Slack at ${OLD}`,
+            },
+          ],
+        },
+      ],
+      { search: 3 },
+    );
+    expect((await go(w)).results[0]).toMatchObject({
+      action: "wait",
+      reason: "P2 daily cap reached (3/3)",
+    });
+  });
+
+  it("a valid approval for this sha bypasses the cap without a count lookup", async () => {
+    const w = world(
+      [
+        {
+          pr: pull(1, { labels: lab("loop", "priority:p2", "slack-approved") }),
+          files: ["src/a.ts"],
+          comments: [
+            {
+              user: { login: "anee5h" },
+              body: `Approved from Slack at ${SHA}`,
+            },
+          ],
+        },
+      ],
+      { search: 99 },
+    );
+    expect((await go(w)).results[0].action).toBe("enable");
+    expect(w.calls.some((c) => c.url.includes("/search/issues"))).toBe(false);
+  });
+
+  it("a failed merged-count lookup counts as the cap", async () => {
+    const w = world([{ pr: pull(1), files: ["src/a.ts"] }], {
+      search: null,
+    });
+    expect((await go(w)).results[0]).toMatchObject({ action: "wait" });
+  });
+
   it("a typed PR number must be a positive integer", async () => {
     const w = world([]);
     expect((await go(w, { PR_NUMBER: "1x" })).exitCode).toBe(1);
@@ -357,10 +491,11 @@ describe("loop-automerge.mjs source", () => {
     expect(src).not.toMatch(/\/pulls\/[^"'`\s]*\/merge/);
     expect(src).not.toMatch(/method:\s*["']PUT["']/);
     expect(src).not.toMatch(/mergePullRequest|merge_method/);
-    // The only merge command is gh's auto-merge enable/disable.
-    expect(src).toContain('"--auto"');
+    // Enable-only: gh's `pr merge --auto` merges a clean PR at once, so it is not used.
+    expect(src).toContain("enablePullRequestAutoMerge");
+    expect(src).toContain("expectedHeadOid");
+    expect(src).not.toMatch(/"--auto"|"--squash"|"--admin"/);
     expect(src).toContain('"--disable-auto"');
-    expect(src).not.toMatch(/"--admin"/);
   });
   it("passes the token through the environment only", () => {
     expect(src).toContain("GH_TOKEN: token");
@@ -396,13 +531,11 @@ describe("loop-automerge.yml", () => {
     );
     expect((yml.match(/actions\/checkout@/g) ?? []).length).toBe(1);
   });
-  it("has the least permissions, a non-cancelling concurrency group and secrets only under env", () => {
+  it("has the least permissions, one non-cancelling concurrency group and secrets only under env", () => {
     expect(yml).toMatch(
       /permissions:\n {2}contents: read\n {2}pull-requests: write\n {2}issues: write\n {2}checks: read\n/,
     );
-    expect(yml).toMatch(
-      /group: loop-automerge-.*\n {6}cancel-in-progress: false/,
-    );
+    expect(yml).toMatch(/group: loop-automerge\n {6}cancel-in-progress: false/);
     for (const l of yml.split("\n").filter((x) => x.includes("secrets.")))
       expect(l).toMatch(/^ {10}[A-Z_]+: \$\{\{ secrets\.[A-Z_]+ \}\}$/);
     expect(yml).not.toMatch(/set -x/);
