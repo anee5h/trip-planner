@@ -547,6 +547,46 @@ describe("runGate", () => {
     });
     expect(wakePlan(results, { now })).toEqual({ pr: 12, seconds: 16 * 60 });
   });
+  it("a wake re-check sweeps all open PRs and schedules the next waiting one (two waits, first wake, successor)", async () => {
+    const listed = (number, o = {}) => ({
+      number,
+      state: "open",
+      draft: false,
+      base: { ref: "main" },
+      user: { login: "anee5h" },
+      labels: [],
+      ...o,
+    });
+    // PR 12 timed out (Devin silent since checks finished 10:05); PR 14 is listed too.
+    const w = makeWorld({
+      reviews: [],
+      open: [listed(12), listed(14)],
+      others: { 14: listed(14, { draft: true }) },
+    });
+    const { results } = await go(w, {
+      env: {
+        ...ENV,
+        GITHUB_EVENT_NAME: "workflow_dispatch",
+        PR_NUMBER: "12",
+        WAKE_TOKEN: "77-1",
+      },
+      readEvent: () => ({}),
+    });
+    expect(results.map((r) => r.number)).toEqual([12, 14]);
+    expect(results[0]).toMatchObject({
+      decision: "post",
+      reason: "reviewer timeout",
+    });
+    // Successor: with 12 posted and 14 still waiting, the next wake is for 14.
+    const succ = wakePlan(
+      [
+        results[0],
+        { number: 14, decision: "wait", deadline: "2026-12-03T10:50:00Z" },
+      ],
+      { now: NOW },
+    );
+    expect(succ).toEqual({ pr: 14, seconds: 10 * 60 + 60 });
+  });
   it("a dispatch for one PR evaluates only that PR", async () => {
     const w = makeWorld({ open: [{ number: 14 }] });
     const { results } = await go(w, {
@@ -970,6 +1010,7 @@ describe("workflow file", () => {
     ).toBeLessThan(timeout * 60);
     expect(yml).toContain("GATE_POLL_ENABLED: ${{ vars.GATE_POLL_ENABLED }}");
     expect(yml).toContain("id: gate");
+    expect(yml).toContain("WAKE_TOKEN: ${{ inputs.wake_token }}");
     // The wake run is found by the title its token gives it.
     expect(yml).toContain(
       "run-name: ${{ inputs.wake_token && format('PR review gate wake {0}', inputs.wake_token) || 'PR review gate' }}",

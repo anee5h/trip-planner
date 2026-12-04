@@ -389,11 +389,12 @@ export async function runGate({
   }
 
   const payload = env.GITHUB_EVENT_PATH ? readEvent() : {};
-  let numbers = prNumbersFromEvent(
-    env.GITHUB_EVENT_NAME,
-    payload,
-    env.PR_NUMBER,
-  );
+  // A wake re-check (token-bearing dispatch) sweeps every open PR, so it also
+  // posts other expired waits and its wakePlan schedules the next deadline.
+  // A manual dispatch with a PR number stays scoped to that PR.
+  let numbers = env.WAKE_TOKEN?.trim()
+    ? null
+    : prNumbersFromEvent(env.GITHUB_EVENT_NAME, payload, env.PR_NUMBER);
   if (!numbers) {
     const open = await paginate(`/repos/${repo}/pulls?state=open`);
     numbers = open.filter((p) => !skipReason(p, config)).map((p) => p.number);

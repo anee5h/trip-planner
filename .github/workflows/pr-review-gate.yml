@@ -95,6 +95,7 @@ jobs:
           SLACK_APPROVER_LOGIN: ${{ vars.SLACK_APPROVER_LOGIN }}
           GATE_POLL_ENABLED: ${{ vars.GATE_POLL_ENABLED }}
           PR_NUMBER: ${{ inputs.pr_number }}
+          WAKE_TOKEN: ${{ inputs.wake_token }}
         run: node scripts/review-gate.mjs
 
   # The cron sweep is best effort (it fired once in 23 hours on this repo), so a PR
