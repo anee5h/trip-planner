@@ -38,6 +38,7 @@ describe("selectSteps", () => {
     expect(names(selectSteps(["--full"]))).toEqual(full);
     expect(full.filter((n) => legacy.includes(n))).toEqual(legacy);
     expect(full).toContain("check:unknown-not-zero");
+    expect(full).toContain("check:workflow-safety");
   });
 
   it("quick runs static checks plus only tests related to changed source files", () => {
