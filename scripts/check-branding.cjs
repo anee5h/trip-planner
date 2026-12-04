@@ -27,6 +27,8 @@ const historicalCatalogDirectories = new Set([
 ]);
 const legacyBrand = /tabimap/gi;
 const preservedIdentifiers = new Set([
+  // Cloudflare Pages project hostname (tabimap-cld.pages.dev), still live; renaming needs a new Pages project.
+  "tabimap-cld",
   "tabimap-qa-image-overrides",
   "tabimap-qa-website-overrides",
   "tabimap-showcase-badges",
