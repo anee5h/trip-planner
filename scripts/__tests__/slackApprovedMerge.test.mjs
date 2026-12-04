@@ -33,6 +33,13 @@ describe("evaluateMerge", () => {
   it("merges an approved, clean PR", () => {
     expect(ev()).toEqual({ decision: "merge", reason: "approved and clean" });
   });
+  it("never merges a loop PR: loop-automerge is the only merger for those", () => {
+    expect(
+      ev({
+        pr: pr({ labels: [{ name: "slack-approved" }, { name: "loop" }] }),
+      }),
+    ).toEqual({ decision: "skip", reason: "opted out by label" });
+  });
   it("needs the label", () => {
     expect(ev({ pr: pr({ labels: [] }) }).decision).toBe("skip");
   });

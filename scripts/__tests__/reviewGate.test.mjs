@@ -924,7 +924,6 @@ describe("workflow file", () => {
   it("has the required triggers, permissions and concurrency", () => {
     for (const t of [
       "pull_request_target:",
-      "pull_request_review:",
       "check_suite:",
       "workflow_run:",
       "schedule:",
@@ -934,6 +933,8 @@ describe("workflow file", () => {
     // pull_request_review_thread is rejected by GitHub as a workflow trigger (verified on PR #550).
     expect(yml).not.toMatch(/^ {2}pull_request_review_thread:/m);
     expect(yml).not.toMatch(/^ {2}pull_request:/m);
+    // These run the PR's own workflow copy; the sweep covers reviews and threads.
+    expect(yml).not.toMatch(/^ {2}pull_request_review:/m);
     expect(yml).toContain(
       "types: [opened, ready_for_review, synchronize, labeled, unlabeled, reopened]",
     );
@@ -1075,5 +1076,38 @@ describe("wakePlan", () => {
       ),
     ).toBeNull();
     expect(wakePlan([], { now })).toBeNull();
+  });
+});
+
+describe("loop PRs", () => {
+  const loopPr = (extra = []) =>
+    pull({
+      labels: [{ name: "loop" }, ...extra.map((name) => ({ name }))],
+      head: { sha: HEAD, ref: "loop/KAI-1-x" },
+    });
+  const run = (w, env = {}) =>
+    go(w, { env: { ...ENV, LOOP_ENABLED: "true", ...env } });
+
+  it("no Slack Approve message for a P2 the loop auto-merges", async () => {
+    const w = makeWorld({ pr: loopPr(["priority:p2"]) });
+    const { results } = await run(w);
+    expect(results[0]).toMatchObject({
+      decision: "skip",
+      reason: "auto-merged by the loop (P2)",
+    });
+    expect(slackCalls(w, "chat.postMessage")).toHaveLength(0);
+  });
+  it.each([
+    ["the loop is off", ["priority:p2"], { LOOP_ENABLED: "false" }],
+    ["it is P1", ["priority:p1"], {}],
+    ["no priority label (fails safe to P1)", [], {}],
+  ])("the Approve message is still posted when %s", async (_n, labels, env) => {
+    const w = makeWorld({ pr: loopPr(labels) });
+    const { results } = await run(w, env);
+    expect(results[0]).toMatchObject({ decision: "post", slack: "posted" });
+  });
+  it("a non-loop P2 PR is unchanged", async () => {
+    const w = makeWorld({ pr: pull({ labels: [{ name: "priority:p2" }] }) });
+    expect((await run(w)).results[0].slack).toBe("posted");
   });
 });

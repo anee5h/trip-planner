@@ -80,6 +80,11 @@ export function github(token: string) {
       }),
     comment: (r: string, n: number, body: string) =>
       call("POST", `/repos/${r}/issues/${n}/comments`, { body }),
+    addLabel: (r: string, n: number, label: string) =>
+      call("POST", `/repos/${r}/issues/${n}/labels`, { labels: [label] }),
+    // 404 = the PR did not carry the label: nothing to remove.
+    removeLabel: (r: string, n: number, label: string) =>
+      call("DELETE", `/repos/${r}/issues/${n}/labels/${label}`),
     async addApprovalLabel(r: string, n: number): Promise<GhResult> {
       // 201 = created, 422 = already exists; anything else (0, 5xx) is a real failure.
       const made = await call("POST", `/repos/${r}/labels`, {

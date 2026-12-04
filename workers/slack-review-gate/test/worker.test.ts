@@ -853,3 +853,87 @@ describe("approve: stamp must be authored by the token owner", () => {
     expect(updates()).toHaveLength(1);
   });
 });
+
+describe("approve: stamp comment names the short sha", () => {
+  it("the comment keeps the exact stamp first line and mentions the 7 char sha", async () => {
+    routes["GET /user"] = () => res(200, { login: "anee5h" });
+    await post(click("review_approve"));
+    await flush();
+    const body: string = find(/POST .*issues\/7\/comments/)[0].body.body;
+    expect(body.split("\n")[0]).toBe(`Approved from Slack at ${SHA}`);
+    expect(body).toContain(`commit ${SHA.slice(0, 7)}`);
+  });
+});
+
+describe("loop_hold", () => {
+  const LABELS = "/repos/anee5h/trip-planner/issues/7/labels";
+  const loopClick = (o: any = {}) =>
+    click("loop_hold", {
+      message: {
+        ts: "111.222",
+        blocks: [
+          {
+            type: "section",
+            block_id: "s",
+            text: { type: "mrkdwn", text: "x" },
+          },
+          { type: "actions", block_id: "loop_actions", elements: [] },
+        ],
+      },
+      actions: [{ action_id: "loop_hold", value: value() }],
+      ...o,
+    });
+  beforeEach(() => {
+    routes[`POST ${LABELS}`] = () => res(200);
+    routes[`DELETE ${LABELS}/slack-approved`] = () => res(200);
+  });
+
+  it("labels needs-human, removes slack-approved, comments and retires the button", async () => {
+    await post(loopClick());
+    await flush();
+    expect(find(new RegExp(`POST .*${LABELS}`)).map((c) => c.body)).toEqual([
+      { labels: ["needs-human"] },
+    ]);
+    expect(find(/DELETE .*labels\/slack-approved/)).toHaveLength(1);
+    expect(find(/POST .*issues\/7\/comments/)[0].body.body).toBe(
+      `Held from Slack at ${SHA}`,
+    );
+    const blocks = JSON.stringify(updates()[0].body.blocks);
+    expect(blocks).toContain("Held by");
+    expect(blocks).not.toContain("loop_actions");
+    expect(reviewPosts()).toHaveLength(0);
+  });
+  it("an unlabelled PR (404 on removal) is still held", async () => {
+    routes[`DELETE ${LABELS}/slack-approved`] = () => res(404);
+    await post(loopClick());
+    await flush();
+    expect(
+      updates()[0].body.blocks.some((b: any) => b.type === "context"),
+    ).toBe(true);
+  });
+  it("other Slack users, a bad value and a moved head change nothing", async () => {
+    await post(loopClick({ user: { id: "U_OTHER" } }));
+    await post(
+      loopClick({
+        actions: [{ action_id: "loop_hold", value: value({ r: "evil/repo" }) }],
+      }),
+    );
+    routes["GET /repos/anee5h/trip-planner/pulls/7"] = () =>
+      res(200, pull({ head: { sha: NEW_SHA } }));
+    await post(loopClick());
+    await flush();
+    expect(find(new RegExp(`POST .*${LABELS}`))).toHaveLength(0);
+    expect(find(/DELETE/)).toHaveLength(0);
+    expect(JSON.stringify(updates()[0].body.blocks)).toContain("Outdated");
+  });
+  it("a label failure is reported and nothing else is written", async () => {
+    routes[`POST ${LABELS}`] = () => res(403);
+    await post(loopClick());
+    await flush();
+    expect(find(/DELETE/)).toHaveLength(0);
+    expect(find(/POST .*issues\/7\/comments/)).toHaveLength(0);
+    expect(JSON.stringify(ephemerals().map((c) => c.body))).toContain(
+      "Could not hold",
+    );
+  });
+});

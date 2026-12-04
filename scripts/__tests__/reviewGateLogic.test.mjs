@@ -8,6 +8,7 @@ import {
   firedMatcher,
   matcherFires,
   parseReviewers,
+  reviewsClear,
 } from "../review-gate-logic.mjs";
 
 // Claude required (the opt-in), so the shared fixtures exercise both reviewers.
@@ -678,5 +679,75 @@ describe("Devin Resolved replies", () => {
   it("a resolved-by-marker thread does not start a round", () => {
     const state = { rounds: ["1".repeat(40), "2".repeat(40)] };
     expect(ev({ state, threads: [replied(RESOLVED_MARKER)] }).round).toBe(2);
+  });
+});
+
+describe("reviewsClear", () => {
+  const rc = (o = {}) => reviewsClear({ ...fixture(), ...o });
+  it("is clear when every ready rule holds and every required reviewer responded", () => {
+    expect(rc()).toMatchObject({
+      clear: true,
+      reason: "ready",
+      openThreads: 0,
+      escalation: false,
+    });
+  });
+  it("ignores Slack state and approval stamps: only the review rules count", () => {
+    const stamp = {
+      user: { login: "anee5h" },
+      body: `Approved from Slack at ${HEAD}`,
+      created_at: "2026-12-03T10:07:00Z",
+    };
+    expect(
+      rc({ issueComments: [...fixture().issueComments, stamp] }).clear,
+    ).toBe(true);
+  });
+  it("is not clear on an unresolved thread", () => {
+    expect(rc({ threads: [thread()] })).toMatchObject({
+      clear: false,
+      openThreads: 1,
+    });
+  });
+  it("is not clear when the required reviewer is silent, even after the timeout", () => {
+    const r = rc({
+      reviews: [],
+      now: new Date("2026-12-03T11:00:00Z"),
+    });
+    expect(r).toMatchObject({ clear: false, missingReviewers: ["Devin"] });
+    // The gate itself still posts on that timeout; only the loop must not auto-merge it.
+    expect(
+      ev({ reviews: [], now: new Date("2026-12-03T11:00:00Z") }).decision,
+    ).toBe("post");
+  });
+  it("is not clear on changes requested, a failed or a running check, or no checks", () => {
+    const changes = [
+      ...fixture().reviews,
+      { user: DEVIN, state: "CHANGES_REQUESTED", commit_id: HEAD, body: "no" },
+    ];
+    expect(rc({ reviews: changes }).clear).toBe(false);
+    expect(rc({ checkRuns: [run({ conclusion: "failure" })] }).clear).toBe(
+      false,
+    );
+    expect(
+      rc({ checkRuns: [run({ status: "in_progress", conclusion: null })] })
+        .clear,
+    ).toBe(false);
+    expect(rc({ checkRuns: [] }).clear).toBe(false);
+  });
+  it("is not clear and flags escalation at the round cap", () => {
+    const r = reviewsClear({
+      ...fixture(),
+      threads: [thread()],
+      config: { ...BOTH, maxRounds: 1 },
+    });
+    expect(r.clear).toBe(false);
+    expect(r.escalation).toBe(true);
+  });
+  it("ignores the loop's own check run", () => {
+    const checkRuns = [
+      ...fixture().checkRuns,
+      run({ name: "loop-automerge", status: "in_progress", conclusion: null }),
+    ];
+    expect(rc({ checkRuns }).clear).toBe(true);
   });
 });

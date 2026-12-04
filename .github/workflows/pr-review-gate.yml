@@ -13,8 +13,8 @@ on:
   # branch, never from PR code, because this job holds the Slack token.
   pull_request_target:
     types: [opened, ready_for_review, synchronize, labeled, unlabeled, reopened]
-  pull_request_review:
-    types: [submitted, dismissed]
+  # No pull_request_review / pull_request_review_thread: those events run the PR's own
+  # copy of this workflow. Reviews and threads are picked up by the 10 minute sweep below.
   check_suite:
     types: [completed]
   # check_suite never fires for GitHub Actions' own suites (loop protection), so the
@@ -94,6 +94,7 @@ jobs:
           REVIEW_GATE_REQUIRE_CLAUDE: ${{ vars.REVIEW_GATE_REQUIRE_CLAUDE }}
           SLACK_APPROVER_LOGIN: ${{ vars.SLACK_APPROVER_LOGIN }}
           GATE_POLL_ENABLED: ${{ vars.GATE_POLL_ENABLED }}
+          LOOP_ENABLED: ${{ vars.LOOP_ENABLED }}
           PR_NUMBER: ${{ inputs.pr_number }}
           WAKE_TOKEN: ${{ inputs.wake_token }}
         run: node scripts/review-gate.mjs

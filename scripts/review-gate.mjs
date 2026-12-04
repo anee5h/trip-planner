@@ -8,7 +8,13 @@
  */
 import { appendFileSync, readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
-import { buildConfig, evaluateGate, skipReason } from "./review-gate-logic.mjs";
+import {
+  buildConfig,
+  evaluateGate,
+  reviewsClear,
+  skipReason,
+} from "./review-gate-logic.mjs";
+import { loopHandles } from "./loop-policy.mjs";
 import {
   buildMessage,
   outdatedMessage,
@@ -79,31 +85,26 @@ export const stateBody = (state, head) =>
       : `waiting for reviews (${head.slice(0, 7)})`
   }`;
 
-export async function runGate({
+/**
+ * REST + GraphQL helpers shared by the gate and the loop auto-merge. `gh` throws
+ * on a non-2xx answer; `token` defaults to GITHUB_TOKEN. Never logs the token.
+ */
+export function githubClient({
   env,
   fetchImpl = fetch,
-  now = new Date(),
-  log = (m) => console.log(m),
-  readEvent = () => JSON.parse(readFileSync(env.GITHUB_EVENT_PATH, "utf8")),
+  userAgent,
+  token = env.GITHUB_TOKEN,
 }) {
-  if (!env.SLACK_BOT_TOKEN || !env.SLACK_REVIEW_CHANNEL_ID) {
-    log(
-      "::notice title=Review gate not configured::SLACK_BOT_TOKEN or SLACK_REVIEW_CHANNEL_ID is not set, so nothing was evaluated or posted.",
-    );
-    return { exitCode: 0, results: [] };
-  }
   const repo = env.GITHUB_REPOSITORY;
   const [owner, name] = repo.split("/");
-  const config = buildConfig(env);
-
   const gh = async (path, { method = "GET", body } = {}) => {
     const res = await fetchImpl(`https://api.github.com${path}`, {
       method,
       headers: {
-        authorization: `Bearer ${env.GITHUB_TOKEN}`,
+        authorization: `Bearer ${token}`,
         accept: "application/vnd.github+json",
         "x-github-api-version": "2022-11-28",
-        "user-agent": "meguruto-review-gate",
+        "user-agent": userAgent,
         ...(body ? { "content-type": "application/json" } : {}),
       },
       body: body ? JSON.stringify(body) : undefined,
@@ -134,9 +135,9 @@ export async function runGate({
       const res = await fetchImpl("https://api.github.com/graphql", {
         method: "POST",
         headers: {
-          authorization: `Bearer ${env.GITHUB_TOKEN}`,
+          authorization: `Bearer ${token}`,
           "content-type": "application/json",
-          "user-agent": "meguruto-review-gate",
+          "user-agent": userAgent,
         },
         body: JSON.stringify({
           query: THREADS_QUERY,
@@ -172,7 +173,49 @@ export async function runGate({
     }
     throw new Error("too many review threads");
   };
-  const slack = async (method, body) => {
+  return { gh, paginate, loadThreads };
+}
+
+/**
+ * Everything the gate rules need for one PR. Pass `pr` to skip the first fetch
+ * (the gate already has it for its early skip). headTime is the later of the
+ * commit date and the first check start, a proxy for the push time.
+ */
+export async function loadPrData({ client, repo, number, pr: known }) {
+  const { gh, paginate, loadThreads } = client;
+  const pr = known ?? (await gh(`/repos/${repo}/pulls/${number}`));
+  const head = pr.head.sha;
+  const issueComments = await paginate(
+    `/repos/${repo}/issues/${number}/comments`,
+  );
+  const [reviews, checkRuns, threads, commit] = await Promise.all([
+    paginate(`/repos/${repo}/pulls/${number}/reviews`),
+    paginate(`/repos/${repo}/commits/${head}/check-runs`, (j) => j.check_runs),
+    loadThreads(number),
+    gh(`/repos/${repo}/commits/${head}`),
+  ]);
+  const starts = checkRuns
+    .map((c) => Date.parse(c.started_at ?? ""))
+    .filter(Boolean);
+  const headTime = Math.max(
+    Date.parse(commit.commit?.committer?.date ?? "") || 0,
+    starts.length ? Math.min(...starts) : 0,
+  );
+  return {
+    pr: {
+      ...pr,
+      head_time: headTime ? new Date(headTime).toISOString() : null,
+    },
+    issueComments,
+    reviews,
+    checkRuns,
+    threads,
+  };
+}
+
+/** Slack Web API caller. Failures are logged and return null; they never throw. */
+export function slackClient({ env, fetchImpl = fetch, log }) {
+  return async (method, body) => {
     try {
       const res = await fetchImpl(`https://slack.com/api/${method}`, {
         method: "POST",
@@ -191,6 +234,31 @@ export async function runGate({
       return null;
     }
   };
+}
+
+export async function runGate({
+  env,
+  fetchImpl = fetch,
+  now = new Date(),
+  log = (m) => console.log(m),
+  readEvent = () => JSON.parse(readFileSync(env.GITHUB_EVENT_PATH, "utf8")),
+}) {
+  if (!env.SLACK_BOT_TOKEN || !env.SLACK_REVIEW_CHANNEL_ID) {
+    log(
+      "::notice title=Review gate not configured::SLACK_BOT_TOKEN or SLACK_REVIEW_CHANNEL_ID is not set, so nothing was evaluated or posted.",
+    );
+    return { exitCode: 0, results: [] };
+  }
+  const repo = env.GITHUB_REPOSITORY;
+  const config = buildConfig(env);
+
+  const client = githubClient({
+    env,
+    fetchImpl,
+    userAgent: "meguruto-review-gate",
+  });
+  const { gh, paginate } = client;
+  const slack = slackClient({ env, fetchImpl, log });
   const writeState = async (existing, number, state, head) => {
     const body = stateBody(state, head);
     if (existing)
@@ -211,37 +279,16 @@ export async function runGate({
     if (early) return { number, decision: "skip", reason: early };
 
     const head = pr.head.sha;
-    const issueComments = await paginate(
-      `/repos/${repo}/issues/${number}/comments`,
-    );
+    const data = await loadPrData({ client, repo, number, pr });
+    const { issueComments, reviews, checkRuns, threads } = data;
     const { comment: stateComment, state } = parseState(issueComments);
     const posted = state.lastPostedSha === head;
     const reopened = state.reopenedSha === head;
 
-    const [reviews, checkRuns, threads, commit] = await Promise.all([
-      paginate(`/repos/${repo}/pulls/${number}/reviews`),
-      paginate(
-        `/repos/${repo}/commits/${head}/check-runs`,
-        (j) => j.check_runs,
-      ),
-      loadThreads(number),
-      gh(`/repos/${repo}/commits/${head}`),
-    ]);
-    // Push time proxy: the later of the commit date and the first check start.
-    const starts = checkRuns
-      .map((c) => Date.parse(c.started_at ?? ""))
-      .filter(Boolean);
-    const headTime = Math.max(
-      Date.parse(commit.commit?.committer?.date ?? "") || 0,
-      starts.length ? Math.min(...starts) : 0,
-    );
     // For an already posted sha the idempotency skip is bypassed: we still need to
     // notice reviewer threads that opened after the message was posted.
     const decision = evaluateGate({
-      pr: {
-        ...pr,
-        head_time: headTime ? new Date(headTime).toISOString() : null,
-      },
+      pr: data.pr,
       reviews,
       threads,
       checkRuns,
@@ -346,6 +393,31 @@ export async function runGate({
           head,
         );
       return { number, ...decision };
+    }
+
+    // P2 loop PRs are auto-merged: the loop's FYI message replaces the Approve message.
+    if (
+      !decision.escalation &&
+      env.LOOP_ENABLED?.trim().toLowerCase() === "true" &&
+      pr.labels?.some((l) => l.name === "loop")
+    ) {
+      const files = await paginate(`/repos/${repo}/pulls/${number}/files`);
+      const { clear } = reviewsClear({ ...data, config, now });
+      if (
+        loopHandles({
+          pr,
+          labels: pr.labels.map((l) => l.name),
+          files: files.map((f) => f.filename),
+          clear,
+          enabled: true,
+        })
+      )
+        return {
+          number,
+          ...decision,
+          decision: "skip",
+          reason: "auto-merged by the loop (P2)",
+        };
     }
 
     // Re-read the state right before posting: a concurrent run may have posted already.

@@ -1,4 +1,4 @@
-import { github, type Pull } from "./github.ts";
+import { APPROVAL_LABEL, github, type Pull } from "./github.ts";
 import {
   appendContext,
   feedbackModal,
@@ -138,7 +138,7 @@ async function approve(env: Env, p: Payload, t: Target) {
       const cm = await gh.comment(
         t.r,
         t.n,
-        `${stamp}\n\nApproved from Slack (GitHub does not allow approving your own PR, so this label and SHA-stamped comment record the approval)`,
+        `${stamp}\n\nApproved from Slack, commit ${short(t.s)} (GitHub does not allow approving your own PR, so this label and SHA-stamped comment record the approval)`,
       );
       if (cm.status !== 201) {
         log("approve", t.r, t.n, "comment_failed", cm.status);
@@ -157,6 +157,58 @@ async function approve(env: Env, p: Payload, t: Target) {
   log("approve", t.r, t.n, "approved");
   await update(
     `Approved by <@${p.user.id}> at ${slackTime()} (commit ${short(t.s)})`,
+  );
+}
+
+/**
+ * Loop FYI button: marks the PR needs-human and drops the approval. The loop
+ * workflow disables GitHub auto-merge on the label event (the PAT makes the
+ * event fire); the Worker itself never touches auto-merge.
+ */
+async function hold(env: Env, p: Payload, t: Target) {
+  const gh = github(env.GITHUB_TOKEN);
+  const blocks: Block[] = p.message?.blocks ?? [];
+  const update = (text: string) =>
+    slackCall(env.SLACK_BOT_TOKEN, "chat.update", {
+      channel: p.channel?.id,
+      ts: p.message?.ts,
+      text: "Review update",
+      blocks: retireActions(blocks, text),
+    });
+  const say = (text: string) => respondEphemeral(p.response_url, text);
+
+  const pr = await gh.pull(t.r, t.n);
+  if (pr.status !== 200) {
+    log("hold", t.r, t.n, "pull_unavailable", pr.status);
+    return say(`Could not load the PR (GitHub ${pr.status}).`);
+  }
+  if (pr.json.state !== "open" || pr.json.head.sha !== t.s) {
+    log("hold", t.r, t.n, "outdated");
+    await update("Outdated: PR changed or closed since this message.");
+    return;
+  }
+  const lab = await gh.addLabel(t.r, t.n, "needs-human");
+  if (lab.status !== 200 && lab.status !== 201) {
+    log("hold", t.r, t.n, "label_failed", lab.status);
+    return say(`Could not hold the PR (GitHub ${lab.status}).`);
+  }
+  const rm = await gh.removeLabel(t.r, t.n, APPROVAL_LABEL);
+  if (rm.status !== 200 && rm.status !== 404) {
+    log("hold", t.r, t.n, "unlabel_failed", rm.status);
+    return say(
+      `Held, but could not remove slack-approved (GitHub ${rm.status}).`,
+    );
+  }
+  const cm = await gh.comment(t.r, t.n, `Held from Slack at ${t.s}`);
+  log(
+    "hold",
+    t.r,
+    t.n,
+    cm.status === 201 ? "held" : "comment_failed",
+    cm.status,
+  );
+  await update(
+    `Held by <@${p.user.id}> at ${slackTime()} (commit ${short(t.s)})`,
   );
 }
 
@@ -251,7 +303,8 @@ async function handle(env: Env, ctx: Ctx, p: Payload): Promise<Response> {
   if (action?.action_id === "review_diff") return empty();
   if (
     action?.action_id !== "review_approve" &&
-    action?.action_id !== "review_feedback"
+    action?.action_id !== "review_feedback" &&
+    action?.action_id !== "loop_hold"
   )
     return empty();
 
@@ -264,6 +317,10 @@ async function handle(env: Env, ctx: Ctx, p: Payload): Promise<Response> {
   }
   if (action.action_id === "review_approve") {
     ctx.waitUntil(approve(env, p, t));
+    return empty();
+  }
+  if (action.action_id === "loop_hold") {
+    ctx.waitUntil(hold(env, p, t));
     return empty();
   }
 

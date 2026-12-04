@@ -1,0 +1,67 @@
+name: Loop auto-merge
+
+# Enables GitHub auto-merge (squash, pinned to the head sha) for PRs from the
+# ticket loop (branch loop/KAI-*, label `loop`) once the review gate's rules are
+# clear, in priority order, and disables it again when anything changes. It never
+# merges by itself: GitHub merges when the required checks pass. Hard paths
+# (supabase, migrations, public/data, .github, workers, the gate/loop scripts) and
+# data PRs always stay `needs-human`. A visible no-op unless the repository
+# variable LOOP_ENABLED is `true` AND the secret AUTOMERGE_TOKEN is set.
+# Stop: set LOOP_ENABLED=false (or delete this workflow). Always runs the default
+# branch's workflow and scripts, never PR code (it holds AUTOMERGE_TOKEN).
+# Reviews and review threads do not start a run (they would run the PR's own
+# workflow copy): the 10 minute sweep picks them up. See docs/testing-strategy.md.
+
+on:
+  pull_request_target:
+    types: [opened, reopened, ready_for_review, synchronize, labeled, unlabeled]
+  check_suite:
+    types: [completed]
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: "Evaluate one PR (empty = sweep all open loop PRs)"
+        required: false
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+  checks: read
+
+jobs:
+  loop-automerge:
+    name: loop-automerge
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency:
+      group: loop-automerge-${{ inputs.pr_number || github.event.pull_request.number || 'sweep' }}
+      cancel-in-progress: false
+    steps:
+      - name: Checkout scripts only
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          sparse-checkout: scripts
+          sparse-checkout-cone-mode: true
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Evaluate loop PRs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AUTOMERGE_TOKEN: ${{ secrets.AUTOMERGE_TOKEN }}
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_REVIEW_CHANNEL_ID: ${{ secrets.SLACK_REVIEW_CHANNEL_ID }}
+          LOOP_ENABLED: ${{ vars.LOOP_ENABLED }}
+          LOOP_DAILY_CAP: ${{ vars.LOOP_DAILY_CAP }}
+          REVIEW_GATE_REVIEWERS: ${{ vars.REVIEW_GATE_REVIEWERS }}
+          REVIEW_GATE_REQUIRE_CLAUDE: ${{ vars.REVIEW_GATE_REQUIRE_CLAUDE }}
+          SLACK_APPROVER_LOGIN: ${{ vars.SLACK_APPROVER_LOGIN }}
+          PR_NUMBER: ${{ inputs.pr_number }}
+        run: node scripts/loop-automerge.mjs
