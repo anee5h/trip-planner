@@ -17,23 +17,22 @@ export const DIRS = [
   "src/shared/services/recommendation", // scorers live here
 ];
 export const BASELINE = "scripts/unknown-not-zero-baseline.json";
+// `\s` spans newlines, so a fallback wrapped onto the next line still counts;
+// `[\s(]*` also catches `?? (0)`.
 const PATTERNS = [
-  /\?\?\s*0(?![\d.xXeEn])/g,
-  /\|\|\s*0(?![\d.xXeEn])/g,
+  /\?\?[\s(]*0(?![\d.xXeEn])/g,
+  /\|\|[\s(]*0(?![\d.xXeEn])/g,
   /\bNumber\(/g,
 ];
 const OPT_OUT = /\/\/\s*unknown-ok:\s*\S/;
 
-// shortcut: line-based, so `??` and `0` on different lines or `?? (0)` are not
-// counted; move to a TypeScript AST scan if a review finds one slipping through.
-/** Hits in one file's text. */
+/** Hits in one file's text; a line with `// unknown-ok: <reason>` is left out. */
 export function countHits(text) {
-  let n = 0;
-  for (const line of text.split("\n")) {
-    if (OPT_OUT.test(line)) continue;
-    for (const p of PATTERNS) n += (line.match(p) ?? []).length;
-  }
-  return n;
+  const kept = text
+    .split("\n")
+    .map((line) => (OPT_OUT.test(line) ? "" : line))
+    .join("\n");
+  return PATTERNS.reduce((n, p) => n + (kept.match(p) ?? []).length, 0);
 }
 
 /** Files that went up (or appeared with hits) and files that went down. */

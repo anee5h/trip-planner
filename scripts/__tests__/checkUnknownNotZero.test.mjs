@@ -21,6 +21,18 @@ describe("countHits", () => {
   ])("%s -> %i", (src, n) => {
     expect(countHits(src)).toBe(n);
   });
+  it.each([
+    ["a fallback wrapped after ??", "const fare = quote.totalFare ??\n  0;", 1],
+    ["a fallback wrapped after ||", "const toll = a.toll ||\n  0;", 1],
+    ["a parenthesised zero", "const fare = a ?? (0);", 1],
+    [
+      "an opted-out wrapped fallback",
+      "const n = a ?? // unknown-ok: test fixture\n  0;",
+      0,
+    ],
+  ])("counts %s", (_n, src, n) => {
+    expect(countHits(src)).toBe(n);
+  });
   it("counts across lines", () => {
     expect(countHits("a ?? 0\nb || 0\n")).toBe(2);
   });
