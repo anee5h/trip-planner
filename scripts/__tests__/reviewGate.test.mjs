@@ -19,7 +19,14 @@ import {
   prNumbersFromEvent,
   runGate,
   stateBody,
+  WAKE_MAX_MINUTES,
+  wakePlan,
 } from "../review-gate.mjs";
+import {
+  MAX_ATTEMPTS,
+  RUN_WAIT_MINUTES,
+  runTitle,
+} from "../review-gate-wake.mjs";
 
 const HEAD = "a".repeat(40);
 const NEW = "c".repeat(40);
@@ -295,6 +302,9 @@ function makeWorld(over = {}) {
       return json(w.open);
     if (method === "GET" && path === `/repos/${REPO}/pulls/12`)
       return json(w.pr);
+    const other = path.match(/\/pulls\/(\d+)$/);
+    if (method === "GET" && other && w.others?.[other[1]])
+      return json(w.others[other[1]]);
     if (path === `/repos/${REPO}/issues/12/comments`) {
       if (method === "POST") {
         const c = {
@@ -515,6 +525,78 @@ describe("runGate", () => {
       expect(logs[0]).toContain("::notice");
       expect(w.calls).toHaveLength(0);
     }
+  });
+  it("a sweep where another PR fails still yields the wake for a waiting PR (the wake job runs after failure)", async () => {
+    const listed = (number) => ({
+      number,
+      state: "open",
+      draft: false,
+      base: { ref: "main" },
+      user: { login: "anee5h" },
+      labels: [],
+    });
+    // PR 14 is listed but its fetch 404s; PR 12 waits for Devin until 10:35.
+    const w = makeWorld({ reviews: [], open: [listed(12), listed(14)] });
+    const now = new Date("2026-12-03T10:20:00Z");
+    const { exitCode, results } = await go(w, { now, readEvent: () => ({}) });
+    expect(exitCode).toBe(1);
+    expect(results[0]).toMatchObject({
+      number: 12,
+      decision: "wait",
+      deadline: "2026-12-03T10:35:00.000Z",
+    });
+    expect(wakePlan(results, { now })).toEqual({ pr: 12, seconds: 16 * 60 });
+  });
+  it("a wake re-check sweeps all open PRs and schedules the next waiting one (two waits, first wake, successor)", async () => {
+    const listed = (number, o = {}) => ({
+      number,
+      state: "open",
+      draft: false,
+      base: { ref: "main" },
+      user: { login: "anee5h" },
+      labels: [],
+      ...o,
+    });
+    // PR 12 timed out (Devin silent since checks finished 10:05); PR 14 is listed too.
+    const w = makeWorld({
+      reviews: [],
+      open: [listed(12), listed(14)],
+      others: { 14: listed(14, { draft: true }) },
+    });
+    const { results } = await go(w, {
+      env: {
+        ...ENV,
+        GITHUB_EVENT_NAME: "workflow_dispatch",
+        PR_NUMBER: "12",
+        WAKE_TOKEN: "77-1",
+      },
+      readEvent: () => ({}),
+    });
+    expect(results.map((r) => r.number)).toEqual([12, 14]);
+    expect(results[0]).toMatchObject({
+      decision: "post",
+      reason: "reviewer timeout",
+    });
+    // Successor: with 12 posted and 14 still waiting, the next wake is for 14.
+    const succ = wakePlan(
+      [
+        results[0],
+        { number: 14, decision: "wait", deadline: "2026-12-03T10:50:00Z" },
+      ],
+      { now: NOW },
+    );
+    expect(succ).toEqual({ pr: 14, seconds: 10 * 60 + 60 });
+  });
+  it("a dispatch for one PR evaluates only that PR", async () => {
+    const w = makeWorld({ open: [{ number: 14 }] });
+    const { results } = await go(w, {
+      env: { ...ENV, GITHUB_EVENT_NAME: "workflow_dispatch", PR_NUMBER: "12" },
+      readEvent: () => ({}),
+    });
+    expect(results.map((r) => r.number)).toEqual([12]);
+    expect(w.calls.some((c) => c.url.includes(`/repos/${REPO}/pulls?`))).toBe(
+      false,
+    );
   });
   it("a scheduled sweep evaluates only eligible open PRs", async () => {
     const w = makeWorld({
@@ -859,8 +941,10 @@ describe("workflow file", () => {
     expect(yml).toMatch(
       /permissions:\n {2}contents: read\n {2}pull-requests: write\n {2}issues: write\n {2}checks: read/,
     );
+    // Job level, so the sleeping wake job never holds the evaluation lock.
+    expect(yml).not.toMatch(/^concurrency:/m);
     expect(yml).toMatch(
-      /concurrency:\n {2}group: review-gate\n {2}cancel-in-progress: false/,
+      / {4}concurrency:\n {6}group: review-gate\n {6}cancel-in-progress: false/,
     );
     expect(yml).toContain("name: review-gate");
   });
@@ -904,6 +988,35 @@ describe("workflow file", () => {
       }
     }
   });
+  it("wake job: default-branch scripts only, no secrets, actions: write, bounded, one sleeper per PR", () => {
+    const wake = yml.slice(yml.indexOf("\n  review-gate-wake:"));
+    expect(wake.length).toBeGreaterThan(50);
+    expect(wake).not.toContain("secrets.");
+    expect(wake).toMatch(
+      /permissions:\n {6}contents: read\n {6}actions: write\n {4}concurrency:/,
+    );
+    expect(wake).toContain(
+      "group: review-gate-wake-${{ needs.review-gate.outputs.wake_pr }}",
+    );
+    expect(wake).toContain("cancel-in-progress: true");
+    expect(wake).toContain(
+      "if: ${{ !cancelled() && needs.review-gate.outputs.wake_seconds != '' }}",
+    );
+    expect(wake).toContain("GITHUB_TOKEN: ${{ github.token }}");
+    expect(wake).toContain("run: node scripts/review-gate-wake.mjs");
+    const timeout = Number(wake.match(/timeout-minutes: (\d+)/)[1]);
+    expect(
+      WAKE_MAX_MINUTES * 60 + MAX_ATTEMPTS * RUN_WAIT_MINUTES * 60,
+    ).toBeLessThan(timeout * 60);
+    expect(yml).toContain("GATE_POLL_ENABLED: ${{ vars.GATE_POLL_ENABLED }}");
+    expect(yml).toContain("id: gate");
+    expect(yml).toContain("WAKE_TOKEN: ${{ inputs.wake_token }}");
+    // The wake run is found by the title its token gives it.
+    expect(yml).toContain(
+      "run-name: ${{ inputs.wake_token && format('PR review gate wake {0}', inputs.wake_token) || 'PR review gate' }}",
+    );
+    expect(runTitle("5-1")).toBe("PR review gate wake 5-1");
+  });
   it("passes actionlint when it is installed", () => {
     const r = spawnSync(
       "actionlint",
@@ -912,5 +1025,55 @@ describe("workflow file", () => {
     );
     if (r.error) return; // not installed: skipped by design (no new dependency)
     expect(r.stdout + r.stderr).toBe("");
+  });
+});
+
+describe("wakePlan", () => {
+  const now = new Date("2026-12-04T10:42:53Z");
+  const wait = (number, deadline) => ({
+    number,
+    decision: "wait",
+    reason: "waiting for Devin",
+    deadline,
+  });
+  it("wakes the PR with the earliest deadline, 60s past it", () => {
+    expect(
+      wakePlan(
+        [
+          wait(9, "2026-12-04T11:20:00Z"),
+          wait(562, "2026-12-04T11:12:49Z"),
+          { number: 3, decision: "post", reason: "ready" },
+        ],
+        { now },
+      ),
+    ).toEqual({ pr: 562, seconds: 29 * 60 + 56 + 60 });
+  });
+  it("a deadline already passed wakes after the margin only", () => {
+    expect(wakePlan([wait(1, "2026-12-04T10:00:00Z")], { now })).toEqual({
+      pr: 1,
+      seconds: 60,
+    });
+  });
+  it("stops at its bound: exactly WAKE_MAX_MINUTES sleeps, one second more does not", () => {
+    const at = (s) => new Date(now.getTime() + s * 1000).toISOString();
+    const bound = WAKE_MAX_MINUTES * 60 - 60;
+    expect(wakePlan([wait(1, at(bound))], { now })?.seconds).toBe(
+      WAKE_MAX_MINUTES * 60,
+    );
+    expect(wakePlan([wait(1, at(bound + 1))], { now })).toBeNull();
+  });
+  it("does nothing when disabled, with no deadline, or for non-wait results", () => {
+    expect(
+      wakePlan([wait(1, "2026-12-04T11:00:00Z")], { now, enabled: false }),
+    ).toBeNull();
+    expect(wakePlan([wait(1, null)], { now })).toBeNull();
+    expect(wakePlan([wait(1, "not a date")], { now })).toBeNull();
+    expect(
+      wakePlan(
+        [{ number: 1, decision: "skip", deadline: "2026-12-04T11:00:00Z" }],
+        { now },
+      ),
+    ).toBeNull();
+    expect(wakePlan([], { now })).toBeNull();
   });
 });

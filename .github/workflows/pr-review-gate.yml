@@ -1,4 +1,6 @@
 name: PR review gate
+# A wake re-check is titled with its token so the wake job can find and confirm it.
+run-name: ${{ inputs.wake_token && format('PR review gate wake {0}', inputs.wake_token) || 'PR review gate' }}
 
 # Posts ONE Slack message (summary, diff link, Approve/Feedback buttons) per
 # head commit once Devin and Claude reviews are resolved. With the secrets
@@ -28,6 +30,9 @@ on:
       pr_number:
         description: "Evaluate one PR (empty = sweep all open PRs)"
         required: false
+      wake_token:
+        description: "Set only by the review-gate-wake job; leave empty"
+        required: false
 
 permissions:
   contents: read
@@ -35,18 +40,19 @@ permissions:
   issues: write
   checks: read
 
-# One run at a time for the whole repo: a sweep and a PR event must not both post
-# for the same commit. Runs are seconds long; a run replaced while queued is
-# recovered by the next 10-minute sweep.
-concurrency:
-  group: review-gate
-  cancel-in-progress: false
-
 jobs:
   review-gate:
     name: review-gate
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    # One evaluation at a time for the whole repo: a sweep and a PR event must not
+    # both post for the same commit. Job level, so a sleeping wake job never holds it.
+    concurrency:
+      group: review-gate
+      cancel-in-progress: false
+    outputs:
+      wake_pr: ${{ steps.gate.outputs.wake_pr }}
+      wake_seconds: ${{ steps.gate.outputs.wake_seconds }}
     steps:
       - name: Check configuration
         id: cfg
@@ -76,6 +82,7 @@ jobs:
           node-version: 22
 
       - name: Evaluate review gate
+        id: gate
         if: steps.cfg.outputs.configured == 'true'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -86,5 +93,51 @@ jobs:
           REVIEW_MAX_ROUNDS: ${{ vars.REVIEW_MAX_ROUNDS }}
           REVIEW_GATE_REQUIRE_CLAUDE: ${{ vars.REVIEW_GATE_REQUIRE_CLAUDE }}
           SLACK_APPROVER_LOGIN: ${{ vars.SLACK_APPROVER_LOGIN }}
+          GATE_POLL_ENABLED: ${{ vars.GATE_POLL_ENABLED }}
           PR_NUMBER: ${{ inputs.pr_number }}
+          WAKE_TOKEN: ${{ inputs.wake_token }}
         run: node scripts/review-gate.mjs
+
+  # The cron sweep is best effort (it fired once in 23 hours on this repo), so a PR
+  # waiting on a silent reviewer was only re-checked by a manual dispatch. When the
+  # gate says "waiting for <reviewer>" with a timeout due within 40 minutes, this job
+  # sleeps until just past it, dispatches the gate for that PR and confirms that
+  # run evaluated it: a queued re-check can be replaced by a newer event, so it
+  # dispatches again (max 3 tries, scripts/review-gate-wake.mjs). A newer wait for
+  # the same PR replaces the sleeper. GATE_POLL_ENABLED=false turns this off. No
+  # secrets: only the job token (workflow_dispatch is the one event a GITHUB_TOKEN
+  # may start). Public repo, so the sleeping runner is free.
+  review-gate-wake:
+    name: review-gate-wake
+    needs: review-gate
+    # Also after a failed evaluation (e.g. one other PR's API call broke): a deadline it
+    # did compute must still get its re-run. Never after a cancel.
+    if: ${{ !cancelled() && needs.review-gate.outputs.wake_seconds != '' }}
+    runs-on: ubuntu-latest
+    # Up to 40 min sleep plus 3 tries of up to 8 min each.
+    timeout-minutes: 75
+    permissions:
+      contents: read
+      actions: write
+    concurrency:
+      group: review-gate-wake-${{ needs.review-gate.outputs.wake_pr }}
+      cancel-in-progress: true
+    steps:
+      - name: Checkout scripts only
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          sparse-checkout: scripts
+          sparse-checkout-cone-mode: true
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Sleep until the review wait ends, then re-run the gate
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          WAKE_PR: ${{ needs.review-gate.outputs.wake_pr }}
+          WAKE_SECONDS: ${{ needs.review-gate.outputs.wake_seconds }}
+        run: node scripts/review-gate-wake.mjs

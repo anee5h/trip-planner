@@ -26,8 +26,8 @@ export const DEFAULT_CONFIG = {
   base: "main",
   waitMinutes: 30,
   maxRounds: 3,
-  // This workflow's own job name: it is always "in progress" while evaluating.
-  ignoreChecks: ["review-gate"],
+  // This workflow's own jobs: "in progress" while evaluating or sleeping until a deadline.
+  ignoreChecks: ["review-gate", "review-gate-wake"],
   // Required reviewers must respond; optional ones are only reported.
   reviewers: [DEVIN],
   optionalReviewers: [CLAUDE],
@@ -329,6 +329,10 @@ export function evaluateGate({
     return out("wait", `waiting for ${missing.join(", ")}`, {
       ...green,
       missingReviewers: missing,
+      // When the timeout rule turns this wait into a post; the wake job re-runs the gate then.
+      deadline: finished
+        ? new Date(finished + config.waitMinutes * 60000).toISOString()
+        : null,
     });
   }
   return out("post", "ready", green);

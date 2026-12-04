@@ -227,6 +227,50 @@ describe("evaluateGate: reviewers", () => {
       reason: "reviewer timeout",
     });
   });
+  it("PR #562 stuck state: Devin reviewed only an older commit, so the wait carries a deadline (just before, at, after)", () => {
+    const reviews = [{ ...fixture().reviews[0], commit_id: OLD }];
+    const checkRuns = [run({ completed_at: "2026-12-04T10:42:49Z" })];
+    const at = (t) => ev({ reviews, checkRuns, now: new Date(t) });
+    expect(at("2026-12-04T10:42:53Z")).toMatchObject({
+      decision: "wait",
+      reason: "waiting for Devin",
+      deadline: "2026-12-04T11:12:49.000Z",
+    });
+    expect(at("2026-12-04T11:12:48Z").decision).toBe("wait");
+    expect(at("2026-12-04T11:12:49Z")).toMatchObject({
+      decision: "post",
+      reason: "reviewer timeout",
+      missingReviewers: ["Devin"],
+    });
+    expect(at("2026-12-04T11:12:50Z").reason).toBe("reviewer timeout");
+  });
+  it("only a reviewer wait carries a deadline", () => {
+    expect(ev().deadline).toBeUndefined();
+    expect(
+      ev({
+        reviews: [],
+        threads: [thread()],
+        now: new Date("2026-12-03T11:36:00Z"),
+      }).deadline,
+    ).toBeUndefined();
+    expect(
+      ev({
+        reviews: [],
+        checkRuns: [run({ status: "in_progress", conclusion: null })],
+      }).deadline,
+    ).toBeUndefined();
+  });
+  it("the wake job's own check run never blocks the gate", () => {
+    const checkRuns = [
+      run(),
+      run({
+        name: "review-gate-wake",
+        status: "in_progress",
+        conclusion: null,
+      }),
+    ];
+    expect(ev({ checkRuns }).decision).toBe("post");
+  });
   it("posts on reviewer timeout with missingReviewers filled", () => {
     const late = new Date("2026-12-03T10:36:00Z");
     expect(ev({ reviews: [], now: late })).toMatchObject({
