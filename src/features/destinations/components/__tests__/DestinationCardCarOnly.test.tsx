@@ -364,6 +364,9 @@ describe("KAI-275 DestinationCard partial-cost disclosure", () => {
     expect(text).toContain("Partial estimate — origin travel cost unavailable");
     expect(text).not.toContain("origin transport excluded");
     expect(text).not.toContain("Cost unavailable");
+    expect(
+      container.querySelector('[data-evidence-state="partial"]'),
+    ).not.toBeNull();
     // The rendered scope qualifier and title disclose the full meaning.
     expect(
       container.querySelector('[data-testid="destination-card-cost-scope"]'),

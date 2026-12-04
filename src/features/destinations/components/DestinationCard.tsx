@@ -18,6 +18,7 @@ import {
   CardHeader,
 } from "@/shared/components/ui/card";
 import { Badge } from "@/shared/components/ui/badge";
+import { EvidenceStateBadge } from "@/shared/components/ui/EvidenceStateBadge";
 import { calculateTripEstimateForVisit } from "@/shared/services/budget/tripEstimateEngine";
 import { Button } from "@/shared/components/ui/button";
 import {
@@ -859,7 +860,7 @@ export default function DestinationCard({
                             : "Visit time unavailable"}
                     </span>
                   </div>
-                  <div className="flex min-w-0 items-center whitespace-nowrap md:col-span-2">
+                  <div className="flex min-w-0 flex-wrap items-center gap-x-1.5 gap-y-1 md:col-span-2">
                     <JapaneseYen className="mr-1.5 size-3.5 shrink-0 text-slate-500 md:size-4" />
                     <span
                       data-testid={
@@ -869,8 +870,8 @@ export default function DestinationCard({
                       }
                       className={
                         cardEstimate && cardEstimate.scope !== "complete"
-                          ? "min-w-0 whitespace-normal break-words leading-tight"
-                          : "truncate"
+                          ? "min-w-0 flex-1 whitespace-normal break-words leading-tight"
+                          : "min-w-0 flex-1 truncate"
                       }
                       title={
                         cardEstimate && cardEstimate.scope !== "complete"
@@ -927,6 +928,13 @@ export default function DestinationCard({
                           : ` for ${partySize}`
                         : ""}
                     </span>
+                    {cardEstimate &&
+                      cardEstimate.scope.startsWith("partial") && (
+                        <EvidenceStateBadge state="partial" />
+                      )}
+                    {cardEstimate && cardEstimate.quality !== "verified" && (
+                      <EvidenceStateBadge state="estimated" />
+                    )}
                   </div>
                   {(durationEst?.isBorderline || durationEst?.isImpossible) && (
                     <div

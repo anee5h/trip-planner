@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import type { LucideIcon } from "lucide-react";
 import {
   ArrowRight,
@@ -11,6 +12,7 @@ import {
 import type { TripCostResult } from "@/shared/services/budget/budgetV2";
 import type { TripEstimateResult } from "@/shared/services/budget/tripEstimateEngine";
 import { formatTravellerEstimateRange } from "@/shared/services/budget/BudgetService";
+import { EvidenceStateBadge } from "@/shared/components/ui/EvidenceStateBadge";
 
 export interface DestinationAtAGlanceLabels {
   travelTime: string;
@@ -21,7 +23,6 @@ export interface DestinationAtAGlanceLabels {
   locatedIn: string;
   bestSeason: string;
   openingHours?: string;
-  hoursNotVerified?: string;
   officialWebsite?: string;
 }
 
@@ -30,7 +31,7 @@ export interface DestinationAtAGlanceFact {
   value: string;
   Icon: LucideIcon;
   tone?: "default" | "positive";
-  detail?: string;
+  detail?: ReactNode;
   href?: string;
   directions?: { href: string; label: string };
 }
@@ -144,9 +145,9 @@ export function DestinationAtAGlance({
               labels.openingHours ||
               (locale === "ja" ? "営業時間" : "Opening hours"),
             value: openingHours,
-            detail: openingHoursUnverified
-              ? labels.hoursNotVerified
-              : undefined,
+            detail: openingHoursUnverified ? (
+              <EvidenceStateBadge state="unverified" />
+            ) : undefined,
             Icon: Clock3,
           },
         ]

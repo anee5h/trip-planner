@@ -770,6 +770,12 @@
     "toggleMenu": "Toggle menu",
     "mobileNav": "Mobile Navigation",
     "estimated": "est.",
+    "evidenceStates": {
+      "partial": "Partial",
+      "estimated": "Estimated",
+      "unverified": "Not verified",
+      "unavailable": "Unavailable"
+    },
     "back": "Back",
     "cancel": "Cancel",
     "save": "Save",
