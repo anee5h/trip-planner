@@ -49,3 +49,6 @@ allure-results/
 
 # Local-only Pages Function secrets (never committed; key values live here)
 .dev.vars
+
+# npm run verify output (paste .verify/last.md into the PR)
+.verify/
