@@ -85,6 +85,15 @@ export async function runSteps(
 ) {
   const results = [];
   for (const step of steps) {
+    if (step.fail) {
+      results.push({
+        name: step.name,
+        result: "fail",
+        seconds: 0,
+        output: step.fail,
+      });
+      continue;
+    }
     if (step.skip) {
       results.push({
         name: step.name,
@@ -132,15 +141,18 @@ export function renderTable(results) {
 export const exitCode = (results) =>
   results.some((r) => r.result === "fail") ? 1 : 0;
 
-const WIN = process.platform === "win32";
-
 function realRun(step) {
-  // Windows: npm/npx are .cmd files, which Node only spawns through a shell.
-  const args = step.cmd
-    .slice(1)
-    .map((a) => (WIN && /\s/.test(a) ? `"${a}"` : a));
-  const r = spawnSync(step.cmd[0], args, {
-    shell: WIN,
+  // Under `npm run verify`, run npm/npx as `node <npm-cli.js>`: no shell on any OS,
+  // so changed filenames passed to vitest are never parsed by a shell.
+  const npmCli = process.env.npm_execpath;
+  const [bin, ...rest] = step.cmd;
+  const [file, args] =
+    npmCli && bin === "npm"
+      ? [process.execPath, [npmCli, ...rest]]
+      : npmCli && bin === "npx"
+        ? [process.execPath, [npmCli, "exec", "--", ...rest]]
+        : [bin, rest];
+  const r = spawnSync(file, args, {
     encoding: "utf8",
     maxBuffer: 512 * 1024 * 1024,
     env: { ...process.env, FORCE_COLOR: "0", NO_COLOR: "1" },
@@ -170,12 +182,12 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
       .split("\n")
       .filter((f) => f && existsSync(f));
   const steps = selectSteps(args, changed);
-  // No origin/main (shallow clone, never fetched): fail the step visibly instead of "no related tests".
+  // A failed diff must not read as "no related tests" or as a pass.
   const related = steps.findIndex((s) => s.name === "related unit tests");
   if (related >= 0 && diff.status !== 0)
     steps[related] = {
-      name: "related unit tests (cannot diff origin/main; run git fetch origin main)",
-      cmd: ["git", "rev-parse", "--verify", "origin/main"],
+      name: "related unit tests",
+      fail: `git diff --name-only origin/main failed (try: git fetch origin main)\n${diff.stderr ?? ""}${diff.error?.message ?? ""}`,
     };
   if (args.includes("--smoke") && !(await smokeReady()))
     steps[steps.length - 1] = {

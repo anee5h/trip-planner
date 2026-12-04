@@ -98,6 +98,19 @@ describe("runSteps", () => {
     expect(results[1]).toMatchObject({ seconds: 1.5, output: "boom" }); // colour codes stripped
     expect(exitCode(results)).toBe(1);
   });
+  it("records a precomputed failure without running anything", async () => {
+    let ran = false;
+    const results = await runSteps(
+      [{ name: "related unit tests", fail: "git diff failed: bad index" }],
+      async () => ((ran = true), { code: 0, output: "" }),
+    );
+    expect(ran).toBe(false);
+    expect(results[0]).toMatchObject({
+      result: "fail",
+      output: "git diff failed: bad index",
+    });
+    expect(exitCode(results)).toBe(1);
+  });
   it("exits 0 when nothing failed (skips do not fail)", async () => {
     const results = await runSteps(steps, async () => ({
       code: 0,
