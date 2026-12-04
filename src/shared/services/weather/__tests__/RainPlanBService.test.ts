@@ -12,6 +12,7 @@ function place(
     indoorPercent?: number;
     role?: Destination["role"];
     rain?: number;
+    openingHours?: string | null;
   } = {},
 ): Destination {
   return {
@@ -38,6 +39,17 @@ function place(
     },
     indoorPercent: options.indoorPercent,
     role: options.role,
+    businessHours:
+      options.openingHours === null
+        ? undefined
+        : (options.openingHours ?? "09:00 - 17:00"),
+    openingHoursMetadata:
+      options.openingHours === null
+        ? undefined
+        : {
+            verifiedAt: new Date().toISOString().slice(0, 10),
+            sourceUrl: "https://example.com/hours",
+          },
   } as unknown as Destination;
 }
 
@@ -60,27 +72,54 @@ describe("RainPlanBService", () => {
     ];
 
     expect(
-      selectRainPlanBPlaces(source, candidates).map(({ id }) => id),
+      selectRainPlanBPlaces(source, candidates, "2026-12-04").map(
+        ({ id }) => id,
+      ),
     ).toEqual(["indoor-90-rainy", "indoor-90", "indoor-80"]);
   });
 
   it("requires a known outdoor source and at least two indoor alternatives", () => {
     const alternatives = [place("one", { indoorPercent: 85 })];
     expect(
-      selectRainPlanBPlaces(place("unknown-source"), alternatives),
+      selectRainPlanBPlaces(
+        place("unknown-source"),
+        alternatives,
+        "2026-12-04",
+      ),
     ).toEqual([]);
     expect(
-      selectRainPlanBPlaces(place("indoor-source", { indoorPercent: 70 }), [
-        ...alternatives,
-        place("two", { indoorPercent: 90 }),
-      ]),
+      selectRainPlanBPlaces(
+        place("indoor-source", { indoorPercent: 70 }),
+        [...alternatives, place("two", { indoorPercent: 90 })],
+        "2026-12-04",
+      ),
     ).toEqual([]);
     expect(
       selectRainPlanBPlaces(
         place("outdoor-source", { indoorPercent: 20 }),
         alternatives,
+        "2026-12-04",
       ),
     ).toEqual([]);
+  });
+
+  it("excludes known closures and alternatives with unknown hours", () => {
+    const source = place("outdoor", { indoorPercent: 20 });
+    const candidates = [
+      place("closed-monday", {
+        indoorPercent: 95,
+        openingHours: "09:00 - 17:00 (Closed Mondays)",
+      }),
+      place("open-one", { indoorPercent: 90 }),
+      place("unknown-hours", { indoorPercent: 99, openingHours: null }),
+      place("open-two", { indoorPercent: 85 }),
+    ];
+
+    expect(
+      selectRainPlanBPlaces(source, candidates, "2026-12-07").map(
+        ({ id }) => id,
+      ),
+    ).toEqual(["open-one", "open-two"]);
   });
 
   it("returns the exact date from the cached forecast range", async () => {

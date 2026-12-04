@@ -24,6 +24,10 @@ import { getCanonicalTripDateRange } from "@/shared/services/trips/CalendarServi
 import TripDatesEditor from "./components/TripDatesEditor";
 import ModalDialog from "@/shared/components/ui/ModalDialog";
 import { useCatalogue } from "@/shared/hooks/useCatalogue";
+import {
+  getDatedRainPlanStops,
+  hasDatedDestinationStops,
+} from "./rainPlanStops";
 
 interface TripDetailsProps {
   trip: Trip;
@@ -46,27 +50,15 @@ export default function TripDetails({
   const canonicalDates = getCanonicalTripDateRange(trip);
   const locale = i18n.language === "ja" ? "ja" : "en";
   const dateLabel = formatTripDateRange(trip.startDate, trip.endDate, locale);
-  const hasDatedDestinationStops = Boolean(
-    trip.startDate || trip.stops.some((stop) => stop.date),
-  );
+  const hasDatedStops = hasDatedDestinationStops(trip.stops);
   const { places: cataloguePlaces } = useCatalogue({
     need: "summary",
-    enabled: hasDatedDestinationStops,
+    enabled: hasDatedStops,
   });
-  const rainPlanStops = useMemo(() => {
-    const placesById = new Map(
-      cataloguePlaces.map((place) => [place.id, place]),
-    );
-    return trip.stops.flatMap((stop) => {
-      const date = stop.date || trip.startDate;
-      const destination = stop.destinationId
-        ? placesById.get(stop.destinationId)
-        : undefined;
-      return stop.type === "destination" && destination && date
-        ? [{ stop, destination, date }]
-        : [];
-    });
-  }, [cataloguePlaces, trip.startDate, trip.stops]);
+  const rainPlanStops = useMemo(
+    () => getDatedRainPlanStops(trip.stops, cataloguePlaces),
+    [cataloguePlaces, trip.stops],
+  );
   const [journal, setJournal] = useState(trip.journalNotes || "");
   const [isEditingTitle, setIsEditingTitle] = useState(false);
   const [titleInput, setTitleInput] = useState(trip.title);

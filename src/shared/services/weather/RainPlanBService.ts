@@ -1,4 +1,8 @@
 import type { Destination } from "@/shared/types/destination";
+import {
+  getOpeningHoursAssessment,
+  isOpeningHoursClosedOnDate,
+} from "@/shared/services/recommendation/OpeningHoursPolicy";
 
 const MIN_SOURCE_OUTDOOR_PERCENT = 50;
 const MIN_ALTERNATIVE_INDOOR_PERCENT = 70;
@@ -15,6 +19,7 @@ export function isHeavyRainWeatherCode(code: number): boolean {
 export function selectRainPlanBPlaces(
   source: Destination,
   nearbyPlaces: Destination[],
+  travelDate: string,
 ): Destination[] {
   if (
     source.indoorPercent === undefined ||
@@ -29,7 +34,8 @@ export function selectRainPlanBPlaces(
         place.id !== source.id &&
         place.role !== "hub" &&
         place.indoorPercent !== undefined &&
-        place.indoorPercent >= MIN_ALTERNATIVE_INDOOR_PERCENT,
+        place.indoorPercent >= MIN_ALTERNATIVE_INDOOR_PERCENT &&
+        isKnownOpenOnDate(place, travelDate),
     )
     .sort(
       (a, b) =>
@@ -39,4 +45,20 @@ export function selectRainPlanBPlaces(
     .slice(0, 3);
 
   return selected.length >= 2 ? selected : [];
+}
+
+function isKnownOpenOnDate(place: Destination, travelDate: string): boolean {
+  const assessment = getOpeningHoursAssessment(place, undefined, travelDate);
+  if (
+    assessment.status === "not_required" &&
+    assessment.scheduleStatus === "not_required"
+  ) {
+    return true;
+  }
+
+  return (
+    assessment.status === "verified" &&
+    assessment.scheduleStatus === "schedulable" &&
+    !isOpeningHoursClosedOnDate(place, travelDate)
+  );
 }

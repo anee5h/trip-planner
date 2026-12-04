@@ -4,6 +4,7 @@ import { useTranslation } from "react-i18next";
 import { useDestinationRelationships } from "@/shared/hooks/useDestinationRelationships";
 import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
 import { DestinationRelationshipService } from "@/shared/services/destination/DestinationRelationshipService";
+import { getDestination } from "@/shared/services/destination/DestinationService";
 import {
   getWeatherForDate,
   type WeatherForecast,
@@ -34,9 +35,14 @@ export default function RainPlanBRecommendations({
   const { status: relationshipStatus } = useDestinationRelationships(enabled);
   const forecastDate = date?.slice(0, 10);
   const forecastKey = `${destination.id}:${coordinates?.lat}:${coordinates?.lng}:${forecastDate}`;
+  const nearbyKey = `${destination.id}:${locale}:${relationshipStatus}`;
   const [forecastState, setForecastState] = useState<{
     key: string;
     forecast: WeatherForecast | null;
+  } | null>(null);
+  const [fullNearbyState, setFullNearbyState] = useState<{
+    key: string;
+    places: Destination[];
   } | null>(null);
 
   useEffect(() => {
@@ -64,9 +70,42 @@ export default function RainPlanBRecommendations({
         : [],
     [destination, relationshipStatus],
   );
+  useEffect(() => {
+    if (!enabled || relationshipStatus !== "ready") return;
+
+    let cancelled = false;
+    Promise.all(
+      nearbyPlaces.map((place) => getDestination(place.id, locale)),
+    ).then(
+      (places) => {
+        if (!cancelled) {
+          setFullNearbyState({
+            key: nearbyKey,
+            places: places.filter(
+              (place): place is Destination => place !== null,
+            ),
+          });
+        }
+      },
+      () => {
+        if (!cancelled) setFullNearbyState({ key: nearbyKey, places: [] });
+      },
+    );
+
+    return () => {
+      cancelled = true;
+    };
+  }, [enabled, locale, nearbyKey, nearbyPlaces, relationshipStatus]);
+  const fullNearbyPlaces = useMemo(
+    () => (fullNearbyState?.key === nearbyKey ? fullNearbyState.places : []),
+    [fullNearbyState, nearbyKey],
+  );
   const recommendations = useMemo(
-    () => selectRainPlanBPlaces(destination, nearbyPlaces),
-    [destination, nearbyPlaces],
+    () =>
+      forecastDate
+        ? selectRainPlanBPlaces(destination, fullNearbyPlaces, forecastDate)
+        : [],
+    [destination, forecastDate, fullNearbyPlaces],
   );
   const forecast =
     forecastState?.key === forecastKey ? forecastState.forecast : null;
@@ -112,6 +151,7 @@ export default function RainPlanBRecommendations({
             <li key={place.id}>
               <Link
                 to={`/destinations/${place.id}`}
+                state={{ travelDate: forecastDate }}
                 className="block rounded-xl border border-blue-100 bg-white p-3 text-sm font-semibold text-slate-800 hover:border-emerald-500 hover:text-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-100 dark:hover:text-emerald-300"
               >
                 <span className="block break-words">{localizedPlace.name}</span>
