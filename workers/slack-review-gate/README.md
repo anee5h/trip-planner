@@ -4,6 +4,7 @@ Standalone Cloudflare Worker (`meguruto-slack-review`) that handles the Approve 
 
 - `POST /slack/interactions`: Slack interactivity endpoint (signature verified). `GET /healthz` returns `ok`. Everything else is 404.
 - **Approve**: re-checks the PR (open, not draft, head SHA unchanged, no latest CHANGES_REQUESTED, no failed check runs), then submits an APPROVE review. If GitHub refuses self-approval, adds the `slack-approved` label plus a PR comment instead. The Slack message is updated so the button disappears.
+- **Hold** (`loop_hold`, button of the loop's auto-merge FYI message, block `loop_actions`): same allow-listed user, repo and head-sha checks as Approve; adds `needs-human`, removes `slack-approved`, comments `Held from Slack at <sha>` and retires the button. The loop workflow then disables auto-merge. The Worker never touches auto-merge itself.
 - **Feedback**: opens a modal and posts the text as a PR comment starting with `@codex `.
 
 ## Message layout the Worker expects

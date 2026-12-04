@@ -27,7 +27,7 @@ export const DEFAULT_CONFIG = {
   waitMinutes: 30,
   maxRounds: 3,
   // This workflow's own jobs: "in progress" while evaluating or sleeping until a deadline.
-  ignoreChecks: ["review-gate", "review-gate-wake"],
+  ignoreChecks: ["review-gate", "review-gate-wake", "loop-automerge"],
   // Required reviewers must respond; optional ones are only reported.
   reviewers: [DEVIN],
   optionalReviewers: [CLAUDE],
@@ -203,39 +203,88 @@ export function hasApprovalStamp(issueComments, sha, approverLogin) {
 
 export function evaluateGate({
   pr,
+  state = {},
+  issueComments = [],
+  config = DEFAULT_CONFIG,
+  ...rest
+}) {
+  const head = pr.head?.sha;
+  const prior = Array.isArray(state.rounds) ? state.rounds : [];
+  const early = (reason) => gateResult("skip", reason, prior);
+
+  const skip = skipReason(pr, config);
+  if (skip) return early(skip);
+
+  // Already approved from Slack for this exact commit: only the token owner's stamp counts.
+  if (hasApprovalStamp(issueComments, head, config.approverLogin))
+    return early("already approved from Slack");
+  if (state.lastPostedSha && state.lastPostedSha === head)
+    return early("already posted for this commit");
+  return assessReviews({ pr, issueComments, config, prior, ...rest });
+}
+
+const gateResult = (decision, reason, prior, extra = {}) => ({
+  decision,
+  reason,
+  escalation: false,
+  missingReviewers: [],
+  responded: [],
+  changesRequested: [],
+  openThreads: 0,
+  unresolvedThreadIds: [],
+  checksGreen: false,
+  round: prior.length,
+  rounds: prior,
+  ...extra,
+});
+
+/**
+ * Whether reviews, threads and checks are clear for the current head, with no
+ * Slack or state involved. clear = every ready rule holds AND every required
+ * reviewer responded on this head (a reviewer timeout is NOT clear) AND no
+ * escalation. Used by the loop auto-merge, which must never override the gate.
+ */
+export function reviewsClear({
+  pr,
+  reviews,
+  threads,
+  checkRuns,
+  issueComments,
+  config = DEFAULT_CONFIG,
+  now,
+}) {
+  const d = assessReviews({
+    pr,
+    reviews,
+    threads,
+    checkRuns,
+    issueComments,
+    config,
+    now,
+    prior: [],
+  });
+  return {
+    clear: d.decision === "post" && !d.escalation && !d.missingReviewers.length,
+    reason: d.reason,
+    missingReviewers: d.missingReviewers,
+    openThreads: d.openThreads,
+    escalation: d.escalation,
+  };
+}
+
+function assessReviews({
+  pr,
   reviews = [],
   threads = [],
   checkRuns = [],
   issueComments = [],
-  state = {},
+  prior,
   now = new Date(),
   config = DEFAULT_CONFIG,
 }) {
   const head = pr.head?.sha;
-  const prior = Array.isArray(state.rounds) ? state.rounds : [];
-  const out = (decision, reason, extra = {}) => ({
-    decision,
-    reason,
-    escalation: false,
-    missingReviewers: [],
-    responded: [],
-    changesRequested: [],
-    openThreads: 0,
-    unresolvedThreadIds: [],
-    checksGreen: false,
-    round: prior.length,
-    rounds: prior,
-    ...extra,
-  });
-
-  const skip = skipReason(pr, config);
-  if (skip) return out("skip", skip);
-
-  // Already approved from Slack for this exact commit: only the token owner's stamp counts.
-  if (hasApprovalStamp(issueComments, head, config.approverLogin))
-    return out("skip", "already approved from Slack");
-  if (state.lastPostedSha && state.lastPostedSha === head)
-    return out("skip", "already posted for this commit");
+  const out = (decision, reason, extra) =>
+    gateResult(decision, reason, prior, extra);
 
   const optional = config.optionalReviewers ?? [];
   const known = [...config.reviewers, ...optional];

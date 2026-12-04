@@ -84,6 +84,7 @@ export async function respondEphemeral(
 export type Block = { type: string; block_id?: string; [k: string]: unknown };
 
 export const ACTIONS_BLOCK_ID = "review_actions";
+export const LOOP_ACTIONS_BLOCK_ID = "loop_actions";
 
 const context = (blockId: string, text: string): Block => ({
   type: "context",
@@ -94,7 +95,9 @@ const context = (blockId: string, text: string): Block => ({
 /** Replaces only the actions block with a status line; all other blocks untouched. */
 export const retireActions = (blocks: Block[], text: string): Block[] =>
   blocks.map((b) =>
-    b.block_id === ACTIONS_BLOCK_ID ? context("review_status", text) : b,
+    b.block_id === ACTIONS_BLOCK_ID || b.block_id === LOOP_ACTIONS_BLOCK_ID
+      ? context("review_status", text)
+      : b,
   );
 
 export const appendContext = (blocks: Block[], text: string): Block[] => [

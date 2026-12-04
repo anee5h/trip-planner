@@ -13,7 +13,8 @@ import { pathToFileURL } from "node:url";
 import { hasApprovalStamp, skipReason } from "./review-gate-logic.mjs";
 
 const MAX_PAGES = 10;
-const BLOCK_LABELS = ["needs-human", "no-auto-merge"];
+// `loop` PRs are merged only by loop-automerge (GitHub auto-merge), so exactly one thing can merge a PR.
+const BLOCK_LABELS = ["needs-human", "no-auto-merge", "loop"];
 
 export function evaluateMerge({ pr, issueComments, approverLogin = "anee5h" }) {
   const labels = (pr.labels ?? []).map((l) => l.name);

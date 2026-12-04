@@ -8,6 +8,8 @@ export const ACTIONS_BLOCK_ID = "review_actions";
 export const ACTION_DIFF = "review_diff";
 export const ACTION_APPROVE = "review_approve";
 export const ACTION_FEEDBACK = "review_feedback";
+export const LOOP_ACTIONS_BLOCK_ID = "loop_actions";
+export const ACTION_LOOP_HOLD = "loop_hold";
 
 const cut = (s, max) => (s.length > max ? `${s.slice(0, max - 1)}…` : s);
 
@@ -182,5 +184,28 @@ export function reopenedMessage(msg) {
           }
         : b,
     ),
+  };
+}
+
+/** One-line FYI for a P2 PR the loop is auto-merging, with a single Hold button (Worker action loop_hold). */
+export function buildLoopMessage({ repo, pr }) {
+  const text = `Auto-merging #${pr.number} (P2): ${slackText(pr.title, 150)}`;
+  return {
+    text,
+    blocks: [
+      { type: "section", text: { type: "mrkdwn", text } },
+      {
+        type: "actions",
+        block_id: LOOP_ACTIONS_BLOCK_ID,
+        elements: [
+          {
+            type: "button",
+            action_id: ACTION_LOOP_HOLD,
+            text: { type: "plain_text", text: "Hold" },
+            value: buttonValue(repo, pr),
+          },
+        ],
+      },
+    ],
   };
 }
