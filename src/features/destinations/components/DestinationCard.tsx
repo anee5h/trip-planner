@@ -521,6 +521,7 @@ export default function DestinationCard({
       >
         <LazyImage
           src={localizedDestination.heroImage}
+          fallbackRegion={destination.region}
           alt={localizedDestination.name}
           responsive
           sizes={

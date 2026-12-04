@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type ImgHTMLAttributes } from "react";
 import { cn } from "@/shared/utils/utils";
 import { getWikimediaSrcSet } from "@/shared/utils/wikimediaImages";
+import { ImageFallback } from "@/shared/components/brand/ImageFallback";
 
 interface LazyImageProps extends ImgHTMLAttributes<HTMLImageElement> {
   /** Set to true for hero/above-fold images that should load eagerly */
@@ -34,6 +35,8 @@ interface LazyImageProps extends ImgHTMLAttributes<HTMLImageElement> {
   deferUntilVisible?: boolean;
   /** Lookahead margin beyond the rail viewport (default "0px 200px" ≈ one card) */
   railLookahead?: string;
+  /** KAI-360: tints the branded fallback shown when the image fails. */
+  fallbackRegion?: string;
 }
 
 export function LazyImage({
@@ -47,9 +50,13 @@ export function LazyImage({
   railLookahead = "0px 200px",
   sizes,
   onLoad,
+  onError,
+  fallbackRegion,
   ...props
 }: LazyImageProps) {
   const [isLoaded, setIsLoaded] = useState(false);
+  const [failedSrc, setFailedSrc] = useState<string | undefined>();
+  const failed = failedSrc !== undefined && failedSrc === src;
   const [inRailView, setInRailView] = useState(!deferUntilVisible);
   const imgRef = useRef<HTMLImageElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -129,11 +136,13 @@ export function LazyImage({
         className,
       )}
     >
-      {!isLoaded && (
+      {!isLoaded && !failed && (
         <div className="absolute inset-0 bg-slate-200/80 dark:bg-slate-800/80 animate-pulse pointer-events-none z-0" />
       )}
+      {failed && <ImageFallback region={fallbackRegion} />}
       <img
         ref={imgRef}
+        hidden={failed}
         src={shouldRenderSrc ? src : undefined}
         srcSet={shouldRenderSrc ? srcSet : undefined}
         alt={alt}
@@ -144,6 +153,10 @@ export function LazyImage({
         onLoad={(e) => {
           setIsLoaded(true);
           onLoad?.(e);
+        }}
+        onError={(e) => {
+          setFailedSrc(src ?? "");
+          onError?.(e);
         }}
         className={cn(
           "w-full h-full object-cover transition-opacity duration-300 ease-out z-10 relative",

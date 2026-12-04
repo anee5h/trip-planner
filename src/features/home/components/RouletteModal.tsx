@@ -283,6 +283,7 @@ export default function RouletteModal({
               >
                 <LazyImage
                   src={displayedCandidate.heroImage}
+                  fallbackRegion={displayedCandidate.region}
                   alt={localized.name}
                   className="w-full h-full object-cover"
                 />
