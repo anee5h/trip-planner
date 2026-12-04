@@ -124,7 +124,52 @@ export async function compareDestinations(
   locale: "en" | "ja",
 ): Promise<Destination[]> {
   const results = await Promise.all(
-    ids.map((id) => getDestination(id, locale)),
+    ids.map((id) => loadDestinationForCompare(id, locale)),
   );
   return results.filter((d): d is Destination => d !== null);
+}
+
+/**
+ * Compare must load only the selected detail assets. A known destination with
+ * a missing or failed detail request is an error so the UI can offer Retry;
+ * it must not silently disappear or pull the full catalogue as a fallback.
+ */
+async function loadDestinationForCompare(
+  id: string,
+  locale: "en" | "ja",
+): Promise<Destination | null> {
+  const knownDestination = getDestinationList(locale).some(
+    (destination) => destination.id === id,
+  );
+
+  let response: Response;
+  try {
+    response = await fetch(`/data/destinations/${id}.json`);
+  } catch {
+    throw new Error(`Unable to load destination details for ${id}.`);
+  }
+
+  if (response.status === 404) {
+    if (knownDestination) {
+      throw new Error(`Destination details are missing for ${id}.`);
+    }
+    return null;
+  }
+  if (!response.ok) {
+    throw new Error(`Unable to load destination details for ${id}.`);
+  }
+
+  const destination = toCanonicalPlace(await response.json());
+  const canonical =
+    destination.transportOptions?.car && !destination.transportOptions.my_car
+      ? {
+          ...destination,
+          transportOptions: {
+            ...destination.transportOptions,
+            my_car: destination.transportOptions.car,
+          },
+        }
+      : destination;
+
+  return isPlaceAvailableInLocale(canonical, locale) ? canonical : null;
 }

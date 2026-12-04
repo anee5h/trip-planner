@@ -10,7 +10,6 @@ import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import type { Destination } from "@/shared/types/destination";
 import liteCatalogue from "@/shared/data/destinations-index.lite.json";
-import fullCatalogue from "@/shared/data/destinations-index.json";
 import Destinations from "../Destinations";
 
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
@@ -220,64 +219,19 @@ function resultCount(container: HTMLDivElement): string {
   return container.querySelector("#results-grid")?.textContent ?? "";
 }
 
-describe("deferred full catalogue sort loading", () => {
-  it("keeps summary results visible and atomically replaces them after full data arrives", async () => {
+describe("summary catalogue sorting", () => {
+  it("keeps walking-sort results visible without requesting the full catalogue", async () => {
     const container = await render("/destinations?sort=walking");
 
     expect(container.querySelectorAll("[data-card]")).toHaveLength(20);
     expect(resultCount(container)).toContain("1129 destinations matching");
     expect(resultCount(container)).not.toMatch(/^0 destinations/);
     expect(resultCount(container)).not.toContain("No destinations");
-    expect(container.querySelector("[data-sort-loading]")).not.toBeNull();
-
-    await act(async () => {
-      catalogueMock.fullDeferred!.resolve(
-        fullCatalogue as unknown as Destination[],
-      );
-      await catalogueMock.fullDeferred!.promise;
-    });
-
     expect(container.querySelector("[data-sort-loading]")).toBeNull();
-    expect(resultCount(container)).toContain("1129 destinations matching");
-    expect(container.querySelectorAll("[data-card]")).toHaveLength(20);
+    expect(catalogueMock.fullRequestCount).toBe(0);
   });
 
-  it("shows an explicit full-catalogue error and supports retry", async () => {
-    const container = await render("/destinations?sort=walking");
-
-    await act(async () => {
-      catalogueMock.fullDeferred!.reject(
-        new Error("full catalogue unavailable"),
-      );
-      await expect(catalogueMock.fullDeferred!.promise).rejects.toThrow(
-        "full catalogue unavailable",
-      );
-    });
-
-    expect(container.querySelector("[data-catalogue-error]")).not.toBeNull();
-    expect(resultCount(container)).not.toMatch(/^0 destinations/);
-
-    await act(async () => {
-      container
-        .querySelector<HTMLButtonElement>("[data-catalogue-error] button")!
-        .click();
-      await Promise.resolve();
-    });
-
-    expect(container.querySelector("[data-catalogue-error]")).toBeNull();
-    expect(container.querySelector("[data-sort-loading]")).not.toBeNull();
-
-    await act(async () => {
-      catalogueMock.fullDeferred!.resolve(
-        fullCatalogue as unknown as Destination[],
-      );
-      await catalogueMock.fullDeferred!.promise;
-    });
-    expect(container.querySelector("[data-sort-loading]")).toBeNull();
-    expect(resultCount(container)).toContain("1129 destinations matching");
-  });
-
-  it("can switch back to Recommended while full sorting is still pending", async () => {
+  it("keeps using the summary catalogue when switching from walking to Recommended", async () => {
     const container = await render("/destinations?sort=walking");
 
     await act(async () => {
@@ -289,6 +243,7 @@ describe("deferred full catalogue sort loading", () => {
 
     expect(container.querySelector("[data-sort-loading]")).toBeNull();
     expect(resultCount(container)).toContain("1129 destinations matching");
+    expect(catalogueMock.fullRequestCount).toBe(0);
   });
 
   it("preserves the canonical Budget URL sort without requesting the full catalogue", async () => {
