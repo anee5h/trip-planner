@@ -189,6 +189,30 @@ function getLocationSearch(container: HTMLDivElement): string {
 // ---------------------------------------------------------------------------
 
 describe("KAI-91: Any budget option", () => {
+  it("searches full-catalogue notes while Least Walk is selected", async () => {
+    const container = await renderDestinations(
+      "/destinations?q=Takigotono%20Hall&sort=walking",
+    );
+
+    expect(
+      container.querySelector(
+        'a[href^="/destinations/abukuma-cave-fukushima"]',
+      ),
+    ).not.toBeNull();
+  });
+
+  it("uses canonical admission data for Least Walk budget eligibility", async () => {
+    const container = await renderDestinations(
+      "/destinations?q=Osaka%20Aquarium%20Kaiyukan&budget=30000&party=2&sort=walking",
+    );
+
+    expect(
+      container.querySelector(
+        'a[href^="/destinations/osaka-aquarium-kaiyukan"]',
+      ),
+    ).not.toBeNull();
+  });
+
   it("defaults to Any when no budget parameter is present in URL", async () => {
     const parsed = parseDestinationSearchParams(new URLSearchParams(""));
     expect(parsed.budgetTier).toBe("any");
@@ -225,8 +249,9 @@ describe("KAI-91: Any budget option", () => {
     );
     expect(clearBtn).not.toBeUndefined();
 
-    act(() => {
+    await act(async () => {
       clearBtn?.click();
+      await new Promise((resolve) => setTimeout(resolve, 0));
     });
 
     const resetCount = getResultCount(container);
@@ -357,8 +382,9 @@ describe("KAI-91: Any budget option", () => {
         btn.textContent?.includes("No budget limit"),
     );
     expect(anyBudgetBtn).not.toBeUndefined();
-    act(() => {
+    await act(async () => {
       anyBudgetBtn?.click();
+      await new Promise((resolve) => setTimeout(resolve, 0));
     });
 
     // Close modal / check count

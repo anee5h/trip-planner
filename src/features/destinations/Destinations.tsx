@@ -173,18 +173,6 @@ export default function Destinations() {
   const { locale } = useLocale();
   const { t } = useTranslation();
   const [sortBy, setSortBy] = useState(initialExplorerState.sortBy);
-  const summaryCatalogue = useCatalogue({
-    need: "summary",
-  });
-  const catalogueError = summaryCatalogue.error;
-  const retryCatalogue = summaryCatalogue.retry;
-  const catalogueStillLoading =
-    summaryCatalogue.status === "loading" &&
-    summaryCatalogue.places.length === 0;
-  const { places: cataloguePlaces } = summaryCatalogue;
-  const allDestinations = cataloguePlaces.map((destination) =>
-    getLocalizedPlace(destination, locale),
-  );
   const [searchQuery, setSearchQuery] = useState(
     initialExplorerState.searchQuery,
   );
@@ -197,6 +185,28 @@ export default function Destinations() {
   const [partySize, setPartySize] = useState(initialExplorerState.partySize);
   const [budgetTier, setBudgetTier] = useState<BudgetFilter>(
     initialExplorerState.budgetTier,
+  );
+  // Free-text search reads notes and budget estimates need canonical cost
+  // facts. Keep ordinary browsing on the summary asset and load full records
+  // only while either interaction needs them.
+  const needsFullCatalogue =
+    Boolean(searchQuery.trim()) ||
+    (budgetTier !== "any" && budgetTier !== "luxury");
+  const summaryCatalogue = useCatalogue({
+    need: "summary",
+    enabled: !needsFullCatalogue,
+  });
+  const fullCatalogue = useCatalogue({
+    need: "full",
+    enabled: needsFullCatalogue,
+  });
+  const activeCatalogue = needsFullCatalogue ? fullCatalogue : summaryCatalogue;
+  const catalogueError = activeCatalogue.error;
+  const retryCatalogue = activeCatalogue.retry;
+  const catalogueStillLoading =
+    activeCatalogue.status === "loading" && activeCatalogue.places.length === 0;
+  const allDestinations = activeCatalogue.places.map((destination) =>
+    getLocalizedPlace(destination, locale),
   );
   const [budgetKind, setBudgetKind] = useState<"preset" | "custom">(
     initialExplorerState.budgetKind,
