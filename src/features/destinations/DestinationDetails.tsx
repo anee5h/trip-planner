@@ -1,4 +1,5 @@
 import { useState, useEffect, useMemo } from "react";
+import { ImageFallback } from "@/shared/components/brand/ImageFallback";
 import { useTranslation } from "react-i18next";
 import { useOptionalTripContext } from "@/shared/context/TripContext";
 import { useParams, Link, useLocation } from "react-router-dom";
@@ -546,6 +547,8 @@ export default function DestinationDetails() {
   // then: the fallback (Wikipedia lead image) is a different photo. Keyed by
   // URL so navigating to another destination starts clean.
   const [failedHeroImage, setFailedHeroImage] = useState<string | null>(null);
+  // KAI-360: the hero photo and its Wikipedia fallback both failed.
+  const [heroFallbackFor, setHeroFallbackFor] = useState<string | null>(null);
   const [destLoading, setDestLoading] = useState(true);
   const hasPriceOptions = Boolean(destination?.admission?.priceOptions?.length);
 
@@ -1590,36 +1593,45 @@ export default function DestinationDetails() {
           </button>
         </div>
 
-        <picture className="absolute inset-0 block">
-          {heroImage.sources?.map((source) => (
-            <source
-              key={source.media}
-              media={source.media}
-              srcSet={source.srcSet}
-              sizes={source.sizes}
-            />
-          ))}
-          <img
-            src={heroImage.src}
-            srcSet={heroImage.srcSet}
-            sizes={heroImage.sizes}
-            alt={formatPlaceName(localizedDestination || destination, locale)}
-            decoding="async"
-            onError={(e) => {
-              setFailedHeroImage(destination.heroImage);
-              if (wikiSummary?.leadImage) {
+        {heroFallbackFor === destination.heroImage ? (
+          <ImageFallback region={destination.region} />
+        ) : (
+          <picture className="absolute inset-0 block">
+            {heroImage.sources?.map((source) => (
+              <source
+                key={source.media}
+                media={source.media}
+                srcSet={source.srcSet}
+                sizes={source.sizes}
+              />
+            ))}
+            <img
+              src={heroImage.src}
+              srcSet={heroImage.srcSet}
+              sizes={heroImage.sizes}
+              alt={formatPlaceName(localizedDestination || destination, locale)}
+              decoding="async"
+              onError={(e) => {
+                setFailedHeroImage(destination.heroImage);
                 const image = e.currentTarget;
-                image.parentElement
-                  ?.querySelectorAll("source")
-                  .forEach((source) => source.removeAttribute("srcset"));
-                image.removeAttribute("srcset");
-                image.removeAttribute("sizes");
-                image.src = wikiSummary.leadImage;
-              }
-            }}
-            className="absolute inset-0 w-full h-full object-cover"
-          />
-        </picture>
+                if (
+                  wikiSummary?.leadImage &&
+                  image.getAttribute("src") !== wikiSummary.leadImage
+                ) {
+                  image.parentElement
+                    ?.querySelectorAll("source")
+                    .forEach((source) => source.removeAttribute("srcset"));
+                  image.removeAttribute("srcset");
+                  image.removeAttribute("sizes");
+                  image.src = wikiSummary.leadImage;
+                } else {
+                  setHeroFallbackFor(destination.heroImage);
+                }
+              }}
+              className="absolute inset-0 w-full h-full object-cover"
+            />
+          </picture>
+        )}
         <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/75 to-transparent/20" />
 
         <div className="relative w-full container mx-auto px-4 pt-16 sm:pt-20 pb-5 md:pb-6 text-white z-10 mt-auto">

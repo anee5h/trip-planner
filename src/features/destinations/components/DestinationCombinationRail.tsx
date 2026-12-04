@@ -103,6 +103,7 @@ export function DestinationCombinationRail({
             >
               <LazyImage
                 src={localized.heroImage}
+                fallbackRegion={localized.region}
                 alt={localized.name}
                 responsive
                 deferUntilVisible

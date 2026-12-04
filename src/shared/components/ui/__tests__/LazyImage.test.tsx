@@ -129,3 +129,45 @@ describe("LazyImage rail gating (deferUntilVisible)", () => {
     expect(img.getAttribute("src")).toContain("Lake_Saroma.jpg");
   });
 });
+
+describe("LazyImage failure fallback (KAI-360)", () => {
+  function fail(img: HTMLImageElement) {
+    act(() => {
+      img.dispatchEvent(new Event("error"));
+    });
+  }
+
+  it("swaps a failed image for the region fallback and hides the broken img", () => {
+    const onError = vi.fn();
+    const img = renderLazy({
+      src: "https://example.com/missing.jpg",
+      alt: "Nikko",
+      fallbackRegion: "Kanto",
+      onError,
+    });
+    expect(
+      container!.querySelector('[data-testid="image-fallback"]'),
+    ).toBeNull();
+    fail(img);
+    const fallback = container!.querySelector('[data-testid="image-fallback"]');
+    expect(fallback?.getAttribute("data-region")).toBe("Kanto");
+    expect(fallback?.getAttribute("aria-hidden")).toBe("true");
+    expect(img.hidden).toBe(true);
+    expect(onError).toHaveBeenCalledTimes(1);
+  });
+
+  it("uses the default tones for an unknown region and recovers on a new src", () => {
+    const img = renderLazy({ src: "https://example.com/a.jpg", alt: "A" });
+    fail(img);
+    expect(
+      container!
+        .querySelector('[data-testid="image-fallback"]')
+        ?.getAttribute("data-region"),
+    ).toBe("default");
+    const next = renderLazy({ src: "https://example.com/b.jpg", alt: "B" });
+    expect(
+      container!.querySelector('[data-testid="image-fallback"]'),
+    ).toBeNull();
+    expect(next.hidden).toBe(false);
+  });
+});

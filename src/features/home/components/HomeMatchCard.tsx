@@ -358,6 +358,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
       <div className="relative aspect-[16/10] w-full shrink-0 overflow-hidden bg-slate-100 dark:bg-slate-800 sm:h-40 sm:aspect-auto">
         <LazyImage
           src={destination.heroImage}
+          fallbackRegion={destination.region}
           alt={title}
           responsive
           deferUntilVisible

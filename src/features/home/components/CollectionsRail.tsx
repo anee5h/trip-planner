@@ -229,6 +229,7 @@ export const CollectionsRail: React.FC<CollectionsRailProps> = ({
                 {/* 4:5 Background Hero Image with Smooth Zoom */}
                 <LazyImage
                   src={item.cover.heroImage}
+                  fallbackRegion={item.cover.region}
                   alt={title}
                   responsive
                   deferUntilVisible
