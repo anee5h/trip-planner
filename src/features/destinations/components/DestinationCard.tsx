@@ -1,15 +1,14 @@
-import { useMemo, useState } from "react";
+import { lazy, useMemo, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { LazyImage } from "@/shared/components/ui/LazyImage";
 import { BucketListButton } from "@/shared/components/ui/BucketListButton";
-import { ItineraryPickerModal } from "@/features/trips/components/ItineraryPickerModal";
-import { MarkVisitedModal } from "./MarkVisitedModal";
-import { VisitedDateModal } from "./VisitedDateModal";
 import type { Destination } from "@/shared/types/destination";
 import type { JourneyScope } from "@/shared/types/journey";
 import type { Collection } from "@/shared/types/collection";
 import CollectionBadge from "@/shared/components/ui/CollectionBadge";
+import { useOpenedOnce } from "@/shared/hooks/useOpenedOnce";
+import { ModalBoundary } from "@/shared/components/layout/ModalBoundary";
 import { getCollectionById } from "@/shared/data/collections";
 import { sortCollections } from "@/shared/utils/collections";
 import {
@@ -82,6 +81,19 @@ import {
   isOvernightDuration,
   type TripDuration,
 } from "@/shared/types/tripDuration";
+
+// Opened only on click: keep them (and what they import) out of the card chunk.
+const ItineraryPickerModal = lazy(() =>
+  import("@/features/trips/components/ItineraryPickerModal").then((m) => ({
+    default: m.ItineraryPickerModal,
+  })),
+);
+const MarkVisitedModal = lazy(() =>
+  import("./MarkVisitedModal").then((m) => ({ default: m.MarkVisitedModal })),
+);
+const VisitedDateModal = lazy(() =>
+  import("./VisitedDateModal").then((m) => ({ default: m.VisitedDateModal })),
+);
 
 export interface OvernightCardSummary {
   placeCount: number;
@@ -264,6 +276,9 @@ export default function DestinationCard({
   const [pickerOpen, setPickerOpen] = useState(false);
   const [markVisitedOpen, setMarkVisitedOpen] = useState(false);
   const [visitedHistoryOpen, setVisitedHistoryOpen] = useState(false);
+  const pickerMounted = useOpenedOnce(pickerOpen);
+  const markVisitedMounted = useOpenedOnce(markVisitedOpen);
+  const visitedHistoryMounted = useOpenedOnce(visitedHistoryOpen);
 
   const handleAddToItinerary = (e: React.MouseEvent) => {
     e.preventDefault();
@@ -1090,26 +1105,41 @@ export default function DestinationCard({
         </Link>
       </CardFooter>
 
-      <ItineraryPickerModal
-        isOpen={pickerOpen}
-        onClose={() => setPickerOpen(false)}
-        payload={{
-          type: "destination",
-          destination: { id: destination.id, name: localizedDestination.name },
-        }}
-      />
-
-      <MarkVisitedModal
-        isOpen={markVisitedOpen}
-        onClose={() => setMarkVisitedOpen(false)}
-        destination={{ id: destination.id, name: localizedDestination.name }}
-      />
-
-      <VisitedDateModal
-        isOpen={visitedHistoryOpen}
-        onClose={() => setVisitedHistoryOpen(false)}
-        destination={{ id: destination.id, name: localizedDestination.name }}
-      />
+      <ModalBoundary>
+        {pickerMounted && (
+          <ItineraryPickerModal
+            isOpen={pickerOpen}
+            onClose={() => setPickerOpen(false)}
+            payload={{
+              type: "destination",
+              destination: {
+                id: destination.id,
+                name: localizedDestination.name,
+              },
+            }}
+          />
+        )}
+        {markVisitedMounted && (
+          <MarkVisitedModal
+            isOpen={markVisitedOpen}
+            onClose={() => setMarkVisitedOpen(false)}
+            destination={{
+              id: destination.id,
+              name: localizedDestination.name,
+            }}
+          />
+        )}
+        {visitedHistoryMounted && (
+          <VisitedDateModal
+            isOpen={visitedHistoryOpen}
+            onClose={() => setVisitedHistoryOpen(false)}
+            destination={{
+              id: destination.id,
+              name: localizedDestination.name,
+            }}
+          />
+        )}
+      </ModalBoundary>
     </Card>
   );
 }

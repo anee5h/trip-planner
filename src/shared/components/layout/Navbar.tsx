@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { lazy, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import type { User as SupabaseUser } from "@supabase/supabase-js";
@@ -22,7 +22,8 @@ import { Button } from "@/shared/components/ui/button";
 import { useAuth } from "@/shared/hooks/useAuth";
 import { useAuthModal } from "@/shared/context/AuthModalContext";
 import { GlobalSearch } from "@/features/search/GlobalSearch";
-import { FeedbackModal } from "@/shared/components/feedback/FeedbackModal";
+import { useOpenedOnce } from "@/shared/hooks/useOpenedOnce";
+import { ModalBoundary } from "@/shared/components/layout/ModalBoundary";
 import { useLocale } from "@/shared/context/LocaleContext";
 import { useTheme } from "@/shared/context/ThemeContext";
 import { MegurutoMark } from "@/shared/components/brand/MegurutoMark";
@@ -38,6 +39,12 @@ interface AccountMenuProps {
   onOpenFeedback: () => void;
   menuId: string;
 }
+
+const FeedbackModal = lazy(() =>
+  import("@/shared/components/feedback/FeedbackModal").then((m) => ({
+    default: m.FeedbackModal,
+  })),
+);
 
 function AccountMenu({
   user,
@@ -335,6 +342,7 @@ export default function Navbar() {
   const { t } = useTranslation();
   const { openAuthModal } = useAuthModal();
   const [feedbackOpen, setFeedbackOpen] = useState(false);
+  const feedbackMounted = useOpenedOnce(feedbackOpen);
   const [userMenuOpen, setUserMenuOpen] = useState(false);
   const [languageMenuOpen, setLanguageMenuOpen] = useState(false);
   const signupImpressionTrackedRef = useRef(false);
@@ -578,10 +586,14 @@ export default function Navbar() {
         </div>
       </div>
 
-      <FeedbackModal
-        isOpen={feedbackOpen}
-        onClose={() => setFeedbackOpen(false)}
-      />
+      {feedbackMounted && (
+        <ModalBoundary>
+          <FeedbackModal
+            isOpen={feedbackOpen}
+            onClose={() => setFeedbackOpen(false)}
+          />
+        </ModalBoundary>
+      )}
     </GlassSurface>
   );
 }

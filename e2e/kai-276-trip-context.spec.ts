@@ -150,6 +150,8 @@ test("KAI-276: Detail to Compare modal keeps Ueno party and estimate context", a
   await page.locator('button[aria-label="Add to Compare"]').first().click();
   await page.getByRole("button", { name: /Compare now/i }).click();
   const modal = page.locator(".fixed.inset-0").last();
+  // The modal chunk loads on first open, so wait for its content before reading it.
+  await expect(modal).toContainText(/¥[\d.]+k/);
   const modalCostText = await modal.innerText();
   const modalRange = modalCostText.match(/¥([\d.]+)k[-–]¥?([\d.]+)k/);
   expect(modalRange?.slice(1)).toEqual(detailRange?.slice(1));

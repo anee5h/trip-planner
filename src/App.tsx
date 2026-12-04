@@ -19,6 +19,9 @@ const DestinationDetails = lazy(
   () => import("./features/destinations/DestinationDetails"),
 );
 const Passport = lazy(() => import("./features/passport/Passport"));
+const CompareModal = lazy(
+  () => import("./features/compare/components/CompareModal"),
+);
 const Terms = lazy(() => import("./features/legal/Terms"));
 const Privacy = lazy(() => import("./features/legal/Privacy"));
 const Cookies = lazy(() => import("./features/legal/Cookies"));
@@ -83,7 +86,8 @@ function LocaleUrlSync() {
   return null;
 }
 
-import CompareModal from "./features/compare/components/CompareModal";
+import { useOpenedOnce } from "./shared/hooks/useOpenedOnce";
+import { ModalBoundary } from "@/shared/components/layout/ModalBoundary";
 import CompareFloatingBar from "./features/compare/components/CompareFloatingBar";
 
 import { ThemeProvider } from "./shared/context/ThemeContext";
@@ -152,6 +156,7 @@ function RecoveryShell() {
 
 function StandardShell() {
   const [compareModalOpen, setCompareModalOpen] = useState(false);
+  const compareModalMounted = useOpenedOnce(compareModalOpen);
 
   return (
     <>
@@ -173,10 +178,14 @@ function StandardShell() {
             <BottomNav />
             <PendingPersistenceResume />
             <CompareFloatingBar onOpenModal={() => setCompareModalOpen(true)} />
-            <CompareModal
-              isOpen={compareModalOpen}
-              onClose={() => setCompareModalOpen(false)}
-            />
+            {compareModalMounted && (
+              <ModalBoundary>
+                <CompareModal
+                  isOpen={compareModalOpen}
+                  onClose={() => setCompareModalOpen(false)}
+                />
+              </ModalBoundary>
+            )}
           </div>
           <Toaster position="bottom-right" />
         </AuthModalProvider>
