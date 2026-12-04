@@ -144,7 +144,7 @@
     "normalize-municipality-names": "tsx scripts/normalize-municipality-names.ts",
     "add-yokohama-places": "tsx scripts/add-yokohama-places.ts",
     "validate:catalog-fast": "tsx --tsconfig=tsconfig.app.json scripts/validate-all.ts --profile fast --no-report",
-    "verify:pr": "npm run test:run && npx tsc -b --noEmit && npm run typecheck:kai256 && npm run lint && npm run format:check && npm run validate:i18n && npm run validate:localization && npm run check:branding && npm run validate:catalog-fast && npm run check:catalog-ci && npm run build && npm run seo:check && npm run verify:pages-functions",
+    "verify:pr": "npm run verify -- --full",
     "release:verify": "npm run test:run && npm run pipeline -- --dry-run && npm run validate-all && npm run validate:i18n && npm run check:branding && npx tsc -b --noEmit && npm run lint && npm run build && npm run format:check",
     "derive:destination-models": "tsx scripts/derive-destination-models.ts",
     "derive:destination-models:apply": "tsx scripts/derive-destination-models.ts --apply",
@@ -158,7 +158,9 @@
     "expand:kai-154-shiga": "tsx scripts/kai-154-shiga-expansion.ts",
     "expand:kai-161-uji-northern-kyoto": "tsx scripts/kai-161-uji-northern-kyoto-expansion.ts",
     "expand:kai-149-awaji-southern-nara": "tsx scripts/kai-149-awaji-southern-nara-expansion.ts",
-    "expand:kai-148-shikoku-interior": "tsx scripts/kai-148-shikoku-interior-expansion.ts"
+    "expand:kai-148-shikoku-interior": "tsx scripts/kai-148-shikoku-interior-expansion.ts",
+    "verify": "node scripts/verify.mjs",
+    "check:unknown-not-zero": "node scripts/check-unknown-not-zero.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

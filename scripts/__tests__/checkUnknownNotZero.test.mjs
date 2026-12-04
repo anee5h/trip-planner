@@ -1,0 +1,54 @@
+// @vitest-environment node
+import { describe, expect, it } from "vitest";
+import { compare, countHits } from "../check-unknown-not-zero.mjs";
+
+describe("countHits", () => {
+  it.each([
+    ["const fare = fact.fare ?? 0;", 1],
+    ["const toll = a.toll || 0;", 1],
+    ["const n = Number(row.price);", 1],
+    ["x ?? 0; y||0; Number(z)", 3],
+    ["const fare = fact.fare ?? null;", 0],
+    ["if (Number.isFinite(x)) return x;", 0],
+    ["const ratio = a ?? 0.5;", 0],
+    ["const big = a || 0x10;", 0],
+    ["const id = toNumber(x);", 0],
+    [
+      "const n = Number(x); // unknown-ok: parsed from a validated GTFS integer column",
+      0,
+    ],
+    ["const n = Number(x); // unknown-ok:", 1],
+  ])("%s -> %i", (src, n) => {
+    expect(countHits(src)).toBe(n);
+  });
+  it("counts across lines", () => {
+    expect(countHits("a ?? 0\nb || 0\n")).toBe(2);
+  });
+});
+
+describe("compare (ratchet)", () => {
+  it("fails a file whose count went up", () => {
+    expect(compare({ "a.ts": 3 }, { "a.ts": 2 }).increased).toEqual([
+      { file: "a.ts", was: 2, now: 3 },
+    ]);
+  });
+  it("fails a new file with hits", () => {
+    expect(compare({ "new.ts": 1 }, {}).increased).toEqual([
+      { file: "new.ts", was: 0, now: 1 },
+    ]);
+  });
+  it("allows a lower count, including a file dropping to zero, and reports it", () => {
+    const r = compare({ "a.ts": 1 }, { "a.ts": 2, "gone.ts": 4 });
+    expect(r.increased).toEqual([]);
+    expect(r.decreased).toEqual([
+      { file: "a.ts", was: 2, now: 1 },
+      { file: "gone.ts", was: 4, now: 0 },
+    ]);
+  });
+  it("passes when unchanged", () => {
+    expect(compare({ "a.ts": 2 }, { "a.ts": 2 })).toEqual({
+      increased: [],
+      decreased: [],
+    });
+  });
+});

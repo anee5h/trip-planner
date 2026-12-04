@@ -25,6 +25,7 @@ Check these invariants first, they are where bugs have mattered:
 ## Tests
 
 - New logic, branches, parsers, money, security and data-contract code needs a test that fails without the change. Do not weaken or delete tests to pass; say why in the PR if behaviour changed on purpose.
+- Before committing run the checklist in docs/agent-deslop.md and `npm run verify`; paste the table in the PR.
 - A passing test proves only what it asserts: a green build is not catalogue accuracy, a mocked provider is not provider availability, browser emulation is not a physical device.
 
 ## Do not
