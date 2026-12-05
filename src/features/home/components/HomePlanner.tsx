@@ -40,6 +40,10 @@ import { useTranslation } from "react-i18next";
 import { GlassSurface } from "@/shared/components/ui/GlassSurface";
 
 interface HomePlannerProps {
+  originLabel: string;
+  hasSearched?: boolean;
+  mobileEditorContent?: React.ReactNode;
+
   vibe: string;
   onVibeChange: (vibe: string) => void;
 
@@ -541,6 +545,9 @@ function CustomBudgetEditor({
 }
 
 export const HomePlanner: React.FC<HomePlannerProps> = ({
+  originLabel,
+  hasSearched = false,
+  mobileEditorContent,
   vibe,
   onVibeChange,
   tripDuration,
@@ -564,6 +571,9 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
   const [mobileField, setMobileField] = React.useState<
     "vibe" | "duration" | "budget" | "transport" | null
   >(null);
+  const [mobileEditorOpen, setMobileEditorOpen] = React.useState(false);
+  const mobileEditorRef = React.useRef<HTMLDialogElement>(null);
+  const mobileEditorCloseButtonRef = React.useRef<HTMLButtonElement>(null);
   // KAI-80: remember which planner control opened the mobile sheet so
   // focus can be restored to it when the sheet closes.
   const mobileFieldOpenerRef = React.useRef<HTMLElement | null>(null);
@@ -622,6 +632,23 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
     mobileFieldOpenerRef.current?.focus();
     mobileFieldOpenerRef.current = null;
   };
+  const closeMobileEditor = React.useCallback(() => {
+    setMobileEditorOpen(false);
+  }, []);
+  React.useEffect(() => {
+    const editor = mobileEditorRef.current;
+    if (!editor) return;
+    if (
+      mobileEditorOpen &&
+      !editor.open &&
+      typeof editor.showModal === "function"
+    ) {
+      editor.showModal();
+      mobileEditorCloseButtonRef.current?.focus();
+    } else if (!mobileEditorOpen && editor.open) {
+      editor.close();
+    }
+  }, [mobileEditorOpen]);
   const translate = (key: string, options?: Record<string, unknown>): string =>
     t(key as never, options as never) as unknown as string;
   const primaryButtonLabel = !hasUserApplied
@@ -642,6 +669,14 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
     transportLabels.length > 0
       ? transportLabels.join(" + ")
       : t("home.transportOptions.none");
+  const plannerSummary = [
+    originLabel,
+    translate(`home.durations.${tripDuration}`),
+    translate("home.people", { count: partySize }),
+    budgetTriggerLabel,
+  ]
+    .filter(Boolean)
+    .join(" · ");
   const TransportIcon =
     publicTransport || carMode !== "none"
       ? publicTransport && carMode !== "none"
@@ -949,13 +984,70 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
         </div>
       </div>
 
-      <div className="space-y-2 lg:hidden">
+      <dialog
+        ref={mobileEditorRef}
+        className={`lg:hidden ${mobileEditorOpen ? "fixed inset-0 z-50 m-0 flex h-full w-full max-w-none items-end justify-center overflow-y-auto border-0 bg-transparent p-4 backdrop:bg-slate-950/60 backdrop:backdrop-blur-sm sm:items-center" : "contents"}`}
+        role={mobileEditorOpen ? "dialog" : undefined}
+        aria-modal={mobileEditorOpen ? true : undefined}
+        aria-labelledby={
+          mobileEditorOpen ? "home-planner-edit-title" : undefined
+        }
+        onCancel={(event) => {
+          event.preventDefault();
+          closeMobileEditor();
+        }}
+        onClick={(event) => {
+          if (event.target === event.currentTarget) closeMobileEditor();
+        }}
+      >
+        {hasSearched && (
+          <button
+            type="button"
+            data-testid="home-planner-summary"
+            aria-label={`${t("home.editFilters")}: ${plannerSummary}`}
+            aria-haspopup="dialog"
+            aria-expanded={mobileEditorOpen}
+            aria-hidden={mobileEditorOpen || undefined}
+            disabled={mobileEditorOpen}
+            tabIndex={mobileEditorOpen ? -1 : 0}
+            onClick={() => setMobileEditorOpen(true)}
+            className={`mb-2 flex min-h-12 w-full min-w-0 items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white px-4 py-3 text-left text-xs font-semibold text-slate-700 shadow-sm transition-colors hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800 ${mobileEditorOpen ? "sr-only" : ""}`}
+          >
+            <span className="min-w-0 flex-1 truncate whitespace-nowrap">
+              {plannerSummary}
+            </span>
+            <span className="inline-flex shrink-0 items-center gap-1 text-emerald-700 dark:text-emerald-300">
+              {t("home.change")}
+              <ChevronRight className="h-4 w-4" />
+            </span>
+          </button>
+        )}
         {/* KAI-419: glass content card (tint, inner border, highlight and
             shadow; never blurred because it scrolls with the page). */}
         <GlassSurface
-          variant="content"
-          className="home-planner-card rounded-2xl border p-3"
+          variant={mobileEditorOpen ? "sheet" : "content"}
+          className={`home-planner-card ${mobileEditorOpen ? "max-h-[90dvh] w-full max-w-2xl overflow-y-auto rounded-t-3xl border p-4 pb-[env(safe-area-inset-bottom)] shadow-2xl sm:rounded-3xl" : `rounded-2xl border p-3 ${hasSearched ? "hidden" : ""}`}`}
         >
+          {mobileEditorOpen && (
+            <div className="mb-4 flex items-center justify-between">
+              <h2
+                id="home-planner-edit-title"
+                className="text-base font-extrabold text-slate-900 dark:text-[hsl(var(--text-primary))]"
+              >
+                {t("home.editFilters")}
+              </h2>
+              <button
+                ref={mobileEditorCloseButtonRef}
+                type="button"
+                aria-label={t("ui.close")}
+                onClick={closeMobileEditor}
+                className="flex h-11 w-11 items-center justify-center rounded-full text-slate-500 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-[hsl(var(--surface-raised))]"
+              >
+                <X className="h-5 w-5" />
+              </button>
+            </div>
+          )}
+          {mobileEditorOpen && mobileEditorContent}
           <div className="home-planner-rows divide-y divide-slate-100 dark:divide-slate-800">
             {/* Vibe row — always clickable */}
             <button
@@ -1066,7 +1158,10 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
               type="button"
               data-testid="home-planner-cta"
               className="home-planner-cta flex h-12 w-full items-center justify-center rounded-xl bg-emerald-700 text-sm font-extrabold text-white shadow-sm transition-colors hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700 dark:bg-emerald-700 dark:text-white dark:hover:bg-emerald-800"
-              onClick={onApplyMatches}
+              onClick={() => {
+                onApplyMatches();
+                closeMobileEditor();
+              }}
             >
               <Search className="mr-2 h-4 w-4" />
               {primaryButtonLabel}
@@ -1077,7 +1172,10 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
               size="lg"
               data-testid="home-planner-cta"
               className="home-planner-cta h-11 w-full rounded-xl border-slate-300 bg-white text-xs font-bold text-slate-700 hover:border-slate-400 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
-              onClick={onSurpriseMe}
+              onClick={() => {
+                onSurpriseMe();
+                closeMobileEditor();
+              }}
             >
               <Shuffle className="mr-1.5 h-3.5 w-3.5" />
               {t("home.surprise")}
@@ -1107,7 +1205,7 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
             }}
           />
         ) : null}
-      </div>
+      </dialog>
     </div>
   );
 };

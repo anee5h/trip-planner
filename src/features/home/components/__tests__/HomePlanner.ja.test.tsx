@@ -59,6 +59,7 @@ function renderPlanner(
   document.body.appendChild(host);
   root = createRoot(host);
   const props: React.ComponentProps<typeof HomePlanner> = {
+    originLabel: "東京駅",
     vibe: "any",
     onVibeChange: vi.fn(),
     tripDuration: "fullDay",
