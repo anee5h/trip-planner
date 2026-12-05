@@ -61,4 +61,11 @@ describe("check-workflow-safety", () => {
     const steps = `      - run: | # note\n          echo \${{ secrets.T }}`;
     expect(findProblems(wf("push", steps))).toHaveLength(1);
   });
+  it("rejects PR head checkout when `on:` comes after `jobs:`", () => {
+    expect(findProblems(job + "on: pull_request_target\n")).toHaveLength(1);
+  });
+  it("rejects PR head checkout when keys are quoted", () => {
+    const quoted = `"on": pull_request_target\n"jobs":\n  j:\n    steps:${head}\n`;
+    expect(findProblems(quoted)).toHaveLength(1);
+  });
 });

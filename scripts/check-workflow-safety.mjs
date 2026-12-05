@@ -23,17 +23,12 @@ const PR_HEAD_REF =
 export function findProblems(text) {
   const lines = text.split("\n");
   const problems = [];
-  const onSection = lines
-    .slice(
-      0,
-      Math.max(
-        0,
-        lines.findIndex((l) => /^jobs\s*:/.test(l)),
-      ),
-    )
-    .map((l) => l.replace(/(^|\s)#.*$/, ""))
-    .join("\n");
-  const privileged = PRIVILEGED_EVENT.test(onSection);
+  // Whole file, comments stripped: `on` and `jobs` may come in any order and
+  // either key may be quoted. Over-inclusive on purpose (an `if:` naming the
+  // event also counts), which fails closed.
+  const privileged = PRIVILEGED_EVENT.test(
+    lines.map((l) => l.replace(/(^|\s)#.*$/, "")).join("\n"),
+  );
   let runIndent = null; // indent of the `run:` key while inside its block
   lines.forEach((line, i) => {
     const indent = line.length - line.trimStart().length;
