@@ -125,4 +125,87 @@ test.describe("KAI-420 homepage preference cleanup", () => {
     await expect(planner.getByTestId("home-planner-summary")).toBeVisible();
     await expect(planner.locator(".home-planner-card")).toBeHidden();
   });
+
+  test("closes the mobile editor when the viewport reaches desktop width", async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 820, height: 1180 });
+    await page.goto("/");
+    await page.evaluate(() => localStorage.clear());
+    await page.reload();
+
+    const planner = page.getByTestId("home-planner");
+    await planner.getByRole("button", { name: /Find matches/ }).click();
+    await expect(page.locator("#recommendations")).toBeVisible();
+    const summary = planner.getByTestId("home-planner-summary");
+    await summary.click();
+    const editor = page.getByRole("dialog", { name: "Edit trip filters" });
+    await expect(editor).toBeVisible();
+
+    await page.setViewportSize({ width: 1180, height: 820 });
+    await expect(editor).toHaveCount(0);
+
+    const desktopPartySize = planner.locator(
+      ".hidden.lg\\:flex [data-testid='home-party-size']",
+    );
+    await expect(desktopPartySize).toBeVisible();
+    const partySizeBefore = Number(await desktopPartySize.textContent());
+    await planner.getByRole("button", { name: "Increase party size" }).click();
+    await expect(desktopPartySize).toHaveText(String(partySizeBefore + 1));
+  });
+
+  test("keeps the calendar inside the tablet sheet and closes one layer per Escape", async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 900, height: 900 });
+    await page.goto("/");
+    await page.evaluate(() => localStorage.clear());
+    await page.reload();
+
+    const planner = page.getByTestId("home-planner");
+    await planner.getByRole("button", { name: /Find matches/ }).click();
+    await expect(page.locator("#recommendations")).toBeVisible();
+    await planner.getByTestId("home-planner-summary").click();
+    const editor = page.getByRole("dialog", { name: "Edit trip filters" });
+    const sheet = editor.locator(".home-planner-filter-sheet");
+    await sheet.getByRole("button", { name: /Choose travel date/ }).click();
+
+    const calendar = page.getByRole("dialog", {
+      name: "Choose travel date",
+    });
+    await expect(calendar).toBeVisible();
+    const sheetBox = await sheet.boundingBox();
+    const calendarBox = await calendar.boundingBox();
+    expect(sheetBox).not.toBeNull();
+    expect(calendarBox).not.toBeNull();
+    expect(calendarBox!.x).toBeGreaterThanOrEqual(sheetBox!.x);
+    expect(calendarBox!.x + calendarBox!.width).toBeLessThanOrEqual(
+      sheetBox!.x + sheetBox!.width,
+    );
+
+    const previousMonth = calendar.getByRole("button", {
+      name: /previous month/i,
+    });
+    const nextMonth = calendar.getByRole("button", {
+      name: /next month/i,
+    });
+    const monthGrid = calendar.locator("table");
+    await expect(previousMonth).toBeVisible();
+    await expect(nextMonth).toBeVisible();
+    await expect(monthGrid).toBeVisible();
+    for (const control of [previousMonth, monthGrid, nextMonth]) {
+      const box = await control.boundingBox();
+      expect(box).not.toBeNull();
+      expect(box!.x).toBeGreaterThanOrEqual(sheetBox!.x);
+      expect(box!.x + box!.width).toBeLessThanOrEqual(
+        sheetBox!.x + sheetBox!.width,
+      );
+    }
+
+    await page.keyboard.press("Escape");
+    await expect(calendar).toHaveCount(0);
+    await expect(editor).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(editor).toHaveCount(0);
+  });
 });

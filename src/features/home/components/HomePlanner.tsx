@@ -38,6 +38,7 @@ import type { HomepageTripDuration } from "@/shared/types/homePlannerState";
 import type { CarMode } from "@/shared/utils/carMode";
 import { useTranslation } from "react-i18next";
 import { GlassSurface } from "@/shared/components/ui/GlassSurface";
+import "./HomePlanner.css";
 
 interface HomePlannerProps {
   originLabel: string;
@@ -134,7 +135,10 @@ function MobileOptionSheet({
 
   React.useEffect(() => {
     const handleEscape = (event: KeyboardEvent) => {
-      if (event.key === "Escape") onClose();
+      if (event.key === "Escape") {
+        event.preventDefault();
+        onClose();
+      }
     };
     document.addEventListener("keydown", handleEscape);
     return () => document.removeEventListener("keydown", handleEscape);
@@ -352,7 +356,10 @@ function TransportOptionSheet({
 
   React.useEffect(() => {
     const handleEscape = (event: KeyboardEvent) => {
-      if (event.key === "Escape") onClose();
+      if (event.key === "Escape") {
+        event.preventDefault();
+        onClose();
+      }
     };
     document.addEventListener("keydown", handleEscape);
     return () => document.removeEventListener("keydown", handleEscape);
@@ -512,7 +519,10 @@ function CustomBudgetEditor({
             }}
             onKeyDown={(event) => {
               if (event.key === "Enter") commit();
-              if (event.key === "Escape") onClose();
+              if (event.key === "Escape") {
+                event.preventDefault();
+                onClose();
+              }
             }}
             placeholder={t("home.customBudget.placeholder")}
             className="h-9 w-32 rounded-lg border border-slate-200 bg-white px-2 text-sm font-bold text-slate-900 outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 dark:border-slate-600 dark:bg-slate-900 dark:text-white"
@@ -649,6 +659,20 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
       editor.close();
     }
   }, [mobileEditorOpen]);
+  React.useEffect(() => {
+    if (!mobileEditorOpen) return;
+    if (typeof window.matchMedia !== "function") return;
+    const desktopViewport = window.matchMedia("(min-width: 1024px)");
+    const closeForDesktop = () => {
+      if (!desktopViewport.matches) return;
+      const editor = mobileEditorRef.current;
+      if (editor?.open) editor.close();
+      closeMobileEditor();
+    };
+    closeForDesktop();
+    desktopViewport.addEventListener("change", closeForDesktop);
+    return () => desktopViewport.removeEventListener("change", closeForDesktop);
+  }, [closeMobileEditor, mobileEditorOpen]);
   const translate = (key: string, options?: Record<string, unknown>): string =>
     t(key as never, options as never) as unknown as string;
   const primaryButtonLabel = !hasUserApplied
@@ -987,7 +1011,7 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
       <dialog
         ref={mobileEditorRef}
         className={`lg:hidden ${mobileEditorOpen ? "fixed inset-0 z-50 m-0 flex h-full w-full max-w-none items-end justify-center overflow-y-auto border-0 bg-transparent p-4 backdrop:bg-slate-950/60 backdrop:backdrop-blur-sm sm:items-center" : "contents"}`}
-        role={mobileEditorOpen ? "dialog" : undefined}
+        role={mobileEditorOpen ? "dialog" : "presentation"}
         aria-modal={mobileEditorOpen ? true : undefined}
         aria-labelledby={
           mobileEditorOpen ? "home-planner-edit-title" : undefined
@@ -1026,7 +1050,7 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
             shadow; never blurred because it scrolls with the page). */}
         <GlassSurface
           variant={mobileEditorOpen ? "sheet" : "content"}
-          className={`home-planner-card ${mobileEditorOpen ? "max-h-[90dvh] w-full max-w-2xl overflow-y-auto rounded-t-3xl border p-4 pb-[env(safe-area-inset-bottom)] shadow-2xl sm:rounded-3xl" : `rounded-2xl border p-3 ${hasSearched ? "hidden" : ""}`}`}
+          className={`home-planner-card ${mobileEditorOpen ? "home-planner-filter-sheet max-h-[90dvh] w-full max-w-2xl overflow-y-auto rounded-t-3xl border p-4 pb-[env(safe-area-inset-bottom)] shadow-2xl sm:rounded-3xl" : `rounded-2xl border p-3 ${hasSearched ? "hidden" : ""}`}`}
         >
           {mobileEditorOpen && (
             <div className="mb-4 flex items-center justify-between">
