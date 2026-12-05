@@ -4,29 +4,27 @@ Origin-aware Japan trip planner (React + Vite, Cloudflare Pages Functions, Supab
 
 ## Commands
 
-- Before a PR: `npm run verify:pr` (tests, `tsc -b`, lint, prettier, i18n, catalogue checks, build, SEO, Pages Functions). Single pieces: `npm run test:run`, `npm run lint`, `npm run format:check`, `npm run validate:i18n`.
-- PR titles must start with `feat|fix|data|refactor|test|docs|chore|release|hotfix` (optionally `(scope)`), then `: `.
+- Before a PR: `npm run verify` (`-- --quick` while iterating); paste its table in the PR. Checks, CSP parity, i18n key parity, generated-file diffs, PWA, bundle secrets, workflow safety and PR titles are enforced by CI, so they are not repeated here.
 
-## Review guidelines
+## Judgment calls (no check can catch these)
 
-Review the change, not only the diff: read the callers, the tests and the generated files it touches. Report a problem only with a concrete scenario (input, state, wrong result). Rank by impact. Do not stop at style. If you find nothing, say exactly what you checked ("traced X, read tests Y, checked invariants Z"); a bare "No issues found" is not a review.
+- **Unknown is not zero.** A missing admission, toll, fare or score stays `unavailable`, never `0` or "free". Verified free needs explicit evidence, source and a valid checked date; invalid persisted facts fail closed. (`check:unknown-not-zero` only counts `?? 0` patterns in budget, transport and score code.)
+- **No invented transport.** Never present a rough estimate as a routed or verified journey, and never rank low-confidence rough travel like a routed one. Recommendation, cards, detail, budget and planner share the one origin-aware transport service, no private travel-time logic.
+- **Catalogue.** A new or changed destination needs source, `checkedAt`, review metadata and its lifecycle step. Change the source and regenerate, never hand-edit generated files.
+- **EN and JA.** No hard-coded UI text; Japanese content needs review.
+- **Security.** A new third-party origin needs a CSP change and a stated reason. Provider keys stay in `functions/`. Functions validate input, rate limit and fail closed when unconfigured. No secrets or personal data in logs, errors or artifacts.
+- **Guests and auth.** Browsing, recommendations and planning work without an account; auth and persistence failures are reported, not swallowed.
+- **Workflows.** Jobs holding secrets do not run PR code. A PR editing `.github/workflows/claude-code-review.yml` gets no Claude review: flag it for a human.
 
-Check these invariants first, they are where bugs have mattered:
+## Review
 
-- **Unknown is not zero.** A missing admission, toll, fare or score must stay `unavailable` (or another explicit state), never become `0` or "free". Verified free needs explicit evidence, source and a valid checked date. Invalid persisted facts fail closed. Guard against `?? 0`, `|| 0`, `Number(x)` on missing values in budget, transport and score code.
-- **No invented transport.** Never present a rough estimate as a routed or verified journey, and never fabricate a route for uncovered corridors. Low-confidence rough travel must not be ranked like a routed one. Recommendation, cards, detail, budget and planner must use the same origin-aware transport service rather than their own travel-time logic.
-- **Catalogue data.** Changed or new destinations need source, `checkedAt`, review metadata and the lifecycle (`draft` > `in_review` > `approved` > `published`). Generated files (`src/shared/data/destinations-index*.json`, relationship projection, `public/data`) are never hand-edited: change the source and regenerate; `check:catalog-ci` compares byte for byte.
-- **EN and JA.** Every user-visible string exists in `src/i18n/resources/en` and `ja` with the same keys and placeholders; English is the fallback, Japanese content needs review. No hard-coded UI text.
-- **Security.** `public/_headers` CSP and `SECURITY_HEADERS` in `src/seo/meta.ts` must stay identical; a new third-party origin needs a CSP change and a reason. Provider keys live only in `functions/` (server side), never in browser code or the bundle. Pages Functions validate input, rate limit and fail closed when not configured. No secrets, tokens or personal data in logs, errors, artifacts or the repo.
-- **Guests and auth.** Browsing, recommendations and planning must work without an account or a Supabase client; saving and sync go through the authenticated flow. Auth/persistence failures must be reported, not swallowed.
-- **PWA.** Changes to `public/sw.js`, caching or fixed-name data files need `check:pwa` and keep the revalidation rules in `public/_headers`.
-- **Workflows.** Secrets only through `env`, never in `run:` text. Jobs that hold secrets must not check out or execute PR code (`pull_request_target` runs the default branch's scripts only). A PR that edits `.github/workflows/claude-code-review.yml` gets no Claude review; flag that for a human.
+Read callers, tests and generated files, not only the diff. Report a problem only with a concrete scenario (input, state, wrong result), ranked by impact. With no findings, say exactly what you traced and read.
 
 ## Tests
 
-- New logic, branches, parsers, money, security and data-contract code needs a test that fails without the change. Do not weaken or delete tests to pass; say why in the PR if behaviour changed on purpose.
-- Before committing run the checklist in docs/agent-deslop.md and `npm run verify`; paste the table in the PR.
-- A passing test proves only what it asserts: a green build is not catalogue accuracy, a mocked provider is not provider availability, browser emulation is not a physical device.
+- New logic, branches, parsers, money, security and data-contract code needs a test that fails without the change. Never weaken or delete a test to pass; say why in the PR if behaviour changed on purpose.
+- Before committing, apply `docs/agent-deslop.md`.
+- A passing test proves only what it asserts: not catalogue accuracy, provider availability or a physical device.
 
 ## Do not
 

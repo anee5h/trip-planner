@@ -160,7 +160,8 @@
     "expand:kai-149-awaji-southern-nara": "tsx scripts/kai-149-awaji-southern-nara-expansion.ts",
     "expand:kai-148-shikoku-interior": "tsx scripts/kai-148-shikoku-interior-expansion.ts",
     "verify": "node scripts/verify.mjs",
-    "check:unknown-not-zero": "node scripts/check-unknown-not-zero.mjs"
+    "check:unknown-not-zero": "node scripts/check-unknown-not-zero.mjs",
+    "check:workflow-safety": "node scripts/check-workflow-safety.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",
