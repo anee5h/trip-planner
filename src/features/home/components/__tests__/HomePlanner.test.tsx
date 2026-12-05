@@ -38,6 +38,8 @@ vi.mock("react-i18next", () => ({
         "home.surprise": "Surprise me",
         "home.planner": "Trip Planner",
         "home.plannerHint": "Find your match in 30s",
+        "home.editFilters": "Edit trip filters",
+        "home.people": "2 people",
         "home.decreaseParty": "Decrease party size",
         "home.increaseParty": "Increase party size",
       })[key] ?? key,
@@ -61,6 +63,7 @@ function renderPlanner(
   document.body.appendChild(host);
   root = createRoot(host);
   const props: React.ComponentProps<typeof HomePlanner> = {
+    originLabel: "Tokyo",
     vibe: "any",
     onVibeChange: vi.fn(),
     tripDuration: "fullDay",
@@ -89,6 +92,50 @@ describe("HomePlanner terminology", () => {
     const { container } = renderPlanner();
     expect(container.textContent).toContain("Interest");
     expect(container.textContent).not.toContain("Vibe");
+  });
+
+  it("keeps the first-visit form expanded before the first search", () => {
+    const { container } = renderPlanner();
+
+    expect(
+      container.querySelector("[data-testid='home-planner-summary']"),
+    ).toBeNull();
+    expect(container.querySelector(".home-planner-card")).not.toBeNull();
+  });
+
+  it("opens the date and planner controls from the post-search summary", () => {
+    const { container } = renderPlanner({
+      hasSearched: true,
+      mobileEditorContent: (
+        <div data-testid="mobile-date-filter">Choose a date</div>
+      ),
+    });
+    const summary = container.querySelector(
+      "[data-testid='home-planner-summary']",
+    ) as HTMLButtonElement | null;
+
+    expect(summary?.textContent).toContain("Tokyo");
+    expect(summary?.textContent).toContain("Full day");
+    expect(summary?.textContent).toContain("2 people");
+    expect(summary?.textContent).toContain("Standard");
+    expect(
+      container
+        .querySelector(".home-planner-card")
+        ?.classList.contains("hidden"),
+    ).toBe(true);
+
+    act(() => summary?.click());
+    const dialog = container.querySelector('[role="dialog"]');
+    expect(dialog?.textContent).toContain("Choose a date");
+    expect(
+      dialog?.querySelector(".home-planner-card")?.classList.contains("hidden"),
+    ).toBe(false);
+
+    const close = dialog?.querySelector(
+      'button[aria-label="Close"]',
+    ) as HTMLButtonElement | null;
+    act(() => close?.click());
+    expect(container.querySelector('[role="dialog"]')).toBeNull();
   });
 
   it("keeps the homepage action row to matches and surprise me", () => {

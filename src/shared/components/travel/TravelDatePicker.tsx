@@ -195,6 +195,7 @@ export default function TravelDatePicker({
     if (!isOpen) return;
     function handleKeyDown(event: KeyboardEvent) {
       if (event.key === "Escape") {
+        event.preventDefault();
         setIsOpen(false);
         triggerRef.current?.focus();
       }
