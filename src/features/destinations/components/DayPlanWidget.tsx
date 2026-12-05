@@ -464,6 +464,18 @@ export function DayPlanWidget({
   const suitableDurationMaxHours = visitMaxHours
     ? Math.round(visitMaxHours)
     : 8;
+  const isSingleDurationEstimate =
+    visitMinHours !== undefined &&
+    visitMaxHours !== undefined &&
+    visitMinHours === visitMaxHours;
+  const suitableDurationLabel =
+    locale === "ja"
+      ? isSingleDurationEstimate
+        ? `推奨所要時間: 約${suitableDurationHours}時間`
+        : `推奨所要時間: 約${suitableDurationHours}〜${suitableDurationMaxHours}時間`
+      : isSingleDurationEstimate
+        ? `Est. duration: ~${suitableDurationHours} ${suitableDurationHours === 1 ? "hour" : "hours"}`
+        : `Est. duration: ~${suitableDurationHours}–${suitableDurationMaxHours} hours`;
 
   return (
     <Card className="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden rounded-2xl focus:outline-none focus:ring-2 focus:ring-emerald-500/50">
@@ -554,9 +566,7 @@ export function DayPlanWidget({
                   <div className="flex flex-wrap items-center gap-2 pt-1 text-[11px] font-semibold text-slate-500 dark:text-slate-300">
                     <span className="flex items-center gap-1">
                       <Clock className="w-3.5 h-3.5 text-emerald-500" />
-                      {locale === "ja"
-                        ? `推奨所要時間: 約${suitableDurationHours}〜${suitableDurationMaxHours}時間`
-                        : `Est. duration: ~${suitableDurationHours}–${suitableDurationMaxHours} hours`}
+                      {suitableDurationLabel}
                     </span>
                     <span
                       data-testid="planner-default-summary"

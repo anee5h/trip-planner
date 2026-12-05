@@ -508,6 +508,14 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     });
     const collapsedText = host.textContent ?? "";
     expect(collapsedText).toContain("Known");
+    const mobileActions = host.querySelector(
+      '[data-testid="trip-cost-actions"]',
+    );
+    expect(mobileActions?.className).toContain("flex-col");
+    expect(mobileActions?.className).toContain("sm:flex-row");
+    expect(
+      Array.from(mobileActions?.querySelectorAll("button") ?? [])[0]?.className,
+    ).toContain("w-full");
     // Click the expand toggle to show the expanded body.
     const toggleBtn = Array.from(host.querySelectorAll("button")).find((btn) =>
       btn.textContent?.includes("breakdown"),

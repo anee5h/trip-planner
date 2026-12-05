@@ -20,6 +20,7 @@ const state = vi.hoisted(() => ({
   canMutateProfile: true,
   favorite: false,
   homeStationCoords: { lat: 35.6812, lng: 139.7671 },
+  locale: "en" as "en" | "ja",
 }));
 
 vi.mock("@/shared/hooks/useAuth", () => ({
@@ -31,7 +32,7 @@ vi.mock("@/shared/context/AuthModalContext", () => ({
 }));
 
 vi.mock("@/shared/context/LocaleContext", () => ({
-  useLocale: () => ({ locale: "en", setLocale: vi.fn() }),
+  useLocale: () => ({ locale: state.locale, setLocale: vi.fn() }),
 }));
 
 vi.mock("react-i18next", () => ({
@@ -105,6 +106,7 @@ beforeEach(() => {
   state.canMutateProfile = true;
   state.favorite = false;
   state.homeStationCoords = { lat: 35.6812, lng: 139.7671 };
+  state.locale = "en";
   host = document.createElement("div");
   document.body.appendChild(host);
   root = createRoot(host);
@@ -354,6 +356,55 @@ describe("DestinationCard responsive content", () => {
 
     expect(host.textContent).toContain("home.transportModes.travelUnavailable");
   });
+
+  it.each([
+    ["en", "Typical conditions for November"],
+    ["ja", "11月の平年並みの気候"],
+  ] as const)(
+    "lets %s condition and unavailable-travel labels wrap on mobile",
+    (locale, conditionLabel) => {
+      state.locale = locale;
+      const unknownDestination = {
+        ...destination,
+        id: `unknown-transport-${locale}`,
+        prefecture: "Okinawa",
+        municipalityId: `Okinawa:unknown-${locale}`,
+        transportZoneId: "unknown",
+        transportOptions: { flight: 999 },
+      } as Destination;
+
+      act(() =>
+        root.render(
+          <MemoryRouter>
+            <DestinationCard
+              destination={unknownDestination}
+              conditionLabel={conditionLabel}
+            />
+          </MemoryRouter>,
+        ),
+      );
+
+      const condition = host.querySelector(
+        '[data-testid="destination-card-condition-label"]',
+      );
+      expect(condition?.textContent).toBe(conditionLabel);
+      expect(condition?.className).toContain("break-words");
+      expect(condition?.className).not.toContain("line-clamp-1");
+
+      const travelRow = host.querySelector(
+        '[data-testid="destination-card-travel-time"]',
+      );
+      const travelLabel = host.querySelector(
+        '[data-testid="destination-card-travel-label"]',
+      );
+      expect(travelRow?.className).toContain("whitespace-normal");
+      expect(travelLabel?.className).toContain("break-words");
+      expect(travelLabel?.className.split(/\s+/)).not.toContain("truncate");
+      expect(travelLabel?.textContent).toContain(
+        "home.transportModes.travelUnavailable",
+      );
+    },
+  );
 
   it("hides mobile labels without removing desktop items", () => {
     render();
