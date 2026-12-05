@@ -22,6 +22,7 @@ const STATIC = [
   npm("validate:localization"),
   npm("check:branding"),
   npm("check:unknown-not-zero"),
+  npm("check:workflow-safety"),
 ];
 export const FULL = [
   npm("test:run"),
