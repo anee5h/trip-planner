@@ -770,6 +770,12 @@
     "toggleMenu": "メニュー切替",
     "mobileNav": "モバイルナビゲーション",
     "estimated": "目安",
+    "evidenceStates": {
+      "partial": "一部",
+      "estimated": "推定",
+      "unverified": "未確認",
+      "unavailable": "不明"
+    },
     "back": "戻る",
     "cancel": "キャンセル",
     "save": "保存",

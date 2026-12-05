@@ -262,7 +262,6 @@ const DETAIL_COPY = {
     atAGlance: "At a glance",
     visitDuration: "Visit duration",
     openingHours: "Opening hours",
-    hoursNotVerified: "Not yet verified",
     onSiteCost: "On-site cost",
     transportExcludedShort: "Origin transport excluded",
     free: "Free",
@@ -321,7 +320,6 @@ const DETAIL_COPY = {
     atAGlance: "概要",
     visitDuration: "滞在時間",
     openingHours: "営業時間",
-    hoursNotVerified: "未確認",
     onSiteCost: "現地費用",
     transportExcludedShort: "出発地からの交通費を除く",
     free: "無料",
@@ -1479,23 +1477,21 @@ export default function DestinationDetails() {
   const glanceOpeningHours = requiresOpeningHours(destination)
     ? getLocalizedOpeningHours(destination, locale) ||
       (locale === "ja"
-        ? "未確認（公式ウェブサイトで確認してください）"
-        : "Not yet verified — check official website before visiting")
+        ? "公式ウェブサイトで確認してください"
+        : "Check the official website before visiting")
     : locale === "ja"
       ? "散策自由（個別施設により営業時間が異なります）"
       : "Open access; individual facilities may have separate hours";
-  // KAI-335: surface unverified/stale hours honestly on the detail page —
-  // the value may be legacy catalogue text without fresh verification.
-  // Only when actual hours data exists: destinations with no hours at all
-  // already show the fallback "Not yet verified — check official
-  // website before visiting" text, so no extra caption is needed.
+  // KAI-335: missing, unverified, and stale hours all keep an explicit
+  // provenance cue on the detail page.
   const hoursAssessment = getOpeningHoursAssessment(destination);
   const hasHoursData = Boolean(
     destination.businessHours || destination.openingHours,
   );
   const openingHoursUnverified =
-    hasHoursData &&
-    (hoursAssessment.status === "unverified" ||
+    requiresOpeningHours(destination) &&
+    (!hasHoursData ||
+      hoursAssessment.status === "unverified" ||
       hoursAssessment.status === "stale");
   const glanceOfficialWebsite =
     destination.placeType === "destination"
@@ -1935,7 +1931,6 @@ export default function DestinationDetails() {
                 travelTime: copy.travelTime,
                 visitDuration: copy.visitDuration,
                 openingHours: copy.openingHours,
-                hoursNotVerified: copy.hoursNotVerified,
                 officialWebsite: copy.officialWebsite,
                 onSiteCost: copy.onSiteCost,
                 transportExcluded: copy.transportExcludedShort,

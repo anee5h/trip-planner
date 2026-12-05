@@ -1,6 +1,8 @@
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
+import { I18nextProvider } from "react-i18next";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import i18n from "@/i18n";
 import { DestinationAtAGlance } from "../DestinationAtAGlance";
 import type { TripCostResult } from "@/shared/services/budget/budgetV2";
 
@@ -61,15 +63,17 @@ const notApplicableResult: TripCostResult = {
 let host: HTMLDivElement;
 let root: Root;
 
-beforeEach(() => {
+beforeEach(async () => {
+  await i18n.changeLanguage("en");
   host = document.createElement("div");
   document.body.appendChild(host);
   root = createRoot(host);
 });
 
-afterEach(() => {
+afterEach(async () => {
   act(() => root.unmount());
   host.remove();
+  await i18n.changeLanguage("en");
 });
 
 describe("DestinationAtAGlance", () => {
@@ -291,21 +295,26 @@ describe("DestinationAtAGlance", () => {
     ).not.toBeNull();
   });
 
-  it("flags unverified opening hours with a caveat (KAI-335)", () => {
+  it("flags unverified opening hours with the shared state badge (KAI-335)", () => {
     act(() => {
       root.render(
-        <DestinationAtAGlance
-          locale="en"
-          openingHours="09:00 - 17:00 (Daily)"
-          openingHoursUnverified
-          labels={{ ...labels, hoursNotVerified: "Not yet verified" }}
-        />,
+        <I18nextProvider i18n={i18n}>
+          <DestinationAtAGlance
+            locale="en"
+            openingHours="09:00 - 17:00 (Daily)"
+            openingHoursUnverified
+            labels={labels}
+          />
+        </I18nextProvider>,
       );
     });
 
     const text = host.textContent ?? "";
     expect(text).toContain("09:00 - 17:00 (Daily)");
-    expect(text).toContain("Not yet verified");
+    expect(text).toContain("Not verified");
+    expect(
+      host.querySelector('[data-evidence-state="unverified"]'),
+    ).not.toBeNull();
   });
 
   it("hides the caveat when opening hours are verified (KAI-335)", () => {
@@ -314,7 +323,7 @@ describe("DestinationAtAGlance", () => {
         <DestinationAtAGlance
           locale="en"
           openingHours="09:00 - 17:00 (Daily)"
-          labels={{ ...labels, hoursNotVerified: "Not yet verified" }}
+          labels={labels}
         />,
       );
     });
@@ -324,19 +333,25 @@ describe("DestinationAtAGlance", () => {
     expect(text).not.toContain("Not yet verified");
   });
 
-  it("renders the caveat in Japanese when unverified (KAI-335)", () => {
+  it("renders the shared unverified label in Japanese (KAI-335)", async () => {
+    await i18n.changeLanguage("ja");
     act(() => {
       root.render(
-        <DestinationAtAGlance
-          locale="ja"
-          openingHours="09:00 - 17:00 (Daily)"
-          openingHoursUnverified
-          labels={{ ...labels, hoursNotVerified: "未確認" }}
-        />,
+        <I18nextProvider i18n={i18n}>
+          <DestinationAtAGlance
+            locale="ja"
+            openingHours="09:00 - 17:00 (Daily)"
+            openingHoursUnverified
+            labels={labels}
+          />
+        </I18nextProvider>,
       );
     });
 
     expect(host.textContent).toContain("未確認");
+    expect(
+      host.querySelector('[data-evidence-state="unverified"]'),
+    ).not.toBeNull();
   });
 
   it("renders the Get directions link under travel time (KAI hero rework)", () => {

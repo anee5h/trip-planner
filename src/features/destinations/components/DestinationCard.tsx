@@ -18,6 +18,7 @@ import {
   CardHeader,
 } from "@/shared/components/ui/card";
 import { Badge } from "@/shared/components/ui/badge";
+import { EvidenceStateBadge } from "@/shared/components/ui/EvidenceStateBadge";
 import { calculateTripEstimateForVisit } from "@/shared/services/budget/tripEstimateEngine";
 import { Button } from "@/shared/components/ui/button";
 import {
@@ -859,74 +860,93 @@ export default function DestinationCard({
                             : "Visit time unavailable"}
                     </span>
                   </div>
-                  <div className="flex min-w-0 items-center whitespace-nowrap md:col-span-2">
-                    <JapaneseYen className="mr-1.5 size-3.5 shrink-0 text-slate-500 md:size-4" />
-                    <span
-                      data-testid={
-                        cardEstimate && cardEstimate.scope !== "complete"
-                          ? "destination-card-cost-scope"
-                          : undefined
-                      }
-                      className={
-                        cardEstimate && cardEstimate.scope !== "complete"
-                          ? "min-w-0 whitespace-normal break-words leading-tight"
-                          : "truncate"
-                      }
-                      title={
-                        cardEstimate && cardEstimate.scope !== "complete"
-                          ? cardEstimate.scope === "on_site" ||
-                            cardEstimate.scope === "partial_on_site"
-                            ? t("planner.budgetEstimate.onSiteEstimate")
-                            : cardEstimate.scope ===
-                                "partial_origin_unavailable"
-                              ? t(
-                                  "planner.budgetEstimate.partialOriginUnavailable",
-                                )
-                              : t("planner.budgetEstimate.partialTotal")
-                          : undefined
-                      }
+                  <div
+                    data-testid="destination-card-cost-row"
+                    className="flex min-w-0 flex-wrap items-center gap-x-1.5 gap-y-1 md:col-span-2"
+                  >
+                    <div
+                      data-testid="destination-card-cost-value-group"
+                      className="flex min-w-fit flex-auto items-center gap-x-1.5"
                     >
-                      {(() => {
-                        // KAI-276: partial completeness does not define scope.
-                        // The canonical origin component decides whether this
-                        // known subtotal is on-site-only or includes origin
-                        // transport while another required component is missing.
-                        if (cardEstimate && cardEstimate.scope !== "complete") {
-                          const range = formatTravellerEstimateRange(
-                            cardBudgetRange,
-                            cardEstimate.quality,
-                            locale,
-                          );
-                          if (cardEstimate.scope === "on_site") {
-                            return `${range} · ${t("planner.budgetEstimate.onSiteShort")}`;
-                          }
-                          const known = formatLocalizedJPYRange(
-                            cardBudgetRange,
-                            locale,
-                          );
-                          const qualifier =
-                            cardEstimate.scope === "partial_on_site"
-                              ? t("planner.budgetEstimate.onSiteShort")
+                      <JapaneseYen className="size-3.5 shrink-0 text-slate-500 md:size-4" />
+                      <span
+                        data-testid={
+                          cardEstimate && cardEstimate.scope !== "complete"
+                            ? "destination-card-cost-scope"
+                            : undefined
+                        }
+                        data-cost-value="true"
+                        className={
+                          cardEstimate && cardEstimate.scope !== "complete"
+                            ? "flex-auto whitespace-normal break-words leading-tight"
+                            : "flex-auto truncate"
+                        }
+                        title={
+                          cardEstimate && cardEstimate.scope !== "complete"
+                            ? cardEstimate.scope === "on_site" ||
+                              cardEstimate.scope === "partial_on_site"
+                              ? t("planner.budgetEstimate.onSiteEstimate")
                               : cardEstimate.scope ===
                                   "partial_origin_unavailable"
                                 ? t(
                                     "planner.budgetEstimate.partialOriginUnavailable",
                                   )
-                                : t("planner.budgetEstimate.partialTotal");
-                          return `${t("planner.budgetEstimate.knownSubtotal")} ${known} · ${qualifier}`;
+                                : t("planner.budgetEstimate.partialTotal")
+                            : undefined
                         }
-                        return formatTravellerEstimateRange(
-                          cardBudgetRange,
-                          cardEstimate?.quality,
-                          locale,
-                        );
-                      })()}
-                      {partySize > 1
-                        ? locale === "ja"
-                          ? `（${partySize}人分）`
-                          : ` for ${partySize}`
-                        : ""}
-                    </span>
+                      >
+                        {(() => {
+                          // KAI-276: partial completeness does not define scope.
+                          // The canonical origin component decides whether this
+                          // known subtotal is on-site-only or includes origin
+                          // transport while another required component is missing.
+                          if (
+                            cardEstimate &&
+                            cardEstimate.scope !== "complete"
+                          ) {
+                            const range = formatTravellerEstimateRange(
+                              cardBudgetRange,
+                              cardEstimate.quality,
+                              locale,
+                            );
+                            if (cardEstimate.scope === "on_site") {
+                              return `${range} · ${t("planner.budgetEstimate.onSiteShort")}`;
+                            }
+                            const known = formatLocalizedJPYRange(
+                              cardBudgetRange,
+                              locale,
+                            );
+                            const qualifier =
+                              cardEstimate.scope === "partial_on_site"
+                                ? t("planner.budgetEstimate.onSiteShort")
+                                : cardEstimate.scope ===
+                                    "partial_origin_unavailable"
+                                  ? t(
+                                      "planner.budgetEstimate.partialOriginUnavailable",
+                                    )
+                                  : t("planner.budgetEstimate.partialTotal");
+                            return `${t("planner.budgetEstimate.knownSubtotal")} ${known} · ${qualifier}`;
+                          }
+                          return formatTravellerEstimateRange(
+                            cardBudgetRange,
+                            cardEstimate?.quality,
+                            locale,
+                          );
+                        })()}
+                        {partySize > 1
+                          ? locale === "ja"
+                            ? `（${partySize}人分）`
+                            : ` for ${partySize}`
+                          : ""}
+                      </span>
+                    </div>
+                    {cardEstimate &&
+                      cardEstimate.scope.startsWith("partial") && (
+                        <EvidenceStateBadge state="partial" />
+                      )}
+                    {cardEstimate && cardEstimate.quality !== "verified" && (
+                      <EvidenceStateBadge state="estimated" />
+                    )}
                   </div>
                   {(durationEst?.isBorderline || durationEst?.isImpossible) && (
                     <div
