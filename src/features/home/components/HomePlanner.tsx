@@ -667,6 +667,8 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
       if (!desktopViewport.matches) return;
       const editor = mobileEditorRef.current;
       if (editor?.open) editor.close();
+      setMobileField(null);
+      mobileFieldOpenerRef.current = null;
       closeMobileEditor();
     };
     closeForDesktop();

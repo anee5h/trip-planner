@@ -141,9 +141,16 @@ test.describe("KAI-420 homepage preference cleanup", () => {
     await summary.click();
     const editor = page.getByRole("dialog", { name: "Edit trip filters" });
     await expect(editor).toBeVisible();
+    await editor
+      .getByTestId("home-planner-row")
+      .filter({ hasText: /Duration/ })
+      .click();
+    const durationPicker = page.getByRole("dialog", { name: "Duration" });
+    await expect(durationPicker).toBeVisible();
 
     await page.setViewportSize({ width: 1180, height: 820 });
     await expect(editor).toHaveCount(0);
+    await expect(durationPicker).toHaveCount(0);
 
     const desktopPartySize = planner.locator(
       ".hidden.lg\\:flex [data-testid='home-party-size']",
@@ -152,6 +159,11 @@ test.describe("KAI-420 homepage preference cleanup", () => {
     const partySizeBefore = Number(await desktopPartySize.textContent());
     await planner.getByRole("button", { name: "Increase party size" }).click();
     await expect(desktopPartySize).toHaveText(String(partySizeBefore + 1));
+
+    await page.setViewportSize({ width: 820, height: 1180 });
+    await expect(summary).toBeVisible();
+    await expect(editor).toHaveCount(0);
+    await expect(durationPicker).toHaveCount(0);
   });
 
   test("keeps the calendar inside the tablet sheet and closes one layer per Escape", async ({
