@@ -49,6 +49,11 @@ const mockPoi: Destination = {
   businessHours: "09:00 - 18:00",
 } as unknown as Destination;
 
+const singleDurationPoi = {
+  ...mockPoi,
+  recommendedVisitHours: { min: 2, max: 2 },
+} as Destination;
+
 describe("KAI-121 DayPlanWidget catalogue states", () => {
   it("pending catalogue shows a loading state, NOT the ineligible message", () => {
     render(
@@ -79,6 +84,27 @@ describe("KAI-121 DayPlanWidget catalogue states", () => {
     const text = host!.textContent ?? "";
     expect(text).toContain("Est. duration:");
   });
+
+  it.each([
+    ["en", "Est. duration: ~2 hours", "2–2"],
+    ["ja", "推奨所要時間: 約2時間", "2〜2"],
+  ] as const)(
+    "collapses an equal visit-duration range in %s",
+    (locale, expectedLabel, repeatedRange) => {
+      render(
+        <DayPlanWidget
+          destination={singleDurationPoi}
+          locale={locale}
+          eligible={true}
+          catalogueLoading={false}
+          catalogueError={null}
+        />,
+      );
+      const text = host!.textContent ?? "";
+      expect(text).toContain(expectedLabel);
+      expect(text).not.toContain(repeatedRange);
+    },
+  );
 
   it("load failure presents an explicit retry/error state", () => {
     render(

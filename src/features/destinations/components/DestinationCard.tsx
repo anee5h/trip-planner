@@ -728,7 +728,10 @@ export default function DestinationCard({
                 {/* Forecast/seasonal condition label for the planned date: clearly
                 labelled evidence, never a fake forecast icon. */}
                 {conditionLabel && (
-                  <p className="mb-1.5 line-clamp-1 text-[10px] font-semibold text-emerald-700 dark:text-emerald-300">
+                  <p
+                    data-testid="destination-card-condition-label"
+                    className="mb-1.5 break-words text-[10px] font-semibold leading-snug text-emerald-700 dark:text-emerald-300"
+                  >
                     {conditionLabel}
                   </p>
                 )}
@@ -811,7 +814,7 @@ export default function DestinationCard({
                     return (
                       <div
                         data-testid="destination-card-travel-time"
-                        className={`flex min-w-0 gap-1 ${isSavedVariant ? "items-start whitespace-normal text-[11px]" : "items-center whitespace-nowrap"}`}
+                        className={`flex min-w-0 gap-1 ${isSavedVariant ? "items-start whitespace-normal text-[11px]" : "items-start whitespace-normal md:flex-nowrap md:items-center md:whitespace-nowrap"}`}
                       >
                         <Icon className="mr-0 size-3.5 shrink-0 text-slate-500 md:size-4" />
                         {scopeLabel && !isSameAnchor && (
@@ -823,8 +826,12 @@ export default function DestinationCard({
                           </span>
                         )}
                         <span
+                          data-testid="destination-card-travel-label"
+                          title={formattedTime || cardCopy.travelUnavailable}
                           className={
-                            isSavedVariant ? "break-words" : "truncate"
+                            isSavedVariant
+                              ? "min-w-0 break-words"
+                              : "min-w-0 break-words md:truncate"
                           }
                         >
                           {formattedTime || cardCopy.travelUnavailable}
