@@ -40,6 +40,9 @@ jobs:
       - name: Translation Parity
         run: npm run validate:i18n
 
+      - name: Workflow safety
+        run: npm run check:workflow-safety
+
   tests:
     runs-on: ubuntu-latest
     # KAI-226 transport stack grew the unit suite (~3.4k tests, ~8 min on a
