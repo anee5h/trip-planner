@@ -29,4 +29,36 @@ describe("check-workflow-safety", () => {
     const steps = `      - uses: actions/checkout@v4\n        with:\n          ref: \${{ github.event.pull_request.head.sha }}`;
     expect(findProblems(wf("pull_request", steps))).toEqual([]);
   });
+
+  const head = `\n      - uses: actions/checkout@v4\n        with:\n          ref: \${{ github.event.pull_request.head.sha }}`;
+  const job = `jobs:\n  j:\n    steps:${head}\n`;
+  it.each([
+    ["scalar", "on: pull_request_target\n"],
+    ["flow list", "on: [push, pull_request_target]\n"],
+    ["block list", "on:\n  - push\n  - workflow_run\n"],
+  ])("rejects PR head checkout under pull_request_target as %s", (_n, on) => {
+    expect(findProblems(on + job)).toHaveLength(1);
+  });
+  it("ignores an event name that only appears in a comment", () => {
+    expect(findProblems("on: push # not pull_request_target\n" + job)).toEqual(
+      [],
+    );
+  });
+  it.each(["secrets['T']", "secrets [ 'T' ]", "github.token"])(
+    "rejects %s in run text but accepts it in env",
+    (expr) => {
+      const run = `jobs:\n  j:\n    steps:\n      - run: echo \${{ ${expr} }}\n`;
+      expect(findProblems(run)).toHaveLength(1);
+      const env = `jobs:\n  j:\n    steps:\n      - env:\n          T: \${{ ${expr} }}\n        run: echo "$T"\n`;
+      expect(findProblems(env)).toEqual([]);
+    },
+  );
+  it("ignores a comment on a block-scalar run header", () => {
+    const steps = `      - run: | # gets \${{ secrets.T }} via env\n          echo hi`;
+    expect(findProblems(wf("push", steps))).toEqual([]);
+  });
+  it("still rejects a secret on the line after a commented run header", () => {
+    const steps = `      - run: | # note\n          echo \${{ secrets.T }}`;
+    expect(findProblems(wf("push", steps))).toHaveLength(1);
+  });
 });

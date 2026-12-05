@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
  * Enforces the CLAUDE.md "Workflows" invariant over .github/workflows/*.yml:
- *  1. `${{ secrets.X }}` never appears inside a `run:` block (pass it via `env:`).
- *     GITHUB_TOKEN is allowed nowhere in `run:` either, for the same reason.
+ *  1. `${{ secrets.X }}`, `${{ secrets['X'] }}` and `${{ github.token }}` never
+ *     appear inside a `run:` block (pass them via `env:`).
  *  2. A workflow triggered by `pull_request_target` or `workflow_run` never checks
  *     out the PR head (`ref:` naming head.sha, head.ref, head_ref or head.repo).
  * Line based on purpose (no YAML dependency); deliberately over-inclusive.
@@ -12,8 +12,10 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 
 const DIR = ".github/workflows";
-const SECRET_IN_RUN = /\$\{\{\s*secrets\./;
-const PRIVILEGED = /^\s*(pull_request_target|workflow_run)\s*:/m;
+// Any expression reading `secrets.X`, `secrets['X']` or the `github.token` alias.
+const SECRET_IN_RUN = /\$\{\{[^}]*\b(?:secrets\s*[.[]|github\.token\b)/;
+// Matches the event name in any `on:` form: mapping key, scalar, flow list, block list.
+const PRIVILEGED_EVENT = /\b(?:pull_request_target|workflow_run)\b/;
 const PR_HEAD_REF =
   /^\s*ref:\s*.*(head\.sha|head\.ref|head_ref|head\.repo|workflow_run\.head)/;
 
@@ -21,7 +23,17 @@ const PR_HEAD_REF =
 export function findProblems(text) {
   const lines = text.split("\n");
   const problems = [];
-  const privileged = PRIVILEGED.test(text);
+  const onSection = lines
+    .slice(
+      0,
+      Math.max(
+        0,
+        lines.findIndex((l) => /^jobs\s*:/.test(l)),
+      ),
+    )
+    .map((l) => l.replace(/(^|\s)#.*$/, ""))
+    .join("\n");
+  const privileged = PRIVILEGED_EVENT.test(onSection);
   let runIndent = null; // indent of the `run:` key while inside its block
   lines.forEach((line, i) => {
     const indent = line.length - line.trimStart().length;
@@ -30,7 +42,9 @@ export function findProblems(text) {
     const runKey = /^(\s*)(?:-\s+)?run:\s*(.*)$/.exec(line);
     if (runKey) {
       runIndent = runKey[1].length + (line.trimStart().startsWith("-") ? 2 : 0);
-      if (SECRET_IN_RUN.test(runKey[2]))
+      // A comment after a block-scalar header (`run: | # note`) is not shell text.
+      const value = /^[|>]/.test(runKey[2]) ? "" : runKey[2];
+      if (SECRET_IN_RUN.test(value))
         problems.push(`line ${i + 1}: secret expanded in run: text, use env:`);
     } else if (runIndent !== null && SECRET_IN_RUN.test(line)) {
       problems.push(`line ${i + 1}: secret expanded in run: text, use env:`);
