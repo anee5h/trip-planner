@@ -7,6 +7,7 @@ import {
   HOME_TITLE,
   MAX_META_DESCRIPTION_LENGTH,
   SHARE_COPY,
+  SECURITY_HEADERS,
   restorePageMeta,
   setPageMeta,
   websiteJsonLd,
@@ -91,5 +92,45 @@ describe("KAI-114 Japanese brand SEO", () => {
     expect(shell).toContain(
       `<script type="application/ld+json">${websiteJsonLd()}</script>`,
     );
+  });
+
+  it("self-hosts the four Geist weights and limits font requests to this origin", () => {
+    const shell = readFileSync(
+      path.resolve(process.cwd(), "index.html"),
+      "utf8",
+    );
+    const styles = readFileSync(
+      path.resolve(process.cwd(), "src/index.css"),
+      "utf8",
+    );
+    const staticHeaders = readFileSync(
+      path.resolve(process.cwd(), "public/_headers"),
+      "utf8",
+    );
+    const csp = SECURITY_HEADERS["Content-Security-Policy"];
+
+    expect(shell).toContain('rel="preload"');
+    expect(shell).toContain(
+      'href="/assets/fonts/geist-latin-400-ead637fd.woff2"',
+    );
+    expect(shell).toContain('as="font"');
+    expect(shell).toContain('type="font/woff2"');
+    expect(shell).not.toContain("fonts.bunny.net");
+    const declaredWeights = styles.match(/font-weight: (400|600|700|800);/g);
+    expect(declaredWeights).toHaveLength(8);
+    expect(new Set(declaredWeights)).toEqual(
+      new Set([
+        "font-weight: 400;",
+        "font-weight: 600;",
+        "font-weight: 700;",
+        "font-weight: 800;",
+      ]),
+    );
+    expect(csp).toContain("style-src 'self' 'unsafe-inline'; font-src 'self';");
+    expect(csp).not.toContain("fonts.bunny.net");
+    expect(staticHeaders).toContain(
+      "style-src 'self' 'unsafe-inline'; font-src 'self';",
+    );
+    expect(staticHeaders).not.toContain("fonts.bunny.net");
   });
 });

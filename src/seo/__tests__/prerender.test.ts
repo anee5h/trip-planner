@@ -146,7 +146,7 @@ describe("KAI-68 prerender: destination HTML", () => {
     expect(html).toContain(`<meta charset="UTF-8" />`);
   });
 
-  it("preserves shell head assets (favicon, theme-color, preconnect, multi-line Bunny Fonts) while swapping metadata", () => {
+  it("preserves shell head assets and the local font preload while swapping metadata", () => {
     const shellWithHeadAssets = `<!doctype html>
 <html lang="en">
   <head>
@@ -154,10 +154,12 @@ describe("KAI-68 prerender: destination HTML", () => {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
     <meta name="theme-color" content="#243C58" />
-    <link rel="preconnect" href="https://fonts.bunny.net" />
     <link
-      href="https://fonts.bunny.net/css?family=geist:400,500,600,700,800,900&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      href="/assets/fonts/geist-latin-400-ead637fd.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
     />
     <title>Meguruto: めぐると、見つかる。</title>
   </head>
@@ -173,11 +175,12 @@ describe("KAI-68 prerender: destination HTML", () => {
     );
     expect(html).toContain(`href="/favicon.svg?v=2"`);
     expect(html).toContain(`name="theme-color" content="#243C58"`);
-    expect(html).toContain(`href="https://fonts.bunny.net"`);
-    // The multi-line Bunny Fonts stylesheet must survive VERBATIM — the
-    // element-aware filter must not destroy legitimate multi-line <link>.
-    expect(html).toContain("https://fonts.bunny.net/css?family=");
-    expect(html).toContain('rel="stylesheet"');
+    expect(html).toContain(
+      `href="/assets/fonts/geist-latin-400-ead637fd.woff2"`,
+    );
+    expect(html).toContain('rel="preload"');
+    expect(html).toContain('as="font"');
+    expect(html).not.toContain("fonts.bunny.net");
     expect(html).not.toContain(`めぐると、見つかる。`);
   });
 
