@@ -96,6 +96,7 @@ import {
 import { DestinationDetailsSkeleton } from "@/shared/components/ui/Skeleton";
 import { BucketListButton } from "@/shared/components/ui/BucketListButton";
 import { useDelayedSkeleton } from "@/shared/hooks/useDelayedSkeleton";
+import { JAPAN_TIME_ZONE } from "@/shared/utils/season";
 import { useDestinationRelationships } from "@/shared/hooks/useDestinationRelationships";
 import {
   WalkingIntensityRow,
@@ -2990,10 +2991,12 @@ export default function DestinationDetails() {
                     ) : (
                       <div className="space-y-4">
                         {forecast.map((day, idx) => {
-                          const dateObj = new Date(day.date);
-                          const dayName = dateObj.toLocaleDateString(
+                          const japanMidnight = new Date(
+                            `${day.date}T00:00:00+09:00`,
+                          );
+                          const dayName = japanMidnight.toLocaleDateString(
                             locale === "ja" ? "ja-JP" : "en-US",
-                            { weekday: "long" },
+                            { weekday: "long", timeZone: JAPAN_TIME_ZONE },
                           );
                           const desc = getWeatherDescription(day.weatherCode);
                           return (

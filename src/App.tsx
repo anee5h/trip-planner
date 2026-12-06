@@ -5,7 +5,7 @@ import {
   Navigate,
   useLocation,
 } from "react-router-dom";
-import { lazy, Suspense, useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { AuthProvider } from "./shared/hooks/useAuth";
 import Navbar from "./shared/components/layout/Navbar";
 import Footer from "./shared/components/layout/Footer";
@@ -157,6 +157,12 @@ function RecoveryShell() {
 function StandardShell() {
   const [compareModalOpen, setCompareModalOpen] = useState(false);
   const compareModalMounted = useOpenedOnce(compareModalOpen);
+  const compareModalOpenerRef = useRef<HTMLButtonElement | null>(null);
+  const mainContentRef = useRef<HTMLElement | null>(null);
+  const openCompareModal = (trigger: HTMLButtonElement) => {
+    compareModalOpenerRef.current = trigger;
+    setCompareModalOpen(true);
+  };
 
   return (
     <>
@@ -171,18 +177,20 @@ function StandardShell() {
           >
             <Navbar />
             <AnalyticsConsentBanner />
-            <main className="flex-grow">
+            <main ref={mainContentRef} tabIndex={-1} className="flex-grow">
               <AppRoutes />
             </main>
             <Footer />
             <BottomNav />
             <PendingPersistenceResume />
-            <CompareFloatingBar onOpenModal={() => setCompareModalOpen(true)} />
+            <CompareFloatingBar onOpenModal={openCompareModal} />
             {compareModalMounted && (
               <ModalBoundary>
                 <CompareModal
                   isOpen={compareModalOpen}
                   onClose={() => setCompareModalOpen(false)}
+                  opener={compareModalOpenerRef.current}
+                  fallbackFocus={mainContentRef.current}
                 />
               </ModalBoundary>
             )}

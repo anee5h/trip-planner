@@ -149,6 +149,23 @@ describe("TripStore — guest origin ownership (provider level)", () => {
 
     expect(store.homeStation).toBe("Tokyo Station");
     expect(store.homeStationCoords).toEqual({ lat: 35.6812, lng: 139.7671 });
+    expect(store.hasExplicitSavedOrigin).toBe(false);
+  });
+
+  it("recognizes an explicitly saved Tokyo origin separately from the default", () => {
+    render();
+    expect(store.homeStation).toBe("Tokyo Station");
+    expect(store.hasExplicitSavedOrigin).toBe(false);
+
+    act(() =>
+      store.setOriginLocation({
+        label: "Tokyo Station",
+        coordinates: { lat: 35.6812, lng: 139.7671 },
+        source: "station",
+      }),
+    );
+
+    expect(store.hasExplicitSavedOrigin).toBe(true);
   });
 
   it("malformed origin with missing coordinates falls back to Tokyo Station", () => {

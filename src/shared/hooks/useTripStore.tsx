@@ -101,6 +101,7 @@ interface TripStoreContextType {
   homeStation: string;
   savedHomeStation: string;
   homeStationCoords?: { lat: number; lng: number };
+  hasExplicitSavedOrigin: boolean;
   homeStationTransportZoneId?: TransportZoneId;
   scheduledTransitOriginProductId?: ScheduledTransitOriginProductId;
   originSource: OriginSource;
@@ -897,6 +898,9 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
         homeStation: activeOrigin.location.label,
         savedHomeStation: savedOrigin.label,
         homeStationCoords: activeOrigin.location.coordinates,
+        hasExplicitSavedOrigin:
+          savedOrigin.source !== "default" &&
+          isValidCoordinates(savedOrigin.coordinates),
         homeStationTransportZoneId: activeOrigin.location.transportZoneId,
         scheduledTransitOriginProductId:
           activeOrigin.source === "saved"
