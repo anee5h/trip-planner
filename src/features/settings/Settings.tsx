@@ -687,42 +687,7 @@ export default function Settings() {
               </div>
             )}
 
-            {/* ── Data ── */}
-            {activeSection === "data" && (
-              <div className="space-y-6">
-                <div>
-                  <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-                    {t("ui.dataExport")}
-                  </h3>
-                  <p className="text-xs text-slate-500 dark:text-slate-300">
-                    {t("settings.dataHelp")}
-                  </p>
-                </div>
-
-                <div className="space-y-3">
-                  <AnalyticsConsentSetting />
-                  <p className="text-xs text-slate-500 dark:text-slate-300">
-                    {t("settings.dataDescription")}
-                  </p>
-                  <Button
-                    type="button"
-                    variant="outline"
-                    onClick={handleExportData}
-                    className="rounded-xl text-xs font-bold flex items-center gap-2"
-                  >
-                    <Download className="w-3.5 h-3.5" />{" "}
-                    {t("settings.exportButton")}
-                  </Button>
-                </div>
-
-                <AccountDeletionSection
-                  initialPendingResult={pendingDeletionResult}
-                  onDeleted={() => navigate("/", { replace: true })}
-                />
-              </div>
-            )}
-
-            {/* Save — hidden for appearance (immediate) and data (export-only) */}
+            {/* Save — hidden for appearance (immediate) and data (outside form) */}
             {activeSection !== "data" && activeSection !== "appearance" && (
               <div className="border-t border-slate-100 dark:border-slate-800 pt-4 flex justify-end">
                 <Button
@@ -736,6 +701,42 @@ export default function Settings() {
               </div>
             )}
           </form>
+
+          {/* ── Data (rendered outside settings <form> so Enter inside deletion
+               confirmation never submits unrelated travel/account settings) ── */}
+          {activeSection === "data" && (
+            <div className="space-y-6">
+              <div>
+                <h3 className="text-lg font-bold text-slate-900 dark:text-white">
+                  {t("ui.dataExport")}
+                </h3>
+                <p className="text-xs text-slate-500 dark:text-slate-300">
+                  {t("settings.dataHelp")}
+                </p>
+              </div>
+
+              <div className="space-y-3">
+                <AnalyticsConsentSetting />
+                <p className="text-xs text-slate-500 dark:text-slate-300">
+                  {t("settings.dataDescription")}
+                </p>
+                <Button
+                  type="button"
+                  variant="outline"
+                  onClick={handleExportData}
+                  className="rounded-xl text-xs font-bold flex items-center gap-2"
+                >
+                  <Download className="w-3.5 h-3.5" />{" "}
+                  {t("settings.exportButton")}
+                </Button>
+              </div>
+
+              <AccountDeletionSection
+                initialPendingResult={pendingDeletionResult}
+                onDeleted={() => navigate("/", { replace: true })}
+              />
+            </div>
+          )}
         </div>
       </div>
     </div>

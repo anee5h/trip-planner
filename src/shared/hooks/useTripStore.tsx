@@ -351,6 +351,7 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
 
   const {
     profileSyncStatus,
+    isRepairingOrigin,
     tripSyncStatus,
     retryProfileHydration,
     retryTripHydration,
@@ -380,7 +381,9 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
   });
 
   const canMutateProfile =
-    !user || profileSyncStatus === "ready" || profileSyncStatus === "saving";
+    !user ||
+    profileSyncStatus === "ready" ||
+    (profileSyncStatus === "saving" && !isRepairingOrigin);
 
   // Station selection is separately unblocked during the recoverable
   // origin_error state so the user can correct the unresolved station.

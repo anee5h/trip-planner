@@ -5,7 +5,10 @@ import { supabase } from "@/lib/supabase";
 import { executeClearProfile } from "./clearProfileOrchestration";
 import type { ClearProfileResult } from "./clearProfileResult";
 import { reportAuthFailureIfOperational } from "@/shared/utils/errorReporter";
-import { executePendingAccountDeletionIfRequested } from "@/shared/utils/pendingAccountDeletion";
+import {
+  clearAccountDeletionPending,
+  executePendingAccountDeletionIfRequested,
+} from "@/shared/utils/pendingAccountDeletion";
 import { recommendationAnalytics } from "@/shared/services/analytics/RecommendationAnalyticsService";
 import { discardPendingPersistenceIntent } from "@/shared/services/auth/PendingPersistenceIntent";
 import {
@@ -35,13 +38,18 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     // OAuth providers return cancellation/failure in the URL. Discard a
     // pending signup intent before any auth event can mistake a later login
     // for a completed registration.
+    let isDeleteReauthCallback = false;
     if (typeof window !== "undefined") {
+      const searchParams = new URLSearchParams(window.location.search);
       const authError =
-        new URLSearchParams(window.location.search).get("error") ||
+        searchParams.get("error") ||
         new URLSearchParams(window.location.hash.slice(1)).get("error");
       if (authError) {
         recommendationAnalytics.trackPendingSignupError("oauth_callback");
         discardPendingPersistenceIntent();
+        clearAccountDeletionPending();
+      } else if (searchParams.get("delete_reauth") === "1") {
+        isDeleteReauthCallback = true;
       }
     }
 
@@ -52,7 +60,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       setUser(session?.user ?? null);
       setLoading(false);
       if (session?.access_token && !passwordRecovery) {
-        void executePendingAccountDeletionIfRequested();
+        if (isDeleteReauthCallback) {
+          void executePendingAccountDeletionIfRequested();
+        }
         recommendationAnalytics.trackPendingSignupCompletion();
       }
     };

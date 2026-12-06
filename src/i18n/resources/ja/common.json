@@ -1001,6 +1001,8 @@
     "deleteAccountCancel": "キャンセル",
     "deleteAccountConfirmAction": "アカウントを完全に削除する",
     "deleteAccountError": "削除に失敗しました。データは削除されていません。再試行しても安全です。",
+    "profileInitFailed": "保存プロフィールの初期化に失敗しました。もう一度お試しください。",
+    "tripsLoadFailed": "保存した旅行の読み込みに失敗しました。もう一度お試しください。",
     "deleteAccountPartialError": "一部のデータは削除されましたが、アカウントはまだ有効です。再試行してください。再試行は安全で、削除を完了できます。",
     "deleteAccountAuthFailed": "データは削除されましたが、アカウント自体の削除に失敗しました。再試行してください。再試行は安全です。",
     "deleteAccountSessionExpired": "セッションの有効期限が切れました。もう一度サインインして再試行してください。",

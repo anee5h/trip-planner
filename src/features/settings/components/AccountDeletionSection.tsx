@@ -12,6 +12,7 @@ import {
 import {
   clearAccountDeletionPending,
   markAccountDeletionPending,
+  subscribeAccountDeletionResult,
   takeAccountDeletionResult,
 } from "@/shared/utils/pendingAccountDeletion";
 
@@ -76,11 +77,17 @@ export default function AccountDeletionSection({
   };
 
   useEffect(() => {
+    const surfaceFailure = (result: AccountDeletionResult) => {
+      if (!result.ok) {
+        setDeleteAccountConfirm(true);
+        setDeleteAccountError(deletionFailureMessage(result));
+      }
+    };
     const pendingResult = initialPendingResult ?? takeAccountDeletionResult();
-    if (pendingResult && !pendingResult.ok) {
-      setDeleteAccountConfirm(true);
-      setDeleteAccountError(deletionFailureMessage(pendingResult));
+    if (pendingResult) {
+      surfaceFailure(pendingResult);
     }
+    return subscribeAccountDeletionResult(surfaceFailure);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [initialPendingResult]);
 
@@ -133,7 +140,7 @@ export default function AccountDeletionSection({
       const { error } = await supabase.auth.signInWithOAuth({
         provider,
         options: {
-          redirectTo: `${window.location.origin}${window.location.pathname}?section=data`,
+          redirectTo: `${window.location.origin}${window.location.pathname}?section=data&delete_reauth=1`,
         },
       });
       if (error) {
@@ -193,7 +200,18 @@ export default function AccountDeletionSection({
           {t("settings.deleteAccountTitle")}
         </button>
       ) : (
-        <div className="space-y-3 p-4 bg-red-50 dark:bg-red-500/10 rounded-xl border border-red-100 dark:border-red-500/20">
+        <form
+          onSubmit={(e) => {
+            e.preventDefault();
+            if (
+              !deletingAccount &&
+              deleteTyped === t("settings.deleteAccountConfirmPlaceholder")
+            ) {
+              void handleDeleteAccount();
+            }
+          }}
+          className="space-y-3 p-4 bg-red-50 dark:bg-red-500/10 rounded-xl border border-red-100 dark:border-red-500/20"
+        >
           <p className="text-xs text-red-600 dark:text-red-400 font-medium">
             {t("settings.deleteAccountIrreversible")}
           </p>
@@ -251,8 +269,16 @@ export default function AccountDeletionSection({
               {t("settings.deleteAccountCancel")}
             </Button>
             <Button
-              type="button"
-              onClick={() => void handleDeleteAccount()}
+              type="submit"
+              onClick={(e) => {
+                e.preventDefault();
+                if (
+                  !deletingAccount &&
+                  deleteTyped === t("settings.deleteAccountConfirmPlaceholder")
+                ) {
+                  void handleDeleteAccount();
+                }
+              }}
               disabled={
                 deletingAccount ||
                 deleteTyped !== t("settings.deleteAccountConfirmPlaceholder")
@@ -262,7 +288,7 @@ export default function AccountDeletionSection({
               {deletingAccount ? "…" : t("settings.deleteAccountConfirmAction")}
             </Button>
           </div>
-        </div>
+        </form>
       )}
     </div>
   );
