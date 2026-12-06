@@ -509,6 +509,8 @@
       "snowshowers": "にわか雪",
       "stormy": "雷雨"
     },
+    "weekendForecastLoading": "週末の天気予報を読み込み中…",
+    "weekendForecastUnavailable": "天気予報を利用できません",
     "vibe": "興味",
     "duration": "時間",
     "timeAvailable": "期間",
