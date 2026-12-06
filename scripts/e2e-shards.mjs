@@ -43,7 +43,7 @@ const WEIGHTS = {
   "kai-93-japanese-availability": 20,
   "kai-98-ja-labels": 13,
   "kai-141-localization": 20,
-  "kai-121-lazy-catalogue": 30, // runtime-lazy network checks (4 quick tests)
+  "kai-121-lazy-catalogue": 0, // skips without PWA_E2E=1 (owned by the PWA job)
   "kai-144-early-home": 25, // eager surface + pre-readiness CTA interactions
   "kai-165-transport-preferences": 20,
   "kai-166-itinerary-action-row": 20,
@@ -120,6 +120,7 @@ const BINS = {
  *  they sit in bin 4 as no-ops so the coverage invariant stays total.
  *  The a11y spec is gated the same way (A11Y_E2E=1). */
 const PWA_ONLY = new Set([
+  "kai-121-lazy-catalogue",
   "kai-64-pwa",
   "kai-64-upgrade",
   "kai-379-chunk-load-recovery",

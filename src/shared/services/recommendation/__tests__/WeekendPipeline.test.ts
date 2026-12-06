@@ -570,14 +570,17 @@ describe("runRecommendationPipeline — weekend transport excluded reason", () =
   });
 });
 
-describe("visit-duration matching (origin-invariant)", () => {
-  it.skip("a 2-hour destination matches shortOuting from any origin", () => {
+describe("visit-duration matching", () => {
+  it("matches shortOuting for a nearby 2-hour destination and excludes it when origin travel makes a 4h outing infeasible", () => {
     const d = dest({
       id: "2h-dest",
+      prefecture: "Tokyo",
+      municipalityId: "Tokyo:taito",
+      coordinates: { lat: 35.7148, lng: 139.7967 },
       recommendedVisitHours: { min: 1.5, max: 2.5 },
-      transportOptions: { train: 60 },
+      transportOptions: { train: 15 },
     });
-    // Tokyo origin
+    // Nearby Tokyo origin fits within the 4h shortOuting day-trip budget
     const tokyoResult = runRecommendationPipeline(
       [d],
       ctx({
@@ -586,24 +589,17 @@ describe("visit-duration matching (origin-invariant)", () => {
       }),
     );
     expect(tokyoResult).toHaveLength(1);
-    // Osaka origin
+    // Distant Osaka origin cannot fit a Tokyo destination inside a 4h short outing
     const osakaResult = runRecommendationPipeline(
       [d],
       ctx({
         tripDuration: "shortOuting",
         homeStationCoords: { lat: 34.6937, lng: 135.5023 },
+        originPrefecture: "Osaka",
+        originMunicipalityId: "Osaka:osaka",
       }),
     );
-    expect(osakaResult).toHaveLength(1);
-    // No origin
-    const noOriginResult = runRecommendationPipeline(
-      [d],
-      ctx({
-        tripDuration: "shortOuting",
-        homeStationCoords: undefined,
-      }),
-    );
-    expect(noOriginResult).toHaveLength(1);
+    expect(osakaResult).toHaveLength(0);
   });
 
   it("halfDay returns results matching the visit-time band", () => {

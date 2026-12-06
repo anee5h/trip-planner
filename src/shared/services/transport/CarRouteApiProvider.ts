@@ -57,6 +57,8 @@ export function peekCachedCarRoundTrip(
   anchorIds: readonly string[],
 ): { outbound: CarRouteResult; returnRoute: CarRouteResult } | undefined {
   const ids = new Set([destination.id, ...anchorIds]);
+  const originLat = String(origin.lat);
+  const originLng = String(origin.lng);
   const now = Date.now();
   let outbound: CarRouteResult | undefined;
   let returnRoute: CarRouteResult | undefined;
@@ -64,16 +66,41 @@ export function peekCachedCarRoundTrip(
     if (now - entry.cachedAt > CAR_ROUTE_CACHE_TTL_MS) continue;
     const parts = key.split("|");
     if (parts.length !== 7) continue;
-    const lat = parts[0];
-    const lng = parts[1];
-    const id = parts[2];
-    const direction = parts[6];
-    if (Number(lat) !== origin.lat || Number(lng) !== origin.lng) continue;
-    if (!ids.has(id)) continue;
-    if (direction !== "outbound" && direction !== "return") continue;
     if (entry.result.availability !== "available") continue;
-    if (direction === "outbound") outbound = entry.result;
-    if (direction === "return") returnRoute = entry.result;
+    const reqOriginLat = parts[0];
+    const reqOriginLng = parts[1];
+    const reqDestId = parts[2];
+    const reqDestLat = parts[3];
+    const reqDestLng = parts[4];
+    const reqAnchorId = parts[5];
+    const direction = parts[6];
+
+    if (direction === "outbound") {
+      if (reqOriginLat !== originLat || reqOriginLng !== originLng) continue;
+      if (
+        !ids.has(reqDestId) &&
+        !ids.has(reqAnchorId) &&
+        !ids.has(entry.result.accessAnchor?.id ?? "")
+      ) {
+        continue;
+      }
+      outbound = entry.result;
+    } else if (direction === "return") {
+      // Production return requests set origin = anchor, destination = home ("origin").
+      const canonicalReturnMatch =
+        reqDestLat === originLat &&
+        reqDestLng === originLng &&
+        (ids.has(entry.result.originEndpoint?.id ?? "") ||
+          ids.has(entry.result.originEndpoint?.accessAnchorId ?? "") ||
+          ids.has(entry.result.accessAnchor?.id ?? ""));
+      // Legacy callers may pass origin = home, destination = anchor with direction = "return".
+      const legacyReturnMatch =
+        reqOriginLat === originLat &&
+        reqOriginLng === originLng &&
+        (ids.has(reqDestId) || ids.has(reqAnchorId));
+      if (!canonicalReturnMatch && !legacyReturnMatch) continue;
+      returnRoute = entry.result;
+    }
   }
   return outbound && returnRoute ? { outbound, returnRoute } : undefined;
 }

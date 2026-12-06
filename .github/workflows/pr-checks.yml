@@ -43,6 +43,15 @@ jobs:
       - name: Workflow safety
         run: npm run check:workflow-safety
 
+      - name: Unknown not zero
+        run: npm run check:unknown-not-zero
+
+      - name: Branding check
+        run: npm run check:branding
+
+      - name: Slack worker TypeScript
+        run: npm run typecheck:slack-worker
+
   tests:
     runs-on: ubuntu-latest
     # KAI-226 transport stack grew the unit suite (~3.4k tests, ~8 min on a
@@ -510,6 +519,9 @@ jobs:
 
       - name: PWA manifest & worker policy
         run: npm run check:pwa
+
+      - name: Pages Functions bundle & runtime smoke
+        run: npm run verify:pages-functions
 
   changed-external:
     name: changed-external

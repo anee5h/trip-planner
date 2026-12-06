@@ -251,4 +251,69 @@ describe("routeCar canonical mapping", () => {
     );
     expect(result.errorCode).toContain("invalid_request");
   });
+
+  it("classifies 401 and non-JSON 403 as provider_authorization_error", async () => {
+    const r401 = await routeCar(
+      BODY,
+      ENV,
+      async () => new Response("unauthorized", { status: 401 }),
+      NOW,
+    );
+    expect(r401).toMatchObject({
+      availability: "error",
+      errorCode: "provider_authorization_error",
+    });
+
+    const r403 = await routeCar(
+      BODY,
+      ENV,
+      async () => new Response("forbidden html", { status: 403 }),
+      NOW,
+    );
+    expect(r403).toMatchObject({
+      availability: "error",
+      errorCode: "provider_authorization_error",
+    });
+  });
+
+  it("classifies non-JSON 200 as invalid_provider_response and non-JSON 503 as provider_http_503", async () => {
+    const okNonJson = await routeCar(
+      BODY,
+      ENV,
+      async () => new Response("not json", { status: 200 }),
+      NOW,
+    );
+    expect(okNonJson).toMatchObject({
+      availability: "error",
+      errorCode: "invalid_provider_response",
+    });
+
+    const errNonJson = await routeCar(
+      BODY,
+      ENV,
+      async () => new Response("gateway unavailable", { status: 503 }),
+      NOW,
+    );
+    expect(errNonJson).toMatchObject({
+      availability: "error",
+      errorCode: "provider_http_503",
+    });
+  });
+
+  it("classifies aborted upstream fetch as network_error", async () => {
+    const result = await routeCar(
+      BODY,
+      ENV,
+      async () => {
+        const err = new Error("aborted");
+        err.name = "AbortError";
+        throw err;
+      },
+      NOW,
+    );
+    expect(result).toMatchObject({
+      availability: "error",
+      errorCode: "network_error",
+    });
+  });
 });
