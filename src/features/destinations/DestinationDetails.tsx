@@ -2998,10 +2998,10 @@ export default function DestinationDetails() {
                     ) : (
                       <div className="space-y-4">
                         {forecast.map((day, idx) => {
-                          const dateObj = new Date(day.date);
+                          const dateObj = new Date(`${day.date}T12:00:00+09:00`);
                           const dayName = dateObj.toLocaleDateString(
                             locale === "ja" ? "ja-JP" : "en-US",
-                            { weekday: "long" },
+                            { weekday: "long", timeZone: "Asia/Tokyo" },
                           );
                           const desc = getWeatherDescription(day.weatherCode);
                           return (
@@ -3020,6 +3020,7 @@ export default function DestinationDetails() {
                                   <div className="text-xs text-slate-500">
                                     {locale === "ja"
                                       ? {
+                                          Clear: "晴れ",
                                           Sunny: "晴れ",
                                           Cloudy: "くもり",
                                           Rain: "雨",
