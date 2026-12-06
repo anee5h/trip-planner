@@ -219,12 +219,13 @@ export function TripCostBreakdownWidget({
       : undefined
     : componentRange(localTransportComp);
   const admissionRange: [number, number] | undefined = planCostBreakdown
-    ? // KAI-219A final repair: a not_applicable generated-plan admission is
-      // a SATISFIED non-numeric component — NO ¥0 range row, NO [0,0] in
-      // visiblePartyRanges. Free shows its [0,0] via the Free label.
-      planCostBreakdown.admission.semanticState === "not_applicable"
-      ? undefined
-      : [planCostBreakdown.admission.min, planCostBreakdown.admission.max]
+    ? // KAI-219A / KAI-434: only bounded numeric admissions emit a range.
+      // not_applicable and unknown/variable admissions stay undefined so
+      // unknown never renders as ¥0 and never enters visiblePartyRanges.
+      planCostBreakdown.admission.applicable &&
+      planCostBreakdown.admission.knownNumeric
+      ? [planCostBreakdown.admission.min, planCostBreakdown.admission.max]
+      : undefined
     : componentRange(admissionComp);
   const showAdmissionRow = planCostBreakdown
     ? planCostBreakdown.admission.semanticState !== "not_applicable"
@@ -314,30 +315,33 @@ export function TripCostBreakdownWidget({
     !planCostBreakdown && engineResult?.completeness === "partial"
       ? engineResult.missingComponents
       : [];
-  // Generated-plan partial: derive missing labels from the explicit
-  // component applicability/source fields (the plan result does not expose
-  // a canonical missingComponents array).
+  // Generated-plan partial: derive missing labels from applicability and
+  // numeric completeness so not_applicable and bounded estimates are never
+  // falsely listed as missing.
   const planMissingComponents: string[] =
     planCostBreakdown?.completeness === "partial"
       ? [
           ...(planCostBreakdown.originTransport.applicable &&
-          planCostBreakdown.originTransport.source !== "curated"
+          (!planCostBreakdown.originTransport.knownNumeric ||
+            planCostBreakdown.originTransport.tollsExcluded)
             ? [scopeLabel("origin_travel")]
             : []),
           ...(planCostBreakdown.localTransit.applicable &&
-          planCostBreakdown.localTransit.source !== "curated"
+          !planCostBreakdown.localTransit.knownNumeric
             ? [scopeLabel("local_transport")]
             : []),
           ...(planCostBreakdown.admission.applicable &&
-          planCostBreakdown.admission.source === "curated"
-            ? []
-            : [scopeLabel("admission")]),
+          !planCostBreakdown.admission.knownNumeric
+            ? [scopeLabel("admission")]
+            : []),
+          ...(planCostBreakdown.meals.applicable &&
+          !planCostBreakdown.meals.knownNumeric
+            ? [scopeLabel("meals")]
+            : []),
           ...(planCostBreakdown.accommodation?.applicable &&
-          planCostBreakdown.accommodation.source === "curated"
-            ? []
-            : planCostBreakdown.accommodation?.applicable
-              ? [scopeLabel("accommodation")]
-              : []),
+          !planCostBreakdown.accommodation.knownNumeric
+            ? [scopeLabel("accommodation")]
+            : []),
         ]
       : [];
   const missingComponentNames = [

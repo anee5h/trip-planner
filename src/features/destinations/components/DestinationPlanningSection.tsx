@@ -365,32 +365,35 @@ export function DestinationPlanningSection({
   // Origin transport is priced once when a saved origin is available; local
   // transit remains a separate profile/fact and is never inferred from an
   // origin fare.
-  const localTransitMode: "car" | "train" | null =
-    selectedTransport === "car" || selectedTransport === "my_car"
-      ? "car"
-      : selectedTransport === "train" || selectedTransport === "shinkansen"
-        ? "train"
-        : null;
   const costBreakdown = useMemo(
     () =>
       hasValidGeneratedPlan && generatedPlan
         ? calculateGeneratedPlanCost(
             generatedPlan,
             activePartySize,
-            localTransitMode,
+            selectedTransport,
             Boolean(homeCoords),
             homeCoords,
-            { travelDate, admissionSelection: activeAdmissionSelection },
+            {
+              travelDate,
+              admissionSelection: activeAdmissionSelection,
+              carRoute,
+              carCostOptions,
+              ferryTemporal,
+            },
           )
         : undefined,
     [
       hasValidGeneratedPlan,
       generatedPlan,
       activePartySize,
-      localTransitMode,
+      selectedTransport,
       homeCoords,
       travelDate,
       activeAdmissionSelection,
+      carRoute,
+      carCostOptions,
+      ferryTemporal,
     ],
   );
   const livePlan = useMemo(

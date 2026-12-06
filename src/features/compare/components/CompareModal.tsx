@@ -17,6 +17,13 @@ import {
   localizePlaceLabel,
 } from "@/shared/utils/placeLabels";
 import { useComparedDestinations } from "../useComparedDestinations";
+import { getCompareJourneyModes, resolveCompareOrigin } from "../Compare";
+import {
+  getDecisionOneWayMinutes,
+  getOriginAwareTransportEstimate,
+  getTravelDecisionSemantics,
+} from "@/shared/services/transport/OriginAwareTransportService";
+import { formatTravelEstimateLabel } from "@/shared/services/transport/formatters";
 
 interface CompareModalProps {
   isOpen: boolean;
@@ -24,7 +31,13 @@ interface CompareModalProps {
 }
 
 export default function CompareModal({ isOpen, onClose }: CompareModalProps) {
-  const { compareList, toggleCompare, clearCompare } = useTripStore();
+  const {
+    compareList,
+    toggleCompare,
+    clearCompare,
+    homeStationCoords,
+    homeStationTransportZoneId,
+  } = useTripStore();
   const { tripContext, hasExplicitTripContext } = useOptionalTripContext();
   const { t } = useTranslation();
   const { locale } = useLocale();
@@ -60,13 +73,39 @@ export default function CompareModal({ isOpen, onClose }: CompareModalProps) {
   );
   const minBudget = knownBudgets.length > 0 ? getMin(knownBudgets) : null;
 
-  const travelTimes = compareDestinations.map((d) => {
-    const times = Object.values(d.transportOptions || {}).filter(
-      (t): t is number => t !== undefined,
-    );
-    return times.length > 0 ? Math.min(...times) : 999;
+  const compareOrigin = resolveCompareOrigin({
+    tripContextOrigin: hasExplicitTripContext ? tripContext.origin : null,
+    homeStationCoords,
+    homeStationTransportZoneId,
   });
-  const minTravelTime = getMin(travelTimes);
+  const compareJourneyModes = getCompareJourneyModes({
+    hasExplicitTripContext,
+    publicModes: tripContext.publicModes,
+    carMode: tripContext.carMode,
+  });
+  const compareTransportEstimates = compareDestinations.map((dest) =>
+    compareOrigin.homeStationCoords && compareJourneyModes.length > 0
+      ? getOriginAwareTransportEstimate(
+          dest,
+          {
+            homeStationCoords: compareOrigin.homeStationCoords,
+            originZoneId: compareOrigin.originZoneId,
+          },
+          compareJourneyModes,
+        )
+      : null,
+  );
+  const reliableCompareMinutes = compareTransportEstimates
+    .filter(
+      (estimate): estimate is NonNullable<typeof estimate> =>
+        estimate !== null &&
+        getTravelDecisionSemantics(estimate) === "reliable",
+    )
+    .map((estimate) => getDecisionOneWayMinutes(estimate));
+  const minReliableCompareMinutes =
+    reliableCompareMinutes.length > 0
+      ? Math.min(...reliableCompareMinutes)
+      : undefined;
 
   // Beta product decision (KAI-89): the overall destination score is hidden
   // from CompareModal too. The couple row remains the legacy ratings
@@ -164,8 +203,15 @@ export default function CompareModal({ isOpen, onClose }: CompareModalProps) {
                 const cost = budgets[idx];
                 const costRange = engineBudgetRanges[idx];
                 const isLowestBudget = cost === minBudget;
-                const time = travelTimes[idx];
-                const isFastest = time === minTravelTime && time !== 999;
+                const transportEstimate = compareTransportEstimates[idx];
+                const isReliableTravel =
+                  transportEstimate !== null &&
+                  getTravelDecisionSemantics(transportEstimate) === "reliable";
+                const isFastest =
+                  isReliableTravel &&
+                  minReliableCompareMinutes !== undefined &&
+                  getDecisionOneWayMinutes(transportEstimate) ===
+                    minReliableCompareMinutes;
 
                 return (
                   <div
@@ -248,10 +294,11 @@ export default function CompareModal({ isOpen, onClose }: CompareModalProps) {
                         </span>
                         <div className="flex items-center gap-1.5">
                           <span className="font-semibold text-slate-800 dark:text-slate-200 text-xs">
-                            {time !== 999
-                              ? locale === "ja"
-                                ? `${time}分`
-                                : `${time}m`
+                            {transportEstimate
+                              ? formatTravelEstimateLabel(
+                                  transportEstimate,
+                                  locale,
+                                )
                               : t("compare.unavailable")}
                           </span>
                           {isFastest && (

@@ -25,6 +25,12 @@ import type {
   RouteLeg,
 } from "@/shared/services/recommendation/DayPlanGeneratorService";
 import { isValidCheckedAtDate } from "@/shared/services/budget/factValidation";
+import type { CarRoundTripRoute } from "@/shared/services/transport/CarRouteProvider";
+import type {
+  PersonalCarCostOptions,
+  RentalCarCostOptions,
+} from "@/shared/services/transport/carCostV2";
+import type { FerryTemporalContext } from "@/shared/services/transport/types";
 
 export interface CostComponent {
   min: number;
@@ -68,6 +74,9 @@ export interface GeneratedPlanCostContext {
   /** Live planner date; step.day is added for each stop. */
   travelDate?: string;
   admissionSelection?: AdmissionPriceSelection;
+  carRoute?: CarRoundTripRoute;
+  carCostOptions?: PersonalCarCostOptions | RentalCarCostOptions;
+  ferryTemporal?: FerryTemporalContext;
 }
 
 const NA: CostComponent = {
@@ -257,7 +266,7 @@ function pushMissingAssumption(
 export function calculateGeneratedPlanCost(
   plan: DayPlan,
   partySize: number = 1,
-  transportMode: "car" | "train" | null = null,
+  transportMode: string | null = null,
   hasOriginInfo = false,
   homeCoords?: { lat: number; lng: number },
   costContext?: GeneratedPlanCostContext,
@@ -386,8 +395,14 @@ export function calculateGeneratedPlanCost(
       ),
     ),
   );
+  const localLegMode: "car" | "train" | null =
+    transportMode === "car" || transportMode === "my_car"
+      ? "car"
+      : transportMode === "train" || transportMode === "shinkansen"
+        ? "train"
+        : null;
   const curatedLegs = (plan.routeLegs ?? []).map((leg) =>
-    estimateLocalTransitFare(leg, transportMode, safeParty),
+    estimateLocalTransitFare(leg, localLegMode, safeParty),
   );
   const localTransit = sumComponents([canonicalLocal, ...curatedLegs]);
   const meals = uniqueEstimates.length
@@ -418,6 +433,9 @@ export function calculateGeneratedPlanCost(
           homeCoords,
           includeOriginTravel: true,
           duration,
+          carRoute: costContext?.carRoute,
+          carCostOptions: costContext?.carCostOptions,
+          ferryTemporal: costContext?.ferryTemporal,
         })
       : undefined;
   const originTransport = originEstimate
