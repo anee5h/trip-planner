@@ -5,7 +5,7 @@ import { useTranslation } from "react-i18next";
 import { useLocation } from "react-router-dom";
 
 interface CompareFloatingBarProps {
-  onOpenModal: () => void;
+  onOpenModal: (trigger: HTMLButtonElement) => void;
 }
 
 export default function CompareFloatingBar({
@@ -43,7 +43,7 @@ export default function CompareFloatingBar({
 
         <div className="flex items-center gap-2">
           <Button
-            onClick={onOpenModal}
+            onClick={(event) => onOpenModal(event.currentTarget)}
             size="sm"
             className="bg-emerald-700 hover:bg-emerald-400 text-slate-950 font-bold text-xs rounded-full px-4 min-h-[44px] sm:min-h-[36px] shadow-sm flex items-center"
           >

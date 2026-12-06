@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { useTripStore } from "@/shared/hooks/useTripStore";
 import { useCatalogue } from "@/shared/hooks/useCatalogue";
 import type { Destination } from "@/shared/types/destination";
@@ -33,6 +33,7 @@ export function PassportBadges() {
     "all",
   );
   const [selectedBadge, setSelectedBadge] = useState<Badge | null>(null);
+  const selectedBadgeOpenerRef = useRef<HTMLButtonElement | null>(null);
   const [showcaseBadges, setShowcaseBadges] = useLocalStorage<string[]>(
     "tabimap-showcase-badges",
     ["rail-traveler", "onsen-lover", "fuji-explorer", "first-step"],
@@ -178,7 +179,10 @@ export function PassportBadges() {
               earnedAt={status.earnedAt}
               isFavorite={isFav}
               onToggleFavorite={handleToggleFavorite}
-              onClick={(b) => setSelectedBadge(b)}
+              onClick={(badge, trigger) => {
+                selectedBadgeOpenerRef.current = trigger;
+                setSelectedBadge(badge);
+              }}
             />
           );
         })}
@@ -200,6 +204,7 @@ export function PassportBadges() {
         }
         onToggleFavorite={handleToggleFavorite}
         onClose={() => setSelectedBadge(null)}
+        opener={selectedBadgeOpenerRef.current}
       />
     </div>
   );
