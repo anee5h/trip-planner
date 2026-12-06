@@ -35,6 +35,9 @@ const homeMocks = vi.hoisted(() => ({
   currentTab: undefined,
   homeStation: "Tokyo Station",
   homeStationCoords: { lat: 35.6812, lng: 139.7671 },
+  originSource: "saved" as "saved" | "current",
+  hasExplicitSavedOrigin: false,
+  weekendPicksProps: null as null | { hasSavedOrigin: boolean },
   isVisited: () => false,
   recommendations: {
     recommendedDestinations: [] as unknown[],
@@ -59,6 +62,8 @@ vi.mock("@/shared/hooks/useTripStore", () => ({
     homeStation: homeMocks.homeStation,
     homeStationCoords: homeMocks.homeStationCoords,
     homeStationTransportZoneId: undefined,
+    originSource: homeMocks.originSource,
+    hasExplicitSavedOrigin: homeMocks.hasExplicitSavedOrigin,
     isVisited: homeMocks.isVisited,
     favorites: [],
   }),
@@ -107,7 +112,10 @@ vi.mock("@/features/home/components/TopMatchesSection", () => ({
   default: () => null,
 }));
 vi.mock("@/features/home/components/WeekendPicksSection", () => ({
-  default: () => null,
+  default: (props: { hasSavedOrigin: boolean }) => {
+    homeMocks.weekendPicksProps = { hasSavedOrigin: props.hasSavedOrigin };
+    return null;
+  },
 }));
 vi.mock("@/features/home/components/BucketListRail", () => ({
   default: () => null,
@@ -139,6 +147,11 @@ function renderHeavyHome() {
 
 beforeEach(() => {
   homeMocks.tripContext = { partySize: 2 };
+  homeMocks.homeStation = "Tokyo Station";
+  homeMocks.homeStationCoords = { lat: 35.6812, lng: 139.7671 };
+  homeMocks.originSource = "saved";
+  homeMocks.hasExplicitSavedOrigin = false;
+  homeMocks.weekendPicksProps = null;
   homeMocks.updateTripContext.mockClear();
   homeMocks.applied = {
     partySize: 2,
@@ -163,6 +176,19 @@ afterEach(() => {
 });
 
 describe("HeavyHome trip context sync", () => {
+  it("only enables weekend picks for an explicitly saved origin", () => {
+    renderHeavyHome();
+    expect(homeMocks.weekendPicksProps?.hasSavedOrigin).toBe(false);
+
+    homeMocks.hasExplicitSavedOrigin = true;
+    renderHeavyHome();
+    expect(homeMocks.weekendPicksProps?.hasSavedOrigin).toBe(true);
+
+    homeMocks.originSource = "current";
+    renderHeavyHome();
+    expect(homeMocks.weekendPicksProps?.hasSavedOrigin).toBe(false);
+  });
+
   it("omits childCount when the applied party is unchanged", () => {
     renderHeavyHome();
 

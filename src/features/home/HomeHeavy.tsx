@@ -55,6 +55,7 @@ export default function HeavyHome({
     homeStationCoords,
     homeStationTransportZoneId,
     originSource,
+    hasExplicitSavedOrigin,
     isVisited,
     favorites,
   } = useTripStore();
@@ -265,7 +266,9 @@ export default function HeavyHome({
           recommendations={topMatches}
           appliedState={resolvedApplied}
           hasSavedOrigin={
-            originSource === "saved" && Boolean(homeStationCoords)
+            originSource === "saved" &&
+            hasExplicitSavedOrigin &&
+            Boolean(homeStationCoords)
           }
         />
       )}
