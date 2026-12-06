@@ -388,7 +388,6 @@ try {
     "/profile",
     "/settings",
     "/help",
-    "/editorial",
     "/terms",
     "/privacy",
     "/cookies",
@@ -419,13 +418,22 @@ try {
     );
   }
 
-  for (const path of ["/qa", "/qa/unknown", "/ja/qa", "/ja/qa/unknown"]) {
+  for (const path of [
+    "/qa",
+    "/qa/unknown",
+    "/ja/qa",
+    "/ja/qa/unknown",
+    "/editorial",
+    "/editorial/unknown",
+    "/ja/editorial",
+    "/ja/editorial/unknown",
+  ]) {
     const res = await fetchStatusAndRobots(path);
     assert(
       res.status === 401 && res.robots === "noindex, nofollow",
-      `protected QA route ${path} -> 401 + noindex (got ${res.status} ${res.robots})`,
+      `protected QA/editorial route ${path} -> 401 + noindex (got ${res.status} ${res.robots})`,
     );
-    assertSecureHtml(res, `protected QA ${path}`);
+    assertSecureHtml(res, `protected QA/editorial ${path}`);
   }
 
   for (const path of [
@@ -630,6 +638,35 @@ try {
     runtimePw.status === 200 && runtimePw.json.ok === true,
     `runtime /api/account/delete password grant -> 200 ok (got ${runtimePw.status} ${JSON.stringify(runtimePw.json)})`,
   );
+
+  // KAI-433: /api/car-route runtime guards (405, 415, 403, 400 + no-store).
+  {
+    const getRes = await fetch(`${BASE}/api/car-route`);
+    assert(
+      getRes.status === 405 &&
+        getRes.headers.get("cache-control")?.includes("no-store") &&
+        getRes.headers.get("x-content-type-options") === "nosniff",
+      `runtime GET /api/car-route -> 405 with no-store + nosniff (got ${getRes.status})`,
+    );
+    const plainRes = await fetch(`${BASE}/api/car-route`, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain" },
+      body: "{}",
+    });
+    assert(
+      plainRes.status === 415,
+      `runtime POST /api/car-route text/plain -> 415 (got ${plainRes.status})`,
+    );
+    const badRes = await fetch(`${BASE}/api/car-route`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: "{}",
+    });
+    assert(
+      badRes.status === 400,
+      `runtime POST /api/car-route invalid payload -> 400 (got ${badRes.status})`,
+    );
+  }
 
   // KAI-64: the PWA endpoints must be served as REAL static resources
   // (public/_routes.json excludes /sw.js, /manifest.webmanifest and

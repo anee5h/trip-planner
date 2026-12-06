@@ -26,7 +26,13 @@
  * Every stage is exception-guarded and returns an honest
  * { error, step, deleted, retrySafe } payload on network failure.
  */
-import { isRateLimited, rateLimitResponse } from "../../_request-guards.js";
+import {
+  apiJson,
+  enforceJsonPostGuards,
+  isRateLimited,
+  rateLimitResponse,
+  readBoundedText,
+} from "../../_request-guards.js";
 
 const APP_OWNED_TABLES = [
   { table: "trips", column: "user_id" },
@@ -38,7 +44,7 @@ const APP_OWNED_TABLES = [
 const REAUTH_WINDOW_MS = 15 * 60 * 1000;
 const MAX_BODY_BYTES = 16_384;
 
-const json = (payload, status) => Response.json(payload, { status });
+const json = (payload, status) => apiJson(payload, status);
 
 /**
  * Decodes a JWT payload (base64url section 2) using web-runtime
@@ -92,6 +98,9 @@ export const onRequest = async (context) => {
     return json({ ok: false, error: "method_not_allowed" }, 405);
   }
 
+  const guardFailure = enforceJsonPostGuards(request);
+  if (guardFailure) return guardFailure;
+
   if (
     isRateLimited(request, {
       scope: "account-delete",
@@ -114,18 +123,16 @@ export const onRequest = async (context) => {
   }
 
   // Parse + validate the body (reauth payload) before anything else.
-  let raw;
-  try {
-    raw = await request.text();
-  } catch {
+  const bounded = await readBoundedText(request, MAX_BODY_BYTES);
+  if (!bounded.ok) {
+    if (bounded.error === "payload_too_large") {
+      return json({ ok: false, error: "payload_too_large" }, 413);
+    }
     return json({ ok: false, error: "invalid_body" }, 400);
-  }
-  if (new TextEncoder().encode(raw).byteLength > MAX_BODY_BYTES) {
-    return json({ ok: false, error: "payload_too_large" }, 413);
   }
   let body;
   try {
-    body = JSON.parse(raw);
+    body = JSON.parse(bounded.text);
   } catch {
     return json({ ok: false, error: "invalid_json" }, 400);
   }

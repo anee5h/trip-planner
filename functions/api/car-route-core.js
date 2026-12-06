@@ -16,6 +16,13 @@ export const CAR_ROUTE_FETCH_TIMEOUT_MS = 10_000;
 const DIRECTIONS = new Set(["outbound", "return"]);
 const ALLOWED_KEYS = new Set(["origin", "target", "direction", "departureAt"]);
 
+// Japan bounding box (covers Hokkaido, Kyushu, Okinawa/Yonaguni, and Ogasawara)
+// so /api/car-route cannot be abused as a generic global ORS routing proxy.
+const JAPAN_LAT_MIN = 20;
+const JAPAN_LAT_MAX = 46;
+const JAPAN_LNG_MIN = 122;
+const JAPAN_LNG_MAX = 154;
+
 function isFiniteNumber(value) {
   return typeof value === "number" && Number.isFinite(value);
 }
@@ -25,12 +32,16 @@ function validCoordinates(value) {
     value !== null &&
     typeof value === "object" &&
     isFiniteNumber(value.lat) &&
-    value.lat >= -90 &&
-    value.lat <= 90 &&
+    value.lat >= JAPAN_LAT_MIN &&
+    value.lat <= JAPAN_LAT_MAX &&
     isFiniteNumber(value.lng) &&
-    value.lng >= -180 &&
-    value.lng <= 180
+    value.lng >= JAPAN_LNG_MIN &&
+    value.lng <= JAPAN_LNG_MAX
   );
+}
+
+function toLatLng(value) {
+  return { lat: value.lat, lng: value.lng };
 }
 
 function straightLineDistanceKm(from, to) {
@@ -96,7 +107,10 @@ export function validateCarRouteRequest(body) {
   ) {
     return { ok: false, error: "invalid_target" };
   }
-  if (typeof target.label === "string" && target.label.length > 120) {
+  if (
+    target.label !== undefined &&
+    (typeof target.label !== "string" || target.label.length > 120)
+  ) {
     return { ok: false, error: "invalid_target" };
   }
   if (!DIRECTIONS.has(body.direction)) {
@@ -113,45 +127,73 @@ export function validateCarRouteRequest(body) {
       return { ok: false, error: "invalid_departure" };
     }
   }
-  return { ok: true, body };
+  const normalized = {
+    origin: toLatLng(body.origin),
+    target: {
+      ...toLatLng(target),
+      id: target.id,
+      ...(target.label !== undefined ? { label: target.label } : {}),
+    },
+    direction: body.direction,
+    ...(body.departureAt !== undefined
+      ? { departureAt: body.departureAt }
+      : {}),
+  };
+  return { ok: true, body: normalized };
 }
 
 function canonicalFailure(requestBody, errorCode, availability, now) {
-  const outbound = requestBody.direction === "outbound";
-  const origin = outbound ? requestBody.origin : requestBody.target;
-  const destination = outbound ? requestBody.target : requestBody.origin;
+  const safeBody =
+    requestBody && typeof requestBody === "object" ? requestBody : {};
+  const outbound = safeBody.direction !== "return";
+  const rawOrigin = validCoordinates(safeBody.origin)
+    ? toLatLng(safeBody.origin)
+    : { lat: 0, lng: 0 };
+  const rawTarget = validCoordinates(safeBody.target)
+    ? toLatLng(safeBody.target)
+    : { lat: 0, lng: 0 };
+  const targetId =
+    typeof safeBody.target?.id === "string" && safeBody.target.id.length > 0
+      ? safeBody.target.id
+      : "unknown";
+  const targetLabel =
+    typeof safeBody.target?.label === "string"
+      ? safeBody.target.label
+      : targetId;
+  const from = outbound ? rawOrigin : rawTarget;
+  const to = outbound ? rawTarget : rawOrigin;
   return {
     availability,
     errorCode,
-    origin: { lat: origin.lat, lng: origin.lng },
+    origin: from,
     originEndpoint: outbound
       ? {
           id: "origin",
           label: "Trip origin",
           kind: "origin",
-          coordinates: origin,
+          coordinates: from,
         }
       : {
-          id: requestBody.target.id,
-          label: requestBody.target.label ?? requestBody.target.id,
+          id: targetId,
+          label: targetLabel,
           kind: "documented_endpoint",
-          coordinates: destination,
+          coordinates: from,
         },
     destination: outbound
       ? {
-          id: requestBody.target.id,
-          label: requestBody.target.label ?? requestBody.target.id,
+          id: targetId,
+          label: targetLabel,
           kind: "documented_endpoint",
-          coordinates: destination,
+          coordinates: to,
         }
       : {
           id: "origin",
           label: "Trip origin",
           kind: "origin",
-          coordinates: origin,
+          coordinates: to,
         },
     provider: "openrouteservice",
-    direction: requestBody.direction,
+    direction: safeBody.direction === "return" ? "return" : "outbound",
     retrievedAt: now(),
     sourceUrl: ORS_DRIVING_CAR_URL,
     toll: { state: "unknown", basis: "unspecified" },
@@ -309,30 +351,37 @@ export async function routeCar(
     return canonicalFailure(body, sanityError, "error", now);
   }
 
+  const fromCoords = toLatLng(from);
+  const toCoords = toLatLng(to);
   return {
     availability: "available",
-    origin: { lat: from.lat, lng: from.lng },
+    origin: fromCoords,
     originEndpoint: outbound
       ? {
           id: "origin",
           label: "Trip origin",
           kind: "origin",
-          coordinates: from,
+          coordinates: fromCoords,
         }
       : {
           id: body.target.id,
           label: body.target.label ?? body.target.id,
           kind: "documented_endpoint",
-          coordinates: from,
+          coordinates: fromCoords,
         },
     destination: outbound
       ? {
           id: body.target.id,
           label: body.target.label ?? body.target.id,
           kind: "documented_endpoint",
-          coordinates: to,
+          coordinates: toCoords,
         }
-      : { id: "origin", label: "Trip origin", kind: "origin", coordinates: to },
+      : {
+          id: "origin",
+          label: "Trip origin",
+          kind: "origin",
+          coordinates: toCoords,
+        },
     provider: "openrouteservice",
     direction: body.direction,
     retrievedAt: now(),

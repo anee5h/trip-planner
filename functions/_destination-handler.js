@@ -50,6 +50,7 @@ export function createDestinationHandler(locale) {
     if (typeof id !== "string" || !/^[a-z0-9-]{1,128}$/.test(id)) {
       const headers = new Headers(SECURITY_HEADERS);
       headers.set("Content-Type", "text/html; charset=utf-8");
+      headers.set("Cache-Control", "no-store");
       headers.set("X-Robots-Tag", "noindex, follow");
       return new Response(renderDestinationErrorBody(locale, "notFound"), {
         status: 404,
@@ -64,6 +65,7 @@ export function createDestinationHandler(locale) {
       // shell and scanners could amplify ASSETS work during a bad deploy.
       const headers = new Headers(SECURITY_HEADERS);
       headers.set("Content-Type", "application/json; charset=utf-8");
+      headers.set("Cache-Control", "no-store");
       headers.set("X-Robots-Tag", "noindex, nofollow");
       headers.set("Retry-After", "60");
       return Response.json(
@@ -101,6 +103,7 @@ export function createDestinationHandler(locale) {
         headers: {
           ...baseHeaders,
           "Content-Type": "text/html; charset=utf-8",
+          "Cache-Control": "no-store",
           "X-Robots-Tag": "noindex, nofollow",
           "Retry-After": "60",
         },

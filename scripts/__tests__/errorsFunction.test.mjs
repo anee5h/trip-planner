@@ -22,18 +22,24 @@ const LEGACY_ENV = {
   SUPABASE_SERVICE_ROLE_KEY: "fake-service-role-jwt",
 };
 
-function makeContext({ body, raw, authHeader, env = TEST_ENV, ip }) {
-  const headers = {};
+function makeContext({
+  body,
+  raw,
+  authHeader,
+  env = TEST_ENV,
+  ip,
+  contentType = "application/json",
+  extraHeaders = {},
+}) {
+  const headers = { ...extraHeaders };
+  if (contentType !== null) headers["Content-Type"] = contentType;
   if (authHeader) headers.Authorization = authHeader;
+  if (ip) headers["CF-Connecting-IP"] = ip;
   if (body !== undefined && raw === undefined) {
     return {
       request: new Request(BASE, {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          ...headers,
-          ...(ip ? { "CF-Connecting-IP": ip } : {}),
-        },
+        headers,
         body: JSON.stringify(body),
       }),
       env: { ...env, __waitUntil: vi.fn() },
@@ -42,7 +48,7 @@ function makeContext({ body, raw, authHeader, env = TEST_ENV, ip }) {
   return {
     request: new Request(BASE, {
       method: "POST",
-      headers: { ...headers, ...(ip ? { "CF-Connecting-IP": ip } : {}) },
+      headers,
       body: raw,
     }),
     env: { ...env, __waitUntil: vi.fn() },
@@ -140,6 +146,59 @@ describe("POST /api/errors — validation and guards", () => {
     const big = { message: "x".repeat(20_000) };
     const res = await onRequest(makeContext({ body: big }));
     expect(res.status).toBe(413);
+  });
+
+  it("rejects non-JSON Content-Type with 415 and cross-origin requests with 403", async () => {
+    const plain = await onRequest(
+      makeContext({ body: VALID_BODY, contentType: "text/plain" }),
+    );
+    expect(plain.status).toBe(415);
+    expect(plain.headers.get("Cache-Control")).toContain("no-store");
+    expect(plain.headers.get("X-Content-Type-Options")).toBe("nosniff");
+
+    const crossOrigin = await onRequest(
+      makeContext({
+        body: VALID_BODY,
+        extraHeaders: { Origin: "https://evil.example" },
+      }),
+    );
+    expect(crossOrigin.status).toBe(403);
+
+    const crossSite = await onRequest(
+      makeContext({
+        body: VALID_BODY,
+        extraHeaders: { "Sec-Fetch-Site": "cross-site" },
+      }),
+    );
+    expect(crossSite.status).toBe(403);
+  });
+
+  it("short-circuits KV writes once the per-minute cap is reached", async () => {
+    const put = vi.fn();
+    const kv = { get: vi.fn().mockResolvedValue("30"), put };
+    const res = await onRequest(
+      makeContext({
+        body: VALID_BODY,
+        env: { ...TEST_ENV, ERROR_RATE_KV: kv },
+      }),
+    );
+    expect(res.status).toBe(429);
+    expect(put).not.toHaveBeenCalled();
+  });
+
+  it("caps fields after redaction so [REDACTED] expansion never exceeds column limits", async () => {
+    const { calls } = mockSupabase();
+    const res = await onRequest(
+      makeContext({
+        body: { ...VALID_BODY, locale: "a@b.co c@d.co" },
+      }),
+    );
+    expect(res.status).toBe(201);
+    const row = JSON.parse(
+      calls.find((call) => call.init?.method === "POST").init.body,
+    );
+    expect(row.locale.length).toBeLessThanOrEqual(16);
+    expect(row.locale).not.toContain("@");
   });
 
   it("rate-limits server-side after 30 requests per minute", async () => {
