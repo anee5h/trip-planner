@@ -143,7 +143,7 @@ describe("POST /api/feedback — validation", () => {
     expect((await res.json()).error).toBe("payload_too_large");
   });
 
-  it("fails closed with 500 when the secret key env is missing", async () => {
+  it("fails closed with 500 without leaking diagnostic config when env is missing", async () => {
     const res = await onRequest(
       postContext({ env: { SUPABASE_URL: "https://fake.supabase.co" } }),
     );
@@ -151,10 +151,53 @@ describe("POST /api/feedback — validation", () => {
     expect(await res.json()).toEqual({
       ok: false,
       error: "not_configured",
-      handlerVersion: "kai-137-envdiag-1",
-      hasSupabaseUrl: true,
-      hasSupabaseSecretKey: false,
     });
+    expect(res.headers.get("Cache-Control")).toContain("no-store");
+    expect(res.headers.get("X-Content-Type-Options")).toBe("nosniff");
+  });
+
+  it("rejects non-JSON Content-Type (415) and cross-origin POST (403)", async () => {
+    const plain = await onRequest({
+      request: new Request(BASE, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain" },
+        body: JSON.stringify({ type: "general", message: "hello" }),
+      }),
+      env: TEST_ENV,
+      waitUntil: vi.fn(),
+    });
+    expect(plain.status).toBe(415);
+
+    const crossOrigin = await onRequest({
+      request: new Request(BASE, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Origin: "https://evil.example",
+        },
+        body: JSON.stringify({ type: "general", message: "hello" }),
+      }),
+      env: TEST_ENV,
+      waitUntil: vi.fn(),
+    });
+    expect(crossOrigin.status).toBe(403);
+  });
+
+  it("strips newlines from the Resend email subject line", async () => {
+    const { calls } = mockSupabase();
+    const ctx = postContext({
+      env: { ...TEST_ENV, RESEND_API_KEY: "re_test_key" },
+      body: { type: "bug", message: "Line one\r\nLine two\nLine three" },
+    });
+    const res = await onRequest(ctx);
+    expect(res.status).toBe(201);
+    expect(ctx.waitUntil).toHaveBeenCalledTimes(1);
+    await ctx.waitUntil.mock.calls[0][0];
+    const resendCall = calls.find((c) => c.url.includes("api.resend.com"));
+    expect(resendCall).toBeDefined();
+    const email = JSON.parse(resendCall.init.body);
+    expect(email.subject).not.toMatch(/[\r\n]/);
+    expect(email.subject).toContain("Line one Line two");
   });
 });
 
