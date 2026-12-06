@@ -299,24 +299,26 @@ export function DestinationPlanningSection({
     onAdmissionSelectionChange?.(nextSelection);
   };
 
-  // KAI-121 / KAI-436: eligibility and plan generation need the full catalogue
-  // (nearby candidates), so defer fetching the 8.6 MB destinations-index.json
-  // until the user interacts with Day Plan (unless already loaded in session).
-  const [plannerRequested, setPlannerRequested] = useState(() =>
+  // KAI-121 / KAI-436: eligibility, plan generation, and lower-cost
+  // alternatives need the full catalogue, so defer fetching the 8.6 MB
+  // destinations-index.json until the user interacts with Day Plan or expands
+  // the cost breakdown (unless already loaded in session).
+  const [catalogueRequested, setCatalogueRequested] = useState(() =>
     hasLoadedFullIndex(),
   );
   const {
+    places: fullPlaces,
     loading: rawCatalogueLoading,
     error: rawCatalogueError,
     retry: retryCatalogue,
-  } = useFullCatalogue({ enabled: plannerRequested });
-  const catalogueLoading = plannerRequested ? rawCatalogueLoading : false;
-  const catalogueError = plannerRequested ? rawCatalogueError : null;
+  } = useFullCatalogue({ enabled: catalogueRequested });
+  const catalogueLoading = catalogueRequested ? rawCatalogueLoading : false;
+  const catalogueError = catalogueRequested ? rawCatalogueError : null;
   const catalogueReady =
-    plannerRequested && !catalogueLoading && !catalogueError;
+    catalogueRequested && !catalogueLoading && !catalogueError;
 
   const { halfDay, fullDay } = useMemo(() => {
-    if (!plannerRequested || catalogueLoading || catalogueError) {
+    if (!catalogueReady) {
       return {
         halfDay: { eligible: false, pending: true },
         fullDay: { eligible: false, pending: true },
@@ -326,12 +328,12 @@ export function DestinationPlanningSection({
       halfDay: getPlanEligibility(destination, { planType: "half_day" }),
       fullDay: getPlanEligibility(destination, { planType: "full_day" }),
     };
-  }, [destination, plannerRequested, catalogueLoading, catalogueError]);
+  }, [destination, catalogueReady]);
 
-  const eligible = plannerRequested
-    ? halfDay.eligible || fullDay.eligible
-    : true;
-  const fullDayDisabled = plannerRequested ? !fullDay.eligible : false;
+  // Distinguish pending eligibility from confirmed ineligibility so loading the
+  // catalogue never flips fullDayDisabled or closes an open Customize form.
+  const eligible = catalogueReady ? halfDay.eligible || fullDay.eligible : true;
+  const fullDayDisabled = catalogueReady ? !fullDay.eligible : false;
 
   const hasValidGeneratedPlan = Boolean(
     generatedPlan && !generatedPlan.isUnfeasible,
@@ -625,7 +627,7 @@ export function DestinationPlanningSection({
         onPartySizeChange={handlePartySizeChange}
         eligible={eligible}
         catalogueReady={catalogueReady}
-        onRequestCatalogue={() => setPlannerRequested(true)}
+        onRequestCatalogue={() => setCatalogueRequested(true)}
         catalogueLoading={catalogueLoading}
         catalogueError={catalogueError}
         onRetryCatalogue={retryCatalogue}
@@ -658,6 +660,8 @@ export function DestinationPlanningSection({
         admissionSelection={primaryAdmissionSelection}
         hasGeneratedPlan={hasValidGeneratedPlan}
         planCostBreakdown={costBreakdown}
+        catalogue={catalogueReady ? fullPlaces : undefined}
+        onExpand={() => setCatalogueRequested(true)}
       />
     </div>
   );

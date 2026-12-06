@@ -189,10 +189,15 @@ export function DayPlanWidget({
     onPlanGeneratedRef.current = onPlanGenerated;
   }, [onPlanGenerated]);
 
+  const prevResetKeyRef = useRef(
+    `${destination.id}|${duration ?? ""}|${callerStartTimeProvenance ?? ""}`,
+  );
+
   // Reset destination-specific state when the destination or its eligibility
   // changes. useState initializers only run once, so navigating between a
   // full-day-capable destination and a half-day-only one would otherwise keep
-  // stale planType / duration state.
+  // stale planType / duration state. Keep an already-open Customize form open
+  // when only confirmed eligibility settles for the same destination.
   useEffect(() => {
     const nextPlanType = getInitialDayPlanType(
       duration,
@@ -200,6 +205,9 @@ export function DayPlanWidget({
       fullDayDisabled,
     );
     const nextMinutes = getInitialAvailableMinutes(nextPlanType);
+    const resetKey = `${destination.id}|${duration ?? ""}|${callerStartTimeProvenance ?? ""}`;
+    const destinationOrContextChanged = prevResetKeyRef.current !== resetKey;
+    prevResetKeyRef.current = resetKey;
 
     setPlanType(nextPlanType);
     setStartTimeProvenance(callerStartTimeProvenance ?? "default");
@@ -207,8 +215,10 @@ export function DayPlanWidget({
     setDurationPreset(String(nextMinutes));
     setGeneratedPlan(null);
     setHasGenerated(false);
-    setShowConfig(false);
-    setShowAdvancedOptions(false);
+    if (destinationOrContextChanged) {
+      setShowConfig(false);
+      setShowAdvancedOptions(false);
+    }
     onPlanGeneratedRef.current?.(null);
   }, [
     destination.id,
@@ -264,6 +274,7 @@ export function DayPlanWidget({
   const handleGeneratePlan = async (
     e?: React.FormEvent,
     forcePlanType?: DayPlanType,
+    forceAvailableMinutes?: number,
   ) => {
     if (e) e.preventDefault();
     if (!catalogueReady && !catalogueError) {
@@ -280,7 +291,12 @@ export function DayPlanWidget({
       return;
     }
     const activePlanType = forcePlanType || planType;
+    const activeAvailableMinutes = forceAvailableMinutes ?? availableMinutes;
     if (forcePlanType) setPlanType(forcePlanType);
+    if (forceAvailableMinutes !== undefined) {
+      setAvailableMinutes(forceAvailableMinutes);
+      setDurationPreset(String(forceAvailableMinutes));
+    }
 
     const isRegen = hasGenerated;
     const requestedDestinationId = destination.id;
@@ -290,7 +306,7 @@ export function DayPlanWidget({
       duration,
       planType: activePlanType,
       startTime,
-      availableMinutes,
+      availableMinutes: activeAvailableMinutes,
       pace,
       partySize,
       catchmentScope,
@@ -352,10 +368,22 @@ export function DayPlanWidget({
     const { forcePlanType } = pendingGenerateRef.current;
     pendingGenerateRef.current = { requested: false };
     if (eligible) {
-      void handleGeneratePlan(undefined, forcePlanType);
+      const resolvedPlanType =
+        forcePlanType ??
+        getInitialDayPlanType(duration, defaultPlanType, fullDayDisabled);
+      const resolvedMinutes = getInitialAvailableMinutes(resolvedPlanType);
+      void handleGeneratePlan(undefined, resolvedPlanType, resolvedMinutes);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [catalogueReady, catalogueLoading, catalogueError, eligible]);
+  }, [
+    catalogueReady,
+    catalogueLoading,
+    catalogueError,
+    eligible,
+    duration,
+    defaultPlanType,
+    fullDayDisabled,
+  ]);
 
   const handleStartOver = () => {
     setHasGenerated(false);
