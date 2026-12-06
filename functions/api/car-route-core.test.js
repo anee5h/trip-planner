@@ -316,4 +316,25 @@ describe("routeCar canonical mapping", () => {
       errorCode: "network_error",
     });
   });
+
+  it("keeps origin/destination coordinates aligned on return-direction failures and handles null bodies", async () => {
+    const failedReturn = await routeCar(
+      { ...BODY, direction: "return" },
+      {},
+      undefined,
+      NOW,
+    );
+    expect(failedReturn.originEndpoint.coordinates).toEqual({
+      lat: BODY.target.lat,
+      lng: BODY.target.lng,
+    });
+    expect(failedReturn.destination.coordinates).toEqual({
+      lat: BODY.origin.lat,
+      lng: BODY.origin.lng,
+    });
+
+    const nullResult = await routeCar(null, ENV, undefined, NOW);
+    expect(nullResult.availability).toBe("error");
+    expect(nullResult.errorCode).toBe("invalid_request_invalid_json");
+  });
 });

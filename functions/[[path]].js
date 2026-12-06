@@ -23,8 +23,6 @@ const EXACT_SPA_ROUTES = new Set([
   "/profile",
   "/settings",
   "/help",
-  "/qa",
-  "/editorial",
   "/terms",
   "/privacy",
   "/cookies",
@@ -39,8 +37,6 @@ const PRIVATE_SPA_ROUTES = new Set([
   "/profile",
   "/favorites",
   "/visited-map",
-  "/qa",
-  "/editorial",
   "/compare",
   "/reset-password",
 ]);
@@ -71,12 +67,13 @@ function isPrivateSpaPath(pathname) {
   return PRIVATE_SPA_ROUTES.has(path);
 }
 
-function responseHeaders(assetHeaders, robots) {
+function responseHeaders(assetHeaders, robots, cacheControl = "no-cache") {
   const headers = new Headers(assetHeaders);
   for (const [name, value] of Object.entries(SECURITY_HEADERS)) {
     headers.set(name, value);
   }
   headers.set("Content-Type", "text/html; charset=utf-8");
+  headers.set("Cache-Control", cacheControl);
   if (robots) headers.set("X-Robots-Tag", robots);
   return headers;
 }
@@ -108,7 +105,9 @@ export const onRequest = async (context) => {
 
   // /ja is a canonical directory entry, not an SPA route itself.
   if (pathname === "/ja") {
-    return Response.redirect(new URL("/ja/", url), 308);
+    const redirectHeaders = new Headers(SECURITY_HEADERS);
+    redirectHeaders.set("Location", new URL("/ja/", url).toString());
+    return new Response(null, { status: 308, headers: redirectHeaders });
   }
 
   const { locale } = getLocalePath(pathname);
@@ -117,18 +116,20 @@ export const onRequest = async (context) => {
     const shell = await context.env.ASSETS.fetch(
       new URL(shellPath, url.origin),
     );
+    const isPrivate = isPrivateSpaPath(pathname);
     return new Response(shell.body, {
       status: 200,
       headers: responseHeaders(
         shell.headers,
-        isPrivateSpaPath(pathname) ? "noindex" : null,
+        isPrivate ? "noindex" : null,
+        isPrivate ? "private, no-store" : "no-cache",
       ),
     });
   }
 
   return new Response(notFoundBody(locale), {
     status: 404,
-    headers: responseHeaders(undefined, "noindex, follow"),
+    headers: responseHeaders(undefined, "noindex, follow", "no-store"),
   });
 };
 

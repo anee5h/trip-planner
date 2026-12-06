@@ -13,7 +13,13 @@
  * scrubbing. Client-supplied user ids are never trusted.
  */
 import { redactSensitiveValues } from "../../src/shared/utils/redact.js";
-import { isRateLimited } from "../_request-guards.js";
+import {
+  apiJson,
+  enforceJsonPostGuards,
+  isRateLimited,
+  rateLimitResponse,
+  readBoundedText,
+} from "../_request-guards.js";
 
 const MAX_MESSAGE = 2000;
 const MAX_BODY_BYTES = 16_384;
@@ -32,8 +38,7 @@ export function __resetServerState() {
   lastCleanupAt = 0;
 }
 
-const badRequest = (error) =>
-  Response.json({ ok: false, error }, { status: 400 });
+const badRequest = (error) => apiJson({ ok: false, error }, 400);
 
 /** Per-minute abuse guard: KV-backed when the binding exists (durable
  *  across isolates), else a per-isolate sliding window (best-effort).
@@ -49,10 +54,11 @@ async function rateLimited(env, request) {
     try {
       const key = `err:${ip}:${minute}`;
       const count = Number((await env.ERROR_RATE_KV.get(key)) ?? "0");
+      if (count >= RATE_LIMIT_PER_MINUTE) return true;
       await env.ERROR_RATE_KV.put(key, String(count + 1), {
         expirationTtl: 120,
       });
-      return count >= RATE_LIMIT_PER_MINUTE;
+      return false;
     } catch {
       // KV unavailable — fall through to the in-isolate guard.
     }
@@ -93,41 +99,35 @@ export const onRequest = async (context) => {
   const waitUntil = context.waitUntil ?? env.__waitUntil;
 
   if (request.method !== "POST") {
-    return Response.json(
-      { ok: false, error: "method_not_allowed" },
-      { status: 405 },
-    );
+    return apiJson({ ok: false, error: "method_not_allowed" }, 405);
   }
+
+  const guardFailure = enforceJsonPostGuards(request);
+  if (guardFailure) return guardFailure;
 
   const supabaseKey = env.SUPABASE_SECRET_KEY || env.SUPABASE_SERVICE_ROLE_KEY;
   if (!env.SUPABASE_URL || !supabaseKey) {
     console.error(
       "errors: SUPABASE_URL / SUPABASE_SECRET_KEY (or SUPABASE_SERVICE_ROLE_KEY) not configured",
     );
-    return Response.json(
-      { ok: false, error: "not_configured" },
-      { status: 500 },
-    );
+    return apiJson({ ok: false, error: "not_configured" }, 500);
   }
 
   if (await rateLimited(env, request)) {
-    return Response.json(
-      { ok: false, error: "rate_limited" },
-      { status: 429, headers: { "Retry-After": "60" } },
-    );
+    return rateLimitResponse(60);
   }
 
-  // Size cap BEFORE parsing: a huge body must not reach JSON.parse.
-  const raw = await request.text();
-  if (new TextEncoder().encode(raw).byteLength > MAX_BODY_BYTES) {
-    return Response.json(
-      { ok: false, error: "payload_too_large" },
-      { status: 413 },
-    );
+  // Size cap BEFORE parsing: stream-bounded so a huge body cannot OOM the isolate.
+  const bounded = await readBoundedText(request, MAX_BODY_BYTES);
+  if (!bounded.ok) {
+    if (bounded.error === "payload_too_large") {
+      return apiJson({ ok: false, error: "payload_too_large" }, 413);
+    }
+    return badRequest("invalid_json");
   }
   let body;
   try {
-    body = JSON.parse(raw);
+    body = JSON.parse(bounded.text);
   } catch {
     return badRequest("invalid_json");
   }
@@ -161,19 +161,22 @@ export const onRequest = async (context) => {
     }
   }
 
-  // Every stored value passes through the shared redactor.
+  // Redact BEFORE capping so [REDACTED] expansions never exceed Postgres CHECK limits.
   const redact = redactSensitiveValues;
-  const redactOpt = (v) => (v == null ? null : redact(v));
+  const redactCap = (value, limit) => {
+    if (typeof value !== "string") return null;
+    return cap(redact(value), limit);
+  };
   const row = {
-    message: redact(message.slice(0, MAX_MESSAGE)),
-    feature: redact(cap(body.feature, 64) ?? "app"),
-    route: redactOpt(cap(body.route, 200)),
-    locale: redactOpt(cap(body.locale, 16)),
-    app_version: redactOpt(cap(body.appVersion, 32)),
-    commit_sha: redactOpt(cap(body.commitSha, 40)),
-    browser: redactOpt(cap(body.browser, 16)),
-    error_name: redactOpt(cap(body.errorName, 64)),
-    stack_head: redactOpt(cap(body.stackHead, 500)),
+    message: cap(redact(message), MAX_MESSAGE),
+    feature: redactCap(body.feature, 64) ?? "app",
+    route: redactCap(body.route, 200),
+    locale: redactCap(body.locale, 16),
+    app_version: redactCap(body.appVersion, 32),
+    commit_sha: redactCap(body.commitSha, 40),
+    browser: redactCap(body.browser, 16),
+    error_name: redactCap(body.errorName, 64),
+    stack_head: redactCap(body.stackHead, 500),
     user_id,
   };
 
@@ -190,19 +193,13 @@ export const onRequest = async (context) => {
     });
   } catch (err) {
     console.error("errors: insert failed", err);
-    return Response.json(
-      { ok: false, error: "storage_failed" },
-      { status: 502 },
-    );
+    return apiJson({ ok: false, error: "storage_failed" }, 502);
   }
 
   if (!res.ok) {
     const detail = await res.text().catch(() => "");
     console.error(`errors: insert failed ${res.status}`, detail);
-    return Response.json(
-      { ok: false, error: "storage_failed" },
-      { status: 502 },
-    );
+    return apiJson({ ok: false, error: "storage_failed" }, 502);
   }
 
   try {
@@ -211,5 +208,5 @@ export const onRequest = async (context) => {
     console.error("errors: retention cleanup scheduling failed", err);
   }
 
-  return Response.json({ ok: true }, { status: 201 });
+  return apiJson({ ok: true }, 201);
 };
