@@ -60,7 +60,13 @@ export function FeedbackModal({ isOpen, onClose }: FeedbackModalProps) {
     (getFocusable()[0] ?? dialog).focus();
 
     const handleKeyDown = (event: KeyboardEvent) => {
+      const eventDialog =
+        event.target instanceof Element
+          ? event.target.closest<HTMLElement>('[role="dialog"]')
+          : null;
+      if (eventDialog && eventDialog !== dialog) return;
       if (event.key === "Escape") {
+        if (event.defaultPrevented || event.isComposing) return;
         event.preventDefault();
         setSubmitted(false);
         setMessage("");
