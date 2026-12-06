@@ -387,6 +387,7 @@ export default function TravelDatePicker({
 
   return (
     <div
+      data-home-date-control="true"
       className={cn(
         "relative inline-block text-left w-full sm:w-auto",
         className,
