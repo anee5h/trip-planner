@@ -1,4 +1,12 @@
-import { lazy, Suspense, useCallback, useMemo, useRef, useState } from "react";
+import {
+  lazy,
+  Suspense,
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 import { Cloud, CloudLightning, Snowflake, Sun } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { useTripStore } from "@/shared/hooks/useTripStore";
@@ -133,6 +141,41 @@ function HomeSurface() {
   } = useHomePlannerState();
   const [isStandalone] = useState(isStandaloneDisplayMode);
   const [hasSearched, setHasSearched] = useState(false);
+  const [canLoadDiscovery, setCanLoadDiscovery] = useState(false);
+
+  useEffect(() => {
+    let cancelled = false;
+    let idleHandle: number | undefined;
+    let timeoutHandle: number | undefined;
+    const schedulingWindow = window as Window & {
+      requestIdleCallback?: (
+        callback: () => void,
+        options?: { timeout: number },
+      ) => number;
+      cancelIdleCallback?: (handle: number) => void;
+    };
+    const startDiscovery = () => {
+      if (!cancelled) setCanLoadDiscovery(true);
+    };
+
+    if (schedulingWindow.requestIdleCallback) {
+      idleHandle = schedulingWindow.requestIdleCallback(startDiscovery, {
+        timeout: 1500,
+      });
+    } else {
+      // Safari and older browsers lack requestIdleCallback. Give the eager
+      // planner a paint before downloading and parsing the catalogue.
+      timeoutHandle = window.setTimeout(startDiscovery, 100);
+    }
+
+    return () => {
+      cancelled = true;
+      if (idleHandle !== undefined) {
+        schedulingWindow.cancelIdleCallback?.(idleHandle);
+      }
+      if (timeoutHandle !== undefined) window.clearTimeout(timeoutHandle);
+    };
+  }, []);
 
   const [pendingAction, setPendingAction] = useState<HomePendingAction>(null);
   const actionIdRef = useRef(0);
@@ -321,10 +364,14 @@ function HomeSurface() {
       </section>
 
       <Suspense fallback={<HomeHeavyFallback />}>
-        <HeavyHome
-          pendingAction={pendingAction}
-          onActionConsumed={onActionConsumed}
-        />
+        {canLoadDiscovery ? (
+          <HeavyHome
+            pendingAction={pendingAction}
+            onActionConsumed={onActionConsumed}
+          />
+        ) : (
+          <HomeHeavyFallback />
+        )}
       </Suspense>
     </div>
   );
