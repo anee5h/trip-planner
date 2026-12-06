@@ -6,6 +6,7 @@ import {
   consumePendingPersistenceIntent,
   peekPendingPersistenceIntent,
 } from "@/shared/services/auth/PendingPersistenceIntent";
+import { isJaPath, stripJaPrefix } from "@/shared/utils/localePath";
 
 function currentPath(): string {
   if (typeof window === "undefined") return "/";
@@ -28,13 +29,12 @@ export function PendingPersistenceResume() {
 
     if (intent.type === "trip_save" || intent.type === "my_trips") {
       if (currentPath() !== intent.returnPath) {
-        if (
-          intent.returnPath.startsWith("/ja") &&
-          !window.location.pathname.startsWith("/ja")
-        ) {
+        const targetIsJa = isJaPath(intent.returnPath);
+        const currentIsJa = isJaPath(window.location.pathname);
+        if (targetIsJa !== currentIsJa) {
           window.location.assign(intent.returnPath);
         } else {
-          navigate(intent.returnPath);
+          navigate(stripJaPrefix(intent.returnPath));
         }
       }
       return;

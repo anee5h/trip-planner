@@ -27,6 +27,7 @@ import type {
 } from "@/shared/hooks/useTripStore";
 import { resolveOriginTransportZone } from "@/shared/services/transport/TransportTopologyService";
 import { withJwtFutureRecovery } from "@/shared/hooks/jwtRecovery";
+import { reportError } from "@/shared/utils/errorReporter";
 import { getLocalizedStationNameOnly } from "@/shared/utils/formatOriginLocation";
 
 type VisitDates = Record<string, string[] | string>;
@@ -618,6 +619,11 @@ export function useTripSync({
             "[Meguruto Sync] Failed to initialize user_data row:",
             createError,
           );
+          reportError(createError, "profile-sync");
+          toast.error(
+            "Failed to initialize your saved profile. Please retry.",
+            { id: "profile-init-error" },
+          );
           setProfileSyncStatus("error");
           return;
         }
@@ -806,6 +812,10 @@ export function useTripSync({
           "[Meguruto Sync] Failed to load trips from server:",
           error,
         );
+        reportError(error, "trips-sync");
+        toast.error("Failed to load your saved trips. Please retry.", {
+          id: "trips-hydrate-error",
+        });
         setTripSyncStatus("error");
         return;
       }
@@ -1006,18 +1016,20 @@ export function useTripSync({
         setTrips?.(tripsToSave);
       }
 
-      const deleteRequests = deletedTrips.map((trip) =>
-        tripRepository.deleteTrip(trip.id),
-      );
-      const saveRequests = tripsToSave.map((trip) =>
-        tripRepository.saveTrip(trip, userId),
-      );
-
       void (async () => {
         const { error } = await withJwtFutureRecovery(
           client,
           async () => {
             try {
+              // Build requests inside the retry callback so a PGRST303
+              // session-refresh replay issues fresh network calls instead of
+              // re-awaiting already-rejected promises.
+              const deleteRequests = deletedTrips.map((trip) =>
+                tripRepository.deleteTrip(trip.id),
+              );
+              const saveRequests = tripsToSave.map((trip) =>
+                tripRepository.saveTrip(trip, userId),
+              );
               await Promise.all([...deleteRequests, ...saveRequests]);
               return { data: null, error: null };
             } catch (requestError) {

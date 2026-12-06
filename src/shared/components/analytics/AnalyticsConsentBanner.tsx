@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
-import { Link, useLocation } from "react-router-dom";
+import { Link } from "react-router-dom";
 import {
   getAnalyticsConsentChoice,
   setAnalyticsConsent,
@@ -9,7 +9,6 @@ import {
 
 export default function AnalyticsConsentBanner() {
   const { t } = useTranslation();
-  const { pathname } = useLocation();
   const [choice, setChoice] = useState(getAnalyticsConsentChoice);
   const [dismissed, setDismissed] = useState(false);
 
@@ -32,7 +31,7 @@ export default function AnalyticsConsentBanner() {
             {t("analyticsConsent.description")}{" "}
             <Link
               className="font-medium underline underline-offset-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
-              to={`${pathname.startsWith("/ja") ? "/ja" : ""}/privacy`}
+              to="/privacy"
             >
               {t("analyticsConsent.privacyLink")}
             </Link>

@@ -67,7 +67,7 @@ export async function requestAccountDeletion(
   } catch {
     // Network failure — the outcome is unknown: the server may or may not
     // have processed the request. Callers should reconcile with the
-    // session state (see ProfileModal) instead of assuming nothing
+    // session state (see AccountDeletionSection) instead of assuming nothing
     // happened.
     return { ok: false, error: "network_error" };
   }

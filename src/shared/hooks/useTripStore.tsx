@@ -354,6 +354,7 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
     tripSyncStatus,
     retryProfileHydration,
     retryTripHydration,
+    persistCorrectedOrigin,
     persistSelectedOrigin,
   } = useTripSync({
     user,
@@ -393,6 +394,8 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
     if (!user) {
       setGuestOrigin(origin);
       persistGuestOrigin(origin);
+    } else if (profileSyncStatus === "origin_error") {
+      void persistCorrectedOrigin(origin);
     } else {
       // A chosen account origin is an explicit account-setting mutation; it
       // must not wait for the generic profile debounce.

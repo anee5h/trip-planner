@@ -22,8 +22,17 @@ import { useTranslation } from "react-i18next";
 import { SearchableDestinationPicker } from "@/shared/components/ui/SearchableDestinationPicker";
 import packageJson from "@/../package.json";
 import AnalyticsConsentSetting from "./components/AnalyticsConsentSetting";
+import AccountDeletionSection from "./components/AccountDeletionSection";
+import { takeAccountDeletionResult } from "@/shared/utils/pendingAccountDeletion";
+import type { AccountDeletionResult } from "@/shared/utils/accountDeletion";
 
 type SettingsSection = "account" | "travel" | "appearance" | "data";
+const VALID_SECTIONS: readonly SettingsSection[] = [
+  "account",
+  "travel",
+  "appearance",
+  "data",
+];
 
 const BUDGET_PRESETS = [
   { id: "economy", key: "home.budgets.economy" },
@@ -52,11 +61,23 @@ export default function Settings() {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
 
-  const sectionParam = searchParams.get("section") as SettingsSection | null;
+  const rawSection = searchParams.get("section");
+  const sectionParam: SettingsSection | null =
+    rawSection && VALID_SECTIONS.includes(rawSection as SettingsSection)
+      ? (rawSection as SettingsSection)
+      : null;
   const returnParam = searchParams.get("return");
 
+  const [pendingDeletionResult] = useState<Extract<
+    AccountDeletionResult,
+    { ok: false }
+  > | null>(() => {
+    const res = takeAccountDeletionResult();
+    return res && !res.ok ? res : null;
+  });
+
   const [activeSection, setActiveSection] = useState<SettingsSection>(
-    sectionParam || "travel",
+    pendingDeletionResult ? "data" : sectionParam || "travel",
   );
   const [loading, setLoading] = useState(false);
   const [saveSuccess, setSaveSuccess] = useState(false);
@@ -693,6 +714,11 @@ export default function Settings() {
                     {t("settings.exportButton")}
                   </Button>
                 </div>
+
+                <AccountDeletionSection
+                  initialPendingResult={pendingDeletionResult}
+                  onDeleted={() => navigate("/", { replace: true })}
+                />
               </div>
             )}
 

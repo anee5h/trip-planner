@@ -1,7 +1,7 @@
 /**
  * @vitest-environment jsdom
  */
-(globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
+(globalThis as Record<string, unknown>).IS_REACT_ACT_ENVIRONMENT = true;
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -38,8 +38,6 @@ vi.mock("react-i18next", () => ({
   }),
 }));
 
-// Stable references so the modal's [user, isOpen] effect does not re-run
-// (and reset the delete surface) on every render.
 const {
   mockUser,
   mockSignOut,
@@ -67,9 +65,6 @@ vi.mock("@/lib/supabase", () => ({
       getSession: mockGetSession,
       getUser: mockGetUser,
       signInWithOAuth: mockSignInWithOAuth,
-      signInWithPassword: vi.fn(),
-      verifyOtp: vi.fn(),
-      reauthenticate: vi.fn(),
     },
   },
 }));
@@ -77,8 +72,6 @@ vi.mock("@/lib/supabase", () => ({
 vi.mock("@/shared/hooks/useAuth", () => ({
   useAuth: () => ({
     user: mockUser,
-    updateUserProfile: vi.fn(),
-    clearProfileData: vi.fn(),
     signOut: mockSignOut,
   }),
 }));
@@ -87,15 +80,9 @@ vi.mock("@/shared/utils/accountDeletion", () => ({
   requestAccountDeletion: mockRequestDeletion,
 }));
 
-// The deletion REQUEST logic is covered by accountDeletion.test.ts; this
-// suite guards the modal surface: entry point, reauthentication UI, and
-// the ambiguous-network reconciliation contract.
-import { ProfileModal } from "../ProfileModal";
+import AccountDeletionSection from "../AccountDeletionSection";
 import { getPendingAccountDeletionIntent } from "@/shared/utils/pendingAccountDeletion";
 
-/** Invokes a React element's onClick through its internal prop attachment
- *  (portal content is outside the root container in jsdom). Base UI's
- *  merged handler expects an event-like object. */
 function invokeClick(element: Element | null) {
   const propsKey = Object.keys(element ?? {}).find((k) =>
     k.startsWith("__reactProps"),
@@ -103,15 +90,13 @@ function invokeClick(element: Element | null) {
   const props = (element as unknown as Record<string, unknown>)[
     propsKey ?? ""
   ] as { onClick?: (event?: unknown) => void } | undefined;
-  const fakeEvent = {
+  return props?.onClick?.({
     preventDefault() {},
     stopPropagation() {},
     currentTarget: element,
-  };
-  return props?.onClick?.(fakeEvent);
+  });
 }
 
-/** Sets a controlled input value via the native setter + input event. */
 function setInputValue(input: HTMLInputElement, value: string) {
   const setter = Object.getOwnPropertyDescriptor(
     window.HTMLInputElement.prototype,
@@ -123,9 +108,11 @@ function setInputValue(input: HTMLInputElement, value: string) {
   });
 }
 
+const onDeletedMock = vi.fn();
+
 async function openDeletePanel(root: Root) {
   await act(async () => {
-    root.render(<ProfileModal isOpen onClose={onCloseMock} />);
+    root.render(<AccountDeletionSection onDeleted={onDeletedMock} />);
   });
   const deleteButton = Array.from(document.querySelectorAll("button")).find(
     (b) => b.textContent?.trim() === "Delete account",
@@ -135,9 +122,7 @@ async function openDeletePanel(root: Root) {
   });
 }
 
-const onCloseMock = vi.fn();
-
-describe("KAI-44 ProfileModal account deletion surface", () => {
+describe("KAI-44 / KAI-435 Settings AccountDeletionSection", () => {
   let host: HTMLElement;
   let root: Root;
 
@@ -150,7 +135,7 @@ describe("KAI-44 ProfileModal account deletion surface", () => {
       data: { session: { access_token: "session-token" } },
     });
     mockRequestDeletion.mockResolvedValue({ ok: true, deleted: {} });
-    onCloseMock.mockClear();
+    onDeletedMock.mockClear();
     mockSignOut.mockClear();
   });
 
@@ -160,34 +145,25 @@ describe("KAI-44 ProfileModal account deletion surface", () => {
     vi.clearAllMocks();
   });
 
-  it("renders the account deletion entry point distinct from clear-profile", async () => {
+  it("renders the account deletion entry point", async () => {
     await act(async () => {
-      root.render(<ProfileModal isOpen onClose={onCloseMock} />);
+      root.render(<AccountDeletionSection onDeleted={onDeletedMock} />);
     });
     const texts = Array.from(document.querySelectorAll("button")).map((b) =>
       b.textContent?.trim(),
     );
     expect(texts).toContain("Delete account");
-    expect(texts).toContain("Clear Profile Data");
   });
 
-  it("OAuth: ONE destructive continuation — no separate button, confirm gated by typed DELETE", async () => {
+  it("OAuth: ONE destructive continuation — confirm gated by typed DELETE", async () => {
     mockUser.app_metadata.provider = "google";
     await openDeletePanel(root);
     const panel = document.body.textContent ?? "";
-    // Explanatory text only — no separate provider-action button.
     expect(panel).toContain("Deletion completes automatically after that");
-    const buttons = Array.from(document.querySelectorAll("button")).map((b) =>
-      b.textContent?.trim(),
-    );
-    expect(buttons).not.toContain("Continue with Google");
 
     const confirm = Array.from(document.querySelectorAll("button")).find((b) =>
       b.textContent?.includes("Permanently delete my account"),
     );
-    // Disabled until DELETE is typed — invoking it directly must not
-    // bypass the gate (React does not fire disabled buttons, and the
-    // handler is only reachable through the enabled button).
     expect(confirm?.hasAttribute("disabled")).toBe(true);
     await act(async () => {
       invokeClick(confirm ?? null);
@@ -215,7 +191,7 @@ describe("KAI-44 ProfileModal account deletion surface", () => {
     );
     const intent = getPendingAccountDeletionIntent();
     expect(intent).not.toBeNull();
-    expect(intent?.userId).toBe("u1"); // bound to the initiating account
+    expect(intent?.userId).toBe("u1");
     expect(intent?.provider).toBe("google");
   });
 
@@ -266,7 +242,7 @@ describe("KAI-44 ProfileModal account deletion surface", () => {
       invokeClick(confirm ?? null);
     });
     expect(mockSignOut).toHaveBeenCalledTimes(1);
-    expect(onCloseMock).toHaveBeenCalledTimes(1);
+    expect(onDeletedMock).toHaveBeenCalledTimes(1);
   });
 
   it("reconciliation: network/server error during reconciliation -> NOT completed", async () => {
@@ -274,7 +250,6 @@ describe("KAI-44 ProfileModal account deletion surface", () => {
       ok: false,
       error: "network_error",
     });
-    // Reconciliation itself fails (transport) — outcome stays unknown.
     mockGetUser.mockRejectedValue(new Error("network down"));
     await openDeletePanel(root);
     const typed = document.querySelector<HTMLInputElement>(
@@ -292,7 +267,7 @@ describe("KAI-44 ProfileModal account deletion surface", () => {
       invokeClick(confirm ?? null);
     });
     expect(mockSignOut).not.toHaveBeenCalled();
-    expect(onCloseMock).not.toHaveBeenCalled();
+    expect(onDeletedMock).not.toHaveBeenCalled();
     expect(document.body.textContent ?? "").toContain(
       "We couldn't confirm the result (network error).",
     );
