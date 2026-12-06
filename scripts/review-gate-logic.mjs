@@ -269,6 +269,9 @@ export function reviewsClear({
     missingReviewers: d.missingReviewers,
     openThreads: d.openThreads,
     escalation: d.escalation,
+    // The gate's reviewer-timeout post: everything else is clear, only a required reviewer is silent.
+    onlyMissingReviewers:
+      d.decision === "post" && !d.escalation && d.missingReviewers.length > 0,
   };
 }
 
