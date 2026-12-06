@@ -297,6 +297,7 @@ function AccountMenu({
                     type="button"
                     role="menuitem"
                     onClick={() => {
+                      triggerRef.current?.focus();
                       onOpenFeedback();
                       closeMenu();
                     }}

@@ -54,12 +54,14 @@ const WEIGHTS = {
   "kai-278-journey-handoff": 20, // canonical handoff/scope boundary
   "kai-279-budget-constraint": 20, // explicit party-total budget constraint journeys
   "kai-259-signup-header": 20, // guest header + deterministic auth header flow
+  "kai-429-feedback-dialog": 20, // lazy feedback dialog keyboard flow
   "kai-297-product-golden-path": 30, // connected product flow + fake auth handoff
   "kai-138-compact-mobile-homepage": 20, // compact Home geometry and nav clearance
   "kai-431-badge-dialog": 20, // badge details dialog keyboard flow
   "card-rail-alignment": 4, // equal-height rail contract (Home top matches + hubs)
   "kai-205-composition": 20, // cross-rail canonical IDs + card-height composition contract
   "kai-420-home-preferences-cleanup": 20, // homepage preference-action removal (EN/JA responsive)
+  "kai-430-compare-dialog": 20, // comparison dialog focus and keyboard ownership
   "kai-332-analytics-consent": 20, // first-visit consent and banner accessibility
   "kai-419-glass-nav": 40, // floating glass nav geometry, contrast, fallbacks (mobile)
   "kai-360-image-fallback": 10, // estimate: one test, 2.3s locally
@@ -105,12 +107,14 @@ const BINS = {
     "kai-166-itinerary-action-row",
     "kai-212-hub-discovery",
     "kai-259-signup-header",
+    "kai-429-feedback-dialog",
     "kai-297-product-golden-path",
     "kai-138-compact-mobile-homepage",
     "kai-431-badge-dialog",
     "card-rail-alignment",
     "kai-205-composition",
     "kai-420-home-preferences-cleanup",
+    "kai-430-compare-dialog",
     "kai-64-pwa",
     "kai-64-upgrade",
     "kai-379-chunk-load-recovery",
