@@ -106,6 +106,9 @@ vi.mock("@/features/home/components/RouletteModal", () => ({
 vi.mock("@/features/home/components/TopMatchesSection", () => ({
   default: () => null,
 }));
+vi.mock("@/features/home/components/WeekendPicksSection", () => ({
+  default: () => null,
+}));
 vi.mock("@/features/home/components/BucketListRail", () => ({
   default: () => null,
 }));

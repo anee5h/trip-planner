@@ -509,6 +509,8 @@
       "snowshowers": "Snow showers",
       "stormy": "Stormy"
     },
+    "weekendForecastLoading": "Loading weekend forecast…",
+    "weekendForecastUnavailable": "Forecast unavailable",
     "vibe": "Interest",
     "duration": "Duration",
     "timeAvailable": "Duration",

@@ -13,6 +13,7 @@ import { useTripPlannerState } from "@/features/home/hooks/useTripPlannerState";
 import { useHomeDateState } from "@/features/home/state/HomeDateStateContext";
 import { useTripRecommendations } from "@/features/home/hooks/useTripRecommendations";
 import TopMatchesSection from "./components/TopMatchesSection";
+import WeekendPicksSection from "./components/WeekendPicksSection";
 import BucketListRail from "./components/BucketListRail";
 import CollectionsRail from "./components/CollectionsRail";
 import RecentlyViewedRail from "./components/RecentlyViewedRail";
@@ -53,6 +54,7 @@ export default function HeavyHome({
     homeStation,
     homeStationCoords,
     homeStationTransportZoneId,
+    originSource,
     isVisited,
     favorites,
   } = useTripStore();
@@ -257,6 +259,16 @@ export default function HeavyHome({
         tripDuration={resolvedDraft.tripDuration}
         expansion={rouletteExpansion}
       />
+
+      {liteReady && (
+        <WeekendPicksSection
+          recommendations={topMatches}
+          appliedState={resolvedApplied}
+          hasSavedOrigin={
+            originSource === "saved" && Boolean(homeStationCoords)
+          }
+        />
+      )}
 
       {/* Section 1: Top Matches Section */}
       {liteReady ? (
