@@ -52,6 +52,8 @@ async function switchLocale(page: Page, target: "en" | "ja") {
 async function openTransport(page: Page, copy: (typeof COPY)["en"]) {
   const isMobile = (page.viewportSize()?.width ?? 1024) < 768;
   if (isMobile) {
+    const summary = page.getByTestId("home-planner-summary");
+    if (await summary.isVisible()) await summary.click();
     await page
       .locator("button:visible")
       .filter({ hasText: copy.field })

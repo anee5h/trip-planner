@@ -962,30 +962,37 @@ test.describe("KAI-80 authenticated state (fixture, no production mutation)", ()
     await page.goto("/");
 
     const planner = page.getByTestId("home-planner");
-    const partySize = planner.locator(
-      '[data-testid="home-party-size"]:visible',
-    );
-    const increaseParty = planner.locator(
-      'button[aria-label="Increase party size"]:visible',
-    );
-    const apply = page
+    const firstApply = page
       .locator('[data-testid="home-planner-cta"]:visible')
       .first();
-    await expect(partySize).toHaveText("2");
-    await expect(apply).toHaveText("Find matches");
+    await expect(firstApply).toHaveText("Find matches");
 
     // Establish the signed-in applied state, then change the party and apply
     // again—the second update is the regression's metadata-refresh trigger.
-    await apply.click();
-    await expect(apply).toHaveText("View matches");
+    await firstApply.click();
+    const summary = planner.getByTestId("home-planner-summary");
+    await expect(summary).toBeVisible();
+    await summary.click();
+    const editor = page.getByRole("dialog", { name: "Edit trip filters" });
+    const partySize = editor.getByTestId("home-party-size");
+    const increaseParty = editor.getByRole("button", {
+      name: "Increase party size",
+    });
+    const apply = editor
+      .getByTestId("home-planner-cta")
+      .filter({ hasText: "View matches" });
+    await expect(apply).toBeVisible();
     await increaseParty.click();
     await increaseParty.click();
     await expect(partySize).toHaveText("4");
-    await expect(apply).toHaveText("Update matches");
-    await expect(apply).toHaveText("Update matches");
+    const update = editor
+      .getByTestId("home-planner-cta")
+      .filter({ hasText: "Update matches" });
+    await expect(update).toBeVisible();
     await expect(partySize).toHaveText("4");
 
-    await apply.click();
+    await update.click();
+    await expect(editor).toHaveCount(0);
     await expect(page.locator("#recommendations")).toBeVisible();
     const viewAll = page.getByRole("link", {
       name: "View all top matches",
