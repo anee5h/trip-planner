@@ -91,14 +91,14 @@ afterEach(() => {
   host = undefined;
 });
 
-async function renderCompareModal(isOpen = true) {
+async function renderCompareModal(isOpen = true, onClose = vi.fn()) {
   host = document.createElement("div");
   document.body.appendChild(host);
   root = createRoot(host);
   await act(async () => {
     root!.render(
       <MemoryRouter>
-        <CompareModal isOpen={isOpen} onClose={vi.fn()} />
+        <CompareModal isOpen={isOpen} onClose={onClose} />
       </MemoryRouter>,
     );
     await new Promise((resolve) => setTimeout(resolve, 0));
@@ -107,6 +107,46 @@ async function renderCompareModal(isOpen = true) {
 }
 
 describe("CompareModal Component", () => {
+  it("traps keyboard focus, closes on Escape, and restores the opener", async () => {
+    const opener = document.createElement("button");
+    opener.textContent = "Open comparison";
+    document.body.appendChild(opener);
+    opener.focus();
+    const onClose = vi.fn();
+    const node = await renderCompareModal(true, onClose);
+
+    const dialog = node.querySelector<HTMLElement>('[role="dialog"]');
+    expect(dialog?.getAttribute("aria-modal")).toBe("true");
+    const titleId = dialog?.getAttribute("aria-labelledby");
+    expect(document.getElementById(titleId!)?.textContent).toBe("ui.compare");
+    expect(dialog?.contains(document.activeElement)).toBe(true);
+
+    const focusable = Array.from(
+      dialog!.querySelectorAll<HTMLElement>(
+        'button:not([disabled]), input:not([disabled]), textarea:not([disabled]), select:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])',
+      ),
+    );
+    focusable.at(-1)?.focus();
+    act(() =>
+      document.dispatchEvent(new KeyboardEvent("keydown", { key: "Tab" })),
+    );
+    expect(document.activeElement).toBe(focusable[0]);
+
+    act(() =>
+      document.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape" })),
+    );
+    expect(onClose).toHaveBeenCalledOnce();
+    await act(async () => {
+      root!.render(
+        <MemoryRouter>
+          <CompareModal isOpen={false} onClose={onClose} />
+        </MemoryRouter>,
+      );
+    });
+    expect(document.activeElement).toBe(opener);
+    opener.remove();
+  });
+
   it("does not render or request details when isOpen is false", async () => {
     const node = await renderCompareModal(false);
     expect(node.children.length).toBe(0);
