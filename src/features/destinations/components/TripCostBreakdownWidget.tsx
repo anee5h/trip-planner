@@ -596,8 +596,11 @@ export function TripCostBreakdownWidget({
             </p>
           </div>
 
-          <div className="flex items-center gap-3 self-end sm:self-auto">
-            <div className="text-right">
+          <div
+            data-testid="trip-cost-actions"
+            className="flex w-full flex-col items-stretch gap-2 self-stretch sm:w-auto sm:flex-row sm:items-center sm:gap-3 sm:self-auto"
+          >
+            <div className="text-left sm:text-right">
               <div className="text-xs text-slate-500 font-semibold uppercase">
                 {locale === "ja" ? "概算合計" : "Est. Range"}
               </div>
@@ -631,7 +634,7 @@ export function TripCostBreakdownWidget({
               variant="outline"
               onClick={handleToggleExpand}
               aria-expanded={isExpanded}
-              className="min-h-[44px] px-3.5 text-xs font-bold rounded-xl flex items-center gap-1.5 shrink-0"
+              className="min-h-[44px] w-full shrink-0 rounded-xl px-3.5 text-xs font-bold sm:w-auto flex items-center gap-1.5"
             >
               <span>
                 {isExpanded
