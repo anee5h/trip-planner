@@ -50,7 +50,12 @@ describe("BadgeDetailModal dialog accessibility", () => {
     const onClose = vi.fn();
     act(() =>
       root!.render(
-        <BadgeDetailModal badge={badge} isUnlocked={false} onClose={onClose} />,
+        <BadgeDetailModal
+          badge={badge}
+          isUnlocked={false}
+          onClose={onClose}
+          opener={opener}
+        />,
       ),
     );
 
@@ -78,9 +83,85 @@ describe("BadgeDetailModal dialog accessibility", () => {
     expect(onClose).toHaveBeenCalledOnce();
     act(() =>
       root!.render(
-        <BadgeDetailModal badge={null} isUnlocked={false} onClose={onClose} />,
+        <BadgeDetailModal
+          badge={null}
+          isUnlocked={false}
+          onClose={onClose}
+          opener={opener}
+        />,
       ),
     );
     expect(document.activeElement).toBe(opener);
+  });
+
+  it("leaves keyboard events to a dialog opened above badge details", () => {
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    const onClose = vi.fn();
+    act(() =>
+      root!.render(
+        <BadgeDetailModal badge={badge} isUnlocked={false} onClose={onClose} />,
+      ),
+    );
+
+    const searchDialog = document.createElement("div");
+    searchDialog.setAttribute("role", "dialog");
+    const searchInput = document.createElement("input");
+    searchDialog.appendChild(searchInput);
+    document.body.appendChild(searchDialog);
+    searchInput.focus();
+
+    act(() =>
+      searchInput.dispatchEvent(
+        new KeyboardEvent("keydown", {
+          key: "Tab",
+          bubbles: true,
+          cancelable: true,
+        }),
+      ),
+    );
+    expect(document.activeElement).toBe(searchInput);
+
+    act(() =>
+      searchInput.dispatchEvent(
+        new KeyboardEvent("keydown", {
+          key: "Escape",
+          bubbles: true,
+          cancelable: true,
+        }),
+      ),
+    );
+    expect(onClose).not.toHaveBeenCalled();
+
+    searchDialog.remove();
+    const badgeDialog = document.body.querySelector<HTMLElement>(
+      '[role="dialog"][aria-label="First Visit"]',
+    );
+    const closeButton = badgeDialog?.querySelector("button");
+    const composingEscape = new KeyboardEvent("keydown", {
+      key: "Escape",
+      bubbles: true,
+      cancelable: true,
+      isComposing: true,
+    });
+    act(() => closeButton?.dispatchEvent(composingEscape));
+    expect(onClose).not.toHaveBeenCalled();
+
+    closeButton?.addEventListener(
+      "keydown",
+      (event) => event.preventDefault(),
+      { once: true },
+    );
+    act(() =>
+      closeButton?.dispatchEvent(
+        new KeyboardEvent("keydown", {
+          key: "Escape",
+          bubbles: true,
+          cancelable: true,
+        }),
+      ),
+    );
+    expect(onClose).not.toHaveBeenCalled();
   });
 });

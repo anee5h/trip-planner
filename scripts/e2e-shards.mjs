@@ -56,6 +56,7 @@ const WEIGHTS = {
   "kai-259-signup-header": 20, // guest header + deterministic auth header flow
   "kai-297-product-golden-path": 30, // connected product flow + fake auth handoff
   "kai-138-compact-mobile-homepage": 20, // compact Home geometry and nav clearance
+  "kai-431-badge-dialog": 20, // badge details dialog keyboard flow
   "card-rail-alignment": 4, // equal-height rail contract (Home top matches + hubs)
   "kai-205-composition": 20, // cross-rail canonical IDs + card-height composition contract
   "kai-420-home-preferences-cleanup": 20, // homepage preference-action removal (EN/JA responsive)
@@ -106,6 +107,7 @@ const BINS = {
     "kai-259-signup-header",
     "kai-297-product-golden-path",
     "kai-138-compact-mobile-homepage",
+    "kai-431-badge-dialog",
     "card-rail-alignment",
     "kai-205-composition",
     "kai-420-home-preferences-cleanup",

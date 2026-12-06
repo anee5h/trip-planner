@@ -12,6 +12,7 @@ interface BadgeDetailModalProps {
   isFavorite?: boolean;
   onToggleFavorite?: (badgeId: string) => void;
   onClose: () => void;
+  opener?: HTMLButtonElement | null;
 }
 
 export function BadgeDetailModal({
@@ -21,6 +22,7 @@ export function BadgeDetailModal({
   isFavorite = false,
   onToggleFavorite,
   onClose,
+  opener: openerTarget,
 }: BadgeDetailModalProps) {
   const { t } = useTranslation();
   const dialogRef = useRef<HTMLDivElement>(null);
@@ -33,7 +35,8 @@ export function BadgeDetailModal({
     if (!isOpen) return;
     const dialog = dialogRef.current;
     if (!dialog) return;
-    const opener = document.activeElement as HTMLElement | null;
+    const opener =
+      openerTarget ?? (document.activeElement as HTMLElement | null);
     const getFocusable = () =>
       Array.from(
         dialog.querySelectorAll<HTMLElement>(
@@ -43,7 +46,13 @@ export function BadgeDetailModal({
     (getFocusable()[0] ?? dialog).focus();
 
     const handleKeyDown = (event: KeyboardEvent) => {
+      const eventDialog =
+        event.target instanceof Element
+          ? event.target.closest<HTMLElement>('[role="dialog"]')
+          : null;
+      if (eventDialog && eventDialog !== dialog) return;
       if (event.key === "Escape") {
+        if (event.defaultPrevented || event.isComposing) return;
         event.preventDefault();
         closeRef.current();
         return;
@@ -75,7 +84,7 @@ export function BadgeDetailModal({
         opener.focus();
       }
     };
-  }, [isOpen]);
+  }, [isOpen, openerTarget]);
 
   if (!badge) return null;
 
