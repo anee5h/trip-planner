@@ -75,6 +75,7 @@ vi.mock("react-i18next", () => ({
 
 let root: Root;
 let host: HTMLDivElement;
+let opener: HTMLButtonElement | undefined;
 
 function render() {
   act(() => root.render(<OnboardingFlow />));
@@ -103,10 +104,50 @@ beforeEach(() => {
 afterEach(() => {
   act(() => root.unmount());
   host.remove();
+  opener?.remove();
+  opener = undefined;
   lsMock.clear();
 });
 
 describe("OnboardingFlow", () => {
+  it("exposes a labelled dialog, traps keyboard focus, and restores focus on Escape", () => {
+    opener = document.createElement("button");
+    document.body.appendChild(opener);
+    opener.focus();
+
+    render();
+
+    const dialog = document.body.querySelector<HTMLElement>('[role="dialog"]');
+    expect(dialog?.getAttribute("aria-modal")).toBe("true");
+    const titleId = dialog?.getAttribute("aria-labelledby");
+    expect(document.getElementById(titleId!)?.textContent).toBe(
+      "onboarding.accountTitle",
+    );
+    expect(dialog?.contains(document.activeElement)).toBe(true);
+
+    const focusable = Array.from(
+      dialog!.querySelectorAll<HTMLElement>(
+        'button:not([disabled]), input:not([disabled]), textarea:not([disabled]), select:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])',
+      ),
+    );
+    focusable[0]?.focus();
+    act(() =>
+      document.dispatchEvent(
+        new KeyboardEvent("keydown", { key: "Tab", shiftKey: true }),
+      ),
+    );
+    expect(document.activeElement).toBe(focusable.at(-1));
+
+    act(() =>
+      document.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape" })),
+    );
+    expect(document.body.querySelector('[role="dialog"]')).toBeNull();
+    expect(
+      JSON.parse(localStorage.getItem("meguruto-onboarding-v2-user-a")!),
+    ).toMatchObject({ skipped: true });
+    expect(document.activeElement).toBe(opener);
+  });
+
   it("shows onboarding for a new user", () => {
     render();
     expect(document.body.textContent).toContain("onboarding.accountTitle");

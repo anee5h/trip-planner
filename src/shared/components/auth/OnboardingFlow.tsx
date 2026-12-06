@@ -1,4 +1,4 @@
-import { useState, useEffect, useMemo } from "react";
+import { useState, useEffect, useMemo, useRef } from "react";
 import { createPortal } from "react-dom";
 import { useAuth } from "@/shared/hooks/useAuth";
 import { useTripStore } from "@/shared/hooks/useTripStore";
@@ -108,6 +108,8 @@ export function OnboardingFlow() {
   ]);
   const [partySize, setPartySize] = useState(2);
   const [budget, setBudget] = useState("standard");
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const skipRef = useRef<() => void>(() => {});
 
   // Reset all transient state and form fields when user changes
   useEffect(() => {
@@ -236,6 +238,58 @@ export function OnboardingFlow() {
     setTimeout(() => setVisible(false), 1500);
   };
 
+  useEffect(() => {
+    skipRef.current = handleSkip;
+  });
+
+  useEffect(() => {
+    if (!visible || !user) return;
+    const dialog = dialogRef.current;
+    if (!dialog) return;
+    const opener = document.activeElement as HTMLElement | null;
+    const getFocusable = () =>
+      Array.from(
+        dialog.querySelectorAll<HTMLElement>(
+          'button:not([disabled]), input:not([disabled]), textarea:not([disabled]), select:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])',
+        ),
+      );
+    (getFocusable()[0] ?? dialog).focus();
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        event.preventDefault();
+        skipRef.current();
+        return;
+      }
+      if (event.key !== "Tab") return;
+      const focusable = getFocusable();
+      if (focusable.length === 0) {
+        event.preventDefault();
+        dialog.focus();
+        return;
+      }
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (!dialog.contains(document.activeElement)) {
+        event.preventDefault();
+        (event.shiftKey ? last : first).focus();
+      } else if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    };
+    document.addEventListener("keydown", handleKeyDown);
+    return () => {
+      document.removeEventListener("keydown", handleKeyDown);
+      if (opener && opener !== document.body && opener.isConnected) {
+        opener.focus();
+      }
+    };
+  }, [visible, user?.id]);
+
   if (!visible || !user) return null;
 
   const btn =
@@ -243,7 +297,14 @@ export function OnboardingFlow() {
 
   return createPortal(
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4 backdrop-blur-sm">
-      <div className="flex max-h-[calc(100dvh-2rem)] w-full max-w-md flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white p-5 shadow-xl dark:border-slate-800 dark:bg-slate-950 sm:p-6">
+      <div
+        ref={dialogRef}
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="onboarding-dialog-title"
+        tabIndex={-1}
+        className="flex max-h-[calc(100dvh-2rem)] w-full max-w-md flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white p-5 shadow-xl dark:border-slate-800 dark:bg-slate-950 sm:p-6"
+      >
         <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain">
           {step === "done" ? (
             <div className="text-center py-6 space-y-3">
@@ -251,7 +312,10 @@ export function OnboardingFlow() {
                 className="mx-auto h-10 w-10 text-emerald-700"
                 aria-hidden="true"
               />
-              <h3 className="text-lg font-bold text-slate-900 dark:text-white">
+              <h3
+                id="onboarding-dialog-title"
+                className="text-lg font-bold text-slate-900 dark:text-white"
+              >
                 {t("onboarding.doneTitle")}
               </h3>
               <p className="text-xs text-slate-500">
@@ -273,7 +337,10 @@ export function OnboardingFlow() {
               {step === "account" && (
                 <div className="space-y-4">
                   <div>
-                    <h3 className="text-lg font-bold text-slate-900 dark:text-white">
+                    <h3
+                      id="onboarding-dialog-title"
+                      className="text-lg font-bold text-slate-900 dark:text-white"
+                    >
                       {t("onboarding.accountTitle")}
                     </h3>
                     <p className="text-xs text-slate-500">
@@ -365,7 +432,10 @@ export function OnboardingFlow() {
               {step === "preferences" && (
                 <div className="space-y-4">
                   <div>
-                    <h3 className="text-lg font-bold text-slate-900 dark:text-white">
+                    <h3
+                      id="onboarding-dialog-title"
+                      className="text-lg font-bold text-slate-900 dark:text-white"
+                    >
                       {t("onboarding.preferencesTitle")}
                     </h3>
                     <p className="text-xs text-slate-500">
