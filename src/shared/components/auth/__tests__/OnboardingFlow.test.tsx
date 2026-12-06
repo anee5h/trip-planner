@@ -148,6 +148,72 @@ describe("OnboardingFlow", () => {
     expect(document.activeElement).toBe(opener);
   });
 
+  it("leaves Escape to a child picker or active text composition", () => {
+    render();
+    const dialog = document.body.querySelector('[role="dialog"]');
+    const nameInput = dialog?.querySelector("input");
+    expect(nameInput).not.toBeNull();
+
+    act(() => {
+      nameInput?.dispatchEvent(
+        new KeyboardEvent("keydown", {
+          key: "Escape",
+          isComposing: true,
+          bubbles: true,
+          cancelable: true,
+        }),
+      );
+    });
+    expect(document.body.querySelector('[role="dialog"]')).not.toBeNull();
+
+    nameInput?.addEventListener("keydown", (event) => event.preventDefault(), {
+      once: true,
+    });
+    act(() => {
+      nameInput?.dispatchEvent(
+        new KeyboardEvent("keydown", {
+          key: "Escape",
+          bubbles: true,
+          cancelable: true,
+        }),
+      );
+    });
+    expect(document.body.querySelector('[role="dialog"]')).not.toBeNull();
+    expect(localStorage.getItem("meguruto-onboarding-v2-user-a")).toBeNull();
+  });
+
+  it("does not skip onboarding while an account save is pending", async () => {
+    let resolveSave!: (result: { error: { message: string } | null }) => void;
+    state.updateProfileMock = vi.fn(
+      () =>
+        new Promise<{ error: { message: string } | null }>((resolve) => {
+          resolveSave = resolve;
+        }),
+    );
+    render();
+
+    act(() => findButton("onboarding.continue")?.click());
+    expect(resolveSave).toBeTypeOf("function");
+    expect(document.body.querySelector('[role="dialog"]')).not.toBeNull();
+
+    act(() =>
+      document.dispatchEvent(
+        new KeyboardEvent("keydown", {
+          key: "Escape",
+          bubbles: true,
+          cancelable: true,
+        }),
+      ),
+    );
+    expect(document.body.querySelector('[role="dialog"]')).not.toBeNull();
+    expect(localStorage.getItem("meguruto-onboarding-v2-user-a")).toBeNull();
+
+    await act(async () => {
+      resolveSave({ error: { message: "Network error" } });
+    });
+    expect(document.body.textContent).toContain("Network error");
+  });
+
   it("shows onboarding for a new user", () => {
     render();
     expect(document.body.textContent).toContain("onboarding.accountTitle");

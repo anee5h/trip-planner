@@ -185,7 +185,7 @@ export function OnboardingFlow() {
   };
 
   const handleSkip = () => {
-    if (!user?.id) return;
+    if (!user?.id || saving) return;
     markOnboardingSkipped(user.id);
     setVisible(false);
   };
@@ -256,7 +256,13 @@ export function OnboardingFlow() {
     (getFocusable()[0] ?? dialog).focus();
 
     const handleKeyDown = (event: KeyboardEvent) => {
+      const eventTarget =
+        event.target instanceof Element
+          ? event.target.closest<HTMLElement>('[role="dialog"]')
+          : null;
+      if (eventTarget && eventTarget !== dialog) return;
       if (event.key === "Escape") {
+        if (event.defaultPrevented || event.isComposing) return;
         event.preventDefault();
         skipRef.current();
         return;
