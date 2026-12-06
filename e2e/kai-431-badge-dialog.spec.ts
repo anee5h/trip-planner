@@ -121,10 +121,6 @@ test.describe("KAI-431 badge details dialog", () => {
       button.click();
     });
     await expect(badgeDialog).toBeVisible();
-    await page.screenshot({
-      path: "/private/tmp/meguruto-loop-evidence-KAI-431.png",
-      fullPage: false,
-    });
     await page.keyboard.press("Escape");
     await expect(opener).toBeFocused();
   });
