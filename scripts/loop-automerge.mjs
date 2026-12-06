@@ -166,7 +166,9 @@ export async function runLoopAutomerge({
       labels,
       files,
       enabled,
-      clear: rc.clear,
+      // A silent reviewer blocks an unapproved PR, but the Slack message for a reviewer timeout names the
+      // missing reviewer, so the approver's stamp for this head accepts it. Threads, checks and changes stay required.
+      clear: rc.clear || (approved && rc.onlyMissingReviewers),
       clearReason: rc.reason,
       approved,
       autoMergeOn: !!pr.auto_merge,
