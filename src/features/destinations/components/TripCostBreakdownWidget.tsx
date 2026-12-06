@@ -330,8 +330,11 @@ export function TripCostBreakdownWidget({
           !planCostBreakdown.localTransit.knownNumeric
             ? [scopeLabel("local_transport")]
             : []),
-          ...(planCostBreakdown.admission.applicable &&
-          !planCostBreakdown.admission.knownNumeric
+          ...(planCostBreakdown.admission.semanticState ===
+            "open_ended_or_variable" ||
+          (planCostBreakdown.admission.applicable &&
+            (!planCostBreakdown.admission.knownNumeric ||
+              !planCostBreakdown.admission.satisfied))
             ? [scopeLabel("admission")]
             : []),
           ...(planCostBreakdown.meals.applicable &&

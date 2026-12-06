@@ -1306,6 +1306,28 @@ export default function DestinationDetails() {
       ? selectedTransportState
       : defaultMode;
 
+  const planningCarCostOptions = useMemo(() => {
+    if (selectedTransport === "car") {
+      return buildRentalCarCostOptions({
+        duration,
+        partySize,
+        parkingCostJPY: verifiedDestinationParkingCost,
+      });
+    }
+    if (selectedTransport === "my_car") {
+      return buildPersonalCarCostOptions({
+        partySize,
+        parkingCostJPY: verifiedDestinationParkingCost,
+      });
+    }
+    return undefined;
+  }, [selectedTransport, duration, partySize, verifiedDestinationParkingCost]);
+
+  const planningCarRoute =
+    carRefinement.status === "provider-backed"
+      ? carRefinement.routes
+      : undefined;
+
   // KAI-279 (review fix): affordability classification against the ACTIVE
   // flat party-total cap, evaluated on the estimate of the mode the traveller
   // is actually viewing/has selected — NEVER a scan across alternate modes.
@@ -2105,25 +2127,8 @@ export default function DestinationDetails() {
                 onPartySizeChange={handlePartySizeChange}
                 scheduledOriginProductId={scheduledTransitOriginProductId}
                 duration={duration}
-                carRoute={
-                  carRefinement.status === "provider-backed"
-                    ? carRefinement.routes
-                    : undefined
-                }
-                carCostOptions={
-                  selectedTransport === "car"
-                    ? buildRentalCarCostOptions({
-                        duration,
-                        partySize,
-                        parkingCostJPY: verifiedDestinationParkingCost,
-                      })
-                    : selectedTransport === "my_car"
-                      ? buildPersonalCarCostOptions({
-                          partySize,
-                          parkingCostJPY: verifiedDestinationParkingCost,
-                        })
-                      : undefined
-                }
+                carRoute={planningCarRoute}
+                carCostOptions={planningCarCostOptions}
                 onPlanGenerated={setGeneratedPlan}
                 onSaveToItinerary={(plan) => {
                   if (plan) {

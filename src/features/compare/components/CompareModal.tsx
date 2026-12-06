@@ -23,6 +23,7 @@ import {
   getOriginAwareTransportEstimate,
   getTravelDecisionSemantics,
 } from "@/shared/services/transport/OriginAwareTransportService";
+import { travelDateToDate } from "@/shared/utils/travelDate";
 import { formatTravelEstimateLabel } from "@/shared/services/transport/formatters";
 
 interface CompareModalProps {
@@ -83,6 +84,9 @@ export default function CompareModal({ isOpen, onClose }: CompareModalProps) {
     publicModes: tripContext.publicModes,
     carMode: tripContext.carMode,
   });
+  const compareFerryTemporal = tripContext.travelDate
+    ? { travelDate: travelDateToDate(tripContext.travelDate) }
+    : undefined;
   const compareTransportEstimates = compareDestinations.map((dest) =>
     compareOrigin.homeStationCoords && compareJourneyModes.length > 0
       ? getOriginAwareTransportEstimate(
@@ -90,6 +94,7 @@ export default function CompareModal({ isOpen, onClose }: CompareModalProps) {
           {
             homeStationCoords: compareOrigin.homeStationCoords,
             originZoneId: compareOrigin.originZoneId,
+            ferryTemporal: compareFerryTemporal,
           },
           compareJourneyModes,
         )

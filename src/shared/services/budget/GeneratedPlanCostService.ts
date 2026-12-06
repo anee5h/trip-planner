@@ -467,7 +467,9 @@ export function calculateGeneratedPlanCost(
   const applicable = components.filter((component) => component.applicable);
   const allNumeric =
     applicable.length > 0 &&
-    applicable.every((component) => component.knownNumeric);
+    applicable.every(
+      (component) => component.knownNumeric && !component.tollsExcluded,
+    );
   const hasNumeric = applicable.some((component) => component.knownNumeric);
   const knownSubtotal = applicable.reduce<[number, number]>(
     (sum, component) => [
