@@ -713,7 +713,11 @@ describe("reviewsClear", () => {
       reviews: [],
       now: new Date("2026-12-03T11:00:00Z"),
     });
-    expect(r).toMatchObject({ clear: false, missingReviewers: ["Devin"] });
+    expect(r).toMatchObject({
+      clear: false,
+      missingReviewers: ["Devin"],
+      onlyMissingReviewers: true,
+    });
     // The gate itself still posts on that timeout; only the loop must not auto-merge it.
     expect(
       ev({ reviews: [], now: new Date("2026-12-03T11:00:00Z") }).decision,
@@ -733,6 +737,21 @@ describe("reviewsClear", () => {
         .clear,
     ).toBe(false);
     expect(rc({ checkRuns: [] }).clear).toBe(false);
+  });
+  it("flags onlyMissingReviewers only when a silent reviewer is the sole blocker", () => {
+    const late = new Date("2026-12-03T11:00:00Z");
+    expect(rc({ reviews: [], now: late }).onlyMissingReviewers).toBe(true);
+    expect(rc().onlyMissingReviewers).toBe(false);
+    expect(
+      rc({ reviews: [], now: late, threads: [thread()] }).onlyMissingReviewers,
+    ).toBe(false);
+    expect(
+      rc({
+        reviews: [],
+        now: late,
+        checkRuns: [run({ conclusion: "failure" })],
+      }).onlyMissingReviewers,
+    ).toBe(false);
   });
   it("is not clear and flags escalation at the round cap", () => {
     const r = reviewsClear({
