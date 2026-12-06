@@ -10,6 +10,9 @@ import { BadgeDetailModal } from "../BadgeDetailModal";
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
 
 vi.mock("../BadgeIllustration", () => ({ BadgeIllustration: () => null }));
+vi.mock("react-i18next", () => ({
+  useTranslation: () => ({ t: (key: string) => key }),
+}));
 
 const badge = {
   id: "first-visit",
@@ -54,6 +57,9 @@ describe("BadgeDetailModal dialog accessibility", () => {
     const dialog = document.body.querySelector<HTMLElement>('[role="dialog"]');
     expect(dialog?.getAttribute("aria-modal")).toBe("true");
     expect(dialog?.getAttribute("aria-label")).toBe(badge.name);
+    expect(dialog?.querySelector("button")?.getAttribute("aria-label")).toBe(
+      "actions.close",
+    );
     expect(dialog?.contains(document.activeElement)).toBe(true);
     const focusable = Array.from(
       dialog!.querySelectorAll<HTMLElement>(

@@ -1,4 +1,5 @@
 import { useEffect, useRef } from "react";
+import { useTranslation } from "react-i18next";
 import type { Badge } from "../types/badge";
 import { BadgeIllustration } from "./BadgeIllustration";
 import { X, CheckCircle2, Lock, Star } from "lucide-react";
@@ -21,6 +22,7 @@ export function BadgeDetailModal({
   onToggleFavorite,
   onClose,
 }: BadgeDetailModalProps) {
+  const { t } = useTranslation();
   const dialogRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef(onClose);
   useEffect(() => {
@@ -94,7 +96,7 @@ export function BadgeDetailModal({
         {/* Close Button */}
         <button
           onClick={onClose}
-          aria-label="Close badge details"
+          aria-label={t("actions.close")}
           className="absolute top-4 right-4 p-2 rounded-full text-slate-500 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
         >
           <X className="w-4 h-4" />
