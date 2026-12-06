@@ -234,6 +234,36 @@ function buttonContainingText(container: HTMLDivElement, text: string) {
 }
 
 describe("duration option labels and values", () => {
+  it("exposes the filters panel as a modal and restores focus after Escape", () => {
+    const container = renderFilters();
+    const opener = buttonContainingText(container, "Filters")!;
+    opener.focus();
+    openFiltersModal(container);
+
+    const dialog = container.querySelector<HTMLElement>('[role="dialog"]');
+    expect(dialog?.getAttribute("aria-modal")).toBe("true");
+    expect(dialog?.getAttribute("aria-label")).toBe("Filters");
+    expect(opener.getAttribute("aria-controls")).toBe(dialog?.id);
+    expect(dialog?.contains(document.activeElement)).toBe(true);
+
+    const focusable = Array.from(
+      dialog!.querySelectorAll<HTMLElement>(
+        'button:not([disabled]), input:not([disabled]), textarea:not([disabled]), select:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])',
+      ),
+    );
+    focusable.at(-1)?.focus();
+    act(() =>
+      document.dispatchEvent(new KeyboardEvent("keydown", { key: "Tab" })),
+    );
+    expect(document.activeElement).toBe(focusable[0]);
+
+    act(() =>
+      document.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape" })),
+    );
+    expect(container.querySelector('[role="dialog"]')).toBeNull();
+    expect(document.activeElement).toBe(opener);
+  });
+
   it("shows distinct overnight labels and sends distinct canonical values", () => {
     const selected: string[] = [];
     const container = renderFilters({
