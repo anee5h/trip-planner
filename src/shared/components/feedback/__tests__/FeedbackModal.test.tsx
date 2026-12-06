@@ -64,12 +64,12 @@ afterEach(() => {
   document.body.innerHTML = "";
 });
 
-const renderModal = () => {
+const renderModal = (onClose = vi.fn(), isOpen = true) => {
   host = document.createElement("div");
   document.body.appendChild(host);
   root = createRoot(host);
   act(() => {
-    root!.render(<FeedbackModal isOpen={true} onClose={vi.fn()} />);
+    root!.render(<FeedbackModal isOpen={isOpen} onClose={onClose} />);
   });
 };
 
@@ -95,6 +95,42 @@ const submit = async () => {
 };
 
 describe("FeedbackModal — KAI-96 delivery semantics", () => {
+  it("traps keyboard focus, closes on Escape, and restores the opener", () => {
+    const opener = document.createElement("button");
+    opener.textContent = "Open feedback";
+    document.body.appendChild(opener);
+    opener.focus();
+    const onClose = vi.fn();
+    renderModal(onClose);
+
+    const dialog = document.body.querySelector<HTMLElement>('[role="dialog"]');
+    expect(dialog?.getAttribute("aria-modal")).toBe("true");
+    const titleId = dialog?.getAttribute("aria-labelledby");
+    expect(document.getElementById(titleId!)?.textContent).toBe(
+      "Send Feedback",
+    );
+    expect(dialog?.contains(document.activeElement)).toBe(true);
+
+    const focusable = Array.from(
+      dialog!.querySelectorAll<HTMLElement>(
+        'button:not([disabled]), input:not([disabled]), textarea:not([disabled]), select:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])',
+      ),
+    );
+    focusable.at(-1)?.focus();
+    act(() =>
+      document.dispatchEvent(new KeyboardEvent("keydown", { key: "Tab" })),
+    );
+    expect(document.activeElement).toBe(focusable[0]);
+
+    act(() =>
+      document.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape" })),
+    );
+    expect(onClose).toHaveBeenCalledOnce();
+    act(() => root!.render(<FeedbackModal isOpen={false} onClose={onClose} />));
+    expect(document.activeElement).toBe(opener);
+    opener.remove();
+  });
+
   it("posts to /api/feedback with full context and shows success only after backend confirms", async () => {
     renderModal();
     setMessage("Great app, loved the Kyoto guide");
