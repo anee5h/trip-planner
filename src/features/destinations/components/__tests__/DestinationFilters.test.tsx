@@ -242,7 +242,10 @@ describe("duration option labels and values", () => {
 
     const dialog = container.querySelector<HTMLElement>('[role="dialog"]');
     expect(dialog?.getAttribute("aria-modal")).toBe("true");
-    expect(dialog?.getAttribute("aria-label")).toBe("Filters");
+    const titleId = dialog?.getAttribute("aria-labelledby");
+    expect(document.getElementById(titleId!)?.textContent).toBe(
+      "Trip preferences",
+    );
     expect(opener.getAttribute("aria-controls")).toBe(dialog?.id);
     expect(dialog?.contains(document.activeElement)).toBe(true);
 

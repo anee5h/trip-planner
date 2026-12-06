@@ -188,6 +188,7 @@ export default function DestinationFilters({
 
   const [modalOpen, setModalOpen] = useState(false);
   const filterDialogId = useId();
+  const filterDialogTitleId = useId();
   const filterDialogRef = useRef<HTMLDivElement>(null);
   const [collectionPopoverOpen, setCollectionPopoverOpen] = useState(false);
   const collectionPopoverRef = useRef<HTMLDivElement>(null);
@@ -889,7 +890,7 @@ export default function DestinationFilters({
             ref={filterDialogRef}
             role="dialog"
             aria-modal="true"
-            aria-label={isJa ? "フィルター" : "Filters"}
+            aria-labelledby={filterDialogTitleId}
             tabIndex={-1}
             className="w-full max-w-3xl max-h-[92vh] sm:max-h-[85vh] bg-white dark:bg-[hsl(var(--surface-overlay))] border border-slate-200 dark:border-[hsl(var(--border-subtle))] rounded-t-3xl sm:rounded-3xl shadow-2xl flex flex-col overflow-hidden animate-in zoom-in-95 duration-200"
           >
@@ -897,7 +898,10 @@ export default function DestinationFilters({
             <div className="flex-none px-4 sm:px-6 py-3 border-b border-slate-100 dark:border-[hsl(var(--border-subtle))] bg-white dark:bg-[hsl(var(--surface-overlay))] z-20 space-y-1 shadow-sm">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2.5">
-                  <h3 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+                  <h3
+                    id={filterDialogTitleId}
+                    className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white"
+                  >
                     {isJa ? "こだわり・条件設定" : "Trip preferences"}
                   </h3>
                   {activeAdvancedCount > 0 && (
@@ -908,7 +912,7 @@ export default function DestinationFilters({
                 </div>
                 <button
                   onClick={() => setModalOpen(false)}
-                  aria-label={isJa ? "フィルターを閉じる" : "Close filters"}
+                  aria-label={t("actions.close")}
                   className="w-10 h-10 flex items-center justify-center text-slate-500 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-[hsl(var(--surface-raised))] rounded-full transition-colors shrink-0"
                   title={isJa ? "閉じる" : "Close preferences"}
                 >
