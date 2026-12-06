@@ -64,12 +64,12 @@ afterEach(() => {
   document.body.innerHTML = "";
 });
 
-const renderModal = () => {
+const renderModal = (onClose = vi.fn(), isOpen = true) => {
   host = document.createElement("div");
   document.body.appendChild(host);
   root = createRoot(host);
   act(() => {
-    root!.render(<FeedbackModal isOpen={true} onClose={vi.fn()} />);
+    root!.render(<FeedbackModal isOpen={isOpen} onClose={onClose} />);
   });
 };
 
@@ -95,6 +95,98 @@ const submit = async () => {
 };
 
 describe("FeedbackModal — KAI-96 delivery semantics", () => {
+  it("traps keyboard focus, closes on Escape, and restores the opener", () => {
+    const opener = document.createElement("button");
+    opener.textContent = "Open feedback";
+    document.body.appendChild(opener);
+    opener.focus();
+    const onClose = vi.fn();
+    renderModal(onClose);
+
+    const dialog = document.body.querySelector<HTMLElement>('[role="dialog"]');
+    expect(dialog?.getAttribute("aria-modal")).toBe("true");
+    const titleId = dialog?.getAttribute("aria-labelledby");
+    expect(document.getElementById(titleId!)?.textContent).toBe(
+      "Send Feedback",
+    );
+    expect(dialog?.contains(document.activeElement)).toBe(true);
+
+    const focusable = Array.from(
+      dialog!.querySelectorAll<HTMLElement>(
+        'button:not([disabled]), input:not([disabled]), textarea:not([disabled]), select:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])',
+      ),
+    );
+    focusable.at(-1)?.focus();
+    act(() =>
+      document.dispatchEvent(new KeyboardEvent("keydown", { key: "Tab" })),
+    );
+    expect(document.activeElement).toBe(focusable[0]);
+
+    act(() =>
+      document.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape" })),
+    );
+    expect(onClose).toHaveBeenCalledOnce();
+    act(() => root!.render(<FeedbackModal isOpen={false} onClose={onClose} />));
+    expect(document.activeElement).toBe(opener);
+    opener.remove();
+  });
+
+  it("leaves composing Escape and another open dialog to the topmost dialog", () => {
+    const onClose = vi.fn();
+    renderModal(onClose);
+    setMessage("Keep this draft");
+    const feedbackDialog = document.body.querySelector<HTMLElement>(
+      '[role="dialog"][aria-labelledby="feedback-modal-title"]',
+    );
+    const feedbackInput = feedbackDialog?.querySelector("textarea");
+    expect(feedbackInput).not.toBeNull();
+
+    const searchDialog = document.createElement("div");
+    searchDialog.setAttribute("role", "dialog");
+    searchDialog.setAttribute("aria-label", "Search destinations");
+    const searchInput = document.createElement("input");
+    searchDialog.appendChild(searchInput);
+    document.body.appendChild(searchDialog);
+    searchInput.focus();
+
+    act(() =>
+      searchInput.dispatchEvent(
+        new KeyboardEvent("keydown", {
+          key: "Tab",
+          bubbles: true,
+          cancelable: true,
+        }),
+      ),
+    );
+    expect(document.activeElement).toBe(searchInput);
+
+    act(() =>
+      searchInput.dispatchEvent(
+        new KeyboardEvent("keydown", {
+          key: "Escape",
+          bubbles: true,
+          cancelable: true,
+        }),
+      ),
+    );
+    expect(onClose).not.toHaveBeenCalled();
+    expect(document.body.contains(feedbackDialog)).toBe(true);
+
+    act(() =>
+      feedbackInput?.dispatchEvent(
+        new KeyboardEvent("keydown", {
+          key: "Escape",
+          isComposing: true,
+          bubbles: true,
+          cancelable: true,
+        }),
+      ),
+    );
+    expect(onClose).not.toHaveBeenCalled();
+    expect(feedbackInput?.value).toBe("Keep this draft");
+    searchDialog.remove();
+  });
+
   it("posts to /api/feedback with full context and shows success only after backend confirms", async () => {
     renderModal();
     setMessage("Great app, loved the Kyoto guide");
