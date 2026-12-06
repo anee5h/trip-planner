@@ -59,6 +59,7 @@ const WEIGHTS = {
   "card-rail-alignment": 4, // equal-height rail contract (Home top matches + hubs)
   "kai-205-composition": 20, // cross-rail canonical IDs + card-height composition contract
   "kai-420-home-preferences-cleanup": 20, // homepage preference-action removal (EN/JA responsive)
+  "kai-430-compare-dialog": 20, // comparison dialog focus and keyboard ownership
   "kai-332-analytics-consent": 20, // first-visit consent and banner accessibility
   "kai-419-glass-nav": 40, // floating glass nav geometry, contrast, fallbacks (mobile)
   "kai-360-image-fallback": 10, // estimate: one test, 2.3s locally
@@ -109,6 +110,7 @@ const BINS = {
     "card-rail-alignment",
     "kai-205-composition",
     "kai-420-home-preferences-cleanup",
+    "kai-430-compare-dialog",
     "kai-64-pwa",
     "kai-64-upgrade",
     "kai-379-chunk-load-recovery",

@@ -3,7 +3,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { expect, test } from "./fixtures";
 
-const RUN = process.env.A11Y_E2E === "1";
+const RUN =
+  process.env.A11Y_E2E === "1" || process.env.E2E_AUTH_FIXTURE === "1";
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const fullCatalogue = JSON.parse(
   readFileSync(
@@ -57,6 +58,10 @@ test.describe("KAI-430 comparison dialog", () => {
       "Comparison dialog keyboard flow runs in the mobile project",
     );
     const { dialog, trigger } = await openCompare(page, ["kyoto-city"]);
+    const removeKyoto = dialog.getByRole("button", {
+      name: "Remove from comparison Kyoto",
+    });
+    await removeKyoto.focus();
 
     await page.keyboard.press("Control+k");
     const search = page.getByRole("dialog", { name: "Search destinations" });
@@ -74,6 +79,7 @@ test.describe("KAI-430 comparison dialog", () => {
     await page.keyboard.press("Escape");
     await expect(search).toHaveCount(0);
     await expect(dialog).toBeVisible();
+    await expect(removeKyoto).toBeFocused();
     await page.keyboard.press("Escape");
     await expect(dialog).toHaveCount(0);
     await expect(trigger).toBeFocused();
