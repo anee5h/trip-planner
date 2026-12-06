@@ -132,6 +132,7 @@ function HomeSurface() {
     applyPlannerState,
   } = useHomePlannerState();
   const [isStandalone] = useState(isStandaloneDisplayMode);
+  const [hasSearched, setHasSearched] = useState(false);
 
   const [pendingAction, setPendingAction] = useState<HomePendingAction>(null);
   const actionIdRef = useRef(0);
@@ -182,6 +183,80 @@ function HomeSurface() {
     setActiveTabId("today");
   };
 
+  const originLabel =
+    originSource === "current"
+      ? t("origin.currentLocation")
+      : getLocalizedStationLabel(homeStation, locale);
+  const renderOriginDateControls = (inMobileEditor = false) => (
+    <div
+      className={`${inMobileEditor ? "flex" : hasSearched ? "hidden lg:flex" : "flex"} mb-4 flex-col items-center gap-2 sm:mb-5 sm:gap-2`}
+      data-home-origin-date-ready
+    >
+      <div className="flex flex-wrap items-center justify-center gap-2 text-xs font-bold text-slate-700 dark:text-slate-200">
+        <StationInput />
+      </div>
+
+      <div className="contents" data-home-weather-shell>
+        <div className={HOME_WEATHER_TABS_CLASS}>
+          {dateTabs.map((tab) => (
+            <button
+              key={tab.id}
+              type="button"
+              onClick={() => {
+                if (weatherContext && !tab.isCustom) {
+                  setWeatherContext({
+                    ...weatherContext,
+                    tabs: weatherContext.tabs.filter((item) => !item.isCustom),
+                  });
+                  setCustomDate(null);
+                }
+                setActiveTabId(tab.id);
+              }}
+              className={`inline-flex h-9 min-w-0 w-full items-center justify-center overflow-hidden whitespace-nowrap rounded-full px-1 py-1 text-[10px] font-bold transition-all focus:outline-none sm:px-1.5 sm:text-[11px] ${
+                activeTabId === tab.id
+                  ? "bg-emerald-700 text-white shadow-sm"
+                  : "border border-slate-200 bg-white text-slate-600 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800"
+              }`}
+            >
+              {t(`home.dateTabs.${tab.id}`, { defaultValue: tab.label })}
+              {activeTabId === tab.id && currentSituation && (
+                <>
+                  <span className="mx-0.5">·</span>
+                  <span className="inline-flex items-center gap-0.5 sm:hidden">
+                    <CurrentWeatherIcon className="size-3 shrink-0" />
+                    {currentSituation.temp}°
+                  </span>
+                  <span className="hidden sm:inline">
+                    {weatherLabel} {currentSituation.temp}°
+                  </span>
+                </>
+              )}
+            </button>
+          ))}
+
+          <div className="relative min-w-0 sm:col-span-1">
+            <HomeDatePicker
+              value={stateDate}
+              onChange={(newDate) => {
+                setHasExplicitSelection(true);
+                if (newDate) {
+                  handleCustomDateSelect(newDate);
+                } else {
+                  clearCustomDate();
+                }
+              }}
+              hasExplicitSelection={hasExplicitSelection}
+              forecastMap={weatherContext?.forecastMap}
+              originLabel={originLabel}
+              duration={tripDuration}
+              allowAnyDate={false}
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+
   return (
     <div
       className={`flex min-h-screen flex-col ${
@@ -207,82 +282,13 @@ function HomeSurface() {
             </p>
           </div>
 
-          <div
-            className="mb-4 flex flex-col items-center gap-2 sm:mb-5 sm:gap-2"
-            data-home-origin-date-ready
-          >
-            <div className="flex flex-wrap items-center justify-center gap-2 text-xs font-bold text-slate-700 dark:text-slate-200">
-              <StationInput />
-            </div>
-
-            <div className="contents" data-home-weather-shell>
-              <div className={HOME_WEATHER_TABS_CLASS}>
-                {dateTabs.map((tab) => (
-                  <button
-                    key={tab.id}
-                    type="button"
-                    onClick={() => {
-                      if (weatherContext && !tab.isCustom) {
-                        setWeatherContext({
-                          ...weatherContext,
-                          tabs: weatherContext.tabs.filter(
-                            (item) => !item.isCustom,
-                          ),
-                        });
-                        setCustomDate(null);
-                      }
-                      setActiveTabId(tab.id);
-                    }}
-                    className={`inline-flex h-9 min-w-0 w-full items-center justify-center overflow-hidden whitespace-nowrap rounded-full px-1 py-1 text-[10px] font-bold transition-all focus:outline-none sm:px-1.5 sm:text-[11px] ${
-                      activeTabId === tab.id
-                        ? "bg-emerald-700 text-white shadow-sm"
-                        : "border border-slate-200 bg-white text-slate-600 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800"
-                    }`}
-                  >
-                    {t(`home.dateTabs.${tab.id}`, { defaultValue: tab.label })}
-                    {activeTabId === tab.id && currentSituation && (
-                      <>
-                        <span className="mx-0.5">·</span>
-                        <span className="inline-flex items-center gap-0.5 sm:hidden">
-                          <CurrentWeatherIcon className="size-3 shrink-0" />
-                          {currentSituation.temp}°
-                        </span>
-                        <span className="hidden sm:inline">
-                          {weatherLabel} {currentSituation.temp}°
-                        </span>
-                      </>
-                    )}
-                  </button>
-                ))}
-
-                <div className="relative min-w-0 sm:col-span-1">
-                  <HomeDatePicker
-                    value={stateDate}
-                    onChange={(newDate) => {
-                      setHasExplicitSelection(true);
-                      if (newDate) {
-                        handleCustomDateSelect(newDate);
-                      } else {
-                        clearCustomDate();
-                      }
-                    }}
-                    hasExplicitSelection={hasExplicitSelection}
-                    forecastMap={weatherContext?.forecastMap}
-                    originLabel={
-                      originSource === "current"
-                        ? t("origin.currentLocation")
-                        : getLocalizedStationLabel(homeStation, locale)
-                    }
-                    duration={tripDuration}
-                    allowAnyDate={false}
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
+          {renderOriginDateControls()}
 
           <div data-home-planner-ready data-testid="home-planner">
             <HomePlanner
+              originLabel={originLabel}
+              hasSearched={hasSearched}
+              mobileEditorContent={renderOriginDateControls(true)}
               vibe={vibe}
               onVibeChange={setVibe}
               tripDuration={tripDuration}
@@ -303,8 +309,12 @@ function HomeSurface() {
               onApplyMatches={() => {
                 applyPlannerState();
                 requestAction("find");
+                setHasSearched(true);
               }}
-              onSurpriseMe={() => requestAction("surprise")}
+              onSurpriseMe={() => {
+                requestAction("surprise");
+                setHasSearched(true);
+              }}
             />
           </div>
         </div>

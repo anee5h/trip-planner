@@ -110,7 +110,10 @@ export default function StationInput({
   useEffect(() => {
     if (embedded || !isEditing) return;
     const closeOnEscape = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setIsEditing(false);
+      if (event.key === "Escape") {
+        event.preventDefault();
+        setIsEditing(false);
+      }
     };
     document.addEventListener("keydown", closeOnEscape);
     return () => document.removeEventListener("keydown", closeOnEscape);
