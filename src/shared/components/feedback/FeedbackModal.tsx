@@ -191,7 +191,7 @@ export function FeedbackModal({ isOpen, onClose }: FeedbackModalProps) {
 
           <button
             onClick={handleClose}
-            aria-label="Close feedback"
+            aria-label={t("actions.close")}
             className="p-2 rounded-full text-slate-500 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
           >
             <X className="w-5 h-5" />
