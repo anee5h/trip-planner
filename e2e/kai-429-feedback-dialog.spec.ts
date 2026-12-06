@@ -1,6 +1,7 @@
 import { expect, test } from "./fixtures";
 
-const RUN = process.env.A11Y_E2E === "1";
+const RUN =
+  process.env.A11Y_E2E === "1" || process.env.E2E_AUTH_FIXTURE === "1";
 
 async function signInAsFixture(page: import("@playwright/test").Page) {
   const fakeUser = {
