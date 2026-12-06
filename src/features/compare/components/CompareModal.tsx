@@ -22,9 +22,16 @@ import { useComparedDestinations } from "../useComparedDestinations";
 interface CompareModalProps {
   isOpen: boolean;
   onClose: () => void;
+  opener?: HTMLElement | null;
+  fallbackFocus?: HTMLElement | null;
 }
 
-export default function CompareModal({ isOpen, onClose }: CompareModalProps) {
+export default function CompareModal({
+  isOpen,
+  onClose,
+  opener: openerTarget,
+  fallbackFocus,
+}: CompareModalProps) {
   const { compareList, toggleCompare, clearCompare } = useTripStore();
   const { tripContext, hasExplicitTripContext } = useOptionalTripContext();
   const { t } = useTranslation();
@@ -38,7 +45,8 @@ export default function CompareModal({ isOpen, onClose }: CompareModalProps) {
     if (!isOpen) return;
     const dialog = dialogRef.current;
     if (!dialog) return;
-    const opener = document.activeElement as HTMLElement | null;
+    const opener =
+      openerTarget ?? (document.activeElement as HTMLElement | null);
     const getFocusable = () =>
       Array.from(
         dialog.querySelectorAll<HTMLElement>(
@@ -48,7 +56,13 @@ export default function CompareModal({ isOpen, onClose }: CompareModalProps) {
     (getFocusable()[0] ?? dialog).focus();
 
     const handleKeyDown = (event: KeyboardEvent) => {
+      const eventDialog =
+        event.target instanceof Element
+          ? event.target.closest<HTMLElement>('[role="dialog"]')
+          : null;
+      if (eventDialog && eventDialog !== dialog) return;
       if (event.key === "Escape") {
+        if (event.defaultPrevented || event.isComposing) return;
         event.preventDefault();
         closeRef.current();
         return;
@@ -78,9 +92,11 @@ export default function CompareModal({ isOpen, onClose }: CompareModalProps) {
       document.removeEventListener("keydown", handleKeyDown);
       if (opener && opener !== document.body && opener.isConnected) {
         opener.focus();
+      } else if (fallbackFocus?.isConnected) {
+        fallbackFocus.focus();
       }
     };
-  }, [isOpen]);
+  }, [fallbackFocus, isOpen, openerTarget]);
   const {
     status,
     places: compareDestinations,

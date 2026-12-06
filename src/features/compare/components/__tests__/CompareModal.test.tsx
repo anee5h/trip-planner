@@ -91,14 +91,24 @@ afterEach(() => {
   host = undefined;
 });
 
-async function renderCompareModal(isOpen = true, onClose = vi.fn()) {
+async function renderCompareModal(
+  isOpen = true,
+  onClose = vi.fn(),
+  opener?: HTMLElement | null,
+  fallbackFocus?: HTMLElement | null,
+) {
   host = document.createElement("div");
   document.body.appendChild(host);
   root = createRoot(host);
   await act(async () => {
     root!.render(
       <MemoryRouter>
-        <CompareModal isOpen={isOpen} onClose={onClose} />
+        <CompareModal
+          isOpen={isOpen}
+          onClose={onClose}
+          opener={opener}
+          fallbackFocus={fallbackFocus}
+        />
       </MemoryRouter>,
     );
     await new Promise((resolve) => setTimeout(resolve, 0));
@@ -145,6 +155,88 @@ describe("CompareModal Component", () => {
     });
     expect(document.activeElement).toBe(opener);
     opener.remove();
+  });
+
+  it("leaves keyboard events to a dialog opened above Compare", async () => {
+    const onClose = vi.fn();
+    const node = await renderCompareModal(true, onClose);
+    const searchDialog = document.createElement("div");
+    searchDialog.setAttribute("role", "dialog");
+    searchDialog.setAttribute("aria-label", "Search destinations");
+    const searchInput = document.createElement("input");
+    searchDialog.appendChild(searchInput);
+    document.body.appendChild(searchDialog);
+    searchInput.focus();
+
+    act(() =>
+      searchInput.dispatchEvent(
+        new KeyboardEvent("keydown", {
+          key: "Tab",
+          bubbles: true,
+          cancelable: true,
+        }),
+      ),
+    );
+    expect(document.activeElement).toBe(searchInput);
+
+    act(() =>
+      searchInput.dispatchEvent(
+        new KeyboardEvent("keydown", {
+          key: "Escape",
+          bubbles: true,
+          cancelable: true,
+        }),
+      ),
+    );
+    expect(onClose).not.toHaveBeenCalled();
+    expect(node.querySelector('[role="dialog"]')).not.toBeNull();
+    searchDialog.remove();
+  });
+
+  it("focuses a stable page target when the Compare opener is removed", async () => {
+    const opener = document.createElement("button");
+    const fallback = document.createElement("main");
+    fallback.tabIndex = -1;
+    document.body.append(opener, fallback);
+    const onClose = vi.fn();
+    const node = await renderCompareModal(true, onClose, opener, fallback);
+
+    compareState.compareList = [];
+    await act(async () => {
+      root!.render(
+        <MemoryRouter>
+          <CompareModal
+            isOpen={true}
+            onClose={onClose}
+            opener={opener}
+            fallbackFocus={fallback}
+          />
+        </MemoryRouter>,
+      );
+      await new Promise((resolve) => setTimeout(resolve, 0));
+    });
+    expect(node.textContent).toContain("ui.nothingToCompare");
+    opener.remove();
+
+    act(() =>
+      document.dispatchEvent(
+        new KeyboardEvent("keydown", { key: "Escape", cancelable: true }),
+      ),
+    );
+    expect(onClose).toHaveBeenCalledOnce();
+    await act(async () => {
+      root!.render(
+        <MemoryRouter>
+          <CompareModal
+            isOpen={false}
+            onClose={onClose}
+            opener={opener}
+            fallbackFocus={fallback}
+          />
+        </MemoryRouter>,
+      );
+    });
+    expect(document.activeElement).toBe(fallback);
   });
 
   it("does not render or request details when isOpen is false", async () => {
