@@ -58,6 +58,7 @@ const WEIGHTS = {
   "kai-138-compact-mobile-homepage": 20, // compact Home geometry and nav clearance
   "card-rail-alignment": 4, // equal-height rail contract (Home top matches + hubs)
   "kai-205-composition": 20, // cross-rail canonical IDs + card-height composition contract
+  "kai-432-explore-filters": 20, // Explore filters keyboard ownership
   "kai-420-home-preferences-cleanup": 20, // homepage preference-action removal (EN/JA responsive)
   "kai-332-analytics-consent": 20, // first-visit consent and banner accessibility
   "kai-419-glass-nav": 40, // floating glass nav geometry, contrast, fallbacks (mobile)
@@ -108,6 +109,7 @@ const BINS = {
     "kai-138-compact-mobile-homepage",
     "card-rail-alignment",
     "kai-205-composition",
+    "kai-432-explore-filters",
     "kai-420-home-preferences-cleanup",
     "kai-64-pwa",
     "kai-64-upgrade",

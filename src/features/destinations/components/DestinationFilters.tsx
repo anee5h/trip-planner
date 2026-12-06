@@ -190,13 +190,16 @@ export default function DestinationFilters({
   const filterDialogId = useId();
   const filterDialogTitleId = useId();
   const filterDialogRef = useRef<HTMLDivElement>(null);
+  const filterDialogOpenerRef = useRef<HTMLButtonElement | null>(null);
   const [collectionPopoverOpen, setCollectionPopoverOpen] = useState(false);
   const collectionPopoverRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (!modalOpen) return;
     const dialog = filterDialogRef.current;
     if (!dialog) return;
-    const opener = document.activeElement as HTMLElement | null;
+    const opener =
+      filterDialogOpenerRef.current ??
+      (document.activeElement as HTMLElement | null);
     const getFocusable = () =>
       Array.from(
         dialog.querySelectorAll<HTMLElement>(
@@ -206,7 +209,13 @@ export default function DestinationFilters({
     (getFocusable()[0] ?? dialog).focus();
 
     const handleKeyDown = (event: KeyboardEvent) => {
+      const eventDialog =
+        event.target instanceof Element
+          ? event.target.closest<HTMLElement>('[role="dialog"]')
+          : null;
+      if (eventDialog && eventDialog !== dialog) return;
       if (event.key === "Escape") {
+        if (event.defaultPrevented || event.isComposing) return;
         event.preventDefault();
         setModalOpen(false);
         return;
@@ -801,7 +810,10 @@ export default function DestinationFilters({
           {/* 4. Filters Trigger Button */}
           <button
             type="button"
-            onClick={() => setModalOpen(true)}
+            onClick={(event) => {
+              filterDialogOpenerRef.current = event.currentTarget;
+              setModalOpen(true);
+            }}
             aria-haspopup="dialog"
             aria-expanded={modalOpen}
             aria-controls={filterDialogId}

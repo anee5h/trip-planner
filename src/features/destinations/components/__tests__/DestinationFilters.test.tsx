@@ -237,7 +237,7 @@ describe("duration option labels and values", () => {
   it("exposes the filters panel as a modal and restores focus after Escape", () => {
     const container = renderFilters();
     const opener = buttonContainingText(container, "Filters")!;
-    opener.focus();
+    expect(document.activeElement).not.toBe(opener);
     openFiltersModal(container);
 
     const dialog = container.querySelector<HTMLElement>('[role="dialog"]');
@@ -265,6 +265,64 @@ describe("duration option labels and values", () => {
     );
     expect(container.querySelector('[role="dialog"]')).toBeNull();
     expect(document.activeElement).toBe(opener);
+  });
+
+  it("leaves keyboard events to a dialog opened above the filters panel", () => {
+    const container = renderFilters();
+    openFiltersModal(container);
+    const filterDialog =
+      container.querySelector<HTMLElement>('[role="dialog"]');
+    const searchDialog = document.createElement("div");
+    searchDialog.setAttribute("role", "dialog");
+    const searchInput = document.createElement("input");
+    searchDialog.appendChild(searchInput);
+    document.body.appendChild(searchDialog);
+    searchInput.focus();
+
+    const tab = new KeyboardEvent("keydown", {
+      key: "Tab",
+      bubbles: true,
+      cancelable: true,
+    });
+    act(() => searchInput.dispatchEvent(tab));
+    expect(tab.defaultPrevented).toBe(false);
+    expect(document.activeElement).toBe(searchInput);
+
+    const nestedEscape = new KeyboardEvent("keydown", {
+      key: "Escape",
+      bubbles: true,
+      cancelable: true,
+    });
+    act(() => searchInput.dispatchEvent(nestedEscape));
+    expect(nestedEscape.defaultPrevented).toBe(false);
+    expect(filterDialog?.isConnected).toBe(true);
+
+    searchDialog.remove();
+    const closeButton = filterDialog?.querySelector("button");
+    const composingEscape = new KeyboardEvent("keydown", {
+      key: "Escape",
+      bubbles: true,
+      cancelable: true,
+      isComposing: true,
+    });
+    act(() => closeButton?.dispatchEvent(composingEscape));
+    expect(filterDialog?.isConnected).toBe(true);
+
+    closeButton?.addEventListener(
+      "keydown",
+      (event) => event.preventDefault(),
+      { once: true },
+    );
+    act(() =>
+      closeButton?.dispatchEvent(
+        new KeyboardEvent("keydown", {
+          key: "Escape",
+          bubbles: true,
+          cancelable: true,
+        }),
+      ),
+    );
+    expect(filterDialog?.isConnected).toBe(true);
   });
 
   it("shows distinct overnight labels and sends distinct canonical values", () => {
