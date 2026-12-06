@@ -45,10 +45,6 @@ test.describe("KAI-432 Explore filters panel", () => {
     await page.keyboard.press("Escape");
     await expect(searchDialog).toHaveCount(0);
     await expect(filtersDialog).toBeVisible();
-    await page.screenshot({
-      path: "/private/tmp/meguruto-loop-evidence-KAI-432.png",
-      fullPage: false,
-    });
     await page.keyboard.press("Escape");
     await expect(filtersDialog).toHaveCount(0);
     await expect(opener).toBeFocused();
