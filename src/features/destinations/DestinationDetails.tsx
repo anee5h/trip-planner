@@ -60,6 +60,7 @@ import {
 } from "@/shared/services/recommendation/RecommendationScorer";
 import { createRecommendationMatch } from "@/shared/services/recommendation/RecommendationExplainability";
 import { buildRecommendationCandidate } from "@/shared/services/recommendation/RecommendationPipeline";
+import { normalizeWeatherDescription } from "@/shared/services/recommendation/RecommendationContext";
 import {
   findNearbyCombinations,
   type DestinationCombo,
@@ -387,6 +388,8 @@ export default function DestinationDetails() {
     partySize?: number;
     childCount?: number;
     admissionSelection?: AdmissionPriceSelection;
+    vibe?: string;
+    /** @deprecated Use vibe. */
     tripType?: string;
     budget?: number;
     /** Planned travel date (ISO) forwarded from the planner. */
@@ -733,32 +736,37 @@ export default function DestinationDetails() {
   const matchDetails = useMemo(() => {
     if (!destination) return null;
     const userPrefs = user?.user_metadata?.preferences ?? {};
-    const tripType = navState?.tripType ?? userPrefs.tripType ?? "any";
+    const vibe =
+      navState?.vibe ??
+      navState?.tripType ??
+      userPrefs.vibe ??
+      userPrefs.tripType ??
+      "any";
     const budget = activeBudget;
     const carMode = activeCarMode;
     const publicModes = activePublicModes;
     const activePartySize = partySize;
 
-    let currentWeatherCondition = "any";
-    let currentWeather: { temp: number; desc: string } | null = null;
-    if (forecast && forecast.length > 0) {
-      const weatherDesc = getWeatherDescription(forecast[0].weatherCode).text;
-      currentWeather = {
-        temp: forecast[0].maxTemp,
-        desc: weatherDesc,
-      };
-      currentWeatherCondition = weatherDesc;
-    }
+    const destinationWeather =
+      forecast && forecast.length > 0
+        ? {
+            actual: {
+              condition: normalizeWeatherDescription(
+                getWeatherDescription(forecast[0].weatherCode).text,
+              ),
+              temperatureC: forecast[0].maxTemp,
+            },
+          }
+        : undefined;
 
     const context = {
-      tripType,
+      vibe,
       budget,
       carMode,
       publicModes,
       partySize: activePartySize,
-      currentWeatherCondition,
+      destinationWeather,
       visitedIds: [],
-      currentWeather,
       homeStationCoords: homeStationCoords || undefined,
       originZoneId: homeStationTransportZoneId,
     };

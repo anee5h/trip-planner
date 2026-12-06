@@ -1,9 +1,17 @@
+import { getJapanWeekday } from "@/shared/utils/season";
+
 const cache = new Map<string, { timestamp: number; data: WeatherForecast[] }>();
 const CACHE_DURATION_MS = 10 * 60 * 1000; // 10 minutes
 const dateForecastCache = new Map<
   string,
   { timestamp: number; data: WeatherForecast[] }
 >();
+
+/** Test-only: clears in-memory Open-Meteo caches. */
+export function clearWeatherCachesForTest(): void {
+  cache.clear();
+  dateForecastCache.clear();
+}
 
 export interface WeatherForecast {
   date: string;
@@ -16,7 +24,8 @@ export function getWeatherDescription(code: number): {
   text: string;
   icon: "sun" | "cloud" | "rain" | "snow" | "storm";
 } {
-  if (code <= 3) return { text: "Clear/Cloudy", icon: "sun" };
+  if (code === 0) return { text: "Clear", icon: "sun" };
+  if (code <= 3) return { text: "Cloudy", icon: "cloud" };
   if (code <= 49) return { text: "Fog/Cloudy", icon: "cloud" };
   if (code <= 69) return { text: "Rain", icon: "rain" };
   if (code <= 79) return { text: "Snow", icon: "snow" };
@@ -38,12 +47,15 @@ export async function getWeekendWeather(
   const res = await fetch(
     `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=Asia%2FTokyo`,
   );
+  if (!res.ok) throw new Error(`Weather request failed: ${res.status}`);
   const data = await res.json();
-  if (!data.daily) throw new Error("No weather data");
+  if (!data.daily || !Array.isArray(data.daily.time)) {
+    throw new Error("No weather data");
+  }
 
   const weekendData: WeatherForecast[] = [];
   for (let i = 0; i < data.daily.time.length; i++) {
-    const day = new Date(data.daily.time[i]).getDay();
+    const day = getJapanWeekday(data.daily.time[i]);
     if (day === 6 || day === 0) {
       weekendData.push({
         date: data.daily.time[i],

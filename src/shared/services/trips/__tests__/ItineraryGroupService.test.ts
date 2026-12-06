@@ -54,4 +54,22 @@ describe("ItineraryGroupService", () => {
       expect(isGroupSavedInTrip("trip-2", pairKey)).toBe(true);
     }
   });
+
+  it("recovers safely from corrupt or non-object localStorage payloads", () => {
+    if (typeof localStorage === "undefined") return;
+
+    localStorage.setItem("tabimap_itinerary_groups_v1", "null");
+    expect(getItineraryGroups("trip-1")).toEqual([]);
+    expect(isGroupSavedInAnyTrip("combination:a:b")).toBe(false);
+
+    localStorage.setItem("tabimap_itinerary_groups_v1", "[]");
+    expect(getItineraryGroups("trip-1")).toEqual([]);
+
+    localStorage.setItem(
+      "tabimap_itinerary_groups_v1",
+      JSON.stringify({ "trip-1": "corrupt-value", "trip-2": [null, 42] }),
+    );
+    expect(getItineraryGroups("trip-1")).toEqual([]);
+    expect(getItineraryGroups("trip-2")).toEqual([]);
+  });
 });

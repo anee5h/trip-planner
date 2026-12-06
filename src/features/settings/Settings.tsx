@@ -25,6 +25,19 @@ import AnalyticsConsentSetting from "./components/AnalyticsConsentSetting";
 
 type SettingsSection = "account" | "travel" | "appearance" | "data";
 
+const VALID_SETTINGS_SECTIONS = new Set<SettingsSection>([
+  "account",
+  "travel",
+  "appearance",
+  "data",
+]);
+
+function parseSettingsSection(raw: string | null): SettingsSection | null {
+  return raw && VALID_SETTINGS_SECTIONS.has(raw as SettingsSection)
+    ? (raw as SettingsSection)
+    : null;
+}
+
 const BUDGET_PRESETS = [
   { id: "economy", key: "home.budgets.economy" },
   { id: "standard", key: "home.budgets.standard" },
@@ -52,11 +65,11 @@ export default function Settings() {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
 
-  const sectionParam = searchParams.get("section") as SettingsSection | null;
+  const sectionParam = parseSettingsSection(searchParams.get("section"));
   const returnParam = searchParams.get("return");
 
   const [activeSection, setActiveSection] = useState<SettingsSection>(
-    sectionParam || "travel",
+    sectionParam ?? "travel",
   );
   const [loading, setLoading] = useState(false);
   const [saveSuccess, setSaveSuccess] = useState(false);

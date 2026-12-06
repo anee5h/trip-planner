@@ -1,7 +1,7 @@
 import { useState, useMemo } from "react";
 import { PageHeader } from "@/shared/components/ui/PageHeader";
 import { useFullCatalogue } from "@/shared/hooks/useFullCatalogue";
-import type { EditorialLifecycle } from "@/shared/types/destination";
+import { analyzeEditorialQuality } from "@/shared/services/editorial/EditorialQualityAnalyzer";
 import {
   ShieldCheck,
   AlertTriangle,
@@ -26,24 +26,6 @@ import {
 } from "@/shared/components/ui/tabs";
 import { toast } from "sonner";
 
-interface QueueItem {
-  id: string;
-  name: string;
-  nameJa?: string;
-  region: string;
-  prefecture: string;
-  placeType: string;
-  role: string;
-  lifecycle: EditorialLifecycle;
-  method: string;
-  confidence: string;
-  riskReasons: string[];
-  sourcesCount: number;
-  hasJapanese: boolean;
-  checkedAt?: string;
-  reviewedAt?: string;
-}
-
 export default function EditorialDashboard() {
   // KAI-121: full-data admin surface — shared lazy loader instead of a
   // static 6.5 MB bundle in the route chunk.
@@ -56,162 +38,25 @@ export default function EditorialDashboard() {
   const [selectedRiskReason, setSelectedRiskReason] = useState<string>("ALL");
   const [copied, setCopied] = useState(false);
 
-  const NOW = Date.now();
-  const DAY_MS = 86400000;
-
-  // Analysis computation
+  // Analysis computation via shared EditorialQualityAnalyzer (zero static JSON import)
   const metrics = useMemo(() => {
-    const total = allDestinations.length;
-    const lifecycleCounts: Record<string, number> = {
-      published: 0,
-      approved: 0,
-      in_review: 0,
-      draft: 0,
-      legacy: 0,
-    };
-    const methodCounts: Record<string, number> = {
-      manual: 0,
-      assisted: 0,
-      calculated: 0,
-      unassigned: 0,
-    };
-
-    let staleCount = 0;
-    let lowConfidenceCount = 0;
-    let missingSourcesCount = 0;
-    let missingJapaneseCount = 0;
-    let imageReviewCount = 0;
-
-    const queue: QueueItem[] = [];
-    const hubsMap = new Map<
-      string,
-      {
-        id: string;
-        name: string;
-        prefecture: string;
-        region: string;
-        riskReasons: Set<string>;
-      }
-    >();
-
-    for (const place of allDestinations) {
-      const lifecycle = (place.editorial?.lifecycle ||
-        "legacy") as EditorialLifecycle;
-      lifecycleCounts[lifecycle] = (lifecycleCounts[lifecycle] || 0) + 1;
-
-      const method =
-        place.ratingMetadata?.method ||
-        place.editorial?.changes?.[0]?.method ||
-        "unassigned";
-      methodCounts[method] = (methodCounts[method] || 0) + 1;
-
-      const riskReasons: string[] = [];
-
-      // Staleness
-      const checkedAtMs = place.editorial?.checkedAt
-        ? new Date(place.editorial.checkedAt).getTime()
-        : 0;
-      const isStale =
-        place.editorial?.freshness === "stale" ||
-        place.editorial?.freshness === "review_due" ||
-        (checkedAtMs > 0 && NOW - checkedAtMs > 180 * DAY_MS);
-
-      if (isStale) {
-        staleCount++;
-        riskReasons.push("stale_data");
-      }
-
-      // Confidence
-      const confidence = place.ratingMetadata?.confidence || "medium";
-      if (confidence === "low") {
-        lowConfidenceCount++;
-        riskReasons.push("low_confidence_rating");
-      }
-
-      // Sources
-      const sourcesCount = place.editorial?.sources?.length || 0;
-      if (sourcesCount === 0) {
-        missingSourcesCount++;
-        riskReasons.push("missing_sources");
-      }
-
-      // Japanese content
-      const hasJapanese = Boolean(
-        place.nameJa ||
-        (place.content?.ja?.name && place.content?.ja?.description),
-      );
-      if (!hasJapanese) {
-        missingJapaneseCount++;
-        riskReasons.push("missing_japanese");
-      }
-
-      // Image review
-      if (place.imageNeedsReview) {
-        imageReviewCount++;
-        riskReasons.push("image_needs_review");
-      }
-
-      // Lifecycle incomplete
-      if (lifecycle !== "published" && lifecycle !== "approved") {
-        riskReasons.push(`lifecycle_${lifecycle}`);
-      }
-
-      if (riskReasons.length > 0) {
-        queue.push({
-          id: place.id,
-          name: place.name,
-          nameJa: place.nameJa || place.content?.ja?.name,
-          region: place.region,
-          prefecture: place.prefecture,
-          placeType: place.placeType || "destination",
-          role: place.role || "poi",
-          lifecycle,
-          method,
-          confidence,
-          riskReasons,
-          sourcesCount,
-          hasJapanese,
-          checkedAt: place.editorial?.checkedAt,
-          reviewedAt: place.editorial?.reviewedAt,
-        });
-
-        if (place.role === "hub" || place.placeType === "hub") {
-          if (!hubsMap.has(place.id)) {
-            hubsMap.set(place.id, {
-              id: place.id,
-              name: place.name,
-              prefecture: place.prefecture,
-              region: place.region,
-              riskReasons: new Set(),
-            });
-          }
-          for (const reason of riskReasons) {
-            hubsMap.get(place.id)!.riskReasons.add(reason);
-          }
-        }
-      }
-    }
-
+    const report = analyzeEditorialQuality(allDestinations);
     const regions = Array.from(
       new Set(allDestinations.map((d) => d.region)),
     ).sort();
-    const highRiskHubs = Array.from(hubsMap.values()).map((h) => ({
-      ...h,
-      riskReasons: Array.from(h.riskReasons),
-    }));
 
     return {
-      total,
-      lifecycleCounts,
-      methodCounts,
-      staleCount,
-      lowConfidenceCount,
-      missingSourcesCount,
-      missingJapaneseCount,
-      imageReviewCount,
+      total: report.totalPlaces,
+      lifecycleCounts: report.lifecycleCounts,
+      methodCounts: report.methodCounts,
+      staleCount: report.issues.staleCount,
+      lowConfidenceCount: report.issues.lowConfidenceCount,
+      missingSourcesCount: report.issues.missingSourcesCount,
+      missingJapaneseCount: report.issues.missingJapaneseCount,
+      imageReviewCount: report.issues.imageReviewCount,
       regions,
-      highRiskHubs,
-      queue,
+      highRiskHubs: report.highRiskHubs,
+      queue: report.reviewQueue,
     };
   }, [allDestinations]);
 

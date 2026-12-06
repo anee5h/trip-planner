@@ -1,3 +1,7 @@
+import { formatDateISO, getNextCalendarDate } from "@/shared/utils/travelDate";
+
+export { formatDateISO, getNextCalendarDate };
+
 export interface WeatherTab {
   id: string; // e.g. "today", "tomorrow", "this_weekend", "sunday", or "custom_2026-07-28"
   label: string; // e.g. "Today", "Tomorrow", "This Weekend", "Sunday", or "Jul 28"
@@ -22,16 +26,6 @@ export interface WeatherTabContext {
   availableDates: string[]; // all YYYY-MM-DD dates in the fetched Open-Meteo range
   minDate: string;
   maxDate: string;
-}
-
-/**
- * Formats a Date object to YYYY-MM-DD string in local time.
- */
-export function formatDateISO(d: Date): string {
-  const year = d.getFullYear();
-  const month = String(d.getMonth() + 1).padStart(2, "0");
-  const day = String(d.getDate()).padStart(2, "0");
-  return `${year}-${month}-${day}`;
 }
 
 /**
@@ -121,6 +115,9 @@ export async function fetchWeatherTabContext(
 
   const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=Asia%2FTokyo&forecast_days=10`;
   const res = await fetch(url);
+  if (!res.ok) {
+    throw new Error(`Weather request failed: ${res.status}`);
+  }
   const data = await res.json();
 
   if (!data.daily || !data.daily.time) {
@@ -259,38 +256,6 @@ export function getTabWeatherSummary(
     dateLabel,
     icon: chosenDay.icon,
   };
-}
-
-/**
- * Returns the next local calendar date after the given YYYY-MM-DD date,
- * handling month-end, year-end and leap-day rollover. Local calendar
- * arithmetic (no UTC shift bugs): parse as local Date, add 1 day, format
- * with the existing formatDateISO helper. Throws on malformed input.
- */
-export function getNextCalendarDate(isoDate: string): string {
-  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(isoDate);
-  if (!m) {
-    throw new Error(`Invalid ISO date: ${isoDate}`);
-  }
-  const year = parseInt(m[1], 10);
-  const month = parseInt(m[2], 10);
-  const day = parseInt(m[3], 10);
-  // Validate month/day ranges to catch e.g. 2026-13-01 and 2026-02-30
-  // (Date would silently roll over; reject instead).
-  if (month < 1 || month > 12 || day < 1 || day > 31) {
-    throw new Error(`Invalid ISO date: ${isoDate}`);
-  }
-  const d = new Date(year, month - 1, day);
-  if (
-    d.getFullYear() !== year ||
-    d.getMonth() !== month - 1 ||
-    d.getDate() !== day
-  ) {
-    throw new Error(`Invalid ISO date: ${isoDate}`);
-  }
-  // Local calendar arithmetic — no UTC shift
-  d.setDate(d.getDate() + 1);
-  return formatDateISO(d);
 }
 
 /**
