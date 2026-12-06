@@ -141,4 +141,33 @@ describe("POST /api/car-route boundary", () => {
     expect((await third.json()).errorCode).toBe("quota_exceeded");
     expect(fetchMock).toHaveBeenCalledTimes(1);
   });
+
+  it("keeps exact origin coordinates distinct in cache so nearby GPS origins never collide", async () => {
+    const fetchMock = vi.fn(
+      async () =>
+        new Response(
+          JSON.stringify({
+            routes: [{ summary: { distance: 100_000, duration: 5_400 } }],
+          }),
+          { status: 200, headers: { "Content-Type": "application/json" } },
+        ),
+    );
+    vi.stubGlobal("fetch", fetchMock);
+
+    const originA = { lat: 35.514731, lng: 139.539692 };
+    const originB = { lat: 35.514742, lng: 139.539692 };
+
+    const resA = await onRequest(
+      makeContext({ body: { ...VALID_BODY, origin: originA } }),
+    );
+    const resB = await onRequest(
+      makeContext({ body: { ...VALID_BODY, origin: originB } }),
+    );
+
+    const jsonA = await resA.json();
+    const jsonB = await resB.json();
+    expect(jsonA.origin).toEqual(originA);
+    expect(jsonB.origin).toEqual(originB);
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+  });
 });

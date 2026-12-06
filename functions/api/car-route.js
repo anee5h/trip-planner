@@ -43,11 +43,15 @@ let budgetWindowStart = 0;
 let budgetUsed = 0;
 
 function routeCacheKey(body) {
-  const oLat = body.origin.lat.toFixed(4);
-  const oLng = body.origin.lng.toFixed(4);
-  const tLat = body.target.lat.toFixed(4);
-  const tLng = body.target.lng.toFixed(4);
-  return `${body.direction}:${oLat},${oLng}->${body.target.id}:${tLat},${tLng}`;
+  return JSON.stringify([
+    body.direction,
+    body.origin.lat,
+    body.origin.lng,
+    body.target.id,
+    body.target.lat,
+    body.target.lng,
+    body.target.label ?? "",
+  ]);
 }
 
 function readCachedRoute(key, now) {
