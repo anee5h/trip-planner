@@ -72,8 +72,10 @@ interface DayPlanWidgetProps {
   defaultPlanType?: DayPlanType;
   /** When true, full-day plans are hidden because there are not enough stops. */
   fullDayDisabled?: boolean;
-  /** KAI-121: full-catalogue loader state (provided by the parent so
-   *  eligibility and Generate share one verdict). */
+  /** KAI-121 / KAI-436: full-catalogue loader state (deferred until planner
+   *  interaction so cold detail landings skip the 8.6 MB full index). */
+  catalogueReady?: boolean;
+  onRequestCatalogue?: () => void;
   catalogueLoading?: boolean;
   catalogueError?: string | null;
   onRetryCatalogue?: () => void;
@@ -121,6 +123,8 @@ export function DayPlanWidget({
   startTimeProvenance: callerStartTimeProvenance,
   defaultPlanType,
   fullDayDisabled = false,
+  catalogueReady = true,
+  onRequestCatalogue,
   catalogueLoading = false,
   catalogueError = null,
   onRetryCatalogue,
@@ -242,7 +246,17 @@ export function DayPlanWidget({
     }
   };
 
+  const pendingGenerateRef = useRef<{
+    requested: boolean;
+    forcePlanType?: DayPlanType;
+  }>({
+    requested: false,
+  });
+
   const handleCustomize = () => {
+    if (!catalogueReady) {
+      onRequestCatalogue?.();
+    }
     setShowConfig(true);
     trackCreationStarted(true);
   };
@@ -252,6 +266,12 @@ export function DayPlanWidget({
     forcePlanType?: DayPlanType,
   ) => {
     if (e) e.preventDefault();
+    if (!catalogueReady && !catalogueError) {
+      pendingGenerateRef.current = { requested: true, forcePlanType };
+      onRequestCatalogue?.();
+      setShowConfig(false);
+      return;
+    }
     // KAI-121: never generate against an empty full catalogue — the full
     // index must be loaded first (no race). On failure, the error state
     // with Retry is shown instead.
@@ -321,6 +341,21 @@ export function DayPlanWidget({
       resultRef.current?.focus();
     }, 100);
   };
+
+  useEffect(() => {
+    if (!pendingGenerateRef.current.requested) return;
+    if (catalogueError) {
+      pendingGenerateRef.current = { requested: false };
+      return;
+    }
+    if (!catalogueReady || catalogueLoading) return;
+    const { forcePlanType } = pendingGenerateRef.current;
+    pendingGenerateRef.current = { requested: false };
+    if (eligible) {
+      void handleGeneratePlan(undefined, forcePlanType);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [catalogueReady, catalogueLoading, catalogueError, eligible]);
 
   const handleStartOver = () => {
     setHasGenerated(false);

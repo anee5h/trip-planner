@@ -1,4 +1,4 @@
-import { lazy, useMemo, useState } from "react";
+import { lazy, memo, useMemo, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { LazyImage } from "@/shared/components/ui/LazyImage";
@@ -133,7 +133,15 @@ interface DestinationCardProps {
   duration?: TripDuration;
 }
 
-export default function DestinationCard({
+const DEFAULT_CARD_PUBLIC_MODES = [
+  "train",
+  "shinkansen",
+  "bus",
+  "flight",
+  "ferry",
+];
+
+function DestinationCard({
   destination,
   rank,
   partySize = 2,
@@ -356,24 +364,30 @@ export default function DestinationCard({
       ? Number(Boolean(destination.kind && semanticTag)) +
         sortedCollections.length
       : 0;
-  const selectedPublicModes = publicModes ?? [
-    "train",
-    "shinkansen",
-    "bus",
-    "flight",
-    "ferry",
-  ];
-  const validModes = !localAccessUnavailable
-    ? getValidModes(
-        destination,
-        carMode,
-        selectedPublicModes,
-        journeyOriginCoords ?? undefined,
-        undefined,
-        journeyOriginZoneId,
-        ferryTemporal,
-      )
-    : [];
+  const selectedPublicModes = publicModes ?? DEFAULT_CARD_PUBLIC_MODES;
+  const validModes = useMemo(
+    () =>
+      !localAccessUnavailable
+        ? getValidModes(
+            destination,
+            carMode,
+            selectedPublicModes,
+            journeyOriginCoords ?? undefined,
+            undefined,
+            journeyOriginZoneId,
+            ferryTemporal,
+          )
+        : [],
+    [
+      localAccessUnavailable,
+      destination,
+      carMode,
+      selectedPublicModes,
+      journeyOriginCoords,
+      journeyOriginZoneId,
+      ferryTemporal,
+    ],
+  );
   const displayModes = validModes;
   // KAI-278 same-origin semantics: when the destination shares the canonical
   // origin anchor (Tokyo Station -> Tokyo Station), there is no journey to
@@ -387,18 +401,29 @@ export default function DestinationCard({
       journeyOriginCoords ?? undefined,
       undefined,
     );
-  const dayTravelEstimate =
-    isOvernight || sameOriginAnchor
-      ? undefined
-      : getDayTripTravelDurationEvidence(
-          destination,
-          {
-            homeStationCoords: journeyOriginCoords ?? undefined,
-            originZoneId: journeyOriginZoneId,
-            ferryTemporal,
-          },
-          displayModes,
-        ).estimate;
+  const dayTravelEstimate = useMemo(
+    () =>
+      isOvernight || sameOriginAnchor
+        ? undefined
+        : getDayTripTravelDurationEvidence(
+            destination,
+            {
+              homeStationCoords: journeyOriginCoords ?? undefined,
+              originZoneId: journeyOriginZoneId,
+              ferryTemporal,
+            },
+            displayModes,
+          ).estimate,
+    [
+      isOvernight,
+      sameOriginAnchor,
+      destination,
+      journeyOriginCoords,
+      journeyOriginZoneId,
+      ferryTemporal,
+      displayModes,
+    ],
+  );
   const preferredTransport = isOvernight ? undefined : dayTravelEstimate;
   // KAI-260: cards render the bounded traveller range even when the engine
   // used an explicit model/profile fallback. Evidence quality is disclosed
@@ -488,27 +513,39 @@ export default function DestinationCard({
   ]);
   const cardBudgetRange = cardEstimate?.range ?? null;
 
-  const durationEst = isOvernight
-    ? estimateTripDuration(
-        destination,
-        {
-          homeStationCoords: journeyOriginCoords ?? undefined,
-          originZoneId: journeyOriginZoneId,
-          availableTimeHours,
-          ferryTemporal,
-        },
-        displayModes,
-      )
-    : estimateDayTripDuration(
-        destination,
-        {
-          homeStationCoords: journeyOriginCoords ?? undefined,
-          originZoneId: journeyOriginZoneId,
-          availableTimeHours,
-          ferryTemporal,
-        },
-        displayModes,
-      );
+  const durationEst = useMemo(
+    () =>
+      isOvernight
+        ? estimateTripDuration(
+            destination,
+            {
+              homeStationCoords: journeyOriginCoords ?? undefined,
+              originZoneId: journeyOriginZoneId,
+              availableTimeHours,
+              ferryTemporal,
+            },
+            displayModes,
+          )
+        : estimateDayTripDuration(
+            destination,
+            {
+              homeStationCoords: journeyOriginCoords ?? undefined,
+              originZoneId: journeyOriginZoneId,
+              availableTimeHours,
+              ferryTemporal,
+            },
+            displayModes,
+          ),
+    [
+      isOvernight,
+      destination,
+      journeyOriginCoords,
+      journeyOriginZoneId,
+      availableTimeHours,
+      ferryTemporal,
+      displayModes,
+    ],
+  );
 
   return (
     <Card
@@ -1171,3 +1208,5 @@ export default function DestinationCard({
     </Card>
   );
 }
+
+export default memo(DestinationCard);

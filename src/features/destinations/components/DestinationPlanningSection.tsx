@@ -28,6 +28,7 @@ import type {
   RentalCarCostOptions,
 } from "@/shared/services/transport/carCostV2";
 import { useFullCatalogue } from "@/shared/hooks/useFullCatalogue";
+import { hasLoadedFullIndex } from "@/shared/services/place/PlaceCatalog";
 import type { TripDuration } from "@/shared/types/tripDuration";
 
 interface DestinationPlanningSectionProps {
@@ -298,23 +299,24 @@ export function DestinationPlanningSection({
     onAdmissionSelectionChange?.(nextSelection);
   };
 
-  // KAI-121: eligibility REQUIRES the full catalogue (nearby candidates).
-  // "Catalogue not loaded yet" must never be interpreted as "destination
-  // is ineligible" — while pending, the widget mounts in a loading state;
-  // eligibility is recomputed once the full catalogue arrives. On failure
-  // the widget shows the explicit retryable error state.
+  // KAI-121 / KAI-436: eligibility and plan generation need the full catalogue
+  // (nearby candidates), so defer fetching the 8.6 MB destinations-index.json
+  // until the user interacts with Day Plan (unless already loaded in session).
+  const [plannerRequested, setPlannerRequested] = useState(() =>
+    hasLoadedFullIndex(),
+  );
   const {
-    loading: catalogueLoading,
-    error: catalogueError,
+    loading: rawCatalogueLoading,
+    error: rawCatalogueError,
     retry: retryCatalogue,
-  } = useFullCatalogue();
+  } = useFullCatalogue({ enabled: plannerRequested });
+  const catalogueLoading = plannerRequested ? rawCatalogueLoading : false;
+  const catalogueError = plannerRequested ? rawCatalogueError : null;
+  const catalogueReady =
+    plannerRequested && !catalogueLoading && !catalogueError;
 
   const { halfDay, fullDay } = useMemo(() => {
-    // When the full catalogue is pending or failed, we cannot compute a
-    // truthful eligibility verdict. Report pending (eligible=false with
-    // a pending flag) so the widget renders its loading/error UI instead
-    // of being hidden as "ineligible".
-    if (catalogueLoading || catalogueError) {
+    if (!plannerRequested || catalogueLoading || catalogueError) {
       return {
         halfDay: { eligible: false, pending: true },
         fullDay: { eligible: false, pending: true },
@@ -324,10 +326,12 @@ export function DestinationPlanningSection({
       halfDay: getPlanEligibility(destination, { planType: "half_day" }),
       fullDay: getPlanEligibility(destination, { planType: "full_day" }),
     };
-  }, [destination, catalogueLoading, catalogueError]);
+  }, [destination, plannerRequested, catalogueLoading, catalogueError]);
 
-  const eligible = halfDay.eligible || fullDay.eligible;
-  const fullDayDisabled = !fullDay.eligible;
+  const eligible = plannerRequested
+    ? halfDay.eligible || fullDay.eligible
+    : true;
+  const fullDayDisabled = plannerRequested ? !fullDay.eligible : false;
 
   const hasValidGeneratedPlan = Boolean(
     generatedPlan && !generatedPlan.isUnfeasible,
@@ -620,6 +624,8 @@ export function DestinationPlanningSection({
         partySize={activePartySize}
         onPartySizeChange={handlePartySizeChange}
         eligible={eligible}
+        catalogueReady={catalogueReady}
+        onRequestCatalogue={() => setPlannerRequested(true)}
         catalogueLoading={catalogueLoading}
         catalogueError={catalogueError}
         onRetryCatalogue={retryCatalogue}

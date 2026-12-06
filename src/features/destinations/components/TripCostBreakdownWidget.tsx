@@ -452,11 +452,13 @@ export function TripCostBreakdownWidget({
     [admissionSelection],
   );
 
+  const totalRangeMin = totalRange?.[0];
   const lowerCostAlternatives = useMemo(() => {
+    if (!isExpanded) return [];
     const candidates = findLowerCostAlternativeCandidates(destination);
     return selectLowerCostAlternatives(
       candidates,
-      totalRange?.[0],
+      totalRangeMin,
       (sec) =>
         calculateTripEstimateForVisit({
           dest: sec,
@@ -470,12 +472,13 @@ export function TripCostBreakdownWidget({
         }).total?.min,
     );
   }, [
+    isExpanded,
     destination,
     partySize,
     homeCoords,
     activeTransportMode,
     duration,
-    totalRange,
+    totalRangeMin,
     visitDate,
     alternativeAdmissionSelection,
     shouldIncludeOriginTravel,

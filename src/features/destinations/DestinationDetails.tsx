@@ -1,4 +1,4 @@
-import { useState, useEffect, useMemo } from "react";
+import { lazy, Suspense, useState, useEffect, useMemo } from "react";
 import { ImageFallback } from "@/shared/components/brand/ImageFallback";
 import { useTranslation } from "react-i18next";
 import { useOptionalTripContext } from "@/shared/context/TripContext";
@@ -18,7 +18,7 @@ import { addRecentlyViewedDestination } from "@/shared/hooks/useRecentlyViewedDe
 import { getDestination } from "@/shared/services/destination/DestinationService";
 import { restorePageMeta, setPageMeta, TITLE_SUFFIX } from "@/seo/meta";
 import { DestinationRelationshipService } from "@/shared/services/destination/DestinationRelationshipService";
-import DestinationMap from "./components/DestinationMap";
+const DestinationMap = lazy(() => import("./components/DestinationMap"));
 import { getCityArea } from "@/shared/data/cityAreas";
 import type {
   AdmissionPriceSelection,
@@ -540,7 +540,19 @@ export default function DestinationDetails() {
     toggleCompare,
     compareList,
   } = useTripStore();
-  const [destination, setDestination] = useState<Destination | null>(null);
+  const [rawDestination, setRawDestination] = useState<Destination | null>(
+    null,
+  );
+  const destination = useMemo(
+    () =>
+      rawDestination
+        ? buildRecommendationCandidate(rawDestination, {
+            homeStationCoords,
+            originZoneId: homeStationTransportZoneId,
+          })
+        : null,
+    [rawDestination, homeStationCoords, homeStationTransportZoneId],
+  );
   // The hero URL that failed to load. Its catalogue photo credit is hidden
   // then: the fallback (Wikipedia lead image) is a different photo. Keyed by
   // URL so navigating to another destination starts clean.
@@ -556,9 +568,10 @@ export default function DestinationDetails() {
   );
   const [markVisitedOpen, setMarkVisitedOpen] = useState(false);
   const [visitedHistoryOpen, setVisitedHistoryOpen] = useState(false);
-  const localizedDestination = destination
-    ? getLocalizedPlace(destination, locale)
-    : null;
+  const localizedDestination = useMemo(
+    () => (destination ? getLocalizedPlace(destination, locale) : null),
+    [destination, locale],
+  );
 
   // KAI-68: keep document title/description in sync with the active locale
   // while the details route is mounted, and restore the shell defaults on
@@ -662,16 +675,11 @@ export default function DestinationDetails() {
     getDestination(id, locale).then((destObj: Destination | null) => {
       if (cancelled) return;
       if (!destObj) {
-        setDestination(null);
+        setRawDestination(null);
         setDestLoading(false);
         return;
       }
-      setDestination(
-        buildRecommendationCandidate(destObj, {
-          homeStationCoords,
-          originZoneId: homeStationTransportZoneId,
-        }),
-      );
+      setRawDestination(destObj);
       addRecentlyViewedDestination(destObj.id);
       setDestLoading(false);
     });
@@ -679,7 +687,7 @@ export default function DestinationDetails() {
     return () => {
       cancelled = true;
     };
-  }, [id, homeStationCoords, homeStationTransportZoneId, locale]);
+  }, [id, locale]);
 
   const [wikiSummary, setWikiSummary] = useState<WikipediaSummary | null>(null);
   const [isWikiExpanded, setIsWikiExpanded] = useState(false);
@@ -2257,13 +2265,21 @@ export default function DestinationDetails() {
                     />
                   )}
 
-                  <DestinationMap
-                    destinations={childDestinations}
-                    locale={locale}
-                    carMode={activeCarMode}
-                    publicModes={activePublicModes}
-                    className="h-[280px] w-full overflow-hidden rounded-xl shadow-inner sm:h-[320px]"
-                  />
+                  <Suspense
+                    fallback={
+                      <div className="flex h-[280px] w-full items-center justify-center rounded-xl bg-slate-100 text-xs text-slate-500 dark:bg-slate-800 sm:h-[320px]">
+                        {locale === "ja" ? "地図を読み込み中…" : "Loading map…"}
+                      </div>
+                    }
+                  >
+                    <DestinationMap
+                      destinations={childDestinations}
+                      locale={locale}
+                      carMode={activeCarMode}
+                      publicModes={activePublicModes}
+                      className="h-[280px] w-full overflow-hidden rounded-xl shadow-inner sm:h-[320px]"
+                    />
+                  </Suspense>
                 </div>
               )}
             </section>
