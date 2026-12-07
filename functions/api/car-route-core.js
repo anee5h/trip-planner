@@ -44,6 +44,22 @@ function toLatLng(value) {
   return { lat: value.lat, lng: value.lng };
 }
 
+// The origin can be a user's own location. HeiGIT's terms forbid sending
+// personal data, so it leaves our server only at ~1 km precision.
+const ORIGIN_DECIMALS = 2;
+// A 2-decimal point is up to ~0.7 km from the real one and may sit off-road;
+// let ORS snap it further than its 350 m default.
+const ORIGIN_SNAP_RADIUS_M = 1000;
+const TARGET_SNAP_RADIUS_M = 350;
+
+function roundOrigin(value) {
+  const factor = 10 ** ORIGIN_DECIMALS;
+  return {
+    lat: Math.round(value.lat * factor) / factor,
+    lng: Math.round(value.lng * factor) / factor,
+  };
+}
+
 function straightLineDistanceKm(from, to) {
   const R = 6371;
   const dLat = ((to.lat - from.lat) * Math.PI) / 180;
@@ -128,7 +144,7 @@ export function validateCarRouteRequest(body) {
     }
   }
   const normalized = {
-    origin: toLatLng(body.origin),
+    origin: roundOrigin(body.origin),
     target: {
       ...toLatLng(target),
       id: target.id,
@@ -269,6 +285,9 @@ export async function routeCar(
           [from.lng, from.lat],
           [to.lng, to.lat],
         ],
+        radiuses: outbound
+          ? [ORIGIN_SNAP_RADIUS_M, TARGET_SNAP_RADIUS_M]
+          : [TARGET_SNAP_RADIUS_M, ORIGIN_SNAP_RADIUS_M],
         instructions: false,
       }),
       signal: controller.signal,
