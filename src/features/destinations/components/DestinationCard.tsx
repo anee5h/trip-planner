@@ -750,7 +750,7 @@ export default function DestinationCard({
                   </p>
                 )}
                 <div
-                  className={`grid text-xs font-semibold text-slate-700 dark:text-slate-300 ${isSavedVariant ? "grid-cols-1 gap-y-1.5" : "grid-cols-2 gap-x-2 gap-y-1"} md:grid-cols-2 md:gap-x-3 md:gap-y-1.5 md:text-sm`}
+                  className={`grid text-xs font-semibold text-slate-700 dark:text-slate-300 ${isSavedVariant || compact ? "grid-cols-1 gap-y-1.5" : "grid-cols-2 gap-x-2 gap-y-1"} ${compact ? "" : "md:grid-cols-2 md:gap-x-3 md:gap-y-1.5"} md:text-sm`}
                 >
                   {(() => {
                     // The Tokyo wards group shows the fastest shared gateway
