@@ -7,6 +7,12 @@
  * (`OPENROUTESERVICE_API_KEY`); the browser never sees it. No provider URL is
  * ever accepted from client input — the ORS endpoint is fixed here.
  */
+import {
+  CAR_ROUTE_ORIGIN_SNAP_RADIUS_M,
+  CAR_ROUTE_SNAP_SLACK_KM,
+  CAR_ROUTE_TARGET_SNAP_RADIUS_M,
+  roundCarRouteOrigin,
+} from "../../src/shared/services/transport/carRouteOriginPrecision.js";
 
 export const ORS_DRIVING_CAR_URL =
   "https://api.heigit.org/openrouteservice/v2/directions/driving-car/json";
@@ -65,7 +71,8 @@ function routeSanityError(summary, from, to) {
   }
   const distanceKm = summary.distance / 1000;
   const durationMinutes = summary.duration / 60;
-  if (distanceKm + 0.01 < straightLineDistanceKm(from, to)) {
+  // ORS may snap both endpoints toward each other up to their snap radii.
+  if (distanceKm + CAR_ROUTE_SNAP_SLACK_KM < straightLineDistanceKm(from, to)) {
     return "route_distance_below_straight_line";
   }
   const averageSpeedKmH = distanceKm / (durationMinutes / 60);
@@ -128,7 +135,7 @@ export function validateCarRouteRequest(body) {
     }
   }
   const normalized = {
-    origin: toLatLng(body.origin),
+    origin: roundCarRouteOrigin(body.origin),
     target: {
       ...toLatLng(target),
       id: target.id,
@@ -269,6 +276,9 @@ export async function routeCar(
           [from.lng, from.lat],
           [to.lng, to.lat],
         ],
+        radiuses: outbound
+          ? [CAR_ROUTE_ORIGIN_SNAP_RADIUS_M, CAR_ROUTE_TARGET_SNAP_RADIUS_M]
+          : [CAR_ROUTE_TARGET_SNAP_RADIUS_M, CAR_ROUTE_ORIGIN_SNAP_RADIUS_M],
         instructions: false,
       }),
       signal: controller.signal,
@@ -389,7 +399,9 @@ export async function routeCar(
     distanceKm: summary.distance / 1000,
     durationMinutes: summary.duration / 60,
     toll: { state: "unknown", basis: "unspecified" },
-    confidence: "verified",
+    // Origin is rounded to ~1 km before routing for privacy (HeiGIT terms), so
+    // the route is an approximate-origin estimate rather than an exact-point route.
+    confidence: "estimated",
     completeness: "complete",
   };
 }

@@ -4,6 +4,7 @@ import {
   type CarRouteRequest,
   type CarRouteResult,
 } from "./CarRouteProvider";
+import { roundCarRouteOrigin } from "./carRouteOriginPrecision";
 
 /**
  * Browser-side adapter for the Meguruto server endpoint /api/car-route.
@@ -32,6 +33,39 @@ interface CacheEntry {
 
 const routeCache = new Map<string, CacheEntry>();
 
+function normalizeUserEndpoint(request: CarRouteRequest): CarRouteRequest {
+  if (request.direction === "return") {
+    const userIsOrigin =
+      request.origin.kind === "origin" && request.destination.kind !== "origin";
+    if (userIsOrigin) {
+      // Canonicalize legacy return shape ({ origin: home, destination: venue })
+      // so cache keys, POST serialization, and server snap radii match canonical return.
+      return {
+        ...request,
+        origin: request.destination,
+        destination: {
+          ...request.origin,
+          coordinates: roundCarRouteOrigin(request.origin.coordinates),
+        },
+      };
+    }
+    return {
+      ...request,
+      destination: {
+        ...request.destination,
+        coordinates: roundCarRouteOrigin(request.destination.coordinates),
+      },
+    };
+  }
+  return {
+    ...request,
+    origin: {
+      ...request.origin,
+      coordinates: roundCarRouteOrigin(request.origin.coordinates),
+    },
+  };
+}
+
 function cacheKey(request: CarRouteRequest): string {
   return [
     request.origin.coordinates.lat,
@@ -57,8 +91,9 @@ export function peekCachedCarRoundTrip(
   anchorIds: readonly string[],
 ): { outbound: CarRouteResult; returnRoute: CarRouteResult } | undefined {
   const ids = new Set([destination.id, ...anchorIds]);
-  const originLat = String(origin.lat);
-  const originLng = String(origin.lng);
+  const rounded = roundCarRouteOrigin(origin);
+  const originLat = String(rounded.lat);
+  const originLng = String(rounded.lng);
   const now = Date.now();
   let outbound: CarRouteResult | undefined;
   let returnRoute: CarRouteResult | undefined;
@@ -212,14 +247,15 @@ export class CarRouteApiProvider implements AsyncCarRouteProvider {
   }
 
   async route(request: CarRouteRequest): Promise<CarRouteResult> {
-    const key = cacheKey(request);
+    const normalized = normalizeUserEndpoint(request);
+    const key = cacheKey(normalized);
     const cached = routeCache.get(key);
     if (cached && Date.now() - cached.cachedAt <= CAR_ROUTE_CACHE_TTL_MS) {
       return cached.result;
     }
 
     evictExpired();
-    const result = await this.fetchRoute(request);
+    const result = await this.fetchRoute(normalized);
 
     // Only provider-backed success is cached. Error results (quota,
     // network, timeout, 5xx) are never cached so an ORS outage recovers

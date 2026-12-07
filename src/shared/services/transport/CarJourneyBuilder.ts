@@ -76,6 +76,7 @@ function legFromRoute(
   origin: JourneyEndpoint,
   direction: "outbound" | "return",
   mode: "car" | "my_car",
+  destinationOverride?: JourneyEndpoint,
 ): JourneyLeg {
   const available = route.availability === "available";
   const evidence: JourneyEvidence = available ? route.confidence : "unknown";
@@ -90,10 +91,12 @@ function legFromRoute(
     mode,
     direction,
     origin,
-    destination: endpointFromRouteEndpoint(
-      route.destination,
-      direction === "outbound" ? "access_anchor" : "origin",
-    ),
+    destination:
+      destinationOverride ??
+      endpointFromRouteEndpoint(
+        route.destination,
+        direction === "outbound" ? "access_anchor" : "origin",
+      ),
     duration: {
       minutes:
         available &&
@@ -136,8 +139,14 @@ export function buildCarJourney(
   if (!isCarRoundTripRouteForDestination(destination, route, origin)) {
     return null;
   }
-  const originEndpoint = route.outbound.originEndpoint
-    ? endpointFromRouteEndpoint(route.outbound.originEndpoint, "origin")
+  // Keep the user's chosen origin coordinates on the Journey and handoff:
+  // the ORS route estimate rounds the origin to ~1 km for privacy, but
+  // directions should still start from the selected station/origin.
+  const originEndpoint: JourneyEndpoint = route.outbound.originEndpoint
+    ? {
+        ...endpointFromRouteEndpoint(route.outbound.originEndpoint, "origin"),
+        coordinates: { lat: origin.lat, lng: origin.lng },
+      }
     : endpointFromOrigin(origin);
   const outbound = legFromRoute(
     route.outbound,
@@ -149,7 +158,13 @@ export function buildCarJourney(
     route.outbound.destination,
     "access_anchor",
   );
-  const inbound = legFromRoute(route.returnRoute, returnOrigin, "return", mode);
+  const inbound = legFromRoute(
+    route.returnRoute,
+    returnOrigin,
+    "return",
+    mode,
+    originEndpoint,
+  );
   const legs = [outbound, inbound] as const;
   // KAI-278 endpoint truthfulness: provider-backed car journeys route to a
   // verified route/access anchor (e.g. Karuizawa's parking anchor, ~1 km from

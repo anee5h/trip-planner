@@ -53,6 +53,7 @@ import {
 } from "@/shared/types/tripDuration";
 import { destinationSharesOriginAnchor } from "@/shared/services/transport/JourneyEndpoints";
 import { NewYearClosureNotice } from "@/shared/components/travel/NewYearClosureNotice";
+import { photoSubject } from "@/shared/utils/photoCredit";
 
 interface HomeMatchCardProps {
   destination: Destination;
@@ -364,7 +365,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
         <LazyImage
           src={destination.heroImage}
           fallbackRegion={destination.region}
-          alt={title}
+          alt={photoSubject(destination, locale) ?? title}
           responsive
           deferUntilVisible
           // KAI-129: card image renders ~177-201px (mobile) / 248-308px

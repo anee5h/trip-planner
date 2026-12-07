@@ -3,6 +3,8 @@ import { useTranslation } from "react-i18next";
 import { MegurutoMark } from "@/shared/components/brand/MegurutoMark";
 import { formatAppVersion } from "@/shared/utils/version";
 
+const CREDIT_LINK = "underline underline-offset-2 hover:text-emerald-500";
+
 export default function Footer() {
   const { t } = useTranslation();
   return (
@@ -53,6 +55,27 @@ export default function Footer() {
             {t("legal.feedback")}
           </a>
         </div>
+
+        <p
+          data-testid="footer-data-credits"
+          className="text-[11px] leading-4 text-slate-500 dark:text-slate-400"
+        >
+          <a href="https://openrouteservice.org/" className={CREDIT_LINK}>
+            {t("footer.routeCredit")}
+          </a>{" "}
+          | {t("footer.dataFrom")}{" "}
+          <a
+            href="https://www.openstreetmap.org/copyright"
+            className={CREDIT_LINK}
+          >
+            OpenStreetMap
+          </a>
+          {" · "}
+          {t("footer.weatherCredit")}{" "}
+          <a href="https://open-meteo.com/" className={CREDIT_LINK}>
+            Open-Meteo.com
+          </a>
+        </p>
       </div>
     </footer>
   );

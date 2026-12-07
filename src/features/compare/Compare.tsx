@@ -35,6 +35,7 @@ import { resolveOriginTransportZone } from "@/shared/services/transport/OriginTr
 
 import { getWalkingIntensity } from "@/shared/utils/walking";
 import { useComparedDestinations } from "./useComparedDestinations";
+import { photoSubject } from "@/shared/utils/photoCredit";
 
 const COMPARE_REFERENCE_MODES = ["train", "shinkansen", "bus"] as const;
 const COMPARE_SUPPORTED_MODES = [
@@ -349,7 +350,7 @@ export default function Compare() {
                     <div className="relative">
                       <img
                         src={localized.heroImage}
-                        alt={localized.name}
+                        alt={photoSubject(localized, locale) ?? localized.name}
                         className="w-full h-32 object-cover rounded-md mb-3"
                       />
                     </div>
@@ -553,7 +554,7 @@ export default function Compare() {
               <div className="flex gap-4">
                 <img
                   src={localized.heroImage}
-                  alt={localized.name}
+                  alt={photoSubject(localized, locale) ?? localized.name}
                   className="w-24 h-24 object-cover rounded-2xl"
                 />
                 <div>

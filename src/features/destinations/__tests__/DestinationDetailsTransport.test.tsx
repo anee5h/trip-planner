@@ -26,6 +26,7 @@ import { TripContextProvider } from "@/shared/context/TripContext";
 import liteIndex from "@/shared/data/destinations-index.lite.json";
 import { loadLiteIndex } from "@/shared/services/place/PlaceCatalog";
 import type { CarRoundTripRoute } from "@/shared/services/transport/CarRouteProvider";
+import { roundCarRouteOrigin } from "@/shared/services/transport/carRouteOriginPrecision";
 import type {
   AdmissionPriceSelection,
   Destination,
@@ -202,10 +203,14 @@ const nmwaAccessAnchor = {
   accessAnchorId: "nmwa-road-entrance",
   sourceUrls: ["https://example.com/nmwa-road"],
 };
+const providerCarRouteOrigin = roundCarRouteOrigin({
+  lat: 35.6812,
+  lng: 139.7671,
+});
 const providerCarRoute: CarRoundTripRoute = {
   outbound: {
     availability: "available",
-    origin: { lat: 35.6812, lng: 139.7671 },
+    origin: providerCarRouteOrigin,
     destination: nmwaAccessAnchor,
     accessAnchor: nmwaAccessAnchor,
     provider: "fixture-route-provider",
@@ -222,7 +227,7 @@ const providerCarRoute: CarRoundTripRoute = {
     destination: {
       id: "origin",
       label: "Trip origin",
-      coordinates: { lat: 35.6812, lng: 139.7671 },
+      coordinates: providerCarRouteOrigin,
     },
     accessAnchor: nmwaAccessAnchor,
     provider: "fixture-route-provider",

@@ -2,6 +2,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import {
   clearWeatherCachesForTest,
   getWeatherDescription,
+  getWeatherForDate,
   getWeekendWeather,
 } from "../WeatherService";
 import { fetchWeatherTabContext } from "../WeatherTabService";
@@ -67,6 +68,27 @@ describe("WeatherService", () => {
     await expect(fetchWeatherTabContext(35.68, 139.77)).rejects.toThrow(
       /Weather request failed: 429/,
     );
+  });
+
+  it("sends Open-Meteo only ~1 km coordinates, never the precise origin", async () => {
+    const fetchMock = vi.fn(
+      async (_url: string) => new Response("rate limited", { status: 429 }),
+    );
+    vi.stubGlobal("fetch", fetchMock);
+
+    await expect(getWeekendWeather(35.659512, 139.700487)).rejects.toThrow();
+    await expect(
+      fetchWeatherTabContext(35.659512, 139.700487),
+    ).rejects.toThrow();
+    await expect(
+      getWeatherForDate(35.659512, 139.700487, "2026-12-12"),
+    ).rejects.toThrow();
+
+    expect(fetchMock).toHaveBeenCalledTimes(3);
+
+    for (const [url] of fetchMock.mock.calls) {
+      expect(url).toContain("latitude=35.66&longitude=139.70&");
+    }
   });
 
   it("keeps Japan weekend dates when the runtime timezone is west of UTC", async () => {

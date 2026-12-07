@@ -23,6 +23,7 @@ import { buildJourneyHandoff } from "../JourneyHandoff";
 import { getRoutableCarAccessAnchors } from "../CarAccessService";
 import { destinationSharesOriginAnchor } from "../JourneyEndpoints";
 import type { CarRouteEndpoint, CarRoundTripRoute } from "../CarRouteProvider";
+import { roundCarRouteOrigin } from "../carRouteOriginPrecision";
 
 const TOKYO = { lat: 35.6812, lng: 139.7671 };
 
@@ -84,6 +85,7 @@ describe("KAI-278 provider-backed car handoff uses the route/access anchor", () 
 
   function karuizawaRoute(anchor: CarAccessAnchor): CarRoundTripRoute {
     const access = anchorEndpoint(anchor);
+    const routedOrigin = roundCarRouteOrigin(TOKYO);
     const toll = {
       state: "priced" as const,
       amountJPY: 1300,
@@ -103,12 +105,12 @@ describe("KAI-278 provider-backed car handoff uses the route/access anchor", () 
         ...facts,
         availability: "available" as const,
         direction: "outbound" as const,
-        origin: TOKYO,
+        origin: routedOrigin,
         originEndpoint: {
           id: "origin",
           label: "Trip origin",
           kind: "origin",
-          coordinates: TOKYO,
+          coordinates: routedOrigin,
         },
         destination: access,
         accessAnchor: access,
@@ -123,7 +125,7 @@ describe("KAI-278 provider-backed car handoff uses the route/access anchor", () 
           id: "origin",
           label: "Trip origin",
           kind: "origin",
-          coordinates: TOKYO,
+          coordinates: routedOrigin,
         },
         accessAnchor: access,
       },
@@ -178,7 +180,9 @@ describe("KAI-278 provider-backed car handoff uses the route/access anchor", () 
 
     const url = new URL(handoff!.href);
     expect(url.searchParams.get("travelmode")).toBe("driving");
+    expect(url.searchParams.get("origin")).toBe("35.6812,139.7671");
     expect(url.searchParams.get("destination")).toBe("36.357333,138.633287");
+    expect(handoff!.origin).toEqual(TOKYO);
   });
 
   it("the Detail journey seam preserves the access-anchor endpoint through to the handoff", () => {

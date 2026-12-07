@@ -28,8 +28,11 @@ const ENV = { OPENROUTESERVICE_API_KEY: "fixture-key" };
 const NOW = () => "2026-09-03T00:00:00.000Z";
 
 describe("validateCarRouteRequest", () => {
-  it("accepts a minimal valid request", () => {
-    expect(validateCarRouteRequest(BODY)).toEqual({ ok: true, body: BODY });
+  it("accepts a minimal valid request with the origin rounded to ~1 km", () => {
+    expect(validateCarRouteRequest(BODY)).toEqual({
+      ok: true,
+      body: { ...BODY, origin: { lat: 35.51, lng: 139.54 } },
+    });
   });
 
   it("accepts optional departureAt", () => {
@@ -70,9 +73,10 @@ describe("routeCar canonical mapping", () => {
       expect(url).toBe(ORS_DRIVING_CAR_URL);
       const body = JSON.parse(init.body);
       expect(body.coordinates).toEqual([
-        [139.539692, 35.514745],
+        [139.54, 35.51],
         [139.106, 35.232],
       ]);
+      expect(body.radiuses).toEqual([1000, 350]);
       return jsonResponse({
         routes: [{ summary: { distance: 123456, duration: 7890 } }],
       });
@@ -83,7 +87,7 @@ describe("routeCar canonical mapping", () => {
       direction: "outbound",
       distanceKm: 123.456,
       durationMinutes: 131.5,
-      confidence: "verified",
+      confidence: "estimated",
       completeness: "complete",
       retrievedAt: "2026-09-03T00:00:00.000Z",
       destination: {
@@ -122,7 +126,7 @@ describe("routeCar canonical mapping", () => {
       const body = JSON.parse(init.body);
       expect(body.coordinates).toEqual([
         [139.106, 35.232],
-        [139.539692, 35.514745],
+        [139.54, 35.51],
       ]);
       return jsonResponse({
         routes: [{ summary: { distance: 90000, duration: 6000 } }],
@@ -329,8 +333,8 @@ describe("routeCar canonical mapping", () => {
       lng: BODY.target.lng,
     });
     expect(failedReturn.destination.coordinates).toEqual({
-      lat: BODY.origin.lat,
-      lng: BODY.origin.lng,
+      lat: 35.51,
+      lng: 139.54,
     });
 
     const nullResult = await routeCar(null, ENV, undefined, NOW);

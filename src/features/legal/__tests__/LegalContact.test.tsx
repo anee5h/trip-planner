@@ -61,4 +61,25 @@ describe("Legal contact surfaces", () => {
       "GA4 データの保持期間は Google アナリティクスのプロパティで管理され",
     );
   });
+
+  it("explains account deletion scope and non-account request paths in EN and JA", async () => {
+    const enHtml = renderToString(
+      <I18nextProvider i18n={i18n}>
+        <Privacy />
+      </I18nextProvider>,
+    );
+    expect(enHtml).toContain("Guests and former account holders");
+    expect(enHtml).toContain("mailbox");
+    expect(enHtml).toContain("90 days");
+
+    await i18n.changeLanguage("ja");
+    const jaHtml = renderToString(
+      <I18nextProvider i18n={i18n}>
+        <Privacy />
+      </I18nextProvider>,
+    );
+    expect(jaHtml).toContain("アカウントをお持ちでない方や退会済みの方も");
+    expect(jaHtml).toContain("メールボックス");
+    expect(jaHtml).toContain("約90日後");
+  });
 });

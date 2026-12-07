@@ -32,6 +32,7 @@ export const CLIENT_INDEX_FIELDS = [
   "category",
   "tags",
   "heroImage",
+  "heroImageSubject",
   "image",
   "description",
   "highlights",

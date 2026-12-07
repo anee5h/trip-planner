@@ -12,6 +12,7 @@ import {
 import { LazyImage } from "@/shared/components/ui/LazyImage";
 import { Button } from "@/shared/components/ui/button";
 import { ScrollContainer } from "@/shared/components/ui/ScrollContainer";
+import { photoSubject } from "@/shared/utils/photoCredit";
 
 interface DestinationCombinationRailProps {
   combinations: DestinationCombo[];
@@ -104,7 +105,7 @@ export function DestinationCombinationRail({
               <LazyImage
                 src={localized.heroImage}
                 fallbackRegion={localized.region}
-                alt={localized.name}
+                alt={photoSubject(localized, locale) ?? localized.name}
                 responsive
                 deferUntilVisible
                 sizes="(min-width: 640px) 320px, 84vw"

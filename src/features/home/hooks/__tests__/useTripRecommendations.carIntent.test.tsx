@@ -13,6 +13,7 @@ import {
   createCarRouteApiProvider,
 } from "@/shared/services/transport/CarRouteApiProvider";
 import { getRoutableCarAccessAnchors } from "@/shared/services/transport/CarAccessService";
+import { roundCarRouteOrigin } from "@/shared/services/transport/carRouteOriginPrecision";
 import { getRecommendations } from "@/shared/services/recommendation/RecommendationService";
 import {
   resetCarRouteIntentCounters,
@@ -274,7 +275,7 @@ function routeRequest(
   )!;
   return {
     origin: {
-      coordinates: origin,
+      coordinates: roundCarRouteOrigin(origin),
       id: "origin",
       label: "Trip origin",
       kind: "origin",

@@ -41,7 +41,7 @@ for (const locale of ["en-US", "ja-JP"]) {
     }) => {
       for (const route of ["/privacy", "/terms", "/cookies"]) {
         await page.goto(route);
-        await expect(page.getByText("info@meguruto.app")).toBeVisible();
+        await expect(page.getByText("info@meguruto.app").first()).toBeVisible();
         await expect(page.locator(STALE)).toHaveCount(0);
       }
     });

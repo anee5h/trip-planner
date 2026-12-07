@@ -7296,6 +7296,439 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kai341-licensed-hero-photos-20261207",
+      "sequence": 9,
+      "date": "2026-12-07",
+      "title": "KAI-341 — replace unlicensed hero photos and add area photo subjects",
+      "pr": {
+        "label": "Legal audit fixes: photo licensing, location rounding, and privacy notice",
+        "status": "Open for review",
+        "url": "https://github.com/anee5h/trip-planner/pull/591"
+      },
+      "kind": "catalogue-maintenance",
+      "reason": "Replaced three unlicensed hero images (one iStock photo on Toki Messe Niigata and two all-rights-reserved venue images on Seiko Museum Ginza and Tachikawa Manga Park) with Wikimedia Commons CC-licensed photos and added bilingual heroImageSubject captions for the two area photos so every surface describes the photo subject accurately.",
+      "sources": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Niigata_Toki_Messe_Bandaijima_Park_Tempi_Sep2021.jpg",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Ginza_4-Chome_Crossing_2021-04-28.jpg",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:%E7%AB%8B%E5%B7%9D%E9%A7%85%E5%8D%97%E5%8F%A3%E6%9D%B1%E5%81%B4%E3%80%81%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E8%BF%91%E3%81%8F_-_panoramio.jpg",
+          "checkedOn": "2026-12-07"
+        }
+      ],
+      "validation": {
+        "automated": [
+          "sync-destination-details regenerated the three destination detail files and catalogue indexes.",
+          "audit:kai-306 and scripts/audit/__tests__/kai-306-destination-sample.test.ts verified the ledger hash chain and canonical/generated parity.",
+          "validate:i18n, validate:localization, lint, format:check, and tsc -b passed."
+        ],
+        "manual": [
+          "Verified CC licensing and attribution on Wikimedia Commons for all three replacement hero photos and confirmed area-photo subjects match the depicted streets."
+        ]
+      },
+      "beforeCanonicalSha256": "f69e6d50f3953fa511ef6f10ead01fb3756b7919c13d63d8f9b89404084d40d7",
+      "afterCanonicalSha256": "2188fa5caf157e7d5bdd9921ae083f4f59b2d7cab66ecdc9f68bb128bd7a5d52",
+      "records": [
+        {
+          "id": "toki-messe-tower-niigata",
+          "changes": [
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://media.istockphoto.com/id/1707386560/ja/%E3%82%B9%E3%83%88%E3%83%83%E3%82%AF%E3%83%95%E3%82%A9%E3%83%88/%E3%82%B9%E3%83%AD%E3%83%90%E3%82%AD%E3%82%A2%E3%81%AE%E3%82%BF%E3%83%88%E3%83%A9%E5%B1%B1%E3%81%AB%E3%81%82%E3%82%8B%E5%A4%A9%E6%96%87%E8%A6%B3%E6%B8%AC%E8%80%85%E3%81%AE%E5%BB%BA%E7%89%A9.jpg?s=2048x2048&w=is&k=20&c=PGN1QnPNdRCMtsy6jNAm4F_J59flQUHKgfV5UhNrrN4=",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Niigata_Toki_Messe_Bandaijima_Park_Tempi_Sep2021.jpg/1920px-Niigata_Toki_Messe_Bandaijima_Park_Tempi_Sep2021.jpg"
+            },
+            {
+              "path": ["image"],
+              "beforePresent": true,
+              "before": "https://media.istockphoto.com/id/1707386560/ja/%E3%82%B9%E3%83%88%E3%83%83%E3%82%AF%E3%83%95%E3%82%A9%E3%83%88/%E3%82%B9%E3%83%AD%E3%83%90%E3%82%AD%E3%82%A2%E3%81%AE%E3%82%BF%E3%83%88%E3%83%A9%E5%B1%B1%E3%81%AB%E3%81%82%E3%82%8B%E5%A4%A9%E6%96%87%E8%A6%B3%E6%B8%AC%E8%80%85%E3%81%AE%E5%BB%BA%E7%89%A9.jpg?s=2048x2048&w=is&k=20&c=PGN1QnPNdRCMtsy6jNAm4F_J59flQUHKgfV5UhNrrN4=",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Niigata_Toki_Messe_Bandaijima_Park_Tempi_Sep2021.jpg/1920px-Niigata_Toki_Messe_Bandaijima_Park_Tempi_Sep2021.jpg"
+            },
+            {
+              "path": ["imageMetadata", "source"],
+              "beforePresent": true,
+              "before": "iStock by Getty Images",
+              "afterPresent": true,
+              "after": "Wikimedia Commons"
+            },
+            {
+              "path": ["imageMetadata", "license"],
+              "beforePresent": true,
+              "before": "iStock Standard License",
+              "afterPresent": true,
+              "after": "CC BY 4.0"
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "iStock by Getty Images",
+              "afterPresent": true,
+              "after": "Drph17"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://media.istockphoto.com/id/1707386560/ja/%E3%82%B9%E3%83%88%E3%83%83%E3%82%AF%E3%83%95%E3%82%A9%E3%83%88/%E3%82%B9%E3%83%AD%E3%83%90%E3%82%AD%E3%82%A2%E3%81%AE%E3%82%BF%E3%83%88%E3%83%A9%E5%B1%B1%E3%81%AB%E3%81%82%E3%82%8B%E5%A4%A9%E6%96%87%E8%A6%B3%E6%B8%AC%E8%80%85%E3%81%AE%E5%BB%BA%E7%89%A9.jpg?s=2048x2048&w=is&k=20&c=PGN1QnPNdRCMtsy6jNAm4F_J59flQUHKgfV5UhNrrN4=",
+              "afterPresent": true,
+              "after": "https://commons.wikimedia.org/wiki/File:Niigata_Toki_Messe_Bandaijima_Park_Tempi_Sep2021.jpg"
+            }
+          ]
+        },
+        {
+          "id": "seiko-museum-ginza",
+          "changes": [
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://museum.seiko.co.jp/common/img/ogp.jpg",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Ginza_4-Chome_Crossing_2021-04-28.jpg/1920px-Ginza_4-Chome_Crossing_2021-04-28.jpg",
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "content",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "relationships",
+                "officialWebsiteRequirement",
+                "categories",
+                "tags",
+                "heroImage",
+                "coordinates",
+                "description",
+                "highlights",
+                "transportOptions",
+                "totalTripHours",
+                "recommendedVisitHours",
+                "walkingMin",
+                "walkingIntensity",
+                "indoorPercent",
+                "comfort",
+                "ratings",
+                "ratingsSchemaVersion",
+                "season",
+                "bestMonths",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "addedAt",
+                "editorial",
+                "ratingMetadata",
+                "officialWebsite",
+                "image",
+                "imageMetadata",
+                "reservationJa",
+                "parkingJa",
+                "openingHoursJa",
+                "municipalityId",
+                "bestSeason",
+                "seasonMetadata",
+                "transportMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "content",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "relationships",
+                "officialWebsiteRequirement",
+                "categories",
+                "tags",
+                "heroImage",
+                "heroImageSubject",
+                "coordinates",
+                "description",
+                "highlights",
+                "transportOptions",
+                "totalTripHours",
+                "recommendedVisitHours",
+                "walkingMin",
+                "walkingIntensity",
+                "indoorPercent",
+                "comfort",
+                "ratings",
+                "ratingsSchemaVersion",
+                "season",
+                "bestMonths",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "addedAt",
+                "editorial",
+                "ratingMetadata",
+                "officialWebsite",
+                "image",
+                "imageMetadata",
+                "reservationJa",
+                "parkingJa",
+                "openingHoursJa",
+                "municipalityId",
+                "bestSeason",
+                "seasonMetadata",
+                "transportMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport"
+              ]
+            },
+            {
+              "path": ["image"],
+              "beforePresent": true,
+              "before": "https://museum.seiko.co.jp/common/img/ogp.jpg",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Ginza_4-Chome_Crossing_2021-04-28.jpg/1920px-Ginza_4-Chome_Crossing_2021-04-28.jpg"
+            },
+            {
+              "path": ["imageMetadata", "source"],
+              "beforePresent": true,
+              "before": "Official venue website",
+              "afterPresent": true,
+              "after": "Wikimedia Commons"
+            },
+            {
+              "path": ["imageMetadata", "license"],
+              "beforePresent": true,
+              "before": "Official website image; all rights reserved",
+              "afterPresent": true,
+              "after": "CC0"
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Seiko Museum Ginza",
+              "afterPresent": true,
+              "after": "Asanagi"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://museum.seiko.co.jp/en/",
+              "afterPresent": true,
+              "after": "https://commons.wikimedia.org/wiki/File:Ginza_4-Chome_Crossing_2021-04-28.jpg"
+            },
+            {
+              "path": ["heroImageSubject"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "en": "Ginza 4-chome crossing, near the museum",
+                "ja": "銀座四丁目交差点（ミュージアム周辺）"
+              }
+            }
+          ]
+        },
+        {
+          "id": "tachikawa-manga-park",
+          "changes": [
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://mangapark.jp/img/page/about/img01.jpg",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/%E7%AB%8B%E5%B7%9D%E9%A7%85%E5%8D%97%E5%8F%A3%E6%9D%B1%E5%81%B4%E3%80%81%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E8%BF%91%E3%81%8F_-_panoramio.jpg/1920px-%E7%AB%8B%E5%B7%9D%E9%A7%85%E5%8D%97%E5%8F%A3%E6%9D%B1%E5%81%B4%E3%80%81%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E8%BF%91%E3%81%8F_-_panoramio.jpg",
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "content",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "relationships",
+                "officialWebsiteRequirement",
+                "categories",
+                "tags",
+                "heroImage",
+                "imageMetadata",
+                "coordinates",
+                "description",
+                "highlights",
+                "transportOptions",
+                "totalTripHours",
+                "recommendedVisitHours",
+                "walkingMin",
+                "walkingIntensity",
+                "indoorPercent",
+                "comfort",
+                "ratings",
+                "ratingsSchemaVersion",
+                "season",
+                "bestMonths",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "addedAt",
+                "editorial",
+                "ratingMetadata",
+                "officialWebsite",
+                "image",
+                "reservationJa",
+                "parkingJa",
+                "openingHoursJa",
+                "municipalityId",
+                "bestSeason",
+                "seasonMetadata",
+                "transportMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "content",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "relationships",
+                "officialWebsiteRequirement",
+                "categories",
+                "tags",
+                "heroImage",
+                "heroImageSubject",
+                "imageMetadata",
+                "coordinates",
+                "description",
+                "highlights",
+                "transportOptions",
+                "totalTripHours",
+                "recommendedVisitHours",
+                "walkingMin",
+                "walkingIntensity",
+                "indoorPercent",
+                "comfort",
+                "ratings",
+                "ratingsSchemaVersion",
+                "season",
+                "bestMonths",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "addedAt",
+                "editorial",
+                "ratingMetadata",
+                "officialWebsite",
+                "image",
+                "reservationJa",
+                "parkingJa",
+                "openingHoursJa",
+                "municipalityId",
+                "bestSeason",
+                "seasonMetadata",
+                "transportMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport"
+              ]
+            },
+            {
+              "path": ["imageMetadata", "source"],
+              "beforePresent": true,
+              "before": "Official venue website",
+              "afterPresent": true,
+              "after": "Wikimedia Commons"
+            },
+            {
+              "path": ["imageMetadata", "license"],
+              "beforePresent": true,
+              "before": "Official website image; all rights reserved",
+              "afterPresent": true,
+              "after": "CC BY 3.0"
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Tachikawa Manga Park",
+              "afterPresent": true,
+              "after": "moonwalker76"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://mangapark.jp/about/",
+              "afterPresent": true,
+              "after": "https://commons.wikimedia.org/wiki/File:%E7%AB%8B%E5%B7%9D%E9%A7%85%E5%8D%97%E5%8F%A3%E6%9D%B1%E5%81%B4%E3%80%81%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E8%BF%91%E3%81%8F_-_panoramio.jpg"
+            },
+            {
+              "path": ["image"],
+              "beforePresent": true,
+              "before": "https://mangapark.jp/img/page/about/img01.jpg",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/%E7%AB%8B%E5%B7%9D%E9%A7%85%E5%8D%97%E5%8F%A3%E6%9D%B1%E5%81%B4%E3%80%81%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E8%BF%91%E3%81%8F_-_panoramio.jpg/1920px-%E7%AB%8B%E5%B7%9D%E9%A7%85%E5%8D%97%E5%8F%A3%E6%9D%B1%E5%81%B4%E3%80%81%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E8%BF%91%E3%81%8F_-_panoramio.jpg"
+            },
+            {
+              "path": ["heroImageSubject"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "en": "Street by the south exit of Tachikawa Station, the side for the park",
+                "ja": "立川駅南口付近の街並み（まんがぱーく側）"
+              }
+            }
+          ]
+        }
+      ],
+      "baseCommit": "a420dee69e35576afdb9c544629bc213c9065ea7"
     }
   ]
 }
