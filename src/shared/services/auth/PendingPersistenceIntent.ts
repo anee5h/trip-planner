@@ -7,6 +7,7 @@ const HANDOFF_KEY_PREFIX = "meguruto_pending_persistence_handoff_v1:";
 const HANDOFF_ID_KEY = "meguruto_pending_persistence_handoff_id_v1";
 export const PERSISTENCE_HANDOFF_PARAM = "meguruto_handoff";
 const INTENT_TTL_MS = 15 * 60 * 1000;
+const HANDOFF_TTL_MS = 60 * 60 * 1000;
 const MAX_DRAFT_BYTES = 400_000;
 
 export type PendingPersistenceIntent =
@@ -99,13 +100,16 @@ function isValidSource(value: unknown): value is SignupSource {
   );
 }
 
-function isValidIntent(value: unknown): value is PendingPersistenceIntent {
+function isValidIntent(
+  value: unknown,
+  ttl = INTENT_TTL_MS,
+): value is PendingPersistenceIntent {
   if (!value || typeof value !== "object") return false;
   const intent = value as Record<string, unknown>;
   if (
     typeof intent.createdAt !== "number" ||
     !Number.isFinite(intent.createdAt) ||
-    Date.now() - intent.createdAt > INTENT_TTL_MS ||
+    Date.now() - intent.createdAt > ttl ||
     !isValidSource(intent.sourceSurface)
   ) {
     return false;
@@ -169,27 +173,60 @@ export function createPendingPersistenceHandoff(): string | null {
   const source = storage();
   if (!source) return null;
   try {
-    const existingId = source.getItem(HANDOFF_ID_KEY);
-    if (existingId && isSafeId(existingId)) {
-      if (window.localStorage.getItem(`${HANDOFF_KEY_PREFIX}${existingId}`)) {
-        return existingId;
-      }
-      source.removeItem(HANDOFF_ID_KEY);
-    }
-
+    sweepPendingPersistenceHandoffs();
     const intent = peekPendingPersistenceIntent();
-    if (intent?.type !== "trip_save") return null;
+    if (intent?.type !== "trip_save") {
+      const id = source.getItem(HANDOFF_ID_KEY);
+      return id && readHandoff(`${HANDOFF_KEY_PREFIX}${id}`) ? id : null;
+    }
     const draft = readPendingPersistenceDraft(intent.draftRef);
     if (draft === null) return null;
     const id = generateUUID();
     const payload = JSON.stringify({ createdAt: Date.now(), intent, draft });
     if (payload.length > MAX_DRAFT_BYTES + 2_000) return null;
     window.localStorage.setItem(`${HANDOFF_KEY_PREFIX}${id}`, payload);
-    source.setItem(HANDOFF_ID_KEY, id);
     return id;
   } catch {
     return null;
   }
+}
+
+function readHandoff(key: string) {
+  const raw = window.localStorage.getItem(key);
+  if (!raw) return null;
+  try {
+    const record = JSON.parse(raw);
+    const age = Date.now() - record?.createdAt;
+    const intent: unknown = record?.intent;
+    if (
+      typeof record?.createdAt === "number" &&
+      age >= 0 &&
+      age < HANDOFF_TTL_MS &&
+      isValidIntent(intent, HANDOFF_TTL_MS + INTENT_TTL_MS) &&
+      intent.type === "trip_save"
+    )
+      return { intent, draft: record.draft as unknown };
+  } catch {
+    // Remove malformed records along with expired ones.
+  }
+  window.localStorage.removeItem(key);
+  return null;
+}
+
+export function sweepPendingPersistenceHandoffs(): void {
+  try {
+    for (const key of Object.keys(window.localStorage)) {
+      if (key.startsWith(HANDOFF_KEY_PREFIX)) readHandoff(key);
+    }
+  } catch {
+    // Storage can be unavailable in privacy restricted browsers.
+  }
+}
+
+export async function restoreIssuedPersistenceHandoff(): Promise<void> {
+  if (peekPendingPersistenceIntent()) return;
+  const id = storage()?.getItem(HANDOFF_ID_KEY);
+  if (id) await claimPendingPersistenceHandoff(id);
 }
 
 /**
@@ -207,28 +244,14 @@ export async function claimPendingPersistenceHandoff(
       `${HANDOFF_KEY_PREFIX}${id}`,
       async () => {
         const key = `${HANDOFF_KEY_PREFIX}${id}`;
-        const raw = window.localStorage.getItem(key);
-        if (!raw) return false;
-        const payload: unknown = JSON.parse(raw);
-        if (!payload || typeof payload !== "object") {
-          window.localStorage.removeItem(key);
-          return false;
-        }
-        const record = payload as Record<string, unknown>;
-        const intent = record.intent;
-        if (
-          typeof record.createdAt !== "number" ||
-          Date.now() - record.createdAt > INTENT_TTL_MS ||
-          !isValidIntent(intent) ||
-          intent.type !== "trip_save"
-        ) {
-          window.localStorage.removeItem(key);
-          return false;
-        }
+        const record = readHandoff(key);
+        if (!record) return false;
+        const { intent } = record;
         const draftRef = storePendingPersistenceDraft(record.draft);
         if (!draftRef) return false;
         const restored: PendingPersistenceIntent = {
           ...intent,
+          createdAt: Date.now(),
           draftRef,
         };
         const target = storage();
@@ -237,7 +260,8 @@ export async function claimPendingPersistenceHandoff(
           return false;
         }
         target.setItem(INTENT_KEY, JSON.stringify(restored));
-        target.removeItem(HANDOFF_ID_KEY);
+        if (target.getItem(HANDOFF_ID_KEY) === id)
+          target.removeItem(HANDOFF_ID_KEY);
         window.localStorage.removeItem(key);
         return true;
       },
@@ -247,15 +271,17 @@ export async function claimPendingPersistenceHandoff(
   }
 }
 
-export function discardPendingPersistenceHandoff(): void {
+export function discardPendingPersistenceHandoff(requestId?: string): void {
   const target = storage();
   if (!target) return;
   try {
-    const id = target.getItem(HANDOFF_ID_KEY);
+    const id = requestId ?? target.getItem(HANDOFF_ID_KEY);
+    if (requestId && target.getItem(HANDOFF_ID_KEY) === requestId) return;
     if (id && isSafeId(id)) {
       window.localStorage.removeItem(`${HANDOFF_KEY_PREFIX}${id}`);
     }
-    target.removeItem(HANDOFF_ID_KEY);
+    if (target.getItem(HANDOFF_ID_KEY) === id)
+      target.removeItem(HANDOFF_ID_KEY);
   } catch {
     // Keep cancellation safe in storage-restricted browsers.
   }
@@ -265,9 +291,15 @@ export function discardPendingPersistenceHandoff(): void {
 export function completePendingPersistenceHandoff(id: string): void {
   try {
     const target = storage();
-    if (!target || target.getItem(HANDOFF_ID_KEY) !== id) return;
+    if (!target) return;
+    const handoff = readHandoff(`${HANDOFF_KEY_PREFIX}${id}`);
     const intent = peekPendingPersistenceIntent();
-    if (intent?.type !== "trip_save") return;
+    if (
+      intent?.type !== "trip_save" ||
+      intent.draftRef !== handoff?.intent.draftRef
+    )
+      return;
+    target.setItem(HANDOFF_ID_KEY, id);
     clearPendingPersistenceDraft(intent.draftRef);
     clearPendingPersistenceIntent();
   } catch {

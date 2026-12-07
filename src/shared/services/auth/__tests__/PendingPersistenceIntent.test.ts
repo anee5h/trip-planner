@@ -1,10 +1,13 @@
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import {
   claimPendingPersistenceHandoff,
   clearPendingPersistenceDraft,
   clearPendingPersistenceIntent,
   consumePendingPersistenceIntent,
   createPendingPersistenceHandoff,
+  completePendingPersistenceHandoff,
+  discardPendingPersistenceHandoff,
+  sweepPendingPersistenceHandoffs,
   discardPendingPersistenceIntent,
   peekPendingPersistenceIntent,
   readPendingPersistenceDraft,
@@ -145,6 +148,26 @@ describe("KAI-259 safe pending persistence intents", () => {
 
       const handoffId = createPendingPersistenceHandoff();
       expect(handoffId).toBeTruthy();
+      completePendingPersistenceHandoff(handoffId!);
+      discardPendingPersistenceHandoff(handoffId!); // failed resend
+      const secondRef = storePendingPersistenceDraft({
+        planId: "second-trip",
+      })!;
+      setPendingPersistenceIntent({
+        type: "trip_save",
+        draftRef: secondRef,
+        returnPath: "/destinations/second",
+        sourceSurface: "trip_save",
+      });
+      const secondId = createPendingPersistenceHandoff();
+      expect(secondId).not.toBe(handoffId);
+      completePendingPersistenceHandoff(handoffId!);
+      expect(peekPendingPersistenceIntent()).toMatchObject({
+        draftRef: secondRef,
+      });
+
+      vi.useFakeTimers();
+      vi.setSystemTime(Date.now() + 30 * 60_000);
       sessionStorage.clear(); // model a separately opened tab
 
       expect(await claimPendingPersistenceHandoff(handoffId!)).toBe(true);
@@ -163,7 +186,13 @@ describe("KAI-259 safe pending persistence intents", () => {
         ),
       ).toEqual({ type: "generated_plan", planId: "cross-tab-plan" });
       expect(await claimPendingPersistenceHandoff(handoffId!)).toBe(false);
+      vi.setSystemTime(Date.now() + 31 * 60_000);
+      sweepPendingPersistenceHandoffs();
+      expect(
+        Object.keys(localStorage).some((key) => key.endsWith(secondId!)),
+      ).toBe(false);
     } finally {
+      vi.useRealTimers();
       if (locks) Object.defineProperty(navigator, "locks", locks);
       else Reflect.deleteProperty(navigator, "locks");
     }

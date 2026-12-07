@@ -15,6 +15,8 @@ import {
   createPendingPersistenceHandoff,
   discardPendingPersistenceHandoff,
   PERSISTENCE_HANDOFF_PARAM,
+  restoreIssuedPersistenceHandoff,
+  sweepPendingPersistenceHandoffs,
 } from "@/shared/services/auth/PendingPersistenceIntent";
 import {
   getPasswordRecoveryRedirectUrl,
@@ -37,6 +39,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [isPasswordRecovery, setIsPasswordRecovery] = useState(false);
 
   useEffect(() => {
+    sweepPendingPersistenceHandoffs();
     if (!supabase) {
       setLoading(false);
       return;
@@ -120,6 +123,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     if (!supabase) {
       return { data: { provider, url: null }, error: unconfiguredAuthError() };
     }
+    await restoreIssuedPersistenceHandoff();
     const result = await supabase.auth.signInWithOAuth({
       provider,
       options: { redirectTo },
@@ -163,11 +167,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         },
       });
     } catch (error) {
-      if (handoffId) discardPendingPersistenceHandoff();
+      if (handoffId) discardPendingPersistenceHandoff(handoffId);
       throw error;
     }
     if (result.error) {
-      discardPendingPersistenceHandoff();
+      if (handoffId) discardPendingPersistenceHandoff(handoffId);
       reportAuthFailureIfOperational(result.error, "magic-link");
     } else if (handoffId) {
       completePendingPersistenceHandoff(handoffId);
@@ -182,6 +186,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         error: unconfiguredAuthError(),
       };
     }
+    await restoreIssuedPersistenceHandoff();
     const result = await supabase.auth.signInWithPassword({ email, password });
     if (result.error) reportAuthFailureIfOperational(result.error, "sign-in");
     return result;

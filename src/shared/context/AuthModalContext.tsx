@@ -3,10 +3,7 @@ import type { PropsWithChildren } from "react";
 import { useOpenedOnce } from "@/shared/hooks/useOpenedOnce";
 import { ModalBoundary } from "@/shared/components/layout/ModalBoundary";
 import { recommendationAnalytics } from "@/shared/services/analytics/RecommendationAnalyticsService";
-import {
-  discardPendingPersistenceHandoff,
-  discardPendingPersistenceIntent,
-} from "@/shared/services/auth/PendingPersistenceIntent";
+import { discardPendingPersistenceIntent } from "@/shared/services/auth/PendingPersistenceIntent";
 import { hasAuthCallbackError } from "@/shared/services/auth/authRedirect";
 import {
   AuthModalContext,
@@ -64,7 +61,6 @@ export function AuthModalProvider({ children }: PropsWithChildren) {
             onClose={() => setIsOpen(false)}
             onCancel={() => {
               discardPendingPersistenceIntent();
-              discardPendingPersistenceHandoff();
               setIsOpen(false);
             }}
           />
