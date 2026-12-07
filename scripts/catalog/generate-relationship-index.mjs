@@ -18,6 +18,7 @@ const RELATIONSHIP_FIELDS = [
   "categories",
   "tags",
   "heroImage",
+  "heroImageSubject",
   "coordinates",
 
   "transportOptions",

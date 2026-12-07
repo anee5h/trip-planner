@@ -91,10 +91,10 @@ export function creativeCommonsDeedUrl(license: string): string | undefined {
 /** The photo's own subject when it is not the destination (area photos), so
  *  alt text and the credit never present it as the venue. */
 export function photoSubject(
-  metadata: Partial<DestinationImageMetadata> | null | undefined,
+  place: { heroImageSubject?: { en: string; ja: string } } | null | undefined,
   locale: "en" | "ja",
 ): string | undefined {
-  return metadata?.subject?.[locale]?.trim() || undefined;
+  return place?.heroImageSubject?.[locale]?.trim() || undefined;
 }
 
 export function getPhotoCredit(

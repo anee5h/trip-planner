@@ -273,7 +273,10 @@ describe("KAI-68 prerender: destination HTML", () => {
         attribution: "Asanagi",
         sourceUrl:
           "https://commons.wikimedia.org/wiki/File:Ginza_4-Chome_Crossing_2021-04-28.jpg",
-        subject: { en: "Ginza 4-chome crossing", ja: "銀座四丁目交差点" },
+      },
+      heroImageSubject: {
+        en: "Ginza 4-chome crossing",
+        ja: "銀座四丁目交差点",
       },
     });
     const en = injectHead(SHELL, destination, "en").html;

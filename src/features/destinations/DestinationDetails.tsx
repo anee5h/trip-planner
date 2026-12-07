@@ -1645,7 +1645,7 @@ export default function DestinationDetails() {
               srcSet={heroImage.srcSet}
               sizes={heroImage.sizes}
               alt={
-                photoSubject(destination.imageMetadata, locale) ??
+                photoSubject(destination, locale) ??
                 formatPlaceName(localizedDestination || destination, locale)
               }
               decoding="async"
@@ -1893,7 +1893,7 @@ export default function DestinationDetails() {
           {photoCredit && (
             <PhotoCredit
               credit={photoCredit}
-              subject={photoSubject(destination.imageMetadata, locale)}
+              subject={photoSubject(destination, locale)}
             />
           )}
         </div>

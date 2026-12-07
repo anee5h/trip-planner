@@ -39,16 +39,16 @@
     "Tachikawa City",
     "destination-hub-expansion"
   ],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/JR_Tachikawa_station_north_exit.jpg/1920px-JR_Tachikawa_station_north_exit.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/%E7%AB%8B%E5%B7%9D%E9%A7%85%E5%8D%97%E5%8F%A3%E6%9D%B1%E5%81%B4%E3%80%81%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E8%BF%91%E3%81%8F_-_panoramio.jpg/1920px-%E7%AB%8B%E5%B7%9D%E9%A7%85%E5%8D%97%E5%8F%A3%E6%9D%B1%E5%81%B4%E3%80%81%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E8%BF%91%E3%81%8F_-_panoramio.jpg",
+  "heroImageSubject": {
+    "en": "Street by the south exit of Tachikawa Station, the side for the park",
+    "ja": "立川駅南口付近の街並み（まんがぱーく側）"
+  },
   "imageMetadata": {
     "source": "Wikimedia Commons",
-    "license": "CC BY 2.0",
-    "attribution": "Jun OHWADA",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JR_Tachikawa_station_north_exit.jpg",
-    "subject": {
-      "en": "JR Tachikawa Station north exit",
-      "ja": "JR立川駅北口"
-    }
+    "license": "CC BY 3.0",
+    "attribution": "moonwalker76",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%AB%8B%E5%B7%9D%E9%A7%85%E5%8D%97%E5%8F%A3%E6%9D%B1%E5%81%B4%E3%80%81%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E8%BF%91%E3%81%8F_-_panoramio.jpg"
   },
   "coordinates": {
     "lat": 35.6965,
@@ -159,7 +159,7 @@
     "confidence": "low"
   },
   "officialWebsite": "https://mangapark.jp/",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/JR_Tachikawa_station_north_exit.jpg/1920px-JR_Tachikawa_station_north_exit.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/%E7%AB%8B%E5%B7%9D%E9%A7%85%E5%8D%97%E5%8F%A3%E6%9D%B1%E5%81%B4%E3%80%81%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E8%BF%91%E3%81%8F_-_panoramio.jpg/1920px-%E7%AB%8B%E5%B7%9D%E9%A7%85%E5%8D%97%E5%8F%A3%E6%9D%B1%E5%81%B4%E3%80%81%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E8%BF%91%E3%81%8F_-_panoramio.jpg",
   "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
   "openingHoursJa": "09:30 - 17:00（最終入館 16:30）",

@@ -43,6 +43,7 @@ import type {
   RentalCarCostOptions,
 } from "@/shared/services/transport/carCostV2";
 import { getTripNights, type TripDuration } from "@/shared/types/tripDuration";
+import { photoSubject } from "@/shared/utils/photoCredit";
 
 export interface TripCostBreakdownWidgetProps {
   destination: Destination;
@@ -1001,7 +1002,10 @@ export function TripCostBreakdownWidget({
                       >
                         <img
                           src={altLocalized.heroImage}
-                          alt={altLocalized.name}
+                          alt={
+                            photoSubject(altLocalized, locale) ??
+                            altLocalized.name
+                          }
                           className="w-12 h-12 rounded-lg object-cover shrink-0"
                         />
                         <div className="min-w-0 flex-1 space-y-0.5">

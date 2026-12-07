@@ -26,6 +26,7 @@ import {
 } from "@/shared/services/transport/OriginAwareTransportService";
 import { travelDateToDate } from "@/shared/utils/travelDate";
 import { formatTravelEstimateLabel } from "@/shared/services/transport/formatters";
+import { photoSubject } from "@/shared/utils/photoCredit";
 
 interface CompareModalProps {
   isOpen: boolean;
@@ -314,7 +315,9 @@ export default function CompareModal({
                       <div className="w-full h-32 sm:h-36 rounded-xl overflow-hidden bg-slate-200 dark:bg-slate-700 relative shrink-0 mb-3">
                         <img
                           src={localized.heroImage}
-                          alt={localized.name}
+                          alt={
+                            photoSubject(localized, locale) ?? localized.name
+                          }
                           className="w-full h-full object-cover"
                         />
                       </div>

@@ -125,7 +125,7 @@ function prerenderedPhotoCredit(
     href
       ? `<a href="${escapeHtml(href)}" target="_blank" rel="${rel}" class="${CREDIT_LINK_CLASS}">${escapeHtml(text)}</a>`
       : escapeHtml(text);
-  const subject = photoSubject(destination.imageMetadata, locale);
+  const subject = photoSubject(destination, locale);
   const parts = [
     subject ? escapeHtml(subject) : "",
     credit.author
@@ -183,7 +183,7 @@ function prerenderedBody(destination: Destination, locale: PageLocale): string {
     `<div class="relative min-h-[380px] sm:min-h-[400px] md:min-h-[440px] w-full overflow-hidden flex flex-col justify-between">`,
     prerenderedHeroImage(
       absoluteImage(canonical.heroImage),
-      photoSubject(canonical.imageMetadata, locale) ?? localized.name,
+      photoSubject(canonical, locale) ?? localized.name,
     ),
     `<div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/75 to-transparent/20"></div>`,
     `<div class="relative w-full container mx-auto px-4 pt-16 sm:pt-20 pb-6 md:pb-8 text-white z-10 mt-auto">`,

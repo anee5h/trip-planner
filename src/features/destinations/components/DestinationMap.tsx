@@ -9,6 +9,7 @@ import { Compass } from "lucide-react";
 import { Button } from "@/shared/components/ui/button";
 import { BucketListButton } from "@/shared/components/ui/BucketListButton";
 import "leaflet/dist/leaflet.css";
+import { photoSubject } from "@/shared/utils/photoCredit";
 
 // Fix default Leaflet icon paths
 delete (L.Icon.Default.prototype as unknown as Record<string, unknown>)
@@ -137,7 +138,7 @@ export default function DestinationMap({
                 <div className="p-1">
                   <img
                     src={dest.heroImage}
-                    alt={placeName}
+                    alt={photoSubject(dest, locale) ?? placeName}
                     className="w-full h-28 object-cover rounded-md mb-2"
                   />
                   <h3 className="font-bold text-base text-slate-900 dark:text-white mb-0.5 truncate">

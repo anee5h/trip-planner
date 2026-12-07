@@ -45832,6 +45832,10 @@
       "destination-hub-expansion"
     ],
     "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Ginza_4-Chome_Crossing_2021-04-28.jpg/1920px-Ginza_4-Chome_Crossing_2021-04-28.jpg",
+    "heroImageSubject": {
+      "en": "Ginza 4-chome crossing, near the museum",
+      "ja": "銀座四丁目交差点（ミュージアム周辺）"
+    },
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Ginza_4-Chome_Crossing_2021-04-28.jpg/1920px-Ginza_4-Chome_Crossing_2021-04-28.jpg",
     "description": "An elegant specialized museum showcasing the evolution of Japanese horology and precision timekeeping from traditional sundials to atomic clocks. Visitors can explore interactive exhibits detailing Seiko's historic watchmaking innovations.",
     "highlights": ["Museum", "Horology", "Design"],
@@ -49197,8 +49201,12 @@
       "Tachikawa City",
       "destination-hub-expansion"
     ],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/JR_Tachikawa_station_north_exit.jpg/1920px-JR_Tachikawa_station_north_exit.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/JR_Tachikawa_station_north_exit.jpg/1920px-JR_Tachikawa_station_north_exit.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/%E7%AB%8B%E5%B7%9D%E9%A7%85%E5%8D%97%E5%8F%A3%E6%9D%B1%E5%81%B4%E3%80%81%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E8%BF%91%E3%81%8F_-_panoramio.jpg/1920px-%E7%AB%8B%E5%B7%9D%E9%A7%85%E5%8D%97%E5%8F%A3%E6%9D%B1%E5%81%B4%E3%80%81%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E8%BF%91%E3%81%8F_-_panoramio.jpg",
+    "heroImageSubject": {
+      "en": "Street by the south exit of Tachikawa Station, the side for the park",
+      "ja": "立川駅南口付近の街並み（まんがぱーく側）"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/%E7%AB%8B%E5%B7%9D%E9%A7%85%E5%8D%97%E5%8F%A3%E6%9D%B1%E5%81%B4%E3%80%81%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E8%BF%91%E3%81%8F_-_panoramio.jpg/1920px-%E7%AB%8B%E5%B7%9D%E9%A7%85%E5%8D%97%E5%8F%A3%E6%9D%B1%E5%81%B4%E3%80%81%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E8%BF%91%E3%81%8F_-_panoramio.jpg",
     "description": "A cozy public reading lounge holding over 40,000 manga volumes, where visitors can relax on tatami mats and wooden cubbies for a small day-pass fee. It is a beloved haven for comic fans of all ages.",
     "highlights": ["Manga", "Culture", "Indoor"],
     "coordinates": {
