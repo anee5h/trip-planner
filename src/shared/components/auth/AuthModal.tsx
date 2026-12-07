@@ -6,9 +6,15 @@ import { useAuth } from "@/shared/hooks/useAuth";
 import { useTranslation } from "react-i18next";
 import { recommendationAnalytics } from "@/shared/services/analytics/RecommendationAnalyticsService";
 import type {
+  SignupAuthProvider,
   SignupErrorType,
   SignupSource,
 } from "@/shared/services/analytics/RecommendationAnalyticsTypes";
+
+import { lineLoginEnabled } from "@/shared/services/auth/lineLogin";
+
+const socialButtonClass =
+  "flex min-h-12 w-full items-center gap-3 rounded-xl border border-slate-200 bg-white px-4 py-2 text-left text-sm font-medium text-gray-800 transition-colors hover:bg-slate-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700 disabled:opacity-50 dark:border-transparent dark:hover:bg-gray-100";
 
 interface AuthModalProps {
   isOpen: boolean;
@@ -16,6 +22,7 @@ interface AuthModalProps {
   initialMode?: "signin" | "signup";
   source?: SignupSource;
   onCancel?: () => void;
+  callbackFailed?: boolean;
 }
 
 function classifySignupError(message: unknown): SignupErrorType {
@@ -41,9 +48,13 @@ export function AuthModal({
   initialMode = "signin",
   source: initialSource = "auth_modal",
   onCancel,
+  callbackFailed = false,
 }: AuthModalProps) {
   const {
+    user,
     signInWithGoogle,
+    signInWithLine,
+    sendMagicLink,
     signInWithEmail,
     signUpWithEmail,
     resetPasswordForEmail,
@@ -56,7 +67,14 @@ export function AuthModal({
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
-  const [error, setError] = useState("");
+  const [usePassword, setUsePassword] = useState(false);
+  const [error, setError] = useState(
+    callbackFailed ? t("auth.errors.callbackFailed") : "",
+  );
+  const magicLinkSentRef = useRef(false);
+  const locale = (i18n.resolvedLanguage ?? i18n.language).startsWith("ja")
+    ? "ja"
+    : "en";
   const dialogRef = useRef<HTMLDivElement>(null);
   const signupStartTrackedRef = useRef(false);
 
@@ -78,7 +96,7 @@ export function AuthModal({
     function handleKeyDown(e: KeyboardEvent) {
       if (e.key === "Escape") {
         e.preventDefault();
-        onCancel?.();
+        if (!magicLinkSentRef.current) onCancel?.();
         onClose();
         return;
       }
@@ -124,6 +142,10 @@ export function AuthModal({
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState("");
 
+  useEffect(() => {
+    if (isOpen && user && magicLinkSentRef.current) onClose();
+  }, [isOpen, onClose, user]);
+
   // The provider remounts this modal for each open request, so the initial
   // mode is applied without a render-triggering synchronization effect.
   useEffect(() => {
@@ -132,13 +154,9 @@ export function AuthModal({
 
   useEffect(() => {
     if (!isOpen || mode !== "signup" || signupStartTrackedRef.current) return;
-    const locale =
-      i18n.resolvedLanguage?.startsWith("ja") || i18n.language.startsWith("ja")
-        ? "ja"
-        : "en";
     recommendationAnalytics.trackSignupStarted(signupSource, locale);
     signupStartTrackedRef.current = true;
-  }, [i18n.language, i18n.resolvedLanguage, isOpen, mode, signupSource]);
+  }, [isOpen, locale, mode, signupSource]);
 
   if (!isOpen) return null;
 
@@ -172,10 +190,7 @@ export function AuthModal({
     if (lower.includes("network") || lower.includes("fetch")) {
       return t("auth.errors.networkError");
     }
-    return i18n.resolvedLanguage?.startsWith("ja") ||
-      i18n.language.startsWith("ja")
-      ? t("auth.errors.generic")
-      : msg;
+    return locale === "ja" ? t("auth.errors.generic") : msg;
   };
 
   const handleEmail = async (e: React.FormEvent) => {
@@ -184,7 +199,15 @@ export function AuthModal({
     setSuccess("");
     setLoading(true);
     try {
-      if (mode === "signin") {
+      if (!usePassword) {
+        const { error } = await sendMagicLink(email, mode === "signup");
+        // A sign-in request must give the same response for an unknown email.
+        if (error && !(mode === "signin" && error.code === "otp_disabled")) {
+          throw error;
+        }
+        magicLinkSentRef.current = true;
+        setSuccess(t("auth.magicLinkSent"));
+      } else if (mode === "signin") {
         const { error } = (await signInWithEmail(email, password)) ?? {};
         if (error) throw error;
         onClose();
@@ -197,10 +220,7 @@ export function AuthModal({
           recommendationAnalytics.trackSignupCompleted(
             "email",
             signupSource,
-            i18n.resolvedLanguage?.startsWith("ja") ||
-              i18n.language.startsWith("ja")
-              ? "ja"
-              : "en",
+            locale,
           );
         }
         setSuccess(t("auth.confirmEmailSent"));
@@ -210,10 +230,7 @@ export function AuthModal({
         recommendationAnalytics.trackSignupError(
           signupSource,
           classifySignupError(err?.message),
-          i18n.resolvedLanguage?.startsWith("ja") ||
-            i18n.language.startsWith("ja")
-            ? "ja"
-            : "en",
+          locale,
         );
       }
       setError(formatAuthError(err.message));
@@ -222,50 +239,33 @@ export function AuthModal({
     }
   };
 
-  const handleGoogle = async () => {
+  const handleSocial = async (
+    provider: Extract<SignupAuthProvider, "google" | "line">,
+  ) => {
     setError("");
-    if (mode !== "signup") {
-      try {
-        const result = await signInWithGoogle();
-        if (!result || result.error) {
-          setError(
-            result?.error
-              ? formatAuthError(result.error.message)
-              : t("auth.errors.generic"),
-          );
-        }
-      } catch (err: unknown) {
-        const message = err instanceof Error ? err.message : "";
-        setError(message ? formatAuthError(message) : t("auth.errors.generic"));
-      }
-      return;
-    }
-
-    recommendationAnalytics.markPendingSignup("google", signupSource);
+    setSuccess("");
+    setLoading(true);
+    const isSignup = mode === "signup";
+    if (isSignup)
+      recommendationAnalytics.markPendingSignup(provider, signupSource);
     try {
-      const result = await signInWithGoogle();
-      if (!result || result.error) {
+      const signIn = provider === "line" ? signInWithLine : signInWithGoogle;
+      const result = await signIn();
+      if (!result) throw new Error("OAuth provider unavailable");
+      if (result.error) throw result.error;
+    } catch (err: unknown) {
+      const message = err instanceof Error ? err.message : undefined;
+      if (isSignup) {
         recommendationAnalytics.clearPendingSignup();
         recommendationAnalytics.trackSignupError(
           signupSource,
-          result?.error
-            ? classifySignupError(result.error.message)
-            : "provider",
-          i18n.resolvedLanguage?.startsWith("ja") ||
-            i18n.language.startsWith("ja")
-            ? "ja"
-            : "en",
-        );
-        setError(
-          result?.error
-            ? formatAuthError(result.error.message)
-            : t("auth.errors.generic"),
+          classifySignupError(message),
+          locale,
         );
       }
-    } catch (err: unknown) {
-      recommendationAnalytics.clearPendingSignup();
-      const message = err instanceof Error ? err.message : "";
-      setError(message ? formatAuthError(message) : t("auth.errors.generic"));
+      setError(formatAuthError(message));
+    } finally {
+      setLoading(false);
     }
   };
 
@@ -311,9 +311,29 @@ export function AuthModal({
           : "en",
       );
     }
-    onCancel?.();
+    if (!magicLinkSentRef.current) onCancel?.();
     onClose();
   };
+
+  const lineFirst =
+    locale === "ja" || window.matchMedia?.("(max-width: 639px)").matches;
+  const lineButton = lineLoginEnabled && (
+    <button
+      type="button"
+      disabled={loading}
+      onClick={() => void handleSocial("line")}
+      className={socialButtonClass}
+    >
+      <img
+        src="/icons/line-login-artwork.png"
+        alt=""
+        width="24"
+        height="24"
+        className="size-6 shrink-0 rounded-md object-cover object-left"
+      />
+      {t("auth.continueWithLine")}
+    </button>
+  );
 
   return createPortal(
     <div
@@ -373,13 +393,18 @@ export function AuthModal({
 
           {/* Social buttons */}
           <div className="flex flex-col gap-3 mb-6">
-            {/* Google */}
+            {lineFirst && lineButton}
             <button
               type="button"
-              onClick={() => void handleGoogle()}
-              className="flex items-center gap-3 w-full px-4 py-3 rounded-xl bg-white dark:bg-white text-gray-800 font-medium text-sm border border-slate-200 dark:border-transparent hover:bg-slate-50 dark:hover:bg-gray-100 transition-colors duration-200"
+              onClick={() => void handleSocial("google")}
+              disabled={loading}
+              className={socialButtonClass}
             >
-              <svg width="20" height="20" viewBox="0 0 24 24">
+              <svg
+                aria-hidden="true"
+                className="size-6 shrink-0"
+                viewBox="0 0 24 24"
+              >
                 <path
                   fill="#4285F4"
                   d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
@@ -399,6 +424,12 @@ export function AuthModal({
               </svg>
               {t("auth.continueWithGoogle")}
             </button>
+            {!lineFirst && lineButton}
+            {lineLoginEnabled && (
+              <p className="text-xs text-slate-600 dark:text-slate-300">
+                {t("auth.linkExistingLine")}
+              </p>
+            )}
           </div>
 
           {/* Divider */}
@@ -413,41 +444,55 @@ export function AuthModal({
           {/* Email form */}
           <form onSubmit={handleEmail} className="flex flex-col gap-3">
             {error && (
-              <div className="text-red-700 dark:text-red-400 text-sm bg-red-50 dark:bg-red-400/10 rounded-lg px-3 py-2">
+              <div
+                role="alert"
+                className="text-red-700 dark:text-red-400 text-sm bg-red-50 dark:bg-red-400/10 rounded-lg px-3 py-2"
+              >
                 {error}
               </div>
             )}
             {success && (
-              <div className="text-emerald-700 dark:text-emerald-300 text-sm bg-emerald-50 dark:bg-emerald-400/10 rounded-lg px-3 py-2">
+              <div
+                role="status"
+                className="text-emerald-700 dark:text-emerald-300 text-sm bg-emerald-50 dark:bg-emerald-400/10 rounded-lg px-3 py-2"
+              >
                 {success}
               </div>
             )}
             <input
               type="email"
+              autoComplete="email"
+              aria-label={t("auth.emailAddress")}
               placeholder={t("auth.emailAddress")}
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               required
               className="w-full rounded-xl border px-4 py-3 text-base sm:text-sm outline-none border-slate-300 bg-white text-slate-900 placeholder:text-slate-500 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-500/25 dark:border-slate-700 dark:bg-slate-950/60 dark:text-white dark:placeholder:text-slate-500"
             />
-            <div className="relative">
-              <input
-                type={showPassword ? "text" : "password"}
-                placeholder={t("auth.password")}
-                value={password}
-                onChange={(e) => setPassword(e.target.value)}
-                required
-                className="w-full rounded-xl border px-4 py-3 pr-14 text-base sm:text-sm outline-none border-slate-300 bg-white text-slate-900 placeholder:text-slate-500 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-500/25 dark:border-slate-700 dark:bg-slate-950/60 dark:text-white dark:placeholder:text-slate-500"
-              />
-              <button
-                type="button"
-                onClick={() => setShowPassword((visible) => !visible)}
-                className="absolute right-2 top-1/2 flex h-9 min-w-9 -translate-y-1/2 items-center justify-center rounded-lg px-2 text-xs font-medium text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-white/10 dark:hover:text-white"
-              >
-                {showPassword ? t("actions.hide") : t("actions.show")}
-              </button>
-            </div>
-            {mode === "signin" && (
+            {usePassword && (
+              <div className="relative">
+                <input
+                  autoComplete={
+                    mode === "signup" ? "new-password" : "current-password"
+                  }
+                  aria-label={t("auth.password")}
+                  type={showPassword ? "text" : "password"}
+                  placeholder={t("auth.password")}
+                  value={password}
+                  onChange={(e) => setPassword(e.target.value)}
+                  required
+                  className="w-full rounded-xl border px-4 py-3 pr-14 text-base sm:text-sm outline-none border-slate-300 bg-white text-slate-900 placeholder:text-slate-500 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-500/25 dark:border-slate-700 dark:bg-slate-950/60 dark:text-white dark:placeholder:text-slate-500"
+                />
+                <button
+                  type="button"
+                  onClick={() => setShowPassword((visible) => !visible)}
+                  className="absolute right-2 top-1/2 flex h-9 min-w-9 -translate-y-1/2 items-center justify-center rounded-lg px-2 text-xs font-medium text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-white/10 dark:hover:text-white"
+                >
+                  {showPassword ? t("actions.hide") : t("actions.show")}
+                </button>
+              </div>
+            )}
+            {usePassword && mode === "signin" && (
               <button
                 type="button"
                 onClick={handlePasswordReset}
@@ -464,9 +509,25 @@ export function AuthModal({
             >
               {loading
                 ? t("actions.pleaseWait")
-                : mode === "signin"
-                  ? t("actions.signIn")
-                  : t("actions.createAccount")}
+                : !usePassword
+                  ? t("auth.sendMagicLink")
+                  : mode === "signin"
+                    ? t("actions.signIn")
+                    : t("actions.createAccount")}
+            </button>
+            <button
+              type="button"
+              disabled={loading}
+              onClick={() => {
+                setUsePassword(!usePassword);
+                setPassword("");
+                setShowPassword(false);
+                setError("");
+                setSuccess("");
+              }}
+              className="self-center text-sm font-medium text-emerald-700 dark:text-emerald-300"
+            >
+              {t(usePassword ? "auth.useMagicLink" : "auth.usePassword")}
             </button>
             {mode === "signup" && (
               <p className="text-center text-xs leading-relaxed text-slate-500">
@@ -495,6 +556,7 @@ export function AuthModal({
           <p className="text-center text-slate-500 dark:text-slate-300 text-sm mt-4">
             {mode === "signin" ? t("auth.noAccount") : t("auth.hasAccount")}{" "}
             <button
+              disabled={loading}
               onClick={() => {
                 const nextMode = mode === "signin" ? "signup" : "signin";
                 setMode(nextMode);

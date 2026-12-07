@@ -60,7 +60,8 @@ function AccountMenu({
   const sheetRef = useRef<HTMLElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
-  const fullName = user.user_metadata?.full_name as string | undefined;
+  const fullName = (user.user_metadata?.full_name ??
+    user.user_metadata?.name) as string | undefined;
   const avatarUrl =
     (user.user_metadata?.avatar_url as string | undefined) ||
     (user.user_metadata?.picture as string | undefined);

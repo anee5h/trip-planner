@@ -132,7 +132,7 @@ describe("KAI-44 / KAI-435 Settings AccountDeletionSection", () => {
     root = createRoot(host);
     mockUser.app_metadata.provider = "email";
     mockGetSession.mockResolvedValue({
-      data: { session: { access_token: "session-token" } },
+      data: { session: { access_token: "session-token", user: mockUser } },
     });
     mockRequestDeletion.mockResolvedValue({ ok: true, deleted: {} });
     onDeletedMock.mockClear();
@@ -142,6 +142,7 @@ describe("KAI-44 / KAI-435 Settings AccountDeletionSection", () => {
   afterEach(() => {
     act(() => root.unmount());
     host.remove();
+    window.history.replaceState(null, "", "/");
     vi.clearAllMocks();
   });
 
@@ -153,6 +154,32 @@ describe("KAI-44 / KAI-435 Settings AccountDeletionSection", () => {
       b.textContent?.trim(),
     );
     expect(texts).toContain("Delete account");
+  });
+
+  it("requires explicit confirmation after the email link returns", async () => {
+    window.history.replaceState(
+      null,
+      "",
+      "/settings?section=data&delete_email=1",
+    );
+    await act(async () => {
+      root.render(<AccountDeletionSection onDeleted={onDeletedMock} />);
+    });
+    expect(mockRequestDeletion).not.toHaveBeenCalled();
+
+    const typed = document.querySelector<HTMLInputElement>(
+      'input[placeholder="DELETE"]',
+    );
+    setInputValue(typed!, "DELETE");
+    const confirm = Array.from(document.querySelectorAll("button")).find(
+      (button) => button.textContent?.includes("Permanently delete my account"),
+    );
+    await act(async () => {
+      invokeClick(confirm ?? null);
+    });
+    expect(mockRequestDeletion).toHaveBeenCalledWith("session-token", {
+      reauthMode: "email_link",
+    });
   });
 
   it("OAuth: ONE destructive continuation — confirm gated by typed DELETE", async () => {

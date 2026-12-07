@@ -8,6 +8,8 @@ const authMock = vi.hoisted(() => ({
   signInWithEmail: vi.fn(),
   signUpWithEmail: vi.fn(),
   signInWithGoogle: vi.fn(),
+  signInWithLine: vi.fn(),
+  sendMagicLink: vi.fn(),
   resetPasswordForEmail: vi.fn(),
 }));
 const analyticsMock = vi.hoisted(() => ({
@@ -22,6 +24,8 @@ const analyticsMock = vi.hoisted(() => ({
 vi.mock("@/shared/hooks/useAuth", () => ({
   useAuth: () => ({
     signInWithGoogle: authMock.signInWithGoogle,
+    signInWithLine: authMock.signInWithLine,
+    sendMagicLink: authMock.sendMagicLink,
     signInWithEmail: authMock.signInWithEmail,
     signUpWithEmail: authMock.signUpWithEmail,
     resetPasswordForEmail: authMock.resetPasswordForEmail,
@@ -30,6 +34,10 @@ vi.mock("@/shared/hooks/useAuth", () => ({
 
 vi.mock("@/shared/services/analytics/RecommendationAnalyticsService", () => ({
   recommendationAnalytics: analyticsMock,
+}));
+
+vi.mock("@/shared/services/auth/lineLogin", () => ({
+  lineLoginEnabled: true,
 }));
 
 vi.mock("react-i18next", () => ({
@@ -53,7 +61,7 @@ afterEach(() => {
   vi.clearAllMocks();
 });
 
-function renderAuthModal() {
+function renderAuthModal(initialMode: "signin" | "signup" = "signin") {
   host = document.createElement("div");
   document.body.appendChild(host);
   root = createRoot(host);
@@ -61,7 +69,7 @@ function renderAuthModal() {
   act(() => {
     root!.render(
       <MemoryRouter>
-        <AuthModal isOpen onClose={onClose} />
+        <AuthModal isOpen initialMode={initialMode} onClose={onClose} />
       </MemoryRouter>,
     );
   });
@@ -81,13 +89,78 @@ function setInputValue(selector: string, value: string) {
   });
 }
 
+function selectPassword() {
+  act(() => {
+    Array.from(document.body.querySelectorAll("button"))
+      .find((button) => button.textContent === "auth.usePassword")
+      ?.click();
+  });
+}
+
 describe("AuthModal", () => {
+  it.each([
+    ["signin", false],
+    ["signup", true],
+  ] as const)(
+    "defaults to a magic link in %s and sends no password",
+    async (mode, createAccount) => {
+      authMock.sendMagicLink.mockResolvedValueOnce({ error: null });
+      const onClose = renderAuthModal(mode);
+      expect(document.querySelector('input[type="password"]')).toBeNull();
+      setInputValue('input[type="email"]', "person@example.com");
+
+      await act(async () => {
+        document
+          .querySelector<HTMLButtonElement>('button[type="submit"]')
+          ?.click();
+      });
+
+      expect(authMock.sendMagicLink).toHaveBeenCalledWith(
+        "person@example.com",
+        createAccount,
+      );
+      expect(document.querySelector('[role="status"]')?.textContent).toBe(
+        "auth.magicLinkSent",
+      );
+      expect(authMock.signInWithEmail).not.toHaveBeenCalled();
+      expect(authMock.signUpWithEmail).not.toHaveBeenCalled();
+      expect(analyticsMock.trackSignupCompleted).not.toHaveBeenCalled();
+      expect(onClose).not.toHaveBeenCalled();
+    },
+  );
+
+  it("starts LINE OAuth from signup with the pending source", async () => {
+    authMock.signInWithLine.mockResolvedValueOnce({ error: null });
+    renderAuthModal("signup");
+    const buttons = Array.from(document.querySelectorAll("button"));
+    const line = buttons.find(
+      (button) => button.textContent === "auth.continueWithLine",
+    );
+    const google = buttons.find(
+      (button) => button.textContent === "auth.continueWithGoogle",
+    );
+    expect(line?.className).toBe(google?.className);
+    expect(line?.querySelector("img")?.getAttribute("src")).toBe(
+      "/icons/line-login-artwork.png",
+    );
+    await act(async () => {
+      line?.click();
+    });
+    expect(analyticsMock.markPendingSignup).toHaveBeenCalledWith(
+      "line",
+      "auth_modal",
+    );
+    expect(authMock.signInWithLine).toHaveBeenCalledOnce();
+    expect(analyticsMock.trackSignupCompleted).not.toHaveBeenCalled();
+  });
+
   it("submits forgot-password email without sending password data", async () => {
     authMock.resetPasswordForEmail.mockResolvedValueOnce({
       data: {},
       error: null,
     });
     renderAuthModal();
+    selectPassword();
     setInputValue('input[type="email"]', "person@example.com");
 
     await act(async () => {
@@ -108,6 +181,7 @@ describe("AuthModal", () => {
 
   it("completes ordinary email login without entering recovery", async () => {
     const onClose = renderAuthModal();
+    selectPassword();
     authMock.signInWithEmail.mockResolvedValueOnce({ error: null });
 
     await act(async () => {
@@ -142,6 +216,7 @@ describe("AuthModal", () => {
       error: new Error("Database temporarily unavailable"),
     });
     renderAuthModal();
+    selectPassword();
 
     await act(async () => {
       document.body
@@ -189,6 +264,7 @@ describe("AuthModal", () => {
     );
     await act(async () => toggle?.click());
     expect(analyticsMock.trackSignupStarted).toHaveBeenCalledTimes(1);
+    selectPassword();
 
     await act(async () => {
       document.body
@@ -215,6 +291,7 @@ describe("AuthModal", () => {
       (button) => button.textContent === "actions.signUp",
     );
     act(() => toggle?.click());
+    selectPassword();
     await act(async () => {
       document.body
         .querySelector("form")

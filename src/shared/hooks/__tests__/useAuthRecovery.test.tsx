@@ -12,6 +12,7 @@ const authMock = vi.hoisted(() => ({
   getSession: vi.fn(),
   onAuthStateChange: vi.fn(),
   signInWithOAuth: vi.fn(),
+  signInWithOtp: vi.fn(),
   signInWithPassword: vi.fn(),
   signUp: vi.fn(),
   resetPasswordForEmail: vi.fn(),
@@ -94,6 +95,47 @@ afterEach(() => {
   host?.remove();
   root = undefined;
   host = undefined;
+});
+
+describe("AuthProvider sign-in methods", () => {
+  it("uses Supabase’s custom LINE provider and the Japanese app return URL", async () => {
+    const previous = window.location.pathname;
+    window.history.replaceState(null, "", "/ja/destinations");
+    authMock.signInWithOAuth.mockResolvedValueOnce({ error: null });
+    try {
+      await render();
+      await latestAuth!.signInWithLine();
+      expect(authMock.signInWithOAuth).toHaveBeenCalledWith({
+        provider: "custom:line",
+        options: { redirectTo: `${window.location.origin}/ja/` },
+      });
+    } finally {
+      window.history.replaceState(null, "", previous);
+    }
+  });
+
+  it("uses Supabase OTP without creating an account for sign-in", async () => {
+    authMock.signInWithOtp.mockResolvedValueOnce({ error: null });
+    await render();
+    await latestAuth!.sendMagicLink("person@example.com", false);
+    expect(authMock.signInWithOtp).toHaveBeenCalledWith({
+      email: "person@example.com",
+      options: {
+        shouldCreateUser: false,
+        emailRedirectTo: `${window.location.origin}/`,
+      },
+    });
+  });
+
+  it("returns Google OAuth to the allowlisted root with a trailing slash", async () => {
+    authMock.signInWithOAuth.mockResolvedValueOnce({ error: null });
+    await render();
+    await latestAuth!.signInWithGoogle();
+    expect(authMock.signInWithOAuth).toHaveBeenCalledWith({
+      provider: "google",
+      options: { redirectTo: `${window.location.origin}/` },
+    });
+  });
 });
 
 describe("AuthProvider recovery confirmation", () => {

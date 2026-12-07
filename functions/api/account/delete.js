@@ -76,13 +76,16 @@ function decodeJwtPayload(token) {
  * iat/exp), so it is converted to milliseconds before the window check;
  * the NEWEST valid entry is used rather than blindly amr[0].
  */
-function hasRecentAuthentication(accessToken) {
+function hasRecentAuthentication(accessToken, emailLinkOnly) {
   const payload = decodeJwtPayload(accessToken);
   const amr = payload?.amr;
   if (!Array.isArray(amr) || amr.length === 0) return false;
   const newestSeconds = amr.reduce((newest, entry) => {
     const ts =
-      entry && typeof entry === "object" && typeof entry.timestamp === "number"
+      entry &&
+      typeof entry === "object" &&
+      typeof entry.timestamp === "number" &&
+      (!emailLinkOnly || entry.method === "otp" || entry.method === "magiclink")
         ? entry.timestamp
         : -1;
     return ts > newest ? ts : newest;
@@ -140,7 +143,11 @@ export const onRequest = async (context) => {
     return json({ ok: false, error: "invalid_body" }, 400);
   }
   const reauthMode = body.reauthMode;
-  if (reauthMode !== "password" && reauthMode !== "otp") {
+  if (
+    reauthMode !== "password" &&
+    reauthMode !== "otp" &&
+    reauthMode !== "email_link"
+  ) {
     return json({ ok: false, error: "reauth_required" }, 401);
   }
 
@@ -248,8 +255,10 @@ export const onRequest = async (context) => {
       return json({ ok: false, error: "reauth_failed" }, 401);
     }
     targetUserId = grantUser.id;
-  } else if (!hasRecentAuthentication(accessToken)) {
-    // OTP mode: the session must carry recent authentication. A valid but
+  } else if (
+    !hasRecentAuthentication(accessToken, reauthMode === "email_link")
+  ) {
+    // The session must carry recent authentication. A valid but
     // stale/non-reauthenticated session is rejected BEFORE any DELETE.
     return json({ ok: false, error: "reauth_required" }, 401);
   }

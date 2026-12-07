@@ -2,6 +2,7 @@ import { createContext } from "react";
 import type {
   AuthError,
   AuthResponse,
+  AuthOtpResponse,
   User,
   UserResponse,
 } from "@supabase/supabase-js";
@@ -39,6 +40,10 @@ export interface AuthContextType {
   signInWithGoogle: () => Promise<OAuthResponse> | undefined;
   signInWithTwitter: () => Promise<OAuthResponse> | undefined;
   signInWithLine: () => Promise<OAuthResponse> | undefined;
+  sendMagicLink: (
+    email: string,
+    createAccount: boolean,
+  ) => Promise<AuthOtpResponse>;
   signInWithEmail: (email: string, password: string) => Promise<AuthResponse>;
   signUpWithEmail: (email: string, password: string) => Promise<AuthResponse>;
   resetPasswordForEmail: (

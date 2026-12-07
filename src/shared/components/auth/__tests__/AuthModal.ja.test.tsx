@@ -25,6 +25,10 @@ vi.mock("@/shared/hooks/useAuth", () => ({
   }),
 }));
 
+vi.mock("@/shared/services/auth/lineLogin", () => ({
+  lineLoginEnabled: true,
+}));
+
 vi.mock("react-i18next", () => ({
   useTranslation: () => ({
     t: (key: string, opts?: Record<string, any>) => {
@@ -32,6 +36,7 @@ vi.mock("react-i18next", () => ({
         "auth.signInTitle": "ログイン",
         "auth.signUpTitle": "アカウント登録",
         "auth.continueWithGoogle": "Googleでログイン",
+        "auth.continueWithLine": "LINEでログイン",
         "auth.orContinueWithEmail": "またはメールアドレスでログイン",
         "auth.emailAddress": "メールアドレス",
         "auth.password": "パスワード",
@@ -79,6 +84,7 @@ describe("AuthModal — Japanese Localization", () => {
     const text = document.body.textContent ?? "";
     expect(text).toContain("ログイン");
     expect(text).toContain("Googleでログイン");
+    expect(text).toContain("LINEでログイン");
     expect(text).toContain("またはメールアドレスでログイン");
 
     const emailInput = document.body.querySelector("input[type='email']");
@@ -102,6 +108,11 @@ describe("AuthModal — Japanese Localization", () => {
       );
     });
 
+    act(() => {
+      Array.from(document.querySelectorAll("button"))
+        .find((button) => button.textContent === "auth.usePassword")
+        ?.click();
+    });
     const form = document.body.querySelector("form");
     expect(form).not.toBeNull();
 
@@ -134,6 +145,11 @@ describe("AuthModal — Japanese Localization", () => {
       );
     });
 
+    act(() => {
+      Array.from(document.querySelectorAll("button"))
+        .find((button) => button.textContent === "auth.usePassword")
+        ?.click();
+    });
     await act(async () => {
       document.body
         .querySelector("form")

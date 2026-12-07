@@ -177,13 +177,13 @@ test.describe("KAI-259 guest header", () => {
           ? {
               path: "/ja/",
               google: "Googleで続ける",
-              signup: "アカウントを作成",
+              email: "ログインリンクをメールで送る",
               signin: "サインイン",
             }
           : {
               path: "/",
               google: "Continue with Google",
-              signup: "Create account",
+              email: "Email me a sign-in link",
               signin: "Sign In",
             };
 
@@ -202,7 +202,7 @@ test.describe("KAI-259 guest header", () => {
         for (const viewport of viewports) {
           await page.setViewportSize(viewport);
           const emailButton = modal.getByRole("button", {
-            name: mode === "signup" ? labels.signup : labels.signin,
+            name: labels.email,
             exact: true,
           });
           const buttons = [

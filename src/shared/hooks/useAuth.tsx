@@ -16,6 +16,8 @@ import {
   isPasswordRecoveryEvent,
 } from "@/shared/services/auth/passwordRecovery";
 import { AuthContext, type UserProfileUpdateData } from "./authContext";
+import { authHomeRedirect } from "@/shared/services/auth/authRedirect";
+import { LINE_AUTH_PROVIDER } from "@/shared/services/auth/lineLogin";
 export { AuthContext } from "./authContext";
 export type {
   AuthContextType,
@@ -106,13 +108,17 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       status: 503,
     }) as AuthError;
 
-  const signInWithOAuthProvider = async (provider: Provider, phase: string) => {
+  const signInWithOAuthProvider = async (
+    provider: Provider,
+    phase: string,
+    redirectTo = new URL("/", window.location.origin).href,
+  ) => {
     if (!supabase) {
       return { data: { provider, url: null }, error: unconfiguredAuthError() };
     }
     const result = await supabase.auth.signInWithOAuth({
       provider,
-      options: { redirectTo: window.location.origin },
+      options: { redirectTo },
     });
     if (result.error) reportAuthFailureIfOperational(result.error, phase);
     return result;
@@ -125,7 +131,31 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     signInWithOAuthProvider("twitter", "oauth-twitter");
 
   const signInWithLine = () =>
-    signInWithOAuthProvider("line" as Provider, "oauth-line");
+    signInWithOAuthProvider(
+      LINE_AUTH_PROVIDER,
+      "oauth-line",
+      authHomeRedirect(window.location),
+    );
+
+  const sendMagicLink = async (email: string, createAccount: boolean) => {
+    if (!supabase) {
+      return {
+        data: { user: null, session: null },
+        error: unconfiguredAuthError(),
+      };
+    }
+    const result = await supabase.auth.signInWithOtp({
+      email,
+      options: {
+        shouldCreateUser: createAccount,
+        emailRedirectTo: authHomeRedirect(window.location),
+      },
+    });
+    if (result.error) {
+      reportAuthFailureIfOperational(result.error, "magic-link");
+    }
+    return result;
+  };
 
   const signInWithEmail = async (email: string, password: string) => {
     if (!supabase) {
@@ -241,6 +271,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         signInWithGoogle,
         signInWithTwitter,
         signInWithLine,
+        sendMagicLink,
         signInWithEmail,
         signUpWithEmail,
         resetPasswordForEmail,
