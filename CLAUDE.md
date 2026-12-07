@@ -4,7 +4,18 @@ Origin-aware Japan trip planner (React + Vite, Cloudflare Pages Functions, Supab
 
 ## Commands
 
+- Node 22.14.0 (`.nvmrc`). Dev server: `npm run dev`. Build: `npm run build` (runs `tsc -b`, copies catalogue assets, generates SEO/PWA output).
+- Unit tests (Vitest): `npm run test:run`; one file: `npx vitest run path/to/file.test.ts`; one test: add `-t "name"`. Function tests sit beside the code in `functions/api/*.test.js`.
+- E2E (Playwright): `npm run test:e2e`; one spec: `npx playwright test e2e/<spec>.ts`. Lint: `npm run lint` (oxlint). i18n parity: `npm run validate:i18n`. Catalogue sync: `npm run check:catalog-ci`.
+- Many `audit:kai-*` / `check:kai-*` / `migrate:kai-*` scripts are one-off ticket tooling; run only the ones your ticket names.
 - Before a PR: `npm run verify` (`-- --quick` while iterating); paste its table in the PR. Checks, CSP parity, i18n key parity, generated-file diffs, PWA, bundle secrets, workflow safety and PR titles are enforced by CI, so they are not repeated here.
+
+## Where things live
+
+- `src/shared/services/` holds the decision logic (recommendation pipeline/scorer, `OriginAwareTransportService`, budget, seasonality, itinerary); `src/features/*` are UI surfaces that consume it. Eligibility stays separate from scoring; the origin weather forecast is display-only, never a ranking input.
+- Canonical catalogue: `src/shared/data/destinations-index.json` (+ lite and relationships); runtime/SEO copies are generated from it.
+- `functions/` are Cloudflare Pages Functions for narrow server seams (`/api/car-route` via OpenRouteService, ODPT, destination HTML, feedback, errors, QA). `OdptDirectJourneyService` is capability work, not wired into production paths.
+- Supabase (`supabase/migrations/`) is only auth plus profile/trip sync; never put recommendation logic there or add migrations unasked.
 
 ## Judgment calls (no check can catch these)
 

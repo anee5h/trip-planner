@@ -23,7 +23,7 @@ The JSON result contains `verifiedUrls`, `brokenUrls`, `inconclusiveUrls`, and p
 ## CI scope
 
 - `npm run validate-all -- --profile deterministic` runs all catalogue validators, including local image requirements/URL policy, but does not make remote image requests. These errors remain blocking.
-- `npm run validate:images:changed` is used by `PR Checks / changed-external` and by the push-only image gate in `validate.yml` (with `github.event.before` as `--base-ref`); it probes only changed destination image references when the diff can be classified and explicitly skips when no image changes are in scope. A changed URL confirmed broken is blocking; an inconclusive changed URL is reported but non-blocking.
+- `npm run validate:images:changed` is used by `PR Checks / changed-external`; it probes only changed destination image references when the diff can be classified and explicitly skips when no image changes are in scope. A changed URL confirmed broken is blocking; an inconclusive changed URL is reported but non-blocking.
 - `npm run validate:images:full` is the nightly/manual full-catalogue monitor. Confirmed broken URLs fail the job. Inconclusive-only results exit successfully so provider throttling cannot make the entire workflow red, while the step summary/artifact state clearly says verification was incomplete.
 
 No live Wikimedia or other provider response is used in unit tests; HTTP, DNS, timeout, and stream behavior are mocked.
