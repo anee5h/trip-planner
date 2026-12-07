@@ -22,7 +22,6 @@ describe("selectSteps", () => {
     const legacy = [
       "test:run",
       "tsc -b",
-      "typecheck:kai256",
       "lint",
       "format:check",
       "validate:i18n",

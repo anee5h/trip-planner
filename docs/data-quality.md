@@ -97,7 +97,7 @@ The repository has multiple checks with different scopes. They are not all run o
 
 ### Cost and editorial checks
 
-- Admission-focused audit/migration work exists under [`scripts/audit/kai-285-admission-audit.ts`](../scripts/audit/kai-285-admission-audit.ts) and the KAI-219 admission cohorts under [`scripts/`](../scripts/).
+- Admission research and governance tooling lives under [`scripts/research/`](../scripts/research/) (historical KAI-219/KAI-285 migration scripts remain in git history).
 - Runtime and authoring cost semantics share the fact validators and free-evidence rules rather than maintaining separate “free” or checked-date interpretations.
 - Editorial freshness/quality reporting exists in [`report-editorial-freshness.ts`](../scripts/report-editorial-freshness.ts) and [`report-editorial-quality.ts`](../scripts/report-editorial-quality.ts).
 
