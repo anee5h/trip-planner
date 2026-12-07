@@ -82,6 +82,7 @@ import {
   isOvernightDuration,
   type TripDuration,
 } from "@/shared/types/tripDuration";
+import { photoSubject } from "@/shared/utils/photoCredit";
 
 // Opened only on click: keep them (and what they import) out of the card chunk.
 const ItineraryPickerModal = lazy(() =>
@@ -560,7 +561,10 @@ function DestinationCard({
         <LazyImage
           src={localizedDestination.heroImage}
           fallbackRegion={destination.region}
-          alt={localizedDestination.name}
+          alt={
+            photoSubject(localizedDestination, locale) ??
+            localizedDestination.name
+          }
           responsive
           sizes={
             isSavedVariant

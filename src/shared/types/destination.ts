@@ -590,6 +590,9 @@ export interface Destination {
   region: string;
   categories: string[];
   heroImage: string;
+  /** What the hero photo shows when it is not the destination itself (an
+   *  area photo). Used as its alt text and at the start of the credit. */
+  heroImageSubject?: { en: string; ja: string };
   description: string;
   highlights: string[];
   /**

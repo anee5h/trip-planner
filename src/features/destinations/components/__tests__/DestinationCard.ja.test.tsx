@@ -106,6 +106,31 @@ describe("DestinationCard — Japanese Localization", () => {
     expect(addBtn).not.toBeNull();
   });
 
+  it("describes an area hero photo by what it shows, not as the venue", () => {
+    tripStoreState.visited = false;
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+
+    act(() => {
+      root!.render(
+        <MemoryRouter>
+          <DestinationCard
+            destination={{
+              ...dest,
+              heroImageSubject: { en: "Area street", ja: "周辺の街並み" },
+            }}
+          />
+        </MemoryRouter>,
+      );
+    });
+
+    const image = host.querySelector(
+      "[data-testid='destination-card-image'] img",
+    );
+    expect(image?.getAttribute("alt")).toBe("周辺の街並み");
+  });
+
   it.each([
     ["fushimi-inari-taisha", "神社", "博物館"],
     ["dotonbori", "街並", "博物館"],

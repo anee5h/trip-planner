@@ -14,9 +14,6 @@ export const ALLOWED_IMAGE_HOSTS = new Set([
   "commons.wikimedia.org",
   "thumb.wikimedia.org",
   "images.unsplash.com",
-  "media.istockphoto.com",
-  "museum.seiko.co.jp",
-  "mangapark.jp",
 ]);
 
 function imageProviderKey(urlStr: string): string {

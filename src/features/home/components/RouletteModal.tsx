@@ -28,6 +28,7 @@ import type { ScoredDestination } from "@/shared/services/recommendation/Recomme
 import { getValidModes } from "@/shared/services/recommendation/RecommendationScorer";
 import { getDayTripTravelDurationEvidence } from "@/shared/services/recommendation/TripDurationService";
 import { buildTokyoWardsLink } from "@/shared/services/recommendation/TokyoWardsConsolidation";
+import { photoSubject } from "@/shared/utils/photoCredit";
 
 interface RouletteModalProps {
   isOpen: boolean;
@@ -284,7 +285,9 @@ export default function RouletteModal({
                 <LazyImage
                   src={displayedCandidate.heroImage}
                   fallbackRegion={displayedCandidate.region}
-                  alt={localized.name}
+                  alt={
+                    photoSubject(displayedCandidate, locale) ?? localized.name
+                  }
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent" />

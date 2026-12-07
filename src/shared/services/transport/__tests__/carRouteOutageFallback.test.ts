@@ -17,6 +17,7 @@ import type {
   CarRouteResult,
   CarRoundTripRoute,
 } from "../CarRouteProvider";
+import { roundCarRouteOrigin } from "../carRouteOriginPrecision";
 import {
   getCarOutageFallbackEstimate,
   CAR_ROUTE_OUTAGE_FALLBACK_SOURCE,
@@ -65,14 +66,15 @@ function identityPair(
     coordinates: anchor.coordinates!,
     ...(anchor.sourceUrls ? { sourceUrls: anchor.sourceUrls } : {}),
   };
+  const roundedHome = roundCarRouteOrigin(HOME);
   const originEndpoint: CarRouteEndpoint = {
     id: "origin",
     label: "Trip origin",
     kind: "origin",
-    coordinates: HOME,
+    coordinates: roundedHome,
   };
   const base = {
-    origin: HOME,
+    origin: roundedHome,
     provider: "test-provider",
     toll: { state: "unknown", basis: "unspecified" },
     confidence: "unknown",

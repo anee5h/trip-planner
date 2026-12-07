@@ -142,7 +142,7 @@ describe("POST /api/car-route boundary", () => {
     expect(fetchMock).toHaveBeenCalledTimes(1);
   });
 
-  it("keeps exact origin coordinates distinct in cache so nearby GPS origins never collide", async () => {
+  it("rounds origins to ~1 km so the provider and cache never see the exact location", async () => {
     const fetchMock = vi.fn(
       async () =>
         new Response(
@@ -154,20 +154,33 @@ describe("POST /api/car-route boundary", () => {
     );
     vi.stubGlobal("fetch", fetchMock);
 
-    const originA = { lat: 35.514731, lng: 139.539692 };
-    const originB = { lat: 35.514742, lng: 139.539692 };
+    const sameCellA = { lat: 35.514731, lng: 139.539692 };
+    const sameCellB = { lat: 35.512, lng: 139.541 };
+    const otherCell = { lat: 35.53, lng: 139.539692 };
 
-    const resA = await onRequest(
-      makeContext({ body: { ...VALID_BODY, origin: originA } }),
+    const jsonA = await (
+      await onRequest(
+        makeContext({ body: { ...VALID_BODY, origin: sameCellA } }),
+      )
+    ).json();
+    await onRequest(
+      makeContext({ body: { ...VALID_BODY, origin: sameCellB } }),
     );
-    const resB = await onRequest(
-      makeContext({ body: { ...VALID_BODY, origin: originB } }),
-    );
+    const jsonC = await (
+      await onRequest(
+        makeContext({ body: { ...VALID_BODY, origin: otherCell } }),
+      )
+    ).json();
 
-    const jsonA = await resA.json();
-    const jsonB = await resB.json();
-    expect(jsonA.origin).toEqual(originA);
-    expect(jsonB.origin).toEqual(originB);
+    expect(jsonA.origin).toEqual({ lat: 35.51, lng: 139.54 });
+    expect(jsonC.origin).toEqual({ lat: 35.53, lng: 139.54 });
     expect(fetchMock).toHaveBeenCalledTimes(2);
+    const sentCoordinates = fetchMock.mock.calls.map(
+      ([, init]) => JSON.parse(init.body).coordinates[0],
+    );
+    expect(sentCoordinates).toEqual([
+      [139.54, 35.51],
+      [139.54, 35.53],
+    ]);
   });
 });

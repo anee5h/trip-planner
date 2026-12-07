@@ -28,6 +28,18 @@ function render(node: React.ReactNode) {
 }
 
 describe("PhotoCredit", () => {
+  it("leads with the photo's subject when it is an area photo", () => {
+    const node = render(
+      <PhotoCredit
+        credit={{ author: "Asanagi", license: "CC0" }}
+        subject="Ginza 4-chome crossing"
+      />,
+    );
+    expect(node.querySelector("[data-photo-credit]")!.textContent).toBe(
+      "Photo: Ginza 4-chome crossing · Asanagi · CC0",
+    );
+  });
+
   it("credits the author (linked to the source) and the licence (linked to its deed)", () => {
     const node = render(
       <PhotoCredit

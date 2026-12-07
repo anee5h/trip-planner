@@ -113,7 +113,7 @@ export async function fetchWeatherTabContext(
   const tabs = computeWeatherTabs(baseDate);
   const forecastMap = new Map<string, DayForecastData>();
 
-  const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=Asia%2FTokyo&forecast_days=10`;
+  const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat.toFixed(2)}&longitude=${lng.toFixed(2)}&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=Asia%2FTokyo&forecast_days=10`;
   const res = await fetch(url);
   if (!res.ok) {
     throw new Error(`Weather request failed: ${res.status}`);
