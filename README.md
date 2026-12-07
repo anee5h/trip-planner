@@ -2,7 +2,7 @@
 
 An origin-aware Japan trip planner for day trips and weekend getaways.
 
-Live app: [meguruto.app](https://meguruto.app)
+Try it at **[meguruto.app](https://meguruto.app)** — browse and plan as a guest, or sign up to save trips and sync them across devices.
 
 ![Meguruto homepage](docs/assets/meguruto-homepage.png)
 
@@ -18,28 +18,6 @@ There are plenty of lists of places to visit, and almost nothing that narrows th
 - **Recommendations:** filters by feasibility first (origin travel time, duration, transport availability), then ranks by budget fit, season, and interests.
 - **Transport and budgets:** combines curated corridor facts, OpenRouteService car routes, and bounded estimates. Unknown fares or missing data stay marked unavailable instead of defaulting to zero.
 - **Stack:** React, TypeScript, Vite, Tailwind CSS, i18next, Cloudflare Pages Functions (`/api/car-route`, ODPT, feedback, errors), and optional Supabase auth for syncing saved trips. Guest browsing works without an account.
-
-## Run locally
-
-Requires Node.js 22 and npm.
-
-```bash
-git clone https://github.com/anee5h/trip-planner.git
-cd trip-planner
-npm ci
-npm run dev
-```
-
-Guest browsing works with no credentials. For auth and trip sync, copy `.env.example` to `.env` and add your Supabase URL and anon key.
-
-Common checks:
-
-```bash
-npm run test:run        # Vitest unit/component tests
-npm run test:e2e        # Playwright (run `npx playwright install chromium` first)
-npm run build           # TypeScript, Vite, SEO, and PWA build
-npm run verify:pr       # Full PR gate
-```
 
 ## Docs
 
