@@ -3,6 +3,7 @@ import {
   useCallback,
   useContext,
   useEffect,
+  useMemo,
   useState,
 } from "react";
 import type { ReactNode } from "react";
@@ -101,6 +102,7 @@ interface TripStoreContextType {
   homeStation: string;
   savedHomeStation: string;
   homeStationCoords?: { lat: number; lng: number };
+  hasExplicitSavedOrigin: boolean;
   homeStationTransportZoneId?: TransportZoneId;
   scheduledTransitOriginProductId?: ScheduledTransitOriginProductId;
   originSource: OriginSource;
@@ -351,9 +353,11 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
 
   const {
     profileSyncStatus,
+    isRepairingOrigin,
     tripSyncStatus,
     retryProfileHydration,
     retryTripHydration,
+    persistCorrectedOrigin,
     persistSelectedOrigin,
   } = useTripSync({
     user,
@@ -379,7 +383,9 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
   });
 
   const canMutateProfile =
-    !user || profileSyncStatus === "ready" || profileSyncStatus === "saving";
+    !user ||
+    profileSyncStatus === "ready" ||
+    (profileSyncStatus === "saving" && !isRepairingOrigin);
 
   // Station selection is separately unblocked during the recoverable
   // origin_error state so the user can correct the unresolved station.
@@ -393,6 +399,8 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
     if (!user) {
       setGuestOrigin(origin);
       persistGuestOrigin(origin);
+    } else if (profileSyncStatus === "origin_error") {
+      void persistCorrectedOrigin(origin);
     } else {
       // A chosen account origin is an explicit account-setting mutation; it
       // must not wait for the generic profile debounce.
@@ -765,25 +773,44 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
     addVisitedDate(id, date);
   };
 
-  const isVisited = (id: string) => visited.includes(id);
+  const visitedSet = useMemo(() => new Set(visited), [visited]);
+  const visitedPrefecturesSet = useMemo(
+    () => new Set(visitedPrefectures),
+    [visitedPrefectures],
+  );
+  const compareSet = useMemo(() => new Set(compareList), [compareList]);
 
-  const isPrefectureVisited = (id: string) => visitedPrefectures.includes(id);
+  const isVisited = useCallback(
+    (id: string) => visitedSet.has(id),
+    [visitedSet],
+  );
 
-  const toggleCompare = (id: string) => {
-    setCompareList((prev) => {
-      if (prev.includes(id)) {
-        return prev.filter((cId) => cId !== id);
-      }
-      if (prev.length >= 3) {
-        return [...prev.slice(1), id];
-      }
-      return [...prev, id];
-    });
-  };
+  const isPrefectureVisited = useCallback(
+    (id: string) => visitedPrefecturesSet.has(id),
+    [visitedPrefecturesSet],
+  );
 
-  const isComparing = (id: string) => compareList.includes(id);
+  const toggleCompare = useCallback(
+    (id: string) => {
+      setCompareList((prev) => {
+        if (prev.includes(id)) {
+          return prev.filter((cId) => cId !== id);
+        }
+        if (prev.length >= 3) {
+          return [...prev.slice(1), id];
+        }
+        return [...prev, id];
+      });
+    },
+    [setCompareList],
+  );
 
-  const clearCompare = () => setCompareList([]);
+  const isComparing = useCallback(
+    (id: string) => compareSet.has(id),
+    [compareSet],
+  );
+
+  const clearCompare = useCallback(() => setCompareList([]), [setCompareList]);
 
   const addTrip = (
     title?: string,
@@ -870,64 +897,96 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
     );
   };
 
+  const contextValue = useMemo(
+    () => ({
+      favorites,
+      toggleFavorite,
+      isFavorite,
+      visited,
+      visitedDates,
+      toggleVisited,
+      isVisited,
+      getVisitedDates,
+      getVisitedDate,
+      getLatestVisitedDate,
+      getVisitCount,
+      addVisitedDate,
+      removeVisitedDate,
+      clearAllVisits,
+      setVisitedDate,
+      visitedPrefectures,
+      isPrefectureVisited,
+      compareList,
+      toggleCompare,
+      isComparing,
+      clearCompare,
+      homeStation: activeOrigin.location.label,
+      savedHomeStation: savedOrigin.label,
+      homeStationCoords: activeOrigin.location.coordinates,
+      hasExplicitSavedOrigin:
+        savedOrigin.source !== "default" &&
+        isValidCoordinates(savedOrigin.coordinates),
+      homeStationTransportZoneId: activeOrigin.location.transportZoneId,
+      scheduledTransitOriginProductId:
+        activeOrigin.source === "saved"
+          ? activeOrigin.location.scheduledTransitProductId
+          : undefined,
+      originSource: activeOrigin.source,
+      setOriginLocation,
+      setCurrentLocationOrigin,
+      restoreSavedOrigin,
+      lastSyncedDate,
+      setLastSyncedDate,
+      trips,
+      setTrips,
+      addTrip,
+      updateTrip,
+      deleteTrip,
+      addStopToTrip,
+      removeStopFromTrip,
+      updateTripStop,
+      reorderTripStops,
+      destinationRatings,
+      setDestinationRating,
+      getDestinationRating,
+      canMutateProfile,
+      canSelectOrigin,
+      profileSyncStatus,
+      tripSyncStatus,
+      retryProfileHydration,
+      retryTripHydration,
+    }),
+    // Only recompute provider value when underlying state or stable refs change.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [
+      favorites,
+      visited,
+      visitedDates,
+      visitedPrefectures,
+      compareList,
+      activeOrigin,
+      savedOrigin,
+      lastSyncedDate,
+      trips,
+      destinationRatings,
+      canMutateProfile,
+      canSelectOrigin,
+      profileSyncStatus,
+      tripSyncStatus,
+      isVisited,
+      isPrefectureVisited,
+      toggleCompare,
+      isComparing,
+      clearCompare,
+      setCurrentLocationOrigin,
+      restoreSavedOrigin,
+      retryProfileHydration,
+      retryTripHydration,
+    ],
+  );
+
   return (
-    <TripStoreContext.Provider
-      value={{
-        favorites,
-        toggleFavorite,
-        isFavorite,
-        visited,
-        visitedDates,
-        toggleVisited,
-        isVisited,
-        getVisitedDates,
-        getVisitedDate,
-        getLatestVisitedDate,
-        getVisitCount,
-        addVisitedDate,
-        removeVisitedDate,
-        clearAllVisits,
-        setVisitedDate,
-        visitedPrefectures,
-        isPrefectureVisited,
-        compareList,
-        toggleCompare,
-        isComparing,
-        clearCompare,
-        homeStation: activeOrigin.location.label,
-        savedHomeStation: savedOrigin.label,
-        homeStationCoords: activeOrigin.location.coordinates,
-        homeStationTransportZoneId: activeOrigin.location.transportZoneId,
-        scheduledTransitOriginProductId:
-          activeOrigin.source === "saved"
-            ? activeOrigin.location.scheduledTransitProductId
-            : undefined,
-        originSource: activeOrigin.source,
-        setOriginLocation,
-        setCurrentLocationOrigin,
-        restoreSavedOrigin,
-        lastSyncedDate,
-        setLastSyncedDate,
-        trips,
-        setTrips,
-        addTrip,
-        updateTrip,
-        deleteTrip,
-        addStopToTrip,
-        removeStopFromTrip,
-        updateTripStop,
-        reorderTripStops,
-        destinationRatings,
-        setDestinationRating,
-        getDestinationRating,
-        canMutateProfile,
-        canSelectOrigin,
-        profileSyncStatus,
-        tripSyncStatus,
-        retryProfileHydration,
-        retryTripHydration,
-      }}
-    >
+    <TripStoreContext.Provider value={contextValue}>
       {children}
     </TripStoreContext.Provider>
   );

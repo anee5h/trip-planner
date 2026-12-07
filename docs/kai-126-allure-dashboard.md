@@ -145,7 +145,7 @@ Pages binding name stays `E2E_REPORT` regardless of the bucket name.
 1. Create the R2 bucket `meguruto-e2e-report` (no public access); set
    `E2E_REPORT_R2_BUCKET` repo variable (default matches).
 2. Add `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID` GitHub secrets.
-3. Create the Cloudflare Access application for `/e2e` + `/qa`; set the Pages env vars + R2 binding.
+3. Create the Cloudflare Access application covering `/e2e`, `/e2e/*`, `/qa`, `/qa/*`, `/ja/qa`, `/ja/qa/*`, `/editorial`, `/editorial/*`, `/ja/editorial`, and `/ja/editorial/*` (all verified against the same `CF_ACCESS_AUD`); set the Pages env vars + R2 binding.
 4. Let the first publish run; it stages + scans but does not upload. Inspect a
    representative report, then set `ALLURE_PUBLISH_READY=1`.
 5. Verify: incognito `/e2e` → Access login; `curl -I /e2e` → 401 unauth.

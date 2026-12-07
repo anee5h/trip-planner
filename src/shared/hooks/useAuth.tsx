@@ -5,7 +5,10 @@ import { supabase } from "@/lib/supabase";
 import { executeClearProfile } from "./clearProfileOrchestration";
 import type { ClearProfileResult } from "./clearProfileResult";
 import { reportAuthFailureIfOperational } from "@/shared/utils/errorReporter";
-import { executePendingAccountDeletionIfRequested } from "@/shared/utils/pendingAccountDeletion";
+import {
+  clearAccountDeletionPending,
+  executePendingAccountDeletionIfRequested,
+} from "@/shared/utils/pendingAccountDeletion";
 import { recommendationAnalytics } from "@/shared/services/analytics/RecommendationAnalyticsService";
 import { discardPendingPersistenceIntent } from "@/shared/services/auth/PendingPersistenceIntent";
 import {
@@ -35,13 +38,18 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     // OAuth providers return cancellation/failure in the URL. Discard a
     // pending signup intent before any auth event can mistake a later login
     // for a completed registration.
+    let isDeleteReauthCallback = false;
     if (typeof window !== "undefined") {
+      const searchParams = new URLSearchParams(window.location.search);
       const authError =
-        new URLSearchParams(window.location.search).get("error") ||
+        searchParams.get("error") ||
         new URLSearchParams(window.location.hash.slice(1)).get("error");
       if (authError) {
         recommendationAnalytics.trackPendingSignupError("oauth_callback");
         discardPendingPersistenceIntent();
+        clearAccountDeletionPending();
+      } else if (searchParams.get("delete_reauth") === "1") {
+        isDeleteReauthCallback = true;
       }
     }
 
@@ -52,7 +60,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       setUser(session?.user ?? null);
       setLoading(false);
       if (session?.access_token && !passwordRecovery) {
-        void executePendingAccountDeletionIfRequested();
+        if (isDeleteReauthCallback) {
+          void executePendingAccountDeletionIfRequested();
+        }
         recommendationAnalytics.trackPendingSignupCompletion();
       }
     };
@@ -90,38 +100,62 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     return () => subscription.unsubscribe();
   }, []);
 
-  const signInWithGoogle = () =>
-    supabase?.auth.signInWithOAuth({
-      provider: "google",
+  const unconfiguredAuthError = (): AuthError =>
+    Object.assign(new Error("Authentication service is not configured"), {
+      name: "AuthError",
+      status: 503,
+    }) as AuthError;
+
+  const signInWithOAuthProvider = async (provider: Provider, phase: string) => {
+    if (!supabase) {
+      return { data: { provider, url: null }, error: unconfiguredAuthError() };
+    }
+    const result = await supabase.auth.signInWithOAuth({
+      provider,
       options: { redirectTo: window.location.origin },
     });
+    if (result.error) reportAuthFailureIfOperational(result.error, phase);
+    return result;
+  };
+
+  const signInWithGoogle = () =>
+    signInWithOAuthProvider("google", "oauth-google");
 
   const signInWithTwitter = () =>
-    supabase?.auth.signInWithOAuth({
-      provider: "twitter",
-      options: { redirectTo: window.location.origin },
-    });
+    signInWithOAuthProvider("twitter", "oauth-twitter");
 
   const signInWithLine = () =>
-    supabase?.auth.signInWithOAuth({
-      provider: "line" as Provider,
-      options: { redirectTo: window.location.origin },
-    });
+    signInWithOAuthProvider("line" as Provider, "oauth-line");
 
   const signInWithEmail = async (email: string, password: string) => {
-    const result = await supabase!.auth.signInWithPassword({ email, password });
+    if (!supabase) {
+      return {
+        data: { user: null, session: null },
+        error: unconfiguredAuthError(),
+      };
+    }
+    const result = await supabase.auth.signInWithPassword({ email, password });
     if (result.error) reportAuthFailureIfOperational(result.error, "sign-in");
     return result;
   };
 
   const signUpWithEmail = async (email: string, password: string) => {
-    const result = await supabase!.auth.signUp({ email, password });
+    if (!supabase) {
+      return {
+        data: { user: null, session: null },
+        error: unconfiguredAuthError(),
+      };
+    }
+    const result = await supabase.auth.signUp({ email, password });
     if (result.error) reportAuthFailureIfOperational(result.error, "sign-up");
     return result;
   };
 
   const resetPasswordForEmail = async (email: string) => {
-    const result = await supabase!.auth.resetPasswordForEmail(email, {
+    if (!supabase) {
+      return { data: null, error: unconfiguredAuthError() };
+    }
+    const result = await supabase.auth.resetPasswordForEmail(email, {
       redirectTo: getPasswordRecoveryRedirectUrl(window.location),
     });
     if (result.error) {
@@ -131,7 +165,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   };
 
   const updatePassword = async (password: string) => {
-    const result = await supabase!.auth.updateUser({ password });
+    if (!supabase) {
+      return { data: { user: null }, error: unconfiguredAuthError() };
+    }
+    const result = await supabase.auth.updateUser({ password });
     if (result.error) {
       reportAuthFailureIfOperational(result.error, "update-password");
     }
@@ -160,7 +197,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     });
 
   const updateUserProfile = async (data: UserProfileUpdateData) => {
-    const result = await supabase!.auth.updateUser({ data });
+    if (!supabase) {
+      return { data: { user: null }, error: unconfiguredAuthError() };
+    }
+    const result = await supabase.auth.updateUser({ data });
     if (result.error) {
       reportAuthFailureIfOperational(result.error, "update-profile");
     }

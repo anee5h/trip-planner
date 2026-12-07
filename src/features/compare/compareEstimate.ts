@@ -4,6 +4,7 @@ import type { Destination } from "@/shared/types/destination";
 import type { TripContext } from "@/shared/context/TripContext";
 import { resolveChildCount } from "@/shared/utils/tripComposition";
 import { resolveEstimateVisitDate } from "@/shared/services/budget/estimateVisitDate";
+import { travelDateToDate } from "@/shared/utils/travelDate";
 
 /**
  * Compare's only estimate adapter. An explicit trip uses the same
@@ -21,6 +22,9 @@ export function resolveCompareEstimate(
       tripContext.travelDate ?? undefined,
       tripContext.duration,
     );
+    const ferryTemporal = tripContext.travelDate
+      ? { travelDate: travelDateToDate(tripContext.travelDate) }
+      : undefined;
     const resolved = resolveExploreBudgetEstimate(destination, {
       originCoords: tripContext.origin?.coordinates,
       originZoneId: tripContext.origin?.transportZoneId,
@@ -29,6 +33,7 @@ export function resolveCompareEstimate(
       partySize: tripContext.partySize,
       duration: tripContext.duration,
       visitDate,
+      ferryTemporal,
       childCount,
       // A finite cap remains context for affordability; it must not filter
       // away the user's explicitly selected mode before it is displayed.
@@ -41,6 +46,7 @@ export function resolveCompareEstimate(
       duration: tripContext.duration,
       partySize: tripContext.partySize,
       visitDate,
+      ferryTemporal,
       childCount,
       homeCoords: tripContext.origin?.coordinates,
       includeOriginTravel: Boolean(tripContext.origin?.coordinates),

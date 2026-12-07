@@ -22,6 +22,9 @@ import { useTranslation } from "react-i18next";
 import { SearchableDestinationPicker } from "@/shared/components/ui/SearchableDestinationPicker";
 import packageJson from "@/../package.json";
 import AnalyticsConsentSetting from "./components/AnalyticsConsentSetting";
+import AccountDeletionSection from "./components/AccountDeletionSection";
+import { takeAccountDeletionResult } from "@/shared/utils/pendingAccountDeletion";
+import type { AccountDeletionResult } from "@/shared/utils/accountDeletion";
 
 type SettingsSection = "account" | "travel" | "appearance" | "data";
 
@@ -68,8 +71,16 @@ export default function Settings() {
   const sectionParam = parseSettingsSection(searchParams.get("section"));
   const returnParam = searchParams.get("return");
 
+  const [pendingDeletionResult] = useState<Extract<
+    AccountDeletionResult,
+    { ok: false }
+  > | null>(() => {
+    const res = takeAccountDeletionResult();
+    return res && !res.ok ? res : null;
+  });
+
   const [activeSection, setActiveSection] = useState<SettingsSection>(
-    sectionParam ?? "travel",
+    pendingDeletionResult ? "data" : sectionParam ?? "travel",
   );
   const [loading, setLoading] = useState(false);
   const [saveSuccess, setSaveSuccess] = useState(false);
@@ -679,37 +690,7 @@ export default function Settings() {
               </div>
             )}
 
-            {/* ── Data ── */}
-            {activeSection === "data" && (
-              <div className="space-y-6">
-                <div>
-                  <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-                    {t("ui.dataExport")}
-                  </h3>
-                  <p className="text-xs text-slate-500 dark:text-slate-300">
-                    {t("settings.dataHelp")}
-                  </p>
-                </div>
-
-                <div className="space-y-3">
-                  <AnalyticsConsentSetting />
-                  <p className="text-xs text-slate-500 dark:text-slate-300">
-                    {t("settings.dataDescription")}
-                  </p>
-                  <Button
-                    type="button"
-                    variant="outline"
-                    onClick={handleExportData}
-                    className="rounded-xl text-xs font-bold flex items-center gap-2"
-                  >
-                    <Download className="w-3.5 h-3.5" />{" "}
-                    {t("settings.exportButton")}
-                  </Button>
-                </div>
-              </div>
-            )}
-
-            {/* Save — hidden for appearance (immediate) and data (export-only) */}
+            {/* Save — hidden for appearance (immediate) and data (outside form) */}
             {activeSection !== "data" && activeSection !== "appearance" && (
               <div className="border-t border-slate-100 dark:border-slate-800 pt-4 flex justify-end">
                 <Button
@@ -723,6 +704,42 @@ export default function Settings() {
               </div>
             )}
           </form>
+
+          {/* ── Data (rendered outside settings <form> so Enter inside deletion
+               confirmation never submits unrelated travel/account settings) ── */}
+          {activeSection === "data" && (
+            <div className="space-y-6">
+              <div>
+                <h3 className="text-lg font-bold text-slate-900 dark:text-white">
+                  {t("ui.dataExport")}
+                </h3>
+                <p className="text-xs text-slate-500 dark:text-slate-300">
+                  {t("settings.dataHelp")}
+                </p>
+              </div>
+
+              <div className="space-y-3">
+                <AnalyticsConsentSetting />
+                <p className="text-xs text-slate-500 dark:text-slate-300">
+                  {t("settings.dataDescription")}
+                </p>
+                <Button
+                  type="button"
+                  variant="outline"
+                  onClick={handleExportData}
+                  className="rounded-xl text-xs font-bold flex items-center gap-2"
+                >
+                  <Download className="w-3.5 h-3.5" />{" "}
+                  {t("settings.exportButton")}
+                </Button>
+              </div>
+
+              <AccountDeletionSection
+                initialPendingResult={pendingDeletionResult}
+                onDeleted={() => navigate("/", { replace: true })}
+              />
+            </div>
+          )}
         </div>
       </div>
     </div>

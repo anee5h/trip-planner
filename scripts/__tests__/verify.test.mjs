@@ -39,6 +39,10 @@ describe("selectSteps", () => {
     expect(full.filter((n) => legacy.includes(n))).toEqual(legacy);
     expect(full).toContain("check:unknown-not-zero");
     expect(full).toContain("check:workflow-safety");
+    expect(full).toContain("typecheck:slack-worker");
+    expect(full).toContain("check:bundle-budget");
+    expect(full).toContain("check:bundle-secrets");
+    expect(full).toContain("check:pwa");
   });
 
   it("quick runs static checks plus only tests related to changed source files", () => {

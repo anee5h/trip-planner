@@ -128,6 +128,7 @@ export function useTripRecommendations({
       // destination-coordinate forecasts exist this carries just the user's
       // weather preference, so origin conditions cannot score destinations.
       destinationWeather: { preferred: preferredWeather },
+      userRatings: destinationRatings,
       visitedIds,
       homeStationCoords,
       originZoneId: homeStationTransportZoneId,

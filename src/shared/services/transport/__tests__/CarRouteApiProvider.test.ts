@@ -2,8 +2,11 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import type { CarRouteRequest } from "../CarRouteProvider";
 import {
   CarRouteApiProvider,
+  CAR_ROUTE_CACHE_MAX_ENTRIES,
+  CAR_ROUTE_CACHE_TTL_MS,
   CAR_ROUTE_TARGET_LABEL_MAX_LENGTH,
   clearCarRouteApiCache,
+  peekCachedCarRoundTrip,
 } from "../CarRouteApiProvider";
 
 const origin = {
@@ -252,5 +255,179 @@ describe("CarRouteApiProvider", () => {
       errorCode: "network_error",
       provider: "car-route-api",
     });
+  });
+
+  it("maps AbortError to timeout errorCode", async () => {
+    const fetchMock = fetchMockFor(async () => {
+      const err = new Error("aborted");
+      err.name = "AbortError";
+      throw err;
+    });
+    const provider = new CarRouteApiProvider({ fetchImpl: fetchMock });
+    const result = await provider.route(request());
+    expect(result).toMatchObject({
+      availability: "error",
+      errorCode: "timeout",
+    });
+  });
+
+  it("maps non-JSON and HTTP 500 responses to canonical error codes", async () => {
+    const nonJsonProvider = new CarRouteApiProvider({
+      fetchImpl: fetchMockFor(
+        async () => new Response("<html>bad gateway</html>", { status: 502 }),
+      ),
+    });
+    expect(await nonJsonProvider.route(request())).toMatchObject({
+      availability: "error",
+      errorCode: "invalid_provider_response",
+    });
+
+    const http500Provider = new CarRouteApiProvider({
+      fetchImpl: fetchMockFor(
+        async () => new Response(JSON.stringify({}), { status: 500 }),
+      ),
+    });
+    expect(await http500Provider.route(request())).toMatchObject({
+      availability: "error",
+      errorCode: "provider_http_500",
+    });
+  });
+
+  it("rejects implausible sanity-failing routes and refuses to cache them", async () => {
+    const fetchMock = fetchMockFor(
+      async () =>
+        new Response(
+          JSON.stringify(canonicalBody({ distanceKm: 1, durationMinutes: 10 })),
+          { status: 200 },
+        ),
+    );
+    const provider = new CarRouteApiProvider({ fetchImpl: fetchMock });
+    const first = await provider.route(request());
+    expect(first.availability).toBe("error");
+    expect(first.errorCode).toBe("route_distance_below_straight_line");
+
+    await provider.route(request());
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+  });
+
+  it("expires cached entries after TTL and evicts the oldest entry at capacity", async () => {
+    vi.useFakeTimers();
+    try {
+      const fetchMock = fetchMockFor(
+        async () =>
+          new Response(JSON.stringify(canonicalBody()), { status: 200 }),
+      );
+      const provider = new CarRouteApiProvider({ fetchImpl: fetchMock });
+      await provider.route(request());
+      vi.advanceTimersByTime(CAR_ROUTE_CACHE_TTL_MS + 1);
+      await provider.route(request());
+      expect(fetchMock).toHaveBeenCalledTimes(2);
+
+      clearCarRouteApiCache();
+      fetchMock.mockClear();
+
+      for (let i = 0; i <= CAR_ROUTE_CACHE_MAX_ENTRIES; i += 1) {
+        const dynAnchor = {
+          ...anchor,
+          id: `anchor-${i}`,
+          accessAnchorId: `anchor-${i}`,
+        };
+        await provider.route(request({ destination: dynAnchor }));
+      }
+      expect(fetchMock).toHaveBeenCalledTimes(CAR_ROUTE_CACHE_MAX_ENTRIES + 1);
+
+      // Oldest entry (anchor-0) was evicted; newest entry is still cached.
+      await provider.route(
+        request({
+          destination: {
+            ...anchor,
+            id: `anchor-${CAR_ROUTE_CACHE_MAX_ENTRIES}`,
+            accessAnchorId: `anchor-${CAR_ROUTE_CACHE_MAX_ENTRIES}`,
+          },
+        }),
+      );
+      expect(fetchMock).toHaveBeenCalledTimes(CAR_ROUTE_CACHE_MAX_ENTRIES + 1);
+
+      await provider.route(
+        request({
+          destination: {
+            ...anchor,
+            id: "anchor-0",
+            accessAnchorId: "anchor-0",
+          },
+        }),
+      );
+      expect(fetchMock).toHaveBeenCalledTimes(CAR_ROUTE_CACHE_MAX_ENTRIES + 2);
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
+  it("peekCachedCarRoundTrip matches canonical outbound + reversed return legs and respects TTL", async () => {
+    vi.useFakeTimers();
+    try {
+      const fetchMock = fetchMockFor(async (_url, init) => {
+        const body = JSON.parse(init?.body as string);
+        if (body.direction === "return") {
+          return new Response(
+            JSON.stringify(
+              canonicalBody({
+                direction: "return",
+                origin: anchor.coordinates,
+                originEndpoint: {
+                  id: anchor.id,
+                  label: anchor.label,
+                  kind: "documented_endpoint",
+                  coordinates: anchor.coordinates,
+                },
+                destination: {
+                  id: "origin",
+                  label: "Trip origin",
+                  kind: "origin",
+                  coordinates: origin.coordinates,
+                },
+              }),
+            ),
+            { status: 200 },
+          );
+        }
+        return new Response(JSON.stringify(canonicalBody()), { status: 200 });
+      });
+      const provider = new CarRouteApiProvider({ fetchImpl: fetchMock });
+
+      // Canonical round-trip: outbound (home -> anchor) + return (anchor -> home)
+      await provider.route(
+        request({ origin, destination: anchor, direction: "outbound" }),
+      );
+      await provider.route(
+        request({ origin: anchor, destination: origin, direction: "return" }),
+      );
+
+      const hit = peekCachedCarRoundTrip(
+        { id: "karuizawa" },
+        origin.coordinates,
+        [anchor.id],
+      );
+      expect(hit).toBeDefined();
+      expect(hit?.outbound.direction).toBe("outbound");
+      expect(hit?.returnRoute.direction).toBe("return");
+
+      // Different destination/anchor does not hit
+      expect(
+        peekCachedCarRoundTrip({ id: "hakone" }, origin.coordinates, [
+          otherAnchor.id,
+        ]),
+      ).toBeUndefined();
+
+      // Expired cache does not hit
+      vi.advanceTimersByTime(CAR_ROUTE_CACHE_TTL_MS + 1);
+      expect(
+        peekCachedCarRoundTrip({ id: "karuizawa" }, origin.coordinates, [
+          anchor.id,
+        ]),
+      ).toBeUndefined();
+    } finally {
+      vi.useRealTimers();
+    }
   });
 });
