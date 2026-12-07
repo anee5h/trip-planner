@@ -82,4 +82,48 @@ describe("car-route client/server contract", () => {
       [139.54, 35.51],
     ]);
   });
+
+  it("accepts a short route when both origin and target snap toward each other", async () => {
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async () => {
+        // Endpoints ~2.22 km apart; 1.05 km route is valid when origin snaps
+        // up to 1,000 m and target snaps up to 350 m toward each other.
+        return new Response(
+          JSON.stringify({
+            routes: [{ summary: { distance: 1050, duration: 180 } }],
+          }),
+          { status: 200, headers: { "Content-Type": "application/json" } },
+        );
+      }),
+    );
+    const provider = new CarRouteApiProvider({
+      fetchImpl: (_url, init) =>
+        onRequest({
+          request: new Request("https://meguruto.app/api/car-route", {
+            ...init,
+            headers: { ...init.headers, "CF-Connecting-IP": "203.0.113.8" },
+          }),
+          env: { OPENROUTESERVICE_API_KEY: "fixture-key" },
+        }),
+    });
+    const baseDestination = destinations.find(
+      (d) => getRoutableCarAccessAnchors(d).length > 0,
+    );
+    const anchor = getRoutableCarAccessAnchors(baseDestination)[0];
+    // Place origin ~2.22 km (0.02 deg latitude) south of the anchor.
+    const origin = {
+      lat: anchor.coordinates.lat - 0.02,
+      lng: anchor.coordinates.lng,
+    };
+
+    const route = await getCarRoundTripRouteAsync(
+      provider,
+      baseDestination,
+      origin,
+    );
+
+    expect(route.outbound.availability).toBe("available");
+    expect(route.returnRoute.availability).toBe("available");
+  });
 });

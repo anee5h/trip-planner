@@ -10,7 +10,7 @@ import {
 import type { Destination } from "@/shared/types/destination";
 import { getDistanceKm } from "./TransportEstimator";
 import {
-  CAR_ROUTE_ORIGIN_SNAP_RADIUS_M,
+  CAR_ROUTE_SNAP_SLACK_KM,
   roundCarRouteOrigin,
 } from "./carRouteOriginPrecision";
 
@@ -176,9 +176,8 @@ export function carRouteSanityError(
     request.destination.coordinates.lat,
     request.destination.coordinates.lng,
   );
-  // ORS may snap the rounded origin up to the snap radius toward the target.
-  const slackKm = 0.01 + CAR_ROUTE_ORIGIN_SNAP_RADIUS_M / 1000;
-  if (distanceKm + slackKm < straightLineKm) {
+  // ORS may snap both endpoints toward each other up to their snap radii.
+  if (distanceKm + CAR_ROUTE_SNAP_SLACK_KM < straightLineKm) {
     return "route_distance_below_straight_line";
   }
   const averageSpeedKmH = distanceKm / (durationMinutes / 60);

@@ -180,7 +180,9 @@ describe("KAI-278 provider-backed car handoff uses the route/access anchor", () 
 
     const url = new URL(handoff!.href);
     expect(url.searchParams.get("travelmode")).toBe("driving");
+    expect(url.searchParams.get("origin")).toBe("35.6812,139.7671");
     expect(url.searchParams.get("destination")).toBe("36.357333,138.633287");
+    expect(handoff!.origin).toEqual(TOKYO);
   });
 
   it("the Detail journey seam preserves the access-anchor endpoint through to the handoff", () => {

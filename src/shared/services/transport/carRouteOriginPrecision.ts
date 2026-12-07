@@ -5,8 +5,16 @@
 export const CAR_ROUTE_ORIGIN_DECIMALS = 2;
 
 /** A rounded origin is up to ~0.7 km from the real one and may sit off-road,
- *  so ORS may snap it this far. Distance sanity checks allow the same slack. */
+ *  so ORS may snap it this far. */
 export const CAR_ROUTE_ORIGIN_SNAP_RADIUS_M = 1000;
+
+/** ORS may also snap the venue target up to its default radius. */
+export const CAR_ROUTE_TARGET_SNAP_RADIUS_M = 350;
+
+/** Combined straight-line slack when both endpoints snap toward each other. */
+export const CAR_ROUTE_SNAP_SLACK_KM =
+  0.01 +
+  (CAR_ROUTE_ORIGIN_SNAP_RADIUS_M + CAR_ROUTE_TARGET_SNAP_RADIUS_M) / 1000;
 
 export function roundCarRouteOrigin(coordinates: {
   lat: number;

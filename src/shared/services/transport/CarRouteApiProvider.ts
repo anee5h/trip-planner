@@ -33,6 +33,36 @@ interface CacheEntry {
 
 const routeCache = new Map<string, CacheEntry>();
 
+function normalizeUserEndpoint(request: CarRouteRequest): CarRouteRequest {
+  if (request.direction === "return") {
+    const userIsOrigin =
+      request.origin.kind === "origin" && request.destination.kind !== "origin";
+    if (userIsOrigin) {
+      return {
+        ...request,
+        origin: {
+          ...request.origin,
+          coordinates: roundCarRouteOrigin(request.origin.coordinates),
+        },
+      };
+    }
+    return {
+      ...request,
+      destination: {
+        ...request.destination,
+        coordinates: roundCarRouteOrigin(request.destination.coordinates),
+      },
+    };
+  }
+  return {
+    ...request,
+    origin: {
+      ...request.origin,
+      coordinates: roundCarRouteOrigin(request.origin.coordinates),
+    },
+  };
+}
+
 function cacheKey(request: CarRouteRequest): string {
   return [
     request.origin.coordinates.lat,
@@ -214,14 +244,15 @@ export class CarRouteApiProvider implements AsyncCarRouteProvider {
   }
 
   async route(request: CarRouteRequest): Promise<CarRouteResult> {
-    const key = cacheKey(request);
+    const normalized = normalizeUserEndpoint(request);
+    const key = cacheKey(normalized);
     const cached = routeCache.get(key);
     if (cached && Date.now() - cached.cachedAt <= CAR_ROUTE_CACHE_TTL_MS) {
       return cached.result;
     }
 
     evictExpired();
-    const result = await this.fetchRoute(request);
+    const result = await this.fetchRoute(normalized);
 
     // Only provider-backed success is cached. Error results (quota,
     // network, timeout, 5xx) are never cached so an ORS outage recovers

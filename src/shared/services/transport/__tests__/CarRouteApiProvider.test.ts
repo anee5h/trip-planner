@@ -95,7 +95,7 @@ describe("CarRouteApiProvider", () => {
     const call = fetchMock.mock.calls[0];
     expect(call[0]).toBe("/api/car-route");
     expect(JSON.parse(call[1]?.body as string)).toEqual({
-      origin: { lat: 35.6812, lng: 139.7671 },
+      origin: roundCarRouteOrigin(origin.coordinates),
       target: {
         lat: 36.357333,
         lng: 138.633287,
@@ -149,7 +149,7 @@ describe("CarRouteApiProvider", () => {
 
     const body = JSON.parse(fetchMock.mock.calls[0][1]?.body as string);
     expect(body).toMatchObject({
-      origin: origin.coordinates,
+      origin: roundCarRouteOrigin(origin.coordinates),
       target: {
         lat: anchor.coordinates.lat,
         lng: anchor.coordinates.lng,
@@ -456,5 +456,83 @@ describe("CarRouteApiProvider", () => {
     } finally {
       vi.useRealTimers();
     }
+  });
+
+  it("normalizes unrounded direct route() calls so same-cell requests and peekCachedCarRoundTrip share cache", async () => {
+    const roundedCoords = roundCarRouteOrigin(origin.coordinates);
+    const fetchMock = fetchMockFor(async (_url, init) => {
+      const body = JSON.parse(init?.body as string);
+      if (body.direction === "return") {
+        return new Response(
+          JSON.stringify(
+            canonicalBody({
+              direction: "return",
+              origin: anchor.coordinates,
+              originEndpoint: {
+                id: anchor.id,
+                label: anchor.label,
+                kind: "documented_endpoint",
+                coordinates: anchor.coordinates,
+              },
+              destination: {
+                id: "origin",
+                label: "Trip origin",
+                kind: "origin",
+                coordinates: roundedCoords,
+              },
+            }),
+          ),
+          { status: 200 },
+        );
+      }
+      return new Response(
+        JSON.stringify(
+          canonicalBody({
+            origin: roundedCoords,
+            originEndpoint: {
+              id: "origin",
+              label: "Trip origin",
+              kind: "origin",
+              coordinates: roundedCoords,
+            },
+          }),
+        ),
+        { status: 200 },
+      );
+    });
+    const provider = new CarRouteApiProvider({ fetchImpl: fetchMock });
+
+    // Direct calls with unrounded origin
+    await provider.route(
+      request({ origin, destination: anchor, direction: "outbound" }),
+    );
+    await provider.route(
+      request({ origin: anchor, destination: origin, direction: "return" }),
+    );
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+
+    // A second unrounded origin in the same ~1 km cell hits the cache
+    const sameCellOrigin = {
+      ...origin,
+      coordinates: { lat: 35.684, lng: 139.766 },
+    };
+    await provider.route(
+      request({
+        origin: sameCellOrigin,
+        destination: anchor,
+        direction: "outbound",
+      }),
+    );
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+
+    // And peekCachedCarRoundTrip finds the pair cached by direct calls
+    const hit = peekCachedCarRoundTrip(
+      { id: "karuizawa" },
+      origin.coordinates,
+      [anchor.id],
+    );
+    expect(hit).toBeDefined();
+    expect(hit?.outbound.direction).toBe("outbound");
+    expect(hit?.returnRoute.direction).toBe("return");
   });
 });

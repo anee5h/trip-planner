@@ -9,6 +9,8 @@
  */
 import {
   CAR_ROUTE_ORIGIN_SNAP_RADIUS_M,
+  CAR_ROUTE_SNAP_SLACK_KM,
+  CAR_ROUTE_TARGET_SNAP_RADIUS_M,
   roundCarRouteOrigin,
 } from "../../src/shared/services/transport/carRouteOriginPrecision.js";
 
@@ -48,8 +50,6 @@ function toLatLng(value) {
   return { lat: value.lat, lng: value.lng };
 }
 
-const TARGET_SNAP_RADIUS_M = 350;
-
 function straightLineDistanceKm(from, to) {
   const R = 6371;
   const dLat = ((to.lat - from.lat) * Math.PI) / 180;
@@ -71,9 +71,8 @@ function routeSanityError(summary, from, to) {
   }
   const distanceKm = summary.distance / 1000;
   const durationMinutes = summary.duration / 60;
-  // ORS may snap the rounded origin up to the snap radius toward the target.
-  const slackKm = 0.01 + CAR_ROUTE_ORIGIN_SNAP_RADIUS_M / 1000;
-  if (distanceKm + slackKm < straightLineDistanceKm(from, to)) {
+  // ORS may snap both endpoints toward each other up to their snap radii.
+  if (distanceKm + CAR_ROUTE_SNAP_SLACK_KM < straightLineDistanceKm(from, to)) {
     return "route_distance_below_straight_line";
   }
   const averageSpeedKmH = distanceKm / (durationMinutes / 60);
@@ -278,8 +277,8 @@ export async function routeCar(
           [to.lng, to.lat],
         ],
         radiuses: outbound
-          ? [CAR_ROUTE_ORIGIN_SNAP_RADIUS_M, TARGET_SNAP_RADIUS_M]
-          : [TARGET_SNAP_RADIUS_M, CAR_ROUTE_ORIGIN_SNAP_RADIUS_M],
+          ? [CAR_ROUTE_ORIGIN_SNAP_RADIUS_M, CAR_ROUTE_TARGET_SNAP_RADIUS_M]
+          : [CAR_ROUTE_TARGET_SNAP_RADIUS_M, CAR_ROUTE_ORIGIN_SNAP_RADIUS_M],
         instructions: false,
       }),
       signal: controller.signal,
