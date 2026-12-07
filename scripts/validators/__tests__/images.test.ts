@@ -70,6 +70,9 @@ describe("image validator SSRF guards", () => {
     expect(ALLOWED_IMAGE_HOSTS.has("commons.wikimedia.org")).toBe(true);
     expect(ALLOWED_IMAGE_HOSTS.has("thumb.wikimedia.org")).toBe(true);
     expect(ALLOWED_IMAGE_HOSTS.has("images.unsplash.com")).toBe(true);
+    expect(ALLOWED_IMAGE_HOSTS.has("media.istockphoto.com")).toBe(false);
+    expect(ALLOWED_IMAGE_HOSTS.has("museum.seiko.co.jp")).toBe(false);
+    expect(ALLOWED_IMAGE_HOSTS.has("mangapark.jp")).toBe(false);
     expect(ALLOWED_IMAGE_HOSTS.has("localhost")).toBe(false);
     expect(ALLOWED_IMAGE_HOSTS.has("169.254.169.254")).toBe(false);
     expect(ALLOWED_IMAGE_HOSTS.has("example.com")).toBe(false);

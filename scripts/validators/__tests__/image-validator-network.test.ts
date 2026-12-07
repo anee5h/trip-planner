@@ -1,5 +1,14 @@
 import { EventEmitter } from "node:events";
-import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import {
+  afterAll,
+  afterEach,
+  beforeAll,
+  beforeEach,
+  describe,
+  expect,
+  it,
+  vi,
+} from "vitest";
 import type { ValidationContext } from "../types";
 
 const { mockLookup, mockGet } = vi.hoisted(() => ({
@@ -10,7 +19,18 @@ const { mockLookup, mockGet } = vi.hoisted(() => ({
 vi.mock("dns", () => ({ default: { lookup: mockLookup } }));
 vi.mock("https", () => ({ default: { get: mockGet } }));
 
-import { imagesValidator } from "../images";
+import { ALLOWED_IMAGE_HOSTS, imagesValidator } from "../images";
+
+// Scheduling tests need more independent providers than the catalogue allows.
+const TEST_PROVIDER_HOSTS = [
+  "provider-a.test",
+  "provider-b.test",
+  "provider-c.test",
+];
+beforeAll(() => TEST_PROVIDER_HOSTS.forEach((h) => ALLOWED_IMAGE_HOSTS.add(h)));
+afterAll(() =>
+  TEST_PROVIDER_HOSTS.forEach((h) => ALLOWED_IMAGE_HOSTS.delete(h)),
+);
 
 function makeContext(
   images: Array<{ id: string; url: string }> = [
@@ -320,12 +340,12 @@ describe("image validator transient network recovery", () => {
           url: "https://images.unsplash.com/late.jpg",
         },
         {
-          id: "late-dns-istock",
-          url: "https://media.istockphoto.com/late.jpg",
+          id: "late-dns-provider-a",
+          url: "https://provider-a.test/late.jpg",
         },
         {
           id: "after-dns-saturation",
-          url: "https://museum.seiko.co.jp/after-saturation.jpg",
+          url: "https://provider-b.test/after-saturation.jpg",
         },
       ]),
     );
@@ -460,10 +480,10 @@ describe("image validator transient network recovery", () => {
     const imageHosts = [
       "upload.wikimedia.org",
       "images.unsplash.com",
-      "media.istockphoto.com",
+      "provider-a.test",
       "commons.wikimedia.org",
-      "museum.seiko.co.jp",
-      "mangapark.jp",
+      "provider-b.test",
+      "provider-c.test",
       "thumb.wikimedia.org",
     ];
     const images = imageHosts.map((host, index) => ({
@@ -573,7 +593,7 @@ describe("image validator transient network recovery", () => {
     const throttledUrls = new Set([
       "https://upload.wikimedia.org/slow.jpg",
       "https://images.unsplash.com/slow.jpg",
-      "https://museum.seiko.co.jp/slow.jpg",
+      "https://provider-b.test/slow.jpg",
     ]);
     const requestCounts = new Map<string, number>();
     let maxActiveRequests = 0;
@@ -606,13 +626,13 @@ describe("image validator transient network recovery", () => {
     );
     vi.useFakeTimers();
 
-    const unrelatedUrl = "https://mangapark.jp/fast.jpg";
+    const unrelatedUrl = "https://provider-c.test/fast.jpg";
     const pending = imagesValidator.validate(
       makeContext([
         { id: "slow-wikimedia", url: "https://upload.wikimedia.org/slow.jpg" },
         { id: "slow-unsplash", url: "https://images.unsplash.com/slow.jpg" },
-        { id: "slow-seiko", url: "https://museum.seiko.co.jp/slow.jpg" },
-        { id: "fast-mangapark", url: unrelatedUrl },
+        { id: "slow-provider-b", url: "https://provider-b.test/slow.jpg" },
+        { id: "fast-provider-c", url: unrelatedUrl },
       ]),
     );
     await vi.advanceTimersByTimeAsync(250);
