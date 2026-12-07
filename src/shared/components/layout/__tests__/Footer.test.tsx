@@ -35,6 +35,23 @@ function renderFooter() {
 }
 
 describe("Footer", () => {
+  it("credits openrouteservice, OpenStreetMap and Open-Meteo on every page", () => {
+    const credits = renderFooter().querySelector(
+      "[data-testid='footer-data-credits']",
+    )!;
+    const hrefs = Array.from(credits.querySelectorAll("a")).map((a) =>
+      a.getAttribute("href"),
+    );
+    expect(hrefs).toEqual([
+      "https://openrouteservice.org/",
+      "https://www.openstreetmap.org/copyright",
+      "https://open-meteo.com/",
+    ]);
+    expect(credits.textContent).toContain(
+      "footer.routeCredit | footer.dataFrom OpenStreetMap",
+    );
+  });
+
   it("uses the canonical public contact mailto", () => {
     const node = renderFooter();
     const link = node.querySelector<HTMLAnchorElement>('a[href^="mailto:"]');
