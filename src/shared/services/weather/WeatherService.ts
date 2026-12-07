@@ -45,7 +45,7 @@ export async function getWeekendWeather(
   if (cached && now - cached.timestamp < CACHE_DURATION_MS) return cached.data;
 
   const res = await fetch(
-    `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=Asia%2FTokyo`,
+    `https://api.open-meteo.com/v1/forecast?latitude=${lat.toFixed(2)}&longitude=${lng.toFixed(2)}&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=Asia%2FTokyo`,
   );
   if (!res.ok) throw new Error(`Weather request failed: ${res.status}`);
 
@@ -127,7 +127,7 @@ export async function getWeatherForDate(
 
   if (!cached || now - cached.timestamp >= CACHE_DURATION_MS) {
     const res = await fetch(
-      `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=Asia%2FTokyo&forecast_days=16`,
+      `https://api.open-meteo.com/v1/forecast?latitude=${lat.toFixed(2)}&longitude=${lng.toFixed(2)}&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=Asia%2FTokyo&forecast_days=16`,
     );
     if (!res.ok) throw new Error(`Weather request failed: ${res.status}`);
 

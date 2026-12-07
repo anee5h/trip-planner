@@ -245,9 +245,10 @@ export default function StationInput({
     try {
       navigator.geolocation.getCurrentPosition(
         (position) => {
+          // ~100 m precision: enough for routing, never the user's exact spot.
           const coordinates = {
-            lat: position.coords.latitude,
-            lng: position.coords.longitude,
+            lat: Math.round(position.coords.latitude * 1000) / 1000,
+            lng: Math.round(position.coords.longitude * 1000) / 1000,
           };
           if (
             !Number.isFinite(coordinates.lat) ||

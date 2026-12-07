@@ -58,7 +58,7 @@
   },
   "privacyPolicy": {
     "title": "Privacy Policy",
-    "lastUpdated": "Last updated: November 29, 2026",
+    "lastUpdated": "Last updated: December 7, 2026",
     "intro": "This policy explains how Meguruto handles information when you use the trip-planning service.",
     "informationTitle": "Information we collect",
     "accountInformation": "Account information: your email address and profile details are handled by our authentication provider, Supabase.",
@@ -72,6 +72,8 @@
     "googlePrivacyLink": "Google Privacy Policy",
     "performanceTitle": "Site performance monitoring",
     "performanceInformation": "Cloudflare Web Analytics measures page performance separately from Google Analytics. Its performance beacon can load before you make a GA4 choice and uses browser timing information without cookies or browser storage.",
+    "locationTitle": "Location and origin",
+    "locationInformation": "If you choose Use current location, your browser shares your position with Meguruto. We round it to about 100 m before using it and do not save it to your account or this browser. To show weather, your origin, rounded to about 1 km, is sent to Open-Meteo. To estimate car travel, your origin is sent through our server to OpenRouteService (HeiGIT), and the route result may stay in our server's memory for up to 30 minutes. If you enter a postal code, it is sent to OpenStreetMap's Nominatim service to find its location.",
     "useTitle": "How we use your information",
     "useInformation": "We use account and trip information to operate the service and provide the features you request. We do not sell personal data.",
     "contact": "For privacy questions, contact info@meguruto.app."

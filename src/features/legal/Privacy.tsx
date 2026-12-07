@@ -46,6 +46,11 @@ export default function Privacy() {
         <p className="mb-4">{t("privacyPolicy.performanceInformation")}</p>
 
         <h2 className="mb-4 mt-8 text-xl font-semibold">
+          {t("privacyPolicy.locationTitle")}
+        </h2>
+        <p className="mb-4">{t("privacyPolicy.locationInformation")}</p>
+
+        <h2 className="mb-4 mt-8 text-xl font-semibold">
           {t("privacyPolicy.useTitle")}
         </h2>
         <p className="mb-4">{t("privacyPolicy.useInformation")}</p>

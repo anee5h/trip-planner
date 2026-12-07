@@ -58,7 +58,7 @@
   },
   "privacyPolicy": {
     "title": "プライバシーポリシー",
-    "lastUpdated": "最終更新日：2026年11月29日",
+    "lastUpdated": "最終更新日：2026年12月7日",
     "intro": "このポリシーでは、旅行計画サービス Meguruto の利用時に情報をどのように取り扱うかを説明します。",
     "informationTitle": "収集する情報",
     "accountInformation": "アカウント情報：メールアドレスやプロフィール情報は、認証プロバイダーの Supabase で取り扱います。",
@@ -72,6 +72,8 @@
     "googlePrivacyLink": "Google プライバシーポリシー",
     "performanceTitle": "サイトのパフォーマンス計測",
     "performanceInformation": "Cloudflare Web Analytics は、Google アナリティクスとは別にページのパフォーマンスを計測します。GA4 の許可を選ぶ前に計測用のスクリプトが読み込まれる場合があります。このスクリプトは、Cookie やブラウザーストレージを使わずにブラウザーのタイミング情報を使用します。",
+    "locationTitle": "位置情報と出発地",
+    "locationInformation": "「現在地を使用」を選ぶと、ブラウザーから Meguruto に位置情報が渡されます。位置情報は約100mの精度に丸めてから使用し、アカウントやこのブラウザーには保存しません。天気を表示するため、約1kmに丸めた出発地を Open-Meteo に送信します。車での所要時間を見積もるため、出発地を当社サーバー経由で OpenRouteService（HeiGIT）に送信し、ルート結果は最大30分間サーバーのメモリに保持される場合があります。郵便番号を入力した場合は、位置を調べるために OpenStreetMap の Nominatim サービスに送信します。",
     "useTitle": "情報の利用方法",
     "useInformation": "アカウント情報や旅行情報は、サービスの運営と希望された機能の提供に使用します。個人データを販売することはありません。",
     "contact": "プライバシーに関するお問い合わせは info@meguruto.app までご連絡ください。"

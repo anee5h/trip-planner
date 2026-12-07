@@ -309,11 +309,13 @@ describe("StationInput — atomic origin selection", () => {
     const success = getCurrentPosition.mock.calls[0][0] as (position: {
       coords: { latitude: number; longitude: number };
     }) => void;
-    act(() => success({ coords: { latitude: 35.6595, longitude: 139.7005 } }));
+    act(() =>
+      success({ coords: { latitude: 35.659512, longitude: 139.700487 } }),
+    );
 
     expect(setCurrentLocationOrigin).toHaveBeenCalledWith({
-      lat: 35.6595,
-      lng: 139.7005,
+      lat: 35.66,
+      lng: 139.7,
     });
   });
 
