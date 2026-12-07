@@ -80,7 +80,7 @@ export default function Settings() {
   });
 
   const [activeSection, setActiveSection] = useState<SettingsSection>(
-    pendingDeletionResult ? "data" : sectionParam ?? "travel",
+    pendingDeletionResult ? "data" : (sectionParam ?? "travel"),
   );
   const [loading, setLoading] = useState(false);
   const [saveSuccess, setSaveSuccess] = useState(false);
