@@ -19,13 +19,33 @@ interface ThemeContextType {
 const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 
 const LOCAL_STORAGE_KEY = "tabimap_theme";
+const VALID_THEMES = new Set<ThemeMode>(["system", "light", "dark"]);
+
+function parseThemeMode(value: unknown): ThemeMode | null {
+  return typeof value === "string" && VALID_THEMES.has(value as ThemeMode)
+    ? (value as ThemeMode)
+    : null;
+}
+
+function readStoredTheme(): ThemeMode {
+  try {
+    return parseThemeMode(localStorage.getItem(LOCAL_STORAGE_KEY)) ?? "system";
+  } catch {
+    return "system";
+  }
+}
+
+function writeStoredTheme(mode: ThemeMode): void {
+  try {
+    localStorage.setItem(LOCAL_STORAGE_KEY, mode);
+  } catch {
+    // Storage unavailable (private browsing / quota) — keep in-memory state.
+  }
+}
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
   const { user, updateUserProfile } = useAuth();
-  const [theme, setThemeState] = useState<ThemeMode>(() => {
-    const saved = localStorage.getItem(LOCAL_STORAGE_KEY) as ThemeMode | null;
-    return saved || "system";
-  });
+  const [theme, setThemeState] = useState<ThemeMode>(readStoredTheme);
 
   const [systemTheme, setSystemTheme] = useState<"light" | "dark">(() => {
     return window.matchMedia("(prefers-color-scheme: dark)").matches
@@ -35,10 +55,10 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
 
   // Sync theme preference from authenticated user profile
   useEffect(() => {
-    if (user?.user_metadata?.theme) {
-      const userTheme = user.user_metadata.theme as ThemeMode;
+    const userTheme = parseThemeMode(user?.user_metadata?.theme);
+    if (userTheme) {
       setThemeState(userTheme);
-      localStorage.setItem(LOCAL_STORAGE_KEY, userTheme);
+      writeStoredTheme(userTheme);
     }
   }, [user]);
 
@@ -66,11 +86,12 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   }, [resolvedTheme]);
 
   const setTheme = (mode: ThemeMode) => {
-    setThemeState(mode);
-    localStorage.setItem(LOCAL_STORAGE_KEY, mode);
+    const validated = parseThemeMode(mode) ?? "system";
+    setThemeState(validated);
+    writeStoredTheme(validated);
 
     if (user) {
-      updateUserProfile({ theme: mode }).catch((err) => {
+      updateUserProfile({ theme: validated }).catch((err) => {
         console.error("Failed to persist theme mode to profile:", err);
       });
     }

@@ -22,7 +22,6 @@
   "src/shared/services/recommendation/NewYearClosurePolicy.ts": 2,
   "src/shared/services/recommendation/OpeningHoursPolicy.ts": 3,
   "src/shared/services/recommendation/PersonalizationService.ts": 3,
-  "src/shared/services/recommendation/RecommendationConfidenceScorer.ts": 3,
   "src/shared/services/recommendation/RecommendationExplainability.ts": 1,
   "src/shared/services/recommendation/RecommendationFilters.ts": 3,
   "src/shared/services/recommendation/RecommendationPipeline.ts": 3,

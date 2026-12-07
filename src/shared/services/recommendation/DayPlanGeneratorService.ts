@@ -549,7 +549,7 @@ export function generateDayPlan(
 
   interface SubsetSimulation {
     candidates: PlannedCandidate[];
-    route: any;
+    route: ReturnType<typeof simulateRouteIncremental>;
     usedMinimumDurations: boolean;
     preferredTotal: number;
     actualTotal: number;

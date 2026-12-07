@@ -109,7 +109,7 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
                   travelDate={travelDate}
                   duration={appliedState.tripDuration}
                   budget={appliedState.budget}
-                  tripType={appliedState.vibe}
+                  vibe={appliedState.vibe}
                 />
               </div>
             ))}

@@ -424,7 +424,16 @@ function readStoredContext(): StoredTripContextState {
   try {
     const raw = window.sessionStorage.getItem(TRIP_CONTEXT_STORAGE_KEY);
     if (!raw) return empty;
-    const parsed = JSON.parse(raw) as Record<string, unknown>;
+    const parsedUnknown: unknown = JSON.parse(raw);
+    if (
+      !parsedUnknown ||
+      typeof parsedUnknown !== "object" ||
+      Array.isArray(parsedUnknown)
+    ) {
+      window.sessionStorage.removeItem(TRIP_CONTEXT_STORAGE_KEY);
+      return empty;
+    }
+    const parsed = parsedUnknown as Record<string, unknown>;
     if (
       parsed.version !== undefined &&
       parsed.version !== TRIP_CONTEXT_STORAGE_VERSION
@@ -434,7 +443,9 @@ function readStoredContext(): StoredTripContextState {
     }
     const storedContext =
       parsed.version === TRIP_CONTEXT_STORAGE_VERSION
-        ? parsed.context && typeof parsed.context === "object"
+        ? parsed.context &&
+          typeof parsed.context === "object" &&
+          !Array.isArray(parsed.context)
           ? (parsed.context as Record<string, unknown>)
           : null
         : parsed;
@@ -443,6 +454,24 @@ function readStoredContext(): StoredTripContextState {
       return empty;
     }
     const patch: TripContextPatch = { ...(storedContext as TripContextPatch) };
+    if (
+      patch.publicModes !== undefined &&
+      (!Array.isArray(patch.publicModes) ||
+        !patch.publicModes.every((mode) => typeof mode === "string"))
+    ) {
+      delete patch.publicModes;
+    }
+    if (
+      patch.partySize !== undefined &&
+      (typeof patch.partySize !== "number" ||
+        !Number.isFinite(patch.partySize) ||
+        patch.partySize < 1)
+    ) {
+      delete patch.partySize;
+    }
+    if (patch.carMode !== undefined && typeof patch.carMode !== "string") {
+      delete patch.carMode;
+    }
     if (storedContext.budget !== undefined) {
       patch.budget = normalizeTripBudget(storedContext.budget);
     }

@@ -139,7 +139,7 @@ Cloudflare Pages serves the resulting static assets through its asset binding. P
 
 - [`functions/[[path]].js`](../functions/[[path]].js) serves exact SPA shells or real 404s and applies noindex to private surfaces.
 - [`functions/destinations/[id].js`](../functions/destinations/[id].js) and its Japanese adapter use the generated public manifest to serve prerendered destination HTML, fall back to the locale shell for a valid-but-missing prerender, and return a real 404 for an unknown ID.
-- [`functions/e2e/[[path]].js`](../functions/e2e/[[path]].js) protects QA/Allure surfaces with a Cloudflare Access JWT and private R2 binding.
+- [`functions/e2e/[[path]].js`](../functions/e2e/[[path]].js), [`functions/qa/[[path]].js`](../functions/qa/[[path]].js), and [`functions/ja/qa/[[path]].js`](../functions/ja/qa/[[path]].js) protect QA/Allure surfaces with Cloudflare Access JWT verification and the private R2 binding.
 - API Functions hold provider and service credentials in Pages environment bindings. No values from those bindings belong in this repository or in the browser bundle.
 
 Static responses receive headers from [`public/_headers`](../public/_headers). Function responses do not inherit that file automatically; the destination/catch-all handlers reapply [`SECURITY_HEADERS`](../src/seo/meta.ts). This is why static and Function header checks are both meaningful.

@@ -27,12 +27,19 @@ import { takeAccountDeletionResult } from "@/shared/utils/pendingAccountDeletion
 import type { AccountDeletionResult } from "@/shared/utils/accountDeletion";
 
 type SettingsSection = "account" | "travel" | "appearance" | "data";
-const VALID_SECTIONS: readonly SettingsSection[] = [
+
+const VALID_SETTINGS_SECTIONS = new Set<SettingsSection>([
   "account",
   "travel",
   "appearance",
   "data",
-];
+]);
+
+function parseSettingsSection(raw: string | null): SettingsSection | null {
+  return raw && VALID_SETTINGS_SECTIONS.has(raw as SettingsSection)
+    ? (raw as SettingsSection)
+    : null;
+}
 
 const BUDGET_PRESETS = [
   { id: "economy", key: "home.budgets.economy" },
@@ -61,11 +68,7 @@ export default function Settings() {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
 
-  const rawSection = searchParams.get("section");
-  const sectionParam: SettingsSection | null =
-    rawSection && VALID_SECTIONS.includes(rawSection as SettingsSection)
-      ? (rawSection as SettingsSection)
-      : null;
+  const sectionParam = parseSettingsSection(searchParams.get("section"));
   const returnParam = searchParams.get("return");
 
   const [pendingDeletionResult] = useState<Extract<
@@ -77,7 +80,7 @@ export default function Settings() {
   });
 
   const [activeSection, setActiveSection] = useState<SettingsSection>(
-    pendingDeletionResult ? "data" : sectionParam || "travel",
+    pendingDeletionResult ? "data" : (sectionParam ?? "travel"),
   );
   const [loading, setLoading] = useState(false);
   const [saveSuccess, setSaveSuccess] = useState(false);
