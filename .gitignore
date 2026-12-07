@@ -52,4 +52,3 @@ allure-results/
 
 # npm run verify output (paste .verify/last.md into the PR)
 .verify/
-.claude/handoff/
