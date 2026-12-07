@@ -129,4 +129,16 @@ describe("request guard capacity behavior", () => {
       pruneCount: 1,
     });
   });
+
+  it("isolates capacity caps per scope so one flooded endpoint cannot lock out another", () => {
+    const flooded = guardOptions({ scope: "errors", limit: 2 });
+    const other = guardOptions({ scope: "account-delete", limit: 2 });
+
+    for (let i = 0; i < MAX_TRACKED_CLIENTS; i += 1) {
+      expect(isRateLimited(requestFor(`flood-${i}`), flooded)).toBe(false);
+    }
+
+    expect(isRateLimited(requestFor("blocked-in-flood"), flooded)).toBe(true);
+    expect(isRateLimited(requestFor("legit-user"), other)).toBe(false);
+  });
 });

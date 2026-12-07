@@ -18,7 +18,13 @@
  * Schema: run supabase/migrations/001_feedback.sql in the Supabase SQL editor
  * before deploying (rollback: DROP TABLE feedback).
  */
-import { isRateLimited, rateLimitResponse } from "../_request-guards.js";
+import {
+  apiJson,
+  enforceJsonPostGuards,
+  isRateLimited,
+  rateLimitResponse,
+  readBoundedText,
+} from "../_request-guards.js";
 
 const VALID_TYPES = new Set(["general", "feature", "bug"]);
 const MAX_MESSAGE = 2000;
@@ -33,8 +39,7 @@ const FEEDBACK_RATE_LIMIT = {
 const cap = (value, limit) =>
   typeof value === "string" ? value.slice(0, limit) : null;
 
-const badRequest = (error) =>
-  Response.json({ ok: false, error }, { status: 400 });
+const badRequest = (error) => apiJson({ ok: false, error }, 400);
 
 /**
  * Best-effort owner notification (Resend, free tier: 3k/mo, 100/day).
@@ -55,7 +60,7 @@ const notifyOwner = async (env, row) => {
       body: JSON.stringify({
         from: env.RESEND_FROM || "Meguruto <feedback@meguruto.app>",
         to: ["info@meguruto.app"],
-        subject: `[Meguruto feedback:${row.type}] ${row.message.slice(0, 60)}`,
+        subject: `[Meguruto feedback:${row.type}] ${row.message.replace(/[\r\n]+/g, " ").slice(0, 60)}`,
         text: [
           `Type: ${row.type}`,
           "Message:",
@@ -85,35 +90,30 @@ export const onRequest = async (context) => {
   const { request, env } = context;
 
   if (request.method !== "POST") {
-    return Response.json(
-      { ok: false, error: "method_not_allowed" },
-      { status: 405 },
-    );
+    return apiJson({ ok: false, error: "method_not_allowed" }, 405);
   }
+
+  const guardFailure = enforceJsonPostGuards(request);
+  if (guardFailure) return guardFailure;
 
   if (isRateLimited(request, FEEDBACK_RATE_LIMIT)) {
     return rateLimitResponse(600);
   }
 
+  const bounded = await readBoundedText(request, MAX_BODY_BYTES);
+  if (!bounded.ok) {
+    if (bounded.error === "payload_too_large") {
+      return apiJson({ ok: false, error: "payload_too_large" }, 413);
+    }
+    return badRequest("invalid_json");
+  }
   let body;
-  let raw;
   try {
-    raw = await request.text();
+    body = JSON.parse(bounded.text);
   } catch {
     return badRequest("invalid_json");
   }
-  if (new TextEncoder().encode(raw).byteLength > MAX_BODY_BYTES) {
-    return Response.json(
-      { ok: false, error: "payload_too_large" },
-      { status: 413 },
-    );
-  }
-  try {
-    body = JSON.parse(raw);
-  } catch {
-    return badRequest("invalid_json");
-  }
-  if (typeof body !== "object" || body === null)
+  if (typeof body !== "object" || body === null || Array.isArray(body))
     return badRequest("invalid_json");
 
   const type = body.type;
@@ -127,16 +127,7 @@ export const onRequest = async (context) => {
     console.error(
       "feedback: SUPABASE_URL / SUPABASE_SECRET_KEY not configured",
     );
-    return Response.json(
-      {
-        ok: false,
-        error: "not_configured",
-        handlerVersion: "kai-137-envdiag-1",
-        hasSupabaseUrl: Boolean(env?.SUPABASE_URL),
-        hasSupabaseSecretKey: Boolean(env?.SUPABASE_SECRET_KEY),
-      },
-      { status: 500 },
-    );
+    return apiJson({ ok: false, error: "not_configured" }, 500);
   }
 
   // user_id is NEVER taken from the client body — it is derived server-side
@@ -190,23 +181,17 @@ export const onRequest = async (context) => {
   } catch (err) {
     // Network failure on the insert — same honest 502 as a non-2xx.
     console.error("feedback: supabase insert request failed", err);
-    return Response.json(
-      { ok: false, error: "storage_failed" },
-      { status: 502 },
-    );
+    return apiJson({ ok: false, error: "storage_failed" }, 502);
   }
 
   if (!res.ok) {
     const detail = await res.text().catch(() => "");
     console.error(`feedback: supabase insert failed ${res.status}`, detail);
-    return Response.json(
-      { ok: false, error: "storage_failed" },
-      { status: 502 },
-    );
+    return apiJson({ ok: false, error: "storage_failed" }, 502);
   }
 
   // Background owner notification — does not block or fail the submission.
   context.waitUntil(notifyOwner(env, row));
 
-  return Response.json({ ok: true }, { status: 201 });
+  return apiJson({ ok: true }, 201);
 };

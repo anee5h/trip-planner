@@ -16,6 +16,7 @@ const TSC = { name: "tsc -b", cmd: ["npx", "tsc", "-b", "--noEmit"] };
 const STATIC = [
   TSC,
   npm("typecheck:kai256"),
+  npm("typecheck:slack-worker"),
   npm("lint"),
   npm("format:check"),
   npm("validate:i18n"),
@@ -31,6 +32,9 @@ export const FULL = [
   npm("check:catalog-ci"),
   npm("build"),
   npm("seo:check"),
+  npm("check:bundle-budget"),
+  npm("check:bundle-secrets"),
+  npm("check:pwa"),
   npm("verify:pages-functions"),
 ];
 // Home -> "Top matches for you" -> plan, guest, English; forecast API is mocked.

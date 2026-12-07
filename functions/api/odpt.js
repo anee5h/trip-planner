@@ -45,7 +45,13 @@
  * callers do not need it. Tests and injected harnesses read it from
  * `__getOdptProtectionState()`.
  */
-import { isRateLimited, rateLimitResponse } from "../_request-guards.js";
+import {
+  apiJson,
+  enforceJsonPostGuards,
+  isRateLimited,
+  rateLimitResponse,
+  readBoundedText,
+} from "../_request-guards.js";
 import {
   odptLookup,
   odptProviderReadiness,
@@ -135,34 +141,35 @@ export const onRequest = async (context) => {
   const { request, env } = context;
 
   if (request.method !== "POST") {
-    return Response.json(
-      { ok: false, error: "method_not_allowed" },
-      { status: 405 },
-    );
+    return apiJson({ ok: false, error: "method_not_allowed" }, 405);
   }
+
+  const guardFailure = enforceJsonPostGuards(request);
+  if (guardFailure) return guardFailure;
 
   if (isRateLimited(request, ODPT_RATE_LIMIT)) {
     return rateLimitResponse(600);
   }
 
-  let raw;
-  try {
-    raw = await request.text();
-  } catch {
-    return Response.json({ ok: false, error: "invalid_json" }, { status: 400 });
-  }
-  if (new TextEncoder().encode(raw).byteLength > MAX_BODY_BYTES) {
-    return Response.json(
-      { ok: false, error: "payload_too_large" },
-      { status: 413 },
+  const bounded = await readBoundedText(request, MAX_BODY_BYTES);
+  if (!bounded.ok) {
+    return apiJson(
+      {
+        ok: false,
+        error:
+          bounded.error === "payload_too_large"
+            ? "payload_too_large"
+            : "invalid_json",
+      },
+      bounded.error === "payload_too_large" ? 413 : 400,
     );
   }
 
   let body;
   try {
-    body = JSON.parse(raw);
+    body = JSON.parse(bounded.text);
   } catch {
-    return Response.json({ ok: false, error: "invalid_json" }, { status: 400 });
+    return apiJson({ ok: false, error: "invalid_json" }, 400);
   }
 
   // Validation happens BEFORE any identity generation, caching or budget
@@ -173,10 +180,7 @@ export const onRequest = async (context) => {
   // returned as data so the client keeps one normalized ODPT result shape.
   const validated = validateOdptRequest(body);
   if (!validated.ok) {
-    return Response.json(
-      { ok: false, error: validated.error },
-      { status: 400 },
-    );
+    return apiJson({ ok: false, error: validated.error }, 400);
   }
 
   // Provider configuration/readiness is a REQUEST-INDEPENDENT failure and is
@@ -185,9 +189,7 @@ export const onRequest = async (context) => {
   // provider call fails). `odptLookup` supplies the canonical envelope for this
   // state, and returns it without issuing a fetch.
   if (!odptProviderReadiness(env).ok) {
-    return Response.json(await odptLookup(validated.body, env), {
-      status: 200,
-    });
+    return apiJson(await odptLookup(validated.body, env), 200);
   }
 
   // Cache hits and dedup followers never reach the provider or the budget.
@@ -209,7 +211,7 @@ export const onRequest = async (context) => {
   );
 
   // The public payload is the canonical ODPT result and nothing else.
-  return Response.json(result, { status: 200 });
+  return apiJson(result, 200);
 };
 
 /** Test-only inspection of the protection layer's safe counters and scope. */

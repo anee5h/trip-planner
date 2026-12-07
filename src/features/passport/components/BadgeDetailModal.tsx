@@ -1,3 +1,5 @@
+import { useEffect, useRef } from "react";
+import { useTranslation } from "react-i18next";
 import type { Badge } from "../types/badge";
 import { BadgeIllustration } from "./BadgeIllustration";
 import { X, CheckCircle2, Lock, Star } from "lucide-react";
@@ -10,6 +12,7 @@ interface BadgeDetailModalProps {
   isFavorite?: boolean;
   onToggleFavorite?: (badgeId: string) => void;
   onClose: () => void;
+  opener?: HTMLButtonElement | null;
 }
 
 export function BadgeDetailModal({
@@ -19,7 +22,70 @@ export function BadgeDetailModal({
   isFavorite = false,
   onToggleFavorite,
   onClose,
+  opener: openerTarget,
 }: BadgeDetailModalProps) {
+  const { t } = useTranslation();
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const closeRef = useRef(onClose);
+  useEffect(() => {
+    closeRef.current = onClose;
+  }, [onClose]);
+  const isOpen = badge !== null;
+  useEffect(() => {
+    if (!isOpen) return;
+    const dialog = dialogRef.current;
+    if (!dialog) return;
+    const opener =
+      openerTarget ?? (document.activeElement as HTMLElement | null);
+    const getFocusable = () =>
+      Array.from(
+        dialog.querySelectorAll<HTMLElement>(
+          'button:not([disabled]), input:not([disabled]), textarea:not([disabled]), select:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])',
+        ),
+      );
+    (getFocusable()[0] ?? dialog).focus();
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      const eventDialog =
+        event.target instanceof Element
+          ? event.target.closest<HTMLElement>('[role="dialog"]')
+          : null;
+      if (eventDialog && eventDialog !== dialog) return;
+      if (event.key === "Escape") {
+        if (event.defaultPrevented || event.isComposing) return;
+        event.preventDefault();
+        closeRef.current();
+        return;
+      }
+      if (event.key !== "Tab") return;
+      const focusable = getFocusable();
+      if (focusable.length === 0) {
+        event.preventDefault();
+        dialog.focus();
+        return;
+      }
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (!dialog.contains(document.activeElement)) {
+        event.preventDefault();
+        (event.shiftKey ? last : first).focus();
+      } else if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    };
+    document.addEventListener("keydown", handleKeyDown);
+    return () => {
+      document.removeEventListener("keydown", handleKeyDown);
+      if (opener && opener !== document.body && opener.isConnected) {
+        opener.focus();
+      }
+    };
+  }, [isOpen, openerTarget]);
+
   if (!badge) return null;
 
   return (
@@ -28,12 +94,18 @@ export function BadgeDetailModal({
       onClick={onClose}
     >
       <div
+        ref={dialogRef}
+        role="dialog"
+        aria-modal="true"
+        aria-label={badge.name}
+        tabIndex={-1}
         className="relative w-full max-w-md p-6 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl space-y-6 text-center"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Close Button */}
         <button
           onClick={onClose}
+          aria-label={t("actions.close")}
           className="absolute top-4 right-4 p-2 rounded-full text-slate-500 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
         >
           <X className="w-4 h-4" />

@@ -64,6 +64,10 @@ export interface TripCostBreakdownWidgetProps {
   hasGeneratedPlan?: boolean;
   planCostBreakdown?: GeneratedPlanCostResult;
   duration?: TripDuration;
+  /** Optional full catalogue snapshot for lower-cost alternative lookup. */
+  catalogue?: Destination[];
+  /** Triggered when the user expands the breakdown (e.g. to load full catalogue). */
+  onExpand?: () => void;
 }
 
 export function getAlternativeAdmissionSelection(
@@ -98,6 +102,8 @@ export function TripCostBreakdownWidget({
   hasGeneratedPlan = false,
   planCostBreakdown,
   duration = "fullDay",
+  catalogue,
+  onExpand,
 }: TripCostBreakdownWidgetProps) {
   const { t } = useTranslation();
   const location = useLocation();
@@ -459,11 +465,16 @@ export function TripCostBreakdownWidget({
     [admissionSelection],
   );
 
+  const totalRangeMin = totalRange?.[0];
   const lowerCostAlternatives = useMemo(() => {
-    const candidates = findLowerCostAlternativeCandidates(destination);
+    if (!isExpanded) return [];
+    const candidates = findLowerCostAlternativeCandidates(
+      destination,
+      catalogue,
+    );
     return selectLowerCostAlternatives(
       candidates,
-      totalRange?.[0],
+      totalRangeMin,
       (sec) =>
         calculateTripEstimateForVisit({
           dest: sec,
@@ -477,12 +488,14 @@ export function TripCostBreakdownWidget({
         }).total?.min,
     );
   }, [
+    isExpanded,
     destination,
+    catalogue,
     partySize,
     homeCoords,
     activeTransportMode,
     duration,
-    totalRange,
+    totalRangeMin,
     visitDate,
     alternativeAdmissionSelection,
     shouldIncludeOriginTravel,
@@ -535,6 +548,7 @@ export function TripCostBreakdownWidget({
     const nextState = !isExpanded;
     setIsExpanded(nextState);
     if (nextState) {
+      onExpand?.();
       recommendationAnalytics.trackPlanningToolEvent(
         "cost_breakdown_opened",
         destination.id,
