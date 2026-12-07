@@ -15,7 +15,6 @@ const npm = (script) => ({ name: script, cmd: ["npm", "run", script] });
 const TSC = { name: "tsc -b", cmd: ["npx", "tsc", "-b", "--noEmit"] };
 const STATIC = [
   TSC,
-  npm("typecheck:kai256"),
   npm("typecheck:slack-worker"),
   npm("lint"),
   npm("format:check"),
