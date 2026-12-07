@@ -535,4 +535,56 @@ describe("CarRouteApiProvider", () => {
     expect(hit?.outbound.direction).toBe("outbound");
     expect(hit?.returnRoute.direction).toBe("return");
   });
+
+  it("canonicalizes legacy return requests before cache keying and serialization", async () => {
+    const roundedCoords = roundCarRouteOrigin(origin.coordinates);
+    const fetchMock = fetchMockFor(
+      async () =>
+        new Response(
+          JSON.stringify(
+            canonicalBody({
+              direction: "return",
+              origin: anchor.coordinates,
+              originEndpoint: {
+                id: anchor.id,
+                label: anchor.label,
+                kind: "documented_endpoint",
+                coordinates: anchor.coordinates,
+              },
+              destination: {
+                id: "origin",
+                label: "Trip origin",
+                kind: "origin",
+                coordinates: roundedCoords,
+              },
+            }),
+          ),
+          { status: 200 },
+        ),
+    );
+    const provider = new CarRouteApiProvider({ fetchImpl: fetchMock });
+
+    // Legacy return shape: origin = user home, destination = venue anchor
+    await provider.route(
+      request({ origin, destination: anchor, direction: "return" }),
+    );
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    const body = JSON.parse(fetchMock.mock.calls[0][1]?.body as string);
+    expect(body).toMatchObject({
+      origin: roundedCoords,
+      target: {
+        lat: anchor.coordinates.lat,
+        lng: anchor.coordinates.lng,
+        id: anchor.id,
+        label: anchor.label,
+      },
+      direction: "return",
+    });
+
+    // A canonical return request for the same cell hits the same cache entry
+    await provider.route(
+      request({ origin: anchor, destination: origin, direction: "return" }),
+    );
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+  });
 });

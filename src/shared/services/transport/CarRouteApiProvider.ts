@@ -38,9 +38,12 @@ function normalizeUserEndpoint(request: CarRouteRequest): CarRouteRequest {
     const userIsOrigin =
       request.origin.kind === "origin" && request.destination.kind !== "origin";
     if (userIsOrigin) {
+      // Canonicalize legacy return shape ({ origin: home, destination: venue })
+      // so cache keys, POST serialization, and server snap radii match canonical return.
       return {
         ...request,
-        origin: {
+        origin: request.destination,
+        destination: {
           ...request.origin,
           coordinates: roundCarRouteOrigin(request.origin.coordinates),
         },
