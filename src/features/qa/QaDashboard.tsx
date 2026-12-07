@@ -1,5 +1,7 @@
 import { useState, useMemo, useEffect } from "react";
 import { useFullCatalogue } from "@/shared/hooks/useFullCatalogue";
+import { useLocale } from "@/shared/context/LocaleContext";
+import { photoSubject } from "@/shared/utils/photoCredit";
 import collectionsIndex from "@/shared/data/collections-index.json";
 import { PHASE_ONE_COHORT_IDS } from "@/shared/data/editorialPilot";
 import { PageHeader } from "@/shared/components/ui/PageHeader";
@@ -76,6 +78,7 @@ function getImageQaStatus(
 }
 
 export default function QaDashboard() {
+  const { locale } = useLocale();
   // KAI-121: QaDashboard is a full-data admin surface. Use the shared
   // lazy loader (runtime-fetched /data/destinations-index.json) instead of
   // statically bundling the 6.5 MB index into the route chunk.
@@ -1001,7 +1004,9 @@ export default function QaDashboard() {
                     <div className="relative h-44 w-full rounded-xl overflow-hidden bg-slate-900">
                       <img
                         src={displayUrl}
-                        alt={d.name}
+                        alt={
+                          (!ov?.customUrl && photoSubject(d, locale)) || d.name
+                        }
                         className="w-full h-full object-cover"
                         onError={(e) => {
                           (e.currentTarget as HTMLImageElement).src =

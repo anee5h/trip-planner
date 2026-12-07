@@ -2,7 +2,9 @@ import { useState, useMemo } from "react";
 import { Link } from "react-router-dom";
 import { useTripStore } from "@/shared/hooks/useTripStore";
 import { useCatalogue } from "@/shared/hooks/useCatalogue";
+import { useLocale } from "@/shared/context/LocaleContext";
 import { formatVisitedDate } from "@/shared/utils/date";
+import { photoSubject } from "@/shared/utils/photoCredit";
 
 import {
   Calendar as CalendarIcon,
@@ -24,12 +26,14 @@ interface ActivityEvent {
   monthKey: string; // YYYY-MM or "Undated"
   prefecture?: string;
   heroImage?: string;
+  heroImageAlt?: string;
   destinationId?: string;
   tripId?: string;
   subtitle?: string;
 }
 
 export function PassportTimelineCalendar() {
+  const { locale } = useLocale();
   const { visited, getVisitedDates, trips, lastSyncedDate } = useTripStore();
   const { places: catalogue } = useCatalogue({ need: "summary" });
 
@@ -80,6 +84,7 @@ export function PassportTimelineCalendar() {
             monthKey,
             prefecture: dest.prefecture,
             heroImage: dest.heroImage,
+            heroImageAlt: photoSubject(dest, locale) ?? dest.name,
             destinationId: dest.id,
             subtitle: `${dest.prefecture}, Japan`,
           });
@@ -117,7 +122,7 @@ export function PassportTimelineCalendar() {
     });
 
     return events;
-  }, [visited, getVisitedDates, trips, lastSyncedDate]);
+  }, [visited, getVisitedDates, trips, lastSyncedDate, catalogue, locale]);
 
   // Filter events
   const filteredEvents = useMemo(() => {
@@ -359,7 +364,7 @@ export function PassportTimelineCalendar() {
                           {ev.heroImage ? (
                             <img
                               src={ev.heroImage}
-                              alt={ev.title}
+                              alt={ev.heroImageAlt ?? ev.title}
                               className="w-12 h-12 rounded-xl object-cover shrink-0 shadow-sm group-hover:scale-105 transition-transform"
                             />
                           ) : (
