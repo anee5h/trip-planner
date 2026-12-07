@@ -12,7 +12,7 @@ on:
   issue_comment:
     types: [created]
   workflow_run:
-    workflows: ["PR Checks", "CI", "Catalogue Integrity"]
+    workflows: ["PR Checks", "Catalogue Integrity"]
     types: [completed]
   schedule:
     - cron: "*/15 * * * *"

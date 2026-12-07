@@ -124,7 +124,7 @@ These audits validate particular feeds or pilot contracts. Their existence does 
 
 The catalogue-integrity workflow [`catalogue-integrity.yml`](../.github/workflows/catalogue-integrity.yml) runs the catalogue CI command for relevant pull requests and manual dispatch. The changed-scope classifier can make the command skip when the diff has no catalogue-affecting files.
 
-The general Data Quality workflow [`validate.yml`](../.github/workflows/validate.yml) runs Fast Validation on push/pull request and runs the full validation framework only on schedule or manual dispatch. `pr-checks.yml` separately runs quality, unit tests, E2E, PWA, accessibility, privacy scans, and other gates. KAI-310 is the deeper CI/release-evidence reference; this document only records the boundaries relevant to data quality.
+The general Data Quality workflow [`validate.yml`](../.github/workflows/validate.yml) runs the deterministic validation framework and full remote image monitor on schedule or manual dispatch. `pr-checks.yml` separately runs quality, unit tests, E2E, PWA, accessibility, privacy scans, and other gates. KAI-310 is the deeper CI/release-evidence reference; this document only records the boundaries relevant to data quality.
 
 No claim in this document means that every audit runs on every pull request.
 
