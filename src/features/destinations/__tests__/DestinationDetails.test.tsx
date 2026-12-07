@@ -19,6 +19,16 @@ vi.mock("react-i18next", () => ({
 }));
 
 const localeState = vi.hoisted(() => ({ locale: "en" as "en" | "ja" }));
+const weatherState = vi.hoisted(() => ({
+  weekendForecast: null as
+    | null
+    | {
+        date: string;
+        maxTemp: number;
+        minTemp: number;
+        weatherCode: number;
+      }[],
+}));
 
 vi.mock("@/shared/context/LocaleContext", () => ({
   useLocale: () => ({
@@ -48,7 +58,11 @@ vi.mock("@/shared/context/AuthModalContext", () => ({
 
 vi.mock("@/shared/hooks/useWeather", () => ({
   useWeather: () => ({ forecast: null, currentWeather: null, loading: false }),
-  useWeekendWeather: () => ({ forecast: null, loading: false }),
+  useWeekendWeather: () => ({
+    forecast: weatherState.weekendForecast,
+    loading: false,
+  }),
+  getWeatherDescription: () => ({ text: "Sunny", icon: "sun" }),
 }));
 
 const wikipediaMock = vi.hoisted(() => ({
@@ -178,6 +192,7 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
   beforeEach(() => {
     storeState.homeStationCoords = { lat: 35.6812, lng: 139.7671 };
     storeState.homeStationTransportZoneId = "mainland-honshu";
+    weatherState.weekendForecast = null;
     localeState.locale = "ja";
     relationshipLoadState.shouldFail = false;
     resetRelationshipIndexForTests();
@@ -590,6 +605,7 @@ describe("DestinationDetails UI polish (home/destination polish)", () => {
   beforeEach(() => {
     storeState.homeStationCoords = { lat: 35.6812, lng: 139.7671 };
     storeState.homeStationTransportZoneId = "mainland-honshu";
+    weatherState.weekendForecast = null;
     localeState.locale = "en";
     relationshipLoadState.shouldFail = false;
     resetRelationshipIndexForTests();
@@ -605,6 +621,35 @@ describe("DestinationDetails UI polish (home/destination polish)", () => {
       root.unmount();
     });
     host.remove();
+  });
+
+  it("labels Japan weekend forecasts with Japan weekdays west of UTC", async () => {
+    weatherState.weekendForecast = [
+      {
+        date: "2026-12-05",
+        maxTemp: 18,
+        minTemp: 9,
+        weatherCode: 0,
+      },
+      {
+        date: "2026-12-06",
+        maxTemp: 15,
+        minTemp: 7,
+        weatherCode: 61,
+      },
+    ];
+    render("/destinations/naha-city");
+    await act(async () => {
+      await flush(220);
+    });
+
+    const weatherHeading = Array.from(host.querySelectorAll("h3")).find(
+      (heading) => heading.textContent === "Upcoming Weekend Weather",
+    );
+    const weatherText = weatherHeading?.parentElement?.textContent ?? "";
+    expect(weatherText).toContain("Saturday");
+    expect(weatherText).toContain("Sunday");
+    expect(weatherText).not.toContain("Friday");
   });
 
   it("renders topic tags after the planning section as clean chips without a # prefix", async () => {

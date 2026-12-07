@@ -38,14 +38,17 @@ actGlobal.IS_REACT_ACT_ENVIRONMENT = true;
 
 let root: Root | undefined;
 let host: HTMLDivElement | undefined;
+let opener: HTMLButtonElement | undefined;
 
 afterEach(() => {
   if (root) {
     act(() => root!.unmount());
   }
   host?.remove();
+  opener?.remove();
   root = undefined;
   host = undefined;
+  opener = undefined;
 });
 
 function renderSearchDialog(isOpen = true, query = "") {
@@ -56,10 +59,10 @@ function renderSearchDialog(isOpen = true, query = "") {
   const onClose = vi.fn();
   const onQueryChange = vi.fn();
 
-  act(() => {
+  const render = (open: boolean) => {
     root!.render(
       <SearchDialog
-        isOpen={isOpen}
+        isOpen={open}
         onClose={onClose}
         query={query}
         onQueryChange={onQueryChange}
@@ -71,9 +74,15 @@ function renderSearchDialog(isOpen = true, query = "") {
         onKeyDown={vi.fn()}
       />,
     );
-  });
+  };
+  act(() => render(isOpen));
 
-  return { host, onClose, onQueryChange };
+  return {
+    host,
+    onClose,
+    onQueryChange,
+    rerender: (open: boolean) => act(() => render(open)),
+  };
 }
 
 function dialogInput(): HTMLInputElement {
@@ -105,6 +114,18 @@ describe("SearchDialog Component", () => {
     );
     // Mobile "Cancel" + desktop ESC badge both carry the same accessible name.
     expect(closeButtons.length).toBeGreaterThanOrEqual(1);
+  });
+
+  it("returns focus to the element active before Search opens", () => {
+    opener = document.createElement("button");
+    document.body.appendChild(opener);
+    opener.focus();
+
+    const { rerender } = renderSearchDialog(true);
+    expect(document.activeElement).toBe(dialogInput());
+
+    rerender(false);
+    expect(document.activeElement).toBe(opener);
   });
 
   it("mobile search input keeps a zoom-safe font token (>=16px, no text-xs/text-sm)", () => {

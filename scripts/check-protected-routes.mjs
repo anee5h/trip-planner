@@ -243,6 +243,8 @@ async function main() {
     return {
       status: res.status,
       robots: res.headers.get("X-Robots-Tag"),
+      csp: res.headers.get("Content-Security-Policy"),
+      cacheControl: res.headers.get("Cache-Control"),
       ct: res.headers.get("content-type"),
       body: await res.text(),
     };
@@ -250,14 +252,25 @@ async function main() {
 
   try {
     // 1. No token -> deny
-    for (const p of ["/e2e", "/e2e/index.html", "/qa"]) {
+    for (const p of [
+      "/e2e",
+      "/e2e/index.html",
+      "/qa",
+      "/ja/qa",
+      "/editorial",
+      "/ja/editorial",
+    ]) {
       const r = await probe(p, null);
       assert(r.status === 401, `${p} no-token should be 401 (got ${r.status})`);
       assert(
         r.robots === "noindex, nofollow",
         `${p} deny must carry robots tag`,
       );
-      console.log(`  ✓ ${p} no token -> 401 + noindex`);
+      assert(
+        r.cacheControl?.includes("no-store"),
+        `${p} deny must carry Cache-Control: no-store`,
+      );
+      console.log(`  ✓ ${p} no token -> 401 + noindex + no-store`);
     }
 
     // 2. Malformed token -> deny
@@ -364,10 +377,31 @@ async function main() {
       `  ✓ real asset ${assetPath} -> 200, ${isJs ? "application/javascript" : "text/css"}, robots`,
     );
 
-    // 8. Valid token -> /qa allow
-    r = await probe("/qa", valid);
-    assert(r.status === 200, `valid token should allow /qa (got ${r.status})`);
-    console.log("  ✓ /qa valid token -> 200");
+    // 8. Valid token -> /qa, /ja/qa, /editorial, /ja/editorial allow + headers
+    for (const p of ["/qa", "/ja/qa", "/editorial", "/ja/editorial"]) {
+      r = await probe(p, valid);
+      assert(
+        r.status === 200,
+        `valid token should allow ${p} (got ${r.status})`,
+      );
+      assert(
+        r.robots === "noindex, nofollow",
+        `allowed ${p} must carry robots tag`,
+      );
+      assert(
+        r.csp?.includes("default-src 'self'"),
+        `allowed ${p} must carry CSP security header`,
+      );
+      assert(
+        r.cacheControl?.includes("no-store"),
+        `allowed ${p} must carry Cache-Control: no-store`,
+      );
+      assert(
+        r.body.includes('<meta name="robots" content="noindex,nofollow">'),
+        `allowed ${p} must carry robots meta`,
+      );
+      console.log(`  ✓ ${p} valid token -> 200 + CSP + noindex + no-store`);
+    }
 
     // 9. Protected sub-asset -> 200 only with auth (R2-backed /e2e asset)
     r = await probe("/e2e/unknown-asset.js", null);

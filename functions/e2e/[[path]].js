@@ -33,7 +33,11 @@ import { SECURITY_HEADERS } from "../../src/seo/meta.js";
 const json = (payload, status) =>
   Response.json(payload, {
     status,
-    headers: { ...SECURITY_HEADERS, "X-Robots-Tag": "noindex, nofollow" },
+    headers: {
+      ...SECURITY_HEADERS,
+      "Cache-Control": "private, no-store",
+      "X-Robots-Tag": "noindex, nofollow",
+    },
   });
 
 // Deliberately scoped CSP for the /e2e dashboard surface ONLY. Allure's
@@ -61,11 +65,26 @@ const robotsHtml = (html) =>
     '<head><meta name="robots" content="noindex,nofollow">',
   );
 
-const withRobotsHeaders = (headers) => {
+const withProtectedShellHeaders = (headers) => {
   const h = new Headers(headers);
+  for (const [name, value] of Object.entries(SECURITY_HEADERS)) {
+    h.set(name, value);
+  }
+  h.set("Cache-Control", "private, no-store");
   h.set("X-Robots-Tag", "noindex, nofollow");
   return h;
 };
+
+const jwksCache = new Map();
+
+function getRemoteJwks(certsUrl) {
+  let jwks = jwksCache.get(certsUrl);
+  if (!jwks) {
+    jwks = createRemoteJWKSet(new URL(certsUrl));
+    jwksCache.set(certsUrl, jwks);
+  }
+  return jwks;
+}
 
 /**
  * Validates the Cloudflare Access JWT. jose handles signature verification
@@ -79,7 +98,7 @@ async function isAuthorized(request, env) {
   const assertion = request.headers.get("Cf-Access-Jwt-Assertion");
   if (!assertion) return false;
   try {
-    const jwks = createRemoteJWKSet(new URL(certsUrl));
+    const jwks = getRemoteJwks(certsUrl);
     const { payload } = await jwtVerify(assertion, jwks, {
       issuer: certsUrl.replace(/\/cdn-cgi\/access\/certs$/, ""),
       audience: aud,
@@ -111,6 +130,7 @@ export async function onRequest(context) {
     if (url.pathname === "/e2e") {
       const redirectHeaders = new Headers(SECURITY_HEADERS);
       redirectHeaders.set("Location", new URL("/e2e/", url).toString());
+      redirectHeaders.set("Cache-Control", "private, no-store");
       redirectHeaders.set("X-Robots-Tag", "noindex, nofollow");
       return new Response(null, { status: 308, headers: redirectHeaders });
     }
@@ -125,6 +145,7 @@ export async function onRequest(context) {
     // with the /e2e-scoped CSP (Allure inline bootstrap, no analytics).
     const headers = new Headers(SECURITY_HEADERS);
     headers.set("Content-Security-Policy", E2E_CSP);
+    headers.set("Cache-Control", "private, no-store");
     const contentType =
       obj.httpMetadata?.contentType ?? "application/octet-stream";
     headers.set("Content-Type", contentType);
@@ -136,14 +157,18 @@ export async function onRequest(context) {
     return new Response(obj.body, { status: 200, headers });
   }
 
-  // /qa and /ja/qa: serve the EXISTING QA SPA shell through ASSETS after
-  // auth validation (next() does not fall back to the SPA handler for these
-  // paths). The shell is the public app shell — no private data, but it must
-  // carry noindex headers + robots meta like every protected surface.
-  const isJapaneseQa = url.pathname.startsWith("/ja/qa");
-  if (url.pathname.startsWith("/qa") || isJapaneseQa) {
+  // /qa, /ja/qa, /editorial and /ja/editorial: serve the SPA shell through
+  // ASSETS only after Access JWT verification. Must explicitly merge
+  // SECURITY_HEADERS + Cache-Control: private, no-store because _headers does
+  // not apply to Pages Function responses.
+  const isJapaneseProtectedSpa =
+    url.pathname.startsWith("/ja/qa") ||
+    url.pathname.startsWith("/ja/editorial");
+  const isEnglishProtectedSpa =
+    url.pathname.startsWith("/qa") || url.pathname.startsWith("/editorial");
+  if (isEnglishProtectedSpa || isJapaneseProtectedSpa) {
     const shell = await env.ASSETS.fetch(
-      new URL(isJapaneseQa ? "/ja/index.html" : "/index.html", url),
+      new URL(isJapaneseProtectedSpa ? "/ja/index.html" : "/index.html", url),
       {
         headers: {
           "Cf-Access-Jwt-Assertion":
@@ -151,7 +176,7 @@ export async function onRequest(context) {
         },
       },
     );
-    const headers = withRobotsHeaders(shell.headers);
+    const headers = withProtectedShellHeaders(shell.headers);
     const contentType = shell.headers.get("content-type") ?? "text/html";
     headers.set("Content-Type", contentType);
     if (contentType.includes("text/html")) {
