@@ -82,6 +82,7 @@ function calculateForMode(
     visitDate: context.visitDate,
     childCount: context.childCount,
     admissionSelection: context.admissionSelection,
+    budgetTier: context.budgetTier,
     ferryTemporal: context.ferryTemporal,
   });
 }

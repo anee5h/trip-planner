@@ -168,9 +168,9 @@ export function TripCostBreakdownWidget({
         : `${t("planner.budgetEstimate.knownSubtotal")} ${formatLocalizedJPYRange(engineResult.knownSubtotal, locale)}`
       : undefined;
 
-  const displayRange = (range: [number, number]): [number, number] =>
+  const displayRange = (range: readonly [number, number]): [number, number] =>
     viewMode === "party"
-      ? range
+      ? [range[0], range[1]]
       : [Math.round(range[0] / partySize), Math.round(range[1] / partySize)];
   const displayRangeOrUndefined = (
     range: [number, number] | undefined,
@@ -189,16 +189,23 @@ export function TripCostBreakdownWidget({
   // are still honest information).
   const partialPlanLabel: string | undefined =
     planCostBreakdown?.completeness === "partial"
-      ? locale === "ja"
-        ? `${t("planner.budgetEstimate.knownSubtotal")} ${formatLocalizedJPYRange(
-            planCostBreakdown.knownSubtotal,
-            locale,
-          )}`
-        : `${t("planner.budgetEstimate.knownSubtotal")} ${formatLocalizedJPYRange(
-            planCostBreakdown.knownSubtotal,
-            locale,
-          )}`
+      ? `${t("planner.budgetEstimate.knownSubtotal")} ${formatLocalizedJPYRange(
+          planCostBreakdown.knownSubtotal,
+          locale,
+        )}`
       : undefined;
+  const expandedPartialSubtotal: [number, number] | undefined =
+    planCostBreakdown?.completeness === "partial"
+      ? displayRange(planCostBreakdown.knownSubtotal)
+      : !planCostBreakdown && engineResult?.completeness === "partial"
+        ? displayRange(engineResult.knownSubtotal)
+        : undefined;
+  const expandedPartialLabel: string | undefined = expandedPartialSubtotal
+    ? `${t("planner.budgetEstimate.knownSubtotal")} ${formatLocalizedJPYRange(
+        expandedPartialSubtotal,
+        locale,
+      )}`
+    : undefined;
   // Component ranges from the CANONICAL engine components (round-5). The
   // CostRepresentation shapes are preserved: bounded → [min,max]; otherwise
   // the component is not displayed as a numeric (handled by
@@ -225,12 +232,13 @@ export function TripCostBreakdownWidget({
       : undefined
     : componentRange(localTransportComp);
   const admissionRange: [number, number] | undefined = planCostBreakdown
-    ? // KAI-219A final repair: a not_applicable generated-plan admission is
-      // a SATISFIED non-numeric component — NO ¥0 range row, NO [0,0] in
-      // visiblePartyRanges. Free shows its [0,0] via the Free label.
-      planCostBreakdown.admission.semanticState === "not_applicable"
-      ? undefined
-      : [planCostBreakdown.admission.min, planCostBreakdown.admission.max]
+    ? // KAI-219A / KAI-434: only bounded numeric admissions emit a range.
+      // not_applicable and unknown/variable admissions stay undefined so
+      // unknown never renders as ¥0 and never enters visiblePartyRanges.
+      planCostBreakdown.admission.applicable &&
+      planCostBreakdown.admission.knownNumeric
+      ? [planCostBreakdown.admission.min, planCostBreakdown.admission.max]
+      : undefined
     : componentRange(admissionComp);
   const showAdmissionRow = planCostBreakdown
     ? planCostBreakdown.admission.semanticState !== "not_applicable"
@@ -320,30 +328,36 @@ export function TripCostBreakdownWidget({
     !planCostBreakdown && engineResult?.completeness === "partial"
       ? engineResult.missingComponents
       : [];
-  // Generated-plan partial: derive missing labels from the explicit
-  // component applicability/source fields (the plan result does not expose
-  // a canonical missingComponents array).
+  // Generated-plan partial: derive missing labels from applicability and
+  // numeric completeness so not_applicable and bounded estimates are never
+  // falsely listed as missing.
   const planMissingComponents: string[] =
     planCostBreakdown?.completeness === "partial"
       ? [
           ...(planCostBreakdown.originTransport.applicable &&
-          planCostBreakdown.originTransport.source !== "curated"
+          (!planCostBreakdown.originTransport.knownNumeric ||
+            planCostBreakdown.originTransport.tollsExcluded)
             ? [scopeLabel("origin_travel")]
             : []),
           ...(planCostBreakdown.localTransit.applicable &&
-          planCostBreakdown.localTransit.source !== "curated"
+          !planCostBreakdown.localTransit.knownNumeric
             ? [scopeLabel("local_transport")]
             : []),
-          ...(planCostBreakdown.admission.applicable &&
-          planCostBreakdown.admission.source === "curated"
-            ? []
-            : [scopeLabel("admission")]),
+          ...(planCostBreakdown.admission.semanticState ===
+            "open_ended_or_variable" ||
+          (planCostBreakdown.admission.applicable &&
+            (!planCostBreakdown.admission.knownNumeric ||
+              !planCostBreakdown.admission.satisfied))
+            ? [scopeLabel("admission")]
+            : []),
+          ...(planCostBreakdown.meals.applicable &&
+          !planCostBreakdown.meals.knownNumeric
+            ? [scopeLabel("meals")]
+            : []),
           ...(planCostBreakdown.accommodation?.applicable &&
-          planCostBreakdown.accommodation.source === "curated"
-            ? []
-            : planCostBreakdown.accommodation?.applicable
-              ? [scopeLabel("accommodation")]
-              : []),
+          !planCostBreakdown.accommodation.knownNumeric
+            ? [scopeLabel("accommodation")]
+            : []),
         ]
       : [];
   const missingComponentNames = [
@@ -719,8 +733,8 @@ export function TripCostBreakdownWidget({
                         : "Per Person Total"}
                 </span>
                 <div className="text-2xl font-extrabold text-slate-900 dark:text-white mt-0.5">
-                  {partialPlanLabel || enginePartialLabel
-                    ? (partialPlanLabel ?? enginePartialLabel)
+                  {expandedPartialLabel
+                    ? expandedPartialLabel
                     : // KAI-219A final N/A guard: a COMPLETE plan with no
                       // numeric cost claim shows the honest non-numeric
                       // summary — never an overall ¥0.

@@ -435,7 +435,7 @@ export default function Destinations() {
   const catalogContext = useMemo<RecommendationContext>(() => {
     return {
       vibe,
-      weather: { preferred: weather },
+      destinationWeather: { preferred: weather },
       // Explore 'any' (no filter) maps to the scorer default tier.
       budgetTier: budgetTier === "any" ? undefined : budgetTier,
       budget: maxBudget,
@@ -754,11 +754,10 @@ export default function Destinations() {
       if (!travelDates) return undefined;
       let evaluation = conditionById.get(dest.id);
       if (!evaluation) {
-        // The live forecast is weather at the SELECTED ORIGIN, never
-        // destination weather: it labels the calendar, it does not score
-        // destinations. Seasonal evaluation stays destination-specific.
-        // ponytail: destination-coordinate forecast fetching is a follow-up.
-        evaluation = evaluateTravelConditions(dest, travelDates, forecastMap);
+        // KAI-434: live origin forecast is display-only (never passed into
+        // ranking). Match RecommendationPipeline.ts by evaluating explicit
+        // travel dates deterministically via destination seasonal evidence.
+        evaluation = evaluateTravelConditions(dest, travelDates);
         conditionById.set(dest.id, evaluation);
       }
       return evaluation;
@@ -1259,7 +1258,6 @@ export default function Destinations() {
     suitabilities,
     interests,
     travelDates,
-    forecastMap,
     ferryTemporal,
   ]);
 
