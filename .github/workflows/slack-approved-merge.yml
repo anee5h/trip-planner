@@ -15,7 +15,7 @@ on:
     workflows: ["PR Checks", "Catalogue Integrity"]
     types: [completed]
   schedule:
-    - cron: "0 * * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
     inputs:
       pr_number:

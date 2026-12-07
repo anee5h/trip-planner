@@ -108,7 +108,6 @@ The compact job matrix below describes the implementation, not branch-protection
 | `PR Checks / catalogue-fast` | PR | `npm run validate:catalog-fast` | Fast data-quality profile | Not the full read-only audit or generated sync gate. |
 | `PR Checks / build` | PR | `npm run build`, `npm run seo:check`, bundle budget/secrets, `npm run check:pwa` | Build, SEO freshness, budget, browser-bundle secrets, PWA policy | Does not call live production headers or all Pages Function routes. |
 | `PR Checks / changed-external` | PR | `validate:images:changed`, `validate:links:changed` | Changed catalogue image/link failures | Scope is changed external assets; confirmed broken images block, while transiently inconclusive probes are reported without claiming verification. |
-| `validate.yml / Changed Catalogue Images (Push)` | Push to `main`/`dev` | `validate:images:changed --base-ref <event.before>` | Changed image fields in the pushed range | Full-history diff; confirmed broken images fail, transient inconclusive results are reported but non-blocking. |
 | `PR Checks / allure-report` | PR, `always()` after E2E/PWA/a11y | Download results, `allure generate`, strip analytics, privacy scan, upload preview artifact | Aggregated, traceable test evidence and report privacy | Artifact preview is not a production release; it is public-repo artifact data after sanitization. |
 
 The repository's current `main` branch-protection API lists only these required status contexts: `quality`, `tests`, `catalogue-fast`, `build`, and `validate-title` (strict status checks). The other PR Checks jobs still provide valuable evidence and can fail the workflow, but they must not be described as globally required branch-protection checks without re-reading repository settings.
@@ -117,9 +116,7 @@ The repository's current `main` branch-protection API lists only these required 
 
 - [`pr-title.yml`](../.github/workflows/pr-title.yml) runs on PR open/edit/synchronize/reopen and requires the conventional prefix regex. `validate-title` is branch-protection-required.
 - [`catalogue-integrity.yml`](../.github/workflows/catalogue-integrity.yml) runs on PRs to `main`/`data/collections-*` and manual dispatch. It runs `npm run check:catalog-ci`; it has no YAML path filter because [`changed-scope.ts`](../scripts/cli/changed-scope.ts) is the classifier.
-- [`destination-checks.yml`](../.github/workflows/destination-checks.yml) runs only when selected destination/catalogue/validator paths change and runs `npm run validate:catalog-fast`.
-- [`ci.yml`](../.github/workflows/ci.yml) runs on pushes to `main`, `dev`, or `release`, and PRs targeting those branches or `data/collections-*`; it runs `npm install`, Prettier check, and `npm run build`. Its `test-and-build` context is separate from the five currently required `main` contexts.
-- [`validate.yml`](../.github/workflows/validate.yml) runs Fast Validation on push/PR, adds a changed-image-only gate for direct pushes, and separates nightly/manual deterministic data quality from the remote image monitor.
+- [`validate.yml`](../.github/workflows/validate.yml) runs on the nightly schedule and manual dispatch, separating deterministic data quality from the remote image monitor.
 
 ### PR review gate (Slack)
 
@@ -182,22 +179,21 @@ Configuration: secret `AUTOMERGE_TOKEN` (the PAT keep-prs-fresh uses; it also ma
 
 ## 5. Fast PR versus nightly, manual, and release validation
 
-`validate.yml` is intentionally conditional:
+`validate.yml` runs only on the nightly schedule (`0 19 * * *`, 19:00 UTC) or `workflow_dispatch`:
 
-- **Fast Validation** runs only when `github.event_name` is `push` or `pull_request`: Node 22, `npm ci`, lint, `tsc --noEmit`, build, translation parity, and editorial-freshness report.
-- **Deterministic Data Quality** runs only for the nightly schedule (`0 19 * * *`, 19:00 UTC) or `workflow_dispatch`: `npm run validate-all -- --profile deterministic`, translation parity, editorial-freshness report, and deterministic report artifacts. All non-image validators and local image/catalogue rules remain blocking; no live image requests are made in this job.
+- **Deterministic Data Quality** runs `npm run validate-all -- --profile deterministic`, translation parity, editorial-freshness report, and deterministic report artifacts. All non-image validators and local image/catalogue rules remain blocking; no live image requests are made in this job.
 - **Catalog Image Monitor** runs on the same nightly/manual triggers with a 30-minute ceiling. It verifies the full remote image catalogue and writes a step summary plus JSON/Markdown artifacts. Confirmed broken/policy-invalid URLs fail; transiently inconclusive probes are warnings and make the result explicitly `INCOMPLETE`, not a remote pass.
-- On a PR, `PR Checks / changed-external` checks changed image URLs. On a push to `main`/`dev`, `Changed Catalogue Images (Push)` uses `github.event.before` as its diff base. Both skip when no image fields changed; neither claims full-catalogue remote verification. The nightly/manual jobs are separate. See [Catalogue image validation](catalog-image-validation.md) for the three-state model and retry/circuit policy.
+- On a PR, `PR Checks / changed-external` checks changed image URLs and skips when no image fields changed; it does not claim full-catalogue remote verification. Direct pushes to `main` rely on the nightly image monitor rather than a separate push job. See [Catalogue image validation](catalog-image-validation.md) for the three-state model and retry/circuit policy.
 
 `npm run check:catalog-ci` has a second intentional conditional boundary. [`changed-scope.ts`](../scripts/cli/changed-scope.ts) treats `src/shared/data/`, `public/data/`, `scripts/`, `src/shared/types/`, workflow files, and package manifests as catalogue-affecting; otherwise its catalogue-audit stage prints a skip notice and exits zero. The top-level npm script then continues with its additional KAI-89, model, destination-completeness, and deprecated-field checks. A successful catalogue-stage skip means “this diff was classified as irrelevant,” not “every catalogue record was revalidated.” When relevant, the stage runs the read-only audit/warning-baseline and generated-file sync/idempotency checks.
 
 The aggregate scripts in [`package.json`](../package.json) are useful local recipes but are not silently equivalent to workflow jobs:
 
 - `npm run verify:pr` delegates to `scripts/verify.mjs --full`, chaining unit tests, TypeScript, KAI-256 typecheck, lint, formatting, i18n/localization, branding, `check:unknown-not-zero`, `check:workflow-safety`, fast catalogue, catalogue CI, build, SEO freshness, and Pages Function verification. The current PR workflow decomposes these concerns into jobs and does **not** invoke `verify:pr` as one command.
-- `npm run release:verify` chains unit tests, dry-run pipeline, full validation, i18n/branding, TypeScript, lint, build, and formatting. [`release-verify.yml`](../.github/workflows/release-verify.yml) invokes it only for a `v*.*.*` tag after checking tag/package version equality; it is not an automatic PR or deployment gate.
+- `npm run release:verify` chains unit tests, dry-run pipeline, full validation, i18n/branding, TypeScript, lint, build, and formatting as a local recipe; it is not an automatic PR or deployment gate.
 - There is no repository evidence here that a Cloudflare deployment is automatically blocked by `verify:pr`, `release:verify`, or a green PR. Treat production release/deploy approval and secret/binding configuration as owner-managed unless a separate deployment workflow or branch rule proves otherwise.
 
-Additional non-PR or owner-triggered evidence includes [`catalogue-health.yml`](../.github/workflows/catalogue-health.yml) (weekly/manual full catalogue validation), [`editorial-freshness.yml`](../.github/workflows/editorial-freshness.yml) (weekly/manual report), and [`security-smoke.yml`](../.github/workflows/security-smoke.yml) (daily/manual build, bundle scan, and live `https://meguruto.app` security-header/404 smoke). The security smoke classifies a Cloudflare challenge separately; it does not turn a challenge into an application pass.
+Additional non-PR or owner-triggered evidence includes [`security-smoke.yml`](../.github/workflows/security-smoke.yml) (daily/manual build, bundle scan, and live `https://meguruto.app` security-header/404 smoke). The security smoke classifies a Cloudflare challenge separately; it does not turn a challenge into an application pass.
 
 ### Scheduled production monitor
 
