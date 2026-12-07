@@ -399,7 +399,9 @@ export async function routeCar(
     distanceKm: summary.distance / 1000,
     durationMinutes: summary.duration / 60,
     toll: { state: "unknown", basis: "unspecified" },
-    confidence: "verified",
+    // Origin is rounded to ~1 km before routing for privacy (HeiGIT terms), so
+    // the route is an approximate-origin estimate rather than an exact-point route.
+    confidence: "estimated",
     completeness: "complete",
   };
 }

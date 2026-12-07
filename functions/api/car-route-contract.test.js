@@ -71,6 +71,8 @@ describe("car-route client/server contract", () => {
 
     expect(route.outbound.availability).toBe("available");
     expect(route.returnRoute.availability).toBe("available");
+    expect(route.outbound.confidence).toBe("estimated");
+    expect(route.returnRoute.confidence).toBe("estimated");
     expect(isCarRoundTripRouteForDestination(destination, route, origin)).toBe(
       true,
     );

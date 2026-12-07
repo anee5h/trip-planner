@@ -87,7 +87,7 @@ describe("routeCar canonical mapping", () => {
       direction: "outbound",
       distanceKm: 123.456,
       durationMinutes: 131.5,
-      confidence: "verified",
+      confidence: "estimated",
       completeness: "complete",
       retrievedAt: "2026-09-03T00:00:00.000Z",
       destination: {
