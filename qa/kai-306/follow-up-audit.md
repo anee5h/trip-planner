@@ -440,3 +440,27 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### usui-third-bridge
 
 - Changed paths: `content.en.reservation`, `content.ja.reservation`, `reservation`, `reservationJa`.
+
+## 9. KAI-341 — replace unlicensed hero photos and add area photo subjects
+
+- Date: 2026-12-07.
+- Reason: Replaced three unlicensed hero images (one iStock photo on Toki Messe Niigata and two all-rights-reserved venue images on Seiko Museum Ginza and Tachikawa Manga Park) with Wikimedia Commons CC-licensed photos and added bilingual heroImageSubject captions for the two area photos so every surface describes the photo subject accurately.
+- Related PR: [Legal audit fixes: photo licensing, location rounding, and privacy notice](https://github.com/anee5h/trip-planner/pull/591) (Open for review).
+- Canonical SHA-256: `f69e6d50f395` → `2188fa5caf15`.
+- Revert: no.
+
+- Source (2026-12-07): [https://commons.wikimedia.org/wiki/File:Niigata_Toki_Messe_Bandaijima_Park_Tempi_Sep2021.jpg](https://commons.wikimedia.org/wiki/File:Niigata_Toki_Messe_Bandaijima_Park_Tempi_Sep2021.jpg).
+- Source (2026-12-07): [https://commons.wikimedia.org/wiki/File:Ginza_4-Chome_Crossing_2021-04-28.jpg](https://commons.wikimedia.org/wiki/File:Ginza_4-Chome_Crossing_2021-04-28.jpg).
+- Source (2026-12-07): [https://commons.wikimedia.org/wiki/File:%E7%AB%8B%E5%B7%9D%E9%A7%85%E5%8D%97%E5%8F%A3%E6%9D%B1%E5%81%B4%E3%80%81%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E8%BF%91%E3%81%8F_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:%E7%AB%8B%E5%B7%9D%E9%A7%85%E5%8D%97%E5%8F%A3%E6%9D%B1%E5%81%B4%E3%80%81%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E8%BF%91%E3%81%8F_-_panoramio.jpg).
+
+### toki-messe-tower-niigata
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### seiko-museum-ginza
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `heroImageSubject`.
+
+### tachikawa-manga-park
+
+- Changed paths: `heroImage`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `image`, `heroImageSubject`.
