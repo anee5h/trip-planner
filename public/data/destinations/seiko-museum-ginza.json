@@ -39,7 +39,7 @@
     "Chuo City",
     "destination-hub-expansion"
   ],
-  "heroImage": "https://museum.seiko.co.jp/common/img/ogp.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Ginza_4-Chome_Crossing_2021-04-28.jpg/1920px-Ginza_4-Chome_Crossing_2021-04-28.jpg",
   "coordinates": {
     "lat": 35.6712,
     "lng": 139.7645
@@ -149,12 +149,12 @@
     "confidence": "low"
   },
   "officialWebsite": "https://museum.seiko.co.jp/en/",
-  "image": "https://museum.seiko.co.jp/common/img/ogp.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Ginza_4-Chome_Crossing_2021-04-28.jpg/1920px-Ginza_4-Chome_Crossing_2021-04-28.jpg",
   "imageMetadata": {
-    "source": "Official venue website",
-    "license": "Official website image; all rights reserved",
-    "attribution": "Seiko Museum Ginza",
-    "sourceUrl": "https://museum.seiko.co.jp/en/"
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "Asanagi",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginza_4-Chome_Crossing_2021-04-28.jpg"
   },
   "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",

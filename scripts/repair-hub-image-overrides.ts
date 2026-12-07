@@ -27,10 +27,11 @@ const overrides: Record<
     license: "Public domain",
   },
   "seiko-museum-ginza": {
-    url: "https://museum.seiko.co.jp/common/img/ogp.jpg",
-    sourceUrl: "https://museum.seiko.co.jp/en/",
-    attribution: "Seiko Museum Ginza",
-    license: "Official website image; all rights reserved",
+    url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Ginza_4-Chome_Crossing_2021-04-28.jpg/1920px-Ginza_4-Chome_Crossing_2021-04-28.jpg",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Ginza_4-Chome_Crossing_2021-04-28.jpg",
+    attribution: "Asanagi",
+    license: "CC0",
   },
   "sugamo-jizo-dori": {
     url: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Sugamo_Jizodori_Sh%C5%8Dtengai.jpg?width=1600",
@@ -52,10 +53,11 @@ const overrides: Record<
     license: "CC BY-SA / Public domain status as marked on source",
   },
   "tachikawa-manga-park": {
-    url: "https://mangapark.jp/img/page/about/img01.jpg",
-    sourceUrl: "https://mangapark.jp/about/",
-    attribution: "Tachikawa Manga Park",
-    license: "Official website image; all rights reserved",
+    url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/JR_Tachikawa_station_north_exit.jpg/1920px-JR_Tachikawa_station_north_exit.jpg",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:JR_Tachikawa_station_north_exit.jpg",
+    attribution: "Jun OHWADA",
+    license: "CC BY 2.0",
   },
   "nozuta-park": {
     url: "https://commons.wikimedia.org/wiki/Special:Redirect/file/NozutaPark.jpg?width=1600",
