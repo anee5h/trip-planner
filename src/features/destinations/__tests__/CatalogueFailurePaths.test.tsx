@@ -127,7 +127,7 @@ describe("KAI-121 failure semantics (summary retained)", () => {
         )
       : 0;
     const cardCount = host!.querySelectorAll(
-      "a[href^='/destinations/'], [role='button']",
+      "a[href^='/destinations/']",
     ).length;
     expect(count > 0 || cardCount > 0).toBe(true);
   });

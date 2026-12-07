@@ -1,4 +1,5 @@
 import { memo, useId } from "react";
+import { DEFAULT_PUBLIC_MODES } from "@/shared/utils/transportPreferences";
 import type { Destination } from "@/shared/types/destination";
 import type { JourneyScope } from "@/shared/types/journey";
 import { ScrollContainer } from "@/shared/components/ui/ScrollContainer";
@@ -37,7 +38,7 @@ export function DestinationDetailRail({
   visitDate,
   childCount,
   carMode = "none",
-  publicModes = ["train", "shinkansen", "bus", "flight"],
+  publicModes = DEFAULT_PUBLIC_MODES,
   previousLabel,
   nextLabel,
   compact = false,

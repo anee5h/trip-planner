@@ -74,6 +74,22 @@ describe("check-bundle-secrets", () => {
     );
   });
 
+  it("catches OPENROUTESERVICE_API_KEY, ODPT_API_KEY, and acl:consumerKey credentials", () => {
+    expect(
+      findSecretViolations(
+        `const OPENROUTESERVICE_API_KEY = "${"E".repeat(24)}";`,
+      ),
+    ).toContain("generic long secret assignment");
+    expect(
+      findSecretViolations(`const ODPT_API_KEY = "${"F".repeat(24)}";`),
+    ).toContain("generic long secret assignment");
+    expect(
+      findSecretViolations(
+        `https://api.odpt.org/api/v4/odpt:Station?acl:consumerKey=${"G".repeat(20)}`,
+      ),
+    ).toContain("ODPT consumerKey query credential");
+  });
+
   it("allows sb_publishable_... client keys", () => {
     const violations = findSecretViolations(
       `const supabase = createClient(url, "${FAKE_PUBLISHABLE}");`,

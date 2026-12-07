@@ -35,6 +35,8 @@
  *   deployment and validated against an allow-list of hosts.
  */
 
+import { readBoundedText } from "../_request-guards.js";
+
 export const ODPT_DEFAULT_BASE_URL = "https://api.odpt.org/api/v4";
 
 /** Hosts a deployment may point the base URL at, unless extended by config. */
@@ -1263,12 +1265,13 @@ function failure(operation, resource, sourceUrl, errorCode, now) {
 }
 
 async function readArrayPayload(response) {
-  let text;
-  try {
-    text = await response.text();
-  } catch {
-    return { kind: "unreadable" };
+  const bounded = await readBoundedText(response, ODPT_MAX_RESPONSE_BYTES);
+  if (!bounded.ok) {
+    return bounded.error === "payload_too_large"
+      ? { kind: "too_large" }
+      : { kind: "unreadable" };
   }
+  const text = bounded.text;
   if (text.length > ODPT_MAX_RESPONSE_BYTES) {
     return { kind: "too_large" };
   }

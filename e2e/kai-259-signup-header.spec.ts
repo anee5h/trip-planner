@@ -2,10 +2,11 @@ import { expect, test } from "./fixtures";
 
 /**
  * KAI-259 header/funnel coverage runs with the deterministic auth fixture.
- * A11Y_E2E=1 builds against the fake a11y Supabase project, so these tests
- * never create or mutate a production account.
+ * Both E2E_AUTH_FIXTURE=1 (PR E2E bins) and A11Y_E2E=1 (a11y preview) wire
+ * the fake a11y Supabase project, so these tests never touch production.
  */
-const RUN = process.env.A11Y_E2E === "1";
+const RUN =
+  process.env.E2E_AUTH_FIXTURE === "1" || process.env.A11Y_E2E === "1";
 
 const isMobile = (projectName: string) => projectName === "chromium-mobile";
 

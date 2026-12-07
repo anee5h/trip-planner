@@ -63,15 +63,24 @@ export default function RainPlanBRecommendations({
     };
   }, [coordinates, enabled, forecastDate, forecastKey]);
 
+  const forecast =
+    forecastState?.key === forecastKey ? forecastState.forecast : null;
+  const shouldFetchNearby = Boolean(
+    enabled &&
+    relationshipStatus === "ready" &&
+    forecast &&
+    isHeavyRainWeatherCode(forecast.weatherCode),
+  );
+
   const nearbyPlaces = useMemo(
     () =>
-      relationshipStatus === "ready"
+      shouldFetchNearby
         ? DestinationRelationshipService.getNearbyDestinations(destination)
         : [],
-    [destination, relationshipStatus],
+    [destination, shouldFetchNearby],
   );
   useEffect(() => {
-    if (!enabled || relationshipStatus !== "ready") return;
+    if (!shouldFetchNearby) return;
 
     let cancelled = false;
     Promise.all(
@@ -95,7 +104,7 @@ export default function RainPlanBRecommendations({
     return () => {
       cancelled = true;
     };
-  }, [enabled, locale, nearbyKey, nearbyPlaces, relationshipStatus]);
+  }, [locale, nearbyKey, nearbyPlaces, shouldFetchNearby]);
   const fullNearbyPlaces = useMemo(
     () => (fullNearbyState?.key === nearbyKey ? fullNearbyState.places : []),
     [fullNearbyState, nearbyKey],
@@ -107,8 +116,6 @@ export default function RainPlanBRecommendations({
         : [],
     [destination, forecastDate, fullNearbyPlaces],
   );
-  const forecast =
-    forecastState?.key === forecastKey ? forecastState.forecast : null;
 
   if (
     !enabled ||

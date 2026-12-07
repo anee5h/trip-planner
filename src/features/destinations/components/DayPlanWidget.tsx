@@ -72,8 +72,10 @@ interface DayPlanWidgetProps {
   defaultPlanType?: DayPlanType;
   /** When true, full-day plans are hidden because there are not enough stops. */
   fullDayDisabled?: boolean;
-  /** KAI-121: full-catalogue loader state (provided by the parent so
-   *  eligibility and Generate share one verdict). */
+  /** KAI-121 / KAI-436: full-catalogue loader state (deferred until planner
+   *  interaction so cold detail landings skip the 8.6 MB full index). */
+  catalogueReady?: boolean;
+  onRequestCatalogue?: () => void;
   catalogueLoading?: boolean;
   catalogueError?: string | null;
   onRetryCatalogue?: () => void;
@@ -121,6 +123,8 @@ export function DayPlanWidget({
   startTimeProvenance: callerStartTimeProvenance,
   defaultPlanType,
   fullDayDisabled = false,
+  catalogueReady = true,
+  onRequestCatalogue,
   catalogueLoading = false,
   catalogueError = null,
   onRetryCatalogue,
@@ -185,10 +189,22 @@ export function DayPlanWidget({
     onPlanGeneratedRef.current = onPlanGenerated;
   }, [onPlanGenerated]);
 
+  const prevResetKeyRef = useRef(
+    `${destination.id}|${duration ?? ""}|${callerStartTimeProvenance ?? ""}`,
+  );
+  const hasUserEditedDurationRef = useRef(false);
+  const hasUserEditedStartTimeRef = useRef(false);
+  const availableMinutesRef = useRef(availableMinutes);
+  useLayoutEffect(() => {
+    availableMinutesRef.current = availableMinutes;
+  }, [availableMinutes]);
+
   // Reset destination-specific state when the destination or its eligibility
   // changes. useState initializers only run once, so navigating between a
   // full-day-capable destination and a half-day-only one would otherwise keep
-  // stale planType / duration state.
+  // stale planType / duration state. Keep an already-open Customize form open
+  // (and preserve any in-progress user edits) when confirmed eligibility
+  // settles for the same destination, unless the destination is ineligible.
   useEffect(() => {
     const nextPlanType = getInitialDayPlanType(
       duration,
@@ -196,22 +212,57 @@ export function DayPlanWidget({
       fullDayDisabled,
     );
     const nextMinutes = getInitialAvailableMinutes(nextPlanType);
+    const resetKey = `${destination.id}|${duration ?? ""}|${callerStartTimeProvenance ?? ""}`;
+    const destinationOrContextChanged = prevResetKeyRef.current !== resetKey;
+    prevResetKeyRef.current = resetKey;
 
-    setPlanType(nextPlanType);
-    setStartTimeProvenance(callerStartTimeProvenance ?? "default");
-    setAvailableMinutes(nextMinutes);
-    setDurationPreset(String(nextMinutes));
-    setGeneratedPlan(null);
-    setHasGenerated(false);
-    setShowConfig(false);
-    setShowAdvancedOptions(false);
-    onPlanGeneratedRef.current?.(null);
+    if (destinationOrContextChanged) {
+      hasUserEditedDurationRef.current = false;
+      hasUserEditedStartTimeRef.current = false;
+      setPlanType(nextPlanType);
+      setStartTimeProvenance(callerStartTimeProvenance ?? "default");
+      setAvailableMinutes(nextMinutes);
+      setDurationPreset(String(nextMinutes));
+      setGeneratedPlan(null);
+      setHasGenerated(false);
+      setShowConfig(false);
+      setShowAdvancedOptions(false);
+      onPlanGeneratedRef.current?.(null);
+      return;
+    }
+
+    if (!hasUserEditedDurationRef.current) {
+      setPlanType(nextPlanType);
+      setAvailableMinutes(nextMinutes);
+      setDurationPreset(String(nextMinutes));
+    } else {
+      setPlanType(
+        getPlanTypeForAvailableMinutes(
+          availableMinutesRef.current,
+          fullDayDisabled,
+        ),
+      );
+    }
+
+    if (!hasUserEditedStartTimeRef.current) {
+      setStartTimeProvenance(callerStartTimeProvenance ?? "default");
+    }
+
+    if (catalogueReady && !eligible) {
+      setShowConfig(false);
+      setShowAdvancedOptions(false);
+      setGeneratedPlan(null);
+      setHasGenerated(false);
+      onPlanGeneratedRef.current?.(null);
+    }
   }, [
     destination.id,
     duration,
     defaultPlanType,
     fullDayDisabled,
     callerStartTimeProvenance,
+    catalogueReady,
+    eligible,
   ]);
 
   const resultRef = useRef<HTMLDivElement>(null);
@@ -242,7 +293,17 @@ export function DayPlanWidget({
     }
   };
 
+  const pendingGenerateRef = useRef<{
+    requested: boolean;
+    forcePlanType?: DayPlanType;
+  }>({
+    requested: false,
+  });
+
   const handleCustomize = () => {
+    if (!catalogueReady) {
+      onRequestCatalogue?.();
+    }
     setShowConfig(true);
     trackCreationStarted(true);
   };
@@ -250,8 +311,15 @@ export function DayPlanWidget({
   const handleGeneratePlan = async (
     e?: React.FormEvent,
     forcePlanType?: DayPlanType,
+    forceAvailableMinutes?: number,
   ) => {
     if (e) e.preventDefault();
+    if (!catalogueReady && !catalogueError) {
+      pendingGenerateRef.current = { requested: true, forcePlanType };
+      onRequestCatalogue?.();
+      setShowConfig(false);
+      return;
+    }
     // KAI-121: never generate against an empty full catalogue — the full
     // index must be loaded first (no race). On failure, the error state
     // with Retry is shown instead.
@@ -260,7 +328,12 @@ export function DayPlanWidget({
       return;
     }
     const activePlanType = forcePlanType || planType;
+    const activeAvailableMinutes = forceAvailableMinutes ?? availableMinutes;
     if (forcePlanType) setPlanType(forcePlanType);
+    if (forceAvailableMinutes !== undefined) {
+      setAvailableMinutes(forceAvailableMinutes);
+      setDurationPreset(String(forceAvailableMinutes));
+    }
 
     const isRegen = hasGenerated;
     const requestedDestinationId = destination.id;
@@ -270,7 +343,7 @@ export function DayPlanWidget({
       duration,
       planType: activePlanType,
       startTime,
-      availableMinutes,
+      availableMinutes: activeAvailableMinutes,
       pace,
       partySize,
       catchmentScope,
@@ -321,6 +394,33 @@ export function DayPlanWidget({
       resultRef.current?.focus();
     }, 100);
   };
+
+  useEffect(() => {
+    if (!pendingGenerateRef.current.requested) return;
+    if (catalogueError) {
+      pendingGenerateRef.current = { requested: false };
+      return;
+    }
+    if (!catalogueReady || catalogueLoading) return;
+    const { forcePlanType } = pendingGenerateRef.current;
+    pendingGenerateRef.current = { requested: false };
+    if (eligible) {
+      const resolvedPlanType =
+        forcePlanType ??
+        getInitialDayPlanType(duration, defaultPlanType, fullDayDisabled);
+      const resolvedMinutes = getInitialAvailableMinutes(resolvedPlanType);
+      void handleGeneratePlan(undefined, resolvedPlanType, resolvedMinutes);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [
+    catalogueReady,
+    catalogueLoading,
+    catalogueError,
+    eligible,
+    duration,
+    defaultPlanType,
+    fullDayDisabled,
+  ]);
 
   const handleStartOver = () => {
     setHasGenerated(false);
@@ -654,6 +754,7 @@ export function DayPlanWidget({
                 <select
                   value={startTime}
                   onChange={(e) => {
+                    hasUserEditedStartTimeRef.current = true;
                     setStartTime(e.target.value);
                     setStartTimeProvenance("explicit");
                   }}
@@ -677,6 +778,7 @@ export function DayPlanWidget({
                 <select
                   value={durationPreset}
                   onChange={(e) => {
+                    hasUserEditedDurationRef.current = true;
                     setDurationPreset(e.target.value);
                     if (e.target.value !== "custom") {
                       const nextMinutes = Number(e.target.value);
@@ -716,6 +818,7 @@ export function DayPlanWidget({
                     max={720}
                     value={availableMinutes}
                     onChange={(e) => {
+                      hasUserEditedDurationRef.current = true;
                       const nextMinutes = Math.max(
                         60,
                         Math.min(720, Number(e.target.value) || 60),
@@ -896,7 +999,11 @@ export function DayPlanWidget({
                 </Button>
                 <Button
                   type="submit"
-                  disabled={catalogueLoading || Boolean(catalogueError)}
+                  disabled={
+                    catalogueLoading ||
+                    Boolean(catalogueError) ||
+                    (catalogueReady && !eligible)
+                  }
                   className="bg-emerald-700 hover:bg-emerald-800 text-white rounded-xl min-h-[44px] text-xs font-bold px-5 disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                   {locale === "ja"

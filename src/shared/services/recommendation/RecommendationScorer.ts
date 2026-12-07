@@ -565,10 +565,18 @@ export function calculateScore(
     const isCold =
       actual?.temperatureC !== undefined && actual.temperatureC <= 10;
 
-    if (isRaining) {
-      const indoor = dest.indoorPercent || 0;
-      score += (indoor / 100) * SCORING_WEIGHTS.ENV_RAIN_INDOOR_MULTIPLIER;
-      if (indoor < 30) score -= SCORING_WEIGHTS.ENV_RAIN_POOR_INDOOR_PENALTY;
+    const knownIndoorPercent =
+      typeof dest.indoorPercent === "number" &&
+      Number.isFinite(dest.indoorPercent)
+        ? dest.indoorPercent
+        : undefined;
+
+    if (isRaining && knownIndoorPercent !== undefined) {
+      score +=
+        (knownIndoorPercent / 100) * SCORING_WEIGHTS.ENV_RAIN_INDOOR_MULTIPLIER;
+      if (knownIndoorPercent < 30) {
+        score -= SCORING_WEIGHTS.ENV_RAIN_POOR_INDOOR_PENALTY;
+      }
     }
     if (isHot) {
       score += ratingScore(
@@ -585,10 +593,12 @@ export function calculateScore(
         score -= ratingScore(SCORING_WEIGHTS.ENV_TEMP_PENALTY);
     }
 
-    if (preferred === "rainy") {
-      const indoor = dest.indoorPercent || 0;
-      score += (indoor / 100) * SCORING_WEIGHTS.ENV_RAIN_INDOOR_MULTIPLIER;
-      if (indoor < 30) score -= SCORING_WEIGHTS.ENV_RAIN_POOR_INDOOR_PENALTY;
+    if (preferred === "rainy" && knownIndoorPercent !== undefined) {
+      score +=
+        (knownIndoorPercent / 100) * SCORING_WEIGHTS.ENV_RAIN_INDOOR_MULTIPLIER;
+      if (knownIndoorPercent < 30) {
+        score -= SCORING_WEIGHTS.ENV_RAIN_POOR_INDOOR_PENALTY;
+      }
     }
     if (preferred === "hot") {
       score += ratingScore(

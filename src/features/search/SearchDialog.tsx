@@ -52,6 +52,7 @@ export function SearchDialog({
   useEffect(() => {
     if (!isOpen) return;
     const previouslyFocused = document.activeElement as HTMLElement | null;
+    inputRef.current?.focus();
 
     function handleTab(e: KeyboardEvent) {
       const container = containerRef.current;
@@ -155,7 +156,6 @@ export function SearchDialog({
             <input
               ref={inputRef}
               type="text"
-              autoFocus
               aria-label={t("search.label")}
               value={query}
               onChange={(e) => onQueryChange(e.target.value)}

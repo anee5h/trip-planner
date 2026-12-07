@@ -1,3 +1,4 @@
+import { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import { useTripStore } from "@/shared/hooks/useTripStore";
 import { Button } from "@/shared/components/ui/button";
@@ -17,17 +18,99 @@ import {
   localizePlaceLabel,
 } from "@/shared/utils/placeLabels";
 import { useComparedDestinations } from "../useComparedDestinations";
+import { getCompareJourneyModes, resolveCompareOrigin } from "../Compare";
+import {
+  getDecisionOneWayMinutes,
+  getOriginAwareTransportEstimate,
+  getTravelDecisionSemantics,
+} from "@/shared/services/transport/OriginAwareTransportService";
+import { travelDateToDate } from "@/shared/utils/travelDate";
+import { formatTravelEstimateLabel } from "@/shared/services/transport/formatters";
 
 interface CompareModalProps {
   isOpen: boolean;
   onClose: () => void;
+  opener?: HTMLElement | null;
+  fallbackFocus?: HTMLElement | null;
 }
 
-export default function CompareModal({ isOpen, onClose }: CompareModalProps) {
-  const { compareList, toggleCompare, clearCompare } = useTripStore();
+export default function CompareModal({
+  isOpen,
+  onClose,
+  opener: openerTarget,
+  fallbackFocus,
+}: CompareModalProps) {
+  const {
+    compareList,
+    toggleCompare,
+    clearCompare,
+    homeStationCoords,
+    homeStationTransportZoneId,
+  } = useTripStore();
   const { tripContext, hasExplicitTripContext } = useOptionalTripContext();
   const { t } = useTranslation();
   const { locale } = useLocale();
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const closeRef = useRef(onClose);
+  useEffect(() => {
+    closeRef.current = onClose;
+  }, [onClose]);
+  useEffect(() => {
+    if (!isOpen) return;
+    const dialog = dialogRef.current;
+    if (!dialog) return;
+    const opener =
+      openerTarget ?? (document.activeElement as HTMLElement | null);
+    const getFocusable = () =>
+      Array.from(
+        dialog.querySelectorAll<HTMLElement>(
+          'button:not([disabled]), input:not([disabled]), textarea:not([disabled]), select:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])',
+        ),
+      );
+    (getFocusable()[0] ?? dialog).focus();
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      const eventDialog =
+        event.target instanceof Element
+          ? event.target.closest<HTMLElement>('[role="dialog"]')
+          : null;
+      if (eventDialog && eventDialog !== dialog) return;
+      if (event.key === "Escape") {
+        if (event.defaultPrevented || event.isComposing) return;
+        event.preventDefault();
+        closeRef.current();
+        return;
+      }
+      if (event.key !== "Tab") return;
+      const focusable = getFocusable();
+      if (focusable.length === 0) {
+        event.preventDefault();
+        dialog.focus();
+        return;
+      }
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (!dialog.contains(document.activeElement)) {
+        event.preventDefault();
+        (event.shiftKey ? last : first).focus();
+      } else if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    };
+    document.addEventListener("keydown", handleKeyDown);
+    return () => {
+      document.removeEventListener("keydown", handleKeyDown);
+      if (opener && opener !== document.body && opener.isConnected) {
+        opener.focus();
+      } else if (fallbackFocus?.isConnected) {
+        fallbackFocus.focus();
+      }
+    };
+  }, [fallbackFocus, isOpen, openerTarget]);
   const {
     status,
     places: compareDestinations,
@@ -60,13 +143,43 @@ export default function CompareModal({ isOpen, onClose }: CompareModalProps) {
   );
   const minBudget = knownBudgets.length > 0 ? getMin(knownBudgets) : null;
 
-  const travelTimes = compareDestinations.map((d) => {
-    const times = Object.values(d.transportOptions || {}).filter(
-      (t): t is number => t !== undefined,
-    );
-    return times.length > 0 ? Math.min(...times) : 999;
+  const compareOrigin = resolveCompareOrigin({
+    tripContextOrigin: hasExplicitTripContext ? tripContext.origin : null,
+    homeStationCoords,
+    homeStationTransportZoneId,
   });
-  const minTravelTime = getMin(travelTimes);
+  const compareJourneyModes = getCompareJourneyModes({
+    hasExplicitTripContext,
+    publicModes: tripContext.publicModes,
+    carMode: tripContext.carMode,
+  });
+  const compareFerryTemporal = tripContext.travelDate
+    ? { travelDate: travelDateToDate(tripContext.travelDate) }
+    : undefined;
+  const compareTransportEstimates = compareDestinations.map((dest) =>
+    compareOrigin.homeStationCoords && compareJourneyModes.length > 0
+      ? getOriginAwareTransportEstimate(
+          dest,
+          {
+            homeStationCoords: compareOrigin.homeStationCoords,
+            originZoneId: compareOrigin.originZoneId,
+            ferryTemporal: compareFerryTemporal,
+          },
+          compareJourneyModes,
+        )
+      : null,
+  );
+  const reliableCompareMinutes = compareTransportEstimates
+    .filter(
+      (estimate): estimate is NonNullable<typeof estimate> =>
+        estimate !== null &&
+        getTravelDecisionSemantics(estimate) === "reliable",
+    )
+    .map((estimate) => getDecisionOneWayMinutes(estimate));
+  const minReliableCompareMinutes =
+    reliableCompareMinutes.length > 0
+      ? Math.min(...reliableCompareMinutes)
+      : undefined;
 
   // Beta product decision (KAI-89): the overall destination score is hidden
   // from CompareModal too. The couple row remains the legacy ratings
@@ -76,6 +189,11 @@ export default function CompareModal({ isOpen, onClose }: CompareModalProps) {
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/70 backdrop-blur-md animate-in fade-in duration-200">
       <div
+        ref={dialogRef}
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="compare-modal-title"
+        tabIndex={-1}
         className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl w-full max-w-6xl max-h-[90vh] flex flex-col shadow-2xl overflow-hidden animate-in zoom-in-95 duration-200"
         onClick={(e) => e.stopPropagation()}
       >
@@ -86,7 +204,10 @@ export default function CompareModal({ isOpen, onClose }: CompareModalProps) {
               <Scale className="w-5 h-5" />
             </div>
             <div>
-              <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
+              <h2
+                id="compare-modal-title"
+                className="text-xl font-extrabold text-slate-900 dark:text-white"
+              >
                 {t("ui.compare")}
               </h2>
               <p className="text-xs text-slate-500 dark:text-slate-300">
@@ -164,8 +285,15 @@ export default function CompareModal({ isOpen, onClose }: CompareModalProps) {
                 const cost = budgets[idx];
                 const costRange = engineBudgetRanges[idx];
                 const isLowestBudget = cost === minBudget;
-                const time = travelTimes[idx];
-                const isFastest = time === minTravelTime && time !== 999;
+                const transportEstimate = compareTransportEstimates[idx];
+                const isReliableTravel =
+                  transportEstimate !== null &&
+                  getTravelDecisionSemantics(transportEstimate) === "reliable";
+                const isFastest =
+                  isReliableTravel &&
+                  minReliableCompareMinutes !== undefined &&
+                  getDecisionOneWayMinutes(transportEstimate) ===
+                    minReliableCompareMinutes;
 
                 return (
                   <div
@@ -248,10 +376,11 @@ export default function CompareModal({ isOpen, onClose }: CompareModalProps) {
                         </span>
                         <div className="flex items-center gap-1.5">
                           <span className="font-semibold text-slate-800 dark:text-slate-200 text-xs">
-                            {time !== 999
-                              ? locale === "ja"
-                                ? `${time}分`
-                                : `${time}m`
+                            {transportEstimate
+                              ? formatTravelEstimateLabel(
+                                  transportEstimate,
+                                  locale,
+                                )
                               : t("compare.unavailable")}
                           </span>
                           {isFastest && (
