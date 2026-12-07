@@ -8,6 +8,7 @@ import {
   peekPendingPersistenceIntent,
   setPendingPersistenceIntent,
 } from "@/shared/services/auth/PendingPersistenceIntent";
+import { stripJaPrefix } from "@/shared/utils/localePath";
 import { useCatalogue } from "@/shared/hooks/useCatalogue";
 import type { Destination } from "@/shared/types/destination";
 import DestinationCard from "@/features/destinations/components/DestinationCard";
@@ -129,7 +130,7 @@ export default function MyTrips() {
     const intent = peekPendingPersistenceIntent();
     if (intent?.type !== "my_trips") return;
     const currentPath = `${location.pathname}${location.search}${location.hash}`;
-    if (intent.returnPath !== currentPath) return;
+    if (stripJaPrefix(intent.returnPath) !== stripJaPrefix(currentPath)) return;
 
     discardPendingPersistenceIntent();
     setNewTripOpener(null);

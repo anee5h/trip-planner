@@ -27,6 +27,8 @@ import type {
 } from "@/shared/hooks/useTripStore";
 import { resolveOriginTransportZone } from "@/shared/services/transport/TransportTopologyService";
 import { withJwtFutureRecovery } from "@/shared/hooks/jwtRecovery";
+import { reportError } from "@/shared/utils/errorReporter";
+import i18n from "@/i18n";
 import { getLocalizedStationNameOnly } from "@/shared/utils/formatOriginLocation";
 
 type VisitDates = Record<string, string[] | string>;
@@ -86,6 +88,7 @@ export type TripSyncStatus = "idle" | "loading" | "ready" | "saving" | "error";
 
 export interface UseTripSyncReturn {
   profileSyncStatus: ProfileSyncStatus;
+  isRepairingOrigin: boolean;
   tripSyncStatus: TripSyncStatus;
   retryProfileHydration: () => void;
   retryTripHydration: () => void;
@@ -425,6 +428,7 @@ export function useTripSync({
   const [retryTripTrigger, setRetryTripTrigger] = useState<number>(0);
   const [originPersistenceRevision, setOriginPersistenceRevision] =
     useState<number>(0);
+  const [isRepairingOrigin, setIsRepairingOrigin] = useState<boolean>(false);
 
   const hydratedUserIdRef = useRef<string | null>(null);
   const hydratedTripsUserIdRef = useRef<string | null>(null);
@@ -441,6 +445,9 @@ export function useTripSync({
     number | ReturnType<typeof setTimeout> | null
   >(null);
   const previousTripsRef = useRef<Trip[]>(trips);
+  const latestTripsRef = useRef<Trip[]>(trips);
+  latestTripsRef.current = trips;
+  const tripWriteChainRef = useRef<Promise<void>>(Promise.resolve());
   const lastSyncedProfileRef = useRef<string | null>(null);
   const explicitOriginMutationRef = useRef<{
     userId: string;
@@ -618,6 +625,10 @@ export function useTripSync({
             "[Meguruto Sync] Failed to initialize user_data row:",
             createError,
           );
+          reportError(createError, "profile-sync");
+          toast.error(i18n.t("settings.profileInitFailed"), {
+            id: "profile-init-error",
+          });
           setProfileSyncStatus("error");
           return;
         }
@@ -806,6 +817,10 @@ export function useTripSync({
           "[Meguruto Sync] Failed to load trips from server:",
           error,
         );
+        reportError(error, "trips-sync");
+        toast.error(i18n.t("settings.tripsLoadFailed"), {
+          id: "trips-hydrate-error",
+        });
         setTripSyncStatus("error");
         return;
       }
@@ -984,11 +999,7 @@ export function useTripSync({
 
     tripSyncTimeoutRef.current = setTimeout(() => {
       setTripSyncStatus("saving");
-      const deletedTrips = previousTripsRef.current.filter(
-        (previousTrip) => !trips.some((trip) => trip.id === previousTrip.id),
-      );
-
-      const tripsToSave = trips.map((trip) => {
+      const migratedTrips = trips.map((trip) => {
         const validId = isValidUUID(trip.id) ? trip.id : generateUUID();
 
         return {
@@ -998,27 +1009,48 @@ export function useTripSync({
         };
       });
 
-      const hasMigratedId = tripsToSave.some(
+      const hasMigratedId = migratedTrips.some(
         (trip, index) => trip.id !== trips[index]?.id,
       );
 
       if (hasMigratedId) {
-        setTrips?.(tripsToSave);
+        latestTripsRef.current = migratedTrips;
+        setTrips?.(migratedTrips);
       }
 
-      const deleteRequests = deletedTrips.map((trip) =>
-        tripRepository.deleteTrip(trip.id),
-      );
-      const saveRequests = tripsToSave.map((trip) =>
-        tripRepository.saveTrip(trip, userId),
-      );
+      // Serialize writes through recovery and always reconcile against the
+      // latest local trips so a trip deleted during a clock-skew retry can
+      // never be re-inserted by a stale replay.
+      tripWriteChainRef.current = tripWriteChainRef.current.then(async () => {
+        if (
+          previousUserIdRef.current !== userId ||
+          hydratedTripsUserIdRef.current !== userId
+        ) {
+          return;
+        }
 
-      void (async () => {
+        let committedTrips: Trip[] = previousTripsRef.current;
         const { error } = await withJwtFutureRecovery(
           client,
           async () => {
             try {
+              const currentTrips = latestTripsRef.current.map((trip) => ({
+                ...trip,
+                id: isValidUUID(trip.id) ? trip.id : generateUUID(),
+                userId,
+              }));
+              const deletedTrips = previousTripsRef.current.filter(
+                (previousTrip) =>
+                  !currentTrips.some((trip) => trip.id === previousTrip.id),
+              );
+              const deleteRequests = deletedTrips.map((trip) =>
+                tripRepository.deleteTrip(trip.id),
+              );
+              const saveRequests = currentTrips.map((trip) =>
+                tripRepository.saveTrip(trip, userId),
+              );
               await Promise.all([...deleteRequests, ...saveRequests]);
+              committedTrips = currentTrips;
               return { data: null, error: null };
             } catch (requestError) {
               return {
@@ -1052,9 +1084,9 @@ export function useTripSync({
           return;
         }
 
-        previousTripsRef.current = tripsToSave;
+        previousTripsRef.current = committedTrips;
         setTripSyncStatus("ready");
-      })();
+      });
     }, 1000);
 
     return () => {
@@ -1201,6 +1233,7 @@ export function useTripSync({
     }
     const client = supabase;
 
+    setIsRepairingOrigin(true);
     setProfileSyncStatus("saving");
 
     const { error } = await withJwtFutureRecovery(
@@ -1220,13 +1253,17 @@ export function useTripSync({
       },
     );
 
-    if (previousUserIdRef.current !== userId) return;
+    if (previousUserIdRef.current !== userId) {
+      setIsRepairingOrigin(false);
+      return;
+    }
 
     if (error) {
       console.error(
         "[Meguruto Sync] Failed to persist corrected origin:",
         error,
       );
+      setIsRepairingOrigin(false);
       setProfileSyncStatus("origin_error");
       toast.error("Failed to save corrected station. Please try again.", {
         id: "origin-repair-error",
@@ -1238,6 +1275,7 @@ export function useTripSync({
     hydratedUserIdRef.current = userId;
     lastSyncedProfileRef.current = null; // force next save to recalculate
     setActiveOrigin(origin);
+    setIsRepairingOrigin(false);
     setProfileSyncStatus("ready");
   };
 
@@ -1247,6 +1285,7 @@ export function useTripSync({
       : profileStatusUserId === user.id
         ? profileSyncStatus
         : "loading",
+    isRepairingOrigin,
     tripSyncStatus,
     retryProfileHydration,
     retryTripHydration,

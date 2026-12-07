@@ -135,29 +135,17 @@ describe("KAI-95: Mobile viewport zoom prevention & modal typography", () => {
     );
   });
 
-  it("PreferencesModal and ProfileModal inputs use zoom-safe font sizes", () => {
-    const prefPath = path.resolve(
+  it("AccountDeletionSection inputs use zoom-safe font sizes", () => {
+    const deletionPath = path.resolve(
       process.cwd(),
-      "src/shared/components/profile/PreferencesModal.tsx",
+      "src/features/settings/components/AccountDeletionSection.tsx",
     );
-    const prefContent = readFileSync(prefPath, "utf-8");
-    expect(prefContent).toMatch(
-      /type="number"[\s\S]*?className="[^"]*text-base\s+sm:text-sm/,
+    const deletionContent = readFileSync(deletionPath, "utf-8");
+    expect(deletionContent).toMatch(
+      /type="text"[\s\S]*?className="[^"]*text-base\s+sm:text-xs/,
     );
-
-    const profilePath = path.resolve(
-      process.cwd(),
-      "src/shared/components/profile/ProfileModal.tsx",
-    );
-    const profileContent = readFileSync(profilePath, "utf-8");
-    expect(profileContent).toMatch(
-      /placeholder="How should we call you\?"[\s\S]*?className="[^"]*text-base\s+sm:text-sm/,
-    );
-    expect(profileContent).toMatch(
-      /placeholder="Where do you live\?"[\s\S]*?className="[^"]*text-base\s+sm:text-sm/,
-    );
-    expect(profileContent).toMatch(
-      /type="date"[\s\S]*?className="[^"]*text-base\s+sm:text-sm/,
+    expect(deletionContent).toMatch(
+      /type="password"[\s\S]*?className="[^"]*text-base\s+sm:text-xs/,
     );
   });
 

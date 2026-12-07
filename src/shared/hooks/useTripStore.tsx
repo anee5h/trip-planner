@@ -353,9 +353,11 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
 
   const {
     profileSyncStatus,
+    isRepairingOrigin,
     tripSyncStatus,
     retryProfileHydration,
     retryTripHydration,
+    persistCorrectedOrigin,
     persistSelectedOrigin,
   } = useTripSync({
     user,
@@ -381,7 +383,9 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
   });
 
   const canMutateProfile =
-    !user || profileSyncStatus === "ready" || profileSyncStatus === "saving";
+    !user ||
+    profileSyncStatus === "ready" ||
+    (profileSyncStatus === "saving" && !isRepairingOrigin);
 
   // Station selection is separately unblocked during the recoverable
   // origin_error state so the user can correct the unresolved station.
@@ -395,6 +399,8 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
     if (!user) {
       setGuestOrigin(origin);
       persistGuestOrigin(origin);
+    } else if (profileSyncStatus === "origin_error") {
+      void persistCorrectedOrigin(origin);
     } else {
       // A chosen account origin is an explicit account-setting mutation; it
       // must not wait for the generic profile debounce.

@@ -223,24 +223,49 @@ export function AuthModal({
   };
 
   const handleGoogle = async () => {
+    setError("");
     if (mode !== "signup") {
-      await signInWithGoogle();
+      try {
+        const result = await signInWithGoogle();
+        if (!result || result.error) {
+          setError(
+            result?.error
+              ? formatAuthError(result.error.message)
+              : t("auth.errors.generic"),
+          );
+        }
+      } catch (err: unknown) {
+        const message = err instanceof Error ? err.message : "";
+        setError(message ? formatAuthError(message) : t("auth.errors.generic"));
+      }
       return;
     }
 
     recommendationAnalytics.markPendingSignup("google", signupSource);
-    const result = await signInWithGoogle();
-    if (!result || result.error) {
+    try {
+      const result = await signInWithGoogle();
+      if (!result || result.error) {
+        recommendationAnalytics.clearPendingSignup();
+        recommendationAnalytics.trackSignupError(
+          signupSource,
+          result?.error
+            ? classifySignupError(result.error.message)
+            : "provider",
+          i18n.resolvedLanguage?.startsWith("ja") ||
+            i18n.language.startsWith("ja")
+            ? "ja"
+            : "en",
+        );
+        setError(
+          result?.error
+            ? formatAuthError(result.error.message)
+            : t("auth.errors.generic"),
+        );
+      }
+    } catch (err: unknown) {
       recommendationAnalytics.clearPendingSignup();
-      recommendationAnalytics.trackSignupError(
-        signupSource,
-        result?.error ? classifySignupError(result.error.message) : "provider",
-        i18n.resolvedLanguage?.startsWith("ja") ||
-          i18n.language.startsWith("ja")
-          ? "ja"
-          : "en",
-      );
-      if (result?.error) setError(formatAuthError(result.error.message));
+      const message = err instanceof Error ? err.message : "";
+      setError(message ? formatAuthError(message) : t("auth.errors.generic"));
     }
   };
 
