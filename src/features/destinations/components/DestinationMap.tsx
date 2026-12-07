@@ -61,6 +61,8 @@ export interface DestinationMapProps {
   activeTransportMode?: string;
 }
 
+const MAX_MAP_MARKERS = 150;
+
 export default function DestinationMap({
   destinations,
   centerLat = 35.6762,
@@ -95,21 +97,33 @@ export default function DestinationMap({
     [location.pathname, location.search],
   );
 
+  const visibleDestinations =
+    validDestinations.length > MAX_MAP_MARKERS
+      ? validDestinations.slice(0, MAX_MAP_MARKERS)
+      : validDestinations;
+
   return (
     <div className={`relative ${className}`}>
+      {validDestinations.length > MAX_MAP_MARKERS && (
+        <div className="pointer-events-none absolute left-3 top-3 z-[400] rounded-full bg-slate-900/85 px-3 py-1 text-xs font-semibold text-white shadow">
+          {locale === "ja"
+            ? `上位${MAX_MAP_MARKERS}件を表示中（全${validDestinations.length}件・条件で絞り込めます）`
+            : `Showing top ${MAX_MAP_MARKERS} of ${validDestinations.length} places — refine filters to narrow`}
+        </div>
+      )}
       <MapContainer
         center={mapCenter}
         zoom={zoom}
         scrollWheelZoom={false}
         className="h-full w-full z-0"
       >
-        <FitDestinations destinations={validDestinations} />
+        <FitDestinations destinations={visibleDestinations} />
         <TileLayer
           attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
           url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
         />
 
-        {validDestinations.map((dest) => {
+        {visibleDestinations.map((dest) => {
           if (!dest.coordinates) return null;
           const placeName = formatPlaceName(dest, locale);
 
