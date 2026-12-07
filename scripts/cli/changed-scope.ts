@@ -290,6 +290,10 @@ const CATALOGUE_AFFECTING_PREFIXES = [
   "public/data/",
   "scripts/",
   "src/shared/types/",
+  "src/shared/services/budget/factValidation.ts",
+  "src/shared/services/budget/freeEvidence.ts",
+  "src/shared/services/budget/numericBudgetShape.ts",
+  "src/shared/services/recommendation/scoreRubric.ts",
   ".github/workflows/",
 ] as const;
 

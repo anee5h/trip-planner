@@ -114,6 +114,7 @@ These concise records explain reasons, alternatives, trade-offs, and limits; the
 - [Budget provenance and unknown states](docs/decisions/003-budget-provenance-and-unknown-states.md)
 - [Recommendation and feasibility policy](docs/decisions/004-recommendation-and-feasibility-policy.md)
 - [Deployment and quality boundaries](docs/decisions/005-deployment-and-quality-boundaries.md)
+- [GA4 consent and opt-out](docs/decisions/006-ga4-consent-and-opt-out.md)
 
 ## Architecture
 
@@ -139,11 +140,11 @@ flowchart LR
 
 ## Verified stack
 
-- **Frontend:** React `19.3.0`, TypeScript `7.0.2`, React Router `7.18.3`, Vite `8.3.0`, Tailwind CSS `4.3.3`, i18next `26.4.2`.
+- **Frontend:** React `19.3.0`, TypeScript `7.0.2`, React Router `7.18.7`, Vite `8.3.8`, Tailwind CSS `4.3.3`, i18next `27.2.10`.
 - **Deployment and serverless:** Cloudflare Pages, Pages Functions, service worker/PWA assets, Vite build-time SEO output.
-- **Data and auth:** typed React services over committed JSON catalogue/relationship data, Supabase JS `2.115.0` for optional auth and authenticated trip persistence, browser storage for local itinerary state.
+- **Data and auth:** typed React services over committed JSON catalogue/relationship data, Supabase JS `2.119.2` for optional auth and authenticated trip persistence, browser storage for local itinerary state.
 - **Integrations:** Open-Meteo forecasts, Nominatim origin lookup, fixed server-side OpenRouteService car routing, bounded ODPT/GTFS transport boundaries, and selected Wikipedia/editorial validation tooling.
-- **Testing and quality:** Vitest `5.0.0`, Playwright `1.63.0`, `@axe-core/playwright`, Oxlint, ESLint, Prettier, TypeScript, catalogue validators, SEO/PWA/privacy checks, and GitHub Actions.
+- **Testing and quality:** Vitest `5.1.2`, Playwright `1.65.1`, `@axe-core/playwright`, Oxlint, Prettier, TypeScript, catalogue validators, SEO/PWA/privacy checks, and GitHub Actions.
 
 Versions above are read from [`package.json`](package.json); the live deployment may contain a different build until the corresponding source is deployed.
 
@@ -158,7 +159,7 @@ Quality gates are designed around the failure modes of a data-heavy, localized p
 - **Testing strategy and release evidence:** [testing strategy](docs/testing-strategy.md) maps product risks to tests, CI triggers, artifacts, and unverified boundaries.
 - **Traceable QA evidence:** the [KAI-297 report](qa/kai-297/product-golden-path.md) records the environment and limitations. Its 2026-09-19 snapshot reported 385 Vitest files with 5,319 passing tests and 2 skipped, 34 E2E specs assigned exactly once across four bins, 853 translation keys with no placeholder mismatches, and green exact-head PR checks. These are dated evidence snapshots, not permanent guarantees.
 
-The scheduled `Full Remote Validation` workflow is manual/nightly by configuration; it is not described here as a passing pull-request check when it was skipped.
+The scheduled `Deterministic Data Quality` and `Catalog Image Monitor` jobs in `validate.yml` are nightly/manual by configuration; they are not described here as passing pull-request checks when skipped.
 
 ## Selected engineering challenges
 

@@ -100,6 +100,18 @@ export function clearAccountDeletionPending(): void {
   }
 }
 
+const resultListeners = new Set<(result: AccountDeletionResult) => void>();
+
+/** Subscribes to same-tab deletion results arriving after Settings mounts. */
+export function subscribeAccountDeletionResult(
+  listener: (result: AccountDeletionResult) => void,
+): () => void {
+  resultListeners.add(listener);
+  return () => {
+    resultListeners.delete(listener);
+  };
+}
+
 /** Preserves a deletion outcome for surfacing after the redirect. */
 export function storeAccountDeletionResult(
   result: AccountDeletionResult,
@@ -108,6 +120,17 @@ export function storeAccountDeletionResult(
     sessionStorage.setItem(RESULT_KEY, JSON.stringify(result));
   } catch {
     // ignore — the user will not see the outcome, but no data is at risk
+  }
+  if (resultListeners.size > 0) {
+    // Clear storage when a live mounted listener consumes it immediately.
+    try {
+      sessionStorage.removeItem(RESULT_KEY);
+    } catch {
+      // ignore
+    }
+    for (const listener of resultListeners) {
+      listener(result);
+    }
   }
 }
 

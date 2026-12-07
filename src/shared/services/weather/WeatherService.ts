@@ -1,9 +1,17 @@
+import { getJapanWeekday } from "@/shared/utils/season";
+
 const cache = new Map<string, { timestamp: number; data: WeatherForecast[] }>();
 const CACHE_DURATION_MS = 10 * 60 * 1000; // 10 minutes
 const dateForecastCache = new Map<
   string,
   { timestamp: number; data: WeatherForecast[] }
 >();
+
+/** Test-only: clears in-memory Open-Meteo caches. */
+export function clearWeatherCachesForTest(): void {
+  cache.clear();
+  dateForecastCache.clear();
+}
 
 export interface WeatherForecast {
   date: string;
@@ -16,7 +24,8 @@ export function getWeatherDescription(code: number): {
   text: string;
   icon: "sun" | "cloud" | "rain" | "snow" | "storm";
 } {
-  if (code <= 3) return { text: "Clear/Cloudy", icon: "sun" };
+  if (code === 0) return { text: "Clear", icon: "sun" };
+  if (code <= 3) return { text: "Cloudy", icon: "cloud" };
   if (code <= 49) return { text: "Fog/Cloudy", icon: "cloud" };
   if (code <= 69) return { text: "Rain", icon: "rain" };
   if (code <= 79) return { text: "Snow", icon: "snow" };
@@ -38,18 +47,62 @@ export async function getWeekendWeather(
   const res = await fetch(
     `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=Asia%2FTokyo`,
   );
-  const data = await res.json();
-  if (!data.daily) throw new Error("No weather data");
+  if (!res.ok) throw new Error(`Weather request failed: ${res.status}`);
+
+  const response: unknown = await res.json();
+  if (!response || typeof response !== "object" || !("daily" in response)) {
+    throw new Error("No weather data");
+  }
+  const daily = response.daily;
+  if (!daily || typeof daily !== "object") {
+    throw new Error("No weather data");
+  }
+  const fields = daily as Record<string, unknown>;
+  if (
+    !Array.isArray(fields.time) ||
+    !Array.isArray(fields.weathercode) ||
+    !Array.isArray(fields.temperature_2m_max) ||
+    !Array.isArray(fields.temperature_2m_min)
+  ) {
+    throw new Error("Invalid Open-Meteo response");
+  }
+
+  const dates: unknown[] = fields.time;
+  const weatherCodes: unknown[] = fields.weathercode;
+  const maximums: unknown[] = fields.temperature_2m_max;
+  const minimums: unknown[] = fields.temperature_2m_min;
 
   const weekendData: WeatherForecast[] = [];
-  for (let i = 0; i < data.daily.time.length; i++) {
-    const day = new Date(data.daily.time[i]).getDay();
+  for (let i = 0; i < dates.length; i++) {
+    const date = dates[i];
+    const rawMax = maximums[i];
+    const rawMin = minimums[i];
+    const weatherCode = weatherCodes[i];
+    if (
+      typeof date !== "string" ||
+      !/^\d{4}-\d{2}-\d{2}$/.test(date) ||
+      Number.isNaN(new Date(`${date}T00:00:00.000Z`).getTime()) ||
+      new Date(`${date}T00:00:00.000Z`).toISOString().slice(0, 10) !== date ||
+      typeof rawMax !== "number" ||
+      !Number.isFinite(rawMax) ||
+      typeof rawMin !== "number" ||
+      !Number.isFinite(rawMin) ||
+      rawMax < rawMin ||
+      typeof weatherCode !== "number" ||
+      !Number.isInteger(weatherCode) ||
+      weatherCode < 0 ||
+      weatherCode > 99
+    ) {
+      continue;
+    }
+
+    const day = getJapanWeekday(date);
     if (day === 6 || day === 0) {
       weekendData.push({
-        date: data.daily.time[i],
-        maxTemp: Math.round(data.daily.temperature_2m_max[i]),
-        minTemp: Math.round(data.daily.temperature_2m_min[i]),
-        weatherCode: data.daily.weathercode[i],
+        date,
+        maxTemp: Math.round(rawMax),
+        minTemp: Math.round(rawMin),
+        weatherCode,
       });
       if (weekendData.length === 2) break;
     }

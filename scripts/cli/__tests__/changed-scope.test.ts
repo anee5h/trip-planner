@@ -120,6 +120,10 @@ describe("parseCatalogueScope", () => {
       "scripts/catalog-corrections-manifest.json",
       // schemas and validators used by catalogue data
       "src/shared/types/destination.ts",
+      "src/shared/services/budget/factValidation.ts",
+      "src/shared/services/budget/freeEvidence.ts",
+      "src/shared/services/budget/numericBudgetShape.ts",
+      "src/shared/services/recommendation/scoreRubric.ts",
       "scripts/validators/relationships.ts",
       "scripts/cli/validate-destinations.ts",
       // package scripts and workflow files controlling the checks

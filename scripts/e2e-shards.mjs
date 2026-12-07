@@ -43,7 +43,7 @@ const WEIGHTS = {
   "kai-93-japanese-availability": 20,
   "kai-98-ja-labels": 13,
   "kai-141-localization": 20,
-  "kai-121-lazy-catalogue": 30, // runtime-lazy network checks (4 quick tests)
+  "kai-121-lazy-catalogue": 0, // skips without PWA_E2E=1 (owned by the PWA job)
   "kai-144-early-home": 25, // eager surface + pre-readiness CTA interactions
   "kai-165-transport-preferences": 20,
   "kai-166-itinerary-action-row": 20,
@@ -54,12 +54,15 @@ const WEIGHTS = {
   "kai-278-journey-handoff": 20, // canonical handoff/scope boundary
   "kai-279-budget-constraint": 20, // explicit party-total budget constraint journeys
   "kai-259-signup-header": 20, // guest header + deterministic auth header flow
+  "kai-429-feedback-dialog": 20, // lazy feedback dialog keyboard flow
   "kai-297-product-golden-path": 30, // connected product flow + fake auth handoff
   "kai-138-compact-mobile-homepage": 20, // compact Home geometry and nav clearance
+  "kai-431-badge-dialog": 20, // badge details dialog keyboard flow
   "card-rail-alignment": 4, // equal-height rail contract (Home top matches + hubs)
   "kai-205-composition": 20, // cross-rail canonical IDs + card-height composition contract
   "kai-432-explore-filters": 20, // Explore filters keyboard ownership
   "kai-420-home-preferences-cleanup": 20, // homepage preference-action removal (EN/JA responsive)
+  "kai-430-compare-dialog": 20, // comparison dialog focus and keyboard ownership
   "kai-332-analytics-consent": 20, // first-visit consent and banner accessibility
   "kai-419-glass-nav": 40, // floating glass nav geometry, contrast, fallbacks (mobile)
   "kai-360-image-fallback": 10, // estimate: one test, 2.3s locally
@@ -105,12 +108,15 @@ const BINS = {
     "kai-166-itinerary-action-row",
     "kai-212-hub-discovery",
     "kai-259-signup-header",
+    "kai-429-feedback-dialog",
     "kai-297-product-golden-path",
     "kai-138-compact-mobile-homepage",
+    "kai-431-badge-dialog",
     "card-rail-alignment",
     "kai-205-composition",
     "kai-432-explore-filters",
     "kai-420-home-preferences-cleanup",
+    "kai-430-compare-dialog",
     "kai-64-pwa",
     "kai-64-upgrade",
     "kai-379-chunk-load-recovery",
@@ -122,6 +128,7 @@ const BINS = {
  *  they sit in bin 4 as no-ops so the coverage invariant stays total.
  *  The a11y spec is gated the same way (A11Y_E2E=1). */
 const PWA_ONLY = new Set([
+  "kai-121-lazy-catalogue",
   "kai-64-pwa",
   "kai-64-upgrade",
   "kai-379-chunk-load-recovery",

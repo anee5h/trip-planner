@@ -173,7 +173,9 @@ export function formatTravellerEstimateRange(
     quality === "verified"
       ? formatLocalizedJPYRange(range, locale)
       : formatLocalizedApproximateJPYRange(range, locale);
-  if (!range || quality === "verified") return value;
+  if (!range || !isValidPriceRange(range) || quality === "verified") {
+    return value;
+  }
   return locale === "ja" ? `約 ${value}` : `~${value}`;
 }
 

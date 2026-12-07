@@ -166,6 +166,8 @@ vi.mock("react-i18next", () => ({
 
 let root: Root | undefined;
 let host: HTMLDivElement | undefined;
+let originalIdleCallbackDescriptor: PropertyDescriptor | undefined;
+let originalCancelIdleCallbackDescriptor: PropertyDescriptor | undefined;
 
 afterEach(() => {
   weatherMockState.ready = true;
@@ -178,6 +180,26 @@ afterEach(() => {
   host?.remove();
   root = undefined;
   host = undefined;
+  if (originalIdleCallbackDescriptor) {
+    Object.defineProperty(
+      window,
+      "requestIdleCallback",
+      originalIdleCallbackDescriptor,
+    );
+  } else {
+    Reflect.deleteProperty(window, "requestIdleCallback");
+  }
+  if (originalCancelIdleCallbackDescriptor) {
+    Object.defineProperty(
+      window,
+      "cancelIdleCallback",
+      originalCancelIdleCallbackDescriptor,
+    );
+  } else {
+    Reflect.deleteProperty(window, "cancelIdleCallback");
+  }
+  originalIdleCallbackDescriptor = undefined;
+  originalCancelIdleCallbackDescriptor = undefined;
 });
 
 async function renderHome() {
@@ -198,6 +220,44 @@ async function renderHome() {
 }
 
 describe("Home Integration Tests", () => {
+  it("keeps catalogue discovery behind the eager planner's first paint", async () => {
+    let beginDiscovery: (() => void) | undefined;
+    originalIdleCallbackDescriptor = Object.getOwnPropertyDescriptor(
+      window,
+      "requestIdleCallback",
+    );
+    originalCancelIdleCallbackDescriptor = Object.getOwnPropertyDescriptor(
+      window,
+      "cancelIdleCallback",
+    );
+    const requestIdleCallback = vi.fn((callback: () => void) => {
+      beginDiscovery = callback;
+      return 17;
+    });
+    Object.defineProperty(window, "requestIdleCallback", {
+      configurable: true,
+      value: requestIdleCallback,
+    });
+    Object.defineProperty(window, "cancelIdleCallback", {
+      configurable: true,
+      value: vi.fn(),
+    });
+
+    const container = await renderHome();
+
+    expect(requestIdleCallback).toHaveBeenCalledWith(expect.any(Function), {
+      timeout: 1500,
+    });
+    expect(
+      container.querySelector('[data-testid="home-planner"]'),
+    ).not.toBeNull();
+    expect(
+      container.querySelector("[data-top-matches-placeholder]"),
+    ).not.toBeNull();
+    expect(container.querySelector("[data-home-heavy-ready]")).toBeNull();
+    expect(beginDiscovery).toBeTypeOf("function");
+  });
+
   it("renders the eager homepage origin/date, H1, and planner surface", async () => {
     const container = await await renderHome();
 

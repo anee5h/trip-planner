@@ -45,7 +45,11 @@ const SECRET_PATTERNS = [
   },
   {
     name: "generic long secret assignment",
-    re: /(SUPABASE_SERVICE_ROLE_KEY|RESEND_API_KEY|ANTHROPIC_API_KEY|OPENAI_API_KEY|LINEAR_API_KEY)\s*[=:]\s*["'][^"']{16,}["']/i,
+    re: /(SUPABASE_SERVICE_ROLE_KEY|RESEND_API_KEY|ANTHROPIC_API_KEY|OPENAI_API_KEY|LINEAR_API_KEY|OPENROUTESERVICE_API_KEY|ODPT_API_KEY)\s*[=:]\s*["'][^"']{16,}["']/i,
+  },
+  {
+    name: "ODPT consumerKey query credential",
+    re: /acl:consumerKey=[A-Za-z0-9._-]{12,}/i,
   },
 ];
 

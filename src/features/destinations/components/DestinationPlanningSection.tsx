@@ -28,6 +28,7 @@ import type {
   RentalCarCostOptions,
 } from "@/shared/services/transport/carCostV2";
 import { useFullCatalogue } from "@/shared/hooks/useFullCatalogue";
+import { hasLoadedFullIndex } from "@/shared/services/place/PlaceCatalog";
 import type { TripDuration } from "@/shared/types/tripDuration";
 
 interface DestinationPlanningSectionProps {
@@ -298,23 +299,26 @@ export function DestinationPlanningSection({
     onAdmissionSelectionChange?.(nextSelection);
   };
 
-  // KAI-121: eligibility REQUIRES the full catalogue (nearby candidates).
-  // "Catalogue not loaded yet" must never be interpreted as "destination
-  // is ineligible" — while pending, the widget mounts in a loading state;
-  // eligibility is recomputed once the full catalogue arrives. On failure
-  // the widget shows the explicit retryable error state.
+  // KAI-121 / KAI-436: eligibility, plan generation, and lower-cost
+  // alternatives need the full catalogue, so defer fetching the 8.6 MB
+  // destinations-index.json until the user interacts with Day Plan or expands
+  // the cost breakdown (unless already loaded in session).
+  const [catalogueRequested, setCatalogueRequested] = useState(() =>
+    hasLoadedFullIndex(),
+  );
   const {
-    loading: catalogueLoading,
-    error: catalogueError,
+    places: fullPlaces,
+    loading: rawCatalogueLoading,
+    error: rawCatalogueError,
     retry: retryCatalogue,
-  } = useFullCatalogue();
+  } = useFullCatalogue({ enabled: catalogueRequested });
+  const catalogueLoading = catalogueRequested ? rawCatalogueLoading : false;
+  const catalogueError = catalogueRequested ? rawCatalogueError : null;
+  const catalogueReady =
+    catalogueRequested && !catalogueLoading && !catalogueError;
 
   const { halfDay, fullDay } = useMemo(() => {
-    // When the full catalogue is pending or failed, we cannot compute a
-    // truthful eligibility verdict. Report pending (eligible=false with
-    // a pending flag) so the widget renders its loading/error UI instead
-    // of being hidden as "ineligible".
-    if (catalogueLoading || catalogueError) {
+    if (!catalogueReady) {
       return {
         halfDay: { eligible: false, pending: true },
         fullDay: { eligible: false, pending: true },
@@ -324,10 +328,12 @@ export function DestinationPlanningSection({
       halfDay: getPlanEligibility(destination, { planType: "half_day" }),
       fullDay: getPlanEligibility(destination, { planType: "full_day" }),
     };
-  }, [destination, catalogueLoading, catalogueError]);
+  }, [destination, catalogueReady]);
 
-  const eligible = halfDay.eligible || fullDay.eligible;
-  const fullDayDisabled = !fullDay.eligible;
+  // Distinguish pending eligibility from confirmed ineligibility so loading the
+  // catalogue never flips fullDayDisabled or closes an open Customize form.
+  const eligible = catalogueReady ? halfDay.eligible || fullDay.eligible : true;
+  const fullDayDisabled = catalogueReady ? !fullDay.eligible : false;
 
   const hasValidGeneratedPlan = Boolean(
     generatedPlan && !generatedPlan.isUnfeasible,
@@ -365,32 +371,35 @@ export function DestinationPlanningSection({
   // Origin transport is priced once when a saved origin is available; local
   // transit remains a separate profile/fact and is never inferred from an
   // origin fare.
-  const localTransitMode: "car" | "train" | null =
-    selectedTransport === "car" || selectedTransport === "my_car"
-      ? "car"
-      : selectedTransport === "train" || selectedTransport === "shinkansen"
-        ? "train"
-        : null;
   const costBreakdown = useMemo(
     () =>
       hasValidGeneratedPlan && generatedPlan
         ? calculateGeneratedPlanCost(
             generatedPlan,
             activePartySize,
-            localTransitMode,
+            selectedTransport,
             Boolean(homeCoords),
             homeCoords,
-            { travelDate, admissionSelection: activeAdmissionSelection },
+            {
+              travelDate,
+              admissionSelection: activeAdmissionSelection,
+              carRoute,
+              carCostOptions,
+              ferryTemporal,
+            },
           )
         : undefined,
     [
       hasValidGeneratedPlan,
       generatedPlan,
       activePartySize,
-      localTransitMode,
+      selectedTransport,
       homeCoords,
       travelDate,
       activeAdmissionSelection,
+      carRoute,
+      carCostOptions,
+      ferryTemporal,
     ],
   );
   const livePlan = useMemo(
@@ -620,6 +629,8 @@ export function DestinationPlanningSection({
         partySize={activePartySize}
         onPartySizeChange={handlePartySizeChange}
         eligible={eligible}
+        catalogueReady={catalogueReady}
+        onRequestCatalogue={() => setCatalogueRequested(true)}
         catalogueLoading={catalogueLoading}
         catalogueError={catalogueError}
         onRetryCatalogue={retryCatalogue}
@@ -652,6 +663,8 @@ export function DestinationPlanningSection({
         admissionSelection={primaryAdmissionSelection}
         hasGeneratedPlan={hasValidGeneratedPlan}
         planCostBreakdown={costBreakdown}
+        catalogue={catalogueReady ? fullPlaces : undefined}
+        onExpand={() => setCatalogueRequested(true)}
       />
     </div>
   );

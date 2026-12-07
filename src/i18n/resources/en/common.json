@@ -509,6 +509,8 @@
       "snowshowers": "Snow showers",
       "stormy": "Stormy"
     },
+    "weekendForecastLoading": "Loading weekend forecast…",
+    "weekendForecastUnavailable": "Forecast unavailable",
     "vibe": "Interest",
     "duration": "Duration",
     "timeAvailable": "Duration",
@@ -1001,6 +1003,8 @@
     "deleteAccountCancel": "Cancel",
     "deleteAccountConfirmAction": "Permanently delete my account",
     "deleteAccountError": "Deletion failed. Nothing was removed. Please try again — this is safe to retry.",
+    "profileInitFailed": "Failed to initialize your saved profile. Please retry.",
+    "tripsLoadFailed": "Failed to load your saved trips. Please retry.",
     "deleteAccountPartialError": "Some of your data was deleted but the account is still active. Please try again — retrying is safe and will finish the job.",
     "deleteAccountAuthFailed": "Your data was deleted but removing the account itself failed. Please try again — retrying is safe.",
     "deleteAccountSessionExpired": "Your session expired. Please sign in again and retry.",

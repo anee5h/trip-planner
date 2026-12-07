@@ -1,4 +1,4 @@
-import { useState, useMemo, useEffect, useRef } from "react";
+import { lazy, Suspense, useState, useMemo, useEffect, useRef } from "react";
 import { useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 
@@ -8,7 +8,9 @@ import { useCatalogue } from "@/shared/hooks/useCatalogue";
 import { useAuth } from "@/shared/hooks/useAuth";
 import DestinationCard from "@/features/destinations/components/DestinationCard";
 import DestinationFilters from "@/features/destinations/components/DestinationFilters";
-import DestinationMap from "@/features/destinations/components/DestinationMap";
+const DestinationMap = lazy(
+  () => import("@/features/destinations/components/DestinationMap"),
+);
 import {
   Frown,
   Map as MapIcon,
@@ -205,8 +207,12 @@ export default function Destinations() {
   const retryCatalogue = activeCatalogue.retry;
   const catalogueStillLoading =
     activeCatalogue.status === "loading" && activeCatalogue.places.length === 0;
-  const allDestinations = activeCatalogue.places.map((destination) =>
-    getLocalizedPlace(destination, locale),
+  const allDestinations = useMemo(
+    () =>
+      activeCatalogue.places.map((destination) =>
+        getLocalizedPlace(destination, locale),
+      ),
+    [activeCatalogue.places, locale],
   );
   const [budgetKind, setBudgetKind] = useState<"preset" | "custom">(
     initialExplorerState.budgetKind,
@@ -429,7 +435,7 @@ export default function Destinations() {
   const catalogContext = useMemo<RecommendationContext>(() => {
     return {
       vibe,
-      weather: { preferred: weather },
+      destinationWeather: { preferred: weather },
       // Explore 'any' (no filter) maps to the scorer default tier.
       budgetTier: budgetTier === "any" ? undefined : budgetTier,
       budget: maxBudget,
@@ -748,11 +754,10 @@ export default function Destinations() {
       if (!travelDates) return undefined;
       let evaluation = conditionById.get(dest.id);
       if (!evaluation) {
-        // The live forecast is weather at the SELECTED ORIGIN, never
-        // destination weather: it labels the calendar, it does not score
-        // destinations. Seasonal evaluation stays destination-specific.
-        // ponytail: destination-coordinate forecast fetching is a follow-up.
-        evaluation = evaluateTravelConditions(dest, travelDates, forecastMap);
+        // KAI-434: live origin forecast is display-only (never passed into
+        // ranking). Match RecommendationPipeline.ts by evaluating explicit
+        // travel dates deterministically via destination seasonal evidence.
+        evaluation = evaluateTravelConditions(dest, travelDates);
         conditionById.set(dest.id, evaluation);
       }
       return evaluation;
@@ -1171,9 +1176,12 @@ export default function Destinations() {
     }
 
     // 6. Resolve each explicit sort metric once for the complete eligible set,
-    // then sort before the render-time page slice. Unknown values are handled
-    // by the shared boundary and never participate as accidental zeroes.
-    result.forEach(budgetEstimateFor);
+    // then sort before the render-time page slice. Budget estimates for all
+    // 1,130 records are only needed when sorting by budget; visible page cards
+    // resolve their own 20 items below.
+    if (sortBy === "budget") {
+      result.forEach(budgetEstimateFor);
+    }
     const exploreSortMetrics = computeExploreSortMetrics(
       result,
       {
@@ -1250,7 +1258,6 @@ export default function Destinations() {
     suitabilities,
     interests,
     travelDates,
-    forecastMap,
     ferryTemporal,
   ]);
 
@@ -1483,11 +1490,19 @@ export default function Destinations() {
           <p className="text-sm mt-1">{t("ui.noDestinationsFoundHint")}</p>
         </div>
       ) : viewMode === "map" ? (
-        <DestinationMap
-          destinations={filteredAndSortedDestinations}
-          carMode={carMode}
-          publicModes={resolvedPublicModes}
-        />
+        <Suspense
+          fallback={
+            <div className="flex h-[520px] items-center justify-center rounded-2xl border border-slate-200 bg-slate-50 text-sm text-slate-500 dark:border-slate-800 dark:bg-slate-900">
+              {locale === "ja" ? "地図を読み込み中…" : "Loading map…"}
+            </div>
+          }
+        >
+          <DestinationMap
+            destinations={filteredAndSortedDestinations}
+            carMode={carMode}
+            publicModes={resolvedPublicModes}
+          />
+        </Suspense>
       ) : (
         <>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
@@ -1499,6 +1514,20 @@ export default function Destinations() {
               .map((dest) => {
                 const travel = weekendTravelById.get(dest.id);
                 const condition = conditionById.get(dest.id);
+                const resolvedEstimate =
+                  budgetEstimatesById.get(dest.id) ??
+                  resolveExploreBudgetEstimate(dest, {
+                    originCoords: homeStationCoords,
+                    originZoneId: homeStationTransportZoneId,
+                    carMode,
+                    publicModes: resolvedPublicModes,
+                    partySize,
+                    duration: tripDuration,
+                    visitDate: estimateVisitDate,
+                    childCount: estimateChildCount,
+                    budgetTier: budgetTier === "any" ? undefined : budgetTier,
+                    ferryTemporal,
+                  });
                 return (
                   <DestinationCard
                     key={dest.id}
@@ -1508,7 +1537,7 @@ export default function Destinations() {
                     visitDate={estimateVisitDate}
                     childCount={estimateChildCount}
                     carMode={carMode}
-                    resolvedBudgetEstimate={budgetEstimatesById.get(dest.id)}
+                    resolvedBudgetEstimate={resolvedEstimate ?? undefined}
                     conditionLabel={
                       condition
                         ? localizeTravelConditionSummary(condition, locale)

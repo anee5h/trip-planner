@@ -66,6 +66,8 @@ interface HomeMatchCardProps {
   duration?: TripDuration;
   /** Planned trip budget and vibe forwarded to destination details. */
   budget?: number;
+  vibe?: string;
+  /** @deprecated Use vibe. */
   tripType?: string;
   /**
    * @deprecated Kept for call-site compatibility. Day-trip cards now use the
@@ -99,8 +101,10 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
   travelDate,
   duration = "fullDay",
   budget,
+  vibe,
   tripType,
 }) => {
+  const effectiveVibe = vibe ?? tripType;
   const { locale } = useLocale();
   const { t } = useTranslation();
   const { homeStationCoords, homeStationTransportZoneId } = useTripStore();
@@ -351,7 +355,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
         partySize,
         ...(travelDate ? { travelDate } : {}),
         duration,
-        ...(tripType !== undefined ? { tripType } : {}),
+        ...(effectiveVibe !== undefined ? { vibe: effectiveVibe } : {}),
         ...(budget !== undefined ? { budget } : {}),
       }}
       className="group relative flex h-full flex-1 cursor-pointer flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-md transition-all duration-300 hover:shadow-xl dark:border-slate-800 dark:bg-slate-900"

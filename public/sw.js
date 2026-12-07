@@ -36,6 +36,9 @@ const NEVER_CACHE_PATHS = [
   // Exact path AND subtree both excluded (startsWith alone misses /e2e).
   "/e2e/",
   "/qa/",
+  "/ja/qa/",
+  "/editorial/",
+  "/ja/editorial/",
 ];
 
 /** True when pathname equals the prefix or starts with prefix + "/". */
@@ -49,10 +52,13 @@ const isNeverCacheRequest = (request, url) =>
   isSupabaseHost(url) ||
   // Supabase / API / functions traffic is never cached (KAI-64).
   NEVER_CACHE_PATHS.some((path) => url.pathname.startsWith(path)) ||
-  // KAI-126: protected engineering surfaces — exact path AND subtree
-  // (startsWith alone misses /e2e, /qa).
+  // KAI-126 / KAI-433: protected engineering surfaces — exact path AND subtree
+  // (startsWith alone misses /e2e, /qa, /ja/qa, /editorial, /ja/editorial).
   isPathOrSubtree(url.pathname, "/e2e") ||
   isPathOrSubtree(url.pathname, "/qa") ||
+  isPathOrSubtree(url.pathname, "/ja/qa") ||
+  isPathOrSubtree(url.pathname, "/editorial") ||
+  isPathOrSubtree(url.pathname, "/ja/editorial") ||
   request.headers.has("authorization") ||
   url.searchParams.has("access_token");
 
