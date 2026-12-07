@@ -11,6 +11,11 @@ export default function Privacy() {
         <p className="mb-4">{t("privacyPolicy.intro")}</p>
 
         <h2 className="mb-4 mt-8 text-xl font-semibold">
+          {t("privacyPolicy.operatorTitle")}
+        </h2>
+        <p className="mb-4">{t("privacyPolicy.operatorInformation")}</p>
+
+        <h2 className="mb-4 mt-8 text-xl font-semibold">
           {t("privacyPolicy.informationTitle")}
         </h2>
         <p className="mb-4">{t("privacyPolicy.accountInformation")}</p>
@@ -54,6 +59,16 @@ export default function Privacy() {
           {t("privacyPolicy.useTitle")}
         </h2>
         <p className="mb-4">{t("privacyPolicy.useInformation")}</p>
+
+        <h2 className="mb-4 mt-8 text-xl font-semibold">
+          {t("privacyPolicy.rightsTitle")}
+        </h2>
+        <p className="mb-4">{t("privacyPolicy.rightsInformation")}</p>
+
+        <h2 className="mb-4 mt-8 text-xl font-semibold">
+          {t("privacyPolicy.safetyTitle")}
+        </h2>
+        <p className="mb-4">{t("privacyPolicy.safetyInformation")}</p>
         <p className="mb-4">{t("privacyPolicy.contact")}</p>
       </div>
     </div>

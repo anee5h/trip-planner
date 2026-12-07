@@ -73,9 +73,15 @@
     "performanceTitle": "Site performance monitoring",
     "performanceInformation": "Cloudflare Web Analytics measures page performance separately from Google Analytics. Its performance beacon can load before you make a GA4 choice and uses browser timing information without cookies or browser storage.",
     "locationTitle": "Location and origin",
-    "locationInformation": "If you choose Use current location, your browser shares your position with Meguruto. We round it to about 100 m before using it and do not save it to your account. While the tab stays open, the planner may keep it in this browser's session storage, which the browser clears when you close the tab. To show weather, your origin, rounded to about 1 km, is sent to Open-Meteo. To estimate car travel, your origin is sent through our server to OpenRouteService (HeiGIT). Our server holds route results only in memory and reuses each one for up to 30 minutes; it does not write them to a database. If you enter a postal code, it is sent to OpenStreetMap's Nominatim service to find its location.",
+    "locationInformation": "If you choose Use current location, your browser shares your position with Meguruto. We round it to about 100 m before using it and do not save it to your account. While the tab stays open, the planner may keep it in this browser's session storage, which the browser clears when you close the tab. To show weather, your origin, rounded to about 1 km, is sent to Open-Meteo. To estimate car travel, our server sends your origin, rounded to about 1 km, to OpenRouteService (HeiGIT) in Germany. Our server holds route results only in memory and reuses each one for up to 30 minutes; it does not write them to a database. If you enter a postal code, it is sent to OpenStreetMap's Nominatim service to find its location.",
     "useTitle": "How we use your information",
     "useInformation": "We use account and trip information to operate the service and provide the features you request. We do not sell personal data.",
+    "operatorTitle": "Who runs Meguruto",
+    "operatorInformation": "Meguruto is a free, non-commercial project run by an individual. It has no advertising and sells nothing. If you ask at info@meguruto.app, we will give you the operator's name and address without delay.",
+    "rightsTitle": "Your requests",
+    "rightsInformation": "You can ask us how your personal data is used, ask to see the personal data we hold about you, and ask us to correct it, add to it, delete it, stop using it or stop sharing it with others. Email info@meguruto.app from the address on your account so we can confirm it is you. There is no fee, and we will reply without delay. You can also delete your account and its data at any time in Settings.",
+    "safetyTitle": "How we protect your data",
+    "safetyInformation": "Account and trip data is stored with Supabase in its Tokyo region (Supabase is a US company). The database lets each signed-in account read and change only its own records, all connections use HTTPS, provider keys stay on our server, and only the operator has administrative access. Feedback you send may also be emailed to the operator through Resend (United States). If you accept analytics, Google (United States) receives the data described above. Send complaints about how we handle personal data to info@meguruto.app.",
     "contact": "For privacy questions, contact info@meguruto.app."
   },
   "cookiePolicy": {
@@ -92,7 +98,10 @@
     "contact": "For cookie questions, contact info@meguruto.app."
   },
   "footer": {
-    "tagline": "Discover and plan better trips across Japan."
+    "tagline": "Discover and plan better trips across Japan.",
+    "routeCredit": "© openrouteservice by HeiGIT",
+    "dataFrom": "Data from",
+    "weatherCredit": "Weather data by"
   },
   "brand": {
     "displayName": "Meguruto",
