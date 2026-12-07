@@ -4,6 +4,7 @@ import { useOpenedOnce } from "@/shared/hooks/useOpenedOnce";
 import { ModalBoundary } from "@/shared/components/layout/ModalBoundary";
 import { recommendationAnalytics } from "@/shared/services/analytics/RecommendationAnalyticsService";
 import { discardPendingPersistenceIntent } from "@/shared/services/auth/PendingPersistenceIntent";
+import { hasAuthCallbackError } from "@/shared/services/auth/authRedirect";
 import {
   AuthModalContext,
   type AuthModalMode,
@@ -19,7 +20,13 @@ const AuthModal = lazy(() =>
 );
 
 export function AuthModalProvider({ children }: PropsWithChildren) {
-  const [isOpen, setIsOpen] = useState(false);
+  const [callbackFailed, setCallbackFailed] = useState(
+    () =>
+      typeof window !== "undefined" &&
+      ["/", "/ja", "/ja/"].includes(window.location.pathname) &&
+      hasAuthCallbackError(window.location),
+  );
+  const [isOpen, setIsOpen] = useState(callbackFailed);
   const [mode, setMode] = useState<AuthModalMode>("signin");
   const [source, setSource] = useState<AuthModalSource>("auth_modal");
   const [openGeneration, setOpenGeneration] = useState(0);
@@ -31,6 +38,7 @@ export function AuthModalProvider({ children }: PropsWithChildren) {
         nextSource: AuthModalSource = "auth_modal",
       ) => {
         if (nextMode === "signin") recommendationAnalytics.clearPendingSignup();
+        setCallbackFailed(false);
         setMode(nextMode);
         setSource(nextSource);
         setOpenGeneration((generation) => generation + 1);
@@ -48,6 +56,7 @@ export function AuthModalProvider({ children }: PropsWithChildren) {
             key={openGeneration}
             isOpen={isOpen}
             initialMode={mode}
+            callbackFailed={callbackFailed}
             source={source}
             onClose={() => setIsOpen(false)}
             onCancel={() => {

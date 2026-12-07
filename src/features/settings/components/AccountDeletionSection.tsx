@@ -5,6 +5,8 @@ import { Trash2 } from "lucide-react";
 import { Button } from "@/shared/components/ui/button";
 import { useAuth } from "@/shared/hooks/useAuth";
 import { supabase } from "@/lib/supabase";
+import { hasAuthCallbackError } from "@/shared/services/auth/authRedirect";
+import { LINE_AUTH_PROVIDER } from "@/shared/services/auth/lineLogin";
 import {
   requestAccountDeletion,
   type AccountDeletionResult,
@@ -32,22 +34,36 @@ export default function AccountDeletionSection({
 }: AccountDeletionSectionProps) {
   const { t } = useTranslation();
   const { user, signOut } = useAuth();
+  const [emailReturn] = useState(
+    () =>
+      new URLSearchParams(window.location.search).get("delete_email") === "1",
+  );
+  const [emailCallbackFailed] = useState(
+    () => emailReturn && hasAuthCallbackError(window.location),
+  );
   const [deleteAccountConfirm, setDeleteAccountConfirm] = useState(
-    Boolean(initialPendingResult),
+    Boolean(initialPendingResult) || emailReturn,
   );
   const [deleteTyped, setDeleteTyped] = useState("");
   const [deleteAccountError, setDeleteAccountError] = useState<string | null>(
-    null,
+    emailCallbackFailed ? t("settings.deleteAccountOauthFailed") : null,
   );
   const [deletingAccount, setDeletingAccount] = useState(false);
   const [deleteReauthPassword, setDeleteReauthPassword] = useState("");
+  const [emailLinkSent, setEmailLinkSent] = useState(false);
 
   const authProvider =
     user?.app_metadata?.provider ?? user?.identities?.[0]?.provider ?? null;
   const isPasswordAccount = authProvider === "email";
+  const canConfirmByEmail =
+    isPasswordAccount && emailReturn && !emailCallbackFailed;
 
   const providerDisplayName = (provider: string | null): string =>
-    provider ? provider.charAt(0).toUpperCase() + provider.slice(1) : "";
+    provider === LINE_AUTH_PROVIDER
+      ? "LINE"
+      : provider
+        ? provider.charAt(0).toUpperCase() + provider.slice(1)
+        : "";
 
   const deletionFailureMessage = (
     result: Extract<AccountDeletionResult, { ok: false }>,
@@ -155,14 +171,47 @@ export default function AccountDeletionSection({
     }
   };
 
+  const handleEmailReauthenticate = async () => {
+    if (!supabase || !user.email) return;
+    setDeletingAccount(true);
+    setEmailLinkSent(false);
+    setDeleteAccountError(null);
+    try {
+      const redirect = new URL(
+        window.location.pathname,
+        window.location.origin,
+      );
+      redirect.search = "section=data&delete_email=1";
+      const { error } = await supabase.auth.signInWithOtp({
+        email: user.email,
+        options: { shouldCreateUser: false, emailRedirectTo: redirect.href },
+      });
+      if (error) throw error;
+      setEmailLinkSent(true);
+    } catch {
+      setDeleteAccountError(t("settings.deleteAccountOauthFailed"));
+    } finally {
+      setDeletingAccount(false);
+    }
+  };
+
   const handleDeleteAccount = async (): Promise<void> => {
     setDeletingAccount(true);
     setDeleteAccountError(null);
     try {
       const session = await supabase?.auth.getSession();
       const token = session?.data.session?.access_token;
-      if (!token) {
+      if (!token || session?.data.session?.user?.id !== user.id) {
         setDeleteAccountError(t("settings.deleteAccountSessionExpired"));
+        return;
+      }
+
+      if (canConfirmByEmail && !deleteReauthPassword) {
+        await handleDeletionResult(
+          await requestAccountDeletion(token, {
+            reauthMode: "email_link",
+          }),
+        );
         return;
       }
 
@@ -240,6 +289,31 @@ export default function AccountDeletionSection({
                 autoComplete="current-password"
                 className="w-full h-9 text-base sm:text-xs rounded-lg border border-red-200 dark:border-red-500/30 bg-white dark:bg-slate-900 px-3 text-red-600 dark:text-red-400"
               />
+              {user.email && (
+                <button
+                  type="button"
+                  disabled={deletingAccount}
+                  onClick={() => void handleEmailReauthenticate()}
+                  className="text-xs font-medium text-red-700 underline dark:text-red-300"
+                >
+                  {t("settings.deleteAccountVerifyEmail")}
+                </button>
+              )}
+              {canConfirmByEmail && (
+                <p className="text-xs text-red-700 dark:text-red-300">
+                  {t("settings.deleteAccountEmailConfirm", {
+                    email: user.email,
+                  })}
+                </p>
+              )}
+              {emailLinkSent && (
+                <p
+                  role="status"
+                  className="text-xs text-red-700 dark:text-red-300"
+                >
+                  {t("settings.deleteAccountEmailSent")}
+                </p>
+              )}
             </div>
           ) : (
             <p className="text-[11px] text-amber-600 dark:text-amber-400 font-medium">
@@ -262,6 +336,7 @@ export default function AccountDeletionSection({
                 setDeleteTyped("");
                 setDeleteReauthPassword("");
                 setDeleteAccountError(null);
+                setEmailLinkSent(false);
               }}
               disabled={deletingAccount}
               className="flex-1 h-9 text-xs border-red-200 text-red-600 hover:bg-red-100 dark:border-red-500/30 dark:hover:bg-red-500/20"

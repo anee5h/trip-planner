@@ -10,12 +10,21 @@ import {
   executePendingAccountDeletionIfRequested,
 } from "@/shared/utils/pendingAccountDeletion";
 import { recommendationAnalytics } from "@/shared/services/analytics/RecommendationAnalyticsService";
-import { discardPendingPersistenceIntent } from "@/shared/services/auth/PendingPersistenceIntent";
+import {
+  completePendingPersistenceHandoff,
+  createPendingPersistenceHandoff,
+  discardPendingPersistenceHandoff,
+  PERSISTENCE_HANDOFF_PARAM,
+  restoreIssuedPersistenceHandoff,
+  sweepPendingPersistenceHandoffs,
+} from "@/shared/services/auth/PendingPersistenceIntent";
 import {
   getPasswordRecoveryRedirectUrl,
   isPasswordRecoveryEvent,
 } from "@/shared/services/auth/passwordRecovery";
 import { AuthContext, type UserProfileUpdateData } from "./authContext";
+import { authHomeRedirect } from "@/shared/services/auth/authRedirect";
+import { LINE_AUTH_PROVIDER } from "@/shared/services/auth/lineLogin";
 export { AuthContext } from "./authContext";
 export type {
   AuthContextType,
@@ -30,6 +39,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [isPasswordRecovery, setIsPasswordRecovery] = useState(false);
 
   useEffect(() => {
+    sweepPendingPersistenceHandoffs();
     if (!supabase) {
       setLoading(false);
       return;
@@ -46,7 +56,6 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         new URLSearchParams(window.location.hash.slice(1)).get("error");
       if (authError) {
         recommendationAnalytics.trackPendingSignupError("oauth_callback");
-        discardPendingPersistenceIntent();
         clearAccountDeletionPending();
       } else if (searchParams.get("delete_reauth") === "1") {
         isDeleteReauthCallback = true;
@@ -106,13 +115,18 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       status: 503,
     }) as AuthError;
 
-  const signInWithOAuthProvider = async (provider: Provider, phase: string) => {
+  const signInWithOAuthProvider = async (
+    provider: Provider,
+    phase: string,
+    redirectTo = new URL("/", window.location.origin).href,
+  ) => {
     if (!supabase) {
       return { data: { provider, url: null }, error: unconfiguredAuthError() };
     }
+    await restoreIssuedPersistenceHandoff();
     const result = await supabase.auth.signInWithOAuth({
       provider,
-      options: { redirectTo: window.location.origin },
+      options: { redirectTo },
     });
     if (result.error) reportAuthFailureIfOperational(result.error, phase);
     return result;
@@ -125,7 +139,45 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     signInWithOAuthProvider("twitter", "oauth-twitter");
 
   const signInWithLine = () =>
-    signInWithOAuthProvider("line" as Provider, "oauth-line");
+    signInWithOAuthProvider(
+      LINE_AUTH_PROVIDER,
+      "oauth-line",
+      authHomeRedirect(window.location),
+    );
+
+  const sendMagicLink = async (email: string, createAccount: boolean) => {
+    if (!supabase) {
+      return {
+        data: { user: null, session: null },
+        error: unconfiguredAuthError(),
+      };
+    }
+    const handoffId = createPendingPersistenceHandoff();
+    const emailRedirectTo = new URL(authHomeRedirect(window.location));
+    if (handoffId) {
+      emailRedirectTo.searchParams.set(PERSISTENCE_HANDOFF_PARAM, handoffId);
+    }
+    let result;
+    try {
+      result = await supabase.auth.signInWithOtp({
+        email,
+        options: {
+          shouldCreateUser: createAccount,
+          emailRedirectTo: emailRedirectTo.href,
+        },
+      });
+    } catch (error) {
+      if (handoffId) discardPendingPersistenceHandoff(handoffId);
+      throw error;
+    }
+    if (result.error) {
+      if (handoffId) discardPendingPersistenceHandoff(handoffId);
+      reportAuthFailureIfOperational(result.error, "magic-link");
+    } else if (handoffId) {
+      completePendingPersistenceHandoff(handoffId);
+    }
+    return result;
+  };
 
   const signInWithEmail = async (email: string, password: string) => {
     if (!supabase) {
@@ -134,6 +186,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         error: unconfiguredAuthError(),
       };
     }
+    await restoreIssuedPersistenceHandoff();
     const result = await supabase.auth.signInWithPassword({ email, password });
     if (result.error) reportAuthFailureIfOperational(result.error, "sign-in");
     return result;
@@ -241,6 +294,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         signInWithGoogle,
         signInWithTwitter,
         signInWithLine,
+        sendMagicLink,
         signInWithEmail,
         signUpWithEmail,
         resetPasswordForEmail,

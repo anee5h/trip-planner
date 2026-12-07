@@ -23,6 +23,8 @@ import { SearchableDestinationPicker } from "@/shared/components/ui/SearchableDe
 import packageJson from "@/../package.json";
 import AnalyticsConsentSetting from "./components/AnalyticsConsentSetting";
 import AccountDeletionSection from "./components/AccountDeletionSection";
+import LineConnection from "./components/LineConnection";
+import { lineLoginEnabled } from "@/shared/services/auth/lineLogin";
 import { takeAccountDeletionResult } from "@/shared/utils/pendingAccountDeletion";
 import type { AccountDeletionResult } from "@/shared/utils/accountDeletion";
 
@@ -111,7 +113,7 @@ export default function Settings() {
     user?.user_metadata?.home_city || "",
   );
   const [fullName, setFullName] = useState(
-    user?.user_metadata?.full_name || "",
+    user?.user_metadata?.full_name ?? user?.user_metadata?.name ?? "",
   );
   const [username, setUsername] = useState(user?.user_metadata?.username || "");
   const [defaultLocale, setDefaultLocale] = useState<"en" | "ja">(
@@ -133,7 +135,9 @@ export default function Settings() {
 
   useEffect(() => {
     if (user?.user_metadata) {
-      setFullName(user.user_metadata.full_name || "");
+      setFullName(
+        user.user_metadata.full_name ?? user.user_metadata.name ?? "",
+      );
       setUsername(user.user_metadata.username || "");
       setDefaultLocale(
         user.user_metadata.default_locale === "ja" ? "ja" : locale,
@@ -335,6 +339,7 @@ export default function Settings() {
                   </p>
                 </div>
 
+                {lineLoginEnabled && <LineConnection />}
                 <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300">
                   {t("settings.fullName")}
                   <input

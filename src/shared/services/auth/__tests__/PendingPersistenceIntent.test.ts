@@ -1,8 +1,13 @@
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import {
+  claimPendingPersistenceHandoff,
   clearPendingPersistenceDraft,
   clearPendingPersistenceIntent,
   consumePendingPersistenceIntent,
+  createPendingPersistenceHandoff,
+  completePendingPersistenceHandoff,
+  discardPendingPersistenceHandoff,
+  sweepPendingPersistenceHandoffs,
   discardPendingPersistenceIntent,
   peekPendingPersistenceIntent,
   readPendingPersistenceDraft,
@@ -15,6 +20,11 @@ afterEach(() => {
   for (const key of Object.keys(sessionStorage)) {
     if (key.includes("meguruto_pending_persistence_draft_v1:")) {
       sessionStorage.removeItem(key);
+    }
+  }
+  for (const key of Object.keys(localStorage)) {
+    if (key.includes("meguruto_pending_persistence_handoff_v1:")) {
+      localStorage.removeItem(key);
     }
   }
 });
@@ -112,6 +122,80 @@ describe("KAI-259 safe pending persistence intents", () => {
 
     expect(peekPendingPersistenceIntent()).toBeNull();
     expect(readPendingPersistenceDraft(draftRef!)).toBeNull();
+  });
+
+  it("hands a generated trip-save draft to one callback tab", async () => {
+    const locks = Object.getOwnPropertyDescriptor(navigator, "locks");
+    Object.defineProperty(navigator, "locks", {
+      configurable: true,
+      value: {
+        request: (_name: string, callback: () => Promise<boolean>) =>
+          callback(),
+      },
+    });
+    try {
+      const originalDraft = storePendingPersistenceDraft({
+        type: "generated_plan",
+        planId: "cross-tab-plan",
+      });
+      expect(originalDraft).toBeTruthy();
+      setPendingPersistenceIntent({
+        type: "trip_save",
+        draftRef: originalDraft!,
+        returnPath: "/destinations/ueno-zoo",
+        sourceSurface: "trip_save",
+      });
+
+      const handoffId = createPendingPersistenceHandoff();
+      expect(handoffId).toBeTruthy();
+      completePendingPersistenceHandoff(handoffId!);
+      discardPendingPersistenceHandoff(handoffId!); // failed resend
+      const secondRef = storePendingPersistenceDraft({
+        planId: "second-trip",
+      })!;
+      setPendingPersistenceIntent({
+        type: "trip_save",
+        draftRef: secondRef,
+        returnPath: "/destinations/second",
+        sourceSurface: "trip_save",
+      });
+      const secondId = createPendingPersistenceHandoff();
+      expect(secondId).not.toBe(handoffId);
+      completePendingPersistenceHandoff(handoffId!);
+      expect(peekPendingPersistenceIntent()).toMatchObject({
+        draftRef: secondRef,
+      });
+
+      vi.useFakeTimers();
+      vi.setSystemTime(Date.now() + 30 * 60_000);
+      sessionStorage.clear(); // model a separately opened tab
+
+      expect(await claimPendingPersistenceHandoff(handoffId!)).toBe(true);
+      const restored = peekPendingPersistenceIntent();
+      expect(restored).toMatchObject({
+        type: "trip_save",
+        returnPath: "/destinations/ueno-zoo",
+      });
+      expect(restored?.type === "trip_save" && restored.draftRef).not.toBe(
+        originalDraft,
+      );
+      expect(
+        readPendingPersistenceDraft(
+          (restored as Extract<typeof restored, { type: "trip_save" }>)
+            .draftRef,
+        ),
+      ).toEqual({ type: "generated_plan", planId: "cross-tab-plan" });
+      expect(await claimPendingPersistenceHandoff(handoffId!)).toBe(false);
+      vi.setSystemTime(Date.now() + 31 * 60_000);
+      sweepPendingPersistenceHandoffs();
+      expect(
+        Object.keys(localStorage).some((key) => key.endsWith(secondId!)),
+      ).toBe(false);
+    } finally {
+      vi.useRealTimers();
+      if (locks) Object.defineProperty(navigator, "locks", locks);
+      else Reflect.deleteProperty(navigator, "locks");
+    }
   });
 
   it("rejects unsafe external return paths", () => {

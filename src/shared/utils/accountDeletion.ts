@@ -15,7 +15,7 @@
 
 export type ReauthPayload =
   | { reauthMode: "password"; email: string; password: string }
-  | { reauthMode: "otp" };
+  | { reauthMode: "otp" | "email_link" };
 
 export type AccountDeletionResult =
   | { ok: true; deleted: Record<string, boolean> }

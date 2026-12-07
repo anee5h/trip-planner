@@ -3,7 +3,11 @@ import { generateUUID } from "@/shared/utils/uuid";
 
 const INTENT_KEY = "meguruto_pending_persistence_intent_v1";
 const DRAFT_KEY_PREFIX = "meguruto_pending_persistence_draft_v1:";
+const HANDOFF_KEY_PREFIX = "meguruto_pending_persistence_handoff_v1:";
+const HANDOFF_ID_KEY = "meguruto_pending_persistence_handoff_id_v1";
+export const PERSISTENCE_HANDOFF_PARAM = "meguruto_handoff";
 const INTENT_TTL_MS = 15 * 60 * 1000;
+const HANDOFF_TTL_MS = 60 * 60 * 1000;
 const MAX_DRAFT_BYTES = 400_000;
 
 export type PendingPersistenceIntent =
@@ -96,13 +100,16 @@ function isValidSource(value: unknown): value is SignupSource {
   );
 }
 
-function isValidIntent(value: unknown): value is PendingPersistenceIntent {
+function isValidIntent(
+  value: unknown,
+  ttl = INTENT_TTL_MS,
+): value is PendingPersistenceIntent {
   if (!value || typeof value !== "object") return false;
   const intent = value as Record<string, unknown>;
   if (
     typeof intent.createdAt !== "number" ||
     !Number.isFinite(intent.createdAt) ||
-    Date.now() - intent.createdAt > INTENT_TTL_MS ||
+    Date.now() - intent.createdAt > ttl ||
     !isValidSource(intent.sourceSurface)
   ) {
     return false;
@@ -157,6 +164,147 @@ export function setPendingPersistenceIntent(
     return true;
   } catch {
     return false;
+  }
+}
+
+/** Copy a trip-save intent and draft into a short-lived same-origin handoff. */
+export function createPendingPersistenceHandoff(): string | null {
+  if (typeof navigator === "undefined" || !navigator.locks) return null;
+  const source = storage();
+  if (!source) return null;
+  try {
+    sweepPendingPersistenceHandoffs();
+    const intent = peekPendingPersistenceIntent();
+    if (intent?.type !== "trip_save") {
+      const id = source.getItem(HANDOFF_ID_KEY);
+      return id && readHandoff(`${HANDOFF_KEY_PREFIX}${id}`) ? id : null;
+    }
+    const draft = readPendingPersistenceDraft(intent.draftRef);
+    if (draft === null) return null;
+    const id = generateUUID();
+    const payload = JSON.stringify({ createdAt: Date.now(), intent, draft });
+    if (payload.length > MAX_DRAFT_BYTES + 2_000) return null;
+    window.localStorage.setItem(`${HANDOFF_KEY_PREFIX}${id}`, payload);
+    return id;
+  } catch {
+    return null;
+  }
+}
+
+function readHandoff(key: string) {
+  const raw = window.localStorage.getItem(key);
+  if (!raw) return null;
+  try {
+    const record = JSON.parse(raw);
+    const age = Date.now() - record?.createdAt;
+    const intent: unknown = record?.intent;
+    if (
+      typeof record?.createdAt === "number" &&
+      age >= 0 &&
+      age < HANDOFF_TTL_MS &&
+      isValidIntent(intent, HANDOFF_TTL_MS + INTENT_TTL_MS) &&
+      intent.type === "trip_save"
+    )
+      return { intent, draft: record.draft as unknown };
+  } catch {
+    // Remove malformed records along with expired ones.
+  }
+  window.localStorage.removeItem(key);
+  return null;
+}
+
+export function sweepPendingPersistenceHandoffs(): void {
+  try {
+    for (const key of Object.keys(window.localStorage)) {
+      if (key.startsWith(HANDOFF_KEY_PREFIX)) readHandoff(key);
+    }
+  } catch {
+    // Storage can be unavailable in privacy restricted browsers.
+  }
+}
+
+export async function restoreIssuedPersistenceHandoff(): Promise<void> {
+  if (peekPendingPersistenceIntent()) return;
+  const id = storage()?.getItem(HANDOFF_ID_KEY);
+  if (id) await claimPendingPersistenceHandoff(id);
+}
+
+/**
+ * Claim a handoff once across tabs, then restore it to this tab's session
+ * storage. Web Locks makes the read/remove operation exclusive across tabs.
+ */
+export async function claimPendingPersistenceHandoff(
+  id: string,
+): Promise<boolean> {
+  if (!isSafeId(id) || typeof navigator === "undefined" || !navigator.locks) {
+    return false;
+  }
+  try {
+    return await navigator.locks.request(
+      `${HANDOFF_KEY_PREFIX}${id}`,
+      async () => {
+        const key = `${HANDOFF_KEY_PREFIX}${id}`;
+        const record = readHandoff(key);
+        if (!record) return false;
+        const { intent } = record;
+        const draftRef = storePendingPersistenceDraft(record.draft);
+        if (!draftRef) return false;
+        const restored: PendingPersistenceIntent = {
+          ...intent,
+          createdAt: Date.now(),
+          draftRef,
+        };
+        const target = storage();
+        if (!target) {
+          clearPendingPersistenceDraft(draftRef);
+          return false;
+        }
+        target.setItem(INTENT_KEY, JSON.stringify(restored));
+        if (target.getItem(HANDOFF_ID_KEY) === id)
+          target.removeItem(HANDOFF_ID_KEY);
+        window.localStorage.removeItem(key);
+        return true;
+      },
+    );
+  } catch {
+    return false;
+  }
+}
+
+export function discardPendingPersistenceHandoff(requestId?: string): void {
+  const target = storage();
+  if (!target) return;
+  try {
+    const id = requestId ?? target.getItem(HANDOFF_ID_KEY);
+    if (requestId && target.getItem(HANDOFF_ID_KEY) === requestId) return;
+    if (id && isSafeId(id)) {
+      window.localStorage.removeItem(`${HANDOFF_KEY_PREFIX}${id}`);
+    }
+    if (target.getItem(HANDOFF_ID_KEY) === id)
+      target.removeItem(HANDOFF_ID_KEY);
+  } catch {
+    // Keep cancellation safe in storage-restricted browsers.
+  }
+}
+
+/** Once Supabase accepted the link request, the handoff becomes the sole owner. */
+export function completePendingPersistenceHandoff(id: string): void {
+  try {
+    const target = storage();
+    if (!target) return;
+    const handoff = readHandoff(`${HANDOFF_KEY_PREFIX}${id}`);
+    const intent = peekPendingPersistenceIntent();
+    if (
+      intent?.type !== "trip_save" ||
+      intent.draftRef !== handoff?.intent.draftRef
+    )
+      return;
+    target.setItem(HANDOFF_ID_KEY, id);
+    clearPendingPersistenceDraft(intent.draftRef);
+    clearPendingPersistenceIntent();
+  } catch {
+    // A successful email request must not look like a failed auth request
+    // because the browser denied a cleanup write.
   }
 }
 

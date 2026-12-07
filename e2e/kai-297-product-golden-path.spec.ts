@@ -354,6 +354,7 @@ test.describe("KAI-297 authenticated handoff", () => {
     await authDialog
       .getByPlaceholder("Email address")
       .fill("a11y-fixture@example.com");
+    await authDialog.getByRole("button", { name: "Use a password" }).click();
     await authDialog.getByPlaceholder("Password").fill("test-only-password");
     await authDialog
       .getByRole("button", { name: "Sign In", exact: true })
