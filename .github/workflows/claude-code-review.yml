@@ -40,7 +40,11 @@ jobs:
         run: |
           if gh pr diff "$PR_URL" --name-only | grep -qx '.github/workflows/claude-code-review.yml'; then
             echo "edited=true" >> "$GITHUB_OUTPUT"
-            gh pr comment "$PR_URL" --body "This PR edits claude-code-review.yml, so Claude does not review it. A human must review it."
+            MSG="This PR edits claude-code-review.yml, so Claude does not review it. A human must review it."
+            echo "::warning::$MSG"
+            echo "$MSG" >> "$GITHUB_STEP_SUMMARY"
+            # Fork PRs get a read-only token: the comment can fail, the notice above still shows.
+            gh pr comment "$PR_URL" --body "$MSG" || echo "::warning::Could not post the PR comment (read-only token)."
           fi
 
       - name: Run Claude Code Review
