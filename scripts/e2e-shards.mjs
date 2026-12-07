@@ -60,6 +60,7 @@ const WEIGHTS = {
   "kai-431-badge-dialog": 20, // badge details dialog keyboard flow
   "card-rail-alignment": 4, // equal-height rail contract (Home top matches + hubs)
   "kai-205-composition": 20, // cross-rail canonical IDs + card-height composition contract
+  "kai-432-explore-filters": 20, // Explore filters keyboard ownership
   "kai-420-home-preferences-cleanup": 20, // homepage preference-action removal (EN/JA responsive)
   "kai-430-compare-dialog": 20, // comparison dialog focus and keyboard ownership
   "kai-332-analytics-consent": 20, // first-visit consent and banner accessibility
@@ -113,6 +114,7 @@ const BINS = {
     "kai-431-badge-dialog",
     "card-rail-alignment",
     "kai-205-composition",
+    "kai-432-explore-filters",
     "kai-420-home-preferences-cleanup",
     "kai-430-compare-dialog",
     "kai-64-pwa",

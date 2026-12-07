@@ -1,4 +1,4 @@
-import { useEffect, useState, useRef } from "react";
+import { useEffect, useState, useRef, useId } from "react";
 import { useTranslation } from "react-i18next";
 import { Input } from "@/shared/components/ui/input";
 import { useAuth } from "@/shared/hooks/useAuth";
@@ -187,8 +187,67 @@ export default function DestinationFilters({
   const isJa = locale === "ja";
 
   const [modalOpen, setModalOpen] = useState(false);
+  const filterDialogId = useId();
+  const filterDialogTitleId = useId();
+  const filterDialogRef = useRef<HTMLDivElement>(null);
+  const filterDialogOpenerRef = useRef<HTMLButtonElement | null>(null);
   const [collectionPopoverOpen, setCollectionPopoverOpen] = useState(false);
   const collectionPopoverRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!modalOpen) return;
+    const dialog = filterDialogRef.current;
+    if (!dialog) return;
+    const opener =
+      filterDialogOpenerRef.current ??
+      (document.activeElement as HTMLElement | null);
+    const getFocusable = () =>
+      Array.from(
+        dialog.querySelectorAll<HTMLElement>(
+          'button:not([disabled]), input:not([disabled]), textarea:not([disabled]), select:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])',
+        ),
+      );
+    (getFocusable()[0] ?? dialog).focus();
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      const eventDialog =
+        event.target instanceof Element
+          ? event.target.closest<HTMLElement>('[role="dialog"]')
+          : null;
+      if (eventDialog && eventDialog !== dialog) return;
+      if (event.key === "Escape") {
+        if (event.defaultPrevented || event.isComposing) return;
+        event.preventDefault();
+        setModalOpen(false);
+        return;
+      }
+      if (event.key !== "Tab") return;
+      const focusable = getFocusable();
+      if (focusable.length === 0) {
+        event.preventDefault();
+        dialog.focus();
+        return;
+      }
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (!dialog.contains(document.activeElement)) {
+        event.preventDefault();
+        (event.shiftKey ? last : first).focus();
+      } else if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    };
+    document.addEventListener("keydown", handleKeyDown);
+    return () => {
+      document.removeEventListener("keydown", handleKeyDown);
+      if (opener && opener !== document.body && opener.isConnected) {
+        opener.focus();
+      }
+    };
+  }, [modalOpen]);
 
   // KAI-279: Custom-vs-preset is EXPLICIT in state (budgetKind), never
   // inferred from numeric equality — a Custom ¥100,000 is still Custom even
@@ -751,7 +810,13 @@ export default function DestinationFilters({
           {/* 4. Filters Trigger Button */}
           <button
             type="button"
-            onClick={() => setModalOpen(true)}
+            onClick={(event) => {
+              filterDialogOpenerRef.current = event.currentTarget;
+              setModalOpen(true);
+            }}
+            aria-haspopup="dialog"
+            aria-expanded={modalOpen}
+            aria-controls={filterDialogId}
             className={`order-2 flex h-9 shrink-0 items-center gap-1.5 rounded-xl border px-3.5 text-xs font-bold transition-all sm:order-none ${
               activeAdvancedCount > 0
                 ? "border-emerald-700 bg-emerald-50 text-emerald-700 dark:bg-emerald-500/30 dark:text-emerald-200 dark:ring-1 dark:ring-emerald-400/50 shadow-sm"
@@ -832,12 +897,23 @@ export default function DestinationFilters({
           className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-slate-900/60 backdrop-blur-md animate-in fade-in duration-200"
           onClick={(e) => e.target === e.currentTarget && setModalOpen(false)}
         >
-          <div className="w-full max-w-3xl max-h-[92vh] sm:max-h-[85vh] bg-white dark:bg-[hsl(var(--surface-overlay))] border border-slate-200 dark:border-[hsl(var(--border-subtle))] rounded-t-3xl sm:rounded-3xl shadow-2xl flex flex-col overflow-hidden animate-in zoom-in-95 duration-200">
+          <div
+            id={filterDialogId}
+            ref={filterDialogRef}
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby={filterDialogTitleId}
+            tabIndex={-1}
+            className="w-full max-w-3xl max-h-[92vh] sm:max-h-[85vh] bg-white dark:bg-[hsl(var(--surface-overlay))] border border-slate-200 dark:border-[hsl(var(--border-subtle))] rounded-t-3xl sm:rounded-3xl shadow-2xl flex flex-col overflow-hidden animate-in zoom-in-95 duration-200"
+          >
             {/* Modal Fixed Header */}
             <div className="flex-none px-4 sm:px-6 py-3 border-b border-slate-100 dark:border-[hsl(var(--border-subtle))] bg-white dark:bg-[hsl(var(--surface-overlay))] z-20 space-y-1 shadow-sm">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2.5">
-                  <h3 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+                  <h3
+                    id={filterDialogTitleId}
+                    className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white"
+                  >
                     {isJa ? "こだわり・条件設定" : "Trip preferences"}
                   </h3>
                   {activeAdvancedCount > 0 && (
@@ -848,6 +924,7 @@ export default function DestinationFilters({
                 </div>
                 <button
                   onClick={() => setModalOpen(false)}
+                  aria-label={t("actions.close")}
                   className="w-10 h-10 flex items-center justify-center text-slate-500 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-[hsl(var(--surface-raised))] rounded-full transition-colors shrink-0"
                   title={isJa ? "閉じる" : "Close preferences"}
                 >
