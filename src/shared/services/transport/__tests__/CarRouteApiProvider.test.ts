@@ -1,5 +1,6 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import type { CarRouteRequest } from "../CarRouteProvider";
+import { roundCarRouteOrigin } from "../carRouteOriginPrecision";
 import {
   CarRouteApiProvider,
   CAR_ROUTE_CACHE_MAX_ENTRIES,
@@ -366,6 +367,10 @@ describe("CarRouteApiProvider", () => {
   it("peekCachedCarRoundTrip matches canonical outbound + reversed return legs and respects TTL", async () => {
     vi.useFakeTimers();
     try {
+      const roundedOrigin = {
+        ...origin,
+        coordinates: roundCarRouteOrigin(origin.coordinates),
+      };
       const fetchMock = fetchMockFor(async (_url, init) => {
         const body = JSON.parse(init?.body as string);
         if (body.direction === "return") {
@@ -384,25 +389,47 @@ describe("CarRouteApiProvider", () => {
                   id: "origin",
                   label: "Trip origin",
                   kind: "origin",
-                  coordinates: origin.coordinates,
+                  coordinates: roundedOrigin.coordinates,
                 },
               }),
             ),
             { status: 200 },
           );
         }
-        return new Response(JSON.stringify(canonicalBody()), { status: 200 });
+        return new Response(
+          JSON.stringify(
+            canonicalBody({
+              origin: roundedOrigin.coordinates,
+              originEndpoint: {
+                id: "origin",
+                label: "Trip origin",
+                kind: "origin",
+                coordinates: roundedOrigin.coordinates,
+              },
+            }),
+          ),
+          { status: 200 },
+        );
       });
       const provider = new CarRouteApiProvider({ fetchImpl: fetchMock });
 
-      // Canonical round-trip: outbound (home -> anchor) + return (anchor -> home)
+      // Canonical round-trip: outbound (rounded home -> anchor) + return (anchor -> rounded home)
       await provider.route(
-        request({ origin, destination: anchor, direction: "outbound" }),
+        request({
+          origin: roundedOrigin,
+          destination: anchor,
+          direction: "outbound",
+        }),
       );
       await provider.route(
-        request({ origin: anchor, destination: origin, direction: "return" }),
+        request({
+          origin: anchor,
+          destination: roundedOrigin,
+          direction: "return",
+        }),
       );
 
+      // Unrounded caller origin still hits the rounded cache entry
       const hit = peekCachedCarRoundTrip(
         { id: "karuizawa" },
         origin.coordinates,

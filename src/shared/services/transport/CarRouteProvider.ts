@@ -9,6 +9,10 @@ import {
 } from "./CarAccessService";
 import type { Destination } from "@/shared/types/destination";
 import { getDistanceKm } from "./TransportEstimator";
+import {
+  CAR_ROUTE_ORIGIN_SNAP_RADIUS_M,
+  roundCarRouteOrigin,
+} from "./carRouteOriginPrecision";
 
 export type CarRouteDirection = "outbound" | "return";
 export type CarRouteAvailability =
@@ -172,7 +176,9 @@ export function carRouteSanityError(
     request.destination.coordinates.lat,
     request.destination.coordinates.lng,
   );
-  if (distanceKm + 0.01 < straightLineKm) {
+  // ORS may snap the rounded origin up to the snap radius toward the target.
+  const slackKm = 0.01 + CAR_ROUTE_ORIGIN_SNAP_RADIUS_M / 1000;
+  if (distanceKm + slackKm < straightLineKm) {
     return "route_distance_below_straight_line";
   }
   const averageSpeedKmH = distanceKm / (durationMinutes / 60);
@@ -286,7 +292,7 @@ export function isCarRoundTripRouteForDestination(
 ): boolean {
   const anchors = getRoutableCarAccessAnchors(destination);
   if (anchors.length === 0) return false;
-  const home = origin ?? route.outbound.origin;
+  const home = roundCarRouteOrigin(origin ?? route.outbound.origin);
   return anchors.some(
     (anchor) =>
       routeMatchesAnchor(route.outbound, "outbound", home, anchor) &&
@@ -301,6 +307,7 @@ function routeForAnchor(
   direction: CarRouteDirection,
   departureAt?: string,
 ): CarRouteResult {
+  home = roundCarRouteOrigin(home);
   const accessEndpoint = endpointFromAnchor(anchor);
   const requestOrigin =
     direction === "outbound" ? endpointFromOrigin(home) : accessEndpoint;
@@ -337,6 +344,7 @@ async function routeForAnchorAsync(
   direction: CarRouteDirection,
   departureAt?: string,
 ): Promise<CarRouteResult> {
+  home = roundCarRouteOrigin(home);
   const accessEndpoint = endpointFromAnchor(anchor);
   const requestOrigin =
     direction === "outbound" ? endpointFromOrigin(home) : accessEndpoint;

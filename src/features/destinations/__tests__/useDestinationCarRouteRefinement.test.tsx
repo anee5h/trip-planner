@@ -11,6 +11,7 @@ import {
   peekCachedCarRoundTrip,
 } from "@/shared/services/transport/CarRouteApiProvider";
 import { getRoutableCarAccessAnchors } from "@/shared/services/transport/CarAccessService";
+import { roundCarRouteOrigin } from "@/shared/services/transport/carRouteOriginPrecision";
 import {
   resetCarRouteIntentCounters,
   snapshotCarRouteIntentCounters,
@@ -251,7 +252,7 @@ function routeRequest(
   )!;
   return {
     origin: {
-      coordinates: origin,
+      coordinates: roundCarRouteOrigin(origin),
       id: "origin",
       label: "Trip origin",
       kind: "origin",

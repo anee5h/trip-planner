@@ -4,6 +4,7 @@ import {
   type CarRouteRequest,
   type CarRouteResult,
 } from "./CarRouteProvider";
+import { roundCarRouteOrigin } from "./carRouteOriginPrecision";
 
 /**
  * Browser-side adapter for the Meguruto server endpoint /api/car-route.
@@ -57,8 +58,9 @@ export function peekCachedCarRoundTrip(
   anchorIds: readonly string[],
 ): { outbound: CarRouteResult; returnRoute: CarRouteResult } | undefined {
   const ids = new Set([destination.id, ...anchorIds]);
-  const originLat = String(origin.lat);
-  const originLng = String(origin.lng);
+  const rounded = roundCarRouteOrigin(origin);
+  const originLat = String(rounded.lat);
+  const originLng = String(rounded.lng);
   const now = Date.now();
   let outbound: CarRouteResult | undefined;
   let returnRoute: CarRouteResult | undefined;

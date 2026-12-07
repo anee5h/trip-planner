@@ -7,6 +7,10 @@
  * (`OPENROUTESERVICE_API_KEY`); the browser never sees it. No provider URL is
  * ever accepted from client input — the ORS endpoint is fixed here.
  */
+import {
+  CAR_ROUTE_ORIGIN_SNAP_RADIUS_M,
+  roundCarRouteOrigin,
+} from "../../src/shared/services/transport/carRouteOriginPrecision.js";
 
 export const ORS_DRIVING_CAR_URL =
   "https://api.heigit.org/openrouteservice/v2/directions/driving-car/json";
@@ -44,21 +48,7 @@ function toLatLng(value) {
   return { lat: value.lat, lng: value.lng };
 }
 
-// The origin can be a user's own location. HeiGIT's terms forbid sending
-// personal data, so it leaves our server only at ~1 km precision.
-const ORIGIN_DECIMALS = 2;
-// A 2-decimal point is up to ~0.7 km from the real one and may sit off-road;
-// let ORS snap it further than its 350 m default.
-const ORIGIN_SNAP_RADIUS_M = 1000;
 const TARGET_SNAP_RADIUS_M = 350;
-
-function roundOrigin(value) {
-  const factor = 10 ** ORIGIN_DECIMALS;
-  return {
-    lat: Math.round(value.lat * factor) / factor,
-    lng: Math.round(value.lng * factor) / factor,
-  };
-}
 
 function straightLineDistanceKm(from, to) {
   const R = 6371;
@@ -81,7 +71,9 @@ function routeSanityError(summary, from, to) {
   }
   const distanceKm = summary.distance / 1000;
   const durationMinutes = summary.duration / 60;
-  if (distanceKm + 0.01 < straightLineDistanceKm(from, to)) {
+  // ORS may snap the rounded origin up to the snap radius toward the target.
+  const slackKm = 0.01 + CAR_ROUTE_ORIGIN_SNAP_RADIUS_M / 1000;
+  if (distanceKm + slackKm < straightLineDistanceKm(from, to)) {
     return "route_distance_below_straight_line";
   }
   const averageSpeedKmH = distanceKm / (durationMinutes / 60);
@@ -144,7 +136,7 @@ export function validateCarRouteRequest(body) {
     }
   }
   const normalized = {
-    origin: roundOrigin(body.origin),
+    origin: roundCarRouteOrigin(body.origin),
     target: {
       ...toLatLng(target),
       id: target.id,
@@ -286,8 +278,8 @@ export async function routeCar(
           [to.lng, to.lat],
         ],
         radiuses: outbound
-          ? [ORIGIN_SNAP_RADIUS_M, TARGET_SNAP_RADIUS_M]
-          : [TARGET_SNAP_RADIUS_M, ORIGIN_SNAP_RADIUS_M],
+          ? [CAR_ROUTE_ORIGIN_SNAP_RADIUS_M, TARGET_SNAP_RADIUS_M]
+          : [TARGET_SNAP_RADIUS_M, CAR_ROUTE_ORIGIN_SNAP_RADIUS_M],
         instructions: false,
       }),
       signal: controller.signal,
