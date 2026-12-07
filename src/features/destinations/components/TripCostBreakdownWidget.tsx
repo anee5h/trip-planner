@@ -168,9 +168,9 @@ export function TripCostBreakdownWidget({
         : `${t("planner.budgetEstimate.knownSubtotal")} ${formatLocalizedJPYRange(engineResult.knownSubtotal, locale)}`
       : undefined;
 
-  const displayRange = (range: [number, number]): [number, number] =>
+  const displayRange = (range: readonly [number, number]): [number, number] =>
     viewMode === "party"
-      ? range
+      ? [range[0], range[1]]
       : [Math.round(range[0] / partySize), Math.round(range[1] / partySize)];
   const displayRangeOrUndefined = (
     range: [number, number] | undefined,
@@ -189,16 +189,23 @@ export function TripCostBreakdownWidget({
   // are still honest information).
   const partialPlanLabel: string | undefined =
     planCostBreakdown?.completeness === "partial"
-      ? locale === "ja"
-        ? `${t("planner.budgetEstimate.knownSubtotal")} ${formatLocalizedJPYRange(
-            planCostBreakdown.knownSubtotal,
-            locale,
-          )}`
-        : `${t("planner.budgetEstimate.knownSubtotal")} ${formatLocalizedJPYRange(
-            planCostBreakdown.knownSubtotal,
-            locale,
-          )}`
+      ? `${t("planner.budgetEstimate.knownSubtotal")} ${formatLocalizedJPYRange(
+          planCostBreakdown.knownSubtotal,
+          locale,
+        )}`
       : undefined;
+  const expandedPartialSubtotal: [number, number] | undefined =
+    planCostBreakdown?.completeness === "partial"
+      ? displayRange(planCostBreakdown.knownSubtotal)
+      : !planCostBreakdown && engineResult?.completeness === "partial"
+        ? displayRange(engineResult.knownSubtotal)
+        : undefined;
+  const expandedPartialLabel: string | undefined = expandedPartialSubtotal
+    ? `${t("planner.budgetEstimate.knownSubtotal")} ${formatLocalizedJPYRange(
+        expandedPartialSubtotal,
+        locale,
+      )}`
+    : undefined;
   // Component ranges from the CANONICAL engine components (round-5). The
   // CostRepresentation shapes are preserved: bounded → [min,max]; otherwise
   // the component is not displayed as a numeric (handled by
@@ -726,8 +733,8 @@ export function TripCostBreakdownWidget({
                         : "Per Person Total"}
                 </span>
                 <div className="text-2xl font-extrabold text-slate-900 dark:text-white mt-0.5">
-                  {partialPlanLabel || enginePartialLabel
-                    ? (partialPlanLabel ?? enginePartialLabel)
+                  {expandedPartialLabel
+                    ? expandedPartialLabel
                     : // KAI-219A final N/A guard: a COMPLETE plan with no
                       // numeric cost claim shows the honest non-numeric
                       // summary — never an overall ¥0.
