@@ -1,9 +1,13 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 import {
+  compareDestinations,
   getDestination,
   getDestinationForEditorialReview,
 } from "../DestinationService";
-import { loadDestinationsIndex } from "@/shared/services/place/PlaceCatalog";
+import {
+  loadDestinationsIndex,
+  resetDestinationsIndexForTests,
+} from "@/shared/services/place/PlaceCatalog";
 import fullIndex from "@/shared/data/destinations-index.json";
 
 describe("getDestination locale availability", () => {
@@ -74,5 +78,113 @@ describe("getDestination locale availability", () => {
     const editorial = await getDestinationForEditorialReview("abashiri-city");
     expect(editorial).not.toBeNull();
     expect(editorial?.id).toBe("abashiri-city");
+  });
+});
+
+describe("getDestination primary fetch and failure boundaries", () => {
+  afterEach(() => {
+    vi.unstubAllGlobals();
+    resetDestinationsIndexForTests();
+  });
+
+  it("loads a destination from /data/destinations/:id.json and mirrors legacy car -> my_car", async () => {
+    const sample = (fullIndex as Array<Record<string, unknown>>).find(
+      (d) => d.id === "asakusa-taito",
+    )!;
+    const payload = {
+      ...sample,
+      transportOptions: { train: 30, car: 45 },
+    };
+    const fetchMock = vi.fn(async (input: RequestInfo | URL) => {
+      const url = String(input);
+      if (url === "/data/destinations/asakusa-taito.json") {
+        return new Response(JSON.stringify(payload), {
+          status: 200,
+          headers: { "Content-Type": "application/json" },
+        });
+      }
+      throw new Error(`unexpected fetch: ${url}`);
+    });
+    vi.stubGlobal("fetch", fetchMock);
+
+    const dest = await getDestination("asakusa-taito", "en");
+    expect(dest?.id).toBe("asakusa-taito");
+    expect(dest?.transportOptions?.my_car).toBe(45);
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+  });
+
+  it("returns null without falling back to summary when both detail and full index fetches fail", async () => {
+    resetDestinationsIndexForTests();
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(() => Promise.reject(new Error("offline"))),
+    );
+
+    const dest = await getDestination("asakusa-taito", "en");
+    expect(dest).toBeNull();
+  });
+});
+
+describe("compareDestinations failure and status boundaries", () => {
+  afterEach(() => {
+    vi.unstubAllGlobals();
+  });
+
+  it("loads selected detail assets and mirrors legacy car -> my_car", async () => {
+    const sample = (fullIndex as Array<Record<string, unknown>>).find(
+      (d) => d.id === "asakusa-taito",
+    )!;
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async (input: RequestInfo | URL) => {
+        if (String(input) === "/data/destinations/asakusa-taito.json") {
+          return new Response(
+            JSON.stringify({
+              ...sample,
+              transportOptions: { train: 25, car: 40 },
+            }),
+            { status: 200, headers: { "Content-Type": "application/json" } },
+          );
+        }
+        return new Response("not found", { status: 404 });
+      }),
+    );
+
+    const compared = await compareDestinations(
+      ["asakusa-taito", "not-a-real-destination"],
+      "en",
+    );
+    expect(compared).toHaveLength(1);
+    expect(compared[0].id).toBe("asakusa-taito");
+    expect(compared[0].transportOptions?.my_car).toBe(40);
+  });
+
+  it("throws when a known destination returns 404 so Compare can offer Retry", async () => {
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async () => new Response("missing", { status: 404 })),
+    );
+
+    await expect(compareDestinations(["asakusa-taito"], "en")).rejects.toThrow(
+      /Destination details are missing for asakusa-taito/,
+    );
+  });
+
+  it("throws on HTTP 500 and network errors", async () => {
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async () => new Response("boom", { status: 500 })),
+    );
+    await expect(compareDestinations(["asakusa-taito"], "en")).rejects.toThrow(
+      /Unable to load destination details/,
+    );
+
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(() => Promise.reject(new Error("network down"))),
+    );
+    await expect(compareDestinations(["asakusa-taito"], "en")).rejects.toThrow(
+      /Unable to load destination details/,
+    );
   });
 });
