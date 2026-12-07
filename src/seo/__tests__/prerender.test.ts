@@ -264,6 +264,26 @@ describe("KAI-68 prerender: destination HTML", () => {
     }
   });
 
+  it("names an area photo's real subject in alt text and credit, not the venue", () => {
+    const destination = makeDestination({
+      name: "Seiko Museum Ginza",
+      imageMetadata: {
+        source: "Wikimedia Commons",
+        license: "CC0",
+        attribution: "Asanagi",
+        sourceUrl:
+          "https://commons.wikimedia.org/wiki/File:Ginza_4-Chome_Crossing_2021-04-28.jpg",
+        subject: { en: "Ginza 4-chome crossing", ja: "銀座四丁目交差点" },
+      },
+    });
+    const en = injectHead(SHELL, destination, "en").html;
+    const ja = injectHead(SHELL, destination, "ja").html;
+    expect(en).toContain('alt="Ginza 4-chome crossing"');
+    expect(en).toMatch(/>Photo: Ginza 4-chome crossing · <a /);
+    expect(ja).toContain('alt="銀座四丁目交差点"');
+    expect(ja).toMatch(/>写真: 銀座四丁目交差点 · <a /);
+  });
+
   it("omits the photo credit when the destination has no image metadata", () => {
     const { html } = injectHead(SHELL, makeDestination({}));
     expect(html).not.toContain("data-photo-credit");

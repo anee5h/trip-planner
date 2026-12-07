@@ -163,7 +163,7 @@ import {
   localizeRecommendationReason,
 } from "@/shared/utils/recommendationLabels";
 import { getWikimediaResponsiveImage } from "@/shared/utils/wikimediaImages";
-import { getPhotoCredit } from "@/shared/utils/photoCredit";
+import { getPhotoCredit, photoSubject } from "@/shared/utils/photoCredit";
 import { PhotoCredit } from "@/features/destinations/components/PhotoCredit";
 
 import { toast } from "sonner";
@@ -1644,7 +1644,10 @@ export default function DestinationDetails() {
               src={heroImage.src}
               srcSet={heroImage.srcSet}
               sizes={heroImage.sizes}
-              alt={formatPlaceName(localizedDestination || destination, locale)}
+              alt={
+                photoSubject(destination.imageMetadata, locale) ??
+                formatPlaceName(localizedDestination || destination, locale)
+              }
               decoding="async"
               onError={(e) => {
                 setFailedHeroImage(destination.heroImage);
@@ -1887,7 +1890,12 @@ export default function DestinationDetails() {
             </div>
           </div>
           {/* Licence credit for the hero photo (most are CC BY / BY-SA). */}
-          {photoCredit && <PhotoCredit credit={photoCredit} />}
+          {photoCredit && (
+            <PhotoCredit
+              credit={photoCredit}
+              subject={photoSubject(destination.imageMetadata, locale)}
+            />
+          )}
         </div>
       </div>
 

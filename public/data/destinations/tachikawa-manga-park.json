@@ -44,7 +44,11 @@
     "source": "Wikimedia Commons",
     "license": "CC BY 2.0",
     "attribution": "Jun OHWADA",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JR_Tachikawa_station_north_exit.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JR_Tachikawa_station_north_exit.jpg",
+    "subject": {
+      "en": "JR Tachikawa Station north exit",
+      "ja": "JR立川駅北口"
+    }
   },
   "coordinates": {
     "lat": 35.6965,

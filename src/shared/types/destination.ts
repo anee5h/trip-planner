@@ -511,6 +511,9 @@ export interface DestinationImageMetadata {
   license: string;
   attribution: string;
   sourceUrl: string;
+  /** What the photo shows when it is not the destination itself (an area
+   *  photo). Used as the hero alt text and at the start of the credit. */
+  subject?: { en: string; ja: string };
 }
 
 /**

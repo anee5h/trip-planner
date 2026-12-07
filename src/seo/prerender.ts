@@ -32,7 +32,7 @@ import {
 import destinationsIndex from "../shared/data/destinations-index.json";
 import type { Destination } from "../shared/types/destination";
 import { getWikimediaResponsiveImage } from "../shared/utils/wikimediaImages";
-import { getPhotoCredit } from "../shared/utils/photoCredit";
+import { getPhotoCredit, photoSubject } from "../shared/utils/photoCredit";
 import {
   HOME_TITLE,
   MAX_META_DESCRIPTION_LENGTH,
@@ -125,7 +125,9 @@ function prerenderedPhotoCredit(
     href
       ? `<a href="${escapeHtml(href)}" target="_blank" rel="${rel}" class="${CREDIT_LINK_CLASS}">${escapeHtml(text)}</a>`
       : escapeHtml(text);
+  const subject = photoSubject(destination.imageMetadata, locale);
   const parts = [
+    subject ? escapeHtml(subject) : "",
     credit.author
       ? link(credit.sourceUrl, credit.author, "noopener noreferrer")
       : "",
@@ -179,7 +181,10 @@ function prerenderedBody(destination: Destination, locale: PageLocale): string {
   return [
     `<div class="bg-slate-50 dark:bg-background min-h-screen pb-20">`,
     `<div class="relative min-h-[380px] sm:min-h-[400px] md:min-h-[440px] w-full overflow-hidden flex flex-col justify-between">`,
-    prerenderedHeroImage(absoluteImage(canonical.heroImage), localized.name),
+    prerenderedHeroImage(
+      absoluteImage(canonical.heroImage),
+      photoSubject(canonical.imageMetadata, locale) ?? localized.name,
+    ),
     `<div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/75 to-transparent/20"></div>`,
     `<div class="relative w-full container mx-auto px-4 pt-16 sm:pt-20 pb-6 md:pb-8 text-white z-10 mt-auto">`,
     `<h1 class="text-2xl sm:text-4xl md:text-6xl font-extrabold tracking-tight mb-2 flex flex-wrap items-baseline gap-2.5 [text-shadow:_0_2px_8px_rgba(0,0,0,0.85)] drop-shadow-md"><span>${escapeHtml(localized.name)}</span></h1>`,

@@ -154,7 +154,11 @@
     "source": "Wikimedia Commons",
     "license": "CC0",
     "attribution": "Asanagi",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginza_4-Chome_Crossing_2021-04-28.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginza_4-Chome_Crossing_2021-04-28.jpg",
+    "subject": {
+      "en": "Ginza 4-chome crossing, near the museum",
+      "ja": "銀座四丁目交差点（ミュージアム周辺）"
+    }
   },
   "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
