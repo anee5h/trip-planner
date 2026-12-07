@@ -275,7 +275,7 @@ describe("HomeMatchCard — Tokyo 23 Wards group card", () => {
       publicModes: [],
       partySize: 2,
       duration: "fullDay",
-      tripType: "nature",
+      vibe: "nature",
       budget: 42000,
     });
 

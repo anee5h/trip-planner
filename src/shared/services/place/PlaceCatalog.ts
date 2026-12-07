@@ -38,7 +38,7 @@ let fullPlacesCache: CanonicalPlace[] | null = null;
 
 // KAI-121 (rework): the full index is a PLAIN static asset in
 // public/data/destinations-index.json (copied at build time by
-// scripts/copy-catalogue-assets.cjs). It is fetched at runtime by URL —
+// scripts/copy-catalogue-assets.mjs). It is fetched at runtime by URL —
 // NOT imported as a module, so Vite never emits a chunk for it, never
 // preloads it, and it never enters any bundle closure. The browser only
 // fetches the ~682 KB gzip payload when a consumer that genuinely needs
@@ -100,7 +100,7 @@ export function loadCatalogue(need: CatalogueNeed): Promise<CanonicalPlace[]> {
 /** Synchronous accessor for the FULL catalogue. Only valid AFTER
  *  `await loadDestinationsIndex()` (or after the promise resolved).
  *  Returns [] before the full index has loaded — callers must await.
- *  The map is memoized: 978 toCanonicalPlace() calls run once per load,
+ *  The map is memoized: toCanonicalPlace() runs once per load across the catalogue,
  *  not once per render (prevents GC churn on async-arrival re-renders). */
 export function getFullPlaces(): CanonicalPlace[] {
   if (!loadedFullIndex) return [];
@@ -182,7 +182,7 @@ let loadedLitePlaces: CanonicalPlace[] | null = null;
  *  clears the singleton so the next caller can retry.
  *
  *  The JSON is parsed ONCE and mapped to CanonicalPlace ONCE; every
- *  consumer receives the same stable array (no per-call 978-object
+ *  consumer receives the same stable array (no per-call catalogue-wide
  *  remapping / GC churn).
  */
 export function loadLiteIndex(): Promise<CanonicalPlace[]> {

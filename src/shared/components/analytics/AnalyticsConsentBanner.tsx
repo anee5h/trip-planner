@@ -6,16 +6,22 @@ import {
   setAnalyticsConsent,
   subscribeToAnalyticsConsent,
 } from "@/shared/services/analytics/AnalyticsConsent";
+import { isJaPath, withLocalePrefix } from "@/shared/utils/localePath";
 
 export default function AnalyticsConsentBanner() {
   const { t } = useTranslation();
-  const { pathname } = useLocation();
+  const location = useLocation();
   const [choice, setChoice] = useState(getAnalyticsConsentChoice);
   const [dismissed, setDismissed] = useState(false);
 
   useEffect(() => subscribeToAnalyticsConsent(setChoice), []);
 
   if (choice !== null || dismissed) return null;
+
+  const privacyTo = withLocalePrefix(
+    "/privacy",
+    isJaPath(location.pathname) ? "ja" : "en",
+  );
 
   return (
     <aside
@@ -32,7 +38,7 @@ export default function AnalyticsConsentBanner() {
             {t("analyticsConsent.description")}{" "}
             <Link
               className="font-medium underline underline-offset-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
-              to={`${pathname.startsWith("/ja") ? "/ja" : ""}/privacy`}
+              to={privacyTo}
             >
               {t("analyticsConsent.privacyLink")}
             </Link>

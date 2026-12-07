@@ -374,6 +374,7 @@ describe("Compare Page & Modal — Japanese Localization", () => {
     document.body.appendChild(host);
     root = createRoot(host);
 
+    // Without an origin, CompareModal must not invent Tokyo-centric static times.
     await act(async () => {
       root!.render(
         <MemoryRouter>
@@ -383,19 +384,36 @@ describe("Compare Page & Modal — Japanese Localization", () => {
       await new Promise((resolve) => setTimeout(resolve, 0));
     });
 
-    const text = host.textContent ?? "";
-    expect(text).toContain("比較");
-    expect(text).not.toContain("総合スコア");
-    expect(text).toContain("予算");
-    expect(text).toContain("移動時間");
-    expect(text).toContain("歩行量");
-    expect(text).toContain("カップル");
-    expect(text).toContain("詳細を見る");
-    expect(text).toContain("すべてクリア");
+    const noOriginText = host.textContent ?? "";
+    expect(noOriginText).toContain("比較");
+    expect(noOriginText).not.toContain("総合スコア");
+    expect(noOriginText).toContain("予算");
+    expect(noOriginText).toContain("移動時間");
+    expect(noOriginText).toContain("歩行量");
+    expect(noOriginText).toContain("カップル");
+    expect(noOriginText).toContain("詳細を見る");
+    expect(noOriginText).toContain("すべてクリア");
+    expect(noOriginText).toContain("比較情報なし");
+    expect(noOriginText).not.toContain("130分");
+    expect(noOriginText).not.toContain("130m");
 
-    // Japanese modal travel time (分 instead of m)
-    expect(text).toContain("130分");
-    expect(text).not.toContain("130m");
+    // With an explicit origin (Tokyo Station), CompareModal uses OriginAwareTransportService
+    // with localized Japanese formatting (never English "m").
+    compareState.homeStationCoords = { lat: 35.6812, lng: 139.7671 };
+    compareState.homeStationTransportZoneId = "kanto";
+
+    await act(async () => {
+      root!.render(
+        <MemoryRouter>
+          <CompareModal isOpen={true} onClose={vi.fn()} />
+        </MemoryRouter>,
+      );
+      await new Promise((resolve) => setTimeout(resolve, 0));
+    });
+
+    const tokyoText = host.textContent ?? "";
+    expect(tokyoText).toMatch(/(時間|分)/);
+    expect(tokyoText).not.toMatch(/\d+m\b/);
 
     // Close button has Japanese aria-label
     const closeBtn = host.querySelector(

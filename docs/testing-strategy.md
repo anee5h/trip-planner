@@ -58,7 +58,7 @@ The fixture is intentionally not a universal external-provider mock. Production-
 
 ## 3. Playwright configuration and reproducibility
 
-The authoritative configuration is [`playwright.config.ts`](../playwright.config.ts). CI pins Node **22** with `actions/setup-node`; `.nvmrc` and `.node-version` are both present with `22.14.0`, but the workflows pin Node explicitly rather than consuming those files. The repository has no `engines` field, and [`package-lock.json`](../package-lock.json) is lockfile version 3. The declared dependency ranges start at Vitest `5.0.0`, Playwright `1.63.0`, TypeScript `7.0.2`, Vite `8.3.0`, Prettier `3.9.6`, and Oxlint `1.83.0` in [`package.json`](../package.json); `package-lock.json` supplies the installed resolution. Reproducible installation is `npm ci`; a developer's local Node version is not evidence of the CI runtime.
+The authoritative configuration is [`playwright.config.ts`](../playwright.config.ts). CI pins Node **22** with `actions/setup-node`; `.nvmrc` and `.node-version` are both present with `22.14.0`, but the workflows pin Node explicitly rather than consuming those files. The repository has no `engines` field, and [`package-lock.json`](../package-lock.json) is lockfile version 3. The declared dependency ranges start at Vitest `5.1.2`, Playwright `1.65.1`, TypeScript `7.0.2`, Vite `8.3.8`, Prettier `3.10.1`, and Oxlint `1.95.0` in [`package.json`](../package.json); `package-lock.json` supplies the installed resolution. Reproducible installation is `npm ci`; a developer's local Node version is not evidence of the CI runtime.
 
 - two projects: `chromium-mobile` uses the Playwright `iPhone 13` device descriptor but still runs Chromium; `chromium-desktop` uses Chromium at `1440×900`, non-mobile, no touch;
 - `locale: en-US` and `timezoneId: Asia/Tokyo` are set globally; individual specs explicitly exercise `/ja/` URL and `html.lang=ja` behavior;
@@ -99,7 +99,7 @@ The compact job matrix below describes the implementation, not branch-protection
 | Workflow/job | Trigger | Command/source | Detects | Limit |
 |---|---|---|---|---|
 | `PR Checks / quality` | PR | `tsc -b --noEmit`, `npm run lint`, `npm run format:check`, `npm run validate:i18n` | Type, lint, formatting, EN/JA key/placeholder drift | No deployed runtime or translation-quality judgment. |
-| `PR Checks / tests` | PR | `npm run test:run -- --maxWorkers=2` | Shared/service/component regressions | No browser, edge, or live-provider proof. |
+| `PR Checks / tests` | PR | `npm run test:kai-307-smoke`, `npm run test:run -- --maxWorkers=2` | Golden destination release smoke plus shared/service/component regressions | No browser, edge, or live-provider proof. |
 | `PR Checks / e2e` × 8 | PR | `playwright test --project=… $(node scripts/e2e-shards.mjs --bin …)`; privacy scans before artifacts | Connected journeys, responsive Chromium paths, fixture auth/weather/catalogue behavior | Chromium emulation; mocked/fixture data; one CI retry can mask a transient failure. |
 | `PR Checks / e2e-coverage` | PR | `node scripts/e2e-shards.mjs --check` | A spec silently omitted or assigned twice | Checks manifest membership, not test assertions. |
 | `PR Checks / pwa-e2e` | PR | `npm run test:pwa` | Preview-build service worker, offline shell, cache exclusions, Build-A → Build-B retention, lazy catalogue runtime | Chromium preview, not installed mobile hardware. |
@@ -193,7 +193,7 @@ Configuration: secret `AUTOMERGE_TOKEN` (the PAT keep-prs-fresh uses; it also ma
 
 The aggregate scripts in [`package.json`](../package.json) are useful local recipes but are not silently equivalent to workflow jobs:
 
-- `npm run verify:pr` chains unit tests, TypeScript, KAI-256 typecheck, lint, formatting, i18n/localization, branding, fast catalogue, catalogue CI, build, SEO freshness, and Pages Function verification. The current PR workflow decomposes these concerns into jobs and does **not** invoke `verify:pr` as one command.
+- `npm run verify:pr` delegates to `scripts/verify.mjs --full`, chaining unit tests, TypeScript, KAI-256 typecheck, lint, formatting, i18n/localization, branding, `check:unknown-not-zero`, `check:workflow-safety`, fast catalogue, catalogue CI, build, SEO freshness, and Pages Function verification. The current PR workflow decomposes these concerns into jobs and does **not** invoke `verify:pr` as one command.
 - `npm run release:verify` chains unit tests, dry-run pipeline, full validation, i18n/branding, TypeScript, lint, build, and formatting. [`release-verify.yml`](../.github/workflows/release-verify.yml) invokes it only for a `v*.*.*` tag after checking tag/package version equality; it is not an automatic PR or deployment gate.
 - There is no repository evidence here that a Cloudflare deployment is automatically blocked by `verify:pr`, `release:verify`, or a green PR. Treat production release/deploy approval and secret/binding configuration as owner-managed unless a separate deployment workflow or branch rule proves otherwise.
 
@@ -295,7 +295,7 @@ The committed warning ledger in [`scripts/audit/catalog-warnings-baseline.json`]
 
 ### PWA and lazy catalogue
 
-`check:pwa` statically checks manifest fields, icons, worker exclusions for auth/dynamic data, fingerprinted production cache identity, `skipWaiting`, and the open-tab-safe absence of `clients.claim`. `test:pwa` runs the PWA, Build-A → Build-B upgrade, and KAI-121 runtime-lazy catalogue specs against the production preview. They check app-shell/offline reload, dynamic data exclusion from Cache Storage, retention of an old lazy chunk during an upgrade, no eager full/lite catalogue fetch on cold routes, and explicit lazy-load error/retry behavior. These checks are strong preview/browser evidence but not physical installed-PWA evidence.
+`check:pwa` statically checks manifest fields, icons, worker exclusions for auth/dynamic data, fingerprinted production cache identity, `skipWaiting`, and the open-tab-safe absence of `clients.claim`. `test:pwa` runs the PWA, Build-A → Build-B upgrade, KAI-121 runtime-lazy catalogue, and KAI-379 chunk-load recovery specs against the production preview. They check app-shell/offline reload, dynamic data exclusion from Cache Storage, retention of an old lazy chunk during an upgrade, stale-chunk recovery, no eager full/lite catalogue fetch on cold routes, and explicit lazy-load error/retry behavior. These checks are strong preview/browser evidence but not physical installed-PWA evidence.
 
 ## 8. Evidence snapshot and limitations
 

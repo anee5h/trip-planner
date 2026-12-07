@@ -23,7 +23,24 @@ function loadStorage(): Record<string, ItineraryGroup[]> {
   try {
     if (typeof localStorage === "undefined") return {};
     const raw = localStorage.getItem(STORAGE_KEY);
-    return raw ? JSON.parse(raw) : {};
+    if (!raw) return {};
+    const parsed: unknown = JSON.parse(raw);
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+      return {};
+    }
+    const sanitized: Record<string, ItineraryGroup[]> = {};
+    for (const [tripId, value] of Object.entries(
+      parsed as Record<string, unknown>,
+    )) {
+      if (!Array.isArray(value)) continue;
+      sanitized[tripId] = value.filter(
+        (entry): entry is ItineraryGroup =>
+          Boolean(entry) &&
+          typeof entry === "object" &&
+          typeof (entry as Record<string, unknown>).id === "string",
+      );
+    }
+    return sanitized;
   } catch {
     return {};
   }

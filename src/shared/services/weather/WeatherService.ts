@@ -7,6 +7,12 @@ const dateForecastCache = new Map<
   { timestamp: number; data: WeatherForecast[] }
 >();
 
+/** Test-only: clears in-memory Open-Meteo caches. */
+export function clearWeatherCachesForTest(): void {
+  cache.clear();
+  dateForecastCache.clear();
+}
+
 export interface WeatherForecast {
   date: string;
   maxTemp: number;
@@ -18,7 +24,8 @@ export function getWeatherDescription(code: number): {
   text: string;
   icon: "sun" | "cloud" | "rain" | "snow" | "storm";
 } {
-  if (code <= 3) return { text: "Clear/Cloudy", icon: "sun" };
+  if (code === 0) return { text: "Clear", icon: "sun" };
+  if (code <= 3) return { text: "Cloudy", icon: "cloud" };
   if (code <= 49) return { text: "Fog/Cloudy", icon: "cloud" };
   if (code <= 69) return { text: "Rain", icon: "rain" };
   if (code <= 79) return { text: "Snow", icon: "snow" };
