@@ -2,6 +2,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import {
   clearWeatherCachesForTest,
   getWeatherDescription,
+  getWeatherForDate,
   getWeekendWeather,
 } from "../WeatherService";
 import { fetchWeatherTabContext } from "../WeatherTabService";
@@ -79,6 +80,11 @@ describe("WeatherService", () => {
     await expect(
       fetchWeatherTabContext(35.659512, 139.700487),
     ).rejects.toThrow();
+    await expect(
+      getWeatherForDate(35.659512, 139.700487, "2026-12-12"),
+    ).rejects.toThrow();
+
+    expect(fetchMock).toHaveBeenCalledTimes(3);
 
     for (const [url] of fetchMock.mock.calls) {
       expect(url).toContain("latitude=35.66&longitude=139.70&");
