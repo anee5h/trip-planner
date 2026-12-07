@@ -81,7 +81,7 @@
     "rightsTitle": "Your requests",
     "rightsInformation": "You can ask us how your personal data is used, ask to see the personal data we hold about you, and ask us to correct it, add to it, delete it, stop using it or stop sharing it with others. Email info@meguruto.app from the address on your account so we can confirm it is you. There is no fee, and we will reply without delay. You can also delete your account and its data at any time in Settings.",
     "safetyTitle": "How we protect your data",
-    "safetyInformation": "Account and trip data is stored with Supabase in its Tokyo region (Supabase is a US company). The database lets each signed-in account read and change only its own records, all connections use HTTPS, provider keys stay on our server, and only the operator has administrative access. Feedback you send may also be emailed to the operator through Resend (United States). If you accept analytics, Google (United States) receives the data described above. Send complaints about how we handle personal data to info@meguruto.app.",
+    "safetyInformation": "Account and trip data is stored with Supabase in its Tokyo region (Supabase is a US company). The database lets each signed-in account read and change only its own records, all connections use HTTPS, provider keys stay on our server, and only the operator has administrative access. Feedback you send is also emailed to the operator through Resend (United States). If you accept analytics, Google (United States) receives the data described above. Send complaints about how we handle personal data to info@meguruto.app.",
     "contact": "For privacy questions, contact info@meguruto.app."
   },
   "cookiePolicy": {
