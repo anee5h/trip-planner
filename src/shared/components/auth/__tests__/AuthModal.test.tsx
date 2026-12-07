@@ -154,6 +154,30 @@ describe("AuthModal", () => {
     expect(analyticsMock.trackSignupCompleted).not.toHaveBeenCalled();
   });
 
+  it("requires confirmation that LINE may create a new account from sign-in", async () => {
+    authMock.signInWithLine.mockResolvedValueOnce({ error: null });
+    renderAuthModal("signin");
+    const line = Array.from(document.querySelectorAll("button")).find(
+      (button) => button.textContent === "auth.continueWithLine",
+    );
+
+    await act(async () => line?.click());
+    expect(document.body.textContent).toContain(
+      "auth.lineAccountCreationNotice",
+    );
+    expect(authMock.signInWithLine).not.toHaveBeenCalled();
+
+    await act(async () => {
+      Array.from(document.querySelectorAll("button"))
+        .find(
+          (button) => button.textContent === "auth.lineAccountCreationContinue",
+        )
+        ?.click();
+    });
+    expect(authMock.signInWithLine).toHaveBeenCalledOnce();
+    expect(analyticsMock.markPendingSignup).not.toHaveBeenCalled();
+  });
+
   it("submits forgot-password email without sending password data", async () => {
     authMock.resetPasswordForEmail.mockResolvedValueOnce({
       data: {},

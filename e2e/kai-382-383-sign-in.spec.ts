@@ -10,6 +10,9 @@ test("requests an email link without a password and reports that it was sent", a
   page,
   baseURL,
 }) => {
+  await page.route(`${supabaseUrl}/**`, (route) =>
+    route.fulfill({ status: 404, json: {} }),
+  );
   await page.route(`${supabaseUrl}/auth/v1/otp**`, (route) =>
     route.fulfill({ json: {} }),
   );
@@ -35,6 +38,91 @@ test("requests an email link without a password and reports that it was sent", a
   await expect(dialog.getByRole("status")).toContainText(
     "it will arrive shortly",
   );
+});
+
+test("email-link callback in a second tab resumes a guest trip save", async ({
+  page,
+}) => {
+  test.skip(!authFixture, "Requires the isolated Supabase auth fixture");
+  const user = {
+    id: "00000000-0000-0000-0000-000000000382",
+    aud: "authenticated",
+    role: "authenticated",
+    app_metadata: { provider: "email", providers: ["email"] },
+    user_metadata: { email: "fixture@example.com" },
+    created_at: "2026-01-01T00:00:00.000Z",
+  };
+  await page
+    .context()
+    .route(`${supabaseUrl}/**`, (route) =>
+      route.fulfill({ status: 404, json: {} }),
+    );
+  await page
+    .context()
+    .route(`${supabaseUrl}/auth/v1/otp**`, (route) =>
+      route.fulfill({ json: {} }),
+    );
+  await page
+    .context()
+    .route(`${supabaseUrl}/auth/v1/user`, (route) =>
+      route.fulfill({ json: user }),
+    );
+  await page
+    .context()
+    .route(`${supabaseUrl}/rest/v1/**`, (route) =>
+      route.request().method() === "GET"
+        ? route.fulfill({ json: [] })
+        : route.fulfill({ status: 204 }),
+    );
+
+  await page.goto("/destinations/ueno-park");
+  await page.evaluate(() => {
+    const ref = "fixture-cross-tab-draft";
+    sessionStorage.setItem(
+      `meguruto_pending_persistence_draft_v1:${ref}`,
+      JSON.stringify({
+        type: "destination",
+        destination: { id: "ueno-park", name: "Ueno Park" },
+      }),
+    );
+    sessionStorage.setItem(
+      "meguruto_pending_persistence_intent_v1",
+      JSON.stringify({
+        type: "trip_save",
+        draftRef: ref,
+        returnPath: "/destinations/ueno-park",
+        sourceSurface: "trip_save",
+        createdAt: Date.now(),
+      }),
+    );
+  });
+  await page.getByTestId("navbar-signup-cta").click();
+  const dialog = page.getByRole("dialog");
+  await dialog.getByRole("button", { name: "Sign In", exact: true }).click();
+  await dialog
+    .getByRole("textbox", { name: "Email address" })
+    .fill("fixture@example.com");
+  const requestPromise = page.waitForRequest(`${supabaseUrl}/auth/v1/otp**`);
+  await dialog.getByRole("button", { name: "Email me a sign-in link" }).click();
+  const request = await requestPromise;
+  const callback = new URL(
+    new URL(request.url()).searchParams.get("redirect_to") ?? "",
+  );
+  expect(callback.searchParams.get("meguruto_handoff")).toBeTruthy();
+
+  const callbackTab = await page.context().newPage();
+  callback.hash = new URLSearchParams({
+    access_token: "fixture-access-token",
+    refresh_token: "fixture-refresh-token",
+    expires_in: "3600",
+    token_type: "bearer",
+  }).toString();
+  await callbackTab.goto(callback.href);
+  const picker = callbackTab.getByRole("dialog", {
+    name: "Add Destination to Trip",
+  });
+  await expect(picker).toBeVisible();
+  await expect(picker.getByText("Ueno Park", { exact: true })).toBeVisible();
 });
 
 test("LINE OAuth callback signs in without an email and resumes a guest save", async ({

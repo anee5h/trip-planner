@@ -300,6 +300,27 @@ describe("POST /api/account/delete — server-enforced recent authentication", (
     expect(accepted.status).toBe(200);
   });
 
+  it.each([
+    ["password", Math.floor(Date.now() / 1000)],
+    ["otp", Math.floor(Date.now() / 1000) - 3600],
+  ])(
+    "rejects %s-only authentication for email-link deletion",
+    async (method, timestamp) => {
+      const { calls } = mockSupabase();
+      const token = makeJwt({ amr: [{ method, timestamp }] });
+      const res = await onRequest(
+        postContext({
+          body: { reauthMode: "email_link" },
+          authHeader: `Bearer ${token}`,
+        }),
+      );
+      expect(res.status).toBe(401);
+      expect((await res.json()).error).toBe("reauth_required");
+      expect(tableDeleteCalls(calls)).toHaveLength(0);
+      expect(authDeleteCalled(calls)).toBe(false);
+    },
+  );
+
   it("requires email+password for reauthMode password", async () => {
     mockSupabase();
     const res = await onRequest(

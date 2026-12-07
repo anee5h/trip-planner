@@ -10,7 +10,12 @@ import {
   executePendingAccountDeletionIfRequested,
 } from "@/shared/utils/pendingAccountDeletion";
 import { recommendationAnalytics } from "@/shared/services/analytics/RecommendationAnalyticsService";
-import { discardPendingPersistenceIntent } from "@/shared/services/auth/PendingPersistenceIntent";
+import {
+  completePendingPersistenceHandoff,
+  createPendingPersistenceHandoff,
+  discardPendingPersistenceHandoff,
+  PERSISTENCE_HANDOFF_PARAM,
+} from "@/shared/services/auth/PendingPersistenceIntent";
 import {
   getPasswordRecoveryRedirectUrl,
   isPasswordRecoveryEvent,
@@ -48,7 +53,6 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         new URLSearchParams(window.location.hash.slice(1)).get("error");
       if (authError) {
         recommendationAnalytics.trackPendingSignupError("oauth_callback");
-        discardPendingPersistenceIntent();
         clearAccountDeletionPending();
       } else if (searchParams.get("delete_reauth") === "1") {
         isDeleteReauthCallback = true;
@@ -144,15 +148,29 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         error: unconfiguredAuthError(),
       };
     }
-    const result = await supabase.auth.signInWithOtp({
-      email,
-      options: {
-        shouldCreateUser: createAccount,
-        emailRedirectTo: authHomeRedirect(window.location),
-      },
-    });
+    const handoffId = createPendingPersistenceHandoff();
+    const emailRedirectTo = new URL(authHomeRedirect(window.location));
+    if (handoffId) {
+      emailRedirectTo.searchParams.set(PERSISTENCE_HANDOFF_PARAM, handoffId);
+    }
+    let result;
+    try {
+      result = await supabase.auth.signInWithOtp({
+        email,
+        options: {
+          shouldCreateUser: createAccount,
+          emailRedirectTo: emailRedirectTo.href,
+        },
+      });
+    } catch (error) {
+      if (handoffId) discardPendingPersistenceHandoff();
+      throw error;
+    }
     if (result.error) {
+      discardPendingPersistenceHandoff();
       reportAuthFailureIfOperational(result.error, "magic-link");
+    } else if (handoffId) {
+      completePendingPersistenceHandoff(handoffId);
     }
     return result;
   };

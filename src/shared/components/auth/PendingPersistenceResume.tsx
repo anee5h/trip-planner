@@ -4,6 +4,8 @@ import { useAuth } from "@/shared/hooks/useAuth";
 import { useTripStore } from "@/shared/hooks/useTripStore";
 import {
   consumePendingPersistenceIntent,
+  claimPendingPersistenceHandoff,
+  PERSISTENCE_HANDOFF_PARAM,
   peekPendingPersistenceIntent,
 } from "@/shared/services/auth/PendingPersistenceIntent";
 import { isJaPath, stripJaPrefix } from "@/shared/utils/localePath";
@@ -24,26 +26,38 @@ export function PendingPersistenceResume() {
 
   useEffect(() => {
     if (authLoading || !user || inFlightRef.current) return;
-    const intent = peekPendingPersistenceIntent();
-    if (!intent) return;
-
-    if (intent.type === "trip_save" || intent.type === "my_trips") {
-      if (currentPath() !== intent.returnPath) {
-        const targetIsJa = isJaPath(intent.returnPath);
-        const currentIsJa = isJaPath(window.location.pathname);
-        if (targetIsJa !== currentIsJa) {
-          window.location.assign(intent.returnPath);
-        } else {
-          navigate(stripJaPrefix(intent.returnPath));
-        }
-      }
-      return;
-    }
-
-    if (profileSyncStatus !== "ready") return;
-    inFlightRef.current = true;
+    const handoffId = new URLSearchParams(location.search).get(
+      PERSISTENCE_HANDOFF_PARAM,
+    );
+    inFlightRef.current = Boolean(handoffId);
 
     void (async () => {
+      if (handoffId) {
+        await claimPendingPersistenceHandoff(handoffId);
+        const callbackUrl = new URL(window.location.href);
+        callbackUrl.searchParams.delete(PERSISTENCE_HANDOFF_PARAM);
+        window.history.replaceState(window.history.state, "", callbackUrl);
+      }
+      inFlightRef.current = false;
+      const intent = peekPendingPersistenceIntent();
+      if (!intent) return;
+
+      if (intent.type === "trip_save" || intent.type === "my_trips") {
+        if (currentPath() !== intent.returnPath) {
+          const targetIsJa = isJaPath(intent.returnPath);
+          const currentIsJa = isJaPath(window.location.pathname);
+          if (targetIsJa !== currentIsJa) {
+            window.location.assign(intent.returnPath);
+          } else {
+            navigate(stripJaPrefix(intent.returnPath));
+          }
+        }
+        return;
+      }
+
+      if (profileSyncStatus !== "ready") return;
+      inFlightRef.current = true;
+
       try {
         if (intent.type === "bucket_list_save") {
           const claimed = consumePendingPersistenceIntent();

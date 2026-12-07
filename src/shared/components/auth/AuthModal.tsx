@@ -68,6 +68,7 @@ export function AuthModal({
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
   const [usePassword, setUsePassword] = useState(false);
+  const [lineAccountDisclosure, setLineAccountDisclosure] = useState(false);
   const [error, setError] = useState(
     callbackFailed ? t("auth.errors.callbackFailed") : "",
   );
@@ -321,7 +322,11 @@ export function AuthModal({
     <button
       type="button"
       disabled={loading}
-      onClick={() => void handleSocial("line")}
+      onClick={() =>
+        mode === "signin"
+          ? setLineAccountDisclosure(true)
+          : void handleSocial("line")
+      }
       className={socialButtonClass}
     >
       <img
@@ -431,6 +436,47 @@ export function AuthModal({
               </p>
             )}
           </div>
+
+          {lineAccountDisclosure && (
+            <div
+              role="alert"
+              className="mb-6 rounded-xl border border-amber-300 bg-amber-50 p-4 text-sm text-slate-800 dark:border-amber-700 dark:bg-amber-950/40 dark:text-slate-100"
+            >
+              <p>{t("auth.lineAccountCreationNotice")}</p>
+              <p className="mt-2 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+                {t("auth.legalPrefix")}{" "}
+                <Link to="/terms" className="underline">
+                  {t("legal.terms")}
+                </Link>{" "}
+                {t("auth.legalAnd")}{" "}
+                <Link to="/privacy" className="underline">
+                  {t("legal.privacy")}
+                </Link>
+                {t("auth.legalSuffix")}
+              </p>
+              <div className="mt-3 flex gap-3">
+                <button
+                  type="button"
+                  disabled={loading}
+                  onClick={() => {
+                    setLineAccountDisclosure(false);
+                    void handleSocial("line");
+                  }}
+                  className="rounded-lg bg-emerald-700 px-3 py-2 font-medium text-white hover:bg-emerald-800 disabled:opacity-50"
+                >
+                  {t("auth.lineAccountCreationContinue")}
+                </button>
+                <button
+                  type="button"
+                  disabled={loading}
+                  onClick={() => setLineAccountDisclosure(false)}
+                  className="rounded-lg px-3 py-2 font-medium text-slate-700 hover:bg-white/70 dark:text-slate-200 dark:hover:bg-white/10"
+                >
+                  {t("auth.lineAccountCreationCancel")}
+                </button>
+              </div>
+            </div>
+          )}
 
           {/* Divider */}
           <div className="flex items-center gap-3 mb-6">
