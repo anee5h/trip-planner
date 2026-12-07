@@ -869,7 +869,7 @@ export default function DestinationCard({
                   </div>
                   <div
                     data-testid="destination-card-cost-row"
-                    className="flex min-w-0 flex-wrap items-center gap-x-1.5 gap-y-1 md:col-span-2"
+                    className={`flex min-w-0 flex-wrap items-center gap-x-1.5 gap-y-1 ${compact ? "" : "md:col-span-2"}`}
                   >
                     <div
                       data-testid="destination-card-cost-value-group"
