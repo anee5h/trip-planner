@@ -2,6 +2,8 @@ import { expect, test } from "./fixtures";
 
 const authFixture = process.env.E2E_AUTH_FIXTURE === "1";
 const lineFixture = process.env.VITE_ENABLE_LINE_LOGIN === "true";
+// The mocked endpoint accepts a local mailbox, so Allure fill steps contain no public email address.
+const fixtureEmail = "fixture@localhost";
 const supabaseUrl = "https://a11y-test.supabase.co";
 
 test.skip(!authFixture, "Requires the isolated Supabase auth fixture");
@@ -22,13 +24,13 @@ test("requests an email link without a password and reports that it was sent", a
   await dialog.getByRole("button", { name: "Sign In", exact: true }).click();
   await dialog
     .getByRole("textbox", { name: "Email address" })
-    .fill("fixture@example.com");
+    .fill(fixtureEmail);
   const requestPromise = page.waitForRequest(`${supabaseUrl}/auth/v1/otp**`);
   await dialog.getByRole("button", { name: "Email me a sign-in link" }).click();
 
   const request = await requestPromise;
   expect(request.postDataJSON()).toMatchObject({
-    email: "fixture@example.com",
+    email: fixtureEmail,
     create_user: false,
   });
   expect(request.postDataJSON()).not.toHaveProperty("password");
@@ -49,7 +51,7 @@ test("email-link callback in a second tab resumes a guest trip save", async ({
     aud: "authenticated",
     role: "authenticated",
     app_metadata: { provider: "email", providers: ["email"] },
-    user_metadata: { email: "fixture@example.com" },
+    user_metadata: { email: fixtureEmail },
     created_at: "2026-01-01T00:00:00.000Z",
   };
   await page
@@ -101,7 +103,7 @@ test("email-link callback in a second tab resumes a guest trip save", async ({
   await dialog.getByRole("button", { name: "Sign In", exact: true }).click();
   await dialog
     .getByRole("textbox", { name: "Email address" })
-    .fill("fixture@example.com");
+    .fill(fixtureEmail);
   const requestPromise = page.waitForRequest(`${supabaseUrl}/auth/v1/otp**`);
   await dialog.getByRole("button", { name: "Email me a sign-in link" }).click();
   const request = await requestPromise;
