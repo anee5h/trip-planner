@@ -968,6 +968,8 @@
     "saved": "保存済み"
   },
   "tripSharing": {
+    "retryTrips": "保存した旅程を再読み込み",
+    "loadingSaved": "保存した旅程を読み込み中…",
     "showMap": "地図を表示",
     "hideMap": "地図を閉じる",
     "title": "旅程を共有",

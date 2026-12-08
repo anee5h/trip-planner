@@ -409,9 +409,9 @@ export function swapShellMetadata(
     .replace(/<html lang="[^"]*"/, `<html lang="${lang}"`)
     .replace(
       /<head>[\s\S]*?<\/head>/,
-      `<head>\n    ${headTags.join("\n    ")}\n  </head>`,
+      () => `<head>\n    ${headTags.join("\n    ")}\n  </head>`,
     )
-    .replace(/<div id="root"><\/div>/, rootReplacement);
+    .replace(/<div id="root"><\/div>/, () => rootReplacement);
 }
 
 /**

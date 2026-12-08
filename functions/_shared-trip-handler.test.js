@@ -28,7 +28,7 @@ describe("shared itinerary Pages response", () => {
   it("renders escaped, non-cacheable metadata from the public snapshot", async () => {
     const fetchMock = vi.fn(async () =>
       Response.json({
-        title: '<img src=x onerror="alert(1)">',
+        title: 'Budget $<500 <img src=x onerror="alert(1)">',
         stops: [{ destinationId: "nijo-castle-kyoto", name: "二条城" }],
       }),
     );
@@ -41,7 +41,8 @@ describe("shared itinerary Pages response", () => {
     expect(result.headers.get("cache-control")).toBe("private, no-store");
     expect(result.headers.get("referrer-policy")).toBe("no-referrer");
     expect(result.headers.get("x-robots-tag")).toContain("noindex");
-    expect(html).toContain("&lt;img");
+    expect(html).toContain("Budget $&lt;500 &lt;img");
+    expect(html.match(/<head>/g)).toHaveLength(1);
     expect(html).not.toContain("<img src=x");
     expect(html).toContain("二条城");
     expect(html).toContain("https://example.com/place.png");

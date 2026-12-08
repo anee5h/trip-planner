@@ -97,13 +97,18 @@ export async function publishTripShare(trip: Trip): Promise<string> {
   throw error;
 }
 
-export async function revokeTripShare(tripId: string): Promise<void> {
+export async function revokeTripShare(
+  tripId: string,
+  token: string,
+): Promise<string | null> {
   if (!supabase) throw new Error("Trip sharing unavailable");
   const { error } = await supabase
     .from("trip_shares")
     .delete()
-    .eq("trip_id", tripId);
+    .eq("trip_id", tripId)
+    .eq("token", token);
   if (error) throw error;
+  return getTripShare(tripId);
 }
 
 export async function readTripShare(token: string): Promise<SharedTrip | null> {
@@ -169,7 +174,7 @@ export function saveGuestTripDraft(trip: Trip): void {
   }
 }
 
-export function getGuestTripDraft(id: string): Trip | null {
+function getGuestTripDraft(id: string): Trip | null {
   try {
     const raw = sessionStorage.getItem(`${GUEST_DRAFT_KEY}:${id}`);
     const trip = raw ? JSON.parse(raw) : null;
@@ -191,5 +196,19 @@ export function removeGuestTripDraft(id: string): void {
     sessionStorage.removeItem(`${GUEST_DRAFT_KEY}:${id}`);
   } catch {
     // Storage may be disabled.
+  }
+}
+
+export function listGuestTripDrafts(): Trip[] {
+  try {
+    const prefix = `${GUEST_DRAFT_KEY}:`;
+    return Array.from({ length: sessionStorage.length }, (_, index) =>
+      sessionStorage.key(index),
+    )
+      .filter((key): key is string => Boolean(key?.startsWith(prefix)))
+      .map((key) => getGuestTripDraft(key.slice(prefix.length)))
+      .filter((draft): draft is Trip => draft !== null);
+  } catch {
+    return [];
   }
 }

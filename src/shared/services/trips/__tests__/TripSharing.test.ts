@@ -1,6 +1,16 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import type { Trip } from "@/shared/types/trip";
-import { buildSharedSnapshot, getShareUrl } from "../TripSharing";
+import {
+  buildSharedSnapshot,
+  getShareUrl,
+  listGuestTripDrafts,
+  removeGuestTripDraft,
+  revokeTripShare,
+  saveGuestTripDraft,
+} from "../TripSharing";
+
+const db = vi.hoisted(() => ({ from: vi.fn() }));
+vi.mock("@/lib/supabase", () => ({ supabase: db }));
 
 describe("trip sharing", () => {
   it("drops dates, private fields and custom stops from the owner snapshot", () => {
@@ -30,6 +40,51 @@ describe("trip sharing", () => {
       title: "Kyoto weekend",
       stops: [{ destinationId: "nijo-castle-kyoto", name: "Nijo Castle" }],
     });
+  });
+
+  it("restores multiple guest copies and removes only the deleted draft", () => {
+    const draft: Trip = {
+      id: "guest-draft-1",
+      userId: "guest",
+      title: "First",
+      status: "draft",
+      stops: [],
+      createdAt: "",
+      updatedAt: "",
+    };
+    const second = { ...draft, id: "guest-draft-2", title: "Second" };
+    saveGuestTripDraft(draft);
+    saveGuestTripDraft(second);
+    try {
+      expect(listGuestTripDrafts()).toEqual([draft, second]);
+      removeGuestTripDraft(draft.id);
+      expect(listGuestTripDrafts()).toEqual([second]);
+    } finally {
+      removeGuestTripDraft(draft.id);
+      removeGuestTripDraft(second.id);
+    }
+  });
+
+  it("revokes only the displayed token and returns the currently active link", async () => {
+    const tokenFilter = vi.fn().mockResolvedValue({ error: null });
+    const tripFilter = vi.fn(() => ({ eq: tokenFilter }));
+    db.from
+      .mockReturnValueOnce({ delete: () => ({ eq: tripFilter }) })
+      .mockReturnValueOnce({
+        select: () => ({
+          eq: () => ({
+            maybeSingle: async () => ({
+              data: { token: "replacement" },
+              error: null,
+            }),
+          }),
+        }),
+      });
+    await expect(revokeTripShare("trip", "stale-token")).resolves.toBe(
+      "replacement",
+    );
+    expect(tripFilter).toHaveBeenCalledWith("trip_id", "trip");
+    expect(tokenFilter).toHaveBeenCalledWith("token", "stale-token");
   });
 
   it("builds a Japanese LINE link with a stable campaign and channel", () => {

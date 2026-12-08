@@ -1,5 +1,5 @@
 import {
-  getGuestTripDraft,
+  listGuestTripDrafts,
   removeGuestTripDraft,
   saveGuestTripDraft,
 } from "@/shared/services/trips/TripSharing";
@@ -79,7 +79,7 @@ function getSavedDestinationSearchText(destination: Destination): string {
 
 export default function MyTrips() {
   const { t, i18n } = useTranslation();
-  const { user } = useAuth();
+  const { user, loading: authLoading } = useAuth();
   const { openAuthModal } = useAuthModal();
   const location = useLocation();
   const {
@@ -180,21 +180,22 @@ export default function MyTrips() {
   const selectedTrip = trips.find((t) => t.id === selectedTripId);
 
   useEffect(() => {
-    if (user || !paramTripId || trips.some((trip) => trip.id === paramTripId))
-      return;
-    const draft = getGuestTripDraft(paramTripId);
-    if (draft)
-      setTrips((current) =>
-        current.some((trip) => trip.id === draft.id)
-          ? current
-          : [...current, draft],
-      );
-  }, [paramTripId, setTrips, trips, user]);
+    if (user || authLoading) return;
+    const drafts = listGuestTripDrafts();
+    if (!drafts.length) return;
+    setTrips((current) => {
+      const present = new Set(current.map((trip) => trip.id));
+      const missing = drafts.filter((draft) => !present.has(draft.id));
+      return missing.length ? [...current, ...missing] : current;
+    });
+  }, [authLoading, setTrips, user]);
 
   useEffect(() => {
     if (user) return;
+    const drafts = new Set(listGuestTripDrafts().map((draft) => draft.id));
     for (const trip of trips) {
-      if (getGuestTripDraft(trip.id)) saveGuestTripDraft(trip);
+      if (trip.userId === "guest" && drafts.has(trip.id))
+        saveGuestTripDraft(trip);
     }
   }, [trips, user]);
 

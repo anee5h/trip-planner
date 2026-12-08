@@ -968,6 +968,8 @@
     "saved": "Saved"
   },
   "tripSharing": {
+    "retryTrips": "Retry loading your saved trips",
+    "loadingSaved": "Loading your saved trips…",
     "showMap": "Show map",
     "hideMap": "Hide map",
     "title": "Share trip",

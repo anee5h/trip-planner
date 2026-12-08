@@ -58,8 +58,7 @@ export default function TripShareDialog({
     setError(false);
     try {
       if (token) {
-        await revokeTripShare(trip.id);
-        setToken(null);
+        setToken(await revokeTripShare(trip.id, token));
       } else {
         setToken(await publishTripShare(trip));
       }

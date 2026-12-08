@@ -34,7 +34,11 @@ function SharedTrip({ token }: { token: string }) {
   const { user, loading: authLoading } = useAuth();
   const [searchParams] = useSearchParams();
   const navigate = useNavigate();
-  const { addTrip, updateTrip } = useTripStore();
+  const { addTrip, updateTrip, tripSyncStatus, retryTripHydration } =
+    useTripStore();
+  const canCopy =
+    !authLoading &&
+    (!user || tripSyncStatus === "ready" || tripSyncStatus === "saving");
   const [trip, setTrip] = useState<SharedTripSnapshot | null>();
   const [failed, setFailed] = useState(false);
   const [showMap, setShowMap] = useState(false);
@@ -109,9 +113,17 @@ function SharedTrip({ token }: { token: string }) {
               />
             </Suspense>
           )}
+          {user && tripSyncStatus === "error" && (
+            <Button variant="outline" onClick={retryTripHydration}>
+              {t("tripSharing.retryTrips")}
+            </Button>
+          )}
+          {user && tripSyncStatus === "loading" && (
+            <p role="status">{t("tripSharing.loadingSaved")}</p>
+          )}
           <div className="flex flex-wrap gap-3">
             <Button
-              disabled={!trip.stops.length || authLoading}
+              disabled={!trip.stops.length || !canCopy}
               onClick={() => {
                 try {
                   const draft = addTrip(trip.title);
