@@ -1,3 +1,4 @@
+import SocialShareButtons from "@/shared/components/ui/SocialShareButtons";
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { toast } from "sonner";
@@ -69,13 +70,10 @@ export default function TripShareDialog({
     }
   };
 
-  const url = (channel: "line" | "x" | "copy") =>
+  const copyUrl =
     canManage &&
     token &&
-    getShareUrl(window.location.origin, token, locale, channel);
-  const lineUrl = url("line");
-  const xUrl = url("x");
-  const copyUrl = url("copy");
+    getShareUrl(window.location.origin, token, locale, "copy");
 
   return (
     <ModalDialog titleId="trip-share-title" onClose={onClose} opener={opener}>
@@ -118,34 +116,17 @@ export default function TripShareDialog({
         {canManage && !token && !buildSharedSnapshot(trip).stops.length && (
           <p className="w-full text-sm">{t("tripSharing.noStops")}</p>
         )}
-        {lineUrl && xUrl && copyUrl && (
+        {canManage && token && copyUrl && (
           <>
-            {/* A social anchor would expose the embedded share token to GA4 outbound-click collection. */}
-            <Button
-              onClick={() => {
-                window.open(
-                  `https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(lineUrl)}`,
-                  "_blank",
-                  "noopener,noreferrer",
-                );
-                recordTripShareEvent("share_clicked", "line");
-              }}
-            >
-              {t("tripSharing.line")}
-            </Button>
-            <Button
-              variant="outline"
-              onClick={() => {
-                window.open(
-                  `https://x.com/intent/tweet?url=${encodeURIComponent(xUrl)}`,
-                  "_blank",
-                  "noopener,noreferrer",
-                );
-                recordTripShareEvent("share_clicked", "x");
-              }}
-            >
-              {t("tripSharing.x")}
-            </Button>
+            <SocialShareButtons
+              title={t("socialSharing.tripMessage")}
+              getUrl={(channel) =>
+                getShareUrl(window.location.origin, token, locale, channel)
+              }
+              onShare={(channel) =>
+                recordTripShareEvent("share_clicked", channel)
+              }
+            />
             <Button
               variant="outline"
               onClick={async () => {

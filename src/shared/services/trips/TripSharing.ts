@@ -2,7 +2,9 @@ import { supabase } from "@/lib/supabase";
 import type { Trip, TripStop } from "@/shared/types/trip";
 import { hasAnalyticsConsent } from "@/shared/services/analytics/AnalyticsConsent";
 
-type ShareChannel = "line" | "x" | "copy";
+import type { SocialShareChannel } from "@/shared/utils/socialShare";
+
+type ShareChannel = SocialShareChannel | "copy";
 export interface SharedTrip {
   title: string;
   stops: { destinationId: string; name: string }[];
@@ -125,7 +127,12 @@ export const SHARE_LANDING_KEY = "meguruto_trip_share_landing";
 const SHARE_ATTRIBUTION_MS = 30 * 60 * 1000;
 
 function isShareChannel(channel: unknown): channel is ShareChannel {
-  return channel === "line" || channel === "x" || channel === "copy";
+  return (
+    channel === "line" ||
+    channel === "whatsapp" ||
+    channel === "x" ||
+    channel === "copy"
+  );
 }
 
 export function rememberTripShareLanding(channel: string | null): void {

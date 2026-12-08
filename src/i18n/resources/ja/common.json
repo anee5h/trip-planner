@@ -967,6 +967,17 @@
     "settingsSaved": "設定を保存しました",
     "saved": "保存済み"
   },
+  "socialSharing": {
+    "tripMessage": "Megurutoで共有された旅程",
+    "more": "その他の共有方法",
+    "shareFailed": "共有メニューを開けませんでした。リンクをコピーして共有できます。",
+    "line": "LINEで共有",
+    "whatsapp": "WhatsAppで共有",
+    "x": "Xで共有",
+    "copy": "リンクをコピー",
+    "copyFailed": "リンクをコピーできませんでした。下のリンクを選択してコピーしてください。",
+    "link": "共有リンク"
+  },
   "tripSharing": {
     "copyUnavailable": "保存した旅程を利用できないため、現在この旅程をコピーできません。",
     "loadingSaved": "保存した旅程を読み込み中…",
@@ -979,8 +990,6 @@
     "signIn": "ログインして共有",
     "publish": "公開リンクを作成",
     "noStops": "共有するには目的地を追加してください。",
-    "line": "LINEで共有",
-    "x": "Xで共有",
     "revoke": "公開リンクを無効にする",
     "unavailable": "この旅程リンクは利用できません",
     "clone": "この旅程をコピー",

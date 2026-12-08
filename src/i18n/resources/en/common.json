@@ -967,6 +967,17 @@
     "settingsSaved": "Settings saved successfully!",
     "saved": "Saved"
   },
+  "socialSharing": {
+    "tripMessage": "A trip on Meguruto",
+    "more": "More sharing options",
+    "shareFailed": "Couldn’t open the share menu. You can copy the link instead.",
+    "line": "Share on LINE",
+    "whatsapp": "Share on WhatsApp",
+    "x": "Share on X",
+    "copy": "Copy link",
+    "copyFailed": "Couldn’t copy the link. Select and copy it below.",
+    "link": "Share link"
+  },
   "tripSharing": {
     "copyUnavailable": "Your saved trips are unavailable, so this trip can’t be copied right now.",
     "loadingSaved": "Loading your saved trips…",
@@ -979,8 +990,6 @@
     "signIn": "Sign in to share",
     "publish": "Create public link",
     "noStops": "Add a destination to share this trip.",
-    "line": "Share on LINE",
-    "x": "Share on X",
     "revoke": "Revoke public link",
     "unavailable": "This trip link is unavailable",
     "clone": "Copy this trip",
