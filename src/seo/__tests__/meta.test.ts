@@ -8,8 +8,11 @@ import {
   MAX_META_DESCRIPTION_LENGTH,
   SHARE_COPY,
   SECURITY_HEADERS,
+  homeJsonLdBlocks,
+  organizationJsonLd,
   restorePageMeta,
   setPageMeta,
+  softwareApplicationJsonLd,
   websiteJsonLd,
 } from "@/seo/meta";
 
@@ -84,13 +87,50 @@ describe("KAI-114 Japanese brand SEO", () => {
     expect(parsed.alternateName).toEqual(["メグルト", "meguruto.app"]);
   });
 
-  it("the static EN shell carries the byte-identical WebSite entity", () => {
+  it("the static EN shell carries the byte-identical WebSite, SoftwareApplication, and Organization entities", () => {
     const shell = readFileSync(
       path.resolve(process.cwd(), "index.html"),
       "utf8",
     );
+    for (const block of homeJsonLdBlocks()) {
+      expect(shell).toContain(
+        `<script type="application/ld+json">${block}</script>`,
+      );
+    }
+    const app = JSON.parse(softwareApplicationJsonLd());
+    expect(app).toMatchObject({
+      "@type": "SoftwareApplication",
+      name: "Meguruto",
+      url: "https://meguruto.app",
+      applicationCategory: "TravelApplication",
+      offers: { "@type": "Offer", price: "0", priceCurrency: "JPY" },
+    });
+    expect(app.sameAs).toContain("https://github.com/anee5h/trip-planner");
+
+    const org = JSON.parse(organizationJsonLd());
+    expect(org).toMatchObject({
+      "@type": "Organization",
+      name: "Meguruto",
+      url: "https://meguruto.app",
+      contactPoint: {
+        "@type": "ContactPoint",
+        email: "info@meguruto.app",
+        contactType: "customer support",
+      },
+      address: {
+        "@type": "PostalAddress",
+        addressCountry: "JP",
+      },
+    });
+
+    // Metadata completeness signals on homepage shell.
+    expect(shell).toContain('<html lang="en">');
     expect(shell).toContain(
-      `<script type="application/ld+json">${websiteJsonLd()}</script>`,
+      '<link rel="canonical" href="https://meguruto.app/" />',
+    );
+    expect(shell).toContain('<meta property="og:type" content="website" />');
+    expect(shell).toContain(
+      '<meta property="og:image" content="https://meguruto.app/og/og-en.png" />',
     );
   });
 

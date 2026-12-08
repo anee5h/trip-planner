@@ -54,7 +54,7 @@ interface Generated {
 
 function generate(): Generated {
   const shell = fs.readFileSync(SHELL_PATH, "utf8");
-  if (!shell.includes('<div id="root"></div>')) {
+  if (!shell.includes('<div id="root">')) {
     fail(
       `dist/index.html is missing the #root mount point; run "npm run build" first.`,
     );

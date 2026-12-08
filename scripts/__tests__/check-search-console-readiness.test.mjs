@@ -55,6 +55,10 @@ function goodSitemap() {
     `  <url>\n    <loc>https://meguruto.app/</loc>\n  </url>`,
     `  <url>\n    <loc>https://meguruto.app/destinations</loc>\n  </url>`,
     `  <url>\n    <loc>https://meguruto.app/collections</loc>\n  </url>`,
+    `  <url>\n    <loc>https://meguruto.app/about</loc>\n  </url>`,
+    `  <url>\n    <loc>https://meguruto.app/contact</loc>\n  </url>`,
+    `  <url>\n    <loc>https://meguruto.app/privacy</loc>\n  </url>`,
+    `  <url>\n    <loc>https://meguruto.app/docs</loc>\n  </url>`,
     `  <url>\n    <loc>https://meguruto.app/destinations/aaa</loc>\n  </url>`,
     `  <url>\n    <loc>https://meguruto.app/destinations/bbb</loc>\n  </url>`,
     `</urlset>`,
@@ -392,5 +396,9 @@ describe("KAI-120 checker: contract cross-checks", () => {
     expect(SITEMAP_HUB_URLS).toContain("https://meguruto.app/");
     expect(SITEMAP_HUB_URLS).toContain("https://meguruto.app/destinations");
     expect(SITEMAP_HUB_URLS).toContain("https://meguruto.app/collections");
+    expect(SITEMAP_HUB_URLS).toContain("https://meguruto.app/about");
+    expect(SITEMAP_HUB_URLS).toContain("https://meguruto.app/contact");
+    expect(SITEMAP_HUB_URLS).toContain("https://meguruto.app/privacy");
+    expect(SITEMAP_HUB_URLS).toContain("https://meguruto.app/docs");
   });
 });

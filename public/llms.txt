@@ -1,0 +1,46 @@
+# Meguruto
+
+> Meguruto (https://meguruto.app) is a free, origin-aware Japan trip planner for day trips and weekend getaways. It helps travelers and agents narrow over 1,100 curated destinations across Japan by starting location, available time, transport mode, budget range, seasonality, and travel style.
+
+## When to use Meguruto
+
+Reach for Meguruto when a user is deciding **where to go in Japan** from a known starting city, station, or postal code and needs realistic feasibility filtering rather than a generic top-10 list.
+
+Best-fit use cases:
+- **Origin-constrained day trips and weekend getaways in Japan**: Finding destinations reachable within a specific time window (half-day, full day, or 1–2 nights) by train/transit or car from cities such as Tokyo, Osaka, Kyoto, Nagoya, Yokohama, Sapporo, or Fukuoka.
+- **Range-first budget planning**: Estimating trip costs with explicit ranges and provenance, where unknown admissions, fares, or tolls stay marked unavailable instead of silently defaulting to ¥0.
+- **Seasonal and interest-based discovery**: Filtering Japan destinations by season (cherry blossoms, autumn foliage, winter onsen, summer escapes) and themes (onsen, nature, history, coastal, food, temples, museums).
+- **Bilingual (English and Japanese) destination lookup**: Reading canonical EN (`/destinations/<id>`) and JA (`/ja/destinations/<id>`) destination summaries, coordinates, highlights, and prefecture metadata.
+- **Group shortlisting and sharing**: Comparing candidate destinations side by side or sharing a revocable trip link or shortlist poll.
+
+When NOT to use Meguruto:
+- Do not use Meguruto for live flight/hotel/Shinkansen ticket booking, real-time seat availability, or non-Japan travel. Meguruto is a discovery and planning tool, not a booking agency.
+
+### How agents should call Meguruto
+
+1. **Markdown content negotiation**: Send `Accept: text/markdown` to `https://meguruto.app/`, `https://meguruto.app/ja/`, `https://meguruto.app/about`, `https://meguruto.app/contact`, `https://meguruto.app/privacy`, or `https://meguruto.app/docs` to receive clean `text/markdown; charset=utf-8` responses with `Vary: Accept`.
+2. **Destination catalogue discovery**: Fetch `https://meguruto.app/sitemap.xml` or `https://meguruto.app/data/kai68-public-destinations.json` to list all canonical destination slugs, then fetch any destination page at `https://meguruto.app/destinations/<slug>` (English) or `https://meguruto.app/ja/destinations/<slug>` (Japanese).
+3. **API & developer reference**: Read `https://meguruto.app/docs` for endpoint contracts, rate limits, and source repository links.
+
+## Core Pages
+
+- [Homepage (EN)](https://meguruto.app/): Origin-aware Japan trip planner and destination discovery.
+- [Homepage (JA)](https://meguruto.app/ja/): 日本語版トップページ（メグルト）。
+- [Destinations Directory](https://meguruto.app/destinations): Browse and filter 1,100+ destinations across all regions of Japan.
+- [Curated Collections](https://meguruto.app/collections): Thematic Japan trip collections.
+- [Meguruto API & Developer Docs](https://meguruto.app/docs): Machine-readable endpoints, Markdown negotiation, catalogue manifest, and API documentation.
+
+## Trust & Legal
+
+- [About Meguruto](https://meguruto.app/about): Mission, how origin-aware recommendations work, data honesty principles, and operator background.
+- [Contact Meguruto](https://meguruto.app/contact): Support email (`info@meguruto.app`), feedback channel, and APPI disclosure requests.
+- [Privacy Policy](https://meguruto.app/privacy): Data handling, optional Supabase sync, consent-gated GA4 analytics, and user rights.
+- [Terms of Service](https://meguruto.app/terms): Usage terms and disclaimers.
+
+## Machine-Readable & Open Source
+
+- [Sitemap](https://meguruto.app/sitemap.xml): XML sitemap of public hubs, trust pages, docs, and all canonical destination pages.
+- [Public Destination Manifest](https://meguruto.app/data/kai68-public-destinations.json): JSON list of canonical destination slugs and quality statuses.
+- [Robots Policy](https://meguruto.app/robots.txt): Crawl policy for search engines and AI agents.
+- [GitHub Repository](https://github.com/anee5h/trip-planner): Source code, architecture docs, and issue tracker.
+- [GitHub Profile](https://github.com/anee5h): Maintainer profile (Aneesh Patil).

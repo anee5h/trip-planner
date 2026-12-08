@@ -1,12 +1,18 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import { describe, expect, it } from "vitest";
 import {
+  STATIC_PAGE_SLUGS,
   buildPrerenderOutputs,
   buildShellPage,
+  buildStaticPage,
   destinationMetaDescription,
   destinationUrl,
   injectHead,
+  renderHomeMarkdown,
   renderPublicManifest,
   renderSitemap,
+  renderStaticPageMarkdown,
 } from "@/seo/prerender";
 import { getWikimediaResponsiveImage } from "@/shared/utils/wikimediaImages";
 import { SITE_URL, TITLE_SUFFIX } from "@/seo/meta";
@@ -363,6 +369,10 @@ describe("KAI-68/KAI-97 prerender: sitemap", () => {
     expect(sitemap).toContain(
       `<loc>${SITE_URL}/destinations/verified-destination</loc>`,
     );
+    expect(sitemap).toContain(`<loc>${SITE_URL}/about</loc>`);
+    expect(sitemap).toContain(`<loc>${SITE_URL}/contact</loc>`);
+    expect(sitemap).toContain(`<loc>${SITE_URL}/privacy</loc>`);
+    expect(sitemap).toContain(`<loc>${SITE_URL}/docs</loc>`);
     expect(sitemap).not.toContain("/settings");
     expect(sitemap).not.toContain("/my-trips");
     expect(sitemap).not.toContain("/bucket-list");
@@ -371,7 +381,6 @@ describe("KAI-68/KAI-97 prerender: sitemap", () => {
     expect(sitemap).not.toContain("/editorial");
     expect(sitemap).not.toContain("/compare");
     expect(sitemap).not.toContain("/terms");
-    expect(sitemap).not.toContain("/privacy");
     expect(sitemap).not.toContain("/help");
     // Deterministic order: aaa before zzz.
     expect(sitemap.indexOf("aaa-destination")).toBeLessThan(
@@ -472,7 +481,7 @@ describe("KAI-68 prerender: full output set", () => {
     expect(count).toBe(3);
     expect(
       (reInjected.match(/<script type="application\/ld\+json"/g) ?? []).length,
-    ).toBe(1);
+    ).toBe(3);
     // A multi-line <meta name="description"> (as in the real source shell)
     // must not leak into a destination page — exactly one description.
     const multiLineHome = enHome.replace(
@@ -580,8 +589,17 @@ describe("KAI-68 prerender: localized home shell", () => {
     );
     expect(html).toContain(`<link rel="canonical" href="${SITE_URL}/ja/" />`);
     expect(html).toContain(`<meta property="og:locale" content="ja_JP" />`);
-    // The empty shell mount survives for SPA hydration.
-    expect(html).toContain(`<div id="root"></div>`);
+    // The shell mount survives with prerendered no-JS homepage content.
+    expect(html).toContain(`<div id="root">`);
+    expect(html).toContain(`<h1 `);
+    const visibleText = html
+      .match(/<main[\s\S]*?<\/main>/)?.[0]
+      ?.replace(/<[^>]+>/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+    expect(visibleText?.length ?? 0).toBeGreaterThanOrEqual(500);
+    // Re-running buildShellPage on already-prerendered HTML is idempotent.
+    expect(buildShellPage(html, "ja")).toBe(html);
   });
 
   it("builds the EN home page with English share-preview metadata", () => {
@@ -605,10 +623,78 @@ describe("KAI-68 prerender: localized home shell", () => {
     expect(html).toContain(`"alternateName":["メグルト","meguruto.app"]`);
   });
 
-  it("renders the site-level WebSite entity on the EN home shell (KAI-114)", () => {
+  it("renders the site-level WebSite, SoftwareApplication, and Organization entities on the EN home shell", () => {
     const html = buildShellPage(SHELL, "en");
     expect(html).toContain(`"@type":"WebSite"`);
     expect(html).toContain(`"alternateName":["メグルト","meguruto.app"]`);
+    expect(html).toContain(`"@type":"SoftwareApplication"`);
+    expect(html).toContain(`"@type":"Organization"`);
+    expect(html).toContain(`"contactPoint"`);
+    expect(html).toContain(`"PostalAddress"`);
+    const visibleText = html
+      .match(/<main[\s\S]*?<\/main>/)?.[0]
+      ?.replace(/<[^>]+>/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+    expect(visibleText?.length ?? 0).toBeGreaterThanOrEqual(500);
+    expect(buildShellPage(html, "en")).toBe(html);
+  });
+
+  it("prerenders trust anchor and API docs pages with >= 500 chars and complete metadata", () => {
+    for (const slug of STATIC_PAGE_SLUGS) {
+      for (const locale of ["en", "ja"] as const) {
+        const html = buildStaticPage(SHELL, slug, locale);
+        expect(html, `${slug}-${locale}`).toContain(`<html lang="${locale}">`);
+        expect(html, `${slug}-${locale}`).toContain(
+          `<meta property="og:type" content="website" />`,
+        );
+        expect(html, `${slug}-${locale}`).toContain(
+          `<meta property="og:image"`,
+        );
+        expect(html, `${slug}-${locale}`).toContain(`<link rel="canonical"`);
+        expect(html, `${slug}-${locale}`).toContain(`<h1 `);
+        const visibleText = html
+          .match(/<main[\s\S]*?<\/main>/)?.[0]
+          ?.replace(/<[^>]+>/g, " ")
+          .replace(/\s+/g, " ")
+          .trim();
+        expect(
+          visibleText?.length ?? 0,
+          `${slug}-${locale} text length`,
+        ).toBeGreaterThanOrEqual(500);
+
+        const md = renderStaticPageMarkdown(slug, locale);
+        expect(md.startsWith("# "), `${slug}-${locale} md heading`).toBe(true);
+        expect(md.length, `${slug}-${locale} md length`).toBeGreaterThanOrEqual(
+          500,
+        );
+      }
+    }
+    const enDocs = buildStaticPage(SHELL, "docs", "en");
+    expect(enDocs).toContain("Meguruto API");
+    expect(enDocs).toContain("https://github.com/anee5h/trip-planner");
+  });
+
+  it("renders non-empty homepage Markdown in EN and JA", () => {
+    for (const locale of ["en", "ja"] as const) {
+      const md = renderHomeMarkdown(locale);
+      expect(md.startsWith("# ")).toBe(true);
+      expect(md.length).toBeGreaterThanOrEqual(500);
+      expect(md).toContain("https://meguruto.app");
+    }
+  });
+
+  it("publishes public/llms.txt with explicit when-to-use agent guidance", () => {
+    const llms = readFileSync(
+      path.resolve(process.cwd(), "public/llms.txt"),
+      "utf8",
+    );
+    expect(llms).toContain("# Meguruto");
+    expect(llms).toContain("## When to use Meguruto");
+    expect(llms).toContain("Accept: text/markdown");
+    expect(llms).toContain("https://meguruto.app/docs");
+    expect(llms).toContain("https://meguruto.app/sitemap.xml");
+    expect(llms).toContain("https://github.com/anee5h/trip-planner");
   });
 
   it("never duplicates the WebSite entity on destination pages (KAI-114)", () => {

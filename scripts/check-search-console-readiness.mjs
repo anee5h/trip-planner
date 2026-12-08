@@ -71,6 +71,10 @@ export const SITEMAP_HUB_URLS = [
   `${SITE_URL}/`,
   `${SITE_URL}/destinations`,
   `${SITE_URL}/collections`,
+  `${SITE_URL}/about`,
+  `${SITE_URL}/contact`,
+  `${SITE_URL}/privacy`,
+  `${SITE_URL}/docs`,
 ];
 
 // The complete EN/JA/x-default hreflang set (KAI-108) for a URL pair.

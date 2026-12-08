@@ -39,10 +39,51 @@
     "mobileNav": "Mobile navigation"
   },
   "legal": {
+    "about": "About",
+    "contact": "Contact",
+    "docs": "API Docs",
     "terms": "Terms",
     "privacy": "Privacy",
     "cookies": "Cookies",
     "feedback": "Feedback"
+  },
+  "aboutPage": {
+    "title": "About Meguruto",
+    "intro": "Meguruto (メグルト) is a free, origin-aware Japan trip planner built to help travelers choose realistic day trips and weekend getaways from where they are actually starting.",
+    "missionTitle": "Why Meguruto exists",
+    "missionBody": "Planning a short trip in Japan usually means juggling maps, fare calculators, weather forecasts, and generic top-10 blogs across five browser tabs. Meguruto brings that decision into one place by filtering over 1,100 curated destinations across Japan by your starting city or station, available time, transport mode, budget range, seasonality, and interests.",
+    "principlesTitle": "Honest planning principles",
+    "principlesBody": "Meguruto filters by feasibility first—checking whether a destination is realistically reachable from your origin within your time window—before ranking by budget fit, season, and travel style. Budgets are shown as ranges with clear provenance, and unknown fares, tolls, or admission fees remain visibly unavailable rather than silently defaulting to zero.",
+    "operatorTitle": "Independent, non-commercial project",
+    "operatorBody": "Meguruto is an independent, non-commercial project built and maintained in Japan by Aneesh Patil. It is free to use without an account, runs no advertising, and never sells personal data. Source code and architecture documentation are published openly on GitHub.",
+    "linksTitle": "Resources",
+    "githubLink": "GitHub repository (anee5h/trip-planner)",
+    "docsLink": "Meguruto API & Developer Docs",
+    "contactLink": "Contact & Support"
+  },
+  "contactPage": {
+    "title": "Contact Meguruto",
+    "intro": "Have a question, data correction, accessibility note, or privacy request? Reach the Meguruto maintainer directly using the channels below.",
+    "emailTitle": "Email support",
+    "emailBody": "For general inquiries, destination data corrections, bug reports, or partnership questions, email info@meguruto.app. Messages are answered directly by the maintainer in English or Japanese.",
+    "privacyTitle": "Privacy & APPI requests",
+    "privacyBody": "For personal data access, correction, deletion, or operator disclosure requests under Japan's Act on the Protection of Personal Information (APPI), email info@meguruto.app. Signed-in users can also export or delete their account data at any time from Settings.",
+    "issuesTitle": "Bug reports & open source",
+    "issuesBody": "Technical issues, feature suggestions, and documentation improvements can also be reported through the public GitHub repository at github.com/anee5h/trip-planner, or via the in-app Feedback dialog on the Help page.",
+    "responseTitle": "What to include",
+    "responseBody": "When reporting a destination detail, travel-time discrepancy, or fee update, please include the destination URL (for example https://meguruto.app/destinations/<slug>), your starting city, and a link to the official source if available."
+  },
+  "docsPage": {
+    "title": "Meguruto API & Developer Docs",
+    "intro": "Meguruto exposes public machine-readable files, Markdown content negotiation, and narrow HTTP endpoints for destination discovery, car routing, and trip sharing.",
+    "markdownTitle": "Markdown content negotiation",
+    "markdownBody": "Send Accept: text/markdown to the homepage (https://meguruto.app/) or core info routes (/ja/, /about, /contact, /privacy, /docs) to receive clean text/markdown; charset=utf-8 responses with Vary: Accept. Standard browser requests with Accept: text/html continue receiving prerendered HTML.",
+    "discoveryTitle": "Agent & crawler discovery files",
+    "discoveryBody": "AI agents and search crawlers can read /llms.txt for structured when-to-use guidance, /sitemap.xml for the full list of canonical destination and hub URLs, /robots.txt for crawl permissions, and /data/kai68-public-destinations.json for the JSON manifest of all canonical destination slugs and quality statuses.",
+    "endpointsTitle": "Public HTTP API endpoints",
+    "endpointsBody": "Cloudflare Pages Functions power narrow server seams under /api/*: POST /api/car-route (origin-to-destination car route estimation via OpenRouteService, JSON body, rate-limited), GET /api/odpt (scoped transit lookup), POST /api/shortlist-poll and GET /api/shortlist-poll (group shortlist polls), and POST /api/feedback (user feedback submission). All endpoints validate inputs, enforce rate limits, and fail closed when unconfigured.",
+    "sourceTitle": "Open source & architecture",
+    "sourceBody": "Explore the full source code, architecture documentation, recommendation engine design, and transport estimation methodology on GitHub at https://github.com/anee5h/trip-planner (maintained by https://github.com/anee5h)."
   },
   "analyticsConsent": {
     "title": "Help improve Meguruto",

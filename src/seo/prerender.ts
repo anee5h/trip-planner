@@ -30,6 +30,8 @@ import {
   toCanonicalPlace,
 } from "../shared/services/place/PlaceCatalog";
 import destinationsIndex from "../shared/data/destinations-index.json";
+import enCommon from "../i18n/resources/en/common.json";
+import jaCommon from "../i18n/resources/ja/common.json";
 import type { Destination } from "../shared/types/destination";
 import { getWikimediaResponsiveImage } from "../shared/utils/wikimediaImages";
 import { getPhotoCredit, photoSubject } from "../shared/utils/photoCredit";
@@ -42,14 +44,30 @@ import {
   SITE_URL,
   SHARE_COPY,
   TITLE_SUFFIX,
+  homeJsonLdBlocks,
   localePathPrefix,
   truncateDescription,
-  websiteJsonLd,
   type PageLocale,
 } from "./meta";
 
-/** Routes that are always sitemap candidates (public discovery surfaces). */
-const SITEMAP_HUB_PATHS = ["/", "/destinations", "/collections"] as const;
+/** Routes that are always sitemap candidates (public discovery, trust, and docs surfaces). */
+export const SITEMAP_HUB_PATHS = [
+  "/",
+  "/destinations",
+  "/collections",
+  "/about",
+  "/contact",
+  "/privacy",
+  "/docs",
+] as const;
+
+export type StaticPageSlug = "about" | "contact" | "privacy" | "docs";
+export const STATIC_PAGE_SLUGS: readonly StaticPageSlug[] = [
+  "about",
+  "contact",
+  "privacy",
+  "docs",
+] as const;
 
 function escapeHtml(text: string): string {
   return text
@@ -229,7 +247,7 @@ export interface PageHead {
   ogDescription: string;
   ogImage: string;
   ogLocale: string;
-  jsonLd?: string;
+  jsonLd?: string | string[];
   /** Reciprocal EN/JA alternate-locale link tags (KAI-108). */
   alternates?: string[];
 }
@@ -268,6 +286,11 @@ export function homeLocaleUrls(): { en: string; ja: string } {
 }
 
 function renderHeadTags(head: PageHead): string[] {
+  const jsonLdList = Array.isArray(head.jsonLd)
+    ? head.jsonLd
+    : head.jsonLd
+      ? [head.jsonLd]
+      : [];
   return [
     `<title>${escapeHtml(head.title)}</title>`,
     `<meta name="description" content="${escapeHtml(head.metaDescription)}" />`,
@@ -285,9 +308,9 @@ function renderHeadTags(head: PageHead): string[] {
     `<meta name="twitter:description" content="${escapeHtml(head.ogDescription)}" />`,
     `<meta name="twitter:image" content="${head.ogImage}" />`,
     ...(head.alternates ?? []),
-    ...(head.jsonLd
-      ? [`<script type="application/ld+json">${head.jsonLd}</script>`]
-      : []),
+    ...jsonLdList.map(
+      (ld) => `<script type="application/ld+json">${ld}</script>`,
+    ),
   ];
 }
 
@@ -340,7 +363,7 @@ export function homeHead(locale: PageLocale): PageHead {
     ogDescription: share.description,
     ogImage: OG_IMAGE[locale],
     ogLocale: OG_LOCALE[locale],
-    jsonLd: websiteJsonLd(),
+    jsonLd: homeJsonLdBlocks(),
     alternates: hreflangTags(pair.en, pair.ja),
   };
 }
@@ -404,14 +427,17 @@ export function swapShellMetadata(
   const rootReplacement =
     body === undefined
       ? `<div id="root"></div>`
-      : `<div id="root">\n${body}\n</div>`;
+      : `<div id="root"><!-- prerender:start -->\n${body}\n<!-- prerender:end --></div>`;
   return shell
     .replace(/<html lang="[^"]*"/, `<html lang="${lang}"`)
     .replace(
       /<head>[\s\S]*?<\/head>/,
       () => `<head>\n    ${headTags.join("\n    ")}\n  </head>`,
     )
-    .replace(/<div id="root"><\/div>/, () => rootReplacement);
+    .replace(
+      /<div id="root">(?:<!-- prerender:start -->[\s\S]*?<!-- prerender:end -->)?<\/div>/,
+      () => rootReplacement,
+    );
 }
 
 /**
@@ -434,13 +460,393 @@ export function injectHead(
 }
 
 /**
- * Home page for a locale from the SPA shell. For English this is the built
- * shell itself (dist/index.html, already carries the EN metadata); for
- * Japanese it produces /ja/index.html with Japanese share-preview metadata
- * and a Japanese <html lang>.
+ * Meaningful no-JS homepage body rendered inside #root so crawlers, agents,
+ * and no-JS visitors receive structured product content immediately while
+ * React replaces #root cleanly on hydration.
+ */
+export function prerenderedHomeBody(locale: PageLocale): string {
+  const prefix = localePathPrefix(locale);
+  if (locale === "ja") {
+    return [
+      `<main class="container mx-auto max-w-4xl px-4 py-12">`,
+      `  <h1 class="text-3xl font-bold mb-4">メグルト（Meguruto）— 出発地から見つける日本旅行プランナー</h1>`,
+      `  <p class="mb-6 text-lg">メグルト（Meguruto）は、出発地・所要時間・交通手段・予算レンジ・季節・好みに合わせて、日本全国 1,100 件以上のスポットから日帰り旅行や週末の小旅行を探せる無料の旅行プランナーです。アカウント登録なしですぐに利用できます。</p>`,
+      `  <section class="mb-8">`,
+      `    <h2 class="text-xl font-semibold mb-3">メグルトの特徴</h2>`,
+      `    <p class="mb-3">一般的なランキング記事とは異なり、出発地（駅・市区町村・郵便番号）から実際に無理なく行ける候補を先に絞り込み、そのうえで予算・季節・テーマに合う行き先を提案します。</p>`,
+      `    <ul class="list-disc pl-6 space-y-2">`,
+      `      <li>出発地ベースの所要時間フィルタリング（電車・公共交通および車ルート推定）</li>`,
+      `      <li>根拠付きの予算レンジ表示（未確認の入場料・運賃・高速料金は0円扱いせず未確認として明示）</li>`,
+      `      <li>桜・紅葉・温泉・自然・歴史・グルメなど季節とテーマ別の日本全国カタログ</li>`,
+      `      <li>複数候補の比較、グループ投票リンク、共有可能な旅程プラン作成</li>`,
+      `    </ul>`,
+      `  </section>`,
+      `  <section class="mb-8">`,
+      `    <h2 class="text-xl font-semibold mb-3">スポットを探す</h2>`,
+      `    <ul class="list-disc pl-6 space-y-2">`,
+      `      <li><a href="${prefix}/destinations">日本全国のスポット一覧</a></li>`,
+      `      <li><a href="${prefix}/collections">テーマ別コレクション</a></li>`,
+      `      <li><a href="${prefix}/destinations/tokyo-station-chiyoda">東京駅（丸の内赤れんが駅舎）</a></li>`,
+      `      <li><a href="${prefix}/destinations/hakone">箱根</a></li>`,
+      `      <li><a href="${prefix}/destinations/kamakura">鎌倉</a></li>`,
+      `    </ul>`,
+      `  </section>`,
+      `  <section>`,
+      `    <h2 class="text-xl font-semibold mb-3">運営情報・開発者向けリソース</h2>`,
+      `    <ul class="list-disc pl-6 space-y-2">`,
+      `      <li><a href="${prefix}/about">Megurutoについて</a></li>`,
+      `      <li><a href="${prefix}/contact">お問い合わせ</a>（info@meguruto.app）</li>`,
+      `      <li><a href="${prefix}/privacy">プライバシーポリシー</a></li>`,
+      `      <li><a href="${prefix}/docs">Meguruto API・開発者ドキュメント</a></li>`,
+      `      <li><a href="/llms.txt">AIエージェント向けガイド（llms.txt）</a></li>`,
+      `      <li><a href="https://github.com/anee5h/trip-planner" rel="noopener noreferrer">GitHub リポジトリ（anee5h/trip-planner）</a></li>`,
+      `    </ul>`,
+      `  </section>`,
+      `</main>`,
+    ].join("\n");
+  }
+
+  return [
+    `<main class="container mx-auto max-w-4xl px-4 py-12">`,
+    `  <h1 class="text-3xl font-bold mb-4">Meguruto — Origin-Aware Japan Trip Planner</h1>`,
+    `  <p class="mb-6 text-lg">Meguruto (メグルト) is a free Japan trip planner for day trips and weekend getaways. Pick your starting city, station, or postal code along with your available time, transport mode, budget range, and interests to compare over 1,100 curated destinations across Japan—no account required.</p>`,
+    `  <section class="mb-8">`,
+    `    <h2 class="text-xl font-semibold mb-3">How Meguruto works</h2>`,
+    `    <p class="mb-3">Instead of generic top-10 lists, Meguruto filters destinations by real feasibility from your starting point first, then ranks options by budget fit, seasonality, and travel style.</p>`,
+    `    <ul class="list-disc pl-6 space-y-2">`,
+    `      <li>Origin-aware travel time filtering for train, transit, and car routes across Japan</li>`,
+    `      <li>Range-first budget estimates with provenance—unknown fares, tolls, or admissions stay marked unavailable instead of defaulting to zero</li>`,
+    `      <li>Bilingual English and Japanese catalogue covering 1,100+ destinations, seasonal highlights, and curated collections</li>`,
+    `      <li>Side-by-side destination comparison, revocable trip sharing, and group shortlist polls</li>`,
+    `    </ul>`,
+    `  </section>`,
+    `  <section class="mb-8">`,
+    `    <h2 class="text-xl font-semibold mb-3">Explore Japan destinations</h2>`,
+    `    <ul class="list-disc pl-6 space-y-2">`,
+    `      <li><a href="${prefix}/destinations">Browse all Japan destinations</a></li>`,
+    `      <li><a href="${prefix}/collections">Curated trip collections</a></li>`,
+    `      <li><a href="${prefix}/destinations/tokyo-station-chiyoda">Tokyo Station</a></li>`,
+    `      <li><a href="${prefix}/destinations/hakone">Hakone</a></li>`,
+    `      <li><a href="${prefix}/destinations/kamakura">Kamakura</a></li>`,
+    `    </ul>`,
+    `  </section>`,
+    `  <section>`,
+    `    <h2 class="text-xl font-semibold mb-3">Trust, API documentation, and open source</h2>`,
+    `    <ul class="list-disc pl-6 space-y-2">`,
+    `      <li><a href="${prefix}/about">About Meguruto</a></li>`,
+    `      <li><a href="${prefix}/contact">Contact Meguruto</a> (info@meguruto.app)</li>`,
+    `      <li><a href="${prefix}/privacy">Privacy Policy</a></li>`,
+    `      <li><a href="${prefix}/docs">Meguruto API &amp; Developer Docs</a></li>`,
+    `      <li><a href="/llms.txt">Agent instructions (llms.txt)</a></li>`,
+    `      <li><a href="https://github.com/anee5h/trip-planner" rel="noopener noreferrer">GitHub repository (anee5h/trip-planner)</a></li>`,
+    `    </ul>`,
+    `  </section>`,
+    `</main>`,
+  ].join("\n");
+}
+
+interface StaticSection {
+  heading: string;
+  paragraphs: string[];
+  links?: { label: string; href: string }[];
+}
+
+interface StaticPageContent {
+  title: string;
+  metaDescription: string;
+  intro: string;
+  sections: StaticSection[];
+}
+
+function getStaticPageContent(
+  slug: StaticPageSlug,
+  locale: PageLocale,
+): StaticPageContent {
+  const dict = locale === "ja" ? jaCommon : enCommon;
+  const prefix = localePathPrefix(locale);
+
+  if (slug === "about") {
+    const p = dict.aboutPage;
+    return {
+      title: p.title,
+      metaDescription: truncateDescription(
+        p.intro,
+        MAX_META_DESCRIPTION_LENGTH,
+      ),
+      intro: p.intro,
+      sections: [
+        { heading: p.missionTitle, paragraphs: [p.missionBody] },
+        { heading: p.principlesTitle, paragraphs: [p.principlesBody] },
+        { heading: p.operatorTitle, paragraphs: [p.operatorBody] },
+        {
+          heading: p.linksTitle,
+          paragraphs: [],
+          links: [
+            {
+              label: p.githubLink,
+              href: "https://github.com/anee5h/trip-planner",
+            },
+            { label: p.docsLink, href: `${prefix}/docs` },
+            { label: p.contactLink, href: `${prefix}/contact` },
+          ],
+        },
+      ],
+    };
+  }
+
+  if (slug === "contact") {
+    const p = dict.contactPage;
+    return {
+      title: p.title,
+      metaDescription: truncateDescription(
+        p.intro,
+        MAX_META_DESCRIPTION_LENGTH,
+      ),
+      intro: p.intro,
+      sections: [
+        { heading: p.emailTitle, paragraphs: [p.emailBody] },
+        { heading: p.privacyTitle, paragraphs: [p.privacyBody] },
+        { heading: p.issuesTitle, paragraphs: [p.issuesBody] },
+        { heading: p.responseTitle, paragraphs: [p.responseBody] },
+      ],
+    };
+  }
+
+  if (slug === "docs") {
+    const p = dict.docsPage;
+    return {
+      title: p.title,
+      metaDescription: truncateDescription(
+        p.intro,
+        MAX_META_DESCRIPTION_LENGTH,
+      ),
+      intro: p.intro,
+      sections: [
+        { heading: p.markdownTitle, paragraphs: [p.markdownBody] },
+        {
+          heading: p.discoveryTitle,
+          paragraphs: [p.discoveryBody],
+          links: [
+            { label: "/llms.txt", href: "/llms.txt" },
+            { label: "/sitemap.xml", href: "/sitemap.xml" },
+            {
+              label: "/data/kai68-public-destinations.json",
+              href: "/data/kai68-public-destinations.json",
+            },
+            { label: "/robots.txt", href: "/robots.txt" },
+          ],
+        },
+        { heading: p.endpointsTitle, paragraphs: [p.endpointsBody] },
+        {
+          heading: p.sourceTitle,
+          paragraphs: [p.sourceBody],
+          links: [
+            {
+              label: "github.com/anee5h/trip-planner",
+              href: "https://github.com/anee5h/trip-planner",
+            },
+          ],
+        },
+      ],
+    };
+  }
+
+  // privacy
+  const p = dict.privacyPolicy;
+  return {
+    title: p.title,
+    metaDescription: truncateDescription(p.intro, MAX_META_DESCRIPTION_LENGTH),
+    intro: `${p.lastUpdated} — ${p.intro}`,
+    sections: [
+      { heading: p.operatorTitle, paragraphs: [p.operatorInformation] },
+      {
+        heading: p.informationTitle,
+        paragraphs: [p.accountInformation, p.usageInformation],
+      },
+      {
+        heading: p.analyticsTitle,
+        paragraphs: [
+          p.analyticsInformation,
+          p.recommendationAnalyticsInformation,
+        ],
+      },
+      {
+        heading: p.choiceTitle,
+        paragraphs: [p.choiceInformation, p.withdrawInformation],
+      },
+      { heading: p.performanceTitle, paragraphs: [p.performanceInformation] },
+      { heading: p.locationTitle, paragraphs: [p.locationInformation] },
+      { heading: p.useTitle, paragraphs: [p.useInformation] },
+      { heading: p.rightsTitle, paragraphs: [p.rightsInformation] },
+      {
+        heading: p.safetyTitle,
+        paragraphs: [p.safetyInformation, p.contact],
+      },
+    ],
+  };
+}
+
+export function staticPageHead(
+  slug: StaticPageSlug,
+  locale: PageLocale,
+): PageHead {
+  const content = getStaticPageContent(slug, locale);
+  const enUrl = `${SITE_URL}/${slug}`;
+  const jaUrl = `${SITE_URL}/ja/${slug}`;
+  const canonical = locale === "ja" ? jaUrl : enUrl;
+  const fullTitle = `${content.title}${TITLE_SUFFIX}`;
+  return {
+    title: fullTitle,
+    metaDescription: content.metaDescription,
+    canonical,
+    ogUrl: canonical,
+    ogTitle: fullTitle,
+    ogDescription: content.metaDescription,
+    ogImage: OG_IMAGE[locale],
+    ogLocale: OG_LOCALE[locale],
+    alternates: hreflangTags(enUrl, jaUrl),
+  };
+}
+
+export function prerenderedStaticBody(
+  slug: StaticPageSlug,
+  locale: PageLocale,
+): string {
+  const content = getStaticPageContent(slug, locale);
+  const lines = [
+    `<main class="container mx-auto max-w-3xl px-4 py-12">`,
+    `  <h1 class="mb-6 text-3xl font-bold">${escapeHtml(content.title)}</h1>`,
+    `  <p class="mb-4">${escapeHtml(content.intro)}</p>`,
+  ];
+  for (const section of content.sections) {
+    lines.push(
+      `  <h2 class="mb-4 mt-8 text-xl font-semibold">${escapeHtml(section.heading)}</h2>`,
+    );
+    for (const paragraph of section.paragraphs) {
+      lines.push(`  <p class="mb-4">${escapeHtml(paragraph)}</p>`);
+    }
+    if (section.links && section.links.length > 0) {
+      lines.push(`  <ul class="list-disc pl-6 space-y-2 mb-4">`);
+      for (const link of section.links) {
+        lines.push(
+          `    <li><a href="${escapeHtml(link.href)}" class="underline underline-offset-2">${escapeHtml(link.label)}</a></li>`,
+        );
+      }
+      lines.push(`  </ul>`);
+    }
+  }
+  lines.push(`</main>`);
+  return lines.join("\n");
+}
+
+export function buildStaticPage(
+  shell: string,
+  slug: StaticPageSlug,
+  locale: PageLocale,
+): string {
+  return swapShellMetadata(
+    shell,
+    staticPageHead(slug, locale),
+    locale,
+    prerenderedStaticBody(slug, locale),
+  );
+}
+
+/** Markdown representation of the homepage for `Accept: text/markdown`. */
+export function renderHomeMarkdown(locale: PageLocale): string {
+  if (locale === "ja") {
+    return [
+      `# メグルト（Meguruto）— 出発地から見つける日本旅行プランナー`,
+      ``,
+      `> メグルト（https://meguruto.app/ja/）は、出発地・所要時間・交通手段・予算レンジ・季節・好みに合わせて、日本全国 1,100 件以上のスポットから日帰り・週末旅行先を探せる無料の旅行プランナーです。`,
+      ``,
+      `## メグルトでできること`,
+      ``,
+      `- **出発地ベースでの絞り込み**: 駅・市区町村・郵便番号を起点に、電車・公共交通や車で無理なく行ける候補を提案します。`,
+      `- **根拠付きの予算レンジ**: 未確認の入場料や運賃を0円扱いせず「未確認」として明示します。`,
+      `- **1,100 件以上の日英スポットカタログ**: 季節・テーマ・地域ごとに探索・比較できます。`,
+      `- **共有機能**: 候補の比較、グループ投票（ショートリスト投票）、共有可能な旅程リンクを作成できます。`,
+      ``,
+      `## 主要ページ`,
+      ``,
+      `- [スポット一覧](https://meguruto.app/ja/destinations)`,
+      `- [テーマ別コレクション](https://meguruto.app/ja/collections)`,
+      `- [Megurutoについて](https://meguruto.app/ja/about)`,
+      `- [お問い合わせ](https://meguruto.app/ja/contact)（info@meguruto.app）`,
+      `- [プライバシーポリシー](https://meguruto.app/ja/privacy)`,
+      `- [Meguruto API・開発者ドキュメント](https://meguruto.app/ja/docs)`,
+      `- [AIエージェント向けガイド（llms.txt）](https://meguruto.app/llms.txt)`,
+      `- [サイトマップ](https://meguruto.app/sitemap.xml)`,
+      `- [GitHub リポジトリ](https://github.com/anee5h/trip-planner)`,
+      ``,
+    ].join("\n");
+  }
+
+  return [
+    `# Meguruto — Origin-Aware Japan Trip Planner`,
+    ``,
+    `> Meguruto (https://meguruto.app/) is a free, origin-aware Japan trip planner for day trips and weekend getaways. Filter over 1,100 curated destinations across Japan by starting location, available time, transport mode, budget range, seasonality, and travel style—no account required.`,
+    ``,
+    `## What Meguruto does`,
+    ``,
+    `- **Feasibility-first filtering**: Starts from your actual origin city, station, or postal code and filters destinations reachable within your time window by train/transit or car.`,
+    `- **Range-first budgets with provenance**: Unknown fares, tolls, or admission fees stay visibly marked unavailable instead of silently defaulting to ¥0.`,
+    `- **1,100+ bilingual destinations**: Canonical English (\`/destinations/<slug>\`) and Japanese (\`/ja/destinations/<slug>\`) destination guides across all regions of Japan.`,
+    `- **Comparison & sharing**: Compare destinations side by side, share revocable trip links, or run a group shortlist poll.`,
+    ``,
+    `## Key Pages & Machine-Readable Resources`,
+    ``,
+    `- [Destinations Directory](https://meguruto.app/destinations)`,
+    `- [Curated Collections](https://meguruto.app/collections)`,
+    `- [About Meguruto](https://meguruto.app/about)`,
+    `- [Contact Meguruto](https://meguruto.app/contact) (info@meguruto.app)`,
+    `- [Privacy Policy](https://meguruto.app/privacy)`,
+    `- [Meguruto API & Developer Docs](https://meguruto.app/docs)`,
+    `- [Agent Instructions (llms.txt)](https://meguruto.app/llms.txt)`,
+    `- [XML Sitemap](https://meguruto.app/sitemap.xml)`,
+    `- [Public Destination Manifest (JSON)](https://meguruto.app/data/kai68-public-destinations.json)`,
+    `- [GitHub Repository](https://github.com/anee5h/trip-planner)`,
+    ``,
+  ].join("\n");
+}
+
+/** Markdown representation of a static trust/docs page for `Accept: text/markdown`. */
+export function renderStaticPageMarkdown(
+  slug: StaticPageSlug,
+  locale: PageLocale,
+): string {
+  const content = getStaticPageContent(slug, locale);
+  const lines = [`# ${content.title}`, ``, content.intro, ``];
+  for (const section of content.sections) {
+    lines.push(`## ${section.heading}`, ``);
+    for (const paragraph of section.paragraphs) {
+      lines.push(paragraph, ``);
+    }
+    if (section.links && section.links.length > 0) {
+      for (const link of section.links) {
+        const url = link.href.startsWith("http")
+          ? link.href
+          : `${SITE_URL}${link.href}`;
+        lines.push(`- [${link.label}](${url})`);
+      }
+      lines.push(``);
+    }
+  }
+  return lines.join("\n");
+}
+
+/**
+ * Home page for a locale from the SPA shell. Injects meaningful no-JS
+ * homepage content inside #root and complete head metadata (including
+ * WebSite, SoftwareApplication, and Organization JSON-LD).
  */
 export function buildShellPage(shell: string, locale: PageLocale): string {
-  return swapShellMetadata(shell, homeHead(locale), locale);
+  return swapShellMetadata(
+    shell,
+    homeHead(locale),
+    locale,
+    prerenderedHomeBody(locale),
+  );
 }
 
 /** Renders sitemap.xml for the public/indexable URL set. Deterministic:
@@ -451,8 +857,14 @@ export function buildShellPage(shell: string, locale: PageLocale): string {
  *  /ja mirror is not separately indexed. Hreflang lives in the prerendered
  *  HTML heads (KAI-108), not in the sitemap. */
 export function renderSitemap(destinations: Destination[]): string {
+  const validDates = destinations
+    .map((d) => sitemapLastmod(d.editorial?.reviewedAt))
+    .filter((d): d is string => d !== null)
+    .sort();
+  const latestLastmod =
+    validDates.length > 0 ? validDates[validDates.length - 1] : null;
   const urls = [
-    ...SITEMAP_HUB_PATHS.map((path) => ({ path, lastmod: null })),
+    ...SITEMAP_HUB_PATHS.map((path) => ({ path, lastmod: latestLastmod })),
     ...[...destinations]
       .sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0))
       .map((destination) => ({
@@ -528,6 +940,14 @@ export function buildPrerenderOutputs(
   const sorted = destinations.sort((a, b) => a.id.localeCompare(b.id));
   outputs.set("/index.html", buildShellPage(shell, "en"));
   outputs.set("/ja/index.html", buildShellPage(shell, "ja"));
+  outputs.set("/data/md/home-en.md", renderHomeMarkdown("en"));
+  outputs.set("/data/md/home-ja.md", renderHomeMarkdown("ja"));
+  for (const slug of STATIC_PAGE_SLUGS) {
+    outputs.set(`/${slug}/index.html`, buildStaticPage(shell, slug, "en"));
+    outputs.set(`/ja/${slug}/index.html`, buildStaticPage(shell, slug, "ja"));
+    outputs.set(`/data/md/${slug}-en.md`, renderStaticPageMarkdown(slug, "en"));
+    outputs.set(`/data/md/${slug}-ja.md`, renderStaticPageMarkdown(slug, "ja"));
+  }
   for (const destination of sorted) {
     const { html } = injectHead(shell, destination, "en");
     outputs.set(`/destinations/${destination.id}/index.html`, html);

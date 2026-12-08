@@ -93,6 +93,76 @@ export function websiteJsonLd(): string {
 }
 
 /**
+ * SoftwareApplication JSON-LD for the homepage so AI agents and search
+ * engines can parse Meguruto's product category, pricing, author, and
+ * repository links programmatically.
+ */
+export function softwareApplicationJsonLd(): string {
+  const ld: Record<string, unknown> = {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    name: SITE_NAME,
+    alternateName: ["メグルト", "meguruto.app"],
+    applicationCategory: "TravelApplication",
+    operatingSystem: "Web",
+    url: SITE_URL,
+    description: DEFAULT_PAGE_DESCRIPTION,
+    offers: {
+      "@type": "Offer",
+      price: "0",
+      priceCurrency: "JPY",
+    },
+    sameAs: [
+      "https://github.com/anee5h/trip-planner",
+      "https://github.com/anee5h",
+    ],
+    author: {
+      "@type": "Person",
+      name: "Aneesh Patil",
+      url: "https://anee5h.com",
+    },
+  };
+  return JSON.stringify(ld).replaceAll("<", "\\u003c");
+}
+
+/**
+ * Organization JSON-LD for the homepage with contactPoint and PostalAddress.
+ * Meguruto is a personal non-commercial project in Japan; full operator street
+ * address is provided on request per APPI Art. 32(1) via info@meguruto.app.
+ */
+export function organizationJsonLd(): string {
+  const ld: Record<string, unknown> = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: SITE_NAME,
+    alternateName: ["メグルト", "meguruto.app"],
+    url: SITE_URL,
+    logo: `${SITE_URL}/icons/meguruto-512.png`,
+    sameAs: [
+      "https://github.com/anee5h/trip-planner",
+      "https://github.com/anee5h",
+    ],
+    contactPoint: {
+      "@type": "ContactPoint",
+      email: "info@meguruto.app",
+      contactType: "customer support",
+      url: `${SITE_URL}/contact`,
+      availableLanguage: ["en", "ja"],
+    },
+    address: {
+      "@type": "PostalAddress",
+      addressCountry: "JP",
+    },
+  };
+  return JSON.stringify(ld).replaceAll("<", "\\u003c");
+}
+
+/** All homepage JSON-LD blocks (WebSite + SoftwareApplication + Organization). */
+export function homeJsonLdBlocks(): string[] {
+  return [websiteJsonLd(), softwareApplicationJsonLd(), organizationJsonLd()];
+}
+
+/**
  * Truncates canonical destination copy for <meta name="description">.
  * Word-boundary aware; appends an ellipsis when truncated. Never invents
  * content — it only ever shortens the canonical description.
