@@ -11,6 +11,7 @@ import {
   buildSharedSnapshot,
   getShareUrl,
   getTripShare,
+  getTripShareCampaign,
   publishTripShare,
   recordTripShareEvent,
   revokeTripShare,
@@ -31,6 +32,8 @@ export default function TripShareDialog({
   const userId = auth?.user?.id;
   const canManage = Boolean(userId && userId === trip.userId);
   const locale = i18n.language === "ja" ? "ja" : "en";
+  const [campaignInput, setCampaignInput] = useState("");
+  const campaign = getTripShareCampaign(campaignInput);
   const [token, setToken] = useState<string | null>(null);
   const [pending, setPending] = useState(canManage);
   const [error, setError] = useState(false);
@@ -118,13 +121,35 @@ export default function TripShareDialog({
         )}
         {canManage && token && copyUrl && (
           <>
+            <label className="w-full text-sm">
+              {t("tripSharing.xCampaign")}
+              <input
+                className="mt-1 w-full rounded border bg-background p-2"
+                value={campaignInput}
+                maxLength={48}
+                placeholder="kyoto-autumn-2026"
+                aria-invalid={Boolean(campaignInput && !campaign)}
+                onChange={(event) =>
+                  setCampaignInput(event.target.value.trim().toLowerCase())
+                }
+              />
+              {campaignInput && !campaign && (
+                <span role="status">{t("tripSharing.xCampaignFormat")}</span>
+              )}
+            </label>
             <SocialShareButtons
               title={t("socialSharing.tripMessage")}
               getUrl={(channel) =>
-                getShareUrl(window.location.origin, token, locale, channel)
+                getShareUrl(
+                  window.location.origin,
+                  token,
+                  locale,
+                  channel,
+                  campaign,
+                )
               }
               onShare={(channel) =>
-                recordTripShareEvent("share_clicked", channel)
+                recordTripShareEvent("share_clicked", channel, campaign)
               }
             />
             <Button
