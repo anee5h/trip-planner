@@ -3,7 +3,7 @@
  */
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
-import { MemoryRouter } from "react-router-dom";
+import { MemoryRouter, Route, Routes, useLocation } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import DestinationCard from "../DestinationCard";
 import type { Destination } from "@/shared/types/destination";
@@ -96,5 +96,66 @@ describe("DestinationCard New Year closure notices (KAI-330)", () => {
     expect(
       host.querySelector('[data-testid="new-year-closure-notice"]'),
     ).toBeNull();
+  });
+
+  it("forwards the local calendar date to details even when UTC date is the previous day (UTC+13/+14)", async () => {
+    let forwardedState: { travelDate?: string } | null = null;
+    function CaptureDetails() {
+      const location = useLocation();
+      forwardedState = (location.state ?? null) as {
+        travelDate?: string;
+      } | null;
+      return <div data-testid="details-route" />;
+    }
+
+    const utcPlus13Date = travelDateToDate("2026-12-28");
+    vi.spyOn(utcPlus13Date, "toISOString").mockReturnValue(
+      "2026-12-27T23:00:00.000Z",
+    );
+
+    const noTicketOptionsMuseum: Destination = {
+      ...museumDestination,
+      admission: undefined,
+    };
+
+    await act(async () => {
+      root.render(
+        <MemoryRouter initialEntries={["/destinations"]}>
+          <Routes>
+            <Route
+              path="/destinations"
+              element={
+                <DestinationCard
+                  destination={noTicketOptionsMuseum}
+                  ferryTemporal={{ travelDate: utcPlus13Date }}
+                  duration="fullDay"
+                />
+              }
+            />
+            <Route path="/destinations/:id" element={<CaptureDetails />} />
+          </Routes>
+        </MemoryRouter>,
+      );
+    });
+
+    expect(
+      host.querySelector('[data-testid="new-year-closure-notice"]')
+        ?.textContent,
+    ).toContain("destination.newYearClosure.possible");
+
+    const link = host.querySelector<HTMLAnchorElement>(
+      'a[href="/destinations/test-museum"]',
+    );
+    expect(link).not.toBeNull();
+
+    await act(async () => {
+      link!.click();
+    });
+
+    expect(host.querySelector('[data-testid="details-route"]')).not.toBeNull();
+    expect(forwardedState).toMatchObject({
+      duration: "fullDay",
+      travelDate: "2026-12-28",
+    });
   });
 });

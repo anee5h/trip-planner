@@ -320,10 +320,7 @@ function DestinationCard({
   const linkState = useMemo(() => {
     const hasTransport = carMode !== undefined || publicModes !== undefined;
     const travelDate =
-      (hasTicketOptions ? visitDate : undefined) ??
-      (ferryTemporal?.travelDate
-        ? ferryTemporal.travelDate.toISOString().slice(0, 10)
-        : undefined);
+      (hasTicketOptions ? visitDate : undefined) ?? explicitTravelDate;
     const linkedChildCount = hasTicketOptions ? childCount : undefined;
     if (
       !hasTransport &&
@@ -349,7 +346,7 @@ function DestinationCard({
     publicModes,
     partySize,
     duration,
-    ferryTemporal,
+    explicitTravelDate,
     visitDate,
     childCount,
   ]);
