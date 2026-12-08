@@ -575,13 +575,23 @@ export default function DestinationDetails() {
   );
   const [shareDialog, setShareDialog] = useState<{
     routeKey: string;
+    destinationId: string;
     opener: HTMLElement;
   } | null>(null);
   const shareOpener =
-    shareDialog?.routeKey === location.key ? shareDialog.opener : null;
+    shareDialog?.routeKey === location.key &&
+    shareDialog.destinationId === destination?.id
+      ? shareDialog.opener
+      : null;
   useEffect(() => {
     setShareDialog(null);
   }, [location.key]);
+  useEffect(() => {
+    if (!shareDialog) return;
+    const closeOnPopState = () => setShareDialog(null);
+    window.addEventListener("popstate", closeOnPopState);
+    return () => window.removeEventListener("popstate", closeOnPopState);
+  }, [shareDialog]);
   const [markVisitedOpen, setMarkVisitedOpen] = useState(false);
   const [visitedHistoryOpen, setVisitedHistoryOpen] = useState(false);
   const localizedDestination = useMemo(
@@ -1621,6 +1631,7 @@ export default function DestinationDetails() {
             onClick={(event) =>
               setShareDialog({
                 routeKey: location.key,
+                destinationId: destination.id,
                 opener: event.currentTarget,
               })
             }

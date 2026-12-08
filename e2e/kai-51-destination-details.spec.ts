@@ -149,14 +149,21 @@ test("destination share dialog closes when returning to a previous destination",
   page,
 }) => {
   await page.goto("/destinations/ueno-park");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Ueno Park");
   const related = page.locator('[data-section="related-places"]');
   await related.getByRole("link", { name: "View details" }).first().click();
   await expect(page).not.toHaveURL(/\/destinations\/ueno-park/);
+  await expect(page.getByRole("heading", { level: 1 })).not.toHaveText(
+    "Ueno Park",
+  );
 
   const share = page.getByRole("button", { name: "Share destination" });
   await share.click();
   const dialog = page.getByRole("dialog", { name: "Share destination" });
   await expect(dialog).toBeVisible();
+  await expect(
+    dialog.getByRole("textbox", { name: "Share link" }),
+  ).not.toHaveValue(/\/destinations\/ueno-park$/);
 
   await page.goBack();
   await expect(page).toHaveURL(/\/destinations\/ueno-park/);
