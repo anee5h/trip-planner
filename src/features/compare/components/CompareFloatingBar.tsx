@@ -41,9 +41,10 @@ export default function CompareFloatingBar({
     // No backdrop filter here: it is translated and animated, and the glass
     // budget is two filtered layers (nav + header).
     <div
+      data-testid="compare-floating-bar"
       className={`fixed left-1/2 -translate-x-1/2 z-40 animate-in slide-in-from-bottom-5 duration-300 ${
         consentBannerVisible
-          ? "bottom-[calc(var(--bottom-nav-offset)+10.5rem)] sm:bottom-[calc(var(--bottom-nav-offset)+6.5rem)] md:bottom-24"
+          ? "bottom-[calc(var(--bottom-nav-offset)+var(--consent-banner-offset,0px))] md:bottom-[calc(1rem+var(--consent-banner-offset,0px))]"
           : "bottom-[var(--bottom-nav-offset)] md:bottom-6"
       }`}
     >
