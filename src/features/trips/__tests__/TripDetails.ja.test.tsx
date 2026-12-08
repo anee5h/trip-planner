@@ -51,7 +51,7 @@ vi.mock("react-i18next", () => ({
         "trips.saveJournal": "メモを保存",
         "trips.exportCalendar": "カレンダーに出力",
         "trips.printTrip": "旅程を印刷",
-        "trips.copyTripLink": "旅程のリンクをコピー",
+        "tripSharing.title": "旅程を共有",
         "ui.noDatesSet": "日程未設定",
         "ui.back": "戻る",
         "ui.setDates": "日程を設定",
@@ -277,6 +277,6 @@ describe("TripDetails — Japanese Localization", () => {
     const menu = host!.querySelector("[data-trip-more-menu]");
     expect(menu).not.toBeNull();
     expect(menu?.textContent).toContain("旅程を印刷");
-    expect(menu?.textContent).toContain("旅程のリンクをコピー");
+    expect(menu?.textContent).toContain("旅程を共有");
   });
 });

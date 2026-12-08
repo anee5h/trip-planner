@@ -1,3 +1,8 @@
+import {
+  listGuestTripDrafts,
+  removeGuestTripDraft,
+  saveGuestTripDraft,
+} from "@/shared/services/trips/TripSharing";
 import { useState, useEffect, useMemo } from "react";
 import { Link, useSearchParams, useLocation } from "react-router-dom";
 import { useTripStore } from "@/shared/hooks/useTripStore";
@@ -74,12 +79,13 @@ function getSavedDestinationSearchText(destination: Destination): string {
 
 export default function MyTrips() {
   const { t, i18n } = useTranslation();
-  const { user } = useAuth();
+  const { user, loading: authLoading } = useAuth();
   const { openAuthModal } = useAuthModal();
   const location = useLocation();
   const {
     favorites,
     trips,
+    setTrips,
     addTrip,
     updateTrip,
     deleteTrip,
@@ -172,6 +178,27 @@ export default function MyTrips() {
   }, [favoriteDestinations, normalizedSavedSearch]);
 
   const selectedTrip = trips.find((t) => t.id === selectedTripId);
+
+  useEffect(() => {
+    if (user || authLoading) return;
+    const drafts = listGuestTripDrafts();
+    if (!drafts.length) return;
+    setTrips((current) => {
+      const present = new Set(current.map((trip) => trip.id));
+      const missing = drafts.filter((draft) => !present.has(draft.id));
+      return missing.length ? [...current, ...missing] : current;
+    });
+  }, [authLoading, setTrips, user]);
+
+  useEffect(() => {
+    if (user) return;
+    const drafts = new Set(listGuestTripDrafts().map((draft) => draft.id));
+    for (const trip of trips) {
+      if (trip.userId === "guest" && drafts.has(trip.id))
+        saveGuestTripDraft(trip);
+    }
+  }, [trips, user]);
+
   const cardEditingTrip = cardEdit
     ? trips.find((t) => t.id === cardEdit.tripId)
     : undefined;
@@ -368,7 +395,10 @@ export default function MyTrips() {
                     nextSearchParams.set("tripId", trip.id);
                     setSearchParams(nextSearchParams, { replace: true });
                   }}
-                  onDelete={() => deleteTrip(trip.id)}
+                  onDelete={() => {
+                    if (!user) removeGuestTripDraft(trip.id);
+                    deleteTrip(trip.id);
+                  }}
                   onRename={(tripId, opener) => {
                     setCardEditorOpener(opener ?? null);
                     setCardEdit({ tripId, mode: "rename" });

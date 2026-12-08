@@ -8,6 +8,7 @@
  * directly by the static layer, so the catch-all never needs to relay
  * assets and unknown asset-like URLs fall through to a real 404.
  */
+import { handleSharedTrip } from "./_shared-trip-handler.js";
 import { SECURITY_HEADERS } from "../src/seo/meta.js";
 
 const EXACT_SPA_ROUTES = new Set([
@@ -110,7 +111,9 @@ export const onRequest = async (context) => {
     return new Response(null, { status: 308, headers: redirectHeaders });
   }
 
-  const { locale } = getLocalePath(pathname);
+  const { locale, path } = getLocalePath(pathname);
+  const share = path.match(/^\/t\/([^/]+)$/);
+  if (share) return handleSharedTrip(context, share[1], locale);
   if (isKnownSpaPath(pathname)) {
     const shellPath = locale === "ja" ? "/ja/index.html" : "/index.html";
     const shell = await context.env.ASSETS.fetch(
