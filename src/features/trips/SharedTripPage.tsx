@@ -72,7 +72,7 @@ function SharedTrip({ token }: { token: string }) {
   }, [channel, trip]);
 
   return (
-    <main className="mx-auto max-w-3xl space-y-6 px-4 py-10">
+    <div className="mx-auto max-w-3xl space-y-6 px-4 py-10">
       {failed && <p role="alert">{t("tripSharing.error")}</p>}
       {!failed && trip === undefined && (
         <p role="status">{t("tripSharing.loading")}</p>
@@ -145,6 +145,6 @@ function SharedTrip({ token }: { token: string }) {
           </div>
         </>
       )}
-    </main>
+    </div>
   );
 }
