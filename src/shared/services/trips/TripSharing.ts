@@ -31,11 +31,18 @@ export function buildSharedSnapshot(trip: Trip): SharedTrip {
   };
 }
 
+export function getTripShareCampaign(value: unknown): string | undefined {
+  return typeof value === "string" && /^[a-z0-9][a-z0-9-]{0,47}$/.test(value)
+    ? value
+    : undefined;
+}
+
 export function getShareUrl(
   origin: string,
   token: string,
   locale: "en" | "ja",
   channel: ShareChannel,
+  campaign?: string,
 ): string {
   const url = new URL(`${locale === "ja" ? "/ja" : ""}/t/${token}`, origin);
   url.search = new URLSearchParams({
@@ -44,21 +51,26 @@ export function getShareUrl(
     utm_medium: channel === "copy" ? "referral" : "social",
     utm_campaign: "trip_share",
   }).toString();
+  const content = getTripShareCampaign(campaign);
+  if (channel === "x" && content) url.searchParams.set("utm_content", content);
   return url.href;
 }
 
 export function recordTripShareEvent(
-  event: "share_clicked" | "share_landed" | "share_to_signup",
+  event: "share_clicked" | "share_landed" | "share_to_signup" | "share_to_copy",
   channel: ShareChannel,
+  campaign?: string,
 ) {
   if (!hasAnalyticsConsent() || window.location.hostname !== "meguruto.app") {
     return;
   }
+  const content = channel === "x" ? getTripShareCampaign(campaign) : undefined;
   const analytics = window as Window & { gtag?: (...args: unknown[]) => void };
   try {
     analytics.gtag?.("event", event, {
       share_channel: channel,
       source_surface: "trip",
+      ...(content ? { share_campaign: content } : {}),
       // Never send the unlisted capability URL to analytics.
       page_location: `${window.location.origin}/t`,
       page_referrer: "",
@@ -135,20 +147,37 @@ function isShareChannel(channel: unknown): channel is ShareChannel {
   );
 }
 
-export function rememberTripShareLanding(channel: string | null): void {
+export function rememberTripShareLanding(
+  channel: string | null,
+  campaign?: string,
+): void {
   if (!isShareChannel(channel) || !hasAnalyticsConsent()) return;
   try {
     const prior = sessionStorage.getItem(SHARE_LANDING_KEY);
     const current = prior ? JSON.parse(prior) : null;
-    if (current?.channel === channel && Date.now() - current.at < 2000) return;
+    if (
+      current?.channel === channel &&
+      current?.campaign === campaign &&
+      Date.now() - current.at < 2000
+    )
+      return;
     sessionStorage.setItem(
       SHARE_LANDING_KEY,
-      JSON.stringify({ channel, at: Date.now() }),
+      JSON.stringify({ channel, campaign, at: Date.now() }),
     );
   } catch {
     // A storage failure should not suppress the landing event.
   }
-  recordTripShareEvent("share_landed", channel);
+  recordTripShareEvent("share_landed", channel, campaign);
+}
+
+export function recordTripShareCopy(
+  channel: string | null,
+  campaign?: string,
+): void {
+  if (isShareChannel(channel)) {
+    recordTripShareEvent("share_to_copy", channel, campaign);
+  }
 }
 
 export function trackTripShareSignup(): void {
@@ -161,7 +190,11 @@ export function trackTripShareSignup(): void {
       isShareChannel(landing?.channel) &&
       Date.now() - landing.at < SHARE_ATTRIBUTION_MS
     ) {
-      recordTripShareEvent("share_to_signup", landing.channel);
+      recordTripShareEvent(
+        "share_to_signup",
+        landing.channel,
+        landing.campaign,
+      );
     }
   } catch {
     // Attribution is best effort and does not affect sign-in.

@@ -14,7 +14,9 @@ import { subscribeToAnalyticsConsent } from "@/shared/services/analytics/Analyti
 import { useTripStore } from "@/shared/hooks/useTripStore";
 import { generateUUID } from "@/shared/utils/uuid";
 import {
+  getTripShareCampaign,
   readTripShare,
+  recordTripShareCopy,
   rememberTripShareLanding,
   saveGuestTripDraft,
   type SharedTrip as SharedTripSnapshot,
@@ -65,11 +67,17 @@ function SharedTrip({ token }: { token: string }) {
     searchParams.get("ref") === "trip_share"
       ? searchParams.get("utm_source")
       : null;
+  const campaign =
+    channel === "x"
+      ? getTripShareCampaign(searchParams.get("utm_content"))
+      : undefined;
   useEffect(() => {
     if (!trip) return;
-    rememberTripShareLanding(channel);
-    return subscribeToAnalyticsConsent(() => rememberTripShareLanding(channel));
-  }, [channel, trip]);
+    rememberTripShareLanding(channel, campaign);
+    return subscribeToAnalyticsConsent(() =>
+      rememberTripShareLanding(channel, campaign),
+    );
+  }, [campaign, channel, trip]);
 
   return (
     <div className="mx-auto max-w-3xl space-y-6 px-4 py-10">
@@ -131,6 +139,7 @@ function SharedTrip({ token }: { token: string }) {
                   }));
                   updateTrip(draft.id, { stops });
                   if (!user) saveGuestTripDraft({ ...draft, stops });
+                  recordTripShareCopy(channel, campaign);
                   navigate(`/my-trips?tripId=${draft.id}`, { replace: true });
                 } catch {
                   setFailed(true);

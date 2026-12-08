@@ -1,3 +1,4 @@
+import ShareShortlist from "./components/ShareShortlist";
 import { Link } from "react-router-dom";
 import type { SavedOriginLocation } from "@/shared/hooks/useTripStore";
 import type { TransportZoneId } from "@/shared/types/transportTopology";
@@ -324,6 +325,14 @@ export default function Compare() {
           </Button>
         </div>
       </div>
+
+      {comparedStatus === "ready" && (
+        <ShareShortlist
+          key={compareDestinations.map(({ id }) => id).join(",")}
+          choices={compareDestinations.map(({ id }) => id)}
+          locale={locale}
+        />
+      )}
 
       <div className="hidden md:block bg-white dark:bg-slate-900 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-800 overflow-x-auto">
         <Table>

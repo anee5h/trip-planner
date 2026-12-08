@@ -16,6 +16,7 @@ const EXACT_SPA_ROUTES = new Set([
   "/destinations",
   "/collections",
   "/compare",
+  "/poll",
   "/favorites",
   "/bucket-list",
   "/my-trips",
@@ -39,6 +40,7 @@ const PRIVATE_SPA_ROUTES = new Set([
   "/favorites",
   "/visited-map",
   "/compare",
+  "/poll",
   "/reset-password",
 ]);
 
@@ -120,14 +122,13 @@ export const onRequest = async (context) => {
       new URL(shellPath, url.origin),
     );
     const isPrivate = isPrivateSpaPath(pathname);
-    return new Response(shell.body, {
-      status: 200,
-      headers: responseHeaders(
-        shell.headers,
-        isPrivate ? "noindex" : null,
-        isPrivate ? "private, no-store" : "no-cache",
-      ),
-    });
+    const headers = responseHeaders(
+      shell.headers,
+      isPrivate ? "noindex" : null,
+      isPrivate ? "private, no-store" : "no-cache",
+    );
+    if (path === "/poll") headers.set("Referrer-Policy", "no-referrer");
+    return new Response(shell.body, { status: 200, headers });
   }
 
   return new Response(notFoundBody(locale), {

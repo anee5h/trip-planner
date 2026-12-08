@@ -87,6 +87,16 @@ describe("trip sharing", () => {
     expect(tokenFilter).toHaveBeenCalledWith("token", "stale-token");
   });
 
+  it("adds a public label only to the X campaign link", () => {
+    const get = (channel: "x" | "whatsapp", label: string) =>
+      new URL(
+        getShareUrl("https://meguruto.app", "test-token", "en", channel, label),
+      ).searchParams.get("utm_content");
+    expect(get("x", "kyoto-autumn-2026")).toBe("kyoto-autumn-2026");
+    expect(get("whatsapp", "kyoto-autumn-2026")).toBeNull();
+    expect(get("x", "my@email.example")).toBeNull();
+  });
+
   it("builds a Japanese LINE link with a stable campaign and channel", () => {
     const link = new URL(
       getShareUrl("https://meguruto.app", "share-token", "ja", "line"),

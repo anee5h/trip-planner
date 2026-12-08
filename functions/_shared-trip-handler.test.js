@@ -55,6 +55,42 @@ describe("shared itinerary Pages response", () => {
     );
   });
 
+  it("uses a later stop image without putting campaign tags into the canonical card URL", async () => {
+    const fixture = context();
+    fixture.request = new Request(
+      `https://meguruto.app/ja/t/${token}?utm_content=kyoto-autumn`,
+    );
+    fixture.env.ASSETS.fetch.mockImplementation(async (url) => {
+      if (url.pathname.endsWith("/missing.json"))
+        return new Response("", { status: 404 });
+      if (url.pathname.endsWith("/uji.json"))
+        return Response.json({ heroImage: "/og/uji.png" });
+      return new Response('<html lang="ja"><head></head><body></body></html>');
+    });
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async () =>
+        Response.json({
+          title: "Autumn in Kyoto",
+          stops: [
+            { destinationId: "missing", name: "First stop" },
+            { destinationId: "uji", name: "Uji" },
+          ],
+        }),
+      ),
+    );
+
+    const html = await (await handleSharedTrip(fixture, token, "ja")).text();
+
+    expect(html).toContain(
+      'name="twitter:image" content="https://meguruto.app/og/uji.png"',
+    );
+    expect(html).toContain(
+      `rel="canonical" href="https://meguruto.app/ja/t/${token}"`,
+    );
+    expect(html).not.toContain("utm_content");
+  });
+
   it("returns 404 and no trip metadata after a link is revoked", async () => {
     vi.stubGlobal(
       "fetch",

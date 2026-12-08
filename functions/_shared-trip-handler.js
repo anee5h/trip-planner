@@ -27,16 +27,15 @@ async function readTrip(env, token) {
   return response.json();
 }
 
-async function previewImage(env, requestUrl, destinationId, locale) {
-  if (!/^[a-z0-9][a-z0-9-]{0,119}$/.test(destinationId ?? ""))
-    return OG_IMAGE[locale];
+async function destinationImage(env, requestUrl, destinationId) {
+  if (!/^[a-z0-9][a-z0-9-]{0,119}$/.test(destinationId ?? "")) return null;
   try {
     const asset = await env.ASSETS.fetch(
       new URL(`/data/destinations/${destinationId}.json`, requestUrl),
     );
     if (asset.ok) {
       const destination = await asset.json();
-      const image = destination.heroImage ?? destination.image;
+      const image = destination.heroImage || destination.image;
       if (typeof image === "string" && image) {
         const url = new URL(image, SITE_URL);
         if (url.protocol === "https:" && !url.username && !url.password) {
@@ -47,7 +46,18 @@ async function previewImage(env, requestUrl, destinationId, locale) {
   } catch {
     // The localized site image is still usable by social crawlers.
   }
-  return OG_IMAGE[locale];
+  return null;
+}
+
+async function previewImage(env, requestUrl, stops, locale) {
+  const images = await Promise.all(
+    (stops ?? [])
+      .slice(0, 3)
+      .map(({ destinationId }) =>
+        destinationImage(env, requestUrl, destinationId),
+      ),
+  );
+  return images.find(Boolean) ?? OG_IMAGE[locale];
 }
 
 export async function handleSharedTrip(context, token, locale) {
@@ -102,12 +112,7 @@ export async function handleSharedTrip(context, token, locale) {
       ogUrl: canonical,
       ogTitle: title,
       ogDescription: description,
-      ogImage: await previewImage(
-        env,
-        request.url,
-        trip?.stops?.[0]?.destinationId,
-        locale,
-      ),
+      ogImage: await previewImage(env, request.url, trip?.stops, locale),
       ogLocale: OG_LOCALE[locale],
     },
     locale,
