@@ -283,6 +283,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     "units",
     "emailNotifications",
     "preferences",
+    "preferences_prompt_dismissed",
   ];
 
   const clearProfileData = async (): Promise<ClearProfileResult> => {

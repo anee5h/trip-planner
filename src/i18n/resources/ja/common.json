@@ -1050,16 +1050,11 @@
     "signedOutTitle": "旅行パスポートを見るにはサインインしてください",
     "signedOutDescription": "訪れたスポットや都道府県を記録し、日本各地を探索しながらバッジを獲得できます。"
   },
-  "onboarding": {
-    "accountTitle": "あなたについて教えてください",
-    "accountHelp": "おすすめ表示のパーソナライズに使用します。",
-    "preferencesTitle": "旅行の設定",
-    "preferencesHelp": "旅行プラン生成のデフォルト値を設定します。",
-    "skip": "スキップ",
-    "continue": "次へ",
-    "doneTitle": "旅の準備ができました",
-    "doneHelp": "旅行の設定を保存しました。",
-    "transportOptions": "交通手段の選択"
+  "preferencesPrompt": {
+    "title": "旅行の設定を完了しませんか",
+    "description": "移動手段・人数・予算のデフォルトを設定しておくと、より合った旅行プランを提案できます。",
+    "openSettings": "設定を開く",
+    "dismiss": "閉じる"
   },
   "datePicker": {
     "selectDate": "日付を選択",
