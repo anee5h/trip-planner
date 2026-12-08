@@ -62,7 +62,9 @@ jobs:
             2. Get the diff with `gh pr diff <PR URL>`; pass the full PR URL to every `gh pr` command, because the checkout is detached and has no current branch. Then read the callers, tests and generated files the change touches with Read, Grep and Glob. Do not review the diff alone.
             3. Report a problem only with a concrete scenario: the input or state, and the wrong result. No style nits, no speculation. Rank by impact.
             4. Post each finding as an inline comment on the changed line. Say what breaks, for whom, and the smallest fix.
-            5. With no findings, post one `gh pr comment <PR URL> --body "..."` that says exactly which files, callers and tests you traced and read. A bare "no issues" is not acceptable.
-          claude_args: '--allowedTools "mcp__github_inline_comment__create_inline_comment,Read,Grep,Glob,Bash(gh pr comment:*),Bash(gh pr diff:*),Bash(gh pr view:*),Bash(gh pr list:*),Bash(gh issue view:*),Bash(gh search:*),Bash(git log:*),Bash(git show:*),Bash(git diff:*)"'
+            5. Submit one GitHub review summary using the following command. Summarize the findings already posted inline, or say "No findings" and identify the files, callers and tests you traced. Submit the summary even when the review is clean. Use COMMENT so this does not grant an approval or request changes.
+
+               gh api --method POST repos/${{ github.repository }}/pulls/${{ github.event.pull_request.number }}/reviews -f event=COMMENT -f commit_id=${{ github.event.pull_request.head.sha }} -f body="<review summary>"
+          claude_args: '--allowedTools "mcp__github_inline_comment__create_inline_comment,Read,Grep,Glob,Bash(gh api --method POST repos/${{ github.repository }}/pulls/${{ github.event.pull_request.number }}/reviews -f event=COMMENT -f commit_id=${{ github.event.pull_request.head.sha }} -f body=*),Bash(gh pr diff:*),Bash(gh pr view:*),Bash(gh pr list:*),Bash(gh issue view:*),Bash(gh search:*),Bash(git log:*),Bash(git show:*),Bash(git diff:*)"'
           # See https://github.com/anthropics/claude-code-action/blob/main/docs/usage.md
           # or https://code.claude.com/docs/en/cli-reference for available options
