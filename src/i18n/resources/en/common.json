@@ -54,7 +54,14 @@
     "settingsLabel": "Google Analytics 4",
     "settingsHelp": "Allow GA4 to measure site usage and keep recommendation analytics in a local browser queue. Your choice is stored on this device and can be changed at any time.",
     "enabled": "On — GA4 may load on this production site.",
-    "disabled": "Off — GA4 does not load."
+    "disabled": "Off — GA4 does not load.",
+    "dialogTitle": "Cookie preferences",
+    "dialogDescription": "Choose whether Meguruto can use optional analytics cookies on this device.",
+    "essentialLabel": "Essential storage",
+    "essentialHelp": "Remembers your theme, language, and cookie choice on this device.",
+    "essentialStatus": "Always on",
+    "savePreferences": "Save preferences",
+    "saveFailed": "Could not save your cookie preference in this browser. Check that site storage is allowed and try again."
   },
   "privacyPolicy": {
     "title": "Privacy Policy",
@@ -1060,6 +1067,9 @@
     "dataDescription": "Includes your profile details, visited places, prefectures, and saved trips in JSON format.",
     "exportButton": "Export Data (JSON)",
     "privacyAnalyticsTitle": "Privacy & analytics",
+    "guestSignInTitle": "Sign in to manage account settings",
+    "guestSignInDescription": "Profile details and saved travel preferences are linked to your account. You can still adjust appearance and privacy settings on this device.",
+    "guestSignInAction": "Sign in",
     "travelDescription": "Default budget, transport, and party size for trip generation.",
     "primaryTransport": "Primary transport",
     "publicTransportModes": "Public transport modes",

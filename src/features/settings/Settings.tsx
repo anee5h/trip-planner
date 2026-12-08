@@ -1,6 +1,7 @@
-import { useState, useEffect, useMemo } from "react";
+import { useState, useEffect, useMemo, useRef } from "react";
 import { useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import { useAuth } from "@/shared/hooks/useAuth";
+import { useOptionalAuthModal } from "@/shared/context/useOptionalAuthModal";
 import { useTheme } from "@/shared/context/ThemeContext";
 import { useLocale } from "@/shared/context/LocaleContext";
 import { useTripStore } from "@/shared/hooks/useTripStore";
@@ -63,6 +64,7 @@ const ALL_MODES = [
 export default function Settings() {
   const { t } = useTranslation();
   const { user, updateUserProfile } = useAuth();
+  const authModal = useOptionalAuthModal();
   const { theme, setTheme } = useTheme();
   const { locale, setLocale } = useLocale();
   const { savedHomeStation, visited, visitedPrefectures, trips } =
@@ -84,9 +86,11 @@ export default function Settings() {
     return res && !res.ok ? res : null;
   });
 
-  const [activeSection, setActiveSection] = useState<SettingsSection>(
-    pendingDeletionResult ? "data" : (sectionParam ?? "travel"),
-  );
+  const [activeSection, setActiveSection] = useState<SettingsSection>(() => {
+    if (pendingDeletionResult) return "data";
+    if (sectionParam) return sectionParam;
+    return user ? "travel" : "appearance";
+  });
   const [loading, setLoading] = useState(false);
   const [saveSuccess, setSaveSuccess] = useState(false);
   const [isDirty, setIsDirty] = useState(false);
@@ -115,6 +119,7 @@ export default function Settings() {
   const [homeCityId, setHomeCityId] = useState(
     user?.user_metadata?.home_city || "",
   );
+  const hydratedHomeCityUserIdRef = useRef<string | null>(user?.id ?? null);
   const [fullName, setFullName] = useState(
     user?.user_metadata?.full_name ?? user?.user_metadata?.name ?? "",
   );
@@ -137,7 +142,15 @@ export default function Settings() {
   }, [savedHomeStation]);
 
   useEffect(() => {
-    if (user?.user_metadata) {
+    if (!user) {
+      hydratedHomeCityUserIdRef.current = null;
+      return;
+    }
+    if (hydratedHomeCityUserIdRef.current !== user.id) {
+      hydratedHomeCityUserIdRef.current = user.id;
+      setHomeCityId(user.user_metadata?.home_city || "");
+    }
+    if (user.user_metadata) {
       setFullName(
         user.user_metadata.full_name ?? user.user_metadata.name ?? "",
       );
@@ -279,16 +292,28 @@ export default function Settings() {
     );
   };
 
-  const sidebarSections = [
-    { id: "account" as const, label: t("ui.account"), icon: UserRound },
-    { id: "travel" as const, label: t("ui.travelPreferences"), icon: Car },
-    {
-      id: "appearance" as const,
-      label: t("ui.appearance"),
-      icon: Palette,
-    },
-    { id: "data" as const, label: t("ui.dataExport"), icon: Download },
-  ];
+  const sidebarSections = user
+    ? [
+        { id: "account" as const, label: t("ui.account"), icon: UserRound },
+        { id: "travel" as const, label: t("ui.travelPreferences"), icon: Car },
+        {
+          id: "appearance" as const,
+          label: t("ui.appearance"),
+          icon: Palette,
+        },
+        { id: "data" as const, label: t("ui.dataExport"), icon: Download },
+      ]
+    : [
+        {
+          id: "appearance" as const,
+          label: t("ui.appearance"),
+          icon: Palette,
+        },
+        { id: "data" as const, label: t("ui.dataExport"), icon: Download },
+      ];
+
+  const isGuestRestrictedSection =
+    !user && (activeSection === "account" || activeSection === "travel");
 
   const needsInitialPreferencesSave =
     Boolean(user) &&
@@ -344,7 +369,32 @@ export default function Settings() {
 
         {/* Main Panel */}
         <div className="lg:col-span-9 w-full">
-          {activeSection !== "data" && (
+          {isGuestRestrictedSection && (
+            <div
+              data-testid="settings-guest-account-prompt"
+              className="space-y-4 rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900 sm:p-6"
+            >
+              <div className="space-y-1.5">
+                <h3 className="text-lg font-bold text-slate-900 dark:text-white">
+                  {t("settings.guestSignInTitle")}
+                </h3>
+                <p className="text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+                  {t("settings.guestSignInDescription")}
+                </p>
+              </div>
+              {authModal && (
+                <Button
+                  type="button"
+                  onClick={() => authModal.openAuthModal("signin")}
+                  className="bg-emerald-700 hover:bg-emerald-800 text-white rounded-xl text-xs font-bold shadow-md"
+                >
+                  {t("settings.guestSignInAction")}
+                </Button>
+              )}
+            </div>
+          )}
+
+          {activeSection !== "data" && !isGuestRestrictedSection && (
             <form
               onSubmit={handleSave}
               className="space-y-5 rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900 sm:p-6"
@@ -706,9 +756,11 @@ export default function Settings() {
                             const next = opt.id as "en" | "ja";
                             setDefaultLocale(next);
                             setLocale(next);
-                            await updateUserProfile({
-                              default_locale: next,
-                            });
+                            if (user) {
+                              await updateUserProfile({
+                                default_locale: next,
+                              });
+                            }
                             toast.success(
                               next === "ja"
                                 ? t("settings.languageChangedJa")

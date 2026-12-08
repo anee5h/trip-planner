@@ -12,10 +12,22 @@ import Settings from "../Settings";
 
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
 
+let mockUser: {
+  id: string;
+  email: string;
+  user_metadata: Record<string, unknown>;
+} | null = {
+  id: "user-1",
+  email: "user@example.com",
+  user_metadata: {},
+};
+
+const mockUpdateUserProfile = vi.fn().mockResolvedValue({ error: null });
+
 vi.mock("@/shared/hooks/useAuth", () => ({
   useAuth: () => ({
-    user: { id: "user-1", email: "user@example.com", user_metadata: {} },
-    updateUserProfile: vi.fn().mockResolvedValue({ error: null }),
+    user: mockUser,
+    updateUserProfile: mockUpdateUserProfile,
     signOut: vi.fn(),
   }),
 }));
@@ -73,6 +85,8 @@ function renderSettings(initialEntry: string) {
 }
 
 beforeEach(async () => {
+  mockUser = { id: "user-1", email: "user@example.com", user_metadata: {} };
+  mockUpdateUserProfile.mockClear();
   window.localStorage.removeItem(ANALYTICS_CONSENT_STORAGE_KEY);
   await i18n.changeLanguage("en");
 });
@@ -179,5 +193,90 @@ describe("Settings — Data & export section (KAI-449)", () => {
     expect(
       host.querySelector('[data-testid="settings-data-card"]'),
     ).not.toBeNull();
+  });
+
+  it("hides Account and Travel Preferences tabs for logged-out guests and prompts sign-in on ?section=account", () => {
+    mockUser = null;
+    const node = renderSettings("/settings");
+
+    const tabs = Array.from(
+      node.querySelectorAll<HTMLButtonElement>('[role="tab"]'),
+    ).map((tab) => tab.getAttribute("aria-label"));
+    expect(tabs).toEqual([i18n.t("ui.appearance"), i18n.t("ui.dataExport")]);
+    expect(node.querySelector('[data-testid="city-picker"]')).toBeNull();
+
+    act(() => root?.unmount());
+    host?.remove();
+
+    const accountNode = renderSettings("/settings?section=account");
+    expect(
+      accountNode.querySelector(
+        '[data-testid="settings-guest-account-prompt"]',
+      ),
+    ).not.toBeNull();
+    expect(accountNode.querySelector("form")).toBeNull();
+  });
+
+  it("hydrates home_city when signing in from guest state without remounting", async () => {
+    mockUser = null;
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+
+    const renderTree = () => (
+      <I18nextProvider i18n={i18n}>
+        <MemoryRouter initialEntries={["/settings?section=account"]}>
+          <Settings />
+        </MemoryRouter>
+      </I18nextProvider>
+    );
+
+    act(() => {
+      root!.render(renderTree());
+    });
+    expect(
+      host.querySelector('[data-testid="settings-guest-account-prompt"]'),
+    ).not.toBeNull();
+
+    // Simulate in-place sign-in without remounting Settings
+    mockUser = {
+      id: "user-42",
+      email: "user42@example.com",
+      user_metadata: {
+        username: "oldname",
+        home_city: "abashiri-city",
+      },
+    };
+    act(() => {
+      root!.render(renderTree());
+    });
+
+    const usernameInput = host.querySelector<HTMLInputElement>(
+      'input[placeholder="@username"]',
+    );
+    expect(usernameInput).not.toBeNull();
+    act(() => {
+      const setter = Object.getOwnPropertyDescriptor(
+        HTMLInputElement.prototype,
+        "value",
+      )?.set;
+      setter?.call(usernameInput, "newname");
+      usernameInput!.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+
+    const form = host.querySelector("form");
+    expect(form).not.toBeNull();
+    await act(async () => {
+      form!.dispatchEvent(
+        new Event("submit", { bubbles: true, cancelable: true }),
+      );
+    });
+
+    expect(mockUpdateUserProfile).toHaveBeenCalledWith(
+      expect.objectContaining({
+        username: "newname",
+        home_city: "abashiri-city",
+      }),
+    );
   });
 });

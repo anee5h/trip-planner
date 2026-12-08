@@ -448,8 +448,9 @@ test("settings/account routes never fetch the lite catalogue + city picker works
   await page.waitForTimeout(1500);
   expect(liteHits.filter((u) => u.includes(LITE_INDEX_URL))).toEqual([]);
 
-  // 2. The Account section (home-station city picker) — zero lite
-  // requests, and the picker renders options from the metadata source.
+  // 2. Visiting /settings?section=account and /settings?section=data as a
+  // guest still makes zero lite requests and renders the guest sign-in prompt
+  // instead of exposing account profile fields.
   await page.goto("/settings?section=account", {
     waitUntil: "networkidle",
     timeout: 60000,
@@ -457,24 +458,13 @@ test("settings/account routes never fetch the lite catalogue + city picker works
   await page.waitForTimeout(1500);
   expect(liteHits.filter((u) => u.includes(LITE_INDEX_URL))).toEqual([]);
   await expect(page.locator("main")).toBeVisible();
+  await expect(page.getByTestId("settings-guest-account-prompt")).toBeVisible();
 
-  // 3. Functional city-picker assertion (EN): opening the picker and
-  // typing shows hub-city options — proving removal of the catalogue
-  // dependency did not break city selection. (The onboarding flow uses
-  // the same picker + metadata source; the account section is its
-  // representative route here.)
-  // The closed picker renders the "Select home city" label span; clicking
-  // it opens the combobox input ("Type to search...").
-  const pickerTrigger = page.getByText("Select home city").first();
-  await pickerTrigger.click();
-  const cityInput = page
-    .locator(
-      'input[placeholder="Type to search..."], input[placeholder*="都市・スポット名で検索"]',
-    )
-    .first();
-  // Abashiri City is a hub city in the metadata source.
-  await cityInput.fill("abashiri");
-  await expect(page.getByRole("option").first()).toContainText(/Abashiri/i);
+  await page.goto("/settings?section=data", {
+    waitUntil: "networkidle",
+    timeout: 60000,
+  });
+  await expect(page.getByTestId("settings-data-card")).toBeVisible();
 
   // No lite request was ever made.
   expect(liteHits.filter((u) => u.includes(LITE_INDEX_URL))).toEqual([]);

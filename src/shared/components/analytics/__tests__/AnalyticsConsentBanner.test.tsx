@@ -2,7 +2,7 @@ import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { I18nextProvider } from "react-i18next";
 import { MemoryRouter } from "react-router-dom";
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import i18n from "@/i18n";
 import { ANALYTICS_CONSENT_STORAGE_KEY } from "@/shared/services/analytics/AnalyticsConsent";
 import AnalyticsConsentBanner from "../AnalyticsConsentBanner";
@@ -67,13 +67,15 @@ describe("AnalyticsConsentBanner", () => {
     expect(node.querySelector('a[href="/cookies"]')?.textContent).toBe(
       "Cookie Policy",
     );
-    expect(
-      node.querySelector('a[href="/settings?section=data"]')?.textContent,
-    ).toBe("Settings");
 
     const buttons = [...node.querySelectorAll("button")];
+    const settingsBtn = buttons.find(
+      (button) => button.textContent === "Settings",
+    );
     const decline = buttons.find((button) => button.textContent === "Decline");
     const accept = buttons.find((button) => button.textContent === "Accept");
+    expect(settingsBtn).not.toBeUndefined();
+    expect(settingsBtn?.getAttribute("aria-haspopup")).toBe("dialog");
     expect(decline).not.toBeUndefined();
     expect(accept).not.toBeUndefined();
     expect(decline?.type).toBe("button");
@@ -108,7 +110,41 @@ describe("AnalyticsConsentBanner", () => {
     expect(node.querySelector('[role="region"]')).toBeNull();
   });
 
-  it("renders Japanese copy and /ja links on the Japanese route", async () => {
+  it("opens an inline cookie preferences dialog from Settings and saves the chosen toggle", () => {
+    const node = renderBanner();
+    const settingsBtn = [...node.querySelectorAll("button")].find(
+      (button) => button.textContent === "Settings",
+    );
+    expect(settingsBtn).not.toBeUndefined();
+
+    act(() => settingsBtn?.click());
+    const dialog = node.querySelector('[role="dialog"]');
+    expect(dialog).not.toBeNull();
+    expect(dialog?.textContent).toContain("Cookie preferences");
+    expect(dialog?.textContent).toContain("Essential storage");
+
+    const toggle = dialog?.querySelector<HTMLButtonElement>(
+      'button[role="switch"]',
+    );
+    expect(toggle?.getAttribute("aria-checked")).toBe("false");
+
+    act(() => toggle?.click());
+    expect(toggle?.getAttribute("aria-checked")).toBe("true");
+
+    const save = [...(dialog?.querySelectorAll("button") ?? [])].find(
+      (button) => button.textContent === "Save preferences",
+    );
+    expect(save).not.toBeUndefined();
+
+    act(() => save?.click());
+    expect(window.localStorage.getItem(ANALYTICS_CONSENT_STORAGE_KEY)).toBe(
+      "granted",
+    );
+    expect(node.querySelector('[role="dialog"]')).toBeNull();
+    expect(node.querySelector('[role="region"]')).toBeNull();
+  });
+
+  it("renders Japanese copy and opens the Japanese cookie preferences dialog on /ja/", async () => {
     await i18n.changeLanguage("ja");
     const node = renderBanner(["/ja/"]);
 
@@ -120,8 +156,57 @@ describe("AnalyticsConsentBanner", () => {
     expect(node.querySelector('a[href="/ja/cookies"]')?.textContent).toBe(
       "Cookie ポリシー",
     );
-    expect(
-      node.querySelector('a[href="/ja/settings?section=data"]')?.textContent,
-    ).toBe("設定");
+    const settingsBtn = [...node.querySelectorAll("button")].find(
+      (button) => button.textContent === "設定",
+    );
+    expect(settingsBtn).not.toBeUndefined();
+
+    act(() => settingsBtn?.click());
+    const dialog = node.querySelector('[role="dialog"]');
+    expect(dialog?.textContent).toContain("Cookie 設定");
+    expect(dialog?.querySelector('a[href="/ja/cookies"]')?.textContent).toBe(
+      "Cookie ポリシー",
+    );
+  });
+
+  it("keeps the dialog open and shows an alert when storage rejects the save", () => {
+    const setItemSpy = vi
+      .spyOn(Storage.prototype, "setItem")
+      .mockImplementation(() => {
+        throw new DOMException("Blocked", "SecurityError");
+      });
+
+    try {
+      const node = renderBanner();
+      const settingsBtn = [...node.querySelectorAll("button")].find(
+        (button) => button.textContent === "Settings",
+      );
+      act(() => settingsBtn?.click());
+
+      const dialog = node.querySelector('[role="dialog"]');
+      const toggle = dialog?.querySelector<HTMLButtonElement>(
+        'button[role="switch"]',
+      );
+      act(() => toggle?.click());
+
+      const save = [...(dialog?.querySelectorAll("button") ?? [])].find(
+        (button) => button.textContent === "Save preferences",
+      );
+      act(() => save?.click());
+
+      expect(node.querySelector('[role="dialog"]')).not.toBeNull();
+      expect(
+        node.querySelector('[role="dialog"] [role="alert"]')?.textContent,
+      ).toContain("Could not save your cookie preference");
+      expect(
+        node
+          .querySelector<HTMLButtonElement>(
+            '[role="dialog"] button[role="switch"]',
+          )
+          ?.getAttribute("aria-checked"),
+      ).toBe("true");
+    } finally {
+      setItemSpy.mockRestore();
+    }
   });
 });
