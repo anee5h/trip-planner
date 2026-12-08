@@ -1,5 +1,6 @@
 import type { PriceRange } from "@/shared/types/planner";
 import type { BudgetReasonCode } from "@/shared/types/destination";
+import { DEFAULT_CAR_VEHICLE_CAPACITY } from "@/shared/services/transport/carCostOptions";
 import type { TripEstimateResult } from "./tripEstimateEngine";
 
 export type TransportDisplayUnit =
@@ -71,7 +72,10 @@ export function getTransportDisplayCost(
   const unit: TransportDisplayUnit = isCarMode
     ? "per_car_round_trip"
     : "per_person_round_trip";
-  const divisor = isCarMode ? 1 : normalizePartySize(partySize);
+  const normalizedPartySize = normalizePartySize(partySize);
+  const divisor = isCarMode
+    ? Math.ceil(normalizedPartySize / DEFAULT_CAR_VEHICLE_CAPACITY)
+    : normalizedPartySize;
   const asDisplayRange = (
     range: readonly [number, number] | undefined,
   ): PriceRange | undefined => {

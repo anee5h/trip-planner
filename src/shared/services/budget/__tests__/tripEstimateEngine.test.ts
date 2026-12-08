@@ -168,8 +168,8 @@ describe("KAI-260 TripEstimateEngine", () => {
 
     expect(originTravel.cost).toEqual({
       kind: "bounded",
-      min: 1200,
-      max: 4000,
+      min: 600,
+      max: 2000,
     });
     expect(originTravel.evidence.derivation).toBe("model_estimate");
     expect(withOrigin.knownSubtotal[0]).toBeGreaterThan(

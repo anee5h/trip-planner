@@ -343,6 +343,10 @@
         "title": "テーマパーク",
         "description": "アトラクションや乗り物を楽しめます"
       },
+      "interestPhotography": {
+        "title": "写真映えする絶景",
+        "description": "印象的な景色や撮影スポットを楽しめます"
+      },
       "weatherRainFriendly": {
         "title": "雨の日向き",
         "description": "屋内{{indoor}}%で雨の日にも向いています"

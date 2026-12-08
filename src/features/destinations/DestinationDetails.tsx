@@ -69,10 +69,7 @@ import {
   type DestinationCombo,
 } from "@/shared/services/recommendation/DestinationCombinationService";
 import { composeDetailRails } from "@/shared/services/recommendation/RailCompositionService";
-import {
-  formatLocalizedJPYRange,
-  formatTravellerEstimateRange,
-} from "@/shared/services/budget/BudgetService";
+import { formatLocalizedJPYRange } from "@/shared/services/budget/BudgetService";
 import {
   budgetCapYen,
   classifyBudgetFit,
@@ -1188,7 +1185,9 @@ export default function DestinationDetails() {
     });
   };
 
-  const formatGroundCost = (mode: GroundMode): string => {
+  const formatTransportRowCost = (
+    mode: GroundMode | "flight" | "ferry",
+  ): string => {
     const result = modeEstimate(mode);
     const transportCost = getTransportDisplayCost(result, mode, partySize);
     if (!transportCost || transportCost.completeness === "unavailable") {
@@ -1214,6 +1213,8 @@ export default function DestinationDetails() {
         : "";
     return `${copy.estimated} ${costLabel}${partialSuffix} ${unit}`;
   };
+  const formatGroundCost = (mode: GroundMode): string =>
+    formatTransportRowCost(mode);
 
   const isModeAllowedByIntent = (mode: string) =>
     isDetailTransportModeAllowed(
@@ -1273,6 +1274,7 @@ export default function DestinationDetails() {
     activeCarMode,
     eligibleModes,
     homeStationCoords,
+    carRefinement,
   ]);
 
   // A local discovery estimate is presentation-only. It is intentionally
@@ -1299,17 +1301,31 @@ export default function DestinationDetails() {
 
   const defaultMode = useMemo(() => {
     if (availableModes.length === 0) return null;
+    const oneWayMinutesFor = (mode: string): number => {
+      if (mode === "flight") {
+        return flightEstimate?.timeRange?.[0] ?? 999;
+      }
+      if (mode === "ferry") {
+        return ferryEstimate?.timeRange?.[0] ?? 999;
+      }
+      return (
+        groundMinutesFor(
+          mode as "train" | "shinkansen" | "bus" | "car" | "my_car",
+        ) ?? 999
+      );
+    };
     const entries = availableModes.map(
-      (mode) =>
-        [
-          mode,
-          groundMinutesFor(
-            mode as "train" | "shinkansen" | "bus" | "car" | "my_car",
-          ) ?? 999,
-        ] as [string, number],
+      (mode) => [mode, oneWayMinutesFor(mode)] as [string, number],
     );
     return entries.reduce((min, curr) => (curr[1] < min[1] ? curr : min))[0];
-  }, [destination, availableModes, homeStationCoords]);
+  }, [
+    destination,
+    availableModes,
+    homeStationCoords,
+    carRefinement,
+    flightEstimate,
+    ferryEstimate,
+  ]);
 
   const [selectedTransportState, setSelectedTransport] = useState<
     string | null
@@ -1360,8 +1376,20 @@ export default function DestinationDetails() {
     if (state === "above")
       return copy.budgetAbove.replace("{{amount}}", amount);
     return copy.budgetUncertain.replace("{{amount}}", amount);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [activeBudget, destination, selectedTransport, copy]);
+  }, [
+    activeBudget,
+    destination,
+    selectedTransport,
+    copy,
+    partySize,
+    estimateVisitDate,
+    activeAdmissionSelection,
+    homeStationCoords,
+    duration,
+    ferryTemporal,
+    carRefinement,
+    verifiedDestinationParkingCost,
+  ]);
 
   const displayedJourney = useMemo(() => {
     if (!destination || !selectedTransport || !homeStationCoords) return null;
@@ -2573,32 +2601,7 @@ export default function DestinationDetails() {
                                       </span>
                                     </div>
                                     <div className="text-xs text-slate-500">
-                                      {(() => {
-                                        // KAI-260: canonical range-first estimate;
-                                        // transport evidence quality does not hide a
-                                        // bounded planning range.
-                                        const ferryResult =
-                                          modeEstimate("ferry");
-                                        const ferryRange = ferryResult?.total
-                                          ? ([
-                                              ferryResult.total.min,
-                                              ferryResult.total.max,
-                                            ] as [number, number])
-                                          : undefined;
-                                        if (!ferryResult?.total) {
-                                          return copy.costUnavailable;
-                                        }
-                                        return (
-                                          <>
-                                            {copy.estimated}{" "}
-                                            {formatTravellerEstimateRange(
-                                              ferryRange,
-                                              ferryResult.estimateQuality,
-                                              locale,
-                                            )}
-                                          </>
-                                        );
-                                      })()}
+                                      {formatTransportRowCost("ferry")}
                                     </div>
                                   </div>
                                 </div>
@@ -2623,32 +2626,7 @@ export default function DestinationDetails() {
                                       data-testid="mode-estimate-flight"
                                       className="text-xs text-slate-500"
                                     >
-                                      {(() => {
-                                        // KAI-260: canonical range-first estimate;
-                                        // unavailable source fare may still have a
-                                        // bounded model range.
-                                        const flightResult =
-                                          modeEstimate("flight");
-                                        const flightRange = flightResult?.total
-                                          ? ([
-                                              flightResult.total.min,
-                                              flightResult.total.max,
-                                            ] as [number, number])
-                                          : undefined;
-                                        if (!flightResult?.total) {
-                                          return copy.costUnavailable;
-                                        }
-                                        return (
-                                          <>
-                                            {copy.estimated}{" "}
-                                            {formatTravellerEstimateRange(
-                                              flightRange,
-                                              flightResult.estimateQuality,
-                                              locale,
-                                            )}
-                                          </>
-                                        );
-                                      })()}
+                                      {formatTransportRowCost("flight")}
                                     </div>
                                   </div>
                                 </div>

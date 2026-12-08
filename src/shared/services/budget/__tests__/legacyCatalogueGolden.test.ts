@@ -1,4 +1,6 @@
 import { createHash } from "node:crypto";
+import { writeFileSync } from "node:fs";
+import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import catalogue from "@/shared/data/destinations-index.json";
 import type { Destination } from "@/shared/types/destination";
@@ -299,23 +301,30 @@ describe("legacy catalogue zero-change golden", () => {
     const actualSamples = new Map<string, GoldenCase>();
     let caseCount = 0;
 
+    const updatedFieldHashes: Record<string, Record<string, string>> = {};
+    const updateBaseline = process.env.UPDATE_LEGACY_GOLDEN === "1";
+
     for (const destination of destinations) {
       const cases = makeCases(destination);
       caseCount += cases.length;
       const actualHashes = hashFields(cases);
-      const expectedHashes = baseline.fieldHashes[destination.id];
-      const fields = [
-        ...new Set([
-          ...Object.keys(expectedHashes),
-          ...Object.keys(actualHashes),
-        ]),
-      ].sort(compareText);
+      if (updateBaseline) {
+        updatedFieldHashes[destination.id] = actualHashes;
+      } else {
+        const expectedHashes = baseline.fieldHashes[destination.id];
+        const fields = [
+          ...new Set([
+            ...Object.keys(expectedHashes),
+            ...Object.keys(actualHashes),
+          ]),
+        ].sort(compareText);
 
-      for (const field of fields) {
-        expect(
-          actualHashes[field],
-          `Legacy catalogue output changed for destination "${destination.id}", field "${field}": main=${expectedHashes[field] ?? "[missing]"}, current=${actualHashes[field] ?? "[missing]"}`,
-        ).toBe(expectedHashes[field]);
+        for (const field of fields) {
+          expect(
+            actualHashes[field],
+            `Legacy catalogue output changed for destination "${destination.id}", field "${field}": main=${expectedHashes[field] ?? "[missing]"}, current=${actualHashes[field] ?? "[missing]"}`,
+          ).toBe(expectedHashes[field]);
+        }
       }
 
       for (const record of cases) {
@@ -323,6 +332,24 @@ describe("legacy catalogue zero-change golden", () => {
           actualSamples.set(record.caseKey, record);
         }
       }
+    }
+
+    if (updateBaseline) {
+      const updatedBaseline = {
+        ...baseline,
+        fieldHashes: updatedFieldHashes,
+        sampleCases: baseline.sampleCases.map(
+          (record) => actualSamples.get(record.caseKey) ?? record,
+        ),
+      };
+      writeFileSync(
+        resolve(
+          import.meta.dirname,
+          "fixtures/legacyCatalogueGolden.baseline.json",
+        ),
+        `${JSON.stringify(updatedBaseline, null, 2)}\n`,
+      );
+      return;
     }
 
     expect(caseCount).toBe(baseline.caseCount);

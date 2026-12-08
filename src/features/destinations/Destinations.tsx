@@ -721,7 +721,24 @@ export default function Destinations() {
               "landscape",
               "panoramic",
             ]);
+          case "cool":
+            return (
+              matches([
+                "cool",
+                "highland",
+                "mountain",
+                "waterfall",
+                "lake",
+                "forest",
+                "valley",
+                "plateau",
+                "gorge",
+                "summer",
+              ]) ||
+              (dest.ratings?.summer !== undefined && dest.ratings.summer >= 7.5)
+            );
           case "themeParks":
+          case "themepark":
             return matches([
               "theme",
               "amusement",

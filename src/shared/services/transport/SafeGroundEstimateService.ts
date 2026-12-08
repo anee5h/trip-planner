@@ -96,6 +96,7 @@ function pickFastestEstimate(
   destination: Destination,
   context: SafeGroundEstimateContext,
   modes: readonly string[],
+  distanceKm: number,
 ): EstimatedTransportEstimate | null {
   let best: (EstimatedTransportEstimate & { midpoint: number }) | undefined;
 
@@ -105,6 +106,15 @@ function pickFastestEstimate(
       continue;
     }
     const normalizedMode = mode === "my_car" ? "car" : mode;
+    const modeMaxDistance =
+      normalizedMode === "car"
+        ? MAX_CAR_FALLBACK_DISTANCE_KM
+        : normalizedMode === "bus"
+          ? MAX_ESTIMATED_GROUND_DISTANCE_KM
+          : normalizedMode === "train"
+            ? MAX_REGIONAL_TRANSIT_FALLBACK_DISTANCE_KM
+            : 0;
+    if (distanceKm > modeMaxDistance) continue;
     const model =
       normalizedMode === "car"
         ? estimateCarFallback(
@@ -213,9 +223,7 @@ export function getSafeGroundEstimate(
   const hasCarAuthorization = context.authorizedModes.some(
     (mode) => mode === "car" || mode === "my_car",
   );
-  const hasTransitAuthorization = context.authorizedModes.some(
-    (mode) => mode === "train" || mode === "shinkansen",
-  );
+  const hasTransitAuthorization = context.authorizedModes.includes("train");
   const maxFallbackDistance = hasTransitAuthorization
     ? MAX_REGIONAL_TRANSIT_FALLBACK_DISTANCE_KM
     : hasCarAuthorization
@@ -247,6 +255,7 @@ export function getSafeGroundEstimate(
     destination,
     context,
     authorizedGroundModes,
+    distanceKm,
   );
   return estimate
     ? {

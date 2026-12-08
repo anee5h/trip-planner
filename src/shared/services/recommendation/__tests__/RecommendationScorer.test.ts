@@ -1137,4 +1137,101 @@ describe("getValidModes topology authorization", () => {
       ),
     ).toEqual([]);
   });
+
+  it("preserves negative over-budget mode scores when personalizedDayTrip is false", () => {
+    const expensiveDest = {
+      ...mockDest,
+      id: "expensive-overnight-dest",
+      prefecture: "Kanagawa",
+      coordinates: { lat: 35.3192, lng: 139.5467 },
+      transportOptions: { train: 90 },
+    } as unknown as Destination;
+    const verifiedExpensive = new Map([
+      [
+        "train",
+        {
+          total: { kind: "bounded", min: 60000, max: 70000 },
+          completeness: "complete",
+          estimateQuality: "verified",
+          components: [],
+          knownSubtotal: [60000, 70000],
+          missingComponents: [],
+          notes: [],
+        },
+      ],
+    ]) as unknown as Parameters<typeof calculateScore>[2];
+    const withinBudget = calculateScore(
+      expensiveDest,
+      {
+        tripType: "any",
+        tripDuration: "2d1n",
+        budget: 100000,
+        carMode: "none",
+        publicModes: ["train"],
+        partySize: 2,
+        visitedIds: [],
+        homeStationCoords: { lat: 35.6812, lng: 139.7671 },
+      },
+      verifiedExpensive,
+    );
+    const overBudget = calculateScore(
+      expensiveDest,
+      {
+        tripType: "any",
+        tripDuration: "2d1n",
+        budget: 5000,
+        carMode: "none",
+        publicModes: ["train"],
+        partySize: 2,
+        visitedIds: [],
+        homeStationCoords: { lat: 35.6812, lng: 139.7671 },
+      },
+      verifiedExpensive,
+    );
+
+    expect(overBudget.bestMode).toBe("train");
+    expect(overBudget.bestModeScore).toBeLessThan(0);
+    expect(overBudget.score).toBeLessThan(withinBudget.score);
+  });
+
+  it("scores themeParks and photography vibes consistently", () => {
+    const baseContext = {
+      budget: 20000,
+      carMode: "none",
+      publicModes: ["train"],
+      partySize: 1,
+      visitedIds: [],
+    };
+    const themeParkDest = {
+      ...mockDest,
+      categories: ["Theme Park"],
+    };
+    const homeVibe = calculateScore(themeParkDest, {
+      ...baseContext,
+      tripType: "themepark",
+    });
+    const exploreVibe = calculateScore(themeParkDest, {
+      ...baseContext,
+      tripType: "themeParks",
+    });
+    expect(exploreVibe.score).toBe(homeVibe.score);
+
+    const scenicDest = {
+      ...mockDest,
+      ratings: { ...mockDest.ratings, photography: 9.5 },
+    };
+    const plainDest = {
+      ...mockDest,
+      ratings: { ...mockDest.ratings, photography: 5.0 },
+    };
+    const scenicScore = calculateScore(scenicDest, {
+      ...baseContext,
+      tripType: "photography",
+    });
+    const plainScore = calculateScore(plainDest, {
+      ...baseContext,
+      tripType: "photography",
+    });
+    expect(scenicScore.score).toBeGreaterThan(plainScore.score);
+  });
 });

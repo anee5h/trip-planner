@@ -782,7 +782,10 @@ function originComponent(
         ...(transport.knownCost ? { knownCost: transport.knownCost } : {}),
       };
     }
-    if (transport.evidence.fareScope === "complete") {
+    if (
+      transport.evidence.fareScope === "complete" ||
+      transport.evidence.fareScope === "local_bounded_estimate"
+    ) {
       return component(transport.cost, {
         ...baseEvidence,
         derivation: transport.evidence.derivation,

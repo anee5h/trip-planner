@@ -380,12 +380,10 @@ export function calculateScore(
     !isOvernightDuration(context.tripDuration);
   const personalizedDayTrip =
     explicitDayDuration && hasPersonalizedOrigin(context);
-  let bestMode: string | undefined = personalizedDayTrip
-    ? undefined
-    : validModesForDest[0];
-  let bestModeScore = 0;
+  let bestMode: string | undefined = undefined;
+  let bestModeScore = Number.NEGATIVE_INFINITY;
   let bestModeBudget: number | undefined;
-  let bestModeTotal = personalizedDayTrip ? Number.NEGATIVE_INFINITY : 0;
+  let bestModeTotal = Number.NEGATIVE_INFINITY;
   let dayTripTravelEfficiency: DayTripTravelEfficiency | undefined;
   const modeScoreBreakdown: Record<string, ModeScoreBreakdown> = {};
 
@@ -550,9 +548,15 @@ export function calculateScore(
       );
       break;
     case "themepark":
+    case "themeParks":
       if (cats.includes("Theme Park")) {
         score += SCORING_WEIGHTS.TRIP_TYPE_THEMEPARK_MATCH;
       } else score -= SCORING_WEIGHTS.TRIP_TYPE_THEMEPARK_PENALTY;
+      break;
+    case "photography":
+      score += ratingScore(
+        (ratings.photography - 5) * SCORING_WEIGHTS.TRIP_TYPE_FOOD_MULTIPLIER,
+      );
       break;
   }
 
@@ -652,7 +656,7 @@ export function calculateScore(
       ? { ineligibleReason: "NO_VALID_TRANSPORT" as const }
       : {}),
     bestMode,
-    bestModeScore,
+    bestModeScore: bestMode ? bestModeScore : 0,
     bestModeBudget,
     dayTripTravelEfficiency,
     modeScoreBreakdown,
