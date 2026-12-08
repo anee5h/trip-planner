@@ -67,13 +67,15 @@ describe("AnalyticsConsentBanner", () => {
     expect(node.querySelector('a[href="/cookies"]')?.textContent).toBe(
       "Cookie Policy",
     );
-    expect(
-      node.querySelector('a[href="/settings?section=data"]')?.textContent,
-    ).toBe("Settings");
 
     const buttons = [...node.querySelectorAll("button")];
+    const settingsBtn = buttons.find(
+      (button) => button.textContent === "Settings",
+    );
     const decline = buttons.find((button) => button.textContent === "Decline");
     const accept = buttons.find((button) => button.textContent === "Accept");
+    expect(settingsBtn).not.toBeUndefined();
+    expect(settingsBtn?.getAttribute("aria-haspopup")).toBe("dialog");
     expect(decline).not.toBeUndefined();
     expect(accept).not.toBeUndefined();
     expect(decline?.type).toBe("button");
@@ -108,7 +110,41 @@ describe("AnalyticsConsentBanner", () => {
     expect(node.querySelector('[role="region"]')).toBeNull();
   });
 
-  it("renders Japanese copy and /ja links on the Japanese route", async () => {
+  it("opens an inline cookie preferences dialog from Settings and saves the chosen toggle", () => {
+    const node = renderBanner();
+    const settingsBtn = [...node.querySelectorAll("button")].find(
+      (button) => button.textContent === "Settings",
+    );
+    expect(settingsBtn).not.toBeUndefined();
+
+    act(() => settingsBtn?.click());
+    const dialog = node.querySelector('[role="dialog"]');
+    expect(dialog).not.toBeNull();
+    expect(dialog?.textContent).toContain("Cookie preferences");
+    expect(dialog?.textContent).toContain("Essential storage");
+
+    const toggle = dialog?.querySelector<HTMLButtonElement>(
+      'button[role="switch"]',
+    );
+    expect(toggle?.getAttribute("aria-checked")).toBe("false");
+
+    act(() => toggle?.click());
+    expect(toggle?.getAttribute("aria-checked")).toBe("true");
+
+    const save = [...(dialog?.querySelectorAll("button") ?? [])].find(
+      (button) => button.textContent === "Save preferences",
+    );
+    expect(save).not.toBeUndefined();
+
+    act(() => save?.click());
+    expect(window.localStorage.getItem(ANALYTICS_CONSENT_STORAGE_KEY)).toBe(
+      "granted",
+    );
+    expect(node.querySelector('[role="dialog"]')).toBeNull();
+    expect(node.querySelector('[role="region"]')).toBeNull();
+  });
+
+  it("renders Japanese copy and opens the Japanese cookie preferences dialog on /ja/", async () => {
     await i18n.changeLanguage("ja");
     const node = renderBanner(["/ja/"]);
 
@@ -120,8 +156,16 @@ describe("AnalyticsConsentBanner", () => {
     expect(node.querySelector('a[href="/ja/cookies"]')?.textContent).toBe(
       "Cookie ポリシー",
     );
-    expect(
-      node.querySelector('a[href="/ja/settings?section=data"]')?.textContent,
-    ).toBe("設定");
+    const settingsBtn = [...node.querySelectorAll("button")].find(
+      (button) => button.textContent === "設定",
+    );
+    expect(settingsBtn).not.toBeUndefined();
+
+    act(() => settingsBtn?.click());
+    const dialog = node.querySelector('[role="dialog"]');
+    expect(dialog?.textContent).toContain("Cookie 設定");
+    expect(dialog?.querySelector('a[href="/ja/cookies"]')?.textContent).toBe(
+      "Cookie ポリシー",
+    );
   });
 });

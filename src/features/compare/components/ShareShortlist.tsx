@@ -4,6 +4,7 @@ import { supabase } from "@/lib/supabase";
 import { useOptionalAuth } from "@/shared/hooks/useOptionalAuth";
 import { useOptionalAuthModal } from "@/shared/context/useOptionalAuthModal";
 import { Button } from "@/shared/components/ui/button";
+import SocialChannelIcon from "@/shared/components/ui/SocialChannelIcon";
 import { getSocialShareTarget } from "@/shared/utils/socialShare";
 
 export default function ShareShortlist({
@@ -59,6 +60,7 @@ export default function ShareShortlist({
       {link ? (
         <>
           <Button
+            className="gap-2"
             onClick={() =>
               window.open(
                 getSocialShareTarget(
@@ -71,6 +73,7 @@ export default function ShareShortlist({
               )
             }
           >
+            <SocialChannelIcon channel="whatsapp" />
             {t("shortlistPoll.whatsapp")}
           </Button>
           <input
