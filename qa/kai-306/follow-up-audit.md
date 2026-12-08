@@ -509,7 +509,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Date: 2026-12-08.
 - Reason: Hiroshima Castle’s Ninomaru buildings publish 2026 closure dates, and the closed keep’s historical price no longer applies. Iwami Ginzan’s paid galleries are under renovation. Neither schedule establishes an annual closure of the entire destination.
 - Related PR: December visitor information follow-up (Prepared for review).
-- Canonical SHA-256: `3d4c76108c1c` → `1e306ad6a8ba`.
+- Canonical SHA-256: `3d4c76108c1c` → `e3c4552a1e44`.
 - Revert: no.
 
 - Source (2026-12-08): [https://hiroshimacastle.jp/](https://hiroshimacastle.jp/).
@@ -518,7 +518,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### hiroshima-castle
 
-- Changed paths: `businessHours`, `openingHoursJa`, `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reviewIntervalMonths`.
+- Changed paths: `businessHours`, `openingHoursJa`, `admission.state`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reviewIntervalMonths`.
 
 ### iwami-ginzan-shimane
 

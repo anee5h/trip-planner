@@ -90,6 +90,14 @@
         ]
       },
       {
+        "id": "hiroshima-castle",
+        "field": "tickets",
+        "old": 370,
+        "value": 0,
+        "evidence": "official Hiroshima Castle visitor guide (hiroshimacastle.jp/information#ninomaru): Ninomaru admission is 無料 (free); keep interior closed in March 2026",
+        "sources": ["https://hiroshimacastle.jp/information#ninomaru"]
+      },
+      {
         "id": "keio-rail-land",
         "field": "tickets",
         "old": 0,

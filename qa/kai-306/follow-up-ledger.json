@@ -8315,7 +8315,7 @@
       },
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "3d4c76108c1cc535484727865c7b2e9f3522a092c2517b4304a3e654f5bae244",
-      "afterCanonicalSha256": "1e306ad6a8baacceb3a315fb9e53089d57e459942366ba30d72586831af6b5d2",
+      "afterCanonicalSha256": "e3c4552a1e44ba360bdc3325afd9cb4751f8c6ceb4f7d6c395793e2d0732502b",
       "records": [
         {
           "id": "hiroshima-castle",
@@ -8339,7 +8339,7 @@
               "beforePresent": true,
               "before": "verified_paid",
               "afterPresent": true,
-              "after": "unavailable",
+              "after": "verified_free",
               "beforeParentKeys": [
                 "state",
                 "provenance",
@@ -8352,7 +8352,6 @@
               "afterParentKeys": [
                 "state",
                 "provenance",
-                "reasonCode",
                 "cost",
                 "scope",
                 "basis",
@@ -8362,49 +8361,32 @@
               ]
             },
             {
-              "path": ["admission", "provenance"],
+              "path": ["admission", "cost", "min"],
               "beforePresent": true,
-              "before": "verified_source",
+              "before": 370,
               "afterPresent": true,
-              "after": "none"
+              "after": 0
             },
             {
-              "path": ["admission", "reasonCode"],
-              "beforePresent": false,
-              "before": null,
-              "afterPresent": true,
-              "after": "temporarily_closed"
-            },
-            {
-              "path": ["admission", "cost"],
+              "path": ["admission", "cost", "max"],
               "beforePresent": true,
-              "before": {
-                "kind": "bounded",
-                "min": 370,
-                "max": 370
-              },
+              "before": 370,
               "afterPresent": true,
-              "after": {
-                "kind": "unavailable",
-                "reason": "temporarily_closed"
-              }
+              "after": 0
             },
             {
               "path": ["admission", "basis"],
               "beforePresent": true,
               "before": "Verified admission ¥370 (ledger LEDGER_VERIFIED); source: https://hiroshimacastle.jp/",
               "afterPresent": true,
-              "after": "The castle keep interior closed in March 2026 and the pre-closure ¥370 keep admission is no longer a current sellable product. While the regional tourism guide (dive-hiroshima.com) lists the Ninomaru area as free, no operator-verified admission product for the castle complex is confirmed; admission stays unavailable until operator fee scope is verified."
+              "after": "FREE_ENTRY: The official Hiroshima Castle visitor guide (hiroshimacastle.jp/information#ninomaru) lists Ninomaru building admission as 無料 (free); the castle keep interior closed in March 2026 and is outside this admission scope."
             },
             {
               "path": ["admission", "sourceUrls"],
               "beforePresent": true,
               "before": ["https://hiroshimacastle.jp/"],
               "afterPresent": true,
-              "after": [
-                "https://hiroshimacastle.jp/",
-                "https://dive-hiroshima.com/en/explore/1173/"
-              ]
+              "after": ["https://hiroshimacastle.jp/information#ninomaru"]
             },
             {
               "path": ["admission", "checkedAt"],
