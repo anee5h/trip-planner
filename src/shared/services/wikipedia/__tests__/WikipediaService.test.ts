@@ -86,6 +86,7 @@ describe("WikipediaService", () => {
     ).resolves.toBeNull();
     expect(fetchMock).not.toHaveBeenCalledWith(
       expect.stringContaining("ja.wikipedia.org"),
+      expect.objectContaining({ signal: expect.any(AbortSignal) }),
     );
   });
 
@@ -280,6 +281,7 @@ describe("WikipediaService", () => {
     });
     expect(fetchMock).not.toHaveBeenCalledWith(
       expect.stringContaining("Old%20Kyoto"),
+      expect.objectContaining({ signal: expect.any(AbortSignal) }),
     );
   });
 
@@ -383,6 +385,7 @@ describe("WikipediaService", () => {
     expect(result?.japaneseTitle).toBeUndefined();
     expect(fetchMock).toHaveBeenCalledWith(
       expect.stringContaining("prop=langlinks"),
+      expect.objectContaining({ signal: expect.any(AbortSignal) }),
     );
   });
 
