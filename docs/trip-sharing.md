@@ -1,6 +1,6 @@
 # Trip sharing release (KAI-390 and KAI-391)
 
-An owner can create an unlisted snapshot, share it through LINE, X or the
+An owner can create an unlisted snapshot, share it through LINE, WhatsApp, X or the
 clipboard, and revoke it. The snapshot captures the title and ordered catalogue
 stops. The public page excludes private notes, dates, origin, and custom stops.
 Creating a link does not publish future trip edits. Revoke and create a fresh

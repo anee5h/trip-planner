@@ -1,3 +1,4 @@
+import DestinationShareDialog from "./components/DestinationShareDialog";
 import { lazy, Suspense, useState, useEffect, useMemo } from "react";
 import { ImageFallback } from "@/shared/components/brand/ImageFallback";
 import { useTranslation } from "react-i18next";
@@ -572,6 +573,25 @@ export default function DestinationDetails() {
   const [pendingSave, setPendingSave] = useState<PendingItinerarySave | null>(
     null,
   );
+  const [shareDialog, setShareDialog] = useState<{
+    routeKey: string;
+    destinationId: string;
+    opener: HTMLElement;
+  } | null>(null);
+  const shareOpener =
+    shareDialog?.routeKey === location.key &&
+    shareDialog.destinationId === destination?.id
+      ? shareDialog.opener
+      : null;
+  useEffect(() => {
+    setShareDialog(null);
+  }, [location.key]);
+  useEffect(() => {
+    if (!shareDialog) return;
+    const closeOnPopState = () => setShareDialog(null);
+    window.addEventListener("popstate", closeOnPopState);
+    return () => window.removeEventListener("popstate", closeOnPopState);
+  }, [shareDialog]);
   const [markVisitedOpen, setMarkVisitedOpen] = useState(false);
   const [visitedHistoryOpen, setVisitedHistoryOpen] = useState(false);
   const localizedDestination = useMemo(
@@ -640,36 +660,6 @@ export default function DestinationDetails() {
     clearPendingPersistenceDraft(intent.draftRef);
     if (draft) setPendingSave(draft);
   }, [location.hash, location.pathname, location.search, user]);
-
-  // Hero header Share: the /ja variant shares the prerendered /ja URL so
-  // crawlers see the Japanese OG/Twitter metadata. Falls back to clipboard.
-  const handleShareDestination = async () => {
-    if (!destination) return;
-    const cleanUrl = `${window.location.origin}${window.location.pathname}`;
-    const shareName = localizedDestination?.name ?? destination.name;
-    const shareData = {
-      title: shareName,
-      text:
-        locale === "ja"
-          ? `${shareName}をMegurutoで見つけよう！`
-          : `Check out ${shareName} in ${destination.prefecture}, Japan on Meguruto!`,
-      url: cleanUrl,
-    };
-    if (navigator.share) {
-      try {
-        await navigator.share(shareData);
-      } catch (err: unknown) {
-        const error = err as { name?: string };
-        if (error.name !== "AbortError") {
-          await navigator.clipboard?.writeText(cleanUrl);
-          toast.success(t("ui.linkCopied"));
-        }
-      }
-    } else {
-      await navigator.clipboard?.writeText(cleanUrl);
-      toast.success(t("ui.linkCopied"));
-    }
-  };
 
   const directionsLabel = locale === "ja" ? "ルート案内" : "Get directions";
 
@@ -1612,6 +1602,19 @@ export default function DestinationDetails() {
           </button>
         </div>
       )}
+      {shareOpener && (
+        <DestinationShareDialog
+          title={localizedDestination?.name ?? destination.name}
+          url={
+            new URL(
+              `${locale === "ja" ? "/ja" : ""}/destinations/${encodeURIComponent(destination.id)}`,
+              window.location.origin,
+            ).href
+          }
+          opener={shareOpener}
+          onClose={() => setShareDialog(null)}
+        />
+      )}
       {/* Hero Image Header */}
       <div className="relative min-h-[300px] sm:min-h-[330px] md:min-h-[400px] w-full overflow-hidden flex flex-col justify-between">
         {/* Top Header Bar for Back & Action Buttons */}
@@ -1625,10 +1628,17 @@ export default function DestinationDetails() {
           </Link>
           <button
             type="button"
-            onClick={handleShareDestination}
-            aria-label={locale === "ja" ? "目的地を共有" : "Share destination"}
-            title={locale === "ja" ? "目的地を共有" : t("ui.shareDestination")}
-            className="pointer-events-auto ml-auto inline-flex size-10 items-center justify-center rounded-full bg-black/50 text-slate-100 backdrop-blur-md border border-white/20 transition-all shadow-md hover:bg-black/70 active:scale-95"
+            onClick={(event) =>
+              setShareDialog({
+                routeKey: location.key,
+                destinationId: destination.id,
+                opener: event.currentTarget,
+              })
+            }
+            aria-label={t("ui.shareDestination")}
+            aria-haspopup="dialog"
+            title={t("ui.shareDestination")}
+            className="pointer-events-auto ml-auto inline-flex size-11 items-center justify-center rounded-full bg-black/50 text-slate-100 backdrop-blur-md border border-white/20 transition-all shadow-md hover:bg-black/70 active:scale-95"
           >
             <Share2 className="size-4" />
           </button>
