@@ -101,7 +101,16 @@ function configureTag(
   }
 
   if (!scriptInstalled) {
-    targetWindow.gtag("config", MEASUREMENT_ID);
+    const path = targetWindow.location.pathname;
+    if (/^(?:\/ja)?\/t\//.test(path)) {
+      targetWindow.gtag("config", MEASUREMENT_ID, {
+        page_location: `${targetWindow.location.origin}${path.startsWith("/ja/") ? "/ja" : ""}/t`,
+        page_referrer: "",
+        page_title: "Meguruto",
+      });
+    } else {
+      targetWindow.gtag("config", MEASUREMENT_ID);
+    }
     const script = targetDocument.createElement("script");
     script.id = SCRIPT_ID;
     script.async = true;

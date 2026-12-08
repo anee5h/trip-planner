@@ -1,3 +1,8 @@
+import {
+  getGuestTripDraft,
+  removeGuestTripDraft,
+  saveGuestTripDraft,
+} from "@/shared/services/trips/TripSharing";
 import { useState, useEffect, useMemo } from "react";
 import { Link, useSearchParams, useLocation } from "react-router-dom";
 import { useTripStore } from "@/shared/hooks/useTripStore";
@@ -80,6 +85,7 @@ export default function MyTrips() {
   const {
     favorites,
     trips,
+    setTrips,
     addTrip,
     updateTrip,
     deleteTrip,
@@ -172,6 +178,26 @@ export default function MyTrips() {
   }, [favoriteDestinations, normalizedSavedSearch]);
 
   const selectedTrip = trips.find((t) => t.id === selectedTripId);
+
+  useEffect(() => {
+    if (user || !paramTripId || trips.some((trip) => trip.id === paramTripId))
+      return;
+    const draft = getGuestTripDraft(paramTripId);
+    if (draft)
+      setTrips((current) =>
+        current.some((trip) => trip.id === draft.id)
+          ? current
+          : [...current, draft],
+      );
+  }, [paramTripId, setTrips, trips, user]);
+
+  useEffect(() => {
+    if (user) return;
+    for (const trip of trips) {
+      if (getGuestTripDraft(trip.id)) saveGuestTripDraft(trip);
+    }
+  }, [trips, user]);
+
   const cardEditingTrip = cardEdit
     ? trips.find((t) => t.id === cardEdit.tripId)
     : undefined;
@@ -368,7 +394,10 @@ export default function MyTrips() {
                     nextSearchParams.set("tripId", trip.id);
                     setSearchParams(nextSearchParams, { replace: true });
                   }}
-                  onDelete={() => deleteTrip(trip.id)}
+                  onDelete={() => {
+                    if (!user) removeGuestTripDraft(trip.id);
+                    deleteTrip(trip.id);
+                  }}
                   onRename={(tripId, opener) => {
                     setCardEditorOpener(opener ?? null);
                     setCardEdit({ tripId, mode: "rename" });

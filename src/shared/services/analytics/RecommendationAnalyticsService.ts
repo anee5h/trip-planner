@@ -1,3 +1,7 @@
+import {
+  SHARE_LANDING_KEY,
+  trackTripShareSignup,
+} from "@/shared/services/trips/TripSharing";
 import type { User } from "@supabase/supabase-js";
 import { LINE_AUTH_PROVIDER } from "@/shared/services/auth/lineLogin";
 import { generateUUID } from "@/shared/utils/uuid";
@@ -574,6 +578,7 @@ class RecommendationAnalyticsService {
         : createdAt;
     const isSignup =
       Math.abs(signInAt - firstSignInAt) <= FIRST_SIGN_IN_TOLERANCE_MS;
+    if (isSignup) trackTripShareSignup();
     return this.trackSignupCompleted(
       provider,
       pending?.authProvider === provider ? pending.source : "auth_modal",
@@ -674,6 +679,7 @@ class RecommendationAnalyticsService {
     }
     try {
       window.sessionStorage?.removeItem(SESSION_ID_STORAGE_KEY);
+      window.sessionStorage?.removeItem(SHARE_LANDING_KEY);
       window.sessionStorage?.removeItem(SIGNUP_CTA_IMPRESSION_STORAGE_KEY);
       window.sessionStorage?.removeItem(PENDING_SIGNUP_STORAGE_KEY);
     } catch {

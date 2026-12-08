@@ -112,7 +112,9 @@ function currentContext(
   let route = "";
   let locale = "";
   if (typeof window !== "undefined") {
-    route = window.location.pathname.slice(0, 200);
+    route = window.location.pathname
+      .replace(/^((?:\/ja)?\/t)\/[^/]+/, "$1")
+      .slice(0, 200);
     try {
       locale = window.document.documentElement.lang || "";
     } catch {

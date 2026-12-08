@@ -25,6 +25,7 @@ const CompareModal = lazy(
 const Terms = lazy(() => import("./features/legal/Terms"));
 const Privacy = lazy(() => import("./features/legal/Privacy"));
 const Cookies = lazy(() => import("./features/legal/Cookies"));
+const SharedTripPage = lazy(() => import("./features/trips/SharedTripPage"));
 const MyTrips = lazy(() => import("./features/profile/MyTrips"));
 
 const CollectionsDirectory = lazy(
@@ -121,6 +122,7 @@ function AppRoutes() {
           />
           <Route path="/bucket-list" element={<MyTrips />} />
           <Route path="/my-trips" element={<MyTrips />} />
+          <Route path="/t/:token" element={<SharedTripPage />} />
           <Route path="/passport" element={<Passport />} />
           <Route
             path="/visited-map"

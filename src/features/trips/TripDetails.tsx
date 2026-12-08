@@ -17,7 +17,7 @@ import {
   openGoogleCalendar,
 } from "@/shared/services/trips/CalendarService";
 import { triggerPdfPrint } from "@/shared/services/trips/PdfExportService";
-import { toast } from "sonner";
+import TripShareDialog from "./components/TripShareDialog";
 import { useTranslation } from "react-i18next";
 import { formatTripDateRange } from "@/shared/utils/date";
 import { getCanonicalTripDateRange } from "@/shared/services/trips/CalendarService";
@@ -67,6 +67,7 @@ export default function TripDetails({
   const [dateDialogOpener, setDateDialogOpener] =
     useState<HTMLButtonElement | null>(null);
   const [isMoreActionsOpen, setIsMoreActionsOpen] = useState(false);
+  const [shareOpener, setShareOpener] = useState<HTMLElement | null>(null);
   const moreActionsRef = useRef<HTMLDivElement>(null);
   const hasCanonicalTripDates = Boolean(trip.startDate);
 
@@ -107,12 +108,6 @@ export default function TripDetails({
   const closeDateEditor = () => {
     setIsDateEditorOpen(false);
     setDateDialogOpener(null);
-  };
-
-  const handleShareTrip = () => {
-    const tripLink = `${window.location.origin}/my-trips?tripId=${trip.id}`;
-    navigator.clipboard.writeText(tripLink);
-    toast.success(t("trips.linkCopied"));
   };
 
   return (
@@ -221,9 +216,9 @@ export default function TripDetails({
               <Button
                 variant="outline"
                 size="icon"
-                aria-label={t("trips.copyTripLink")}
-                title={t("trips.copyTripLink")}
-                onClick={handleShareTrip}
+                aria-label={t("tripSharing.title")}
+                title={t("tripSharing.title")}
+                onClick={(event) => setShareOpener(event.currentTarget)}
                 className="min-h-11 min-w-11 rounded-full border-slate-200 text-slate-700 hover:bg-slate-50 dark:border-slate-800 dark:text-slate-300 dark:hover:bg-slate-900"
               >
                 <Share2 className="size-5 text-slate-600 dark:text-slate-300" />
@@ -331,18 +326,30 @@ export default function TripDetails({
                 type="button"
                 role="menuitem"
                 onClick={() => {
-                  handleShareTrip();
+                  const opener =
+                    moreActionsRef.current?.querySelector<HTMLElement>(
+                      "[data-trip-more-actions]",
+                    );
+                  if (opener) setShareOpener(opener);
                   setIsMoreActionsOpen(false);
                 }}
                 className="flex min-h-11 w-full items-center gap-2 rounded-lg px-3 text-left text-sm font-semibold text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800"
               >
                 <Share2 className="size-4" />
-                {t("trips.copyTripLink")}
+                {t("tripSharing.title")}
               </button>
             </div>
           </div>
         )}
       </div>
+
+      {shareOpener && (
+        <TripShareDialog
+          trip={trip}
+          opener={shareOpener}
+          onClose={() => setShareOpener(null)}
+        />
+      )}
 
       {isDateEditorOpen && (
         <ModalDialog

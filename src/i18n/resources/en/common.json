@@ -967,6 +967,23 @@
     "settingsSaved": "Settings saved successfully!",
     "saved": "Saved"
   },
+  "tripSharing": {
+    "showMap": "Show map",
+    "hideMap": "Hide map",
+    "title": "Share trip",
+    "description": "Anyone with the link can see a snapshot of the title and up to 50 destination stops. Dates, custom stops and private notes stay private. Revoke the link to stop new visits.",
+    "error": "Trip sharing is temporarily unavailable. Try again in a moment.",
+    "loading": "Loading trip…",
+    "signIn": "Sign in to share",
+    "publish": "Create public link",
+    "noStops": "Add a destination to share this trip.",
+    "line": "Share on LINE",
+    "x": "Share on X",
+    "revoke": "Revoke public link",
+    "unavailable": "This trip link is unavailable",
+    "clone": "Copy this trip",
+    "plan": "Plan from your station"
+  },
   "trips": {
     "exportCalendar": "Export to calendar",
     "printTrip": "Print trip",
