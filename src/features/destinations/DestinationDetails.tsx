@@ -27,9 +27,11 @@ import type {
 import { getLocalizedOpeningHours } from "./destinationOpeningHours";
 import { localizeBestSeason } from "./bestSeasonLabels";
 import {
+  isOvernightDuration,
   normalizeTripDuration,
   type TripDuration,
 } from "@/shared/types/tripDuration";
+import { deriveTripDates } from "@/shared/services/recommendation/TravelConditions";
 import { BUDGET_TIER_LIMITS } from "@/shared/types/planner";
 import type { Collection } from "@/shared/types/collection";
 import CollectionBadge from "@/shared/components/ui/CollectionBadge";
@@ -1693,6 +1695,11 @@ export default function DestinationDetails() {
             <NewYearClosureNotice
               destination={destination}
               tripDate={activeTravelDate}
+              tripEndDate={
+                isOvernightDuration(duration)
+                  ? deriveTripDates(activeTravelDate, duration).endDate
+                  : undefined
+              }
               locale={locale}
               className="mb-2 max-w-2xl rounded-lg bg-amber-50/95 px-3 py-2 shadow-sm dark:bg-slate-950/90"
             />

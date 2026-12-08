@@ -1,0 +1,183 @@
+/**
+ * @vitest-environment jsdom
+ */
+import { act } from "react";
+import { createRoot, type Root } from "react-dom/client";
+import { I18nextProvider } from "react-i18next";
+import { Link, MemoryRouter, useLocation } from "react-router-dom";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import i18n from "@/i18n";
+import { ANALYTICS_CONSENT_STORAGE_KEY } from "@/shared/services/analytics/AnalyticsConsent";
+import Settings from "../Settings";
+
+(globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
+
+vi.mock("@/shared/hooks/useAuth", () => ({
+  useAuth: () => ({
+    user: { id: "user-1", email: "user@example.com", user_metadata: {} },
+    updateUserProfile: vi.fn().mockResolvedValue({ error: null }),
+    signOut: vi.fn(),
+  }),
+}));
+
+vi.mock("@/shared/context/ThemeContext", () => ({
+  useTheme: () => ({ theme: "light", setTheme: vi.fn() }),
+}));
+
+vi.mock("@/shared/context/LocaleContext", () => ({
+  useLocale: () => ({ locale: "en", setLocale: vi.fn() }),
+}));
+
+vi.mock("@/shared/hooks/useTripStore", () => ({
+  useTripStore: () => ({
+    savedHomeStation: "Tokyo Station",
+    visited: [],
+    visitedPrefectures: [],
+    trips: [],
+  }),
+}));
+
+vi.mock("@/shared/components/StationInput", () => ({
+  default: () => <div data-testid="station-input" />,
+}));
+
+vi.mock("@/shared/components/ui/SearchableDestinationPicker", () => ({
+  SearchableDestinationPicker: () => <div data-testid="city-picker" />,
+}));
+
+vi.mock("../components/LineConnection", () => ({
+  default: () => null,
+}));
+
+vi.mock("../components/AccountDeletionSection", () => ({
+  default: () => <div data-testid="account-deletion-section" />,
+}));
+
+let root: Root | undefined;
+let host: HTMLDivElement | undefined;
+
+function renderSettings(initialEntry: string) {
+  host = document.createElement("div");
+  document.body.appendChild(host);
+  root = createRoot(host);
+  act(() => {
+    root!.render(
+      <I18nextProvider i18n={i18n}>
+        <MemoryRouter initialEntries={[initialEntry]}>
+          <Settings />
+        </MemoryRouter>
+      </I18nextProvider>,
+    );
+  });
+  return host;
+}
+
+beforeEach(async () => {
+  window.localStorage.removeItem(ANALYTICS_CONSENT_STORAGE_KEY);
+  await i18n.changeLanguage("en");
+});
+
+afterEach(async () => {
+  act(() => root?.unmount());
+  host?.remove();
+  root = undefined;
+  host = undefined;
+  window.localStorage.removeItem(ANALYTICS_CONSENT_STORAGE_KEY);
+  await i18n.changeLanguage("en");
+});
+
+describe("Settings — Data & export section (KAI-449)", () => {
+  it("omits the settings <form> and wraps Data & export in the shared card shell", () => {
+    const node = renderSettings("/settings?section=data");
+
+    expect(node.querySelector("form")).toBeNull();
+
+    const dataCard = node.querySelector('[data-testid="settings-data-card"]');
+    expect(dataCard).not.toBeNull();
+    expect(dataCard?.className).toContain("rounded-2xl");
+    expect(dataCard?.className).toContain("border-slate-200");
+    expect(dataCard?.className).toContain("bg-white");
+    expect(dataCard?.className).toContain("dark:border-slate-800");
+    expect(dataCard?.className).toContain("dark:bg-slate-900");
+
+    const privacySection = node.querySelector(
+      '[data-testid="settings-privacy-analytics"]',
+    );
+    expect(privacySection).not.toBeNull();
+    expect(privacySection?.className).toContain("border-t");
+    expect(privacySection?.textContent).toContain("Privacy & analytics");
+    expect(
+      privacySection?.querySelector('button[role="switch"]'),
+    ).not.toBeNull();
+
+    const exportBtn = Array.from(node.querySelectorAll("button")).find((btn) =>
+      btn.textContent?.includes("Export Data (JSON)"),
+    );
+    expect(exportBtn).not.toBeUndefined();
+    expect(
+      exportBtn!.compareDocumentPosition(privacySection!) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+  });
+
+  it("renders the settings <form> for non-data sections", () => {
+    const node = renderSettings("/settings?section=travel");
+    expect(node.querySelector("form")).not.toBeNull();
+    expect(node.querySelector('[data-testid="settings-data-card"]')).toBeNull();
+  });
+
+  it("syncs the section query parameter on tab switches so /settings?section=data links re-open Data & export", () => {
+    let currentSearch = "";
+    function LocationProbe() {
+      const loc = useLocation();
+      currentSearch = loc.search;
+      return (
+        <Link
+          data-testid="banner-settings-shortcut"
+          to="/settings?section=data"
+        >
+          Settings
+        </Link>
+      );
+    }
+
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    act(() => {
+      root!.render(
+        <I18nextProvider i18n={i18n}>
+          <MemoryRouter
+            initialEntries={["/settings?section=data&return=%2Fdestinations"]}
+          >
+            <LocationProbe />
+            <Settings />
+          </MemoryRouter>
+        </I18nextProvider>,
+      );
+    });
+
+    expect(
+      host.querySelector('[data-testid="settings-data-card"]'),
+    ).not.toBeNull();
+
+    const travelTab = host.querySelector<HTMLButtonElement>(
+      `button[role="tab"][aria-label="${i18n.t("ui.travelPreferences")}"]`,
+    );
+    expect(travelTab).not.toBeNull();
+    act(() => travelTab?.click());
+
+    expect(host.querySelector('[data-testid="settings-data-card"]')).toBeNull();
+    expect(currentSearch).toContain("section=travel");
+    expect(currentSearch).toContain("return=%2Fdestinations");
+
+    const shortcut = host.querySelector<HTMLAnchorElement>(
+      '[data-testid="banner-settings-shortcut"]',
+    );
+    act(() => shortcut?.click());
+
+    expect(
+      host.querySelector('[data-testid="settings-data-card"]'),
+    ).not.toBeNull();
+  });
+});

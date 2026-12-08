@@ -24,6 +24,7 @@ import {
   groupItineraryStops,
   type ItineraryStopGroup,
 } from "./ItineraryPlannerModel";
+import { NewYearClosureNotice } from "@/shared/components/travel/NewYearClosureNotice";
 
 interface ItineraryPlannerProps {
   trip: Trip;
@@ -142,6 +143,10 @@ export default function ItineraryPlanner({
     retry: retryLite,
   } = useCatalogue({ need: "summary" });
   const destinations = cataloguePlaces as Destination[];
+  const destinationsById = useMemo(
+    () => new Map(destinations.map((d) => [d.id, d])),
+    [destinations],
+  );
   const stopGroups = useMemo(
     () => groupItineraryStops(trip.stops),
     [trip.stops],
@@ -709,6 +714,15 @@ export default function ItineraryPlanner({
                       stop.type === "destination" && stop.destinationId
                         ? `/destinations/${stop.destinationId}`
                         : undefined;
+                    const stopDestination =
+                      stop.type === "destination" && stop.destinationId
+                        ? destinationsById.get(stop.destinationId)
+                        : undefined;
+                    const stopClosureStartDate =
+                      stop.date || canonicalTripDateRange?.startDate;
+                    const stopClosureEndDate = stop.date
+                      ? undefined
+                      : canonicalTripDateRange?.endDate;
 
                     return (
                       <div
@@ -765,6 +779,15 @@ export default function ItineraryPlanner({
                             <p className="mt-1 max-w-full break-words whitespace-normal text-xs italic leading-5 text-slate-500 dark:text-slate-300">
                               “{stop.notes}”
                             </p>
+                          )}
+                          {stopDestination && stopClosureStartDate && (
+                            <NewYearClosureNotice
+                              destination={stopDestination}
+                              tripDate={stopClosureStartDate}
+                              tripEndDate={stopClosureEndDate}
+                              locale={locale}
+                              className="mt-1"
+                            />
                           )}
                         </div>
 
