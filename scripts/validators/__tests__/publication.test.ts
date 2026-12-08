@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import destinationsIndex from "../../../src/shared/data/destinations-index.json";
 import {
+  STATIC_PAGE_SLUGS,
   buildPrerenderOutputs,
   renderSitemap,
 } from "../../../src/seo/prerender";
@@ -29,8 +30,12 @@ describe("KAI-97 catalogue publication parity", () => {
       expect(outputs.has(`/destinations/${id}/index.html`), id).toBe(true);
       expect(outputs.has(`/ja/destinations/${id}/index.html`), id).toBe(true);
     }
-    // Exactly: EN+JA pages + EN/JA homes + sitemap + manifest — no extras.
-    expect(outputs.size).toBe(ids.length * 2 + 4);
+    // Exactly: EN+JA destination pages + EN/JA homes (2) + EN/JA empty SPA
+    // shells (2) + EN/JA home Markdown (2) + static trust/docs HTML & Markdown
+    // (4 × 4) + sitemap + manifest — no extras.
+    expect(outputs.size).toBe(
+      ids.length * 2 + 2 + 2 + 2 + STATIC_PAGE_SLUGS.length * 4 + 2,
+    );
   });
 
   it("sitemap covers exactly the canonical destination set", () => {
