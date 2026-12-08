@@ -38,17 +38,27 @@ afterEach(async () => {
 });
 
 describe("AnalyticsConsentSetting", () => {
-  it("persists the immediate opt-in and opt-out toggle state", () => {
+  it("persists the immediate opt-in and opt-out switch state with explicit status colors", () => {
     const node = renderSetting();
-    const toggle = node.querySelector<HTMLInputElement>('input[role="switch"]');
+    const toggle = node.querySelector<HTMLButtonElement>(
+      'button[role="switch"]',
+    );
+    const status = node.querySelector<HTMLParagraphElement>(
+      'p[aria-live="polite"]',
+    );
     expect(toggle).not.toBeNull();
-    expect(toggle?.checked).toBe(false);
+    expect(toggle?.type).toBe("button");
+    expect(toggle?.getAttribute("aria-checked")).toBe("false");
+    expect(status?.className).toContain("text-slate-600");
+    expect(status?.className).toContain("dark:text-slate-300");
 
     act(() => toggle?.click());
     expect(window.localStorage.getItem(ANALYTICS_CONSENT_STORAGE_KEY)).toBe(
       "granted",
     );
-    expect(toggle?.checked).toBe(true);
+    expect(toggle?.getAttribute("aria-checked")).toBe("true");
+    expect(status?.className).toContain("text-emerald-700");
+    expect(status?.className).toContain("dark:text-emerald-300");
     expect(node.textContent).toContain(
       "On — GA4 may load on this production site.",
     );
@@ -57,7 +67,7 @@ describe("AnalyticsConsentSetting", () => {
     expect(window.localStorage.getItem(ANALYTICS_CONSENT_STORAGE_KEY)).toBe(
       "denied",
     );
-    expect(toggle?.checked).toBe(false);
+    expect(toggle?.getAttribute("aria-checked")).toBe("false");
   });
 
   it("uses Japanese labels and status text", async () => {

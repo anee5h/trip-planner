@@ -4,18 +4,15 @@ import { useTranslation } from "react-i18next";
 import { SlidersHorizontal } from "lucide-react";
 import { toast } from "sonner";
 import { useAuth } from "@/shared/hooks/useAuth";
+import { preferencesPromptDismissedKey } from "@/shared/hooks/authContext";
 import { useTripStore } from "@/shared/hooks/useTripStore";
 import { reportAuthFailureIfOperational } from "@/shared/utils/errorReporter";
 
-const DISMISSED_KEY_PREFIX = "meguruto-preferences-prompt-dismissed";
-
-function dismissedStorageKey(userId: string): string {
-  return `${DISMISSED_KEY_PREFIX}-${userId}`;
-}
-
 function isDismissedInStorage(userId: string): boolean {
   try {
-    return localStorage.getItem(dismissedStorageKey(userId)) === "true";
+    return (
+      localStorage.getItem(preferencesPromptDismissedKey(userId)) === "true"
+    );
   } catch {
     return false;
   }
@@ -23,7 +20,7 @@ function isDismissedInStorage(userId: string): boolean {
 
 function markDismissedInStorage(userId: string): void {
   try {
-    localStorage.setItem(dismissedStorageKey(userId), "true");
+    localStorage.setItem(preferencesPromptDismissedKey(userId), "true");
   } catch {
     // Storage may be unavailable; React state and Supabase user metadata still apply.
   }

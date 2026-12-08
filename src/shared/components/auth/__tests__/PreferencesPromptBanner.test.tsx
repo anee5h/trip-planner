@@ -47,6 +47,7 @@ vi.mock("@/shared/hooks/useTripStore", () => ({
 }));
 
 import { PreferencesPromptBanner } from "../PreferencesPromptBanner";
+import { executeClearProfile } from "@/shared/hooks/clearProfileOrchestration";
 
 const sampleTrip: Trip = {
   id: "trip-1",
@@ -278,6 +279,54 @@ describe("PreferencesPromptBanner", () => {
 
     // Switch to User B with a saved trip and no dismissal
     state.userId = "user-b";
+    state.userMeta = {};
+    renderBanner("/my-trips");
+    expect(container.querySelector('[role="region"]')).not.toBeNull();
+  });
+
+  it("re-renders after clearProfileData clears metadata and the localStorage dismissal key", async () => {
+    state.userId = "user-a";
+    state.trips = [sampleTrip];
+    renderBanner("/my-trips");
+
+    await act(async () => {
+      findButton("preferencesPrompt.dismiss")?.click();
+    });
+    expect(container.querySelector('[role="region"]')).toBeNull();
+    expect(
+      localStorage.getItem("meguruto-preferences-prompt-dismissed-user-a"),
+    ).toBe("true");
+
+    const client = {
+      auth: {
+        updateUser: vi.fn().mockResolvedValue({
+          error: null,
+          data: { user: { id: "user-a", user_metadata: {} } },
+        }),
+      },
+      from: vi.fn().mockReturnValue({
+        delete: vi.fn().mockReturnValue({
+          eq: vi.fn().mockResolvedValue({ error: null }),
+        }),
+      }),
+    };
+
+    const result = await executeClearProfile({
+      user: { id: "user-a" } as never,
+      client: client as never,
+      signOut: vi.fn().mockResolvedValue({ error: null }),
+      onUserUpdated: vi.fn(),
+      profileMetadataFields: ["preferences", "preferences_prompt_dismissed"],
+    });
+
+    expect(result.status).toBe("cleared_and_signed_out");
+    expect(
+      localStorage.getItem("meguruto-preferences-prompt-dismissed-user-a"),
+    ).toBeNull();
+
+    // Simulate user signing back in on the same browser with cleared metadata
+    act(() => root.unmount());
+    root = createRoot(container);
     state.userMeta = {};
     renderBanner("/my-trips");
     expect(container.querySelector('[role="region"]')).not.toBeNull();

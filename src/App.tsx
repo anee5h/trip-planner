@@ -145,7 +145,7 @@ function AppRoutes() {
 
 function RecoveryShell() {
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen bg-background pb-[var(--consent-banner-offset,0px)] text-foreground">
       <AnalyticsConsentBanner />
       <main data-app-shell="password-recovery">
         <AppRoutes />
@@ -168,12 +168,13 @@ function StandardShell() {
     <>
       <TripContextProvider>
         <AuthModalProvider>
-          {/* KAI-419: the floating bottom nav's space is reserved after the
-              footer (not on <main>) so the footer links clear the pill too.
-              --bottom-nav-offset is 0 from md up. */}
+          {/* KAI-419 / KAI-454: reserve space after the footer for both the
+              floating bottom nav (--bottom-nav-offset, 0 from md up) and the
+              floating analytics consent bar (--consent-banner-offset, 0 once
+              a choice is recorded) so footer links always scroll clear. */}
           <div
             data-app-shell="standard"
-            className="flex min-h-screen flex-col bg-background pb-[var(--bottom-nav-offset)] text-foreground"
+            className="flex min-h-screen flex-col bg-background pb-[calc(var(--bottom-nav-offset)+var(--consent-banner-offset,0px))] text-foreground"
           >
             <Navbar />
             <AnalyticsConsentBanner />
