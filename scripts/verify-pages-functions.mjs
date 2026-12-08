@@ -555,6 +555,20 @@ try {
         `GET ${staticPath} -> 200 prerendered HTML with H1 and >= 500 chars (got ${res.status}, len=${text.length})`,
       );
     }
+
+    for (const spaPath of ["/destinations", "/ja/collections"]) {
+      const res = await fetch(`${BASE}${spaPath}`, {
+        headers: { Accept: "text/html" },
+      });
+      const body = await res.text();
+      assert(
+        res.status === 200 &&
+          body.includes('<div id="root"></div>') &&
+          !body.includes("Origin-Aware Japan Trip Planner") &&
+          !body.includes("出発地から見つける日本旅行プランナー"),
+        `GET ${spaPath} -> 200 empty SPA shell without homepage body`,
+      );
+    }
   }
 
   // KAI-198: a top-level 404.html disables Pages' default SPA fallback for

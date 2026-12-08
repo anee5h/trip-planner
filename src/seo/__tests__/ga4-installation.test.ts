@@ -51,6 +51,8 @@ describe("KAI-332 consent-gated GA4 installation", () => {
     expect(htmlOutputs.map(([outputPath]) => outputPath)).toEqual([
       "/index.html",
       "/ja/index.html",
+      "/data/spa-shell-en.html",
+      "/data/spa-shell-ja.html",
       "/about/index.html",
       "/ja/about/index.html",
       "/contact/index.html",

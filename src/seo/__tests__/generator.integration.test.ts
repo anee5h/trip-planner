@@ -3,6 +3,7 @@ import {
   SITEMAP_HUB_PATHS,
   STATIC_PAGE_SLUGS,
   buildPrerenderOutputs,
+  prerenderedHomeBody,
   renderPublicManifest,
   renderSitemap,
 } from "@/seo/prerender";
@@ -135,6 +136,23 @@ describe("KAI-68 generator: real catalogue", () => {
     expect(jaHtml).not.toContain("/og/og-en.png");
     expect(tokyo).toBeDefined();
   });
+
+  it("every destination linked from the EN/JA prerendered homepage exists in the catalogue", () => {
+    const validIds = new Set(destinations.map((d) => d.id));
+    for (const locale of ["en", "ja"] as const) {
+      const body = prerenderedHomeBody(locale);
+      const linkedIds = [
+        ...body.matchAll(/href="(?:\/ja)?\/destinations\/([a-z0-9-]+)"/g),
+      ].map((m) => m[1]);
+      expect(linkedIds.length).toBeGreaterThan(0);
+      for (const id of linkedIds) {
+        expect(
+          validIds.has(id),
+          `${locale} home link /destinations/${id}`,
+        ).toBe(true);
+      }
+    }
+  });
 });
 
 describe("KAI-97 generator: eligibility rules", () => {
@@ -157,9 +175,11 @@ describe("KAI-97 generator: eligibility rules", () => {
     ]);
     // KAI-97: status is a quality signal, not an indexability gate — both
     // destinations get EN + JA prerendered pages (2 × 2) + EN/JA homes (2) +
-    // EN/JA home Markdown (2) + static trust/docs HTML & Markdown (4 × 4) +
-    // sitemap + manifest.
-    expect(outputs.size).toBe(4 + 2 + 2 + STATIC_PAGE_SLUGS.length * 4 + 2);
+    // EN/JA empty SPA shells (2) + EN/JA home Markdown (2) + static trust/docs
+    // HTML & Markdown (4 × 4) + sitemap + manifest.
+    expect(outputs.size).toBe(4 + 2 + 2 + 2 + STATIC_PAGE_SLUGS.length * 4 + 2);
+    expect(outputs.has("/data/spa-shell-en.html")).toBe(true);
+    expect(outputs.has("/data/spa-shell-ja.html")).toBe(true);
     expect(outputs.has("/about/index.html")).toBe(true);
     expect(outputs.has("/contact/index.html")).toBe(true);
     expect(outputs.has("/privacy/index.html")).toBe(true);

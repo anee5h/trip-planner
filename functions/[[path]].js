@@ -214,13 +214,18 @@ export const onRequest = async (context) => {
       }
     }
 
-    const shellPath = PRERENDERED_STATIC_ROUTES.has(path)
-      ? locale === "ja"
-        ? `/ja${path}/index.html`
-        : `${path}/index.html`
-      : locale === "ja"
-        ? "/ja/index.html"
-        : "/index.html";
+    const shellPath =
+      path === "/"
+        ? locale === "ja"
+          ? "/ja/index.html"
+          : "/index.html"
+        : PRERENDERED_STATIC_ROUTES.has(path)
+          ? locale === "ja"
+            ? `/ja${path}/index.html`
+            : `${path}/index.html`
+          : locale === "ja"
+            ? "/data/spa-shell-ja.html"
+            : "/data/spa-shell-en.html";
     const shell = await context.env.ASSETS.fetch(
       new URL(shellPath, url.origin),
     );

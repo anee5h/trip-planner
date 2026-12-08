@@ -47,6 +47,10 @@ describe("[[path]] catch-all Function: Markdown negotiation & prerendered pages"
       '<!doctype html><html lang="en"><body><div id="root"><main><h1>Meguruto</h1></main></div></body></html>',
     "/ja/index.html":
       '<!doctype html><html lang="ja"><body><div id="root"><main><h1>メグルト</h1></main></div></body></html>',
+    "/data/spa-shell-en.html":
+      '<!doctype html><html lang="en"><body><div id="root"></div></body></html>',
+    "/data/spa-shell-ja.html":
+      '<!doctype html><html lang="ja"><body><div id="root"></div></body></html>',
     "/about/index.html":
       '<!doctype html><html lang="en"><body><div id="root"><main><h1>About Meguruto</h1></main></div></body></html>',
     "/ja/about/index.html":
@@ -104,5 +108,29 @@ describe("[[path]] catch-all Function: Markdown negotiation & prerendered pages"
     );
     expect(mdRes.headers.get("Vary")).toContain("Accept");
     expect(await mdRes.text()).toContain("# Meguruto（メグルト）について");
+  });
+
+  it("serves empty SPA shells (not homepage body) on non-home client routes", async () => {
+    const destCtx = makeContext(
+      "https://meguruto.app/destinations",
+      "text/html",
+      ASSETS,
+    );
+    const destRes = await onRequest(destCtx);
+    expect(destRes.status).toBe(200);
+    const destBody = await destRes.text();
+    expect(destBody).toContain('<div id="root"></div>');
+    expect(destBody).not.toContain("<h1>Meguruto</h1>");
+
+    const jaColCtx = makeContext(
+      "https://meguruto.app/ja/collections",
+      "text/html",
+      ASSETS,
+    );
+    const jaColRes = await onRequest(jaColCtx);
+    expect(jaColRes.status).toBe(200);
+    const jaColBody = await jaColRes.text();
+    expect(jaColBody).toContain('<div id="root"></div>');
+    expect(jaColBody).not.toContain("<h1>メグルト</h1>");
   });
 });

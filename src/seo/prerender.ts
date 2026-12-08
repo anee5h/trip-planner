@@ -487,8 +487,8 @@ export function prerenderedHomeBody(locale: PageLocale): string {
       `      <li><a href="${prefix}/destinations">日本全国のスポット一覧</a></li>`,
       `      <li><a href="${prefix}/collections">テーマ別コレクション</a></li>`,
       `      <li><a href="${prefix}/destinations/tokyo-station-chiyoda">東京駅（丸の内赤れんが駅舎）</a></li>`,
-      `      <li><a href="${prefix}/destinations/hakone">箱根</a></li>`,
-      `      <li><a href="${prefix}/destinations/kamakura">鎌倉</a></li>`,
+      `      <li><a href="${prefix}/destinations/hakone-town">箱根</a></li>`,
+      `      <li><a href="${prefix}/destinations/kamakura-city">鎌倉</a></li>`,
       `    </ul>`,
       `  </section>`,
       `  <section>`,
@@ -526,8 +526,8 @@ export function prerenderedHomeBody(locale: PageLocale): string {
     `      <li><a href="${prefix}/destinations">Browse all Japan destinations</a></li>`,
     `      <li><a href="${prefix}/collections">Curated trip collections</a></li>`,
     `      <li><a href="${prefix}/destinations/tokyo-station-chiyoda">Tokyo Station</a></li>`,
-    `      <li><a href="${prefix}/destinations/hakone">Hakone</a></li>`,
-    `      <li><a href="${prefix}/destinations/kamakura">Kamakura</a></li>`,
+    `      <li><a href="${prefix}/destinations/hakone-town">Hakone</a></li>`,
+    `      <li><a href="${prefix}/destinations/kamakura-city">Kamakura</a></li>`,
     `    </ul>`,
     `  </section>`,
     `  <section>`,
@@ -849,6 +849,15 @@ export function buildShellPage(shell: string, locale: PageLocale): string {
   );
 }
 
+/**
+ * Empty SPA shell for client-rendered routes without their own prerendered
+ * body (e.g. /destinations, /collections, /settings) so non-home routes never
+ * serve the homepage body to no-JS clients.
+ */
+export function buildEmptySpaShell(shell: string, locale: PageLocale): string {
+  return swapShellMetadata(shell, homeHead(locale), locale);
+}
+
 /** Renders sitemap.xml for the public/indexable URL set. Deterministic:
  *  fixed order (hub paths, then destinations sorted by id), with lastmod
  *  sourced only from valid catalogue editorial review dates.
@@ -857,14 +866,8 @@ export function buildShellPage(shell: string, locale: PageLocale): string {
  *  /ja mirror is not separately indexed. Hreflang lives in the prerendered
  *  HTML heads (KAI-108), not in the sitemap. */
 export function renderSitemap(destinations: Destination[]): string {
-  const validDates = destinations
-    .map((d) => sitemapLastmod(d.editorial?.reviewedAt))
-    .filter((d): d is string => d !== null)
-    .sort();
-  const latestLastmod =
-    validDates.length > 0 ? validDates[validDates.length - 1] : null;
   const urls = [
-    ...SITEMAP_HUB_PATHS.map((path) => ({ path, lastmod: latestLastmod })),
+    ...SITEMAP_HUB_PATHS.map((path) => ({ path, lastmod: null })),
     ...[...destinations]
       .sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0))
       .map((destination) => ({
@@ -940,6 +943,8 @@ export function buildPrerenderOutputs(
   const sorted = destinations.sort((a, b) => a.id.localeCompare(b.id));
   outputs.set("/index.html", buildShellPage(shell, "en"));
   outputs.set("/ja/index.html", buildShellPage(shell, "ja"));
+  outputs.set("/data/spa-shell-en.html", buildEmptySpaShell(shell, "en"));
+  outputs.set("/data/spa-shell-ja.html", buildEmptySpaShell(shell, "ja"));
   outputs.set("/data/md/home-en.md", renderHomeMarkdown("en"));
   outputs.set("/data/md/home-ja.md", renderHomeMarkdown("ja"));
   for (const slug of STATIC_PAGE_SLUGS) {
