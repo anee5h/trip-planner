@@ -1,4 +1,5 @@
 import type { User } from "@supabase/supabase-js";
+import { LINE_AUTH_PROVIDER } from "@/shared/services/auth/lineLogin";
 import { generateUUID } from "@/shared/utils/uuid";
 import { ANALYTICS_SCHEMA_VERSION } from "./RecommendationAnalyticsTypes";
 import type {
@@ -546,7 +547,10 @@ class RecommendationAnalyticsService {
     }
 
     const pending = this.consumePendingSignup();
-    const provider = user.app_metadata.provider;
+    const provider =
+      user.app_metadata.provider === LINE_AUTH_PROVIDER
+        ? "line"
+        : user.app_metadata.provider;
     if (
       provider !== "email" &&
       provider !== "google" &&
