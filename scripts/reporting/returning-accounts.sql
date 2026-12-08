@@ -14,6 +14,7 @@ accounts as (
            when 'line' then 'line'
            when 'custom:line' then 'line'
            when 'twitter' then 'twitter'
+           when 'x' then 'x'
            when 'apple' then 'apple'
            else 'unknown'
          end as signup_source

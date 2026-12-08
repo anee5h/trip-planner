@@ -9,6 +9,7 @@ const authMock = vi.hoisted(() => ({
   signUpWithEmail: vi.fn(),
   signInWithGoogle: vi.fn(),
   signInWithLine: vi.fn(),
+  signInWithX: vi.fn(),
   sendMagicLink: vi.fn(),
   resetPasswordForEmail: vi.fn(),
 }));
@@ -25,6 +26,7 @@ vi.mock("@/shared/hooks/useAuth", () => ({
   useAuth: () => ({
     signInWithGoogle: authMock.signInWithGoogle,
     signInWithLine: authMock.signInWithLine,
+    signInWithX: authMock.signInWithX,
     sendMagicLink: authMock.sendMagicLink,
     signInWithEmail: authMock.signInWithEmail,
     signUpWithEmail: authMock.signUpWithEmail,
@@ -327,4 +329,35 @@ describe("AuthModal", () => {
 
     expect(analyticsMock.trackSignupCompleted).not.toHaveBeenCalled();
   });
+});
+
+it("hides X sign-in when the provider is disabled", () => {
+  vi.stubEnv("VITE_ENABLE_X_LOGIN", "false");
+  try {
+    renderAuthModal();
+    expect(document.body.textContent).not.toContain("auth.continueWithX");
+  } finally {
+    vi.unstubAllEnvs();
+  }
+});
+
+it("offers X sign-in when enabled and records the provider", async () => {
+  vi.stubEnv("VITE_ENABLE_X_LOGIN", "true");
+  authMock.signInWithX.mockResolvedValueOnce({ error: null });
+  try {
+    renderAuthModal("signup");
+    const button = Array.from(document.querySelectorAll("button")).find(
+      (element) => element.textContent?.includes("auth.continueWithX"),
+    );
+    expect(button).toBeDefined();
+    await act(async () => button?.click());
+    expect(authMock.signInWithX).toHaveBeenCalledOnce();
+    expect(analyticsMock.markPendingSignup).toHaveBeenCalledWith(
+      "x",
+      "auth_modal",
+      "signup",
+    );
+  } finally {
+    vi.unstubAllEnvs();
+  }
 });

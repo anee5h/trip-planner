@@ -108,6 +108,22 @@ afterEach(() => {
 });
 
 describe("AuthProvider sign-in methods", () => {
+  it("uses X OAuth 2.0 and keeps the Japanese app return URL", async () => {
+    const previous = window.location.pathname;
+    window.history.replaceState(null, "", "/ja/destinations");
+    authMock.signInWithOAuth.mockResolvedValueOnce({ error: null });
+    try {
+      await render();
+      await latestAuth!.signInWithX();
+      expect(authMock.signInWithOAuth).toHaveBeenCalledWith({
+        provider: "x",
+        options: { redirectTo: `${window.location.origin}/ja/` },
+      });
+    } finally {
+      window.history.replaceState(null, "", previous);
+    }
+  });
+
   it("uses Supabase’s custom LINE provider and the Japanese app return URL", async () => {
     const previous = window.location.pathname;
     window.history.replaceState(null, "", "/ja/destinations");

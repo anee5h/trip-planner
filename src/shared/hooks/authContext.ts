@@ -39,7 +39,7 @@ export interface AuthContextType {
   user: User | null;
   loading: boolean;
   signInWithGoogle: () => Promise<OAuthResponse> | undefined;
-  signInWithTwitter: () => Promise<OAuthResponse> | undefined;
+  signInWithX: () => Promise<OAuthResponse> | undefined;
   signInWithLine: () => Promise<OAuthResponse> | undefined;
   sendMagicLink: (
     email: string,

@@ -564,6 +564,7 @@ class RecommendationAnalyticsService {
       provider !== "email" &&
       provider !== "google" &&
       provider !== "twitter" &&
+      provider !== "x" &&
       provider !== "line"
     )
       return false;

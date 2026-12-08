@@ -33,7 +33,7 @@ export type SignupSource =
   | "my_trips"
   | "preferences"
   | "passport";
-export type SignupAuthProvider = "email" | "google" | "twitter" | "line";
+export type SignupAuthProvider = "email" | "google" | "twitter" | "line" | "x";
 export type SignupErrorType =
   "oauth_callback" | "provider" | "validation" | "network" | "unknown";
 export type DeviceClass = "mobile" | "tablet" | "desktop";

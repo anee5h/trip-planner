@@ -145,8 +145,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const signInWithGoogle = () =>
     signInWithOAuthProvider("google", "oauth-google");
 
-  const signInWithTwitter = () =>
-    signInWithOAuthProvider("twitter", "oauth-twitter");
+  const signInWithX = () =>
+    signInWithOAuthProvider("x", "oauth-x", authHomeRedirect(window.location));
 
   const signInWithLine = () =>
     signInWithOAuthProvider(
@@ -303,7 +303,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         user,
         loading,
         signInWithGoogle,
-        signInWithTwitter,
+        signInWithX,
         signInWithLine,
         sendMagicLink,
         signInWithEmail,

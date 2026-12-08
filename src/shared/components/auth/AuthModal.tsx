@@ -54,6 +54,7 @@ export function AuthModal({
     user,
     signInWithGoogle,
     signInWithLine,
+    signInWithX,
     sendMagicLink,
     signInWithEmail,
     signUpWithEmail,
@@ -240,7 +241,7 @@ export function AuthModal({
   };
 
   const handleSocial = async (
-    provider: Extract<SignupAuthProvider, "google" | "line">,
+    provider: Extract<SignupAuthProvider, "google" | "line" | "x">,
   ) => {
     setError("");
     setSuccess("");
@@ -252,7 +253,11 @@ export function AuthModal({
       isSignup ? "signup" : "signin",
     );
     try {
-      const signIn = provider === "line" ? signInWithLine : signInWithGoogle;
+      const signIn = {
+        google: signInWithGoogle,
+        line: signInWithLine,
+        x: signInWithX,
+      }[provider];
       const result = await signIn();
       if (!result) throw new Error("OAuth provider unavailable");
       if (result.error) throw result.error;
@@ -432,6 +437,22 @@ export function AuthModal({
               {t("auth.continueWithGoogle")}
             </button>
             {!lineFirst && lineButton}
+            {import.meta.env.VITE_ENABLE_X_LOGIN === "true" && (
+              <button
+                type="button"
+                onClick={() => void handleSocial("x")}
+                disabled={loading}
+                className={socialButtonClass}
+              >
+                <span
+                  aria-hidden="true"
+                  className="inline-grid size-6 shrink-0 place-items-center text-xl font-semibold"
+                >
+                  𝕏
+                </span>
+                {t("auth.continueWithX")}
+              </button>
+            )}
             {lineLoginEnabled && (
               <p className="text-xs text-slate-600 dark:text-slate-300">
                 {t("auth.linkExistingLine")}
