@@ -27571,7 +27571,11 @@
     "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/%E4%BA%8C%E6%9D%A1%E5%9F%8E_%E5%94%90%E9%96%80_2025.jpg/1280px-%E4%BA%8C%E6%9D%A1%E5%9F%8E_%E5%94%90%E9%96%80_2025.jpg",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/%E4%BA%8C%E6%9D%A1%E5%9F%8E_%E5%94%90%E9%96%80_2025.jpg/1280px-%E4%BA%8C%E6%9D%A1%E5%9F%8E_%E5%94%90%E9%96%80_2025.jpg",
     "description": "Nijo Castle in Kyoto was the residence of Tokugawa Ieyasu, famous for its Ninomaru Palace featuring squeaking 'nightingale floors' designed to alert guards to intruders.",
-    "highlights": ["Explore Nijo Castle (Kyoto)", "Local Culture & Scenery"],
+    "highlights": [
+      "National Treasure Ninomaru-goten Palace",
+      "Squeaking nightingale floors",
+      "Ninomaru Garden"
+    ],
     "coordinates": {
       "lat": 35.0142,
       "lng": 135.7482
@@ -30469,8 +30473,9 @@
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Osaka-zu_byobu.jpg/500px-Osaka-zu_byobu.jpg",
     "description": "Osaka Castle is an iconic 16th-century fortress constructed by Toyotomi Hideyoshi, featuring golden roof ornaments, massive stone ramparts, and a lush park surrounded by moats.",
     "highlights": [
-      "Explore Osaka Castle (Osaka-jo)",
-      "Local Culture & Scenery"
+      "Osaka Castle Main Tower museum and 8th-floor observation deck",
+      "Otemon Gate and giant stone walls",
+      "Osaka Castle Park"
     ],
     "coordinates": {
       "lat": 34.6873,
@@ -82788,7 +82793,7 @@
     "tags": ["Hakone Open-Air Museum", "Kanagawa", "Japan Travel"],
     "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Hakone_Open-air_Museum_20211202-5.jpg/1920px-Hakone_Open-air_Museum_20211202-5.jpg",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Hakone_Open-air_Museum_20211202-5.jpg/1920px-Hakone_Open-air_Museum_20211202-5.jpg",
-    "description": "Japan's first open-air museum (1969): 120 works by Rodin, Picasso and more scattered across a sculpture garden with the Symphonic Sculpture tower and foot-onsen.",
+    "description": "Japan's first open-air museum (1969), featuring around 100 outdoor sculptures by modern and contemporary masters including Rodin and Moore across its hillside garden, alongside indoor galleries such as the Picasso Pavilion, the Symphonic Sculpture tower, and a foot-onsen.",
     "highlights": [
       "Japan's first open-air museum",
       "Rodin and Picasso collection",

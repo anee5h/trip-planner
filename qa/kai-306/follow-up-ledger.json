@@ -8424,6 +8424,507 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kai306-reassess-remaining-five-20261208",
+      "sequence": 12,
+      "date": "2026-12-08",
+      "sourceCheckedOn": "2026-12-08",
+      "title": "Reassess remaining five KAI-306 golden-audit destinations",
+      "baseCommit": "7fa8e283",
+      "pr": {
+        "label": "KAI-306 remaining five reassessment (fix/kai-306-reassess-remaining-five)",
+        "status": "Open for review",
+        "url": "https://github.com/anee5h/trip-planner/pull/605"
+      },
+      "beforeCanonicalSha256": "e3c4552a1e44ba360bdc3325afd9cb4751f8c6ceb4f7d6c395793e2d0732502b",
+      "afterCanonicalSha256": "792c004420f0f4514a1535a0046323e897cf8819f6e3b2af1fc21433c7066da3",
+      "validation": {
+        "automated": [
+          "npm run sync-destination-details regenerated generated destination detail files and lite index; npm run check:catalog-ci verified catalogue sync and validators.",
+          "npm run audit:kai-306 verified the 12-entry canonical hash chain and frozen replay.",
+          "TMPDIR=/private/tmp npm run verify -- --quick passed."
+        ],
+        "manual": [
+          "Reviewed official pages on 2026-12-08 for kyoto-city, nijo-castle-kyoto, osaka-castle, hakone-open-air-museum, and kiyomizu-dera.",
+          "Re-checked kiyomizu-dera official pages (kiyomizudera.or.jp/en/visit/, /en/location/, /access.php, /faq.php, /en/faq/, /news/, /en/news/) and Kyoto City official tourism listings (ja.kyoto.travel tourism_id=267 and kyoto.travel/en/destinations/kiyomizudera-temple/): none publish a direct ¥500 general admission fee line, so kiyomizu-dera was left unchanged and remains FAIL."
+        ]
+      },
+      "records": [
+        {
+          "id": "kyoto-city",
+          "outcomeBefore": "FAIL",
+          "adjudicatedOutcome": "PASS",
+          "adjudicationBasis": "manual",
+          "originalFinding": "The Japanese highlights remained overridden by EDITORIAL_PILOT and did not display the revised canonical list.",
+          "currentObservation": "EDITORIAL_PILOT[\"kyoto-city\"].ja.highlights still held [\"清水寺・金閣寺\", \"祇園と町家\", \"嵐山\"] instead of the revised canonical content.ja.highlights.",
+          "correctedFields": [
+            "editorial.sources",
+            "editorial.checkedAt/reviewedAt",
+            "EDITORIAL_PILOT.kyoto-city.ja.highlights aligned with canonical content.ja.highlights"
+          ],
+          "editorialOverrides": [
+            {
+              "file": "src/shared/data/editorialPilot.ts",
+              "field": "EDITORIAL_PILOT.kyoto-city.ja.highlights",
+              "before": ["清水寺・金閣寺", "祇園と町家", "嵐山"],
+              "after": [
+                "古都京都の世界遺産群",
+                "伏見稲荷大社・千本鳥居",
+                "祇園の花街と町家景観"
+              ],
+              "rationale": "PlaceCatalog gives the reviewed pilot precedence over canonical content.ja; aligned pilot highlights with the sourced canonical list while preserving the reviewed Japanese description."
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://kyoto.travel/en/discover/",
+              "checkedOn": "2026-12-08",
+              "observation": "Official Kyoto City Travel Guide presents Kyoto heritage sites, Fushimi Inari, and Gion machiya districts."
+            }
+          ],
+          "adjudicationNote": "The editorial pilot Japanese highlights now match the revised canonical content.ja.highlights so Kyoto City renders the sourced Japanese highlight list consistently.",
+          "residual": [],
+          "changes": [
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "government",
+                  "url": "https://www.city.kyoto.lg.jp/",
+                  "title": "Kyoto City official website",
+                  "accessedAt": "2026-08-13"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "government",
+                  "url": "https://www.city.kyoto.lg.jp/",
+                  "title": "Kyoto City official website",
+                  "accessedAt": "2026-08-13"
+                },
+                {
+                  "type": "tourism_board",
+                  "url": "https://kyoto.travel/en/discover/",
+                  "title": "Kyoto City Official Travel Guide",
+                  "accessedAt": "2026-12-08"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "reviewedAt"],
+              "beforePresent": true,
+              "before": "2026-08-03T00:00:00Z",
+              "afterPresent": true,
+              "after": "2026-12-08T00:00:00Z"
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-03T00:00:00Z",
+              "afterPresent": true,
+              "after": "2026-12-08T00:00:00Z"
+            }
+          ],
+          "auditReconciliations": []
+        },
+        {
+          "id": "nijo-castle-kyoto",
+          "outcomeBefore": "FAIL",
+          "adjudicatedOutcome": "PASS",
+          "adjudicationBasis": "manual",
+          "originalFinding": "Canonical highlights used generic placeholders and content.en.highlights was empty.",
+          "currentObservation": "highlights held [\"Explore Nijo Castle (Kyoto)\", \"Local Culture & Scenery\"] and content.en.highlights was [].",
+          "correctedFields": [
+            "highlights",
+            "content.en.highlights",
+            "editorial.sources",
+            "editorial.checkedAt/reviewedAt"
+          ],
+          "sources": [
+            {
+              "url": "https://nijo-jocastle.city.kyoto.lg.jp/guide/annai/?lang=en",
+              "checkedOn": "2026-12-08",
+              "observation": "Official Nijo-jo Castle visitor guide highlights Ninomaru-goten Palace, nightingale floors, and Ninomaru Garden."
+            }
+          ],
+          "adjudicationNote": "Replaced generic placeholders and empty localized English highlights with source-backed highlights aligned with the verified Japanese highlights and official castle guide; visitor hours were already updated in entry 10.",
+          "residual": [],
+          "changes": [
+            {
+              "path": ["highlights"],
+              "beforePresent": true,
+              "before": [
+                "Explore Nijo Castle (Kyoto)",
+                "Local Culture & Scenery"
+              ],
+              "afterPresent": true,
+              "after": [
+                "National Treasure Ninomaru-goten Palace",
+                "Squeaking nightingale floors",
+                "Ninomaru Garden"
+              ]
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://nijo-jocastle.city.kyoto.lg.jp/",
+                  "title": "Nijo Castle (Kyoto)",
+                  "accessedAt": "2026-08-13"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://nijo-jocastle.city.kyoto.lg.jp/",
+                  "title": "Nijo Castle (Kyoto)",
+                  "accessedAt": "2026-08-13"
+                },
+                {
+                  "type": "official",
+                  "url": "https://nijo-jocastle.city.kyoto.lg.jp/guide/annai/?lang=en",
+                  "title": "Nijo-jo Castle official visitor guide",
+                  "accessedAt": "2026-12-08"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "reviewedAt"],
+              "beforePresent": true,
+              "before": "2026-08-03T00:00:00Z",
+              "afterPresent": true,
+              "after": "2026-12-08T00:00:00Z"
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-03T00:00:00Z",
+              "afterPresent": true,
+              "after": "2026-12-08T00:00:00Z"
+            },
+            {
+              "path": ["content", "en", "highlights"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": [
+                "National Treasure Ninomaru-goten Palace",
+                "Squeaking nightingale floors",
+                "Ninomaru Garden"
+              ]
+            }
+          ],
+          "auditReconciliations": []
+        },
+        {
+          "id": "osaka-castle",
+          "outcomeBefore": "FAIL",
+          "adjudicatedOutcome": "FAIL",
+          "adjudicationBasis": "manual",
+          "originalFinding": "Generic/placeholder highlights remained and the paid Main Tower fee did not explicitly scope out the free castle grounds.",
+          "currentObservation": "highlights held [\"Explore Osaka Castle (Osaka-jo)\", \"Local Culture & Scenery\"], content.en.highlights was [], and admission.basis did not state that ¥1,200 applies only to the Main Tower museum while Osaka Castle Park grounds are free.",
+          "correctedFields": [
+            "highlights",
+            "content.en.highlights",
+            "notes",
+            "notesJa",
+            "content.en.notes",
+            "content.ja.notes",
+            "editorial.sources",
+            "editorial.checkedAt/reviewedAt"
+          ],
+          "sources": [
+            {
+              "url": "https://www.osakacastle.net/guide/",
+              "checkedOn": "2026-12-08",
+              "observation": "Official Osaka Castle Main Tower museum guide lists adult museum admission at ¥1,200 (since 2025-04-01) and describes the Main Tower, stone walls/Otemon Gate, and surrounding Osaka Castle Park."
+            },
+            {
+              "url": "https://osaka-info.jp/en/spot/osaka-castle-park/",
+              "checkedOn": "2026-12-08",
+              "observation": "Official Osaka Info listing states Osaka Castle Park admission is free, with separate fees for individual facilities within the park."
+            }
+          ],
+          "adjudicationNote": "Replaced placeholder highlights with source-backed English highlights matching the verified Japanese highlights, and documented in bilingual notes (backed by official Main Tower and Osaka Castle Park sources) that the ¥1,200 fee applies to the Main Tower museum while Osaka Castle Park grounds are free. Kept osaka-castle as FAIL until admission.scope is promoted from general_entry to main_site_only via KAI-324 governance without mutating the frozen KAI-323 baseline.",
+          "residual": [
+            "admission.scope remains general_entry under the frozen KAI-323/KAI-324 admission pilot baseline (price_matches_review_scope), pending KAI-324 governance promotion to main_site_only."
+          ],
+          "changes": [
+            {
+              "path": ["notes"],
+              "beforePresent": true,
+              "before": "Food capital of Japan (Kuidaore culture).",
+              "afterPresent": true,
+              "after": "Main Tower museum admission is ¥1,200 for adults; entry to Osaka Castle Park grounds is free, while individual park facilities charge separately."
+            },
+            {
+              "path": ["highlights"],
+              "beforePresent": true,
+              "before": [
+                "Explore Osaka Castle (Osaka-jo)",
+                "Local Culture & Scenery"
+              ],
+              "afterPresent": true,
+              "after": [
+                "Osaka Castle Main Tower museum and 8th-floor observation deck",
+                "Otemon Gate and giant stone walls",
+                "Osaka Castle Park"
+              ]
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.osakacastle.net/",
+                  "title": "Osaka Castle (Osaka-jo)",
+                  "accessedAt": "2026-08-13"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.osakacastle.net/",
+                  "title": "Osaka Castle (Osaka-jo)",
+                  "accessedAt": "2026-08-13"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.osakacastle.net/guide/",
+                  "title": "Osaka Castle Main Tower museum visitor guide",
+                  "accessedAt": "2026-12-08"
+                },
+                {
+                  "type": "tourism_board",
+                  "url": "https://osaka-info.jp/en/spot/osaka-castle-park/",
+                  "title": "Osaka Info: Osaka Castle Park",
+                  "accessedAt": "2026-12-08"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "reviewedAt"],
+              "beforePresent": true,
+              "before": "2026-08-03T00:00:00Z",
+              "afterPresent": true,
+              "after": "2026-12-08T00:00:00Z"
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-03T00:00:00Z",
+              "afterPresent": true,
+              "after": "2026-12-08T00:00:00Z"
+            },
+            {
+              "path": ["notesJa"],
+              "beforePresent": true,
+              "before": "【見どころ】大阪城は近畿エリアの代表的な観光スポットで、四季折々の歴史と文化を体感できます。",
+              "afterPresent": true,
+              "after": "天守閣の通常入館料は大人1,200円です。大阪城公園の入園は無料で、園内の各施設は別途料金が必要です。"
+            },
+            {
+              "path": ["content", "en", "highlights"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": [
+                "Osaka Castle Main Tower museum and 8th-floor observation deck",
+                "Otemon Gate and giant stone walls",
+                "Osaka Castle Park"
+              ],
+              "beforeParentKeys": ["name", "description", "highlights"],
+              "afterParentKeys": ["name", "description", "highlights", "notes"]
+            },
+            {
+              "path": ["content", "en", "notes"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "Main Tower museum admission is ¥1,200 for adults; entry to Osaka Castle Park grounds is free, while individual park facilities charge separately."
+            },
+            {
+              "path": ["content", "ja", "notes"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "天守閣の通常入館料は大人1,200円です。大阪城公園の入園は無料で、園内の各施設は別途料金が必要です。",
+              "beforeParentKeys": ["name", "description", "highlights"],
+              "afterParentKeys": ["name", "description", "highlights", "notes"]
+            }
+          ],
+          "auditReconciliations": []
+        },
+        {
+          "id": "hakone-open-air-museum",
+          "outcomeBefore": "FAIL",
+          "adjudicatedOutcome": "PASS",
+          "adjudicationBasis": "manual",
+          "originalFinding": "Canonical description claimed 120 works, conflicting with official museum pages that distinguish around 100 outdoor sculptures from the broader collection and Picasso Pavilion.",
+          "currentObservation": "EN and JA descriptions still claimed 120 works / 120点以上の作品, and content.en/ja.openingHours still said hours vary by season despite entry 10 verifying 09:00–17:00 year-round.",
+          "correctedFields": [
+            "description",
+            "content.en.description",
+            "content.ja.description",
+            "content.en.openingHours",
+            "content.ja.openingHours",
+            "editorial.sources",
+            "editorial.changeSummary",
+            "editorial.fieldSources.description/openingHours",
+            "editorial.checkedAt/reviewedAt"
+          ],
+          "sources": [
+            {
+              "url": "https://www.hakone-oam.or.jp/en/permanentexhibits/",
+              "checkedOn": "2026-12-08",
+              "observation": "Official permanent exhibitions page states that some 100 masterpieces by modern and contemporary masters including Rodin and Moore are exhibited in the outdoor garden, separate from the indoor Picasso Collection."
+            },
+            {
+              "url": "https://www.hakone-oam.or.jp/en/info/",
+              "checkedOn": "2026-12-08",
+              "observation": "Official visit page confirms museum hours 09:00–17:00, 365 days/year, with last admission 30 minutes before closing."
+            }
+          ],
+          "adjudicationNote": "Removed the unsupported 120-works claim from both EN and JA descriptions, accurately distinguishing around 100 outdoor sculptures from indoor galleries such as the Picasso Pavilion, and aligned content.en/ja.openingHours with the verified year-round schedule.",
+          "residual": [],
+          "changes": [
+            {
+              "path": ["description"],
+              "beforePresent": true,
+              "before": "Japan's first open-air museum (1969): 120 works by Rodin, Picasso and more scattered across a sculpture garden with the Symphonic Sculpture tower and foot-onsen.",
+              "afterPresent": true,
+              "after": "Japan's first open-air museum (1969), featuring around 100 outdoor sculptures by modern and contemporary masters including Rodin and Moore across its hillside garden, alongside indoor galleries such as the Picasso Pavilion, the Symphonic Sculpture tower, and a foot-onsen."
+            },
+            {
+              "path": ["content", "en", "description"],
+              "beforePresent": true,
+              "before": "Japan's first open-air museum (1969): 120 works by Rodin, Picasso and more scattered across a sculpture garden with the Symphonic Sculpture tower and foot-onsen.",
+              "afterPresent": true,
+              "after": "Japan's first open-air museum (1969), featuring around 100 outdoor sculptures by modern and contemporary masters including Rodin and Moore across its hillside garden, alongside indoor galleries such as the Picasso Pavilion, the Symphonic Sculpture tower, and a foot-onsen."
+            },
+            {
+              "path": ["content", "en", "openingHours"],
+              "beforePresent": true,
+              "before": "Open daily; hours vary by season",
+              "afterPresent": true,
+              "after": "09:00–17:00 year-round (last admission 16:30)."
+            },
+            {
+              "path": ["content", "ja", "description"],
+              "beforePresent": true,
+              "before": "日本初の野外美術館（1969年開館）。ロダンやピカソなど120点以上の作品が彫刻庭園に点在し、シンフォニック彫刻の塔や足湯も楽しめます。",
+              "afterPresent": true,
+              "after": "1969年開館の日本初の野外美術館。自然豊かな庭園にロダンやムーアなど近現代の彫刻作品約100点が点在し、ピカソ館などの室内展示、シンフォニック彫刻の塔や足湯も楽しめます。"
+            },
+            {
+              "path": ["content", "ja", "openingHours"],
+              "beforePresent": true,
+              "before": "毎日開館（時期により異なる）",
+              "afterPresent": true,
+              "after": "9:00〜17:00、年中無休（最終入館16:30）。"
+            },
+            {
+              "path": ["editorial", "reviewedAt"],
+              "beforePresent": true,
+              "before": "2026-08-12",
+              "afterPresent": true,
+              "after": "2026-12-08"
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.hakone-oam.or.jp/",
+                  "title": "Hakone Open-Air Museum official page",
+                  "accessedAt": "2026-08-12"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.hakone-oam.or.jp/",
+                  "title": "Hakone Open-Air Museum official page",
+                  "accessedAt": "2026-08-12"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.hakone-oam.or.jp/en/permanentexhibits/",
+                  "title": "Hakone Open-Air Museum permanent exhibitions",
+                  "accessedAt": "2026-12-08"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.hakone-oam.or.jp/en/info/",
+                  "title": "Hakone Open-Air Museum visitor information and hours",
+                  "accessedAt": "2026-12-08"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-12",
+              "afterPresent": true,
+              "after": "2026-12-08"
+            },
+            {
+              "path": ["editorial", "changeSummary"],
+              "beforePresent": true,
+              "before": "PR E thematic audit: new curated member record",
+              "afterPresent": true,
+              "after": "KAI-306 reassessment: removed unsupported 120-works claim from EN/JA descriptions and aligned localized openingHours with verified 09:00–17:00 year-round schedule."
+            },
+            {
+              "path": ["editorial", "fieldSources", "description"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.hakone-oam.or.jp/en/permanentexhibits/",
+                  "title": "Hakone Open-Air Museum permanent exhibitions",
+                  "accessedAt": "2026-12-08"
+                }
+              ],
+              "beforeParentKeys": ["walkingMin", "season", "bestMonths"],
+              "afterParentKeys": [
+                "walkingMin",
+                "season",
+                "bestMonths",
+                "description",
+                "openingHours"
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "openingHours"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.hakone-oam.or.jp/en/info/",
+                  "title": "Hakone Open-Air Museum visitor information and hours",
+                  "accessedAt": "2026-12-08"
+                }
+              ]
+            }
+          ],
+          "auditReconciliations": []
+        }
+      ]
     }
   ]
 }

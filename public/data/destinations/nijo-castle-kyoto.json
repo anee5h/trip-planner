@@ -68,7 +68,11 @@
     "parentDestinationId": "kyoto-city"
   },
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/%E4%BA%8C%E6%9D%A1%E5%9F%8E_%E5%94%90%E9%96%80_2025.jpg/1280px-%E4%BA%8C%E6%9D%A1%E5%9F%8E_%E5%94%90%E9%96%80_2025.jpg",
-  "highlights": ["Explore Nijo Castle (Kyoto)", "Local Culture & Scenery"],
+  "highlights": [
+    "National Treasure Ninomaru-goten Palace",
+    "Squeaking nightingale floors",
+    "Ninomaru Garden"
+  ],
   "weatherDependence": "moderate",
   "comfort": {
     "heatTolerance": 5,
@@ -99,10 +103,16 @@
         "url": "https://nijo-jocastle.city.kyoto.lg.jp/",
         "title": "Nijo Castle (Kyoto)",
         "accessedAt": "2026-08-13"
+      },
+      {
+        "type": "official",
+        "url": "https://nijo-jocastle.city.kyoto.lg.jp/guide/annai/?lang=en",
+        "title": "Nijo-jo Castle official visitor guide",
+        "accessedAt": "2026-12-08"
       }
     ],
-    "reviewedAt": "2026-08-03T00:00:00Z",
-    "checkedAt": "2026-08-03T00:00:00Z",
+    "reviewedAt": "2026-12-08T00:00:00Z",
+    "checkedAt": "2026-12-08T00:00:00Z",
     "freshness": "current",
     "fieldSources": {
       "comfort": [
@@ -132,7 +142,11 @@
     "en": {
       "name": "Nijo Castle (Kyoto)",
       "description": "Nijo Castle in Kyoto was the residence of Tokugawa Ieyasu, famous for its Ninomaru Palace featuring squeaking 'nightingale floors' designed to alert guards to intruders.",
-      "highlights": []
+      "highlights": [
+        "National Treasure Ninomaru-goten Palace",
+        "Squeaking nightingale floors",
+        "Ninomaru Garden"
+      ]
     },
     "ja": {
       "name": "二条城",
