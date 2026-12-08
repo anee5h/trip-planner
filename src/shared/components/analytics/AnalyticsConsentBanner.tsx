@@ -12,48 +12,47 @@ export default function AnalyticsConsentBanner() {
   const { t } = useTranslation();
   const location = useLocation();
   const [choice, setChoice] = useState(getAnalyticsConsentChoice);
-  const [dismissed, setDismissed] = useState(false);
 
   useEffect(() => subscribeToAnalyticsConsent(setChoice), []);
 
-  if (choice !== null || dismissed) return null;
+  if (choice !== null) return null;
 
-  const privacyTo = withLocalePrefix(
-    "/privacy",
-    isJaPath(location.pathname) ? "ja" : "en",
-  );
+  const locale = isJaPath(location.pathname) ? "ja" : "en";
+  const cookiesTo = withLocalePrefix("/cookies", locale);
+  const settingsTo = withLocalePrefix("/settings?section=data", locale);
 
   return (
     <aside
       aria-label={t("analyticsConsent.title")}
-      className="relative z-40 border-b border-slate-200 bg-white px-4 py-4 text-slate-900 shadow-sm dark:border-slate-700 dark:bg-slate-900 dark:text-white sm:px-6"
+      className="fixed bottom-[calc(var(--bottom-nav-offset)+12px)] inset-x-3 z-40 rounded-xl border border-slate-200 bg-white px-4 py-3 text-slate-900 shadow-lg dark:border-slate-700 dark:bg-slate-900 dark:text-white sm:inset-x-auto sm:bottom-4 sm:left-1/2 sm:w-[calc(100%-2rem)] sm:max-w-5xl sm:-translate-x-1/2"
       role="region"
     >
-      <div className="mx-auto flex max-w-6xl flex-col gap-3 pr-10 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
-        <div className="max-w-3xl">
-          <h2 className="text-sm font-semibold">
-            {t("analyticsConsent.title")}
-          </h2>
-          <p className="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
-            {t("analyticsConsent.description")}{" "}
-            <Link
-              className="font-medium underline underline-offset-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
-              to={privacyTo}
-            >
-              {t("analyticsConsent.privacyLink")}
-            </Link>
-          </p>
-        </div>
-        <div className="flex shrink-0 gap-2">
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
+        <p className="text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+          {t("analyticsConsent.description")}{" "}
+          <Link
+            className="font-medium text-slate-900 underline underline-offset-2 hover:text-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-white dark:hover:text-emerald-400"
+            to={cookiesTo}
+          >
+            {t("analyticsConsent.cookiePolicyLink")}
+          </Link>
+        </p>
+        <div className="flex shrink-0 flex-wrap items-center justify-end gap-2">
+          <Link
+            className="inline-flex min-h-11 items-center justify-center rounded-lg px-2.5 text-xs font-medium text-slate-600 underline-offset-2 hover:text-slate-900 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-300 dark:hover:text-white sm:min-h-9"
+            to={settingsTo}
+          >
+            {t("analyticsConsent.settingsLink")}
+          </Link>
           <button
-            className="min-h-11 min-w-24 rounded-xl border border-slate-300 px-4 text-sm font-semibold hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:border-slate-600 dark:hover:bg-slate-800"
+            className="min-h-11 rounded-lg border border-slate-300 bg-white px-3.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700 sm:min-h-9"
             onClick={() => setAnalyticsConsent("denied")}
             type="button"
           >
             {t("analyticsConsent.decline")}
           </button>
           <button
-            className="min-h-11 min-w-24 rounded-xl border border-slate-300 px-4 text-sm font-semibold hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:border-slate-600 dark:hover:bg-slate-800"
+            className="min-h-11 rounded-lg bg-emerald-700 px-3.5 text-xs font-semibold text-white hover:bg-emerald-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 sm:min-h-9"
             onClick={() => setAnalyticsConsent("granted")}
             type="button"
           >
@@ -61,14 +60,6 @@ export default function AnalyticsConsentBanner() {
           </button>
         </div>
       </div>
-      <button
-        aria-label={t("analyticsConsent.dismiss")}
-        className="absolute right-3 top-3 flex size-8 items-center justify-center rounded-full text-lg text-slate-600 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-300 dark:hover:bg-slate-800"
-        onClick={() => setDismissed(true)}
-        type="button"
-      >
-        <span aria-hidden="true">×</span>
-      </button>
     </aside>
   );
 }

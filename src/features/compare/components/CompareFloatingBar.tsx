@@ -1,8 +1,13 @@
+import { useEffect, useState } from "react";
 import { useTripStore } from "@/shared/hooks/useTripStore";
 import { Button } from "@/shared/components/ui/button";
 import { Scale, Trash2, ArrowRight } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { useLocation } from "react-router-dom";
+import {
+  getAnalyticsConsentChoice,
+  subscribeToAnalyticsConsent,
+} from "@/shared/services/analytics/AnalyticsConsent";
 
 interface CompareFloatingBarProps {
   onOpenModal: (trigger: HTMLButtonElement) => void;
@@ -14,6 +19,9 @@ export default function CompareFloatingBar({
   const { compareList, clearCompare } = useTripStore();
   const { t } = useTranslation();
   const { pathname } = useLocation();
+  const [consentChoice, setConsentChoice] = useState(getAnalyticsConsentChoice);
+
+  useEffect(() => subscribeToAnalyticsConsent(setConsentChoice), []);
 
   // Browsing surfaces only: Home, Explore/destinations, collections.
   // Selection state is kept; the bar reappears when returning.
@@ -24,11 +32,21 @@ export default function CompareFloatingBar({
 
   if (!isCompareSurface || compareList.length === 0) return null;
 
+  const consentBannerVisible = consentChoice === null;
+
   return (
     // KAI-419: sits on the shared --bottom-nav-offset (a gap above the
-    // floating nav on phones). No backdrop filter here: it is translated and
-    // animated, and the glass budget is two filtered layers (nav + header).
-    <div className="fixed bottom-[var(--bottom-nav-offset)] md:bottom-6 left-1/2 -translate-x-1/2 z-40 animate-in slide-in-from-bottom-5 duration-300">
+    // floating nav on phones). Shifts above the floating analytics consent bar
+    // while consent is unset (KAI-454) so the two floating bars never overlap.
+    // No backdrop filter here: it is translated and animated, and the glass
+    // budget is two filtered layers (nav + header).
+    <div
+      className={`fixed left-1/2 -translate-x-1/2 z-40 animate-in slide-in-from-bottom-5 duration-300 ${
+        consentBannerVisible
+          ? "bottom-[calc(var(--bottom-nav-offset)+10.5rem)] sm:bottom-24"
+          : "bottom-[var(--bottom-nav-offset)] md:bottom-6"
+      }`}
+    >
       <div className="bg-slate-900/95 dark:bg-slate-950/95 text-white border border-slate-700/60 rounded-full px-5 py-3 shadow-2xl flex items-center gap-4">
         <div className="flex items-center gap-2 font-extrabold text-xs tracking-wide">
           <div className="p-1.5 rounded-full bg-emerald-700 text-slate-950">

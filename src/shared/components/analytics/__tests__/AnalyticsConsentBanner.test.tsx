@@ -41,18 +41,45 @@ afterEach(async () => {
 });
 
 describe("AnalyticsConsentBanner", () => {
-  it("appears while unset and closes after either choice", () => {
+  it("renders a compact floating bottom bar while unset and closes after either choice", () => {
     const node = renderBanner();
-    expect(node.querySelector('[role="region"]')).not.toBeNull();
+    const region = node.querySelector<HTMLElement>('[role="region"]');
+    expect(region).not.toBeNull();
+    expect(region?.className).toContain("fixed");
+    expect(region?.className).toContain(
+      "bottom-[calc(var(--bottom-nav-offset)+12px)]",
+    );
+    expect(region?.className).toContain("inset-x-3");
+    expect(region?.className).toContain("sm:bottom-4");
+    expect(region?.className).toContain("sm:left-1/2");
+    expect(region?.className).toContain("sm:-translate-x-1/2");
+    expect(region?.className).toContain("sm:max-w-5xl");
+    expect(region?.className).toContain("z-40");
+
+    // No heading and no detached × dismiss button (KAI-454)
+    expect(node.querySelector("h2")).toBeNull();
+    expect(node.textContent).not.toContain("×");
+
+    expect(node.textContent).toContain(
+      "We use optional analytics cookies to understand traffic and improve Meguruto. You can accept, reject, or manage them anytime.",
+    );
+    expect(node.querySelector('a[href="/cookies"]')?.textContent).toBe(
+      "Cookie Policy",
+    );
+    expect(
+      node.querySelector('a[href="/settings?section=data"]')?.textContent,
+    ).toBe("Settings");
 
     const buttons = [...node.querySelectorAll("button")];
     const decline = buttons.find((button) => button.textContent === "Decline");
     const accept = buttons.find((button) => button.textContent === "Accept");
     expect(decline).not.toBeUndefined();
     expect(accept).not.toBeUndefined();
-    expect(decline?.className).toBe(accept?.className);
     expect(decline?.type).toBe("button");
     expect(accept?.type).toBe("button");
+    expect(decline?.className).toContain("min-h-11");
+    expect(accept?.className).toContain("min-h-11");
+    expect(accept?.className).toContain("bg-emerald-700");
 
     act(() => decline?.click());
     expect(window.localStorage.getItem(ANALYTICS_CONSENT_STORAGE_KEY)).toBe(
@@ -61,29 +88,34 @@ describe("AnalyticsConsentBanner", () => {
     expect(node.querySelector('[role="region"]')).toBeNull();
   });
 
-  it("has an accessible focusable dismiss control without recording a choice", () => {
+  it("records opt-in consent and closes on Accept", () => {
     const node = renderBanner();
-    const close = node.querySelector<HTMLButtonElement>(
-      'button[aria-label="Dismiss analytics notice"]',
+    const accept = [...node.querySelectorAll("button")].find(
+      (button) => button.textContent === "Accept",
     );
-    expect(close).not.toBeNull();
-    close?.focus();
-    expect(document.activeElement).toBe(close);
+    expect(accept).not.toBeUndefined();
 
-    act(() => close?.click());
+    act(() => accept?.click());
+    expect(window.localStorage.getItem(ANALYTICS_CONSENT_STORAGE_KEY)).toBe(
+      "granted",
+    );
     expect(node.querySelector('[role="region"]')).toBeNull();
-    expect(
-      window.localStorage.getItem(ANALYTICS_CONSENT_STORAGE_KEY),
-    ).toBeNull();
   });
 
-  it("renders Japanese copy on the Japanese route", async () => {
+  it("renders Japanese copy and /ja links on the Japanese route", async () => {
     await i18n.changeLanguage("ja");
     const node = renderBanner(["/ja/"]);
 
-    expect(node.textContent).toContain("Megurutoの改善にご協力ください");
+    expect(node.textContent).toContain(
+      "Meguruto の利用状況の把握と改善のため、任意の分析 Cookie を使用しています。許可・拒否・設定はいつでも変更できます。",
+    );
     expect(node.textContent).toContain("許可する");
     expect(node.textContent).toContain("許可しない");
-    expect(node.querySelector('a[href="/ja/privacy"]')).not.toBeNull();
+    expect(node.querySelector('a[href="/ja/cookies"]')?.textContent).toBe(
+      "Cookie ポリシー",
+    );
+    expect(
+      node.querySelector('a[href="/ja/settings?section=data"]')?.textContent,
+    ).toBe("設定");
   });
 });

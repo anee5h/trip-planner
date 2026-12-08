@@ -318,9 +318,15 @@ describe("DestinationCard responsive content", () => {
     expect(budgetText).not.toContain("Approx");
   });
 
-  it("places duration on the first desktop row and budget across the second", () => {
+  it("stacks travel time, visit duration, and budget onto separate full-width desktop rows", () => {
     render();
 
+    const travel = host.querySelector(
+      '[data-testid="destination-card-travel-time"]',
+    );
+    const travelLabel = host.querySelector(
+      '[data-testid="destination-card-travel-label"]',
+    );
     const duration = host.querySelector(
       '[data-testid="destination-card-visit-duration"]',
     );
@@ -331,9 +337,55 @@ describe("DestinationCard responsive content", () => {
     );
 
     expect(grid).not.toBeNull();
+    expect(gridChildren.indexOf(travel!)).toBe(0);
     expect(gridChildren.indexOf(duration!)).toBe(1);
     expect(gridChildren.indexOf(budget!)).toBe(2);
+    expect(travel?.className).toContain("md:col-span-2");
+    expect(travel?.className).toContain("flex-wrap");
+    expect(travel?.className).toContain("whitespace-normal");
+    expect(travel?.className).not.toContain("md:whitespace-nowrap");
+    expect(travelLabel?.className).toContain("break-words");
+    expect(travelLabel?.className).not.toContain("truncate");
+    expect(duration?.className).toContain("md:col-span-2");
     expect(budget?.className).toContain("col-span-2");
+  });
+
+  it("never truncates long travel-time ranges or uncertainty copy on desktop cards", () => {
+    const estimate = {
+      mode: "train" as const,
+      timeRange: [114, 152] as [number, number],
+      source: "verified_ground_route" as const,
+      evidence: "verified" as const,
+    };
+
+    act(() =>
+      root.render(
+        <MemoryRouter>
+          <DestinationCard
+            destination={destination}
+            duration="2d1n"
+            overnightSummary={{
+              placeCount: 4,
+              capacityMinutes: 720,
+              travelEstimate: estimate,
+            }}
+          />
+        </MemoryRouter>,
+      ),
+    );
+
+    const travelRow = host.querySelector(
+      '[data-testid="destination-card-travel-time"]',
+    );
+    const travelLabel = host.querySelector(
+      '[data-testid="destination-card-travel-label"]',
+    );
+    expect(travelRow?.textContent).toContain("1h 54m – 2h 32m");
+    expect(travelRow?.className).toContain("md:col-span-2");
+    expect(travelRow?.className).not.toContain("md:flex-nowrap");
+    expect(travelLabel?.className).toContain("break-words");
+    expect(travelLabel?.className).not.toContain("md:truncate");
+    expect(travelLabel?.className.split(/\s+/)).not.toContain("truncate");
   });
 
   it("keeps unknown travel visibly unavailable instead of filling from legacy options", () => {

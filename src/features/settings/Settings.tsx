@@ -316,415 +316,425 @@ export default function Settings() {
 
         {/* Main Panel */}
         <div className="lg:col-span-9 w-full">
-          <form
-            onSubmit={handleSave}
-            className="space-y-5 rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900 sm:p-6"
-          >
-            {saveSuccess && (
-              <div className="p-3.5 rounded-2xl bg-emerald-50 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 text-xs font-bold flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4" />
-                {t("ui.settingsSaved")}
-              </div>
-            )}
-
-            {/* ── Account ── */}
-            {activeSection === "account" && (
-              <div className="space-y-5">
-                <div>
-                  <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-                    {t("ui.account")}
-                  </h3>
-                  <p className="text-xs text-slate-500 dark:text-slate-300">
-                    {t("ui.accountDescription")}
-                  </p>
+          {activeSection !== "data" && (
+            <form
+              onSubmit={handleSave}
+              className="space-y-5 rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900 sm:p-6"
+            >
+              {saveSuccess && (
+                <div className="p-3.5 rounded-2xl bg-emerald-50 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 text-xs font-bold flex items-center gap-2">
+                  <CheckCircle2 className="w-4 h-4" />
+                  {t("ui.settingsSaved")}
                 </div>
+              )}
 
-                {lineLoginEnabled && <LineConnection />}
-                <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300">
-                  {t("settings.fullName")}
-                  <input
-                    value={fullName}
-                    onChange={(e) =>
-                      handleFieldChange(setFullName, e.target.value)
-                    }
-                    placeholder={t("settings.fullNamePlaceholder")}
-                    className="mt-2 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2.5 text-base sm:text-sm text-slate-800 dark:text-white"
-                  />
-                </label>
-                <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300">
-                  {t("settings.username")}
-                  <input
-                    value={username}
-                    onChange={(e) =>
-                      handleFieldChange(setUsername, e.target.value)
-                    }
-                    placeholder={t("settings.usernamePlaceholder")}
-                    className="mt-2 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2.5 text-base sm:text-sm text-slate-800 dark:text-white"
-                  />
-                </label>
-                <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300">
-                  {t("ui.chooseCity")}
-                  <SearchableDestinationPicker
-                    value={homeCityId}
-                    onSelect={(d) => {
-                      handleFieldChange(setHomeCityId, d.id);
-                    }}
-                    placeholder={t("ui.chooseCity")}
-                    locale={locale}
-                    destinations={cityHubs}
-                    savedDestinations={[]}
-                    recentDestinations={[]}
-                    className="mt-2"
-                  />
-                  <p className="text-[11px] text-slate-500 dark:text-slate-300 mt-1">
-                    {t("settings.homeCityHelp")}
-                  </p>
-                </label>
-
-                {/* Base location — flattened, no nested card */}
-                <div className="border-t border-slate-100 dark:border-slate-800 pt-4">
-                  <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-2">
-                    {t("ui.baseLocation")}
-                  </label>
-                  <p className="text-[11px] text-slate-500 dark:text-slate-300 mb-2">
-                    {t("settings.baseLocationHelp")}
-                  </p>
-                  <StationInput embedded={true} allowCurrentLocation={false} />
-                </div>
-              </div>
-            )}
-
-            {/* ── Travel Preferences ── */}
-            {activeSection === "travel" && (
-              <div className="space-y-6">
-                <div>
-                  <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-                    {t("ui.travelPreferences")}
-                  </h3>
-                  <p className="text-xs text-slate-500 dark:text-slate-300">
-                    {t("settings.travelDescription")}
-                  </p>
-                </div>
-
+              {/* ── Account ── */}
+              {activeSection === "account" && (
                 <div className="space-y-5">
-                  {/* Budget */}
                   <div>
-                    <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-2">
-                      {t("home.budget")}
-                    </label>
-                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-1.5">
-                      {BUDGET_PRESETS.map((b) => (
-                        <button
-                          key={b.id}
-                          type="button"
-                          onClick={() => handleFieldChange(setBudget, b.id)}
-                          className={`${btnBase} text-center ${
-                            budget === b.id
-                              ? "bg-emerald-700 text-white border-emerald-700"
-                              : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
-                          }`}
-                        >
-                          {t(b.key)}
-                        </button>
-                      ))}
-                    </div>
+                    <h3 className="text-lg font-bold text-slate-900 dark:text-white">
+                      {t("ui.account")}
+                    </h3>
+                    <p className="text-xs text-slate-500 dark:text-slate-300">
+                      {t("ui.accountDescription")}
+                    </p>
                   </div>
 
-                  {/* Primary transport */}
-                  <div>
-                    <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-2">
-                      {t("settings.primaryTransport")}
-                    </label>
-                    <div className="grid grid-cols-3 gap-1.5">
-                      {[
-                        {
-                          id: "none",
-                          label: t("home.transportOptions.public"),
-                        },
-                        {
-                          id: "rental",
-                          label: t("home.transportOptions.rentalCar"),
-                        },
-                        {
-                          id: "my_car",
-                          label: t("home.transportOptions.myCar"),
-                        },
-                      ].map((m) => (
-                        <button
-                          key={m.id}
-                          type="button"
-                          onClick={() =>
-                            handleFieldChange(setCarMode, m.id as CarMode)
-                          }
-                          className={`${btnBase} text-center ${
-                            carMode === m.id
-                              ? "bg-emerald-700 text-white border-emerald-700"
-                              : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
-                          }`}
-                        >
-                          {m.label}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-
-                  {/* Public transport modes */}
-                  <div>
-                    <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-2">
-                      {t("settings.publicTransportModes")}
-                    </label>
-                    <div className="grid grid-cols-3 sm:grid-cols-5 gap-1.5">
-                      {ALL_MODES.map((tm) => (
-                        <button
-                          key={tm.id}
-                          type="button"
-                          onClick={() => togglePublicMode(tm.id)}
-                          className={`${btnBase} text-center ${
-                            publicModes.includes(tm.id)
-                              ? "bg-emerald-700 text-white border-emerald-700"
-                              : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
-                          }`}
-                        >
-                          {t(tm.key)}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-
-                  {/* Party size */}
-                  <div>
-                    <label
-                      htmlFor="settings-party-size"
-                      className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-1.5"
-                    >
-                      {t("home.party")}:{" "}
-                      {t("home.people_other", { count: partySize })}
-                    </label>
+                  {lineLoginEnabled && <LineConnection />}
+                  <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300">
+                    {t("settings.fullName")}
                     <input
-                      id="settings-party-size"
-                      type="range"
-                      min={1}
-                      max={10}
-                      value={partySize}
+                      value={fullName}
                       onChange={(e) =>
-                        handleFieldChange(
-                          setPartySize,
-                          parseInt(e.target.value),
-                        )
+                        handleFieldChange(setFullName, e.target.value)
                       }
-                      className="w-full accent-emerald-500"
+                      placeholder={t("settings.fullNamePlaceholder")}
+                      className="mt-2 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2.5 text-base sm:text-sm text-slate-800 dark:text-white"
+                    />
+                  </label>
+                  <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300">
+                    {t("settings.username")}
+                    <input
+                      value={username}
+                      onChange={(e) =>
+                        handleFieldChange(setUsername, e.target.value)
+                      }
+                      placeholder={t("settings.usernamePlaceholder")}
+                      className="mt-2 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2.5 text-base sm:text-sm text-slate-800 dark:text-white"
+                    />
+                  </label>
+                  <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300">
+                    {t("ui.chooseCity")}
+                    <SearchableDestinationPicker
+                      value={homeCityId}
+                      onSelect={(d) => {
+                        handleFieldChange(setHomeCityId, d.id);
+                      }}
+                      placeholder={t("ui.chooseCity")}
+                      locale={locale}
+                      destinations={cityHubs}
+                      savedDestinations={[]}
+                      recentDestinations={[]}
+                      className="mt-2"
+                    />
+                    <p className="text-[11px] text-slate-500 dark:text-slate-300 mt-1">
+                      {t("settings.homeCityHelp")}
+                    </p>
+                  </label>
+
+                  {/* Base location — flattened, no nested card */}
+                  <div className="border-t border-slate-100 dark:border-slate-800 pt-4">
+                    <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-2">
+                      {t("ui.baseLocation")}
+                    </label>
+                    <p className="text-[11px] text-slate-500 dark:text-slate-300 mb-2">
+                      {t("settings.baseLocationHelp")}
+                    </p>
+                    <StationInput
+                      embedded={true}
+                      allowCurrentLocation={false}
                     />
                   </div>
+                </div>
+              )}
 
-                  {/* Personalization */}
-                  <div className="border-t border-slate-200 dark:border-slate-800 pt-4 space-y-4">
-                    <h4 className="text-sm font-extrabold text-slate-900 dark:text-white">
-                      {t("recommendation.personalization.title")}
-                    </h4>
+              {/* ── Travel Preferences ── */}
+              {activeSection === "travel" && (
+                <div className="space-y-6">
+                  <div>
+                    <h3 className="text-lg font-bold text-slate-900 dark:text-white">
+                      {t("ui.travelPreferences")}
+                    </h3>
+                    <p className="text-xs text-slate-500 dark:text-slate-300">
+                      {t("settings.travelDescription")}
+                    </p>
+                  </div>
 
-                    <div className="flex items-center justify-between p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-800">
-                      <div>
-                        <div className="text-xs font-bold text-slate-900 dark:text-white">
-                          {t("recommendation.personalization.enableLabel")}
-                        </div>
-                        <div className="text-[11px] text-slate-500 dark:text-slate-300">
-                          {t("recommendation.personalization.enableHelp")}
-                        </div>
-                      </div>
-                      <input
-                        type="checkbox"
-                        aria-label={t(
-                          "recommendation.personalization.enableLabel",
-                        )}
-                        checked={personalizationService.getSettings().enabled}
-                        onChange={(e) => {
-                          personalizationService.updateSettings({
-                            enabled: e.target.checked,
-                          });
-                        }}
-                        className="w-4 h-4 accent-emerald-600 rounded cursor-pointer"
-                      />
-                    </div>
-
+                  <div className="space-y-5">
+                    {/* Budget */}
                     <div>
                       <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-2">
-                        {t("recommendation.personalization.noveltyLabel")}
+                        {t("home.budget")}
                       </label>
-                      <div className="grid grid-cols-3 gap-1.5">
-                        {[
-                          {
-                            id: "BALANCED",
-                            label: t(
-                              "recommendation.personalization.noveltyBalanced",
-                            ),
-                          },
-                          {
-                            id: "NOVEL",
-                            label: t(
-                              "recommendation.personalization.noveltyNovel",
-                            ),
-                          },
-                          {
-                            id: "FAMILIAR",
-                            label: t(
-                              "recommendation.personalization.noveltyFamiliar",
-                            ),
-                          },
-                        ].map((nov) => (
+                      <div className="grid grid-cols-2 sm:grid-cols-4 gap-1.5">
+                        {BUDGET_PRESETS.map((b) => (
                           <button
-                            key={nov.id}
+                            key={b.id}
                             type="button"
-                            onClick={() => {
-                              personalizationService.updateSettings({
-                                novelty: nov.id as any,
-                              });
-                            }}
+                            onClick={() => handleFieldChange(setBudget, b.id)}
                             className={`${btnBase} text-center ${
-                              personalizationService.getSettings().novelty ===
-                              nov.id
+                              budget === b.id
                                 ? "bg-emerald-700 text-white border-emerald-700"
                                 : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
                             }`}
                           >
-                            {nov.label}
+                            {t(b.key)}
                           </button>
                         ))}
                       </div>
                     </div>
 
-                    <div className="pt-2">
-                      <Button
-                        type="button"
-                        variant="outline"
-                        onClick={() => {
-                          if (
-                            window.confirm(
-                              t("recommendation.personalization.resetConfirm"),
-                            )
-                          ) {
-                            personalizationService.resetSettings();
-                            toast.success(
-                              t("recommendation.personalization.resetAction"),
-                            );
-                          }
-                        }}
-                        className="text-xs text-rose-600 dark:text-rose-400 border-rose-200 dark:border-rose-900 hover:bg-rose-50 dark:hover:bg-rose-950/30 font-bold"
+                    {/* Primary transport */}
+                    <div>
+                      <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-2">
+                        {t("settings.primaryTransport")}
+                      </label>
+                      <div className="grid grid-cols-3 gap-1.5">
+                        {[
+                          {
+                            id: "none",
+                            label: t("home.transportOptions.public"),
+                          },
+                          {
+                            id: "rental",
+                            label: t("home.transportOptions.rentalCar"),
+                          },
+                          {
+                            id: "my_car",
+                            label: t("home.transportOptions.myCar"),
+                          },
+                        ].map((m) => (
+                          <button
+                            key={m.id}
+                            type="button"
+                            onClick={() =>
+                              handleFieldChange(setCarMode, m.id as CarMode)
+                            }
+                            className={`${btnBase} text-center ${
+                              carMode === m.id
+                                ? "bg-emerald-700 text-white border-emerald-700"
+                                : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
+                            }`}
+                          >
+                            {m.label}
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+
+                    {/* Public transport modes */}
+                    <div>
+                      <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-2">
+                        {t("settings.publicTransportModes")}
+                      </label>
+                      <div className="grid grid-cols-3 sm:grid-cols-5 gap-1.5">
+                        {ALL_MODES.map((tm) => (
+                          <button
+                            key={tm.id}
+                            type="button"
+                            onClick={() => togglePublicMode(tm.id)}
+                            className={`${btnBase} text-center ${
+                              publicModes.includes(tm.id)
+                                ? "bg-emerald-700 text-white border-emerald-700"
+                                : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
+                            }`}
+                          >
+                            {t(tm.key)}
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+
+                    {/* Party size */}
+                    <div>
+                      <label
+                        htmlFor="settings-party-size"
+                        className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-1.5"
                       >
-                        {t("recommendation.personalization.resetAction")}
-                      </Button>
+                        {t("home.party")}:{" "}
+                        {t("home.people_other", { count: partySize })}
+                      </label>
+                      <input
+                        id="settings-party-size"
+                        type="range"
+                        min={1}
+                        max={10}
+                        value={partySize}
+                        onChange={(e) =>
+                          handleFieldChange(
+                            setPartySize,
+                            parseInt(e.target.value),
+                          )
+                        }
+                        className="w-full accent-emerald-500"
+                      />
+                    </div>
+
+                    {/* Personalization */}
+                    <div className="border-t border-slate-200 dark:border-slate-800 pt-4 space-y-4">
+                      <h4 className="text-sm font-extrabold text-slate-900 dark:text-white">
+                        {t("recommendation.personalization.title")}
+                      </h4>
+
+                      <div className="flex items-center justify-between p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-800">
+                        <div>
+                          <div className="text-xs font-bold text-slate-900 dark:text-white">
+                            {t("recommendation.personalization.enableLabel")}
+                          </div>
+                          <div className="text-[11px] text-slate-500 dark:text-slate-300">
+                            {t("recommendation.personalization.enableHelp")}
+                          </div>
+                        </div>
+                        <input
+                          type="checkbox"
+                          aria-label={t(
+                            "recommendation.personalization.enableLabel",
+                          )}
+                          checked={personalizationService.getSettings().enabled}
+                          onChange={(e) => {
+                            personalizationService.updateSettings({
+                              enabled: e.target.checked,
+                            });
+                          }}
+                          className="w-4 h-4 accent-emerald-600 rounded cursor-pointer"
+                        />
+                      </div>
+
+                      <div>
+                        <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-2">
+                          {t("recommendation.personalization.noveltyLabel")}
+                        </label>
+                        <div className="grid grid-cols-3 gap-1.5">
+                          {[
+                            {
+                              id: "BALANCED",
+                              label: t(
+                                "recommendation.personalization.noveltyBalanced",
+                              ),
+                            },
+                            {
+                              id: "NOVEL",
+                              label: t(
+                                "recommendation.personalization.noveltyNovel",
+                              ),
+                            },
+                            {
+                              id: "FAMILIAR",
+                              label: t(
+                                "recommendation.personalization.noveltyFamiliar",
+                              ),
+                            },
+                          ].map((nov) => (
+                            <button
+                              key={nov.id}
+                              type="button"
+                              onClick={() => {
+                                personalizationService.updateSettings({
+                                  novelty: nov.id as any,
+                                });
+                              }}
+                              className={`${btnBase} text-center ${
+                                personalizationService.getSettings().novelty ===
+                                nov.id
+                                  ? "bg-emerald-700 text-white border-emerald-700"
+                                  : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
+                              }`}
+                            >
+                              {nov.label}
+                            </button>
+                          ))}
+                        </div>
+                      </div>
+
+                      <div className="pt-2">
+                        <Button
+                          type="button"
+                          variant="outline"
+                          onClick={() => {
+                            if (
+                              window.confirm(
+                                t(
+                                  "recommendation.personalization.resetConfirm",
+                                ),
+                              )
+                            ) {
+                              personalizationService.resetSettings();
+                              toast.success(
+                                t("recommendation.personalization.resetAction"),
+                              );
+                            }
+                          }}
+                          className="text-xs text-rose-600 dark:text-rose-400 border-rose-200 dark:border-rose-900 hover:bg-rose-50 dark:hover:bg-rose-950/30 font-bold"
+                        >
+                          {t("recommendation.personalization.resetAction")}
+                        </Button>
+                      </div>
                     </div>
                   </div>
                 </div>
-              </div>
-            )}
+              )}
 
-            {/* ── Appearance & Language ── */}
-            {activeSection === "appearance" && (
-              <div className="space-y-6">
-                <div>
-                  <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-                    {t("ui.appearance")}
-                  </h3>
-                  <p className="text-xs text-slate-500 dark:text-slate-300">
-                    {t("settings.appearanceHelp")}
-                  </p>
-                </div>
+              {/* ── Appearance & Language ── */}
+              {activeSection === "appearance" && (
+                <div className="space-y-6">
+                  <div>
+                    <h3 className="text-lg font-bold text-slate-900 dark:text-white">
+                      {t("ui.appearance")}
+                    </h3>
+                    <p className="text-xs text-slate-500 dark:text-slate-300">
+                      {t("settings.appearanceHelp")}
+                    </p>
+                  </div>
 
-                <div>
-                  <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-2">
-                    {t("settings.theme")}
-                  </label>
-                  <div className="grid grid-cols-3 gap-2">
-                    {[
-                      { id: "system", label: t("settings.themeSystem") },
-                      { id: "light", label: t("settings.themeLight") },
-                      { id: "dark", label: t("settings.themeDark") },
-                    ].map((opt) => (
-                      <button
-                        key={opt.id}
-                        type="button"
-                        onClick={() => setTheme(opt.id as any)}
-                        className={`${btnBase} text-center ${
-                          theme === opt.id
-                            ? "bg-emerald-700 text-white border-emerald-700 shadow-sm"
-                            : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
-                        }`}
-                      >
-                        {opt.label}
-                      </button>
-                    ))}
+                  <div>
+                    <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-2">
+                      {t("settings.theme")}
+                    </label>
+                    <div className="grid grid-cols-3 gap-2">
+                      {[
+                        { id: "system", label: t("settings.themeSystem") },
+                        { id: "light", label: t("settings.themeLight") },
+                        { id: "dark", label: t("settings.themeDark") },
+                      ].map((opt) => (
+                        <button
+                          key={opt.id}
+                          type="button"
+                          onClick={() => setTheme(opt.id as any)}
+                          className={`${btnBase} text-center ${
+                            theme === opt.id
+                              ? "bg-emerald-700 text-white border-emerald-700 shadow-sm"
+                              : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
+                          }`}
+                        >
+                          {opt.label}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div>
+                    <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-2">
+                      {t("ui.defaultLanguage")}
+                    </label>
+                    <div className="grid grid-cols-2 gap-2">
+                      {[
+                        { id: "en", label: t("settings.languageEn") },
+                        { id: "ja", label: t("settings.languageJa") },
+                      ].map((opt) => (
+                        <button
+                          key={opt.id}
+                          type="button"
+                          onClick={async () => {
+                            const next = opt.id as "en" | "ja";
+                            setDefaultLocale(next);
+                            setLocale(next);
+                            await updateUserProfile({
+                              default_locale: next,
+                            });
+                            toast.success(
+                              next === "ja"
+                                ? t("settings.languageChangedJa")
+                                : t("settings.languageChangedEn"),
+                            );
+                          }}
+                          className={`${btnBase} text-center ${
+                            defaultLocale === opt.id
+                              ? "bg-emerald-700 text-white border-emerald-700"
+                              : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
+                          }`}
+                        >
+                          {opt.label}
+                        </button>
+                      ))}
+                    </div>
                   </div>
                 </div>
+              )}
 
-                <div>
-                  <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-2">
-                    {t("ui.defaultLanguage")}
-                  </label>
-                  <div className="grid grid-cols-2 gap-2">
-                    {[
-                      { id: "en", label: t("settings.languageEn") },
-                      { id: "ja", label: t("settings.languageJa") },
-                    ].map((opt) => (
-                      <button
-                        key={opt.id}
-                        type="button"
-                        onClick={async () => {
-                          const next = opt.id as "en" | "ja";
-                          setDefaultLocale(next);
-                          setLocale(next);
-                          await updateUserProfile({
-                            default_locale: next,
-                          });
-                          toast.success(
-                            next === "ja"
-                              ? t("settings.languageChangedJa")
-                              : t("settings.languageChangedEn"),
-                          );
-                        }}
-                        className={`${btnBase} text-center ${
-                          defaultLocale === opt.id
-                            ? "bg-emerald-700 text-white border-emerald-700"
-                            : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
-                        }`}
-                      >
-                        {opt.label}
-                      </button>
-                    ))}
-                  </div>
+              {/* Save — hidden for appearance (immediate) */}
+              {activeSection !== "appearance" && (
+                <div className="border-t border-slate-100 dark:border-slate-800 pt-4 flex justify-end">
+                  <Button
+                    type="submit"
+                    disabled={loading || !isDirty}
+                    className="bg-emerald-700 hover:bg-emerald-800 text-white rounded-xl text-xs font-bold shadow-md flex items-center gap-1.5 disabled:opacity-50 disabled:cursor-not-allowed"
+                  >
+                    {loading && (
+                      <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                    )}
+                    {t("ui.save")}
+                  </Button>
                 </div>
-              </div>
-            )}
-
-            {/* Save — hidden for appearance (immediate) and data (outside form) */}
-            {activeSection !== "data" && activeSection !== "appearance" && (
-              <div className="border-t border-slate-100 dark:border-slate-800 pt-4 flex justify-end">
-                <Button
-                  type="submit"
-                  disabled={loading || !isDirty}
-                  className="bg-emerald-700 hover:bg-emerald-800 text-white rounded-xl text-xs font-bold shadow-md flex items-center gap-1.5 disabled:opacity-50 disabled:cursor-not-allowed"
-                >
-                  {loading && <Loader2 className="w-3.5 h-3.5 animate-spin" />}
-                  {t("ui.save")}
-                </Button>
-              </div>
-            )}
-          </form>
+              )}
+            </form>
+          )}
 
           {/* ── Data (rendered outside settings <form> so Enter inside deletion
                confirmation never submits unrelated travel/account settings) ── */}
           {activeSection === "data" && (
-            <div className="space-y-6">
-              <div>
-                <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-                  {t("ui.dataExport")}
-                </h3>
-                <p className="text-xs text-slate-500 dark:text-slate-300">
-                  {t("settings.dataHelp")}
-                </p>
-              </div>
-
+            <div
+              data-testid="settings-data-card"
+              className="space-y-6 rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900 sm:p-6"
+            >
               <div className="space-y-3">
-                <AnalyticsConsentSetting />
+                <div>
+                  <h3 className="text-lg font-bold text-slate-900 dark:text-white">
+                    {t("ui.dataExport")}
+                  </h3>
+                  <p className="text-xs text-slate-500 dark:text-slate-300">
+                    {t("settings.dataHelp")}
+                  </p>
+                </div>
                 <p className="text-xs text-slate-500 dark:text-slate-300">
                   {t("settings.dataDescription")}
                 </p>
@@ -737,6 +747,16 @@ export default function Settings() {
                   <Download className="w-3.5 h-3.5" />{" "}
                   {t("settings.exportButton")}
                 </Button>
+              </div>
+
+              <div
+                data-testid="settings-privacy-analytics"
+                className="space-y-3 border-t border-slate-200 pt-6 dark:border-slate-800"
+              >
+                <h4 className="text-sm font-extrabold text-slate-900 dark:text-white">
+                  {t("settings.privacyAnalyticsTitle")}
+                </h4>
+                <AnalyticsConsentSetting />
               </div>
 
               <AccountDeletionSection
