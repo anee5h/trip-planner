@@ -208,5 +208,21 @@ describe("DestinationCard — Japanese Localization", () => {
     expect(text).toContain("電車");
     expect(text).not.toContain("交通情報なし");
     expect(text).not.toContain("destination.tripAreas.travelBy");
+
+    const travelRow = host.querySelector(
+      '[data-testid="destination-card-travel-time"]',
+    );
+    const travelLabel = host.querySelector(
+      '[data-testid="destination-card-travel-label"]',
+    );
+    const durationRow = host.querySelector(
+      '[data-testid="destination-card-visit-duration"]',
+    );
+    expect(travelRow?.className).toContain("md:col-span-2");
+    expect(travelRow?.className).toContain("flex-wrap");
+    expect(travelRow?.className).toContain("whitespace-normal");
+    expect(travelLabel?.className).toContain("break-words");
+    expect(travelLabel?.className).not.toContain("truncate");
+    expect(durationRow?.className).toContain("md:col-span-2");
   });
 });

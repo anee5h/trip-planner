@@ -832,6 +832,21 @@ describe("HomeMatchCard — canonical journey scope", () => {
       host.querySelector('[data-testid="new-year-closure-notice"]'),
     ).toBeNull();
 
+    await act(async () => {
+      root.render(
+        <HomeMatchCard
+          destination={museum}
+          rank={1}
+          travelDate="2026-12-27"
+          duration="2d1n"
+        />,
+      );
+    });
+    expect(
+      host.querySelector('[data-testid="new-year-closure-notice"]'),
+    ).not.toBeNull();
+    expect(host.textContent).toContain("destination.newYearClosure.possible");
+
     act(() => root.unmount());
     host.remove();
   });

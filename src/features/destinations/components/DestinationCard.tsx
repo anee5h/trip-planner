@@ -82,6 +82,9 @@ import {
   isOvernightDuration,
   type TripDuration,
 } from "@/shared/types/tripDuration";
+import { deriveTripDates } from "@/shared/services/recommendation/TravelConditions";
+import { formatDateISO } from "@/shared/utils/travelDate";
+import { NewYearClosureNotice } from "@/shared/components/travel/NewYearClosureNotice";
 import { photoSubject } from "@/shared/utils/photoCredit";
 
 // Opened only on click: keep them (and what they import) out of the card chunk.
@@ -307,13 +310,17 @@ function DestinationCard({
   };
 
   const hasTicketOptions = Boolean(destination.admission?.priceOptions?.length);
+  const explicitTravelDate = ferryTemporal?.travelDate
+    ? formatDateISO(ferryTemporal.travelDate)
+    : undefined;
+  const explicitTravelEndDate =
+    explicitTravelDate && duration && isOvernightDuration(duration)
+      ? deriveTripDates(explicitTravelDate, duration).endDate
+      : undefined;
   const linkState = useMemo(() => {
     const hasTransport = carMode !== undefined || publicModes !== undefined;
     const travelDate =
-      (hasTicketOptions ? visitDate : undefined) ??
-      (ferryTemporal?.travelDate
-        ? ferryTemporal.travelDate.toISOString().slice(0, 10)
-        : undefined);
+      (hasTicketOptions ? visitDate : undefined) ?? explicitTravelDate;
     const linkedChildCount = hasTicketOptions ? childCount : undefined;
     if (
       !hasTransport &&
@@ -339,7 +346,7 @@ function DestinationCard({
     publicModes,
     partySize,
     duration,
-    ferryTemporal,
+    explicitTravelDate,
     visitDate,
     childCount,
   ]);
@@ -776,6 +783,15 @@ function DestinationCard({
                     {conditionLabel}
                   </p>
                 )}
+                {!virtualGroup && !wardGroup && explicitTravelDate && (
+                  <NewYearClosureNotice
+                    destination={destination}
+                    tripDate={explicitTravelDate}
+                    tripEndDate={explicitTravelEndDate}
+                    locale={locale}
+                    className="mb-1.5"
+                  />
+                )}
                 {journeyScope === "local_access" && (
                   <p
                     data-testid="journey-scope"
@@ -855,9 +871,9 @@ function DestinationCard({
                     return (
                       <div
                         data-testid="destination-card-travel-time"
-                        className={`flex min-w-0 gap-1 ${isSavedVariant ? "items-start whitespace-normal text-[11px]" : "items-start whitespace-normal md:flex-nowrap md:items-center md:whitespace-nowrap"}`}
+                        className={`flex min-w-0 flex-wrap items-start gap-x-1 gap-y-0.5 whitespace-normal ${isSavedVariant ? "text-[11px]" : ""} ${compact ? "" : "md:col-span-2"}`}
                       >
-                        <Icon className="mr-0 size-3.5 shrink-0 text-slate-500 md:size-4" />
+                        <Icon className="mr-0 mt-0.5 size-3.5 shrink-0 text-slate-500 md:size-4" />
                         {scopeLabel && !isSameAnchor && (
                           <span
                             data-testid="destination-card-journey-scope"
@@ -869,11 +885,7 @@ function DestinationCard({
                         <span
                           data-testid="destination-card-travel-label"
                           title={formattedTime || cardCopy.travelUnavailable}
-                          className={
-                            isSavedVariant
-                              ? "min-w-0 break-words"
-                              : "min-w-0 break-words md:truncate"
-                          }
+                          className="min-w-0 break-words"
                         >
                           {formattedTime || cardCopy.travelUnavailable}
                           {formattedTime && !isSameAnchor && isDriving
@@ -893,10 +905,10 @@ function DestinationCard({
                   })()}
                   <div
                     data-testid="destination-card-visit-duration"
-                    className="hidden min-w-0 items-center whitespace-nowrap md:flex"
+                    className={`hidden min-w-0 items-center whitespace-normal md:flex ${compact ? "" : "md:col-span-2"}`}
                   >
                     <Timer className="mr-1.5 size-3.5 shrink-0 text-slate-500 md:size-4" />
-                    <span className="truncate">
+                    <span className="min-w-0 break-words">
                       {durationEst
                         ? formatTripDurationLabel(durationEst, locale)
                         : hasValidVisitHours
