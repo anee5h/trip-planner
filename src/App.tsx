@@ -95,7 +95,7 @@ import { LocaleProvider, useLocale } from "./shared/context/LocaleContext";
 import { TripStoreProvider } from "./shared/hooks/useTripStore";
 import { AuthModalProvider } from "./shared/context/AuthModalContext";
 import { TripContextProvider } from "./shared/context/TripContext";
-import { OnboardingFlow } from "./shared/components/auth/OnboardingFlow";
+import { PreferencesPromptBanner } from "./shared/components/auth/PreferencesPromptBanner";
 import PasswordRecoveryPage from "./shared/components/auth/PasswordRecoveryPage";
 import { PendingPersistenceResume } from "./shared/components/auth/PendingPersistenceResume";
 import { isPasswordRecoveryRoute } from "./shared/services/auth/passwordRecovery";
@@ -177,6 +177,7 @@ function StandardShell() {
           >
             <Navbar />
             <AnalyticsConsentBanner />
+            <PreferencesPromptBanner />
             <main ref={mainContentRef} tabIndex={-1} className="flex-grow">
               <AppRoutes />
             </main>
@@ -197,7 +198,6 @@ function StandardShell() {
           </div>
           <Toaster position="bottom-right" />
         </AuthModalProvider>
-        <OnboardingFlow />
       </TripContextProvider>
     </>
   );

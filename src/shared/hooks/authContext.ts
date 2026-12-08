@@ -26,6 +26,7 @@ export interface UserProfileUpdateData {
   units?: string;
   emailNotifications?: boolean;
   preferences?: UserPreferencesPayload;
+  preferences_prompt_dismissed?: boolean;
   [key: string]: unknown;
 }
 

@@ -100,7 +100,7 @@ describe("KAI-95: Mobile viewport zoom prevention & modal typography", () => {
     );
   });
 
-  it("AuthModal and OnboardingFlow use zoom-safe font sizes", () => {
+  it("AuthModal uses zoom-safe font sizes", () => {
     const authPath = path.resolve(
       process.cwd(),
       "src/shared/components/auth/AuthModal.tsx",
@@ -111,15 +111,6 @@ describe("KAI-95: Mobile viewport zoom prevention & modal typography", () => {
     );
     expect(authContent).toMatch(
       /type=\{showPassword[\s\S]*?className="[^"]*text-base\s+sm:text-sm/,
-    );
-
-    const onboardingPath = path.resolve(
-      process.cwd(),
-      "src/shared/components/auth/OnboardingFlow.tsx",
-    );
-    const onboardingContent = readFileSync(onboardingPath, "utf-8");
-    expect(onboardingContent).toMatch(
-      /placeholder=\{t\("settings\.fullNamePlaceholder"\)\}[\s\S]*?className="[^"]*text-base\s+sm:text-sm/,
     );
   });
 
