@@ -214,14 +214,37 @@ export async function getWeatherForDate(
       throw new Error("Invalid Open-Meteo response");
     }
 
-    const fetchedForecast: WeatherForecast[] = data.daily.time.map(
-      (forecastDate: string, index: number) => ({
+    const fetchedForecast: WeatherForecast[] = [];
+    for (let index = 0; index < data.daily.time.length; index++) {
+      const forecastDate = data.daily.time[index];
+      const rawMax = data.daily.temperature_2m_max[index];
+      const rawMin = data.daily.temperature_2m_min[index];
+      const weatherCode = data.daily.weathercode[index];
+      if (
+        typeof forecastDate !== "string" ||
+        !/^\d{4}-\d{2}-\d{2}$/.test(forecastDate) ||
+        Number.isNaN(new Date(`${forecastDate}T00:00:00.000Z`).getTime()) ||
+        new Date(`${forecastDate}T00:00:00.000Z`).toISOString().slice(0, 10) !==
+          forecastDate ||
+        typeof rawMax !== "number" ||
+        !Number.isFinite(rawMax) ||
+        typeof rawMin !== "number" ||
+        !Number.isFinite(rawMin) ||
+        rawMax < rawMin ||
+        typeof weatherCode !== "number" ||
+        !Number.isInteger(weatherCode) ||
+        weatherCode < 0 ||
+        weatherCode > 99
+      ) {
+        continue;
+      }
+      fetchedForecast.push({
         date: forecastDate,
-        maxTemp: Math.round(data.daily.temperature_2m_max[index]),
-        minTemp: Math.round(data.daily.temperature_2m_min[index]),
-        weatherCode: data.daily.weathercode[index],
-      }),
-    );
+        maxTemp: Math.round(rawMax),
+        minTemp: Math.round(rawMin),
+        weatherCode,
+      });
+    }
     dateForecastCache.set(cacheKey, { timestamp: now, data: fetchedForecast });
     writeTtlCache(storageKey, fetchedForecast, now);
     forecast = fetchedForecast;

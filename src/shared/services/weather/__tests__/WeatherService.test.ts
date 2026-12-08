@@ -312,4 +312,42 @@ describe("WeatherService", () => {
     );
     expect(tab.availableDates).toEqual(["2026-12-05", "2026-12-06"]);
   });
+
+  it("drops null temperatures and null weather codes in getWeatherForDate and fetchWeatherTabContext instead of turning them into 0 or Clear", async () => {
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(
+        async () =>
+          new Response(
+            JSON.stringify({
+              daily: {
+                time: ["2026-12-05", "2026-12-06", "2026-12-07"],
+                weathercode: [0, null, 61],
+                temperature_2m_max: [null, 15, 14],
+                temperature_2m_min: [5, 7, 8],
+              },
+            }),
+            { status: 200, headers: { "Content-Type": "application/json" } },
+          ),
+      ),
+    );
+
+    expect(await getWeatherForDate(35.68, 139.77, "2026-12-05")).toBeNull();
+    expect(await getWeatherForDate(35.68, 139.77, "2026-12-06")).toBeNull();
+    expect(await getWeatherForDate(35.68, 139.77, "2026-12-07")).toEqual({
+      date: "2026-12-07",
+      maxTemp: 14,
+      minTemp: 8,
+      weatherCode: 61,
+    });
+
+    const tabCtx = await fetchWeatherTabContext(
+      35.68,
+      139.77,
+      new Date("2026-12-05T00:00:00+09:00"),
+    );
+    expect(tabCtx.availableDates).toEqual(["2026-12-07"]);
+    expect(tabCtx.forecastMap.has("2026-12-05")).toBe(false);
+    expect(tabCtx.forecastMap.has("2026-12-06")).toBe(false);
+  });
 });

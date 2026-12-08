@@ -29,8 +29,11 @@ function isDayForecastArray(value: unknown): value is DayForecastData[] {
       Number.isFinite(item.maxTemp) &&
       typeof item.minTemp === "number" &&
       Number.isFinite(item.minTemp) &&
+      item.maxTemp >= item.minTemp &&
       typeof item.weatherCode === "number" &&
       Number.isInteger(item.weatherCode) &&
+      item.weatherCode >= 0 &&
+      item.weatherCode <= 99 &&
       typeof item.desc === "string" &&
       typeof item.icon === "string" &&
       VALID_ICONS.has(item.icon)
@@ -196,19 +199,43 @@ export async function fetchWeatherTabContext(
     if (
       !data.daily ||
       !Array.isArray(data.daily.time) ||
+      !Array.isArray(data.daily.weathercode) ||
+      !Array.isArray(data.daily.temperature_2m_max) ||
+      !Array.isArray(data.daily.temperature_2m_min) ||
       data.daily.time.length === 0
     ) {
       throw new Error("Invalid Open-Meteo response");
     }
 
-    const availableDates: string[] = data.daily.time;
+    const availableDates: unknown[] = data.daily.time;
     const fetchedDays: DayForecastData[] = [];
 
     for (let i = 0; i < availableDates.length; i++) {
       const dateStr = availableDates[i];
       const code = data.daily.weathercode[i];
-      const maxTemp = Math.round(data.daily.temperature_2m_max[i]);
-      const minTemp = Math.round(data.daily.temperature_2m_min[i]);
+      const rawMax = data.daily.temperature_2m_max[i];
+      const rawMin = data.daily.temperature_2m_min[i];
+      if (
+        typeof dateStr !== "string" ||
+        !/^\d{4}-\d{2}-\d{2}$/.test(dateStr) ||
+        Number.isNaN(new Date(`${dateStr}T00:00:00.000Z`).getTime()) ||
+        new Date(`${dateStr}T00:00:00.000Z`).toISOString().slice(0, 10) !==
+          dateStr ||
+        typeof rawMax !== "number" ||
+        !Number.isFinite(rawMax) ||
+        typeof rawMin !== "number" ||
+        !Number.isFinite(rawMin) ||
+        rawMax < rawMin ||
+        typeof code !== "number" ||
+        !Number.isInteger(code) ||
+        code < 0 ||
+        code > 99
+      ) {
+        continue;
+      }
+
+      const maxTemp = Math.round(rawMax);
+      const minTemp = Math.round(rawMin);
 
       let desc = "Clear";
       let icon: "sun" | "cloud" | "rain" | "snow" | "storm" = "sun";
@@ -244,6 +271,10 @@ export async function fetchWeatherTabContext(
         desc,
         icon,
       });
+    }
+
+    if (fetchedDays.length === 0) {
+      throw new Error("Invalid Open-Meteo response");
     }
 
     tabForecastCache.set(coordKey, { timestamp: now, data: fetchedDays });
