@@ -98,7 +98,7 @@ function readRecentErrorLines(logPath) {
       ),
     )
     .slice(-8)
-    .map(redactMonitorErrorLine)
+    .map((line) => redactMonitorErrorLine(line).trim())
     .filter(Boolean);
   return lines;
 }

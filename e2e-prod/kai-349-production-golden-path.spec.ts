@@ -67,21 +67,57 @@ async function chooseFirstRecommendation(
   await checkChallenge();
 }
 
-async function generateReadOnlyDayPlan(page: Page) {
+async function generateReadOnlyDayPlan(
+  page: Page,
+  options: { allowUnavailable?: boolean } = {},
+): Promise<"generated" | "unavailable"> {
   await expect(page.getByRole("heading", { level: 1 }).first()).toBeVisible();
   await expect(page.getByTestId("trip-cost-breakdown")).toBeVisible();
   const customize = page.getByRole("button", { name: /Customize/ });
   const createPlan = page.getByRole("button", {
     name: /Create (area|day) plan/,
   });
-  await expect(customize.or(createPlan).first()).toBeVisible({
+  const plannerUnavailable = page.getByText(
+    /There aren't enough nearby places registered/,
+  );
+  await expect(
+    customize.or(createPlan).or(plannerUnavailable).first(),
+  ).toBeVisible({
     timeout: 20_000,
   });
+  if (await plannerUnavailable.isVisible()) {
+    if (options.allowUnavailable) return "unavailable";
+    throw new Error("day-plan controls are unavailable for this destination");
+  }
   if (await customize.isVisible()) {
     await customize.click();
-    await page.getByRole("button", { name: /Generate Plan/ }).click();
+    // Clicking Customize triggers lazy loading of the full catalogue; wait
+    // until either Generate Plan becomes enabled or eligibility settles as
+    // unavailable (KAI-121 / KAI-436).
+    const enabledGenerate = page.locator(
+      'button[type="submit"]:not([disabled])',
+      { hasText: /Generate Plan/ },
+    );
+    await expect(enabledGenerate.or(plannerUnavailable).first()).toBeVisible({
+      timeout: 20_000,
+    });
+    if (await plannerUnavailable.isVisible()) {
+      if (options.allowUnavailable) return "unavailable";
+      throw new Error("day-plan controls are unavailable for this destination");
+    }
+    await enabledGenerate.click();
   } else if (await createPlan.isVisible()) {
     await createPlan.click();
+    const savePlan = page.getByRole("button", {
+      name: /Save Plan to Itinerary/,
+    });
+    await expect(savePlan.or(plannerUnavailable).first()).toBeVisible({
+      timeout: 20_000,
+    });
+    if (await plannerUnavailable.isVisible()) {
+      if (options.allowUnavailable) return "unavailable";
+      throw new Error("day-plan controls are unavailable for this destination");
+    }
   } else {
     throw new Error("day-plan controls are unavailable for this destination");
   }
@@ -90,6 +126,7 @@ async function generateReadOnlyDayPlan(page: Page) {
   ).toBeVisible();
   // Deliberately stop at the save button. The authenticated save flow is never
   // opened and no plan is persisted.
+  return "generated";
 }
 
 test.beforeEach(async ({ page }) => {
@@ -225,14 +262,10 @@ test("production guest path stays available in English and Japanese", async ({
   await expect(page.getByRole("heading", { level: 1 }).first()).toBeVisible();
   await expect(page.getByTestId("trip-cost-breakdown")).toBeVisible();
 
-  const plannerActions = page
-    .getByRole("button", { name: /Customize|Create (area|day) plan/ })
-    .first();
-  const plannerUnavailable = page.getByText(
-    /There aren't enough nearby places registered/,
-  );
-  await expect(plannerActions.or(plannerUnavailable).first()).toBeVisible();
-  if (await plannerUnavailable.isVisible()) {
+  const firstPlanResult = await generateReadOnlyDayPlan(page, {
+    allowUnavailable: true,
+  });
+  if (firstPlanResult === "unavailable") {
     testInfo.annotations.push({
       type: "catalogue finding",
       description:
@@ -250,8 +283,8 @@ test("production guest path stays available in English and Japanese", async ({
     await expect(page.locator("html")).toHaveAttribute("lang", "en");
     await expect(page.getByRole("heading", { level: 1 }).first()).toBeVisible();
     await expect(page.getByTestId("trip-cost-breakdown")).toBeVisible();
+    await generateReadOnlyDayPlan(page);
   }
-  await generateReadOnlyDayPlan(page);
 
   await gotoAndCheck(page, "/ja/", checkChallenge);
   await expect(page.locator("html")).toHaveAttribute("lang", "ja");

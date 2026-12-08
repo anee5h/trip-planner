@@ -103,7 +103,7 @@ export function decideIssueAction({ result, failedStep, issues = [] }) {
 
 export function redactMonitorErrorLine(value, maxLength = 280) {
   return String(value)
-    .replace(/\u001b\[[0-9;]*m/g, "")
+    .replace(/\u001b\[[0-9;?]*[ -/]*[@-~]/g, "")
     .replace(/\b(cookie|set-cookie)\b\s*[:=][^\r\n]*/gi, "$1=[redacted]")
     .replace(
       /\b(authorization|access[_-]?token|refresh[_-]?token|token|api[_-]?key|password|secret)\b\s*[:=]\s*(?:bearer\s+)?[^\s,;]+/gi,

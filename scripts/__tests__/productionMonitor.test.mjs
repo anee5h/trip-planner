@@ -325,4 +325,9 @@ describe("production monitor issue text redaction", () => {
     expect(redacted).not.toContain("opaque-token");
     expect(redacted).not.toContain("eyJ12345678901234567890");
   });
+
+  it("strips ANSI CSI cursor/color sequences", () => {
+    const line = "\u001b[1A\u001b[2K\u001b[31mError: timeout\u001b[39m";
+    expect(redactMonitorErrorLine(line)).toBe("Error: timeout");
+  });
 });
