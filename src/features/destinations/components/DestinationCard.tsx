@@ -82,6 +82,9 @@ import {
   isOvernightDuration,
   type TripDuration,
 } from "@/shared/types/tripDuration";
+import { deriveTripDates } from "@/shared/services/recommendation/TravelConditions";
+import { formatDateISO } from "@/shared/utils/travelDate";
+import { NewYearClosureNotice } from "@/shared/components/travel/NewYearClosureNotice";
 import { photoSubject } from "@/shared/utils/photoCredit";
 
 // Opened only on click: keep them (and what they import) out of the card chunk.
@@ -307,6 +310,13 @@ function DestinationCard({
   };
 
   const hasTicketOptions = Boolean(destination.admission?.priceOptions?.length);
+  const explicitTravelDate = ferryTemporal?.travelDate
+    ? formatDateISO(ferryTemporal.travelDate)
+    : undefined;
+  const explicitTravelEndDate =
+    explicitTravelDate && duration && isOvernightDuration(duration)
+      ? deriveTripDates(explicitTravelDate, duration).endDate
+      : undefined;
   const linkState = useMemo(() => {
     const hasTransport = carMode !== undefined || publicModes !== undefined;
     const travelDate =
@@ -775,6 +785,15 @@ function DestinationCard({
                   >
                     {conditionLabel}
                   </p>
+                )}
+                {!virtualGroup && !wardGroup && explicitTravelDate && (
+                  <NewYearClosureNotice
+                    destination={destination}
+                    tripDate={explicitTravelDate}
+                    tripEndDate={explicitTravelEndDate}
+                    locale={locale}
+                    className="mb-1.5"
+                  />
                 )}
                 {journeyScope === "local_access" && (
                   <p

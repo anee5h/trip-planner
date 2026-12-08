@@ -78,19 +78,19 @@ function rangeIncludesMonthDay(
     : target >= startValue || target <= endValue;
 }
 
-/**
- * Returns an annual closure record for the Japan calendar date, a cautious
- * New Year possibility for selected indoor destination kinds, or no notice.
- * ISO date-only strings are treated as selected Japanese calendar dates;
- * timestamps and Date objects are converted to Asia/Tokyo before comparison.
- */
-export function getNewYearClosureNotice(
-  destination: Pick<Destination, "kind" | "closurePeriods">,
-  tripDate: string | Date | undefined,
-): NewYearClosureNotice {
-  const japanDate = toJapanCalendarDate(tripDate);
-  if (!japanDate) return { kind: "none" };
+function addCalendarDays(isoDate: string, days: number): string {
+  const [year, month, day] = isoDate.split("-").map(Number);
+  const date = new Date(Date.UTC(year, month - 1, day + days));
+  const y = String(date.getUTCFullYear()).padStart(4, "0");
+  const m = String(date.getUTCMonth() + 1).padStart(2, "0");
+  const d = String(date.getUTCDate()).padStart(2, "0");
+  return `${y}-${m}-${d}`;
+}
 
+function getNoticeForJapanDate(
+  destination: Pick<Destination, "kind" | "closurePeriods">,
+  japanDate: string,
+): NewYearClosureNotice {
   const monthDay =
     Number(japanDate.slice(5, 7)) * 100 + Number(japanDate.slice(8, 10));
   const closurePeriods = Array.isArray(destination.closurePeriods)
@@ -117,4 +117,52 @@ export function getNewYearClosureNotice(
   }
 
   return { kind: "none" };
+}
+
+/**
+ * Returns an annual closure record for the Japan calendar date, a cautious
+ * New Year possibility for selected indoor destination kinds, or no notice.
+ * ISO date-only strings are treated as selected Japanese calendar dates;
+ * timestamps and Date objects are converted to Asia/Tokyo before comparison.
+ */
+export function getNewYearClosureNotice(
+  destination: Pick<Destination, "kind" | "closurePeriods">,
+  tripDate: string | Date | undefined,
+): NewYearClosureNotice {
+  const japanDate = toJapanCalendarDate(tripDate);
+  if (!japanDate) return { kind: "none" };
+  return getNoticeForJapanDate(destination, japanDate);
+}
+
+const MAX_RANGE_DAYS = 366;
+
+/**
+ * Evaluates a multi-day trip range [startDate, endDate] (inclusive) in Japan
+ * calendar dates. Returns the first matching verified closure period if any
+ * day in the range overlaps one; otherwise returns "possible" if any day falls
+ * in Dec 28–Jan 4 for an indoor kind without explicit closure periods.
+ */
+export function getNewYearClosureNoticeForRange(
+  destination: Pick<Destination, "kind" | "closurePeriods">,
+  startDate: string | Date | undefined,
+  endDate?: string | Date | undefined,
+): NewYearClosureNotice {
+  const start = toJapanCalendarDate(startDate);
+  if (!start) return { kind: "none" };
+
+  const end = toJapanCalendarDate(endDate);
+  if (!end || end <= start) {
+    return getNoticeForJapanDate(destination, start);
+  }
+
+  let hasPossible = false;
+  for (let offset = 0; offset < MAX_RANGE_DAYS; offset += 1) {
+    const current = offset === 0 ? start : addCalendarDays(start, offset);
+    if (current > end) break;
+    const notice = getNoticeForJapanDate(destination, current);
+    if (notice.kind === "known") return notice;
+    if (notice.kind === "possible") hasPossible = true;
+  }
+
+  return hasPossible ? { kind: "possible" } : { kind: "none" };
 }

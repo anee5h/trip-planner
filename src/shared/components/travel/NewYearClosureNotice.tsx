@@ -1,11 +1,15 @@
 import { AlertTriangle } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import type { Destination } from "@/shared/types/destination";
-import { getNewYearClosureNotice } from "@/shared/services/recommendation/NewYearClosurePolicy";
+import {
+  getNewYearClosureNotice,
+  getNewYearClosureNoticeForRange,
+} from "@/shared/services/recommendation/NewYearClosurePolicy";
 
 interface NewYearClosureNoticeProps {
   destination: Pick<Destination, "kind" | "closurePeriods">;
   tripDate?: string | Date;
+  tripEndDate?: string | Date;
   locale: "en" | "ja";
   className?: string;
 }
@@ -36,11 +40,14 @@ function formatMonthDay(value: string, locale: "en" | "ja"): string {
 export function NewYearClosureNotice({
   destination,
   tripDate,
+  tripEndDate,
   locale,
   className,
 }: NewYearClosureNoticeProps) {
   const { t } = useTranslation();
-  const notice = getNewYearClosureNotice(destination, tripDate);
+  const notice = tripEndDate
+    ? getNewYearClosureNoticeForRange(destination, tripDate, tripEndDate)
+    : getNewYearClosureNotice(destination, tripDate);
 
   if (notice.kind === "none") return null;
 
