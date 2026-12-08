@@ -275,7 +275,7 @@ export default function Settings() {
         updated.set("section", next);
         return updated;
       },
-      { replace: true },
+      { replace: true, state: location.state },
     );
   };
 

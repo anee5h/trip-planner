@@ -153,11 +153,27 @@ afterEach(() => {
 });
 
 describe("Settings travel preferences confirmation and error handling", () => {
-  it("allows signed-in users with incomplete preferences to save unchanged defaults and forwards return state", async () => {
+  it("allows signed-in users with incomplete preferences to save unchanged defaults and preserves return state across tab switches", async () => {
     renderSettings({
       pathname: "/settings",
       search: `?section=travel&return=${encodeURIComponent("/destinations/kamakura")}`,
       state: { returnState: { travelDate: "2026-12-20" } },
+    });
+
+    const accountTab = container.querySelector(
+      'button[role="tab"][aria-label="ui.account"]',
+    ) as HTMLButtonElement | null;
+    const travelTab = container.querySelector(
+      'button[role="tab"][aria-label="ui.travelPreferences"]',
+    ) as HTMLButtonElement | null;
+    expect(accountTab).not.toBeNull();
+    expect(travelTab).not.toBeNull();
+
+    act(() => {
+      accountTab!.click();
+    });
+    act(() => {
+      travelTab!.click();
     });
 
     const saveBtn = findSaveButton();
