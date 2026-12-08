@@ -175,7 +175,10 @@ describe("AuthModal", () => {
         ?.click();
     });
     expect(authMock.signInWithLine).toHaveBeenCalledOnce();
-    expect(analyticsMock.markPendingSignup).not.toHaveBeenCalled();
+    expect(analyticsMock.markPendingSignup).toHaveBeenCalledWith(
+      "line",
+      "auth_modal",
+    );
   });
 
   it("submits forgot-password email without sending password data", async () => {
@@ -276,7 +279,7 @@ describe("AuthModal", () => {
     expect(emailInput?.className).toContain("dark:bg-slate-950/60");
   });
 
-  it("records signup start and completion only after a successful email signup", async () => {
+  it("records signup start but waits for the email confirmation before completion", async () => {
     authMock.signUpWithEmail.mockResolvedValueOnce({
       data: { user: { identities: [{ id: "new-user" }] } },
       error: null,
@@ -298,11 +301,7 @@ describe("AuthModal", () => {
         );
     });
 
-    expect(analyticsMock.trackSignupCompleted).toHaveBeenCalledWith(
-      "email",
-      "auth_modal",
-      "en",
-    );
+    expect(analyticsMock.trackSignupCompleted).not.toHaveBeenCalled();
   });
 
   it("does not record signup completion when signup fails", async () => {

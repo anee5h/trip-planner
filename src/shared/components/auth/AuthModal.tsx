@@ -199,6 +199,7 @@ export function AuthModal({
     setError("");
     setSuccess("");
     setLoading(true);
+    recommendationAnalytics.markPendingSignup("email", signupSource);
     try {
       if (!usePassword) {
         const { error } = await sendMagicLink(email, mode === "signup");
@@ -217,16 +218,10 @@ export function AuthModal({
         if (!result) throw new Error("Signup did not complete");
         const { error } = result;
         if (error) throw error;
-        if ((result.data?.user?.identities?.length ?? 0) > 0) {
-          recommendationAnalytics.trackSignupCompleted(
-            "email",
-            signupSource,
-            locale,
-          );
-        }
         setSuccess(t("auth.confirmEmailSent"));
       }
     } catch (err: any) {
+      recommendationAnalytics.clearPendingSignup();
       if (mode === "signup") {
         recommendationAnalytics.trackSignupError(
           signupSource,
@@ -247,8 +242,7 @@ export function AuthModal({
     setSuccess("");
     setLoading(true);
     const isSignup = mode === "signup";
-    if (isSignup)
-      recommendationAnalytics.markPendingSignup(provider, signupSource);
+    recommendationAnalytics.markPendingSignup(provider, signupSource);
     try {
       const signIn = provider === "line" ? signInWithLine : signInWithGoogle;
       const result = await signIn();
@@ -256,8 +250,8 @@ export function AuthModal({
       if (result.error) throw result.error;
     } catch (err: unknown) {
       const message = err instanceof Error ? err.message : undefined;
+      recommendationAnalytics.clearPendingSignup();
       if (isSignup) {
-        recommendationAnalytics.clearPendingSignup();
         recommendationAnalytics.trackSignupError(
           signupSource,
           classifySignupError(message),

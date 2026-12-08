@@ -41,7 +41,7 @@ vi.mock("@/shared/utils/pendingAccountDeletion", () => ({
 vi.mock("@/shared/services/analytics/RecommendationAnalyticsService", () => ({
   recommendationAnalytics: {
     trackPendingSignupError: vi.fn(),
-    trackPendingSignupCompletion: vi.fn(),
+    trackAuthCompletion: vi.fn(),
   },
 }));
 vi.mock("../clearProfileOrchestration", () => ({

@@ -21,6 +21,7 @@ export type RecommendationEventType =
   | "signup_cta_click"
   | "signup_started"
   | "signup_completed"
+  | "login_completed"
   | "signup_error"
   | "signup_dismissed";
 
@@ -147,7 +148,7 @@ export interface SignupStartedEvent extends BaseAnalyticsEvent {
 }
 
 export interface SignupCompletedEvent extends BaseAnalyticsEvent {
-  eventType: "signup_completed";
+  eventType: "signup_completed" | "login_completed";
   source: SignupSource;
   source_surface: SignupSource;
   device_class: DeviceClass;

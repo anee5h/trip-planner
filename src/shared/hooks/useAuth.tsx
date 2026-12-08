@@ -72,7 +72,6 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         if (isDeleteReauthCallback) {
           void executePendingAccountDeletionIfRequested();
         }
-        recommendationAnalytics.trackPendingSignupCompletion();
       }
     };
 
@@ -88,6 +87,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         setIsPasswordRecovery(Boolean(session?.user));
       } else if (event === "SIGNED_OUT") {
         setIsPasswordRecovery(false);
+      }
+      if (event === "SIGNED_IN" && session?.user && !isDeleteReauthCallback) {
+        recommendationAnalytics.trackAuthCompletion(session.user);
       }
       handleSession(session, recoveryEvent);
     });
