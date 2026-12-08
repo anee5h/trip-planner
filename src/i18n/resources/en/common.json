@@ -60,7 +60,8 @@
     "essentialLabel": "Essential storage",
     "essentialHelp": "Remembers your theme, language, and cookie choice on this device.",
     "essentialStatus": "Always on",
-    "savePreferences": "Save preferences"
+    "savePreferences": "Save preferences",
+    "saveFailed": "Could not save your cookie preference in this browser. Check that site storage is allowed and try again."
   },
   "privacyPolicy": {
     "title": "Privacy Policy",

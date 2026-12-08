@@ -22,10 +22,12 @@ let mockUser: {
   user_metadata: {},
 };
 
+const mockUpdateUserProfile = vi.fn().mockResolvedValue({ error: null });
+
 vi.mock("@/shared/hooks/useAuth", () => ({
   useAuth: () => ({
     user: mockUser,
-    updateUserProfile: vi.fn().mockResolvedValue({ error: null }),
+    updateUserProfile: mockUpdateUserProfile,
     signOut: vi.fn(),
   }),
 }));
@@ -84,6 +86,7 @@ function renderSettings(initialEntry: string) {
 
 beforeEach(async () => {
   mockUser = { id: "user-1", email: "user@example.com", user_metadata: {} };
+  mockUpdateUserProfile.mockClear();
   window.localStorage.removeItem(ANALYTICS_CONSENT_STORAGE_KEY);
   await i18n.changeLanguage("en");
 });
@@ -212,5 +215,68 @@ describe("Settings — Data & export section (KAI-449)", () => {
       ),
     ).not.toBeNull();
     expect(accountNode.querySelector("form")).toBeNull();
+  });
+
+  it("hydrates home_city when signing in from guest state without remounting", async () => {
+    mockUser = null;
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+
+    const renderTree = () => (
+      <I18nextProvider i18n={i18n}>
+        <MemoryRouter initialEntries={["/settings?section=account"]}>
+          <Settings />
+        </MemoryRouter>
+      </I18nextProvider>
+    );
+
+    act(() => {
+      root!.render(renderTree());
+    });
+    expect(
+      host.querySelector('[data-testid="settings-guest-account-prompt"]'),
+    ).not.toBeNull();
+
+    // Simulate in-place sign-in without remounting Settings
+    mockUser = {
+      id: "user-42",
+      email: "user42@example.com",
+      user_metadata: {
+        username: "oldname",
+        home_city: "abashiri-city",
+      },
+    };
+    act(() => {
+      root!.render(renderTree());
+    });
+
+    const usernameInput = host.querySelector<HTMLInputElement>(
+      'input[placeholder="@username"]',
+    );
+    expect(usernameInput).not.toBeNull();
+    act(() => {
+      const setter = Object.getOwnPropertyDescriptor(
+        HTMLInputElement.prototype,
+        "value",
+      )?.set;
+      setter?.call(usernameInput, "newname");
+      usernameInput!.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+
+    const form = host.querySelector("form");
+    expect(form).not.toBeNull();
+    await act(async () => {
+      form!.dispatchEvent(
+        new Event("submit", { bubbles: true, cancelable: true }),
+      );
+    });
+
+    expect(mockUpdateUserProfile).toHaveBeenCalledWith(
+      expect.objectContaining({
+        username: "newname",
+        home_city: "abashiri-city",
+      }),
+    );
   });
 });

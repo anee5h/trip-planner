@@ -17,6 +17,7 @@ export default function AnalyticsConsentBanner() {
     null,
   );
   const [draftAnalyticsEnabled, setDraftAnalyticsEnabled] = useState(false);
+  const [saveFailed, setSaveFailed] = useState(false);
   const bannerRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => subscribeToAnalyticsConsent(setChoice), []);
@@ -84,6 +85,7 @@ export default function AnalyticsConsentBanner() {
               className="inline-flex min-h-11 items-center justify-center rounded-lg px-2.5 text-xs font-medium text-slate-600 underline-offset-2 hover:text-slate-900 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-300 dark:hover:text-white sm:min-h-9"
               onClick={(event) => {
                 setDraftAnalyticsEnabled(choice === "granted");
+                setSaveFailed(false);
                 setSettingsOpener(event.currentTarget);
               }}
               type="button"
@@ -167,7 +169,10 @@ export default function AnalyticsConsentBanner() {
                   role="switch"
                   aria-checked={draftAnalyticsEnabled}
                   aria-label={t("analyticsConsent.settingsLabel")}
-                  onClick={() => setDraftAnalyticsEnabled((prev) => !prev)}
+                  onClick={() => {
+                    setSaveFailed(false);
+                    setDraftAnalyticsEnabled((prev) => !prev);
+                  }}
                   className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer items-center rounded-full border-2 border-transparent transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-900 ${
                     draftAnalyticsEnabled
                       ? "bg-emerald-600 dark:bg-emerald-500"
@@ -183,6 +188,15 @@ export default function AnalyticsConsentBanner() {
                 </button>
               </div>
             </div>
+
+            {saveFailed && (
+              <p
+                role="alert"
+                className="text-xs font-medium text-red-700 dark:text-red-400"
+              >
+                {t("analyticsConsent.saveFailed")}
+              </p>
+            )}
 
             <div className="flex flex-wrap items-center justify-between gap-2 border-t border-slate-200 pt-3 dark:border-slate-800">
               <Link
@@ -203,9 +217,14 @@ export default function AnalyticsConsentBanner() {
                 <button
                   className="min-h-11 rounded-lg bg-emerald-700 px-3.5 text-xs font-semibold text-white hover:bg-emerald-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 sm:min-h-9"
                   onClick={() => {
-                    setAnalyticsConsent(
+                    const saved = setAnalyticsConsent(
                       draftAnalyticsEnabled ? "granted" : "denied",
                     );
+                    if (!saved) {
+                      setSaveFailed(true);
+                      return;
+                    }
+                    setSaveFailed(false);
                     setSettingsOpener(null);
                   }}
                   type="button"

@@ -60,7 +60,8 @@
     "essentialLabel": "必須ストレージ",
     "essentialHelp": "テーマ、言語、Cookie の選択内容をこの端末に保存します。",
     "essentialStatus": "常時オン",
-    "savePreferences": "設定を保存"
+    "savePreferences": "設定を保存",
+    "saveFailed": "このブラウザーに Cookie 設定を保存できませんでした。サイトデータの保存が許可されているか確認して、もう一度お試しください。"
   },
   "privacyPolicy": {
     "title": "プライバシーポリシー",

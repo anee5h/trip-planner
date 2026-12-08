@@ -2,7 +2,7 @@ import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { I18nextProvider } from "react-i18next";
 import { MemoryRouter } from "react-router-dom";
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import i18n from "@/i18n";
 import { ANALYTICS_CONSENT_STORAGE_KEY } from "@/shared/services/analytics/AnalyticsConsent";
 import AnalyticsConsentBanner from "../AnalyticsConsentBanner";
@@ -167,5 +167,46 @@ describe("AnalyticsConsentBanner", () => {
     expect(dialog?.querySelector('a[href="/ja/cookies"]')?.textContent).toBe(
       "Cookie ポリシー",
     );
+  });
+
+  it("keeps the dialog open and shows an alert when storage rejects the save", () => {
+    const setItemSpy = vi
+      .spyOn(Storage.prototype, "setItem")
+      .mockImplementation(() => {
+        throw new DOMException("Blocked", "SecurityError");
+      });
+
+    try {
+      const node = renderBanner();
+      const settingsBtn = [...node.querySelectorAll("button")].find(
+        (button) => button.textContent === "Settings",
+      );
+      act(() => settingsBtn?.click());
+
+      const dialog = node.querySelector('[role="dialog"]');
+      const toggle = dialog?.querySelector<HTMLButtonElement>(
+        'button[role="switch"]',
+      );
+      act(() => toggle?.click());
+
+      const save = [...(dialog?.querySelectorAll("button") ?? [])].find(
+        (button) => button.textContent === "Save preferences",
+      );
+      act(() => save?.click());
+
+      expect(node.querySelector('[role="dialog"]')).not.toBeNull();
+      expect(
+        node.querySelector('[role="dialog"] [role="alert"]')?.textContent,
+      ).toContain("Could not save your cookie preference");
+      expect(
+        node
+          .querySelector<HTMLButtonElement>(
+            '[role="dialog"] button[role="switch"]',
+          )
+          ?.getAttribute("aria-checked"),
+      ).toBe("true");
+    } finally {
+      setItemSpy.mockRestore();
+    }
   });
 });

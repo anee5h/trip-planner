@@ -1,4 +1,4 @@
-import { useState, useEffect, useMemo } from "react";
+import { useState, useEffect, useMemo, useRef } from "react";
 import { useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import { useAuth } from "@/shared/hooks/useAuth";
 import { useOptionalAuthModal } from "@/shared/context/useOptionalAuthModal";
@@ -119,6 +119,7 @@ export default function Settings() {
   const [homeCityId, setHomeCityId] = useState(
     user?.user_metadata?.home_city || "",
   );
+  const hydratedHomeCityUserIdRef = useRef<string | null>(user?.id ?? null);
   const [fullName, setFullName] = useState(
     user?.user_metadata?.full_name ?? user?.user_metadata?.name ?? "",
   );
@@ -141,7 +142,15 @@ export default function Settings() {
   }, [savedHomeStation]);
 
   useEffect(() => {
-    if (user?.user_metadata) {
+    if (!user) {
+      hydratedHomeCityUserIdRef.current = null;
+      return;
+    }
+    if (hydratedHomeCityUserIdRef.current !== user.id) {
+      hydratedHomeCityUserIdRef.current = user.id;
+      setHomeCityId(user.user_metadata?.home_city || "");
+    }
+    if (user.user_metadata) {
       setFullName(
         user.user_metadata.full_name ?? user.user_metadata.name ?? "",
       );
