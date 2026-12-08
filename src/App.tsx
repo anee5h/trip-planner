@@ -25,6 +25,9 @@ const CompareModal = lazy(
 const Terms = lazy(() => import("./features/legal/Terms"));
 const Privacy = lazy(() => import("./features/legal/Privacy"));
 const Cookies = lazy(() => import("./features/legal/Cookies"));
+const About = lazy(() => import("./features/legal/About"));
+const Contact = lazy(() => import("./features/legal/Contact"));
+const Docs = lazy(() => import("./features/legal/Docs"));
 const ShortlistPollPage = lazy(
   () => import("./features/compare/ShortlistPollPage"),
 );
@@ -140,6 +143,9 @@ function AppRoutes() {
           <Route path="/help" element={<Help />} />
           <Route path="/qa" element={<QaDashboard />} />
           <Route path="/editorial" element={<Navigate to="/qa" replace />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="/docs" element={<Docs />} />
           <Route path="/terms" element={<Terms />} />
           <Route path="/privacy" element={<Privacy />} />
           <Route path="/cookies" element={<Cookies />} />

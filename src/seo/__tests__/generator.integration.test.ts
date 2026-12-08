@@ -1,6 +1,9 @@
 import { describe, expect, it } from "vitest";
 import {
+  SITEMAP_HUB_PATHS,
+  STATIC_PAGE_SLUGS,
   buildPrerenderOutputs,
+  prerenderedHomeBody,
   renderPublicManifest,
   renderSitemap,
 } from "@/seo/prerender";
@@ -68,8 +71,8 @@ describe("KAI-68 generator: real catalogue", () => {
   it("sitemap lists every canonical destination with absolute URLs", () => {
     const sitemap = renderSitemap(destinations);
     const urlCount = (sitemap.match(/<loc>/g) ?? []).length;
-    // 3 hub paths + one per canonical destination (KAI-97).
-    expect(urlCount).toBe(3 + destinations.length);
+    // Public hub paths + one per canonical destination (KAI-97).
+    expect(urlCount).toBe(SITEMAP_HUB_PATHS.length + destinations.length);
     for (const dest of destinations) {
       expect(sitemap).toContain(
         `<loc>${SITE_URL}/destinations/${dest.id}</loc>`,
@@ -133,6 +136,23 @@ describe("KAI-68 generator: real catalogue", () => {
     expect(jaHtml).not.toContain("/og/og-en.png");
     expect(tokyo).toBeDefined();
   });
+
+  it("every destination linked from the EN/JA prerendered homepage exists in the catalogue", () => {
+    const validIds = new Set(destinations.map((d) => d.id));
+    for (const locale of ["en", "ja"] as const) {
+      const body = prerenderedHomeBody(locale);
+      const linkedIds = [
+        ...body.matchAll(/href="(?:\/ja)?\/destinations\/([a-z0-9-]+)"/g),
+      ].map((m) => m[1]);
+      expect(linkedIds.length).toBeGreaterThan(0);
+      for (const id of linkedIds) {
+        expect(
+          validIds.has(id),
+          `${locale} home link /destinations/${id}`,
+        ).toBe(true);
+      }
+    }
+  });
 });
 
 describe("KAI-97 generator: eligibility rules", () => {
@@ -154,9 +174,18 @@ describe("KAI-97 generator: eligibility rules", () => {
       dest("verified-y", "verified"),
     ]);
     // KAI-97: status is a quality signal, not an indexability gate — both
-    // destinations get EN + JA prerendered pages (2 × 2 + EN/JA homes +
-    // sitemap + manifest).
-    expect(outputs.size).toBe(8);
+    // destinations get EN + JA prerendered pages (2 × 2) + EN/JA homes (2) +
+    // EN/JA empty SPA shells (2) + EN/JA home Markdown (2) + static trust/docs
+    // HTML & Markdown (4 × 4) + sitemap + manifest.
+    expect(outputs.size).toBe(4 + 2 + 2 + 2 + STATIC_PAGE_SLUGS.length * 4 + 2);
+    expect(outputs.has("/data/spa-shell-en.html")).toBe(true);
+    expect(outputs.has("/data/spa-shell-ja.html")).toBe(true);
+    expect(outputs.has("/about/index.html")).toBe(true);
+    expect(outputs.has("/contact/index.html")).toBe(true);
+    expect(outputs.has("/privacy/index.html")).toBe(true);
+    expect(outputs.has("/docs/index.html")).toBe(true);
+    expect(outputs.has("/data/md/home-en.md")).toBe(true);
+    expect(outputs.has("/data/md/home-ja.md")).toBe(true);
     expect(outputs.has("/destinations/beta-x/index.html")).toBe(true);
     expect(outputs.has("/ja/destinations/beta-x/index.html")).toBe(true);
     expect(outputs.has("/destinations/verified-y/index.html")).toBe(true);

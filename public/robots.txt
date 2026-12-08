@@ -16,4 +16,23 @@
 User-agent: *
 Allow: /
 
+# Explicitly allow major AI search and user-triggered agent crawlers.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://meguruto.app/sitemap.xml

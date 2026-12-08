@@ -377,6 +377,9 @@ try {
 
   for (const path of [
     "/",
+    "/about",
+    "/contact",
+    "/docs",
     "/destinations",
     "/collections/example",
     "/compare",
@@ -393,6 +396,9 @@ try {
     "/cookies",
     "/reset-password",
     "/ja/",
+    "/ja/about",
+    "/ja/contact",
+    "/ja/docs",
     "/ja/collections/example",
     "/ja/reset-password",
   ]) {
@@ -487,10 +493,82 @@ try {
     builtAsset,
     "/sitemap.xml",
     "/robots.txt",
+    "/llms.txt",
     "/data/kai68-public-destinations.json",
   ]) {
     const res = await fetchStatusAndRobots(path);
     assert(res.status === 200, `${path} -> 200 (got ${res.status})`);
+  }
+
+  // Agent readiness: Markdown content negotiation (acceptmarkdown.com),
+  // no-JS HTML content, JSON-LD, and llms.txt.
+  {
+    const mdHome = await fetch(`${BASE}/`, {
+      headers: { Accept: "text/markdown" },
+    });
+    const mdBody = await mdHome.text();
+    assert(
+      mdHome.status === 200 &&
+        (mdHome.headers.get("content-type") ?? "").startsWith(
+          "text/markdown",
+        ) &&
+        (mdHome.headers.get("vary") ?? "").toLowerCase().includes("accept") &&
+        mdBody.trim().startsWith("# Meguruto") &&
+        mdBody.length >= 500,
+      `GET / with Accept: text/markdown -> 200 text/markdown + Vary: Accept (got ${mdHome.status}, ct=${mdHome.headers.get("content-type")}, vary=${mdHome.headers.get("vary")})`,
+    );
+
+    const htmlHome = await fetch(`${BASE}/`, {
+      headers: { Accept: "text/html" },
+    });
+    const htmlBody = await htmlHome.text();
+    assert(
+      htmlHome.status === 200 &&
+        (htmlHome.headers.get("content-type") ?? "").startsWith("text/html") &&
+        (htmlHome.headers.get("vary") ?? "").toLowerCase().includes("accept") &&
+        htmlBody.includes("<h1 ") &&
+        htmlBody.includes('"@type":"SoftwareApplication"') &&
+        htmlBody.includes('"@type":"Organization"'),
+      `GET / with Accept: text/html -> 200 text/html + Vary: Accept + H1 + JSON-LD`,
+    );
+
+    const llmsRes = await fetch(`${BASE}/llms.txt`);
+    const llmsBody = await llmsRes.text();
+    assert(
+      llmsRes.status === 200 && llmsBody.includes("## When to use Meguruto"),
+      `GET /llms.txt -> 200 with when-to-use agent guidance (got ${llmsRes.status})`,
+    );
+
+    for (const staticPath of ["/about", "/contact", "/privacy", "/docs"]) {
+      const res = await fetch(`${BASE}${staticPath}`, {
+        headers: { Accept: "text/html" },
+      });
+      const body = await res.text();
+      const text =
+        body
+          .match(/<main[\s\S]*?<\/main>/)?.[0]
+          ?.replace(/<[^>]+>/g, " ")
+          .replace(/\s+/g, " ")
+          .trim() ?? "";
+      assert(
+        res.status === 200 && body.includes("<h1 ") && text.length >= 500,
+        `GET ${staticPath} -> 200 prerendered HTML with H1 and >= 500 chars (got ${res.status}, len=${text.length})`,
+      );
+    }
+
+    for (const spaPath of ["/destinations", "/ja/collections"]) {
+      const res = await fetch(`${BASE}${spaPath}`, {
+        headers: { Accept: "text/html" },
+      });
+      const body = await res.text();
+      assert(
+        res.status === 200 &&
+          body.includes('<div id="root"></div>') &&
+          !body.includes("Origin-Aware Japan Trip Planner") &&
+          !body.includes("出発地から見つける日本旅行プランナー"),
+        `GET ${spaPath} -> 200 empty SPA shell without homepage body`,
+      );
+    }
   }
 
   // KAI-198: a top-level 404.html disables Pages' default SPA fallback for
@@ -555,6 +633,10 @@ try {
     "index.html",
     "ja",
     "destinations",
+    "about",
+    "contact",
+    "privacy",
+    "docs",
   ]);
   const staticFamilies = fs
     .readdirSync(DIST)

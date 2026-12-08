@@ -26,7 +26,25 @@ export default function Footer() {
           </p>
         </div>
 
-        <div className="flex items-center justify-center gap-3 sm:gap-4 text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+        <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 sm:gap-x-4 text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+          <Link
+            to="/about"
+            className="hover:text-emerald-500 transition-colors"
+          >
+            {t("legal.about")}
+          </Link>
+          <span>•</span>
+          <Link
+            to="/contact"
+            className="hover:text-emerald-500 transition-colors"
+          >
+            {t("legal.contact")}
+          </Link>
+          <span>•</span>
+          <Link to="/docs" className="hover:text-emerald-500 transition-colors">
+            {t("legal.docs")}
+          </Link>
+          <span>•</span>
           <Link
             to="/terms"
             className="hover:text-emerald-500 transition-colors"

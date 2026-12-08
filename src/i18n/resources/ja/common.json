@@ -39,10 +39,51 @@
     "mobileNav": "モバイルナビゲーション"
   },
   "legal": {
+    "about": "Megurutoについて",
+    "contact": "お問い合わせ",
+    "docs": "APIドキュメント",
     "terms": "利用規約",
     "privacy": "プライバシー",
     "cookies": "クッキー",
     "feedback": "フィードバック"
+  },
+  "aboutPage": {
+    "title": "Meguruto（メグルト）について",
+    "intro": "Meguruto（メグルト）は、出発地・所要時間・予算・季節・好みに合わせて、日本全国の日帰り・宿泊旅行先を探せる無料の旅行プランナーです。",
+    "missionTitle": "開発の背景",
+    "missionBody": "日本国内の小旅行を計画する際、地図アプリ・運賃検索・天気予報・観光記事をいくつものタブで行き来する必要がありました。Meguruto は出発地を起点に日本全国 1,100 件以上のスポットを整理し、無理なく行ける候補をひとつの画面で比較できるようにしています。",
+    "principlesTitle": "誠実な計画づくりの方針",
+    "principlesBody": "まずは出発地からの移動時間や交通手段で実現可能性を絞り込み、そのうえで予算・季節・テーマに合う候補を提案します。費用は根拠付きのレンジで表示し、未確認の入場料や運賃を勝手に0円扱いせず「未確認」として明示します。",
+    "operatorTitle": "個人運営の非営利プロジェクト",
+    "operatorBody": "Meguruto は日本在住の開発者（Aneesh Patil）が個人で開発・運営している非営利プロジェクトです。アカウント登録なしで利用でき、広告掲載や個人データの販売は一切行っていません。ソースコードと設計ドキュメントは GitHub で公開しています。",
+    "linksTitle": "関連リンク",
+    "githubLink": "GitHub リポジトリ（anee5h/trip-planner）",
+    "docsLink": "Meguruto API・開発者ドキュメント",
+    "contactLink": "お問い合わせ・サポート"
+  },
+  "contactPage": {
+    "title": "お問い合わせ",
+    "intro": "Meguruto に関するご質問、スポット情報の修正依頼、不具合報告、個人情報に関するお問い合わせは、以下の窓口からご連絡ください。",
+    "emailTitle": "メールでのお問い合わせ",
+    "emailBody": "一般的なご質問・データ修正・不具合報告は info@meguruto.app までメールでお送りください。運営者が日本語または英語で直接確認・返信いたします。",
+    "privacyTitle": "個人情報・APPI に関するご請求",
+    "privacyBody": "個人情報保護法（APPI）に基づく開示・訂正・利用停止・削除、および運営者情報の開示請求も info@meguruto.app にて受け付けています。ログイン中の方は、設定画面からいつでもデータのエクスポートやアカウント削除を行えます。",
+    "issuesTitle": "不具合報告・オープンソース",
+    "issuesBody": "技術的な不具合や機能提案は GitHub リポジトリ（github.com/anee5h/trip-planner）またはヘルプページのフィードバックフォームからもお送りいただけます。",
+    "responseTitle": "ご連絡時にお知らせいただきたい内容",
+    "responseBody": "スポット情報や所要時間・料金の修正をご連絡いただく際は、対象ページのURL（例：https://meguruto.app/destinations/<slug>）、出発地、可能であれば公式情報源のURLを併せてお知らせください。"
+  },
+  "docsPage": {
+    "title": "Meguruto API・開発者ドキュメント",
+    "intro": "Meguruto は、スポット探索・ルート推定・共有機能のための公開機械可読ファイル、Markdown コンテンツネゴシエーション、および HTTP API エンドポイントを提供しています。",
+    "markdownTitle": "Markdown コンテンツネゴシエーション",
+    "markdownBody": "トップページ（https://meguruto.app/）や主要情報ページ（/ja/、/about、/contact、/privacy、/docs）へ Accept: text/markdown ヘッダー付きでリクエストすると、Vary: Accept 付きの text/markdown; charset=utf-8 レスポンスを返します。通常のブラウザー（Accept: text/html）には事前レンダリング済み HTML を返します。",
+    "discoveryTitle": "AIエージェント・クローラー向けファイル",
+    "discoveryBody": "AIエージェントや検索クローラー向けに、利用指針を記載した /llms.txt、全公開URL一覧の /sitemap.xml、クロール方針の /robots.txt、全スポットのスラッグとステータス一覧の /data/kai68-public-destinations.json を公開しています。",
+    "endpointsTitle": "公開 HTTP API エンドポイント",
+    "endpointsBody": "Cloudflare Pages Functions 上で /api/* エンドポイントを提供しています：POST /api/car-route（OpenRouteService を利用した車ルート推定・JSON・レート制限あり）、GET /api/odpt（公共交通データ参照）、POST/GET /api/shortlist-poll（候補投票）、POST /api/feedback（フィードバック送信）。すべてのエンドポイントで入力検証とレート制限を実施しています。",
+    "sourceTitle": "オープンソース・設計ドキュメント",
+    "sourceBody": "ソースコード、アーキテクチャ設計、推薦エンジン、移動時間推定の仕様は GitHub（https://github.com/anee5h/trip-planner、開発者：https://github.com/anee5h）で公開しています。"
   },
   "analyticsConsent": {
     "title": "Megurutoの改善にご協力ください",

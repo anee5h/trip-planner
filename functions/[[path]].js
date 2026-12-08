@@ -13,6 +13,9 @@ import { SECURITY_HEADERS } from "../src/seo/meta.js";
 
 const EXACT_SPA_ROUTES = new Set([
   "/",
+  "/about",
+  "/contact",
+  "/docs",
   "/destinations",
   "/collections",
   "/compare",
@@ -29,6 +32,21 @@ const EXACT_SPA_ROUTES = new Set([
   "/privacy",
   "/cookies",
   "/reset-password",
+]);
+
+const PRERENDERED_STATIC_ROUTES = new Set([
+  "/about",
+  "/contact",
+  "/privacy",
+  "/docs",
+]);
+
+const MARKDOWN_NEGOTIATED_ROUTES = new Set([
+  "/",
+  "/about",
+  "/contact",
+  "/privacy",
+  "/docs",
 ]);
 
 const PRIVATE_SPA_ROUTES = new Set([
@@ -70,12 +88,69 @@ function isPrivateSpaPath(pathname) {
   return PRIVATE_SPA_ROUTES.has(path);
 }
 
-function responseHeaders(assetHeaders, robots, cacheControl = "no-cache") {
+function parseAcceptQuality(paramPart) {
+  for (const param of paramPart) {
+    const [key, rawValue] = param.split("=").map((s) => s.trim().toLowerCase());
+    if (key === "q" && rawValue !== undefined) {
+      const value = Number.parseFloat(rawValue);
+      if (!Number.isFinite(value) || value < 0 || value > 1) return 0;
+      return value;
+    }
+  }
+  return 1;
+}
+
+/**
+ * Returns true when the client's HTTP Accept header explicitly requests
+ * `text/markdown` with quality >= `text/html` (per RFC 9110 content
+ * negotiation). Wildcard media ranges never trigger Markdown.
+ */
+function prefersMarkdown(acceptHeader) {
+  if (!acceptHeader || !acceptHeader.toLowerCase().includes("text/markdown")) {
+    return false;
+  }
+  let mdQuality = 0;
+  let htmlQuality = 0;
+  for (const part of acceptHeader.split(",")) {
+    const [rawType, ...params] = part.split(";").map((s) => s.trim());
+    const mediaType = (rawType || "").toLowerCase();
+    if (!mediaType) continue;
+    const q = parseAcceptQuality(params);
+    if (mediaType === "text/markdown" && q > mdQuality) {
+      mdQuality = q;
+    } else if (mediaType === "text/html" && q > htmlQuality) {
+      htmlQuality = q;
+    }
+  }
+  return mdQuality > 0 && mdQuality >= htmlQuality;
+}
+
+function appendVaryAccept(headers) {
+  const existing = headers.get("Vary");
+  if (!existing) {
+    headers.set("Vary", "Accept");
+    return;
+  }
+  const tokens = existing
+    .split(",")
+    .map((t) => t.trim().toLowerCase())
+    .filter(Boolean);
+  if (!tokens.includes("accept")) {
+    headers.set("Vary", `${existing}, Accept`);
+  }
+}
+
+function responseHeaders(
+  assetHeaders,
+  robots,
+  cacheControl = "no-cache",
+  contentType = "text/html; charset=utf-8",
+) {
   const headers = new Headers(assetHeaders);
   for (const [name, value] of Object.entries(SECURITY_HEADERS)) {
     headers.set(name, value);
   }
-  headers.set("Content-Type", "text/html; charset=utf-8");
+  headers.set("Content-Type", contentType);
   headers.set("Cache-Control", cacheControl);
   if (robots) headers.set("X-Robots-Tag", robots);
   return headers;
@@ -117,7 +192,40 @@ export const onRequest = async (context) => {
   const share = path.match(/^\/t\/([^/]+)$/);
   if (share) return handleSharedTrip(context, share[1], locale);
   if (isKnownSpaPath(pathname)) {
-    const shellPath = locale === "ja" ? "/ja/index.html" : "/index.html";
+    const supportsMarkdown = MARKDOWN_NEGOTIATED_ROUTES.has(path);
+    if (
+      supportsMarkdown &&
+      prefersMarkdown(context.request.headers.get("accept"))
+    ) {
+      const mdSlug = path === "/" ? "home" : path.slice(1);
+      const mdAssetPath = `/data/md/${mdSlug}-${locale}.md`;
+      const mdAsset = await context.env.ASSETS.fetch(
+        new URL(mdAssetPath, url.origin),
+      );
+      if (mdAsset.ok) {
+        const headers = responseHeaders(
+          mdAsset.headers,
+          null,
+          "no-cache",
+          "text/markdown; charset=utf-8",
+        );
+        appendVaryAccept(headers);
+        return new Response(mdAsset.body, { status: 200, headers });
+      }
+    }
+
+    const shellPath =
+      path === "/"
+        ? locale === "ja"
+          ? "/ja/index.html"
+          : "/index.html"
+        : PRERENDERED_STATIC_ROUTES.has(path)
+          ? locale === "ja"
+            ? `/ja${path}/index.html`
+            : `${path}/index.html`
+          : locale === "ja"
+            ? "/data/spa-shell-ja.html"
+            : "/data/spa-shell-en.html";
     const shell = await context.env.ASSETS.fetch(
       new URL(shellPath, url.origin),
     );
@@ -127,6 +235,7 @@ export const onRequest = async (context) => {
       isPrivate ? "noindex" : null,
       isPrivate ? "private, no-store" : "no-cache",
     );
+    if (supportsMarkdown) appendVaryAccept(headers);
     if (path === "/poll") headers.set("Referrer-Policy", "no-referrer");
     return new Response(shell.body, { status: 200, headers });
   }
@@ -137,4 +246,9 @@ export const onRequest = async (context) => {
   });
 };
 
-export { EXACT_SPA_ROUTES, PRIVATE_SPA_ROUTES, isKnownSpaPath };
+export {
+  EXACT_SPA_ROUTES,
+  PRIVATE_SPA_ROUTES,
+  isKnownSpaPath,
+  prefersMarkdown,
+};
