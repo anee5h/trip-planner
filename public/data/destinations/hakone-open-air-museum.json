@@ -103,11 +103,23 @@
         "url": "https://www.hakone-oam.or.jp/",
         "title": "Hakone Open-Air Museum official page",
         "accessedAt": "2026-08-12"
+      },
+      {
+        "type": "official",
+        "url": "https://www.hakone-oam.or.jp/en/permanentexhibits/",
+        "title": "Hakone Open-Air Museum permanent exhibitions",
+        "accessedAt": "2026-12-08"
+      },
+      {
+        "type": "official",
+        "url": "https://www.hakone-oam.or.jp/en/info/",
+        "title": "Hakone Open-Air Museum visitor information and hours",
+        "accessedAt": "2026-12-08"
       }
     ],
     "checkedAt": "2026-12-08",
     "freshness": "current",
-    "changeSummary": "PR E thematic audit: new curated member record",
+    "changeSummary": "KAI-306 reassessment: removed unsupported 120-works claim from EN/JA descriptions and aligned localized openingHours with verified 09:00–17:00 year-round schedule.",
     "fieldSources": {
       "walkingMin": [
         {
@@ -131,6 +143,22 @@
           "url": "catalogue-model://kai-89",
           "title": "season-model-v1; indoorPercent/kind; year-round marker; calibration gap documented",
           "accessedAt": "2026-08-14"
+        }
+      ],
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.hakone-oam.or.jp/en/permanentexhibits/",
+          "title": "Hakone Open-Air Museum permanent exhibitions",
+          "accessedAt": "2026-12-08"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.hakone-oam.or.jp/en/info/",
+          "title": "Hakone Open-Air Museum visitor information and hours",
+          "accessedAt": "2026-12-08"
         }
       ]
     }

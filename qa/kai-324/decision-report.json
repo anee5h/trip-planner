@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "ticket": "KAI-324",
   "catalogueBaseSha": "c25fb10ad594b539799d23e1edc7cd60f3051393",
-  "catalogueBaseVerified": false,
+  "catalogueBaseVerified": true,
   "sourceArtifactBaseSha": "a94556fcf2718a05a90c69df878c7c2b44779492",
-  "catalogueSha256": "34a35d3ecd1ece038a1cd68c41ac822d395eb63416819ed0d2be2a09c672d7a4",
+  "catalogueSha256": "4ea4060831362061eed18d11ecb0f62a24f604463c4019159faae183a9c89c92",
   "readOnly": true,
   "inputArtifacts": [
     "qa/kai-323/baseline.json",
@@ -1729,11 +1729,11 @@
           "max": 1200
         },
         "scope": "general_entry",
-        "basis": "Official Osaka Castle Main Tower museum fee table lists ordinary adult museum admission at ¥1,200 (Main Tower museum only; Osaka Castle Park grounds are free to enter; student and group rates excluded).",
+        "basis": "Official Osaka Castle fee table lists ordinary adult admission at ¥1,200; student and group rates excluded.",
         "sourceUrls": [
           "https://www.osakacastle.net/guide/"
         ],
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-08-28",
         "reviewIntervalMonths": 12
       },
       "proposedValue": {
@@ -1830,11 +1830,11 @@
               "max": 1200
             },
             "scope": "general_entry",
-            "basis": "Official Osaka Castle Main Tower museum fee table lists ordinary adult museum admission at ¥1,200 (Main Tower museum only; Osaka Castle Park grounds are free to enter; student and group rates excluded).",
+            "basis": "Official Osaka Castle fee table lists ordinary adult admission at ¥1,200; student and group rates excluded.",
             "sourceUrls": [
               "https://www.osakacastle.net/guide/"
             ],
-            "checkedAt": "2026-12-08",
+            "checkedAt": "2026-08-28",
             "reviewIntervalMonths": 12
           },
           "proposedValue": {

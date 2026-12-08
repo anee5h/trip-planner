@@ -110,6 +110,12 @@
         "url": "https://www.city.kyoto.lg.jp/",
         "title": "Kyoto City official website",
         "accessedAt": "2026-08-13"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://kyoto.travel/en/discover/",
+        "title": "Kyoto City Official Travel Guide",
+        "accessedAt": "2026-12-08"
       }
     ],
     "reviewedAt": "2026-12-08T00:00:00Z",

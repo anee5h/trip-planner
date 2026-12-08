@@ -48,7 +48,7 @@
   },
   "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Osaka-zu_byobu.jpg/500px-Osaka-zu_byobu.jpg",
   "description": "Osaka Castle is an iconic 16th-century fortress constructed by Toyotomi Hideyoshi, featuring golden roof ornaments, massive stone ramparts, and a lush park surrounded by moats.",
-  "notes": "Food capital of Japan (Kuidaore culture).",
+  "notes": "Main Tower museum admission is ¥1,200 for adults; entry to Osaka Castle Park grounds is free, while individual park facilities charge separately.",
   "season": {
     "spring": 10,
     "summer": 6,
@@ -103,6 +103,18 @@
         "url": "https://www.osakacastle.net/",
         "title": "Osaka Castle (Osaka-jo)",
         "accessedAt": "2026-08-13"
+      },
+      {
+        "type": "official",
+        "url": "https://www.osakacastle.net/guide/",
+        "title": "Osaka Castle Main Tower museum visitor guide",
+        "accessedAt": "2026-12-08"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://osaka-info.jp/en/spot/osaka-castle-park/",
+        "title": "Osaka Info: Osaka Castle Park",
+        "accessedAt": "2026-12-08"
       }
     ],
     "reviewedAt": "2026-12-08T00:00:00Z",
@@ -143,7 +155,7 @@
       ]
     }
   },
-  "notesJa": "【見どころ】大阪城は近畿エリアの代表的な観光スポットで、四季折々の歴史と文化を体感できます。",
+  "notesJa": "天守閣の通常入館料は大人1,200円です。大阪城公園の入園は無料で、園内の各施設は別途料金が必要です。",
   "reservationJa": "【予約】一般参拝・見学は事前予約不要です。",
   "parkingJa": "【駐車場】近隣に有料駐車場およびコインパーキングが完備されています。",
   "openingHoursJa": "天守閣は9:00〜18:00（最終入館17:30）。12月28日〜1月1日は休館。",
@@ -155,7 +167,8 @@
         "Osaka Castle Main Tower museum and 8th-floor observation deck",
         "Otemon Gate and giant stone walls",
         "Osaka Castle Park"
-      ]
+      ],
+      "notes": "Main Tower museum admission is ¥1,200 for adults; entry to Osaka Castle Park grounds is free, while individual park facilities charge separately."
     },
     "ja": {
       "name": "大阪城",
@@ -164,7 +177,8 @@
         "大阪城天守閣と8階展望台",
         "大手門と巨石・蛸石",
         "四季を彩る大阪城公園"
-      ]
+      ],
+      "notes": "天守閣の通常入館料は大人1,200円です。大阪城公園の入園は無料で、園内の各施設は別途料金が必要です。"
     }
   },
   "municipalityId": "Osaka:osaka",
@@ -209,9 +223,9 @@
       "max": 1200
     },
     "scope": "general_entry",
-    "basis": "Official Osaka Castle Main Tower museum fee table lists ordinary adult museum admission at ¥1,200 (Main Tower museum only; Osaka Castle Park grounds are free to enter; student and group rates excluded).",
+    "basis": "Official Osaka Castle fee table lists ordinary adult admission at ¥1,200; student and group rates excluded.",
     "sourceUrls": ["https://www.osakacastle.net/guide/"],
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

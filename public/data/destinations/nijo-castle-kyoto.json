@@ -103,6 +103,12 @@
         "url": "https://nijo-jocastle.city.kyoto.lg.jp/",
         "title": "Nijo Castle (Kyoto)",
         "accessedAt": "2026-08-13"
+      },
+      {
+        "type": "official",
+        "url": "https://nijo-jocastle.city.kyoto.lg.jp/guide/annai/?lang=en",
+        "title": "Nijo-jo Castle official visitor guide",
+        "accessedAt": "2026-12-08"
       }
     ],
     "reviewedAt": "2026-12-08T00:00:00Z",

@@ -209,8 +209,12 @@ describe("KAI-306 reviewed destination sample", () => {
       "Osaka Castle Park",
     ]);
     expect(osaka.highlights).toEqual(osaka.content?.en?.highlights);
-    expect(osaka.admission?.basis).toMatch(/Main Tower museum/i);
-    expect(osaka.admission?.basis).toMatch(/Park grounds are free/i);
+    expect(osaka.content?.en?.notes).toMatch(/Main Tower museum/i);
+    expect(osaka.content?.en?.notes).toMatch(/Park grounds is free/i);
+    expect(osaka.content?.ja?.notes).toContain("大阪城公園の入園は無料");
+    expect(osaka.editorial?.sources?.map((s) => s.url)).toContain(
+      "https://osaka-info.jp/en/spot/osaka-castle-park/",
+    );
 
     const hakone = destination("hakone-open-air-museum");
     expect(hakone.description).not.toMatch(/120/);
@@ -221,6 +225,18 @@ describe("KAI-306 reviewed destination sample", () => {
     );
     expect(hakone.content?.ja?.openingHours).toBe(
       "9:00〜17:00、年中無休（最終入館16:30）。",
+    );
+    expect(hakone.editorial?.sources?.map((s) => s.url)).toEqual(
+      expect.arrayContaining([
+        "https://www.hakone-oam.or.jp/en/permanentexhibits/",
+        "https://www.hakone-oam.or.jp/en/info/",
+      ]),
+    );
+    expect(hakone.editorial?.fieldSources?.description?.[0]?.url).toBe(
+      "https://www.hakone-oam.or.jp/en/permanentexhibits/",
+    );
+    expect(hakone.editorial?.fieldSources?.openingHours?.[0]?.url).toBe(
+      "https://www.hakone-oam.or.jp/en/info/",
     );
   });
 });

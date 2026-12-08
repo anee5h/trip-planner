@@ -25,7 +25,7 @@ This is a read-only snapshot from the canonical destination catalogue. It does n
 | matsumoto-castle-nagano | variable | 1200–1300 JPY | https://www.matsumoto-castle.jp/topics/8173.html / 2026-08-28 | Existing variable/date-or-product-dependent fact included to test defensible range/product separation. |
 | national-museum-of-nature-and-science | fixed | 630–630 JPY | https://www.kahaku.go.jp/riyou/nyukan-annai/ / 2026-08-28 | Existing verified fixed fact included for source freshness and product-basis review. |
 | osaka-aquarium-kaiyukan | variable | 2800–3500 JPY | https://www.kaiyukan.com/info/ticket/kaiyukan/ / 2026-08-28 | Existing variable/date-or-product-dependent fact included to test defensible range/product separation. |
-| osaka-castle | fixed | 1200–1200 JPY | https://www.osakacastle.net/guide/ / 2026-12-08 | Existing verified fixed fact included for source freshness and product-basis review. |
+| osaka-castle | fixed | 1200–1200 JPY | https://www.osakacastle.net/guide/ / 2026-08-28 | Existing verified fixed fact included for source freshness and product-basis review. |
 | sapporo-beer-museum | fixed | 1000–1000 JPY | https://www.sapporobeer.jp/brewery/s_museum/kengaku/ / 2026-08-28 | Existing verified fixed fact included for source freshness and product-basis review. |
 | shibuya-sky-shibuya | variable | variable | https://www.shibuya-scramble-square.com/sky/ / 2026-08-29 | Existing variable/date-or-product-dependent fact included to test defensible range/product separation. |
 | teamlab-borderless-azabudai | variable | variable | https://www.teamlab.art/e/borderless-azabudai/ / 2026-08-28 | Existing variable/date-or-product-dependent fact included to test defensible range/product separation. |
