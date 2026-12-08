@@ -50,8 +50,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hakone_Open-air_Museum_20211202-5.jpg"
   },
   "officialWebsite": "https://www.hakone-oam.or.jp/",
-  "businessHours": "Open daily; hours vary by season (see official site)",
-  "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+  "businessHours": "09:00–17:00 year-round (last admission 16:30).",
+  "openingHoursJa": "9:00〜17:00、年中無休（最終入館16:30）。",
   "municipalityId": "Kanagawa:hakone",
   "status": "published",
   "travelEstimate": {
@@ -189,5 +189,11 @@
   "wikipediaLanguage": "en",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Hakone_Open-Air_Museum",
   "wikipediaPageId": 31515187,
-  "wikidataId": "Q1134422"
+  "wikidataId": "Q1134422",
+  "openingHours": "09:00–17:00 year-round (last admission 16:30).",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-08",
+    "sourceUrl": "https://www.hakone-oam.or.jp/en/info/",
+    "lastAdmission": "16:30"
+  }
 }

@@ -7729,6 +7729,701 @@
         }
       ],
       "baseCommit": "a420dee69e35576afdb9c544629bc213c9065ea7"
+    },
+    {
+      "id": "kai306-visitor-hours-20261208",
+      "sequence": 10,
+      "date": "2026-12-08",
+      "sourceCheckedOn": "2026-12-08",
+      "title": "Verify visitor hours at three golden destinations",
+      "baseCommit": "aea54634eeeda3f01a274c1de35eb37a96ca31f6",
+      "pr": {
+        "label": "December visitor information follow-up",
+        "status": "Prepared for review",
+        "url": null
+      },
+      "validation": {
+        "automated": [],
+        "manual": [
+          "Compared the bilingual schedules with the cited operator pages."
+        ]
+      },
+      "beforeCanonicalSha256": "2188fa5caf157e7d5bdd9921ae083f4f59b2d7cab66ecdc9f68bb128bd7a5d52",
+      "afterCanonicalSha256": "3d4c76108c1cc535484727865c7b2e9f3522a092c2517b4304a3e654f5bae244",
+      "records": [
+        {
+          "id": "nijo-castle-kyoto",
+          "outcomeBefore": "FAIL",
+          "adjudicatedOutcome": "FAIL",
+          "adjudicationBasis": "manual",
+          "originalFinding": "The destination remains in the frozen audit follow-up set.",
+          "currentObservation": "The catalogue schedule was stale or omitted the operator’s verified hours.",
+          "correctedFields": [
+            "businessHours",
+            "openingHours",
+            "openingHoursJa",
+            "openingHoursMetadata"
+          ],
+          "sources": [
+            {
+              "url": "https://nijo-jocastle.city.kyoto.lg.jp/guide/annai/?lang=en",
+              "checkedOn": "2026-12-08",
+              "observation": "Official visitor hours specify last grounds admission at 16:00, 17:00 closing, and different closure schedules for individual palaces."
+            }
+          ],
+          "adjudicationNote": "Updated the EN and JA hours and recorded the official source.",
+          "residual": [
+            "This visit-hours check does not reassess the other golden-dataset criteria."
+          ],
+          "changes": [
+            {
+              "path": ["businessHours"],
+              "beforePresent": true,
+              "before": "09:00 - 17:00 (Daily)",
+              "afterPresent": true,
+              "after": "08:45–17:00 (last admission 16:00). Castle grounds closed Dec 29–31; the palaces have separate closure dates.",
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "prefecture",
+                "region",
+                "coordinates",
+                "tags",
+                "rating",
+                "ratings",
+                "categories",
+                "status",
+                "travelEstimate",
+                "collections",
+                "transportOptions",
+                "budget",
+                "heroImage",
+                "description",
+                "walkingMin",
+                "indoorPercent",
+                "totalTripHours",
+                "relationships",
+                "image",
+                "highlights",
+                "weatherDependence",
+                "comfort",
+                "reservation",
+                "parking",
+                "walkingIntensity",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "role",
+                "placeType",
+                "areaId",
+                "officialWebsite",
+                "businessHours",
+                "editorial",
+                "notesJa",
+                "reservationJa",
+                "parkingJa",
+                "openingHoursJa",
+                "nearHubs",
+                "content",
+                "municipalityId",
+                "imageMetadata",
+                "seasonMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId",
+                "closurePeriods"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "prefecture",
+                "region",
+                "coordinates",
+                "tags",
+                "rating",
+                "ratings",
+                "categories",
+                "status",
+                "travelEstimate",
+                "collections",
+                "transportOptions",
+                "budget",
+                "heroImage",
+                "description",
+                "walkingMin",
+                "indoorPercent",
+                "totalTripHours",
+                "relationships",
+                "image",
+                "highlights",
+                "weatherDependence",
+                "comfort",
+                "reservation",
+                "parking",
+                "walkingIntensity",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "role",
+                "placeType",
+                "areaId",
+                "officialWebsite",
+                "businessHours",
+                "editorial",
+                "notesJa",
+                "reservationJa",
+                "parkingJa",
+                "openingHoursJa",
+                "nearHubs",
+                "content",
+                "municipalityId",
+                "imageMetadata",
+                "seasonMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId",
+                "closurePeriods",
+                "openingHours",
+                "openingHoursMetadata"
+              ]
+            },
+            {
+              "path": ["openingHoursJa"],
+              "beforePresent": true,
+              "before": "09:00 - 17:00 (最終入場 16:30)",
+              "afterPresent": true,
+              "after": "8:45〜17:00（最終入城16:00）。12月29〜31日は休城。各御殿の休館日は別途ご確認ください。"
+            },
+            {
+              "path": ["openingHours"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "08:45–17:00 (last admission 16:00). Castle grounds closed Dec 29–31; the palaces have separate closure dates."
+            },
+            {
+              "path": ["openingHoursMetadata"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "verifiedAt": "2026-12-08",
+                "sourceUrl": "https://nijo-jocastle.city.kyoto.lg.jp/guide/annai/?lang=en",
+                "lastAdmission": "16:00",
+                "closedDays": "Dec 29–31"
+              }
+            }
+          ],
+          "auditReconciliations": []
+        },
+        {
+          "id": "osaka-castle",
+          "outcomeBefore": "FAIL",
+          "adjudicatedOutcome": "FAIL",
+          "adjudicationBasis": "manual",
+          "originalFinding": "The destination remains in the frozen audit follow-up set.",
+          "currentObservation": "The catalogue schedule was stale or omitted the operator’s verified hours.",
+          "correctedFields": [
+            "businessHours",
+            "openingHours",
+            "openingHoursJa",
+            "openingHoursMetadata"
+          ],
+          "sources": [
+            {
+              "url": "https://osakacastle.net/guide/",
+              "checkedOn": "2026-12-08",
+              "observation": "The operator lists the castle museum as open until 18:00, last admission at 17:30, with the year-end closure shown separately."
+            }
+          ],
+          "adjudicationNote": "Updated the EN and JA hours and recorded the official source.",
+          "residual": [
+            "This visit-hours check does not reassess the other golden-dataset criteria."
+          ],
+          "changes": [
+            {
+              "path": ["businessHours"],
+              "beforePresent": true,
+              "before": "09:00 - 17:00 (Last admission 16:30)",
+              "afterPresent": true,
+              "after": "Castle museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1.",
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "prefecture",
+                "region",
+                "coordinates",
+                "tags",
+                "rating",
+                "ratings",
+                "categories",
+                "status",
+                "travelEstimate",
+                "collections",
+                "transportOptions",
+                "budget",
+                "heroImage",
+                "description",
+                "notes",
+                "season",
+                "walkingMin",
+                "indoorPercent",
+                "totalTripHours",
+                "bestMonths",
+                "relationships",
+                "image",
+                "highlights",
+                "bestSeason",
+                "weatherDependence",
+                "comfort",
+                "reservation",
+                "parking",
+                "walkingIntensity",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "role",
+                "placeType",
+                "areaId",
+                "officialWebsite",
+                "businessHours",
+                "nearHubs",
+                "editorial",
+                "notesJa",
+                "reservationJa",
+                "parkingJa",
+                "openingHoursJa",
+                "content",
+                "municipalityId",
+                "seasonMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId",
+                "closurePeriods"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "prefecture",
+                "region",
+                "coordinates",
+                "tags",
+                "rating",
+                "ratings",
+                "categories",
+                "status",
+                "travelEstimate",
+                "collections",
+                "transportOptions",
+                "budget",
+                "heroImage",
+                "description",
+                "notes",
+                "season",
+                "walkingMin",
+                "indoorPercent",
+                "totalTripHours",
+                "bestMonths",
+                "relationships",
+                "image",
+                "highlights",
+                "bestSeason",
+                "weatherDependence",
+                "comfort",
+                "reservation",
+                "parking",
+                "walkingIntensity",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "role",
+                "placeType",
+                "areaId",
+                "officialWebsite",
+                "businessHours",
+                "nearHubs",
+                "editorial",
+                "notesJa",
+                "reservationJa",
+                "parkingJa",
+                "openingHoursJa",
+                "content",
+                "municipalityId",
+                "seasonMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId",
+                "closurePeriods",
+                "openingHours",
+                "openingHoursMetadata"
+              ]
+            },
+            {
+              "path": ["openingHoursJa"],
+              "beforePresent": true,
+              "before": "09:00 - 17:00 (最終入場 16:30)",
+              "afterPresent": true,
+              "after": "天守閣は9:00〜18:00（最終入館17:30）。12月28日〜1月1日は休館。"
+            },
+            {
+              "path": ["openingHours"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "Castle museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1."
+            },
+            {
+              "path": ["openingHoursMetadata"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "verifiedAt": "2026-12-08",
+                "sourceUrl": "https://osakacastle.net/guide/",
+                "lastAdmission": "17:30",
+                "closedDays": "Dec 28–Jan 1"
+              }
+            }
+          ],
+          "auditReconciliations": []
+        },
+        {
+          "id": "hakone-open-air-museum",
+          "outcomeBefore": "FAIL",
+          "adjudicatedOutcome": "FAIL",
+          "adjudicationBasis": "manual",
+          "originalFinding": "The destination remains in the frozen audit follow-up set.",
+          "currentObservation": "The catalogue schedule was stale or omitted the operator’s verified hours.",
+          "correctedFields": [
+            "businessHours",
+            "openingHours",
+            "openingHoursJa",
+            "openingHoursMetadata"
+          ],
+          "sources": [
+            {
+              "url": "https://www.hakone-oam.or.jp/en/info/",
+              "checkedOn": "2026-12-08",
+              "observation": "The museum lists uniform year-round hours and last admission 30 minutes before close."
+            }
+          ],
+          "adjudicationNote": "Updated the EN and JA hours and recorded the official source.",
+          "residual": [
+            "This visit-hours check does not reassess the other golden-dataset criteria."
+          ],
+          "changes": [
+            {
+              "path": ["businessHours"],
+              "beforePresent": true,
+              "before": "Open daily; hours vary by season (see official site)",
+              "afterPresent": true,
+              "after": "09:00–17:00 year-round (last admission 16:30).",
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "coordinates",
+                "categories",
+                "tags",
+                "description",
+                "highlights",
+                "notes",
+                "transportOptions",
+                "recommendedVisitHours",
+                "walkingIntensity",
+                "ratings",
+                "reservation",
+                "parking",
+                "heroImage",
+                "image",
+                "imageMetadata",
+                "officialWebsite",
+                "businessHours",
+                "openingHoursJa",
+                "municipalityId",
+                "status",
+                "travelEstimate",
+                "ratingsSchemaVersion",
+                "collections",
+                "relationships",
+                "content",
+                "editorial",
+                "ratingMetadata",
+                "season",
+                "bestMonths",
+                "bestSeason",
+                "seasonMetadata",
+                "walkingMin",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "coordinates",
+                "categories",
+                "tags",
+                "description",
+                "highlights",
+                "notes",
+                "transportOptions",
+                "recommendedVisitHours",
+                "walkingIntensity",
+                "ratings",
+                "reservation",
+                "parking",
+                "heroImage",
+                "image",
+                "imageMetadata",
+                "officialWebsite",
+                "businessHours",
+                "openingHoursJa",
+                "municipalityId",
+                "status",
+                "travelEstimate",
+                "ratingsSchemaVersion",
+                "collections",
+                "relationships",
+                "content",
+                "editorial",
+                "ratingMetadata",
+                "season",
+                "bestMonths",
+                "bestSeason",
+                "seasonMetadata",
+                "walkingMin",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId",
+                "openingHours",
+                "openingHoursMetadata"
+              ]
+            },
+            {
+              "path": ["openingHoursJa"],
+              "beforePresent": true,
+              "before": "毎日開館（時期により異なる・公式サイトで確認）",
+              "afterPresent": true,
+              "after": "9:00〜17:00、年中無休（最終入館16:30）。"
+            },
+            {
+              "path": ["openingHours"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "09:00–17:00 year-round (last admission 16:30)."
+            },
+            {
+              "path": ["openingHoursMetadata"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "verifiedAt": "2026-12-08",
+                "sourceUrl": "https://www.hakone-oam.or.jp/en/info/",
+                "lastAdmission": "16:30"
+              }
+            }
+          ],
+          "auditReconciliations": []
+        }
+      ]
+    },
+    {
+      "id": "kai330-facility-scope-20261208",
+      "sequence": 11,
+      "date": "2026-12-08",
+      "title": "Keep holiday schedules scoped to the relevant facility",
+      "baseCommit": "aea54634eeeda3f01a274c1de35eb37a96ca31f6",
+      "pr": {
+        "label": "December visitor information follow-up",
+        "status": "Prepared for review",
+        "url": null
+      },
+      "reason": "Hiroshima Castle’s Ninomaru buildings publish 2026 closure dates, and the closed keep’s historical price no longer applies. Iwami Ginzan’s paid galleries are under renovation. Neither schedule establishes an annual closure of the entire destination.",
+      "sources": [
+        {
+          "url": "https://hiroshimacastle.jp/",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "url": "https://dive-hiroshima.com/en/explore/1173/",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "url": "https://ginzan.city.oda.lg.jp/",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "validation": {
+        "automated": [],
+        "manual": [
+          "Checked the castle and visitor center scopes against the cited operator information."
+        ]
+      },
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "3d4c76108c1cc535484727865c7b2e9f3522a092c2517b4304a3e654f5bae244",
+      "afterCanonicalSha256": "e3c4552a1e44ba360bdc3325afd9cb4751f8c6ceb4f7d6c395793e2d0732502b",
+      "records": [
+        {
+          "id": "hiroshima-castle",
+          "changes": [
+            {
+              "path": ["businessHours"],
+              "beforePresent": true,
+              "before": "Ninomaru grounds Apr–Sep 09:00–17:30 (last entry 17:00), Oct–Mar 09:00–16:30 (last entry 16:00); closed Dec 8 & Dec 29–31. Keep interior closed.",
+              "afterPresent": true,
+              "after": "Ninomaru buildings: Apr–Sep 09:00–17:30; Oct–Mar 09:00–16:30. Last entry 30 minutes before closing. Closed Dec 8 and Dec 29–31 in 2026. Castle keep interior closed; exterior viewable."
+            },
+            {
+              "path": ["openingHoursJa"],
+              "beforePresent": true,
+              "before": "二の丸跡は4〜9月 9:00〜17:30（最終入場17:00）、10〜3月 9:00〜16:30（最終入場16:00）。12月8日・12月29日〜31日は休城。天守内部は2026年3月22日から長期閉鎖中（外観のみ見学可）。",
+              "afterPresent": true,
+              "after": "二の丸復元建物は4〜9月9:00〜17:30、10〜3月9:00〜16:30（最終入場は閉館30分前）。2026年は12月8日と12月29〜31日に休館。天守内部は閉鎖中（外観のみ見学可）。"
+            },
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "verified_paid",
+              "afterPresent": true,
+              "after": "verified_free",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 370,
+              "afterPresent": true,
+              "after": 0
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 370,
+              "afterPresent": true,
+              "after": 0
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Verified admission ¥370 (ledger LEDGER_VERIFIED); source: https://hiroshimacastle.jp/",
+              "afterPresent": true,
+              "after": "FREE_ENTRY: The official Hiroshima Castle visitor guide (hiroshimacastle.jp/information#ninomaru) lists Ninomaru building admission as 無料 (free); the castle keep interior closed in March 2026 and is outside this admission scope."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://hiroshimacastle.jp/"],
+              "afterPresent": true,
+              "after": ["https://hiroshimacastle.jp/information#ninomaru"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-14",
+              "afterPresent": true,
+              "after": "2026-12-08"
+            },
+            {
+              "path": ["admission", "reviewIntervalMonths"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 12
+            }
+          ]
+        },
+        {
+          "id": "iwami-ginzan-shimane",
+          "changes": [
+            {
+              "path": ["businessHours"],
+              "beforePresent": true,
+              "before": "Ryugenji Mabu tunnel: 09:00–17:00 (Dec–Feb 09:00–16:00), last entry 10 min before close, closed Jan 1. World Heritage Center: 08:30–17:30 (exhibits 09:00–17:00, last 16:30), closed last Tue monthly + New Year.",
+              "afterPresent": true,
+              "after": "Ryugenji Mabu tunnel: 09:00–17:00 (Dec–Feb 09:00–16:00), last entry 10 min before close, closed Jan 1. World Heritage Center: 08:30–17:30 (exhibits 09:00–17:00, last 16:30), closed last Tue monthly + New Year. The center’s paid galleries are closed for renovation through March 2027 (planned)."
+            },
+            {
+              "path": ["openingHoursJa"],
+              "beforePresent": true,
+              "before": "龍源寺間歩：9:00〜17:00（12〜2月は9:00〜16:00）、最終入場は閉場10分前、1月1日休み。世界遺産センター：8:30〜17:30（展示は9:00〜17:00・最終16:30）、毎月最終火曜日と年末年始休館。",
+              "afterPresent": true,
+              "after": "龍源寺間歩：9:00〜17:00（12〜2月は9:00〜16:00）、最終入場は閉場10分前、1月1日休み。世界遺産センター：8:30〜17:30（展示は9:00〜17:00・最終16:30）、毎月最終火曜日と年末年始休館。 有料展示室は2027年3月まで改修のため休止予定。"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -82,9 +82,9 @@
     "max": 7
   },
   "officialWebsite": "https://www.ginzan-wm.jp/",
-  "businessHours": "Ryugenji Mabu tunnel: 09:00–17:00 (Dec–Feb 09:00–16:00), last entry 10 min before close, closed Jan 1. World Heritage Center: 08:30–17:30 (exhibits 09:00–17:00, last 16:30), closed last Tue monthly + New Year.",
+  "businessHours": "Ryugenji Mabu tunnel: 09:00–17:00 (Dec–Feb 09:00–16:00), last entry 10 min before close, closed Jan 1. World Heritage Center: 08:30–17:30 (exhibits 09:00–17:00, last 16:30), closed last Tue monthly + New Year. The center’s paid galleries are closed for renovation through March 2027 (planned).",
   "municipalityId": "Shimane:oda",
-  "openingHoursJa": "龍源寺間歩：9:00〜17:00（12〜2月は9:00〜16:00）、最終入場は閉場10分前、1月1日休み。世界遺産センター：8:30〜17:30（展示は9:00〜17:00・最終16:30）、毎月最終火曜日と年末年始休館。",
+  "openingHoursJa": "龍源寺間歩：9:00〜17:00（12〜2月は9:00〜16:00）、最終入場は閉場10分前、1月1日休み。世界遺産センター：8:30〜17:30（展示は9:00〜17:00・最終16:30）、毎月最終火曜日と年末年始休館。 有料展示室は2027年3月まで改修のため休止予定。",
   "transportMetadata": {
     "method": "legacy-fallback",
     "modelVersion": "transport-access-v1",

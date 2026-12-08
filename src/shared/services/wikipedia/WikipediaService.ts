@@ -1,3 +1,4 @@
+import { fetchWithDeadline } from "../http/fetchWithDeadline";
 import {
   extractWikipediaMapping,
   titleMatchesDestination,
@@ -153,7 +154,7 @@ function candidateFromData(
 async function fetchJson(url: string): Promise<unknown | null> {
   let response: Response;
   try {
-    response = await fetch(url);
+    response = await fetchWithDeadline(url);
   } catch (error) {
     throw new WikipediaRequestError("Wikipedia request failed", {
       cause: error,

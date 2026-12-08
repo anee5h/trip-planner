@@ -1,3 +1,4 @@
+import type { User } from "@supabase/supabase-js";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { recommendationAnalytics } from "../RecommendationAnalyticsService";
 import { ANALYTICS_SCHEMA_VERSION } from "../RecommendationAnalyticsTypes";
@@ -139,11 +140,69 @@ describe("RecommendationAnalyticsService Unit Tests", () => {
     expect(event).not.toHaveProperty("userId");
   });
 
-  it("does not emit signup completion for an OAuth callback without a new-account signal", () => {
-    recommendationAnalytics.markPendingSignup("google", "auth_modal");
+  it.each([
+    ["google", 500, null, "signup_completed"],
+    ["google", 86_400_000, null, "login_completed"],
+    ["email", 86_400_000, 500, "signup_completed"],
+    ["email", 86_400_000, 86_400_000, "login_completed"],
+  ] as const)(
+    "tracks %s auth once with its correct outcome (%i ms account age)",
+    (provider, accountAge, confirmationAge, outcome) => {
+      const now = Date.now();
+      const user = {
+        app_metadata: { provider },
+        created_at: new Date(now - accountAge).toISOString(),
+        last_sign_in_at: new Date(now).toISOString(),
+        email_confirmed_at:
+          confirmationAge === null
+            ? undefined
+            : new Date(now - confirmationAge).toISOString(),
+      } as User;
+      recommendationAnalytics.markPendingSignup(provider, "bucket_list_save");
+      expect(recommendationAnalytics.trackAuthCompletion(user)).toBe(true);
+      expect(recommendationAnalytics.trackAuthCompletion(user)).toBe(false);
+      expect(recommendationAnalytics.getQueue()).toEqual([
+        expect.objectContaining({
+          eventType: outcome,
+          authProvider: provider,
+          source: "bucket_list_save",
+        }),
+      ]);
+    },
+  );
 
-    expect(recommendationAnalytics.trackPendingSignupCompletion()).toBe(false);
-    expect(recommendationAnalytics.trackPendingSignupCompletion()).toBe(false);
+  it("ignores re-emitted sign-ins from an older session", () => {
+    const timestamp = new Date(Date.now() - 180_000).toISOString();
+    expect(
+      recommendationAnalytics.trackAuthCompletion({
+        app_metadata: { provider: "google" },
+        created_at: timestamp,
+        last_sign_in_at: timestamp,
+      } as User),
+    ).toBe(false);
+    expect(recommendationAnalytics.getQueue()).toHaveLength(0);
+  });
+
+  it("tolerates small client-behind-server clock skew on auth completion", () => {
+    const timestamp = new Date(Date.now() + 5_000).toISOString();
+    expect(
+      recommendationAnalytics.trackAuthCompletion({
+        app_metadata: { provider: "google" },
+        created_at: timestamp,
+        last_sign_in_at: timestamp,
+      } as User),
+    ).toBe(true);
+    expect(recommendationAnalytics.getQueue()[0]).toMatchObject({
+      eventType: "signup_completed",
+      authProvider: "google",
+    });
+  });
+
+  it("does not emit signup_error when an OAuth callback fails after a sign-in attempt", () => {
+    recommendationAnalytics.markPendingSignup("google", "auth_modal", "signin");
+    expect(
+      recommendationAnalytics.trackPendingSignupError("oauth_callback"),
+    ).toBe(false);
     expect(recommendationAnalytics.getQueue()).toHaveLength(0);
   });
 

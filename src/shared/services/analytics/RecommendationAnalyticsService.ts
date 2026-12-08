@@ -1,3 +1,5 @@
+import type { User } from "@supabase/supabase-js";
+import { LINE_AUTH_PROVIDER } from "@/shared/services/auth/lineLogin";
 import { generateUUID } from "@/shared/utils/uuid";
 import { ANALYTICS_SCHEMA_VERSION } from "./RecommendationAnalyticsTypes";
 import type {
@@ -21,6 +23,10 @@ const DEDUP_WINDOW_MS = 2000;
 const MAX_QUEUE_SIZE = 200;
 const PENDING_SIGNUP_STORAGE_KEY = "meguruto_pending_signup";
 const PENDING_SIGNUP_TTL_MS = 10 * 60 * 1000;
+const AUTH_COMPLETION_STORAGE_KEY = "meguruto_auth_completion";
+const AUTH_EVENT_MAX_AGE_MS = 2 * 60 * 1000;
+const AUTH_CLOCK_SKEW_TOLERANCE_MS = 60 * 1000;
+const FIRST_SIGN_IN_TOLERANCE_MS = 2000;
 const SIGNUP_CTA_IMPRESSION_STORAGE_KEY = "meguruto_signup_cta_impression";
 
 class RecommendationAnalyticsService {
@@ -28,6 +34,7 @@ class RecommendationAnalyticsService {
   private recentEvents: Map<string, number> = new Map();
   private sessionId: string = "";
   private initialized: boolean = false;
+  private trackedSignInAt = 0;
 
   private initSession(): void {
     try {
@@ -95,11 +102,13 @@ class RecommendationAnalyticsService {
 
   public resetForTesting(): void {
     this.recentEvents.clear();
+    this.trackedSignInAt = 0;
     this.clearQueue();
     telemetryPipeline.purge();
     this.clearPendingSignup();
     try {
       window.sessionStorage?.removeItem(SIGNUP_CTA_IMPRESSION_STORAGE_KEY);
+      window.localStorage?.removeItem(AUTH_COMPLETION_STORAGE_KEY);
     } catch {
       // Ignore storage failures in tests and privacy-restricted browsers.
     }
@@ -398,11 +407,12 @@ class RecommendationAnalyticsService {
     authProvider: SignupAuthProvider,
     source: SignupSource = "auth_modal",
     locale: "en" | "ja" = "en",
+    eventType: "signup_completed" | "login_completed" = "signup_completed",
   ): boolean {
-    const base = this.createBaseEvent("signup_completed", locale);
+    const base = this.createBaseEvent(eventType, locale);
     return this.emitEvent({
       ...base,
-      eventType: "signup_completed",
+      eventType,
       source,
       source_surface: source,
       device_class: this.getDeviceClass(),
@@ -447,6 +457,7 @@ class RecommendationAnalyticsService {
   public markPendingSignup(
     authProvider: SignupAuthProvider,
     source: SignupSource = "header",
+    mode: "signup" | "signin" = "signup",
   ): void {
     if (!hasAnalyticsConsent()) return;
 
@@ -454,7 +465,7 @@ class RecommendationAnalyticsService {
       if (typeof window === "undefined" || !window.sessionStorage) return;
       window.sessionStorage.setItem(
         PENDING_SIGNUP_STORAGE_KEY,
-        JSON.stringify({ authProvider, source, createdAt: Date.now() }),
+        JSON.stringify({ authProvider, source, mode, createdAt: Date.now() }),
       );
     } catch {
       // Auth navigation still works when sessionStorage is unavailable.
@@ -472,6 +483,7 @@ class RecommendationAnalyticsService {
   private consumePendingSignup(): {
     authProvider: SignupAuthProvider;
     source: SignupSource;
+    mode: "signup" | "signin";
   } | null {
     try {
       if (typeof window === "undefined" || !window.sessionStorage) return null;
@@ -480,6 +492,7 @@ class RecommendationAnalyticsService {
       const parsed = JSON.parse(raw) as {
         authProvider?: SignupAuthProvider;
         source?: SignupSource;
+        mode?: "signup" | "signin";
         createdAt?: number;
       } | null;
       this.clearPendingSignup();
@@ -504,6 +517,7 @@ class RecommendationAnalyticsService {
       return {
         authProvider: parsed.authProvider,
         source: parsed.source ?? "header",
+        mode: parsed.mode === "signin" ? "signin" : "signup",
       };
     } catch {
       this.clearPendingSignup();
@@ -511,21 +525,67 @@ class RecommendationAnalyticsService {
     }
   }
 
-  /**
-   * OAuth sign-in callbacks currently expose no reliable new-account signal.
-   * Consume the marker without emitting signup_completed; emitting it here
-   * would misclassify existing-user logins as conversions.
-   */
-  public trackPendingSignupCompletion(): boolean {
+  public trackAuthCompletion(user: User): boolean {
     if (!hasAnalyticsConsent()) return false;
-    this.consumePendingSignup();
-    return false;
+    const signInAt = Date.parse(user.last_sign_in_at ?? "");
+    const age = Date.now() - signInAt;
+    if (
+      !Number.isFinite(age) ||
+      age < -AUTH_CLOCK_SKEW_TOLERANCE_MS ||
+      age > AUTH_EVENT_MAX_AGE_MS ||
+      this.trackedSignInAt === signInAt
+    ) {
+      return false;
+    }
+
+    // Supabase can emit SIGNED_IN again when another tab gains focus.
+    this.trackedSignInAt = signInAt;
+    try {
+      if (
+        localStorage.getItem(AUTH_COMPLETION_STORAGE_KEY) === String(signInAt)
+      ) {
+        return false;
+      }
+      localStorage.setItem(AUTH_COMPLETION_STORAGE_KEY, String(signInAt));
+    } catch {
+      // The in-memory guard still covers repeated events in this tab.
+    }
+
+    const pending = this.consumePendingSignup();
+    const provider =
+      user.app_metadata.provider === LINE_AUTH_PROVIDER
+        ? "line"
+        : user.app_metadata.provider;
+    if (
+      provider !== "email" &&
+      provider !== "google" &&
+      provider !== "twitter" &&
+      provider !== "line"
+    )
+      return false;
+
+    const createdAt = Date.parse(user.created_at);
+    const confirmedAt = Date.parse(user.email_confirmed_at ?? "");
+    // An email link can be opened long after the account was created.
+    // For email, initial confirmation is a better signal than creation.
+    const firstSignInAt =
+      provider === "email" && Number.isFinite(confirmedAt)
+        ? confirmedAt
+        : createdAt;
+    const isSignup =
+      Math.abs(signInAt - firstSignInAt) <= FIRST_SIGN_IN_TOLERANCE_MS;
+    return this.trackSignupCompleted(
+      provider,
+      pending?.authProvider === provider ? pending.source : "auth_modal",
+      this.getCurrentLocale(),
+      isSignup ? "signup_completed" : "login_completed",
+    );
   }
 
   public trackPendingSignupError(errorType: SignupErrorType): boolean {
     if (!hasAnalyticsConsent()) return false;
     const pending = this.consumePendingSignup();
-    return pending
+    return pending && pending.mode === "signup"
       ? this.trackSignupError(
           pending.source,
           errorType,
@@ -557,6 +617,7 @@ class RecommendationAnalyticsService {
       event.eventType !== "signup_cta_click" &&
       event.eventType !== "signup_started" &&
       event.eventType !== "signup_completed" &&
+      event.eventType !== "login_completed" &&
       event.eventType !== "signup_error" &&
       event.eventType !== "signup_dismissed"
     ) {
@@ -578,7 +639,7 @@ class RecommendationAnalyticsService {
         locale: event.locale,
         schema_version: event.schemaVersion,
       };
-      if ("source" in event) params.source = event.source;
+      if ("source" in event) params.signup_source = event.source;
       if ("source_surface" in event) {
         params.source_surface = event.source_surface;
       }
@@ -600,12 +661,14 @@ class RecommendationAnalyticsService {
   public purgeForMissingConsent(): void {
     this.eventQueue = [];
     this.recentEvents.clear();
+    this.trackedSignInAt = 0;
     this.sessionId = "";
     this.initialized = false;
     telemetryPipeline.purge();
 
     try {
       window.localStorage?.removeItem(EVENT_QUEUE_STORAGE_KEY);
+      window.localStorage?.removeItem(AUTH_COMPLETION_STORAGE_KEY);
     } catch {
       // Clearing session storage is independent of local storage availability.
     }

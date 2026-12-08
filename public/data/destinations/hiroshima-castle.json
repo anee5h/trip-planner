@@ -128,7 +128,7 @@
     "confidence": "low"
   },
   "officialWebsite": "https://hiroshimacastle.jp/",
-  "businessHours": "Ninomaru grounds Apr–Sep 09:00–17:30 (last entry 17:00), Oct–Mar 09:00–16:30 (last entry 16:00); closed Dec 8 & Dec 29–31. Keep interior closed.",
+  "businessHours": "Ninomaru buildings: Apr–Sep 09:00–17:30; Oct–Mar 09:00–16:30. Last entry 30 minutes before closing. Closed Dec 8 and Dec 29–31 in 2026. Castle keep interior closed; exterior viewable.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Ninomaru%2C_Hiroshima_Castle%2C_West_view_20190417_1.jpg/1920px-Ninomaru%2C_Hiroshima_Castle%2C_West_view_20190417_1.jpg",
   "imageMetadata": {
     "source": "Wikimedia Commons",
@@ -137,7 +137,7 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ninomaru,_Hiroshima_Castle,_West_view_20190417_1.jpg"
   },
   "municipalityId": "Hiroshima:hiroshima",
-  "openingHoursJa": "二の丸跡は4〜9月 9:00〜17:30（最終入場17:00）、10〜3月 9:00〜16:30（最終入場16:00）。12月8日・12月29日〜31日は休城。天守内部は2026年3月22日から長期閉鎖中（外観のみ見学可）。",
+  "openingHoursJa": "二の丸復元建物は4〜9月9:00〜17:30、10〜3月9:00〜16:30（最終入場は閉館30分前）。2026年は12月8日と12月29〜31日に休館。天守内部は閉鎖中（外観のみ見学可）。",
   "seasonMetadata": {
     "method": "unknown",
     "modelVersion": "season-model-v1",
@@ -169,17 +169,18 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "verified_paid",
+    "state": "verified_free",
     "provenance": "verified_source",
     "cost": {
       "kind": "bounded",
-      "min": 370,
-      "max": 370
+      "min": 0,
+      "max": 0
     },
     "scope": "general_entry",
-    "basis": "Verified admission ¥370 (ledger LEDGER_VERIFIED); source: https://hiroshimacastle.jp/",
-    "sourceUrls": ["https://hiroshimacastle.jp/"],
-    "checkedAt": "2026-08-14"
+    "basis": "FREE_ENTRY: The official Hiroshima Castle visitor guide (hiroshimacastle.jp/information#ninomaru) lists Ninomaru building admission as 無料 (free); the castle keep interior closed in March 2026 and is outside this admission scope.",
+    "sourceUrls": ["https://hiroshimacastle.jp/information#ninomaru"],
+    "checkedAt": "2026-12-08",
+    "reviewIntervalMonths": 12
   },
   "localTransport": {
     "detail": "Canonical arrival Hiroshima Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",

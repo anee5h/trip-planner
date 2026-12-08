@@ -92,10 +92,10 @@
       {
         "id": "hiroshima-castle",
         "field": "tickets",
-        "old": 0,
-        "value": 370,
-        "evidence": "official Hiroshima Castle site: keep admission 370 yen",
-        "sources": ["https://hiroshimacastle.jp/"]
+        "old": 370,
+        "value": 0,
+        "evidence": "official Hiroshima Castle visitor guide (hiroshimacastle.jp/information#ninomaru): Ninomaru admission is 無料 (free); keep interior closed in March 2026",
+        "sources": ["https://hiroshimacastle.jp/information#ninomaru"]
       },
       {
         "id": "keio-rail-land",
@@ -1705,7 +1705,7 @@
         "action": "set officialWebsite",
         "from": "https://www.rijo-castle.jp/rijo/",
         "to": "https://hiroshimacastle.jp/",
-        "reason": "rijo-castle.jp/rijo/ returns 404; current official site hiroshimacastle.jp (also the ledger ticket source)"
+        "reason": "rijo-castle.jp/rijo/ returns 404; current official site hiroshimacastle.jp"
       }
     ]
   }

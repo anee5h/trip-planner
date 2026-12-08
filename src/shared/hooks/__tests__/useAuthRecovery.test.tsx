@@ -5,6 +5,7 @@ import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { AuthProvider, useAuth } from "../useAuth";
+import { recommendationAnalytics } from "@/shared/services/analytics/RecommendationAnalyticsService";
 import {
   clearPendingPersistenceDraft,
   discardPendingPersistenceHandoff,
@@ -41,7 +42,7 @@ vi.mock("@/shared/utils/pendingAccountDeletion", () => ({
 vi.mock("@/shared/services/analytics/RecommendationAnalyticsService", () => ({
   recommendationAnalytics: {
     trackPendingSignupError: vi.fn(),
-    trackPendingSignupCompletion: vi.fn(),
+    trackAuthCompletion: vi.fn(),
   },
 }));
 vi.mock("../clearProfileOrchestration", () => ({
@@ -234,6 +235,11 @@ describe("AuthProvider recovery confirmation", () => {
     });
     expect(latestAuth?.user?.id).toBe("recovery-user");
     expect(latestAuth?.isPasswordRecovery).toBe(true);
+    vi.mocked(recommendationAnalytics.trackAuthCompletion).mockClear();
+    await act(async () => {
+      authListener?.("SIGNED_IN", session("recovery-user"));
+    });
+    expect(recommendationAnalytics.trackAuthCompletion).not.toHaveBeenCalled();
     await latestAuth?.updatePassword("test-password");
     expect(authMock.updateUser).toHaveBeenCalledWith({
       password: "test-password",

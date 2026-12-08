@@ -1,3 +1,4 @@
+import { fetchWithDeadline } from "../http/fetchWithDeadline";
 import { getJapanWeekday } from "@/shared/utils/season";
 
 const cache = new Map<string, { timestamp: number; data: WeatherForecast[] }>();
@@ -44,7 +45,7 @@ export async function getWeekendWeather(
   const cached = cache.get(cacheKey);
   if (cached && now - cached.timestamp < CACHE_DURATION_MS) return cached.data;
 
-  const res = await fetch(
+  const res = await fetchWithDeadline(
     `https://api.open-meteo.com/v1/forecast?latitude=${lat.toFixed(2)}&longitude=${lng.toFixed(2)}&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=Asia%2FTokyo`,
   );
   if (!res.ok) throw new Error(`Weather request failed: ${res.status}`);
@@ -126,7 +127,7 @@ export async function getWeatherForDate(
   const cached = dateForecastCache.get(cacheKey);
 
   if (!cached || now - cached.timestamp >= CACHE_DURATION_MS) {
-    const res = await fetch(
+    const res = await fetchWithDeadline(
       `https://api.open-meteo.com/v1/forecast?latitude=${lat.toFixed(2)}&longitude=${lng.toFixed(2)}&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=Asia%2FTokyo&forecast_days=16`,
     );
     if (!res.ok) throw new Error(`Weather request failed: ${res.status}`);

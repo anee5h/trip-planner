@@ -464,3 +464,62 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### tachikawa-manga-park
 
 - Changed paths: `heroImage`, `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `image`, `heroImageSubject`.
+
+## 10. Verify visitor hours at three golden destinations
+
+- Date: 2026-12-08 · sources checked: 2026-12-08 · base `aea54634eeeda3f01a274c1de35eb37a96ca31f6`
+- Related PR: December visitor information follow-up (Prepared for review).
+- Canonical SHA-256: `2188fa5caf15` → `3d4c76108c1c`.
+
+**Automated validation**
+
+**Manual review**
+
+- Compared the bilingual schedules with the cited operator pages.
+
+### nijo-castle-kyoto: FAIL → FAIL
+
+- Original finding: The destination remains in the frozen audit follow-up set.
+- Observation at check time: The catalogue schedule was stale or omitted the operator’s verified hours.
+- Corrected fields: `businessHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+- Adjudication (manual): Updated the EN and JA hours and recorded the official source.
+- Source (2026-12-08): [https://nijo-jocastle.city.kyoto.lg.jp/guide/annai/?lang=en](https://nijo-jocastle.city.kyoto.lg.jp/guide/annai/?lang=en) — Official visitor hours specify last grounds admission at 16:00, 17:00 closing, and different closure schedules for individual palaces.
+- Residual: This visit-hours check does not reassess the other golden-dataset criteria.
+
+### osaka-castle: FAIL → FAIL
+
+- Original finding: The destination remains in the frozen audit follow-up set.
+- Observation at check time: The catalogue schedule was stale or omitted the operator’s verified hours.
+- Corrected fields: `businessHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+- Adjudication (manual): Updated the EN and JA hours and recorded the official source.
+- Source (2026-12-08): [https://osakacastle.net/guide/](https://osakacastle.net/guide/) — The operator lists the castle museum as open until 18:00, last admission at 17:30, with the year-end closure shown separately.
+- Residual: This visit-hours check does not reassess the other golden-dataset criteria.
+
+### hakone-open-air-museum: FAIL → FAIL
+
+- Original finding: The destination remains in the frozen audit follow-up set.
+- Observation at check time: The catalogue schedule was stale or omitted the operator’s verified hours.
+- Corrected fields: `businessHours`, `openingHours`, `openingHoursJa`, `openingHoursMetadata`.
+- Adjudication (manual): Updated the EN and JA hours and recorded the official source.
+- Source (2026-12-08): [https://www.hakone-oam.or.jp/en/info/](https://www.hakone-oam.or.jp/en/info/) — The museum lists uniform year-round hours and last admission 30 minutes before close.
+- Residual: This visit-hours check does not reassess the other golden-dataset criteria.
+
+## 11. Keep holiday schedules scoped to the relevant facility
+
+- Date: 2026-12-08.
+- Reason: Hiroshima Castle’s Ninomaru buildings publish 2026 closure dates, and the closed keep’s historical price no longer applies. Iwami Ginzan’s paid galleries are under renovation. Neither schedule establishes an annual closure of the entire destination.
+- Related PR: December visitor information follow-up (Prepared for review).
+- Canonical SHA-256: `3d4c76108c1c` → `e3c4552a1e44`.
+- Revert: no.
+
+- Source (2026-12-08): [https://hiroshimacastle.jp/](https://hiroshimacastle.jp/).
+- Source (2026-12-08): [https://dive-hiroshima.com/en/explore/1173/](https://dive-hiroshima.com/en/explore/1173/).
+- Source (2026-12-08): [https://ginzan.city.oda.lg.jp/](https://ginzan.city.oda.lg.jp/).
+
+### hiroshima-castle
+
+- Changed paths: `businessHours`, `openingHoursJa`, `admission.state`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reviewIntervalMonths`.
+
+### iwami-ginzan-shimane
+
+- Changed paths: `businessHours`, `openingHoursJa`.
