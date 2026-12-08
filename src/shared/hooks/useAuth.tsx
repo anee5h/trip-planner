@@ -77,6 +77,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
     // Register before bootstrapping the session so PASSWORD_RECOVERY cannot
     // race past the listener during the implicit callback exchange.
+    let inPasswordRecovery = false;
     const {
       data: { subscription },
     } = supabase.auth.onAuthStateChange((event, session) => {
@@ -84,11 +85,18 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       if (recoveryEvent) {
         // A URL hint alone is never enough: the event must carry the active
         // Supabase recovery session that updateUser will use.
-        setIsPasswordRecovery(Boolean(session?.user));
+        inPasswordRecovery = Boolean(session?.user);
+        setIsPasswordRecovery(inPasswordRecovery);
       } else if (event === "SIGNED_OUT") {
+        inPasswordRecovery = false;
         setIsPasswordRecovery(false);
       }
-      if (event === "SIGNED_IN" && session?.user && !isDeleteReauthCallback) {
+      if (
+        event === "SIGNED_IN" &&
+        session?.user &&
+        !isDeleteReauthCallback &&
+        !inPasswordRecovery
+      ) {
         recommendationAnalytics.trackAuthCompletion(session.user);
       }
       handleSession(session, recoveryEvent);

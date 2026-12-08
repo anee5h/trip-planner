@@ -25,6 +25,7 @@ const PENDING_SIGNUP_STORAGE_KEY = "meguruto_pending_signup";
 const PENDING_SIGNUP_TTL_MS = 10 * 60 * 1000;
 const AUTH_COMPLETION_STORAGE_KEY = "meguruto_auth_completion";
 const AUTH_EVENT_MAX_AGE_MS = 2 * 60 * 1000;
+const AUTH_CLOCK_SKEW_TOLERANCE_MS = 60 * 1000;
 const FIRST_SIGN_IN_TOLERANCE_MS = 2000;
 const SIGNUP_CTA_IMPRESSION_STORAGE_KEY = "meguruto_signup_cta_impression";
 
@@ -456,6 +457,7 @@ class RecommendationAnalyticsService {
   public markPendingSignup(
     authProvider: SignupAuthProvider,
     source: SignupSource = "header",
+    mode: "signup" | "signin" = "signup",
   ): void {
     if (!hasAnalyticsConsent()) return;
 
@@ -463,7 +465,7 @@ class RecommendationAnalyticsService {
       if (typeof window === "undefined" || !window.sessionStorage) return;
       window.sessionStorage.setItem(
         PENDING_SIGNUP_STORAGE_KEY,
-        JSON.stringify({ authProvider, source, createdAt: Date.now() }),
+        JSON.stringify({ authProvider, source, mode, createdAt: Date.now() }),
       );
     } catch {
       // Auth navigation still works when sessionStorage is unavailable.
@@ -481,6 +483,7 @@ class RecommendationAnalyticsService {
   private consumePendingSignup(): {
     authProvider: SignupAuthProvider;
     source: SignupSource;
+    mode: "signup" | "signin";
   } | null {
     try {
       if (typeof window === "undefined" || !window.sessionStorage) return null;
@@ -489,6 +492,7 @@ class RecommendationAnalyticsService {
       const parsed = JSON.parse(raw) as {
         authProvider?: SignupAuthProvider;
         source?: SignupSource;
+        mode?: "signup" | "signin";
         createdAt?: number;
       } | null;
       this.clearPendingSignup();
@@ -513,6 +517,7 @@ class RecommendationAnalyticsService {
       return {
         authProvider: parsed.authProvider,
         source: parsed.source ?? "header",
+        mode: parsed.mode === "signin" ? "signin" : "signup",
       };
     } catch {
       this.clearPendingSignup();
@@ -526,7 +531,7 @@ class RecommendationAnalyticsService {
     const age = Date.now() - signInAt;
     if (
       !Number.isFinite(age) ||
-      age < -FIRST_SIGN_IN_TOLERANCE_MS ||
+      age < -AUTH_CLOCK_SKEW_TOLERANCE_MS ||
       age > AUTH_EVENT_MAX_AGE_MS ||
       this.trackedSignInAt === signInAt
     ) {
@@ -580,7 +585,7 @@ class RecommendationAnalyticsService {
   public trackPendingSignupError(errorType: SignupErrorType): boolean {
     if (!hasAnalyticsConsent()) return false;
     const pending = this.consumePendingSignup();
-    return pending
+    return pending && pending.mode === "signup"
       ? this.trackSignupError(
           pending.source,
           errorType,

@@ -7772,7 +7772,9 @@
             }
           ],
           "adjudicationNote": "Updated the EN and JA hours and recorded the official source.",
-          "residual": "This visit-hours check does not reassess the other golden-dataset criteria.",
+          "residual": [
+            "This visit-hours check does not reassess the other golden-dataset criteria."
+          ],
           "changes": [
             {
               "path": ["businessHours"],
@@ -7949,7 +7951,9 @@
             }
           ],
           "adjudicationNote": "Updated the EN and JA hours and recorded the official source.",
-          "residual": "This visit-hours check does not reassess the other golden-dataset criteria.",
+          "residual": [
+            "This visit-hours check does not reassess the other golden-dataset criteria."
+          ],
           "changes": [
             {
               "path": ["businessHours"],
@@ -8132,7 +8136,9 @@
             }
           ],
           "adjudicationNote": "Updated the EN and JA hours and recorded the official source.",
-          "residual": "This visit-hours check does not reassess the other golden-dataset criteria.",
+          "residual": [
+            "This visit-hours check does not reassess the other golden-dataset criteria."
+          ],
           "changes": [
             {
               "path": ["businessHours"],
@@ -8309,7 +8315,7 @@
       },
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "3d4c76108c1cc535484727865c7b2e9f3522a092c2517b4304a3e654f5bae244",
-      "afterCanonicalSha256": "366c667af23172db6fd010c930f242e13f1868d4504289b92b2a7c8146167e85",
+      "afterCanonicalSha256": "1e306ad6a8baacceb3a315fb9e53089d57e459942366ba30d72586831af6b5d2",
       "records": [
         {
           "id": "hiroshima-castle",
@@ -8333,7 +8339,7 @@
               "beforePresent": true,
               "before": "verified_paid",
               "afterPresent": true,
-              "after": "verified_free",
+              "after": "unavailable",
               "beforeParentKeys": [
                 "state",
                 "provenance",
@@ -8346,6 +8352,7 @@
               "afterParentKeys": [
                 "state",
                 "provenance",
+                "reasonCode",
                 "cost",
                 "scope",
                 "basis",
@@ -8355,32 +8362,49 @@
               ]
             },
             {
-              "path": ["admission", "cost", "min"],
+              "path": ["admission", "provenance"],
               "beforePresent": true,
-              "before": 370,
+              "before": "verified_source",
               "afterPresent": true,
-              "after": 0
+              "after": "none"
             },
             {
-              "path": ["admission", "cost", "max"],
-              "beforePresent": true,
-              "before": 370,
+              "path": ["admission", "reasonCode"],
+              "beforePresent": false,
+              "before": null,
               "afterPresent": true,
-              "after": 0
+              "after": "temporarily_closed"
+            },
+            {
+              "path": ["admission", "cost"],
+              "beforePresent": true,
+              "before": {
+                "kind": "bounded",
+                "min": 370,
+                "max": 370
+              },
+              "afterPresent": true,
+              "after": {
+                "kind": "unavailable",
+                "reason": "temporarily_closed"
+              }
             },
             {
               "path": ["admission", "basis"],
               "beforePresent": true,
               "before": "Verified admission ¥370 (ledger LEDGER_VERIFIED); source: https://hiroshimacastle.jp/",
               "afterPresent": true,
-              "after": "FREE_ENTRY: The official Hiroshima tourism guide explicitly lists the visitable Ninomaru as free. The closed keep is outside this admission scope."
+              "after": "The castle keep interior closed in March 2026 and the pre-closure ¥370 keep admission is no longer a current sellable product. While the regional tourism guide (dive-hiroshima.com) lists the Ninomaru area as free, no operator-verified admission product for the castle complex is confirmed; admission stays unavailable until operator fee scope is verified."
             },
             {
               "path": ["admission", "sourceUrls"],
               "beforePresent": true,
               "before": ["https://hiroshimacastle.jp/"],
               "afterPresent": true,
-              "after": ["https://dive-hiroshima.com/en/explore/1173/"]
+              "after": [
+                "https://hiroshimacastle.jp/",
+                "https://dive-hiroshima.com/en/explore/1173/"
+              ]
             },
             {
               "path": ["admission", "checkedAt"],

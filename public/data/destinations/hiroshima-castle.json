@@ -169,16 +169,19 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "verified_free",
-    "provenance": "verified_source",
+    "state": "unavailable",
+    "provenance": "none",
+    "reasonCode": "temporarily_closed",
     "cost": {
-      "kind": "bounded",
-      "min": 0,
-      "max": 0
+      "kind": "unavailable",
+      "reason": "temporarily_closed"
     },
     "scope": "general_entry",
-    "basis": "FREE_ENTRY: The official Hiroshima tourism guide explicitly lists the visitable Ninomaru as free. The closed keep is outside this admission scope.",
-    "sourceUrls": ["https://dive-hiroshima.com/en/explore/1173/"],
+    "basis": "The castle keep interior closed in March 2026 and the pre-closure ¥370 keep admission is no longer a current sellable product. While the regional tourism guide (dive-hiroshima.com) lists the Ninomaru area as free, no operator-verified admission product for the castle complex is confirmed; admission stays unavailable until operator fee scope is verified.",
+    "sourceUrls": [
+      "https://hiroshimacastle.jp/",
+      "https://dive-hiroshima.com/en/explore/1173/"
+    ],
     "checkedAt": "2026-12-08",
     "reviewIntervalMonths": 12
   },

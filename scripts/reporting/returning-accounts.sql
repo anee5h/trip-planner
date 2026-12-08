@@ -7,7 +7,7 @@ excluded_accounts as (
   select unnest(test_account_ids) as user_id from settings
 ),
 accounts as (
-  select u.id, u.created_at, u.last_sign_in_at, s.checkpoint,
+  select u.id, u.created_at, u.email_confirmed_at, u.last_sign_in_at, s.checkpoint,
          case u.raw_app_meta_data->>'provider'
            when 'email' then 'email'
            when 'google' then 'google'
@@ -27,9 +27,33 @@ sign_ins as (
   select a.id, l.created_at as signed_in_at
   from auth.audit_log_entries l
   join accounts a on l.payload->>'actor_id' = a.id::text
-  where l.payload->>'action' = 'login'
+  where (
+      l.payload->>'action' = 'login'
+      or (
+        -- OAuth and magic-link initial sessions are logged as user_signedup.
+        -- Guard against unconfirmed email+password signups that never signed in.
+        l.payload->>'action' = 'user_signedup'
+        and a.last_sign_in_at is not null
+        and (
+          a.signup_source <> 'email'
+          or (
+            a.email_confirmed_at is not null
+            and l.created_at >= a.email_confirmed_at - interval '1 minute'
+          )
+        )
+      )
+    )
     and l.created_at >= a.created_at
     and l.created_at < ((a.checkpoint + 1)::timestamp at time zone 'Asia/Tokyo')
+  union all
+  -- Preserve the initial authenticated email confirmation timestamp even after
+  -- later logins overwrite auth.users.last_sign_in_at.
+  select id, email_confirmed_at
+  from accounts
+  where signup_source = 'email'
+    and last_sign_in_at is not null
+    and email_confirmed_at >= created_at
+    and email_confirmed_at < ((checkpoint + 1)::timestamp at time zone 'Asia/Tokyo')
   union all
   select id, last_sign_in_at
   from accounts

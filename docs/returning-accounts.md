@@ -25,8 +25,10 @@ not apply to that row.
 
 A return requires a recorded sign-in at least 24 hours after the first
 recorded sign-in and an account created before the checkpoint's JST date.
-The query uses Supabase Auth database audit logs and the current
-`last_sign_in_at` when it falls within the checkpoint. It excludes token
+The query uses Supabase Auth database audit logs (`login` and authenticated
+`user_signedup` events), confirmed email initial sign-ins (`email_confirmed_at`
+when `last_sign_in_at` is present), and the current `last_sign_in_at` when it
+falls within the checkpoint. It excludes unconfirmed signups and token
 refreshes. If database audit logging was disabled, older rows were removed,
 or a person returned without signing in again, the report may undercount.
 Earlier checkpoint re-runs can change after audit-log expiry or account

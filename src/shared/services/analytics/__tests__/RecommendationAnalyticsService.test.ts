@@ -183,6 +183,29 @@ describe("RecommendationAnalyticsService Unit Tests", () => {
     expect(recommendationAnalytics.getQueue()).toHaveLength(0);
   });
 
+  it("tolerates small client-behind-server clock skew on auth completion", () => {
+    const timestamp = new Date(Date.now() + 5_000).toISOString();
+    expect(
+      recommendationAnalytics.trackAuthCompletion({
+        app_metadata: { provider: "google" },
+        created_at: timestamp,
+        last_sign_in_at: timestamp,
+      } as User),
+    ).toBe(true);
+    expect(recommendationAnalytics.getQueue()[0]).toMatchObject({
+      eventType: "signup_completed",
+      authProvider: "google",
+    });
+  });
+
+  it("does not emit signup_error when an OAuth callback fails after a sign-in attempt", () => {
+    recommendationAnalytics.markPendingSignup("google", "auth_modal", "signin");
+    expect(
+      recommendationAnalytics.trackPendingSignupError("oauth_callback"),
+    ).toBe(false);
+    expect(recommendationAnalytics.getQueue()).toHaveLength(0);
+  });
+
   it("records coarse callback errors with source and no sensitive payload", () => {
     recommendationAnalytics.markPendingSignup("google", "bucket_list_save");
     expect(

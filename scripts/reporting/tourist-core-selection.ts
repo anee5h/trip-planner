@@ -1,9 +1,15 @@
+import path from "node:path";
+import { pathToFileURL } from "node:url";
 import { loadCatalog } from "../catalog/loader";
 import { JAPAN_PREFECTURES } from "../config/prefectures";
 import {
   getUNESCOPropertyId,
   UNESCO_PROPERTY_LABELS,
 } from "../../src/shared/data/unesco-properties";
+import {
+  validateAdmissionFact,
+  validateLocalTransportFact,
+} from "../../src/shared/services/budget/factValidation";
 
 const TARGET = 300;
 const MIN_PER_PREFECTURE = 2;
@@ -14,8 +20,31 @@ const SEASON_MONTHS = {
   winter: [12, 1, 2],
 };
 
-async function main() {
-  const { destinations } = await loadCatalog();
+export interface TouristCoreCandidateInput {
+  id: string;
+  name: string;
+  prefecture?: string | null;
+  importance?: string | null;
+  status?: string | null;
+  bestMonths?: readonly number[] | null;
+  collections?:
+    | readonly {
+        collectionId?: string;
+        confirmed?: boolean;
+        source?: string;
+      }[]
+    | null;
+  admission?: Parameters<typeof validateAdmissionFact>[0] | null;
+  localTransport?: Parameters<typeof validateLocalTransportFact>[0] | null;
+}
+
+export function selectTouristCore(
+  destinations: readonly TouristCoreCandidateInput[],
+  options: { target?: number; minPerPrefecture?: number } = {},
+) {
+  const target = options.target ?? TARGET;
+  const minPerPrefecture = options.minPerPrefecture ?? MIN_PER_PREFECTURE;
+
   const rows = destinations.map((place) => {
     const membership = place.collections?.find(
       (entry) => entry.collectionId === "unesco-japan" && entry.confirmed,
@@ -23,20 +52,29 @@ async function main() {
     const propertyId = getUNESCOPropertyId(membership?.source);
     const unesco = Boolean(propertyId && UNESCO_PROPERTY_LABELS[propertyId]);
     const admission = place.admission;
-    const admissionReady =
-      admission?.state === "not_applicable" ||
-      ((admission?.state === "verified_paid" ||
-        admission?.state === "verified_free" ||
-        admission?.state === "variable_price") &&
-        admission.provenance === "verified_source");
+    const admissionReady = Boolean(
+      admission &&
+      validateAdmissionFact(admission).valid &&
+      (admission.state === "not_applicable" ||
+        ((admission.state === "verified_paid" ||
+          admission.state === "verified_free" ||
+          admission.state === "variable_price") &&
+          admission.provenance === "verified_source")),
+    );
     const arrival = place.localTransport;
+    const arrivalValid = Boolean(
+      arrival && validateLocalTransportFact(arrival).valid,
+    );
     const cityHub =
+      arrivalValid &&
       arrival?.kind === "not_applicable" &&
       arrival.reason === "canonical_arrival_hub_record_itself";
     const arrivalReady =
       cityHub ||
-      arrival?.kind === "verified_walking" ||
-      arrival?.kind === "verified_required_access";
+      (arrivalValid &&
+        (arrival?.kind === "verified_walking" ||
+          (arrival?.kind === "verified_required_access" &&
+            arrival.coverage === "all_required_access")));
     const priorityReasons = [
       place.importance === "flagship" || place.importance === "major"
         ? place.importance
@@ -95,11 +133,11 @@ async function main() {
   );
   const selectedIds = new Set(
     [...byPrefecture.values()].flatMap((places) =>
-      places.slice(0, MIN_PER_PREFECTURE).map((row) => row.id),
+      places.slice(0, minPerPrefecture).map((row) => row.id),
     ),
   );
   for (const row of eligible) {
-    if (selectedIds.size >= TARGET) break;
+    if (selectedIds.size >= target) break;
     selectedIds.add(row.id);
   }
   const selected = eligible.filter((row) => selectedIds.has(row.id));
@@ -110,12 +148,12 @@ async function main() {
     ]),
   );
 
-  const report = {
-    target: TARGET,
+  return {
+    target,
     selected: selected.length,
     byPrefecture: byPrefectureCount,
     prefecturesBelowMinimum: Object.entries(byPrefectureCount)
-      .filter(([, count]) => count < MIN_PER_PREFECTURE)
+      .filter(([, count]) => count < minPerPrefecture)
       .map(([prefecture]) => prefecture),
     bySeason: Object.fromEntries(
       Object.keys(SEASON_MONTHS).map((season) => [
@@ -134,11 +172,22 @@ async function main() {
           ? priorityReasons.join(", ")
           : blockers.length
             ? "Needs " + blockers.join(", ")
-            : "Outside the 300-place limit after prioritizing prefecture coverage",
+            : `Outside the ${target}-place limit after prioritizing prefecture coverage`,
       };
     }),
   };
+}
+
+async function main() {
+  const { destinations } = await loadCatalog();
+  const report = selectTouristCore(destinations);
   process.stdout.write(JSON.stringify(report, null, 2) + "\n");
 }
 
-await main();
+const isMain =
+  Boolean(process.argv[1]) &&
+  pathToFileURL(path.resolve(process.argv[1])).href === import.meta.url;
+
+if (isMain) {
+  await main();
+}

@@ -149,6 +149,7 @@ describe("AuthModal", () => {
     expect(analyticsMock.markPendingSignup).toHaveBeenCalledWith(
       "line",
       "auth_modal",
+      "signup",
     );
     expect(authMock.signInWithLine).toHaveBeenCalledOnce();
     expect(analyticsMock.trackSignupCompleted).not.toHaveBeenCalled();
@@ -178,6 +179,7 @@ describe("AuthModal", () => {
     expect(analyticsMock.markPendingSignup).toHaveBeenCalledWith(
       "line",
       "auth_modal",
+      "signin",
     );
   });
 

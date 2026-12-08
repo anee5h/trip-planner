@@ -199,7 +199,11 @@ export function AuthModal({
     setError("");
     setSuccess("");
     setLoading(true);
-    recommendationAnalytics.markPendingSignup("email", signupSource);
+    recommendationAnalytics.markPendingSignup(
+      "email",
+      signupSource,
+      mode === "signup" ? "signup" : "signin",
+    );
     try {
       if (!usePassword) {
         const { error } = await sendMagicLink(email, mode === "signup");
@@ -242,7 +246,11 @@ export function AuthModal({
     setSuccess("");
     setLoading(true);
     const isSignup = mode === "signup";
-    recommendationAnalytics.markPendingSignup(provider, signupSource);
+    recommendationAnalytics.markPendingSignup(
+      provider,
+      signupSource,
+      isSignup ? "signup" : "signin",
+    );
     try {
       const signIn = provider === "line" ? signInWithLine : signInWithGoogle;
       const result = await signIn();
