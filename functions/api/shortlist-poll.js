@@ -108,11 +108,9 @@ export async function onRequestPost({ request, env }) {
         .find((part) => part.startsWith(`${COOKIE}=`))
         ?.slice(COOKIE.length + 1);
       const voter = cookie && UUID.test(cookie) ? cookie : crypto.randomUUID();
-      if (voter !== cookie) {
-        headers = {
-          "Set-Cookie": `${COOKIE}=${voter}; Path=/api/shortlist-poll; Max-Age=604800; HttpOnly; Secure; SameSite=Strict`,
-        };
-      }
+      headers = {
+        "Set-Cookie": `${COOKIE}=${voter}; Path=/api/shortlist-poll; Max-Age=604800; HttpOnly; Secure; SameSite=Strict`,
+      };
       args = {
         poll_token: input.token,
         voter_id: voter,

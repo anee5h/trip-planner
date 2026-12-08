@@ -68,11 +68,37 @@ describe("shortlist poll API", () => {
     );
 
     expect(result.status).toBe(200);
+    expect(result.headers.get("Set-Cookie")).toBe(
+      `__Secure-meguruto-ballot=${voter}; Path=/api/shortlist-poll; Max-Age=604800; HttpOnly; Secure; SameSite=Strict`,
+    );
     expect(JSON.parse(fetchMock.mock.calls[0][1].body)).toEqual({
       poll_token: token,
       voter_id: voter,
       picked: "uji",
     });
+  });
+
+  it("renews the same voter ID only when a poll is found", async () => {
+    vi.stubGlobal(
+      "fetch",
+      vi
+        .fn()
+        .mockResolvedValueOnce(Response.json({ choices: [], selected: null }))
+        .mockResolvedValueOnce(Response.json(null)),
+    );
+    const read = () =>
+      onRequestPost(
+        fixture(
+          { action: "read", token },
+          { Cookie: `__Secure-meguruto-ballot=${voter}` },
+        ),
+      );
+    const open = await read();
+    expect(open.headers.get("Set-Cookie")).toContain(`=${voter};`);
+    expect(open.headers.get("Set-Cookie")).toContain("Max-Age=604800");
+    const expired = await read();
+    expect(expired.status).toBe(404);
+    expect(expired.headers.get("Set-Cookie")).toBeNull();
   });
 
   it("rejects a cross-site vote before calling Supabase", async () => {
