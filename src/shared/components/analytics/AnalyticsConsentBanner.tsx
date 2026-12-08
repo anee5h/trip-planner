@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Link, useLocation } from "react-router-dom";
 import {
@@ -12,8 +12,39 @@ export default function AnalyticsConsentBanner() {
   const { t } = useTranslation();
   const location = useLocation();
   const [choice, setChoice] = useState(getAnalyticsConsentChoice);
+  const bannerRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => subscribeToAnalyticsConsent(setChoice), []);
+
+  useEffect(() => {
+    const root = document.documentElement;
+    if (choice !== null) {
+      root.style.setProperty("--consent-banner-offset", "0px");
+      return;
+    }
+
+    const updateOffset = () => {
+      const height = bannerRef.current?.offsetHeight ?? 0;
+      root.style.setProperty(
+        "--consent-banner-offset",
+        height > 0 ? `${height + 24}px` : "0px",
+      );
+    };
+
+    updateOffset();
+    if (typeof ResizeObserver === "undefined" || !bannerRef.current) {
+      return () => {
+        root.style.setProperty("--consent-banner-offset", "0px");
+      };
+    }
+
+    const observer = new ResizeObserver(updateOffset);
+    observer.observe(bannerRef.current);
+    return () => {
+      observer.disconnect();
+      root.style.setProperty("--consent-banner-offset", "0px");
+    };
+  }, [choice]);
 
   if (choice !== null) return null;
 
@@ -23,8 +54,9 @@ export default function AnalyticsConsentBanner() {
 
   return (
     <aside
+      ref={bannerRef}
       aria-label={t("analyticsConsent.title")}
-      className="fixed bottom-[calc(var(--bottom-nav-offset)+12px)] inset-x-3 z-40 rounded-xl border border-slate-200 bg-white px-4 py-3 text-slate-900 shadow-lg dark:border-slate-700 dark:bg-slate-900 dark:text-white sm:inset-x-auto sm:bottom-4 sm:left-1/2 sm:w-[calc(100%-2rem)] sm:max-w-5xl sm:-translate-x-1/2"
+      className="fixed bottom-[calc(var(--bottom-nav-offset)+12px)] inset-x-3 z-40 rounded-xl border border-slate-200 bg-white px-4 py-3 text-slate-900 shadow-lg dark:border-slate-700 dark:bg-slate-900 dark:text-white sm:inset-x-auto sm:left-1/2 sm:w-[calc(100%-2rem)] sm:max-w-5xl sm:-translate-x-1/2 md:bottom-4"
       role="region"
     >
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">

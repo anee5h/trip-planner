@@ -43,7 +43,7 @@ export default function CompareFloatingBar({
     <div
       className={`fixed left-1/2 -translate-x-1/2 z-40 animate-in slide-in-from-bottom-5 duration-300 ${
         consentBannerVisible
-          ? "bottom-[calc(var(--bottom-nav-offset)+10.5rem)] sm:bottom-24"
+          ? "bottom-[calc(var(--bottom-nav-offset)+10.5rem)] sm:bottom-[calc(var(--bottom-nav-offset)+6.5rem)] md:bottom-24"
           : "bottom-[var(--bottom-nav-offset)] md:bottom-6"
       }`}
     >

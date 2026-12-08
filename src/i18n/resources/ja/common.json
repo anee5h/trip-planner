@@ -46,7 +46,7 @@
   },
   "analyticsConsent": {
     "title": "Megurutoの改善にご協力ください",
-    "description": "Meguruto の利用状況の把握と改善のため、任意の分析 Cookie を使用しています。許可・拒否・設定はいつでも変更できます。",
+    "description": "Meguruto の利用状況の把握と改善のため、任意の Google アナリティクス 4 の Cookie を使用します（ページURL・端末情報・おおよその位置情報が Google に送信される場合があります）。許可・拒否・設定はいつでも変更できます。",
     "accept": "許可する",
     "decline": "許可しない",
     "cookiePolicyLink": "Cookie ポリシー",

@@ -50,7 +50,8 @@ describe("AnalyticsConsentBanner", () => {
       "bottom-[calc(var(--bottom-nav-offset)+12px)]",
     );
     expect(region?.className).toContain("inset-x-3");
-    expect(region?.className).toContain("sm:bottom-4");
+    expect(region?.className).toContain("md:bottom-4");
+    expect(region?.className).not.toContain("sm:bottom-4");
     expect(region?.className).toContain("sm:left-1/2");
     expect(region?.className).toContain("sm:-translate-x-1/2");
     expect(region?.className).toContain("sm:max-w-5xl");
@@ -61,7 +62,7 @@ describe("AnalyticsConsentBanner", () => {
     expect(node.textContent).not.toContain("×");
 
     expect(node.textContent).toContain(
-      "We use optional analytics cookies to understand traffic and improve Meguruto. You can accept, reject, or manage them anytime.",
+      "We use optional Google Analytics 4 cookies to understand traffic and improve Meguruto (Google may receive page URLs, device info, and approximate location). You can accept, decline, or change this anytime.",
     );
     expect(node.querySelector('a[href="/cookies"]')?.textContent).toBe(
       "Cookie Policy",
@@ -86,6 +87,11 @@ describe("AnalyticsConsentBanner", () => {
       "denied",
     );
     expect(node.querySelector('[role="region"]')).toBeNull();
+    expect(
+      document.documentElement.style.getPropertyValue(
+        "--consent-banner-offset",
+      ),
+    ).toBe("0px");
   });
 
   it("records opt-in consent and closes on Accept", () => {
@@ -107,7 +113,7 @@ describe("AnalyticsConsentBanner", () => {
     const node = renderBanner(["/ja/"]);
 
     expect(node.textContent).toContain(
-      "Meguruto の利用状況の把握と改善のため、任意の分析 Cookie を使用しています。許可・拒否・設定はいつでも変更できます。",
+      "Meguruto の利用状況の把握と改善のため、任意の Google アナリティクス 4 の Cookie を使用します（ページURL・端末情報・おおよその位置情報が Google に送信される場合があります）。許可・拒否・設定はいつでも変更できます。",
     );
     expect(node.textContent).toContain("許可する");
     expect(node.textContent).toContain("許可しない");

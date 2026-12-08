@@ -68,7 +68,7 @@ export default function Settings() {
   const { savedHomeStation, visited, visitedPrefectures, trips } =
     useTripStore();
   const navigate = useNavigate();
-  const [searchParams] = useSearchParams();
+  const [searchParams, setSearchParams] = useSearchParams();
 
   const sectionParam = parseSettingsSection(searchParams.get("section"));
   const returnParam = searchParams.get("return");
@@ -256,6 +256,18 @@ export default function Settings() {
     toast.success(t("ui.dataExport"));
   };
 
+  const handleSelectSection = (next: SettingsSection) => {
+    setActiveSection(next);
+    setSearchParams(
+      (prev) => {
+        const updated = new URLSearchParams(prev);
+        updated.set("section", next);
+        return updated;
+      },
+      { replace: true },
+    );
+  };
+
   const sidebarSections = [
     { id: "account" as const, label: t("ui.account"), icon: UserRound },
     { id: "travel" as const, label: t("ui.travelPreferences"), icon: Car },
@@ -296,7 +308,7 @@ export default function Settings() {
                 aria-selected={isActive}
                 aria-label={sec.label}
                 title={sec.label}
-                onClick={() => setActiveSection(sec.id)}
+                onClick={() => handleSelectSection(sec.id)}
                 className={`flex items-center justify-center gap-2 px-3 py-2 min-h-[44px] sm:min-h-[36px] rounded-lg text-xs font-bold transition-all whitespace-nowrap shrink-0 ${
                   isActive
                     ? "bg-emerald-700 text-white shadow-sm"

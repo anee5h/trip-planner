@@ -46,7 +46,7 @@
   },
   "analyticsConsent": {
     "title": "Help improve Meguruto",
-    "description": "We use optional analytics cookies to understand traffic and improve Meguruto. You can accept, reject, or manage them anytime.",
+    "description": "We use optional Google Analytics 4 cookies to understand traffic and improve Meguruto (Google may receive page URLs, device info, and approximate location). You can accept, decline, or change this anytime.",
     "accept": "Accept",
     "decline": "Decline",
     "cookiePolicyLink": "Cookie Policy",
