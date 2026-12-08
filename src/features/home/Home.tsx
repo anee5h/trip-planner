@@ -109,6 +109,7 @@ function HomeSurface() {
   const { homeStation, originSource } = useTripStore();
   const {
     weatherContext,
+    weatherStatus,
     setWeatherContext,
     activeTabId,
     setActiveTabId,
@@ -290,12 +291,22 @@ function HomeSurface() {
               }}
               hasExplicitSelection={hasExplicitSelection}
               forecastMap={weatherContext?.forecastMap}
+              weatherUnavailable={weatherStatus === "error"}
               originLabel={originLabel}
               duration={tripDuration}
               allowAnyDate={false}
             />
           </div>
         </div>
+        {weatherStatus === "error" && (
+          <p
+            role="status"
+            data-testid="home-weather-unavailable"
+            className="text-[11px] font-medium text-slate-500 dark:text-slate-400"
+          >
+            {t("home.weatherUnavailable")}
+          </p>
+        )}
       </div>
     </div>
   );

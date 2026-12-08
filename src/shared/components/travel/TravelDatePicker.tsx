@@ -84,6 +84,7 @@ export interface TravelDatePickerProps {
   hasExplicitSelection?: boolean;
   duration?: TripDuration;
   forecastMap?: ReadonlyMap<string, DayForecastData>;
+  weatherUnavailable?: boolean;
   allowAnyDate?: boolean;
   originLabel?: string;
   locale?: "en" | "ja";
@@ -99,6 +100,7 @@ export default function TravelDatePicker({
   hasExplicitSelection: propHasExplicitSelection,
   duration = "halfDay",
   forecastMap,
+  weatherUnavailable = false,
   allowAnyDate = false,
   originLabel,
   locale: propLocale,
@@ -505,7 +507,7 @@ export default function TravelDatePicker({
             </div>
 
             {/* Origin Forecast Hint */}
-            {forecastMap && (
+            {forecastMap ? (
               <div className="mt-2 rounded-xl bg-slate-50 dark:bg-slate-900/60 p-2 text-center border border-slate-100 dark:border-slate-800/80">
                 <p className="text-[11px] font-semibold text-slate-600 dark:text-slate-300">
                   {t("datePicker.forecastNearOrigin", {
@@ -519,7 +521,19 @@ export default function TravelDatePicker({
                   })}
                 </p>
               </div>
-            )}
+            ) : weatherUnavailable ? (
+              <div
+                role="status"
+                data-testid="date-picker-weather-unavailable"
+                className="mt-2 rounded-xl bg-slate-50 dark:bg-slate-900/60 p-2 text-center border border-slate-100 dark:border-slate-800/80"
+              >
+                <p className="text-[11px] font-medium text-slate-500 dark:text-slate-400">
+                  {t("datePicker.weatherUnavailable", {
+                    defaultValue: "Weather forecast unavailable",
+                  })}
+                </p>
+              </div>
+            ) : null}
 
             {/* React DayPicker Calendar */}
             <div className="mt-2 flex justify-center">

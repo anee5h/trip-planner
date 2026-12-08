@@ -7,7 +7,10 @@ import {
   useState,
 } from "react";
 import { useSearchParams } from "react-router-dom";
-import { useWeatherContext } from "@/features/home/hooks/useWeatherContext";
+import {
+  useWeatherContext,
+  type WeatherLoadStatus,
+} from "@/features/home/hooks/useWeatherContext";
 import {
   normalizeTravelDateParam,
   type ForecastDateSelection,
@@ -19,6 +22,7 @@ import type {
 
 export interface HomeDateStateValue {
   weatherContext: WeatherTabContext | null;
+  weatherStatus?: WeatherLoadStatus;
   setWeatherContext: React.Dispatch<
     React.SetStateAction<WeatherTabContext | null>
   >;
@@ -43,6 +47,7 @@ function useHomeDateStateValue(
   const [searchParams, setSearchParams] = useSearchParams();
   const {
     weatherContext,
+    weatherStatus,
     setWeatherContext,
     activeTabId,
     setActiveTabId,
@@ -147,6 +152,7 @@ function useHomeDateStateValue(
 
   return {
     weatherContext,
+    weatherStatus,
     setWeatherContext,
     activeTabId,
     setActiveTabId,

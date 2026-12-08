@@ -9,6 +9,7 @@ import { OriginLocationDisplay } from "@/shared/components/OriginLocationDisplay
 import { useLocale } from "@/shared/context/LocaleContext";
 import { getLocalizedStationNameOnly } from "@/shared/utils/formatOriginLocation";
 import { formatPrefecture } from "@/shared/utils/placeLabels";
+import { lookupJapanPostalCode } from "@/shared/services/geocoding/NominatimService";
 
 const PREFECTURES = [
   "Hokkaido",
@@ -198,24 +199,14 @@ export default function StationInput({
       setIsFetchingZip(true);
       setZipError("");
       try {
-        const cleanZip = zipCode.replace("-", "");
-        const res = await fetch(
-          `https://nominatim.openstreetmap.org/search?postalcode=${cleanZip}&country=japan&format=json`,
-        );
-        const data = await res.json();
-        if (data && data.length > 0) {
-          const lat = parseFloat(data[0].lat);
-          const lng = parseFloat(data[0].lon);
-          if (!Number.isFinite(lat) || !Number.isFinite(lng)) {
-            setZipError(t("origin.zipNotFound"));
-            return;
-          }
+        const coords = await lookupJapanPostalCode(zipCode);
+        if (coords) {
           setOriginLocation({
             label: zipCode,
-            coordinates: { lat, lng },
+            coordinates: coords,
             source: "postal_code",
             transportZoneId: resolveOriginTransportZone({
-              coordinates: { lat, lng },
+              coordinates: coords,
               label: zipCode,
             }),
           });

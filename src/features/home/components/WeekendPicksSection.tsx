@@ -74,14 +74,8 @@ export default function WeekendPicksSection({
           return [destination.id, [] as WeatherForecast[]] as const;
         }
 
-        let timeoutHandle: number | undefined;
         try {
-          const forecasts = await Promise.race([
-            getWeekendWeather(latitude, longitude),
-            new Promise<WeatherForecast[]>((resolve) => {
-              timeoutHandle = window.setTimeout(() => resolve([]), 5000);
-            }),
-          ]);
+          const forecasts = await getWeekendWeather(latitude, longitude);
           const validForecasts = Array.isArray(forecasts)
             ? forecasts.filter(
                 (forecast) =>
@@ -97,8 +91,6 @@ export default function WeekendPicksSection({
           return [destination.id, validForecasts] as const;
         } catch {
           return [destination.id, [] as WeatherForecast[]] as const;
-        } finally {
-          if (timeoutHandle !== undefined) window.clearTimeout(timeoutHandle);
         }
       }),
     ).then((entries) => {

@@ -1,7 +1,52 @@
 import { fetchWithDeadline } from "../http/fetchWithDeadline";
+import {
+  clearTtlCacheByPrefix,
+  readTtlCache,
+  writeTtlCache,
+} from "../storage/ttlCache";
 import { formatDateISO, getNextCalendarDate } from "@/shared/utils/travelDate";
 
 export { formatDateISO, getNextCalendarDate };
+
+const TAB_CACHE_DURATION_MS = 10 * 60 * 1000; // 10 minutes
+const TAB_STORAGE_PREFIX = "meguruto:weather:tab10:v1:";
+const VALID_ICONS = new Set(["sun", "cloud", "rain", "snow", "storm"]);
+const tabForecastCache = new Map<
+  string,
+  { timestamp: number; data: DayForecastData[] }
+>();
+
+function isDayForecastArray(value: unknown): value is DayForecastData[] {
+  if (!Array.isArray(value) || value.length === 0) return false;
+  return value.every((entry) => {
+    if (!entry || typeof entry !== "object") return false;
+    const item = entry as Record<string, unknown>;
+    return (
+      typeof item.date === "string" &&
+      /^\d{4}-\d{2}-\d{2}$/.test(item.date) &&
+      typeof item.maxTemp === "number" &&
+      Number.isFinite(item.maxTemp) &&
+      typeof item.minTemp === "number" &&
+      Number.isFinite(item.minTemp) &&
+      typeof item.weatherCode === "number" &&
+      Number.isInteger(item.weatherCode) &&
+      typeof item.desc === "string" &&
+      typeof item.icon === "string" &&
+      VALID_ICONS.has(item.icon)
+    );
+  });
+}
+
+/** Test-only: clears in-memory and persisted 10-day tab forecast caches. */
+export function clearWeatherTabCacheForTest(): void {
+  tabForecastCache.clear();
+  clearTtlCacheByPrefix(TAB_STORAGE_PREFIX);
+}
+
+/** Test-only: clears only the in-memory tab forecast cache. */
+export function clearWeatherTabMemoryCacheForTest(): void {
+  tabForecastCache.clear();
+}
 
 export interface WeatherTab {
   id: string; // e.g. "today", "tomorrow", "this_weekend", "sunday", or "custom_2026-07-28"
@@ -112,64 +157,101 @@ export async function fetchWeatherTabContext(
   baseDate: Date = new Date(),
 ): Promise<WeatherTabContext> {
   const tabs = computeWeatherTabs(baseDate);
-  const forecastMap = new Map<string, DayForecastData>();
+  const coordKey = `${lat.toFixed(2)},${lng.toFixed(2)}`;
+  const storageKey = `${TAB_STORAGE_PREFIX}${coordKey}`;
+  const now = Date.now();
 
-  const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat.toFixed(2)}&longitude=${lng.toFixed(2)}&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=Asia%2FTokyo&forecast_days=10`;
-  const res = await fetchWithDeadline(url);
-  if (!res.ok) {
-    throw new Error(`Weather request failed: ${res.status}`);
+  let days: DayForecastData[] | undefined;
+  const memCached = tabForecastCache.get(coordKey);
+  if (memCached && now - memCached.timestamp < TAB_CACHE_DURATION_MS) {
+    days = memCached.data;
+  } else {
+    const persisted = readTtlCache(
+      storageKey,
+      TAB_CACHE_DURATION_MS,
+      isDayForecastArray,
+      now,
+    );
+    if (persisted) {
+      tabForecastCache.set(coordKey, { timestamp: now, data: persisted });
+      days = persisted;
+    }
   }
-  const data = await res.json();
 
-  if (!data.daily || !data.daily.time) {
-    throw new Error("Invalid Open-Meteo response");
-  }
+  if (!days) {
+    const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat.toFixed(2)}&longitude=${lng.toFixed(2)}&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=Asia%2FTokyo&forecast_days=10`;
+    const res = await fetchWithDeadline(url);
+    if (!res.ok) {
+      throw new Error(`Weather request failed: ${res.status}`);
+    }
+    const data = await res.json();
 
-  const availableDates: string[] = data.daily.time;
-  const minDate = availableDates[0];
-  const maxDate = availableDates[availableDates.length - 1];
-
-  for (let i = 0; i < availableDates.length; i++) {
-    const dateStr = availableDates[i];
-    const code = data.daily.weathercode[i];
-    const maxTemp = Math.round(data.daily.temperature_2m_max[i]);
-    const minTemp = Math.round(data.daily.temperature_2m_min[i]);
-
-    let desc = "Clear";
-    let icon: "sun" | "cloud" | "rain" | "snow" | "storm" = "sun";
-
-    if (code >= 1 && code <= 3) {
-      desc = "Cloudy";
-      icon = "cloud";
-    } else if (code >= 45 && code <= 48) {
-      desc = "Foggy";
-      icon = "cloud";
-    } else if (code >= 51 && code <= 67) {
-      desc = "Rainy";
-      icon = "rain";
-    } else if (code >= 71 && code <= 77) {
-      desc = "Snowy";
-      icon = "snow";
-    } else if (code >= 80 && code <= 82) {
-      desc = "Rain Showers";
-      icon = "rain";
-    } else if (code >= 85 && code <= 86) {
-      desc = "Snow Showers";
-      icon = "snow";
-    } else if (code >= 95 && code <= 99) {
-      desc = "Stormy";
-      icon = "storm";
+    if (
+      !data.daily ||
+      !Array.isArray(data.daily.time) ||
+      data.daily.time.length === 0
+    ) {
+      throw new Error("Invalid Open-Meteo response");
     }
 
-    forecastMap.set(dateStr, {
-      date: dateStr,
-      maxTemp,
-      minTemp,
-      weatherCode: code,
-      desc,
-      icon,
-    });
+    const availableDates: string[] = data.daily.time;
+    const fetchedDays: DayForecastData[] = [];
+
+    for (let i = 0; i < availableDates.length; i++) {
+      const dateStr = availableDates[i];
+      const code = data.daily.weathercode[i];
+      const maxTemp = Math.round(data.daily.temperature_2m_max[i]);
+      const minTemp = Math.round(data.daily.temperature_2m_min[i]);
+
+      let desc = "Clear";
+      let icon: "sun" | "cloud" | "rain" | "snow" | "storm" = "sun";
+
+      if (code >= 1 && code <= 3) {
+        desc = "Cloudy";
+        icon = "cloud";
+      } else if (code >= 45 && code <= 48) {
+        desc = "Foggy";
+        icon = "cloud";
+      } else if (code >= 51 && code <= 67) {
+        desc = "Rainy";
+        icon = "rain";
+      } else if (code >= 71 && code <= 77) {
+        desc = "Snowy";
+        icon = "snow";
+      } else if (code >= 80 && code <= 82) {
+        desc = "Rain Showers";
+        icon = "rain";
+      } else if (code >= 85 && code <= 86) {
+        desc = "Snow Showers";
+        icon = "snow";
+      } else if (code >= 95 && code <= 99) {
+        desc = "Stormy";
+        icon = "storm";
+      }
+
+      fetchedDays.push({
+        date: dateStr,
+        maxTemp,
+        minTemp,
+        weatherCode: code,
+        desc,
+        icon,
+      });
+    }
+
+    tabForecastCache.set(coordKey, { timestamp: now, data: fetchedDays });
+    writeTtlCache(storageKey, fetchedDays, now);
+    days = fetchedDays;
   }
+
+  const forecastMap = new Map<string, DayForecastData>();
+  const availableDates: string[] = [];
+  for (const day of days) {
+    forecastMap.set(day.date, day);
+    availableDates.push(day.date);
+  }
+  const minDate = availableDates[0];
+  const maxDate = availableDates[availableDates.length - 1];
 
   const activeTabId = tabs[0].id;
   const activeTab = tabs[0];

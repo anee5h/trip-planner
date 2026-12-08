@@ -49,11 +49,15 @@ export function resolveDateTabSelection(
   };
 }
 
+export type WeatherLoadStatus = "loading" | "ready" | "error";
+
 export function useWeatherContext(
   homeStationCoords: { lat: number; lng: number } | null,
 ) {
   const [weatherContext, setWeatherContext] =
     useState<WeatherTabContext | null>(null);
+  const [weatherStatus, setWeatherStatus] =
+    useState<WeatherLoadStatus>("loading");
   const [activeTabId, setActiveTabIdState] = useState<string>("today");
   const [customDate, setCustomDate] = useState<string | null>(null);
   const pendingActiveTabRef = useRef<string | null>(null);
@@ -77,6 +81,7 @@ export function useWeatherContext(
     let timer: ReturnType<typeof setTimeout> | null = null;
     const start = () => {
       if (cancelled) return;
+      setWeatherStatus("loading");
       fetchWeatherTabContext(lat, lng)
         .then((ctx) => {
           if (cancelled) return;
@@ -88,12 +93,19 @@ export function useWeatherContext(
           pendingCustomDateRef.current = null;
           pendingActiveTabRef.current = null;
           setWeatherContext(resolved ? { ...ctx, tabs: resolved.tabs } : ctx);
+          setWeatherStatus("ready");
           setActiveTabIdState(
             resolved?.activeTabId ?? queuedTab ?? ctx.activeTabId,
           );
           setCustomDate(resolved?.customDate ?? null);
         })
-        .catch((err) => console.error("Weather tab fetch error:", err));
+        .catch((err) => {
+          console.error("Weather tab fetch error:", err);
+          if (!cancelled) {
+            setWeatherContext(null);
+            setWeatherStatus("error");
+          }
+        });
     };
     const raf = requestAnimationFrame(() => {
       if (cancelled) return;
@@ -126,6 +138,7 @@ export function useWeatherContext(
 
   return {
     weatherContext,
+    weatherStatus,
     setWeatherContext,
     activeTabId,
     setActiveTabId,

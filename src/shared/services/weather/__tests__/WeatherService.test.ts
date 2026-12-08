@@ -1,19 +1,30 @@
+/**
+ * @vitest-environment jsdom
+ */
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import {
   clearWeatherCachesForTest,
+  clearWeatherMemoryCachesForTest,
   getWeatherDescription,
   getWeatherForDate,
   getWeekendWeather,
 } from "../WeatherService";
-import { fetchWeatherTabContext } from "../WeatherTabService";
+import {
+  clearWeatherTabCacheForTest,
+  clearWeatherTabMemoryCacheForTest,
+  fetchWeatherTabContext,
+} from "../WeatherTabService";
 import { normalizeWeatherDescription } from "@/shared/services/recommendation/RecommendationContext";
 
 describe("WeatherService", () => {
   beforeEach(() => {
     clearWeatherCachesForTest();
+    clearWeatherTabCacheForTest();
   });
 
   afterEach(() => {
+    vi.useRealTimers();
+    vi.restoreAllMocks();
     vi.unstubAllGlobals();
   });
 
@@ -141,5 +152,98 @@ describe("WeatherService", () => {
         weatherCode: 0,
       },
     ]);
+  });
+
+  it("persists weekend, date, and tab forecasts in localStorage within TTL and refetches after expiry", async () => {
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date("2026-12-04T00:00:00.000Z"));
+    const payload = {
+      daily: {
+        time: ["2026-12-05", "2026-12-06"],
+        weathercode: [0, 61],
+        temperature_2m_max: [18, 15],
+        temperature_2m_min: [9, 7],
+      },
+    };
+    const fetchMock = vi.fn(
+      async () =>
+        new Response(JSON.stringify(payload), {
+          status: 200,
+          headers: { "Content-Type": "application/json" },
+        }),
+    );
+    vi.stubGlobal("fetch", fetchMock);
+
+    const firstWeekend = await getWeekendWeather(35.68, 139.77);
+    const firstDate = await getWeatherForDate(35.68, 139.77, "2026-12-05");
+    const firstTab = await fetchWeatherTabContext(
+      35.68,
+      139.77,
+      new Date("2026-12-05T00:00:00+09:00"),
+    );
+    expect(fetchMock).toHaveBeenCalledTimes(3);
+
+    // Clear only in-memory caches: localStorage should satisfy all three without network calls.
+    clearWeatherMemoryCachesForTest();
+    clearWeatherTabMemoryCacheForTest();
+    expect(await getWeekendWeather(35.68, 139.77)).toEqual(firstWeekend);
+    expect(await getWeatherForDate(35.68, 139.77, "2026-12-05")).toEqual(
+      firstDate,
+    );
+    const cachedTab = await fetchWeatherTabContext(
+      35.68,
+      139.77,
+      new Date("2026-12-05T00:00:00+09:00"),
+    );
+    expect(cachedTab.forecastMap.get("2026-12-05")).toEqual(
+      firstTab.forecastMap.get("2026-12-05"),
+    );
+    expect(fetchMock).toHaveBeenCalledTimes(3);
+
+    // Advance past the 10-minute TTL: all three refetch.
+    vi.advanceTimersByTime(10 * 60 * 1000 + 1);
+    await getWeekendWeather(35.68, 139.77);
+    await getWeatherForDate(35.68, 139.77, "2026-12-05");
+    await fetchWeatherTabContext(
+      35.68,
+      139.77,
+      new Date("2026-12-05T00:00:00+09:00"),
+    );
+    expect(fetchMock).toHaveBeenCalledTimes(6);
+  });
+
+  it("falls back cleanly when localStorage is blocked", async () => {
+    vi.spyOn(Storage.prototype, "getItem").mockImplementation(() => {
+      throw new DOMException("blocked", "SecurityError");
+    });
+    vi.spyOn(Storage.prototype, "setItem").mockImplementation(() => {
+      throw new DOMException("blocked", "SecurityError");
+    });
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(
+        async () =>
+          new Response(
+            JSON.stringify({
+              daily: {
+                time: ["2026-12-05", "2026-12-06"],
+                weathercode: [0, 3],
+                temperature_2m_max: [19, 17],
+                temperature_2m_min: [10, 8],
+              },
+            }),
+            { status: 200, headers: { "Content-Type": "application/json" } },
+          ),
+      ),
+    );
+
+    const weekend = await getWeekendWeather(35.68, 139.77);
+    expect(weekend).toHaveLength(2);
+    const tab = await fetchWeatherTabContext(
+      35.68,
+      139.77,
+      new Date("2026-12-05T00:00:00+09:00"),
+    );
+    expect(tab.availableDates).toEqual(["2026-12-05", "2026-12-06"]);
   });
 });

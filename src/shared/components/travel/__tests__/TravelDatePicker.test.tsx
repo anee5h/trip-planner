@@ -763,4 +763,28 @@ describe("TravelDatePicker Component", () => {
     )!;
     expect(selectedTodayBtn.className).toContain("bg-emerald-700");
   });
+
+  it("shows a weather unavailable status inside the popover when forecast fetch failed", () => {
+    const handleChange = vi.fn();
+    act(() => {
+      root!.render(
+        <TravelDatePicker
+          value={todayIso}
+          onChange={handleChange}
+          duration="fullDay"
+          weatherUnavailable={true}
+          locale="en"
+        />,
+      );
+    });
+
+    const trigger = host!.querySelector("button") as HTMLButtonElement;
+    act(() => trigger.click());
+
+    const notice = host!.querySelector(
+      '[data-testid="date-picker-weather-unavailable"]',
+    );
+    expect(notice).not.toBeNull();
+    expect(notice?.textContent).toContain("Weather forecast unavailable");
+  });
 });

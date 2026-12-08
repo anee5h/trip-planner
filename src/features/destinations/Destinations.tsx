@@ -285,9 +285,10 @@ export default function Destinations() {
 
   // Live forecast map for the planned origin: lets a selected date use real
   // forecast data when it exists, seasonal guidance otherwise.
-  const { weatherContext: explorerWeatherContext } = useWeatherContext(
-    homeStationCoords ?? null,
-  );
+  const {
+    weatherContext: explorerWeatherContext,
+    weatherStatus: explorerWeatherStatus,
+  } = useWeatherContext(homeStationCoords ?? null);
   const forecastMap = explorerWeatherContext?.forecastMap;
 
   // Explicit URL selection only: context dates may price estimates, but must
@@ -1385,6 +1386,7 @@ export default function Destinations() {
         date={date}
         setDate={setDate}
         forecastMap={forecastMap}
+        weatherUnavailable={explorerWeatherStatus === "error"}
         originLabel={
           originSource === "current"
             ? t("origin.currentLocation")

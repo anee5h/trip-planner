@@ -30,6 +30,7 @@ import { withJwtFutureRecovery } from "@/shared/hooks/jwtRecovery";
 import { reportError } from "@/shared/utils/errorReporter";
 import i18n from "@/i18n";
 import { getLocalizedStationNameOnly } from "@/shared/utils/formatOriginLocation";
+import { lookupJapanPostalCode } from "@/shared/services/geocoding/NominatimService";
 
 type VisitDates = Record<string, string[] | string>;
 type DestinationRatings = Record<string, "up" | "down">;
@@ -347,30 +348,9 @@ async function resolveHomeStationCoordinates(
   }
 
   try {
-    const postalCode = station.replace("-", "");
-    const response = await fetch(
-      `https://nominatim.openstreetmap.org/search?postalcode=${postalCode}&country=japan&format=json`,
-    );
-
-    if (!response.ok) return null;
-
-    const results = (await response.json()) as Array<{
-      lat?: string;
-      lon?: string;
-    }>;
-
-    const first = results[0];
-    if (!first?.lat || !first.lon) return null;
-
-    const lat = Number.parseFloat(first.lat);
-    const lng = Number.parseFloat(first.lon);
-
-    if (
-      Number.isFinite(lat) &&
-      Number.isFinite(lng) &&
-      isValidResolvedCoordinates({ lat, lng })
-    ) {
-      return { lat, lng, source: "postal_code" };
+    const coords = await lookupJapanPostalCode(station);
+    if (coords && isValidResolvedCoordinates(coords)) {
+      return { ...coords, source: "postal_code" };
     }
   } catch (error) {
     console.warn("[Meguruto Sync] Could not geocode home postal code:", error);

@@ -1,3 +1,6 @@
+/**
+ * @vitest-environment jsdom
+ */
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { WikipediaService } from "../WikipediaService";
 import type { WikipediaDestination } from "../WikipediaValidation";
@@ -412,5 +415,59 @@ describe("WikipediaService", () => {
         "en",
       ),
     ).resolves.toBeNull();
+  });
+
+  it("persists validated summaries in localStorage with a 24-hour TTL and tolerates blocked storage", async () => {
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date("2026-12-08T00:00:00.000Z"));
+    const place = {
+      id: "kyoto-cache-test",
+      name: "Kyoto",
+      prefecture: "Kyoto",
+    };
+    const fetchMock = vi
+      .spyOn(globalThis, "fetch")
+      .mockImplementation(async (input) => {
+        const url = String(input);
+        if (url.includes("/api/rest_v1/page/summary/Kyoto")) {
+          return response({
+            title: "Kyoto",
+            type: "standard",
+            pageid: 16645,
+            extract:
+              "Kyoto is the capital city of Kyoto Prefecture in the Kansai region of Japan.",
+            description: "City in Kansai, Japan",
+          });
+        }
+        return response({ query: { pages: {} } });
+      });
+
+    const first = await WikipediaService.fetchSummary(place, "en");
+    expect(first?.title).toBe("Kyoto");
+    const callsAfterFirst = fetchMock.mock.calls.length;
+
+    // Clearing in-memory cache still hits localStorage within 24 hours.
+    WikipediaService.clearMemoryCacheForTest();
+    const fromStorage = await WikipediaService.fetchSummary(place, "en");
+    expect(fromStorage?.title).toBe("Kyoto");
+    expect(fetchMock).toHaveBeenCalledTimes(callsAfterFirst);
+
+    // After 24 hours the persisted entry expires and refetches.
+    vi.advanceTimersByTime(24 * 60 * 60 * 1000 + 1);
+    WikipediaService.clearMemoryCacheForTest();
+    await WikipediaService.fetchSummary(place, "en");
+    expect(fetchMock.mock.calls.length).toBeGreaterThan(callsAfterFirst);
+
+    // Blocked localStorage falls back cleanly without throwing.
+    WikipediaService.clearCache();
+    vi.spyOn(Storage.prototype, "getItem").mockImplementation(() => {
+      throw new DOMException("blocked", "SecurityError");
+    });
+    vi.spyOn(Storage.prototype, "setItem").mockImplementation(() => {
+      throw new DOMException("blocked", "SecurityError");
+    });
+    const withoutStorage = await WikipediaService.fetchSummary(place, "en");
+    expect(withoutStorage?.title).toBe("Kyoto");
+    vi.useRealTimers();
   });
 });

@@ -1,5 +1,10 @@
 import { fetchWithDeadline } from "../http/fetchWithDeadline";
 import {
+  clearTtlCacheByPrefix,
+  readTtlCache,
+  writeTtlCache,
+} from "../storage/ttlCache";
+import {
   extractWikipediaMapping,
   titleMatchesDestination,
   validateWikipediaCandidate,
@@ -9,7 +14,58 @@ import {
   type WikipediaMapping,
 } from "./WikipediaValidation";
 
-const cache = new Map<string, string | null>();
+const WIKIPEDIA_STORAGE_PREFIX = "meguruto:wikipedia:v1:";
+const WIKIPEDIA_CACHE_TTL_MS = 24 * 60 * 60 * 1000; // 24 hours
+const cache = new Map<
+  string,
+  { timestamp: number; data: WikipediaSummary | null }
+>();
+
+function isCachedWikipediaSummary(
+  value: unknown,
+): value is WikipediaSummary | null {
+  if (value === null) return true;
+  if (!value || typeof value !== "object") return false;
+  const item = value as Record<string, unknown>;
+  return (
+    typeof item.extract === "string" &&
+    typeof item.url === "string" &&
+    typeof item.title === "string" &&
+    (item.language === "en" || item.language === "ja") &&
+    item.confidence === "high" &&
+    (item.matchMethod === "deterministic" || item.matchMethod === "exact-title")
+  );
+}
+
+function readSummaryCache(
+  key: string,
+  now: number,
+): { hit: true; value: WikipediaSummary | null } | { hit: false } {
+  const mem = cache.get(key);
+  if (mem && now - mem.timestamp < WIKIPEDIA_CACHE_TTL_MS) {
+    return { hit: true, value: mem.data };
+  }
+  const persisted = readTtlCache(
+    `${WIKIPEDIA_STORAGE_PREFIX}${key}`,
+    WIKIPEDIA_CACHE_TTL_MS,
+    isCachedWikipediaSummary,
+    now,
+  );
+  if (persisted !== undefined) {
+    cache.set(key, { timestamp: now, data: persisted });
+    return { hit: true, value: persisted };
+  }
+  return { hit: false };
+}
+
+function writeSummaryCache(
+  key: string,
+  value: WikipediaSummary | null,
+  now: number,
+): void {
+  cache.set(key, { timestamp: now, data: value });
+  writeTtlCache(`${WIKIPEDIA_STORAGE_PREFIX}${key}`, value, now);
+}
 
 /**
  * Wikipedia data is rendered only after the resolver has validated the page
@@ -413,6 +469,12 @@ export class WikipediaRequestError extends Error {
 export class WikipediaService {
   static clearCache(): void {
     cache.clear();
+    clearTtlCacheByPrefix(WIKIPEDIA_STORAGE_PREFIX);
+  }
+
+  /** Test-only: clears only the in-memory cache so localStorage hits can be verified. */
+  static clearMemoryCacheForTest(): void {
+    cache.clear();
   }
 
   static async fetchSummary(
@@ -444,15 +506,16 @@ export class WikipediaService {
         ? legacyLocale
         : (prefectureOrLocale as WikipediaLanguage | undefined) || "en";
     const key = cacheKey(destination, locale);
-    if (cache.has(key)) {
-      const cached = cache.get(key);
-      return cached ? (JSON.parse(cached) as WikipediaSummary) : null;
+    const now = Date.now();
+    const cached = readSummaryCache(key, now);
+    if (cached.hit) {
+      return cached.value;
     }
 
     const mapping = extractWikipediaMapping(destination);
     if (mapping) {
       const result = await resolveExplicitMapping(destination, locale, mapping);
-      cache.set(key, result ? JSON.stringify(result) : null);
+      writeSummaryCache(key, result, Date.now());
       return result;
     }
 
@@ -468,7 +531,7 @@ export class WikipediaService {
       );
       if (directValidation.accepted) {
         const result = await buildSummary(directCandidate, "exact-title");
-        cache.set(key, JSON.stringify(result));
+        writeSummaryCache(key, result, Date.now());
         return result;
       }
     }
@@ -481,12 +544,12 @@ export class WikipediaService {
       titleMatchesDestination(destination, title),
     );
     if (matchingTitles.length !== 1) {
-      cache.set(key, null);
+      writeSummaryCache(key, null, Date.now());
       return null;
     }
     const searchedCandidate = await fetchPage(locale, matchingTitles[0]);
     if (!searchedCandidate) {
-      cache.set(key, null);
+      writeSummaryCache(key, null, Date.now());
       return null;
     }
     const validation = validateWikipediaCandidate(
@@ -498,11 +561,11 @@ export class WikipediaService {
       },
     );
     if (!validation.accepted) {
-      cache.set(key, null);
+      writeSummaryCache(key, null, Date.now());
       return null;
     }
     const result = await buildSummary(searchedCandidate, "exact-title");
-    cache.set(key, JSON.stringify(result));
+    writeSummaryCache(key, result, Date.now());
     return result;
   }
 }

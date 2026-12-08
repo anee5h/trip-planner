@@ -15,13 +15,19 @@ export function useWeekendWeather(lat?: number, lng?: number) {
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    if (!lat || !lng) return;
+    if (!lat || !lng) {
+      setForecast(null);
+      setLoading(false);
+      setError(null);
+      return;
+    }
 
     let isMounted = true;
 
     async function fetchWeather() {
       setLoading(true);
       setError(null);
+      setForecast(null);
       try {
         const weekendData = await getWeekendWeather(lat!, lng!);
         if (isMounted) setForecast(weekendData);

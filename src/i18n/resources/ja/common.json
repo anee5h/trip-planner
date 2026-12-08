@@ -532,6 +532,7 @@
     },
     "weekendForecastLoading": "週末の天気予報を読み込み中…",
     "weekendForecastUnavailable": "天気予報を利用できません",
+    "weatherUnavailable": "天気予報を利用できません",
     "vibe": "興味",
     "duration": "時間",
     "timeAvailable": "期間",
@@ -766,6 +767,7 @@
     "wikipediaSummary": "Wikipedia概要",
     "wikipediaUnavailable": "この目的地のWikipedia追加概要は見つかりませんでした。",
     "weatherLoading": "天気予報を読み込み中…",
+    "weatherUnavailable": "天気予報を利用できません",
     "dayPlan": {
       "hubBadge": "エリア周遊コース",
       "poiBadge": "スポット旅程",
@@ -1066,6 +1068,7 @@
     "tomorrow": "明日",
     "chooseTravelDate": "旅行日を選択",
     "forecastNearOrigin": "{{origin}}付近の予報",
+    "weatherUnavailable": "天気予報を利用できません",
     "originForecastDefault": "{{date}}の出発地天気予報",
     "endDate": "終了日",
     "derivedDateHint": "旅行日数から算出",
