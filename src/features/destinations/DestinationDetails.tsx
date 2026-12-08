@@ -573,7 +573,15 @@ export default function DestinationDetails() {
   const [pendingSave, setPendingSave] = useState<PendingItinerarySave | null>(
     null,
   );
-  const [shareOpener, setShareOpener] = useState<HTMLElement | null>(null);
+  const [shareDialog, setShareDialog] = useState<{
+    routeKey: string;
+    opener: HTMLElement;
+  } | null>(null);
+  const shareOpener =
+    shareDialog?.routeKey === location.key ? shareDialog.opener : null;
+  useEffect(() => {
+    setShareDialog(null);
+  }, [location.key]);
   const [markVisitedOpen, setMarkVisitedOpen] = useState(false);
   const [visitedHistoryOpen, setVisitedHistoryOpen] = useState(false);
   const localizedDestination = useMemo(
@@ -1594,7 +1602,7 @@ export default function DestinationDetails() {
             ).href
           }
           opener={shareOpener}
-          onClose={() => setShareOpener(null)}
+          onClose={() => setShareDialog(null)}
         />
       )}
       {/* Hero Image Header */}
@@ -1610,7 +1618,12 @@ export default function DestinationDetails() {
           </Link>
           <button
             type="button"
-            onClick={(event) => setShareOpener(event.currentTarget)}
+            onClick={(event) =>
+              setShareDialog({
+                routeKey: location.key,
+                opener: event.currentTarget,
+              })
+            }
             aria-label={t("ui.shareDestination")}
             aria-haspopup="dialog"
             title={t("ui.shareDestination")}

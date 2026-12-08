@@ -111,9 +111,11 @@ test("KAI-276: Compare preserves the active trip context", async ({ page }) => {
   await expect(
     page.getByRole("heading", { name: /Compare destinations/i }),
   ).toBeVisible();
-  const rows = await page.locator("tbody tr").allTextContents();
-  expect(rows.join(" ")).not.toContain("Budget (Recommended)N/A");
-  expect(rows.join(" ")).toContain("¥");
+  const budget = page
+    .getByText("Budget (Recommended)", { exact: true })
+    .filter({ visible: true })
+    .locator("..");
+  await expect(budget).toContainText("¥");
 });
 
 test("KAI-276: Detail to Compare modal keeps Ueno party and estimate context", async ({
