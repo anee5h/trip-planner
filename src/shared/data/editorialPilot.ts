@@ -199,9 +199,18 @@ export const EDITORIAL_PILOT: Record<string, PilotRecord> = {
       name: "京都",
       description:
         "千年以上にわたり都として栄えた歴史都市です。寺社、庭園、町家、食文化が市内各地に残り、季節ごとに異なる表情を見せます。",
-      highlights: ["清水寺・金閣寺", "祇園と町家", "嵐山"],
+      highlights: [
+        "古都京都の世界遺産群",
+        "伏見稲荷大社・千本鳥居",
+        "祇園の花街と町家景観",
+      ],
     },
-    source: wikipedia("京都市"),
+    source: {
+      type: "official",
+      title: "Kyoto City Official Travel Guide",
+      url: "https://kyoto.travel/en/discover/",
+      accessedAt: "2026-12-08",
+    },
   },
   "osaka-city": {
     ja: {

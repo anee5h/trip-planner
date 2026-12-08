@@ -3,7 +3,10 @@ import { describe, expect, it } from "vitest";
 import auditManifest from "../../../../qa/kai-306/destination-sample-audit.json";
 import destinationIndex from "../destinations-index.json";
 import type { Destination } from "../../types/destination";
-import { toCanonicalPlace } from "../../services/place/PlaceCatalog";
+import {
+  getLocalizedPlace,
+  toCanonicalPlace,
+} from "../../services/place/PlaceCatalog";
 import { getOpeningHoursAssessment } from "../../services/recommendation/OpeningHoursPolicy";
 import { getLocalizedOpeningHours } from "../../../features/destinations/destinationOpeningHours";
 
@@ -178,5 +181,62 @@ describe("KAI-306 reviewed destination sample", () => {
         (route) => route.result === "FAIL",
       ),
     ).toBe(true);
+  });
+
+  it("reflects the December reassessment for Kyoto, Nijo Castle, Osaka Castle, and Hakone Open-Air Museum", () => {
+    const kyotoJa = getLocalizedPlace(
+      toCanonicalPlace(destination("kyoto-city")),
+      "ja",
+    );
+    expect(kyotoJa.highlights).toEqual([
+      "古都京都の世界遺産群",
+      "伏見稲荷大社・千本鳥居",
+      "祇園の花街と町家景観",
+    ]);
+
+    const nijo = destination("nijo-castle-kyoto");
+    expect(nijo.content?.en?.highlights).toEqual([
+      "National Treasure Ninomaru-goten Palace",
+      "Squeaking nightingale floors",
+      "Ninomaru Garden",
+    ]);
+    expect(nijo.highlights).toEqual(nijo.content?.en?.highlights);
+
+    const osaka = destination("osaka-castle");
+    expect(osaka.content?.en?.highlights).toEqual([
+      "Osaka Castle Main Tower museum and 8th-floor observation deck",
+      "Otemon Gate and giant stone walls",
+      "Osaka Castle Park",
+    ]);
+    expect(osaka.highlights).toEqual(osaka.content?.en?.highlights);
+    expect(osaka.content?.en?.notes).toMatch(/Main Tower museum/i);
+    expect(osaka.content?.en?.notes).toMatch(/Park grounds is free/i);
+    expect(osaka.content?.ja?.notes).toContain("大阪城公園の入園は無料");
+    expect(osaka.editorial?.sources?.map((s) => s.url)).toContain(
+      "https://osaka-info.jp/en/spot/osaka-castle-park/",
+    );
+
+    const hakone = destination("hakone-open-air-museum");
+    expect(hakone.description).not.toMatch(/120/);
+    expect(hakone.content?.en?.description).not.toMatch(/120/);
+    expect(hakone.content?.ja?.description).not.toMatch(/120/);
+    expect(hakone.content?.en?.openingHours).toBe(
+      "09:00–17:00 year-round (last admission 16:30).",
+    );
+    expect(hakone.content?.ja?.openingHours).toBe(
+      "9:00〜17:00、年中無休（最終入館16:30）。",
+    );
+    expect(hakone.editorial?.sources?.map((s) => s.url)).toEqual(
+      expect.arrayContaining([
+        "https://www.hakone-oam.or.jp/en/permanentexhibits/",
+        "https://www.hakone-oam.or.jp/en/info/",
+      ]),
+    );
+    expect(hakone.editorial?.fieldSources?.description?.[0]?.url).toBe(
+      "https://www.hakone-oam.or.jp/en/permanentexhibits/",
+    );
+    expect(hakone.editorial?.fieldSources?.openingHours?.[0]?.url).toBe(
+      "https://www.hakone-oam.or.jp/en/info/",
+    );
   });
 });
