@@ -968,7 +968,7 @@
     "saved": "Saved"
   },
   "tripSharing": {
-    "retryTrips": "Retry loading your saved trips",
+    "copyUnavailable": "Your saved trips are unavailable, so this trip can’t be copied right now.",
     "loadingSaved": "Loading your saved trips…",
     "showMap": "Show map",
     "hideMap": "Hide map",

@@ -34,8 +34,7 @@ function SharedTrip({ token }: { token: string }) {
   const { user, loading: authLoading } = useAuth();
   const [searchParams] = useSearchParams();
   const navigate = useNavigate();
-  const { addTrip, updateTrip, tripSyncStatus, retryTripHydration } =
-    useTripStore();
+  const { addTrip, updateTrip, tripSyncStatus } = useTripStore();
   const canCopy =
     !authLoading &&
     (!user || tripSyncStatus === "ready" || tripSyncStatus === "saving");
@@ -114,9 +113,7 @@ function SharedTrip({ token }: { token: string }) {
             </Suspense>
           )}
           {user && tripSyncStatus === "error" && (
-            <Button variant="outline" onClick={retryTripHydration}>
-              {t("tripSharing.retryTrips")}
-            </Button>
+            <p role="status">{t("tripSharing.copyUnavailable")}</p>
           )}
           {user && tripSyncStatus === "loading" && (
             <p role="status">{t("tripSharing.loadingSaved")}</p>
