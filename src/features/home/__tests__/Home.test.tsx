@@ -66,6 +66,10 @@ vi.mock("@/features/home/hooks/useWeatherContext", () => {
 });
 
 vi.mock("@/shared/services/weather/WeatherTabService", () => ({
+  computeWeatherTabs: () => [
+    { id: "today", label: "Today", dates: ["2026-08-01"] },
+    { id: "tomorrow", label: "Tomorrow", dates: ["2026-08-02"] },
+  ],
   getTabWeatherSummary: () => ({
     dateLabel: "SATURDAY, AUG 1",
     temp: 28,

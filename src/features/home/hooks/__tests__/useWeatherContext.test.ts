@@ -1,6 +1,18 @@
-import { describe, expect, it } from "vitest";
-import { resolveDateTabSelection } from "../useWeatherContext";
+/**
+ * @vitest-environment jsdom
+ */
+import { act, createElement } from "react";
+import { createRoot, type Root } from "react-dom/client";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import {
+  resolveDateTabSelection,
+  useWeatherContext,
+} from "../useWeatherContext";
 import type { WeatherTabContext } from "@/shared/services/weather/WeatherTabService";
+
+(
+  globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }
+).IS_REACT_ACT_ENVIRONMENT = true;
 
 function makeContext(): WeatherTabContext {
   const tabs = [
@@ -52,5 +64,62 @@ describe("resolveDateTabSelection", () => {
       activeTabId: "tomorrow",
       customDate: null,
     });
+  });
+});
+
+describe("useWeatherContext", () => {
+  let root: Root | undefined;
+  let host: HTMLDivElement | undefined;
+
+  afterEach(() => {
+    if (root) act(() => root!.unmount());
+    host?.remove();
+    root = undefined;
+    host = undefined;
+    vi.useRealTimers();
+    vi.restoreAllMocks();
+    vi.unstubAllGlobals();
+  });
+
+  it("keeps custom date selection working after a weather fetch failure while hiding stale forecasts", async () => {
+    vi.useFakeTimers();
+    vi.spyOn(window, "requestAnimationFrame").mockImplementation((cb) => {
+      cb(0);
+      return 1;
+    });
+    vi.spyOn(console, "error").mockImplementation(() => {});
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async () => new Response("error", { status: 503 })),
+    );
+
+    let latest!: ReturnType<typeof useWeatherContext>;
+    function Probe() {
+      latest = useWeatherContext({ lat: 34.69, lng: 135.5 });
+      return null;
+    }
+
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+
+    act(() => {
+      root!.render(createElement(Probe));
+    });
+
+    await act(async () => {
+      await vi.advanceTimersByTimeAsync(600);
+    });
+
+    expect(latest.weatherStatus).toBe("error");
+    expect(latest.weatherContext).toBeNull();
+
+    act(() => {
+      latest.handleCustomDateSelect("2026-12-20");
+    });
+
+    expect(latest.customDate).toBe("2026-12-20");
+    expect(latest.activeTabId).toBe("custom_2026-12-20");
+    expect(latest.weatherContext).toBeNull();
   });
 });

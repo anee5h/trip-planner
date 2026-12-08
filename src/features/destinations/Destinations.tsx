@@ -288,7 +288,9 @@ export default function Destinations() {
   const {
     weatherContext: explorerWeatherContext,
     weatherStatus: explorerWeatherStatus,
-  } = useWeatherContext(homeStationCoords ?? null);
+  } = useWeatherContext(homeStationCoords ?? null, {
+    ephemeralOrigin: originSource === "current",
+  });
   const forecastMap = explorerWeatherContext?.forecastMap;
 
   // Explicit URL selection only: context dates may price estimates, but must

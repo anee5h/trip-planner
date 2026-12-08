@@ -30,7 +30,10 @@ import { withJwtFutureRecovery } from "@/shared/hooks/jwtRecovery";
 import { reportError } from "@/shared/utils/errorReporter";
 import i18n from "@/i18n";
 import { getLocalizedStationNameOnly } from "@/shared/utils/formatOriginLocation";
-import { lookupJapanPostalCode } from "@/shared/services/geocoding/NominatimService";
+import {
+  lookupJapanPostalCode,
+  normalizeJapanPostalCode,
+} from "@/shared/services/geocoding/NominatimService";
 
 type VisitDates = Record<string, string[] | string>;
 type DestinationRatings = Record<string, "up" | "down">;
@@ -307,13 +310,11 @@ async function resolveHomeStationCoordinates(
     return null;
   }
 
+  const normalizedPostalCode = normalizeJapanPostalCode(station);
+
   // Legacy cloud labels without a prefecture: search all prefecture lists
   // for an exact unique match. Reject ambiguous or missing matches.
-  if (
-    station.length > 0 &&
-    !/^\d{3}-?\d{4}$/.test(station) &&
-    !/^\d+$/.test(station)
-  ) {
+  if (station.length > 0 && !normalizedPostalCode) {
     try {
       const stationsByPrefecture = await loadStationsByPrefecture();
 
@@ -343,12 +344,12 @@ async function resolveHomeStationCoordinates(
     return null;
   }
 
-  if (!/^\d{3}-?\d{4}$/.test(station) && !/^\d+$/.test(station)) {
+  if (!normalizedPostalCode) {
     return null;
   }
 
   try {
-    const coords = await lookupJapanPostalCode(station);
+    const coords = await lookupJapanPostalCode(normalizedPostalCode);
     if (coords && isValidResolvedCoordinates(coords)) {
       return { ...coords, source: "postal_code" };
     }

@@ -62,11 +62,21 @@ export function clearNominatimMemoryCacheForTest(): void {
   inFlight.clear();
 }
 
+export function normalizeJapanPostalCode(postalCode: string): string | null {
+  const trimmed = postalCode.trim();
+  const clean = trimmed.replace(/-/g, "");
+  if (!/^\d+$/.test(clean)) return null;
+  if (/^\d{3}-?\d{4}$/.test(trimmed) || /^\d+$/.test(trimmed)) {
+    return clean;
+  }
+  return null;
+}
+
 export async function lookupJapanPostalCode(
   postalCode: string,
 ): Promise<PostalCodeCoordinates | null> {
-  const cleanZip = postalCode.trim().replace(/-/g, "");
-  if (!/^\d+$/.test(cleanZip)) return null;
+  const cleanZip = normalizeJapanPostalCode(postalCode);
+  if (!cleanZip) return null;
 
   const now = Date.now();
   const memCached = memoryCache.get(cleanZip);
@@ -82,17 +92,20 @@ export async function lookupJapanPostalCode(
     now,
   );
   if (persisted) {
-    memoryCache.set(cleanZip, { timestamp: now, data: persisted });
-    return persisted;
+    memoryCache.set(cleanZip, {
+      timestamp: persisted.timestamp,
+      data: persisted.data,
+    });
+    return persisted.data;
   }
 
   const existing = inFlight.get(cleanZip);
   if (existing) return existing;
 
   const request = (async (): Promise<PostalCodeCoordinates | null> => {
-    await waitForRateLimitSlot();
     const res = await fetchWithDeadline(
       `https://nominatim.openstreetmap.org/search?postalcode=${encodeURIComponent(cleanZip)}&country=japan&format=json`,
+      { beforeAttempt: waitForRateLimitSlot },
     );
     if (!res.ok) {
       throw new Error(`Geocoding request failed: ${res.status}`);

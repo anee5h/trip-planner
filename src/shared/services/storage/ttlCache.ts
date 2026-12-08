@@ -1,12 +1,21 @@
+export type TtlCacheStorage = "local" | "session";
+
+export interface TtlCacheReadResult<T> {
+  data: T;
+  timestamp: number;
+}
+
 interface TtlCacheEnvelope {
   timestamp: number;
   data: unknown;
 }
 
-function getLocalStorage(): Storage | null {
+function getBrowserStorage(kind: TtlCacheStorage): Storage | null {
   try {
-    if (typeof window === "undefined" || !window.localStorage) return null;
-    return window.localStorage;
+    if (typeof window === "undefined") return null;
+    const storage =
+      kind === "session" ? window.sessionStorage : window.localStorage;
+    return storage ?? null;
   } catch {
     return null;
   }
@@ -17,8 +26,9 @@ export function readTtlCache<T>(
   ttlMs: number,
   validate: (value: unknown) => value is T,
   now: number = Date.now(),
-): T | undefined {
-  const storage = getLocalStorage();
+  storageKind: TtlCacheStorage = "local",
+): TtlCacheReadResult<T> | undefined {
+  const storage = getBrowserStorage(storageKind);
   if (!storage) return undefined;
 
   let raw: string | null;
@@ -46,7 +56,7 @@ export function readTtlCache<T>(
       storage.removeItem(storageKey);
       return undefined;
     }
-    return envelope.data;
+    return { data: envelope.data, timestamp: envelope.timestamp };
   } catch {
     try {
       storage.removeItem(storageKey);
@@ -61,8 +71,9 @@ export function writeTtlCache<T>(
   storageKey: string,
   data: T,
   now: number = Date.now(),
+  storageKind: TtlCacheStorage = "local",
 ): void {
-  const storage = getLocalStorage();
+  const storage = getBrowserStorage(storageKind);
   if (!storage) return;
 
   try {
@@ -72,10 +83,8 @@ export function writeTtlCache<T>(
   }
 }
 
-export function clearTtlCacheByPrefix(prefix: string): void {
-  const storage = getLocalStorage();
+function clearStorageByPrefix(storage: Storage | null, prefix: string): void {
   if (!storage) return;
-
   try {
     const keysToRemove: string[] = [];
     for (let i = 0; i < storage.length; i++) {
@@ -90,4 +99,9 @@ export function clearTtlCacheByPrefix(prefix: string): void {
   } catch {
     // Ignore blocked storage.
   }
+}
+
+export function clearTtlCacheByPrefix(prefix: string): void {
+  clearStorageByPrefix(getBrowserStorage("local"), prefix);
+  clearStorageByPrefix(getBrowserStorage("session"), prefix);
 }

@@ -3,6 +3,7 @@ import {
   clearTtlCacheByPrefix,
   readTtlCache,
   writeTtlCache,
+  type TtlCacheStorage,
 } from "../storage/ttlCache";
 import { formatDateISO, getNextCalendarDate } from "@/shared/utils/travelDate";
 
@@ -155,8 +156,10 @@ export async function fetchWeatherTabContext(
   lat: number = 35.6762,
   lng: number = 139.6503,
   baseDate: Date = new Date(),
+  options?: { storage?: TtlCacheStorage },
 ): Promise<WeatherTabContext> {
   const tabs = computeWeatherTabs(baseDate);
+  const storageKind: TtlCacheStorage = options?.storage ?? "local";
   const coordKey = `${lat.toFixed(2)},${lng.toFixed(2)}`;
   const storageKey = `${TAB_STORAGE_PREFIX}${coordKey}`;
   const now = Date.now();
@@ -171,10 +174,14 @@ export async function fetchWeatherTabContext(
       TAB_CACHE_DURATION_MS,
       isDayForecastArray,
       now,
+      storageKind,
     );
     if (persisted) {
-      tabForecastCache.set(coordKey, { timestamp: now, data: persisted });
-      days = persisted;
+      tabForecastCache.set(coordKey, {
+        timestamp: persisted.timestamp,
+        data: persisted.data,
+      });
+      days = persisted.data;
     }
   }
 
@@ -240,7 +247,7 @@ export async function fetchWeatherTabContext(
     }
 
     tabForecastCache.set(coordKey, { timestamp: now, data: fetchedDays });
-    writeTtlCache(storageKey, fetchedDays, now);
+    writeTtlCache(storageKey, fetchedDays, now, storageKind);
     days = fetchedDays;
   }
 

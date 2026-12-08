@@ -6,6 +6,7 @@ import {
   clearNominatimCacheForTest,
   clearNominatimMemoryCacheForTest,
   lookupJapanPostalCode,
+  normalizeJapanPostalCode,
 } from "../NominatimService";
 
 function okNominatimResponse(lat = "35.6595", lon = "139.7004") {
@@ -60,16 +61,36 @@ describe("NominatimService", () => {
     expect(fetchMock).toHaveBeenCalledTimes(1);
   });
 
-  it("retries once on transient 503 without Retry-After via fetchWithDeadline", async () => {
+  it("normalizes postal codes with surrounding whitespace and rejects station names", () => {
+    expect(normalizeJapanPostalCode(" 150-0001 ")).toBe("1500001");
+    expect(normalizeJapanPostalCode("1500001")).toBe("1500001");
+    expect(normalizeJapanPostalCode("Shibuya Station")).toBeNull();
+    expect(normalizeJapanPostalCode("15-00001")).toBeNull();
+  });
+
+  it("retries once on transient 503 without Retry-After and spaces the retry by at least 1 second", async () => {
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date("2026-12-08T00:00:00.000Z"));
+    const callTimes: number[] = [];
     const fetchMock = vi
       .fn()
-      .mockResolvedValueOnce(new Response(null, { status: 503 }))
-      .mockResolvedValueOnce(okNominatimResponse("34.69", "135.50"));
+      .mockImplementationOnce(async () => {
+        callTimes.push(Date.now());
+        return new Response(null, { status: 503 });
+      })
+      .mockImplementationOnce(async () => {
+        callTimes.push(Date.now());
+        return okNominatimResponse("34.69", "135.50");
+      });
     vi.stubGlobal("fetch", fetchMock);
 
-    const coords = await lookupJapanPostalCode("530-0001");
+    const pending = lookupJapanPostalCode("530-0001");
+    await vi.advanceTimersByTimeAsync(1_000);
+    const coords = await pending;
+
     expect(coords).toEqual({ lat: 34.69, lng: 135.5 });
     expect(fetchMock).toHaveBeenCalledTimes(2);
+    expect(callTimes[1] - callTimes[0]).toBeGreaterThanOrEqual(1_000);
   });
 
   it("spaces distinct uncached requests by 1 second as a Nominatim rate-limit courtesy", async () => {

@@ -212,6 +212,72 @@ describe("WeatherService", () => {
     expect(fetchMock).toHaveBeenCalledTimes(6);
   });
 
+  it("preserves original fetch timestamp when promoting a localStorage hit into memory", async () => {
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date("2026-12-04T00:00:00.000Z"));
+    const fetchMock = vi.fn(
+      async () =>
+        new Response(
+          JSON.stringify({
+            daily: {
+              time: ["2026-12-05", "2026-12-06"],
+              weathercode: [0, 61],
+              temperature_2m_max: [18, 15],
+              temperature_2m_min: [9, 7],
+            },
+          }),
+          { status: 200, headers: { "Content-Type": "application/json" } },
+        ),
+    );
+    vi.stubGlobal("fetch", fetchMock);
+
+    await getWeekendWeather(35.68, 139.77);
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+
+    // Promote from localStorage 9 minutes later (1 minute before original expiry).
+    vi.advanceTimersByTime(9 * 60 * 1000);
+    clearWeatherMemoryCachesForTest();
+    await getWeekendWeather(35.68, 139.77);
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+
+    // 2 minutes later (11 minutes after original fetch): memory cache must expire and refetch.
+    vi.advanceTimersByTime(2 * 60 * 1000);
+    await getWeekendWeather(35.68, 139.77);
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+  });
+
+  it("keeps ephemeral current-location tab forecasts in sessionStorage instead of localStorage", async () => {
+    window.localStorage.clear();
+    window.sessionStorage.clear();
+    const fetchMock = vi.fn(
+      async () =>
+        new Response(
+          JSON.stringify({
+            daily: {
+              time: ["2026-12-05", "2026-12-06"],
+              weathercode: [0, 3],
+              temperature_2m_max: [19, 17],
+              temperature_2m_min: [10, 8],
+            },
+          }),
+          { status: 200, headers: { "Content-Type": "application/json" } },
+        ),
+    );
+    vi.stubGlobal("fetch", fetchMock);
+
+    await fetchWeatherTabContext(
+      35.66,
+      139.7,
+      new Date("2026-12-05T00:00:00+09:00"),
+      { storage: "session" },
+    );
+
+    expect(window.localStorage.length).toBe(0);
+    expect(
+      window.sessionStorage.getItem("meguruto:weather:tab10:v1:35.66,139.70"),
+    ).not.toBeNull();
+  });
+
   it("falls back cleanly when localStorage is blocked", async () => {
     vi.spyOn(Storage.prototype, "getItem").mockImplementation(() => {
       throw new DOMException("blocked", "SecurityError");

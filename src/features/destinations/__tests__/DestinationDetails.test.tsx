@@ -724,4 +724,23 @@ describe("DestinationDetails UI polish (home/destination polish)", () => {
 
     weatherState.error = null;
   });
+
+  it("does not flash weather unavailable while the initial forecast fetch is loading", async () => {
+    localeState.locale = "en";
+    weatherState.weekendForecast = null;
+    weatherState.loading = true;
+    weatherState.error = null;
+
+    render("/destinations/yokohama-landmark-tower-sky-garden");
+    await act(async () => {
+      await flush(200);
+    });
+
+    expect(
+      host.querySelector('[data-testid="destination-weather-unavailable"]'),
+    ).toBeNull();
+    expect(host.textContent).toContain("destination.weatherLoading");
+
+    weatherState.loading = false;
+  });
 });

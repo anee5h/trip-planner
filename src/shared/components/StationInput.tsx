@@ -199,15 +199,16 @@ export default function StationInput({
       setIsFetchingZip(true);
       setZipError("");
       try {
-        const coords = await lookupJapanPostalCode(zipCode);
+        const trimmedZip = zipCode.trim();
+        const coords = await lookupJapanPostalCode(trimmedZip);
         if (coords) {
           setOriginLocation({
-            label: zipCode,
+            label: trimmedZip,
             coordinates: coords,
             source: "postal_code",
             transportZoneId: resolveOriginTransportZone({
               coordinates: coords,
-              label: zipCode,
+              label: trimmedZip,
             }),
           });
           setIsEditing(false);

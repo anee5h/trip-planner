@@ -390,10 +390,13 @@ function HomeSurface() {
 
 export default function Home() {
   const { user } = useAuth();
-  const { homeStationCoords } = useTripStore();
+  const { homeStationCoords, originSource } = useTripStore();
   return (
     <HomePlannerStateProvider user={user}>
-      <HomeDateStateProvider homeStationCoords={homeStationCoords ?? null}>
+      <HomeDateStateProvider
+        homeStationCoords={homeStationCoords ?? null}
+        ephemeralOrigin={originSource === "current"}
+      >
         <HomeSurface />
       </HomeDateStateProvider>
     </HomePlannerStateProvider>

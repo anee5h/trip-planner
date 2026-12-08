@@ -13,20 +13,34 @@ const isString = (value: unknown): value is string => typeof value === "string";
 describe("ttlCache", () => {
   beforeEach(() => {
     window.localStorage.clear();
+    window.sessionStorage.clear();
   });
 
   afterEach(() => {
     vi.restoreAllMocks();
   });
 
-  it("reads a valid entry within TTL and evicts expired entries", () => {
+  it("reads a valid entry with its original timestamp within TTL and evicts expired entries", () => {
     writeTtlCache("test:key", "cached-value", 1_000);
 
-    expect(readTtlCache("test:key", 60_000, isString, 30_000)).toBe(
-      "cached-value",
-    );
+    expect(readTtlCache("test:key", 60_000, isString, 30_000)).toEqual({
+      data: "cached-value",
+      timestamp: 1_000,
+    });
     expect(readTtlCache("test:key", 60_000, isString, 61_000)).toBeUndefined();
     expect(window.localStorage.getItem("test:key")).toBeNull();
+  });
+
+  it("supports sessionStorage isolation without writing to localStorage", () => {
+    writeTtlCache("test:session", "ephemeral", 1_000, "session");
+
+    expect(window.localStorage.getItem("test:session")).toBeNull();
+    expect(
+      readTtlCache("test:session", 60_000, isString, 2_000, "session"),
+    ).toEqual({
+      data: "ephemeral",
+      timestamp: 1_000,
+    });
   });
 
   it("rejects and removes corrupt or schema-invalid persisted payloads", () => {

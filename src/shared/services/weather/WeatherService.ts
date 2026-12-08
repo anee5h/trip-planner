@@ -89,8 +89,11 @@ export async function getWeekendWeather(
     now,
   );
   if (persisted) {
-    cache.set(cacheKey, { timestamp: now, data: persisted });
-    return persisted;
+    cache.set(cacheKey, {
+      timestamp: persisted.timestamp,
+      data: persisted.data,
+    });
+    return persisted.data;
   }
 
   const res = await fetchWithDeadline(
@@ -187,8 +190,11 @@ export async function getWeatherForDate(
       now,
     );
     if (persisted) {
-      dateForecastCache.set(cacheKey, { timestamp: now, data: persisted });
-      forecast = persisted;
+      dateForecastCache.set(cacheKey, {
+        timestamp: persisted.timestamp,
+        data: persisted.data,
+      });
+      forecast = persisted.data;
     }
   }
 

@@ -1,5 +1,6 @@
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useMemo, useRef } from "react";
 import {
+  computeWeatherTabs,
   fetchWeatherTabContext,
   type WeatherTabContext,
   type WeatherTab,
@@ -53,7 +54,9 @@ export type WeatherLoadStatus = "loading" | "ready" | "error";
 
 export function useWeatherContext(
   homeStationCoords: { lat: number; lng: number } | null,
+  options?: { ephemeralOrigin?: boolean },
 ) {
+  const ephemeralOrigin = options?.ephemeralOrigin ?? false;
   const [weatherContext, setWeatherContext] =
     useState<WeatherTabContext | null>(null);
   const [weatherStatus, setWeatherStatus] =
@@ -62,6 +65,7 @@ export function useWeatherContext(
   const [customDate, setCustomDate] = useState<string | null>(null);
   const pendingActiveTabRef = useRef<string | null>(null);
   const pendingCustomDateRef = useRef<string | null>(null);
+  const fallbackTabs = useMemo(() => computeWeatherTabs(), []);
 
   const setActiveTabId = (nextTabId: string) => {
     pendingActiveTabRef.current = nextTabId;
@@ -82,7 +86,9 @@ export function useWeatherContext(
     const start = () => {
       if (cancelled) return;
       setWeatherStatus("loading");
-      fetchWeatherTabContext(lat, lng)
+      fetchWeatherTabContext(lat, lng, new Date(), {
+        storage: ephemeralOrigin ? "session" : "local",
+      })
         .then((ctx) => {
           if (cancelled) return;
           const queuedDate = pendingCustomDateRef.current;
@@ -121,20 +127,31 @@ export function useWeatherContext(
       cancelAnimationFrame(raf);
       if (timer) clearTimeout(timer);
     };
-  }, [homeStationCoords]);
+  }, [homeStationCoords, ephemeralOrigin]);
 
   const handleCustomDateSelect = (selectedDate: string) => {
-    if (!weatherContext) {
+    const baseCtx: WeatherTabContext = weatherContext ?? {
+      tabs: fallbackTabs,
+      activeTabId: fallbackTabs[0].id,
+      activeTab: fallbackTabs[0],
+      forecastMap: new Map(),
+      availableDates: [],
+      minDate: "",
+      maxDate: "",
+    };
+    const resolved = resolveDateTabSelection(baseCtx, selectedDate);
+    if (weatherContext) {
+      setWeatherContext({ ...weatherContext, tabs: resolved.tabs });
+    } else {
       pendingCustomDateRef.current = selectedDate;
-      return;
     }
-    const resolved = resolveDateTabSelection(weatherContext, selectedDate);
-    setWeatherContext({ ...weatherContext, tabs: resolved.tabs });
     setActiveTabId(resolved.activeTabId);
     setCustomDate(resolved.customDate);
   };
 
-  const currentTab = weatherContext?.tabs.find((t) => t.id === activeTabId);
+  const currentTab = (weatherContext?.tabs ?? fallbackTabs).find(
+    (t) => t.id === activeTabId,
+  );
 
   return {
     weatherContext,

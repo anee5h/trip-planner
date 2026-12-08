@@ -52,8 +52,8 @@ function readSummaryCache(
     now,
   );
   if (persisted !== undefined) {
-    cache.set(key, { timestamp: now, data: persisted });
-    return { hit: true, value: persisted };
+    cache.set(key, { timestamp: persisted.timestamp, data: persisted.data });
+    return { hit: true, value: persisted.data };
   }
   return { hit: false };
 }
