@@ -15,6 +15,7 @@ const mocks = {
     user_metadata: Record<string, unknown>;
   } | null,
   updateUserProfile: vi.fn(),
+  setLocale: vi.fn(),
   toastSuccess: vi.fn(),
   toastError: vi.fn(),
 };
@@ -42,7 +43,7 @@ vi.mock("@/shared/context/ThemeContext", () => ({
 }));
 
 vi.mock("@/shared/context/LocaleContext", () => ({
-  useLocale: () => ({ locale: "en", setLocale: vi.fn() }),
+  useLocale: () => ({ locale: "en", setLocale: mocks.setLocale }),
 }));
 
 vi.mock("@/shared/hooks/useTripStore", () => ({
@@ -135,6 +136,7 @@ beforeEach(() => {
     data: { user: mocks.user },
     error: null,
   });
+  mocks.setLocale.mockReset();
   mocks.toastSuccess.mockReset();
   mocks.toastError.mockReset();
   returnedLocation = null;
@@ -220,5 +222,35 @@ describe("Settings travel preferences confirmation and error handling", () => {
 
     expect(mocks.toastError).toHaveBeenCalledWith("ui.failedSave");
     expect(mocks.toastSuccess).not.toHaveBeenCalled();
+  });
+
+  it("does not switch active browsing locale when confirming travel preferences with a different profile default_locale", async () => {
+    mocks.user = {
+      id: "user-a",
+      email: "traveler@example.com",
+      user_metadata: { default_locale: "ja" },
+    };
+
+    renderSettings({
+      pathname: "/settings",
+      search: `?section=travel&return=${encodeURIComponent("/my-trips?tripId=trip-1")}`,
+    });
+
+    await act(async () => {
+      findSaveButton()?.click();
+    });
+
+    expect(mocks.setLocale).not.toHaveBeenCalled();
+    expect(mocks.toastSuccess).toHaveBeenCalledWith("ui.settingsSaved");
+
+    act(() => {
+      vi.advanceTimersByTime(1000);
+    });
+
+    expect(returnedLocation).toEqual({
+      pathname: "/my-trips",
+      search: "?tripId=trip-1",
+      state: null,
+    });
   });
 });

@@ -183,7 +183,6 @@ export default function Settings() {
       });
 
       if (!error) {
-        setLocale(defaultLocale);
         setSaveSuccess(true);
         setIsDirty(false);
         toast.success(t("ui.settingsSaved"));
