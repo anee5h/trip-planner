@@ -1,19 +1,30 @@
+/**
+ * @vitest-environment jsdom
+ */
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import {
   clearWeatherCachesForTest,
+  clearWeatherMemoryCachesForTest,
   getWeatherDescription,
   getWeatherForDate,
   getWeekendWeather,
 } from "../WeatherService";
-import { fetchWeatherTabContext } from "../WeatherTabService";
+import {
+  clearWeatherTabCacheForTest,
+  clearWeatherTabMemoryCacheForTest,
+  fetchWeatherTabContext,
+} from "../WeatherTabService";
 import { normalizeWeatherDescription } from "@/shared/services/recommendation/RecommendationContext";
 
 describe("WeatherService", () => {
   beforeEach(() => {
     clearWeatherCachesForTest();
+    clearWeatherTabCacheForTest();
   });
 
   afterEach(() => {
+    vi.useRealTimers();
+    vi.restoreAllMocks();
     vi.unstubAllGlobals();
   });
 
@@ -141,5 +152,202 @@ describe("WeatherService", () => {
         weatherCode: 0,
       },
     ]);
+  });
+
+  it("persists weekend, date, and tab forecasts in localStorage within TTL and refetches after expiry", async () => {
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date("2026-12-04T00:00:00.000Z"));
+    const payload = {
+      daily: {
+        time: ["2026-12-05", "2026-12-06"],
+        weathercode: [0, 61],
+        temperature_2m_max: [18, 15],
+        temperature_2m_min: [9, 7],
+      },
+    };
+    const fetchMock = vi.fn(
+      async () =>
+        new Response(JSON.stringify(payload), {
+          status: 200,
+          headers: { "Content-Type": "application/json" },
+        }),
+    );
+    vi.stubGlobal("fetch", fetchMock);
+
+    const firstWeekend = await getWeekendWeather(35.68, 139.77);
+    const firstDate = await getWeatherForDate(35.68, 139.77, "2026-12-05");
+    const firstTab = await fetchWeatherTabContext(
+      35.68,
+      139.77,
+      new Date("2026-12-05T00:00:00+09:00"),
+    );
+    expect(fetchMock).toHaveBeenCalledTimes(3);
+
+    // Clear only in-memory caches: localStorage should satisfy all three without network calls.
+    clearWeatherMemoryCachesForTest();
+    clearWeatherTabMemoryCacheForTest();
+    expect(await getWeekendWeather(35.68, 139.77)).toEqual(firstWeekend);
+    expect(await getWeatherForDate(35.68, 139.77, "2026-12-05")).toEqual(
+      firstDate,
+    );
+    const cachedTab = await fetchWeatherTabContext(
+      35.68,
+      139.77,
+      new Date("2026-12-05T00:00:00+09:00"),
+    );
+    expect(cachedTab.forecastMap.get("2026-12-05")).toEqual(
+      firstTab.forecastMap.get("2026-12-05"),
+    );
+    expect(fetchMock).toHaveBeenCalledTimes(3);
+
+    // Advance past the 10-minute TTL: all three refetch.
+    vi.advanceTimersByTime(10 * 60 * 1000 + 1);
+    await getWeekendWeather(35.68, 139.77);
+    await getWeatherForDate(35.68, 139.77, "2026-12-05");
+    await fetchWeatherTabContext(
+      35.68,
+      139.77,
+      new Date("2026-12-05T00:00:00+09:00"),
+    );
+    expect(fetchMock).toHaveBeenCalledTimes(6);
+  });
+
+  it("preserves original fetch timestamp when promoting a localStorage hit into memory", async () => {
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date("2026-12-04T00:00:00.000Z"));
+    const fetchMock = vi.fn(
+      async () =>
+        new Response(
+          JSON.stringify({
+            daily: {
+              time: ["2026-12-05", "2026-12-06"],
+              weathercode: [0, 61],
+              temperature_2m_max: [18, 15],
+              temperature_2m_min: [9, 7],
+            },
+          }),
+          { status: 200, headers: { "Content-Type": "application/json" } },
+        ),
+    );
+    vi.stubGlobal("fetch", fetchMock);
+
+    await getWeekendWeather(35.68, 139.77);
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+
+    // Promote from localStorage 9 minutes later (1 minute before original expiry).
+    vi.advanceTimersByTime(9 * 60 * 1000);
+    clearWeatherMemoryCachesForTest();
+    await getWeekendWeather(35.68, 139.77);
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+
+    // 2 minutes later (11 minutes after original fetch): memory cache must expire and refetch.
+    vi.advanceTimersByTime(2 * 60 * 1000);
+    await getWeekendWeather(35.68, 139.77);
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+  });
+
+  it("keeps ephemeral current-location tab forecasts in sessionStorage instead of localStorage", async () => {
+    window.localStorage.clear();
+    window.sessionStorage.clear();
+    const fetchMock = vi.fn(
+      async () =>
+        new Response(
+          JSON.stringify({
+            daily: {
+              time: ["2026-12-05", "2026-12-06"],
+              weathercode: [0, 3],
+              temperature_2m_max: [19, 17],
+              temperature_2m_min: [10, 8],
+            },
+          }),
+          { status: 200, headers: { "Content-Type": "application/json" } },
+        ),
+    );
+    vi.stubGlobal("fetch", fetchMock);
+
+    await fetchWeatherTabContext(
+      35.66,
+      139.7,
+      new Date("2026-12-05T00:00:00+09:00"),
+      { storage: "session" },
+    );
+
+    expect(window.localStorage.length).toBe(0);
+    expect(
+      window.sessionStorage.getItem("meguruto:weather:tab10:v1:35.66,139.70"),
+    ).not.toBeNull();
+  });
+
+  it("falls back cleanly when localStorage is blocked", async () => {
+    vi.spyOn(Storage.prototype, "getItem").mockImplementation(() => {
+      throw new DOMException("blocked", "SecurityError");
+    });
+    vi.spyOn(Storage.prototype, "setItem").mockImplementation(() => {
+      throw new DOMException("blocked", "SecurityError");
+    });
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(
+        async () =>
+          new Response(
+            JSON.stringify({
+              daily: {
+                time: ["2026-12-05", "2026-12-06"],
+                weathercode: [0, 3],
+                temperature_2m_max: [19, 17],
+                temperature_2m_min: [10, 8],
+              },
+            }),
+            { status: 200, headers: { "Content-Type": "application/json" } },
+          ),
+      ),
+    );
+
+    const weekend = await getWeekendWeather(35.68, 139.77);
+    expect(weekend).toHaveLength(2);
+    const tab = await fetchWeatherTabContext(
+      35.68,
+      139.77,
+      new Date("2026-12-05T00:00:00+09:00"),
+    );
+    expect(tab.availableDates).toEqual(["2026-12-05", "2026-12-06"]);
+  });
+
+  it("drops null temperatures and null weather codes in getWeatherForDate and fetchWeatherTabContext instead of turning them into 0 or Clear", async () => {
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(
+        async () =>
+          new Response(
+            JSON.stringify({
+              daily: {
+                time: ["2026-12-05", "2026-12-06", "2026-12-07"],
+                weathercode: [0, null, 61],
+                temperature_2m_max: [null, 15, 14],
+                temperature_2m_min: [5, 7, 8],
+              },
+            }),
+            { status: 200, headers: { "Content-Type": "application/json" } },
+          ),
+      ),
+    );
+
+    expect(await getWeatherForDate(35.68, 139.77, "2026-12-05")).toBeNull();
+    expect(await getWeatherForDate(35.68, 139.77, "2026-12-06")).toBeNull();
+    expect(await getWeatherForDate(35.68, 139.77, "2026-12-07")).toEqual({
+      date: "2026-12-07",
+      maxTemp: 14,
+      minTemp: 8,
+      weatherCode: 61,
+    });
+
+    const tabCtx = await fetchWeatherTabContext(
+      35.68,
+      139.77,
+      new Date("2026-12-05T00:00:00+09:00"),
+    );
+    expect(tabCtx.availableDates).toEqual(["2026-12-07"]);
+    expect(tabCtx.forecastMap.has("2026-12-05")).toBe(false);
+    expect(tabCtx.forecastMap.has("2026-12-06")).toBe(false);
   });
 });

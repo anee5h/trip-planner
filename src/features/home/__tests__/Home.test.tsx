@@ -10,7 +10,10 @@ import { loadLiteIndex } from "@/shared/services/place/PlaceCatalog";
 
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
 
-const weatherMockState = vi.hoisted(() => ({ ready: true }));
+const weatherMockState = vi.hoisted(() => ({
+  ready: true,
+  status: "ready" as "loading" | "ready" | "error",
+}));
 const authModalMockState = vi.hoisted(() => ({ openAuthModal: vi.fn() }));
 const authMockState = vi.hoisted(() => ({
   user: null as {
@@ -43,6 +46,9 @@ vi.mock("@/features/home/hooks/useWeatherContext", () => {
         : null;
       return {
         weatherContext,
+        weatherStatus: weatherMockState.ready
+          ? "ready"
+          : weatherMockState.status,
         setWeatherContext: vi.fn(),
         activeTabId,
         setActiveTabId,
@@ -60,6 +66,10 @@ vi.mock("@/features/home/hooks/useWeatherContext", () => {
 });
 
 vi.mock("@/shared/services/weather/WeatherTabService", () => ({
+  computeWeatherTabs: () => [
+    { id: "today", label: "Today", dates: ["2026-08-01"] },
+    { id: "tomorrow", label: "Tomorrow", dates: ["2026-08-02"] },
+  ],
   getTabWeatherSummary: () => ({
     dateLabel: "SATURDAY, AUG 1",
     temp: 28,
@@ -380,6 +390,7 @@ describe("Home Integration Tests", () => {
 
   it("renders real date controls while weather is pending", async () => {
     weatherMockState.ready = false;
+    weatherMockState.status = "loading";
     const container = await renderHome();
     expect(
       container.querySelector("[data-home-weather-placeholder]"),
@@ -388,8 +399,26 @@ describe("Home Integration Tests", () => {
     expect(
       container.querySelector('button[aria-haspopup="dialog"]'),
     ).not.toBeNull();
+    expect(
+      container.querySelector('[data-testid="home-weather-unavailable"]'),
+    ).toBeNull();
 
     weatherMockState.ready = true;
+    weatherMockState.status = "ready";
+  });
+
+  it("shows a weather unavailable notice when the weather fetch fails", async () => {
+    weatherMockState.ready = false;
+    weatherMockState.status = "error";
+    const container = await renderHome();
+    const unavailable = container.querySelector(
+      '[data-testid="home-weather-unavailable"]',
+    );
+    expect(unavailable).not.toBeNull();
+    expect(unavailable?.textContent).toContain("home.weatherUnavailable");
+
+    weatherMockState.ready = true;
+    weatherMockState.status = "ready";
   });
 
   it("transitions button state: Find matches -> View matches -> Update matches", async () => {

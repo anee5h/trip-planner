@@ -109,6 +109,7 @@ function HomeSurface() {
   const { homeStation, originSource } = useTripStore();
   const {
     weatherContext,
+    weatherStatus,
     setWeatherContext,
     activeTabId,
     setActiveTabId,
@@ -246,11 +247,15 @@ function HomeSurface() {
               key={tab.id}
               type="button"
               onClick={() => {
-                if (weatherContext && !tab.isCustom) {
-                  setWeatherContext({
-                    ...weatherContext,
-                    tabs: weatherContext.tabs.filter((item) => !item.isCustom),
-                  });
+                if (!tab.isCustom) {
+                  if (weatherContext) {
+                    setWeatherContext({
+                      ...weatherContext,
+                      tabs: weatherContext.tabs.filter(
+                        (item) => !item.isCustom,
+                      ),
+                    });
+                  }
                   setCustomDate(null);
                 }
                 setActiveTabId(tab.id);
@@ -290,12 +295,22 @@ function HomeSurface() {
               }}
               hasExplicitSelection={hasExplicitSelection}
               forecastMap={weatherContext?.forecastMap}
+              weatherUnavailable={weatherStatus === "error"}
               originLabel={originLabel}
               duration={tripDuration}
               allowAnyDate={false}
             />
           </div>
         </div>
+        {weatherStatus === "error" && (
+          <p
+            role="status"
+            data-testid="home-weather-unavailable"
+            className="text-[11px] font-medium text-slate-500 dark:text-slate-400"
+          >
+            {t("home.weatherUnavailable")}
+          </p>
+        )}
       </div>
     </div>
   );
@@ -379,10 +394,13 @@ function HomeSurface() {
 
 export default function Home() {
   const { user } = useAuth();
-  const { homeStationCoords } = useTripStore();
+  const { homeStationCoords, originSource } = useTripStore();
   return (
     <HomePlannerStateProvider user={user}>
-      <HomeDateStateProvider homeStationCoords={homeStationCoords ?? null}>
+      <HomeDateStateProvider
+        homeStationCoords={homeStationCoords ?? null}
+        ephemeralOrigin={originSource === "current"}
+      >
         <HomeSurface />
       </HomeDateStateProvider>
     </HomePlannerStateProvider>

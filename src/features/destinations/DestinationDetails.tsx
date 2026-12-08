@@ -739,7 +739,11 @@ export default function DestinationDetails() {
     }
   };
 
-  const { forecast, loading } = useWeekendWeather(
+  const {
+    forecast,
+    loading,
+    error: weatherError,
+  } = useWeekendWeather(
     destination?.coordinates?.lat,
     destination?.coordinates?.lng,
   );
@@ -3027,10 +3031,19 @@ export default function DestinationDetails() {
                 <Card>
                   <CardContent className="p-4">
                     <h3 className="font-bold mb-4">{copy.weather}</h3>
-                    {loading || !forecast ? (
+                    {loading ? (
                       <div className="text-sm text-slate-500 animate-pulse flex items-center">
                         <ThermometerSun className="w-4 h-4 mr-2" />
                         {t("destination.weatherLoading")}
+                      </div>
+                    ) : weatherError || !forecast || forecast.length === 0 ? (
+                      <div
+                        role="status"
+                        data-testid="destination-weather-unavailable"
+                        className="text-sm text-slate-500 dark:text-slate-400 flex items-center"
+                      >
+                        <ThermometerSun className="w-4 h-4 mr-2 shrink-0" />
+                        {t("destination.weatherUnavailable")}
                       </div>
                     ) : (
                       <div className="space-y-4">

@@ -28,6 +28,8 @@ const weatherState = vi.hoisted(() => ({
         minTemp: number;
         weatherCode: number;
       }[],
+  loading: false,
+  error: null as string | null,
 }));
 
 vi.mock("@/shared/context/LocaleContext", () => ({
@@ -60,7 +62,8 @@ vi.mock("@/shared/hooks/useWeather", () => ({
   useWeather: () => ({ forecast: null, currentWeather: null, loading: false }),
   useWeekendWeather: () => ({
     forecast: weatherState.weekendForecast,
-    loading: false,
+    loading: weatherState.loading,
+    error: weatherState.error,
   }),
   getWeatherDescription: () => ({ text: "Sunny", icon: "sun" }),
 }));
@@ -697,5 +700,47 @@ describe("DestinationDetails UI polish (home/destination polish)", () => {
     );
     expect(expanded?.getAttribute("aria-expanded")).toBe("true");
     expect(expanded?.textContent).toContain("Show less");
+  });
+
+  it("shows a clear weather unavailable state instead of loading forever when weather fails", async () => {
+    localeState.locale = "en";
+    weatherState.weekendForecast = null;
+    weatherState.loading = false;
+    weatherState.error = "Failed to load forecast";
+
+    render("/destinations/yokohama-landmark-tower-sky-garden");
+    await act(async () => {
+      await flush(200);
+    });
+
+    const unavailable = host.querySelector(
+      '[data-testid="destination-weather-unavailable"]',
+    );
+    expect(unavailable).not.toBeNull();
+    expect(unavailable?.textContent).toContain(
+      "destination.weatherUnavailable",
+    );
+    expect(host.textContent).not.toContain("destination.weatherLoading");
+
+    weatherState.error = null;
+  });
+
+  it("does not flash weather unavailable while the initial forecast fetch is loading", async () => {
+    localeState.locale = "en";
+    weatherState.weekendForecast = null;
+    weatherState.loading = true;
+    weatherState.error = null;
+
+    render("/destinations/yokohama-landmark-tower-sky-garden");
+    await act(async () => {
+      await flush(200);
+    });
+
+    expect(
+      host.querySelector('[data-testid="destination-weather-unavailable"]'),
+    ).toBeNull();
+    expect(host.textContent).toContain("destination.weatherLoading");
+
+    weatherState.loading = false;
   });
 });

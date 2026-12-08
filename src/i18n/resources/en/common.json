@@ -532,6 +532,7 @@
     },
     "weekendForecastLoading": "Loading weekend forecast…",
     "weekendForecastUnavailable": "Forecast unavailable",
+    "weatherUnavailable": "Weather forecast unavailable",
     "vibe": "Interest",
     "duration": "Duration",
     "timeAvailable": "Duration",
@@ -766,6 +767,7 @@
     "wikipediaSummary": "Wikipedia Summary",
     "wikipediaUnavailable": "No additional Wikipedia article summary found for this destination.",
     "weatherLoading": "Loading weather forecast…",
+    "weatherUnavailable": "Weather forecast unavailable",
     "dayPlan": {
       "hubBadge": "Hub local tour",
       "poiBadge": "POI itinerary",
@@ -1062,6 +1064,7 @@
     "tomorrow": "Tomorrow",
     "chooseTravelDate": "Choose travel date",
     "forecastNearOrigin": "Forecast near {{origin}}",
+    "weatherUnavailable": "Weather forecast unavailable",
     "originForecastDefault": "Origin weather forecast for {{date}}",
     "endDate": "End date",
     "derivedDateHint": "derived from trip duration",

@@ -7,18 +7,23 @@ import {
   useState,
 } from "react";
 import { useSearchParams } from "react-router-dom";
-import { useWeatherContext } from "@/features/home/hooks/useWeatherContext";
+import {
+  useWeatherContext,
+  type WeatherLoadStatus,
+} from "@/features/home/hooks/useWeatherContext";
 import {
   normalizeTravelDateParam,
   type ForecastDateSelection,
 } from "@/shared/types/homePlannerState";
-import type {
-  WeatherTab,
-  WeatherTabContext,
+import {
+  computeWeatherTabs,
+  type WeatherTab,
+  type WeatherTabContext,
 } from "@/shared/services/weather/WeatherTabService";
 
 export interface HomeDateStateValue {
   weatherContext: WeatherTabContext | null;
+  weatherStatus?: WeatherLoadStatus;
   setWeatherContext: React.Dispatch<
     React.SetStateAction<WeatherTabContext | null>
   >;
@@ -39,10 +44,12 @@ const HomeDateStateContext = createContext<HomeDateStateValue | null>(null);
 
 function useHomeDateStateValue(
   homeStationCoords: { lat: number; lng: number } | null,
+  ephemeralOrigin: boolean = false,
 ): HomeDateStateValue {
   const [searchParams, setSearchParams] = useSearchParams();
   const {
     weatherContext,
+    weatherStatus,
     setWeatherContext,
     activeTabId,
     setActiveTabId,
@@ -50,12 +57,16 @@ function useHomeDateStateValue(
     setCustomDate,
     currentTab,
     handleCustomDateSelect,
-  } = useWeatherContext(homeStationCoords);
+  } = useWeatherContext(homeStationCoords, { ephemeralOrigin });
 
   const tomorrowIso = useMemo(
-    () => weatherContext?.tabs.find((tab) => tab.id === "tomorrow")?.dates?.[0],
+    () =>
+      (weatherContext?.tabs ?? computeWeatherTabs()).find(
+        (tab) => tab.id === "tomorrow",
+      )?.dates?.[0],
     [weatherContext],
   );
+  const dateStateReady = Boolean(weatherContext) || weatherStatus === "error";
 
   const restoreInFlightRef = useRef(false);
   const lastAppliedUrlRef = useRef<string | undefined>(undefined);
@@ -76,7 +87,7 @@ function useHomeDateStateValue(
   // URL → state restoration. This is the existing Home synchronization logic,
   // moved behind a state-only interface without changing its guards.
   useEffect(() => {
-    if (!weatherContext) return;
+    if (!dateStateReady) return;
     const urlDate = normalizeTravelDateParam(searchParams.get("date"));
     const current = stateDate;
 
@@ -118,12 +129,12 @@ function useHomeDateStateValue(
       setCustomDate(null);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [searchParams, weatherContext, stateDate]);
+  }, [searchParams, dateStateReady, weatherContext, stateDate]);
 
   // State → URL synchronization. Deliberate selections push history; restore
   // and normalization paths retain the old replace/guard behavior.
   useEffect(() => {
-    if (!weatherContext) return;
+    if (!dateStateReady) return;
     const urlDate = normalizeTravelDateParam(searchParams.get("date"));
     if (stateDate === urlDate) return;
     if (restoreInFlightRef.current) {
@@ -137,7 +148,7 @@ function useHomeDateStateValue(
     else params.delete("date");
     lastWrittenUrlRef.current = stateDate;
     setSearchParams(params);
-  }, [weatherContext, stateDate, searchParams, setSearchParams]);
+  }, [dateStateReady, stateDate, searchParams, setSearchParams]);
 
   const forecastSelection = useMemo<ForecastDateSelection>(() => {
     if (activeTabId === "today") return { type: "today" };
@@ -147,6 +158,7 @@ function useHomeDateStateValue(
 
   return {
     weatherContext,
+    weatherStatus,
     setWeatherContext,
     activeTabId,
     setActiveTabId,
@@ -164,12 +176,14 @@ function useHomeDateStateValue(
 
 export function HomeDateStateProvider({
   homeStationCoords,
+  ephemeralOrigin = false,
   children,
 }: {
   homeStationCoords: { lat: number; lng: number } | null;
+  ephemeralOrigin?: boolean;
   children: React.ReactNode;
 }) {
-  const value = useHomeDateStateValue(homeStationCoords);
+  const value = useHomeDateStateValue(homeStationCoords, ephemeralOrigin);
   return (
     <HomeDateStateContext.Provider value={value}>
       {children}

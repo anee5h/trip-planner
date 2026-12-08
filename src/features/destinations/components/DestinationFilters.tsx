@@ -123,6 +123,7 @@ interface DestinationFiltersProps {
   viewMode: "grid" | "map";
   setViewMode: (val: "grid" | "map") => void;
   forecastMap?: ReadonlyMap<string, DayForecastData>;
+  weatherUnavailable?: boolean;
   originLabel?: string;
   totalResultsCount?: number;
   onReset: () => void;
@@ -176,6 +177,7 @@ export default function DestinationFilters({
   viewMode: _viewMode,
   setViewMode: _setViewMode,
   forecastMap,
+  weatherUnavailable,
   originLabel,
   totalResultsCount = 0,
   sortLoading = false,
@@ -716,6 +718,7 @@ export default function DestinationFilters({
               }}
               duration={tripDuration}
               forecastMap={forecastMap}
+              weatherUnavailable={weatherUnavailable}
               originLabel={originLabel}
               allowAnyDate={true}
             />

@@ -9,27 +9,48 @@ export function getWeatherDescription(code: number) {
   return getWeatherDesc(code);
 }
 
+interface WeatherHookState {
+  key: string | null;
+  forecast: WeatherForecast[] | null;
+  error: string | null;
+}
+
 export function useWeekendWeather(lat?: number, lng?: number) {
-  const [forecast, setForecast] = useState<WeatherForecast[] | null>(null);
-  const [loading, setLoading] = useState(false);
-  const [error, setError] = useState<string | null>(null);
+  const coordsKey =
+    lat !== undefined &&
+    lng !== undefined &&
+    Number.isFinite(lat) &&
+    Number.isFinite(lng)
+      ? `${lat},${lng}`
+      : null;
+
+  const [state, setState] = useState<WeatherHookState>({
+    key: null,
+    forecast: null,
+    error: null,
+  });
 
   useEffect(() => {
-    if (!lat || !lng) return;
+    if (!coordsKey || lat === undefined || lng === undefined) return;
 
     let isMounted = true;
+    const activeKey = coordsKey;
 
     async function fetchWeather() {
-      setLoading(true);
-      setError(null);
       try {
         const weekendData = await getWeekendWeather(lat!, lng!);
-        if (isMounted) setForecast(weekendData);
+        if (isMounted) {
+          setState({ key: activeKey, forecast: weekendData, error: null });
+        }
       } catch (err) {
         console.error(err);
-        if (isMounted) setError("Failed to load forecast");
-      } finally {
-        if (isMounted) setLoading(false);
+        if (isMounted) {
+          setState({
+            key: activeKey,
+            forecast: null,
+            error: "Failed to load forecast",
+          });
+        }
       }
     }
 
@@ -38,7 +59,12 @@ export function useWeekendWeather(lat?: number, lng?: number) {
     return () => {
       isMounted = false;
     };
-  }, [lat, lng]);
+  }, [coordsKey, lat, lng]);
 
-  return { forecast, loading, error };
+  const isCurrent = coordsKey !== null && state.key === coordsKey;
+  return {
+    forecast: isCurrent ? state.forecast : null,
+    loading: coordsKey !== null && !isCurrent,
+    error: isCurrent ? state.error : null,
+  };
 }

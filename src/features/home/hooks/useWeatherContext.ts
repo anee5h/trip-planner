@@ -1,5 +1,6 @@
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useMemo, useRef } from "react";
 import {
+  computeWeatherTabs,
   fetchWeatherTabContext,
   type WeatherTabContext,
   type WeatherTab,
@@ -49,18 +50,28 @@ export function resolveDateTabSelection(
   };
 }
 
+export type WeatherLoadStatus = "loading" | "ready" | "error";
+
 export function useWeatherContext(
   homeStationCoords: { lat: number; lng: number } | null,
+  options?: { ephemeralOrigin?: boolean },
 ) {
+  const ephemeralOrigin = options?.ephemeralOrigin ?? false;
   const [weatherContext, setWeatherContext] =
     useState<WeatherTabContext | null>(null);
+  const [weatherStatus, setWeatherStatus] =
+    useState<WeatherLoadStatus>("loading");
   const [activeTabId, setActiveTabIdState] = useState<string>("today");
   const [customDate, setCustomDate] = useState<string | null>(null);
   const pendingActiveTabRef = useRef<string | null>(null);
   const pendingCustomDateRef = useRef<string | null>(null);
+  const fallbackTabs = useMemo(() => computeWeatherTabs(), []);
 
   const setActiveTabId = (nextTabId: string) => {
     pendingActiveTabRef.current = nextTabId;
+    if (!nextTabId.startsWith("custom_")) {
+      pendingCustomDateRef.current = null;
+    }
     setActiveTabIdState(nextTabId);
   };
 
@@ -77,7 +88,10 @@ export function useWeatherContext(
     let timer: ReturnType<typeof setTimeout> | null = null;
     const start = () => {
       if (cancelled) return;
-      fetchWeatherTabContext(lat, lng)
+      setWeatherStatus("loading");
+      fetchWeatherTabContext(lat, lng, new Date(), {
+        storage: ephemeralOrigin ? "session" : "local",
+      })
         .then((ctx) => {
           if (cancelled) return;
           const queuedDate = pendingCustomDateRef.current;
@@ -88,12 +102,19 @@ export function useWeatherContext(
           pendingCustomDateRef.current = null;
           pendingActiveTabRef.current = null;
           setWeatherContext(resolved ? { ...ctx, tabs: resolved.tabs } : ctx);
+          setWeatherStatus("ready");
           setActiveTabIdState(
             resolved?.activeTabId ?? queuedTab ?? ctx.activeTabId,
           );
           setCustomDate(resolved?.customDate ?? null);
         })
-        .catch((err) => console.error("Weather tab fetch error:", err));
+        .catch((err) => {
+          console.error("Weather tab fetch error:", err);
+          if (!cancelled) {
+            setWeatherContext(null);
+            setWeatherStatus("error");
+          }
+        });
     };
     const raf = requestAnimationFrame(() => {
       if (cancelled) return;
@@ -109,23 +130,35 @@ export function useWeatherContext(
       cancelAnimationFrame(raf);
       if (timer) clearTimeout(timer);
     };
-  }, [homeStationCoords]);
+  }, [homeStationCoords, ephemeralOrigin]);
 
   const handleCustomDateSelect = (selectedDate: string) => {
-    if (!weatherContext) {
+    const baseCtx: WeatherTabContext = weatherContext ?? {
+      tabs: fallbackTabs,
+      activeTabId: fallbackTabs[0].id,
+      activeTab: fallbackTabs[0],
+      forecastMap: new Map(),
+      availableDates: [],
+      minDate: "",
+      maxDate: "",
+    };
+    const resolved = resolveDateTabSelection(baseCtx, selectedDate);
+    if (weatherContext) {
+      setWeatherContext({ ...weatherContext, tabs: resolved.tabs });
+    } else {
       pendingCustomDateRef.current = selectedDate;
-      return;
     }
-    const resolved = resolveDateTabSelection(weatherContext, selectedDate);
-    setWeatherContext({ ...weatherContext, tabs: resolved.tabs });
     setActiveTabId(resolved.activeTabId);
     setCustomDate(resolved.customDate);
   };
 
-  const currentTab = weatherContext?.tabs.find((t) => t.id === activeTabId);
+  const currentTab = (weatherContext?.tabs ?? fallbackTabs).find(
+    (t) => t.id === activeTabId,
+  );
 
   return {
     weatherContext,
+    weatherStatus,
     setWeatherContext,
     activeTabId,
     setActiveTabId,

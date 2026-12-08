@@ -1,15 +1,51 @@
 import { fetchWithDeadline } from "../http/fetchWithDeadline";
+import {
+  clearTtlCacheByPrefix,
+  readTtlCache,
+  writeTtlCache,
+} from "../storage/ttlCache";
 import { getJapanWeekday } from "@/shared/utils/season";
 
 const cache = new Map<string, { timestamp: number; data: WeatherForecast[] }>();
 const CACHE_DURATION_MS = 10 * 60 * 1000; // 10 minutes
+const WEEKEND_STORAGE_PREFIX = "meguruto:weather:weekend:v1:";
+const DATE_STORAGE_PREFIX = "meguruto:weather:date16:v1:";
 const dateForecastCache = new Map<
   string,
   { timestamp: number; data: WeatherForecast[] }
 >();
 
-/** Test-only: clears in-memory Open-Meteo caches. */
+function isWeatherForecastArray(value: unknown): value is WeatherForecast[] {
+  if (!Array.isArray(value)) return false;
+  return value.every((entry) => {
+    if (!entry || typeof entry !== "object") return false;
+    const item = entry as Record<string, unknown>;
+    return (
+      typeof item.date === "string" &&
+      /^\d{4}-\d{2}-\d{2}$/.test(item.date) &&
+      typeof item.maxTemp === "number" &&
+      Number.isFinite(item.maxTemp) &&
+      typeof item.minTemp === "number" &&
+      Number.isFinite(item.minTemp) &&
+      item.maxTemp >= item.minTemp &&
+      typeof item.weatherCode === "number" &&
+      Number.isInteger(item.weatherCode) &&
+      item.weatherCode >= 0 &&
+      item.weatherCode <= 99
+    );
+  });
+}
+
+/** Test-only: clears in-memory and persisted Open-Meteo caches. */
 export function clearWeatherCachesForTest(): void {
+  cache.clear();
+  dateForecastCache.clear();
+  clearTtlCacheByPrefix(WEEKEND_STORAGE_PREFIX);
+  clearTtlCacheByPrefix(DATE_STORAGE_PREFIX);
+}
+
+/** Test-only: clears only in-memory caches so localStorage hits can be verified. */
+export function clearWeatherMemoryCachesForTest(): void {
   cache.clear();
   dateForecastCache.clear();
 }
@@ -41,9 +77,24 @@ export async function getWeekendWeather(
   lng: number,
 ): Promise<WeatherForecast[]> {
   const cacheKey = `${lat.toFixed(2)},${lng.toFixed(2)}`;
+  const storageKey = `${WEEKEND_STORAGE_PREFIX}${cacheKey}`;
   const now = Date.now();
   const cached = cache.get(cacheKey);
   if (cached && now - cached.timestamp < CACHE_DURATION_MS) return cached.data;
+
+  const persisted = readTtlCache(
+    storageKey,
+    CACHE_DURATION_MS,
+    isWeatherForecastArray,
+    now,
+  );
+  if (persisted) {
+    cache.set(cacheKey, {
+      timestamp: persisted.timestamp,
+      data: persisted.data,
+    });
+    return persisted.data;
+  }
 
   const res = await fetchWithDeadline(
     `https://api.open-meteo.com/v1/forecast?latitude=${lat.toFixed(2)}&longitude=${lng.toFixed(2)}&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=Asia%2FTokyo`,
@@ -110,6 +161,7 @@ export async function getWeekendWeather(
   }
 
   cache.set(cacheKey, { timestamp: now, data: weekendData });
+  writeTtlCache(storageKey, weekendData, now);
   return weekendData;
 }
 
@@ -122,11 +174,31 @@ export async function getWeatherForDate(
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return null;
 
   const cacheKey = `${lat.toFixed(2)},${lng.toFixed(2)}`;
+  const storageKey = `${DATE_STORAGE_PREFIX}${cacheKey}`;
   const now = Date.now();
-  let forecast = dateForecastCache.get(cacheKey)?.data;
   const cached = dateForecastCache.get(cacheKey);
+  let forecast =
+    cached && now - cached.timestamp < CACHE_DURATION_MS
+      ? cached.data
+      : undefined;
 
-  if (!cached || now - cached.timestamp >= CACHE_DURATION_MS) {
+  if (!forecast) {
+    const persisted = readTtlCache(
+      storageKey,
+      CACHE_DURATION_MS,
+      isWeatherForecastArray,
+      now,
+    );
+    if (persisted) {
+      dateForecastCache.set(cacheKey, {
+        timestamp: persisted.timestamp,
+        data: persisted.data,
+      });
+      forecast = persisted.data;
+    }
+  }
+
+  if (!forecast) {
     const res = await fetchWithDeadline(
       `https://api.open-meteo.com/v1/forecast?latitude=${lat.toFixed(2)}&longitude=${lng.toFixed(2)}&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=Asia%2FTokyo&forecast_days=16`,
     );
@@ -142,15 +214,39 @@ export async function getWeatherForDate(
       throw new Error("Invalid Open-Meteo response");
     }
 
-    const fetchedForecast: WeatherForecast[] = data.daily.time.map(
-      (forecastDate: string, index: number) => ({
+    const fetchedForecast: WeatherForecast[] = [];
+    for (let index = 0; index < data.daily.time.length; index++) {
+      const forecastDate = data.daily.time[index];
+      const rawMax = data.daily.temperature_2m_max[index];
+      const rawMin = data.daily.temperature_2m_min[index];
+      const weatherCode = data.daily.weathercode[index];
+      if (
+        typeof forecastDate !== "string" ||
+        !/^\d{4}-\d{2}-\d{2}$/.test(forecastDate) ||
+        Number.isNaN(new Date(`${forecastDate}T00:00:00.000Z`).getTime()) ||
+        new Date(`${forecastDate}T00:00:00.000Z`).toISOString().slice(0, 10) !==
+          forecastDate ||
+        typeof rawMax !== "number" ||
+        !Number.isFinite(rawMax) ||
+        typeof rawMin !== "number" ||
+        !Number.isFinite(rawMin) ||
+        rawMax < rawMin ||
+        typeof weatherCode !== "number" ||
+        !Number.isInteger(weatherCode) ||
+        weatherCode < 0 ||
+        weatherCode > 99
+      ) {
+        continue;
+      }
+      fetchedForecast.push({
         date: forecastDate,
-        maxTemp: Math.round(data.daily.temperature_2m_max[index]),
-        minTemp: Math.round(data.daily.temperature_2m_min[index]),
-        weatherCode: data.daily.weathercode[index],
-      }),
-    );
+        maxTemp: Math.round(rawMax),
+        minTemp: Math.round(rawMin),
+        weatherCode,
+      });
+    }
     dateForecastCache.set(cacheKey, { timestamp: now, data: fetchedForecast });
+    writeTtlCache(storageKey, fetchedForecast, now);
     forecast = fetchedForecast;
   }
 
