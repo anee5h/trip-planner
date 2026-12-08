@@ -26,6 +26,7 @@ export interface UserProfileUpdateData {
   units?: string;
   emailNotifications?: boolean;
   preferences?: UserPreferencesPayload;
+  preferences_prompt_dismissed?: boolean;
   [key: string]: unknown;
 }
 
@@ -55,6 +56,21 @@ export interface AuthContextType {
   signOut: () => Promise<{ error: AuthError | null }> | undefined;
   updateUserProfile: (data: UserProfileUpdateData) => Promise<UserResponse>;
   clearProfileData: () => Promise<ClearProfileResult>;
+}
+
+export const PREFERENCES_PROMPT_DISMISSED_KEY_PREFIX =
+  "meguruto-preferences-prompt-dismissed";
+
+export function preferencesPromptDismissedKey(userId: string): string {
+  return `${PREFERENCES_PROMPT_DISMISSED_KEY_PREFIX}-${userId}`;
+}
+
+export function clearPreferencesPromptDismissal(userId: string): void {
+  try {
+    localStorage.removeItem(preferencesPromptDismissedKey(userId));
+  } catch {
+    // Ignore storage errors in restricted environments.
+  }
 }
 
 export const AuthContext = createContext<AuthContextType | undefined>(

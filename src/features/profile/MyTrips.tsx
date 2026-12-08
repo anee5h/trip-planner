@@ -362,7 +362,12 @@ export default function MyTrips() {
                 <TripCard
                   key={trip.id}
                   trip={trip}
-                  onSelect={() => setSelectedTripId(trip.id)}
+                  onSelect={() => {
+                    setSelectedTripId(trip.id);
+                    const nextSearchParams = new URLSearchParams(searchParams);
+                    nextSearchParams.set("tripId", trip.id);
+                    setSearchParams(nextSearchParams, { replace: true });
+                  }}
                   onDelete={() => deleteTrip(trip.id)}
                   onRename={(tripId, opener) => {
                     setCardEditorOpener(opener ?? null);

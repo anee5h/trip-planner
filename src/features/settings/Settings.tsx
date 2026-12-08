@@ -1,5 +1,5 @@
 import { useState, useEffect, useMemo } from "react";
-import { useNavigate, useSearchParams } from "react-router-dom";
+import { useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import { useAuth } from "@/shared/hooks/useAuth";
 import { useTheme } from "@/shared/context/ThemeContext";
 import { useLocale } from "@/shared/context/LocaleContext";
@@ -68,10 +68,13 @@ export default function Settings() {
   const { savedHomeStation, visited, visitedPrefectures, trips } =
     useTripStore();
   const navigate = useNavigate();
+  const location = useLocation();
   const [searchParams, setSearchParams] = useSearchParams();
 
   const sectionParam = parseSettingsSection(searchParams.get("section"));
   const returnParam = searchParams.get("return");
+  const returnState = (location.state as { returnState?: unknown } | null)
+    ?.returnState;
 
   const [pendingDeletionResult] = useState<Extract<
     AccountDeletionResult,
@@ -180,7 +183,6 @@ export default function Settings() {
       });
 
       if (!error) {
-        setLocale(defaultLocale);
         setSaveSuccess(true);
         setIsDirty(false);
         toast.success(t("ui.settingsSaved"));
@@ -190,10 +192,19 @@ export default function Settings() {
           returnParam.startsWith("/") &&
           !returnParam.startsWith("//")
         ) {
-          setTimeout(() => navigate(returnParam), 1000);
+          setTimeout(
+            () =>
+              navigate(
+                returnParam,
+                returnState !== undefined ? { state: returnState } : undefined,
+              ),
+            1000,
+          );
         } else {
           setTimeout(() => setSaveSuccess(false), 3000);
         }
+      } else {
+        toast.error(t("ui.failedSave"));
       }
     } catch (err) {
       console.error(err);
@@ -264,7 +275,7 @@ export default function Settings() {
         updated.set("section", next);
         return updated;
       },
-      { replace: true },
+      { replace: true, state: location.state },
     );
   };
 
@@ -278,6 +289,11 @@ export default function Settings() {
     },
     { id: "data" as const, label: t("ui.dataExport"), icon: Download },
   ];
+
+  const needsInitialPreferencesSave =
+    Boolean(user) &&
+    activeSection === "travel" &&
+    user?.user_metadata?.preferences?.preferences_set !== true;
 
   const btnBase =
     "p-2.5 sm:p-3 min-h-[44px] sm:min-h-[36px] flex items-center justify-center rounded-xl text-xs font-bold border transition-all";
@@ -718,7 +734,9 @@ export default function Settings() {
                 <div className="border-t border-slate-100 dark:border-slate-800 pt-4 flex justify-end">
                   <Button
                     type="submit"
-                    disabled={loading || !isDirty}
+                    disabled={
+                      loading || (!isDirty && !needsInitialPreferencesSave)
+                    }
                     className="bg-emerald-700 hover:bg-emerald-800 text-white rounded-xl text-xs font-bold shadow-md flex items-center gap-1.5 disabled:opacity-50 disabled:cursor-not-allowed"
                   >
                     {loading && (

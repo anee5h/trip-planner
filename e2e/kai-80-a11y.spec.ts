@@ -47,7 +47,7 @@ test.skip(!RUN, "A11Y_E2E=1 required");
  */
 async function signInAsTestUser(
   page: import("@playwright/test").Page,
-  options: { showOnboarding?: boolean } = {},
+  options: { preferencesSet?: boolean } = {},
 ) {
   const fakeUser = {
     id: "00000000-0000-0000-0000-000000000000",
@@ -57,7 +57,8 @@ async function signInAsTestUser(
     app_metadata: { provider: "email" },
     user_metadata: {
       full_name: "A11y Fixture",
-      preferences: options.showOnboarding ? {} : { preferences_set: true },
+      preferences:
+        options.preferencesSet === false ? {} : { preferences_set: true },
     },
     created_at: "2026-01-01T00:00:00.000Z",
     updated_at: "2026-01-01T00:00:00.000Z",
@@ -642,68 +643,14 @@ test.describe("KAI-80 Home planner controls (light)", () => {
 // Real focus behavior (#5)
 // ---------------------------------------------------------------------------
 test.describe("KAI-80 focus management", () => {
-  test("onboarding leaves picker and composing Escape to their input", async ({
+  test("new signed-in user does not get a blocking onboarding dialog", async ({
     page,
-  }, testInfo) => {
-    test.skip(
-      testInfo.project.name !== "chromium-mobile",
-      "The onboarding city picker uses a nested mobile dialog",
-    );
-    await signInAsTestUser(page, { showOnboarding: true });
+  }) => {
+    await signInAsTestUser(page, { preferencesSet: false });
     await page.goto("/");
 
-    const onboarding = page.getByRole("dialog", {
-      name: "Tell us about yourself",
-    });
-    await expect(onboarding).toBeVisible();
-    const userId = "00000000-0000-0000-0000-000000000000";
-    const nameInput = onboarding.getByPlaceholder("Your full name");
-    await nameInput.evaluate((input) =>
-      input.dispatchEvent(
-        new KeyboardEvent("keydown", {
-          key: "Escape",
-          isComposing: true,
-          bubbles: true,
-          cancelable: true,
-        }),
-      ),
-    );
-    await expect(onboarding).toBeVisible();
-    expect(
-      await page.evaluate(
-        (key) => localStorage.getItem(key),
-        `meguruto-onboarding-v2-${userId}`,
-      ),
-    ).toBeNull();
-
-    await onboarding.getByRole("button", { name: "Select home city" }).click();
-    const picker = page.getByRole("dialog", { name: "Destination search" });
-    await expect(picker).toBeVisible();
-    await picker.getByRole("combobox").press("Escape");
-    await expect(picker).toHaveCount(0);
-    await expect(onboarding).toBeVisible();
-    expect(
-      await page.evaluate(
-        (key) => localStorage.getItem(key),
-        `meguruto-onboarding-v2-${userId}`,
-      ),
-    ).toBeNull();
-
-    await page.keyboard.press("Control+k");
-    const search = page.getByRole("dialog", { name: "Search destinations" });
-    await expect(search).toBeVisible();
-    await expect(search.getByRole("textbox")).toBeFocused();
-    await page.keyboard.press("Tab");
-    expect(
-      await page.evaluate(() =>
-        document.activeElement
-          ?.closest('[role="dialog"]')
-          ?.getAttribute("aria-label"),
-      ),
-    ).toBe("Search destinations");
-    await page.keyboard.press("Escape");
-    await expect(search).toHaveCount(0);
-    await expect(onboarding).toBeVisible();
+    await expect(page.getByRole("main")).toBeVisible();
+    await expect(page.getByRole("dialog")).toHaveCount(0);
   });
 
   test("dialog: focus enters, Tab stays trapped, Escape returns to trigger", async ({

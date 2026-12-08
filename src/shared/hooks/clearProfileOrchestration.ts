@@ -1,4 +1,5 @@
 import type { SupabaseClient, User, AuthError } from "@supabase/supabase-js";
+import { clearPreferencesPromptDismissal } from "./authContext";
 import {
   buildClearProfileResult,
   type ClearProfileResult,
@@ -31,6 +32,7 @@ export async function executeClearProfile(
       console.error("Failed to clear profile metadata", metaResult.error);
     } else {
       metadataCleared = true;
+      clearPreferencesPromptDismissal(user.id);
       if (metaResult.data.user) onUserUpdated(metaResult.data.user);
     }
 
