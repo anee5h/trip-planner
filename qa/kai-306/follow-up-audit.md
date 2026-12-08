@@ -6,8 +6,8 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ## Current adjudicated state
 
-- Public-fact gate: **15 PASS / 5 FAIL** (2026-10-08 frozen result: 8 PASS / 12 FAIL).
-- Still FAIL: `kyoto-city`, `kiyomizu-dera`, `nijo-castle-kyoto`, `osaka-castle`, `hakone-open-air-museum`.
+- Public-fact gate: **19 PASS / 1 FAIL** (2026-10-08 frozen result: 8 PASS / 12 FAIL).
+- Still FAIL: `kiyomizu-dera`.
 - KAI-306 is **not** complete: the 20-destination gate has not been independently reassessed.
 
 ## 1. PR A — operational facts, hours and localized copy (7 destinations)
@@ -523,3 +523,54 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### iwami-ginzan-shimane
 
 - Changed paths: `businessHours`, `openingHoursJa`.
+
+## 12. Reassess remaining five KAI-306 golden-audit destinations
+
+- Date: 2026-12-08 · sources checked: 2026-12-08 · base `7fa8e283`
+- Related PR: KAI-306 remaining five reassessment (fix/kai-306-reassess-remaining-five) (Open for review).
+- Canonical SHA-256: `e3c4552a1e44` → `34a35d3ecd1e`.
+
+**Automated validation**
+
+- npm run sync-destination-details regenerated generated destination detail files and lite index; npm run check:catalog-ci verified catalogue sync and validators.
+- npm run audit:kai-306 verified the 12-entry canonical hash chain and frozen replay.
+- TMPDIR=/private/tmp npm run verify -- --quick passed.
+
+**Manual review**
+
+- Reviewed official pages on 2026-12-08 for kyoto-city, nijo-castle-kyoto, osaka-castle, hakone-open-air-museum, and kiyomizu-dera.
+- Re-checked kiyomizu-dera official pages (kiyomizudera.or.jp/en/visit/, /en/location/, /access.php, /faq.php, /en/faq/, /news/, /en/news/) and Kyoto City official tourism listings (ja.kyoto.travel tourism_id=267 and kyoto.travel/en/destinations/kiyomizudera-temple/): none publish a direct ¥500 general admission fee line, so kiyomizu-dera was left unchanged and remains FAIL.
+
+### kyoto-city: FAIL → PASS
+
+- Original finding: The Japanese highlights remained overridden by EDITORIAL_PILOT and did not display the revised canonical list.
+- Observation at check time: EDITORIAL_PILOT["kyoto-city"].ja.highlights still held ["清水寺・金閣寺", "祇園と町家", "嵐山"] instead of the revised canonical content.ja.highlights.
+- Corrected fields: `editorial.checkedAt/reviewedAt`, `EDITORIAL_PILOT.kyoto-city.ja.highlights aligned with canonical content.ja.highlights`.
+- Application override (separate from canonical hash patches): `src/shared/data/editorialPilot.ts` · `EDITORIAL_PILOT.kyoto-city.ja.highlights` — ["清水寺・金閣寺","祇園と町家","嵐山"] → ["古都京都の世界遺産群","伏見稲荷大社・千本鳥居","祇園の花街と町家景観"]. PlaceCatalog gives the reviewed pilot precedence over canonical content.ja; aligned pilot highlights with the sourced canonical list while preserving the reviewed Japanese description.
+- Adjudication (manual): The editorial pilot Japanese highlights now match the revised canonical content.ja.highlights so Kyoto City renders the sourced Japanese highlight list consistently.
+- Source (2026-12-08): [https://kyoto.travel/en/discover/](https://kyoto.travel/en/discover/) — Official Kyoto City Travel Guide presents Kyoto heritage sites, Fushimi Inari, and Gion machiya districts.
+
+### nijo-castle-kyoto: FAIL → PASS
+
+- Original finding: Canonical highlights used generic placeholders and content.en.highlights was empty.
+- Observation at check time: highlights held ["Explore Nijo Castle (Kyoto)", "Local Culture & Scenery"] and content.en.highlights was [].
+- Corrected fields: `highlights`, `content.en.highlights`, `editorial.checkedAt/reviewedAt`.
+- Adjudication (manual): Replaced generic placeholders and empty localized English highlights with source-backed highlights aligned with the verified Japanese highlights and official castle guide; visitor hours were already updated in entry 10.
+- Source (2026-12-08): [https://nijo-jocastle.city.kyoto.lg.jp/guide/annai/?lang=en](https://nijo-jocastle.city.kyoto.lg.jp/guide/annai/?lang=en) — Official Nijo-jo Castle visitor guide highlights Ninomaru-goten Palace, nightingale floors, and Ninomaru Garden.
+
+### osaka-castle: FAIL → PASS
+
+- Original finding: Generic/placeholder highlights remained and the paid Main Tower fee did not explicitly scope out the free castle grounds.
+- Observation at check time: highlights held ["Explore Osaka Castle (Osaka-jo)", "Local Culture & Scenery"], content.en.highlights was [], and admission.basis did not state that ¥1,200 applies only to the Main Tower museum while Osaka Castle Park grounds are free.
+- Corrected fields: `highlights`, `content.en.highlights`, `admission.basis`, `admission.checkedAt`, `editorial.checkedAt/reviewedAt`.
+- Adjudication (manual): Replaced placeholder highlights with source-backed English highlights matching the verified Japanese highlights, and explicitly scoped the ¥1,200 admission basis to the Main Tower museum with Osaka Castle Park grounds noted as free to enter; museum hours were already updated in entry 10.
+- Source (2026-12-08): [https://www.osakacastle.net/guide/](https://www.osakacastle.net/guide/) — Official Osaka Castle Main Tower museum guide lists adult museum admission at ¥1,200 (since 2025-04-01) and describes the Main Tower, stone walls/Otemon Gate, and surrounding Osaka Castle Park.
+
+### hakone-open-air-museum: FAIL → PASS
+
+- Original finding: Canonical description claimed 120 works, conflicting with official museum pages that distinguish around 100 outdoor sculptures from the broader collection and Picasso Pavilion.
+- Observation at check time: EN and JA descriptions still claimed 120 works / 120点以上の作品, and content.en/ja.openingHours still said hours vary by season despite entry 10 verifying 09:00–17:00 year-round.
+- Corrected fields: `description`, `content.en.description`, `content.ja.description`, `content.en.openingHours`, `content.ja.openingHours`, `editorial.checkedAt/reviewedAt`.
+- Adjudication (manual): Removed the unsupported 120-works claim from both EN and JA descriptions, accurately distinguishing around 100 outdoor sculptures from indoor galleries such as the Picasso Pavilion, and aligned content.en/ja.openingHours with the verified year-round schedule.
+- Source (2026-12-08): [https://www.hakone-oam.or.jp/en/permanentexhibits/](https://www.hakone-oam.or.jp/en/permanentexhibits/) — Official permanent exhibitions page states that some 100 masterpieces by modern and contemporary masters including Rodin and Moore are exhibited in the outdoor garden, separate from the indoor Picasso Collection.
+- Source (2026-12-08): [https://www.hakone-oam.or.jp/en/info/](https://www.hakone-oam.or.jp/en/info/) — Official visit page confirms museum hours 09:00–17:00, 365 days/year, with last admission 30 minutes before closing.

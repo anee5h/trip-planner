@@ -48458,8 +48458,8 @@
           "accessedAt": "2026-08-13"
         }
       ],
-      "reviewedAt": "2026-08-03T00:00:00Z",
-      "checkedAt": "2026-08-03T00:00:00Z",
+      "reviewedAt": "2026-12-08T00:00:00Z",
+      "checkedAt": "2026-12-08T00:00:00Z",
       "freshness": "current",
       "fieldSources": {
         "recommendedVisitHours": [
@@ -65989,8 +65989,9 @@
     },
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/%E4%BA%8C%E6%9D%A1%E5%9F%8E_%E5%94%90%E9%96%80_2025.jpg/1280px-%E4%BA%8C%E6%9D%A1%E5%9F%8E_%E5%94%90%E9%96%80_2025.jpg",
     "highlights": [
-      "Explore Nijo Castle (Kyoto)",
-      "Local Culture & Scenery"
+      "National Treasure Ninomaru-goten Palace",
+      "Squeaking nightingale floors",
+      "Ninomaru Garden"
     ],
     "weatherDependence": "moderate",
     "comfort": {
@@ -66024,8 +66025,8 @@
           "accessedAt": "2026-08-13"
         }
       ],
-      "reviewedAt": "2026-08-03T00:00:00Z",
-      "checkedAt": "2026-08-03T00:00:00Z",
+      "reviewedAt": "2026-12-08T00:00:00Z",
+      "checkedAt": "2026-12-08T00:00:00Z",
       "freshness": "current",
       "fieldSources": {
         "comfort": [
@@ -66057,7 +66058,11 @@
       "en": {
         "name": "Nijo Castle (Kyoto)",
         "description": "Nijo Castle in Kyoto was the residence of Tokugawa Ieyasu, famous for its Ninomaru Palace featuring squeaking 'nightingale floors' designed to alert guards to intruders.",
-        "highlights": []
+        "highlights": [
+          "National Treasure Ninomaru-goten Palace",
+          "Squeaking nightingale floors",
+          "Ninomaru Garden"
+        ]
       },
       "ja": {
         "name": "二条城",
@@ -73087,8 +73092,9 @@
     },
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Osaka-zu_byobu.jpg/500px-Osaka-zu_byobu.jpg",
     "highlights": [
-      "Explore Osaka Castle (Osaka-jo)",
-      "Local Culture & Scenery"
+      "Osaka Castle Main Tower museum and 8th-floor observation deck",
+      "Otemon Gate and giant stone walls",
+      "Osaka Castle Park"
     ],
     "bestSeason": "Spring",
     "weatherDependence": "moderate",
@@ -73126,8 +73132,8 @@
           "accessedAt": "2026-08-13"
         }
       ],
-      "reviewedAt": "2026-08-03T00:00:00Z",
-      "checkedAt": "2026-08-03T00:00:00Z",
+      "reviewedAt": "2026-12-08T00:00:00Z",
+      "checkedAt": "2026-12-08T00:00:00Z",
       "freshness": "current",
       "fieldSources": {
         "comfort": [
@@ -73172,7 +73178,11 @@
       "en": {
         "name": "Osaka Castle (Osaka-jo)",
         "description": "Osaka Castle is an iconic 16th-century fortress constructed by Toyotomi Hideyoshi, featuring golden roof ornaments, massive stone ramparts, and a lush park surrounded by moats.",
-        "highlights": []
+        "highlights": [
+          "Osaka Castle Main Tower museum and 8th-floor observation deck",
+          "Otemon Gate and giant stone walls",
+          "Osaka Castle Park"
+        ]
       },
       "ja": {
         "name": "大阪城",
@@ -73228,11 +73238,11 @@
         "max": 1200
       },
       "scope": "general_entry",
-      "basis": "Official Osaka Castle fee table lists ordinary adult admission at ¥1,200; student and group rates excluded.",
+      "basis": "Official Osaka Castle Main Tower museum fee table lists ordinary adult museum admission at ¥1,200 (Main Tower museum only; Osaka Castle Park grounds are free to enter; student and group rates excluded).",
       "sourceUrls": [
         "https://www.osakacastle.net/guide/"
       ],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-08",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -205863,7 +205873,7 @@
       "Kanagawa",
       "Japan Travel"
     ],
-    "description": "Japan's first open-air museum (1969): 120 works by Rodin, Picasso and more scattered across a sculpture garden with the Symphonic Sculpture tower and foot-onsen.",
+    "description": "Japan's first open-air museum (1969), featuring around 100 outdoor sculptures by modern and contemporary masters including Rodin and Moore across its hillside garden, alongside indoor galleries such as the Picasso Pavilion, the Symphonic Sculpture tower, and a foot-onsen.",
     "highlights": [
       "Japan's first open-air museum",
       "Rodin and Picasso collection",
@@ -205917,7 +205927,7 @@
     "content": {
       "en": {
         "name": "Hakone Open-Air Museum",
-        "description": "Japan's first open-air museum (1969): 120 works by Rodin, Picasso and more scattered across a sculpture garden with the Symphonic Sculpture tower and foot-onsen.",
+        "description": "Japan's first open-air museum (1969), featuring around 100 outdoor sculptures by modern and contemporary masters including Rodin and Moore across its hillside garden, alongside indoor galleries such as the Picasso Pavilion, the Symphonic Sculpture tower, and a foot-onsen.",
         "highlights": [
           "Japan's first open-air museum",
           "Rodin and Picasso collection",
@@ -205926,11 +205936,11 @@
         "notes": "Admission ¥2,000 (adult); about 5 min from Chokoku-no-Mori station on the Hakone Tozan line.",
         "reservation": "None required",
         "parking": "Paid parking nearby (varies by site)",
-        "openingHours": "Open daily; hours vary by season"
+        "openingHours": "09:00–17:00 year-round (last admission 16:30)."
       },
       "ja": {
         "name": "箱根彫刻の森美術館",
-        "description": "日本初の野外美術館（1969年開館）。ロダンやピカソなど120点以上の作品が彫刻庭園に点在し、シンフォニック彫刻の塔や足湯も楽しめます。",
+        "description": "1969年開館の日本初の野外美術館。自然豊かな庭園にロダンやムーアなど近現代の彫刻作品約100点が点在し、ピカソ館などの室内展示、シンフォニック彫刻の塔や足湯も楽しめます。",
         "highlights": [
           "日本初の野外美術館",
           "ロダン＆ピカソのコレクション",
@@ -205939,12 +205949,12 @@
         "notes": "大人入館料2,000円。箱根登山鉄道「彫刻の森」駅から徒歩約5分。",
         "reservation": "予約不要",
         "parking": "周辺の有料駐車場あり（施設により異なる）",
-        "openingHours": "毎日開館（時期により異なる）"
+        "openingHours": "9:00〜17:00、年中無休（最終入館16:30）。"
       }
     },
     "editorial": {
       "lifecycle": "published",
-      "reviewedAt": "2026-08-12",
+      "reviewedAt": "2026-12-08",
       "reviewedBy": "Meguruto editorial",
       "sources": [
         {
@@ -205954,7 +205964,7 @@
           "accessedAt": "2026-08-12"
         }
       ],
-      "checkedAt": "2026-08-12",
+      "checkedAt": "2026-12-08",
       "freshness": "current",
       "changeSummary": "PR E thematic audit: new curated member record",
       "fieldSources": {

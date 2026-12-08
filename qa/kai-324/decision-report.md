@@ -1,8 +1,8 @@
 # KAI-324 — Provenance and approval dry run
 
-Catalogue base: `c25fb10ad594b539799d23e1edc7cd60f3051393` (verified: yes)
+Catalogue base: `c25fb10ad594b539799d23e1edc7cd60f3051393` (verified: no)
 KAI-323 artifact base: `a94556fcf2718a05a90c69df878c7c2b44779492`
-Catalogue snapshot SHA-256: `4ea4060831362061eed18d11ecb0f62a24f604463c4019159faae183a9c89c92`
+Catalogue snapshot SHA-256: `34a35d3ecd1ece038a1cd68c41ac822d395eb63416819ed0d2be2a09c672d7a4`
 KAI-323 validated artifacts: 25/25/25/25 records; accepted/manual: 8
 
 This is a deterministic, read-only evaluation. It does not mutate the canonical catalogue, derived assets, Supabase, budget calculations, or production services.

@@ -66,7 +66,11 @@
     "parentDestinationId": "osaka-city"
   },
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Osaka-zu_byobu.jpg/500px-Osaka-zu_byobu.jpg",
-  "highlights": ["Explore Osaka Castle (Osaka-jo)", "Local Culture & Scenery"],
+  "highlights": [
+    "Osaka Castle Main Tower museum and 8th-floor observation deck",
+    "Otemon Gate and giant stone walls",
+    "Osaka Castle Park"
+  ],
   "bestSeason": "Spring",
   "weatherDependence": "moderate",
   "comfort": {
@@ -101,8 +105,8 @@
         "accessedAt": "2026-08-13"
       }
     ],
-    "reviewedAt": "2026-08-03T00:00:00Z",
-    "checkedAt": "2026-08-03T00:00:00Z",
+    "reviewedAt": "2026-12-08T00:00:00Z",
+    "checkedAt": "2026-12-08T00:00:00Z",
     "freshness": "current",
     "fieldSources": {
       "comfort": [
@@ -147,7 +151,11 @@
     "en": {
       "name": "Osaka Castle (Osaka-jo)",
       "description": "Osaka Castle is an iconic 16th-century fortress constructed by Toyotomi Hideyoshi, featuring golden roof ornaments, massive stone ramparts, and a lush park surrounded by moats.",
-      "highlights": []
+      "highlights": [
+        "Osaka Castle Main Tower museum and 8th-floor observation deck",
+        "Otemon Gate and giant stone walls",
+        "Osaka Castle Park"
+      ]
     },
     "ja": {
       "name": "大阪城",
@@ -201,9 +209,9 @@
       "max": 1200
     },
     "scope": "general_entry",
-    "basis": "Official Osaka Castle fee table lists ordinary adult admission at ¥1,200; student and group rates excluded.",
+    "basis": "Official Osaka Castle Main Tower museum fee table lists ordinary adult museum admission at ¥1,200 (Main Tower museum only; Osaka Castle Park grounds are free to enter; student and group rates excluded).",
     "sourceUrls": ["https://www.osakacastle.net/guide/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-08",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

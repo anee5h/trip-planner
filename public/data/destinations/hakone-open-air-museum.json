@@ -14,7 +14,7 @@
   },
   "categories": ["culture", "art"],
   "tags": ["Hakone Open-Air Museum", "Kanagawa", "Japan Travel"],
-  "description": "Japan's first open-air museum (1969): 120 works by Rodin, Picasso and more scattered across a sculpture garden with the Symphonic Sculpture tower and foot-onsen.",
+  "description": "Japan's first open-air museum (1969), featuring around 100 outdoor sculptures by modern and contemporary masters including Rodin and Moore across its hillside garden, alongside indoor galleries such as the Picasso Pavilion, the Symphonic Sculpture tower, and a foot-onsen.",
   "highlights": [
     "Japan's first open-air museum",
     "Rodin and Picasso collection",
@@ -68,7 +68,7 @@
   "content": {
     "en": {
       "name": "Hakone Open-Air Museum",
-      "description": "Japan's first open-air museum (1969): 120 works by Rodin, Picasso and more scattered across a sculpture garden with the Symphonic Sculpture tower and foot-onsen.",
+      "description": "Japan's first open-air museum (1969), featuring around 100 outdoor sculptures by modern and contemporary masters including Rodin and Moore across its hillside garden, alongside indoor galleries such as the Picasso Pavilion, the Symphonic Sculpture tower, and a foot-onsen.",
       "highlights": [
         "Japan's first open-air museum",
         "Rodin and Picasso collection",
@@ -77,11 +77,11 @@
       "notes": "Admission ¥2,000 (adult); about 5 min from Chokoku-no-Mori station on the Hakone Tozan line.",
       "reservation": "None required",
       "parking": "Paid parking nearby (varies by site)",
-      "openingHours": "Open daily; hours vary by season"
+      "openingHours": "09:00–17:00 year-round (last admission 16:30)."
     },
     "ja": {
       "name": "箱根彫刻の森美術館",
-      "description": "日本初の野外美術館（1969年開館）。ロダンやピカソなど120点以上の作品が彫刻庭園に点在し、シンフォニック彫刻の塔や足湯も楽しめます。",
+      "description": "1969年開館の日本初の野外美術館。自然豊かな庭園にロダンやムーアなど近現代の彫刻作品約100点が点在し、ピカソ館などの室内展示、シンフォニック彫刻の塔や足湯も楽しめます。",
       "highlights": [
         "日本初の野外美術館",
         "ロダン＆ピカソのコレクション",
@@ -90,12 +90,12 @@
       "notes": "大人入館料2,000円。箱根登山鉄道「彫刻の森」駅から徒歩約5分。",
       "reservation": "予約不要",
       "parking": "周辺の有料駐車場あり（施設により異なる）",
-      "openingHours": "毎日開館（時期により異なる）"
+      "openingHours": "9:00〜17:00、年中無休（最終入館16:30）。"
     }
   },
   "editorial": {
     "lifecycle": "published",
-    "reviewedAt": "2026-08-12",
+    "reviewedAt": "2026-12-08",
     "reviewedBy": "Meguruto editorial",
     "sources": [
       {
@@ -105,7 +105,7 @@
         "accessedAt": "2026-08-12"
       }
     ],
-    "checkedAt": "2026-08-12",
+    "checkedAt": "2026-12-08",
     "freshness": "current",
     "changeSummary": "PR E thematic audit: new curated member record",
     "fieldSources": {
