@@ -8625,7 +8625,7 @@
         {
           "id": "osaka-castle",
           "outcomeBefore": "FAIL",
-          "adjudicatedOutcome": "PASS",
+          "adjudicatedOutcome": "FAIL",
           "adjudicationBasis": "manual",
           "originalFinding": "Generic/placeholder highlights remained and the paid Main Tower fee did not explicitly scope out the free castle grounds.",
           "currentObservation": "highlights held [\"Explore Osaka Castle (Osaka-jo)\", \"Local Culture & Scenery\"], content.en.highlights was [], and admission.basis did not state that ¥1,200 applies only to the Main Tower museum while Osaka Castle Park grounds are free.",
@@ -8651,7 +8651,7 @@
               "observation": "Official Osaka Info listing states Osaka Castle Park admission is free, with separate fees for individual facilities within the park."
             }
           ],
-          "adjudicationNote": "Replaced placeholder highlights with source-backed English highlights matching the verified Japanese highlights, and documented in bilingual notes (backed by official Main Tower and Osaka Castle Park sources) that the ¥1,200 fee applies to the Main Tower museum while Osaka Castle Park grounds are free; admission object itself stays unchanged to preserve the frozen KAI-323/324 pilot baseline.",
+          "adjudicationNote": "Replaced placeholder highlights with source-backed English highlights matching the verified Japanese highlights, and documented in bilingual notes (backed by official Main Tower and Osaka Castle Park sources) that the ¥1,200 fee applies to the Main Tower museum while Osaka Castle Park grounds are free. Kept osaka-castle as FAIL until admission.scope is promoted from general_entry to main_site_only via KAI-324 governance without mutating the frozen KAI-323 baseline.",
           "residual": [
             "admission.scope remains general_entry under the frozen KAI-323/KAI-324 admission pilot baseline (price_matches_review_scope), pending KAI-324 governance promotion to main_site_only."
           ],

@@ -6,8 +6,8 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ## Current adjudicated state
 
-- Public-fact gate: **19 PASS / 1 FAIL** (2026-10-08 frozen result: 8 PASS / 12 FAIL).
-- Still FAIL: `kiyomizu-dera`.
+- Public-fact gate: **18 PASS / 2 FAIL** (2026-10-08 frozen result: 8 PASS / 12 FAIL).
+- Still FAIL: `kiyomizu-dera`, `osaka-castle`.
 - KAI-306 is **not** complete: the 20-destination gate has not been independently reassessed.
 
 ## 1. PR A — operational facts, hours and localized copy (7 destinations)
@@ -558,12 +558,12 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Adjudication (manual): Replaced generic placeholders and empty localized English highlights with source-backed highlights aligned with the verified Japanese highlights and official castle guide; visitor hours were already updated in entry 10.
 - Source (2026-12-08): [https://nijo-jocastle.city.kyoto.lg.jp/guide/annai/?lang=en](https://nijo-jocastle.city.kyoto.lg.jp/guide/annai/?lang=en) — Official Nijo-jo Castle visitor guide highlights Ninomaru-goten Palace, nightingale floors, and Ninomaru Garden.
 
-### osaka-castle: FAIL → PASS
+### osaka-castle: FAIL → FAIL
 
 - Original finding: Generic/placeholder highlights remained and the paid Main Tower fee did not explicitly scope out the free castle grounds.
 - Observation at check time: highlights held ["Explore Osaka Castle (Osaka-jo)", "Local Culture & Scenery"], content.en.highlights was [], and admission.basis did not state that ¥1,200 applies only to the Main Tower museum while Osaka Castle Park grounds are free.
 - Corrected fields: `highlights`, `content.en.highlights`, `notes`, `notesJa`, `content.en.notes`, `content.ja.notes`, `editorial.sources`, `editorial.checkedAt/reviewedAt`.
-- Adjudication (manual): Replaced placeholder highlights with source-backed English highlights matching the verified Japanese highlights, and documented in bilingual notes (backed by official Main Tower and Osaka Castle Park sources) that the ¥1,200 fee applies to the Main Tower museum while Osaka Castle Park grounds are free; admission object itself stays unchanged to preserve the frozen KAI-323/324 pilot baseline.
+- Adjudication (manual): Replaced placeholder highlights with source-backed English highlights matching the verified Japanese highlights, and documented in bilingual notes (backed by official Main Tower and Osaka Castle Park sources) that the ¥1,200 fee applies to the Main Tower museum while Osaka Castle Park grounds are free. Kept osaka-castle as FAIL until admission.scope is promoted from general_entry to main_site_only via KAI-324 governance without mutating the frozen KAI-323 baseline.
 - Source (2026-12-08): [https://www.osakacastle.net/guide/](https://www.osakacastle.net/guide/) — Official Osaka Castle Main Tower museum guide lists adult museum admission at ¥1,200 (since 2025-04-01) and describes the Main Tower, stone walls/Otemon Gate, and surrounding Osaka Castle Park.
 - Source (2026-12-08): [https://osaka-info.jp/en/spot/osaka-castle-park/](https://osaka-info.jp/en/spot/osaka-castle-park/) — Official Osaka Info listing states Osaka Castle Park admission is free, with separate fees for individual facilities within the park.
 - Residual: admission.scope remains general_entry under the frozen KAI-323/KAI-324 admission pilot baseline (price_matches_review_scope), pending KAI-324 governance promotion to main_site_only.
