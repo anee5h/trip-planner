@@ -32241,9 +32241,9 @@
       "max": 7
     },
     "officialWebsite": "https://www.ginzan-wm.jp/",
-    "businessHours": "Ryugenji Mabu tunnel: 09:00–17:00 (Dec–Feb 09:00–16:00), last entry 10 min before close, closed Jan 1. World Heritage Center: 08:30–17:30 (exhibits 09:00–17:00, last 16:30), closed last Tue monthly + New Year.",
+    "businessHours": "Ryugenji Mabu tunnel: 09:00–17:00 (Dec–Feb 09:00–16:00), last entry 10 min before close, closed Jan 1. World Heritage Center: 08:30–17:30 (exhibits 09:00–17:00, last 16:30), closed last Tue monthly + New Year. The center’s paid galleries are closed for renovation through March 2027 (planned).",
     "municipalityId": "Shimane:oda",
-    "openingHoursJa": "龍源寺間歩：9:00〜17:00（12〜2月は9:00〜16:00）、最終入場は閉場10分前、1月1日休み。世界遺産センター：8:30〜17:30（展示は9:00〜17:00・最終16:30）、毎月最終火曜日と年末年始休館。",
+    "openingHoursJa": "龍源寺間歩：9:00〜17:00（12〜2月は9:00〜16:00）、最終入場は閉場10分前、1月1日休み。世界遺産センター：8:30〜17:30（展示は9:00〜17:00・最終16:30）、毎月最終火曜日と年末年始休館。 有料展示室は2027年3月まで改修のため休止予定。",
     "transportMetadata": {
       "method": "legacy-fallback",
       "modelVersion": "transport-access-v1",
@@ -66010,7 +66010,7 @@
     "placeType": "destination",
     "areaId": "central-kyoto",
     "officialWebsite": "https://nijo-jocastle.city.kyoto.lg.jp/",
-    "businessHours": "09:00 - 17:00 (Daily)",
+    "businessHours": "08:45–17:00 (last admission 16:00). Castle grounds closed Dec 29–31; the palaces have separate closure dates.",
     "editorial": {
       "rating": 4.8,
       "recommendedDurationMinutes": 90,
@@ -66049,7 +66049,7 @@
     "notesJa": "【見どころ】二条城は近畿エリアの代表的な観光スポットで、四季折々の歴史と文化を体感できます。",
     "reservationJa": "【予約】一般参拝・見学は事前予約不要です。",
     "parkingJa": "【駐車場】近隣に有料駐車場およびコインパーキングが完備されています。",
-    "openingHoursJa": "09:00 - 17:00 (最終入場 16:30)",
+    "openingHoursJa": "8:45〜17:00（最終入城16:00）。12月29〜31日は休城。各御殿の休館日は別途ご確認ください。",
     "nearHubs": [
       "kyoto-city"
     ],
@@ -66139,7 +66139,14 @@
         "sourceUrl": "https://nijo-jocastle.city.kyoto.lg.jp/guide/annai/?lang=zh-hans",
         "checkedOn": "2026-12-02"
       }
-    ]
+    ],
+    "openingHours": "08:45–17:00 (last admission 16:00). Castle grounds closed Dec 29–31; the palaces have separate closure dates.",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-08",
+      "sourceUrl": "https://nijo-jocastle.city.kyoto.lg.jp/guide/annai/?lang=en",
+      "lastAdmission": "16:00",
+      "closedDays": "Dec 29–31"
+    }
   },
   {
     "id": "nijo-market",
@@ -73102,7 +73109,7 @@
     "placeType": "destination",
     "areaId": "osaka-castle",
     "officialWebsite": "https://www.osakacastle.net/",
-    "businessHours": "09:00 - 17:00 (Last admission 16:30)",
+    "businessHours": "Castle museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1.",
     "nearHubs": [
       "osaka-city"
     ],
@@ -73160,7 +73167,7 @@
     "notesJa": "【見どころ】大阪城は近畿エリアの代表的な観光スポットで、四季折々の歴史と文化を体感できます。",
     "reservationJa": "【予約】一般参拝・見学は事前予約不要です。",
     "parkingJa": "【駐車場】近隣に有料駐車場およびコインパーキングが完備されています。",
-    "openingHoursJa": "09:00 - 17:00 (最終入場 16:30)",
+    "openingHoursJa": "天守閣は9:00〜18:00（最終入館17:30）。12月28日〜1月1日は休館。",
     "content": {
       "en": {
         "name": "Osaka Castle (Osaka-jo)",
@@ -73245,7 +73252,14 @@
         "sourceUrl": "https://osakacastle.net/guide/",
         "checkedOn": "2026-12-02"
       }
-    ]
+    ],
+    "openingHours": "Castle museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1.",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-08",
+      "sourceUrl": "https://osakacastle.net/guide/",
+      "lastAdmission": "17:30",
+      "closedDays": "Dec 28–Jan 1"
+    }
   },
   {
     "id": "osaka-castle-park",
@@ -120945,7 +120959,7 @@
       "confidence": "low"
     },
     "officialWebsite": "https://hiroshimacastle.jp/",
-    "businessHours": "Ninomaru grounds Apr–Sep 09:00–17:30 (last entry 17:00), Oct–Mar 09:00–16:30 (last entry 16:00); closed Dec 8 & Dec 29–31. Keep interior closed.",
+    "businessHours": "Ninomaru buildings: Apr–Sep 09:00–17:30; Oct–Mar 09:00–16:30. Last entry 30 minutes before closing. Closed Dec 8 and Dec 29–31 in 2026. Castle keep interior closed; exterior viewable.",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Ninomaru%2C_Hiroshima_Castle%2C_West_view_20190417_1.jpg/1920px-Ninomaru%2C_Hiroshima_Castle%2C_West_view_20190417_1.jpg",
     "imageMetadata": {
       "source": "Wikimedia Commons",
@@ -120954,7 +120968,7 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ninomaru,_Hiroshima_Castle,_West_view_20190417_1.jpg"
     },
     "municipalityId": "Hiroshima:hiroshima",
-    "openingHoursJa": "二の丸跡は4〜9月 9:00〜17:30（最終入場17:00）、10〜3月 9:00〜16:30（最終入場16:00）。12月8日・12月29日〜31日は休城。天守内部は2026年3月22日から長期閉鎖中（外観のみ見学可）。",
+    "openingHoursJa": "二の丸復元建物は4〜9月9:00〜17:30、10〜3月9:00〜16:30（最終入場は閉館30分前）。2026年は12月8日と12月29〜31日に休館。天守内部は閉鎖中（外観のみ見学可）。",
     "seasonMetadata": {
       "method": "unknown",
       "modelVersion": "season-model-v1",
@@ -120986,19 +121000,20 @@
       "noteKey": "destination.scoreEstimatedNote"
     },
     "admission": {
-      "state": "verified_paid",
+      "state": "verified_free",
       "provenance": "verified_source",
       "cost": {
         "kind": "bounded",
-        "min": 370,
-        "max": 370
+        "min": 0,
+        "max": 0
       },
       "scope": "general_entry",
-      "basis": "Verified admission ¥370 (ledger LEDGER_VERIFIED); source: https://hiroshimacastle.jp/",
+      "basis": "FREE_ENTRY: The official Hiroshima tourism guide explicitly lists the visitable Ninomaru as free. The closed keep is outside this admission scope.",
       "sourceUrls": [
-        "https://hiroshimacastle.jp/"
+        "https://dive-hiroshima.com/en/explore/1173/"
       ],
-      "checkedAt": "2026-08-14"
+      "checkedAt": "2026-12-08",
+      "reviewIntervalMonths": 12
     },
     "localTransport": {
       "detail": "Canonical arrival Hiroshima Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
@@ -205884,8 +205899,8 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hakone_Open-air_Museum_20211202-5.jpg"
     },
     "officialWebsite": "https://www.hakone-oam.or.jp/",
-    "businessHours": "Open daily; hours vary by season (see official site)",
-    "openingHoursJa": "毎日開館（時期により異なる・公式サイトで確認）",
+    "businessHours": "09:00–17:00 year-round (last admission 16:30).",
+    "openingHoursJa": "9:00〜17:00、年中無休（最終入館16:30）。",
     "municipalityId": "Kanagawa:hakone",
     "status": "published",
     "travelEstimate": {
@@ -206038,7 +206053,13 @@
     "wikipediaLanguage": "en",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Hakone_Open-Air_Museum",
     "wikipediaPageId": 31515187,
-    "wikidataId": "Q1134422"
+    "wikidataId": "Q1134422",
+    "openingHours": "09:00–17:00 year-round (last admission 16:30).",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-08",
+      "sourceUrl": "https://www.hakone-oam.or.jp/en/info/",
+      "lastAdmission": "16:30"
+    }
   },
   {
     "id": "sapporo-art-park",

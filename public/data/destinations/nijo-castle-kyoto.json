@@ -87,7 +87,7 @@
   "placeType": "destination",
   "areaId": "central-kyoto",
   "officialWebsite": "https://nijo-jocastle.city.kyoto.lg.jp/",
-  "businessHours": "09:00 - 17:00 (Daily)",
+  "businessHours": "08:45–17:00 (last admission 16:00). Castle grounds closed Dec 29–31; the palaces have separate closure dates.",
   "editorial": {
     "rating": 4.8,
     "recommendedDurationMinutes": 90,
@@ -126,7 +126,7 @@
   "notesJa": "【見どころ】二条城は近畿エリアの代表的な観光スポットで、四季折々の歴史と文化を体感できます。",
   "reservationJa": "【予約】一般参拝・見学は事前予約不要です。",
   "parkingJa": "【駐車場】近隣に有料駐車場およびコインパーキングが完備されています。",
-  "openingHoursJa": "09:00 - 17:00 (最終入場 16:30)",
+  "openingHoursJa": "8:45〜17:00（最終入城16:00）。12月29〜31日は休城。各御殿の休館日は別途ご確認ください。",
   "nearHubs": ["kyoto-city"],
   "content": {
     "en": {
@@ -212,5 +212,12 @@
       "sourceUrl": "https://nijo-jocastle.city.kyoto.lg.jp/guide/annai/?lang=zh-hans",
       "checkedOn": "2026-12-02"
     }
-  ]
+  ],
+  "openingHours": "08:45–17:00 (last admission 16:00). Castle grounds closed Dec 29–31; the palaces have separate closure dates.",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-08",
+    "sourceUrl": "https://nijo-jocastle.city.kyoto.lg.jp/guide/annai/?lang=en",
+    "lastAdmission": "16:00",
+    "closedDays": "Dec 29–31"
+  }
 }

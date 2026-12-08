@@ -13401,7 +13401,7 @@
       "rainFriendly": 5,
       "walkingIntensity": 8
     },
-    "businessHours": "Ryugenji Mabu tunnel: 09:00–17:00 (Dec–Feb 09:00–16:00), last entry 10 min before close, closed Jan 1. World Heritage Center: 08:30–17:30 (exhibits 09:00–17:00, last 16:30), closed last Tue monthly + New Year.",
+    "businessHours": "Ryugenji Mabu tunnel: 09:00–17:00 (Dec–Feb 09:00–16:00), last entry 10 min before close, closed Jan 1. World Heritage Center: 08:30–17:30 (exhibits 09:00–17:00, last 16:30), closed last Tue monthly + New Year. The center’s paid galleries are closed for renovation through March 2027 (planned).",
     "relationships": {
       "gatewayHubId": "izumo-city"
     }
@@ -27639,7 +27639,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 8
     },
-    "businessHours": "09:00 - 17:00 (Daily)",
+    "businessHours": "08:45–17:00 (last admission 16:00). Castle grounds closed Dec 29–31; the palaces have separate closure dates.",
+    "openingHours": "08:45–17:00 (last admission 16:00). Castle grounds closed Dec 29–31; the palaces have separate closure dates.",
     "closurePeriods": [
       {
         "start": "12-29",
@@ -30542,7 +30543,8 @@
       "rainFriendly": 4,
       "walkingIntensity": 8
     },
-    "businessHours": "09:00 - 17:00 (Last admission 16:30)",
+    "businessHours": "Castle museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1.",
+    "openingHours": "Castle museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1.",
     "closurePeriods": [
       {
         "start": "12-28",
@@ -49717,7 +49719,7 @@
       "rainFriendly": 4,
       "walkingIntensity": 8
     },
-    "businessHours": "Ninomaru grounds Apr–Sep 09:00–17:30 (last entry 17:00), Oct–Mar 09:00–16:30 (last entry 16:00); closed Dec 8 & Dec 29–31. Keep interior closed.",
+    "businessHours": "Ninomaru buildings: Apr–Sep 09:00–17:30; Oct–Mar 09:00–16:30. Last entry 30 minutes before closing. Closed Dec 8 and Dec 29–31 in 2026. Castle keep interior closed; exterior viewable.",
     "relationships": {
       "parentDestinationId": "hiroshima-city"
     }
@@ -82851,7 +82853,8 @@
     },
     "transportOptions": {},
     "walkingIntensity": "high",
-    "businessHours": "Open daily; hours vary by season (see official site)",
+    "businessHours": "09:00–17:00 year-round (last admission 16:30).",
+    "openingHours": "09:00–17:00 year-round (last admission 16:30).",
     "relationships": {}
   },
   {
