@@ -2,7 +2,7 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
-import { MemoryRouter } from "react-router-dom";
+import { MemoryRouter, Route, Routes, useLocation } from "react-router-dom";
 import type { Trip } from "@/shared/types/trip";
 
 const state = {
@@ -11,10 +11,23 @@ const state = {
   authLoading: false,
   trips: [] as Trip[],
   updateUserProfile: vi.fn(),
+  toastError: vi.fn(),
+  reportAuthFailureIfOperational: vi.fn(),
 };
 
 vi.mock("react-i18next", () => ({
   useTranslation: () => ({ t: (key: string) => key }),
+}));
+
+vi.mock("sonner", () => ({
+  toast: {
+    error: (...args: unknown[]) => state.toastError(...args),
+  },
+}));
+
+vi.mock("@/shared/utils/errorReporter", () => ({
+  reportAuthFailureIfOperational: (...args: unknown[]) =>
+    state.reportAuthFailureIfOperational(...args),
 }));
 
 vi.mock("@/shared/hooks/useAuth", () => ({
@@ -47,12 +60,27 @@ const sampleTrip: Trip = {
 
 let container: HTMLDivElement;
 let root: Root;
+let capturedSettingsState: unknown;
 
-function renderBanner(initialEntry = "/my-trips") {
+function SettingsProbe() {
+  const loc = useLocation();
+  capturedSettingsState = loc.state;
+  return <div data-testid="settings-probe" />;
+}
+
+function renderBanner(
+  initialEntry:
+    | string
+    | { pathname: string; search?: string; state?: unknown } = "/my-trips",
+) {
   act(() => {
     root.render(
       <MemoryRouter initialEntries={[initialEntry]}>
         <PreferencesPromptBanner />
+        <Routes>
+          <Route path="/settings" element={<SettingsProbe />} />
+          <Route path="*" element={<div />} />
+        </Routes>
       </MemoryRouter>,
     );
   });
@@ -73,10 +101,13 @@ beforeEach(() => {
   state.userMeta = {};
   state.authLoading = false;
   state.trips = [];
+  capturedSettingsState = undefined;
   state.updateUserProfile.mockReset().mockResolvedValue({
     data: { user: null },
     error: null,
   });
+  state.toastError.mockReset();
+  state.reportAuthFailureIfOperational.mockReset();
 
   container = document.createElement("div");
   document.body.appendChild(container);
@@ -97,10 +128,23 @@ describe("PreferencesPromptBanner", () => {
     expect(container.textContent).toBe("");
   });
 
-  it("renders a non-blocking dismissible banner after the first saved trip", () => {
+  it("does not render for guests even when an in-memory trip exists", () => {
+    state.userId = null;
     state.trips = [sampleTrip];
 
-    renderBanner("/my-trips?tab=planned");
+    renderBanner("/destinations");
+
+    expect(container.querySelector('[role="region"]')).toBeNull();
+  });
+
+  it("renders a non-blocking dismissible banner after the first saved trip and forwards router state", () => {
+    state.trips = [sampleTrip];
+
+    renderBanner({
+      pathname: "/destinations/kamakura",
+      search: "",
+      state: { travelDate: "2026-12-20" },
+    });
 
     expect(container.querySelector('[role="dialog"]')).toBeNull();
     const region = container.querySelector('[role="region"]');
@@ -110,8 +154,15 @@ describe("PreferencesPromptBanner", () => {
 
     const settingsLink = container.querySelector("a");
     expect(settingsLink?.getAttribute("href")).toBe(
-      `/settings?section=travel&return=${encodeURIComponent("/my-trips?tab=planned")}`,
+      `/settings?section=travel&return=${encodeURIComponent("/destinations/kamakura")}`,
     );
+
+    act(() => {
+      settingsLink?.click();
+    });
+    expect(capturedSettingsState).toEqual({
+      returnState: { travelDate: "2026-12-20" },
+    });
   });
 
   it("does not render while already on Settings", () => {
@@ -160,14 +211,18 @@ describe("PreferencesPromptBanner", () => {
     expect(state.updateUserProfile).toHaveBeenCalledWith({
       preferences_prompt_dismissed: true,
     });
+    expect(state.toastError).not.toHaveBeenCalled();
     expect(
       localStorage.getItem("meguruto-preferences-prompt-dismissed-user-a"),
     ).toBe("true");
   });
 
-  it("stays dismissed locally via localStorage fallback when offline updateUserProfile fails", async () => {
+  it("surfaces returned updateUserProfile errors while keeping localStorage fallback", async () => {
     state.trips = [sampleTrip];
-    state.updateUserProfile.mockRejectedValueOnce(new Error("offline"));
+    state.updateUserProfile.mockResolvedValueOnce({
+      data: { user: null },
+      error: { message: "Auth session missing" },
+    });
 
     renderBanner("/my-trips");
 
@@ -176,6 +231,29 @@ describe("PreferencesPromptBanner", () => {
     });
 
     expect(container.querySelector('[role="region"]')).toBeNull();
+    expect(state.toastError).toHaveBeenCalledWith("ui.failedSave");
+    expect(
+      localStorage.getItem("meguruto-preferences-prompt-dismissed-user-a"),
+    ).toBe("true");
+  });
+
+  it("reports thrown updateUserProfile rejections and stays dismissed locally via localStorage fallback", async () => {
+    state.trips = [sampleTrip];
+    const offlineError = new Error("offline");
+    state.updateUserProfile.mockRejectedValueOnce(offlineError);
+
+    renderBanner("/my-trips");
+
+    await act(async () => {
+      findButton("preferencesPrompt.dismiss")?.click();
+    });
+
+    expect(container.querySelector('[role="region"]')).toBeNull();
+    expect(state.reportAuthFailureIfOperational).toHaveBeenCalledWith(
+      offlineError,
+      "update-profile",
+    );
+    expect(state.toastError).toHaveBeenCalledWith("ui.failedSave");
     expect(
       localStorage.getItem("meguruto-preferences-prompt-dismissed-user-a"),
     ).toBe("true");
@@ -186,24 +264,6 @@ describe("PreferencesPromptBanner", () => {
     renderBanner("/my-trips");
 
     expect(container.querySelector('[role="region"]')).toBeNull();
-  });
-
-  it("uses localStorage fallback for guests without calling updateUserProfile", async () => {
-    state.userId = null;
-    state.trips = [sampleTrip];
-
-    renderBanner("/my-trips");
-    expect(container.querySelector('[role="region"]')).not.toBeNull();
-
-    await act(async () => {
-      findButton("preferencesPrompt.dismiss")?.click();
-    });
-
-    expect(container.querySelector('[role="region"]')).toBeNull();
-    expect(state.updateUserProfile).not.toHaveBeenCalled();
-    expect(
-      localStorage.getItem("meguruto-preferences-prompt-dismissed-guest"),
-    ).toBe("true");
   });
 
   it("scopes dismissal per user when switching accounts", async () => {

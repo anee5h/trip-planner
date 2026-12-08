@@ -2,16 +2,18 @@ import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { SlidersHorizontal } from "lucide-react";
+import { toast } from "sonner";
 import { useAuth } from "@/shared/hooks/useAuth";
 import { useTripStore } from "@/shared/hooks/useTripStore";
+import { reportAuthFailureIfOperational } from "@/shared/utils/errorReporter";
 
 const DISMISSED_KEY_PREFIX = "meguruto-preferences-prompt-dismissed";
 
-function dismissedStorageKey(userId?: string): string {
-  return `${DISMISSED_KEY_PREFIX}-${userId ?? "guest"}`;
+function dismissedStorageKey(userId: string): string {
+  return `${DISMISSED_KEY_PREFIX}-${userId}`;
 }
 
-function isDismissedInStorage(userId?: string): boolean {
+function isDismissedInStorage(userId: string): boolean {
   try {
     return localStorage.getItem(dismissedStorageKey(userId)) === "true";
   } catch {
@@ -19,7 +21,7 @@ function isDismissedInStorage(userId?: string): boolean {
   }
 }
 
-function markDismissedInStorage(userId?: string): void {
+function markDismissedInStorage(userId: string): void {
   try {
     localStorage.setItem(dismissedStorageKey(userId), "true");
   } catch {
@@ -28,10 +30,9 @@ function markDismissedInStorage(userId?: string): void {
 }
 
 /**
- * Non-blocking post-first-trip banner inviting users to finish travel
+ * Non-blocking post-first-trip banner inviting signed-in users to finish travel
  * preferences in Settings. Dismissal persists in Supabase user metadata so it
- * stays dismissed across devices, with a localStorage fallback for guests or
- * offline sessions.
+ * stays dismissed across devices, with a localStorage fallback when offline.
  */
 export function PreferencesPromptBanner() {
   const { t } = useTranslation();
@@ -44,28 +45,34 @@ export function PreferencesPromptBanner() {
     setDismissed(false);
   }, [user?.id]);
 
-  if (authLoading) return null;
+  if (authLoading || !user) return null;
   if (location.pathname === "/settings") return null;
   if (trips.length === 0) return null;
   if (dismissed) return null;
 
-  const prefs = user?.user_metadata?.preferences as
+  const prefs = user.user_metadata?.preferences as
     Record<string, unknown> | undefined;
   if (prefs?.preferences_set === true) return null;
-  if (user?.user_metadata?.preferences_prompt_dismissed === true) return null;
-  if (isDismissedInStorage(user?.id)) return null;
+  if (user.user_metadata?.preferences_prompt_dismissed === true) return null;
+  if (isDismissedInStorage(user.id)) return null;
 
   const returnPath = `${location.pathname}${location.search}`;
   const settingsTo = `/settings?section=travel&return=${encodeURIComponent(returnPath)}`;
 
   const handleDismiss = () => {
     setDismissed(true);
-    markDismissedInStorage(user?.id);
-    if (user) {
-      void updateUserProfile({ preferences_prompt_dismissed: true }).catch(
-        () => {},
-      );
-    }
+    markDismissedInStorage(user.id);
+    void updateUserProfile({ preferences_prompt_dismissed: true }).then(
+      ({ error }) => {
+        if (error) {
+          toast.error(t("ui.failedSave"));
+        }
+      },
+      (err) => {
+        reportAuthFailureIfOperational(err, "update-profile");
+        toast.error(t("ui.failedSave"));
+      },
+    );
   };
 
   return (
@@ -92,6 +99,11 @@ export function PreferencesPromptBanner() {
         <div className="flex shrink-0 items-center gap-2">
           <Link
             className="inline-flex min-h-11 items-center justify-center rounded-xl bg-emerald-700 px-4 text-sm font-semibold text-white transition-colors hover:bg-emerald-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950"
+            state={
+              location.state !== null && location.state !== undefined
+                ? { returnState: location.state }
+                : undefined
+            }
             to={settingsTo}
           >
             {t("preferencesPrompt.openSettings")}
