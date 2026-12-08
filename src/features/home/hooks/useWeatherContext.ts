@@ -69,6 +69,9 @@ export function useWeatherContext(
 
   const setActiveTabId = (nextTabId: string) => {
     pendingActiveTabRef.current = nextTabId;
+    if (!nextTabId.startsWith("custom_")) {
+      pendingCustomDateRef.current = null;
+    }
     setActiveTabIdState(nextTabId);
   };
 

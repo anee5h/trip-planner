@@ -247,11 +247,15 @@ function HomeSurface() {
               key={tab.id}
               type="button"
               onClick={() => {
-                if (weatherContext && !tab.isCustom) {
-                  setWeatherContext({
-                    ...weatherContext,
-                    tabs: weatherContext.tabs.filter((item) => !item.isCustom),
-                  });
+                if (!tab.isCustom) {
+                  if (weatherContext) {
+                    setWeatherContext({
+                      ...weatherContext,
+                      tabs: weatherContext.tabs.filter(
+                        (item) => !item.isCustom,
+                      ),
+                    });
+                  }
                   setCustomDate(null);
                 }
                 setActiveTabId(tab.id);

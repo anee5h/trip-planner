@@ -106,4 +106,31 @@ describe("useWeekendWeather", () => {
       hasForecast: true,
     });
   });
+
+  it("clears stale forecast when coordinates become undefined", async () => {
+    weatherMock.getWeekendWeather.mockResolvedValueOnce([
+      { date: "2026-12-12", maxTemp: 15, minTemp: 7, weatherCode: 0 },
+    ]);
+
+    let latest!: ReturnType<typeof useWeekendWeather>;
+    function Probe({ lat, lng }: { lat?: number; lng?: number }) {
+      latest = useWeekendWeather(lat, lng);
+      return null;
+    }
+
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+
+    await act(async () => {
+      root!.render(<Probe lat={35.68} lng={139.77} />);
+      await Promise.resolve();
+    });
+    expect(latest.forecast).toHaveLength(1);
+
+    act(() => {
+      root!.render(<Probe lat={undefined} lng={undefined} />);
+    });
+    expect(latest).toEqual({ forecast: null, loading: false, error: null });
+  });
 });

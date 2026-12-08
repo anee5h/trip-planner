@@ -61,10 +61,10 @@ export function useWeekendWeather(lat?: number, lng?: number) {
     };
   }, [coordsKey, lat, lng]);
 
-  const isSettled = coordsKey === null || state.key === coordsKey;
+  const isCurrent = coordsKey !== null && state.key === coordsKey;
   return {
-    forecast: isSettled ? state.forecast : null,
-    loading: coordsKey !== null && !isSettled,
-    error: isSettled ? state.error : null,
+    forecast: isCurrent ? state.forecast : null,
+    loading: coordsKey !== null && !isCurrent,
+    error: isCurrent ? state.error : null,
   };
 }

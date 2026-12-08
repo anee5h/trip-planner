@@ -121,5 +121,13 @@ describe("useWeatherContext", () => {
     expect(latest.customDate).toBe("2026-12-20");
     expect(latest.activeTabId).toBe("custom_2026-12-20");
     expect(latest.weatherContext).toBeNull();
+
+    // Selecting a preset tab clears the custom date and queued selection.
+    act(() => {
+      latest.setCustomDate(null);
+      latest.setActiveTabId("tomorrow");
+    });
+    expect(latest.customDate).toBeNull();
+    expect(latest.activeTabId).toBe("tomorrow");
   });
 });

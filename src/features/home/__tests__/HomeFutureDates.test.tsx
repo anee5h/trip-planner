@@ -6,6 +6,7 @@ import { createRoot, type Root } from "react-dom/client";
 import { MemoryRouter, useNavigate, useLocation } from "react-router-dom";
 import { afterEach, beforeEach, describe, it, expect, vi } from "vitest";
 import Home from "../Home";
+import { clearWeatherTabCacheForTest } from "@/shared/services/weather/WeatherTabService";
 
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
 
@@ -79,6 +80,7 @@ function iso(d: Date): string {
 }
 
 beforeEach(() => {
+  clearWeatherTabCacheForTest();
   // Real useWeatherContext → real fetchWeatherTabContext: serve a 10-day
   // Open-Meteo-shaped forecast starting today.
   const today = new Date();
@@ -373,5 +375,33 @@ describe("Home arbitrary future dates", () => {
         p.textContent?.includes("Jun 16"),
       ),
     ).toBe(true);
+  }, 30000);
+
+  it("switches from a custom date back to Tomorrow even after weather fails", async () => {
+    vi.spyOn(console, "error").mockImplementation(() => {});
+    vi.stubGlobal(
+      "fetch",
+      vi.fn().mockResolvedValue(new Response("error", { status: 503 })),
+    );
+    const tomorrow = new Date();
+    tomorrow.setDate(tomorrow.getDate() + 1);
+    const tomorrowIso = iso(tomorrow);
+
+    const { host, params } = renderHome("/?date=2030-06-15");
+    await waitForCondition(
+      () =>
+        host.querySelector('[data-testid="home-weather-unavailable"]') !== null,
+    );
+    expect(params()?.get("date")).toBe("2030-06-15");
+
+    const tomorrowBtn = Array.from(
+      host.querySelectorAll("[data-home-weather-shell] button"),
+    ).find((button) => button.textContent?.includes("Tomorrow")) as
+      HTMLButtonElement | undefined;
+    expect(tomorrowBtn).toBeDefined();
+
+    act(() => tomorrowBtn?.click());
+    await waitForCondition(() => params()?.get("date") === tomorrowIso);
+    expect(params()?.get("date")).toBe(tomorrowIso);
   }, 30000);
 });
