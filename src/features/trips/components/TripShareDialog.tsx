@@ -5,7 +5,7 @@ import type { Trip } from "@/shared/types/trip";
 import { useOptionalAuth } from "@/shared/hooks/useOptionalAuth";
 import { useOptionalAuthModal } from "@/shared/context/useOptionalAuthModal";
 import ModalDialog from "@/shared/components/ui/ModalDialog";
-import { Button, buttonVariants } from "@/shared/components/ui/button";
+import { Button } from "@/shared/components/ui/button";
 import {
   buildSharedSnapshot,
   getShareUrl,
@@ -120,24 +120,32 @@ export default function TripShareDialog({
         )}
         {lineUrl && xUrl && copyUrl && (
           <>
-            <a
-              className={buttonVariants()}
-              target="_blank"
-              rel="noreferrer"
-              href={`https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(lineUrl)}`}
-              onClick={() => recordTripShareEvent("share_clicked", "line")}
+            {/* A social anchor would expose the embedded share token to GA4 outbound-click collection. */}
+            <Button
+              onClick={() => {
+                window.open(
+                  `https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(lineUrl)}`,
+                  "_blank",
+                  "noopener,noreferrer",
+                );
+                recordTripShareEvent("share_clicked", "line");
+              }}
             >
               {t("tripSharing.line")}
-            </a>
-            <a
-              className={buttonVariants({ variant: "outline" })}
-              target="_blank"
-              rel="noreferrer"
-              href={`https://x.com/intent/tweet?url=${encodeURIComponent(xUrl)}`}
-              onClick={() => recordTripShareEvent("share_clicked", "x")}
+            </Button>
+            <Button
+              variant="outline"
+              onClick={() => {
+                window.open(
+                  `https://x.com/intent/tweet?url=${encodeURIComponent(xUrl)}`,
+                  "_blank",
+                  "noopener,noreferrer",
+                );
+                recordTripShareEvent("share_clicked", "x");
+              }}
             >
               {t("tripSharing.x")}
-            </a>
+            </Button>
             <Button
               variant="outline"
               onClick={async () => {
