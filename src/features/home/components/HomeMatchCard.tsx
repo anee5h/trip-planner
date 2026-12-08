@@ -34,7 +34,10 @@ import { getValidModes } from "@/shared/services/recommendation/RecommendationSc
 import { formatTravellerEstimateRange } from "@/shared/services/budget/BudgetService";
 import { estimateQualityLabel } from "@/shared/services/budget/tripEstimateEngine";
 import type { TravelConditionEvaluation } from "@/shared/services/recommendation/TravelConditions";
-import { formatTravelConditionParams } from "@/shared/services/recommendation/TravelConditions";
+import {
+  deriveTripDates,
+  formatTravelConditionParams,
+} from "@/shared/services/recommendation/TravelConditions";
 import { getPrimaryDisplayReason } from "@/shared/services/recommendation/RecommendationExplainability";
 import { getOvernightCapacityThresholds } from "@/shared/services/recommendation/WeekendPolicy";
 import { Sun, Cloud, CloudRain, CloudSnow, CloudLightning } from "lucide-react";
@@ -490,6 +493,11 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
             <NewYearClosureNotice
               destination={destination}
               tripDate={travelDate}
+              tripEndDate={
+                isOvernightDuration(duration)
+                  ? deriveTripDates(travelDate, duration).endDate
+                  : undefined
+              }
               locale={locale}
               className="mt-1"
             />

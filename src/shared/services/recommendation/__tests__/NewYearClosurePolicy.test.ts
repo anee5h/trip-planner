@@ -1,6 +1,9 @@
 import { describe, expect, it } from "vitest";
 import type { Destination } from "@/shared/types/destination";
-import { getNewYearClosureNotice } from "../NewYearClosurePolicy";
+import {
+  getNewYearClosureNotice,
+  getNewYearClosureNoticeForRange,
+} from "../NewYearClosurePolicy";
 
 function destination(
   overrides: Partial<Destination> = {},
@@ -141,5 +144,86 @@ describe("getNewYearClosureNotice", () => {
     expect(getNewYearClosureNotice(destination(), "not-a-date").kind).toBe(
       "none",
     );
+  });
+});
+
+describe("getNewYearClosureNoticeForRange", () => {
+  it("warns when a multi-day range starts before Dec 28 and overlaps the New Year window", () => {
+    expect(
+      getNewYearClosureNoticeForRange(destination(), "2026-12-26", "2026-12-28")
+        .kind,
+    ).toBe("possible");
+    expect(
+      getNewYearClosureNoticeForRange(
+        destination({ closurePeriods: [yearBoundaryClosure] }),
+        "2026-12-27",
+        "2026-12-29",
+      ),
+    ).toEqual({ kind: "known", period: yearBoundaryClosure });
+  });
+
+  it("handles year-crossing multi-day ranges", () => {
+    expect(
+      getNewYearClosureNoticeForRange(
+        destination({ closurePeriods: [yearBoundaryClosure] }),
+        "2026-12-29",
+        "2027-01-03",
+      ),
+    ).toEqual({ kind: "known", period: yearBoundaryClosure });
+    expect(
+      getNewYearClosureNoticeForRange(
+        destination({ kind: "castle" }),
+        "2026-12-30",
+        "2027-01-05",
+      ).kind,
+    ).toBe("possible");
+  });
+
+  it("returns none for out-of-range trips and non-indoor kinds", () => {
+    expect(
+      getNewYearClosureNoticeForRange(destination(), "2026-11-15", "2026-11-18")
+        .kind,
+    ).toBe("none");
+    expect(
+      getNewYearClosureNoticeForRange(destination(), "2027-01-05", "2027-01-10")
+        .kind,
+    ).toBe("none");
+    expect(
+      getNewYearClosureNoticeForRange(
+        destination({ kind: "temple" }),
+        "2026-12-28",
+        "2027-01-03",
+      ).kind,
+    ).toBe("none");
+  });
+
+  it("does not guess possible when explicit closurePeriods do not overlap the range", () => {
+    const outsidePeriod = {
+      start: "03-01",
+      end: "03-02",
+      sourceUrl: "https://museum.example.jp/visit",
+      checkedOn: "2026-10-01",
+    };
+    expect(
+      getNewYearClosureNoticeForRange(
+        destination({ closurePeriods: [outsidePeriod] }),
+        "2026-12-27",
+        "2027-01-04",
+      ).kind,
+    ).toBe("none");
+  });
+
+  it("falls back to startDate when endDate is missing or before startDate", () => {
+    expect(
+      getNewYearClosureNoticeForRange(destination(), "2026-12-28").kind,
+    ).toBe("possible");
+    expect(
+      getNewYearClosureNoticeForRange(destination(), "2026-12-28", "2026-12-20")
+        .kind,
+    ).toBe("possible");
+    expect(
+      getNewYearClosureNoticeForRange(destination(), "2026-12-27", "2026-12-20")
+        .kind,
+    ).toBe("none");
   });
 });
