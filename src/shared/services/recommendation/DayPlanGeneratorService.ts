@@ -1341,6 +1341,16 @@ export function rebuildPlanFromEditedStops(
   );
   const returnMode = originalPlan.returnMode || "anchor";
   const catalogue = getFullPlaces();
+  // Generated plan IDs hold the anchor independently of the order of visits.
+  const anchorId = originalPlan.id.startsWith("plan-")
+    ? originalPlan.id.slice("plan-".length)
+    : undefined;
+  const overnightAnchor =
+    dayCount > 1 && anchorId
+      ? (originalPlan.steps.find(
+          ({ destination }) => destination?.id === anchorId,
+        )?.destination ?? catalogue.find(({ id }) => id === anchorId))
+      : undefined;
   const rebuilt = {
     steps: [] as DayPlanStep[],
     routeLegs: [] as RouteLeg[],
@@ -1354,7 +1364,7 @@ export function rebuildPlanFromEditedStops(
       dayCount === 1
         ? destinationSteps
         : destinationSteps.filter((step) => step.day === day);
-    const primary = daySteps[0].destination!;
+    const primary = overnightAnchor ?? daySteps[0].destination!;
     const candidates = daySteps.map((step): PlannedCandidate => {
       const dest = step.destination!;
       const dur = getEffectiveVisitDuration(dest);
@@ -1366,7 +1376,7 @@ export function rebuildPlanFromEditedStops(
         preferredVisitMins: step.durationMinutes || dur.prefMins,
         maxVisitMins: dur.maxMins,
         durationSource: dur.source,
-        required: true,
+        required: dayCount === 1,
       };
     });
     const simulateDay = (lunch: boolean) =>
