@@ -34,8 +34,14 @@
                     "type": "object",
                     "required": ["id", "status"],
                     "properties": {
-                      "id": { "type": "string", "example": "hakone-town" },
-                      "status": { "type": "string", "example": "published" }
+                      "id": {
+                        "type": "string",
+                        "example": "hakone-town"
+                      },
+                      "status": {
+                        "type": "string",
+                        "example": "published"
+                      }
                     }
                   }
                 }
@@ -62,25 +68,40 @@
                     "type": "object",
                     "required": ["lat", "lng"],
                     "properties": {
-                      "lat": { "type": "number" },
-                      "lng": { "type": "number" }
+                      "lat": {
+                        "type": "number"
+                      },
+                      "lng": {
+                        "type": "number"
+                      }
                     }
                   },
                   "target": {
                     "type": "object",
                     "required": ["lat", "lng", "id"],
                     "properties": {
-                      "lat": { "type": "number" },
-                      "lng": { "type": "number" },
-                      "id": { "type": "string" },
-                      "label": { "type": "string" }
+                      "lat": {
+                        "type": "number"
+                      },
+                      "lng": {
+                        "type": "number"
+                      },
+                      "id": {
+                        "type": "string"
+                      },
+                      "label": {
+                        "type": "string"
+                      }
                     }
                   },
                   "direction": {
                     "type": "string",
                     "enum": ["outbound", "return"]
                   },
-                  "departureAt": { "type": "string", "format": "date-time" }
+                  "departureAt": {
+                    "type": "string",
+                    "format": "date-time"
+                  }
                 }
               }
             }
@@ -91,14 +112,24 @@
             "description": "Normalized car route result.",
             "content": {
               "application/json": {
-                "schema": { "type": "object" }
+                "schema": {
+                  "type": "object"
+                }
               }
             }
           },
-          "400": { "$ref": "#/components/responses/ErrorResponse" },
-          "405": { "$ref": "#/components/responses/ErrorResponse" },
-          "415": { "$ref": "#/components/responses/ErrorResponse" },
-          "429": { "$ref": "#/components/responses/ErrorResponse" }
+          "400": {
+            "$ref": "#/components/responses/ErrorResponse"
+          },
+          "405": {
+            "$ref": "#/components/responses/ErrorResponse"
+          },
+          "415": {
+            "$ref": "#/components/responses/ErrorResponse"
+          },
+          "429": {
+            "$ref": "#/components/responses/ErrorResponse"
+          }
         }
       }
     },
@@ -118,7 +149,9 @@
                     "additionalProperties": false,
                     "required": ["operation", "lat", "lon", "radius"],
                     "properties": {
-                      "operation": { "const": "nearby_stations" },
+                      "operation": {
+                        "const": "nearby_stations"
+                      },
                       "lat": {
                         "type": "number",
                         "minimum": -90,
@@ -140,26 +173,211 @@
                     "type": "object",
                     "additionalProperties": false,
                     "required": ["operation"],
-                    "minProperties": 2,
                     "properties": {
-                      "operation": { "const": "station" },
-                      "sameAs": { "type": "string" },
-                      "operator": { "type": "string" },
-                      "railway": { "type": "string" },
-                      "title": { "type": "string" }
+                      "operation": {
+                        "const": "station"
+                      },
+                      "sameAs": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      },
+                      "title": {
+                        "$ref": "#/components/schemas/OdptTextFilter"
+                      },
+                      "operator": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      },
+                      "railway": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      },
+                      "stationCode": {
+                        "$ref": "#/components/schemas/OdptTextFilter"
+                      }
+                    },
+                    "minProperties": 2
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["operation"],
+                    "properties": {
+                      "operation": {
+                        "const": "railway"
+                      },
+                      "sameAs": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      },
+                      "title": {
+                        "$ref": "#/components/schemas/OdptTextFilter"
+                      },
+                      "operator": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      },
+                      "lineCode": {
+                        "$ref": "#/components/schemas/OdptTextFilter"
+                      }
+                    },
+                    "minProperties": 2
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["operation", "fromStation", "toStation"],
+                    "properties": {
+                      "operation": {
+                        "const": "railway_fare"
+                      },
+                      "fromStation": {
+                        "$ref": "#/components/schemas/OdptStationIdentity"
+                      },
+                      "toStation": {
+                        "$ref": "#/components/schemas/OdptStationIdentity"
+                      },
+                      "operator": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      }
+                    }
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["operation", "dataUri"],
+                    "properties": {
+                      "operation": {
+                        "const": "datapoint"
+                      },
+                      "dataUri": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      }
                     }
                   },
                   {
                     "type": "object",
                     "additionalProperties": false,
                     "required": ["operation"],
-                    "minProperties": 2,
                     "properties": {
-                      "operation": { "const": "railway" },
-                      "sameAs": { "type": "string" },
-                      "operator": { "type": "string" },
-                      "title": { "type": "string" }
+                      "operation": {
+                        "const": "calendar"
+                      },
+                      "sameAs": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      }
                     }
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["operation"],
+                    "properties": {
+                      "operation": {
+                        "const": "operator"
+                      },
+                      "sameAs": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      }
+                    }
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["operation"],
+                    "properties": {
+                      "operation": {
+                        "const": "train_type"
+                      },
+                      "sameAs": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      },
+                      "operator": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      }
+                    }
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["operation"],
+                    "properties": {
+                      "operation": {
+                        "const": "rail_direction"
+                      },
+                      "sameAs": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      },
+                      "operator": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      }
+                    }
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["operation"],
+                    "properties": {
+                      "operation": {
+                        "const": "station_timetable"
+                      },
+                      "sameAs": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      },
+                      "station": {
+                        "$ref": "#/components/schemas/OdptStationIdentity"
+                      },
+                      "railway": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      },
+                      "operator": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      },
+                      "railDirection": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      },
+                      "calendar": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      },
+                      "date": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 40,
+                        "pattern": "^\\d{4}-\\d{2}-\\d{2}(T[\\d:.]+([+-]\\d{2}:?\\d{2}|Z)?)?$",
+                        "description": "ISO 8601 date or date-time. The server also checks that the value parses as a date."
+                      }
+                    },
+                    "minProperties": 2
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["operation"],
+                    "properties": {
+                      "operation": {
+                        "const": "train_timetable"
+                      },
+                      "sameAs": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      },
+                      "trainNumber": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 32,
+                        "pattern": "^[A-Za-z0-9._-]+$"
+                      },
+                      "railway": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      },
+                      "operator": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      },
+                      "trainType": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      },
+                      "train": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      },
+                      "calendar": {
+                        "$ref": "#/components/schemas/OdptIdentity"
+                      }
+                    },
+                    "minProperties": 2
                   }
                 ]
               }
@@ -171,15 +389,27 @@
             "description": "Normalized ODPT transit result.",
             "content": {
               "application/json": {
-                "schema": { "type": "object" }
+                "schema": {
+                  "type": "object"
+                }
               }
             }
           },
-          "400": { "$ref": "#/components/responses/ErrorResponse" },
-          "405": { "$ref": "#/components/responses/ErrorResponse" },
-          "415": { "$ref": "#/components/responses/ErrorResponse" },
-          "429": { "$ref": "#/components/responses/ErrorResponse" },
-          "503": { "$ref": "#/components/responses/ErrorResponse" }
+          "400": {
+            "$ref": "#/components/responses/ErrorResponse"
+          },
+          "405": {
+            "$ref": "#/components/responses/ErrorResponse"
+          },
+          "415": {
+            "$ref": "#/components/responses/ErrorResponse"
+          },
+          "429": {
+            "$ref": "#/components/responses/ErrorResponse"
+          },
+          "503": {
+            "$ref": "#/components/responses/ErrorResponse"
+          }
         }
       }
     },
@@ -200,11 +430,18 @@
                     "type": "string",
                     "enum": ["create", "read", "vote"]
                   },
-                  "token": { "type": "string", "format": "uuid" },
-                  "choice": { "type": "string" },
+                  "token": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "choice": {
+                    "type": "string"
+                  },
                   "choices": {
                     "type": "array",
-                    "items": { "type": "string" },
+                    "items": {
+                      "type": "string"
+                    },
                     "minItems": 2,
                     "maxItems": 3
                   }
@@ -218,14 +455,24 @@
             "description": "Shortlist poll state or creation result.",
             "content": {
               "application/json": {
-                "schema": { "type": "object" }
+                "schema": {
+                  "type": "object"
+                }
               }
             }
           },
-          "400": { "$ref": "#/components/responses/ErrorResponse" },
-          "401": { "$ref": "#/components/responses/ErrorResponse" },
-          "429": { "$ref": "#/components/responses/ErrorResponse" },
-          "503": { "$ref": "#/components/responses/ErrorResponse" }
+          "400": {
+            "$ref": "#/components/responses/ErrorResponse"
+          },
+          "401": {
+            "$ref": "#/components/responses/ErrorResponse"
+          },
+          "429": {
+            "$ref": "#/components/responses/ErrorResponse"
+          },
+          "503": {
+            "$ref": "#/components/responses/ErrorResponse"
+          }
         }
       }
     },
@@ -264,15 +511,23 @@
                 "schema": {
                   "type": "object",
                   "properties": {
-                    "ok": { "type": "boolean" },
-                    "emailed": { "type": "boolean" }
+                    "ok": {
+                      "type": "boolean"
+                    },
+                    "emailed": {
+                      "type": "boolean"
+                    }
                   }
                 }
               }
             }
           },
-          "400": { "$ref": "#/components/responses/ErrorResponse" },
-          "429": { "$ref": "#/components/responses/ErrorResponse" }
+          "400": {
+            "$ref": "#/components/responses/ErrorResponse"
+          },
+          "429": {
+            "$ref": "#/components/responses/ErrorResponse"
+          }
         }
       }
     }
@@ -283,8 +538,14 @@
         "type": "object",
         "required": ["error", "code", "message"],
         "properties": {
-          "error": { "type": "string", "example": "not_found" },
-          "code": { "type": "string", "example": "not_found" },
+          "error": {
+            "type": "string",
+            "example": "not_found"
+          },
+          "code": {
+            "type": "string",
+            "example": "not_found"
+          },
           "message": {
             "type": "string",
             "example": "The requested API endpoint does not exist."
@@ -299,6 +560,24 @@
             "example": "https://meguruto.app/docs"
           }
         }
+      },
+      "OdptIdentity": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "pattern": "^(?:odpt\\.[A-Za-z][A-Za-z0-9]*:|urn:ucode:_)[A-Za-z0-9._-]+$"
+      },
+      "OdptStationIdentity": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "pattern": "^(?:odpt\\.Station:|urn:ucode:_)[A-Za-z0-9._-]+$"
+      },
+      "OdptTextFilter": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80,
+        "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
       }
     },
     "responses": {
@@ -306,7 +585,9 @@
         "description": "Structured JSON error response.",
         "content": {
           "application/json": {
-            "schema": { "$ref": "#/components/schemas/Error" }
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
           }
         }
       }
