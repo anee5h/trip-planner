@@ -244,6 +244,13 @@ describe("DayPlanGeneratorService", () => {
     ).toBe(false);
     const edited = reorderPlanSteps(plan, 1, 0);
     expect(edited.isUnfeasible).toBe(false);
+    const firstVisitIndex = edited.steps.findIndex(isRealDestinationStop);
+    expect(edited.steps[0].startTime).toBe("09:00");
+    expect(
+      edited.steps
+        .slice(0, firstVisitIndex)
+        .some(({ type }) => type === "travel"),
+    ).toBe(false);
     const untouchedDay = plan.steps.filter(({ day }) => day === 2);
     expect(untouchedDay.some(({ type }) => type === "travel")).toBe(true);
     expect(edited.steps.filter(({ day }) => day === 2)).toEqual(untouchedDay);
