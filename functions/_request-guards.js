@@ -144,37 +144,86 @@ export async function readBoundedText(message, maxBytes) {
  * ponytail: per-isolate map, with the edge rule as the distributed control;
  * move to a durable limiter only if abuse evidence justifies another binding.
  */
-export function isRateLimited(request, { scope, limit, windowMs }) {
+function consumeQuota(request, { scope, limit, windowMs }) {
   const now = Date.now();
   const scopeMap = getScopeBuckets(scope);
   const key = clientIp(request);
-  const bucket = scopeMap.get(key);
+  let bucket = scopeMap.get(key);
 
-  if (bucket) {
-    if (bucket.resetAt > now) {
-      bucket.count += 1;
-      return bucket.count > limit;
-    }
+  if (bucket?.resetAt <= now) {
     scopeMap.delete(key);
+    bucket = undefined;
+  }
+  if (!bucket) {
+    // Only scan when a new client needs capacity and the scope is full.
+    if (scopeMap.size >= MAX_TRACKED_CLIENTS) pruneExpired(scopeMap, now);
+    if (scopeMap.size >= MAX_TRACKED_CLIENTS) {
+      return {
+        allowed: false,
+        available: 0,
+        seconds: Math.ceil(windowMs / 1000),
+      };
+    }
+    bucket = { count: 0, resetAt: now + windowMs };
+    scopeMap.set(key, bucket);
   }
 
-  if (scopeMap.size < MAX_TRACKED_CLIENTS) {
-    scopeMap.set(key, { count: 1, resetAt: now + windowMs });
-    return false;
-  }
+  bucket.count += 1;
+  return {
+    allowed: bucket.count <= limit,
+    available: Math.max(0, limit - bucket.count),
+    seconds: Math.ceil((bucket.resetAt - now) / 1000),
+  };
+}
 
-  // Only scan the scope map when a new client needs capacity and the cap is full.
-  pruneExpired(scopeMap, now);
-  if (scopeMap.size >= MAX_TRACKED_CLIENTS) return true;
-
-  scopeMap.set(key, { count: 1, resetAt: now + windowMs });
-  return false;
+export function isRateLimited(request, policy) {
+  return !consumeQuota(request, policy).allowed;
 }
 
 export function rateLimitResponse(retryAfterSeconds) {
   return apiJson({ ok: false, error: "rate_limited" }, 429, {
     "Retry-After": String(retryAfterSeconds),
   });
+}
+
+export async function withApiQuota(request, policy, handle) {
+  const { allowed, available, seconds } = consumeQuota(request, policy);
+  const response = allowed ? await handle() : rateLimitResponse(seconds);
+  const identifier = JSON.stringify(policy.scope);
+  response.headers.set(
+    "RateLimit-Policy",
+    `${identifier};q=${policy.limit};w=${Math.ceil(policy.windowMs / 1000)}`,
+  );
+  response.headers.set(
+    "RateLimit",
+    `${identifier};a=${available};w=${seconds}`,
+  );
+  return response;
+}
+
+const API_VERSION_HEADER = "Meguruto-API-Version";
+const API_VERSION = "1";
+
+export function versionedApi(handle) {
+  return async (context) => {
+    const requested = context.request.headers.get(API_VERSION_HEADER);
+    if (requested !== null && requested !== API_VERSION) {
+      return apiJson(
+        {
+          ok: false,
+          error: "unsupported_api_version",
+          message: "The requested Meguruto API version is unsupported.",
+          hint: "Send Meguruto-API-Version: 1 or omit the header.",
+        },
+        400,
+        { [API_VERSION_HEADER]: API_VERSION, Vary: API_VERSION_HEADER },
+      );
+    }
+    const response = await handle(context);
+    response.headers.set(API_VERSION_HEADER, API_VERSION);
+    response.headers.append("Vary", API_VERSION_HEADER);
+    return response;
+  };
 }
 
 /** Test-only inspection for the bounded-state regression tests. */

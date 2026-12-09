@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Meguruto API",
-    "version": "2.0.0",
+    "version": "1.0.0",
     "summary": "Public destination discovery manifest and narrow trip-planning endpoints for Meguruto.",
     "description": "Meguruto (https://meguruto.app) is a free, origin-aware Japan trip planner for day trips and weekend getaways. This OpenAPI specification documents Meguruto's public destination manifest and narrow server-side HTTP endpoints.",
     "contact": {
@@ -116,21 +116,37 @@
                   "type": "object"
                 }
               }
+            },
+            "headers": {
+              "Meguruto-API-Version": {
+                "$ref": "#/components/headers/ApiVersion"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimitPolicy"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              }
             }
           },
           "400": {
-            "$ref": "#/components/responses/ErrorResponse"
+            "$ref": "#/components/responses/VersionedQuotaError"
           },
           "405": {
-            "$ref": "#/components/responses/ErrorResponse"
+            "$ref": "#/components/responses/VersionedError"
           },
           "415": {
-            "$ref": "#/components/responses/ErrorResponse"
+            "$ref": "#/components/responses/VersionedError"
           },
           "429": {
-            "$ref": "#/components/responses/ErrorResponse"
+            "$ref": "#/components/responses/QuotaExceeded"
           }
-        }
+        },
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/ApiVersion"
+          }
+        ]
       }
     },
     "/api/odpt": {
@@ -393,24 +409,40 @@
                   "type": "object"
                 }
               }
+            },
+            "headers": {
+              "Meguruto-API-Version": {
+                "$ref": "#/components/headers/ApiVersion"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimitPolicy"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              }
             }
           },
           "400": {
-            "$ref": "#/components/responses/ErrorResponse"
+            "$ref": "#/components/responses/VersionedQuotaError"
           },
           "405": {
-            "$ref": "#/components/responses/ErrorResponse"
+            "$ref": "#/components/responses/VersionedError"
           },
           "415": {
-            "$ref": "#/components/responses/ErrorResponse"
+            "$ref": "#/components/responses/VersionedError"
           },
           "429": {
-            "$ref": "#/components/responses/ErrorResponse"
+            "$ref": "#/components/responses/QuotaExceeded"
           },
           "503": {
-            "$ref": "#/components/responses/ErrorResponse"
+            "$ref": "#/components/responses/VersionedQuotaError"
           }
-        }
+        },
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/ApiVersion"
+          }
+        ]
       }
     },
     "/api/shortlist-poll": {
@@ -459,21 +491,37 @@
                   "type": "object"
                 }
               }
+            },
+            "headers": {
+              "Meguruto-API-Version": {
+                "$ref": "#/components/headers/ApiVersion"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimitPolicy"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              }
             }
           },
           "400": {
-            "$ref": "#/components/responses/ErrorResponse"
+            "$ref": "#/components/responses/VersionedQuotaError"
           },
           "401": {
-            "$ref": "#/components/responses/ErrorResponse"
+            "$ref": "#/components/responses/VersionedQuotaError"
           },
           "429": {
-            "$ref": "#/components/responses/ErrorResponse"
+            "$ref": "#/components/responses/QuotaExceeded"
           },
           "503": {
-            "$ref": "#/components/responses/ErrorResponse"
+            "$ref": "#/components/responses/VersionedQuotaError"
           }
-        }
+        },
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/ApiVersion"
+          }
+        ]
       }
     },
     "/api/feedback": {
@@ -520,15 +568,31 @@
                   }
                 }
               }
+            },
+            "headers": {
+              "Meguruto-API-Version": {
+                "$ref": "#/components/headers/ApiVersion"
+              },
+              "RateLimit-Policy": {
+                "$ref": "#/components/headers/RateLimitPolicy"
+              },
+              "RateLimit": {
+                "$ref": "#/components/headers/RateLimit"
+              }
             }
           },
           "400": {
-            "$ref": "#/components/responses/ErrorResponse"
+            "$ref": "#/components/responses/VersionedQuotaError"
           },
           "429": {
-            "$ref": "#/components/responses/ErrorResponse"
+            "$ref": "#/components/responses/QuotaExceeded"
           }
-        }
+        },
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/ApiVersion"
+          }
+        ]
       }
     }
   },
@@ -580,8 +644,51 @@
         "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
       }
     },
+    "parameters": {
+      "ApiVersion": {
+        "name": "Meguruto-API-Version",
+        "in": "header",
+        "required": false,
+        "description": "Major API version. Omit for version 1. Unsupported values return HTTP 400. See https://meguruto.app/docs for the deprecation and retirement policy.",
+        "schema": {
+          "type": "string",
+          "enum": ["1"],
+          "default": "1"
+        }
+      }
+    },
+    "headers": {
+      "ApiVersion": {
+        "description": "The supported major API version.",
+        "schema": {
+          "type": "string",
+          "const": "1"
+        }
+      },
+      "RateLimitPolicy": {
+        "description": "IETF RateLimit draft revision 12 quota policy. q is the request quota and w is the window in seconds. Present on responses that reach the endpoint quota check.",
+        "schema": {
+          "type": "string"
+        },
+        "example": "\"odpt\";q=60;w=600"
+      },
+      "RateLimit": {
+        "description": "IETF RateLimit draft revision 12 quota status. a is the available quota and w is the remaining window in seconds. Scoped to the client IP and current isolate.",
+        "schema": {
+          "type": "string"
+        },
+        "example": "\"odpt\";a=59;w=600"
+      },
+      "RetryAfter": {
+        "description": "Seconds to wait before retrying.",
+        "schema": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
     "responses": {
-      "ErrorResponse": {
+      "VersionedQuotaError": {
         "description": "Structured JSON error response.",
         "content": {
           "application/json": {
@@ -589,8 +696,62 @@
               "$ref": "#/components/schemas/Error"
             }
           }
+        },
+        "headers": {
+          "Meguruto-API-Version": {
+            "$ref": "#/components/headers/ApiVersion"
+          },
+          "RateLimit-Policy": {
+            "$ref": "#/components/headers/RateLimitPolicy"
+          },
+          "RateLimit": {
+            "$ref": "#/components/headers/RateLimit"
+          }
+        }
+      },
+      "VersionedError": {
+        "description": "Structured JSON error response.",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        },
+        "headers": {
+          "Meguruto-API-Version": {
+            "$ref": "#/components/headers/ApiVersion"
+          }
+        }
+      },
+      "QuotaExceeded": {
+        "description": "Endpoint quota exhausted. Follow Retry-After before retrying.",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        },
+        "headers": {
+          "Meguruto-API-Version": {
+            "$ref": "#/components/headers/ApiVersion"
+          },
+          "RateLimit-Policy": {
+            "$ref": "#/components/headers/RateLimitPolicy"
+          },
+          "RateLimit": {
+            "$ref": "#/components/headers/RateLimit"
+          },
+          "Retry-After": {
+            "$ref": "#/components/headers/RetryAfter"
+          }
         }
       }
     }
+  },
+  "externalDocs": {
+    "description": "Official API documentation, versioning, and retry policy",
+    "url": "https://meguruto.app/docs"
   }
 }
