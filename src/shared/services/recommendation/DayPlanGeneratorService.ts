@@ -797,11 +797,11 @@ export function generateDayPlan(
   );
 
   const rawPlan: DayPlan = {
+    ...(options?.travelDate && (dayCount > 1 || hasTicketOptions)
+      ? { travelDate: options.travelDate }
+      : {}),
     ...(hasTicketOptions
-      ? {
-          travelDate: options?.travelDate,
-          admissionSelection: options?.admissionSelection,
-        }
+      ? { admissionSelection: options?.admissionSelection }
       : {}),
     id: `plan-${primary.id}`,
     duration,
@@ -1303,6 +1303,16 @@ export function rebuildPlanFromEditedStops(
   preserveOrder: boolean = false,
 ): DayPlan {
   const destinationSteps = updatedSteps.filter(isRealDestinationStop);
+  const dayCount =
+    originalPlan.dayCount ?? getTripDays(originalPlan.duration ?? "fullDay");
+  if (
+    dayCount > 1 &&
+    Array.from({ length: dayCount }, (_, index) => index + 1).some(
+      (day) => !destinationSteps.some((step) => step.day === day),
+    )
+  ) {
+    return { ...originalPlan, isUnfeasible: true };
+  }
   if (destinationSteps.length === 0) {
     let currentMins = parseTimeToMinutes(updatedSteps[0]?.startTime || "09:00");
     const recalculated = updatedSteps.map((step) => {
@@ -1324,47 +1334,78 @@ export function rebuildPlanFromEditedStops(
     };
   }
 
-  const primary = destinationSteps[0].destination!;
-  const newCandidates: PlannedCandidate[] = destinationSteps.map((step) => {
-    const dest = step.destination!;
-    const dur = getEffectiveVisitDuration(dest);
-    return {
-      destination: dest,
-      recommendationScore: (dest.ratings?.overall ?? 4.5) * 20,
-      routeScore: 80,
-      minVisitMins: dur.minMins,
-      preferredVisitMins: step.durationMinutes || dur.prefMins,
-      maxVisitMins: dur.maxMins,
-      durationSource: dur.source,
-      required: true,
-    };
-  });
-
   const startMins = parseTimeToMinutes(
-    originalPlan.steps[0]?.startTime || "09:00",
+    originalPlan.generatedWith?.startTime ??
+      originalPlan.steps[0]?.startTime ??
+      "09:00",
   );
   const returnMode = originalPlan.returnMode || "anchor";
-
-  const rebuilt = simulateRouteIncremental(
-    primary,
-    isHubPrimary(primary),
-    newCandidates,
-    false,
-    startMins,
-    scope,
-    returnMode,
-    getFullPlaces(),
-    preserveOrder,
-    true,
-    undefined,
-    originalPlan.scheduledTransit,
-  );
-
-  if (!rebuilt.feasible) {
-    return {
-      ...originalPlan,
-      isUnfeasible: true,
-    };
+  const catalogue = getFullPlaces();
+  const rebuilt = {
+    steps: [] as DayPlanStep[],
+    routeLegs: [] as RouteLeg[],
+    assumptions: [] as PlanAssumption[],
+    totalMins: 0,
+    returnEndpoint: null as Destination | null,
+  };
+  for (let index = 0; index < dayCount; index++) {
+    const day = index + 1;
+    const daySteps =
+      dayCount === 1
+        ? destinationSteps
+        : destinationSteps.filter((step) => step.day === day);
+    const primary = daySteps[0].destination!;
+    const candidates = daySteps.map((step): PlannedCandidate => {
+      const dest = step.destination!;
+      const dur = getEffectiveVisitDuration(dest);
+      return {
+        destination: dest,
+        recommendationScore: (dest.ratings?.overall ?? 4.5) * 20,
+        routeScore: 80,
+        minVisitMins: dur.minMins,
+        preferredVisitMins: step.durationMinutes || dur.prefMins,
+        maxVisitMins: dur.maxMins,
+        durationSource: dur.source,
+        required: true,
+      };
+    });
+    const simulateDay = (lunch: boolean) =>
+      simulateRouteIncremental(
+        primary,
+        isHubPrimary(primary),
+        candidates,
+        false,
+        startMins,
+        scope,
+        day === dayCount ? returnMode : "none",
+        catalogue,
+        preserveOrder,
+        lunch,
+        addDaysToIsoDate(originalPlan.travelDate, index),
+        index === 0 ? originalPlan.scheduledTransit : undefined,
+      );
+    const limit =
+      dayCount > 1
+        ? (originalPlan.generatedWith?.availableMinutes ?? Infinity)
+        : Infinity;
+    let route = simulateDay(true);
+    if (route.feasible && route.totalMins > limit) route = simulateDay(false);
+    if (!route.feasible || route.totalMins > limit) {
+      return { ...originalPlan, isUnfeasible: true };
+    }
+    rebuilt.steps.push(
+      ...(dayCount === 1
+        ? route.steps
+        : route.steps.map((step) => ({
+            ...step,
+            id: `${step.id}-day-${day}`,
+            day,
+          }))),
+    );
+    rebuilt.routeLegs.push(...route.routeLegs);
+    rebuilt.assumptions.push(...route.assumptions);
+    rebuilt.totalMins += route.totalMins;
+    rebuilt.returnEndpoint = route.returnEndpoint;
   }
 
   const newPlan: DayPlan = {
@@ -1372,6 +1413,7 @@ export function rebuildPlanFromEditedStops(
     steps: rebuilt.steps,
     routeLegs: rebuilt.routeLegs,
     assumptions: rebuilt.assumptions,
+    returnEndpointId: rebuilt.returnEndpoint?.id,
     totalDurationMinutes: rebuilt.totalMins,
     isUnfeasible: false,
     // KAI-217B round-4: the spread above carries the ORIGINAL plan's
@@ -1409,12 +1451,13 @@ export function reorderPlanSteps(
   partySize: number = 1,
 ): DayPlan {
   const destinationSteps = plan.steps.filter(isRealDestinationStop);
+  const daySlots = destinationSteps.map((step) => step.day);
   const [moved] = destinationSteps.splice(fromIndex, 1);
   if (!moved) return plan;
   destinationSteps.splice(toIndex, 0, moved);
   return rebuildPlanFromEditedStops(
     plan,
-    destinationSteps,
+    destinationSteps.map((step, index) => ({ ...step, day: daySlots[index] })),
     scope,
     partySize,
     true,

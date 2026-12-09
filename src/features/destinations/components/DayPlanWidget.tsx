@@ -72,6 +72,7 @@ interface DayPlanWidgetProps {
   defaultPlanType?: DayPlanType;
   /** When true, full-day plans are hidden because there are not enough stops. */
   fullDayDisabled?: boolean;
+  requiresWiderArea?: boolean;
   /** KAI-121 / KAI-436: full-catalogue loader state (deferred until planner
    *  interaction so cold detail landings skip the 8.6 MB full index). */
   catalogueReady?: boolean;
@@ -123,6 +124,7 @@ export function DayPlanWidget({
   startTimeProvenance: callerStartTimeProvenance,
   defaultPlanType,
   fullDayDisabled = false,
+  requiresWiderArea = false,
   catalogueReady = true,
   onRequestCatalogue,
   catalogueLoading = false,
@@ -156,8 +158,9 @@ export function DayPlanWidget({
   );
   const [pace, setPace] = useState<DayPlanPace>("balanced");
   const partySize = externalPartySize;
-  const [catchmentScope, setCatchmentScope] =
+  const [selectedCatchmentScope, setCatchmentScope] =
     useState<CatchmentScope>("nearby");
+  const catchmentScope = requiresWiderArea ? "wider" : selectedCatchmentScope;
   const [returnMode, setReturnMode] = useState<ReturnMode>("none");
 
   const finishTime = useMemo(() => {
@@ -698,11 +701,15 @@ export function DayPlanWidget({
                 >
                   <Plus className="w-4 h-4" />
                   <span>
-                    {locale === "ja"
-                      ? "プランを作成"
-                      : isHubOrCity
-                        ? "Create area plan"
-                        : "Create day plan"}
+                    {requiresWiderArea
+                      ? locale === "ja"
+                        ? "広域エリア（最大20km）で検索"
+                        : "Try Wider Area (up to 20 km)"
+                      : locale === "ja"
+                        ? "プランを作成"
+                        : isHubOrCity
+                          ? "Create area plan"
+                          : "Create day plan"}
                   </span>
                 </Button>
                 <Button
@@ -905,6 +912,7 @@ export function DayPlanWidget({
                   </label>
                   <select
                     value={catchmentScope}
+                    disabled={requiresWiderArea}
                     onChange={(e) =>
                       setCatchmentScope(e.target.value as CatchmentScope)
                     }

@@ -85,6 +85,23 @@ describe("KAI-121 DayPlanWidget catalogue states", () => {
     expect(text).toContain("Est. duration:");
   });
 
+  it("offers wider-area planning when the nearby candidate set is too small", () => {
+    render(
+      <DayPlanWidget
+        destination={mockPoi}
+        duration="3d2n"
+        eligible
+        catalogueReady
+        requiresWiderArea
+      />,
+    );
+    expect(
+      [...host!.querySelectorAll("button")].some((button) =>
+        button.textContent?.includes("Try Wider Area"),
+      ),
+    ).toBe(true);
+  });
+
   it.each([
     ["en", "Est. duration: ~2 hours", "2–2"],
     ["ja", "推奨所要時間: 約2時間", "2〜2"],
