@@ -62,6 +62,16 @@ export default function Docs() {
         </h2>
         <p className="mb-4">{t("docsPage.endpointsBody")}</p>
 
+        <h2 id="versioning" className="mb-4 mt-8 text-xl font-semibold">
+          {t("docsPage.versionTitle")}
+        </h2>
+        <p className="mb-4">{t("docsPage.versionBody")}</p>
+
+        <h2 className="mb-4 mt-8 text-xl font-semibold">
+          {t("docsPage.quotaTitle")}
+        </h2>
+        <p className="mb-4">{t("docsPage.quotaBody")}</p>
+
         <h2 className="mb-4 mt-8 text-xl font-semibold">
           {t("docsPage.sourceTitle")}
         </h2>

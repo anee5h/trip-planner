@@ -21,9 +21,9 @@
 import {
   apiJson,
   enforceJsonPostGuards,
-  isRateLimited,
-  rateLimitResponse,
   readBoundedText,
+  versionedApi,
+  withApiQuota,
 } from "../_request-guards.js";
 
 const VALID_TYPES = new Set(["general", "feature", "bug"]);
@@ -86,8 +86,8 @@ const notifyOwner = async (env, row) => {
   }
 };
 
-export const onRequest = async (context) => {
-  const { request, env } = context;
+export const onRequest = versionedApi(async (context) => {
+  const { request } = context;
 
   if (request.method !== "POST") {
     return apiJson({ ok: false, error: "method_not_allowed" }, 405);
@@ -96,10 +96,11 @@ export const onRequest = async (context) => {
   const guardFailure = enforceJsonPostGuards(request);
   if (guardFailure) return guardFailure;
 
-  if (isRateLimited(request, FEEDBACK_RATE_LIMIT)) {
-    return rateLimitResponse(600);
-  }
+  return withApiQuota(request, FEEDBACK_RATE_LIMIT, () => handlePost(context));
+});
 
+async function handlePost(context) {
+  const { request, env } = context;
   const bounded = await readBoundedText(request, MAX_BODY_BYTES);
   if (!bounded.ok) {
     if (bounded.error === "payload_too_large") {
@@ -194,4 +195,4 @@ export const onRequest = async (context) => {
   context.waitUntil(notifyOwner(env, row));
 
   return apiJson({ ok: true }, 201);
-};
+}

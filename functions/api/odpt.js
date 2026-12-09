@@ -48,9 +48,9 @@
 import {
   apiJson,
   enforceJsonPostGuards,
-  isRateLimited,
-  rateLimitResponse,
   readBoundedText,
+  versionedApi,
+  withApiQuota,
 } from "../_request-guards.js";
 import {
   odptLookup,
@@ -137,8 +137,8 @@ function getProtection(env) {
   return protection;
 }
 
-export const onRequest = async (context) => {
-  const { request, env } = context;
+export const onRequest = versionedApi(async (context) => {
+  const { request } = context;
 
   if (request.method !== "POST") {
     return apiJson({ ok: false, error: "method_not_allowed" }, 405);
@@ -147,10 +147,11 @@ export const onRequest = async (context) => {
   const guardFailure = enforceJsonPostGuards(request);
   if (guardFailure) return guardFailure;
 
-  if (isRateLimited(request, ODPT_RATE_LIMIT)) {
-    return rateLimitResponse(600);
-  }
+  return withApiQuota(request, ODPT_RATE_LIMIT, () => handlePost(context));
+});
 
+async function handlePost(context) {
+  const { request, env } = context;
   const bounded = await readBoundedText(request, MAX_BODY_BYTES);
   if (!bounded.ok) {
     return apiJson(
@@ -212,7 +213,7 @@ export const onRequest = async (context) => {
 
   // The public payload is the canonical ODPT result and nothing else.
   return apiJson(result, 200);
-};
+}
 
 /** Test-only inspection of the protection layer's safe counters and scope. */
 export function __getOdptProtectionState() {

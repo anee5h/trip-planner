@@ -28,7 +28,7 @@ When NOT to use Meguruto:
 - [Homepage (JA)](https://meguruto.app/ja/): 日本語版トップページ（メグルト）。
 - [Destinations Directory](https://meguruto.app/destinations): Browse and filter 1,100+ destinations across all regions of Japan.
 - [Curated Collections](https://meguruto.app/collections): Thematic Japan trip collections.
-- [Meguruto API & Developer Docs](https://meguruto.app/docs): Machine-readable endpoints, Markdown negotiation, catalogue manifest, and API documentation.
+- [Meguruto API & Developer Docs](https://meguruto.app/docs): Official API reference, versioning and deprecation policy, rate-limit headers, and retry guidance.
 
 ## Trust & Legal
 
