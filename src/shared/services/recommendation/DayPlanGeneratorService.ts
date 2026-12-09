@@ -59,6 +59,7 @@ function addDaysToIsoDate(
 
 export interface PlanEligibilityOptions {
   planType?: DayPlanType;
+  duration?: TripDuration;
   catchmentScope?: CatchmentScope;
   context?: Partial<RecommendationContext>;
   catalogue?: Destination[];
@@ -192,7 +193,10 @@ export function getPlanEligibility(
   });
 
   const realStopCount = required.length + optional.length;
-  const threshold = planType === "half_day" ? 2 : 3;
+  const threshold = Math.max(
+    planType === "half_day" ? 2 : 3,
+    getTripDays(options?.duration ?? "fullDay"),
+  );
   const eligible = realStopCount >= threshold;
 
   return {
@@ -306,6 +310,7 @@ export interface DayPlanOptions {
   scheduledOriginProductId?: string;
   /** Verified scheduled evidence supplied by the async planner adapter. */
   scheduledTransit?: ScheduledTransportDurationEvidence;
+  /** Visit window in minutes on each day. */
   availableMinutes?: number;
   pace?: DayPlanPace;
   partySize?: number;
@@ -485,10 +490,10 @@ export function generateDayPlan(
         24 * 60) %
       (24 * 60)
     : defaultWindow;
-  const hardAvailableMinutes = Math.max(
+  const dailyAvailableMinutes = Math.max(
     1,
     options?.availableMinutes ??
-      (options?.maxEndTime ? legacyEndWindow : defaultWindow * dayCount),
+      (options?.maxEndTime ? legacyEndWindow : defaultWindow),
   );
 
   const { required: requiredCandidates, optional: optionalCandidates } =
@@ -499,7 +504,7 @@ export function generateDayPlan(
       catalogue,
     });
 
-  const realStopThreshold = planType === "half_day" ? 2 : 3;
+  const realStopThreshold = Math.max(dayCount, planType === "half_day" ? 2 : 3);
   const optionalStopsNeeded = Math.max(
     0,
     realStopThreshold - requiredCandidates.length,
@@ -525,7 +530,8 @@ export function generateDayPlan(
     isUnfeasible: true,
     canFallbackToHalfDay:
       planType === "full_day" &&
-      requiredCandidates.length + optionalCandidates.length >= 2,
+      requiredCandidates.length + optionalCandidates.length >=
+        Math.max(2, dayCount),
     failureReason,
     unfeasibleErrorMessage: {
       en:
@@ -545,12 +551,13 @@ export function generateDayPlan(
 
   if (
     !isPrimaryHub &&
-    getEffectiveVisitDuration(primary).minMins > hardAvailableMinutes
+    getEffectiveVisitDuration(primary).minMins > dailyAvailableMinutes
   ) {
     return buildUnfeasiblePlan("anchor_exceeds_time_window");
   }
   const eligibility = getPlanEligibility(primary, {
     planType,
+    duration,
     catchmentScope,
     context: options?.context,
     catalogue,
@@ -576,23 +583,31 @@ export function generateDayPlan(
   function simulateSubsetRoute(
     subset: PlannedCandidate[],
     useMinVisits: boolean,
-    includeLunch: boolean,
   ): ReturnType<typeof simulateRouteIncremental> {
-    const simulateDay = (group: PlannedCandidate[], dayIndex: number) =>
-      simulateRouteIncremental(
-        primary,
-        isPrimaryHub,
-        group,
-        useMinVisits,
-        startMinsFromMidnight,
-        catchmentScope,
-        dayIndex === dayCount - 1 ? returnMode : "none",
-        catalogue,
-        false,
-        includeLunch,
-        addDaysToIsoDate(options?.travelDate, dayIndex),
-        dayIndex === 0 ? options?.scheduledTransit : undefined,
-      );
+    const simulateDay = (group: PlannedCandidate[], dayIndex: number) => {
+      const run = (includeLunch: boolean) =>
+        simulateRouteIncremental(
+          primary,
+          isPrimaryHub,
+          group,
+          useMinVisits,
+          startMinsFromMidnight,
+          catchmentScope,
+          dayIndex === dayCount - 1 ? returnMode : "none",
+          catalogue,
+          false,
+          includeLunch,
+          addDaysToIsoDate(options?.travelDate, dayIndex),
+          dayIndex === 0 ? options?.scheduledTransit : undefined,
+        );
+      let route = run(true);
+      if (route.feasible && route.totalMins > dailyAvailableMinutes) {
+        route = run(false);
+      }
+      return route.totalMins > dailyAvailableMinutes
+        ? { ...route, feasible: false }
+        : route;
+    };
 
     if (dayCount === 1) return simulateDay(subset, 0);
 
@@ -649,29 +664,17 @@ export function generateDayPlan(
         combined.totalMins += route.totalMins;
         combined.returnEndpoint = route.returnEndpoint;
       }
-      if (combined.feasible && combined.totalMins <= hardAvailableMinutes) {
-        return combined;
-      }
-      if (combined.feasible) failedRoute = combined;
+      if (combined.feasible) return combined;
     }
     return failedRoute;
   }
 
   function evaluateSubset(subset: PlannedCandidate[]) {
-    let route = simulateSubsetRoute(subset, false, true);
-    let usedMin = false;
-    if (route.feasible && route.totalMins > hardAvailableMinutes) {
-      route = simulateSubsetRoute(subset, false, false);
-    }
-    if (!route.feasible || route.totalMins > hardAvailableMinutes) {
-      route = simulateSubsetRoute(subset, true, true);
-      usedMin = true;
-      if (route.feasible && route.totalMins > hardAvailableMinutes) {
-        route = simulateSubsetRoute(subset, true, false);
-      }
-    }
+    let route = simulateSubsetRoute(subset, false);
+    const usedMin = !route.feasible;
+    if (usedMin) route = simulateSubsetRoute(subset, true);
 
-    if (route.feasible && route.totalMins <= hardAvailableMinutes) {
+    if (route.feasible) {
       const preferredTotal = subset.reduce(
         (acc, c) => acc + c.preferredVisitMins,
         0,
@@ -827,7 +830,7 @@ export function generateDayPlan(
       duration,
       planType,
       startTime: formatTimeFromMidnight(startMinsFromMidnight),
-      availableMinutes: hardAvailableMinutes,
+      availableMinutes: dailyAvailableMinutes,
       returnMode,
       pace,
       catchmentScope,

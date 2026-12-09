@@ -325,10 +325,16 @@ export function DestinationPlanningSection({
       };
     }
     return {
-      halfDay: getPlanEligibility(destination, { planType: "half_day" }),
-      fullDay: getPlanEligibility(destination, { planType: "full_day" }),
+      halfDay: getPlanEligibility(destination, {
+        planType: "half_day",
+        duration,
+      }),
+      fullDay: getPlanEligibility(destination, {
+        planType: "full_day",
+        duration,
+      }),
     };
-  }, [destination, catalogueReady]);
+  }, [destination, duration, catalogueReady]);
 
   // Distinguish pending eligibility from confirmed ineligibility so loading the
   // catalogue never flips fullDayDisabled or closes an open Customize form.
