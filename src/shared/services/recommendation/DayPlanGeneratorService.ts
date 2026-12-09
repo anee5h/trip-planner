@@ -918,13 +918,14 @@ function simulateRouteIncremental(
   includeLunch: boolean = true,
   travelDate?: string,
   scheduledOriginTransit?: ScheduledTransportDurationEvidence,
+  initialLocation: Destination = primary,
 ) {
   const steps: DayPlanStep[] = [];
   const routeLegs: RouteLeg[] = [];
   const assumptions: PlanAssumption[] = [];
   let currentMins = startMins;
 
-  let currentLocation: Destination = primary;
+  let currentLocation = initialLocation;
   let lunchInserted = false;
   let visitedPoiCount = 0;
   const remaining = [...candidates];
@@ -1393,6 +1394,9 @@ export function rebuildPlanFromEditedStops(
         lunch,
         addDaysToIsoDate(originalPlan.travelDate, index),
         index === 0 ? originalPlan.scheduledTransit : undefined,
+        index === 0 && !originalPlan.scheduledTransit
+          ? daySteps[0].destination
+          : undefined,
       );
     const limit =
       dayCount > 1
