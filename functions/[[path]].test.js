@@ -133,4 +133,47 @@ describe("[[path]] catch-all Function: Markdown negotiation & prerendered pages"
     expect(jaColBody).toContain('<div id="root"></div>');
     expect(jaColBody).not.toContain("<h1>メグルト</h1>");
   });
+
+  it("returns Markdown 404 with Vary: Accept and helpful links for Accept: text/markdown", async () => {
+    const ctx = makeContext(
+      "https://meguruto.app/__ora-404-probe-test",
+      "text/markdown",
+      ASSETS,
+    );
+    const res = await onRequest(ctx);
+    expect(res.status).toBe(404);
+    expect(res.headers.get("Content-Type")).toBe(
+      "text/markdown; charset=utf-8",
+    );
+    expect(res.headers.get("Vary")).toContain("Accept");
+    const body = await res.text();
+    expect(body.length).toBeGreaterThanOrEqual(20);
+    expect(body).toContain("# 404");
+    expect(body).toContain("https://meguruto.app/docs");
+    expect(body).toContain("https://meguruto.app/llms.txt");
+    expect(body).toContain("https://meguruto.app/sitemap.xml");
+  });
+
+  it("returns structured JSON 404 for Accept: application/json and unknown /api/* paths", async () => {
+    const jsonCtx = makeContext(
+      "https://meguruto.app/does-not-exist",
+      "application/json",
+      ASSETS,
+    );
+    const jsonRes = await onRequest(jsonCtx);
+    expect(jsonRes.status).toBe(404);
+    expect(jsonRes.headers.get("Content-Type")).toBe(
+      "application/json; charset=utf-8",
+    );
+    const payload = await jsonRes.json();
+    expect(payload).toMatchObject({
+      ok: false,
+      error: "not_found",
+      code: "not_found",
+      docs: "https://meguruto.app/docs",
+      openapi: "https://meguruto.app/openapi.json",
+    });
+    expect(typeof payload.message).toBe("string");
+    expect(typeof payload.hint).toBe("string");
+  });
 });

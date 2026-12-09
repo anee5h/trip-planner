@@ -569,6 +569,71 @@ try {
         `GET ${spaPath} -> 200 empty SPA shell without homepage body`,
       );
     }
+
+    // Agent-friendly 404s: Markdown error body on Accept: text/markdown,
+    // structured JSON error on Accept: application/json and unknown /api/*.
+    const md404 = await fetch(`${BASE}/some-path-that-does-not-exist`, {
+      headers: { Accept: "text/markdown" },
+    });
+    const md404Body = await md404.text();
+    assert(
+      md404.status === 404 &&
+        (md404.headers.get("content-type") ?? "").startsWith("text/markdown") &&
+        (md404.headers.get("vary") ?? "").toLowerCase().includes("accept") &&
+        md404Body.length >= 20 &&
+        md404Body.includes("https://meguruto.app/llms.txt"),
+      `GET /some-path-that-does-not-exist (Accept: text/markdown) -> 404 text/markdown + Vary: Accept`,
+    );
+
+    const api404 = await fetch(`${BASE}/api/does-not-exist`);
+    const api404Json = await api404.json();
+    assert(
+      api404.status === 404 &&
+        (api404.headers.get("content-type") ?? "").includes(
+          "application/json",
+        ) &&
+        api404Json.code === "not_found" &&
+        typeof api404Json.message === "string" &&
+        typeof api404Json.hint === "string",
+      `GET /api/does-not-exist -> 404 structured JSON error`,
+    );
+
+    const openapiRes = await fetch(`${BASE}/openapi.json`);
+    const openapiJson = await openapiRes.json();
+    assert(
+      openapiRes.status === 200 &&
+        openapiJson.openapi === "3.1.0" &&
+        Boolean(openapiJson.paths?.["/api/car-route"]),
+      `GET /openapi.json -> 200 valid OpenAPI 3.1.0 spec`,
+    );
+
+    const catalogRes = await fetch(`${BASE}/.well-known/api-catalog`);
+    const catalogJson = await catalogRes.json();
+    assert(
+      catalogRes.status === 200 &&
+        (catalogRes.headers.get("content-type") ?? "").includes(
+          "application/linkset+json",
+        ) &&
+        (catalogRes.headers.get("link") ?? "").includes('rel="api-catalog"') &&
+        Array.isArray(catalogJson.linkset) &&
+        catalogJson.linkset[0]?.["service-desc"]?.[0]?.href ===
+          "https://meguruto.app/openapi.json",
+      `GET /.well-known/api-catalog -> 200 RFC 9727 linkset+json + Link header`,
+    );
+
+    const destJson404 = await fetch(
+      `${BASE}/destinations/this-destination-does-not-exist`,
+      { headers: { Accept: "application/json" } },
+    );
+    const destJson404Body = await destJson404.json();
+    assert(
+      destJson404.status === 404 &&
+        (destJson404.headers.get("content-type") ?? "").includes(
+          "application/json",
+        ) &&
+        destJson404Body.code === "not_found",
+      `GET /destinations/<unknown> (Accept: application/json) -> 404 structured JSON`,
+    );
   }
 
   // KAI-198: a top-level 404.html disables Pages' default SPA fallback for
@@ -607,18 +672,14 @@ try {
     fs.readFileSync(path.join(DIST, "_routes.json"), "utf8"),
   );
   assert(
-    !routesConfig.include.includes("/*"),
-    "_routes.json does not invoke Functions for every path",
+    routesConfig.include.includes("/*"),
+    "_routes.json routes non-static paths through Functions so 404s negotiate Markdown/JSON",
   );
   assert(
-    routesConfig.include.includes("/destinations/*") &&
-      routesConfig.include.includes("/ja/destinations/*") &&
-      routesConfig.include.includes("/api/feedback") &&
-      routesConfig.include.includes("/api/errors") &&
-      routesConfig.include.includes("/api/account/delete") &&
-      routesConfig.include.includes("/reset-password") &&
-      routesConfig.include.includes("/ja/reset-password"),
-    "_routes.json keeps destination, recovery, API, EN, and JA Function families",
+    routesConfig.exclude.includes("/openapi.json") &&
+      routesConfig.exclude.includes("/.well-known/*") &&
+      routesConfig.exclude.includes("/llms.txt"),
+    "_routes.json excludes machine-readable static discovery files from Functions",
   );
   assert(
     routesConfig.include.length + (routesConfig.exclude?.length ?? 0) <= 100,

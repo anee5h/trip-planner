@@ -156,6 +156,80 @@ function responseHeaders(
   return headers;
 }
 
+function prefersJson(acceptHeader) {
+  if (
+    !acceptHeader ||
+    !acceptHeader.toLowerCase().includes("application/json")
+  ) {
+    return false;
+  }
+  let jsonQuality = 0;
+  let htmlQuality = 0;
+  let mdQuality = 0;
+  for (const part of acceptHeader.split(",")) {
+    const [rawType, ...params] = part.split(";").map((s) => s.trim());
+    const mediaType = (rawType || "").toLowerCase();
+    if (!mediaType) continue;
+    const q = parseAcceptQuality(params);
+    if (mediaType === "application/json" && q > jsonQuality) {
+      jsonQuality = q;
+    } else if (mediaType === "text/html" && q > htmlQuality) {
+      htmlQuality = q;
+    } else if (mediaType === "text/markdown" && q > mdQuality) {
+      mdQuality = q;
+    }
+  }
+  return (
+    jsonQuality > 0 && jsonQuality >= htmlQuality && jsonQuality > mdQuality
+  );
+}
+
+function notFoundMarkdown(locale, pathname) {
+  const isJa = locale === "ja";
+  if (isJa) {
+    return [
+      `# 404 — ページが見つかりません`,
+      ``,
+      `リクエストされたパス \`${pathname}\` は Meguruto に存在しません。`,
+      ``,
+      `## 代替リソース`,
+      ``,
+      `- [Meguruto ホーム](https://meguruto.app/ja/)`,
+      `- [API・開発者ドキュメント](https://meguruto.app/ja/docs)`,
+      `- [AIエージェント向けガイド（llms.txt）](https://meguruto.app/llms.txt)`,
+      `- [OpenAPI 仕様](https://meguruto.app/openapi.json)`,
+      `- [サイトマップ](https://meguruto.app/sitemap.xml)`,
+      ``,
+    ].join("\n");
+  }
+  return [
+    `# 404 — Page Not Found`,
+    ``,
+    `The requested path \`${pathname}\` does not exist on Meguruto.`,
+    ``,
+    `## Helpful links`,
+    ``,
+    `- [Meguruto Home](https://meguruto.app/)`,
+    `- [Meguruto API & Developer Docs](https://meguruto.app/docs)`,
+    `- [Agent Instructions (llms.txt)](https://meguruto.app/llms.txt)`,
+    `- [OpenAPI Specification](https://meguruto.app/openapi.json)`,
+    `- [XML Sitemap](https://meguruto.app/sitemap.xml)`,
+    ``,
+  ].join("\n");
+}
+
+function notFoundJson(pathname) {
+  return JSON.stringify({
+    ok: false,
+    error: "not_found",
+    code: "not_found",
+    message: `The requested resource "${pathname}" could not be found.`,
+    hint: "Check https://meguruto.app/llms.txt, https://meguruto.app/docs, https://meguruto.app/openapi.json, or https://meguruto.app/sitemap.xml for valid URLs.",
+    docs: "https://meguruto.app/docs",
+    openapi: "https://meguruto.app/openapi.json",
+  });
+}
+
 function notFoundBody(locale) {
   const isJa = locale === "ja";
   return `<!doctype html>
@@ -170,7 +244,12 @@ function notFoundBody(locale) {
     <main>
       <h1>404 — ${isJa ? "ページが見つかりません" : "Page not found"}</h1>
       <p>${isJa ? "お探しのページは見つかりませんでした。" : "The page you are looking for could not be found."}</p>
-      <p><a href="${isJa ? "/ja/" : "/"}">${isJa ? "Meguruto ホーム" : "Meguruto home"}</a></p>
+      <ul>
+        <li><a href="${isJa ? "/ja/" : "/"}">${isJa ? "Meguruto ホーム" : "Meguruto home"}</a></li>
+        <li><a href="${isJa ? "/ja/docs" : "/docs"}">${isJa ? "API・開発者ドキュメント" : "API & Developer Docs"}</a></li>
+        <li><a href="/llms.txt">llms.txt</a></li>
+        <li><a href="/sitemap.xml">sitemap.xml</a></li>
+      </ul>
     </main>
   </body>
 </html>
@@ -240,9 +319,40 @@ export const onRequest = async (context) => {
     return new Response(shell.body, { status: 200, headers });
   }
 
+  const accept = context.request.headers.get("accept");
+  if (
+    pathname === "/api" ||
+    pathname.startsWith("/api/") ||
+    prefersJson(accept)
+  ) {
+    const headers = responseHeaders(
+      undefined,
+      "noindex, nofollow",
+      "no-store",
+      "application/json; charset=utf-8",
+    );
+    appendVaryAccept(headers);
+    return new Response(notFoundJson(pathname), { status: 404, headers });
+  }
+  if (prefersMarkdown(accept)) {
+    const headers = responseHeaders(
+      undefined,
+      "noindex, follow",
+      "no-store",
+      "text/markdown; charset=utf-8",
+    );
+    appendVaryAccept(headers);
+    return new Response(notFoundMarkdown(locale, pathname), {
+      status: 404,
+      headers,
+    });
+  }
+
+  const headers = responseHeaders(undefined, "noindex, follow", "no-store");
+  appendVaryAccept(headers);
   return new Response(notFoundBody(locale), {
     status: 404,
-    headers: responseHeaders(undefined, "noindex, follow", "no-store"),
+    headers,
   });
 };
 
@@ -250,5 +360,6 @@ export {
   EXACT_SPA_ROUTES,
   PRIVATE_SPA_ROUTES,
   isKnownSpaPath,
+  prefersJson,
   prefersMarkdown,
 };

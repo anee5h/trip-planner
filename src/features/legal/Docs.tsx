@@ -20,6 +20,19 @@ export default function Docs() {
         <p className="mb-4">{t("docsPage.discoveryBody")}</p>
         <ul className="list-disc pl-6 space-y-2 mb-4">
           <li>
+            <a href="/openapi.json" className="underline underline-offset-2">
+              /openapi.json
+            </a>
+          </li>
+          <li>
+            <a
+              href="/.well-known/api-catalog"
+              className="underline underline-offset-2"
+            >
+              /.well-known/api-catalog
+            </a>
+          </li>
+          <li>
             <a href="/llms.txt" className="underline underline-offset-2">
               /llms.txt
             </a>
