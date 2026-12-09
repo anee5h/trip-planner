@@ -91,9 +91,18 @@ describe("HomePlannerStateProvider", () => {
     expect(getState().appliedState.tripDuration).toBe("halfDay");
     expect(getState().appliedState.carMode).toBe("none");
     expect(getState().appliedState.publicTransport).toBe(true);
+    expect(getState().appliedState.vibe).toBe("any");
+    expect(getState().appliedState.customBudgetCap).toBeUndefined();
 
     act(() => getState().applyQuickStart("weekend"));
     expect(getState().appliedState.tripDuration).toBe("2d1n");
+  });
+
+  it("does not apply unsubmitted Refine changes with a quick start", () => {
+    const getState = renderState();
+    act(() => getState().setPartySize(6));
+    act(() => getState().applyQuickStart("train"));
+    expect(getState().appliedState.partySize).toBe(2);
   });
 
   it("resets refinements without changing the chosen duration", () => {
