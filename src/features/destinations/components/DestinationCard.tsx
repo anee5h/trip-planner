@@ -396,7 +396,9 @@ function DestinationCard({
       ferryTemporal,
     ],
   );
-  const displayModes = validModes;
+  const budgetMode = resolvedBudgetEstimate?.mode;
+  const displayedBudgetMode =
+    budgetMode && validModes.includes(budgetMode) ? budgetMode : undefined;
   // KAI-278 same-origin semantics: when the destination shares the canonical
   // origin anchor (Tokyo Station -> Tokyo Station), there is no journey to
   // estimate. Skip the origin-aware engine call entirely so a raw 14-19 min
@@ -420,9 +422,7 @@ function DestinationCard({
               originZoneId: journeyOriginZoneId,
               ferryTemporal,
             },
-            resolvedBudgetEstimate?.mode
-              ? [resolvedBudgetEstimate.mode]
-              : displayModes,
+            displayedBudgetMode ? [displayedBudgetMode] : validModes,
           ).estimate,
     [
       isOvernight,
@@ -431,8 +431,8 @@ function DestinationCard({
       journeyOriginCoords,
       journeyOriginZoneId,
       ferryTemporal,
-      displayModes,
-      resolvedBudgetEstimate?.mode,
+      validModes,
+      displayedBudgetMode,
     ],
   );
   const preferredTransport = isOvernight ? undefined : dayTravelEstimate;
@@ -535,7 +535,7 @@ function DestinationCard({
               availableTimeHours,
               ferryTemporal,
             },
-            displayModes,
+            validModes,
           )
         : estimateDayTripDuration(
             destination,
@@ -545,7 +545,7 @@ function DestinationCard({
               availableTimeHours,
               ferryTemporal,
             },
-            displayModes,
+            validModes,
           ),
     [
       isOvernight,
@@ -554,7 +554,7 @@ function DestinationCard({
       journeyOriginZoneId,
       availableTimeHours,
       ferryTemporal,
-      displayModes,
+      validModes,
     ],
   );
 
