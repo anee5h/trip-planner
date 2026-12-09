@@ -3,7 +3,7 @@ import {
   calculatePersonalCarCost,
   calculateRentalCarCost,
   DEFAULT_RENTAL_DAILY_CHARGES,
-  DEFAULT_CAR_ASSUMPTION_PROVENANCE,
+  DEFAULT_PERSONAL_CAR_ASSUMPTION_PROVENANCE,
 } from "../carCostV2";
 import type { CarRoundTripRoute } from "../CarRouteProvider";
 
@@ -165,7 +165,7 @@ describe("carCostV2", () => {
     expect(result.breakdown?.toll).toBeUndefined();
     expect(result.knownCost).toEqual([1550, 5200]);
     expect(result.assumptionProvenance).toEqual(
-      DEFAULT_CAR_ASSUMPTION_PROVENANCE,
+      DEFAULT_PERSONAL_CAR_ASSUMPTION_PROVENANCE,
     );
   });
 

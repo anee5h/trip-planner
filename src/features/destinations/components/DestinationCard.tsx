@@ -420,7 +420,9 @@ function DestinationCard({
               originZoneId: journeyOriginZoneId,
               ferryTemporal,
             },
-            displayModes,
+            resolvedBudgetEstimate?.mode
+              ? [resolvedBudgetEstimate.mode]
+              : displayModes,
           ).estimate,
     [
       isOvernight,
@@ -430,6 +432,7 @@ function DestinationCard({
       journeyOriginZoneId,
       ferryTemporal,
       displayModes,
+      resolvedBudgetEstimate?.mode,
     ],
   );
   const preferredTransport = isOvernight ? undefined : dayTravelEstimate;

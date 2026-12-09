@@ -69,6 +69,32 @@ describe("Explore shared budget estimate", () => {
     );
   });
 
+  it("counts the Tsukiji access fare once when the origin rail covers it", () => {
+    const destination = destinations.find(
+      (candidate) => candidate.id === "tsukiji-outer-market",
+    )!;
+    const originCoords = { lat: 35.6812, lng: 139.7671 };
+    const railContext = {
+      ...context("fullDay"),
+      originCoords,
+      publicModes: ["train"],
+      partySize: 1,
+    };
+    const withRail = resolveExploreBudgetEstimate(destination, railContext);
+    const onSite = resolveExploreBudgetEstimate(destination, {
+      ...railContext,
+      originCoords: undefined,
+    });
+    const [origin, , local] = withRail!.estimate.components;
+    expect(origin.evidence.fareScope).toBe("local_bounded_estimate");
+    expect(local.cost).toEqual({ kind: "not_applicable" });
+    expect(onSite?.estimate.components[2].cost).toEqual({
+      kind: "bounded",
+      min: 360,
+      max: 360,
+    });
+  });
+
   it("marks a complete estimate without an origin as on-site-only", () => {
     const destination = destinations.find(
       (candidate) => candidate.id === "yokohama-city",

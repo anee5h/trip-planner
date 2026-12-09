@@ -119,6 +119,7 @@ import {
   isFamilyFriendly,
   isSoloFriendly,
   isAccessible,
+  matchesThemeParkInterest,
 } from "@/shared/services/recommendation/RecommendationFilters";
 
 import { PageHeader } from "@/shared/components/ui/PageHeader";
@@ -748,14 +749,7 @@ export default function Destinations() {
             );
           case "themeParks":
           case "themepark":
-            return matches([
-              "theme",
-              "amusement",
-              "entertainment",
-              "aquarium",
-              "zoo",
-              "park",
-            ]);
+            return matchesThemeParkInterest(dest);
           default:
             return true;
         }
@@ -1103,6 +1097,9 @@ export default function Destinations() {
       // unavailable"). The 14 h day-trip envelope belongs exclusively to the
       // the selected duration.
       const durationConstrained = tripDuration !== "any";
+      const dateOnly =
+        !durationConstrained &&
+        !hasRestrictedTransportSelection(carMode, publicModes);
       result = result.filter((dest) => {
         // Keep no-origin browsing neutral, while using the same personalized
         // day-trip duration contract as Home when an origin is selected.
@@ -1124,10 +1121,12 @@ export default function Destinations() {
           homeStationCoords ?? undefined,
           budgetTier === "any" ? undefined : budgetTier,
           homeStationTransportZoneId,
-          ferryTemporal,
+          dateOnly ? undefined : ferryTemporal,
         );
-        if (modes.length === 0) return false;
-        if (hasOnlyConservativeTravelEvidence(dest, modes)) return false;
+        if (!dateOnly) {
+          if (modes.length === 0) return false;
+          if (hasOnlyConservativeTravelEvidence(dest, modes)) return false;
+        }
         // Canonical trip-date transport eligibility (same authority as Home).
         if (
           travelDates &&

@@ -45,6 +45,18 @@ export function isHubPrimary(destination: Destination): boolean {
   return destination.role === "hub" || destination.kind === "city";
 }
 
+/** YYYY-MM-DD + N calendar days (UTC-safe); undefined stays undefined. */
+function addDaysToIsoDate(
+  isoDate: string | undefined,
+  days: number,
+): string | undefined {
+  if (!isoDate || days === 0) return isoDate;
+  const base = new Date(`${isoDate}T00:00:00Z`);
+  if (Number.isNaN(base.getTime())) return isoDate;
+  base.setUTCDate(base.getUTCDate() + days);
+  return base.toISOString().slice(0, 10);
+}
+
 export interface PlanEligibilityOptions {
   planType?: DayPlanType;
   catchmentScope?: CatchmentScope;
@@ -629,6 +641,7 @@ export function generateDayPlan(
           false,
           false,
           options?.travelDate,
+          options?.scheduledTransit,
         );
         actual = route.totalMins;
       }
@@ -765,7 +778,7 @@ export function generateDayPlan(
         catalogue,
         false,
         true,
-        options?.travelDate,
+        addDaysToIsoDate(options?.travelDate, index),
         index === 0 ? options?.scheduledTransit : undefined,
       );
       if (!dayRoute.feasible) return builtRoute;

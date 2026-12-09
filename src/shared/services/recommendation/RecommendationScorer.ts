@@ -1,3 +1,4 @@
+import { matchesThemeParkInterest } from "./RecommendationFilters";
 import {
   getEligibleOriginModes,
   resolveDestinationTransportZone,
@@ -558,7 +559,7 @@ export function calculateScore(
       break;
     case "themepark":
     case "themeParks":
-      if (cats.includes("Theme Park")) {
+      if (matchesThemeParkInterest(dest)) {
         score += SCORING_WEIGHTS.TRIP_TYPE_THEMEPARK_MATCH;
       } else score -= SCORING_WEIGHTS.TRIP_TYPE_THEMEPARK_PENALTY;
       break;
@@ -606,21 +607,25 @@ export function calculateScore(
         score -= ratingScore(SCORING_WEIGHTS.ENV_TEMP_PENALTY);
     }
 
-    if (preferred === "rainy" && knownIndoorPercent !== undefined) {
+    if (
+      preferred === "rainy" &&
+      !isRaining &&
+      knownIndoorPercent !== undefined
+    ) {
       score +=
         (knownIndoorPercent / 100) * SCORING_WEIGHTS.ENV_RAIN_INDOOR_MULTIPLIER;
       if (knownIndoorPercent < 30) {
         score -= SCORING_WEIGHTS.ENV_RAIN_POOR_INDOOR_PENALTY;
       }
     }
-    if (preferred === "hot") {
+    if (preferred === "hot" && !isHot) {
       score += ratingScore(
         (ratings.summer - 5) * SCORING_WEIGHTS.ENV_TEMP_MULTIPLIER,
       );
       if (ratings.summer <= 4)
         score -= ratingScore(SCORING_WEIGHTS.ENV_TEMP_PENALTY);
     }
-    if (preferred === "cold") {
+    if (preferred === "cold" && !isCold) {
       score += ratingScore(
         (ratings.winter - 5) * SCORING_WEIGHTS.ENV_TEMP_MULTIPLIER,
       );
@@ -655,7 +660,12 @@ export function calculateScore(
       context.userProfile,
       context.personalizationSettings,
     );
-    score = Math.round(score * pMultiplier);
+    // A boost must never deepen a penalty: shrink negative scores instead.
+    score = Math.round(
+      score >= 0 || pMultiplier <= 0
+        ? score * pMultiplier
+        : score / pMultiplier,
+    );
   }
 
   return {

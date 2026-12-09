@@ -20,6 +20,18 @@ const DEFAULT_SETTINGS: PersonalizationSettings = {
   novelty: "BALANCED",
 };
 
+/** Legacy single `category`/`vibeCategory` first, else the canonical
+ *  `categories` array that every catalogue record carries. */
+function categoriesOf(record: Record<string, any>): string[] {
+  const legacy = record.category || record.vibeCategory;
+  if (legacy) return [legacy];
+  return Array.isArray(record.categories)
+    ? record.categories.filter(
+        (c: unknown): c is string => typeof c === "string",
+      )
+    : [];
+}
+
 export class PersonalizationService {
   private settings: PersonalizationSettings = { ...DEFAULT_SETTINGS };
 
@@ -95,8 +107,7 @@ export class PersonalizationService {
       // Saved destinations carry 2.0x weight; Visited carry 1.0x weight
       const weight = (isSaved ? 2.0 : 0.0) + (isVisited ? 1.0 : 0.0);
 
-      const cat = destRecord.category || destRecord.vibeCategory;
-      if (cat) {
+      for (const cat of categoriesOf(destRecord)) {
         categoryWeights[cat] = (categoryWeights[cat] || 0) + weight;
       }
 
@@ -133,9 +144,14 @@ export class PersonalizationService {
     const destRecord = destination as Record<string, any>;
 
     // 1. Repeated Interest Boost (Category Match)
-    const cat = destRecord.category || destRecord.vibeCategory;
-    if (cat && userProfile.categoryWeights[cat]) {
-      const weight = userProfile.categoryWeights[cat];
+    const matchedWeight = Math.max(
+      0,
+      ...categoriesOf(destRecord).map(
+        (cat) => userProfile.categoryWeights[cat] ?? 0, // unknown-ok: no recorded interest adds no weight.
+      ),
+    );
+    if (matchedWeight > 0) {
+      const weight = matchedWeight;
       const categoryBoost = Math.min(0.15, weight * 0.03); // Max +15% boost
       multiplier += categoryBoost;
     }

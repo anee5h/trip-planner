@@ -943,7 +943,10 @@ describe("reviewed admission price options", () => {
       max: 3000,
       admissionPricingBasis: "supported_range",
     });
-    expect(repeatVisit.localTransit).toEqual(singleVisit.localTransit);
+    expect(repeatVisit.localTransit).toMatchObject({
+      min: singleVisit.localTransit.min * 2,
+      max: singleVisit.localTransit.max * 2,
+    });
     expect(repeatVisit.meals).toEqual(singleVisit.meals);
     expect(repeatVisit.accommodation).toEqual(singleVisit.accommodation);
   });

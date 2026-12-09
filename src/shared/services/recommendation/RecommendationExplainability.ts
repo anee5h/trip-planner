@@ -1,3 +1,4 @@
+import { matchesThemeParkInterest } from "./RecommendationFilters";
 import type { Destination } from "@/shared/types/destination";
 import {
   resolveRecommendationWeather,
@@ -445,7 +446,7 @@ export function createRecommendationMatch(
       break;
     case "themepark":
     case "themeParks":
-      if (cats.includes("Theme Park")) {
+      if (matchesThemeParkInterest(dest)) {
         matchedPreferences.push("themepark");
         reasons.push({
           type: "Interest",

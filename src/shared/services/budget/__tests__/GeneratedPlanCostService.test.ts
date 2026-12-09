@@ -68,6 +68,26 @@ const BASE_DEST = {
 } as unknown as Destination;
 
 describe("GeneratedPlanCostService", () => {
+  it("budgets local transit once per itinerary day even for return visits", () => {
+    const plan = makeTwoDayPlan(BASE_DEST);
+    plan.routeLegs = [];
+    const [first, second] = plan.steps;
+    const dayOne = calculateGeneratedPlanCost({ ...plan, steps: [first] });
+    const sameDay = calculateGeneratedPlanCost({
+      ...plan,
+      steps: [
+        first,
+        { ...second, day: 1, destination: { ...BASE_DEST, id: "another" } },
+      ],
+    });
+    const twoDays = calculateGeneratedPlanCost(plan);
+
+    expect(dayOne.localTransit.min).toBeGreaterThan(0);
+    expect(sameDay.localTransit).toEqual(dayOne.localTransit);
+    expect(twoDays.localTransit.min).toBe(dayOne.localTransit.min * 2);
+    expect(twoDays.localTransit.max).toBe(dayOne.localTransit.max * 2);
+  });
+
   it("preserves distinct admission and transport estimate assumptions", () => {
     const existingAssumption = {
       type: "estimated_cost" as const,

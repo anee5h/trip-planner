@@ -1181,6 +1181,13 @@ export default function DestinationDetails() {
     mode: GroundMode | "flight" | "ferry",
   ): string => {
     const result = modeEstimate(mode);
+    if (
+      (mode === "flight" || mode === "ferry") &&
+      result?.components.find((item) => item.evidence.scope === "origin_travel")
+        ?.evidence.fareScope === "unknown"
+    ) {
+      return copy.costUnavailable;
+    }
     const transportCost = getTransportDisplayCost(result, mode, partySize);
     if (!transportCost || transportCost.completeness === "unavailable") {
       return copy.costUnavailable;
@@ -1294,16 +1301,16 @@ export default function DestinationDetails() {
   const defaultMode = useMemo(() => {
     if (availableModes.length === 0) return null;
     const oneWayMinutesFor = (mode: string): number => {
-      if (mode === "flight") {
-        return flightEstimate?.timeRange?.[0] ?? 999;
-      }
-      if (mode === "ferry") {
-        return ferryEstimate?.timeRange?.[0] ?? 999;
+      if (mode === "flight" || mode === "ferry") {
+        const estimate = mode === "flight" ? flightEstimate : ferryEstimate;
+        return estimate
+          ? getDecisionOneWayMinutes({ ...estimate, evidence: "estimated" })
+          : Infinity;
       }
       return (
         groundMinutesFor(
           mode as "train" | "shinkansen" | "bus" | "car" | "my_car",
-        ) ?? 999
+        ) ?? Infinity
       );
     };
     const entries = availableModes.map(

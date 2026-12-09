@@ -378,17 +378,6 @@ export function calculateGeneratedPlanCost(
     }
     return result;
   });
-  const uniqueEstimatesByDestination = new Map<
-    string,
-    (typeof estimates)[number]
-  >();
-  visits.forEach(({ destination }, index) => {
-    if (!uniqueEstimatesByDestination.has(destination.id)) {
-      uniqueEstimatesByDestination.set(destination.id, estimates[index]);
-    }
-  });
-  const uniqueEstimates = Array.from(uniqueEstimatesByDestination.values());
-
   const admission = sumComponents(
     estimates.map((result) =>
       toPlanComponent(
@@ -397,20 +386,27 @@ export function calculateGeneratedPlanCost(
     ),
     true,
   );
-  // Local transit is an area-level day budget: take the highest-envelope
-  // component across unique stops rather than multiplying it by stop count.
-  const localComponents = uniqueEstimates.map((result) =>
-    toPlanComponent(
-      result.components.find((c) => c.evidence.scope === "local_transport")!,
-    ),
+  const localByDestination = new Map(
+    visits.map(({ destination }, index) => [
+      destination.id,
+      toPlanComponent(
+        estimates[index].components.find(
+          (component) => component.evidence.scope === "local_transport",
+        )!,
+      ),
+    ]),
   );
-  const canonicalLocal = localComponents.reduce<CostComponent>((best, curr) => {
-    if (!curr.applicable) return best;
-    if (!best.applicable) return curr;
-    if (!curr.satisfied) return curr;
-    if (!best.satisfied) return best;
-    return curr.max > best.max ? curr : best;
-  }, NA);
+  const localByDay = new Map<number, CostComponent>();
+  for (const step of plan.steps) {
+    if (step.type !== "destination" || !step.destination) continue;
+    const curr = localByDestination.get(step.destination.id);
+    if (!curr?.applicable) continue;
+    const dayNumber = step.day ?? 1;
+    const best = localByDay.get(dayNumber);
+    if (!best || !curr.satisfied || (best.satisfied && curr.max > best.max)) {
+      localByDay.set(dayNumber, curr);
+    }
+  }
   const localLegMode: "car" | "train" | null =
     transportMode === "car" || transportMode === "my_car"
       ? "car"
@@ -420,7 +416,7 @@ export function calculateGeneratedPlanCost(
   const curatedLegs = (plan.routeLegs ?? []).map((leg) =>
     estimateLocalTransitFare(leg, localLegMode, safeParty),
   );
-  const localTransit = sumComponents([canonicalLocal, ...curatedLegs]);
+  const localTransit = sumComponents([...localByDay.values(), ...curatedLegs]);
   const anchorDestination = plan.steps.find(
     (step) => step.type === "destination" && step.destination,
   )?.destination;
@@ -441,7 +437,7 @@ export function calculateGeneratedPlanCost(
       : undefined;
   const planLevelEstimate =
     originEstimate ??
-    uniqueEstimates[0] ??
+    estimates[0] ??
     (anchorDestination
       ? calculateTripEstimate({
           dest: anchorDestination,
