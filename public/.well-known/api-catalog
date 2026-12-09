@@ -1,0 +1,19 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://meguruto.app/api",
+      "service-desc": [
+        {
+          "href": "https://meguruto.app/openapi.json",
+          "type": "application/openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://meguruto.app/docs",
+          "type": "text/html"
+        }
+      ]
+    }
+  ]
+}

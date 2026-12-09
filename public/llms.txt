@@ -39,6 +39,8 @@ When NOT to use Meguruto:
 
 ## Machine-Readable & Open Source
 
+- [OpenAPI 3.1 Specification](https://meguruto.app/openapi.json): Machine-readable OpenAPI schema for Meguruto's public destination manifest and `/api/*` endpoints.
+- [API Catalog (RFC 9727)](https://meguruto.app/.well-known/api-catalog): Standardized `application/linkset+json` API discovery document.
 - [Sitemap](https://meguruto.app/sitemap.xml): XML sitemap of public hubs, trust pages, docs, and all canonical destination pages.
 - [Public Destination Manifest](https://meguruto.app/data/kai68-public-destinations.json): JSON list of canonical destination slugs and quality statuses.
 - [Robots Policy](https://meguruto.app/robots.txt): Crawl policy for search engines and AI agents.
