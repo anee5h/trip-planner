@@ -7,7 +7,15 @@ import {
   useRef,
   useState,
 } from "react";
-import { CalendarDays, SlidersHorizontal, Timer, X } from "lucide-react";
+import {
+  CalendarDays,
+  Car,
+  JapaneseYen,
+  SlidersHorizontal,
+  Timer,
+  Train,
+  X,
+} from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { useTripStore } from "@/shared/hooks/useTripStore";
 import { useAuth } from "@/shared/hooks/useAuth";
@@ -147,6 +155,7 @@ function HomeSurface() {
     isDirty,
     applyPlannerState,
     resetRefinements,
+    applyQuickStart,
   } = useHomePlannerState();
   const [isStandalone] = useState(isStandaloneDisplayMode);
   const [refineOpen, setRefineOpen] = useState(false);
@@ -454,6 +463,41 @@ function HomeSurface() {
               >
                 {t("home.findTrips")}
               </button>
+            </div>
+            <div
+              className="mt-3 flex gap-2 overflow-x-auto pb-1"
+              aria-label={t("home.quickStart.label")}
+            >
+              {(
+                [
+                  ["train", Train],
+                  ["weekend", CalendarDays],
+                  ["drive", Car],
+                  ["budget", JapaneseYen],
+                ] as const
+              ).map(([intent, Icon]) => (
+                <button
+                  key={intent}
+                  type="button"
+                  onClick={() => {
+                    if (intent === "weekend") {
+                      const saturday = new Date();
+                      saturday.setDate(
+                        saturday.getDate() + ((6 - saturday.getDay() + 7) % 7),
+                      );
+                      const date = `${saturday.getFullYear()}-${String(saturday.getMonth() + 1).padStart(2, "0")}-${String(saturday.getDate()).padStart(2, "0")}`;
+                      setHasExplicitSelection(true);
+                      handleCustomDateSelect(date);
+                    }
+                    applyQuickStart(intent);
+                    requestAction("find");
+                  }}
+                  className="flex min-h-9 shrink-0 items-center gap-1.5 rounded-xl border border-slate-200 px-3 text-xs font-semibold text-slate-800 hover:border-emerald-600 focus-visible:outline-2 focus-visible:outline-emerald-700 dark:border-slate-700 dark:text-white"
+                >
+                  <Icon aria-hidden="true" className="size-4" />
+                  {t(`home.quickStart.${intent}`)}
+                </button>
+              ))}
             </div>
             {refineOpen && (
               <>

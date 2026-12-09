@@ -75,6 +75,27 @@ function renderStateWithUser(initialUser: User) {
 }
 
 describe("HomePlannerStateProvider", () => {
+  it("applies quick starts to both draft and canonical applied state", () => {
+    const getState = renderState();
+    act(() => getState().applyQuickStart("budget"));
+    expect(getState().appliedState.customBudgetCap).toBe(10_000);
+    expect(getState().draftState).toEqual(getState().appliedState);
+    expect(getState().hasUserApplied).toBe(true);
+
+    act(() => getState().applyQuickStart("drive"));
+    expect(getState().appliedState.vibe).toBe("nature");
+    expect(getState().appliedState.carMode).toBe("rental");
+    expect(getState().appliedState.publicTransport).toBe(false);
+
+    act(() => getState().applyQuickStart("train"));
+    expect(getState().appliedState.tripDuration).toBe("halfDay");
+    expect(getState().appliedState.carMode).toBe("none");
+    expect(getState().appliedState.publicTransport).toBe(true);
+
+    act(() => getState().applyQuickStart("weekend"));
+    expect(getState().appliedState.tripDuration).toBe("2d1n");
+  });
+
   it("resets refinements without changing the chosen duration", () => {
     const getState = renderState();
     act(() => {

@@ -573,6 +573,13 @@
       "showTrips": "Show trips",
       "close": "Close Refine"
     },
+    "quickStart": {
+      "label": "Quick start",
+      "train": "Half-day by train",
+      "weekend": "Weekend getaway",
+      "drive": "Scenic drive",
+      "budget": "Under ¥10,000"
+    },
     "durationBadge": "Overnight trip",
     "change": "Change",
     "editFilters": "Edit trip filters",

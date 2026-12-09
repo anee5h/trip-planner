@@ -101,6 +101,7 @@ export interface HomePlannerStateValue {
   isDirty: boolean;
   applyPlannerState: () => void;
   resetRefinements: () => void;
+  applyQuickStart: (intent: "train" | "weekend" | "drive" | "budget") => void;
 }
 
 const HomePlannerStateContext = createContext<HomePlannerStateValue | null>(
@@ -266,6 +267,42 @@ export function HomePlannerStateProvider({
     }));
   }, []);
 
+  const applyQuickStart = useCallback(
+    (intent: "train" | "weekend" | "drive" | "budget") => {
+      const next: PlannerControlsState = {
+        ...draftState,
+        ...(intent === "train"
+          ? {
+              tripDuration: "halfDay" as const,
+              publicTransport: true,
+              publicModes: [...DEFAULT_PUBLIC_MODES],
+              carMode: "none" as const,
+            }
+          : {}),
+        ...(intent === "weekend" ? { tripDuration: "2d1n" as const } : {}),
+        ...(intent === "drive"
+          ? {
+              vibe: "nature",
+              publicTransport: false,
+              carMode: "rental" as const,
+            }
+          : {}),
+        ...(intent === "budget" ? { customBudgetCap: 10_000 } : {}),
+      };
+      setDraftState(next);
+      setAppliedState(next);
+      setHasUserApplied(true);
+      onTransportPreferencesPersist?.(
+        resolveTransportSelection(
+          next.publicTransport,
+          next.carMode,
+          next.publicModes,
+        ),
+      );
+    },
+    [draftState, onTransportPreferencesPersist],
+  );
+
   const setVibe = useCallback((vibe: string) => {
     setDraftState((previous) => ({ ...previous, vibe }));
   }, []);
@@ -312,6 +349,7 @@ export function HomePlannerStateProvider({
       isDirty,
       applyPlannerState,
       resetRefinements,
+      applyQuickStart,
     }),
     [
       draftState,
@@ -327,6 +365,7 @@ export function HomePlannerStateProvider({
       isDirty,
       applyPlannerState,
       resetRefinements,
+      applyQuickStart,
     ],
   );
 
