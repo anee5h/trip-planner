@@ -203,8 +203,15 @@ function HomeSurface() {
     const panel = refinePanelRef.current;
     panel?.querySelector<HTMLElement>("button")?.focus();
     const onKeyDown = (event: KeyboardEvent) => {
+      if (event.defaultPrevented || event.isComposing) return;
       if (event.key === "Escape") {
-        if (panel?.querySelector('[role="dialog"][aria-modal="true"]')) return;
+        if (
+          panel?.querySelector('[role="dialog"][aria-modal="true"]') ||
+          document.querySelector('[role="listbox"][data-state="open"]') ||
+          (event.target instanceof Element &&
+            event.target.closest('[role="listbox"]'))
+        )
+          return;
         event.preventDefault();
         setRefineOpen(false);
         refineButtonRef.current?.focus();
@@ -461,7 +468,9 @@ function HomeSurface() {
                   id="home-refine-panel"
                   role="dialog"
                   aria-modal="true"
-                  aria-label={t("home.refine.title")}
+                  aria-label={t("home.refine.title", {
+                    count: activeFilterCount,
+                  })}
                   className="fixed inset-x-0 bottom-0 z-50 max-h-[85dvh] overflow-y-auto rounded-t-xl bg-white p-4 shadow-xl dark:bg-slate-900 lg:absolute lg:inset-x-auto lg:bottom-auto lg:right-0 lg:top-full lg:mt-2 lg:w-[560px] lg:rounded-xl lg:border lg:border-slate-200"
                 >
                   <div className="mb-2 flex items-center justify-between">
@@ -517,6 +526,7 @@ function HomeSurface() {
                     }}
                     onSurpriseMe={() => {
                       requestAction("surprise");
+                      setRefineOpen(false);
                     }}
                   />
                 </div>

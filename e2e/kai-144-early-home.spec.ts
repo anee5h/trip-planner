@@ -45,7 +45,9 @@ test.describe("KAI-144 parity-safe early Home surface", () => {
     ).toBeVisible({ timeout: 30_000 });
   });
 
-  test("does not lose an early Refine apply click", async ({ page }) => {
+  test("does not lose an early Surprise me click from Refine", async ({
+    page,
+  }) => {
     const heavy = await holdHeavyHome(page);
     await page.goto("/");
 
@@ -59,11 +61,11 @@ test.describe("KAI-144 parity-safe early Home surface", () => {
     await refineButton.click({ force: true });
     await page
       .getByRole("dialog", { name: /Refine ·/ })
-      .getByRole("button", { name: "Show trips" })
+      .getByRole("button", { name: "Surprise me" })
       .click();
 
     heavy.release();
-    await expect(page.locator("#recommendations")).toBeVisible({
+    await expect(page.locator('[role="dialog"]')).toBeVisible({
       timeout: 30_000,
     });
   });

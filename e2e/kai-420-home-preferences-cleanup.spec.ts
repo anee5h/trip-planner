@@ -43,6 +43,10 @@ test.describe("KAI-420 homepage preference cleanup", () => {
         await planner.getByRole("button", { name: locale.refine }).click();
         const refine = page.getByRole("dialog", { name: locale.refine });
         await expect(refine).toBeVisible();
+        await expect(refine).toHaveAttribute(
+          "aria-label",
+          locale.path === "/" ? "Refine · 0" : "条件を絞る · 0",
+        );
         await refine
           .getByRole("button", { name: locale.increaseParty })
           .click();
@@ -113,6 +117,42 @@ test.describe("KAI-420 homepage preference cleanup", () => {
     await expect(transport).toBeVisible();
     await page.keyboard.press("Escape");
     await expect(transport).toHaveCount(0);
+    await expect(refine).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(refine).toHaveCount(0);
+  });
+
+  test("keeps Refine open for composing, consumed, and child Select Escape", async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 1280, height: 820 });
+    await page.goto("/");
+    await page.getByRole("button", { name: /Refine ·/ }).click();
+    const refine = page.getByRole("dialog", { name: /Refine ·/ });
+    await expect(refine).toBeVisible();
+
+    await page.evaluate(() => {
+      document.dispatchEvent(
+        new KeyboardEvent("keydown", {
+          key: "Escape",
+          bubbles: true,
+          isComposing: true,
+        }),
+      );
+      const consumed = new KeyboardEvent("keydown", {
+        key: "Escape",
+        bubbles: true,
+        cancelable: true,
+      });
+      consumed.preventDefault();
+      document.dispatchEvent(consumed);
+    });
+    await expect(refine).toBeVisible();
+
+    await refine.getByRole("combobox", { name: "Budget" }).click();
+    await expect(page.getByRole("listbox")).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(page.getByRole("listbox")).toHaveCount(0);
     await expect(refine).toBeVisible();
     await page.keyboard.press("Escape");
     await expect(refine).toHaveCount(0);

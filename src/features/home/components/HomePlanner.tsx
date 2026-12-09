@@ -1021,18 +1021,16 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
             <span>{primaryButtonLabel}</span>
           </button>
 
-          {!refineMode && (
-            <Button
-              type="button"
-              variant="outline"
-              size="lg"
-              className="h-11 px-6 text-sm font-bold rounded-xl border-slate-300 bg-white text-slate-700 hover:border-slate-400 hover:bg-slate-50 dark:border-[hsl(var(--border-subtle))] dark:bg-[hsl(var(--surface-overlay))] dark:text-slate-200 dark:hover:bg-[hsl(var(--surface-raised))] transition-colors flex items-center gap-2"
-              onClick={onSurpriseMe}
-            >
-              <Shuffle className="w-4 h-4 text-emerald-700 dark:text-emerald-300" />
-              <span>{t("home.surprise")}</span>
-            </Button>
-          )}
+          <Button
+            type="button"
+            variant="outline"
+            size="lg"
+            className="h-11 px-6 text-sm font-bold rounded-xl border-slate-300 bg-white text-slate-700 hover:border-slate-400 hover:bg-slate-50 dark:border-[hsl(var(--border-subtle))] dark:bg-[hsl(var(--surface-overlay))] dark:text-slate-200 dark:hover:bg-[hsl(var(--surface-raised))] transition-colors flex items-center gap-2"
+            onClick={onSurpriseMe}
+          >
+            <Shuffle className="w-4 h-4 text-emerald-700 dark:text-emerald-300" />
+            <span>{t("home.surprise")}</span>
+          </Button>
         </div>
       </div>
 
@@ -1218,22 +1216,20 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
               <Search className="mr-2 h-4 w-4" />
               {primaryButtonLabel}
             </button>
-            {!refineMode && (
-              <Button
-                type="button"
-                variant="outline"
-                size="lg"
-                data-testid="home-planner-cta"
-                className="home-planner-cta h-11 w-full rounded-xl border-slate-300 bg-white text-xs font-bold text-slate-700 hover:border-slate-400 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
-                onClick={() => {
-                  onSurpriseMe();
-                  closeMobileEditor();
-                }}
-              >
-                <Shuffle className="mr-1.5 h-3.5 w-3.5" />
-                {t("home.surprise")}
-              </Button>
-            )}
+            <Button
+              type="button"
+              variant="outline"
+              size="lg"
+              data-testid="home-planner-cta"
+              className="home-planner-cta h-11 w-full rounded-xl border-slate-300 bg-white text-xs font-bold text-slate-700 hover:border-slate-400 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+              onClick={() => {
+                onSurpriseMe();
+                closeMobileEditor();
+              }}
+            >
+              <Shuffle className="mr-1.5 h-3.5 w-3.5" />
+              {t("home.surprise")}
+            </Button>
           </div>
         </GlassSurface>
         {mobileField === "transport" ? (
