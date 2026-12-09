@@ -403,8 +403,19 @@ export function calculateGeneratedPlanCost(
     if (!curr?.applicable) continue;
     const dayNumber = step.day ?? 1;
     const best = localByDay.get(dayNumber);
-    if (!best || !curr.satisfied || (best.satisfied && curr.max > best.max)) {
+    if (!best || !curr.satisfied) {
       localByDay.set(dayNumber, curr);
+    } else if (best.satisfied) {
+      const estimated =
+        best.source === "estimated" || curr.source === "estimated";
+      const upper = curr.max > best.max ? curr : best;
+      localByDay.set(dayNumber, {
+        ...upper,
+        min: Math.max(best.min, curr.min),
+        ...(estimated
+          ? { source: "estimated", semanticState: "estimated" }
+          : {}),
+      });
     }
   }
   const localLegMode: "car" | "train" | null =

@@ -51,6 +51,7 @@ import {
   Sparkles,
 } from "lucide-react";
 
+import { getCityArea } from "@/shared/data/cityAreas";
 import { getCollections } from "@/shared/data/collections";
 import { getCollectionContent } from "@/shared/utils/collections";
 import type { BudgetFilter } from "@/shared/types/planner";
@@ -140,8 +141,8 @@ export default function DestinationFilters({
   setSelectedCollections,
   selectedCities: _selectedCities,
   setSelectedCities: _setSelectedCities,
-  selectedAreas: _selectedAreas,
-  setSelectedAreas: _setSelectedAreas,
+  selectedAreas,
+  setSelectedAreas,
   indoorMin,
   setIndoorMin,
   season,
@@ -378,6 +379,15 @@ export default function DestinationFilters({
         setSelectedPrefectures((prev) => prev.filter((x) => x !== p)),
     }),
   );
+  selectedAreas.forEach((areaId) => {
+    const area = getCityArea(areaId);
+    activeChips.push({
+      id: `area-${areaId}`,
+      label: area?.name[isJa ? "ja" : "en"] ?? areaId,
+      onRemove: () =>
+        setSelectedAreas(selectedAreas.filter((id) => id !== areaId)),
+    });
+  });
   selectedCollections.forEach((c) => {
     const colObj = availableCollections.find((x) => x.id === c);
     activeChips.push({
@@ -871,7 +881,7 @@ export default function DestinationFilters({
           {activeChips.map((chip) => (
             <span
               key={chip.id}
-              className="hidden max-w-full items-center gap-1.5 whitespace-normal break-words rounded-lg border border-emerald-200 bg-emerald-50 px-2.5 py-1 text-xs font-bold text-emerald-700 shadow-2xs dark:border-emerald-800 dark:bg-emerald-950/50 dark:text-emerald-300 sm:inline-flex"
+              className={`${chip.id.startsWith("area-") ? "inline-flex" : "hidden sm:inline-flex"} max-w-full items-center gap-1.5 whitespace-normal break-words rounded-lg border border-emerald-200 bg-emerald-50 px-2.5 py-1 text-xs font-bold text-emerald-700 shadow-2xs dark:border-emerald-800 dark:bg-emerald-950/50 dark:text-emerald-300`}
             >
               <span>{chip.label}</span>
               <button

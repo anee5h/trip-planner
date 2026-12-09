@@ -88,6 +88,35 @@ describe("GeneratedPlanCostService", () => {
     expect(twoDays.localTransit.max).toBe(dayOne.localTransit.max * 2);
   });
 
+  it("does not let a broader same-day allowance erase a verified fare floor", () => {
+    const plan = makeTwoDayPlan(BASE_DEST);
+    const [first, second] = plan.steps;
+    const requiredAccess = {
+      ...BASE_DEST,
+      id: "required-access",
+      localTransport: {
+        kind: "verified_required_access",
+        access: "rail",
+        fare: [1060, 1060],
+        fareBasis: "one_way",
+        coverage: "all_required_access",
+        sourceUrls: ["https://example.com/rail"],
+        checkedAt: "2026-01-01",
+        basis: "Rail to the destination entrance.",
+      },
+    } satisfies Destination;
+    const cost = calculateGeneratedPlanCost({
+      ...plan,
+      routeLegs: [],
+      steps: [first, { ...second, day: 1, destination: requiredAccess }],
+    });
+    expect(cost.localTransit).toMatchObject({
+      min: 2120,
+      max: 3000,
+      source: "estimated",
+    });
+  });
+
   it("preserves distinct admission and transport estimate assumptions", () => {
     const existingAssumption = {
       type: "estimated_cost" as const,
