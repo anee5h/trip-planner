@@ -1,16 +1,16 @@
 import {
   apiJson,
   enforceJsonPostGuards,
-  isRateLimited,
-  rateLimitResponse,
   readBoundedText,
+  versionedApi,
+  withApiQuota,
 } from "../_request-guards.js";
 
 const UUID = /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i;
 const DESTINATION = /^[a-z0-9][a-z0-9-]{0,119}$/;
 const COOKIE = "__Secure-meguruto-ballot";
 
-export async function onRequestPost({ request, env }) {
+export const onRequestPost = versionedApi(async ({ request, env }) => {
   const rejected = enforceJsonPostGuards(request);
   if (rejected) return rejected;
   const body = await readBoundedText(request, 1024);
@@ -34,15 +34,17 @@ export async function onRequestPost({ request, env }) {
   )
     return apiJson({}, 400);
 
-  if (
-    isRateLimited(request, {
-      scope: create ? "shortlist-create" : "shortlist-ballot",
-      limit: create ? 10 : 45,
-      windowMs: 60000,
-    })
-  )
-    return rateLimitResponse(60);
+  const policy = {
+    scope: create ? "shortlist-create" : "shortlist-ballot",
+    limit: create ? 10 : 45,
+    windowMs: 60000,
+  };
+  return withApiQuota(request, policy, () =>
+    handlePoll(request, env, input, create),
+  );
+});
 
+async function handlePoll(request, env, input, create) {
   const { SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, SUPABASE_PUBLISHABLE_KEY } =
     env;
   if (

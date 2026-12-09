@@ -556,6 +556,29 @@ try {
       );
     }
 
+    for (const docsPath of ["/docs", "/ja/docs"]) {
+      for (const accept of ["text/html", "text/markdown"]) {
+        const res = await fetch(`${BASE}${docsPath}`, {
+          headers: { Accept: accept },
+        });
+        const body = await res.text();
+        assert(
+          res.status === 200 &&
+            res.headers.get("content-type")?.startsWith(accept) &&
+            body.includes("Meguruto-API-Version: 1") &&
+            body.includes("RateLimit-Policy") &&
+            body.includes("/openapi.json"),
+          `GET ${docsPath} -> ${accept} API policy and spec link`,
+        );
+      }
+    }
+    assert(
+      htmlBody.includes('href="/docs"') &&
+        htmlBody.includes('href="https://github.com/anee5h"') &&
+        llmsBody.includes("https://meguruto.app/docs"),
+      "Homepage and llms.txt link the official docs and homepage links the maintainer",
+    );
+
     for (const spaPath of ["/destinations", "/ja/collections"]) {
       const res = await fetch(`${BASE}${spaPath}`, {
         headers: { Accept: "text/html" },
@@ -809,6 +832,52 @@ try {
       badRes.status === 400,
       `runtime POST /api/car-route invalid payload -> 400 (got ${badRes.status})`,
     );
+  }
+
+  for (const [endpoint, body, policy] of [
+    ["car-route", {}, '"car-route";q=120;w=600'],
+    ["odpt", {}, '"odpt";q=60;w=600'],
+    ["feedback", {}, '"feedback";q=3;w=600'],
+    ["shortlist-poll", { action: "create" }, '"shortlist-create";q=10;w=60'],
+  ]) {
+    const post = (version) =>
+      fetch(`${BASE}/api/${endpoint}`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "Meguruto-API-Version": version,
+        },
+        body: JSON.stringify(body),
+      });
+    const unsupported = await post("2");
+    assert(
+      unsupported.status === 400 &&
+        (await unsupported.json()).error === "unsupported_api_version" &&
+        !unsupported.headers.has("RateLimit"),
+      `POST /api/${endpoint} -> rejects unsupported API versions before quota consumption`,
+    );
+    const pinned = await post("1");
+    assert(
+      pinned.status === 400 &&
+        pinned.headers.get("Meguruto-API-Version") === "1" &&
+        pinned.headers.get("RateLimit-Policy") === policy &&
+        /;a=\d+;w=\d+$/.test(pinned.headers.get("RateLimit") ?? ""),
+      `POST /api/${endpoint} -> v1 validation error with quota headers`,
+    );
+    if (endpoint === "feedback") {
+      await (await post("1")).body?.cancel();
+      await (await post("1")).body?.cancel();
+      const throttled = await post("1");
+      const retryAfter = throttled.headers.get("Retry-After");
+      assert(
+        throttled.status === 429 &&
+          /^\d+$/.test(retryAfter ?? "") &&
+          Number(retryAfter) > 0 &&
+          throttled.headers.get("RateLimit") ===
+            `"feedback";a=0;w=${retryAfter}`,
+        "POST /api/feedback -> 429 with matching Retry-After and quota window",
+      );
+    }
   }
 
   // KAI-64: the PWA endpoints must be served as REAL static resources
