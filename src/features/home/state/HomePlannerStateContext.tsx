@@ -270,9 +270,8 @@ export function HomePlannerStateProvider({
   const applyQuickStart = useCallback(
     (intent: "train" | "weekend" | "drive" | "budget") => {
       const next: PlannerControlsState = {
-        ...appliedState,
-        vibe: "any",
-        customBudgetCap: undefined,
+        ...createDefaultPlannerControls(),
+        publicModes: [...DEFAULT_PUBLIC_MODES],
         ...(intent === "train"
           ? {
               tripDuration: "halfDay" as const,
@@ -302,7 +301,7 @@ export function HomePlannerStateProvider({
         ),
       );
     },
-    [appliedState, onTransportPreferencesPersist],
+    [onTransportPreferencesPersist],
   );
 
   const setVibe = useCallback((vibe: string) => {
