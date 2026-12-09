@@ -11,6 +11,7 @@ import {
   TramFront,
   JapaneseYen,
   CheckCircle2,
+  MapPin,
 } from "lucide-react";
 import type { Destination } from "@/shared/types/destination";
 import { BucketListButton } from "@/shared/components/ui/BucketListButton";
@@ -62,6 +63,7 @@ interface HomeMatchCardProps {
   destination: Destination;
   rank: number;
   showRank?: boolean;
+  featured?: boolean;
   partySize?: number;
   carMode?: string;
   publicModes?: string[];
@@ -99,6 +101,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
   destination,
   rank,
   showRank = true,
+  featured = false,
   partySize = 2,
   carMode = "none",
   publicModes = ALL_PUBLIC_MODES,
@@ -362,9 +365,11 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
         ...(effectiveVibe !== undefined ? { vibe: effectiveVibe } : {}),
         ...(budget !== undefined ? { budget } : {}),
       }}
-      className="group relative flex h-full flex-1 cursor-pointer flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-md transition-all duration-300 hover:shadow-xl dark:border-slate-800 dark:bg-slate-900"
+      className={`group relative flex h-full flex-1 cursor-pointer flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition-shadow hover:shadow-lg dark:border-slate-800 dark:bg-slate-900 ${featured ? "md:flex-row" : ""}`}
     >
-      <div className="relative aspect-[16/10] w-full shrink-0 overflow-hidden bg-slate-100 dark:bg-slate-800 sm:h-40 sm:aspect-auto">
+      <div
+        className={`relative aspect-[16/10] w-full shrink-0 overflow-hidden bg-slate-100 dark:bg-slate-800 ${featured ? "md:aspect-auto md:h-[320px] md:w-[45%]" : "sm:h-48 sm:aspect-auto"}`}
+      >
         <LazyImage
           src={destination.heroImage}
           fallbackRegion={destination.region}
@@ -376,7 +381,11 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
           // the 250/330/500 variant, never the multi-megapixel original.
           // deferUntilVisible: rail-aware — don't fetch horizontally
           // off-screen rail cards on cold load.
-          sizes="(min-width: 1024px) 308px, (min-width: 640px) 248px, 190px"
+          sizes={
+            featured
+              ? "(min-width: 1024px) 560px, (min-width: 768px) 45vw, 100vw"
+              : "(min-width: 1024px) 370px, (min-width: 640px) 50vw, 100vw"
+          }
           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
         />
 
@@ -417,9 +426,13 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
         )}
       </div>
 
-      <div className="flex flex-1 flex-col p-3">
+      <div
+        className={`flex flex-1 flex-col ${featured ? "p-5 md:p-8" : "p-4"}`}
+      >
         <div className="flex flex-col min-h-[2.5rem] sm:min-h-[3.25rem]">
-          <h3 className="text-xs sm:text-base font-extrabold text-slate-900 dark:text-white line-clamp-2 leading-tight group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition-colors">
+          <h3
+            className={`${featured ? "text-xl md:text-3xl" : "text-lg"} font-extrabold text-slate-900 dark:text-white line-clamp-2 leading-tight group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition-colors`}
+          >
             {title}
           </h3>
           {subtitle && (
@@ -503,7 +516,8 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
             />
           )}
 
-          <p className="line-clamp-1 text-[11px] font-semibold text-slate-500 dark:text-slate-300 sm:text-xs">
+          <p className="flex items-center gap-1 line-clamp-1 text-xs font-semibold text-slate-500 dark:text-slate-300 sm:text-sm">
+            <MapPin className="size-3.5 shrink-0" aria-hidden="true" />
             {areaAndCategory}
           </p>
 
@@ -623,9 +637,19 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
                   scoredDestination.estimatedCostQuality !== "verified" && (
                     <EvidenceStateBadge state="estimated" />
                   )}
+                {partySize === 2 && (
+                  <span className="text-slate-500 dark:text-slate-300">
+                    {t("home.costForTwo")}
+                  </span>
+                )}
               </>
             )}
           </div>
+          {localized.description?.trim() && (
+            <p className="mt-3 line-clamp-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300 sm:text-sm">
+              {localized.description}
+            </p>
+          )}
         </div>
       </div>
     </Link>
