@@ -212,6 +212,16 @@ describe("DayPlanGeneratorService", () => {
     expect(new Set(stops.map(({ day }) => day))).toEqual(new Set([1, 2, 3]));
     expect(plan.steps.every(({ endTime }) => endTime <= "14:00")).toBe(true);
     expect(plan.totalDurationMinutes).toBeGreaterThan(300);
+
+    const reordered = reorderPlanSteps(plan, 1, 0);
+    expect(reordered.isUnfeasible).toBe(false);
+    const editedStops = reordered.steps.filter(isRealDestinationStop);
+    expect(editedStops.map(({ day }) => day)).toEqual([1, 2, 3]);
+    expect(editedStops[0].destination?.id).toBe(stops[1].destination?.id);
+    expect(reordered.steps.every(({ endTime }) => endTime <= "14:00")).toBe(
+      true,
+    );
+    expect(removeStepFromPlan(plan, stops[1].id).isUnfeasible).toBe(true);
   });
 
   it("keeps valid day assignments when an overnight stop closes on day two", () => {
