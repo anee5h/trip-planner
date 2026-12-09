@@ -7,10 +7,10 @@ import JaLocaleBanner from "../JaLocaleBanner";
 let host: HTMLDivElement;
 let root: Root;
 
-function render(path: string) {
+function render(path: string, basename?: string) {
   act(() => {
     root.render(
-      <MemoryRouter key={path} initialEntries={[path]}>
+      <MemoryRouter key={path} basename={basename} initialEntries={[path]}>
         <JaLocaleBanner />
       </MemoryRouter>,
     );
@@ -31,6 +31,7 @@ afterEach(() => {
   host.remove();
   vi.unstubAllGlobals();
   localStorage.clear();
+  window.history.replaceState({}, "", "/");
 });
 
 describe("JaLocaleBanner", () => {
@@ -54,8 +55,12 @@ describe("JaLocaleBanner", () => {
     expect(render("/").querySelector("aside")).toBeNull();
   });
 
-  it("does not prompt on Japanese, unrelated, or explicitly chosen English routes", () => {
-    expect(render("/ja/destinations").querySelector("aside")).toBeNull();
+  it("does not prompt on basename-stripped Japanese routes", () => {
+    window.history.replaceState({}, "", "/ja/destinations");
+    expect(render("/ja/destinations", "/ja").querySelector("aside")).toBeNull();
+  });
+
+  it("does not prompt on unrelated or explicitly chosen English routes", () => {
     expect(render("/settings").querySelector("aside")).toBeNull();
     localStorage.setItem("meguruto-lang", "en");
     expect(render("/").querySelector("aside")).toBeNull();
@@ -64,5 +69,13 @@ describe("JaLocaleBanner", () => {
   it("does not prompt an English browser", () => {
     vi.stubGlobal("navigator", { language: "en-US" });
     expect(render("/").querySelector("aside")).toBeNull();
+  });
+
+  it("prompts a returning Japanese user on an English URL", () => {
+    vi.stubGlobal("navigator", { language: "en-US" });
+    localStorage.setItem("meguruto-lang", "ja");
+    const node = render("/");
+    expect(node.querySelector("aside")).not.toBeNull();
+    expect(node.querySelector("a")?.getAttribute("href")).toBe("/ja/");
   });
 });

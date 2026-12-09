@@ -3,7 +3,7 @@ import { useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { X } from "lucide-react";
 import { readLanguagePreference, writeLanguagePreference } from "@/i18n";
-import { withLocalePrefix } from "@/shared/utils/localePath";
+import { isJaPath, withLocalePrefix } from "@/shared/utils/localePath";
 
 const DISMISSED_KEY = "meguruto-ja-locale-banner-dismissed";
 
@@ -24,12 +24,14 @@ export default function JaLocaleBanner() {
     path === "/" ||
     path === "/destinations" ||
     path.startsWith("/destinations/");
+  const preference = readLanguagePreference();
 
   if (
     dismissed ||
     !eligiblePath ||
-    !navigator.language.toLowerCase().startsWith("ja") ||
-    readLanguagePreference() !== null
+    isJaPath(window.location.pathname) ||
+    preference === "en" ||
+    (preference !== "ja" && !navigator.language.toLowerCase().startsWith("ja"))
   ) {
     return null;
   }
