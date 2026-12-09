@@ -195,19 +195,17 @@ test.describe("KAI-101 localized share URLs", () => {
     await expect(page.locator("html")).toHaveAttribute("lang", "en");
   });
 
-  test("a stored Japanese preference redirects unprefixed URLs to /ja even for an English browser", async ({
+  test("an explicit English URL stays English despite a stored Japanese preference", async ({
     page,
   }) => {
-    // Simulates a returning user who chose Japanese (stored preference) and
-    // lands on a canonical English URL: the UI must not stay Japanese at an
-    // unprefixed URL whose crawler metadata is English.
+    // Shared URLs stay in the locale encoded by their path.
     await page.addInitScript(() => localStorage.setItem("meguruto-lang", "ja"));
     await mockForecast(page);
     await page.goto("/destinations/tokyo-station-chiyoda");
 
-    await expect(page).toHaveURL(/\/ja\/destinations\/tokyo-station-chiyoda/);
+    await expect(page).toHaveURL(/\/destinations\/tokyo-station-chiyoda$/);
     await expect(page.getByRole("heading", { level: 1 })).toContainText(
-      "東京駅",
+      "Tokyo Station",
     );
   });
 

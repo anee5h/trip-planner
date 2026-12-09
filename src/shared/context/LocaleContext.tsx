@@ -23,7 +23,7 @@ function localeUrl(locale: AppLocale, currentPath: string): string {
 export function LocaleProvider({ children }: { children: React.ReactNode }) {
   const [locale, setLocale] = useState<AppLocale>(() => {
     // URL prefix is the source of truth (share URLs are crawler-visible);
-    // otherwise i18n already resolved preference -> navigator.
+    // English URLs keep English copy, including for Japanese browsers.
     if (
       typeof window !== "undefined" &&
       window.location.pathname.startsWith("/ja")
@@ -43,8 +43,7 @@ export function LocaleProvider({ children }: { children: React.ReactNode }) {
   }, [locale]);
 
   const changeLocale = (nextLocale: AppLocale) => {
-    // Record the explicit choice so the navigator-based redirect in main.tsx
-    // never bounces the user back to /ja after switching to English.
+    // Record the explicit choice so the locale suggestion stays dismissed.
     writeLanguagePreference(nextLocale);
     const currentPath = window.location.pathname;
     const target = localeUrl(nextLocale, currentPath);
