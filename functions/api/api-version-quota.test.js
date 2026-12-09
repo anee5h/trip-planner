@@ -65,6 +65,7 @@ describe("documented API version and quota", () => {
       expect(unsupported.status).toBe(400);
       expect(await unsupported.json()).toMatchObject({
         error: "unsupported_api_version",
+        code: "unsupported_api_version",
       });
       expect(unsupported.headers.get("RateLimit")).toBeNull();
 

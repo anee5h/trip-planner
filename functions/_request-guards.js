@@ -212,6 +212,7 @@ export function versionedApi(handle) {
         {
           ok: false,
           error: "unsupported_api_version",
+          code: "unsupported_api_version",
           message: "The requested Meguruto API version is unsupported.",
           hint: "Send Meguruto-API-Version: 1 or omit the header.",
         },

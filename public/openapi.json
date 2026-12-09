@@ -600,7 +600,7 @@
     "schemas": {
       "Error": {
         "type": "object",
-        "required": ["error", "code", "message"],
+        "description": "Error details vary by endpoint. Legacy shortlist errors may have an empty body object.",
         "properties": {
           "error": {
             "type": "string",
@@ -729,7 +729,12 @@
         "content": {
           "application/json": {
             "schema": {
-              "$ref": "#/components/schemas/Error"
+              "type": "object",
+              "required": ["ok", "error"],
+              "properties": {
+                "ok": { "const": false },
+                "error": { "const": "rate_limited" }
+              }
             }
           }
         },
