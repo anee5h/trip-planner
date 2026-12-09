@@ -196,6 +196,26 @@ describe("DayPlanGeneratorService", () => {
     }
   });
 
+  it("keeps valid day assignments when an overnight stop closes on day two", () => {
+    const catalogue = destinationIndex as Destination[];
+    const primary = catalogue.find(({ id }) => id === "marugame-castle")!;
+    const plan = generateDayPlan(primary, {
+      catalogue,
+      duration: "2d1n",
+      travelDate: "2026-12-15",
+    });
+
+    expect(plan.isUnfeasible).toBe(false);
+    const stops = plan.steps.filter(isRealDestinationStop);
+    expect(new Set(stops.map(({ day }) => day))).toEqual(new Set([1, 2]));
+    expect(
+      stops.some(
+        ({ day, destination }) =>
+          day === 2 && destination?.id === "nakazu-banshoen-marugame",
+      ),
+    ).toBe(false);
+  });
+
   it("fails gracefully with half-day fallback when full day stops are insufficient", () => {
     const unfeasiblePlan = generateDayPlan(mockDestPrimary, {
       planType: "full_day",

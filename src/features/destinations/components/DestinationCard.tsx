@@ -42,7 +42,10 @@ import {
   formatLocalizedJPYRange,
   formatTravellerEstimateRange,
 } from "@/shared/services/budget/BudgetService";
-import type { FerryTemporalContext } from "@/shared/services/transport/types";
+import type {
+  FerryTemporalContext,
+  TransportMode,
+} from "@/shared/services/transport/types";
 import { formatTravelEstimateLabel } from "@/shared/services/transport/formatters";
 import type { TravelDurationEstimate } from "@/shared/services/transport/OriginAwareTransportService";
 import {
@@ -411,30 +414,33 @@ function DestinationCard({
       journeyOriginCoords ?? undefined,
       undefined,
     );
-  const dayTravelEstimate = useMemo(
-    () =>
-      isOvernight || sameOriginAnchor
-        ? undefined
-        : getDayTripTravelDurationEvidence(
-            destination,
-            {
-              homeStationCoords: journeyOriginCoords ?? undefined,
-              originZoneId: journeyOriginZoneId,
-              ferryTemporal,
-            },
-            displayedBudgetMode ? [displayedBudgetMode] : validModes,
-          ).estimate,
-    [
-      isOvernight,
-      sameOriginAnchor,
-      destination,
-      journeyOriginCoords,
-      journeyOriginZoneId,
+  const dayTravelEstimate = useMemo(() => {
+    if (isOvernight || sameOriginAnchor) return undefined;
+    const context = {
+      homeStationCoords: journeyOriginCoords ?? undefined,
+      originZoneId: journeyOriginZoneId,
       ferryTemporal,
-      validModes,
-      displayedBudgetMode,
-    ],
-  );
+    };
+    const pricedTravel = displayedBudgetMode
+      ? getDayTripTravelDurationEvidence(destination, context, [
+          displayedBudgetMode,
+        ]).estimate
+      : undefined;
+    return (
+      pricedTravel ??
+      getDayTripTravelDurationEvidence(destination, context, validModes)
+        .estimate
+    );
+  }, [
+    isOvernight,
+    sameOriginAnchor,
+    destination,
+    journeyOriginCoords,
+    journeyOriginZoneId,
+    ferryTemporal,
+    validModes,
+    displayedBudgetMode,
+  ]);
   const preferredTransport = isOvernight ? undefined : dayTravelEstimate;
   // KAI-260: cards render the bounded traveller range even when the engine
   // used an explicit model/profile fallback. Evidence quality is disclosed
@@ -996,6 +1002,17 @@ function DestinationCard({
                             locale,
                           );
                         })()}
+                        {budgetMode &&
+                        cardEstimate &&
+                        (cardEstimate.scope === "complete" ||
+                          cardEstimate.scope === "partial_total") &&
+                        budgetMode !==
+                          (
+                            preferredTransport ??
+                            overnightSummary?.travelEstimate
+                          )?.mode
+                          ? ` · ${t(`home.transportModes.${budgetMode as TransportMode}`)}`
+                          : ""}
                         {partySize > 1
                           ? locale === "ja"
                             ? `（${partySize}人分）`

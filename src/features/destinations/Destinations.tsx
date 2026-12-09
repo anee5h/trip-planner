@@ -1,3 +1,4 @@
+import { hasKnownFerryConnection } from "@/shared/services/transport/FerryTransportEstimator";
 import { lazy, Suspense, useState, useMemo, useEffect, useRef } from "react";
 import { useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
@@ -1121,18 +1122,26 @@ export default function Destinations() {
           homeStationCoords ?? undefined,
           budgetTier === "any" ? undefined : budgetTier,
           homeStationTransportZoneId,
-          dateOnly ? undefined : ferryTemporal,
+          ferryTemporal,
         );
         if (!dateOnly) {
           if (modes.length === 0) return false;
           if (hasOnlyConservativeTravelEvidence(dest, modes)) return false;
         }
+        const dateModes =
+          dateOnly &&
+          !modes.includes("ferry") &&
+          homeStationCoords &&
+          effectivePublicModes.includes("ferry") &&
+          hasKnownFerryConnection(dest, homeStationCoords)
+            ? [...modes, "ferry"]
+            : modes;
         // Canonical trip-date transport eligibility (same authority as Home).
         if (
           travelDates &&
           !isTripDatesTransportEligible(
             dest,
-            modes,
+            dateModes,
             homeStationCoords ?? undefined,
             travelDates,
           )

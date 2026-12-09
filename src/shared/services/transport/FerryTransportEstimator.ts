@@ -255,6 +255,38 @@ export function isDestinationFerrySeasonallyUnavailable(
   );
 }
 
+function departurePortsForOrigin(homeCoords: { lat: number; lng: number }) {
+  const originZoneId = resolveOriginTransportZone({ coordinates: homeCoords });
+  if (originZoneId === "unknown") return [];
+  return ports.filter(
+    (port) =>
+      port.zoneId === originZoneId &&
+      getDistanceKm(
+        homeCoords.lat,
+        homeCoords.lng,
+        port.coordinates.lat,
+        port.coordinates.lng,
+      ) <= ORIGIN_PORT_CATCHMENT_KM,
+  );
+}
+
+export function hasKnownFerryConnection(
+  dest: Destination,
+  homeCoords: { lat: number; lng: number },
+): boolean {
+  const arrival = findArrivalFerryPort(dest);
+  return (
+    arrival !== null &&
+    departurePortsForOrigin(homeCoords).some((departure) =>
+      services.some(
+        (service) =>
+          service.passengerService &&
+          serviceMatchesDirection(service, departure.id, arrival.id),
+      ),
+    )
+  );
+}
+
 /**
  * True when verified passenger ferry services can cover the WHOLE trip for
  * the given travel dates: the outbound leg must operate on the first date
@@ -270,23 +302,9 @@ export function isFerryTripAvailable(
   travelDates: readonly Date[],
 ): boolean {
   if (!dest.coordinates || travelDates.length === 0) return false;
-  const originZoneId = resolveOriginTransportZone({ coordinates: homeCoords });
-  if (originZoneId === "unknown") return false;
-  const destinationZoneId = resolveDestinationTransportZone(dest);
-  if (destinationZoneId === "unknown") return false;
   const arrivalPort = findArrivalFerryPort(dest);
   if (!arrivalPort) return false;
-
-  const depPorts = ports.filter(
-    (port) =>
-      port.zoneId === originZoneId &&
-      getDistanceKm(
-        homeCoords.lat,
-        homeCoords.lng,
-        port.coordinates.lat,
-        port.coordinates.lng,
-      ) <= ORIGIN_PORT_CATCHMENT_KM,
-  );
+  const depPorts = departurePortsForOrigin(homeCoords);
 
   const outboundDate = travelDates[0];
   const returnDate = travelDates[travelDates.length - 1];
@@ -466,27 +484,9 @@ export function getFerryTransportEstimate(
 ): TransportEstimate | null {
   if (!dest.coordinates || !homeCoords) return null;
 
-  const originZoneId = resolveOriginTransportZone({ coordinates: homeCoords });
-  if (originZoneId === "unknown") return null;
-  const destinationZoneId = resolveDestinationTransportZone(dest);
-  if (destinationZoneId === "unknown") return null;
-
   const arrPort = findArrivalFerryPort(dest);
   if (!arrPort) return null;
-
-  // Candidate departure ports: every origin-zone port inside the catchment.
-  // Route existence authorizes the ferry — including same-zone routes such
-  // as Kagoshima → Sakurajima, where both gateways share a zone.
-  const candidateDepPorts = ports.filter(
-    (port) =>
-      port.zoneId === originZoneId &&
-      getDistanceKm(
-        homeCoords.lat,
-        homeCoords.lng,
-        port.coordinates.lat,
-        port.coordinates.lng,
-      ) <= ORIGIN_PORT_CATCHMENT_KM,
-  );
+  const candidateDepPorts = departurePortsForOrigin(homeCoords);
 
   let best: TransportEstimate | null = null;
   for (const depPort of candidateDepPorts) {

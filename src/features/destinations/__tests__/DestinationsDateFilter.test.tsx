@@ -87,6 +87,8 @@ let host: HTMLDivElement | undefined;
 
 beforeEach(() => {
   weatherMock.forecastMap = undefined;
+  tripStoreMock.homeStationCoords = { lat: 35.6812, lng: 139.7671 };
+  tripStoreMock.homeStationTransportZoneId = "zone-1";
 });
 
 afterEach(() => {
@@ -165,6 +167,45 @@ describe("Destinations date filter", () => {
     // Real i18n resources render the date-level seasonal label.
     expect(container.textContent).toContain("Typical conditions for June");
   }, 20000);
+
+  it.each([
+    ["2030-08-15", true],
+    ["2030-12-30", false],
+  ])(
+    "uses ferry service availability when only %s is selected",
+    async (selectedDate, open) => {
+      tripStoreMock.homeStationCoords = { lat: 34.2261, lng: 135.1675 };
+      tripStoreMock.homeStationTransportZoneId = "mainland-honshu";
+      const container = renderDestinations(
+        `/destinations?date=${selectedDate}&q=Tomogashima`,
+      );
+      await act(async () => {
+        await new Promise((resolve) => setTimeout(resolve, 60));
+      });
+
+      expect(
+        Boolean(
+          container.querySelector(
+            'a[href*="/destinations/tomogashima-islands"]',
+          ),
+        ),
+      ).toBe(open);
+    },
+  );
+
+  it("offers a removable area chip on an area link", () => {
+    const container = renderDestinations(
+      "/destinations?city=osaka-city&area=namba-minami",
+    );
+    const chip = container.querySelector<HTMLButtonElement>(
+      'button[title="Remove Namba & Minami"]',
+    );
+    expect(chip).not.toBeNull();
+    act(() => chip!.click());
+    expect(
+      container.querySelector('button[title="Remove Namba & Minami"]'),
+    ).toBeNull();
+  });
 
   it("labels a date inside the forecast window as a forecast", () => {
     weatherMock.forecastMap = new Map([

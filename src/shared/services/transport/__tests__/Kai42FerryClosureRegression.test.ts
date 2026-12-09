@@ -2,6 +2,7 @@ import { describe, expect, it, vi } from "vitest";
 import fs from "node:fs";
 import {
   getFerryTransportEstimate,
+  hasKnownFerryConnection,
   isFerryTripAvailable,
 } from "../FerryTransportEstimator";
 import destinationsIndex from "@/shared/data/destinations-index.json";
@@ -44,6 +45,14 @@ const WAKAYAMA = { lat: 34.2261, lng: 135.1675 };
 
 describe("KAI-42 closed-ferry trip availability (restricted fixture)", () => {
   const dest = byId.get("tomogashima-islands")!;
+
+  it("keeps the known crossing distinct from undated availability", () => {
+    expect(getFerryTransportEstimate(dest, WAKAYAMA)).toBeNull();
+    expect(hasKnownFerryConnection(dest, WAKAYAMA)).toBe(true);
+    expect(hasKnownFerryConnection(dest, { lat: 35.6812, lng: 139.7671 })).toBe(
+      false,
+    );
+  });
 
   it("both outbound and return inside the window: trip available", () => {
     expect(
