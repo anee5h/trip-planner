@@ -23,8 +23,47 @@ import {
   routeDestinationRequest,
 } from "../src/seo/router.js";
 import { SECURITY_HEADERS } from "../src/seo/meta.js";
+import { prefersJson, prefersMarkdown } from "./[[path]].js";
 
 const MANIFEST_PATH = "/data/kai68-public-destinations.json";
+
+function destinationNotFoundJson(id) {
+  return JSON.stringify({
+    ok: false,
+    error: "not_found",
+    code: "not_found",
+    message: `Destination "${id}" was not found in the Meguruto catalogue.`,
+    hint: "Fetch https://meguruto.app/data/kai68-public-destinations.json for all valid destination IDs or see https://meguruto.app/docs.",
+    docs: "https://meguruto.app/docs",
+    openapi: "https://meguruto.app/openapi.json",
+  });
+}
+
+function destinationNotFoundMarkdown(locale, id) {
+  if (locale === "ja") {
+    return [
+      `# 404 — スポットが見つかりません`,
+      ``,
+      `指定されたスポットID \`${id}\` は Meguruto のカタログに見つかりませんでした。`,
+      ``,
+      `- [スポット一覧](https://meguruto.app/ja/destinations)`,
+      `- [AIエージェント向けガイド（llms.txt）](https://meguruto.app/llms.txt)`,
+      `- [サイトマップ](https://meguruto.app/sitemap.xml)`,
+      ``,
+    ].join("\n");
+  }
+  return [
+    `# 404 — Destination Not Found`,
+    ``,
+    `The destination ID \`${id}\` does not exist in the Meguruto catalogue.`,
+    ``,
+    `- [Browse Destinations](https://meguruto.app/destinations)`,
+    `- [Public Destination Manifest (JSON)](https://meguruto.app/data/kai68-public-destinations.json)`,
+    `- [Agent Instructions (llms.txt)](https://meguruto.app/llms.txt)`,
+    `- [XML Sitemap](https://meguruto.app/sitemap.xml)`,
+    ``,
+  ].join("\n");
+}
 
 let manifestCache = null;
 
@@ -47,11 +86,27 @@ export function createDestinationHandler(locale) {
   return async function onRequest(context) {
     const { id } = context.params;
     const requestUrl = context.request.url;
+    const accept = context.request.headers.get("accept");
     if (typeof id !== "string" || !/^[a-z0-9-]{1,128}$/.test(id)) {
       const headers = new Headers(SECURITY_HEADERS);
-      headers.set("Content-Type", "text/html; charset=utf-8");
       headers.set("Cache-Control", "no-store");
       headers.set("X-Robots-Tag", "noindex, follow");
+      headers.set("Vary", "Accept");
+      if (prefersJson(accept)) {
+        headers.set("Content-Type", "application/json; charset=utf-8");
+        return new Response(destinationNotFoundJson(String(id)), {
+          status: 404,
+          headers,
+        });
+      }
+      if (prefersMarkdown(accept)) {
+        headers.set("Content-Type", "text/markdown; charset=utf-8");
+        return new Response(destinationNotFoundMarkdown(locale, String(id)), {
+          status: 404,
+          headers,
+        });
+      }
+      headers.set("Content-Type", "text/html; charset=utf-8");
       return new Response(renderDestinationErrorBody(locale, "notFound"), {
         status: 404,
         headers,
@@ -88,11 +143,32 @@ export function createDestinationHandler(locale) {
     };
 
     if (result.body !== undefined) {
+      if (result.status === 404 && prefersJson(accept)) {
+        return new Response(destinationNotFoundJson(id), {
+          status: 404,
+          headers: {
+            ...baseHeaders,
+            "Content-Type": "application/json; charset=utf-8",
+            Vary: "Accept",
+          },
+        });
+      }
+      if (result.status === 404 && prefersMarkdown(accept)) {
+        return new Response(destinationNotFoundMarkdown(locale, id), {
+          status: 404,
+          headers: {
+            ...baseHeaders,
+            "Content-Type": "text/markdown; charset=utf-8",
+            Vary: "Accept",
+          },
+        });
+      }
       return new Response(result.body, {
         status: result.status,
         headers: {
           ...baseHeaders,
           "Content-Type": "text/html; charset=utf-8",
+          ...(result.status === 404 ? { Vary: "Accept" } : {}),
         },
       });
     }
