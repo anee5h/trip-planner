@@ -47,6 +47,7 @@ jobs:
         env:
           VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
           VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
+          VITE_ENABLE_LINE_LOGIN: "true"
           VITE_EDITORIAL_REVIEW_MODE: ${{ vars.VITE_EDITORIAL_REVIEW_MODE }}
         run: npm run build
 
@@ -79,4 +80,5 @@ jobs:
           GITHUB_SHA: ${{ github.sha }}
           VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
           VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
+          VITE_ENABLE_LINE_LOGIN: "true"
         run: node scripts/check-sourcemap-parity.mjs compare
