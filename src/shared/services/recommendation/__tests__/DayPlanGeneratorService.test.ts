@@ -196,6 +196,24 @@ describe("DayPlanGeneratorService", () => {
     }
   });
 
+  it("uses the half-day window per day on three-day itineraries", () => {
+    const catalogue = destinationIndex as Destination[];
+    const primary = catalogue.find(({ id }) => id === "kyoto-city")!;
+    const plan = generateDayPlan(primary, {
+      catalogue,
+      duration: "3d2n",
+      planType: "half_day",
+      availableMinutes: 300,
+      startTime: "09:00",
+    });
+
+    expect(plan.isUnfeasible).toBe(false);
+    const stops = plan.steps.filter(isRealDestinationStop);
+    expect(new Set(stops.map(({ day }) => day))).toEqual(new Set([1, 2, 3]));
+    expect(plan.steps.every(({ endTime }) => endTime <= "14:00")).toBe(true);
+    expect(plan.totalDurationMinutes).toBeGreaterThan(300);
+  });
+
   it("keeps valid day assignments when an overnight stop closes on day two", () => {
     const catalogue = destinationIndex as Destination[];
     const primary = catalogue.find(({ id }) => id === "marugame-castle")!;
