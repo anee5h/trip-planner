@@ -242,6 +242,11 @@ describe("DayPlanGeneratorService", () => {
           day === 2 && destination?.id === "nakazu-banshoen-marugame",
       ),
     ).toBe(false);
+    const edited = reorderPlanSteps(plan, 1, 0);
+    expect(edited.isUnfeasible).toBe(false);
+    const untouchedDay = plan.steps.filter(({ day }) => day === 2);
+    expect(untouchedDay.some(({ type }) => type === "travel")).toBe(true);
+    expect(edited.steps.filter(({ day }) => day === 2)).toEqual(untouchedDay);
   });
 
   it("fails gracefully with half-day fallback when full day stops are insufficient", () => {
