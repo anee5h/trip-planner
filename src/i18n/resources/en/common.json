@@ -75,15 +75,19 @@
   },
   "docsPage": {
     "title": "Meguruto API & Developer Docs",
-    "intro": "Meguruto exposes public machine-readable files, Markdown content negotiation, and narrow HTTP endpoints for destination discovery, car routing, and trip sharing.",
+    "intro": "Official Meguruto API documentation for Japan day-trip and weekend travel planning. Use the OpenAPI reference to integrate car routing, public transit lookups, shortlist polls, and feedback. Use the public JSON destination catalogue to discover canonical destination pages without an account.",
     "markdownTitle": "Markdown content negotiation",
     "markdownBody": "Send Accept: text/markdown to the homepage (https://meguruto.app/) or core info routes (/ja/, /about, /contact, /privacy, /docs) to receive clean text/markdown; charset=utf-8 responses with Vary: Accept. Standard browser requests with Accept: text/html continue receiving prerendered HTML.",
     "discoveryTitle": "Agent & crawler discovery files",
     "discoveryBody": "AI agents and search crawlers can read /llms.txt for structured when-to-use guidance, /sitemap.xml for the full list of canonical destination and hub URLs, /robots.txt for crawl permissions, and /data/kai68-public-destinations.json for the JSON manifest of all canonical destination slugs and quality statuses.",
     "endpointsTitle": "Public HTTP API endpoints",
-    "endpointsBody": "Cloudflare Pages Functions power narrow server seams under /api/*: POST /api/car-route (origin-to-destination car route estimation via OpenRouteService, JSON body, rate-limited), GET /api/odpt (scoped transit lookup), POST /api/shortlist-poll and GET /api/shortlist-poll (group shortlist polls), and POST /api/feedback (user feedback submission). All endpoints validate inputs, enforce rate limits, and fail closed when unconfigured.",
+    "endpointsBody": "Send JSON with Content-Type: application/json to POST /api/car-route for driving estimates, POST /api/odpt for public transit evidence, POST /api/shortlist-poll to create, read, or vote on a poll, and POST /api/feedback to submit feedback. Poll creation requires authentication. The OpenAPI reference describes each request body.",
     "sourceTitle": "Open source & architecture",
-    "sourceBody": "Explore the full source code, architecture documentation, recommendation engine design, and transport estimation methodology on GitHub at https://github.com/anee5h/trip-planner (maintained by https://github.com/anee5h)."
+    "sourceBody": "Explore the full source code, architecture documentation, recommendation engine design, and transport estimation methodology on GitHub at https://github.com/anee5h/trip-planner (maintained by https://github.com/anee5h).",
+    "versionTitle": "API versioning and deprecation",
+    "versionBody": "Send Meguruto-API-Version: 1 to pin the current contract for the documented POST endpoints. Requests without the header currently use version 1. Breaking changes will get a new major version. When a version is deprecated, this page will list its replacement and migration guidance, and affected responses will include Deprecation (RFC 9745). When a retirement date is scheduled, responses will include Sunset (RFC 8594). Version 1 has no scheduled retirement.",
+    "quotaTitle": "Rate limits and retries",
+    "quotaBody": "Requests that reach the endpoint quota check receive RateLimit-Policy with the request allowance (q) and window in seconds (w), and RateLimit with available requests (a) and seconds left in the current window (w). Follow Retry-After on HTTP 429. These fields describe per-IP quotas within one Cloudflare isolate. Edge controls and provider budgets may apply independently."
   },
   "analyticsConsent": {
     "title": "Help improve Meguruto",

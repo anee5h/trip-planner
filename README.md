@@ -21,6 +21,7 @@ There are plenty of lists of places to visit, and almost nothing that narrows th
 
 ## Docs
 
+- [Official Meguruto API documentation](https://meguruto.app/docs)
 - [Architecture](docs/architecture.md)
 - [Recommendation engine](docs/recommendation-engine.md)
 - [Transport estimation](docs/transport-estimation.md)

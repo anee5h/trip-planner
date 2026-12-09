@@ -13,9 +13,9 @@
 import {
   apiJson,
   enforceJsonPostGuards,
-  isRateLimited,
-  rateLimitResponse,
   readBoundedText,
+  versionedApi,
+  withApiQuota,
 } from "../_request-guards.js";
 import {
   ORS_DRIVING_CAR_URL,
@@ -102,8 +102,8 @@ export function __resetCarRouteServerState() {
   budgetUsed = 0;
 }
 
-export const onRequest = async (context) => {
-  const { request, env } = context;
+export const onRequest = versionedApi(async (context) => {
+  const { request } = context;
 
   if (request.method !== "POST") {
     return apiJson({ ok: false, error: "method_not_allowed" }, 405);
@@ -112,10 +112,11 @@ export const onRequest = async (context) => {
   const guardFailure = enforceJsonPostGuards(request);
   if (guardFailure) return guardFailure;
 
-  if (isRateLimited(request, CAR_ROUTE_RATE_LIMIT)) {
-    return rateLimitResponse(600);
-  }
+  return withApiQuota(request, CAR_ROUTE_RATE_LIMIT, () => handlePost(context));
+});
 
+async function handlePost(context) {
+  const { request, env } = context;
   const bounded = await readBoundedText(request, MAX_BODY_BYTES);
   if (!bounded.ok) {
     return apiJson(
@@ -221,4 +222,4 @@ export const onRequest = async (context) => {
   inFlight.set(key, work);
 
   return apiJson(await work, 200);
-};
+}

@@ -75,15 +75,19 @@
   },
   "docsPage": {
     "title": "Meguruto API・開発者ドキュメント",
-    "intro": "Meguruto は、スポット探索・ルート推定・共有機能のための公開機械可読ファイル、Markdown コンテンツネゴシエーション、および HTTP API エンドポイントを提供しています。",
+    "intro": "日本の日帰り・週末旅行を計画するための Meguruto API 公式ドキュメントです。OpenAPI 仕様を参照して、車ルート推定、公共交通データの参照、候補投票、フィードバック送信を組み込めます。公開 JSON カタログから、アカウントなしで各スポットの正規ページを確認できます。",
     "markdownTitle": "Markdown コンテンツネゴシエーション",
     "markdownBody": "トップページ（https://meguruto.app/）や主要情報ページ（/ja/、/about、/contact、/privacy、/docs）へ Accept: text/markdown ヘッダー付きでリクエストすると、Vary: Accept 付きの text/markdown; charset=utf-8 レスポンスを返します。通常のブラウザー（Accept: text/html）には事前レンダリング済み HTML を返します。",
     "discoveryTitle": "AIエージェント・クローラー向けファイル",
     "discoveryBody": "AIエージェントや検索クローラー向けに、利用指針を記載した /llms.txt、全公開URL一覧の /sitemap.xml、クロール方針の /robots.txt、全スポットのスラッグとステータス一覧の /data/kai68-public-destinations.json を公開しています。",
     "endpointsTitle": "公開 HTTP API エンドポイント",
-    "endpointsBody": "Cloudflare Pages Functions 上で /api/* エンドポイントを提供しています：POST /api/car-route（OpenRouteService を利用した車ルート推定・JSON・レート制限あり）、GET /api/odpt（公共交通データ参照）、POST/GET /api/shortlist-poll（候補投票）、POST /api/feedback（フィードバック送信）。すべてのエンドポイントで入力検証とレート制限を実施しています。",
+    "endpointsBody": "Content-Type: application/json を付けて JSON を送信してください。POST /api/car-route は車ルート推定、POST /api/odpt は公共交通データの参照、POST /api/shortlist-poll は投票の作成・参照・投票、POST /api/feedback はフィードバック送信に使います。投票の作成には認証が必要です。各リクエストボディの詳細は OpenAPI 仕様を参照してください。",
     "sourceTitle": "オープンソース・設計ドキュメント",
-    "sourceBody": "ソースコード、アーキテクチャ設計、推薦エンジン、移動時間推定の仕様は GitHub（https://github.com/anee5h/trip-planner、開発者：https://github.com/anee5h）で公開しています。"
+    "sourceBody": "ソースコード、アーキテクチャ設計、推薦エンジン、移動時間推定の仕様は GitHub（https://github.com/anee5h/trip-planner、開発者：https://github.com/anee5h）で公開しています。",
+    "versionTitle": "API のバージョン管理と非推奨化",
+    "versionBody": "公開 POST エンドポイントの仕様を固定するには Meguruto-API-Version: 1 を送信してください。ヘッダーを省略した場合は現在バージョン 1 が使われます。互換性のない変更には新しいメジャーバージョンを割り当てます。非推奨化する場合は、このページに移行先と手順を掲載し、対象レスポンスに Deprecation（RFC 9745）を付けます。提供終了日が決まった場合は Sunset（RFC 8594）も付けます。バージョン 1 の提供終了日は未定です。",
+    "quotaTitle": "レート制限と再試行",
+    "quotaBody": "利用枠の判定に達したリクエストには RateLimit-Policy（上限件数 q、期間の秒数 w）と RateLimit（残り件数 a、現在の期間の残り秒数 w）を返します。HTTP 429 の場合は Retry-After に従ってください。これらの値は同じ Cloudflare アイソレート内での IP アドレスごとの利用枠を示します。エッジや外部サービス側で別の制限が適用される場合があります。"
   },
   "analyticsConsent": {
     "title": "Megurutoの改善にご協力ください",
