@@ -433,8 +433,10 @@ export function TripCostBreakdownWidget({
 
   const totalRange: [number, number] | undefined = planCostBreakdown
     ? (planCostBreakdown.totalRange ??
-      // Compatibility fallback for pre-KAI-260 persisted plan results.
-      (planCostBreakdown.completeness === "complete" &&
+      // Partial plans must never synthesize a complete totalRange from visible
+      // subtotals; only legacy pre-KAI-260 complete plans without totalRange
+      // fall back to summing visiblePartyRanges.
+      (planCostBreakdown.completeness === "partial" ||
       planCostBreakdown.hasNumericTotal === false
         ? undefined
         : visiblePartyRanges.reduce<[number, number]>(
@@ -952,7 +954,9 @@ export function TripCostBreakdownWidget({
                       className="h-full bg-teal-500 rounded-full transition-all"
                       style={{
                         width: `${getCategoryWidth(
-                          accommodationAllowanceRange[1],
+                          viewMode === "party"
+                            ? accommodationAllowanceRange[1]
+                            : displayRange(accommodationAllowanceRange)[1],
                         )}%`,
                       }}
                     />

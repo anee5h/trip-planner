@@ -42,7 +42,10 @@ import {
   formatLocalizedJPYRange,
   formatTravellerEstimateRange,
 } from "@/shared/services/budget/BudgetService";
-import type { FerryTemporalContext } from "@/shared/services/transport/types";
+import type {
+  FerryTemporalContext,
+  TransportMode,
+} from "@/shared/services/transport/types";
 import { formatTravelEstimateLabel } from "@/shared/services/transport/formatters";
 import type { TravelDurationEstimate } from "@/shared/services/transport/OriginAwareTransportService";
 import {
@@ -396,7 +399,9 @@ function DestinationCard({
       ferryTemporal,
     ],
   );
-  const displayModes = validModes;
+  const budgetMode = resolvedBudgetEstimate?.mode;
+  const displayedBudgetMode =
+    budgetMode && validModes.includes(budgetMode) ? budgetMode : undefined;
   // KAI-278 same-origin semantics: when the destination shares the canonical
   // origin anchor (Tokyo Station -> Tokyo Station), there is no journey to
   // estimate. Skip the origin-aware engine call entirely so a raw 14-19 min
@@ -409,29 +414,33 @@ function DestinationCard({
       journeyOriginCoords ?? undefined,
       undefined,
     );
-  const dayTravelEstimate = useMemo(
-    () =>
-      isOvernight || sameOriginAnchor
-        ? undefined
-        : getDayTripTravelDurationEvidence(
-            destination,
-            {
-              homeStationCoords: journeyOriginCoords ?? undefined,
-              originZoneId: journeyOriginZoneId,
-              ferryTemporal,
-            },
-            displayModes,
-          ).estimate,
-    [
-      isOvernight,
-      sameOriginAnchor,
-      destination,
-      journeyOriginCoords,
-      journeyOriginZoneId,
+  const dayTravelEstimate = useMemo(() => {
+    if (isOvernight || sameOriginAnchor) return undefined;
+    const context = {
+      homeStationCoords: journeyOriginCoords ?? undefined,
+      originZoneId: journeyOriginZoneId,
       ferryTemporal,
-      displayModes,
-    ],
-  );
+    };
+    const pricedTravel = displayedBudgetMode
+      ? getDayTripTravelDurationEvidence(destination, context, [
+          displayedBudgetMode,
+        ]).estimate
+      : undefined;
+    return (
+      pricedTravel ??
+      getDayTripTravelDurationEvidence(destination, context, validModes)
+        .estimate
+    );
+  }, [
+    isOvernight,
+    sameOriginAnchor,
+    destination,
+    journeyOriginCoords,
+    journeyOriginZoneId,
+    ferryTemporal,
+    validModes,
+    displayedBudgetMode,
+  ]);
   const preferredTransport = isOvernight ? undefined : dayTravelEstimate;
   // KAI-260: cards render the bounded traveller range even when the engine
   // used an explicit model/profile fallback. Evidence quality is disclosed
@@ -532,7 +541,7 @@ function DestinationCard({
               availableTimeHours,
               ferryTemporal,
             },
-            displayModes,
+            validModes,
           )
         : estimateDayTripDuration(
             destination,
@@ -542,7 +551,7 @@ function DestinationCard({
               availableTimeHours,
               ferryTemporal,
             },
-            displayModes,
+            validModes,
           ),
     [
       isOvernight,
@@ -551,7 +560,7 @@ function DestinationCard({
       journeyOriginZoneId,
       availableTimeHours,
       ferryTemporal,
-      displayModes,
+      validModes,
     ],
   );
 
@@ -993,6 +1002,17 @@ function DestinationCard({
                             locale,
                           );
                         })()}
+                        {budgetMode &&
+                        cardEstimate &&
+                        (cardEstimate.scope === "complete" ||
+                          cardEstimate.scope === "partial_total") &&
+                        budgetMode !==
+                          (
+                            preferredTransport ??
+                            overnightSummary?.travelEstimate
+                          )?.mode
+                          ? ` · ${t(`home.transportModes.${budgetMode as TransportMode}`)}`
+                          : ""}
                         {partySize > 1
                           ? locale === "ja"
                             ? `（${partySize}人分）`

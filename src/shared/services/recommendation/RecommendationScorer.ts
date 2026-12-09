@@ -1,3 +1,4 @@
+import { matchesThemeParkInterest } from "./RecommendationFilters";
 import {
   getEligibleOriginModes,
   resolveDestinationTransportZone,
@@ -236,7 +237,11 @@ function getValidModesUncached(
           homeCoords &&
           getOriginAwareTransportEstimate(
             dest,
-            { homeStationCoords: homeCoords, ferryTemporal },
+            {
+              homeStationCoords: homeCoords,
+              originZoneId: effectiveOriginZoneId,
+              ferryTemporal,
+            },
             [checkMode],
           ),
         );
@@ -245,7 +250,11 @@ function getValidModesUncached(
         homeCoords &&
         getOriginAwareTransportEstimate(
           dest,
-          { homeStationCoords: homeCoords, ferryTemporal },
+          {
+            homeStationCoords: homeCoords,
+            originZoneId: effectiveOriginZoneId,
+            ferryTemporal,
+          },
           [checkMode],
         ),
       );
@@ -380,12 +389,10 @@ export function calculateScore(
     !isOvernightDuration(context.tripDuration);
   const personalizedDayTrip =
     explicitDayDuration && hasPersonalizedOrigin(context);
-  let bestMode: string | undefined = personalizedDayTrip
-    ? undefined
-    : validModesForDest[0];
-  let bestModeScore = 0;
+  let bestMode: string | undefined = undefined;
+  let bestModeScore = Number.NEGATIVE_INFINITY;
   let bestModeBudget: number | undefined;
-  let bestModeTotal = personalizedDayTrip ? Number.NEGATIVE_INFINITY : 0;
+  let bestModeTotal = Number.NEGATIVE_INFINITY;
   let dayTripTravelEfficiency: DayTripTravelEfficiency | undefined;
   const modeScoreBreakdown: Record<string, ModeScoreBreakdown> = {};
 
@@ -432,6 +439,7 @@ export function calculateScore(
         dest,
         {
           homeStationCoords: context.homeStationCoords ?? undefined,
+          originZoneId: context.originZoneId ?? undefined,
           ferryTemporal: context.ferryTemporal,
         },
         ["train"],
@@ -550,9 +558,15 @@ export function calculateScore(
       );
       break;
     case "themepark":
-      if (cats.includes("Theme Park")) {
+    case "themeParks":
+      if (matchesThemeParkInterest(dest)) {
         score += SCORING_WEIGHTS.TRIP_TYPE_THEMEPARK_MATCH;
       } else score -= SCORING_WEIGHTS.TRIP_TYPE_THEMEPARK_PENALTY;
+      break;
+    case "photography":
+      score += ratingScore(
+        (ratings.photography - 5) * SCORING_WEIGHTS.TRIP_TYPE_FOOD_MULTIPLIER,
+      );
       break;
   }
 
@@ -593,21 +607,25 @@ export function calculateScore(
         score -= ratingScore(SCORING_WEIGHTS.ENV_TEMP_PENALTY);
     }
 
-    if (preferred === "rainy" && knownIndoorPercent !== undefined) {
+    if (
+      preferred === "rainy" &&
+      !isRaining &&
+      knownIndoorPercent !== undefined
+    ) {
       score +=
         (knownIndoorPercent / 100) * SCORING_WEIGHTS.ENV_RAIN_INDOOR_MULTIPLIER;
       if (knownIndoorPercent < 30) {
         score -= SCORING_WEIGHTS.ENV_RAIN_POOR_INDOOR_PENALTY;
       }
     }
-    if (preferred === "hot") {
+    if (preferred === "hot" && !isHot) {
       score += ratingScore(
         (ratings.summer - 5) * SCORING_WEIGHTS.ENV_TEMP_MULTIPLIER,
       );
       if (ratings.summer <= 4)
         score -= ratingScore(SCORING_WEIGHTS.ENV_TEMP_PENALTY);
     }
-    if (preferred === "cold") {
+    if (preferred === "cold" && !isCold) {
       score += ratingScore(
         (ratings.winter - 5) * SCORING_WEIGHTS.ENV_TEMP_MULTIPLIER,
       );
@@ -642,7 +660,12 @@ export function calculateScore(
       context.userProfile,
       context.personalizationSettings,
     );
-    score = Math.round(score * pMultiplier);
+    // A boost must never deepen a penalty: shrink negative scores instead.
+    score = Math.round(
+      score >= 0 || pMultiplier <= 0
+        ? score * pMultiplier
+        : score / pMultiplier,
+    );
   }
 
   return {
@@ -652,7 +675,7 @@ export function calculateScore(
       ? { ineligibleReason: "NO_VALID_TRANSPORT" as const }
       : {}),
     bestMode,
-    bestModeScore,
+    bestModeScore: bestMode ? bestModeScore : 0,
     bestModeBudget,
     dayTripTravelEfficiency,
     modeScoreBreakdown,

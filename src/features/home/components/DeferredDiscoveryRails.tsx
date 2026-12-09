@@ -141,7 +141,12 @@ export function createHomeDiscoveryRailStages(
         {
           key: "nearby",
           getCandidates: () =>
-            getUnexploredNearbyDestinations(allDestinations, originRailContext),
+            getUnexploredNearbyDestinations(
+              allDestinations.filter(
+                (destination) => destination.recommendationEligible !== false,
+              ),
+              originRailContext,
+            ),
         },
       ];
   let stageIndex = 0;

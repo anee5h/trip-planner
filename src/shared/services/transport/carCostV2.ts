@@ -277,7 +277,7 @@ export function calculatePersonalCarCost(
   };
   const knownCost = sumRanges(inputs.fuel, inputs.parking);
   const assumptionProvenance =
-    options.assumptionProvenance ?? DEFAULT_CAR_ASSUMPTION_PROVENANCE;
+    options.assumptionProvenance ?? DEFAULT_PERSONAL_CAR_ASSUMPTION_PROVENANCE;
   if (!inputs.toll) {
     return {
       cost: {

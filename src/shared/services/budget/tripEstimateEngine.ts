@@ -782,7 +782,10 @@ function originComponent(
         ...(transport.knownCost ? { knownCost: transport.knownCost } : {}),
       };
     }
-    if (transport.evidence.fareScope === "complete") {
+    if (
+      transport.evidence.fareScope === "complete" ||
+      transport.evidence.fareScope === "local_bounded_estimate"
+    ) {
       return component(transport.cost, {
         ...baseEvidence,
         derivation: transport.evidence.derivation,
@@ -804,7 +807,10 @@ function originComponent(
   if (transport.cost.kind === "open_ended") {
     const access = accessFareProfile(dest, mode, partySize, homeCoords);
     const from = transport.cost.from + access[0];
-    const max = Math.max(from * 1.7, from + access[1] - access[0] + 5000);
+    const max = Math.max(
+      from * 1.7,
+      from + access[1] - access[0] + 5000 * Math.max(1, partySize),
+    );
     return component(
       { kind: "bounded", min: from, max },
       {
@@ -1144,7 +1150,20 @@ function calculate(context: TripEstimateContext): TripEstimateResult {
     context.visitDate,
     context.admissionSelection,
   );
-  const local = localTransportComponent(context.dest, partySize);
+  const localAccess = context.dest.localTransport;
+  // The bounded local rail model already estimates rail to the destination.
+  // A separate all-required rail access fare would price that leg twice.
+  const localRailCovered =
+    origin.evidence.fareScope === "local_bounded_estimate" &&
+    localAccess?.kind === "verified_required_access" &&
+    localAccess.access === "rail" &&
+    localAccess.coverage === "all_required_access";
+  const local = localRailCovered
+    ? component(
+        { kind: "not_applicable" },
+        { scope: "local_transport", derivation: "computed" },
+      )
+    : localTransportComponent(context.dest, partySize);
   const estimateTier = estimateTierForBudget(context.budgetTier);
   const meals = mealsComponent(
     context.dest,

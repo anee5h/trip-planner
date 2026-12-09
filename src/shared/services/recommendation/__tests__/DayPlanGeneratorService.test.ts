@@ -196,6 +196,66 @@ describe("DayPlanGeneratorService", () => {
     }
   });
 
+  it("uses the half-day window per day on three-day itineraries", () => {
+    const catalogue = destinationIndex as Destination[];
+    const primary = catalogue.find(({ id }) => id === "kyoto-city")!;
+    const plan = generateDayPlan(primary, {
+      catalogue,
+      duration: "3d2n",
+      planType: "half_day",
+      availableMinutes: 300,
+      startTime: "09:00",
+    });
+
+    expect(plan.isUnfeasible).toBe(false);
+    const stops = plan.steps.filter(isRealDestinationStop);
+    expect(new Set(stops.map(({ day }) => day))).toEqual(new Set([1, 2, 3]));
+    expect(plan.steps.every(({ endTime }) => endTime <= "14:00")).toBe(true);
+    expect(plan.totalDurationMinutes).toBeGreaterThan(300);
+
+    const reordered = reorderPlanSteps(plan, 1, 0);
+    expect(reordered.isUnfeasible).toBe(false);
+    const editedStops = reordered.steps.filter(isRealDestinationStop);
+    expect(editedStops.map(({ day }) => day)).toEqual([1, 2, 3]);
+    expect(editedStops[0].destination?.id).toBe(stops[1].destination?.id);
+    expect(reordered.steps.every(({ endTime }) => endTime <= "14:00")).toBe(
+      true,
+    );
+    expect(removeStepFromPlan(plan, stops[1].id).isUnfeasible).toBe(true);
+  });
+
+  it("keeps valid day assignments when an overnight stop closes on day two", () => {
+    const catalogue = destinationIndex as Destination[];
+    const primary = catalogue.find(({ id }) => id === "marugame-castle")!;
+    const plan = generateDayPlan(primary, {
+      catalogue,
+      duration: "2d1n",
+      travelDate: "2026-12-15",
+    });
+
+    expect(plan.isUnfeasible).toBe(false);
+    const stops = plan.steps.filter(isRealDestinationStop);
+    expect(new Set(stops.map(({ day }) => day))).toEqual(new Set([1, 2]));
+    expect(
+      stops.some(
+        ({ day, destination }) =>
+          day === 2 && destination?.id === "nakazu-banshoen-marugame",
+      ),
+    ).toBe(false);
+    const edited = reorderPlanSteps(plan, 1, 0);
+    expect(edited.isUnfeasible).toBe(false);
+    const firstVisitIndex = edited.steps.findIndex(isRealDestinationStop);
+    expect(edited.steps[0].startTime).toBe("09:00");
+    expect(
+      edited.steps
+        .slice(0, firstVisitIndex)
+        .some(({ type }) => type === "travel"),
+    ).toBe(false);
+    const untouchedDay = plan.steps.filter(({ day }) => day === 2);
+    expect(untouchedDay.some(({ type }) => type === "travel")).toBe(true);
+    expect(edited.steps.filter(({ day }) => day === 2)).toEqual(untouchedDay);
+  });
+
   it("fails gracefully with half-day fallback when full day stops are insufficient", () => {
     const unfeasiblePlan = generateDayPlan(mockDestPrimary, {
       planType: "full_day",

@@ -11,7 +11,10 @@ import { CLIENT_INDEX_FIELDS } from "../../catalog/client-index";
 describe("KAI-82 client index parity", () => {
   const full = fullIndex as Array<Record<string, unknown>>;
   const lite = liteIndex as Array<Record<string, unknown>>;
-  const allow = new Set<string>(CLIENT_INDEX_FIELDS as unknown as string[]);
+  const allow = new Set<string>([
+    ...(CLIENT_INDEX_FIELDS as unknown as string[]),
+    "editorialLifecycle",
+  ]);
 
   it("has exactly the same destination ids in the same order", () => {
     expect(lite.map((d) => d.id)).toEqual(full.map((d) => d.id));
@@ -32,6 +35,12 @@ describe("KAI-82 client index parity", () => {
           full[i][field],
         );
       }
+      const fullEditorial = full[i].editorial as
+        { lifecycle?: string } | undefined;
+      expect(
+        lite[i].editorialLifecycle,
+        `${full[i].id}.editorialLifecycle`,
+      ).toEqual(fullEditorial?.lifecycle);
     }
   });
 

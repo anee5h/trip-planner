@@ -120,8 +120,6 @@ export function getFlightRoute(
   return match || null;
 }
 
-const DEFAULT_TOKYO_COORDS = { lat: 35.6812, lng: 139.7671 };
-
 /**
  * True when the route operates on the given date. Without a travel date the
  * route is evaluated conservatively: a seasonal route is treated as
@@ -153,10 +151,11 @@ export function isFlightRouteOperating(
  */
 export function getFlightTransportEstimate(
   dest: Destination,
-  homeCoords: { lat: number; lng: number } = DEFAULT_TOKYO_COORDS,
+  homeCoords?: { lat: number; lng: number },
   travelDate?: Date,
 ): TransportEstimate | null {
-  if (!dest.coordinates) return null;
+  // An unknown origin must never silently become Tokyo (HND/NRT).
+  if (!dest.coordinates || !homeCoords) return null;
 
   const arrAirport = findArrivalAirport(dest);
   if (!arrAirport) {

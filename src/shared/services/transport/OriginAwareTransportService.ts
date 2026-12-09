@@ -776,8 +776,13 @@ function buildEstimateCacheKey(
     context.carRoute?.outbound.retrievedAt ?? "",
     context.carRoute?.outbound.destination?.id ?? "",
     context.carRoute?.outbound.durationMinutes ?? "",
+    context.carRoute?.outbound.confidence ?? "",
+    context.carRoute?.outbound.toll.state ?? "",
     context.carRoute?.returnRoute.provider ?? "",
     context.carRoute?.returnRoute.retrievedAt ?? "",
+    context.carRoute?.returnRoute.durationMinutes ?? "",
+    context.carRoute?.returnRoute.confidence ?? "",
+    context.carRoute?.returnRoute.toll.state ?? "",
     [...modes].sort().join(","),
   ].join("|");
 }

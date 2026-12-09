@@ -572,6 +572,8 @@ export interface Destination {
     ja?: LocalizedPlaceContent;
   };
   editorial?: EditorialRecord;
+  /** Compact projection of `editorial.lifecycle` carried by the lite client index. */
+  editorialLifecycle?: EditorialRecord["lifecycle"];
   kind?: DestinationKind;
   role?: DestinationRole;
   importance?: DestinationImportance;

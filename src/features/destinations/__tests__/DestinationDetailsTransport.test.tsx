@@ -509,7 +509,8 @@ describe("DestinationDetails transport rows", () => {
       '[data-testid="mode-estimate-flight"]',
     )?.textContent;
     expect(weekdayWidgetTotal).toBeTruthy();
-    expect(weekdayModeTotal).toContain(weekdayWidgetTotal);
+    expect(weekdayModeTotal).toContain("/ person, round trip");
+    expect(weekdayModeTotal).not.toContain(weekdayWidgetTotal);
     expect(planningState.travelDate).toBe(weekdayDate);
     expect(planningState.childCount).toBe(1);
 
@@ -534,7 +535,8 @@ describe("DestinationDetails transport rows", () => {
     )?.textContent;
     expect(holidayWidgetTotal).toBeTruthy();
     expect(holidayWidgetTotal).not.toBe(weekdayWidgetTotal);
-    expect(holidayModeTotal).toContain(holidayWidgetTotal);
+    expect(holidayModeTotal).toContain("/ person, round trip");
+    expect(holidayModeTotal).not.toContain(holidayWidgetTotal);
     expect(planningState.travelDate).toBe(holidayDate);
     expect(planningState.childCount).toBe(1);
   });
@@ -1086,7 +1088,7 @@ describe("DestinationDetails transport rows", () => {
 
     const transportCost = Array.from(host.querySelectorAll("*"), (element) =>
       element.textContent?.trim(),
-    ).find((text) => text === "est. ~¥600–2k / person, round trip");
+    ).find((text) => text === "est. ~¥300–1k / person, round trip");
     expect(transportCost).toBeDefined();
   });
 

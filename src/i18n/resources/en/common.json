@@ -347,6 +347,10 @@
         "title": "Theme Park Fun",
         "description": "Exciting attractions and theme park rides"
       },
+      "interestPhotography": {
+        "title": "Photogenic Views",
+        "description": "Standout scenery and memorable photo spots"
+      },
       "weatherRainFriendly": {
         "title": "Rain Friendly",
         "description": "{{indoor}}% indoor space, perfect for rain"

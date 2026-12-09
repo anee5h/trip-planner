@@ -155,7 +155,9 @@ export function toCanonicalPlace(destination: Destination): CanonicalPlace {
             reviewedBy: "Meguruto editorial",
             changeSummary: "Phase 1 bilingual hub review",
           }
-        : { lifecycle: "legacy", sources: [] }),
+        : destination.editorialLifecycle
+          ? { lifecycle: destination.editorialLifecycle, sources: [] }
+          : { lifecycle: "legacy", sources: [] }),
   };
 }
 

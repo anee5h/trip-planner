@@ -41,8 +41,10 @@ export const CLIENT_INDEX_FIELDS = [
   "officialWebsiteRequirement",
   "status",
   "season",
+  "seasonMetadata",
   "bestMonths",
   "bestSeason",
+  "bestSeasons",
   "weatherDependence",
 
   "totalTripHours",
@@ -58,6 +60,8 @@ export const CLIENT_INDEX_FIELDS = [
   "transportZoneId",
   "localAccessModes",
   "localAccessUnestimated",
+  "admission",
+  "localTransport",
   "walkingIntensity",
   "comfort",
   "businessHours",
@@ -82,15 +86,8 @@ const DROPPED_FIELDS: ReadonlySet<string> = new Set([
   "budgetMax",
   "budgetMetadata",
   "budgetBreakdown",
-  // KAI-219B: scoped cost facts are detail/audit fields — the client lite
-  // index does NOT need them; detail surfaces hydrate from the per-
-  // destination JSON files (which carry the facts), and the engine reads
-  // the full index.
-  "admission",
-  "localTransport",
   "ratingsSchemaVersion",
   "imageMetadata",
-  "seasonMetadata",
   "durationMetadata",
   "walkingMetadata",
   "walkingSunMin",
@@ -111,7 +108,6 @@ const DROPPED_FIELDS: ReadonlySet<string> = new Set([
   "highlightsJa",
   "nearestStation",
   "rating",
-  "bestSeasons",
   "transportMetadata",
   // Wikipedia identity is consumed by on-demand destination detail records,
   // not the lite index used by list/search surfaces.
@@ -139,6 +135,9 @@ export function toClientRecord(destination: Destination): ClientDestination {
   for (const field of CLIENT_INDEX_FIELDS) {
     const value = (destination as Record<string, unknown>)[field];
     if (value !== undefined) record[field] = value;
+  }
+  if (destination.editorial?.lifecycle !== undefined) {
+    record.editorialLifecycle = destination.editorial.lifecycle;
   }
   return record as ClientDestination;
 }

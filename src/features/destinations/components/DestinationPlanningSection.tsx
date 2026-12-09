@@ -317,18 +317,41 @@ export function DestinationPlanningSection({
   const catalogueReady =
     catalogueRequested && !catalogueLoading && !catalogueError;
 
-  const { halfDay, fullDay } = useMemo(() => {
+  const { halfDay, fullDay, requiresWiderArea } = useMemo(() => {
     if (!catalogueReady) {
       return {
         halfDay: { eligible: false, pending: true },
         fullDay: { eligible: false, pending: true },
+        requiresWiderArea: false,
       };
     }
+    const halfDay = getPlanEligibility(destination, {
+      planType: "half_day",
+      duration,
+    });
+    const fullDay = getPlanEligibility(destination, {
+      planType: "full_day",
+      duration,
+    });
+    if (halfDay.eligible || fullDay.eligible) {
+      return { halfDay, fullDay, requiresWiderArea: false };
+    }
+    const widerHalfDay = getPlanEligibility(destination, {
+      planType: "half_day",
+      duration,
+      catchmentScope: "wider",
+    });
+    const widerFullDay = getPlanEligibility(destination, {
+      planType: "full_day",
+      duration,
+      catchmentScope: "wider",
+    });
     return {
-      halfDay: getPlanEligibility(destination, { planType: "half_day" }),
-      fullDay: getPlanEligibility(destination, { planType: "full_day" }),
+      halfDay: widerHalfDay,
+      fullDay: widerFullDay,
+      requiresWiderArea: widerHalfDay.eligible || widerFullDay.eligible,
     };
-  }, [destination, catalogueReady]);
+  }, [destination, duration, catalogueReady]);
 
   // Distinguish pending eligibility from confirmed ineligibility so loading the
   // catalogue never flips fullDayDisabled or closes an open Customize form.
@@ -629,6 +652,7 @@ export function DestinationPlanningSection({
         partySize={activePartySize}
         onPartySizeChange={handlePartySizeChange}
         eligible={eligible}
+        requiresWiderArea={requiresWiderArea}
         catalogueReady={catalogueReady}
         onRequestCatalogue={() => setCatalogueRequested(true)}
         catalogueLoading={catalogueLoading}

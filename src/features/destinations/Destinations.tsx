@@ -1,3 +1,4 @@
+import { hasKnownFerryConnection } from "@/shared/services/transport/FerryTransportEstimator";
 import { lazy, Suspense, useState, useMemo, useEffect, useRef } from "react";
 import { useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
@@ -119,6 +120,7 @@ import {
   isFamilyFriendly,
   isSoloFriendly,
   isAccessible,
+  matchesThemeParkInterest,
 } from "@/shared/services/recommendation/RecommendationFilters";
 
 import { PageHeader } from "@/shared/components/ui/PageHeader";
@@ -583,6 +585,15 @@ export default function Destinations() {
       );
     }
 
+    // 0.7. Filter by Area
+    if (selectedAreas.length > 0) {
+      result = result.filter(
+        (dest) =>
+          selectedAreas.includes(dest.id) ||
+          (dest.areaId !== undefined && selectedAreas.includes(dest.areaId)),
+      );
+    }
+
     if (indoorMin > 0) {
       result = result.filter((dest) => (dest.indoorPercent ?? 0) >= indoorMin);
     }
@@ -721,15 +732,25 @@ export default function Destinations() {
               "landscape",
               "panoramic",
             ]);
+          case "cool":
+            return (
+              matches([
+                "cool",
+                "highland",
+                "mountain",
+                "waterfall",
+                "lake",
+                "forest",
+                "valley",
+                "plateau",
+                "gorge",
+                "summer",
+              ]) ||
+              (dest.ratings?.summer !== undefined && dest.ratings.summer >= 7.5)
+            );
           case "themeParks":
-            return matches([
-              "theme",
-              "amusement",
-              "entertainment",
-              "aquarium",
-              "zoo",
-              "park",
-            ]);
+          case "themepark":
+            return matchesThemeParkInterest(dest);
           default:
             return true;
         }
@@ -937,7 +958,11 @@ export default function Destinations() {
               let travelDelta = weekendTravelScoreDelta(fit);
               const isLongJourney =
                 minutes > WEEKEND_TRAVEL_POLICY.STRONG_MAX_MINUTES;
-              if (isLongJourney && getTripDays(tripDuration) >= 3) {
+              if (
+                isLongJourney &&
+                getTripDays(tripDuration) >= 3 &&
+                travelDelta < 0
+              ) {
                 travelDelta *= EXPLORE_OVERNIGHT_3D2N_TRAVEL_SOFTEN;
               }
               delta += travelDelta;
@@ -1061,7 +1086,8 @@ export default function Destinations() {
       }
     } else if (
       tripDuration !== "any" ||
-      hasRestrictedTransportSelection(carMode, publicModes)
+      hasRestrictedTransportSelection(carMode, publicModes) ||
+      Boolean(travelDates)
     ) {
       const hasOrigin = hasPersonalizedOrigin(catalogContext);
       // KAI-63 D4: duration filtering applies ONLY under an explicit
@@ -1072,6 +1098,9 @@ export default function Destinations() {
       // unavailable"). The 14 h day-trip envelope belongs exclusively to the
       // the selected duration.
       const durationConstrained = tripDuration !== "any";
+      const dateOnly =
+        !durationConstrained &&
+        !hasRestrictedTransportSelection(carMode, publicModes);
       result = result.filter((dest) => {
         // Keep no-origin browsing neutral, while using the same personalized
         // day-trip duration contract as Home when an origin is selected.
@@ -1095,14 +1124,24 @@ export default function Destinations() {
           homeStationTransportZoneId,
           ferryTemporal,
         );
-        if (modes.length === 0) return false;
-        if (hasOnlyConservativeTravelEvidence(dest, modes)) return false;
+        if (!dateOnly) {
+          if (modes.length === 0) return false;
+          if (hasOnlyConservativeTravelEvidence(dest, modes)) return false;
+        }
+        const dateModes =
+          dateOnly &&
+          !modes.includes("ferry") &&
+          homeStationCoords &&
+          effectivePublicModes.includes("ferry") &&
+          hasKnownFerryConnection(dest, homeStationCoords)
+            ? [...modes, "ferry"]
+            : modes;
         // Canonical trip-date transport eligibility (same authority as Home).
         if (
           travelDates &&
           !isTripDatesTransportEligible(
             dest,
-            modes,
+            dateModes,
             homeStationCoords ?? undefined,
             travelDates,
           )

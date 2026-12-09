@@ -8,6 +8,7 @@ import { getDistance } from "@/shared/utils/distance";
 import type { RecommendationContext } from "./RecommendationContext";
 import {
   calculateRecommendationBudgetEvidence,
+  resolveRecommendationVisitInputs,
   type RecommendationBudgetEvidence,
 } from "./RecommendationBudgetEvidence";
 import {
@@ -456,6 +457,7 @@ export function runRecommendationPipeline(
             dest: candidate,
             mode: cardTransportMode,
             partySize: context.partySize,
+            ...resolveRecommendationVisitInputs(context, tripDuration),
             homeCoords: context.homeStationCoords || undefined,
             includeOriginTravel: Boolean(context.homeStationCoords),
             duration: tripDuration,

@@ -1,3 +1,4 @@
+import { matchesThemeParkInterest } from "./RecommendationFilters";
 import type { Destination } from "@/shared/types/destination";
 import {
   resolveRecommendationWeather,
@@ -56,6 +57,7 @@ const DAY_TRIP_DISPLAY_PRIORITY: readonly (readonly RecommendationReasonCode[])[
       "interestSea",
       "interestCool",
       "interestThemepark",
+      "interestPhotography",
     ],
     // Transport and budget are useful supporting context.
     [
@@ -443,7 +445,8 @@ export function createRecommendationMatch(
       }
       break;
     case "themepark":
-      if (cats.includes("Theme Park")) {
+    case "themeParks":
+      if (matchesThemeParkInterest(dest)) {
         matchedPreferences.push("themepark");
         reasons.push({
           type: "Interest",
@@ -453,6 +456,17 @@ export function createRecommendationMatch(
         });
       } else {
         unmatchedPreferences.push("themepark");
+      }
+      break;
+    case "photography":
+      if (ratingsTrusted && ratings.photography >= 8.5) {
+        matchedPreferences.push("photography");
+        reasons.push({
+          type: "Interest",
+          code: "interestPhotography",
+          title: "Photogenic Views",
+          description: "Standout scenery and memorable photo spots",
+        });
       }
       break;
   }

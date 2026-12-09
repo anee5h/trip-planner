@@ -20,11 +20,11 @@ describe("getTransportDisplayCost", () => {
 
     expect(estimate.total).toEqual({
       kind: "bounded",
-      min: 37200,
-      max: 76800,
+      min: 36000,
+      max: 72800,
     });
     expect(getTransportDisplayCost(estimate, "train", 4)).toEqual({
-      range: [600, 2000],
+      range: [300, 1000],
       unit: "per_person_round_trip",
       completeness: "complete",
     });
@@ -45,6 +45,13 @@ describe("getTransportDisplayCost", () => {
 
     expect(getTransportDisplayCost(estimate, "my_car", 4)).toEqual({
       range: [12000, 18000],
+      unit: "per_car_round_trip",
+      completeness: "complete",
+    });
+
+    // Party of 6 requires 2 vehicles (capacity 5), so per-car cost divides by 2
+    expect(getTransportDisplayCost(estimate, "my_car", 6)).toEqual({
+      range: [6000, 9000],
       unit: "per_car_round_trip",
       completeness: "complete",
     });

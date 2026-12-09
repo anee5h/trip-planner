@@ -1,5 +1,7 @@
 import type { Destination } from "@/shared/types/destination";
+import type { BudgetTier } from "@/shared/types/planner";
 import type { TransportZoneId } from "@/shared/types/transportTopology";
+import type { TripDuration } from "@/shared/types/tripDuration";
 import type { FerryTemporalContext } from "./types";
 import { calculateTripEstimate } from "@/shared/services/budget/tripEstimateEngine";
 import { getValidModes } from "@/shared/services/recommendation/RecommendationScorer";
@@ -35,6 +37,8 @@ export function getFastestPreferredTransport(
   homeCoords?: { lat: number; lng: number },
   originZoneId?: TransportZoneId,
   ferryTemporal?: FerryTemporalContext,
+  duration: TripDuration = "fullDay",
+  budgetTier?: BudgetTier,
 ): PreferredTransport | null {
   const modes = getValidModes(
     destination,
@@ -47,7 +51,7 @@ export function getFastestPreferredTransport(
   );
   const estimate = getOriginAwareTransportEstimate(
     destination,
-    { homeStationCoords: homeCoords, ferryTemporal },
+    { homeStationCoords: homeCoords, originZoneId, ferryTemporal },
     modes,
   );
   if (!estimate) return null;
@@ -57,7 +61,8 @@ export function getFastestPreferredTransport(
     mode: estimate.mode,
     partySize,
     homeCoords,
-    duration: "fullDay",
+    duration,
+    budgetTier,
     ferryTemporal,
   });
   const estimatedBudgetRange = estimateResult.total

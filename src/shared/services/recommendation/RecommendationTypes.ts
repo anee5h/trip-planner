@@ -36,6 +36,7 @@ export type RecommendationReasonCode =
   | "interestSea"
   | "interestCool"
   | "interestThemepark"
+  | "interestPhotography"
   | "weatherRainFriendly"
   | "weatherCoolRetreat"
   | "weatherWinterComfort"
