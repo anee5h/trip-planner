@@ -63,7 +63,6 @@ import {
 } from "@/shared/services/recommendation/RecommendationScorer";
 import { createRecommendationMatch } from "@/shared/services/recommendation/RecommendationExplainability";
 import { buildRecommendationCandidate } from "@/shared/services/recommendation/RecommendationPipeline";
-import { normalizeWeatherDescription } from "@/shared/services/recommendation/RecommendationContext";
 import {
   findNearbyCombinations,
   type DestinationCombo,
@@ -735,6 +734,16 @@ export default function DestinationDetails() {
     destination?.coordinates?.lng,
   );
 
+  /**
+   * Planned travel date from the planner (via link state). Ferry availability
+   * is evaluated against this — never the system clock.
+   */
+  const ferryTemporal = useMemo(() => {
+    const travelDate = activeTravelDate;
+    if (!travelDate) return undefined;
+    return { travelDate: new Date(`${travelDate}T12:00:00`) };
+  }, [activeTravelDate]);
+
   const matchDetails = useMemo(() => {
     if (!destination) return null;
     const userPrefs = user?.user_metadata?.preferences ?? {};
@@ -749,25 +758,17 @@ export default function DestinationDetails() {
     const publicModes = activePublicModes;
     const activePartySize = partySize;
 
-    const destinationWeather =
-      forecast && forecast.length > 0
-        ? {
-            actual: {
-              condition: normalizeWeatherDescription(
-                getWeatherDescription(forecast[0].weatherCode).text,
-              ),
-              temperatureC: forecast[0].maxTemp,
-            },
-          }
-        : undefined;
-
+    // Match Home & Explore: never inject live origin/weekend forecast into
+    // calculateScore; forward tripDuration and ferryTemporal so match reasons
+    // and budget fit align with the active trip context.
     const context = {
       vibe,
       budget,
+      tripDuration: duration,
       carMode,
       publicModes,
       partySize: activePartySize,
-      destinationWeather,
+      ferryTemporal,
       visitedIds: [],
       homeStationCoords: homeStationCoords || undefined,
       originZoneId: homeStationTransportZoneId,
@@ -780,7 +781,8 @@ export default function DestinationDetails() {
     destination,
     navState,
     user,
-    forecast,
+    duration,
+    ferryTemporal,
     homeStationCoords,
     homeStationTransportZoneId,
     activeBudget,
@@ -788,16 +790,6 @@ export default function DestinationDetails() {
     activePublicModes,
     partySize,
   ]);
-
-  /**
-   * Planned travel date from the planner (via link state). Ferry availability
-   * is evaluated against this — never the system clock.
-   */
-  const ferryTemporal = useMemo(() => {
-    const travelDate = activeTravelDate;
-    if (!travelDate) return undefined;
-    return { travelDate: new Date(`${travelDate}T12:00:00`) };
-  }, [activeTravelDate]);
 
   // KAI-226 intent-triggered ORS: the deterministic estimate renders
   // immediately; this refinement requests the provider only because the

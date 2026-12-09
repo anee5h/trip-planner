@@ -78,6 +78,7 @@ export interface RecommendationContext {
   carMode: string;
   publicModes: string[];
   partySize: number;
+  childCount?: number;
   /**
    * DESTINATION weather context (actual conditions and per-day forecast at
    * the destination). The live forecast fetched for the home origin is

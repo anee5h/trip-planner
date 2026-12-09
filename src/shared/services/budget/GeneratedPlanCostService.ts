@@ -26,6 +26,8 @@ import type {
 } from "@/shared/services/recommendation/DayPlanGeneratorService";
 import { isValidCheckedAtDate } from "@/shared/services/budget/factValidation";
 import type { CarRoundTripRoute } from "@/shared/services/transport/CarRouteProvider";
+import type { BudgetTier } from "@/shared/types/planner";
+import { DEFAULT_CAR_VEHICLE_CAPACITY } from "@/shared/services/transport/carCostOptions";
 import type {
   PersonalCarCostOptions,
   RentalCarCostOptions,
@@ -77,6 +79,7 @@ export interface GeneratedPlanCostContext {
   carRoute?: CarRoundTripRoute;
   carCostOptions?: PersonalCarCostOptions | RentalCarCostOptions;
   ferryTemporal?: FerryTemporalContext;
+  budgetTier?: BudgetTier;
 }
 
 const NA: CostComponent = {
@@ -213,13 +216,18 @@ export function visitDateForStep(
 /** Curated route-leg extraction retained as an explicit override primitive. */
 export function estimateLocalTransitFare(
   leg: RouteLeg,
-  _transportMode: "car" | "train" | null = null,
+  transportMode: "car" | "train" | null = null,
   partySize = 1,
 ): CostComponent {
   if (leg.curatedFare) {
+    const safeParty = Math.max(1, Math.floor(partySize));
+    const multiplier =
+      transportMode === "car"
+        ? Math.ceil(safeParty / DEFAULT_CAR_VEHICLE_CAPACITY)
+        : safeParty;
     return {
-      min: leg.curatedFare.min * Math.max(1, Math.floor(partySize)),
-      max: leg.curatedFare.max * Math.max(1, Math.floor(partySize)),
+      min: leg.curatedFare.min * multiplier,
+      max: leg.curatedFare.max * multiplier,
       source: "curated",
       applicable: true,
       satisfied: true,
@@ -330,6 +338,7 @@ export function calculateGeneratedPlanCost(
         { day },
       ),
       admissionSelection: effectiveSelection,
+      budgetTier: costContext?.budgetTier,
       includeOriginTravel: false,
     });
     if (result.estimateQuality !== "verified") {
@@ -388,13 +397,20 @@ export function calculateGeneratedPlanCost(
     ),
     true,
   );
-  const canonicalLocal = sumComponents(
-    uniqueEstimates.map((result) =>
-      toPlanComponent(
-        result.components.find((c) => c.evidence.scope === "local_transport")!,
-      ),
+  // Local transit is an area-level day budget: take the highest-envelope
+  // component across unique stops rather than multiplying it by stop count.
+  const localComponents = uniqueEstimates.map((result) =>
+    toPlanComponent(
+      result.components.find((c) => c.evidence.scope === "local_transport")!,
     ),
   );
+  const canonicalLocal = localComponents.reduce<CostComponent>((best, curr) => {
+    if (!curr.applicable) return best;
+    if (!best.applicable) return curr;
+    if (!curr.satisfied) return curr;
+    if (!best.satisfied) return best;
+    return curr.max > best.max ? curr : best;
+  }, NA);
   const localLegMode: "car" | "train" | null =
     transportMode === "car" || transportMode === "my_car"
       ? "car"
@@ -405,22 +421,6 @@ export function calculateGeneratedPlanCost(
     estimateLocalTransitFare(leg, localLegMode, safeParty),
   );
   const localTransit = sumComponents([canonicalLocal, ...curatedLegs]);
-  const meals = uniqueEstimates.length
-    ? toPlanComponent(
-        uniqueEstimates[0].components.find(
-          (c) => c.evidence.scope === "meals",
-        )!,
-      )
-    : NA;
-  // Accommodation is a plan-level component: estimate it once for the
-  // selected duration, never once per destination stop.
-  const accommodation = uniqueEstimates.length
-    ? toPlanComponent(
-        uniqueEstimates[0].components.find(
-          (c) => c.evidence.scope === "accommodation",
-        )!,
-      )
-    : NA;
   const anchorDestination = plan.steps.find(
     (step) => step.type === "destination" && step.destination,
   )?.destination;
@@ -433,11 +433,39 @@ export function calculateGeneratedPlanCost(
           homeCoords,
           includeOriginTravel: true,
           duration,
+          budgetTier: costContext?.budgetTier,
           carRoute: costContext?.carRoute,
           carCostOptions: costContext?.carCostOptions,
           ferryTemporal: costContext?.ferryTemporal,
         })
       : undefined;
+  const planLevelEstimate =
+    originEstimate ??
+    uniqueEstimates[0] ??
+    (anchorDestination
+      ? calculateTripEstimate({
+          dest: anchorDestination,
+          mode: transportMode ?? undefined,
+          partySize: safeParty,
+          includeOriginTravel: false,
+          duration,
+          budgetTier: costContext?.budgetTier,
+        })
+      : undefined);
+  const meals = planLevelEstimate
+    ? toPlanComponent(
+        planLevelEstimate.components.find((c) => c.evidence.scope === "meals")!,
+      )
+    : NA;
+  // Accommodation is a plan-level component: estimate it once for the
+  // selected duration, never once per destination stop.
+  const accommodation = planLevelEstimate
+    ? toPlanComponent(
+        planLevelEstimate.components.find(
+          (c) => c.evidence.scope === "accommodation",
+        )!,
+      )
+    : NA;
   const originTransport = originEstimate
     ? toPlanComponent(
         originEstimate.components.find(

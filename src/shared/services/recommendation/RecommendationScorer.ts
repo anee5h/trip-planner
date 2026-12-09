@@ -236,7 +236,11 @@ function getValidModesUncached(
           homeCoords &&
           getOriginAwareTransportEstimate(
             dest,
-            { homeStationCoords: homeCoords, ferryTemporal },
+            {
+              homeStationCoords: homeCoords,
+              originZoneId: effectiveOriginZoneId,
+              ferryTemporal,
+            },
             [checkMode],
           ),
         );
@@ -245,7 +249,11 @@ function getValidModesUncached(
         homeCoords &&
         getOriginAwareTransportEstimate(
           dest,
-          { homeStationCoords: homeCoords, ferryTemporal },
+          {
+            homeStationCoords: homeCoords,
+            originZoneId: effectiveOriginZoneId,
+            ferryTemporal,
+          },
           [checkMode],
         ),
       );
@@ -430,6 +438,7 @@ export function calculateScore(
         dest,
         {
           homeStationCoords: context.homeStationCoords ?? undefined,
+          originZoneId: context.originZoneId ?? undefined,
           ferryTemporal: context.ferryTemporal,
         },
         ["train"],
