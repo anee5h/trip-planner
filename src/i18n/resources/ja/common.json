@@ -560,7 +560,19 @@
   },
   "home": {
     "headline": "次はどこへ行きますか？",
-    "valueProposition": "時間・予算・天気・興味にぴったりの旅先を見つけよう。",
+    "valueProposition": "日帰りから2泊3日まで、電車・バス・車で。移動時間と費用を見てから行き先を選べます。",
+    "valuePropositionMobile": "2泊3日まで。電車・バス・車で、移動時間と費用を見て選べます。",
+    "whereFrom": "出発地",
+    "howLong": "旅の長さ",
+    "when": "いつ行く？",
+    "findTrips": "旅を探す",
+    "refine": {
+      "button": "条件を絞る · {{count}}",
+      "title": "条件を絞る · {{count}}",
+      "reset": "すべてリセット",
+      "showTrips": "旅を表示",
+      "close": "条件設定を閉じる"
+    },
     "durationBadge": "宿泊旅行",
     "change": "変更",
     "editFilters": "条件を編集",

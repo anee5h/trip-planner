@@ -4,3 +4,14 @@
     right: 0;
   }
 }
+.home-refine-mode .uppercase {
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.home-refine-mode .home-planner-card {
+  border-color: transparent;
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
+}

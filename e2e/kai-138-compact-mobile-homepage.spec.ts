@@ -26,11 +26,11 @@ for (const route of ["/", "/ja/"]) {
       );
       await expect(page.locator("[data-home-planner-ready]")).toBeVisible();
       await expect(
-        page.locator('[data-testid="home-value-proposition"]'),
+        page.locator('[data-testid="home-value-proposition"] span.sm\\:hidden'),
       ).toHaveText(
         route === "/ja/"
-          ? "時間・予算・天気・興味にぴったりの旅先を見つけよう。"
-          : "Find trips that fit your time, budget, weather, and interests.",
+          ? "2泊3日まで。電車・バス・車で、移動時間と費用を見て選べます。"
+          : "Up to 3 days, by train, bus or car, with the real travel time and cost.",
       );
       await expect(
         page.locator('[data-testid="home-brand-association"]'),
@@ -38,11 +38,20 @@ for (const route of ["/", "/ja/"]) {
 
       const layout = await page.evaluate(() => {
         const rect = (element: Element) => element.getBoundingClientRect();
-        const rows = [
-          ...document.querySelectorAll('[data-testid="home-planner-row"]'),
+        const controls = [
+          document.querySelector("[data-home-origin-date-ready]"),
+          document.querySelector(
+            'button[aria-label="Duration"], button[aria-label="時間"]',
+          ),
+          document.querySelector("[data-home-weather-shell]"),
         ];
-        const ctas = [
-          ...document.querySelectorAll('[data-testid="home-planner-cta"]'),
+        const actions = [
+          ...document.querySelectorAll(
+            'button[aria-haspopup="dialog"][aria-controls="home-refine-panel"]',
+          ),
+          ...Array.from(document.querySelectorAll("button")).filter((button) =>
+            /^(Find trips|旅を探す)$/.test(button.textContent?.trim() ?? ""),
+          ),
         ];
         const nav = document.querySelector(
           'nav[aria-label="Mobile Navigation"]',
@@ -56,9 +65,11 @@ for (const route of ["/", "/ja/"]) {
         if (!nav) throw new Error("Mobile navigation was not rendered");
 
         return {
-          rowHeights: rows.map((row) => rect(row).height),
-          ctaHeights: ctas.map((cta) => rect(cta).height),
-          ctaBottom: Math.max(...ctas.map((cta) => rect(cta).bottom)),
+          controlCount: controls.filter(Boolean).length,
+          actionHeights: actions.map((action) => rect(action).height),
+          actionBottom: Math.max(
+            ...actions.map((action) => rect(action).bottom),
+          ),
           navTop: rect(nav).top,
           valuePropositionAfterHeadline: Boolean(
             headline &&
@@ -74,10 +85,10 @@ for (const route of ["/", "/ja/"]) {
         };
       });
 
-      expect(layout.rowHeights).toHaveLength(5);
-      expect(Math.min(...layout.rowHeights)).toBeGreaterThanOrEqual(44);
-      expect(Math.min(...layout.ctaHeights)).toBeGreaterThanOrEqual(44);
-      expect(layout.ctaBottom).toBeLessThanOrEqual(layout.navTop);
+      expect(layout.controlCount).toBe(3);
+      expect(layout.actionHeights).toHaveLength(2);
+      expect(Math.min(...layout.actionHeights)).toBeGreaterThanOrEqual(44);
+      expect(layout.actionBottom).toBeLessThanOrEqual(layout.navTop);
       expect(layout.valuePropositionAfterHeadline).toBe(true);
       expect(layout.horizontalOverflow).toBe(0);
     }

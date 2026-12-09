@@ -7,7 +7,7 @@ import {
   useRef,
   useState,
 } from "react";
-import { Cloud, CloudLightning, Snowflake, Sun } from "lucide-react";
+import { CalendarDays, SlidersHorizontal, Timer, X } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { useTripStore } from "@/shared/hooks/useTripStore";
 import { useAuth } from "@/shared/hooks/useAuth";
@@ -18,6 +18,13 @@ import {
   useHomePlannerState,
 } from "@/features/home/state/HomePlannerStateContext";
 import HomePlanner from "./components/HomePlanner";
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+} from "@/shared/components/ui/select";
+import type { HomepageTripDuration } from "@/shared/types/homePlannerState";
 import StationInput from "@/shared/components/StationInput";
 import HomeDatePicker from "@/shared/components/travel/HomeDatePicker";
 import { useLocale } from "@/shared/context/LocaleContext";
@@ -64,7 +71,7 @@ export function formatCompactDateRange(
 }
 
 const HOME_WEATHER_TABS_CLASS =
-  "grid w-full grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.35fr)] items-center gap-1 sm:w-[450px] sm:max-w-full sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(105px,125px)] sm:gap-1.5";
+  "grid w-full grid-cols-[minmax(0,1fr)_minmax(0,1fr)_60px] items-center gap-1 sm:w-[450px] sm:max-w-full sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(105px,125px)] sm:gap-1.5";
 
 function isStandaloneDisplayMode(): boolean {
   if (typeof window === "undefined") return false;
@@ -139,9 +146,12 @@ function HomeSurface() {
     hasUserApplied,
     isDirty,
     applyPlannerState,
+    resetRefinements,
   } = useHomePlannerState();
   const [isStandalone] = useState(isStandaloneDisplayMode);
-  const [hasSearched, setHasSearched] = useState(false);
+  const [refineOpen, setRefineOpen] = useState(false);
+  const refineButtonRef = useRef<HTMLButtonElement>(null);
+  const refinePanelRef = useRef<HTMLDivElement>(null);
   const [canLoadDiscovery, setCanLoadDiscovery] = useState(false);
 
   useEffect(() => {
@@ -188,6 +198,38 @@ function HomeSurface() {
     setPendingAction((current) => (current?.id === id ? null : current));
   }, []);
 
+  useEffect(() => {
+    if (!refineOpen) return;
+    const panel = refinePanelRef.current;
+    panel?.querySelector<HTMLElement>("button")?.focus();
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        if (panel?.querySelector('[role="dialog"][aria-modal="true"]')) return;
+        event.preventDefault();
+        setRefineOpen(false);
+        refineButtonRef.current?.focus();
+      }
+      if (event.key !== "Tab" || !panel) return;
+      const focusable = Array.from(
+        panel.querySelectorAll<HTMLElement>(
+          'button:not([disabled]), a[href], input:not([disabled]), [tabindex]:not([tabindex="-1"])',
+        ),
+      ).filter((element) => element.getClientRects().length > 0);
+      if (!focusable.length) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [refineOpen]);
+
   const currentSituation = useMemo(() => {
     if (!weatherContext || !currentTab) return null;
     return getTabWeatherSummary(currentTab, weatherContext.forecastMap);
@@ -198,17 +240,6 @@ function HomeSurface() {
         { defaultValue: currentSituation.desc },
       )
     : "";
-  const CurrentWeatherIcon =
-    currentSituation?.icon === "rain"
-      ? Cloud
-      : currentSituation?.icon === "snow"
-        ? Snowflake
-        : currentSituation?.icon === "storm"
-          ? CloudLightning
-          : currentSituation?.icon === "cloud"
-            ? Cloud
-            : Sun;
-
   const dateTabs = weatherContext?.tabs.filter(
     (tab) => tab.id === "today" || tab.id === "tomorrow",
   ) ?? [
@@ -231,87 +262,78 @@ function HomeSurface() {
     originSource === "current"
       ? t("origin.currentLocation")
       : getLocalizedStationLabel(homeStation, locale);
-  const renderOriginDateControls = (inMobileEditor = false) => (
-    <div
-      className={`${inMobileEditor ? "flex" : hasSearched ? "hidden lg:flex" : "flex"} mb-4 flex-col items-center gap-2 sm:mb-5 sm:gap-2`}
-      data-home-origin-date-ready
-    >
-      <div className="flex flex-wrap items-center justify-center gap-2 text-xs font-bold text-slate-700 dark:text-slate-200">
-        <StationInput />
-      </div>
+  const activeFilterCount =
+    Number(vibe !== "any") +
+    Number(partySize !== 2) +
+    Number(customBudgetCap !== undefined || budgetTier !== "standard") +
+    Number(!publicTransport || carMode !== "none");
 
-      <div className="contents" data-home-weather-shell>
-        <div className={HOME_WEATHER_TABS_CLASS}>
-          {dateTabs.map((tab) => (
-            <button
-              key={tab.id}
-              type="button"
-              onClick={() => {
-                if (!tab.isCustom) {
-                  if (weatherContext) {
-                    setWeatherContext({
-                      ...weatherContext,
-                      tabs: weatherContext.tabs.filter(
-                        (item) => !item.isCustom,
-                      ),
-                    });
-                  }
-                  setCustomDate(null);
+  const renderWhenControls = () => (
+    <div data-home-weather-shell>
+      <div className={HOME_WEATHER_TABS_CLASS}>
+        {dateTabs.map((tab) => (
+          <button
+            key={tab.id}
+            type="button"
+            onClick={() => {
+              if (!tab.isCustom) {
+                if (weatherContext) {
+                  setWeatherContext({
+                    ...weatherContext,
+                    tabs: weatherContext.tabs.filter((item) => !item.isCustom),
+                  });
                 }
-                setActiveTabId(tab.id);
-              }}
-              className={`inline-flex h-9 min-w-0 w-full items-center justify-center overflow-hidden whitespace-nowrap rounded-full px-1 py-1 text-[10px] font-bold transition-all focus:outline-none sm:px-1.5 sm:text-[11px] ${
-                activeTabId === tab.id
-                  ? "bg-emerald-700 text-white shadow-sm"
-                  : "border border-slate-200 bg-white text-slate-600 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800"
-              }`}
-            >
-              {t(`home.dateTabs.${tab.id}`, { defaultValue: tab.label })}
-              {activeTabId === tab.id && currentSituation && (
-                <>
-                  <span className="mx-0.5">·</span>
-                  <span className="inline-flex items-center gap-0.5 sm:hidden">
-                    <CurrentWeatherIcon className="size-3 shrink-0" />
-                    {currentSituation.temp}°
-                  </span>
-                  <span className="hidden sm:inline">
-                    {weatherLabel} {currentSituation.temp}°
-                  </span>
-                </>
-              )}
-            </button>
-          ))}
-
-          <div className="relative min-w-0 sm:col-span-1">
-            <HomeDatePicker
-              value={stateDate}
-              onChange={(newDate) => {
-                setHasExplicitSelection(true);
-                if (newDate) {
-                  handleCustomDateSelect(newDate);
-                } else {
-                  clearCustomDate();
-                }
-              }}
-              hasExplicitSelection={hasExplicitSelection}
-              forecastMap={weatherContext?.forecastMap}
-              weatherUnavailable={weatherStatus === "error"}
-              originLabel={originLabel}
-              duration={tripDuration}
-              allowAnyDate={false}
-            />
-          </div>
-        </div>
-        {weatherStatus === "error" && (
-          <p
-            role="status"
-            data-testid="home-weather-unavailable"
-            className="text-[11px] font-medium text-slate-500 dark:text-slate-400"
+                setCustomDate(null);
+              }
+              setActiveTabId(tab.id);
+            }}
+            className={`inline-flex h-9 min-w-0 w-full items-center justify-center overflow-hidden whitespace-nowrap rounded-full px-1 py-1 text-[10px] font-bold transition-all focus:outline-none sm:px-1.5 sm:text-[11px] ${
+              activeTabId === tab.id
+                ? "bg-emerald-700 text-white shadow-sm"
+                : "border border-slate-200 bg-white text-slate-600 hover:bg-slate-100 dark:border-slate-800 dark:!bg-slate-900 dark:!text-slate-100 dark:hover:!bg-slate-800"
+            }`}
           >
-            {t("home.weatherUnavailable")}
-          </p>
-        )}
+            {t(`home.dateTabs.${tab.id}`, { defaultValue: tab.label })}
+            {activeTabId === tab.id && currentSituation && (
+              <>
+                <span className="mx-0.5">·</span>
+                <span className="hidden sm:inline">
+                  {weatherLabel} {currentSituation.temp}°
+                </span>
+              </>
+            )}
+          </button>
+        ))}
+
+        <div className="relative min-w-0 sm:col-span-1">
+          <HomeDatePicker
+            value={stateDate}
+            onChange={(newDate) => {
+              setHasExplicitSelection(true);
+              if (newDate) {
+                handleCustomDateSelect(newDate);
+              } else {
+                clearCustomDate();
+              }
+            }}
+            hasExplicitSelection={hasExplicitSelection}
+            forecastMap={weatherContext?.forecastMap}
+            weatherUnavailable={weatherStatus === "error"}
+            originLabel={originLabel}
+            duration={tripDuration}
+            allowAnyDate={false}
+          />
+        </div>
       </div>
+      {weatherStatus === "error" && (
+        <p
+          role="status"
+          data-testid="home-weather-unavailable"
+          className="text-[11px] font-medium text-slate-500 dark:text-slate-400"
+        >
+          {t("home.weatherUnavailable")}
+        </p>
+      )}
     </div>
   );
 
@@ -322,58 +344,184 @@ function HomeSurface() {
       }`}
       data-home-display-mode={isStandalone ? "standalone" : "browser"}
     >
-      <section className="home-compact-surface relative overflow-x-clip bg-slate-50 pb-5 pt-5 sm:pb-8 sm:pt-8 lg:pb-8 lg:pt-10 dark:bg-slate-950">
-        <div className="absolute inset-0 bg-grid-slate-200/50 dark:bg-grid-slate-800/50 [mask-image:linear-gradient(0deg,transparent,black)] -z-10" />
+      <section className="home-compact-surface relative bg-white pb-5 pt-5 sm:pb-8 sm:pt-8 lg:pb-8 lg:pt-10 dark:bg-slate-950">
         <div className="container mx-auto max-w-6xl px-4">
-          <div className="home-compact-heading mx-auto mb-2.5 max-w-3xl text-center sm:mb-3">
+          <div className="home-compact-heading mb-5 max-w-4xl sm:mb-8">
             <h1
               data-testid="home-headline"
-              className="text-[27px] font-extrabold leading-[1.05] tracking-tight text-slate-900 dark:text-white sm:text-4xl sm:leading-[1.08] lg:text-5xl"
+              className="text-[30px] font-extrabold leading-tight tracking-tight text-slate-900 dark:text-white sm:text-4xl lg:text-[56px]"
             >
               {t("home.headline")}
             </h1>
             <p
               data-testid="home-value-proposition"
-              className="home-value-proposition mt-2.5 text-sm font-semibold leading-snug text-slate-500 dark:text-slate-300 sm:mt-3 sm:text-base"
+              className="home-value-proposition mt-2.5 text-sm leading-snug text-slate-600 dark:text-slate-300 sm:mt-3 sm:text-base"
             >
-              {t("home.valueProposition")}
+              <span className="hidden sm:inline">
+                {t("home.valueProposition")}
+              </span>
+              <span className="sm:hidden">
+                {t("home.valuePropositionMobile")}
+              </span>
             </p>
           </div>
 
-          {renderOriginDateControls()}
+          <div
+            data-home-planner-ready
+            data-testid="home-planner"
+            className="relative"
+          >
+            <div className="grid grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] gap-3 rounded-xl border border-slate-200 bg-white p-3 dark:border-slate-700 dark:bg-slate-900 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)_minmax(0,1.2fr)_auto_auto] lg:items-center">
+              <div
+                data-home-origin-date-ready
+                className="col-span-2 min-w-0 lg:col-span-1"
+              >
+                <span className="mb-1 block text-xs text-slate-500 dark:text-slate-300">
+                  {t("home.whereFrom")}
+                </span>
+                <StationInput />
+              </div>
+              <div className="min-w-0">
+                <span className="mb-1 block text-xs text-slate-500 dark:text-slate-300">
+                  {t("home.howLong")}
+                </span>
+                <Select
+                  value={tripDuration}
+                  onValueChange={(value) =>
+                    value && setTripDuration(value as HomepageTripDuration)
+                  }
+                >
+                  <SelectTrigger
+                    aria-label={t("home.duration")}
+                    className="h-11 w-full border-0 bg-transparent px-0 font-bold text-slate-900 shadow-none dark:text-white"
+                  >
+                    <Timer
+                      aria-hidden="true"
+                      className="mr-2 size-4 text-emerald-700"
+                    />
+                    {t(`home.durations.${tripDuration}`)}
+                  </SelectTrigger>
+                  <SelectContent>
+                    {(
+                      [
+                        "shortOuting",
+                        "halfDay",
+                        "fullDay",
+                        "2d1n",
+                        "3d2n",
+                      ] as const
+                    ).map((value) => (
+                      <SelectItem key={value} value={value}>
+                        {t(`home.durations.${value}`)}
+                      </SelectItem>
+                    ))}
+                  </SelectContent>
+                </Select>
+              </div>
+              <div className="min-w-0">
+                <span className="mb-1 flex items-center gap-1 text-xs text-slate-500 dark:text-slate-300">
+                  <CalendarDays aria-hidden="true" className="size-3.5" />
+                  {t("home.when")}
+                </span>
+                {renderWhenControls()}
+              </div>
+              <button
+                ref={refineButtonRef}
+                type="button"
+                aria-haspopup="dialog"
+                aria-expanded={refineOpen}
+                aria-controls="home-refine-panel"
+                onClick={() => setRefineOpen((open) => !open)}
+                className="flex min-h-11 items-center justify-center gap-2 rounded-xl border border-slate-200 px-4 text-sm font-semibold text-slate-800 focus-visible:outline-2 focus-visible:outline-emerald-700 dark:border-slate-700 dark:text-white"
+              >
+                <SlidersHorizontal aria-hidden="true" className="size-4" />
+                {t("home.refine.button", { count: activeFilterCount })}
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  applyPlannerState();
+                  requestAction("find");
+                }}
+                className="min-h-11 rounded-xl bg-emerald-700 px-6 text-sm font-bold text-white hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-emerald-700"
+              >
+                {t("home.findTrips")}
+              </button>
+            </div>
+            {refineOpen && (
+              <>
+                <button
+                  type="button"
+                  aria-label={t("home.refine.close")}
+                  onClick={() => setRefineOpen(false)}
+                  className="fixed inset-0 z-40 bg-slate-950/40 lg:bg-transparent"
+                />
+                <div
+                  ref={refinePanelRef}
+                  id="home-refine-panel"
+                  role="dialog"
+                  aria-modal="true"
+                  aria-label={t("home.refine.title")}
+                  className="fixed inset-x-0 bottom-0 z-50 max-h-[85dvh] overflow-y-auto rounded-t-xl bg-white p-4 shadow-xl dark:bg-slate-900 lg:absolute lg:inset-x-auto lg:bottom-auto lg:right-0 lg:top-full lg:mt-2 lg:w-[560px] lg:rounded-xl lg:border lg:border-slate-200"
+                >
+                  <div className="mb-2 flex items-center justify-between">
+                    <h2 className="text-base font-bold">
+                      {t("home.refine.title", { count: activeFilterCount })}
+                    </h2>
+                    <div className="flex items-center gap-2">
+                      <button
+                        type="button"
+                        onClick={resetRefinements}
+                        className="min-h-11 px-2 text-sm text-emerald-700"
+                      >
+                        {t("home.refine.reset")}
+                      </button>
+                      <button
+                        type="button"
+                        aria-label={t("home.refine.close")}
+                        onClick={() => {
+                          setRefineOpen(false);
+                          refineButtonRef.current?.focus();
+                        }}
+                        className="flex size-11 items-center justify-center rounded-lg"
+                      >
+                        <X aria-hidden="true" className="size-5" />
+                      </button>
+                    </div>
+                  </div>
+                  <HomePlanner
+                    refineMode
+                    originLabel={originLabel}
+                    hasSearched={false}
+                    vibe={vibe}
+                    onVibeChange={setVibe}
+                    tripDuration={tripDuration}
+                    onTripDurationChange={setTripDuration}
+                    partySize={partySize}
+                    onPartySizeChange={setPartySize}
+                    budgetTier={budgetTier}
+                    onBudgetTierChange={setBudgetTier}
+                    customBudgetCap={customBudgetCap}
+                    onCustomBudgetCapChange={setCustomBudgetCap}
+                    publicTransport={publicTransport}
+                    onPublicTransportChange={setPublicTransport}
+                    carMode={carMode}
+                    onCarModeChange={setCarMode}
 
-          <div data-home-planner-ready data-testid="home-planner">
-            <HomePlanner
-              originLabel={originLabel}
-              hasSearched={hasSearched}
-              mobileEditorContent={renderOriginDateControls(true)}
-              vibe={vibe}
-              onVibeChange={setVibe}
-              tripDuration={tripDuration}
-              onTripDurationChange={setTripDuration}
-              partySize={partySize}
-              onPartySizeChange={setPartySize}
-              budgetTier={budgetTier}
-              onBudgetTierChange={setBudgetTier}
-              customBudgetCap={customBudgetCap}
-              onCustomBudgetCapChange={setCustomBudgetCap}
-              publicTransport={publicTransport}
-              onPublicTransportChange={setPublicTransport}
-              carMode={carMode}
-              onCarModeChange={setCarMode}
-
-              hasUserApplied={hasUserApplied}
-              isDirty={isDirty}
-              onApplyMatches={() => {
-                applyPlannerState();
-                requestAction("find");
-                setHasSearched(true);
-              }}
-              onSurpriseMe={() => {
-                requestAction("surprise");
-                setHasSearched(true);
-              }}
-            />
+                    hasUserApplied={hasUserApplied}
+                    isDirty={isDirty}
+                    onApplyMatches={() => {
+                      applyPlannerState();
+                      requestAction("find");
+                      setRefineOpen(false);
+                    }}
+                    onSurpriseMe={() => {
+                      requestAction("surprise");
+                    }}
+                  />
+                </div>
+              </>
+            )}
           </div>
         </div>
       </section>

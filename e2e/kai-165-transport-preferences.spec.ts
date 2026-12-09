@@ -8,7 +8,7 @@ const COPY = {
     personal: "Personal car",
     field: "Getting around",
     close: "Close",
-    find: "Find matches",
+    find: "Show trips",
   },
   ja: {
     language: "日本語",
@@ -17,7 +17,7 @@ const COPY = {
     personal: "マイカー",
     field: "移動手段",
     close: "閉じる",
-    find: "旅先を探す",
+    find: "旅を表示",
   },
 } as const;
 
@@ -50,10 +50,15 @@ async function switchLocale(page: Page, target: "en" | "ja") {
 }
 
 async function openTransport(page: Page, copy: (typeof COPY)["en"]) {
+  if (
+    !(await page
+      .getByRole("dialog", { name: /Refine ·|条件を絞る ·/ })
+      .isVisible())
+  ) {
+    await page.getByRole("button", { name: /Refine ·|条件を絞る ·/ }).click();
+  }
   const isMobile = (page.viewportSize()?.width ?? 1024) < 768;
   if (isMobile) {
-    const summary = page.getByTestId("home-planner-summary");
-    if (await summary.isVisible()) await summary.click();
     await page
       .locator("button:visible")
       .filter({ hasText: copy.field })
@@ -72,9 +77,8 @@ for (const locale of ["en", "ja"] as const) {
     await page.goto("/");
     await expect(page.locator("[data-home-planner-ready]")).toBeVisible();
     await switchLocale(page, locale);
-    await expect(page.locator("body")).toContainText(copy.public);
-
     await openTransport(page, copy);
+    await expect(page.locator("body")).toContainText(copy.public);
     const publicOption = page.getByTestId("transport-option-public");
     const rentalOption = page.getByTestId("transport-option-rental");
     const personalOption = page.getByTestId("transport-option-my_car");
@@ -113,7 +117,10 @@ for (const locale of ["en", "ja"] as const) {
     } else {
       await page.getByTestId("transport-trigger").click();
     }
-    await page.getByRole("button", { name: copy.find, exact: true }).click();
+    await page
+      .getByRole("dialog", { name: /Refine ·|条件を絞る ·/ })
+      .getByRole("button", { name: copy.find, exact: true })
+      .click();
     await openTransport(page, copy);
     await expect(publicOption).toHaveAttribute("aria-pressed", "true");
     await expect(rentalOption).toHaveAttribute("aria-pressed", "true");

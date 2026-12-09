@@ -520,6 +520,7 @@ test.describe("KAI-80 Home planner controls (light)", () => {
 
   test("planner select controls are keyboard-operable", async ({ page }) => {
     await page.goto("/");
+    await page.locator('[aria-controls="home-refine-panel"]').click();
     const desktopInterest = page
       .locator('button[aria-label="Interest"]')
       .first();
@@ -599,6 +600,7 @@ test.describe("KAI-80 Home planner controls (light)", () => {
   }) => {
     await page.goto("/");
     await expect(page.locator("main")).toBeVisible();
+    await page.locator('[aria-controls="home-refine-panel"]').click();
     // Mobile-only: if the desktop Vibe trigger is visible, this is the
     // desktop layout — skip (test.skip throws; must NOT be caught).
     const desktopInterest = page
@@ -965,7 +967,7 @@ test.describe("KAI-80 authenticated state (fixture, no production mutation)", ()
     }
   });
 
-  test("KAI-262 mobile Apply and View matches retain party-aware state", async ({
+  test("KAI-262 mobile Find trips and Refine retain party-aware state", async ({
     page,
   }, testInfo) => {
     test.skip(
@@ -976,36 +978,27 @@ test.describe("KAI-80 authenticated state (fixture, no production mutation)", ()
     await page.goto("/");
 
     const planner = page.getByTestId("home-planner");
-    const firstApply = page
-      .locator('[data-testid="home-planner-cta"]:visible')
-      .first();
-    await expect(firstApply).toHaveText("Find matches");
+    const firstApply = planner.getByRole("button", { name: "Find trips" });
+    await expect(firstApply).toBeVisible();
 
     // Establish the signed-in applied state, then change the party and apply
     // again—the second update is the regression's metadata-refresh trigger.
     await firstApply.click();
-    const summary = planner.getByTestId("home-planner-summary");
-    await expect(summary).toBeVisible();
-    await summary.click();
-    const editor = page.getByRole("dialog", { name: "Edit trip filters" });
-    const partySize = editor.getByTestId("home-party-size");
+    await planner.locator('[aria-controls="home-refine-panel"]').click();
+    const editor = page.getByRole("dialog", { name: /Refine/ });
+    const partySize = editor
+      .getByTestId("home-party-size")
+      .filter({ visible: true });
     const increaseParty = editor.getByRole("button", {
       name: "Increase party size",
     });
-    const apply = editor
-      .getByTestId("home-planner-cta")
-      .filter({ hasText: "View matches" });
+    const apply = editor.getByRole("button", { name: "Show trips" });
     await expect(apply).toBeVisible();
     await increaseParty.click();
     await increaseParty.click();
     await expect(partySize).toHaveText("4");
-    const update = editor
-      .getByTestId("home-planner-cta")
-      .filter({ hasText: "Update matches" });
-    await expect(update).toBeVisible();
-    await expect(partySize).toHaveText("4");
 
-    await update.click();
+    await apply.click();
     await expect(editor).toHaveCount(0);
     await expect(page.locator("#recommendations")).toBeVisible();
     const viewAll = page.getByRole("link", {

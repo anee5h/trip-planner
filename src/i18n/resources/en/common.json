@@ -560,7 +560,19 @@
   },
   "home": {
     "headline": "Where will you go next?",
-    "valueProposition": "Find trips that fit your time, budget, weather, and interests.",
+    "valueProposition": "A day out or up to 3 days away, by train, bus or car. You see the real travel time and cost before you pick.",
+    "valuePropositionMobile": "Up to 3 days, by train, bus or car, with the real travel time and cost.",
+    "whereFrom": "Where from",
+    "howLong": "How long",
+    "when": "When",
+    "findTrips": "Find trips",
+    "refine": {
+      "button": "Refine · {{count}}",
+      "title": "Refine · {{count}}",
+      "reset": "Reset all",
+      "showTrips": "Show trips",
+      "close": "Close Refine"
+    },
     "durationBadge": "Overnight trip",
     "change": "Change",
     "editFilters": "Edit trip filters",

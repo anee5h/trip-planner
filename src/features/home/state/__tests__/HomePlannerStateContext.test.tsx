@@ -75,6 +75,21 @@ function renderStateWithUser(initialUser: User) {
 }
 
 describe("HomePlannerStateProvider", () => {
+  it("resets refinements without changing the chosen duration", () => {
+    const getState = renderState();
+    act(() => {
+      getState().setTripDuration("3d2n");
+      getState().setPartySize(4);
+      getState().setBudgetTier("economy");
+      getState().setCarMode("my_car");
+    });
+    act(() => getState().resetRefinements());
+    expect(getState().draftState.tripDuration).toBe("3d2n");
+    expect(getState().draftState.partySize).toBe(2);
+    expect(getState().draftState.budgetTier).toBe("standard");
+    expect(getState().draftState.carMode).toBe("none");
+  });
+
   it("keeps canonical duration as the only trip-length state", () => {
     const getState = renderState();
     expect(getState().draftState).toEqual(getState().appliedState);
