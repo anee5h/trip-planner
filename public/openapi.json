@@ -1,0 +1,315 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Meguruto API",
+    "version": "2.0.0",
+    "summary": "Public destination discovery manifest and narrow trip-planning endpoints for Meguruto.",
+    "description": "Meguruto (https://meguruto.app) is a free, origin-aware Japan trip planner for day trips and weekend getaways. This OpenAPI specification documents Meguruto's public destination manifest and narrow server-side HTTP endpoints.",
+    "contact": {
+      "name": "Meguruto Support",
+      "email": "info@meguruto.app",
+      "url": "https://meguruto.app/contact"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://meguruto.app",
+      "description": "Production"
+    }
+  ],
+  "paths": {
+    "/data/kai68-public-destinations.json": {
+      "get": {
+        "operationId": "listPublicDestinations",
+        "summary": "List canonical public destination slugs",
+        "description": "Returns the sorted JSON manifest of all canonical Meguruto destination IDs and quality statuses. Each ID maps to https://meguruto.app/destinations/{id} (EN) and https://meguruto.app/ja/destinations/{id} (JA).",
+        "responses": {
+          "200": {
+            "description": "Array of canonical destination manifest entries.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["id", "status"],
+                    "properties": {
+                      "id": { "type": "string", "example": "hakone-town" },
+                      "status": { "type": "string", "example": "published" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/car-route": {
+      "post": {
+        "operationId": "estimateCarRoute",
+        "summary": "Estimate an origin-to-destination car route",
+        "description": "Computes a normalized car route estimate between an origin coordinate and a target destination using OpenRouteService. Rate-limited per client.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["origin", "target", "direction"],
+                "properties": {
+                  "origin": {
+                    "type": "object",
+                    "required": ["lat", "lng"],
+                    "properties": {
+                      "lat": { "type": "number" },
+                      "lng": { "type": "number" }
+                    }
+                  },
+                  "target": {
+                    "type": "object",
+                    "required": ["lat", "lng", "id"],
+                    "properties": {
+                      "lat": { "type": "number" },
+                      "lng": { "type": "number" },
+                      "id": { "type": "string" },
+                      "label": { "type": "string" }
+                    }
+                  },
+                  "direction": {
+                    "type": "string",
+                    "enum": ["outbound", "return"]
+                  },
+                  "departureAt": { "type": "string", "format": "date-time" }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Normalized car route result.",
+            "content": {
+              "application/json": {
+                "schema": { "type": "object" }
+              }
+            }
+          },
+          "400": { "$ref": "#/components/responses/ErrorResponse" },
+          "405": { "$ref": "#/components/responses/ErrorResponse" },
+          "415": { "$ref": "#/components/responses/ErrorResponse" },
+          "429": { "$ref": "#/components/responses/ErrorResponse" }
+        }
+      }
+    },
+    "/api/odpt": {
+      "post": {
+        "operationId": "lookupOdptTransit",
+        "summary": "Query scoped ODPT public transit evidence",
+        "description": "Executes an allow-listed, validated ODPT transit lookup and returns normalized transit evidence. Rate-limited per client.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["operation", "lat", "lon", "radius"],
+                    "properties": {
+                      "operation": { "const": "nearby_stations" },
+                      "lat": {
+                        "type": "number",
+                        "minimum": -90,
+                        "maximum": 90
+                      },
+                      "lon": {
+                        "type": "number",
+                        "minimum": -180,
+                        "maximum": 180
+                      },
+                      "radius": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 4000
+                      }
+                    }
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["operation"],
+                    "minProperties": 2,
+                    "properties": {
+                      "operation": { "const": "station" },
+                      "sameAs": { "type": "string" },
+                      "operator": { "type": "string" },
+                      "railway": { "type": "string" },
+                      "title": { "type": "string" }
+                    }
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["operation"],
+                    "minProperties": 2,
+                    "properties": {
+                      "operation": { "const": "railway" },
+                      "sameAs": { "type": "string" },
+                      "operator": { "type": "string" },
+                      "title": { "type": "string" }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Normalized ODPT transit result.",
+            "content": {
+              "application/json": {
+                "schema": { "type": "object" }
+              }
+            }
+          },
+          "400": { "$ref": "#/components/responses/ErrorResponse" },
+          "405": { "$ref": "#/components/responses/ErrorResponse" },
+          "415": { "$ref": "#/components/responses/ErrorResponse" },
+          "429": { "$ref": "#/components/responses/ErrorResponse" },
+          "503": { "$ref": "#/components/responses/ErrorResponse" }
+        }
+      }
+    },
+    "/api/shortlist-poll": {
+      "post": {
+        "operationId": "shortlistPollAction",
+        "summary": "Create, read, or vote on a group destination shortlist poll",
+        "description": "Supports creating a shortlist poll (authenticated), reading poll tallies by UUID token, or casting a vote for one of the poll's canonical destination choices.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["action"],
+                "properties": {
+                  "action": {
+                    "type": "string",
+                    "enum": ["create", "read", "vote"]
+                  },
+                  "token": { "type": "string", "format": "uuid" },
+                  "choice": { "type": "string" },
+                  "choices": {
+                    "type": "array",
+                    "items": { "type": "string" },
+                    "minItems": 2,
+                    "maxItems": 3
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Shortlist poll state or creation result.",
+            "content": {
+              "application/json": {
+                "schema": { "type": "object" }
+              }
+            }
+          },
+          "400": { "$ref": "#/components/responses/ErrorResponse" },
+          "401": { "$ref": "#/components/responses/ErrorResponse" },
+          "429": { "$ref": "#/components/responses/ErrorResponse" },
+          "503": { "$ref": "#/components/responses/ErrorResponse" }
+        }
+      }
+    },
+    "/api/feedback": {
+      "post": {
+        "operationId": "submitFeedback",
+        "summary": "Submit product or destination feedback",
+        "description": "Submits user feedback or a destination data correction to the Meguruto maintainer.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["type", "message"],
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "enum": ["general", "feature", "bug"]
+                  },
+                  "message": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 2000
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Feedback saved.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "ok": { "type": "boolean" },
+                    "emailed": { "type": "boolean" }
+                  }
+                }
+              }
+            }
+          },
+          "400": { "$ref": "#/components/responses/ErrorResponse" },
+          "429": { "$ref": "#/components/responses/ErrorResponse" }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Error": {
+        "type": "object",
+        "required": ["error", "code", "message"],
+        "properties": {
+          "error": { "type": "string", "example": "not_found" },
+          "code": { "type": "string", "example": "not_found" },
+          "message": {
+            "type": "string",
+            "example": "The requested API endpoint does not exist."
+          },
+          "hint": {
+            "type": "string",
+            "example": "Check the OpenAPI specification at https://meguruto.app/openapi.json or developer docs at https://meguruto.app/docs."
+          },
+          "docs": {
+            "type": "string",
+            "format": "uri",
+            "example": "https://meguruto.app/docs"
+          }
+        }
+      }
+    },
+    "responses": {
+      "ErrorResponse": {
+        "description": "Structured JSON error response.",
+        "content": {
+          "application/json": {
+            "schema": { "$ref": "#/components/schemas/Error" }
+          }
+        }
+      }
+    }
+  }
+}

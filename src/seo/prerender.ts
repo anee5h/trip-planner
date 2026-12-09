@@ -627,6 +627,11 @@ function getStaticPageContent(
           heading: p.discoveryTitle,
           paragraphs: [p.discoveryBody],
           links: [
+            { label: "/openapi.json", href: "/openapi.json" },
+            {
+              label: "/.well-known/api-catalog",
+              href: "/.well-known/api-catalog",
+            },
             { label: "/llms.txt", href: "/llms.txt" },
             { label: "/sitemap.xml", href: "/sitemap.xml" },
             {
@@ -802,6 +807,8 @@ export function renderHomeMarkdown(locale: PageLocale): string {
     `- [Contact Meguruto](https://meguruto.app/contact) (info@meguruto.app)`,
     `- [Privacy Policy](https://meguruto.app/privacy)`,
     `- [Meguruto API & Developer Docs](https://meguruto.app/docs)`,
+    `- [OpenAPI 3.1 Specification](https://meguruto.app/openapi.json)`,
+    `- [API Catalog](https://meguruto.app/.well-known/api-catalog)`,
     `- [Agent Instructions (llms.txt)](https://meguruto.app/llms.txt)`,
     `- [XML Sitemap](https://meguruto.app/sitemap.xml)`,
     `- [Public Destination Manifest (JSON)](https://meguruto.app/data/kai68-public-destinations.json)`,

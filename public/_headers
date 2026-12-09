@@ -101,3 +101,11 @@
 # 25 MiB per-file limit; the loader explicitly decompresses it before parsing.
 /data/transit/toei-oedo-gtfs-20260314.json.gz
   Content-Type: application/json
+
+# RFC 9727 API Catalog and OpenAPI specification
+/.well-known/api-catalog
+  Content-Type: application/linkset+json
+  Link: </.well-known/api-catalog>; rel="api-catalog"
+
+/openapi.json
+  Content-Type: application/json; charset=utf-8
