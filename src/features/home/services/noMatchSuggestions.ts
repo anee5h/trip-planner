@@ -34,6 +34,19 @@ export function noMatchCause(applied: PlannerControlsState): NoMatchCause {
   return "other";
 }
 
+/** Which constraints are applied, independent of which one might matter most:
+ *  the custom cap wins over the tier exactly as the pipeline resolves it. */
+export function appliedFilterKinds(
+  applied: PlannerControlsState,
+): Array<"customBudget" | "budgetTier" | "carOnly"> {
+  const kinds: Array<"customBudget" | "budgetTier" | "carOnly"> = [];
+  if (applied.customBudgetCap !== undefined) kinds.push("customBudget");
+  else if (applied.budgetTier !== "luxury") kinds.push("budgetTier");
+  if (!applied.publicTransport && applied.carMode !== "none")
+    kinds.push("carOnly");
+  return kinds;
+}
+
 /** Up to two one-tap changes. Each changes one control and keeps the rest. */
 export function buildNoMatchSuggestions(
   applied: PlannerControlsState,

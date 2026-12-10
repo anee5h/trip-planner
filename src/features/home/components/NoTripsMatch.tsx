@@ -3,8 +3,8 @@ import { isOvernightDuration } from "@/shared/types/tripDuration";
 import { useLocale } from "@/shared/context/LocaleContext";
 import type { PlannerControlsState } from "@/shared/types/homePlannerState";
 import {
+  appliedFilterKinds,
   buildNoMatchSuggestions,
-  noMatchCause,
   type NoMatchSuggestion,
 } from "../services/noMatchSuggestions";
 
@@ -27,7 +27,6 @@ export function NoTripsMatch({
   const { t } = useTranslation();
   const { locale } = useLocale();
   const duration = t(`home.durations.${applied.tripDuration}`);
-  const cause = noMatchCause(applied);
 
   const title = originLabel
     ? t("home.noMatch.titleFrom", { duration, origin: originLabel })
@@ -35,23 +34,20 @@ export function NoTripsMatch({
   // Say what is applied, not what caused it: the cause cannot be known here.
   const filters = [
     duration,
-    cause === "customBudget" && applied.customBudgetCap !== undefined
-      ? t("home.noMatch.filterCustomBudget", {
-          amount: yen(applied.customBudgetCap, locale),
-          count: applied.partySize,
-        })
-      : applied.budgetTier !== "luxury"
-        ? t("home.noMatch.filterBudgetTier", {
-            tier: t(`home.budgets.${applied.budgetTier}`),
+    ...appliedFilterKinds(applied).map((kind) =>
+      kind === "customBudget"
+        ? t("home.noMatch.filterCustomBudget", {
+            amount: yen(applied.customBudgetCap ?? 0, locale),
             count: applied.partySize,
           })
-        : undefined,
-    !applied.publicTransport && applied.carMode !== "none"
-      ? t("home.noMatch.filterCarOnly")
-      : undefined,
-  ]
-    .filter(Boolean)
-    .join(" · ");
+        : kind === "budgetTier"
+          ? t("home.noMatch.filterBudgetTier", {
+              tier: t(`home.budgets.${applied.budgetTier}`),
+              count: applied.partySize,
+            })
+          : t("home.noMatch.filterCarOnly"),
+    ),
+  ].join(" · ");
   const reason = t("home.noMatch.applied", { filters });
 
   const label = (suggestion: NoMatchSuggestion): string => {

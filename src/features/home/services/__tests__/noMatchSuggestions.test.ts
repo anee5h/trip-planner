@@ -1,7 +1,11 @@
 import { describe, expect, it } from "vitest";
 import { createDefaultPlannerControls } from "@/shared/types/homePlannerState";
 import type { PlannerControlsState } from "@/shared/types/homePlannerState";
-import { buildNoMatchSuggestions, noMatchCause } from "../noMatchSuggestions";
+import {
+  appliedFilterKinds,
+  buildNoMatchSuggestions,
+  noMatchCause,
+} from "../noMatchSuggestions";
 
 const base = (over: Partial<PlannerControlsState>): PlannerControlsState => ({
   ...createDefaultPlannerControls(),
@@ -82,5 +86,26 @@ describe("buildNoMatchSuggestions", () => {
         base({ budgetTier: "luxury", tripDuration: "3d2n" }),
       ),
     ).toEqual([]);
+  });
+});
+
+describe("appliedFilterKinds", () => {
+  it("lists the custom cap together with car-only, not the tier", () => {
+    expect(
+      appliedFilterKinds(
+        base({
+          customBudgetCap: 5000,
+          publicTransport: false,
+          carMode: "rental",
+        }),
+      ),
+    ).toEqual(["customBudget", "carOnly"]);
+  });
+
+  it("lists the tier when there is no custom cap, and nothing when open", () => {
+    expect(appliedFilterKinds(base({ budgetTier: "economy" }))).toEqual([
+      "budgetTier",
+    ]);
+    expect(appliedFilterKinds(base({ budgetTier: "luxury" }))).toEqual([]);
   });
 });
