@@ -205,6 +205,13 @@ function HomeSurface() {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.defaultPrevented || event.isComposing) return;
       if (event.key === "Escape") {
+        // An overlay portaled outside the panel (global Search) owns Escape.
+        if (
+          event.target instanceof Element &&
+          event.target !== document.body &&
+          !panel?.contains(event.target)
+        )
+          return;
         if (
           panel?.querySelector('[role="dialog"][aria-modal="true"]') ||
           document.querySelector('[role="listbox"][data-state="open"]') ||

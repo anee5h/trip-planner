@@ -149,6 +149,22 @@ test.describe("KAI-420 homepage preference cleanup", () => {
     });
     await expect(refine).toBeVisible();
 
+    // Escape from a portaled overlay outside the panel (global Search).
+    await page.evaluate(() => {
+      const outside = document.createElement("input");
+      document.body.appendChild(outside);
+      outside.focus();
+      outside.dispatchEvent(
+        new KeyboardEvent("keydown", {
+          key: "Escape",
+          bubbles: true,
+          cancelable: true,
+        }),
+      );
+      outside.remove();
+    });
+    await expect(refine).toBeVisible();
+
     await refine.getByRole("combobox", { name: "Budget" }).click();
     await expect(page.getByRole("listbox")).toBeVisible();
     await page.keyboard.press("Escape");
