@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import type { Destination } from "@/shared/types/destination";
 import type { Badge } from "../../types/badge";
 import {
+  formatVisitDate,
   nextLockedBadges,
   recentVisits,
   regionProgress,
@@ -20,6 +21,11 @@ describe("regionProgress", () => {
       visited: 1,
       total: 1,
     });
+  });
+
+  it("counts the map-keyed Hokkaido the store saves", () => {
+    const progress = regionProgress(["Hokkaido\x8D"]);
+    expect(progress.find((r) => r.name === "Hokkaido")?.visited).toBe(1);
   });
 
   it("covers all 47 prefectures across regions", () => {
@@ -73,5 +79,17 @@ describe("nextLockedBadges", () => {
       "y",
       "z",
     ]);
+  });
+});
+
+describe("formatVisitDate", () => {
+  it("shows only the precision that was entered", () => {
+    expect(formatVisitDate("2026", "en")).toBe("2026");
+    expect(formatVisitDate("2026-06", "en")).toBe("Jun 2026");
+    expect(formatVisitDate("2026-06-10", "en")).toBe("Jun 10, 2026");
+  });
+
+  it("returns nothing for a value it cannot read", () => {
+    expect(formatVisitDate("last summer", "en")).toBeUndefined();
   });
 });

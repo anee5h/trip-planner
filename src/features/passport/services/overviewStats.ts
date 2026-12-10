@@ -10,10 +10,14 @@ export interface RegionProgress {
 
 /** Visited prefectures per region, from the existing region table. */
 export function regionProgress(visitedPrefectures: string[]): RegionProgress[] {
+  // The store keys Hokkaido as the map library does ("Hokkaido\x8D"); compare
+  // on the plain name so the region table matches it.
+  const visited = new Set(
+    visitedPrefectures.map((p) => p.replace(/[\u0080-\u009f]/g, "")),
+  );
   return REGIONS.map((region) => ({
     name: region.name,
-    visited: region.prefectures.filter((p) => visitedPrefectures.includes(p))
-      .length,
+    visited: region.prefectures.filter((p) => visited.has(p)).length,
     total: region.prefectures.length,
   }));
 }
@@ -57,4 +61,26 @@ export function nextLockedBadges(
   return catalog
     .filter((badge) => !statuses[badge.id]?.isUnlocked)
     .slice(0, limit);
+}
+
+/** Visits are saved as YYYY, YYYY-MM or YYYY-MM-DD; show only what was entered. */
+export function formatVisitDate(
+  value: string,
+  locale: "en" | "ja",
+): string | undefined {
+  const match = /^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?$/.exec(value);
+  if (!match) return undefined;
+  const [, year, month, day] = match;
+  const date = new Date(
+    Number(year),
+    month ? Number(month) - 1 : 0,
+    day ? Number(day) : 1,
+    12,
+  );
+  if (Number.isNaN(date.getTime())) return undefined;
+  return new Intl.DateTimeFormat(locale === "ja" ? "ja-JP" : "en-US", {
+    year: "numeric",
+    ...(month ? { month: "short" as const } : {}),
+    ...(day ? { day: "numeric" as const } : {}),
+  }).format(date);
 }

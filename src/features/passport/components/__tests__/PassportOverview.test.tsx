@@ -9,6 +9,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
 
 const store = vi.hoisted(() => ({
+  status: "ready" as string,
   visited: [] as string[],
   visitedPrefectures: [] as string[],
 }));
@@ -35,7 +36,7 @@ vi.mock("@/shared/hooks/useTripStore", () => ({
 }));
 vi.mock("@/shared/hooks/useCatalogue", () => ({
   useCatalogue: () => ({
-    status: "ready",
+    status: store.status,
     places: [
       { id: "ueno-zoo", name: "Ueno Zoo", heroImage: "/a.jpg" },
       { id: "tokyo-tower", name: "Tokyo Tower", heroImage: "/b.jpg" },
@@ -67,6 +68,7 @@ describe("PassportOverview (KAI-465)", () => {
   beforeEach(() => {
     store.visited = [];
     store.visitedPrefectures = [];
+    store.status = "ready";
   });
 
   it("shows a calm empty state for an account with no visits", () => {
@@ -103,6 +105,18 @@ describe("PassportOverview (KAI-465)", () => {
     expect(links[0].getAttribute("href")).toBe("/destinations/ueno-zoo");
     expect(links[0].textContent).toContain("passport.overview.visitedOn");
     expect(links[1].textContent).not.toContain("passport.overview.visitedOn");
+  });
+
+  it("shows a loading state, not numbers, until the catalogue is ready", () => {
+    store.status = "loading";
+    store.visited = ["ueno-zoo"];
+    const host = render();
+    expect(
+      host.querySelector('[data-testid="passport-overview-loading"]'),
+    ).not.toBeNull();
+    expect(
+      host.querySelector('[data-testid="passport-overview-numbers"]'),
+    ).toBeNull();
   });
 
   it("does not show a share button before the year-in-review card ships", () => {

@@ -13,6 +13,7 @@ import type { PassportTab } from "../types";
 import { BADGES_CATALOG } from "../data/badges";
 import { BadgeEngine } from "../services/BadgeEngine";
 import {
+  formatVisitDate,
   nextLockedBadges,
   recentVisits,
   regionProgress,
@@ -20,16 +21,6 @@ import {
 
 interface PassportOverviewProps {
   onSelectTab: (tab: PassportTab) => void;
-}
-
-function formatVisitDate(iso: string, locale: "en" | "ja"): string | undefined {
-  const date = new Date(`${iso}T12:00:00`);
-  if (Number.isNaN(date.getTime())) return undefined;
-  return new Intl.DateTimeFormat(locale === "ja" ? "ja-JP" : "en-US", {
-    year: "numeric",
-    month: "short",
-    day: "numeric",
-  }).format(date);
 }
 
 export function PassportOverview({ onSelectTab }: PassportOverviewProps) {
@@ -45,8 +36,7 @@ export function PassportOverview({ onSelectTab }: PassportOverviewProps) {
     error: liteError,
     retry: retryLite,
   } = useCatalogue({ need: "summary" });
-  const catalogue =
-    catalogueStatus === "ready" ? (cataloguePlaces as Destination[]) : [];
+  const catalogue = cataloguePlaces as Destination[];
 
   if (liteError) {
     return (
@@ -71,6 +61,20 @@ export function PassportOverview({ onSelectTab }: PassportOverviewProps) {
         >
           {t("ui.retry", "Retry")}
         </button>
+      </div>
+    );
+  }
+
+  // Not ready is not empty: no numbers until the catalogue can back them.
+  if (catalogueStatus !== "ready") {
+    return (
+      <div
+        role="status"
+        aria-live="polite"
+        data-testid="passport-overview-loading"
+        className="flex min-h-48 items-center justify-center text-sm text-slate-600 dark:text-slate-300"
+      >
+        {t("ui.passportLoading")}
       </div>
     );
   }
