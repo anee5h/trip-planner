@@ -25,6 +25,7 @@ export default function Privacy() {
           {t("privacyPolicy.analyticsTitle")}
         </h2>
         <p className="mb-4">{t("privacyPolicy.analyticsInformation")}</p>
+        <p className="mb-4">{t("privacyPolicy.postHogInformation")}</p>
         <p className="mb-4">
           {t("privacyPolicy.recommendationAnalyticsInformation")}
         </p>

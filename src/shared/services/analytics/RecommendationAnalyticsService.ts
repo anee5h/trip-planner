@@ -13,8 +13,11 @@ import type {
   SignupAuthProvider,
   SignupErrorType,
   SignupSource,
-  DeviceClass,
 } from "./RecommendationAnalyticsTypes";
+import {
+  capturePostHogRecommendation,
+  getAnalyticsDeviceClass,
+} from "./PostHogAnalytics";
 import { telemetryPipeline } from "./RecommendationTelemetryPipeline";
 import {
   hasAnalyticsConsent,
@@ -176,6 +179,7 @@ class RecommendationAnalyticsService {
       this.saveQueue();
       telemetryPipeline.enqueue(event);
       this.dispatchSignupEventToGoogleAnalytics(event);
+      capturePostHogRecommendation(event);
       return true;
     } catch {
       return false;
@@ -363,7 +367,7 @@ class RecommendationAnalyticsService {
       eventType: "signup_cta_impression",
       source,
       source_surface: source,
-      device_class: this.getDeviceClass(),
+      device_class: getAnalyticsDeviceClass(),
     });
     if (emitted) {
       try {
@@ -389,7 +393,7 @@ class RecommendationAnalyticsService {
       eventType: "signup_cta_click",
       source,
       source_surface: source,
-      device_class: this.getDeviceClass(),
+      device_class: getAnalyticsDeviceClass(),
     });
   }
 
@@ -403,7 +407,7 @@ class RecommendationAnalyticsService {
       eventType: "signup_started",
       source,
       source_surface: source,
-      device_class: this.getDeviceClass(),
+      device_class: getAnalyticsDeviceClass(),
     });
   }
 
@@ -419,7 +423,7 @@ class RecommendationAnalyticsService {
       eventType,
       source,
       source_surface: source,
-      device_class: this.getDeviceClass(),
+      device_class: getAnalyticsDeviceClass(),
       authProvider,
     });
   }
@@ -435,7 +439,7 @@ class RecommendationAnalyticsService {
       eventType: "signup_error",
       source,
       source_surface: source,
-      device_class: this.getDeviceClass(),
+      device_class: getAnalyticsDeviceClass(),
       error_type: errorType,
     });
   }
@@ -450,7 +454,7 @@ class RecommendationAnalyticsService {
       eventType: "signup_dismissed",
       source,
       source_surface: source,
-      device_class: this.getDeviceClass(),
+      device_class: getAnalyticsDeviceClass(),
     });
   }
 
@@ -597,13 +601,6 @@ class RecommendationAnalyticsService {
           this.getCurrentLocale(),
         )
       : false;
-  }
-
-  private getDeviceClass(): DeviceClass {
-    if (typeof window === "undefined") return "desktop";
-    if (window.innerWidth < 640) return "mobile";
-    if (window.innerWidth < 1024) return "tablet";
-    return "desktop";
   }
 
   private getCurrentLocale(): "en" | "ja" {

@@ -8,12 +8,16 @@ import {
   DestinationDetailBeforeYouGo,
 } from "./DestinationDetailLogistics";
 import DestinationShareDialog from "./components/DestinationShareDialog";
-import { useState, useEffect, useMemo } from "react";
+import { useState, useEffect, useMemo, useRef } from "react";
 import { ImageFallback } from "@/shared/components/brand/ImageFallback";
 import { useTranslation } from "react-i18next";
 import { useOptionalTripContext } from "@/shared/context/TripContext";
 import { useParams, Link, useLocation } from "react-router-dom";
 import { useTripStore } from "@/shared/hooks/useTripStore";
+import {
+  capturePostHogActivation,
+  capturePostHogDestinationView,
+} from "@/shared/services/analytics/PostHogAnalytics";
 import { useAuth } from "@/shared/hooks/useAuth";
 import { useAuthModal } from "@/shared/context/AuthModalContext";
 import {
@@ -576,6 +580,7 @@ export default function DestinationDetails() {
       returnPath: getBrowserReturnPath(),
       sourceSurface: "trip_save",
     });
+    capturePostHogActivation("save_blocked_by_auth", locale, "trip_save");
     openAuthModal("signup", "trip_save");
   };
 
@@ -602,6 +607,7 @@ export default function DestinationDetails() {
     if (draft) setPendingSave(draft);
   }, [location.hash, location.pathname, location.search, user]);
 
+  const viewedDestinationId = useRef<string | null>(null);
   const directionsLabel = locale === "ja" ? "ルート案内" : "Get directions";
 
   useEffect(() => {
@@ -618,6 +624,10 @@ export default function DestinationDetails() {
       }
       setRawDestination(destObj);
       addRecentlyViewedDestination(destObj.id);
+      if (viewedDestinationId.current !== destObj.id) {
+        viewedDestinationId.current = destObj.id;
+        capturePostHogDestinationView(destObj.id, locale);
+      }
       setDestLoading(false);
     });
 

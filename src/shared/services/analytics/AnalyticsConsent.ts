@@ -3,7 +3,12 @@ export type AnalyticsConsentDefault = "opt-in" | "opt-out";
 
 /** Change this single constant to switch the product default to opt-out. */
 export const ANALYTICS_CONSENT_DEFAULT: AnalyticsConsentDefault = "opt-in";
-export const ANALYTICS_CONSENT_STORAGE_KEY = "meguruto-analytics-consent";
+const ORIGINAL_CONSENT_KEY = "meguruto-analytics-consent";
+const POSTHOG_CONSENT_KEY = "meguruto-analytics-consent-v2";
+export const ANALYTICS_CONSENT_STORAGE_KEY =
+  import.meta.env.VITE_POSTHOG_PROJECT_TOKEN?.trim()
+    ? POSTHOG_CONSENT_KEY
+    : ORIGINAL_CONSENT_KEY;
 
 type AnalyticsConsentListener = (choice: AnalyticsConsentChoice | null) => void;
 
@@ -21,7 +26,16 @@ function readStoredChoice(): {
   }
 
   try {
-    const value = window.localStorage.getItem(ANALYTICS_CONSENT_STORAGE_KEY);
+    const storage = window.localStorage;
+    const legacyChoice = storage.getItem(ORIGINAL_CONSENT_KEY);
+    // A denial applies to both providers, including from GA4-only builds.
+    if (legacyChoice === "denied") {
+      return { choice: "denied", storageAvailable: true, unset: false };
+    }
+    const value =
+      ANALYTICS_CONSENT_STORAGE_KEY === ORIGINAL_CONSENT_KEY
+        ? legacyChoice
+        : storage.getItem(POSTHOG_CONSENT_KEY);
     if (value === null) {
       return { choice: null, storageAvailable: true, unset: true };
     }
@@ -59,7 +73,18 @@ export function setAnalyticsConsent(choice: AnalyticsConsentChoice): boolean {
   if (typeof window === "undefined") return false;
 
   try {
-    window.localStorage.setItem(ANALYTICS_CONSENT_STORAGE_KEY, choice);
+    const storage = window.localStorage;
+    if (choice === "denied") {
+      // Write the shared denial first so legacy tabs stop even if the
+      // versioned write fails.
+      storage.setItem(ORIGINAL_CONSENT_KEY, "denied");
+      storage.setItem(POSTHOG_CONSENT_KEY, "denied");
+    } else {
+      storage.setItem(ANALYTICS_CONSENT_STORAGE_KEY, "granted");
+      if (ANALYTICS_CONSENT_STORAGE_KEY === POSTHOG_CONSENT_KEY) {
+        storage.setItem(ORIGINAL_CONSENT_KEY, "granted");
+      }
+    }
     storageUnavailable = false;
   } catch {
     storageUnavailable = true;
@@ -77,7 +102,26 @@ export function subscribeToAnalyticsConsent(
   listeners.add(listener);
 
   const handleStorage = (event: StorageEvent) => {
-    if (event.key === ANALYTICS_CONSENT_STORAGE_KEY) notifyListeners();
+    if (
+      ANALYTICS_CONSENT_STORAGE_KEY === POSTHOG_CONSENT_KEY &&
+      event.key === ORIGINAL_CONSENT_KEY &&
+      event.newValue === "denied"
+    ) {
+      // Old tabs only know the original key. Discard the prior PostHog
+      // grant so a later GA4-only opt-in cannot revive it.
+      try {
+        window.localStorage.setItem(POSTHOG_CONSENT_KEY, "denied");
+      } catch {
+        storageUnavailable = true;
+      }
+    }
+    if (
+      event.key === null ||
+      event.key === ORIGINAL_CONSENT_KEY ||
+      event.key === ANALYTICS_CONSENT_STORAGE_KEY
+    ) {
+      notifyListeners();
+    }
   };
   if (typeof window !== "undefined") {
     window.addEventListener("storage", handleStorage);
