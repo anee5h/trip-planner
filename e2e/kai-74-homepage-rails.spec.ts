@@ -57,7 +57,13 @@ async function switchToJapanese(page: Page) {
 
 function railSection(page: Page, heading: string) {
   return page
-    .getByRole("heading", { name: heading, exact: true })
+    .getByRole("heading", {
+      name:
+        heading === "Top matches for you"
+          ? /^(Top matches for you|.+ trips from .+)$/
+          : heading,
+      exact: true,
+    })
     .first()
     .locator("xpath=ancestor::section[1]");
 }
@@ -91,7 +97,9 @@ test.describe("KAI-74 homepage rails", () => {
     await page.clock.runFor(10000);
 
     await expect(
-      page.getByRole("heading", { name: "Top matches for you", exact: true }),
+      page.getByRole("heading", {
+        name: /^(Top matches for you|.+ trips from .+)$/,
+      }),
     ).toBeVisible();
     await expect(
       page.getByRole("heading", {
@@ -130,52 +138,27 @@ test.describe("KAI-74 homepage rails", () => {
     const top = railSection(page, "Top matches for you");
     await assertRailCardLimit(top);
     const region = railRegion(top, "Top matches for you");
-    const rail = region.locator("..");
-    const right = rail.getByRole("button", { name: "Scroll right" });
-    const left = rail.getByRole("button", { name: "Scroll left" });
-    await expect(region).toHaveClass(/scrollbar-hide/);
+    // KAI-440: top matches are a wrapping grid (lead card + columns), not a scroll rail.
+    await expect(top.getByRole("button", { name: "Scroll right" })).toHaveCount(
+      0,
+    );
+    await expect(top.getByRole("button", { name: "Scroll left" })).toHaveCount(
+      0,
+    );
+    await expect(region).not.toHaveClass(/overflow-x-auto/);
     await expect
-      .poll(() =>
-        region.evaluate((element) => ({
-          scrollbarWidth: getComputedStyle(element).scrollbarWidth,
-          webkitScrollbarDisplay: getComputedStyle(
-            element,
-            "::-webkit-scrollbar",
-          ).display,
-        })),
-      )
-      .toEqual({ scrollbarWidth: "none", webkitScrollbarDisplay: "none" });
-
-    if (isMobile(testInfo.project.name)) {
-      await expect(right).toBeHidden();
-      await expect(left).toBeHidden();
-      await expect(region).toHaveClass(/overflow-x-auto/);
-      await expect
-        .poll(() => page.evaluate(() => document.documentElement.scrollWidth))
-        .toBeLessThanOrEqual(await page.evaluate(() => window.innerWidth));
-      await region.evaluate((element) => {
-        element.scrollLeft = element.clientWidth;
-        element.dispatchEvent(new Event("scroll"));
-      });
-      await expect
-        .poll(() => region.evaluate((element) => element.scrollLeft))
-        .toBeGreaterThan(0);
-      return;
+      .poll(() => page.evaluate(() => document.documentElement.scrollWidth))
+      .toBeLessThanOrEqual(await page.evaluate(() => window.innerWidth));
+    if (!isMobile(testInfo.project.name)) {
+      const boxes = await region
+        .locator('a[href^="/destinations/"]')
+        .evaluateAll((links) =>
+          links
+            .slice(1, 4)
+            .map((l) => Math.round(l.getBoundingClientRect().top)),
+        );
+      expect(new Set(boxes).size).toBe(1);
     }
-
-    await expect(right).toBeVisible();
-    await expect(left).toBeHidden();
-    await right.click();
-    await expect
-      .poll(() => region.evaluate((el) => el.scrollLeft))
-      .toBeGreaterThan(0);
-    await expect(left).toBeVisible();
-
-    await region.evaluate((element) => {
-      element.scrollLeft = element.scrollWidth - element.clientWidth;
-      element.dispatchEvent(new Event("scroll"));
-    });
-    await expect(right).toBeHidden();
   });
 
   test("uses the overnight hierarchy after applying 2D1N", async ({
@@ -190,7 +173,9 @@ test.describe("KAI-74 homepage rails", () => {
       .click();
 
     await expect(
-      page.getByRole("heading", { name: "Top matches for you", exact: true }),
+      page.getByRole("heading", {
+        name: /^(Top matches for you|.+ trips from .+)$/,
+      }),
     ).toBeVisible();
     await expect(
       page.getByRole("heading", { name: "Overnight getaways", exact: true }),
@@ -262,7 +247,7 @@ test.describe("KAI-74 homepage rails", () => {
     await switchToJapanese(page);
 
     for (const heading of [
-      "あなたへのおすすめ",
+      /^(あなたへのおすすめ|.+から行く.+の旅)$/,
       "続きを見る",
       "この夏に訪れたい場所",
       "60分以内の小さな旅",
@@ -270,7 +255,10 @@ test.describe("KAI-74 homepage rails", () => {
       "おすすめコレクション",
     ]) {
       await expect(
-        page.getByRole("heading", { name: heading, exact: true }),
+        page.getByRole("heading", {
+          name: heading,
+          exact: typeof heading === "string",
+        }),
       ).toBeVisible();
     }
 

@@ -3,7 +3,13 @@ import { test } from "./fixtures";
 
 function railSection(page: Page, heading: string) {
   return page
-    .getByRole("heading", { name: heading, exact: true })
+    .getByRole("heading", {
+      name:
+        heading === "Top matches for you"
+          ? /^(Top matches for you|.+ trips from .+)$/
+          : heading,
+      exact: true,
+    })
     .first()
     .locator("xpath=ancestor::section[1]");
 }

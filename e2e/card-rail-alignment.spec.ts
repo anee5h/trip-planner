@@ -25,7 +25,9 @@ async function railBottomDeltas(
 test.describe("card rail equal-height contract", () => {
   test("Home top matches: all sibling cards share one bottom edge", async ({
     page,
-  }) => {
+  }, testInfo) => {
+    // KAI-440: mobile stacks full-width cards, so only the desktop columns align.
+    test.skip(testInfo.project.name.includes("mobile"));
     await page.goto("/");
     await expect(page.locator("#recommendations")).toBeVisible();
     await expect
@@ -37,10 +39,13 @@ test.describe("card rail equal-height contract", () => {
     const { delta, count } = await railBottomDeltas(page, () => {
       const sec = document.querySelector("#recommendations");
       if (!sec) return [];
-      return [...sec.querySelectorAll("a[href^='/destinations/']")].map((l) => {
-        const r = l.getBoundingClientRect();
-        return { bottom: r.bottom, height: r.height } as DOMRect;
-      });
+      // The lead card spans the full row (KAI-440), so compare the rest.
+      return [...sec.querySelectorAll("a[href^='/destinations/']")]
+        .slice(1, 4)
+        .map((l) => {
+          const r = l.getBoundingClientRect();
+          return { bottom: r.bottom, height: r.height } as DOMRect;
+        });
     });
     expect(count).toBeGreaterThanOrEqual(2);
     expect(delta).toBeLessThanOrEqual(BOTTOM_TOLERANCE_PX);

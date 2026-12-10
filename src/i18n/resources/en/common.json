@@ -676,7 +676,7 @@
     "resultsDescription": "Travel times and prices are estimates for your selected trip.",
     "costForTwo": "for 2",
     "rangeExplanationTitle": "Why you see {{range}} instead of one price",
-    "rangeExplanationBody": "A single number would be a guess. This range uses the trip costs we have, including transport, admissions and overnight stays where available. Meals, shopping and other optional spending are left out.",
+    "rangeExplanationBody": "A single number would be a guess. This range adds up the costs we have: transport, admissions, meals and overnight stays. Shopping and other optional spending are left out, and a range marked partial is missing some of these.",
     "matchesErrorTitle": "Couldn't load recommendations",
     "matchesErrorBody": "Please try again in a moment.",
     "viewAll": "View all",

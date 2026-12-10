@@ -105,7 +105,7 @@ async function applyPlanner(page: Page) {
 
 async function viewAllFromTopMatches(page: Page) {
   const section = page
-    .getByRole("heading", { name: "Top matches for you", exact: true })
+    .getByRole("heading", { name: /^(Top matches for you|.+ trips from .+)$/ })
     .first()
     .locator("xpath=ancestor::section[1]");
   await expect(section).toBeVisible();
@@ -148,7 +148,9 @@ test("KAI-275 Personal-Car-only survives Home → View more → Explore → Dest
   await applyPlanner(page);
   await expect(
     page
-      .getByRole("heading", { name: "Top matches for you", exact: true })
+      .getByRole("heading", {
+        name: /^(Top matches for you|.+ trips from .+)$/,
+      })
       .first(),
   ).toBeVisible();
 

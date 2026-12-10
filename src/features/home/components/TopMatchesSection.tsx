@@ -108,7 +108,10 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
             className="grid gap-4 md:grid-cols-3 md:gap-5"
           >
             {topMatches.map((dest, index) => (
-              <div key={dest.id} className={index === 0 ? "md:col-span-3" : ""}>
+              <div
+                key={dest.id}
+                className={index === 0 ? "md:col-span-3" : "h-full"}
+              >
                 <HomeMatchCard
                   destination={dest}
                   rank={index + 1}
