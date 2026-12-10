@@ -99,6 +99,7 @@ export default function Settings() {
   const [mobileSectionOpen, setMobileSectionOpen] = useState(
     Boolean(sectionParam) || Boolean(pendingDeletionResult),
   );
+  const previousSectionParamRef = useRef<SettingsSection | null>(sectionParam);
   const [loading, setLoading] = useState(false);
   const [saveSuccess, setSaveSuccess] = useState(false);
   const [isDirty, setIsDirty] = useState(false);
@@ -146,7 +147,11 @@ export default function Settings() {
       setActiveSection(sectionParam);
       // A later ?section= link opens the section on mobile too.
       setMobileSectionOpen(true);
+    } else if (previousSectionParamRef.current) {
+      // A link back to bare /settings returns mobile to the section list.
+      setMobileSectionOpen(false);
     }
+    previousSectionParamRef.current = sectionParam;
   }, [sectionParam]);
 
   useEffect(() => {

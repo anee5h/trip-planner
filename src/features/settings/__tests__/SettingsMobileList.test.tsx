@@ -141,6 +141,9 @@ describe("Settings mobile section list (KAI-466)", () => {
     expect(list()).not.toBeNull();
     act(() => navigate?.("/settings?section=account"));
     expect(list()).toBeNull();
+    // The header Settings link goes to bare /settings: back to the list.
+    act(() => navigate?.("/settings"));
+    expect(list()).not.toBeNull();
   });
 
   it("opens on a list with one-line summaries for a signed-in user", () => {
