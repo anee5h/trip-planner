@@ -900,7 +900,13 @@
     "toggleMenu": "Toggle menu",
     "mobileNav": "Mobile Navigation",
     "estimated": "est.",
+    "provenance": {
+      "estimatedExplain": "Based on typical fares and prices, not a quoted price.",
+      "excludesTravel": "Excludes travel",
+      "excludesTransport": "Excludes some transport"
+    },
     "evidenceStates": {
+      "verified": "Verified",
       "partial": "Partial",
       "estimated": "Estimated",
       "unverified": "Not verified",

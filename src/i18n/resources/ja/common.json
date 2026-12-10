@@ -900,7 +900,13 @@
     "toggleMenu": "メニュー切替",
     "mobileNav": "モバイルナビゲーション",
     "estimated": "目安",
+    "provenance": {
+      "estimatedExplain": "一般的な運賃や料金にもとづく目安で、確定した金額ではありません。",
+      "excludesTravel": "移動費を除く",
+      "excludesTransport": "一部の交通費を除く"
+    },
     "evidenceStates": {
+      "verified": "確認済み",
       "partial": "一部",
       "estimated": "推定",
       "unverified": "未確認",

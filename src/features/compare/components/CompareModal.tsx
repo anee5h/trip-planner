@@ -7,6 +7,10 @@ import { WalkingIntensityBadge } from "./WalkingIntensityBadge";
 import { resolveCompareEstimate } from "../compareEstimate";
 import { useOptionalTripContext } from "@/shared/context/TripContext";
 import { formatTravellerEstimateRange } from "@/shared/services/budget/BudgetService";
+import {
+  ProvenanceBadge,
+  provenanceTierFor,
+} from "@/shared/components/ui/ProvenanceBadge";
 import { isRatingVerified } from "@/shared/services/recommendation/RecommendationScorer";
 import { getWalkingIntensity } from "@/shared/utils/walking";
 import { X, Trash2, Scale, ExternalLink } from "lucide-react";
@@ -394,6 +398,24 @@ export default function CompareModal({
                                   locale,
                                 )}
                           </span>
+                          {costRange !== null &&
+                            (() => {
+                              const tier = provenanceTierFor(
+                                engineBudgetQualities[idx],
+                                engineBudgetEstimates[idx].completeness ===
+                                  "partial",
+                              );
+                              return tier ? (
+                                <ProvenanceBadge
+                                  tier={tier}
+                                  explain={
+                                    tier === "estimated"
+                                      ? t("ui.provenance.estimatedExplain")
+                                      : undefined
+                                  }
+                                />
+                              ) : null;
+                            })()}
                           {cost !== null && isLowestBudget && (
                             <Badge className="bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300 text-[10px] font-extrabold px-1.5 py-0">
                               {t("compare.lowest")}

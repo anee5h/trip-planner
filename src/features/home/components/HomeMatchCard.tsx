@@ -28,7 +28,10 @@ import {
   localizePlaceLabel,
 } from "@/shared/utils/placeLabels";
 import { useTripStore } from "@/shared/hooks/useTripStore";
-import { EvidenceStateBadge } from "@/shared/components/ui/EvidenceStateBadge";
+import {
+  ProvenanceBadge,
+  provenanceTierFor,
+} from "@/shared/components/ui/ProvenanceBadge";
 import type { ScoredDestination } from "@/shared/services/recommendation/RecommendationTypes";
 import { getDayTripTravelDurationEvidence } from "@/shared/services/recommendation/TripDurationService";
 import { getValidModes } from "@/shared/services/recommendation/RecommendationScorer";
@@ -644,10 +647,33 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
                     )}
                   </span>
                 </span>
-                {scoredDestination.estimatedCostQuality &&
-                  scoredDestination.estimatedCostQuality !== "verified" && (
-                    <EvidenceStateBadge state="estimated" variant="text" />
-                  )}
+                {(() => {
+                  const partial =
+                    scoredDestination.estimatedCostTransportIncluded ===
+                      false ||
+                    scoredDestination.estimatedCostTransportScope ===
+                      "corridor_only";
+                  const tier = provenanceTierFor(
+                    scoredDestination.estimatedCostQuality,
+                    partial,
+                  );
+                  if (!tier) return null;
+                  return (
+                    <ProvenanceBadge
+                      tier={tier}
+                      label={
+                        partial
+                          ? t("ui.provenance.excludesTransport")
+                          : undefined
+                      }
+                      explain={
+                        tier === "estimated"
+                          ? t("ui.provenance.estimatedExplain")
+                          : undefined
+                      }
+                    />
+                  );
+                })()}
                 {partySize === 2 &&
                   isValidPriceRange(scoredDestination.estimatedCostRange) && (
                     <span className="text-slate-500 dark:text-slate-300">
