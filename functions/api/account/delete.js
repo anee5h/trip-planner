@@ -263,6 +263,63 @@ export const onRequest = async (context) => {
     return json({ ok: false, error: "reauth_required" }, 401);
   }
 
+  const deleted = {};
+  // Keep the Auth ID available for retry whenever the analytics deletion
+  // request fails. The browser token cannot authorize this API call.
+  if (
+    env.VITE_POSTHOG_PROJECT_TOKEN?.trim() ||
+    env.POSTHOG_PROJECT_ID ||
+    env.POSTHOG_PERSONAL_API_KEY
+  ) {
+    try {
+      if (
+        !/^\d+$/.test(env.POSTHOG_PROJECT_ID ?? "") ||
+        !env.POSTHOG_PERSONAL_API_KEY
+      ) {
+        throw new Error("PostHog deletion credentials are missing");
+      }
+      const response = await fetch(
+        `https://eu.posthog.com/api/projects/${env.POSTHOG_PROJECT_ID}/persons/bulk_delete/`,
+        {
+          method: "POST",
+          headers: {
+            Authorization: `Bearer ${env.POSTHOG_PERSONAL_API_KEY}`,
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({
+            distinct_ids: [targetUserId],
+            delete_events: true,
+          }),
+          signal: AbortSignal.timeout(5000),
+        },
+      );
+      const result = response.status === 202 ? await response.json() : null;
+      if (
+        !result ||
+        !Array.isArray(result.deletion_errors) ||
+        result.deletion_errors.length > 0 ||
+        !Number.isInteger(result.persons_found) ||
+        result.persons_found < 0 ||
+        result.persons_found !== result.persons_queued_for_deletion ||
+        (result.persons_found > 0 && result.events_queued_for_deletion !== true)
+      ) {
+        throw new Error("PostHog did not accept the deletion request");
+      }
+      deleted.posthog_deletion_queued = result.persons_found > 0;
+    } catch {
+      return json(
+        {
+          ok: false,
+          error: "data_deletion_failed",
+          step: "delete_posthog_person",
+          deleted,
+          retrySafe: true,
+        },
+        502,
+      );
+    }
+  }
+
   const adminHeaders = {
     "Content-Type": "application/json",
     apikey: env.SUPABASE_SERVICE_ROLE_KEY,
@@ -271,7 +328,6 @@ export const onRequest = async (context) => {
 
   // 3. Delete app-owned rows (idempotent; retry-safe). Ownership column
   //    comes from the manifest — never assumed to be user_id everywhere.
-  const deleted = {};
   for (const { table, column } of APP_OWNED_TABLES) {
     const url = new URL(`/rest/v1/${table}`, env.SUPABASE_URL);
     url.searchParams.set(column, `eq.${targetUserId}`);

@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { useTripStore } from "@/shared/hooks/useTripStore";
+import { capturePostHogActivation } from "@/shared/services/analytics/PostHogAnalytics";
 import { useAuth } from "@/shared/hooks/useAuth";
 import { useHomeDateState } from "@/features/home/state/HomeDateStateContext";
 import { HomeDateStateProvider } from "@/features/home/state/HomeDateStateContext";
@@ -199,10 +200,14 @@ function HomeSurface() {
 
   const [pendingAction, setPendingAction] = useState<HomePendingAction>(null);
   const actionIdRef = useRef(0);
-  const requestAction = useCallback((type: "find" | "surprise") => {
-    actionIdRef.current += 1;
-    setPendingAction({ id: actionIdRef.current, type });
-  }, []);
+  const requestAction = useCallback(
+    (type: "find" | "surprise") => {
+      capturePostHogActivation("search_performed", locale);
+      actionIdRef.current += 1;
+      setPendingAction({ id: actionIdRef.current, type });
+    },
+    [locale],
+  );
   const closeRefine = useCallback(() => {
     setRefineOpen(false);
     refineButtonRef.current?.focus();

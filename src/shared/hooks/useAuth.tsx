@@ -9,6 +9,7 @@ import {
   clearAccountDeletionPending,
   executePendingAccountDeletionIfRequested,
 } from "@/shared/utils/pendingAccountDeletion";
+import { setPostHogAccount } from "@/shared/services/analytics/PostHogAnalytics";
 import { recommendationAnalytics } from "@/shared/services/analytics/RecommendationAnalyticsService";
 import {
   completePendingPersistenceHandoff,
@@ -91,6 +92,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         inPasswordRecovery = false;
         setIsPasswordRecovery(false);
       }
+      setPostHogAccount(
+        isDeleteReauthCallback || inPasswordRecovery
+          ? null
+          : (session?.user.id ?? null),
+      );
       if (
         event === "SIGNED_IN" &&
         session?.user &&

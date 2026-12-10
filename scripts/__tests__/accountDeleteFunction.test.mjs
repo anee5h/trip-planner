@@ -66,11 +66,15 @@ function mockSupabase({
   tableStatus = {},
   adminStatus = 204,
   throwOn = null,
+  postHogResult = null,
 } = {}) {
   const calls = [];
   const fetchMock = vi.fn(async (url, init) => {
     const u = String(url);
     calls.push({ url: u, method: init?.method ?? "GET", init });
+    if (u.startsWith("https://eu.posthog.com/") && postHogResult) {
+      return Response.json(postHogResult, { status: 202 });
+    }
     if (throwOn) {
       const stage =
         throwOn === "admin"
@@ -544,5 +548,55 @@ describe("POST /api/account/delete — partial failures and compensation", () =>
       user_data: true,
       feedback: true,
     });
+  });
+});
+
+describe("PostHog account deletion", () => {
+  const env = {
+    ...TEST_ENV,
+    VITE_POSTHOG_PROJECT_TOKEN: "phc_test",
+    POSTHOG_PROJECT_ID: "42",
+    POSTHOG_PERSONAL_API_KEY: "phx_test",
+  };
+
+  it("queues the verified user's event deletion before removing their account", async () => {
+    const { calls } = mockSupabase({
+      postHogResult: {
+        persons_found: 1,
+        persons_queued_for_deletion: 1,
+        events_queued_for_deletion: true,
+        deletion_errors: [],
+      },
+    });
+    const response = await onRequest(postContext({ env }));
+    expect(response.status).toBe(200);
+    expect((await response.json()).deleted.posthog_deletion_queued).toBe(true);
+    expect(calls[1].url).toBe(
+      "https://eu.posthog.com/api/projects/42/persons/bulk_delete/",
+    );
+    expect(JSON.parse(calls[1].init.body)).toEqual({
+      distinct_ids: [VERIFIED_UID],
+      delete_events: true,
+    });
+    expect(calls.at(-1).url).toContain("/auth/v1/admin/users/");
+  });
+
+  it("keeps the account retryable when PostHog returns a partial failure", async () => {
+    const { calls } = mockSupabase({
+      postHogResult: {
+        persons_found: 1,
+        persons_queued_for_deletion: 0,
+        deletion_errors: [{ step: "events" }],
+      },
+    });
+    const response = await onRequest(postContext({ env }));
+    expect(response.status).toBe(502);
+    expect(await response.json()).toMatchObject({
+      error: "data_deletion_failed",
+      step: "delete_posthog_person",
+      retrySafe: true,
+    });
+    expect(tableDeleteCalls(calls)).toHaveLength(0);
+    expect(authDeleteCalled(calls)).toBe(false);
   });
 });

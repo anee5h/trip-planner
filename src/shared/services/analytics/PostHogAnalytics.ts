@@ -1,0 +1,222 @@
+import type { CaptureResult, PostHog } from "posthog-js";
+import { generateUUID } from "@/shared/utils/uuid";
+import {
+  hasAnalyticsConsent,
+  subscribeToAnalyticsConsent,
+} from "./AnalyticsConsent";
+import type {
+  AnyRecommendationAnalyticsEvent,
+  DeviceClass,
+} from "./RecommendationAnalyticsTypes";
+
+const TOKEN = import.meta.env.VITE_POSTHOG_PROJECT_TOKEN?.trim();
+const ANONYMOUS_ID_KEY = "meguruto-posthog-anonymous-id";
+const FIRST_SEARCH_KEY = "meguruto-posthog-first-search";
+
+type ActivationEvent =
+  "search_performed" | "destination_viewed" | "save_blocked_by_auth";
+
+const propertyKeys = [
+  "token",
+  "distinct_id",
+  "$anon_distinct_id",
+  "$process_person_profile",
+  "locale",
+  "schema_version",
+  "source_surface",
+  "auth_provider",
+  "device_class",
+  "error_type",
+] as const;
+
+let client: PostHog | undefined;
+let captureRequests: AbortController | undefined;
+let loading: Promise<PostHog | undefined> | undefined;
+let accountId: string | null = null;
+let identifiedAccountId: string | null = null;
+let captureGeneration = 0;
+let firstSearchCaptured = false;
+
+function anonymousId(): string {
+  const id = generateUUID();
+  try {
+    const stored = sessionStorage.getItem(ANONYMOUS_ID_KEY);
+    if (stored) return stored;
+    sessionStorage.setItem(ANONYMOUS_ID_KEY, id);
+  } catch {
+    // The SDK can still capture within this page.
+  }
+  return id;
+}
+
+function keepAllowedProperties(event: CaptureResult): CaptureResult | null {
+  if (!hasAnalyticsConsent()) return null;
+  // Only the app's named events and SDK identity linkage may leave the page.
+  // In particular, the SDK's URL, referrer and initial person properties can
+  // contain authentication callback parameters or user-entered search text.
+  if (event.event.startsWith("$") && event.event !== "$identify") return null;
+  const properties = Object.fromEntries(
+    propertyKeys
+      .filter((key) => Object.hasOwn(event.properties, key))
+      .map((key) => [key, event.properties[key]]),
+  );
+  return {
+    uuid: event.uuid,
+    event: event.event,
+    timestamp: event.timestamp,
+    properties,
+  };
+}
+
+function loadClient(): Promise<PostHog | undefined> {
+  if (client) return Promise.resolve(client);
+  if (!loading) {
+    loading = import("posthog-js/no-external")
+      .then(({ PostHog }) => {
+        if (!TOKEN || !hasAnalyticsConsent()) return;
+        captureRequests = new AbortController();
+        const fetchOptions: RequestInit & { cache: RequestCache } = {
+          cache: "no-store",
+          signal: captureRequests.signal,
+        };
+        const posthog = new PostHog();
+        posthog.init(TOKEN, {
+          api_host: "https://eu.i.posthog.com",
+          persistence: "memory",
+          bootstrap: { distinctID: anonymousId() },
+          person_profiles: "identified_only",
+          autocapture: false,
+          capture_pageview: false,
+          capture_pageleave: false,
+          capture_dead_clicks: false,
+          capture_exceptions: false,
+          capture_performance: false,
+          enable_heatmaps: false,
+          disable_session_recording: true,
+          disable_surveys: true,
+          disable_external_dependency_loading: true,
+          advanced_disable_flags: true,
+          request_batching: false,
+          api_transport: "fetch",
+          disable_beacon: true,
+          fetch_options: fetchOptions,
+          ip: false,
+          before_send: keepAllowedProperties,
+        });
+        client = posthog;
+        return client;
+      })
+      .finally(() => {
+        loading = undefined;
+      });
+  }
+  return loading;
+}
+
+function resetIdentity(): void {
+  captureGeneration += 1;
+  identifiedAccountId = null;
+  firstSearchCaptured = false;
+  try {
+    sessionStorage.removeItem(ANONYMOUS_ID_KEY);
+    sessionStorage.removeItem(FIRST_SEARCH_KEY);
+  } catch {
+    // Storage can be disabled.
+  }
+  if (client) {
+    client.reset({
+      resetDeviceID: true,
+      bootstrap: hasAnalyticsConsent()
+        ? { distinctID: anonymousId() }
+        : undefined,
+    });
+  }
+}
+
+export function setPostHogAccount(id: string | null): void {
+  if (accountId && accountId !== id) resetIdentity();
+  accountId = id;
+}
+
+function capture(event: string, properties: Record<string, string>): void {
+  if (!TOKEN || !hasAnalyticsConsent()) return;
+  const generation = captureGeneration;
+  const eventAccount = accountId;
+  void loadClient()
+    .then((posthog) => {
+      if (
+        !posthog ||
+        generation !== captureGeneration ||
+        !hasAnalyticsConsent()
+      )
+        return;
+      if (eventAccount && identifiedAccountId !== eventAccount) {
+        posthog.identify(eventAccount);
+        identifiedAccountId = eventAccount;
+      }
+      posthog.capture(event, properties);
+    })
+    .catch(() => {
+      // Analytics must never block the app's normal actions.
+    });
+}
+
+export function capturePostHogRecommendation(
+  event: AnyRecommendationAnalyticsEvent,
+): void {
+  const properties: Record<string, string> = {
+    locale: event.locale,
+    schema_version: event.schemaVersion,
+  };
+  if ("source_surface" in event)
+    properties.source_surface = event.source_surface;
+  if ("authProvider" in event) properties.auth_provider = event.authProvider;
+  if ("device_class" in event) properties.device_class = event.device_class;
+  if ("error_type" in event) properties.error_type = event.error_type;
+  capture(event.eventType, properties);
+}
+
+export function getAnalyticsDeviceClass(): DeviceClass {
+  if (typeof window === "undefined") return "desktop";
+  if (window.innerWidth < 640) return "mobile";
+  if (window.innerWidth < 1024) return "tablet";
+  return "desktop";
+}
+
+export function capturePostHogActivation(
+  event: ActivationEvent,
+  locale: "en" | "ja",
+  source?: "bucket_list_save" | "trip_save",
+): void {
+  if (!TOKEN || !hasAnalyticsConsent()) return;
+  if (event === "search_performed") {
+    if (firstSearchCaptured) return;
+    firstSearchCaptured = true;
+    try {
+      if (sessionStorage.getItem(FIRST_SEARCH_KEY)) return;
+      sessionStorage.setItem(FIRST_SEARCH_KEY, "1");
+    } catch {
+      // The in-memory guard covers this page.
+    }
+  }
+  capture(event, {
+    locale,
+    device_class: getAnalyticsDeviceClass(),
+    ...(source && { source_surface: source }),
+  });
+}
+
+if (TOKEN && typeof window !== "undefined") {
+  if (!hasAnalyticsConsent()) resetIdentity();
+  subscribeToAnalyticsConsent(() => {
+    if (hasAnalyticsConsent()) return;
+    // SDK retries bypass before_send. Abort this instance's transport before
+    // shutdown so neither retries nor its final flush can make new requests.
+    captureRequests?.abort();
+    captureRequests = undefined;
+    const withdrawnClient = client;
+    client = undefined;
+    resetIdentity();
+    void withdrawnClient?.shutdown();
+  });
+}
