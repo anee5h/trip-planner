@@ -71,7 +71,16 @@ describe("destinationSearchParams", () => {
     expect(parsed.maxBudget).toBe(BUDGET_TIER_LIMITS.standard);
     expect(parsed.partySize).toBe(2);
     expect(parsed.currentPage).toBe(1);
-    expect(parsed.viewMode).toBe("grid");
+    expect(parsed.viewMode).toBe("split");
+  });
+
+  it("maps old view values onto the single Explore layout", () => {
+    const view = (value: string) =>
+      parseDestinationSearchParams(new URLSearchParams(`view=${value}`))
+        .viewMode;
+    expect(view("grid")).toBe("split");
+    expect(view("split")).toBe("split");
+    expect(view("map")).toBe("map");
   });
 
   it("normalizes legacy and unknown score sorts to Recommended", () => {

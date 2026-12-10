@@ -1,7 +1,10 @@
 import { expect, test } from "./fixtures";
 
 // KAI-442: desktop split view and the mobile floating Map pill.
-test("a cold Explore list paint does not load the map", async ({ page }) => {
+test("a cold phone Explore list paint does not load the map", async ({
+  page,
+}, testInfo) => {
+  test.skip(!testInfo.project.name.includes("mobile"), "desktop opens the map");
   const mapRequests: string[] = [];
   page.on("request", (request) => {
     if (/leaflet|DestinationMap/i.test(request.url())) {
@@ -13,23 +16,20 @@ test("a cold Explore list paint does not load the map", async ({ page }) => {
   expect(mapRequests).toEqual([]);
 });
 
-test("desktop split view shows the list and a sticky map and links hover to the pin", async ({
+test("desktop opens one layout: the list beside the map, linked by hover and click", async ({
   page,
 }, testInfo) => {
   test.skip(testInfo.project.name.includes("mobile"), "split is lg and up");
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto("/destinations");
-  const toggle = page.getByTestId("explore-view-toggle");
-  await expect(
-    toggle.getByRole("button", { name: /Split view/ }),
-  ).toBeVisible();
-  await toggle.getByRole("button", { name: /Split view/ }).click();
-
+  // No Grid / Split / Map toggle: there is one layout.
+  await expect(page.getByTestId("explore-view-toggle")).toHaveCount(0);
+  await expect(page.getByTestId("explore-map-pill")).toBeHidden();
   await expect(page.getByTestId("explore-split-map")).toBeVisible();
   await expect(page.locator(".leaflet-marker-icon").first()).toBeVisible();
-  await expect(
-    toggle.getByRole("button", { name: /Split view/ }),
-  ).toHaveAttribute("aria-pressed", "true");
+  // Old view=grid links land on the same layout.
+  await page.goto("/destinations?view=grid");
+  await expect(page.getByTestId("explore-split-map")).toBeVisible();
 
   const card = page.locator('[id^="explore-card-"]').first();
   await card.hover();
@@ -47,17 +47,13 @@ test("desktop split view shows the list and a sticky map and links hover to the 
   await expect(page.locator('[id^="explore-card-"].ring-2')).toHaveCount(1);
 });
 
-test("mobile shows a floating Map pill, no Split option, and a way back", async ({
+test("mobile shows a floating Map pill and a way back", async ({
   page,
 }, testInfo) => {
   test.skip(!testInfo.project.name.includes("mobile"), "mobile only");
   await page.goto("/destinations");
   await expect(page.getByTestId("destination-card").first()).toBeVisible();
-  await expect(
-    page.getByTestId("explore-view-toggle").getByRole("button", {
-      name: /Split view/,
-    }),
-  ).toBeHidden();
+  await expect(page.getByTestId("explore-view-toggle")).toHaveCount(0);
   const pill = page.getByTestId("explore-map-pill");
   await expect(pill).toBeVisible();
   await pill.click();
