@@ -135,10 +135,14 @@ async function openFirstRecommendation(page: Page, locale: Locale) {
 async function generateItinerary(page: Page, locale: Locale) {
   const copy = JOURNEY_COPY[locale];
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
-  await expect(page.getByTestId("trip-cost-breakdown")).toBeVisible();
+  // KAI-439b: transport sits in the cost tab; the cost breakdown and planner
+  // sit in the Day plan tab.
+  await page.locator("#detail-tab-cost").click();
   await expect(
     page.getByRole("tabpanel", { name: copy.logistics, exact: true }),
   ).toBeVisible();
+  await page.locator("#detail-tab-plan").click();
+  await expect(page.getByTestId("trip-cost-breakdown")).toBeVisible();
 
   await page.getByRole("button", { name: copy.customize }).click();
   await page.getByRole("button", { name: copy.generate }).click();

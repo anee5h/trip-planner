@@ -42,6 +42,8 @@ import { deriveTripDates } from "@/shared/services/recommendation/TravelConditio
 import { BUDGET_TIER_LIMITS } from "@/shared/types/planner";
 import type { Collection } from "@/shared/types/collection";
 import CollectionBadge from "@/shared/components/ui/CollectionBadge";
+import { DestinationDetailTabs } from "./components/DestinationDetailTabs";
+import { DestinationDetailStickyBar } from "./components/DestinationDetailStickyBar";
 import { DestinationHeroFacts } from "./components/DestinationHeroFacts";
 import { NewYearClosureNotice } from "@/shared/components/travel/NewYearClosureNotice";
 import { getCollectionById } from "@/shared/data/collections";
@@ -283,6 +285,16 @@ export type GroundMode = "train" | "shinkansen" | "bus" | "car" | "my_car";
 
 export type WikipediaPanelState =
   "idle" | "loading" | "success" | "unavailable" | "error";
+
+export type DetailTabId = "overview" | "cost" | "plan" | "map";
+const DETAIL_TAB_FOR_SECTION: Record<string, DetailTabId> = {
+  overview: "overview",
+  "before-you-go": "cost",
+  "plan-this-trip": "plan",
+  "top-sights": "map",
+  "go-next": "map",
+  "related-places": "map",
+};
 
 export function isDetailTransportModeAllowed(
   mode: string,
@@ -1392,6 +1404,34 @@ export default function DestinationDetails() {
     setPendingSave({ type: "destination_pair", group: comboGroup });
   };
 
+  const [activeTab, setActiveTab] = useState<DetailTabId>("overview");
+  const [heroElement, setHeroElement] = useState<HTMLDivElement | null>(null);
+  const [stickyTop, setStickyTop] = useState<number | null>(null);
+  // Old section anchors (#before-you-go, ...) open the tab that holds them.
+  useEffect(() => {
+    const sectionId = location.hash.slice(1);
+    const tab = DETAIL_TAB_FOR_SECTION[sectionId];
+    if (!tab) return;
+    setActiveTab(tab);
+    requestAnimationFrame(() =>
+      document.getElementById(sectionId)?.scrollIntoView(),
+    );
+  }, [location.hash]);
+  // Pin the decision bar once the hero has scrolled out of view.
+  useEffect(() => {
+    const hero = heroElement;
+    if (!hero || typeof IntersectionObserver === "undefined") return;
+    const observer = new IntersectionObserver(([entry]) => {
+      setStickyTop(
+        entry.isIntersecting
+          ? null
+          : (document.querySelector("header")?.getBoundingClientRect().height ??
+              0),
+      );
+    });
+    observer.observe(hero);
+    return () => observer.disconnect();
+  }, [heroElement]);
   const showSkeleton = useDelayedSkeleton(destLoading, 120);
 
   if (destLoading) {
@@ -1548,43 +1588,31 @@ export default function DestinationDetails() {
     (composedDetailRails.greatAdditions.length > 0 ||
       composedDetailRails.nearbyPlaces.length > 0 ||
       composedDetailRails.halfDaySiblings.length > 0);
-  const sectionNavItems = [
-    {
-      id: "overview",
-      label: locale === "ja" ? "概要" : "Overview",
-    },
-    {
-      id: "plan-this-trip",
-      label: locale === "ja" ? "計画" : "Plan",
-    },
-    ...(hasHubDiscovery
-      ? [
-          {
-            id: "top-sights",
-            label: locale === "ja" ? "見どころ" : "Things to do",
-          },
-        ]
+  const heroCostLabel =
+    heroCostValid && heroCostRange
+      ? `${heroEstimate?.estimateQuality === "verified" ? "" : locale === "ja" ? "約 " : "~"}${formatLocalizedJPYRange(heroCostRange, locale)}`
+      : undefined;
+  const heroCostPartial = Boolean(
+    heroEstimate?.completeness === "partial" ||
+    (() => {
+      const cost =
+        heroEstimate && glanceMode
+          ? getTransportDisplayCost(heroEstimate, glanceMode, partySize)
+          : undefined;
+      return cost?.completeness !== "unavailable" && cost?.tollsExcluded;
+    })(),
+  );
+  const detailTabs: { id: DetailTabId; label: string }[] = [
+    { id: "overview", label: t("destination.tabs.overview") },
+    { id: "cost", label: t("destination.tabs.cost") },
+    { id: "plan", label: t("destination.tabs.plan") },
+    ...(hasHubDiscovery || hasGoNext || hasRelatedPlaces
+      ? [{ id: "map" as const, label: t("destination.tabs.map") }]
       : []),
-    {
-      id: "before-you-go",
-      label: locale === "ja" ? "出発前" : "Before you go",
-    },
-    ...(hasGoNext
-      ? [
-          {
-            id: "go-next",
-            label: locale === "ja" ? "次に見る" : "Nearby",
-          },
-        ]
-      : hasRelatedPlaces
-        ? [
-            {
-              id: "related-places",
-              label: locale === "ja" ? "周辺" : "Nearby",
-            },
-          ]
-        : []),
   ];
+  const currentTab = detailTabs.some((tab) => tab.id === activeTab)
+    ? activeTab
+    : "overview";
   return (
     <div className="bg-slate-50 dark:bg-background min-h-screen">
       {relationshipCatalogueStatus === "error" && (
@@ -1620,7 +1648,10 @@ export default function DestinationDetails() {
         />
       )}
       {/* Hero Image Header */}
-      <div className="relative min-h-[300px] sm:min-h-[330px] md:min-h-[400px] w-full overflow-hidden flex flex-col justify-between">
+      <div
+        ref={setHeroElement}
+        className="relative min-h-[300px] sm:min-h-[330px] md:min-h-[400px] w-full overflow-hidden flex flex-col justify-between"
+      >
         {/* Top Header Bar for Back & Action Buttons */}
         <div className="absolute top-0 left-0 right-0 p-4 z-20 flex items-center justify-between pointer-events-none bg-gradient-to-b from-slate-950/80 via-slate-950/40 to-transparent">
           <Link
@@ -1747,27 +1778,8 @@ export default function DestinationDetails() {
                 ? heroModeLabel(glanceMode)
                 : undefined
             }
-            costRange={
-              heroCostValid && heroCostRange
-                ? `${heroEstimate?.estimateQuality === "verified" ? "" : locale === "ja" ? "約 " : "~"}${formatLocalizedJPYRange(heroCostRange, locale)}`
-                : undefined
-            }
-            costPartial={
-              heroEstimate?.completeness === "partial" ||
-              (() => {
-                const cost =
-                  heroEstimate && glanceMode
-                    ? getTransportDisplayCost(
-                        heroEstimate,
-                        glanceMode,
-                        partySize,
-                      )
-                    : undefined;
-                return (
-                  cost?.completeness !== "unavailable" && cost?.tollsExcluded
-                );
-              })()
-            }
+            costRange={heroCostLabel}
+            costPartial={heroCostPartial}
             partySize={partySize}
           />
 
@@ -1956,133 +1968,162 @@ export default function DestinationDetails() {
         </div>
       </div>
 
+      <DestinationDetailStickyBar
+        visible={stickyTop !== null}
+        top={stickyTop ?? 0}
+        travelTime={heroTravelTime}
+        costRange={heroCostLabel}
+        costPartial={heroCostPartial}
+        partySize={partySize}
+        ctaLabel={copy.addToItinerary}
+        onCta={handleAddToItinerary}
+      />
+
       <div className="container mx-auto max-w-6xl px-4 py-5 sm:py-8">
-        <nav
-          data-testid="destination-section-nav"
-          aria-label={
-            locale === "ja" ? "ページ内ナビゲーション" : "On this page"
-          }
-          className={`-mx-4 mb-5 flex overflow-x-auto px-4 pb-1 sm:mx-0 sm:mb-7 sm:gap-2 sm:px-0 ${
-            sectionNavItems.length >= 5 ? "gap-1" : "gap-2"
-          }`}
-        >
-          {sectionNavItems.map((item) => (
-            <a
-              key={item.id}
-              href={`#${item.id}`}
-              className="shrink-0 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-bold text-slate-600 transition-colors hover:border-emerald-300 hover:text-emerald-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-emerald-700 dark:hover:text-emerald-300"
-            >
-              {item.label}
-            </a>
-          ))}
-        </nav>
+        <DestinationDetailTabs
+          tabs={detailTabs}
+          active={currentTab}
+          onChange={setActiveTab}
+          ariaLabel={t("destination.tabs.label")}
+        />
         <div className="space-y-6 sm:space-y-8">
-          <DestinationDetailOverview
-            copy={copy}
-            wikiSummary={wikiSummary}
-            localizedDestination={localizedDestination}
-            t={t}
-            locale={locale}
-            destination={destination}
-            glanceTravelTime={glanceTravelTime}
-            glanceVisitDuration={glanceVisitDuration}
-            glanceOpeningHours={glanceOpeningHours}
-            openingHoursUnverified={openingHoursUnverified}
-            directionsHref={directionsHref}
-            directionsLabel={directionsLabel}
-            glanceOfficialWebsite={glanceOfficialWebsite}
-            parentDestination={parentDestination}
-            wikiFetched={wikiFetched}
-            wikiPanelState={wikiPanelState}
-            handleToggleWikipedia={handleToggleWikipedia}
-            isWikiExpanded={isWikiExpanded}
-            isWikiLoading={isWikiLoading}
-          />
-          <DestinationDetailPlanTrip
-            isHub={isHub}
-            locale={locale}
-            destination={destination}
-            partySize={partySize}
-            homeStationCoords={homeStationCoords}
-            selectedTransport={selectedTransport}
-            ferryTemporal={ferryTemporal}
-            activeTravelDate={activeTravelDate}
-            activeAdmissionSelection={activeAdmissionSelection}
-            childCount={childCount}
-            handleChildCountChange={handleChildCountChange}
-            setTicketSelectionOverride={setTicketSelectionOverride}
-            id={id}
-            handlePartySizeChange={handlePartySizeChange}
-            scheduledTransitOriginProductId={scheduledTransitOriginProductId}
-            duration={duration}
-            planningCarRoute={planningCarRoute}
-            planningCarCostOptions={planningCarCostOptions}
-            setGeneratedPlan={setGeneratedPlan}
-            requestTripSave={requestTripSave}
-            childDestinations={childDestinations}
-          />
-
-          <DestinationDetailHubDiscovery
-            hasHubDiscovery={hasHubDiscovery}
-            locale={locale}
-            localizedDestination={localizedDestination}
-            destination={destination}
-            composedDetailRails={composedDetailRails}
-            partySize={partySize}
-            estimateVisitDate={estimateVisitDate}
-            childCount={childCount}
-            activeCarMode={activeCarMode}
-            activePublicModes={activePublicModes}
-            copy={copy}
-            childDestinations={childDestinations}
-            areaGroups={areaGroups}
-          />
-          <DestinationDetailBeforeYouGo
-            locale={locale}
-            copy={copy}
-            showRatingsTab={showRatingsTab}
-            matchDetails={matchDetails}
-            availableModes={availableModes}
-            selectedTransport={selectedTransport}
-            setSelectedTransport={setSelectedTransport}
-            sameOriginAnchorDestination={sameOriginAnchorDestination}
-            localDisplayEstimate={localDisplayEstimate}
-            partialLocalJourney={partialLocalJourney}
-            ferryRouteKnown={ferryRouteKnown}
-            localAccessKnown={localAccessKnown}
-            isModeVisible={isModeVisible}
-            groundMinutesFor={groundMinutesFor}
-            formatGroundTime={formatGroundTime}
-            formatGroundCost={formatGroundCost}
-            ferryEstimate={ferryEstimate}
-            formatTransportRowCost={formatTransportRowCost}
-            flightEstimate={flightEstimate}
-            budgetFitNote={budgetFitNote}
-            destination={destination}
-            t={t}
-            getDestinationRating={getDestinationRating}
-            localizedDestination={localizedDestination}
-            loading={loading}
-            weatherError={weatherError}
-            forecast={forecast}
-            activeTravelDate={activeTravelDate}
-          />
-
-          <DestinationDetailGoNext
-            hasGoNext={hasGoNext}
-            locale={locale}
-            composedDetailRails={composedDetailRails}
-            destination={destination}
-            localizedDestination={localizedDestination}
-            copy={copy}
-            handleSaveCombination={handleSaveCombination}
-            partySize={partySize}
-            estimateVisitDate={estimateVisitDate}
-            childCount={childCount}
-            activeCarMode={activeCarMode}
-            activePublicModes={activePublicModes}
-            hasRelatedPlaces={hasRelatedPlaces}
-          />
+          <div
+            role="tabpanel"
+            hidden={currentTab !== "overview"}
+            id="detail-panel-overview"
+            aria-labelledby="detail-tab-overview"
+            className="space-y-6 sm:space-y-8"
+          >
+            <DestinationDetailOverview
+              copy={copy}
+              wikiSummary={wikiSummary}
+              localizedDestination={localizedDestination}
+              t={t}
+              locale={locale}
+              destination={destination}
+              glanceTravelTime={glanceTravelTime}
+              glanceVisitDuration={glanceVisitDuration}
+              glanceOpeningHours={glanceOpeningHours}
+              openingHoursUnverified={openingHoursUnverified}
+              directionsHref={directionsHref}
+              directionsLabel={directionsLabel}
+              glanceOfficialWebsite={glanceOfficialWebsite}
+              parentDestination={parentDestination}
+              wikiFetched={wikiFetched}
+              wikiPanelState={wikiPanelState}
+              handleToggleWikipedia={handleToggleWikipedia}
+              isWikiExpanded={isWikiExpanded}
+              isWikiLoading={isWikiLoading}
+            />
+          </div>
+          <div
+            role="tabpanel"
+            hidden={currentTab !== "cost"}
+            id="detail-panel-cost"
+            aria-labelledby="detail-tab-cost"
+            className="space-y-6 sm:space-y-8"
+          >
+            <DestinationDetailBeforeYouGo
+              locale={locale}
+              copy={copy}
+              showRatingsTab={showRatingsTab}
+              matchDetails={matchDetails}
+              availableModes={availableModes}
+              selectedTransport={selectedTransport}
+              setSelectedTransport={setSelectedTransport}
+              sameOriginAnchorDestination={sameOriginAnchorDestination}
+              localDisplayEstimate={localDisplayEstimate}
+              partialLocalJourney={partialLocalJourney}
+              ferryRouteKnown={ferryRouteKnown}
+              localAccessKnown={localAccessKnown}
+              isModeVisible={isModeVisible}
+              groundMinutesFor={groundMinutesFor}
+              formatGroundTime={formatGroundTime}
+              formatGroundCost={formatGroundCost}
+              ferryEstimate={ferryEstimate}
+              formatTransportRowCost={formatTransportRowCost}
+              flightEstimate={flightEstimate}
+              budgetFitNote={budgetFitNote}
+              destination={destination}
+              t={t}
+              getDestinationRating={getDestinationRating}
+              localizedDestination={localizedDestination}
+              loading={loading}
+              weatherError={weatherError}
+              forecast={forecast}
+              activeTravelDate={activeTravelDate}
+            />
+          </div>
+          <div
+            role="tabpanel"
+            hidden={currentTab !== "plan"}
+            id="detail-panel-plan"
+            aria-labelledby="detail-tab-plan"
+            className="space-y-6 sm:space-y-8"
+          >
+            <DestinationDetailPlanTrip
+              isHub={isHub}
+              locale={locale}
+              destination={destination}
+              partySize={partySize}
+              homeStationCoords={homeStationCoords}
+              selectedTransport={selectedTransport}
+              ferryTemporal={ferryTemporal}
+              activeTravelDate={activeTravelDate}
+              activeAdmissionSelection={activeAdmissionSelection}
+              childCount={childCount}
+              handleChildCountChange={handleChildCountChange}
+              setTicketSelectionOverride={setTicketSelectionOverride}
+              id={id}
+              handlePartySizeChange={handlePartySizeChange}
+              scheduledTransitOriginProductId={scheduledTransitOriginProductId}
+              duration={duration}
+              planningCarRoute={planningCarRoute}
+              planningCarCostOptions={planningCarCostOptions}
+              setGeneratedPlan={setGeneratedPlan}
+              requestTripSave={requestTripSave}
+              childDestinations={childDestinations}
+            />
+          </div>
+          {currentTab === "map" && (
+            <div
+              role="tabpanel"
+              id="detail-panel-map"
+              aria-labelledby="detail-tab-map"
+              className="space-y-6 sm:space-y-8"
+            >
+              <DestinationDetailHubDiscovery
+                hasHubDiscovery={hasHubDiscovery}
+                locale={locale}
+                localizedDestination={localizedDestination}
+                destination={destination}
+                composedDetailRails={composedDetailRails}
+                partySize={partySize}
+                estimateVisitDate={estimateVisitDate}
+                childCount={childCount}
+                activeCarMode={activeCarMode}
+                activePublicModes={activePublicModes}
+                copy={copy}
+                childDestinations={childDestinations}
+                areaGroups={areaGroups}
+              />
+              <DestinationDetailGoNext
+                hasGoNext={hasGoNext}
+                locale={locale}
+                composedDetailRails={composedDetailRails}
+                destination={destination}
+                localizedDestination={localizedDestination}
+                copy={copy}
+                handleSaveCombination={handleSaveCombination}
+                partySize={partySize}
+                estimateVisitDate={estimateVisitDate}
+                childCount={childCount}
+                activeCarMode={activeCarMode}
+                activePublicModes={activePublicModes}
+                hasRelatedPlaces={hasRelatedPlaces}
+              />
+            </div>
+          )}
         </div>
 
         {/* Quiet topic chips — de-emphasised, moved below the planning

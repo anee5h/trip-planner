@@ -9,6 +9,13 @@ import DestinationDetails from "../DestinationDetails";
 
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
 
+async function openMapTab() {
+  await act(async () => {
+    host.querySelector<HTMLButtonElement>("#detail-tab-map")?.click();
+    await flush(40);
+  });
+}
+
 function flush(ms = 80): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
@@ -521,6 +528,7 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
       retry?.click();
       await flush(220);
     });
+    await openMapTab();
     expect(host.textContent).toContain("Explore by area");
   });
 
@@ -529,6 +537,7 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
     await act(async () => {
       await flush(220);
     });
+    await openMapTab();
 
     const text = host.textContent ?? "";
     expect(text).toContain("大津市の見どころ");
@@ -553,14 +562,15 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
       (section) => section.getAttribute("data-section"),
     );
     expect(sections.indexOf("overview")).toBeGreaterThanOrEqual(0);
-    expect(sections.indexOf("plan-your-visit")).toBeGreaterThan(
+    // KAI-439b: panels follow the tab order (overview, cost, plan, map).
+    expect(sections.indexOf("before-you-go")).toBeGreaterThan(
       sections.indexOf("overview"),
+    );
+    expect(sections.indexOf("plan-your-visit")).toBeGreaterThan(
+      sections.indexOf("before-you-go"),
     );
     expect(sections.indexOf("top-sights")).toBeGreaterThan(
       sections.indexOf("plan-your-visit"),
-    );
-    expect(sections.indexOf("before-you-go")).toBeGreaterThan(
-      sections.indexOf("top-sights"),
     );
     expect(text).toContain("この街を計画");
   });
@@ -571,6 +581,7 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
     await act(async () => {
       await flush(220);
     });
+    await openMapTab();
 
     const text = host.textContent ?? "";
     expect(text).toContain("Top sights in Otsu City");

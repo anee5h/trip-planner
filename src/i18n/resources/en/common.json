@@ -845,6 +845,13 @@
       "seasonal": "Typical conditions for {{month}}",
       "mixed": "Origin forecast for {{day}} · typical conditions for {{month}}"
     },
+    "tabs": {
+      "label": "Destination sections",
+      "overview": "Overview",
+      "cost": "Getting there & cost",
+      "plan": "Day plan",
+      "map": "Map & nearby"
+    },
     "heroFacts": {
       "costForParty": "for {{count}}",
       "partial": "partial",
