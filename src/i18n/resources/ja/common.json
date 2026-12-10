@@ -797,6 +797,18 @@
     },
     "overnightMatches": "宿泊旅行のおすすめ",
     "overnightYourMatches": "あなたにぴったりの宿泊旅行",
+    "noMatch": {
+      "title": "{{duration}}で合う旅が見つかりません",
+      "titleFrom": "{{origin}}から行ける{{duration}}の旅が見つかりません",
+      "applied": "適用中の条件：{{filters}}",
+      "filterCustomBudget": "{{count}}人で合計{{amount}}",
+      "filterBudgetTier": "{{count}}人の「{{tier}}」の予算",
+      "filterCarOnly": "車のみ",
+      "raiseCustomBudget": "予算を{{amount}}に上げる",
+      "raiseBudgetTier": "「{{tier}}」にする",
+      "tryDuration": "{{duration}}にする",
+      "allowPublicTransport": "電車とバスも使う"
+    },
     "overnightNoResultsTitle": "宿泊旅行の目的地が見つかりません",
     "overnightNoResultsBody": "宿泊旅行の条件、コンテンツ、天候、予算に合う目的地が見つかりませんでした。予算や交通手段を広げるか、日帰りの期間を選んでください。",
     "day1Label": "1日目",
