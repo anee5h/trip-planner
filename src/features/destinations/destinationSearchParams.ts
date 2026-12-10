@@ -69,7 +69,9 @@ export const DEFAULT_DESTINATION_EXPLORER_STATE = {
   walkingIntensity: "all",
   suitabilities: [] as string[],
   interests: [] as string[],
-  viewMode: "grid" as "grid" | "split" | "map",
+  // Explore has one layout (list beside the map); "map" is the phone-only
+  // full-screen map. Old view=grid and view=split links land on the default.
+  viewMode: "split" as "split" | "map",
   currentPage: 1,
 };
 
@@ -325,7 +327,7 @@ export function parseDestinationSearchParams(
     walkingIntensity: params.get("walking") ?? defaults.walkingIntensity,
     suitabilities: params.getAll("suitability"),
     interests: params.getAll("interest"),
-    viewMode: view === "map" ? "map" : view === "split" ? "split" : "grid",
+    viewMode: view === "map" ? "map" : "split",
     currentPage: Math.max(
       1,
       Math.floor(parseNumber(params.get("page"), defaults.currentPage)),

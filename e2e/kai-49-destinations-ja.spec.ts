@@ -26,12 +26,8 @@ test.describe("KAI-49 Japanese Explore localization", () => {
     await expect(
       page.getByText("日本全国の旅先を探してみましょう。", { exact: false }),
     ).toHaveCount(1);
-    await expect(
-      page.getByRole("button", { name: "グリッド表示に切り替え" }),
-    ).toBeVisible();
-    await expect(
-      page.getByRole("button", { name: "マップ表示に切り替え" }),
-    ).toBeVisible();
+    // KAI-442: one layout, so no Grid / Map toggle in the header.
+    await expect(page.getByTestId("explore-view-toggle")).toHaveCount(0);
     await expect(page.locator("#results-grid")).toContainText(
       /該当する目的地：\d+件/,
     );

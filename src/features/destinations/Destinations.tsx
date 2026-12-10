@@ -16,7 +16,6 @@ import {
   Frown,
   Map as MapIcon,
   Grid,
-  Columns2,
   ChevronLeft,
   ChevronRight,
   CalendarDays,
@@ -257,7 +256,7 @@ export default function Destinations() {
   const [interests, setInterests] = useState<string[]>(
     initialExplorerState.interests,
   );
-  const [viewMode, setViewMode] = useState<"grid" | "split" | "map">(
+  const [viewMode, setViewMode] = useState<"split" | "map">(
     initialExplorerState.viewMode,
   );
   const [currentPage, setCurrentPage] = useState(
@@ -267,8 +266,13 @@ export default function Destinations() {
   // KAI-442: split view needs room; below lg it falls back to the list, so
   // small screens never load the map unless the traveller asks for it.
   const isLargeScreen = useIsLargeScreen();
-  const effectiveView =
-    viewMode === "split" && !isLargeScreen ? "grid" : viewMode;
+  // One layout on desktop: the list beside the map. On a phone the list is the
+  // default and a floating pill opens the full-screen map.
+  const effectiveView = isLargeScreen
+    ? "split"
+    : viewMode === "map"
+      ? "map"
+      : "grid";
   const [highlightedId, setHighlightedId] = useState<string | null>(null);
 
   // KAI-275: the EXPLICIT transport universe. `[]` + an active car mode is a
@@ -1414,58 +1418,6 @@ export default function Destinations() {
         description={t("ui.destinationsDescription")}
         descriptionClassName="hidden sm:block"
         stackActionsOnMobile
-        actions={
-          <div
-            role="group"
-            aria-label={t("ui.viewMode")}
-            data-testid="explore-view-toggle"
-            className="flex rounded-xl bg-slate-100 p-1 dark:bg-slate-800"
-          >
-            {(
-              [
-                {
-                  id: "grid",
-                  label: t("ui.grid"),
-                  aria: t("ui.gridView"),
-                  Icon: Grid,
-                  large: false,
-                },
-                {
-                  id: "split",
-                  label: t("ui.split"),
-                  aria: t("ui.splitView"),
-                  Icon: Columns2,
-                  large: true,
-                },
-                {
-                  id: "map",
-                  label: t("ui.map"),
-                  aria: t("ui.mapView"),
-                  Icon: MapIcon,
-                  large: false,
-                },
-              ] as const
-            ).map(({ id, label, aria, Icon, large }) => (
-              <button
-                key={id}
-                type="button"
-                onClick={() => setViewMode(id)}
-                aria-label={aria}
-                aria-pressed={effectiveView === id}
-                className={`min-h-11 items-center rounded-lg px-4 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-emerald-700 ${
-                  large ? "hidden lg:flex" : "flex"
-                } ${
-                  effectiveView === id
-                    ? "bg-white text-emerald-800 dark:bg-slate-900 dark:text-emerald-300"
-                    : "text-slate-600 hover:text-slate-800 dark:text-slate-300 dark:hover:text-slate-100"
-                }`}
-              >
-                <Icon className="mr-2 size-4" aria-hidden="true" />
-                {label}
-              </button>
-            ))}
-          </div>
-        }
       />
       <div className="mt-2 mb-6">
         <StationInput />
@@ -1802,7 +1754,7 @@ export default function Destinations() {
             type="button"
             data-testid="explore-map-pill"
             onClick={() =>
-              setViewMode(effectiveView === "map" ? "grid" : "map")
+              setViewMode(effectiveView === "map" ? "split" : "map")
             }
             className={`fixed left-1/2 z-30 ${
               (compareList?.length ?? 0) > 0 ? "bottom-44" : "bottom-24"

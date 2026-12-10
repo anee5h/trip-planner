@@ -237,17 +237,19 @@ describe("Fresh Explore — no origin, no URL params", () => {
 
     expect(text).toContain("目的地");
     expect(text).toContain("日本全国の旅先を探してみましょう。");
-    expect(text).toContain("グリッド");
+    // One layout (list beside the map): no Grid/Map toggle. The map pill is
+    // the phone entry point.
+    expect(text).not.toContain("グリッド");
     expect(text).toContain("マップ");
     expect(text).toMatch(/該当する目的地：\d+件/);
     expect(text).not.toMatch(
       /ui\.(?:destinations|destinationsDescription|grid|map)|Destinations|Find the perfect adventure|Switch to (?:grid|map) view|destinations matching|Top Rated|Highest Rated/i,
     );
     expect(
-      container.querySelector('[aria-label="グリッド表示に切り替え"]'),
-    ).not.toBeNull();
+      container.querySelector('[data-testid="explore-view-toggle"]'),
+    ).toBeNull();
     expect(
-      container.querySelector('[aria-label="マップ表示に切り替え"]'),
+      container.querySelector('[data-testid="explore-map-pill"]'),
     ).not.toBeNull();
   });
 
