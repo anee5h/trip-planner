@@ -1235,6 +1235,23 @@
     "deleteAccountSuccess": "Your account has been deleted."
   },
   "passport": {
+    "overview": {
+      "places": "Places visited",
+      "prefectures": "Prefectures",
+      "badges": "Badges",
+      "ofTotal": "of {{total}}",
+      "byRegion": "Prefectures by region",
+      "regionValue": "{{visited}} of {{total}}",
+      "seeMap": "See the map",
+      "recent": "Recent visits",
+      "allVisits": "Timeline",
+      "visitedOn": "Visited {{date}}",
+      "nextBadges": "Next badges",
+      "allBadges": "All badges",
+      "emptyTitle": "No visits yet",
+      "emptyBody": "Mark a place as visited and your progress shows up here.",
+      "browse": "Explore destinations"
+    },
     "signedOutTitle": "Sign in to view your travel passport",
     "signedOutDescription": "Track visited destinations, prefectures, and earn badges as you explore Japan."
   },
