@@ -2,6 +2,7 @@
 
 exports[`DestinationDetails section structure (KAI-439a characterisation) > renders ameya-yokocho sections in a stable order 1`] = `
 [
+  "testid:destination-hero-facts",
   "testid:destination-section-nav",
   "section:overview",
   "testid:destination-at-a-glance",
@@ -20,6 +21,7 @@ exports[`DestinationDetails section structure (KAI-439a characterisation) > rend
 
 exports[`DestinationDetails section structure (KAI-439a characterisation) > renders kamakura-city sections in a stable order 1`] = `
 [
+  "testid:destination-hero-facts",
   "testid:destination-section-nav",
   "section:overview",
   "testid:destination-at-a-glance",
@@ -40,6 +42,7 @@ exports[`DestinationDetails section structure (KAI-439a characterisation) > rend
 
 exports[`DestinationDetails section structure (KAI-439a characterisation) > renders naha-city sections in a stable order 1`] = `
 [
+  "testid:destination-hero-facts",
   "testid:destination-section-nav",
   "section:overview",
   "testid:destination-at-a-glance",

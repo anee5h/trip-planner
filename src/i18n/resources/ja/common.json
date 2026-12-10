@@ -845,7 +845,14 @@
       "seasonal": "{{month}}の平年並みの気候",
       "mixed": "{{day}}の出発地予報・{{month}}の平年並みの気候"
     },
+    "heroFacts": {
+      "costForParty": "{{count}}人分",
+      "partial": "一部のみ",
+      "travel": "移動",
+      "cost": "費用"
+    },
     "newYearClosure": {
+      "chip": "休業のお知らせ",
       "possible": "年末年始（12月28日〜1月4日頃）は休業の可能性があります。公式サイトでご確認ください。",
       "known": "休業期間（{{start}}〜{{end}}）が登録されています。訪問前に公式サイトでご確認ください。",
       "source": "公式サイト"

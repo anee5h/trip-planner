@@ -42,6 +42,7 @@ import { deriveTripDates } from "@/shared/services/recommendation/TravelConditio
 import { BUDGET_TIER_LIMITS } from "@/shared/types/planner";
 import type { Collection } from "@/shared/types/collection";
 import CollectionBadge from "@/shared/components/ui/CollectionBadge";
+import { DestinationHeroFacts } from "./components/DestinationHeroFacts";
 import { NewYearClosureNotice } from "@/shared/components/travel/NewYearClosureNotice";
 import { getCollectionById } from "@/shared/data/collections";
 import { sortCollections } from "@/shared/utils/collections";
@@ -74,7 +75,10 @@ import {
   type DestinationCombo,
 } from "@/shared/services/recommendation/DestinationCombinationService";
 import { composeDetailRails } from "@/shared/services/recommendation/RailCompositionService";
-import { formatLocalizedJPYRange } from "@/shared/services/budget/BudgetService";
+import {
+  formatLocalizedJPYRange,
+  isValidPriceRange,
+} from "@/shared/services/budget/BudgetService";
 import {
   budgetCapYen,
   classifyBudgetFit,
@@ -1450,6 +1454,49 @@ export default function DestinationDetails() {
       ? formatTravelEstimateLabel(localDisplayEstimate, locale)
       : undefined;
   })();
+
+  // KAI-359: hero facts use the same origin-aware travel time and trip
+  // estimate as the sections below. Unknown stays out; never shown as ¥0.
+  const heroTravelTime =
+    homeStationCoords &&
+    !sameOriginAnchorDestination &&
+    glanceTravelTime &&
+    glanceTravelTime !== "N/A" &&
+    // An uncertain estimate is not a travel time; the At a glance row owns it.
+    glanceTravelTime !==
+      formatTravelEstimateLabel(
+        { timeRange: [0, 0], evidence: "unknown" },
+        locale,
+      )
+      ? glanceTravelTime
+      : undefined;
+  const heroModeLabel = (mode: string) =>
+    mode === "train"
+      ? t("home.transportModes.train")
+      : mode === "shinkansen"
+        ? t("home.transportModes.shinkansen")
+        : mode === "bus"
+          ? t("home.transportModes.bus")
+          : mode === "flight"
+            ? t("home.transportModes.flight")
+            : mode === "ferry"
+              ? t("home.transportModes.ferry")
+              : mode === "car"
+                ? t("home.transportModes.car")
+                : mode === "my_car"
+                  ? t("home.transportModes.my_car")
+                  : undefined;
+  const heroEstimate =
+    homeStationCoords && glanceMode ? modeEstimate(glanceMode) : undefined;
+  const heroCostRange =
+    heroEstimate && heroEstimate.completeness !== "unavailable"
+      ? heroEstimate.total
+        ? ([heroEstimate.total.min, heroEstimate.total.max] as [number, number])
+        : heroEstimate.knownSubtotal
+      : undefined;
+  const heroCostValid = Boolean(
+    heroCostRange && isValidPriceRange(heroCostRange) && heroCostRange[1] > 0,
+  );
   const glanceVisitDuration = (() => {
     const visitHours = destination.recommendedVisitHours;
     if (
@@ -1665,7 +1712,8 @@ export default function DestinationDetails() {
                   : undefined
               }
               locale={locale}
-              className="mb-2 max-w-2xl rounded-lg bg-amber-50/95 px-3 py-2 shadow-sm dark:bg-slate-950/90"
+              compact
+              className="mb-2 inline-block max-w-2xl rounded-lg bg-amber-50/95 px-3 py-1 shadow-sm dark:bg-slate-950/90"
             />
           )}
 
@@ -1688,6 +1736,22 @@ export default function DestinationDetails() {
                   : `${destination.prefecture}, Japan`}
             </div>
           </div>
+
+          <DestinationHeroFacts
+            travelTime={heroTravelTime}
+            travelMode={
+              heroTravelTime && glanceMode
+                ? heroModeLabel(glanceMode)
+                : undefined
+            }
+            costRange={
+              heroCostValid && heroCostRange
+                ? formatLocalizedJPYRange(heroCostRange, locale)
+                : undefined
+            }
+            costPartial={heroEstimate?.completeness === "partial"}
+            partySize={partySize}
+          />
 
           {/* 3. Badges & Category Tags Row */}
           <div className="flex flex-wrap items-center gap-2 mb-4">
