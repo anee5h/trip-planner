@@ -1234,6 +1234,23 @@
     "deleteAccountSuccess": "アカウントが削除されました。"
   },
   "passport": {
+    "overview": {
+      "places": "訪れた場所",
+      "prefectures": "都道府県",
+      "badges": "バッジ",
+      "ofTotal": "/ {{total}}",
+      "byRegion": "地方ごとの都道府県",
+      "regionValue": "{{total}}のうち{{visited}}",
+      "seeMap": "地図を見る",
+      "recent": "最近の訪問",
+      "allVisits": "タイムライン",
+      "visitedOn": "{{date}}に訪問",
+      "nextBadges": "次のバッジ",
+      "allBadges": "すべてのバッジ",
+      "emptyTitle": "まだ訪問がありません",
+      "emptyBody": "訪れた場所を記録すると、ここに進み具合が表示されます。",
+      "browse": "目的地を探す"
+    },
     "signedOutTitle": "旅行パスポートを見るにはサインインしてください",
     "signedOutDescription": "訪れたスポットや都道府県を記録し、日本各地を探索しながらバッジを獲得できます。"
   },
