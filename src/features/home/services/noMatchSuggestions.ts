@@ -3,7 +3,6 @@ import type {
   PlannerControlsState,
 } from "@/shared/types/homePlannerState";
 import { HOME_TRIP_DURATION_OPTIONS } from "@/shared/types/tripDuration";
-import { DEFAULT_PUBLIC_MODES } from "@/shared/utils/transportPreferences";
 
 export type NoMatchCause = "customBudget" | "budgetTier" | "carOnly" | "other";
 
@@ -29,9 +28,9 @@ const TIERS: BudgetTier[] = ["economy", "standard", "comfortable", "luxury"];
 
 /** The filter most likely to have emptied the results, from the applied state. */
 export function noMatchCause(applied: PlannerControlsState): NoMatchCause {
+  if (!applied.publicTransport && applied.carMode !== "none") return "carOnly";
   if (applied.customBudgetCap !== undefined) return "customBudget";
   if (applied.budgetTier !== "luxury") return "budgetTier";
-  if (!applied.publicTransport && applied.carMode !== "none") return "carOnly";
   return "other";
 }
 
@@ -61,7 +60,8 @@ export function buildNoMatchSuggestions(
   } else if (cause === "carOnly") {
     suggestions.push({
       kind: "allowPublicTransport",
-      change: { publicTransport: true, publicModes: [...DEFAULT_PUBLIC_MODES] },
+      // Trains and buses only; flights and ferries stay a separate choice.
+      change: { publicTransport: true, publicModes: ["train", "bus"] },
     });
   }
 

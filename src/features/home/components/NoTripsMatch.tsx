@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { isOvernightDuration } from "@/shared/types/tripDuration";
 import { useLocale } from "@/shared/context/LocaleContext";
 import type { PlannerControlsState } from "@/shared/types/homePlannerState";
 import {
@@ -31,20 +32,27 @@ export function NoTripsMatch({
   const title = originLabel
     ? t("home.noMatch.titleFrom", { duration, origin: originLabel })
     : t("home.noMatch.title", { duration });
-  const reason =
+  // Say what is applied, not what caused it: the cause cannot be known here.
+  const filters = [
+    duration,
     cause === "customBudget" && applied.customBudgetCap !== undefined
-      ? t("home.noMatch.customBudget", {
+      ? t("home.noMatch.filterCustomBudget", {
           amount: yen(applied.customBudgetCap, locale),
           count: applied.partySize,
         })
-      : cause === "budgetTier"
-        ? t("home.noMatch.budgetTier", {
+      : applied.budgetTier !== "luxury"
+        ? t("home.noMatch.filterBudgetTier", {
             tier: t(`home.budgets.${applied.budgetTier}`),
             count: applied.partySize,
           })
-        : cause === "carOnly"
-          ? t("home.noMatch.carOnly")
-          : t("home.noMatch.other");
+        : undefined,
+    !applied.publicTransport && applied.carMode !== "none"
+      ? t("home.noMatch.filterCarOnly")
+      : undefined,
+  ]
+    .filter(Boolean)
+    .join(" · ");
+  const reason = t("home.noMatch.applied", { filters });
 
   const label = (suggestion: NoMatchSuggestion): string => {
     switch (suggestion.kind) {
@@ -78,6 +86,11 @@ export function NoTripsMatch({
       <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
         {reason}
       </p>
+      {isOvernightDuration(applied.tripDuration) && (
+        <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+          {t("home.overnightNoResultsBody")}
+        </p>
+      )}
       <div className="mt-4 flex flex-wrap gap-2">
         {buildNoMatchSuggestions(applied).map((suggestion) => (
           <button

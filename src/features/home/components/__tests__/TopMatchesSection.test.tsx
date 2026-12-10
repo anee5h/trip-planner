@@ -84,7 +84,7 @@ describe("TopMatchesSection empty results (KAI-467)", () => {
     );
     const box = host.querySelector('[data-testid="home-no-trips-match"]');
     expect(box?.textContent).toContain("home.noMatch.titleFrom");
-    expect(box?.textContent).toContain("home.noMatch.customBudget");
+    expect(box?.textContent).toContain("home.noMatch.applied");
     const buttons = box?.querySelectorAll("button") ?? [];
     expect(buttons.length).toBeLessThanOrEqual(2);
     act(() => (buttons[0] as HTMLButtonElement).click());

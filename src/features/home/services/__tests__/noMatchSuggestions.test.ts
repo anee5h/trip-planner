@@ -26,6 +26,17 @@ describe("noMatchCause", () => {
       ),
     ).toBe("carOnly");
   });
+  it("names car-only travel even on the default tier", () => {
+    expect(
+      noMatchCause(
+        base({
+          budgetTier: "standard",
+          publicTransport: false,
+          carMode: "rental",
+        }),
+      ),
+    ).toBe("carOnly");
+  });
   it("falls back to other", () => {
     expect(noMatchCause(base({ budgetTier: "luxury" }))).toBe("other");
   });
@@ -58,6 +69,8 @@ describe("buildNoMatchSuggestions", () => {
     );
     expect(first.kind).toBe("allowPublicTransport");
     expect(first.change.publicTransport).toBe(true);
+    // Trains and buses only; flights and ferries are not switched on.
+    expect(first.change.publicModes).toEqual(["train", "bus"]);
   });
 
   it("never offers more than two, and nothing past the ends", () => {
