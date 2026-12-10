@@ -34,6 +34,9 @@ const defaultMarkerIcon = L.icon({
 
 function FitDestinations({ destinations }: { destinations: Destination[] }) {
   const map = useMap();
+  // Refit only when the set of places changes, not when the array is rebuilt
+  // (for example while a card is hovered in the split view).
+  const key = destinations.map((d) => d.id).join(",");
   useEffect(() => {
     if (destinations.length === 1 && destinations[0].coordinates) {
       map.setView(
@@ -46,7 +49,8 @@ function FitDestinations({ destinations }: { destinations: Destination[] }) {
       );
       map.fitBounds(bounds, { padding: [50, 50], maxZoom: 15 });
     }
-  }, [destinations, map]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [key, map]);
   return null;
 }
 

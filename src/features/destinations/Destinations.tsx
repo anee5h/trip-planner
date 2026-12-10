@@ -150,7 +150,8 @@ import {
 } from "@/features/destinations/destinationSearchParams";
 
 function useIsLargeScreen(): boolean {
-  const query = "(min-width: 1024px)";
+  // 64rem, like Tailwind's lg, so the font size cannot split the two apart.
+  const query = "(min-width: 64rem)";
   const [matches, setMatches] = useState(
     () =>
       typeof window !== "undefined" &&
@@ -193,6 +194,7 @@ export default function Destinations() {
     homeStationTransportZoneId,
     originSource,
     destinationRatings,
+    compareList,
   } = useTripStore();
   const { locale } = useLocale();
   const { t } = useTranslation();
@@ -1802,7 +1804,9 @@ export default function Destinations() {
             onClick={() =>
               setViewMode(effectiveView === "map" ? "grid" : "map")
             }
-            className="fixed bottom-24 left-1/2 z-30 inline-flex min-h-11 -translate-x-1/2 items-center gap-2 rounded-full bg-slate-900 px-5 text-sm font-semibold text-white shadow-lg focus-visible:outline-2 focus-visible:outline-emerald-400 lg:hidden"
+            className={`fixed left-1/2 z-30 ${
+              (compareList?.length ?? 0) > 0 ? "bottom-44" : "bottom-24"
+            } inline-flex min-h-11 -translate-x-1/2 items-center gap-2 rounded-full bg-slate-900 px-5 text-sm font-semibold text-white shadow-lg focus-visible:outline-2 focus-visible:outline-emerald-400 lg:hidden`}
           >
             {effectiveView === "map" ? (
               <Grid className="size-4" aria-hidden="true" />
