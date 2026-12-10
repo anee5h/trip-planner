@@ -129,11 +129,11 @@ test.describe("KAI-68 destination deep-link + title sync", () => {
 test.describe("KAI-68 JA locale deep link", () => {
   test.use({ locale: "ja-JP" });
 
-  test("JA navigation to a published destination renders with Japanese title copy", async ({
+  test("JA deep link to a published destination renders with Japanese title copy", async ({
     page,
   }) => {
     await mockForecast(page);
-    await page.goto("/destinations/tokyo-station-chiyoda");
+    await page.goto("/ja/destinations/tokyo-station-chiyoda");
 
     // KAI-93: destination must not dead-end in JA.
     const deadEndMessage =
@@ -147,6 +147,31 @@ test.describe("KAI-68 JA locale deep link", () => {
     // Title sync uses the localized name in JA.
     await expect.poll(() => page.title()).toContain("東京駅");
     await expect.poll(() => page.title()).toContain("Meguruto");
+  });
+
+  test("an English deep link offers the same Japanese page without redirecting", async ({
+    page,
+  }) => {
+    await mockForecast(page);
+    await page.goto("/destinations/tokyo-station-chiyoda?date=2026-12-13");
+    await expect(page).toHaveURL(
+      /\/destinations\/tokyo-station-chiyoda\?date=2026-12-13$/,
+    );
+    await expect(page.locator("html")).toHaveAttribute("lang", "en");
+    const banner = page.getByRole("complementary", {
+      name: "Japanese version available",
+    });
+    await expect(banner).toBeVisible();
+    const link = banner.getByRole("link", { name: "日本語で見る" });
+    await expect(link).toHaveAttribute(
+      "href",
+      "/ja/destinations/tokyo-station-chiyoda?date=2026-12-13",
+    );
+    await link.click();
+    await expect(page).toHaveURL(
+      /\/ja\/destinations\/tokyo-station-chiyoda\?date=2026-12-13$/,
+    );
+    await expect(page.locator("html")).toHaveAttribute("lang", "ja");
   });
 });
 
@@ -195,19 +220,17 @@ test.describe("KAI-101 localized share URLs", () => {
     await expect(page.locator("html")).toHaveAttribute("lang", "en");
   });
 
-  test("a stored Japanese preference redirects unprefixed URLs to /ja even for an English browser", async ({
+  test("an explicit English URL stays English despite a stored Japanese preference", async ({
     page,
   }) => {
-    // Simulates a returning user who chose Japanese (stored preference) and
-    // lands on a canonical English URL: the UI must not stay Japanese at an
-    // unprefixed URL whose crawler metadata is English.
+    // Shared URLs stay in the locale encoded by their path.
     await page.addInitScript(() => localStorage.setItem("meguruto-lang", "ja"));
     await mockForecast(page);
     await page.goto("/destinations/tokyo-station-chiyoda");
 
-    await expect(page).toHaveURL(/\/ja\/destinations\/tokyo-station-chiyoda/);
+    await expect(page).toHaveURL(/\/destinations\/tokyo-station-chiyoda$/);
     await expect(page.getByRole("heading", { level: 1 })).toContainText(
-      "東京駅",
+      "Tokyo Station",
     );
   });
 

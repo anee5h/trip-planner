@@ -41,10 +41,10 @@ test.describe("KAI-93 Japanese destination availability", () => {
     await mockForecast(page);
   });
 
-  test("direct Japanese navigation to abashiri-city renders detail content and no dead-end", async ({
+  test("direct Japanese URL to abashiri-city renders detail content and no dead-end", async ({
     page,
   }) => {
-    await page.goto("/destinations/abashiri-city");
+    await page.goto("/ja/destinations/abashiri-city");
 
     // The destination detail header must be visible with the destination name
     const heading = page.getByRole("heading", {

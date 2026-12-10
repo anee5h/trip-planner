@@ -269,9 +269,9 @@ export function HomePlannerStateProvider({
 
   const applyQuickStart = useCallback(
     (intent: "train" | "weekend" | "drive" | "budget") => {
-      const next: PlannerControlsState = {
-        ...createDefaultPlannerControls(),
-        publicModes: [...DEFAULT_PUBLIC_MODES],
+      // A preset overrides only the fields it names; everything else the user
+      // has applied (party size, transport, duration, filters) is kept.
+      const presetFields: Partial<PlannerControlsState> = {
         ...(intent === "train"
           ? {
               tripDuration: "halfDay" as const,
@@ -290,18 +290,23 @@ export function HomePlannerStateProvider({
           : {}),
         ...(intent === "budget" ? { customBudgetCap: 10_000 } : {}),
       };
-      setDraftState(next);
+      const next: PlannerControlsState = { ...appliedState, ...presetFields };
+      // Unsubmitted Refine edits survive; only the preset's fields are written.
+      setDraftState((previous) => ({ ...previous, ...presetFields }));
       setAppliedState(next);
       setHasUserApplied(true);
-      onTransportPreferencesPersist?.(
-        resolveTransportSelection(
-          next.publicTransport,
-          next.carMode,
-          next.publicModes,
-        ),
-      );
+      // Only presets that choose transport may overwrite the saved preference.
+      if (intent === "train" || intent === "drive") {
+        onTransportPreferencesPersist?.(
+          resolveTransportSelection(
+            next.publicTransport,
+            next.carMode,
+            next.publicModes,
+          ),
+        );
+      }
     },
-    [onTransportPreferencesPersist],
+    [appliedState, onTransportPreferencesPersist],
   );
 
   const setVibe = useCallback((vibe: string) => {
