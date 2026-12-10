@@ -269,11 +269,10 @@ export function HomePlannerStateProvider({
 
   const applyQuickStart = useCallback(
     (intent: "train" | "weekend" | "drive" | "budget") => {
+      // A preset overrides only the fields it names; everything else the user
+      // has applied (party size, transport, duration, filters) is kept.
       const next: PlannerControlsState = {
-        ...createDefaultPlannerControls(),
-        // Group size is a fact about the traveller, not something a preset owns.
-        partySize: appliedState.partySize,
-        publicModes: [...DEFAULT_PUBLIC_MODES],
+        ...appliedState,
         ...(intent === "train"
           ? {
               tripDuration: "halfDay" as const,
@@ -306,7 +305,7 @@ export function HomePlannerStateProvider({
         );
       }
     },
-    [appliedState.partySize, onTransportPreferencesPersist],
+    [appliedState, onTransportPreferencesPersist],
   );
 
   const setVibe = useCallback((vibe: string) => {

@@ -91,18 +91,29 @@ describe("HomePlannerStateProvider", () => {
     expect(getState().appliedState.tripDuration).toBe("halfDay");
     expect(getState().appliedState.carMode).toBe("none");
     expect(getState().appliedState.publicTransport).toBe(true);
-    expect(getState().appliedState.vibe).toBe("any");
-    expect(getState().appliedState.customBudgetCap).toBeUndefined();
+    // Filters a preset does not name are kept.
+    expect(getState().appliedState.vibe).toBe("nature");
+    expect(getState().appliedState.customBudgetCap).toBe(10_000);
 
     act(() => getState().applyQuickStart("weekend"));
     expect(getState().appliedState.tripDuration).toBe("2d1n");
     expect(getState().appliedState.carMode).toBe("none");
     expect(getState().appliedState.publicTransport).toBe(true);
-    expect(getState().appliedState.customBudgetCap).toBeUndefined();
 
     act(() => getState().applyQuickStart("budget"));
-    expect(getState().appliedState.tripDuration).toBe("halfDay");
+    expect(getState().appliedState.tripDuration).toBe("2d1n");
     expect(getState().appliedState.customBudgetCap).toBe(10_000);
+  });
+
+  it("keeps a car-only choice through the budget and weekend quick starts", () => {
+    const getState = renderState();
+    act(() => getState().applyQuickStart("drive"));
+    act(() => getState().applyQuickStart("budget"));
+    expect(getState().appliedState.carMode).toBe("rental");
+    expect(getState().appliedState.publicTransport).toBe(false);
+    act(() => getState().applyQuickStart("weekend"));
+    expect(getState().appliedState.carMode).toBe("rental");
+    expect(getState().appliedState.publicTransport).toBe(false);
   });
 
   it("does not apply unsubmitted Refine changes with a quick start", () => {
