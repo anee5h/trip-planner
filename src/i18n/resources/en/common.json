@@ -798,6 +798,18 @@
     },
     "overnightMatches": "Overnight getaways",
     "overnightYourMatches": "Your best overnight getaways",
+    "noMatch": {
+      "title": "No {{duration}} trips match",
+      "titleFrom": "No {{duration}} trips from {{origin}} match",
+      "applied": "Applied: {{filters}}",
+      "filterCustomBudget": "{{amount}} total for {{count}} travellers",
+      "filterBudgetTier": "{{tier}} budget for {{count}} travellers",
+      "filterCarOnly": "car only",
+      "raiseCustomBudget": "Raise budget to {{amount}}",
+      "raiseBudgetTier": "Try {{tier}}",
+      "tryDuration": "Try {{duration}}",
+      "allowPublicTransport": "Allow trains and buses"
+    },
     "overnightNoResultsTitle": "No overnight destinations found",
     "overnightNoResultsBody": "No destination met the overnight travel, content, weather and budget constraints. Try widening your budget or transport, or choose a day duration.",
     "day1Label": "Day 1",
@@ -855,6 +867,12 @@
       "map": "Map & nearby"
     },
     "heroFacts": {
+      "hours": "Hours",
+      "entry": "Entry",
+      "free": "Free",
+      "partOf": "Part of {{name}}",
+      "makeDay": "Make it a day",
+      "makeDayBody": "See the {{name}} trip and what else is nearby.",
       "costForParty": "for {{count}}",
       "partial": "partial",
       "travel": "Travel",
@@ -1153,6 +1171,10 @@
     "noCanonicalDatesForCalendar": "Set the trip dates before exporting it to a calendar"
   },
   "settings": {
+    "sectionsLabel": "Settings sections",
+    "summaryData": "Export or delete your data",
+    "privacyLink": "Privacy",
+    "backToSections": "All settings",
     "fullName": "Full name",
     "fullNamePlaceholder": "Your full name",
     "username": "Username",

@@ -798,6 +798,18 @@
     },
     "overnightMatches": "宿泊旅行のおすすめ",
     "overnightYourMatches": "あなたにぴったりの宿泊旅行",
+    "noMatch": {
+      "title": "{{duration}}で合う旅が見つかりません",
+      "titleFrom": "{{origin}}から行ける{{duration}}の旅が見つかりません",
+      "applied": "適用中の条件：{{filters}}",
+      "filterCustomBudget": "{{count}}人で合計{{amount}}",
+      "filterBudgetTier": "{{count}}人の「{{tier}}」の予算",
+      "filterCarOnly": "車のみ",
+      "raiseCustomBudget": "予算を{{amount}}に上げる",
+      "raiseBudgetTier": "「{{tier}}」にする",
+      "tryDuration": "{{duration}}にする",
+      "allowPublicTransport": "電車とバスも使う"
+    },
     "overnightNoResultsTitle": "宿泊旅行の目的地が見つかりません",
     "overnightNoResultsBody": "宿泊旅行の条件、コンテンツ、天候、予算に合う目的地が見つかりませんでした。予算や交通手段を広げるか、日帰りの期間を選んでください。",
     "day1Label": "1日目",
@@ -855,6 +867,12 @@
       "map": "地図と周辺"
     },
     "heroFacts": {
+      "hours": "営業時間",
+      "entry": "入場料",
+      "free": "無料",
+      "partOf": "{{name}}の一部",
+      "makeDay": "一日の旅にする",
+      "makeDayBody": "{{name}}の旅と、周辺のおすすめを見る。",
       "costForParty": "{{count}}人分",
       "partial": "一部のみ",
       "travel": "移動",
@@ -1153,6 +1171,10 @@
     "noCanonicalDatesForCalendar": "カレンダーに書き出す前に旅程の日程を設定してください"
   },
   "settings": {
+    "sectionsLabel": "設定のセクション",
+    "summaryData": "データの書き出しと削除",
+    "privacyLink": "プライバシー",
+    "backToSections": "設定の一覧",
     "fullName": "名前",
     "fullNamePlaceholder": "お名前を入力",
     "username": "ユーザー名",

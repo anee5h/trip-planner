@@ -147,6 +147,19 @@ describe("HomePlannerStateProvider", () => {
     expect(persist).toHaveBeenCalledTimes(1);
   });
 
+  it("applies one suggestion change and keeps the rest (KAI-467)", () => {
+    const getState = renderState();
+    act(() => getState().setPartySize(4));
+    act(() => getState().setCustomBudgetCap(5000));
+    act(() => getState().applyPlannerState());
+    act(() => getState().applyPlannerChange({ customBudgetCap: 8000 }));
+    expect(getState().appliedState.customBudgetCap).toBe(8000);
+    expect(getState().appliedState.partySize).toBe(4);
+    expect(getState().appliedState.tripDuration).toBe("halfDay");
+    expect(getState().draftState.customBudgetCap).toBe(8000);
+    expect(getState().hasUserApplied).toBe(true);
+  });
+
   it("keeps the applied party size through a quick start", () => {
     const getState = renderState();
     act(() => getState().setPartySize(4));

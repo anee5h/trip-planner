@@ -40,6 +40,7 @@ function renderWithLeadRange(
         <TopMatchesSection
           recommendations={[lead]}
           hasUserApplied
+          onApplyChange={() => {}}
           appliedState={
             {
               tripDuration,
@@ -52,6 +53,44 @@ function renderWithLeadRange(
   });
   return host.textContent ?? "";
 }
+
+describe("TopMatchesSection empty results (KAI-467)", () => {
+  it("names the filter and applies one suggestion", () => {
+    const host = document.createElement("div");
+    const root = createRoot(host);
+    const onApply = vi.fn();
+    act(() =>
+      root.render(
+        <MemoryRouter>
+          <TopMatchesSection
+            recommendations={[]}
+            originLabel="Tokyo Station"
+            hasUserApplied
+            onApplyChange={onApply}
+            appliedState={
+              {
+                tripDuration: "fullDay",
+                publicModes: [],
+                publicTransport: true,
+                carMode: "none",
+                budgetTier: "standard",
+                customBudgetCap: 5000,
+                partySize: 2,
+              } as unknown as ResolvedPlannerState
+            }
+          />
+        </MemoryRouter>,
+      ),
+    );
+    const box = host.querySelector('[data-testid="home-no-trips-match"]');
+    expect(box?.textContent).toContain("home.noMatch.titleFrom");
+    expect(box?.textContent).toContain("home.noMatch.applied");
+    const buttons = box?.querySelectorAll("button") ?? [];
+    expect(buttons.length).toBeLessThanOrEqual(2);
+    act(() => (buttons[0] as HTMLButtonElement).click());
+    expect(onApply).toHaveBeenCalledWith({ customBudgetCap: 8000 });
+  });
+});
 
 describe("TopMatchesSection range explanation", () => {
   it("explains a valid lead range", () => {

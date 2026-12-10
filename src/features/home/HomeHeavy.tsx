@@ -92,7 +92,7 @@ export default function HeavyHome({
     return `${year}-${month}-${day}`;
   }, [ferryTemporal]);
 
-  const { resolvedDraft, resolvedApplied, hasUserApplied } =
+  const { resolvedDraft, resolvedApplied, hasUserApplied, applyPlannerChange } =
     useTripPlannerState(user, forecastSelection);
 
   const selectedDate =
@@ -282,6 +282,7 @@ export default function HeavyHome({
           appliedState={resolvedApplied}
           travelDate={selectedDate}
           viewAllDate={selectedDate}
+          onApplyChange={applyPlannerChange}
         />
       ) : liteError ? (
         // KAI-132: the lite catalogue failed to load — this is NOT
