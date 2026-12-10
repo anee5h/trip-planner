@@ -8,6 +8,8 @@ interface DestinationDetailStickyBarProps {
   costRange?: string;
   costPartial?: boolean;
   partySize: number;
+  hours?: string;
+  entry?: { label: string; estimated: boolean };
   ctaLabel: string;
   onCta: () => void;
 }
@@ -20,6 +22,8 @@ export function DestinationDetailStickyBar({
   costRange,
   costPartial = false,
   partySize,
+  hours,
+  entry,
   ctaLabel,
   onCta,
 }: DestinationDetailStickyBarProps) {
@@ -37,6 +41,26 @@ export function DestinationDetailStickyBar({
             <div className="flex min-w-0 items-baseline gap-1.5">
               <dt className="sr-only">{t("destination.heroFacts.travel")}</dt>
               <dd className="truncate">{travelTime}</dd>
+            </div>
+          )}
+          {hours && (
+            <div className="flex min-w-0 items-baseline gap-1.5">
+              <dt className="sr-only">{t("destination.heroFacts.hours")}</dt>
+              <dd className="truncate">{hours}</dd>
+            </div>
+          )}
+          {entry && (
+            <div className="flex min-w-0 items-baseline gap-1.5">
+              <dt className="sr-only">{t("destination.heroFacts.entry")}</dt>
+              <dd className="truncate">
+                {entry.label}
+                {entry.estimated && (
+                  <span className="font-medium text-slate-600 dark:text-slate-300">
+                    {" · "}
+                    {t("ui.evidenceStates.estimated")}
+                  </span>
+                )}
+              </dd>
             </div>
           )}
           {costRange && (
