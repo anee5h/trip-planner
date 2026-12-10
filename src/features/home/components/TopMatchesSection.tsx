@@ -60,6 +60,19 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
         )
       : undefined;
 
+  // Only name the cost parts this lead's range really includes.
+  const transportCovered =
+    lead?.estimatedCostTransportIncluded === true &&
+    lead.estimatedCostTransportScope === "complete";
+  const rangeItems = [
+    transportCovered && t("home.rangeItemTransport"),
+    t("home.rangeItemAdmissions"),
+    t("home.rangeItemMeals"),
+    isOvernight && t("home.rangeItemStay"),
+  ]
+    .filter(Boolean)
+    .join(locale === "ja" ? "、" : ", ");
+
   // Serializes applied filters to search params without serializing actual forecast weather
   const searchParamsString = serializePlannerSearchParams({
     vibe: appliedState.vibe,
@@ -142,7 +155,9 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
             <h3 className="font-bold text-slate-900 dark:text-white">
               {t("home.rangeExplanationTitle", { range: leadRangeLabel })}
             </h3>
-            <p className="mt-2 max-w-4xl">{t("home.rangeExplanationBody")}</p>
+            <p className="mt-2 max-w-4xl">
+              {t("home.rangeExplanationBody", { items: rangeItems })}
+            </p>
           </div>
         )}
       </div>

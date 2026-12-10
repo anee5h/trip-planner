@@ -12,17 +12,28 @@ import { TopMatchesSection } from "../TopMatchesSection";
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
 
 vi.mock("react-i18next", () => ({
-  useTranslation: () => ({ t: (key: string) => key }),
+  useTranslation: () => ({
+    t: (key: string, o?: { items?: string }) =>
+      o?.items ? `${key}:${o.items}` : key,
+  }),
 }));
 vi.mock("@/shared/context/LocaleContext", () => ({
   useLocale: () => ({ locale: "en" }),
 }));
 vi.mock("../HomeMatchCard", () => ({ default: () => null }));
 
-function renderWithLeadRange(range: unknown) {
+function renderWithLeadRange(
+  range: unknown,
+  extra: object = {},
+  tripDuration = "fullDay",
+) {
   const host = document.createElement("div");
   const root = createRoot(host);
-  const lead = { id: "a", estimatedCostRange: range } as unknown as Destination;
+  const lead = {
+    id: "a",
+    estimatedCostRange: range,
+    ...extra,
+  } as unknown as Destination;
   act(() => {
     root.render(
       <MemoryRouter>
@@ -31,7 +42,7 @@ function renderWithLeadRange(range: unknown) {
           hasUserApplied
           appliedState={
             {
-              tripDuration: "day",
+              tripDuration,
               publicModes: [],
             } as unknown as ResolvedPlannerState
           }
@@ -55,4 +66,37 @@ describe("TopMatchesSection range explanation", () => {
       expect(renderWithLeadRange(range)).not.toContain("home.rangeExplanation");
     },
   );
+
+  it("names transport only when the lead range includes it", () => {
+    const withTransport = renderWithLeadRange([3000, 9000], {
+      estimatedCostTransportIncluded: true,
+      estimatedCostTransportScope: "complete",
+    });
+    expect(withTransport).toContain("home.rangeItemTransport");
+    for (const extra of [
+      { estimatedCostTransportIncluded: false },
+      {
+        estimatedCostTransportIncluded: true,
+        estimatedCostTransportScope: "corridor_only",
+      },
+      {
+        estimatedCostTransportIncluded: true,
+        estimatedCostTransportScope: "unknown",
+      },
+      {},
+    ]) {
+      expect(renderWithLeadRange([3000, 9000], extra)).not.toContain(
+        "home.rangeItemTransport",
+      );
+    }
+  });
+
+  it("names overnight stays only for overnight trips", () => {
+    expect(renderWithLeadRange([3000, 9000])).not.toContain(
+      "home.rangeItemStay",
+    );
+    expect(renderWithLeadRange([3000, 9000], {}, "2d1n")).toContain(
+      "home.rangeItemStay",
+    );
+  });
 });
