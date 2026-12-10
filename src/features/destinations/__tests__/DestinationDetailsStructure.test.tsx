@@ -72,16 +72,6 @@ const wikipediaMock = vi.hoisted(() => ({
   fetchSummary: vi.fn(),
 }));
 
-const validWikipediaSummary = {
-  extract:
-    "A trustworthy destination article with enough detail for the summary card.",
-  url: "https://en.wikipedia.org/wiki/Example_Destination",
-  title: "Example Destination",
-  language: "en" as const,
-  confidence: "high" as const,
-  matchMethod: "exact-title" as const,
-};
-
 vi.mock("@/shared/services/wikipedia/WikipediaService", () => ({
   WikipediaService: wikipediaMock,
 }));
@@ -119,10 +109,7 @@ vi.mock("@/shared/components/ui/LazyImage", () => ({
 
 import destinationIndex from "@/shared/data/destinations-index.json";
 import relationshipIndex from "@/shared/data/destination-relationships.json";
-import {
-  DestinationRelationshipService,
-  resetRelationshipIndexForTests,
-} from "@/shared/services/destination/DestinationRelationshipService";
+import { resetRelationshipIndexForTests } from "@/shared/services/destination/DestinationRelationshipService";
 const records = new Map(
   (destinationIndex as { id: string }[]).map((d) => [d.id, d]),
 );
