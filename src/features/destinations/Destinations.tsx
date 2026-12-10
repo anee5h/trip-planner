@@ -1600,7 +1600,7 @@ export default function Destinations() {
         <Suspense
           fallback={
             <div className="flex h-[520px] items-center justify-center rounded-2xl border border-slate-200 bg-slate-50 text-sm text-slate-500 dark:border-slate-800 dark:bg-slate-900">
-              {locale === "ja" ? "地図を読み込み中…" : "Loading map…"}
+              {t("ui.loadingMap")}
             </div>
           }
         >
@@ -1777,7 +1777,7 @@ export default function Destinations() {
               <Suspense
                 fallback={
                   <div className="flex h-full items-center justify-center bg-slate-50 text-sm text-slate-500 dark:bg-slate-900">
-                    {locale === "ja" ? "地図を読み込み中…" : "Loading map…"}
+                    {t("ui.loadingMap")}
                   </div>
                 }
               >

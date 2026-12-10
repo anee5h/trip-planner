@@ -1040,6 +1040,7 @@
     "destinationsMatching_other": "{{count}} destinations matching",
     "noDestinationsFound": "No destinations match the selected filters.",
     "noDestinationsFoundHint": "Try adjusting your search terms or clearing some filters.",
+    "loadingMap": "Loading map…",
     "viewMode": "Results view",
     "split": "Split",
     "splitView": "Split view: list and map",

@@ -1040,6 +1040,7 @@
     "destinationsMatching_other": "該当する目的地：{{count}}件",
     "noDestinationsFound": "条件に一致する目的地が見つかりませんでした。",
     "noDestinationsFoundHint": "検索条件を変更するか、フィルターを解除してお試しください。",
+    "loadingMap": "地図を読み込み中…",
     "viewMode": "表示の切り替え",
     "split": "分割",
     "splitView": "分割表示：一覧と地図",
