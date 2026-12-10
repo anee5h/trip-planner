@@ -1487,7 +1487,9 @@ export default function DestinationDetails() {
                   ? t("home.transportModes.my_car")
                   : undefined;
   const heroEstimate =
-    homeStationCoords && glanceMode ? modeEstimate(glanceMode) : undefined;
+    homeStationCoords && glanceMode && !sameOriginAnchorDestination
+      ? modeEstimate(glanceMode)
+      : undefined;
   const heroCostRange =
     heroEstimate && heroEstimate.completeness !== "unavailable"
       ? heroEstimate.total
@@ -1746,10 +1748,25 @@ export default function DestinationDetails() {
             }
             costRange={
               heroCostValid && heroCostRange
-                ? formatLocalizedJPYRange(heroCostRange, locale)
+                ? `${heroEstimate?.estimateQuality === "verified" ? "" : locale === "ja" ? "約 " : "~"}${formatLocalizedJPYRange(heroCostRange, locale)}`
                 : undefined
             }
-            costPartial={heroEstimate?.completeness === "partial"}
+            costPartial={
+              heroEstimate?.completeness === "partial" ||
+              (() => {
+                const cost =
+                  heroEstimate && glanceMode
+                    ? getTransportDisplayCost(
+                        heroEstimate,
+                        glanceMode,
+                        partySize,
+                      )
+                    : undefined;
+                return (
+                  cost?.completeness !== "unavailable" && cost?.tollsExcluded
+                );
+              })()
+            }
             partySize={partySize}
           />
 

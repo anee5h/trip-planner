@@ -363,6 +363,8 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
     expect(facts?.textContent).toContain("¥");
     expect(facts?.textContent).not.toContain("所要時間不確実");
     expect(facts?.textContent).not.toContain("¥0");
+    // Model-derived estimates carry the approximation mark, like the rows below.
+    expect(facts?.textContent).toMatch(/[~約]\s?¥/);
   });
 
   it("leaves hero facts out when there is no origin (KAI-359)", async () => {
