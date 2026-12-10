@@ -160,6 +160,8 @@ test("cold Otsu detail uses the compact relationship graph, not the full lite ca
     waitUntil: "domcontentloaded",
     timeout: 60000,
   });
+  // KAI-439b: discovery rails sit in the Map & nearby tab.
+  await page.locator("#detail-tab-map").click();
   await expect(
     page.getByRole("heading", { name: "Explore by area" }),
   ).toBeVisible({

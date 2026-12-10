@@ -26,6 +26,8 @@ async function generatePlan(
       : `/destinations/${DESTINATION}`;
   await page.goto(path);
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+  // KAI-439b: the planner lives in the Day plan tab.
+  await page.locator("#detail-tab-plan").click();
   await page.getByRole("button", { name: /Customize|カスタマイズ/ }).click();
   await page
     .getByRole("button", { name: /Generate Plan|プランを生成/ })

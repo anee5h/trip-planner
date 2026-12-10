@@ -31,6 +31,8 @@ async function setup(page: Page) {
 
 async function waitForDetail(page: Page) {
   await expect(page.locator("h1").first()).toBeVisible();
+  // KAI-439b: the planner lives in the Day plan tab.
+  await page.locator("#detail-tab-plan").click();
   await expect(
     page
       .getByRole("button", { name: /Create day plan|Create area plan/i })

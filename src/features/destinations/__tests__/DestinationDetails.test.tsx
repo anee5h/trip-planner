@@ -3,11 +3,18 @@
  */
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
-import { MemoryRouter, Routes, Route } from "react-router-dom";
+import { MemoryRouter, Routes, Route, useNavigate } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import DestinationDetails from "../DestinationDetails";
 
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
+
+async function openMapTab() {
+  await act(async () => {
+    host.querySelector<HTMLButtonElement>("#detail-tab-map")?.click();
+    await flush(40);
+  });
+}
 
 function flush(ms = 80): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms));
@@ -378,6 +385,44 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
     ).toBeNull();
   });
 
+  it("opens the tab named by a section anchor and resets on a new destination (KAI-439b)", async () => {
+    localeState.locale = "en";
+    Element.prototype.scrollIntoView = vi.fn();
+    let navigate: ReturnType<typeof useNavigate> | undefined;
+    function Capture() {
+      navigate = useNavigate();
+      return null;
+    }
+    act(() => {
+      root.render(
+        <MemoryRouter
+          initialEntries={[
+            { pathname: "/destinations/ueno-park", hash: "#before-you-go" },
+          ]}
+        >
+          <Capture />
+          <Routes>
+            <Route path="/destinations/:id" element={<DestinationDetails />} />
+          </Routes>
+        </MemoryRouter>,
+      );
+    });
+    await act(async () => {
+      await flush(160);
+    });
+    const selected = () =>
+      host
+        .querySelector('[role="tab"][aria-selected="true"]')
+        ?.getAttribute("id");
+    expect(selected()).toBe("detail-tab-cost");
+
+    await act(async () => {
+      navigate?.("/destinations/naha-city");
+      await flush(160);
+    });
+    expect(selected()).toBe("detail-tab-overview");
+  });
+
   it("shows a safe unavailable state when no trusted Wikipedia article exists", async () => {
     render("/destinations/abashiri-city");
     await act(async () => {
@@ -521,6 +566,7 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
       retry?.click();
       await flush(220);
     });
+    await openMapTab();
     expect(host.textContent).toContain("Explore by area");
   });
 
@@ -529,6 +575,7 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
     await act(async () => {
       await flush(220);
     });
+    await openMapTab();
 
     const text = host.textContent ?? "";
     expect(text).toContain("大津市の見どころ");
@@ -553,14 +600,15 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
       (section) => section.getAttribute("data-section"),
     );
     expect(sections.indexOf("overview")).toBeGreaterThanOrEqual(0);
-    expect(sections.indexOf("plan-your-visit")).toBeGreaterThan(
+    // KAI-439b: panels follow the tab order (overview, cost, plan, map).
+    expect(sections.indexOf("before-you-go")).toBeGreaterThan(
       sections.indexOf("overview"),
+    );
+    expect(sections.indexOf("plan-your-visit")).toBeGreaterThan(
+      sections.indexOf("before-you-go"),
     );
     expect(sections.indexOf("top-sights")).toBeGreaterThan(
       sections.indexOf("plan-your-visit"),
-    );
-    expect(sections.indexOf("before-you-go")).toBeGreaterThan(
-      sections.indexOf("top-sights"),
     );
     expect(text).toContain("この街を計画");
   });
@@ -571,6 +619,7 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
     await act(async () => {
       await flush(220);
     });
+    await openMapTab();
 
     const text = host.textContent ?? "";
     expect(text).toContain("Top sights in Otsu City");

@@ -234,6 +234,7 @@ test("KAI-279: Custom ¥80,000 party-total survives Home->Explore->Detail; party
   for (const detailUrl of candidateUrls) {
     await page.goto(detailUrl);
     await expect(page.locator("h1").first()).toBeVisible();
+    await page.locator("#detail-tab-cost").click();
     const note = page.getByTestId("budget-fit-note");
     await expect(note).toBeVisible();
     const text = (await note.textContent()) ?? "";
@@ -429,14 +430,12 @@ test("PR A: Hakone keeps its estimate but discloses uncertain affordability in E
     ],
   ] as const) {
     await page.goto(path);
+    await page.locator("#detail-tab-cost").click();
     const note = page.getByTestId("budget-fit-note");
     await expect(note).toBeVisible();
     await expect(note).toContainText(expected);
     await expect(note).not.toContainText(/Within your|予算内に収まる見込み/);
 
-    const breakdown = page.getByTestId("trip-cost-breakdown");
-    await expect(breakdown).toBeVisible();
-    await expect(breakdown).toContainText("¥");
     const a11y = await new AxeBuilder({ page })
       .include('[data-testid="budget-fit-note"]')
       .withTags([
@@ -449,5 +448,11 @@ test("PR A: Hakone keeps its estimate but discloses uncertain affordability in E
       ])
       .analyze();
     expect(a11y.violations).toEqual([]);
+
+    // The cost breakdown sits with the planner in the Day plan tab.
+    await page.locator("#detail-tab-plan").click();
+    const breakdown = page.getByTestId("trip-cost-breakdown");
+    await expect(breakdown).toBeVisible();
+    await expect(breakdown).toContainText("¥");
   }
 });
