@@ -141,7 +141,7 @@ function makeDefaults(): Props {
     setSuitabilities: vi.fn(),
     interests: [],
     setInterests: vi.fn(),
-    viewMode: "grid",
+    viewMode: "split",
     setViewMode: vi.fn(),
     onReset: vi.fn(),
   };
