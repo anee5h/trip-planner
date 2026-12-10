@@ -854,6 +854,12 @@
       "map": "Map & nearby"
     },
     "heroFacts": {
+      "hours": "Hours",
+      "entry": "Entry",
+      "free": "Free",
+      "partOf": "Part of {{name}}",
+      "makeDay": "Make it a day",
+      "makeDayBody": "See the {{name}} trip and what else is nearby.",
       "costForParty": "for {{count}}",
       "partial": "partial",
       "travel": "Travel",

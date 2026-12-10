@@ -3,10 +3,12 @@
 exports[`DestinationDetails section structure (KAI-439a characterisation) > renders ameya-yokocho sections in a stable order 1`] = `
 [
   "testid:destination-hero-facts",
+  "testid:destination-part-of",
   "testid:destination-detail-tabs",
   "section:overview",
   "testid:destination-at-a-glance",
   "testid:wikipedia-toggle",
+  "testid:destination-make-it-a-day",
   "section:before-you-go",
   "testid:budget-fit-note",
   "testid:destination-weather-unavailable",

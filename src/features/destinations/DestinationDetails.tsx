@@ -78,6 +78,7 @@ import {
 } from "@/shared/services/recommendation/DestinationCombinationService";
 import { composeDetailRails } from "@/shared/services/recommendation/RailCompositionService";
 import {
+  formatJPYRange,
   formatLocalizedJPYRange,
   isValidPriceRange,
 } from "@/shared/services/budget/BudgetService";
@@ -1609,6 +1610,57 @@ export default function DestinationDetails() {
       return cost?.completeness !== "unavailable" && cost?.tollsExcluded;
     })(),
   );
+  // KAI-464: a single place answers "is it open, and what does entry cost?".
+  const isPlace = destination.role === "poi";
+  const placeHoursText =
+    isPlace && requiresOpeningHours(destination) && !openingHoursUnverified
+      ? getLocalizedOpeningHours(destination, locale) || undefined
+      : undefined;
+  // Fail closed: a hand-written Japanese hours text can drift from the base
+  // hours, so Japanese shows hero hours only when it is derived from them.
+  const placeHours =
+    locale === "ja" && destination.openingHoursJa ? undefined : placeHoursText;
+  const placeEntryComponent = isPlace
+    ? calculateTripEstimateForVisit({
+        dest: destination,
+        mode: "train",
+        partySize,
+        visitDate: estimateVisitDate,
+        admissionSelection: activeAdmissionSelection,
+        duration,
+      }).components.find((item) => item.evidence.scope === "admission")
+    : undefined;
+  // Only a reviewed admission fact is shown as the entry fee. A category
+  // default or modelled estimate is not this place's fee, and a zero is never
+  // read as free.
+  const placeEntry = (() => {
+    const component = placeEntryComponent;
+    if (!component) return undefined;
+    if (component.evidence.state === "verified_free")
+      return { label: t("destination.heroFacts.free"), estimated: false };
+    // KAI-464: verified only when the admission state is verified. Variable,
+    // documented-estimate and model amounts stay out of the headline; the
+    // planner and cost breakdown still show them with their evidence.
+    const verified = component.evidence.state === "verified_paid";
+    if (
+      !verified ||
+      component.cost.kind !== "bounded" ||
+      component.cost.max <= 0
+    )
+      return undefined;
+    const range = formatJPYRange([component.cost.min, component.cost.max]);
+    return {
+      label: `${range} ${t("destination.heroFacts.costForParty", { count: partySize })}`,
+      estimated: false,
+    };
+  })();
+  const placeParent =
+    isPlace && parentDestination
+      ? {
+          id: parentDestination.id,
+          name: getLocalizedPlace(parentDestination, locale).name,
+        }
+      : undefined;
   const detailTabs: { id: DetailTabId; label: string }[] = [
     { id: "overview", label: t("destination.tabs.overview") },
     { id: "cost", label: t("destination.tabs.cost") },
@@ -1785,10 +1837,25 @@ export default function DestinationDetails() {
                 ? heroModeLabel(glanceMode)
                 : undefined
             }
-            costRange={heroCostLabel}
-            costPartial={heroCostPartial}
+            costRange={isPlace ? undefined : heroCostLabel}
+            costPartial={isPlace ? false : heroCostPartial}
+            hours={placeHours}
+            entry={placeEntry}
             partySize={partySize}
           />
+
+          {placeParent && (
+            <Link
+              to={{
+                pathname: `/destinations/${placeParent.id}`,
+                search: location.search,
+              }}
+              data-testid="destination-part-of"
+              className="mb-3 inline-flex min-h-8 items-center text-sm font-semibold text-emerald-300 underline underline-offset-2 focus-visible:outline-2 focus-visible:outline-emerald-300"
+            >
+              {t("destination.heroFacts.partOf", { name: placeParent.name })}
+            </Link>
+          )}
 
           {/* 3. Badges & Category Tags Row */}
           <div className="flex flex-wrap items-center gap-2 mb-4">
@@ -1979,8 +2046,10 @@ export default function DestinationDetails() {
         visible={stickyTop !== null}
         top={stickyTop ?? 0}
         travelTime={heroTravelTime}
-        costRange={heroCostLabel}
-        costPartial={heroCostPartial}
+        costRange={isPlace ? undefined : heroCostLabel}
+        costPartial={isPlace ? false : heroCostPartial}
+        hours={placeHours}
+        entry={placeEntry}
         partySize={partySize}
         ctaLabel={copy.addToItinerary}
         onCta={handleAddToItinerary}
@@ -2022,6 +2091,26 @@ export default function DestinationDetails() {
               isWikiExpanded={isWikiExpanded}
               isWikiLoading={isWikiLoading}
             />
+            {placeParent && (
+              <Link
+                to={{
+                  pathname: `/destinations/${placeParent.id}`,
+                  search: location.search,
+                  hash: "#plan-this-trip",
+                }}
+                data-testid="destination-make-it-a-day"
+                className="block rounded-xl border border-slate-200 bg-white p-4 hover:border-emerald-300 focus-visible:outline-2 focus-visible:outline-emerald-700 dark:border-slate-800 dark:bg-slate-900"
+              >
+                <span className="block text-base font-extrabold text-slate-900 dark:text-white">
+                  {t("destination.heroFacts.makeDay")}
+                </span>
+                <span className="mt-1 block text-sm text-slate-600 dark:text-slate-300">
+                  {t("destination.heroFacts.makeDayBody", {
+                    name: placeParent.name,
+                  })}
+                </span>
+              </Link>
+            )}
           </div>
           <div
             role="tabpanel"

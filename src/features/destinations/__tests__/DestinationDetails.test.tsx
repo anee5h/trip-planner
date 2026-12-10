@@ -423,6 +423,65 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
     expect(selected()).toBe("detail-tab-overview");
   });
 
+  it("single places show hours, entry and a link to their hub (KAI-464)", async () => {
+    localeState.locale = "en";
+    render("/destinations/engakuji");
+    await act(async () => {
+      await flush(160);
+    });
+    const facts = host.querySelector('[data-testid="destination-hero-facts"]');
+    expect(facts?.textContent).toContain("08:30");
+    expect(facts?.textContent).toContain("¥1,000");
+    expect(facts?.textContent).not.toContain("¥0");
+    const partOf = host.querySelector('[data-testid="destination-part-of"]');
+    expect(partOf?.getAttribute("href")).toBe("/destinations/kamakura-city");
+    // The hub keeps the Explore search the traveller came from.
+    expect(partOf?.getAttribute("href")).not.toContain("#");
+    expect(
+      host
+        .querySelector('[data-testid="destination-make-it-a-day"]')
+        ?.getAttribute("href"),
+    ).toBe("/destinations/kamakura-city#plan-this-trip");
+  });
+
+  it("a place with no admission leaves the entry row out, never free (KAI-464)", async () => {
+    localeState.locale = "en";
+    render("/destinations/ameya-yokocho");
+    await act(async () => {
+      await flush(160);
+    });
+    const facts = host.querySelector('[data-testid="destination-hero-facts"]');
+    expect(facts?.textContent).not.toContain("destination.heroFacts.free");
+    expect(facts?.textContent).not.toContain("destination.heroFacts.entry");
+    expect(
+      host.querySelector('[data-testid="destination-part-of"]'),
+    ).not.toBeNull();
+  });
+
+  it("leaves out hero hours when the translation names other times (KAI-464)", async () => {
+    localeState.locale = "ja";
+    render("/destinations/sunshine-aquarium");
+    await act(async () => {
+      await flush(160);
+    });
+    const facts = host.querySelector('[data-testid="destination-hero-facts"]');
+    expect(facts?.textContent ?? "").not.toContain("17:00");
+  });
+
+  it("hubs have no part-of link or day card (KAI-464)", async () => {
+    localeState.locale = "en";
+    render("/destinations/kamakura-city");
+    await act(async () => {
+      await flush(160);
+    });
+    expect(
+      host.querySelector('[data-testid="destination-part-of"]'),
+    ).toBeNull();
+    expect(
+      host.querySelector('[data-testid="destination-make-it-a-day"]'),
+    ).toBeNull();
+  });
+
   it("shows a safe unavailable state when no trusted Wikipedia article exists", async () => {
     render("/destinations/abashiri-city");
     await act(async () => {

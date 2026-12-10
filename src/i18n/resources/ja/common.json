@@ -854,6 +854,12 @@
       "map": "地図と周辺"
     },
     "heroFacts": {
+      "hours": "営業時間",
+      "entry": "入場料",
+      "free": "無料",
+      "partOf": "{{name}}の一部",
+      "makeDay": "一日の旅にする",
+      "makeDayBody": "{{name}}の旅と、周辺のおすすめを見る。",
       "costForParty": "{{count}}人分",
       "partial": "一部のみ",
       "travel": "移動",
