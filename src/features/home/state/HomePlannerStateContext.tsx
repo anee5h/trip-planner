@@ -271,6 +271,8 @@ export function HomePlannerStateProvider({
     (intent: "train" | "weekend" | "drive" | "budget") => {
       const next: PlannerControlsState = {
         ...createDefaultPlannerControls(),
+        // Group size is a fact about the traveller, not something a preset owns.
+        partySize: appliedState.partySize,
         publicModes: [...DEFAULT_PUBLIC_MODES],
         ...(intent === "train"
           ? {
@@ -301,7 +303,7 @@ export function HomePlannerStateProvider({
         ),
       );
     },
-    [onTransportPreferencesPersist],
+    [appliedState.partySize, onTransportPreferencesPersist],
   );
 
   const setVibe = useCallback((vibe: string) => {

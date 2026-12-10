@@ -112,6 +112,15 @@ describe("HomePlannerStateProvider", () => {
     expect(getState().appliedState.partySize).toBe(2);
   });
 
+  it("keeps the applied party size through a quick start", () => {
+    const getState = renderState();
+    act(() => getState().setPartySize(4));
+    act(() => getState().applyPlannerState());
+    act(() => getState().applyQuickStart("train"));
+    expect(getState().appliedState.partySize).toBe(4);
+    expect(getState().draftState.partySize).toBe(4);
+  });
+
   it("resets refinements without changing the chosen duration", () => {
     const getState = renderState();
     act(() => {
