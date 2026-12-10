@@ -9,7 +9,10 @@ import { useTranslation } from "react-i18next";
 import { SectionViewAllLink } from "./SectionViewAllLink";
 import { HOME_RAIL_SECTION_SPACING } from "./HomeRailLayout";
 import type { ScoredDestination } from "@/shared/services/recommendation/RecommendationTypes";
-import { formatTravellerEstimateRange } from "@/shared/services/budget/BudgetService";
+import {
+  formatTravellerEstimateRange,
+  isValidPriceRange,
+} from "@/shared/services/budget/BudgetService";
 import { useLocale } from "@/shared/context/LocaleContext";
 
 interface TopMatchesSectionProps {
@@ -48,9 +51,14 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
       });
   const lead = topMatches[0] as ScoredDestination | undefined;
   const leadRange = lead?.estimatedCostRange;
-  const leadRangeLabel = leadRange
-    ? formatTravellerEstimateRange(leadRange, lead.estimatedCostQuality, locale)
-    : undefined;
+  const leadRangeLabel =
+    leadRange && isValidPriceRange(leadRange)
+      ? formatTravellerEstimateRange(
+          leadRange,
+          lead.estimatedCostQuality,
+          locale,
+        )
+      : undefined;
 
   // Serializes applied filters to search params without serializing actual forecast weather
   const searchParamsString = serializePlannerSearchParams({
