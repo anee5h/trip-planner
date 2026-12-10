@@ -66,8 +66,7 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
     lead.estimatedCostTransportScope === "complete";
   const rangeItems = [
     transportCovered && t("home.rangeItemTransport"),
-    t("home.rangeItemAdmissions"),
-    t("home.rangeItemMeals"),
+    t("home.rangeItemKnown"),
     isOvernight && t("home.rangeItemStay"),
   ]
     .filter(Boolean)

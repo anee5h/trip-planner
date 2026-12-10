@@ -91,6 +91,13 @@ describe("TopMatchesSection range explanation", () => {
     }
   });
 
+  it("never claims admissions or meals outright", () => {
+    const text = renderWithLeadRange([3000, 9000]);
+    expect(text).toContain("home.rangeItemKnown");
+    expect(text).not.toContain("home.rangeItemAdmissions");
+    expect(text).not.toContain("home.rangeItemMeals");
+  });
+
   it("names overnight stays only for overnight trips", () => {
     expect(renderWithLeadRange([3000, 9000])).not.toContain(
       "home.rangeItemStay",
