@@ -8,6 +8,7 @@ import {
 import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { AuthProvider } from "./shared/hooks/useAuth";
 import Navbar from "./shared/components/layout/Navbar";
+import JaLocaleBanner from "./shared/components/layout/JaLocaleBanner";
 import Footer from "./shared/components/layout/Footer";
 import { StartupSkeleton } from "./shared/components/layout/StartupSkeleton";
 import Home from "./features/home/Home";
@@ -188,6 +189,7 @@ function StandardShell() {
             data-app-shell="standard"
             className="flex min-h-screen flex-col bg-background pb-[calc(var(--bottom-nav-offset)+var(--consent-banner-offset,0px))] text-foreground"
           >
+            <JaLocaleBanner />
             <Navbar />
             <AnalyticsConsentBanner />
             <PreferencesPromptBanner />
