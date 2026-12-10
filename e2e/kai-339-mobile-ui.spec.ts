@@ -41,6 +41,7 @@ test("mobile destination labels and partial-cost actions fit at 360px and 390px"
   for (const locale of ["en", "ja"] as const) {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto(`${locale === "ja" ? "/ja" : ""}/destinations/ueno-park`);
+    await page.locator("#detail-tab-plan").click();
     const costBreakdown = page.getByTestId("trip-cost-breakdown");
     await expect(costBreakdown).toBeVisible();
     const actions = costBreakdown.getByTestId("trip-cost-actions");
