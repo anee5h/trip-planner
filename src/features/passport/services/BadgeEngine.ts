@@ -13,7 +13,12 @@ export class BadgeEngine {
     ctx: BadgeContext,
     catalogue: Destination[],
   ): boolean {
-    const { visited, visitedPrefectures } = ctx;
+    const { visited } = ctx;
+    // The store keys Hokkaido as the map library does ("Hokkaido\x8D"); compare
+    // on plain names so name-based rules can match it.
+    const visitedPrefectures = ctx.visitedPrefectures.map((p) =>
+      p.replace(/[\u0080-\u009f]/g, ""),
+    );
     const rule = badge.unlockRule;
 
     switch (rule.type) {
