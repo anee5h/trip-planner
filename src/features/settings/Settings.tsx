@@ -142,7 +142,11 @@ export default function Settings() {
   const cityHubs = useMemo(() => getCityHubsAsDestinations(), []);
 
   useEffect(() => {
-    if (sectionParam) setActiveSection(sectionParam);
+    if (sectionParam) {
+      setActiveSection(sectionParam);
+      // A later ?section= link opens the section on mobile too.
+      setMobileSectionOpen(true);
+    }
   }, [sectionParam]);
 
   useEffect(() => {

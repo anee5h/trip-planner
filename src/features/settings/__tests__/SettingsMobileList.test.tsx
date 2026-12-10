@@ -2,7 +2,7 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
-import { MemoryRouter, Route, Routes } from "react-router-dom";
+import { MemoryRouter, Route, Routes, useNavigate } from "react-router-dom";
 
 const mocks = {
   user: {
@@ -122,6 +122,27 @@ afterEach(() => {
 });
 
 describe("Settings mobile section list (KAI-466)", () => {
+  it("opens the section when a later ?section= link arrives", () => {
+    let navigate: ReturnType<typeof useNavigate> | undefined;
+    function Capture() {
+      navigate = useNavigate();
+      return null;
+    }
+    act(() => {
+      root.render(
+        <MemoryRouter initialEntries={["/settings"]}>
+          <Capture />
+          <Routes>
+            <Route path="/settings" element={<Settings />} />
+          </Routes>
+        </MemoryRouter>,
+      );
+    });
+    expect(list()).not.toBeNull();
+    act(() => navigate?.("/settings?section=account"));
+    expect(list()).toBeNull();
+  });
+
   it("opens on a list with one-line summaries for a signed-in user", () => {
     renderSettings();
     const rows = list()?.querySelectorAll("li button") ?? [];
