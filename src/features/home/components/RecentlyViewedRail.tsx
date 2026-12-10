@@ -1,6 +1,5 @@
 import { memo } from "react";
 import type React from "react";
-import { History } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import type { Destination } from "@/shared/types/destination";
 import { ScrollContainer } from "@/shared/components/ui/ScrollContainer";
@@ -66,7 +65,6 @@ export const RecentlyViewedRail: React.FC<RecentlyViewedRailProps> = ({
         <div className="mb-3 flex items-start justify-between gap-3 sm:mb-4">
           <div className="min-w-0">
             <h2 className="flex items-center gap-2 text-xl font-extrabold leading-tight tracking-tight text-slate-900 dark:text-white sm:text-2xl lg:text-3xl">
-              <History className="size-5 shrink-0 text-emerald-500 sm:size-6" />
               <span>{title}</span>
             </h2>
             <p className="mt-1 text-[13px] leading-relaxed text-slate-500 dark:text-slate-300 sm:text-sm">

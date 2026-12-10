@@ -2,7 +2,6 @@ import { MapPin } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { useLocale } from "@/shared/context/LocaleContext";
 import { formatOriginLocation } from "@/shared/utils/formatOriginLocation";
-import { GlassSurface } from "@/shared/components/ui/GlassSurface";
 
 interface OriginLocationDisplayProps {
   origin: string;
@@ -29,12 +28,8 @@ export function OriginLocationDisplay({
       : `${stationName}${prefectureName ? `, ${prefectureName}` : ""}`;
 
   return (
-    // KAI-419: glass content chip. It used to hand-roll bg-white/70 plus
-    // backdrop-blur-md; content never blurs (it scrolls with the page).
-    <GlassSurface
-      variant="content"
-      className="grid w-full min-w-0 grid-cols-[minmax(0,1fr)_auto] items-center gap-1.5 rounded-xl border px-2.5 py-0.5 sm:w-fit sm:max-w-full"
-    >
+    // Matches the other Home planner controls: white, 1px border, no shadow.
+    <div className="grid min-h-10 w-full min-w-0 grid-cols-[minmax(0,1fr)_auto] items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-2.5 dark:border-slate-800 dark:bg-slate-900 sm:w-fit sm:max-w-full">
       <div className="flex min-w-0 items-center gap-2">
         <MapPin className="size-4 shrink-0 text-emerald-500" />
         <div className="min-w-0">
@@ -72,6 +67,6 @@ export function OriginLocationDisplay({
           {t("origin.edit")}
         </button>
       </div>
-    </GlassSurface>
+    </div>
   );
 }

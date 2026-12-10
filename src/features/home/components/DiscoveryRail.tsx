@@ -1,6 +1,5 @@
 import { memo } from "react";
 import type React from "react";
-import { CalendarDays, Clock3, Leaf, Route } from "lucide-react";
 import type { Destination } from "@/shared/types/destination";
 import type { Season } from "@/shared/utils/season";
 import { getFixedSeason } from "@/shared/utils/season";
@@ -35,7 +34,6 @@ const meta: Record<
     descriptionKey: string;
     viewAllKey: string;
     to: string;
-    Icon: typeof Leaf;
   }
 > = {
   seasonal: {
@@ -43,28 +41,24 @@ const meta: Record<
     descriptionKey: "home.seasonalDescription",
     viewAllKey: "home.viewAllSeasonal",
     to: "/destinations",
-    Icon: Leaf,
   },
   under60: {
     titleKey: "home.greatEscapesUnder60",
     descriptionKey: "home.greatEscapesUnder60Description",
     viewAllKey: "home.viewAllGreatEscapesUnder60",
     to: "/destinations?sort=nearest",
-    Icon: Clock3,
   },
   overnightGetaways: {
     titleKey: "home.overnightGetawaysRail",
     descriptionKey: "home.overnightGetawaysDescription",
     viewAllKey: "home.viewAllOvernightGetaways",
     to: "/destinations?duration=2d1n",
-    Icon: CalendarDays,
   },
   longerJourney: {
     titleKey: "home.worthLongerJourney",
     descriptionKey: "home.worthLongerJourneyDescription",
     viewAllKey: "home.viewAllLongerJourney",
     to: "/destinations?duration=2d1n",
-    Icon: Route,
   },
 };
 
@@ -97,7 +91,6 @@ export const DiscoveryRail: React.FC<DiscoveryRailProps> = ({
   if (destinations.length === 0) return null;
 
   const rail = meta[kind];
-  const Icon = rail.Icon;
   const titleKey = titleKeyFor(kind, season);
   const translate = t as unknown as (
     key: string,
@@ -118,7 +111,6 @@ export const DiscoveryRail: React.FC<DiscoveryRailProps> = ({
         <div className="mb-3 flex items-start justify-between gap-3 sm:mb-4">
           <div className="min-w-0">
             <h2 className="flex items-center gap-2 text-xl font-extrabold leading-tight tracking-tight text-slate-900 dark:text-white sm:text-2xl lg:text-3xl">
-              <Icon className="size-5 shrink-0 text-emerald-500 sm:size-6" />
               <span>{title}</span>
             </h2>
             <p className="mt-1 text-[13px] leading-relaxed text-slate-500 dark:text-slate-300 sm:text-sm">

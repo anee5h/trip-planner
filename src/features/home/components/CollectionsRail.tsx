@@ -1,7 +1,7 @@
 import { memo } from "react";
 import React from "react";
 import { Link } from "react-router-dom";
-import { Compass, Layers } from "lucide-react";
+import { Layers } from "lucide-react";
 import { getCollections } from "@/shared/data/collections";
 import { LazyImage } from "@/shared/components/ui/LazyImage";
 import type { Collection } from "@/shared/types/collection";
@@ -190,8 +190,7 @@ export const CollectionsRail: React.FC<CollectionsRailProps> = ({
         {/* Header */}
         <div className="flex items-start justify-between mb-4 sm:mb-6 gap-3">
           <div className="min-w-0">
-            <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-slate-900 dark:text-white leading-tight tracking-tight flex items-center gap-2">
-              <Compass className="w-5 h-5 sm:w-6 sm:h-6 text-emerald-500 shrink-0" />
+            <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-slate-900 dark:text-white leading-tight tracking-tight">
               <span>{railTitle}</span>
             </h2>
             <p className="text-[13px] sm:text-sm text-slate-500 dark:text-slate-300 mt-1 leading-relaxed">
@@ -242,7 +241,7 @@ export const CollectionsRail: React.FC<CollectionsRailProps> = ({
 
                 {/* Clean Content Overlay with Reserved 2-Line Title Height */}
                 <div className="relative z-10 p-3.5 sm:p-6 text-white flex flex-col justify-end">
-                  <span className="text-[9px] sm:text-[10px] font-black uppercase tracking-widest text-emerald-400 mb-1">
+                  <span className="text-xs font-semibold text-emerald-300 mb-1">
                     {category}
                   </span>
 
