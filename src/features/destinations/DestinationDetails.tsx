@@ -32,7 +32,10 @@ import type {
   AdmissionPriceSelection,
   Destination,
 } from "@/shared/types/destination";
-import { getLocalizedOpeningHours } from "./destinationOpeningHours";
+import {
+  getLocalizedOpeningHours,
+  hoursTextsAgree,
+} from "./destinationOpeningHours";
 import {
   isOvernightDuration,
   normalizeTripDuration,
@@ -78,6 +81,7 @@ import {
 } from "@/shared/services/recommendation/DestinationCombinationService";
 import { composeDetailRails } from "@/shared/services/recommendation/RailCompositionService";
 import {
+  formatJPYRange,
   formatLocalizedJPYRange,
   isValidPriceRange,
 } from "@/shared/services/budget/BudgetService";
@@ -1611,9 +1615,19 @@ export default function DestinationDetails() {
   );
   // KAI-464: a single place answers "is it open, and what does entry cost?".
   const isPlace = destination.role === "poi";
-  const placeHours =
+  const placeHoursText =
     isPlace && requiresOpeningHours(destination) && !openingHoursUnverified
       ? getLocalizedOpeningHours(destination, locale) || undefined
+      : undefined;
+  // Fail closed: show hours only when the localized text and the catalogue's
+  // base hours name the same times, so a stale translation is never headline.
+  const placeHours =
+    placeHoursText &&
+    hoursTextsAgree(
+      placeHoursText,
+      destination.businessHours || destination.openingHours || undefined,
+    )
+      ? placeHoursText
       : undefined;
   const placeEntryComponent = isPlace
     ? calculateTripEstimateForVisit({
@@ -1625,22 +1639,24 @@ export default function DestinationDetails() {
         duration,
       }).components.find((item) => item.evidence.scope === "admission")
     : undefined;
-  // Verified free needs explicit evidence; unknown or unavailable leaves the
-  // row out, and a zero is never read as free.
+  // Only a reviewed admission fact is shown as the entry fee. A category
+  // default or modelled estimate is not this place's fee, and a zero is never
+  // read as free.
   const placeEntry = (() => {
     const component = placeEntryComponent;
     if (!component) return undefined;
     if (component.evidence.state === "verified_free")
       return { label: t("destination.heroFacts.free"), estimated: false };
-    if (component.cost.kind !== "bounded" || component.cost.max <= 0)
+    if (
+      component.evidence.state !== "verified_paid" ||
+      component.cost.kind !== "bounded" ||
+      component.cost.max <= 0
+    )
       return undefined;
-    const range = formatLocalizedJPYRange(
-      [component.cost.min, component.cost.max],
-      locale,
-    );
+    const range = formatJPYRange([component.cost.min, component.cost.max]);
     return {
       label: `${range} ${t("destination.heroFacts.costForParty", { count: partySize })}`,
-      estimated: component.evidence.state !== "verified_paid",
+      estimated: false,
     };
   })();
   const placeParent =
@@ -1835,7 +1851,10 @@ export default function DestinationDetails() {
 
           {placeParent && (
             <Link
-              to={`/destinations/${placeParent.id}`}
+              to={{
+                pathname: `/destinations/${placeParent.id}`,
+                search: location.search,
+              }}
               data-testid="destination-part-of"
               className="mb-3 inline-flex min-h-8 items-center text-sm font-semibold text-emerald-300 underline underline-offset-2 focus-visible:outline-2 focus-visible:outline-emerald-300"
             >
@@ -2079,7 +2098,11 @@ export default function DestinationDetails() {
             />
             {placeParent && (
               <Link
-                to={`/destinations/${placeParent.id}#plan-this-trip`}
+                to={{
+                  pathname: `/destinations/${placeParent.id}`,
+                  search: location.search,
+                  hash: "#plan-this-trip",
+                }}
                 data-testid="destination-make-it-a-day"
                 className="block rounded-xl border border-slate-200 bg-white p-4 hover:border-emerald-300 focus-visible:outline-2 focus-visible:outline-emerald-700 dark:border-slate-800 dark:bg-slate-900"
               >

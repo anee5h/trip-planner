@@ -28,3 +28,16 @@ export function getLocalizedOpeningHours(
     ? destination.content?.ja?.openingHours
     : destination.content?.en?.openingHours;
 }
+
+/** True when two hours texts name the same clock times (e.g. a translation
+ *  that still says 17:00 after the base hours moved to 16:30 does not). */
+export function hoursTextsAgree(
+  localized: string,
+  base: string | undefined,
+): boolean {
+  if (!base) return true;
+  const times = (text: string) =>
+    [...new Set(text.match(/\b\d{1,2}:\d{2}\b/g) ?? [])].sort().join(",");
+  const baseTimes = times(base);
+  return baseTimes === "" || times(localized) === baseTimes;
+}

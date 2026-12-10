@@ -431,10 +431,12 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
     });
     const facts = host.querySelector('[data-testid="destination-hero-facts"]');
     expect(facts?.textContent).toContain("08:30");
-    expect(facts?.textContent).toContain("¥1k");
+    expect(facts?.textContent).toContain("¥1,000");
     expect(facts?.textContent).not.toContain("¥0");
     const partOf = host.querySelector('[data-testid="destination-part-of"]');
     expect(partOf?.getAttribute("href")).toBe("/destinations/kamakura-city");
+    // The hub keeps the Explore search the traveller came from.
+    expect(partOf?.getAttribute("href")).not.toContain("#");
     expect(
       host
         .querySelector('[data-testid="destination-make-it-a-day"]')
@@ -454,6 +456,16 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
     expect(
       host.querySelector('[data-testid="destination-part-of"]'),
     ).not.toBeNull();
+  });
+
+  it("leaves out hero hours when the translation names other times (KAI-464)", async () => {
+    localeState.locale = "ja";
+    render("/destinations/sunshine-aquarium");
+    await act(async () => {
+      await flush(160);
+    });
+    const facts = host.querySelector('[data-testid="destination-hero-facts"]');
+    expect(facts?.textContent ?? "").not.toContain("17:00");
   });
 
   it("hubs have no part-of link or day card (KAI-464)", async () => {
