@@ -60,7 +60,7 @@ describe("AnalyticsConsentSetting", () => {
     expect(status?.className).toContain("text-emerald-700");
     expect(status?.className).toContain("dark:text-emerald-300");
     expect(node.textContent).toContain(
-      "On — GA4 may load on this production site.",
+      "On — optional usage analytics are allowed.",
     );
 
     act(() => toggle?.click());
@@ -74,7 +74,9 @@ describe("AnalyticsConsentSetting", () => {
     await i18n.changeLanguage("ja");
     const node = renderSetting();
 
-    expect(node.textContent).toContain("Google アナリティクス 4");
-    expect(node.textContent).toContain("オフ — GA4 は読み込まれません。");
+    expect(node.textContent).toContain("利用状況の分析");
+    expect(node.textContent).toContain(
+      "オフ — 任意の利用状況の分析は無効です。",
+    );
   });
 });

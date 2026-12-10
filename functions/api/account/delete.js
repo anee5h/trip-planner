@@ -263,6 +263,55 @@ export const onRequest = async (context) => {
     return json({ ok: false, error: "reauth_required" }, 401);
   }
 
+  const deleted = {};
+  // Keep the Auth ID available for retry whenever the analytics deletion
+  // request fails. The browser token cannot authorize this API call.
+  if (
+    env.VITE_POSTHOG_PROJECT_TOKEN?.trim() ||
+    env.POSTHOG_PROJECT_ID ||
+    env.POSTHOG_PERSONAL_API_KEY
+  ) {
+    try {
+      if (
+        !/^\d+$/.test(env.POSTHOG_PROJECT_ID ?? "") ||
+        !env.POSTHOG_PERSONAL_API_KEY
+      ) {
+        throw new Error("PostHog deletion credentials are missing");
+      }
+      const binding = env.POSTHOG_ACCOUNT_COORDINATOR;
+      if (!binding) throw new Error("Missing PostHog account binding");
+      const stub = binding.get(binding.idFromName(targetUserId));
+      const response = await stub.fetch(
+        "https://posthog-account.internal/erase",
+        {
+          method: "POST",
+          body: JSON.stringify({
+            accountId: targetUserId,
+            projectId: env.POSTHOG_PROJECT_ID,
+            key: env.POSTHOG_PERSONAL_API_KEY,
+            token: env.VITE_POSTHOG_PROJECT_TOKEN?.trim(),
+          }),
+        },
+      );
+      if (!response.ok) throw new Error("PostHog did not accept deletion");
+      const result = await response.json();
+      if (typeof result.queued !== "boolean")
+        throw new Error("Missing deletion status");
+      deleted.posthog_deletion_queued = result.queued;
+    } catch {
+      return json(
+        {
+          ok: false,
+          error: "data_deletion_failed",
+          step: "delete_posthog_person",
+          deleted,
+          retrySafe: true,
+        },
+        502,
+      );
+    }
+  }
+
   const adminHeaders = {
     "Content-Type": "application/json",
     apikey: env.SUPABASE_SERVICE_ROLE_KEY,
@@ -271,7 +320,6 @@ export const onRequest = async (context) => {
 
   // 3. Delete app-owned rows (idempotent; retry-safe). Ownership column
   //    comes from the manifest — never assumed to be user_id everywhere.
-  const deleted = {};
   for (const { table, column } of APP_OWNED_TABLES) {
     const url = new URL(`/rest/v1/${table}`, env.SUPABASE_URL);
     url.searchParams.set(column, `eq.${targetUserId}`);

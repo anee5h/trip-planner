@@ -4,6 +4,7 @@ import { useTripStore } from "@/shared/hooks/useTripStore";
 import { useOptionalAuth } from "@/shared/hooks/useOptionalAuth";
 import { useOptionalAuthModal } from "@/shared/context/useOptionalAuthModal";
 import { setPendingPersistenceIntent } from "@/shared/services/auth/PendingPersistenceIntent";
+import { capturePostHogActivation } from "@/shared/services/analytics/PostHogAnalytics";
 import { toast } from "sonner";
 import { useTranslation } from "react-i18next";
 
@@ -24,7 +25,7 @@ export function BucketListButton({
   addLabel,
   removeLabel,
 }: BucketListButtonProps) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const auth = useOptionalAuth();
   const user = auth?.user ?? null;
   const authModal = useOptionalAuthModal();
@@ -45,6 +46,11 @@ export function BucketListButton({
           "BucketListButton requires AuthModalProvider for guest persistence",
         );
       }
+      capturePostHogActivation(
+        "save_blocked_by_auth",
+        i18n?.resolvedLanguage === "ja" ? "ja" : "en",
+        "bucket_list_save",
+      );
       authModal.openAuthModal("signup", "bucket_list_save");
       return;
     }
