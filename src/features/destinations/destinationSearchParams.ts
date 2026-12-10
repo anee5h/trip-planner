@@ -69,7 +69,7 @@ export const DEFAULT_DESTINATION_EXPLORER_STATE = {
   walkingIntensity: "all",
   suitabilities: [] as string[],
   interests: [] as string[],
-  viewMode: "grid" as "grid" | "map",
+  viewMode: "grid" as "grid" | "split" | "map",
   currentPage: 1,
 };
 
@@ -325,7 +325,7 @@ export function parseDestinationSearchParams(
     walkingIntensity: params.get("walking") ?? defaults.walkingIntensity,
     suitabilities: params.getAll("suitability"),
     interests: params.getAll("interest"),
-    viewMode: view === "map" ? "map" : "grid",
+    viewMode: view === "map" ? "map" : view === "split" ? "split" : "grid",
     currentPage: Math.max(
       1,
       Math.floor(parseNumber(params.get("page"), defaults.currentPage)),

@@ -60,7 +60,23 @@ export interface DestinationMapProps {
   carMode?: string;
   publicModes?: string[];
   activeTransportMode?: string;
+  /** Explore split view: the pin for this place is drawn larger. */
+  highlightedId?: string | null;
+  /** Explore split view: clicking a pin selects its place. */
+  onSelect?: (id: string) => void;
 }
+
+const highlightedMarkerIcon = L.icon({
+  iconUrl: "https://unpkg.com/leaflet@1.7.1/dist/images/marker-icon.png",
+  iconRetinaUrl:
+    "https://unpkg.com/leaflet@1.7.1/dist/images/marker-icon-2x.png",
+  shadowUrl: "https://unpkg.com/leaflet@1.7.1/dist/images/marker-shadow.png",
+  iconSize: [35, 57],
+  iconAnchor: [17, 57],
+  popupAnchor: [1, -48],
+  shadowSize: [57, 57],
+  className: "explore-pin-active",
+});
 
 const MAX_MAP_MARKERS = 150;
 
@@ -71,6 +87,8 @@ export default function DestinationMap({
   zoom = 11,
   className = "h-[400px] w-full rounded-xl overflow-hidden shadow-inner",
   locale = "en",
+  highlightedId = null,
+  onSelect,
 }: DestinationMapProps) {
   const location = useLocation();
 
@@ -132,7 +150,13 @@ export default function DestinationMap({
             <Marker
               key={dest.id}
               position={[dest.coordinates.lat, dest.coordinates.lng]}
-              icon={defaultMarkerIcon}
+              icon={
+                highlightedId === dest.id
+                  ? highlightedMarkerIcon
+                  : defaultMarkerIcon
+              }
+              zIndexOffset={highlightedId === dest.id ? 1000 : 0}
+              eventHandlers={onSelect ? { click: () => onSelect(dest.id) } : {}}
             >
               <Popup className="min-w-[220px] max-w-[260px] p-0">
                 <div className="p-1">

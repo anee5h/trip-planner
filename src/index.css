@@ -349,6 +349,12 @@
 }
 
 /* Custom Leaflet Map Styles */
+/* KAI-442: the Explore pin for the hovered or selected card. */
+.explore-pin-active {
+  filter: hue-rotate(120deg) saturate(1.4)
+    drop-shadow(0 0 4px rgb(4 120 87 / 0.9));
+}
+
 .custom-popup .leaflet-popup-content-wrapper {
   padding: 0;
   overflow: hidden;
