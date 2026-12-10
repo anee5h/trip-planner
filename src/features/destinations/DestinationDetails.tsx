@@ -1638,12 +1638,10 @@ export default function DestinationDetails() {
     if (!component) return undefined;
     if (component.evidence.state === "verified_free")
       return { label: t("destination.heroFacts.free"), estimated: false };
-    // Reviewed ticket prices may be a range (adult/child, channels), so a
-    // price-options-backed amount counts as verified as well.
-    const verified =
-      component.evidence.state === "verified_paid" ||
-      (component.evidence.admissionPriceOptionsBacked === true &&
-        component.evidence.admissionCompositionAssumed !== true);
+    // KAI-464: verified only when the admission state is verified. Variable,
+    // documented-estimate and model amounts stay out of the headline; the
+    // planner and cost breakdown still show them with their evidence.
+    const verified = component.evidence.state === "verified_paid";
     if (
       !verified ||
       component.cost.kind !== "bounded" ||
