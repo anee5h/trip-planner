@@ -38,6 +38,13 @@
     "toggleMenu": "Toggle menu",
     "mobileNav": "Mobile navigation"
   },
+  "localeBanner": {
+    "label": "Japanese version available",
+    "question": "日本語で表示しますか？",
+    "available": "Japanese version available for this page",
+    "switch": "日本語で見る",
+    "dismiss": "Dismiss Japanese version suggestion"
+  },
   "legal": {
     "about": "About",
     "contact": "Contact",
