@@ -12,6 +12,7 @@ import type {
 const TOKEN = import.meta.env.VITE_POSTHOG_PROJECT_TOKEN?.trim();
 const ANONYMOUS_ID_KEY = "meguruto-posthog-anonymous-id";
 const FIRST_SEARCH_KEY = "meguruto-posthog-first-search";
+const DESTINATION_VISIT_KEY = "meguruto-posthog-destination-visit";
 
 type ActivationEvent =
   "search_performed" | "destination_viewed" | "save_blocked_by_auth";
@@ -36,6 +37,7 @@ let accountId: string | null = null;
 let identifiedAccountId: string | null = null;
 let captureGeneration = 0;
 let firstSearchCaptured = false;
+let lastDestinationVisit: string | undefined;
 
 function anonymousId(): string {
   const id = generateUUID();
@@ -117,9 +119,11 @@ function resetIdentity(): void {
   captureGeneration += 1;
   identifiedAccountId = null;
   firstSearchCaptured = false;
+  lastDestinationVisit = undefined;
   try {
     sessionStorage.removeItem(ANONYMOUS_ID_KEY);
     sessionStorage.removeItem(FIRST_SEARCH_KEY);
+    sessionStorage.removeItem(DESTINATION_VISIT_KEY);
   } catch {
     // Storage can be disabled.
   }
@@ -204,6 +208,24 @@ export function capturePostHogActivation(
     device_class: getAnalyticsDeviceClass(),
     ...(source && { source_surface: source }),
   });
+}
+
+export function capturePostHogDestinationView(
+  destinationId: string,
+  locale: "en" | "ja",
+): void {
+  if (!TOKEN || !hasAnalyticsConsent()) return;
+  // The locale picker reloads the URL while retaining the router history key.
+  const visit = JSON.stringify([window.history.state?.key, destinationId]);
+  if (lastDestinationVisit === visit) return;
+  lastDestinationVisit = visit;
+  try {
+    if (sessionStorage.getItem(DESTINATION_VISIT_KEY) === visit) return;
+    sessionStorage.setItem(DESTINATION_VISIT_KEY, visit);
+  } catch {
+    // Deduplication still works within the current document.
+  }
+  capturePostHogActivation("destination_viewed", locale);
 }
 
 if (TOKEN && typeof window !== "undefined") {

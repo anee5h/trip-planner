@@ -24,6 +24,7 @@ beforeEach(() => {
   vi.stubEnv("VITE_POSTHOG_PROJECT_TOKEN", "phc_test");
   localStorage.clear();
   sessionStorage.clear();
+  window.history.replaceState(null, "");
 });
 
 afterEach(() => {
@@ -93,6 +94,26 @@ describe("PostHog analytics", () => {
     expect(sdk.capture).toHaveBeenCalledTimes(1);
     expect(filter(event)).toBeNull();
     expect(sessionStorage.length).toBe(0);
+  });
+
+  it("counts a locale reload once and counts a later navigation to the same destination", async () => {
+    const { setAnalyticsConsent } = await import("../AnalyticsConsent");
+    const { capturePostHogDestinationView } =
+      await import("../PostHogAnalytics");
+    setAnalyticsConsent("granted");
+    window.history.replaceState({ key: "first-visit" }, "");
+    capturePostHogDestinationView("engakuji", "en");
+    await vi.waitFor(() => expect(sdk.capture).toHaveBeenCalledTimes(1));
+
+    vi.resetModules();
+    const reloaded = await import("../PostHogAnalytics");
+    reloaded.capturePostHogDestinationView("engakuji", "ja");
+    await Promise.resolve();
+    expect(sdk.capture).toHaveBeenCalledTimes(1);
+
+    window.history.replaceState({ key: "later-visit" }, "");
+    reloaded.capturePostHogDestinationView("engakuji", "ja");
+    await vi.waitFor(() => expect(sdk.capture).toHaveBeenCalledTimes(2));
   });
 
   it("keeps a prior decline when enabling PostHog", async () => {

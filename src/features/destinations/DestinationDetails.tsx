@@ -14,7 +14,10 @@ import { useTranslation } from "react-i18next";
 import { useOptionalTripContext } from "@/shared/context/TripContext";
 import { useParams, Link, useLocation } from "react-router-dom";
 import { useTripStore } from "@/shared/hooks/useTripStore";
-import { capturePostHogActivation } from "@/shared/services/analytics/PostHogAnalytics";
+import {
+  capturePostHogActivation,
+  capturePostHogDestinationView,
+} from "@/shared/services/analytics/PostHogAnalytics";
 import { useAuth } from "@/shared/hooks/useAuth";
 import { useAuthModal } from "@/shared/context/AuthModalContext";
 import {
@@ -620,7 +623,7 @@ export default function DestinationDetails() {
       }
       setRawDestination(destObj);
       addRecentlyViewedDestination(destObj.id);
-      capturePostHogActivation("destination_viewed", locale);
+      capturePostHogDestinationView(destObj.id, locale);
       setDestLoading(false);
     });
 
