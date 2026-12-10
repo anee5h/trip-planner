@@ -142,8 +142,12 @@ vi.mock("react-i18next", () => ({
         "home.dateTabs.tomorrow": "Tomorrow",
         "home.valueProposition":
           localeState.value === "ja"
-            ? "時間・予算・天気・興味にぴったりの旅先を見つけよう。"
-            : "Find trips that fit your time, budget, weather, and interests.",
+            ? "日帰りから2泊3日まで、電車・バス・車で。移動時間と費用を見てから行き先を選べます。"
+            : "A day out or up to 3 days away, by train, bus or car. You see the real travel time and cost before you pick.",
+        "home.valuePropositionMobile":
+          localeState.value === "ja"
+            ? "2泊3日まで。電車・バス・車で、移動時間と費用を見て選べます。"
+            : "Up to 3 days, by train, bus or car, with the real travel time and cost.",
         "datePicker.today": "Today",
         "datePicker.tomorrow": "Tomorrow",
         "datePicker.anyDate": "Any date",
@@ -305,8 +309,8 @@ describe("Home Integration Tests", () => {
     );
     const headline = container.querySelector('[data-testid="home-headline"]');
 
-    expect(valueProposition?.textContent).toBe(
-      "Find trips that fit your time, budget, weather, and interests.",
+    expect(valueProposition?.textContent).toContain(
+      "real travel time and cost",
     );
     expect(
       container.querySelector('[data-testid="home-brand-association"]'),
@@ -330,9 +334,7 @@ describe("Home Integration Tests", () => {
     );
     const headline = container.querySelector('[data-testid="home-headline"]');
 
-    expect(valueProposition?.textContent).toBe(
-      "時間・予算・天気・興味にぴったりの旅先を見つけよう。",
-    );
+    expect(valueProposition?.textContent).toContain("移動時間と費用");
     expect(
       container.querySelector('[data-testid="home-brand-association"]'),
     ).toBeNull();
@@ -347,7 +349,7 @@ describe("Home Integration Tests", () => {
     expect(headline!.nextElementSibling).toBe(valueProposition);
   });
 
-  it("preserves the H1 → origin/date → planner DOM order with one real H1", async () => {
+  it("keeps one H1 before the planner and its origin control", async () => {
     const container = await renderHome();
     const originDate = container.querySelector("[data-home-origin-date-ready]");
     const headline = container.querySelector("h1");
@@ -359,13 +361,13 @@ describe("Home Integration Tests", () => {
     expect(container.querySelectorAll("h1")).toHaveLength(1);
     expect(
       Boolean(
-        headline!.compareDocumentPosition(originDate!) &
+        headline!.compareDocumentPosition(planner!) &
         Node.DOCUMENT_POSITION_FOLLOWING,
       ),
     ).toBe(true);
     expect(
       Boolean(
-        originDate!.compareDocumentPosition(planner!) &
+        planner!.compareDocumentPosition(originDate!) &
         Node.DOCUMENT_POSITION_FOLLOWING,
       ),
     ).toBe(true);
@@ -421,52 +423,32 @@ describe("Home Integration Tests", () => {
     weatherMockState.status = "ready";
   });
 
-  it("transitions button state: Find matches -> View matches -> Update matches", async () => {
-    const container = await await renderHome();
-
-    // 1. Initial state: Find matches
-    let primaryBtn = Array.from(container.querySelectorAll("button")).find(
-      (b) =>
-        b.textContent?.includes("home.find") ||
-        b.textContent?.includes("home.view") ||
-        b.textContent?.includes("home.update"),
+  it("shows the three primary controls and opens refinements on demand", async () => {
+    const container = await renderHome();
+    expect(container.textContent).toContain("home.whereFrom");
+    expect(container.textContent).toContain("home.howLong");
+    expect(container.textContent).toContain("home.when");
+    expect(
+      container.querySelector('button[aria-label="home.increaseParty"]'),
+    ).toBeNull();
+    const refine = container.querySelector<HTMLButtonElement>(
+      '[aria-controls="home-refine-panel"]',
     );
-    expect(primaryBtn?.textContent).toContain("home.find");
-
-    // 2. Click Find matches to apply initial planner state
-    act(() => {
-      primaryBtn?.click();
-    });
-
-    primaryBtn = Array.from(container.querySelectorAll("button")).find(
-      (b) =>
-        b.textContent?.includes("home.find") ||
-        b.textContent?.includes("home.view") ||
-        b.textContent?.includes("home.update"),
-    );
-    expect(primaryBtn?.textContent).toContain("home.view");
-
-    // 3. Edit draft control (party size) -> button becomes Update matches
-    const plusBtn = container.querySelector(
-      'button[aria-label="home.increaseParty"]',
-    ) as HTMLButtonElement;
-    expect(plusBtn).toBeDefined();
-
-    act(() => {
-      plusBtn.click();
-    });
-
-    primaryBtn = Array.from(container.querySelectorAll("button")).find(
-      (b) =>
-        b.textContent?.includes("home.find") ||
-        b.textContent?.includes("home.view") ||
-        b.textContent?.includes("home.update"),
-    );
-    expect(primaryBtn?.textContent).toContain("home.update");
+    act(() => refine?.click());
+    expect(
+      container.querySelector('[role="dialog"][id="home-refine-panel"]'),
+    ).not.toBeNull();
+    expect(
+      container.querySelector('button[aria-label="home.increaseParty"]'),
+    ).not.toBeNull();
   });
 
   it("keeps guest planner apply ungated without a homepage preference action", async () => {
     const container = await renderHome();
+    const refine = container.querySelector<HTMLButtonElement>(
+      '[aria-controls="home-refine-panel"]',
+    );
+    act(() => refine?.click());
     const partyButton = container.querySelector(
       'button[aria-label="home.increaseParty"]',
     ) as HTMLButtonElement | null;
@@ -474,14 +456,14 @@ describe("Home Integration Tests", () => {
 
     act(() => partyButton?.click());
     const applyButton = Array.from(container.querySelectorAll("button")).find(
-      (button) => button.textContent?.includes("home.find"),
+      (button) => button.textContent?.includes("home.refine.showTrips"),
     );
     expect(applyButton).toBeDefined();
     act(() => applyButton?.click());
 
     expect(authModalMockState.openAuthModal).not.toHaveBeenCalled();
     expect(container.textContent).not.toContain("home.rememberPreferences");
-    expect(container.textContent).toContain("home.view");
+    expect(container.textContent).toContain("home.findTrips");
   });
 
   it("edits the origin in a modal", async () => {
@@ -498,25 +480,6 @@ describe("Home Integration Tests", () => {
     );
     act(() => cancel?.click());
     expect(container.querySelector('[role="dialog"]')).toBeNull();
-  });
-
-  it("Surprise Me does not apply the draft planner state", async () => {
-    const container = await await renderHome();
-
-    const surpriseBtn = Array.from(container.querySelectorAll("button")).find(
-      (b) => b.textContent?.includes("home.surprise"),
-    );
-    expect(surpriseBtn).toBeDefined();
-
-    act(() => {
-      surpriseBtn?.click();
-    });
-
-    expect(
-      Array.from(container.querySelectorAll("button")).some((button) =>
-        button.textContent?.includes("home.find"),
-      ),
-    ).toBe(true);
   });
 
   it("selecting 2D1N updates the canonical duration after apply", async () => {
@@ -647,9 +610,7 @@ describe("KAI-114 Japanese brand association removal", () => {
       '[data-testid="home-brand-association"]',
     );
 
-    expect(valueProposition?.textContent).toBe(
-      "時間・予算・天気・興味にぴったりの旅先を見つけよう。",
-    );
+    expect(valueProposition?.textContent).toContain("移動時間と費用");
     expect(association).toBeNull();
     expect(container.textContent).not.toContain("メグルト");
   });

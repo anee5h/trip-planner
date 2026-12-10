@@ -41,6 +41,9 @@ async function setup(page: Page) {
 const isMobile = (page: Page) => page.viewportSize()!.width < 1024;
 
 async function setParty(page: Page, size: number) {
+  if (!(await page.getByRole("dialog", { name: /Refine ·/ }).isVisible())) {
+    await page.getByRole("button", { name: /Refine ·/ }).click();
+  }
   // Two home-party-size nodes exist (desktop + mobile instances); scope to
   // the visible one and reuse it for the final assertion.
   const partyValue = page
@@ -64,29 +67,12 @@ async function setParty(page: Page, size: number) {
 }
 
 async function setDurationFullDay(page: Page) {
-  if (!isMobile(page)) {
-    const durationCombobox = page
-      .getByRole("combobox", { name: /Duration|滞在時間/i })
-      .first();
-    await durationCombobox.click();
-    await page.waitForTimeout(600);
-    await page
-      .getByRole("option", { name: /Full day|1日/i })
-      .first()
-      .click();
-  } else {
-    const row = page
-      .getByTestId("home-planner-row")
-      .filter({ hasText: /Duration|滞在時間/ });
-    await row.click();
-    await page
-      .getByRole("button", { name: /Full day|1日/ })
-      .first()
-      .click();
-  }
+  await page.getByRole("combobox", { name: /Duration|時間/i }).click();
+  await page.getByRole("option", { name: /Full day|1日/i }).click();
 }
 
 async function chooseCustomBudget(page: Page): Promise<void> {
+  await page.getByRole("button", { name: /Refine ·/ }).click();
   if (!isMobile(page)) {
     const budgetCombobox = page
       .getByRole("combobox", { name: /Budget|予算/i })
@@ -124,14 +110,10 @@ async function enterCustomAmount(page: Page, amount: string) {
 }
 
 async function applyPlanner(page: Page) {
-  // Desktop CTA is a plain button (no testid); mobile CTA carries
-  // home-planner-cta. Target the visible primary action by label.
-  const cta = page
-    .getByRole("button", {
-      name: /Find matches|Update matches|View matches|旅先を探す|条件で更新|おすすめを見る/i,
-    })
-    .filter({ visible: true })
-    .first();
+  const refine = page.getByRole("dialog", { name: /Refine ·/ });
+  const cta = (await refine.isVisible())
+    ? refine.getByRole("button", { name: "Show trips" })
+    : page.getByRole("button", { name: "Find trips" });
   await cta.click();
   await expect(
     page
@@ -389,6 +371,7 @@ test("KAI-279: Economy preset carries its visible ¥50,000 party-total into Expl
   await page.goto("/");
   await expect(page.locator("[data-home-planner-ready]")).toBeVisible();
 
+  await page.getByRole("button", { name: /Refine ·/ }).click();
   if (!isMobile(page)) {
     const budgetCombobox = page
       .getByRole("combobox", { name: /Budget|予算/i })

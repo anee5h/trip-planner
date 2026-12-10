@@ -44,6 +44,7 @@ async function mockWeather(page: Page) {
 }
 
 async function selectPersonalCarOnly(page: Page) {
+  await page.getByRole("button", { name: /Refine ·/ }).click();
   const mobile = (page.viewportSize()?.width ?? 1024) < 768;
   if (mobile) {
     await page
@@ -84,11 +85,11 @@ async function selectStandardBudget(page: Page) {
   const mobile = (page.viewportSize()?.width ?? 1024) < 768;
   if (mobile) {
     await page
-      .locator("[data-testid=home-planner-row]")
+      .getByTestId("home-planner-row")
       .filter({ hasText: "Budget" })
       .click();
     await page
-      .getByRole("dialog")
+      .getByRole("dialog", { name: "Budget" })
       .getByRole("button", { name: /Standard/ })
       .click();
   } else {
@@ -98,11 +99,8 @@ async function selectStandardBudget(page: Page) {
 }
 
 async function applyPlanner(page: Page) {
-  // The planner keeps a draft until the user applies it (Find matches).
-  await page
-    .getByRole("button", { name: /Find matches/i })
-    .first()
-    .click();
+  // The planner keeps a draft until the user applies it from Refine.
+  await page.getByRole("button", { name: "Show trips" }).first().click();
 }
 
 async function viewAllFromTopMatches(page: Page) {

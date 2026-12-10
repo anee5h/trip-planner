@@ -10,19 +10,9 @@ function isMobile(projectName: string) {
 
 async function selectDuration(
   page: Page,
-  projectName: string,
   triggerName: RegExp,
   optionName: RegExp,
 ) {
-  if (isMobile(projectName)) {
-    await page.getByRole("button", { name: triggerName }).first().click();
-    await page
-      .getByRole("dialog")
-      .getByRole("button", { name: optionName })
-      .click();
-    return;
-  }
-
   await page.getByRole("combobox", { name: triggerName }).click();
   await page.getByRole("option", { name: optionName }).click();
 }
@@ -193,14 +183,9 @@ test.describe("KAI-74 homepage rails", () => {
   }, testInfo) => {
     await page.goto("/");
     await page.clock.runFor(10000);
-    await selectDuration(
-      page,
-      testInfo.project.name,
-      /Duration/,
-      /2 days \/ 1 night/,
-    );
+    await selectDuration(page, /Duration/, /2 days \/ 1 night/);
     await page
-      .getByRole("button", { name: /Find matches|View matches|Update matches/ })
+      .getByRole("button", { name: /Find trips/ })
       .first()
       .click();
 
@@ -296,9 +281,9 @@ test.describe("KAI-74 homepage rails", () => {
       page.locator('[aria-label*="混雑する可能性があります"]'),
     ).toHaveCount(0);
 
-    await selectDuration(page, testInfo.project.name, /時間/, /1泊2日/);
+    await selectDuration(page, /時間/, /1泊2日/);
     await page
-      .getByRole("button", { name: /旅先を探す|おすすめを見る|条件で更新/ })
+      .getByRole("button", { name: /旅を探す/ })
       .first()
       .click({ force: true });
 

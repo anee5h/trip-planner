@@ -89,16 +89,6 @@ async function seedDeterministicHome(page: Page) {
 
 async function selectOvernight(page: Page, locale: Locale) {
   const copy = JOURNEY_COPY[locale];
-  if (isMobile(page)) {
-    const planner = page.getByTestId("home-planner");
-    await planner.getByRole("button", { name: copy.duration }).click();
-    await page
-      .getByRole("dialog")
-      .getByRole("button", { name: copy.overnight })
-      .click();
-    return;
-  }
-
   await page.getByRole("combobox", { name: copy.duration }).click();
   await page.getByRole("option", { name: copy.overnight }).click();
 }
@@ -123,7 +113,7 @@ async function switchLocale(page: Page, target: "en" | "ja") {
 async function clickPrimaryHomeAction(page: Page) {
   await page
     .getByRole("button", {
-      name: /Find matches|旅先を探す|View matches|おすすめを見る/,
+      name: /Find trips|旅を探す|Find matches|旅先を探す|View matches|おすすめを見る/,
     })
     .first()
     .click();

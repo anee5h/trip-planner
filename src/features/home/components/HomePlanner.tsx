@@ -41,6 +41,7 @@ import { GlassSurface } from "@/shared/components/ui/GlassSurface";
 import "./HomePlanner.css";
 
 interface HomePlannerProps {
+  refineMode?: boolean;
   originLabel: string;
   hasSearched?: boolean;
   mobileEditorContent?: React.ReactNode;
@@ -555,6 +556,7 @@ function CustomBudgetEditor({
 }
 
 export const HomePlanner: React.FC<HomePlannerProps> = ({
+  refineMode = false,
   originLabel,
   hasSearched = false,
   mobileEditorContent,
@@ -677,11 +679,13 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
   }, [closeMobileEditor, mobileEditorOpen]);
   const translate = (key: string, options?: Record<string, unknown>): string =>
     t(key as never, options as never) as unknown as string;
-  const primaryButtonLabel = !hasUserApplied
-    ? t("home.find")
-    : isDirty
-      ? t("home.update")
-      : t("home.view");
+  const primaryButtonLabel = refineMode
+    ? t("home.refine.showTrips")
+    : !hasUserApplied
+      ? t("home.find")
+      : isDirty
+        ? t("home.update")
+        : t("home.view");
 
   const currentVibe = VIBE_LABELS[vibe] || VIBE_LABELS.any;
   const VibeIcon = currentVibe.icon;
@@ -769,13 +773,17 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
           : "";
 
   return (
-    <div className="w-full">
+    <div className={`w-full ${refineMode ? "home-refine-mode" : ""}`}>
       {/* DESKTOP VIEW: Skyscanner-Style Full-Width Horizontal Bar (lg:flex) */}
       <div className="hidden lg:flex flex-col items-center w-full max-w-6xl mx-auto">
         {/* Row 1: Filter Bar (5 Equal Segments) */}
-        <div className="w-full bg-white dark:bg-[hsl(var(--surface-card))] border border-slate-200 dark:border-[hsl(var(--border-subtle))] rounded-2xl shadow-md p-2 flex items-center gap-1 h-20">
+        <div
+          className={`w-full bg-white dark:bg-[hsl(var(--surface-card))] p-2 flex items-center gap-1 ${refineMode ? "flex-wrap h-auto" : "h-20 rounded-xl border border-slate-200 shadow-md dark:border-[hsl(var(--border-subtle))]"}`}
+        >
           {/* Segment 1: Vibe (20%) */}
-          <div className="w-1/5 min-w-0 h-full px-3 py-1.5 rounded-xl hover:bg-slate-50 dark:hover:bg-[hsl(var(--surface-raised))] transition-colors flex flex-col justify-center relative cursor-pointer">
+          <div
+            className={`${refineMode ? "w-[calc(50%-0.5rem)]" : "w-1/5"} min-w-0 h-full px-3 py-1.5 rounded-xl hover:bg-slate-50 dark:hover:bg-[hsl(var(--surface-raised))] transition-colors flex flex-col justify-center relative cursor-pointer`}
+          >
             <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-300 mb-0.5">
               {t("home.vibe")}
             </span>
@@ -818,10 +826,14 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
             </Select>
           </div>
 
-          <div className="w-px h-8 bg-slate-200 dark:bg-[hsl(var(--border-subtle))] shrink-0" />
+          {!refineMode && (
+            <div className="w-px h-8 bg-slate-200 dark:bg-[hsl(var(--border-subtle))] shrink-0" />
+          )}
 
           {/* Segment 2: Duration */}
-          <div className="w-1/5 min-w-0 h-full px-3 py-1.5 rounded-xl hover:bg-slate-50 dark:hover:bg-[hsl(var(--surface-raised))] transition-colors flex flex-col justify-center">
+          <div
+            className={`${refineMode ? "hidden" : "w-1/5"} min-w-0 h-full px-3 py-1.5 rounded-xl hover:bg-slate-50 dark:hover:bg-[hsl(var(--surface-raised))] transition-colors flex flex-col justify-center`}
+          >
             <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-300 mb-0.5">
               {t("home.duration")}
             </span>
@@ -861,10 +873,14 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
             </Select>
           </div>
 
-          <div className="w-px h-8 bg-slate-200 dark:bg-[hsl(var(--border-subtle))] shrink-0" />
+          {!refineMode && (
+            <div className="w-px h-8 bg-slate-200 dark:bg-[hsl(var(--border-subtle))] shrink-0" />
+          )}
 
           {/* Segment 3: Party (20%) */}
-          <div className="w-1/5 min-w-0 h-full px-3 py-1.5 rounded-xl hover:bg-slate-50 dark:hover:bg-[hsl(var(--surface-raised))] transition-colors flex flex-col justify-center">
+          <div
+            className={`${refineMode ? "w-[calc(50%-0.5rem)]" : "w-1/5"} min-w-0 h-full px-3 py-1.5 rounded-xl hover:bg-slate-50 dark:hover:bg-[hsl(var(--surface-raised))] transition-colors flex flex-col justify-center`}
+          >
             <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-300 mb-0.5">
               {t("home.party")}
             </span>
@@ -896,10 +912,14 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
             </div>
           </div>
 
-          <div className="w-px h-8 bg-slate-200 dark:bg-[hsl(var(--border-subtle))] shrink-0" />
+          {!refineMode && (
+            <div className="w-px h-8 bg-slate-200 dark:bg-[hsl(var(--border-subtle))] shrink-0" />
+          )}
 
           {/* Segment 4: Budget (20%) */}
-          <div className="w-1/5 min-w-0 h-full px-3 py-1.5 rounded-xl hover:bg-slate-50 dark:hover:bg-[hsl(var(--surface-raised))] transition-colors flex flex-col justify-center relative cursor-pointer">
+          <div
+            className={`${refineMode ? "w-[calc(50%-0.5rem)]" : "w-1/5"} min-w-0 h-full px-3 py-1.5 rounded-xl hover:bg-slate-50 dark:hover:bg-[hsl(var(--surface-raised))] transition-colors flex flex-col justify-center relative cursor-pointer`}
+          >
             <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-300 mb-0.5">
               {t("home.budget")}
             </span>
@@ -943,10 +963,14 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
             </Select>
           </div>
 
-          <div className="w-px h-8 bg-slate-200 dark:bg-[hsl(var(--border-subtle))] shrink-0" />
+          {!refineMode && (
+            <div className="w-px h-8 bg-slate-200 dark:bg-[hsl(var(--border-subtle))] shrink-0" />
+          )}
 
           {/* Segment 5: Getting Around (20%) */}
-          <div className="relative w-1/5 min-w-0 px-3 py-1.5">
+          <div
+            className={`relative ${refineMode ? "w-[calc(50%-0.5rem)]" : "w-1/5"} min-w-0 px-3 py-1.5`}
+          >
             <span className="mb-0.5 block text-[10px] font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-300">
               {t("home.transport")}
             </span>
@@ -1073,7 +1097,7 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
               </button>
             </div>
           )}
-          {mobileEditorOpen && mobileEditorContent}
+          {mobileEditorOpen && !refineMode && mobileEditorContent}
           <div className="home-planner-rows divide-y divide-slate-100 dark:divide-slate-800">
             {/* Vibe row — always clickable */}
             <button
@@ -1099,7 +1123,7 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
               type="button"
               onClick={() => openMobileField("duration")}
               data-testid="home-planner-row"
-              className="home-planner-row flex h-11 w-full items-center justify-between px-3 text-left"
+              className={`home-planner-row h-11 w-full items-center justify-between px-3 text-left ${refineMode ? "hidden" : "flex"}`}
             >
               <span className="text-xs font-bold text-slate-500 dark:text-[hsl(var(--text-secondary))]">
                 {t("home.duration")}

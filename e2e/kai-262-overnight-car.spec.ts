@@ -25,20 +25,12 @@ async function mockWeather(page: Page) {
 }
 
 async function selectDuration(page: Page, label: string) {
-  const mobile = (page.viewportSize()?.width ?? 1024) < 768;
-  if (mobile) {
-    await page
-      .getByRole("button", { name: /Duration/ })
-      .first()
-      .click();
-    await page.getByRole("dialog").getByRole("button", { name: label }).click();
-  } else {
-    await page.getByRole("combobox", { name: /Duration/ }).click();
-    await page.getByRole("option", { name: label }).click();
-  }
+  await page.getByRole("combobox", { name: /Duration/ }).click();
+  await page.getByRole("option", { name: label }).click();
 }
 
 async function selectCarOnly(page: Page, carOption: "my_car" | "rental") {
+  await page.getByRole("button", { name: /Refine ·/ }).click();
   const mobile = (page.viewportSize()?.width ?? 1024) < 768;
   if (mobile) {
     await page
@@ -108,12 +100,7 @@ test.describe("KAI-262 overnight car recommendations", () => {
 
       await selectDuration(page, duration);
       await selectCarOnly(page, carOption);
-      await page
-        .getByRole("button", {
-          name: /Find matches|View matches|Update matches/,
-        })
-        .first()
-        .click();
+      await page.getByRole("button", { name: "Show trips" }).first().click();
 
       await assertRecommendations(page);
     });

@@ -100,6 +100,7 @@ export interface HomePlannerStateValue {
   hasUserApplied: boolean;
   isDirty: boolean;
   applyPlannerState: () => void;
+  resetRefinements: () => void;
 }
 
 const HomePlannerStateContext = createContext<HomePlannerStateValue | null>(
@@ -252,6 +253,19 @@ export function HomePlannerStateProvider({
     onTransportPreferencesPersist?.(transportSelection);
   }, [draftState, onTransportPreferencesPersist]);
 
+  const resetRefinements = useCallback(() => {
+    setDraftState((previous) => ({
+      ...previous,
+      vibe: "any",
+      partySize: 2,
+      budgetTier: DEFAULT_PLANNER_BUDGET_TIER,
+      customBudgetCap: undefined,
+      publicModes: [...DEFAULT_PUBLIC_MODES],
+      publicTransport: true,
+      carMode: "none",
+    }));
+  }, []);
+
   const setVibe = useCallback((vibe: string) => {
     setDraftState((previous) => ({ ...previous, vibe }));
   }, []);
@@ -297,6 +311,7 @@ export function HomePlannerStateProvider({
       hasUserApplied,
       isDirty,
       applyPlannerState,
+      resetRefinements,
     }),
     [
       draftState,
@@ -311,6 +326,7 @@ export function HomePlannerStateProvider({
       hasUserApplied,
       isDirty,
       applyPlannerState,
+      resetRefinements,
     ],
   );
 

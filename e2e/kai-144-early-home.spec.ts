@@ -21,7 +21,7 @@ async function holdHeavyHome(page: Page) {
 }
 
 test.describe("KAI-144 parity-safe early Home surface", () => {
-  test("does not lose an early Find Matches click", async ({ page }) => {
+  test("does not lose an early Find trips click", async ({ page }) => {
     const heavy = await holdHeavyHome(page);
     await page.goto("/");
 
@@ -33,7 +33,7 @@ test.describe("KAI-144 parity-safe early Home surface", () => {
     const findButton = page
       .locator("[data-home-planner-ready]")
       .getByRole("button", {
-        name: /Find matches|View matches|Update matches/i,
+        name: /Find trips/i,
       })
       .first();
     await findButton.scrollIntoViewIfNeeded();
@@ -45,18 +45,24 @@ test.describe("KAI-144 parity-safe early Home surface", () => {
     ).toBeVisible({ timeout: 30_000 });
   });
 
-  test("does not lose an early Surprise Me click", async ({ page }) => {
+  test("does not lose an early Surprise me click from Refine", async ({
+    page,
+  }) => {
     const heavy = await holdHeavyHome(page);
     await page.goto("/");
 
     await expect(page.getByTestId("home-headline")).toBeVisible();
     await expect.poll(heavy.requested, { timeout: 10_000 }).toBe(true);
 
-    const surpriseButton = page
+    const refineButton = page
       .locator("[data-home-planner-ready]")
-      .getByRole("button", { name: /Surprise me/i });
-    await surpriseButton.scrollIntoViewIfNeeded();
-    await surpriseButton.click({ force: true });
+      .getByRole("button", { name: /Refine ·/i });
+    await refineButton.scrollIntoViewIfNeeded();
+    await refineButton.click({ force: true });
+    await page
+      .getByRole("dialog", { name: /Refine ·/ })
+      .getByRole("button", { name: "Surprise me" })
+      .click();
 
     heavy.release();
     await expect(page.locator('[role="dialog"]')).toBeVisible({
