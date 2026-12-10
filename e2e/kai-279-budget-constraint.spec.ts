@@ -117,7 +117,7 @@ async function applyPlanner(page: Page) {
   await cta.click();
   await expect(
     page
-      .getByRole("heading", { name: /Top matches for you/i })
+      .getByRole("heading", { name: /Top matches for you|trips from/i })
       .filter({ visible: true })
       .first(),
   ).toBeVisible();
@@ -154,7 +154,7 @@ async function assertEconomyPresetOnExplore(page: Page) {
 
 async function topMatchesViewAllHref(page: Page): Promise<string | null> {
   const section = page
-    .getByRole("heading", { name: /Top matches for you/i })
+    .getByRole("heading", { name: /Top matches for you|trips from/i })
     .filter({ visible: true })
     .first()
     .locator("xpath=ancestor::section[1]");
@@ -179,7 +179,9 @@ test("warm-up: Home surface loads (planner + heavy rails)", async ({
     page.getByRole("button", { name: /^Today/ }).first(),
   ).toBeVisible();
   await expect(
-    page.getByRole("heading", { name: /Top matches for you/i }).first(),
+    page
+      .getByRole("heading", { name: /Top matches for you|trips from/i })
+      .first(),
   ).toBeVisible();
 });
 

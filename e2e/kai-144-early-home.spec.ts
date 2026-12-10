@@ -41,7 +41,9 @@ test.describe("KAI-144 parity-safe early Home surface", () => {
 
     heavy.release();
     await expect(
-      page.getByRole("heading", { name: "Top matches for you", exact: true }),
+      page.getByRole("heading", {
+        name: /^(Top matches for you|.+ trips from .+)$/,
+      }),
     ).toBeVisible({ timeout: 30_000 });
   });
 

@@ -277,6 +277,7 @@ export default function HeavyHome({
       {liteReady ? (
         <TopMatchesSection
           recommendations={topMatches}
+          originLabel={homeStation || undefined}
           hasUserApplied={hasUserApplied}
           appliedState={resolvedApplied}
           travelDate={selectedDate}

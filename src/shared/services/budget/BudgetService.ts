@@ -29,7 +29,9 @@ function isFiniteNonNegative(value: unknown): value is number {
   return typeof value === "number" && Number.isFinite(value) && value >= 0;
 }
 
-function isValidPriceRange(range: readonly unknown[]): range is PriceRange {
+export function isValidPriceRange(
+  range: readonly unknown[],
+): range is PriceRange {
   return (
     range.length === 2 &&
     isFiniteNonNegative(range[0]) &&

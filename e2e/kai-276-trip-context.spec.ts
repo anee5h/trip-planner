@@ -46,13 +46,15 @@ test("KAI-276: Home Today View all preserves the selected date", async ({
   await page.goto("/");
   await expect(page.locator("[data-home-planner-ready]")).toBeVisible();
   await expect(
-    page.getByRole("heading", { name: "Top matches for you", exact: true }),
+    page.getByRole("heading", {
+      name: /^(Top matches for you|.+ trips from .+)$/,
+    }),
   ).toBeVisible();
   const todayButton = page.getByRole("button", { name: /^Today/ }).first();
   await expect(todayButton).toBeVisible();
   await todayButton.click();
   const section = page
-    .getByRole("heading", { name: "Top matches for you", exact: true })
+    .getByRole("heading", { name: /^(Top matches for you|.+ trips from .+)$/ })
     .locator("xpath=ancestor::section[1]");
   const href = await section
     .getByRole("link", { name: "View all top matches", exact: true })
@@ -204,7 +206,7 @@ test("KAI-276: browser history and logo navigation preserve the active context",
   await page.getByRole("link", { name: "Meguruto home" }).click();
   await expect(page).toHaveURL(/\/$/);
   const viewAll = page
-    .getByRole("heading", { name: "Top matches for you", exact: true })
+    .getByRole("heading", { name: /^(Top matches for you|.+ trips from .+)$/ })
     .locator("xpath=ancestor::section[1]")
     .getByRole("link", { name: /View all top matches/i });
   await expect.poll(() => viewAll.getAttribute("href")).toMatch(/partySize=4/);

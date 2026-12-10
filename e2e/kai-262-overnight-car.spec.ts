@@ -65,7 +65,7 @@ async function selectCarOnly(page: Page, carOption: "my_car" | "rental") {
 
 async function assertRecommendations(page: Page) {
   const section = page
-    .getByRole("heading", { name: "Top matches for you", exact: true })
+    .getByRole("heading", { name: /^(Top matches for you|.+ trips from .+)$/ })
     .first()
     .locator("xpath=ancestor::section[1]");
   await expect(section).toBeVisible();
