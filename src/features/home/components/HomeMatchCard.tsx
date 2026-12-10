@@ -100,6 +100,18 @@ function parseCleanTitle(fullName: string): {
   return { title: fullName };
 }
 
+/** The condition line and the top reason can say the same thing ("Typical
+ *  conditions for December"). The condition line is hidden on small screens, so
+ *  the reason keeps its place there and drops out from `sm` up. */
+export function reasonRepeatsConditionLine(
+  reasonLabel: string | undefined,
+  conditionLine: string | undefined,
+): boolean {
+  return Boolean(
+    reasonLabel && conditionLine && conditionLine.includes(reasonLabel),
+  );
+}
+
 export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
   destination,
   rank,
@@ -323,13 +335,9 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
     dayTripReason.code !== "generalSolidMatch"
       ? localizeRecommendationReason(dayTripReason, locale).title
       : undefined;
-  // The condition line and the top reason can say the same thing ("Typical
-  // conditions for December"). The condition line is hidden on small screens,
-  // so the reason keeps its place there and drops out from `sm` up.
-  const reasonRepeatsCondition = Boolean(
-    dayTripReasonLabel &&
-    conditionLine &&
-    conditionLine.includes(dayTripReasonLabel),
+  const reasonRepeatsCondition = reasonRepeatsConditionLine(
+    dayTripReasonLabel,
+    conditionLine,
   );
   const transportCostWarning = scoredDestination.match?.reasons?.find(
     (reason) => reason.code === "weekendTransportExcluded",
