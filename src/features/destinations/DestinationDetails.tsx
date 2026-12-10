@@ -1486,16 +1486,20 @@ export default function DestinationDetails() {
                 : mode === "my_car"
                   ? t("home.transportModes.my_car")
                   : undefined;
+  // Already there: price the visit without a journey instead of a fare.
   const heroEstimate =
-    homeStationCoords && glanceMode && !sameOriginAnchorDestination
-      ? modeEstimate(glanceMode)
+    homeStationCoords && glanceMode
+      ? modeEstimate(
+          glanceMode,
+          sameOriginAnchorDestination
+            ? { includeOriginTravel: false }
+            : undefined,
+        )
       : undefined;
-  const heroCostRange =
-    heroEstimate && heroEstimate.completeness !== "unavailable"
-      ? heroEstimate.total
-        ? ([heroEstimate.total.min, heroEstimate.total.max] as [number, number])
-        : heroEstimate.knownSubtotal
-      : undefined;
+  // Only a bounded total is a cost; a partial subtotal can leave out transport.
+  const heroCostRange = heroEstimate?.total
+    ? ([heroEstimate.total.min, heroEstimate.total.max] as [number, number])
+    : undefined;
   const heroCostValid = Boolean(
     heroCostRange && isValidPriceRange(heroCostRange) && heroCostRange[1] > 0,
   );
