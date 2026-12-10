@@ -845,7 +845,14 @@
       "seasonal": "Typical conditions for {{month}}",
       "mixed": "Origin forecast for {{day}} · typical conditions for {{month}}"
     },
+    "heroFacts": {
+      "costForParty": "for {{count}}",
+      "partial": "partial",
+      "travel": "Travel",
+      "cost": "Cost"
+    },
     "newYearClosure": {
+      "chip": "Closure notice",
       "possible": "May be closed for New Year (around Dec 28–Jan 4). Please check the official site.",
       "known": "A closure period is recorded for {{start}}–{{end}}. Please check the official site before visiting.",
       "source": "Official source"

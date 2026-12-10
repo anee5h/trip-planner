@@ -1,4 +1,5 @@
-import { AlertTriangle } from "lucide-react";
+import { useState } from "react";
+import { AlertTriangle, ChevronDown } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import type { Destination } from "@/shared/types/destination";
 import {
@@ -12,6 +13,8 @@ interface NewYearClosureNoticeProps {
   tripEndDate?: string | Date;
   locale: "en" | "ja";
   className?: string;
+  /** Collapsed chip that expands to the full message (KAI-359 hero). */
+  compact?: boolean;
 }
 
 const ENGLISH_MONTHS = [
@@ -43,8 +46,10 @@ export function NewYearClosureNotice({
   tripEndDate,
   locale,
   className,
+  compact = false,
 }: NewYearClosureNoticeProps) {
   const { t } = useTranslation();
+  const [expanded, setExpanded] = useState(false);
   const notice = tripEndDate
     ? getNewYearClosureNoticeForRange(destination, tripDate, tripEndDate)
     : getNewYearClosureNotice(destination, tripDate);
@@ -58,6 +63,31 @@ export function NewYearClosureNotice({
           end: formatMonthDay(notice.period.end, locale),
         })
       : t("destination.newYearClosure.possible");
+
+  if (compact) {
+    return (
+      <div
+        role="note"
+        data-testid="new-year-closure-notice"
+        className={`text-xs font-semibold text-amber-800 dark:text-amber-300 ${className ?? ""}`}
+      >
+        <button
+          type="button"
+          aria-expanded={expanded}
+          onClick={() => setExpanded((open) => !open)}
+          className="inline-flex min-h-8 items-center gap-1.5 rounded-lg focus-visible:outline-2 focus-visible:outline-amber-600"
+        >
+          <AlertTriangle className="size-3.5 shrink-0" aria-hidden="true" />
+          <span>{t("destination.newYearClosure.chip")}</span>
+          <ChevronDown
+            className={`size-3.5 shrink-0 transition-transform ${expanded ? "rotate-180" : ""}`}
+            aria-hidden="true"
+          />
+        </button>
+        {expanded && <p className="mt-1 max-w-2xl font-medium">{message}</p>}
+      </div>
+    );
+  }
 
   return (
     <div

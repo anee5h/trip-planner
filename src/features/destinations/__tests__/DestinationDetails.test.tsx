@@ -339,10 +339,43 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
       await flush(80);
     });
 
-    expect(
-      host.querySelector('[data-testid="new-year-closure-notice"]'),
-    ).not.toBeNull();
+    const notice = host.querySelector(
+      '[data-testid="new-year-closure-notice"]',
+    );
+    expect(notice).not.toBeNull();
+    // KAI-359: the hero notice is a collapsed chip until the traveller opens it.
+    expect(host.textContent).not.toContain(
+      "destination.newYearClosure.possible",
+    );
+    await act(async () => {
+      notice?.querySelector("button")?.click();
+    });
     expect(host.textContent).toContain("destination.newYearClosure.possible");
+  });
+
+  it("hero facts show cost but never an uncertain travel time (KAI-359)", async () => {
+    render("/destinations/nikko-city");
+    await act(async () => {
+      await flush(120);
+    });
+    const facts = host.querySelector('[data-testid="destination-hero-facts"]');
+    expect(facts).not.toBeNull();
+    expect(facts?.textContent).toContain("¥");
+    expect(facts?.textContent).not.toContain("所要時間不確実");
+    expect(facts?.textContent).not.toContain("¥0");
+    // Model-derived estimates carry the approximation mark, like the rows below.
+    expect(facts?.textContent).toMatch(/[~約]\s?¥/);
+  });
+
+  it("leaves hero facts out when there is no origin (KAI-359)", async () => {
+    storeState.homeStationCoords = null;
+    render("/destinations/nikko-city");
+    await act(async () => {
+      await flush(120);
+    });
+    expect(
+      host.querySelector('[data-testid="destination-hero-facts"]'),
+    ).toBeNull();
   });
 
   it("shows a safe unavailable state when no trusted Wikipedia article exists", async () => {
