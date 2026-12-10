@@ -13,3 +13,15 @@ test("an empty search names the filter and a one-tap fix brings results back", a
   await expect(page.getByTestId("destination-card").first()).toBeVisible();
   await expect(page).not.toHaveURL(/q=kai467/);
 });
+
+test("Search all of Japan also clears a selected collection", async ({
+  page,
+}) => {
+  await page.goto(
+    "/destinations?collection=original-12-castles&q=kai467-no-result-sentinel",
+  );
+  const box = page.getByTestId("explore-no-match");
+  await expect(box).toBeVisible();
+  await box.getByRole("button", { name: "Search all of Japan" }).click();
+  await expect(page).not.toHaveURL(/collection=/);
+});

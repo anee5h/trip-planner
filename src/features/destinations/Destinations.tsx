@@ -1367,6 +1367,7 @@ export default function Destinations() {
   const applyNoMatchFix = (kind: ExploreNoMatchKind) => {
     if (kind === "clearSearch") setSearchQuery("");
     else if (kind === "clearPlaces") {
+      setSelectedCollections([]);
       setSelectedRegions([]);
       setSelectedPrefectures([]);
       setSelectedCities([]);
