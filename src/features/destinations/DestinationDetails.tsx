@@ -32,10 +32,7 @@ import type {
   AdmissionPriceSelection,
   Destination,
 } from "@/shared/types/destination";
-import {
-  getLocalizedOpeningHours,
-  hoursTextsAgree,
-} from "./destinationOpeningHours";
+import { getLocalizedOpeningHours } from "./destinationOpeningHours";
 import {
   isOvernightDuration,
   normalizeTripDuration,
@@ -1619,16 +1616,10 @@ export default function DestinationDetails() {
     isPlace && requiresOpeningHours(destination) && !openingHoursUnverified
       ? getLocalizedOpeningHours(destination, locale) || undefined
       : undefined;
-  // Fail closed: show hours only when the localized text and the catalogue's
-  // base hours name the same times, so a stale translation is never headline.
+  // Fail closed: a hand-written Japanese hours text can drift from the base
+  // hours, so Japanese shows hero hours only when it is derived from them.
   const placeHours =
-    placeHoursText &&
-    hoursTextsAgree(
-      placeHoursText,
-      destination.businessHours || destination.openingHours || undefined,
-    )
-      ? placeHoursText
-      : undefined;
+    locale === "ja" && destination.openingHoursJa ? undefined : placeHoursText;
   const placeEntryComponent = isPlace
     ? calculateTripEstimateForVisit({
         dest: destination,
@@ -1651,7 +1642,8 @@ export default function DestinationDetails() {
     // price-options-backed amount counts as verified as well.
     const verified =
       component.evidence.state === "verified_paid" ||
-      component.evidence.admissionPriceOptionsBacked === true;
+      (component.evidence.admissionPriceOptionsBacked === true &&
+        component.evidence.admissionCompositionAssumed !== true);
     if (
       !verified ||
       component.cost.kind !== "bounded" ||
