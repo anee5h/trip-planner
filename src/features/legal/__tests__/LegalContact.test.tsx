@@ -38,7 +38,8 @@ describe("Legal contact surfaces", () => {
 
     expect(html).toContain("Google Analytics 4 (GA4)");
     expect(html).toContain("If you accept analytics");
-    expect(html).toContain("change your choice at any time in Settings");
+    expect(html).toContain("PostHog’s EU service");
+    expect(html).toContain("Usage analytics off at any time under Settings");
     expect(html).toContain("https://policies.google.com/privacy");
     expect(html).toContain(
       "GA4 data retention is controlled by the Google Analytics property",
@@ -55,7 +56,8 @@ describe("Legal contact surfaces", () => {
 
     expect(html).toContain("Google アナリティクス 4（GA4）");
     expect(html).toContain("分析を許可した場合");
-    expect(html).toContain("いつでも選択を変更できます");
+    expect(html).toContain("PostHog の EU リージョン");
+    expect(html).toContain("「利用状況の分析」をいつでもオフにできます");
     expect(html).toContain("https://policies.google.com/privacy");
     expect(html).toContain(
       "GA4 データの保持期間は Google アナリティクスのプロパティで管理され",

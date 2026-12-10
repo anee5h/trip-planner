@@ -87,7 +87,7 @@ test.describe("KAI-332 analytics consent prompt", () => {
     await page.getByRole("link", { name: "分析設定を開く" }).click();
     await expect(page).toHaveURL(/\/ja\/settings\?section=data$/);
     await expect(
-      page.getByRole("switch", { name: "Google アナリティクス 4" }),
+      page.getByRole("switch", { name: "利用状況の分析" }),
     ).toBeVisible();
   });
 });
