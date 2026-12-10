@@ -1,0 +1,230 @@
+/**
+ * @vitest-environment jsdom
+ */
+import { act } from "react";
+import { createRoot, type Root } from "react-dom/client";
+import { MemoryRouter, Routes, Route } from "react-router-dom";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import DestinationDetails from "../DestinationDetails";
+
+(globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
+
+function flush(ms = 80): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+vi.mock("react-i18next", () => ({
+  useTranslation: () => ({ t: (key: string) => key }),
+  initReactI18next: { type: "3rdParty", init: vi.fn() },
+}));
+
+const localeState = vi.hoisted(() => ({ locale: "en" as "en" | "ja" }));
+const weatherState = vi.hoisted(() => ({
+  weekendForecast: null as
+    | null
+    | {
+        date: string;
+        maxTemp: number;
+        minTemp: number;
+        weatherCode: number;
+      }[],
+  loading: false,
+  error: null as string | null,
+}));
+
+vi.mock("@/shared/context/LocaleContext", () => ({
+  useLocale: () => ({
+    locale: localeState.locale,
+    setLocale: (l: "en" | "ja") => {
+      localeState.locale = l;
+    },
+  }),
+}));
+
+vi.mock("react-leaflet", () => ({
+  MapContainer: ({ children }: { children: React.ReactNode }) => (
+    <div data-testid="map">{children}</div>
+  ),
+  TileLayer: () => null,
+  Marker: () => null,
+  Popup: ({ children }: { children: React.ReactNode }) => <div>{children}</div>,
+}));
+
+vi.mock("@/shared/hooks/useAuth", () => ({
+  useAuth: () => ({ user: null, loading: false }),
+}));
+
+vi.mock("@/shared/context/AuthModalContext", () => ({
+  useAuthModal: () => ({ openAuthModal: vi.fn() }),
+}));
+
+vi.mock("@/shared/hooks/useWeather", () => ({
+  useWeather: () => ({ forecast: null, currentWeather: null, loading: false }),
+  useWeekendWeather: () => ({
+    forecast: weatherState.weekendForecast,
+    loading: weatherState.loading,
+    error: weatherState.error,
+  }),
+  getWeatherDescription: () => ({ text: "Sunny", icon: "sun" }),
+}));
+
+const wikipediaMock = vi.hoisted(() => ({
+  fetchSummary: vi.fn(),
+}));
+
+vi.mock("@/shared/services/wikipedia/WikipediaService", () => ({
+  WikipediaService: wikipediaMock,
+}));
+
+vi.mock("@/shared/hooks/useRecentlyViewedDestinations", () => ({
+  addRecentlyViewedDestination: vi.fn(),
+}));
+
+vi.mock("@/features/trips/components/ItineraryPickerModal", () => ({
+  ItineraryPickerModal: () => null,
+}));
+
+vi.mock("../components/MarkVisitedModal", () => ({
+  MarkVisitedModal: () => null,
+}));
+vi.mock("../components/VisitedDateModal", () => ({
+  VisitedDateModal: () => null,
+}));
+vi.mock("../components/DestinationPlanningSection", () => ({
+  DestinationPlanningSection: () => null,
+}));
+vi.mock("../components/DestinationMap", () => ({ default: () => null }));
+vi.mock(
+  "@/features/recommendations/components/RecommendationFeedbackControl",
+  () => ({ RecommendationFeedbackControl: () => null }),
+);
+vi.mock("@/shared/services/analytics/RecommendationAnalyticsService", () => ({
+  recommendationAnalytics: { trackCompare: vi.fn(), trackClick: vi.fn() },
+}));
+vi.mock("@/shared/components/ui/LazyImage", () => ({
+  LazyImage: (props: React.ImgHTMLAttributes<HTMLImageElement>) => (
+    <img {...props} />
+  ),
+}));
+
+import destinationIndex from "@/shared/data/destinations-index.json";
+import relationshipIndex from "@/shared/data/destination-relationships.json";
+import { resetRelationshipIndexForTests } from "@/shared/services/destination/DestinationRelationshipService";
+const records = new Map(
+  (destinationIndex as { id: string }[]).map((d) => [d.id, d]),
+);
+
+const relationshipLoadState = vi.hoisted(() => ({ shouldFail: false }));
+
+vi.stubGlobal(
+  "fetch",
+  vi.fn(async (input: RequestInfo | URL) => {
+    const url = String(input);
+    if (url.endsWith("/data/destination-relationships.json")) {
+      return {
+        ok: !relationshipLoadState.shouldFail,
+        status: relationshipLoadState.shouldFail ? 500 : 200,
+        json: async () => relationshipIndex,
+      } as Response;
+    }
+    const match = url.match(/\/data\/destinations\/([^/]+)\.json$/);
+    if (match && records.has(match[1])) {
+      return { ok: true, json: async () => records.get(match[1]) } as Response;
+    }
+    return { ok: false, json: async () => null } as Response;
+  }),
+);
+
+const storeState = vi.hoisted(() => ({
+  homeStationCoords: { lat: 35.6812, lng: 139.7671 } as {
+    lat: number;
+    lng: number;
+  } | null,
+  homeStationTransportZoneId: undefined as string | undefined,
+}));
+
+vi.mock("@/shared/hooks/useTripStore", () => ({
+  useTripStore: () => ({
+    isVisited: () => false,
+    getVisitCount: () => 0,
+    homeStation: "Tokyo Station",
+    homeStationCoords: storeState.homeStationCoords,
+    homeStationTransportZoneId: storeState.homeStationTransportZoneId,
+    getDestinationRating: () => null,
+    isComparing: () => false,
+    toggleCompare: vi.fn(),
+    compareList: [],
+    isFavorite: () => false,
+    toggleFavorite: vi.fn(),
+    canMutateProfile: true,
+  }),
+}));
+
+let root: Root;
+let host: HTMLDivElement;
+
+function render(path: string) {
+  act(() => {
+    root.render(
+      <MemoryRouter initialEntries={[path]}>
+        <Routes>
+          <Route path="/destinations/:id" element={<DestinationDetails />} />
+        </Routes>
+      </MemoryRouter>,
+    );
+  });
+}
+
+/** Document-order outline of section markers, so a refactor that moves JSX
+ *  between files must keep the same sections in the same order (KAI-439a). */
+function outline(): string[] {
+  return Array.from(
+    host.querySelectorAll("[data-section],[data-testid],section[id]"),
+  )
+    .filter((el) => {
+      const id = el.getAttribute("data-testid");
+      return !id?.startsWith("destination-card") && id !== "journey-scope";
+    })
+    .map((el) => {
+      const key = el.getAttribute("data-section")
+        ? `section:${el.getAttribute("data-section")}`
+        : el.getAttribute("data-testid")
+          ? `testid:${el.getAttribute("data-testid")}`
+          : `id:${el.id}`;
+      return key;
+    });
+}
+
+describe("DestinationDetails section structure (KAI-439a characterisation)", () => {
+  beforeEach(() => {
+    storeState.homeStationCoords = { lat: 35.6812, lng: 139.7671 };
+    storeState.homeStationTransportZoneId = "mainland-honshu";
+    weatherState.weekendForecast = null;
+    localeState.locale = "en";
+    relationshipLoadState.shouldFail = false;
+    resetRelationshipIndexForTests();
+    wikipediaMock.fetchSummary.mockReset();
+    wikipediaMock.fetchSummary.mockResolvedValue(null);
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+  });
+
+  afterEach(() => {
+    act(() => {
+      root.unmount();
+    });
+    host.remove();
+  });
+
+  it.each(["kamakura-city", "ameya-yokocho", "naha-city"])(
+    "renders %s sections in a stable order",
+    async (id) => {
+      render(`/destinations/${id}`);
+      await act(async () => {
+        await flush(120);
+      });
+      expect(outline()).toMatchSnapshot();
+    },
+  );
+});
