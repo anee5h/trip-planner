@@ -4,7 +4,13 @@ import { __resetRequestGuardState } from "../../functions/_request-guards.js";
 import { PostHogAccount } from "../../workers/posthog-account/index.js";
 
 const ACCOUNT = "22933265-1714-4ec4-b621-753592eda2c3";
+const CAPTURE_PATH = "/i/v1/analytics/events";
 const JOURNEY = "b104ca5d-a3b2-49e4-9453-38ebfd274615";
+
+function acknowledgement(init, result = { result: "ok" }) {
+  const [{ uuid }] = JSON.parse(init.body).batch;
+  return Response.json({ results: { [uuid]: result } });
+}
 
 function makeCoordinator(state = new Map()) {
   return new PostHogAccount({
@@ -50,6 +56,7 @@ function erase(worker) {
         accountId: ACCOUNT,
         projectId: "42",
         key: "phx_test",
+        token: "phc_test",
       }),
     }),
   );
@@ -79,13 +86,16 @@ it("drains an accepted capture before deletion and rejects a second authenticate
       // Both Supabase tokens remain valid for the whole test.
       return Response.json({ id: ACCOUNT });
     }
-    if (href.includes("/i/v0/e/")) {
-      expect(JSON.parse(init.body)).toMatchObject({
+    if (href.endsWith(CAPTURE_PATH)) {
+      expect(init.headers.Authorization).toBe("Bearer phc_test");
+      expect(init.headers["PostHog-Attempt"]).toBe("1");
+      expect(typeof init.headers["PostHog-Request-Id"]).toBe("string");
+      expect(JSON.parse(init.body).batch[0]).toMatchObject({
+        options: { process_person_profile: true },
         distinct_id: ACCOUNT,
         properties: {
           locale: "en",
           journey_id: JOURNEY,
-          $process_person_profile: true,
           $geoip_disable: true,
         },
       });
@@ -119,7 +129,10 @@ it("drains an accepted capture before deletion and rejects a second authenticate
     upstream.mock.calls.some(([url]) => String(url).includes("/persons/")),
   ).toBe(false);
 
-  finishCapture(Response.json({ status: "Ok" }));
+  const captureInit = upstream.mock.calls.find(([url]) =>
+    String(url).endsWith(CAPTURE_PATH),
+  )[1];
+  finishCapture(acknowledgement(captureInit));
   expect((await initialCapture).status).toBe(200);
   expect((await deletion).status).toBe(200);
   expect(env.POSTHOG_ACCOUNT_COORDINATOR.idFromName).toHaveBeenCalledWith(
@@ -135,7 +148,7 @@ it("drains an accepted capture before deletion and rejects a second authenticate
       .status,
   ).toBe(410);
   expect(
-    upstream.mock.calls.filter(([url]) => String(url).includes("/i/v0/e/")),
+    upstream.mock.calls.filter(([url]) => String(url).endsWith(CAPTURE_PATH)),
   ).toHaveLength(1);
 });
 
@@ -143,7 +156,7 @@ it("keeps deletion retryable while an accepted event awaits a visible profile", 
   const worker = makeCoordinator();
   const upstream = vi
     .fn()
-    .mockResolvedValueOnce(Response.json({ status: "Ok" }))
+    .mockImplementationOnce(async (_url, init) => acknowledgement(init))
     .mockResolvedValueOnce(Response.json({ results: [] }))
     .mockResolvedValueOnce(
       Response.json({ results: [{ id: "posthog-person" }] }),
@@ -180,6 +193,93 @@ it("keeps deletion retryable while an accepted event awaits a visible profile", 
   expect(retried.status).toBe(200);
   expect(await retried.json()).toEqual({ queued: true });
   expect(upstream.mock.calls[3][0]).toContain("/persons/bulk_delete/");
+});
+
+it("does not wait for a profile when the first event was discarded at the quota", async () => {
+  const state = new Map();
+  const worker = makeCoordinator(state);
+  const upstream = vi
+    .fn()
+    .mockImplementationOnce(async (_url, init) =>
+      acknowledgement(init, {
+        result: "drop",
+        details: "events_over_quota",
+      }),
+    )
+    .mockResolvedValueOnce(
+      Response.json(
+        {
+          persons_found: 0,
+          persons_queued_for_deletion: 0,
+          deletion_errors: [],
+        },
+        { status: 202 },
+      ),
+    );
+  vi.stubGlobal("fetch", upstream);
+
+  const capture = await worker.fetch(
+    new Request("https://posthog-account.internal/capture", {
+      method: "POST",
+      body: JSON.stringify({
+        accountId: ACCOUNT,
+        token: "phc_test",
+        event: "destination_viewed",
+      }),
+    }),
+  );
+  expect(capture.status).toBe(502);
+  expect(state.has("acceptedCapture")).toBe(false);
+  expect(await (await erase(worker)).json()).toEqual({ queued: false });
+  expect(upstream.mock.calls[1][0]).toContain("/persons/bulk_delete/");
+});
+
+it("prepares a person profile before erasing events stored without one", async () => {
+  const worker = makeCoordinator();
+  const upstream = vi
+    .fn()
+    .mockImplementationOnce(async (_url, init) =>
+      acknowledgement(init, {
+        result: "warning",
+        details: "person_processing_disabled",
+      }),
+    )
+    .mockResolvedValueOnce(Response.json({ results: [] }))
+    .mockImplementationOnce(async (_url, init) => acknowledgement(init))
+    .mockResolvedValueOnce(
+      Response.json({ results: [{ id: "posthog-person" }] }),
+    )
+    .mockResolvedValueOnce(
+      Response.json(
+        {
+          persons_found: 1,
+          persons_queued_for_deletion: 1,
+          events_queued_for_deletion: true,
+          deletion_errors: [],
+        },
+        { status: 202 },
+      ),
+    );
+  vi.stubGlobal("fetch", upstream);
+
+  const capture = await worker.fetch(
+    new Request("https://posthog-account.internal/capture", {
+      method: "POST",
+      body: JSON.stringify({
+        accountId: ACCOUNT,
+        token: "phc_test",
+        event: "destination_viewed",
+      }),
+    }),
+  );
+  expect(capture.status).toBe(204);
+  expect((await erase(worker)).status).toBe(502);
+  expect(JSON.parse(upstream.mock.calls[2][1].body).batch[0]).toMatchObject({
+    event: "$set",
+    distinct_id: ACCOUNT,
+    options: { process_person_profile: true },
+  });
+  expect(await (await erase(worker)).json()).toEqual({ queued: true });
 });
 
 it("keeps the ingestion fence when PostHog erasure fails and allows an erasure retry", async () => {

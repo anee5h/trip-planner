@@ -1,5 +1,47 @@
-const INGEST_URL = "https://eu.i.posthog.com/i/v0/e/";
+const INGEST_URL = "https://eu.i.posthog.com/i/v1/analytics/events";
 const API_URL = "https://eu.posthog.com/api/projects";
+
+async function captureEvent({ accountId, token, event, properties }) {
+  if (!token) throw new Error("Missing PostHog capture token");
+  const uuid = crypto.randomUUID();
+  const now = new Date().toISOString();
+  const response = await fetch(INGEST_URL, {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${token}`,
+      "Content-Type": "application/json",
+      "User-Agent": "Meguruto analytics",
+      "PostHog-Sdk-Info": "meguruto-worker/1.0.0",
+      "PostHog-Request-Id": crypto.randomUUID(),
+      "PostHog-Attempt": "1",
+      "PostHog-Request-Timestamp": now,
+    },
+    body: JSON.stringify({
+      created_at: now,
+      batch: [
+        {
+          uuid,
+          event,
+          distinct_id: accountId,
+          timestamp: now,
+          options: { process_person_profile: true },
+          properties: { ...properties, $geoip_disable: true },
+        },
+      ],
+    }),
+    signal: AbortSignal.timeout(5000),
+  });
+  if (!response.ok) throw new Error("PostHog capture request failed");
+  const result = (await response.json()).results?.[uuid];
+  if (
+    typeof result?.result !== "string" ||
+    result.result === "drop" ||
+    result.result === "retry"
+  ) {
+    throw new Error("PostHog did not store the event");
+  }
+  return result.details !== "person_processing_disabled";
+}
 
 export class PostHogAccount {
   constructor(ctx) {
@@ -35,32 +77,18 @@ export class PostHogAccount {
     if (await this.storage.get("blocked")) {
       return new Response(null, { status: 410 });
     }
-    const response = await fetch(INGEST_URL, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        api_key: token,
-        distinct_id: accountId,
-        event,
-        properties: {
-          ...properties,
-          $process_person_profile: true,
-          $geoip_disable: true,
-        },
-        timestamp: new Date().toISOString(),
-      }),
-      signal: AbortSignal.timeout(5000),
+    const personProcessing = await captureEvent({
+      accountId,
+      token,
+      event,
+      properties,
     });
-    // A successful legacy capture response acknowledges ingestion. Its
-    // JSON status has varied across PostHog versions.
-    if (!response.ok) {
-      return new Response(null, { status: 502 });
-    }
     await this.storage.put("acceptedCapture", true);
+    if (!personProcessing) await this.storage.put("unprofiledCapture", true);
     return new Response(null, { status: 204 });
   }
 
-  async erase({ accountId, projectId, key }) {
+  async erase({ accountId, projectId, key, token }) {
     if (await this.storage.get("erasureQueued")) {
       return Response.json({ queued: true });
     }
@@ -82,8 +110,24 @@ export class PostHogAccount {
       });
       if (!response.ok) throw new Error("Unavailable profile lookup");
       const { results } = await response.json();
-      if (!Array.isArray(results) || results.length === 0) {
-        throw new Error("Accepted events are awaiting ingestion");
+      if (!Array.isArray(results)) throw new Error("Invalid profile response");
+      if (results.length === 0) {
+        if (
+          (await this.storage.get("unprofiledCapture")) &&
+          !(await this.storage.get("profileRepairQueued"))
+        ) {
+          // PostHog can only erase these stored events once they have a
+          // person profile. This internal $set is queued for erasure too.
+          const personProcessing = await captureEvent({
+            accountId,
+            token,
+            event: "$set",
+            properties: { $set: {} },
+          });
+          if (personProcessing)
+            await this.storage.put("profileRepairQueued", true);
+        }
+        throw new Error("PostHog profile is unavailable for erasure");
       }
       await this.storage.put("profileObserved", true);
     }

@@ -289,6 +289,7 @@ export const onRequest = async (context) => {
             accountId: targetUserId,
             projectId: env.POSTHOG_PROJECT_ID,
             key: env.POSTHOG_PERSONAL_API_KEY,
+            token: env.VITE_POSTHOG_PROJECT_TOKEN?.trim(),
           }),
         },
       );
