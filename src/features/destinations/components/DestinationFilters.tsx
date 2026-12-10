@@ -121,7 +121,7 @@ interface DestinationFiltersProps {
   setSuitabilities: (val: string[] | ((prev: string[]) => string[])) => void;
   interests: string[];
   setInterests: (val: string[] | ((prev: string[]) => string[])) => void;
-  viewMode: "grid" | "map";
+  viewMode: "grid" | "split" | "map";
   setViewMode: (val: "grid" | "map") => void;
   forecastMap?: ReadonlyMap<string, DayForecastData>;
   weatherUnavailable?: boolean;

@@ -16,6 +16,7 @@ import {
   Frown,
   Map as MapIcon,
   Grid,
+  Columns2,
   ChevronLeft,
   ChevronRight,
   CalendarDays,
@@ -148,6 +149,26 @@ import {
   resolvePublicTransportModes,
 } from "@/features/destinations/destinationSearchParams";
 
+function useIsLargeScreen(): boolean {
+  // 64rem, like Tailwind's lg, so the font size cannot split the two apart.
+  const query = "(min-width: 64rem)";
+  const [matches, setMatches] = useState(
+    () =>
+      typeof window !== "undefined" &&
+      typeof window.matchMedia === "function" &&
+      window.matchMedia(query).matches,
+  );
+  useEffect(() => {
+    if (typeof window.matchMedia !== "function") return;
+    const media = window.matchMedia(query);
+    const update = () => setMatches(media.matches);
+    update();
+    media.addEventListener?.("change", update);
+    return () => media.removeEventListener?.("change", update);
+  }, []);
+  return matches;
+}
+
 export default function Destinations() {
   const [searchParams, setSearchParams] = useSearchParams();
   // KAI-279 precedence: an explicit /destinations URL budget wins; when the
@@ -173,6 +194,7 @@ export default function Destinations() {
     homeStationTransportZoneId,
     originSource,
     destinationRatings,
+    compareList,
   } = useTripStore();
   const { locale } = useLocale();
   const { t } = useTranslation();
@@ -235,13 +257,19 @@ export default function Destinations() {
   const [interests, setInterests] = useState<string[]>(
     initialExplorerState.interests,
   );
-  const [viewMode, setViewMode] = useState<"grid" | "map">(
+  const [viewMode, setViewMode] = useState<"grid" | "split" | "map">(
     initialExplorerState.viewMode,
   );
   const [currentPage, setCurrentPage] = useState(
     initialExplorerState.currentPage,
   );
   const ITEMS_PER_PAGE = 20;
+  // KAI-442: split view needs room; below lg it falls back to the list, so
+  // small screens never load the map unless the traveller asks for it.
+  const isLargeScreen = useIsLargeScreen();
+  const effectiveView =
+    viewMode === "split" && !isLargeScreen ? "grid" : viewMode;
+  const [highlightedId, setHighlightedId] = useState<string | null>(null);
 
   // KAI-275: the EXPLICIT transport universe. `[]` + an active car mode is a
   // Personal-Car-only selection (never widened back to "any"); `[]` + no car
@@ -1367,6 +1395,18 @@ export default function Destinations() {
     );
   }
 
+  // Clicking a pin selects its card, paging to it when it is not on this page.
+  const selectFromMap = (id: string) => {
+    setHighlightedId(id);
+    const index = filteredAndSortedDestinations.findIndex((d) => d.id === id);
+    if (index >= 0) setCurrentPage(Math.floor(index / ITEMS_PER_PAGE) + 1);
+    requestAnimationFrame(() =>
+      document
+        .getElementById(`explore-card-${id}`)
+        ?.scrollIntoView?.({ block: "center", behavior: "smooth" }),
+    );
+  };
+
   return (
     <div className="container mx-auto px-4 py-8 max-w-7xl">
       <PageHeader
@@ -1375,31 +1415,55 @@ export default function Destinations() {
         descriptionClassName="hidden sm:block"
         stackActionsOnMobile
         actions={
-          <div className="flex bg-slate-100 dark:bg-slate-800 p-1 rounded-lg">
-            <button
-              onClick={() => setViewMode("grid")}
-              aria-label={t("ui.gridView")}
-              className={`flex items-center px-4 py-2 rounded-md text-sm font-medium transition-colors ${
-                viewMode === "grid"
-                  ? "bg-white dark:bg-slate-900 shadow-sm text-emerald-700 dark:text-emerald-400"
-                  : "text-slate-600 hover:text-slate-700 dark:text-slate-300 dark:hover:text-slate-200"
-              }`}
-            >
-              <Grid className="w-4 h-4 mr-2" />
-              {t("ui.grid")}
-            </button>
-            <button
-              onClick={() => setViewMode("map")}
-              aria-label={t("ui.mapView")}
-              className={`flex items-center px-4 py-2 rounded-md text-sm font-medium transition-colors ${
-                viewMode === "map"
-                  ? "bg-white dark:bg-slate-900 shadow-sm text-emerald-700 dark:text-emerald-400"
-                  : "text-slate-600 hover:text-slate-700 dark:text-slate-300 dark:hover:text-slate-200"
-              }`}
-            >
-              <MapIcon className="w-4 h-4 mr-2" />
-              {t("ui.map")}
-            </button>
+          <div
+            role="group"
+            aria-label={t("ui.viewMode")}
+            data-testid="explore-view-toggle"
+            className="flex rounded-xl bg-slate-100 p-1 dark:bg-slate-800"
+          >
+            {(
+              [
+                {
+                  id: "grid",
+                  label: t("ui.grid"),
+                  aria: t("ui.gridView"),
+                  Icon: Grid,
+                  large: false,
+                },
+                {
+                  id: "split",
+                  label: t("ui.split"),
+                  aria: t("ui.splitView"),
+                  Icon: Columns2,
+                  large: true,
+                },
+                {
+                  id: "map",
+                  label: t("ui.map"),
+                  aria: t("ui.mapView"),
+                  Icon: MapIcon,
+                  large: false,
+                },
+              ] as const
+            ).map(({ id, label, aria, Icon, large }) => (
+              <button
+                key={id}
+                type="button"
+                onClick={() => setViewMode(id)}
+                aria-label={aria}
+                aria-pressed={effectiveView === id}
+                className={`min-h-11 items-center rounded-lg px-4 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-emerald-700 ${
+                  large ? "hidden lg:flex" : "flex"
+                } ${
+                  effectiveView === id
+                    ? "bg-white text-emerald-800 dark:bg-slate-900 dark:text-emerald-300"
+                    : "text-slate-600 hover:text-slate-800 dark:text-slate-300 dark:hover:text-slate-100"
+                }`}
+              >
+                <Icon className="mr-2 size-4" aria-hidden="true" />
+                {label}
+              </button>
+            ))}
           </div>
         }
       />
@@ -1532,11 +1596,11 @@ export default function Destinations() {
           </h3>
           <p className="text-sm mt-1">{t("ui.noDestinationsFoundHint")}</p>
         </div>
-      ) : viewMode === "map" ? (
+      ) : effectiveView === "map" ? (
         <Suspense
           fallback={
             <div className="flex h-[520px] items-center justify-center rounded-2xl border border-slate-200 bg-slate-50 text-sm text-slate-500 dark:border-slate-800 dark:bg-slate-900">
-              {locale === "ja" ? "地図を読み込み中…" : "Loading map…"}
+              {t("ui.loadingMap")}
             </div>
           }
         >
@@ -1547,122 +1611,211 @@ export default function Destinations() {
           />
         </Suspense>
       ) : (
-        <>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-            {filteredAndSortedDestinations
-              .slice(
-                (currentPage - 1) * ITEMS_PER_PAGE,
-                currentPage * ITEMS_PER_PAGE,
-              )
-              .map((dest) => {
-                const travel = weekendTravelById.get(dest.id);
-                const condition = conditionById.get(dest.id);
-                const resolvedEstimate =
-                  budgetEstimatesById.get(dest.id) ??
-                  resolveExploreBudgetEstimate(dest, {
-                    originCoords: homeStationCoords,
-                    originZoneId: homeStationTransportZoneId,
-                    carMode,
-                    publicModes: resolvedPublicModes,
-                    partySize,
-                    duration: tripDuration,
-                    visitDate: estimateVisitDate,
-                    childCount: estimateChildCount,
-                    budgetTier: budgetTier === "any" ? undefined : budgetTier,
-                    ferryTemporal,
-                  });
-                return (
-                  <DestinationCard
-                    key={dest.id}
-                    destination={dest}
-                    duration={tripDuration}
-                    partySize={partySize}
-                    visitDate={estimateVisitDate}
-                    childCount={estimateChildCount}
-                    carMode={carMode}
-                    resolvedBudgetEstimate={resolvedEstimate ?? undefined}
-                    conditionLabel={
-                      condition
-                        ? localizeTravelConditionSummary(condition, locale)
-                        : undefined
-                    }
-                    ferryTemporal={ferryTemporal}
-                    // KAI-275: the RESOLVED transport universe. Personal-Car-only
-                    // (`[]` + carMode) arrives as [] so cards render car-only;
-                    // the default Any transport arrives as the full mode list.
-                    publicModes={resolvedPublicModes}
-                    overnightSummary={
-                      overnightResult
-                        ? {
-                            placeCount:
-                              overnightResult.placeCountById.get(dest.id) ?? 0,
-                            capacityMinutes:
-                              overnightResult.capacityMinutesById.get(
-                                dest.id,
-                              ) ?? 0,
-                            travelEstimate: travel?.travelEstimate,
-                          }
-                        : undefined
-                    }
-                  />
-                );
-              })}
-          </div>
-
-          {/* Pagination Controls */}
-          {filteredAndSortedDestinations.length > ITEMS_PER_PAGE && (
-            <div className="mt-12 flex justify-center items-center gap-2">
-              <button
-                onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
-                disabled={currentPage === 1}
-                aria-label={t("ui.previousPage", "Previous page")}
-                className="p-2 rounded-lg border border-slate-200 dark:border-slate-800 disabled:opacity-50 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300 transition-colors"
+        <div
+          className={
+            effectiveView === "split"
+              ? "lg:grid lg:grid-cols-[55fr_45fr] lg:items-start lg:gap-6"
+              : ""
+          }
+        >
+          <div className="min-w-0">
+            <>
+              <div
+                className={`grid grid-cols-1 gap-6 md:grid-cols-2 ${
+                  effectiveView === "split"
+                    ? ""
+                    : "lg:grid-cols-3 xl:grid-cols-4"
+                }`}
               >
-                <ChevronLeft className="w-5 h-5" />
-              </button>
-
-              <div className="flex items-center justify-center gap-1">
-                {getPaginationItems(currentPage, totalPages).map(
-                  (item, index) =>
-                    item === "ellipsis" ? (
-                      <span
-                        key={`ellipsis-${index}`}
-                        className="flex size-10 items-center justify-center text-slate-500"
-                        aria-hidden="true"
-                      >
-                        …
-                      </span>
-                    ) : (
-                      <button
-                        key={item}
-                        onClick={() => setCurrentPage(item)}
-                        aria-current={currentPage === item ? "page" : undefined}
-                        className={`size-10 rounded-lg font-semibold transition-colors ${
-                          currentPage === item
-                            ? "bg-emerald-700 text-white"
-                            : "border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800"
+                {filteredAndSortedDestinations
+                  .slice(
+                    (currentPage - 1) * ITEMS_PER_PAGE,
+                    currentPage * ITEMS_PER_PAGE,
+                  )
+                  .map((dest) => {
+                    const travel = weekendTravelById.get(dest.id);
+                    const condition = conditionById.get(dest.id);
+                    const resolvedEstimate =
+                      budgetEstimatesById.get(dest.id) ??
+                      resolveExploreBudgetEstimate(dest, {
+                        originCoords: homeStationCoords,
+                        originZoneId: homeStationTransportZoneId,
+                        carMode,
+                        publicModes: resolvedPublicModes,
+                        partySize,
+                        duration: tripDuration,
+                        visitDate: estimateVisitDate,
+                        childCount: estimateChildCount,
+                        budgetTier:
+                          budgetTier === "any" ? undefined : budgetTier,
+                        ferryTemporal,
+                      });
+                    return (
+                      <div
+                        key={dest.id}
+                        id={`explore-card-${dest.id}`}
+                        onMouseEnter={
+                          effectiveView === "split"
+                            ? () => setHighlightedId(dest.id)
+                            : undefined
+                        }
+                        onMouseLeave={
+                          effectiveView === "split"
+                            ? () => setHighlightedId(null)
+                            : undefined
+                        }
+                        className={`rounded-2xl ${
+                          effectiveView === "split" && highlightedId === dest.id
+                            ? "ring-2 ring-emerald-700"
+                            : ""
                         }`}
                       >
-                        {item}
-                      </button>
-                    ),
-                )}
+                        <DestinationCard
+                          destination={dest}
+                          duration={tripDuration}
+                          partySize={partySize}
+                          visitDate={estimateVisitDate}
+                          childCount={estimateChildCount}
+                          carMode={carMode}
+                          resolvedBudgetEstimate={resolvedEstimate ?? undefined}
+                          conditionLabel={
+                            condition
+                              ? localizeTravelConditionSummary(
+                                  condition,
+                                  locale,
+                                )
+                              : undefined
+                          }
+                          ferryTemporal={ferryTemporal}
+                          // KAI-275: the RESOLVED transport universe. Personal-Car-only
+                          // (`[]` + carMode) arrives as [] so cards render car-only;
+                          // the default Any transport arrives as the full mode list.
+                          publicModes={resolvedPublicModes}
+                          overnightSummary={
+                            overnightResult
+                              ? {
+                                  placeCount:
+                                    overnightResult.placeCountById.get(
+                                      dest.id,
+                                    ) ?? 0,
+                                  capacityMinutes:
+                                    overnightResult.capacityMinutesById.get(
+                                      dest.id,
+                                    ) ?? 0,
+                                  travelEstimate: travel?.travelEstimate,
+                                }
+                              : undefined
+                          }
+                        />
+                      </div>
+                    );
+                  })}
               </div>
 
-              <button
-                onClick={() =>
-                  setCurrentPage((p) => Math.min(totalPages, p + 1))
+              {/* Pagination Controls */}
+              {filteredAndSortedDestinations.length > ITEMS_PER_PAGE && (
+                <div className="mt-12 flex justify-center items-center gap-2">
+                  <button
+                    onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
+                    disabled={currentPage === 1}
+                    aria-label={t("ui.previousPage", "Previous page")}
+                    className="p-2 rounded-lg border border-slate-200 dark:border-slate-800 disabled:opacity-50 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300 transition-colors"
+                  >
+                    <ChevronLeft className="w-5 h-5" />
+                  </button>
+
+                  <div className="flex items-center justify-center gap-1">
+                    {getPaginationItems(currentPage, totalPages).map(
+                      (item, index) =>
+                        item === "ellipsis" ? (
+                          <span
+                            key={`ellipsis-${index}`}
+                            className="flex size-10 items-center justify-center text-slate-500"
+                            aria-hidden="true"
+                          >
+                            …
+                          </span>
+                        ) : (
+                          <button
+                            key={item}
+                            onClick={() => setCurrentPage(item)}
+                            aria-current={
+                              currentPage === item ? "page" : undefined
+                            }
+                            className={`size-10 rounded-lg font-semibold transition-colors ${
+                              currentPage === item
+                                ? "bg-emerald-700 text-white"
+                                : "border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800"
+                            }`}
+                          >
+                            {item}
+                          </button>
+                        ),
+                    )}
+                  </div>
+
+                  <button
+                    onClick={() =>
+                      setCurrentPage((p) => Math.min(totalPages, p + 1))
+                    }
+                    disabled={currentPage === totalPages}
+                    aria-label={t("ui.nextPage", "Next page")}
+                    className="p-2 rounded-lg border border-slate-200 dark:border-slate-800 disabled:opacity-50 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300 transition-colors"
+                  >
+                    <ChevronRight className="w-5 h-5" />
+                  </button>
+                </div>
+              )}
+            </>
+          </div>
+          {effectiveView === "split" && (
+            <aside
+              aria-label={t("ui.mapView")}
+              data-testid="explore-split-map"
+              className="sticky top-24 hidden h-[calc(100vh-8rem)] overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 lg:block"
+            >
+              <Suspense
+                fallback={
+                  <div className="flex h-full items-center justify-center bg-slate-50 text-sm text-slate-500 dark:bg-slate-900">
+                    {t("ui.loadingMap")}
+                  </div>
                 }
-                disabled={currentPage === totalPages}
-                aria-label={t("ui.nextPage", "Next page")}
-                className="p-2 rounded-lg border border-slate-200 dark:border-slate-800 disabled:opacity-50 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300 transition-colors"
               >
-                <ChevronRight className="w-5 h-5" />
-              </button>
-            </div>
+                <DestinationMap
+                  destinations={filteredAndSortedDestinations}
+                  carMode={carMode}
+                  publicModes={resolvedPublicModes}
+                  locale={locale}
+                  className="h-full w-full"
+                  highlightedId={highlightedId}
+                  onSelect={selectFromMap}
+                />
+              </Suspense>
+            </aside>
           )}
-        </>
+        </div>
       )}
+      {/* Mobile: floating pill above the glass nav switches List and Map. */}
+      {filteredAndSortedDestinations.length > 0 &&
+        (effectiveView === "grid" || effectiveView === "map") && (
+          <button
+            type="button"
+            data-testid="explore-map-pill"
+            onClick={() =>
+              setViewMode(effectiveView === "map" ? "grid" : "map")
+            }
+            className={`fixed left-1/2 z-30 ${
+              (compareList?.length ?? 0) > 0 ? "bottom-44" : "bottom-24"
+            } inline-flex min-h-11 -translate-x-1/2 items-center gap-2 rounded-full bg-slate-900 px-5 text-sm font-semibold text-white shadow-lg focus-visible:outline-2 focus-visible:outline-emerald-400 lg:hidden`}
+          >
+            {effectiveView === "map" ? (
+              <Grid className="size-4" aria-hidden="true" />
+            ) : (
+              <MapIcon className="size-4" aria-hidden="true" />
+            )}
+            {effectiveView === "map" ? t("ui.grid") : t("ui.map")}
+          </button>
+        )}
     </div>
   );
 }
