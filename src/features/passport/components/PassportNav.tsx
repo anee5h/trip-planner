@@ -31,16 +31,13 @@ export function PassportNav({ activeTab, onSelectTab }: PassportNavProps) {
               onClick={() => onSelectTab(section.id)}
               title={label}
               aria-label={label}
-              className={`flex items-center justify-center gap-1.5 px-3.5 py-2.5 sm:py-2 min-h-[44px] sm:min-h-[36px] rounded-xl font-bold text-xs sm:text-sm shrink-0 transition-all ${
+              className={`flex items-center justify-center gap-1.5 px-3.5 py-2.5 sm:py-2 min-h-[44px] sm:min-h-[36px] rounded-xl font-semibold text-xs sm:text-sm shrink-0 transition-all ${
                 isActive
-                  ? "bg-emerald-700 dark:bg-emerald-500 text-white shadow-sm"
-                  : "bg-slate-100/80 dark:bg-slate-800/60 text-slate-700 dark:text-slate-200 hover:bg-slate-200/80 dark:hover:bg-slate-700/80"
+                  ? "border border-emerald-700 bg-emerald-50 text-emerald-900 dark:border-emerald-500 dark:bg-emerald-950 dark:text-emerald-100"
+                  : "border border-transparent text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800"
               }`}
             >
-              <Icon
-                className={`w-4 h-4 ${isActive ? "text-white" : "text-slate-600 dark:text-slate-300"}`}
-                aria-hidden="true"
-              />
+              <Icon className="h-4 w-4" aria-hidden="true" />
               <span className="hidden sm:inline">{label}</span>
               {isActive && <span className="sm:hidden">{label}</span>}
             </button>
