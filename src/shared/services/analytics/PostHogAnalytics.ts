@@ -12,7 +12,7 @@ import type {
 const TOKEN = import.meta.env.VITE_POSTHOG_PROJECT_TOKEN?.trim();
 const ANONYMOUS_ID_KEY = "meguruto-posthog-anonymous-id";
 const FIRST_SEARCH_KEY = "meguruto-posthog-first-search";
-const DESTINATION_VISIT_KEY = "meguruto-posthog-destination-visit";
+const LOCALE_RELOAD_KEY = "meguruto-posthog-locale-reload";
 
 type ActivationEvent =
   "search_performed" | "destination_viewed" | "save_blocked_by_auth";
@@ -20,9 +20,9 @@ type ActivationEvent =
 const propertyKeys = [
   "token",
   "distinct_id",
-  "$anon_distinct_id",
   "$process_person_profile",
   "locale",
+  "journey_id",
   "schema_version",
   "source_surface",
   "auth_provider",
@@ -33,30 +33,32 @@ const propertyKeys = [
 let client: PostHog | undefined;
 let captureRequests: AbortController | undefined;
 let loading: Promise<PostHog | undefined> | undefined;
+let journeyId: string | undefined;
 let accountId: string | null = null;
-let identifiedAccountId: string | null = null;
+let accountAccessToken: string | null = null;
+let identifiedRequests: AbortController | undefined;
 let captureGeneration = 0;
 let firstSearchCaptured = false;
-let lastDestinationVisit: string | undefined;
+let viewedDestination: { id: string; path: string } | undefined;
 
 function anonymousId(): string {
-  const id = generateUUID();
+  if (journeyId) return journeyId;
+  journeyId = generateUUID();
   try {
-    const stored = sessionStorage.getItem(ANONYMOUS_ID_KEY);
-    if (stored) return stored;
-    sessionStorage.setItem(ANONYMOUS_ID_KEY, id);
+    journeyId = sessionStorage.getItem(ANONYMOUS_ID_KEY) ?? journeyId;
+    sessionStorage.setItem(ANONYMOUS_ID_KEY, journeyId);
   } catch {
     // The SDK can still capture within this page.
   }
-  return id;
+  return journeyId;
 }
 
 function keepAllowedProperties(event: CaptureResult): CaptureResult | null {
   if (!hasAnalyticsConsent()) return null;
-  // Only the app's named events and SDK identity linkage may leave the page.
+  // Only the app's named events may leave the page.
   // In particular, the SDK's URL, referrer and initial person properties can
   // contain authentication callback parameters or user-entered search text.
-  if (event.event.startsWith("$") && event.event !== "$identify") return null;
+  if (event.event.startsWith("$")) return null;
   const properties = Object.fromEntries(
     propertyKeys
       .filter((key) => Object.hasOwn(event.properties, key))
@@ -86,7 +88,7 @@ function loadClient(): Promise<PostHog | undefined> {
           api_host: "https://eu.i.posthog.com",
           persistence: "memory",
           bootstrap: { distinctID: anonymousId() },
-          person_profiles: "identified_only",
+          person_profiles: "never",
           autocapture: false,
           capture_pageview: false,
           capture_pageleave: false,
@@ -117,13 +119,15 @@ function loadClient(): Promise<PostHog | undefined> {
 
 function resetIdentity(): void {
   captureGeneration += 1;
-  identifiedAccountId = null;
+  journeyId = undefined;
+  identifiedRequests?.abort();
+  identifiedRequests = undefined;
   firstSearchCaptured = false;
-  lastDestinationVisit = undefined;
+  viewedDestination = undefined;
   try {
     sessionStorage.removeItem(ANONYMOUS_ID_KEY);
     sessionStorage.removeItem(FIRST_SEARCH_KEY);
-    sessionStorage.removeItem(DESTINATION_VISIT_KEY);
+    sessionStorage.removeItem(LOCALE_RELOAD_KEY);
   } catch {
     // Storage can be disabled.
   }
@@ -137,15 +141,36 @@ function resetIdentity(): void {
   }
 }
 
-export function setPostHogAccount(id: string | null): void {
+export function setPostHogAccount(
+  id: string | null,
+  accessToken: string | null,
+): void {
   if (accountId && accountId !== id) resetIdentity();
   accountId = id;
+  accountAccessToken = accessToken;
 }
 
 function capture(event: string, properties: Record<string, string>): void {
   if (!TOKEN || !hasAnalyticsConsent()) return;
+  const eventProperties = { ...properties, journey_id: anonymousId() };
+  if (accountId) {
+    if (!accountAccessToken) return;
+    identifiedRequests ??= new AbortController();
+    // The relay validates the live session and orders delivery with deletion.
+    // The browser's own PostHog SDK never handles an account ID.
+    void fetch("/api/analytics/capture", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${accountAccessToken}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ event, properties: eventProperties }),
+      signal: identifiedRequests.signal,
+    }).catch(() => {});
+    return;
+  }
+
   const generation = captureGeneration;
-  const eventAccount = accountId;
   void loadClient()
     .then((posthog) => {
       if (
@@ -154,11 +179,7 @@ function capture(event: string, properties: Record<string, string>): void {
         !hasAnalyticsConsent()
       )
         return;
-      if (eventAccount && identifiedAccountId !== eventAccount) {
-        posthog.identify(eventAccount);
-        identifiedAccountId = eventAccount;
-      }
-      posthog.capture(event, properties);
+      posthog.capture(event, eventProperties);
     })
     .catch(() => {
       // Analytics must never block the app's normal actions.
@@ -215,17 +236,33 @@ export function capturePostHogDestinationView(
   locale: "en" | "ja",
 ): void {
   if (!TOKEN || !hasAnalyticsConsent()) return;
-  // The locale picker reloads the URL while retaining the router history key.
-  const visit = JSON.stringify([window.history.state?.key, destinationId]);
-  if (lastDestinationVisit === visit) return;
-  lastDestinationVisit = visit;
+  const path = window.location.pathname;
+  viewedDestination = { id: destinationId, path };
   try {
-    if (sessionStorage.getItem(DESTINATION_VISIT_KEY) === visit) return;
-    sessionStorage.setItem(DESTINATION_VISIT_KEY, visit);
+    const pendingReload = sessionStorage.getItem(LOCALE_RELOAD_KEY);
+    sessionStorage.removeItem(LOCALE_RELOAD_KEY);
+    if (pendingReload === JSON.stringify([path, destinationId])) return;
   } catch {
-    // Deduplication still works within the current document.
+    // Capture remains available when session storage is blocked.
   }
   capturePostHogActivation("destination_viewed", locale);
+}
+
+export function markPostHogLocaleReload(targetPath: string): void {
+  if (
+    !TOKEN ||
+    !hasAnalyticsConsent() ||
+    viewedDestination?.path !== window.location.pathname
+  )
+    return;
+  try {
+    sessionStorage.setItem(
+      LOCALE_RELOAD_KEY,
+      JSON.stringify([targetPath, viewedDestination.id]),
+    );
+  } catch {
+    // The language switch must still work.
+  }
 }
 
 if (TOKEN && typeof window !== "undefined") {

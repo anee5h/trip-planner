@@ -9,6 +9,7 @@
  * network exceptions at every stage, and Auth-delete-last.
  */
 import { describe, it, expect, vi, beforeEach } from "vitest";
+import { PostHogAccount } from "../../workers/posthog-account/index.js";
 import { onRequest } from "../../functions/api/account/delete.js";
 import { __resetRequestGuardState } from "../../functions/_request-guards.js";
 
@@ -552,12 +553,27 @@ describe("POST /api/account/delete — partial failures and compensation", () =>
 });
 
 describe("PostHog account deletion", () => {
-  const env = {
-    ...TEST_ENV,
-    VITE_POSTHOG_PROJECT_TOKEN: "phc_test",
-    POSTHOG_PROJECT_ID: "42",
-    POSTHOG_PERSONAL_API_KEY: "phx_test",
-  };
+  function posthogEnv() {
+    const state = new Map();
+    const coordinator = new PostHogAccount({
+      storage: {
+        get: async (key) => state.get(key),
+        put: async (key, value) => state.set(key, value),
+      },
+    });
+    return {
+      ...TEST_ENV,
+      VITE_POSTHOG_PROJECT_TOKEN: "phc_test",
+      POSTHOG_PROJECT_ID: "42",
+      POSTHOG_PERSONAL_API_KEY: "phx_test",
+      POSTHOG_ACCOUNT_COORDINATOR: {
+        idFromName: (id) => id,
+        get: () => ({
+          fetch: (url, init) => coordinator.fetch(new Request(url, init)),
+        }),
+      },
+    };
+  }
 
   it("queues the verified user's event deletion before removing their account", async () => {
     const { calls } = mockSupabase({
@@ -568,7 +584,7 @@ describe("PostHog account deletion", () => {
         deletion_errors: [],
       },
     });
-    const response = await onRequest(postContext({ env }));
+    const response = await onRequest(postContext({ env: posthogEnv() }));
     expect(response.status).toBe(200);
     expect((await response.json()).deleted.posthog_deletion_queued).toBe(true);
     expect(calls[1].url).toBe(
@@ -589,7 +605,7 @@ describe("PostHog account deletion", () => {
         deletion_errors: [{ step: "events" }],
       },
     });
-    const response = await onRequest(postContext({ env }));
+    const response = await onRequest(postContext({ env: posthogEnv() }));
     expect(response.status).toBe(502);
     expect(await response.json()).toMatchObject({
       error: "data_deletion_failed",

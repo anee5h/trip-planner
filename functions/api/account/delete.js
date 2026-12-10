@@ -278,34 +278,25 @@ export const onRequest = async (context) => {
       ) {
         throw new Error("PostHog deletion credentials are missing");
       }
-      const response = await fetch(
-        `https://eu.posthog.com/api/projects/${env.POSTHOG_PROJECT_ID}/persons/bulk_delete/`,
+      const binding = env.POSTHOG_ACCOUNT_COORDINATOR;
+      if (!binding) throw new Error("Missing PostHog account binding");
+      const stub = binding.get(binding.idFromName(targetUserId));
+      const response = await stub.fetch(
+        "https://posthog-account.internal/erase",
         {
           method: "POST",
-          headers: {
-            Authorization: `Bearer ${env.POSTHOG_PERSONAL_API_KEY}`,
-            "Content-Type": "application/json",
-          },
           body: JSON.stringify({
-            distinct_ids: [targetUserId],
-            delete_events: true,
+            accountId: targetUserId,
+            projectId: env.POSTHOG_PROJECT_ID,
+            key: env.POSTHOG_PERSONAL_API_KEY,
           }),
-          signal: AbortSignal.timeout(5000),
         },
       );
-      const result = response.status === 202 ? await response.json() : null;
-      if (
-        !result ||
-        !Array.isArray(result.deletion_errors) ||
-        result.deletion_errors.length > 0 ||
-        !Number.isInteger(result.persons_found) ||
-        result.persons_found < 0 ||
-        result.persons_found !== result.persons_queued_for_deletion ||
-        (result.persons_found > 0 && result.events_queued_for_deletion !== true)
-      ) {
-        throw new Error("PostHog did not accept the deletion request");
-      }
-      deleted.posthog_deletion_queued = result.persons_found > 0;
+      if (!response.ok) throw new Error("PostHog did not accept deletion");
+      const result = await response.json();
+      if (typeof result.queued !== "boolean")
+        throw new Error("Missing deletion status");
+      deleted.posthog_deletion_queued = result.queued;
     } catch {
       return json(
         {

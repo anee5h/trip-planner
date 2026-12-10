@@ -92,10 +92,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         inPasswordRecovery = false;
         setIsPasswordRecovery(false);
       }
+      const suppressIdentity = isDeleteReauthCallback || inPasswordRecovery;
       setPostHogAccount(
-        isDeleteReauthCallback || inPasswordRecovery
-          ? null
-          : (session?.user.id ?? null),
+        suppressIdentity ? null : (session?.user.id ?? null),
+        suppressIdentity ? null : (session?.access_token ?? null),
       );
       if (
         event === "SIGNED_IN" &&
