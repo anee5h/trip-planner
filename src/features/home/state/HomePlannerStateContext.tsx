@@ -271,8 +271,7 @@ export function HomePlannerStateProvider({
     (intent: "train" | "weekend" | "drive" | "budget") => {
       // A preset overrides only the fields it names; everything else the user
       // has applied (party size, transport, duration, filters) is kept.
-      const next: PlannerControlsState = {
-        ...appliedState,
+      const presetFields: Partial<PlannerControlsState> = {
         ...(intent === "train"
           ? {
               tripDuration: "halfDay" as const,
@@ -291,7 +290,9 @@ export function HomePlannerStateProvider({
           : {}),
         ...(intent === "budget" ? { customBudgetCap: 10_000 } : {}),
       };
-      setDraftState(next);
+      const next: PlannerControlsState = { ...appliedState, ...presetFields };
+      // Unsubmitted Refine edits survive; only the preset's fields are written.
+      setDraftState((previous) => ({ ...previous, ...presetFields }));
       setAppliedState(next);
       setHasUserApplied(true);
       // Only presets that choose transport may overwrite the saved preference.

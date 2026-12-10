@@ -121,6 +121,7 @@ describe("HomePlannerStateProvider", () => {
     act(() => getState().setPartySize(6));
     act(() => getState().applyQuickStart("train"));
     expect(getState().appliedState.partySize).toBe(2);
+    expect(getState().draftState.partySize).toBe(6);
   });
 
   it("saves transport preferences only for transport quick starts", () => {
