@@ -32,14 +32,6 @@ test("KAI-278 Personal Car handoff uses the displayed driving journey endpoint",
     page.getByRole("heading", { name: /Hakone Town/i }).first(),
   ).toBeVisible();
 
-  const logistics = page.getByRole("tabpanel", {
-    name: "Logistics",
-    exact: true,
-  });
-  await expect(
-    logistics.getByText("Personal Car", { exact: true }),
-  ).toBeVisible();
-
   const directions = page.getByRole("link", { name: /Get directions/i });
   await expect(directions).toHaveCount(1);
   const href = await directions.getAttribute("href");
@@ -47,6 +39,15 @@ test("KAI-278 Personal Car handoff uses the displayed driving journey endpoint",
   const url = new URL(href!);
   expect(url.searchParams.get("travelmode")).toBe("driving");
   expect(url.searchParams.get("destination")).toBe("35.2324,139.1069");
+
+  await page.locator("#detail-tab-cost").click();
+  const logistics = page.getByRole("tabpanel", {
+    name: "Logistics",
+    exact: true,
+  });
+  await expect(
+    logistics.getByText("Personal Car", { exact: true }),
+  ).toBeVisible();
 });
 
 test("KAI-278 Kyoto child cards explicitly represent local access", async ({
@@ -57,6 +58,7 @@ test("KAI-278 Kyoto child cards explicitly represent local access", async ({
     page.getByRole("heading", { name: /Kyoto City/i }).first(),
   ).toBeVisible();
 
+  await page.locator("#detail-tab-map").click();
   const localScopes = page.locator('[data-testid="journey-scope"]');
   await expect(localScopes.first()).toBeVisible();
   await expect(localScopes.first()).toContainText("Local access");
@@ -71,6 +73,7 @@ test("KAI-278 Shodoshima keeps known local access partial", async ({
     page.getByRole("heading", { name: /Shodoshima/i }).first(),
   ).toBeVisible();
 
+  await page.locator("#detail-tab-cost").click();
   await expect(
     page.getByText("Origin journey unavailable", { exact: true }),
   ).toBeVisible();

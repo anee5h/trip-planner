@@ -3,18 +3,15 @@
 exports[`DestinationDetails section structure (KAI-439a characterisation) > renders ameya-yokocho sections in a stable order 1`] = `
 [
   "testid:destination-hero-facts",
-  "testid:destination-section-nav",
+  "testid:destination-detail-tabs",
   "section:overview",
   "testid:destination-at-a-glance",
   "testid:wikipedia-toggle",
-  "section:plan-this-trip",
-  "id:plan-this-trip",
   "section:before-you-go",
   "testid:budget-fit-note",
   "testid:destination-weather-unavailable",
-  "section:related-places",
-  "testid:destination-detail-rail",
-  "testid:destination-detail-rail",
+  "section:plan-this-trip",
+  "id:plan-this-trip",
   "testid:destination-topic-tags",
 ]
 `;
@@ -22,20 +19,16 @@ exports[`DestinationDetails section structure (KAI-439a characterisation) > rend
 exports[`DestinationDetails section structure (KAI-439a characterisation) > renders kamakura-city sections in a stable order 1`] = `
 [
   "testid:destination-hero-facts",
-  "testid:destination-section-nav",
+  "testid:destination-detail-tabs",
   "section:overview",
   "testid:destination-at-a-glance",
   "testid:wikipedia-toggle",
-  "section:plan-your-visit",
-  "id:plan-this-trip",
-  "section:plan-duration-links",
-  "section:top-sights",
-  "testid:destination-detail-rail",
   "section:before-you-go",
   "testid:budget-fit-note",
   "testid:destination-weather-unavailable",
-  "section:go-next",
-  "testid:destination-detail-rail",
+  "section:plan-your-visit",
+  "id:plan-this-trip",
+  "section:plan-duration-links",
   "testid:destination-topic-tags",
 ]
 `;
@@ -43,19 +36,17 @@ exports[`DestinationDetails section structure (KAI-439a characterisation) > rend
 exports[`DestinationDetails section structure (KAI-439a characterisation) > renders naha-city sections in a stable order 1`] = `
 [
   "testid:destination-hero-facts",
-  "testid:destination-section-nav",
+  "testid:destination-detail-tabs",
   "section:overview",
   "testid:destination-at-a-glance",
   "testid:wikipedia-toggle",
-  "section:plan-your-visit",
-  "id:plan-this-trip",
-  "section:plan-duration-links",
-  "section:top-sights",
-  "testid:destination-detail-rail",
   "section:before-you-go",
   "testid:mode-estimate-flight",
   "testid:budget-fit-note",
   "testid:destination-weather-unavailable",
+  "section:plan-your-visit",
+  "id:plan-this-trip",
+  "section:plan-duration-links",
   "testid:destination-topic-tags",
 ]
 `;

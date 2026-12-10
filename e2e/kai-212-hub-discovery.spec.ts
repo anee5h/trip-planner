@@ -4,6 +4,14 @@ const RICH_HUB = "kyoto-city";
 const SPARSE_HUB = "koriyama-city";
 const PARTIAL_HUB = "abashiri-city";
 
+// KAI-439b: detail sections live in tabs; open one before asserting on it.
+async function openTab(
+  page: Parameters<typeof test>[0]["page"],
+  id: "overview" | "cost" | "plan" | "map",
+) {
+  await page.locator(`#detail-tab-${id}`).click();
+}
+
 async function waitForHub(
   page: Parameters<typeof test>[0]["page"],
   id: string,
@@ -13,6 +21,19 @@ async function waitForHub(
 }
 
 async function assertHierarchy(page: Parameters<typeof test>[0]["page"]) {
+  await openTab(page, "plan");
+  await expect(
+    page.getByRole("heading", { name: "Plan your visit", exact: true }),
+  ).toBeVisible();
+  await openTab(page, "cost");
+  await expect(
+    page.getByRole("heading", { name: "Before you go", exact: true }),
+  ).toBeVisible();
+  await expect(page.getByTestId("trip-cost-breakdown")).toHaveCount(1);
+  await expect(
+    page.locator("details").filter({ hasText: "More practical information" }),
+  ).toHaveJSProperty("open", false);
+  await openTab(page, "map");
   await expect(
     page.getByRole("heading", {
       name: "Top sights in Kyoto City",
@@ -20,18 +41,8 @@ async function assertHierarchy(page: Parameters<typeof test>[0]["page"]) {
     }),
   ).toBeVisible();
   await expect(
-    page.getByRole("heading", { name: "Plan your visit", exact: true }),
-  ).toBeVisible();
-  await expect(
-    page.getByRole("heading", { name: "Before you go", exact: true }),
-  ).toBeVisible();
-  await expect(
     page.getByRole("heading", { name: "Go next", exact: true }),
   ).toBeVisible();
-  await expect(page.getByTestId("trip-cost-breakdown")).toHaveCount(1);
-  await expect(
-    page.locator("details").filter({ hasText: "More practical information" }),
-  ).toHaveJSProperty("open", false);
   await expect(
     page.getByRole("heading", { name: "More things to do", exact: true }),
   ).toBeVisible();
@@ -42,11 +53,12 @@ async function assertHierarchy(page: Parameters<typeof test>[0]["page"]) {
       sections.map((section) => section.getAttribute("data-section")),
     );
   const indexOf = (name: string) => sectionNames.indexOf(name);
+  // Panels follow the tab order: overview, cost, plan, map.
   expect(indexOf("overview")).toBeGreaterThanOrEqual(0);
-  expect(indexOf("plan-your-visit")).toBeGreaterThan(indexOf("overview"));
+  expect(indexOf("before-you-go")).toBeGreaterThan(indexOf("overview"));
+  expect(indexOf("plan-your-visit")).toBeGreaterThan(indexOf("before-you-go"));
   expect(indexOf("top-sights")).toBeGreaterThan(indexOf("plan-your-visit"));
-  expect(indexOf("before-you-go")).toBeGreaterThan(indexOf("top-sights"));
-  expect(indexOf("go-next")).toBeGreaterThan(indexOf("before-you-go"));
+  expect(indexOf("go-next")).toBeGreaterThan(indexOf("top-sights"));
 
   await expect(
     page.getByText("Places to add to your plan", { exact: true }),
@@ -107,6 +119,7 @@ test.describe("KAI-206 detail-page information architecture", () => {
   }) => {
     await waitForHub(page, RICH_HUB);
     await assertHierarchy(page);
+    await openTab(page, "map");
     await assertTopRailResponsive(page);
   });
 
@@ -114,14 +127,17 @@ test.describe("KAI-206 detail-page information architecture", () => {
     page,
   }) => {
     await waitForHub(page, SPARSE_HUB);
+    await openTab(page, "plan");
     await expect(
       page.getByRole("heading", { name: "Plan your visit", exact: true }),
     ).toBeVisible();
+    await openTab(page, "cost");
     await expect(
       page.getByRole("heading", { name: "Before you go", exact: true }),
     ).toBeVisible();
     // KAI-260: sparse hubs keep their bounded planning estimate while the
     // discovery shell remains absent when there are no registered sights.
+    await openTab(page, "plan");
     await expect(
       page.getByRole("heading", { name: "Estimated trip total", exact: true }),
     ).toHaveCount(1);
@@ -131,6 +147,9 @@ test.describe("KAI-206 detail-page information architecture", () => {
     await expect(
       page.locator('section[data-section="top-sights"]'),
     ).toHaveCount(0);
+    if ((await page.locator("#detail-tab-map").count()) > 0) {
+      await openTab(page, "map");
+    }
     const goNext = page.locator('[data-section="go-next"]');
     if ((await goNext.count()) > 0) {
       await expect(
@@ -158,9 +177,11 @@ test.describe("KAI-206 detail-page information architecture", () => {
     ).toHaveCount(0);
     await expect(page.locator('[data-section="explore-rails"]')).toHaveCount(0);
     await expect(page.getByTestId("destination-at-a-glance")).toBeVisible();
+    await openTab(page, "plan");
     await expect(
       page.getByRole("heading", { name: "Plan your visit", exact: true }),
     ).toBeVisible();
+    await openTab(page, "cost");
     await expect(
       page.getByRole("heading", { name: "Before you go", exact: true }),
     ).toBeVisible();
@@ -174,14 +195,16 @@ test.describe("KAI-206 detail-page information architecture", () => {
   }) => {
     await page.goto(`/ja/destinations/${RICH_HUB}`);
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+    await openTab(page, "plan");
+    await expect(
+      page.getByRole("heading", { name: "この街を計画", exact: true }),
+    ).toBeVisible();
+    await openTab(page, "map");
     await expect(
       page.getByRole("heading", {
         name: "京都の見どころ",
         exact: true,
       }),
-    ).toBeVisible();
-    await expect(
-      page.getByRole("heading", { name: "この街を計画", exact: true }),
     ).toBeVisible();
     await expect(
       page.getByRole("heading", { name: "次に見る", exact: true }),

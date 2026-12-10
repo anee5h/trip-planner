@@ -187,6 +187,7 @@ test("KAI-275 Personal-Car-only survives Home → View more → Explore → Dest
     .first()
     .click();
   await page.waitForURL(/\/destinations\/[^?]/);
+  await page.locator("#detail-tab-cost").click();
 
   // 5. The Logistics travel-time panel preserves the Personal-Car-only
   //    universe: Personal Car row present (rough estimate), and no

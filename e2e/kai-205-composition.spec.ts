@@ -72,6 +72,7 @@ test.describe("KAI-205 composition", () => {
     await page.goto("/destinations/chofu-historic-jindaiji-district");
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
 
+    await page.locator("#detail-tab-map").click();
     const related = page.locator('[data-section="related-places"]');
     await expect(related).toBeVisible();
     const additions = related.locator(
@@ -104,6 +105,7 @@ test.describe("KAI-205 composition", () => {
     );
     await page.goto("/destinations/akiyoshido-cave-yamaguchi");
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+    await page.locator("#detail-tab-map").click();
 
     const rail = page
       .locator('[data-testid="destination-combination-rail"]')

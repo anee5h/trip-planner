@@ -34,9 +34,25 @@ async function expandDetailsForSafety(page: Page) {
   }
 }
 
+// KAI-439b: destination detail sections live in tabs. Read the text of every
+// tab so the coverage is the same as when the page was one scroll.
+async function allVisibleText(page: Page) {
+  const tabs = await page.locator('[role="tab"][id^="detail-tab-"]').all();
+  const texts: string[] = [];
+  if (tabs.length === 0) {
+    await expandDetailsForSafety(page);
+    texts.push(await page.locator("body").innerText());
+  }
+  for (const tab of tabs) {
+    await tab.click();
+    await expandDetailsForSafety(page);
+    texts.push(await page.locator("body").innerText());
+  }
+  return texts.join("\n");
+}
+
 async function assertVisibleDataIsSafe(page: Page) {
-  await expandDetailsForSafety(page);
-  const text = await page.locator("body").innerText();
+  const text = await allVisibleText(page);
   for (const pattern of BAD_VISIBLE_COPY) {
     expect(text, `visible text matched ${pattern}`).not.toMatch(pattern);
   }
@@ -164,6 +180,7 @@ test.describe("KAI-89 rendered data safety", () => {
     for (const [id, expected] of states) {
       await page.goto(`/destinations/${id}`);
       if (id === "hiroshima-national-peace-memorial-hall") {
+        await page.locator("#detail-tab-plan").click();
         await page.getByRole("button", { name: "View cost breakdown" }).click();
       }
       await expect(page.locator("body")).toContainText(expected);
@@ -216,6 +233,7 @@ test.describe("KAI-89 rendered data safety", () => {
     await expect(
       page.locator('[data-testid="destination-detail-score"]'),
     ).toHaveCount(0);
+    await page.locator("#detail-tab-cost").click();
     await expect(
       page.getByRole("tab", { name: "Detailed Ratings" }),
     ).toBeVisible();
@@ -247,6 +265,7 @@ test.describe("KAI-89 rendered data safety", () => {
     // bound; the upper bound now comes from the visit-hours data.
     for (const id of ["otsu-city", "tottori-city", "beppu-city"]) {
       await page.goto(`/destinations/${id}`);
+      await page.locator("#detail-tab-plan").click();
       const duration = page.getByText(/Est\. duration:/).first();
       await expect(duration).toBeVisible();
       const text = await duration.innerText();
@@ -288,11 +307,11 @@ test.describe("KAI-89 rendered data safety", () => {
     await expect(
       page.locator('a[href="https://www.tokyo-park.or.jp/park/hama-rikyu/"]'),
     ).toBeVisible();
+    await page.locator("#detail-tab-cost").click();
     await expect(
       page.getByText("More practical information", { exact: true }),
     ).toBeVisible();
-    await expandDetailsForSafety(page);
-    const body = await page.locator("body").innerText();
+    const body = await allVisibleText(page);
     expect(body).not.toMatch(/24 Hours|Open access|24時間開放|散策自由/i);
     expect(body).toMatch(/09:00-17:00/);
     expect(body).toMatch(/No general on-site parking/i);
@@ -333,6 +352,7 @@ test.describe("KAI-89 rendered data safety", () => {
     // changed.)
     await page.goto("/destinations/engakuji");
     await expect(page.locator("main")).toBeVisible();
+    await page.locator("#detail-tab-plan").click();
     await page.getByRole("button", { name: "View cost breakdown" }).click();
     const admissionRow = page.locator("div.flex.justify-between", {
       hasText: "Admission / Tickets",

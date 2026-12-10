@@ -459,14 +459,13 @@ for (const runtimeCase of runtimeCases) {
       overview,
       `${runtimeCase.id}: overview did not render`,
     ).toBeVisible();
-    const sectionNav = page.getByTestId("destination-section-nav");
+    const detailTabs = page.getByTestId("destination-detail-tabs");
     await expect(
-      sectionNav,
-      `${runtimeCase.id}: section navigation missing`,
+      detailTabs,
+      `${runtimeCase.id}: detail tabs missing`,
     ).toBeVisible();
-    await sectionNav.locator('a[href="#overview"]').click();
-    await expect(page).toHaveURL(/#overview$/);
-    await expect(page.locator("#overview")).toBeInViewport();
+    await detailTabs.getByRole("tab").first().click();
+    await expect(page.locator("#overview")).toBeVisible();
 
     const atAGlance = page.getByTestId("destination-at-a-glance");
     await expect(
@@ -510,6 +509,7 @@ for (const runtimeCase of runtimeCases) {
         `${runtimeCase.id}: opening-hours presentation contradicts the expected state`,
       ).toContainText(runtimeCase.hours);
     }
+    await page.locator("#detail-tab-cost").click();
     const practicalDetails = page.locator("details").filter({
       hasText:
         runtimeCase.locale === "ja"
@@ -546,6 +546,7 @@ for (const runtimeCase of runtimeCases) {
       ).not.toContainText(forbidden);
     }
 
+    await page.locator("#detail-tab-plan").click();
     const expandBreakdown = page.getByRole("button", {
       name: /View cost breakdown|費用.*内訳/,
     });

@@ -55,6 +55,8 @@ test.describe("card rail equal-height contract", () => {
     page,
   }) => {
     await page.goto("/destinations/kamakura-city");
+    // KAI-439b: nearby hubs sit in the Map & nearby tab.
+    await page.locator("#detail-tab-map").click();
     await expect
       .poll(async () =>
         page.evaluate(() => {

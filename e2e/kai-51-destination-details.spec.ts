@@ -16,6 +16,7 @@ test("Destination details render hero, tabs and cost breakdown for sparse destin
   await expect(page.getByTestId("destination-at-a-glance")).toBeVisible();
   // KAI-260: sparse hubs now receive a bounded planning estimate instead of
   // the retired unavailable-only compact state.
+  await page.locator("#detail-tab-plan").click();
   await expect(
     page.getByRole("heading", { name: "Estimated trip total", exact: true }),
   ).toHaveCount(1);
@@ -45,9 +46,12 @@ test("standard detail pages keep the planner and supporting details in a compact
     );
   const indexOf = (name: string) => sectionNames.indexOf(name);
   expect(indexOf("overview")).toBeGreaterThanOrEqual(0);
-  expect(indexOf("plan-this-trip")).toBeGreaterThan(indexOf("overview"));
-  expect(indexOf("before-you-go")).toBeGreaterThan(indexOf("plan-this-trip"));
-  expect(indexOf("related-places")).toBeGreaterThan(indexOf("before-you-go"));
+  // KAI-439b: panels follow the tab order; Map & nearby mounts on demand.
+  expect(indexOf("before-you-go")).toBeGreaterThan(indexOf("overview"));
+  expect(indexOf("plan-this-trip")).toBeGreaterThan(indexOf("before-you-go"));
+  expect(indexOf("related-places")).toBe(-1);
+  await page.locator("#detail-tab-map").click();
+  await expect(page.locator('[data-section="related-places"]')).toBeVisible();
 
   await expect(page.getByTestId("trip-cost-breakdown")).toHaveCount(1);
   await expect(
@@ -58,6 +62,7 @@ test("standard detail pages keep the planner and supporting details in a compact
   const supportingDetails = page
     .locator("details")
     .filter({ hasText: "More practical information" });
+  await page.locator("#detail-tab-cost").click();
   await expect(supportingDetails).toHaveJSProperty("open", false);
   await supportingDetails.locator("summary").click();
   await expect(
@@ -71,6 +76,7 @@ test("standard detail pages keep the planner and supporting details in a compact
 test("Rich destination details render discovery rails", async ({ page }) => {
   await page.goto("/destinations/kyoto-city");
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+  await page.locator("#detail-tab-map").click();
   await expect(page.locator("[data-rail]").first()).toBeVisible();
 });
 
@@ -84,28 +90,23 @@ test("destination and hub pages expose a compact section jump rail in EN and JA"
     "/ja/destinations/kyoto-city",
   ]) {
     await page.goto(route);
-    const nav = page.getByTestId("destination-section-nav");
-    await expect(nav).toBeVisible();
-    await expect(nav.locator("a").first()).toHaveAttribute("href", "#overview");
-    await expect(nav.locator('a[href="#plan-this-trip"]')).toHaveCount(1);
-    await expect(nav.locator('a[href="#before-you-go"]')).toHaveCount(1);
-    if (route === "/destinations/kyoto-city") {
-      const visiblePeek = await nav.evaluate((element) => {
-        const navRect = element.getBoundingClientRect();
-        const lastLink = element.querySelectorAll("a").item(4);
-        if (!lastLink) return 0;
-        const lastRect = lastLink.getBoundingClientRect();
-        return Math.max(
-          0,
-          Math.min(lastRect.right, navRect.right) -
-            Math.max(lastRect.left, navRect.left),
-        );
-      });
-      expect(visiblePeek).toBeGreaterThanOrEqual(16);
-    }
-    await nav.locator('a[href="#before-you-go"]').click();
-    await expect(page).toHaveURL(/#before-you-go$/);
-    await expect(page.locator("#before-you-go")).toBeInViewport();
+    const tabs = page.getByTestId("destination-detail-tabs");
+    await expect(tabs).toBeVisible();
+    await expect(tabs.getByRole("tab").first()).toHaveAttribute(
+      "aria-selected",
+      "true",
+    );
+    await expect(tabs.getByRole("tab")).toHaveCount(4);
+    await tabs.getByRole("tab").nth(1).click();
+    await expect(page.locator("#before-you-go")).toBeVisible();
+    await expect(page.locator("#plan-this-trip")).toBeHidden();
+    // Old section anchors still open the right tab.
+    await page.goto(`${route}#plan-this-trip`);
+    await expect(tabs.getByRole("tab").nth(2)).toHaveAttribute(
+      "aria-selected",
+      "true",
+    );
+    await expect(page.locator("#plan-this-trip")).toBeInViewport();
     await expect(page.locator("html")).toHaveAttribute(
       "lang",
       route.startsWith("/ja/") ? "ja" : "en",
@@ -150,6 +151,7 @@ test("destination share dialog closes when returning to a previous destination",
 }) => {
   await page.goto("/destinations/ueno-park");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Ueno Park");
+  await page.locator("#detail-tab-map").click();
   const related = page.locator('[data-section="related-places"]');
   await related.getByRole("link", { name: "View details" }).first().click();
   await expect(page).not.toHaveURL(/\/destinations\/ueno-park/);
@@ -173,4 +175,29 @@ test("destination share dialog closes when returning to a previous destination",
   await page.goForward();
   await expect(share).toBeVisible();
   await expect(dialog).toHaveCount(0);
+});
+
+test("sticky decision bar appears after the hero and fits 360px in EN and JA", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 360, height: 480 });
+  for (const route of [
+    "/destinations/nikko-city",
+    "/ja/destinations/nikko-city",
+  ]) {
+    await page.goto(route);
+    await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+    await expect(page.getByTestId("destination-sticky-bar")).toHaveCount(0);
+    await page.mouse.move(180, 400);
+    await page.mouse.wheel(0, 900);
+    const bar = page.getByTestId("destination-sticky-bar");
+    await expect(bar).toBeVisible();
+    await expect(bar.getByRole("button")).toBeVisible();
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth - window.innerWidth,
+    );
+    expect(overflow).toBeLessThanOrEqual(0);
+    const barBox = await bar.boundingBox();
+    expect(barBox?.width ?? 0).toBeLessThanOrEqual(360);
+  }
 });

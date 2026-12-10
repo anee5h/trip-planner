@@ -845,6 +845,13 @@
       "seasonal": "{{month}}の平年並みの気候",
       "mixed": "{{day}}の出発地予報・{{month}}の平年並みの気候"
     },
+    "tabs": {
+      "label": "目的地のセクション",
+      "overview": "概要",
+      "cost": "行き方と費用",
+      "plan": "日程",
+      "map": "地図と周辺"
+    },
     "heroFacts": {
       "costForParty": "{{count}}人分",
       "partial": "一部のみ",
