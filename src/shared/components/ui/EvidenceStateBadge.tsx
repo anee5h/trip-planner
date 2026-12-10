@@ -37,9 +37,27 @@ const statePresentation: Record<
   },
 };
 
-export function EvidenceStateBadge({ state }: { state: EvidenceDisplayState }) {
+export function EvidenceStateBadge({
+  state,
+  variant = "badge",
+}: {
+  state: EvidenceDisplayState;
+  /** `text` drops the pill and icon for dense rows such as result cards. */
+  variant?: "badge" | "text";
+}) {
   const { t } = useTranslation();
   const { Icon, className } = statePresentation[state];
+
+  if (variant === "text") {
+    return (
+      <span
+        data-evidence-state={state}
+        className="shrink-0 text-[11px] font-medium text-slate-500 dark:text-slate-300 sm:text-xs"
+      >
+        {t(`ui.evidenceStates.${state}`)}
+      </span>
+    );
+  }
 
   return (
     <Badge

@@ -100,6 +100,18 @@ function parseCleanTitle(fullName: string): {
   return { title: fullName };
 }
 
+/** The condition line and the top reason can say the same thing ("Typical
+ *  conditions for December"). The condition line is hidden on small screens, so
+ *  the reason keeps its place there and drops out from `sm` up. */
+export function reasonRepeatsConditionLine(
+  reasonLabel: string | undefined,
+  conditionLine: string | undefined,
+): boolean {
+  return Boolean(
+    reasonLabel && conditionLine && conditionLine.includes(reasonLabel),
+  );
+}
+
 export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
   destination,
   rank,
@@ -323,6 +335,10 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
     dayTripReason.code !== "generalSolidMatch"
       ? localizeRecommendationReason(dayTripReason, locale).title
       : undefined;
+  const reasonRepeatsCondition = reasonRepeatsConditionLine(
+    dayTripReasonLabel,
+    conditionLine,
+  );
   const transportCostWarning = scoredDestination.match?.reasons?.find(
     (reason) => reason.code === "weekendTransportExcluded",
   );
@@ -526,7 +542,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
 
           {dayTripReasonLabel && (
             <p
-              className="mt-1 flex min-w-0 items-center gap-1 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300 sm:text-xs"
+              className={`mt-1 flex min-w-0 items-center gap-1 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300 sm:text-xs ${reasonRepeatsCondition && !hasCriticalCondition ? "sm:hidden" : ""}`}
               title={dayTripReasonLabel}
             >
               <CheckCircle2 className="size-3 shrink-0" aria-hidden="true" />
@@ -588,7 +604,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
                 </span>
                 <span
                   title={transportDisplay.label}
-                  className="flex shrink-0 items-center gap-1 text-[11px] font-bold uppercase tracking-wide text-emerald-700 dark:text-emerald-300 sm:text-xs"
+                  className="flex shrink-0 items-center gap-1 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300 sm:text-xs"
                 >
                   <transportDisplay.Icon className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
                   <span className="inline">{transportDisplay.label}</span>
@@ -638,7 +654,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
                 </span>
                 {scoredDestination.estimatedCostQuality &&
                   scoredDestination.estimatedCostQuality !== "verified" && (
-                    <EvidenceStateBadge state="estimated" />
+                    <EvidenceStateBadge state="estimated" variant="text" />
                   )}
                 {partySize === 2 &&
                   isValidPriceRange(scoredDestination.estimatedCostRange) && (

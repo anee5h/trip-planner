@@ -100,4 +100,32 @@ describe("EvidenceStateBadge", () => {
       ).toBe(ja);
     },
   );
+
+  it.each(cases)(
+    "text variant keeps the $state marker and label without a pill or icon",
+    async ({ state, en, ja }) => {
+      const renderText = () =>
+        act(() =>
+          root.render(
+            <I18nextProvider i18n={i18n}>
+              <EvidenceStateBadge state={state} variant="text" />
+            </I18nextProvider>,
+          ),
+        );
+
+      renderText();
+      const text = host.querySelector<HTMLElement>(
+        `[data-evidence-state="${state}"]`,
+      );
+      expect(text?.textContent).toBe(en);
+      expect(text?.querySelector("svg")).toBeNull();
+      expect(text?.className).not.toContain("rounded-full");
+
+      await i18n.changeLanguage("ja");
+      renderText();
+      expect(
+        host.querySelector(`[data-evidence-state="${state}"]`)?.textContent,
+      ).toBe(ja);
+    },
+  );
 });

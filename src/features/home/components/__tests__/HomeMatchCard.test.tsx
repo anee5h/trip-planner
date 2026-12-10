@@ -13,7 +13,7 @@ import {
   formatTravelEstimateLabel,
 } from "@/shared/services/transport/formatters";
 import { getSafeDisplayEstimate } from "../../services/LocalDiscoveryDisplayEstimator";
-import { HomeMatchCard } from "../HomeMatchCard";
+import { HomeMatchCard, reasonRepeatsConditionLine } from "../HomeMatchCard";
 
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
 
@@ -158,6 +158,23 @@ function bestTime(
   );
   return best?.timeRange[0] ?? null;
 }
+
+describe("reasonRepeatsConditionLine", () => {
+  it("is true only when the condition line contains the reason", () => {
+    const line = "Typical conditions for December";
+    expect(reasonRepeatsConditionLine(line, line)).toBe(true);
+    expect(reasonRepeatsConditionLine(line, `Origin forecast · ${line}`)).toBe(
+      true,
+    );
+    expect(reasonRepeatsConditionLine("Fast Train Access", line)).toBe(false);
+  });
+
+  it("is false when either side is missing", () => {
+    expect(reasonRepeatsConditionLine(undefined, "Typical")).toBe(false);
+    expect(reasonRepeatsConditionLine("Typical", undefined)).toBe(false);
+    expect(reasonRepeatsConditionLine("", "Typical")).toBe(false);
+  });
+});
 
 describe("HomeMatchCard — origin-adjusted transport calculation (service level)", () => {
   it("Seiko from Tokyo resolves via the verified metro corridor", () => {
