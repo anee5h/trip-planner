@@ -3,7 +3,7 @@
  */
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
-import { MemoryRouter, Routes, Route } from "react-router-dom";
+import { MemoryRouter, Routes, Route, useNavigate } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import DestinationDetails from "../DestinationDetails";
 
@@ -383,6 +383,44 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
     expect(
       host.querySelector('[data-testid="destination-hero-facts"]'),
     ).toBeNull();
+  });
+
+  it("opens the tab named by a section anchor and resets on a new destination (KAI-439b)", async () => {
+    localeState.locale = "en";
+    Element.prototype.scrollIntoView = vi.fn();
+    let navigate: ReturnType<typeof useNavigate> | undefined;
+    function Capture() {
+      navigate = useNavigate();
+      return null;
+    }
+    act(() => {
+      root.render(
+        <MemoryRouter
+          initialEntries={[
+            { pathname: "/destinations/ueno-park", hash: "#before-you-go" },
+          ]}
+        >
+          <Capture />
+          <Routes>
+            <Route path="/destinations/:id" element={<DestinationDetails />} />
+          </Routes>
+        </MemoryRouter>,
+      );
+    });
+    await act(async () => {
+      await flush(160);
+    });
+    const selected = () =>
+      host
+        .querySelector('[role="tab"][aria-selected="true"]')
+        ?.getAttribute("id");
+    expect(selected()).toBe("detail-tab-cost");
+
+    await act(async () => {
+      navigate?.("/destinations/naha-city");
+      await flush(160);
+    });
+    expect(selected()).toBe("detail-tab-overview");
   });
 
   it("shows a safe unavailable state when no trusted Wikipedia article exists", async () => {

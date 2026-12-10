@@ -1407,8 +1407,15 @@ export default function DestinationDetails() {
   const [activeTab, setActiveTab] = useState<DetailTabId>("overview");
   const [heroElement, setHeroElement] = useState<HTMLDivElement | null>(null);
   const [stickyTop, setStickyTop] = useState<number | null>(null);
-  // Old section anchors (#before-you-go, ...) open the tab that holds them.
+  // A new destination starts on Overview; the page instance is reused when
+  // a rail link goes from one destination to another.
   useEffect(() => {
+    setActiveTab("overview");
+  }, [id]);
+  // Old section anchors (#before-you-go, ...) open the tab that holds them,
+  // once the destination has loaded and the section exists.
+  useEffect(() => {
+    if (destLoading) return;
     const sectionId = location.hash.slice(1);
     const tab = DETAIL_TAB_FOR_SECTION[sectionId];
     if (!tab) return;
@@ -1416,7 +1423,7 @@ export default function DestinationDetails() {
     requestAnimationFrame(() =>
       document.getElementById(sectionId)?.scrollIntoView(),
     );
-  }, [location.hash]);
+  }, [id, location.hash, destLoading]);
   // Pin the decision bar once the hero has scrolled out of view.
   useEffect(() => {
     const hero = heroElement;
