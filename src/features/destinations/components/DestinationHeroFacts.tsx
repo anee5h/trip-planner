@@ -1,4 +1,4 @@
-import { TrainFront, JapaneseYen } from "lucide-react";
+import { Clock, JapaneseYen, Ticket, TrainFront } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
 interface DestinationHeroFactsProps {
@@ -11,6 +11,10 @@ interface DestinationHeroFactsProps {
   /** True when the range leaves out known-missing parts. */
   costPartial?: boolean;
   partySize: number;
+  /** Single places: catalogue opening hours, only when they are verified. */
+  hours?: string;
+  /** Single places: the entry fee, only from a verified or modelled admission. */
+  entry?: { label: string; estimated: boolean };
 }
 
 /** Plain-text trip facts under the hero title. Unknown values are left out. */
@@ -20,9 +24,11 @@ export function DestinationHeroFacts({
   costRange,
   costPartial = false,
   partySize,
+  hours,
+  entry,
 }: DestinationHeroFactsProps) {
   const { t } = useTranslation();
-  if (!travelTime && !costRange) return null;
+  if (!travelTime && !costRange && !hours && !entry) return null;
   return (
     <dl
       data-testid="destination-hero-facts"
@@ -35,6 +41,28 @@ export function DestinationHeroFacts({
           <dd>
             {travelTime}
             {travelMode ? ` · ${travelMode}` : ""}
+          </dd>
+        </div>
+      )}
+      {hours && (
+        <div className="flex items-center gap-1.5">
+          <dt className="sr-only">{t("destination.heroFacts.hours")}</dt>
+          <Clock className="size-4 text-emerald-300" aria-hidden="true" />
+          <dd>{hours}</dd>
+        </div>
+      )}
+      {entry && (
+        <div className="flex items-center gap-1.5">
+          <dt className="sr-only">{t("destination.heroFacts.entry")}</dt>
+          <Ticket className="size-4 text-emerald-300" aria-hidden="true" />
+          <dd>
+            {entry.label}
+            {entry.estimated && (
+              <span className="font-medium text-slate-200">
+                {" · "}
+                {t("ui.evidenceStates.estimated")}
+              </span>
+            )}
           </dd>
         </div>
       )}
