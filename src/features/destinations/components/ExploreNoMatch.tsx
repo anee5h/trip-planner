@@ -23,6 +23,11 @@ export function ExploreNoMatch({ onApply, ...input }: ExploreNoMatchProps) {
           ? t("ui.noMatch.filterBudget")
           : t("ui.noMatch.filterInterests", { count: input.interestCount }),
   );
+  if ((input.otherFilterCount ?? 0) > 0) {
+    applied.push(
+      t("ui.noMatch.filterOthers", { count: input.otherFilterCount }),
+    );
+  }
   return (
     <div
       data-testid="explore-no-match"

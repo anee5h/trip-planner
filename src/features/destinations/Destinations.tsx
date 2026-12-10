@@ -1565,13 +1565,27 @@ export default function Destinations() {
             selectedRegions.length +
             selectedPrefectures.length +
             selectedCities.length +
-            selectedAreas.length
+            selectedAreas.length +
+            selectedCollections.length
           }
           budgetLimited={
-            budgetTier !== DEFAULT_DESTINATION_EXPLORER_STATE.budgetTier ||
+            (budgetTier !== "any" && budgetTier !== "luxury") ||
             budgetKind === "custom"
           }
           interestCount={interests.length}
+          otherFilterCount={
+            [
+              Boolean(date),
+              season !== DEFAULT_DESTINATION_EXPLORER_STATE.season,
+              vibe !== DEFAULT_DESTINATION_EXPLORER_STATE.vibe,
+              weather !== DEFAULT_DESTINATION_EXPLORER_STATE.weather,
+              indoorMin !== DEFAULT_DESTINATION_EXPLORER_STATE.indoorMin,
+              tripDuration !== DEFAULT_DESTINATION_EXPLORER_STATE.tripDuration,
+              walkingIntensity !==
+                DEFAULT_DESTINATION_EXPLORER_STATE.walkingIntensity,
+              suitabilities.length > 0,
+            ].filter(Boolean).length
+          }
           onApply={applyNoMatchFix}
         />
       ) : effectiveView === "map" ? (

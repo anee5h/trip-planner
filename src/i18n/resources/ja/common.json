@@ -1042,6 +1042,7 @@
       "applied": "適用中の条件：{{filters}}",
       "filterSearch": "検索「{{query}}」",
       "filterPlaces": "{{count}}か所の地域を選択",
+      "filterOthers": "ほかの条件{{count}}件",
       "filterBudget": "予算の上限",
       "filterInterests": "興味{{count}}件",
       "clearSearch": "検索をクリア",

@@ -44,4 +44,17 @@ describe("exploreNoMatch", () => {
   it("ignores a blank search", () => {
     expect(exploreActiveFilters({ ...base, searchQuery: "   " })).toEqual([]);
   });
+
+  it("keeps a reset available when other filters are in play", () => {
+    expect(
+      exploreNoMatchSuggestions({
+        ...base,
+        searchQuery: "x",
+        otherFilterCount: 2,
+      }),
+    ).toEqual(["clearSearch", "resetAll"]);
+    expect(exploreNoMatchSuggestions({ ...base, otherFilterCount: 1 })).toEqual(
+      ["resetAll"],
+    );
+  });
 });

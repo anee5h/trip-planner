@@ -10,6 +10,8 @@ export interface ExploreNoMatchInput {
   placeCount: number;
   budgetLimited: boolean;
   interestCount: number;
+  /** Other active filters this panel does not name (date, season, vibe, ...). */
+  otherFilterCount?: number;
 }
 
 /** The constraints in play, in the order the traveller meets them. */
@@ -30,5 +32,10 @@ export function exploreNoMatchSuggestions(
   input: ExploreNoMatchInput,
 ): ExploreNoMatchKind[] {
   const active = exploreActiveFilters(input);
-  return active.length > 0 ? active.slice(0, 2) : ["resetAll"];
+  const picks: ExploreNoMatchKind[] = active.slice(0, 2);
+  // Filters we do not name still count: leave room to reset them all.
+  if ((input.otherFilterCount ?? 0) > 0 && picks.length < 2) {
+    picks.push("resetAll");
+  }
+  return picks.length > 0 ? picks : ["resetAll"];
 }
