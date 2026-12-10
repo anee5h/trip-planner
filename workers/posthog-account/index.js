@@ -9,7 +9,7 @@ export class PostHogAccount {
 
   fetch(request) {
     // A deletion shares the same queue as captures on every tab and device.
-    // Keep the queue occupied until the upstream response has been read.
+    // Keep the queue occupied until PostHog acknowledges the request.
     const result = this.pending.then(() => this.handle(request));
     this.pending = result.catch(() => {});
     return result;
@@ -51,7 +51,9 @@ export class PostHogAccount {
       }),
       signal: AbortSignal.timeout(5000),
     });
-    if (!response.ok || (await response.json()).status !== 1) {
+    // A successful legacy capture response acknowledges ingestion. Its
+    // JSON status has varied across PostHog versions.
+    if (!response.ok) {
       return new Response(null, { status: 502 });
     }
     await this.storage.put("acceptedCapture", true);

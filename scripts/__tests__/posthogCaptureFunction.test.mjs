@@ -119,7 +119,7 @@ it("drains an accepted capture before deletion and rejects a second authenticate
     upstream.mock.calls.some(([url]) => String(url).includes("/persons/")),
   ).toBe(false);
 
-  finishCapture(Response.json({ status: 1 }));
+  finishCapture(Response.json({ status: "Ok" }));
   expect((await initialCapture).status).toBe(200);
   expect((await deletion).status).toBe(200);
   expect(env.POSTHOG_ACCOUNT_COORDINATOR.idFromName).toHaveBeenCalledWith(
@@ -137,6 +137,49 @@ it("drains an accepted capture before deletion and rejects a second authenticate
   expect(
     upstream.mock.calls.filter(([url]) => String(url).includes("/i/v0/e/")),
   ).toHaveLength(1);
+});
+
+it("keeps deletion retryable while an accepted event awaits a visible profile", async () => {
+  const worker = makeCoordinator();
+  const upstream = vi
+    .fn()
+    .mockResolvedValueOnce(Response.json({ status: "Ok" }))
+    .mockResolvedValueOnce(Response.json({ results: [] }))
+    .mockResolvedValueOnce(
+      Response.json({ results: [{ id: "posthog-person" }] }),
+    )
+    .mockResolvedValueOnce(
+      Response.json(
+        {
+          persons_found: 1,
+          persons_queued_for_deletion: 1,
+          events_queued_for_deletion: true,
+          deletion_errors: [],
+        },
+        { status: 202 },
+      ),
+    );
+  vi.stubGlobal("fetch", upstream);
+  const capture = () =>
+    worker.fetch(
+      new Request("https://posthog-account.internal/capture", {
+        method: "POST",
+        body: JSON.stringify({
+          accountId: ACCOUNT,
+          token: "phc_test",
+          event: "destination_viewed",
+        }),
+      }),
+    );
+
+  expect((await capture()).status).toBe(204);
+  expect((await erase(worker)).status).toBe(502);
+  expect(upstream).toHaveBeenCalledTimes(2);
+  expect((await capture()).status).toBe(410);
+  const retried = await erase(worker);
+  expect(retried.status).toBe(200);
+  expect(await retried.json()).toEqual({ queued: true });
+  expect(upstream.mock.calls[3][0]).toContain("/persons/bulk_delete/");
 });
 
 it("keeps the ingestion fence when PostHog erasure fails and allows an erasure retry", async () => {
