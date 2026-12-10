@@ -1170,6 +1170,10 @@
     "noCanonicalDatesForCalendar": "Set the trip dates before exporting it to a calendar"
   },
   "settings": {
+    "sectionsLabel": "Settings sections",
+    "summaryData": "Export or delete your data",
+    "privacyLink": "Privacy",
+    "backToSections": "All settings",
     "fullName": "Full name",
     "fullNamePlaceholder": "Your full name",
     "username": "Username",

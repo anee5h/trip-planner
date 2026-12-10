@@ -1170,6 +1170,10 @@
     "noCanonicalDatesForCalendar": "カレンダーに書き出す前に旅程の日程を設定してください"
   },
   "settings": {
+    "sectionsLabel": "設定のセクション",
+    "summaryData": "データの書き出しと削除",
+    "privacyLink": "プライバシー",
+    "backToSections": "設定の一覧",
     "fullName": "名前",
     "fullNamePlaceholder": "お名前を入力",
     "username": "ユーザー名",

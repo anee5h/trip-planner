@@ -13,7 +13,9 @@ import {
   Palette,
   Download,
   CheckCircle2,
+  ChevronLeft,
   Loader2,
+  ShieldCheck,
 } from "lucide-react";
 import { personalizationService } from "@/shared/services/recommendation/PersonalizationService";
 import { Button } from "@/shared/components/ui/button";
@@ -24,6 +26,7 @@ import { SearchableDestinationPicker } from "@/shared/components/ui/SearchableDe
 import packageJson from "@/../package.json";
 import AnalyticsConsentSetting from "./components/AnalyticsConsentSetting";
 import AccountDeletionSection from "./components/AccountDeletionSection";
+import { SettingsSectionList } from "./components/SettingsSectionList";
 import LineConnection from "./components/LineConnection";
 import { lineLoginEnabled } from "@/shared/services/auth/lineLogin";
 import { takeAccountDeletionResult } from "@/shared/utils/pendingAccountDeletion";
@@ -63,7 +66,7 @@ const ALL_MODES = [
 
 export default function Settings() {
   const { t } = useTranslation();
-  const { user, updateUserProfile } = useAuth();
+  const { user, updateUserProfile, signOut } = useAuth();
   const authModal = useOptionalAuthModal();
   const { theme, setTheme } = useTheme();
   const { locale, setLocale } = useLocale();
@@ -91,6 +94,12 @@ export default function Settings() {
     if (sectionParam) return sectionParam;
     return user ? "travel" : "appearance";
   });
+  // Mobile opens on the section list; a ?section= link or a pending deletion
+  // result goes straight to its section. Desktop always shows a section.
+  const [mobileSectionOpen, setMobileSectionOpen] = useState(
+    Boolean(sectionParam) || Boolean(pendingDeletionResult),
+  );
+  const previousSectionParamRef = useRef<SettingsSection | null>(sectionParam);
   const [loading, setLoading] = useState(false);
   const [saveSuccess, setSaveSuccess] = useState(false);
   const [isDirty, setIsDirty] = useState(false);
@@ -134,7 +143,15 @@ export default function Settings() {
   const cityHubs = useMemo(() => getCityHubsAsDestinations(), []);
 
   useEffect(() => {
-    if (sectionParam) setActiveSection(sectionParam);
+    if (sectionParam) {
+      setActiveSection(sectionParam);
+      // A later ?section= link opens the section on mobile too.
+      setMobileSectionOpen(true);
+    } else if (previousSectionParamRef.current) {
+      // A link back to bare /settings returns mobile to the section list.
+      setMobileSectionOpen(false);
+    }
+    previousSectionParamRef.current = sectionParam;
   }, [sectionParam]);
 
   useEffect(() => {
@@ -282,6 +299,7 @@ export default function Settings() {
 
   const handleSelectSection = (next: SettingsSection) => {
     setActiveSection(next);
+    setMobileSectionOpen(true);
     setSearchParams(
       (prev) => {
         const updated = new URLSearchParams(prev);
@@ -312,6 +330,38 @@ export default function Settings() {
         { id: "data" as const, label: t("ui.dataExport"), icon: Download },
       ];
 
+  const modeLabels = [
+    ...(carMode !== "none" ? [t("home.transportModes.car")] : []),
+    ...ALL_MODES.filter((mode) => publicModes.includes(mode.id)).map((mode) =>
+      t(mode.key),
+    ),
+  ];
+  const travelSummary = [
+    baseLocation,
+    modeLabels.length > 2
+      ? `${modeLabels.slice(0, 2).join(", ")} +${modeLabels.length - 2}`
+      : modeLabels.join(", "),
+    String(partySize),
+  ]
+    .filter(Boolean)
+    .join(" · ");
+  const sectionSummaries: Record<SettingsSection, string> = {
+    account: user?.email ?? "",
+    travel: travelSummary,
+    appearance: `${
+      theme === "dark"
+        ? t("settings.themeDark")
+        : theme === "light"
+          ? t("settings.themeLight")
+          : t("settings.themeSystem")
+    } · ${locale === "ja" ? t("settings.languageJa") : t("settings.languageEn")}`,
+    data: t("settings.summaryData"),
+  };
+  const sectionListItems = sidebarSections.map((sec) => ({
+    ...sec,
+    summary: sectionSummaries[sec.id],
+  }));
+
   const isGuestRestrictedSection =
     !user && (activeSection === "account" || activeSection === "travel");
 
@@ -332,43 +382,79 @@ export default function Settings() {
       />
 
       <div className="flex flex-col lg:grid lg:grid-cols-12 gap-6 lg:gap-8 items-start">
-        {/* Sidebar — mobile: icon-only tabs except active; lg: icon + label. No scrolling. */}
-        <nav
-          className="lg:col-span-3 w-full flex lg:flex-col gap-1.5 pb-2 lg:pb-0"
-          role="tablist"
-          aria-label="Settings sections"
-        >
-          {sidebarSections.map((sec) => {
-            const isActive = activeSection === sec.id;
-            const Icon = sec.icon;
-            return (
-              <button
-                key={sec.id}
-                type="button"
-                role="tab"
-                aria-selected={isActive}
-                aria-label={sec.label}
-                title={sec.label}
-                onClick={() => handleSelectSection(sec.id)}
-                className={`flex items-center justify-center gap-2 px-3 py-2 min-h-[44px] sm:min-h-[36px] rounded-lg text-xs font-bold transition-all whitespace-nowrap shrink-0 ${
-                  isActive
-                    ? "bg-emerald-700 text-white shadow-sm"
-                    : "bg-slate-50 dark:bg-slate-800/60 text-slate-800 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700"
-                }`}
-              >
-                <Icon
-                  className={`w-3.5 h-3.5 shrink-0 ${isActive ? "text-white" : "text-emerald-500"}`}
-                  aria-hidden="true"
-                />
-                <span className="hidden lg:inline">{sec.label}</span>
-                {isActive && <span className="lg:hidden">{sec.label}</span>}
-              </button>
-            );
-          })}
+        {/* Mobile: a list of sections with one-line summaries. */}
+        {!mobileSectionOpen && (
+          <SettingsSectionList
+            items={sectionListItems}
+            onOpen={handleSelectSection}
+            ariaLabel={t("settings.sectionsLabel")}
+            signOutLabel={user ? t("navigation.signOut") : undefined}
+            onSignOut={user ? () => void signOut?.() : undefined}
+            deleteLabel={user ? t("settings.deleteAccountTitle") : undefined}
+            onDelete={user ? () => handleSelectSection("data") : undefined}
+          />
+        )}
+
+        {/* Desktop: sidebar with the same sections, aligned with Help. */}
+        <nav className="hidden w-full lg:col-span-3 lg:flex lg:flex-col lg:gap-1">
+          <div
+            role="tablist"
+            aria-label={t("settings.sectionsLabel")}
+            className="flex flex-col gap-1"
+          >
+            {sidebarSections.map((sec) => {
+              const isActive = activeSection === sec.id;
+              const Icon = sec.icon;
+              return (
+                <button
+                  key={sec.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={isActive}
+                  aria-label={sec.label}
+                  title={sec.label}
+                  onClick={() => handleSelectSection(sec.id)}
+                  className={`flex min-h-11 items-center gap-2.5 rounded-xl border px-3 text-left text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-emerald-700 ${
+                    isActive
+                      ? "border-emerald-700 bg-emerald-50 text-emerald-900 dark:border-emerald-500 dark:bg-emerald-950 dark:text-emerald-100"
+                      : "border-transparent text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800"
+                  }`}
+                >
+                  <Icon className="size-4 shrink-0" aria-hidden="true" />
+                  <span>{sec.label}</span>
+                </button>
+              );
+            })}
+          </div>
+          <button
+            type="button"
+            onClick={() => {
+              handleSelectSection("data");
+              requestAnimationFrame(() =>
+                document
+                  .querySelector('[data-testid="settings-privacy-analytics"]')
+                  ?.scrollIntoView?.(),
+              );
+            }}
+            className="flex min-h-11 items-center gap-2.5 rounded-xl border border-transparent px-3 text-left text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-emerald-700 dark:text-slate-200 dark:hover:bg-slate-800"
+          >
+            <ShieldCheck className="size-4 shrink-0" aria-hidden="true" />
+            <span>{t("settings.privacyLink")}</span>
+          </button>
         </nav>
 
         {/* Main Panel */}
-        <div className="lg:col-span-9 w-full">
+        <div
+          className={`w-full lg:col-span-9 ${mobileSectionOpen ? "" : "hidden lg:block"}`}
+        >
+          <button
+            type="button"
+            onClick={() => setMobileSectionOpen(false)}
+            className="mb-3 inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-emerald-800 focus-visible:outline-2 focus-visible:outline-emerald-700 dark:text-emerald-300 lg:hidden"
+          >
+            <ChevronLeft className="size-4" aria-hidden="true" />
+            {t("settings.backToSections")}
+          </button>
           {isGuestRestrictedSection && (
             <div
               data-testid="settings-guest-account-prompt"
@@ -419,7 +505,7 @@ export default function Settings() {
                   </div>
 
                   {lineLoginEnabled && <LineConnection />}
-                  <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300">
+                  <label className="block text-sm font-semibold text-slate-700 dark:text-slate-200">
                     {t("settings.fullName")}
                     <input
                       value={fullName}
@@ -430,7 +516,7 @@ export default function Settings() {
                       className="mt-2 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2.5 text-base sm:text-sm text-slate-800 dark:text-white"
                     />
                   </label>
-                  <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300">
+                  <label className="block text-sm font-semibold text-slate-700 dark:text-slate-200">
                     {t("settings.username")}
                     <input
                       value={username}
@@ -441,7 +527,7 @@ export default function Settings() {
                       className="mt-2 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2.5 text-base sm:text-sm text-slate-800 dark:text-white"
                     />
                   </label>
-                  <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300">
+                  <label className="block text-sm font-semibold text-slate-700 dark:text-slate-200">
                     {t("ui.chooseCity")}
                     <SearchableDestinationPicker
                       value={homeCityId}
@@ -462,7 +548,7 @@ export default function Settings() {
 
                   {/* Base location — flattened, no nested card */}
                   <div className="border-t border-slate-100 dark:border-slate-800 pt-4">
-                    <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-2">
+                    <label className="block text-sm font-semibold text-slate-700 dark:text-slate-200 mb-2">
                       {t("ui.baseLocation")}
                     </label>
                     <p className="text-[11px] text-slate-500 dark:text-slate-300 mb-2">
@@ -491,7 +577,7 @@ export default function Settings() {
                   <div className="space-y-5">
                     {/* Budget */}
                     <div>
-                      <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-2">
+                      <label className="block text-sm font-semibold text-slate-700 dark:text-slate-200 mb-2">
                         {t("home.budget")}
                       </label>
                       <div className="grid grid-cols-2 sm:grid-cols-4 gap-1.5">
@@ -502,7 +588,7 @@ export default function Settings() {
                             onClick={() => handleFieldChange(setBudget, b.id)}
                             className={`${btnBase} text-center ${
                               budget === b.id
-                                ? "bg-emerald-700 text-white border-emerald-700"
+                                ? "border-emerald-700 bg-emerald-50 text-emerald-900 dark:border-emerald-500 dark:bg-emerald-950 dark:text-emerald-100"
                                 : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
                             }`}
                           >
@@ -514,7 +600,7 @@ export default function Settings() {
 
                     {/* Primary transport */}
                     <div>
-                      <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-2">
+                      <label className="block text-sm font-semibold text-slate-700 dark:text-slate-200 mb-2">
                         {t("settings.primaryTransport")}
                       </label>
                       <div className="grid grid-cols-3 gap-1.5">
@@ -540,7 +626,7 @@ export default function Settings() {
                             }
                             className={`${btnBase} text-center ${
                               carMode === m.id
-                                ? "bg-emerald-700 text-white border-emerald-700"
+                                ? "border-emerald-700 bg-emerald-50 text-emerald-900 dark:border-emerald-500 dark:bg-emerald-950 dark:text-emerald-100"
                                 : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
                             }`}
                           >
@@ -552,7 +638,7 @@ export default function Settings() {
 
                     {/* Public transport modes */}
                     <div>
-                      <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-2">
+                      <label className="block text-sm font-semibold text-slate-700 dark:text-slate-200 mb-2">
                         {t("settings.publicTransportModes")}
                       </label>
                       <div className="grid grid-cols-3 sm:grid-cols-5 gap-1.5">
@@ -563,7 +649,7 @@ export default function Settings() {
                             onClick={() => togglePublicMode(tm.id)}
                             className={`${btnBase} text-center ${
                               publicModes.includes(tm.id)
-                                ? "bg-emerald-700 text-white border-emerald-700"
+                                ? "border-emerald-700 bg-emerald-50 text-emerald-900 dark:border-emerald-500 dark:bg-emerald-950 dark:text-emerald-100"
                                 : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
                             }`}
                           >
@@ -577,7 +663,7 @@ export default function Settings() {
                     <div>
                       <label
                         htmlFor="settings-party-size"
-                        className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-1.5"
+                        className="block text-sm font-semibold text-slate-700 dark:text-slate-200 mb-1.5"
                       >
                         {t("home.party")}:{" "}
                         {t("home.people_other", { count: partySize })}
@@ -629,7 +715,7 @@ export default function Settings() {
                       </div>
 
                       <div>
-                        <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-2">
+                        <label className="block text-sm font-semibold text-slate-700 dark:text-slate-200 mb-2">
                           {t("recommendation.personalization.noveltyLabel")}
                         </label>
                         <div className="grid grid-cols-3 gap-1.5">
@@ -664,7 +750,7 @@ export default function Settings() {
                               className={`${btnBase} text-center ${
                                 personalizationService.getSettings().novelty ===
                                 nov.id
-                                  ? "bg-emerald-700 text-white border-emerald-700"
+                                  ? "border-emerald-700 bg-emerald-50 text-emerald-900 dark:border-emerald-500 dark:bg-emerald-950 dark:text-emerald-100"
                                   : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
                               }`}
                             >
@@ -715,7 +801,7 @@ export default function Settings() {
                   </div>
 
                   <div>
-                    <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-2">
+                    <label className="block text-sm font-semibold text-slate-700 dark:text-slate-200 mb-2">
                       {t("settings.theme")}
                     </label>
                     <div className="grid grid-cols-3 gap-2">
@@ -730,7 +816,7 @@ export default function Settings() {
                           onClick={() => setTheme(opt.id as any)}
                           className={`${btnBase} text-center ${
                             theme === opt.id
-                              ? "bg-emerald-700 text-white border-emerald-700 shadow-sm"
+                              ? "border-emerald-700 bg-emerald-50 text-emerald-900 dark:border-emerald-500 dark:bg-emerald-950 dark:text-emerald-100"
                               : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
                           }`}
                         >
@@ -741,7 +827,7 @@ export default function Settings() {
                   </div>
 
                   <div>
-                    <label className="block text-xs font-bold uppercase text-slate-500 dark:text-slate-300 mb-2">
+                    <label className="block text-sm font-semibold text-slate-700 dark:text-slate-200 mb-2">
                       {t("ui.defaultLanguage")}
                     </label>
                     <div className="grid grid-cols-2 gap-2">
@@ -769,7 +855,7 @@ export default function Settings() {
                           }}
                           className={`${btnBase} text-center ${
                             defaultLocale === opt.id
-                              ? "bg-emerald-700 text-white border-emerald-700"
+                              ? "border-emerald-700 bg-emerald-50 text-emerald-900 dark:border-emerald-500 dark:bg-emerald-950 dark:text-emerald-100"
                               : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
                           }`}
                         >

@@ -271,7 +271,7 @@ function AccountMenu({
                     {t("navigation.editProfile")}
                   </Link>
                   <Link
-                    to="/settings?section=travel"
+                    to="/settings"
                     role="menuitem"
                     onClick={closeMenu}
                     className={menuItemClass}
