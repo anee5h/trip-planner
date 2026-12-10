@@ -13,7 +13,6 @@ const DestinationMap = lazy(
   () => import("@/features/destinations/components/DestinationMap"),
 );
 import {
-  Frown,
   Map as MapIcon,
   Grid,
   ChevronLeft,
@@ -21,6 +20,8 @@ import {
   CalendarDays,
 } from "lucide-react";
 import { getPaginationItems } from "./pagination";
+import { ExploreNoMatch } from "./components/ExploreNoMatch";
+import type { ExploreNoMatchKind } from "./exploreNoMatch";
 import StationInput from "@/shared/components/StationInput";
 import { useWeatherContext } from "@/features/home/hooks/useWeatherContext";
 import {
@@ -1362,6 +1363,23 @@ export default function Destinations() {
     setViewMode(defaults.viewMode);
   };
 
+  // KAI-467: one change from an empty-results suggestion; the rest is kept.
+  const applyNoMatchFix = (kind: ExploreNoMatchKind) => {
+    if (kind === "clearSearch") setSearchQuery("");
+    else if (kind === "clearPlaces") {
+      setSelectedRegions([]);
+      setSelectedPrefectures([]);
+      setSelectedCities([]);
+      setSelectedAreas([]);
+    } else if (kind === "removeBudget") {
+      setBudgetTier("any");
+      setBudgetKind("preset");
+      setMaxBudget(DEFAULT_DESTINATION_EXPLORER_STATE.maxBudget);
+    } else if (kind === "clearInterests") setInterests([]);
+    else resetFilters();
+    setCurrentPage(1);
+  };
+
   const totalPages = Math.ceil(
     filteredAndSortedDestinations.length / ITEMS_PER_PAGE,
   );
@@ -1541,13 +1559,21 @@ export default function Destinations() {
           {locale === "ja" ? "目的地を準備中です…" : "Preparing destinations…"}
         </div>
       ) : filteredAndSortedDestinations.length === 0 ? (
-        <div className="flex flex-col items-center justify-center py-20 text-slate-500">
-          <Frown className="w-12 h-12 mb-4 text-slate-500" />
-          <h3 className="text-xl font-bold text-slate-700 dark:text-slate-300">
-            {t("ui.noDestinationsFound")}
-          </h3>
-          <p className="text-sm mt-1">{t("ui.noDestinationsFoundHint")}</p>
-        </div>
+        <ExploreNoMatch
+          searchQuery={searchQuery}
+          placeCount={
+            selectedRegions.length +
+            selectedPrefectures.length +
+            selectedCities.length +
+            selectedAreas.length
+          }
+          budgetLimited={
+            budgetTier !== DEFAULT_DESTINATION_EXPLORER_STATE.budgetTier ||
+            budgetKind === "custom"
+          }
+          interestCount={interests.length}
+          onApply={applyNoMatchFix}
+        />
       ) : effectiveView === "map" ? (
         <Suspense
           fallback={

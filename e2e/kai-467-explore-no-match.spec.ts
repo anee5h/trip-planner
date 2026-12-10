@@ -1,0 +1,15 @@
+import { expect, test } from "./fixtures";
+
+// KAI-467 (Explore): an empty search names what is applied and offers a fix.
+test("an empty search names the filter and a one-tap fix brings results back", async ({
+  page,
+}) => {
+  await page.goto("/destinations?q=kai467-no-result-sentinel");
+  const box = page.getByTestId("explore-no-match");
+  await expect(box).toBeVisible();
+  await expect(box).toContainText("kai467-no-result-sentinel");
+  await box.getByRole("button", { name: "Clear the search" }).click();
+  await expect(box).toBeHidden();
+  await expect(page.getByTestId("destination-card").first()).toBeVisible();
+  await expect(page).not.toHaveURL(/q=kai467/);
+});

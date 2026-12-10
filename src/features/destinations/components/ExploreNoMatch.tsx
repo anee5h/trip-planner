@@ -1,0 +1,56 @@
+import { Frown } from "lucide-react";
+import { useTranslation } from "react-i18next";
+import {
+  exploreActiveFilters,
+  exploreNoMatchSuggestions,
+  type ExploreNoMatchInput,
+  type ExploreNoMatchKind,
+} from "../exploreNoMatch";
+
+interface ExploreNoMatchProps extends ExploreNoMatchInput {
+  onApply: (kind: ExploreNoMatchKind) => void;
+}
+
+/** Empty Explore results: names what is applied and offers up to two fixes. */
+export function ExploreNoMatch({ onApply, ...input }: ExploreNoMatchProps) {
+  const { t } = useTranslation();
+  const applied = exploreActiveFilters(input).map((kind) =>
+    kind === "clearSearch"
+      ? t("ui.noMatch.filterSearch", { query: input.searchQuery.trim() })
+      : kind === "clearPlaces"
+        ? t("ui.noMatch.filterPlaces", { count: input.placeCount })
+        : kind === "removeBudget"
+          ? t("ui.noMatch.filterBudget")
+          : t("ui.noMatch.filterInterests", { count: input.interestCount }),
+  );
+  return (
+    <div
+      data-testid="explore-no-match"
+      role="status"
+      className="flex flex-col items-center justify-center py-20 text-center text-slate-500"
+    >
+      <Frown className="mb-4 size-12 text-slate-500" aria-hidden="true" />
+      <h3 className="text-xl font-bold text-slate-700 dark:text-slate-300">
+        {t("ui.noDestinationsFound")}
+      </h3>
+      <p className="mt-1 text-sm">{t("ui.noDestinationsFoundHint")}</p>
+      {applied.length > 0 && (
+        <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">
+          {t("ui.noMatch.applied", { filters: applied.join(" · ") })}
+        </p>
+      )}
+      <div className="mt-5 flex flex-wrap justify-center gap-2">
+        {exploreNoMatchSuggestions(input).map((kind) => (
+          <button
+            key={kind}
+            type="button"
+            onClick={() => onApply(kind)}
+            className="min-h-11 rounded-xl border border-emerald-700 px-4 text-sm font-semibold text-emerald-800 hover:bg-emerald-50 focus-visible:outline-2 focus-visible:outline-emerald-700 dark:border-emerald-500 dark:text-emerald-200 dark:hover:bg-emerald-950"
+          >
+            {t(`ui.noMatch.${kind}`)}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}

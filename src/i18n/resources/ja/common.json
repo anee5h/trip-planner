@@ -1038,6 +1038,18 @@
     "destinationsMatching": "該当する目的地：{{count}}件",
     "destinationsMatching_one": "該当する目的地：{{count}}件",
     "destinationsMatching_other": "該当する目的地：{{count}}件",
+    "noMatch": {
+      "applied": "適用中の条件：{{filters}}",
+      "filterSearch": "検索「{{query}}」",
+      "filterPlaces": "{{count}}か所の地域を選択",
+      "filterBudget": "予算の上限",
+      "filterInterests": "興味{{count}}件",
+      "clearSearch": "検索をクリア",
+      "clearPlaces": "日本全国から探す",
+      "removeBudget": "予算の上限を外す",
+      "clearInterests": "興味をクリア",
+      "resetAll": "条件をすべてリセット"
+    },
     "noDestinationsFound": "条件に一致する目的地が見つかりませんでした。",
     "noDestinationsFoundHint": "検索条件を変更するか、フィルターを解除してお試しください。",
     "loadingMap": "地図を読み込み中…",
