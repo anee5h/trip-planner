@@ -62,7 +62,7 @@ describe("AnalyticsConsentBanner", () => {
     expect(node.textContent).not.toContain("×");
 
     expect(node.textContent).toContain(
-      "We use optional Google Analytics 4 cookies to understand traffic and improve Meguruto (Google may receive page URLs, device info, and approximate location). You can accept, decline, or change this anytime.",
+      "With your permission, Google Analytics 4 uses cookies to measure traffic, and PostHog measures how people use Meguruto when enabled. You can change your choice anytime.",
     );
     expect(node.querySelector('a[href="/cookies"]')?.textContent).toBe(
       "Cookie Policy",
@@ -149,7 +149,7 @@ describe("AnalyticsConsentBanner", () => {
     const node = renderBanner(["/ja/"]);
 
     expect(node.textContent).toContain(
-      "Meguruto の利用状況の把握と改善のため、任意の Google アナリティクス 4 の Cookie を使用します（ページURL・端末情報・おおよその位置情報が Google に送信される場合があります）。許可・拒否・設定はいつでも変更できます。",
+      "許可すると、Google アナリティクス 4 が Cookie を使ってアクセス状況を計測し、PostHog が有効な場合は Meguruto の利用状況も計測します。設定はいつでも変更できます。",
     );
     expect(node.textContent).toContain("許可する");
     expect(node.textContent).toContain("許可しない");

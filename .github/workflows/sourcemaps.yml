@@ -48,6 +48,7 @@ jobs:
           VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
           VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
           VITE_ENABLE_LINE_LOGIN: "true"
+          VITE_POSTHOG_PROJECT_TOKEN: ${{ vars.VITE_POSTHOG_PROJECT_TOKEN }}
           VITE_EDITORIAL_REVIEW_MODE: ${{ vars.VITE_EDITORIAL_REVIEW_MODE }}
         run: npm run build
 

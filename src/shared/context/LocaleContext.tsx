@@ -1,5 +1,6 @@
 /* eslint-disable react-refresh/only-export-components */
 import { createContext, useContext, useEffect, useState } from "react";
+import { markPostHogLocaleReload } from "@/shared/services/analytics/PostHogAnalytics";
 import i18n, { writeLanguagePreference } from "@/i18n";
 
 export type AppLocale = "en" | "ja";
@@ -56,6 +57,7 @@ export function LocaleProvider({ children }: { children: React.ReactNode }) {
       // key and the router's internal idx) and only changes the URL, so the
       // language switch never adds a Back-stack entry and Back returns to
       // the actual previous route.
+      markPostHogLocaleReload(target);
       const search = `${target}${window.location.search}${window.location.hash}`;
       window.history.replaceState(window.history.state, "", search);
       window.location.reload();
