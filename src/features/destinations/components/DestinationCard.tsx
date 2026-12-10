@@ -20,7 +20,7 @@ import {
 import { Badge } from "@/shared/components/ui/badge";
 import {
   ProvenanceBadge,
-  provenanceTierFor,
+  provenanceTiersFor,
 } from "@/shared/components/ui/ProvenanceBadge";
 import { calculateTripEstimateForVisit } from "@/shared/services/budget/tripEstimateEngine";
 import { Button } from "@/shared/components/ui/button";
@@ -1024,32 +1024,26 @@ function DestinationCard({
                       </span>
                     </div>
                     {cardEstimate &&
-                      (() => {
-                        const partial =
-                          cardEstimate.scope.startsWith("partial");
-                        const tier = provenanceTierFor(
-                          cardEstimate.quality,
-                          partial,
-                        );
-                        if (!tier) return null;
-                        return (
-                          <ProvenanceBadge
-                            tier={tier}
-                            label={
-                              partial
-                                ? cardEstimate.scope === "partial_on_site"
-                                  ? t("ui.provenance.excludesTravel")
-                                  : undefined
-                                : undefined
-                            }
-                            explain={
-                              tier === "estimated"
-                                ? t("ui.provenance.estimatedExplain")
-                                : undefined
-                            }
-                          />
-                        );
-                      })()}
+                      provenanceTiersFor(
+                        cardEstimate.quality,
+                        cardEstimate.scope.startsWith("partial"),
+                      ).map((tier) => (
+                        <ProvenanceBadge
+                          key={tier}
+                          tier={tier}
+                          label={
+                            tier === "partial" &&
+                            cardEstimate.scope === "partial_on_site"
+                              ? t("ui.provenance.excludesTravel")
+                              : undefined
+                          }
+                          explain={
+                            tier === "estimated"
+                              ? t("ui.provenance.estimatedExplain")
+                              : undefined
+                          }
+                        />
+                      ))}
                   </div>
                   {(durationEst?.isBorderline || durationEst?.isImpossible) && (
                     <div

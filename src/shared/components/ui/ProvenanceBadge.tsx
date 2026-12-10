@@ -15,15 +15,18 @@ interface ProvenanceBadgeProps {
   explain?: string;
 }
 
-/** Maps the estimate engine's quality and completeness to a tier. */
-export function provenanceTierFor(
+/** Maps the estimate engine's quality and completeness to the tiers to show.
+ *  A partial total that is also an estimate shows both: leaving a figure out
+ *  does not make the rest verified. Missing quality shows no estimate tier. */
+export function provenanceTiersFor(
   quality: string | undefined,
   partial = false,
-): ProvenanceTier | undefined {
-  if (partial) return "partial";
-  if (quality === "verified") return "verified";
-  if (quality === "estimated" || quality === "rough") return "estimated";
-  return undefined;
+): ProvenanceTier[] {
+  const tiers: ProvenanceTier[] = [];
+  if (quality === "verified" && !partial) tiers.push("verified");
+  if (quality === "estimated" || quality === "rough") tiers.push("estimated");
+  if (partial) tiers.push("partial");
+  return tiers;
 }
 
 export function ProvenanceBadge({
@@ -71,7 +74,9 @@ export function ProvenanceBadge({
     );
   }
   return (
-    <span className="inline-flex shrink-0 flex-wrap items-baseline gap-x-1.5">
+    <span
+      className={`inline-flex flex-wrap items-baseline gap-x-1.5 ${open ? "w-full" : "shrink-0"}`}
+    >
       <button
         type="button"
         data-evidence-state="estimated"
@@ -87,7 +92,7 @@ export function ProvenanceBadge({
         {text}
       </button>
       {open && (
-        <span className="basis-full text-[11px] font-normal text-slate-600 dark:text-slate-300 sm:text-xs">
+        <span className="block w-full whitespace-normal text-[11px] font-normal text-slate-600 dark:text-slate-300 sm:text-xs">
           {explain}
         </span>
       )}

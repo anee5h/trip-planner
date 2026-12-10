@@ -4,7 +4,7 @@
 import { act } from "react";
 import { createRoot } from "react-dom/client";
 import { describe, expect, it, vi } from "vitest";
-import { ProvenanceBadge, provenanceTierFor } from "../ProvenanceBadge";
+import { ProvenanceBadge, provenanceTiersFor } from "../ProvenanceBadge";
 
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
 
@@ -19,16 +19,27 @@ function mount(node: React.ReactNode) {
   return host;
 }
 
-describe("provenanceTierFor", () => {
-  it("maps quality and completeness to a tier", () => {
-    expect(provenanceTierFor("verified")).toBe("verified");
-    expect(provenanceTierFor("estimated")).toBe("estimated");
-    expect(provenanceTierFor("rough")).toBe("estimated");
-    expect(provenanceTierFor("verified", true)).toBe("partial");
+describe("provenanceTiersFor", () => {
+  it("maps quality and completeness to the tiers to show", () => {
+    expect(provenanceTiersFor("verified")).toEqual(["verified"]);
+    expect(provenanceTiersFor("estimated")).toEqual(["estimated"]);
+    expect(provenanceTiersFor("rough")).toEqual(["estimated"]);
   });
 
-  it("returns no tier for a missing quality, never a default", () => {
-    expect(provenanceTierFor(undefined)).toBeUndefined();
+  it("keeps the estimate marker when the total is also partial", () => {
+    expect(provenanceTiersFor("rough", true)).toEqual(["estimated", "partial"]);
+    expect(provenanceTiersFor("estimated", true)).toEqual([
+      "estimated",
+      "partial",
+    ]);
+  });
+
+  it("never calls a partial total verified", () => {
+    expect(provenanceTiersFor("verified", true)).toEqual(["partial"]);
+  });
+
+  it("shows no tier for a missing quality, never a default", () => {
+    expect(provenanceTiersFor(undefined)).toEqual([]);
   });
 });
 
@@ -67,6 +78,17 @@ describe("ProvenanceBadge", () => {
     expect(onLink).not.toHaveBeenCalled();
     expect(button?.getAttribute("aria-expanded")).toBe("true");
     expect(host.textContent).toContain("Typical fares.");
+  });
+
+  it("lets an open explanation take the full row so it can wrap", () => {
+    const host = mount(
+      <ProvenanceBadge tier="estimated" explain="Typical fares." />,
+    );
+    const wrapper = host.firstElementChild as HTMLElement;
+    expect(wrapper.className).toContain("shrink-0");
+    act(() => host.querySelector("button")?.click());
+    expect(wrapper.className).toContain("w-full");
+    expect(wrapper.className).not.toContain("shrink-0");
   });
 
   it("is plain text when there is nothing to explain", () => {

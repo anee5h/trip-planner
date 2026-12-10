@@ -30,7 +30,7 @@ import {
 import { useTripStore } from "@/shared/hooks/useTripStore";
 import {
   ProvenanceBadge,
-  provenanceTierFor,
+  provenanceTiersFor,
 } from "@/shared/components/ui/ProvenanceBadge";
 import type { ScoredDestination } from "@/shared/services/recommendation/RecommendationTypes";
 import { getDayTripTravelDurationEvidence } from "@/shared/services/recommendation/TripDurationService";
@@ -655,33 +655,25 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
                     )}
                   </span>
                 </span>
-                {(() => {
-                  const partial =
-                    scoredDestination.estimatedCostTransportIncluded ===
-                      false ||
-                    scoredDestination.estimatedCostTransportScope ===
-                      "corridor_only";
-                  const tier = provenanceTierFor(
-                    scoredDestination.estimatedCostQuality,
-                    partial,
-                  );
-                  if (!tier) return null;
-                  return (
-                    <ProvenanceBadge
-                      tier={tier}
-                      label={
-                        partial
-                          ? t("ui.provenance.excludesTransport")
-                          : undefined
-                      }
-                      explain={
-                        tier === "estimated"
-                          ? t("ui.provenance.estimatedExplain")
-                          : undefined
-                      }
-                    />
-                  );
-                })()}
+                {provenanceTiersFor(
+                  scoredDestination.estimatedCostQuality,
+                  scoredDestination.estimatedCostTransportIncluded === false,
+                ).map((tier) => (
+                  <ProvenanceBadge
+                    key={tier}
+                    tier={tier}
+                    label={
+                      tier === "partial"
+                        ? t("ui.provenance.excludesTransport")
+                        : undefined
+                    }
+                    explain={
+                      tier === "estimated"
+                        ? t("ui.provenance.estimatedExplain")
+                        : undefined
+                    }
+                  />
+                ))}
                 {partySize === 2 &&
                   isValidPriceRange(scoredDestination.estimatedCostRange) && (
                     <span className="text-slate-500 dark:text-slate-300">

@@ -518,6 +518,7 @@
       "onSiteShort": "on-site only",
       "includesEstimatedOrigin": "Includes estimated round-trip travel from your origin.",
       "partialOriginUnavailable": "Partial estimate — origin travel cost unavailable.",
+      "tollsLabel": "Tolls",
       "tollsExcluded": "Car estimate — tolls excluded.",
       "tollsExcludedSummary": "Partial estimate — car costs exclude tolls.",
       "partialTotal": "Partial total",

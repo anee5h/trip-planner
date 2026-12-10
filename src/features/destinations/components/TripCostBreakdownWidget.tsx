@@ -337,9 +337,14 @@ export function TripCostBreakdownWidget({
     planCostBreakdown?.completeness === "partial"
       ? [
           ...(planCostBreakdown.originTransport.applicable &&
-          (!planCostBreakdown.originTransport.knownNumeric ||
-            planCostBreakdown.originTransport.tollsExcluded)
+          !planCostBreakdown.originTransport.knownNumeric
             ? [scopeLabel("origin_travel")]
+            : []),
+          // Driving costs are known; only the tolls are left out.
+          ...(planCostBreakdown.originTransport.applicable &&
+          planCostBreakdown.originTransport.knownNumeric &&
+          planCostBreakdown.originTransport.tollsExcluded
+            ? [t("planner.budgetEstimate.tollsLabel")]
             : []),
           ...(planCostBreakdown.localTransit.applicable &&
           !planCostBreakdown.localTransit.knownNumeric
