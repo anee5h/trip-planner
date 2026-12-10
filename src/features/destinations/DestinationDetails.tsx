@@ -1486,15 +1486,12 @@ export default function DestinationDetails() {
                 : mode === "my_car"
                   ? t("home.transportModes.my_car")
                   : undefined;
-  // Already there: price the visit without a journey instead of a fare.
+  // Already there: the estimate would still add local transport as if the
+  // traveller were getting there, so the hero shows no cost (At a glance and
+  // the sections below still show the visit budget).
   const heroEstimate =
-    homeStationCoords && glanceMode
-      ? modeEstimate(
-          glanceMode,
-          sameOriginAnchorDestination
-            ? { includeOriginTravel: false }
-            : undefined,
-        )
+    homeStationCoords && glanceMode && !sameOriginAnchorDestination
+      ? modeEstimate(glanceMode)
       : undefined;
   // Only a bounded total is a cost; a partial subtotal can leave out transport.
   const heroCostRange = heroEstimate?.total
