@@ -11,6 +11,7 @@ import { calculateTripEstimateForVisit } from "@/shared/services/budget/tripEsti
 import { Card, CardContent } from "@/shared/components/ui/card";
 import { Badge } from "@/shared/components/ui/badge";
 import { EvidenceStateBadge } from "@/shared/components/ui/EvidenceStateBadge";
+import { ProvenanceBadge } from "@/shared/components/ui/ProvenanceBadge";
 import { Button } from "@/shared/components/ui/button";
 import {
   JapaneseYen,
@@ -336,9 +337,14 @@ export function TripCostBreakdownWidget({
     planCostBreakdown?.completeness === "partial"
       ? [
           ...(planCostBreakdown.originTransport.applicable &&
-          (!planCostBreakdown.originTransport.knownNumeric ||
-            planCostBreakdown.originTransport.tollsExcluded)
+          !planCostBreakdown.originTransport.knownNumeric
             ? [scopeLabel("origin_travel")]
+            : []),
+          // Driving costs are known; only the tolls are left out.
+          ...(planCostBreakdown.originTransport.applicable &&
+          planCostBreakdown.originTransport.knownNumeric &&
+          planCostBreakdown.originTransport.tollsExcluded
+            ? [t("planner.budgetEstimate.tollsLabel")]
             : []),
           ...(planCostBreakdown.localTransit.applicable &&
           !planCostBreakdown.localTransit.knownNumeric
@@ -608,16 +614,25 @@ export function TripCostBreakdownWidget({
                 <JapaneseYen className="w-5 h-5 text-emerald-700 dark:text-emerald-300" />
                 {headerTitle}
               </h3>
-              {badgeState === "verified" && (
-                <Badge className="bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800 text-[10px] font-bold">
-                  {locale === "ja" ? "確認済み概算" : "Verified Fares"}
-                </Badge>
-              )}
-              {badgeState === "estimated" && (
-                <EvidenceStateBadge state="estimated" />
-              )}
-              {badgeState === "partial" && (
-                <EvidenceStateBadge state="partial" />
+              {badgeState && (
+                <ProvenanceBadge
+                  tier={badgeState}
+                  label={
+                    badgeState === "verified"
+                      ? locale === "ja"
+                        ? "確認済み概算"
+                        : "Verified Fares"
+                      : undefined
+                  }
+                  detail={
+                    badgeState === "partial" ? missingComponentsText : undefined
+                  }
+                  explain={
+                    badgeState === "estimated"
+                      ? t("ui.provenance.estimatedExplain")
+                      : undefined
+                  }
+                />
               )}
             </div>
             <p className="text-xs text-slate-500 dark:text-slate-300">

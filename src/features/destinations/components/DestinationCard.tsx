@@ -18,7 +18,10 @@ import {
   CardHeader,
 } from "@/shared/components/ui/card";
 import { Badge } from "@/shared/components/ui/badge";
-import { EvidenceStateBadge } from "@/shared/components/ui/EvidenceStateBadge";
+import {
+  ProvenanceBadge,
+  provenanceTiersFor,
+} from "@/shared/components/ui/ProvenanceBadge";
 import { calculateTripEstimateForVisit } from "@/shared/services/budget/tripEstimateEngine";
 import { Button } from "@/shared/components/ui/button";
 import {
@@ -1021,12 +1024,26 @@ function DestinationCard({
                       </span>
                     </div>
                     {cardEstimate &&
-                      cardEstimate.scope.startsWith("partial") && (
-                        <EvidenceStateBadge state="partial" />
-                      )}
-                    {cardEstimate && cardEstimate.quality !== "verified" && (
-                      <EvidenceStateBadge state="estimated" />
-                    )}
+                      provenanceTiersFor(
+                        cardEstimate.quality,
+                        cardEstimate.scope.startsWith("partial"),
+                      ).map((tier) => (
+                        <ProvenanceBadge
+                          key={tier}
+                          tier={tier}
+                          label={
+                            tier === "partial" &&
+                            cardEstimate.scope === "partial_on_site"
+                              ? t("ui.provenance.excludesTravel")
+                              : undefined
+                          }
+                          explain={
+                            tier === "estimated"
+                              ? t("ui.provenance.estimatedExplain")
+                              : undefined
+                          }
+                        />
+                      ))}
                   </div>
                   {(durationEst?.isBorderline || durationEst?.isImpossible) && (
                     <div

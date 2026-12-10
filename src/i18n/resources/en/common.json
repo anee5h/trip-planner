@@ -518,6 +518,7 @@
       "onSiteShort": "on-site only",
       "includesEstimatedOrigin": "Includes estimated round-trip travel from your origin.",
       "partialOriginUnavailable": "Partial estimate — origin travel cost unavailable.",
+      "tollsLabel": "Tolls",
       "tollsExcluded": "Car estimate — tolls excluded.",
       "tollsExcludedSummary": "Partial estimate — car costs exclude tolls.",
       "partialTotal": "Partial total",
@@ -900,7 +901,13 @@
     "toggleMenu": "Toggle menu",
     "mobileNav": "Mobile Navigation",
     "estimated": "est.",
+    "provenance": {
+      "estimatedExplain": "Based on typical fares and prices, not a quoted price.",
+      "excludesTravel": "Excludes travel",
+      "excludesTransport": "Excludes some transport"
+    },
     "evidenceStates": {
+      "verified": "Verified",
       "partial": "Partial",
       "estimated": "Estimated",
       "unverified": "Not verified",
