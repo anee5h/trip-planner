@@ -59,6 +59,7 @@ const WEIGHTS = {
   "kai-440-home-quick-start": 10, // canonical intent presets and weekend date
   "kai-440-home-results": 5, // origin-aware heading and lead card
   "kai-442-explore-split": 10, // split view, hover-pin link, mobile Map pill
+  "kai-467-explore-no-match": 5, // empty Explore results and fixes
   "kai-138-compact-mobile-homepage": 20, // compact Home geometry and nav clearance
   "kai-431-badge-dialog": 20, // badge details dialog keyboard flow
   "card-rail-alignment": 4, // equal-height rail contract (Home top matches + hubs)
@@ -122,6 +123,7 @@ const BINS = {
     "kai-440-home-quick-start",
     "kai-440-home-results",
     "kai-442-explore-split",
+    "kai-467-explore-no-match",
     "kai-138-compact-mobile-homepage",
     "kai-431-badge-dialog",
     "card-rail-alignment",
