@@ -17,14 +17,11 @@ declare module "i18next" {
   }
 }
 
-/** Language preference key — written by the locale switcher so the
- *  navigator-based redirect (main.tsx) never fights an explicit choice. */
+/** Language preference key written by the locale switcher. */
 export const LANGUAGE_PREF_KEY = "meguruto-lang";
 const LANGUAGE_PREF_COOKIE = `${LANGUAGE_PREF_KEY}=`;
 
-/** Cookie fallback for browsers where localStorage throws (private mode) —
- *  without it, switching to English while a ja navigator is active would be
- *  bounced back to /ja on the next load. */
+/** Cookie fallback for browsers where localStorage throws (private mode). */
 function readLanguagePreferenceCookie(): "en" | "ja" | null {
   try {
     const match = document.cookie
@@ -63,24 +60,13 @@ export function writeLanguagePreference(locale: "en" | "ja"): void {
   }
 }
 
-/** Initial language: the URL locale prefix wins (share URLs are the source
- *  of truth for crawlers), then an explicit preference, then the browser. */
+/** The URL locale is the source of truth for page copy and shared previews. */
 export function resolveInitialLanguage(): string {
-  if (
-    typeof window !== "undefined" &&
-    window.location.pathname.startsWith("/ja")
-  ) {
-    return "ja";
-  }
-  const pref = readLanguagePreference();
-  if (pref) return pref;
-  if (
-    typeof navigator !== "undefined" &&
-    navigator.language.toLowerCase().startsWith("ja")
-  ) {
-    return "ja";
-  }
-  return "en";
+  return typeof window !== "undefined" &&
+    (window.location.pathname === "/ja" ||
+      window.location.pathname.startsWith("/ja/"))
+    ? "ja"
+    : "en";
 }
 
 void i18n.use(initReactI18next).init({

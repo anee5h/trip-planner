@@ -38,6 +38,13 @@
     "toggleMenu": "メニューを開閉",
     "mobileNav": "モバイルナビゲーション"
   },
+  "localeBanner": {
+    "label": "日本語版のご案内",
+    "question": "日本語で表示しますか？",
+    "available": "このページの日本語版があります",
+    "switch": "日本語で見る",
+    "dismiss": "日本語版の案内を閉じる"
+  },
   "legal": {
     "about": "Megurutoについて",
     "contact": "お問い合わせ",
