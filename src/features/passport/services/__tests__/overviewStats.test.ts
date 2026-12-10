@@ -91,5 +91,7 @@ describe("formatVisitDate", () => {
 
   it("returns nothing for a value it cannot read", () => {
     expect(formatVisitDate("last summer", "en")).toBeUndefined();
+    expect(formatVisitDate("2026-13", "en")).toBeUndefined();
+    expect(formatVisitDate("2026-02-30", "en")).toBeUndefined();
   });
 });

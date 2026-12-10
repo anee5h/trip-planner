@@ -77,7 +77,14 @@ export function formatVisitDate(
     day ? Number(day) : 1,
     12,
   );
-  if (Number.isNaN(date.getTime())) return undefined;
+  // Reject values that roll over (2026-13, 2026-02-30) instead of inventing a day.
+  if (
+    Number.isNaN(date.getTime()) ||
+    date.getFullYear() !== Number(year) ||
+    (month && date.getMonth() !== Number(month) - 1) ||
+    (day && date.getDate() !== Number(day))
+  )
+    return undefined;
   return new Intl.DateTimeFormat(locale === "ja" ? "ja-JP" : "en-US", {
     year: "numeric",
     ...(month ? { month: "short" as const } : {}),
