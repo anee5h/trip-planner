@@ -295,13 +295,16 @@ export function HomePlannerStateProvider({
       setDraftState(next);
       setAppliedState(next);
       setHasUserApplied(true);
-      onTransportPreferencesPersist?.(
-        resolveTransportSelection(
-          next.publicTransport,
-          next.carMode,
-          next.publicModes,
-        ),
-      );
+      // Only presets that choose transport may overwrite the saved preference.
+      if (intent === "train" || intent === "drive") {
+        onTransportPreferencesPersist?.(
+          resolveTransportSelection(
+            next.publicTransport,
+            next.carMode,
+            next.publicModes,
+          ),
+        );
+      }
     },
     [appliedState.partySize, onTransportPreferencesPersist],
   );

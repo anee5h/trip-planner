@@ -1,7 +1,7 @@
 /** @vitest-environment jsdom */
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import type { User } from "@supabase/supabase-js";
 import {
   HomePlannerStateProvider,
@@ -110,6 +110,29 @@ describe("HomePlannerStateProvider", () => {
     act(() => getState().setPartySize(6));
     act(() => getState().applyQuickStart("train"));
     expect(getState().appliedState.partySize).toBe(2);
+  });
+
+  it("saves transport preferences only for transport quick starts", () => {
+    const persist = vi.fn();
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    let current!: ReturnType<typeof useHomePlannerState>;
+    act(() => {
+      root?.render(
+        <HomePlannerStateProvider
+          user={null}
+          onTransportPreferencesPersist={persist}
+        >
+          <Harness onState={(value) => (current = value)} />
+        </HomePlannerStateProvider>,
+      );
+    });
+    act(() => current.applyQuickStart("budget"));
+    act(() => current.applyQuickStart("weekend"));
+    expect(persist).not.toHaveBeenCalled();
+    act(() => current.applyQuickStart("drive"));
+    expect(persist).toHaveBeenCalledTimes(1);
   });
 
   it("keeps the applied party size through a quick start", () => {
