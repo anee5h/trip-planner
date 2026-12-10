@@ -52,7 +52,7 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
   const lead = topMatches[0] as ScoredDestination | undefined;
   const leadRange = lead?.estimatedCostRange;
   const leadRangeLabel =
-    leadRange && isValidPriceRange(leadRange)
+    leadRange && isValidPriceRange(leadRange) && leadRange[0] < leadRange[1]
       ? formatTravellerEstimateRange(
           leadRange,
           lead.estimatedCostQuality,

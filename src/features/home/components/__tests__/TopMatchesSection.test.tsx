@@ -60,12 +60,15 @@ describe("TopMatchesSection range explanation", () => {
     );
   });
 
-  it.each([[[9000, 3000]], [[-1, 5000]], [[NaN, 5000]], [[3000]]])(
-    "shows no explanation for the invalid lead range %j",
-    (range) => {
-      expect(renderWithLeadRange(range)).not.toContain("home.rangeExplanation");
-    },
-  );
+  it.each([
+    [[9000, 3000]],
+    [[-1, 5000]],
+    [[NaN, 5000]],
+    [[3000]],
+    [[5000, 5000]],
+  ])("shows no explanation for the invalid lead range %j", (range) => {
+    expect(renderWithLeadRange(range)).not.toContain("home.rangeExplanation");
+  });
 
   it("names transport only when the lead range includes it", () => {
     const withTransport = renderWithLeadRange([3000, 9000], {

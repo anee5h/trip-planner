@@ -32,7 +32,10 @@ import { EvidenceStateBadge } from "@/shared/components/ui/EvidenceStateBadge";
 import type { ScoredDestination } from "@/shared/services/recommendation/RecommendationTypes";
 import { getDayTripTravelDurationEvidence } from "@/shared/services/recommendation/TripDurationService";
 import { getValidModes } from "@/shared/services/recommendation/RecommendationScorer";
-import { formatTravellerEstimateRange } from "@/shared/services/budget/BudgetService";
+import {
+  formatTravellerEstimateRange,
+  isValidPriceRange,
+} from "@/shared/services/budget/BudgetService";
 import { estimateQualityLabel } from "@/shared/services/budget/tripEstimateEngine";
 import type { TravelConditionEvaluation } from "@/shared/services/recommendation/TravelConditions";
 import {
@@ -637,11 +640,12 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
                   scoredDestination.estimatedCostQuality !== "verified" && (
                     <EvidenceStateBadge state="estimated" />
                   )}
-                {partySize === 2 && (
-                  <span className="text-slate-500 dark:text-slate-300">
-                    {t("home.costForTwo")}
-                  </span>
-                )}
+                {partySize === 2 &&
+                  isValidPriceRange(scoredDestination.estimatedCostRange) && (
+                    <span className="text-slate-500 dark:text-slate-300">
+                      {t("home.costForTwo")}
+                    </span>
+                  )}
               </>
             )}
           </div>

@@ -225,6 +225,37 @@ describe("HomeMatchCard — Tokyo 23 Wards group card", () => {
     host.remove();
   });
 
+  it.each([
+    [[3000, 9000], true],
+    [[9000, 3000], false],
+    [[-1, 5000], false],
+  ])(
+    "shows the for-two label for range %j only when it is valid (%s)",
+    async (range, shown) => {
+      const host = document.createElement("div");
+      document.body.appendChild(host);
+      const root = createRoot(host);
+      await act(async () => {
+        root.render(
+          <MemoryRouter>
+            <HomeMatchCard
+              destination={
+                { ...seikoMuseum, estimatedCostRange: range } as Destination
+              }
+              rank={1}
+              publicModes={[]}
+              partySize={2}
+              duration="fullDay"
+            />
+          </MemoryRouter>,
+        );
+      });
+      expect(host.textContent?.includes("home.costForTwo")).toBe(shown);
+      act(() => root.unmount());
+      host.remove();
+    },
+  );
+
   it("preserves exact planner transport and trip context in route state", async () => {
     (globalThis as any).__useRealRouterLink = true;
     let navigatedState: unknown;
