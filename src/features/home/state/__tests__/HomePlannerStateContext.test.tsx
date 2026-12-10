@@ -1,7 +1,7 @@
 /** @vitest-environment jsdom */
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import type { User } from "@supabase/supabase-js";
 import {
   HomePlannerStateProvider,
@@ -75,6 +75,87 @@ function renderStateWithUser(initialUser: User) {
 }
 
 describe("HomePlannerStateProvider", () => {
+  it("applies quick starts to both draft and canonical applied state", () => {
+    const getState = renderState();
+    act(() => getState().applyQuickStart("budget"));
+    expect(getState().appliedState.customBudgetCap).toBe(10_000);
+    expect(getState().draftState).toEqual(getState().appliedState);
+    expect(getState().hasUserApplied).toBe(true);
+
+    act(() => getState().applyQuickStart("drive"));
+    expect(getState().appliedState.vibe).toBe("nature");
+    expect(getState().appliedState.carMode).toBe("rental");
+    expect(getState().appliedState.publicTransport).toBe(false);
+
+    act(() => getState().applyQuickStart("train"));
+    expect(getState().appliedState.tripDuration).toBe("halfDay");
+    expect(getState().appliedState.carMode).toBe("none");
+    expect(getState().appliedState.publicTransport).toBe(true);
+    // Filters a preset does not name are kept.
+    expect(getState().appliedState.vibe).toBe("nature");
+    expect(getState().appliedState.customBudgetCap).toBe(10_000);
+
+    act(() => getState().applyQuickStart("weekend"));
+    expect(getState().appliedState.tripDuration).toBe("2d1n");
+    expect(getState().appliedState.carMode).toBe("none");
+    expect(getState().appliedState.publicTransport).toBe(true);
+
+    act(() => getState().applyQuickStart("budget"));
+    expect(getState().appliedState.tripDuration).toBe("2d1n");
+    expect(getState().appliedState.customBudgetCap).toBe(10_000);
+  });
+
+  it("keeps a car-only choice through the budget and weekend quick starts", () => {
+    const getState = renderState();
+    act(() => getState().applyQuickStart("drive"));
+    act(() => getState().applyQuickStart("budget"));
+    expect(getState().appliedState.carMode).toBe("rental");
+    expect(getState().appliedState.publicTransport).toBe(false);
+    act(() => getState().applyQuickStart("weekend"));
+    expect(getState().appliedState.carMode).toBe("rental");
+    expect(getState().appliedState.publicTransport).toBe(false);
+  });
+
+  it("does not apply unsubmitted Refine changes with a quick start", () => {
+    const getState = renderState();
+    act(() => getState().setPartySize(6));
+    act(() => getState().applyQuickStart("train"));
+    expect(getState().appliedState.partySize).toBe(2);
+    expect(getState().draftState.partySize).toBe(6);
+  });
+
+  it("saves transport preferences only for transport quick starts", () => {
+    const persist = vi.fn();
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    let current!: ReturnType<typeof useHomePlannerState>;
+    act(() => {
+      root?.render(
+        <HomePlannerStateProvider
+          user={null}
+          onTransportPreferencesPersist={persist}
+        >
+          <Harness onState={(value) => (current = value)} />
+        </HomePlannerStateProvider>,
+      );
+    });
+    act(() => current.applyQuickStart("budget"));
+    act(() => current.applyQuickStart("weekend"));
+    expect(persist).not.toHaveBeenCalled();
+    act(() => current.applyQuickStart("drive"));
+    expect(persist).toHaveBeenCalledTimes(1);
+  });
+
+  it("keeps the applied party size through a quick start", () => {
+    const getState = renderState();
+    act(() => getState().setPartySize(4));
+    act(() => getState().applyPlannerState());
+    act(() => getState().applyQuickStart("train"));
+    expect(getState().appliedState.partySize).toBe(4);
+    expect(getState().draftState.partySize).toBe(4);
+  });
+
   it("resets refinements without changing the chosen duration", () => {
     const getState = renderState();
     act(() => {

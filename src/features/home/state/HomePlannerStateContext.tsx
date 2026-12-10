@@ -101,6 +101,7 @@ export interface HomePlannerStateValue {
   isDirty: boolean;
   applyPlannerState: () => void;
   resetRefinements: () => void;
+  applyQuickStart: (intent: "train" | "weekend" | "drive" | "budget") => void;
 }
 
 const HomePlannerStateContext = createContext<HomePlannerStateValue | null>(
@@ -266,6 +267,48 @@ export function HomePlannerStateProvider({
     }));
   }, []);
 
+  const applyQuickStart = useCallback(
+    (intent: "train" | "weekend" | "drive" | "budget") => {
+      // A preset overrides only the fields it names; everything else the user
+      // has applied (party size, transport, duration, filters) is kept.
+      const presetFields: Partial<PlannerControlsState> = {
+        ...(intent === "train"
+          ? {
+              tripDuration: "halfDay" as const,
+              publicTransport: true,
+              publicModes: [...DEFAULT_PUBLIC_MODES],
+              carMode: "none" as const,
+            }
+          : {}),
+        ...(intent === "weekend" ? { tripDuration: "2d1n" as const } : {}),
+        ...(intent === "drive"
+          ? {
+              vibe: "nature",
+              publicTransport: false,
+              carMode: "rental" as const,
+            }
+          : {}),
+        ...(intent === "budget" ? { customBudgetCap: 10_000 } : {}),
+      };
+      const next: PlannerControlsState = { ...appliedState, ...presetFields };
+      // Unsubmitted Refine edits survive; only the preset's fields are written.
+      setDraftState((previous) => ({ ...previous, ...presetFields }));
+      setAppliedState(next);
+      setHasUserApplied(true);
+      // Only presets that choose transport may overwrite the saved preference.
+      if (intent === "train" || intent === "drive") {
+        onTransportPreferencesPersist?.(
+          resolveTransportSelection(
+            next.publicTransport,
+            next.carMode,
+            next.publicModes,
+          ),
+        );
+      }
+    },
+    [appliedState, onTransportPreferencesPersist],
+  );
+
   const setVibe = useCallback((vibe: string) => {
     setDraftState((previous) => ({ ...previous, vibe }));
   }, []);
@@ -312,6 +355,7 @@ export function HomePlannerStateProvider({
       isDirty,
       applyPlannerState,
       resetRefinements,
+      applyQuickStart,
     }),
     [
       draftState,
@@ -327,6 +371,7 @@ export function HomePlannerStateProvider({
       isDirty,
       applyPlannerState,
       resetRefinements,
+      applyQuickStart,
     ],
   );
 

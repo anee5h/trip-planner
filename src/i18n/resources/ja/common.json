@@ -580,6 +580,13 @@
       "showTrips": "旅を表示",
       "close": "条件設定を閉じる"
     },
+    "quickStart": {
+      "label": "すぐに探す",
+      "train": "電車で半日旅",
+      "weekend": "週末の小旅行",
+      "drive": "車で景色を楽しむ",
+      "budget": "1万円以内"
+    },
     "durationBadge": "宿泊旅行",
     "change": "変更",
     "editFilters": "条件を編集",
