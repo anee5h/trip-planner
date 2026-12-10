@@ -25,3 +25,12 @@ test("Search all of Japan also clears a selected collection", async ({
   await box.getByRole("button", { name: "Search all of Japan" }).click();
   await expect(page).not.toHaveURL(/collection=/);
 });
+
+test("a car-only transport choice is named as another filter", async ({
+  page,
+}) => {
+  await page.goto("/destinations?car=rental&q=kai467-no-result-sentinel");
+  const box = page.getByTestId("explore-no-match");
+  await expect(box).toBeVisible();
+  await expect(box).toContainText("1 other filter");
+});

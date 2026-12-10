@@ -1585,6 +1585,7 @@ export default function Destinations() {
               walkingIntensity !==
                 DEFAULT_DESTINATION_EXPLORER_STATE.walkingIntensity,
               suitabilities.length > 0,
+              hasRestrictedTransportSelection(carMode, publicModes),
             ].filter(Boolean).length
           }
           onApply={applyNoMatchFix}
