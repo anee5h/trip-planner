@@ -194,6 +194,10 @@ function HomeSurface() {
     actionIdRef.current += 1;
     setPendingAction({ id: actionIdRef.current, type });
   }, []);
+  const closeRefine = useCallback(() => {
+    setRefineOpen(false);
+    refineButtonRef.current?.focus();
+  }, []);
   const onActionConsumed = useCallback((id: number) => {
     setPendingAction((current) => (current?.id === id ? null : current));
   }, []);
@@ -220,8 +224,7 @@ function HomeSurface() {
         )
           return;
         event.preventDefault();
-        setRefineOpen(false);
-        refineButtonRef.current?.focus();
+        closeRefine();
       }
       if (event.key !== "Tab" || !panel) return;
       const focusable = Array.from(
@@ -242,7 +245,7 @@ function HomeSurface() {
     };
     document.addEventListener("keydown", onKeyDown);
     return () => document.removeEventListener("keydown", onKeyDown);
-  }, [refineOpen]);
+  }, [refineOpen, closeRefine]);
 
   const currentSituation = useMemo(() => {
     if (!weatherContext || !currentTab) return null;
@@ -467,7 +470,7 @@ function HomeSurface() {
                 <button
                   type="button"
                   aria-label={t("home.refine.close")}
-                  onClick={() => setRefineOpen(false)}
+                  onClick={closeRefine}
                   className="fixed inset-0 z-40 bg-slate-950/40 lg:bg-transparent"
                 />
                 <div
@@ -495,10 +498,7 @@ function HomeSurface() {
                       <button
                         type="button"
                         aria-label={t("home.refine.close")}
-                        onClick={() => {
-                          setRefineOpen(false);
-                          refineButtonRef.current?.focus();
-                        }}
+                        onClick={closeRefine}
                         className="flex size-11 items-center justify-center rounded-lg"
                       >
                         <X aria-hidden="true" className="size-5" />
@@ -529,11 +529,11 @@ function HomeSurface() {
                     onApplyMatches={() => {
                       applyPlannerState();
                       requestAction("find");
-                      setRefineOpen(false);
+                      closeRefine();
                     }}
                     onSurpriseMe={() => {
                       requestAction("surprise");
-                      setRefineOpen(false);
+                      closeRefine();
                     }}
                   />
                 </div>

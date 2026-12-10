@@ -122,6 +122,26 @@ test.describe("KAI-420 homepage preference cleanup", () => {
     await expect(refine).toHaveCount(0);
   });
 
+  test("keeps focus on the page after closing Refine by any path", async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 1280, height: 820 });
+    await page.goto("/");
+    const opener = page.getByRole("button", { name: /Refine ·/ });
+    const dialog = page.getByRole("dialog", { name: /Refine ·/ });
+    await opener.click();
+    await dialog
+      .getByRole("button", { name: /Show trips|Show \d+ matching/ })
+      .click();
+    await expect(dialog).toHaveCount(0);
+    // Show trips hands focus to the results, never to <body>.
+    await expect(page.locator("#recommendations")).toBeFocused();
+    await opener.click();
+    await page.mouse.click(5, 400); // backdrop
+    await expect(dialog).toHaveCount(0);
+    await expect(opener).toBeFocused();
+  });
+
   test("keeps Refine open for composing, consumed, and child Select Escape", async ({
     page,
   }) => {
