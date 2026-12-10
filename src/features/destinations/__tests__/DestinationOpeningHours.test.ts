@@ -53,6 +53,12 @@ describe("hoursTextsAgree (KAI-464)", () => {
     expect(hoursTextsAgree("10:00〜17:00", "10:00 - 16:30")).toBe(false);
   });
 
+  it("reads 9:00 as 09:00 and Japanese hour notation", () => {
+    expect(hoursTextsAgree("9:00〜17:00", "09:00 - 17:00")).toBe(true);
+    expect(hoursTextsAgree("午前9時〜午後5時", "09:00 - 17:00")).toBe(true);
+    expect(hoursTextsAgree("午前9時〜午後6時", "09:00 - 17:00")).toBe(false);
+  });
+
   it("does not block when the base hours have no clock times", () => {
     expect(hoursTextsAgree("散策自由", "Open access")).toBe(true);
     expect(hoursTextsAgree("10:00〜17:00", undefined)).toBe(true);

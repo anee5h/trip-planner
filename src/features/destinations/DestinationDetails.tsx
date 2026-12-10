@@ -1647,8 +1647,13 @@ export default function DestinationDetails() {
     if (!component) return undefined;
     if (component.evidence.state === "verified_free")
       return { label: t("destination.heroFacts.free"), estimated: false };
+    // Reviewed ticket prices may be a range (adult/child, channels), so a
+    // price-options-backed amount counts as verified as well.
+    const verified =
+      component.evidence.state === "verified_paid" ||
+      component.evidence.admissionPriceOptionsBacked === true;
     if (
-      component.evidence.state !== "verified_paid" ||
+      !verified ||
       component.cost.kind !== "bounded" ||
       component.cost.max <= 0
     )
