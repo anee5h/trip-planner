@@ -102,9 +102,8 @@ export const BucketListRail: React.FC<BucketListRailProps> = ({
         {/* Section Header */}
         <div className="flex items-start justify-between mb-4 sm:mb-6 gap-3">
           <div className="min-w-0">
-            <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-slate-900 dark:text-white leading-tight tracking-tight flex items-center gap-2">
-              <Bookmark className="w-5 h-5 sm:w-6 sm:h-6 text-emerald-500 fill-emerald-500/20 shrink-0" />
-              <span>{t("home.bucketList")}</span>
+            <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-slate-900 dark:text-white leading-tight tracking-tight">
+              {t("home.bucketList")}
             </h2>
             <p className="text-[13px] sm:text-sm text-slate-500 dark:text-slate-300 mt-1 leading-relaxed">
               {t("home.bucketDescription")}

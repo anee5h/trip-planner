@@ -33,7 +33,7 @@ export function OriginLocationDisplay({
     // backdrop-blur-md; content never blurs (it scrolls with the page).
     <GlassSurface
       variant="content"
-      className="grid w-full min-w-0 grid-cols-[minmax(0,1fr)_auto] items-center gap-1.5 rounded-xl border px-2.5 py-0.5 sm:w-fit sm:max-w-full"
+      className="grid w-full min-h-10 min-w-0 grid-cols-[minmax(0,1fr)_auto] items-center gap-1.5 rounded-xl border !border-slate-200 !bg-white !shadow-none px-2.5 py-0.5 dark:!border-slate-800 dark:!bg-slate-900 sm:w-fit sm:max-w-full"
     >
       <div className="flex min-w-0 items-center gap-2">
         <MapPin className="size-4 shrink-0 text-emerald-500" />

@@ -79,7 +79,7 @@ export function formatCompactDateRange(
 }
 
 const HOME_WEATHER_TABS_CLASS =
-  "grid w-full grid-cols-[minmax(0,1fr)_minmax(0,1fr)_60px] items-center gap-1 sm:w-[450px] sm:max-w-full sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(105px,125px)] sm:gap-1.5";
+  "grid w-full grid-cols-[minmax(0,1fr)_minmax(0,1fr)_60px] items-center gap-1.5 sm:w-[450px] sm:max-w-full sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(105px,125px)] sm:gap-1.5";
 
 function isStandaloneDisplayMode(): boolean {
   if (typeof window === "undefined") return false;
@@ -313,20 +313,19 @@ function HomeSurface() {
               }
               setActiveTabId(tab.id);
             }}
-            className={`inline-flex h-9 min-w-0 w-full items-center justify-center overflow-hidden whitespace-nowrap rounded-full px-1 py-1 text-[10px] font-bold transition-all focus:outline-none sm:px-1.5 sm:text-[11px] ${
+            className={`flex min-h-11 min-w-0 w-full flex-col items-center justify-center overflow-hidden whitespace-nowrap rounded-xl border px-2 py-1 text-xs font-semibold leading-tight transition-colors focus-visible:outline-2 focus-visible:outline-emerald-700 ${
               activeTabId === tab.id
-                ? "bg-emerald-700 text-white shadow-sm"
-                : "border border-slate-200 bg-white text-slate-600 hover:bg-slate-100 dark:border-slate-800 dark:!bg-slate-900 dark:!text-slate-100 dark:hover:!bg-slate-800"
+                ? "border-emerald-700 bg-emerald-50 text-emerald-900 dark:border-emerald-500 dark:bg-emerald-950 dark:text-emerald-100"
+                : "border-slate-200 bg-white text-slate-700 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800"
             }`}
           >
-            {t(`home.dateTabs.${tab.id}`, { defaultValue: tab.label })}
+            <span>
+              {t(`home.dateTabs.${tab.id}`, { defaultValue: tab.label })}
+            </span>
             {activeTabId === tab.id && currentSituation && (
-              <>
-                <span className="mx-0.5">·</span>
-                <span className="hidden sm:inline">
-                  {weatherLabel} {currentSituation.temp}°
-                </span>
-              </>
+              <span className="max-w-full truncate text-[11px] font-medium text-emerald-800 dark:text-emerald-200">
+                {weatherLabel} {currentSituation.temp}°
+              </span>
             )}
           </button>
         ))}
