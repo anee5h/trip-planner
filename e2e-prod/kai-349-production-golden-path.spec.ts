@@ -25,34 +25,12 @@ async function gotoAndCheck(
   }
 }
 
-function isMobile(page: Page) {
-  return (page.viewportSize()?.width ?? 1024) < 768;
-}
-
-async function selectOvernight(page: Page) {
-  if (isMobile(page)) {
-    const planner = page.getByTestId("home-planner");
-    await planner.getByRole("button", { name: "Duration" }).click();
-    await page
-      .getByRole("dialog")
-      .getByRole("button", { name: "2 days / 1 night" })
-      .click();
-    return;
-  }
-
-  await page.getByRole("combobox", { name: "Duration" }).click();
-  await page.getByRole("option", { name: "2 days / 1 night" }).click();
-}
-
 async function chooseFirstRecommendation(
   page: Page,
   checkChallenge: () => Promise<void>,
 ) {
   await page
-    .getByRole("button", {
-      name: /Find matches|View matches|おすすめを見る|旅先を探す/,
-    })
-    .first()
+    .getByRole("button", { name: "Weekend getaway", exact: true })
     .click();
 
   const recommendations = page.getByRole("region", {
@@ -257,7 +235,6 @@ test("production guest path stays available in English and Japanese", async ({
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.getByTestId("home-headline")).toBeVisible();
   await expect(page.locator("[data-home-planner-ready]")).toBeVisible();
-  await selectOvernight(page);
   await chooseFirstRecommendation(page, checkChallenge);
   await expect(page.getByRole("heading", { level: 1 }).first()).toBeVisible();
   await expect(page.getByTestId("trip-cost-breakdown")).toBeVisible();
