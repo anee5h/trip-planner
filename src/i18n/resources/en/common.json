@@ -797,6 +797,18 @@
     },
     "overnightMatches": "Overnight getaways",
     "overnightYourMatches": "Your best overnight getaways",
+    "noMatch": {
+      "title": "No {{duration}} trips match",
+      "titleFrom": "No {{duration}} trips from {{origin}} match",
+      "customBudget": "Your {{amount}} total budget for {{count}} travellers may be too low.",
+      "budgetTier": "The {{tier}} budget for {{count}} travellers may be too low.",
+      "carOnly": "Car-only travel limits what you can reach.",
+      "other": "Try changing the filters.",
+      "raiseCustomBudget": "Raise budget to {{amount}}",
+      "raiseBudgetTier": "Try {{tier}}",
+      "tryDuration": "Try {{duration}}",
+      "allowPublicTransport": "Allow trains and buses"
+    },
     "overnightNoResultsTitle": "No overnight destinations found",
     "overnightNoResultsBody": "No destination met the overnight travel, content, weather and budget constraints. Try widening your budget or transport, or choose a day duration.",
     "day1Label": "Day 1",

@@ -13,6 +13,8 @@ import {
   formatTravellerEstimateRange,
   isValidPriceRange,
 } from "@/shared/services/budget/BudgetService";
+import { NoTripsMatch } from "./NoTripsMatch";
+import type { PlannerControlsState } from "@/shared/types/homePlannerState";
 import { useLocale } from "@/shared/context/LocaleContext";
 
 interface TopMatchesSectionProps {
@@ -24,6 +26,8 @@ interface TopMatchesSectionProps {
   travelDate?: string;
   /** Date to serialize into the View-all link. */
   viewAllDate?: string;
+  /** Applies one planner change from an empty-results suggestion. */
+  onApplyChange: (change: Partial<PlannerControlsState>) => void;
 }
 
 export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
@@ -33,6 +37,7 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
   appliedState,
   travelDate,
   viewAllDate,
+  onApplyChange,
 }) => {
   const { t } = useTranslation();
   const { locale } = useLocale();
@@ -112,15 +117,12 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
         </div>
 
         {/* Top matches horizontal scroll rail */}
-        {isEmpty && isOvernight ? (
-          <div className="flex flex-col items-center justify-center py-10 px-4 text-center">
-            <h3 className="text-lg font-extrabold text-slate-700 dark:text-slate-300 mb-2">
-              {t("home.overnightNoResultsTitle")}
-            </h3>
-            <p className="text-sm text-slate-500 dark:text-slate-300 max-w-md">
-              {t("home.overnightNoResultsBody")}
-            </p>
-          </div>
+        {isEmpty ? (
+          <NoTripsMatch
+            applied={appliedState}
+            originLabel={originLabel}
+            onApply={onApplyChange}
+          />
         ) : (
           <div
             role="region"

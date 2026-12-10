@@ -102,6 +102,8 @@ export interface HomePlannerStateValue {
   applyPlannerState: () => void;
   resetRefinements: () => void;
   applyQuickStart: (intent: "train" | "weekend" | "drive" | "budget") => void;
+  /** One change from an empty-results suggestion; everything else is kept. */
+  applyPlannerChange: (fields: Partial<PlannerControlsState>) => void;
 }
 
 const HomePlannerStateContext = createContext<HomePlannerStateValue | null>(
@@ -309,6 +311,29 @@ export function HomePlannerStateProvider({
     [appliedState, onTransportPreferencesPersist],
   );
 
+  const applyPlannerChange = useCallback(
+    (fields: Partial<PlannerControlsState>) => {
+      const next: PlannerControlsState = { ...appliedState, ...fields };
+      setDraftState((previous) => ({ ...previous, ...fields }));
+      setAppliedState(next);
+      setHasUserApplied(true);
+      if (
+        fields.publicTransport !== undefined ||
+        fields.carMode !== undefined ||
+        fields.publicModes !== undefined
+      ) {
+        onTransportPreferencesPersist?.(
+          resolveTransportSelection(
+            next.publicTransport,
+            next.carMode,
+            next.publicModes,
+          ),
+        );
+      }
+    },
+    [appliedState, onTransportPreferencesPersist],
+  );
+
   const setVibe = useCallback((vibe: string) => {
     setDraftState((previous) => ({ ...previous, vibe }));
   }, []);
@@ -356,6 +381,7 @@ export function HomePlannerStateProvider({
       applyPlannerState,
       resetRefinements,
       applyQuickStart,
+      applyPlannerChange,
     }),
     [
       draftState,
@@ -372,6 +398,7 @@ export function HomePlannerStateProvider({
       applyPlannerState,
       resetRefinements,
       applyQuickStart,
+      applyPlannerChange,
     ],
   );
 
