@@ -291,7 +291,14 @@ describe("Home Integration Tests", () => {
       (button) => button.textContent?.startsWith("Today"),
     );
     expect(today?.textContent).toContain("28°");
-    expect(today?.textContent).toContain("Sunny 28°");
+    // The condition is an icon (the word stays for screen readers).
+    expect(today?.querySelector("svg")).not.toBeNull();
+    expect(today?.querySelector(".sr-only")?.textContent).toBe("Sunny");
+    // Tomorrow shows its forecast without being selected.
+    const tomorrow = Array.from(container.querySelectorAll("button")).find(
+      (button) => button.textContent?.startsWith("Tomorrow"),
+    );
+    expect(tomorrow?.textContent).toMatch(/\d+°/);
 
     expect(container.textContent).not.toContain("home.subtitle");
 

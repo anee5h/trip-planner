@@ -54,10 +54,7 @@ function LightDateTrigger({
   return (
     <div
       data-home-date-control="true"
-      className={cn(
-        "relative inline-block text-left w-full sm:w-auto",
-        className,
-      )}
+      className={cn("relative block w-full text-left", className)}
     >
       <button
         type="button"
@@ -67,7 +64,7 @@ function LightDateTrigger({
         aria-haspopup="dialog"
         aria-expanded={false}
         className={cn(
-          "inline-flex h-10 w-full min-w-0 items-center justify-between gap-1.5 rounded-xl border px-2.5 text-xs font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-emerald-700 sm:w-auto sm:px-3",
+          "inline-flex h-11 w-full min-w-0 items-center justify-between gap-1.5 rounded-xl border px-2.5 text-xs font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-emerald-700 sm:px-3",
           isSelectedStyle
             ? "border-emerald-700 bg-emerald-50 text-emerald-800 dark:border-emerald-700 dark:bg-emerald-950/70 dark:text-emerald-200"
             : "border-slate-200 bg-white text-slate-700 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300",

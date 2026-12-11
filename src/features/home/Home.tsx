@@ -39,6 +39,7 @@ import HomeDatePicker from "@/shared/components/travel/HomeDatePicker";
 import { useLocale } from "@/shared/context/LocaleContext";
 import { getLocalizedStationLabel } from "@/shared/utils/formatOriginLocation";
 import { getTabWeatherSummary } from "@/shared/services/weather/WeatherTabService";
+import { WeatherGlyph } from "@/shared/components/weather/WeatherGlyph";
 import { HOME_RAIL_SECTION_SPACING } from "./components/HomeRailLayout";
 import type { HomePendingAction } from "./state/HomeAction";
 
@@ -80,7 +81,7 @@ export function formatCompactDateRange(
 }
 
 const HOME_WEATHER_TABS_CLASS =
-  "grid w-full grid-cols-[minmax(0,1fr)_minmax(0,1fr)_60px] items-center gap-1.5 sm:w-[450px] sm:max-w-full sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(105px,125px)] sm:gap-1.5";
+  "grid w-full grid-cols-3 items-center gap-1.5 sm:max-w-[450px]";
 
 function isStandaloneDisplayMode(): boolean {
   if (typeof window === "undefined") return false;
@@ -130,7 +131,6 @@ function HomeSurface() {
     activeTabId,
     setActiveTabId,
     setCustomDate,
-    currentTab,
     handleCustomDateSelect,
     stateDate,
     hasExplicitSelection,
@@ -261,16 +261,15 @@ function HomeSurface() {
     return () => document.removeEventListener("keydown", onKeyDown);
   }, [refineOpen, closeRefine]);
 
-  const currentSituation = useMemo(() => {
-    if (!weatherContext || !currentTab) return null;
-    return getTabWeatherSummary(currentTab, weatherContext.forecastMap);
-  }, [weatherContext, currentTab]);
-  const weatherLabel = currentSituation
-    ? t(
-        `home.weatherConditions.${currentSituation.desc.toLowerCase().replace(/\s+/g, "")}`,
-        { defaultValue: currentSituation.desc },
-      )
-    : "";
+  // Each tab shows its own forecast, so Tomorrow is visible without selecting it.
+  const forecastFor = (tab: { dates: string[]; id: string; label: string }) =>
+    weatherContext
+      ? getTabWeatherSummary(tab, weatherContext.forecastMap)
+      : null;
+  const conditionLabel = (desc: string) =>
+    t(`home.weatherConditions.${desc.toLowerCase().replace(/\s+/g, "")}`, {
+      defaultValue: desc,
+    });
   const dateTabs = weatherContext?.tabs.filter(
     (tab) => tab.id === "today" || tab.id === "tomorrow",
   ) ?? [
@@ -327,11 +326,24 @@ function HomeSurface() {
             <span>
               {t(`home.dateTabs.${tab.id}`, { defaultValue: tab.label })}
             </span>
-            {activeTabId === tab.id && currentSituation && (
-              <span className="max-w-full truncate text-[11px] font-medium text-emerald-800 dark:text-emerald-200">
-                {weatherLabel} {currentSituation.temp}°
-              </span>
-            )}
+            {(() => {
+              const forecast = forecastFor(tab);
+              return forecast ? (
+                <span
+                  className="flex max-w-full items-center justify-center gap-1 text-[11px] font-medium text-slate-600 dark:text-slate-300"
+                  title={`${conditionLabel(forecast.desc)} ${forecast.temp}°`}
+                >
+                  <WeatherGlyph
+                    icon={forecast.icon}
+                    className="size-3.5 shrink-0"
+                  />
+                  <span className="sr-only">
+                    {conditionLabel(forecast.desc)}
+                  </span>
+                  {forecast.temp}°
+                </span>
+              ) : null;
+            })()}
           </button>
         ))}
 
@@ -401,7 +413,7 @@ function HomeSurface() {
             data-testid="home-planner"
             className="relative"
           >
-            <div className="grid grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] gap-3 rounded-xl border border-slate-200 bg-white p-3 dark:border-slate-700 dark:bg-slate-900 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)_minmax(0,1.2fr)_auto_auto] lg:items-center">
+            <div className="grid grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] gap-3 rounded-xl border border-slate-200 bg-white p-3 dark:border-slate-700 dark:bg-slate-900 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,0.9fr)_minmax(0,1.5fr)_auto_auto] lg:items-end">
               <div
                 data-home-origin-date-ready
                 className="col-span-2 min-w-0 lg:col-span-1"
@@ -422,8 +434,9 @@ function HomeSurface() {
                   }
                 >
                   <SelectTrigger
+                    size="lg"
                     aria-label={t("home.duration")}
-                    className="h-11 w-full border-0 bg-transparent px-0 font-bold text-slate-900 shadow-none dark:text-white"
+                    className="w-full border border-slate-200 bg-white px-3 font-bold text-slate-900 shadow-none dark:border-slate-800 dark:bg-slate-900 dark:text-white"
                   >
                     <Timer
                       aria-hidden="true"
