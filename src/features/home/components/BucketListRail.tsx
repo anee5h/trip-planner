@@ -72,7 +72,7 @@ export const BucketListRail: React.FC<BucketListRailProps> = ({
             {user ? (
               <Link
                 to="/destinations"
-                className="inline-flex items-center gap-1.5 text-xs font-extrabold px-4 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-700 text-white shadow-sm transition-colors whitespace-nowrap self-start sm:self-auto"
+                className="inline-flex items-center gap-1.5 text-xs font-extrabold px-4 py-2 rounded-button bg-emerald-700 hover:bg-emerald-700 text-white shadow-sm transition-colors whitespace-nowrap self-start sm:self-auto"
               >
                 <Sparkles className="w-3.5 h-3.5" />
                 <span>{t("home.exploreDestinations")}</span>

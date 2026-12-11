@@ -330,14 +330,14 @@ export default function StationInput({
               <button
                 type="button"
                 onClick={() => setMode("station")}
-                className={`flex-1 sm:flex-initial px-3 py-1 text-xs font-medium rounded-md transition-colors text-center ${mode === "station" ? "bg-white dark:bg-slate-950 text-emerald-700 shadow-sm" : "text-slate-600 hover:text-slate-700 dark:hover:text-slate-300"}`}
+                className={`flex-1 sm:flex-initial px-3 py-1 text-xs font-medium rounded-md transition-colors text-center ${mode === "station" ? "bg-white dark:bg-slate-950 text-emerald-700 dark:text-emerald-400 shadow-sm" : "text-slate-600 dark:text-slate-300 hover:text-slate-700 dark:hover:text-slate-200"}`}
               >
                 {t("origin.station")}
               </button>
               <button
                 type="button"
                 onClick={() => setMode("zip")}
-                className={`flex-1 sm:flex-initial px-3 py-1 text-xs font-medium rounded-md transition-colors text-center ${mode === "zip" ? "bg-white dark:bg-slate-950 text-emerald-700 shadow-sm" : "text-slate-600 hover:text-slate-700 dark:hover:text-slate-300"}`}
+                className={`flex-1 sm:flex-initial px-3 py-1 text-xs font-medium rounded-md transition-colors text-center ${mode === "zip" ? "bg-white dark:bg-slate-950 text-emerald-700 dark:text-emerald-400 shadow-sm" : "text-slate-600 dark:text-slate-300 hover:text-slate-700 dark:hover:text-slate-200"}`}
               >
                 {t("origin.zipPostal")}
               </button>
@@ -350,7 +350,7 @@ export default function StationInput({
                 value={selectedPref}
                 onChange={handlePrefChange}
                 aria-label={t("origin.prefecture", "Prefecture")}
-                className="bg-white dark:bg-slate-950 border border-slate-300 dark:border-slate-700 rounded-lg px-2.5 py-2 text-base sm:text-sm font-semibold focus:outline-none focus:border-emerald-700 w-full sm:w-36"
+                className="bg-white dark:bg-slate-900 text-slate-800 dark:text-white border border-slate-300 dark:border-slate-700 rounded-lg px-2.5 py-2 text-base sm:text-sm font-semibold focus:outline-none focus:border-emerald-700 w-full sm:w-36"
               >
                 {PREFECTURES.map((p) => (
                   <option key={p} value={p}>
@@ -363,7 +363,7 @@ export default function StationInput({
                 value={selectedStation}
                 onChange={handleStationChange}
                 aria-label={t("origin.station", "Station")}
-                className="bg-white dark:bg-slate-950 border border-slate-300 dark:border-slate-700 rounded-lg px-2.5 py-2 text-base sm:text-sm font-semibold focus:outline-none focus:border-emerald-700 w-full sm:w-64"
+                className="bg-white dark:bg-slate-900 text-slate-800 dark:text-white border border-slate-300 dark:border-slate-700 rounded-lg px-2.5 py-2 text-base sm:text-sm font-semibold focus:outline-none focus:border-emerald-700 w-full sm:w-64"
                 disabled={stations.length === 0}
               >
                 <option value="">{t("origin.selectStation")}</option>
@@ -382,7 +382,7 @@ export default function StationInput({
                 value={zipCode}
                 onChange={handleZipChange}
                 onKeyDown={(e) => e.key === "Enter" && handleSet()}
-                className="bg-white dark:bg-slate-950 border border-slate-300 dark:border-slate-700 rounded-lg px-3 py-2 text-base sm:text-sm font-semibold focus:outline-none focus:border-emerald-700 w-full sm:w-64"
+                className="bg-white dark:bg-slate-900 text-slate-800 dark:text-white border border-slate-300 dark:border-slate-700 rounded-lg px-3 py-2 text-base sm:text-sm font-semibold focus:outline-none focus:border-emerald-700 w-full sm:w-64"
               />
               {zipError && (
                 <span className="text-xs text-red-500">{zipError}</span>

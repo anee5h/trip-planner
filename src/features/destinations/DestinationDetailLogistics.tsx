@@ -258,7 +258,7 @@ export function DestinationDetailPlanTrip({
                   <Link
                     key={duration}
                     to={`/destinations?city=${destination.id}&duration=${duration}`}
-                    className="rounded-xl border border-slate-200 px-3 py-1.5 text-xs font-bold text-slate-700 hover:border-emerald-700 dark:border-slate-700 dark:text-slate-200"
+                    className="rounded-button border border-slate-200 px-3 py-1.5 text-xs font-bold text-slate-700 hover:border-emerald-700 dark:border-slate-700 dark:text-slate-200"
                   >
                     {label}
                   </Link>
