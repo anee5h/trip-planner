@@ -464,6 +464,38 @@ describe("HomePlannerStateProvider saves the last used duration (KAI-340)", () =
     });
   });
 
+  it("builds the write from the newest preferences and retries after a failed save", async () => {
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    const updateUserProfile = vi
+      .fn()
+      .mockResolvedValueOnce({ error: new Error("offline") })
+      .mockResolvedValue({ error: null });
+    let current!: ReturnType<typeof useHomePlannerState>;
+    const render = (user: User) =>
+      act(() =>
+        root?.render(
+          <AuthContext.Provider value={{ updateUserProfile } as never}>
+            <HomePlannerStateProvider user={user}>
+              <Harness onState={(value) => (current = value)} />
+            </HomePlannerStateProvider>
+          </AuthContext.Provider>,
+        ),
+      );
+    render(account({ tripDuration: "halfDay", partySize: 2 }));
+    act(() => current.setTripDuration("fullDay"));
+    // Settings changes the party size before the queued write runs.
+    render(account({ tripDuration: "halfDay", partySize: 4 }));
+    await act(async () => current.applyPlannerState());
+    expect(updateUserProfile).toHaveBeenLastCalledWith({
+      preferences: { tripDuration: "fullDay", partySize: 4 },
+    });
+    // The first save failed; applying the same length again sends it again.
+    await act(async () => current.applyPlannerState());
+    expect(updateUserProfile).toHaveBeenCalledTimes(2);
+  });
+
   it("saves the length chosen through a quick start", async () => {
     const { getState, updateUserProfile } = renderSignedIn(
       account({ tripDuration: "fullDay" }),

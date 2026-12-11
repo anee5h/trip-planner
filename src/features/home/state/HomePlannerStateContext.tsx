@@ -256,6 +256,10 @@ export function HomePlannerStateProvider({
   // is the one that stays.
   const requestedDurationRef = useRef<HomepageTripDuration | null>(null);
   const saveQueueRef = useRef<Promise<unknown>>(Promise.resolve());
+  // A queued save runs later, so it reads the newest preferences then: Settings
+  // may have changed party size or transport while it waited.
+  const userRef = useRef(user);
+  userRef.current = user;
   const savedDuration = user?.user_metadata?.preferences?.tripDuration;
   useEffect(() => {
     requestedDurationRef.current = null;
@@ -263,21 +267,30 @@ export function HomePlannerStateProvider({
   const saveLastDuration = useCallback(
     (duration: HomepageTripDuration) => {
       if (!user || !updateUserProfile) return;
-      const preferences = user.user_metadata?.preferences ?? {};
       const current =
         requestedDurationRef.current ??
-        normalizeHomepageTripDuration(preferences.tripDuration);
+        normalizeHomepageTripDuration(
+          user.user_metadata?.preferences?.tripDuration,
+        );
       if (current === duration) return;
       requestedDurationRef.current = duration;
+      const forget = () => {
+        // A failed save must not block trying the same length again.
+        if (requestedDurationRef.current === duration) {
+          requestedDurationRef.current = null;
+        }
+      };
       // updateUserProfile reports its own failures; a failed save only means
       // the next visit starts on the previous value.
       saveQueueRef.current = saveQueueRef.current
-        .then(() =>
-          updateUserProfile({
-            preferences: { ...preferences, tripDuration: duration },
-          }),
-        )
-        .catch(() => undefined);
+        .then(async () => {
+          const latest = userRef.current?.user_metadata?.preferences ?? {};
+          const result = await updateUserProfile({
+            preferences: { ...latest, tripDuration: duration },
+          });
+          if (result?.error) forget();
+        })
+        .catch(forget);
     },
     [user, updateUserProfile],
   );
