@@ -74,6 +74,7 @@ export function SearchResults({
 
                 return (
                   <button
+                    data-keep-radius
                     key={item.id}
                     onClick={() => onSelect(item)}
                     onMouseEnter={() => onHoverIndex(globalIndex)}
@@ -130,6 +131,7 @@ export function SearchResults({
               })}
               {isCollapsed && (
                 <button
+                  data-keep-radius
                   onClick={() => setExpandedCollapsible(true)}
                   className="flex sm:hidden w-full items-center justify-center py-3 px-4 mt-1 text-xs font-bold text-emerald-700 dark:text-emerald-300 hover:bg-emerald-50 dark:hover:bg-emerald-950/40 rounded-2xl transition-colors"
                 >

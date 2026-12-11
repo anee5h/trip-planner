@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Link, useLocation } from "react-router-dom";
 import ModalDialog from "@/shared/components/ui/ModalDialog";
+import { Switch } from "@/shared/components/ui/switch";
 import {
   getAnalyticsConsentChoice,
   setAnalyticsConsent,
@@ -164,28 +165,14 @@ export default function AnalyticsConsentBanner() {
                       : t("analyticsConsent.disabled")}
                   </p>
                 </div>
-                <button
-                  type="button"
-                  role="switch"
-                  aria-checked={draftAnalyticsEnabled}
-                  aria-label={t("analyticsConsent.settingsLabel")}
-                  onClick={() => {
+                <Switch
+                  checked={draftAnalyticsEnabled}
+                  onCheckedChange={() => {
                     setSaveFailed(false);
                     setDraftAnalyticsEnabled((prev) => !prev);
                   }}
-                  className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer items-center rounded-full border-2 border-transparent transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-900 ${
-                    draftAnalyticsEnabled
-                      ? "bg-emerald-600 dark:bg-emerald-500"
-                      : "bg-slate-300 dark:bg-slate-600"
-                  }`}
-                >
-                  <span
-                    aria-hidden="true"
-                    className={`pointer-events-none inline-block size-5 rounded-full bg-white shadow-sm transition-transform duration-200 ${
-                      draftAnalyticsEnabled ? "translate-x-5" : "translate-x-0"
-                    }`}
-                  />
-                </button>
+                  aria-label={t("analyticsConsent.settingsLabel")}
+                />
               </div>
             </div>
 

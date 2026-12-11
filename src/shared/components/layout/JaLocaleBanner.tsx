@@ -63,7 +63,7 @@ export default function JaLocaleBanner() {
         <a
           href={href}
           onClick={() => writeLanguagePreference("ja")}
-          className="rounded-lg bg-emerald-700 px-3 py-1.5 font-semibold text-white hover:bg-emerald-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-800 focus-visible:ring-offset-2"
+          className="rounded-button bg-emerald-700 px-3 py-1.5 font-semibold text-white hover:bg-emerald-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-800 focus-visible:ring-offset-2"
         >
           {t("localeBanner.switch")}
         </a>
