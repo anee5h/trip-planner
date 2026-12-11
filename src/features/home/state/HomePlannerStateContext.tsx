@@ -209,7 +209,7 @@ export function HomePlannerStateProvider({
       customCap = contextBudget.cap;
     }
     const controls = {
-      tripDuration: normalizedDuration ?? "halfDay",
+      tripDuration: normalizedDuration ?? "fullDay",
       partySize: tripContext.partySize,
       publicModes:
         tripContext.publicModes.length > 0

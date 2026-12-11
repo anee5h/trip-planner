@@ -155,7 +155,7 @@ describe("HomePlannerStateProvider", () => {
     act(() => getState().applyPlannerChange({ customBudgetCap: 8000 }));
     expect(getState().appliedState.customBudgetCap).toBe(8000);
     expect(getState().appliedState.partySize).toBe(4);
-    expect(getState().appliedState.tripDuration).toBe("halfDay");
+    expect(getState().appliedState.tripDuration).toBe("fullDay");
     expect(getState().draftState.customBudgetCap).toBe(8000);
     expect(getState().hasUserApplied).toBe(true);
   });
@@ -187,13 +187,13 @@ describe("HomePlannerStateProvider", () => {
   it("keeps canonical duration as the only trip-length state", () => {
     const getState = renderState();
     expect(getState().draftState).toEqual(getState().appliedState);
-    expect(getState().draftState.tripDuration).toBe("halfDay");
+    expect(getState().draftState.tripDuration).toBe("fullDay");
     expect("tripMode" in getState().draftState).toBe(false);
     expect("accommodationAllowance" in getState().draftState).toBe(false);
 
     act(() => getState().setTripDuration("3d2n"));
     expect(getState().draftState.tripDuration).toBe("3d2n");
-    expect(getState().appliedState.tripDuration).toBe("halfDay");
+    expect(getState().appliedState.tripDuration).toBe("fullDay");
     expect(getState().isDirty).toBe(true);
     act(() => getState().applyPlannerState());
     expect(getState().appliedState.tripDuration).toBe("3d2n");
@@ -222,8 +222,8 @@ describe("HomePlannerStateProvider", () => {
   it("rejects unsupported generic durations from the homepage URL", () => {
     window.history.replaceState({}, "", "/?duration=4d3n");
     const getState = renderState();
-    expect(getState().draftState.tripDuration).toBe("halfDay");
-    expect(getState().appliedState.tripDuration).toBe("halfDay");
+    expect(getState().draftState.tripDuration).toBe("fullDay");
+    expect(getState().appliedState.tripDuration).toBe("fullDay");
     expect(new URLSearchParams(window.location.search).has("duration")).toBe(
       false,
     );
@@ -235,8 +235,8 @@ describe("HomePlannerStateProvider", () => {
       user_metadata: { preferences: { tripDuration: "4d3n" } },
     } as unknown as User;
     const getState = renderState(user);
-    expect(getState().draftState.tripDuration).toBe("halfDay");
-    expect(getState().appliedState.tripDuration).toBe("halfDay");
+    expect(getState().draftState.tripDuration).toBe("fullDay");
+    expect(getState().appliedState.tripDuration).toBe("fullDay");
   });
 
   it("migrates legacy weekend state to canonical 2d1n", () => {

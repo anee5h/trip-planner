@@ -22,7 +22,7 @@ export type OvernightTripDuration = `${number}d${number}n`;
 export type HomepageTripDuration = (typeof HOME_TRIP_DURATION_OPTIONS)[number];
 export type ExplorerTripDuration = "any" | HomepageTripDuration;
 export type TripDuration = ExplorerTripDuration | OvernightTripDuration;
-export const DEFAULT_HOME_TRIP_DURATION: HomepageTripDuration = "halfDay";
+export const DEFAULT_HOME_TRIP_DURATION: HomepageTripDuration = "fullDay";
 
 export interface TripDurationSemantics {
   duration: TripDuration;

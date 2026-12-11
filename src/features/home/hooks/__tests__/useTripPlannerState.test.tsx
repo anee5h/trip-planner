@@ -92,10 +92,10 @@ describe("useTripPlannerState", () => {
     expect(result.carMode).toBe("none");
   });
 
-  it("defaults to the canonical half-day duration", () => {
+  it("defaults to the canonical full-day duration", () => {
     const result = setupHook()();
-    expect(result.tripDuration).toBe("halfDay");
-    expect(result.resolvedApplied.tripDuration).toBe("halfDay");
+    expect(result.tripDuration).toBe("fullDay");
+    expect(result.resolvedApplied.tripDuration).toBe("fullDay");
   });
 
   it("updates duration in draft state and derives overnight budget", () => {
