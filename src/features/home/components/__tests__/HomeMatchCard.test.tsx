@@ -646,6 +646,37 @@ describe("HomeMatchCard — canonical travel-time truth", () => {
     ).not.toBeNull();
   });
 
+  it("keeps travel time and cost on separate rows and never squeezes the price (KAI-441)", async () => {
+    const { HomeMatchCard } = await import("../HomeMatchCard");
+    const scored = {
+      ...seikoMuseum,
+      estimatedCostRange: [8000, 12000],
+      estimatedCostQuality: "estimated",
+    } as unknown as Destination;
+
+    await act(async () => {
+      root.render(<HomeMatchCard destination={scored} rank={1} />);
+    });
+
+    const timeRow = host
+      .querySelector('[data-testid="home-journey-scope"]')
+      ?.closest("div.flex-wrap");
+    const price = Array.from(host.querySelectorAll("span")).find(
+      (el) => el.children.length === 0 && !!el.textContent?.includes("¥8k–12k"),
+    );
+    const costRow = price?.closest("div.flex-wrap");
+    expect(timeRow).toBeTruthy();
+    expect(costRow).toBeTruthy();
+    expect(timeRow).not.toBe(costRow);
+    expect(timeRow!.textContent).not.toContain("¥8k–12k");
+    // The price's own box never wraps or shrinks below its text.
+    expect(price!.parentElement!.className).toContain("whitespace-nowrap");
+    expect(price!.className).not.toContain("truncate");
+    // A long time message wraps the mode label to its own line instead of
+    // squeezing it to nothing.
+    expect(timeRow!.className).toContain("flex-wrap");
+  });
+
   it("does not foreground a generic rating reason when no contextual reason exists", async () => {
     const { HomeMatchCard } = await import("../HomeMatchCard");
     const scored = {

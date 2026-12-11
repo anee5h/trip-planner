@@ -590,45 +590,48 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
             </p>
           )}
 
-          <div className="mt-auto flex min-h-[2.375rem] flex-wrap items-center gap-1 pt-1.5 text-[11px] font-semibold text-slate-500 dark:text-slate-300 sm:min-h-[2.625rem] sm:gap-1.5 sm:text-xs">
-            <span className="flex min-w-0 items-center gap-1 truncate">
-              <Clock className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-slate-500 shrink-0" />
-              {journeyScopeLabel && (
-                <span data-testid="home-journey-scope" className="sr-only">
-                  {journeyScopeLabel}
+          {/* KAI-441: line 2 is travel time + mode; line 3 is the cost range and
+              its badge. The price stays whole and the badge or "for two" drops
+              to the next line when it does not fit, so an open explanation
+              never squeezes the price. */}
+          <div className="mt-auto flex flex-col gap-0.5 pt-1.5 text-[11px] font-semibold text-slate-500 dark:text-slate-300 sm:text-xs">
+            <div className="flex min-w-0 flex-wrap items-center gap-x-1 gap-y-0.5 sm:gap-x-1.5">
+              <span className="flex min-w-0 max-w-full items-center gap-1">
+                <Clock className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-slate-500 shrink-0" />
+                {journeyScopeLabel && (
+                  <span data-testid="home-journey-scope" className="sr-only">
+                    {journeyScopeLabel}
+                  </span>
+                )}
+                <span>{travelTimeText}</span>
+              </span>
+              {transportDisplay && (
+                <>
+                  <span className="hidden px-1 font-bold text-slate-300 dark:text-slate-700 sm:inline">
+                    •
+                  </span>
+                  <span
+                    title={transportDisplay.label}
+                    className="flex min-w-0 items-center gap-1 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300 sm:text-xs"
+                  >
+                    <transportDisplay.Icon className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
+                    <span className="truncate">{transportDisplay.label}</span>
+                  </span>
+                </>
+              )}
+              {isRoughOutageDisplay && (
+                <span
+                  title={t("home.transportModes.roughEstimate")}
+                  className="shrink-0 rounded bg-amber-100 px-1 py-0.5 text-[10px] font-semibold text-amber-700 dark:bg-amber-900/50 dark:text-amber-300"
+                >
+                  {t("home.transportModes.roughEstimate")}
                 </span>
               )}
-              <span className="truncate">{travelTimeText}</span>
-            </span>
-            {transportDisplay && (
-              <>
-                <span className="hidden px-1 font-bold text-slate-300 dark:text-slate-700 sm:inline">
-                  •
-                </span>
-                <span
-                  title={transportDisplay.label}
-                  className="flex shrink-0 items-center gap-1 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300 sm:text-xs"
-                >
-                  <transportDisplay.Icon className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
-                  <span className="inline">{transportDisplay.label}</span>
-                </span>
-              </>
-            )}
-            {isRoughOutageDisplay && (
-              <span
-                title={t("home.transportModes.roughEstimate")}
-                className="shrink-0 rounded bg-amber-100 px-1 py-0.5 text-[10px] font-semibold text-amber-700 dark:bg-amber-900/50 dark:text-amber-300"
-              >
-                {t("home.transportModes.roughEstimate")}
-              </span>
-            )}
+            </div>
             {scoredDestination.estimatedCostRange && (
-              <>
-                <span className="hidden px-1 font-bold text-slate-300 dark:text-slate-700 sm:inline">
-                  ·
-                </span>
+              <div className="flex min-w-0 flex-wrap items-center gap-x-1 gap-y-0.5 sm:gap-x-1.5">
                 <span
-                  className="flex items-center gap-1 truncate"
+                  className="flex min-w-0 max-w-full items-center gap-1 whitespace-nowrap"
                   title={
                     [
                       scoredDestination.estimatedCostQuality
@@ -647,7 +650,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
                   }
                 >
                   <JapaneseYen className="h-3 w-3 shrink-0 text-slate-500 sm:h-3.5 sm:w-3.5" />
-                  <span className="truncate">
+                  <span>
                     {formatTravellerEstimateRange(
                       scoredDestination.estimatedCostRange,
                       scoredDestination.estimatedCostQuality,
@@ -676,11 +679,11 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
                 ))}
                 {partySize === 2 &&
                   isValidPriceRange(scoredDestination.estimatedCostRange) && (
-                    <span className="text-slate-500 dark:text-slate-300">
+                    <span className="shrink-0 whitespace-nowrap text-slate-500 dark:text-slate-300">
                       {t("home.costForTwo")}
                     </span>
                   )}
-              </>
+              </div>
             )}
           </div>
           {localized.description?.trim() && (
