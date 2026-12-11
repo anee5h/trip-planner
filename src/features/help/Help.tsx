@@ -79,7 +79,7 @@ export default function Help() {
   );
 
   return (
-    <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-8 max-w-6xl space-y-8 animate-in fade-in duration-200">
+    <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-8 max-w-7xl space-y-8 animate-in fade-in duration-200">
       <PageHeader
         title={t("help.title")}
         subtitle={t("help.subtitle")}
