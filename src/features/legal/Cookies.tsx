@@ -24,7 +24,7 @@ export default function Cookies() {
         <p className="mb-4">
           <Link
             className="underline underline-offset-2"
-            to="/settings?section=data"
+            to="/settings?section=privacy"
           >
             {t("cookiePolicy.settingsLink")}
           </Link>

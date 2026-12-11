@@ -1195,6 +1195,7 @@
   "settings": {
     "sectionsLabel": "Settings sections",
     "summaryData": "Export or delete your data",
+    "summaryPrivacy": "Analytics choice",
     "privacyLink": "Privacy",
     "backToSections": "All settings",
     "fullName": "Full name",
