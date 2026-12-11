@@ -1,4 +1,4 @@
-import { useMemo } from "react";
+import { useMemo, useRef } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { MapContainer, TileLayer, Marker, Popup, useMap } from "react-leaflet";
 import { useEffect } from "react";
@@ -40,12 +40,15 @@ function PanToHighlighted({
   highlightedId: string | null;
 }) {
   const map = useMap();
+  // Pan only when the highlighted place changes, not when the array is rebuilt.
+  const destinationsRef = useRef(destinations);
+  destinationsRef.current = destinations;
   useEffect(() => {
-    const target = destinations.find((d) => d.id === highlightedId);
+    const target = destinationsRef.current.find((d) => d.id === highlightedId);
     if (target?.coordinates) {
       map.panTo([target.coordinates.lat, target.coordinates.lng]);
     }
-  }, [highlightedId, destinations, map]);
+  }, [highlightedId, map]);
   return null;
 }
 
