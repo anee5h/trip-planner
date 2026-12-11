@@ -1049,7 +1049,15 @@
       "clearPlaces": "日本全国から探す",
       "removeBudget": "予算の上限を外す",
       "clearInterests": "興味をクリア",
-      "resetAll": "条件をすべてリセット"
+      "resetAll": "条件をすべてリセット",
+      "closest_one": "{{change}}と{{count}}件が当てはまります。いちばん近い候補:",
+      "closest_other": "{{change}}と{{count}}件が当てはまります。いちばん近い候補:",
+      "closestChange": {
+        "clearSearch": "検索を解除する",
+        "clearPlaces": "日本全国から探す",
+        "removeBudget": "予算の上限をはずす",
+        "clearInterests": "興味の条件を解除する"
+      }
     },
     "noDestinationsFound": "条件に一致する目的地が見つかりませんでした。",
     "noDestinationsFoundHint": "検索条件を変更するか、フィルターを解除してお試しください。",

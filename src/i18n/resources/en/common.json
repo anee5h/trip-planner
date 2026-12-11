@@ -1049,7 +1049,15 @@
       "clearPlaces": "Search all of Japan",
       "removeBudget": "Remove the budget limit",
       "clearInterests": "Clear interests",
-      "resetAll": "Reset all filters"
+      "resetAll": "Reset all filters",
+      "closest_one": "{{count}} place matches if you {{change}}. Closest:",
+      "closest_other": "{{count}} places match if you {{change}}. Closest:",
+      "closestChange": {
+        "clearSearch": "clear the search",
+        "clearPlaces": "search all of Japan",
+        "removeBudget": "remove the budget limit",
+        "clearInterests": "clear interests"
+      }
     },
     "noDestinationsFound": "No destinations match the selected filters.",
     "noDestinationsFoundHint": "Try adjusting your search terms or clearing some filters.",

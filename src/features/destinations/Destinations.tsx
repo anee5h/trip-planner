@@ -1,6 +1,6 @@
 import { hasKnownFerryConnection } from "@/shared/services/transport/FerryTransportEstimator";
 import { lazy, Suspense, useState, useMemo, useEffect, useRef } from "react";
-import { useSearchParams } from "react-router-dom";
+import { useLocation, useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 
 import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
@@ -22,7 +22,13 @@ import {
 } from "lucide-react";
 import { getPaginationItems } from "./pagination";
 import { ExploreNoMatch } from "./components/ExploreNoMatch";
-import type { ExploreNoMatchKind } from "./exploreNoMatch";
+import { formatPlaceName } from "@/shared/utils/placeLabels";
+import {
+  exploreActiveFilters,
+  relaxExploreInputs,
+  type ExploreNoMatchKind,
+  type ExploreRelaxation,
+} from "./exploreNoMatch";
 import StationInput from "@/shared/components/StationInput";
 import { useWeatherContext } from "@/features/home/hooks/useWeatherContext";
 import {
@@ -97,6 +103,7 @@ import {
 import {
   buildExplorerWardGroup,
   computeTokyoWardStats,
+  getWardGroup,
   isTokyoWardHub,
   KANTO_PREFECTURES,
   TOKYO_WARDS_DIVERSITY_BONUS_MAX,
@@ -172,6 +179,7 @@ function useIsLargeScreen(): boolean {
 
 export default function Destinations() {
   const [searchParams, setSearchParams] = useSearchParams();
+  const location = useLocation();
   // KAI-279 precedence: an explicit /destinations URL budget wins; when the
   // URL has NO budget params and an explicit TripContext exists, hydrate
   // Explore's budget controls FROM the context (never the Explore default,
@@ -548,13 +556,43 @@ export default function Destinations() {
   // Filter and sort destinations. Weekend mode additionally consolidates the
   // primary results to coherent trip areas and reports the same consolidated
   // model for counts, the modal button, and the rendered cards.
-  const {
-    destinations: filteredAndSortedDestinations,
-    overnight: overnightResult,
-    weekendTravelById,
-    conditionById,
-    budgetEstimatesById,
-  } = useMemo(() => {
+  const exploreCatalogContext = catalogContext;
+  const exploreInputs = {
+    query,
+    searchQuery,
+    maxBudget,
+    budgetTier,
+    selectedRegions,
+    selectedPrefectures,
+    selectedCollections,
+    selectedCities,
+    selectedAreas,
+    interests,
+  };
+  // The Explore pipeline, runnable with one kind of constraint relaxed so an
+  // empty result can name its closest match (KAI-442).
+  const computeExplore = (relax: ExploreRelaxation | null) => {
+    const {
+      query,
+      searchQuery,
+      maxBudget,
+      budgetTier,
+      selectedRegions,
+      selectedPrefectures,
+      selectedCollections,
+      selectedCities,
+      selectedAreas,
+      interests,
+    } = relaxExploreInputs(relax, exploreInputs, {
+      maxBudget: DEFAULT_DESTINATION_EXPLORER_STATE.maxBudget,
+    });
+    // Scoring reads the budget from the context too, so a relaxed budget must
+    // reach it or the ranking would still favour the old cap.
+    const catalogContext = {
+      ...exploreCatalogContext,
+      budgetTier: budgetTier === "any" ? undefined : budgetTier,
+      budget: maxBudget,
+    } as RecommendationContext;
     const originMunicipalityId = resolveOriginMunicipalityId(
       homeStationCoords ?? undefined,
       allDestinations,
@@ -1304,38 +1342,76 @@ export default function Destinations() {
       conditionById,
       budgetEstimatesById,
     };
-  }, [
-    allDestinations,
-    query,
-    maxBudget,
-    sortBy,
-    carMode,
-    publicModes,
-    resolvedPublicModes,
-    partySize,
-    estimateChildCount,
-    estimateVisitDate,
-    budgetTier,
-    tripDuration,
-    walkingIntensity,
-    homeStationCoords,
-    homeStationTransportZoneId,
-    catalogContext,
-    selectedRegions,
-    selectedPrefectures,
-    selectedCollections,
-    selectedCities,
-    selectedAreas,
-    indoorMin,
-    season,
-    weather,
-    vibe,
-    searchQuery,
-    suitabilities,
-    interests,
-    travelDates,
-    ferryTemporal,
-  ]);
+  };
+  const {
+    destinations: filteredAndSortedDestinations,
+    overnight: overnightResult,
+    weekendTravelById,
+    conditionById,
+    budgetEstimatesById,
+  } = useMemo(
+    () => computeExplore(null),
+    [
+      allDestinations,
+      query,
+      maxBudget,
+      sortBy,
+      carMode,
+      publicModes,
+      resolvedPublicModes,
+      partySize,
+      estimateChildCount,
+      estimateVisitDate,
+      budgetTier,
+      tripDuration,
+      walkingIntensity,
+      homeStationCoords,
+      homeStationTransportZoneId,
+      catalogContext,
+      selectedRegions,
+      selectedPrefectures,
+      selectedCollections,
+      selectedCities,
+      selectedAreas,
+      indoorMin,
+      season,
+      weather,
+      vibe,
+      searchQuery,
+      suitabilities,
+      interests,
+      travelDates,
+      ferryTemporal,
+    ],
+  );
+
+  // Empty results: the first single relaxation (in the order the panel offers
+  // them) that brings places back, and the best of those under the same sort.
+  const closestMatch = useMemo(() => {
+    if (filteredAndSortedDestinations.length > 0) return null;
+    for (const kind of exploreActiveFilters({
+      searchQuery,
+      placeCount:
+        selectedRegions.length +
+        selectedPrefectures.length +
+        selectedCities.length +
+        selectedAreas.length +
+        selectedCollections.length,
+      budgetLimited:
+        (budgetTier !== "any" && budgetTier !== "luxury") ||
+        budgetKind === "custom",
+      interestCount: interests.length,
+    })) {
+      const found = computeExplore(kind).destinations;
+      // Group cards (Tokyo 23 Wards, virtual groups) have no detail page.
+      const top = found.find(
+        (d) => !getWardGroup(d) && !(d as Destination).virtualGroup,
+      );
+      if (top) return { kind, count: found.length, top };
+    }
+    return null;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [filteredAndSortedDestinations, budgetKind]);
 
   const resetFilters = () => {
     const defaults = DEFAULT_DESTINATION_EXPLORER_STATE;
@@ -1605,6 +1681,17 @@ export default function Destinations() {
             ].filter(Boolean).length
           }
           onApply={applyNoMatchFix}
+          closest={
+            closestMatch
+              ? {
+                  kind: closestMatch.kind,
+                  count: closestMatch.count,
+                  id: closestMatch.top.id,
+                  search: location.search,
+                  name: formatPlaceName(closestMatch.top, locale),
+                }
+              : null
+          }
         />
       ) : effectiveView === "map" ? (
         <Suspense
