@@ -12,6 +12,8 @@ import {
   getPlanTypeForAvailableMinutes,
 } from "../DayPlanWidget";
 
+(globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
+
 // KAI-121: generateDayPlan needs the FULL catalogue (nearby candidates).
 beforeAll(async () => {
   await loadDestinationsIndex();
@@ -221,6 +223,29 @@ describe("DayPlanGeneratorService - Disclosures & Hub Routing", () => {
     });
 
     expect(host.textContent).not.toContain("Approx. ¥3.2k–7.2k");
+  });
+
+  it("shows visit duration as unavailable when curated hours are missing", () => {
+    const destinationWithoutHours = {
+      ...mockPoi1,
+      id: "poi-without-curated-visit-hours",
+      recommendedVisitHours: undefined,
+    } as Destination;
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+
+    act(() => {
+      root!.render(
+        <MemoryRouter>
+          <DayPlanWidget destination={destinationWithoutHours} />
+        </MemoryRouter>,
+      );
+    });
+
+    expect(host.textContent).toContain(
+      "destination.dayPlan.visitDurationUnavailable",
+    );
   });
 
   it("shows primary preferences first and keeps advanced options disclosed", () => {
