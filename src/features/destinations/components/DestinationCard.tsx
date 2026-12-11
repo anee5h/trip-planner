@@ -988,16 +988,13 @@ function DestinationCard({
                               cardBudgetRange,
                               locale,
                             );
+                            // The long qualifier lives in the Partial badge beside
+                            // the value; "Known subtotal" keeps the number partial.
                             const qualifier =
                               cardEstimate.scope === "partial_on_site"
-                                ? t("planner.budgetEstimate.onSiteShort")
-                                : cardEstimate.scope ===
-                                    "partial_origin_unavailable"
-                                  ? t(
-                                      "planner.budgetEstimate.partialOriginUnavailable",
-                                    )
-                                  : t("planner.budgetEstimate.partialTotal");
-                            return `${t("planner.budgetEstimate.knownSubtotal")} ${known} · ${qualifier}`;
+                                ? ` · ${t("planner.budgetEstimate.onSiteShort")}`
+                                : "";
+                            return `${t("planner.budgetEstimate.knownSubtotal")} ${known}${qualifier}`;
                           }
                           return formatTravellerEstimateRange(
                             cardBudgetRange,
@@ -1032,10 +1029,18 @@ function DestinationCard({
                           key={tier}
                           tier={tier}
                           label={
-                            tier === "partial" &&
-                            cardEstimate.scope === "partial_on_site"
-                              ? t("ui.provenance.excludesTravel")
-                              : undefined
+                            tier !== "partial"
+                              ? undefined
+                              : cardEstimate.scope === "partial_on_site"
+                                ? t("ui.provenance.excludesTravel")
+                                : cardEstimate.scope ===
+                                    "partial_origin_unavailable"
+                                  ? t(
+                                      "planner.budgetEstimate.partialOriginUnavailable",
+                                    )
+                                  : cardEstimate.scope === "partial_total"
+                                    ? t("planner.budgetEstimate.partialTotal")
+                                    : undefined
                           }
                           explain={
                             tier === "estimated"

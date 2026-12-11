@@ -1202,6 +1202,7 @@
   "settings": {
     "sectionsLabel": "設定のセクション",
     "summaryData": "データの書き出しと削除",
+    "summaryPrivacy": "分析の設定",
     "privacyLink": "プライバシー",
     "backToSections": "設定の一覧",
     "fullName": "名前",
