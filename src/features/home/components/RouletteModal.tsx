@@ -15,7 +15,10 @@ import { LazyImage } from "@/shared/components/ui/LazyImage";
 import { useLocale } from "@/shared/context/LocaleContext";
 import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
 import { getFastestPreferredTransport } from "@/shared/services/transport/PreferredTransport";
-import { formatTravelEstimateLabel } from "@/shared/services/transport/formatters";
+import {
+  formatTravelEstimateLabel,
+  isTravelEstimateDisplayable,
+} from "@/shared/services/transport/formatters";
 import {
   formatPrefecture,
   localizePlaceLabel,
@@ -173,7 +176,7 @@ export default function RouletteModal({
           validModes,
         ).estimate
       : undefined;
-  const bestTransport = pipelineEstimate
+  const candidateBestTransport = pipelineEstimate
     ? pipelineEstimate
     : dayEstimate
       ? dayEstimate
@@ -187,6 +190,11 @@ export default function RouletteModal({
             homeStationTransportZoneId,
           )
         : null;
+  const bestTransport =
+    candidateBestTransport &&
+    isTravelEstimateDisplayable(candidateBestTransport)
+      ? candidateBestTransport
+      : null;
   const transportLabel = bestTransport
     ? (t(
         MODE_LABELS[bestTransport.mode as keyof typeof MODE_LABELS] ??
@@ -318,17 +326,23 @@ export default function RouletteModal({
                   </p>
                 </div>
                 <div className="flex flex-wrap items-center gap-1.5 text-xs font-bold text-slate-600 dark:text-slate-300">
-                  <span className="inline-flex items-center gap-1">
-                    <Clock className="h-3.5 w-3.5 text-emerald-500" />
-                    {bestTransport
-                      ? formatTravelEstimateLabel(bestTransport, locale, {
+                  {bestTransport && (
+                    <>
+                      <span className="inline-flex items-center gap-1">
+                        <Clock className="h-3.5 w-3.5 text-emerald-500" />
+                        {formatTravelEstimateLabel(bestTransport, locale, {
                           compact: true,
-                        })
-                      : t("home.transportModes.travel")}
-                  </span>
-                  <span className="text-slate-300 dark:text-slate-600">·</span>
-                  <span>{transportLabel}</span>
-                  <span className="text-slate-300 dark:text-slate-600">·</span>
+                        })}
+                      </span>
+                      <span className="text-slate-300 dark:text-slate-600">
+                        ·
+                      </span>
+                      <span>{transportLabel}</span>
+                      <span className="text-slate-300 dark:text-slate-600">
+                        ·
+                      </span>
+                    </>
+                  )}
                   <span>{durationLabel}</span>
                   {weekendPlaceCount > 0 && (
                     <>

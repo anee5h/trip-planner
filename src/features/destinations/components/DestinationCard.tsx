@@ -50,7 +50,10 @@ import type {
   FerryTemporalContext,
   TransportMode,
 } from "@/shared/services/transport/types";
-import { formatTravelEstimateLabel } from "@/shared/services/transport/formatters";
+import {
+  formatTravelEstimateLabel,
+  isTravelEstimateDisplayable,
+} from "@/shared/services/transport/formatters";
 import type { TravelDurationEstimate } from "@/shared/services/transport/OriginAwareTransportService";
 import {
   estimateDayTripDuration,
@@ -869,11 +872,21 @@ function DestinationCard({
                       flight: Plane,
                       ferry: Ship,
                     };
+                    const candidates = [
+                      gateway,
+                      preferredTransport,
+                      overnightSummary?.travelEstimate,
+                    ];
+                    const hasUnsupportedEstimate = candidates.some(
+                      (candidate) =>
+                        candidate && !isTravelEstimateDisplayable(candidate),
+                    );
                     const transport = localAccessUnavailable
-                      ? null
-                      : (gateway ??
-                        preferredTransport ??
-                        overnightSummary?.travelEstimate);
+                      ? undefined
+                      : candidates.find(
+                          (candidate) =>
+                            candidate && isTravelEstimateDisplayable(candidate),
+                        );
                     const mode = transport?.mode;
                     const modeLabel = mode
                       ? t(`home.transportModes.${mode}`)
@@ -882,9 +895,9 @@ function DestinationCard({
                     // state rather than a journey estimate (no mode claim).
                     const isSameAnchor = sameOriginAnchor && !gateway;
                     if (
-                      omitUnsupportedTripFacts &&
                       !transport &&
-                      !isSameAnchor
+                      !isSameAnchor &&
+                      (omitUnsupportedTripFacts || hasUnsupportedEstimate)
                     ) {
                       return null;
                     }

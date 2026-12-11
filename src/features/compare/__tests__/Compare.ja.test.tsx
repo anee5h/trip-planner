@@ -218,7 +218,7 @@ describe("Compare Page & Modal — Japanese Localization", () => {
     });
   });
 
-  it("shows journey scope and resolved mode in the mobile Compare cards", async () => {
+  it("keeps journey scope but hides unsupported route modes in mobile Compare cards", async () => {
     compareState.hasExplicitTripContext = true;
     compareState.tripContext.publicModes = ["train"];
     compareState.homeStationCoords = { lat: 35.6812, lng: 139.7671 };
@@ -241,9 +241,9 @@ describe("Compare Page & Modal — Japanese Localization", () => {
         ?.textContent,
     ).toContain("選択した交通モード・出発地から");
     expect(
-      host.querySelector('[data-testid="compare-mobile-journey-mode"]')
-        ?.textContent,
-    ).toContain("電車");
+      host.querySelector('[data-testid="compare-mobile-journey-mode"]'),
+    ).toBeNull();
+    expect(host.textContent).toContain("比較情報なし");
   });
 
   it("does not call reference modes an active mode in the rendered scope", async () => {
@@ -335,6 +335,29 @@ describe("Compare Page & Modal — Japanese Localization", () => {
     const text = host.textContent ?? "";
     expect(text).toContain("比較情報なし");
     expect(text).not.toContain("N/A");
+  });
+
+  it("hides unsupported regional route times and modes in Compare", async () => {
+    compareState.compareList = ["himeji-castle"];
+    compareState.homeStationCoords = { lat: 35.6812, lng: 139.7671 };
+    compareState.homeStationTransportZoneId = "mainland-honshu";
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+
+    await act(async () => {
+      root!.render(
+        <MemoryRouter>
+          <Compare />
+        </MemoryRouter>,
+      );
+      await new Promise((resolve) => setTimeout(resolve, 0));
+    });
+
+    const text = host.textContent ?? "";
+    expect(text).toContain("比較情報なし");
+    expect(text).not.toContain("所要時間不確実");
+    expect(text).not.toContain("(電車)");
   });
 
   it("uses the same text-only walking badge in desktop and mobile Compare", async () => {

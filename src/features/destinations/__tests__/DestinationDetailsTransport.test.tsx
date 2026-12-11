@@ -1185,7 +1185,7 @@ describe("DestinationDetails transport rows", () => {
     const text = host.textContent ?? "";
     expect(text).not.toContain("Train");
     expect(text).not.toContain("Shinkansen");
-    expect(text).toContain("Transport estimate unavailable");
+    expect(text).toContain("No route estimate from this origin");
   });
 
   it.each([
@@ -1215,7 +1215,45 @@ describe("DestinationDetails transport rows", () => {
     });
     const text = host.textContent ?? "";
     expect(text).toContain("5–15 min");
-    expect(text).not.toContain("Transport estimate unavailable");
+    expect(text).not.toContain("No route estimate from this origin");
+  });
+
+  it.each([
+    ["Odawara Castle", "odawara-castle"],
+    ["Hikone Castle", "hikone-castle-shiga"],
+    ["Himeji Castle", "himeji-castle"],
+    ["Hirosaki Castle", "hirosaki-castle"],
+    ["Maruoka Castle", "maruoka-castle-fukui"],
+    ["Kakunodate Samurai District", "kakunodate-samurai-district-akita"],
+    ["Narai-juku", "nagano-narai-juku"],
+    ["Tsumago-juku", "nagano-tsumago-juku"],
+    ["Ouchi-juku", "ouchi-juku-fukushima"],
+    ["Ogimachi Historic Village", "shirakawa-village"],
+    ["Ine Funaya Boathouses", "ine-funaya-boathouses"],
+    ["Izushi Historic Castle Town", "izushi-castle-town"],
+    ["Kawagoe Kurazukuri District", "kawagoe-kurazukuri"],
+    ["Takayama Sanmachi", "takayama-sanmachi"],
+    ["Ikaho Onsen", "gunma-ikaho-onsen"],
+    ["Kusatsu Town", "kusatsu-town"],
+    ["Utsunomiya & Oya", "utsunomiya-oya"],
+  ])("does not lead with a route warning for %s", async (_name, id) => {
+    render(`/destinations/${id}`, {
+      carMode: "none",
+      publicModes: ["train", "shinkansen", "bus"],
+      partySize: 2,
+      duration: "fullDay",
+    });
+    await act(async () => {
+      await flush(80);
+    });
+
+    const text = host.textContent ?? "";
+    expect(text).not.toContain("Destination Not Found");
+    expect(text).not.toContain("Travel time uncertain — check directions");
+    expect(text).not.toContain("所要時間不確実 — 経路を確認してください");
+    if (id === "odawara-castle") {
+      expect(text).toContain("No route estimate from this origin");
+    }
   });
 
   it("no-route destination (Fukuoka → Ogasawara) renders unavailable copy", async () => {
@@ -1227,7 +1265,7 @@ describe("DestinationDetails transport rows", () => {
     });
     const text = host.textContent ?? "";
     expect(text).not.toContain("Train");
-    expect(text).toContain("Transport estimate unavailable");
+    expect(text).toContain("No route estimate from this origin");
   });
 
   it("Ogasawara from Tokyo shows ferry estimate, no train/flight", async () => {
@@ -1258,7 +1296,7 @@ describe("DestinationDetails transport rows", () => {
       await flush(80);
     });
     const text = host.textContent ?? "";
-    expect(text).toContain("Transport estimate unavailable");
+    expect(text).toContain("No route estimate from this origin");
     expect(text).not.toContain("Ferry route available");
     expect(text).not.toContain("On-site budget (transport excluded)");
     expect(text).not.toContain("Local transport");
@@ -1445,7 +1483,7 @@ describe("DestinationDetails transport rows", () => {
       await flush(80);
     });
     const text = host.textContent ?? "";
-    expect(text).toContain("Transport estimate unavailable");
+    expect(text).toContain("No route estimate from this origin");
     expect(text).not.toContain("Train");
     expect(text).not.toContain("Shinkansen");
     expect(text).not.toContain("Bus");

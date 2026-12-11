@@ -291,6 +291,7 @@ interface DestinationDetailBeforeYouGoProps {
   showRatingsTab: boolean;
   matchDetails: RecommendationMatch | null;
   availableModes: string[];
+  hasDisplayableTravelTime: boolean;
   selectedTransport: string | null;
   setSelectedTransport: Dispatch<SetStateAction<string | null>>;
   sameOriginAnchorDestination: boolean;
@@ -322,6 +323,7 @@ export function DestinationDetailBeforeYouGo({
   showRatingsTab,
   matchDetails,
   availableModes,
+  hasDisplayableTravelTime,
   selectedTransport,
   setSelectedTransport,
   sameOriginAnchorDestination,
@@ -446,7 +448,8 @@ export function DestinationDetailBeforeYouGo({
                         </div>
                       ) : (
                         <>
-                          {availableModes.length === 0 &&
+                          {(!hasDisplayableTravelTime ||
+                            availableModes.length === 0) &&
                             (localDisplayEstimate ? (
                               <div className="py-2 text-sm text-slate-500 dark:text-slate-300">
                                 <div className="font-semibold text-slate-700 dark:text-slate-300">
@@ -479,7 +482,9 @@ export function DestinationDetailBeforeYouGo({
                                 ) : localAccessKnown ? (
                                   copy.localAccessUnestimated
                                 ) : (
-                                  copy.transportUnavailable
+                                  <span className="text-xs text-slate-500 dark:text-slate-400">
+                                    {copy.transportUnavailable}
+                                  </span>
                                 )}
                               </div>
                             ))}

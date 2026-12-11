@@ -20,7 +20,10 @@ import { LazyImage } from "@/shared/components/ui/LazyImage";
 import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
 import { isCarOutageRoughEstimate } from "@/shared/services/transport/carRouteOutageFallback";
 import { getFastestPreferredTransport } from "@/shared/services/transport/PreferredTransport";
-import { formatTravelEstimateLabel } from "@/shared/services/transport/formatters";
+import {
+  formatTravelEstimateLabel,
+  isTravelEstimateDisplayable,
+} from "@/shared/services/transport/formatters";
 import { buildTokyoWardsLink } from "@/shared/services/recommendation/TokyoWardsConsolidation";
 import { useLocale } from "@/shared/context/LocaleContext";
 import { useTranslation } from "react-i18next";
@@ -213,7 +216,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
         validModes,
       ).estimate
     : undefined;
-  const displayTransport = sameOriginAnchor
+  const candidateDisplayTransport = sameOriginAnchor
     ? undefined
     : homeStationCoords
       ? (sharedDayEstimate ??
@@ -223,6 +226,13 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
         sharedDayEstimate ??
         fallbackOvernightTransport ??
         deterministicOvernightEstimate);
+  const hasUnsupportedTransport = Boolean(
+    candidateDisplayTransport &&
+    !isTravelEstimateDisplayable(candidateDisplayTransport),
+  );
+  const displayTransport = hasUnsupportedTransport
+    ? undefined
+    : candidateDisplayTransport;
   // KAI-278: same-origin destinations are already reached; never show an
   // origin journey for them. When an origin is configured, discovery must use
   // the shared evidence-aware journey rather than a scorer snapshot that may
@@ -233,7 +243,9 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
       : "Already there"
     : displayTransport
       ? formatTravelEstimateLabel(displayTransport, locale, { compact: true })
-      : t("home.transportModes.travelUnavailable");
+      : hasUnsupportedTransport
+        ? undefined
+        : t("home.transportModes.travelUnavailable");
   const journeyScopeLabel = sameOriginAnchor
     ? undefined
     : displayTransport && homeStationCoords
@@ -603,15 +615,20 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
               never squeezes the price. */}
           <div className="mt-auto flex flex-col gap-0.5 pt-1.5 text-[11px] font-semibold text-slate-500 dark:text-slate-300 sm:text-xs">
             <div className="flex min-w-0 flex-wrap items-center gap-x-1 gap-y-0.5 sm:gap-x-1.5">
-              <span className="flex min-w-0 max-w-full items-center gap-1">
-                <Clock className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-slate-500 shrink-0" />
-                {journeyScopeLabel && (
-                  <span data-testid="home-journey-scope" className="sr-only">
-                    {journeyScopeLabel}
-                  </span>
-                )}
-                <span>{travelTimeText}</span>
-              </span>
+              {travelTimeText && (
+                <span
+                  data-testid="home-travel-time"
+                  className="flex min-w-0 max-w-full items-center gap-1"
+                >
+                  <Clock className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-slate-500 shrink-0" />
+                  {journeyScopeLabel && (
+                    <span data-testid="home-journey-scope" className="sr-only">
+                      {journeyScopeLabel}
+                    </span>
+                  )}
+                  <span>{travelTimeText}</span>
+                </span>
+              )}
               {transportDisplay && (
                 <>
                   <span className="hidden px-1 font-bold text-slate-300 dark:text-slate-700 sm:inline">

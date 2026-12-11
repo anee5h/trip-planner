@@ -560,6 +560,32 @@ describe("HomeMatchCard — canonical travel-time truth", () => {
     expect(text).toContain("home.transportModes.travelUnavailable");
   });
 
+  it("omits low-confidence regional transit from the Home travel row", async () => {
+    const { HomeMatchCard } = await import("../HomeMatchCard");
+    mockHomeStationCoords = null;
+    const regionalFallback = {
+      mode: "train" as const,
+      timeRange: [180, 420] as [number, number],
+      source: "rough_transit_fallback" as const,
+      evidence: "estimated" as const,
+      estimateSource: "rough" as const,
+      confidence: "low" as const,
+    };
+    const candidate = {
+      ...seikoMuseum,
+      transportEstimate: regionalFallback,
+    } as unknown as Destination;
+
+    await act(async () => {
+      root.render(<HomeMatchCard destination={candidate} rank={1} />);
+    });
+
+    expect(host.querySelector('[data-testid="home-travel-time"]')).toBeNull();
+    expect(host.textContent).not.toContain(
+      "Travel time uncertain — check directions",
+    );
+  });
+
   it("negative: does NOT fabricate local display estimate for localAccessUnestimated destination (Kagoshima -> Sakurajima with car)", async () => {
     const { HomeMatchCard } = await import("../HomeMatchCard");
 

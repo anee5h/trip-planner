@@ -35,7 +35,10 @@ import {
 } from "@/shared/services/transport/OriginAwareTransportService";
 import { getSafeGroundEstimate } from "@/shared/services/transport/SafeGroundEstimateService";
 import { travelDateToDate } from "@/shared/utils/travelDate";
-import { formatTravelEstimateLabel } from "@/shared/services/transport/formatters";
+import {
+  formatTravelEstimateLabel,
+  isTravelEstimateDisplayable,
+} from "@/shared/services/transport/formatters";
 import { photoSubject } from "@/shared/utils/photoCredit";
 
 interface CompareModalProps {
@@ -176,7 +179,7 @@ export default function CompareModal({
     if (!compareOrigin.homeStationCoords || compareJourneyModes.length === 0) {
       return null;
     }
-    return (
+    const estimate =
       getOriginAwareTransportEstimate(
         dest,
         {
@@ -201,8 +204,8 @@ export default function CompareModal({
         homeStationCoords: compareOrigin.homeStationCoords,
         homeStationTransportZoneId: compareOrigin.originZoneId,
         authorizedModes: compareJourneyModes,
-      })
-    );
+      });
+    return estimate && isTravelEstimateDisplayable(estimate) ? estimate : null;
   });
   const reliableCompareMinutes = compareTransportEstimates
     .filter(
