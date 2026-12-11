@@ -12,6 +12,8 @@ const FORECAST_DATES = ["2026-08-12", "2026-08-13", "2026-08-14"];
 type Locale = "en" | "ja";
 
 const REPRESENTATIVE_RECOMMENDATION_PATH: Partial<Record<Locale, string>> = {
+  // Mount Fuji ranks first for overnight but has no nearby stops to plan with.
+  en: "/destinations/hakone-town",
   ja: "/ja/destinations/kyoto-city",
 };
 
@@ -161,12 +163,15 @@ async function runConnectedGuestPath(
   await expect(page.locator("[data-home-origin-date-ready]")).toBeVisible();
   await expect(page.locator("[data-home-planner-ready]")).toBeVisible();
 
-  await selectOvernight(page, locale);
+  // A language switch reloads the page and drops unapplied planner choices,
+  // so round-trip first and pick the duration after.
   if (switchBackAfterLocaleCheck) {
     await switchLocale(page, "ja");
     await expect(page.getByTestId("home-headline")).toBeVisible();
     await switchLocale(page, "en");
+    await expect(page.locator("[data-home-planner-ready]")).toBeVisible();
   }
+  await selectOvernight(page, locale);
   await clickPrimaryHomeAction(page);
   await openFirstRecommendation(page, locale);
   await generateItinerary(page, locale);

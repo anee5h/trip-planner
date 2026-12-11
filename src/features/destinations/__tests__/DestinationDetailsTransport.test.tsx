@@ -581,7 +581,7 @@ describe("DestinationDetails transport rows", () => {
         },
         travelDate: null,
         dateSemantics: "any",
-        duration: "halfDay",
+        duration: "fullDay",
         partySize: 2,
         publicModes: [],
         carMode: "none",

@@ -26,6 +26,7 @@ import {
 } from "@/shared/types/homePlannerState";
 import { normalizeHomepageTripDuration } from "@/shared/types/tripDuration";
 import { useOptionalTripContext } from "@/shared/context/TripContext";
+import { useOptionalAuth } from "@/shared/hooks/useOptionalAuth";
 
 function homepageDurationFromUrl(): HomepageTripDuration | undefined {
   if (typeof window === "undefined") return undefined;
@@ -120,6 +121,7 @@ export function HomePlannerStateProvider({
   onTransportPreferencesPersist?: (selection: TransportSelection) => void;
 }) {
   const { tripContext, hasExplicitTripContext } = useOptionalTripContext();
+  const updateUserProfile = useOptionalAuth()?.updateUserProfile;
   const urlDuration = homepageDurationFromUrl();
   const createInitialPlannerState = (): PlannerControlsState => {
     const defaults = createDefaultPlannerControls();
@@ -209,7 +211,7 @@ export function HomePlannerStateProvider({
       customCap = contextBudget.cap;
     }
     const controls = {
-      tripDuration: normalizedDuration ?? "halfDay",
+      tripDuration: normalizedDuration ?? "fullDay",
       partySize: tripContext.partySize,
       publicModes:
         tripContext.publicModes.length > 0
@@ -245,6 +247,61 @@ export function HomePlannerStateProvider({
     [draftState, appliedState],
   );
 
+  // Signed-in accounts reopen on the length they used last. Only the traveller's
+  // own Apply, quick start or suggestion writes it: hydration (Explore filters,
+  // another tab's profile update) never does, so tabs cannot overwrite each
+  // other in a loop. The hydration effect above reads it back.
+  // The account value only changes after a save returns, so compare against the
+  // last length we asked for, and run saves one after another so the last choice
+  // is the one that stays.
+  const requestedDurationRef = useRef<HomepageTripDuration | null>(null);
+  const saveQueueRef = useRef<Promise<unknown>>(Promise.resolve());
+  // A queued save runs later, so it reads the newest preferences then: Settings
+  // may have changed party size or transport while it waited.
+  const userRef = useRef(user);
+  userRef.current = user;
+  const savedDuration = user?.user_metadata?.preferences?.tripDuration;
+  const pendingSavesRef = useRef(0);
+  const latestSaveRef = useRef(0);
+  useEffect(() => {
+    // While saves are queued the ref is the truth; the account value lags.
+    if (pendingSavesRef.current === 0) requestedDurationRef.current = null;
+  }, [user?.id, savedDuration]);
+  const saveLastDuration = useCallback(
+    (duration: HomepageTripDuration) => {
+      if (!user || !updateUserProfile) return;
+      const current =
+        requestedDurationRef.current ??
+        normalizeHomepageTripDuration(
+          user.user_metadata?.preferences?.tripDuration,
+        );
+      if (current === duration) return;
+      requestedDurationRef.current = duration;
+      const seq = ++latestSaveRef.current;
+      pendingSavesRef.current += 1;
+      const forget = () => {
+        // A failed save must not block trying the same length again, unless a
+        // newer request has been made since.
+        if (latestSaveRef.current === seq) requestedDurationRef.current = null;
+      };
+      // updateUserProfile reports its own failures; a failed save only means
+      // the next visit starts on the previous value.
+      saveQueueRef.current = saveQueueRef.current
+        .then(async () => {
+          const latest = userRef.current?.user_metadata?.preferences ?? {};
+          const result = await updateUserProfile({
+            preferences: { ...latest, tripDuration: duration },
+          });
+          if (result?.error) forget();
+        })
+        .catch(forget)
+        .finally(() => {
+          pendingSavesRef.current -= 1;
+        });
+    },
+    [user, updateUserProfile],
+  );
+
   const applyPlannerState = useCallback(() => {
     setAppliedState(draftState);
     setHasUserApplied(true);
@@ -254,7 +311,8 @@ export function HomePlannerStateProvider({
       draftState.publicModes,
     );
     onTransportPreferencesPersist?.(transportSelection);
-  }, [draftState, onTransportPreferencesPersist]);
+    saveLastDuration(draftState.tripDuration);
+  }, [draftState, onTransportPreferencesPersist, saveLastDuration]);
 
   const resetRefinements = useCallback(() => {
     setDraftState((previous) => ({
@@ -297,6 +355,8 @@ export function HomePlannerStateProvider({
       setDraftState((previous) => ({ ...previous, ...presetFields }));
       setAppliedState(next);
       setHasUserApplied(true);
+      if (presetFields.tripDuration)
+        saveLastDuration(presetFields.tripDuration);
       // Only presets that choose transport may overwrite the saved preference.
       if (intent === "train" || intent === "drive") {
         onTransportPreferencesPersist?.(
@@ -308,7 +368,7 @@ export function HomePlannerStateProvider({
         );
       }
     },
-    [appliedState, onTransportPreferencesPersist],
+    [appliedState, onTransportPreferencesPersist, saveLastDuration],
   );
 
   const applyPlannerChange = useCallback(
@@ -317,6 +377,7 @@ export function HomePlannerStateProvider({
       setDraftState((previous) => ({ ...previous, ...fields }));
       setAppliedState(next);
       setHasUserApplied(true);
+      if (fields.tripDuration) saveLastDuration(fields.tripDuration);
       if (
         fields.publicTransport !== undefined ||
         fields.carMode !== undefined ||
@@ -331,7 +392,7 @@ export function HomePlannerStateProvider({
         );
       }
     },
-    [appliedState, onTransportPreferencesPersist],
+    [appliedState, onTransportPreferencesPersist, saveLastDuration],
   );
 
   const setVibe = useCallback((vibe: string) => {

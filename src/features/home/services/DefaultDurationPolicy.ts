@@ -16,5 +16,5 @@ export function getDefaultTripDuration({
   currentTime: _currentTime = new Date(),
   timeZone: _timeZone = "Asia/Tokyo",
 }: DefaultDurationOptions): HomepageTripDuration {
-  return "halfDay";
+  return "fullDay";
 }

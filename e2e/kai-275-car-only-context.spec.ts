@@ -166,8 +166,11 @@ test("KAI-275 Personal-Car-only survives Home → View more → Explore → Dest
       page.locator('[data-testid="destination-card-travel-time"]').count(),
     )
     .toBeGreaterThan(0);
+  // The origin place itself legitimately reads "Already there" with a pin.
   const rowIcons = page
-    .locator('[data-testid="destination-card-travel-time"] svg')
+    .locator('[data-testid="destination-card-travel-time"]')
+    .filter({ hasNotText: "Already there" })
+    .locator("svg")
     .evaluateAll((svgs) => svgs.map((svg) => svg.getAttribute("class") ?? ""));
   const classes = await rowIcons;
   expect(classes.some((c) => c.includes("lucide-car"))).toBe(true);
