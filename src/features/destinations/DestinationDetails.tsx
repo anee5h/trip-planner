@@ -1089,7 +1089,7 @@ export default function DestinationDetails() {
   const formatGroundTime = (mode: GroundMode): string => {
     if (sameOriginAnchorDestination) return copy.alreadyThere;
     const estimate = displayableGroundEstimateFor(mode);
-    if (!estimate) return "";
+    if (!estimate) return copy.transportUnavailable;
     return formatTravelEstimateLabel(estimate, locale);
   };
 

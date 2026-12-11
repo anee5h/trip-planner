@@ -1040,6 +1040,22 @@ describe("DestinationDetails transport rows", () => {
     },
   );
 
+  it("keeps the selected car cost row and shows one concise note when its route time is unsupported", async () => {
+    render("/destinations/himeji-castle", {
+      carMode: "rental",
+      publicModes: [],
+      partySize: 2,
+      duration: "fullDay",
+    });
+    await act(async () => {
+      await flush(80);
+    });
+
+    const text = host.textContent ?? "";
+    expect(text).toContain("Rental Car");
+    expect(text.match(/No route estimate from this origin/g)).toHaveLength(1);
+  });
+
   it("projects a provider-backed rental-car cost through the production seam", async () => {
     carRefinementState.routes = providerCarRoute;
     carRefinementState.status = "provider-backed";
