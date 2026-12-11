@@ -139,6 +139,9 @@ vi.mock("../components/DestinationPlanningSection", () => ({
     partySize?: number;
     duration?: string;
     budgetTier?: "economy" | "standard" | "comfortable" | "luxury";
+    budget?: number | null;
+    carMode?: string;
+    publicModes?: string[];
     carRoute?: CarRoundTripRoute;
     carCostOptions?: Record<string, unknown>;
     travelDate?: string;
@@ -151,6 +154,7 @@ vi.mock("../components/DestinationPlanningSection", () => ({
     planningState.partySize = props.partySize;
     planningState.duration = props.duration;
     planningState.budgetTier = props.budgetTier;
+    planningState.budget = props.budget;
     planningState.carRoute = props.carRoute;
     planningState.carCostOptions = props.carCostOptions;
     planningState.travelDate = props.travelDate;
@@ -168,6 +172,9 @@ vi.mock("../components/DestinationPlanningSection", () => ({
         activeTransportMode={props.selectedTransport}
         duration={props.duration as TripDuration | undefined}
         budgetTier={props.budgetTier}
+        budget={props.budget}
+        carMode={props.carMode}
+        publicModes={props.publicModes}
         visitDate={props.travelDate}
         admissionSelection={selectionWithPartyComposition(
           props.admissionSelection,
@@ -309,6 +316,7 @@ const planningState = vi.hoisted(() => ({
   duration: undefined as string | undefined,
   budgetTier: undefined as
     "economy" | "standard" | "comfortable" | "luxury" | undefined,
+  budget: undefined as number | null | undefined,
   carRoute: undefined as CarRoundTripRoute | undefined,
   carCostOptions: undefined as Record<string, unknown> | undefined,
   travelDate: undefined as string | undefined,
@@ -392,6 +400,7 @@ beforeEach(() => {
   planningState.partySize = undefined;
   planningState.duration = undefined;
   planningState.budgetTier = undefined;
+  planningState.budget = undefined;
   planningState.carRoute = undefined;
   planningState.carCostOptions = undefined;
   planningState.travelDate = undefined;
@@ -953,6 +962,7 @@ describe("DestinationDetails transport rows", () => {
       publicModes: ["flight"],
       transportMode: "flight",
       budgetTier: "economy",
+      budget: 50000,
     });
     await act(async () => {
       await flush(80);
@@ -960,6 +970,37 @@ describe("DestinationDetails transport rows", () => {
 
     expect(planningState.selectedTransport).toBe("flight");
     expect(planningState.budgetTier).toBe("economy");
+    expect(planningState.budget).toBe(50000);
+  });
+
+  it("uses the linked Explore budget cap and respects an explicit no-limit state", async () => {
+    render("/destinations/yokohama-city", {
+      carMode: "none",
+      publicModes: ["train"],
+      transportMode: "train",
+      budgetTier: "comfortable",
+      budget: 200000,
+    });
+    await act(async () => {
+      await flush(80);
+    });
+
+    const budgetNote = host.querySelector('[data-testid="budget-fit-note"]');
+    expect(budgetNote?.textContent).toContain("¥200,000");
+    expect(budgetNote?.textContent).not.toContain("¥100,000");
+
+    act(() => root.unmount());
+    root = createRoot(host);
+    render("/destinations/yokohama-city", {
+      carMode: "none",
+      publicModes: ["train"],
+      transportMode: "train",
+      budget: null,
+    });
+    await act(async () => {
+      await flush(80);
+    });
+    expect(host.querySelector('[data-testid="budget-fit-note"]')).toBeNull();
   });
 
   it.each([

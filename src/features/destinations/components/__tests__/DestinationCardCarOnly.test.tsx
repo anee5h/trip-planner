@@ -265,6 +265,7 @@ describe("KAI-275 DestinationCard transport selection", () => {
         partySize: 2,
         duration: "fullDay" as TripDuration,
         budgetTier: "economy",
+        budgetCap: 177777,
         resolvedBudgetEstimate,
         ferryTemporal: { travelDate: new Date("2026-10-01T12:00:00") },
       },
@@ -283,9 +284,29 @@ describe("KAI-275 DestinationCard transport selection", () => {
     expect(probe).toContain('"publicModes":[]');
     expect(probe).toContain('"transportMode":"my_car"');
     expect(probe).toContain('"budgetTier":"economy"');
+    expect(probe).toContain('"budget":177777');
     expect(probe).toContain('"partySize":2');
     expect(probe).toContain('"duration":"fullDay"');
     expect(probe).toContain('"travelDate":"2026-10-01"');
+  });
+
+  it("preserves an explicit no-limit budget choice for destination details", async () => {
+    const container = await renderAt("/destinations?budgetTier=any", {
+      budgetCap: null,
+    });
+    const link = container.querySelector(
+      'a[href*="/destinations/kamakura-city"]',
+    ) as HTMLAnchorElement | null;
+    expect(link).not.toBeNull();
+    await act(async () => {
+      link!.dispatchEvent(new MouseEvent("click", { bubbles: true }));
+    });
+
+    const stateValue = JSON.parse(
+      container.querySelector("[data-testid=location-probe]")?.textContent ??
+        "{}",
+    ).state as Record<string, unknown>;
+    expect(stateValue).toHaveProperty("budget", null);
   });
 
   it("forwards the admission date and child count to the destination page", async () => {

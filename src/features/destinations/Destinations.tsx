@@ -1781,6 +1781,11 @@ export default function Destinations() {
                           budgetTier={
                             budgetTier === "any" ? undefined : budgetTier
                           }
+                          budgetCap={
+                            budgetTier === "any" || budgetTier === "luxury"
+                              ? null
+                              : maxBudget
+                          }
                           resolvedBudgetEstimate={resolvedEstimate ?? undefined}
                           conditionLabel={
                             condition

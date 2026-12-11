@@ -31,6 +31,26 @@ describe("VisitDurationPolicy", () => {
     expect(resolvePlanningCategory(entComplex)).toBe("entertainment_complex");
   });
 
+  it("uses lake and city kinds before attraction tags for curated windows", () => {
+    const lake = {
+      id: "lake-sagami",
+      kind: "lake",
+      categories: ["Lake", "Nature", "Theme Park"],
+      recommendedVisitHours: { min: 2, max: 4 },
+    } as unknown as Destination;
+    const city = {
+      id: "takaoka",
+      kind: "city",
+      categories: ["City", "Shrine", "History"],
+      recommendedVisitHours: { min: 5, max: 12 },
+    } as unknown as Destination;
+
+    expect(resolvePlanningCategory(lake)).toBe("generic");
+    expect(getEffectiveVisitDuration(lake).source).toBe("curated");
+    expect(resolvePlanningCategory(city)).toBe("generic");
+    expect(getEffectiveVisitDuration(city).source).toBe("curated");
+  });
+
   it("uses valid curated hours when within hard limits", () => {
     const validDest = {
       id: "shrine",

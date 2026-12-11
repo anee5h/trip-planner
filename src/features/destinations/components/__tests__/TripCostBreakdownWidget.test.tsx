@@ -18,6 +18,10 @@ import type { GeneratedPlanCostResult } from "@/shared/services/budget/Generated
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
 
 const translationState = vi.hoisted(() => ({ locale: "en" as "en" | "ja" }));
+const alternativeFixtures = vi.hoisted(() => ({
+  candidates: [] as unknown[],
+  selected: [] as unknown[],
+}));
 
 // ── Mock heavy dependencies ───────────────────────────────────────────────────
 vi.mock("react-i18next", () => ({
@@ -106,8 +110,23 @@ vi.mock("react-i18next", () => ({
 }));
 
 vi.mock("react-router-dom", () => ({
-  useLocation: () => ({ pathname: "/destinations" }),
-  Link: ({ children }: { children: React.ReactNode }) => children,
+  useLocation: () => ({
+    pathname: "/destinations/test-dest",
+    search: "?budgetTier=comfortable&duration=2d1n",
+  }),
+  Link: ({
+    children,
+    to,
+    state,
+  }: {
+    children: React.ReactNode;
+    to: unknown;
+    state: unknown;
+  }) => (
+    <a data-destination-link={JSON.stringify({ ...(to as object), state })}>
+      {children}
+    </a>
+  ),
 }));
 
 vi.mock("lucide-react", () => ({
@@ -266,8 +285,8 @@ vi.mock("@/shared/services/budget/BudgetService", () => ({
 vi.mock(
   "@/shared/services/recommendation/DestinationCombinationService",
   () => ({
-    findLowerCostAlternativeCandidates: () => [],
-    selectLowerCostAlternatives: () => [],
+    findLowerCostAlternativeCandidates: () => alternativeFixtures.candidates,
+    selectLowerCostAlternatives: () => alternativeFixtures.selected,
   }),
 );
 
@@ -276,7 +295,7 @@ vi.mock("@/shared/services/place/PlaceCatalog", () => ({
 }));
 
 vi.mock("@/shared/utils/placeLabels", () => ({
-  formatPlaceName: (name: string) => name,
+  formatPlaceName: (place: { name: string }) => place.name,
 }));
 
 vi.mock("@/shared/services/analytics/RecommendationAnalyticsService", () => ({
@@ -361,6 +380,8 @@ afterEach(() => {
   root = undefined;
   host = undefined;
   vi.restoreAllMocks();
+  alternativeFixtures.candidates = [];
+  alternativeFixtures.selected = [];
 });
 
 function renderWidget(props: {
@@ -369,6 +390,19 @@ function renderWidget(props: {
   duration?: "shortOuting" | "halfDay" | "fullDay" | "2d1n" | "3d2n";
   partySize?: number;
   activeTransportMode?: string;
+  visitDate?: string;
+  budgetTier?: "economy" | "standard" | "comfortable" | "luxury";
+  budget?: number | null;
+  travelDate?: string;
+  childCount?: number;
+  carMode?: string;
+  publicModes?: string[];
+  admissionSelection?: {
+    productId?: string;
+    adultCount?: number;
+    childCount?: number;
+  };
+  catalogue?: Destination[];
   defaultExpanded?: boolean;
 }) {
   translationState.locale = props.locale ?? "en";
@@ -382,8 +416,17 @@ function renderWidget(props: {
         locale={props.locale ?? "en"}
         partySize={props.partySize ?? 2}
         activeTransportMode={props.activeTransportMode ?? "train"}
+        visitDate={props.visitDate}
         defaultExpanded={props.defaultExpanded ?? false}
         duration={props.duration ?? "fullDay"}
+        budgetTier={props.budgetTier}
+        budget={props.budget}
+        travelDate={props.travelDate}
+        childCount={props.childCount}
+        carMode={props.carMode}
+        publicModes={props.publicModes}
+        admissionSelection={props.admissionSelection}
+        catalogue={props.catalogue}
       />,
     );
   });
@@ -392,6 +435,57 @@ function renderWidget(props: {
 
 // ── Tests ─────────────────────────────────────────────────────────────────────
 describe("TripCostBreakdownWidget canonical duration", () => {
+  it("carries estimate context to lower-cost alternatives without venue tickets", () => {
+    const alternative = {
+      ...testDestination,
+      id: "lower-cost-alternative",
+      name: "Lower Cost Alternative",
+      heroImage: "/alternative.jpg",
+    } as Destination;
+    alternativeFixtures.candidates = [alternative];
+    alternativeFixtures.selected = [alternative];
+
+    const container = renderWidget({
+      partySize: 3,
+      activeTransportMode: "train",
+      duration: "2d1n",
+      visitDate: "2026-11-15",
+      budgetTier: "comfortable",
+      budget: 200000,
+      travelDate: "2026-11-14",
+      childCount: 1,
+      carMode: "none",
+      publicModes: ["train", "shinkansen"],
+      admissionSelection: {
+        productId: "original-venue-ticket",
+        adultCount: 2,
+        childCount: 1,
+      },
+      catalogue: [testDestination, alternative],
+      defaultExpanded: true,
+    });
+    const link = container.querySelector("[data-destination-link]");
+    expect(link).not.toBeNull();
+
+    const linkTo = JSON.parse(
+      link?.getAttribute("data-destination-link") ?? "{}",
+    ) as { search: string; state: Record<string, unknown> };
+    expect(linkTo.search).toBe("?budgetTier=comfortable&duration=2d1n");
+    expect(linkTo.state).toMatchObject({
+      carMode: "none",
+      publicModes: ["train", "shinkansen"],
+      transportMode: "train",
+      budgetTier: "comfortable",
+      budget: 200000,
+      partySize: 3,
+      childCount: 1,
+      duration: "2d1n",
+      travelDate: "2026-11-14",
+      estimateVisitDate: "2026-11-15",
+    });
+    expect(linkTo.state).not.toHaveProperty("admissionSelection");
+  });
+
   it("does not recalculate on an unrelated parent rerender with a stable selection", () => {
     const estimateSpy = vi.spyOn(
       tripEstimateEngine,

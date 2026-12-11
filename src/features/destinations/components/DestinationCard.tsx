@@ -130,6 +130,8 @@ interface DestinationCardProps {
   resolvedBudgetEstimate?: ExploreBudgetEstimate;
   /** Budget profile used to resolve the visible Explore estimate. */
   budgetTier?: BudgetTier;
+  /** Exact party-total cap; null means Explore explicitly has no cap. */
+  budgetCap?: number | null;
   availableTimeHours?: number;
   /** Overnight trip-area summary shown on the card's compact duration line. */
   overnightSummary?: OvernightCardSummary;
@@ -168,6 +170,7 @@ function DestinationCard({
   publicModes,
   resolvedBudgetEstimate,
   budgetTier,
+  budgetCap,
   availableTimeHours,
   overnightSummary,
   conditionLabel,
@@ -385,6 +388,7 @@ function DestinationCard({
       duration === undefined &&
       displayedBudgetMode === undefined &&
       budgetTier === undefined &&
+      budgetCap === undefined &&
       travelDate === undefined &&
       linkedChildCount === undefined
     ) {
@@ -394,6 +398,7 @@ function DestinationCard({
       ...(hasTransport ? { carMode, publicModes } : {}),
       ...(displayedBudgetMode ? { transportMode: displayedBudgetMode } : {}),
       ...(budgetTier ? { budgetTier } : {}),
+      ...(budgetCap !== undefined ? { budget: budgetCap } : {}),
       ...(partySize !== undefined ? { partySize } : {}),
       ...(duration !== undefined ? { duration } : {}),
       ...(travelDate ? { travelDate } : {}),
@@ -407,6 +412,7 @@ function DestinationCard({
     publicModes,
     displayedBudgetMode,
     budgetTier,
+    budgetCap,
     partySize,
     duration,
     explicitTravelDate,

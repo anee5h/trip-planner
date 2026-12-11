@@ -63,6 +63,11 @@ export function resolvePlanningCategory(dest: Destination): PlanningCategory {
   const k = (dest.kind || "").toLowerCase();
   const cats = (dest.categories || []).map((c) => c.toLowerCase());
 
+  // These records describe a whole place, even when their tags also mention
+  // attractions inside it. Do not apply one tagged attraction's visit limits
+  // to the curated exploration window for the lake or city.
+  if (k === "lake" || k === "city") return "generic";
+
   if (k === "theme_park" || cats.includes("theme park")) return "theme_park";
   if (
     cats.includes("entertainment") ||

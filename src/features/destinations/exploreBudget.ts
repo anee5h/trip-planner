@@ -4,6 +4,7 @@ import {
   type DestinationTripFacts,
 } from "@/shared/services/recommendation/DestinationTripFactsService";
 import { getValidModes } from "@/shared/services/recommendation/RecommendationScorer";
+import { matchesPersonalizedDayTripDuration } from "@/shared/services/recommendation/TripDurationService";
 import type { BudgetTier } from "@/shared/types/planner";
 import type { TripDuration } from "@/shared/types/tripDuration";
 import type { TransportZoneId } from "@/shared/types/transportTopology";
@@ -94,10 +95,11 @@ function evaluateForMode(
 /**
  * Resolve the one budget estimate Explore should use for a destination.
  *
- * With an origin, only `getValidModes` results are candidates. Among those
- * candidates the lowest bounded ceiling wins, with getValidModes order as the
- * deterministic tie-break. Without an origin, the result is explicitly
- * on-site-only and has no synthetic transport mode.
+ * With an origin, only `getValidModes` results are exposed as valid modes. A
+ * selected duration further limits estimate candidates to modes that pass
+ * the shared duration gate; the lowest bounded ceiling wins among them, with
+ * getValidModes order as the deterministic tie-break. Without an origin, the
+ * result is explicitly on-site-only and has no synthetic transport mode.
  */
 export function resolveExploreBudgetEstimate(
   destination: Destination,
@@ -120,6 +122,21 @@ export function resolveExploreBudgetEstimate(
     context.originZoneId,
     context.ferryTemporal,
   );
+  const estimateModes =
+    context.duration === "any"
+      ? validModes
+      : validModes.filter((mode) =>
+          matchesPersonalizedDayTripDuration(
+            destination,
+            {
+              homeStationCoords: originCoords,
+              originZoneId: context.originZoneId,
+              ferryTemporal: context.ferryTemporal,
+            },
+            [mode],
+            context.duration,
+          ),
+        );
   // KAI-275 follow-up: prefer a COMPLETE estimate (any complete total beats
   // a partial), but retain the cheapest PARTIAL estimate as a fallback so
   // restricted-tier filtering and card display can evaluate the KNOWN
@@ -127,7 +144,7 @@ export function resolveExploreBudgetEstimate(
   // (#326: no ORS during discovery → origin-car transport unknown).
   let best: ExploreBudgetEstimate | null = null;
   let bestPartial: ExploreBudgetEstimate | null = null;
-  for (const mode of validModes) {
+  for (const mode of estimateModes) {
     const facts = evaluateForMode(destination, context, mode);
     const estimate = facts.cost;
     if (estimate.completeness === "unavailable") continue;

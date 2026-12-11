@@ -43,7 +43,7 @@ describe("Explore shared budget estimate", () => {
       ALL_PUBLIC_MODES,
       NAKAYAMA,
     );
-    const day = resolveExploreBudgetEstimate(destination, context("fullDay"));
+    const day = resolveExploreBudgetEstimate(destination, context("any"));
     const weekend = resolveExploreBudgetEstimate(destination, context("2d1n"));
 
     expect(day).not.toBeNull();
@@ -64,7 +64,7 @@ describe("Explore shared budget estimate", () => {
               mode,
               partySize: 2,
               homeCoords: NAKAYAMA,
-              duration: "fullDay",
+              duration: "any",
             }).total!.max,
         ),
       ),
@@ -74,13 +74,40 @@ describe("Explore shared budget estimate", () => {
     );
   });
 
+  it("chooses a duration-feasible mode when the cheapest route is too slow", () => {
+    const destination = destinations.find(
+      (candidate) => candidate.id === "fushimi-inari-taisha",
+    );
+    expect(destination).toBeDefined();
+    if (!destination) return;
+
+    const shortOutingContext: ExploreBudgetContext = {
+      originCoords: { lat: 34.7335, lng: 135.5001 },
+      originZoneId: "mainland-honshu",
+      carMode: "none",
+      publicModes: ["train", "shinkansen"],
+      partySize: 2,
+      duration: "shortOuting",
+    };
+    const resolved = resolveExploreBudgetEstimate(
+      destination,
+      shortOutingContext,
+    );
+
+    expect(resolved?.validModes).toEqual(
+      expect.arrayContaining(["train", "shinkansen"]),
+    );
+    expect(resolved?.mode).toBe("shinkansen");
+    expect(resolved?.facts?.mode).toBe("shinkansen");
+  });
+
   it("counts the Tsukiji access fare once when the origin rail covers it", () => {
     const destination = destinations.find(
       (candidate) => candidate.id === "tsukiji-outer-market",
     )!;
     const originCoords = { lat: 35.6812, lng: 139.7671 };
     const railContext = {
-      ...context("fullDay"),
+      ...context("any"),
       originCoords,
       publicModes: ["train"],
       partySize: 1,

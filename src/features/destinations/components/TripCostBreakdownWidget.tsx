@@ -68,6 +68,13 @@ export interface TripCostBreakdownWidgetProps {
   planCostBreakdown?: GeneratedPlanCostResult;
   duration?: TripDuration;
   budgetTier?: BudgetTier;
+  /** Active party-total ceiling; null means the current trip is uncapped. */
+  budget?: number | null;
+  /** Original trip date (visitDate may be a generated plan's stop date). */
+  travelDate?: string;
+  childCount?: number;
+  carMode?: string;
+  publicModes?: string[];
   /** Optional full catalogue snapshot for lower-cost alternative lookup. */
   catalogue?: Destination[];
   /** Triggered when the user expands the breakdown (e.g. to load full catalogue). */
@@ -107,6 +114,11 @@ export function TripCostBreakdownWidget({
   planCostBreakdown,
   duration = "fullDay",
   budgetTier,
+  budget,
+  travelDate,
+  childCount,
+  carMode,
+  publicModes,
   catalogue,
   onExpand,
 }: TripCostBreakdownWidgetProps) {
@@ -1024,6 +1036,22 @@ export function TripCostBreakdownWidget({
                         to={{
                           pathname: `/destinations/${alt.id}`,
                           search: location.search,
+                        }}
+                        state={{
+                          ...(carMode !== undefined ? { carMode } : {}),
+                          ...(publicModes !== undefined ? { publicModes } : {}),
+                          ...(activeTransportMode
+                            ? { transportMode: activeTransportMode }
+                            : {}),
+                          ...(budgetTier ? { budgetTier } : {}),
+                          ...(budget !== undefined ? { budget } : {}),
+                          partySize,
+                          ...(childCount !== undefined ? { childCount } : {}),
+                          duration,
+                          ...(travelDate ? { travelDate } : {}),
+                          ...(visitDate
+                            ? { estimateVisitDate: visitDate }
+                            : {}),
                         }}
                         className="flex items-center gap-3 p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-emerald-700/50 transition-all group bg-slate-50/50 dark:bg-slate-800/40"
                       >

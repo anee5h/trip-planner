@@ -145,6 +145,9 @@ interface DestinationDetailPlanTripProps {
   scheduledTransitOriginProductId: "toei-oedo-shinjuku-nishiguchi" | undefined;
   duration: TripDuration;
   budgetTier?: BudgetTier;
+  budget: number | null;
+  carMode: string;
+  publicModes: string[];
   planningCarRoute: CarRoundTripRoute | undefined;
   planningCarCostOptions: PersonalCarCostOptions | undefined;
   setGeneratedPlan: Dispatch<any>;
@@ -170,6 +173,9 @@ export function DestinationDetailPlanTrip({
   scheduledTransitOriginProductId,
   duration,
   budgetTier,
+  budget,
+  carMode,
+  publicModes,
   planningCarRoute,
   planningCarCostOptions,
   setGeneratedPlan,
@@ -228,6 +234,9 @@ export function DestinationDetailPlanTrip({
             scheduledOriginProductId={scheduledTransitOriginProductId}
             duration={duration}
             budgetTier={budgetTier}
+            budget={budget}
+            carMode={carMode}
+            publicModes={publicModes}
             carRoute={planningCarRoute}
             carCostOptions={planningCarCostOptions}
             onPlanGenerated={setGeneratedPlan}

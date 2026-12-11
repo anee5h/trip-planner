@@ -57,6 +57,9 @@ interface DestinationPlanningSectionProps {
   scheduledOriginProductId?: string;
   duration?: TripDuration;
   budgetTier?: BudgetTier;
+  budget?: number | null;
+  carMode?: string;
+  publicModes?: string[];
   carRoute?: CarRoundTripRoute;
   carCostOptions?: PersonalCarCostOptions | RentalCarCostOptions;
   onSaveToItinerary: (plan?: DayPlan) => void;
@@ -114,6 +117,9 @@ export function DestinationPlanningSection({
   scheduledOriginProductId,
   duration = "fullDay",
   budgetTier,
+  budget,
+  carMode,
+  publicModes,
   carRoute,
   carCostOptions,
   onSaveToItinerary,
@@ -687,6 +693,11 @@ export function DestinationPlanningSection({
         carCostOptions={carCostOptions}
         compactUnavailableCost={compactUnavailableCost}
         ferryTemporal={ferryTemporal}
+        carMode={carMode}
+        publicModes={publicModes}
+        budget={budget}
+        travelDate={travelDate}
+        childCount={liveChildCount ?? childCount}
         duration={duration}
         budgetTier={budgetTier}
         visitDate={costContextVisitDate}

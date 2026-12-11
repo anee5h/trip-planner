@@ -346,9 +346,12 @@ export default function DestinationDetails() {
     vibe?: string;
     /** @deprecated Use vibe. */
     tripType?: string;
-    budget?: number;
+    /** null means the linked Explore choice explicitly has no cap. */
+    budget?: number | null;
     /** Planned travel date (ISO) forwarded from the planner. */
     travelDate?: string;
+    /** Exact date used by a generated stop's displayed estimate. */
+    estimateVisitDate?: string;
     duration?: TripDuration;
   } | null;
   const [partySizeOverride, setPartySizeOverride] = useState<{
@@ -465,15 +468,17 @@ export default function DestinationDetails() {
       user?.user_metadata?.preferences?.publicModes,
     ],
   );
-  const activeBudget =
-    navState?.budget !== undefined && navState.budget !== null
-      ? Number.isFinite(navState.budget)
-        ? navState.budget
-        : undefined
-      : hasExplicitTripContext
-        ? budgetCapYen(tripContext.budget)
-        : (user?.user_metadata?.preferences?.budget ??
-          BUDGET_TIER_LIMITS.standard);
+  const hasLinkedBudget =
+    navState !== null &&
+    Object.prototype.hasOwnProperty.call(navState, "budget");
+  const activeBudget = hasLinkedBudget
+    ? typeof navState.budget === "number" && Number.isFinite(navState.budget)
+      ? navState.budget
+      : undefined
+    : hasExplicitTripContext
+      ? budgetCapYen(tripContext.budget)
+      : (user?.user_metadata?.preferences?.budget ??
+        BUDGET_TIER_LIMITS.standard);
   const activeBudgetTier = navState?.budgetTier;
   const activeTravelDate =
     navState?.travelDate ??
@@ -482,10 +487,9 @@ export default function DestinationDetails() {
       : undefined);
   // Estimates match Explore's day-one date; generated plans still price each
   // stop on its own day from the unmodified travel date.
-  const estimateVisitDate = resolveEstimateVisitDate(
-    activeTravelDate,
-    duration,
-  );
+  const estimateVisitDate =
+    navState?.estimateVisitDate ??
+    resolveEstimateVisitDate(activeTravelDate, duration);
 
   const {
     isVisited,
@@ -2176,6 +2180,9 @@ export default function DestinationDetails() {
               scheduledTransitOriginProductId={scheduledTransitOriginProductId}
               duration={duration}
               budgetTier={activeBudgetTier}
+              budget={activeBudget ?? null}
+              carMode={activeCarMode}
+              publicModes={activePublicModes}
               planningCarRoute={planningCarRoute}
               planningCarCostOptions={planningCarCostOptions}
               setGeneratedPlan={setGeneratedPlan}
