@@ -646,6 +646,30 @@ describe("HomeMatchCard — canonical travel-time truth", () => {
     ).not.toBeNull();
   });
 
+  it("keeps travel time and cost on separate single-line rows (KAI-441)", async () => {
+    const { HomeMatchCard } = await import("../HomeMatchCard");
+    const scored = {
+      ...seikoMuseum,
+      estimatedCostRange: [8000, 12000],
+      estimatedCostQuality: "estimated",
+    } as unknown as Destination;
+
+    await act(async () => {
+      root.render(<HomeMatchCard destination={scored} rank={1} />);
+    });
+
+    const rows = Array.from(host.querySelectorAll("div.flex-nowrap"));
+    const timeRow = rows.find((row) =>
+      row.querySelector('[data-testid="home-journey-scope"]'),
+    );
+    const costRow = rows.find((row) => row.textContent?.includes("¥8k–12k"));
+    expect(timeRow).toBeDefined();
+    expect(costRow).toBeDefined();
+    expect(timeRow).not.toBe(costRow);
+    expect(timeRow!.textContent).not.toContain("¥8k–12k");
+    expect(costRow!.querySelector("div.flex-wrap")).toBeNull();
+  });
+
   it("does not foreground a generic rating reason when no contextual reason exists", async () => {
     const { HomeMatchCard } = await import("../HomeMatchCard");
     const scored = {
