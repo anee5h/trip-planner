@@ -410,7 +410,7 @@ describe("DestinationCard responsive content", () => {
     expect(host.textContent).toContain("home.transportModes.travelUnavailable");
   });
 
-  it("omits unavailable travel, cost, and visit-range fallbacks when requested", () => {
+  it("omits unsupported facts while keeping a valid curated visit range", () => {
     const unsupportedDestination = {
       ...destination,
       id: "shibuya-nearby-unsupported-estimates",
@@ -448,25 +448,46 @@ describe("DestinationCard responsive content", () => {
           </MemoryRouter>,
         ),
       );
+
+      expect(
+        host.querySelector('[data-testid="destination-card-travel-time"]'),
+      ).toBeNull();
+      const visitDuration = host.querySelector(
+        '[data-testid="destination-card-visit-duration"]',
+      );
+      expect(visitDuration?.hasAttribute("hidden")).toBe(false);
+      expect(visitDuration?.textContent).toContain("5–11h visit");
+      expect(
+        host
+          .querySelector('[data-testid="destination-card-cost-row"]')
+          ?.hasAttribute("hidden"),
+      ).toBe(true);
+
+      const destinationWithoutCuratedHours = {
+        ...unsupportedDestination,
+        id: "shibuya-nearby-missing-curated-hours",
+        recommendedVisitHours: undefined,
+      } as Destination;
+      act(() =>
+        root!.render(
+          <MemoryRouter>
+            <DestinationCard
+              destination={destinationWithoutCuratedHours}
+              omitUnsupportedTripFacts
+            />
+          </MemoryRouter>,
+        ),
+      );
+      expect(
+        host
+          .querySelector('[data-testid="destination-card-visit-duration"]')
+          ?.hasAttribute("hidden"),
+      ).toBe(true);
     } finally {
       travelSpy.mockRestore();
       durationSpy.mockRestore();
       budgetSpy.mockRestore();
     }
-
-    expect(
-      host.querySelector('[data-testid="destination-card-travel-time"]'),
-    ).toBeNull();
-    expect(
-      host
-        .querySelector('[data-testid="destination-card-visit-duration"]')
-        ?.hasAttribute("hidden"),
-    ).toBe(true);
-    expect(
-      host
-        .querySelector('[data-testid="destination-card-cost-row"]')
-        ?.hasAttribute("hidden"),
-    ).toBe(true);
   });
 
   it.each([

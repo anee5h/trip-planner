@@ -927,7 +927,11 @@ function DestinationCard({
                   })()}
                   <div
                     data-testid="destination-card-visit-duration"
-                    hidden={omitUnsupportedTripFacts && !durationEst}
+                    hidden={
+                      omitUnsupportedTripFacts &&
+                      !durationEst &&
+                      !hasValidVisitHours
+                    }
                     className={`hidden min-w-0 items-center whitespace-normal md:flex ${compact ? "" : "md:col-span-2"}`}
                   >
                     <Timer className="mr-1.5 size-3.5 shrink-0 text-slate-500 md:size-4" />
