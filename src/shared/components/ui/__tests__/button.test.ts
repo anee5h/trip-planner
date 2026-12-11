@@ -29,4 +29,19 @@ describe("Button radius (KAI-468)", () => {
     expect(rule).toContain("[data-keep-radius]");
     expect(rule).toMatch(/border-radius:\s*2px/);
   });
+
+  it("gives text fields and the shared Input/Select the same corner", () => {
+    const css = readFileSync("src/index.css", "utf8");
+    expect(css).toMatch(/Text fields share the button corner/);
+    expect(css).toMatch(/textarea,\s*select/);
+    expect(readFileSync("tailwind.config.js", "utf8")).toMatch(
+      /control:\s*"2px"/,
+    );
+    expect(
+      readFileSync("src/shared/components/ui/input.tsx", "utf8"),
+    ).toContain("rounded-control");
+    expect(
+      readFileSync("src/shared/components/ui/select.tsx", "utf8"),
+    ).toContain("rounded-control");
+  });
 });

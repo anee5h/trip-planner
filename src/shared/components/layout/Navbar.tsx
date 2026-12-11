@@ -428,7 +428,7 @@ export default function Navbar() {
           <nav className="hidden items-center gap-1 md:flex lg:gap-1.5">
             <Link
               to="/destinations"
-              className={`flex items-center gap-1.5 rounded-lg border px-2 py-1.5 text-xs font-semibold transition-all lg:px-3 lg:text-sm ${
+              className={`flex items-center gap-1.5 rounded-control border px-2 py-1.5 text-xs font-semibold transition-all lg:px-3 lg:text-sm ${
                 isDestinationsActive
                   ? "border-emerald-700/25 bg-emerald-50 font-bold text-emerald-700 shadow-2xs dark:bg-emerald-950/60 dark:text-emerald-300"
                   : "border-transparent text-slate-600 hover:bg-slate-100/60 hover:text-emerald-700 dark:text-slate-300 dark:hover:bg-slate-800/50 dark:hover:text-emerald-400"
@@ -439,7 +439,7 @@ export default function Navbar() {
             </Link>
             <Link
               to="/collections"
-              className={`hidden items-center gap-1.5 rounded-lg border px-3 py-1.5 text-sm font-semibold transition-all lg:flex ${
+              className={`hidden items-center gap-1.5 rounded-control border px-3 py-1.5 text-sm font-semibold transition-all lg:flex ${
                 isCollectionsActive
                   ? "border-emerald-700/25 bg-emerald-50 font-bold text-emerald-700 shadow-2xs dark:bg-emerald-950/60 dark:text-emerald-300"
                   : "border-transparent text-slate-600 hover:bg-slate-100/60 hover:text-emerald-700 dark:text-slate-300 dark:hover:bg-slate-800/50 dark:hover:text-emerald-400"
@@ -450,7 +450,7 @@ export default function Navbar() {
             </Link>
             <Link
               to="/my-trips"
-              className={`flex items-center gap-1.5 rounded-lg border px-2 py-1.5 text-xs font-semibold transition-all lg:px-3 lg:text-sm ${
+              className={`flex items-center gap-1.5 rounded-control border px-2 py-1.5 text-xs font-semibold transition-all lg:px-3 lg:text-sm ${
                 isTripsActive
                   ? "border-emerald-700/25 bg-emerald-50 font-bold text-emerald-700 shadow-2xs dark:bg-emerald-950/60 dark:text-emerald-300"
                   : "border-transparent text-slate-600 hover:bg-slate-100/60 hover:text-emerald-700 dark:text-slate-300 dark:hover:bg-slate-800/50 dark:hover:text-emerald-400"
@@ -461,7 +461,7 @@ export default function Navbar() {
             </Link>
             <Link
               to="/passport"
-              className={`flex items-center gap-1.5 rounded-lg border px-2 py-1.5 text-xs font-semibold transition-all lg:px-3 lg:text-sm ${
+              className={`flex items-center gap-1.5 rounded-control border px-2 py-1.5 text-xs font-semibold transition-all lg:px-3 lg:text-sm ${
                 isPassportActive
                   ? "border-emerald-700/25 bg-emerald-50 font-bold text-emerald-700 shadow-2xs dark:bg-emerald-950/60 dark:text-emerald-300"
                   : "border-transparent text-slate-600 hover:bg-slate-100/60 hover:text-emerald-700 dark:text-slate-300 dark:hover:bg-slate-800/50 dark:hover:text-emerald-400"
