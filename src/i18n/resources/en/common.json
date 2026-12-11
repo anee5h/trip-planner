@@ -1050,7 +1050,8 @@
       "removeBudget": "Remove the budget limit",
       "clearInterests": "Clear interests",
       "resetAll": "Reset all filters",
-      "closest": "{{count}} places match if you {{change}}. Closest:",
+      "closest_one": "{{count}} place matches if you {{change}}. Closest:",
+      "closest_other": "{{count}} places match if you {{change}}. Closest:",
       "closestChange": {
         "clearSearch": "clear the search",
         "clearPlaces": "search all of Japan",

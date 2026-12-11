@@ -1050,7 +1050,8 @@
       "removeBudget": "予算の上限を外す",
       "clearInterests": "興味をクリア",
       "resetAll": "条件をすべてリセット",
-      "closest": "{{change}}と{{count}}件が当てはまります。いちばん近い候補:",
+      "closest_one": "{{change}}と{{count}}件が当てはまります。いちばん近い候補:",
+      "closest_other": "{{change}}と{{count}}件が当てはまります。いちばん近い候補:",
       "closestChange": {
         "clearSearch": "検索を解除する",
         "clearPlaces": "日本全国から探す",
