@@ -44,7 +44,11 @@ describe("swipeTarget (KAI-442)", () => {
 });
 
 describe("ExploreMapPreview", () => {
-  function mount(activeId: string, onActiveChange = vi.fn()) {
+  function mount(
+    activeId: string,
+    onActiveChange = vi.fn(),
+    locale: "en" | "ja" = "en",
+  ) {
     const host = document.createElement("div");
     document.body.appendChild(host);
     const root = createRoot(host);
@@ -56,7 +60,7 @@ describe("ExploreMapPreview", () => {
             activeId={activeId}
             onActiveChange={onActiveChange}
             onClose={vi.fn()}
-            locale="en"
+            locale={locale}
           />
         </MemoryRouter>,
       ),
@@ -84,6 +88,13 @@ describe("ExploreMapPreview", () => {
     const sheet = host.querySelector('[data-testid="explore-map-preview"]')!;
     expect(sheet.className).toContain("max-h-[calc(100dvh-");
     expect(sheet.className).toContain("overflow-y-auto");
+    act(() => root.unmount());
+    host.remove();
+  });
+
+  it("shows the category in Japanese in the JA locale", () => {
+    const { host, root } = mount("a", vi.fn(), "ja");
+    expect(host.textContent).not.toContain("City");
     act(() => root.unmount());
     host.remove();
   });

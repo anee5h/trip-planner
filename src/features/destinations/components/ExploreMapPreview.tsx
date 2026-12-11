@@ -4,7 +4,11 @@ import { useTranslation } from "react-i18next";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import type { Destination } from "@/shared/types/destination";
 import { BucketListButton } from "@/shared/components/ui/BucketListButton";
-import { formatPlaceName, formatPrefecture } from "@/shared/utils/placeLabels";
+import {
+  formatPlaceName,
+  formatPrefecture,
+  localizePlaceLabel,
+} from "@/shared/utils/placeLabels";
 import { photoSubject } from "@/shared/utils/photoCredit";
 
 const SWIPE_PX = 48;
@@ -150,7 +154,12 @@ export default function ExploreMapPreview({
             {name}
           </Link>
           <p className="line-clamp-1 text-xs font-semibold text-slate-600 dark:text-slate-300">
-            {[formatPrefecture(place.prefecture, locale), place.categories?.[0]]
+            {[
+              formatPrefecture(place.prefecture, locale),
+              place.categories?.[0]
+                ? localizePlaceLabel(place.categories[0], locale)
+                : undefined,
+            ]
               .filter(Boolean)
               .join(" · ")}
           </p>
