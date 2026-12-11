@@ -893,6 +893,8 @@
     "dayPlan": {
       "hubBadge": "Hub local tour",
       "poiBadge": "POI itinerary",
+      "visitDuration": "Visit duration: {{duration}}",
+      "visitDurationUnavailable": "Visit duration unavailable",
       "person": "person",
       "people": "people"
     },

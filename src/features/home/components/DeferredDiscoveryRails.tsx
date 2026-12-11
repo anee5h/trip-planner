@@ -300,6 +300,7 @@ export default function DeferredDiscoveryRails({
         partySize={partySize}
         carMode={carMode}
         publicModes={publicModes}
+        budgetTier={budgetTier}
         travelDate={travelDate}
         duration={tripDuration}
       />
@@ -310,6 +311,7 @@ export default function DeferredDiscoveryRails({
         partySize={partySize}
         carMode={carMode}
         publicModes={publicModes}
+        budgetTier={budgetTier}
         travelDate={travelDate}
         duration={tripDuration}
       />
@@ -319,6 +321,7 @@ export default function DeferredDiscoveryRails({
         partySize={partySize}
         carMode={carMode}
         publicModes={publicModes}
+        budgetTier={budgetTier}
         travelDate={travelDate}
         duration={tripDuration}
       />
@@ -332,6 +335,7 @@ export default function DeferredDiscoveryRails({
         partySize={partySize}
         carMode={carMode}
         publicModes={publicModes}
+        budgetTier={budgetTier}
         travelDate={travelDate}
         duration={tripDuration}
       />
@@ -341,6 +345,7 @@ export default function DeferredDiscoveryRails({
         partySize={partySize}
         carMode={carMode}
         publicModes={publicModes}
+        budgetTier={budgetTier}
         travelDate={travelDate}
         duration={tripDuration}
       />
@@ -353,6 +358,7 @@ export default function DeferredDiscoveryRails({
         partySize={partySize}
         carMode={carMode}
         publicModes={publicModes}
+        budgetTier={budgetTier}
         travelDate={travelDate}
         duration={tripDuration}
       />

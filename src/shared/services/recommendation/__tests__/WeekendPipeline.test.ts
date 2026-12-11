@@ -309,6 +309,8 @@ describe("runRecommendationPipeline — weekend mode", () => {
   it("origin forecast temperature never changes day-trip ranking", () => {
     const d = dest({
       id: "origin-temp-neutral",
+      kind: "theme_park",
+      categories: ["Theme Park"],
       transportOptions: { train: 40 },
       recommendedVisitHours: { min: 8, max: 9 },
     });
@@ -605,6 +607,8 @@ describe("visit-duration matching", () => {
   it("halfDay returns results matching the visit-time band", () => {
     const d = dest({
       id: "half-day-dest",
+      kind: "museum",
+      categories: ["Museum"],
       recommendedVisitHours: { min: 3, max: 5 },
       transportOptions: { train: 60 },
     });
@@ -621,6 +625,8 @@ describe("visit-duration matching", () => {
   it("fullDay returns results matching the visit-time band", () => {
     const d = dest({
       id: "full-day-dest",
+      kind: "theme_park",
+      categories: ["Theme Park"],
       recommendedVisitHours: { min: 6, max: 8 },
       transportOptions: { train: 90 },
     });

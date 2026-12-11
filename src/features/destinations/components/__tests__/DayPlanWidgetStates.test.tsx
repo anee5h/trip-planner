@@ -1,12 +1,13 @@
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeAll, describe, expect, it, vi } from "vitest";
 import type { Destination } from "@/shared/types/destination";
+import i18n from "@/i18n";
 import { DayPlanWidget } from "../DayPlanWidget";
 
 /**
  * KAI-121 delayed-loader component test: the DayPlanWidget must render a
- * loading state while the full catalogue is pending, the Est. duration
+ * loading state while the full catalogue is pending, the visit-duration
  * entry after it loads, and an explicit retry/error state on failure.
  * "Catalogue not loaded yet" must never permanently hide the widget or
  * render the ineligible message.
@@ -15,6 +16,10 @@ import { DayPlanWidget } from "../DayPlanWidget";
 
 let root: Root | undefined;
 let host: HTMLDivElement | undefined;
+
+beforeAll(async () => {
+  await i18n.changeLanguage("en");
+});
 
 afterEach(() => {
   act(() => root?.unmount());
@@ -72,7 +77,7 @@ describe("KAI-121 DayPlanWidget catalogue states", () => {
     expect(host!.textContent).not.toBe("");
   });
 
-  it("after load, the Est. duration entry appears for an eligible destination", () => {
+  it("after load, the visit-duration entry appears for an eligible destination", () => {
     render(
       <DayPlanWidget
         destination={mockPoi}
@@ -82,7 +87,7 @@ describe("KAI-121 DayPlanWidget catalogue states", () => {
       />,
     );
     const text = host!.textContent ?? "";
-    expect(text).toContain("Est. duration:");
+    expect(text).toContain("Visit duration:");
   });
 
   it("offers wider-area planning when the nearby candidate set is too small", () => {
@@ -103,8 +108,8 @@ describe("KAI-121 DayPlanWidget catalogue states", () => {
   });
 
   it.each([
-    ["en", "Est. duration: ~2 hours", "2–2"],
-    ["ja", "推奨所要時間: 約2時間", "2〜2"],
+    ["en", "Visit duration: 2 hours", "2–2"],
+    ["ja", "滞在時間：2時間", "2〜2"],
   ] as const)(
     "collapses an equal visit-duration range in %s",
     (locale, expectedLabel, repeatedRange) => {
@@ -122,6 +127,27 @@ describe("KAI-121 DayPlanWidget catalogue states", () => {
       expect(text).not.toContain(repeatedRange);
     },
   );
+
+  it("hides the type fallback when curated visit hours are implausible", () => {
+    const outlierPoi = {
+      ...mockPoi,
+      id: "outlier-observation-deck",
+      kind: "attraction",
+      categories: ["Observation Deck"],
+      recommendedVisitHours: { min: 8, max: 16 },
+    } as unknown as Destination;
+    render(
+      <DayPlanWidget
+        destination={outlierPoi}
+        eligible={true}
+        catalogueLoading={false}
+        catalogueError={null}
+      />,
+    );
+
+    expect(host!.textContent).toContain("Visit duration unavailable");
+    expect(host!.textContent).not.toContain("~1–3 hours");
+  });
 
   it("load failure presents an explicit retry/error state", () => {
     render(

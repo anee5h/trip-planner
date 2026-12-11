@@ -34,6 +34,7 @@ import {
   isOvernightDuration,
   type TripDuration as CanonicalTripDuration,
 } from "@/shared/types/tripDuration";
+import { getEffectiveVisitDuration } from "./VisitDurationPolicy";
 
 /** Extra uncertainty allowance applied only to estimated one-way travel. */
 export const ESTIMATED_TRAVEL_PADDING_MINUTES = 30;
@@ -84,17 +85,15 @@ export function getBand(hours: number): CanonicalTripDuration {
 }
 
 /**
- * Pure visit-duration band using only published recommendedVisitHours.
+ * Visit-duration band from the effective curated-or-bounded policy.
  * Changing origin must not change the result.
  */
 export type VisitDuration = "shortOuting" | "halfDay" | "fullDay";
 
 export function getVisitBand(destination: Destination): VisitDuration | null {
   if (!destination.recommendedVisitHours) return null;
-  const hours =
-    (destination.recommendedVisitHours.min +
-      destination.recommendedVisitHours.max) /
-    2;
+  const visit = getEffectiveVisitDuration(destination);
+  const hours = (visit.minMins + visit.maxMins) / 120;
   if (hours < 2.5) return "shortOuting";
   if (hours < 5) return "halfDay";
   return "fullDay";
@@ -503,9 +502,10 @@ export function estimateTripDuration(
   // source. `totalTripHours` is deprecated and may already include travel
   // from a fixed origin, so it can never be used as a visit fallback.
   if (!destination.recommendedVisitHours) return null;
+  const effectiveVisit = getEffectiveVisitDuration(destination);
   const visitRange: [number, number] = [
-    destination.recommendedVisitHours.min,
-    destination.recommendedVisitHours.max,
+    effectiveVisit.minMins / 60,
+    effectiveVisit.maxMins / 60,
   ];
 
   let totalRangeHours: [number, number];
@@ -629,9 +629,10 @@ export function estimateDayTripDuration(
     return null;
   }
 
+  const effectiveVisit = getEffectiveVisitDuration(destination);
   const visitRange: [number, number] = [
-    destination.recommendedVisitHours.min,
-    destination.recommendedVisitHours.max,
+    effectiveVisit.minMins / 60,
+    effectiveVisit.maxMins / 60,
   ];
   const bestTravelMinutes = getDecisionOneWayMinutes(travel.estimate);
   const feasibilityTravelMinutes =

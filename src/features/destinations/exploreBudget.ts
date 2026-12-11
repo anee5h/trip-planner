@@ -1,8 +1,10 @@
+import type { TripEstimateResult } from "@/shared/services/budget/tripEstimateEngine";
 import {
-  calculateTripEstimateForVisit,
-  type TripEstimateResult,
-} from "@/shared/services/budget/tripEstimateEngine";
+  evaluateDestinationTripFacts,
+  type DestinationTripFacts,
+} from "@/shared/services/recommendation/DestinationTripFactsService";
 import { getValidModes } from "@/shared/services/recommendation/RecommendationScorer";
+import { matchesPersonalizedDayTripDuration } from "@/shared/services/recommendation/TripDurationService";
 import type { BudgetTier } from "@/shared/types/planner";
 import type { TripDuration } from "@/shared/types/tripDuration";
 import type { TransportZoneId } from "@/shared/types/transportTopology";
@@ -19,6 +21,8 @@ export interface ExploreBudgetContext {
   publicModes: readonly string[];
   partySize: number;
   duration: TripDuration;
+  /** Whether Explore's duration selection also gates estimate modes. */
+  filterModesByDuration?: boolean;
   visitDate?: string;
   childCount?: number;
   admissionSelection?: AdmissionPriceSelection;
@@ -30,6 +34,7 @@ export interface ExploreBudgetEstimate {
   readonly mode?: string;
   readonly estimate: TripEstimateResult;
   readonly validModes: readonly string[];
+  readonly facts?: DestinationTripFacts;
 }
 
 export type ExploreEstimateScope =
@@ -67,31 +72,35 @@ export function getExploreEstimateScope(
   return "partial_origin_unavailable";
 }
 
-function calculateForMode(
+function evaluateForMode(
   destination: Destination,
   context: ExploreBudgetContext,
   mode?: string,
-): TripEstimateResult {
-  return calculateTripEstimateForVisit({
-    dest: destination,
+): DestinationTripFacts {
+  return evaluateDestinationTripFacts({
+    destination,
+    modes: mode ? [mode] : [],
     ...(mode ? { mode } : {}),
+    homeStationCoords: context.originCoords,
+    originZoneId: context.originZoneId,
     partySize: context.partySize,
-    homeCoords: context.originCoords ?? undefined,
-    includeOriginTravel: Boolean(context.originCoords),
     duration: context.duration,
     visitDate: context.visitDate,
     childCount: context.childCount,
     admissionSelection: context.admissionSelection,
     budgetTier: context.budgetTier,
     ferryTemporal: context.ferryTemporal,
+    includeOriginTravel: Boolean(context.originCoords),
   });
 }
 
 /**
  * Resolve the one budget estimate Explore should use for a destination.
  *
- * With an origin, only `getValidModes` results are candidates. Among those
- * candidates the lowest bounded ceiling wins, with getValidModes order as the
+ * With an origin, only `getValidModes` results are exposed as valid modes. If
+ * `filterModesByDuration` is enabled, the selected duration further limits
+ * estimate candidates to modes that pass the shared duration gate; the
+ * lowest bounded ceiling wins among them, with getValidModes order as the
  * deterministic tie-break. Without an origin, the result is explicitly
  * on-site-only and has no synthetic transport mode.
  */
@@ -101,8 +110,10 @@ export function resolveExploreBudgetEstimate(
 ): ExploreBudgetEstimate | null {
   const originCoords = context.originCoords ?? undefined;
   if (!originCoords) {
-    const estimate = calculateForMode(destination, context);
-    return estimate.total ? { estimate, validModes: [] } : null;
+    const facts = evaluateForMode(destination, context);
+    return facts.cost.total
+      ? { estimate: facts.cost, validModes: [], facts }
+      : null;
   }
 
   const validModes = getValidModes(
@@ -114,6 +125,21 @@ export function resolveExploreBudgetEstimate(
     context.originZoneId,
     context.ferryTemporal,
   );
+  const estimateModes =
+    !context.filterModesByDuration || context.duration === "any"
+      ? validModes
+      : validModes.filter((mode) =>
+          matchesPersonalizedDayTripDuration(
+            destination,
+            {
+              homeStationCoords: originCoords,
+              originZoneId: context.originZoneId,
+              ferryTemporal: context.ferryTemporal,
+            },
+            [mode],
+            context.duration,
+          ),
+        );
   // KAI-275 follow-up: prefer a COMPLETE estimate (any complete total beats
   // a partial), but retain the cheapest PARTIAL estimate as a fallback so
   // restricted-tier filtering and card display can evaluate the KNOWN
@@ -121,20 +147,21 @@ export function resolveExploreBudgetEstimate(
   // (#326: no ORS during discovery → origin-car transport unknown).
   let best: ExploreBudgetEstimate | null = null;
   let bestPartial: ExploreBudgetEstimate | null = null;
-  for (const mode of validModes) {
-    const estimate = calculateForMode(destination, context, mode);
+  for (const mode of estimateModes) {
+    const facts = evaluateForMode(destination, context, mode);
+    const estimate = facts.cost;
     if (estimate.completeness === "unavailable") continue;
     if (!estimate.total) {
       if (
         !bestPartial ||
         estimate.knownSubtotal[1] < bestPartial.estimate.knownSubtotal[1]
       ) {
-        bestPartial = { mode, estimate, validModes };
+        bestPartial = { mode, estimate, validModes, facts };
       }
       continue;
     }
     if (!best || estimate.total.max < best.estimate.total!.max) {
-      best = { mode, estimate, validModes };
+      best = { mode, estimate, validModes, facts };
     }
   }
   return best ?? bestPartial;

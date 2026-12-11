@@ -615,6 +615,7 @@ export default function Destinations() {
         publicModes: effectivePublicModes,
         partySize,
         duration: tripDuration,
+        filterModesByDuration: true,
         visitDate: estimateVisitDate,
         childCount: estimateChildCount,
         budgetTier: budgetTier === "any" ? undefined : budgetTier,
@@ -1745,6 +1746,7 @@ export default function Destinations() {
                         publicModes: resolvedPublicModes,
                         partySize,
                         duration: tripDuration,
+                        filterModesByDuration: true,
                         visitDate: estimateVisitDate,
                         childCount: estimateChildCount,
                         budgetTier:
@@ -1778,6 +1780,14 @@ export default function Destinations() {
                           visitDate={estimateVisitDate}
                           childCount={estimateChildCount}
                           carMode={carMode}
+                          budgetTier={
+                            budgetTier === "any" ? undefined : budgetTier
+                          }
+                          budgetCap={
+                            budgetTier === "any" || budgetTier === "luxury"
+                              ? null
+                              : maxBudget
+                          }
                           resolvedBudgetEstimate={resolvedEstimate ?? undefined}
                           conditionLabel={
                             condition

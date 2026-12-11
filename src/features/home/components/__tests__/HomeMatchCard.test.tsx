@@ -295,6 +295,7 @@ describe("HomeMatchCard — Tokyo 23 Wards group card", () => {
                   partySize={2}
                   duration="fullDay"
                   budget={42000}
+                  budgetTier="economy"
                   tripType="nature"
                 />
               }
@@ -325,6 +326,7 @@ describe("HomeMatchCard — Tokyo 23 Wards group card", () => {
       duration: "fullDay",
       vibe: "nature",
       budget: 42000,
+      budgetTier: "economy",
     });
 
     act(() => root.unmount());

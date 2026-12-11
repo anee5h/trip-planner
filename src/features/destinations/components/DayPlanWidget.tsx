@@ -45,6 +45,10 @@ import {
 import { recommendationAnalytics } from "@/shared/services/analytics/RecommendationAnalyticsService";
 import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
 import { visitDateForStep } from "@/shared/services/budget/GeneratedPlanCostService";
+import {
+  formatEffectiveVisitDuration,
+  hasCuratedVisitDuration,
+} from "@/shared/services/recommendation/VisitDurationPolicy";
 import { NewYearClosureNotice } from "@/shared/components/travel/NewYearClosureNotice";
 import type { TripDuration } from "@/shared/types/tripDuration";
 import { useTranslation } from "react-i18next";
@@ -557,28 +561,12 @@ export function DayPlanWidget({
       ? `${localizedDestination.name} 周辺モデルコース`
       : `Plan around ${destination.name}`;
 
-  const visitMinHours = destination.recommendedVisitHours?.min;
-  const visitMaxHours = destination.recommendedVisitHours?.max;
-  const suitableDurationHours = Math.round(
-    ((visitMinHours || 2) + (visitMaxHours || 4)) / 2,
-  );
-  // Upper bound must come from the visit-hours data (not a hardcoded 8) so
-  // the range is always monotonic: 6–12h hubs render "~9–12 hours".
-  const suitableDurationMaxHours = visitMaxHours
-    ? Math.round(visitMaxHours)
-    : 8;
-  const isSingleDurationEstimate =
-    visitMinHours !== undefined &&
-    visitMaxHours !== undefined &&
-    visitMinHours === visitMaxHours;
-  const suitableDurationLabel =
-    locale === "ja"
-      ? isSingleDurationEstimate
-        ? `推奨所要時間: 約${suitableDurationHours}時間`
-        : `推奨所要時間: 約${suitableDurationHours}〜${suitableDurationMaxHours}時間`
-      : isSingleDurationEstimate
-        ? `Est. duration: ~${suitableDurationHours} ${suitableDurationHours === 1 ? "hour" : "hours"}`
-        : `Est. duration: ~${suitableDurationHours}–${suitableDurationMaxHours} hours`;
+  const suitableDurationLabel = hasCuratedVisitDuration(destination)
+    ? t("destination.dayPlan.visitDuration", {
+        duration: formatEffectiveVisitDuration(destination, locale),
+        lng: locale,
+      })
+    : t("destination.dayPlan.visitDurationUnavailable", { lng: locale });
 
   return (
     <Card className="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden rounded-2xl focus:outline-none focus:ring-2 focus:ring-emerald-500/50">

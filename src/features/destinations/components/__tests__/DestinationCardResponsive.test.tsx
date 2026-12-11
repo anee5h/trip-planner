@@ -217,7 +217,7 @@ describe("DestinationCard responsive content", () => {
       name: "Explicit origin",
       nameJa: "明示的な出発地",
       coordinates: { lat: 34.6937, lng: 135.5023 },
-    } as Destination;
+    } as unknown as Destination;
 
     act(() =>
       root.render(
@@ -456,7 +456,12 @@ describe("DestinationCard responsive content", () => {
         '[data-testid="destination-card-visit-duration"]',
       );
       expect(visitDuration?.hasAttribute("hidden")).toBe(false);
-      expect(visitDuration?.textContent).toContain("5–11h visit");
+      expect(visitDuration?.textContent).toContain(
+        "destination.dayPlan.visitDuration",
+      );
+      expect(visitDuration?.textContent).not.toContain(
+        "destination.dayPlan.visitDurationUnavailable",
+      );
       expect(
         host
           .querySelector('[data-testid="destination-card-cost-row"]')
@@ -487,6 +492,59 @@ describe("DestinationCard responsive content", () => {
       travelSpy.mockRestore();
       durationSpy.mockRestore();
       budgetSpy.mockRestore();
+    }
+  });
+
+  it("does not display an implausible curated range as a type fallback", () => {
+    const outlierDestination = {
+      ...destination,
+      id: "outlier-shrine",
+      kind: "shrine",
+      role: "anchor",
+      categories: ["Shrine"],
+      recommendedVisitHours: { min: 0.1, max: 0.2 },
+    } as unknown as Destination;
+    const travelSpy = vi
+      .spyOn(TripDurationService, "getDayTripTravelDurationEvidence")
+      .mockReturnValue({ evidence: "unknown" });
+    const durationSpy = vi
+      .spyOn(TripDurationService, "estimateDayTripDuration")
+      .mockReturnValue(null);
+
+    try {
+      act(() =>
+        root.render(
+          <MemoryRouter>
+            <DestinationCard destination={outlierDestination} />
+          </MemoryRouter>,
+        ),
+      );
+      const visitDuration = host.querySelector(
+        '[data-testid="destination-card-visit-duration"]',
+      );
+      expect(visitDuration?.textContent).toContain(
+        "destination.dayPlan.visitDurationUnavailable",
+      );
+      expect(visitDuration?.textContent).not.toContain("~");
+
+      act(() =>
+        root.render(
+          <MemoryRouter>
+            <DestinationCard
+              destination={outlierDestination}
+              omitUnsupportedTripFacts
+            />
+          </MemoryRouter>,
+        ),
+      );
+      expect(
+        host
+          .querySelector('[data-testid="destination-card-visit-duration"]')
+          ?.hasAttribute("hidden"),
+      ).toBe(true);
+    } finally {
+      travelSpy.mockRestore();
+      durationSpy.mockRestore();
     }
   });
 

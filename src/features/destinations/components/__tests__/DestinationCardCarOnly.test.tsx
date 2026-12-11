@@ -243,7 +243,20 @@ describe("KAI-275 DestinationCard transport selection", () => {
     expect(icons.some((c) => c.includes("lucide-map-pin"))).toBe(false);
   });
 
-  it("link state preserves carMode, publicModes, partySize, duration, and travelDate", async () => {
+  it("link state preserves the resolved mode, budget tier, and planner context", async () => {
+    const estimate = calculateTripEstimate({
+      dest: destination,
+      mode: "my_car",
+      partySize: 2,
+      homeCoords: state.homeStationCoords,
+      includeOriginTravel: true,
+      duration: "fullDay",
+    });
+    const resolvedBudgetEstimate: ExploreBudgetEstimate = {
+      mode: "my_car",
+      validModes: ["my_car"],
+      estimate,
+    };
     const container = await renderAt(
       "/destinations?car=my_car&mode=none&party=2&partySize=2&duration=fullDay&date=2026-10-01",
       {
@@ -251,6 +264,9 @@ describe("KAI-275 DestinationCard transport selection", () => {
         publicModes: [],
         partySize: 2,
         duration: "fullDay" as TripDuration,
+        budgetTier: "economy",
+        budgetCap: 177777,
+        resolvedBudgetEstimate,
         ferryTemporal: { travelDate: new Date("2026-10-01T12:00:00") },
       },
     );
@@ -266,9 +282,31 @@ describe("KAI-275 DestinationCard transport selection", () => {
     )?.textContent;
     expect(probe).toContain('"carMode":"my_car"');
     expect(probe).toContain('"publicModes":[]');
+    expect(probe).toContain('"transportMode":"my_car"');
+    expect(probe).toContain('"budgetTier":"economy"');
+    expect(probe).toContain('"budget":177777');
     expect(probe).toContain('"partySize":2');
     expect(probe).toContain('"duration":"fullDay"');
     expect(probe).toContain('"travelDate":"2026-10-01"');
+  });
+
+  it("preserves an explicit no-limit budget choice for destination details", async () => {
+    const container = await renderAt("/destinations?budgetTier=any", {
+      budgetCap: null,
+    });
+    const link = container.querySelector(
+      'a[href*="/destinations/kamakura-city"]',
+    ) as HTMLAnchorElement | null;
+    expect(link).not.toBeNull();
+    await act(async () => {
+      link!.dispatchEvent(new MouseEvent("click", { bubbles: true }));
+    });
+
+    const stateValue = JSON.parse(
+      container.querySelector("[data-testid=location-probe]")?.textContent ??
+        "{}",
+    ).state as Record<string, unknown>;
+    expect(stateValue).toHaveProperty("budget", null);
   });
 
   it("forwards the admission date and child count to the destination page", async () => {

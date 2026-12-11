@@ -32,6 +32,8 @@ export function resolveCompareEstimate(
       publicModes: tripContext.publicModes,
       partySize: tripContext.partySize,
       duration: tripContext.duration,
+      // Compare keeps saved destinations independent of Explore eligibility.
+      filterModesByDuration: false,
       visitDate,
       ferryTemporal,
       childCount,

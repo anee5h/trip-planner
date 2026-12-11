@@ -30,6 +30,7 @@ import type {
 import { useFullCatalogue } from "@/shared/hooks/useFullCatalogue";
 import { hasLoadedFullIndex } from "@/shared/services/place/PlaceCatalog";
 import type { TripDuration } from "@/shared/types/tripDuration";
+import type { BudgetTier } from "@/shared/types/planner";
 
 interface DestinationPlanningSectionProps {
   destination: Destination;
@@ -55,6 +56,10 @@ interface DestinationPlanningSectionProps {
   /** Optional exact origin identity for the scheduled planner seam. */
   scheduledOriginProductId?: string;
   duration?: TripDuration;
+  budgetTier?: BudgetTier;
+  budget?: number | null;
+  carMode?: string;
+  publicModes?: string[];
   carRoute?: CarRoundTripRoute;
   carCostOptions?: PersonalCarCostOptions | RentalCarCostOptions;
   onSaveToItinerary: (plan?: DayPlan) => void;
@@ -111,6 +116,10 @@ export function DestinationPlanningSection({
   onPartySizeChange,
   scheduledOriginProductId,
   duration = "fullDay",
+  budgetTier,
+  budget,
+  carMode,
+  publicModes,
   carRoute,
   carCostOptions,
   onSaveToItinerary,
@@ -409,6 +418,7 @@ export function DestinationPlanningSection({
               carRoute,
               carCostOptions,
               ferryTemporal,
+              budgetTier,
             },
           )
         : undefined,
@@ -423,6 +433,7 @@ export function DestinationPlanningSection({
       carRoute,
       carCostOptions,
       ferryTemporal,
+      budgetTier,
     ],
   );
   const livePlan = useMemo(
@@ -682,7 +693,13 @@ export function DestinationPlanningSection({
         carCostOptions={carCostOptions}
         compactUnavailableCost={compactUnavailableCost}
         ferryTemporal={ferryTemporal}
+        carMode={carMode}
+        publicModes={publicModes}
+        budget={budget}
+        travelDate={travelDate}
+        childCount={liveChildCount ?? childCount}
         duration={duration}
+        budgetTier={budgetTier}
         visitDate={costContextVisitDate}
         admissionSelection={primaryAdmissionSelection}
         hasGeneratedPlan={hasValidGeneratedPlan}

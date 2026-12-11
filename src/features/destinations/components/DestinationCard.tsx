@@ -4,6 +4,7 @@ import { useTranslation } from "react-i18next";
 import { LazyImage } from "@/shared/components/ui/LazyImage";
 import { BucketListButton } from "@/shared/components/ui/BucketListButton";
 import type { Destination } from "@/shared/types/destination";
+import type { BudgetTier } from "@/shared/types/planner";
 import type { JourneyScope } from "@/shared/types/journey";
 import type { Collection } from "@/shared/types/collection";
 import CollectionBadge from "@/shared/components/ui/CollectionBadge";
@@ -57,6 +58,10 @@ import {
   formatTripDurationLabel,
   getDayTripTravelDurationEvidence,
 } from "@/shared/services/recommendation/TripDurationService";
+import {
+  formatEffectiveVisitDuration,
+  hasCuratedVisitDuration,
+} from "@/shared/services/recommendation/VisitDurationPolicy";
 import { getValidModes } from "@/shared/services/recommendation/RecommendationScorer";
 import { useLocale } from "@/shared/context/LocaleContext";
 import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
@@ -123,6 +128,10 @@ interface DestinationCardProps {
   publicModes?: string[];
   /** Explore's cached estimate shared by filtering, sorting, and display. */
   resolvedBudgetEstimate?: ExploreBudgetEstimate;
+  /** Budget profile used to resolve the visible Explore estimate. */
+  budgetTier?: BudgetTier;
+  /** Exact party-total cap; null means Explore explicitly has no cap. */
+  budgetCap?: number | null;
   availableTimeHours?: number;
   /** Overnight trip-area summary shown on the card's compact duration line. */
   overnightSummary?: OvernightCardSummary;
@@ -160,6 +169,8 @@ function DestinationCard({
   carMode,
   publicModes,
   resolvedBudgetEstimate,
+  budgetTier,
+  budgetCap,
   availableTimeHours,
   overnightSummary,
   conditionLabel,
@@ -269,18 +280,10 @@ function DestinationCard({
   // Beta product decision (KAI-89): the overall destination score is hidden
   // from all user-facing surfaces; scoreMetadata stays internal (rubric,
   // provenance, gates) and never affects ranking.
-  const visitHours = destination.recommendedVisitHours;
-  const hasValidVisitHours = Boolean(
-    visitHours &&
-    Number.isFinite(visitHours.min) &&
-    Number.isFinite(visitHours.max) &&
-    visitHours.min >= 0 &&
-    visitHours.min <= visitHours.max,
-  );
-
   const scoredDestination = destination as Partial<ScoredDestination>;
   const match = scoredDestination.match;
   const isOvernight = isOvernightDuration(duration);
+  const hasCuratedVisitHours = hasCuratedVisitDuration(destination);
   const overnightCapacity = getOvernightCapacityThresholds(duration);
   const strongestReason = getPrimaryDisplayReason(match?.reasons ?? [], {
     overnight: isOvernight,
@@ -326,40 +329,6 @@ function DestinationCard({
     explicitTravelDate && duration && isOvernightDuration(duration)
       ? deriveTripDates(explicitTravelDate, duration).endDate
       : undefined;
-  const linkState = useMemo(() => {
-    const hasTransport = carMode !== undefined || publicModes !== undefined;
-    const travelDate =
-      (hasTicketOptions ? visitDate : undefined) ?? explicitTravelDate;
-    const linkedChildCount = hasTicketOptions ? childCount : undefined;
-    if (
-      !hasTransport &&
-      partySize === undefined &&
-      duration === undefined &&
-      travelDate === undefined &&
-      linkedChildCount === undefined
-    ) {
-      return undefined;
-    }
-    return {
-      ...(hasTransport ? { carMode, publicModes } : {}),
-      ...(partySize !== undefined ? { partySize } : {}),
-      ...(duration !== undefined ? { duration } : {}),
-      ...(travelDate ? { travelDate } : {}),
-      ...(linkedChildCount !== undefined
-        ? { childCount: linkedChildCount }
-        : {}),
-    };
-  }, [
-    hasTicketOptions,
-    carMode,
-    publicModes,
-    partySize,
-    duration,
-    explicitTravelDate,
-    visitDate,
-    childCount,
-  ]);
-
   const activeCollections = (destination.collections || [])
     .map((m) => getCollectionById(m.collectionId))
     .filter((c): c is Collection => Boolean(c));
@@ -408,6 +377,48 @@ function DestinationCard({
   const budgetMode = resolvedBudgetEstimate?.mode;
   const displayedBudgetMode =
     budgetMode && validModes.includes(budgetMode) ? budgetMode : undefined;
+  const linkState = useMemo(() => {
+    const hasTransport = carMode !== undefined || publicModes !== undefined;
+    const travelDate =
+      (hasTicketOptions ? visitDate : undefined) ?? explicitTravelDate;
+    const linkedChildCount = hasTicketOptions ? childCount : undefined;
+    if (
+      !hasTransport &&
+      partySize === undefined &&
+      duration === undefined &&
+      displayedBudgetMode === undefined &&
+      budgetTier === undefined &&
+      budgetCap === undefined &&
+      travelDate === undefined &&
+      linkedChildCount === undefined
+    ) {
+      return undefined;
+    }
+    return {
+      ...(hasTransport ? { carMode, publicModes } : {}),
+      ...(displayedBudgetMode ? { transportMode: displayedBudgetMode } : {}),
+      ...(budgetTier ? { budgetTier } : {}),
+      ...(budgetCap !== undefined ? { budget: budgetCap } : {}),
+      ...(partySize !== undefined ? { partySize } : {}),
+      ...(duration !== undefined ? { duration } : {}),
+      ...(travelDate ? { travelDate } : {}),
+      ...(linkedChildCount !== undefined
+        ? { childCount: linkedChildCount }
+        : {}),
+    };
+  }, [
+    hasTicketOptions,
+    carMode,
+    publicModes,
+    displayedBudgetMode,
+    budgetTier,
+    budgetCap,
+    partySize,
+    duration,
+    explicitTravelDate,
+    visitDate,
+    childCount,
+  ]);
   // KAI-278 same-origin semantics: when the destination shares the canonical
   // origin anchor (Tokyo Station -> Tokyo Station), there is no journey to
   // estimate. Skip the origin-aware engine call entirely so a raw 14-19 min
@@ -427,11 +438,19 @@ function DestinationCard({
       originZoneId: journeyOriginZoneId,
       ferryTemporal,
     };
-    const pricedTravel = displayedBudgetMode
-      ? getDayTripTravelDurationEvidence(destination, context, [
-          displayedBudgetMode,
-        ]).estimate
-      : undefined;
+    const resolvedTravel =
+      !isLocalAccessJourney &&
+      displayedBudgetMode &&
+      resolvedBudgetEstimate?.mode === displayedBudgetMode
+        ? resolvedBudgetEstimate.facts?.travel.estimate
+        : undefined;
+    const pricedTravel =
+      resolvedTravel ??
+      (displayedBudgetMode
+        ? getDayTripTravelDurationEvidence(destination, context, [
+            displayedBudgetMode,
+          ]).estimate
+        : undefined);
     return (
       pricedTravel ??
       getDayTripTravelDurationEvidence(destination, context, validModes)
@@ -441,11 +460,13 @@ function DestinationCard({
     isOvernight,
     sameOriginAnchor,
     destination,
+    isLocalAccessJourney,
     journeyOriginCoords,
     journeyOriginZoneId,
     ferryTemporal,
     validModes,
     displayedBudgetMode,
+    resolvedBudgetEstimate,
   ]);
   const preferredTransport = isOvernight ? undefined : dayTravelEstimate;
   // KAI-260: cards render the bounded traveller range even when the engine
@@ -466,7 +487,8 @@ function DestinationCard({
       | "partial_total"
       | "partial_origin_unavailable";
   } | null>(() => {
-    const resolved = resolvedBudgetEstimate?.estimate;
+    const resolved =
+      resolvedBudgetEstimate?.facts?.cost ?? resolvedBudgetEstimate?.estimate;
     if (resolved?.total) {
       return {
         range: [resolved.total.min, resolved.total.max],
@@ -505,6 +527,7 @@ function DestinationCard({
       includeOriginTravel: Boolean(journeyOriginCoords),
       duration,
       ferryTemporal,
+      budgetTier,
     });
     if (r.total) {
       return {
@@ -533,6 +556,7 @@ function DestinationCard({
     ferryTemporal,
     visitDate,
     childCount,
+    budgetTier,
   ]);
   const cardBudgetRange = cardEstimate?.range ?? null;
 
@@ -929,22 +953,26 @@ function DestinationCard({
                     data-testid="destination-card-visit-duration"
                     hidden={
                       omitUnsupportedTripFacts &&
-                      !durationEst &&
-                      !hasValidVisitHours
+                      !(isOvernight && durationEst) &&
+                      !hasCuratedVisitHours
                     }
                     className={`hidden min-w-0 items-center whitespace-normal md:flex ${compact ? "" : "md:col-span-2"}`}
                   >
                     <Timer className="mr-1.5 size-3.5 shrink-0 text-slate-500 md:size-4" />
                     <span className="min-w-0 break-words">
-                      {durationEst
+                      {isOvernight && durationEst
                         ? formatTripDurationLabel(durationEst, locale)
-                        : hasValidVisitHours
-                          ? locale === "ja"
-                            ? `滞在 ${visitHours!.min}–${visitHours!.max}時間`
-                            : `${visitHours!.min}–${visitHours!.max}h visit`
-                          : locale === "ja"
-                            ? "滞在時間目安なし"
-                            : "Visit time unavailable"}
+                        : hasCuratedVisitHours
+                          ? t("destination.dayPlan.visitDuration", {
+                              duration: formatEffectiveVisitDuration(
+                                destination,
+                                locale,
+                              ),
+                              lng: locale,
+                            })
+                          : t("destination.dayPlan.visitDurationUnavailable", {
+                              lng: locale,
+                            })}
                     </span>
                   </div>
                   <div
