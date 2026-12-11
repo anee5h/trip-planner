@@ -149,7 +149,7 @@ describe("Settings mobile section list (KAI-466)", () => {
   it("opens on a list with one-line summaries for a signed-in user", () => {
     renderSettings();
     const rows = list()?.querySelectorAll("li button") ?? [];
-    expect(rows.length).toBe(4);
+    expect(rows.length).toBe(5);
     const text = list()?.textContent ?? "";
     expect(text).toContain("traveler@example.com");
     expect(text).toContain("Tokyo Station");
@@ -192,18 +192,18 @@ describe("Settings mobile section list (KAI-466)", () => {
   it("shows guests only appearance and data, with no sign out or delete", () => {
     mocks.user = null;
     renderSettings();
-    expect(list()?.querySelectorAll("li button").length).toBe(2);
+    expect(list()?.querySelectorAll("li button").length).toBe(3);
     const text = list()?.textContent ?? "";
     expect(text).not.toContain("navigation.signOut");
     expect(text).not.toContain("settings.deleteAccountTitle");
   });
 
-  it("keeps the desktop tablist with the same sections plus Privacy", () => {
+  it("keeps the desktop tablist with the same sections, Privacy included", () => {
     renderSettings("?section=travel");
     const tabs = container.querySelectorAll('[role="tab"]');
-    expect(tabs.length).toBe(4);
+    expect(tabs.length).toBe(5);
     expect(
-      Array.from(container.querySelectorAll("nav button")).some((b) =>
+      Array.from(tabs).some((b) =>
         b.textContent?.includes("settings.privacyLink"),
       ),
     ).toBe(true);
