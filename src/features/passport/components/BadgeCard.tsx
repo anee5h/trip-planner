@@ -57,6 +57,7 @@ export function BadgeCard({
       <button
         type="button"
         onClick={(event) => onClick(badge, event.currentTarget)}
+        data-keep-radius
         aria-label={badge.name}
         aria-haspopup="dialog"
         className="absolute inset-0 z-0 rounded-2xl border-0 bg-transparent p-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2"

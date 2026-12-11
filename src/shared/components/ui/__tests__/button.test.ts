@@ -19,4 +19,14 @@ describe("Button radius (KAI-468)", () => {
       ).not.toMatch(/(?<![-\w])rounded-(?!button)/);
     },
   );
+
+  it("squares every <button> except pills and data-keep-radius ones", () => {
+    const css = readFileSync("src/index.css", "utf8");
+    const rule = css.slice(css.indexOf("KAI-468: every <button>"));
+    expect(rule).toMatch(/button:is\(/);
+    expect(rule).toContain('[class*="rounded-xl"]');
+    expect(rule).toContain('[class*="rounded-full"]');
+    expect(rule).toContain("[data-keep-radius]");
+    expect(rule).toMatch(/border-radius:\s*2px/);
+  });
 });
