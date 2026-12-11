@@ -50,6 +50,8 @@ async function generateReadOnlyDayPlan(
   options: { allowUnavailable?: boolean } = {},
 ): Promise<"generated" | "unavailable"> {
   await expect(page.getByRole("heading", { level: 1 }).first()).toBeVisible();
+  // KAI-439b: the cost breakdown and planner sit in the Day plan tab.
+  await page.locator("#detail-tab-plan").click();
   await expect(page.getByTestId("trip-cost-breakdown")).toBeVisible();
   const customize = page.getByRole("button", { name: /Customize/ });
   const createPlan = page.getByRole("button", {
@@ -237,7 +239,6 @@ test("production guest path stays available in English and Japanese", async ({
   await expect(page.locator("[data-home-planner-ready]")).toBeVisible();
   await chooseFirstRecommendation(page, checkChallenge);
   await expect(page.getByRole("heading", { level: 1 }).first()).toBeVisible();
-  await expect(page.getByTestId("trip-cost-breakdown")).toBeVisible();
 
   const firstPlanResult = await generateReadOnlyDayPlan(page, {
     allowUnavailable: true,
@@ -259,7 +260,6 @@ test("production guest path stays available in English and Japanese", async ({
     await gotoAndCheck(page, "/destinations/shinjuku-city", checkChallenge);
     await expect(page.locator("html")).toHaveAttribute("lang", "en");
     await expect(page.getByRole("heading", { level: 1 }).first()).toBeVisible();
-    await expect(page.getByTestId("trip-cost-breakdown")).toBeVisible();
     await generateReadOnlyDayPlan(page);
   }
 
