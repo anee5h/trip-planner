@@ -1,18 +1,33 @@
 import { Frown } from "lucide-react";
+import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import {
   exploreActiveFilters,
   exploreNoMatchSuggestions,
   type ExploreNoMatchInput,
   type ExploreNoMatchKind,
+  type ExploreRelaxation,
 } from "../exploreNoMatch";
+
+/** A place that matches every filter except one kind the traveller can drop. */
+export interface ExploreClosestMatch {
+  kind: ExploreRelaxation;
+  count: number;
+  id: string;
+  name: string;
+}
 
 interface ExploreNoMatchProps extends ExploreNoMatchInput {
   onApply: (kind: ExploreNoMatchKind) => void;
+  closest?: ExploreClosestMatch | null;
 }
 
 /** Empty Explore results: names what is applied and offers up to two fixes. */
-export function ExploreNoMatch({ onApply, ...input }: ExploreNoMatchProps) {
+export function ExploreNoMatch({
+  onApply,
+  closest,
+  ...input
+}: ExploreNoMatchProps) {
   const { t } = useTranslation();
   const applied = exploreActiveFilters(input).map((kind) =>
     kind === "clearSearch"
@@ -42,6 +57,23 @@ export function ExploreNoMatch({ onApply, ...input }: ExploreNoMatchProps) {
       {applied.length > 0 && (
         <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">
           {t("ui.noMatch.applied", { filters: applied.join(" · ") })}
+        </p>
+      )}
+      {closest && (
+        <p
+          data-testid="explore-closest-match"
+          className="mt-2 text-sm text-slate-600 dark:text-slate-300"
+        >
+          {t("ui.noMatch.closest", {
+            count: closest.count,
+            change: t(`ui.noMatch.closestChange.${closest.kind}`),
+          })}{" "}
+          <Link
+            to={`/destinations/${closest.id}`}
+            className="font-semibold text-emerald-800 underline underline-offset-2 dark:text-emerald-300"
+          >
+            {closest.name}
+          </Link>
         </p>
       )}
       <div className="mt-5 flex flex-wrap justify-center gap-2">
