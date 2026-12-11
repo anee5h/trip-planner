@@ -24,6 +24,8 @@ interface DestinationDetailRailProps {
   /** Explicit current-page anchor for local/final-segment journey cards. */
   journeyOrigin?: Destination;
   journeyScope?: JourneyScope;
+  /** Hide unsupported travel, cost, and duration facts in nearby rails. */
+  omitUnsupportedTripFacts?: boolean;
 }
 
 const RAIL_CARD_CLASS =
@@ -45,6 +47,7 @@ export function DestinationDetailRail({
   showHeading = true,
   journeyOrigin,
   journeyScope,
+  omitUnsupportedTripFacts = false,
 }: DestinationDetailRailProps) {
   const headingId = `destination-rail-${useId().replace(/:/g, "")}`;
   const uniqueDestinations = destinations
@@ -97,6 +100,7 @@ export function DestinationDetailRail({
               compact={compact}
               journeyOrigin={journeyOrigin}
               journeyScope={journeyScope}
+              omitUnsupportedTripFacts={omitUnsupportedTripFacts}
             />
           </div>
         ))}

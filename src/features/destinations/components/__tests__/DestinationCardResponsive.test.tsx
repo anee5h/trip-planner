@@ -9,6 +9,7 @@ import type { Destination } from "@/shared/types/destination";
 import destinations from "@/shared/data/destinations-index.json";
 import { getSafeDisplayEstimate } from "@/features/home/services/LocalDiscoveryDisplayEstimator";
 import { calculateTripEstimate } from "@/shared/services/budget/tripEstimateEngine";
+import * as TripEstimateEngine from "@/shared/services/budget/tripEstimateEngine";
 import { formatTravelEstimateLabel } from "@/shared/services/transport/formatters";
 import * as TripDurationService from "@/shared/services/recommendation/TripDurationService";
 import DestinationCard from "../DestinationCard";
@@ -407,6 +408,60 @@ describe("DestinationCard responsive content", () => {
     );
 
     expect(host.textContent).toContain("home.transportModes.travelUnavailable");
+  });
+
+  it("omits unavailable travel, cost, and visit-range fallbacks when requested", () => {
+    const unsupportedDestination = {
+      ...destination,
+      id: "shibuya-nearby-unsupported-estimates",
+      admission: undefined,
+      transportOptions: { flight: 999 },
+      recommendedVisitHours: { min: 5, max: 11 },
+    } as Destination;
+    const travelSpy = vi
+      .spyOn(TripDurationService, "getDayTripTravelDurationEvidence")
+      .mockReturnValue({ evidence: "unknown" });
+    const durationSpy = vi
+      .spyOn(TripDurationService, "estimateDayTripDuration")
+      .mockReturnValue(null);
+    const budgetSpy = vi
+      .spyOn(TripEstimateEngine, "calculateTripEstimateForVisit")
+      .mockReturnValue(
+        {} as ReturnType<
+          typeof TripEstimateEngine.calculateTripEstimateForVisit
+        >,
+      );
+
+    try {
+      act(() =>
+        root.render(
+          <MemoryRouter>
+            <DestinationCard
+              destination={unsupportedDestination}
+              omitUnsupportedTripFacts
+            />
+          </MemoryRouter>,
+        ),
+      );
+    } finally {
+      travelSpy.mockRestore();
+      durationSpy.mockRestore();
+      budgetSpy.mockRestore();
+    }
+
+    expect(
+      host.querySelector('[data-testid="destination-card-travel-time"]'),
+    ).toBeNull();
+    expect(
+      host
+        .querySelector('[data-testid="destination-card-visit-duration"]')
+        ?.hasAttribute("hidden"),
+    ).toBe(true);
+    expect(
+      host
+        .querySelector('[data-testid="destination-card-cost-row"]')
+        ?.hasAttribute("hidden"),
+    ).toBe(true);
   });
 
   it.each([

@@ -140,6 +140,8 @@ interface DestinationCardProps {
   /** Explicit current-page anchor for local/final-segment rails. */
   journeyOrigin?: Destination;
   journeyScope?: JourneyScope;
+  /** Nearby detail rails omit trip facts when the matching estimate is unavailable. */
+  omitUnsupportedTripFacts?: boolean;
   duration?: TripDuration;
 }
 
@@ -168,6 +170,7 @@ function DestinationCard({
   variant = "default",
   journeyOrigin,
   journeyScope,
+  omitUnsupportedTripFacts = false,
   duration = "fullDay",
 }: DestinationCardProps) {
   const { locale } = useLocale();
@@ -854,6 +857,13 @@ function DestinationCard({
                     // KAI-278: same-origin destinations render an explicit
                     // state rather than a journey estimate (no mode claim).
                     const isSameAnchor = sameOriginAnchor && !gateway;
+                    if (
+                      omitUnsupportedTripFacts &&
+                      !transport &&
+                      !isSameAnchor
+                    ) {
+                      return null;
+                    }
                     const scopeLabel =
                       journeyScope === "local_access"
                         ? locale === "ja"
@@ -917,6 +927,7 @@ function DestinationCard({
                   })()}
                   <div
                     data-testid="destination-card-visit-duration"
+                    hidden={omitUnsupportedTripFacts && !durationEst}
                     className={`hidden min-w-0 items-center whitespace-normal md:flex ${compact ? "" : "md:col-span-2"}`}
                   >
                     <Timer className="mr-1.5 size-3.5 shrink-0 text-slate-500 md:size-4" />
@@ -934,6 +945,7 @@ function DestinationCard({
                   </div>
                   <div
                     data-testid="destination-card-cost-row"
+                    hidden={omitUnsupportedTripFacts && !cardEstimate}
                     className={`flex min-w-0 flex-wrap items-center gap-x-1.5 gap-y-1 ${compact ? "" : "md:col-span-2"}`}
                   >
                     <div
