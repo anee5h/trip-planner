@@ -422,10 +422,16 @@ describe("KAI-275 DestinationCard partial-cost disclosure", () => {
     const scope = container.querySelector(
       '[data-testid="destination-card-cost-scope"]',
     );
-    expect(scope?.textContent).toContain(
+    // The number stays labelled as a known subtotal; the qualifier is the
+    // badge beside it, still on the card.
+    expect(scope?.textContent).toContain("Known subtotal");
+    const costRow = container.querySelector(
+      '[data-testid="destination-card-cost-row"]',
+    );
+    expect(costRow?.textContent).toContain(
       "Partial estimate — origin travel cost unavailable",
     );
-    expect(scope?.textContent).not.toContain("origin transport excluded");
+    expect(costRow?.textContent).not.toContain("origin transport excluded");
   });
   it("partial estimate with bounded origin transport says partial total, not origin excluded", async () => {
     const disneySea = destinations.find(
