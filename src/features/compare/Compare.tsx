@@ -179,7 +179,8 @@ export default function Compare() {
     ? { travelDate: travelDateToDate(tripContext.travelDate) }
     : undefined;
   const compareTransportEstimates = compareDestinations.map((dest) => {
-    if (!compareOrigin.homeStationCoords || compareJourneyModes.length === 0) {
+    const homeStationCoords = compareOrigin.homeStationCoords;
+    if (!homeStationCoords || compareJourneyModes.length === 0) {
       return null;
     }
     const estimate = getFirstDisplayableTravelEstimate([
@@ -187,7 +188,7 @@ export default function Compare() {
         getOriginAwareTransportEstimate(
           dest,
           {
-            homeStationCoords: compareOrigin.homeStationCoords,
+            homeStationCoords,
             originZoneId: compareOrigin.originZoneId,
             ferryTemporal: compareFerryTemporal,
           },
@@ -198,7 +199,7 @@ export default function Compare() {
           ? getOriginAwareTransportEstimate(
               dest,
               {
-                homeStationCoords: compareOrigin.homeStationCoords,
+                homeStationCoords,
                 originZoneId: compareOrigin.originZoneId,
                 ferryTemporal: compareFerryTemporal,
               },
@@ -207,7 +208,7 @@ export default function Compare() {
           : null,
       () =>
         getSafeGroundEstimate(dest, {
-          homeStationCoords: compareOrigin.homeStationCoords,
+          homeStationCoords,
           homeStationTransportZoneId: compareOrigin.originZoneId,
           authorizedModes: compareJourneyModes,
         }),

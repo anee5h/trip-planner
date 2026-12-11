@@ -499,6 +499,7 @@ describe("DestinationCard responsive content", () => {
       evidence: "verified" as const,
       confidence: "high" as const,
       estimateSource: "routed" as const,
+      source: "verified_flight" as const,
     };
 
     act(() =>

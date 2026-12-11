@@ -133,11 +133,13 @@ export function isTravelEstimateDisplayable(
 
 /** Continue to later sources when a preferred estimate fails the display gate. */
 export function getFirstDisplayableTravelEstimate<
-  T extends TravelEstimateDisplayMetadata,
->(candidates: readonly (() => T | null | undefined)[]): T | undefined {
+  T extends readonly (() => TravelEstimateDisplayMetadata | null | undefined)[],
+>(candidates: T): NonNullable<ReturnType<T[number]>> | undefined {
   for (const candidate of candidates) {
     const estimate = candidate();
-    if (estimate && isTravelEstimateDisplayable(estimate)) return estimate;
+    if (estimate && isTravelEstimateDisplayable(estimate)) {
+      return estimate as NonNullable<ReturnType<T[number]>>;
+    }
   }
   return undefined;
 }
