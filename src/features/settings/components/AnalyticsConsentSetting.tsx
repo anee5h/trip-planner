@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
+import { Switch } from "@/shared/components/ui/switch";
 import {
   hasAnalyticsConsent,
   setAnalyticsConsent,
@@ -41,25 +42,11 @@ export default function AnalyticsConsentSetting() {
             : t("analyticsConsent.disabled")}
         </p>
       </div>
-      <button
-        type="button"
-        role="switch"
-        aria-checked={enabled}
+      <Switch
+        checked={enabled}
+        onCheckedChange={handleToggle}
         aria-label={t("analyticsConsent.settingsLabel")}
-        onClick={handleToggle}
-        className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer items-center rounded-full border-2 border-transparent transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-900 ${
-          enabled
-            ? "bg-emerald-600 dark:bg-emerald-500"
-            : "bg-slate-300 dark:bg-slate-600"
-        }`}
-      >
-        <span
-          aria-hidden="true"
-          className={`pointer-events-none inline-block size-5 rounded-full bg-white shadow-sm transition-transform duration-200 ${
-            enabled ? "translate-x-5" : "translate-x-0"
-          }`}
-        />
-      </button>
+      />
     </section>
   );
 }
