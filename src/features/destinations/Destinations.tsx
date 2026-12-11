@@ -1818,6 +1818,7 @@ export default function Destinations() {
             onActiveChange={setHighlightedId}
             onClose={() => setHighlightedId(null)}
             locale={locale}
+            raised={(compareList?.length ?? 0) > 0}
           />
         )}
       {/* Mobile: floating pill above the glass nav switches List and Map. */}

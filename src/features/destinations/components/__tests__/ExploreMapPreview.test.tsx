@@ -93,6 +93,36 @@ describe("ExploreMapPreview", () => {
     host.remove();
   });
 
+  it("a swipe that steps the preview does not also click the link", () => {
+    const { host, onActiveChange, root } = mount("a");
+    const card = host.querySelector(
+      '[data-testid="explore-map-preview-card"]',
+    ) as HTMLElement;
+    const link = card.querySelector("a") as HTMLAnchorElement;
+    const onLinkClick = vi.fn((e: Event) => e.preventDefault());
+    link.addEventListener("click", onLinkClick);
+    const pointer = (type: string, x: number) =>
+      card.dispatchEvent(
+        Object.assign(new Event(type, { bubbles: true }), { clientX: x }),
+      );
+    act(() => {
+      pointer("pointerdown", 200);
+      pointer("pointerup", 100);
+    });
+    expect(onActiveChange).toHaveBeenCalledWith("b");
+    act(() => link.click());
+    expect(onLinkClick).not.toHaveBeenCalled();
+    // A plain tap afterwards still follows the link.
+    act(() => {
+      pointer("pointerdown", 100);
+      pointer("pointerup", 102);
+    });
+    act(() => link.click());
+    expect(onLinkClick).toHaveBeenCalledTimes(1);
+    act(() => root.unmount());
+    host.remove();
+  });
+
   it("renders nothing for a place that is not on the map", () => {
     const { host, root } = mount("zzz");
     expect(

@@ -27,6 +27,8 @@ interface ExploreMapPreviewProps {
   onActiveChange: (id: string) => void;
   onClose: () => void;
   locale: "en" | "ja";
+  /** The compare bar is up, so the Grid pill sits higher: stay above it. */
+  raised?: boolean;
 }
 
 /**
@@ -39,10 +41,14 @@ export default function ExploreMapPreview({
   onActiveChange,
   onClose,
   locale,
+  raised = false,
 }: ExploreMapPreviewProps) {
   const { t } = useTranslation();
   const location = useLocation();
   const startX = useRef<number | null>(null);
+  // A swipe that steps the preview must not also count as a tap on the link,
+  // photo or Save button under the finger.
+  const swiped = useRef(false);
   const index = places.findIndex((p) => p.id === activeId);
   if (index < 0) return null;
   const place = places[index];
@@ -50,12 +56,22 @@ export default function ExploreMapPreview({
   const goTo = (target: number | null) => {
     if (target !== null) onActiveChange(places[target].id);
   };
+  const stepBySwipe = (dx: number) => {
+    const target = swipeTarget(dx, index, places.length);
+    // A long drag swallows the click even at either end of the list.
+    swiped.current = Math.abs(dx) >= SWIPE_PX;
+    goTo(target);
+  };
 
   return (
     <section
       aria-label={t("ui.mapPreview.label")}
       data-testid="explore-map-preview"
-      className="fixed inset-x-3 bottom-[calc(var(--bottom-nav-offset)+var(--consent-banner-offset,0px)+4rem)] z-30 rounded-2xl border border-slate-200 bg-white p-3 shadow-xl dark:border-slate-700 dark:bg-slate-900 lg:hidden"
+      className={`fixed inset-x-3 ${
+        raised
+          ? "bottom-[calc(var(--bottom-nav-offset)+var(--consent-banner-offset,0px)+9.25rem)]"
+          : "bottom-[calc(var(--bottom-nav-offset)+var(--consent-banner-offset,0px)+4rem)]"
+      } z-30 rounded-2xl border border-slate-200 bg-white p-3 shadow-xl dark:border-slate-700 dark:bg-slate-900 lg:hidden`}
     >
       <div className="mb-2 flex items-center justify-between gap-2">
         <div className="flex items-center gap-1">
@@ -101,11 +117,18 @@ export default function ExploreMapPreview({
         style={{ touchAction: "pan-y" }}
         onPointerDown={(e) => {
           startX.current = e.clientX;
+          swiped.current = false;
         }}
         onPointerUp={(e) => {
           if (startX.current === null) return;
-          goTo(swipeTarget(e.clientX - startX.current, index, places.length));
+          stepBySwipe(e.clientX - startX.current);
           startX.current = null;
+        }}
+        onClickCapture={(e) => {
+          if (!swiped.current) return;
+          e.preventDefault();
+          e.stopPropagation();
+          swiped.current = false;
         }}
         onPointerCancel={() => {
           startX.current = null;
