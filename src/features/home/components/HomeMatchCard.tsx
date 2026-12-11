@@ -590,8 +590,10 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
             </p>
           )}
 
-          {/* KAI-441: line 2 is travel time + mode, line 3 is the cost range and
-              its badge. Each stays on one line and truncates instead of wrapping. */}
+          {/* KAI-441: line 2 is travel time + mode; line 3 is the cost range and
+              its badge. The price stays whole and the badge or "for two" drops
+              to the next line when it does not fit, so an open explanation
+              never squeezes the price. */}
           <div className="mt-auto flex flex-col gap-0.5 pt-1.5 text-[11px] font-semibold text-slate-500 dark:text-slate-300 sm:text-xs">
             <div className="flex min-w-0 flex-nowrap items-center gap-1 sm:gap-1.5">
               <span className="flex min-w-0 items-center gap-1 truncate">
@@ -627,9 +629,9 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
               )}
             </div>
             {scoredDestination.estimatedCostRange && (
-              <div className="flex min-w-0 flex-nowrap items-center gap-1 sm:gap-1.5">
+              <div className="flex min-w-0 flex-wrap items-center gap-x-1 gap-y-0.5 sm:gap-x-1.5">
                 <span
-                  className="flex min-w-0 items-center gap-1 truncate"
+                  className="flex min-w-0 max-w-full items-center gap-1 whitespace-nowrap"
                   title={
                     [
                       scoredDestination.estimatedCostQuality

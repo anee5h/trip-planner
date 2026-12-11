@@ -646,7 +646,7 @@ describe("HomeMatchCard — canonical travel-time truth", () => {
     ).not.toBeNull();
   });
 
-  it("keeps travel time and cost on separate single-line rows (KAI-441)", async () => {
+  it("keeps travel time and cost on separate rows and never squeezes the price (KAI-441)", async () => {
     const { HomeMatchCard } = await import("../HomeMatchCard");
     const scored = {
       ...seikoMuseum,
@@ -658,16 +658,19 @@ describe("HomeMatchCard — canonical travel-time truth", () => {
       root.render(<HomeMatchCard destination={scored} rank={1} />);
     });
 
-    const rows = Array.from(host.querySelectorAll("div.flex-nowrap"));
-    const timeRow = rows.find((row) =>
-      row.querySelector('[data-testid="home-journey-scope"]'),
+    const timeRow = host
+      .querySelector('[data-testid="home-journey-scope"]')
+      ?.closest("div.flex-nowrap");
+    const price = Array.from(host.querySelectorAll("span.truncate")).find(
+      (el) => el.textContent?.includes("¥8k–12k"),
     );
-    const costRow = rows.find((row) => row.textContent?.includes("¥8k–12k"));
-    expect(timeRow).toBeDefined();
-    expect(costRow).toBeDefined();
+    const costRow = price?.closest("div.flex-wrap");
+    expect(timeRow).toBeTruthy();
+    expect(costRow).toBeTruthy();
     expect(timeRow).not.toBe(costRow);
     expect(timeRow!.textContent).not.toContain("¥8k–12k");
-    expect(costRow!.querySelector("div.flex-wrap")).toBeNull();
+    // The price's own box never wraps or shrinks below its text.
+    expect(price!.parentElement!.className).toContain("whitespace-nowrap");
   });
 
   it("does not foreground a generic rating reason when no contextual reason exists", async () => {
