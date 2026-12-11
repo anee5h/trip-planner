@@ -1059,6 +1059,8 @@
     "gridView": "グリッド表示に切り替え",
     "mapView": "マップ表示に切り替え",
     "mapPreview": {
+      "save": "お気に入り",
+      "unsave": "お気に入りから削除",
       "label": "場所のプレビュー",
       "previous": "前の場所",
       "next": "次の場所",

@@ -1059,6 +1059,8 @@
     "gridView": "Switch to grid view",
     "mapView": "Switch to map view",
     "mapPreview": {
+      "save": "Save",
+      "unsave": "Remove",
       "label": "Place preview",
       "previous": "Previous place",
       "next": "Next place",

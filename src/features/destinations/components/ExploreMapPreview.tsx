@@ -160,8 +160,8 @@ export default function ExploreMapPreview({
               destinationName={name}
               variant="button"
               className="h-8 text-xs font-semibold"
-              addLabel={locale === "ja" ? "お気に入り" : "Save"}
-              removeLabel={locale === "ja" ? "お気に入りから削除" : "Remove"}
+              addLabel={t("ui.mapPreview.save")}
+              removeLabel={t("ui.mapPreview.unsave")}
             />
           </div>
         </div>
