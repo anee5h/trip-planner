@@ -943,8 +943,8 @@ function DestinationCard({
                     data-testid="destination-card-visit-duration"
                     hidden={
                       omitUnsupportedTripFacts &&
-                      !hasValidVisitHours &&
-                      !(isOvernight && durationEst)
+                      !durationEst &&
+                      !destination.recommendedVisitHours
                     }
                     className={`hidden min-w-0 items-center whitespace-normal md:flex ${compact ? "" : "md:col-span-2"}`}
                   >
@@ -952,7 +952,7 @@ function DestinationCard({
                     <span className="min-w-0 break-words">
                       {isOvernight && durationEst
                         ? formatTripDurationLabel(durationEst, locale)
-                        : hasValidVisitHours
+                        : destination.recommendedVisitHours
                           ? t("destination.dayPlan.visitDuration", {
                               duration: formatEffectiveVisitDuration(
                                 destination,

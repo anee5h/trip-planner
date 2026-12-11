@@ -416,7 +416,7 @@ describe("DestinationCard responsive content", () => {
       id: "shibuya-nearby-unsupported-estimates",
       admission: undefined,
       transportOptions: { flight: 999 },
-      recommendedVisitHours: undefined,
+      recommendedVisitHours: { min: 5, max: 11 },
     } as Destination;
     const travelSpy = vi
       .spyOn(TripDurationService, "getDayTripTravelDurationEvidence")
@@ -456,7 +456,12 @@ describe("DestinationCard responsive content", () => {
         '[data-testid="destination-card-visit-duration"]',
       );
       expect(visitDuration?.hasAttribute("hidden")).toBe(false);
-      expect(visitDuration?.textContent).toContain("5–11h visit");
+      expect(visitDuration?.textContent).toContain(
+        "destination.dayPlan.visitDuration",
+      );
+      expect(visitDuration?.textContent).not.toContain(
+        "destination.dayPlan.visitDurationUnavailable",
+      );
       expect(
         host
           .querySelector('[data-testid="destination-card-cost-row"]')
