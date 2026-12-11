@@ -427,9 +427,16 @@ describe("DestinationCard responsive content", () => {
     const budgetSpy = vi
       .spyOn(TripEstimateEngine, "calculateTripEstimateForVisit")
       .mockReturnValue(
-        {} as ReturnType<
-          typeof TripEstimateEngine.calculateTripEstimateForVisit
-        >,
+        {
+          kind: "trip_estimate",
+          completeness: "unavailable",
+          evidenceCompleteness: "unavailable",
+          components: [],
+          knownSubtotal: [0, 0],
+          missingComponents: [],
+          estimateQuality: "rough",
+          bounded: false,
+        },
       );
 
     try {
