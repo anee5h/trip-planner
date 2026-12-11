@@ -1,0 +1,148 @@
+import { useRef } from "react";
+import { Link, useLocation } from "react-router-dom";
+import { useTranslation } from "react-i18next";
+import { ChevronLeft, ChevronRight, X } from "lucide-react";
+import type { Destination } from "@/shared/types/destination";
+import { BucketListButton } from "@/shared/components/ui/BucketListButton";
+import { formatPlaceName, formatPrefecture } from "@/shared/utils/placeLabels";
+import { photoSubject } from "@/shared/utils/photoCredit";
+
+const SWIPE_PX = 48;
+
+/** Index to move to for a horizontal drag, or null when it is too short. */
+export function swipeTarget(
+  dx: number,
+  index: number,
+  count: number,
+): number | null {
+  if (Math.abs(dx) < SWIPE_PX) return null;
+  const next = dx < 0 ? index + 1 : index - 1;
+  return next >= 0 && next < count ? next : null;
+}
+
+interface ExploreMapPreviewProps {
+  /** The places on the map, in list order. */
+  places: readonly Destination[];
+  activeId: string;
+  onActiveChange: (id: string) => void;
+  onClose: () => void;
+  locale: "en" | "ja";
+}
+
+/**
+ * Phone map (KAI-442): a single-card preview sheet for the selected pin. Swipe
+ * sideways, or use the arrows, to step through neighbouring places.
+ */
+export default function ExploreMapPreview({
+  places,
+  activeId,
+  onActiveChange,
+  onClose,
+  locale,
+}: ExploreMapPreviewProps) {
+  const { t } = useTranslation();
+  const location = useLocation();
+  const startX = useRef<number | null>(null);
+  const index = places.findIndex((p) => p.id === activeId);
+  if (index < 0) return null;
+  const place = places[index];
+  const name = formatPlaceName(place, locale);
+  const goTo = (target: number | null) => {
+    if (target !== null) onActiveChange(places[target].id);
+  };
+
+  return (
+    <section
+      aria-label={t("ui.mapPreview.label")}
+      data-testid="explore-map-preview"
+      className="fixed inset-x-3 bottom-[calc(var(--bottom-nav-offset)+var(--consent-banner-offset,0px)+4rem)] z-30 rounded-2xl border border-slate-200 bg-white p-3 shadow-xl dark:border-slate-700 dark:bg-slate-900 lg:hidden"
+    >
+      <div className="mb-2 flex items-center justify-between gap-2">
+        <div className="flex items-center gap-1">
+          <button
+            type="button"
+            aria-label={t("ui.mapPreview.previous")}
+            disabled={index === 0}
+            onClick={() => goTo(index - 1)}
+            className="flex size-9 items-center justify-center rounded-full text-slate-700 hover:bg-slate-100 disabled:opacity-40 dark:text-slate-200 dark:hover:bg-slate-800"
+          >
+            <ChevronLeft className="size-5" aria-hidden="true" />
+          </button>
+          <span
+            aria-live="polite"
+            className="min-w-14 text-center text-xs font-semibold text-slate-600 dark:text-slate-300"
+          >
+            {t("ui.mapPreview.position", {
+              index: index + 1,
+              total: places.length,
+            })}
+          </span>
+          <button
+            type="button"
+            aria-label={t("ui.mapPreview.next")}
+            disabled={index === places.length - 1}
+            onClick={() => goTo(index + 1)}
+            className="flex size-9 items-center justify-center rounded-full text-slate-700 hover:bg-slate-100 disabled:opacity-40 dark:text-slate-200 dark:hover:bg-slate-800"
+          >
+            <ChevronRight className="size-5" aria-hidden="true" />
+          </button>
+        </div>
+        <button
+          type="button"
+          aria-label={t("ui.mapPreview.close")}
+          onClick={onClose}
+          className="flex size-9 items-center justify-center rounded-full text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800"
+        >
+          <X className="size-5" aria-hidden="true" />
+        </button>
+      </div>
+      <div
+        data-testid="explore-map-preview-card"
+        style={{ touchAction: "pan-y" }}
+        onPointerDown={(e) => {
+          startX.current = e.clientX;
+        }}
+        onPointerUp={(e) => {
+          if (startX.current === null) return;
+          goTo(swipeTarget(e.clientX - startX.current, index, places.length));
+          startX.current = null;
+        }}
+        onPointerCancel={() => {
+          startX.current = null;
+        }}
+        className="flex items-center gap-3"
+      >
+        <img
+          src={place.heroImage}
+          alt={photoSubject(place, locale) ?? name}
+          draggable={false}
+          className="size-20 shrink-0 rounded-xl object-cover"
+        />
+        <div className="min-w-0 flex-1">
+          <Link
+            to={`/destinations/${place.id}`}
+            state={{ from: `${location.pathname}${location.search}` }}
+            className="line-clamp-1 text-base font-bold text-slate-900 hover:underline dark:text-white"
+          >
+            {name}
+          </Link>
+          <p className="line-clamp-1 text-xs font-semibold text-slate-600 dark:text-slate-300">
+            {[formatPrefecture(place.prefecture, locale), place.categories?.[0]]
+              .filter(Boolean)
+              .join(" · ")}
+          </p>
+          <div className="mt-2">
+            <BucketListButton
+              destinationId={place.id}
+              destinationName={name}
+              variant="button"
+              className="h-8 text-xs font-semibold"
+              addLabel={locale === "ja" ? "お気に入り" : "Save"}
+              removeLabel={locale === "ja" ? "お気に入りから削除" : "Remove"}
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

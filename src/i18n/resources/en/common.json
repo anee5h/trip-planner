@@ -1058,6 +1058,13 @@
     "loadingMap": "Loading map…",
     "gridView": "Switch to grid view",
     "mapView": "Switch to map view",
+    "mapPreview": {
+      "label": "Place preview",
+      "previous": "Previous place",
+      "next": "Next place",
+      "position": "{{index}} of {{total}}",
+      "close": "Close preview"
+    },
     "grid": "Grid",
     "map": "Map",
     "destinationsDescription": "Find the perfect adventure across Japan. Filter by region, prefecture, collections, budget, and interests.",
