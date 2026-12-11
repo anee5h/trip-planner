@@ -561,3 +561,18 @@
     height: 2.75rem;
   }
 }
+
+/* KAI-468: every <button> uses the 2px button radius. Unlayered, so it beats
+ * the rounded-* utilities (a class plus an element outranks one class).
+ * Left alone: pills and circles (rounded-full), and card, tile and row
+ * buttons marked data-keep-radius. */
+button:is(
+    [class~="rounded"],
+    [class*="rounded-md"],
+    [class*="rounded-lg"],
+    [class*="rounded-xl"],
+    [class*="rounded-2xl"],
+    [class*="rounded-3xl"]
+  ):not([class*="rounded-full"], [data-keep-radius]) {
+  border-radius: 2px;
+}

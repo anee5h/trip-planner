@@ -47,7 +47,7 @@ export default function CollectionDetails() {
         </p>
         <Link
           to="/collections"
-          className="inline-flex items-center text-sm font-bold text-white bg-emerald-700 hover:bg-emerald-800 px-5 py-2.5 rounded-xl transition-colors"
+          className="inline-flex items-center text-sm font-bold text-white bg-emerald-700 hover:bg-emerald-800 px-5 py-2.5 rounded-button transition-colors"
         >
           <ArrowLeft className="w-4 h-4 mr-2" /> {t("ui.allCollections")}
         </Link>

@@ -95,7 +95,7 @@ export function PreferencesPromptBanner() {
         </div>
         <div className="flex shrink-0 items-center gap-2">
           <Link
-            className="inline-flex min-h-11 items-center justify-center rounded-xl bg-emerald-700 px-4 text-sm font-semibold text-white transition-colors hover:bg-emerald-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950"
+            className="inline-flex min-h-11 items-center justify-center rounded-button bg-emerald-700 px-4 text-sm font-semibold text-white transition-colors hover:bg-emerald-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950"
             state={
               location.state !== null && location.state !== undefined
                 ? { returnState: location.state }

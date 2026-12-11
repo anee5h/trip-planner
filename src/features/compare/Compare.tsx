@@ -37,6 +37,7 @@ import { formatTravelEstimateLabel } from "@/shared/services/transport/formatter
 import { resolveOriginTransportZone } from "@/shared/services/transport/OriginTransportZone";
 
 import { getWalkingIntensity } from "@/shared/utils/walking";
+import { PageHeader } from "@/shared/components/ui/PageHeader";
 import { useComparedDestinations } from "./useComparedDestinations";
 import { photoSubject } from "@/shared/utils/photoCredit";
 
@@ -124,6 +125,10 @@ export function resolveCompareOrigin(input: {
   }
   return { source: "none" };
 }
+
+// Same width and padding as Settings and Help (KAI-452).
+const COMPARE_PAGE_CLASS =
+  "container mx-auto max-w-6xl space-y-6 px-4 py-8 sm:px-6 lg:px-8";
 
 export default function Compare() {
   const { t } = useTranslation();
@@ -217,10 +222,8 @@ export default function Compare() {
 
   if (compareError) {
     return (
-      <div className="container mx-auto px-4 py-8">
-        <h1 className="text-3xl font-bold tracking-tight mb-8">
-          {t("ui.compare")} {t("ui.destinations")}
-        </h1>
+      <div className={COMPARE_PAGE_CLASS}>
+        <PageHeader title={`${t("ui.compare")} ${t("ui.destinations")}`} />
         <div
           role="alert"
           data-details-error
@@ -249,10 +252,8 @@ export default function Compare() {
 
   if (comparedStatus !== "ready") {
     return (
-      <div className="container mx-auto px-4 py-8">
-        <h1 className="text-3xl font-bold tracking-tight mb-8">
-          {t("ui.compare")} {t("ui.destinations")}
-        </h1>
+      <div className={COMPARE_PAGE_CLASS}>
+        <PageHeader title={`${t("ui.compare")} ${t("ui.destinations")}`} />
         <div className="flex flex-col items-center justify-center py-20 bg-slate-50 dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800">
           <div
             aria-hidden="true"
@@ -268,10 +269,8 @@ export default function Compare() {
 
   if (compareDestinations.length === 0) {
     return (
-      <div className="container mx-auto px-4 py-8">
-        <h1 className="text-3xl font-bold tracking-tight mb-8">
-          {t("ui.compare")} {t("ui.destinations")}
-        </h1>
+      <div className={COMPARE_PAGE_CLASS}>
+        <PageHeader title={`${t("ui.compare")} ${t("ui.destinations")}`} />
         <div className="flex flex-col items-center justify-center py-20 bg-slate-50 dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800">
           <div className="w-16 h-16 bg-emerald-100 text-emerald-700 rounded-full flex items-center justify-center mb-4">
             <Map className="w-8 h-8" />
@@ -325,34 +324,33 @@ export default function Compare() {
   const ratingVerified = compareDestinations.map((d) => isRatingVerified(d));
 
   return (
-    <div className="container mx-auto px-4 py-8 max-w-6xl">
-      <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-8 gap-4">
-        <div>
-          <h1 className="text-3xl font-bold tracking-tight">
-            {t("ui.compare")} {t("ui.destinations")}
-          </h1>
-          <p className="text-slate-500 mt-1">{t("ui.compareHint")}</p>
-        </div>
-        <div className="flex gap-2">
-          {compareDestinations.length < 4 && (
-            <Link to="/destinations">
-              <Button
-                variant="outline"
-                className="border-emerald-200 text-emerald-700 hover:bg-emerald-50 dark:border-emerald-900 dark:text-emerald-300 dark:hover:bg-emerald-900/30"
-              >
-                <PlusSquare className="w-4 h-4 mr-2" /> {t("ui.addMore")}
-              </Button>
-            </Link>
-          )}
-          <Button
-            variant="outline"
-            className="text-red-500 hover:text-red-600 hover:bg-red-50 dark:hover:bg-red-950/30"
-            onClick={clearCompare}
-          >
-            <Trash2 className="w-4 h-4 mr-2" /> {t("ui.clearAll")}
-          </Button>
-        </div>
-      </div>
+    <div className={COMPARE_PAGE_CLASS}>
+      <PageHeader
+        title={`${t("ui.compare")} ${t("ui.destinations")}`}
+        description={t("ui.compareHint")}
+        stackActionsOnMobile
+        actions={
+          <div className="flex gap-2">
+            {compareDestinations.length < 4 && (
+              <Link to="/destinations">
+                <Button
+                  variant="outline"
+                  className="border-emerald-200 text-emerald-700 hover:bg-emerald-50 dark:border-emerald-900 dark:text-emerald-300 dark:hover:bg-emerald-900/30"
+                >
+                  <PlusSquare className="w-4 h-4 mr-2" /> {t("ui.addMore")}
+                </Button>
+              </Link>
+            )}
+            <Button
+              variant="outline"
+              className="text-red-500 hover:text-red-600 hover:bg-red-50 dark:hover:bg-red-950/30"
+              onClick={clearCompare}
+            >
+              <Trash2 className="w-4 h-4 mr-2" /> {t("ui.clearAll")}
+            </Button>
+          </div>
+        }
+      />
 
       {comparedStatus === "ready" && (
         <ShareShortlist

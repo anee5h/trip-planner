@@ -12,7 +12,10 @@ interface DestinationDetailTabsProps<T extends string> {
   ariaLabel: string;
 }
 
-/** Underline tabs with roving tabindex and arrow-key support. */
+/**
+ * Underline tabs with roving tabindex and arrow-key support. On phones the
+ * tabs share the width and wrap, so no label is clipped (KAI-453).
+ */
 export function DestinationDetailTabs<T extends string>({
   tabs,
   active,
@@ -66,7 +69,7 @@ export function DestinationDetailTabs<T extends string>({
             tabIndex={selected ? 0 : -1}
             onClick={() => onChange(tab.id)}
             onKeyDown={(event) => onKeyDown(event, index)}
-            className={`min-h-11 shrink-0 whitespace-nowrap border-b-2 px-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-emerald-700 sm:px-4 ${
+            className={`min-h-11 min-w-0 flex-1 basis-0 border-b-2 px-1 text-center text-sm font-semibold leading-tight transition-colors focus-visible:outline-2 focus-visible:outline-emerald-700 sm:flex-none sm:shrink-0 sm:whitespace-nowrap sm:px-4 ${
               selected
                 ? "border-emerald-700 text-emerald-800 dark:border-emerald-400 dark:text-emerald-300"
                 : "border-transparent text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
