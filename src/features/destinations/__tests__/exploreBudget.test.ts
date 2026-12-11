@@ -20,6 +20,7 @@ function context(
     publicModes: ALL_PUBLIC_MODES,
     partySize: 2,
     duration: tripDuration,
+    filterModesByDuration: true,
   };
 }
 
@@ -88,6 +89,7 @@ describe("Explore shared budget estimate", () => {
       publicModes: ["train", "shinkansen"],
       partySize: 2,
       duration: "shortOuting",
+      filterModesByDuration: true,
     };
     const resolved = resolveExploreBudgetEstimate(
       destination,

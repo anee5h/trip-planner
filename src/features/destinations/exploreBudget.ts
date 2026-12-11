@@ -21,6 +21,8 @@ export interface ExploreBudgetContext {
   publicModes: readonly string[];
   partySize: number;
   duration: TripDuration;
+  /** Whether Explore's duration selection also gates estimate modes. */
+  filterModesByDuration?: boolean;
   visitDate?: string;
   childCount?: number;
   admissionSelection?: AdmissionPriceSelection;
@@ -95,11 +97,12 @@ function evaluateForMode(
 /**
  * Resolve the one budget estimate Explore should use for a destination.
  *
- * With an origin, only `getValidModes` results are exposed as valid modes. A
- * selected duration further limits estimate candidates to modes that pass
- * the shared duration gate; the lowest bounded ceiling wins among them, with
- * getValidModes order as the deterministic tie-break. Without an origin, the
- * result is explicitly on-site-only and has no synthetic transport mode.
+ * With an origin, only `getValidModes` results are exposed as valid modes. If
+ * `filterModesByDuration` is enabled, the selected duration further limits
+ * estimate candidates to modes that pass the shared duration gate; the
+ * lowest bounded ceiling wins among them, with getValidModes order as the
+ * deterministic tie-break. Without an origin, the result is explicitly
+ * on-site-only and has no synthetic transport mode.
  */
 export function resolveExploreBudgetEstimate(
   destination: Destination,
@@ -123,7 +126,7 @@ export function resolveExploreBudgetEstimate(
     context.ferryTemporal,
   );
   const estimateModes =
-    context.duration === "any"
+    !context.filterModesByDuration || context.duration === "any"
       ? validModes
       : validModes.filter((mode) =>
           matchesPersonalizedDayTripDuration(

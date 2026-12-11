@@ -70,6 +70,32 @@ describe("resolveCompareEstimate", () => {
     expect(actual.completeness).toBe(expected.completeness);
   });
 
+  it("keeps a valid train fare when the visit band differs from Compare duration", () => {
+    const ueno = destinations.find(
+      (destination) => destination.id === "ueno-zoo",
+    );
+    expect(ueno).toBeDefined();
+    if (!ueno) return;
+
+    const context: TripContext = {
+      ...contextFor(2, ["train"]),
+      duration: "fullDay",
+    };
+    const actual = resolveCompareEstimate(ueno, context, true);
+    const expected = calculateTripEstimate({
+      dest: ueno,
+      duration: "fullDay",
+      partySize: 2,
+      mode: "train",
+      homeCoords: context.origin?.coordinates,
+      includeOriginTravel: true,
+    });
+
+    expect(actual.total).toEqual(expected.total);
+    expect(actual.completeness).toBe(expected.completeness);
+    expect(actual.total).toBeDefined();
+  });
+
   it("drops a child count that exceeds the party before resolving compare cost", () => {
     const venueWithTicketOptions = {
       id: "compare-ticket-fixture",

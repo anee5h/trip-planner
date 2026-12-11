@@ -258,18 +258,19 @@ test.describe("KAI-89 rendered data safety", () => {
     await expect(verifiedCard.locator(scoreChips)).toHaveCount(0);
   });
 
-  test("day-plan widget duration range is monotonic (no reversed 9–8)", async ({
+  test("day-plan widget shows curated city ranges in ascending order", async ({
     page,
   }) => {
-    // 6–12h hub template used to render "~9–8 hours" from a hardcoded upper
-    // bound; the upper bound now comes from the visit-hours data.
+    // These curated city windows exercise the city-kind bounds without a
+    // guessed type fallback.
     for (const id of ["otsu-city", "tottori-city", "beppu-city"]) {
       await page.goto(`/destinations/${id}`);
       await page.locator("#detail-tab-plan").click();
-      const duration = page.getByText(/Est\. duration:/).first();
+      const duration = page.getByText(/Visit duration:/).first();
       await expect(duration).toBeVisible();
       const text = await duration.innerText();
-      const match = text.match(/~(\d+(?:\.\d+)?)–(\d+(?:\.\d+)?) hours/);
+      expect(text).not.toContain("~");
+      const match = text.match(/(\d+(?:\.\d+)?)–(\d+(?:\.\d+)?) hours/);
       expect(match, `monotonic range for ${id}: ${text}`).not.toBeNull();
       if (match) {
         expect(Number(match[1])).toBeLessThanOrEqual(Number(match[2]));

@@ -615,6 +615,7 @@ export default function Destinations() {
         publicModes: effectivePublicModes,
         partySize,
         duration: tripDuration,
+        filterModesByDuration: true,
         visitDate: estimateVisitDate,
         childCount: estimateChildCount,
         budgetTier: budgetTier === "any" ? undefined : budgetTier,
@@ -1745,6 +1746,7 @@ export default function Destinations() {
                         publicModes: resolvedPublicModes,
                         partySize,
                         duration: tripDuration,
+                        filterModesByDuration: true,
                         visitDate: estimateVisitDate,
                         childCount: estimateChildCount,
                         budgetTier:

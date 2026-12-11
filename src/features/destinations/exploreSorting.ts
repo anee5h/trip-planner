@@ -104,6 +104,7 @@ function getExploreBudgetMax(
       publicModes: context.publicModes,
       partySize: context.partySize,
       duration: context.duration ?? "fullDay",
+      filterModesByDuration: true,
       visitDate: context.visitDate,
       childCount: context.childCount,
       budgetTier: context.budgetTier,
