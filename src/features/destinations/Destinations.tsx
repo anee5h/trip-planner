@@ -1778,6 +1778,9 @@ export default function Destinations() {
                           visitDate={estimateVisitDate}
                           childCount={estimateChildCount}
                           carMode={carMode}
+                          budgetTier={
+                            budgetTier === "any" ? undefined : budgetTier
+                          }
                           resolvedBudgetEstimate={resolvedEstimate ?? undefined}
                           conditionLabel={
                             condition

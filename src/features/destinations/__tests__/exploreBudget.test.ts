@@ -50,6 +50,11 @@ describe("Explore shared budget estimate", () => {
     expect(weekend).not.toBeNull();
     expect(validModes).toContain(day?.mode);
     expect(validModes).toContain(weekend?.mode);
+    expect(day?.facts?.mode).toBe(day?.mode);
+    expect(day?.facts?.cost).toBe(day?.estimate);
+    if (day?.facts?.travel.estimate) {
+      expect(day.facts.travel.estimate.mode).toBe(day.mode);
+    }
     expect(day?.estimate.total?.max).toBe(
       Math.min(
         ...validModes.map(

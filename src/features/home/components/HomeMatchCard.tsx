@@ -14,6 +14,7 @@ import {
   MapPin,
 } from "lucide-react";
 import type { Destination } from "@/shared/types/destination";
+import type { BudgetTier } from "@/shared/types/planner";
 import { BucketListButton } from "@/shared/components/ui/BucketListButton";
 import { LazyImage } from "@/shared/components/ui/LazyImage";
 import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
@@ -73,6 +74,7 @@ interface HomeMatchCardProps {
   partySize?: number;
   carMode?: string;
   publicModes?: string[];
+  budgetTier?: BudgetTier;
   /** Planned travel date (ISO) forwarded to the destination details page. */
   travelDate?: string;
   duration?: TripDuration;
@@ -123,6 +125,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
   partySize = 2,
   carMode = "none",
   publicModes = ALL_PUBLIC_MODES,
+  budgetTier,
   travelDate,
   duration = "fullDay",
   budget,
@@ -381,6 +384,10 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
       state={{
         carMode,
         publicModes,
+        ...(displayTransport?.mode
+          ? { transportMode: displayTransport.mode }
+          : {}),
+        ...(budgetTier ? { budgetTier } : {}),
         partySize,
         ...(travelDate ? { travelDate } : {}),
         duration,

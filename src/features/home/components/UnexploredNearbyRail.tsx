@@ -17,6 +17,7 @@ import {
 } from "./HomeRailLayout";
 import type { TransportZoneId } from "@/shared/types/transportTopology";
 import type { TripDuration } from "@/shared/types/tripDuration";
+import type { BudgetTier } from "@/shared/types/planner";
 
 interface UnexploredNearbyRailProps {
   destinations: Destination[];
@@ -27,6 +28,7 @@ interface UnexploredNearbyRailProps {
   partySize: number;
   carMode: string;
   publicModes: string[];
+  budgetTier?: BudgetTier;
   travelDate?: string;
   duration?: TripDuration;
 }
@@ -40,6 +42,7 @@ export const UnexploredNearbyRail: React.FC<UnexploredNearbyRailProps> = ({
   partySize,
   carMode,
   publicModes,
+  budgetTier,
   travelDate,
   duration = "fullDay",
 }) => {
@@ -119,6 +122,7 @@ export const UnexploredNearbyRail: React.FC<UnexploredNearbyRailProps> = ({
                 partySize={partySize}
                 carMode={carMode}
                 publicModes={publicModes}
+                budgetTier={budgetTier}
                 travelDate={travelDate}
                 duration={duration}
               />

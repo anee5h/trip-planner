@@ -45,6 +45,7 @@ import type {
 } from "@/shared/services/transport/carCostV2";
 import { getTripNights, type TripDuration } from "@/shared/types/tripDuration";
 import { photoSubject } from "@/shared/utils/photoCredit";
+import type { BudgetTier } from "@/shared/types/planner";
 
 export interface TripCostBreakdownWidgetProps {
   destination: Destination;
@@ -66,6 +67,7 @@ export interface TripCostBreakdownWidgetProps {
   hasGeneratedPlan?: boolean;
   planCostBreakdown?: GeneratedPlanCostResult;
   duration?: TripDuration;
+  budgetTier?: BudgetTier;
   /** Optional full catalogue snapshot for lower-cost alternative lookup. */
   catalogue?: Destination[];
   /** Triggered when the user expands the breakdown (e.g. to load full catalogue). */
@@ -104,6 +106,7 @@ export function TripCostBreakdownWidget({
   hasGeneratedPlan = false,
   planCostBreakdown,
   duration = "fullDay",
+  budgetTier,
   catalogue,
   onExpand,
 }: TripCostBreakdownWidgetProps) {
@@ -130,6 +133,7 @@ export function TripCostBreakdownWidget({
       carRoute,
       carCostOptions,
       includeOriginTravel: shouldIncludeOriginTravel,
+      budgetTier,
     });
   }, [
     destination,
@@ -143,6 +147,7 @@ export function TripCostBreakdownWidget({
     ferryTemporal,
     visitDate,
     admissionSelection,
+    budgetTier,
     shouldIncludeOriginTravel,
   ]);
 
@@ -501,6 +506,7 @@ export function TripCostBreakdownWidget({
           includeOriginTravel: shouldIncludeOriginTravel,
           duration,
           partySize,
+          budgetTier,
         }).total?.min,
     );
   }, [
@@ -515,6 +521,7 @@ export function TripCostBreakdownWidget({
     visitDate,
     alternativeAdmissionSelection,
     shouldIncludeOriginTravel,
+    budgetTier,
   ]);
 
   const showCompactUnavailableCost =
@@ -1003,6 +1010,7 @@ export function TripCostBreakdownWidget({
                       includeOriginTravel: shouldIncludeOriginTravel,
                       duration,
                       partySize,
+                      budgetTier,
                     });
                     const altRange = altEstimate.total
                       ? ([altEstimate.total.min, altEstimate.total.max] as [

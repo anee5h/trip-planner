@@ -12,6 +12,7 @@ import {
   HOME_RAIL_SECTION_SPACING,
 } from "./HomeRailLayout";
 import type { TripDuration } from "@/shared/types/tripDuration";
+import type { BudgetTier } from "@/shared/types/planner";
 
 export type DiscoveryRailKind =
   "seasonal" | "under60" | "overnightGetaways" | "longerJourney";
@@ -22,6 +23,7 @@ interface DiscoveryRailProps {
   partySize: number;
   carMode: string;
   publicModes: string[];
+  budgetTier?: BudgetTier;
   travelDate?: string;
   duration?: TripDuration;
   season?: Season;
@@ -83,6 +85,7 @@ export const DiscoveryRail: React.FC<DiscoveryRailProps> = ({
   partySize,
   carMode,
   publicModes,
+  budgetTier,
   travelDate,
   duration,
   season = getFixedSeason(),
@@ -135,6 +138,7 @@ export const DiscoveryRail: React.FC<DiscoveryRailProps> = ({
                 partySize={partySize}
                 carMode={carMode}
                 publicModes={publicModes}
+                budgetTier={budgetTier}
                 travelDate={travelDate}
                 duration={duration}
               />

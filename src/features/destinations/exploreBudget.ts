@@ -1,7 +1,8 @@
+import type { TripEstimateResult } from "@/shared/services/budget/tripEstimateEngine";
 import {
-  calculateTripEstimateForVisit,
-  type TripEstimateResult,
-} from "@/shared/services/budget/tripEstimateEngine";
+  evaluateDestinationTripFacts,
+  type DestinationTripFacts,
+} from "@/shared/services/recommendation/DestinationTripFactsService";
 import { getValidModes } from "@/shared/services/recommendation/RecommendationScorer";
 import type { BudgetTier } from "@/shared/types/planner";
 import type { TripDuration } from "@/shared/types/tripDuration";
@@ -30,6 +31,7 @@ export interface ExploreBudgetEstimate {
   readonly mode?: string;
   readonly estimate: TripEstimateResult;
   readonly validModes: readonly string[];
+  readonly facts?: DestinationTripFacts;
 }
 
 export type ExploreEstimateScope =
@@ -67,23 +69,25 @@ export function getExploreEstimateScope(
   return "partial_origin_unavailable";
 }
 
-function calculateForMode(
+function evaluateForMode(
   destination: Destination,
   context: ExploreBudgetContext,
   mode?: string,
-): TripEstimateResult {
-  return calculateTripEstimateForVisit({
-    dest: destination,
+): DestinationTripFacts {
+  return evaluateDestinationTripFacts({
+    destination,
+    modes: mode ? [mode] : [],
     ...(mode ? { mode } : {}),
+    homeStationCoords: context.originCoords,
+    originZoneId: context.originZoneId,
     partySize: context.partySize,
-    homeCoords: context.originCoords ?? undefined,
-    includeOriginTravel: Boolean(context.originCoords),
     duration: context.duration,
     visitDate: context.visitDate,
     childCount: context.childCount,
     admissionSelection: context.admissionSelection,
     budgetTier: context.budgetTier,
     ferryTemporal: context.ferryTemporal,
+    includeOriginTravel: Boolean(context.originCoords),
   });
 }
 
@@ -101,8 +105,10 @@ export function resolveExploreBudgetEstimate(
 ): ExploreBudgetEstimate | null {
   const originCoords = context.originCoords ?? undefined;
   if (!originCoords) {
-    const estimate = calculateForMode(destination, context);
-    return estimate.total ? { estimate, validModes: [] } : null;
+    const facts = evaluateForMode(destination, context);
+    return facts.cost.total
+      ? { estimate: facts.cost, validModes: [], facts }
+      : null;
   }
 
   const validModes = getValidModes(
@@ -122,19 +128,20 @@ export function resolveExploreBudgetEstimate(
   let best: ExploreBudgetEstimate | null = null;
   let bestPartial: ExploreBudgetEstimate | null = null;
   for (const mode of validModes) {
-    const estimate = calculateForMode(destination, context, mode);
+    const facts = evaluateForMode(destination, context, mode);
+    const estimate = facts.cost;
     if (estimate.completeness === "unavailable") continue;
     if (!estimate.total) {
       if (
         !bestPartial ||
         estimate.knownSubtotal[1] < bestPartial.estimate.knownSubtotal[1]
       ) {
-        bestPartial = { mode, estimate, validModes };
+        bestPartial = { mode, estimate, validModes, facts };
       }
       continue;
     }
     if (!best || estimate.total.max < best.estimate.total!.max) {
-      best = { mode, estimate, validModes };
+      best = { mode, estimate, validModes, facts };
     }
   }
   return best ?? bestPartial;

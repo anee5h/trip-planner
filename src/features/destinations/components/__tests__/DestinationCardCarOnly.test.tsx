@@ -243,7 +243,20 @@ describe("KAI-275 DestinationCard transport selection", () => {
     expect(icons.some((c) => c.includes("lucide-map-pin"))).toBe(false);
   });
 
-  it("link state preserves carMode, publicModes, partySize, duration, and travelDate", async () => {
+  it("link state preserves the resolved mode, budget tier, and planner context", async () => {
+    const estimate = calculateTripEstimate({
+      dest: destination,
+      mode: "my_car",
+      partySize: 2,
+      homeCoords: state.homeStationCoords,
+      includeOriginTravel: true,
+      duration: "fullDay",
+    });
+    const resolvedBudgetEstimate: ExploreBudgetEstimate = {
+      mode: "my_car",
+      validModes: ["my_car"],
+      estimate,
+    };
     const container = await renderAt(
       "/destinations?car=my_car&mode=none&party=2&partySize=2&duration=fullDay&date=2026-10-01",
       {
@@ -251,6 +264,8 @@ describe("KAI-275 DestinationCard transport selection", () => {
         publicModes: [],
         partySize: 2,
         duration: "fullDay" as TripDuration,
+        budgetTier: "economy",
+        resolvedBudgetEstimate,
         ferryTemporal: { travelDate: new Date("2026-10-01T12:00:00") },
       },
     );
@@ -266,6 +281,8 @@ describe("KAI-275 DestinationCard transport selection", () => {
     )?.textContent;
     expect(probe).toContain('"carMode":"my_car"');
     expect(probe).toContain('"publicModes":[]');
+    expect(probe).toContain('"transportMode":"my_car"');
+    expect(probe).toContain('"budgetTier":"economy"');
     expect(probe).toContain('"partySize":2');
     expect(probe).toContain('"duration":"fullDay"');
     expect(probe).toContain('"travelDate":"2026-10-01"');

@@ -43,7 +43,7 @@ import {
   type TripDuration,
 } from "@/shared/types/tripDuration";
 import { deriveTripDates } from "@/shared/services/recommendation/TravelConditions";
-import { BUDGET_TIER_LIMITS } from "@/shared/types/planner";
+import { BUDGET_TIER_LIMITS, type BudgetTier } from "@/shared/types/planner";
 import type { Collection } from "@/shared/types/collection";
 import CollectionBadge from "@/shared/components/ui/CollectionBadge";
 import { DestinationDetailTabs } from "./components/DestinationDetailTabs";
@@ -55,7 +55,6 @@ import { sortCollections } from "@/shared/utils/collections";
 import { getValidModes } from "@/shared/services/recommendation/RecommendationService";
 import {
   getDecisionOneWayMinutes,
-  getOriginAwareTransportEstimate,
   type TravelDurationEstimate,
 } from "@/shared/services/transport/OriginAwareTransportService";
 import { getOriginAwareTransportJourney } from "@/shared/services/transport/JourneyService";
@@ -124,7 +123,6 @@ import {
 import { getFlightTransportEstimate } from "@/shared/services/transport/FlightTransportEstimator";
 import { getFerryTransportEstimate } from "@/shared/services/transport/FerryTransportEstimator";
 import { useDestinationCarRouteRefinement } from "@/features/destinations/hooks/useDestinationCarRouteRefinement";
-import { getSafeGroundEstimate } from "@/shared/services/transport/SafeGroundEstimateService";
 import { formatTravelEstimateLabel } from "@/shared/services/transport/formatters";
 import { getSafeDisplayEstimate } from "@/features/home/services/LocalDiscoveryDisplayEstimator";
 import { useLocale } from "@/shared/context/LocaleContext";
@@ -150,6 +148,9 @@ import { Badge } from "@/shared/components/ui/badge";
 import { Button } from "@/shared/components/ui/button";
 import { useWeekendWeather } from "@/shared/hooks/useWeather";
 import { calculateTripEstimateForVisit } from "@/shared/services/budget/tripEstimateEngine";
+import { evaluateDestinationTripFacts } from "@/shared/services/recommendation/DestinationTripFactsService";
+import { getDayTripTravelDurationEvidence } from "@/shared/services/recommendation/TripDurationService";
+import { formatEffectiveVisitDuration } from "@/shared/services/recommendation/VisitDurationPolicy";
 import { resolveEstimateVisitDate } from "@/shared/services/budget/estimateVisitDate";
 import { selectionWithPartyComposition } from "@/shared/services/budget/admissionPricing";
 import { resolveChildCount } from "@/shared/utils/tripComposition";
@@ -334,6 +335,8 @@ export default function DestinationDetails() {
   const navState = location.state as {
     carMode?: string;
     publicModes?: string[];
+    transportMode?: string;
+    budgetTier?: BudgetTier;
     partySize?: number;
     childCount?: number;
     admissionSelection?: AdmissionPriceSelection;
@@ -468,6 +471,7 @@ export default function DestinationDetails() {
         ? budgetCapYen(tripContext.budget)
         : (user?.user_metadata?.preferences?.budget ??
           BUDGET_TIER_LIMITS.standard);
+  const activeBudgetTier = navState?.budgetTier;
   const activeTravelDate =
     navState?.travelDate ??
     (hasExplicitTripContext
@@ -983,7 +987,7 @@ export default function DestinationDetails() {
         activeCarMode,
         activePublicModes,
         homeStationCoords || undefined,
-        undefined,
+        activeBudgetTier,
         homeStationTransportZoneId,
         ferryTemporal,
       );
@@ -998,7 +1002,7 @@ export default function DestinationDetails() {
         userPrefs.carMode,
         userPrefs.publicModes,
         homeStationCoords || undefined,
-        undefined,
+        activeBudgetTier,
         homeStationTransportZoneId,
         ferryTemporal,
       );
@@ -1010,6 +1014,7 @@ export default function DestinationDetails() {
     hasExplicitTransportIntent,
     activeCarMode,
     activePublicModes,
+    activeBudgetTier,
     homeStationCoords,
     homeStationTransportZoneId,
     ferryTemporal,
@@ -1024,30 +1029,17 @@ export default function DestinationDetails() {
     mode: GroundMode,
   ): TravelDurationEstimate | undefined => {
     if (homeStationCoords && destination) {
-      const estimate = getOriginAwareTransportEstimate(
+      const estimate = getDayTripTravelDurationEvidence(
         destination,
         {
           homeStationCoords,
-          carRoute:
-            mode === "car" || mode === "my_car"
-              ? carRefinement.routes
-              : undefined,
+          originZoneId: homeStationTransportZoneId ?? undefined,
+          ferryTemporal,
+          carRoute: carRefinement.routes,
         },
         [mode],
-      );
+      ).estimate;
       if (estimate) return estimate;
-      if (
-        (mode === "car" || mode === "my_car") &&
-        carRefinement.status === "no_route"
-      ) {
-        return undefined;
-      }
-      const rough = getSafeGroundEstimate(destination, {
-        homeStationCoords,
-        homeStationTransportZoneId: homeStationTransportZoneId ?? undefined,
-        authorizedModes: [mode],
-      });
-      if (rough) return { ...rough, mode };
     }
     return undefined;
   };
@@ -1097,15 +1089,18 @@ export default function DestinationDetails() {
   ) => {
     if (!destination) return undefined;
     const isCarMode = mode === "car" || mode === "my_car";
-    return calculateTripEstimateForVisit({
-      dest: destination,
+    return evaluateDestinationTripFacts({
+      destination,
       mode,
+      modes: [mode],
+      homeStationCoords,
+      originZoneId: homeStationTransportZoneId ?? undefined,
       partySize,
       visitDate: estimateVisitDate,
-      admissionSelection: activeAdmissionSelection,
-      homeCoords: homeStationCoords ?? undefined,
       duration,
       ferryTemporal,
+      admissionSelection: activeAdmissionSelection,
+      budgetTier: activeBudgetTier,
       // Provider facts refine the canonical budget ONLY when intent
       // acquisition succeeded; otherwise the budget stays partial.
       ...(isCarMode
@@ -1128,7 +1123,7 @@ export default function DestinationDetails() {
           }
         : {}),
       ...(opts ?? {}),
-    });
+    }).cost;
   };
 
   const formatTransportRowCost = (
@@ -1286,7 +1281,10 @@ export default function DestinationDetails() {
   const selectedTransport =
     selectedTransportState && availableModes.includes(selectedTransportState)
       ? selectedTransportState
-      : defaultMode;
+      : navState?.transportMode &&
+          availableModes.includes(navState.transportMode)
+        ? navState.transportMode
+        : defaultMode;
 
   const planningCarCostOptions = useMemo(() => {
     if (selectedTransport === "car") {
@@ -1559,16 +1557,8 @@ export default function DestinationDetails() {
     heroCostRange && isValidPriceRange(heroCostRange) && heroCostRange[1] > 0,
   );
   const glanceVisitDuration = (() => {
-    const visitHours = destination.recommendedVisitHours;
-    if (
-      visitHours &&
-      Number.isFinite(visitHours.min) &&
-      Number.isFinite(visitHours.max) &&
-      visitHours.min >= 0 &&
-      visitHours.min <= visitHours.max
-    ) {
-      return `${visitHours.min}–${visitHours.max} ${locale === "ja" ? "時間" : "hours"}`;
-    }
+    if (destination.recommendedVisitHours)
+      return formatEffectiveVisitDuration(destination, locale);
     return destination.recommendedDuration;
   })();
   const glanceOpeningHours = requiresOpeningHours(destination)
@@ -2184,6 +2174,7 @@ export default function DestinationDetails() {
               handlePartySizeChange={handlePartySizeChange}
               scheduledTransitOriginProductId={scheduledTransitOriginProductId}
               duration={duration}
+              budgetTier={activeBudgetTier}
               planningCarRoute={planningCarRoute}
               planningCarCostOptions={planningCarCostOptions}
               setGeneratedPlan={setGeneratedPlan}

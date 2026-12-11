@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   estimateTripDuration,
+  estimateDayTripDuration,
   formatTripDurationLabel,
   getBand,
   getDerivedTripDurationHours,
@@ -14,6 +15,8 @@ import type { Destination } from "@/shared/types/destination";
 
 const destination = {
   id: "miyajima",
+  kind: "museum",
+  categories: ["Museum"],
   prefecture: "Hiroshima",
   municipalityId: "Hiroshima:hatsukaichi",
   totalTripHours: 4,
@@ -86,6 +89,25 @@ describe("TripDurationService", () => {
 
     expect(estimate?.totalRangeHours).toEqual([3, 4]);
     expect(estimate?.band).toBe("shortOuting");
+  });
+
+  it("uses the effective visit range when curated hours are implausible", () => {
+    const shibuyaCity = {
+      ...destination,
+      id: "shibuya-city",
+      kind: "attraction",
+      categories: ["Observation Deck"],
+      recommendedVisitHours: { min: 8, max: 16 },
+    } as unknown as Destination;
+    const estimate = estimateDayTripDuration(
+      shibuyaCity,
+      { homeStationCoords: null } as never,
+      ["train"],
+    );
+
+    expect(getVisitBand(shibuyaCity)).toBe("shortOuting");
+    expect(estimate?.visitRangeHours).toEqual([1, 3]);
+    expect(estimate?.totalRangeHours).toEqual([1, 3]);
   });
 
   it("adds round-trip travel and buffers from the origin", () => {
@@ -504,7 +526,12 @@ describe("TripDurationService", () => {
   it("does not add a visit-duration utilization penalty", () => {
     const origin = { lat: 34.4, lng: 132.45 };
     const shortVisit = getDayTripTravelEfficiency(
-      { ...destination, recommendedVisitHours: { min: 2, max: 2 } },
+      {
+        ...destination,
+        kind: "theme_park",
+        categories: ["Theme Park"],
+        recommendedVisitHours: { min: 3, max: 3 },
+      },
       {
         homeStationCoords: origin,
         tripDuration: "fullDay",
@@ -512,7 +539,12 @@ describe("TripDurationService", () => {
       "train",
     )!;
     const longVisit = getDayTripTravelEfficiency(
-      { ...destination, recommendedVisitHours: { min: 8, max: 8 } },
+      {
+        ...destination,
+        kind: "theme_park",
+        categories: ["Theme Park"],
+        recommendedVisitHours: { min: 8, max: 8 },
+      },
       {
         homeStationCoords: origin,
         tripDuration: "fullDay",

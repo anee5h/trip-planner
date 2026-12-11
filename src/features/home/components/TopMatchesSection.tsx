@@ -142,6 +142,7 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
                   partySize={appliedState.partySize}
                   carMode={appliedState.carMode}
                   publicModes={appliedState.publicModes}
+                  budgetTier={appliedState.budgetTier}
                   travelDate={travelDate}
                   duration={appliedState.tripDuration}
                   budget={appliedState.budget}

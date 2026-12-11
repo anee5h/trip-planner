@@ -1,5 +1,6 @@
 import { describe, it, expect } from "vitest";
 import {
+  formatEffectiveVisitDuration,
   getEffectiveVisitDuration,
   resolvePlanningCategory,
 } from "../VisitDurationPolicy";
@@ -55,5 +56,47 @@ describe("VisitDurationPolicy", () => {
     expect(dur.source).toBe("type_fallback");
     expect(dur.minMins).toBe(60);
     expect(dur.maxMins).toBe(180);
+  });
+
+  it("formats curated and implausible visit ranges from the same policy", () => {
+    const shibuyaSky = {
+      id: "shibuya-sky-shibuya",
+      kind: "attraction",
+      categories: ["Observation Deck"],
+      recommendedVisitHours: { min: 2, max: 4 },
+    } as unknown as Destination;
+    const outlierObservationDeck = {
+      id: "outlier-observation-deck",
+      kind: "attraction",
+      categories: ["Observation Deck"],
+      recommendedVisitHours: { min: 8, max: 16 },
+    } as unknown as Destination;
+    const shibuyaCity = {
+      id: "shibuya-city",
+      kind: "ward",
+      role: "hub",
+      categories: ["Urban Ward"],
+      recommendedVisitHours: { min: 5, max: 11 },
+    } as unknown as Destination;
+
+    expect(formatEffectiveVisitDuration(shibuyaSky, "en")).toBe("2–4 hours");
+    expect(formatEffectiveVisitDuration(shibuyaSky, "ja")).toBe("2時間–4時間");
+    expect(formatEffectiveVisitDuration(outlierObservationDeck, "en")).toBe(
+      "~1–3 hours",
+    );
+    expect(formatEffectiveVisitDuration(outlierObservationDeck, "ja")).toBe(
+      "約1時間–3時間",
+    );
+    expect(formatEffectiveVisitDuration(shibuyaCity, "en")).toBe("5–11 hours");
+
+    const unknownTypeDestination = {
+      id: "unknown-type",
+      kind: "landmark",
+      categories: [],
+      recommendedVisitHours: { min: 3, max: 4 },
+    } as unknown as Destination;
+    expect(getEffectiveVisitDuration(unknownTypeDestination).source).toBe(
+      "curated",
+    );
   });
 });

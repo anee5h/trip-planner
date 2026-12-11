@@ -4,6 +4,7 @@ import {
   type Destination,
 } from "@/shared/types/destination";
 import { type TripDuration } from "@/shared/types/tripDuration";
+import type { BudgetTier } from "@/shared/types/planner";
 import { type PendingItinerarySave } from "@/features/trips/components/ItineraryPickerModal";
 import { DestinationPlanningSection } from "./components/DestinationPlanningSection";
 import { JAPAN_TIME_ZONE } from "@/shared/utils/season";
@@ -143,6 +144,7 @@ interface DestinationDetailPlanTripProps {
   handlePartySizeChange: (nextPartySize: number) => void;
   scheduledTransitOriginProductId: "toei-oedo-shinjuku-nishiguchi" | undefined;
   duration: TripDuration;
+  budgetTier?: BudgetTier;
   planningCarRoute: CarRoundTripRoute | undefined;
   planningCarCostOptions: PersonalCarCostOptions | undefined;
   setGeneratedPlan: Dispatch<any>;
@@ -167,6 +169,7 @@ export function DestinationDetailPlanTrip({
   handlePartySizeChange,
   scheduledTransitOriginProductId,
   duration,
+  budgetTier,
   planningCarRoute,
   planningCarCostOptions,
   setGeneratedPlan,
@@ -224,6 +227,7 @@ export function DestinationDetailPlanTrip({
             onPartySizeChange={handlePartySizeChange}
             scheduledOriginProductId={scheduledTransitOriginProductId}
             duration={duration}
+            budgetTier={budgetTier}
             carRoute={planningCarRoute}
             carCostOptions={planningCarCostOptions}
             onPlanGenerated={setGeneratedPlan}

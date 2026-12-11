@@ -893,6 +893,8 @@
     "dayPlan": {
       "hubBadge": "エリア周遊コース",
       "poiBadge": "スポット旅程",
+      "visitDuration": "滞在時間：{{duration}}",
+      "visitDurationUnavailable": "滞在時間の目安なし",
       "person": "人",
       "people": "人"
     },

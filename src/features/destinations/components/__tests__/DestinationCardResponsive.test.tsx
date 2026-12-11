@@ -217,7 +217,7 @@ describe("DestinationCard responsive content", () => {
       name: "Explicit origin",
       nameJa: "明示的な出発地",
       coordinates: { lat: 34.6937, lng: 135.5023 },
-    } as Destination;
+    } as unknown as Destination;
 
     act(() =>
       root.render(
@@ -416,7 +416,7 @@ describe("DestinationCard responsive content", () => {
       id: "shibuya-nearby-unsupported-estimates",
       admission: undefined,
       transportOptions: { flight: 999 },
-      recommendedVisitHours: { min: 5, max: 11 },
+      recommendedVisitHours: undefined,
     } as Destination;
     const travelSpy = vi
       .spyOn(TripDurationService, "getDayTripTravelDurationEvidence")
@@ -488,6 +488,34 @@ describe("DestinationCard responsive content", () => {
       durationSpy.mockRestore();
       budgetSpy.mockRestore();
     }
+  });
+
+  it("keeps an implausible curated visit range visible as a type-based estimate", () => {
+    const outlierDestination = {
+      ...destination,
+      id: "outlier-observation-deck",
+      kind: "attraction",
+      role: "anchor",
+      categories: ["Observation Deck"],
+      recommendedVisitHours: { min: 8, max: 16 },
+    } as unknown as Destination;
+
+    act(() =>
+      root.render(
+        <MemoryRouter>
+          <DestinationCard
+            destination={outlierDestination}
+            omitUnsupportedTripFacts
+          />
+        </MemoryRouter>,
+      ),
+    );
+
+    expect(
+      host
+        .querySelector('[data-testid="destination-card-visit-duration"]')
+        ?.hasAttribute("hidden"),
+    ).toBe(false);
   });
 
   it.each([

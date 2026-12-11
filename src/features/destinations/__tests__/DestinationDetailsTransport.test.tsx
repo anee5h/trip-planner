@@ -138,6 +138,7 @@ vi.mock("../components/DestinationPlanningSection", () => ({
     selectedTransport?: string | null;
     partySize?: number;
     duration?: string;
+    budgetTier?: "economy" | "standard" | "comfortable" | "luxury";
     carRoute?: CarRoundTripRoute;
     carCostOptions?: Record<string, unknown>;
     travelDate?: string;
@@ -149,6 +150,7 @@ vi.mock("../components/DestinationPlanningSection", () => ({
     planningState.selectedTransport = props.selectedTransport ?? null;
     planningState.partySize = props.partySize;
     planningState.duration = props.duration;
+    planningState.budgetTier = props.budgetTier;
     planningState.carRoute = props.carRoute;
     planningState.carCostOptions = props.carCostOptions;
     planningState.travelDate = props.travelDate;
@@ -165,6 +167,7 @@ vi.mock("../components/DestinationPlanningSection", () => ({
         homeCoords={props.homeCoords}
         activeTransportMode={props.selectedTransport}
         duration={props.duration as TripDuration | undefined}
+        budgetTier={props.budgetTier}
         visitDate={props.travelDate}
         admissionSelection={selectionWithPartyComposition(
           props.admissionSelection,
@@ -304,6 +307,8 @@ const planningState = vi.hoisted(() => ({
   selectedTransport: null as string | null,
   partySize: undefined as number | undefined,
   duration: undefined as string | undefined,
+  budgetTier: undefined as
+    "economy" | "standard" | "comfortable" | "luxury" | undefined,
   carRoute: undefined as CarRoundTripRoute | undefined,
   carCostOptions: undefined as Record<string, unknown> | undefined,
   travelDate: undefined as string | undefined,
@@ -386,6 +391,7 @@ beforeEach(() => {
   planningState.selectedTransport = null;
   planningState.partySize = undefined;
   planningState.duration = undefined;
+  planningState.budgetTier = undefined;
   planningState.carRoute = undefined;
   planningState.carCostOptions = undefined;
   planningState.travelDate = undefined;
@@ -939,6 +945,21 @@ describe("DestinationDetails transport rows", () => {
     });
 
     expect(planningState.selectedTransport).toBe("train");
+  });
+
+  it("keeps the linked transport mode and budget tier on the detail plan", async () => {
+    render("/destinations/naha-city", {
+      carMode: "none",
+      publicModes: ["flight"],
+      transportMode: "flight",
+      budgetTier: "economy",
+    });
+    await act(async () => {
+      await flush(80);
+    });
+
+    expect(planningState.selectedTransport).toBe("flight");
+    expect(planningState.budgetTier).toBe("economy");
   });
 
   it.each([
