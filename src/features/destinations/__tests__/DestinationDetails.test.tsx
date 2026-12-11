@@ -374,6 +374,39 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
     expect(facts?.textContent).toMatch(/[~約]\s?¥/);
   });
 
+  it("omits implausible curated visit hours from the detail glance", async () => {
+    localeState.locale = "en";
+    const id = "haruna-shrine";
+    const original = records.get(id);
+    if (!original) throw new Error(`Missing destination fixture: ${id}`);
+    records.set(
+      id,
+      Object.assign({}, original, {
+        kind: "shrine",
+        categories: ["Shrine"],
+        recommendedVisitHours: { min: 0.1, max: 0.2 },
+      }),
+    );
+
+    try {
+      render(`/destinations/${id}`);
+      await act(async () => {
+        await flush(120);
+      });
+      const glance = host.querySelector(
+        '[data-testid="destination-at-a-glance"]',
+      );
+      expect(glance).not.toBeNull();
+      expect(
+        [...(glance?.querySelectorAll("dt") ?? [])].some(
+          (label) => label.textContent === "Visit duration",
+        ),
+      ).toBe(false);
+    } finally {
+      records.set(id, original);
+    }
+  });
+
   it("leaves hero facts out when there is no origin (KAI-359)", async () => {
     storeState.homeStationCoords = null;
     render("/destinations/nikko-city");

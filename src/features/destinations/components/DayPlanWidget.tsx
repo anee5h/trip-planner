@@ -47,7 +47,7 @@ import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
 import { visitDateForStep } from "@/shared/services/budget/GeneratedPlanCostService";
 import {
   formatEffectiveVisitDuration,
-  getEffectiveVisitDuration,
+  hasCuratedVisitDuration,
 } from "@/shared/services/recommendation/VisitDurationPolicy";
 import { NewYearClosureNotice } from "@/shared/components/travel/NewYearClosureNotice";
 import type { TripDuration } from "@/shared/types/tripDuration";
@@ -561,13 +561,12 @@ export function DayPlanWidget({
       ? `${localizedDestination.name} 周辺モデルコース`
       : `Plan around ${destination.name}`;
 
-  const suitableDurationLabel =
-    getEffectiveVisitDuration(destination).source === "curated"
-      ? t("destination.dayPlan.visitDuration", {
-          duration: formatEffectiveVisitDuration(destination, locale),
-          lng: locale,
-        })
-      : t("destination.dayPlan.visitDurationUnavailable", { lng: locale });
+  const suitableDurationLabel = hasCuratedVisitDuration(destination)
+    ? t("destination.dayPlan.visitDuration", {
+        duration: formatEffectiveVisitDuration(destination, locale),
+        lng: locale,
+      })
+    : t("destination.dayPlan.visitDurationUnavailable", { lng: locale });
 
   return (
     <Card className="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden rounded-2xl focus:outline-none focus:ring-2 focus:ring-emerald-500/50">

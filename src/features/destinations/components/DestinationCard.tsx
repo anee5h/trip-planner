@@ -58,7 +58,10 @@ import {
   formatTripDurationLabel,
   getDayTripTravelDurationEvidence,
 } from "@/shared/services/recommendation/TripDurationService";
-import { formatEffectiveVisitDuration } from "@/shared/services/recommendation/VisitDurationPolicy";
+import {
+  formatEffectiveVisitDuration,
+  hasCuratedVisitDuration,
+} from "@/shared/services/recommendation/VisitDurationPolicy";
 import { getValidModes } from "@/shared/services/recommendation/RecommendationScorer";
 import { useLocale } from "@/shared/context/LocaleContext";
 import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
@@ -277,6 +280,7 @@ function DestinationCard({
   const scoredDestination = destination as Partial<ScoredDestination>;
   const match = scoredDestination.match;
   const isOvernight = isOvernightDuration(duration);
+  const hasCuratedVisitHours = hasCuratedVisitDuration(destination);
   const overnightCapacity = getOvernightCapacityThresholds(duration);
   const strongestReason = getPrimaryDisplayReason(match?.reasons ?? [], {
     overnight: isOvernight,
@@ -943,8 +947,8 @@ function DestinationCard({
                     data-testid="destination-card-visit-duration"
                     hidden={
                       omitUnsupportedTripFacts &&
-                      !durationEst &&
-                      !destination.recommendedVisitHours
+                      !(isOvernight && durationEst) &&
+                      !hasCuratedVisitHours
                     }
                     className={`hidden min-w-0 items-center whitespace-normal md:flex ${compact ? "" : "md:col-span-2"}`}
                   >
@@ -952,7 +956,7 @@ function DestinationCard({
                     <span className="min-w-0 break-words">
                       {isOvernight && durationEst
                         ? formatTripDurationLabel(durationEst, locale)
-                        : destination.recommendedVisitHours
+                        : hasCuratedVisitHours
                           ? t("destination.dayPlan.visitDuration", {
                               duration: formatEffectiveVisitDuration(
                                 destination,

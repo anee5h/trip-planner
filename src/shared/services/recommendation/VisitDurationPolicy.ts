@@ -221,3 +221,8 @@ export function getEffectiveVisitDuration(dest: Destination): VisitDuration {
     source: "type_fallback",
   };
 }
+
+/** True when the destination's visit range passes the shared curation policy. */
+export function hasCuratedVisitDuration(dest: Destination): boolean {
+  return getEffectiveVisitDuration(dest).source === "curated";
+}

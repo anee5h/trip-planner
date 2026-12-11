@@ -495,32 +495,57 @@ describe("DestinationCard responsive content", () => {
     }
   });
 
-  it("keeps an implausible curated visit range visible as a type-based estimate", () => {
+  it("does not display an implausible curated range as a type fallback", () => {
     const outlierDestination = {
       ...destination,
-      id: "outlier-observation-deck",
-      kind: "attraction",
+      id: "outlier-shrine",
+      kind: "shrine",
       role: "anchor",
-      categories: ["Observation Deck"],
-      recommendedVisitHours: { min: 8, max: 16 },
+      categories: ["Shrine"],
+      recommendedVisitHours: { min: 0.1, max: 0.2 },
     } as unknown as Destination;
+    const travelSpy = vi
+      .spyOn(TripDurationService, "getDayTripTravelDurationEvidence")
+      .mockReturnValue({ evidence: "unknown" });
+    const durationSpy = vi
+      .spyOn(TripDurationService, "estimateDayTripDuration")
+      .mockReturnValue(null);
 
-    act(() =>
-      root.render(
-        <MemoryRouter>
-          <DestinationCard
-            destination={outlierDestination}
-            omitUnsupportedTripFacts
-          />
-        </MemoryRouter>,
-      ),
-    );
+    try {
+      act(() =>
+        root.render(
+          <MemoryRouter>
+            <DestinationCard destination={outlierDestination} />
+          </MemoryRouter>,
+        ),
+      );
+      const visitDuration = host.querySelector(
+        '[data-testid="destination-card-visit-duration"]',
+      );
+      expect(visitDuration?.textContent).toContain(
+        "destination.dayPlan.visitDurationUnavailable",
+      );
+      expect(visitDuration?.textContent).not.toContain("~");
 
-    expect(
-      host
-        .querySelector('[data-testid="destination-card-visit-duration"]')
-        ?.hasAttribute("hidden"),
-    ).toBe(false);
+      act(() =>
+        root.render(
+          <MemoryRouter>
+            <DestinationCard
+              destination={outlierDestination}
+              omitUnsupportedTripFacts
+            />
+          </MemoryRouter>,
+        ),
+      );
+      expect(
+        host
+          .querySelector('[data-testid="destination-card-visit-duration"]')
+          ?.hasAttribute("hidden"),
+      ).toBe(true);
+    } finally {
+      travelSpy.mockRestore();
+      durationSpy.mockRestore();
+    }
   });
 
   it.each([

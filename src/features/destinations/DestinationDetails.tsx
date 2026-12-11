@@ -150,7 +150,10 @@ import { useWeekendWeather } from "@/shared/hooks/useWeather";
 import { calculateTripEstimateForVisit } from "@/shared/services/budget/tripEstimateEngine";
 import { evaluateDestinationTripFacts } from "@/shared/services/recommendation/DestinationTripFactsService";
 import { getDayTripTravelDurationEvidence } from "@/shared/services/recommendation/TripDurationService";
-import { formatEffectiveVisitDuration } from "@/shared/services/recommendation/VisitDurationPolicy";
+import {
+  formatEffectiveVisitDuration,
+  hasCuratedVisitDuration,
+} from "@/shared/services/recommendation/VisitDurationPolicy";
 import { resolveEstimateVisitDate } from "@/shared/services/budget/estimateVisitDate";
 import { selectionWithPartyComposition } from "@/shared/services/budget/admissionPricing";
 import { resolveChildCount } from "@/shared/utils/tripComposition";
@@ -1556,11 +1559,9 @@ export default function DestinationDetails() {
   const heroCostValid = Boolean(
     heroCostRange && isValidPriceRange(heroCostRange) && heroCostRange[1] > 0,
   );
-  const glanceVisitDuration = (() => {
-    if (destination.recommendedVisitHours)
-      return formatEffectiveVisitDuration(destination, locale);
-    return destination.recommendedDuration;
-  })();
+  const glanceVisitDuration = hasCuratedVisitDuration(destination)
+    ? formatEffectiveVisitDuration(destination, locale)
+    : undefined;
   const glanceOpeningHours = requiresOpeningHours(destination)
     ? getLocalizedOpeningHours(destination, locale) ||
       (locale === "ja"

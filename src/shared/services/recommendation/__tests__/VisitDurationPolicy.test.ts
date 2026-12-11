@@ -2,6 +2,7 @@ import { describe, it, expect } from "vitest";
 import {
   formatEffectiveVisitDuration,
   getEffectiveVisitDuration,
+  hasCuratedVisitDuration,
   resolvePlanningCategory,
 } from "../VisitDurationPolicy";
 import type { Destination } from "@/shared/types/destination";
@@ -40,6 +41,7 @@ describe("VisitDurationPolicy", () => {
 
     const dur = getEffectiveVisitDuration(validDest);
     expect(dur.source).toBe("curated");
+    expect(hasCuratedVisitDuration(validDest)).toBe(true);
     expect(dur.minMins).toBe(30);
     expect(dur.maxMins).toBe(90);
   });
@@ -54,6 +56,7 @@ describe("VisitDurationPolicy", () => {
 
     const dur = getEffectiveVisitDuration(outlierDest);
     expect(dur.source).toBe("type_fallback");
+    expect(hasCuratedVisitDuration(outlierDest)).toBe(false);
     expect(dur.minMins).toBe(60);
     expect(dur.maxMins).toBe(180);
   });
