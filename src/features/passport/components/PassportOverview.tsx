@@ -110,7 +110,7 @@ export function PassportOverview({ onSelectTab }: PassportOverviewProps) {
         </p>
         <Link
           to="/destinations"
-          className="mt-5 inline-flex min-h-11 items-center rounded-xl bg-emerald-700 px-5 text-sm font-semibold text-white hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-emerald-700"
+          className="mt-5 inline-flex min-h-11 items-center rounded-button bg-emerald-700 px-5 text-sm font-semibold text-white hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-emerald-700"
         >
           {t("passport.overview.browse")}
         </Link>

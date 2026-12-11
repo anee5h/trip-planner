@@ -1585,6 +1585,7 @@ export default function DestinationFilters({
                       const Icon = w.icon;
                       return (
                         <button
+                          data-keep-radius
                           key={w.id}
                           type="button"
                           onClick={() => setWalkingIntensity(w.id)}
