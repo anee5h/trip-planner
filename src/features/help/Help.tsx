@@ -117,54 +117,38 @@ export default function Help() {
 
       <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
         {/* Navigation Sidebar */}
-        <div className="md:col-span-1 space-y-1.5">
-          <button
-            onClick={() => setActiveSection("getting-started")}
-            className={`w-full flex items-center gap-3 px-4 py-3 rounded-2xl text-sm font-bold transition-all text-left ${
-              activeSection === "getting-started"
-                ? "bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-700/20 shadow-xs"
-                : "text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-900/60 hover:text-slate-900 dark:hover:text-slate-200"
-            }`}
-          >
-            <GettingStartedIcon className="w-4 h-4 shrink-0" />
-            <span>{t("help.sections.gettingStarted")}</span>
-          </button>
-
-          <button
-            onClick={() => setActiveSection("faq")}
-            className={`w-full flex items-center gap-3 px-4 py-3 rounded-2xl text-sm font-bold transition-all text-left ${
-              activeSection === "faq"
-                ? "bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-700/20 shadow-xs"
-                : "text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-900/60 hover:text-slate-900 dark:hover:text-slate-200"
-            }`}
-          >
-            <FaqIcon className="w-4 h-4 shrink-0" />
-            <span>{t("help.sections.faq")}</span>
-          </button>
-
-          <button
-            onClick={() => setActiveSection("shortcuts")}
-            className={`w-full flex items-center gap-3 px-4 py-3 rounded-2xl text-sm font-bold transition-all text-left ${
-              activeSection === "shortcuts"
-                ? "bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-700/20 shadow-xs"
-                : "text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-900/60 hover:text-slate-900 dark:hover:text-slate-200"
-            }`}
-          >
-            <ShortcutsIcon className="w-4 h-4 shrink-0" />
-            <span>{t("help.sections.shortcuts")}</span>
-          </button>
-
-          <button
-            onClick={() => setActiveSection("changelog")}
-            className={`w-full flex items-center gap-3 px-4 py-3 rounded-2xl text-sm font-bold transition-all text-left ${
-              activeSection === "changelog"
-                ? "bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-700/20 shadow-xs"
-                : "text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-900/60 hover:text-slate-900 dark:hover:text-slate-200"
-            }`}
-          >
-            <ChangelogIcon className="w-4 h-4 shrink-0" />
-            <span>{t("help.sections.changelog")}</span>
-          </button>
+        <div className="space-y-1 md:col-span-1">
+          {(
+            [
+              [
+                "getting-started",
+                GettingStartedIcon,
+                "help.sections.gettingStarted",
+              ],
+              ["faq", FaqIcon, "help.sections.faq"],
+              ["shortcuts", ShortcutsIcon, "help.sections.shortcuts"],
+              ["changelog", ChangelogIcon, "help.sections.changelog"],
+            ] as const
+          ).map(([id, Icon, labelKey]) => {
+            const isActive = activeSection === id;
+            // Same tokens as the Settings sidebar (KAI-452).
+            return (
+              <button
+                key={id}
+                type="button"
+                aria-current={isActive ? "page" : undefined}
+                onClick={() => setActiveSection(id)}
+                className={`flex min-h-11 w-full items-center gap-2.5 rounded-xl border px-3 text-left text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-emerald-700 ${
+                  isActive
+                    ? "border-emerald-700 bg-emerald-50 text-emerald-900 dark:border-emerald-500 dark:bg-emerald-950 dark:text-emerald-100"
+                    : "border-transparent text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800"
+                }`}
+              >
+                <Icon className="size-4 shrink-0" aria-hidden="true" />
+                <span>{t(labelKey)}</span>
+              </button>
+            );
+          })}
         </div>
 
         {/* Content Area */}
