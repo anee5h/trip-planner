@@ -3,6 +3,7 @@ import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import type { User } from "@supabase/supabase-js";
+import { AuthContext } from "@/shared/hooks/authContext";
 import {
   HomePlannerStateProvider,
   useHomePlannerState,
@@ -366,5 +367,56 @@ describe("HomePlannerStateProvider", () => {
 
     expect(harness.getState().draftState.partySize).toBe(6);
     expect(harness.getState().appliedState.partySize).toBe(6);
+  });
+});
+
+describe("HomePlannerStateProvider saves the last used duration (KAI-340)", () => {
+  function renderSignedIn(user: User | null, updateUserProfile = vi.fn()) {
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    let current!: ReturnType<typeof useHomePlannerState>;
+    act(() => {
+      root?.render(
+        <AuthContext.Provider value={{ updateUserProfile } as never}>
+          <HomePlannerStateProvider user={user}>
+            <Harness onState={(value) => (current = value)} />
+          </HomePlannerStateProvider>
+        </AuthContext.Provider>,
+      );
+    });
+    return { getState: () => current, updateUserProfile };
+  }
+
+  const account = (preferences: Record<string, unknown>) =>
+    ({ id: "u1", user_metadata: { preferences } }) as unknown as User;
+
+  it("writes the applied duration to the profile and keeps other preferences", () => {
+    const { getState, updateUserProfile } = renderSignedIn(
+      account({ partySize: 3, tripDuration: "fullDay" }),
+    );
+    act(() => getState().setTripDuration("2d1n"));
+    expect(updateUserProfile).not.toHaveBeenCalled();
+    act(() => getState().applyPlannerState());
+    expect(updateUserProfile).toHaveBeenCalledTimes(1);
+    expect(updateUserProfile).toHaveBeenCalledWith({
+      preferences: { partySize: 3, tripDuration: "2d1n" },
+    });
+  });
+
+  it("does not write when the applied duration is already the saved one", () => {
+    const { getState, updateUserProfile } = renderSignedIn(
+      account({ tripDuration: "halfDay" }),
+    );
+    act(() => getState().applyPlannerState());
+    expect(getState().appliedState.tripDuration).toBe("halfDay");
+    expect(updateUserProfile).not.toHaveBeenCalled();
+  });
+
+  it("never writes for a guest", () => {
+    const { getState, updateUserProfile } = renderSignedIn(null);
+    act(() => getState().setTripDuration("2d1n"));
+    act(() => getState().applyPlannerState());
+    expect(updateUserProfile).not.toHaveBeenCalled();
   });
 });

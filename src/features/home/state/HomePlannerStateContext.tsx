@@ -26,6 +26,7 @@ import {
 } from "@/shared/types/homePlannerState";
 import { normalizeHomepageTripDuration } from "@/shared/types/tripDuration";
 import { useOptionalTripContext } from "@/shared/context/TripContext";
+import { useOptionalAuth } from "@/shared/hooks/useOptionalAuth";
 
 function homepageDurationFromUrl(): HomepageTripDuration | undefined {
   if (typeof window === "undefined") return undefined;
@@ -120,6 +121,7 @@ export function HomePlannerStateProvider({
   onTransportPreferencesPersist?: (selection: TransportSelection) => void;
 }) {
   const { tripContext, hasExplicitTripContext } = useOptionalTripContext();
+  const updateUserProfile = useOptionalAuth()?.updateUserProfile;
   const urlDuration = homepageDurationFromUrl();
   const createInitialPlannerState = (): PlannerControlsState => {
     const defaults = createDefaultPlannerControls();
@@ -187,6 +189,27 @@ export function HomePlannerStateProvider({
       ...(migratedDuration ? { tripDuration: migratedDuration } : {}),
     }));
   }, [user, urlDuration]);
+
+  // Signed-in accounts reopen on the length they used last: save the applied
+  // duration to the profile when it differs from what is stored. The hydration
+  // effect above reads it back (preferences.tripDuration).
+  const appliedDuration = appliedState.tripDuration;
+  useEffect(() => {
+    if (!hasUserApplied || !user || !updateUserProfile) return;
+    const preferences = user.user_metadata?.preferences ?? {};
+    if (
+      normalizeHomepageTripDuration(preferences.tripDuration) ===
+      appliedDuration
+    ) {
+      return;
+    }
+    // Failures are reported inside updateUserProfile; the planner state is
+    // unaffected, so a failed save only means the next visit starts on the
+    // previous value.
+    void updateUserProfile({
+      preferences: { ...preferences, tripDuration: appliedDuration },
+    });
+  }, [appliedDuration, hasUserApplied, user, updateUserProfile]);
 
   const hydratedTripContextRef = useRef(false);
   useEffect(() => {
