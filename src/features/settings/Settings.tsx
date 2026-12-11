@@ -1,4 +1,4 @@
-import { useState, useEffect, useMemo, useRef } from "react";
+import { useState, useEffect, useMemo, useReducer, useRef } from "react";
 import { useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import { useAuth } from "@/shared/hooks/useAuth";
 import { useOptionalAuthModal } from "@/shared/context/useOptionalAuthModal";
@@ -17,6 +17,7 @@ import {
   Loader2,
   ShieldCheck,
 } from "lucide-react";
+import { Switch } from "@/shared/components/ui/switch";
 import { personalizationService } from "@/shared/services/recommendation/PersonalizationService";
 import { Button } from "@/shared/components/ui/button";
 import { PageHeader } from "@/shared/components/ui/PageHeader";
@@ -100,6 +101,8 @@ export default function Settings() {
     Boolean(sectionParam) || Boolean(pendingDeletionResult),
   );
   const previousSectionParamRef = useRef<SettingsSection | null>(sectionParam);
+  // The personalization service is a plain store, so re-render after writes.
+  const [, refreshPersonalization] = useReducer((n: number) => n + 1, 0);
   const [loading, setLoading] = useState(false);
   const [saveSuccess, setSaveSuccess] = useState(false);
   const [isDirty, setIsDirty] = useState(false);
@@ -527,24 +530,26 @@ export default function Settings() {
                       className="mt-2 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2.5 text-base sm:text-sm text-slate-800 dark:text-white"
                     />
                   </label>
-                  <label className="block text-sm font-semibold text-slate-700 dark:text-slate-200">
-                    {t("ui.chooseCity")}
-                    <SearchableDestinationPicker
-                      value={homeCityId}
-                      onSelect={(d) => {
-                        handleFieldChange(setHomeCityId, d.id);
-                      }}
-                      placeholder={t("ui.chooseCity")}
-                      locale={locale}
-                      destinations={cityHubs}
-                      savedDestinations={[]}
-                      recentDestinations={[]}
-                      className="mt-2"
-                    />
+                  <div>
+                    <label className="block text-sm font-semibold text-slate-700 dark:text-slate-200">
+                      {t("ui.chooseCity")}
+                      <SearchableDestinationPicker
+                        value={homeCityId}
+                        onSelect={(d) => {
+                          handleFieldChange(setHomeCityId, d.id);
+                        }}
+                        placeholder={t("ui.chooseCity")}
+                        locale={locale}
+                        destinations={cityHubs}
+                        savedDestinations={[]}
+                        recentDestinations={[]}
+                        className="mt-2"
+                      />
+                    </label>
                     <p className="text-[11px] text-slate-500 dark:text-slate-300 mt-1">
                       {t("settings.homeCityHelp")}
                     </p>
-                  </label>
+                  </div>
 
                   {/* Base location — flattened, no nested card */}
                   <div className="border-t border-slate-100 dark:border-slate-800 pt-4">
@@ -699,18 +704,15 @@ export default function Settings() {
                             {t("recommendation.personalization.enableHelp")}
                           </div>
                         </div>
-                        <input
-                          type="checkbox"
+                        <Switch
+                          checked={personalizationService.getSettings().enabled}
+                          onCheckedChange={(enabled) => {
+                            personalizationService.updateSettings({ enabled });
+                            refreshPersonalization();
+                          }}
                           aria-label={t(
                             "recommendation.personalization.enableLabel",
                           )}
-                          checked={personalizationService.getSettings().enabled}
-                          onChange={(e) => {
-                            personalizationService.updateSettings({
-                              enabled: e.target.checked,
-                            });
-                          }}
-                          className="w-4 h-4 accent-emerald-600 rounded cursor-pointer"
                         />
                       </div>
 
@@ -746,6 +748,7 @@ export default function Settings() {
                                 personalizationService.updateSettings({
                                   novelty: nov.id as any,
                                 });
+                                refreshPersonalization();
                               }}
                               className={`${btnBase} text-center ${
                                 personalizationService.getSettings().novelty ===
@@ -773,6 +776,7 @@ export default function Settings() {
                               )
                             ) {
                               personalizationService.resetSettings();
+                              refreshPersonalization();
                               toast.success(
                                 t("recommendation.personalization.resetAction"),
                               );
