@@ -54,7 +54,7 @@ export function ProvenanceBadge({
     return (
       <span
         data-evidence-state="partial"
-        className="inline-flex shrink-0 items-center rounded-lg bg-amber-50 px-2 py-0.5 text-[11px] font-medium text-amber-800 dark:bg-amber-950/50 dark:text-amber-200 sm:text-xs"
+        className="inline-flex min-w-0 max-w-full items-center rounded-lg bg-amber-50 px-2 py-0.5 text-[11px] font-medium text-amber-800 dark:bg-amber-950/50 dark:text-amber-200 sm:text-xs"
       >
         {label ?? t("ui.evidenceStates.partial")}
         {detail ? ` · ${detail}` : ""}
