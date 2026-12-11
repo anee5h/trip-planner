@@ -9,6 +9,7 @@ import { useCatalogue } from "@/shared/hooks/useCatalogue";
 import { useAuth } from "@/shared/hooks/useAuth";
 import DestinationCard from "@/features/destinations/components/DestinationCard";
 import DestinationFilters from "@/features/destinations/components/DestinationFilters";
+import ExploreMapPreview from "@/features/destinations/components/ExploreMapPreview";
 const DestinationMap = lazy(
   () => import("@/features/destinations/components/DestinationMap"),
 );
@@ -1385,6 +1386,21 @@ export default function Destinations() {
     filteredAndSortedDestinations.length / ITEMS_PER_PAGE,
   );
 
+  // The places on the phone map, in list order: those with a usable pin, up to
+  // the same 150 the map draws.
+  const mapPreviewPlaces = useMemo(
+    () =>
+      filteredAndSortedDestinations
+        .filter(
+          (d) =>
+            d.coordinates &&
+            Number.isFinite(d.coordinates.lat) &&
+            Number.isFinite(d.coordinates.lng),
+        )
+        .slice(0, 150),
+    [filteredAndSortedDestinations],
+  );
+
   // A failed summary load is NOT ready — surface an explicit
   // error/retry state instead of an empty grid that looks like a real
   // (empty) catalogue.
@@ -1602,6 +1618,10 @@ export default function Destinations() {
             destinations={filteredAndSortedDestinations}
             carMode={carMode}
             publicModes={resolvedPublicModes}
+            locale={locale}
+            highlightedId={highlightedId}
+            onSelect={setHighlightedId}
+            previewDrawer
           />
         </Suspense>
       ) : (
@@ -1789,17 +1809,33 @@ export default function Destinations() {
           )}
         </div>
       )}
+      {effectiveView === "map" &&
+        highlightedId &&
+        mapPreviewPlaces.some((d) => d.id === highlightedId) && (
+          <ExploreMapPreview
+            places={mapPreviewPlaces}
+            activeId={highlightedId}
+            onActiveChange={setHighlightedId}
+            onClose={() => setHighlightedId(null)}
+            locale={locale}
+            raised={(compareList?.length ?? 0) > 0}
+          />
+        )}
       {/* Mobile: floating pill above the glass nav switches List and Map. */}
       {filteredAndSortedDestinations.length > 0 &&
         (effectiveView === "grid" || effectiveView === "map") && (
           <button
             type="button"
             data-testid="explore-map-pill"
-            onClick={() =>
-              setViewMode(effectiveView === "map" ? "split" : "map")
-            }
+            onClick={() => {
+              setHighlightedId(null);
+              setViewMode(effectiveView === "map" ? "split" : "map");
+            }}
+            // Clears the nav, and the consent bar while it is showing (KAI-454).
             className={`fixed left-1/2 z-30 ${
-              (compareList?.length ?? 0) > 0 ? "bottom-44" : "bottom-24"
+              (compareList?.length ?? 0) > 0
+                ? "bottom-[calc(var(--bottom-nav-offset)+var(--consent-banner-offset,0px)+5.5rem)]"
+                : "bottom-[calc(var(--bottom-nav-offset)+var(--consent-banner-offset,0px)+0.5rem)]"
             } inline-flex min-h-11 -translate-x-1/2 items-center gap-2 rounded-full bg-slate-900 px-5 text-sm font-semibold text-white shadow-lg focus-visible:outline-2 focus-visible:outline-emerald-400 lg:hidden`}
           >
             {effectiveView === "map" ? (
