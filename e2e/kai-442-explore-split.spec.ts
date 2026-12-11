@@ -62,3 +62,27 @@ test("mobile shows a floating Map pill and a way back", async ({
   await pill.click();
   await expect(page.getByTestId("destination-card").first()).toBeVisible();
 });
+
+test("mobile map: a pin opens a swipeable preview that steps through places", async ({
+  page,
+}, testInfo) => {
+  test.skip(!testInfo.project.name.includes("mobile"), "mobile only");
+  await page.goto("/destinations");
+  await page.getByTestId("explore-map-pill").click();
+  await expect(page.locator(".leaflet-container")).toBeVisible();
+  await expect(page.getByTestId("explore-map-preview")).toHaveCount(0);
+
+  await page.locator(".leaflet-marker-icon").nth(1).dispatchEvent("click");
+  const preview = page.getByTestId("explore-map-preview");
+  await expect(preview).toBeVisible();
+  const first = await preview.getByRole("link").first().textContent();
+
+  // The arrows step to the neighbouring place; the position updates.
+  await preview.getByRole("button", { name: "Next place" }).click();
+  await expect(preview.getByRole("link").first()).not.toHaveText(first ?? "");
+  await preview.getByRole("button", { name: "Previous place" }).click();
+  await expect(preview.getByRole("link").first()).toHaveText(first ?? "");
+
+  await preview.getByRole("button", { name: "Close preview" }).click();
+  await expect(preview).toHaveCount(0);
+});
