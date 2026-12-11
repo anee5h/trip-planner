@@ -471,6 +471,57 @@ describe("DestinationCard responsive content", () => {
     );
   });
 
+  it("does not replace an unsupported ward gateway with a different journey", () => {
+    const wardGroupDestination = {
+      ...destination,
+      id: "tokyo-23-wards",
+      name: "Tokyo 23 Wards",
+      kind: "ward",
+      wardGroup: {
+        memberCount: 26,
+        wardCount: 23,
+        placeCount: 57,
+        memberIds: ["shibuya-city", "tokyo-station-chiyoda"],
+        wardHubIds: ["shibuya-city"],
+        duration: "2d1n",
+        gatewayEstimate: {
+          mode: "train",
+          timeRange: [180, 420] as [number, number],
+          evidence: "estimated",
+          confidence: "low",
+          estimateSource: "rough",
+        },
+      },
+    } as unknown as Destination;
+    const alternativeJourney = {
+      mode: "flight" as const,
+      timeRange: [90, 120] as [number, number],
+      evidence: "verified" as const,
+      confidence: "high" as const,
+      estimateSource: "routed" as const,
+    };
+
+    act(() =>
+      root.render(
+        <MemoryRouter>
+          <DestinationCard
+            destination={wardGroupDestination}
+            duration="2d1n"
+            overnightSummary={{
+              placeCount: 4,
+              capacityMinutes: 720,
+              travelEstimate: alternativeJourney,
+            }}
+          />
+        </MemoryRouter>,
+      ),
+    );
+
+    expect(
+      host.querySelector('[data-testid="destination-card-travel-time"]'),
+    ).toBeNull();
+  });
+
   it("omits unsupported facts while keeping a valid curated visit range", () => {
     const unsupportedDestination = {
       ...destination,

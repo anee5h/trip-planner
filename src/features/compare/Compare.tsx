@@ -34,8 +34,8 @@ import {
 import { getSafeGroundEstimate } from "@/shared/services/transport/SafeGroundEstimateService";
 import { travelDateToDate } from "@/shared/utils/travelDate";
 import {
+  getFirstDisplayableTravelEstimate,
   formatTravelEstimateLabel,
-  isTravelEstimateDisplayable,
 } from "@/shared/services/transport/formatters";
 import { resolveOriginTransportZone } from "@/shared/services/transport/OriginTransportZone";
 
@@ -182,33 +182,37 @@ export default function Compare() {
     if (!compareOrigin.homeStationCoords || compareJourneyModes.length === 0) {
       return null;
     }
-    const estimate =
-      getOriginAwareTransportEstimate(
-        dest,
-        {
+    const estimate = getFirstDisplayableTravelEstimate([
+      () =>
+        getOriginAwareTransportEstimate(
+          dest,
+          {
+            homeStationCoords: compareOrigin.homeStationCoords,
+            originZoneId: compareOrigin.originZoneId,
+            ferryTemporal: compareFerryTemporal,
+          },
+          compareJourneyModes,
+        ),
+      () =>
+        compareJourneyScope !== "active"
+          ? getOriginAwareTransportEstimate(
+              dest,
+              {
+                homeStationCoords: compareOrigin.homeStationCoords,
+                originZoneId: compareOrigin.originZoneId,
+                ferryTemporal: compareFerryTemporal,
+              },
+              [...COMPARE_REFERENCE_FALLBACK_MODES],
+            )
+          : null,
+      () =>
+        getSafeGroundEstimate(dest, {
           homeStationCoords: compareOrigin.homeStationCoords,
-          originZoneId: compareOrigin.originZoneId,
-          ferryTemporal: compareFerryTemporal,
-        },
-        compareJourneyModes,
-      ) ??
-      (compareJourneyScope !== "active"
-        ? getOriginAwareTransportEstimate(
-            dest,
-            {
-              homeStationCoords: compareOrigin.homeStationCoords,
-              originZoneId: compareOrigin.originZoneId,
-              ferryTemporal: compareFerryTemporal,
-            },
-            [...COMPARE_REFERENCE_FALLBACK_MODES],
-          )
-        : null) ??
-      getSafeGroundEstimate(dest, {
-        homeStationCoords: compareOrigin.homeStationCoords,
-        homeStationTransportZoneId: compareOrigin.originZoneId,
-        authorizedModes: compareJourneyModes,
-      });
-    return estimate && isTravelEstimateDisplayable(estimate) ? estimate : null;
+          homeStationTransportZoneId: compareOrigin.originZoneId,
+          authorizedModes: compareJourneyModes,
+        }),
+    ]);
+    return estimate ?? null;
   });
 
   const reliableCompareMinutes = compareTransportEstimates

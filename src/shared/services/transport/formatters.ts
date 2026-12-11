@@ -131,6 +131,17 @@ export function isTravelEstimateDisplayable(
   );
 }
 
+/** Continue to later sources when a preferred estimate fails the display gate. */
+export function getFirstDisplayableTravelEstimate<
+  T extends TravelEstimateDisplayMetadata,
+>(candidates: readonly (() => T | null | undefined)[]): T | undefined {
+  for (const candidate of candidates) {
+    const estimate = candidate();
+    if (estimate && isTravelEstimateDisplayable(estimate)) return estimate;
+  }
+  return undefined;
+}
+
 export interface TravelEstimateLabelOptions {
   /** Compact cards keep the numeric value and use a short approximation mark. */
   readonly compact?: boolean;

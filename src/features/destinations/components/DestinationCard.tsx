@@ -881,12 +881,22 @@ function DestinationCard({
                       (candidate) =>
                         candidate && !isTravelEstimateDisplayable(candidate),
                     );
+                    // A ward gateway is a specific shared journey claim. If
+                    // it is unsupported, do not silently replace it with a
+                    // different member's preferred or overnight journey.
                     const transport = localAccessUnavailable
                       ? undefined
-                      : candidates.find(
-                          (candidate) =>
-                            candidate && isTravelEstimateDisplayable(candidate),
-                        );
+                      : gateway
+                        ? isTravelEstimateDisplayable(gateway)
+                          ? gateway
+                          : undefined
+                        : candidates
+                            .slice(1)
+                            .find(
+                              (candidate) =>
+                                candidate &&
+                                isTravelEstimateDisplayable(candidate),
+                            );
                     const mode = transport?.mode;
                     const modeLabel = mode
                       ? t(`home.transportModes.${mode}`)

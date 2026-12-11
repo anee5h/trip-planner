@@ -22,7 +22,7 @@ import { isCarOutageRoughEstimate } from "@/shared/services/transport/carRouteOu
 import { getFastestPreferredTransport } from "@/shared/services/transport/PreferredTransport";
 import {
   formatTravelEstimateLabel,
-  isTravelEstimateDisplayable,
+  getFirstDisplayableTravelEstimate,
 } from "@/shared/services/transport/formatters";
 import { buildTokyoWardsLink } from "@/shared/services/recommendation/TokyoWardsConsolidation";
 import { useLocale } from "@/shared/context/LocaleContext";
@@ -216,23 +216,25 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
         validModes,
       ).estimate
     : undefined;
-  const candidateDisplayTransport = sameOriginAnchor
-    ? undefined
+  const candidateDisplayTransports = sameOriginAnchor
+    ? []
     : homeStationCoords
-      ? (sharedDayEstimate ??
-        fallbackOvernightTransport ??
-        deterministicOvernightEstimate)
-      : (recommendationEstimate ??
-        sharedDayEstimate ??
-        fallbackOvernightTransport ??
-        deterministicOvernightEstimate);
-  const hasUnsupportedTransport = Boolean(
-    candidateDisplayTransport &&
-    !isTravelEstimateDisplayable(candidateDisplayTransport),
+      ? [
+          sharedDayEstimate,
+          fallbackOvernightTransport,
+          deterministicOvernightEstimate,
+        ]
+      : [
+          recommendationEstimate,
+          sharedDayEstimate,
+          fallbackOvernightTransport,
+          deterministicOvernightEstimate,
+        ];
+  const displayTransport = getFirstDisplayableTravelEstimate(
+    candidateDisplayTransports.map((estimate) => () => estimate),
   );
-  const displayTransport = hasUnsupportedTransport
-    ? undefined
-    : candidateDisplayTransport;
+  const hasUnsupportedTransport =
+    !displayTransport && candidateDisplayTransports.some(Boolean);
   // KAI-278: same-origin destinations are already reached; never show an
   // origin journey for them. When an origin is configured, discovery must use
   // the shared evidence-aware journey rather than a scorer snapshot that may

@@ -1,6 +1,7 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import {
   formatTravelEstimateLabel,
+  getFirstDisplayableTravelEstimate,
   isTravelEstimateDisplayable,
 } from "../formatters";
 
@@ -109,5 +110,34 @@ describe("formatTravelEstimateLabel", () => {
         { compact: true },
       ),
     ).toBe("約40分");
+  });
+});
+
+describe("getFirstDisplayableTravelEstimate", () => {
+  it("skips unsupported estimates and returns the first displayable fallback", () => {
+    const unsupported = {
+      mode: "train",
+      timeRange: [180, 420] as const,
+      evidence: "estimated" as const,
+      confidence: "low" as const,
+      estimateSource: "rough" as const,
+    };
+    const fallback = {
+      mode: "car",
+      timeRange: [40, 55] as const,
+      evidence: "verified" as const,
+      confidence: "high" as const,
+      estimateSource: "routed" as const,
+    };
+    const shouldNotRun = vi.fn(() => fallback);
+
+    expect(
+      getFirstDisplayableTravelEstimate([
+        () => unsupported,
+        () => fallback,
+        shouldNotRun,
+      ]),
+    ).toBe(fallback);
+    expect(shouldNotRun).not.toHaveBeenCalled();
   });
 });

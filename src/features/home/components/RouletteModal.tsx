@@ -17,7 +17,7 @@ import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
 import { getFastestPreferredTransport } from "@/shared/services/transport/PreferredTransport";
 import {
   formatTravelEstimateLabel,
-  isTravelEstimateDisplayable,
+  getFirstDisplayableTravelEstimate,
 } from "@/shared/services/transport/formatters";
 import {
   formatPrefecture,
@@ -176,25 +176,22 @@ export default function RouletteModal({
           validModes,
         ).estimate
       : undefined;
-  const candidateBestTransport = pipelineEstimate
-    ? pipelineEstimate
-    : dayEstimate
-      ? dayEstimate
-      : displayedCandidate
-        ? getFastestPreferredTransport(
-            displayedCandidate,
-            carMode,
-            publicModes,
-            partySize,
-            homeStationCoords || undefined,
-            homeStationTransportZoneId,
-          )
-        : null;
   const bestTransport =
-    candidateBestTransport &&
-    isTravelEstimateDisplayable(candidateBestTransport)
-      ? candidateBestTransport
-      : null;
+    getFirstDisplayableTravelEstimate([
+      () => pipelineEstimate,
+      () => dayEstimate,
+      () =>
+        displayedCandidate
+          ? getFastestPreferredTransport(
+              displayedCandidate,
+              carMode,
+              publicModes,
+              partySize,
+              homeStationCoords || undefined,
+              homeStationTransportZoneId,
+            )
+          : null,
+    ]) ?? null;
   const transportLabel = bestTransport
     ? (t(
         MODE_LABELS[bestTransport.mode as keyof typeof MODE_LABELS] ??
