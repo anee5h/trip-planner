@@ -160,6 +160,18 @@ describe("getPhotoCredit guards", () => {
       }),
     ).toBeNull();
   });
+
+  it("returns no credit for unverified Unsplash attributions", () => {
+    expect(
+      getPhotoCredit({
+        source: "Unsplash",
+        license: "Unsplash License",
+        attribution:
+          "Unverified — photographer lookup requires Unsplash API access (delivery URL is not provenance)",
+        sourceUrl: "https://unsplash.com",
+      }),
+    ).toBeNull();
+  });
 });
 
 /** Catalogue regression check (raised in review of #538): a visible credit
