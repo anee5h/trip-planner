@@ -496,6 +496,42 @@ describe("HomePlannerStateProvider saves the last used duration (KAI-340)", () =
     expect(updateUserProfile).toHaveBeenCalledTimes(2);
   });
 
+  it("keeps the final choice when the account updates while later saves are queued", async () => {
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    const releases: Array<() => void> = [];
+    const updateUserProfile = vi.fn(
+      () => new Promise<void>((resolve) => releases.push(resolve)),
+    );
+    let current!: ReturnType<typeof useHomePlannerState>;
+    const render = (user: User) =>
+      act(() =>
+        root?.render(
+          <AuthContext.Provider value={{ updateUserProfile } as never}>
+            <HomePlannerStateProvider user={user}>
+              <Harness onState={(value) => (current = value)} />
+            </HomePlannerStateProvider>
+          </AuthContext.Provider>,
+        ),
+      );
+    render(account({ tripDuration: "fullDay" }));
+    for (const d of ["halfDay", "2d1n"] as const) {
+      act(() => current.setTripDuration(d));
+      await act(async () => current.applyPlannerState());
+    }
+    // Save for halfDay returns and the account value follows.
+    render(account({ tripDuration: "halfDay" }));
+    await act(async () => releases[0]());
+    act(() => current.setTripDuration("halfDay"));
+    await act(async () => current.applyPlannerState());
+    await act(async () => releases[1]?.());
+    await act(async () => releases[2]?.());
+    expect(updateUserProfile).toHaveBeenLastCalledWith({
+      preferences: { tripDuration: "halfDay" },
+    });
+  });
+
   it("saves the length chosen through a quick start", async () => {
     const { getState, updateUserProfile } = renderSignedIn(
       account({ tripDuration: "fullDay" }),
