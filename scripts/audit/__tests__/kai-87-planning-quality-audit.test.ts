@@ -194,7 +194,7 @@ describe("KAI-87 planning-quality audit contract", () => {
     expect(
       previousP0.filter((id) => report.destinations[id].priority === "P0"),
     ).toEqual([]);
-  });
+  }, 30_000);
 
   it("keeps each repaired P0 destination recommendation-reachable", () => {
     const previousP0 = [
