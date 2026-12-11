@@ -19,9 +19,11 @@ export interface PhotoCredit {
 }
 
 const VIA_SUFFIX = /,?\s*via\s+wikimedia\s+commons\.?\s*$/i;
-/** Catalogue placeholders such as "Lead photograph of X via Wikipedia" name
- *  no author, so they are not a credit. */
-const PLACEHOLDER_ATTRIBUTION = /^lead photograph of\b/i;
+/** Catalogue placeholders such as "Lead photograph of X via Wikipedia" or
+ *  "Unverified — photographer lookup requires ..." name no author, so they
+ *  are not a credit. The data-quality validator still flags the latter as
+ *  UNRESOLVED_IMAGE_ATTRIBUTION debt. */
+const PLACEHOLDER_ATTRIBUTION = /^(lead photograph of|unverified)\b/i;
 
 function decode(value: string): string {
   try {
