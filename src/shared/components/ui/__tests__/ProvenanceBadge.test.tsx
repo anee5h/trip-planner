@@ -99,3 +99,18 @@ describe("ProvenanceBadge", () => {
     ).not.toBeNull();
   });
 });
+
+describe("partial badge width", () => {
+  it("wraps a long qualifier inside its row instead of clipping", () => {
+    const host = mount(
+      <ProvenanceBadge
+        tier="partial"
+        label="Partial estimate — origin travel cost unavailable"
+      />,
+    );
+    const badge = host.querySelector('[data-evidence-state="partial"]')!;
+    expect(badge.className).toContain("min-w-0");
+    expect(badge.className).toContain("max-w-full");
+    expect(badge.className).not.toContain("shrink-0");
+  });
+});

@@ -128,7 +128,7 @@ export function resolveCompareOrigin(input: {
 
 // Same width and padding as Settings and Help (KAI-452).
 const COMPARE_PAGE_CLASS =
-  "container mx-auto max-w-6xl space-y-6 px-4 py-8 sm:px-6 lg:px-8";
+  "container mx-auto max-w-7xl space-y-6 px-4 py-8 sm:px-6 lg:px-8";
 
 export default function Compare() {
   const { t } = useTranslation();
