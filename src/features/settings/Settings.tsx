@@ -377,7 +377,7 @@ export default function Settings() {
     "p-2.5 sm:p-3 min-h-[44px] sm:min-h-[36px] flex items-center justify-center rounded-xl text-xs font-bold border transition-all";
 
   return (
-    <div className="container mx-auto max-w-6xl space-y-6 px-4 py-6 sm:px-6 sm:py-8 lg:px-8 animate-in fade-in duration-200">
+    <div className="container mx-auto max-w-7xl space-y-6 px-4 py-6 sm:px-6 sm:py-8 lg:px-8 animate-in fade-in duration-200">
       <PageHeader
         title={t("ui.settingsTitle")}
         subtitle={t("ui.settingsSubtitle")}
