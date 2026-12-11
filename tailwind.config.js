@@ -72,6 +72,8 @@ module.exports = {
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
         button: "2px",
+        // Inputs, selects and boxed controls share the button corner.
+        control: "2px",
         card: "16px",
         image: "16px",
         dialog: "20px",

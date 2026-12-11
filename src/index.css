@@ -576,3 +576,18 @@ button:is(
   ):not([class*="rounded-full"], [data-keep-radius]) {
   border-radius: 2px;
 }
+
+/* Text fields share the button corner so a row of controls reads as one set. */
+:is(
+    input:not([type="checkbox"], [type="radio"], [type="range"], [type="file"]),
+    textarea,
+    select
+  ):is(
+    [class~="rounded"],
+    [class*="rounded-md"],
+    [class*="rounded-lg"],
+    [class*="rounded-xl"],
+    [class*="rounded-2xl"]
+  ):not([data-keep-radius]) {
+  border-radius: 2px;
+}
