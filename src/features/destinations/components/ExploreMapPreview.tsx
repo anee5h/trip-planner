@@ -69,11 +69,11 @@ export default function ExploreMapPreview({
       data-testid="explore-map-preview"
       className={`fixed inset-x-3 ${
         raised
-          ? "bottom-[calc(var(--bottom-nav-offset)+var(--consent-banner-offset,0px)+9.25rem)]"
-          : "bottom-[calc(var(--bottom-nav-offset)+var(--consent-banner-offset,0px)+4rem)]"
-      } z-30 rounded-2xl border border-slate-200 bg-white p-3 shadow-xl dark:border-slate-700 dark:bg-slate-900 lg:hidden`}
+          ? "bottom-[calc(var(--bottom-nav-offset)+var(--consent-banner-offset,0px)+9.25rem)] max-h-[calc(100dvh-var(--bottom-nav-offset)-var(--consent-banner-offset,0px)-13.25rem)]"
+          : "bottom-[calc(var(--bottom-nav-offset)+var(--consent-banner-offset,0px)+4rem)] max-h-[calc(100dvh-var(--bottom-nav-offset)-var(--consent-banner-offset,0px)-8rem)]"
+      } z-30 overflow-y-auto rounded-2xl border border-slate-200 bg-white p-3 shadow-xl dark:border-slate-700 dark:bg-slate-900 lg:hidden`}
     >
-      <div className="mb-2 flex items-center justify-between gap-2">
+      <div className="sticky top-0 z-10 mb-2 flex items-center justify-between gap-2 bg-white dark:bg-slate-900">
         <div className="flex items-center gap-1">
           <button
             type="button"

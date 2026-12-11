@@ -79,6 +79,15 @@ describe("ExploreMapPreview", () => {
     host.remove();
   });
 
+  it("is height-bounded so its controls stay below the sticky header", () => {
+    const { host, root } = mount("a");
+    const sheet = host.querySelector('[data-testid="explore-map-preview"]')!;
+    expect(sheet.className).toContain("max-h-[calc(100dvh-");
+    expect(sheet.className).toContain("overflow-y-auto");
+    act(() => root.unmount());
+    host.remove();
+  });
+
   it("asks for the next place when the arrow is pressed", () => {
     const { host, onActiveChange, root } = mount("a");
     act(() =>
