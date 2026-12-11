@@ -391,7 +391,10 @@ function isLegacyStaleDestinationContext(
     (parsed.carMode !== undefined && parsed.carMode !== "none") ||
     (parsed.travelDate !== undefined && parsed.travelDate !== null) ||
     (parsed.dateSemantics !== undefined && parsed.dateSemantics !== "any") ||
-    (parsed.duration !== undefined && parsed.duration !== "fullDay") ||
+    // Old sessions hold the old default (halfDay); new ones hold fullDay.
+    (parsed.duration !== undefined &&
+      parsed.duration !== "halfDay" &&
+      parsed.duration !== "fullDay") ||
     (parsed.partySize !== undefined && parsed.partySize !== 2)
   ) {
     return false;

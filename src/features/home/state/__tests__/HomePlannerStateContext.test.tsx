@@ -413,6 +413,42 @@ describe("HomePlannerStateProvider saves the last used duration (KAI-340)", () =
     expect(updateUserProfile).not.toHaveBeenCalled();
   });
 
+  it("does not write when the profile changes from another tab", () => {
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    const updateUserProfile = vi.fn();
+    let current!: ReturnType<typeof useHomePlannerState>;
+    const render = (user: User) =>
+      act(() =>
+        root?.render(
+          <AuthContext.Provider value={{ updateUserProfile } as never}>
+            <HomePlannerStateProvider user={user}>
+              <Harness onState={(value) => (current = value)} />
+            </HomePlannerStateProvider>
+          </AuthContext.Provider>,
+        ),
+      );
+    render(account({ tripDuration: "fullDay" }));
+    act(() => current.setTripDuration("halfDay"));
+    act(() => current.applyPlannerState());
+    expect(updateUserProfile).toHaveBeenCalledTimes(1);
+    // The other tab saves 2d1n; this tab's applied length must not fight back.
+    render(account({ tripDuration: "2d1n" }));
+    render(account({ tripDuration: "2d1n" }));
+    expect(updateUserProfile).toHaveBeenCalledTimes(1);
+  });
+
+  it("saves the length chosen through a quick start", () => {
+    const { getState, updateUserProfile } = renderSignedIn(
+      account({ tripDuration: "fullDay" }),
+    );
+    act(() => getState().applyQuickStart("weekend"));
+    expect(updateUserProfile).toHaveBeenCalledWith({
+      preferences: { tripDuration: "2d1n" },
+    });
+  });
+
   it("never writes for a guest", () => {
     const { getState, updateUserProfile } = renderSignedIn(null);
     act(() => getState().setTripDuration("2d1n"));
