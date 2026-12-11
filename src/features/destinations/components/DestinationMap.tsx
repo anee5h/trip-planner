@@ -40,7 +40,9 @@ function PanToHighlighted({
   highlightedId: string | null;
 }) {
   const map = useMap();
-  // Pan only when the highlighted place changes, not when the array is rebuilt.
+  // Pan when the highlighted place or the set of places changes (a filter
+  // refits the map), not when the same set is rebuilt on a re-render.
+  const idsKey = destinations.map((d) => d.id).join(",");
   const destinationsRef = useRef(destinations);
   destinationsRef.current = destinations;
   useEffect(() => {
@@ -48,7 +50,7 @@ function PanToHighlighted({
     if (target?.coordinates) {
       map.panTo([target.coordinates.lat, target.coordinates.lng]);
     }
-  }, [highlightedId, map]);
+  }, [highlightedId, idsKey, map]);
   return null;
 }
 
