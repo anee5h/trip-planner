@@ -23,6 +23,7 @@ import { getFastestPreferredTransport } from "@/shared/services/transport/Prefer
 import {
   formatTravelEstimateLabel,
   getFirstDisplayableTravelEstimate,
+  isTravelEstimateDisplayable,
 } from "@/shared/services/transport/formatters";
 import { buildTokyoWardsLink } from "@/shared/services/recommendation/TokyoWardsConsolidation";
 import { useLocale } from "@/shared/context/LocaleContext";
@@ -186,6 +187,29 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
         validModes,
       );
   const sharedDayEstimate = sharedDayTravelEvidence?.estimate;
+  // If the shared day-trip estimate is too uncertain to display, try the
+  // other authorized modes for this card's travel-time row only. Ranking and
+  // trip feasibility continue to use the shared multi-mode evaluation above.
+  const alternateDayDisplayEstimates =
+    !isOvernight &&
+    homeStationCoords &&
+    sharedDayEstimate &&
+    !isTravelEstimateDisplayable(sharedDayEstimate)
+      ? validModes.flatMap((mode) => {
+          const estimate = getDayTripTravelDurationEvidence(
+            destination,
+            {
+              homeStationCoords,
+              originZoneId: homeStationTransportZoneId,
+              ferryTemporal,
+            },
+            [mode],
+          ).estimate;
+          return estimate && estimate.mode !== sharedDayEstimate.mode
+            ? [estimate]
+            : [];
+        })
+      : [];
   const recommendationEstimate = scoredDestination.transportEstimate;
   const fallbackOvernightTransport = isOvernight
     ? getFastestPreferredTransport(
@@ -221,6 +245,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
     : homeStationCoords
       ? [
           sharedDayEstimate,
+          ...alternateDayDisplayEstimates,
           fallbackOvernightTransport,
           deterministicOvernightEstimate,
         ]
@@ -233,6 +258,19 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
   const displayTransport = getFirstDisplayableTravelEstimate(
     candidateDisplayTransports.map((estimate) => () => estimate),
   );
+  const isAlternateModeDayDisplay = alternateDayDisplayEstimates.some(
+    (estimate) => estimate.mode === displayTransport?.mode,
+  );
+  const budgetTransportMode =
+    scoredDestination.transportEstimate?.mode ??
+    scoredDestination.bestTransportMode;
+  const hideMismatchedModeBudget =
+    isAlternateModeDayDisplay &&
+    scoredDestination.estimatedCostTransportIncluded !== false &&
+    budgetTransportMode !== displayTransport?.mode;
+  const displayCostRange = hideMismatchedModeBudget
+    ? undefined
+    : scoredDestination.estimatedCostRange;
   const hasUnsupportedTransport =
     !displayTransport && candidateDisplayTransports.some(Boolean);
   // KAI-278: same-origin destinations are already reached; never show an
@@ -654,7 +692,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
                 </span>
               )}
             </div>
-            {scoredDestination.estimatedCostRange && (
+            {displayCostRange && (
               <div className="flex min-w-0 flex-wrap items-center gap-x-1 gap-y-0.5 sm:gap-x-1.5">
                 <span
                   className="flex min-w-0 max-w-full items-center gap-1 whitespace-nowrap"
@@ -678,7 +716,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
                   <JapaneseYen className="h-3 w-3 shrink-0 text-slate-500 sm:h-3.5 sm:w-3.5" />
                   <span>
                     {formatTravellerEstimateRange(
-                      scoredDestination.estimatedCostRange,
+                      displayCostRange,
                       scoredDestination.estimatedCostQuality,
                       locale,
                     )}
@@ -703,12 +741,11 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
                     }
                   />
                 ))}
-                {partySize === 2 &&
-                  isValidPriceRange(scoredDestination.estimatedCostRange) && (
-                    <span className="shrink-0 whitespace-nowrap text-slate-500 dark:text-slate-300">
-                      {t("home.costForTwo")}
-                    </span>
-                  )}
+                {partySize === 2 && isValidPriceRange(displayCostRange) && (
+                  <span className="shrink-0 whitespace-nowrap text-slate-500 dark:text-slate-300">
+                    {t("home.costForTwo")}
+                  </span>
+                )}
               </div>
             )}
           </div>

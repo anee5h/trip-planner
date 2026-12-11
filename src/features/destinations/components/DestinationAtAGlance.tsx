@@ -271,6 +271,20 @@ export function DestinationAtAGlance({
           },
         )}
       </dl>
+      {!travelTime && directionsHref && directionsLabel && (
+        <div className="mt-4">
+          <a
+            href={directionsHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 rounded-full border border-emerald-700/30 bg-emerald-700/10 px-2.5 py-1 text-xs font-semibold text-emerald-700 transition-colors hover:bg-emerald-700/20 dark:border-emerald-300/20 dark:bg-emerald-300/10 dark:text-emerald-300 dark:hover:bg-emerald-300/20"
+          >
+            <Navigation aria-hidden="true" className="size-3 shrink-0" />
+            <span>{directionsLabel}</span>
+            <ArrowRight aria-hidden="true" className="size-3 shrink-0" />
+          </a>
+        </div>
+      )}
     </div>
   );
 }

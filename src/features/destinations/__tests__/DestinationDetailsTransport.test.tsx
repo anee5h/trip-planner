@@ -1269,6 +1269,9 @@ describe("DestinationDetails transport rows", () => {
     expect(text).not.toContain("所要時間不確実 — 経路を確認してください");
     if (id === "odawara-castle") {
       expect(text).toContain("No route estimate from this origin");
+      expect(
+        host.querySelector('a[href*="google.com/maps/dir"]')?.textContent,
+      ).toContain("Get directions");
     }
   });
 
