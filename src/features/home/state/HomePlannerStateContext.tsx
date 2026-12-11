@@ -251,20 +251,33 @@ export function HomePlannerStateProvider({
   // own Apply, quick start or suggestion writes it: hydration (Explore filters,
   // another tab's profile update) never does, so tabs cannot overwrite each
   // other in a loop. The hydration effect above reads it back.
+  // The account value only changes after a save returns, so compare against the
+  // last length we asked for, and run saves one after another so the last choice
+  // is the one that stays.
+  const requestedDurationRef = useRef<HomepageTripDuration | null>(null);
+  const saveQueueRef = useRef<Promise<unknown>>(Promise.resolve());
+  const savedDuration = user?.user_metadata?.preferences?.tripDuration;
+  useEffect(() => {
+    requestedDurationRef.current = null;
+  }, [user?.id, savedDuration]);
   const saveLastDuration = useCallback(
     (duration: HomepageTripDuration) => {
       if (!user || !updateUserProfile) return;
       const preferences = user.user_metadata?.preferences ?? {};
-      if (
-        normalizeHomepageTripDuration(preferences.tripDuration) === duration
-      ) {
-        return;
-      }
+      const current =
+        requestedDurationRef.current ??
+        normalizeHomepageTripDuration(preferences.tripDuration);
+      if (current === duration) return;
+      requestedDurationRef.current = duration;
       // updateUserProfile reports its own failures; a failed save only means
       // the next visit starts on the previous value.
-      void updateUserProfile({
-        preferences: { ...preferences, tripDuration: duration },
-      });
+      saveQueueRef.current = saveQueueRef.current
+        .then(() =>
+          updateUserProfile({
+            preferences: { ...preferences, tripDuration: duration },
+          }),
+        )
+        .catch(() => undefined);
     },
     [user, updateUserProfile],
   );

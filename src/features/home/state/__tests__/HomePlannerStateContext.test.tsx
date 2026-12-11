@@ -391,13 +391,13 @@ describe("HomePlannerStateProvider saves the last used duration (KAI-340)", () =
   const account = (preferences: Record<string, unknown>) =>
     ({ id: "u1", user_metadata: { preferences } }) as unknown as User;
 
-  it("writes the applied duration to the profile and keeps other preferences", () => {
+  it("writes the applied duration to the profile and keeps other preferences", async () => {
     const { getState, updateUserProfile } = renderSignedIn(
       account({ partySize: 3, tripDuration: "fullDay" }),
     );
     act(() => getState().setTripDuration("2d1n"));
     expect(updateUserProfile).not.toHaveBeenCalled();
-    act(() => getState().applyPlannerState());
+    await act(async () => getState().applyPlannerState());
     expect(updateUserProfile).toHaveBeenCalledTimes(1);
     expect(updateUserProfile).toHaveBeenCalledWith({
       preferences: { partySize: 3, tripDuration: "2d1n" },
@@ -413,7 +413,7 @@ describe("HomePlannerStateProvider saves the last used duration (KAI-340)", () =
     expect(updateUserProfile).not.toHaveBeenCalled();
   });
 
-  it("does not write when the profile changes from another tab", () => {
+  it("does not write when the profile changes from another tab", async () => {
     host = document.createElement("div");
     document.body.appendChild(host);
     root = createRoot(host);
@@ -431,7 +431,7 @@ describe("HomePlannerStateProvider saves the last used duration (KAI-340)", () =
       );
     render(account({ tripDuration: "fullDay" }));
     act(() => current.setTripDuration("halfDay"));
-    act(() => current.applyPlannerState());
+    await act(async () => current.applyPlannerState());
     expect(updateUserProfile).toHaveBeenCalledTimes(1);
     // The other tab saves 2d1n; this tab's applied length must not fight back.
     render(account({ tripDuration: "2d1n" }));
@@ -439,11 +439,36 @@ describe("HomePlannerStateProvider saves the last used duration (KAI-340)", () =
     expect(updateUserProfile).toHaveBeenCalledTimes(1);
   });
 
-  it("saves the length chosen through a quick start", () => {
+  it("keeps the latest choice when the user returns to the saved length mid-save", async () => {
+    let release!: () => void;
+    const updateUserProfile = vi
+      .fn()
+      .mockImplementationOnce(
+        () => new Promise<void>((resolve) => (release = resolve)),
+      )
+      .mockResolvedValue(undefined);
+    const { getState } = renderSignedIn(
+      account({ tripDuration: "halfDay" }),
+      updateUserProfile,
+    );
+    act(() => getState().setTripDuration("fullDay"));
+    await act(async () => getState().applyPlannerState());
+    expect(updateUserProfile).toHaveBeenCalledTimes(1);
+    // Back to the saved length before the first save returns.
+    act(() => getState().setTripDuration("halfDay"));
+    await act(async () => getState().applyPlannerState());
+    await act(async () => release());
+    expect(updateUserProfile).toHaveBeenCalledTimes(2);
+    expect(updateUserProfile).toHaveBeenLastCalledWith({
+      preferences: { tripDuration: "halfDay" },
+    });
+  });
+
+  it("saves the length chosen through a quick start", async () => {
     const { getState, updateUserProfile } = renderSignedIn(
       account({ tripDuration: "fullDay" }),
     );
-    act(() => getState().applyQuickStart("weekend"));
+    await act(async () => getState().applyQuickStart("weekend"));
     expect(updateUserProfile).toHaveBeenCalledWith({
       preferences: { tripDuration: "2d1n" },
     });
