@@ -99,4 +99,26 @@ describe("VisitDurationPolicy", () => {
       "curated",
     );
   });
+
+  it("falls back for implausibly wide generic ranges while keeping long curated ranges", () => {
+    const implausibleGenericDestination = {
+      id: "generic-outlier",
+      kind: "landmark",
+      categories: [],
+      recommendedVisitHours: { min: 1, max: 48 },
+    } as unknown as Destination;
+    const longCuratedGenericDestination = {
+      id: "shikoku-henro",
+      kind: "historic",
+      categories: ["sightseeing", "culture", "nature"],
+      recommendedVisitHours: { min: 8, max: 24 },
+    } as unknown as Destination;
+
+    expect(
+      getEffectiveVisitDuration(implausibleGenericDestination),
+    ).toMatchObject({ source: "type_fallback", minMins: 45, maxMins: 120 });
+    expect(
+      getEffectiveVisitDuration(longCuratedGenericDestination),
+    ).toMatchObject({ source: "curated", minMins: 480, maxMins: 1440 });
+  });
 });

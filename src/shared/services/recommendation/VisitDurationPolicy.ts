@@ -193,12 +193,16 @@ export function getEffectiveVisitDuration(dest: Destination): VisitDuration {
     const curatedMin = Math.round(min! * 60);
     const curatedMax = Math.round(max! * 60);
 
-    // Unknown categories have no useful type bound, so retain their curated
-    // range instead of applying the generic fallback's narrower limits.
+    // Unknown categories have no useful type bound, so use a broad ceiling.
+    // Long generic ranges must also stay proportionate to their lower bound;
+    // this keeps a bad persisted range such as 1–48 hours from driving plans.
+    const genericMaxMins = 48 * 60;
+    const genericRangeCeilingMins = Math.max(12 * 60, curatedMin * 3);
     const curatedIsPlausible =
-      category === "generic" ||
-      (curatedMin >= fallback.hardMinMins &&
-        curatedMax <= fallback.hardMaxMins);
+      category === "generic"
+        ? curatedMax <= genericMaxMins && curatedMax <= genericRangeCeilingMins
+        : curatedMin >= fallback.hardMinMins &&
+          curatedMax <= fallback.hardMaxMins;
 
     if (curatedIsPlausible) {
       return {

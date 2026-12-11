@@ -128,7 +128,7 @@ describe("KAI-121 DayPlanWidget catalogue states", () => {
     },
   );
 
-  it("uses the effective type-based range when curated visit hours are implausible", () => {
+  it("hides the type fallback when curated visit hours are implausible", () => {
     const outlierPoi = {
       ...mockPoi,
       id: "outlier-observation-deck",
@@ -145,7 +145,8 @@ describe("KAI-121 DayPlanWidget catalogue states", () => {
       />,
     );
 
-    expect(host!.textContent).toContain("~1–3 hours");
+    expect(host!.textContent).toContain("Visit duration unavailable");
+    expect(host!.textContent).not.toContain("~1–3 hours");
   });
 
   it("load failure presents an explicit retry/error state", () => {
