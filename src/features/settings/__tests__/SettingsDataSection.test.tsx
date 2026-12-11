@@ -114,24 +114,29 @@ describe("Settings — Data & export section (KAI-449)", () => {
     expect(dataCard?.className).toContain("dark:border-slate-800");
     expect(dataCard?.className).toContain("dark:bg-slate-900");
 
-    const privacySection = node.querySelector(
-      '[data-testid="settings-privacy-analytics"]',
-    );
-    expect(privacySection).not.toBeNull();
-    expect(privacySection?.className).toContain("border-t");
-    expect(privacySection?.textContent).toContain("Privacy & analytics");
+    // Privacy is its own section; Data & export no longer hides it.
     expect(
-      privacySection?.querySelector('button[role="switch"]'),
-    ).not.toBeNull();
-
+      node.querySelector('[data-testid="settings-privacy-analytics"]'),
+    ).toBeNull();
     const exportBtn = Array.from(node.querySelectorAll("button")).find((btn) =>
       btn.textContent?.includes("Export Data (JSON)"),
     );
     expect(exportBtn).not.toBeUndefined();
+  });
+
+  it("shows analytics consent in its own Privacy section, outside the settings <form>", () => {
+    const node = renderSettings("/settings?section=privacy");
+    expect(node.querySelector("form")).toBeNull();
+    const privacySection = node.querySelector(
+      '[data-testid="settings-privacy-analytics"]',
+    );
+    expect(privacySection).not.toBeNull();
+    expect(privacySection?.textContent).toContain("Privacy & analytics");
     expect(
-      exportBtn!.compareDocumentPosition(privacySection!) &
-        Node.DOCUMENT_POSITION_FOLLOWING,
-    ).toBeTruthy();
+      privacySection?.querySelector('button[role="switch"]'),
+    ).not.toBeNull();
+    const selected = node.querySelector('[role="tab"][aria-selected="true"]');
+    expect(selected?.textContent).toContain("Privacy");
   });
 
   it("renders the settings <form> for non-data sections", () => {
@@ -202,7 +207,11 @@ describe("Settings — Data & export section (KAI-449)", () => {
     const tabs = Array.from(
       node.querySelectorAll<HTMLButtonElement>('[role="tab"]'),
     ).map((tab) => tab.getAttribute("aria-label"));
-    expect(tabs).toEqual([i18n.t("ui.appearance"), i18n.t("ui.dataExport")]);
+    expect(tabs).toEqual([
+      i18n.t("ui.appearance"),
+      i18n.t("settings.privacyLink"),
+      i18n.t("ui.dataExport"),
+    ]);
     expect(node.querySelector('[data-testid="city-picker"]')).toBeNull();
 
     act(() => root?.unmount());

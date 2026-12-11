@@ -39,3 +39,47 @@ export function exploreNoMatchSuggestions(
   }
   return picks.length > 0 ? picks : ["resetAll"];
 }
+
+/** One kind of constraint the closest-result search may drop. */
+export type ExploreRelaxation = Exclude<ExploreNoMatchKind, "resetAll">;
+
+export interface ExploreRelaxableInputs {
+  query: string;
+  searchQuery: string;
+  maxBudget: number;
+  budgetTier: string;
+  selectedRegions: string[];
+  selectedPrefectures: string[];
+  selectedCollections: string[];
+  selectedCities: string[];
+  selectedAreas: string[];
+  interests: string[];
+}
+
+/** The pipeline inputs with one kind of constraint removed; the rest are kept.
+ *  `defaults` supplies the unlimited budget values. */
+export function relaxExploreInputs<T extends ExploreRelaxableInputs>(
+  relax: ExploreRelaxation | null,
+  inputs: T,
+  defaults: Pick<ExploreRelaxableInputs, "maxBudget">,
+): T {
+  switch (relax) {
+    case "clearSearch":
+      return { ...inputs, query: "", searchQuery: "" };
+    case "clearPlaces":
+      return {
+        ...inputs,
+        selectedRegions: [],
+        selectedPrefectures: [],
+        selectedCollections: [],
+        selectedCities: [],
+        selectedAreas: [],
+      };
+    case "removeBudget":
+      return { ...inputs, budgetTier: "any", maxBudget: defaults.maxBudget };
+    case "clearInterests":
+      return { ...inputs, interests: [] };
+    default:
+      return inputs;
+  }
+}

@@ -34,3 +34,16 @@ test("a car-only transport choice is named as another filter", async ({
   await expect(box).toBeVisible();
   await expect(box).toContainText("1 other filter");
 });
+
+test("an empty search names the closest place when one filter is dropped", async ({
+  page,
+}) => {
+  // Park + a search nothing matches: dropping the search brings places back.
+  await page.goto("/destinations?q=kai467-no-result-sentinel");
+  const closest = page.getByTestId("explore-closest-match");
+  await expect(closest).toBeVisible();
+  await expect(closest).toContainText("clear the search");
+  await closest.getByRole("link").click();
+  // The Explore query string rides along so Back restores the filters.
+  await expect(page).toHaveURL(/\/destinations\/[a-z0-9-]+\?.*q=kai467/);
+});
