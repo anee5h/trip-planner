@@ -660,7 +660,7 @@ describe("HomeMatchCard — canonical travel-time truth", () => {
 
     const timeRow = host
       .querySelector('[data-testid="home-journey-scope"]')
-      ?.closest("div.flex-nowrap");
+      ?.closest("div.flex-wrap");
     const price = Array.from(host.querySelectorAll("span")).find(
       (el) => el.children.length === 0 && !!el.textContent?.includes("¥8k–12k"),
     );
@@ -672,10 +672,9 @@ describe("HomeMatchCard — canonical travel-time truth", () => {
     // The price's own box never wraps or shrinks below its text.
     expect(price!.parentElement!.className).toContain("whitespace-nowrap");
     expect(price!.className).not.toContain("truncate");
-    // The time keeps its width; the mode label is what gives way.
-    const time = host.querySelector('[data-testid="home-journey-scope"]')
-      ?.parentElement;
-    expect(time!.className).toContain("shrink-0");
+    // A long time message wraps the mode label to its own line instead of
+    // squeezing it to nothing.
+    expect(timeRow!.className).toContain("flex-wrap");
   });
 
   it("does not foreground a generic rating reason when no contextual reason exists", async () => {

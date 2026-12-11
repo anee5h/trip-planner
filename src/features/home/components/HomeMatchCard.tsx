@@ -595,8 +595,8 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
               to the next line when it does not fit, so an open explanation
               never squeezes the price. */}
           <div className="mt-auto flex flex-col gap-0.5 pt-1.5 text-[11px] font-semibold text-slate-500 dark:text-slate-300 sm:text-xs">
-            <div className="flex min-w-0 flex-nowrap items-center gap-1 sm:gap-1.5">
-              <span className="flex shrink-0 items-center gap-1 whitespace-nowrap">
+            <div className="flex min-w-0 flex-wrap items-center gap-x-1 gap-y-0.5 sm:gap-x-1.5">
+              <span className="flex min-w-0 max-w-full items-center gap-1">
                 <Clock className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-slate-500 shrink-0" />
                 {journeyScopeLabel && (
                   <span data-testid="home-journey-scope" className="sr-only">
