@@ -426,18 +426,16 @@ describe("DestinationCard responsive content", () => {
       .mockReturnValue(null);
     const budgetSpy = vi
       .spyOn(TripEstimateEngine, "calculateTripEstimateForVisit")
-      .mockReturnValue(
-        {
-          kind: "trip_estimate",
-          completeness: "unavailable",
-          evidenceCompleteness: "unavailable",
-          components: [],
-          knownSubtotal: [0, 0],
-          missingComponents: [],
-          estimateQuality: "rough",
-          bounded: false,
-        },
-      );
+      .mockReturnValue({
+        kind: "trip_estimate",
+        completeness: "unavailable",
+        evidenceCompleteness: "unavailable",
+        components: [],
+        knownSubtotal: [0, 0],
+        missingComponents: [],
+        estimateQuality: "rough",
+        bounded: false,
+      });
 
     try {
       act(() =>
