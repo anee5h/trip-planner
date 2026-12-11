@@ -7,8 +7,22 @@ import { DestinationDetailRail } from "../DestinationDetailRail";
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
 
 vi.mock("../DestinationCard", () => ({
-  default: ({ destination }: { destination: Destination }) => (
-    <a href={`/destinations/${destination.id}`}>{destination.name}</a>
+  default: ({
+    destination,
+    omitUnsupportedTripFacts,
+  }: {
+    destination: Destination;
+    omitUnsupportedTripFacts?: boolean;
+  }) => (
+    <a
+      data-testid="mock-destination-card"
+      data-omit-unsupported-trip-facts={
+        omitUnsupportedTripFacts ? "true" : "false"
+      }
+      href={`/destinations/${destination.id}`}
+    >
+      {destination.name}
+    </a>
   ),
 }));
 
@@ -81,6 +95,27 @@ describe("DestinationDetailRail", () => {
     expect(rail?.getAttribute("aria-labelledby")).toBeNull();
     expect(region?.getAttribute("aria-label")).toBe("Featured sights");
     expect(rail?.textContent).toContain("Place one");
+  });
+
+  it("passes unsupported-trip-fact suppression to nearby cards", () => {
+    act(() => {
+      root.render(
+        <DestinationDetailRail
+          title="Nearby places"
+          destinations={[destination("one", "Place one")]}
+          partySize={2}
+          omitUnsupportedTripFacts
+          previousLabel="Scroll left"
+          nextLabel="Scroll right"
+        />,
+      );
+    });
+
+    expect(
+      host
+        .querySelector('[data-testid="mock-destination-card"]')
+        ?.getAttribute("data-omit-unsupported-trip-facts"),
+    ).toBe("true");
   });
 
   it("omits an empty relationship rail", () => {

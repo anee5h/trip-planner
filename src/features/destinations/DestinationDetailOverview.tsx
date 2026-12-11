@@ -554,6 +554,7 @@ export function DestinationDetailGoNext({
               carMode={activeCarMode}
               publicModes={activePublicModes}
               compact
+              omitUnsupportedTripFacts
               previousLabel={copy.scrollLeft}
               nextLabel={copy.scrollRight}
             />
