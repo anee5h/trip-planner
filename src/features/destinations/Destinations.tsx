@@ -1,6 +1,6 @@
 import { hasKnownFerryConnection } from "@/shared/services/transport/FerryTransportEstimator";
 import { lazy, Suspense, useState, useMemo, useEffect, useRef } from "react";
-import { useSearchParams } from "react-router-dom";
+import { useLocation, useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 
 import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
@@ -103,6 +103,7 @@ import {
 import {
   buildExplorerWardGroup,
   computeTokyoWardStats,
+  getWardGroup,
   isTokyoWardHub,
   KANTO_PREFECTURES,
   TOKYO_WARDS_DIVERSITY_BONUS_MAX,
@@ -178,6 +179,7 @@ function useIsLargeScreen(): boolean {
 
 export default function Destinations() {
   const [searchParams, setSearchParams] = useSearchParams();
+  const location = useLocation();
   // KAI-279 precedence: an explicit /destinations URL budget wins; when the
   // URL has NO budget params and an explicit TripContext exists, hydrate
   // Explore's budget controls FROM the context (never the Explore default,
@@ -554,6 +556,7 @@ export default function Destinations() {
   // Filter and sort destinations. Weekend mode additionally consolidates the
   // primary results to coherent trip areas and reports the same consolidated
   // model for counts, the modal button, and the rendered cards.
+  const exploreCatalogContext = catalogContext;
   const exploreInputs = {
     query,
     searchQuery,
@@ -583,6 +586,13 @@ export default function Destinations() {
     } = relaxExploreInputs(relax, exploreInputs, {
       maxBudget: DEFAULT_DESTINATION_EXPLORER_STATE.maxBudget,
     });
+    // Scoring reads the budget from the context too, so a relaxed budget must
+    // reach it or the ranking would still favour the old cap.
+    const catalogContext = {
+      ...exploreCatalogContext,
+      budgetTier: budgetTier === "any" ? undefined : budgetTier,
+      budget: maxBudget,
+    } as RecommendationContext;
     const originMunicipalityId = resolveOriginMunicipalityId(
       homeStationCoords ?? undefined,
       allDestinations,
@@ -1393,7 +1403,11 @@ export default function Destinations() {
       interestCount: interests.length,
     })) {
       const found = computeExplore(kind).destinations;
-      if (found.length > 0) return { kind, count: found.length, top: found[0] };
+      // Group cards (Tokyo 23 Wards, virtual groups) have no detail page.
+      const top = found.find(
+        (d) => !getWardGroup(d) && !(d as Destination).virtualGroup,
+      );
+      if (top) return { kind, count: found.length, top };
     }
     return null;
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -1673,6 +1687,7 @@ export default function Destinations() {
                   kind: closestMatch.kind,
                   count: closestMatch.count,
                   id: closestMatch.top.id,
+                  search: location.search,
                   name: formatPlaceName(closestMatch.top, locale),
                 }
               : null

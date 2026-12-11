@@ -14,6 +14,8 @@ export interface ExploreClosestMatch {
   kind: ExploreRelaxation;
   count: number;
   id: string;
+  /** The Explore query string, so Back from the place restores the filters. */
+  search?: string;
   name: string;
 }
 
@@ -69,7 +71,10 @@ export function ExploreNoMatch({
             change: t(`ui.noMatch.closestChange.${closest.kind}`),
           })}{" "}
           <Link
-            to={`/destinations/${closest.id}`}
+            to={{
+              pathname: `/destinations/${closest.id}`,
+              search: closest.search,
+            }}
             className="font-semibold text-emerald-800 underline underline-offset-2 dark:text-emerald-300"
           >
             {closest.name}

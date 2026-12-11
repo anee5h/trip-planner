@@ -44,5 +44,6 @@ test("an empty search names the closest place when one filter is dropped", async
   await expect(closest).toBeVisible();
   await expect(closest).toContainText("clear the search");
   await closest.getByRole("link").click();
-  await expect(page).toHaveURL(/\/destinations\/[a-z0-9-]+/);
+  // The Explore query string rides along so Back restores the filters.
+  await expect(page).toHaveURL(/\/destinations\/[a-z0-9-]+\?.*q=kai467/);
 });
