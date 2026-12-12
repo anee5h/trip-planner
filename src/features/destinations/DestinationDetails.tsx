@@ -123,7 +123,10 @@ import {
 import { getFlightTransportEstimate } from "@/shared/services/transport/FlightTransportEstimator";
 import { getFerryTransportEstimate } from "@/shared/services/transport/FerryTransportEstimator";
 import { useDestinationCarRouteRefinement } from "@/features/destinations/hooks/useDestinationCarRouteRefinement";
-import { formatTravelEstimateLabel } from "@/shared/services/transport/formatters";
+import {
+  formatTravelEstimateLabel,
+  isTravelEstimateDisplayable,
+} from "@/shared/services/transport/formatters";
 import { getSafeDisplayEstimate } from "@/features/home/services/LocalDiscoveryDisplayEstimator";
 import { useLocale } from "@/shared/context/LocaleContext";
 import {
@@ -203,7 +206,7 @@ const DETAIL_COPY = {
     localTrain: "Local Train",
     foodCafe: "Food & Cafe",
     parkingLabel: "Parking",
-    transportUnavailable: "Transport estimate unavailable",
+    transportUnavailable: "No route estimate from this origin",
     localRouteUnverified: "Route not verified",
     ferryRouteUnestimated: "Ferry route available — time and cost unavailable",
     localAccessUnestimated:
@@ -263,7 +266,7 @@ const DETAIL_COPY = {
     localTrain: "在来線",
     foodCafe: "食事・カフェ",
     parkingLabel: "駐車場",
-    transportUnavailable: "交通手段の見積もりが利用できません",
+    transportUnavailable: "この出発地からの経路見積もりはありません",
     localRouteUnverified: "ルート未検証",
     ferryRouteUnestimated: "フェリー航路あり — 所要時間・料金は利用できません",
     localAccessUnestimated: "現地アクセスあり — 所要時間・料金は利用できません",
@@ -1051,6 +1054,15 @@ export default function DestinationDetails() {
     return undefined;
   };
 
+  const displayableGroundEstimateFor = (
+    mode: GroundMode,
+  ): TravelDurationEstimate | undefined => {
+    const estimate = groundEstimateFor(mode);
+    return estimate && isTravelEstimateDisplayable(estimate)
+      ? estimate
+      : undefined;
+  };
+
   // KAI-278 same-origin semantics: when the destination shares the canonical
   // origin anchor (Tokyo Station -> Tokyo Station), there is no journey at
   // all. Glance and ground rows render the explicit state below instead of a
@@ -1076,8 +1088,8 @@ export default function DestinationDetails() {
 
   const formatGroundTime = (mode: GroundMode): string => {
     if (sameOriginAnchorDestination) return copy.alreadyThere;
-    const estimate = groundEstimateFor(mode);
-    if (!estimate) return "N/A";
+    const estimate = displayableGroundEstimateFor(mode);
+    if (!estimate) return copy.transportUnavailable;
     return formatTravelEstimateLabel(estimate, locale);
   };
 
@@ -1189,15 +1201,28 @@ export default function DestinationDetails() {
       return false;
     }
     if (mode === "flight") {
-      return Boolean(flightEstimate);
+      return Boolean(
+        flightEstimate &&
+        isTravelEstimateDisplayable({
+          ...flightEstimate,
+          evidence: "estimated",
+        }),
+      );
     }
     if (mode === "ferry") {
-      return Boolean(ferryEstimate);
+      return Boolean(
+        ferryEstimate &&
+        isTravelEstimateDisplayable({
+          ...ferryEstimate,
+          evidence: "estimated",
+        }),
+      );
     }
-    const hasGroundEstimate =
-      groundMinutesFor(
+    const hasGroundEstimate = Boolean(
+      displayableGroundEstimateFor(
         mode as "train" | "shinkansen" | "bus" | "car" | "my_car",
-      ) !== undefined;
+      ),
+    );
     const isExplicitRoadSelection =
       (mode === "car" || mode === "my_car") && isModeAllowedByIntent(mode);
     return hasGroundEstimate || isExplicitRoadSelection;
@@ -1239,12 +1264,13 @@ export default function DestinationDetails() {
     if (!destination || !homeStationCoords || availableModes.length > 0) {
       return null;
     }
-    return getSafeDisplayEstimate(destination, {
+    const estimate = getSafeDisplayEstimate(destination, {
       homeStationCoords,
       homeStationTransportZoneId,
       carMode: activeCarMode,
       publicModes: activePublicModes,
     });
+    return estimate && isTravelEstimateDisplayable(estimate) ? estimate : null;
   }, [
     destination,
     homeStationCoords,
@@ -1253,6 +1279,35 @@ export default function DestinationDetails() {
     activeCarMode,
     activePublicModes,
   ]);
+
+  const hasDisplayableTravelTime = Boolean(
+    localDisplayEstimate ||
+    availableModes.some((mode) => {
+      if (mode === "flight") {
+        return Boolean(
+          flightEstimate &&
+          isTravelEstimateDisplayable({
+            ...flightEstimate,
+            evidence: "estimated",
+          }),
+        );
+      }
+      if (mode === "ferry") {
+        return Boolean(
+          ferryEstimate &&
+          isTravelEstimateDisplayable({
+            ...ferryEstimate,
+            evidence: "estimated",
+          }),
+        );
+      }
+      return Boolean(
+        displayableGroundEstimateFor(
+          mode as "train" | "shinkansen" | "bus" | "car" | "my_car",
+        ),
+      );
+    }),
+  );
 
   const defaultMode = useMemo(() => {
     if (availableModes.length === 0) return null;
@@ -1508,29 +1563,20 @@ export default function DestinationDetails() {
       glanceMode === "car" ||
       glanceMode === "my_car"
     ) {
-      const estimate = groundEstimateFor(glanceMode);
+      const estimate = displayableGroundEstimateFor(glanceMode);
       if (sameOriginAnchorDestination) return copy.alreadyThere;
       if (estimate) return formatGroundTime(glanceMode);
-      return "N/A";
+      return undefined;
     }
     return localDisplayEstimate
-      ? formatTravelEstimateLabel(localDisplayEstimate, locale)
+      ? formatTravelEstimateLabel(localDisplayEstimate, locale) || undefined
       : undefined;
   })();
 
   // KAI-359: hero facts use the same origin-aware travel time and trip
   // estimate as the sections below. Unknown stays out; never shown as ¥0.
   const heroTravelTime =
-    homeStationCoords &&
-    !sameOriginAnchorDestination &&
-    glanceTravelTime &&
-    glanceTravelTime !== "N/A" &&
-    // An uncertain estimate is not a travel time; the At a glance row owns it.
-    glanceTravelTime !==
-      formatTravelEstimateLabel(
-        { timeRange: [0, 0], evidence: "unknown" },
-        locale,
-      )
+    homeStationCoords && !sameOriginAnchorDestination && glanceTravelTime
       ? glanceTravelTime
       : undefined;
   const heroModeLabel = (mode: string) =>
@@ -2130,6 +2176,7 @@ export default function DestinationDetails() {
               showRatingsTab={showRatingsTab}
               matchDetails={matchDetails}
               availableModes={availableModes}
+              hasDisplayableTravelTime={hasDisplayableTravelTime}
               selectedTransport={selectedTransport}
               setSelectedTransport={setSelectedTransport}
               sameOriginAnchorDestination={sameOriginAnchorDestination}

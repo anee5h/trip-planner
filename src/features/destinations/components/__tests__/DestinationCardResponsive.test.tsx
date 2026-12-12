@@ -89,6 +89,12 @@ const hakoneTown = destinations.find(
 const bosoPeninsula = destinations.find(
   (candidate) => candidate.id === "boso-peninsula",
 ) as Destination;
+const verifiedTravelEstimate = {
+  mode: "train" as const,
+  timeRange: [114, 152] as [number, number],
+  source: "verified_ground_route" as const,
+  evidence: "verified" as const,
+};
 
 let root: Root;
 let host: HTMLDivElement;
@@ -172,7 +178,15 @@ describe("DestinationCard responsive content", () => {
     act(() =>
       root.render(
         <MemoryRouter>
-          <DestinationCard destination={destination} variant="saved" />
+          <DestinationCard
+            destination={destination}
+            variant="saved"
+            overnightSummary={{
+              placeCount: 4,
+              capacityMinutes: 720,
+              travelEstimate: verifiedTravelEstimate,
+            }}
+          />
         </MemoryRouter>,
       ),
     );
@@ -320,7 +334,20 @@ describe("DestinationCard responsive content", () => {
   });
 
   it("stacks travel time, visit duration, and budget onto separate full-width desktop rows", () => {
-    render();
+    act(() =>
+      root.render(
+        <MemoryRouter>
+          <DestinationCard
+            destination={destination}
+            overnightSummary={{
+              placeCount: 4,
+              capacityMinutes: 720,
+              travelEstimate: verifiedTravelEstimate,
+            }}
+          />
+        </MemoryRouter>,
+      ),
+    );
 
     const travel = host.querySelector(
       '[data-testid="destination-card-travel-time"]',
@@ -408,6 +435,92 @@ describe("DestinationCard responsive content", () => {
     );
 
     expect(host.textContent).toContain("home.transportModes.travelUnavailable");
+  });
+
+  it("omits a low-confidence regional transit fallback instead of showing a route warning", () => {
+    const regionalFallback = {
+      mode: "train" as const,
+      timeRange: [180, 420] as [number, number],
+      source: "rough_transit_fallback" as const,
+      evidence: "estimated" as const,
+      estimateSource: "rough" as const,
+      confidence: "low" as const,
+    };
+
+    act(() =>
+      root.render(
+        <MemoryRouter>
+          <DestinationCard
+            destination={destination}
+            duration="2d1n"
+            overnightSummary={{
+              placeCount: 4,
+              capacityMinutes: 720,
+              travelEstimate: regionalFallback,
+            }}
+          />
+        </MemoryRouter>,
+      ),
+    );
+
+    expect(
+      host.querySelector('[data-testid="destination-card-travel-time"]'),
+    ).toBeNull();
+    expect(host.textContent).not.toContain(
+      "Travel time uncertain — check directions",
+    );
+  });
+
+  it("does not replace an unsupported ward gateway with a different journey", () => {
+    const wardGroupDestination = {
+      ...destination,
+      id: "tokyo-23-wards",
+      name: "Tokyo 23 Wards",
+      kind: "ward",
+      wardGroup: {
+        memberCount: 26,
+        wardCount: 23,
+        placeCount: 57,
+        memberIds: ["shibuya-city", "tokyo-station-chiyoda"],
+        wardHubIds: ["shibuya-city"],
+        duration: "2d1n",
+        gatewayEstimate: {
+          mode: "train",
+          timeRange: [180, 420] as [number, number],
+          evidence: "estimated",
+          confidence: "low",
+          estimateSource: "rough",
+        },
+      },
+    } as unknown as Destination;
+    const alternativeJourney = {
+      mode: "flight" as const,
+      timeRange: [90, 120] as [number, number],
+      evidence: "verified" as const,
+      confidence: "high" as const,
+      estimateSource: "routed" as const,
+      source: "verified_flight" as const,
+    };
+
+    act(() =>
+      root.render(
+        <MemoryRouter>
+          <DestinationCard
+            destination={wardGroupDestination}
+            duration="2d1n"
+            overnightSummary={{
+              placeCount: 4,
+              capacityMinutes: 720,
+              travelEstimate: alternativeJourney,
+            }}
+          />
+        </MemoryRouter>,
+      ),
+    );
+
+    expect(
+      host.querySelector('[data-testid="destination-card-travel-time"]'),
+    ).toBeNull();
   });
 
   it("omits unsupported facts while keeping a valid curated visit range", () => {

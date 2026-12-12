@@ -168,15 +168,20 @@ describe("virtual group inherited-metadata suppression", () => {
     expect(host.textContent).toContain("ui.places");
   });
 
-  it("keeps normal destination facts for a single-place group", () => {
+  it("keeps supported destination facts for a single-place group", () => {
     const host = render("unesco-property-661");
 
     // himeji-castle carries no ratingMetadata: its raw score must not render
     // as authoritative (REC-002), but non-rating facts remain.
     const score = host.querySelector('[data-testid="meguruto-score"]');
     expect(score).toBeNull();
+    // Himeji's current origin result is a low-confidence regional model, so
+    // the route time is omitted under KAI-472 rather than shown as a warning.
     expect(
       host.querySelector('[data-testid="destination-card-travel-time"]'),
+    ).toBeNull();
+    expect(
+      host.querySelector('[data-testid="destination-card-visit-duration"]'),
     ).not.toBeNull();
     expect(
       host.querySelector<HTMLAnchorElement>(

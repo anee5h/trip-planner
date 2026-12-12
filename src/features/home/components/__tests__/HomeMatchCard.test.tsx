@@ -6,11 +6,15 @@ import { createRoot, type Root } from "react-dom/client";
 import { MemoryRouter, Route, Routes, useLocation } from "react-router-dom";
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 import type { Destination } from "@/shared/types/destination";
+import destinationsIndex from "@/shared/data/destinations-index.json";
 import { buildRecommendationCandidate } from "@/shared/services/recommendation/RecommendationPipeline";
+import { getDayTripTravelDurationEvidence } from "@/shared/services/recommendation/TripDurationService";
+import { getValidModes } from "@/shared/services/recommendation/RecommendationScorer";
 import { getFastestPreferredTransport } from "@/shared/services/transport/PreferredTransport";
 import {
   formatTransportTime,
   formatTravelEstimateLabel,
+  isTravelEstimateDisplayable,
 } from "@/shared/services/transport/formatters";
 import { getSafeDisplayEstimate } from "../../services/LocalDiscoveryDisplayEstimator";
 import { HomeMatchCard, reasonRepeatsConditionLine } from "../HomeMatchCard";
@@ -443,6 +447,60 @@ describe("HomeMatchCard — canonical travel-time truth", () => {
     mockHomeStationCoords = YOKOHAMA;
   });
 
+  it("falls back to another authorized day-trip mode when the primary estimate is undisplayable", async () => {
+    const { HomeMatchCard } = await import("../HomeMatchCard");
+    mockHomeStationCoords = TOKYO;
+    const odawara = destinationsIndex.find(
+      (destination) => destination.id === "odawara-castle",
+    );
+    if (!odawara) throw new Error("Odawara Castle fixture is missing");
+
+    const modes = getValidModes(odawara, "rental", ["train"], TOKYO);
+    expect(modes).toEqual(expect.arrayContaining(["train", "car"]));
+    const primaryEstimate = getDayTripTravelDurationEvidence(
+      odawara,
+      { homeStationCoords: TOKYO },
+      modes,
+    ).estimate;
+    if (!primaryEstimate) throw new Error("Expected a primary estimate");
+    expect(primaryEstimate.mode).toBe("train");
+    expect(isTravelEstimateDisplayable(primaryEstimate)).toBe(false);
+
+    const carEstimate = getDayTripTravelDurationEvidence(
+      odawara,
+      { homeStationCoords: TOKYO },
+      ["car"],
+    ).estimate;
+    if (!carEstimate) throw new Error("Expected a car fallback estimate");
+    expect(carEstimate.mode).toBe("car");
+    expect(isTravelEstimateDisplayable(carEstimate)).toBe(true);
+
+    const scoredOdawara = {
+      ...odawara,
+      transportEstimate: primaryEstimate,
+      bestTransportMode: "train",
+      estimatedCostRange: [8000, 12000] as [number, number],
+      estimatedCostTransportIncluded: true,
+      estimatedCostQuality: "estimated" as const,
+    } as unknown as Destination;
+    await act(async () => {
+      root.render(
+        <HomeMatchCard
+          destination={scoredOdawara}
+          rank={1}
+          carMode="rental"
+          publicModes={["train"]}
+        />,
+      );
+    });
+
+    expect(host.textContent).toContain(
+      formatTravelEstimateLabel(carEstimate, "en", { compact: true }),
+    );
+    expect(host.textContent).toContain("home.transportModes.car");
+    expect(host.textContent).not.toContain("¥8k–12k");
+  });
+
   it("renders verified cross-prefecture time when authorized corridor exists", async () => {
     const { HomeMatchCard } = await import("../HomeMatchCard");
 
@@ -558,6 +616,32 @@ describe("HomeMatchCard — canonical travel-time truth", () => {
     const text = host.textContent ?? "";
     expect(text).not.toMatch(/Est\.\s*\d+/);
     expect(text).toContain("home.transportModes.travelUnavailable");
+  });
+
+  it("omits low-confidence regional transit from the Home travel row", async () => {
+    const { HomeMatchCard } = await import("../HomeMatchCard");
+    mockHomeStationCoords = null;
+    const regionalFallback = {
+      mode: "train" as const,
+      timeRange: [180, 420] as [number, number],
+      source: "rough_transit_fallback" as const,
+      evidence: "estimated" as const,
+      estimateSource: "rough" as const,
+      confidence: "low" as const,
+    };
+    const candidate = {
+      ...seikoMuseum,
+      transportEstimate: regionalFallback,
+    } as unknown as Destination;
+
+    await act(async () => {
+      root.render(<HomeMatchCard destination={candidate} rank={1} />);
+    });
+
+    expect(host.querySelector('[data-testid="home-travel-time"]')).toBeNull();
+    expect(host.textContent).not.toContain(
+      "Travel time uncertain — check directions",
+    );
   });
 
   it("negative: does NOT fabricate local display estimate for localAccessUnestimated destination (Kagoshima -> Sakurajima with car)", async () => {

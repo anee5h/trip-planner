@@ -102,6 +102,46 @@ export interface TravelEstimateDisplayMetadata {
   readonly evidence?: "verified" | "estimated" | "unknown";
   readonly confidence?: "high" | "medium" | "low" | "unknown";
   readonly estimateSource?: "routed" | "route-distance-derived" | "rough";
+  readonly corridorEvidence?: "verified";
+}
+
+/**
+ * A low-confidence regional model is useful to conservatively filter trips,
+ * but it does not support a traveller-facing journey duration.
+ */
+export function isTravelEstimateDisplayable(
+  estimate: TravelEstimateDisplayMetadata,
+): boolean {
+  const [min, max] = estimate.timeRange;
+  const verifiedCorridorEstimate =
+    estimate.estimateSource === "route-distance-derived" &&
+    estimate.corridorEvidence === "verified";
+  if (
+    estimate.evidence === "unknown" ||
+    (estimate.confidence === "low" && !verifiedCorridorEstimate)
+  ) {
+    return false;
+  }
+  return (
+    Number.isFinite(min) &&
+    Number.isFinite(max) &&
+    min >= 0 &&
+    max >= min &&
+    max > 0
+  );
+}
+
+/** Continue to later sources when a preferred estimate fails the display gate. */
+export function getFirstDisplayableTravelEstimate<
+  T extends readonly (() => TravelEstimateDisplayMetadata | null | undefined)[],
+>(candidates: T): NonNullable<ReturnType<T[number]>> | undefined {
+  for (const candidate of candidates) {
+    const estimate = candidate();
+    if (estimate && isTravelEstimateDisplayable(estimate)) {
+      return estimate as NonNullable<ReturnType<T[number]>>;
+    }
+  }
+  return undefined;
 }
 
 export interface TravelEstimateLabelOptions {
@@ -115,26 +155,18 @@ export function formatTravelEstimateLabel(
   locale: string = "en",
   options: TravelEstimateLabelOptions = {},
 ): string {
-  if (estimate.confidence === "low" || estimate.evidence === "unknown") {
-    return locale === "ja"
-      ? "所要時間不確実 — 経路を確認してください"
-      : "Travel time uncertain — check directions";
-  }
+  if (!isTravelEstimateDisplayable(estimate)) return "";
   const formatted = formatTransportTime(
     [estimate.timeRange[0], estimate.timeRange[1]],
     locale,
   );
   if (
     estimate.estimateSource === "rough" ||
-    estimate.evidence === "estimated"
+    estimate.evidence === "estimated" ||
+    estimate.confidence === "low"
   ) {
     if (options.compact) {
-      const isSingleValue = estimate.timeRange[0] === estimate.timeRange[1];
-      return isSingleValue
-        ? locale === "ja"
-          ? `約${formatted}`
-          : `~${formatted}`
-        : formatted;
+      return locale === "ja" ? `約${formatted}` : `~${formatted}`;
     }
     return locale === "ja"
       ? `概算：${formatted}`

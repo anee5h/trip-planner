@@ -35,7 +35,10 @@ import {
 } from "@/shared/services/transport/OriginAwareTransportService";
 import { getSafeGroundEstimate } from "@/shared/services/transport/SafeGroundEstimateService";
 import { travelDateToDate } from "@/shared/utils/travelDate";
-import { formatTravelEstimateLabel } from "@/shared/services/transport/formatters";
+import {
+  getFirstDisplayableTravelEstimate,
+  formatTravelEstimateLabel,
+} from "@/shared/services/transport/formatters";
 import { photoSubject } from "@/shared/utils/photoCredit";
 
 interface CompareModalProps {
@@ -173,36 +176,41 @@ export default function CompareModal({
     ? { travelDate: travelDateToDate(tripContext.travelDate) }
     : undefined;
   const compareTransportEstimates = compareDestinations.map((dest) => {
-    if (!compareOrigin.homeStationCoords || compareJourneyModes.length === 0) {
+    const homeStationCoords = compareOrigin.homeStationCoords;
+    if (!homeStationCoords || compareJourneyModes.length === 0) {
       return null;
     }
-    return (
-      getOriginAwareTransportEstimate(
-        dest,
-        {
-          homeStationCoords: compareOrigin.homeStationCoords,
-          originZoneId: compareOrigin.originZoneId,
-          ferryTemporal: compareFerryTemporal,
-        },
-        compareJourneyModes,
-      ) ??
-      (compareJourneyScope !== "active"
-        ? getOriginAwareTransportEstimate(
-            dest,
-            {
-              homeStationCoords: compareOrigin.homeStationCoords,
-              originZoneId: compareOrigin.originZoneId,
-              ferryTemporal: compareFerryTemporal,
-            },
-            [...COMPARE_REFERENCE_FALLBACK_MODES],
-          )
-        : null) ??
-      getSafeGroundEstimate(dest, {
-        homeStationCoords: compareOrigin.homeStationCoords,
-        homeStationTransportZoneId: compareOrigin.originZoneId,
-        authorizedModes: compareJourneyModes,
-      })
-    );
+    const estimate = getFirstDisplayableTravelEstimate([
+      () =>
+        getOriginAwareTransportEstimate(
+          dest,
+          {
+            homeStationCoords,
+            originZoneId: compareOrigin.originZoneId,
+            ferryTemporal: compareFerryTemporal,
+          },
+          compareJourneyModes,
+        ),
+      () =>
+        compareJourneyScope !== "active"
+          ? getOriginAwareTransportEstimate(
+              dest,
+              {
+                homeStationCoords,
+                originZoneId: compareOrigin.originZoneId,
+                ferryTemporal: compareFerryTemporal,
+              },
+              [...COMPARE_REFERENCE_FALLBACK_MODES],
+            )
+          : null,
+      () =>
+        getSafeGroundEstimate(dest, {
+          homeStationCoords,
+          homeStationTransportZoneId: compareOrigin.originZoneId,
+          authorizedModes: compareJourneyModes,
+        }),
+    ]);
+    return estimate ?? null;
   });
   const reliableCompareMinutes = compareTransportEstimates
     .filter(
