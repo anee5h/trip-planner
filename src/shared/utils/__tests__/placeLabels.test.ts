@@ -75,3 +75,8 @@ it("retains translated topics without rendering their catalogue keys", () => {
   expect(localizePlaceLabel("cherry-blossoms", "en")).toBe("Cherry blossoms");
   expect(localizePlaceLabel("cherry-blossoms", "ja")).toBe("桜");
 });
+
+it("preserves approved original spellings in Japanese", () => {
+  expect(isDisplayableTag("Kintan & Gintan Baths", "ja")).toBe(true);
+  expect(isDisplayableTag("Untranslated baths", "ja")).toBe(false);
+});

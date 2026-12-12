@@ -1,3 +1,4 @@
+import properNames from "../data/ja-taxonomy-allowlist.json";
 import type { Destination } from "@/shared/types/destination";
 
 const prefectureNames: Record<string, string> = {
@@ -997,6 +998,8 @@ export function formatPrefecture(prefecture: string, locale: "en" | "ja") {
     : prefecture;
 }
 
+const approvedProperNames = new Set(properNames);
+
 const englishTopicLabels = new Map([
   ["cherry-blossoms", "Cherry blossoms"],
   ["hot-spring", "Hot spring"],
@@ -1019,7 +1022,9 @@ export function isDisplayableTag(value: string, locale: "en" | "ja") {
   )
     return false;
   return (
-    locale === "en" || /[ぁ-んァ-ヶ一-龯]/.test(localizePlaceLabel(tag, locale))
+    locale === "en" ||
+    approvedProperNames.has(value) ||
+    /[ぁ-んァ-ヶ一-龯]/.test(localizePlaceLabel(tag, locale))
   );
 }
 
