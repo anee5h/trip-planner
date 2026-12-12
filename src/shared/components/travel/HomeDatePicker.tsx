@@ -14,6 +14,10 @@ const LazyTravelDatePicker = lazy(() => import("./TravelDatePicker"));
 
 type HomeDatePickerProps = Omit<TravelDatePickerProps, "initialOpen">;
 
+// Match LightDateTrigger: fill the grid cell (no sm:w-auto overflow into Refine), same height.
+const LOADED_TRIGGER_CLASS =
+  "sm:w-full [&>button]:h-11 [&>button]:shadow-none sm:[&>button]:w-full";
+
 function LightDateTrigger({
   value,
   onRequestCalendar,
@@ -94,7 +98,11 @@ export default function HomeDatePicker(props: HomeDatePickerProps) {
           />
         }
       >
-        <LazyTravelDatePicker {...props} initialOpen={calendarRequested} />
+        <LazyTravelDatePicker
+          {...props}
+          className={cn(LOADED_TRIGGER_CLASS, props.className)}
+          initialOpen={calendarRequested}
+        />
       </Suspense>
     );
   }

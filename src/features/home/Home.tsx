@@ -80,7 +80,7 @@ export function formatCompactDateRange(
 }
 
 const HOME_WEATHER_TABS_CLASS =
-  "grid w-full grid-cols-3 items-center gap-1.5 sm:max-w-[450px]";
+  "grid w-full grid-cols-3 items-center gap-1.5 sm:max-w-[450px] lg:max-w-none lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.5fr)]";
 
 function isStandaloneDisplayMode(): boolean {
   if (typeof window === "undefined") return false;
@@ -412,7 +412,7 @@ function HomeSurface() {
             data-testid="home-planner"
             className="relative"
           >
-            <div className="grid grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] gap-3 rounded-xl border border-slate-200 bg-white p-3 dark:border-slate-700 dark:bg-slate-900 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,0.9fr)_minmax(0,1.5fr)_auto_auto] lg:items-end">
+            <div className="grid grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] gap-3 rounded-xl border border-slate-200 bg-white p-3 dark:border-slate-700 dark:bg-slate-900 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.85fr)_minmax(0,1.85fr)_auto_auto] lg:items-end">
               <div
                 data-home-origin-date-ready
                 className="col-span-2 min-w-0 lg:col-span-1"
