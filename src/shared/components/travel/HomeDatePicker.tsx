@@ -16,7 +16,7 @@ type HomeDatePickerProps = Omit<TravelDatePickerProps, "initialOpen">;
 
 // Match LightDateTrigger: fill the grid cell (no sm:w-auto overflow into Refine), same height.
 const LOADED_TRIGGER_CLASS =
-  "sm:w-full [&>button]:h-11 [&>button]:shadow-none sm:[&>button]:w-full";
+  "sm:w-full [&>button:first-child]:h-11 [&>button:first-child]:shadow-none sm:[&>button:first-child]:w-full";
 
 function LightDateTrigger({
   value,
