@@ -268,9 +268,13 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
     isAlternateModeDayDisplay &&
     scoredDestination.estimatedCostTransportIncluded !== false &&
     budgetTransportMode !== displayTransport?.mode;
+  const partialCost =
+    !scoredDestination.estimatedCostRange &&
+    !!scoredDestination.knownCostSubtotal;
   const displayCostRange = hideMismatchedModeBudget
     ? undefined
-    : scoredDestination.estimatedCostRange;
+    : (scoredDestination.estimatedCostRange ??
+      scoredDestination.knownCostSubtotal);
   const hasUnsupportedTransport =
     !displayTransport && candidateDisplayTransports.some(Boolean);
   // KAI-278: same-origin destinations are already reached; never show an
@@ -724,13 +728,14 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
                 </span>
                 {provenanceTiersFor(
                   scoredDestination.estimatedCostQuality,
-                  scoredDestination.estimatedCostTransportIncluded === false,
+                  partialCost ||
+                    scoredDestination.estimatedCostTransportIncluded === false,
                 ).map((tier) => (
                   <ProvenanceBadge
                     key={tier}
                     tier={tier}
                     label={
-                      tier === "partial"
+                      tier === "partial" && !partialCost
                         ? t("ui.provenance.excludesTransport")
                         : undefined
                     }

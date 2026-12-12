@@ -277,6 +277,34 @@ describe("HomeMatchCard — Tokyo 23 Wards group card", () => {
     },
   );
 
+  it("marks known travel-inclusive subtotals partial without claiming transport is excluded", async () => {
+    const host = document.createElement("div");
+    const root = createRoot(host);
+    const destination = {
+      ...seikoMuseum,
+      knownCostSubtotal: [3000, 9000],
+      estimatedCostTransportIncluded: true,
+    };
+    await act(async () => {
+      root.render(
+        <MemoryRouter>
+          <HomeMatchCard
+            destination={destination}
+            rank={1}
+            publicModes={[]}
+            duration="fullDay"
+          />
+        </MemoryRouter>,
+      );
+    });
+    expect(host.textContent).toContain("¥3k–9k");
+    expect(
+      host.querySelector('[data-evidence-state="partial"]'),
+    ).not.toBeNull();
+    expect(host.textContent).not.toContain("ui.provenance.excludesTransport");
+    act(() => root.unmount());
+  });
+
   it("preserves exact planner transport and trip context in route state", async () => {
     (globalThis as any).__useRealRouterLink = true;
     let navigatedState: unknown;
