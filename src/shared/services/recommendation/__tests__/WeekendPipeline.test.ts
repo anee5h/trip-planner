@@ -89,6 +89,17 @@ describe("runRecommendationPipeline — day-trip parity", () => {
     ratings: { overall: 4.0, food: 4.0, summer: 5, winter: 5 },
   });
 
+  it("keeps known fares separate from the missing total when admission is unknown", () => {
+    const [result] = runRecommendationPipeline(
+      [byId.get("disneysea")!],
+      ctx({ tripDuration: "fullDay" }),
+    );
+    expect(result.estimatedCostTransportIncluded).toBe(true);
+    expect(result.estimatedCostRange).toBeUndefined();
+    expect(result.pipeline.estimatedCost).toBeUndefined();
+    expect(result.knownCostSubtotal?.[0]).toBeGreaterThan(0);
+  });
+
   it("canonical duration defaults are equivalent to explicit any", () => {
     const ctxDefault = ctx({ tripDuration: undefined });
     const ctxAny = ctx({ tripDuration: "any" });

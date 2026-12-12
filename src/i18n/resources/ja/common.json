@@ -681,6 +681,7 @@
     "matchesDescription": "現在の条件と好みに合わせたおすすめです。",
     "resultsFromOrigin": "{{origin}}から行く{{duration}}の旅",
     "resultsDescription": "所要時間と費用は、選択した旅の条件に基づく目安です。",
+    "knownCosts": "{{count}}人分の判明済み費用のみ",
     "costForTwo": "2人分",
     "rangeExplanationTitle": "{{range}}と幅を持たせて表示する理由",
     "rangeExplanationBody": "費用を一つの数字で示すと推測になってしまいます。この範囲には、把握できた{{items}}を合計して反映しています。買い物やその他の任意の支出は含みません。「一部のみ」と表示された範囲には、不足している項目があります。",
