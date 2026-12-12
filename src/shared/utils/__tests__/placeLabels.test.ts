@@ -66,3 +66,12 @@ it("keeps internal tags and untranslated labels out of topic chips", () => {
     "街歩き",
   ]);
 });
+
+it("retains translated topics without rendering their catalogue keys", () => {
+  for (const locale of ["en", "ja"] as const) {
+    expect(isDisplayableTag("cherry-blossoms", locale)).toBe(true);
+    expect(isDisplayableTag("destination-hub-expansion", locale)).toBe(false);
+  }
+  expect(localizePlaceLabel("cherry-blossoms", "en")).toBe("Cherry blossoms");
+  expect(localizePlaceLabel("cherry-blossoms", "ja")).toBe("桜");
+});

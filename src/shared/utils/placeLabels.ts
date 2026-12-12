@@ -997,8 +997,15 @@ export function formatPrefecture(prefecture: string, locale: "en" | "ja") {
     : prefecture;
 }
 
+const englishTopicLabels = new Map([
+  ["cherry-blossoms", "Cherry blossoms"],
+  ["hot-spring", "Hot spring"],
+]);
+
 export function localizePlaceLabel(value: string, locale: "en" | "ja") {
-  return locale === "ja" ? (japaneseLabels[value] ?? value) : value;
+  return locale === "ja"
+    ? (japaneseLabels[value] ?? value)
+    : (englishTopicLabels.get(value) ?? value);
 }
 
 export function isDisplayableTag(value: string, locale: "en" | "ja") {
@@ -1006,7 +1013,8 @@ export function isDisplayableTag(value: string, locale: "en" | "ja") {
   if (
     !tag ||
     /^v\d+\./i.test(tag) ||
-    /^[a-z0-9]+(?:[-_][a-z0-9]+)+$/.test(tag) ||
+    (/^[a-z0-9]+(?:[-_][a-z0-9]+)+$/.test(tag) &&
+      localizePlaceLabel(value, locale) === value) ||
     tag.includes("{{")
   )
     return false;
