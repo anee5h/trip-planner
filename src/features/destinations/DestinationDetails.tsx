@@ -136,6 +136,7 @@ import {
 import {
   formatPlaceName,
   formatPrefecture,
+  isDisplayableTag,
   localizePlaceLabel,
 } from "@/shared/utils/placeLabels";
 import { getWikimediaResponsiveImage } from "@/shared/utils/wikimediaImages";
@@ -1961,6 +1962,7 @@ export default function DestinationDetails() {
               ?.filter((cat) => {
                 const lowerCat = cat.toLowerCase();
                 return (
+                  isDisplayableTag(cat, locale) &&
                   lowerCat !== "national treasure" &&
                   lowerCat !== "12 original keeps" &&
                   lowerCat !== "top 100 castle"
@@ -2286,7 +2288,7 @@ export default function DestinationDetails() {
           className="flex flex-wrap gap-1.5 pt-1"
         >
           {destination.tags
-            ?.filter((tag) => tag !== "v1.9.2" && !tag.startsWith("v1."))
+            ?.filter((tag) => isDisplayableTag(tag, locale))
             .map((tag) => (
               <span
                 key={tag}

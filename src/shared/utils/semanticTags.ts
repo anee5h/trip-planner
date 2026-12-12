@@ -1,5 +1,5 @@
 import type { Destination } from "@/shared/types/destination";
-import { localizePlaceLabel } from "./placeLabels";
+import { isDisplayableTag, localizePlaceLabel } from "./placeLabels";
 
 /**
  * Normalizes a tag/name for redundancy comparison: lowercase, and strips
@@ -111,7 +111,7 @@ export function pickSemanticDestinationTag(
 
   for (const tag of tags) {
     const normalized = normalizeTagText(tag);
-    if (!normalized) continue;
+    if (!normalized || !isDisplayableTag(tag, locale)) continue;
     if (references.has(normalized) || composedSuffixes.has(normalized)) {
       continue;
     }

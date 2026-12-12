@@ -1001,6 +1001,20 @@ export function localizePlaceLabel(value: string, locale: "en" | "ja") {
   return locale === "ja" ? (japaneseLabels[value] ?? value) : value;
 }
 
+export function isDisplayableTag(value: string, locale: "en" | "ja") {
+  const tag = value.trim();
+  if (
+    !tag ||
+    /^v\d+\./i.test(tag) ||
+    /^[a-z0-9]+(?:[-_][a-z0-9]+)+$/.test(tag) ||
+    tag.includes("{{")
+  )
+    return false;
+  return (
+    locale === "en" || /[ぁ-んァ-ヶ一-龯]/.test(localizePlaceLabel(tag, locale))
+  );
+}
+
 /** Use official Japanese municipality suffixes without duplicating them. */
 export function formatPlaceName(
   place: Pick<Destination, "kind" | "name">,
