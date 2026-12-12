@@ -794,10 +794,8 @@ export function TripCostBreakdownWidget({
                   (planCostBreakdown?.completeness === "partial" ||
                     engineResult?.completeness === "partial") && (
                     <div className="text-[11px] text-amber-600 dark:text-amber-400 mt-1">
-                      {t("planner.budgetEstimate.unknownComponents")}
-                      {missingComponentsText
-                        ? ` — ${missingComponentsText}`
-                        : ""}
+                      {missingComponentsText ??
+                        t("planner.budgetEstimate.unknownComponents")}
                     </div>
                   )}
               </div>
@@ -940,7 +938,8 @@ export function TripCostBreakdownWidget({
                   <div className="flex justify-between text-xs font-bold">
                     <span className="text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
                       <Utensils className="w-4 h-4 text-orange-500 shrink-0" />
-                      {t("planner.budgetEstimate.meals")}
+                      {t("planner.budgetEstimate.mealAllowance")}
+                      {budgetTier && ` · ${t(`home.budgets.${budgetTier}`)}`}
                     </span>
                     <span className="text-slate-900 dark:text-white">
                       {formatLocalizedJPYRange(

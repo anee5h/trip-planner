@@ -532,6 +532,7 @@
       "originTravel": "出発地からの交通",
       "localTransport": "現地交通費",
       "admissionTickets": "入場料・チケット",
+      "mealAllowance": "食費の目安（合計に含む）",
       "meals": "食費",
       "accommodation": "宿泊費",
       "admissionUnavailable": "入場料不明・未算入",
