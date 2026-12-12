@@ -81,6 +81,9 @@ vi.mock("react-i18next", () => ({
         "planner.budgetEstimate.admissionTickets": ja
           ? "入場料・チケット"
           : "Admission / Tickets",
+        "planner.budgetEstimate.mealAllowance": ja
+          ? "食費の目安（合計に含む）"
+          : "Meal allowance included",
         "planner.budgetEstimate.meals": ja ? "食費" : "Meals",
         "planner.budgetEstimate.accommodation": ja ? "宿泊費" : "Accommodation",
         "planner.budgetEstimate.admissionUnavailable": ja
@@ -535,6 +538,7 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     );
     act(() => toggle?.click());
     expect(container.textContent).toContain("Admission unavailable");
+    expect(container.textContent).toContain("Meal allowance included");
 
     act(() => root?.unmount());
     host?.remove();
@@ -676,6 +680,7 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     // The canonical known subtotal + explicit missing local transport ARE.
     expect(text).toContain("Known");
     expect(text).toContain("Missing: Local transport");
+    expect(text).not.toContain("Some components unknown");
   });
 
   // ── Round-6 regressions: component-level semantics ─────────────────────────
