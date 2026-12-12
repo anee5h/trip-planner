@@ -298,6 +298,9 @@ describe("HomeMatchCard — Tokyo 23 Wards group card", () => {
       );
     });
     expect(host.textContent).toContain("¥3k–9k");
+    expect(host.textContent).toContain("home.knownCosts");
+    expect(host.textContent).not.toContain("home.costForTwo");
+    expect(host.querySelector('[title*="home.knownCosts"]')).not.toBeNull();
     expect(
       host.querySelector('[data-evidence-state="partial"]'),
     ).not.toBeNull();

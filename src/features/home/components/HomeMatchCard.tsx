@@ -275,6 +275,9 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
     ? undefined
     : (scoredDestination.estimatedCostRange ??
       scoredDestination.knownCostSubtotal);
+  const subtotalLabel = partialCost
+    ? t("home.knownCosts", { count: partySize })
+    : undefined;
   const hasUnsupportedTransport =
     !displayTransport && candidateDisplayTransports.some(Boolean);
   // KAI-278: same-origin destinations are already reached; never show an
@@ -698,10 +701,12 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
             </div>
             {displayCostRange && (
               <div className="flex min-w-0 flex-wrap items-center gap-x-1 gap-y-0.5 sm:gap-x-1.5">
+                {subtotalLabel && <span>{subtotalLabel}</span>}
                 <span
                   className="flex min-w-0 max-w-full items-center gap-1 whitespace-nowrap"
                   title={
                     [
+                      subtotalLabel,
                       scoredDestination.estimatedCostQuality
                         ? estimateQualityLabel(
                             scoredDestination.estimatedCostQuality,
@@ -746,11 +751,13 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
                     }
                   />
                 ))}
-                {partySize === 2 && isValidPriceRange(displayCostRange) && (
-                  <span className="shrink-0 whitespace-nowrap text-slate-500 dark:text-slate-300">
-                    {t("home.costForTwo")}
-                  </span>
-                )}
+                {!partialCost &&
+                  partySize === 2 &&
+                  isValidPriceRange(displayCostRange) && (
+                    <span className="shrink-0 whitespace-nowrap text-slate-500 dark:text-slate-300">
+                      {t("home.costForTwo")}
+                    </span>
+                  )}
               </div>
             )}
           </div>
