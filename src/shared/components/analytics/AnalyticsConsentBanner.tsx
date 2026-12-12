@@ -47,17 +47,14 @@ export default function AnalyticsConsentBanner() {
     };
 
     updateOffset();
-    if (typeof ResizeObserver === "undefined" || !bannerRef.current) {
-      return () => {
-        root.style.setProperty("--consent-banner-offset", "0px");
-      };
-    }
-
-    const observer = new ResizeObserver(updateOffset);
-    observer.observe(bannerRef.current);
+    const observer =
+      typeof ResizeObserver === "undefined"
+        ? undefined
+        : new ResizeObserver(updateOffset);
+    if (bannerRef.current) observer?.observe(bannerRef.current);
     window.addEventListener("resize", updateOffset);
     return () => {
-      observer.disconnect();
+      observer?.disconnect();
       window.removeEventListener("resize", updateOffset);
       root.style.setProperty("--consent-banner-offset", "0px");
     };

@@ -41,6 +41,21 @@ afterEach(async () => {
 });
 
 describe("AnalyticsConsentBanner", () => {
+  it("reserves the measured height only while fixed across a breakpoint", () => {
+    const banner =
+      renderBanner().querySelector<HTMLElement>('[role="region"]')!;
+    Object.defineProperty(banner, "offsetHeight", { value: 120 });
+    const offset = () =>
+      document.documentElement.style.getPropertyValue(
+        "--consent-banner-offset",
+      );
+    for (const position of ["static", "fixed", "static"]) {
+      banner.style.position = position;
+      window.dispatchEvent(new Event("resize"));
+      expect(offset()).toBe(position === "fixed" ? "144px" : "0px");
+    }
+  });
+
   it("renders inline on phones and fixed on desktop while unset and closes after either choice", () => {
     const node = renderBanner();
     const region = node.querySelector<HTMLElement>('[role="region"]');
