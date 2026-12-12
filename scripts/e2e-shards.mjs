@@ -43,6 +43,7 @@ const WEIGHTS = {
   "kai-93-japanese-availability": 20,
   "kai-98-ja-labels": 13,
   "kai-141-localization": 20,
+  "kai-471-localization": 5,
   "kai-121-lazy-catalogue": 0, // skips without PWA_E2E=1 (owned by the PWA job)
   "kai-144-early-home": 25, // eager surface + pre-readiness CTA interactions
   "kai-165-transport-preferences": 20,
@@ -113,6 +114,7 @@ const BINS = {
     "kai-93-japanese-availability",
     "kai-98-ja-labels",
     "kai-141-localization",
+    "kai-471-localization",
     "kai-121-lazy-catalogue",
     "kai-144-early-home",
     "kai-165-transport-preferences",

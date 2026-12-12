@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  isDisplayableTag,
   formatPlaceName,
   formatPrefecture,
   localizePlaceLabel,
@@ -44,4 +45,38 @@ describe("place labels", () => {
     expect(localizePlaceLabel("Taito City", "en")).toBe("Taito City");
     expect(localizePlaceLabel("Ueno Park", "en")).toBe("Ueno Park");
   });
+});
+
+it("keeps internal tags and untranslated labels out of topic chips", () => {
+  const tags = [
+    "destination-hub-expansion",
+    "v1.9.2",
+    "{{count}}",
+    "Unknown topic",
+    "Shopping",
+    "街歩き",
+  ];
+  expect(tags.filter((tag) => isDisplayableTag(tag, "ja"))).toEqual([
+    "Shopping",
+    "街歩き",
+  ]);
+  expect(tags.filter((tag) => isDisplayableTag(tag, "en"))).toEqual([
+    "Unknown topic",
+    "Shopping",
+    "街歩き",
+  ]);
+});
+
+it("retains translated topics without rendering their catalogue keys", () => {
+  for (const locale of ["en", "ja"] as const) {
+    expect(isDisplayableTag("cherry-blossoms", locale)).toBe(true);
+    expect(isDisplayableTag("destination-hub-expansion", locale)).toBe(false);
+  }
+  expect(localizePlaceLabel("cherry-blossoms", "en")).toBe("Cherry blossoms");
+  expect(localizePlaceLabel("cherry-blossoms", "ja")).toBe("桜");
+});
+
+it("preserves approved original spellings in Japanese", () => {
+  expect(isDisplayableTag("Kintan & Gintan Baths", "ja")).toBe(true);
+  expect(isDisplayableTag("Untranslated baths", "ja")).toBe(false);
 });
