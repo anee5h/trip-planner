@@ -41,20 +41,18 @@ afterEach(async () => {
 });
 
 describe("AnalyticsConsentBanner", () => {
-  it("renders a compact floating bottom bar while unset and closes after either choice", () => {
+  it("renders inline on phones and fixed on desktop while unset and closes after either choice", () => {
     const node = renderBanner();
     const region = node.querySelector<HTMLElement>('[role="region"]');
     expect(region).not.toBeNull();
-    expect(region?.className).toContain("fixed");
-    expect(region?.className).toContain(
-      "bottom-[calc(var(--bottom-nav-offset)+12px)]",
-    );
-    expect(region?.className).toContain("inset-x-3");
+    expect(region?.classList.contains("fixed")).toBe(false);
+    expect(region?.classList.contains("md:fixed")).toBe(true);
+    expect(region?.className).toContain("m-3");
     expect(region?.className).toContain("md:bottom-4");
     expect(region?.className).not.toContain("sm:bottom-4");
-    expect(region?.className).toContain("sm:left-1/2");
-    expect(region?.className).toContain("sm:-translate-x-1/2");
-    expect(region?.className).toContain("sm:max-w-5xl");
+    expect(region?.className).toContain("md:left-1/2");
+    expect(region?.className).toContain("md:-translate-x-1/2");
+    expect(region?.className).toContain("md:max-w-5xl");
     expect(region?.className).toContain("z-40");
 
     // No heading and no detached × dismiss button (KAI-454)
