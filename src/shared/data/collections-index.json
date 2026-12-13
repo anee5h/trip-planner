@@ -814,5 +814,75 @@
         "description": "東京スカイツリー、東京タワー、渋谷スカイなど都市の絶景を一望する展望施設をメグルートが厳選（17施設）。"
       }
     }
+  },
+  {
+    "id": "ueno-museums",
+    "slug": "ueno-museums",
+    "name": "Three museums in Ueno",
+    "nameJa": "上野の博物館と美術館",
+    "description": "Choose between Japanese art, natural history and Western painting around Ueno Park.",
+    "descriptionJa": "上野公園で日本美術、自然史、西洋絵画から興味のある展示を選べます。",
+    "memberIds": [
+      "tokyo-national-museum",
+      "national-museum-of-nature-and-science",
+      "national-museum-western-art-tokyo"
+    ],
+    "category": "Art & Culture",
+    "type": "curated",
+    "isAchievement": false,
+    "icon": "Map",
+    "badgeColor": "emerald",
+    "sortOrder": 25,
+    "metadata": {
+      "authority": "curated",
+      "status": "active",
+      "lastVerified": "2026-12-13",
+      "reviewIntervalMonths": 12
+    },
+    "content": {
+      "en": {
+        "name": "Three museums in Ueno",
+        "description": "Choose between Japanese art, natural history and Western painting around Ueno Park."
+      },
+      "ja": {
+        "name": "上野の博物館と美術館",
+        "description": "上野公園で日本美術、自然史、西洋絵画から興味のある展示を選べます。"
+      }
+    }
+  },
+  {
+    "id": "harajuku-shibuya",
+    "slug": "harajuku-shibuya",
+    "name": "From Harajuku to Shibuya",
+    "nameJa": "原宿から渋谷へ",
+    "description": "Start at Meiji Jingu, explore Takeshita Street and finish at Shibuya Crossing.",
+    "descriptionJa": "明治神宮を参拝し、竹下通りを散策して渋谷のスクランブル交差点へ。",
+    "memberIds": [
+      "meiji-jingu",
+      "harajuku-takeshita-street",
+      "shibuya-crossing-hachiko"
+    ],
+    "category": "Art & Culture",
+    "type": "curated",
+    "isAchievement": false,
+    "icon": "Map",
+    "badgeColor": "emerald",
+    "sortOrder": 26,
+    "metadata": {
+      "authority": "curated",
+      "status": "active",
+      "lastVerified": "2026-12-13",
+      "reviewIntervalMonths": 12
+    },
+    "content": {
+      "en": {
+        "name": "From Harajuku to Shibuya",
+        "description": "Start at Meiji Jingu, explore Takeshita Street and finish at Shibuya Crossing."
+      },
+      "ja": {
+        "name": "原宿から渋谷へ",
+        "description": "明治神宮を参拝し、竹下通りを散策して渋谷のスクランブル交差点へ。"
+      }
+    }
   }
 ]

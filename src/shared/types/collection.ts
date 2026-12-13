@@ -24,6 +24,7 @@ export interface Collection {
   type: "official" | "historical" | "curated";
   /** True for Passport-tracked achievements; false/undefined for browse-only directory collections */
   isAchievement?: boolean;
+  memberIds?: string[];
   icon: string;
   badgeColor: string;
   sortOrder: number;

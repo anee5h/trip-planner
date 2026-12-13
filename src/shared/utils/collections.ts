@@ -1,3 +1,4 @@
+import { getCollectionById } from "@/shared/data/collections";
 import { getDestinationList } from "@/shared/services/destination/DestinationService";
 import type { Destination } from "@/shared/types/destination";
 import type { Collection } from "@/shared/types/collection";
@@ -48,6 +49,11 @@ export function getDestinationsForCollection(
   locale: "en" | "ja" = "en",
 ): Destination[] {
   const all = getDestinationList(locale) as Destination[];
+  const members = getCollectionById(collectionId)?.memberIds;
+  if (members) {
+    const places = new Map(all.map((place) => [place.id, place]));
+    return members.flatMap((id) => places.get(id) ?? []);
+  }
   return all.filter((dest) =>
     dest.collections?.some((m) => m.collectionId === collectionId),
   );

@@ -1,6 +1,6 @@
 import { hasKnownFerryConnection } from "@/shared/services/transport/FerryTransportEstimator";
 import { lazy, Suspense, useState, useMemo, useEffect, useRef } from "react";
-import { useLocation, useSearchParams } from "react-router-dom";
+import { Link, useLocation, useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 
 import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
@@ -1531,6 +1531,12 @@ export default function Destinations() {
         descriptionClassName="hidden sm:block"
         stackActionsOnMobile
       />
+      <Link
+        to="/collections"
+        className="inline-flex min-h-11 items-center text-sm font-semibold text-emerald-800 underline dark:text-emerald-300"
+      >
+        {t("ui.curatedCollections")}
+      </Link>
       <div className="mt-2 mb-6">
         <StationInput />
       </div>
