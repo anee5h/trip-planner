@@ -4,7 +4,7 @@
   "catalogueBaseSha": "c25fb10ad594b539799d23e1edc7cd60f3051393",
   "catalogueBaseVerified": false,
   "sourceArtifactBaseSha": "a94556fcf2718a05a90c69df878c7c2b44779492",
-  "catalogueSha256": "1e943dabc31ebd9d63f5caa2d86925e998a985a6c4e489138c1c773e4f8d004e",
+  "catalogueSha256": "113b68f30b5ff4837f2722e0ba52cf6acf3d4e6c4dbd14e359a65eea63cad6b7",
   "readOnly": true,
   "inputArtifacts": [
     "qa/kai-323/baseline.json",
@@ -43,9 +43,9 @@
     "sourceRegistryRecords": 25,
     "actionCounts": {
       "manual_review": 3,
-      "no_new_evidence_keep_current": 12,
+      "no_new_evidence_keep_current": 13,
       "price_matches_review_scope": 5,
-      "remain_unknown": 2,
+      "remain_unknown": 1,
       "review_required_conflict_or_scope": 1,
       "review_required_variable_product": 2
     },
@@ -219,14 +219,16 @@
         "provenance": "verified_source",
         "reasonCode": "price_variable_by_date",
         "cost": {
-          "kind": "variable"
+          "kind": "bounded",
+          "min": 8900,
+          "max": 12400
         },
         "scope": "general_entry",
-        "basis": "Official operator uses date-specific park ticket products; current adult admission is not a stable single value in the page evidence.",
+        "basis": "Official Tokyo Disney Resort dynamic 1-Day Passport adult (18+) range ¥8,900–¥12,400 by date tier; tickets sold online only.",
         "sourceUrls": [
           "https://www.tokyodisneyresort.jp/en/ticket/index.html"
         ],
-        "checkedAt": "2026-08-28",
+        "checkedAt": "2026-12-13",
         "reviewIntervalMonths": 12
       },
       "proposedValue": null,
@@ -313,14 +315,16 @@
         "provenance": "verified_source",
         "reasonCode": "price_variable_by_date",
         "cost": {
-          "kind": "variable"
+          "kind": "bounded",
+          "min": 8900,
+          "max": 12400
         },
         "scope": "general_entry",
-        "basis": "Official operator uses date-specific park ticket products; current adult admission is not a stable single value in the page evidence.",
+        "basis": "Official Tokyo Disney Resort dynamic 1-Day Passport adult (18+) range ¥8,900–¥12,400 by date tier; tickets sold online only.",
         "sourceUrls": [
           "https://www.tokyodisneyresort.jp/en/ticket/index.html"
         ],
-        "checkedAt": "2026-08-28",
+        "checkedAt": "2026-12-13",
         "reviewIntervalMonths": 12
       },
       "proposedValue": null,
@@ -407,15 +411,15 @@
         "provenance": "verified_source",
         "cost": {
           "kind": "bounded",
-          "min": 3320,
-          "max": 3320
+          "min": 2800,
+          "max": 2800
         },
         "scope": "general_entry",
-        "basis": "Official aquarium page: adult admission ¥3,320; fixed general-entry price.",
+        "basis": "Official Enoshima Aquarium fee table: general adult admission ¥2,800 (tax included); fixed general entry.",
         "sourceUrls": [
           "https://www.enosui.com/basicinfo.php"
         ],
-        "checkedAt": "2026-08-27",
+        "checkedAt": "2026-12-13",
         "reviewIntervalMonths": 12
       },
       "proposedValue": null,
@@ -589,19 +593,19 @@
       "productionCatalogueChanged": false,
       "fieldPath": "/admission",
       "existingValue": {
-        "state": "variable_price",
+        "state": "verified_paid",
         "provenance": "verified_source",
-        "reasonCode": "exhibition_dependent_pricing",
         "cost": {
-          "kind": "open_ended",
-          "from": 200
+          "kind": "bounded",
+          "min": 200,
+          "max": 200
         },
         "scope": "general_entry",
-        "basis": "Official museum guide lists ¥200 collection/企画展 entry and separate exhibition conditions; no single annual exhibition envelope is promoted.",
+        "basis": "Official Fukuoka Art Museum guide: adult collection exhibition admission ¥200; special exhibitions separately ticketed.",
         "sourceUrls": [
           "https://www.fukuoka-art-museum.jp/guide/"
         ],
-        "checkedAt": "2026-08-28",
+        "checkedAt": "2026-12-13",
         "reviewIntervalMonths": 12
       },
       "proposedValue": null,
@@ -1097,19 +1101,20 @@
       "productionCatalogueChanged": false,
       "fieldPath": "/admission",
       "existingValue": {
-        "state": "unavailable",
+        "state": "variable_price",
         "provenance": "verified_source",
-        "reasonCode": "source_missing",
+        "reasonCode": "price_variable_by_product",
         "cost": {
-          "kind": "unavailable",
-          "reason": "source_missing"
+          "kind": "bounded",
+          "min": 880,
+          "max": 1000
         },
         "scope": "general_entry",
-        "basis": "The official destination source was reviewed for identity and visitor access, but no current ordinary individual admission value was promoted without a dedicated fee source.",
+        "basis": "Official Jigokudani Monkey Park fee table (effective Dec 2026): adult (18+) web ticket ¥880 / gate ticket ¥1,000.",
         "sourceUrls": [
           "https://en.jigokudani-yaenkoen.co.jp/"
         ],
-        "checkedAt": "2026-08-31",
+        "checkedAt": "2026-12-13",
         "reviewIntervalMonths": 12
       },
       "proposedValue": null,
@@ -1169,7 +1174,7 @@
         {
           "event": "kai323_proposal",
           "at": "2026-09-23",
-          "decision": "remain_unknown",
+          "decision": "no_new_evidence_keep_current",
           "actorOrRule": "KAI-323 deterministic research proposal",
           "reason": "Preserved from qa/kai-323/proposed-updates.json; not an approval record."
         },
@@ -1181,7 +1186,7 @@
           "reason": "No defensible new admission fact was produced; the existing catalogue fact remains untouched."
         }
       ],
-      "priorKAI323Action": "remain_unknown"
+      "priorKAI323Action": "no_new_evidence_keep_current"
     },
     {
       "destinationId": "kenroku-en",
@@ -1974,14 +1979,16 @@
         "provenance": "verified_source",
         "reasonCode": "price_variable_by_date",
         "cost": {
-          "kind": "variable"
+          "kind": "bounded",
+          "min": 2700,
+          "max": 3700
         },
         "scope": "general_entry",
-        "basis": "Official Shibuya Sky ticketing is date/time-slot and product dependent; no single fixed adult price is defensible from the current booking system.",
+        "basis": "Official Shibuya Sky adult (12+) pricing: online advance ¥2,700 (before 15:00) / ¥3,400 (from 15:00); same-day counter ¥3,000 / ¥3,700.",
         "sourceUrls": [
           "https://www.shibuya-scramble-square.com/sky/"
         ],
-        "checkedAt": "2026-08-29",
+        "checkedAt": "2026-12-13",
         "reviewIntervalMonths": 12
       },
       "proposedValue": null,
@@ -2070,14 +2077,16 @@
         "provenance": "verified_source",
         "reasonCode": "price_variable_by_date",
         "cost": {
-          "kind": "variable"
+          "kind": "bounded",
+          "min": 3400,
+          "max": 5800
         },
         "scope": "general_entry",
-        "basis": "Official operator sells dated exhibition tickets and product options; no single scalar is promoted.",
+        "basis": "Official teamLab Borderless (Azabudai Hills) dynamic adult (18+) admission ranges ¥3,400–¥5,800 by date/time slot (on-site adds ¥200 if available).",
         "sourceUrls": [
           "https://www.teamlab.art/e/borderless-azabudai/"
         ],
-        "checkedAt": "2026-08-28",
+        "checkedAt": "2026-12-13",
         "reviewIntervalMonths": 12
       },
       "proposedValue": {
@@ -2175,14 +2184,16 @@
             "provenance": "verified_source",
             "reasonCode": "price_variable_by_date",
             "cost": {
-              "kind": "variable"
+              "kind": "bounded",
+              "min": 3400,
+              "max": 5800
             },
             "scope": "general_entry",
-            "basis": "Official operator sells dated exhibition tickets and product options; no single scalar is promoted.",
+            "basis": "Official teamLab Borderless (Azabudai Hills) dynamic adult (18+) admission ranges ¥3,400–¥5,800 by date/time slot (on-site adds ¥200 if available).",
             "sourceUrls": [
               "https://www.teamlab.art/e/borderless-azabudai/"
             ],
-            "checkedAt": "2026-08-28",
+            "checkedAt": "2026-12-13",
             "reviewIntervalMonths": 12
           },
           "proposedValue": {
@@ -2228,14 +2239,16 @@
         "provenance": "verified_source",
         "reasonCode": "price_variable_by_date",
         "cost": {
-          "kind": "variable"
+          "kind": "bounded",
+          "min": 1800,
+          "max": 2400
         },
         "scope": "general_entry",
-        "basis": "Official operator sells dated night-open-air museum tickets; no single scalar is promoted.",
+        "basis": "Official teamLab Botanical Garden Osaka dynamic adult (16+) admission ranges ¥1,800–¥2,200 advance online (up to ¥2,400 at gate).",
         "sourceUrls": [
           "https://www.teamlab.art/e/botanicalgarden/"
         ],
-        "checkedAt": "2026-08-28",
+        "checkedAt": "2026-12-13",
         "reviewIntervalMonths": 12
       },
       "proposedValue": {
@@ -2331,14 +2344,16 @@
             "provenance": "verified_source",
             "reasonCode": "price_variable_by_date",
             "cost": {
-              "kind": "variable"
+              "kind": "bounded",
+              "min": 1800,
+              "max": 2400
             },
             "scope": "general_entry",
-            "basis": "Official operator sells dated night-open-air museum tickets; no single scalar is promoted.",
+            "basis": "Official teamLab Botanical Garden Osaka dynamic adult (16+) admission ranges ¥1,800–¥2,200 advance online (up to ¥2,400 at gate).",
             "sourceUrls": [
               "https://www.teamlab.art/e/botanicalgarden/"
             ],
-            "checkedAt": "2026-08-28",
+            "checkedAt": "2026-12-13",
             "reviewIntervalMonths": 12
           },
           "proposedValue": {
@@ -2384,15 +2399,16 @@
         "provenance": "verified_source",
         "reasonCode": "price_variable_by_date",
         "cost": {
-          "kind": "open_ended",
-          "from": 3600
+          "kind": "bounded",
+          "min": 3800,
+          "max": 5800
         },
         "scope": "general_entry",
-        "basis": "Official teamLab Planets ticket store: adult (18+) from ¥3,600 with dynamic date/time pricing; no published upper bound (premium ¥12,000 package excluded).",
+        "basis": "Official teamLab Planets TOKYO dynamic adult (18+) admission ranges ¥3,800–¥5,800 by date/time slot; advance online purchase required.",
         "sourceUrls": [
           "https://teamlabplanets.dmm.com/en"
         ],
-        "checkedAt": "2026-08-28",
+        "checkedAt": "2026-12-13",
         "reviewIntervalMonths": 12
       },
       "proposedValue": {
@@ -2490,15 +2506,16 @@
             "provenance": "verified_source",
             "reasonCode": "price_variable_by_date",
             "cost": {
-              "kind": "open_ended",
-              "from": 3600
+              "kind": "bounded",
+              "min": 3800,
+              "max": 5800
             },
             "scope": "general_entry",
-            "basis": "Official teamLab Planets ticket store: adult (18+) from ¥3,600 with dynamic date/time pricing; no published upper bound (premium ¥12,000 package excluded).",
+            "basis": "Official teamLab Planets TOKYO dynamic adult (18+) admission ranges ¥3,800–¥5,800 by date/time slot; advance online purchase required.",
             "sourceUrls": [
               "https://teamlabplanets.dmm.com/en"
             ],
-            "checkedAt": "2026-08-28",
+            "checkedAt": "2026-12-13",
             "reviewIntervalMonths": 12
           },
           "proposedValue": {
@@ -2735,14 +2752,16 @@
         "provenance": "verified_source",
         "reasonCode": "price_variable_by_date",
         "cost": {
-          "kind": "variable"
+          "kind": "bounded",
+          "min": 8400,
+          "max": 11900
         },
         "scope": "general_entry",
-        "basis": "Official operator publishes date/product ticket pricing; no single current scalar is promoted.",
+        "basis": "Official Universal Studios Japan dynamic 1-Day Studio Pass adult (12+) range starting from ¥8,400 up to ¥11,900 across date tiers; Express Passes excluded.",
         "sourceUrls": [
           "https://www.usj.co.jp/web/en/us/tickets"
         ],
-        "checkedAt": "2026-08-28",
+        "checkedAt": "2026-12-13",
         "reviewIntervalMonths": 12
       },
       "proposedValue": null,

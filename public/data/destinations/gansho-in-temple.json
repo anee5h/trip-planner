@@ -55,16 +55,17 @@
     }
   },
   "admission": {
-    "state": "unavailable",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "source_missing",
-    "scope": "general_entry",
     "cost": {
-      "kind": "unavailable"
+      "kind": "bounded",
+      "min": 600,
+      "max": 600
     },
-    "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
-    "sourceUrls": ["https://www.gansho-in.or.jp/"],
-    "checkedAt": "2026-08-31",
+    "scope": "general_entry",
+    "basis": "Official Gansho-in Temple guide: general admission ¥600 for the main hall (ceiling painting); the garden is free.",
+    "sourceUrls": ["https://ganshoin.com/"],
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "transportOptions": {},

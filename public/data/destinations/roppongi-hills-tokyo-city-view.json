@@ -190,12 +190,14 @@
     "provenance": "verified_source",
     "reasonCode": "price_variable_by_product",
     "cost": {
-      "kind": "variable"
+      "kind": "bounded",
+      "min": 2200,
+      "max": 2400
     },
     "scope": "general_entry",
-    "basis": "Official Tokyo City View fee/current-program pages show admission varies with the current observation-deck exhibition and ticket product; no scalar is invented.",
+    "basis": "Official Tokyo City View (Roppongi Hills) adult baseline admission: ¥2,200 online / ¥2,400 counter (special exhibitions may vary).",
     "sourceUrls": ["https://www.roppongihills.com/tcv/jp/fee/"],
-    "checkedAt": "2026-08-29",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

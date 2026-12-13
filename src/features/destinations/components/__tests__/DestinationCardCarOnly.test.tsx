@@ -472,11 +472,11 @@ describe("KAI-275 DestinationCard partial-cost disclosure", () => {
     expect(costRow?.textContent).not.toContain("origin transport excluded");
   });
   it("partial estimate with bounded origin transport says partial total, not origin excluded", async () => {
-    const disneySea = destinations.find(
-      (candidate) => candidate.id === "disneysea",
+    const unresolvedAdmissionDest = destinations.find(
+      (candidate) => candidate.id === "taro-okamoto-museum-of-art",
     ) as Destination;
     const partialEstimate = calculateTripEstimate({
-      dest: disneySea,
+      dest: unresolvedAdmissionDest,
       mode: "train",
       partySize: 2,
       homeCoords: state.homeStationCoords,
@@ -502,7 +502,7 @@ describe("KAI-275 DestinationCard partial-cost disclosure", () => {
           estimate: partialEstimate,
         },
       },
-      disneySea,
+      unresolvedAdmissionDest,
     );
     const text = container.textContent ?? "";
     expect(text).toContain("partial total");

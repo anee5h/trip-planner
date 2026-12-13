@@ -172,12 +172,14 @@
     "provenance": "verified_source",
     "reasonCode": "seasonal_pricing",
     "cost": {
-      "kind": "variable"
+      "kind": "bounded",
+      "min": 500,
+      "max": 2300
     },
     "scope": "general_entry",
-    "basis": "Official operator states admission is decided daily and varies with flower bloom; the current page also distinguishes the free shopping area.",
+    "basis": "Official Ashikaga Flower Park adult daytime admission ¥500 (December listing) to ¥2,300 (peak bloom). Evening illumination (¥1,500–¥1,800) is a separate product.",
     "sourceUrls": ["https://www.ashikaga.co.jp/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

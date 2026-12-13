@@ -132,14 +132,14 @@
   "admission": {
     "state": "not_applicable",
     "provenance": "verified_source",
-    "reasonCode": "no_single_admission_product",
+    "reasonCode": "free_area_with_optional_paid_components",
     "cost": {
       "kind": "not_applicable"
     },
     "scope": "open_area",
-    "basis": "The catalogue identity represents Mount Fuji as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-    "sourceUrls": ["https://www.fujisan-climb.jp/"],
-    "checkedAt": "2026-08-28",
+    "basis": "The mountain and 5th-station areas have no entry fee. Climbing the Yoshida Trail in the official season (Jul 1 to Sep 10) requires a ¥4,000 hiking fee per person per visit; this seasonal climbing fee is not counted as general admission.",
+    "sourceUrls": ["https://www.fujisan-climb.jp/en/yamanashi-notice/"],
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

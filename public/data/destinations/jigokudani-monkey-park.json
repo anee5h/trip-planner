@@ -244,17 +244,18 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "unavailable",
+    "state": "variable_price",
     "provenance": "verified_source",
-    "reasonCode": "source_missing",
+    "reasonCode": "price_variable_by_product",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 880,
+      "max": 1000
     },
     "scope": "general_entry",
-    "basis": "The official destination source was reviewed for identity and visitor access, but no current ordinary individual admission value was promoted without a dedicated fee source.",
+    "basis": "Official Jigokudani Monkey Park fee table (effective Dec 2026): adult (18+) web ticket ¥880 / gate ticket ¥1,000.",
     "sourceUrls": ["https://en.jigokudani-yaenkoen.co.jp/"],
-    "checkedAt": "2026-08-31",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

@@ -204,16 +204,17 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "variable_price",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "price_variable_by_product",
     "cost": {
-      "kind": "variable"
+      "kind": "bounded",
+      "min": 7600,
+      "max": 7600
     },
     "scope": "general_entry",
-    "basis": "Official operator publishes multiple dated ticket/pass products and seasonal park conditions.",
+    "basis": "Official Huis Ten Bosch ticket page: standard adult 1-Day Passport ¥7,600.",
     "sourceUrls": ["https://english.huistenbosch.co.jp/ticket/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

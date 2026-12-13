@@ -170,17 +170,17 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "variable_price",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "price_variable_by_product",
     "cost": {
-      "kind": "open_ended",
-      "from": 340
+      "kind": "bounded",
+      "min": 340,
+      "max": 340
     },
     "scope": "general_entry",
-    "basis": "Official museum visitor guide separates collection admission from special/rental exhibitions whose entry conditions vary; no complete single current envelope is published.",
+    "basis": "Official Ehime Prefectural Museum of Art guide: adult collection exhibition admission ¥340; special exhibitions separately ticketed.",
     "sourceUrls": ["https://www.ehime-art.jp/en/guide"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

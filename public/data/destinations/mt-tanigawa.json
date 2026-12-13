@@ -73,16 +73,18 @@
     "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
   },
   "admission": {
-    "state": "unavailable",
+    "state": "variable_price",
     "provenance": "verified_source",
-    "reasonCode": "source_missing",
-    "scope": "general_entry",
+    "reasonCode": "price_variable_by_product",
     "cost": {
-      "kind": "unavailable"
+      "kind": "bounded",
+      "min": 2800,
+      "max": 3600
     },
-    "basis": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
+    "scope": "general_entry",
+    "basis": "Official Tanigawadake Ropeway winter 2026-27 fare table (rates D to S): adult round trip ¥2,800–¥3,600. The optional upper sightseeing lift (ropeway plus lift up to ¥4,500) is not counted. Winter fares only; other seasons not checked.",
     "sourceUrls": ["https://tanigawadake-joch.com/en/"],
-    "checkedAt": "2026-08-31",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "recommendedVisitHours": {

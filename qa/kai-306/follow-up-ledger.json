@@ -9233,6 +9233,4041 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ticket-admission-prices-2026-12",
+      "sequence": 14,
+      "date": "2026-12-13",
+      "title": "Ticket admission price audit: correct wrong prices and add bounded ranges for ticketed places",
+      "baseCommit": "962fb7e2",
+      "pr": {
+        "label": "Ticket admission prices",
+        "status": "Open for review",
+        "url": "https://github.com/anee5h/trip-planner/pull/694"
+      },
+      "reason": "Correct wrong or outdated admission (Enoshima Aquarium, Hiroshima Peace Memorial Museum, Nakijin Castle, Nagoya Castle, Shuri Castle), add bounded yen ranges to variable-price attractions where the operator publishes a general-entry range, and replace source_missing admission on the Nagano/Gunma batch where a page states the price. Records without a page-level source were left as before. Taro Okamoto Museum, Gifu Castle and Yokohama Landmark Sky Garden are hidden from recommendations (recommendationEligible: false) while closed. Nine places previously marked not_applicable are priced or annotated from official operator pages (Ryoan-ji, Kennin-ji, Jakko-in, Enryaku-ji, Azuchi Castle, Takeda Castle Ruins, Nunobiki Herb Gardens and Ropeway, Mount Fuji).",
+      "sources": [
+        {
+          "url": "https://en.jigokudani-yaenkoen.co.jp/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://english.huistenbosch.co.jp/ticket/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://ganshoin.com/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://ghibli-park.jp/en/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://hokusai-kan.com/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://iwatake-mountain-resort.com/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://iwatake-mountain-resort.com/rates/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://junglia.jp/en/ticket",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://karuizawa-kankokyokai.jp/spot/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://kawachi-fujien.com/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://kyu-mikasa-hotel.jp/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://nijigennomori.com/en/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://oki-park.jp/shurijo/en/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://pcf.city.hiroshima.jp/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://sizenen.otarimura.com/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://tanigawadake-joch.com/en/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://teamlabplanets.dmm.com/en",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://tokyo-joypolis.com/ticket/index.html",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.ashikaga.co.jp/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.bansuisou.org/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.bessho-spa.jp/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.city.asago.hyogo.jp/site/takeda/3095.html",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.city.gifu.lg.jp/kankoubunka/kankou/1013051/1005097/1005098.html",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.city.gifu.lg.jp/kankoubunka/kankou/1013051/1005097/1031926.html",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.ehime-art.jp/en/guide",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.enosui.com/basicinfo.php",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.fujisan-climb.jp/en/yamanashi-notice/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.fukuoka-art-museum.jp/guide/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.hieizan.or.jp/tickets/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.hiroshima-museum.jp/en/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.jakkoin.jp/haikan/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.kankou-gifu.jp/spot/detail_912.html",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.kenninji.jp/news/?p=2352",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.kenninji.jp/qanda/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.kobeherb.com/infomation/hours_fare/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.legoland.jp/en/tickets/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.nagashima-onsen.co.jp/nabana/info/fee.html",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.nagopine.com/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.nagoyajo.city.nagoya.jp/info/fee/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.nakijin.jp/pagtop/kakuka/somuka/3/3/5/560.html",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.omi8.com/spot/detail_1217.html",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.princehotels.co.jp/amuse/onioshidashi/history/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.roppongihills.com/tcv/jp/fee/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.ryusenjinoyu.com/spametsaotaka/info",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.shibuya-scramble-square.com/sky/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.shikisainooka.jp/about/guide/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.taromuseum.jp/hoursadmission.html",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.teamlab.art/e/borderless-azabudai/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.teamlab.art/e/botanicalgarden/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.tokyodisneyresort.jp/en/ticket/index.html",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.usj.co.jp/web/en/us/tickets",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.usuitouge.com/bunkamura/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.watetsu.com/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.wbstudiotour.jp/en/tickets/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.yanagawakk.co.jp/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://yokohama-landmark.jp/skygarden/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://yokohama-landmark.jp/skygarden/skygarden_news/detail.php?id=62613",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "validation": {
+        "automated": [
+          "npm run sync-destination-details",
+          "npm run audit:kai-306",
+          "npm run check:catalog-ci"
+        ],
+        "manual": [
+          "Compared stored admission against the operator fee pages listed in sources."
+        ]
+      },
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "1e943dabc31ebd9d63f5caa2d86925e998a985a6c4e489138c1c773e4f8d004e",
+      "afterCanonicalSha256": "113b68f30b5ff4837f2722e0ba52cf6acf3d4e6c4dbd14e359a65eea63cad6b7",
+      "records": [
+        {
+          "id": "ashikaga-flower-park-tochigi",
+          "changes": [
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 500
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 2300
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official operator states admission is decided daily and varies with flower bloom; the current page also distinguishes the free shopping area.",
+              "afterPresent": true,
+              "after": "Official Ashikaga Flower Park adult daytime admission ¥500 (December listing) to ¥2,300 (peak bloom). Evening illumination (¥1,500–¥1,800) is a separate product."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "disneyland",
+          "changes": [
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 8900
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 12400
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official operator uses date-specific park ticket products; current adult admission is not a stable single value in the page evidence.",
+              "afterPresent": true,
+              "after": "Official Tokyo Disney Resort dynamic 1-Day Passport adult (18+) range ¥8,900–¥12,400 by date tier; tickets sold online only."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "disneysea",
+          "changes": [
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 8900
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 12400
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official operator uses date-specific park ticket products; current adult admission is not a stable single value in the page evidence.",
+              "afterPresent": true,
+              "after": "Official Tokyo Disney Resort dynamic 1-Day Passport adult (18+) range ¥8,900–¥12,400 by date tier; tickets sold online only."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "enoshima-aquarium",
+          "changes": [
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 3320,
+              "afterPresent": true,
+              "after": 2800
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 3320,
+              "afterPresent": true,
+              "after": 2800
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official aquarium page: adult admission ¥3,320; fixed general-entry price.",
+              "afterPresent": true,
+              "after": "Official Enoshima Aquarium fee table: general adult admission ¥2,800 (tax included); fixed general entry."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-27",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "fukuoka-art-museum",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "variable_price",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "exhibition_dependent_pricing",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "open_ended",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind", "from"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "from"],
+              "beforePresent": true,
+              "before": 200,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 200
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 200
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official museum guide lists ¥200 collection/企画展 entry and separate exhibition conditions; no single annual exhibition envelope is promoted.",
+              "afterPresent": true,
+              "after": "Official Fukuoka Art Museum guide: adult collection exhibition admission ¥200; special exhibitions separately ticketed."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "gifu-castle-gifu",
+          "changes": [
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Current Gifu City visitor page, updated 2026-07-22, explicitly says Gifu Castle keep and museum are closed for renovation from 2026-05-19 through late October 2027 (予定). The prefectural tourism page still displays the pre-closure adult ¥200 figure but also says the facility is currently closed; that historical figure is not restored as a current product. No current ordinary adult admission can be charged during the closure, and reopening pricing is not published.",
+              "afterPresent": true,
+              "after": "Current Gifu City visitor page, updated 2026-07-22, explicitly says Gifu Castle keep and museum are closed for renovation from 2026-05-19 through late October 2027 (予定). The prefectural tourism page still displays the pre-closure adult ¥200 figure but also says the facility is currently closed; that historical figure is not restored as a current product. No current ordinary adult admission can be charged during the closure, and reopening pricing is not published. Hidden from recommendations (recommendationEligible: false) while closed."
+            },
+            {
+              "path": ["recommendationEligible"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": false,
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "prefecture",
+                "region",
+                "categories",
+                "heroImage",
+                "image",
+                "totalTripHours",
+                "walkingMin",
+                "indoorPercent",
+                "ratings",
+                "season",
+                "bestMonths",
+                "bestSeason",
+                "weatherDependence",
+                "tags",
+                "coordinates",
+                "comfort",
+                "transportOptions",
+                "highlights",
+                "description",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "imageMetadata",
+                "status",
+                "travelEstimate",
+                "collections",
+                "relationships",
+                "walkingIntensity",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "officialWebsite",
+                "businessHours",
+                "municipalityId",
+                "seasonMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "prefecture",
+                "region",
+                "categories",
+                "heroImage",
+                "image",
+                "totalTripHours",
+                "walkingMin",
+                "indoorPercent",
+                "ratings",
+                "season",
+                "bestMonths",
+                "bestSeason",
+                "weatherDependence",
+                "tags",
+                "coordinates",
+                "comfort",
+                "transportOptions",
+                "highlights",
+                "description",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "imageMetadata",
+                "status",
+                "travelEstimate",
+                "collections",
+                "relationships",
+                "walkingIntensity",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "officialWebsite",
+                "businessHours",
+                "municipalityId",
+                "seasonMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "recommendationEligible"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "harry-potter-studio",
+          "changes": [
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 6600
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 7300
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official operator publishes dated ticket products and seasonal/booking conditions; no single current scalar is promoted.",
+              "afterPresent": true,
+              "after": "Official Warner Bros. Studio Tour Tokyo standard adult (18+) admission ranges ¥6,600–¥7,300 by visit date."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "hiroshima-peace-memorial",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "no_single_admission_product",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 200
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 200
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "open_area",
+              "afterPresent": true,
+              "after": "general_entry"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The catalogue identity represents Hiroshima Peace Memorial Museum as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
+              "afterPresent": true,
+              "after": "Official Hiroshima Peace Memorial Museum visitor guide: adult individual admission ¥200. This record is the museum; the surrounding Peace Memorial Park is free and is a separate record (hiroshima-peace-memorial-park)."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "joypolis",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "variable_price",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "price_variable_by_product",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1700
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1700
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official operator publishes date-specific admission/pass products and revised prices; bundled attraction passports are not scalarized.",
+              "afterPresent": true,
+              "after": "Official Tokyo Joypolis ticket table: adult (18+) admission ¥1,700. The all-rides Passport (¥6,000 at the counter) is an optional upgrade and is not counted."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://tokyo-joypolis.com/"],
+              "afterPresent": true,
+              "after": ["https://tokyo-joypolis.com/ticket/index.html"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "kennin-ji",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "variable_price"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "no_single_admission_product",
+              "afterPresent": true,
+              "after": "price_variable_by_date"
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 800
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1000
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "open_area",
+              "afterPresent": true,
+              "after": "general_entry"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The catalogue identity is the open worship grounds of Kennin-ji; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
+              "afterPresent": true,
+              "after": "Official Kennin-ji notice (2026-09-14): adult admission ¥800 now, rising to ¥1,000 on 2027-01-01; students ¥500. No senior or group discount."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.kenninji.jp/"],
+              "afterPresent": true,
+              "after": [
+                "https://www.kenninji.jp/news/?p=2352",
+                "https://www.kenninji.jp/qanda/"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "mount-fuji",
+          "changes": [
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "no_single_admission_product",
+              "afterPresent": true,
+              "after": "free_area_with_optional_paid_components"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The catalogue identity represents Mount Fuji as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
+              "afterPresent": true,
+              "after": "The mountain and 5th-station areas have no entry fee. Climbing the Yoshida Trail in the official season (Jul 1 to Sep 10) requires a ¥4,000 hiking fee per person per visit; this seasonal climbing fee is not counted as general admission."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.fujisan-climb.jp/"],
+              "afterPresent": true,
+              "after": ["https://www.fujisan-climb.jp/en/yamanashi-notice/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "nagoya-castle-aichi",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "variable_price",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "price_variable_by_date",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 500,
+              "afterPresent": true,
+              "after": 1000
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Nagoya Castle fee page: 大人 ¥500 current; ¥1,000 effective 2026-10-01 (known effective-date change, city ordinance) → full normal adult range ¥500–¥1,000 by date. ¥450/¥400 are GROUP rates (30+/100+), NOT online/combo.",
+              "afterPresent": true,
+              "after": "Official Nagoya Castle fee page: adult admission ¥1,000 effective 2026-10-01 (covers castle grounds, Honmaru Palace, and Nishinomaru Okura Museum)."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "nunobiki-herb-gardens",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "variable_price"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "no_single_admission_product",
+              "afterPresent": true,
+              "after": "seasonal_pricing"
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "open_ended",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "from"]
+            },
+            {
+              "path": ["admission", "cost", "from"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 2000
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The current official operator hours-and-fares page and its official fee PDF publish only ropeway-ride plus herb-garden composite products (ordinary adult round trip ¥2,500; night ¥2,000; seasonal Christmas pricing) and explicitly state that the one-way access ticket does not admit visitors to the garden. No standalone garden-only admission is published. Because the composite includes access transport and there is no one coherent admission-only product, required ropeway transport and its package price are not promoted as canonical admission.",
+              "afterPresent": true,
+              "after": "Official Kobe Nunobiki Herb Gardens fare page (revised 2026-04-01): adult round trip ¥2,500 in the daytime and ¥2,000 after 17:00 (evening round trip only), both including ropeway and garden entry; one way ¥1,900. Christmas-season fares (2026-11-07 to 2026-12-28) are higher and no 2026 amount was found, so no upper bound is stored. This is the combined ticket for nunobiki-ropeway too."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": [
+                "https://www.kobeherb.com/infomation/hours_fare/",
+                "https://www.kobeherb.com/wordpress/wp-content/uploads/2026/07/bcb52248ee733baac71102f56c89c87e.pdf"
+              ],
+              "afterPresent": true,
+              "after": ["https://www.kobeherb.com/infomation/hours_fare/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-29",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "nunobiki-ropeway",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "unavailable"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "no_single_admission_product",
+              "afterPresent": true,
+              "after": "price_variable_by_product"
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "unavailable",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "reason"]
+            },
+            {
+              "path": ["admission", "cost", "reason"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "price_variable_by_product"
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "open_area",
+              "afterPresent": true,
+              "after": "general_entry"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The catalogue identity represents Nunobiki Ropeway as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
+              "afterPresent": true,
+              "after": "The Nunobiki ropeway round trip (adult ¥2,500, revised 2026-04-01) includes herb garden entry and is priced once, on nunobiki-herb-gardens. It is left unknown here so a trip with both records is not double counted and a ropeway-only trip is not shown as free."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.kobeherb.com/view/ropeway/"],
+              "afterPresent": true,
+              "after": ["https://www.kobeherb.com/infomation/hours_fare/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "roppongi-hills-tokyo-city-view",
+          "changes": [
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 2200
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 2400
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Tokyo City View fee/current-program pages show admission varies with the current observation-deck exhibition and ticket product; no scalar is invented.",
+              "afterPresent": true,
+              "after": "Official Tokyo City View (Roppongi Hills) adult baseline admission: ¥2,200 online / ¥2,400 counter (special exhibitions may vary)."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-29",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "ryoan-ji",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "no_single_admission_product",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 600
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 600
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "open_area",
+              "afterPresent": true,
+              "after": "general_entry"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The catalogue identity is the open worship grounds of Ryoan-ji; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
+              "afterPresent": true,
+              "after": "Official Ryoan-ji admission table: adult ¥600 (high school ¥500, elementary and junior high ¥300)."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.city.kyoto.lg.jp/"],
+              "afterPresent": true,
+              "after": ["http://www.ryoanji.jp/smph/eng/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "shibuya-sky-shibuya",
+          "changes": [
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 2700
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 3700
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Shibuya Sky ticketing is date/time-slot and product dependent; no single fixed adult price is defensible from the current booking system.",
+              "afterPresent": true,
+              "after": "Official Shibuya Sky adult (12+) pricing: online advance ¥2,700 (before 15:00) / ¥3,400 (from 15:00); same-day counter ¥3,000 / ¥3,700."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-29",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "shuri-castle-okinawa",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "variable_price",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "price_variable_by_date",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1000
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1000
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official park operator publishes changing paid-area access and a 2026-11 paid-zone opening; no stable single current envelope is promoted.",
+              "afterPresent": true,
+              "after": "Official Shurijo Castle Park fee page: adult paid-zone admission ¥1,000 effective with the Seiden reopening on 2026-11-23 (advance timed reservation required for Seiden interior)."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "takeda-castle-ruins-hyogo",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "no_single_admission_product",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 500
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 500
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "open_area",
+              "afterPresent": true,
+              "after": "general_entry"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The catalogue identity represents Takeda Castle Ruins as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
+              "afterPresent": true,
+              "after": "Official Asago city Takeda Castle Ruins page: adult (high school and over) ¥500; junior high school and under free. The separate ¥300 Tachikumo Gorge cooperation fee is not counted."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.city.asago.hyogo.jp/site/takeda-castle/"],
+              "afterPresent": true,
+              "after": ["https://www.city.asago.hyogo.jp/site/takeda/3095.html"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "taro-okamoto-museum-of-art",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "variable_price",
+              "afterPresent": true,
+              "after": "unavailable"
+            },
+            {
+              "path": ["admission", "provenance"],
+              "beforePresent": true,
+              "before": "verified_source",
+              "afterPresent": true,
+              "after": "none"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "exhibition_dependent_pricing",
+              "afterPresent": true,
+              "after": "temporarily_closed"
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "unavailable",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "reason"]
+            },
+            {
+              "path": ["admission", "cost", "reason"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "temporarily_closed"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official museum page says exhibition charges differ by exhibition and confirms the 2026 renovation period has free mini-exhibition space; no single scalar is promoted.",
+              "afterPresent": true,
+              "after": "Official Taro Okamoto Museum of Art (Kawasaki) notice: regular exhibition rooms closed for major facility renovations from 2026-03-30 through end of March 2029. An earlier review noted a free mini-exhibition space during the renovation; not re-checked. Hidden from recommendations until reopening (recommendationEligible: false); reopen date to be rechecked in early 2029."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            },
+            {
+              "path": ["recommendationEligible"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": false,
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "content",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "areaId",
+                "relationships",
+                "officialWebsite",
+                "officialWebsiteRequirement",
+                "categories",
+                "tags",
+                "heroImage",
+                "imageMetadata",
+                "coordinates",
+                "description",
+                "highlights",
+                "transportOptions",
+                "totalTripHours",
+                "recommendedVisitHours",
+                "walkingMin",
+                "walkingIntensity",
+                "indoorPercent",
+                "comfort",
+                "ratings",
+                "ratingsSchemaVersion",
+                "season",
+                "bestMonths",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "addedAt",
+                "editorial",
+                "ratingMetadata",
+                "businessHours",
+                "reservationJa",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "municipalityId",
+                "durationMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "aliases",
+                "content",
+                "prefecture",
+                "region",
+                "kind",
+                "role",
+                "placeType",
+                "areaId",
+                "relationships",
+                "officialWebsite",
+                "officialWebsiteRequirement",
+                "categories",
+                "tags",
+                "heroImage",
+                "imageMetadata",
+                "coordinates",
+                "description",
+                "highlights",
+                "transportOptions",
+                "totalTripHours",
+                "recommendedVisitHours",
+                "walkingMin",
+                "walkingIntensity",
+                "indoorPercent",
+                "comfort",
+                "ratings",
+                "ratingsSchemaVersion",
+                "season",
+                "bestMonths",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "status",
+                "travelEstimate",
+                "collections",
+                "addedAt",
+                "editorial",
+                "ratingMetadata",
+                "businessHours",
+                "reservationJa",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "municipalityId",
+                "durationMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId",
+                "recommendationEligible"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "teamlab-borderless-azabudai",
+          "changes": [
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 3400
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 5800
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official operator sells dated exhibition tickets and product options; no single scalar is promoted.",
+              "afterPresent": true,
+              "after": "Official teamLab Borderless (Azabudai Hills) dynamic adult (18+) admission ranges ¥3,400–¥5,800 by date/time slot (on-site adds ¥200 if available)."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "teamlab-planets",
+          "changes": [
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "open_ended",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind", "from"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "from"],
+              "beforePresent": true,
+              "before": 3600,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 3800
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 5800
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official teamLab Planets ticket store: adult (18+) from ¥3,600 with dynamic date/time pricing; no published upper bound (premium ¥12,000 package excluded).",
+              "afterPresent": true,
+              "after": "Official teamLab Planets TOKYO dynamic adult (18+) admission ranges ¥3,800–¥5,800 by date/time slot; advance online purchase required."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "universal-studios-japan",
+          "changes": [
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 8400
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 11900
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official operator publishes date/product ticket pricing; no single current scalar is promoted.",
+              "afterPresent": true,
+              "after": "Official Universal Studios Japan dynamic 1-Day Studio Pass adult (12+) range starting from ¥8,400 up to ¥11,900 across date tiers; Express Passes excluded."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "yokohama-landmark-tower-sky-garden",
+          "changes": [
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The current official Sky Garden notice states that the 69th-floor observation deck is temporarily closed because of the Landmark Tower large-scale repair work and that reopening is planned for 2028 or later, with details still undecided. The official facility and guide/PDF paths were checked, but no currently sellable ordinary adult admission product exists; pre-closure prices are historical and are not restored. Paid, free, and variable states are inappropriate while the canonical observation deck is closed and no reopening price is defined; N/A is inappropriate because this is a defined admission attraction, not an open area or hub.",
+              "afterPresent": true,
+              "after": "The current official Sky Garden notice states that the 69th-floor observation deck is temporarily closed because of the Landmark Tower large-scale repair work and that reopening is planned for 2028 or later, with details still undecided. The official facility and guide/PDF paths were checked, but no currently sellable ordinary adult admission product exists; pre-closure prices are historical and are not restored. Paid, free, and variable states are inappropriate while the canonical observation deck is closed and no reopening price is defined; N/A is inappropriate because this is a defined admission attraction, not an open area or hub. Hidden from recommendations (recommendationEligible: false) while closed."
+            },
+            {
+              "path": ["recommendationEligible"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": false,
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "prefecture",
+                "region",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId",
+                "categories",
+                "heroImage",
+                "image",
+                "totalTripHours",
+                "walkingMin",
+                "indoorPercent",
+                "ratings",
+                "season",
+                "bestMonths",
+                "bestSeason",
+                "weatherDependence",
+                "tags",
+                "coordinates",
+                "comfort",
+                "transportOptions",
+                "highlights",
+                "description",
+                "reservation",
+                "parking",
+                "schemaVersion",
+                "imageMetadata",
+                "status",
+                "travelEstimate",
+                "collections",
+                "relationships",
+                "walkingIntensity",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "officialWebsite",
+                "businessHours",
+                "editorial",
+                "nameJa",
+                "content",
+                "ratingMetadata",
+                "reservationJa",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "municipalityId",
+                "seasonMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "prefecture",
+                "region",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId",
+                "categories",
+                "heroImage",
+                "image",
+                "totalTripHours",
+                "walkingMin",
+                "indoorPercent",
+                "ratings",
+                "season",
+                "bestMonths",
+                "bestSeason",
+                "weatherDependence",
+                "tags",
+                "coordinates",
+                "comfort",
+                "transportOptions",
+                "highlights",
+                "description",
+                "reservation",
+                "parking",
+                "schemaVersion",
+                "imageMetadata",
+                "status",
+                "travelEstimate",
+                "collections",
+                "relationships",
+                "walkingIntensity",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "officialWebsite",
+                "businessHours",
+                "editorial",
+                "nameJa",
+                "content",
+                "ratingMetadata",
+                "reservationJa",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "municipalityId",
+                "seasonMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "recommendationEligible"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hiroshima-museum-art",
+          "changes": [
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "price_variable_by_product",
+              "afterPresent": true,
+              "after": "exhibition_dependent_pricing"
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1500
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 2200
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Hiroshima Museum of Art visitor information directs visitors to exhibition-specific admission pages; the collection and special exhibitions do not provide one universal adult admission, so no scalar is invented.",
+              "afterPresent": true,
+              "after": "Official Hiroshima Museum of Art visitor guide: adult admission varies by exhibition program (¥1,500–¥2,200; special exhibitions ¥2,200)."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-29",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "enryaku-ji-mount-hiei",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "no_single_admission_product",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1000
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1000
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "open_area",
+              "afterPresent": true,
+              "after": "general_entry"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The catalogue identity is the open worship grounds of Enryaku-ji Mount Hiei Monastery; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
+              "afterPresent": true,
+              "after": "Official Enryaku-ji ticket page: adult common ticket for Todo, Saito and Yokawa ¥1,000 (junior/senior high ¥600, elementary ¥300). The National Treasure Hall is a separate ¥500 ticket and is not counted."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.hieizan.or.jp/en/"],
+              "afterPresent": true,
+              "after": ["https://www.hieizan.or.jp/tickets/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "nago-pineapple-park",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "variable_price",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "price_variable_by_product",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1500
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1500
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official operator publishes admission and attraction/product options; current page evidence does not establish one stable general adult scalar.",
+              "afterPresent": true,
+              "after": "Official Nago Pineapple Park fee page: adult (16+) admission ¥1,500 (includes automated pineapple cart ride)."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "nakijin-castle-ruins-motobu",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "provenance"],
+              "beforePresent": true,
+              "before": "none",
+              "afterPresent": true,
+              "after": "verified_source"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "no_single_admission_product",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1000
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1000
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "open_area",
+              "afterPresent": true,
+              "after": "general_entry"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The catalogue identity is the open Nakijin Castle Ruins ruins/park landscape, not a single admission-controlled keep; separate museums, towers, events, or transport are excluded.",
+              "afterPresent": true,
+              "after": "Official Nakijin Castle Ruins visitor guide: adult individual admission ¥1,000; fixed paid UNESCO castle entry."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                "https://www.nakijin.jp/pagtop/kakuka/somuka/3/3/5/560.html"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "2026-12-13"
+            },
+            {
+              "path": ["admission", "reviewIntervalMonths"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 12
+            }
+          ]
+        },
+        {
+          "id": "kawachi-wisteria-garden",
+          "changes": [
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 600
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1600
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official operator states admission varies with bloom conditions; the ¥600 reservation token is not admission and is excluded.",
+              "afterPresent": true,
+              "after": "Official Kawachi Wisteria Garden adult admission: ¥1,600 in spring wisteria season (advance booking required in peak periods) and ¥600 in autumn foliage season."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "huis-ten-bosch",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "variable_price",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "price_variable_by_product",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 7600
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 7600
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official operator publishes multiple dated ticket/pass products and seasonal park conditions.",
+              "afterPresent": true,
+              "after": "Official Huis Ten Bosch ticket page: standard adult 1-Day Passport ¥7,600."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "bansuiso-matsuyama",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "variable_price",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "price_variable_by_product",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "open_ended",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind", "from"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "from"],
+              "beforePresent": true,
+              "before": 400,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 400
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 400
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official operator lists ordinary adult viewing at ¥400 and states exhibition/event viewing may use different admission charges; no upper bound is published.",
+              "afterPresent": true,
+              "after": "Official Bansuiso guide: ordinary adult viewing admission ¥400; special events separately ticketed."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "ehime-art-museum",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "variable_price",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "price_variable_by_product",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "open_ended",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind", "from"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "from"],
+              "beforePresent": true,
+              "before": 340,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 340
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 340
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official museum visitor guide separates collection admission from special/rental exhibitions whose entry conditions vary; no complete single current envelope is published.",
+              "afterPresent": true,
+              "after": "Official Ehime Prefectural Museum of Art guide: adult collection exhibition admission ¥340; special exhibitions separately ticketed."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "azuchi-castle",
+          "changes": [
+            {
+              "path": ["notes"],
+              "beforePresent": true,
+              "before": "Free to climb the stone approaches; the Azuchi Castle Archaeological Museum (¥460) is beside the site.",
+              "afterPresent": true,
+              "after": "Entry to the castle ruins requires admission (adult ¥700, ¥1,000 from 2027-01-01); the Azuchi Castle Archaeological Museum (¥460) is beside the site."
+            },
+            {
+              "path": ["content", "en", "notes"],
+              "beforePresent": true,
+              "before": "Free to climb the stone approaches; the Azuchi Castle Archaeological Museum (¥460) is beside the site.",
+              "afterPresent": true,
+              "after": "Entry to the castle ruins requires admission (adult ¥700, ¥1,000 from 2027-01-01); the Azuchi Castle Archaeological Museum (¥460) is beside the site."
+            },
+            {
+              "path": ["content", "ja", "notes"],
+              "beforePresent": true,
+              "before": "石段の登城は無料。安土城考古博物館（大人460円）が隣接します。",
+              "afterPresent": true,
+              "after": "城跡への入山には入山料が必要です（大人700円、2027年1月1日から1,000円）。安土城考古博物館（大人460円）が隣接します。"
+            },
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "variable_price"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "no_single_admission_product",
+              "afterPresent": true,
+              "after": "price_variable_by_date"
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 700
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1000
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "open_area",
+              "afterPresent": true,
+              "after": "general_entry"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The catalogue identity represents the open Azuchi Castle ruins/park/site, not one admission-controlled keep or museum; separate towers, museums, events, and transport are excluded.",
+              "afterPresent": true,
+              "after": "Official Omi-Hachiman city tourism page: adult ¥700 now (high school and under ¥200), rising to ¥1,000 (¥300) on 2027-01-01."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.azuchi-shiga.com/"],
+              "afterPresent": true,
+              "after": ["https://www.omi8.com/spot/detail_1217.html"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "shikisai-no-oka",
+          "changes": [
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 0
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 800
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official park guide publishes season/product-dependent entry prices, including ¥800 for July–September; the full annual adult envelope is not a stable scalar.",
+              "afterPresent": true,
+              "after": "Official Shikisai-no-Oka guide: adult (high-school+) admission is ¥800 during peak flower season (July–September) and free during the rest of the year."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "nabana-no-sato",
+          "changes": [
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "open_ended",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind", "from"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "from"],
+              "beforePresent": true,
+              "before": 2500,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 2500
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 3200
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Nagashima Resort/Nabana no Sato information describes seasonal admission as ¥2,500 or more including the seasonal illumination product; the open-ended lower bound is preserved rather than inventing an upper bound.",
+              "afterPresent": true,
+              "after": "Official Nabana no Sato seasonal illumination adult admission ranges ¥2,500–¥3,200 by date (includes ¥1,000 park voucher and Begonia Garden entry)."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-29",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "junglia-okinawa",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "variable_price",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "price_variable_by_product",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 8800
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 8800
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official operator publishes product-specific attraction/ticket options; no single canonical adult scalar is promoted.",
+              "afterPresent": true,
+              "after": "Official JUNGLIA OKINAWA ticket page: standard adult (12+) 1-Day Ticket ¥8,800 (Park & Spa bundle ¥11,550 excluded as optional)."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "jakko-in-ohara",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "no_single_admission_product",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 600
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 600
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "open_area",
+              "afterPresent": true,
+              "after": "general_entry"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The catalogue identity is the open worship grounds of Jakko-in Temple; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
+              "afterPresent": true,
+              "after": "Official Jakko-in table (haikan shino-kin): adult ¥600, high school ¥600, junior high ¥350, elementary ¥100."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "spa-metsa-ootaka-nagareyama",
+          "changes": [
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1100
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1480
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Spa Metsa Ootaka operator fee page publishes separate weekday/weekend and facility/product pricing with operating-condition changes; no scalar is invented.",
+              "afterPresent": true,
+              "after": "Official Spa Metsa Ootaka Ryusenji-no-Yu adult bathing fee: ¥1,100 weekdays; ¥1,280 (3-hour) or ¥1,480 (free-time) weekends/holidays."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-29",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "teamlab-botanical-garden-osaka",
+          "changes": [
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1800
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 2400
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official operator sells dated night-open-air museum tickets; no single scalar is promoted.",
+              "afterPresent": true,
+              "after": "Official teamLab Botanical Garden Osaka dynamic adult (16+) admission ranges ¥1,800–¥2,200 advance online (up to ¥2,400 at gate)."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "ghibli-park-nagakute",
+          "changes": [
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 3300
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 3800
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "main_site_only"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official operator publishes ticket options, facility combinations, and date/calendar-dependent products; no single scalar is promoted.",
+              "afterPresent": true,
+              "after": "Official Ghibli Park adult O-Sanpo Day Pass, Standard: ¥3,300 (weekday) to ¥3,800 (weekend/holiday). Standard covers only Grand Warehouse, Mononoke Village and Valley of Witches; Hill of Youth and Dondoko Forest need the Premium pass (¥7,300–¥7,800), which is not counted here."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "legoland-japan-nagoya",
+          "changes": [
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "price_variable_by_product",
+              "afterPresent": true,
+              "after": "price_variable_by_date"
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 4900
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 7100
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official operator publishes multiple dated pass and product options; no single canonical adult scalar is promoted.",
+              "afterPresent": true,
+              "after": "Official LEGOLAND Japan 1-Day Pass adult (19+) online date-tier range ¥4,900–¥7,100 (gate purchase adds ¥500)."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "yanagawa-canal-cruise",
+          "changes": [
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "price_variable_by_date",
+              "afterPresent": true,
+              "after": "price_variable_by_product"
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1000
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 2200
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official operator states fares change with season and crowd conditions and publishes separate regular/special fares.",
+              "afterPresent": true,
+              "after": "Official Yanagawa river cruise adult fares range ¥1,000 (short loop) to ¥2,000–¥2,200 (standard one-way course)."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "nijigen-no-mori-awaji",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "variable_price",
+              "afterPresent": true,
+              "after": "not_applicable"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "price_variable_by_product",
+              "afterPresent": true,
+              "after": "free_area_with_optional_paid_components"
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "variable",
+              "afterPresent": true,
+              "after": "not_applicable"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official operator publishes attraction- and event-specific dated tickets; no single park-wide admission scalar is promoted.",
+              "afterPresent": true,
+              "after": "Official Nijigen no Mori guide: entry to Hyogo Prefectural Awajishima Park grounds is free; individual anime/character attractions are separately ticketed."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "jigokudani-monkey-park",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "variable_price"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "source_missing",
+              "afterPresent": true,
+              "after": "price_variable_by_product"
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind", "reason"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "reason"],
+              "beforePresent": true,
+              "before": "source_missing",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 880
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1000
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The official destination source was reviewed for identity and visitor access, but no current ordinary individual admission value was promoted without a dedicated fee source.",
+              "afterPresent": true,
+              "after": "Official Jigokudani Monkey Park fee table (effective Dec 2026): adult (18+) web ticket ¥880 / gate ticket ¥1,000."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-31",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "hakuba-iwatake-mountain-resort",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "variable_price"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "source_missing",
+              "afterPresent": true,
+              "after": "seasonal_pricing"
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind", "reason"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "reason"],
+              "beforePresent": true,
+              "before": "source_missing",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 2400
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 3300
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The official destination source was reviewed for identity and visitor access, but no current ordinary individual admission value was promoted without a dedicated fee source.",
+              "afterPresent": true,
+              "after": "Official Hakuba Iwatake Mountain Resort: green-season adult gondola/resort tickets from ¥2,400, and winter individual adult sightseeing gondola round trip ¥3,300. Ski lift tickets are not counted."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://iwatake-mountain-resort.com/"],
+              "afterPresent": true,
+              "after": [
+                "https://iwatake-mountain-resort.com/",
+                "https://iwatake-mountain-resort.com/rates/"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-31",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "tsugaike-nature-park",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "variable_price"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "source_missing",
+              "afterPresent": true,
+              "after": "price_variable_by_product"
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind", "reason"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "reason"],
+              "beforePresent": true,
+              "before": "source_missing",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 320
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 4000
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The official destination source was reviewed for identity and visitor access, but no current ordinary individual admission value was promoted without a dedicated fee source.",
+              "afterPresent": true,
+              "after": "Official Tsugaike Nature Park guide: standalone park entry ¥320; standard green-season combined ticket with round-trip gondola, ropeway, and park entry ¥4,000."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-31",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "mt-tanigawa",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "variable_price",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "scope",
+                "cost",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "source_missing",
+              "afterPresent": true,
+              "after": "price_variable_by_product"
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 2800
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 3600
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
+              "afterPresent": true,
+              "after": "Official Tanigawadake Ropeway winter 2026-27 fare table (rates D to S): adult round trip ¥2,800–¥3,600. The optional upper sightseeing lift (ropeway plus lift up to ¥4,500) is not counted. Winter fares only; other seasons not checked."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-31",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "takaragawa-onsen",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "scope",
+                "cost",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "source_missing",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 2000
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 2000
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
+              "afterPresent": true,
+              "after": "Official Takaragawa Onsen Osenkaku day-use bathing guide: adult fee ¥2,000 (includes required bath attire for mixed-gender baths)."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-31",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "onioshidashi-park",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "scope",
+                "cost",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "source_missing",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 700
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 700
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
+              "afterPresent": true,
+              "after": "Official Onioshidashi Park fee page: adult (junior high+) admission ¥700."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-31",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "former-mikasa-hotel",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "scope",
+                "cost",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "source_missing",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1000
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1000
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+              "afterPresent": true,
+              "after": "Official Former Mikasa Hotel (Karuizawa) guide: general adult (high-school+) admission ¥1,000."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://karuizawa-kankokyokai.jp/spot/"],
+              "afterPresent": true,
+              "after": [
+                "https://kyu-mikasa-hotel.jp/",
+                "https://karuizawa-kankokyokai.jp/spot/"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-31",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "anrakuji-temple-ueda",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "scope",
+                "cost",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "source_missing",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 300
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 300
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+              "afterPresent": true,
+              "after": "Official Bessho Onsen / Anrakuji Temple visitor guide: adult admission ¥300 for the pagoda grounds."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-31",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "hokusai-museum-obuse",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "variable_price",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "scope",
+                "cost",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "source_missing",
+              "afterPresent": true,
+              "after": "exhibition_dependent_pricing"
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1200
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1800
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+              "afterPresent": true,
+              "after": "Official Hokusai Museum (Obuse) guide: adult standard exhibition admission ¥1,200 (up to ¥1,800 during major special exhibitions)."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-31",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "gansho-in-temple",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "scope",
+                "cost",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "source_missing",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 600
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 600
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+              "afterPresent": true,
+              "after": "Official Gansho-in Temple guide: general admission ¥600 for the main hall (ceiling painting); the garden is free."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.gansho-in.or.jp/"],
+              "afterPresent": true,
+              "after": ["https://ganshoin.com/"]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-31",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "usui-pass-railway-heritage-park",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "scope",
+                "cost",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "source_missing",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 900
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 900
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+              "afterPresent": true,
+              "after": "Official Usui Pass Railway Heritage Park fee page: adult (junior high+) admission ¥900."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-31",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "id": "watarase-keikoku-railway",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "scope",
+                "cost",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "source_missing",
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "unavailable",
+              "afterPresent": true,
+              "after": "bounded",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "min", "max"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1880
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": 1880
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+              "afterPresent": true,
+              "after": "Official Watarase Keikoku Railway fare table: adult 1-Day Free Ticket (Ichinichi Free Kippu) ¥1,880."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-31",
+              "afterPresent": true,
+              "after": "2026-12-13"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

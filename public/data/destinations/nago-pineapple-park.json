@@ -183,16 +183,17 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "variable_price",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "price_variable_by_product",
     "cost": {
-      "kind": "variable"
+      "kind": "bounded",
+      "min": 1500,
+      "max": 1500
     },
     "scope": "general_entry",
-    "basis": "Official operator publishes admission and attraction/product options; current page evidence does not establish one stable general adult scalar.",
+    "basis": "Official Nago Pineapple Park fee page: adult (16+) admission ¥1,500 (includes automated pineapple cart ride).",
     "sourceUrls": ["https://www.nagopine.com/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

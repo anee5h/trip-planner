@@ -170,17 +170,17 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "variable_price",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "price_variable_by_product",
     "cost": {
-      "kind": "open_ended",
-      "from": 400
+      "kind": "bounded",
+      "min": 400,
+      "max": 400
     },
     "scope": "general_entry",
-    "basis": "Official operator lists ordinary adult viewing at ¥400 and states exhibition/event viewing may use different admission charges; no upper bound is published.",
+    "basis": "Official Bansuiso guide: ordinary adult viewing admission ¥400; special events separately ticketed.",
     "sourceUrls": ["https://www.bansuisou.org/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

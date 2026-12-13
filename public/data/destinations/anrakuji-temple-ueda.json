@@ -55,16 +55,17 @@
     }
   },
   "admission": {
-    "state": "unavailable",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "source_missing",
-    "scope": "general_entry",
     "cost": {
-      "kind": "unavailable"
+      "kind": "bounded",
+      "min": 300,
+      "max": 300
     },
-    "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+    "scope": "general_entry",
+    "basis": "Official Bessho Onsen / Anrakuji Temple visitor guide: adult admission ¥300 for the pagoda grounds.",
     "sourceUrls": ["https://www.bessho-spa.jp/"],
-    "checkedAt": "2026-08-31",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "transportOptions": {},

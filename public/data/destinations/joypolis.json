@@ -170,16 +170,17 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "variable_price",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "price_variable_by_product",
     "cost": {
-      "kind": "variable"
+      "kind": "bounded",
+      "min": 1700,
+      "max": 1700
     },
     "scope": "general_entry",
-    "basis": "Official operator publishes date-specific admission/pass products and revised prices; bundled attraction passports are not scalarized.",
-    "sourceUrls": ["https://tokyo-joypolis.com/"],
-    "checkedAt": "2026-08-28",
+    "basis": "Official Tokyo Joypolis ticket table: adult (18+) admission ¥1,700. The all-rides Passport (¥6,000 at the counter) is an optional upgrade and is not counted.",
+    "sourceUrls": ["https://tokyo-joypolis.com/ticket/index.html"],
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

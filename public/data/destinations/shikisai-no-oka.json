@@ -144,12 +144,14 @@
     "provenance": "verified_source",
     "reasonCode": "seasonal_pricing",
     "cost": {
-      "kind": "variable"
+      "kind": "bounded",
+      "min": 0,
+      "max": 800
     },
     "scope": "general_entry",
-    "basis": "Official park guide publishes season/product-dependent entry prices, including ¥800 for July–September; the full annual adult envelope is not a stable scalar.",
+    "basis": "Official Shikisai-no-Oka guide: adult (high-school+) admission is ¥800 during peak flower season (July–September) and free during the rest of the year.",
     "sourceUrls": ["https://www.shikisainooka.jp/about/guide/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

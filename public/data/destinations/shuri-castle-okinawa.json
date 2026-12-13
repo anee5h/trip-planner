@@ -193,16 +193,17 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "variable_price",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "price_variable_by_date",
     "cost": {
-      "kind": "variable"
+      "kind": "bounded",
+      "min": 1000,
+      "max": 1000
     },
     "scope": "general_entry",
-    "basis": "Official park operator publishes changing paid-area access and a 2026-11 paid-zone opening; no stable single current envelope is promoted.",
+    "basis": "Official Shurijo Castle Park fee page: adult paid-zone admission ¥1,000 effective with the Seiden reopening on 2026-11-23 (advance timed reservation required for Seiden interior).",
     "sourceUrls": ["https://oki-park.jp/shurijo/en/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

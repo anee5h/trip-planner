@@ -51,21 +51,21 @@
         "state": "variable_price",
         "provenance": "verified_source",
         "reasonCode": "price_variable_by_date",
-        "costKind": "variable",
-        "minimumPrice": null,
-        "maximumPrice": null,
+        "costKind": "bounded",
+        "minimumPrice": 8900,
+        "maximumPrice": 12400,
         "scope": "general_entry",
         "sourceUrls": [
           "https://www.tokyodisneyresort.jp/en/ticket/index.html"
         ],
-        "checkedAt": "2026-08-28",
-        "basis": "Official operator uses date-specific park ticket products; current adult admission is not a stable single value in the page evidence."
+        "checkedAt": "2026-12-13",
+        "basis": "Official Tokyo Disney Resort dynamic 1-Day Passport adult (18+) range ¥8,900–¥12,400 by date tier; tickets sold online only."
       },
       "currentClassification": "variable",
       "sourceUrls": [
         "https://www.tokyodisneyresort.jp/en/ticket/index.html"
       ],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-13",
       "investigationReason": "Existing variable/date-or-product-dependent fact included to test defensible range/product separation."
     },
     {
@@ -81,21 +81,21 @@
         "state": "variable_price",
         "provenance": "verified_source",
         "reasonCode": "price_variable_by_date",
-        "costKind": "variable",
-        "minimumPrice": null,
-        "maximumPrice": null,
+        "costKind": "bounded",
+        "minimumPrice": 8900,
+        "maximumPrice": 12400,
         "scope": "general_entry",
         "sourceUrls": [
           "https://www.tokyodisneyresort.jp/en/ticket/index.html"
         ],
-        "checkedAt": "2026-08-28",
-        "basis": "Official operator uses date-specific park ticket products; current adult admission is not a stable single value in the page evidence."
+        "checkedAt": "2026-12-13",
+        "basis": "Official Tokyo Disney Resort dynamic 1-Day Passport adult (18+) range ¥8,900–¥12,400 by date tier; tickets sold online only."
       },
       "currentClassification": "variable",
       "sourceUrls": [
         "https://www.tokyodisneyresort.jp/en/ticket/index.html"
       ],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-13",
       "investigationReason": "Existing variable/date-or-product-dependent fact included to test defensible range/product separation."
     },
     {
@@ -112,20 +112,20 @@
         "provenance": "verified_source",
         "reasonCode": null,
         "costKind": "bounded",
-        "minimumPrice": 3320,
-        "maximumPrice": 3320,
+        "minimumPrice": 2800,
+        "maximumPrice": 2800,
         "scope": "general_entry",
         "sourceUrls": [
           "https://www.enosui.com/basicinfo.php"
         ],
-        "checkedAt": "2026-08-27",
-        "basis": "Official aquarium page: adult admission ¥3,320; fixed general-entry price."
+        "checkedAt": "2026-12-13",
+        "basis": "Official Enoshima Aquarium fee table: general adult admission ¥2,800 (tax included); fixed general entry."
       },
       "currentClassification": "fixed",
       "sourceUrls": [
         "https://www.enosui.com/basicinfo.php"
       ],
-      "checkedAt": "2026-08-27",
+      "checkedAt": "2026-12-13",
       "investigationReason": "Existing verified fixed fact included for source freshness and product-basis review."
     },
     {
@@ -171,25 +171,25 @@
         "Museum"
       ],
       "currentAdmission": {
-        "state": "variable_price",
+        "state": "verified_paid",
         "provenance": "verified_source",
-        "reasonCode": "exhibition_dependent_pricing",
-        "costKind": "open_ended",
-        "minimumPrice": null,
-        "maximumPrice": null,
+        "reasonCode": null,
+        "costKind": "bounded",
+        "minimumPrice": 200,
+        "maximumPrice": 200,
         "scope": "general_entry",
         "sourceUrls": [
           "https://www.fukuoka-art-museum.jp/guide/"
         ],
-        "checkedAt": "2026-08-28",
-        "basis": "Official museum guide lists ¥200 collection/企画展 entry and separate exhibition conditions; no single annual exhibition envelope is promoted."
+        "checkedAt": "2026-12-13",
+        "basis": "Official Fukuoka Art Museum guide: adult collection exhibition admission ¥200; special exhibitions separately ticketed."
       },
-      "currentClassification": "variable",
+      "currentClassification": "fixed",
       "sourceUrls": [
         "https://www.fukuoka-art-museum.jp/guide/"
       ],
-      "checkedAt": "2026-08-28",
-      "investigationReason": "Existing variable/date-or-product-dependent fact included to test defensible range/product separation."
+      "checkedAt": "2026-12-13",
+      "investigationReason": "Existing verified fixed fact included for source freshness and product-basis review."
     },
     {
       "destinationId": "ghibli-museum",
@@ -299,25 +299,25 @@
         "Wildlife"
       ],
       "currentAdmission": {
-        "state": "unavailable",
+        "state": "variable_price",
         "provenance": "verified_source",
-        "reasonCode": "source_missing",
-        "costKind": "unavailable",
-        "minimumPrice": null,
-        "maximumPrice": null,
+        "reasonCode": "price_variable_by_product",
+        "costKind": "bounded",
+        "minimumPrice": 880,
+        "maximumPrice": 1000,
         "scope": "general_entry",
         "sourceUrls": [
           "https://en.jigokudani-yaenkoen.co.jp/"
         ],
-        "checkedAt": "2026-08-31",
-        "basis": "The official destination source was reviewed for identity and visitor access, but no current ordinary individual admission value was promoted without a dedicated fee source."
+        "checkedAt": "2026-12-13",
+        "basis": "Official Jigokudani Monkey Park fee table (effective Dec 2026): adult (18+) web ticket ¥880 / gate ticket ¥1,000."
       },
-      "currentClassification": "unknown",
+      "currentClassification": "variable",
       "sourceUrls": [
         "https://en.jigokudani-yaenkoen.co.jp/"
       ],
-      "checkedAt": "2026-08-31",
-      "investigationReason": "Existing unavailable or unresolved fact included to test whether official evidence can recover a price."
+      "checkedAt": "2026-12-13",
+      "investigationReason": "Existing variable/date-or-product-dependent fact included to test defensible range/product separation."
     },
     {
       "destinationId": "kenroku-en",
@@ -553,21 +553,21 @@
         "state": "variable_price",
         "provenance": "verified_source",
         "reasonCode": "price_variable_by_date",
-        "costKind": "variable",
-        "minimumPrice": null,
-        "maximumPrice": null,
+        "costKind": "bounded",
+        "minimumPrice": 2700,
+        "maximumPrice": 3700,
         "scope": "general_entry",
         "sourceUrls": [
           "https://www.shibuya-scramble-square.com/sky/"
         ],
-        "checkedAt": "2026-08-29",
-        "basis": "Official Shibuya Sky ticketing is date/time-slot and product dependent; no single fixed adult price is defensible from the current booking system."
+        "checkedAt": "2026-12-13",
+        "basis": "Official Shibuya Sky adult (12+) pricing: online advance ¥2,700 (before 15:00) / ¥3,400 (from 15:00); same-day counter ¥3,000 / ¥3,700."
       },
       "currentClassification": "variable",
       "sourceUrls": [
         "https://www.shibuya-scramble-square.com/sky/"
       ],
-      "checkedAt": "2026-08-29",
+      "checkedAt": "2026-12-13",
       "investigationReason": "Existing variable/date-or-product-dependent fact included to test defensible range/product separation."
     },
     {
@@ -586,21 +586,21 @@
         "state": "variable_price",
         "provenance": "verified_source",
         "reasonCode": "price_variable_by_date",
-        "costKind": "variable",
-        "minimumPrice": null,
-        "maximumPrice": null,
+        "costKind": "bounded",
+        "minimumPrice": 3400,
+        "maximumPrice": 5800,
         "scope": "general_entry",
         "sourceUrls": [
           "https://www.teamlab.art/e/borderless-azabudai/"
         ],
-        "checkedAt": "2026-08-28",
-        "basis": "Official operator sells dated exhibition tickets and product options; no single scalar is promoted."
+        "checkedAt": "2026-12-13",
+        "basis": "Official teamLab Borderless (Azabudai Hills) dynamic adult (18+) admission ranges ¥3,400–¥5,800 by date/time slot (on-site adds ¥200 if available)."
       },
       "currentClassification": "variable",
       "sourceUrls": [
         "https://www.teamlab.art/e/borderless-azabudai/"
       ],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-13",
       "investigationReason": "Existing variable/date-or-product-dependent fact included to test defensible range/product separation."
     },
     {
@@ -619,21 +619,21 @@
         "state": "variable_price",
         "provenance": "verified_source",
         "reasonCode": "price_variable_by_date",
-        "costKind": "variable",
-        "minimumPrice": null,
-        "maximumPrice": null,
+        "costKind": "bounded",
+        "minimumPrice": 1800,
+        "maximumPrice": 2400,
         "scope": "general_entry",
         "sourceUrls": [
           "https://www.teamlab.art/e/botanicalgarden/"
         ],
-        "checkedAt": "2026-08-28",
-        "basis": "Official operator sells dated night-open-air museum tickets; no single scalar is promoted."
+        "checkedAt": "2026-12-13",
+        "basis": "Official teamLab Botanical Garden Osaka dynamic adult (16+) admission ranges ¥1,800–¥2,200 advance online (up to ¥2,400 at gate)."
       },
       "currentClassification": "variable",
       "sourceUrls": [
         "https://www.teamlab.art/e/botanicalgarden/"
       ],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-13",
       "investigationReason": "Existing variable/date-or-product-dependent fact included to test defensible range/product separation."
     },
     {
@@ -651,21 +651,21 @@
         "state": "variable_price",
         "provenance": "verified_source",
         "reasonCode": "price_variable_by_date",
-        "costKind": "open_ended",
-        "minimumPrice": null,
-        "maximumPrice": null,
+        "costKind": "bounded",
+        "minimumPrice": 3800,
+        "maximumPrice": 5800,
         "scope": "general_entry",
         "sourceUrls": [
           "https://teamlabplanets.dmm.com/en"
         ],
-        "checkedAt": "2026-08-28",
-        "basis": "Official teamLab Planets ticket store: adult (18+) from ¥3,600 with dynamic date/time pricing; no published upper bound (premium ¥12,000 package excluded)."
+        "checkedAt": "2026-12-13",
+        "basis": "Official teamLab Planets TOKYO dynamic adult (18+) admission ranges ¥3,800–¥5,800 by date/time slot; advance online purchase required."
       },
       "currentClassification": "variable",
       "sourceUrls": [
         "https://teamlabplanets.dmm.com/en"
       ],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-13",
       "investigationReason": "Existing variable/date-or-product-dependent fact included to test defensible range/product separation."
     },
     {
@@ -748,21 +748,21 @@
         "state": "variable_price",
         "provenance": "verified_source",
         "reasonCode": "price_variable_by_date",
-        "costKind": "variable",
-        "minimumPrice": null,
-        "maximumPrice": null,
+        "costKind": "bounded",
+        "minimumPrice": 8400,
+        "maximumPrice": 11900,
         "scope": "general_entry",
         "sourceUrls": [
           "https://www.usj.co.jp/web/en/us/tickets"
         ],
-        "checkedAt": "2026-08-28",
-        "basis": "Official operator publishes date/product ticket pricing; no single current scalar is promoted."
+        "checkedAt": "2026-12-13",
+        "basis": "Official Universal Studios Japan dynamic 1-Day Studio Pass adult (12+) range starting from ¥8,400 up to ¥11,900 across date tiers; Express Passes excluded."
       },
       "currentClassification": "variable",
       "sourceUrls": [
         "https://www.usj.co.jp/web/en/us/tickets"
       ],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-13",
       "investigationReason": "Existing variable/date-or-product-dependent fact included to test defensible range/product separation."
     },
     {

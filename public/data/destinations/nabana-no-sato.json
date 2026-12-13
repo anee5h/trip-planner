@@ -148,13 +148,14 @@
     "provenance": "verified_source",
     "reasonCode": "seasonal_pricing",
     "cost": {
-      "kind": "open_ended",
-      "from": 2500
+      "kind": "bounded",
+      "min": 2500,
+      "max": 3200
     },
     "scope": "general_entry",
-    "basis": "Official Nagashima Resort/Nabana no Sato information describes seasonal admission as ¥2,500 or more including the seasonal illumination product; the open-ended lower bound is preserved rather than inventing an upper bound.",
+    "basis": "Official Nabana no Sato seasonal illumination adult admission ranges ¥2,500–¥3,200 by date (includes ¥1,000 park voucher and Begonia Garden entry).",
     "sourceUrls": ["https://www.nagashima-onsen.co.jp/nabana/info/fee.html"],
-    "checkedAt": "2026-08-29",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

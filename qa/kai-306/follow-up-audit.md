@@ -596,3 +596,289 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### ghibli-museum
 
 - Changed paths: `description`, `reservation`, `editorial.sources`, `editorial.fieldSources.description`, `editorial.fieldSources.reservation`, `editorial.changes`, `content.en.description`, `content.en.reservation`, `content.ja.description`, `content.ja.reservation`, `reservationJa`.
+
+## 14. Ticket admission price audit: correct wrong prices and add bounded ranges for ticketed places
+
+- Date: 2026-12-13.
+- Reason: Correct wrong or outdated admission (Enoshima Aquarium, Hiroshima Peace Memorial Museum, Nakijin Castle, Nagoya Castle, Shuri Castle), add bounded yen ranges to variable-price attractions where the operator publishes a general-entry range, and replace source_missing admission on the Nagano/Gunma batch where a page states the price. Records without a page-level source were left as before. Taro Okamoto Museum, Gifu Castle and Yokohama Landmark Sky Garden are hidden from recommendations (recommendationEligible: false) while closed. Nine places previously marked not_applicable are priced or annotated from official operator pages (Ryoan-ji, Kennin-ji, Jakko-in, Enryaku-ji, Azuchi Castle, Takeda Castle Ruins, Nunobiki Herb Gardens and Ropeway, Mount Fuji).
+- Related PR: [Ticket admission prices](https://github.com/anee5h/trip-planner/pull/694) (Open for review).
+- Canonical SHA-256: `1e943dabc31e` → `113b68f30b5f`.
+- Revert: no.
+
+- Source (2026-12-13): [https://en.jigokudani-yaenkoen.co.jp/](https://en.jigokudani-yaenkoen.co.jp/).
+- Source (2026-12-13): [https://english.huistenbosch.co.jp/ticket/](https://english.huistenbosch.co.jp/ticket/).
+- Source (2026-12-13): [https://ganshoin.com/](https://ganshoin.com/).
+- Source (2026-12-13): [https://ghibli-park.jp/en/](https://ghibli-park.jp/en/).
+- Source (2026-12-13): [https://hokusai-kan.com/](https://hokusai-kan.com/).
+- Source (2026-12-13): [https://iwatake-mountain-resort.com/](https://iwatake-mountain-resort.com/).
+- Source (2026-12-13): [https://iwatake-mountain-resort.com/rates/](https://iwatake-mountain-resort.com/rates/).
+- Source (2026-12-13): [https://junglia.jp/en/ticket](https://junglia.jp/en/ticket).
+- Source (2026-12-13): [https://karuizawa-kankokyokai.jp/spot/](https://karuizawa-kankokyokai.jp/spot/).
+- Source (2026-12-13): [https://kawachi-fujien.com/](https://kawachi-fujien.com/).
+- Source (2026-12-13): [https://kyu-mikasa-hotel.jp/](https://kyu-mikasa-hotel.jp/).
+- Source (2026-12-13): [https://nijigennomori.com/en/](https://nijigennomori.com/en/).
+- Source (2026-12-13): [https://oki-park.jp/shurijo/en/](https://oki-park.jp/shurijo/en/).
+- Source (2026-12-13): [https://pcf.city.hiroshima.jp/](https://pcf.city.hiroshima.jp/).
+- Source (2026-12-13): [https://sizenen.otarimura.com/](https://sizenen.otarimura.com/).
+- Source (2026-12-13): [https://tanigawadake-joch.com/en/](https://tanigawadake-joch.com/en/).
+- Source (2026-12-13): [https://teamlabplanets.dmm.com/en](https://teamlabplanets.dmm.com/en).
+- Source (2026-12-13): [https://tokyo-joypolis.com/ticket/index.html](https://tokyo-joypolis.com/ticket/index.html).
+- Source (2026-12-13): [https://www.ashikaga.co.jp/](https://www.ashikaga.co.jp/).
+- Source (2026-12-13): [https://www.bansuisou.org/](https://www.bansuisou.org/).
+- Source (2026-12-13): [https://www.bessho-spa.jp/](https://www.bessho-spa.jp/).
+- Source (2026-12-13): [https://www.city.asago.hyogo.jp/site/takeda/3095.html](https://www.city.asago.hyogo.jp/site/takeda/3095.html).
+- Source (2026-12-13): [https://www.city.gifu.lg.jp/kankoubunka/kankou/1013051/1005097/1005098.html](https://www.city.gifu.lg.jp/kankoubunka/kankou/1013051/1005097/1005098.html).
+- Source (2026-12-13): [https://www.city.gifu.lg.jp/kankoubunka/kankou/1013051/1005097/1031926.html](https://www.city.gifu.lg.jp/kankoubunka/kankou/1013051/1005097/1031926.html).
+- Source (2026-12-13): [https://www.ehime-art.jp/en/guide](https://www.ehime-art.jp/en/guide).
+- Source (2026-12-13): [https://www.enosui.com/basicinfo.php](https://www.enosui.com/basicinfo.php).
+- Source (2026-12-13): [https://www.fujisan-climb.jp/en/yamanashi-notice/](https://www.fujisan-climb.jp/en/yamanashi-notice/).
+- Source (2026-12-13): [https://www.fukuoka-art-museum.jp/guide/](https://www.fukuoka-art-museum.jp/guide/).
+- Source (2026-12-13): [https://www.hieizan.or.jp/tickets/](https://www.hieizan.or.jp/tickets/).
+- Source (2026-12-13): [https://www.hiroshima-museum.jp/en/](https://www.hiroshima-museum.jp/en/).
+- Source (2026-12-13): [https://www.jakkoin.jp/haikan/](https://www.jakkoin.jp/haikan/).
+- Source (2026-12-13): [https://www.kankou-gifu.jp/spot/detail_912.html](https://www.kankou-gifu.jp/spot/detail_912.html).
+- Source (2026-12-13): [https://www.kenninji.jp/news/?p=2352](https://www.kenninji.jp/news/?p=2352).
+- Source (2026-12-13): [https://www.kenninji.jp/qanda/](https://www.kenninji.jp/qanda/).
+- Source (2026-12-13): [https://www.kobeherb.com/infomation/hours_fare/](https://www.kobeherb.com/infomation/hours_fare/).
+- Source (2026-12-13): [https://www.legoland.jp/en/tickets/](https://www.legoland.jp/en/tickets/).
+- Source (2026-12-13): [https://www.nagashima-onsen.co.jp/nabana/info/fee.html](https://www.nagashima-onsen.co.jp/nabana/info/fee.html).
+- Source (2026-12-13): [https://www.nagopine.com/](https://www.nagopine.com/).
+- Source (2026-12-13): [https://www.nagoyajo.city.nagoya.jp/info/fee/](https://www.nagoyajo.city.nagoya.jp/info/fee/).
+- Source (2026-12-13): [https://www.nakijin.jp/pagtop/kakuka/somuka/3/3/5/560.html](https://www.nakijin.jp/pagtop/kakuka/somuka/3/3/5/560.html).
+- Source (2026-12-13): [https://www.omi8.com/spot/detail_1217.html](https://www.omi8.com/spot/detail_1217.html).
+- Source (2026-12-13): [https://www.princehotels.co.jp/amuse/onioshidashi/history/](https://www.princehotels.co.jp/amuse/onioshidashi/history/).
+- Source (2026-12-13): [https://www.roppongihills.com/tcv/jp/fee/](https://www.roppongihills.com/tcv/jp/fee/).
+- Source (2026-12-13): [https://www.ryusenjinoyu.com/spametsaotaka/info](https://www.ryusenjinoyu.com/spametsaotaka/info).
+- Source (2026-12-13): [https://www.shibuya-scramble-square.com/sky/](https://www.shibuya-scramble-square.com/sky/).
+- Source (2026-12-13): [https://www.shikisainooka.jp/about/guide/](https://www.shikisainooka.jp/about/guide/).
+- Source (2026-12-13): [https://www.taromuseum.jp/hoursadmission.html](https://www.taromuseum.jp/hoursadmission.html).
+- Source (2026-12-13): [https://www.teamlab.art/e/borderless-azabudai/](https://www.teamlab.art/e/borderless-azabudai/).
+- Source (2026-12-13): [https://www.teamlab.art/e/botanicalgarden/](https://www.teamlab.art/e/botanicalgarden/).
+- Source (2026-12-13): [https://www.tokyodisneyresort.jp/en/ticket/index.html](https://www.tokyodisneyresort.jp/en/ticket/index.html).
+- Source (2026-12-13): [https://www.usj.co.jp/web/en/us/tickets](https://www.usj.co.jp/web/en/us/tickets).
+- Source (2026-12-13): [https://www.usuitouge.com/bunkamura/](https://www.usuitouge.com/bunkamura/).
+- Source (2026-12-13): [https://www.watetsu.com/](https://www.watetsu.com/).
+- Source (2026-12-13): [https://www.wbstudiotour.jp/en/tickets/](https://www.wbstudiotour.jp/en/tickets/).
+- Source (2026-12-13): [https://www.yanagawakk.co.jp/](https://www.yanagawakk.co.jp/).
+- Source (2026-12-13): [https://yokohama-landmark.jp/skygarden/](https://yokohama-landmark.jp/skygarden/).
+- Source (2026-12-13): [https://yokohama-landmark.jp/skygarden/skygarden_news/detail.php?id=62613](https://yokohama-landmark.jp/skygarden/skygarden_news/detail.php?id=62613).
+
+### ashikaga-flower-park-tochigi
+
+- Changed paths: `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### disneyland
+
+- Changed paths: `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### disneysea
+
+- Changed paths: `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### enoshima-aquarium
+
+- Changed paths: `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### fukuoka-art-museum
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.from`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### gifu-castle-gifu
+
+- Changed paths: `admission.basis`, `recommendationEligible`.
+
+### harry-potter-studio
+
+- Changed paths: `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### hiroshima-peace-memorial
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.checkedAt`.
+
+### joypolis
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### kennin-ji
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### mount-fuji
+
+- Changed paths: `admission.reasonCode`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### nagoya-castle-aichi
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.min`, `admission.basis`, `admission.checkedAt`.
+
+### nunobiki-herb-gardens
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.from`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### nunobiki-ropeway
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### roppongi-hills-tokyo-city-view
+
+- Changed paths: `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### ryoan-ji
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### shibuya-sky-shibuya
+
+- Changed paths: `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### shuri-castle-okinawa
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### takeda-castle-ruins-hyogo
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### taro-okamoto-museum-of-art
+
+- Changed paths: `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`, `recommendationEligible`.
+
+### teamlab-borderless-azabudai
+
+- Changed paths: `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### teamlab-planets
+
+- Changed paths: `admission.cost.kind`, `admission.cost.from`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### universal-studios-japan
+
+- Changed paths: `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### yokohama-landmark-tower-sky-garden
+
+- Changed paths: `admission.basis`, `recommendationEligible`.
+
+### hiroshima-museum-art
+
+- Changed paths: `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### enryaku-ji-mount-hiei
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### nago-pineapple-park
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### nakijin-castle-ruins-motobu
+
+- Changed paths: `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`, `admission.reviewIntervalMonths`.
+
+### kawachi-wisteria-garden
+
+- Changed paths: `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### huis-ten-bosch
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### bansuiso-matsuyama
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.from`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### ehime-art-museum
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.from`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### azuchi-castle
+
+- Changed paths: `notes`, `content.en.notes`, `content.ja.notes`, `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### shikisai-no-oka
+
+- Changed paths: `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### nabana-no-sato
+
+- Changed paths: `admission.cost.kind`, `admission.cost.from`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### junglia-okinawa
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### jakko-in-ohara
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.checkedAt`.
+
+### spa-metsa-ootaka-nagareyama
+
+- Changed paths: `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### teamlab-botanical-garden-osaka
+
+- Changed paths: `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### ghibli-park-nagakute
+
+- Changed paths: `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.checkedAt`.
+
+### legoland-japan-nagoya
+
+- Changed paths: `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### yanagawa-canal-cruise
+
+- Changed paths: `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### nijigen-no-mori-awaji
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.basis`, `admission.checkedAt`.
+
+### jigokudani-monkey-park
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### hakuba-iwatake-mountain-resort
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### tsugaike-nature-park
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### mt-tanigawa
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### takaragawa-onsen
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### onioshidashi-park
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### former-mikasa-hotel
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### anrakuji-temple-ueda
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### hokusai-museum-obuse
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### gansho-in-temple
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### usui-pass-railway-heritage-park
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### watarase-keikoku-railway
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.

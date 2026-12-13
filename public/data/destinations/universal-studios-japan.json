@@ -275,12 +275,14 @@
     "provenance": "verified_source",
     "reasonCode": "price_variable_by_date",
     "cost": {
-      "kind": "variable"
+      "kind": "bounded",
+      "min": 8400,
+      "max": 11900
     },
     "scope": "general_entry",
-    "basis": "Official operator publishes date/product ticket pricing; no single current scalar is promoted.",
+    "basis": "Official Universal Studios Japan dynamic 1-Day Studio Pass adult (12+) range starting from ¥8,400 up to ¥11,900 across date tiers; Express Passes excluded.",
     "sourceUrls": ["https://www.usj.co.jp/web/en/us/tickets"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
