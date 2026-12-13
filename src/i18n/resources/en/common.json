@@ -140,7 +140,7 @@
     "postHogInformation": "When PostHog is enabled and you accept analytics, Meguruto sends selected events such as searches, destination views, and signups to PostHog’s EU service. Signed-in events use your Meguruto account ID. Meguruto does not send email addresses or the text you enter in trip plans to PostHog. When you delete your account, Meguruto requests deletion of events linked to that ID.",
     "choiceTitle": "Your analytics choice",
     "choiceInformation": "The site stores your accept or decline choice in this browser so it can remember your preference. If you have not made a choice, or decline, GA4 does not load. GA4 data retention is controlled by the Google Analytics property and is not configured in this client code.",
-    "withdrawInformation": "You can turn Usage analytics off at any time under Settings → Data & export. This stops future capture. Data already received by Google or PostHog is handled under their retention settings.",
+    "withdrawInformation": "You can turn Usage analytics off at any time under Settings → Privacy. This stops future capture. Data already received by Google or PostHog is handled under their retention settings.",
     "googlePrivacyLink": "Google Privacy Policy",
     "performanceTitle": "Site performance monitoring",
     "performanceInformation": "Cloudflare Web Analytics measures page performance separately from Google Analytics. Its performance beacon can load before you make a GA4 choice and uses browser timing information without cookies or browser storage.",
@@ -164,7 +164,7 @@
     "essential": "Essential storage supports features such as account sign-in. We also use browser storage to save preferences such as your theme and your analytics choice. When you open a shortlist poll, we set a seven-day cookie so you can change your vote from the same browser.",
     "analytics": "Google Analytics 4 loads only if you accept analytics. It may set cookies to measure page views, navigation, and where visits come from. When enabled, PostHog uses a random identifier in this tab’s session storage to link product events.",
     "controlsTitle": "Manage your cookie preferences",
-    "controls": "You can withdraw consent at any time under Settings → Data & export. Turning analytics off stops future GA4 events from Meguruto.",
+    "controls": "You can withdraw consent at any time under Settings → Privacy. Turning analytics off stops future GA4 events from Meguruto.",
     "settingsLink": "Open analytics settings",
     "browserControls": "Use your browser settings to delete cookies already set or block future cookies. Blocking essential storage can affect features such as sign-in.",
     "contact": "For cookie questions, contact info@meguruto.app."
@@ -1147,7 +1147,8 @@
     "itineraryOrder": "Itinerary order",
     "settingsTitle": "Settings & preferences",
     "settingsSubtitle": "Application configuration",
-    "settingsDescription": "Customize your base location, travel preferences, transit defaults, and accessibility.",
+    "settingsDescription": "Manage your account, travel preferences, appearance, privacy, and data export.",
+    "settingsDescriptionGuest": "Manage appearance, privacy, and local data export on this device.",
     "general": "General & base location",
     "travelPreferences": "Travel preferences",
     "appearance": "Appearance",
@@ -1242,6 +1243,7 @@
   "settings": {
     "sectionsLabel": "Settings sections",
     "summaryData": "Export or delete your data",
+    "summaryDataGuest": "Export local travel data",
     "summaryPrivacy": "Analytics choice",
     "privacyLink": "Privacy",
     "backToSections": "All settings",
@@ -1393,7 +1395,7 @@
       "step1Title": "Discover & Bookmark",
       "step1Description": "Explore Japan sights and curated UNESCO collections. Bookmark places to your Bucket List.",
       "step2Title": "Plan Itineraries",
-      "step2Description": "Build daily travel plans in My Trips. Configure your Base Location in Settings for accurate transit times.",
+      "step2Description": "Build daily travel plans in My Trips. Choose your starting point on Home, or sign in to save a default Base Location under Settings → Account info.",
       "step3Title": "Track Progression",
       "step3Description": "Log visited spots in Passport. Watch your Japan map light up and earn milestone badges."
     },
@@ -1407,7 +1409,7 @@
         },
         "baseLocation": {
           "question": "How does the Base Location setting work?",
-          "answer": "Configure your Base Location (e.g., Tokyo Station, Osaka) in Settings > General. Meguruto uses this as your default home starting point when calculating travel times and daily route plans."
+          "answer": "Signed-in accounts can save a default Base Location (e.g., Tokyo Station, Osaka) under Settings → Account info. Guests can set or change their starting point directly on Home and Explore. Meguruto uses it to calculate travel times and daily route plans."
         },
         "achievements": {
           "question": "What is the difference between Achievements and Badges?",
