@@ -620,13 +620,17 @@ function DestinationCard({
               ? "(max-width: 767px) 112px, (max-width: 1200px) 50vw, 33vw"
               : "(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           }
-          className={`w-full h-full object-cover ${isSavedVariant ? "rounded-xl" : ""} group-hover:scale-105 transition-transform duration-700 ${visited ? "grayscale opacity-80" : ""}`}
+          className={`w-full h-full object-cover ${isSavedVariant ? "rounded-xl" : ""} group-hover:scale-105 transition-transform duration-700 ${visited ? "saturate-50 dark:saturate-100" : ""}`}
         />
         {visited && (
-          <div className="absolute inset-0 bg-slate-900/40 flex items-center justify-center">
-            <Badge className="bg-emerald-700/90 text-white text-sm py-1.5 px-3 border-none shadow-lg">
-              <CheckCircle2 className="w-4 h-4 mr-1.5" />
-              {cardCopy.alreadyVisited}
+          // The badge stays inside the image: it wraps instead of outgrowing a
+          // narrow thumbnail, and the scrim is light so the photo stays readable.
+          <div className="absolute inset-0 flex items-center justify-center overflow-hidden bg-slate-900/15 p-1.5 dark:bg-transparent">
+            <Badge className="max-w-full whitespace-normal border-none bg-emerald-700/90 px-2 py-1 text-center text-xs leading-tight text-white shadow-lg md:px-3 md:py-1.5 md:text-sm">
+              <CheckCircle2 className="mr-1 size-3.5 shrink-0 md:mr-1.5 md:size-4" />
+              <span className="min-w-0 break-words">
+                {cardCopy.alreadyVisited}
+              </span>
             </Badge>
           </div>
         )}

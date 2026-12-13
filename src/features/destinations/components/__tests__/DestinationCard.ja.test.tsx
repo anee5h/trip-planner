@@ -106,6 +106,34 @@ describe("DestinationCard — Japanese Localization", () => {
     expect(addBtn).not.toBeNull();
   });
 
+  it("keeps a visited thumbnail legible and its badge inside the image", () => {
+    tripStoreState.visited = true;
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+
+    act(() => {
+      root!.render(
+        <MemoryRouter>
+          <DestinationCard destination={dest} variant="saved" />
+        </MemoryRouter>,
+      );
+    });
+
+    const frame = host.querySelector("[data-testid='destination-card-image']")!;
+    const image = frame.querySelector("img")!;
+    expect(image.className).not.toMatch(/grayscale|opacity-/);
+    const badge = [...frame.querySelectorAll("div")].find((el) =>
+      el.textContent?.includes("訪問済み"),
+    );
+    expect(badge?.className).toContain("overflow-hidden");
+    expect(frame.querySelector("span.break-words")?.textContent).toBe(
+      "訪問済み",
+    );
+    expect(frame.innerHTML).toContain("whitespace-normal");
+    tripStoreState.visited = false;
+  });
+
   it("describes an area hero photo by what it shows, not as the venue", () => {
     tripStoreState.visited = false;
     host = document.createElement("div");
