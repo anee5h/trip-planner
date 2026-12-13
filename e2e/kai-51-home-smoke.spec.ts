@@ -28,7 +28,8 @@ test("Home trip planner steppers are interactive", async ({ page }) => {
   await expect(
     refine.getByTestId("home-party-size").filter({ visible: true }),
   ).toHaveText("3");
-  await expect(refine).toHaveAttribute("aria-label", "Filters · 1");
+  // KAI-474: the count reflects applied filters; the open panel is a draft.
+  await expect(refine).toHaveAttribute("aria-label", "Filters · 0");
 });
 
 test("Home search opens a destination result and navigates", async ({
