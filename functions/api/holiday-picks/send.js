@@ -134,6 +134,28 @@ async function recordCampaignSent(env, fetchImpl, user, campaign) {
   }
 }
 
+async function clearCampaignSent(env, fetchImpl, user, campaign) {
+  const baseUrl = env.SUPABASE_URL.replace(/\/+$/, "");
+  const existingSent =
+    user?.user_metadata?.holiday_picks_sent &&
+    typeof user.user_metadata.holiday_picks_sent === "object"
+      ? { ...user.user_metadata.holiday_picks_sent }
+      : {};
+  delete existingSent[campaign];
+  await fetchImpl(
+    `${baseUrl}/auth/v1/admin/users/${encodeURIComponent(user.id)}`,
+    {
+      method: "PUT",
+      headers: adminHeaders(env),
+      body: JSON.stringify({
+        user_metadata: {
+          holiday_picks_sent: existingSent,
+        },
+      }),
+    },
+  );
+}
+
 function alreadySentCampaign(user, campaign) {
   const sentMap = user?.user_metadata?.holiday_picks_sent;
   return Boolean(sentMap && typeof sentMap === "object" && sentMap[campaign]);
@@ -379,6 +401,19 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
       unsubscribeUrl,
       siteUrl,
     });
+    // Claim the idempotency marker BEFORE sending so a Supabase write failure
+    // never causes duplicate deliveries on a retry.
+    try {
+      await recordCampaignSent(env, fetchImpl, freshUser, campaign);
+    } catch (err) {
+      recordFailed += 1;
+      console.error(
+        "holiday-picks: failed to record sent marker",
+        err?.message || "unknown",
+      );
+      continue;
+    }
+
     try {
       const ok = await sendViaResend({
         env,
@@ -391,20 +426,17 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
       });
       if (ok) {
         sent += 1;
-        try {
-          await recordCampaignSent(env, fetchImpl, freshUser, campaign);
-        } catch (err) {
-          recordFailed += 1;
-          console.error(
-            "holiday-picks: failed to record sent marker",
-            err?.message || "unknown",
-          );
-        }
       } else {
         failed += 1;
+        await clearCampaignSent(env, fetchImpl, freshUser, campaign).catch(
+          () => {},
+        );
       }
     } catch {
       failed += 1;
+      await clearCampaignSent(env, fetchImpl, freshUser, campaign).catch(
+        () => {},
+      );
     }
   }
 
