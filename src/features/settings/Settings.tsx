@@ -143,6 +143,8 @@ export default function Settings() {
   const [emailNotifications, setEmailNotifications] = useState<boolean>(
     user?.user_metadata?.emailNotifications === true,
   );
+  const [emailNotificationsTouched, setEmailNotificationsTouched] =
+    useState(false);
 
   // KAI-132: city-hub options come from the dedicated lightweight
   // metadata source (no lite-catalogue dependency — settings/account
@@ -183,6 +185,7 @@ export default function Settings() {
         user.user_metadata.default_locale === "ja" ? "ja" : locale,
       );
       setEmailNotifications(user.user_metadata.emailNotifications === true);
+      setEmailNotificationsTouched(false);
       if (user.user_metadata.preferences) {
         setCarMode(normalizeCarMode(user.user_metadata.preferences.carMode));
         setPublicModes(
@@ -210,7 +213,7 @@ export default function Settings() {
         base_location: baseLocation,
         home_city: homeCityId,
         default_locale: defaultLocale,
-        emailNotifications,
+        ...(emailNotificationsTouched ? { emailNotifications } : {}),
         theme,
         preferences: {
           carMode,
@@ -224,6 +227,7 @@ export default function Settings() {
       if (!error) {
         setSaveSuccess(true);
         setIsDirty(false);
+        setEmailNotificationsTouched(false);
         toast.success(t("ui.settingsSaved"));
 
         if (
@@ -581,12 +585,13 @@ export default function Settings() {
                           type="checkbox"
                           data-testid="settings-email-picks-toggle"
                           checked={emailNotifications}
-                          onChange={(e) =>
+                          onChange={(e) => {
+                            setEmailNotificationsTouched(true);
                             handleFieldChange(
                               setEmailNotifications,
                               e.target.checked,
-                            )
-                          }
+                            );
+                          }}
                           className="mt-0.5 size-4 shrink-0 rounded border-slate-300 text-emerald-700 focus:ring-emerald-600"
                         />
                         <span>

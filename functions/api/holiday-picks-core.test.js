@@ -5,6 +5,7 @@ import {
   isEligibleRecipient,
   renderHolidayPicksEmail,
   resolveHomeStation,
+  resolveOriginRegion,
   selectHolidayPicks,
   signUnsubscribeToken,
   verifyUnsubscribeToken,
@@ -60,6 +61,14 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
     ).toBe(true);
   });
 
+  it("maps prefectures, regional stations, and postal codes to the right origin region", () => {
+    expect(resolveOriginRegion("Himeji Station, Hyogo")).toBe("kansai");
+    expect(resolveOriginRegion("姫路駅")).toBe("kansai");
+    expect(resolveOriginRegion("670-0012")).toBe("kansai");
+    expect(resolveOriginRegion("Beppu, Oita")).toBe("kyushu");
+    expect(resolveOriginRegion("060-0001")).toBe("hokkaido");
+  });
+
   it("references only verified destination IDs from the canonical catalogue", () => {
     const validIds = new Set(destinationsIndex.map((d) => d.id));
     for (const regions of Object.values(HOLIDAY_PICKS_BY_CAMPAIGN)) {
@@ -87,7 +96,6 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
     );
     expect(verified).toEqual({ ok: true, userId: "user-abc" });
 
-    // Tampered token fails
     const tampered = `${token.slice(0, -2)}xx`;
     expect(
       await verifyUnsubscribeToken(
@@ -97,7 +105,6 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
       ),
     ).toEqual({ ok: false });
 
-    // Expired token fails
     expect(
       await verifyUnsubscribeToken(
         token,
@@ -172,46 +179,136 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
     expect(badAuthRes.status).toBe(401);
   });
 
-  it("sends only to confirmed opted-in accounts and never leaks emails in responses", async () => {
+  it("rejects malformed preview/dryRun payloads without falling through to live send", async () => {
+    const mockFetch = vi.fn();
+
+    const blankTestEmailReq = new Request(
+      "https://meguruto.app/api/holiday-picks/send",
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${VALID_ENV.HOLIDAY_PICKS_ADMIN_TOKEN}`,
+        },
+        body: JSON.stringify({
+          campaign: "christmas-weekend",
+          testEmail: "   ",
+        }),
+      },
+    );
+    const res1 = await handleHolidayPicksSend(
+      { request: blankTestEmailReq, env: VALID_ENV },
+      mockFetch,
+    );
+    expect(res1.status).toBe(400);
+
+    const stringDryRunReq = new Request(
+      "https://meguruto.app/api/holiday-picks/send",
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${VALID_ENV.HOLIDAY_PICKS_ADMIN_TOKEN}`,
+        },
+        body: JSON.stringify({
+          campaign: "christmas-weekend",
+          dryRun: "true",
+        }),
+      },
+    );
+    const res2 = await handleHolidayPicksSend(
+      { request: stringDryRunReq, env: VALID_ENV },
+      mockFetch,
+    );
+    expect(res2.status).toBe(400);
+    expect(mockFetch).not.toHaveBeenCalled();
+  });
+
+  it("sends only to confirmed opted-in accounts, re-checks opt-out live, records idempotency, and never leaks emails", async () => {
     const sentTo = [];
+    const recordedSent = [];
+    const listedUsers = [
+      {
+        id: "u-opted-in",
+        email: "alice@example.com",
+        email_confirmed_at: "2026-12-01T00:00:00Z",
+        user_metadata: {
+          emailNotifications: true,
+          default_locale: "ja",
+          base_location: "大阪駅",
+        },
+      },
+      {
+        id: "u-opted-out-mid-run",
+        email: "dave@example.com",
+        email_confirmed_at: "2026-12-01T00:00:00Z",
+        user_metadata: { emailNotifications: true },
+      },
+      {
+        id: "u-already-sent",
+        email: "erin@example.com",
+        email_confirmed_at: "2026-12-01T00:00:00Z",
+        user_metadata: {
+          emailNotifications: true,
+          holiday_picks_sent: { hatsumode: "2026-12-28T00:00:00Z" },
+        },
+      },
+      {
+        id: "u-unsubscribed",
+        email: "bob@example.com",
+        email_confirmed_at: "2026-12-01T00:00:00Z",
+        user_metadata: { emailNotifications: false },
+      },
+      {
+        id: "u-unconfirmed",
+        email: "carol@example.com",
+        email_confirmed_at: null,
+        user_metadata: { emailNotifications: true },
+      },
+    ];
+
     const mockFetch = vi.fn(async (url, init) => {
-      if (String(url).includes("/auth/v1/admin/users")) {
+      const urlStr = String(url);
+      if (urlStr.includes("/auth/v1/admin/users?")) {
+        return new Response(JSON.stringify({ users: listedUsers }), {
+          status: 200,
+          headers: { "Content-Type": "application/json" },
+        });
+      }
+      if (
+        urlStr.endsWith("/auth/v1/admin/users/u-opted-in") &&
+        init.method === "GET"
+      ) {
+        return new Response(JSON.stringify(listedUsers[0]), { status: 200 });
+      }
+      if (
+        urlStr.endsWith("/auth/v1/admin/users/u-opted-out-mid-run") &&
+        init.method === "GET"
+      ) {
+        // Simulates a user who unsubscribed after the initial list query.
         return new Response(
           JSON.stringify({
-            users: [
-              {
-                id: "u-opted-in",
-                email: "alice@example.com",
-                email_confirmed_at: "2026-12-01T00:00:00Z",
-                user_metadata: {
-                  emailNotifications: true,
-                  default_locale: "ja",
-                  base_location: "大阪駅",
-                },
-              },
-              {
-                id: "u-unsubscribed",
-                email: "bob@example.com",
-                email_confirmed_at: "2026-12-01T00:00:00Z",
-                user_metadata: { emailNotifications: false },
-              },
-              {
-                id: "u-unconfirmed",
-                email: "carol@example.com",
-                email_confirmed_at: null,
-                user_metadata: { emailNotifications: true },
-              },
-            ],
+            ...listedUsers[1],
+            user_metadata: { emailNotifications: false },
           }),
-          { status: 200, headers: { "Content-Type": "application/json" } },
+          { status: 200 },
         );
       }
-      if (String(url) === "https://api.resend.com/emails") {
+      if (
+        urlStr.endsWith("/auth/v1/admin/users/u-opted-in") &&
+        init.method === "PUT"
+      ) {
+        recordedSent.push(JSON.parse(init.body));
+        return new Response(JSON.stringify({ id: "u-opted-in" }), {
+          status: 200,
+        });
+      }
+      if (urlStr === "https://api.resend.com/emails") {
         const body = JSON.parse(init.body);
         sentTo.push(body.to);
         return new Response(JSON.stringify({ id: "msg-1" }), { status: 200 });
       }
-      throw new Error(`unexpected fetch: ${url}`);
+      throw new Error(`unexpected fetch: ${init?.method} ${urlStr}`);
     });
 
     const req = new Request("https://meguruto.app/api/holiday-picks/send", {
@@ -229,22 +326,33 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
     );
     expect(res.status).toBe(200);
     const jsonText = await res.text();
-    expect(jsonText).not.toContain("alice@example.com");
-    expect(jsonText).not.toContain("bob@example.com");
-    expect(jsonText).not.toContain("carol@example.com");
+    for (const email of [
+      "alice@example.com",
+      "bob@example.com",
+      "carol@example.com",
+      "dave@example.com",
+      "erin@example.com",
+    ]) {
+      expect(jsonText).not.toContain(email);
+    }
     const body = JSON.parse(jsonText);
     expect(body).toMatchObject({
       ok: true,
       mode: "send",
-      eligible: 1,
-      skipped: 2,
+      eligible: 2,
+      alreadySent: 1,
       sent: 1,
       failed: 0,
+      truncated: false,
     });
     expect(sentTo).toEqual([["alice@example.com"]]);
+    expect(recordedSent).toHaveLength(1);
+    expect(
+      recordedSent[0].user_metadata.holiday_picks_sent.hatsumode,
+    ).toBeTruthy();
   });
 
-  it("handles signed unsubscribe links and updates user_metadata.emailNotifications to false", async () => {
+  it("never mutates state on GET unsubscribe, sets no-referrer, and unsubscribes on POST", async () => {
     const token = await signUnsubscribeToken(
       "user-unsub-1",
       VALID_ENV.HOLIDAY_PICKS_SECRET,
@@ -261,16 +369,38 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
       });
     });
 
-    const req = new Request(
+    // GET renders confirmation form only — never calls Supabase PUT.
+    const getReq = new Request(
       `https://meguruto.app/api/holiday-picks/unsubscribe?token=${encodeURIComponent(token)}&lang=ja`,
       { method: "GET" },
     );
-    const res = await handleHolidayPicksUnsubscribe(
-      { request: req, env: VALID_ENV },
+    const getRes = await handleHolidayPicksUnsubscribe(
+      { request: getReq, env: VALID_ENV },
       mockFetch,
     );
-    expect(res.status).toBe(200);
-    expect(await res.text()).toContain("配信停止が完了しました");
+    expect(getRes.status).toBe(200);
+    expect(getRes.headers.get("Referrer-Policy")).toBe("no-referrer");
+    const getHtml = await getRes.text();
+    expect(getHtml).toContain('method="POST"');
+    expect(getHtml).toContain("配信停止を確定する");
+    expect(putCalls).toHaveLength(0);
+
+    // POST performs the unsubscribe via form body.
+    const postReq = new Request(
+      "https://meguruto.app/api/holiday-picks/unsubscribe?lang=ja",
+      {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: `token=${encodeURIComponent(token)}`,
+      },
+    );
+    const postRes = await handleHolidayPicksUnsubscribe(
+      { request: postReq, env: VALID_ENV },
+      mockFetch,
+    );
+    expect(postRes.status).toBe(200);
+    expect(postRes.headers.get("Referrer-Policy")).toBe("no-referrer");
+    expect(await postRes.text()).toContain("配信停止が完了しました");
     expect(putCalls).toEqual([
       {
         url: "https://example.supabase.co/auth/v1/admin/users/user-unsub-1",

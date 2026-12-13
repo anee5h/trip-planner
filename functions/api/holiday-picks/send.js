@@ -9,7 +9,14 @@
  *     SUPABASE_SERVICE_ROLE_KEY), and RESEND_API_KEY are configured.
  *   - Requires Authorization: Bearer <HOLIDAY_PICKS_ADMIN_TOKEN> (constant-time).
  *   - Strictly rate-limited via withApiQuota.
- *   - Only sends to confirmed accounts with user_metadata.emailNotifications === true.
+ *   - Strict preview/dry-run validation: malformed `testEmail` or non-boolean
+ *     `dryRun` returns 400 and never falls through to a live bulk send.
+ *   - Batched (`limit` capped at MAX_BATCH_SIZE = 10 per invocation) with
+ *     `page` + `truncated` reporting to stay well below Cloudflare's 50
+ *     subrequest limit.
+ *   - Idempotent per campaign (`user_metadata.holiday_picks_sent[campaign]`)
+ *     and re-checks live opt-in status right before each send so mid-campaign
+ *     unsubscribes are respected.
  *   - Never logs raw email addresses or returns them in API responses.
  */
 import {
@@ -33,10 +40,10 @@ import {
 const MAX_BODY_BYTES = 4096;
 const SEND_RATE_LIMIT = {
   scope: "holiday-picks-send",
-  limit: 5,
+  limit: 10,
   windowMs: 60 * 60 * 1000,
 };
-const MAX_PAGES = 20;
+const MAX_BATCH_SIZE = 10;
 const PER_PAGE = 100;
 
 function getAdminKey(env) {
@@ -53,34 +60,80 @@ function isConfigured(env) {
   );
 }
 
-async function listSupabaseUsers(env, fetchImpl) {
+function adminHeaders(env) {
   const adminKey = getAdminKey(env);
+  return {
+    "Content-Type": "application/json",
+    apikey: adminKey,
+    Authorization: `Bearer ${adminKey}`,
+  };
+}
+
+async function listSupabaseUsersPage(env, fetchImpl, page) {
   const baseUrl = env.SUPABASE_URL.replace(/\/+$/, "");
-  const users = [];
-  for (let page = 1; page <= MAX_PAGES; page += 1) {
-    const res = await fetchImpl(
-      `${baseUrl}/auth/v1/admin/users?page=${page}&per_page=${PER_PAGE}`,
-      {
-        method: "GET",
-        headers: {
-          apikey: adminKey,
-          Authorization: `Bearer ${adminKey}`,
-        },
-      },
-    );
-    if (!res.ok) {
-      throw new Error(`supabase_list_users_${res.status}`);
-    }
-    const payload = await res.json();
-    const batch = Array.isArray(payload?.users)
-      ? payload.users
-      : Array.isArray(payload)
-        ? payload
-        : [];
-    users.push(...batch);
-    if (batch.length < PER_PAGE) break;
+  const res = await fetchImpl(
+    `${baseUrl}/auth/v1/admin/users?page=${page}&per_page=${PER_PAGE}`,
+    {
+      method: "GET",
+      headers: adminHeaders(env),
+    },
+  );
+  if (!res.ok) {
+    throw new Error(`supabase_list_users_${res.status}`);
   }
-  return users;
+  const payload = await res.json();
+  const batch = Array.isArray(payload?.users)
+    ? payload.users
+    : Array.isArray(payload)
+      ? payload
+      : [];
+  return {
+    users: batch,
+    hasMorePages: batch.length === PER_PAGE,
+  };
+}
+
+async function fetchSupabaseUser(env, fetchImpl, userId) {
+  const baseUrl = env.SUPABASE_URL.replace(/\/+$/, "");
+  const res = await fetchImpl(
+    `${baseUrl}/auth/v1/admin/users/${encodeURIComponent(userId)}`,
+    {
+      method: "GET",
+      headers: adminHeaders(env),
+    },
+  );
+  if (!res.ok) return null;
+  const payload = await res.json();
+  return payload?.user ?? payload ?? null;
+}
+
+async function recordCampaignSent(env, fetchImpl, user, campaign) {
+  const baseUrl = env.SUPABASE_URL.replace(/\/+$/, "");
+  const existingSent =
+    user?.user_metadata?.holiday_picks_sent &&
+    typeof user.user_metadata.holiday_picks_sent === "object"
+      ? user.user_metadata.holiday_picks_sent
+      : {};
+  await fetchImpl(
+    `${baseUrl}/auth/v1/admin/users/${encodeURIComponent(user.id)}`,
+    {
+      method: "PUT",
+      headers: adminHeaders(env),
+      body: JSON.stringify({
+        user_metadata: {
+          holiday_picks_sent: {
+            ...existingSent,
+            [campaign]: new Date().toISOString(),
+          },
+        },
+      }),
+    },
+  );
+}
+
+function alreadySentCampaign(user, campaign) {
+  const sentMap = user?.user_metadata?.holiday_picks_sent;
+  return Boolean(sentMap && typeof sentMap === "object" && sentMap[campaign]);
 }
 
 async function sendViaResend({
@@ -157,13 +210,18 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
     return apiJson({ ok: false, error: "invalid_campaign" }, 400);
   }
 
+  // Strict boolean check so "true" never silently fires a live campaign.
+  if ("dryRun" in body && typeof body.dryRun !== "boolean") {
+    return apiJson({ ok: false, error: "invalid_dry_run" }, 400);
+  }
   const dryRun = body.dryRun === true;
   const siteUrl = (env.SITE_URL || "https://meguruto.app").replace(/\/+$/, "");
 
-  // Optional single-address test send (e.g. Aneesh's Gmail/iOS Mail check).
-  if (typeof body.testEmail === "string" && body.testEmail.trim().length > 0) {
-    const testEmail = body.testEmail.trim();
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(testEmail)) {
+  // If testEmail is supplied at all, validate strictly and never fall through.
+  if ("testEmail" in body) {
+    const testEmail =
+      typeof body.testEmail === "string" ? body.testEmail.trim() : "";
+    if (!testEmail || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(testEmail)) {
       return apiJson({ ok: false, error: "invalid_test_email" }, 400);
     }
     const testLocale = body.locale === "ja" ? "ja" : "en";
@@ -215,9 +273,22 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
     return apiJson({ ok: true, mode: "test", campaign, sent: 1 }, 200);
   }
 
-  let users;
+  const page =
+    typeof body.page === "number" &&
+    Number.isInteger(body.page) &&
+    body.page >= 1
+      ? body.page
+      : 1;
+  const limit =
+    typeof body.limit === "number" &&
+    Number.isInteger(body.limit) &&
+    body.limit >= 1
+      ? Math.min(body.limit, MAX_BATCH_SIZE)
+      : MAX_BATCH_SIZE;
+
+  let pageResult;
   try {
-    users = await listSupabaseUsers(env, fetchImpl);
+    pageResult = await listSupabaseUsersPage(env, fetchImpl, page);
   } catch (err) {
     console.error(
       "holiday-picks: failed to list users",
@@ -226,8 +297,16 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
     return apiJson({ ok: false, error: "upstream_error" }, 502);
   }
 
-  const eligible = users.filter(isEligibleRecipient);
-  const skipped = users.length - eligible.length;
+  const { users, hasMorePages } = pageResult;
+  const eligibleOnPage = users.filter(
+    (u) => isEligibleRecipient(u) && !alreadySentCampaign(u, campaign),
+  );
+  const alreadySentCount = users.filter(
+    (u) => isEligibleRecipient(u) && alreadySentCampaign(u, campaign),
+  ).length;
+  const skipped = users.length - eligibleOnPage.length;
+  const batch = eligibleOnPage.slice(0, limit);
+  const truncated = hasMorePages || eligibleOnPage.length > batch.length;
 
   if (dryRun) {
     return apiJson(
@@ -235,9 +314,13 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
         ok: true,
         mode: "dry_run",
         campaign,
-        totalUsers: users.length,
-        eligible: eligible.length,
+        page,
+        totalUsersOnPage: users.length,
+        eligible: eligibleOnPage.length,
+        alreadySent: alreadySentCount,
+        batchSize: batch.length,
         skipped,
+        truncated,
       },
       200,
     );
@@ -245,12 +328,31 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
 
   let sent = 0;
   let failed = 0;
-  for (const user of eligible) {
-    const locale = resolveUserLocale(user);
-    const homeStation = resolveHomeStation(user, locale);
+  let skippedLive = 0;
+  for (const candidate of batch) {
+    // Re-check live account state right before sending so mid-campaign
+    // unsubscribes or concurrent sends are always respected.
+    let freshUser;
+    try {
+      freshUser = await fetchSupabaseUser(env, fetchImpl, candidate.id);
+    } catch {
+      failed += 1;
+      continue;
+    }
+    if (
+      !freshUser ||
+      !isEligibleRecipient(freshUser) ||
+      alreadySentCampaign(freshUser, campaign)
+    ) {
+      skippedLive += 1;
+      continue;
+    }
+
+    const locale = resolveUserLocale(freshUser);
+    const homeStation = resolveHomeStation(freshUser, locale);
     const picks = selectHolidayPicks(campaign, homeStation);
     const unsubToken = await signUnsubscribeToken(
-      user.id,
+      freshUser.id,
       env.HOLIDAY_PICKS_SECRET,
     );
     const unsubscribeUrl = `${siteUrl}/api/holiday-picks/unsubscribe?token=${encodeURIComponent(unsubToken)}&lang=${locale}`;
@@ -266,14 +368,22 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
       const ok = await sendViaResend({
         env,
         fetchImpl,
-        to: user.email.trim(),
+        to: freshUser.email.trim(),
         subject: rendered.subject,
         html: rendered.html,
         text: rendered.text,
         unsubscribeUrl,
       });
-      if (ok) sent += 1;
-      else failed += 1;
+      if (ok) {
+        sent += 1;
+        await recordCampaignSent(env, fetchImpl, freshUser, campaign).catch(
+          () => {
+            console.error("holiday-picks: failed to record sent marker");
+          },
+        );
+      } else {
+        failed += 1;
+      }
     } catch {
       failed += 1;
     }
@@ -284,10 +394,13 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
       ok: true,
       mode: "send",
       campaign,
-      eligible: eligible.length,
-      skipped,
+      page,
+      eligible: eligibleOnPage.length,
+      alreadySent: alreadySentCount,
+      skipped: skipped + skippedLive,
       sent,
       failed,
+      truncated,
     },
     200,
   );

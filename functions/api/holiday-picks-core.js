@@ -151,27 +151,64 @@ export function resolveHomeStation(user, locale) {
 
 export function resolveOriginRegion(homeStation) {
   const s = (homeStation || "").toLowerCase();
+  // Postal code prefix mapping (Japan 3-digit prefix, e.g. 670-0012 -> 670).
+  const postalMatch = s.match(/\b(\d{3})[-ー]?\d{4}\b/);
+  if (postalMatch) {
+    const prefix = Number.parseInt(postalMatch[1], 10);
+    if (prefix >= 0 && prefix <= 99) return "hokkaido";
+    if (prefix >= 400 && prefix <= 499) return "chubu";
+    if (prefix >= 500 && prefix <= 679) return "kansai";
+    if (prefix >= 680 && prefix <= 759) return "chugoku";
+    if (prefix >= 800 && prefix <= 899) return "kyushu";
+    if (prefix >= 910 && prefix <= 959) return "chubu";
+  }
   if (
     s.includes("osaka") ||
     s.includes("kyoto") ||
     s.includes("kobe") ||
     s.includes("nara") ||
+    s.includes("hyogo") ||
+    s.includes("himeji") ||
+    s.includes("shiga") ||
+    s.includes("wakayama") ||
+    s.includes("mie") ||
+    s.includes("kansai") ||
     s.includes("大阪") ||
     s.includes("京都") ||
     s.includes("神戸") ||
-    s.includes("奈良")
+    s.includes("奈良") ||
+    s.includes("兵庫") ||
+    s.includes("姫路") ||
+    s.includes("滋賀") ||
+    s.includes("和歌山") ||
+    s.includes("三重") ||
+    s.includes("関西")
   ) {
     return "kansai";
   }
   if (
     s.includes("nagoya") ||
+    s.includes("aichi") ||
+    s.includes("gifu") ||
     s.includes("kanazawa") ||
+    s.includes("ishikawa") ||
+    s.includes("toyama") ||
+    s.includes("fukui") ||
     s.includes("nagano") ||
+    s.includes("niigata") ||
     s.includes("shizuoka") ||
+    s.includes("yamanashi") ||
     s.includes("名古屋") ||
+    s.includes("愛知") ||
+    s.includes("岐阜") ||
     s.includes("金沢") ||
+    s.includes("石川") ||
+    s.includes("富山") ||
+    s.includes("福井") ||
     s.includes("長野") ||
-    s.includes("静岡")
+    s.includes("新潟") ||
+    s.includes("静岡") ||
+    s.includes("山梨")
   ) {
     return "chubu";
   }
@@ -179,24 +216,51 @@ export function resolveOriginRegion(homeStation) {
     s.includes("fukuoka") ||
     s.includes("hakata") ||
     s.includes("kumamoto") ||
+    s.includes("nagasaki") ||
+    s.includes("oita") ||
+    s.includes("beppu") ||
+    s.includes("kagoshima") ||
+    s.includes("miyazaki") ||
+    s.includes("saga") ||
+    s.includes("kyushu") ||
     s.includes("福岡") ||
-    s.includes("博多")
+    s.includes("博多") ||
+    s.includes("熊本") ||
+    s.includes("長崎") ||
+    s.includes("大分") ||
+    s.includes("別府") ||
+    s.includes("鹿児島") ||
+    s.includes("宮崎") ||
+    s.includes("佐賀") ||
+    s.includes("九州")
   ) {
     return "kyushu";
   }
   if (
     s.includes("sapporo") ||
     s.includes("otaru") ||
+    s.includes("hakodate") ||
+    s.includes("asahikawa") ||
+    s.includes("hokkaido") ||
     s.includes("札幌") ||
-    s.includes("小樽")
+    s.includes("小樽") ||
+    s.includes("函館") ||
+    s.includes("旭川") ||
+    s.includes("北海道")
   ) {
     return "hokkaido";
   }
   if (
     s.includes("hiroshima") ||
     s.includes("okayama") ||
+    s.includes("yamaguchi") ||
+    s.includes("shimane") ||
+    s.includes("tottori") ||
     s.includes("広島") ||
-    s.includes("岡山")
+    s.includes("岡山") ||
+    s.includes("山口") ||
+    s.includes("島根") ||
+    s.includes("鳥取")
   ) {
     return "chugoku";
   }
@@ -814,6 +878,47 @@ export function renderHolidayPicksEmail({
   };
 }
 
+export function renderUnsubscribeConfirmPage({
+  token,
+  locale = "en",
+  siteUrl = DEFAULT_SITE_URL,
+}) {
+  const isJa = locale === "ja";
+  const baseUrl = siteUrl.replace(/\/+$/, "");
+  const homeUrl = isJa ? `${baseUrl}/ja` : baseUrl;
+  const actionUrl = `/api/holiday-picks/unsubscribe?lang=${isJa ? "ja" : "en"}`;
+  const title = isJa
+    ? "配信停止の確認 — Meguruto"
+    : "Confirm unsubscribe — Meguruto";
+  const body = isJa
+    ? "下のボタンを押すと、Megurutoの季節・連休のおでかけメールの配信を停止します。"
+    : "Click below to unsubscribe from Meguruto holiday and seasonal trip picks emails.";
+  const confirmLabel = isJa ? "配信停止を確定する" : "Confirm unsubscribe";
+  const cancelLabel = isJa ? "Megurutoへ戻る" : "Back to Meguruto";
+
+  return `<!doctype html>
+<html lang="${isJa ? "ja" : "en"}">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <meta name="referrer" content="no-referrer" />
+  <title>${escapeHtml(title)}</title>
+</head>
+<body style="margin:0;padding:32px 16px;background:#f8fafc;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Hiragino Sans','Noto Sans JP',sans-serif;color:#0f172a;">
+  <main style="max-width:480px;margin:40px auto;background:#ffffff;border:1px solid #e2e8f0;border-radius:12px;padding:28px;">
+    <h1 style="font-size:20px;margin:0 0 12px 0;">${escapeHtml(title)}</h1>
+    <p style="font-size:14px;line-height:1.6;color:#334155;margin:0 0 20px 0;">${escapeHtml(body)}</p>
+    <form method="POST" action="${escapeHtml(actionUrl)}" style="margin:0 0 16px 0;">
+      <input type="hidden" name="token" value="${escapeHtml(token)}" />
+      <button type="submit" style="display:inline-block;padding:10px 18px;background:#047857;color:#ffffff;font-size:14px;font-weight:600;border:none;border-radius:6px;cursor:pointer;">${escapeHtml(confirmLabel)}</button>
+    </form>
+    <a href="${escapeHtml(homeUrl)}" rel="noreferrer" style="font-size:13px;color:#475569;text-decoration:underline;">${escapeHtml(cancelLabel)}</a>
+  </main>
+</body>
+</html>`;
+}
+
 export function renderUnsubscribePage({
   ok,
   locale = "en",
@@ -844,13 +949,14 @@ export function renderUnsubscribePage({
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <meta name="robots" content="noindex,nofollow" />
+  <meta name="referrer" content="no-referrer" />
   <title>${escapeHtml(title)}</title>
 </head>
 <body style="margin:0;padding:32px 16px;background:#f8fafc;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Hiragino Sans','Noto Sans JP',sans-serif;color:#0f172a;">
   <main style="max-width:480px;margin:40px auto;background:#ffffff;border:1px solid #e2e8f0;border-radius:12px;padding:28px;">
     <h1 style="font-size:20px;margin:0 0 12px 0;">${escapeHtml(title)}</h1>
     <p style="font-size:14px;line-height:1.6;color:#334155;margin:0 0 20px 0;">${escapeHtml(body)}</p>
-    <a href="${escapeHtml(homeUrl)}" style="display:inline-block;padding:10px 16px;background:#047857;color:#ffffff;font-size:14px;font-weight:600;text-decoration:none;border-radius:6px;">${escapeHtml(linkLabel)}</a>
+    <a href="${escapeHtml(homeUrl)}" rel="noreferrer" style="display:inline-block;padding:10px 16px;background:#047857;color:#ffffff;font-size:14px;font-weight:600;text-decoration:none;border-radius:6px;">${escapeHtml(linkLabel)}</a>
   </main>
 </body>
 </html>`;
