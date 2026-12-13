@@ -141,6 +141,30 @@ describe("DayPlanGeneratorService - Disclosures & Hub Routing", () => {
     });
   });
 
+  it("uses plain wording with no heading of its own and a clear create action", () => {
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    act(() => {
+      root!.render(
+        <MemoryRouter>
+          <DayPlanWidget destination={mockPoi1} onPlanGenerated={() => {}} />
+        </MemoryRouter>,
+      );
+    });
+    expect(host.querySelector("h2,h3,h4")).toBeNull();
+    expect(host.textContent).toContain("Full day · Balanced");
+    expect(host.textContent).not.toMatch(/POIs|Catchment|Planning Tools/);
+
+    act(() => {
+      Array.from(host!.querySelectorAll("button"))
+        .find((button) => button.textContent?.includes("Create day plan"))
+        ?.click();
+    });
+    expect(host.textContent).toMatch(/Your plan \(\d+ places\)/);
+    expect(host.textContent).not.toMatch(/POIs|Catchment|Generated Itinerary/);
+  });
+
   it("shows the selected-date closure note on planner destination steps", () => {
     const museum = { ...mockPoi1, kind: "museum" } as Destination;
     host = document.createElement("div");

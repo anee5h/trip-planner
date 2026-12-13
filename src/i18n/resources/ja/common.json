@@ -885,7 +885,7 @@
       "overview": "概要",
       "cost": "行き方と費用",
       "plan": "日程",
-      "map": "地図と周辺"
+      "map": "周辺のスポット"
     },
     "heroFacts": {
       "hours": "営業時間",
@@ -916,8 +916,6 @@
     "weatherLoading": "天気予報を読み込み中…",
     "weatherUnavailable": "天気予報を利用できません",
     "dayPlan": {
-      "hubBadge": "エリア周遊コース",
-      "poiBadge": "スポット旅程",
       "visitDuration": "滞在時間：{{duration}}",
       "visitDurationUnavailable": "滞在時間の目安なし",
       "person": "人",
@@ -1215,6 +1213,11 @@
     "copyTripLink": "旅程のリンクをコピー",
     "linkCopied": "旅程のリンクをクリップボードにコピーしました！",
     "status": "ステータス",
+    "groups": {
+      "upcoming": "これから",
+      "draft": "下書き(日付未設定)",
+      "past": "過去"
+    },
     "statusLabels": {
       "draft": "下書き",
       "planned": "計画中",

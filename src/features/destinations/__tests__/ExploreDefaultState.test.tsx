@@ -263,6 +263,41 @@ describe("Fresh Explore — no origin, no URL params", () => {
     expect(page?.className).toContain("lg:pb-8");
   });
 
+  it("shows one estimate legend for the whole list", async () => {
+    const container = await renderDestinations("/destinations");
+    expect(
+      container.querySelectorAll('[data-testid="explore-estimate-legend"]'),
+    ).toHaveLength(1);
+  });
+
+  it("hides the legend in phone map view, where no prices are listed", async () => {
+    const container = await renderDestinations("/destinations");
+    const pill = container.querySelector<HTMLButtonElement>(
+      '[data-testid="explore-map-pill"]',
+    )!;
+    await act(async () => pill.click());
+    expect(
+      container.querySelector('[data-testid="explore-estimate-legend"]'),
+    ).toBeNull();
+    await act(async () => pill.click());
+    expect(
+      container.querySelector('[data-testid="explore-estimate-legend"]'),
+    ).not.toBeNull();
+  });
+
+  it("marks the legend with the same prefix the prices print, per language", async () => {
+    const en = await renderDestinations("/destinations");
+    expect(
+      en.querySelector('[data-testid="explore-estimate-legend"]')?.textContent,
+    ).toMatch(/^~/);
+
+    localeMock.language = "ja";
+    const ja = await renderDestinations("/destinations");
+    expect(
+      ja.querySelector('[data-testid="explore-estimate-legend"]')?.textContent,
+    ).toMatch(/^約/);
+  });
+
   it("shows the full eligible catalogue without a transport filter", async () => {
     const container = await renderDestinations("/destinations");
     const count = getResultCount(container);
