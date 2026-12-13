@@ -216,7 +216,7 @@ export default function HeavyHome({
   const saved = useMemo(
     () =>
       selectPersonalRail(
-        favorites,
+        favorites.filter((id) => !isVisited(id)),
         allDestinations,
         [
           ...topMatchIds,
@@ -224,7 +224,13 @@ export default function HeavyHome({
         ],
         1,
       ),
-    [favorites, allDestinations, topMatchIds, recentlyViewedDestinations],
+    [
+      favorites,
+      isVisited,
+      allDestinations,
+      topMatchIds,
+      recentlyViewedDestinations,
+    ],
   );
   const bucketListDisplayedIds = useMemo(
     () => saved.map((place) => place.id),
