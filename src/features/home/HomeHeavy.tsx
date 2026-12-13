@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { useEffect, useMemo, useState } from "react";
 import type { Destination } from "@/shared/types/destination";
 import { useTripStore } from "@/shared/hooks/useTripStore";
@@ -214,10 +215,15 @@ export default function HeavyHome({
   );
   const saved = useMemo(
     () =>
-      selectPersonalRail(favorites, allDestinations, [
-        ...topMatchIds,
-        ...recentlyViewedDestinations.map((place) => place.id),
-      ]),
+      selectPersonalRail(
+        favorites,
+        allDestinations,
+        [
+          ...topMatchIds,
+          ...recentlyViewedDestinations.map((place) => place.id),
+        ],
+        1,
+      ),
     [favorites, allDestinations, topMatchIds, recentlyViewedDestinations],
   );
   const bucketListDisplayedIds = useMemo(
@@ -343,6 +349,14 @@ export default function HeavyHome({
       </DeferredSection>
 
       {/* Bucket List remains conditional and keeps its existing user-data semantics. */}
+      {hasSavedItems && saved.length === 0 && liteReady && (
+        <Link
+          className="mx-auto block w-fit py-3 text-sm underline"
+          to="/bucket-list"
+        >
+          {t("home.viewAllBucketList")}
+        </Link>
+      )}
       {saved.length > 0 && (
         <DeferredSection order={1} when={liteReady}>
           <BucketListRail

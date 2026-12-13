@@ -131,3 +131,14 @@ describe("RecentlyViewedRail", () => {
     ).toEqual(["B", "A", "C"]);
   });
 });
+
+it("keeps one or two personal saves while excluding already visible places", () => {
+  const places = ["A", "B", "C"].map((id) => ({
+    id,
+    name: id,
+  })) as Destination[];
+  expect(selectPersonalRail(["A", "B"], places, [], 1)).toEqual(
+    places.slice(0, 2),
+  );
+  expect(selectPersonalRail(["A", "B"], places, ["A"], 1)).toEqual([places[1]]);
+});

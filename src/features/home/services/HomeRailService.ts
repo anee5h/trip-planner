@@ -55,6 +55,7 @@ export function selectPersonalRail(
   ids: readonly string[],
   candidates: readonly Destination[],
   excluded: readonly string[],
+  minimum = 3,
 ): Destination[] {
   const available = new Map(candidates.map((place) => [place.id, place]));
   excluded.forEach((id) => available.delete(id));
@@ -66,7 +67,7 @@ export function selectPersonalRail(
     available.delete(id);
     if (selected.length === 10) break;
   }
-  return selected.length >= 3 ? selected : [];
+  return selected.length >= minimum ? selected : [];
 }
 
 interface RankedDestination extends Destination {
