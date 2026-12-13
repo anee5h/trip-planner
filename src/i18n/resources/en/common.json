@@ -1030,6 +1030,7 @@
     "curatedCollections": "Explore curated collections",
     "curatedGuides": "Curated travel guides",
     "collection": "Collection",
+    "unvisitedFirst": "Unvisited first",
     "allCollections": "All collections",
     "collectionNotFound": "Collection not found",
     "collectionNotFoundHint": "The curated collection you are looking for does not exist or has been relocated.",

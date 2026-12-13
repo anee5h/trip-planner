@@ -1,6 +1,7 @@
+import { getCollectionById } from "@/shared/data/collections";
 import { hasKnownFerryConnection } from "@/shared/services/transport/FerryTransportEstimator";
 import { lazy, Suspense, useState, useMemo, useEffect, useRef } from "react";
-import { useLocation, useSearchParams } from "react-router-dom";
+import { Link, useLocation, useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 
 import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
@@ -628,12 +629,18 @@ export default function Destinations() {
 
     // 0. Filter by Curated Collections (OR Semantics)
     if (selectedCollections.length > 0) {
-      result = result.filter((dest) => {
-        if (!dest.collections || dest.collections.length === 0) return false;
-        return dest.collections.some((m) =>
-          selectedCollections.includes(m.collectionId),
-        );
-      });
+      const curatedIds = new Set(
+        selectedCollections.flatMap(
+          (id) => getCollectionById(id)?.destinationIds ?? [],
+        ),
+      );
+      result = result.filter(
+        (dest) =>
+          curatedIds.has(dest.id) ||
+          dest.collections?.some((m) =>
+            selectedCollections.includes(m.collectionId),
+          ),
+      );
     }
 
     // 0.5. Filter by Region & Prefecture
@@ -1538,6 +1545,12 @@ export default function Destinations() {
         descriptionClassName="hidden sm:block"
         stackActionsOnMobile
       />
+      <Link
+        to="/collections"
+        className="inline-flex min-h-11 items-center text-sm font-semibold text-emerald-800 underline dark:text-emerald-300"
+      >
+        {t("ui.curatedCollections")}
+      </Link>
       <div className="mt-2 mb-6">
         <StationInput />
       </div>
