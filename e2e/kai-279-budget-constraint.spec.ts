@@ -41,8 +41,8 @@ async function setup(page: Page) {
 const isMobile = (page: Page) => page.viewportSize()!.width < 1024;
 
 async function setParty(page: Page, size: number) {
-  if (!(await page.getByRole("dialog", { name: /Refine ·/ }).isVisible())) {
-    await page.getByRole("button", { name: /Refine ·/ }).click();
+  if (!(await page.getByRole("dialog", { name: /Filters ·/ }).isVisible())) {
+    await page.getByRole("button", { name: /Filters ·/ }).click();
   }
   // Two home-party-size nodes exist (desktop + mobile instances); scope to
   // the visible one and reuse it for the final assertion.
@@ -72,7 +72,7 @@ async function setDurationFullDay(page: Page) {
 }
 
 async function chooseCustomBudget(page: Page): Promise<void> {
-  await page.getByRole("button", { name: /Refine ·/ }).click();
+  await page.getByRole("button", { name: /Filters ·/ }).click();
   if (!isMobile(page)) {
     const budgetCombobox = page
       .getByRole("combobox", { name: /Budget|予算/i })
@@ -110,7 +110,7 @@ async function enterCustomAmount(page: Page, amount: string) {
 }
 
 async function applyPlanner(page: Page) {
-  const refine = page.getByRole("dialog", { name: /Refine ·/ });
+  const refine = page.getByRole("dialog", { name: /Filters ·/ });
   const cta = (await refine.isVisible())
     ? refine.getByRole("button", { name: "Show trips" })
     : page.getByRole("button", { name: "Find trips" });
@@ -374,7 +374,7 @@ test("KAI-279: Economy preset carries its visible ¥50,000 party-total into Expl
   await page.goto("/");
   await expect(page.locator("[data-home-planner-ready]")).toBeVisible();
 
-  await page.getByRole("button", { name: /Refine ·/ }).click();
+  await page.getByRole("button", { name: /Filters ·/ }).click();
   if (!isMobile(page)) {
     const budgetCombobox = page
       .getByRole("combobox", { name: /Budget|予算/i })

@@ -3,14 +3,14 @@ import { expect, test } from "./fixtures";
 const LOCALES = [
   {
     path: "/",
-    refine: /Refine ·/,
+    refine: /Filters ·/,
     increaseParty: "Increase party size",
     showTrips: "Show trips",
     removed: "Remember preferences",
   },
   {
     path: "/ja/",
-    refine: /条件を絞る ·/,
+    refine: /フィルター ·/,
     increaseParty: "人数を増やす",
     showTrips: "旅を表示",
     removed: "設定を保存",
@@ -45,7 +45,7 @@ test.describe("KAI-420 homepage preference cleanup", () => {
         await expect(refine).toBeVisible();
         await expect(refine).toHaveAttribute(
           "aria-label",
-          locale.path === "/" ? "Refine · 0" : "条件を絞る · 0",
+          locale.path === "/" ? "Filters · 0" : "フィルター · 0",
         );
         await refine
           .getByRole("button", { name: locale.increaseParty })
@@ -56,6 +56,9 @@ test.describe("KAI-420 homepage preference cleanup", () => {
         await refine.getByRole("button", { name: locale.showTrips }).click();
 
         await expect(refine).toHaveCount(0);
+        await expect(planner.getByTestId("home-filter-summary")).toContainText(
+          locale.path === "/" ? "3 people" : "3人",
+        );
         await expect(page.locator("#recommendations")).toBeVisible();
         await expect(page.locator('[role="dialog"]:visible')).toHaveCount(0);
         await expect(
@@ -72,24 +75,24 @@ test.describe("KAI-420 homepage preference cleanup", () => {
     }
   });
 
-  test("closes the mobile Refine sheet after Show trips", async ({ page }) => {
+  test("closes the mobile Filters sheet after Show trips", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto("/");
-    await page.getByRole("button", { name: /Refine ·/ }).click();
-    const refine = page.getByRole("dialog", { name: /Refine ·/ });
+    await page.getByRole("button", { name: /Filters ·/ }).click();
+    const refine = page.getByRole("dialog", { name: /Filters ·/ });
     await expect(refine).toBeVisible();
     await refine.getByRole("button", { name: "Show trips" }).click();
     await expect(refine).toHaveCount(0);
     await expect(page.locator("#recommendations")).toBeVisible();
   });
 
-  test("keeps Refine usable when resizing between tablet and desktop", async ({
+  test("keeps Filters usable when resizing between tablet and desktop", async ({
     page,
   }) => {
     await page.setViewportSize({ width: 820, height: 1180 });
     await page.goto("/");
-    await page.getByRole("button", { name: /Refine ·/ }).click();
-    const refine = page.getByRole("dialog", { name: /Refine ·/ });
+    await page.getByRole("button", { name: /Filters ·/ }).click();
+    const refine = page.getByRole("dialog", { name: /Filters ·/ });
     await expect(refine).toBeVisible();
 
     await page.setViewportSize({ width: 1180, height: 820 });
@@ -102,13 +105,13 @@ test.describe("KAI-420 homepage preference cleanup", () => {
     await expect(refine).toHaveCount(0);
   });
 
-  test("closes one dialog layer per Escape in the tablet Refine sheet", async ({
+  test("closes one dialog layer per Escape in the tablet Filters sheet", async ({
     page,
   }) => {
     await page.setViewportSize({ width: 900, height: 900 });
     await page.goto("/");
-    await page.getByRole("button", { name: /Refine ·/ }).click();
-    const refine = page.getByRole("dialog", { name: /Refine ·/ });
+    await page.getByRole("button", { name: /Filters ·/ }).click();
+    const refine = page.getByRole("dialog", { name: /Filters ·/ });
     await refine
       .getByTestId("home-planner-row")
       .filter({ hasText: "Getting around" })
@@ -122,13 +125,13 @@ test.describe("KAI-420 homepage preference cleanup", () => {
     await expect(refine).toHaveCount(0);
   });
 
-  test("keeps focus on the page after closing Refine by any path", async ({
+  test("keeps focus on the page after closing Filters by any path", async ({
     page,
   }) => {
     await page.setViewportSize({ width: 1280, height: 820 });
     await page.goto("/");
-    const opener = page.getByRole("button", { name: /Refine ·/ });
-    const dialog = page.getByRole("dialog", { name: /Refine ·/ });
+    const opener = page.getByRole("button", { name: /Filters ·/ });
+    const dialog = page.getByRole("dialog", { name: /Filters ·/ });
     await opener.click();
     await dialog
       .getByRole("button", { name: /Show trips|Show \d+ matching/ })
@@ -142,13 +145,13 @@ test.describe("KAI-420 homepage preference cleanup", () => {
     await expect(opener).toBeFocused();
   });
 
-  test("keeps Refine open for composing, consumed, and child Select Escape", async ({
+  test("keeps Filters open for composing, consumed, and child Select Escape", async ({
     page,
   }) => {
     await page.setViewportSize({ width: 1280, height: 820 });
     await page.goto("/");
-    await page.getByRole("button", { name: /Refine ·/ }).click();
-    const refine = page.getByRole("dialog", { name: /Refine ·/ });
+    await page.getByRole("button", { name: /Filters ·/ }).click();
+    const refine = page.getByRole("dialog", { name: /Filters ·/ });
     await expect(refine).toBeVisible();
 
     await page.evaluate(() => {

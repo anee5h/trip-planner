@@ -490,6 +490,36 @@ function HomeSurface() {
                 {t("home.findTrips")}
               </button>
             </div>
+            <button
+              type="button"
+              data-testid="home-filter-summary"
+              aria-haspopup="dialog"
+              aria-expanded={refineOpen}
+              aria-controls="home-refine-panel"
+              onClick={() => setRefineOpen(true)}
+              className="mt-2 flex min-h-11 flex-wrap items-center gap-2 text-xs text-slate-700 dark:text-slate-200"
+            >
+              <span className="rounded-lg bg-slate-100 px-2 py-1 dark:bg-slate-800">
+                {t("home.people", { count: partySize })}
+              </span>
+              <span className="rounded-lg bg-slate-100 px-2 py-1 dark:bg-slate-800">
+                {t("home.budget")} ·{" "}
+                {customBudgetCap === undefined
+                  ? t(`home.budgets.${budgetTier}`)
+                  : t("home.customBudget.upToTotal", {
+                      amount: customBudgetCap.toLocaleString("ja-JP"),
+                    })}
+              </span>
+              <span className="rounded-lg bg-slate-100 px-2 py-1 dark:bg-slate-800">
+                {[
+                  publicTransport && t("home.transportOptions.public"),
+                  carMode === "rental" && t("home.transportOptions.rentalCar"),
+                  carMode === "my_car" && t("home.transportOptions.myCar"),
+                ]
+                  .filter(Boolean)
+                  .join(" + ") || t("home.transportOptions.none")}
+              </span>
+            </button>
             <div
               role="group"
               className="mt-3 flex gap-2 overflow-x-auto pb-1"
@@ -566,6 +596,9 @@ function HomeSurface() {
                       </button>
                     </div>
                   </div>
+                  <p className="mb-3 text-xs text-slate-600 dark:text-slate-300">
+                    {t("home.refine.defaults")}
+                  </p>
                   <HomePlanner
                     refineMode
                     originLabel={originLabel}

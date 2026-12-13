@@ -577,6 +577,7 @@
     "currentLocationTimeout": "位置情報の取得がタイムアウトしました。もう一度お試しください。",
     "currentLocationUnavailable": "現在地を取得できませんでした。",
     "currentLocationUnsupported": "このブラウザでは位置情報を利用できません。",
+    "saveHint": "駅・郵便番号を設定すると、次回の出発地にもなります。現在地は今回のみ使用します。",
     "setLocation": "場所を設定",
     "cancel": "キャンセル"
   },
@@ -589,11 +590,12 @@
     "when": "いつ行く？",
     "findTrips": "旅を探す",
     "refine": {
-      "button": "条件を絞る · {{count}}",
-      "title": "条件を絞る · {{count}}",
+      "defaults": "リセットすると2人・標準予算に戻ります。ここで予算を変えても通常の予算は変わりません。",
+      "button": "フィルター · {{count}}",
+      "title": "フィルター · {{count}}",
       "reset": "すべてリセット",
       "showTrips": "旅を表示",
-      "close": "条件設定を閉じる"
+      "close": "フィルターを閉じる"
     },
     "quickStart": {
       "label": "すぐに探す",

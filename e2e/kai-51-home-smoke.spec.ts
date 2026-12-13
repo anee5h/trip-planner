@@ -18,8 +18,8 @@ test("Home renders the hero with the product brand", async ({ page }) => {
 
 test("Home trip planner steppers are interactive", async ({ page }) => {
   await page.goto("/");
-  await page.getByRole("button", { name: /Refine ·/ }).click();
-  const refine = page.getByRole("dialog", { name: /Refine ·/ });
+  await page.getByRole("button", { name: /Filters ·/ }).click();
+  const refine = page.getByRole("dialog", { name: /Filters ·/ });
   const increaseParty = refine.getByRole("button", {
     name: "Increase party size",
   });
@@ -28,7 +28,7 @@ test("Home trip planner steppers are interactive", async ({ page }) => {
   await expect(
     refine.getByTestId("home-party-size").filter({ visible: true }),
   ).toHaveText("3");
-  await expect(refine).toHaveAttribute("aria-label", "Refine · 1");
+  await expect(refine).toHaveAttribute("aria-label", "Filters · 1");
 });
 
 test("Home search opens a destination result and navigates", async ({
