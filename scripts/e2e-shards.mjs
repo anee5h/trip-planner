@@ -37,6 +37,7 @@ const WEIGHTS = {
   "kai-85-date-selection": 80,
   "kai-51-home-smoke": 71,
   "kai-474-filters-desktop-layout": 10,
+  "i18n-lazy-japanese": 10,
   "kai-51-destination-details": 54,
   "kai-49-destinations-ja": 45,
   "kai-51-legal-pages": 37,
