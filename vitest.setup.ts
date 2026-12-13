@@ -56,11 +56,17 @@ vi.stubGlobal(
 // Some test files stub fetch themselves (Supabase etc.) and would break
 // this load; those tests don't need the lite catalogue (useTripSync now
 // uses destinations-meta), so a failed preload is tolerated here.
+import i18next from "i18next";
 import { loadLiteIndex } from "./src/shared/services/place/PlaceCatalog";
 import { loadRelationshipIndex } from "./src/shared/services/destination/DestinationRelationshipService";
-import i18n from "./src/i18n";
 beforeAll(async () => {
-  await i18n.loadLanguages("ja");
+  if (i18next.isInitialized) {
+    try {
+      await i18next.loadLanguages("ja");
+    } catch {
+      // tolerate tests that mock i18next
+    }
+  }
   try {
     await loadLiteIndex();
   } catch {
