@@ -1682,7 +1682,8 @@ export default function Destinations() {
           data-testid="explore-estimate-legend"
           className="-mt-3 mb-5 text-xs text-slate-500 dark:text-slate-300"
         >
-          {t("ui.provenance.estimatedLegend")}
+          <span aria-hidden="true">~ </span>
+          {t("ui.provenance.estimatedExplain")}
         </p>
       )}
 

@@ -946,7 +946,6 @@
     "mobileNav": "Mobile Navigation",
     "estimated": "est.",
     "provenance": {
-      "estimatedLegend": "\"~\" marks an estimate based on typical fares and prices, not a quoted price.",
       "estimatedExplain": "Based on typical fares and prices, not a quoted price.",
       "excludesTravel": "Excludes travel",
       "excludesTransport": "Excludes some transport"
