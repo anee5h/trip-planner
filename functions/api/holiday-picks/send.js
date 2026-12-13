@@ -102,7 +102,10 @@ async function fetchSupabaseUser(env, fetchImpl, userId) {
       headers: adminHeaders(env),
     },
   );
-  if (!res.ok) return null;
+  if (res.status === 404) return null;
+  if (!res.ok) {
+    throw new Error(`supabase_fetch_user_${res.status}`);
+  }
   const payload = await res.json();
   return payload?.user ?? payload ?? null;
 }
@@ -301,7 +304,18 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
   ) {
     return apiJson({ ok: false, error: "invalid_limit" }, 400);
   }
+  if (
+    "offset" in body &&
+    !(
+      typeof body.offset === "number" &&
+      Number.isInteger(body.offset) &&
+      body.offset >= 0
+    )
+  ) {
+    return apiJson({ ok: false, error: "invalid_offset" }, 400);
+  }
   const page = "page" in body ? body.page : 1;
+  const offset = "offset" in body ? body.offset : 0;
   const limit =
     "limit" in body ? Math.min(body.limit, MAX_BATCH_SIZE) : MAX_BATCH_SIZE;
 
@@ -324,8 +338,9 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
     (u) => isEligibleRecipient(u) && alreadySentCampaign(u, campaign),
   ).length;
   const skipped = users.length - eligibleOnPage.length;
-  const batch = eligibleOnPage.slice(0, limit);
-  const truncated = hasMorePages || eligibleOnPage.length > batch.length;
+  const batch = eligibleOnPage.slice(offset, offset + limit);
+  const truncated =
+    hasMorePages || eligibleOnPage.length > offset + batch.length;
 
   if (dryRun) {
     return apiJson(
@@ -421,9 +436,10 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
 
   const remainingOnPage = Math.max(
     0,
-    eligibleOnPage.length - (sent - recordFailed) - skippedLive,
+    eligibleOnPage.length - offset - (sent - recordFailed) - skippedLive,
   );
   const nextPage = remainingOnPage > 0 ? page : hasMorePages ? page + 1 : null;
+  const nextOffset = remainingOnPage > 0 ? offset + failed + recordFailed : 0;
 
   return apiJson(
     {
@@ -432,6 +448,7 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
       campaign,
       page,
       nextPage,
+      nextOffset,
       remainingOnPage,
       eligible: eligibleOnPage.length,
       alreadySent: alreadySentCount,

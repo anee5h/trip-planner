@@ -310,6 +310,49 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
     );
   });
 
+  it("counts transient Supabase user lookup errors as failed instead of skippedLive", async () => {
+    const user = {
+      id: "u-lookup-503",
+      email: "alice@example.com",
+      email_confirmed_at: "2026-12-01T00:00:00Z",
+      user_metadata: { emailNotifications: true },
+    };
+    const mockFetch = vi.fn(async (url, init) => {
+      const urlStr = String(url);
+      if (urlStr.includes("/auth/v1/admin/users?")) {
+        return new Response(JSON.stringify({ users: [user] }), { status: 200 });
+      }
+      if (
+        urlStr.endsWith("/auth/v1/admin/users/u-lookup-503") &&
+        init.method === "GET"
+      ) {
+        return new Response("upstream timeout", { status: 503 });
+      }
+      throw new Error(`unexpected fetch: ${init?.method} ${urlStr}`);
+    });
+    const req = new Request("https://meguruto.app/api/holiday-picks/send", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${VALID_ENV.HOLIDAY_PICKS_ADMIN_TOKEN}`,
+      },
+      body: JSON.stringify({ campaign: "hatsumode" }),
+    });
+    const res = await handleHolidayPicksSend(
+      { request: req, env: VALID_ENV },
+      mockFetch,
+    );
+    expect(res.status).toBe(200);
+    expect(await res.json()).toMatchObject({
+      ok: true,
+      sent: 0,
+      failed: 1,
+      remainingOnPage: 1,
+      nextPage: 1,
+      nextOffset: 1,
+    });
+  });
+
   it("sends only to confirmed opted-in accounts, re-checks opt-out live, records idempotency, and never leaks emails", async () => {
     const sentTo = [];
     const recordedSent = [];
