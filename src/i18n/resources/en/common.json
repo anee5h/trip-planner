@@ -909,6 +909,8 @@
     "wikipediaLoading": "Loading Wikipedia summary…",
     "wikipediaSummary": "Wikipedia Summary",
     "wikipediaUnavailable": "No additional Wikipedia article summary found for this destination.",
+    "partialForecast": "Forecasts are only available for the dates shown.",
+    "tripWeather": "Weather for your trip",
     "weatherLoading": "Loading weather forecast…",
     "weatherUnavailable": "Weather forecast unavailable",
     "dayPlan": {
@@ -1033,6 +1035,7 @@
     "curatedCollections": "Explore curated collections",
     "curatedGuides": "Curated travel guides",
     "collection": "Collection",
+    "unvisitedFirst": "Unvisited first",
     "allCollections": "All collections",
     "collectionNotFound": "Collection not found",
     "collectionNotFoundHint": "The curated collection you are looking for does not exist or has been relocated.",

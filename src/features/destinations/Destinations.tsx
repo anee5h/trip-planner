@@ -1,6 +1,7 @@
+import { getCollectionById } from "@/shared/data/collections";
 import { hasKnownFerryConnection } from "@/shared/services/transport/FerryTransportEstimator";
 import { lazy, Suspense, useState, useMemo, useEffect, useRef } from "react";
-import { useLocation, useSearchParams } from "react-router-dom";
+import { Link, useLocation, useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 
 import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
@@ -184,7 +185,8 @@ export default function Destinations() {
   // URL has NO budget params and an explicit TripContext exists, hydrate
   // Explore's budget controls FROM the context (never the Explore default,
   // whose serializer would write budget=any back over the preserved budget).
-  const { tripContext, hasExplicitTripContext } = useOptionalTripContext();
+  const { tripContext, hasExplicitTripContext, updateTripContext } =
+    useOptionalTripContext();
   const [initialExplorerState] = useState(() => {
     const parsed = parseDestinationSearchParams(searchParams);
     if (!budgetParamsPresent(searchParams) && hasExplicitTripContext) {
@@ -627,12 +629,18 @@ export default function Destinations() {
 
     // 0. Filter by Curated Collections (OR Semantics)
     if (selectedCollections.length > 0) {
-      result = result.filter((dest) => {
-        if (!dest.collections || dest.collections.length === 0) return false;
-        return dest.collections.some((m) =>
-          selectedCollections.includes(m.collectionId),
-        );
-      });
+      const curatedIds = new Set(
+        selectedCollections.flatMap(
+          (id) => getCollectionById(id)?.destinationIds ?? [],
+        ),
+      );
+      result = result.filter(
+        (dest) =>
+          curatedIds.has(dest.id) ||
+          dest.collections?.some((m) =>
+            selectedCollections.includes(m.collectionId),
+          ),
+      );
     }
 
     // 0.5. Filter by Region & Prefecture
@@ -1414,6 +1422,12 @@ export default function Destinations() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [filteredAndSortedDestinations, budgetKind]);
 
+  function changeTravelDate(next: string) {
+    setDate(next);
+    if (!next && date)
+      updateTripContext({ travelDate: null, dateSemantics: "any" });
+  }
+
   const resetFilters = () => {
     const defaults = DEFAULT_DESTINATION_EXPLORER_STATE;
     setSearchQuery(defaults.searchQuery);
@@ -1424,7 +1438,7 @@ export default function Destinations() {
     setSelectedAreas(defaults.selectedAreas);
     setIndoorMin(defaults.indoorMin);
     setSeason(defaults.season);
-    setDate(defaults.date);
+    changeTravelDate(defaults.date);
     setMaxBudget(defaults.maxBudget);
     setSortBy(defaults.sortBy);
     setCarMode(defaults.carMode);
@@ -1531,6 +1545,12 @@ export default function Destinations() {
         descriptionClassName="hidden sm:block"
         stackActionsOnMobile
       />
+      <Link
+        to="/collections"
+        className="inline-flex min-h-11 items-center text-sm font-semibold text-emerald-800 underline dark:text-emerald-300"
+      >
+        {t("ui.curatedCollections")}
+      </Link>
       <div className="mt-2 mb-6">
         <StationInput />
       </div>
@@ -1553,7 +1573,7 @@ export default function Destinations() {
         season={season}
         setSeason={setSeason}
         date={date}
-        setDate={setDate}
+        setDate={changeTravelDate}
         forecastMap={forecastMap}
         weatherUnavailable={explorerWeatherStatus === "error"}
         originLabel={
@@ -1632,9 +1652,12 @@ export default function Destinations() {
               <CalendarDays className="h-3.5 w-3.5 shrink-0" />
               <span className="truncate">
                 {localizeDateConditionSummary(
-                  travelDates.day2
-                    ? [travelDates.day1, travelDates.day2]
-                    : [travelDates.day1],
+                  travelDates.days ??
+                    [
+                      travelDates.day1,
+                      travelDates.day2,
+                      travelDates.day3,
+                    ].filter((day): day is string => !!day),
                   forecastMap,
                   locale,
                 )}

@@ -1,3 +1,6 @@
+import covers from "./covers.json";
+import { getPhotoCredit } from "@/shared/utils/photoCredit";
+import { PhotoCredit } from "@/features/destinations/components/PhotoCredit";
 import { Link } from "react-router-dom";
 import { CheckCircle2, ArrowRight } from "lucide-react";
 import { useTripStore } from "@/shared/hooks/useTripStore";
@@ -98,60 +101,80 @@ export default function CollectionsDirectory() {
             );
             const content = getCollectionContent(collection, locale);
 
+            const cover = covers[collection.id as keyof typeof covers];
+            const credit =
+              cover && getPhotoCredit(cover.imageMetadata, cover.heroImage);
             return (
-              <Link
+              <article
                 key={collection.id}
-                to={`/collections/${collection.slug}`}
-                className="group flex min-h-64 flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-shadow hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
+                className="overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800"
               >
-                <Badge
-                  variant="outline"
-                  className="w-fit text-xs font-bold uppercase tracking-wide"
-                >
-                  {getCollectionCategoryLabel(collection.category, locale)}
-                </Badge>
-                <h2 className="mt-3 text-2xl font-extrabold text-slate-900 transition-colors group-hover:text-emerald-700 dark:text-white dark:group-hover:text-emerald-400">
-                  {content.name}
-                </h2>
-                <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-                  {content.description}
-                </p>
-
-                <div className="mt-auto pt-5">
-                  <div className="mb-2 flex items-center justify-between text-xs font-bold md:text-[13px]">
-                    <span className="flex items-center gap-1.5 text-slate-700 dark:text-slate-300">
-                      <CheckCircle2 className="h-3.5 w-3.5 text-emerald-500" />
-                      {progress.visited} / {progress.total}{" "}
-                      {isUNESCOCollection
-                        ? t("ui.unescoVisited").toLowerCase()
-                        : t("ui.visited").toLowerCase()}
-                    </span>
-                    <span className="text-emerald-700 dark:text-emerald-300">
-                      {progress.percent}%
-                    </span>
-                  </div>
-                  <div className="h-1.5 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
-                    <div
-                      className="h-full rounded-full bg-emerald-700 transition-all duration-500"
-                      style={{ width: `${progress.percent}%` }}
+                {credit && (
+                  <div className="bg-slate-900 pb-2">
+                    <img
+                      loading="lazy"
+                      alt=""
+                      className="h-40 w-full object-cover"
+                      src={cover.heroImage}
                     />
+                    <div className="px-3">
+                      <PhotoCredit credit={credit} />
+                    </div>
                   </div>
-                  <div className="mt-4 flex items-center justify-between text-xs font-bold text-emerald-700 dark:text-emerald-300 md:text-[13px]">
-                    <span>
-                      {isUNESCOCollection
-                        ? t("ui.unescoSummary", {
-                            properties: destinationGroups.length,
-                            places: destinations.length,
-                          })
-                        : `${destinations.length} ${t("ui.destinations")}`}
-                    </span>
-                    <span className="inline-flex items-center gap-1">
-                      {t("ui.viewCollection")}{" "}
-                      <ArrowRight className="h-3.5 w-3.5" />
-                    </span>
+                )}
+                <Link
+                  to={`/collections/${collection.slug}`}
+                  className="group flex min-h-64 flex-col bg-white p-5 shadow-sm transition-shadow hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
+                >
+                  <Badge
+                    variant="outline"
+                    className="w-fit text-xs font-bold uppercase tracking-wide"
+                  >
+                    {getCollectionCategoryLabel(collection.category, locale)}
+                  </Badge>
+                  <h2 className="mt-3 text-2xl font-extrabold text-slate-900 transition-colors group-hover:text-emerald-700 dark:text-white dark:group-hover:text-emerald-400">
+                    {content.name}
+                  </h2>
+                  <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                    {content.description}
+                  </p>
+
+                  <div className="mt-auto pt-5">
+                    <div className="mb-2 flex items-center justify-between text-xs font-bold md:text-[13px]">
+                      <span className="flex items-center gap-1.5 text-slate-700 dark:text-slate-300">
+                        <CheckCircle2 className="h-3.5 w-3.5 text-emerald-500" />
+                        {progress.visited} / {progress.total}{" "}
+                        {isUNESCOCollection
+                          ? t("ui.unescoVisited").toLowerCase()
+                          : t("ui.visited").toLowerCase()}
+                      </span>
+                      <span className="text-emerald-700 dark:text-emerald-300">
+                        {progress.percent}%
+                      </span>
+                    </div>
+                    <div className="h-1.5 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
+                      <div
+                        className="h-full rounded-full bg-emerald-700 transition-all duration-500"
+                        style={{ width: `${progress.percent}%` }}
+                      />
+                    </div>
+                    <div className="mt-4 flex items-center justify-between text-xs font-bold text-emerald-700 dark:text-emerald-300 md:text-[13px]">
+                      <span>
+                        {isUNESCOCollection
+                          ? t("ui.unescoSummary", {
+                              properties: destinationGroups.length,
+                              places: destinations.length,
+                            })
+                          : `${destinations.length} ${t("ui.destinations")}`}
+                      </span>
+                      <span className="inline-flex items-center gap-1">
+                        {t("ui.viewCollection")}{" "}
+                        <ArrowRight className="h-3.5 w-3.5" />
+                      </span>
+                    </div>
                   </div>
-                </div>
-              </Link>
+                </Link>
+              </article>
             );
           })}
         </div>

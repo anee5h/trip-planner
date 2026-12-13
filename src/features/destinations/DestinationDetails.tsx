@@ -38,6 +38,7 @@ import type {
 } from "@/shared/types/destination";
 import { getLocalizedOpeningHours } from "./destinationOpeningHours";
 import {
+  getTripDays,
   isOvernightDuration,
   normalizeTripDuration,
   type TripDuration,
@@ -698,10 +699,13 @@ export default function DestinationDetails() {
   const {
     forecast,
     loading,
+    partial: partialForecast,
     error: weatherError,
   } = useWeekendWeather(
     destination?.coordinates?.lat,
     destination?.coordinates?.lng,
+    activeTravelDate,
+    getTripDays(duration),
   );
 
   /**
@@ -2199,6 +2203,7 @@ export default function DestinationDetails() {
               getDestinationRating={getDestinationRating}
               localizedDestination={localizedDestination}
               loading={loading}
+              partialForecast={partialForecast}
               weatherError={weatherError}
               forecast={forecast}
               activeTravelDate={activeTravelDate}

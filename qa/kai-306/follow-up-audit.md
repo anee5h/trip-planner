@@ -576,3 +576,23 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Adjudication (manual): Removed the unsupported 120-works claim from both EN and JA descriptions, accurately distinguishing around 100 outdoor sculptures from indoor galleries such as the Picasso Pavilion, and aligned content.en/ja.openingHours with the verified year-round schedule.
 - Source (2026-12-08): [https://www.hakone-oam.or.jp/en/permanentexhibits/](https://www.hakone-oam.or.jp/en/permanentexhibits/) — Official permanent exhibitions page states that some 100 masterpieces by modern and contemporary masters including Rodin and Moore are exhibited in the outdoor garden, separate from the indoor Picasso Collection.
 - Source (2026-12-08): [https://www.hakone-oam.or.jp/en/info/](https://www.hakone-oam.or.jp/en/info/) — Official visit page confirms museum hours 09:00–17:00, 365 days/year, with last admission 30 minutes before closing.
+
+## 13. KAI-489 — Ginza and Ghibli Museum introductions
+
+- Date: 2026-12-13.
+- Reason: Replace generic introductions with bilingual visitor information. Follow up on similar scenic destination text for Disneyland, DisneySea and Ikebukuro.
+- Related PR: [KAI-489](https://github.com/anee5h/trip-planner/pull/676) (Open for review).
+- Canonical SHA-256: `792c004420f0` → `1e943dabc31e`.
+- Revert: no.
+
+- Source (2026-12-13): [https://www.ghibli-museum.jp/en/tickets/](https://www.ghibli-museum.jp/en/tickets/).
+- Source (2026-12-13): [https://www.ghibli-museum.jp/en/films/](https://www.ghibli-museum.jp/en/films/).
+- Source (2026-12-13): [https://www.gotokyo.org/en/spot/43/index.html](https://www.gotokyo.org/en/spot/43/index.html).
+
+### ginza-urban
+
+- Changed paths: `description`, `editorial.sources`, `editorial.fieldSources.description`, `editorial.changes`, `content.en.description`, `content.ja.description`.
+
+### ghibli-museum
+
+- Changed paths: `description`, `reservation`, `editorial.sources`, `editorial.fieldSources.description`, `editorial.fieldSources.reservation`, `editorial.changes`, `content.en.description`, `content.en.reservation`, `content.ja.description`, `content.ja.reservation`, `reservationJa`.

@@ -7,7 +7,7 @@ import { MemoryRouter } from "react-router-dom";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import type { Destination } from "@/shared/types/destination";
 import type { TripDuration } from "@/shared/types/tripDuration";
-import { orderRecentlyViewedDestinations } from "../../services/HomeRailService";
+import { selectPersonalRail } from "../../services/HomeRailService";
 import RecentlyViewedRail from "../RecentlyViewedRail";
 
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
@@ -114,37 +114,31 @@ describe("RecentlyViewedRail", () => {
     expect(container.textContent).not.toContain("Continue exploring");
   });
 
-  it("prefers recent destinations outside Top matches when alternatives exist", () => {
-    const recentDestinations = [
-      { id: "top-match", name: "Top match" },
-      { id: "alternative", name: "Alternative" },
-    ] as Destination[];
-    const container = renderRail(
-      orderRecentlyViewedDestinations(recentDestinations, ["top-match"]),
-    );
-
+  it("excludes duplicates, top matches and trips outside the applied half-day pool", () => {
+    const eligible = ["top", "A", "B", "C"].map((id) => ({
+      id,
+      name: id,
+    })) as Destination[];
+    const ids = ["top", "long-trip", "B", "B", "A", "C"];
+    const selected = selectPersonalRail(ids, eligible, ["top"]);
+    expect(selected.map((place) => place.id)).toEqual(["B", "A", "C"]);
+    expect(selectPersonalRail(ids.slice(0, -1), eligible, ["top"])).toEqual([]);
+    const container = renderRail(selected, "halfDay");
     expect(
       Array.from(container.querySelectorAll('a[href^="/destinations/"]')).map(
         (link) => link.textContent,
       ),
-    ).toEqual(["Alternative", "Top match"]);
+    ).toEqual(["B", "A", "C"]);
   });
+});
 
-  it("exposes Continue Exploring IDs for discovery-rail deduplication", () => {
-    const ordered = orderRecentlyViewedDestinations(
-      [
-        { id: "A", name: "A" },
-        { id: "B", name: "B" },
-        { id: "C", name: "C" },
-      ] as Destination[],
-      [],
-    );
-
-    const container = renderRail(ordered);
-    expect(
-      Array.from(container.querySelectorAll('a[href^="/destinations/"]')).map(
-        (link) => link.getAttribute("href")?.split("/").pop(),
-      ),
-    ).toEqual(["A", "B", "C"]);
-  });
+it("keeps one or two personal saves while excluding already visible places", () => {
+  const places = ["A", "B", "C"].map((id) => ({
+    id,
+    name: id,
+  })) as Destination[];
+  expect(selectPersonalRail(["A", "B"], places, [], 1)).toEqual(
+    places.slice(0, 2),
+  );
+  expect(selectPersonalRail(["A", "B"], places, ["A"], 1)).toEqual([places[1]]);
 });

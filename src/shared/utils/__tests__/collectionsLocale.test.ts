@@ -15,6 +15,8 @@ describe("localized collection membership", () => {
       const enDestinations = getDestinationsForCollection(collection.id, "en");
       const jaDestinations = getDestinationsForCollection(collection.id, "ja");
       const enIds = enDestinations.map((d) => d.id).sort();
+      if (collection.destinationIds)
+        expect(enIds).toEqual([...collection.destinationIds].sort());
       const jaIds = jaDestinations.map((d) => d.id).sort();
       expect(jaIds).toEqual(enIds);
     }
@@ -46,7 +48,7 @@ describe("localized collection membership", () => {
 
   it("provides authentic Japanese names and descriptions for all 25 collections", () => {
     const collections = getCollections();
-    expect(collections).toHaveLength(24);
+    expect(collections).toHaveLength(26);
 
     for (const collection of collections) {
       const jaContent = getCollectionContent(collection, "ja");
@@ -203,4 +205,38 @@ describe("localized collection membership", () => {
     expect(kyoto?.name).toBe("古都京都の文化財（京都市、宇治市、大津市）");
     expect(kyoto?.destinations).toHaveLength(8);
   });
+});
+
+import covers from "@/features/collections/covers.json";
+import catalogue from "@/shared/data/destinations-index.json";
+import { getPhotoCredit } from "../photoCredit";
+
+it("uses a credited member photo in each collection and keeps the original attribution", () => {
+  for (const collection of getCollections()) {
+    const cover = covers[collection.id as keyof typeof covers];
+    const record = catalogue.find((place) => place.id === cover.id);
+    expect(record).toMatchObject(cover);
+    expect(getPhotoCredit(cover.imageMetadata, cover.heroImage)).toBeTruthy();
+    expect(
+      getDestinationsForCollection(collection.id).some(
+        (place) => place.id === cover.id,
+      ),
+    ).toBe(true);
+  }
+});
+it("keeps the walking route in editorial order in both languages", () => {
+  for (const locale of ["en", "ja"] as const) {
+    expect(
+      getDestinationsForCollection("harajuku-shibuya", locale).map(
+        (place) => place.id,
+      ),
+    ).toEqual([
+      "meiji-jingu",
+      "harajuku-takeshita-street",
+      "shibuya-crossing-hachiko",
+    ]);
+    expect(getDestinationsForCollection("ueno-museums", locale)).toHaveLength(
+      3,
+    );
+  }
 });
