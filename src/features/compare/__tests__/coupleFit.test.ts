@@ -8,7 +8,9 @@ describe("coupleFitFor", () => {
     [7.9, "good"],
     [6, "good"],
     [5.9, "fair"],
-    [1, "fair"],
+    [4, "fair"],
+    [3.9, "low"],
+    [1, "low"],
   ])("maps %s to %s", (rating, expected) => {
     expect(coupleFitFor(rating)).toBe(expected);
   });
