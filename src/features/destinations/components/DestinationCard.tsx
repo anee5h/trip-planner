@@ -210,8 +210,16 @@ function DestinationCard({
   const locationLabelWithoutType = localizedParent
     ? `${area ? area.name[locale] : localizedParent.name}${area ? ` · ${localizedParent.name}` : ""}`
     : formatPrefecture(destination.prefecture, locale);
-  // The kind already shows as the image badge; repeating it here made two labels.
-  const locationLabel = locationLabelWithoutType;
+  const typeLabel = destination.kind
+    ? localizePlaceLabel(destination.kind, locale)
+    : null;
+  // The kind shows as the image badge on single-place cards (default and saved
+  // variants alike); repeating it here made two labels. Group cards show their
+  // group badge instead, so they keep the type in the subtitle.
+  const locationLabel =
+    virtualGroup || wardGroup
+      ? [locationLabelWithoutType, typeLabel].filter(Boolean).join(" · ")
+      : locationLabelWithoutType;
   const location = useLocation();
   const {
     isVisited,
