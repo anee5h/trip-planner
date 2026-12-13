@@ -1,3 +1,4 @@
+import { preferredScrollBehavior } from "@/shared/utils/scrollBehavior";
 import { Link } from "react-router-dom";
 import { useEffect, useMemo, useState } from "react";
 import type { Destination } from "@/shared/types/destination";
@@ -247,8 +248,8 @@ export default function HeavyHome({
     if (!liteReady) return;
     const element = document.getElementById("recommendations");
     if (!element) return;
-    element.scrollIntoView?.({ behavior: "smooth" });
-    element.focus();
+    element.scrollIntoView?.({ behavior: preferredScrollBehavior() });
+    element.focus({ preventScroll: true });
     onActionConsumed(pendingAction.id);
   }, [
     pendingAction,

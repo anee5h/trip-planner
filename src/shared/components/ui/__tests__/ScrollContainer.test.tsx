@@ -3,7 +3,7 @@
  */
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { ScrollContainer } from "../ScrollContainer";
 
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
@@ -12,6 +12,7 @@ let root: Root | undefined;
 let host: HTMLDivElement | undefined;
 
 afterEach(() => {
+  vi.unstubAllGlobals();
   if (root) act(() => root!.unmount());
   host?.remove();
   root = undefined;
@@ -53,6 +54,27 @@ function refresh(region: HTMLElement) {
 }
 
 describe("ScrollContainer", () => {
+  it("uses the current motion preference on every rail click", () => {
+    const region = renderRail();
+    const scrollBy = vi.fn();
+    region.scrollBy = scrollBy;
+    let reduce = false;
+    vi.stubGlobal("matchMedia", (query: string) => ({
+      matches: reduce && query === "(prefers-reduced-motion: reduce)",
+    }));
+    refresh(region);
+    const next = host!.querySelector<HTMLButtonElement>(
+      'button[aria-label="Scroll right"]',
+    )!;
+    act(() => next.click());
+    reduce = true;
+    act(() => next.click());
+    expect(scrollBy.mock.calls).toEqual([
+      [{ left: 400, behavior: "smooth" }],
+      [{ left: 400, behavior: "instant" }],
+    ]);
+  });
+
   it("does not show navigation when content fits", () => {
     const region = renderRail();
     Object.defineProperty(region, "scrollWidth", {
