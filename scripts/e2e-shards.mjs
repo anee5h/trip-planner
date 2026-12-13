@@ -110,6 +110,7 @@ const BINS = {
     "kai-85-date-selection",
     "kai-51-home-smoke",
     "kai-474-filters-desktop-layout",
+    "i18n-lazy-japanese",
     "kai-51-destination-details",
     "kai-49-destinations-ja",
     "kai-51-legal-pages",
