@@ -407,7 +407,7 @@ export default function MyTrips() {
       <div className="flex items-center gap-2 border-b border-slate-200 pb-2 dark:border-slate-800 sm:pb-3">
         <Link
           to="/my-trips"
-          className={`flex items-center gap-2 px-4 py-2.5 sm:py-2 min-h-[44px] sm:min-h-[36px] rounded-xl text-xs font-bold transition-all ${
+          className={`flex items-center gap-2 px-4 py-2.5 sm:py-2 min-h-[44px] sm:min-h-[36px] rounded-control text-xs font-semibold transition-all ${
             !isBucketListRoute
               ? "bg-emerald-700 text-white shadow-sm"
               : "bg-slate-100 dark:bg-slate-800/60 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700"
@@ -418,7 +418,7 @@ export default function MyTrips() {
         </Link>
         <Link
           to="/bucket-list"
-          className={`flex items-center gap-2 px-4 py-2.5 sm:py-2 min-h-[44px] sm:min-h-[36px] rounded-xl text-xs font-bold transition-all ${
+          className={`flex items-center gap-2 px-4 py-2.5 sm:py-2 min-h-[44px] sm:min-h-[36px] rounded-control text-xs font-semibold transition-all ${
             isBucketListRoute
               ? "bg-emerald-700 text-white shadow-sm"
               : "bg-slate-100 dark:bg-slate-800/60 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700"
@@ -435,21 +435,11 @@ export default function MyTrips() {
             ? `${t("ui.bucketList")} (${activeCount})`
             : `${t("ui.itineraries")} (${trips.length})`
         }
-        subtitle={
-          activeTab === "bucketlist"
-            ? t("ui.savedDestinations")
-            : t("ui.travelPlanner")
-        }
-        description={
-          activeTab === "bucketlist"
-            ? t("ui.emptyBucketListHint")
-            : t("ui.noItinerariesHint")
-        }
         actions={
           activeTab === "planned" && trips.length > 0 ? (
             <Button
               onClick={(event) => requestNewTrip(event.currentTarget)}
-              className="bg-emerald-700 hover:bg-emerald-800 text-white rounded-full font-bold px-6 shadow-md"
+              className="bg-emerald-700 hover:bg-emerald-800 text-white rounded-control font-semibold px-6 shadow-sm"
             >
               <Plus className="w-4 h-4 mr-1.5" />
               {t("ui.newTrip")}
@@ -464,7 +454,7 @@ export default function MyTrips() {
       {activeTab === "planned" && (
         <div className="space-y-6">
           {trips.length === 0 ? (
-            <div className="mx-auto max-w-2xl rounded-3xl border border-dashed border-slate-200 bg-slate-50 px-5 py-12 text-center dark:border-slate-800 dark:bg-slate-900/50">
+            <div className="mx-auto max-w-2xl rounded-card border border-dashed border-slate-200 bg-slate-50 px-5 py-12 text-center dark:border-slate-800 dark:bg-slate-900/50">
               <Calendar className="mx-auto mb-5 size-14 text-slate-300 dark:text-slate-700" />
               <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-3">
                 {t("ui.noItineraries")}
@@ -476,7 +466,7 @@ export default function MyTrips() {
                 <Button
                   onClick={(event) => requestNewTrip(event.currentTarget)}
                   size="lg"
-                  className="rounded-full bg-emerald-700 px-6 font-bold text-white shadow-md hover:bg-emerald-800"
+                  className="rounded-control bg-emerald-700 px-6 font-bold text-white shadow-sm hover:bg-emerald-800"
                 >
                   <Plus className="mr-2 size-4" />
                   {t("ui.planFirstTrip")}
@@ -485,7 +475,7 @@ export default function MyTrips() {
                   <Button
                     variant="outline"
                     size="lg"
-                    className="w-full rounded-full font-bold sm:w-auto"
+                    className="w-full rounded-control font-semibold sm:w-auto"
                   >
                     <Compass className="mr-2 size-4" />
                     {t("ui.startFromRecommendations")}
@@ -495,7 +485,7 @@ export default function MyTrips() {
                   <Button
                     variant="outline"
                     size="lg"
-                    className="w-full rounded-full font-bold sm:w-auto"
+                    className="w-full rounded-control font-semibold sm:w-auto"
                   >
                     <Bookmark className="mr-2 size-4" />
                     {t("ui.buildFromSavedDestination")}
@@ -568,7 +558,7 @@ export default function MyTrips() {
                 onChange={(event) => setSavedSearch(event.target.value)}
                 aria-label={t("ui.bucketListSearchLabel")}
                 placeholder={t("ui.bucketListSearchPlaceholder")}
-                className="h-11 rounded-xl border-slate-200 bg-white pl-10 pr-12 text-sm shadow-sm dark:border-slate-700 dark:bg-slate-900"
+                className="h-11 rounded-control border-slate-200 bg-white pl-10 pr-12 text-sm shadow-sm dark:border-slate-700 dark:bg-slate-900"
               />
               {savedSearch && (
                 <button
@@ -583,7 +573,7 @@ export default function MyTrips() {
             </div>
           )}
           {favoriteDestinations.length === 0 ? (
-            <div className="text-center py-20 bg-slate-50 dark:bg-slate-900/50 rounded-3xl border border-dashed border-slate-200 dark:border-slate-800 max-w-2xl mx-auto">
+            <div className="text-center py-20 bg-slate-50 dark:bg-slate-900/50 rounded-card border border-dashed border-slate-200 dark:border-slate-800 max-w-2xl mx-auto">
               <Bookmark className="w-16 h-16 mx-auto text-slate-300 dark:text-slate-700 mb-6" />
               <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-3">
                 {t("ui.emptyBucketList")}
@@ -592,7 +582,7 @@ export default function MyTrips() {
                 {t("ui.emptyBucketListHint")}
               </p>
               <Link to="/destinations">
-                <Button className="bg-emerald-700 hover:bg-emerald-800 text-white rounded-full font-bold px-8 shadow-md">
+                <Button className="bg-emerald-700 hover:bg-emerald-800 text-white rounded-control font-semibold px-8 shadow-sm">
                   <Sparkles className="w-4 h-4 mr-2" />
                   {t("ui.exploreDestinations")}
                 </Button>
@@ -637,7 +627,7 @@ export default function MyTrips() {
                         setFitModuleFailed(false);
                         retryFull();
                       }}
-                      className="mt-3 min-h-11 rounded-full bg-emerald-700 px-4 text-sm font-bold text-white"
+                      className="mt-3 min-h-11 rounded-control bg-emerald-700 px-4 text-sm font-bold text-white"
                     >
                       {t("ui.retry", "Retry")}
                     </button>

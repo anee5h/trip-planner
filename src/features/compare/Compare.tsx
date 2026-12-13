@@ -236,7 +236,7 @@ export default function Compare() {
         <div
           role="alert"
           data-details-error
-          className="flex flex-col items-center justify-center py-20 bg-red-50 dark:bg-red-950/30 rounded-2xl border border-red-200 dark:border-red-900/50 text-center px-4"
+          className="flex flex-col items-center justify-center py-20 bg-red-50 dark:bg-red-950/30 rounded-card border border-red-200 dark:border-red-900/50 text-center px-4"
         >
           <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
             {t("home.matchesErrorTitle", "Couldn't load destinations")}
@@ -250,7 +250,7 @@ export default function Compare() {
           <button
             type="button"
             onClick={retryCompare}
-            className="mt-4 rounded-xl bg-emerald-600 px-4 py-2 text-sm font-bold text-white hover:bg-emerald-700"
+            className="mt-4 min-h-11 rounded-control bg-emerald-700 px-4 py-2 text-sm font-bold text-white hover:bg-emerald-800"
           >
             {t("ui.retry", "Retry")}
           </button>
@@ -263,7 +263,7 @@ export default function Compare() {
     return (
       <div className={COMPARE_PAGE_CLASS}>
         <PageHeader title={`${t("ui.compare")} ${t("ui.destinations")}`} />
-        <div className="flex flex-col items-center justify-center py-20 bg-slate-50 dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800">
+        <div className="flex flex-col items-center justify-center py-20 bg-slate-50 dark:bg-slate-900 rounded-card border border-slate-200 dark:border-slate-800">
           <div
             aria-hidden="true"
             className="h-10 w-10 animate-spin rounded-full border-4 border-emerald-500/30 border-t-emerald-500"
@@ -280,7 +280,7 @@ export default function Compare() {
     return (
       <div className={COMPARE_PAGE_CLASS}>
         <PageHeader title={`${t("ui.compare")} ${t("ui.destinations")}`} />
-        <div className="flex flex-col items-center justify-center py-20 bg-slate-50 dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800">
+        <div className="flex flex-col items-center justify-center py-20 bg-slate-50 dark:bg-slate-900 rounded-card border border-slate-200 dark:border-slate-800">
           <div className="w-16 h-16 bg-emerald-100 text-emerald-700 rounded-full flex items-center justify-center mb-4">
             <Map className="w-8 h-8" />
           </div>
@@ -386,7 +386,7 @@ export default function Compare() {
                     <button
                       onClick={() => toggleCompare(dest.id)}
                       aria-label={t("compare.removeFromCompareList")}
-                      className="absolute top-2 right-2 p-1 text-slate-500 hover:text-red-500 rounded-md opacity-0 group-hover:opacity-100 transition-opacity"
+                      className="absolute top-2 right-2 z-10 grid size-11 place-items-center rounded-full bg-background text-foreground shadow-sm hover:text-red-700 focus-visible:ring-2 focus-visible:ring-ring dark:hover:text-red-300"
                       title={t("compare.removeFromCompareList")}
                     >
                       <Trash2 className="w-4 h-4" />
@@ -395,7 +395,7 @@ export default function Compare() {
                       <img
                         src={localized.heroImage}
                         alt={photoSubject(localized, locale) ?? localized.name}
-                        className="w-full h-32 object-cover rounded-md mb-3"
+                        className="w-full h-32 object-cover rounded-image mb-3"
                       />
                     </div>
                     <div className="font-bold text-lg text-slate-900 dark:text-white">
@@ -586,12 +586,12 @@ export default function Compare() {
           return (
             <div
               key={dest.id}
-              className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 shadow-sm relative space-y-4"
+              className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-card p-5 shadow-sm relative space-y-4"
             >
               <button
                 onClick={() => toggleCompare(dest.id)}
                 aria-label={t("compare.removeFromCompareList")}
-                className="absolute top-4 right-4 p-1.5 bg-red-50 dark:bg-red-950/50 text-red-500 rounded-full hover:scale-105 transition-transform"
+                className="absolute top-3 right-3 grid size-11 place-items-center rounded-full text-slate-600 hover:bg-red-50 hover:text-red-700 focus-visible:ring-2 focus-visible:ring-ring dark:text-slate-300 dark:hover:bg-red-950"
                 title={t("compare.removeFromCompareList")}
               >
                 <Trash2 className="w-4 h-4" />
@@ -601,9 +601,9 @@ export default function Compare() {
                 <img
                   src={localized.heroImage}
                   alt={photoSubject(localized, locale) ?? localized.name}
-                  className="w-24 h-24 object-cover rounded-2xl"
+                  className="size-20 shrink-0 object-cover rounded-image sm:size-24"
                 />
-                <div>
+                <div className="min-w-0 pr-9 [overflow-wrap:anywhere]">
                   <h3 className="font-bold text-lg text-slate-950 dark:text-white">
                     {localized.name}
                   </h3>
