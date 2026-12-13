@@ -36,6 +36,7 @@ const WEIGHTS = {
   "kai-94-beta-version-email": 81,
   "kai-85-date-selection": 80,
   "kai-51-home-smoke": 71,
+  "kai-474-filters-desktop-layout": 10,
   "kai-51-destination-details": 54,
   "kai-49-destinations-ja": 45,
   "kai-51-legal-pages": 37,
@@ -107,6 +108,7 @@ const BINS = {
   4: [
     "kai-85-date-selection",
     "kai-51-home-smoke",
+    "kai-474-filters-desktop-layout",
     "kai-51-destination-details",
     "kai-49-destinations-ja",
     "kai-51-legal-pages",
