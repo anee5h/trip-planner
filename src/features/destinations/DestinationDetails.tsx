@@ -608,6 +608,7 @@ export default function DestinationDetails() {
   // unmount. Without the cleanup, navigating Home -> destination -> Home
   // leaves the destination title/description active on the Home page.
   useEffect(() => {
+    if (destLoading) return;
     if (!localizedDestination) {
       setPageMeta(`${copy.notFound}${TITLE_SUFFIX}`);
       return restorePageMeta;
@@ -617,7 +618,7 @@ export default function DestinationDetails() {
       localizedDestination.description,
     );
     return restorePageMeta;
-  }, [localizedDestination, copy.notFound]);
+  }, [destLoading, localizedDestination, copy.notFound]);
 
   const requestTripSave = (payload: PendingItinerarySave) => {
     if (user) {
