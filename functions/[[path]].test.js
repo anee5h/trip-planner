@@ -176,4 +176,44 @@ describe("[[path]] catch-all Function: Markdown negotiation & prerendered pages"
     expect(typeof payload.message).toBe("string");
     expect(typeof payload.hint).toBe("string");
   });
+
+  it("serves prerendered JA seasonal guides, noindex EN guide shells, and 404 for unknown guide slugs (KAI-389)", async () => {
+    const guideAssets = {
+      ...ASSETS,
+      "/ja/guides/tokyo-winter/index.html":
+        '<!doctype html><html lang="ja"><body><main data-prerender="ja-guide">東京冬</main></body></html>',
+    };
+
+    const jaRes = await onRequest(
+      makeContext(
+        "https://meguruto.app/ja/guides/tokyo-winter",
+        "text/html",
+        guideAssets,
+      ),
+    );
+    expect(jaRes.status).toBe(200);
+    expect(jaRes.headers.get("X-Robots-Tag")).toBeNull();
+    expect(await jaRes.text()).toContain('data-prerender="ja-guide"');
+
+    const enRes = await onRequest(
+      makeContext(
+        "https://meguruto.app/guides/tokyo-winter",
+        "text/html",
+        guideAssets,
+      ),
+    );
+    expect(enRes.status).toBe(200);
+    expect(enRes.headers.get("X-Robots-Tag")).toBe("noindex");
+    expect(await enRes.text()).toContain('<div id="root"></div>');
+
+    const unknownRes = await onRequest(
+      makeContext(
+        "https://meguruto.app/ja/guides/unknown-guide",
+        "text/html",
+        guideAssets,
+      ),
+    );
+    expect(unknownRes.status).toBe(404);
+    expect(unknownRes.headers.get("X-Robots-Tag")).toBe("noindex, follow");
+  });
 });
