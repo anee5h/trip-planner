@@ -719,6 +719,63 @@ export function TripCostBreakdownWidget({
           </div>
         </div>
 
+        {!isExpanded &&
+          (originTransportRange || localTransportRange || admissionRange) && (
+            <dl
+              data-testid="party-cost-components"
+              className="space-y-1 text-sm"
+            >
+              <dt className="font-semibold">
+                {t("planner.budgetEstimate.partyCosts", { count: partySize })}
+                {budgetTier && ` · ${t(`home.budgets.${budgetTier}`)}`}
+              </dt>
+              <dd>
+                {originTransportRange && (
+                  <p>
+                    {t("planner.budgetEstimate.originTravel")} ·{" "}
+                    {formatLocalizedJPYRange(originTransportRange, locale)}
+                  </p>
+                )}
+                {localTransportRange && (
+                  <p>
+                    {t("planner.budgetEstimate.localTransport")} ·{" "}
+                    {formatLocalizedJPYRange(localTransportRange, locale)}
+                  </p>
+                )}
+                {admissionRange && (
+                  <p>
+                    {t("planner.budgetEstimate.admissionTickets")} ·{" "}
+                    {formatLocalizedJPYRange(admissionRange, locale)}
+                  </p>
+                )}
+                {admissionPricingNote && admissionRange && (
+                  <p className="text-xs">{admissionPricingNote}</p>
+                )}
+              </dd>
+            </dl>
+          )}
+        <details
+          key={JSON.stringify([destination.id, visitDate, partySize, duration])}
+          className="text-sm"
+        >
+          <summary className="cursor-pointer py-2 font-semibold">
+            {t("planner.budgetEstimate.optionalSpending")}
+          </summary>
+          <p className="mb-2 text-xs">
+            {t("planner.budgetEstimate.optionalScope")}
+          </p>
+          <label className="flex flex-wrap items-center gap-2">
+            {t("planner.budgetEstimate.extraPartyYen")}
+            <input
+              type="number"
+              min="0"
+              step="1"
+              inputMode="numeric"
+              autoComplete="off"
+              className="w-36 rounded-lg border bg-transparent p-2 text-base"
+            />
+          </label>
+        </details>
         {isExpanded && (
           <div className="pt-4 border-t border-slate-100 dark:border-slate-800 space-y-6 animate-in fade-in duration-200">
             <div className="flex items-center justify-between">

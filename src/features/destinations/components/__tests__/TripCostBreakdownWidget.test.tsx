@@ -517,6 +517,25 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     expect(estimateSpy).toHaveBeenCalledTimes(1);
   });
 
+  it("shows the party components before expansion and keeps extra spending separate", () => {
+    const container = renderWidget({ partySize: 2 });
+    const costs = container.querySelector(
+      '[data-testid="party-cost-components"]',
+    );
+    expect(costs?.textContent).toContain("800");
+    expect(costs?.textContent).toContain("3,000");
+    const total = container.querySelector('[data-testid="trip-cost-total"]');
+    const before = total?.textContent;
+    expect(before).toBeTruthy();
+    const input = container.querySelector<HTMLInputElement>("details input")!;
+    input.value = "4500";
+    act(() => {
+      input.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+    expect(total?.textContent).toBe(before);
+    expect(costs?.textContent).not.toContain("4,500");
+  });
+
   it("DisneySea variable admission is disclosed at the collapsed and expanded boundary in EN/JA", () => {
     const disneySea = (destinations as unknown as Destination[]).find(
       (destination) => destination.id === "disneysea",
