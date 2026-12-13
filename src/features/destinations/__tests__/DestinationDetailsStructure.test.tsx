@@ -227,4 +227,43 @@ describe("DestinationDetails section structure (KAI-439a characterisation)", () 
       expect(outline()).toMatchSnapshot();
     },
   );
+
+  it("keeps secondary actions behind an accessible More button and shows up to three tags on phones", async () => {
+    render("/destinations/kamakura-city");
+    await act(async () => {
+      await flush(120);
+    });
+    const more = host.querySelector<HTMLButtonElement>(
+      'button[aria-controls="detail-secondary-actions"]',
+    );
+    const group = host.querySelector("#detail-secondary-actions");
+    expect(more?.getAttribute("aria-expanded")).toBe("false");
+    expect(group?.getAttribute("data-open")).toBe("false");
+    expect(group?.className).toContain("hidden");
+
+    act(() => more?.click());
+    expect(more?.getAttribute("aria-expanded")).toBe("true");
+    expect(group?.className).toContain("grid");
+    expect(group?.querySelectorAll("button").length).toBeGreaterThanOrEqual(3);
+
+    more?.focus();
+    act(() => {
+      group
+        ?.querySelector("button")
+        ?.dispatchEvent(
+          new KeyboardEvent("keydown", { key: "Escape", bubbles: true }),
+        );
+    });
+    expect(more?.getAttribute("aria-expanded")).toBe("false");
+    expect(document.activeElement).toBe(more);
+
+    const tags = [
+      ...host.querySelectorAll('[class*="px-2.5"][class*="bg-white/10"]'),
+    ];
+    const shownOnPhone = tags.filter(
+      (tag) => !tag.className.split(" ").includes("hidden"),
+    );
+    expect(shownOnPhone.length).toBeGreaterThan(0);
+    expect(shownOnPhone.length).toBeLessThanOrEqual(3);
+  });
 });

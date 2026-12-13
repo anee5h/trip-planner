@@ -120,6 +120,7 @@ import {
   Landmark,
   House,
   Building2,
+  Ellipsis,
 } from "lucide-react";
 import { getFlightTransportEstimate } from "@/shared/services/transport/FlightTransportEstimator";
 import { getFerryTransportEstimate } from "@/shared/services/transport/FerryTransportEstimator";
@@ -554,6 +555,8 @@ export default function DestinationDetails() {
     return () => window.removeEventListener("popstate", closeOnPopState);
   }, [shareDialog]);
   const [markVisitedOpen, setMarkVisitedOpen] = useState(false);
+  const [secondaryActionsOpen, setSecondaryActionsOpen] = useState(false);
+  const secondaryActionsTriggerRef = useRef<HTMLButtonElement>(null);
   const [visitedHistoryOpen, setVisitedHistoryOpen] = useState(false);
   const localizedDestination = useMemo(
     () => (destination ? getLocalizedPlace(destination, locale) : null),
@@ -1972,11 +1975,12 @@ export default function DestinationDetails() {
                   lowerCat !== "top 100 castle"
                 );
               })
-              .map((cat) => (
+              .map((cat, index) => (
                 <Badge
                   key={cat}
                   variant="outline"
-                  className="hidden text-white border-white/20 backdrop-blur-md bg-white/10 shrink-0 px-2.5 py-0.5 text-xs font-medium md:inline-flex"
+                  // Phones show the first three tags; the rest wait for md.
+                  className={`${index < 3 ? "inline-flex" : "hidden md:inline-flex"} max-w-full text-white border-white/20 backdrop-blur-md bg-white/10 px-2.5 py-0.5 text-xs font-medium`}
                 >
                   {localizePlaceLabel(cat, locale)}
                 </Badge>
@@ -1988,17 +1992,41 @@ export default function DestinationDetails() {
               destination={destination}
               locale={locale}
             />
-            {/* Primary CTA: Add to Itinerary (single dominant action) */}
-            <button
-              onClick={handleAddToItinerary}
-              className="inline-flex min-h-11 w-full items-center justify-center gap-1.5 rounded-xl bg-emerald-700 px-4 py-2.5 text-sm font-semibold text-white shadow-md transition-all hover:bg-emerald-600 active:scale-95 sm:w-auto"
-            >
-              <Plus className="h-4 w-4" />
-              {copy.addToItinerary}
-            </button>
+            <div className="flex gap-2 sm:contents">
+              {/* Primary CTA: Add to Itinerary (single dominant action) */}
+              <button
+                onClick={handleAddToItinerary}
+                className="inline-flex min-h-11 min-w-0 flex-1 items-center justify-center gap-1.5 rounded-xl bg-emerald-700 px-4 py-2.5 text-sm font-semibold text-white shadow-md transition-all hover:bg-emerald-600 active:scale-95 sm:w-auto sm:flex-none"
+              >
+                <Plus className="h-4 w-4 shrink-0" />
+                {copy.addToItinerary}
+              </button>
+              <button
+                ref={secondaryActionsTriggerRef}
+                type="button"
+                aria-expanded={secondaryActionsOpen}
+                aria-controls="detail-secondary-actions"
+                aria-label={t("ui.moreActions")}
+                title={t("ui.moreActions")}
+                onClick={() => setSecondaryActionsOpen((open) => !open)}
+                className="inline-flex size-11 shrink-0 items-center justify-center rounded-xl border border-white/20 bg-white/15 text-slate-100 backdrop-blur-md transition-all hover:bg-white/25 active:scale-95 sm:hidden"
+              >
+                <Ellipsis className="size-5" aria-hidden="true" />
+              </button>
+            </div>
 
-            {/* Secondary labelled actions: Save / Visited / Compare (equal weight) */}
-            <div className="grid w-full grid-cols-3 gap-2 sm:flex sm:w-auto sm:items-center sm:gap-2">
+            {/* Secondary actions: Save / Visited / Compare. Behind the More
+                button on phones; inline from sm up. */}
+            <div
+              id="detail-secondary-actions"
+              data-open={secondaryActionsOpen}
+              onKeyDown={(event) => {
+                if (event.key !== "Escape" || !secondaryActionsOpen) return;
+                setSecondaryActionsOpen(false);
+                secondaryActionsTriggerRef.current?.focus();
+              }}
+              className={`${secondaryActionsOpen ? "grid" : "hidden"} w-full grid-cols-3 gap-2 sm:flex sm:w-auto sm:items-center sm:gap-2`}
+            >
               <BucketListButton
                 destinationId={destination.id}
                 destinationName={localizedDestination?.name || destination.name}
