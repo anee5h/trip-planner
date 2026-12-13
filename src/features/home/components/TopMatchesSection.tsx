@@ -45,13 +45,14 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
   const topMatches = recommendations.slice(0, 10);
   const isOvernight = isOvernightDuration(appliedState.tripDuration);
 
+  const station =
+    originLabel && locale === "ja"
+      ? formatOriginLocation(originLabel, locale).stationName
+      : originLabel;
   const headingText = originLabel
     ? t("home.resultsFromOrigin", {
         duration: t(`home.durations.${appliedState.tripDuration}`),
-        origin:
-          locale === "ja"
-            ? formatOriginLocation(originLabel, locale).stationName
-            : originLabel,
+        origin: station === "現在地" ? originLabel : station,
       })
     : t("home.topMatchesForYou", {
         defaultValue: hasUserApplied

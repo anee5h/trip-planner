@@ -45,3 +45,20 @@ test("duration updates recommendations without a second click", async ({
   await page.getByRole("option", { name: /half day/i }).click();
   await expect(heading).toContainText(/half day/i);
 });
+
+test("Home and Explore bookmarks have a 44px hit area", async ({ page }) => {
+  for (const [path, selector] of [
+    ["/", "#recommendations"],
+    ["/destinations", '[data-testid="destination-card"]'],
+  ]) {
+    await page.goto(path);
+    const save = page
+      .locator(selector)
+      .getByRole("button", { name: "Add to bucket list", exact: true })
+      .first();
+    await expect(save).toBeVisible();
+    const box = await save.boundingBox();
+    expect(box?.width).toBeGreaterThanOrEqual(44);
+    expect(box?.height).toBeGreaterThanOrEqual(44);
+  }
+});
