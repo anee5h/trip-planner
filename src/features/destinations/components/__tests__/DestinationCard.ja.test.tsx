@@ -134,6 +134,33 @@ describe("DestinationCard — Japanese Localization", () => {
     tripStoreState.visited = false;
   });
 
+  it("shows the place type once and exposes the full location text", () => {
+    tripStoreState.visited = false;
+    const castle = destinations.find(
+      (item) => item.id === "fushimi-inari-taisha",
+    ) as Destination;
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+
+    act(() => {
+      root!.render(
+        <MemoryRouter>
+          <DestinationCard destination={castle} />
+        </MemoryRouter>,
+      );
+    });
+
+    const badges =
+      host.querySelector("[data-testid='destination-card-badges']")
+        ?.textContent ?? "";
+    expect(badges).toContain("神社");
+    const subtitle = host.querySelector("h3 + div span[title]");
+    expect(subtitle?.textContent).toBeTruthy();
+    expect(subtitle?.getAttribute("title")).toBe(subtitle?.textContent);
+    expect(subtitle?.textContent).not.toContain("神社");
+  });
+
   it("describes an area hero photo by what it shows, not as the venue", () => {
     tripStoreState.visited = false;
     host = document.createElement("div");

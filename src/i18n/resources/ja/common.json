@@ -946,6 +946,7 @@
     "mobileNav": "モバイルナビゲーション",
     "estimated": "目安",
     "provenance": {
+      "estimatedLegend": "「約」は、一般的な運賃・料金にもとづく目安で、提示価格ではありません。",
       "estimatedExplain": "一般的な運賃や料金にもとづく目安で、確定した金額ではありません。",
       "excludesTravel": "移動費を除く",
       "excludesTransport": "一部の交通費を除く"

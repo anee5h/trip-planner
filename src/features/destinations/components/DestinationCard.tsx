@@ -155,6 +155,8 @@ interface DestinationCardProps {
   /** Nearby detail rails omit trip facts when the matching estimate is unavailable. */
   omitUnsupportedTripFacts?: boolean;
   duration?: TripDuration;
+  /** The page explains "~" estimates once, so the card skips its own marker. */
+  estimateExplainedOnPage?: boolean;
 }
 
 const DEFAULT_CARD_PUBLIC_MODES = [
@@ -186,6 +188,7 @@ function DestinationCard({
   journeyScope,
   omitUnsupportedTripFacts = false,
   duration = "fullDay",
+  estimateExplainedOnPage = false,
 }: DestinationCardProps) {
   const { locale } = useLocale();
   const { t } = useTranslation();
@@ -207,12 +210,8 @@ function DestinationCard({
   const locationLabelWithoutType = localizedParent
     ? `${area ? area.name[locale] : localizedParent.name}${area ? ` · ${localizedParent.name}` : ""}`
     : formatPrefecture(destination.prefecture, locale);
-  const typeLabel = destination.kind
-    ? localizePlaceLabel(destination.kind, locale)
-    : null;
-  const locationLabel = [locationLabelWithoutType, typeLabel]
-    .filter(Boolean)
-    .join(" · ");
+  // The kind already shows as the image badge; repeating it here made two labels.
+  const locationLabel = locationLabelWithoutType;
   const location = useLocation();
   const {
     isVisited,
@@ -750,7 +749,9 @@ function DestinationCard({
         {!isMultiPlaceGroup && (
           <div className="mt-0.5 flex h-5 min-w-0 items-center text-xs font-medium text-slate-500 dark:text-slate-300 md:mt-1 md:text-sm">
             <MapPin className="mr-1 size-3.5 shrink-0 text-emerald-500" />
-            <span className="truncate capitalize">{locationLabel}</span>
+            <span className="truncate capitalize" title={locationLabel}>
+              {locationLabel}
+            </span>
           </div>
         )}
 
@@ -1095,31 +1096,36 @@ function DestinationCard({
                       provenanceTiersFor(
                         cardEstimate.quality,
                         cardEstimate.scope.startsWith("partial"),
-                      ).map((tier) => (
-                        <ProvenanceBadge
-                          key={tier}
-                          tier={tier}
-                          label={
-                            tier !== "partial"
-                              ? undefined
-                              : cardEstimate.scope === "partial_on_site"
-                                ? t("ui.provenance.excludesTravel")
-                                : cardEstimate.scope ===
-                                    "partial_origin_unavailable"
-                                  ? t(
-                                      "planner.budgetEstimate.partialOriginUnavailable",
-                                    )
-                                  : cardEstimate.scope === "partial_total"
-                                    ? t("planner.budgetEstimate.partialTotal")
-                                    : undefined
-                          }
-                          explain={
-                            tier === "estimated"
-                              ? t("ui.provenance.estimatedExplain")
-                              : undefined
-                          }
-                        />
-                      ))}
+                      )
+                        .filter(
+                          (tier) =>
+                            !(estimateExplainedOnPage && tier === "estimated"),
+                        )
+                        .map((tier) => (
+                          <ProvenanceBadge
+                            key={tier}
+                            tier={tier}
+                            label={
+                              tier !== "partial"
+                                ? undefined
+                                : cardEstimate.scope === "partial_on_site"
+                                  ? t("ui.provenance.excludesTravel")
+                                  : cardEstimate.scope ===
+                                      "partial_origin_unavailable"
+                                    ? t(
+                                        "planner.budgetEstimate.partialOriginUnavailable",
+                                      )
+                                    : cardEstimate.scope === "partial_total"
+                                      ? t("planner.budgetEstimate.partialTotal")
+                                      : undefined
+                            }
+                            explain={
+                              tier === "estimated"
+                                ? t("ui.provenance.estimatedExplain")
+                                : undefined
+                            }
+                          />
+                        ))}
                   </div>
                   {(durationEst?.isBorderline || durationEst?.isImpossible) && (
                     <div
