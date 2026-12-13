@@ -144,6 +144,15 @@ function renderNavbar() {
 }
 
 describe("Navbar Component", () => {
+  it("respects reduced motion while authentication loads", () => {
+    authState.loading = true;
+    const node = renderNavbar();
+    expect(
+      node.querySelector('[class~="motion-safe:animate-pulse"]'),
+    ).not.toBeNull();
+    expect(node.querySelector(".animate-pulse")).toBeNull();
+  });
+
   it("exports Navbar function component", () => {
     expect(typeof Navbar).toBe("function");
   });

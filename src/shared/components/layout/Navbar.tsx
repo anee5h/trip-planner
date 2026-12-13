@@ -558,7 +558,7 @@ export default function Navbar() {
             {loading ? (
               <div
                 aria-hidden="true"
-                className="h-11 min-w-[5.25rem] animate-pulse rounded-control bg-slate-200 dark:bg-slate-800"
+                className="h-11 min-w-[5.25rem] motion-safe:animate-pulse rounded-control bg-slate-200 dark:bg-slate-800"
               />
             ) : user ? (
               <AccountMenu
