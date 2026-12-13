@@ -591,7 +591,7 @@ function HomeSurface() {
                   aria-label={t("home.refine.title", {
                     count: activeFilterCount,
                   })}
-                  className="fixed inset-x-0 bottom-0 z-50 max-h-[85dvh] overflow-y-auto rounded-t-xl bg-white p-4 shadow-xl dark:bg-slate-900 lg:absolute lg:inset-x-auto lg:bottom-auto lg:right-0 lg:top-full lg:mt-2 lg:w-[560px] lg:rounded-xl lg:border lg:border-slate-200"
+                  className="fixed inset-x-0 bottom-0 z-50 max-h-[85dvh] overflow-y-auto rounded-t-xl bg-white p-4 shadow-xl dark:bg-slate-900 lg:max-h-none lg:overflow-visible lg:absolute lg:inset-x-auto lg:bottom-auto lg:right-0 lg:top-full lg:mt-2 lg:w-[560px] lg:rounded-xl lg:border lg:border-slate-200"
                 >
                   <div className="mb-2 flex items-center justify-between">
                     <h2 className="text-base font-bold">
