@@ -135,6 +135,7 @@
     --ring: 142.1 76.2% 36.3%;
 
     --radius: 0.75rem;
+    --radius-control: 10px;
 
     --surface-page: 210 40% 98%;
     --surface-card: 0 0% 100%;
@@ -560,34 +561,4 @@
   .home-browser-mode .home-planner-cta {
     height: 2.75rem;
   }
-}
-
-/* KAI-468: every <button> uses the 2px button radius. Unlayered, so it beats
- * the rounded-* utilities (a class plus an element outranks one class).
- * Left alone: pills and circles (rounded-full), and card, tile and row
- * buttons marked data-keep-radius. */
-button:is(
-    [class~="rounded"],
-    [class*="rounded-md"],
-    [class*="rounded-lg"],
-    [class*="rounded-xl"],
-    [class*="rounded-2xl"],
-    [class*="rounded-3xl"]
-  ):not([class*="rounded-full"], [data-keep-radius]) {
-  border-radius: 2px;
-}
-
-/* Text fields share the button corner so a row of controls reads as one set. */
-:is(
-    input:not([type="checkbox"], [type="radio"], [type="range"], [type="file"]),
-    textarea,
-    select
-  ):is(
-    [class~="rounded"],
-    [class*="rounded-md"],
-    [class*="rounded-lg"],
-    [class*="rounded-xl"],
-    [class*="rounded-2xl"]
-  ):not([data-keep-radius]) {
-  border-radius: 2px;
 }
