@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import { ArrowRight, Calendar, Compass, Mail, MapPin } from "lucide-react";
 import {
   JA_SEO_LANDING_PAGES,
@@ -17,6 +18,10 @@ import { Button } from "@/shared/components/ui/button";
 export default function JaSeasonGuidePage() {
   const { slug } = useParams<{ slug: string }>();
   const spec = getJaSeoLandingPage(slug);
+  const { t, i18n } = useTranslation();
+  const locale = (i18n.resolvedLanguage ?? i18n.language).startsWith("ja")
+    ? "ja"
+    : "en";
   const { user } = useAuth();
   const authModal = useOptionalAuthModal();
   const [destinations, setDestinations] = useState<Destination[]>([]);
@@ -41,10 +46,10 @@ export default function JaSeasonGuidePage() {
     return (
       <div className="container mx-auto max-w-4xl px-4 py-12 space-y-4">
         <h1 className="text-2xl font-bold text-slate-900 dark:text-white">
-          お探しの季節ガイドが見つかりませんでした
+          {t("guides.notFoundTitle")}
         </h1>
         <p className="text-sm text-slate-600 dark:text-slate-300">
-          URLをご確認いただくか、以下のエリア・季節別ガイドからご覧ください。
+          {t("guides.notFoundDescription")}
         </p>
         <div className="flex flex-wrap gap-2 pt-2">
           {JA_SEO_LANDING_PAGES.map((page) => (
@@ -53,7 +58,10 @@ export default function JaSeasonGuidePage() {
               to={`/guides/${page.slug}`}
               className="rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-medium text-slate-800 hover:border-emerald-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
             >
-              {page.originCityJa} × {page.seasonJa}
+              {t("guides.relatedLink", {
+                origin: page.originCityJa,
+                season: page.seasonJa,
+              })}
             </Link>
           ))}
         </div>
@@ -67,28 +75,31 @@ export default function JaSeasonGuidePage() {
 
   return (
     <div className="container mx-auto max-w-5xl px-4 sm:px-6 py-8 sm:py-10 space-y-10">
-      {/* Breadcrumb */}
       <nav
-        aria-label="パンくずリスト"
+        aria-label={t("guides.breadcrumbAria")}
         className="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400"
       >
         <Link to="/" className="hover:underline">
-          ホーム
+          {t("guides.home")}
         </Link>
         <span aria-hidden="true">/</span>
         <span className="text-slate-800 dark:text-slate-200 font-medium">
-          {spec.originCityJa}発・{spec.seasonJa}のガイド
+          {t("guides.guideCrumb", {
+            origin: spec.originCityJa,
+            season: spec.seasonJa,
+          })}
         </span>
       </nav>
 
-      {/* Hero */}
       <header className="space-y-4">
         <div className="inline-flex items-center gap-2 text-xs font-semibold text-emerald-800 dark:text-emerald-300">
           <MapPin className="size-3.5" aria-hidden="true" />
-          <span>{spec.originStationJa}発</span>
+          <span>
+            {t("guides.fromOrigin", { station: spec.originStationJa })}
+          </span>
           <span aria-hidden="true">·</span>
           <Calendar className="size-3.5" aria-hidden="true" />
-          <span>{spec.seasonJa}のおすすめ</span>
+          <span>{t("guides.seasonBadge", { season: spec.seasonJa })}</span>
         </div>
         <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-950 dark:text-white">
           {spec.titleJa}
@@ -102,26 +113,30 @@ export default function JaSeasonGuidePage() {
             className="inline-flex min-h-11 items-center gap-2 rounded-sm bg-emerald-700 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-800 transition-colors"
           >
             <Compass className="size-4" aria-hidden="true" />
-            <span>{spec.originCityJa}から条件を指定して探す</span>
+            <span>
+              {t("guides.planFromOrigin", { origin: spec.originCityJa })}
+            </span>
           </Link>
           <Link
             to="/destinations"
             className="inline-flex min-h-11 items-center gap-2 rounded-sm border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800 transition-colors"
           >
-            <span>全国のスポット一覧を見る</span>
+            <span>{t("guides.browseAll")}</span>
           </Link>
         </div>
       </header>
 
-      {/* Destination results */}
-      <section aria-label="おすすめの行き先" className="space-y-4">
+      <section aria-label={t("guides.resultsAria")} className="space-y-4">
         <h2 className="text-lg font-bold text-slate-900 dark:text-white">
-          {spec.originCityJa}発・{spec.seasonJa}におすすめの行き先（
-          {spec.destinationIds.length}選）
+          {t("guides.resultsHeading", {
+            origin: spec.originCityJa,
+            season: spec.seasonJa,
+            count: spec.destinationIds.length,
+          })}
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {destinations.map((dest) => {
-            const place = getLocalizedPlace(dest, "ja");
+            const place = getLocalizedPlace(dest, locale);
             const name = place.name;
             const summary = place.description;
             const detailState = {
@@ -161,7 +176,7 @@ export default function JaSeasonGuidePage() {
                     state={detailState}
                     className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-700 hover:text-emerald-800 dark:text-emerald-300 dark:hover:text-emerald-200"
                   >
-                    <span>移動時間と予算目安を見る</span>
+                    <span>{t("guides.viewEstimate")}</span>
                     <ArrowRight className="size-3.5" aria-hidden="true" />
                   </Link>
                 </div>
@@ -171,21 +186,20 @@ export default function JaSeasonGuidePage() {
         </div>
       </section>
 
-      {/* Post-results signup / email-capture prompt (KAI-389) */}
       <section
         data-testid="ja-guide-signup-cta"
-        aria-label="季節のおすすめを受け取る"
+        aria-label={t("guides.ctaAria")}
         className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-6 sm:p-8 dark:border-emerald-900/60 dark:bg-emerald-950/30 space-y-3"
       >
         <div className="flex items-center gap-2 text-emerald-800 dark:text-emerald-300 font-semibold text-sm">
           <Mail className="size-4" aria-hidden="true" />
-          <span>季節・連休のおでかけ候補を保存＆メールで受け取る</span>
+          <span>{t("guides.ctaEyebrow")}</span>
         </div>
         <h2 className="text-xl font-bold text-slate-950 dark:text-white">
-          {spec.originCityJa}発の旅プランを無料アカウントで保存しませんか？
+          {t("guides.ctaTitle", { origin: spec.originCityJa })}
         </h2>
         <p className="max-w-2xl text-sm leading-relaxed text-slate-700 dark:text-slate-200">
-          無料アカウントを作成すると、自宅の最寄り駅や行きたいリストを保存でき、希望された方には季節・連休のおすすめおでかけ情報もメールでお届けします（配信停止はいつでも可能です）。
+          {t("guides.ctaDescription")}
         </p>
         <div className="pt-2 flex flex-wrap gap-3">
           {user ? (
@@ -193,7 +207,7 @@ export default function JaSeasonGuidePage() {
               to="/settings?section=account"
               className="inline-flex min-h-11 items-center gap-2 rounded-sm bg-emerald-700 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-800 transition-colors"
             >
-              <span>設定で出発地・メール設定を確認する</span>
+              <span>{t("guides.ctaManageAccount")}</span>
             </Link>
           ) : (
             <Button
@@ -201,16 +215,15 @@ export default function JaSeasonGuidePage() {
               onClick={() => authModal?.openAuthModal("signup", "header")}
               className="min-h-11 bg-emerald-700 hover:bg-emerald-800 text-white font-semibold"
             >
-              無料アカウントを作成して保存する
+              {t("guides.ctaCreateAccount")}
             </Button>
           )}
         </div>
       </section>
 
-      {/* Related seasonal guides */}
-      <section aria-label="ほかの出発地・季節のガイド" className="space-y-3">
+      <section aria-label={t("guides.relatedAria")} className="space-y-3">
         <h2 className="text-base font-bold text-slate-900 dark:text-white">
-          ほかの出発地・季節のガイド
+          {t("guides.relatedHeading")}
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
           {relatedGuides.map((guide) => (
@@ -219,7 +232,10 @@ export default function JaSeasonGuidePage() {
               to={`/guides/${guide.slug}`}
               className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-800 hover:border-emerald-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-100 transition-colors"
             >
-              {guide.originCityJa}発・{guide.seasonJa}のおすすめ
+              {t("guides.relatedLink", {
+                origin: guide.originCityJa,
+                season: guide.seasonJa,
+              })}
             </Link>
           ))}
         </div>
