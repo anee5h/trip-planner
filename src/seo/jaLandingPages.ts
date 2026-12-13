@@ -13,6 +13,7 @@ export interface JaSeoLandingPageSpec {
   slug: string;
   originCityJa: string;
   originStationJa: string;
+  originCoords: { lat: number; lng: number };
   season: GuideSeason;
   seasonJa: string;
   titleJa: string;
@@ -22,11 +23,20 @@ export interface JaSeoLandingPageSpec {
   destinationIds: readonly string[];
 }
 
+const ORIGIN_COORDS = {
+  tokyo: { lat: 35.6812, lng: 139.7671 },
+  osaka: { lat: 34.7025, lng: 135.4959 },
+  nagoya: { lat: 35.1709, lng: 136.8815 },
+  hakata: { lat: 33.5902, lng: 130.4207 },
+  sapporo: { lat: 43.0687, lng: 141.3508 },
+} as const;
+
 export const JA_SEO_LANDING_PAGES: readonly JaSeoLandingPageSpec[] = [
   {
     slug: "tokyo-winter",
     originCityJa: "東京",
     originStationJa: "東京駅",
+    originCoords: ORIGIN_COORDS.tokyo,
     season: "winter",
     seasonJa: "冬",
     titleJa:
@@ -49,6 +59,7 @@ export const JA_SEO_LANDING_PAGES: readonly JaSeoLandingPageSpec[] = [
     slug: "tokyo-autumn",
     originCityJa: "東京",
     originStationJa: "東京駅",
+    originCoords: ORIGIN_COORDS.tokyo,
     season: "autumn",
     seasonJa: "秋",
     titleJa:
@@ -71,6 +82,7 @@ export const JA_SEO_LANDING_PAGES: readonly JaSeoLandingPageSpec[] = [
     slug: "tokyo-spring",
     originCityJa: "東京",
     originStationJa: "東京駅",
+    originCoords: ORIGIN_COORDS.tokyo,
     season: "spring",
     seasonJa: "春",
     titleJa: "東京から春の日帰り旅行おすすめ6選（桜・花見・週末おでかけ）",
@@ -92,6 +104,7 @@ export const JA_SEO_LANDING_PAGES: readonly JaSeoLandingPageSpec[] = [
     slug: "tokyo-summer",
     originCityJa: "東京",
     originStationJa: "東京駅",
+    originCoords: ORIGIN_COORDS.tokyo,
     season: "summer",
     seasonJa: "夏",
     titleJa: "東京から夏の日帰り・週末旅行おすすめ6選（避暑地・高原・海）",
@@ -113,6 +126,7 @@ export const JA_SEO_LANDING_PAGES: readonly JaSeoLandingPageSpec[] = [
     slug: "osaka-winter",
     originCityJa: "大阪",
     originStationJa: "大阪駅",
+    originCoords: ORIGIN_COORDS.osaka,
     season: "winter",
     seasonJa: "冬",
     titleJa: "大阪から冬の日帰り・1泊旅行おすすめ6選（温泉・古都・冬景色）",
@@ -134,6 +148,7 @@ export const JA_SEO_LANDING_PAGES: readonly JaSeoLandingPageSpec[] = [
     slug: "osaka-autumn",
     originCityJa: "大阪",
     originStationJa: "大阪駅",
+    originCoords: ORIGIN_COORDS.osaka,
     season: "autumn",
     seasonJa: "秋",
     titleJa: "大阪から秋の日帰り旅行おすすめ6選（関西の紅葉・京都・奈良）",
@@ -155,6 +170,7 @@ export const JA_SEO_LANDING_PAGES: readonly JaSeoLandingPageSpec[] = [
     slug: "osaka-spring",
     originCityJa: "大阪",
     originStationJa: "大阪駅",
+    originCoords: ORIGIN_COORDS.osaka,
     season: "spring",
     seasonJa: "春",
     titleJa: "大阪から春の日帰り旅行おすすめ6選（関西の桜・お城・古都散歩）",
@@ -176,6 +192,7 @@ export const JA_SEO_LANDING_PAGES: readonly JaSeoLandingPageSpec[] = [
     slug: "nagoya-winter",
     originCityJa: "名古屋",
     originStationJa: "名古屋駅",
+    originCoords: ORIGIN_COORDS.nagoya,
     season: "winter",
     seasonJa: "冬",
     titleJa: "名古屋から冬の日帰り・1泊旅行おすすめ6選（雪景色・初詣・北陸）",
@@ -197,6 +214,7 @@ export const JA_SEO_LANDING_PAGES: readonly JaSeoLandingPageSpec[] = [
     slug: "fukuoka-winter",
     originCityJa: "福岡・博多",
     originStationJa: "博多駅",
+    originCoords: ORIGIN_COORDS.hakata,
     season: "winter",
     seasonJa: "冬",
     titleJa:
@@ -219,6 +237,7 @@ export const JA_SEO_LANDING_PAGES: readonly JaSeoLandingPageSpec[] = [
     slug: "sapporo-winter",
     originCityJa: "札幌",
     originStationJa: "札幌駅",
+    originCoords: ORIGIN_COORDS.sapporo,
     season: "winter",
     seasonJa: "冬",
     titleJa: "札幌から冬の日帰り・週末旅行おすすめ6選（雪景色・小樽・温泉）",

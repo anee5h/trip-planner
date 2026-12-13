@@ -74,10 +74,11 @@ describe("KAI-389: Japanese SEO landing pages per origin city and season", () =>
     }
   });
 
-  it("recognizes valid /ja/guides/<slug> routes in Pages Function while rejecting unknown slugs", () => {
+  it("recognizes valid /ja/guides/<slug> and /guides/<slug> routes while rejecting unknown slugs", () => {
     expect(isKnownSpaPath("/ja/guides/tokyo-winter")).toBe(true);
     expect(isKnownSpaPath("/ja/guides/osaka-autumn")).toBe(true);
+    expect(isKnownSpaPath("/guides/tokyo-winter")).toBe(true);
     expect(isKnownSpaPath("/ja/guides/does-not-exist")).toBe(false);
-    expect(isKnownSpaPath("/guides/tokyo-winter")).toBe(false);
+    expect(isKnownSpaPath("/guides/does-not-exist")).toBe(false);
   });
 });

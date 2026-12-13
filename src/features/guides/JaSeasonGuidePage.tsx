@@ -5,8 +5,10 @@ import {
   JA_SEO_LANDING_PAGES,
   getJaSeoLandingPage,
 } from "@/seo/jaLandingPages";
-import { loadDestinationsMeta } from "@/shared/data/destinationsMetaLoader";
-import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
+import {
+  getLocalizedPlace,
+  loadDestinationsIndex,
+} from "@/shared/services/place/PlaceCatalog";
 import type { Destination } from "@/shared/types/destination";
 import { useAuth } from "@/shared/hooks/useAuth";
 import { useOptionalAuthModal } from "@/shared/context/useOptionalAuthModal";
@@ -22,7 +24,7 @@ export default function JaSeasonGuidePage() {
   useEffect(() => {
     if (!spec) return;
     let active = true;
-    void loadDestinationsMeta().then((all) => {
+    void loadDestinationsIndex().then((all) => {
       if (!active) return;
       const byId = new Map(all.map((d) => [d.id, d]));
       const matched = spec.destinationIds
@@ -122,6 +124,13 @@ export default function JaSeasonGuidePage() {
             const place = getLocalizedPlace(dest, "ja");
             const name = place.name;
             const summary = place.description;
+            const detailState = {
+              originOverride: {
+                name: spec.originStationJa,
+                lat: spec.originCoords.lat,
+                lng: spec.originCoords.lng,
+              },
+            };
             return (
               <article
                 key={dest.id}
@@ -134,6 +143,7 @@ export default function JaSeasonGuidePage() {
                   <h3 className="text-base font-bold text-slate-950 dark:text-white">
                     <Link
                       to={`/destinations/${dest.id}`}
+                      state={detailState}
                       className="hover:underline"
                     >
                       {name}
@@ -148,6 +158,7 @@ export default function JaSeasonGuidePage() {
                 <div className="pt-4">
                   <Link
                     to={`/destinations/${dest.id}`}
+                    state={detailState}
                     className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-700 hover:text-emerald-800 dark:text-emerald-300 dark:hover:text-emerald-200"
                   >
                     <span>移動時間と予算目安を見る</span>

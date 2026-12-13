@@ -79,9 +79,8 @@ function getLocalePath(pathname) {
   return { locale: "en", path: normalized };
 }
 
-function matchJaGuideSlug(pathname) {
-  const { locale, path } = getLocalePath(pathname);
-  if (locale !== "ja") return null;
+function matchGuideSlug(pathname) {
+  const { path } = getLocalePath(pathname);
   const match = path.match(/^\/guides\/([^/]+)$/);
   if (!match) return null;
   return JA_SEO_LANDING_PAGE_SLUGS.has(match[1]) ? match[1] : null;
@@ -92,7 +91,7 @@ function isKnownSpaPath(pathname) {
   return (
     EXACT_SPA_ROUTES.has(path) ||
     /^\/collections\/[^/]+$/.test(path) ||
-    Boolean(matchJaGuideSlug(pathname))
+    Boolean(matchGuideSlug(pathname))
   );
 }
 
@@ -306,13 +305,14 @@ export const onRequest = async (context) => {
       }
     }
 
-    const guideSlug = matchJaGuideSlug(pathname);
+    const guideSlug = matchGuideSlug(pathname);
+    const isNonCanonicalEnGuide = Boolean(guideSlug) && locale !== "ja";
     const shellPath =
       path === "/"
         ? locale === "ja"
           ? "/ja/index.html"
           : "/index.html"
-        : guideSlug
+        : guideSlug && locale === "ja"
           ? `/ja/guides/${guideSlug}/index.html`
           : PRERENDERED_STATIC_ROUTES.has(path)
             ? locale === "ja"
@@ -327,7 +327,7 @@ export const onRequest = async (context) => {
     const isPrivate = isPrivateSpaPath(pathname);
     const headers = responseHeaders(
       shell.headers,
-      isPrivate ? "noindex" : null,
+      isPrivate || isNonCanonicalEnGuide ? "noindex" : null,
       isPrivate ? "private, no-store" : "no-cache",
     );
     if (supportsMarkdown) appendVaryAccept(headers);
