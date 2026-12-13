@@ -506,7 +506,7 @@ export default function DestinationDetails() {
     homeStation: storeHomeStation,
     homeStationCoords: storeHomeStationCoords,
     homeStationTransportZoneId: storeHomeStationTransportZoneId,
-    scheduledTransitOriginProductId,
+    scheduledTransitOriginProductId: storeScheduledTransitOriginProductId,
     getDestinationRating,
     isComparing,
     toggleCompare,
@@ -547,6 +547,9 @@ export default function DestinationDetails() {
         : storeHomeStationTransportZoneId,
     [validOriginOverride, storeHomeStationTransportZoneId],
   );
+  const scheduledTransitOriginProductId = validOriginOverride
+    ? undefined
+    : storeScheduledTransitOriginProductId;
   const [rawDestination, setRawDestination] = useState<Destination | null>(
     null,
   );
