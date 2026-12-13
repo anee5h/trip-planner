@@ -110,20 +110,52 @@ async function fetchSupabaseUser(env, fetchImpl, userId) {
   return payload?.user ?? payload ?? null;
 }
 
+async function fetchSavedHomeStations(env, fetchImpl, userIds) {
+  const map = new Map();
+  if (!userIds.length) return map;
+  const baseUrl = env.SUPABASE_URL.replace(/\/+$/, "");
+  const idsList = userIds.map((id) => encodeURIComponent(id)).join(",");
+  try {
+    const res = await fetchImpl(
+      `${baseUrl}/rest/v1/user_data?id=in.(${idsList})&select=id,home_station`,
+      { method: "GET", headers: adminHeaders(env) },
+    );
+    if (!res.ok) return map;
+    const rows = await res.json();
+    if (Array.isArray(rows)) {
+      for (const row of rows) {
+        if (
+          row &&
+          typeof row.id === "string" &&
+          typeof row.home_station === "string" &&
+          row.home_station.trim()
+        ) {
+          map.set(row.id, row.home_station.trim());
+        }
+      }
+    }
+  } catch {
+    // Fall back to user_metadata.base_location if user_data lookup fails.
+  }
+  return map;
+}
+
 async function recordCampaignSent(env, fetchImpl, user, campaign) {
   const baseUrl = env.SUPABASE_URL.replace(/\/+$/, "");
   const existingSent =
-    user?.user_metadata?.holiday_picks_sent &&
-    typeof user.user_metadata.holiday_picks_sent === "object"
-      ? user.user_metadata.holiday_picks_sent
+    user?.app_metadata?.holiday_picks_sent &&
+    typeof user.app_metadata.holiday_picks_sent === "object"
+      ? user.app_metadata.holiday_picks_sent
       : {};
+  // Store delivery marker in app_metadata (separate from user_metadata.emailNotifications)
+  // so a concurrent unsubscribe can never be overwritten by a marker write.
   const res = await fetchImpl(
     `${baseUrl}/auth/v1/admin/users/${encodeURIComponent(user.id)}`,
     {
       method: "PUT",
       headers: adminHeaders(env),
       body: JSON.stringify({
-        user_metadata: {
+        app_metadata: {
           holiday_picks_sent: {
             ...existingSent,
             [campaign]: new Date().toISOString(),
@@ -138,8 +170,12 @@ async function recordCampaignSent(env, fetchImpl, user, campaign) {
 }
 
 function alreadySentCampaign(user, campaign) {
-  const sentMap = user?.user_metadata?.holiday_picks_sent;
-  return Boolean(sentMap && typeof sentMap === "object" && sentMap[campaign]);
+  const appSent = user?.app_metadata?.holiday_picks_sent;
+  if (appSent && typeof appSent === "object" && appSent[campaign]) return true;
+  const userSent = user?.user_metadata?.holiday_picks_sent;
+  return Boolean(
+    userSent && typeof userSent === "object" && userSent[campaign],
+  );
 }
 
 async function sendViaResend({
@@ -362,6 +398,12 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
     );
   }
 
+  const savedStations = await fetchSavedHomeStations(
+    env,
+    fetchImpl,
+    batch.map((u) => u.id),
+  );
+
   let sent = 0;
   let failed = 0;
   const failedUserIds = [];
@@ -389,7 +431,11 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
     }
 
     const locale = resolveUserLocale(freshUser);
-    const homeStation = resolveHomeStation(freshUser, locale);
+    const homeStation = resolveHomeStation(
+      freshUser,
+      locale,
+      savedStations.get(freshUser.id) || "",
+    );
     const picks = selectHolidayPicks(campaign, homeStation);
     const unsubToken = await signUnsubscribeToken(
       freshUser.id,
@@ -469,12 +515,24 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
 }
 
 export const onRequest = versionedApi(async (context) => {
-  const { request } = context;
+  const { request, env } = context;
   if (request.method !== "POST") {
     return apiJson({ ok: false, error: "method_not_allowed" }, 405);
   }
   const guardFailure = enforceJsonPostGuards(request);
   if (guardFailure) return guardFailure;
+  // Authenticate before charging the operator's send quota so unauthenticated
+  // callers sharing a public IP cannot exhaust authorized send quota.
+  if (!isConfigured(env)) {
+    return apiJson({ ok: false, error: "not_configured" }, 503);
+  }
+  const authHeader = request.headers.get("Authorization") || "";
+  const token = authHeader.startsWith("Bearer ")
+    ? authHeader.slice(7).trim()
+    : "";
+  if (!timingSafeEqual(token, env.HOLIDAY_PICKS_ADMIN_TOKEN)) {
+    return apiJson({ ok: false, error: "unauthorized" }, 401);
+  }
   return withApiQuota(request, SEND_RATE_LIMIT, () =>
     handleHolidayPicksSend(context),
   );

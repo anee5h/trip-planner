@@ -129,9 +129,12 @@ export function resolveUserLocale(user) {
   return user?.user_metadata?.default_locale === "ja" ? "ja" : "en";
 }
 
-export function resolveHomeStation(user, locale) {
+export function resolveHomeStation(user, locale, savedHomeStation = "") {
   const raw =
-    user?.user_metadata?.base_location || user?.user_metadata?.home_city || "";
+    savedHomeStation ||
+    user?.user_metadata?.base_location ||
+    user?.user_metadata?.home_city ||
+    "";
   if (typeof raw === "string" && raw.trim().length > 0) {
     return raw.trim().slice(0, 80);
   }
@@ -145,8 +148,8 @@ export function resolveOriginRegion(homeStation) {
   if (postalMatch) {
     const prefix = Number.parseInt(postalMatch[1], 10);
     if (prefix >= 0 && prefix <= 99) return "hokkaido";
-    if (prefix >= 400 && prefix <= 499) return "chubu";
-    if (prefix >= 500 && prefix <= 679) return "kansai";
+    if (prefix >= 400 && prefix <= 509) return "chubu";
+    if (prefix >= 510 && prefix <= 679) return "kansai";
     if (prefix >= 680 && prefix <= 759) return "chugoku";
     if (prefix >= 800 && prefix <= 899) return "kyushu";
     if (prefix >= 910 && prefix <= 959) return "chubu";

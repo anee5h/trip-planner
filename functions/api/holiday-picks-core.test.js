@@ -71,6 +71,7 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
     expect(resolveOriginRegion("Sagamioono Station, Kanagawa")).toBe("kanto");
     expect(resolveOriginRegion("Minamifukuoka Station")).toBe("kyushu");
     expect(resolveOriginRegion("Shin-Osaka Station")).toBe("kansai");
+    expect(resolveOriginRegion("500-8856")).toBe("chubu");
   });
 
   it("references only verified destination IDs from the canonical catalogue", () => {
@@ -263,6 +264,9 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
     const resendHeaders = [];
     const mockFetch = vi.fn(async (url, init) => {
       const urlStr = String(url);
+      if (urlStr.includes("/rest/v1/user_data?")) {
+        return new Response(JSON.stringify([]), { status: 200 });
+      }
       if (urlStr.includes("/auth/v1/admin/users?")) {
         return new Response(JSON.stringify({ users: [user] }), { status: 200 });
       }
@@ -319,6 +323,9 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
     };
     const mockFetch = vi.fn(async (url, init) => {
       const urlStr = String(url);
+      if (urlStr.includes("/rest/v1/user_data?")) {
+        return new Response(JSON.stringify([]), { status: 200 });
+      }
       if (urlStr.includes("/auth/v1/admin/users?")) {
         return new Response(JSON.stringify({ users: [user] }), { status: 200 });
       }
@@ -424,6 +431,9 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
 
     const mockFetch = vi.fn(async (url, init) => {
       const urlStr = String(url);
+      if (urlStr.includes("/rest/v1/user_data?")) {
+        return new Response(JSON.stringify([]), { status: 200 });
+      }
       if (urlStr.includes("/auth/v1/admin/users?")) {
         return new Response(JSON.stringify({ users: listedUsers }), {
           status: 200,
@@ -503,7 +513,7 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
     expect(sentTo).toEqual([["alice@example.com"]]);
     expect(recordedSent).toHaveLength(1);
     expect(
-      recordedSent[0].user_metadata.holiday_picks_sent.hatsumode,
+      recordedSent[0].app_metadata.holiday_picks_sent.hatsumode,
     ).toBeTruthy();
   });
 
