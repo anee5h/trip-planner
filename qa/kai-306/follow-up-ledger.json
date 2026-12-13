@@ -9243,7 +9243,7 @@
       "pr": {
         "label": "Ticket admission prices",
         "status": "Open for review",
-        "url": "https://github.com/anee5h/trip-planner/pull/TBD"
+        "url": "https://github.com/anee5h/trip-planner/pull/694"
       },
       "reason": "Correct wrong or outdated admission (Enoshima Aquarium, Hiroshima Peace Memorial Museum, Nakijin Castle, Nagoya Castle, Shuri Castle), add bounded yen ranges to variable-price flagship attractions, and replace source_missing admission on the Nagano/Gunma batch.",
       "sources": [

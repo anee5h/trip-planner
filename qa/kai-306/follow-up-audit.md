@@ -601,7 +601,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Date: 2026-12-13.
 - Reason: Correct wrong or outdated admission (Enoshima Aquarium, Hiroshima Peace Memorial Museum, Nakijin Castle, Nagoya Castle, Shuri Castle), add bounded yen ranges to variable-price flagship attractions, and replace source_missing admission on the Nagano/Gunma batch.
-- Related PR: [Ticket admission prices](https://github.com/anee5h/trip-planner/pull/TBD) (Open for review).
+- Related PR: [Ticket admission prices](https://github.com/anee5h/trip-planner/pull/694) (Open for review).
 - Canonical SHA-256: `1e943dabc31e` → `c4826adfe045`.
 - Revert: no.
 
