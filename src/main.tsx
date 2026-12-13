@@ -2,6 +2,7 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
 import App from "./App.tsx";
+import { i18nReady } from "./i18n";
 import { installGlobalErrorHandlers } from "./shared/utils/errorReporter";
 import { installChunkLoadRecovery } from "./shared/utils/chunkLoadRecovery";
 import { initializeGoogleAnalytics } from "./shared/services/analytics/GoogleAnalyticsLoader";
@@ -22,8 +23,10 @@ if (import.meta.env.PROD && "serviceWorker" in navigator) {
   });
 }
 
-createRoot(document.getElementById("root")!).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
-);
+void i18nReady.finally(() => {
+  createRoot(document.getElementById("root")!).render(
+    <StrictMode>
+      <App />
+    </StrictMode>,
+  );
+});
