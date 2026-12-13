@@ -36,7 +36,7 @@ import {
   Search,
   X,
 } from "lucide-react";
-import { Button } from "@/shared/components/ui/button";
+import { Button, buttonVariants } from "@/shared/components/ui/button";
 import { Input } from "@/shared/components/ui/input";
 import {
   formatPrefecture,
@@ -497,26 +497,25 @@ export default function MyTrips() {
                   <Plus className="mr-2 size-4" />
                   {t("ui.planFirstTrip")}
                 </Button>
-                <Link to="/">
-                  <Button
-                    variant="outline"
-                    size="lg"
-                    className="w-full rounded-control font-semibold sm:w-auto"
-                  >
-                    <Compass className="mr-2 size-4" />
-                    {t("ui.startFromRecommendations")}
-                  </Button>
+                <Link
+                  to="/"
+                  className={buttonVariants({ variant: "outline", size: "lg" })}
+                >
+                  <Compass className="mr-2 size-4" />
+                  {t("ui.startFromRecommendations")}
                 </Link>
-                <Link to="/bucket-list">
-                  <Button
-                    variant="outline"
-                    size="lg"
-                    className="w-full rounded-control font-semibold sm:w-auto"
+                {favorites.length > 0 && (
+                  <Link
+                    to="/bucket-list"
+                    className={buttonVariants({
+                      variant: "outline",
+                      size: "lg",
+                    })}
                   >
                     <Bookmark className="mr-2 size-4" />
                     {t("ui.buildFromSavedDestination")}
-                  </Button>
-                </Link>
+                  </Link>
+                )}
               </div>
             </div>
           ) : (
