@@ -118,7 +118,7 @@
     },
     {
       "destinationId": "jigokudani-monkey-park",
-      "priorAction": "remain_unknown",
+      "priorAction": "no_new_evidence_keep_current",
       "expectedDecision": "rejected",
       "reasonCodes": ["source_failure_or_unresolved"]
     },
@@ -305,7 +305,7 @@
     },
     {
       "destinationId": "zenkoji-temple",
-      "priorAction": "remain_unknown",
+      "priorAction": "no_new_evidence_keep_current",
       "expectedDecision": "rejected",
       "reasonCodes": [
         "evidence_quotation_missing",

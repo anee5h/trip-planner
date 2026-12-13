@@ -250,14 +250,16 @@
   "admission": {
     "state": "variable_price",
     "provenance": "verified_source",
-    "reasonCode": "price_variable_by_date",
+    "reasonCode": "price_variable_by_product",
     "cost": {
-      "kind": "variable"
+      "kind": "bounded",
+      "min": 1000,
+      "max": 2200
     },
     "scope": "general_entry",
-    "basis": "Official operator states fares change with season and crowd conditions and publishes separate regular/special fares.",
+    "basis": "Official Yanagawa river cruise adult fares range ¥1,000 (short loop) to ¥2,000–¥2,200 (standard one-way course).",
     "sourceUrls": ["https://www.yanagawakk.co.jp/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

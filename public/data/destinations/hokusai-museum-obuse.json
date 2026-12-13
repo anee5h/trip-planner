@@ -55,16 +55,18 @@
     }
   },
   "admission": {
-    "state": "unavailable",
+    "state": "variable_price",
     "provenance": "verified_source",
-    "reasonCode": "source_missing",
-    "scope": "general_entry",
+    "reasonCode": "exhibition_dependent_pricing",
     "cost": {
-      "kind": "unavailable"
+      "kind": "bounded",
+      "min": 1200,
+      "max": 1800
     },
-    "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+    "scope": "general_entry",
+    "basis": "Official Hokusai Museum (Obuse) guide: adult standard exhibition admission ¥1,200 (up to ¥1,800 during major special exhibitions).",
     "sourceUrls": ["https://hokusai-kan.com/"],
-    "checkedAt": "2026-08-31",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "transportOptions": {},

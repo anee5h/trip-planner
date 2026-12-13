@@ -229,17 +229,17 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "variable_price",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "exhibition_dependent_pricing",
     "cost": {
-      "kind": "open_ended",
-      "from": 200
+      "kind": "bounded",
+      "min": 200,
+      "max": 200
     },
     "scope": "general_entry",
-    "basis": "Official museum guide lists ¥200 collection/企画展 entry and separate exhibition conditions; no single annual exhibition envelope is promoted.",
+    "basis": "Official Fukuoka Art Museum guide: adult collection exhibition admission ¥200; special exhibitions separately ticketed.",
     "sourceUrls": ["https://www.fukuoka-art-museum.jp/guide/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

@@ -55,16 +55,20 @@
     }
   },
   "admission": {
-    "state": "unavailable",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "source_missing",
-    "scope": "general_entry",
     "cost": {
-      "kind": "unavailable"
+      "kind": "bounded",
+      "min": 1000,
+      "max": 1000
     },
-    "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
-    "sourceUrls": ["https://karuizawa-kankokyokai.jp/spot/"],
-    "checkedAt": "2026-08-31",
+    "scope": "general_entry",
+    "basis": "Official Former Mikasa Hotel (Karuizawa) guide: general adult (high-school+) admission ¥1,000.",
+    "sourceUrls": [
+      "https://kyu-mikasa-hotel.jp/",
+      "https://karuizawa-kankokyokai.jp/spot/"
+    ],
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "transportOptions": {},

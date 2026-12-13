@@ -180,12 +180,14 @@
     "provenance": "verified_source",
     "reasonCode": "price_variable_by_date",
     "cost": {
-      "kind": "variable"
+      "kind": "bounded",
+      "min": 6600,
+      "max": 7300
     },
     "scope": "general_entry",
-    "basis": "Official operator publishes dated ticket products and seasonal/booking conditions; no single current scalar is promoted.",
+    "basis": "Official Warner Bros. Studio Tour Tokyo standard adult (18+) admission ranges ¥6,600–¥7,300 by visit date.",
     "sourceUrls": ["https://www.wbstudiotour.jp/en/tickets/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

@@ -193,12 +193,14 @@
     "provenance": "verified_source",
     "reasonCode": "seasonal_pricing",
     "cost": {
-      "kind": "variable"
+      "kind": "bounded",
+      "min": 600,
+      "max": 1600
     },
     "scope": "general_entry",
-    "basis": "Official operator states admission varies with bloom conditions; the ¥600 reservation token is not admission and is excluded.",
+    "basis": "Official Kawachi Wisteria Garden adult admission: ¥1,600 in spring wisteria season (advance booking required in peak periods) and ¥600 in autumn foliage season.",
     "sourceUrls": ["https://kawachi-fujien.com/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

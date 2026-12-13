@@ -146,9 +146,9 @@ describe("KAI-260 TripEstimateEngine", () => {
     );
   });
 
-  it("models origin travel for the real Tokyo-area Roppongi destination", () => {
+  it("models origin travel for the real Tokyo-area Taro Okamoto museum with unavailable admission", () => {
     const roppongi = catalogue.find(
-      (item) => item.id === "roppongi-hills-tokyo-city-view",
+      (item) => item.id === "taro-okamoto-museum-of-art",
     ) as Destination;
     const withOrigin = calculateTripEstimate({
       dest: roppongi,
@@ -168,8 +168,8 @@ describe("KAI-260 TripEstimateEngine", () => {
 
     expect(originTravel.cost).toEqual({
       kind: "bounded",
-      min: 600,
-      max: 2000,
+      min: 1200,
+      max: 4800,
     });
     expect(originTravel.evidence.derivation).toBe("model_estimate");
     expect(withOrigin.knownSubtotal[0]).toBeGreaterThan(

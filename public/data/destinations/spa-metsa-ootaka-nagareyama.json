@@ -273,12 +273,14 @@
     "provenance": "verified_source",
     "reasonCode": "price_variable_by_date",
     "cost": {
-      "kind": "variable"
+      "kind": "bounded",
+      "min": 1100,
+      "max": 1480
     },
     "scope": "general_entry",
-    "basis": "Official Spa Metsa Ootaka operator fee page publishes separate weekday/weekend and facility/product pricing with operating-condition changes; no scalar is invented.",
+    "basis": "Official Spa Metsa Ootaka Ryusenji-no-Yu adult bathing fee: ¥1,100 weekdays; ¥1,280 (3-hour) or ¥1,480 (free-time) weekends/holidays.",
     "sourceUrls": ["https://www.ryusenjinoyu.com/spametsaotaka/info"],
-    "checkedAt": "2026-08-29",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

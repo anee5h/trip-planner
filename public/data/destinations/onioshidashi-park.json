@@ -73,18 +73,19 @@
     "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
   },
   "admission": {
-    "state": "unavailable",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "source_missing",
-    "scope": "general_entry",
     "cost": {
-      "kind": "unavailable"
+      "kind": "bounded",
+      "min": 700,
+      "max": 700
     },
-    "basis": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
+    "scope": "general_entry",
+    "basis": "Official Onioshidashi Park fee page: adult (junior high+) admission ¥700.",
     "sourceUrls": [
       "https://www.princehotels.co.jp/amuse/onioshidashi/history/"
     ],
-    "checkedAt": "2026-08-31",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "recommendedVisitHours": {

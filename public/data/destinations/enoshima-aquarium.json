@@ -234,13 +234,13 @@
     "provenance": "verified_source",
     "cost": {
       "kind": "bounded",
-      "min": 3320,
-      "max": 3320
+      "min": 2800,
+      "max": 2800
     },
     "scope": "general_entry",
-    "basis": "Official aquarium page: adult admission ¥3,320; fixed general-entry price.",
+    "basis": "Official Enoshima Aquarium fee table: general adult admission ¥2,800 (tax included); fixed general entry.",
     "sourceUrls": ["https://www.enosui.com/basicinfo.php"],
-    "checkedAt": "2026-08-27",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

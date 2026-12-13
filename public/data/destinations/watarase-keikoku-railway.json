@@ -55,16 +55,17 @@
     }
   },
   "admission": {
-    "state": "unavailable",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "source_missing",
-    "scope": "general_entry",
     "cost": {
-      "kind": "unavailable"
+      "kind": "bounded",
+      "min": 1880,
+      "max": 1880
     },
-    "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
+    "scope": "general_entry",
+    "basis": "Official Watarase Keikoku Railway fare table: adult 1-Day Free Ticket (Ichinichi Free Kippu) ¥1,880.",
     "sourceUrls": ["https://www.watetsu.com/"],
-    "checkedAt": "2026-08-31",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "transportOptions": {},

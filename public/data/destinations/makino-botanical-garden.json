@@ -184,17 +184,17 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "variable_price",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "price_variable_by_product",
     "cost": {
-      "kind": "open_ended",
-      "from": 850
+      "kind": "bounded",
+      "min": 850,
+      "max": 850
     },
     "scope": "general_entry",
-    "basis": "Official garden guide lists adult admission at ¥850 and states fees may change during special exhibitions; no upper bound is published.",
+    "basis": "Official Kochi Prefectural Makino Botanical Garden guide: standard adult admission ¥850.",
     "sourceUrls": ["https://www.makino.or.jp/multilingual/?lang=en"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

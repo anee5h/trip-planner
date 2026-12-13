@@ -90,8 +90,23 @@ describe("runRecommendationPipeline — day-trip parity", () => {
   });
 
   it("keeps known fares separate from the missing total when admission is unknown", () => {
+    // Every ticketed catalogue place now has a priced admission, so the real
+    // DisneySea record is given an unresolved admission for this case.
+    const unresolvedAdmission = {
+      ...byId.get("disneysea")!,
+      admission: {
+        state: "unavailable",
+        provenance: "verified_source",
+        reasonCode: "source_missing",
+        cost: { kind: "unavailable", reason: "source_missing" },
+        scope: "general_entry",
+        sourceUrls: ["https://example.test/admission"],
+        checkedAt: "2026-01-01",
+        reviewIntervalMonths: 12,
+      },
+    } as unknown as Destination;
     const [result] = runRecommendationPipeline(
-      [byId.get("disneysea")!],
+      [unresolvedAdmission],
       ctx({ tripDuration: "fullDay" }),
     );
     expect(result.estimatedCostTransportIncluded).toBe(true);

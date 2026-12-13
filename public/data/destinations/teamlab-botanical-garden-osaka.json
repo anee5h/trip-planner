@@ -260,12 +260,14 @@
     "provenance": "verified_source",
     "reasonCode": "price_variable_by_date",
     "cost": {
-      "kind": "variable"
+      "kind": "bounded",
+      "min": 1800,
+      "max": 2400
     },
     "scope": "general_entry",
-    "basis": "Official operator sells dated night-open-air museum tickets; no single scalar is promoted.",
+    "basis": "Official teamLab Botanical Garden Osaka dynamic adult (16+) admission ranges ¥1,800–¥2,200 advance online (up to ¥2,400 at gate).",
     "sourceUrls": ["https://www.teamlab.art/e/botanicalgarden/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

@@ -184,13 +184,14 @@
     "provenance": "verified_source",
     "reasonCode": "price_variable_by_date",
     "cost": {
-      "kind": "open_ended",
-      "from": 3600
+      "kind": "bounded",
+      "min": 3800,
+      "max": 5800
     },
     "scope": "general_entry",
-    "basis": "Official teamLab Planets ticket store: adult (18+) from ¥3,600 with dynamic date/time pricing; no published upper bound (premium ¥12,000 package excluded).",
+    "basis": "Official teamLab Planets TOKYO dynamic adult (18+) admission ranges ¥3,800–¥5,800 by date/time slot; advance online purchase required.",
     "sourceUrls": ["https://teamlabplanets.dmm.com/en"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

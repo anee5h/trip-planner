@@ -38,6 +38,21 @@ const mockDestPrimary = {
   coordinates: { lat: 35.6604, lng: 139.7292 },
 } as unknown as Destination;
 
+// The catalogue no longer has a variable-price flagship, so unresolved
+// admission is injected on the primary stop instead of read from real data.
+const unresolvedAdmissionPrimary = {
+  ...mockDestPrimary,
+  admission: {
+    state: "unavailable",
+    provenance: "verified_source",
+    reasonCode: "source_missing",
+    cost: { kind: "unavailable", reason: "source_missing" },
+    scope: "general_entry",
+    sourceUrls: ["https://example.test/admission"],
+    checkedAt: "2026-01-01",
+  },
+} as unknown as Destination;
+
 describe("DayPlanGeneratorService", () => {
   it("preserves travel date and admission selections for downstream cost resolution", () => {
     const selection = {
@@ -513,7 +528,7 @@ describe("getPlanEligibility", () => {
   });
 
   it("omits a generated total when a mandatory stop admission is unresolved", () => {
-    const plan = generateDayPlan(mockDestPrimary, {
+    const plan = generateDayPlan(unresolvedAdmissionPrimary, {
       planType: "full_day",
       startTime: "09:00",
     });
@@ -523,7 +538,7 @@ describe("getPlanEligibility", () => {
   });
 
   it("edited complete→partial rebuild clears the stale totalBudgetRange (KAI-217B round-4)", () => {
-    const plan = generateDayPlan(mockDestPrimary, {
+    const plan = generateDayPlan(unresolvedAdmissionPrimary, {
       planType: "full_day",
       startTime: "09:00",
     });

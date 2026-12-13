@@ -267,14 +267,16 @@
   "admission": {
     "state": "variable_price",
     "provenance": "verified_source",
-    "reasonCode": "price_variable_by_product",
+    "reasonCode": "price_variable_by_date",
     "cost": {
-      "kind": "variable"
+      "kind": "bounded",
+      "min": 4900,
+      "max": 7100
     },
     "scope": "general_entry",
-    "basis": "Official operator publishes multiple dated pass and product options; no single canonical adult scalar is promoted.",
+    "basis": "Official LEGOLAND Japan 1-Day Pass adult (19+) online date-tier range ¥4,900–¥7,100 (gate purchase adds ¥500).",
     "sourceUrls": ["https://www.legoland.jp/en/tickets/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

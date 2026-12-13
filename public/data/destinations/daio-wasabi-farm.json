@@ -240,17 +240,17 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "unavailable",
+    "state": "verified_free",
     "provenance": "verified_source",
-    "reasonCode": "source_missing",
     "cost": {
-      "kind": "unavailable",
-      "reason": "source_missing"
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
     },
     "scope": "general_entry",
-    "basis": "The official destination source was reviewed for identity and visitor access, but no current ordinary individual admission value was promoted without a dedicated fee source.",
+    "basis": "FREE_ENTRY: Official Daio Wasabi Farm visitor guide confirms admission to the farm grounds is free of charge.",
     "sourceUrls": ["https://www.daiowasabi.co.jp/"],
-    "checkedAt": "2026-08-31",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

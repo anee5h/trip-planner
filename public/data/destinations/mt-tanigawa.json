@@ -73,16 +73,18 @@
     "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
   },
   "admission": {
-    "state": "unavailable",
+    "state": "variable_price",
     "provenance": "verified_source",
-    "reasonCode": "source_missing",
-    "scope": "general_entry",
+    "reasonCode": "price_variable_by_product",
     "cost": {
-      "kind": "unavailable"
+      "kind": "bounded",
+      "min": 2100,
+      "max": 3600
     },
-    "basis": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
+    "scope": "general_entry",
+    "basis": "Official Tanigawadake Joch (Ropeway) fare table: adult round-trip ropeway ¥2,100; combined ropeway and upper sightseeing lift packages up to ¥3,600.",
     "sourceUrls": ["https://tanigawadake-joch.com/en/"],
-    "checkedAt": "2026-08-31",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "recommendedVisitHours": {

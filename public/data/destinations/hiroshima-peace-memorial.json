@@ -204,16 +204,17 @@
     "noteKey": "destination.scoreVerifiedNote"
   },
   "admission": {
-    "state": "not_applicable",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "no_single_admission_product",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "bounded",
+      "min": 200,
+      "max": 200
     },
-    "scope": "open_area",
-    "basis": "The catalogue identity represents Hiroshima Peace Memorial Museum as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
+    "scope": "general_entry",
+    "basis": "Official Hiroshima Peace Memorial Museum visitor guide: adult individual admission ¥200; fixed museum entry.",
     "sourceUrls": ["https://pcf.city.hiroshima.jp/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

@@ -2,7 +2,7 @@
 
 Catalogue base: `c25fb10ad594b539799d23e1edc7cd60f3051393` (verified: no)
 KAI-323 artifact base: `a94556fcf2718a05a90c69df878c7c2b44779492`
-Catalogue snapshot SHA-256: `1e943dabc31ebd9d63f5caa2d86925e998a985a6c4e489138c1c773e4f8d004e`
+Catalogue snapshot SHA-256: `c4826adfe045f54dd758477456bc8421de896ba3b2db5472d770bfb617e2b9d0`
 KAI-323 validated artifacts: 25/25/25/25 records; accepted/manual: 8
 
 This is a deterministic, read-only evaluation. It does not mutate the canonical catalogue, derived assets, Supabase, budget calculations, or production services.
@@ -135,7 +135,7 @@ This is a deterministic, read-only evaluation. It does not mutate the canonical 
 
 ### jigokudani-monkey-park
 - Decision: **rejected**
-- Prior KAI-323 action: `remain\_unknown`
+- Prior KAI-323 action: `no\_new\_evidence\_keep\_current`
 - Confidence: low
 - Source: https://en.jigokudani-yaenkoen.co.jp/ (admission\_revision\_notice\_no\_numeric\_price\_recovered)
 - Evidence quotation: “Important Notice Regarding Admission Fee Revision; online ticketing announced.”
@@ -300,7 +300,7 @@ This is a deterministic, read-only evaluation. It does not mutate the canonical 
 
 ### zenkoji-temple
 - Decision: **rejected**
-- Prior KAI-323 action: `remain\_unknown`
+- Prior KAI-323 action: `no\_new\_evidence\_keep\_current`
 - Confidence: low
 - Source: https://www.zenkoji.jp/en/ (page\_retrieved\_price\_not\_recovered)
 - Evidence quotation: none

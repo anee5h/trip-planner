@@ -308,16 +308,17 @@
   },
   "addedAt": "2026-08-22",
   "admission": {
-    "state": "variable_price",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "price_variable_by_product",
     "cost": {
-      "kind": "variable"
+      "kind": "bounded",
+      "min": 8800,
+      "max": 8800
     },
     "scope": "general_entry",
-    "basis": "Official operator publishes product-specific attraction/ticket options; no single canonical adult scalar is promoted.",
+    "basis": "Official JUNGLIA OKINAWA ticket page: standard adult (12+) 1-Day Ticket ¥8,800 (Park & Spa bundle ¥11,550 excluded as optional).",
     "sourceUrls": ["https://junglia.jp/en/ticket"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

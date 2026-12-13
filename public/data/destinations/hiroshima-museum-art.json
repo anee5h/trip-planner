@@ -190,14 +190,16 @@
   "admission": {
     "state": "variable_price",
     "provenance": "verified_source",
-    "reasonCode": "price_variable_by_product",
+    "reasonCode": "exhibition_dependent_pricing",
     "cost": {
-      "kind": "variable"
+      "kind": "bounded",
+      "min": 1500,
+      "max": 2200
     },
     "scope": "general_entry",
-    "basis": "Official Hiroshima Museum of Art visitor information directs visitors to exhibition-specific admission pages; the collection and special exhibitions do not provide one universal adult admission, so no scalar is invented.",
+    "basis": "Official Hiroshima Museum of Art visitor guide: adult admission varies by exhibition program (¥1,500–¥2,200; special exhibitions ¥2,200).",
     "sourceUrls": ["https://www.hiroshima-museum.jp/en/"],
-    "checkedAt": "2026-08-29",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
