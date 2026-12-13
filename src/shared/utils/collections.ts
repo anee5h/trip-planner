@@ -49,7 +49,7 @@ export function getDestinationsForCollection(
   locale: "en" | "ja" = "en",
 ): Destination[] {
   const all = getDestinationList(locale) as Destination[];
-  const members = getCollectionById(collectionId)?.memberIds;
+  const members = getCollectionById(collectionId)?.destinationIds;
   if (members) {
     const places = new Map(all.map((place) => [place.id, place]));
     return members.flatMap((id) => places.get(id) ?? []);

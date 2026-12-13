@@ -15,6 +15,8 @@ describe("localized collection membership", () => {
       const enDestinations = getDestinationsForCollection(collection.id, "en");
       const jaDestinations = getDestinationsForCollection(collection.id, "ja");
       const enIds = enDestinations.map((d) => d.id).sort();
+      if (collection.destinationIds)
+        expect(enIds).toEqual([...collection.destinationIds].sort());
       const jaIds = jaDestinations.map((d) => d.id).sort();
       expect(jaIds).toEqual(enIds);
     }

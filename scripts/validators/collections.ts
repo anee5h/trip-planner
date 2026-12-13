@@ -57,9 +57,11 @@ export const collectionsValidator: ValidatorModule = {
       }
       collectionIds.add(col.id);
 
-      const actualMemberCount = destinations.filter((dest) =>
-        dest.collections?.some((ref) => ref.collectionId === col.id),
-      ).length;
+      const actualMemberCount =
+        col.destinationIds?.length ??
+        destinations.filter((dest) =>
+          dest.collections?.some((ref) => ref.collectionId === col.id),
+        ).length;
       const expectedMemberCount = col.metadata?.expectedMembers;
       if (
         expectedMemberCount !== undefined &&

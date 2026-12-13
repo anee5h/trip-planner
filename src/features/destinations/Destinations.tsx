@@ -1,3 +1,4 @@
+import { getCollectionById } from "@/shared/data/collections";
 import { hasKnownFerryConnection } from "@/shared/services/transport/FerryTransportEstimator";
 import { lazy, Suspense, useState, useMemo, useEffect, useRef } from "react";
 import { Link, useLocation, useSearchParams } from "react-router-dom";
@@ -627,12 +628,18 @@ export default function Destinations() {
 
     // 0. Filter by Curated Collections (OR Semantics)
     if (selectedCollections.length > 0) {
-      result = result.filter((dest) => {
-        if (!dest.collections || dest.collections.length === 0) return false;
-        return dest.collections.some((m) =>
-          selectedCollections.includes(m.collectionId),
-        );
-      });
+      const curatedIds = new Set(
+        selectedCollections.flatMap(
+          (id) => getCollectionById(id)?.destinationIds ?? [],
+        ),
+      );
+      result = result.filter(
+        (dest) =>
+          curatedIds.has(dest.id) ||
+          dest.collections?.some((m) =>
+            selectedCollections.includes(m.collectionId),
+          ),
+      );
     }
 
     // 0.5. Filter by Region & Prefecture

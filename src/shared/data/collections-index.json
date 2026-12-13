@@ -822,7 +822,7 @@
     "nameJa": "上野の博物館と美術館",
     "description": "Choose between Japanese art, natural history and Western painting around Ueno Park.",
     "descriptionJa": "上野公園で日本美術、自然史、西洋絵画から興味のある展示を選べます。",
-    "memberIds": [
+    "destinationIds": [
       "tokyo-national-museum",
       "national-museum-of-nature-and-science",
       "national-museum-western-art-tokyo"
@@ -857,7 +857,7 @@
     "nameJa": "原宿から渋谷へ",
     "description": "Start at Meiji Jingu, explore Takeshita Street and finish at Shibuya Crossing.",
     "descriptionJa": "明治神宮を参拝し、竹下通りを散策して渋谷のスクランブル交差点へ。",
-    "memberIds": [
+    "destinationIds": [
       "meiji-jingu",
       "harajuku-takeshita-street",
       "shibuya-crossing-hachiko"
