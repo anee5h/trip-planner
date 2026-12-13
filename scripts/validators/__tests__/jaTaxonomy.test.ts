@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import destinationsIndex from "../../../src/shared/data/destinations-index.json";
 import { localizePlaceLabel } from "../../../src/shared/utils/placeLabels";
-import properNounAllowlistJson from "../ja-taxonomy-allowlist.json";
+import properNounAllowlistJson from "../../../src/shared/data/ja-taxonomy-allowlist.json";
 
 /**
  * KAI-98: no canonical destination taxonomy value may fall back to raw

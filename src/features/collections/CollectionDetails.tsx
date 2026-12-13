@@ -208,7 +208,7 @@ export default function CollectionDetails() {
               {collection.metadata.expectedMembers && (
                 <div>
                   <span className="text-slate-500 dark:text-slate-300">
-                    {t("ui.expected")}:
+                    {t("ui.expectedLabel")}:
                   </span>{" "}
                   <span className="font-semibold text-slate-700 dark:text-slate-200">
                     {isUNESCOCollection

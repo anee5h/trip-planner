@@ -1,3 +1,4 @@
+import properNames from "../data/ja-taxonomy-allowlist.json";
 import type { Destination } from "@/shared/types/destination";
 
 const prefectureNames: Record<string, string> = {
@@ -997,8 +998,34 @@ export function formatPrefecture(prefecture: string, locale: "en" | "ja") {
     : prefecture;
 }
 
+const approvedProperNames = new Set(properNames);
+
+const englishTopicLabels = new Map([
+  ["cherry-blossoms", "Cherry blossoms"],
+  ["hot-spring", "Hot spring"],
+]);
+
 export function localizePlaceLabel(value: string, locale: "en" | "ja") {
-  return locale === "ja" ? (japaneseLabels[value] ?? value) : value;
+  return locale === "ja"
+    ? (japaneseLabels[value] ?? value)
+    : (englishTopicLabels.get(value) ?? value);
+}
+
+export function isDisplayableTag(value: string, locale: "en" | "ja") {
+  const tag = value.trim();
+  if (
+    !tag ||
+    /^v\d+\./i.test(tag) ||
+    (/^[a-z0-9]+(?:[-_][a-z0-9]+)+$/.test(tag) &&
+      localizePlaceLabel(value, locale) === value) ||
+    tag.includes("{{")
+  )
+    return false;
+  return (
+    locale === "en" ||
+    approvedProperNames.has(value) ||
+    /[ぁ-んァ-ヶ一-龯]/.test(localizePlaceLabel(tag, locale))
+  );
 }
 
 /** Use official Japanese municipality suffixes without duplicating them. */
