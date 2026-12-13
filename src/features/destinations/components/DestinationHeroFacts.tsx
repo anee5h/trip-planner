@@ -32,12 +32,15 @@ export function DestinationHeroFacts({
   return (
     <dl
       data-testid="destination-hero-facts"
-      className="mb-3 flex flex-wrap items-center gap-x-5 gap-y-1.5 text-sm font-semibold text-white"
+      className="mb-3 flex flex-wrap items-center gap-x-5 gap-y-1.5 text-sm font-semibold text-foreground"
     >
       {travelTime && (
         <div className="flex items-center gap-1.5">
           <dt className="sr-only">{t("destination.heroFacts.travel")}</dt>
-          <TrainFront className="size-4 text-emerald-300" aria-hidden="true" />
+          <TrainFront
+            className="size-4 text-emerald-700 dark:text-emerald-300"
+            aria-hidden="true"
+          />
           <dd>
             {travelTime}
             {travelMode ? ` · ${travelMode}` : ""}
@@ -47,18 +50,24 @@ export function DestinationHeroFacts({
       {hours && (
         <div className="flex items-center gap-1.5">
           <dt className="sr-only">{t("destination.heroFacts.hours")}</dt>
-          <Clock className="size-4 text-emerald-300" aria-hidden="true" />
+          <Clock
+            className="size-4 text-emerald-700 dark:text-emerald-300"
+            aria-hidden="true"
+          />
           <dd>{hours}</dd>
         </div>
       )}
       {entry && (
         <div className="flex items-center gap-1.5">
           <dt className="sr-only">{t("destination.heroFacts.entry")}</dt>
-          <Ticket className="size-4 text-emerald-300" aria-hidden="true" />
+          <Ticket
+            className="size-4 text-emerald-700 dark:text-emerald-300"
+            aria-hidden="true"
+          />
           <dd>
             {entry.label}
             {entry.estimated && (
-              <span className="font-medium text-slate-200">
+              <span className="font-medium text-slate-600 dark:text-slate-300">
                 {" · "}
                 {t("ui.evidenceStates.estimated")}
               </span>
@@ -69,14 +78,17 @@ export function DestinationHeroFacts({
       {costRange && (
         <div className="flex items-center gap-1.5">
           <dt className="sr-only">{t("destination.heroFacts.cost")}</dt>
-          <JapaneseYen className="size-4 text-emerald-300" aria-hidden="true" />
+          <JapaneseYen
+            className="size-4 text-emerald-700 dark:text-emerald-300"
+            aria-hidden="true"
+          />
           <dd>
             {costRange}{" "}
-            <span className="font-medium text-slate-200">
+            <span className="font-medium text-slate-600 dark:text-slate-300">
               {t("destination.heroFacts.costForParty", { count: partySize })}
             </span>
             {costPartial && (
-              <span className="font-medium text-amber-200">
+              <span className="font-medium text-amber-800 dark:text-amber-200">
                 {" · "}
                 {t("destination.heroFacts.partial")}
               </span>
