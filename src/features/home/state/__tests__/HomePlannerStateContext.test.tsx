@@ -552,6 +552,17 @@ describe("HomePlannerStateProvider saves the last used duration (KAI-340)", () =
     });
   });
 
+  it("remembers the top-bar duration without applying other filters", async () => {
+    const { getState, updateUserProfile } = renderSignedIn(
+      account({ tripDuration: "fullDay" }),
+    );
+    await act(async () => getState().previewDuration("2d1n"));
+    expect(getState().hasUserApplied).toBe(false);
+    expect(updateUserProfile).toHaveBeenCalledWith({
+      preferences: { tripDuration: "2d1n" },
+    });
+  });
+
   it("never writes for a guest", () => {
     const { getState, updateUserProfile } = renderSignedIn(null);
     act(() => getState().setTripDuration("2d1n"));

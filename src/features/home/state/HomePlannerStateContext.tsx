@@ -411,10 +411,11 @@ export function HomePlannerStateProvider({
   const previewDuration = useCallback(
     (tripDuration: HomepageTripDuration) => {
       setTripDuration(tripDuration);
+      saveLastDuration(tripDuration);
       // Refresh Home without publishing untouched defaults to Explore.
       setAppliedState((previous) => ({ ...previous, tripDuration }));
     },
-    [setTripDuration],
+    [setTripDuration, saveLastDuration],
   );
   const setPartySize = useCallback((partySize: number) => {
     const clamped = Math.max(1, Math.min(8, partySize));
