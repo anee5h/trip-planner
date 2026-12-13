@@ -305,17 +305,17 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
     return apiJson({ ok: false, error: "invalid_limit" }, 400);
   }
   if (
-    "offset" in body &&
+    "skipUserIds" in body &&
     !(
-      typeof body.offset === "number" &&
-      Number.isInteger(body.offset) &&
-      body.offset >= 0
+      Array.isArray(body.skipUserIds) &&
+      body.skipUserIds.length <= 200 &&
+      body.skipUserIds.every((id) => typeof id === "string" && id.length > 0)
     )
   ) {
-    return apiJson({ ok: false, error: "invalid_offset" }, 400);
+    return apiJson({ ok: false, error: "invalid_skip_user_ids" }, 400);
   }
   const page = "page" in body ? body.page : 1;
-  const offset = "offset" in body ? body.offset : 0;
+  const skipUserIds = new Set("skipUserIds" in body ? body.skipUserIds : []);
   const limit =
     "limit" in body ? Math.min(body.limit, MAX_BATCH_SIZE) : MAX_BATCH_SIZE;
 
@@ -332,15 +332,17 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
 
   const { users, hasMorePages } = pageResult;
   const eligibleOnPage = users.filter(
-    (u) => isEligibleRecipient(u) && !alreadySentCampaign(u, campaign),
+    (u) =>
+      isEligibleRecipient(u) &&
+      !alreadySentCampaign(u, campaign) &&
+      !skipUserIds.has(u.id),
   );
   const alreadySentCount = users.filter(
     (u) => isEligibleRecipient(u) && alreadySentCampaign(u, campaign),
   ).length;
   const skipped = users.length - eligibleOnPage.length;
-  const batch = eligibleOnPage.slice(offset, offset + limit);
-  const truncated =
-    hasMorePages || eligibleOnPage.length > offset + batch.length;
+  const batch = eligibleOnPage.slice(0, limit);
+  const truncated = hasMorePages || eligibleOnPage.length > batch.length;
 
   if (dryRun) {
     return apiJson(
@@ -362,6 +364,7 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
 
   let sent = 0;
   let failed = 0;
+  const failedUserIds = [];
   let recordFailed = 0;
   const recordFailedUserIds = [];
   let skippedLive = 0;
@@ -373,6 +376,7 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
       freshUser = await fetchSupabaseUser(env, fetchImpl, candidate.id);
     } catch {
       failed += 1;
+      failedUserIds.push(candidate.id);
       continue;
     }
     if (
@@ -428,18 +432,19 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
         }
       } else {
         failed += 1;
+        failedUserIds.push(freshUser.id);
       }
     } catch {
       failed += 1;
+      failedUserIds.push(freshUser.id);
     }
   }
 
   const remainingOnPage = Math.max(
     0,
-    eligibleOnPage.length - offset - (sent - recordFailed) - skippedLive,
+    eligibleOnPage.length - (sent - recordFailed) - skippedLive,
   );
   const nextPage = remainingOnPage > 0 ? page : hasMorePages ? page + 1 : null;
-  const nextOffset = remainingOnPage > 0 ? offset + failed + recordFailed : 0;
 
   return apiJson(
     {
@@ -448,13 +453,13 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
       campaign,
       page,
       nextPage,
-      nextOffset,
       remainingOnPage,
       eligible: eligibleOnPage.length,
       alreadySent: alreadySentCount,
       skipped: skipped + skippedLive,
       sent,
       failed,
+      failedUserIds,
       recordFailed,
       recordFailedUserIds,
       truncated,

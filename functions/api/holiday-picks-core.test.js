@@ -347,9 +347,35 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
       ok: true,
       sent: 0,
       failed: 1,
+      failedUserIds: ["u-lookup-503"],
       remainingOnPage: 1,
       nextPage: 1,
-      nextOffset: 1,
+    });
+
+    // Passing skipUserIds excludes permanently failing or unrecorded users cleanly.
+    const skipReq = new Request("https://meguruto.app/api/holiday-picks/send", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${VALID_ENV.HOLIDAY_PICKS_ADMIN_TOKEN}`,
+      },
+      body: JSON.stringify({
+        campaign: "hatsumode",
+        skipUserIds: ["u-lookup-503"],
+      }),
+    });
+    const skipRes = await handleHolidayPicksSend(
+      { request: skipReq, env: VALID_ENV },
+      mockFetch,
+    );
+    expect(skipRes.status).toBe(200);
+    expect(await skipRes.json()).toMatchObject({
+      ok: true,
+      sent: 0,
+      failed: 0,
+      eligible: 0,
+      remainingOnPage: 0,
+      nextPage: null,
     });
   });
 
