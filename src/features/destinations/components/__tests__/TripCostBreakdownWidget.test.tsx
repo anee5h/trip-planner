@@ -28,7 +28,12 @@ vi.mock("react-i18next", () => ({
   useTranslation: () => ({
     t: (
       key: string,
-      opts?: { count?: number; components?: string; details?: string },
+      opts?: {
+        count?: number;
+        components?: string;
+        details?: string;
+        range?: string;
+      },
     ) => {
       if (key === "planner.stayAllowanceRow") {
         const count = opts?.count ?? 0;
@@ -36,6 +41,7 @@ vi.mock("react-i18next", () => ({
       }
       const ja = translationState.locale === "ja";
       const translations: Record<string, string> = {
+        "planner.budgetEstimate.withReserve": "withReserve " + opts?.range,
         "ui.evidenceStates.partial": ja ? "一部" : "Partial",
         "ui.evidenceStates.estimated": ja ? "推定" : "Estimated",
         "ui.evidenceStates.unverified": ja ? "未確認" : "Not verified",
@@ -517,6 +523,65 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     expect(estimateSpy).toHaveBeenCalledTimes(1);
   });
 
+  function checkSeparateReserve(container: HTMLElement) {
+    const total = container.querySelector('[data-testid="trip-cost-total"]');
+    const before = total?.textContent;
+    expect(before).toBeTruthy();
+    const input = container.querySelector<HTMLInputElement>("details input")!;
+    const set = Object.getOwnPropertyDescriptor(
+      HTMLInputElement.prototype,
+      "value",
+    )!.set!;
+    set.call(input, "4500");
+    act(() => {
+      input.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+    expect(container.querySelector("details output")?.textContent).toContain(
+      "reserveOnly",
+    );
+    expect(total?.textContent).toBe(before);
+  }
+
+  it("shows the party components before expansion and keeps extra spending separate", () => {
+    const container = renderWidget({ partySize: 2 });
+    const costs = container.querySelector(
+      '[data-testid="party-cost-components"]',
+    );
+    expect(costs?.textContent).toContain("800");
+    expect(costs?.textContent).toContain("3,000");
+    const total = container.querySelector('[data-testid="trip-cost-total"]');
+    const before = total?.textContent;
+    expect(before).toBeTruthy();
+    const input = container.querySelector<HTMLInputElement>("details input")!;
+    const set = Object.getOwnPropertyDescriptor(
+      HTMLInputElement.prototype,
+      "value",
+    )!.set!;
+    set.call(input, "4500");
+    act(() => {
+      input.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+    expect(total?.textContent).toBe(before);
+    expect(costs?.textContent).not.toContain("4,500");
+    expect(container.querySelector("details output")?.textContent).toMatch(
+      /withReserve/,
+    );
+    set.call(input, "0");
+    act(() => {
+      input.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+    expect(container.querySelector("details output")?.textContent).toBe(
+      "withReserve " + before,
+    );
+    set.call(input, "-1");
+    act(() => {
+      input.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+    expect(container.querySelector("details output")?.textContent).toContain(
+      "invalidReserve",
+    );
+  });
+
   it("DisneySea variable admission is disclosed at the collapsed and expanded boundary in EN/JA", () => {
     const disneySea = (destinations as unknown as Destination[]).find(
       (destination) => destination.id === "disneysea",
@@ -525,6 +590,7 @@ describe("TripCostBreakdownWidget canonical duration", () => {
 
     const container = renderWidget({ destination: disneySea });
     expect(container.textContent).toContain("Partial total");
+    checkSeparateReserve(container);
     expect(container.textContent).toContain(
       "Admission unavailable/not included",
     );
@@ -606,6 +672,7 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     });
     const collapsedText = host.textContent ?? "";
     expect(collapsedText).toContain("Known");
+    checkSeparateReserve(host);
     const mobileActions = host.querySelector(
       '[data-testid="trip-cost-actions"]',
     );
