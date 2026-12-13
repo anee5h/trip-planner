@@ -29,8 +29,8 @@ const JOURNEY_COPY: Record<
     customize: RegExp;
     generate: RegExp;
     save: RegExp;
-    authHeading: string;
-    signIn: string;
+    pickerHeading: string;
+    firstTrip: string;
     close: string;
   }
 > = {
@@ -44,8 +44,8 @@ const JOURNEY_COPY: Record<
     customize: /Customize/,
     generate: /Generate Plan/,
     save: /Save Plan to Itinerary/,
-    authHeading: "Save this trip",
-    signIn: "Sign In",
+    pickerHeading: "Save Generated Plan",
+    firstTrip: "Create First Trip",
     close: "Close",
   },
   ja: {
@@ -58,8 +58,8 @@ const JOURNEY_COPY: Record<
     customize: /カスタマイズ/,
     generate: /プランを生成/,
     save: /旅程に登録/,
-    authHeading: "この旅程を保存",
-    signIn: "サインイン",
+    pickerHeading: "作成したプランを保存",
+    firstTrip: "最初の旅程を作成",
     close: "閉じる",
   },
 };
@@ -177,15 +177,15 @@ async function runConnectedGuestPath(
   await generateItinerary(page, locale);
 
   await page.getByRole("button", { name: copy.save }).click();
-  const authDialog = page.getByRole("dialog");
-  await expect(authDialog).toBeVisible();
+  const pickerDialog = page.getByRole("dialog");
+  await expect(pickerDialog).toBeVisible();
   await expect(
-    authDialog.getByRole("heading", { name: copy.authHeading }),
+    pickerDialog.getByRole("heading", { name: copy.pickerHeading }),
   ).toBeVisible();
   await expect(
-    authDialog.getByRole("button", { name: copy.signIn, exact: true }),
+    pickerDialog.getByRole("button", { name: copy.firstTrip, exact: true }),
   ).toBeVisible();
-  await authDialog
+  await pickerDialog
     .getByRole("button", { name: copy.close, exact: true })
     .click();
 
@@ -341,21 +341,21 @@ test.describe("KAI-297 authenticated handoff", () => {
     await page.goto("/destinations/ueno-park");
 
     await page.getByTestId("navbar-signup-cta").click();
-    const authDialog = page.getByRole("dialog");
-    await expect(authDialog).toBeVisible();
+    const pickerDialog = page.getByRole("dialog");
+    await expect(pickerDialog).toBeVisible();
     await expect(
-      authDialog.getByRole("heading", { name: "Create your free account" }),
+      pickerDialog.getByRole("heading", { name: "Create your free account" }),
     ).toBeVisible();
-    await authDialog
+    await pickerDialog
       .getByRole("button", { name: "Sign In", exact: true })
       .last()
       .click();
-    await authDialog
+    await pickerDialog
       .getByPlaceholder("Email address")
       .fill("a11y-fixture@example.com");
-    await authDialog.getByRole("button", { name: "Use a password" }).click();
-    await authDialog.getByPlaceholder("Password").fill("test-only-password");
-    await authDialog
+    await pickerDialog.getByRole("button", { name: "Use a password" }).click();
+    await pickerDialog.getByPlaceholder("Password").fill("test-only-password");
+    await pickerDialog
       .getByRole("button", { name: "Sign In", exact: true })
       .first()
       .click();

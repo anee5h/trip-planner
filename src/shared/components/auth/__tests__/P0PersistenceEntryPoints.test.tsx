@@ -70,26 +70,22 @@ function render(element: React.ReactElement) {
 }
 
 describe("KAI-259 P0 persistence entry points", () => {
-  it("uses the shared bucket-list prompt for guests and mutates directly for users", () => {
+  it("saves on this device for guests and in the account for users", () => {
     const node = render(
       <BucketListButton destinationId="ueno-zoo" destinationName="Ueno Zoo" />,
     );
     act(() => node.querySelector("button")?.click());
 
-    expect(openAuthModal).toHaveBeenCalledWith("signup", "bucket_list_save");
-    expect(peekPendingPersistenceIntent()).toMatchObject({
-      type: "bucket_list_save",
-      destinationId: "ueno-zoo",
-      sourceSurface: "bucket_list_save",
-    });
-    expect(storeState.toggleFavorite).not.toHaveBeenCalled();
+    expect(openAuthModal).not.toHaveBeenCalled();
+    expect(peekPendingPersistenceIntent()).toBeNull();
+    expect(storeState.toggleFavorite).toHaveBeenCalledWith("ueno-zoo");
+    storeState.toggleFavorite.mockClear();
 
-    clearPendingPersistenceIntent();
     authState.user = { id: "user-1" };
     act(() => root!.render(<BucketListButton destinationId="ueno-zoo" />));
     act(() => node.querySelector("button")?.click());
     expect(storeState.toggleFavorite).toHaveBeenCalledWith("ueno-zoo");
-    expect(openAuthModal).toHaveBeenCalledTimes(1);
+    expect(openAuthModal).not.toHaveBeenCalled();
   });
 
   it("preserves a guest Passport date through the shared prompt", () => {

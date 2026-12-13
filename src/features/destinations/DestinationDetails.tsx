@@ -14,19 +14,13 @@ import { useTranslation } from "react-i18next";
 import { useOptionalTripContext } from "@/shared/context/TripContext";
 import { useParams, Link, useLocation } from "react-router-dom";
 import { useTripStore } from "@/shared/hooks/useTripStore";
-import {
-  capturePostHogActivation,
-  capturePostHogDestinationView,
-} from "@/shared/services/analytics/PostHogAnalytics";
+import { capturePostHogDestinationView } from "@/shared/services/analytics/PostHogAnalytics";
 import { useAuth } from "@/shared/hooks/useAuth";
-import { useAuthModal } from "@/shared/context/AuthModalContext";
 import {
   clearPendingPersistenceDraft,
   consumePendingPersistenceIntent,
   peekPendingPersistenceIntent,
   readPendingPersistenceDraft,
-  setPendingPersistenceIntent,
-  storePendingPersistenceDraft,
 } from "@/shared/services/auth/PendingPersistenceIntent";
 import { addRecentlyViewedDestination } from "@/shared/hooks/useRecentlyViewedDestinations";
 import { getDestination } from "@/shared/services/destination/DestinationService";
@@ -375,7 +369,6 @@ export default function DestinationDetails() {
     value: AdmissionPriceSelection | undefined;
   } | null>(null);
   const { user } = useAuth();
-  const { openAuthModal } = useAuthModal();
   const partySize =
     (partySizeOverride?.destinationId === id
       ? partySizeOverride?.value
@@ -620,29 +613,8 @@ export default function DestinationDetails() {
     return restorePageMeta;
   }, [destLoading, localizedDestination, copy.notFound]);
 
-  const requestTripSave = (payload: PendingItinerarySave) => {
-    if (user) {
-      setPendingSave(payload);
-      return;
-    }
-    const draftRef = storePendingPersistenceDraft(payload);
-    if (!draftRef) {
-      toast.error(
-        locale === "ja"
-          ? "旅程を一時保存できませんでした。もう一度お試しください。"
-          : "We couldn't hold this trip safely. Please try again.",
-      );
-      return;
-    }
-    setPendingPersistenceIntent({
-      type: "trip_save",
-      draftRef,
-      returnPath: getBrowserReturnPath(),
-      sourceSurface: "trip_save",
-    });
-    capturePostHogActivation("save_blocked_by_auth", locale, "trip_save");
-    openAuthModal("signup", "trip_save");
-  };
+  const requestTripSave = (payload: PendingItinerarySave) =>
+    setPendingSave(payload);
 
   const handleAddToItinerary = () => {
     if (!destination) return;

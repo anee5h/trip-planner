@@ -433,3 +433,52 @@ describe("TripStore — guest origin ownership (provider level)", () => {
     expect(localStorage.getItem("meguruto-guest-origin")).toBeNull();
   });
 });
+
+it("copies device saves only on request and leaves account edits off the device", () => {
+  render();
+  act(() => {
+    store.toggleFavorite("ueno-park");
+    store.addTrip("Tokyo");
+  });
+  const draft = store.trips[0];
+  state.user = { id: "00000000-0000-4000-8000-000000000001" };
+  state.profileSyncStatus = "loading";
+  render();
+  act(() => store.importGuestSaves());
+  expect(store.favorites).toEqual([]);
+  expect(store.trips).toEqual([]);
+  state.profileSyncStatus = "ready";
+  render();
+  expect(store.guestSaveCount).toBe(2);
+  act(() => store.importGuestSaves());
+  expect(store.favorites).toEqual(["ueno-park"]);
+  expect(store.trips[0]).toMatchObject({
+    title: "Tokyo",
+    userId: state.user.id,
+  });
+  expect(store.trips[0].id).not.toBe(draft.id);
+  expect(store.guestSaveCount).toBe(0);
+  act(() => {
+    store.importGuestSaves();
+    store.toggleFavorite("account-only");
+  });
+  expect(store.trips).toHaveLength(1);
+  state.user = null;
+  render();
+  expect(store.trips).toEqual([draft]);
+  expect(store.favorites).toEqual(["ueno-park"]);
+});
+
+it("ignores malformed device saves and account-owned records", () => {
+  localStorage.setItem(
+    "meguruto-guest-favorites-v1",
+    '[null, {}, "ueno-park"]',
+  );
+  localStorage.setItem(
+    "meguruto-guest-trips-v1",
+    '[{"userId":"account"}, null]',
+  );
+  render();
+  expect(store.favorites).toEqual(["ueno-park"]);
+  expect(store.trips).toEqual([]);
+});

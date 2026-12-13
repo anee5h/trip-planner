@@ -3,8 +3,6 @@ import { Bookmark } from "lucide-react";
 import { useTripStore } from "@/shared/hooks/useTripStore";
 import { useOptionalAuth } from "@/shared/hooks/useOptionalAuth";
 import { useOptionalAuthModal } from "@/shared/context/useOptionalAuthModal";
-import { setPendingPersistenceIntent } from "@/shared/services/auth/PendingPersistenceIntent";
-import { capturePostHogActivation } from "@/shared/services/analytics/PostHogAnalytics";
 import { toast } from "sonner";
 import { useTranslation } from "react-i18next";
 
@@ -25,37 +23,33 @@ export function BucketListButton({
   addLabel,
   removeLabel,
 }: BucketListButtonProps) {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   const auth = useOptionalAuth();
   const user = auth?.user ?? null;
   const authModal = useOptionalAuthModal();
-  const { isFavorite, toggleFavorite, canMutateProfile } = useTripStore();
+  const { isFavorite, toggleFavorite, canMutateProfile, favorites } =
+    useTripStore();
   const active = isFavorite(destinationId);
 
   const handleClick = (e: React.MouseEvent) => {
     e.stopPropagation();
     e.preventDefault();
-    if (!user) {
-      setPendingPersistenceIntent({
-        type: "bucket_list_save",
-        destinationId,
-        sourceSurface: "bucket_list_save",
+    if (auth?.loading || (user && !canMutateProfile)) return;
+    if (toggleFavorite(destinationId) === false) return;
+    if (!user && !active) {
+      toast.success(t("guestSave.saved"), {
+        description: t("guestSave.device"),
+        action:
+          favorites?.length === 1 && authModal
+            ? {
+                label: t("guestSave.sync"),
+                onClick: () =>
+                  authModal.openAuthModal("signup", "bucket_list_save"),
+              }
+            : undefined,
       });
-      if (!authModal) {
-        throw new Error(
-          "BucketListButton requires AuthModalProvider for guest persistence",
-        );
-      }
-      capturePostHogActivation(
-        "save_blocked_by_auth",
-        i18n?.resolvedLanguage === "ja" ? "ja" : "en",
-        "bucket_list_save",
-      );
-      authModal.openAuthModal("signup", "bucket_list_save");
       return;
     }
-    if (!canMutateProfile) return;
-    toggleFavorite(destinationId);
 
     if (!active) {
       toast.success(
@@ -83,7 +77,7 @@ export function BucketListButton({
     return (
       <button
         onClick={handleClick}
-        disabled={Boolean(user) && !canMutateProfile}
+        disabled={auth?.loading || (Boolean(user) && !canMutateProfile)}
         aria-pressed={active}
         aria-label={currentAriaLabel}
         title={currentTitle}
@@ -103,7 +97,7 @@ export function BucketListButton({
     return (
       <button
         onClick={handleClick}
-        disabled={Boolean(user) && !canMutateProfile}
+        disabled={auth?.loading || (Boolean(user) && !canMutateProfile)}
         aria-pressed={active}
         aria-label={currentAriaLabel}
         title={currentTitle}
@@ -125,7 +119,7 @@ export function BucketListButton({
     return (
       <button
         onClick={handleClick}
-        disabled={Boolean(user) && !canMutateProfile}
+        disabled={auth?.loading || (Boolean(user) && !canMutateProfile)}
         aria-pressed={active}
         aria-label={currentAriaLabel}
         title={currentTitle}
@@ -144,7 +138,7 @@ export function BucketListButton({
   return (
     <button
       onClick={handleClick}
-      disabled={Boolean(user) && !canMutateProfile}
+      disabled={auth?.loading || (Boolean(user) && !canMutateProfile)}
       aria-pressed={active}
       aria-label={currentAriaLabel}
       title={currentTitle}

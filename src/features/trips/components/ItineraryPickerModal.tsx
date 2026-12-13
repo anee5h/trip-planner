@@ -1,3 +1,5 @@
+import { useOptionalAuth } from "@/shared/hooks/useOptionalAuth";
+import { useOptionalAuthModal } from "@/shared/context/useOptionalAuthModal";
 import { useState } from "react";
 import { createPortal } from "react-dom";
 import { useNavigate } from "react-router-dom";
@@ -43,7 +45,9 @@ export function ItineraryPickerModal({
   payload,
 }: ItineraryPickerModalProps) {
   const navigate = useNavigate();
-  const { i18n } = useTranslation();
+  const { i18n, t } = useTranslation();
+  const auth = useOptionalAuth();
+  const modal = useOptionalAuthModal();
   const locale = i18n.language === "ja" ? "ja" : "en";
   const { trips, addTrip, updateTrip } = useTripStore();
   const [isCreating, setIsCreating] = useState(false);
@@ -57,6 +61,17 @@ export function ItineraryPickerModal({
     setIsCreating(false);
     setNewTitle("");
     onClose();
+  };
+
+  const offerPlanSync = () => {
+    if (auth?.user || !modal || payload.type !== "generated_plan") return;
+    toast(t("guestSave.device"), {
+      id: "guest-plan-sync",
+      action: {
+        label: t("guestSave.sync"),
+        onClick: () => modal.openAuthModal("signup", "trip_save"),
+      },
+    });
   };
 
   const handleSelectTrip = (tripId: string) => {
@@ -118,7 +133,7 @@ export function ItineraryPickerModal({
             id: "itinerary-add-plan-success",
             duration: 4000,
             action: {
-              label: "View Trip",
+              label: t("guestSave.view"),
               onClick: () => navigate(`/my-trips?tripId=${targetTrip.id}`),
             },
           },
@@ -160,7 +175,7 @@ export function ItineraryPickerModal({
           id: "itinerary-add-pair-success",
           duration: 4000,
           action: {
-            label: "View Trip",
+            label: t("guestSave.view"),
             onClick: () => navigate(`/my-trips?tripId=${targetTrip.id}`),
           },
         });
@@ -195,12 +210,13 @@ export function ItineraryPickerModal({
           id: "itinerary-add-success",
           duration: 4000,
           action: {
-            label: "View Trip",
+            label: t("guestSave.view"),
             onClick: () => navigate(`/my-trips?tripId=${currentTrip.id}`),
           },
         });
       }
 
+      offerPlanSync();
       handleClose();
     } catch (err) {
       toast.error("Failed to add destination to itinerary.");
@@ -272,7 +288,7 @@ export function ItineraryPickerModal({
           id: "itinerary-create-plan-success",
           duration: 4000,
           action: {
-            label: "View Trip",
+            label: t("guestSave.view"),
             onClick: () => navigate(`/my-trips?tripId=${created.id}`),
           },
         });
@@ -292,7 +308,7 @@ export function ItineraryPickerModal({
           id: "itinerary-create-pair-success",
           duration: 4000,
           action: {
-            label: "View Trip",
+            label: t("guestSave.view"),
             onClick: () => navigate(`/my-trips?tripId=${created.id}`),
           },
         });
@@ -311,13 +327,14 @@ export function ItineraryPickerModal({
             id: "itinerary-create-success",
             duration: 4000,
             action: {
-              label: "View Trip",
+              label: t("guestSave.view"),
               onClick: () => navigate(`/my-trips?tripId=${created.id}`),
             },
           },
         );
       }
 
+      offerPlanSync();
       handleClose();
     } catch (err) {
       toast.error("Failed to create itinerary.");
@@ -328,16 +345,16 @@ export function ItineraryPickerModal({
 
   const modalTitle =
     payload.type === "generated_plan"
-      ? "Save Generated Plan"
+      ? t("guestSave.plan")
       : payload.type === "destination_pair"
-        ? "Save Destination Pair"
-        : "Add Destination to Trip";
+        ? t("guestSave.pair")
+        : t("guestSave.add");
 
   const modalSubtitle =
     payload.type === "generated_plan"
-      ? payload.plan.title.en
+      ? payload.plan.title[locale]
       : payload.type === "destination_pair"
-        ? payload.group.title.en
+        ? payload.group.title[locale]
         : payload.destination.name;
 
   return createPortal(
@@ -349,8 +366,8 @@ export function ItineraryPickerModal({
         aria-labelledby="itinerary-picker-title"
       >
         {/* Header */}
-        <div className="p-6 border-b border-slate-100 dark:border-slate-800/80 flex items-center justify-between bg-slate-50/70 dark:bg-slate-900/90">
-          <div className="flex items-center gap-3">
+        <div className="p-4 sm:p-6 border-b border-slate-100 dark:border-slate-800/80 flex items-center justify-between bg-slate-50/70 dark:bg-slate-900/90">
+          <div className="flex min-w-0 items-center gap-3">
             <div className="p-2.5 bg-emerald-50 dark:bg-emerald-950/60 rounded-2xl text-emerald-700 dark:text-emerald-300 border border-emerald-100 dark:border-emerald-900/40">
               {payload.type === "destination" ? (
                 <Calendar className="w-5 h-5" />
@@ -358,7 +375,7 @@ export function ItineraryPickerModal({
                 <Sparkles className="w-5 h-5" />
               )}
             </div>
-            <div>
+            <div className="min-w-0">
               <h3
                 id="itinerary-picker-title"
                 className="font-bold text-slate-900 dark:text-white text-base"
@@ -373,7 +390,7 @@ export function ItineraryPickerModal({
           <button
             onClick={handleClose}
             disabled={isSubmitting}
-            aria-label="Close modal"
+            aria-label={t("guestSave.close")}
             className="p-2 text-slate-500 hover:text-slate-600 dark:text-slate-300 dark:hover:text-slate-100 rounded-full transition-colors disabled:opacity-50 min-h-[44px] min-w-[44px] flex items-center justify-center"
           >
             <X className="w-5 h-5" />
@@ -382,6 +399,11 @@ export function ItineraryPickerModal({
 
         {/* Content */}
         <div className="p-6 space-y-4 max-h-[60vh] overflow-y-auto">
+          {!auth?.user && (
+            <p className="text-sm text-slate-600 dark:text-slate-300">
+              {t("guestSave.device")}
+            </p>
+          )}
           {trips.length === 0 && !isCreating ? (
             <div className="text-center py-6 space-y-4">
               <div className="w-12 h-12 bg-slate-100 dark:bg-slate-800 rounded-full flex items-center justify-center mx-auto text-slate-500">
@@ -389,27 +411,30 @@ export function ItineraryPickerModal({
               </div>
               <div>
                 <p className="font-bold text-slate-800 dark:text-slate-200 text-sm">
-                  No trips yet
+                  {t("guestSave.empty")}
                 </p>
                 <p className="text-xs text-slate-500 mt-1">
-                  Create your first trip to save {modalSubtitle} to your
-                  itinerary.
+                  {t("guestSave.firstHint", { name: modalSubtitle })}
                 </p>
               </div>
               <Button
                 onClick={() => setIsCreating(true)}
                 className="w-full bg-emerald-700 hover:bg-emerald-800 text-white font-bold rounded-xl py-2.5 text-sm"
               >
-                Create First Trip
+                {t("guestSave.first")}
               </Button>
             </div>
           ) : isCreating ? (
             <form onSubmit={handleCreateNewTrip} className="space-y-4">
               <div className="space-y-1.5">
-                <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider">
-                  Trip Name
+                <label
+                  htmlFor="itinerary-title"
+                  className="block text-xs font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider"
+                >
+                  {t("guestSave.title")}
                 </label>
                 <input
+                  id="itinerary-title"
                   type="text"
                   value={newTitle}
                   onChange={(e) => setNewTitle(e.target.value)}
@@ -427,7 +452,7 @@ export function ItineraryPickerModal({
                   disabled={isSubmitting}
                   className="flex-1 rounded-xl text-xs font-bold"
                 >
-                  Back
+                  {t("guestSave.back")}
                 </Button>
                 <Button
                   type="submit"
@@ -437,7 +462,7 @@ export function ItineraryPickerModal({
                   {isSubmitting ? (
                     <Loader2 className="w-4 h-4 animate-spin mx-auto" />
                   ) : (
-                    "Create & Add"
+                    t("guestSave.create")
                   )}
                 </Button>
               </div>
@@ -446,14 +471,14 @@ export function ItineraryPickerModal({
             <>
               <div className="flex items-center justify-between">
                 <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                  Select a Trip
+                  {t("guestSave.select")}
                 </span>
                 <button
                   onClick={() => setIsCreating(true)}
                   className="text-xs font-bold text-emerald-700 dark:text-emerald-300 hover:underline flex items-center gap-1"
                 >
                   <Plus className="w-3.5 h-3.5" />
-                  New Trip
+                  {t("guestSave.new")}
                 </button>
               </div>
 

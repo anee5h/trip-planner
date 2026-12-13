@@ -1,4 +1,25 @@
 {
+  "guestSave": {
+    "saved": "Saved on this device",
+    "device": "Only on this device. Clearing browser data removes local saves.",
+    "sync": "Keep on all devices",
+    "importHint": "{{count}} local saves are available on this device. Copies will stay here.",
+    "import": "Copy to my account",
+    "memoryOnly": "Browser storage is unavailable. Changes will be lost on reload.",
+    "close": "Close",
+    "firstHint": "Create a trip to save {{name}}.",
+    "plan": "Save Generated Plan",
+    "pair": "Save Destination Pair",
+    "add": "Add Destination to Trip",
+    "create": "Create & Add",
+    "empty": "No trips yet",
+    "first": "Create First Trip",
+    "title": "Trip Name",
+    "back": "Back",
+    "select": "Select a Trip",
+    "new": "New Trip",
+    "view": "View Trip"
+  },
   "termsPage": {
     "title": "Terms and Conditions",
     "updated": "Last updated: July 31, 2026",

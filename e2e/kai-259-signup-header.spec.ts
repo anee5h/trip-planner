@@ -259,19 +259,24 @@ test.describe("KAI-259 guest header", () => {
 
 test.describe("KAI-259 guest My Trips acquisition", () => {
   for (const locale of ["en", "ja"] as const) {
-    test(`${locale} My Trips entry uses the shared contextual prompt`, async ({
+    test(`${locale} My Trips creates a local draft without a signup prompt`, async ({
       page,
     }) => {
       const path = locale === "ja" ? "/ja/my-trips" : "/my-trips";
       const entry =
         locale === "ja" ? "最初の旅行を計画" : "Plan your first trip";
-      const heading = locale === "ja" ? "マイトリップを保存" : "Keep My Trips";
-      const close = locale === "ja" ? "閉じる" : "Close";
-
       await page.goto(path);
       await page.getByRole("button", { name: entry }).click();
-      await expect(page.getByRole("heading", { name: heading })).toBeVisible();
-      await page.getByRole("button", { name: close, exact: true }).click();
+      await expect(page.getByTestId("auth-modal-card")).toHaveCount(0);
+      await page.locator("#trip-title").fill("Hakata weekend");
+      await page
+        .getByRole("button", {
+          name: locale === "ja" ? "旅行を保存" : "Save trip",
+          exact: true,
+        })
+        .click();
+      await page.reload();
+      await expect(page.getByText("Hakata weekend").first()).toBeVisible();
       await expect(page.getByRole("dialog")).toHaveCount(0);
     });
   }
