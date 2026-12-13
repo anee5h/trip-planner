@@ -51,21 +51,22 @@ export function getHomepageRailConfig(
   return isOvernightDuration(tripDuration) ? OVERNIGHT_RAILS : DAY_TRIP_RAILS;
 }
 
-export function orderRecentlyViewedDestinations(
-  recentDestinations: readonly Destination[],
-  topMatchIds: readonly string[] = [],
+export function selectPersonalRail(
+  ids: readonly string[],
+  candidates: readonly Destination[],
+  excluded: readonly string[],
 ): Destination[] {
-  const topMatchIdSet = new Set(topMatchIds);
-  if (topMatchIdSet.size === 0) return [...recentDestinations];
-
-  return [
-    ...recentDestinations.filter(
-      (destination) => !topMatchIdSet.has(destination.id),
-    ),
-    ...recentDestinations.filter((destination) =>
-      topMatchIdSet.has(destination.id),
-    ),
-  ];
+  const available = new Map(candidates.map((place) => [place.id, place]));
+  excluded.forEach((id) => available.delete(id));
+  const selected: Destination[] = [];
+  for (const id of ids) {
+    const place = available.get(id);
+    if (!place) continue;
+    selected.push(place);
+    available.delete(id);
+    if (selected.length === 10) break;
+  }
+  return selected.length >= 3 ? selected : [];
 }
 
 interface RankedDestination extends Destination {
