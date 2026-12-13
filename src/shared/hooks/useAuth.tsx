@@ -23,7 +23,11 @@ import {
   getPasswordRecoveryRedirectUrl,
   isPasswordRecoveryEvent,
 } from "@/shared/services/auth/passwordRecovery";
-import { AuthContext, type UserProfileUpdateData } from "./authContext";
+import {
+  AuthContext,
+  type SignupMetadata,
+  type UserProfileUpdateData,
+} from "./authContext";
 import { authHomeRedirect } from "@/shared/services/auth/authRedirect";
 import { LINE_AUTH_PROVIDER } from "@/shared/services/auth/lineLogin";
 export { AuthContext } from "./authContext";
@@ -161,7 +165,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       authHomeRedirect(window.location),
     );
 
-  const sendMagicLink = async (email: string, createAccount: boolean) => {
+  const sendMagicLink = async (
+    email: string,
+    createAccount: boolean,
+    metadata?: SignupMetadata,
+  ) => {
     if (!supabase) {
       return {
         data: { user: null, session: null },
@@ -180,6 +188,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         options: {
           shouldCreateUser: createAccount,
           emailRedirectTo: emailRedirectTo.href,
+          ...(createAccount && metadata ? { data: metadata } : {}),
         },
       });
     } catch (error) {
@@ -208,14 +217,22 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     return result;
   };
 
-  const signUpWithEmail = async (email: string, password: string) => {
+  const signUpWithEmail = async (
+    email: string,
+    password: string,
+    metadata?: SignupMetadata,
+  ) => {
     if (!supabase) {
       return {
         data: { user: null, session: null },
         error: unconfiguredAuthError(),
       };
     }
-    const result = await supabase.auth.signUp({ email, password });
+    const result = await supabase.auth.signUp({
+      email,
+      password,
+      ...(metadata ? { options: { data: metadata } } : {}),
+    });
     if (result.error) reportAuthFailureIfOperational(result.error, "sign-up");
     return result;
   };
