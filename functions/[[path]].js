@@ -10,6 +10,7 @@
  */
 import { handleSharedTrip } from "./_shared-trip-handler.js";
 import { SECURITY_HEADERS } from "../src/seo/meta.js";
+import { JA_SEO_LANDING_PAGE_SLUGS } from "../src/seo/jaLandingPages.js";
 
 const EXACT_SPA_ROUTES = new Set([
   "/",
@@ -78,9 +79,21 @@ function getLocalePath(pathname) {
   return { locale: "en", path: normalized };
 }
 
+function matchJaGuideSlug(pathname) {
+  const { locale, path } = getLocalePath(pathname);
+  if (locale !== "ja") return null;
+  const match = path.match(/^\/guides\/([^/]+)$/);
+  if (!match) return null;
+  return JA_SEO_LANDING_PAGE_SLUGS.has(match[1]) ? match[1] : null;
+}
+
 function isKnownSpaPath(pathname) {
   const { path } = getLocalePath(pathname);
-  return EXACT_SPA_ROUTES.has(path) || /^\/collections\/[^/]+$/.test(path);
+  return (
+    EXACT_SPA_ROUTES.has(path) ||
+    /^\/collections\/[^/]+$/.test(path) ||
+    Boolean(matchJaGuideSlug(pathname))
+  );
 }
 
 function isPrivateSpaPath(pathname) {
@@ -293,18 +306,21 @@ export const onRequest = async (context) => {
       }
     }
 
+    const guideSlug = matchJaGuideSlug(pathname);
     const shellPath =
       path === "/"
         ? locale === "ja"
           ? "/ja/index.html"
           : "/index.html"
-        : PRERENDERED_STATIC_ROUTES.has(path)
-          ? locale === "ja"
-            ? `/ja${path}/index.html`
-            : `${path}/index.html`
-          : locale === "ja"
-            ? "/data/spa-shell-ja.html"
-            : "/data/spa-shell-en.html";
+        : guideSlug
+          ? `/ja/guides/${guideSlug}/index.html`
+          : PRERENDERED_STATIC_ROUTES.has(path)
+            ? locale === "ja"
+              ? `/ja${path}/index.html`
+              : `${path}/index.html`
+            : locale === "ja"
+              ? "/data/spa-shell-ja.html"
+              : "/data/spa-shell-en.html";
     const shell = await context.env.ASSETS.fetch(
       new URL(shellPath, url.origin),
     );
