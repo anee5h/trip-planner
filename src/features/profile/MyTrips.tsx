@@ -15,6 +15,10 @@ import {
 } from "@/shared/services/auth/PendingPersistenceIntent";
 import { stripJaPrefix } from "@/shared/utils/localePath";
 import { useCatalogue } from "@/shared/hooks/useCatalogue";
+import { travelDateToDate } from "@/shared/utils/travelDate";
+import { useOptionalTripContext } from "@/shared/context/TripContext";
+import { budgetCapYen } from "@/shared/services/budget/budgetConstraint";
+import { splitSavedByVisited } from "./splitSavedByVisited";
 import type { Destination } from "@/shared/types/destination";
 import DestinationCard from "@/features/destinations/components/DestinationCard";
 import TripCard from "@/features/trips/components/TripCard";
@@ -92,7 +96,11 @@ export default function MyTrips() {
     addStopToTrip,
     removeStopFromTrip,
     reorderTripStops,
+    isVisited,
+    homeStationCoords,
+    homeStationTransportZoneId,
   } = useTripStore();
+  const { tripContext, hasExplicitTripContext } = useOptionalTripContext();
 
   const [searchParams, setSearchParams] = useSearchParams();
   const paramTab = searchParams.get("tab");
@@ -116,6 +124,7 @@ export default function MyTrips() {
     { tripId: string; mode: "rename" | "dates" } | undefined
   >();
   const [savedSearch, setSavedSearch] = useState("");
+  const [fitsTrip, setFitsTrip] = useState(false);
 
   const requestNewTrip = (opener: HTMLButtonElement) => {
     if (!user) {
@@ -164,6 +173,28 @@ export default function MyTrips() {
   const favoriteDestinations = allDestinations.filter((d) =>
     favorites.includes(d.id),
   );
+  // Setting only a date or party size also makes the context "explicit", and
+  // the default budget is Standard. Treat Standard as no cap rather than drop
+  // places on a limit the traveller may never have chosen.
+  // shortcut: an explicit Standard pick is indistinguishable from the default,
+  // so it applies no cap either; upgrade by tracking an explicit budget flag.
+  const budgetIsDefault =
+    tripContext.budget.kind === "preset" &&
+    tripContext.budget.preset === "standard";
+  const budgetCap =
+    hasExplicitTripContext && !budgetIsDefault
+      ? budgetCapYen(tripContext.budget)
+      : undefined;
+  const canFilterByTrip = Boolean(homeStationCoords) || budgetCap !== undefined;
+  // Cost and route facts need full records; load them only once asked.
+  const {
+    places: fullPlaces,
+    status: fullStatus,
+    retry: retryFull,
+  } = useCatalogue({
+    need: "full",
+    enabled: fitsTrip && canFilterByTrip,
+  });
   const showSavedSearch = favoriteDestinations.length >= 8;
   const normalizedSavedSearch = showSavedSearch
     ? savedSearch.trim().toLocaleLowerCase()
@@ -176,6 +207,63 @@ export default function MyTrips() {
       ),
     );
   }, [favoriteDestinations, normalizedSavedSearch]);
+  const { active: activeSaved, visited: visitedSaved } = useMemo(
+    () => splitSavedByVisited(filteredFavoriteDestinations, isVisited),
+    [filteredFavoriteDestinations, isVisited],
+  );
+  const applyFit = fitsTrip && canFilterByTrip;
+  // Lite records carry no cost facts, so never rank on them: wait for the full
+  // records, and report a failed load instead of showing an unfiltered list.
+  // The fit logic (estimate engine, transport) loads only when first needed, so
+  // it stays out of the cold-load bundle that Home shares.
+  const [fitModule, setFitModule] = useState<
+    typeof import("./bucketListFit") | null
+  >(null);
+  const [fitModuleFailed, setFitModuleFailed] = useState(false);
+  useEffect(() => {
+    if (!applyFit || fitModule || fitModuleFailed) return;
+    import("./bucketListFit").then(setFitModule, () =>
+      setFitModuleFailed(true),
+    );
+  }, [applyFit, fitModule, fitModuleFailed]);
+  const fitFailed = applyFit && (fullStatus === "error" || fitModuleFailed);
+  const fitPending = applyFit && (fullStatus !== "ready" || fitModule === null);
+  const shownActive = useMemo(() => {
+    if (!applyFit || !fitModule) return activeSaved;
+    const fullById = new Map(
+      (fullPlaces as Destination[]).map((p) => [p.id, p]),
+    );
+    return fitModule.surfaceSavedPlacesForTrip(
+      activeSaved.map((place) => fullById.get(place.id) ?? place),
+      {
+        originCoords: homeStationCoords,
+        originZoneId: homeStationTransportZoneId,
+        carMode: tripContext.carMode,
+        publicModes: tripContext.publicModes,
+        partySize: tripContext.partySize,
+        childCount: tripContext.childCount,
+        duration: tripContext.duration,
+        visitDate: tripContext.travelDate ?? undefined,
+        // Scheduled ferries only qualify on a known day.
+        ferryTemporal: tripContext.travelDate
+          ? { travelDate: travelDateToDate(tripContext.travelDate) }
+          : undefined,
+        budgetCap,
+      },
+    );
+  }, [
+    applyFit,
+    fitModule,
+    activeSaved,
+    fullPlaces,
+    homeStationCoords,
+    homeStationTransportZoneId,
+    tripContext,
+    budgetCap,
+  ]);
+  const activeCount = favoriteDestinations.filter(
+    (d) => !isVisited(d.id),
+  ).length;
 
   const selectedTrip = trips.find((t) => t.id === selectedTripId);
 
@@ -312,7 +400,7 @@ export default function MyTrips() {
       <PageHeader
         title={
           activeTab === "bucketlist"
-            ? `${t("ui.bucketList")} (${favoriteDestinations.length})`
+            ? `${t("ui.bucketList")} (${activeCount})`
             : `${t("ui.itineraries")} (${trips.length})`
         }
         subtitle={
@@ -468,15 +556,103 @@ export default function MyTrips() {
               {t("ui.bucketListSearchNoResults")}
             </div>
           ) : (
-            <div className="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6 lg:grid-cols-3 lg:gap-8">
-              {filteredFavoriteDestinations.map((dest) => (
-                <DestinationCard
-                  key={dest.id}
-                  destination={dest}
-                  variant="saved"
-                />
-              ))}
-            </div>
+            <>
+              {canFilterByTrip && (fitsTrip || activeSaved.length > 1) && (
+                <button
+                  type="button"
+                  aria-pressed={fitsTrip}
+                  onClick={() => setFitsTrip((value) => !value)}
+                  data-testid="bucket-list-fit-toggle"
+                  className={`inline-flex min-h-11 items-center rounded-full border px-4 text-sm font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 ${
+                    fitsTrip
+                      ? "border-emerald-700 bg-emerald-700 text-white"
+                      : "border-slate-200 bg-white text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+                  }`}
+                >
+                  {t("ui.bucketListFitsTrip")}
+                </button>
+              )}
+              {fitPending ? (
+                fitFailed ? (
+                  <div
+                    role="alert"
+                    data-testid="bucket-list-fit-error"
+                    className="rounded-2xl border border-dashed border-slate-200 bg-slate-50 px-5 py-8 text-center text-sm text-slate-600 dark:border-slate-800 dark:bg-slate-900/50 dark:text-slate-300"
+                  >
+                    <p>{t("ui.bucketListFitError")}</p>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setFitModuleFailed(false);
+                        retryFull();
+                      }}
+                      className="mt-3 min-h-11 rounded-full bg-emerald-700 px-4 text-sm font-bold text-white"
+                    >
+                      {t("ui.retry", "Retry")}
+                    </button>
+                  </div>
+                ) : (
+                  <div
+                    role="status"
+                    aria-live="polite"
+                    data-testid="bucket-list-fit-loading"
+                    className="rounded-2xl border border-dashed border-slate-200 bg-slate-50 px-5 py-8 text-center text-sm text-slate-500 dark:border-slate-800 dark:bg-slate-900/50 dark:text-slate-300"
+                  >
+                    {t("ui.bucketListFitLoading")}
+                  </div>
+                )
+              ) : shownActive.length > 0 ? (
+                <div className="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6 lg:grid-cols-3 lg:gap-8">
+                  {shownActive.map((dest) => (
+                    <DestinationCard
+                      key={dest.id}
+                      destination={dest}
+                      variant="saved"
+                    />
+                  ))}
+                </div>
+              ) : activeCount > 0 && activeSaved.length === 0 ? null : (
+                // A search that matched only visited places shows them below,
+                // so it needs no notice here.
+                <div
+                  role="status"
+                  aria-live="polite"
+                  data-testid="bucket-list-no-fit"
+                  className="rounded-2xl border border-dashed border-slate-200 bg-slate-50 px-5 py-8 text-center text-sm text-slate-500 dark:border-slate-800 dark:bg-slate-900/50 dark:text-slate-300"
+                >
+                  {activeCount === 0
+                    ? t("ui.bucketListAllVisited")
+                    : t("ui.bucketListNoFit")}
+                </div>
+              )}
+              {visitedSaved.length > 0 && (
+                <section
+                  aria-labelledby="bucket-list-visited-title"
+                  className="space-y-3 pt-2"
+                >
+                  <div>
+                    <h2
+                      id="bucket-list-visited-title"
+                      className="text-lg font-extrabold text-slate-900 dark:text-white"
+                    >
+                      {t("ui.bucketListVisitedTitle")} ({visitedSaved.length})
+                    </h2>
+                    <p className="text-sm text-slate-500 dark:text-slate-300">
+                      {t("ui.bucketListVisitedReason")}
+                    </p>
+                  </div>
+                  <div className="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6 lg:grid-cols-3 lg:gap-8">
+                    {visitedSaved.map((dest) => (
+                      <DestinationCard
+                        key={dest.id}
+                        destination={dest}
+                        variant="saved"
+                      />
+                    ))}
+                  </div>
+                </section>
+              )}
+            </>
           )}
         </div>
       )}
