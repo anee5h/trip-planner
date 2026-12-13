@@ -105,6 +105,7 @@ export interface HomePlannerStateValue {
   resetRefinements: () => void;
   applyQuickStart: (intent: "train" | "weekend" | "drive" | "budget") => void;
   /** One change from an empty-results suggestion; everything else is kept. */
+  previewDuration: (duration: HomepageTripDuration) => void;
   applyPlannerChange: (fields: Partial<PlannerControlsState>) => void;
 }
 
@@ -407,6 +408,14 @@ export function HomePlannerStateProvider({
   const setTripDuration = useCallback((tripDuration: HomepageTripDuration) => {
     setDraftState((previous) => ({ ...previous, tripDuration }));
   }, []);
+  const previewDuration = useCallback(
+    (tripDuration: HomepageTripDuration) => {
+      setTripDuration(tripDuration);
+      // Refresh Home without publishing untouched defaults to Explore.
+      setAppliedState((previous) => ({ ...previous, tripDuration }));
+    },
+    [setTripDuration],
+  );
   const setPartySize = useCallback((partySize: number) => {
     const clamped = Math.max(1, Math.min(8, partySize));
     setDraftState((previous) => ({ ...previous, partySize: clamped }));
@@ -449,6 +458,7 @@ export function HomePlannerStateProvider({
       discardRefinements,
       resetRefinements,
       applyQuickStart,
+      previewDuration,
       applyPlannerChange,
     }),
     [
@@ -467,6 +477,7 @@ export function HomePlannerStateProvider({
       discardRefinements,
       resetRefinements,
       applyQuickStart,
+      previewDuration,
       applyPlannerChange,
     ],
   );

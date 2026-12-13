@@ -156,7 +156,7 @@ function HomeSurface() {
     hasUserApplied,
     isDirty,
     applyPlannerState,
-    applyPlannerChange,
+    previewDuration,
     discardRefinements,
     resetRefinements,
     applyQuickStart,
@@ -448,10 +448,7 @@ function HomeSurface() {
                 <Select
                   value={tripDuration}
                   onValueChange={(value) =>
-                    value &&
-                    applyPlannerChange({
-                      tripDuration: value as HomepageTripDuration,
-                    })
+                    value && previewDuration(value as HomepageTripDuration)
                   }
                 >
                   <SelectTrigger
