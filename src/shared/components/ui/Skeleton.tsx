@@ -4,7 +4,7 @@ export function Skeleton({ className }: { className?: string }) {
   return (
     <div
       className={cn(
-        "animate-pulse rounded-md bg-slate-200/80 dark:bg-slate-800/80",
+        "motion-safe:animate-pulse rounded-md bg-slate-200/80 dark:bg-slate-800/80",
         className,
       )}
       aria-hidden="true"
@@ -68,7 +68,7 @@ export function DestinationDetailsSkeleton() {
 /** Matches CollectionDirectory card dimensions */
 export function CollectionCardSkeleton() {
   return (
-    <div className="rounded-3xl p-6 space-y-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm animate-pulse">
+    <div className="rounded-card p-6 space-y-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm animate-pulse">
       <div className="flex items-center justify-between">
         <Skeleton className="h-6 w-32 rounded-full" />
         <Skeleton className="h-5 w-24 rounded-full" />

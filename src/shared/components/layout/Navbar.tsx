@@ -115,7 +115,7 @@ function AccountMenu({
 
   const closeMenu = () => onOpenChange(false);
   const menuItemClass =
-    "flex min-h-11 w-full items-center gap-2.5 rounded-lg px-3 text-left text-sm text-slate-700 transition-colors hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-200 dark:hover:bg-slate-800/70";
+    "flex min-h-11 w-full items-center gap-2.5 rounded-control px-3 text-left text-sm text-slate-700 transition-colors hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-200 dark:hover:bg-slate-800/70";
 
   return (
     <div ref={wrapperRef} className="relative shrink-0">
@@ -123,7 +123,7 @@ function AccountMenu({
         ref={triggerRef}
         type="button"
         onClick={() => onOpenChange(!open)}
-        className="flex min-h-11 min-w-11 items-center justify-center rounded-full p-0.5 transition-all hover:ring-2 hover:ring-emerald-500/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 focus-visible:ring-offset-white dark:focus-visible:ring-offset-slate-950"
+        className="flex min-h-11 min-w-11 items-center justify-center rounded-full p-0.5 motion-safe:transition-colors hover:ring-2 hover:ring-emerald-500/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 focus-visible:ring-offset-white dark:focus-visible:ring-offset-slate-950"
         aria-expanded={open}
         aria-haspopup="dialog"
         aria-controls={menuId}
@@ -392,7 +392,7 @@ export default function Navbar() {
               }
               aria-label={t("navigation.back")}
               title={t("navigation.back")}
-              className="flex min-h-11 min-w-11 items-center justify-center rounded-lg text-slate-700 transition-colors hover:text-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-300 md:hidden"
+              className="flex min-h-11 min-w-11 items-center justify-center rounded-control text-slate-700 transition-colors hover:text-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-300 md:hidden"
             >
               <ArrowLeft className="h-5 w-5" aria-hidden="true" />
             </button>
@@ -428,7 +428,7 @@ export default function Navbar() {
           <nav className="hidden items-center gap-1 md:flex lg:gap-1.5">
             <Link
               to="/destinations"
-              className={`flex items-center gap-1.5 rounded-control border px-2 py-1.5 text-xs font-semibold transition-all lg:px-3 lg:text-sm ${
+              className={`flex items-center gap-1.5 rounded-control border px-2 py-1.5 text-xs font-semibold motion-safe:transition-colors lg:px-3 lg:text-sm ${
                 isDestinationsActive
                   ? "border-emerald-700/25 bg-emerald-50 font-bold text-emerald-700 shadow-2xs dark:bg-emerald-950/60 dark:text-emerald-300"
                   : "border-transparent text-slate-600 hover:bg-slate-100/60 hover:text-emerald-700 dark:text-slate-300 dark:hover:bg-slate-800/50 dark:hover:text-emerald-400"
@@ -439,7 +439,7 @@ export default function Navbar() {
             </Link>
             <Link
               to="/collections"
-              className={`hidden items-center gap-1.5 rounded-control border px-3 py-1.5 text-sm font-semibold transition-all lg:flex ${
+              className={`hidden items-center gap-1.5 rounded-control border px-3 py-1.5 text-sm font-semibold motion-safe:transition-colors lg:flex ${
                 isCollectionsActive
                   ? "border-emerald-700/25 bg-emerald-50 font-bold text-emerald-700 shadow-2xs dark:bg-emerald-950/60 dark:text-emerald-300"
                   : "border-transparent text-slate-600 hover:bg-slate-100/60 hover:text-emerald-700 dark:text-slate-300 dark:hover:bg-slate-800/50 dark:hover:text-emerald-400"
@@ -450,7 +450,7 @@ export default function Navbar() {
             </Link>
             <Link
               to="/my-trips"
-              className={`flex items-center gap-1.5 rounded-control border px-2 py-1.5 text-xs font-semibold transition-all lg:px-3 lg:text-sm ${
+              className={`flex items-center gap-1.5 rounded-control border px-2 py-1.5 text-xs font-semibold motion-safe:transition-colors lg:px-3 lg:text-sm ${
                 isTripsActive
                   ? "border-emerald-700/25 bg-emerald-50 font-bold text-emerald-700 shadow-2xs dark:bg-emerald-950/60 dark:text-emerald-300"
                   : "border-transparent text-slate-600 hover:bg-slate-100/60 hover:text-emerald-700 dark:text-slate-300 dark:hover:bg-slate-800/50 dark:hover:text-emerald-400"
@@ -461,7 +461,7 @@ export default function Navbar() {
             </Link>
             <Link
               to="/passport"
-              className={`flex items-center gap-1.5 rounded-control border px-2 py-1.5 text-xs font-semibold transition-all lg:px-3 lg:text-sm ${
+              className={`flex items-center gap-1.5 rounded-control border px-2 py-1.5 text-xs font-semibold motion-safe:transition-colors lg:px-3 lg:text-sm ${
                 isPassportActive
                   ? "border-emerald-700/25 bg-emerald-50 font-bold text-emerald-700 shadow-2xs dark:bg-emerald-950/60 dark:text-emerald-300"
                   : "border-transparent text-slate-600 hover:bg-slate-100/60 hover:text-emerald-700 dark:text-slate-300 dark:hover:bg-slate-800/50 dark:hover:text-emerald-400"
@@ -476,7 +476,7 @@ export default function Navbar() {
             <button
               type="button"
               onClick={() => setLanguageMenuOpen((open) => !open)}
-              className="flex min-h-11 min-w-11 items-center justify-center rounded-lg p-2 text-slate-600 transition-colors hover:text-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-300"
+              className="flex min-h-11 min-w-11 items-center justify-center rounded-control p-2 text-slate-600 transition-colors hover:text-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-300"
               aria-label={t("navigation.selectLanguage")}
               aria-expanded={languageMenuOpen}
               aria-haspopup="menu"
@@ -497,7 +497,7 @@ export default function Navbar() {
                       setLocale(value as "en" | "ja");
                       setLanguageMenuOpen(false);
                     }}
-                    className={`min-h-10 w-full rounded-lg px-3 text-left text-xs font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
+                    className={`min-h-11 w-full rounded-control px-3 text-left text-xs font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
                       locale === value
                         ? "bg-emerald-50 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300"
                         : "text-slate-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
@@ -515,7 +515,7 @@ export default function Navbar() {
             onClick={() =>
               setTheme(resolvedTheme === "dark" ? "light" : "dark")
             }
-            className="hidden min-h-11 min-w-11 items-center justify-center rounded-lg p-2 text-slate-600 transition-colors hover:text-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-300 md:flex"
+            className="hidden min-h-11 min-w-11 items-center justify-center rounded-control p-2 text-slate-600 transition-colors hover:text-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-300 md:flex"
             aria-label={t("navigation.toggleTheme")}
           >
             {resolvedTheme === "dark" ? (
@@ -529,7 +529,7 @@ export default function Navbar() {
             <button
               type="button"
               onClick={() => setLocale(locale === "en" ? "ja" : "en")}
-              className="flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-lg p-2 text-slate-600 transition-colors hover:text-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-300"
+              className="flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-control p-2 text-slate-600 transition-colors hover:text-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-300"
               aria-label={t("navigation.selectLanguage")}
               title={t("navigation.selectLanguage")}
               data-testid="navbar-mobile-language-toggle"
@@ -541,7 +541,7 @@ export default function Navbar() {
               onClick={() =>
                 setTheme(resolvedTheme === "dark" ? "light" : "dark")
               }
-              className="flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-lg p-2 text-slate-600 transition-colors hover:text-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-300"
+              className="flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-control p-2 text-slate-600 transition-colors hover:text-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-300"
               aria-label={t("navigation.toggleTheme")}
               title={t("navigation.toggleTheme")}
               data-testid="navbar-mobile-theme-toggle"
@@ -558,7 +558,7 @@ export default function Navbar() {
             {loading ? (
               <div
                 aria-hidden="true"
-                className="h-11 min-w-[5.25rem] animate-pulse rounded-lg bg-slate-200 dark:bg-slate-800"
+                className="h-11 min-w-[5.25rem] animate-pulse rounded-control bg-slate-200 dark:bg-slate-800"
               />
             ) : user ? (
               <AccountMenu
@@ -576,7 +576,7 @@ export default function Navbar() {
                 size="lg"
                 onClick={handleSignupClick}
                 data-testid="navbar-signup-cta"
-                className="min-h-11 rounded-lg px-2 text-[11px] font-bold sm:px-3 sm:text-sm md:px-4"
+                className="min-h-11 rounded-control px-2 text-[11px] font-bold sm:px-3 sm:text-sm md:px-4"
               >
                 <span className="sm:hidden">{t("actions.joinFree")}</span>
                 <span className="hidden sm:inline">

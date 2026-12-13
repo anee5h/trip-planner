@@ -15,3 +15,14 @@ Home and Explore use the soft layout on phones and desktop. Destination detail g
 - In both themes use primary and its paired foreground for brand actions, foreground and muted foreground for copy, and the input or border tokens for thin outlines. Preserve the focus ring. Check contrast in both themes.
 - Prefer spacing to nested borders. Use the card shadow sparingly, modal elevation for overlays and the existing glass style for floating navigation.
 - Transition control colours over 150ms. Avoid animating layout. Disable decorative motion with reduced motion enabled.
+
+## Choosing components and states
+
+| Context | Pattern |
+| --- | --- |
+| Main action | Default Button, 44px minimum. Use large for the primary action in a spacious form. Hover darkens the fill and press deepens it again. |
+| Secondary or compact action | Outline for alternatives, ghost for toolbar actions, link for navigation. Use compact sizes only inside a larger hit area or a dense desktop toolbar. |
+| Editing | Input and SelectTrigger default to 44px. Keep the keyboard ring visible. Pair invalid state with a specific message linked by aria-describedby. |
+| Selection | Use persistent text or an icon with the selected colour. Expose aria-pressed on toggles and aria-current on navigation. Reserve Badge for status. |
+| Loading and empty | Match the card geometry with Skeleton. Disable a pending submit, retain its label and announce progress. Provide one useful next action when empty. |
+| Feedback | Use an inline error near the control for recovery. Toasts confirm short-lived actions above mobile navigation. Use ModalDialog for decisions requiring focus. |

@@ -388,7 +388,7 @@ describe("Compare Page & Modal — Japanese Localization", () => {
       badges.slice(2).map((badge) => badge.textContent),
     );
     expect(
-      badges.every((badge) => badge.className.includes("rounded-4xl")),
+      badges.every((badge) => badge.className.includes("rounded-full")),
     ).toBe(true);
   });
 

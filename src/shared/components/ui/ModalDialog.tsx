@@ -96,7 +96,7 @@ export default function ModalDialog({
         aria-labelledby={titleId}
         tabIndex={-1}
         data-trip-dialog
-        className={`max-h-[calc(100dvh-2rem)] w-full max-w-lg overflow-y-auto rounded-3xl border p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] focus:outline-none sm:p-6 ${className}`}
+        className={`max-h-[calc(100dvh-2rem)] w-full max-w-lg overflow-y-auto rounded-dialog border p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] focus:outline-none sm:p-6 ${className}`}
       >
         {children}
       </GlassSurface>

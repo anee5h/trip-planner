@@ -15,7 +15,7 @@ import { GlassSurface } from "@/shared/components/ui/GlassSurface";
 // survives forced-colors mode; colour changes are the only transition and
 // only when motion is allowed.
 const ITEM_BASE =
-  "flex h-full min-w-0 flex-col items-center justify-center gap-0.5 rounded-full outline-none focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-solid focus-visible:outline-emerald-700 dark:focus-visible:outline-emerald-400 motion-safe:transition-colors";
+  "flex h-full min-w-0 flex-col items-center justify-center gap-0.5 rounded-full outline-none focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-solid focus-visible:outline-emerald-700 dark:focus-visible:outline-emerald-400 motion-safe:transition-colors motion-safe:duration-150";
 // Active items sit on an OPAQUE capsule so their contrast does not depend
 // on whatever is behind the glass. Forced colors drops backgrounds, so the
 // active item gets a system-colour outline there instead.
