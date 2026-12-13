@@ -15,6 +15,7 @@ import {
 } from "@/shared/services/auth/PendingPersistenceIntent";
 import { stripJaPrefix } from "@/shared/utils/localePath";
 import { useCatalogue } from "@/shared/hooks/useCatalogue";
+import { resolvePublicTransportModes } from "@/features/destinations/destinationSearchParams";
 import { useOptionalTripContext } from "@/shared/context/TripContext";
 import { budgetCapYen } from "@/shared/services/budget/budgetConstraint";
 import {
@@ -181,7 +182,11 @@ export default function MyTrips() {
     : undefined;
   const canFilterByTrip = Boolean(homeStationCoords) || budgetCap !== undefined;
   // Cost and route facts need full records; load them only once asked.
-  const { places: fullPlaces } = useCatalogue({
+  const {
+    places: fullPlaces,
+    status: fullStatus,
+    retry: retryFull,
+  } = useCatalogue({
     need: "full",
     enabled: fitsTrip && canFilterByTrip,
   });
@@ -202,6 +207,9 @@ export default function MyTrips() {
     [filteredFavoriteDestinations, isVisited],
   );
   const applyFit = fitsTrip && canFilterByTrip;
+  // Lite records carry no cost facts, so never rank on them: wait for the full
+  // records, and report a failed load instead of showing an unfiltered list.
+  const fitPending = applyFit && fullStatus !== "ready";
   const shownActive = useMemo(() => {
     if (!applyFit) return activeSaved;
     const fullById = new Map(
@@ -213,7 +221,10 @@ export default function MyTrips() {
         originCoords: homeStationCoords,
         originZoneId: homeStationTransportZoneId,
         carMode: tripContext.carMode,
-        publicModes: tripContext.publicModes,
+        publicModes: resolvePublicTransportModes(
+          tripContext.carMode,
+          tripContext.publicModes,
+        ),
         partySize: tripContext.partySize,
         childCount: tripContext.childCount,
         duration: tripContext.duration,
@@ -526,7 +537,7 @@ export default function MyTrips() {
             </div>
           ) : (
             <>
-              {canFilterByTrip && activeSaved.length > 1 && (
+              {canFilterByTrip && (fitsTrip || activeSaved.length > 1) && (
                 <button
                   type="button"
                   aria-pressed={fitsTrip}
@@ -541,7 +552,33 @@ export default function MyTrips() {
                   {t("ui.bucketListFitsTrip")}
                 </button>
               )}
-              {shownActive.length > 0 ? (
+              {fitPending ? (
+                fullStatus === "error" ? (
+                  <div
+                    role="alert"
+                    data-testid="bucket-list-fit-error"
+                    className="rounded-2xl border border-dashed border-slate-200 bg-slate-50 px-5 py-8 text-center text-sm text-slate-600 dark:border-slate-800 dark:bg-slate-900/50 dark:text-slate-300"
+                  >
+                    <p>{t("ui.bucketListFitError")}</p>
+                    <button
+                      type="button"
+                      onClick={retryFull}
+                      className="mt-3 min-h-11 rounded-full bg-emerald-700 px-4 text-sm font-bold text-white"
+                    >
+                      {t("ui.retry", "Retry")}
+                    </button>
+                  </div>
+                ) : (
+                  <div
+                    role="status"
+                    aria-live="polite"
+                    data-testid="bucket-list-fit-loading"
+                    className="rounded-2xl border border-dashed border-slate-200 bg-slate-50 px-5 py-8 text-center text-sm text-slate-500 dark:border-slate-800 dark:bg-slate-900/50 dark:text-slate-300"
+                  >
+                    {t("ui.bucketListFitLoading")}
+                  </div>
+                )
+              ) : shownActive.length > 0 ? (
                 <div className="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6 lg:grid-cols-3 lg:gap-8">
                   {shownActive.map((dest) => (
                     <DestinationCard

@@ -1015,6 +1015,8 @@
     "bucketListAllVisited": "保存した場所はすべて訪問済みです。新しい場所を保存しましょう。",
     "bucketListVisitedTitle": "訪問済み",
     "bucketListVisitedReason": "訪問済みの場所は、ブックマークを外すまで保存されたままです。",
+    "bucketListFitLoading": "保存した場所を今回の旅と照らし合わせています…",
+    "bucketListFitError": "保存した場所を確認するための情報を読み込めませんでした。もう一度試すか、絞り込みを解除してください。",
     "emptyBucketListHint": "訪れたい目的地を保存しましょう。",
     "exploreDestinations": "目的地を探す",
     "travelPassport": "トラベルパスポート",

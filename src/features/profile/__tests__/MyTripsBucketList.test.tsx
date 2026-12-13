@@ -14,13 +14,20 @@ const state = vi.hoisted(() => ({
   trips: [],
   visited: [] as string[],
   misfits: ["saved-1"] as string[],
+  fullStatus: "ready" as "ready" | "loading" | "error",
+  fitContext: undefined as { publicModes: string[] } | undefined,
   homeStationCoords: undefined as { lat: number; lng: number } | undefined,
 }));
 
 vi.mock("../bucketListFit", async (importOriginal) => ({
   ...(await importOriginal<typeof import("../bucketListFit")>()),
-  surfaceSavedPlacesForTrip: (places: Array<{ id: string }>) =>
-    places.filter((place) => !state.misfits.includes(place.id)),
+  surfaceSavedPlacesForTrip: (
+    places: Array<{ id: string }>,
+    context: { publicModes: string[] },
+  ) => {
+    state.fitContext = context;
+    return places.filter((place) => !state.misfits.includes(place.id));
+  },
 }));
 
 const cataloguePlaces = vi.hoisted(() => [
@@ -70,11 +77,15 @@ vi.mock("@/shared/hooks/useTripStore", () => ({
 }));
 
 vi.mock("@/shared/hooks/useCatalogue", () => ({
-  useCatalogue: () => ({
-    places: cataloguePlaces,
-    error: null,
-    retry: vi.fn(),
-  }),
+  useCatalogue: ({ need }: { need: string }) => {
+    const status = need === "full" ? state.fullStatus : "ready";
+    return {
+      places: cataloguePlaces,
+      status,
+      error: status === "error" ? new Error("failed") : null,
+      retry: vi.fn(),
+    };
+  },
 }));
 
 vi.mock("@/features/destinations/components/DestinationCard", () => ({
@@ -142,6 +153,8 @@ beforeEach(() => {
   state.trips = [];
   state.visited = [];
   state.misfits = ["saved-1"];
+  state.fullStatus = "ready";
+  state.fitContext = undefined;
   state.homeStationCoords = undefined;
   host = document.createElement("div");
   document.body.appendChild(host);
@@ -289,5 +302,51 @@ describe("Bucket List destination-card density", () => {
     expect(
       host.querySelector('[data-testid="bucket-list-no-fit"]')?.textContent,
     ).toBe("ui.bucketListNoFit");
+  });
+
+  const turnOnFit = () => {
+    state.homeStationCoords = { lat: 35.68, lng: 139.76 };
+    state.favorites = ["saved-1", "saved-2"];
+    rerender();
+    act(() => {
+      host
+        .querySelector('[data-testid="bucket-list-fit-toggle"]')
+        ?.dispatchEvent(new MouseEvent("click", { bubbles: true }));
+    });
+  };
+
+  it("does not rank on lite records while the full details load", () => {
+    state.fullStatus = "loading";
+    turnOnFit();
+    expect(
+      host.querySelector('[data-testid="bucket-list-fit-loading"]'),
+    ).not.toBeNull();
+    expect(cardIds()).toEqual([]);
+  });
+
+  it("reports a failed detail load instead of showing an unfiltered list", () => {
+    state.fullStatus = "error";
+    turnOnFit();
+    expect(
+      host.querySelector('[data-testid="bucket-list-fit-error"]'),
+    ).not.toBeNull();
+    expect(cardIds()).toEqual([]);
+  });
+
+  it("evaluates with Explore's Any transport, not an empty mode list", () => {
+    turnOnFit();
+    expect(state.fitContext?.publicModes.length).toBeGreaterThan(0);
+  });
+
+  it("keeps the toggle available while it is on, even with one place left", () => {
+    turnOnFit();
+    state.favorites = ["saved-1"];
+    state.misfits = ["saved-1"];
+    rerender();
+    expect(
+      host
+        .querySelector('[data-testid="bucket-list-fit-toggle"]')
+        ?.getAttribute("aria-pressed"),
+    ).toBe("true");
   });
 });
