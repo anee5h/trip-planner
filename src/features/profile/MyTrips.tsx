@@ -15,13 +15,9 @@ import {
 } from "@/shared/services/auth/PendingPersistenceIntent";
 import { stripJaPrefix } from "@/shared/utils/localePath";
 import { useCatalogue } from "@/shared/hooks/useCatalogue";
-import { resolvePublicTransportModes } from "@/features/destinations/destinationSearchParams";
 import { useOptionalTripContext } from "@/shared/context/TripContext";
 import { budgetCapYen } from "@/shared/services/budget/budgetConstraint";
-import {
-  splitSavedByVisited,
-  surfaceSavedPlacesForTrip,
-} from "./bucketListFit";
+import { splitSavedByVisited } from "./splitSavedByVisited";
 import type { Destination } from "@/shared/types/destination";
 import DestinationCard from "@/features/destinations/components/DestinationCard";
 import TripCard from "@/features/trips/components/TripCard";
@@ -209,22 +205,32 @@ export default function MyTrips() {
   const applyFit = fitsTrip && canFilterByTrip;
   // Lite records carry no cost facts, so never rank on them: wait for the full
   // records, and report a failed load instead of showing an unfiltered list.
-  const fitPending = applyFit && fullStatus !== "ready";
+  // The fit logic (estimate engine, transport) loads only when first needed, so
+  // it stays out of the cold-load bundle that Home shares.
+  const [fitModule, setFitModule] = useState<
+    typeof import("./bucketListFit") | null
+  >(null);
+  const [fitModuleFailed, setFitModuleFailed] = useState(false);
+  useEffect(() => {
+    if (!applyFit || fitModule || fitModuleFailed) return;
+    import("./bucketListFit").then(setFitModule, () =>
+      setFitModuleFailed(true),
+    );
+  }, [applyFit, fitModule, fitModuleFailed]);
+  const fitFailed = applyFit && (fullStatus === "error" || fitModuleFailed);
+  const fitPending = applyFit && (fullStatus !== "ready" || fitModule === null);
   const shownActive = useMemo(() => {
-    if (!applyFit) return activeSaved;
+    if (!applyFit || !fitModule) return activeSaved;
     const fullById = new Map(
       (fullPlaces as Destination[]).map((p) => [p.id, p]),
     );
-    return surfaceSavedPlacesForTrip(
+    return fitModule.surfaceSavedPlacesForTrip(
       activeSaved.map((place) => fullById.get(place.id) ?? place),
       {
         originCoords: homeStationCoords,
         originZoneId: homeStationTransportZoneId,
         carMode: tripContext.carMode,
-        publicModes: resolvePublicTransportModes(
-          tripContext.carMode,
-          tripContext.publicModes,
-        ),
+        publicModes: tripContext.publicModes,
         partySize: tripContext.partySize,
         childCount: tripContext.childCount,
         duration: tripContext.duration,
@@ -234,6 +240,7 @@ export default function MyTrips() {
     );
   }, [
     applyFit,
+    fitModule,
     activeSaved,
     fullPlaces,
     homeStationCoords,
@@ -553,7 +560,7 @@ export default function MyTrips() {
                 </button>
               )}
               {fitPending ? (
-                fullStatus === "error" ? (
+                fitFailed ? (
                   <div
                     role="alert"
                     data-testid="bucket-list-fit-error"
@@ -562,7 +569,10 @@ export default function MyTrips() {
                     <p>{t("ui.bucketListFitError")}</p>
                     <button
                       type="button"
-                      onClick={retryFull}
+                      onClick={() => {
+                        setFitModuleFailed(false);
+                        retryFull();
+                      }}
                       className="mt-3 min-h-11 rounded-full bg-emerald-700 px-4 text-sm font-bold text-white"
                     >
                       {t("ui.retry", "Retry")}

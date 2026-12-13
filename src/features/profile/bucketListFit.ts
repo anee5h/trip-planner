@@ -3,19 +3,8 @@ import {
   type ExploreBudgetContext,
 } from "@/features/destinations/exploreBudget";
 import { evaluateBudgetAffordability } from "@/shared/services/budget/tripEstimateEngine";
+import { resolvePublicTransportModes } from "@/features/destinations/destinationSearchParams";
 import type { Destination } from "@/shared/types/destination";
-
-/** Splits saved places into the active list and the visited ones, keeping order. */
-export function splitSavedByVisited<T extends { id: string }>(
-  saved: readonly T[],
-  isVisited: (id: string) => boolean,
-): { active: T[]; visited: T[] } {
-  const active: T[] = [];
-  const visited: T[] = [];
-  for (const place of saved)
-    (isVisited(place.id) ? visited : active).push(place);
-  return { active, visited };
-}
 
 export interface BucketListFitContext extends ExploreBudgetContext {
   /** Flat party-total cap in yen; absent means the trip has no budget limit. */
@@ -32,9 +21,17 @@ export function surfaceSavedPlacesForTrip(
   places: readonly Destination[],
   context: BucketListFitContext,
 ): Destination[] {
+  // Explore's "Any transport" is an empty list plus no car; expand it the same way.
+  const resolvedContext = {
+    ...context,
+    publicModes: resolvePublicTransportModes(
+      context.carMode,
+      context.publicModes,
+    ),
+  };
   return places
     .map((place, index) => {
-      const resolved = resolveExploreBudgetEstimate(place, context);
+      const resolved = resolveExploreBudgetEstimate(place, resolvedContext);
       const over =
         resolved !== null &&
         evaluateBudgetAffordability(resolved.estimate, context.budgetCap) ===

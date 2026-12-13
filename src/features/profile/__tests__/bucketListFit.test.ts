@@ -1,16 +1,19 @@
 import { describe, expect, it, vi } from "vitest";
 import type { Destination } from "@/shared/types/destination";
-import {
-  splitSavedByVisited,
-  surfaceSavedPlacesForTrip,
-} from "../bucketListFit";
+import { splitSavedByVisited } from "../splitSavedByVisited";
+import { surfaceSavedPlacesForTrip } from "../bucketListFit";
 
+const seen = vi.hoisted(() => ({ publicModes: [] as string[] }));
 const resolved = vi.hoisted(
   () => new Map<string, { afford: string; minutes: number | null }>(),
 );
 
 vi.mock("@/features/destinations/exploreBudget", () => ({
-  resolveExploreBudgetEstimate: (place: { id: string }) => {
+  resolveExploreBudgetEstimate: (
+    place: { id: string },
+    context: { publicModes: string[] },
+  ) => {
+    seen.publicModes = context.publicModes;
     const entry = resolved.get(place.id);
     if (!entry) return null;
     return {
@@ -32,7 +35,11 @@ vi.mock("@/shared/services/budget/tripEstimateEngine", () => ({
 }));
 
 const place = (id: string) => ({ id }) as Destination;
-const context = { budgetCap: 100000 } as never;
+const context = {
+  budgetCap: 100000,
+  carMode: "none",
+  publicModes: [],
+} as never;
 
 describe("splitSavedByVisited", () => {
   it("keeps saved order inside each group", () => {
@@ -74,5 +81,19 @@ describe("surfaceSavedPlacesForTrip", () => {
   it("keeps a place with no estimate at all rather than calling it a miss", () => {
     resolved.clear();
     expect(surfaceSavedPlacesForTrip([place("x")], context)).toHaveLength(1);
+  });
+
+  it("expands Any transport like Explore, and keeps car-only car-only", () => {
+    resolved.clear();
+    surfaceSavedPlacesForTrip([place("a")], {
+      carMode: "none",
+      publicModes: [],
+    } as never);
+    expect(seen.publicModes.length).toBeGreaterThan(0);
+    surfaceSavedPlacesForTrip([place("a")], {
+      carMode: "my_car",
+      publicModes: [],
+    } as never);
+    expect(seen.publicModes).toEqual([]);
   });
 });

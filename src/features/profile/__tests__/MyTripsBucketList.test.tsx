@@ -15,17 +15,12 @@ const state = vi.hoisted(() => ({
   visited: [] as string[],
   misfits: ["saved-1"] as string[],
   fullStatus: "ready" as "ready" | "loading" | "error",
-  fitContext: undefined as { publicModes: string[] } | undefined,
   homeStationCoords: undefined as { lat: number; lng: number } | undefined,
 }));
 
 vi.mock("../bucketListFit", async (importOriginal) => ({
   ...(await importOriginal<typeof import("../bucketListFit")>()),
-  surfaceSavedPlacesForTrip: (
-    places: Array<{ id: string }>,
-    context: { publicModes: string[] },
-  ) => {
-    state.fitContext = context;
+  surfaceSavedPlacesForTrip: (places: Array<{ id: string }>) => {
     return places.filter((place) => !state.misfits.includes(place.id));
   },
 }));
@@ -154,7 +149,6 @@ beforeEach(() => {
   state.visited = [];
   state.misfits = ["saved-1"];
   state.fullStatus = "ready";
-  state.fitContext = undefined;
   state.homeStationCoords = undefined;
   host = document.createElement("div");
   document.body.appendChild(host);
@@ -277,7 +271,7 @@ describe("Bucket List destination-card density", () => {
     expect(cardIds()).toEqual(["saved-1"]);
   });
 
-  it("hides the trip-fit filter without an origin and shows no-fit when nothing passes", () => {
+  it("hides the trip-fit filter without an origin and shows no-fit when nothing passes", async () => {
     state.favorites = ["saved-1", "saved-2"];
     rerender();
     expect(
@@ -294,6 +288,7 @@ describe("Bucket List destination-card density", () => {
         .querySelector('[data-testid="bucket-list-fit-toggle"]')
         ?.dispatchEvent(new MouseEvent("click", { bubbles: true }));
     });
+    await flush();
     expect(cardIds()).toEqual(["saved-2"]);
 
     state.misfits = ["saved-1", "saved-2"];
@@ -304,7 +299,11 @@ describe("Bucket List destination-card density", () => {
     ).toBe("ui.bucketListNoFit");
   });
 
-  const turnOnFit = () => {
+  const flush = () =>
+    act(async () => {
+      await new Promise((resolve) => setTimeout(resolve, 30));
+    });
+  const turnOnFit = async () => {
     state.homeStationCoords = { lat: 35.68, lng: 139.76 };
     state.favorites = ["saved-1", "saved-2"];
     rerender();
@@ -313,33 +312,29 @@ describe("Bucket List destination-card density", () => {
         .querySelector('[data-testid="bucket-list-fit-toggle"]')
         ?.dispatchEvent(new MouseEvent("click", { bubbles: true }));
     });
+    await flush();
   };
 
-  it("does not rank on lite records while the full details load", () => {
+  it("does not rank on lite records while the full details load", async () => {
     state.fullStatus = "loading";
-    turnOnFit();
+    await turnOnFit();
     expect(
       host.querySelector('[data-testid="bucket-list-fit-loading"]'),
     ).not.toBeNull();
     expect(cardIds()).toEqual([]);
   });
 
-  it("reports a failed detail load instead of showing an unfiltered list", () => {
+  it("reports a failed detail load instead of showing an unfiltered list", async () => {
     state.fullStatus = "error";
-    turnOnFit();
+    await turnOnFit();
     expect(
       host.querySelector('[data-testid="bucket-list-fit-error"]'),
     ).not.toBeNull();
     expect(cardIds()).toEqual([]);
   });
 
-  it("evaluates with Explore's Any transport, not an empty mode list", () => {
-    turnOnFit();
-    expect(state.fitContext?.publicModes.length).toBeGreaterThan(0);
-  });
-
-  it("keeps the toggle available while it is on, even with one place left", () => {
-    turnOnFit();
+  it("keeps the toggle available while it is on, even with one place left", async () => {
+    await turnOnFit();
     state.favorites = ["saved-1"];
     state.misfits = ["saved-1"];
     rerender();
