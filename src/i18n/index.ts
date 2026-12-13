@@ -1,13 +1,10 @@
-import i18n from "i18next";
+import i18n, { type BackendModule } from "i18next";
 import { initReactI18next } from "react-i18next";
 import enCommon from "./resources/en/common.json";
 import enDestination from "./resources/en/destination.json";
-import jaCommon from "./resources/ja/common.json";
-import jaDestination from "./resources/ja/destination.json";
 
 export const resources = {
   en: { common: enCommon, destination: enDestination },
-  ja: { common: jaCommon, destination: jaDestination },
 } as const;
 
 declare module "i18next" {
@@ -69,17 +66,61 @@ export function resolveInitialLanguage(): string {
     : "en";
 }
 
-void i18n.use(initReactI18next).init({
-  resources,
-  lng: resolveInitialLanguage(),
-  fallbackLng: "en",
-  defaultNS: "common",
-  interpolation: { escapeValue: false },
-  returnNull: false,
-  saveMissing: import.meta.env.DEV,
-  missingKeyHandler: (_lngs, _ns, key) => {
-    if (import.meta.env.DEV) console.warn(`Missing translation key: ${key}`);
+async function loadLocaleNamespace(
+  language: string,
+  namespace: string,
+): Promise<Record<string, unknown> | null> {
+  if (language === "ja" && namespace === "common") {
+    return (await import("./resources/ja/common.json")).default;
+  }
+  if (language === "ja" && namespace === "destination") {
+    return (await import("./resources/ja/destination.json")).default;
+  }
+  return null;
+}
+
+const lazyLocaleBackend: BackendModule = {
+  type: "backend",
+  init() {},
+  read(language, namespace, callback) {
+    void loadLocaleNamespace(language, namespace)
+      .then((bundle) => {
+        if (!bundle) {
+          callback(
+            new Error(`Unknown locale bundle: ${language}/${namespace}`),
+            null,
+          );
+          return;
+        }
+        callback(null, bundle);
+      })
+      .catch((error: unknown) => {
+        callback(
+          error instanceof Error ? error : new Error(String(error)),
+          null,
+        );
+      });
   },
-});
+};
+
+const initialLng = resolveInitialLanguage();
+
+export const i18nReady = i18n
+  .use(lazyLocaleBackend)
+  .use(initReactI18next)
+  .init({
+    resources,
+    partialBundledLanguages: true,
+    ns: ["common", "destination"],
+    defaultNS: "common",
+    lng: initialLng,
+    fallbackLng: "en",
+    interpolation: { escapeValue: false },
+    returnNull: false,
+    saveMissing: import.meta.env.DEV,
+    missingKeyHandler: (_lngs, _ns, key) => {
+      if (import.meta.env.DEV) console.warn(`Missing translation key: ${key}`);
+    },
+  });
 
 export default i18n;

@@ -35,10 +35,11 @@ export default defineConfig({
     rolldownOptions: {
       output: {
         codeSplitting: {
-          // EN+JA UI strings are needed on first paint but change rarely: keep
-          // them in their own cacheable chunk instead of growing `index`.
+          // Keep EN and JA UI strings in separate cacheable chunks so cold-load
+          // only downloads the active locale (JA loads on demand for /ja routes).
           groups: [
-            { name: "i18n-resources", test: /src[\\/]i18n[\\/]resources[\\/]/ },
+            { name: "i18n-en", test: /src[\\/]i18n[\\/]resources[\\/]en[\\/]/ },
+            { name: "i18n-ja", test: /src[\\/]i18n[\\/]resources[\\/]ja[\\/]/ },
           ],
         },
       },
