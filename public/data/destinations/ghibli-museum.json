@@ -42,8 +42,8 @@
     "train": 50
   },
   "highlights": ["Giant Robot Soldier", "Catbus Room", "Exclusive Short Films"],
-  "description": "Ghibli Museum is a scenic destination in the Tokyo region of Japan, offering rich history and cultural attractions.",
-  "reservation": "No advance reservation required; tickets available on arrival.",
+  "description": "Watch a Studio Ghibli short film in the museum’s 80-seat Saturn Theater. Reserve your visit in advance. The museum does not sell tickets at the door.",
+  "reservation": "Advance reservation required. Tickets are not sold at the museum.",
   "parking": "Paid public parking options available nearby.",
   "schemaVersion": 2,
   "imageMetadata": {
@@ -78,6 +78,18 @@
         "url": "https://www.ghibli-museum.jp/",
         "title": "Ghibli Museum official website",
         "accessedAt": "2026-08-02"
+      },
+      {
+        "type": "official",
+        "url": "https://www.ghibli-museum.jp/en/films/",
+        "title": "Ghibli Museum — Films",
+        "accessedAt": "2026-12-13"
+      },
+      {
+        "type": "official",
+        "url": "https://www.ghibli-museum.jp/en/tickets/",
+        "title": "Ghibli Museum — Tickets",
+        "accessedAt": "2026-12-13"
       }
     ],
     "freshness": "current",
@@ -101,28 +113,58 @@
           "title": "season-model-v1; indoorPercent/kind; year-round marker; calibration gap documented",
           "accessedAt": "2026-08-14"
         }
+      ],
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.ghibli-museum.jp/en/films/",
+          "title": "Ghibli Museum — Films",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "type": "official",
+          "url": "https://www.ghibli-museum.jp/en/tickets/",
+          "title": "Ghibli Museum — Tickets",
+          "accessedAt": "2026-12-13"
+        }
+      ],
+      "reservation": [
+        {
+          "type": "official",
+          "url": "https://www.ghibli-museum.jp/en/tickets/",
+          "title": "Ghibli Museum — Tickets",
+          "accessedAt": "2026-12-13"
+        }
       ]
-    }
+    },
+    "changes": [
+      {
+        "changedAt": "2026-12-13",
+        "changedBy": "Codex",
+        "method": "assisted",
+        "summary": "KAI-489: checked English and Japanese introductions against official visitor information."
+      }
+    ]
   },
   "nameJa": "三鷹の森ジブリ美術館",
   "content": {
     "en": {
       "name": "Ghibli Museum",
-      "description": "Ghibli Museum is a scenic destination in the Tokyo region of Japan, offering rich history and cultural attractions.",
+      "description": "Watch a Studio Ghibli short film in the museum’s 80-seat Saturn Theater. Reserve your visit in advance. The museum does not sell tickets at the door.",
       "highlights": [
         "Giant Robot Soldier",
         "Catbus Room",
         "Exclusive Short Films"
       ],
-      "reservation": "No advance reservation required; tickets available on arrival.",
+      "reservation": "Advance reservation required. Tickets are not sold at the museum.",
       "parking": "Paid public parking options available nearby.",
       "openingHours": "10:00-18:00 (closed Tuesdays; reservation-only)"
     },
     "ja": {
       "name": "三鷹の森ジブリ美術館",
-      "description": "Ghibli美術館は東京都にあるアートと文化の発信地です。充実した展示空間とユニークなコレクションを通じて新たな発見とインスピレーションを提供します。",
+      "description": "三鷹の森ジブリ美術館では、約80席の映像展示室「土星座」でスタジオジブリの短編アニメーションを楽しめます。入場は事前予約制で、窓口でのチケット販売はありません。",
       "highlights": ["三鷹の森ジブリ美術館の名所"],
-      "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+      "reservation": "入場は事前予約制です。美術館の窓口ではチケットを販売していません。",
       "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
       "openingHours": "10:00〜18:00（火曜休館・予約制）"
     }
@@ -132,7 +174,7 @@
     "method": "manual",
     "confidence": "high"
   },
-  "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+  "reservationJa": "入場は事前予約制です。美術館の窓口ではチケットを販売していません。",
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
   "openingHours": "10:00-18:00",
   "openingHoursJa": "10:00〜18:00（火曜休館・予約制）",
