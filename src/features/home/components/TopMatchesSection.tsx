@@ -15,6 +15,7 @@ import {
 } from "@/shared/services/budget/BudgetService";
 import { NoTripsMatch } from "./NoTripsMatch";
 import type { PlannerControlsState } from "@/shared/types/homePlannerState";
+import { formatOriginLocation } from "@/shared/utils/formatOriginLocation";
 import { useLocale } from "@/shared/context/LocaleContext";
 
 interface TopMatchesSectionProps {
@@ -47,7 +48,10 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
   const headingText = originLabel
     ? t("home.resultsFromOrigin", {
         duration: t(`home.durations.${appliedState.tripDuration}`),
-        origin: originLabel,
+        origin:
+          locale === "ja"
+            ? formatOriginLocation(originLabel, locale).stationName
+            : originLabel,
       })
     : t("home.topMatchesForYou", {
         defaultValue: hasUserApplied

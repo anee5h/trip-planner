@@ -609,7 +609,7 @@ function DestinationCard({
     <Card
       data-testid="destination-card"
       data-card-variant={variant}
-      className={`relative overflow-hidden h-full group rounded-card shadow-card hover:shadow-hover hover:-translate-y-1 transition-all duration-300 border-slate-200 dark:border-slate-800 ${isSavedVariant ? "grid grid-cols-[128px_minmax(0,1fr)] grid-rows-[auto_auto_auto] md:flex md:flex-col" : "flex flex-col"} ${compact ? "rounded-xl" : ""}`}
+      className={`relative overflow-hidden h-full group rounded-card shadow-card hover:shadow-hover motion-safe:hover:-translate-y-0.5 motion-safe:transition-all duration-300 border-slate-200 dark:border-slate-800 ${isSavedVariant ? "grid grid-cols-[128px_minmax(0,1fr)] grid-rows-[auto_auto_auto] md:flex md:flex-col" : "flex flex-col"} ${compact ? "rounded-xl" : ""}`}
     >
       <div
         data-testid="destination-card-image"
@@ -628,7 +628,7 @@ function DestinationCard({
               ? "(max-width: 767px) 112px, (max-width: 1200px) 50vw, 33vw"
               : "(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           }
-          className={`w-full h-full object-cover ${isSavedVariant ? "rounded-xl" : ""} group-hover:scale-105 transition-transform duration-700 ${visited ? "saturate-50 dark:saturate-100" : ""}`}
+          className={`w-full h-full object-cover ${isSavedVariant ? "rounded-xl" : ""} motion-safe:group-hover:scale-[1.03] motion-safe:transition-transform duration-300 ${visited ? "saturate-50 dark:saturate-100" : ""}`}
         />
         {visited && (
           // The badge stays inside the image: it wraps instead of outgrowing a
@@ -644,7 +644,7 @@ function DestinationCard({
         )}
         <div
           data-testid="destination-card-badges"
-          className="absolute left-2 top-2 z-20 flex max-w-[90%] flex-wrap items-center gap-1 md:left-3 md:top-3 md:gap-2"
+          className={`absolute left-2 top-2 z-20 flex flex-wrap items-center gap-1 md:left-3 md:top-3 md:gap-2 ${isSavedVariant ? "max-w-[90%]" : "right-16"}`}
         >
           {isSavedVariant ? (
             <>
@@ -719,7 +719,7 @@ function DestinationCard({
             <BucketListButton
               destinationId={destination.id}
               destinationName={localizedDestination.name}
-              className="size-10 p-0"
+              className="size-11 p-0"
             />
           </div>
         )}

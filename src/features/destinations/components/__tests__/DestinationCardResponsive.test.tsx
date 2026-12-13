@@ -146,7 +146,7 @@ describe("DestinationCard responsive content", () => {
     const defaultBookmark = host.querySelector(
       'button[aria-label="Add to bucket list"]',
     );
-    expect(defaultBookmark?.className).toContain("size-10");
+    expect(defaultBookmark?.className).toContain("size-11");
     expect(defaultBookmark?.parentElement?.className).toContain("right-3");
     expect(defaultBookmark?.parentElement?.className).toContain("top-3");
     const defaultViewDetails = Array.from(host.querySelectorAll("button")).find(
