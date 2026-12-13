@@ -8934,8 +8934,8 @@
       "baseCommit": "3cda24337a8a9a959a018f03f7c9b36b6c0adf97",
       "pr": {
         "label": "KAI-489",
-        "status": "Prepared for review",
-        "url": null
+        "status": "Open for review",
+        "url": "https://github.com/anee5h/trip-planner/pull/676"
       },
       "reason": "Replace generic introductions with bilingual visitor information. Follow up on similar scenic destination text for Disneyland, DisneySea and Ikebukuro.",
       "sources": [
@@ -8963,7 +8963,7 @@
       },
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "792c004420f0f4514a1535a0046323e897cf8819f6e3b2af1fc21433c7066da3",
-      "afterCanonicalSha256": "7f1ab0fa759e323c3b0e8b3551e09a936ca1b9062fb8a8e8969e9243770b1e40",
+      "afterCanonicalSha256": "1e943dabc31ebd9d63f5caa2d86925e998a985a6c4e489138c1c773e4f8d004e",
       "records": [
         {
           "id": "ginza-urban",
@@ -9080,6 +9080,13 @@
               "after": "Watch a Studio Ghibli short film in the museum’s 80-seat Saturn Theater. Reserve your visit in advance. The museum does not sell tickets at the door."
             },
             {
+              "path": ["reservation"],
+              "beforePresent": true,
+              "before": "No advance reservation required; tickets available on arrival.",
+              "afterPresent": true,
+              "after": "Advance reservation required. Tickets are not sold at the museum."
+            },
+            {
               "path": ["editorial", "sources"],
               "beforePresent": true,
               "before": [
@@ -9153,7 +9160,26 @@
                 }
               ],
               "beforeParentKeys": ["season", "bestMonths"],
-              "afterParentKeys": ["season", "bestMonths", "description"]
+              "afterParentKeys": [
+                "season",
+                "bestMonths",
+                "description",
+                "reservation"
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "reservation"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.ghibli-museum.jp/en/tickets/",
+                  "title": "Ghibli Museum — Tickets",
+                  "accessedAt": "2026-12-13"
+                }
+              ]
             },
             {
               "path": ["editorial", "changes"],
@@ -9177,11 +9203,32 @@
               "after": "Watch a Studio Ghibli short film in the museum’s 80-seat Saturn Theater. Reserve your visit in advance. The museum does not sell tickets at the door."
             },
             {
+              "path": ["content", "en", "reservation"],
+              "beforePresent": true,
+              "before": "No advance reservation required; tickets available on arrival.",
+              "afterPresent": true,
+              "after": "Advance reservation required. Tickets are not sold at the museum."
+            },
+            {
               "path": ["content", "ja", "description"],
               "beforePresent": true,
               "before": "Ghibli美術館は東京都にあるアートと文化の発信地です。充実した展示空間とユニークなコレクションを通じて新たな発見とインスピレーションを提供します。",
               "afterPresent": true,
               "after": "三鷹の森ジブリ美術館では、約80席の映像展示室「土星座」でスタジオジブリの短編アニメーションを楽しめます。入場は事前予約制で、窓口でのチケット販売はありません。"
+            },
+            {
+              "path": ["content", "ja", "reservation"],
+              "beforePresent": true,
+              "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+              "afterPresent": true,
+              "after": "入場は事前予約制です。美術館の窓口ではチケットを販売していません。"
+            },
+            {
+              "path": ["reservationJa"],
+              "beforePresent": true,
+              "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+              "afterPresent": true,
+              "after": "入場は事前予約制です。美術館の窓口ではチケットを販売していません。"
             }
           ]
         }

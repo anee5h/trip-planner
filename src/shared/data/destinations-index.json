@@ -19415,7 +19415,7 @@
       "Exclusive Short Films"
     ],
     "description": "Watch a Studio Ghibli short film in the museum’s 80-seat Saturn Theater. Reserve your visit in advance. The museum does not sell tickets at the door.",
-    "reservation": "No advance reservation required; tickets available on arrival.",
+    "reservation": "Advance reservation required. Tickets are not sold at the museum.",
     "parking": "Paid public parking options available nearby.",
     "schemaVersion": 2,
     "imageMetadata": {
@@ -19499,6 +19499,14 @@
             "title": "Ghibli Museum — Tickets",
             "accessedAt": "2026-12-13"
           }
+        ],
+        "reservation": [
+          {
+            "type": "official",
+            "url": "https://www.ghibli-museum.jp/en/tickets/",
+            "title": "Ghibli Museum — Tickets",
+            "accessedAt": "2026-12-13"
+          }
         ]
       },
       "changes": [
@@ -19520,7 +19528,7 @@
           "Catbus Room",
           "Exclusive Short Films"
         ],
-        "reservation": "No advance reservation required; tickets available on arrival.",
+        "reservation": "Advance reservation required. Tickets are not sold at the museum.",
         "parking": "Paid public parking options available nearby.",
         "openingHours": "10:00-18:00 (closed Tuesdays; reservation-only)"
       },
@@ -19530,7 +19538,7 @@
         "highlights": [
           "三鷹の森ジブリ美術館の名所"
         ],
-        "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+        "reservation": "入場は事前予約制です。美術館の窓口ではチケットを販売していません。",
         "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
         "openingHours": "10:00〜18:00（火曜休館・予約制）"
       }
@@ -19540,7 +19548,7 @@
       "method": "manual",
       "confidence": "high"
     },
-    "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+    "reservationJa": "入場は事前予約制です。美術館の窓口ではチケットを販売していません。",
     "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
     "openingHours": "10:00-18:00",
     "openingHoursJa": "10:00〜18:00（火曜休館・予約制）",

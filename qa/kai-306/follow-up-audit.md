@@ -581,8 +581,8 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Date: 2026-12-13.
 - Reason: Replace generic introductions with bilingual visitor information. Follow up on similar scenic destination text for Disneyland, DisneySea and Ikebukuro.
-- Related PR: KAI-489 (Prepared for review).
-- Canonical SHA-256: `792c004420f0` → `7f1ab0fa759e`.
+- Related PR: [KAI-489](https://github.com/anee5h/trip-planner/pull/676) (Open for review).
+- Canonical SHA-256: `792c004420f0` → `1e943dabc31e`.
 - Revert: no.
 
 - Source (2026-12-13): [https://www.ghibli-museum.jp/en/tickets/](https://www.ghibli-museum.jp/en/tickets/).
@@ -595,4 +595,4 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### ghibli-museum
 
-- Changed paths: `description`, `editorial.sources`, `editorial.fieldSources.description`, `editorial.changes`, `content.en.description`, `content.ja.description`.
+- Changed paths: `description`, `reservation`, `editorial.sources`, `editorial.fieldSources.description`, `editorial.fieldSources.reservation`, `editorial.changes`, `content.en.description`, `content.en.reservation`, `content.ja.description`, `content.ja.reservation`, `reservationJa`.
