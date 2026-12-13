@@ -1,3 +1,4 @@
+import type { Trip } from "@/shared/types/trip";
 import type { Destination } from "@/shared/types/destination";
 import { getDistance } from "@/shared/utils/distance";
 import { destinationSharesOriginAnchor } from "@/shared/services/transport/JourneyEndpoints";
@@ -49,6 +50,26 @@ export function getHomepageRailConfig(
   tripDuration: TripDuration,
 ): readonly HomepageRailType[] {
   return isOvernightDuration(tripDuration) ? OVERNIGHT_RAILS : DAY_TRIP_RAILS;
+}
+
+export function selectTripToResume(
+  trips: readonly Trip[],
+  owner: string,
+  today: string,
+) {
+  const eligible = trips.filter(
+    (trip) =>
+      trip.userId === owner &&
+      trip.stops.length > 0 &&
+      (trip.status === "draft" || trip.status === "planned") &&
+      (trip.endDate || trip.startDate || today) >= today,
+  );
+  return eligible.sort(
+    (a, b) =>
+      (a.startDate || "9999-12-31").localeCompare(
+        b.startDate || "9999-12-31",
+      ) || b.updatedAt.localeCompare(a.updatedAt),
+  )[0];
 }
 
 export function selectPersonalRail(
