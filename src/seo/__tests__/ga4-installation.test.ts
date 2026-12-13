@@ -2,6 +2,7 @@ import { readFileSync, existsSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { buildPrerenderOutputs } from "@/seo/prerender";
+import { JA_SEO_LANDING_PAGES } from "@/seo/jaLandingPages";
 import type { Destination } from "@/shared/types/destination";
 
 const ROOT = process.cwd();
@@ -63,6 +64,7 @@ describe("KAI-332 consent-gated GA4 installation", () => {
       "/ja/docs/index.html",
       "/destinations/test-destination/index.html",
       "/ja/destinations/test-destination/index.html",
+      ...JA_SEO_LANDING_PAGES.map((p) => `/ja/guides/${p.slug}/index.html`),
     ]);
     for (const [, html] of htmlOutputs) expectNoAnalyticsBeforeConsent(html);
   });

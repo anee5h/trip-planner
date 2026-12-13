@@ -49,6 +49,10 @@ import {
   truncateDescription,
   type PageLocale,
 } from "./meta";
+import {
+  JA_SEO_LANDING_PAGES,
+  type JaSeoLandingPageSpec,
+} from "./jaLandingPages";
 
 /** Routes that are always sitemap candidates (public discovery, trust, and docs surfaces). */
 export const SITEMAP_HUB_PATHS = [
@@ -867,13 +871,163 @@ export function buildEmptySpaShell(shell: string, locale: PageLocale): string {
   return swapShellMetadata(shell, homeHead(locale), locale);
 }
 
+export function jaLandingPageUrl(slug: string): string {
+  return `${SITE_URL}/ja/guides/${slug}`;
+}
+
+function resolveGuideDestinations(
+  spec: JaSeoLandingPageSpec,
+  destinations: Destination[],
+): Destination[] {
+  const byId = new Map(destinations.map((d) => [d.id, d]));
+  return spec.destinationIds
+    .map((id) => byId.get(id))
+    .filter((d): d is Destination => Boolean(d));
+}
+
+function guideLastmod(matched: Destination[]): string | null {
+  let latest: string | null = null;
+  for (const d of matched) {
+    const candidate = sitemapLastmod(d.editorial?.reviewedAt);
+    if (candidate && (!latest || candidate > latest)) {
+      latest = candidate;
+    }
+  }
+  return latest;
+}
+
+export function jaLandingPageHead(
+  spec: JaSeoLandingPageSpec,
+  matched: Destination[],
+): PageHead {
+  const canonical = jaLandingPageUrl(spec.slug);
+  const fullTitle = `${spec.titleJa}${TITLE_SUFFIX}`;
+  const description = truncateDescription(
+    spec.metaDescriptionJa,
+    MAX_META_DESCRIPTION_LENGTH,
+  );
+  const itemList = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: spec.titleJa,
+    url: canonical,
+    numberOfItems: matched.length,
+    itemListElement: matched.map((dest, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: getLocalizedPlace(dest, "ja").name,
+      url: destinationUrl(dest.id, "ja"),
+    })),
+  };
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "ホーム",
+        item: `${SITE_URL}/ja/`,
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: `${spec.originCityJa}発・${spec.seasonJa}のガイド`,
+        item: canonical,
+      },
+    ],
+  };
+  return {
+    title: fullTitle,
+    metaDescription: description,
+    canonical,
+    ogUrl: canonical,
+    ogTitle: fullTitle,
+    ogDescription: description,
+    ogImage: OG_IMAGE.ja,
+    ogLocale: OG_LOCALE.ja,
+    alternates: [
+      `<link rel="alternate" hreflang="ja" href="${escapeHtml(canonical)}" />`,
+    ],
+    jsonLd: [
+      JSON.stringify(itemList).replaceAll("<", "\\u003c"),
+      JSON.stringify(breadcrumb).replaceAll("<", "\\u003c"),
+    ],
+  };
+}
+
+function prerenderedJaLandingPageBody(
+  spec: JaSeoLandingPageSpec,
+  matched: Destination[],
+): string {
+  const itemsHtml = matched
+    .map((dest) => {
+      const place = getLocalizedPlace(dest, "ja");
+      const summary = truncateDescription(place.description, 160);
+      return [
+        `        <li>`,
+        `          <h3><a href="/ja/destinations/${escapeHtml(dest.id)}">${escapeHtml(place.name)}</a></h3>`,
+        `          <p>${escapeHtml(dest.prefecture)}</p>`,
+        ...(summary ? [`          <p>${escapeHtml(summary)}</p>`] : []),
+        `        </li>`,
+      ].join("\n");
+    })
+    .join("\n");
+
+  const relatedHtml = JA_SEO_LANDING_PAGES.filter((p) => p.slug !== spec.slug)
+    .slice(0, 6)
+    .map(
+      (p) =>
+        `        <li><a href="/ja/guides/${escapeHtml(p.slug)}">${escapeHtml(p.originCityJa)}発・${escapeHtml(p.seasonJa)}のおすすめ</a></li>`,
+    )
+    .join("\n");
+
+  return [
+    `<main data-prerender="ja-guide" data-guide-slug="${escapeHtml(spec.slug)}">`,
+    `  <article>`,
+    `    <nav aria-label="パンくずリスト"><a href="/ja/">ホーム</a> / ${escapeHtml(spec.originCityJa)}発・${escapeHtml(spec.seasonJa)}のガイド</nav>`,
+    `    <h1>${escapeHtml(spec.titleJa)}</h1>`,
+    `    <p>${escapeHtml(spec.introJa)}</p>`,
+    `    <section>`,
+    `      <h2>${escapeHtml(spec.originCityJa)}発・${escapeHtml(spec.seasonJa)}におすすめの行き先</h2>`,
+    `      <ol>`,
+    itemsHtml,
+    `      </ol>`,
+    `    </section>`,
+    `    <section data-guide-cta="signup">`,
+    `      <h2>${escapeHtml(spec.originCityJa)}発の旅プランを無料アカウントで保存</h2>`,
+    `      <p>無料アカウントを作成すると、自宅の最寄り駅や行きたいリストを保存でき、希望された方には季節・連休のおすすめおでかけ情報もメールでお届けします。</p>`,
+    `      <p><a href="/ja/">Megurutoで出発地から探す</a> · <a href="/ja/settings?section=account">メール設定・アカウント</a></p>`,
+    `    </section>`,
+    `    <section>`,
+    `      <h2>ほかの出発地・季節のガイド</h2>`,
+    `      <ul>`,
+    relatedHtml,
+    `      </ul>`,
+    `    </section>`,
+    `  </article>`,
+    `</main>`,
+  ].join("\n");
+}
+
+export function buildJaLandingPage(
+  shell: string,
+  spec: JaSeoLandingPageSpec,
+  destinations: Destination[],
+): string {
+  const matched = resolveGuideDestinations(spec, destinations);
+  return swapShellMetadata(
+    shell,
+    jaLandingPageHead(spec, matched),
+    "ja",
+    prerenderedJaLandingPageBody(spec, matched),
+  );
+}
+
 /** Renders sitemap.xml for the public/indexable URL set. Deterministic:
- *  fixed order (hub paths, then destinations sorted by id), with lastmod
- *  sourced only from valid catalogue editorial review dates.
- *  KAI-97: the ENTIRE canonical catalogue is indexable (status is a quality
- *  signal, not an indexability gate). Canonical English URLs only — the
- *  /ja mirror is not separately indexed. Hreflang lives in the prerendered
- *  HTML heads (KAI-108), not in the sitemap. */
+ *  fixed order (hub paths, destinations sorted by id, then JA seasonal
+ *  landing pages), with lastmod sourced only from valid catalogue editorial
+ *  review dates. */
 export function renderSitemap(destinations: Destination[]): string {
   const urls = [
     ...SITEMAP_HUB_PATHS.map((path) => ({ path, lastmod: null })),
@@ -883,6 +1037,10 @@ export function renderSitemap(destinations: Destination[]): string {
         path: `/destinations/${destination.id}`,
         lastmod: sitemapLastmod(destination.editorial?.reviewedAt),
       })),
+    ...JA_SEO_LANDING_PAGES.map((spec) => ({
+      path: `/ja/guides/${spec.slug}`,
+      lastmod: guideLastmod(resolveGuideDestinations(spec, destinations)),
+    })),
   ];
   const body = urls
     .map(({ path, lastmod }) =>
@@ -967,6 +1125,12 @@ export function buildPrerenderOutputs(
     outputs.set(`/destinations/${destination.id}/index.html`, html);
     const jaHtml = injectHead(shell, destination, "ja").html;
     outputs.set(`/ja/destinations/${destination.id}/index.html`, jaHtml);
+  }
+  for (const spec of JA_SEO_LANDING_PAGES) {
+    outputs.set(
+      `/ja/guides/${spec.slug}/index.html`,
+      buildJaLandingPage(shell, spec, sorted),
+    );
   }
   outputs.set("/sitemap.xml", renderSitemap(destinations));
   outputs.set(

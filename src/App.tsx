@@ -46,6 +46,9 @@ const Settings = lazy(() => import("./features/settings/Settings"));
 const Help = lazy(() => import("./features/help/Help"));
 const QaDashboard = lazy(() => import("./features/qa/QaDashboard"));
 const Compare = lazy(() => import("./features/compare/Compare"));
+const JaSeasonGuidePage = lazy(
+  () => import("./features/guides/JaSeasonGuidePage"),
+);
 
 function PageLoader() {
   return (
@@ -122,6 +125,7 @@ function AppRoutes() {
           <Route path="/destinations/:id" element={<DestinationDetails />} />
           <Route path="/collections" element={<CollectionsDirectory />} />
           <Route path="/collections/:slug" element={<CollectionDetails />} />
+          <Route path="/guides/:slug" element={<JaSeasonGuidePage />} />
           <Route path="/compare" element={<Compare />} />
           <Route
             path="/favorites"

@@ -140,6 +140,11 @@ export default function Settings() {
   const [defaultLocale, setDefaultLocale] = useState<"en" | "ja">(
     user?.user_metadata?.default_locale === "ja" ? "ja" : locale,
   );
+  const [emailNotifications, setEmailNotifications] = useState<boolean>(
+    user?.user_metadata?.emailNotifications === true,
+  );
+  const [emailNotificationsTouched, setEmailNotificationsTouched] =
+    useState(false);
 
   // KAI-132: city-hub options come from the dedicated lightweight
   // metadata source (no lite-catalogue dependency — settings/account
@@ -179,6 +184,8 @@ export default function Settings() {
       setDefaultLocale(
         user.user_metadata.default_locale === "ja" ? "ja" : locale,
       );
+      setEmailNotifications(user.user_metadata.emailNotifications === true);
+      setEmailNotificationsTouched(false);
       if (user.user_metadata.preferences) {
         setCarMode(normalizeCarMode(user.user_metadata.preferences.carMode));
         setPublicModes(
@@ -206,6 +213,7 @@ export default function Settings() {
         base_location: baseLocation,
         home_city: homeCityId,
         default_locale: defaultLocale,
+        ...(emailNotificationsTouched ? { emailNotifications } : {}),
         theme,
         preferences: {
           carMode,
@@ -219,6 +227,7 @@ export default function Settings() {
       if (!error) {
         setSaveSuccess(true);
         setIsDirty(false);
+        setEmailNotificationsTouched(false);
         toast.success(t("ui.settingsSaved"));
 
         if (
@@ -564,6 +573,36 @@ export default function Settings() {
                         embedded={true}
                         allowCurrentLocation={false}
                       />
+                    </div>
+
+                    {/* Email picks opt-in (KAI-446) */}
+                    <div className="border-t border-slate-100 dark:border-slate-800 pt-4">
+                      <p className="text-sm font-semibold text-slate-700 dark:text-slate-200 mb-2">
+                        {t("settings.emailPicksTitle")}
+                      </p>
+                      <label className="flex items-start gap-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/60 dark:bg-slate-800/40 px-3.5 py-3 text-sm text-slate-700 dark:text-slate-200">
+                        <input
+                          type="checkbox"
+                          data-testid="settings-email-picks-toggle"
+                          checked={emailNotifications}
+                          onChange={(e) => {
+                            setEmailNotificationsTouched(true);
+                            handleFieldChange(
+                              setEmailNotifications,
+                              e.target.checked,
+                            );
+                          }}
+                          className="mt-0.5 size-4 shrink-0 rounded border-slate-300 text-emerald-700 focus:ring-emerald-600"
+                        />
+                        <span>
+                          <span className="block font-medium text-slate-900 dark:text-white">
+                            {t("settings.emailPicksLabel")}
+                          </span>
+                          <span className="mt-0.5 block text-xs text-slate-500 dark:text-slate-300">
+                            {t("settings.emailPicksHelp")}
+                          </span>
+                        </span>
+                      </label>
                     </div>
                   </div>
                 )}

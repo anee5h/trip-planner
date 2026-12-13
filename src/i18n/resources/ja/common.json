@@ -244,6 +244,8 @@
     "legalPrefix": "アカウントを作成すると、",
     "legalAnd": "および",
     "legalSuffix": "に同意したものとみなされます。",
+    "emailPicksOptIn": "連休・季節のおすすめおでかけ情報をメールで受け取る（任意）",
+    "emailPicksOptInHelp": "希望される方のみお送りします。設定またはメール内のリンクからいつでも配信停止できます。",
     "continueWithLine": "LINEでログイン",
     "linkExistingLine": "Megurutoのアカウントをお持ちの場合は、いつもの方法でログインし、設定からLINEを連携してください。",
     "lineAccountCreationNotice": "このLINEアカウントがMegurutoアカウントに連携されていない場合、続行すると新しいMegurutoアカウントが作成されます。",
@@ -1253,6 +1255,9 @@
     "usernamePlaceholder": "@ユーザー名",
     "homeCityHelp": "おすすめ表示に使用する居住地です。下の出発駅とは別に設定します。",
     "baseLocationHelp": "移動時間の計算に使用する主な出発駅です。",
+    "emailPicksTitle": "季節・連休のおでかけメール",
+    "emailPicksLabel": "出発地に合わせた季節・連休のおすすめスポットをメールで受け取る",
+    "emailPicksHelp": "オプトイン制です。すべてのメールにワンクリックの配信停止リンクが含まれます。",
     "appearanceHelp": "テーマと言語は選択後すぐに適用されます。",
     "theme": "テーマ",
     "themeSystem": "システム",
@@ -1374,6 +1379,14 @@
     "highest": "最高",
     "driving": " · 車",
     "removeFromCompareList": "比較リストから目的地を削除",
+    "coupleFit": {
+      "great": "カップルに最適",
+      "good": "カップルにおすすめ",
+      "fair": "カップル向けはやや控えめ",
+      "low": "カップル向きではない"
+    },
+    "notRated": "未評価",
+    "coupleExplain": "カップル適性は10点満点の編集評価です。8以上は最適、6〜7はおすすめ、4〜5はやや控えめ、4未満は不向きです。",
     "maxLimitAlert": "比較できる目的地は最大3件までです。"
   },
   "help": {
@@ -1462,5 +1475,28 @@
     "sendEmail": "メールでも送信する",
     "done": "完了",
     "retry": "もう一度試す"
+  },
+  "guides": {
+    "notFoundTitle": "お探しの季節ガイドが見つかりませんでした",
+    "notFoundDescription": "URLをご確認いただくか、以下のエリア・季節別ガイドからご覧ください。",
+    "breadcrumbAria": "パンくずリスト",
+    "home": "ホーム",
+    "guideCrumb": "{{origin}}発・{{season}}のガイド",
+    "fromOrigin": "{{station}}発",
+    "seasonBadge": "{{season}}のおすすめ",
+    "planFromOrigin": "{{origin}}から条件を指定して探す",
+    "browseAll": "全国のスポット一覧を見る",
+    "resultsAria": "おすすめの行き先",
+    "resultsHeading": "{{origin}}発・{{season}}におすすめの行き先（{{count}}選）",
+    "viewEstimate": "移動時間と予算目安を見る",
+    "ctaAria": "季節のおすすめを受け取る",
+    "ctaEyebrow": "季節・連休のおでかけ候補を保存＆メールで受け取る",
+    "ctaTitle": "{{origin}}発の旅プランを無料アカウントで保存しませんか？",
+    "ctaDescription": "無料アカウントを作成すると、自宅の最寄り駅や行きたいリストを保存でき、希望された方には季節・連休のおすすめおでかけ情報もメールでお届けします（配信停止はいつでも可能です）。",
+    "ctaManageAccount": "設定で出発地・メール設定を確認する",
+    "ctaCreateAccount": "無料アカウントを作成して保存する",
+    "relatedAria": "ほかの出発地・季節のガイド",
+    "relatedHeading": "ほかの出発地・季節のガイド",
+    "relatedLink": "{{origin}}発・{{season}}のおすすめ"
   }
 }

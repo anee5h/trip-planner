@@ -24,3 +24,8 @@ ODPT_API_KEY=<odpt-consumer-key>
 # "may differ depending on the dataset"; the host must be allow-listed.
 # ODPT_API_BASE_URL=https://api.odpt.org/api/v4
 # ODPT_ALLOWED_HOSTS=api.odpt.org
+# KAI-446: manually triggered holiday picks email (Resend free tier).
+# Also requires SUPABASE_URL, SUPABASE_SECRET_KEY, and RESEND_API_KEY above.
+# Secrets stay server-side in Cloudflare Pages; endpoints fail closed if unset.
+HOLIDAY_PICKS_ADMIN_TOKEN=<random-admin-bearer-token>
+HOLIDAY_PICKS_SECRET=<random-hmac-secret-for-unsubscribe-links>

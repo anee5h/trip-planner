@@ -359,6 +359,8 @@ export default function DestinationDetails() {
     /** Exact date used by a generated stop's displayed estimate. */
     estimateVisitDate?: string;
     duration?: TripDuration;
+    /** Route-scoped origin forwarded from seasonal guides (never overwrites saved home station). */
+    originOverride?: { name: string; lat: number; lng: number };
   } | null;
   const [partySizeOverride, setPartySizeOverride] = useState<{
     destinationId: string;
@@ -501,15 +503,53 @@ export default function DestinationDetails() {
     isVisited,
     isFavorite,
     getVisitCount,
-    homeStation,
-    homeStationCoords,
-    homeStationTransportZoneId,
-    scheduledTransitOriginProductId,
+    homeStation: storeHomeStation,
+    homeStationCoords: storeHomeStationCoords,
+    homeStationTransportZoneId: storeHomeStationTransportZoneId,
+    scheduledTransitOriginProductId: storeScheduledTransitOriginProductId,
     getDestinationRating,
     isComparing,
     toggleCompare,
     compareList,
   } = useTripStore();
+  const validOriginOverride = useMemo(() => {
+    const o = navState?.originOverride;
+    if (
+      !o ||
+      typeof o.name !== "string" ||
+      o.name.trim().length === 0 ||
+      typeof o.lat !== "number" ||
+      !Number.isFinite(o.lat) ||
+      typeof o.lng !== "number" ||
+      !Number.isFinite(o.lng)
+    ) {
+      return null;
+    }
+    return { name: o.name.trim(), lat: o.lat, lng: o.lng };
+  }, [navState?.originOverride]);
+  const homeStation = validOriginOverride?.name ?? storeHomeStation;
+  const homeStationCoords = useMemo(
+    () =>
+      validOriginOverride
+        ? { lat: validOriginOverride.lat, lng: validOriginOverride.lng }
+        : storeHomeStationCoords,
+    [validOriginOverride, storeHomeStationCoords],
+  );
+  const homeStationTransportZoneId = useMemo(
+    () =>
+      validOriginOverride
+        ? resolveOriginTransportZone({
+            coordinates: {
+              lat: validOriginOverride.lat,
+              lng: validOriginOverride.lng,
+            },
+          })
+        : storeHomeStationTransportZoneId,
+    [validOriginOverride, storeHomeStationTransportZoneId],
+  );
+  const scheduledTransitOriginProductId = validOriginOverride
+    ? undefined
+    : storeScheduledTransitOriginProductId;
   const [rawDestination, setRawDestination] = useState<Destination | null>(
     null,
   );
@@ -2095,12 +2135,8 @@ export default function DestinationDetails() {
               <button
                 type="button"
                 onClick={() => {
-                  if (!isComparing(destination.id) && compareList.length >= 4) {
-                    alert(
-                      locale === "ja"
-                        ? "一度に比較できるのは最大4件までです。"
-                        : "You can only compare up to 4 destinations at a time.",
-                    );
+                  if (!isComparing(destination.id) && compareList.length >= 3) {
+                    toast.info(t("compare.maxLimitAlert"));
                     return;
                   }
                   toggleCompare(destination.id);
