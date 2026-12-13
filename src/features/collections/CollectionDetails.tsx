@@ -29,7 +29,8 @@ export default function CollectionDetails() {
   } = useCatalogue({ need: "summary" });
   const liteReady = catalogueStatus === "ready";
   const { slug } = useParams<{ slug: string }>();
-  const [searchParams] = useSearchParams();
+  const [searchParams, setSearchParams] = useSearchParams();
+  const unvisitedFirst = searchParams.get("sort") === "unvisited";
   const collection = slug ? getCollectionBySlug(slug) : undefined;
   const { visited } = useTripStore();
   const { locale } = useLocale();
@@ -56,6 +57,12 @@ export default function CollectionDetails() {
   }
 
   const destinations = getDestinationsForCollection(collection.id, locale);
+  if (unvisitedFirst) {
+    const visitedIds = new Set(visited);
+    destinations.sort(
+      (a, b) => Number(visitedIds.has(a.id)) - Number(visitedIds.has(b.id)),
+    );
+  }
   const destinationGroups = getCollectionDestinationGroups(
     collection.id,
     locale,
@@ -320,6 +327,19 @@ export default function CollectionDetails() {
                   </span>
                 )}
             </h2>
+            <label className="flex min-h-11 items-center gap-2 text-sm">
+              <input
+                type="checkbox"
+                checked={unvisitedFirst}
+                onChange={(e) => {
+                  const next = new URLSearchParams(searchParams);
+                  if (e.target.checked) next.set("sort", "unvisited");
+                  else next.delete("sort");
+                  setSearchParams(next, { preventScrollReset: true });
+                }}
+              />
+              {t("ui.unvisitedFirst")}
+            </label>
           </div>
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {destinations.map((dest) => (

@@ -1028,6 +1028,7 @@
     "curatedCollections": "厳選コレクション",
     "curatedGuides": "旅行ガイド",
     "collection": "コレクション",
+    "unvisitedFirst": "未訪問を先に表示",
     "allCollections": "すべてのコレクション",
     "collectionNotFound": "コレクションが見つかりません",
     "collectionNotFoundHint": "お探しのコレクションは存在しないか移動されました。",

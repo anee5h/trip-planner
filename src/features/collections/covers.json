@@ -1,0 +1,262 @@
+{
+  "original-12-castles": {
+    "id": "bitchu-matsuyama-castle",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Bitchu_Matsuyama_Castle_1.JPG/1280px-Bitchu_Matsuyama_Castle_1.JPG",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Reggaeman, CC BY-SA 3.0, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bitchu_Matsuyama_Castle_1.JPG"
+    }
+  },
+  "unesco-japan": {
+    "id": "ginkaku-ji",
+    "heroImage": "https://commons.wikimedia.org/wiki/Special:Redirect/file/GinkakujiTemple.jpg?width=1600",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Wikimedia Commons contributors for Ginkaku-ji",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GinkakujiTemple.jpg"
+    }
+  },
+  "japan-top-castles": {
+    "id": "fukuoka-castle-ruins",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Tamon-yagura_Turret_of_Fukuoka_Castle_Ruins_J%C5%8Dnai_Ch%C5%AB%C5%8D-ku_Fukuoka_City_20221018.jpg/1280px-Tamon-yagura_Turret_of_Fukuoka_Castle_Ruins_J%C5%8Dnai_Ch%C5%AB%C5%8D-ku_Fukuoka_City_20221018.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Hirho",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tamon-yagura_Turret_of_Fukuoka_Castle_Ruins_J%C5%8Dnai_Ch%C5%AB%C5%8D-ku_Fukuoka_City_20221018.jpg"
+    }
+  },
+  "national-parks-japan": {
+    "id": "rishiri-rebun-sarobetsu",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Lava_rocks%2C_Senhoshi_Misaki_Park%2C_Rishiri_Island%2C_Japan.jpg/1920px-Lava_rocks%2C_Senhoshi_Misaki_Park%2C_Rishiri_Island%2C_Japan.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "attribution": "OKJaguar, CC BY-SA 4.0, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lava_rocks,_Senhoshi_Misaki_Park,_Rishiri_Island,_Japan.jpg"
+    }
+  },
+  "quasi-national-parks-japan": {
+    "id": "shokanbetsu-teuri-yagishiri",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Mt._Kogane_20150429.jpg/1920px-Mt._Kogane_20150429.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Takisaw, CC BY-SA 4.0, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mt._Kogane_20150429.jpg"
+    }
+  },
+  "three-great-gardens": {
+    "id": "korakuen-okayama",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/250505_Korakuen_Okayama_Japan06s3.jpg/1280px-250505_Korakuen_Okayama_Japan06s3.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "attribution": "663highland, CC BY-SA 4.0, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:250505_Korakuen_Okayama_Japan06s3.jpg"
+    }
+  },
+  "three-great-views": {
+    "id": "amanohashidate-kyoto",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Amanohashidate_aerial_view_2026.jpg/3840px-Amanohashidate_aerial_view_2026.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "attribution": "808PhatBeats",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amanohashidate_aerial_view_2026.jpg"
+    }
+  },
+  "three-great-waterfalls": {
+    "id": "kegon-falls-nikko",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Lake_chuzenji_and_kegon_waterfall.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Uraomote yamaneko",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_chuzenji_and_kegon_waterfall.jpg"
+    }
+  },
+  "three-great-buddhas": {
+    "id": "kotoku-in-great-buddha",
+    "heroImage": "https://commons.wikimedia.org/wiki/Special:Redirect/file/230128%20Kamakura%20Daibutsu%20Japan01s3.jpg?width=1600",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "attribution": "663highland",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:230128_Kamakura_Daibutsu_Japan01s3.jpg"
+    }
+  },
+  "three-great-shrines": {
+    "id": "ise-grand-shrine",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Naiku_04.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "attribution": "N yotarou",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naiku_04.jpg"
+    }
+  },
+  "three-cherry-blossom-spots": {
+    "id": "miharu-takizakura",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Miharu_Takizakura_02.jpg/1920px-Miharu_Takizakura_02.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "attribution": "Σ64, CC BY 3.0, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miharu_Takizakura_02.jpg"
+    }
+  },
+  "top-onsen-japan": {
+    "id": "beppu-hells-oita",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/180131_Umi-Jigoku.jpg/1920px-180131_Umi-Jigoku.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Totti",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:180131_Umi-Jigoku.jpg"
+    }
+  },
+  "historic-towns-japan": {
+    "id": "chiba-sawara",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Inou-tadataka-house%2Ckatori-city%2Cjapan.JPG/330px-Inou-tadataka-house%2Ckatori-city%2Cjapan.JPG",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.5",
+      "attribution": "katorisi",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inou-tadataka-house,katori-city,japan.JPG"
+    }
+  },
+  "great-night-views": {
+    "id": "kobe-harborland",
+    "heroImage": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Harborland%20district.jpg?width=1600",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Mass Ave 975 at English Wikipedia",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harborland_district.jpg"
+    }
+  },
+  "core-cities-japan": {
+    "id": "hamamatsu-city",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Hamamatsu_Montage2.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "attribution": "水だらけのプール",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamamatsu_Montage2.jpg"
+    }
+  },
+  "caves-japan": {
+    "id": "akiyoshido-cave-yamaguchi",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Akiyoshidai-Syuhodou.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Wikimedia Commons contributor",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akiyoshidai-Syuhodou.jpg"
+    }
+  },
+  "coastal-drives-japan": {
+    "id": "kouri-island-okinawa",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Nago_Okinawa_Kouri-Bridge-01.jpg",
+    "imageMetadata": {
+      "attribution": "CEphoto, Uwe Aranas via Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANago_Okinawa_Kouri-Bridge-01.jpg",
+      "source": "Wikimedia Commons"
+    }
+  },
+  "scenic-bridges-japan": {
+    "id": "kintai-bridge-yamaguchi",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Iwakuni%2C_ponte_kintai-kyo%2C_03%2C0.jpg/1920px-Iwakuni%2C_ponte_kintai-kyo%2C_03%2C0.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "attribution": "Sailko",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iwakuni,_ponte_kintai-kyo,_03,0.jpg"
+    }
+  },
+  "flower-parks-japan": {
+    "id": "shinjuku-gyo-en",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Wooden_footbridge_in_Shinjuku_Gyoen_National_Garden%2C_Tokyo%2C_Japan%2C_a_sunny_day_with_blue_sky.jpg/1280px-Wooden_footbridge_in_Shinjuku_Gyoen_National_Garden%2C_Tokyo%2C_Japan%2C_a_sunny_day_with_blue_sky.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Basile Morin",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wooden_footbridge_in_Shinjuku_Gyoen_National_Garden%2C_Tokyo%2C_Japan%2C_a_sunny_day_with_blue_sky.jpg"
+    }
+  },
+  "waterfalls-gorges-japan": {
+    "id": "kiyotsu-gorge-niigata",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Kiyotsu_Gorge_2020-08-09_%281%29_sa.jpg/1920px-Kiyotsu_Gorge_2020-08-09_%281%29_sa.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "attribution": "Saigen Jiro",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiyotsu_Gorge_2020-08-09_(1)_sa.jpg"
+    }
+  },
+  "islands-japan": {
+    "id": "ishigaki-city",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Kabira_Bay_Ishigaki_Island40bs3s4592.jpg",
+    "imageMetadata": {
+      "attribution": "663highland via Wikimedia Commons",
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKabira_Bay_Ishigaki_Island40bs3s4592.jpg",
+      "source": "Wikimedia Commons"
+    }
+  },
+  "art-islands-japan": {
+    "id": "naoshima-art-island-kagawa",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/39/%E5%AE%AE%E3%83%8E%E6%B5%A6%E6%B8%AF_-_panoramio_-_kajikawa_%281%29.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "attribution": "kajikawa",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:宮ノ浦港_-_panoramio_-_kajikawa_(1).jpg"
+    }
+  },
+  "pilgrimage-routes-japan": {
+    "id": "dewa-sanzan-yamagata",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Torii_in_the_mist_v1.JPG/1920px-Torii_in_the_mist_v1.JPG",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Japanexperterna.se",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torii_in_the_mist_v1.JPG"
+    }
+  },
+  "japan-observatories-towers": {
+    "id": "kobe-port-tower",
+    "heroImage": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kobe%20port%20tower12s3200.jpg?width=1600",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.5",
+      "attribution": "663highland",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kobe_port_tower12s3200.jpg"
+    }
+  },
+  "ueno-museums": {
+    "id": "national-museum-of-nature-and-science",
+    "heroImage": "https://commons.wikimedia.org/wiki/Special:Redirect/file/NMNC01s3200.jpg?width=1600",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.5",
+      "attribution": "663highland",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NMNC01s3200.jpg"
+    }
+  },
+  "harajuku-shibuya": {
+    "id": "shibuya-crossing-hachiko",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Tokyo_Shibuya_Scramble_Crossing_2018-10-09.jpg/1920px-Tokyo_Shibuya_Scramble_Crossing_2018-10-09.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Benh LIEU SONG (Flickr)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_Shibuya_Scramble_Crossing_2018-10-09.jpg"
+    }
+  }
+}
