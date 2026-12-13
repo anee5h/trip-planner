@@ -34,3 +34,14 @@ test("Find trips lands below the sticky header with reduced motion", async ({
     await heading.evaluate((el) => el.getBoundingClientRect().top),
   ).toBeGreaterThanOrEqual(headerBottom);
 });
+
+test("duration updates recommendations without a second click", async ({
+  page,
+}) => {
+  await page.goto("/");
+  const heading = page.locator("#recommendations h2").first();
+  await expect(heading).toContainText(/full day/i);
+  await page.getByRole("combobox", { name: "Duration", exact: true }).click();
+  await page.getByRole("option", { name: /half day/i }).click();
+  await expect(heading).toContainText(/half day/i);
+});

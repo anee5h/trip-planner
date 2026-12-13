@@ -519,6 +519,38 @@
   }
 }
 
+@media (width < 40rem) {
+  .home-calendar > button:first-child {
+    justify-content: center;
+    padding-inline: 0;
+  }
+
+  .home-calendar > button:first-child > svg,
+  .home-calendar > button:first-child span {
+    display: none;
+  }
+
+  .home-calendar > button:first-child .lucide-calendar {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  .home-season-photo[data-season="spring"] {
+    background-image: url("/assets/home/spring.jpg");
+  }
+  .home-season-photo[data-season="summer"] {
+    background-image: url("/assets/home/summer.jpg");
+  }
+  .home-season-photo[data-season="autumn"] {
+    background-image: url("/assets/home/autumn.jpg");
+  }
+  .home-season-photo[data-season="winter"] {
+    background-image: url("/assets/home/winter.jpg");
+  }
+}
+
 /* KAI-271: keep the supporting hero copy balanced at narrow widths. */
 .home-value-proposition {
   text-wrap: balance;

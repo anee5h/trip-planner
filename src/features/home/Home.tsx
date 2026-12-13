@@ -16,6 +16,7 @@ import {
   X,
 } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import { getFixedSeason } from "@/shared/utils/season";
 import { useTripStore } from "@/shared/hooks/useTripStore";
 import { capturePostHogActivation } from "@/shared/services/analytics/PostHogAnalytics";
 import { useAuth } from "@/shared/hooks/useAuth";
@@ -80,7 +81,7 @@ export function formatCompactDateRange(
 }
 
 const HOME_WEATHER_TABS_CLASS =
-  "grid w-full grid-cols-3 items-center gap-1.5 sm:max-w-[450px] lg:max-w-none lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.5fr)]";
+  "grid w-full grid-cols-[1fr_1.25fr_44px] items-center gap-1 sm:grid-cols-3 sm:gap-1.5 sm:max-w-[450px] lg:max-w-none lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.5fr)]";
 
 function isStandaloneDisplayMode(): boolean {
   if (typeof window === "undefined") return false;
@@ -155,6 +156,7 @@ function HomeSurface() {
     hasUserApplied,
     isDirty,
     applyPlannerState,
+    applyPlannerChange,
     discardRefinements,
     resetRefinements,
     applyQuickStart,
@@ -357,6 +359,7 @@ function HomeSurface() {
 
         <div className="relative min-w-0 sm:col-span-1">
           <HomeDatePicker
+            className="home-calendar"
             value={stateDate}
             onChange={(newDate) => {
               setHasExplicitSelection(true);
@@ -394,26 +397,33 @@ function HomeSurface() {
       }`}
       data-home-display-mode={isStandalone ? "standalone" : "browser"}
     >
-      <section className="home-compact-surface relative bg-white pb-5 pt-5 sm:pb-8 sm:pt-8 lg:pb-8 lg:pt-10 dark:bg-slate-950">
+      <section className="home-compact-surface relative bg-white py-3 sm:py-6 lg:py-8 dark:bg-slate-950">
         <div className="container mx-auto max-w-6xl px-4">
-          <div className="home-compact-heading mb-5 max-w-4xl sm:mb-8">
-            <h1
-              data-testid="home-headline"
-              className="text-[28px] font-bold leading-tight tracking-tight text-slate-900 dark:text-white sm:text-4xl lg:text-[52px]"
-            >
-              {t("home.headline")}
-            </h1>
-            <p
-              data-testid="home-value-proposition"
-              className="home-value-proposition mt-2.5 text-sm leading-snug text-slate-600 dark:text-slate-300 sm:mt-3 sm:text-base"
-            >
-              <span className="hidden sm:inline">
-                {t("home.valueProposition")}
-              </span>
-              <span className="sm:hidden">
-                {t("home.valuePropositionMobile")}
-              </span>
-            </p>
+          <div className="home-compact-heading mb-3 flex items-center justify-between gap-6 sm:mb-6">
+            <div>
+              <h1
+                data-testid="home-headline"
+                className="text-[28px] font-bold leading-tight tracking-tight text-slate-900 dark:text-white sm:text-4xl lg:text-[44px]"
+              >
+                {t("home.headline")}
+              </h1>
+              <p
+                data-testid="home-value-proposition"
+                className="home-value-proposition mt-1.5 text-sm leading-snug text-slate-600 dark:text-slate-300 sm:mt-3 sm:text-base"
+              >
+                <span className="hidden sm:inline">
+                  {t("home.valueProposition")}
+                </span>
+                <span className="sm:hidden">
+                  {t("home.valuePropositionMobile")}
+                </span>
+              </p>
+            </div>
+            <div
+              aria-hidden="true"
+              data-season={getFixedSeason()}
+              className="home-season-photo hidden h-28 w-1/3 shrink-0 rounded-image bg-cover bg-center lg:block"
+            />
           </div>
 
           <div
@@ -426,7 +436,7 @@ function HomeSurface() {
                 data-home-origin-date-ready
                 className="col-span-2 min-w-0 lg:col-span-1"
               >
-                <span className="mb-1 block text-xs text-slate-500 dark:text-slate-300">
+                <span className="mb-1 block text-xs text-slate-500 max-lg:sr-only dark:text-slate-300">
                   {t("home.whereFrom")}
                 </span>
                 <StationInput />
@@ -438,7 +448,10 @@ function HomeSurface() {
                 <Select
                   value={tripDuration}
                   onValueChange={(value) =>
-                    value && setTripDuration(value as HomepageTripDuration)
+                    value &&
+                    applyPlannerChange({
+                      tripDuration: value as HomepageTripDuration,
+                    })
                   }
                 >
                   <SelectTrigger
@@ -472,6 +485,13 @@ function HomeSurface() {
                 <span className="mb-1 flex items-center gap-1 text-xs text-slate-500 dark:text-slate-300">
                   <CalendarDays aria-hidden="true" className="size-3.5" />
                   {t("home.when")}
+                  {stateDate &&
+                    activeTabId !== "tomorrow" &&
+                    activeTabId !== "today" && (
+                      <span className="sm:hidden">
+                        {formatCompactDate(stateDate, locale)}
+                      </span>
+                    )}
                 </span>
                 {renderWhenControls()}
               </div>
@@ -516,6 +536,14 @@ function HomeSurface() {
               <span className="first:before:hidden before:mr-2 before:content-['·']">
                 {t("home.people", { count: appliedState.partySize })}
               </span>
+              {appliedState.vibe !== "any" && (
+                <span>
+                  ·{" "}
+                  {t(`home.vibes.${appliedState.vibe}`, {
+                    defaultValue: appliedState.vibe,
+                  })}
+                </span>
+              )}
               <span className="first:before:hidden before:mr-2 before:content-['·']">
                 {t("home.budget")} ·{" "}
                 {appliedState.customBudgetCap === undefined

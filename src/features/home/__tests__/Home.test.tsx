@@ -142,12 +142,12 @@ vi.mock("react-i18next", () => ({
         "home.dateTabs.tomorrow": "Tomorrow",
         "home.valueProposition":
           localeState.value === "ja"
-            ? "日帰りから2泊3日まで、電車・バス・車で。移動時間と費用を見てから行き先を選べます。"
-            : "A day out or up to 3 days away, by train, bus or car. You see the real travel time and cost before you pick.",
+            ? "日帰りから2泊3日まで、電車・バス・車で。移動時間と費用の目安を見てから行き先を選べます。"
+            : "Compare estimated travel times and costs for trips of up to 3 days by train, bus or car.",
         "home.valuePropositionMobile":
           localeState.value === "ja"
-            ? "2泊3日まで。電車・バス・車で、移動時間と費用を見て選べます。"
-            : "Up to 3 days, by train, bus or car, with the real travel time and cost.",
+            ? "2泊3日まで。電車・バス・車で、移動時間と費用の目安を見て選べます。"
+            : "Estimate time and cost for up to 3 days by train, bus or car.",
         "datePicker.today": "Today",
         "datePicker.tomorrow": "Tomorrow",
         "datePicker.anyDate": "Any date",
@@ -317,7 +317,7 @@ describe("Home Integration Tests", () => {
     const headline = container.querySelector('[data-testid="home-headline"]');
 
     expect(valueProposition?.textContent).toContain(
-      "real travel time and cost",
+      "estimated travel times and costs",
     );
     expect(
       container.querySelector('[data-testid="home-brand-association"]'),

@@ -592,8 +592,8 @@
   },
   "home": {
     "headline": "Where will you go next?",
-    "valueProposition": "A day out or up to 3 days away, by train, bus or car. You see the real travel time and cost before you pick.",
-    "valuePropositionMobile": "Up to 3 days, by train, bus or car, with the real travel time and cost.",
+    "valueProposition": "Compare estimated travel times and costs for trips of up to 3 days by train, bus or car.",
+    "valuePropositionMobile": "Estimate time and cost for up to 3 days by train, bus or car.",
     "whereFrom": "Where from",
     "howLong": "How long",
     "when": "When",
