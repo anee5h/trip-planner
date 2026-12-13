@@ -390,6 +390,11 @@ export default function StationInput({
             </div>
           )}
           <div className="flex flex-col gap-2">
+            {!embedded && (
+              <p className="max-w-xs text-xs text-slate-600 dark:text-slate-300">
+                {t("origin.saveHint")}
+              </p>
+            )}
             <div className="flex gap-2">
               <button
                 type="button"

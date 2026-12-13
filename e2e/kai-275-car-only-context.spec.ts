@@ -44,7 +44,7 @@ async function mockWeather(page: Page) {
 }
 
 async function selectPersonalCarOnly(page: Page) {
-  await page.getByRole("button", { name: /Refine ·/ }).click();
+  await page.getByRole("button", { name: /Filters ·/ }).click();
   const mobile = (page.viewportSize()?.width ?? 1024) < 768;
   if (mobile) {
     await page
@@ -99,7 +99,7 @@ async function selectStandardBudget(page: Page) {
 }
 
 async function applyPlanner(page: Page) {
-  // The planner keeps a draft until the user applies it from Refine.
+  // The planner keeps a draft until the user applies it from Filters.
   await page.getByRole("button", { name: "Show trips" }).first().click();
 }
 

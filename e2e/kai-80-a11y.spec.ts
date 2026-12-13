@@ -520,7 +520,11 @@ test.describe("KAI-80 Home planner controls (light)", () => {
 
   test("planner select controls are keyboard-operable", async ({ page }) => {
     await page.goto("/");
-    await page.locator('[aria-controls="home-refine-panel"]').click();
+    await page
+      .locator(
+        '[aria-controls="home-refine-panel"]:not([data-testid="home-filter-summary"])',
+      )
+      .click();
     const desktopInterest = page
       .locator('button[aria-label="Interest"]')
       .first();
@@ -600,7 +604,11 @@ test.describe("KAI-80 Home planner controls (light)", () => {
   }) => {
     await page.goto("/");
     await expect(page.locator("main")).toBeVisible();
-    await page.locator('[aria-controls="home-refine-panel"]').click();
+    await page
+      .locator(
+        '[aria-controls="home-refine-panel"]:not([data-testid="home-filter-summary"])',
+      )
+      .click();
     // Mobile-only: if the desktop Vibe trigger is visible, this is the
     // desktop layout — skip (test.skip throws; must NOT be caught).
     const desktopInterest = page
@@ -967,7 +975,7 @@ test.describe("KAI-80 authenticated state (fixture, no production mutation)", ()
     }
   });
 
-  test("KAI-262 mobile Find trips and Refine retain party-aware state", async ({
+  test("KAI-262 mobile Find trips and Filters retain party-aware state", async ({
     page,
   }, testInfo) => {
     test.skip(
@@ -984,8 +992,12 @@ test.describe("KAI-80 authenticated state (fixture, no production mutation)", ()
     // Establish the signed-in applied state, then change the party and apply
     // again—the second update is the regression's metadata-refresh trigger.
     await firstApply.click();
-    await planner.locator('[aria-controls="home-refine-panel"]').click();
-    const editor = page.getByRole("dialog", { name: /Refine/ });
+    await planner
+      .locator(
+        '[aria-controls="home-refine-panel"]:not([data-testid="home-filter-summary"])',
+      )
+      .click();
+    const editor = page.getByRole("dialog", { name: /Filters/ });
     const partySize = editor
       .getByTestId("home-party-size")
       .filter({ visible: true });

@@ -151,9 +151,11 @@ function HomeSurface() {
     carMode,
     setCarMode,
 
+    appliedState,
     hasUserApplied,
     isDirty,
     applyPlannerState,
+    discardRefinements,
     resetRefinements,
     applyQuickStart,
   } = useHomePlannerState();
@@ -207,10 +209,14 @@ function HomeSurface() {
     },
     [locale],
   );
-  const closeRefine = useCallback(() => {
+  const finishRefine = useCallback(() => {
     setRefineOpen(false);
     refineButtonRef.current?.focus();
   }, []);
+  const closeRefine = useCallback(() => {
+    discardRefinements();
+    finishRefine();
+  }, [discardRefinements, finishRefine]);
   const onActionConsumed = useCallback((id: number) => {
     setPendingAction((current) => (current?.id === id ? null : current));
   }, []);
@@ -292,10 +298,13 @@ function HomeSurface() {
       ? t("origin.currentLocation")
       : getLocalizedStationLabel(homeStation, locale);
   const activeFilterCount =
-    Number(vibe !== "any") +
-    Number(partySize !== 2) +
-    Number(customBudgetCap !== undefined || budgetTier !== "standard") +
-    Number(!publicTransport || carMode !== "none");
+    Number(appliedState.vibe !== "any") +
+    Number(appliedState.partySize !== 2) +
+    Number(
+      appliedState.customBudgetCap !== undefined ||
+        appliedState.budgetTier !== "standard",
+    ) +
+    Number(!appliedState.publicTransport || appliedState.carMode !== "none");
 
   const renderWhenControls = () => (
     <div data-home-weather-shell>
@@ -468,12 +477,15 @@ function HomeSurface() {
                 {renderWhenControls()}
               </div>
               <button
-                ref={refineButtonRef}
                 type="button"
                 aria-haspopup="dialog"
                 aria-expanded={refineOpen}
                 aria-controls="home-refine-panel"
-                onClick={() => setRefineOpen((open) => !open)}
+                onClick={(event) => {
+                  refineButtonRef.current = event.currentTarget;
+                  if (refineOpen) closeRefine();
+                  else setRefineOpen(true);
+                }}
                 className="flex min-h-11 items-center justify-center gap-2 rounded-xl border border-slate-200 px-4 text-sm font-semibold text-slate-800 focus-visible:outline-2 focus-visible:outline-emerald-700 dark:border-slate-700 dark:text-white"
               >
                 <SlidersHorizontal aria-hidden="true" className="size-4" />
@@ -490,6 +502,43 @@ function HomeSurface() {
                 {t("home.findTrips")}
               </button>
             </div>
+            <button
+              type="button"
+              data-testid="home-filter-summary"
+              aria-haspopup="dialog"
+              aria-expanded={refineOpen}
+              aria-controls="home-refine-panel"
+              onClick={(event) => {
+                refineButtonRef.current = event.currentTarget;
+                setRefineOpen(true);
+              }}
+              className="mt-2 flex min-h-11 flex-wrap items-center gap-2 text-xs text-slate-700 dark:text-slate-200"
+            >
+              <span className="rounded-lg bg-slate-100 px-2 py-1 dark:bg-slate-800">
+                {t("home.people", { count: appliedState.partySize })}
+              </span>
+              <span className="rounded-lg bg-slate-100 px-2 py-1 dark:bg-slate-800">
+                {t("home.budget")} ·{" "}
+                {appliedState.customBudgetCap === undefined
+                  ? t(`home.budgets.${appliedState.budgetTier}`)
+                  : t("home.customBudget.upToTotal", {
+                      amount:
+                        appliedState.customBudgetCap.toLocaleString("ja-JP"),
+                    })}
+              </span>
+              <span className="rounded-lg bg-slate-100 px-2 py-1 dark:bg-slate-800">
+                {[
+                  appliedState.publicTransport &&
+                    t("home.transportOptions.public"),
+                  appliedState.carMode === "rental" &&
+                    t("home.transportOptions.rentalCar"),
+                  appliedState.carMode === "my_car" &&
+                    t("home.transportOptions.myCar"),
+                ]
+                  .filter(Boolean)
+                  .join(" + ") || t("home.transportOptions.none")}
+              </span>
+            </button>
             <div
               role="group"
               className="mt-3 flex gap-2 overflow-x-auto pb-1"
@@ -566,6 +615,9 @@ function HomeSurface() {
                       </button>
                     </div>
                   </div>
+                  <p className="mb-3 text-xs text-slate-600 dark:text-slate-300">
+                    {t("home.refine.defaults")}
+                  </p>
                   <HomePlanner
                     refineMode
                     originLabel={originLabel}
@@ -590,11 +642,12 @@ function HomeSurface() {
                     onApplyMatches={() => {
                       applyPlannerState();
                       requestAction("find");
-                      closeRefine();
+                      finishRefine();
                     }}
                     onSurpriseMe={() => {
+                      applyPlannerState();
                       requestAction("surprise");
-                      closeRefine();
+                      finishRefine();
                     }}
                   />
                 </div>

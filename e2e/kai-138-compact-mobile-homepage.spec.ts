@@ -86,7 +86,7 @@ for (const route of ["/", "/ja/"]) {
       });
 
       expect(layout.controlCount).toBe(3);
-      expect(layout.actionHeights).toHaveLength(2);
+      expect(layout.actionHeights).toHaveLength(3);
       expect(Math.min(...layout.actionHeights)).toBeGreaterThanOrEqual(44);
       expect(layout.actionBottom).toBeLessThanOrEqual(layout.navTop);
       expect(layout.valuePropositionAfterHeadline).toBe(true);

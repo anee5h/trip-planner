@@ -30,7 +30,7 @@ async function selectDuration(page: Page, label: string) {
 }
 
 async function selectCarOnly(page: Page, carOption: "my_car" | "rental") {
-  await page.getByRole("button", { name: /Refine ·/ }).click();
+  await page.getByRole("button", { name: /Filters ·/ }).click();
   const mobile = (page.viewportSize()?.width ?? 1024) < 768;
   if (mobile) {
     await page

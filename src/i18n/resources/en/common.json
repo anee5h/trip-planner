@@ -584,6 +584,7 @@
     "currentLocationTimeout": "Location request timed out. Try again.",
     "currentLocationUnavailable": "Current location is unavailable.",
     "currentLocationUnsupported": "Location is not available in this browser.",
+    "saveHint": "Setting a station or postal code saves it as your starting point. Current location is temporary.",
     "setLocation": "Set Location",
     "cancel": "Cancel"
   },
@@ -596,11 +597,12 @@
     "when": "When",
     "findTrips": "Find trips",
     "refine": {
-      "button": "Refine · {{count}}",
-      "title": "Refine · {{count}}",
+      "defaults": "Reset starts with 2 people and a Standard budget. Changing this trip’s budget leaves your usual budget unchanged.",
+      "button": "Filters · {{count}}",
+      "title": "Filters · {{count}}",
       "reset": "Reset all",
       "showTrips": "Show trips",
-      "close": "Close Refine"
+      "close": "Close Filters"
     },
     "quickStart": {
       "label": "Quick start",

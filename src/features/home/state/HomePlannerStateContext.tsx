@@ -101,6 +101,7 @@ export interface HomePlannerStateValue {
   hasUserApplied: boolean;
   isDirty: boolean;
   applyPlannerState: () => void;
+  discardRefinements: () => void;
   resetRefinements: () => void;
   applyQuickStart: (intent: "train" | "weekend" | "drive" | "budget") => void;
   /** One change from an empty-results suggestion; everything else is kept. */
@@ -314,6 +315,11 @@ export function HomePlannerStateProvider({
     saveLastDuration(draftState.tripDuration);
   }, [draftState, onTransportPreferencesPersist, saveLastDuration]);
 
+  const discardRefinements = useCallback(() => {
+    // Duration is edited outside the Filters dialog.
+    setDraftState(({ tripDuration }) => ({ ...appliedState, tripDuration }));
+  }, [appliedState]);
+
   const resetRefinements = useCallback(() => {
     setDraftState((previous) => ({
       ...previous,
@@ -440,6 +446,7 @@ export function HomePlannerStateProvider({
       hasUserApplied,
       isDirty,
       applyPlannerState,
+      discardRefinements,
       resetRefinements,
       applyQuickStart,
       applyPlannerChange,
@@ -457,6 +464,7 @@ export function HomePlannerStateProvider({
       hasUserApplied,
       isDirty,
       applyPlannerState,
+      discardRefinements,
       resetRefinements,
       applyQuickStart,
       applyPlannerChange,

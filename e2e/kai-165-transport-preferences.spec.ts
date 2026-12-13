@@ -52,10 +52,10 @@ async function switchLocale(page: Page, target: "en" | "ja") {
 async function openTransport(page: Page, copy: (typeof COPY)["en"]) {
   if (
     !(await page
-      .getByRole("dialog", { name: /Refine ·|条件を絞る ·/ })
+      .getByRole("dialog", { name: /Filters ·|フィルター ·/ })
       .isVisible())
   ) {
-    await page.getByRole("button", { name: /Refine ·|条件を絞る ·/ }).click();
+    await page.getByRole("button", { name: /Filters ·|フィルター ·/ }).click();
   }
   const isMobile = (page.viewportSize()?.width ?? 1024) < 768;
   if (isMobile) {
@@ -118,7 +118,7 @@ for (const locale of ["en", "ja"] as const) {
       await page.getByTestId("transport-trigger").click();
     }
     await page
-      .getByRole("dialog", { name: /Refine ·|条件を絞る ·/ })
+      .getByRole("dialog", { name: /Filters ·|フィルター ·/ })
       .getByRole("button", { name: copy.find, exact: true })
       .click();
     await openTransport(page, copy);
