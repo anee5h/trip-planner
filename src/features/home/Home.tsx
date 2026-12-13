@@ -325,7 +325,7 @@ function HomeSurface() {
               }
               setActiveTabId(tab.id);
             }}
-            className={`flex min-h-11 min-w-0 w-full flex-col items-center justify-center overflow-hidden whitespace-nowrap rounded-xl border px-2 py-1 text-xs font-semibold leading-tight transition-colors focus-visible:outline-2 focus-visible:outline-emerald-700 ${
+            className={`flex min-h-11 min-w-0 w-full flex-col items-center justify-center overflow-hidden whitespace-nowrap rounded-control border px-2 py-1 text-xs font-semibold leading-tight transition-colors focus-visible:outline-2 focus-visible:outline-emerald-700 ${
               activeTabId === tab.id
                 ? "border-emerald-700 bg-emerald-50 text-emerald-900 dark:border-emerald-500 dark:bg-emerald-950 dark:text-emerald-100"
                 : "border-slate-200 bg-white text-slate-700 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800"
@@ -399,7 +399,7 @@ function HomeSurface() {
           <div className="home-compact-heading mb-5 max-w-4xl sm:mb-8">
             <h1
               data-testid="home-headline"
-              className="text-[30px] font-extrabold leading-tight tracking-tight text-slate-900 dark:text-white sm:text-4xl lg:text-[56px]"
+              className="text-[28px] font-bold leading-tight tracking-tight text-slate-900 dark:text-white sm:text-4xl lg:text-[52px]"
             >
               {t("home.headline")}
             </h1>
@@ -421,7 +421,7 @@ function HomeSurface() {
             data-testid="home-planner"
             className="relative"
           >
-            <div className="grid grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] gap-3 rounded-xl border border-slate-200 bg-white p-3 dark:border-slate-700 dark:bg-slate-900 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.85fr)_minmax(0,1.85fr)_auto_auto] lg:items-end">
+            <div className="grid grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] gap-2.5 lg:gap-3 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.85fr)_minmax(0,1.85fr)_auto_auto] lg:items-end">
               <div
                 data-home-origin-date-ready
                 className="col-span-2 min-w-0 lg:col-span-1"
@@ -442,7 +442,6 @@ function HomeSurface() {
                   }
                 >
                   <SelectTrigger
-                    size="lg"
                     aria-label={t("home.duration")}
                     className="w-full border border-slate-200 bg-white px-3 font-bold text-slate-900 shadow-none dark:border-slate-800 dark:bg-slate-900 dark:text-white"
                   >
@@ -486,7 +485,7 @@ function HomeSurface() {
                   if (refineOpen) closeRefine();
                   else setRefineOpen(true);
                 }}
-                className="flex min-h-11 items-center justify-center gap-2 rounded-xl border border-slate-200 px-4 text-sm font-semibold text-slate-800 focus-visible:outline-2 focus-visible:outline-emerald-700 dark:border-slate-700 dark:text-white"
+                className="flex min-h-11 items-center justify-center gap-2 rounded-control border border-slate-200 px-4 text-sm font-semibold text-slate-800 focus-visible:outline-2 focus-visible:outline-emerald-700 dark:border-slate-700 dark:text-white"
               >
                 <SlidersHorizontal aria-hidden="true" className="size-4" />
                 {t("home.refine.button", { count: activeFilterCount })}
@@ -497,7 +496,7 @@ function HomeSurface() {
                   applyPlannerState();
                   requestAction("find");
                 }}
-                className="min-h-11 rounded-xl bg-emerald-700 px-6 text-sm font-bold text-white hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-emerald-700"
+                className="min-h-11 rounded-control bg-emerald-700 px-6 text-sm font-bold text-white hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-emerald-700"
               >
                 {t("home.findTrips")}
               </button>
@@ -512,12 +511,12 @@ function HomeSurface() {
                 refineButtonRef.current = event.currentTarget;
                 setRefineOpen(true);
               }}
-              className="mt-2 flex min-h-11 flex-wrap items-center gap-2 text-xs text-slate-700 dark:text-slate-200"
+              className="mt-1 flex min-h-11 flex-wrap items-center gap-x-2 gap-y-1 text-left text-[13px] text-slate-700 dark:text-slate-200"
             >
-              <span className="rounded-lg bg-slate-100 px-2 py-1 dark:bg-slate-800">
+              <span className="first:before:hidden before:mr-2 before:content-['·']">
                 {t("home.people", { count: appliedState.partySize })}
               </span>
-              <span className="rounded-lg bg-slate-100 px-2 py-1 dark:bg-slate-800">
+              <span className="first:before:hidden before:mr-2 before:content-['·']">
                 {t("home.budget")} ·{" "}
                 {appliedState.customBudgetCap === undefined
                   ? t(`home.budgets.${appliedState.budgetTier}`)
@@ -526,7 +525,7 @@ function HomeSurface() {
                         appliedState.customBudgetCap.toLocaleString("ja-JP"),
                     })}
               </span>
-              <span className="rounded-lg bg-slate-100 px-2 py-1 dark:bg-slate-800">
+              <span className="first:before:hidden before:mr-2 before:content-['·']">
                 {[
                   appliedState.publicTransport &&
                     t("home.transportOptions.public"),
@@ -541,7 +540,7 @@ function HomeSurface() {
             </button>
             <div
               role="group"
-              className="mt-3 flex gap-2 overflow-x-auto pb-1"
+              className="mt-1 flex gap-2 overflow-x-auto pb-1"
               aria-label={t("home.quickStart.label")}
             >
               {(
@@ -568,7 +567,7 @@ function HomeSurface() {
                     applyQuickStart(intent);
                     requestAction("find");
                   }}
-                  className="flex min-h-9 shrink-0 items-center gap-1.5 rounded-xl border border-slate-200 px-3 text-xs font-semibold text-slate-800 hover:border-emerald-600 focus-visible:outline-2 focus-visible:outline-emerald-700 dark:border-slate-700 dark:text-white"
+                  className="flex min-h-11 shrink-0 items-center gap-1.5 rounded-control bg-slate-50 dark:bg-slate-900 px-3 text-xs font-semibold text-slate-800 hover:bg-emerald-50 dark:hover:bg-emerald-950 focus-visible:outline-2 focus-visible:outline-emerald-700 dark:border-slate-700 dark:text-white"
                 >
                   <Icon aria-hidden="true" className="size-4" />
                   {t(`home.quickStart.${intent}`)}
@@ -591,7 +590,7 @@ function HomeSurface() {
                   aria-label={t("home.refine.title", {
                     count: activeFilterCount,
                   })}
-                  className="fixed inset-x-0 bottom-0 z-50 max-h-[85dvh] overflow-y-auto rounded-t-xl bg-white p-4 shadow-xl dark:bg-slate-900 lg:max-h-none lg:overflow-visible lg:absolute lg:inset-x-auto lg:bottom-auto lg:right-0 lg:top-full lg:mt-2 lg:w-[560px] lg:rounded-xl lg:border lg:border-slate-200"
+                  className="fixed inset-x-0 bottom-0 z-50 max-h-[85dvh] overflow-y-auto rounded-t-dialog bg-white p-4 shadow-xl dark:bg-slate-900 lg:max-h-none lg:overflow-visible lg:absolute lg:inset-x-auto lg:bottom-auto lg:right-0 lg:top-full lg:mt-2 lg:w-[560px] lg:rounded-dialog lg:border lg:border-slate-200"
                 >
                   <div className="mb-2 flex items-center justify-between">
                     <h2 className="text-base font-bold">
