@@ -57,7 +57,7 @@ export function PassportOverview({ onSelectTab }: PassportOverviewProps) {
         <button
           type="button"
           onClick={retryLite}
-          className="mt-4 min-h-11 rounded-xl bg-emerald-700 px-4 text-sm font-semibold text-white hover:bg-emerald-800"
+          className="mt-4 min-h-11 rounded-control bg-emerald-700 px-4 text-sm font-semibold text-white hover:bg-emerald-800"
         >
           {t("ui.retry", "Retry")}
         </button>
@@ -100,7 +100,7 @@ export function PassportOverview({ onSelectTab }: PassportOverviewProps) {
     return (
       <div
         data-testid="passport-overview-empty"
-        className="mx-auto max-w-md rounded-xl border border-slate-200 bg-white p-8 text-center dark:border-slate-800 dark:bg-slate-900"
+        className="mx-auto max-w-md rounded-card border border-slate-200 bg-white p-8 text-center dark:border-slate-800 dark:bg-slate-900"
       >
         <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
           {t("passport.overview.emptyTitle")}
