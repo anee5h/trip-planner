@@ -263,14 +263,11 @@ describe("Fresh Explore — no origin, no URL params", () => {
     expect(page?.className).toContain("lg:pb-8");
   });
 
-  it("explains estimates once for the whole list instead of on every price", async () => {
+  it("shows one estimate legend for the whole list", async () => {
     const container = await renderDestinations("/destinations");
     expect(
       container.querySelectorAll('[data-testid="explore-estimate-legend"]'),
     ).toHaveLength(1);
-    expect(
-      container.querySelectorAll('[data-evidence-state="estimated"]'),
-    ).toHaveLength(0);
   });
 
   it("shows the full eligible catalogue without a transport filter", async () => {

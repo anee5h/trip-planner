@@ -163,6 +163,42 @@ describe("DestinationCard — Japanese Localization", () => {
     expect(subtitle?.textContent).not.toContain("神社");
   });
 
+  it("drops the per-card Estimated marker only where the price itself shows ~", () => {
+    tripStoreState.visited = false;
+    const render = (explained: boolean) => {
+      host = document.createElement("div");
+      document.body.appendChild(host);
+      root = createRoot(host);
+      act(() => {
+        root!.render(
+          <MemoryRouter>
+            <DestinationCard
+              destination={dest}
+              estimateExplainedOnPage={explained}
+            />
+          </MemoryRouter>,
+        );
+      });
+      const text = host.textContent ?? "";
+      const markers = host.querySelectorAll(
+        '[data-evidence-state="estimated"]',
+      );
+      const result = { markers: markers.length, text };
+      act(() => root!.unmount());
+      host.remove();
+      return result;
+    };
+    const own = render(false);
+    const shared = render(true);
+    // Precondition: this card has an estimated price with its own marker.
+    expect(own.markers).toBeGreaterThan(0);
+    expect(own.text).toMatch(/約/);
+    // With the page legend: the marker goes only if the price carries 約.
+    expect(shared.markers).toBe(
+      shared.text.includes("knownSubtotal") ? own.markers : 0,
+    );
+  });
+
   it("describes an area hero photo by what it shows, not as the venue", () => {
     tripStoreState.visited = false;
     host = document.createElement("div");

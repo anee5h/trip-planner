@@ -1098,8 +1098,13 @@ function DestinationCard({
                         cardEstimate.scope.startsWith("partial"),
                       )
                         .filter(
+                          // Partial subtotals print no "~", so they keep their marker.
                           (tier) =>
-                            !(estimateExplainedOnPage && tier === "estimated"),
+                            !(
+                              estimateExplainedOnPage &&
+                              tier === "estimated" &&
+                              !cardEstimate.scope.startsWith("partial")
+                            ),
                         )
                         .map((tier) => (
                           <ProvenanceBadge
