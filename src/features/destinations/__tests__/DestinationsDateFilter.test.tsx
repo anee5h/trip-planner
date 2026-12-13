@@ -210,6 +210,18 @@ describe("Destinations date filter", () => {
     ).toBeNull();
   });
 
+  it("includes day three in the origin forecast window", () => {
+    weatherMock.forecastMap = new Map(
+      ["2030-06-15", "2030-06-16", "2030-06-17"].map((date) => [
+        date,
+        { date, desc: "Clear", icon: "sun" },
+      ]),
+    );
+    expect(
+      renderDestinations("/destinations?duration=3d2n&date=2030-06-15")
+        .textContent,
+    ).toContain("Origin forecast for Jun 15–Jun 17");
+  });
   it("labels a date inside the forecast window as a forecast", () => {
     weatherMock.forecastMap = new Map([
       ["2030-06-15", { date: "2030-06-15", desc: "Clear", icon: "sun" }],

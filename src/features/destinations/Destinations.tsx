@@ -1639,9 +1639,12 @@ export default function Destinations() {
               <CalendarDays className="h-3.5 w-3.5 shrink-0" />
               <span className="truncate">
                 {localizeDateConditionSummary(
-                  travelDates.day2
-                    ? [travelDates.day1, travelDates.day2]
-                    : [travelDates.day1],
+                  travelDates.days ??
+                    [
+                      travelDates.day1,
+                      travelDates.day2,
+                      travelDates.day3,
+                    ].filter((day): day is string => !!day),
                   forecastMap,
                   locale,
                 )}
