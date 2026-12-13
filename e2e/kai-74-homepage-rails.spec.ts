@@ -84,7 +84,15 @@ test.beforeEach(async ({ page }) => {
   await page.addInitScript(() => {
     localStorage.setItem(
       "tabimap_recently_viewed_destinations",
-      JSON.stringify(["himeji-castle"]),
+      JSON.stringify([
+        "hakkeijima",
+        "tokyo-hinohara",
+        "tokyo-okutama",
+        "chuo-city",
+        "akasaka-minato",
+        "asakusa-taito",
+        "ginza-urban",
+      ]),
     );
   });
 });

@@ -904,6 +904,8 @@
     "wikipediaLoading": "Loading Wikipedia summary…",
     "wikipediaSummary": "Wikipedia Summary",
     "wikipediaUnavailable": "No additional Wikipedia article summary found for this destination.",
+    "partialForecast": "Forecasts are only available for the dates shown.",
+    "tripWeather": "Weather for your trip",
     "weatherLoading": "Loading weather forecast…",
     "weatherUnavailable": "Weather forecast unavailable",
     "dayPlan": {
