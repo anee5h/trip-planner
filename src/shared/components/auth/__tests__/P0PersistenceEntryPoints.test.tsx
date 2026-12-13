@@ -1,3 +1,4 @@
+import { toast } from "sonner";
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -10,6 +11,7 @@ import {
 
 const authState = vi.hoisted(() => ({ user: null as unknown }));
 const storeState = vi.hoisted(() => ({
+  favorites: [] as string[],
   active: false,
   toggleFavorite: vi.fn(),
   addVisitedDate: vi.fn(),
@@ -25,6 +27,7 @@ vi.mock("@/shared/hooks/useOptionalAuth", () => ({
 }));
 vi.mock("@/shared/hooks/useTripStore", () => ({
   useTripStore: () => ({
+    favorites: storeState.favorites,
     isFavorite: () => storeState.active,
     toggleFavorite: storeState.toggleFavorite,
     addVisitedDate: storeState.addVisitedDate,
@@ -54,6 +57,7 @@ afterEach(() => {
   root = undefined;
   host = undefined;
   authState.user = null;
+  storeState.favorites = [];
   storeState.active = false;
   storeState.toggleFavorite.mockReset();
   storeState.addVisitedDate.mockReset();
@@ -85,6 +89,19 @@ describe("KAI-259 P0 persistence entry points", () => {
     act(() => root!.render(<BucketListButton destinationId="ueno-zoo" />));
     act(() => node.querySelector("button")?.click());
     expect(storeState.toggleFavorite).toHaveBeenCalledWith("ueno-zoo");
+    expect(openAuthModal).not.toHaveBeenCalled();
+  });
+
+  it("offers optional signup on the second guest save", () => {
+    const node = render(<BucketListButton destinationId="ueno-zoo" />);
+    act(() => node.querySelector("button")?.click());
+    expect(vi.mocked(toast.success).mock.lastCall?.[1]?.action).toBeUndefined();
+    storeState.favorites = ["ueno-zoo"];
+    act(() => root!.render(<BucketListButton destinationId="ueno-park" />));
+    act(() => node.querySelector("button")?.click());
+    expect(vi.mocked(toast.success).mock.lastCall?.[1]?.action).toMatchObject({
+      label: "guestSave.sync",
+    });
     expect(openAuthModal).not.toHaveBeenCalled();
   });
 
