@@ -103,6 +103,8 @@ export interface ScoredDestination extends Destination {
   match: RecommendationMatch;
   bestTransportMode?: string;
   estimatedCostRange?: PriceRange;
+  /** Display only. Never use an incomplete subtotal for budget fit. */
+  knownCostSubtotal?: PriceRange;
   estimatedCostQuality?: EstimateQuality;
   estimatedCostTransportIncluded?: boolean;
   estimatedCostTransportScope?: EstimatedBudgetRangeResult["transportFareScope"];

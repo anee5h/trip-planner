@@ -539,6 +539,12 @@ export function runRecommendationPipeline(
         transportEstimate,
         bestTransportMode: scoreResult.bestMode,
         estimatedCostRange,
+        knownCostSubtotal:
+          cardEngineResult?.completeness === "partial" &&
+          estimatedCostTransportIncluded &&
+          cardEngineResult.knownSubtotal[1] > 0
+            ? cardEngineResult.knownSubtotal
+            : undefined,
         estimatedCostQuality,
         estimatedCostTransportIncluded,
         estimatedCostTransportScope,
