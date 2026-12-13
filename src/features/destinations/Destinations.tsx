@@ -1682,7 +1682,7 @@ export default function Destinations() {
           data-testid="explore-estimate-legend"
           className="-mt-3 mb-5 text-xs text-slate-500 dark:text-slate-300"
         >
-          <span aria-hidden="true">~ </span>
+          <span aria-hidden="true">{locale === "ja" ? "約 " : "~ "}</span>
           {t("ui.provenance.estimatedExplain")}
         </p>
       )}

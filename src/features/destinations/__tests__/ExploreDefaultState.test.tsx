@@ -270,6 +270,19 @@ describe("Fresh Explore — no origin, no URL params", () => {
     ).toHaveLength(1);
   });
 
+  it("marks the legend with the same prefix the prices print, per language", async () => {
+    const en = await renderDestinations("/destinations");
+    expect(
+      en.querySelector('[data-testid="explore-estimate-legend"]')?.textContent,
+    ).toMatch(/^~/);
+
+    localeMock.language = "ja";
+    const ja = await renderDestinations("/destinations");
+    expect(
+      ja.querySelector('[data-testid="explore-estimate-legend"]')?.textContent,
+    ).toMatch(/^約/);
+  });
+
   it("shows the full eligible catalogue without a transport filter", async () => {
     const container = await renderDestinations("/destinations");
     const count = getResultCount(container);
