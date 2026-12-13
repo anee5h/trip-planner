@@ -1475,5 +1475,28 @@
     "sendEmail": "メールでも送信する",
     "done": "完了",
     "retry": "もう一度試す"
+  },
+  "guides": {
+    "notFoundTitle": "お探しの季節ガイドが見つかりませんでした",
+    "notFoundDescription": "URLをご確認いただくか、以下のエリア・季節別ガイドからご覧ください。",
+    "breadcrumbAria": "パンくずリスト",
+    "home": "ホーム",
+    "guideCrumb": "{{origin}}発・{{season}}のガイド",
+    "fromOrigin": "{{station}}発",
+    "seasonBadge": "{{season}}のおすすめ",
+    "planFromOrigin": "{{origin}}から条件を指定して探す",
+    "browseAll": "全国のスポット一覧を見る",
+    "resultsAria": "おすすめの行き先",
+    "resultsHeading": "{{origin}}発・{{season}}におすすめの行き先（{{count}}選）",
+    "viewEstimate": "移動時間と予算目安を見る",
+    "ctaAria": "季節のおすすめを受け取る",
+    "ctaEyebrow": "季節・連休のおでかけ候補を保存＆メールで受け取る",
+    "ctaTitle": "{{origin}}発の旅プランを無料アカウントで保存しませんか？",
+    "ctaDescription": "無料アカウントを作成すると、自宅の最寄り駅や行きたいリストを保存でき、希望された方には季節・連休のおすすめおでかけ情報もメールでお届けします（配信停止はいつでも可能です）。",
+    "ctaManageAccount": "設定で出発地・メール設定を確認する",
+    "ctaCreateAccount": "無料アカウントを作成して保存する",
+    "relatedAria": "ほかの出発地・季節のガイド",
+    "relatedHeading": "ほかの出発地・季節のガイド",
+    "relatedLink": "{{origin}}発・{{season}}のおすすめ"
   }
 }

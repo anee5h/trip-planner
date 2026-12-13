@@ -1475,5 +1475,28 @@
     "sendEmail": "Also Send via Email",
     "done": "Done",
     "retry": "Try Again"
+  },
+  "guides": {
+    "notFoundTitle": "Seasonal guide not found",
+    "notFoundDescription": "Check the URL or browse one of our regional seasonal guides below.",
+    "breadcrumbAria": "Breadcrumb",
+    "home": "Home",
+    "guideCrumb": "{{origin}} · {{season}} guide",
+    "fromOrigin": "From {{station}}",
+    "seasonBadge": "{{season}} picks",
+    "planFromOrigin": "Plan a trip from {{origin}}",
+    "browseAll": "Browse all destinations",
+    "resultsAria": "Recommended destinations",
+    "resultsHeading": "Top {{season}} destinations from {{origin}} ({{count}})",
+    "viewEstimate": "Check travel time & budget",
+    "ctaAria": "Save trips and receive seasonal picks",
+    "ctaEyebrow": "Save plans & get seasonal picks by email",
+    "ctaTitle": "Save your {{origin}} trip ideas with a free account",
+    "ctaDescription": "Create a free account to save your home station and bucket list, and optionally receive curated holiday and seasonal picks by email (unsubscribe anytime).",
+    "ctaManageAccount": "Manage base location & email preferences",
+    "ctaCreateAccount": "Create free account to save",
+    "relatedAria": "Other origin and season guides",
+    "relatedHeading": "More origin & season guides",
+    "relatedLink": "{{origin}} · {{season}} picks"
   }
 }

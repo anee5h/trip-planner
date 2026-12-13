@@ -8,6 +8,7 @@ import {
   renderSitemap,
 } from "@/seo/prerender";
 import { loadPrerenderDestinations } from "@/seo/prerender";
+import { JA_SEO_LANDING_PAGES } from "@/seo/jaLandingPages";
 import { SITE_URL, TITLE_SUFFIX } from "@/seo/meta";
 import type { Destination } from "@/shared/types/destination";
 
@@ -71,8 +72,12 @@ describe("KAI-68 generator: real catalogue", () => {
   it("sitemap lists every canonical destination with absolute URLs", () => {
     const sitemap = renderSitemap(destinations);
     const urlCount = (sitemap.match(/<loc>/g) ?? []).length;
-    // Public hub paths + one per canonical destination (KAI-97).
-    expect(urlCount).toBe(SITEMAP_HUB_PATHS.length + destinations.length);
+    // Public hub paths + one per canonical destination (KAI-97) + JA seasonal guides (KAI-389).
+    expect(urlCount).toBe(
+      SITEMAP_HUB_PATHS.length +
+        destinations.length +
+        JA_SEO_LANDING_PAGES.length,
+    );
     for (const dest of destinations) {
       expect(sitemap).toContain(
         `<loc>${SITE_URL}/destinations/${dest.id}</loc>`,
@@ -176,8 +181,16 @@ describe("KAI-97 generator: eligibility rules", () => {
     // KAI-97: status is a quality signal, not an indexability gate — both
     // destinations get EN + JA prerendered pages (2 × 2) + EN/JA homes (2) +
     // EN/JA empty SPA shells (2) + EN/JA home Markdown (2) + static trust/docs
-    // HTML & Markdown (4 × 4) + sitemap + manifest.
-    expect(outputs.size).toBe(4 + 2 + 2 + 2 + STATIC_PAGE_SLUGS.length * 4 + 2);
+    // HTML & Markdown (4 × 4) + JA seasonal guides (10) + sitemap + manifest.
+    expect(outputs.size).toBe(
+      4 +
+        2 +
+        2 +
+        2 +
+        STATIC_PAGE_SLUGS.length * 4 +
+        JA_SEO_LANDING_PAGES.length +
+        2,
+    );
     expect(outputs.has("/data/spa-shell-en.html")).toBe(true);
     expect(outputs.has("/data/spa-shell-ja.html")).toBe(true);
     expect(outputs.has("/about/index.html")).toBe(true);
