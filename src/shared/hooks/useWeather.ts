@@ -51,7 +51,7 @@ export function useWeekendWeather(
           ? getForecastDaysForRange(
               (await fetchWeatherTabContext(lat!, lng!)).forecastMap,
               travelDate,
-              Math.min(3, days),
+              Math.min(10, days),
             )
           : await getWeekendWeather(lat!, lng!);
         if (isMounted) {
@@ -78,6 +78,12 @@ export function useWeekendWeather(
 
   const isCurrent = coordsKey !== null && state.key === coordsKey;
   return {
+    partial: Boolean(
+      isCurrent &&
+      travelDate &&
+      state.forecast?.length &&
+      state.forecast.length < days,
+    ),
     forecast: isCurrent ? state.forecast : null,
     loading: coordsKey !== null && !isCurrent,
     error: isCurrent ? state.error : null,

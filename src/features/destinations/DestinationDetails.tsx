@@ -699,6 +699,7 @@ export default function DestinationDetails() {
   const {
     forecast,
     loading,
+    partial: partialForecast,
     error: weatherError,
   } = useWeekendWeather(
     destination?.coordinates?.lat,
@@ -2202,6 +2203,7 @@ export default function DestinationDetails() {
               getDestinationRating={getDestinationRating}
               localizedDestination={localizedDestination}
               loading={loading}
+              partialForecast={partialForecast}
               weatherError={weatherError}
               forecast={forecast}
               activeTravelDate={activeTravelDate}

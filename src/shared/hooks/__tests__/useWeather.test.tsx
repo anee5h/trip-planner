@@ -46,7 +46,9 @@ describe("useWeekendWeather", () => {
       forecastMap: new Map(dates.map((date) => [date, { date }])),
     });
     function Probe({ date, days }: { date: string; days: number }) {
-      const { forecast } = useWeekendWeather(35, 139, date, days);
+      const { forecast, partial } = useWeekendWeather(35, 139, date, days);
+      if (partial)
+        return "partial:" + forecast?.map((day) => day.date).join(",");
       return forecast?.map((day) => day.date).join(",") ?? "loading";
     }
     host = document.createElement("div");
@@ -55,6 +57,7 @@ describe("useWeekendWeather", () => {
     for (const [date, days, expected] of [
       [dates[0], 1, dates[0]],
       [dates[0], 3, dates.join(",")],
+      [dates[1], 3, "partial:" + dates.slice(1).join(",")],
       ["2027-01-01", 3, ""],
     ] as const) {
       await act(async () => {
@@ -167,6 +170,11 @@ describe("useWeekendWeather", () => {
     act(() => {
       root!.render(<Probe lat={undefined} lng={undefined} />);
     });
-    expect(latest).toEqual({ forecast: null, loading: false, error: null });
+    expect(latest).toEqual({
+      partial: false,
+      forecast: null,
+      loading: false,
+      error: null,
+    });
   });
 });

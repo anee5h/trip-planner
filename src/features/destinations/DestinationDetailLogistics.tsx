@@ -312,6 +312,7 @@ interface DestinationDetailBeforeYouGoProps {
   getDestinationRating: (id: string) => "up" | "down" | null;
   localizedDestination: Destination | null;
   loading: boolean;
+  partialForecast?: boolean;
   weatherError: string | null;
   forecast: WeatherForecast[] | null;
   activeTravelDate: string | undefined;
@@ -344,6 +345,7 @@ export function DestinationDetailBeforeYouGo({
   getDestinationRating,
   localizedDestination,
   loading,
+  partialForecast,
   weatherError,
   forecast,
   activeTravelDate,
@@ -1020,6 +1022,7 @@ export function DestinationDetailBeforeYouGo({
                       </div>
                     ) : (
                       <div className="space-y-4">
+                        {partialForecast && <p role="status" className="text-sm">{t("destination.partialForecast")}</p>}
                         {forecast.map((day, idx) => {
                           const japanMidnight = new Date(
                             `${day.date}T00:00:00+09:00`,
