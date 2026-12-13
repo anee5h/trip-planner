@@ -1,3 +1,4 @@
+import { designTokens } from "@/shared/theme/design-tokens";
 import { lazy, Suspense, useEffect, useMemo, useState } from "react";
 import {
   Link,
@@ -86,11 +87,19 @@ function SharedTrip({ token }: { token: string }) {
         <p role="status">{t("tripSharing.loading")}</p>
       )}
       {trip === null && (
-        <h1 className="text-3xl font-bold">{t("tripSharing.unavailable")}</h1>
+        <h1
+          className={`[overflow-wrap:anywhere] ${designTokens.typography.pageTitle}`}
+        >
+          {t("tripSharing.unavailable")}
+        </h1>
       )}
       {trip && (
         <>
-          <h1 className="break-words text-3xl font-bold">{trip.title}</h1>
+          <h1
+            className={`[overflow-wrap:anywhere] ${designTokens.typography.pageTitle}`}
+          >
+            {trip.title}
+          </h1>
           <ol className="list-decimal space-y-3 pl-6">
             {trip.stops.map(({ name, destinationId }, position) => (
               <li key={`${position}:${destinationId}`}>

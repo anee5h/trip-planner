@@ -1,3 +1,4 @@
+import { designTokens } from "@/shared/theme/design-tokens";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 
@@ -6,7 +7,11 @@ export default function Cookies() {
 
   return (
     <div className="container mx-auto max-w-3xl px-4 py-12">
-      <h1 className="mb-6 text-3xl font-bold">{t("cookiePolicy.title")}</h1>
+      <h1
+        className={`[overflow-wrap:anywhere] mb-6 ${designTokens.typography.pageTitle}`}
+      >
+        {t("cookiePolicy.title")}
+      </h1>
       <div className="prose dark:prose-invert">
         <p className="mb-4">{t("cookiePolicy.lastUpdated")}</p>
         <p className="mb-4">{t("cookiePolicy.intro")}</p>

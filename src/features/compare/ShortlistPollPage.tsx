@@ -1,3 +1,4 @@
+import { designTokens } from "@/shared/theme/design-tokens";
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
@@ -70,7 +71,11 @@ function BallotPage({ token }: { token: string }) {
 
   return (
     <section className="mx-auto max-w-2xl space-y-4 px-4 py-10">
-      <h1 className="text-3xl font-bold">{t("shortlistPoll.title")}</h1>
+      <h1
+        className={`[overflow-wrap:anywhere] ${designTokens.typography.pageTitle}`}
+      >
+        {t("shortlistPoll.title")}
+      </h1>
       {(!token || ballot === null) && <p>{t("shortlistPoll.unavailable")}</p>}
       {token && ballot === undefined && !failed && (
         <p role="status">{t("ui.loading")}</p>

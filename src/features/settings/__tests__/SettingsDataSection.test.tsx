@@ -108,7 +108,7 @@ describe("Settings — Data & export section (KAI-449)", () => {
 
     const dataCard = node.querySelector('[data-testid="settings-data-card"]');
     expect(dataCard).not.toBeNull();
-    expect(dataCard?.className).toContain("rounded-2xl");
+    expect(dataCard?.className).toContain("rounded-card");
     expect(dataCard?.className).toContain("border-slate-200");
     expect(dataCard?.className).toContain("bg-white");
     expect(dataCard?.className).toContain("dark:border-slate-800");
