@@ -1,47 +1,41 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
+import { cn } from "@/shared/utils/utils";
 import { buttonVariants } from "../button";
 
-describe("Button radius (KAI-468)", () => {
-  it("uses the 2px button radius token", () => {
+describe("Shared control corners (KAI-496)", () => {
+  it("sets the shared control radius without overriding local shapes", () => {
     const config = readFileSync("tailwind.config.js", "utf8");
-    expect(config).toMatch(/button:\s*"2px"/);
+    expect(config).toContain('control: "var(--radius-control)"');
+    const css = readFileSync("src/index.css", "utf8");
+    expect(css).toContain("--radius-control: 10px");
+    expect(css).not.toContain('[class*="rounded-');
   });
 
   it.each(["default", "xs", "sm", "lg", "icon", "icon-xs", "icon-sm"] as const)(
-    "size %s inherits rounded-button with no per-size radius",
+    "size %s inherits rounded-control with no per-size radius",
     (size) => {
       const classes = buttonVariants({ size });
-      expect(classes).toContain("rounded-button");
+      expect(classes).toContain("rounded-control");
       // Only the button-group variant may set its own radius.
       expect(
         classes.replace(/in-data-\[slot=button-group\]:rounded-lg/g, ""),
-      ).not.toMatch(/(?<![-\w])rounded-(?!button)/);
+      ).not.toMatch(/(?<![-\w])rounded-(?!control)/);
     },
   );
 
-  it("squares every <button> except pills and data-keep-radius ones", () => {
-    const css = readFileSync("src/index.css", "utf8");
-    const rule = css.slice(css.indexOf("KAI-468: every <button>"));
-    expect(rule).toMatch(/button:is\(/);
-    expect(rule).toContain('[class*="rounded-xl"]');
-    expect(rule).toContain('[class*="rounded-full"]');
-    expect(rule).toContain("[data-keep-radius]");
-    expect(rule).toMatch(/border-radius:\s*2px/);
-  });
+  it.each(["rounded-full", "rounded-card", "rounded-none", "rounded-xl"])(
+    "respects an explicit %s override",
+    (shape) => {
+      const classes = cn(buttonVariants(), shape).split(" ");
+      expect(classes).toContain(shape);
+      expect(classes).not.toContain("rounded-control");
+    },
+  );
 
-  it("gives text fields and the shared Input/Select the same corner", () => {
-    const css = readFileSync("src/index.css", "utf8");
-    expect(css).toMatch(/Text fields share the button corner/);
-    expect(css).toMatch(/textarea,\s*select/);
-    expect(readFileSync("tailwind.config.js", "utf8")).toMatch(
-      /control:\s*"2px"/,
-    );
+  it.each(["input", "select"])("uses the shared radius for %s", (name) => {
     expect(
-      readFileSync("src/shared/components/ui/input.tsx", "utf8"),
-    ).toContain("rounded-control");
-    expect(
-      readFileSync("src/shared/components/ui/select.tsx", "utf8"),
+      readFileSync(`src/shared/components/ui/${name}.tsx`, "utf8"),
     ).toContain("rounded-control");
   });
 });

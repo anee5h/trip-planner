@@ -460,7 +460,6 @@ export function ItineraryPickerModal({
               <div className="space-y-2">
                 {trips.map((t) => (
                   <button
-                    data-keep-radius
                     key={t.id}
                     onClick={() => handleSelectTrip(t.id)}
                     disabled={isSubmitting}
