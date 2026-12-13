@@ -375,7 +375,9 @@ export default function DestinationFilters({
       id: `region-${r}`,
       label: isJa ? localizePlaceLabel(r, locale) : `${r} Region`,
       onRemove: () => {
-        const members = REGION_PREFECTURES_MAP[r] ?? [];
+        const members = Object.hasOwn(REGION_PREFECTURES_MAP, r)
+          ? REGION_PREFECTURES_MAP[r]
+          : [];
         setSelectedRegions(selectedRegions.filter((region) => region !== r));
         setSelectedPrefectures(
           selectedPrefectures.filter((pref) => !members.includes(pref)),
@@ -393,7 +395,9 @@ export default function DestinationFilters({
         );
         setSelectedRegions(
           selectedRegions.filter(
-            (region) => !REGION_PREFECTURES_MAP[region]?.includes(p),
+            (region) =>
+              !Object.hasOwn(REGION_PREFECTURES_MAP, region) ||
+              !REGION_PREFECTURES_MAP[region].includes(p),
           ),
         );
       },

@@ -583,6 +583,27 @@ describe("single Car transport chip (KAI-63)", () => {
 });
 
 describe("Explore location chips", () => {
+  it("renders and removes unknown Japanese location labels as text", () => {
+    localeMock.value = "ja";
+    const setSelectedRegions = vi.fn();
+    const setSelectedPrefectures = vi.fn();
+    const container = renderFilters({
+      selectedRegions: ["__proto__"],
+      selectedPrefectures: ["constructor"],
+      setSelectedRegions,
+      setSelectedPrefectures,
+    });
+    for (const label of ["__proto__", "constructor"]) {
+      const remove = container.querySelector<HTMLButtonElement>(
+        `button[title="解除: ${label}"]`,
+      );
+      expect(remove).not.toBeNull();
+      act(() => remove!.click());
+    }
+    expect(setSelectedRegions).toHaveBeenCalledWith([]);
+    expect(setSelectedPrefectures).toHaveBeenCalledWith([]);
+  });
+
   it.each([
     ["Kanto Region", ["Okinawa", "Osaka"]],
     ["Tokyo", ["Chiba", "Okinawa", "Osaka"]],
