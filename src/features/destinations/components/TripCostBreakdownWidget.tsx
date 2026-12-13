@@ -794,8 +794,9 @@ export function TripCostBreakdownWidget({
                   !mandatoryAdmissionDisclosure &&
                   badgeState !== "partial"
                   ? t("planner.budgetEstimate.withReserve", {
-                      range: formatLocalizedJPYRange(
+                      range: formatTravellerEstimateRange(
                         [totalRange[0] + yen, totalRange[1] + yen],
+                        estimateQuality,
                         locale,
                       ),
                     })
