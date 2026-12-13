@@ -162,105 +162,41 @@ export function resolveOriginRegion(homeStation) {
     if (prefix >= 800 && prefix <= 899) return "kyushu";
     if (prefix >= 910 && prefix <= 959) return "chubu";
   }
+  // Word-bounded Latin matching avoids substrings like Higashinagasaki -> nagasaki
+  // or Sagamioono -> saga.
   if (
-    s.includes("osaka") ||
-    s.includes("kyoto") ||
-    s.includes("kobe") ||
-    s.includes("nara") ||
-    s.includes("hyogo") ||
-    s.includes("himeji") ||
-    s.includes("shiga") ||
-    s.includes("wakayama") ||
-    s.includes("mie") ||
-    s.includes("kansai") ||
-    s.includes("大阪") ||
-    s.includes("京都") ||
-    s.includes("神戸") ||
-    s.includes("奈良") ||
-    s.includes("兵庫") ||
-    s.includes("姫路") ||
-    s.includes("滋賀") ||
-    s.includes("和歌山") ||
-    s.includes("三重") ||
-    s.includes("関西")
+    /\b(osaka|kyoto|kobe|nara|hyogo|himeji|shiga|wakayama|mie|kansai)\b/.test(
+      s,
+    ) ||
+    /(大阪|京都|神戸|奈良|兵庫|姫路|滋賀|和歌山|三重|関西)/.test(s)
   ) {
     return "kansai";
   }
   if (
-    s.includes("nagoya") ||
-    s.includes("aichi") ||
-    s.includes("gifu") ||
-    s.includes("kanazawa") ||
-    s.includes("ishikawa") ||
-    s.includes("toyama") ||
-    s.includes("fukui") ||
-    s.includes("nagano") ||
-    s.includes("niigata") ||
-    s.includes("shizuoka") ||
-    s.includes("yamanashi") ||
-    s.includes("名古屋") ||
-    s.includes("愛知") ||
-    s.includes("岐阜") ||
-    s.includes("金沢") ||
-    s.includes("石川") ||
-    s.includes("富山") ||
-    s.includes("福井") ||
-    s.includes("長野") ||
-    s.includes("新潟") ||
-    s.includes("静岡") ||
-    s.includes("山梨")
+    /\b(nagoya|aichi|gifu|kanazawa|ishikawa|toyama|fukui|nagano|niigata|shizuoka|yamanashi)\b/.test(
+      s,
+    ) ||
+    /(名古屋|愛知|岐阜|金沢|石川|富山|福井|長野|新潟|静岡|山梨)/.test(s)
   ) {
     return "chubu";
   }
   if (
-    s.includes("fukuoka") ||
-    s.includes("hakata") ||
-    s.includes("kumamoto") ||
-    s.includes("nagasaki") ||
-    s.includes("oita") ||
-    s.includes("beppu") ||
-    s.includes("kagoshima") ||
-    s.includes("miyazaki") ||
-    s.includes("saga") ||
-    s.includes("kyushu") ||
-    s.includes("福岡") ||
-    s.includes("博多") ||
-    s.includes("熊本") ||
-    s.includes("長崎") ||
-    s.includes("大分") ||
-    s.includes("別府") ||
-    s.includes("鹿児島") ||
-    s.includes("宮崎") ||
-    s.includes("佐賀") ||
-    s.includes("九州")
+    /\b(fukuoka|hakata|kumamoto|nagasaki|oita|beppu|kagoshima|miyazaki|saga|kyushu)\b/.test(
+      s,
+    ) ||
+    /(福岡|博多|熊本|長崎|大分|別府|鹿児島|宮崎|佐賀|九州)/.test(s)
   ) {
     return "kyushu";
   }
   if (
-    s.includes("sapporo") ||
-    s.includes("otaru") ||
-    s.includes("hakodate") ||
-    s.includes("asahikawa") ||
-    s.includes("hokkaido") ||
-    s.includes("札幌") ||
-    s.includes("小樽") ||
-    s.includes("函館") ||
-    s.includes("旭川") ||
-    s.includes("北海道")
+    /\b(sapporo|otaru|hakodate|asahikawa|hokkaido)\b/.test(s) ||
+    /(札幌|小樽|函館|旭川|北海道)/.test(s)
   ) {
     return "hokkaido";
   }
   if (
-    s.includes("hiroshima") ||
-    s.includes("okayama") ||
-    s.includes("yamaguchi") ||
-    s.includes("shimane") ||
-    s.includes("tottori") ||
-    s.includes("広島") ||
-    s.includes("岡山") ||
-    s.includes("山口") ||
-    s.includes("島根") ||
-    s.includes("鳥取")
+    /\b(hiroshima|okayama|yamaguchi|shimane|tottori)\b/.test(s) ||
+    /(広島|岡山|山口|島根|鳥取)/.test(s)
   ) {
     return "chugoku";
   }
