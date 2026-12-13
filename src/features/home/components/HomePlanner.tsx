@@ -778,11 +778,11 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
       <div className="hidden lg:flex flex-col items-center w-full max-w-6xl mx-auto">
         {/* Row 1: Filter Bar (5 Equal Segments) */}
         <div
-          className={`w-full bg-white dark:bg-[hsl(var(--surface-card))] p-2 flex items-center gap-1 ${refineMode ? "flex-wrap h-auto" : "h-20 rounded-xl border border-slate-200 shadow-md dark:border-[hsl(var(--border-subtle))]"}`}
+          className={`w-full bg-white dark:bg-[hsl(var(--surface-card))] p-2 flex items-center gap-1 ${refineMode ? "flex-wrap items-start h-auto" : "h-20 rounded-xl border border-slate-200 shadow-md dark:border-[hsl(var(--border-subtle))]"}`}
         >
           {/* Segment 1: Vibe (20%) */}
           <div
-            className={`${refineMode ? "w-[calc(50%-0.5rem)]" : "w-1/5"} min-w-0 h-full px-3 py-1.5 rounded-xl hover:bg-slate-50 dark:hover:bg-[hsl(var(--surface-raised))] transition-colors flex flex-col justify-center relative cursor-pointer`}
+            className={`${refineMode ? "w-[calc(50%-0.5rem)]" : "w-1/5"} min-w-0 h-full px-3 py-1.5 rounded-xl hover:bg-slate-50 dark:hover:bg-[hsl(var(--surface-raised))] transition-colors flex flex-col ${refineMode ? "justify-start" : "justify-center"} relative cursor-pointer`}
           >
             <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-300 mb-0.5">
               {t("home.vibe")}
@@ -794,7 +794,7 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
               }}
             >
               <SelectTrigger
-                className="w-full border-none p-0 h-auto bg-transparent shadow-none focus:ring-0 font-bold text-xs sm:text-sm text-slate-900 dark:text-white flex items-center justify-between"
+                className={`w-full border-none p-0 h-auto bg-transparent shadow-none focus:ring-0 font-bold text-xs sm:text-sm text-slate-900 dark:text-white flex items-center justify-between ${refineMode ? "min-h-11" : ""}`}
                 aria-label={t("home.vibe")}
               >
                 <div className="flex items-center gap-2 truncate">
@@ -832,7 +832,7 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
 
           {/* Segment 2: Duration */}
           <div
-            className={`${refineMode ? "hidden" : "w-1/5"} min-w-0 h-full px-3 py-1.5 rounded-xl hover:bg-slate-50 dark:hover:bg-[hsl(var(--surface-raised))] transition-colors flex flex-col justify-center`}
+            className={`${refineMode ? "hidden" : "w-1/5"} min-w-0 h-full px-3 py-1.5 rounded-xl hover:bg-slate-50 dark:hover:bg-[hsl(var(--surface-raised))] transition-colors flex flex-col ${refineMode ? "justify-start" : "justify-center"}`}
           >
             <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-300 mb-0.5">
               {t("home.duration")}
@@ -844,7 +844,7 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
               }}
             >
               <SelectTrigger
-                className="w-full border-none p-0 h-auto bg-transparent shadow-none focus:ring-0 font-bold text-xs sm:text-sm text-slate-900 dark:text-white flex items-center justify-between"
+                className={`w-full border-none p-0 h-auto bg-transparent shadow-none focus:ring-0 font-bold text-xs sm:text-sm text-slate-900 dark:text-white flex items-center justify-between ${refineMode ? "min-h-11" : ""}`}
                 aria-label={t("home.duration")}
               >
                 <div className="flex items-center gap-2 truncate">
@@ -879,12 +879,14 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
 
           {/* Segment 3: Party (20%) */}
           <div
-            className={`${refineMode ? "w-[calc(50%-0.5rem)]" : "w-1/5"} min-w-0 h-full px-3 py-1.5 rounded-xl hover:bg-slate-50 dark:hover:bg-[hsl(var(--surface-raised))] transition-colors flex flex-col justify-center`}
+            className={`${refineMode ? "w-[calc(50%-0.5rem)]" : "w-1/5"} min-w-0 h-full px-3 py-1.5 rounded-xl hover:bg-slate-50 dark:hover:bg-[hsl(var(--surface-raised))] transition-colors flex flex-col ${refineMode ? "justify-start" : "justify-center"}`}
           >
             <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-300 mb-0.5">
               {t("home.party")}
             </span>
-            <div className="flex items-center justify-between gap-1 text-xs font-bold text-slate-900 dark:text-white">
+            <div
+              className={`flex items-center justify-between gap-1 text-xs font-bold text-slate-900 dark:text-white ${refineMode ? "min-h-11" : ""}`}
+            >
               <div className="flex items-center gap-1.5 truncate">
                 <Users className="w-4 h-4 text-emerald-500 shrink-0" />
                 <span data-testid="home-party-size">{partySize}</span>
@@ -918,14 +920,14 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
 
           {/* Segment 4: Budget (20%) */}
           <div
-            className={`${refineMode ? "w-[calc(50%-0.5rem)]" : "w-1/5"} min-w-0 h-full px-3 py-1.5 rounded-xl hover:bg-slate-50 dark:hover:bg-[hsl(var(--surface-raised))] transition-colors flex flex-col justify-center relative cursor-pointer`}
+            className={`${refineMode ? "w-[calc(50%-0.5rem)]" : "w-1/5"} min-w-0 h-full px-3 py-1.5 rounded-xl hover:bg-slate-50 dark:hover:bg-[hsl(var(--surface-raised))] transition-colors flex flex-col ${refineMode ? "justify-start" : "justify-center"} relative cursor-pointer`}
           >
             <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-300 mb-0.5">
               {t("home.budget")}
             </span>
             <Select value={budgetSelectValue} onValueChange={selectBudget}>
               <SelectTrigger
-                className="w-full border-none p-0 h-auto bg-transparent shadow-none focus:ring-0 font-bold text-xs sm:text-sm text-slate-900 dark:text-white flex items-center justify-between"
+                className={`w-full border-none p-0 h-auto bg-transparent shadow-none focus:ring-0 font-bold text-xs sm:text-sm text-slate-900 dark:text-white flex items-center justify-between ${refineMode ? "min-h-11" : ""}`}
                 aria-label={t("home.budget")}
               >
                 <div className="flex items-center gap-2 truncate">
@@ -981,7 +983,7 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
               aria-haspopup="true"
               aria-expanded={transportMenuOpen}
               onClick={() => setTransportMenuOpen((open) => !open)}
-              className="flex h-auto w-full items-center justify-between rounded-lg text-left text-xs font-bold text-slate-900 outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 dark:text-white sm:text-sm"
+              className={`flex h-auto w-full items-center justify-between rounded-lg text-left text-xs font-bold text-slate-900 outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 dark:text-white sm:text-sm ${refineMode ? "min-h-11" : ""}`}
             >
               <span className="flex min-w-0 items-center gap-2">
                 <TransportIcon className="h-4 w-4 shrink-0 text-emerald-500" />
