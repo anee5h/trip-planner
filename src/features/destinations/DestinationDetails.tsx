@@ -1987,7 +1987,15 @@ export default function DestinationDetails() {
               ))}
           </div>
 
-          <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center">
+          <div
+            // Escape closes More from the button or from inside the group.
+            onKeyDown={(event) => {
+              if (event.key !== "Escape" || !secondaryActionsOpen) return;
+              setSecondaryActionsOpen(false);
+              secondaryActionsTriggerRef.current?.focus();
+            }}
+            className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center"
+          >
             <DecisionCriticalRestrictionNotice
               destination={destination}
               locale={locale}
@@ -2020,11 +2028,6 @@ export default function DestinationDetails() {
             <div
               id="detail-secondary-actions"
               data-open={secondaryActionsOpen}
-              onKeyDown={(event) => {
-                if (event.key !== "Escape" || !secondaryActionsOpen) return;
-                setSecondaryActionsOpen(false);
-                secondaryActionsTriggerRef.current?.focus();
-              }}
               className={`${secondaryActionsOpen ? "grid" : "hidden"} w-full grid-cols-3 gap-2 sm:flex sm:w-auto sm:items-center sm:gap-2`}
             >
               <BucketListButton

@@ -246,7 +246,17 @@ describe("DestinationDetails section structure (KAI-439a characterisation)", () 
     expect(group?.className).toContain("grid");
     expect(group?.querySelectorAll("button").length).toBeGreaterThanOrEqual(3);
 
+    // Escape works with focus still on the More button, and from inside the group.
     more?.focus();
+    act(() => {
+      more?.dispatchEvent(
+        new KeyboardEvent("keydown", { key: "Escape", bubbles: true }),
+      );
+    });
+    expect(more?.getAttribute("aria-expanded")).toBe("false");
+    expect(document.activeElement).toBe(more);
+
+    act(() => more?.click());
     act(() => {
       group
         ?.querySelector("button")
