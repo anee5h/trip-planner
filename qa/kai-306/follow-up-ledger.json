@@ -8925,6 +8925,267 @@
           "auditReconciliations": []
         }
       ]
+    },
+    {
+      "id": "kai-489-visitor-introductions",
+      "sequence": 13,
+      "date": "2026-12-13",
+      "title": "KAI-489 — Ginza and Ghibli Museum introductions",
+      "baseCommit": "3cda24337a8a9a959a018f03f7c9b36b6c0adf97",
+      "pr": {
+        "label": "KAI-489",
+        "status": "Prepared for review",
+        "url": null
+      },
+      "reason": "Replace generic introductions with bilingual visitor information. Follow up on similar scenic destination text for Disneyland, DisneySea and Ikebukuro.",
+      "sources": [
+        {
+          "url": "https://www.ghibli-museum.jp/en/tickets/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.ghibli-museum.jp/en/films/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://www.gotokyo.org/en/spot/43/index.html",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "validation": {
+        "automated": [
+          "npm run sync-destination-details",
+          "npm run audit:kai-306"
+        ],
+        "manual": [
+          "Checked official visitor information for both introductions."
+        ]
+      },
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "792c004420f0f4514a1535a0046323e897cf8819f6e3b2af1fc21433c7066da3",
+      "afterCanonicalSha256": "7f1ab0fa759e323c3b0e8b3551e09a936ca1b9062fb8a8e8969e9243770b1e40",
+      "records": [
+        {
+          "id": "ginza-urban",
+          "changes": [
+            {
+              "path": ["description"],
+              "beforePresent": true,
+              "before": "Ginza is a district of Chūō, Tokyo, located south of Yaesu and Kyōbashi, west of Tsukiji, east of Yūrakuchō and Uchisaiwaichō, and north of Shinbashi. It is a popular upscale shopping area of Tokyo, with numerous internationally renowned department stores, boutiques, restaurants and coffeehouses located in the vicinity.",
+              "afterPresent": true,
+              "after": "Walk Ginza’s main street from the stationery floors of Itoya to department store food halls. On weekends and public holidays, the street opens to pedestrians for part of the day."
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.ginza.jp/",
+                  "title": "Ginza official website",
+                  "accessedAt": "2026-08-02"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.ginza.jp/",
+                  "title": "Ginza official website",
+                  "accessedAt": "2026-08-02"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.gotokyo.org/en/spot/43/index.html",
+                  "title": "GO TOKYO — Ginza Dori",
+                  "accessedAt": "2026-12-13"
+                }
+              ],
+              "beforeParentKeys": [
+                "lifecycle",
+                "sources",
+                "freshness",
+                "checkedAt",
+                "reviewedAt",
+                "reviewedBy",
+                "changeSummary",
+                "fieldSources"
+              ],
+              "afterParentKeys": [
+                "lifecycle",
+                "sources",
+                "freshness",
+                "checkedAt",
+                "reviewedAt",
+                "reviewedBy",
+                "changeSummary",
+                "fieldSources",
+                "changes"
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "description"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.gotokyo.org/en/spot/43/index.html",
+                  "title": "GO TOKYO — Ginza Dori",
+                  "accessedAt": "2026-12-13"
+                }
+              ],
+              "beforeParentKeys": [],
+              "afterParentKeys": ["description"]
+            },
+            {
+              "path": ["editorial", "changes"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "changedAt": "2026-12-13",
+                  "changedBy": "Codex",
+                  "method": "assisted",
+                  "summary": "KAI-489: checked English and Japanese introductions against official visitor information."
+                }
+              ]
+            },
+            {
+              "path": ["content", "en", "description"],
+              "beforePresent": true,
+              "before": "Ginza is a district of Chūō, Tokyo, located south of Yaesu and Kyōbashi, west of Tsukiji, east of Yūrakuchō and Uchisaiwaichō, and north of Shinbashi. It is a popular upscale shopping area of Tokyo, with numerous internationally renowned department stores, boutiques, restaurants and coffeehouses located in the vicinity.",
+              "afterPresent": true,
+              "after": "Walk Ginza’s main street from the stationery floors of Itoya to department store food halls. On weekends and public holidays, the street opens to pedestrians for part of the day."
+            },
+            {
+              "path": ["content", "ja", "description"],
+              "beforePresent": true,
+              "before": "Ginzaは東京都を代表するショッピングと散策のスポットです。多種多様なショップやグルメが集まり、地元の活気と魅力溢れる時間を楽しめます。",
+              "afterPresent": true,
+              "after": "銀座通りで伊東屋の文具を見て、百貨店のデパ地下で食べ歩きのお供を探してみませんか。土日祝日には、時間を限って歩行者天国になります。"
+            }
+          ]
+        },
+        {
+          "id": "ghibli-museum",
+          "changes": [
+            {
+              "path": ["description"],
+              "beforePresent": true,
+              "before": "Ghibli Museum is a scenic destination in the Tokyo region of Japan, offering rich history and cultural attractions.",
+              "afterPresent": true,
+              "after": "Watch a Studio Ghibli short film in the museum’s 80-seat Saturn Theater. Reserve your visit in advance. The museum does not sell tickets at the door."
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.ghibli-museum.jp/",
+                  "title": "Ghibli Museum official website",
+                  "accessedAt": "2026-08-02"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.ghibli-museum.jp/",
+                  "title": "Ghibli Museum official website",
+                  "accessedAt": "2026-08-02"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.ghibli-museum.jp/en/films/",
+                  "title": "Ghibli Museum — Films",
+                  "accessedAt": "2026-12-13"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.ghibli-museum.jp/en/tickets/",
+                  "title": "Ghibli Museum — Tickets",
+                  "accessedAt": "2026-12-13"
+                }
+              ],
+              "beforeParentKeys": [
+                "lifecycle",
+                "sources",
+                "freshness",
+                "checkedAt",
+                "reviewedAt",
+                "reviewedBy",
+                "changeSummary",
+                "fieldSources"
+              ],
+              "afterParentKeys": [
+                "lifecycle",
+                "sources",
+                "freshness",
+                "checkedAt",
+                "reviewedAt",
+                "reviewedBy",
+                "changeSummary",
+                "fieldSources",
+                "changes"
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "description"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.ghibli-museum.jp/en/films/",
+                  "title": "Ghibli Museum — Films",
+                  "accessedAt": "2026-12-13"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.ghibli-museum.jp/en/tickets/",
+                  "title": "Ghibli Museum — Tickets",
+                  "accessedAt": "2026-12-13"
+                }
+              ],
+              "beforeParentKeys": ["season", "bestMonths"],
+              "afterParentKeys": ["season", "bestMonths", "description"]
+            },
+            {
+              "path": ["editorial", "changes"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "changedAt": "2026-12-13",
+                  "changedBy": "Codex",
+                  "method": "assisted",
+                  "summary": "KAI-489: checked English and Japanese introductions against official visitor information."
+                }
+              ]
+            },
+            {
+              "path": ["content", "en", "description"],
+              "beforePresent": true,
+              "before": "Ghibli Museum is a scenic destination in the Tokyo region of Japan, offering rich history and cultural attractions.",
+              "afterPresent": true,
+              "after": "Watch a Studio Ghibli short film in the museum’s 80-seat Saturn Theater. Reserve your visit in advance. The museum does not sell tickets at the door."
+            },
+            {
+              "path": ["content", "ja", "description"],
+              "beforePresent": true,
+              "before": "Ghibli美術館は東京都にあるアートと文化の発信地です。充実した展示空間とユニークなコレクションを通じて新たな発見とインスピレーションを提供します。",
+              "afterPresent": true,
+              "after": "三鷹の森ジブリ美術館では、約80席の映像展示室「土星座」でスタジオジブリの短編アニメーションを楽しめます。入場は事前予約制で、窓口でのチケット販売はありません。"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

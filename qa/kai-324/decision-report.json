@@ -4,7 +4,7 @@
   "catalogueBaseSha": "c25fb10ad594b539799d23e1edc7cd60f3051393",
   "catalogueBaseVerified": false,
   "sourceArtifactBaseSha": "a94556fcf2718a05a90c69df878c7c2b44779492",
-  "catalogueSha256": "792c004420f0f4514a1535a0046323e897cf8819f6e3b2af1fc21433c7066da3",
+  "catalogueSha256": "7f1ab0fa759e323c3b0e8b3551e09a936ca1b9062fb8a8e8969e9243770b1e40",
   "readOnly": true,
   "inputArtifacts": [
     "qa/kai-323/baseline.json",
