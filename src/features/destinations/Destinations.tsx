@@ -1677,7 +1677,7 @@ export default function Destinations() {
           )}
         </div>
       </div>
-      {filteredAndSortedDestinations.length > 0 && (
+      {filteredAndSortedDestinations.length > 0 && effectiveView !== "map" && (
         <p
           data-testid="explore-estimate-legend"
           className="-mt-3 mb-5 text-xs text-slate-500 dark:text-slate-300"

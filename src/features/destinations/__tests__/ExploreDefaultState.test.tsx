@@ -270,6 +270,21 @@ describe("Fresh Explore — no origin, no URL params", () => {
     ).toHaveLength(1);
   });
 
+  it("hides the legend in phone map view, where no prices are listed", async () => {
+    const container = await renderDestinations("/destinations");
+    const pill = container.querySelector<HTMLButtonElement>(
+      '[data-testid="explore-map-pill"]',
+    )!;
+    await act(async () => pill.click());
+    expect(
+      container.querySelector('[data-testid="explore-estimate-legend"]'),
+    ).toBeNull();
+    await act(async () => pill.click());
+    expect(
+      container.querySelector('[data-testid="explore-estimate-legend"]'),
+    ).not.toBeNull();
+  });
+
   it("marks the legend with the same prefix the prices print, per language", async () => {
     const en = await renderDestinations("/destinations");
     expect(
