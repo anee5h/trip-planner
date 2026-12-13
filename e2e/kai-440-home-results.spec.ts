@@ -16,3 +16,21 @@ test("Home results use the saved origin and show a lead card", async ({
   await expect(cards.first().locator("h3")).toBeVisible();
   await expect(cards.first().locator("img")).toBeVisible();
 });
+
+test("Find trips lands below the sticky header with reduced motion", async ({
+  page,
+}) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Find trips", exact: true }).click();
+  const results = page.locator("#recommendations");
+  await expect(results).toBeFocused();
+  const heading = results.getByRole("heading", { level: 2 });
+  await expect(heading).toBeInViewport();
+  const headerBottom = await page
+    .getByRole("banner")
+    .evaluate((el) => el.getBoundingClientRect().bottom);
+  expect(
+    await heading.evaluate((el) => el.getBoundingClientRect().top),
+  ).toBeGreaterThanOrEqual(headerBottom);
+});

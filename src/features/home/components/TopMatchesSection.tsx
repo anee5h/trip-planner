@@ -96,7 +96,7 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
     <section
       id="recommendations"
       tabIndex={-1}
-      className={`bg-slate-50 ${HOME_RAIL_SECTION_SPACING} dark:bg-slate-950`}
+      className={`scroll-mt-14 bg-slate-50 md:scroll-mt-18 ${HOME_RAIL_SECTION_SPACING} dark:bg-slate-950`}
     >
       <div className="container mx-auto px-4 max-w-6xl">
         {/* Section Header */}
