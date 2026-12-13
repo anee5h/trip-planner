@@ -301,6 +301,44 @@ describe("DestinationCard responsive content", () => {
     expect(host.textContent).not.toContain("Rough estimate:");
   });
 
+  describe("estimate marker when the page explains estimates once", () => {
+    const render = (completeness: "complete" | "partial") => {
+      const base = calculateTripEstimate({
+        dest: destination,
+        mode: "train",
+        homeCoords: state.homeStationCoords,
+        partySize: 2,
+        duration: "fullDay",
+      });
+      const resolvedBudgetEstimate = {
+        mode: "train",
+        validModes: ["train"],
+        estimate: { ...base, estimateQuality: "estimated", completeness },
+      } as ExploreBudgetEstimate;
+      act(() =>
+        root.render(
+          <MemoryRouter>
+            <DestinationCard
+              destination={destination}
+              resolvedBudgetEstimate={resolvedBudgetEstimate}
+              estimateExplainedOnPage
+            />
+          </MemoryRouter>,
+        ),
+      );
+      return host.querySelectorAll('[data-evidence-state="estimated"]').length;
+    };
+
+    it("drops it when the price carries ~", () => {
+      expect(render("complete")).toBe(0);
+      expect(host.textContent).toContain("~");
+    });
+
+    it("keeps it on a partial subtotal, which prints no ~", () => {
+      expect(render("partial")).toBeGreaterThan(0);
+    });
+  });
+
   it("renders Explore's shared estimate with a compact approximate prefix", () => {
     const resolvedBudgetEstimate = {
       mode: "train",
