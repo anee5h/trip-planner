@@ -1,0 +1,78 @@
+import { describe, expect, it, vi } from "vitest";
+import type { Destination } from "@/shared/types/destination";
+import {
+  splitSavedByVisited,
+  surfaceSavedPlacesForTrip,
+} from "../bucketListFit";
+
+const resolved = vi.hoisted(
+  () => new Map<string, { afford: string; minutes: number | null }>(),
+);
+
+vi.mock("@/features/destinations/exploreBudget", () => ({
+  resolveExploreBudgetEstimate: (place: { id: string }) => {
+    const entry = resolved.get(place.id);
+    if (!entry) return null;
+    return {
+      estimate: { afford: entry.afford },
+      facts: {
+        travel: {
+          estimate:
+            entry.minutes === null
+              ? undefined
+              : { evidence: "estimated", timeRange: [10, entry.minutes] },
+        },
+      },
+    };
+  },
+}));
+vi.mock("@/shared/services/budget/tripEstimateEngine", () => ({
+  evaluateBudgetAffordability: (estimate: { afford: string }) =>
+    estimate.afford,
+}));
+
+const place = (id: string) => ({ id }) as Destination;
+const context = { budgetCap: 100000 } as never;
+
+describe("splitSavedByVisited", () => {
+  it("keeps saved order inside each group", () => {
+    const saved = [{ id: "a" }, { id: "b" }, { id: "c" }];
+    expect(splitSavedByVisited(saved, (id) => id === "b")).toEqual({
+      active: [{ id: "a" }, { id: "c" }],
+      visited: [{ id: "b" }],
+    });
+  });
+
+  it("returns empty groups for an empty list", () => {
+    expect(splitSavedByVisited([], () => true)).toEqual({
+      active: [],
+      visited: [],
+    });
+  });
+});
+
+describe("surfaceSavedPlacesForTrip", () => {
+  it("drops over-budget places and sorts nearest first, unknown travel last", () => {
+    resolved.clear();
+    resolved.set("far", { afford: "fits", minutes: 90 });
+    resolved.set("near", { afford: "partial", minutes: 30 });
+    resolved.set("unknownTravel", { afford: "fits", minutes: null });
+    resolved.set("pricey", { afford: "exceeds", minutes: 10 });
+    const ids = surfaceSavedPlacesForTrip(
+      ["far", "unknownTravel", "pricey", "near"].map(place),
+      context,
+    ).map((p) => p.id);
+    expect(ids).toEqual(["near", "far", "unknownTravel"]);
+  });
+
+  it("returns nothing when every place is over budget", () => {
+    resolved.clear();
+    resolved.set("a", { afford: "exceeds", minutes: 10 });
+    expect(surfaceSavedPlacesForTrip([place("a")], context)).toEqual([]);
+  });
+
+  it("keeps a place with no estimate at all rather than calling it a miss", () => {
+    resolved.clear();
+    expect(surfaceSavedPlacesForTrip([place("x")], context)).toHaveLength(1);
+  });
+});

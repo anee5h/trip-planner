@@ -12,6 +12,15 @@ import MyTrips from "../MyTrips";
 const state = vi.hoisted(() => ({
   favorites: ["saved-1"],
   trips: [],
+  visited: [] as string[],
+  misfits: ["saved-1"] as string[],
+  homeStationCoords: undefined as { lat: number; lng: number } | undefined,
+}));
+
+vi.mock("../bucketListFit", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("../bucketListFit")>()),
+  surfaceSavedPlacesForTrip: (places: Array<{ id: string }>) =>
+    places.filter((place) => !state.misfits.includes(place.id)),
 }));
 
 const cataloguePlaces = vi.hoisted(() => [
@@ -49,6 +58,8 @@ vi.mock("@/shared/hooks/useTripStore", () => ({
   useTripStore: () => ({
     favorites: state.favorites,
     trips: state.trips,
+    isVisited: (id: string) => state.visited.includes(id),
+    homeStationCoords: state.homeStationCoords,
     addTrip: vi.fn(),
     updateTrip: vi.fn(),
     deleteTrip: vi.fn(),
@@ -129,6 +140,9 @@ let host: HTMLDivElement;
 beforeEach(() => {
   state.favorites = ["saved-1"];
   state.trips = [];
+  state.visited = [];
+  state.misfits = ["saved-1"];
+  state.homeStationCoords = undefined;
   host = document.createElement("div");
   document.body.appendChild(host);
   root = createRoot(host);
@@ -213,5 +227,67 @@ describe("Bucket List destination-card density", () => {
         .querySelector('[data-testid="page-header"]')
         ?.getAttribute("data-compact"),
     ).toBe("true");
+  });
+
+  const rerender = () =>
+    act(() => {
+      root.render(
+        <MemoryRouter initialEntries={["/bucket-list"]}>
+          <MyTrips />
+        </MemoryRouter>,
+      );
+    });
+  const cardIds = () =>
+    [...host.querySelectorAll('[data-testid="destination-card"]')].map((card) =>
+      card.getAttribute("data-destination-id"),
+    );
+
+  it("moves visited places out of the active list and says why they stay", () => {
+    state.favorites = ["saved-1", "saved-2"];
+    state.visited = ["saved-1"];
+    rerender();
+
+    expect(host.querySelector("h1")?.textContent).toContain("(1)");
+    const visited = host.querySelector("#bucket-list-visited-title");
+    expect(visited?.textContent).toContain("(1)");
+    expect(host.textContent).toContain("ui.bucketListVisitedReason");
+    expect(cardIds()).toEqual(["saved-2", "saved-1"]);
+  });
+
+  it("explains an all-visited list instead of showing an empty grid", () => {
+    state.visited = ["saved-1"];
+    rerender();
+
+    expect(
+      host.querySelector('[data-testid="bucket-list-no-fit"]')?.textContent,
+    ).toBe("ui.bucketListAllVisited");
+    expect(cardIds()).toEqual(["saved-1"]);
+  });
+
+  it("hides the trip-fit filter without an origin and shows no-fit when nothing passes", () => {
+    state.favorites = ["saved-1", "saved-2"];
+    rerender();
+    expect(
+      host.querySelector('[data-testid="bucket-list-fit-toggle"]'),
+    ).toBeNull();
+
+    state.homeStationCoords = { lat: 35.68, lng: 139.76 };
+    state.favorites = ["saved-1"];
+    rerender();
+    state.favorites = ["saved-1", "saved-2"];
+    rerender();
+    act(() => {
+      host
+        .querySelector('[data-testid="bucket-list-fit-toggle"]')
+        ?.dispatchEvent(new MouseEvent("click", { bubbles: true }));
+    });
+    expect(cardIds()).toEqual(["saved-2"]);
+
+    state.misfits = ["saved-1", "saved-2"];
+    rerender();
+    expect(cardIds()).toEqual([]);
+    expect(
+      host.querySelector('[data-testid="bucket-list-no-fit"]')?.textContent,
+    ).toBe("ui.bucketListNoFit");
   });
 });

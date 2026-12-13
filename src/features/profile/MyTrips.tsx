@@ -15,6 +15,12 @@ import {
 } from "@/shared/services/auth/PendingPersistenceIntent";
 import { stripJaPrefix } from "@/shared/utils/localePath";
 import { useCatalogue } from "@/shared/hooks/useCatalogue";
+import { useOptionalTripContext } from "@/shared/context/TripContext";
+import { budgetCapYen } from "@/shared/services/budget/budgetConstraint";
+import {
+  splitSavedByVisited,
+  surfaceSavedPlacesForTrip,
+} from "./bucketListFit";
 import type { Destination } from "@/shared/types/destination";
 import DestinationCard from "@/features/destinations/components/DestinationCard";
 import TripCard from "@/features/trips/components/TripCard";
@@ -92,7 +98,11 @@ export default function MyTrips() {
     addStopToTrip,
     removeStopFromTrip,
     reorderTripStops,
+    isVisited,
+    homeStationCoords,
+    homeStationTransportZoneId,
   } = useTripStore();
+  const { tripContext, hasExplicitTripContext } = useOptionalTripContext();
 
   const [searchParams, setSearchParams] = useSearchParams();
   const paramTab = searchParams.get("tab");
@@ -116,6 +126,7 @@ export default function MyTrips() {
     { tripId: string; mode: "rename" | "dates" } | undefined
   >();
   const [savedSearch, setSavedSearch] = useState("");
+  const [fitsTrip, setFitsTrip] = useState(false);
 
   const requestNewTrip = (opener: HTMLButtonElement) => {
     if (!user) {
@@ -164,6 +175,16 @@ export default function MyTrips() {
   const favoriteDestinations = allDestinations.filter((d) =>
     favorites.includes(d.id),
   );
+  // The default Standard budget is not a choice the traveller made.
+  const budgetCap = hasExplicitTripContext
+    ? budgetCapYen(tripContext.budget)
+    : undefined;
+  const canFilterByTrip = Boolean(homeStationCoords) || budgetCap !== undefined;
+  // Cost and route facts need full records; load them only once asked.
+  const { places: fullPlaces } = useCatalogue({
+    need: "full",
+    enabled: fitsTrip && canFilterByTrip,
+  });
   const showSavedSearch = favoriteDestinations.length >= 8;
   const normalizedSavedSearch = showSavedSearch
     ? savedSearch.trim().toLocaleLowerCase()
@@ -176,6 +197,42 @@ export default function MyTrips() {
       ),
     );
   }, [favoriteDestinations, normalizedSavedSearch]);
+  const { active: activeSaved, visited: visitedSaved } = useMemo(
+    () => splitSavedByVisited(filteredFavoriteDestinations, isVisited),
+    [filteredFavoriteDestinations, isVisited],
+  );
+  const applyFit = fitsTrip && canFilterByTrip;
+  const shownActive = useMemo(() => {
+    if (!applyFit) return activeSaved;
+    const fullById = new Map(
+      (fullPlaces as Destination[]).map((p) => [p.id, p]),
+    );
+    return surfaceSavedPlacesForTrip(
+      activeSaved.map((place) => fullById.get(place.id) ?? place),
+      {
+        originCoords: homeStationCoords,
+        originZoneId: homeStationTransportZoneId,
+        carMode: tripContext.carMode,
+        publicModes: tripContext.publicModes,
+        partySize: tripContext.partySize,
+        childCount: tripContext.childCount,
+        duration: tripContext.duration,
+        visitDate: tripContext.travelDate ?? undefined,
+        budgetCap,
+      },
+    );
+  }, [
+    applyFit,
+    activeSaved,
+    fullPlaces,
+    homeStationCoords,
+    homeStationTransportZoneId,
+    tripContext,
+    budgetCap,
+  ]);
+  const activeCount = favoriteDestinations.filter(
+    (d) => !isVisited(d.id),
+  ).length;
 
   const selectedTrip = trips.find((t) => t.id === selectedTripId);
 
@@ -312,7 +369,7 @@ export default function MyTrips() {
       <PageHeader
         title={
           activeTab === "bucketlist"
-            ? `${t("ui.bucketList")} (${favoriteDestinations.length})`
+            ? `${t("ui.bucketList")} (${activeCount})`
             : `${t("ui.itineraries")} (${trips.length})`
         }
         subtitle={
@@ -468,15 +525,72 @@ export default function MyTrips() {
               {t("ui.bucketListSearchNoResults")}
             </div>
           ) : (
-            <div className="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6 lg:grid-cols-3 lg:gap-8">
-              {filteredFavoriteDestinations.map((dest) => (
-                <DestinationCard
-                  key={dest.id}
-                  destination={dest}
-                  variant="saved"
-                />
-              ))}
-            </div>
+            <>
+              {canFilterByTrip && activeSaved.length > 1 && (
+                <button
+                  type="button"
+                  aria-pressed={fitsTrip}
+                  onClick={() => setFitsTrip((value) => !value)}
+                  data-testid="bucket-list-fit-toggle"
+                  className={`inline-flex min-h-11 items-center rounded-full border px-4 text-sm font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 ${
+                    fitsTrip
+                      ? "border-emerald-700 bg-emerald-700 text-white"
+                      : "border-slate-200 bg-white text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+                  }`}
+                >
+                  {t("ui.bucketListFitsTrip")}
+                </button>
+              )}
+              {shownActive.length > 0 ? (
+                <div className="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6 lg:grid-cols-3 lg:gap-8">
+                  {shownActive.map((dest) => (
+                    <DestinationCard
+                      key={dest.id}
+                      destination={dest}
+                      variant="saved"
+                    />
+                  ))}
+                </div>
+              ) : applyFit || activeCount === 0 ? (
+                <div
+                  role="status"
+                  aria-live="polite"
+                  data-testid="bucket-list-no-fit"
+                  className="rounded-2xl border border-dashed border-slate-200 bg-slate-50 px-5 py-8 text-center text-sm text-slate-500 dark:border-slate-800 dark:bg-slate-900/50 dark:text-slate-300"
+                >
+                  {applyFit
+                    ? t("ui.bucketListNoFit")
+                    : t("ui.bucketListAllVisited")}
+                </div>
+              ) : null}
+              {visitedSaved.length > 0 && (
+                <section
+                  aria-labelledby="bucket-list-visited-title"
+                  className="space-y-3 pt-2"
+                >
+                  <div>
+                    <h2
+                      id="bucket-list-visited-title"
+                      className="text-lg font-extrabold text-slate-900 dark:text-white"
+                    >
+                      {t("ui.bucketListVisitedTitle")} ({visitedSaved.length})
+                    </h2>
+                    <p className="text-sm text-slate-500 dark:text-slate-300">
+                      {t("ui.bucketListVisitedReason")}
+                    </p>
+                  </div>
+                  <div className="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6 lg:grid-cols-3 lg:gap-8">
+                    {visitedSaved.map((dest) => (
+                      <DestinationCard
+                        key={dest.id}
+                        destination={dest}
+                        variant="saved"
+                      />
+                    ))}
+                  </div>
+                </section>
+              )}
+            </>
           )}
         </div>
       )}
