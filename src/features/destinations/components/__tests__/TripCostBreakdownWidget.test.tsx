@@ -528,12 +528,26 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     const before = total?.textContent;
     expect(before).toBeTruthy();
     const input = container.querySelector<HTMLInputElement>("details input")!;
-    input.value = "4500";
+    const set = Object.getOwnPropertyDescriptor(
+      HTMLInputElement.prototype,
+      "value",
+    )!.set!;
+    set.call(input, "4500");
     act(() => {
       input.dispatchEvent(new Event("input", { bubbles: true }));
     });
     expect(total?.textContent).toBe(before);
     expect(costs?.textContent).not.toContain("4,500");
+    expect(container.querySelector("details output")?.textContent).toMatch(
+      /withReserve/,
+    );
+    set.call(input, "-1");
+    act(() => {
+      input.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+    expect(container.querySelector("details output")?.textContent).toContain(
+      "invalidReserve",
+    );
   });
 
   it("DisneySea variable admission is disclosed at the collapsed and expanded boundary in EN/JA", () => {

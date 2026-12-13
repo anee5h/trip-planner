@@ -124,6 +124,9 @@ export function TripCostBreakdownWidget({
 }: TripCostBreakdownWidgetProps) {
   const { t } = useTranslation();
   const location = useLocation();
+  const [reserve, setReserve] = useState({ id: destination.id, value: "" });
+  const extra = reserve.id === destination.id ? reserve.value : "";
+  const yen = Number(extra);
   const [isExpanded, setIsExpanded] = useState(defaultExpanded);
   const [viewMode, setViewMode] = useState<"party" | "perPerson">("party");
   const shouldIncludeOriginTravel = includeOriginTravel ?? Boolean(homeCoords);
@@ -754,10 +757,7 @@ export function TripCostBreakdownWidget({
               </dd>
             </dl>
           )}
-        <details
-          key={JSON.stringify([destination.id, visitDate, partySize, duration])}
-          className="text-sm"
-        >
+        <details key={destination.id} className="text-sm">
           <summary className="cursor-pointer py-2 font-semibold">
             {t("planner.budgetEstimate.optionalSpending")}
           </summary>
@@ -769,12 +769,41 @@ export function TripCostBreakdownWidget({
             <input
               type="number"
               min="0"
+              max="999999999"
               step="1"
               inputMode="numeric"
+              value={extra}
+              onChange={(event) =>
+                setReserve({
+                  id: destination.id,
+                  value: event.currentTarget.value,
+                })
+              }
               autoComplete="off"
               className="w-36 rounded-lg border bg-transparent p-2 text-base"
             />
           </label>
+          <output className="block mt-2 font-semibold">
+            {extra &&
+              (Number.isSafeInteger(yen) && yen >= 0 && yen <= 999999999
+                ? totalRange &&
+                  hasKnownCost &&
+                  !partialHeadline &&
+                  !partialPlanLabel &&
+                  !enginePartialLabel &&
+                  !mandatoryAdmissionDisclosure &&
+                  badgeState !== "partial"
+                  ? t("planner.budgetEstimate.withReserve", {
+                      range: formatLocalizedJPYRange(
+                        [totalRange[0] + yen, totalRange[1] + yen],
+                        locale,
+                      ),
+                    })
+                  : t("planner.budgetEstimate.reserveOnly", {
+                      amount: yen.toLocaleString(locale),
+                    })
+                : t("planner.budgetEstimate.invalidReserve"))}
+          </output>
         </details>
         {isExpanded && (
           <div className="pt-4 border-t border-slate-100 dark:border-slate-800 space-y-6 animate-in fade-in duration-200">
