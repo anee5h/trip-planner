@@ -79,8 +79,10 @@ export default function CompareModal({
     // Both layouts stay mounted and CSS hides one; keep the hidden one out of
     // the Tab cycle so the trap wraps on what the traveller can reach.
     const getFocusable = () => {
-      const phone =
-        window.matchMedia?.("(max-width: 767.98px)").matches ?? false;
+      // Same cutoff as Tailwind's md (48rem), so it follows the text size too.
+      const phone = !(
+        window.matchMedia?.("(min-width: 48rem)").matches ?? true
+      );
       const hiddenLayout = `[data-compare-layout="${phone ? "desktop" : "phone"}"]`;
       return Array.from(
         dialog.querySelectorAll<HTMLElement>(

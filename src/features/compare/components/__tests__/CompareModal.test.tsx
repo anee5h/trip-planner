@@ -159,7 +159,7 @@ describe("CompareModal Component", () => {
 
   it("wraps Tab inside the visible phone layout, skipping the hidden desktop cards", async () => {
     vi.stubGlobal("matchMedia", (query: string) => ({
-      matches: query.includes("max-width"),
+      matches: !query.includes("min-width"),
       media: query,
       addEventListener: vi.fn(),
       removeEventListener: vi.fn(),
