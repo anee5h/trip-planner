@@ -253,14 +253,14 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
     expect(mockFetch).not.toHaveBeenCalled();
   });
 
-  it("skips sending and reports recordFailed when Supabase rejects the idempotency marker PUT", async () => {
+  it("passes Resend Idempotency-Key and surfaces recordFailedUserIds when marker PUT fails", async () => {
     const user = {
       id: "u-put-fail",
       email: "alice@example.com",
       email_confirmed_at: "2026-12-01T00:00:00Z",
       user_metadata: { emailNotifications: true },
     };
-    const resendCalls = [];
+    const resendHeaders = [];
     const mockFetch = vi.fn(async (url, init) => {
       const urlStr = String(url);
       if (urlStr.includes("/auth/v1/admin/users?")) {
@@ -273,7 +273,7 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
         return new Response(JSON.stringify(user), { status: 200 });
       }
       if (urlStr === "https://api.resend.com/emails") {
-        resendCalls.push(urlStr);
+        resendHeaders.push(init.headers);
         return new Response(JSON.stringify({ id: "msg-1" }), { status: 200 });
       }
       if (
@@ -299,11 +299,15 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
     expect(res.status).toBe(200);
     expect(await res.json()).toMatchObject({
       ok: true,
-      sent: 0,
+      sent: 1,
       failed: 0,
       recordFailed: 1,
+      recordFailedUserIds: ["u-put-fail"],
+      nextPage: 1,
     });
-    expect(resendCalls).toHaveLength(0);
+    expect(resendHeaders[0]["Idempotency-Key"]).toBe(
+      "holiday-picks:hatsumode:u-put-fail",
+    );
   });
 
   it("sends only to confirmed opted-in accounts, re-checks opt-out live, records idempotency, and never leaks emails", async () => {
