@@ -382,4 +382,14 @@ describe("Bucket List destination-card density", () => {
     await turnOnFit();
     expect(state.ferryTemporal).toBeUndefined();
   });
+
+  it("says everything is visited, not that nothing fits, when the filter is on and all places are visited", async () => {
+    await turnOnFit();
+    state.visited = ["saved-1", "saved-2"];
+    rerender();
+    await flush();
+    expect(
+      host.querySelector('[data-testid="bucket-list-no-fit"]')?.textContent,
+    ).toBe("ui.bucketListAllVisited");
+  });
 });

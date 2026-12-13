@@ -603,18 +603,20 @@ export default function MyTrips() {
                     />
                   ))}
                 </div>
-              ) : applyFit || activeCount === 0 ? (
+              ) : (
                 <div
                   role="status"
                   aria-live="polite"
                   data-testid="bucket-list-no-fit"
                   className="rounded-2xl border border-dashed border-slate-200 bg-slate-50 px-5 py-8 text-center text-sm text-slate-500 dark:border-slate-800 dark:bg-slate-900/50 dark:text-slate-300"
                 >
-                  {applyFit
-                    ? t("ui.bucketListNoFit")
-                    : t("ui.bucketListAllVisited")}
+                  {activeCount === 0
+                    ? t("ui.bucketListAllVisited")
+                    : activeSaved.length === 0
+                      ? t("ui.bucketListSearchNoResults")
+                      : t("ui.bucketListNoFit")}
                 </div>
-              ) : null}
+              )}
               {visitedSaved.length > 0 && (
                 <section
                   aria-labelledby="bucket-list-visited-title"
