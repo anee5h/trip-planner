@@ -319,9 +319,22 @@ export default function MyTrips() {
     };
   }, [selectedTrip]);
 
-  const closeCardEditor = () => {
+  const closeCardEditor = (savedTripId?: string) => {
     setCardEdit(undefined);
     setCardEditorOpener(null);
+    // Saving can move the card to another group, which remounts it and drops
+    // the dialog's return target; put keyboard focus back on its actions button.
+    if (savedTripId) {
+      setTimeout(
+        () =>
+          document
+            .querySelector<HTMLElement>(
+              `[data-trip-card-id="${CSS.escape(savedTripId)}"] [aria-haspopup="menu"]`,
+            )
+            ?.focus(),
+        0,
+      );
+    }
   };
 
   const closeNewTripEditor = () => {
@@ -698,7 +711,7 @@ export default function MyTrips() {
       {cardEditingTrip && cardEdit && (
         <ModalDialog
           titleId="trip-card-editor-title"
-          onClose={closeCardEditor}
+          onClose={() => closeCardEditor()}
           opener={cardEditorOpener}
           className="max-w-lg"
         >
@@ -721,7 +734,7 @@ export default function MyTrips() {
             <button
               type="button"
               aria-label={t("ui.close")}
-              onClick={closeCardEditor}
+              onClick={() => closeCardEditor()}
               className="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-full text-slate-500 hover:bg-slate-100 hover:text-slate-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 dark:hover:bg-slate-800 dark:hover:text-slate-200"
             >
               <X className="size-5" aria-hidden="true" />
@@ -735,9 +748,9 @@ export default function MyTrips() {
               allowBlankTitle={false}
               onSave={(title) => {
                 updateTrip(cardEditingTrip.id, { title });
-                closeCardEditor();
+                closeCardEditor(cardEditingTrip.id);
               }}
-              onCancel={closeCardEditor}
+              onCancel={() => closeCardEditor()}
             />
           ) : (
             <TripDatesEditor
@@ -745,9 +758,9 @@ export default function MyTrips() {
               initialEndDate={cardEditingTrip.endDate}
               onSave={(startDate, endDate) => {
                 updateTrip(cardEditingTrip.id, { startDate, endDate });
-                closeCardEditor();
+                closeCardEditor(cardEditingTrip.id);
               }}
-              onCancel={closeCardEditor}
+              onCancel={() => closeCardEditor()}
             />
           )}
         </ModalDialog>

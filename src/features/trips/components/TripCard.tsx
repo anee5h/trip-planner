@@ -73,7 +73,10 @@ export default function TripCard({
   }, [actionsOpen]);
 
   return (
-    <article className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition-all hover:shadow-md dark:border-slate-800 dark:bg-slate-900 sm:p-5">
+    <article
+      data-trip-card-id={trip.id}
+      className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition-all hover:shadow-md dark:border-slate-800 dark:bg-slate-900 sm:p-5"
+    >
       <div className="flex items-start justify-between gap-3">
         {previewImage && (
           <LazyImage

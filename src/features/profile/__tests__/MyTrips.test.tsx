@@ -82,10 +82,28 @@ vi.mock("@/features/destinations/components/DestinationCard", () => ({
 }));
 
 vi.mock("@/features/trips/components/TripCard", () => ({
-  default: ({ trip, onSelect }: { trip: Trip; onSelect: () => void }) => (
-    <button type="button" data-trip-card onClick={onSelect}>
-      {trip.title}
-    </button>
+  default: ({
+    trip,
+    onSelect,
+    onEditDates,
+  }: {
+    trip: Trip;
+    onSelect: () => void;
+    onEditDates: (id: string) => void;
+  }) => (
+    <article data-trip-card-id={trip.id}>
+      <button type="button" data-trip-card onClick={onSelect}>
+        {trip.title}
+      </button>
+      <button
+        type="button"
+        aria-haspopup="menu"
+        data-edit-dates
+        onClick={() => onEditDates(trip.id)}
+      >
+        more
+      </button>
+    </article>
   ),
 }));
 
@@ -94,7 +112,15 @@ vi.mock("@/features/trips/components/TripEditor", () => ({
 }));
 
 vi.mock("@/features/trips/components/TripDatesEditor", () => ({
-  default: () => null,
+  default: ({ onSave }: { onSave: (start: string, end: string) => void }) => (
+    <button
+      type="button"
+      data-save-dates
+      onClick={() => onSave("2099-02-01", "2099-02-02")}
+    >
+      save
+    </button>
+  ),
 }));
 
 vi.mock("@/features/trips/TripDetails", () => ({
@@ -235,5 +261,36 @@ describe("MyTrips lifecycle groups", () => {
     renderApp("/my-trips");
     expect(host.querySelectorAll("section[aria-labelledby]")).toHaveLength(0);
     expect(host.textContent).toContain("ui.noItineraries");
+  });
+});
+
+describe("MyTrips date editor focus", () => {
+  it("returns keyboard focus to the trip's actions button after saving dates", () => {
+    vi.useFakeTimers();
+    state.trips = [
+      {
+        id: "t-1",
+        userId: "guest",
+        title: "Undated",
+        status: "draft",
+        stops: [],
+        createdAt: "2026-01-01T00:00:00.000Z",
+        updatedAt: "2026-01-01T00:00:00.000Z",
+      },
+    ];
+    renderApp("/my-trips");
+    act(() =>
+      host.querySelector<HTMLButtonElement>("[data-edit-dates]")!.click(),
+    );
+    act(() =>
+      document.querySelector<HTMLButtonElement>("[data-save-dates]")!.click(),
+    );
+    act(() => {
+      vi.runAllTimers();
+    });
+    expect(document.activeElement).toBe(
+      host.querySelector('[data-trip-card-id="t-1"] [aria-haspopup="menu"]'),
+    );
+    vi.useRealTimers();
   });
 });
