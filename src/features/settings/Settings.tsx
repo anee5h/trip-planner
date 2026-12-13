@@ -370,7 +370,7 @@ export default function Settings() {
           : t("settings.themeSystem")
     } · ${locale === "ja" ? t("settings.languageJa") : t("settings.languageEn")}`,
     privacy: t("settings.summaryPrivacy"),
-    data: t("settings.summaryData"),
+    data: user ? t("settings.summaryData") : t("settings.summaryDataGuest"),
   };
   const sectionListItems = sidebarSections.map((sec) => ({
     ...sec,
@@ -393,7 +393,9 @@ export default function Settings() {
       <PageHeader
         title={t("ui.settingsTitle")}
         subtitle={t("ui.settingsSubtitle")}
-        description={t("ui.settingsDescription")}
+        description={
+          user ? t("ui.settingsDescription") : t("ui.settingsDescriptionGuest")
+        }
       />
 
       <div className="flex flex-col lg:grid lg:grid-cols-12 gap-6 lg:gap-8 items-start">

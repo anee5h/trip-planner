@@ -1,7 +1,9 @@
 import { useTranslation } from "react-i18next";
+import { Link, useInRouterContext } from "react-router-dom";
 
 export default function Privacy() {
   const { t } = useTranslation();
+  const inRouter = useInRouterContext();
 
   return (
     <div className="container mx-auto max-w-3xl px-4 py-12">
@@ -45,6 +47,23 @@ export default function Privacy() {
           .
         </p>
         <p className="mb-4">{t("privacyPolicy.withdrawInformation")}</p>
+        <p className="mb-4">
+          {inRouter ? (
+            <Link
+              className="underline underline-offset-2"
+              to="/settings?section=privacy"
+            >
+              {t("cookiePolicy.settingsLink")}
+            </Link>
+          ) : (
+            <a
+              className="underline underline-offset-2"
+              href="/settings?section=privacy"
+            >
+              {t("cookiePolicy.settingsLink")}
+            </a>
+          )}
+        </p>
 
         <h2 className="mb-4 mt-8 text-xl font-semibold">
           {t("privacyPolicy.performanceTitle")}
