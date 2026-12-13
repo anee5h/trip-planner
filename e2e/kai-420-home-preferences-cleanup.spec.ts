@@ -217,3 +217,14 @@ test("returns focus to the trip summary after Escape", async ({ page }) => {
     page.getByTestId("home-party-size").filter({ visible: true }),
   ).toHaveText("2");
 });
+
+test("Surprise me applies the selected party size", async ({ page }) => {
+  await page.goto("/");
+  const summary = page.getByTestId("home-filter-summary");
+  await summary.click();
+  const dialog = page.getByRole("dialog", { name: /Filters ·/ });
+  await dialog.getByRole("button", { name: "Increase party size" }).click();
+  await dialog.getByRole("button", { name: "Surprise me" }).click();
+  await expect(dialog).toHaveCount(0);
+  await expect(summary).toContainText("3 people");
+});

@@ -645,8 +645,9 @@ function HomeSurface() {
                       finishRefine();
                     }}
                     onSurpriseMe={() => {
+                      applyPlannerState();
                       requestAction("surprise");
-                      closeRefine();
+                      finishRefine();
                     }}
                   />
                 </div>
