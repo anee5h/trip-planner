@@ -6,7 +6,10 @@ import { createRoot, type Root } from "react-dom/client";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, it, expect, vi } from "vitest";
 import Destinations from "../Destinations";
-import { TripContextProvider } from "@/shared/context/TripContext";
+import {
+  TripContextProvider,
+  useTripContext,
+} from "@/shared/context/TripContext";
 import * as travelConditions from "@/shared/services/recommendation/TravelConditions";
 import * as exploreBudget from "../exploreBudget";
 import * as exploreSorting from "../exploreSorting";
@@ -218,6 +221,34 @@ describe("Destinations date filter", () => {
     expect(container.textContent).toContain(
       "Origin forecast for Jun 15–Jun 16",
     );
+  }, 20000);
+
+  it("clears the shared trip date when removing the Explore date chip", () => {
+    function Probe() {
+      return (
+        <output>{useTripContext().tripContext.travelDate ?? "undated"}</output>
+      );
+    }
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    act(() => {
+      root!.render(
+        <MemoryRouter initialEntries={["/destinations?date=2030-06-15"]}>
+          <TripContextProvider>
+            <Destinations />
+            <Probe />
+          </TripContextProvider>
+        </MemoryRouter>,
+      );
+    });
+    expect(host.querySelector("output")?.textContent).toBe("2030-06-15");
+    const chip = host.querySelector<HTMLButtonElement>(
+      'button[title^="Remove Jun 15"]',
+    );
+    expect(chip).toBeTruthy();
+    act(() => chip!.click());
+    expect(host.querySelector("output")?.textContent).toBe("undated");
   }, 20000);
 
   it("ignores past URL dates", () => {
