@@ -499,6 +499,7 @@ export default function DestinationDetails() {
 
   const {
     isVisited,
+    isFavorite,
     getVisitCount,
     homeStation,
     homeStationCoords,
@@ -1990,6 +1991,13 @@ export default function DestinationDetails() {
           <div
             // Escape closes More from the button or from inside the group.
             onKeyDown={(event) => {
+              // A dialog opened from these buttons portals out of this node but
+              // still bubbles here through React; it keeps its own Escape.
+              if (
+                event.defaultPrevented ||
+                !event.currentTarget.contains(event.target as Node)
+              )
+                return;
               if (event.key !== "Escape" || !secondaryActionsOpen) return;
               setSecondaryActionsOpen(false);
               secondaryActionsTriggerRef.current?.focus();
@@ -2017,9 +2025,19 @@ export default function DestinationDetails() {
                 aria-label={t("ui.moreActions")}
                 title={t("ui.moreActions")}
                 onClick={() => setSecondaryActionsOpen((open) => !open)}
-                className="inline-flex size-11 shrink-0 items-center justify-center rounded-xl border border-white/20 bg-white/15 text-slate-100 backdrop-blur-md transition-all hover:bg-white/25 active:scale-95 sm:hidden"
+                className="relative inline-flex size-11 shrink-0 items-center justify-center rounded-xl border border-white/20 bg-white/15 text-slate-100 backdrop-blur-md transition-all hover:bg-white/25 active:scale-95 sm:hidden"
               >
                 <Ellipsis className="size-5" aria-hidden="true" />
+                {/* Saved, visited and compared are hidden while More is closed. */}
+                {(isFavorite(destination.id) ||
+                  isVisited(destination.id) ||
+                  isComparing(destination.id)) && (
+                  <span
+                    data-testid="detail-more-state-dot"
+                    aria-hidden="true"
+                    className="absolute right-1.5 top-1.5 size-2.5 rounded-full bg-emerald-400 ring-2 ring-slate-900/60"
+                  />
+                )}
               </button>
             </div>
 

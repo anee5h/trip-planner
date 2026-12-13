@@ -141,6 +141,7 @@ const storeState = vi.hoisted(() => ({
     lng: number;
   } | null,
   homeStationTransportZoneId: undefined as string | undefined,
+  favorite: false,
 }));
 
 vi.mock("@/shared/hooks/useTripStore", () => ({
@@ -154,7 +155,7 @@ vi.mock("@/shared/hooks/useTripStore", () => ({
     isComparing: () => false,
     toggleCompare: vi.fn(),
     compareList: [],
-    isFavorite: () => false,
+    isFavorite: () => storeState.favorite,
     toggleFavorite: vi.fn(),
     canMutateProfile: true,
   }),
@@ -197,6 +198,7 @@ function outline(): string[] {
 
 describe("DestinationDetails section structure (KAI-439a characterisation)", () => {
   beforeEach(() => {
+    storeState.favorite = false;
     storeState.homeStationCoords = { lat: 35.6812, lng: 139.7671 };
     storeState.homeStationTransportZoneId = "mainland-honshu";
     weatherState.weekendForecast = null;
@@ -275,5 +277,47 @@ describe("DestinationDetails section structure (KAI-439a characterisation)", () 
     );
     expect(shownOnPhone.length).toBeGreaterThan(0);
     expect(shownOnPhone.length).toBeLessThanOrEqual(3);
+  });
+
+  it("leaves More open when Escape was already handled by a dialog above it", async () => {
+    render("/destinations/kamakura-city");
+    await act(async () => {
+      await flush(120);
+    });
+    const more = host.querySelector<HTMLButtonElement>(
+      'button[aria-controls="detail-secondary-actions"]',
+    )!;
+    act(() => more.click());
+    act(() => {
+      const event = new KeyboardEvent("keydown", {
+        key: "Escape",
+        bubbles: true,
+        cancelable: true,
+      });
+      event.preventDefault();
+      host
+        .querySelector("#detail-secondary-actions button")
+        ?.dispatchEvent(event);
+    });
+    expect(more.getAttribute("aria-expanded")).toBe("true");
+  });
+
+  it("shows a state dot on More when the place is saved", async () => {
+    render("/destinations/kamakura-city");
+    await act(async () => {
+      await flush(120);
+    });
+    expect(
+      host.querySelector('[data-testid="detail-more-state-dot"]'),
+    ).toBeNull();
+
+    storeState.favorite = true;
+    render("/destinations/kamakura-city");
+    await act(async () => {
+      await flush(120);
+    });
+    expect(
+      host.querySelector('[data-testid="detail-more-state-dot"]'),
+    ).not.toBeNull();
   });
 });
