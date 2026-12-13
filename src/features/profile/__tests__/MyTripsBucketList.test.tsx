@@ -392,4 +392,24 @@ describe("Bucket List destination-card density", () => {
       host.querySelector('[data-testid="bucket-list-no-fit"]')?.textContent,
     ).toBe("ui.bucketListAllVisited");
   });
+
+  it("shows visited search matches without a false no-results notice", () => {
+    state.favorites = cataloguePlaces.map((place) => place.id);
+    state.visited = ["saved-1"];
+    rerender();
+    const input = host.querySelector(
+      'input[aria-label="Search saved destinations"]',
+    ) as HTMLInputElement;
+    act(() => {
+      const setValue = Object.getOwnPropertyDescriptor(
+        HTMLInputElement.prototype,
+        "value",
+      )?.set;
+      setValue?.call(input, "himeji");
+      input.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+    expect(cardIds()).toEqual(["saved-1"]);
+    expect(host.textContent).not.toContain("ui.bucketListSearchNoResults");
+    expect(host.querySelector('[data-testid="bucket-list-no-fit"]')).toBeNull();
+  });
 });

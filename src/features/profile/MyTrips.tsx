@@ -603,7 +603,9 @@ export default function MyTrips() {
                     />
                   ))}
                 </div>
-              ) : (
+              ) : activeCount > 0 && activeSaved.length === 0 ? null : (
+                // A search that matched only visited places shows them below,
+                // so it needs no notice here.
                 <div
                   role="status"
                   aria-live="polite"
@@ -612,9 +614,7 @@ export default function MyTrips() {
                 >
                   {activeCount === 0
                     ? t("ui.bucketListAllVisited")
-                    : activeSaved.length === 0
-                      ? t("ui.bucketListSearchNoResults")
-                      : t("ui.bucketListNoFit")}
+                    : t("ui.bucketListNoFit")}
                 </div>
               )}
               {visitedSaved.length > 0 && (
