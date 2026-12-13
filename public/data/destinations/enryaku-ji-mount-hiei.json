@@ -151,16 +151,17 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "not_applicable",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "no_single_admission_product",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "bounded",
+      "min": 1000,
+      "max": 1000
     },
-    "scope": "open_area",
-    "basis": "The catalogue identity is the open worship grounds of Enryaku-ji Mount Hiei Monastery; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
-    "sourceUrls": ["https://www.hieizan.or.jp/en/"],
-    "checkedAt": "2026-08-28",
+    "scope": "general_entry",
+    "basis": "Official Enryaku-ji ticket page: adult common ticket for Todo, Saito and Yokawa ¥1,000 (junior/senior high ¥600, elementary ¥300). The National Treasure Hall is a separate ¥500 ticket and is not counted.",
+    "sourceUrls": ["https://www.hieizan.or.jp/tickets/"],
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

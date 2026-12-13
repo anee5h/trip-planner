@@ -266,16 +266,17 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "not_applicable",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "no_single_admission_product",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "bounded",
+      "min": 600,
+      "max": 600
     },
-    "scope": "open_area",
-    "basis": "The catalogue identity is the open worship grounds of Jakko-in Temple; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
+    "scope": "general_entry",
+    "basis": "Official Jakko-in table (haikan shino-kin): adult ¥600, high school ¥600, junior high ¥350, elementary ¥100.",
     "sourceUrls": ["https://www.jakkoin.jp/haikan/"],
-    "checkedAt": "2026-08-28",
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

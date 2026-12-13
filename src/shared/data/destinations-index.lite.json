@@ -9936,6 +9936,7 @@
     "id": "gifu-castle-gifu",
     "name": "Gifu Castle (Mt. Kinka)",
     "nameJa": "岐阜城（金華山）",
+    "recommendationEligible": false,
     "municipalityId": "Gifu:gifu",
     "prefecture": "Gifu",
     "region": "Chubu",
@@ -10029,7 +10030,7 @@
         "reason": "temporarily_closed"
       },
       "scope": "general_entry",
-      "basis": "Current Gifu City visitor page, updated 2026-07-22, explicitly says Gifu Castle keep and museum are closed for renovation from 2026-05-19 through late October 2027 (予定). The prefectural tourism page still displays the pre-closure adult ¥200 figure but also says the facility is currently closed; that historical figure is not restored as a current product. No current ordinary adult admission can be charged during the closure, and reopening pricing is not published.",
+      "basis": "Current Gifu City visitor page, updated 2026-07-22, explicitly says Gifu Castle keep and museum are closed for renovation from 2026-05-19 through late October 2027 (予定). The prefectural tourism page still displays the pre-closure adult ¥200 figure but also says the facility is currently closed; that historical figure is not restored as a current product. No current ordinary adult admission can be charged during the closure, and reopening pricing is not published. Hidden from recommendations (recommendationEligible: false) while closed.",
       "sourceUrls": [
         "https://www.city.gifu.lg.jp/kankoubunka/kankou/1013051/1005097/1005098.html",
         "https://www.city.gifu.lg.jp/kankoubunka/kankou/1013051/1005097/1031926.html",
@@ -20952,16 +20953,21 @@
       "shinkansen": 129
     },
     "admission": {
-      "state": "not_applicable",
+      "state": "variable_price",
       "provenance": "verified_source",
-      "reasonCode": "no_single_admission_product",
+      "reasonCode": "price_variable_by_date",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "bounded",
+        "min": 800,
+        "max": 1000
       },
-      "scope": "open_area",
-      "basis": "The catalogue identity is the open worship grounds of Kennin-ji; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
-      "sourceUrls": ["https://www.kenninji.jp/"],
-      "checkedAt": "2026-08-28",
+      "scope": "general_entry",
+      "basis": "Official Kennin-ji notice (2026-09-14): adult admission ¥800 now, rising to ¥1,000 on 2027-01-01; students ¥500. No senior or group discount.",
+      "sourceUrls": [
+        "https://www.kenninji.jp/news/?p=2352",
+        "https://www.kenninji.jp/qanda/"
+      ],
+      "checkedAt": "2026-12-13",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -30047,14 +30053,14 @@
     "admission": {
       "state": "not_applicable",
       "provenance": "verified_source",
-      "reasonCode": "no_single_admission_product",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "The catalogue identity represents Mount Fuji as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
-      "sourceUrls": ["https://www.fujisan-climb.jp/"],
-      "checkedAt": "2026-08-28",
+      "basis": "The mountain and 5th-station areas have no entry fee. Climbing the Yoshida Trail in the official season (Jul 1 to Sep 10) requires a ¥4,000 hiking fee per person per visit; this seasonal climbing fee is not counted as general admission.",
+      "sourceUrls": ["https://www.fujisan-climb.jp/en/yamanashi-notice/"],
+      "checkedAt": "2026-12-13",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -35628,19 +35634,17 @@
       "shinkansen": 169
     },
     "admission": {
-      "state": "not_applicable",
+      "state": "variable_price",
       "provenance": "verified_source",
-      "reasonCode": "no_single_admission_product",
+      "reasonCode": "seasonal_pricing",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "open_ended",
+        "from": 2500
       },
       "scope": "general_entry",
-      "basis": "The current official operator hours-and-fares page and its official fee PDF publish only ropeway-ride plus herb-garden composite products (ordinary adult round trip ¥2,500; night ¥2,000; seasonal Christmas pricing) and explicitly state that the one-way access ticket does not admit visitors to the garden. No standalone garden-only admission is published. Because the composite includes access transport and there is no one coherent admission-only product, required ropeway transport and its package price are not promoted as canonical admission.",
-      "sourceUrls": [
-        "https://www.kobeherb.com/infomation/hours_fare/",
-        "https://www.kobeherb.com/wordpress/wp-content/uploads/2026/07/bcb52248ee733baac71102f56c89c87e.pdf"
-      ],
-      "checkedAt": "2026-08-29",
+      "basis": "Official Kobe Nunobiki Herb Gardens fare page (revised 2026-04-01): adult round trip ¥2,500 including ropeway and garden entry; one way ¥1,900. Christmas-season fares (2026-11-07 to 2026-12-28) are higher and no 2026 amount was found, so no upper bound is stored. This is the combined ticket for nunobiki-ropeway too.",
+      "sourceUrls": ["https://www.kobeherb.com/infomation/hours_fare/"],
+      "checkedAt": "2026-12-13",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -35744,10 +35748,10 @@
       "cost": {
         "kind": "not_applicable"
       },
-      "scope": "open_area",
-      "basis": "The catalogue identity represents Nunobiki Ropeway as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-      "sourceUrls": ["https://www.kobeherb.com/view/ropeway/"],
-      "checkedAt": "2026-08-28",
+      "scope": "general_entry",
+      "basis": "The Nunobiki ropeway round trip (adult ¥2,500) includes herb garden entry and is priced once on nunobiki-herb-gardens to avoid counting it twice.",
+      "sourceUrls": ["https://www.kobeherb.com/infomation/hours_fare/"],
+      "checkedAt": "2026-12-13",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -40133,16 +40137,17 @@
       "shinkansen": 128
     },
     "admission": {
-      "state": "not_applicable",
+      "state": "verified_paid",
       "provenance": "verified_source",
-      "reasonCode": "no_single_admission_product",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "bounded",
+        "min": 600,
+        "max": 600
       },
-      "scope": "open_area",
-      "basis": "The catalogue identity is the open worship grounds of Ryoan-ji; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
-      "sourceUrls": ["https://www.city.kyoto.lg.jp/"],
-      "checkedAt": "2026-08-28",
+      "scope": "general_entry",
+      "basis": "Official Ryoan-ji admission table: adult ¥600 (high school ¥500, elementary and junior high ¥300).",
+      "sourceUrls": ["http://www.ryoanji.jp/smph/eng/"],
+      "checkedAt": "2026-12-13",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -47271,16 +47276,17 @@
       "train": 180
     },
     "admission": {
-      "state": "not_applicable",
+      "state": "verified_paid",
       "provenance": "verified_source",
-      "reasonCode": "no_single_admission_product",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "bounded",
+        "min": 500,
+        "max": 500
       },
-      "scope": "open_area",
-      "basis": "The catalogue identity represents Takeda Castle Ruins as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-      "sourceUrls": ["https://www.city.asago.hyogo.jp/site/takeda-castle/"],
-      "checkedAt": "2026-08-28",
+      "scope": "general_entry",
+      "basis": "Official Asago city Takeda Castle Ruins page: adult (high school and over) ¥500; junior high school and under free. The separate ¥300 Tachikumo Gorge cooperation fee is not counted.",
+      "sourceUrls": ["https://www.city.asago.hyogo.jp/site/takeda/3095.html"],
+      "checkedAt": "2026-12-13",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -54788,6 +54794,7 @@
     "id": "yokohama-landmark-tower-sky-garden",
     "name": "Yokohama Landmark Tower (Sky Garden)",
     "nameJa": "横浜ランドマークタワー",
+    "recommendationEligible": false,
     "municipalityId": "Kanagawa:yokohama",
     "prefecture": "Kanagawa",
     "region": "Kanto",
@@ -54891,7 +54898,7 @@
         "reason": "temporarily_closed"
       },
       "scope": "general_entry",
-      "basis": "The current official Sky Garden notice states that the 69th-floor observation deck is temporarily closed because of the Landmark Tower large-scale repair work and that reopening is planned for 2028 or later, with details still undecided. The official facility and guide/PDF paths were checked, but no currently sellable ordinary adult admission product exists; pre-closure prices are historical and are not restored. Paid, free, and variable states are inappropriate while the canonical observation deck is closed and no reopening price is defined; N/A is inappropriate because this is a defined admission attraction, not an open area or hub.",
+      "basis": "The current official Sky Garden notice states that the 69th-floor observation deck is temporarily closed because of the Landmark Tower large-scale repair work and that reopening is planned for 2028 or later, with details still undecided. The official facility and guide/PDF paths were checked, but no currently sellable ordinary adult admission product exists; pre-closure prices are historical and are not restored. Paid, free, and variable states are inappropriate while the canonical observation deck is closed and no reopening price is defined; N/A is inappropriate because this is a defined admission attraction, not an open area or hub. Hidden from recommendations (recommendationEligible: false) while closed.",
       "sourceUrls": [
         "https://yokohama-landmark.jp/skygarden/",
         "https://yokohama-landmark.jp/skygarden/skygarden_news/detail.php?id=62613"
@@ -64151,16 +64158,17 @@
       "car": 170
     },
     "admission": {
-      "state": "not_applicable",
+      "state": "verified_paid",
       "provenance": "verified_source",
-      "reasonCode": "no_single_admission_product",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "bounded",
+        "min": 1000,
+        "max": 1000
       },
-      "scope": "open_area",
-      "basis": "The catalogue identity is the open worship grounds of Enryaku-ji Mount Hiei Monastery; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
-      "sourceUrls": ["https://www.hieizan.or.jp/en/"],
-      "checkedAt": "2026-08-28",
+      "scope": "general_entry",
+      "basis": "Official Enryaku-ji ticket page: adult common ticket for Todo, Saito and Yokawa ¥1,000 (junior/senior high ¥600, elementary ¥300). The National Treasure Hall is a separate ¥500 ticket and is not counted.",
+      "sourceUrls": ["https://www.hieizan.or.jp/tickets/"],
+      "checkedAt": "2026-12-13",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -90304,16 +90312,18 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "not_applicable",
+      "state": "variable_price",
       "provenance": "verified_source",
-      "reasonCode": "no_single_admission_product",
+      "reasonCode": "price_variable_by_date",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "bounded",
+        "min": 700,
+        "max": 1000
       },
-      "scope": "open_area",
-      "basis": "The catalogue identity represents the open Azuchi Castle ruins/park/site, not one admission-controlled keep or museum; separate towers, museums, events, and transport are excluded.",
-      "sourceUrls": ["https://www.azuchi-shiga.com/"],
-      "checkedAt": "2026-08-28",
+      "scope": "general_entry",
+      "basis": "Official Omi-Hachiman city tourism page: adult ¥700 now (high school and under ¥200), rising to ¥1,000 (¥300) on 2027-01-01.",
+      "sourceUrls": ["https://www.omi8.com/spot/detail_1217.html"],
+      "checkedAt": "2026-12-13",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
@@ -106576,16 +106586,17 @@
     "localAccessModes": ["bus", "train"],
     "localAccessUnestimated": true,
     "admission": {
-      "state": "not_applicable",
+      "state": "verified_paid",
       "provenance": "verified_source",
-      "reasonCode": "no_single_admission_product",
       "cost": {
-        "kind": "not_applicable"
+        "kind": "bounded",
+        "min": 600,
+        "max": 600
       },
-      "scope": "open_area",
-      "basis": "The catalogue identity is the open worship grounds of Jakko-in Temple; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
+      "scope": "general_entry",
+      "basis": "Official Jakko-in table (haikan shino-kin): adult ¥600, high school ¥600, junior high ¥350, elementary ¥100.",
       "sourceUrls": ["https://www.jakkoin.jp/haikan/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-13",
       "reviewIntervalMonths": 12
     },
     "localTransport": {

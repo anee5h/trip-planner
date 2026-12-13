@@ -600,9 +600,9 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ## 14. Ticket admission price audit: correct wrong prices and add bounded ranges for ticketed places
 
 - Date: 2026-12-13.
-- Reason: Correct wrong or outdated admission (Enoshima Aquarium, Hiroshima Peace Memorial Museum, Nakijin Castle, Nagoya Castle, Shuri Castle), add bounded yen ranges to variable-price attractions where the operator publishes a general-entry range, and replace source_missing admission on the Nagano/Gunma batch where a page states the price. Records without a page-level source were left as before. Taro Okamoto Museum of Art is also hidden from recommendations (recommendationEligible: false) while its galleries are closed until March 2029.
+- Reason: Correct wrong or outdated admission (Enoshima Aquarium, Hiroshima Peace Memorial Museum, Nakijin Castle, Nagoya Castle, Shuri Castle), add bounded yen ranges to variable-price attractions where the operator publishes a general-entry range, and replace source_missing admission on the Nagano/Gunma batch where a page states the price. Records without a page-level source were left as before. Taro Okamoto Museum, Gifu Castle and Yokohama Landmark Sky Garden are hidden from recommendations (recommendationEligible: false) while closed. Nine places previously marked not_applicable are priced or annotated from official operator pages (Ryoan-ji, Kennin-ji, Jakko-in, Enryaku-ji, Azuchi Castle, Takeda Castle Ruins, Nunobiki Herb Gardens and Ropeway, Mount Fuji).
 - Related PR: [Ticket admission prices](https://github.com/anee5h/trip-planner/pull/694) (Open for review).
-- Canonical SHA-256: `1e943dabc31e` → `d22f2431524c`.
+- Canonical SHA-256: `1e943dabc31e` → `ca13aab28463`.
 - Revert: no.
 
 - Source (2026-12-13): [https://en.jigokudani-yaenkoen.co.jp/](https://en.jigokudani-yaenkoen.co.jp/).
@@ -626,15 +626,26 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Source (2026-12-13): [https://www.ashikaga.co.jp/](https://www.ashikaga.co.jp/).
 - Source (2026-12-13): [https://www.bansuisou.org/](https://www.bansuisou.org/).
 - Source (2026-12-13): [https://www.bessho-spa.jp/](https://www.bessho-spa.jp/).
+- Source (2026-12-13): [https://www.city.asago.hyogo.jp/site/takeda/3095.html](https://www.city.asago.hyogo.jp/site/takeda/3095.html).
+- Source (2026-12-13): [https://www.city.gifu.lg.jp/kankoubunka/kankou/1013051/1005097/1005098.html](https://www.city.gifu.lg.jp/kankoubunka/kankou/1013051/1005097/1005098.html).
+- Source (2026-12-13): [https://www.city.gifu.lg.jp/kankoubunka/kankou/1013051/1005097/1031926.html](https://www.city.gifu.lg.jp/kankoubunka/kankou/1013051/1005097/1031926.html).
 - Source (2026-12-13): [https://www.ehime-art.jp/en/guide](https://www.ehime-art.jp/en/guide).
 - Source (2026-12-13): [https://www.enosui.com/basicinfo.php](https://www.enosui.com/basicinfo.php).
+- Source (2026-12-13): [https://www.fujisan-climb.jp/en/yamanashi-notice/](https://www.fujisan-climb.jp/en/yamanashi-notice/).
 - Source (2026-12-13): [https://www.fukuoka-art-museum.jp/guide/](https://www.fukuoka-art-museum.jp/guide/).
+- Source (2026-12-13): [https://www.hieizan.or.jp/tickets/](https://www.hieizan.or.jp/tickets/).
 - Source (2026-12-13): [https://www.hiroshima-museum.jp/en/](https://www.hiroshima-museum.jp/en/).
+- Source (2026-12-13): [https://www.jakkoin.jp/haikan/](https://www.jakkoin.jp/haikan/).
+- Source (2026-12-13): [https://www.kankou-gifu.jp/spot/detail_912.html](https://www.kankou-gifu.jp/spot/detail_912.html).
+- Source (2026-12-13): [https://www.kenninji.jp/news/?p=2352](https://www.kenninji.jp/news/?p=2352).
+- Source (2026-12-13): [https://www.kenninji.jp/qanda/](https://www.kenninji.jp/qanda/).
+- Source (2026-12-13): [https://www.kobeherb.com/infomation/hours_fare/](https://www.kobeherb.com/infomation/hours_fare/).
 - Source (2026-12-13): [https://www.legoland.jp/en/tickets/](https://www.legoland.jp/en/tickets/).
 - Source (2026-12-13): [https://www.nagashima-onsen.co.jp/nabana/info/fee.html](https://www.nagashima-onsen.co.jp/nabana/info/fee.html).
 - Source (2026-12-13): [https://www.nagopine.com/](https://www.nagopine.com/).
 - Source (2026-12-13): [https://www.nagoyajo.city.nagoya.jp/info/fee/](https://www.nagoyajo.city.nagoya.jp/info/fee/).
 - Source (2026-12-13): [https://www.nakijin.jp/pagtop/kakuka/somuka/3/3/5/560.html](https://www.nakijin.jp/pagtop/kakuka/somuka/3/3/5/560.html).
+- Source (2026-12-13): [https://www.omi8.com/spot/detail_1217.html](https://www.omi8.com/spot/detail_1217.html).
 - Source (2026-12-13): [https://www.princehotels.co.jp/amuse/onioshidashi/history/](https://www.princehotels.co.jp/amuse/onioshidashi/history/).
 - Source (2026-12-13): [https://www.roppongihills.com/tcv/jp/fee/](https://www.roppongihills.com/tcv/jp/fee/).
 - Source (2026-12-13): [https://www.ryusenjinoyu.com/spametsaotaka/info](https://www.ryusenjinoyu.com/spametsaotaka/info).
@@ -649,6 +660,8 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Source (2026-12-13): [https://www.watetsu.com/](https://www.watetsu.com/).
 - Source (2026-12-13): [https://www.wbstudiotour.jp/en/tickets/](https://www.wbstudiotour.jp/en/tickets/).
 - Source (2026-12-13): [https://www.yanagawakk.co.jp/](https://www.yanagawakk.co.jp/).
+- Source (2026-12-13): [https://yokohama-landmark.jp/skygarden/](https://yokohama-landmark.jp/skygarden/).
+- Source (2026-12-13): [https://yokohama-landmark.jp/skygarden/skygarden_news/detail.php?id=62613](https://yokohama-landmark.jp/skygarden/skygarden_news/detail.php?id=62613).
 
 ### ashikaga-flower-park-tochigi
 
@@ -670,6 +683,10 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.from`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
 
+### gifu-castle-gifu
+
+- Changed paths: `admission.basis`, `recommendationEligible`.
+
 ### harry-potter-studio
 
 - Changed paths: `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
@@ -682,13 +699,33 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
 
+### kennin-ji
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### mount-fuji
+
+- Changed paths: `admission.reasonCode`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
 ### nagoya-castle-aichi
 
 - Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.min`, `admission.basis`, `admission.checkedAt`.
 
+### nunobiki-herb-gardens
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.from`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
+### nunobiki-ropeway
+
+- Changed paths: `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
 ### roppongi-hills-tokyo-city-view
 
 - Changed paths: `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### ryoan-ji
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### shibuya-sky-shibuya
 
@@ -697,6 +734,10 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### shuri-castle-okinawa
 
 - Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### takeda-castle-ruins-hyogo
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### taro-okamoto-museum-of-art
 
@@ -714,9 +755,17 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
 
+### yokohama-landmark-tower-sky-garden
+
+- Changed paths: `admission.basis`, `recommendationEligible`.
+
 ### hiroshima-museum-art
 
 - Changed paths: `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### enryaku-ji-mount-hiei
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### nago-pineapple-park
 
@@ -742,6 +791,10 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.from`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
 
+### azuchi-castle
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+
 ### shikisai-no-oka
 
 - Changed paths: `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
@@ -753,6 +806,10 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### junglia-okinawa
 
 - Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+### jakko-in-ohara
+
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.checkedAt`.
 
 ### spa-metsa-ootaka-nagareyama
 

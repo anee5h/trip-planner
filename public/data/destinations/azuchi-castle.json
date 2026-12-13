@@ -153,16 +153,18 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "not_applicable",
+    "state": "variable_price",
     "provenance": "verified_source",
-    "reasonCode": "no_single_admission_product",
+    "reasonCode": "price_variable_by_date",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "bounded",
+      "min": 700,
+      "max": 1000
     },
-    "scope": "open_area",
-    "basis": "The catalogue identity represents the open Azuchi Castle ruins/park/site, not one admission-controlled keep or museum; separate towers, museums, events, and transport are excluded.",
-    "sourceUrls": ["https://www.azuchi-shiga.com/"],
-    "checkedAt": "2026-08-28",
+    "scope": "general_entry",
+    "basis": "Official Omi-Hachiman city tourism page: adult ¥700 now (high school and under ¥200), rising to ¥1,000 (¥300) on 2027-01-01.",
+    "sourceUrls": ["https://www.omi8.com/spot/detail_1217.html"],
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

@@ -191,16 +191,17 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "not_applicable",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "no_single_admission_product",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "bounded",
+      "min": 500,
+      "max": 500
     },
-    "scope": "open_area",
-    "basis": "The catalogue identity represents Takeda Castle Ruins as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-    "sourceUrls": ["https://www.city.asago.hyogo.jp/site/takeda-castle/"],
-    "checkedAt": "2026-08-28",
+    "scope": "general_entry",
+    "basis": "Official Asago city Takeda Castle Ruins page: adult (high school and over) ¥500; junior high school and under free. The separate ¥300 Tachikumo Gorge cooperation fee is not counted.",
+    "sourceUrls": ["https://www.city.asago.hyogo.jp/site/takeda/3095.html"],
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

@@ -208,16 +208,17 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "not_applicable",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "no_single_admission_product",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "bounded",
+      "min": 600,
+      "max": 600
     },
-    "scope": "open_area",
-    "basis": "The catalogue identity is the open worship grounds of Ryoan-ji; offerings, prayers, charms, donations, and separate halls/services do not establish one required admission product.",
-    "sourceUrls": ["https://www.city.kyoto.lg.jp/"],
-    "checkedAt": "2026-08-28",
+    "scope": "general_entry",
+    "basis": "Official Ryoan-ji admission table: adult ¥600 (high school ¥500, elementary and junior high ¥300).",
+    "sourceUrls": ["http://www.ryoanji.jp/smph/eng/"],
+    "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
   "localTransport": {
