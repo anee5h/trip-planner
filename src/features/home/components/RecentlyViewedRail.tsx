@@ -4,7 +4,6 @@ import { useTranslation } from "react-i18next";
 import type { Destination } from "@/shared/types/destination";
 import { ScrollContainer } from "@/shared/components/ui/ScrollContainer";
 import HomeMatchCard from "./HomeMatchCard";
-import { SectionViewAllLink } from "./SectionViewAllLink";
 import {
   HOME_RAIL_CARD_CLASS,
   HOME_RAIL_SECTION_SPACING,
@@ -48,14 +47,9 @@ export const RecentlyViewedRail: React.FC<RecentlyViewedRailProps> = ({
     translate,
     "home.continueExploringDescription",
   );
-  const viewAllLabel = translateRequired(
-    translate,
-    "home.viewAllContinueExploring",
-  );
   const previousLabel = translateRequired(translate, "home.previousRail");
   const nextLabel = translateRequired(translate, "home.nextRail");
-  if (!title || !description || !viewAllLabel || !previousLabel || !nextLabel)
-    return null;
+  if (!title || !description || !previousLabel || !nextLabel) return null;
 
   return (
     <section
@@ -71,7 +65,6 @@ export const RecentlyViewedRail: React.FC<RecentlyViewedRailProps> = ({
               {description}
             </p>
           </div>
-          <SectionViewAllLink to="/destinations" ariaLabel={viewAllLabel} />
         </div>
 
         <ScrollContainer

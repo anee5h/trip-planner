@@ -18,8 +18,6 @@ vi.mock("react-i18next", () => ({
       ({
         "home.continueExploring": "Continue exploring",
         "home.continueExploringDescription": "Pick up where you left off.",
-        "home.viewAllContinueExploring":
-          "View all recently viewed destinations",
         "home.previousRail": "Scroll left",
         "home.nextRail": "Scroll right",
       })[key] ?? key,
@@ -92,6 +90,10 @@ describe("RecentlyViewedRail", () => {
     const sections = container.querySelectorAll("section");
 
     expect(sections).toHaveLength(2);
+    expect(sections[1].querySelector('a[href="/destinations"]')).toBeNull();
+    expect(
+      sections[1].querySelector('a[href="/destinations/himeji-castle"]'),
+    ).not.toBeNull();
     expect(sections[0].textContent).toContain("Top matches");
     expect(sections[1].textContent).toContain("Continue exploring");
   });
