@@ -185,7 +185,8 @@ export default function Destinations() {
   // URL has NO budget params and an explicit TripContext exists, hydrate
   // Explore's budget controls FROM the context (never the Explore default,
   // whose serializer would write budget=any back over the preserved budget).
-  const { tripContext, hasExplicitTripContext } = useOptionalTripContext();
+  const { tripContext, hasExplicitTripContext, updateTripContext } =
+    useOptionalTripContext();
   const [initialExplorerState] = useState(() => {
     const parsed = parseDestinationSearchParams(searchParams);
     if (!budgetParamsPresent(searchParams) && hasExplicitTripContext) {
@@ -1421,6 +1422,12 @@ export default function Destinations() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [filteredAndSortedDestinations, budgetKind]);
 
+  function changeTravelDate(next: string) {
+    setDate(next);
+    if (!next && date)
+      updateTripContext({ travelDate: null, dateSemantics: "any" });
+  }
+
   const resetFilters = () => {
     const defaults = DEFAULT_DESTINATION_EXPLORER_STATE;
     setSearchQuery(defaults.searchQuery);
@@ -1431,7 +1438,7 @@ export default function Destinations() {
     setSelectedAreas(defaults.selectedAreas);
     setIndoorMin(defaults.indoorMin);
     setSeason(defaults.season);
-    setDate(defaults.date);
+    changeTravelDate(defaults.date);
     setMaxBudget(defaults.maxBudget);
     setSortBy(defaults.sortBy);
     setCarMode(defaults.carMode);
@@ -1566,7 +1573,7 @@ export default function Destinations() {
         season={season}
         setSeason={setSeason}
         date={date}
-        setDate={setDate}
+        setDate={changeTravelDate}
         forecastMap={forecastMap}
         weatherUnavailable={explorerWeatherStatus === "error"}
         originLabel={
@@ -1645,9 +1652,12 @@ export default function Destinations() {
               <CalendarDays className="h-3.5 w-3.5 shrink-0" />
               <span className="truncate">
                 {localizeDateConditionSummary(
-                  travelDates.day2
-                    ? [travelDates.day1, travelDates.day2]
-                    : [travelDates.day1],
+                  travelDates.days ??
+                    [
+                      travelDates.day1,
+                      travelDates.day2,
+                      travelDates.day3,
+                    ].filter((day): day is string => !!day),
                   forecastMap,
                   locale,
                 )}

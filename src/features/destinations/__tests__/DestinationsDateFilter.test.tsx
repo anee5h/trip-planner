@@ -6,7 +6,10 @@ import { createRoot, type Root } from "react-dom/client";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, it, expect, vi } from "vitest";
 import Destinations from "../Destinations";
-import { TripContextProvider } from "@/shared/context/TripContext";
+import {
+  TripContextProvider,
+  useTripContext,
+} from "@/shared/context/TripContext";
 import * as travelConditions from "@/shared/services/recommendation/TravelConditions";
 import * as exploreBudget from "../exploreBudget";
 import * as exploreSorting from "../exploreSorting";
@@ -207,6 +210,18 @@ describe("Destinations date filter", () => {
     ).toBeNull();
   });
 
+  it("includes day three in the origin forecast window", () => {
+    weatherMock.forecastMap = new Map(
+      ["2030-06-15", "2030-06-16", "2030-06-17"].map((date) => [
+        date,
+        { date, desc: "Clear", icon: "sun" },
+      ]),
+    );
+    expect(
+      renderDestinations("/destinations?duration=3d2n&date=2030-06-15")
+        .textContent,
+    ).toContain("Origin forecast for Jun 15–Jun 17");
+  });
   it("labels a date inside the forecast window as a forecast", () => {
     weatherMock.forecastMap = new Map([
       ["2030-06-15", { date: "2030-06-15", desc: "Clear", icon: "sun" }],
@@ -218,6 +233,69 @@ describe("Destinations date filter", () => {
     expect(container.textContent).toContain(
       "Origin forecast for Jun 15–Jun 16",
     );
+  }, 20000);
+
+  it("clears the shared trip date when removing the Explore date chip", () => {
+    function Probe() {
+      return (
+        <output>{useTripContext().tripContext.travelDate ?? "undated"}</output>
+      );
+    }
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    act(() => {
+      root!.render(
+        <MemoryRouter initialEntries={["/destinations?date=2030-06-15"]}>
+          <TripContextProvider>
+            <Destinations />
+            <Probe />
+          </TripContextProvider>
+        </MemoryRouter>,
+      );
+    });
+    expect(host.querySelector("output")?.textContent).toBe("2030-06-15");
+    const chip = host.querySelector<HTMLButtonElement>(
+      'button[title^="Remove Jun 15"]',
+    );
+    expect(chip).toBeTruthy();
+    act(() => chip!.click());
+    expect(host.querySelector("output")?.textContent).toBe("undated");
+  }, 20000);
+
+  it("preserves an inherited trip date when only resetting other filters", () => {
+    function Probe() {
+      return (
+        <output>{useTripContext().tripContext.travelDate ?? "undated"}</output>
+      );
+    }
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    act(() => {
+      root!.render(
+        <MemoryRouter
+          initialEntries={[
+            {
+              pathname: "/destinations",
+              search: "?q=Tokyo",
+              state: { travelDate: "2030-06-15" },
+            },
+          ]}
+        >
+          <TripContextProvider>
+            <Destinations />
+            <Probe />
+          </TripContextProvider>
+        </MemoryRouter>,
+      );
+    });
+    const reset = Array.from(host.querySelectorAll("button")).find(
+      (b) => b.textContent === "Reset",
+    );
+    expect(reset).toBeTruthy();
+    act(() => reset!.click());
+    expect(host.querySelector("output")?.textContent).toBe("2030-06-15");
   }, 20000);
 
   it("ignores past URL dates", () => {

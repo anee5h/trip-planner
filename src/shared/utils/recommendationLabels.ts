@@ -81,7 +81,7 @@ export function localizeDateConditionSummary(
         })
       : translate("destination.dateCondition.forecastRange", {
           day1: formatTravelDateShort(dates[0], locale),
-          day2: formatTravelDateShort(dates[1], locale),
+          day2: formatTravelDateShort(dates[dates.length - 1], locale),
         });
   }
   const month = formatTravelMonth(missing[0].slice(0, 7), locale);

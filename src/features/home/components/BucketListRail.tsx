@@ -3,8 +3,6 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { Bookmark, Sparkles, LogIn } from "lucide-react";
 import type { Destination } from "@/shared/types/destination";
-import { useCatalogue } from "@/shared/hooks/useCatalogue";
-import { useTripStore } from "@/shared/hooks/useTripStore";
 import { useAuth } from "@/shared/hooks/useAuth";
 import { useAuthModal } from "@/shared/context/AuthModalContext";
 import { useTranslation } from "react-i18next";
@@ -18,6 +16,7 @@ import {
 import type { TripDuration } from "@/shared/types/tripDuration";
 
 interface BucketListRailProps {
+  savedDestinations: Destination[];
   partySize?: number;
   carMode?: string;
   publicModes?: string[];
@@ -27,6 +26,7 @@ interface BucketListRailProps {
 }
 
 export const BucketListRail: React.FC<BucketListRailProps> = ({
+  savedDestinations,
   partySize = 2,
   carMode,
   publicModes,
@@ -34,17 +34,9 @@ export const BucketListRail: React.FC<BucketListRailProps> = ({
   duration,
   isCompactPromptOnly = false,
 }) => {
-  const { favorites } = useTripStore();
   const { user } = useAuth();
   const { openAuthModal } = useAuthModal();
   const { t } = useTranslation();
-  const { places: cataloguePlaces } = useCatalogue({ need: "summary" });
-  const allDestinations = cataloguePlaces as Destination[];
-
-  const savedDestinations: Destination[] = favorites
-    .map((id) => allDestinations.find((dest) => dest.id === id))
-    .filter((dest): dest is Destination => dest !== undefined);
-
   const hasSavedItems = savedDestinations.length > 0;
 
   // Render Compact Prompt Banner for Empty / Signed-Out states
@@ -122,7 +114,7 @@ export const BucketListRail: React.FC<BucketListRailProps> = ({
           nextLabel={t("home.nextRail")}
           className="-mx-4 flex gap-3 px-4 py-2 md:mx-0 md:px-10 sm:gap-4"
         >
-          {savedDestinations.slice(0, 10).map((dest, index) => (
+          {savedDestinations.map((dest, index) => (
             <div key={dest.id} className={HOME_RAIL_CARD_CLASS}>
               <HomeMatchCard
                 destination={dest}
