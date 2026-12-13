@@ -246,7 +246,10 @@ describe("DestinationDetails section structure (KAI-439a characterisation)", () 
     act(() => more?.click());
     expect(more?.getAttribute("aria-expanded")).toBe("true");
     expect(group?.className).toContain("grid");
-    expect(group?.querySelectorAll("button").length).toBeGreaterThanOrEqual(3);
+    expect(group?.querySelectorAll("button")).toHaveLength(2);
+    expect(more?.previousElementSibling?.getAttribute("aria-pressed")).toBe(
+      "false",
+    );
 
     // Escape works with focus still on the More button, and from inside the group.
     more?.focus();
@@ -269,9 +272,7 @@ describe("DestinationDetails section structure (KAI-439a characterisation)", () 
     expect(more?.getAttribute("aria-expanded")).toBe("false");
     expect(document.activeElement).toBe(more);
 
-    const tags = [
-      ...host.querySelectorAll('[class*="px-2.5"][class*="bg-white/10"]'),
-    ];
+    const tags = [...host.querySelectorAll("[data-detail-tag]")];
     const shownOnPhone = tags.filter(
       (tag) => !tag.className.split(" ").includes("hidden"),
     );
@@ -302,7 +303,7 @@ describe("DestinationDetails section structure (KAI-439a characterisation)", () 
     expect(more.getAttribute("aria-expanded")).toBe("true");
   });
 
-  it("shows a state dot on More when the place is saved", async () => {
+  it("shows the saved state directly instead of on More", async () => {
     render("/destinations/kamakura-city");
     await act(async () => {
       await flush(120);
@@ -318,6 +319,12 @@ describe("DestinationDetails section structure (KAI-439a characterisation)", () 
     });
     expect(
       host.querySelector('[data-testid="detail-more-state-dot"]'),
-    ).not.toBeNull();
+    ).toBeNull();
+    const more = host.querySelector(
+      'button[aria-controls="detail-secondary-actions"]',
+    );
+    expect(more?.previousElementSibling?.getAttribute("aria-pressed")).toBe(
+      "true",
+    );
   });
 });

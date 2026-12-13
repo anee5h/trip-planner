@@ -638,7 +638,7 @@ export function DayPlanWidget({
                     trackCreationStarted(false);
                     handleGeneratePlan();
                   }}
-                  className="w-full min-h-[44px] bg-emerald-700 px-5 text-white font-bold rounded-xl shadow-sm flex items-center justify-center gap-2"
+                  className="w-full min-h-[44px] bg-emerald-700 px-5 text-white font-semibold rounded-control shadow-sm flex items-center justify-center gap-2"
                 >
                   <Plus className="w-4 h-4" />
                   <span>
@@ -658,7 +658,7 @@ export function DayPlanWidget({
                   variant="ghost"
                   onClick={handleCustomize}
                   aria-expanded={showConfig}
-                  className="w-full min-h-[44px] rounded-xl text-xs font-bold text-slate-600 dark:text-slate-300"
+                  className="w-full min-h-[44px] rounded-control text-xs font-bold text-slate-600 dark:text-slate-300"
                 >
                   <SlidersHorizontal className="w-3.5 h-3.5 mr-1.5" />
                   {locale === "ja" ? "カスタマイズ" : "Customize"}
@@ -998,7 +998,7 @@ export function DayPlanWidget({
               {generatedPlan.canFallbackToHalfDay && (
                 <Button
                   onClick={(e) => handleGeneratePlan(e, "half_day")}
-                  className="bg-emerald-700 hover:bg-emerald-800 text-white font-bold rounded-xl min-h-[44px] text-xs px-4"
+                  className="bg-emerald-700 hover:bg-emerald-800 text-white font-semibold rounded-control min-h-[44px] text-xs px-4"
                 >
                   <Sparkles className="w-3.5 h-3.5 mr-1.5" />
                   {locale === "ja"

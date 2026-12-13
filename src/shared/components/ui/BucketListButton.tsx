@@ -62,7 +62,7 @@ export function BucketListButton({
         `${destinationName || t("ui.destinations")} — ${t("ui.onBucketList")}`,
         {
           icon: "🔖",
-          description: "View anytime from your Passport & Profile.",
+          description: `${t("navigation.trips")} → ${t("ui.bucketList")}`,
         },
       );
     } else {
@@ -107,10 +107,10 @@ export function BucketListButton({
         aria-pressed={active}
         aria-label={currentAriaLabel}
         title={currentTitle}
-        className={`inline-flex items-center justify-center gap-1.5 rounded-lg px-3 py-2 text-xs font-semibold transition-all active:scale-95 border backdrop-blur-md ${
+        className={`inline-flex items-center justify-center gap-1.5 rounded-control px-3 py-2 text-sm font-semibold transition-colors border ${
           active
             ? "bg-emerald-700 text-white border-emerald-400 shadow-md"
-            : "bg-white/15 hover:bg-white/25 text-slate-100 border-white/20"
+            : "bg-background hover:bg-muted text-foreground border-input"
         } ${className}`}
       >
         <Bookmark
@@ -132,7 +132,7 @@ export function BucketListButton({
         className={`w-10 h-10 rounded-full flex items-center justify-center transition-all active:scale-95 backdrop-blur-md border ${
           active
             ? "border-emerald-200 bg-white/90 text-emerald-500 shadow-md"
-            : "bg-white/15 hover:bg-white/25 text-slate-100 border-white/20"
+            : "bg-background hover:bg-muted text-foreground border-input"
         } ${className}`}
       >
         <Bookmark className={`w-4 h-4 ${active ? "fill-current" : ""}`} />

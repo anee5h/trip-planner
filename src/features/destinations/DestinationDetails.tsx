@@ -501,7 +501,6 @@ export default function DestinationDetails() {
 
   const {
     isVisited,
-    isFavorite,
     getVisitCount,
     homeStation: storeHomeStation,
     homeStationCoords: storeHomeStationCoords,
@@ -1809,87 +1808,97 @@ export default function DestinationDetails() {
       {/* Hero Image Header */}
       <div
         ref={setHeroElement}
-        className="relative min-h-[300px] sm:min-h-[330px] md:min-h-[400px] w-full overflow-hidden flex flex-col justify-between"
+        className="mx-auto grid w-full max-w-6xl items-center gap-5 pb-6 lg:grid-cols-2 lg:gap-10 lg:px-4 lg:pt-8"
       >
-        {/* Top Header Bar for Back & Action Buttons */}
-        <div className="absolute top-0 left-0 right-0 p-4 z-20 flex items-center justify-between pointer-events-none bg-gradient-to-b from-slate-950/80 via-slate-950/40 to-transparent">
-          <Link
-            to={{ pathname: "/destinations", search: location.search }}
-            className="hidden md:inline-flex pointer-events-auto items-center text-xs font-semibold px-3 py-1.5 rounded-full bg-black/50 hover:bg-black/70 text-slate-100 backdrop-blur-md border border-white/20 transition-all shadow-md"
-          >
-            <ArrowLeft className="w-3.5 h-3.5 mr-1" />
-            {locale === "ja" ? "戻る" : "Back"}
-          </Link>
-          <button
-            type="button"
-            onClick={(event) =>
-              setShareDialog({
-                routeKey: location.key,
-                destinationId: destination.id,
-                opener: event.currentTarget,
-              })
-            }
-            aria-label={t("ui.shareDestination")}
-            aria-haspopup="dialog"
-            title={t("ui.shareDestination")}
-            className="pointer-events-auto ml-auto inline-flex size-11 items-center justify-center rounded-full bg-black/50 text-slate-100 backdrop-blur-md border border-white/20 transition-all shadow-md hover:bg-black/70 active:scale-95"
-          >
-            <Share2 className="size-4" />
-          </button>
+        <div className="relative h-[clamp(210px,60vw,360px)] overflow-hidden lg:order-last lg:h-full lg:min-h-80 lg:rounded-image">
+          {/* Top Header Bar for Back & Action Buttons */}
+          <div className="absolute top-0 left-0 right-0 p-4 z-20 flex items-center justify-between pointer-events-none">
+            <Link
+              to={{ pathname: "/destinations", search: location.search }}
+              className="hidden md:inline-flex pointer-events-auto items-center text-xs font-semibold px-3 py-1.5 rounded-full bg-black/50 hover:bg-black/70 text-slate-100 backdrop-blur-md border border-white/20 transition-all shadow-md"
+            >
+              <ArrowLeft className="w-3.5 h-3.5 mr-1" />
+              {locale === "ja" ? "戻る" : "Back"}
+            </Link>
+            <button
+              type="button"
+              onClick={(event) =>
+                setShareDialog({
+                  routeKey: location.key,
+                  destinationId: destination.id,
+                  opener: event.currentTarget,
+                })
+              }
+              aria-label={t("ui.shareDestination")}
+              aria-haspopup="dialog"
+              title={t("ui.shareDestination")}
+              className="pointer-events-auto ml-auto inline-flex size-11 items-center justify-center rounded-full bg-black/50 text-slate-100 backdrop-blur-md border border-white/20 transition-all shadow-md hover:bg-black/70 active:scale-95"
+            >
+              <Share2 className="size-4" />
+            </button>
+          </div>
+
+          {heroFallbackFor === destination.heroImage ? (
+            <ImageFallback region={destination.region} />
+          ) : (
+            <picture className="absolute inset-0 block">
+              {heroImage.sources?.map((source) => (
+                <source
+                  key={source.media}
+                  media={source.media}
+                  srcSet={source.srcSet}
+                  sizes={source.sizes}
+                />
+              ))}
+              <img
+                src={heroImage.src}
+                srcSet={heroImage.srcSet}
+                sizes={heroImage.sizes}
+                alt={
+                  photoSubject(destination, locale) ??
+                  formatPlaceName(localizedDestination || destination, locale)
+                }
+                decoding="async"
+                onError={(e) => {
+                  setFailedHeroImage(destination.heroImage);
+                  const image = e.currentTarget;
+                  if (
+                    wikiSummary?.leadImage &&
+                    image.getAttribute("src") !== wikiSummary.leadImage
+                  ) {
+                    image.parentElement
+                      ?.querySelectorAll("source")
+                      .forEach((source) => source.removeAttribute("srcset"));
+                    image.removeAttribute("srcset");
+                    image.removeAttribute("sizes");
+                    image.src = wikiSummary.leadImage;
+                  } else {
+                    setHeroFallbackFor(destination.heroImage);
+                  }
+                }}
+                className="absolute inset-0 w-full h-full object-cover"
+              />
+            </picture>
+          )}
+          <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 to-transparent px-4 pb-2 pt-4 empty:hidden">
+            {/* Licence credit for the hero photo (most are CC BY / BY-SA). */}
+            {photoCredit && (
+              <PhotoCredit
+                credit={photoCredit}
+                subject={photoSubject(destination, locale)}
+              />
+            )}
+          </div>
         </div>
 
-        {heroFallbackFor === destination.heroImage ? (
-          <ImageFallback region={destination.region} />
-        ) : (
-          <picture className="absolute inset-0 block">
-            {heroImage.sources?.map((source) => (
-              <source
-                key={source.media}
-                media={source.media}
-                srcSet={source.srcSet}
-                sizes={source.sizes}
-              />
-            ))}
-            <img
-              src={heroImage.src}
-              srcSet={heroImage.srcSet}
-              sizes={heroImage.sizes}
-              alt={
-                photoSubject(destination, locale) ??
-                formatPlaceName(localizedDestination || destination, locale)
-              }
-              decoding="async"
-              onError={(e) => {
-                setFailedHeroImage(destination.heroImage);
-                const image = e.currentTarget;
-                if (
-                  wikiSummary?.leadImage &&
-                  image.getAttribute("src") !== wikiSummary.leadImage
-                ) {
-                  image.parentElement
-                    ?.querySelectorAll("source")
-                    .forEach((source) => source.removeAttribute("srcset"));
-                  image.removeAttribute("srcset");
-                  image.removeAttribute("sizes");
-                  image.src = wikiSummary.leadImage;
-                } else {
-                  setHeroFallbackFor(destination.heroImage);
-                }
-              }}
-              className="absolute inset-0 w-full h-full object-cover"
-            />
-          </picture>
-        )}
-        <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/75 to-transparent/20" />
-
-        <div className="relative w-full container mx-auto px-4 pt-16 sm:pt-20 pb-5 md:pb-6 text-white z-10 mt-auto">
+        <div className="min-w-0 px-4 text-foreground lg:px-0">
           {/* 1. Destination Title & Japanese Kanji */}
-          <h1 className="text-2xl sm:text-4xl md:text-6xl font-extrabold tracking-tight mb-2 flex flex-wrap items-baseline gap-2.5 [text-shadow:_0_2px_8px_rgba(0,0,0,0.85)] drop-shadow-md">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold break-words tracking-tight mb-2 flex flex-wrap items-baseline gap-2.5">
             <span>
               {formatPlaceName(localizedDestination || destination, locale)}
             </span>
             {locale !== "ja" && wikiSummary?.japaneseTitle && (
-              <span className="text-lg sm:text-xl md:text-3xl font-semibold text-emerald-400 font-sans tracking-wide">
+              <span className="text-lg sm:text-xl md:text-3xl font-semibold text-emerald-700 dark:text-emerald-300 font-sans tracking-wide">
                 {wikiSummary.japaneseTitle}
               </span>
             )}
@@ -1911,7 +1920,7 @@ export default function DestinationDetails() {
           )}
 
           {/* 2. Location & Parent Container Badge */}
-          <div className="flex flex-wrap items-center gap-3 text-sm text-slate-200/85 mb-3">
+          <div className="flex flex-wrap items-center gap-3 text-sm text-slate-600 dark:text-slate-300 mb-3">
             {user?.user_metadata?.home_city === destination.id && (
               <div className="inline-flex items-center gap-1.5 rounded-full bg-emerald-700 px-3 py-1.5 font-extrabold text-white border border-emerald-200 shadow-lg shadow-emerald-950/40">
                 <House className="w-4 h-4" />{" "}
@@ -1919,7 +1928,7 @@ export default function DestinationDetails() {
               </div>
             )}
             <div className="flex items-center font-medium">
-              <MapPin className="w-4 h-4 mr-1 text-emerald-400" />{" "}
+              <MapPin className="w-4 h-4 mr-1 text-emerald-700 dark:text-emerald-300" />{" "}
               {locale === "ja"
                 ? parentDestination
                   ? `${getLocalizedPlace(parentDestination, locale).name}・${formatPrefecture(destination.prefecture, locale)}`
@@ -1951,7 +1960,7 @@ export default function DestinationDetails() {
                 search: location.search,
               }}
               data-testid="destination-part-of"
-              className="mb-3 inline-flex min-h-8 items-center text-sm font-semibold text-emerald-300 underline underline-offset-2 focus-visible:outline-2 focus-visible:outline-emerald-300"
+              className="mb-3 inline-flex min-h-8 items-center text-sm font-semibold text-emerald-700 dark:text-emerald-300 underline underline-offset-2 focus-visible:outline-2 focus-visible:outline-emerald-300"
             >
               {t("destination.heroFacts.partOf", { name: placeParent.name })}
             </Link>
@@ -2021,7 +2030,8 @@ export default function DestinationDetails() {
                   key={cat}
                   variant="outline"
                   // Phones show the first three tags; the rest wait for md.
-                  className={`${index < 3 ? "inline-flex" : "hidden md:inline-flex"} max-w-full text-white border-white/20 backdrop-blur-md bg-white/10 px-2.5 py-0.5 text-xs font-medium`}
+                  data-detail-tag
+                  className={`${index < 3 ? "inline-flex" : "hidden md:inline-flex"} max-w-full border-transparent bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200 px-2.5 py-0.5 text-xs font-medium`}
                 >
                   {localizePlaceLabel(cat, locale)}
                 </Badge>
@@ -2052,11 +2062,20 @@ export default function DestinationDetails() {
               {/* Primary CTA: Add to Itinerary (single dominant action) */}
               <button
                 onClick={handleAddToItinerary}
-                className="inline-flex min-h-11 min-w-0 flex-1 items-center justify-center gap-1.5 rounded-xl bg-emerald-700 px-4 py-2.5 text-sm font-semibold text-white shadow-md transition-all hover:bg-emerald-600 active:scale-95 sm:w-auto sm:flex-none"
+                className="inline-flex min-h-11 min-w-0 flex-1 items-center justify-center gap-1.5 rounded-control bg-emerald-700 px-3 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-emerald-800 active:bg-emerald-900 sm:w-auto sm:flex-none"
               >
                 <Plus className="h-4 w-4 shrink-0" />
                 {copy.addToItinerary}
               </button>
+              <BucketListButton
+                destinationId={destination.id}
+                destinationName={localizedDestination?.name || destination.name}
+                variant="chip"
+                addLabel={t("ui.save")}
+                removeLabel={t("ui.saved")}
+                className="min-h-11 shrink-0"
+              />
+
               <button
                 ref={secondaryActionsTriggerRef}
                 type="button"
@@ -2065,13 +2084,11 @@ export default function DestinationDetails() {
                 aria-label={t("ui.moreActions")}
                 title={t("ui.moreActions")}
                 onClick={() => setSecondaryActionsOpen((open) => !open)}
-                className="relative inline-flex size-11 shrink-0 items-center justify-center rounded-xl border border-white/20 bg-white/15 text-slate-100 backdrop-blur-md transition-all hover:bg-white/25 active:scale-95 sm:hidden"
+                className="relative inline-flex size-11 shrink-0 items-center justify-center rounded-control border border-input bg-background text-foreground transition-colors hover:bg-muted sm:hidden"
               >
                 <Ellipsis className="size-5" aria-hidden="true" />
-                {/* Saved, visited and compared are hidden while More is closed. */}
-                {(isFavorite(destination.id) ||
-                  isVisited(destination.id) ||
-                  isComparing(destination.id)) && (
+                {/* Visited and compared are hidden while More is closed. */}
+                {(isVisited(destination.id) || isComparing(destination.id)) && (
                   <span
                     data-testid="detail-more-state-dot"
                     aria-hidden="true"
@@ -2081,22 +2098,13 @@ export default function DestinationDetails() {
               </button>
             </div>
 
-            {/* Secondary actions: Save / Visited / Compare. Behind the More
+            {/* Secondary actions: Visited / Compare. Behind the More
                 button on phones; inline from sm up. */}
             <div
               id="detail-secondary-actions"
               data-open={secondaryActionsOpen}
-              className={`${secondaryActionsOpen ? "grid" : "hidden"} w-full grid-cols-3 gap-2 sm:flex sm:w-auto sm:items-center sm:gap-2`}
+              className={`${secondaryActionsOpen ? "grid" : "hidden"} w-full grid-cols-2 gap-2 sm:flex sm:w-auto sm:items-center sm:gap-2`}
             >
-              <BucketListButton
-                destinationId={destination.id}
-                destinationName={localizedDestination?.name || destination.name}
-                variant="chip"
-                addLabel={t("ui.save")}
-                removeLabel={t("ui.saved")}
-                className="w-full sm:w-auto"
-              />
-
               {/* Visited Toggle */}
               <button
                 type="button"
@@ -2117,10 +2125,10 @@ export default function DestinationDetails() {
                     ? `${t("ui.visited")} ${getVisitCount(destination.id)}`
                     : t("ui.markVisited")
                 }
-                className={`inline-flex items-center justify-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-semibold backdrop-blur-md transition-all active:scale-95 ${
+                className={`inline-flex items-center justify-center gap-1.5 min-h-11 rounded-control border px-3 py-2 text-xs font-semibold transition-colors ${
                   isVisited(destination.id)
                     ? "bg-emerald-700 text-white border-emerald-400 shadow-md"
-                    : "bg-white/15 hover:bg-white/25 text-slate-100 border-white/20"
+                    : "bg-background hover:bg-muted text-foreground border-input"
                 }`}
               >
                 <CheckCircle2
@@ -2159,10 +2167,10 @@ export default function DestinationDetails() {
                       ? "比較に追加"
                       : "Add to Compare"
                 }
-                className={`inline-flex items-center justify-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-semibold backdrop-blur-md transition-all active:scale-95 ${
+                className={`inline-flex items-center justify-center gap-1.5 min-h-11 rounded-control border px-3 py-2 text-xs font-semibold transition-colors ${
                   isComparing(destination.id)
                     ? "bg-indigo-600 text-white border-indigo-400 shadow-md"
-                    : "bg-white/15 hover:bg-white/25 text-slate-100 border-white/20"
+                    : "bg-background hover:bg-muted text-foreground border-input"
                 }`}
               >
                 <Scale
@@ -2174,13 +2182,6 @@ export default function DestinationDetails() {
               </button>
             </div>
           </div>
-          {/* Licence credit for the hero photo (most are CC BY / BY-SA). */}
-          {photoCredit && (
-            <PhotoCredit
-              credit={photoCredit}
-              subject={photoSubject(destination, locale)}
-            />
-          )}
         </div>
       </div>
 
