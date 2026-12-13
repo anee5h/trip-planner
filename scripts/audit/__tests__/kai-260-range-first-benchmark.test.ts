@@ -298,7 +298,16 @@ describe("KAI-260 range-first benchmark", () => {
     ) as Record<string, { boundedIds: readonly string[] }>;
     const current = classifyRangeDestinations(destinations);
     const transitions = findBoundedToUnavailableTransitions(baseline, current);
-    const explicitJustifications: Record<string, string> = {};
+    // nunobiki-ropeway was "not applicable" (counted as no admission). Its
+    // ¥2,500 round trip includes the herb garden and is priced once on
+    // nunobiki-herb-gardens, so it is left unknown here: ¥0 would understate a
+    // ropeway-only trip and a second price would double count a trip with both.
+    const explicitJustifications: Record<string, string> = Object.fromEntries(
+      ORIGINS.map((origin) => [
+        `${origin.key}:nunobiki-ropeway`,
+        "Combined ropeway and herb garden ticket is priced on nunobiki-herb-gardens; unknown here to avoid zero or double counting.",
+      ]),
+    );
     for (const origin of ORIGINS) {
       const fushimi = current[origin.key].find(
         (row) => row.id === "fushimi-inari-taisha",

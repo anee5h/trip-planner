@@ -9488,7 +9488,7 @@
       },
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "1e943dabc31ebd9d63f5caa2d86925e998a985a6c4e489138c1c773e4f8d004e",
-      "afterCanonicalSha256": "ca13aab28463b863348cf00c1499a659d92694cd0759d4d1b9812afa6b1e2d56",
+      "afterCanonicalSha256": "1090bba9a73e03b92ccb51a181ab2cce80311e021e78bc9012f1bb700bab98b4",
       "records": [
         {
           "id": "ashikaga-flower-park-tochigi",
@@ -10281,6 +10281,36 @@
           "id": "nunobiki-ropeway",
           "changes": [
             {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "unavailable"
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "no_single_admission_product",
+              "afterPresent": true,
+              "after": "price_variable_by_product"
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "not_applicable",
+              "afterPresent": true,
+              "after": "unavailable",
+              "beforeParentKeys": ["kind"],
+              "afterParentKeys": ["kind", "reason"]
+            },
+            {
+              "path": ["admission", "cost", "reason"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "price_variable_by_product"
+            },
+            {
               "path": ["admission", "scope"],
               "beforePresent": true,
               "before": "open_area",
@@ -10292,7 +10322,7 @@
               "beforePresent": true,
               "before": "The catalogue identity represents Nunobiki Ropeway as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
               "afterPresent": true,
-              "after": "The Nunobiki ropeway round trip (adult ¥2,500) includes herb garden entry and is priced once on nunobiki-herb-gardens to avoid counting it twice."
+              "after": "The Nunobiki ropeway round trip (adult ¥2,500, revised 2026-04-01) includes herb garden entry and is priced once, on nunobiki-herb-gardens. It is left unknown here so a trip with both records is not double counted and a ropeway-only trip is not shown as free."
             },
             {
               "path": ["admission", "sourceUrls"],
@@ -12143,6 +12173,13 @@
               "before": null,
               "afterPresent": true,
               "after": 3800
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "main_site_only"
             },
             {
               "path": ["admission", "basis"],

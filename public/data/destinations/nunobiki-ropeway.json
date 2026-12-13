@@ -200,14 +200,15 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "not_applicable",
+    "state": "unavailable",
     "provenance": "verified_source",
-    "reasonCode": "no_single_admission_product",
+    "reasonCode": "price_variable_by_product",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "unavailable",
+      "reason": "price_variable_by_product"
     },
     "scope": "general_entry",
-    "basis": "The Nunobiki ropeway round trip (adult ¥2,500) includes herb garden entry and is priced once on nunobiki-herb-gardens to avoid counting it twice.",
+    "basis": "The Nunobiki ropeway round trip (adult ¥2,500, revised 2026-04-01) includes herb garden entry and is priced once, on nunobiki-herb-gardens. It is left unknown here so a trip with both records is not double counted and a ropeway-only trip is not shown as free.",
     "sourceUrls": ["https://www.kobeherb.com/infomation/hours_fare/"],
     "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12

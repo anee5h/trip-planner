@@ -271,7 +271,7 @@
       "min": 3300,
       "max": 3800
     },
-    "scope": "general_entry",
+    "scope": "main_site_only",
     "basis": "Official Ghibli Park adult O-Sanpo Day Pass, Standard: ¥3,300 (weekday) to ¥3,800 (weekend/holiday). Standard covers only Grand Warehouse, Mononoke Village and Valley of Witches; Hill of Youth and Dondoko Forest need the Premium pass (¥7,300–¥7,800), which is not counted here.",
     "sourceUrls": ["https://ghibli-park.jp/en/"],
     "checkedAt": "2026-12-13",
