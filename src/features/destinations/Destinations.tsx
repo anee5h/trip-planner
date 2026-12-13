@@ -1537,8 +1537,19 @@ export default function Destinations() {
     );
   };
 
+  const showMapPill =
+    filteredAndSortedDestinations.length > 0 &&
+    (effectiveView === "grid" || effectiveView === "map");
+  const comparing = (compareList?.length ?? 0) > 0;
+
   return (
-    <div className="container mx-auto px-4 py-8 max-w-7xl">
+    <div
+      // The fixed Map pill (and the compare bar above it) float over the page
+      // on phones; pad the end so the last result scrolls clear of both.
+      className={`container mx-auto px-4 pt-8 max-w-7xl ${
+        showMapPill ? (comparing ? "pb-40" : "pb-24") : "pb-8"
+      } lg:pb-8`}
+    >
       <PageHeader
         title={t("ui.destinations")}
         description={t("ui.destinationsDescription")}
@@ -1942,30 +1953,29 @@ export default function Destinations() {
           />
         )}
       {/* Mobile: floating pill above the glass nav switches List and Map. */}
-      {filteredAndSortedDestinations.length > 0 &&
-        (effectiveView === "grid" || effectiveView === "map") && (
-          <button
-            type="button"
-            data-testid="explore-map-pill"
-            onClick={() => {
-              setHighlightedId(null);
-              setViewMode(effectiveView === "map" ? "split" : "map");
-            }}
-            // Clears the nav, and the consent bar while it is showing (KAI-454).
-            className={`fixed left-1/2 z-30 ${
-              (compareList?.length ?? 0) > 0
-                ? "bottom-[calc(var(--bottom-nav-offset)+var(--consent-banner-offset,0px)+5.5rem)]"
-                : "bottom-[calc(var(--bottom-nav-offset)+var(--consent-banner-offset,0px)+0.5rem)]"
-            } inline-flex min-h-11 -translate-x-1/2 items-center gap-2 rounded-full bg-slate-900 px-5 text-sm font-semibold text-white shadow-lg focus-visible:outline-2 focus-visible:outline-emerald-400 lg:hidden`}
-          >
-            {effectiveView === "map" ? (
-              <Grid className="size-4" aria-hidden="true" />
-            ) : (
-              <MapIcon className="size-4" aria-hidden="true" />
-            )}
-            {effectiveView === "map" ? t("ui.grid") : t("ui.map")}
-          </button>
-        )}
+      {showMapPill && (
+        <button
+          type="button"
+          data-testid="explore-map-pill"
+          onClick={() => {
+            setHighlightedId(null);
+            setViewMode(effectiveView === "map" ? "split" : "map");
+          }}
+          // Clears the nav, and the consent bar while it is showing (KAI-454).
+          className={`fixed left-1/2 z-30 ${
+            comparing
+              ? "bottom-[calc(var(--bottom-nav-offset)+var(--consent-banner-offset,0px)+5.5rem)]"
+              : "bottom-[calc(var(--bottom-nav-offset)+var(--consent-banner-offset,0px)+0.5rem)]"
+          } inline-flex min-h-11 -translate-x-1/2 items-center gap-2 rounded-full bg-slate-900 px-5 text-sm font-semibold text-white shadow-lg focus-visible:outline-2 focus-visible:outline-emerald-400 lg:hidden`}
+        >
+          {effectiveView === "map" ? (
+            <Grid className="size-4" aria-hidden="true" />
+          ) : (
+            <MapIcon className="size-4" aria-hidden="true" />
+          )}
+          {effectiveView === "map" ? t("ui.grid") : t("ui.map")}
+        </button>
+      )}
     </div>
   );
 }
