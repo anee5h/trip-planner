@@ -15,7 +15,7 @@ export function Skeleton({ className }: { className?: string }) {
 /** Matches DestinationCard final dimensions exactly */
 export function DestinationCardSkeleton() {
   return (
-    <div className="rounded-2xl p-4 space-y-3 bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm animate-pulse">
+    <div className="rounded-2xl p-4 space-y-3 bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm motion-safe:animate-pulse">
       <Skeleton className="h-60 sm:h-64 w-full rounded-xl" />
       <Skeleton className="h-6 w-3/4" />
       <Skeleton className="h-4 w-1/2" />
@@ -30,7 +30,7 @@ export function DestinationCardSkeleton() {
 /** Matches DestinationDetails page layout */
 export function DestinationDetailsSkeleton() {
   return (
-    <div className="bg-slate-50 dark:bg-background min-h-screen pb-20 animate-pulse">
+    <div className="bg-slate-50 dark:bg-background min-h-screen pb-20 motion-safe:animate-pulse">
       {/* Hero Banner Skeleton */}
       <div className="relative h-[380px] sm:h-[400px] md:h-[440px] w-full bg-slate-300 dark:bg-slate-800">
         <div className="absolute top-4 left-4 h-7 w-20 rounded-full bg-slate-400/40" />
@@ -68,7 +68,7 @@ export function DestinationDetailsSkeleton() {
 /** Matches CollectionDirectory card dimensions */
 export function CollectionCardSkeleton() {
   return (
-    <div className="rounded-card p-6 space-y-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm animate-pulse">
+    <div className="rounded-card p-6 space-y-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm motion-safe:animate-pulse">
       <div className="flex items-center justify-between">
         <Skeleton className="h-6 w-32 rounded-full" />
         <Skeleton className="h-5 w-24 rounded-full" />
@@ -83,7 +83,7 @@ export function CollectionCardSkeleton() {
 /** Matches stat card dimensions */
 export function StatCardSkeleton() {
   return (
-    <div className="rounded-2xl p-4 space-y-2 bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm animate-pulse">
+    <div className="rounded-2xl p-4 space-y-2 bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm motion-safe:animate-pulse">
       <Skeleton className="h-4 w-1/3" />
       <Skeleton className="h-8 w-1/2" />
       <Skeleton className="h-2 w-full rounded-full" />
