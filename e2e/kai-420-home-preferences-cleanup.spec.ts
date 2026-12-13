@@ -201,9 +201,12 @@ test.describe("KAI-420 homepage preference cleanup", () => {
 test("returns focus to the trip summary after Escape", async ({ page }) => {
   await page.goto("/");
   const summary = page.getByTestId("home-filter-summary");
+  await expect(summary).toContainText("2 people");
   await summary.focus();
   await summary.press("Enter");
   await expect(page.getByRole("dialog", { name: /Filters ·/ })).toBeVisible();
+  await page.getByRole("button", { name: "Increase party size" }).click();
   await page.keyboard.press("Escape");
   await expect(summary).toBeFocused();
+  await expect(summary).toContainText("2 people");
 });

@@ -151,6 +151,7 @@ function HomeSurface() {
     carMode,
     setCarMode,
 
+    appliedState,
     hasUserApplied,
     isDirty,
     applyPlannerState,
@@ -292,10 +293,13 @@ function HomeSurface() {
       ? t("origin.currentLocation")
       : getLocalizedStationLabel(homeStation, locale);
   const activeFilterCount =
-    Number(vibe !== "any") +
-    Number(partySize !== 2) +
-    Number(customBudgetCap !== undefined || budgetTier !== "standard") +
-    Number(!publicTransport || carMode !== "none");
+    Number(appliedState.vibe !== "any") +
+    Number(appliedState.partySize !== 2) +
+    Number(
+      appliedState.customBudgetCap !== undefined ||
+        appliedState.budgetTier !== "standard",
+    ) +
+    Number(!appliedState.publicTransport || appliedState.carMode !== "none");
 
   const renderWhenControls = () => (
     <div data-home-weather-shell>
@@ -505,21 +509,25 @@ function HomeSurface() {
               className="mt-2 flex min-h-11 flex-wrap items-center gap-2 text-xs text-slate-700 dark:text-slate-200"
             >
               <span className="rounded-lg bg-slate-100 px-2 py-1 dark:bg-slate-800">
-                {t("home.people", { count: partySize })}
+                {t("home.people", { count: appliedState.partySize })}
               </span>
               <span className="rounded-lg bg-slate-100 px-2 py-1 dark:bg-slate-800">
                 {t("home.budget")} ·{" "}
-                {customBudgetCap === undefined
-                  ? t(`home.budgets.${budgetTier}`)
+                {appliedState.customBudgetCap === undefined
+                  ? t(`home.budgets.${appliedState.budgetTier}`)
                   : t("home.customBudget.upToTotal", {
-                      amount: customBudgetCap.toLocaleString("ja-JP"),
+                      amount:
+                        appliedState.customBudgetCap.toLocaleString("ja-JP"),
                     })}
               </span>
               <span className="rounded-lg bg-slate-100 px-2 py-1 dark:bg-slate-800">
                 {[
-                  publicTransport && t("home.transportOptions.public"),
-                  carMode === "rental" && t("home.transportOptions.rentalCar"),
-                  carMode === "my_car" && t("home.transportOptions.myCar"),
+                  appliedState.publicTransport &&
+                    t("home.transportOptions.public"),
+                  appliedState.carMode === "rental" &&
+                    t("home.transportOptions.rentalCar"),
+                  appliedState.carMode === "my_car" &&
+                    t("home.transportOptions.myCar"),
                 ]
                   .filter(Boolean)
                   .join(" + ") || t("home.transportOptions.none")}
