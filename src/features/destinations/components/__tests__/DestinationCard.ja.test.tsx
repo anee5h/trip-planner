@@ -131,6 +131,8 @@ describe("DestinationCard — Japanese Localization", () => {
       "訪問済み",
     );
     expect(frame.innerHTML).toContain("whitespace-normal");
+    // Badge is h-5 by default; a wrapped label needs the height to grow.
+    expect(frame.innerHTML).toContain("h-auto");
     tripStoreState.visited = false;
   });
 

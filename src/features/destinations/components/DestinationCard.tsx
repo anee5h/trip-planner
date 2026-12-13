@@ -625,7 +625,7 @@ function DestinationCard({
           // The badge stays inside the image: it wraps instead of outgrowing a
           // narrow thumbnail, and the scrim is light so the photo stays readable.
           <div className="absolute inset-0 flex items-center justify-center overflow-hidden bg-slate-900/15 p-1.5 dark:bg-transparent">
-            <Badge className="max-w-full whitespace-normal border-none bg-emerald-700/90 px-2 py-1 text-center text-xs leading-tight text-white shadow-lg md:px-3 md:py-1.5 md:text-sm">
+            <Badge className="h-auto max-w-full whitespace-normal border-none bg-emerald-700/90 px-2 py-1 text-center text-xs leading-tight text-white shadow-lg md:px-3 md:py-1.5 md:text-sm">
               <CheckCircle2 className="mr-1 size-3.5 shrink-0 md:mr-1.5 md:size-4" />
               <span className="min-w-0 break-words">
                 {cardCopy.alreadyVisited}
