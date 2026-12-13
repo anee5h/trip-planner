@@ -9245,16 +9245,8 @@
         "status": "Open for review",
         "url": "https://github.com/anee5h/trip-planner/pull/694"
       },
-      "reason": "Correct wrong or outdated admission (Enoshima Aquarium, Hiroshima Peace Memorial Museum, Nakijin Castle, Nagoya Castle, Shuri Castle), add bounded yen ranges to variable-price flagship attractions, and replace source_missing admission on the Nagano/Gunma batch.",
+      "reason": "Correct wrong or outdated admission (Enoshima Aquarium, Hiroshima Peace Memorial Museum, Nakijin Castle, Nagoya Castle, Shuri Castle), add bounded yen ranges to variable-price attractions where the operator publishes a general-entry range, and replace source_missing admission on the Nagano/Gunma batch where a page states the price. Records without a page-level source were left as before.",
       "sources": [
-        {
-          "url": "https://www.haruna.or.jp/",
-          "checkedOn": "2026-12-13"
-        },
-        {
-          "url": "https://www.takaragawa.com/",
-          "checkedOn": "2026-12-13"
-        },
         {
           "url": "https://en.jigokudani-yaenkoen.co.jp/",
           "checkedOn": "2026-12-13"
@@ -9264,15 +9256,11 @@
           "checkedOn": "2026-12-13"
         },
         {
-          "url": "https://gala.co.jp/",
+          "url": "https://ganshoin.com/",
           "checkedOn": "2026-12-13"
         },
         {
           "url": "https://ghibli-park.jp/en/",
-          "checkedOn": "2026-12-13"
-        },
-        {
-          "url": "https://hirugamionsen.jp/",
           "checkedOn": "2026-12-13"
         },
         {
@@ -9281,6 +9269,10 @@
         },
         {
           "url": "https://iwatake-mountain-resort.com/",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://iwatake-mountain-resort.com/rates/",
           "checkedOn": "2026-12-13"
         },
         {
@@ -9297,10 +9289,6 @@
         },
         {
           "url": "https://kyu-mikasa-hotel.jp/",
-          "checkedOn": "2026-12-13"
-        },
-        {
-          "url": "https://nakka-art.jp/en/visit-en/info-en/",
           "checkedOn": "2026-12-13"
         },
         {
@@ -9328,11 +9316,7 @@
           "checkedOn": "2026-12-13"
         },
         {
-          "url": "https://tokyo-joypolis.com/",
-          "checkedOn": "2026-12-13"
-        },
-        {
-          "url": "https://www.akagijinja.jp/",
+          "url": "https://tokyo-joypolis.com/ticket/index.html",
           "checkedOn": "2026-12-13"
         },
         {
@@ -9348,19 +9332,7 @@
           "checkedOn": "2026-12-13"
         },
         {
-          "url": "https://www.daiowasabi.co.jp/",
-          "checkedOn": "2026-12-13"
-        },
-        {
-          "url": "https://www.daruma.or.jp/",
-          "checkedOn": "2026-12-13"
-        },
-        {
           "url": "https://www.ehime-art.jp/en/guide",
-          "checkedOn": "2026-12-13"
-        },
-        {
-          "url": "https://www.enjoy-minakami.jp/",
           "checkedOn": "2026-12-13"
         },
         {
@@ -9372,27 +9344,11 @@
           "checkedOn": "2026-12-13"
         },
         {
-          "url": "https://www.gansho-in.or.jp/",
-          "checkedOn": "2026-12-13"
-        },
-        {
           "url": "https://www.hiroshima-museum.jp/en/",
           "checkedOn": "2026-12-13"
         },
         {
-          "url": "https://www.kusatsu-onsen.ne.jp/",
-          "checkedOn": "2026-12-13"
-        },
-        {
           "url": "https://www.legoland.jp/en/tickets/",
-          "checkedOn": "2026-12-13"
-        },
-        {
-          "url": "https://www.makino.or.jp/multilingual/?lang=en",
-          "checkedOn": "2026-12-13"
-        },
-        {
-          "url": "https://www.manzaonsen.gr.jp/",
           "checkedOn": "2026-12-13"
         },
         {
@@ -9412,10 +9368,6 @@
           "checkedOn": "2026-12-13"
         },
         {
-          "url": "https://www.numata-kankou.jp/",
-          "checkedOn": "2026-12-13"
-        },
-        {
           "url": "https://www.princehotels.co.jp/amuse/onioshidashi/history/",
           "checkedOn": "2026-12-13"
         },
@@ -9425,10 +9377,6 @@
         },
         {
           "url": "https://www.ryusenjinoyu.com/spametsaotaka/info",
-          "checkedOn": "2026-12-13"
-        },
-        {
-          "url": "https://www.shibuonsen.net/",
           "checkedOn": "2026-12-13"
         },
         {
@@ -9452,15 +9400,7 @@
           "checkedOn": "2026-12-13"
         },
         {
-          "url": "https://www.togakushi-jinja.jp/",
-          "checkedOn": "2026-12-13"
-        },
-        {
           "url": "https://www.tokyodisneyresort.jp/en/ticket/index.html",
-          "checkedOn": "2026-12-13"
-        },
-        {
-          "url": "https://www.tomioka-silk.jp/",
           "checkedOn": "2026-12-13"
         },
         {
@@ -9482,10 +9422,6 @@
         {
           "url": "https://www.yanagawakk.co.jp/",
           "checkedOn": "2026-12-13"
-        },
-        {
-          "url": "https://www.zenkoji.jp/",
-          "checkedOn": "2026-12-13"
         }
       ],
       "validation": {
@@ -9500,7 +9436,7 @@
       },
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "1e943dabc31ebd9d63f5caa2d86925e998a985a6c4e489138c1c773e4f8d004e",
-      "afterCanonicalSha256": "c4826adfe045f54dd758477456bc8421de896ba3b2db5472d770bfb617e2b9d0",
+      "afterCanonicalSha256": "380f084e1f2f33a0b20c36c967cabf6552ff6a1936689f659cf21f6ea09bfc68",
       "records": [
         {
           "id": "ashikaga-flower-park-tochigi",
@@ -9519,7 +9455,7 @@
               "beforePresent": false,
               "before": null,
               "afterPresent": true,
-              "after": 1200
+              "after": 500
             },
             {
               "path": ["admission", "cost", "max"],
@@ -9533,7 +9469,7 @@
               "beforePresent": true,
               "before": "Official operator states admission is decided daily and varies with flower bloom; the current page also distinguishes the free shopping area.",
               "afterPresent": true,
-              "after": "Official Ashikaga Flower Park bloom-dependent adult daytime admission ranges ¥1,200–¥2,300 across seasons (evening illumination ¥1,500–¥1,800)."
+              "after": "Official Ashikaga Flower Park adult daytime admission ¥500 (December listing) to ¥2,300 (peak bloom). Evening illumination (¥1,500–¥1,800) is a separate product."
             },
             {
               "path": ["admission", "checkedAt"],
@@ -9746,48 +9682,6 @@
           ]
         },
         {
-          "id": "gala-yuzawa",
-          "changes": [
-            {
-              "path": ["admission", "cost", "kind"],
-              "beforePresent": true,
-              "before": "variable",
-              "afterPresent": true,
-              "after": "bounded",
-              "beforeParentKeys": ["kind"],
-              "afterParentKeys": ["kind", "min", "max"]
-            },
-            {
-              "path": ["admission", "cost", "min"],
-              "beforePresent": false,
-              "before": null,
-              "afterPresent": true,
-              "after": 7500
-            },
-            {
-              "path": ["admission", "cost", "max"],
-              "beforePresent": false,
-              "before": null,
-              "afterPresent": true,
-              "after": 8000
-            },
-            {
-              "path": ["admission", "basis"],
-              "beforePresent": true,
-              "before": "Official operator separates seasonal summer/winter, gondola, lift, activity, rental, and school products; no single admission price represents the destination.",
-              "afterPresent": true,
-              "after": "Official GALA Yuzawa Snow Resort adult 1-Day Gondola & Lift ticket: ¥7,500 online advance / ¥8,000 counter."
-            },
-            {
-              "path": ["admission", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-28",
-              "afterPresent": true,
-              "after": "2026-12-13"
-            }
-          ]
-        },
-        {
           "id": "harry-potter-studio",
           "changes": [
             {
@@ -9902,7 +9796,7 @@
               "beforePresent": true,
               "before": "The catalogue identity represents Hiroshima Peace Memorial Museum as an area/landscape/aggregate rather than one coherent required admission product. Official evidence was reviewed for the identity; optional facilities, rides, transport, purchases, donations, and events are not promoted as admission.",
               "afterPresent": true,
-              "after": "Official Hiroshima Peace Memorial Museum visitor guide: adult individual admission ¥200; fixed museum entry."
+              "after": "Official Hiroshima Peace Memorial Museum visitor guide: adult individual admission ¥200. This record is the museum; the surrounding Peace Memorial Park is free and is a separate record (hiroshima-peace-memorial-park)."
             },
             {
               "path": ["admission", "checkedAt"],
@@ -9917,6 +9811,41 @@
           "id": "joypolis",
           "changes": [
             {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "variable_price",
+              "afterPresent": true,
+              "after": "verified_paid",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "price_variable_by_product",
+              "afterPresent": false,
+              "after": null
+            },
+            {
               "path": ["admission", "cost", "kind"],
               "beforePresent": true,
               "before": "variable",
@@ -9930,21 +9859,28 @@
               "beforePresent": false,
               "before": null,
               "afterPresent": true,
-              "after": 5700
+              "after": 1700
             },
             {
               "path": ["admission", "cost", "max"],
               "beforePresent": false,
               "before": null,
               "afterPresent": true,
-              "after": 6000
+              "after": 1700
             },
             {
               "path": ["admission", "basis"],
               "beforePresent": true,
               "before": "Official operator publishes date-specific admission/pass products and revised prices; bundled attraction passports are not scalarized.",
               "afterPresent": true,
-              "after": "Official Tokyo Joypolis adult (18+) Passport (admission + unlimited rides): ¥6,000 standard counter / ¥5,700 advance online."
+              "after": "Official Tokyo Joypolis ticket table: adult (18+) admission ¥1,700. The all-rides Passport (¥6,000 at the counter) is an optional upgrade and is not counted."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://tokyo-joypolis.com/"],
+              "afterPresent": true,
+              "after": ["https://tokyo-joypolis.com/ticket/index.html"]
             },
             {
               "path": ["admission", "checkedAt"],
@@ -10361,55 +10297,6 @@
               "path": ["admission", "checkedAt"],
               "beforePresent": true,
               "before": "2026-08-28",
-              "afterPresent": true,
-              "after": "2026-12-13"
-            }
-          ]
-        },
-        {
-          "id": "nakanoshima-museum-art-osaka",
-          "changes": [
-            {
-              "path": ["admission", "reasonCode"],
-              "beforePresent": true,
-              "before": "price_variable_by_product",
-              "afterPresent": true,
-              "after": "exhibition_dependent_pricing"
-            },
-            {
-              "path": ["admission", "cost", "kind"],
-              "beforePresent": true,
-              "before": "variable",
-              "afterPresent": true,
-              "after": "bounded",
-              "beforeParentKeys": ["kind"],
-              "afterParentKeys": ["kind", "min", "max"]
-            },
-            {
-              "path": ["admission", "cost", "min"],
-              "beforePresent": false,
-              "before": null,
-              "afterPresent": true,
-              "after": 1500
-            },
-            {
-              "path": ["admission", "cost", "max"],
-              "beforePresent": false,
-              "before": null,
-              "afterPresent": true,
-              "after": 2200
-            },
-            {
-              "path": ["admission", "basis"],
-              "beforePresent": true,
-              "before": "Official Nakanoshima Museum of Art visitor page explicitly states admission fees are set separately for each exhibition; no scalar or invented range is stored.",
-              "afterPresent": true,
-              "after": "Official Nakanoshima Museum of Art, Osaka visitor guide: admission is set per special exhibition, typically ¥1,500–¥2,200 for adults."
-            },
-            {
-              "path": ["admission", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-29",
               "afterPresent": true,
               "after": "2026-12-13"
             }
@@ -10933,90 +10820,6 @@
           ]
         },
         {
-          "id": "makino-botanical-garden",
-          "changes": [
-            {
-              "path": ["admission", "state"],
-              "beforePresent": true,
-              "before": "variable_price",
-              "afterPresent": true,
-              "after": "verified_paid",
-              "beforeParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "cost",
-                "scope",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ],
-              "afterParentKeys": [
-                "state",
-                "provenance",
-                "cost",
-                "scope",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ]
-            },
-            {
-              "path": ["admission", "reasonCode"],
-              "beforePresent": true,
-              "before": "price_variable_by_product",
-              "afterPresent": false,
-              "after": null
-            },
-            {
-              "path": ["admission", "cost", "kind"],
-              "beforePresent": true,
-              "before": "open_ended",
-              "afterPresent": true,
-              "after": "bounded",
-              "beforeParentKeys": ["kind", "from"],
-              "afterParentKeys": ["kind", "min", "max"]
-            },
-            {
-              "path": ["admission", "cost", "from"],
-              "beforePresent": true,
-              "before": 850,
-              "afterPresent": false,
-              "after": null
-            },
-            {
-              "path": ["admission", "cost", "min"],
-              "beforePresent": false,
-              "before": null,
-              "afterPresent": true,
-              "after": 850
-            },
-            {
-              "path": ["admission", "cost", "max"],
-              "beforePresent": false,
-              "before": null,
-              "afterPresent": true,
-              "after": 850
-            },
-            {
-              "path": ["admission", "basis"],
-              "beforePresent": true,
-              "before": "Official garden guide lists adult admission at ¥850 and states fees may change during special exhibitions; no upper bound is published.",
-              "afterPresent": true,
-              "after": "Official Kochi Prefectural Makino Botanical Garden guide: standard adult admission ¥850."
-            },
-            {
-              "path": ["admission", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-28",
-              "afterPresent": true,
-              "after": "2026-12-13"
-            }
-          ]
-        },
-        {
           "id": "shikisai-no-oka",
           "changes": [
             {
@@ -11292,14 +11095,14 @@
               "beforePresent": false,
               "before": null,
               "afterPresent": true,
-              "after": 7800
+              "after": 3800
             },
             {
               "path": ["admission", "basis"],
               "beforePresent": true,
               "before": "Official operator publishes ticket options, facility combinations, and date/calendar-dependent products; no single scalar is promoted.",
               "afterPresent": true,
-              "after": "Official Ghibli Park adult O-Sanpo Day Pass range: Standard ¥3,300 (weekday)–¥3,800 (weekend/holiday) and Premium ¥7,300–¥7,800."
+              "after": "Official Ghibli Park adult O-Sanpo Day Pass, Standard: ¥3,300 (weekday) to ¥3,800 (weekend/holiday). The Premium pass (¥7,300–¥7,800) is an upgrade and is not counted."
             },
             {
               "path": ["admission", "checkedAt"],
@@ -11449,55 +11252,6 @@
           ]
         },
         {
-          "id": "zenkoji-temple",
-          "changes": [
-            {
-              "path": ["admission", "state"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable"
-            },
-            {
-              "path": ["admission", "reasonCode"],
-              "beforePresent": true,
-              "before": "source_missing",
-              "afterPresent": true,
-              "after": "free_area_with_optional_paid_components"
-            },
-            {
-              "path": ["admission", "cost", "kind"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable",
-              "beforeParentKeys": ["kind", "reason"],
-              "afterParentKeys": ["kind"]
-            },
-            {
-              "path": ["admission", "cost", "reason"],
-              "beforePresent": true,
-              "before": "source_missing",
-              "afterPresent": false,
-              "after": null
-            },
-            {
-              "path": ["admission", "basis"],
-              "beforePresent": true,
-              "before": "The official destination source was reviewed for identity and visitor access, but no current ordinary individual admission value was promoted without a dedicated fee source.",
-              "afterPresent": true,
-              "after": "Official Zenko-ji Temple guide: temple grounds and outer hall are free; inner sanctuary (Naijin) and underground passage require a separate optional ticket."
-            },
-            {
-              "path": ["admission", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-31",
-              "afterPresent": true,
-              "after": "2026-12-13"
-            }
-          ]
-        },
-        {
           "id": "jigokudani-monkey-park",
           "changes": [
             {
@@ -11561,55 +11315,6 @@
           ]
         },
         {
-          "id": "togakushi-shrine",
-          "changes": [
-            {
-              "path": ["admission", "state"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable"
-            },
-            {
-              "path": ["admission", "reasonCode"],
-              "beforePresent": true,
-              "before": "source_missing",
-              "afterPresent": true,
-              "after": "free_area_with_optional_paid_components"
-            },
-            {
-              "path": ["admission", "cost", "kind"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable",
-              "beforeParentKeys": ["kind", "reason"],
-              "afterParentKeys": ["kind"]
-            },
-            {
-              "path": ["admission", "cost", "reason"],
-              "beforePresent": true,
-              "before": "source_missing",
-              "afterPresent": false,
-              "after": null
-            },
-            {
-              "path": ["admission", "basis"],
-              "beforePresent": true,
-              "before": "The official destination source was reviewed for identity and visitor access, but no current ordinary individual admission value was promoted without a dedicated fee source.",
-              "afterPresent": true,
-              "after": "Official Togakushi Shrine guide: open shrine grounds across the five shrines have no required general admission ticket."
-            },
-            {
-              "path": ["admission", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-31",
-              "afterPresent": true,
-              "after": "2026-12-13"
-            }
-          ]
-        },
-        {
           "id": "hakuba-iwatake-mountain-resort",
           "changes": [
             {
@@ -11654,14 +11359,24 @@
               "beforePresent": false,
               "before": null,
               "afterPresent": true,
-              "after": 2900
+              "after": 3300
             },
             {
               "path": ["admission", "basis"],
               "beforePresent": true,
               "before": "The official destination source was reviewed for identity and visitor access, but no current ordinary individual admission value was promoted without a dedicated fee source.",
               "afterPresent": true,
-              "after": "Official Hakuba Iwatake Mountain Resort adult sightseeing/gondola admission ranges ¥2,400–¥2,900 (green-season resort ticket with gondola and 5-line South Lift ¥2,900)."
+              "after": "Official Hakuba Iwatake Mountain Resort: green-season adult gondola/resort tickets from ¥2,400, and winter individual adult sightseeing gondola round trip ¥3,300. Ski lift tickets are not counted."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://iwatake-mountain-resort.com/"],
+              "afterPresent": true,
+              "after": [
+                "https://iwatake-mountain-resort.com/",
+                "https://iwatake-mountain-resort.com/rates/"
+              ]
             },
             {
               "path": ["admission", "checkedAt"],
@@ -11736,228 +11451,6 @@
           ]
         },
         {
-          "id": "daio-wasabi-farm",
-          "changes": [
-            {
-              "path": ["admission", "state"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "verified_free",
-              "beforeParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "cost",
-                "scope",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ],
-              "afterParentKeys": [
-                "state",
-                "provenance",
-                "cost",
-                "scope",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ]
-            },
-            {
-              "path": ["admission", "reasonCode"],
-              "beforePresent": true,
-              "before": "source_missing",
-              "afterPresent": false,
-              "after": null
-            },
-            {
-              "path": ["admission", "cost", "kind"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "bounded",
-              "beforeParentKeys": ["kind", "reason"],
-              "afterParentKeys": ["kind", "min", "max"]
-            },
-            {
-              "path": ["admission", "cost", "reason"],
-              "beforePresent": true,
-              "before": "source_missing",
-              "afterPresent": false,
-              "after": null
-            },
-            {
-              "path": ["admission", "cost", "min"],
-              "beforePresent": false,
-              "before": null,
-              "afterPresent": true,
-              "after": 0
-            },
-            {
-              "path": ["admission", "cost", "max"],
-              "beforePresent": false,
-              "before": null,
-              "afterPresent": true,
-              "after": 0
-            },
-            {
-              "path": ["admission", "basis"],
-              "beforePresent": true,
-              "before": "The official destination source was reviewed for identity and visitor access, but no current ordinary individual admission value was promoted without a dedicated fee source.",
-              "afterPresent": true,
-              "after": "FREE_ENTRY: Official Daio Wasabi Farm visitor guide confirms admission to the farm grounds is free of charge."
-            },
-            {
-              "path": ["admission", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-31",
-              "afterPresent": true,
-              "after": "2026-12-13"
-            }
-          ]
-        },
-        {
-          "id": "kusatsu-yubatake",
-          "changes": [
-            {
-              "path": ["admission", "state"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable",
-              "beforeParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "scope",
-                "cost",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ],
-              "afterParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "cost",
-                "scope",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ]
-            },
-            {
-              "path": ["admission", "reasonCode"],
-              "beforePresent": true,
-              "before": "source_missing",
-              "afterPresent": true,
-              "after": "no_single_admission_product"
-            },
-            {
-              "path": ["admission", "cost", "kind"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable"
-            },
-            {
-              "path": ["admission", "basis"],
-              "beforePresent": true,
-              "before": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
-              "afterPresent": true,
-              "after": "Official Kusatsu Onsen tourism guide: Yubatake is a free public hot-spring square with no admission gate."
-            },
-            {
-              "path": ["admission", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-31",
-              "afterPresent": true,
-              "after": "2026-12-13"
-            }
-          ]
-        },
-        {
-          "id": "sainokawara-park",
-          "changes": [
-            {
-              "path": ["content", "en", "reservation"],
-              "beforePresent": true,
-              "before": "Reservation requirements are unverified; check the official source before visiting.",
-              "afterPresent": true,
-              "after": "Open access; no entrance reservation required."
-            },
-            {
-              "path": ["admission", "state"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable",
-              "beforeParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "scope",
-                "cost",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ],
-              "afterParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "cost",
-                "scope",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ]
-            },
-            {
-              "path": ["admission", "reasonCode"],
-              "beforePresent": true,
-              "before": "source_missing",
-              "afterPresent": true,
-              "after": "free_area_with_optional_paid_components"
-            },
-            {
-              "path": ["admission", "cost", "kind"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable"
-            },
-            {
-              "path": ["admission", "basis"],
-              "beforePresent": true,
-              "before": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
-              "afterPresent": true,
-              "after": "Official Kusatsu Onsen tourism guide: Sainokawara Park walking grounds are free; the open-air bath facility inside the park is separately ticketed."
-            },
-            {
-              "path": ["admission", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-31",
-              "afterPresent": true,
-              "after": "2026-12-13"
-            },
-            {
-              "path": ["reservation"],
-              "beforePresent": true,
-              "before": "Reservation requirements are unverified; check the official source before visiting.",
-              "afterPresent": true,
-              "after": "Open access; no entrance reservation required."
-            }
-          ]
-        },
-        {
           "id": "mt-tanigawa",
           "changes": [
             {
@@ -12010,7 +11503,7 @@
               "beforePresent": false,
               "before": null,
               "afterPresent": true,
-              "after": 2100
+              "after": 2800
             },
             {
               "path": ["admission", "cost", "max"],
@@ -12024,7 +11517,7 @@
               "beforePresent": true,
               "before": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
               "afterPresent": true,
-              "after": "Official Tanigawadake Joch (Ropeway) fare table: adult round-trip ropeway ¥2,100; combined ropeway and upper sightseeing lift packages up to ¥3,600."
+              "after": "Official Tanigawadake Ropeway winter 2026-27 fare table (rates D to S): adult round trip ¥2,800–¥3,600. The optional upper sightseeing lift (ropeway plus lift up to ¥4,500) is not counted. Winter fares only; other seasons not checked."
             },
             {
               "path": ["admission", "checkedAt"],
@@ -12102,130 +11595,6 @@
               "before": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
               "afterPresent": true,
               "after": "Official Takaragawa Onsen Osenkaku day-use bathing guide: adult fee ¥2,000 (includes required bath attire for mixed-gender baths)."
-            },
-            {
-              "path": ["admission", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-31",
-              "afterPresent": true,
-              "after": "2026-12-13"
-            }
-          ]
-        },
-        {
-          "id": "haruna-shrine",
-          "changes": [
-            {
-              "path": ["admission", "state"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable",
-              "beforeParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "scope",
-                "cost",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ],
-              "afterParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "cost",
-                "scope",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ]
-            },
-            {
-              "path": ["admission", "reasonCode"],
-              "beforePresent": true,
-              "before": "source_missing",
-              "afterPresent": true,
-              "after": "free_area_with_optional_paid_components"
-            },
-            {
-              "path": ["admission", "cost", "kind"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable"
-            },
-            {
-              "path": ["admission", "basis"],
-              "beforePresent": true,
-              "before": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
-              "afterPresent": true,
-              "after": "Official Haruna Shrine guide: open shrine grounds have no required general admission ticket."
-            },
-            {
-              "path": ["admission", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-31",
-              "afterPresent": true,
-              "after": "2026-12-13"
-            }
-          ]
-        },
-        {
-          "id": "shorinzan-darumaji",
-          "changes": [
-            {
-              "path": ["admission", "state"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable",
-              "beforeParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "scope",
-                "cost",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ],
-              "afterParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "cost",
-                "scope",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ]
-            },
-            {
-              "path": ["admission", "reasonCode"],
-              "beforePresent": true,
-              "before": "source_missing",
-              "afterPresent": true,
-              "after": "free_area_with_optional_paid_components"
-            },
-            {
-              "path": ["admission", "cost", "kind"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable"
-            },
-            {
-              "path": ["admission", "basis"],
-              "beforePresent": true,
-              "before": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
-              "afterPresent": true,
-              "after": "Official Shorinzan Darumaji Temple guide: temple grounds and worship areas are open with no required general admission ticket."
             },
             {
               "path": ["admission", "checkedAt"],
@@ -12401,68 +11770,6 @@
           ]
         },
         {
-          "id": "shibu-onsen",
-          "changes": [
-            {
-              "path": ["admission", "state"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable",
-              "beforeParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "scope",
-                "cost",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ],
-              "afterParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "cost",
-                "scope",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ]
-            },
-            {
-              "path": ["admission", "reasonCode"],
-              "beforePresent": true,
-              "before": "source_missing",
-              "afterPresent": true,
-              "after": "no_single_admission_product"
-            },
-            {
-              "path": ["admission", "cost", "kind"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable"
-            },
-            {
-              "path": ["admission", "basis"],
-              "beforePresent": true,
-              "before": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
-              "afterPresent": true,
-              "after": "Official Shibu Onsen association guide: hot-spring town district with no single admission ticket; public bath access is via ryokan stays or day-use facilities."
-            },
-            {
-              "path": ["admission", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-31",
-              "afterPresent": true,
-              "after": "2026-12-13"
-            }
-          ]
-        },
-        {
           "id": "anrakuji-temple-ueda",
           "changes": [
             {
@@ -12529,130 +11836,6 @@
               "before": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
               "afterPresent": true,
               "after": "Official Bessho Onsen / Anrakuji Temple visitor guide: adult admission ¥300 for the pagoda grounds."
-            },
-            {
-              "path": ["admission", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-31",
-              "afterPresent": true,
-              "after": "2026-12-13"
-            }
-          ]
-        },
-        {
-          "id": "kitamuki-kannon",
-          "changes": [
-            {
-              "path": ["admission", "state"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable",
-              "beforeParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "scope",
-                "cost",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ],
-              "afterParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "cost",
-                "scope",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ]
-            },
-            {
-              "path": ["admission", "reasonCode"],
-              "beforePresent": true,
-              "before": "source_missing",
-              "afterPresent": true,
-              "after": "free_area_with_optional_paid_components"
-            },
-            {
-              "path": ["admission", "cost", "kind"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable"
-            },
-            {
-              "path": ["admission", "basis"],
-              "beforePresent": true,
-              "before": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
-              "afterPresent": true,
-              "after": "Official Bessho Onsen guide: Kitamuki Kannon temple grounds are open with no required general admission ticket."
-            },
-            {
-              "path": ["admission", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-31",
-              "afterPresent": true,
-              "after": "2026-12-13"
-            }
-          ]
-        },
-        {
-          "id": "hirugami-onsen",
-          "changes": [
-            {
-              "path": ["admission", "state"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable",
-              "beforeParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "scope",
-                "cost",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ],
-              "afterParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "cost",
-                "scope",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ]
-            },
-            {
-              "path": ["admission", "reasonCode"],
-              "beforePresent": true,
-              "before": "source_missing",
-              "afterPresent": true,
-              "after": "no_single_admission_product"
-            },
-            {
-              "path": ["admission", "cost", "kind"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable"
-            },
-            {
-              "path": ["admission", "basis"],
-              "beforePresent": true,
-              "before": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
-              "afterPresent": true,
-              "after": "Official Hirugami Onsen guide: hot-spring resort village with no single admission ticket; bathing fees vary by ryokan or day-use bath."
             },
             {
               "path": ["admission", "checkedAt"],
@@ -12793,145 +11976,28 @@
               "beforePresent": false,
               "before": null,
               "afterPresent": true,
-              "after": 500
+              "after": 600
             },
             {
               "path": ["admission", "cost", "max"],
               "beforePresent": false,
               "before": null,
               "afterPresent": true,
-              "after": 500
+              "after": 600
             },
             {
               "path": ["admission", "basis"],
               "beforePresent": true,
               "before": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
               "afterPresent": true,
-              "after": "Official Gansho-in Temple (Obuse) visitor guide: adult general admission ¥500."
+              "after": "Official Gansho-in Temple guide: general admission ¥600 for the main hall (ceiling painting); the garden is free."
             },
             {
-              "path": ["admission", "checkedAt"],
+              "path": ["admission", "sourceUrls"],
               "beforePresent": true,
-              "before": "2026-08-31",
+              "before": ["https://www.gansho-in.or.jp/"],
               "afterPresent": true,
-              "after": "2026-12-13"
-            }
-          ]
-        },
-        {
-          "id": "doai-station",
-          "changes": [
-            {
-              "path": ["admission", "state"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable",
-              "beforeParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "scope",
-                "cost",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ],
-              "afterParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "cost",
-                "scope",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ]
-            },
-            {
-              "path": ["admission", "reasonCode"],
-              "beforePresent": true,
-              "before": "source_missing",
-              "afterPresent": true,
-              "after": "no_single_admission_product"
-            },
-            {
-              "path": ["admission", "cost", "kind"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable"
-            },
-            {
-              "path": ["admission", "basis"],
-              "beforePresent": true,
-              "before": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
-              "afterPresent": true,
-              "after": "JR Joetsu Line railway station; no attraction admission ticket (standard railway fare applies if riding trains)."
-            },
-            {
-              "path": ["admission", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-31",
-              "afterPresent": true,
-              "after": "2026-12-13"
-            }
-          ]
-        },
-        {
-          "id": "myogi-shrine",
-          "changes": [
-            {
-              "path": ["admission", "state"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable",
-              "beforeParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "scope",
-                "cost",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ],
-              "afterParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "cost",
-                "scope",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ]
-            },
-            {
-              "path": ["admission", "reasonCode"],
-              "beforePresent": true,
-              "before": "source_missing",
-              "afterPresent": true,
-              "after": "free_area_with_optional_paid_components"
-            },
-            {
-              "path": ["admission", "cost", "kind"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable"
-            },
-            {
-              "path": ["admission", "basis"],
-              "beforePresent": true,
-              "before": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
-              "afterPresent": true,
-              "after": "Official Myogi Shrine visitor guide: open shrine grounds have no required general admission ticket."
+              "after": ["https://ganshoin.com/"]
             },
             {
               "path": ["admission", "checkedAt"],
@@ -13009,192 +12075,6 @@
               "before": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
               "afterPresent": true,
               "after": "Official Usui Pass Railway Heritage Park fee page: adult (junior high+) admission ¥900."
-            },
-            {
-              "path": ["admission", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-31",
-              "afterPresent": true,
-              "after": "2026-12-13"
-            }
-          ]
-        },
-        {
-          "id": "oigami-onsen",
-          "changes": [
-            {
-              "path": ["admission", "state"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable",
-              "beforeParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "scope",
-                "cost",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ],
-              "afterParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "cost",
-                "scope",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ]
-            },
-            {
-              "path": ["admission", "reasonCode"],
-              "beforePresent": true,
-              "before": "source_missing",
-              "afterPresent": true,
-              "after": "no_single_admission_product"
-            },
-            {
-              "path": ["admission", "cost", "kind"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable"
-            },
-            {
-              "path": ["admission", "basis"],
-              "beforePresent": true,
-              "before": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
-              "afterPresent": true,
-              "after": "Official Numata / Oigami Onsen tourism guide: hot-spring resort town with no single admission ticket."
-            },
-            {
-              "path": ["admission", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-31",
-              "afterPresent": true,
-              "after": "2026-12-13"
-            }
-          ]
-        },
-        {
-          "id": "manza-onsen",
-          "changes": [
-            {
-              "path": ["admission", "state"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable",
-              "beforeParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "scope",
-                "cost",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ],
-              "afterParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "cost",
-                "scope",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ]
-            },
-            {
-              "path": ["admission", "reasonCode"],
-              "beforePresent": true,
-              "before": "source_missing",
-              "afterPresent": true,
-              "after": "no_single_admission_product"
-            },
-            {
-              "path": ["admission", "cost", "kind"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable"
-            },
-            {
-              "path": ["admission", "basis"],
-              "beforePresent": true,
-              "before": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
-              "afterPresent": true,
-              "after": "Official Manza Onsen tourism guide: high-altitude hot-spring resort area with no single admission ticket; bathing fees vary by hotel."
-            },
-            {
-              "path": ["admission", "checkedAt"],
-              "beforePresent": true,
-              "before": "2026-08-31",
-              "afterPresent": true,
-              "after": "2026-12-13"
-            }
-          ]
-        },
-        {
-          "id": "akagi-shrine",
-          "changes": [
-            {
-              "path": ["admission", "state"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable",
-              "beforeParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "scope",
-                "cost",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ],
-              "afterParentKeys": [
-                "state",
-                "provenance",
-                "reasonCode",
-                "cost",
-                "scope",
-                "basis",
-                "sourceUrls",
-                "checkedAt",
-                "reviewIntervalMonths"
-              ]
-            },
-            {
-              "path": ["admission", "reasonCode"],
-              "beforePresent": true,
-              "before": "source_missing",
-              "afterPresent": true,
-              "after": "free_area_with_optional_paid_components"
-            },
-            {
-              "path": ["admission", "cost", "kind"],
-              "beforePresent": true,
-              "before": "unavailable",
-              "afterPresent": true,
-              "after": "not_applicable"
-            },
-            {
-              "path": ["admission", "basis"],
-              "beforePresent": true,
-              "before": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
-              "afterPresent": true,
-              "after": "Official Akagi Shrine guide: open lakeside shrine grounds have no required general admission ticket."
             },
             {
               "path": ["admission", "checkedAt"],

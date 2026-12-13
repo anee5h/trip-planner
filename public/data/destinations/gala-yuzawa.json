@@ -106,14 +106,12 @@
     "provenance": "verified_source",
     "reasonCode": "price_variable_by_product",
     "cost": {
-      "kind": "bounded",
-      "min": 7500,
-      "max": 8000
+      "kind": "variable"
     },
     "scope": "general_entry",
-    "basis": "Official GALA Yuzawa Snow Resort adult 1-Day Gondola & Lift ticket: ¥7,500 online advance / ¥8,000 counter.",
+    "basis": "Official operator separates seasonal summer/winter, gondola, lift, activity, rental, and school products; no single admission price represents the destination.",
     "sourceUrls": ["https://gala.co.jp/"],
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-08-28",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

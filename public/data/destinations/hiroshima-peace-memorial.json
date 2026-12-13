@@ -212,7 +212,7 @@
       "max": 200
     },
     "scope": "general_entry",
-    "basis": "Official Hiroshima Peace Memorial Museum visitor guide: adult individual admission ¥200; fixed museum entry.",
+    "basis": "Official Hiroshima Peace Memorial Museum visitor guide: adult individual admission ¥200. This record is the museum; the surrounding Peace Memorial Park is free and is a separate record (hiroshima-peace-memorial-park).",
     "sourceUrls": ["https://pcf.city.hiroshima.jp/"],
     "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12

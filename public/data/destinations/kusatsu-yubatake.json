@@ -73,16 +73,16 @@
     "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
   },
   "admission": {
-    "state": "not_applicable",
+    "state": "unavailable",
     "provenance": "verified_source",
-    "reasonCode": "no_single_admission_product",
-    "cost": {
-      "kind": "not_applicable"
-    },
+    "reasonCode": "source_missing",
     "scope": "general_entry",
-    "basis": "Official Kusatsu Onsen tourism guide: Yubatake is a free public hot-spring square with no admission gate.",
+    "cost": {
+      "kind": "unavailable"
+    },
+    "basis": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
     "sourceUrls": ["https://www.kusatsu-onsen.ne.jp/"],
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-08-31",
     "reviewIntervalMonths": 12
   },
   "recommendedVisitHours": {

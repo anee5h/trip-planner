@@ -4,7 +4,7 @@
   "catalogueBaseSha": "c25fb10ad594b539799d23e1edc7cd60f3051393",
   "catalogueBaseVerified": false,
   "sourceArtifactBaseSha": "a94556fcf2718a05a90c69df878c7c2b44779492",
-  "catalogueSha256": "c4826adfe045f54dd758477456bc8421de896ba3b2db5472d770bfb617e2b9d0",
+  "catalogueSha256": "380f084e1f2f33a0b20c36c967cabf6552ff6a1936689f659cf21f6ea09bfc68",
   "readOnly": true,
   "inputArtifacts": [
     "qa/kai-323/baseline.json",
@@ -43,8 +43,9 @@
     "sourceRegistryRecords": 25,
     "actionCounts": {
       "manual_review": 3,
-      "no_new_evidence_keep_current": 14,
+      "no_new_evidence_keep_current": 13,
       "price_matches_review_scope": 5,
+      "remain_unknown": 1,
       "review_required_conflict_or_scope": 1,
       "review_required_variable_product": 2
     },
@@ -2841,18 +2842,19 @@
       "productionCatalogueChanged": false,
       "fieldPath": "/admission",
       "existingValue": {
-        "state": "not_applicable",
+        "state": "unavailable",
         "provenance": "verified_source",
-        "reasonCode": "free_area_with_optional_paid_components",
+        "reasonCode": "source_missing",
         "cost": {
-          "kind": "not_applicable"
+          "kind": "unavailable",
+          "reason": "source_missing"
         },
         "scope": "general_entry",
-        "basis": "Official Zenko-ji Temple guide: temple grounds and outer hall are free; inner sanctuary (Naijin) and underground passage require a separate optional ticket.",
+        "basis": "The official destination source was reviewed for identity and visitor access, but no current ordinary individual admission value was promoted without a dedicated fee source.",
         "sourceUrls": [
           "https://www.zenkoji.jp/"
         ],
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-08-31",
         "reviewIntervalMonths": 12
       },
       "proposedValue": null,
@@ -2914,7 +2916,7 @@
         {
           "event": "kai323_proposal",
           "at": "2026-09-23",
-          "decision": "no_new_evidence_keep_current",
+          "decision": "remain_unknown",
           "actorOrRule": "KAI-323 deterministic research proposal",
           "reason": "Preserved from qa/kai-323/proposed-updates.json; not an approval record."
         },
@@ -2926,7 +2928,7 @@
           "reason": "No defensible new admission fact was produced; the existing catalogue fact remains untouched."
         }
       ],
-      "priorKAI323Action": "no_new_evidence_keep_current"
+      "priorKAI323Action": "remain_unknown"
     }
   ],
   "untouchedDestinationIds": [

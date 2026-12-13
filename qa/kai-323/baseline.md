@@ -5,7 +5,7 @@ Base: `a94556fcf2718a05a90c69df878c7c2b44779492`
 This is a read-only snapshot from the canonical destination catalogue. It does not modify catalogue or Supabase data.
 
 - Cohort size: **25**
-- Current classifications: fixed 13, not_applicable 1, variable 11
+- Current classifications: fixed 13, unknown 1, variable 11
 - States are preserved as fixed, variable, free, not_applicable, or unknown; unknown is never converted to free or zero.
 
 | Destination | Current state | Current value | Source/checked date | Investigation reason |
@@ -34,4 +34,4 @@ This is a read-only snapshot from the canonical destination catalogue. It does n
 | tokyo-skytree-sumida | variable | 1800–3600 JPY | https://www.tokyo-skytree.jp/ticket/ / 2026-08-28 | Existing variable/date-or-product-dependent fact included to test defensible range/product separation. |
 | tokyo-tower-minato | fixed | 1500–1500 JPY | https://www.tokyotower.co.jp/fee/ / 2026-08-29 | Existing verified fixed fact included for source freshness and product-basis review. |
 | universal-studios-japan | variable | 8400–11900 JPY | https://www.usj.co.jp/web/en/us/tickets / 2026-12-13 | Existing variable/date-or-product-dependent fact included to test defensible range/product separation. |
-| zenkoji-temple | not_applicable | not_applicable | https://www.zenkoji.jp/ / 2026-12-13 | Open-area or no-single-ticket fact included to preserve N/A semantics. |
+| zenkoji-temple | unknown | unavailable | https://www.zenkoji.jp/ / 2026-08-31 | Existing unavailable or unresolved fact included to test whether official evidence can recover a price. |

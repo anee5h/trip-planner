@@ -51,16 +51,16 @@
     }
   },
   "admission": {
-    "state": "not_applicable",
+    "state": "unavailable",
     "provenance": "verified_source",
-    "reasonCode": "no_single_admission_product",
-    "cost": {
-      "kind": "not_applicable"
-    },
+    "reasonCode": "source_missing",
     "scope": "general_entry",
-    "basis": "Official Manza Onsen tourism guide: high-altitude hot-spring resort area with no single admission ticket; bathing fees vary by hotel.",
+    "cost": {
+      "kind": "unavailable"
+    },
+    "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
     "sourceUrls": ["https://www.manzaonsen.gr.jp/"],
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-08-31",
     "reviewIntervalMonths": 12
   },
   "transportOptions": {},

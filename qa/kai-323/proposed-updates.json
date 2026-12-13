@@ -6,8 +6,9 @@
   "cohortSize": 25,
   "counts": {
     "manual_review": 3,
-    "no_new_evidence_keep_current": 14,
+    "no_new_evidence_keep_current": 13,
     "price_matches_review_scope": 5,
+    "remain_unknown": 1,
     "review_required_conflict_or_scope": 1,
     "review_required_variable_product": 2
   },
@@ -831,18 +832,18 @@
     {
       "destinationId": "zenkoji-temple",
       "existing": {
-        "state": "not_applicable",
+        "state": "unavailable",
         "provenance": "verified_source",
-        "reasonCode": "free_area_with_optional_paid_components",
-        "costKind": "not_applicable",
+        "reasonCode": "source_missing",
+        "costKind": "unavailable",
         "minimumPrice": null,
         "maximumPrice": null,
         "scope": "general_entry",
         "sourceUrls": [
           "https://www.zenkoji.jp/"
         ],
-        "checkedAt": "2026-12-13",
-        "basis": "Official Zenko-ji Temple guide: temple grounds and outer hall are free; inner sanctuary (Naijin) and underground passage require a separate optional ticket."
+        "checkedAt": "2026-08-31",
+        "basis": "The official destination source was reviewed for identity and visitor access, but no current ordinary individual admission value was promoted without a dedicated fee source."
       },
       "extracted": {
         "status": "unresolved",
@@ -859,7 +860,7 @@
         "failureReason": "Official page returned 200 but no defensible numeric price text was recovered.",
         "manualVerified": false
       },
-      "proposedAction": "no_new_evidence_keep_current",
+      "proposedAction": "remain_unknown",
       "productionCatalogueChanged": false
     }
   ]

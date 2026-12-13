@@ -34,7 +34,7 @@
       ],
       "notes": "Confirm current access, facility rules, and any seasonal restrictions on the official source before travel.",
       "name": "Sainokawara Park",
-      "reservation": "Open access; no entrance reservation required.",
+      "reservation": "Reservation requirements are unverified; check the official source before visiting.",
       "parking": "Parking availability is unverified; check the official source before visiting."
     },
     "ja": {
@@ -73,16 +73,16 @@
     "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
   },
   "admission": {
-    "state": "not_applicable",
+    "state": "unavailable",
     "provenance": "verified_source",
-    "reasonCode": "free_area_with_optional_paid_components",
-    "cost": {
-      "kind": "not_applicable"
-    },
+    "reasonCode": "source_missing",
     "scope": "general_entry",
-    "basis": "Official Kusatsu Onsen tourism guide: Sainokawara Park walking grounds are free; the open-air bath facility inside the park is separately ticketed.",
+    "cost": {
+      "kind": "unavailable"
+    },
+    "basis": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
     "sourceUrls": ["https://www.kusatsu-onsen.ne.jp/"],
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-08-31",
     "reviewIntervalMonths": 12
   },
   "recommendedVisitHours": {
@@ -125,7 +125,7 @@
     "confidence": "unknown",
     "basis": "No stable crowd vector was verified; the value is neutralized rather than inferred."
   },
-  "reservation": "Open access; no entrance reservation required.",
+  "reservation": "Reservation requirements are unverified; check the official source before visiting.",
   "parking": "Parking availability is unverified; check the official source before visiting.",
   "notes": "The destination record is evidence-backed; current prices, opening hours, seasonality, and route times are intentionally not inferred.",
   "notesJa": "公式情報で確認できる範囲を記録しています。料金、営業時間、季節性、所要時間は推測していません。",

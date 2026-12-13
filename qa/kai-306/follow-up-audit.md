@@ -600,71 +600,55 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ## 14. Ticket admission price audit: correct wrong prices and add bounded ranges for ticketed places
 
 - Date: 2026-12-13.
-- Reason: Correct wrong or outdated admission (Enoshima Aquarium, Hiroshima Peace Memorial Museum, Nakijin Castle, Nagoya Castle, Shuri Castle), add bounded yen ranges to variable-price flagship attractions, and replace source_missing admission on the Nagano/Gunma batch.
+- Reason: Correct wrong or outdated admission (Enoshima Aquarium, Hiroshima Peace Memorial Museum, Nakijin Castle, Nagoya Castle, Shuri Castle), add bounded yen ranges to variable-price attractions where the operator publishes a general-entry range, and replace source_missing admission on the Nagano/Gunma batch where a page states the price. Records without a page-level source were left as before.
 - Related PR: [Ticket admission prices](https://github.com/anee5h/trip-planner/pull/694) (Open for review).
-- Canonical SHA-256: `1e943dabc31e` → `c4826adfe045`.
+- Canonical SHA-256: `1e943dabc31e` → `380f084e1f2f`.
 - Revert: no.
 
-- Source (2026-12-13): [https://www.haruna.or.jp/](https://www.haruna.or.jp/).
-- Source (2026-12-13): [https://www.takaragawa.com/](https://www.takaragawa.com/).
 - Source (2026-12-13): [https://en.jigokudani-yaenkoen.co.jp/](https://en.jigokudani-yaenkoen.co.jp/).
 - Source (2026-12-13): [https://english.huistenbosch.co.jp/ticket/](https://english.huistenbosch.co.jp/ticket/).
-- Source (2026-12-13): [https://gala.co.jp/](https://gala.co.jp/).
+- Source (2026-12-13): [https://ganshoin.com/](https://ganshoin.com/).
 - Source (2026-12-13): [https://ghibli-park.jp/en/](https://ghibli-park.jp/en/).
-- Source (2026-12-13): [https://hirugamionsen.jp/](https://hirugamionsen.jp/).
 - Source (2026-12-13): [https://hokusai-kan.com/](https://hokusai-kan.com/).
 - Source (2026-12-13): [https://iwatake-mountain-resort.com/](https://iwatake-mountain-resort.com/).
+- Source (2026-12-13): [https://iwatake-mountain-resort.com/rates/](https://iwatake-mountain-resort.com/rates/).
 - Source (2026-12-13): [https://junglia.jp/en/ticket](https://junglia.jp/en/ticket).
 - Source (2026-12-13): [https://karuizawa-kankokyokai.jp/spot/](https://karuizawa-kankokyokai.jp/spot/).
 - Source (2026-12-13): [https://kawachi-fujien.com/](https://kawachi-fujien.com/).
 - Source (2026-12-13): [https://kyu-mikasa-hotel.jp/](https://kyu-mikasa-hotel.jp/).
-- Source (2026-12-13): [https://nakka-art.jp/en/visit-en/info-en/](https://nakka-art.jp/en/visit-en/info-en/).
 - Source (2026-12-13): [https://nijigennomori.com/en/](https://nijigennomori.com/en/).
 - Source (2026-12-13): [https://oki-park.jp/shurijo/en/](https://oki-park.jp/shurijo/en/).
 - Source (2026-12-13): [https://pcf.city.hiroshima.jp/](https://pcf.city.hiroshima.jp/).
 - Source (2026-12-13): [https://sizenen.otarimura.com/](https://sizenen.otarimura.com/).
 - Source (2026-12-13): [https://tanigawadake-joch.com/en/](https://tanigawadake-joch.com/en/).
 - Source (2026-12-13): [https://teamlabplanets.dmm.com/en](https://teamlabplanets.dmm.com/en).
-- Source (2026-12-13): [https://tokyo-joypolis.com/](https://tokyo-joypolis.com/).
-- Source (2026-12-13): [https://www.akagijinja.jp/](https://www.akagijinja.jp/).
+- Source (2026-12-13): [https://tokyo-joypolis.com/ticket/index.html](https://tokyo-joypolis.com/ticket/index.html).
 - Source (2026-12-13): [https://www.ashikaga.co.jp/](https://www.ashikaga.co.jp/).
 - Source (2026-12-13): [https://www.bansuisou.org/](https://www.bansuisou.org/).
 - Source (2026-12-13): [https://www.bessho-spa.jp/](https://www.bessho-spa.jp/).
-- Source (2026-12-13): [https://www.daiowasabi.co.jp/](https://www.daiowasabi.co.jp/).
-- Source (2026-12-13): [https://www.daruma.or.jp/](https://www.daruma.or.jp/).
 - Source (2026-12-13): [https://www.ehime-art.jp/en/guide](https://www.ehime-art.jp/en/guide).
-- Source (2026-12-13): [https://www.enjoy-minakami.jp/](https://www.enjoy-minakami.jp/).
 - Source (2026-12-13): [https://www.enosui.com/basicinfo.php](https://www.enosui.com/basicinfo.php).
 - Source (2026-12-13): [https://www.fukuoka-art-museum.jp/guide/](https://www.fukuoka-art-museum.jp/guide/).
-- Source (2026-12-13): [https://www.gansho-in.or.jp/](https://www.gansho-in.or.jp/).
 - Source (2026-12-13): [https://www.hiroshima-museum.jp/en/](https://www.hiroshima-museum.jp/en/).
-- Source (2026-12-13): [https://www.kusatsu-onsen.ne.jp/](https://www.kusatsu-onsen.ne.jp/).
 - Source (2026-12-13): [https://www.legoland.jp/en/tickets/](https://www.legoland.jp/en/tickets/).
-- Source (2026-12-13): [https://www.makino.or.jp/multilingual/?lang=en](https://www.makino.or.jp/multilingual/?lang=en).
-- Source (2026-12-13): [https://www.manzaonsen.gr.jp/](https://www.manzaonsen.gr.jp/).
 - Source (2026-12-13): [https://www.nagashima-onsen.co.jp/nabana/info/fee.html](https://www.nagashima-onsen.co.jp/nabana/info/fee.html).
 - Source (2026-12-13): [https://www.nagopine.com/](https://www.nagopine.com/).
 - Source (2026-12-13): [https://www.nagoyajo.city.nagoya.jp/info/fee/](https://www.nagoyajo.city.nagoya.jp/info/fee/).
 - Source (2026-12-13): [https://www.nakijin.jp/pagtop/kakuka/somuka/3/3/5/560.html](https://www.nakijin.jp/pagtop/kakuka/somuka/3/3/5/560.html).
-- Source (2026-12-13): [https://www.numata-kankou.jp/](https://www.numata-kankou.jp/).
 - Source (2026-12-13): [https://www.princehotels.co.jp/amuse/onioshidashi/history/](https://www.princehotels.co.jp/amuse/onioshidashi/history/).
 - Source (2026-12-13): [https://www.roppongihills.com/tcv/jp/fee/](https://www.roppongihills.com/tcv/jp/fee/).
 - Source (2026-12-13): [https://www.ryusenjinoyu.com/spametsaotaka/info](https://www.ryusenjinoyu.com/spametsaotaka/info).
-- Source (2026-12-13): [https://www.shibuonsen.net/](https://www.shibuonsen.net/).
 - Source (2026-12-13): [https://www.shibuya-scramble-square.com/sky/](https://www.shibuya-scramble-square.com/sky/).
 - Source (2026-12-13): [https://www.shikisainooka.jp/about/guide/](https://www.shikisainooka.jp/about/guide/).
 - Source (2026-12-13): [https://www.taromuseum.jp/hoursadmission.html](https://www.taromuseum.jp/hoursadmission.html).
 - Source (2026-12-13): [https://www.teamlab.art/e/borderless-azabudai/](https://www.teamlab.art/e/borderless-azabudai/).
 - Source (2026-12-13): [https://www.teamlab.art/e/botanicalgarden/](https://www.teamlab.art/e/botanicalgarden/).
-- Source (2026-12-13): [https://www.togakushi-jinja.jp/](https://www.togakushi-jinja.jp/).
 - Source (2026-12-13): [https://www.tokyodisneyresort.jp/en/ticket/index.html](https://www.tokyodisneyresort.jp/en/ticket/index.html).
-- Source (2026-12-13): [https://www.tomioka-silk.jp/](https://www.tomioka-silk.jp/).
 - Source (2026-12-13): [https://www.usj.co.jp/web/en/us/tickets](https://www.usj.co.jp/web/en/us/tickets).
 - Source (2026-12-13): [https://www.usuitouge.com/bunkamura/](https://www.usuitouge.com/bunkamura/).
 - Source (2026-12-13): [https://www.watetsu.com/](https://www.watetsu.com/).
 - Source (2026-12-13): [https://www.wbstudiotour.jp/en/tickets/](https://www.wbstudiotour.jp/en/tickets/).
 - Source (2026-12-13): [https://www.yanagawakk.co.jp/](https://www.yanagawakk.co.jp/).
-- Source (2026-12-13): [https://www.zenkoji.jp/](https://www.zenkoji.jp/).
 
 ### ashikaga-flower-park-tochigi
 
@@ -686,10 +670,6 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.from`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
 
-### gala-yuzawa
-
-- Changed paths: `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
-
 ### harry-potter-studio
 
 - Changed paths: `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
@@ -700,7 +680,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### joypolis
 
-- Changed paths: `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### nagoya-castle-aichi
 
@@ -734,10 +714,6 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
 
-### nakanoshima-museum-art-osaka
-
-- Changed paths: `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
-
 ### hiroshima-museum-art
 
 - Changed paths: `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
@@ -763,10 +739,6 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.from`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
 
 ### ehime-art-museum
-
-- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.from`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
-
-### makino-botanical-garden
 
 - Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.from`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
 
@@ -806,37 +778,17 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.basis`, `admission.checkedAt`.
 
-### zenkoji-temple
-
-- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`.
-
 ### jigokudani-monkey-park
 
 - Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
 
-### togakushi-shrine
-
-- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`.
-
 ### hakuba-iwatake-mountain-resort
 
-- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### tsugaike-nature-park
 
 - Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
-
-### daio-wasabi-farm
-
-- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
-
-### kusatsu-yubatake
-
-- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.basis`, `admission.checkedAt`.
-
-### sainokawara-park
-
-- Changed paths: `content.en.reservation`, `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.basis`, `admission.checkedAt`, `reservation`.
 
 ### mt-tanigawa
 
@@ -846,14 +798,6 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
 
-### haruna-shrine
-
-- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.basis`, `admission.checkedAt`.
-
-### shorinzan-darumaji
-
-- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.basis`, `admission.checkedAt`.
-
 ### onioshidashi-park
 
 - Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
@@ -862,21 +806,9 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
 
-### shibu-onsen
-
-- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.basis`, `admission.checkedAt`.
-
 ### anrakuji-temple-ueda
 
 - Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
-
-### kitamuki-kannon
-
-- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.basis`, `admission.checkedAt`.
-
-### hirugami-onsen
-
-- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.basis`, `admission.checkedAt`.
 
 ### hokusai-museum-obuse
 
@@ -884,31 +816,11 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### gansho-in-temple
 
-- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
-
-### doai-station
-
-- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.basis`, `admission.checkedAt`.
-
-### myogi-shrine
-
-- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.basis`, `admission.checkedAt`.
+- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### usui-pass-railway-heritage-park
 
 - Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
-
-### oigami-onsen
-
-- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.basis`, `admission.checkedAt`.
-
-### manza-onsen
-
-- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.basis`, `admission.checkedAt`.
-
-### akagi-shrine
-
-- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.basis`, `admission.checkedAt`.
 
 ### watarase-keikoku-railway
 

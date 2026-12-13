@@ -777,25 +777,25 @@
         "Temple"
       ],
       "currentAdmission": {
-        "state": "not_applicable",
+        "state": "unavailable",
         "provenance": "verified_source",
-        "reasonCode": "free_area_with_optional_paid_components",
-        "costKind": "not_applicable",
+        "reasonCode": "source_missing",
+        "costKind": "unavailable",
         "minimumPrice": null,
         "maximumPrice": null,
         "scope": "general_entry",
         "sourceUrls": [
           "https://www.zenkoji.jp/"
         ],
-        "checkedAt": "2026-12-13",
-        "basis": "Official Zenko-ji Temple guide: temple grounds and outer hall are free; inner sanctuary (Naijin) and underground passage require a separate optional ticket."
+        "checkedAt": "2026-08-31",
+        "basis": "The official destination source was reviewed for identity and visitor access, but no current ordinary individual admission value was promoted without a dedicated fee source."
       },
-      "currentClassification": "not_applicable",
+      "currentClassification": "unknown",
       "sourceUrls": [
         "https://www.zenkoji.jp/"
       ],
-      "checkedAt": "2026-12-13",
-      "investigationReason": "Open-area or no-single-ticket fact included to preserve N/A semantics."
+      "checkedAt": "2026-08-31",
+      "investigationReason": "Existing unavailable or unresolved fact included to test whether official evidence can recover a price."
     }
   ]
 }

@@ -59,12 +59,12 @@
     "provenance": "verified_source",
     "cost": {
       "kind": "bounded",
-      "min": 500,
-      "max": 500
+      "min": 600,
+      "max": 600
     },
     "scope": "general_entry",
-    "basis": "Official Gansho-in Temple (Obuse) visitor guide: adult general admission ¥500.",
-    "sourceUrls": ["https://www.gansho-in.or.jp/"],
+    "basis": "Official Gansho-in Temple guide: general admission ¥600 for the main hall (ceiling painting); the garden is free.",
+    "sourceUrls": ["https://ganshoin.com/"],
     "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },

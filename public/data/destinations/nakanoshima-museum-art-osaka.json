@@ -195,16 +195,14 @@
   "admission": {
     "state": "variable_price",
     "provenance": "verified_source",
-    "reasonCode": "exhibition_dependent_pricing",
+    "reasonCode": "price_variable_by_product",
     "cost": {
-      "kind": "bounded",
-      "min": 1500,
-      "max": 2200
+      "kind": "variable"
     },
     "scope": "general_entry",
-    "basis": "Official Nakanoshima Museum of Art, Osaka visitor guide: admission is set per special exhibition, typically ¥1,500–¥2,200 for adults.",
+    "basis": "Official Nakanoshima Museum of Art visitor page explicitly states admission fees are set separately for each exhibition; no scalar or invented range is stored.",
     "sourceUrls": ["https://nakka-art.jp/en/visit-en/info-en/"],
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-08-29",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

@@ -5,7 +5,7 @@ Base: `a94556fcf2718a05a90c69df878c7c2b44779492`
 This is a reviewed proposal only. No production catalogue or Supabase record was changed.
 
 - Cohort size: **25**
-- Outcome counts: manual_review 3, no_new_evidence_keep_current 14, price_matches_review_scope 5, review_required_conflict_or_scope 1, review_required_variable_product 2
+- Outcome counts: manual_review 3, no_new_evidence_keep_current 13, price_matches_review_scope 5, remain_unknown 1, review_required_conflict_or_scope 1, review_required_variable_product 2
 - A variable/date-dependent result is not converted into a fixed catalogue fee.
 - Different ticket products remain separate; unresolved records remain unresolved.
 
@@ -35,4 +35,4 @@ This is a reviewed proposal only. No production catalogue or Supabase record was
 | tokyo-skytree-sumida | 1800–3600 JPY | failed: DNS failure for the selected official host; no price claim made. | no_new_evidence_keep_current |
 | tokyo-tower-minato | 1500–1500 JPY | unresolved: Official ticket page was reachable but numeric prices were not recoverable from the bounded response; products must not be mixed. | no_new_evidence_keep_current |
 | universal-studios-japan | 8400–11900 JPY | unresolved: Official page returned 200 but no defensible numeric price text was present in the bounded response; do not infer a fixed fee. | no_new_evidence_keep_current |
-| zenkoji-temple | not_applicable | unresolved: Official page returned 200 but no defensible numeric price text was recovered. | no_new_evidence_keep_current |
+| zenkoji-temple | unavailable | unresolved: Official page returned 200 but no defensible numeric price text was recovered. | remain_unknown |

@@ -305,7 +305,7 @@
     },
     {
       "destinationId": "zenkoji-temple",
-      "priorAction": "no_new_evidence_keep_current",
+      "priorAction": "remain_unknown",
       "expectedDecision": "rejected",
       "reasonCodes": [
         "evidence_quotation_missing",

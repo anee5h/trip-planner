@@ -269,10 +269,10 @@
     "cost": {
       "kind": "bounded",
       "min": 3300,
-      "max": 7800
+      "max": 3800
     },
     "scope": "general_entry",
-    "basis": "Official Ghibli Park adult O-Sanpo Day Pass range: Standard ¥3,300 (weekday)–¥3,800 (weekend/holiday) and Premium ¥7,300–¥7,800.",
+    "basis": "Official Ghibli Park adult O-Sanpo Day Pass, Standard: ¥3,300 (weekday) to ¥3,800 (weekend/holiday). The Premium pass (¥7,300–¥7,800) is an upgrade and is not counted.",
     "sourceUrls": ["https://ghibli-park.jp/en/"],
     "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12

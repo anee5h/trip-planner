@@ -55,16 +55,16 @@
     }
   },
   "admission": {
-    "state": "not_applicable",
+    "state": "unavailable",
     "provenance": "verified_source",
-    "reasonCode": "free_area_with_optional_paid_components",
-    "cost": {
-      "kind": "not_applicable"
-    },
+    "reasonCode": "source_missing",
     "scope": "general_entry",
-    "basis": "Official Myogi Shrine visitor guide: open shrine grounds have no required general admission ticket.",
+    "cost": {
+      "kind": "unavailable"
+    },
+    "basis": "The official source was reviewed, but no current general-entry amount was promoted without a source-specific fee statement.",
     "sourceUrls": ["https://www.tomioka-silk.jp/"],
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-08-31",
     "reviewIntervalMonths": 12
   },
   "transportOptions": {},

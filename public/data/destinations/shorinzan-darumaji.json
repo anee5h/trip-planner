@@ -73,16 +73,16 @@
     "detail": "No destination-specific local-transport fare was promoted; route modes remain separately marked as unestimated."
   },
   "admission": {
-    "state": "not_applicable",
+    "state": "unavailable",
     "provenance": "verified_source",
-    "reasonCode": "free_area_with_optional_paid_components",
-    "cost": {
-      "kind": "not_applicable"
-    },
+    "reasonCode": "source_missing",
     "scope": "general_entry",
-    "basis": "Official Shorinzan Darumaji Temple guide: temple grounds and worship areas are open with no required general admission ticket.",
+    "cost": {
+      "kind": "unavailable"
+    },
+    "basis": "The reviewed official source was retained, but no current general-entry amount was promoted without a source-specific fee statement.",
     "sourceUrls": ["https://www.daruma.or.jp/"],
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-08-31",
     "reviewIntervalMonths": 12
   },
   "recommendedVisitHours": {

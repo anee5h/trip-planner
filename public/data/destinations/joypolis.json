@@ -170,17 +170,16 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "variable_price",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "price_variable_by_product",
     "cost": {
       "kind": "bounded",
-      "min": 5700,
-      "max": 6000
+      "min": 1700,
+      "max": 1700
     },
     "scope": "general_entry",
-    "basis": "Official Tokyo Joypolis adult (18+) Passport (admission + unlimited rides): ¥6,000 standard counter / ¥5,700 advance online.",
-    "sourceUrls": ["https://tokyo-joypolis.com/"],
+    "basis": "Official Tokyo Joypolis ticket table: adult (18+) admission ¥1,700. The all-rides Passport (¥6,000 at the counter) is an optional upgrade and is not counted.",
+    "sourceUrls": ["https://tokyo-joypolis.com/ticket/index.html"],
     "checkedAt": "2026-12-13",
     "reviewIntervalMonths": 12
   },
