@@ -1109,6 +1109,7 @@
       "position": "{{index}} of {{total}}",
       "close": "Close preview"
     },
+    "list": "List",
     "grid": "Grid",
     "map": "Map",
     "destinationsDescription": "Find the perfect adventure across Japan. Filter by region, prefecture, collections, budget, and interests.",
