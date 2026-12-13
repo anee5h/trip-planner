@@ -11,6 +11,7 @@ import type { Trip } from "@/shared/types/trip";
 import { Button } from "@/shared/components/ui/button";
 import { useTranslation } from "react-i18next";
 import { formatTripDateRange } from "@/shared/utils/date";
+import { LazyImage } from "@/shared/components/ui/LazyImage";
 
 interface TripCardProps {
   trip: Trip;
@@ -18,6 +19,8 @@ interface TripCardProps {
   onDelete: (tripId: string) => void;
   onRename?: (tripId: string, opener?: HTMLElement) => void;
   onEditDates?: (tripId: string, opener?: HTMLElement) => void;
+  /** Hero image of the first stop that has one. */
+  previewImage?: string;
 }
 
 export default function TripCard({
@@ -26,6 +29,7 @@ export default function TripCard({
   onDelete,
   onRename,
   onEditDates,
+  previewImage,
 }: TripCardProps) {
   const { t, i18n } = useTranslation();
   const [confirmDelete, setConfirmDelete] = useState(false);
@@ -33,6 +37,7 @@ export default function TripCard({
   const actionsRef = useRef<HTMLDivElement>(null);
   const actionsTriggerRef = useRef<HTMLButtonElement>(null);
   const stopsCount = trip.stops.length;
+  const stopNames = trip.stops.slice(0, 3).map((stop) => stop.name);
   const locale = i18n.language === "ja" ? "ja" : "en";
   const dateLabel = formatTripDateRange(trip.startDate, trip.endDate, locale);
   const hasCanonicalDates = Boolean(trip.startDate);
@@ -70,7 +75,16 @@ export default function TripCard({
   return (
     <article className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition-all hover:shadow-md dark:border-slate-800 dark:bg-slate-900 sm:p-5">
       <div className="flex items-start justify-between gap-3">
-        <h3 className="min-w-0 flex-1 truncate text-lg font-bold text-slate-950 dark:text-white sm:text-xl">
+        {previewImage && (
+          <LazyImage
+            src={previewImage}
+            alt=""
+            responsive
+            sizes="56px"
+            className="size-14 shrink-0 rounded-xl object-cover"
+          />
+        )}
+        <h3 className="line-clamp-2 min-w-0 flex-1 break-words text-lg font-bold text-slate-950 dark:text-white sm:text-xl">
           {trip.title}
         </h3>
 
@@ -180,6 +194,13 @@ export default function TripCard({
           </span>
         )}
       </div>
+
+      {stopNames.length > 0 && (
+        <p className="mt-2 line-clamp-2 text-sm text-slate-600 dark:text-slate-300">
+          {stopNames.join(" · ")}
+          {stopsCount > stopNames.length ? " …" : ""}
+        </p>
+      )}
 
       <div className="mt-4 flex items-center justify-between gap-3 border-t border-slate-100 pt-3 dark:border-slate-800">
         <span className="text-xs font-semibold text-slate-500 dark:text-slate-300">

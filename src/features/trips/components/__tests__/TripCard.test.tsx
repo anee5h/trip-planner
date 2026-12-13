@@ -258,4 +258,41 @@ describe("TripCard", () => {
     render();
     expect(host.textContent).toContain("0 stops");
   });
+
+  it("keeps a long title fully readable and shows a stop preview with its image", () => {
+    const longTitle =
+      "A very long weekend across Kyoto, Nara and Osaka with family";
+    act(() =>
+      root.render(
+        <TripCard
+          trip={{
+            ...mockTrip,
+            title: longTitle,
+            stops: [
+              "Fushimi Inari",
+              "Nara Park",
+              "Osaka Castle",
+              "Dotonbori",
+            ].map((name, index) => ({
+              id: `s${index}`,
+              type: "custom" as const,
+              name,
+            })),
+          }}
+          previewImage="https://example.com/hero.jpg"
+          onSelect={onSelect}
+          onDelete={onDelete}
+        />,
+      ),
+    );
+    const heading = host.querySelector("h3");
+    expect(heading?.textContent).toBe(longTitle);
+    expect(heading?.className).not.toContain("truncate");
+    expect(host.textContent).toContain(
+      "Fushimi Inari · Nara Park · Osaka Castle …",
+    );
+    expect(host.querySelector("img")?.getAttribute("src")).toContain(
+      "hero.jpg",
+    );
+  });
 });

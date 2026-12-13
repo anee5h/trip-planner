@@ -20,11 +20,14 @@ import { useOptionalTripContext } from "@/shared/context/TripContext";
 import { budgetCapYen } from "@/shared/services/budget/budgetConstraint";
 import { splitSavedByVisited } from "./splitSavedByVisited";
 import type { Destination } from "@/shared/types/destination";
+import type { Trip } from "@/shared/types/trip";
 import DestinationCard from "@/features/destinations/components/DestinationCard";
 import TripCard from "@/features/trips/components/TripCard";
 import TripEditor from "@/features/trips/components/TripEditor";
 import TripDatesEditor from "@/features/trips/components/TripDatesEditor";
 import TripDetails from "@/features/trips/TripDetails";
+import { groupTripsByLifecycle } from "@/features/trips/tripLifecycle";
+import { formatDateISO } from "@/shared/utils/travelDate";
 import {
   Sparkles,
   Plus,
@@ -265,6 +268,22 @@ export default function MyTrips() {
     (d) => !isVisited(d.id),
   ).length;
 
+  const tripGroups = useMemo(() => {
+    const groups = groupTripsByLifecycle(trips, formatDateISO(new Date()));
+    return (["upcoming", "draft", "past"] as const)
+      .map((key) => ({ key, items: groups[key] }))
+      .filter(({ items }) => items.length > 0);
+  }, [trips]);
+  const previewImageFor = (trip: Trip) => {
+    for (const stop of trip.stops) {
+      const hero = allDestinations.find(
+        (place) => place.id === stop.destinationId,
+      )?.heroImage;
+      if (hero) return hero;
+    }
+    return undefined;
+  };
+
   const selectedTrip = trips.find((t) => t.id === selectedTripId);
 
   useEffect(() => {
@@ -472,32 +491,51 @@ export default function MyTrips() {
               </div>
             </div>
           ) : (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {trips.map((trip) => (
-                <TripCard
-                  key={trip.id}
-                  trip={trip}
-                  onSelect={() => {
-                    setSelectedTripId(trip.id);
-                    const nextSearchParams = new URLSearchParams(searchParams);
-                    nextSearchParams.set("tripId", trip.id);
-                    setSearchParams(nextSearchParams, { replace: true });
-                  }}
-                  onDelete={() => {
-                    if (!user) removeGuestTripDraft(trip.id);
-                    deleteTrip(trip.id);
-                  }}
-                  onRename={(tripId, opener) => {
-                    setCardEditorOpener(opener ?? null);
-                    setCardEdit({ tripId, mode: "rename" });
-                  }}
-                  onEditDates={(tripId, opener) => {
-                    setCardEditorOpener(opener ?? null);
-                    setCardEdit({ tripId, mode: "dates" });
-                  }}
-                />
+            <>
+              {tripGroups.map(({ key, items }) => (
+                <section
+                  key={key}
+                  aria-labelledby={`trip-group-${key}`}
+                  className="space-y-3"
+                >
+                  <h2
+                    id={`trip-group-${key}`}
+                    className="text-lg font-extrabold text-slate-900 dark:text-white"
+                  >
+                    {t(`trips.groups.${key}`)} ({items.length})
+                  </h2>
+                  <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+                    {items.map((trip) => (
+                      <TripCard
+                        key={trip.id}
+                        trip={trip}
+                        previewImage={previewImageFor(trip)}
+                        onSelect={() => {
+                          setSelectedTripId(trip.id);
+                          const nextSearchParams = new URLSearchParams(
+                            searchParams,
+                          );
+                          nextSearchParams.set("tripId", trip.id);
+                          setSearchParams(nextSearchParams, { replace: true });
+                        }}
+                        onDelete={() => {
+                          if (!user) removeGuestTripDraft(trip.id);
+                          deleteTrip(trip.id);
+                        }}
+                        onRename={(tripId, opener) => {
+                          setCardEditorOpener(opener ?? null);
+                          setCardEdit({ tripId, mode: "rename" });
+                        }}
+                        onEditDates={(tripId, opener) => {
+                          setCardEditorOpener(opener ?? null);
+                          setCardEdit({ tripId, mode: "dates" });
+                        }}
+                      />
+                    ))}
+                  </div>
+                </section>
               ))}
-            </div>
+            </>
           )}
         </div>
       )}

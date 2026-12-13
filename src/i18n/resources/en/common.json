@@ -1214,6 +1214,11 @@
     "copyTripLink": "Copy trip link",
     "linkCopied": "Trip link copied to clipboard!",
     "status": "Status",
+    "groups": {
+      "upcoming": "Upcoming",
+      "draft": "Drafts (no dates yet)",
+      "past": "Past"
+    },
     "statusLabels": {
       "draft": "Draft",
       "planned": "Planned",

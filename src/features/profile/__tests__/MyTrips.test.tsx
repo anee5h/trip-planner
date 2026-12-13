@@ -196,3 +196,44 @@ describe("MyTrips deep-link navigation", () => {
     );
   });
 });
+
+describe("MyTrips lifecycle groups", () => {
+  const trip = (id: string, patch: Partial<Trip>): Trip => ({
+    id,
+    userId: "guest",
+    title: id,
+    status: "draft",
+    stops: [],
+    createdAt: "2026-01-01T00:00:00.000Z",
+    updatedAt: "2026-01-01T00:00:00.000Z",
+    ...patch,
+  });
+
+  it("renders upcoming, draft and past groups in order and hides empty ones", () => {
+    state.trips = [
+      trip("gone", { startDate: "2020-01-01", endDate: "2020-01-02" }),
+      trip("undated", {}),
+      trip("soon", { startDate: "2099-01-01", endDate: "2099-01-02" }),
+    ];
+    renderApp("/my-trips");
+    const headings = [...host.querySelectorAll("h2")].map((h) => h.textContent);
+    expect(headings).toEqual([
+      "trips.groups.upcoming (1)",
+      "trips.groups.draft (1)",
+      "trips.groups.past (1)",
+    ]);
+
+    state.trips = [trip("undated", {})];
+    renderApp("/my-trips");
+    expect([...host.querySelectorAll("h2")].map((h) => h.textContent)).toEqual([
+      "trips.groups.draft (1)",
+    ]);
+  });
+
+  it("shows the empty state, not groups, with no trips", () => {
+    state.trips = [];
+    renderApp("/my-trips");
+    expect(host.querySelectorAll("section[aria-labelledby]")).toHaveLength(0);
+    expect(host.textContent).toContain("ui.noItineraries");
+  });
+});
