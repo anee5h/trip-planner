@@ -26,6 +26,7 @@ describe("buildHomeDiscoveryRails", () => {
         destination("top-match", 100, 10),
         destination("seasonal-high", 80, 10),
         destination("seasonal-low", 70, 8),
+        destination("seasonal-third", 60, 8),
       ],
       topMatchIds: ["top-match"],
       recentlyViewedDestinations: [],
@@ -41,6 +42,7 @@ describe("buildHomeDiscoveryRails", () => {
     expect(result.seasonal.map(({ id }) => id)).toEqual([
       "seasonal-high",
       "seasonal-low",
+      "seasonal-third",
     ]);
     expect(result.under60).toEqual([]);
     expect(result.nearby).toEqual([]);
@@ -58,6 +60,13 @@ describe("buildHomeDiscoveryRails", () => {
           ...destination("weekend-high", 90, 10),
           overnight: {
             travelFit: { eligible: true, band: "strong", oneWayMinutes: 90 },
+            capacity: { eligible: true },
+          },
+        } as unknown as Destination,
+        {
+          ...destination("third", 70, 10),
+          overnight: {
+            travelFit: { eligible: true, band: "strong", oneWayMinutes: 250 },
             capacity: { eligible: true },
           },
         } as unknown as Destination,
@@ -82,6 +91,7 @@ describe("buildHomeDiscoveryRails", () => {
     expect(result.overnightGetaways.map(({ id }) => id)).toEqual([
       "weekend-high",
       "longer",
+      "third",
     ]);
     expect(result.seasonal.map(({ id }) => id)).toEqual([]);
     expect(result.longerJourney.map(({ id }) => id)).toEqual([]);
