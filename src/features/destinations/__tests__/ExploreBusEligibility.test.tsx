@@ -192,6 +192,8 @@ function pipelineBusCount(coords: { lat: number; lng: number }): number {
   const originMunicipalityId = resolveOriginMunicipalityId(coords, catalogue);
   let count = 0;
   for (const dest of catalogue) {
+    // Explore, like the pipeline, skips records hidden from recommendations.
+    if (dest.recommendationEligible === false) continue;
     // The Explore filter never returns origin-local destinations as getaways.
     if (isOriginLocalDestination(dest, originMunicipalityId)) continue;
     const modes = getValidModes(

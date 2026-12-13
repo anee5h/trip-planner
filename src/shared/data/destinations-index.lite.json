@@ -47655,6 +47655,7 @@
     "kind": "museum",
     "role": "poi",
     "placeType": "destination",
+    "recommendationEligible": false,
     "municipalityId": "Kanagawa:kawasaki",
     "areaId": "ikuta",
     "aliases": ["Taro Okamoto Museum of Art", "川崎市岡本太郎美術館"],
@@ -47734,7 +47735,7 @@
         "reason": "temporarily_closed"
       },
       "scope": "general_entry",
-      "basis": "Official Taro Okamoto Museum of Art (Kawasaki) notice: regular exhibition rooms closed for major facility renovations from 2026-03-30 through end of March 2029.",
+      "basis": "Official Taro Okamoto Museum of Art (Kawasaki) notice: regular exhibition rooms closed for major facility renovations from 2026-03-30 through end of March 2029. An earlier review noted a free mini-exhibition space during the renovation; not re-checked. Hidden from recommendations until reopening (recommendationEligible: false); reopen date to be rechecked in early 2029.",
       "sourceUrls": ["https://www.taromuseum.jp/hoursadmission.html"],
       "checkedAt": "2026-12-13",
       "reviewIntervalMonths": 12
@@ -108637,7 +108638,7 @@
         "max": 3800
       },
       "scope": "general_entry",
-      "basis": "Official Ghibli Park adult O-Sanpo Day Pass, Standard: ¥3,300 (weekday) to ¥3,800 (weekend/holiday). The Premium pass (¥7,300–¥7,800) is an upgrade and is not counted.",
+      "basis": "Official Ghibli Park adult O-Sanpo Day Pass, Standard: ¥3,300 (weekday) to ¥3,800 (weekend/holiday). Standard covers only Grand Warehouse, Mononoke Village and Valley of Witches; Hill of Youth and Dondoko Forest need the Premium pass (¥7,300–¥7,800), which is not counted here.",
       "sourceUrls": ["https://ghibli-park.jp/en/"],
       "checkedAt": "2026-12-13",
       "reviewIntervalMonths": 12

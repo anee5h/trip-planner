@@ -600,9 +600,9 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ## 14. Ticket admission price audit: correct wrong prices and add bounded ranges for ticketed places
 
 - Date: 2026-12-13.
-- Reason: Correct wrong or outdated admission (Enoshima Aquarium, Hiroshima Peace Memorial Museum, Nakijin Castle, Nagoya Castle, Shuri Castle), add bounded yen ranges to variable-price attractions where the operator publishes a general-entry range, and replace source_missing admission on the Nagano/Gunma batch where a page states the price. Records without a page-level source were left as before.
+- Reason: Correct wrong or outdated admission (Enoshima Aquarium, Hiroshima Peace Memorial Museum, Nakijin Castle, Nagoya Castle, Shuri Castle), add bounded yen ranges to variable-price attractions where the operator publishes a general-entry range, and replace source_missing admission on the Nagano/Gunma batch where a page states the price. Records without a page-level source were left as before. Taro Okamoto Museum of Art is also hidden from recommendations (recommendationEligible: false) while its galleries are closed until March 2029.
 - Related PR: [Ticket admission prices](https://github.com/anee5h/trip-planner/pull/694) (Open for review).
-- Canonical SHA-256: `1e943dabc31e` → `380f084e1f2f`.
+- Canonical SHA-256: `1e943dabc31e` → `d22f2431524c`.
 - Revert: no.
 
 - Source (2026-12-13): [https://en.jigokudani-yaenkoen.co.jp/](https://en.jigokudani-yaenkoen.co.jp/).
@@ -700,7 +700,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### taro-okamoto-museum-of-art
 
-- Changed paths: `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`.
+- Changed paths: `admission.state`, `admission.provenance`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.reason`, `admission.basis`, `admission.checkedAt`, `recommendationEligible`.
 
 ### teamlab-borderless-azabudai
 
