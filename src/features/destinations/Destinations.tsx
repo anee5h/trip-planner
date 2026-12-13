@@ -1417,7 +1417,7 @@ export default function Destinations() {
 
   function changeTravelDate(next: string) {
     setDate(next);
-    if (!next && (date || contextTravelDate))
+    if (!next && date)
       updateTripContext({ travelDate: null, dateSemantics: "any" });
   }
 

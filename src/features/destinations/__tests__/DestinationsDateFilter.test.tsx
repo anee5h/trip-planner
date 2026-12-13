@@ -251,6 +251,41 @@ describe("Destinations date filter", () => {
     expect(host.querySelector("output")?.textContent).toBe("undated");
   }, 20000);
 
+  it("preserves an inherited trip date when only resetting other filters", () => {
+    function Probe() {
+      return (
+        <output>{useTripContext().tripContext.travelDate ?? "undated"}</output>
+      );
+    }
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    act(() => {
+      root!.render(
+        <MemoryRouter
+          initialEntries={[
+            {
+              pathname: "/destinations",
+              search: "?q=Tokyo",
+              state: { travelDate: "2030-06-15" },
+            },
+          ]}
+        >
+          <TripContextProvider>
+            <Destinations />
+            <Probe />
+          </TripContextProvider>
+        </MemoryRouter>,
+      );
+    });
+    const reset = Array.from(host.querySelectorAll("button")).find(
+      (b) => b.textContent === "Reset",
+    );
+    expect(reset).toBeTruthy();
+    act(() => reset!.click());
+    expect(host.querySelector("output")?.textContent).toBe("2030-06-15");
+  }, 20000);
+
   it("ignores past URL dates", () => {
     const container = renderDestinations("/destinations?date=2020-01-01");
     expect(dateFilterButton(container)?.textContent).toContain("Any date");
