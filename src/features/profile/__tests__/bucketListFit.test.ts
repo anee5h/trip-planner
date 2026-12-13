@@ -5,7 +5,11 @@ import { surfaceSavedPlacesForTrip } from "../bucketListFit";
 
 const seen = vi.hoisted(() => ({ publicModes: [] as string[] }));
 const resolved = vi.hoisted(
-  () => new Map<string, { afford: string; minutes: number | null }>(),
+  () =>
+    new Map<
+      string,
+      { afford: string; minutes: number | null; rough?: boolean }
+    >(),
 );
 
 vi.mock("@/features/destinations/exploreBudget", () => ({
@@ -23,7 +27,12 @@ vi.mock("@/features/destinations/exploreBudget", () => ({
           estimate:
             entry.minutes === null
               ? undefined
-              : { evidence: "estimated", timeRange: [10, entry.minutes] },
+              : {
+                  evidence: "estimated",
+                  timeRange: [10, entry.minutes],
+                  estimateSource: entry.rough ? "rough" : "calculated",
+                  confidence: entry.rough ? "low" : "high",
+                },
         },
       },
     };
@@ -81,6 +90,17 @@ describe("surfaceSavedPlacesForTrip", () => {
   it("keeps a place with no estimate at all rather than calling it a miss", () => {
     resolved.clear();
     expect(surfaceSavedPlacesForTrip([place("x")], context)).toHaveLength(1);
+  });
+
+  it("sorts rough low-confidence travel with unknown, not by its minutes", () => {
+    resolved.clear();
+    resolved.set("rough", { afford: "fits", minutes: 20, rough: true });
+    resolved.set("routed", { afford: "fits", minutes: 120 });
+    expect(
+      surfaceSavedPlacesForTrip(["rough", "routed"].map(place), context).map(
+        (p) => p.id,
+      ),
+    ).toEqual(["routed", "rough"]);
   });
 
   it("expands Any transport like Explore, and keeps car-only car-only", () => {

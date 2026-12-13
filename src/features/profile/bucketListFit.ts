@@ -4,6 +4,7 @@ import {
 } from "@/features/destinations/exploreBudget";
 import { evaluateBudgetAffordability } from "@/shared/services/budget/tripEstimateEngine";
 import { resolvePublicTransportModes } from "@/features/home/services/TransportResolver";
+import { getTravelDecisionSemantics } from "@/shared/services/transport/OriginAwareTransportService";
 import type { Destination } from "@/shared/types/destination";
 
 export interface BucketListFitContext extends ExploreBudgetContext {
@@ -37,9 +38,12 @@ export function surfaceSavedPlacesForTrip(
         evaluateBudgetAffordability(resolved.estimate, context.budgetCap) ===
           "exceeds";
       const travel = resolved?.facts?.travel.estimate;
+      // Rough, low-confidence travel is not ranked like routed travel: it sorts
+      // with unknown, the same rule Compare uses.
       const minutes =
         travel &&
         (travel.evidence === "verified" || travel.evidence === "estimated") &&
+        getTravelDecisionSemantics(travel) === "reliable" &&
         Number.isFinite(travel.timeRange[1])
           ? travel.timeRange[1]
           : null;
