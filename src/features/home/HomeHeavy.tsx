@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { useEffect, useMemo, useState } from "react";
 import type { Destination } from "@/shared/types/destination";
 import { useTripStore } from "@/shared/hooks/useTripStore";
@@ -17,7 +18,7 @@ import BucketListRail from "./components/BucketListRail";
 import CollectionsRail from "./components/CollectionsRail";
 import RecentlyViewedRail from "./components/RecentlyViewedRail";
 import DeferredDiscoveryRails from "./components/DeferredDiscoveryRails";
-import { orderRecentlyViewedDestinations } from "./services/HomeRailService";
+import { selectPersonalRail } from "./services/HomeRailService";
 import { useTranslation } from "react-i18next";
 import { getFixedSeason } from "@/shared/utils/season";
 import type { HomePendingAction } from "./state/HomeAction";
@@ -204,22 +205,30 @@ export default function HeavyHome({
     [topMatches],
   );
   const recentlyViewedDestinations = useMemo(
-    () => orderRecentlyViewedDestinations(recentDestinations, topMatchIds),
-    [recentDestinations, topMatchIds],
+    () =>
+      selectPersonalRail(
+        recentDestinations.map((place) => place.id),
+        recommendedDestinations,
+        topMatchIds,
+      ),
+    [recentDestinations, recommendedDestinations, topMatchIds],
+  );
+  const saved = useMemo(
+    () =>
+      selectPersonalRail(
+        favorites,
+        allDestinations,
+        [
+          ...topMatchIds,
+          ...recentlyViewedDestinations.map((place) => place.id),
+        ],
+        1,
+      ),
+    [favorites, allDestinations, topMatchIds, recentlyViewedDestinations],
   );
   const bucketListDisplayedIds = useMemo(
-    () =>
-      favorites
-        .map((id) =>
-          allDestinations.find((destination) => destination.id === id),
-        )
-        .filter(
-          (destination): destination is Destination =>
-            destination !== undefined,
-        )
-        .slice(0, 10)
-        .map((destination) => destination.id),
-    [allDestinations, favorites],
+    () => saved.map((place) => place.id),
+    [saved],
   );
 
   useEffect(() => {
@@ -340,9 +349,18 @@ export default function HeavyHome({
       </DeferredSection>
 
       {/* Bucket List remains conditional and keeps its existing user-data semantics. */}
-      {hasSavedItems && (
+      {hasSavedItems && saved.length === 0 && liteReady && (
+        <Link
+          className="mx-auto block w-fit py-3 text-sm underline"
+          to="/bucket-list"
+        >
+          {t("home.viewAllBucketList")}
+        </Link>
+      )}
+      {saved.length > 0 && (
         <DeferredSection order={1} when={liteReady}>
           <BucketListRail
+            savedDestinations={saved}
             partySize={resolvedApplied.partySize}
             carMode={resolvedApplied.carMode}
             publicModes={resolvedApplied.publicModes}
@@ -384,6 +402,7 @@ export default function HeavyHome({
       {!hasSavedItems && (
         <DeferredSection order={4} when={liteReady}>
           <BucketListRail
+            savedDestinations={saved}
             partySize={resolvedApplied.partySize}
             carMode={resolvedApplied.carMode}
             publicModes={resolvedApplied.publicModes}

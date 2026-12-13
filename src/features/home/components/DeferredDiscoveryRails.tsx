@@ -96,6 +96,7 @@ export function createHomeDiscoveryRailStages(
 
   const pick = (candidates: Destination[]) => {
     const selected = selectUniqueRail(candidates, usedIds, 10);
+    if (selected.length < 3) return [];
     selected.forEach((destination) => usedIds.add(destination.id));
     return selected;
   };

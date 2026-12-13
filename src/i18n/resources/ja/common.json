@@ -902,6 +902,8 @@
     "wikipediaLoading": "Wikipediaの概要を読み込み中…",
     "wikipediaSummary": "Wikipedia概要",
     "wikipediaUnavailable": "この目的地のWikipedia追加概要は見つかりませんでした。",
+    "partialForecast": "予報を確認できる日のみ表示しています。",
+    "tripWeather": "旅行日の天気",
     "weatherLoading": "天気予報を読み込み中…",
     "weatherUnavailable": "天気予報を利用できません",
     "dayPlan": {
@@ -1026,6 +1028,7 @@
     "curatedCollections": "厳選コレクション",
     "curatedGuides": "旅行ガイド",
     "collection": "コレクション",
+    "unvisitedFirst": "未訪問を先に表示",
     "allCollections": "すべてのコレクション",
     "collectionNotFound": "コレクションが見つかりません",
     "collectionNotFoundHint": "お探しのコレクションは存在しないか移動されました。",
