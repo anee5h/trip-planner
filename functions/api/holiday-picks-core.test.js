@@ -69,6 +69,8 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
     expect(resolveOriginRegion("060-0001")).toBe("hokkaido");
     expect(resolveOriginRegion("Higashinagasaki Station, Tokyo")).toBe("kanto");
     expect(resolveOriginRegion("Sagamioono Station, Kanagawa")).toBe("kanto");
+    expect(resolveOriginRegion("Minamifukuoka Station")).toBe("kyushu");
+    expect(resolveOriginRegion("Shin-Osaka Station")).toBe("kansai");
   });
 
   it("references only verified destination IDs from the canonical catalogue", () => {
@@ -84,35 +86,20 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
     }
   });
 
-  it("signs, verifies, and rejects tampered or expired unsubscribe tokens", async () => {
-    const now = 1_700_000_000;
+  it("signs, verifies, and rejects tampered unsubscribe tokens without time expiry", async () => {
     const token = await signUnsubscribeToken(
       "user-abc",
       VALID_ENV.HOLIDAY_PICKS_SECRET,
-      now,
     );
     const verified = await verifyUnsubscribeToken(
       token,
       VALID_ENV.HOLIDAY_PICKS_SECRET,
-      now + 60,
     );
     expect(verified).toEqual({ ok: true, userId: "user-abc" });
 
     const tampered = `${token.slice(0, -2)}xx`;
     expect(
-      await verifyUnsubscribeToken(
-        tampered,
-        VALID_ENV.HOLIDAY_PICKS_SECRET,
-        now + 60,
-      ),
-    ).toEqual({ ok: false });
-
-    expect(
-      await verifyUnsubscribeToken(
-        token,
-        VALID_ENV.HOLIDAY_PICKS_SECRET,
-        now + 60 * 60 * 24 * 61,
-      ),
+      await verifyUnsubscribeToken(tampered, VALID_ENV.HOLIDAY_PICKS_SECRET),
     ).toEqual({ ok: false });
   });
 
@@ -266,13 +253,14 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
     expect(mockFetch).not.toHaveBeenCalled();
   });
 
-  it("reports recordFailed when Supabase rejects the idempotency marker PUT", async () => {
+  it("skips sending and reports recordFailed when Supabase rejects the idempotency marker PUT", async () => {
     const user = {
       id: "u-put-fail",
       email: "alice@example.com",
       email_confirmed_at: "2026-12-01T00:00:00Z",
       user_metadata: { emailNotifications: true },
     };
+    const resendCalls = [];
     const mockFetch = vi.fn(async (url, init) => {
       const urlStr = String(url);
       if (urlStr.includes("/auth/v1/admin/users?")) {
@@ -285,6 +273,7 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
         return new Response(JSON.stringify(user), { status: 200 });
       }
       if (urlStr === "https://api.resend.com/emails") {
+        resendCalls.push(urlStr);
         return new Response(JSON.stringify({ id: "msg-1" }), { status: 200 });
       }
       if (
@@ -310,10 +299,11 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
     expect(res.status).toBe(200);
     expect(await res.json()).toMatchObject({
       ok: true,
-      sent: 1,
+      sent: 0,
       failed: 0,
       recordFailed: 1,
     });
+    expect(resendCalls).toHaveLength(0);
   });
 
   it("sends only to confirmed opted-in accounts, re-checks opt-out live, records idempotency, and never leaks emails", async () => {

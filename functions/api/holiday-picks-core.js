@@ -8,7 +8,6 @@
 export const VALID_CAMPAIGNS = new Set(["christmas-weekend", "hatsumode"]);
 
 const DEFAULT_SITE_URL = "https://meguruto.app";
-const UNSUBSCRIBE_TOKEN_TTL_SECONDS = 60 * 60 * 24 * 60; // 60 days
 
 const encoder = new TextEncoder();
 const decoder = new TextDecoder();
@@ -58,21 +57,17 @@ async function hmacKey(secret) {
 }
 
 /**
- * Signs an unsubscribe token carrying an opaque userId + expiry.
- * Never embeds email addresses in URLs.
+ * Signs an unsubscribe token carrying an opaque userId + purpose.
+ * Unsubscribe links never expire (compliance with Japanese specified-email law
+ * and idempotent unsubscribe semantics) and never embed email addresses.
  */
-export async function signUnsubscribeToken(
-  userId,
-  secret,
-  nowSeconds = Math.floor(Date.now() / 1000),
-) {
+export async function signUnsubscribeToken(userId, secret) {
   if (!userId || typeof userId !== "string" || !secret) {
     throw new Error("missing_token_inputs");
   }
   const payload = JSON.stringify({
     sub: userId,
     purpose: "holiday_picks_unsubscribe",
-    exp: nowSeconds + UNSUBSCRIBE_TOKEN_TTL_SECONDS,
   });
   const payloadPart = bytesToBase64Url(encoder.encode(payload));
   const key = await hmacKey(secret);
@@ -84,11 +79,7 @@ export async function signUnsubscribeToken(
   return `${payloadPart}.${bytesToBase64Url(new Uint8Array(sig))}`;
 }
 
-export async function verifyUnsubscribeToken(
-  token,
-  secret,
-  nowSeconds = Math.floor(Date.now() / 1000),
-) {
+export async function verifyUnsubscribeToken(token, secret) {
   if (typeof token !== "string" || !secret) return { ok: false };
   const parts = token.split(".");
   if (parts.length !== 2 || !parts[0] || !parts[1]) return { ok: false };
@@ -109,9 +100,7 @@ export async function verifyUnsubscribeToken(
       typeof parsed !== "object" ||
       typeof parsed.sub !== "string" ||
       !parsed.sub ||
-      parsed.purpose !== "holiday_picks_unsubscribe" ||
-      typeof parsed.exp !== "number" ||
-      parsed.exp < nowSeconds
+      parsed.purpose !== "holiday_picks_unsubscribe"
     ) {
       return { ok: false };
     }
@@ -163,39 +152,45 @@ export function resolveOriginRegion(homeStation) {
     if (prefix >= 910 && prefix <= 959) return "chubu";
   }
   // Word-bounded Latin matching avoids substrings like Higashinagasaki -> nagasaki
-  // or Sagamioono -> saga.
+  // or Sagamioono -> saga, while allowing directional prefixes on major hubs
+  // (e.g. Minamifukuoka, Shin-Osaka, Kita-Kyushu).
+  const dir = "(?:higashi|nishi|minami|kita|shin|hon|naka|kami|shimo)?";
   if (
-    /\b(osaka|kyoto|kobe|nara|hyogo|himeji|shiga|wakayama|mie|kansai)\b/.test(
-      s,
-    ) ||
+    new RegExp(
+      `\\b(?:${dir}(?:osaka|kyoto|kobe|nara|himeji)|hyogo|shiga|wakayama|mie|kansai)\\b`,
+    ).test(s) ||
     /(大阪|京都|神戸|奈良|兵庫|姫路|滋賀|和歌山|三重|関西)/.test(s)
   ) {
     return "kansai";
   }
   if (
-    /\b(nagoya|aichi|gifu|kanazawa|ishikawa|toyama|fukui|nagano|niigata|shizuoka|yamanashi)\b/.test(
-      s,
-    ) ||
+    new RegExp(
+      `\\b(?:${dir}(?:nagoya|kanazawa|nagano|shizuoka)|aichi|gifu|ishikawa|toyama|fukui|niigata|yamanashi)\\b`,
+    ).test(s) ||
     /(名古屋|愛知|岐阜|金沢|石川|富山|福井|長野|新潟|静岡|山梨)/.test(s)
   ) {
     return "chubu";
   }
   if (
-    /\b(fukuoka|hakata|kumamoto|nagasaki|oita|beppu|kagoshima|miyazaki|saga|kyushu)\b/.test(
-      s,
-    ) ||
+    new RegExp(
+      `\\b(?:${dir}(?:fukuoka|hakata|kumamoto|kyushu)|nagasaki|oita|beppu|kagoshima|miyazaki|saga)\\b`,
+    ).test(s) ||
     /(福岡|博多|熊本|長崎|大分|別府|鹿児島|宮崎|佐賀|九州)/.test(s)
   ) {
     return "kyushu";
   }
   if (
-    /\b(sapporo|otaru|hakodate|asahikawa|hokkaido)\b/.test(s) ||
+    new RegExp(
+      `\\b(?:${dir}(?:sapporo|otaru|hakodate)|asahikawa|hokkaido)\\b`,
+    ).test(s) ||
     /(札幌|小樽|函館|旭川|北海道)/.test(s)
   ) {
     return "hokkaido";
   }
   if (
-    /\b(hiroshima|okayama|yamaguchi|shimane|tottori)\b/.test(s) ||
+    new RegExp(
+      `\\b(?:${dir}(?:hiroshima|okayama)|yamaguchi|shimane|tottori)\\b`,
+    ).test(s) ||
     /(広島|岡山|山口|島根|鳥取)/.test(s)
   ) {
     return "chugoku";
