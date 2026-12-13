@@ -84,7 +84,7 @@ export default function CollectionBadge({
   return (
     <span
       aria-label={`Collection: ${content.name}`}
-      className={`inline-flex items-center rounded-full border transition-all whitespace-nowrap shrink-0 max-w-full ${colorStyle} ${sizeStyle} ${className}`}
+      className={`inline-flex items-center rounded-full border motion-safe:transition-colors whitespace-nowrap shrink-0 max-w-full ${colorStyle} ${sizeStyle} ${className}`}
     >
       <Icon className={`${iconSize} shrink-0`} aria-hidden="true" />
       <span className="truncate">{content.name}</span>

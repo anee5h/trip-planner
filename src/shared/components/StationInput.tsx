@@ -316,7 +316,7 @@ export default function StationInput({
           className={
             embedded
               ? "contents"
-              : "pointer-events-auto flex w-full max-w-lg flex-col gap-3 rounded-t-2xl border border-slate-200 bg-white p-4 shadow-2xl dark:border-slate-800 dark:bg-slate-950 sm:rounded-2xl"
+              : "pointer-events-auto flex w-full max-w-lg flex-col gap-3 rounded-t-dialog border border-slate-200 bg-white p-4 shadow-2xl dark:border-slate-800 dark:bg-slate-950 sm:rounded-2xl"
           }
         >
           <div className="flex flex-wrap items-center justify-between gap-2.5 sm:gap-3">

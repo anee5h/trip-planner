@@ -101,7 +101,7 @@ import { useOpenedOnce } from "./shared/hooks/useOpenedOnce";
 import { ModalBoundary } from "@/shared/components/layout/ModalBoundary";
 import CompareFloatingBar from "./features/compare/components/CompareFloatingBar";
 
-import { ThemeProvider } from "./shared/context/ThemeContext";
+import { ThemeProvider, useTheme } from "./shared/context/ThemeContext";
 import { LocaleProvider, useLocale } from "./shared/context/LocaleContext";
 import { TripStoreProvider } from "./shared/hooks/useTripStore";
 import { AuthModalProvider } from "./shared/context/AuthModalContext";
@@ -172,6 +172,11 @@ function RecoveryShell() {
 }
 
 function StandardShell() {
+  const { resolvedTheme } = useTheme();
+  const toastOffset = {
+    bottom:
+      "calc(var(--bottom-nav-offset, 0px) + var(--consent-banner-offset, 0px) + 16px)",
+  };
   const [compareModalOpen, setCompareModalOpen] = useState(false);
   const compareModalMounted = useOpenedOnce(compareModalOpen);
   const compareModalOpenerRef = useRef<HTMLButtonElement | null>(null);
@@ -215,7 +220,13 @@ function StandardShell() {
               </ModalBoundary>
             )}
           </div>
-          <Toaster position="bottom-right" />
+          <Toaster
+            position="bottom-right"
+            theme={resolvedTheme}
+            offset={toastOffset}
+            mobileOffset={toastOffset}
+            toastOptions={{ style: { borderRadius: "var(--radius-control)" } }}
+          />
         </AuthModalProvider>
       </TripContextProvider>
     </>
