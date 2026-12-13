@@ -76,12 +76,18 @@ export default function CompareModal({
     if (!dialog) return;
     const opener =
       openerTarget ?? (document.activeElement as HTMLElement | null);
-    const getFocusable = () =>
-      Array.from(
+    // Both layouts stay mounted and CSS hides one; keep the hidden one out of
+    // the Tab cycle so the trap wraps on what the traveller can reach.
+    const getFocusable = () => {
+      const phone =
+        window.matchMedia?.("(max-width: 767.98px)").matches ?? false;
+      const hiddenLayout = `[data-compare-layout="${phone ? "desktop" : "phone"}"]`;
+      return Array.from(
         dialog.querySelectorAll<HTMLElement>(
           'button:not([disabled]), input:not([disabled]), textarea:not([disabled]), select:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])',
         ),
-      );
+      ).filter((el) => !el.closest(hiddenLayout));
+    };
     (getFocusable()[0] ?? dialog).focus();
 
     const handleKeyDown = (event: KeyboardEvent) => {
@@ -293,13 +299,17 @@ export default function CompareModal({
   const coupleValue = (idx: number) => {
     const rating = compareDestinations[idx].ratings.couple;
     return (
-      <span
-        className="font-semibold text-slate-800 dark:text-slate-200 text-xs"
-        title={ratingVerified[idx] ? `${rating}/10` : undefined}
-      >
-        {ratingVerified[idx]
-          ? t(`compare.coupleFit.${coupleFitFor(rating)}`)
-          : t("compare.notRated")}
+      <span className="font-semibold text-slate-800 dark:text-slate-200 text-xs">
+        {ratingVerified[idx] ? (
+          <>
+            {t(`compare.coupleFit.${coupleFitFor(rating)}`)}{" "}
+            <span className="font-normal text-slate-500 dark:text-slate-300">
+              ({rating}/10)
+            </span>
+          </>
+        ) : (
+          t("compare.notRated")
+        )}
       </span>
     );
   };
@@ -396,7 +406,11 @@ export default function CompareModal({
             </div>
           ) : (
             <>
-              <div className="md:hidden" data-testid="compare-phone-layout">
+              <div
+                className="md:hidden"
+                data-testid="compare-phone-layout"
+                data-compare-layout="phone"
+              >
                 <div
                   className={`grid gap-2 ${compareDestinations.length === 1 ? "grid-cols-1" : compareDestinations.length === 2 ? "grid-cols-2" : "grid-cols-3"}`}
                 >
@@ -485,7 +499,10 @@ export default function CompareModal({
                   </div>
                 </dl>
               </div>
-              <div className="hidden gap-4 pb-2 md:grid md:grid-cols-3">
+              <div
+                data-compare-layout="desktop"
+                className="hidden gap-4 pb-2 md:grid md:grid-cols-3"
+              >
                 {compareDestinations.map((dest, idx) => {
                   const localized = getLocalizedPlace(dest, locale);
 

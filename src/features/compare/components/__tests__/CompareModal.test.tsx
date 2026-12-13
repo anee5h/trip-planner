@@ -157,6 +157,30 @@ describe("CompareModal Component", () => {
     opener.remove();
   });
 
+  it("wraps Tab inside the visible phone layout, skipping the hidden desktop cards", async () => {
+    vi.stubGlobal("matchMedia", (query: string) => ({
+      matches: query.includes("max-width"),
+      media: query,
+      addEventListener: vi.fn(),
+      removeEventListener: vi.fn(),
+    }));
+    const node = await renderCompareModal();
+    await act(async () => {
+      await new Promise((resolve) => setTimeout(resolve, 50));
+    });
+    const dialog = node.querySelector<HTMLElement>('[role="dialog"]')!;
+    const visible = Array.from(
+      dialog.querySelectorAll<HTMLElement>("button:not([disabled]), a[href]"),
+    ).filter((el) => !el.closest('[data-compare-layout="desktop"]'));
+    expect(visible.length).toBeGreaterThan(0);
+    visible.at(-1)?.focus();
+    act(() =>
+      document.dispatchEvent(new KeyboardEvent("keydown", { key: "Tab" })),
+    );
+    expect(document.activeElement).toBe(visible[0]);
+    vi.unstubAllGlobals();
+  });
+
   it("leaves keyboard events to a dialog opened above Compare", async () => {
     const onClose = vi.fn();
     const node = await renderCompareModal(true, onClose);
@@ -351,7 +375,9 @@ describe("CompareModal Component", () => {
     ]);
     const couple = phone!.querySelectorAll("dd")[2].textContent ?? "";
     expect(couple).toMatch(/compare\.(coupleFit\.(great|good|fair)|notRated)/);
-    expect(couple).not.toMatch(/\d+\/10/);
+    // The exact score sits beside the band, not in a hover-only tooltip.
+    if (couple.includes("coupleFit"))
+      expect(couple).toMatch(/\(\d+(\.\d+)?\/10\)/);
     expect(node.textContent).toContain("compare.coupleExplain");
   });
 
