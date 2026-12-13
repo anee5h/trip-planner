@@ -885,7 +885,7 @@
       "overview": "Overview",
       "cost": "Getting there & cost",
       "plan": "Day plan",
-      "map": "Map & nearby"
+      "map": "Nearby places"
     },
     "heroFacts": {
       "hours": "Hours",
@@ -916,8 +916,6 @@
     "weatherLoading": "Loading weather forecast…",
     "weatherUnavailable": "Weather forecast unavailable",
     "dayPlan": {
-      "hubBadge": "Hub local tour",
-      "poiBadge": "POI itinerary",
       "visitDuration": "Visit duration: {{duration}}",
       "visitDurationUnavailable": "Visit duration unavailable",
       "person": "person",

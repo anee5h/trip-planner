@@ -39,7 +39,6 @@ import {
   MoveUp,
   MoveDown,
   Plus,
-  Compass,
   X,
 } from "lucide-react";
 import { recommendationAnalytics } from "@/shared/services/analytics/RecommendationAnalyticsService";
@@ -552,15 +551,6 @@ export function DayPlanWidget({
       generatedPlan.generatedWith.catchmentScope !== catchmentScope),
   );
 
-  // Product title based on destination role
-  const plannerTitle = isHubOrCity
-    ? locale === "ja"
-      ? `${localizedDestination.name}周辺の1日コース`
-      : `Plan a day in ${destination.name}`
-    : locale === "ja"
-      ? `${localizedDestination.name} 周辺モデルコース`
-      : `Plan around ${destination.name}`;
-
   const suitableDurationLabel = hasCuratedVisitDuration(destination)
     ? t("destination.dayPlan.visitDuration", {
         duration: formatEffectiveVisitDuration(destination, locale),
@@ -570,52 +560,15 @@ export function DayPlanWidget({
 
   return (
     <Card className="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden rounded-2xl focus:outline-none focus:ring-2 focus:ring-emerald-500/50">
-      {/* Header */}
-      <div className="bg-slate-50/80 dark:bg-slate-950/80 border-b border-slate-100 dark:border-slate-800 p-5 sm:p-6">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-2.5">
-            <div className="p-2 rounded-xl bg-emerald-50 dark:bg-emerald-500/30 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-500/30">
-              <Compass className="w-5 h-5" />
-            </div>
-            <div>
-              <div className="flex items-center gap-2">
-                <h3 className="text-lg sm:text-xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-                  {plannerTitle}
-                </h3>
-                <Badge className="bg-emerald-100 dark:bg-emerald-500/30 text-emerald-800 dark:text-emerald-300 border-emerald-300 dark:border-emerald-500/40 text-[10px] uppercase font-bold">
-                  {t(
-                    isHubOrCity
-                      ? "destination.dayPlan.hubBadge"
-                      : "destination.dayPlan.poiBadge",
-                  )}
-                </Badge>
-              </div>
-              <p className="text-xs text-slate-500 dark:text-slate-300 mt-0.5">
-                {isHubOrCity
-                  ? locale === "ja"
-                    ? `${localizedDestination.name}周辺の見どころ・グルメを効率よく巡るプラン`
-                    : `Customized itinerary of ${destination.name}'s nearby attractions.`
-                  : locale === "ja"
-                    ? `${localizedDestination.name}を中心に近隣スポットを組み合わせたおすすめコース`
-                    : `Model itinerary combining ${destination.name} with nearby highlights.`}
-              </p>
-            </div>
-          </div>
-
-          {hasGenerated && generatedPlan && !generatedPlan.isUnfeasible && (
-            <div className="flex items-center gap-4 text-xs font-bold text-slate-700 dark:text-slate-300 bg-white dark:bg-slate-800 px-3.5 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm">
-              <div className="flex items-center gap-1.5">
-                <Clock className="w-4 h-4 text-emerald-700 dark:text-emerald-300" />
-                <span>
-                  {Math.round((generatedPlan.totalDurationMinutes / 60) * 10) /
-                    10}{" "}
-                  {locale === "ja" ? "時間" : "hours"}
-                </span>
-              </div>
-            </div>
-          )}
+      {hasGenerated && generatedPlan && !generatedPlan.isUnfeasible && (
+        <div className="flex items-center gap-2 border-b border-slate-100 bg-slate-50/80 px-5 py-3 text-xs font-bold text-slate-700 dark:border-slate-800 dark:bg-slate-950/80 dark:text-slate-300 sm:px-6">
+          <Clock className="size-4 text-emerald-700 dark:text-emerald-300" />
+          <span>
+            {Math.round((generatedPlan.totalDurationMinutes / 60) * 10) / 10}{" "}
+            {locale === "ja" ? "時間" : "hours"}
+          </span>
         </div>
-      </div>
+      )}
 
       <CardContent className="p-4 sm:p-5 space-y-4">
         {/* DEFAULT COMPACT ENTRY STATE */}
@@ -1138,15 +1091,10 @@ export function DayPlanWidget({
             )}
 
             {/* Real Stop Badge Count Header */}
-            <div className="flex items-center justify-between text-xs font-bold text-slate-500 dark:text-slate-300 uppercase tracking-wider pb-2 border-b border-slate-100 dark:border-slate-800">
+            <div className="flex items-center justify-between pb-2 text-xs font-bold uppercase tracking-wider text-slate-500 border-b border-slate-100 dark:border-slate-800 dark:text-slate-300">
               <span>
-                {locale === "ja" ? "モデルコース行程" : "Generated Itinerary"} (
-                {realStopCount} {locale === "ja" ? "スポット" : "POIs"})
-              </span>
-              <span className="text-emerald-700 dark:text-emerald-300">
-                {locale === "ja"
-                  ? "リアルタイム所要時間・交通計算"
-                  : "Strict Catchment Verified"}
+                {locale === "ja" ? "モデルコース行程" : "Your plan"} (
+                {realStopCount} {locale === "ja" ? "スポット" : "places"})
               </span>
             </div>
 
