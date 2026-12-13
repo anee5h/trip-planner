@@ -8,6 +8,7 @@ import { useTranslation } from "react-i18next";
 
 interface BucketListButtonProps {
   destinationId: string;
+  onSaved?: () => void;
   destinationName?: string;
   variant?: "circle" | "button" | "chip" | "hero";
   className?: string;
@@ -17,6 +18,7 @@ interface BucketListButtonProps {
 
 export function BucketListButton({
   destinationId,
+  onSaved,
   destinationName,
   variant = "circle",
   className = "",
@@ -36,6 +38,7 @@ export function BucketListButton({
     e.preventDefault();
     if (auth?.loading || (user && !canMutateProfile)) return;
     if (toggleFavorite(destinationId) === false) return;
+    if (!active) onSaved?.();
     if (!user && !active) {
       toast.success(t("guestSave.saved"), {
         description: t("guestSave.device"),

@@ -1,3 +1,4 @@
+import { recordRecommendationAction } from "@/shared/services/analytics/RecommendationActions";
 import React, { useMemo } from "react";
 import { Link } from "react-router-dom";
 import {
@@ -73,6 +74,7 @@ import { photoSubject } from "@/shared/utils/photoCredit";
 interface HomeMatchCardProps {
   destination: Destination;
   rank: number;
+  isTopMatch?: boolean;
   showRank?: boolean;
   featured?: boolean;
   partySize?: number;
@@ -124,6 +126,7 @@ export function reasonRepeatsConditionLine(
 export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
   destination,
   rank,
+  isTopMatch,
   showRank = true,
   featured = false,
   partySize = 2,
@@ -433,6 +436,10 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
         return Cloud;
     }
   };
+  const rankedPlace =
+    isTopMatch && !wardGroup
+      ? { placeId: destination.id, rank, partySize }
+      : undefined;
   const cardHref = wardGroup
     ? buildTokyoWardsLink(wardGroup.wardHubIds, duration)
     : `/destinations/${destination.id}`;
@@ -440,7 +447,9 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
   return (
     <Link
       to={cardHref}
+      onClick={() => recordRecommendationAction("click", rankedPlace)}
       state={{
+        ...(rankedPlace ? { rankedPlace } : {}),
         carMode,
         publicModes,
         ...(displayTransport?.mode
@@ -505,6 +514,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
             }}
           >
             <BucketListButton
+              onSaved={() => recordRecommendationAction("save", rankedPlace)}
               destinationId={destination.id}
               destinationName={localized.name}
               className="size-11 p-0"

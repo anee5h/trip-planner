@@ -35,12 +35,14 @@ export type PendingItinerarySave =
 
 export interface ItineraryPickerModalProps {
   isOpen: boolean;
+  onTripCreated?: () => void;
   onClose: () => void;
   payload: PendingItinerarySave | null;
 }
 
 export function ItineraryPickerModal({
   isOpen,
+  onTripCreated,
   onClose,
   payload,
 }: ItineraryPickerModalProps) {
@@ -343,6 +345,7 @@ export function ItineraryPickerModal({
         );
       }
 
+      onTripCreated?.();
       offerPlanSync();
       handleClose();
     } catch (err) {
