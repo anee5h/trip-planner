@@ -3,7 +3,7 @@ import {
   type ExploreBudgetContext,
 } from "@/features/destinations/exploreBudget";
 import { evaluateBudgetAffordability } from "@/shared/services/budget/tripEstimateEngine";
-import { resolvePublicTransportModes } from "@/features/destinations/destinationSearchParams";
+import { resolvePublicTransportModes } from "@/features/home/services/TransportResolver";
 import type { Destination } from "@/shared/types/destination";
 
 export interface BucketListFitContext extends ExploreBudgetContext {
