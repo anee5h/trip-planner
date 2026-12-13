@@ -15,14 +15,21 @@ const tripStoreState = vi.hoisted(() => ({
   visited: false,
   comparing: false,
   canMutateProfile: true,
+  compareList: [] as string[],
+  toggleCompare: vi.fn(),
+  toast: vi.fn(),
+}));
+
+vi.mock("sonner", () => ({
+  toast: { info: (message: string) => tripStoreState.toast(message) },
 }));
 
 vi.mock("@/shared/hooks/useTripStore", () => ({
   useTripStore: () => ({
     isVisited: () => tripStoreState.visited,
     isComparing: () => tripStoreState.comparing,
-    toggleCompare: vi.fn(),
-    compareList: [],
+    toggleCompare: tripStoreState.toggleCompare,
+    compareList: tripStoreState.compareList,
     homeStationCoords: { lat: 35.6812, lng: 139.7671 },
     canMutateProfile: tripStoreState.canMutateProfile,
     isFavorite: () => false,
@@ -184,6 +191,35 @@ describe("DestinationCard — Japanese Localization", () => {
     expect(badges).toContain("神社");
     const subtitle = host.querySelector("h3 + div span[title]");
     expect(subtitle?.textContent).not.toContain("神社");
+  });
+
+  it("tells the traveller about the compare limit with a toast, not a native alert", () => {
+    tripStoreState.visited = false;
+    tripStoreState.comparing = false;
+    tripStoreState.compareList = ["a", "b", "c"];
+    tripStoreState.toggleCompare.mockClear();
+    tripStoreState.toast.mockClear();
+    const nativeAlert = vi.fn();
+    vi.stubGlobal("alert", nativeAlert);
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    act(() => {
+      root!.render(
+        <MemoryRouter>
+          <DestinationCard destination={dest} />
+        </MemoryRouter>,
+      );
+    });
+    const compareButton = host.querySelector<HTMLButtonElement>(
+      "button[aria-label='比較に追加']",
+    );
+    act(() => compareButton?.click());
+    expect(tripStoreState.toast).toHaveBeenCalledWith("compare.maxLimitAlert");
+    expect(nativeAlert).not.toHaveBeenCalled();
+    expect(tripStoreState.toggleCompare).not.toHaveBeenCalled();
+    tripStoreState.compareList = [];
+    vi.unstubAllGlobals();
   });
 
   it("describes an area hero photo by what it shows, not as the venue", () => {
