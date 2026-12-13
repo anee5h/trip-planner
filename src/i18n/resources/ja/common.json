@@ -1010,6 +1010,13 @@
     "buildFromSavedDestination": "保存した目的地から作る",
     "newItinerary": "新しい旅程を計画",
     "emptyBucketList": "行きたい場所はまだありません",
+    "bucketListFitsTrip": "今回の旅に合う",
+    "bucketListNoFit": "保存した場所は今回の予算に合いません。予算を変更するか、絞り込みを解除してください。",
+    "bucketListAllVisited": "保存した場所はすべて訪問済みです。新しい場所を保存しましょう。",
+    "bucketListVisitedTitle": "訪問済み",
+    "bucketListVisitedReason": "訪問済みの場所は、ブックマークを外すまで保存されたままです。",
+    "bucketListFitLoading": "保存した場所を今回の旅と照らし合わせています…",
+    "bucketListFitError": "保存した場所を確認するための情報を読み込めませんでした。もう一度試すか、絞り込みを解除してください。",
     "emptyBucketListHint": "訪れたい目的地を保存しましょう。",
     "exploreDestinations": "目的地を探す",
     "travelPassport": "トラベルパスポート",
@@ -1207,6 +1214,11 @@
     "copyTripLink": "旅程のリンクをコピー",
     "linkCopied": "旅程のリンクをクリップボードにコピーしました！",
     "status": "ステータス",
+    "groups": {
+      "upcoming": "これから",
+      "draft": "下書き(日付未設定)",
+      "past": "過去"
+    },
     "statusLabels": {
       "draft": "下書き",
       "planned": "計画中",

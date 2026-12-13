@@ -82,10 +82,28 @@ vi.mock("@/features/destinations/components/DestinationCard", () => ({
 }));
 
 vi.mock("@/features/trips/components/TripCard", () => ({
-  default: ({ trip, onSelect }: { trip: Trip; onSelect: () => void }) => (
-    <button type="button" data-trip-card onClick={onSelect}>
-      {trip.title}
-    </button>
+  default: ({
+    trip,
+    onSelect,
+    onEditDates,
+  }: {
+    trip: Trip;
+    onSelect: () => void;
+    onEditDates: (id: string) => void;
+  }) => (
+    <article data-trip-card-id={trip.id}>
+      <button type="button" data-trip-card onClick={onSelect}>
+        {trip.title}
+      </button>
+      <button
+        type="button"
+        aria-haspopup="menu"
+        data-edit-dates
+        onClick={() => onEditDates(trip.id)}
+      >
+        more
+      </button>
+    </article>
   ),
 }));
 
@@ -94,7 +112,15 @@ vi.mock("@/features/trips/components/TripEditor", () => ({
 }));
 
 vi.mock("@/features/trips/components/TripDatesEditor", () => ({
-  default: () => null,
+  default: ({ onSave }: { onSave: (start: string, end: string) => void }) => (
+    <button
+      type="button"
+      data-save-dates
+      onClick={() => onSave("2099-02-01", "2099-02-02")}
+    >
+      save
+    </button>
+  ),
 }));
 
 vi.mock("@/features/trips/TripDetails", () => ({
@@ -194,5 +220,77 @@ describe("MyTrips deep-link navigation", () => {
     expect(host.querySelectorAll('[data-testid="trip-editor"]')).toHaveLength(
       1,
     );
+  });
+});
+
+describe("MyTrips lifecycle groups", () => {
+  const trip = (id: string, patch: Partial<Trip>): Trip => ({
+    id,
+    userId: "guest",
+    title: id,
+    status: "draft",
+    stops: [],
+    createdAt: "2026-01-01T00:00:00.000Z",
+    updatedAt: "2026-01-01T00:00:00.000Z",
+    ...patch,
+  });
+
+  it("renders upcoming, draft and past groups in order and hides empty ones", () => {
+    state.trips = [
+      trip("gone", { startDate: "2020-01-01", endDate: "2020-01-02" }),
+      trip("undated", {}),
+      trip("soon", { startDate: "2099-01-01", endDate: "2099-01-02" }),
+    ];
+    renderApp("/my-trips");
+    const headings = [...host.querySelectorAll("h2")].map((h) => h.textContent);
+    expect(headings).toEqual([
+      "trips.groups.upcoming (1)",
+      "trips.groups.draft (1)",
+      "trips.groups.past (1)",
+    ]);
+
+    state.trips = [trip("undated", {})];
+    renderApp("/my-trips");
+    expect([...host.querySelectorAll("h2")].map((h) => h.textContent)).toEqual([
+      "trips.groups.draft (1)",
+    ]);
+  });
+
+  it("shows the empty state, not groups, with no trips", () => {
+    state.trips = [];
+    renderApp("/my-trips");
+    expect(host.querySelectorAll("section[aria-labelledby]")).toHaveLength(0);
+    expect(host.textContent).toContain("ui.noItineraries");
+  });
+});
+
+describe("MyTrips date editor focus", () => {
+  it("returns keyboard focus to the trip's actions button after saving dates", () => {
+    vi.useFakeTimers();
+    state.trips = [
+      {
+        id: "t-1",
+        userId: "guest",
+        title: "Undated",
+        status: "draft",
+        stops: [],
+        createdAt: "2026-01-01T00:00:00.000Z",
+        updatedAt: "2026-01-01T00:00:00.000Z",
+      },
+    ];
+    renderApp("/my-trips");
+    act(() =>
+      host.querySelector<HTMLButtonElement>("[data-edit-dates]")!.click(),
+    );
+    act(() =>
+      document.querySelector<HTMLButtonElement>("[data-save-dates]")!.click(),
+    );
+    act(() => {
+      vi.runAllTimers();
+    });
+    expect(document.activeElement).toBe(
+      host.querySelector('[data-trip-card-id="t-1"] [aria-haspopup="menu"]'),
+    );
+    vi.useRealTimers();
   });
 });

@@ -1010,6 +1010,13 @@
     "buildFromSavedDestination": "Build from a saved destination",
     "newItinerary": "Plan new itinerary",
     "emptyBucketList": "Your bucket list is empty",
+    "bucketListFitsTrip": "Fits my trip",
+    "bucketListNoFit": "None of your saved places fit this trip's budget. Change the budget or turn this filter off.",
+    "bucketListAllVisited": "You have visited every saved place. Save somewhere new to keep planning.",
+    "bucketListVisitedTitle": "Visited",
+    "bucketListVisitedReason": "Visited places stay saved until you remove the bookmark.",
+    "bucketListFitLoading": "Checking your saved places against this trip…",
+    "bucketListFitError": "Couldn't load the details needed to check your saved places. Try again, or turn the filter off.",
     "emptyBucketListHint": "Save destinations you would like to visit in the future.",
     "exploreDestinations": "Explore destinations",
     "travelPassport": "Travel passport",
@@ -1207,6 +1214,11 @@
     "copyTripLink": "Copy trip link",
     "linkCopied": "Trip link copied to clipboard!",
     "status": "Status",
+    "groups": {
+      "upcoming": "Upcoming",
+      "draft": "Drafts (no dates yet)",
+      "past": "Past"
+    },
     "statusLabels": {
       "draft": "Draft",
       "planned": "Planned",

@@ -155,8 +155,8 @@ import { resolveEstimateVisitDate } from "@/shared/services/budget/estimateVisit
 import {
   applyTripContextBudgetToExplorerState,
   budgetParamsPresent,
-  resolvePublicTransportModes,
 } from "@/features/destinations/destinationSearchParams";
+import { resolvePublicTransportModes } from "@/features/home/services/TransportResolver";
 
 function useIsLargeScreen(): boolean {
   // 64rem, like Tailwind's lg, so the font size cannot split the two apart.
