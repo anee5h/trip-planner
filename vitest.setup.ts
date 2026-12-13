@@ -58,7 +58,9 @@ vi.stubGlobal(
 // uses destinations-meta), so a failed preload is tolerated here.
 import { loadLiteIndex } from "./src/shared/services/place/PlaceCatalog";
 import { loadRelationshipIndex } from "./src/shared/services/destination/DestinationRelationshipService";
+import i18n from "./src/i18n";
 beforeAll(async () => {
+  await i18n.loadLanguages("ja");
   try {
     await loadLiteIndex();
   } catch {
