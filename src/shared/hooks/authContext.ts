@@ -35,6 +35,11 @@ export type OAuthResponse = {
   error: AuthError | null;
 };
 
+export interface SignupMetadata {
+  emailNotifications?: boolean;
+  default_locale?: "en" | "ja";
+}
+
 export interface AuthContextType {
   user: User | null;
   loading: boolean;
@@ -44,9 +49,14 @@ export interface AuthContextType {
   sendMagicLink: (
     email: string,
     createAccount: boolean,
+    metadata?: SignupMetadata,
   ) => Promise<AuthOtpResponse>;
   signInWithEmail: (email: string, password: string) => Promise<AuthResponse>;
-  signUpWithEmail: (email: string, password: string) => Promise<AuthResponse>;
+  signUpWithEmail: (
+    email: string,
+    password: string,
+    metadata?: SignupMetadata,
+  ) => Promise<AuthResponse>;
   resetPasswordForEmail: (
     email: string,
   ) => Promise<{ data: unknown; error: AuthError | null }>;
