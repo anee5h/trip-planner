@@ -1,3 +1,4 @@
+import { toast } from "sonner";
 import { lazy, memo, useMemo, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
@@ -1265,7 +1266,7 @@ function DestinationCard({
                 e.preventDefault();
                 e.stopPropagation();
                 if (!comparing && compareList.length >= 3) {
-                  alert(t("compare.maxLimitAlert"));
+                  toast.info(t("compare.maxLimitAlert"));
                   return;
                 }
                 toggleCompare(destination.id);
