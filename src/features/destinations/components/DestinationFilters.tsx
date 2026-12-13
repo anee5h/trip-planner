@@ -64,7 +64,13 @@ import type { TripDuration } from "@/shared/types/tripDuration";
 import { isOvernightDuration } from "@/shared/types/tripDuration";
 import { formatTravelDateShort } from "@/shared/utils/recommendationLabels";
 import type { DayForecastData } from "@/shared/services/weather/WeatherTabService";
-import WhereLocationPicker from "./WhereLocationPicker";
+import {
+  formatPrefecture,
+  localizePlaceLabel,
+} from "@/shared/utils/placeLabels";
+import WhereLocationPicker, {
+  REGION_PREFECTURES_MAP,
+} from "./WhereLocationPicker";
 import TravelDatePicker from "@/shared/components/travel/TravelDatePicker";
 interface DestinationFiltersProps {
   searchQuery: string;
@@ -367,16 +373,34 @@ export default function DestinationFilters({
   selectedRegions.forEach((r) =>
     activeChips.push({
       id: `region-${r}`,
-      label: isJa ? `${r}地方` : `${r} Region`,
-      onRemove: () => setSelectedRegions((prev) => prev.filter((x) => x !== r)),
+      label: isJa ? localizePlaceLabel(r, locale) : `${r} Region`,
+      onRemove: () => {
+        const members = Object.hasOwn(REGION_PREFECTURES_MAP, r)
+          ? REGION_PREFECTURES_MAP[r]
+          : [];
+        setSelectedRegions(selectedRegions.filter((region) => region !== r));
+        setSelectedPrefectures(
+          selectedPrefectures.filter((pref) => !members.includes(pref)),
+        );
+      },
     }),
   );
   selectedPrefectures.forEach((p) =>
     activeChips.push({
       id: `pref-${p}`,
-      label: p,
-      onRemove: () =>
-        setSelectedPrefectures((prev) => prev.filter((x) => x !== p)),
+      label: formatPrefecture(p, locale),
+      onRemove: () => {
+        setSelectedPrefectures(
+          selectedPrefectures.filter((pref) => pref !== p),
+        );
+        setSelectedRegions(
+          selectedRegions.filter(
+            (region) =>
+              !Object.hasOwn(REGION_PREFECTURES_MAP, region) ||
+              !REGION_PREFECTURES_MAP[region].includes(p),
+          ),
+        );
+      },
     }),
   );
   selectedAreas.forEach((areaId) => {
@@ -593,12 +617,12 @@ export default function DestinationFilters({
   };
 
   return (
-    <div className="mb-6 rounded-2xl border border-slate-200 bg-white px-3.5 pb-2.5 pt-3.5 shadow-sm transition-all duration-200 dark:border-[hsl(var(--border-subtle))] dark:bg-[hsl(var(--surface-card))] sm:p-4">
+    <div className="mb-5">
       {/* 1-Row Primary Filter Toolbar */}
       <div className="flex flex-col lg:flex-row items-stretch lg:items-center gap-2.5">
         {/* Search Input Bar */}
         <div className="relative flex-1 min-w-[200px]">
-          <Search className="absolute left-3.5 top-2.5 h-4 w-4 text-slate-500" />
+          <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-500" />
           <Input
             ref={searchInputRef}
             type="search"
@@ -608,7 +632,7 @@ export default function DestinationFilters({
                 ? "目的地、キーワードで検索..."
                 : "Search destination, keyword..."
             }
-            className="no-native-search-cancel pl-10 pr-8 h-9 bg-slate-50 dark:bg-[hsl(var(--surface-overlay))] border-slate-200 dark:border-[hsl(var(--border-subtle))] focus-visible:ring-emerald-500 rounded-xl text-base md:text-base lg:text-xs font-medium"
+            className="no-native-search-cancel pl-10 pr-11 h-11 bg-slate-50 dark:bg-[hsl(var(--surface-overlay))] border-slate-200 dark:border-[hsl(var(--border-subtle))] focus-visible:ring-emerald-500 rounded-control text-base md:text-base lg:text-xs font-medium"
             value={searchQuery}
             onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
               setSearchQuery(e.target.value)
@@ -622,7 +646,7 @@ export default function DestinationFilters({
                 setSearchQuery("");
                 searchInputRef.current?.focus();
               }}
-              className="absolute right-2.5 top-1.5 p-1.5 text-slate-500 hover:text-slate-600 dark:hover:text-slate-200"
+              className="absolute right-0 top-0 grid size-11 place-items-center text-slate-500 hover:text-slate-600 dark:hover:text-slate-200"
             >
               <X className="w-3.5 h-3.5" />
             </button>
@@ -647,7 +671,7 @@ export default function DestinationFilters({
             <button
               type="button"
               onClick={() => setCollectionPopoverOpen(!collectionPopoverOpen)}
-              className={`flex h-9 w-full items-center justify-between gap-1.5 rounded-xl border px-3 text-xs font-medium transition-all sm:w-auto ${
+              className={`flex h-11 w-full items-center justify-between gap-1.5 rounded-control border px-3 text-xs font-medium transition-all sm:w-auto ${
                 selectedCollections.length > 0
                   ? "border-emerald-700 bg-emerald-50 text-emerald-700 dark:bg-emerald-500/30 dark:text-emerald-200 dark:ring-1 dark:ring-emerald-400/50 font-bold"
                   : "border-slate-200 dark:border-[hsl(var(--border-subtle))] bg-slate-50 dark:bg-[hsl(var(--surface-overlay))] text-slate-700 dark:text-slate-300 hover:border-emerald-700"
@@ -667,7 +691,7 @@ export default function DestinationFilters({
             </button>
 
             {collectionPopoverOpen && (
-              <div className="absolute left-0 mt-2 w-72 max-h-80 overflow-y-auto bg-white dark:bg-[hsl(var(--surface-overlay))] border border-slate-200 dark:border-[hsl(var(--border-subtle))] rounded-2xl shadow-xl z-50 p-3.5 space-y-3">
+              <div className="absolute left-0 mt-2 w-72 max-w-[calc(100vw-2rem)] max-h-80 overflow-y-auto bg-white dark:bg-[hsl(var(--surface-overlay))] border border-slate-200 dark:border-[hsl(var(--border-subtle))] rounded-2xl shadow-xl z-50 p-3.5 space-y-3">
                 <div className="flex items-center justify-between pb-2 border-b border-slate-100 dark:border-[hsl(var(--border-subtle))]">
                   <span className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-300">
                     {isJa ? "厳選コレクション" : "Curated Collections"}
@@ -745,7 +769,7 @@ export default function DestinationFilters({
               aria-label={isJa ? "並び替え" : "Sort by"}
               aria-busy={sortLoading}
               data-sort-loading={sortLoading || undefined}
-              className="order-4 h-9 w-full rounded-xl border-slate-200 bg-slate-50 text-xs font-medium transition-colors hover:border-emerald-700 dark:border-[hsl(var(--border-subtle))] dark:bg-[hsl(var(--surface-overlay))] sm:order-none sm:w-36"
+              className="order-4 h-11 w-full rounded-control border-slate-200 bg-slate-50 text-xs font-medium transition-colors hover:border-emerald-700 dark:border-[hsl(var(--border-subtle))] dark:bg-[hsl(var(--surface-overlay))] sm:order-none sm:w-36"
             >
               {sortBy === "recommended" && (
                 <div className="flex items-center whitespace-nowrap">
@@ -772,7 +796,7 @@ export default function DestinationFilters({
                 </div>
               )}
             </SelectTrigger>
-            <SelectContent className="rounded-xl border-slate-200 dark:border-[hsl(var(--border-subtle))] shadow-xl bg-white dark:bg-[hsl(var(--surface-overlay))] p-1">
+            <SelectContent className="rounded-control border-slate-200 dark:border-[hsl(var(--border-subtle))] shadow-xl bg-white dark:bg-[hsl(var(--surface-overlay))] p-1">
               <SelectItem
                 value="recommended"
                 className="py-2 px-3 text-xs cursor-pointer"
@@ -830,7 +854,7 @@ export default function DestinationFilters({
             aria-haspopup="dialog"
             aria-expanded={modalOpen}
             aria-controls={filterDialogId}
-            className={`order-2 flex h-9 shrink-0 items-center gap-1.5 rounded-xl border px-3.5 text-xs font-bold transition-all sm:order-none ${
+            className={`order-2 flex h-11 shrink-0 items-center gap-1.5 rounded-control border px-3.5 text-xs font-bold transition-all sm:order-none ${
               activeAdvancedCount > 0
                 ? "border-emerald-700 bg-emerald-50 text-emerald-700 dark:bg-emerald-500/30 dark:text-emerald-200 dark:ring-1 dark:ring-emerald-400/50 shadow-sm"
                 : "border-slate-200 bg-slate-50 text-slate-700 dark:border-[hsl(var(--border-subtle))] dark:bg-[hsl(var(--surface-overlay))] dark:text-slate-300 hover:border-emerald-700"
@@ -863,7 +887,7 @@ export default function DestinationFilters({
             <button
               type="button"
               onClick={onReset}
-              className="hidden h-9 shrink-0 items-center gap-1 rounded-xl border border-slate-200 px-3 text-xs font-bold text-slate-600 transition-colors hover:border-rose-300 hover:text-rose-600 dark:border-[hsl(var(--border-subtle))] dark:text-slate-300 sm:flex"
+              className="hidden h-11 shrink-0 items-center gap-1 rounded-control border border-slate-200 px-3 text-xs font-bold text-slate-600 transition-colors hover:border-rose-300 hover:text-rose-600 dark:border-[hsl(var(--border-subtle))] dark:text-slate-300 sm:flex"
             >
               <RotateCcw className="w-3 h-3" />
               <span>{isJa ? "リセット" : "Reset"}</span>
@@ -874,20 +898,20 @@ export default function DestinationFilters({
 
       {/* Applied Active-Filter Chips Row (Below Primary Toolbar) */}
       {activeChips.length > 0 && (
-        <div className="flex items-center justify-end pt-1 sm:mt-3 sm:flex-wrap sm:justify-start sm:gap-1.5 sm:border-t sm:border-slate-100 sm:pt-3 dark:sm:border-slate-800">
+        <div className="mt-2 flex flex-wrap items-center gap-1.5">
           <span className="mr-1 hidden text-[11px] font-bold uppercase tracking-wider text-slate-500 sm:inline">
             {isJa ? "適用中:" : "Applied:"}
           </span>
           {activeChips.map((chip) => (
             <span
               key={chip.id}
-              className={`${chip.id.startsWith("area-") ? "inline-flex" : "hidden sm:inline-flex"} max-w-full items-center gap-1.5 whitespace-normal break-words rounded-lg border border-emerald-200 bg-emerald-50 px-2.5 py-1 text-xs font-bold text-emerald-700 shadow-2xs dark:border-emerald-800 dark:bg-emerald-950/50 dark:text-emerald-300`}
+              className={`inline-flex max-w-full items-center gap-1.5 whitespace-normal break-words rounded-lg border border-emerald-200 bg-emerald-50 pl-3 text-xs font-semibold text-emerald-800 dark:border-emerald-800 dark:bg-emerald-950/50 dark:text-emerald-300`}
             >
               <span>{chip.label}</span>
               <button
                 type="button"
                 onClick={chip.onRemove}
-                className="p-0.5 hover:bg-emerald-200/60 dark:hover:bg-emerald-800/60 rounded-full transition-colors shrink-0"
+                className="grid size-11 place-items-center hover:bg-emerald-200/60 dark:hover:bg-emerald-800/60 rounded-full transition-colors shrink-0"
                 title={isJa ? `解除: ${chip.label}` : `Remove ${chip.label}`}
               >
                 <X className="w-3 h-3 text-emerald-700 dark:text-emerald-300" />
@@ -897,7 +921,7 @@ export default function DestinationFilters({
           <button
             type="button"
             onClick={onReset}
-            className="text-[11px] font-bold text-slate-500 hover:text-rose-600 dark:hover:text-rose-400 underline ml-1"
+            className="min-h-11 px-2 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-rose-600 dark:hover:text-rose-400 underline ml-1"
           >
             {isJa ? "すべてクリア" : "Clear all"}
           </button>

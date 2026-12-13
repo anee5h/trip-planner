@@ -994,7 +994,9 @@ const japaneseLabels: Record<string, string> = {
 
 export function formatPrefecture(prefecture: string, locale: "en" | "ja") {
   return locale === "ja"
-    ? (prefectureNames[prefecture] ?? prefecture)
+    ? Object.hasOwn(prefectureNames, prefecture)
+      ? prefectureNames[prefecture]
+      : prefecture
     : prefecture;
 }
 
@@ -1007,7 +1009,9 @@ const englishTopicLabels = new Map([
 
 export function localizePlaceLabel(value: string, locale: "en" | "ja") {
   return locale === "ja"
-    ? (japaneseLabels[value] ?? value)
+    ? Object.hasOwn(japaneseLabels, value)
+      ? japaneseLabels[value]
+      : value
     : (englishTopicLabels.get(value) ?? value);
 }
 
