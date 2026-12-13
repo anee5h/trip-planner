@@ -15,6 +15,7 @@ import {
 } from "@/shared/services/auth/PendingPersistenceIntent";
 import { stripJaPrefix } from "@/shared/utils/localePath";
 import { useCatalogue } from "@/shared/hooks/useCatalogue";
+import { travelDateToDate } from "@/shared/utils/travelDate";
 import { useOptionalTripContext } from "@/shared/context/TripContext";
 import { budgetCapYen } from "@/shared/services/budget/budgetConstraint";
 import { splitSavedByVisited } from "./splitSavedByVisited";
@@ -235,6 +236,10 @@ export default function MyTrips() {
         childCount: tripContext.childCount,
         duration: tripContext.duration,
         visitDate: tripContext.travelDate ?? undefined,
+        // Scheduled ferries only qualify on a known day.
+        ferryTemporal: tripContext.travelDate
+          ? { travelDate: travelDateToDate(tripContext.travelDate) }
+          : undefined,
         budgetCap,
       },
     );

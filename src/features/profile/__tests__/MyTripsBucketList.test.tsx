@@ -14,13 +14,37 @@ const state = vi.hoisted(() => ({
   trips: [],
   visited: [] as string[],
   misfits: ["saved-1"] as string[],
+  travelDate: null as string | null,
+  ferryTemporal: undefined as { travelDate: Date } | undefined,
   fullStatus: "ready" as "ready" | "loading" | "error",
   homeStationCoords: undefined as { lat: number; lng: number } | undefined,
 }));
 
+vi.mock("@/shared/context/TripContext", async (importOriginal) => {
+  const original =
+    await importOriginal<typeof import("@/shared/context/TripContext")>();
+  return {
+    ...original,
+    useOptionalTripContext: () => ({
+      tripContext: {
+        ...original.createDefaultTripContext(),
+        travelDate: state.travelDate,
+        budget: { kind: "none" as const },
+      },
+      hasExplicitTripContext: state.travelDate !== null,
+      hasExplicitTransportIntent: false,
+      updateTripContext: () => undefined,
+    }),
+  };
+});
+
 vi.mock("../bucketListFit", async (importOriginal) => ({
   ...(await importOriginal<typeof import("../bucketListFit")>()),
-  surfaceSavedPlacesForTrip: (places: Array<{ id: string }>) => {
+  surfaceSavedPlacesForTrip: (
+    places: Array<{ id: string }>,
+    context: { ferryTemporal?: { travelDate: Date } },
+  ) => {
+    state.ferryTemporal = context.ferryTemporal;
     return places.filter((place) => !state.misfits.includes(place.id));
   },
 }));
@@ -149,6 +173,8 @@ beforeEach(() => {
   state.visited = [];
   state.misfits = ["saved-1"];
   state.fullStatus = "ready";
+  state.travelDate = null;
+  state.ferryTemporal = undefined;
   state.homeStationCoords = undefined;
   host = document.createElement("div");
   document.body.appendChild(host);
@@ -343,5 +369,17 @@ describe("Bucket List destination-card density", () => {
         .querySelector('[data-testid="bucket-list-fit-toggle"]')
         ?.getAttribute("aria-pressed"),
     ).toBe("true");
+  });
+
+  it("passes the trip date as ferry timing so scheduled ferries can qualify", async () => {
+    state.travelDate = "2027-01-16";
+    await turnOnFit();
+    expect(state.ferryTemporal?.travelDate.getFullYear()).toBe(2027);
+    expect(state.ferryTemporal?.travelDate.getDate()).toBe(16);
+  });
+
+  it("sends no ferry timing without a trip date", async () => {
+    await turnOnFit();
+    expect(state.ferryTemporal).toBeUndefined();
   });
 });
