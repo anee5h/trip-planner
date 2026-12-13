@@ -201,3 +201,29 @@ test("sticky decision bar appears after the hero and fits 360px in EN and JA", a
     expect(barBox?.width ?? 0).toBeLessThanOrEqual(360);
   }
 });
+
+for (const [locale, label] of [
+  ["en", "Save"],
+  ["ja", "保存"],
+] as const) {
+  test(`KAI-503: guest Save stays visible and restores keyboard focus in ${locale}`, async ({
+    page,
+  }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await page.goto(`${locale === "ja" ? "/ja" : ""}/destinations/ginza-urban`);
+    const save = page.getByRole("button", { name: label, exact: true });
+    await expect(save).toBeVisible();
+    await expect(save).toHaveAttribute("aria-pressed", "false");
+    const size = await save.boundingBox();
+    expect(size?.width).toBeGreaterThanOrEqual(44);
+    expect(size?.height).toBeGreaterThanOrEqual(44);
+    await save.focus();
+    await page.keyboard.press("Enter");
+    const modal = page.getByTestId("auth-modal-card");
+    await expect(modal).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(modal).toBeHidden();
+    await expect(save).toBeFocused();
+    await expect(save).toHaveAttribute("aria-pressed", "false");
+  });
+}
