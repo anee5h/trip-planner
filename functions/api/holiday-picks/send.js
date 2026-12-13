@@ -114,7 +114,7 @@ async function recordCampaignSent(env, fetchImpl, user, campaign) {
     typeof user.user_metadata.holiday_picks_sent === "object"
       ? user.user_metadata.holiday_picks_sent
       : {};
-  await fetchImpl(
+  const res = await fetchImpl(
     `${baseUrl}/auth/v1/admin/users/${encodeURIComponent(user.id)}`,
     {
       method: "PUT",
@@ -129,6 +129,9 @@ async function recordCampaignSent(env, fetchImpl, user, campaign) {
       }),
     },
   );
+  if (!res.ok) {
+    throw new Error(`supabase_record_sent_${res.status}`);
+  }
 }
 
 function alreadySentCampaign(user, campaign) {
@@ -273,18 +276,29 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
     return apiJson({ ok: true, mode: "test", campaign, sent: 1 }, 200);
   }
 
-  const page =
-    typeof body.page === "number" &&
-    Number.isInteger(body.page) &&
-    body.page >= 1
-      ? body.page
-      : 1;
+  if (
+    "page" in body &&
+    !(
+      typeof body.page === "number" &&
+      Number.isInteger(body.page) &&
+      body.page >= 1
+    )
+  ) {
+    return apiJson({ ok: false, error: "invalid_page" }, 400);
+  }
+  if (
+    "limit" in body &&
+    !(
+      typeof body.limit === "number" &&
+      Number.isInteger(body.limit) &&
+      body.limit >= 1
+    )
+  ) {
+    return apiJson({ ok: false, error: "invalid_limit" }, 400);
+  }
+  const page = "page" in body ? body.page : 1;
   const limit =
-    typeof body.limit === "number" &&
-    Number.isInteger(body.limit) &&
-    body.limit >= 1
-      ? Math.min(body.limit, MAX_BATCH_SIZE)
-      : MAX_BATCH_SIZE;
+    "limit" in body ? Math.min(body.limit, MAX_BATCH_SIZE) : MAX_BATCH_SIZE;
 
   let pageResult;
   try {
@@ -328,6 +342,7 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
 
   let sent = 0;
   let failed = 0;
+  let recordFailed = 0;
   let skippedLive = 0;
   for (const candidate of batch) {
     // Re-check live account state right before sending so mid-campaign
@@ -376,11 +391,15 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
       });
       if (ok) {
         sent += 1;
-        await recordCampaignSent(env, fetchImpl, freshUser, campaign).catch(
-          () => {
-            console.error("holiday-picks: failed to record sent marker");
-          },
-        );
+        try {
+          await recordCampaignSent(env, fetchImpl, freshUser, campaign);
+        } catch (err) {
+          recordFailed += 1;
+          console.error(
+            "holiday-picks: failed to record sent marker",
+            err?.message || "unknown",
+          );
+        }
       } else {
         failed += 1;
       }
@@ -400,6 +419,7 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
       skipped: skipped + skippedLive,
       sent,
       failed,
+      recordFailed,
       truncated,
     },
     200,

@@ -61,12 +61,14 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
     ).toBe(true);
   });
 
-  it("maps prefectures, regional stations, and postal codes to the right origin region", () => {
+  it("maps prefectures, regional stations, and postal codes without substring collisions", () => {
     expect(resolveOriginRegion("Himeji Station, Hyogo")).toBe("kansai");
     expect(resolveOriginRegion("姫路駅")).toBe("kansai");
     expect(resolveOriginRegion("670-0012")).toBe("kansai");
     expect(resolveOriginRegion("Beppu, Oita")).toBe("kyushu");
     expect(resolveOriginRegion("060-0001")).toBe("hokkaido");
+    expect(resolveOriginRegion("Higashinagasaki Station, Tokyo")).toBe("kanto");
+    expect(resolveOriginRegion("Sagamioono Station, Kanagawa")).toBe("kanto");
   });
 
   it("references only verified destination IDs from the canonical catalogue", () => {
@@ -221,7 +223,97 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
       mockFetch,
     );
     expect(res2.status).toBe(400);
+
+    const invalidPageReq = new Request(
+      "https://meguruto.app/api/holiday-picks/send",
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${VALID_ENV.HOLIDAY_PICKS_ADMIN_TOKEN}`,
+        },
+        body: JSON.stringify({ campaign: "christmas-weekend", page: "2" }),
+      },
+    );
+    expect(
+      (
+        await handleHolidayPicksSend(
+          { request: invalidPageReq, env: VALID_ENV },
+          mockFetch,
+        )
+      ).status,
+    ).toBe(400);
+
+    const zeroLimitReq = new Request(
+      "https://meguruto.app/api/holiday-picks/send",
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${VALID_ENV.HOLIDAY_PICKS_ADMIN_TOKEN}`,
+        },
+        body: JSON.stringify({ campaign: "christmas-weekend", limit: 0 }),
+      },
+    );
+    expect(
+      (
+        await handleHolidayPicksSend(
+          { request: zeroLimitReq, env: VALID_ENV },
+          mockFetch,
+        )
+      ).status,
+    ).toBe(400);
     expect(mockFetch).not.toHaveBeenCalled();
+  });
+
+  it("reports recordFailed when Supabase rejects the idempotency marker PUT", async () => {
+    const user = {
+      id: "u-put-fail",
+      email: "alice@example.com",
+      email_confirmed_at: "2026-12-01T00:00:00Z",
+      user_metadata: { emailNotifications: true },
+    };
+    const mockFetch = vi.fn(async (url, init) => {
+      const urlStr = String(url);
+      if (urlStr.includes("/auth/v1/admin/users?")) {
+        return new Response(JSON.stringify({ users: [user] }), { status: 200 });
+      }
+      if (
+        urlStr.endsWith("/auth/v1/admin/users/u-put-fail") &&
+        init.method === "GET"
+      ) {
+        return new Response(JSON.stringify(user), { status: 200 });
+      }
+      if (urlStr === "https://api.resend.com/emails") {
+        return new Response(JSON.stringify({ id: "msg-1" }), { status: 200 });
+      }
+      if (
+        urlStr.endsWith("/auth/v1/admin/users/u-put-fail") &&
+        init.method === "PUT"
+      ) {
+        return new Response("rate limited", { status: 429 });
+      }
+      throw new Error(`unexpected fetch: ${init?.method} ${urlStr}`);
+    });
+    const req = new Request("https://meguruto.app/api/holiday-picks/send", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${VALID_ENV.HOLIDAY_PICKS_ADMIN_TOKEN}`,
+      },
+      body: JSON.stringify({ campaign: "hatsumode" }),
+    });
+    const res = await handleHolidayPicksSend(
+      { request: req, env: VALID_ENV },
+      mockFetch,
+    );
+    expect(res.status).toBe(200);
+    expect(await res.json()).toMatchObject({
+      ok: true,
+      sent: 1,
+      failed: 0,
+      recordFailed: 1,
+    });
   });
 
   it("sends only to confirmed opted-in accounts, re-checks opt-out live, records idempotency, and never leaks emails", async () => {
