@@ -10,6 +10,7 @@ import { Button } from "@/shared/components/ui/button";
 import { BucketListButton } from "@/shared/components/ui/BucketListButton";
 import "leaflet/dist/leaflet.css";
 import { photoSubject } from "@/shared/utils/photoCredit";
+import { getMapFit } from "../mapFraming";
 
 // Fix default Leaflet icon paths
 delete (L.Icon.Default.prototype as unknown as Record<string, unknown>)
@@ -59,16 +60,20 @@ function FitDestinations({ destinations }: { destinations: Destination[] }) {
   // (for example while a card is hovered in the split view).
   const key = destinations.map((d) => d.id).join(",");
   useEffect(() => {
-    if (destinations.length === 1 && destinations[0].coordinates) {
-      map.setView(
-        [destinations[0].coordinates.lat, destinations[0].coordinates.lng],
-        14,
-      );
-    } else if (destinations.length > 1) {
-      const bounds = L.latLngBounds(
-        destinations.map((d) => [d.coordinates!.lat, d.coordinates!.lng]),
-      );
-      map.fitBounds(bounds, { padding: [50, 50], maxZoom: 15 });
+    // The phone map can mount while its container is still sizing; fitting
+    // against a stale size is what zoomed out to East Asia.
+    map.invalidateSize();
+    const fit = getMapFit(
+      destinations.flatMap((d) => (d.coordinates ? [d.coordinates] : [])),
+    );
+    if (fit.kind === "point") {
+      map.setView([...fit.center], 14, { animate: false });
+    } else {
+      map.fitBounds([[...fit.southWest], [...fit.northEast]], {
+        padding: [50, 50],
+        maxZoom: 15,
+        animate: false,
+      });
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key, map]);
