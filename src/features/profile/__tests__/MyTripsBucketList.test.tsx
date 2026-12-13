@@ -15,6 +15,7 @@ const state = vi.hoisted(() => ({
   visited: [] as string[],
   misfits: ["saved-1"] as string[],
   travelDate: null as string | null,
+  budget: { kind: "none" } as { kind: string; preset?: string; cap?: number },
   ferryTemporal: undefined as { travelDate: Date } | undefined,
   fullStatus: "ready" as "ready" | "loading" | "error",
   homeStationCoords: undefined as { lat: number; lng: number } | undefined,
@@ -29,7 +30,7 @@ vi.mock("@/shared/context/TripContext", async (importOriginal) => {
       tripContext: {
         ...original.createDefaultTripContext(),
         travelDate: state.travelDate,
-        budget: { kind: "none" as const },
+        budget: state.budget,
       },
       hasExplicitTripContext: state.travelDate !== null,
       hasExplicitTransportIntent: false,
@@ -174,6 +175,7 @@ beforeEach(() => {
   state.misfits = ["saved-1"];
   state.fullStatus = "ready";
   state.travelDate = null;
+  state.budget = { kind: "none" };
   state.ferryTemporal = undefined;
   state.homeStationCoords = undefined;
   host = document.createElement("div");
@@ -411,5 +413,21 @@ describe("Bucket List destination-card density", () => {
     expect(cardIds()).toEqual(["saved-1"]);
     expect(host.textContent).not.toContain("ui.bucketListSearchNoResults");
     expect(host.querySelector('[data-testid="bucket-list-no-fit"]')).toBeNull();
+  });
+
+  it("does not treat the default Standard budget as a cap when only a date is set", () => {
+    state.travelDate = "2027-01-16";
+    state.budget = { kind: "preset", preset: "standard" };
+    state.favorites = ["saved-1", "saved-2"];
+    rerender();
+    expect(
+      host.querySelector('[data-testid="bucket-list-fit-toggle"]'),
+    ).toBeNull();
+
+    state.budget = { kind: "custom", cap: 30000 };
+    rerender();
+    expect(
+      host.querySelector('[data-testid="bucket-list-fit-toggle"]'),
+    ).not.toBeNull();
   });
 });

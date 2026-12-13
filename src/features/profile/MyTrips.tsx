@@ -173,10 +173,18 @@ export default function MyTrips() {
   const favoriteDestinations = allDestinations.filter((d) =>
     favorites.includes(d.id),
   );
-  // The default Standard budget is not a choice the traveller made.
-  const budgetCap = hasExplicitTripContext
-    ? budgetCapYen(tripContext.budget)
-    : undefined;
+  // Setting only a date or party size also makes the context "explicit", and
+  // the default budget is Standard. Treat Standard as no cap rather than drop
+  // places on a limit the traveller may never have chosen.
+  // shortcut: an explicit Standard pick is indistinguishable from the default,
+  // so it applies no cap either; upgrade by tracking an explicit budget flag.
+  const budgetIsDefault =
+    tripContext.budget.kind === "preset" &&
+    tripContext.budget.preset === "standard";
+  const budgetCap =
+    hasExplicitTripContext && !budgetIsDefault
+      ? budgetCapYen(tripContext.budget)
+      : undefined;
   const canFilterByTrip = Boolean(homeStationCoords) || budgetCap !== undefined;
   // Cost and route facts need full records; load them only once asked.
   const {
