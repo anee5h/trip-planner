@@ -153,6 +153,9 @@ test("KAI-276: Detail to Compare modal keeps Ueno party and estimate context", a
     .innerText();
   const detailRange = detailCostText.match(/¥([\d.]+)k[–-]¥?([\d.]+)k/);
   expect(detailRange).not.toBeNull();
+  // On phones the secondary actions sit behind the More button (KAI-479).
+  const more = page.locator('button[aria-controls="detail-secondary-actions"]');
+  if (await more.isVisible()) await more.click();
   await page.locator('button[aria-label="Add to Compare"]').first().click();
   await page.getByRole("button", { name: /Compare now/i }).click();
   const modal = page.locator(".fixed.inset-0").last();
