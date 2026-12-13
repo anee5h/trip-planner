@@ -602,7 +602,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Date: 2026-12-13.
 - Reason: Correct wrong or outdated admission (Enoshima Aquarium, Hiroshima Peace Memorial Museum, Nakijin Castle, Nagoya Castle, Shuri Castle), add bounded yen ranges to variable-price attractions where the operator publishes a general-entry range, and replace source_missing admission on the Nagano/Gunma batch where a page states the price. Records without a page-level source were left as before. Taro Okamoto Museum, Gifu Castle and Yokohama Landmark Sky Garden are hidden from recommendations (recommendationEligible: false) while closed. Nine places previously marked not_applicable are priced or annotated from official operator pages (Ryoan-ji, Kennin-ji, Jakko-in, Enryaku-ji, Azuchi Castle, Takeda Castle Ruins, Nunobiki Herb Gardens and Ropeway, Mount Fuji).
 - Related PR: [Ticket admission prices](https://github.com/anee5h/trip-planner/pull/694) (Open for review).
-- Canonical SHA-256: `1e943dabc31e` → `1090bba9a73e`.
+- Canonical SHA-256: `1e943dabc31e` → `113b68f30b5f`.
 - Revert: no.
 
 - Source (2026-12-13): [https://en.jigokudani-yaenkoen.co.jp/](https://en.jigokudani-yaenkoen.co.jp/).
@@ -793,7 +793,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ### azuchi-castle
 
-- Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+- Changed paths: `notes`, `content.en.notes`, `content.ja.notes`, `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
 
 ### shikisai-no-oka
 

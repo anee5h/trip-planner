@@ -9488,7 +9488,7 @@
       },
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "1e943dabc31ebd9d63f5caa2d86925e998a985a6c4e489138c1c773e4f8d004e",
-      "afterCanonicalSha256": "1090bba9a73e03b92ccb51a181ab2cce80311e021e78bc9012f1bb700bab98b4",
+      "afterCanonicalSha256": "113b68f30b5ff4837f2722e0ba52cf6acf3d4e6c4dbd14e359a65eea63cad6b7",
       "records": [
         {
           "id": "ashikaga-flower-park-tochigi",
@@ -10249,14 +10249,14 @@
               "beforePresent": false,
               "before": null,
               "afterPresent": true,
-              "after": 2500
+              "after": 2000
             },
             {
               "path": ["admission", "basis"],
               "beforePresent": true,
               "before": "The current official operator hours-and-fares page and its official fee PDF publish only ropeway-ride plus herb-garden composite products (ordinary adult round trip ¥2,500; night ¥2,000; seasonal Christmas pricing) and explicitly state that the one-way access ticket does not admit visitors to the garden. No standalone garden-only admission is published. Because the composite includes access transport and there is no one coherent admission-only product, required ropeway transport and its package price are not promoted as canonical admission.",
               "afterPresent": true,
-              "after": "Official Kobe Nunobiki Herb Gardens fare page (revised 2026-04-01): adult round trip ¥2,500 including ropeway and garden entry; one way ¥1,900. Christmas-season fares (2026-11-07 to 2026-12-28) are higher and no 2026 amount was found, so no upper bound is stored. This is the combined ticket for nunobiki-ropeway too."
+              "after": "Official Kobe Nunobiki Herb Gardens fare page (revised 2026-04-01): adult round trip ¥2,500 in the daytime and ¥2,000 after 17:00 (evening round trip only), both including ropeway and garden entry; one way ¥1,900. Christmas-season fares (2026-11-07 to 2026-12-28) are higher and no 2026 amount was found, so no upper bound is stored. This is the combined ticket for nunobiki-ropeway too."
             },
             {
               "path": ["admission", "sourceUrls"],
@@ -11745,6 +11745,27 @@
         {
           "id": "azuchi-castle",
           "changes": [
+            {
+              "path": ["notes"],
+              "beforePresent": true,
+              "before": "Free to climb the stone approaches; the Azuchi Castle Archaeological Museum (¥460) is beside the site.",
+              "afterPresent": true,
+              "after": "Entry to the castle ruins requires admission (adult ¥700, ¥1,000 from 2027-01-01); the Azuchi Castle Archaeological Museum (¥460) is beside the site."
+            },
+            {
+              "path": ["content", "en", "notes"],
+              "beforePresent": true,
+              "before": "Free to climb the stone approaches; the Azuchi Castle Archaeological Museum (¥460) is beside the site.",
+              "afterPresent": true,
+              "after": "Entry to the castle ruins requires admission (adult ¥700, ¥1,000 from 2027-01-01); the Azuchi Castle Archaeological Museum (¥460) is beside the site."
+            },
+            {
+              "path": ["content", "ja", "notes"],
+              "beforePresent": true,
+              "before": "石段の登城は無料。安土城考古博物館（大人460円）が隣接します。",
+              "afterPresent": true,
+              "after": "城跡への入山には入山料が必要です（大人700円、2027年1月1日から1,000円）。安土城考古博物館（大人460円）が隣接します。"
+            },
             {
               "path": ["admission", "state"],
               "beforePresent": true,

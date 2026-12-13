@@ -68483,10 +68483,10 @@
       "reasonCode": "seasonal_pricing",
       "cost": {
         "kind": "open_ended",
-        "from": 2500
+        "from": 2000
       },
       "scope": "general_entry",
-      "basis": "Official Kobe Nunobiki Herb Gardens fare page (revised 2026-04-01): adult round trip ¥2,500 including ropeway and garden entry; one way ¥1,900. Christmas-season fares (2026-11-07 to 2026-12-28) are higher and no 2026 amount was found, so no upper bound is stored. This is the combined ticket for nunobiki-ropeway too.",
+      "basis": "Official Kobe Nunobiki Herb Gardens fare page (revised 2026-04-01): adult round trip ¥2,500 in the daytime and ¥2,000 after 17:00 (evening round trip only), both including ropeway and garden entry; one way ¥1,900. Christmas-season fares (2026-11-07 to 2026-12-28) are higher and no 2026 amount was found, so no upper bound is stored. This is the combined ticket for nunobiki-ropeway too.",
       "sourceUrls": [
         "https://www.kobeherb.com/infomation/hours_fare/"
       ],
@@ -177636,7 +177636,7 @@
       "Famous castle ruins",
       "Special historic site"
     ],
-    "notes": "Free to climb the stone approaches; the Azuchi Castle Archaeological Museum (¥460) is beside the site.",
+    "notes": "Entry to the castle ruins requires admission (adult ¥700, ¥1,000 from 2027-01-01); the Azuchi Castle Archaeological Museum (¥460) is beside the site.",
     "transportOptions": {},
     "recommendedVisitHours": {
       "min": 1.5,
@@ -177691,7 +177691,7 @@
           "Famous castle ruins",
           "Special historic site"
         ],
-        "notes": "Free to climb the stone approaches; the Azuchi Castle Archaeological Museum (¥460) is beside the site.",
+        "notes": "Entry to the castle ruins requires admission (adult ¥700, ¥1,000 from 2027-01-01); the Azuchi Castle Archaeological Museum (¥460) is beside the site.",
         "reservation": "None required",
         "parking": "Free/paid parking near the site (varies)",
         "openingHours": "Open daily; hours vary by season (see official site)"
@@ -177705,7 +177705,7 @@
           "日本随一の城跡",
           "国特別史跡"
         ],
-        "notes": "石段の登城は無料。安土城考古博物館（大人460円）が隣接します。",
+        "notes": "城跡への入山には入山料が必要です（大人700円、2027年1月1日から1,000円）。安土城考古博物館（大人460円）が隣接します。",
         "reservation": "予約不要",
         "parking": "周辺の無料・有料駐車場あり（施設により異なる）",
         "openingHours": "毎日開館（時期により異なる・公式サイトで確認）"
