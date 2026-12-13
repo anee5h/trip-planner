@@ -603,7 +603,7 @@ export default function Compare() {
                   alt={photoSubject(localized, locale) ?? localized.name}
                   className="size-20 shrink-0 object-cover rounded-image sm:size-24"
                 />
-                <div className="min-w-0 pr-9 [overflow-wrap:anywhere]">
+                <div className="min-w-0 pr-11 [overflow-wrap:anywhere]">
                   <h3 className="font-bold text-lg text-slate-950 dark:text-white">
                     {localized.name}
                   </h3>

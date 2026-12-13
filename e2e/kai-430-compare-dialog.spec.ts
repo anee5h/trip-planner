@@ -127,3 +127,31 @@ test.describe("KAI-430 comparison dialog", () => {
     await expect(page.locator("main")).toBeFocused();
   });
 });
+
+test("long mobile comparison titles leave room for Remove", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 360, height: 800 });
+  await page.addInitScript(() => {
+    localStorage.setItem(
+      "trip-planner-compare",
+      JSON.stringify(["hiraizumi-chusonji-iwate", "kyoto-city"]),
+    );
+  });
+  for (const path of ["/compare", "/ja/compare"]) {
+    await page.goto(path);
+    const title = page.getByRole("heading", {
+      level: 3,
+      name: /Hiraizumi|平泉/,
+    });
+    await expect(title).toBeVisible();
+    const gap = await title.evaluate((heading) => {
+      const button = heading.closest("div.relative")!.querySelector("button")!;
+      return (
+        button.getBoundingClientRect().left -
+        heading.getBoundingClientRect().right
+      );
+    });
+    expect(gap).toBeGreaterThanOrEqual(8);
+  }
+});
