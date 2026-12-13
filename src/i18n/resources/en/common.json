@@ -902,6 +902,7 @@
     "wikipediaLoading": "Loading Wikipedia summary…",
     "wikipediaSummary": "Wikipedia Summary",
     "wikipediaUnavailable": "No additional Wikipedia article summary found for this destination.",
+    "tripWeather": "Weather for your trip",
     "weatherLoading": "Loading weather forecast…",
     "weatherUnavailable": "Weather forecast unavailable",
     "dayPlan": {

@@ -1003,7 +1003,7 @@ export function DestinationDetailBeforeYouGo({
 
                 <Card>
                   <CardContent className="p-4">
-                    <h3 className="font-bold mb-4">{copy.weather}</h3>
+                    <h3 className="font-bold mb-4">{activeTravelDate ? t("destination.tripWeather") : copy.weather}</h3>
                     {loading ? (
                       <div className="text-sm text-slate-500 animate-pulse flex items-center">
                         <ThermometerSun className="w-4 h-4 mr-2" />
@@ -1026,7 +1026,7 @@ export function DestinationDetailBeforeYouGo({
                           );
                           const dayName = japanMidnight.toLocaleDateString(
                             locale === "ja" ? "ja-JP" : "en-US",
-                            { weekday: "long", timeZone: JAPAN_TIME_ZONE },
+                            { weekday: "long", ...(activeTravelDate ? {month:"short",day:"numeric"} as const : {}), timeZone: JAPAN_TIME_ZONE },
                           );
                           const desc = getWeatherDescription(day.weatherCode);
                           return (
@@ -1048,6 +1048,10 @@ export function DestinationDetailBeforeYouGo({
                                           Clear: "晴れ",
                                           Sunny: "晴れ",
                                           Cloudy: "くもり",
+                                          "Fog/Cloudy": "霧・くもり",
+                                          "Rain Showers": "にわか雨",
+                                          "Snow Showers": "にわか雪",
+                                          Unknown: "不明",
                                           Rain: "雨",
                                           Rainy: "雨",
                                           Thunderstorm: "雷雨",
