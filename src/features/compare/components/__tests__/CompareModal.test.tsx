@@ -333,6 +333,28 @@ describe("CompareModal Component", () => {
     expect(node.textContent).not.toContain("ui.nothingToCompare");
   });
 
+  it("shows the same metrics in a compact phone layout with plain couple labels", async () => {
+    const node = await renderCompareModal();
+    await act(async () => {
+      await new Promise((resolve) => setTimeout(resolve, 50));
+    });
+    const phone = node.querySelector('[data-testid="compare-phone-layout"]');
+    expect(phone).not.toBeNull();
+    const labels = [...phone!.querySelectorAll("dt")].map(
+      (dt) => dt.textContent,
+    );
+    expect(labels).toEqual([
+      "compare.budget",
+      "compare.travel",
+      "compare.couple",
+      "compare.walk",
+    ]);
+    const couple = phone!.querySelectorAll("dd")[2].textContent ?? "";
+    expect(couple).toMatch(/compare\.(coupleFit\.(great|good|fair)|notRated)/);
+    expect(couple).not.toMatch(/\d+\/10/);
+    expect(node.textContent).toContain("compare.coupleExplain");
+  });
+
   it("triggers toggleCompare with correct destination ID when remove button is clicked", async () => {
     const node = await renderCompareModal(true);
 

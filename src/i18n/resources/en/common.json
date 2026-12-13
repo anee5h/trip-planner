@@ -1372,6 +1372,13 @@
     "highest": "Highest",
     "driving": " · Driving",
     "removeFromCompareList": "Remove destination from comparison list",
+    "coupleFit": {
+      "great": "Great for couples",
+      "good": "Good for couples",
+      "fair": "Fair for couples"
+    },
+    "notRated": "Not rated yet",
+    "coupleExplain": "Couple fit is an editorial rating out of 10: Great is 8 or more, Good is 6–7, Fair is under 6. Budget and travel time follow your trip settings.",
     "maxLimitAlert": "You can compare up to 3 destinations at a time."
   },
   "help": {

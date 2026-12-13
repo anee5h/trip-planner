@@ -2095,12 +2095,8 @@ export default function DestinationDetails() {
               <button
                 type="button"
                 onClick={() => {
-                  if (!isComparing(destination.id) && compareList.length >= 4) {
-                    alert(
-                      locale === "ja"
-                        ? "一度に比較できるのは最大4件までです。"
-                        : "You can only compare up to 4 destinations at a time.",
-                    );
+                  if (!isComparing(destination.id) && compareList.length >= 3) {
+                    toast.info(t("compare.maxLimitAlert"));
                     return;
                   }
                   toggleCompare(destination.id);
