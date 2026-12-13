@@ -209,4 +209,11 @@ test("returns focus to the trip summary after Escape", async ({ page }) => {
   await page.keyboard.press("Escape");
   await expect(summary).toBeFocused();
   await expect(summary).toContainText("2 people");
+  await page.getByRole("button", { name: "Find trips", exact: true }).click();
+  await expect(page.locator("#recommendations")).toBeFocused();
+  await expect(summary).toContainText("2 people");
+  await summary.click();
+  await expect(
+    page.getByTestId("home-party-size").filter({ visible: true }),
+  ).toHaveText("2");
 });

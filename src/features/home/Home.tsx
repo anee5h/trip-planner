@@ -155,6 +155,7 @@ function HomeSurface() {
     hasUserApplied,
     isDirty,
     applyPlannerState,
+    discardRefinements,
     resetRefinements,
     applyQuickStart,
   } = useHomePlannerState();
@@ -208,10 +209,14 @@ function HomeSurface() {
     },
     [locale],
   );
-  const closeRefine = useCallback(() => {
+  const finishRefine = useCallback(() => {
     setRefineOpen(false);
     refineButtonRef.current?.focus();
   }, []);
+  const closeRefine = useCallback(() => {
+    discardRefinements();
+    finishRefine();
+  }, [discardRefinements, finishRefine]);
   const onActionConsumed = useCallback((id: number) => {
     setPendingAction((current) => (current?.id === id ? null : current));
   }, []);
@@ -478,7 +483,8 @@ function HomeSurface() {
                 aria-controls="home-refine-panel"
                 onClick={(event) => {
                   refineButtonRef.current = event.currentTarget;
-                  setRefineOpen((open) => !open);
+                  if (refineOpen) closeRefine();
+                  else setRefineOpen(true);
                 }}
                 className="flex min-h-11 items-center justify-center gap-2 rounded-xl border border-slate-200 px-4 text-sm font-semibold text-slate-800 focus-visible:outline-2 focus-visible:outline-emerald-700 dark:border-slate-700 dark:text-white"
               >
@@ -636,7 +642,7 @@ function HomeSurface() {
                     onApplyMatches={() => {
                       applyPlannerState();
                       requestAction("find");
-                      closeRefine();
+                      finishRefine();
                     }}
                     onSurpriseMe={() => {
                       requestAction("surprise");
