@@ -1214,6 +1214,11 @@
     "copyTripLink": "旅程のリンクをコピー",
     "linkCopied": "旅程のリンクをクリップボードにコピーしました！",
     "status": "ステータス",
+    "groups": {
+      "upcoming": "これから",
+      "draft": "下書き(日付未設定)",
+      "past": "過去"
+    },
     "statusLabels": {
       "draft": "下書き",
       "planned": "計画中",

@@ -329,7 +329,8 @@ describe("Bucket List destination-card density", () => {
 
   const flush = () =>
     act(async () => {
-      await new Promise((resolve) => setTimeout(resolve, 30));
+      // The fit module is a dynamic import; give it room under a loaded CI runner.
+      await new Promise((resolve) => setTimeout(resolve, 150));
     });
   const turnOnFit = async () => {
     state.homeStationCoords = { lat: 35.68, lng: 139.76 };
