@@ -10,6 +10,7 @@
  * JSON) without a network dependency.
  */
 import { beforeAll, vi } from "vitest";
+import { loadJapanese } from "./src/i18n";
 import fullIndex from "./src/shared/data/destinations-index.json";
 import liteIndex from "./src/shared/data/destinations-index.lite.json";
 import relationshipIndex from "./src/shared/data/destination-relationships.json";
@@ -70,3 +71,7 @@ beforeAll(async () => {
     // tolerate — relationship tests can load their own fixture
   }
 });
+
+// Tests switch language in-page, so Japanese is loaded up front (production
+// loads it only for /ja pages).
+await loadJapanese();

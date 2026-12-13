@@ -35,9 +35,14 @@ export default defineConfig({
     rolldownOptions: {
       output: {
         codeSplitting: {
-          // EN+JA UI strings are needed on first paint but change rarely: keep
-          // them in their own cacheable chunk instead of growing `index`.
+          // UI strings are needed on first paint but change rarely: keep them
+          // in their own cacheable chunks instead of growing `index`. Japanese
+          // is its own chunk, fetched only on /ja pages (src/i18n/index.ts).
           groups: [
+            {
+              name: "i18n-resources-ja",
+              test: /src[\\/]i18n[\\/]resources[\\/]ja[\\/]/,
+            },
             { name: "i18n-resources", test: /src[\\/]i18n[\\/]resources[\\/]/ },
           ],
         },

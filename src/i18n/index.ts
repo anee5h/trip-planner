@@ -2,12 +2,9 @@ import i18n from "i18next";
 import { initReactI18next } from "react-i18next";
 import enCommon from "./resources/en/common.json";
 import enDestination from "./resources/en/destination.json";
-import jaCommon from "./resources/ja/common.json";
-import jaDestination from "./resources/ja/destination.json";
 
 export const resources = {
   en: { common: enCommon, destination: enDestination },
-  ja: { common: jaCommon, destination: jaDestination },
 } as const;
 
 declare module "i18next" {
@@ -81,5 +78,23 @@ void i18n.use(initReactI18next).init({
     if (import.meta.env.DEV) console.warn(`Missing translation key: ${key}`);
   },
 });
+
+/**
+ * Japanese strings are a separate chunk. Switching language reloads the page at
+ * the other locale's URL, so only /ja pages need them: the entry awaits this
+ * before first render (src/main.tsx). English pages never fetch it.
+ */
+export async function loadJapanese(): Promise<void> {
+  if (i18n.hasResourceBundle("ja", "common")) return;
+  const { jaResources } = await import("./jaResources");
+  i18n.addResourceBundle("ja", "common", jaResources.common, true, true);
+  i18n.addResourceBundle(
+    "ja",
+    "destination",
+    jaResources.destination,
+    true,
+    true,
+  );
+}
 
 export default i18n;

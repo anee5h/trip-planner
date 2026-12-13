@@ -4,6 +4,7 @@ import "./index.css";
 import App from "./App.tsx";
 import { installGlobalErrorHandlers } from "./shared/utils/errorReporter";
 import { installChunkLoadRecovery } from "./shared/utils/chunkLoadRecovery";
+import { loadJapanese, resolveInitialLanguage } from "./i18n";
 import { initializeGoogleAnalytics } from "./shared/services/analytics/GoogleAnalyticsLoader";
 
 // KAI-46: capture unhandled errors and unhandled rejections before the app
@@ -22,8 +23,18 @@ if (import.meta.env.PROD && "serviceWorker" in navigator) {
   });
 }
 
-createRoot(document.getElementById("root")!).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
-);
+const root = createRoot(document.getElementById("root")!);
+const render = () =>
+  root.render(
+    <StrictMode>
+      <App />
+    </StrictMode>,
+  );
+
+// /ja pages need their strings before first paint. If that chunk fails to load,
+// render anyway: missing keys fall back to English instead of a blank page.
+if (resolveInitialLanguage() === "ja") {
+  void loadJapanese().then(render, render);
+} else {
+  render();
+}

@@ -267,9 +267,8 @@ describe("DayPlanGeneratorService - Disclosures & Hub Routing", () => {
       );
     });
 
-    expect(host.textContent).toContain(
-      "destination.dayPlan.visitDurationUnavailable",
-    );
+    // The test setup initialises i18n, so the real English copy renders.
+    expect(host.textContent).toContain("Visit duration unavailable");
   });
 
   it("shows primary preferences first and keeps advanced options disclosed", () => {
