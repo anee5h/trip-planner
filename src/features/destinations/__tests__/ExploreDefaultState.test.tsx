@@ -253,6 +253,16 @@ describe("Fresh Explore — no origin, no URL params", () => {
     ).not.toBeNull();
   });
 
+  it("pads the page end on phones so the last result clears the floating Map pill", async () => {
+    const container = await renderDestinations("/destinations");
+    expect(
+      container.querySelector('[data-testid="explore-map-pill"]'),
+    ).not.toBeNull();
+    const page = container.querySelector("div.container");
+    expect(page?.className).toContain("pb-24");
+    expect(page?.className).toContain("lg:pb-8");
+  });
+
   it("shows the full eligible catalogue without a transport filter", async () => {
     const container = await renderDestinations("/destinations");
     const count = getResultCount(container);
