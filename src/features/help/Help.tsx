@@ -83,11 +83,12 @@ export default function Help() {
       <PageHeader
         title={t("help.title")}
         subtitle={t("help.subtitle")}
+        stackActionsOnMobile
         description={t("help.description")}
         actions={
           <button
             onClick={() => setFeedbackOpen(true)}
-            className="px-4 py-2.5 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white font-bold text-sm shadow-md transition-all active:scale-95 flex items-center gap-2"
+            className="min-h-11 px-4 py-2.5 rounded-control bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-sm transition-colors flex items-center gap-2"
           >
             <FeedbackIcon className="w-4 h-4" />
             <span>{t("help.sendFeedback")}</span>
@@ -103,12 +104,12 @@ export default function Help() {
           placeholder={t("help.searchPlaceholder")}
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
-          className="w-full pl-11 pr-4 py-3 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl text-base sm:text-sm placeholder:text-slate-500 focus:outline-hidden focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-700 transition-all shadow-xs"
+          className="w-full pl-11 pr-24 py-3 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-control text-base sm:text-sm placeholder:text-slate-500 focus:outline-hidden focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-700 transition-all shadow-xs"
         />
         {searchQuery && (
           <button
             onClick={() => setSearchQuery("")}
-            className="absolute right-3.5 top-3.5 text-xs text-slate-500 hover:text-slate-600 dark:hover:text-slate-200 font-medium px-2 py-0.5 rounded-md hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+            className="absolute right-1 top-1/2 -translate-y-1/2 min-h-11 text-xs text-slate-500 hover:text-slate-600 dark:hover:text-slate-200 font-medium px-2 py-0.5 rounded-md hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
           >
             {t("help.clearSearch")}
           </button>
@@ -138,7 +139,7 @@ export default function Help() {
                 type="button"
                 aria-current={isActive ? "page" : undefined}
                 onClick={() => setActiveSection(id)}
-                className={`flex min-h-11 w-full items-center gap-2.5 rounded-xl border px-3 text-left text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-emerald-700 ${
+                className={`flex min-h-11 w-full items-center gap-2.5 rounded-control border px-3 text-left text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-emerald-700 ${
                   isActive
                     ? "border-emerald-700 bg-emerald-50 text-emerald-900 dark:border-emerald-500 dark:bg-emerald-950 dark:text-emerald-100"
                     : "border-transparent text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800"
@@ -161,7 +162,7 @@ export default function Help() {
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                <div className="p-5 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs space-y-2.5">
+                <div className="p-5 rounded-card bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs space-y-2.5">
                   <div className="w-8 h-8 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 flex items-center justify-center font-black text-sm">
                     1
                   </div>
@@ -171,7 +172,7 @@ export default function Help() {
                   </BodyText>
                 </div>
 
-                <div className="p-5 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs space-y-2.5">
+                <div className="p-5 rounded-card bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs space-y-2.5">
                   <div className="w-8 h-8 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 flex items-center justify-center font-black text-sm">
                     2
                   </div>
@@ -181,7 +182,7 @@ export default function Help() {
                   </BodyText>
                 </div>
 
-                <div className="p-5 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs space-y-2.5">
+                <div className="p-5 rounded-card bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs space-y-2.5">
                   <div className="w-8 h-8 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 flex items-center justify-center font-black text-sm">
                     3
                   </div>
@@ -239,7 +240,7 @@ export default function Help() {
                 <Caption>{t("help.shortcuts.subtitle")}</Caption>
               </div>
 
-              <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 shadow-xs divide-y divide-slate-100 dark:divide-slate-800">
+              <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-card p-5 shadow-xs divide-y divide-slate-100 dark:divide-slate-800">
                 {filteredShortcuts.map((s, idx) => (
                   <div
                     key={idx}
@@ -265,7 +266,7 @@ export default function Help() {
               </div>
 
               <div className="space-y-4">
-                <div className="p-5 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs space-y-3">
+                <div className="p-5 rounded-card bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs space-y-3">
                   <div className="flex items-center justify-between">
                     <span className="font-bold text-sm text-slate-900 dark:text-slate-100">
                       {t("help.changelog.version152Title")}

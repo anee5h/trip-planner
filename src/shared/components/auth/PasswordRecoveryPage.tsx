@@ -128,7 +128,7 @@ export function PasswordRecoveryPage() {
   if (invalidRecovery || !isPasswordRecovery || !user) {
     return (
       <section className="mx-auto w-full max-w-lg px-4 py-12 sm:py-20">
-        <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-950 sm:p-8">
+        <div className="rounded-card border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-950 sm:p-8">
           <KeyRound
             className="mb-4 h-8 w-8 text-emerald-700"
             aria-hidden="true"
@@ -147,7 +147,7 @@ export function PasswordRecoveryPage() {
               value={email}
               onChange={(event) => setEmail(event.target.value)}
               autoComplete="email"
-              className="mt-2 min-h-11 w-full rounded-xl border border-slate-300 bg-white px-3 text-base text-slate-900 outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-500/25 dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+              className="mt-2 min-h-11 w-full rounded-control border border-slate-300 bg-white px-3 text-base text-slate-900 outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-500/25 dark:border-slate-700 dark:bg-slate-900 dark:text-white"
             />
           </label>
           {resendMessage && (
@@ -162,7 +162,7 @@ export function PasswordRecoveryPage() {
             type="button"
             onClick={() => void handleResend()}
             disabled={resending}
-            className="mt-5 min-h-11 w-full rounded-xl bg-emerald-700 px-4 text-sm font-bold text-white hover:bg-emerald-800 disabled:opacity-50"
+            className="mt-5 min-h-11 w-full rounded-control bg-emerald-700 px-4 text-sm font-bold text-white hover:bg-emerald-800 disabled:opacity-50"
           >
             {resending
               ? t("actions.pleaseWait")
@@ -176,7 +176,7 @@ export function PasswordRecoveryPage() {
   if (completed) {
     return (
       <section className="mx-auto w-full max-w-lg px-4 py-12 sm:py-20">
-        <div className="rounded-3xl border border-slate-200 bg-white p-6 text-center shadow-sm dark:border-slate-800 dark:bg-slate-950 sm:p-8">
+        <div className="rounded-card border border-slate-200 bg-white p-6 text-center shadow-sm dark:border-slate-800 dark:bg-slate-950 sm:p-8">
           <CheckCircle2
             className="mx-auto h-10 w-10 text-emerald-700"
             aria-hidden="true"
@@ -190,7 +190,7 @@ export function PasswordRecoveryPage() {
           <button
             type="button"
             onClick={continueToMeguruto}
-            className="mt-6 min-h-11 w-full rounded-xl bg-emerald-700 px-4 text-sm font-bold text-white hover:bg-emerald-800"
+            className="mt-6 min-h-11 w-full rounded-control bg-emerald-700 px-4 text-sm font-bold text-white hover:bg-emerald-800"
           >
             {t("auth.continueToMeguruto")}
           </button>
@@ -201,7 +201,7 @@ export function PasswordRecoveryPage() {
 
   return (
     <section className="mx-auto w-full max-w-lg px-4 py-12 sm:py-20">
-      <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-950 sm:p-8">
+      <div className="rounded-card border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-950 sm:p-8">
         <KeyRound
           className="mb-4 h-8 w-8 text-emerald-700"
           aria-hidden="true"
@@ -215,7 +215,7 @@ export function PasswordRecoveryPage() {
         <form className="mt-6 space-y-4" onSubmit={handleSubmit}>
           {error && (
             <p
-              className="rounded-xl bg-red-50 px-3 py-2 text-sm text-red-700 dark:bg-red-950/30 dark:text-red-300"
+              className="rounded-control bg-red-50 px-3 py-2 text-sm text-red-700 dark:bg-red-950/30 dark:text-red-300"
               role="alert"
             >
               {t(errorKey(error))}
@@ -230,7 +230,7 @@ export function PasswordRecoveryPage() {
               onChange={(event) => setNewPassword(event.target.value)}
               autoComplete="new-password"
               required
-              className="mt-2 min-h-11 w-full rounded-xl border border-slate-300 bg-white px-3 text-base text-slate-900 outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-500/25 dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+              className="mt-2 min-h-11 w-full rounded-control border border-slate-300 bg-white px-3 text-base text-slate-900 outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-500/25 dark:border-slate-700 dark:bg-slate-900 dark:text-white"
             />
           </label>
           <label className="block text-sm font-semibold text-slate-700 dark:text-slate-200">
@@ -242,13 +242,13 @@ export function PasswordRecoveryPage() {
               onChange={(event) => setConfirmPassword(event.target.value)}
               autoComplete="new-password"
               required
-              className="mt-2 min-h-11 w-full rounded-xl border border-slate-300 bg-white px-3 text-base text-slate-900 outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-500/25 dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+              className="mt-2 min-h-11 w-full rounded-control border border-slate-300 bg-white px-3 text-base text-slate-900 outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-500/25 dark:border-slate-700 dark:bg-slate-900 dark:text-white"
             />
           </label>
           <button
             type="submit"
             disabled={submitting}
-            className="min-h-11 w-full rounded-xl bg-emerald-700 px-4 text-sm font-bold text-white hover:bg-emerald-800 disabled:opacity-50"
+            className="min-h-11 w-full rounded-control bg-emerald-700 px-4 text-sm font-bold text-white hover:bg-emerald-800 disabled:opacity-50"
           >
             {submitting ? t("actions.pleaseWait") : t("auth.updatePassword")}
           </button>

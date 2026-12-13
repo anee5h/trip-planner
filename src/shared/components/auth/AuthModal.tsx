@@ -14,7 +14,7 @@ import type {
 import { lineLoginEnabled } from "@/shared/services/auth/lineLogin";
 
 const socialButtonClass =
-  "flex min-h-12 w-full items-center gap-3 rounded-xl border border-slate-200 bg-white px-4 py-2 text-left text-sm font-medium text-gray-800 transition-colors hover:bg-slate-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700 disabled:opacity-50 dark:border-transparent dark:hover:bg-gray-100";
+  "flex min-h-12 w-full items-center gap-3 rounded-control border border-slate-200 bg-white px-4 py-2 text-left text-sm font-medium text-gray-800 transition-colors hover:bg-slate-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700 disabled:opacity-50 dark:border-transparent dark:hover:bg-gray-100";
 
 interface AuthModalProps {
   isOpen: boolean;
@@ -365,13 +365,13 @@ export function AuthModal({
     >
       <div
         data-testid="auth-modal-card"
-        className="relative w-full max-w-md max-h-[90vh] sm:max-h-[85vh] rounded-2xl p-6 sm:p-8 flex flex-col overflow-hidden bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl"
+        className="relative w-full max-w-md max-h-[90vh] sm:max-h-[85vh] rounded-dialog p-6 sm:p-8 flex flex-col overflow-hidden bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl"
       >
         {/* Close */}
         <button
           onClick={handleCancel}
           aria-label={t("actions.close")}
-          className="absolute top-4 right-4 z-10 flex size-9 items-center justify-center rounded-full text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-white/10 dark:hover:text-white"
+          className="absolute top-4 right-4 z-10 flex size-11 items-center justify-center rounded-full text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-white/10 dark:hover:text-white"
         >
           <svg
             width="18"
@@ -454,7 +454,7 @@ export function AuthModal({
           {lineAccountDisclosure && (
             <div
               role="alert"
-              className="mb-6 rounded-xl border border-amber-300 bg-amber-50 p-4 text-sm text-slate-800 dark:border-amber-700 dark:bg-amber-950/40 dark:text-slate-100"
+              className="mb-6 rounded-control border border-amber-300 bg-amber-50 p-4 text-sm text-slate-800 dark:border-amber-700 dark:bg-amber-950/40 dark:text-slate-100"
             >
               <p>{t("auth.lineAccountCreationNotice")}</p>
               <p className="mt-2 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
@@ -484,7 +484,7 @@ export function AuthModal({
                   type="button"
                   disabled={loading}
                   onClick={() => setLineAccountDisclosure(false)}
-                  className="rounded-lg px-3 py-2 font-medium text-slate-700 hover:bg-white/70 dark:text-slate-200 dark:hover:bg-white/10"
+                  className="min-h-11 rounded-control px-3 py-2 font-medium text-slate-700 hover:bg-white/70 dark:text-slate-200 dark:hover:bg-white/10"
                 >
                   {t("auth.lineAccountCreationCancel")}
                 </button>
@@ -527,7 +527,7 @@ export function AuthModal({
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               required
-              className="w-full rounded-xl border px-4 py-3 text-base sm:text-sm outline-none border-slate-300 bg-white text-slate-900 placeholder:text-slate-500 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-500/25 dark:border-slate-700 dark:bg-slate-950/60 dark:text-white dark:placeholder:text-slate-500"
+              className="w-full rounded-control border px-4 py-3 text-base sm:text-sm outline-none border-slate-300 bg-white text-slate-900 placeholder:text-slate-500 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-500/25 dark:border-slate-700 dark:bg-slate-950/60 dark:text-white dark:placeholder:text-slate-500"
             />
             {usePassword && (
               <div className="relative">
@@ -541,12 +541,12 @@ export function AuthModal({
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   required
-                  className="w-full rounded-xl border px-4 py-3 pr-14 text-base sm:text-sm outline-none border-slate-300 bg-white text-slate-900 placeholder:text-slate-500 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-500/25 dark:border-slate-700 dark:bg-slate-950/60 dark:text-white dark:placeholder:text-slate-500"
+                  className="w-full rounded-control border px-4 py-3 pr-20 text-base sm:text-sm outline-none border-slate-300 bg-white text-slate-900 placeholder:text-slate-500 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-500/25 dark:border-slate-700 dark:bg-slate-950/60 dark:text-white dark:placeholder:text-slate-500"
                 />
                 <button
                   type="button"
                   onClick={() => setShowPassword((visible) => !visible)}
-                  className="absolute right-2 top-1/2 flex h-9 min-w-9 -translate-y-1/2 items-center justify-center rounded-lg px-2 text-xs font-medium text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-white/10 dark:hover:text-white"
+                  className="absolute right-2 top-1/2 flex h-11 min-w-11 -translate-y-1/2 items-center justify-center rounded-lg px-2 text-xs font-medium text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-white/10 dark:hover:text-white"
                 >
                   {showPassword ? t("actions.hide") : t("actions.show")}
                 </button>
@@ -563,7 +563,7 @@ export function AuthModal({
               </button>
             )}
             {mode === "signup" && (
-              <label className="flex items-start gap-2.5 rounded-xl border border-slate-200 bg-slate-50/70 px-3 py-2.5 text-left text-xs text-slate-700 dark:border-slate-800 dark:bg-slate-800/40 dark:text-slate-200">
+              <label className="flex items-start gap-2.5 rounded-control border border-slate-200 bg-slate-50/70 px-3 py-2.5 text-left text-xs text-slate-700 dark:border-slate-800 dark:bg-slate-800/40 dark:text-slate-200">
                 <input
                   type="checkbox"
                   data-testid="auth-email-picks-opt-in"
@@ -583,8 +583,9 @@ export function AuthModal({
             )}
             <button
               type="submit"
+              aria-busy={loading}
               disabled={loading}
-              className="w-full py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-sm transition-colors duration-200 disabled:opacity-50"
+              className="w-full min-h-11 py-3 rounded-control bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-sm transition-colors duration-200 disabled:opacity-50"
             >
               {loading
                 ? t("actions.pleaseWait")
