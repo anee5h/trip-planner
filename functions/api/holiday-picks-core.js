@@ -148,7 +148,7 @@ export function resolveOriginRegion(homeStation) {
   if (postalMatch) {
     const prefix = Number.parseInt(postalMatch[1], 10);
     if (prefix >= 0 && prefix <= 99) return "hokkaido";
-    if (prefix >= 400 && prefix <= 509) return "chubu";
+    if (prefix >= 380 && prefix <= 509) return "chubu";
     if (prefix >= 510 && prefix <= 679) return "kansai";
     if (prefix >= 680 && prefix <= 759) return "chugoku";
     if (prefix >= 800 && prefix <= 899) return "kyushu";

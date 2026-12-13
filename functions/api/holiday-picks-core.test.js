@@ -71,6 +71,9 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
     expect(resolveOriginRegion("Sagamioono Station, Kanagawa")).toBe("kanto");
     expect(resolveOriginRegion("Minamifukuoka Station")).toBe("kyushu");
     expect(resolveOriginRegion("Shin-Osaka Station")).toBe("kansai");
+    expect(resolveOriginRegion("390-0811")).toBe("chubu");
+    expect(resolveOriginRegion("3800011")).toBe("chubu");
+    expect(resolveOriginRegion("379-0001")).toBe("kanto");
     expect(resolveOriginRegion("500-8856")).toBe("chubu");
   });
 
@@ -253,6 +256,43 @@ describe("KAI-446: holiday picks email eligibility, templates, and security", ()
     ).toBe(400);
     expect(mockFetch).not.toHaveBeenCalled();
   });
+
+  it.each([503, 200])(
+    "aborts before sending on a failed or malformed station response (%i)",
+    async (status) => {
+      const user = {
+        id: "u-station",
+        email: "alice@example.com",
+        email_confirmed_at: "2026-12-01T00:00:00Z",
+        user_metadata: { emailNotifications: true },
+      };
+      const mockFetch = vi
+        .fn()
+        .mockResolvedValueOnce(Response.json({ users: [user] }))
+        .mockResolvedValueOnce(Response.json({}, { status }));
+      const request = new Request(
+        "https://meguruto.app/api/holiday-picks/send",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Authorization: `Bearer ${VALID_ENV.HOLIDAY_PICKS_ADMIN_TOKEN}`,
+          },
+          body: JSON.stringify({ campaign: "hatsumode" }),
+        },
+      );
+      const res = await handleHolidayPicksSend(
+        { request, env: VALID_ENV },
+        mockFetch,
+      );
+      expect(res.status).toBe(502);
+      expect(mockFetch).toHaveBeenCalledTimes(2);
+      expect(mockFetch.mock.calls[1][0]).toContain("/rest/v1/user_data?");
+      expect(mockFetch.mock.calls[1][1].headers).toEqual({
+        apikey: VALID_ENV.SUPABASE_SECRET_KEY,
+      });
+    },
+  );
 
   it("passes Resend Idempotency-Key and surfaces recordFailedUserIds when marker PUT fails", async () => {
     const user = {

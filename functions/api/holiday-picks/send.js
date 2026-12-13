@@ -115,27 +115,25 @@ async function fetchSavedHomeStations(env, fetchImpl, userIds) {
   if (!userIds.length) return map;
   const baseUrl = env.SUPABASE_URL.replace(/\/+$/, "");
   const idsList = userIds.map((id) => encodeURIComponent(id)).join(",");
-  try {
-    const res = await fetchImpl(
-      `${baseUrl}/rest/v1/user_data?id=in.(${idsList})&select=id,home_station`,
-      { method: "GET", headers: adminHeaders(env) },
-    );
-    if (!res.ok) return map;
-    const rows = await res.json();
-    if (Array.isArray(rows)) {
-      for (const row of rows) {
-        if (
-          row &&
-          typeof row.id === "string" &&
-          typeof row.home_station === "string" &&
-          row.home_station.trim()
-        ) {
-          map.set(row.id, row.home_station.trim());
-        }
-      }
-    }
-  } catch {
-    // Fall back to user_metadata.base_location if user_data lookup fails.
+  const key = getAdminKey(env);
+  const headers = key.startsWith("sb_secret_")
+    ? { apikey: key }
+    : adminHeaders(env);
+  const res = await fetchImpl(
+    `${baseUrl}/rest/v1/user_data?id=in.(${idsList})&select=id,home_station`,
+    { method: "GET", headers },
+  );
+  if (!res.ok) throw new Error("station_lookup_failed");
+  const rows = await res.json();
+  if (!Array.isArray(rows)) throw new Error("invalid_station_response");
+  for (const row of rows) {
+    if (
+      typeof row?.id !== "string" ||
+      !(row.home_station === null || typeof row.home_station === "string")
+    )
+      throw new Error("invalid_station_row");
+    const station = row.home_station?.trim();
+    if (station) map.set(row.id, station);
   }
   return map;
 }
@@ -398,11 +396,16 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
     );
   }
 
-  const savedStations = await fetchSavedHomeStations(
-    env,
-    fetchImpl,
-    batch.map((u) => u.id),
-  );
+  let savedStations;
+  try {
+    savedStations = await fetchSavedHomeStations(
+      env,
+      fetchImpl,
+      batch.map((u) => u.id),
+    );
+  } catch {
+    return apiJson({ ok: false, error: "station_lookup_failed" }, 502);
+  }
 
   let sent = 0;
   let failed = 0;
