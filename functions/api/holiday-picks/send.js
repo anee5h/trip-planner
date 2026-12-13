@@ -134,28 +134,6 @@ async function recordCampaignSent(env, fetchImpl, user, campaign) {
   }
 }
 
-async function clearCampaignSent(env, fetchImpl, user, campaign) {
-  const baseUrl = env.SUPABASE_URL.replace(/\/+$/, "");
-  const existingSent =
-    user?.user_metadata?.holiday_picks_sent &&
-    typeof user.user_metadata.holiday_picks_sent === "object"
-      ? { ...user.user_metadata.holiday_picks_sent }
-      : {};
-  delete existingSent[campaign];
-  await fetchImpl(
-    `${baseUrl}/auth/v1/admin/users/${encodeURIComponent(user.id)}`,
-    {
-      method: "PUT",
-      headers: adminHeaders(env),
-      body: JSON.stringify({
-        user_metadata: {
-          holiday_picks_sent: existingSent,
-        },
-      }),
-    },
-  );
-}
-
 function alreadySentCampaign(user, campaign) {
   const sentMap = user?.user_metadata?.holiday_picks_sent;
   return Boolean(sentMap && typeof sentMap === "object" && sentMap[campaign]);
@@ -169,13 +147,18 @@ async function sendViaResend({
   html,
   text,
   unsubscribeUrl,
+  idempotencyKey,
 }) {
+  const headers = {
+    Authorization: `Bearer ${env.RESEND_API_KEY}`,
+    "Content-Type": "application/json",
+  };
+  if (idempotencyKey) {
+    headers["Idempotency-Key"] = idempotencyKey;
+  }
   const res = await fetchImpl("https://api.resend.com/emails", {
     method: "POST",
-    headers: {
-      Authorization: `Bearer ${env.RESEND_API_KEY}`,
-      "Content-Type": "application/json",
-    },
+    headers,
     body: JSON.stringify({
       from: env.RESEND_FROM || "Meguruto <hello@meguruto.app>",
       to: [to],
@@ -365,6 +348,7 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
   let sent = 0;
   let failed = 0;
   let recordFailed = 0;
+  const recordFailedUserIds = [];
   let skippedLive = 0;
   for (const candidate of batch) {
     // Re-check live account state right before sending so mid-campaign
@@ -401,19 +385,9 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
       unsubscribeUrl,
       siteUrl,
     });
-    // Claim the idempotency marker BEFORE sending so a Supabase write failure
-    // never causes duplicate deliveries on a retry.
-    try {
-      await recordCampaignSent(env, fetchImpl, freshUser, campaign);
-    } catch (err) {
-      recordFailed += 1;
-      console.error(
-        "holiday-picks: failed to record sent marker",
-        err?.message || "unknown",
-      );
-      continue;
-    }
-
+    // Send immediately after the live opt-in check using Resend's native
+    // Idempotency-Key so retries never duplicate-deliver, then persist the
+    // campaign marker on user_metadata.
     try {
       const ok = await sendViaResend({
         env,
@@ -423,22 +397,33 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
         html: rendered.html,
         text: rendered.text,
         unsubscribeUrl,
+        idempotencyKey: `holiday-picks:${campaign}:${freshUser.id}`,
       });
       if (ok) {
         sent += 1;
+        try {
+          await recordCampaignSent(env, fetchImpl, freshUser, campaign);
+        } catch (err) {
+          recordFailed += 1;
+          recordFailedUserIds.push(freshUser.id);
+          console.error(
+            "holiday-picks: failed to record sent marker",
+            err?.message || "unknown",
+          );
+        }
       } else {
         failed += 1;
-        await clearCampaignSent(env, fetchImpl, freshUser, campaign).catch(
-          () => {},
-        );
       }
     } catch {
       failed += 1;
-      await clearCampaignSent(env, fetchImpl, freshUser, campaign).catch(
-        () => {},
-      );
     }
   }
+
+  const remainingOnPage = Math.max(
+    0,
+    eligibleOnPage.length - (sent - recordFailed) - skippedLive,
+  );
+  const nextPage = remainingOnPage > 0 ? page : hasMorePages ? page + 1 : null;
 
   return apiJson(
     {
@@ -446,12 +431,15 @@ export async function handleHolidayPicksSend(context, fetchImpl = fetch) {
       mode: "send",
       campaign,
       page,
+      nextPage,
+      remainingOnPage,
       eligible: eligibleOnPage.length,
       alreadySent: alreadySentCount,
       skipped: skipped + skippedLive,
       sent,
       failed,
       recordFailed,
+      recordFailedUserIds,
       truncated,
     },
     200,
