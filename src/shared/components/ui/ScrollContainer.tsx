@@ -1,3 +1,4 @@
+import { preferredScrollBehavior } from "@/shared/utils/scrollBehavior";
 import type React from "react";
 import { useRef, useState, useEffect, useCallback } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
@@ -74,7 +75,7 @@ export function ScrollContainer({
     if (!el) return;
     el.scrollBy?.({
       left: direction * Math.max(el.clientWidth * 0.8, 1),
-      behavior: "smooth",
+      behavior: preferredScrollBehavior(),
     });
   };
 

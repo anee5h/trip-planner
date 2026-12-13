@@ -1,3 +1,4 @@
+import { preferredScrollBehavior } from "@/shared/utils/scrollBehavior";
 import { getCollectionById } from "@/shared/data/collections";
 import { hasKnownFerryConnection } from "@/shared/services/transport/FerryTransportEstimator";
 import { lazy, Suspense, useState, useMemo, useEffect, useRef } from "react";
@@ -1531,9 +1532,10 @@ export default function Destinations() {
     const index = filteredAndSortedDestinations.findIndex((d) => d.id === id);
     if (index >= 0) setCurrentPage(Math.floor(index / ITEMS_PER_PAGE) + 1);
     requestAnimationFrame(() =>
-      document
-        .getElementById(`explore-card-${id}`)
-        ?.scrollIntoView?.({ block: "center", behavior: "smooth" }),
+      document.getElementById(`explore-card-${id}`)?.scrollIntoView?.({
+        block: "center",
+        behavior: preferredScrollBehavior(),
+      }),
     );
   };
 

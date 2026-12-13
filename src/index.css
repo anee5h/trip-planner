@@ -510,6 +510,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .animate-in,
   .animate-page-enter,
   .animate-badge-unlock,
   .animate-drawer-slide,
