@@ -5,11 +5,11 @@ import {
   budgetParamsPresent,
   hasRestrictedTransportSelection,
   parseDestinationSearchParams,
-  resolvePublicTransportModes,
   serializeDestinationSearchParams,
   serializePlannerSearchParams,
 } from "../destinationSearchParams";
 import { BUDGET_TIER_LIMITS } from "@/shared/types/planner";
+import { resolvePublicTransportModes } from "@/features/home/services/TransportResolver";
 import type { TripDuration } from "@/shared/types/tripDuration";
 import { DEFAULT_PLANNER_BUDGET_TIER } from "@/features/home/hooks/useTripPlannerState";
 import { calculateTripEstimate } from "@/shared/services/budget/tripEstimateEngine";
