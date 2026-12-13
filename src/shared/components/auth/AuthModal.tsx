@@ -68,6 +68,7 @@ export function AuthModal({
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
   const [usePassword, setUsePassword] = useState(false);
+  const [emailPicksOptIn, setEmailPicksOptIn] = useState(false);
   const [lineAccountDisclosure, setLineAccountDisclosure] = useState(false);
   const [error, setError] = useState(
     callbackFailed ? t("auth.errors.callbackFailed") : "",
@@ -206,7 +207,13 @@ export function AuthModal({
     );
     try {
       if (!usePassword) {
-        const { error } = await sendMagicLink(email, mode === "signup");
+        const { error } =
+          mode === "signup" && emailPicksOptIn
+            ? await sendMagicLink(email, true, {
+                emailNotifications: true,
+                default_locale: locale,
+              })
+            : await sendMagicLink(email, mode === "signup");
         // A sign-in request must give the same response for an unknown email.
         if (error && !(mode === "signin" && error.code === "otp_disabled")) {
           throw error;
@@ -218,7 +225,12 @@ export function AuthModal({
         if (error) throw error;
         onClose();
       } else {
-        const result = await signUpWithEmail(email, password);
+        const result = emailPicksOptIn
+          ? await signUpWithEmail(email, password, {
+              emailNotifications: true,
+              default_locale: locale,
+            })
+          : await signUpWithEmail(email, password);
         if (!result) throw new Error("Signup did not complete");
         const { error } = result;
         if (error) throw error;
@@ -549,6 +561,25 @@ export function AuthModal({
               >
                 {t("auth.forgotPassword")}
               </button>
+            )}
+            {mode === "signup" && (
+              <label className="flex items-start gap-2.5 rounded-xl border border-slate-200 bg-slate-50/70 px-3 py-2.5 text-left text-xs text-slate-700 dark:border-slate-800 dark:bg-slate-800/40 dark:text-slate-200">
+                <input
+                  type="checkbox"
+                  data-testid="auth-email-picks-opt-in"
+                  checked={emailPicksOptIn}
+                  onChange={(e) => setEmailPicksOptIn(e.target.checked)}
+                  className="mt-0.5 size-4 shrink-0 rounded border-slate-300 text-emerald-700 focus:ring-emerald-600"
+                />
+                <span>
+                  <span className="block font-medium text-slate-900 dark:text-white">
+                    {t("auth.emailPicksOptIn")}
+                  </span>
+                  <span className="mt-0.5 block text-[11px] text-slate-500 dark:text-slate-300">
+                    {t("auth.emailPicksOptInHelp")}
+                  </span>
+                </span>
+              </label>
             )}
             <button
               type="submit"

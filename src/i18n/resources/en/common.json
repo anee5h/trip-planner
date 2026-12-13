@@ -244,6 +244,8 @@
     "legalPrefix": "By creating an account, you agree to the",
     "legalAnd": "and",
     "legalSuffix": ".",
+    "emailPicksOptIn": "Send me optional holiday and seasonal trip picks by email",
+    "emailPicksOptInHelp": "Opt-in only. Unsubscribe anytime in Settings or from the link in any email.",
     "continueWithLine": "Log in with LINE",
     "linkExistingLine": "Already have a Meguruto account? Sign in with your usual method, then connect LINE in Settings.",
     "lineAccountCreationNotice": "If this LINE account is not already connected to a Meguruto account, continuing will create a new Meguruto account.",
@@ -1253,6 +1255,9 @@
     "usernamePlaceholder": "@username",
     "homeCityHelp": "Your home city for personalised recommendations. This is separate from your transit base station below.",
     "baseLocationHelp": "Your main departure station for transit duration estimates.",
+    "emailPicksTitle": "Holiday & seasonal trip picks",
+    "emailPicksLabel": "Email me curated holiday and seasonal trip ideas from my base location",
+    "emailPicksHelp": "Opt-in only. Every email includes a one-click unsubscribe link.",
     "appearanceHelp": "Theme and language apply immediately on selection.",
     "theme": "Theme",
     "themeSystem": "System",
@@ -1374,6 +1379,14 @@
     "highest": "Highest",
     "driving": " · Driving",
     "removeFromCompareList": "Remove destination from comparison list",
+    "coupleFit": {
+      "great": "Great for couples",
+      "good": "Good for couples",
+      "fair": "Fair for couples",
+      "low": "Poor for couples"
+    },
+    "notRated": "Not rated yet",
+    "coupleExplain": "Couple fit is an editorial rating out of 10: Great is 8+, Good is 6–7, Fair is 4–5, Poor is under 4.",
     "maxLimitAlert": "You can compare up to 3 destinations at a time."
   },
   "help": {
@@ -1462,5 +1475,28 @@
     "sendEmail": "Also Send via Email",
     "done": "Done",
     "retry": "Try Again"
+  },
+  "guides": {
+    "notFoundTitle": "Seasonal guide not found",
+    "notFoundDescription": "Check the URL or browse one of our regional seasonal guides below.",
+    "breadcrumbAria": "Breadcrumb",
+    "home": "Home",
+    "guideCrumb": "{{origin}} · {{season}} guide",
+    "fromOrigin": "From {{station}}",
+    "seasonBadge": "{{season}} picks",
+    "planFromOrigin": "Plan a trip from {{origin}}",
+    "browseAll": "Browse all destinations",
+    "resultsAria": "Recommended destinations",
+    "resultsHeading": "Top {{season}} destinations from {{origin}} ({{count}})",
+    "viewEstimate": "Check travel time & budget",
+    "ctaAria": "Save trips and receive seasonal picks",
+    "ctaEyebrow": "Save plans & get seasonal picks by email",
+    "ctaTitle": "Save your {{origin}} trip ideas with a free account",
+    "ctaDescription": "Create a free account to save your home station and bucket list, and optionally receive curated holiday and seasonal picks by email (unsubscribe anytime).",
+    "ctaManageAccount": "Manage base location & email preferences",
+    "ctaCreateAccount": "Create free account to save",
+    "relatedAria": "Other origin and season guides",
+    "relatedHeading": "More origin & season guides",
+    "relatedLink": "{{origin}} · {{season}} picks"
   }
 }

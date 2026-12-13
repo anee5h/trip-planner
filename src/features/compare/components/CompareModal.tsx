@@ -4,6 +4,7 @@ import { useTripStore } from "@/shared/hooks/useTripStore";
 import { Button } from "@/shared/components/ui/button";
 import { Badge } from "@/shared/components/ui/badge";
 import { WalkingIntensityBadge } from "./WalkingIntensityBadge";
+import { coupleFitFor } from "../coupleFit";
 import { resolveCompareEstimate } from "../compareEstimate";
 import { useOptionalTripContext } from "@/shared/context/TripContext";
 import { formatTravellerEstimateRange } from "@/shared/services/budget/BudgetService";
@@ -75,12 +76,20 @@ export default function CompareModal({
     if (!dialog) return;
     const opener =
       openerTarget ?? (document.activeElement as HTMLElement | null);
-    const getFocusable = () =>
-      Array.from(
+    // Both layouts stay mounted and CSS hides one; keep the hidden one out of
+    // the Tab cycle so the trap wraps on what the traveller can reach.
+    const getFocusable = () => {
+      // Same cutoff as Tailwind's md (48rem), so it follows the text size too.
+      const phone = !(
+        window.matchMedia?.("(min-width: 48rem)").matches ?? true
+      );
+      const hiddenLayout = `[data-compare-layout="${phone ? "desktop" : "phone"}"]`;
+      return Array.from(
         dialog.querySelectorAll<HTMLElement>(
           'button:not([disabled]), input:not([disabled]), textarea:not([disabled]), select:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])',
         ),
-      );
+      ).filter((el) => !el.closest(hiddenLayout));
+    };
     (getFocusable()[0] ?? dialog).focus();
 
     const handleKeyDown = (event: KeyboardEvent) => {
@@ -229,6 +238,84 @@ export default function CompareModal({
   // family, gated by rating-vector confidence.
   const ratingVerified = compareDestinations.map((d) => isRatingVerified(d));
 
+  // Cell contents shared by the phone layout and the desktop cards.
+  const budgetValue = (idx: number) => {
+    const cost = budgets[idx];
+    const costRange = engineBudgetRanges[idx];
+    return (
+      <>
+        <span className="font-bold text-slate-900 dark:text-white text-xs">
+          {costRange === null
+            ? t("compare.unavailable")
+            : formatTravellerEstimateRange(
+                costRange,
+                engineBudgetQualities[idx],
+                locale,
+              )}
+        </span>
+        {costRange !== null &&
+          provenanceTiersFor(
+            engineBudgetQualities[idx],
+            engineBudgetEstimates[idx].completeness === "partial",
+          ).map((tier) => (
+            <ProvenanceBadge
+              key={tier}
+              tier={tier}
+              explain={
+                tier === "estimated"
+                  ? t("ui.provenance.estimatedExplain")
+                  : undefined
+              }
+            />
+          ))}
+        {cost !== null && cost === minBudget && (
+          <Badge className="bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300 text-[10px] font-extrabold px-1.5 py-0">
+            {t("compare.lowest")}
+          </Badge>
+        )}
+      </>
+    );
+  };
+  const travelValue = (idx: number) => {
+    const estimate = compareTransportEstimates[idx];
+    const isFastest =
+      estimate !== null &&
+      getTravelDecisionSemantics(estimate) === "reliable" &&
+      minReliableCompareMinutes !== undefined &&
+      getDecisionOneWayMinutes(estimate) === minReliableCompareMinutes;
+    return (
+      <>
+        <span className="font-semibold text-slate-800 dark:text-slate-200 text-xs">
+          {estimate
+            ? formatTravelEstimateLabel(estimate, locale)
+            : t("compare.unavailable")}
+        </span>
+        {isFastest && (
+          <Badge className="bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300 text-[10px] font-extrabold px-1.5 py-0">
+            {t("compare.fastest")}
+          </Badge>
+        )}
+      </>
+    );
+  };
+  const coupleValue = (idx: number) => {
+    const rating = compareDestinations[idx].ratings.couple;
+    return (
+      <span className="font-semibold text-slate-800 dark:text-slate-200 text-xs">
+        {ratingVerified[idx] ? (
+          <>
+            {t(`compare.coupleFit.${coupleFitFor(rating)}`)}{" "}
+            <span className="font-normal text-slate-500 dark:text-slate-300">
+              ({rating}/10)
+            </span>
+          </>
+        ) : (
+          t("compare.notRated")
+        )}
+      </span>
+    );
+  };
+
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/70 backdrop-blur-md animate-in fade-in duration-200">
       <div
@@ -320,168 +407,210 @@ export default function CompareModal({
               </p>
             </div>
           ) : (
-            <div
-              className={`flex md:grid md:grid-cols-3 gap-3 sm:gap-4 pb-2 ${compareDestinations.length > 1 ? "overflow-x-auto snap-x snap-mandatory" : ""}`}
-            >
-              {compareDestinations.map((dest, idx) => {
-                const localized = getLocalizedPlace(dest, locale);
-                const cost = budgets[idx];
-                const costRange = engineBudgetRanges[idx];
-                const isLowestBudget = cost === minBudget;
-                const transportEstimate = compareTransportEstimates[idx];
-                const isReliableTravel =
-                  transportEstimate !== null &&
-                  getTravelDecisionSemantics(transportEstimate) === "reliable";
-                const isFastest =
-                  isReliableTravel &&
-                  minReliableCompareMinutes !== undefined &&
-                  getDecisionOneWayMinutes(transportEstimate) ===
-                    minReliableCompareMinutes;
-
-                return (
-                  <div
-                    key={dest.id}
-                    className="w-[260px] sm:w-[290px] md:w-auto shrink-0 snap-start bg-slate-50 dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 flex flex-col justify-between gap-4 shadow-sm"
-                  >
-                    {/* Header Card */}
-                    <div className="relative flex flex-col min-w-0">
-                      <button
-                        onClick={() => toggleCompare(dest.id)}
-                        className="absolute top-2 right-2 z-10 p-1.5 bg-black/50 hover:bg-red-600 text-white rounded-full backdrop-blur-md transition-colors"
-                        title={t("compare.removeFromCompare")}
-                        aria-label={`${t("compare.removeFromCompare")} ${localized.name}`}
-                      >
-                        <X className="w-3.5 h-3.5" />
-                      </button>
-
-                      <div className="w-full h-32 sm:h-36 rounded-xl overflow-hidden bg-slate-200 dark:bg-slate-700 relative shrink-0 mb-3">
-                        <img
-                          src={localized.heroImage}
-                          alt={
-                            photoSubject(localized, locale) ?? localized.name
-                          }
-                          className="w-full h-full object-cover"
-                        />
-                      </div>
-
-                      <h3 className="font-extrabold text-base text-slate-900 dark:text-white truncate">
-                        {localized.name}
-                      </h3>
-                      <p className="text-xs text-slate-500 dark:text-slate-300 mb-3 truncate">
-                        {formatPrefecture(dest.prefecture, locale)} •{" "}
-                        {dest.categories?.[0]
-                          ? localizePlaceLabel(dest.categories[0], locale)
-                          : t("compare.attraction")}
-                      </p>
-
-                      <Link
-                        to={`/destinations/${dest.id}`}
-                        onClick={onClose}
-                        className="w-full"
-                      >
-                        <Button
-                          size="sm"
-                          className="w-full bg-emerald-700 hover:bg-emerald-800 text-white rounded-xl text-xs font-bold shadow-sm"
+            <>
+              <div
+                className="md:hidden"
+                data-testid="compare-phone-layout"
+                data-compare-layout="phone"
+              >
+                <div
+                  className={`grid gap-2 ${compareDestinations.length === 1 ? "grid-cols-1" : compareDestinations.length === 2 ? "grid-cols-2" : "grid-cols-3"}`}
+                >
+                  {compareDestinations.map((dest) => {
+                    const localized = getLocalizedPlace(dest, locale);
+                    return (
+                      <div key={dest.id} className="min-w-0 space-y-1.5">
+                        <div className="relative h-20 overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-700">
+                          <img
+                            src={localized.heroImage}
+                            alt={
+                              photoSubject(localized, locale) ?? localized.name
+                            }
+                            className="h-full w-full object-cover"
+                          />
+                          <button
+                            type="button"
+                            onClick={() => toggleCompare(dest.id)}
+                            title={t("compare.removeFromCompare")}
+                            aria-label={`${t("compare.removeFromCompare")} ${localized.name}`}
+                            className="absolute right-1 top-1 inline-flex size-8 items-center justify-center rounded-full bg-black/60 text-white"
+                          >
+                            <X className="size-3.5" />
+                          </button>
+                        </div>
+                        <Link
+                          to={`/destinations/${dest.id}`}
+                          onClick={onClose}
+                          className="line-clamp-2 min-h-8 text-xs font-extrabold leading-tight text-slate-900 underline-offset-2 hover:underline dark:text-white"
                         >
-                          <ExternalLink className="w-3.5 h-3.5 mr-1" />{" "}
-                          {t("ui.view")}
-                        </Button>
-                      </Link>
+                          {localized.name}
+                        </Link>
+                      </div>
+                    );
+                  })}
+                </div>
+                <dl className="mt-3 divide-y divide-slate-200 dark:divide-slate-800">
+                  {(
+                    [
+                      ["budget", budgetValue],
+                      ["travel", travelValue],
+                      ["couple", coupleValue],
+                    ] as const
+                  ).map(([key, value]) => (
+                    <div key={key} className="py-2">
+                      <dt className="mb-1 text-[11px] font-bold uppercase text-slate-500 dark:text-slate-300">
+                        {t(`compare.${key}`)}
+                      </dt>
+                      <dd
+                        className={`grid gap-2 ${compareDestinations.length === 1 ? "grid-cols-1" : compareDestinations.length === 2 ? "grid-cols-2" : "grid-cols-3"}`}
+                      >
+                        {compareDestinations.map((dest, idx) => (
+                          <div
+                            key={dest.id}
+                            className="flex min-w-0 flex-wrap items-center gap-1"
+                          >
+                            <span className="sr-only">
+                              {getLocalizedPlace(dest, locale).name}:
+                            </span>
+                            {value(idx)}
+                          </div>
+                        ))}
+                      </dd>
                     </div>
-
-                    {/* Metrics Stack for this Destination */}
-                    <div className="space-y-2.5 pt-2 border-t border-slate-200/80 dark:border-slate-800/80">
-                      {/* Est. Budget */}
-                      <div className="bg-white dark:bg-slate-900 p-2.5 rounded-xl border border-slate-200/80 dark:border-slate-800 flex items-center justify-between">
-                        <span className="text-[11px] font-bold text-slate-500 dark:text-slate-300 uppercase">
-                          {t("compare.budget")}
-                        </span>
-                        <div className="flex items-center gap-1.5">
-                          <span className="font-bold text-slate-900 dark:text-white text-xs">
-                            {costRange === null
-                              ? t("compare.unavailable")
-                              : formatTravellerEstimateRange(
-                                  costRange,
-                                  engineBudgetQualities[idx],
-                                  locale,
-                                )}
+                  ))}
+                  <div className="py-2">
+                    <dt className="mb-1 text-[11px] font-bold uppercase text-slate-500 dark:text-slate-300">
+                      {t("compare.walk")}
+                    </dt>
+                    <dd
+                      className={`grid gap-2 ${compareDestinations.length === 1 ? "grid-cols-1" : compareDestinations.length === 2 ? "grid-cols-2" : "grid-cols-3"}`}
+                    >
+                      {compareDestinations.map((dest) => (
+                        <div key={dest.id} className="min-w-0">
+                          <span className="sr-only">
+                            {getLocalizedPlace(dest, locale).name}:
                           </span>
-                          {costRange !== null &&
-                            provenanceTiersFor(
-                              engineBudgetQualities[idx],
-                              engineBudgetEstimates[idx].completeness ===
-                                "partial",
-                            ).map((tier) => (
-                              <ProvenanceBadge
-                                key={tier}
-                                tier={tier}
-                                explain={
-                                  tier === "estimated"
-                                    ? t("ui.provenance.estimatedExplain")
-                                    : undefined
-                                }
-                              />
-                            ))}
-                          {cost !== null && isLowestBudget && (
-                            <Badge className="bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300 text-[10px] font-extrabold px-1.5 py-0">
-                              {t("compare.lowest")}
-                            </Badge>
-                          )}
+                          <WalkingIntensityBadge
+                            level={getWalkingIntensity(dest)}
+                            locale={locale}
+                            className="text-[10px] px-2 py-0"
+                          />
                         </div>
-                      </div>
-
-                      {/* Travel Time */}
-                      <div className="bg-white dark:bg-slate-900 p-2.5 rounded-xl border border-slate-200/80 dark:border-slate-800 flex items-center justify-between">
-                        <span className="text-[11px] font-bold text-slate-500 dark:text-slate-300 uppercase">
-                          {t("compare.travel")}
-                        </span>
-                        <div className="flex items-center gap-1.5">
-                          <span className="font-semibold text-slate-800 dark:text-slate-200 text-xs">
-                            {transportEstimate
-                              ? formatTravelEstimateLabel(
-                                  transportEstimate,
-                                  locale,
-                                )
-                              : t("compare.unavailable")}
-                          </span>
-                          {isFastest && (
-                            <Badge className="bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300 text-[10px] font-extrabold px-1.5 py-0">
-                              {t("compare.fastest")}
-                            </Badge>
-                          )}
-                        </div>
-                      </div>
-
-                      {/* Walking */}
-                      <div className="bg-white dark:bg-slate-900 p-2.5 rounded-xl border border-slate-200/80 dark:border-slate-800 flex items-center justify-between">
-                        <span className="text-[11px] font-bold text-slate-500 dark:text-slate-300 uppercase">
-                          {t("compare.walk")}
-                        </span>
-                        <WalkingIntensityBadge
-                          level={getWalkingIntensity(dest)}
-                          locale={locale}
-                          className="text-[10px] px-2 py-0"
-                        />
-                      </div>
-
-                      {/* Couple Rating */}
-                      <div className="bg-white dark:bg-slate-900 p-2.5 rounded-xl border border-slate-200/80 dark:border-slate-800 flex items-center justify-between">
-                        <span className="text-[11px] font-bold text-slate-500 dark:text-slate-300 uppercase">
-                          {t("compare.couple")}
-                        </span>
-                        <div className="flex items-center gap-1.5">
-                          <span className="font-semibold text-slate-800 dark:text-slate-200 text-xs">
-                            {ratingVerified[idx]
-                              ? `${dest.ratings.couple}/10`
-                              : "—"}
-                          </span>
-                        </div>
-                      </div>
-                    </div>
+                      ))}
+                    </dd>
                   </div>
-                );
-              })}
-            </div>
+                </dl>
+              </div>
+              <div
+                data-compare-layout="desktop"
+                className="hidden gap-4 pb-2 md:grid md:grid-cols-3"
+              >
+                {compareDestinations.map((dest, idx) => {
+                  const localized = getLocalizedPlace(dest, locale);
+
+                  return (
+                    <div
+                      key={dest.id}
+                      className="bg-slate-50 dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 flex flex-col justify-between gap-4 shadow-sm"
+                    >
+                      {/* Header Card */}
+                      <div className="relative flex flex-col min-w-0">
+                        <button
+                          onClick={() => toggleCompare(dest.id)}
+                          className="absolute top-2 right-2 z-10 p-1.5 bg-black/50 hover:bg-red-600 text-white rounded-full backdrop-blur-md transition-colors"
+                          title={t("compare.removeFromCompare")}
+                          aria-label={`${t("compare.removeFromCompare")} ${localized.name}`}
+                        >
+                          <X className="w-3.5 h-3.5" />
+                        </button>
+
+                        <div className="w-full h-32 sm:h-36 rounded-xl overflow-hidden bg-slate-200 dark:bg-slate-700 relative shrink-0 mb-3">
+                          <img
+                            src={localized.heroImage}
+                            alt={
+                              photoSubject(localized, locale) ?? localized.name
+                            }
+                            className="w-full h-full object-cover"
+                          />
+                        </div>
+
+                        <h3 className="font-extrabold text-base text-slate-900 dark:text-white truncate">
+                          {localized.name}
+                        </h3>
+                        <p className="text-xs text-slate-500 dark:text-slate-300 mb-3 truncate">
+                          {formatPrefecture(dest.prefecture, locale)} •{" "}
+                          {dest.categories?.[0]
+                            ? localizePlaceLabel(dest.categories[0], locale)
+                            : t("compare.attraction")}
+                        </p>
+
+                        <Link
+                          to={`/destinations/${dest.id}`}
+                          onClick={onClose}
+                          className="w-full"
+                        >
+                          <Button
+                            size="sm"
+                            className="w-full bg-emerald-700 hover:bg-emerald-800 text-white rounded-xl text-xs font-bold shadow-sm"
+                          >
+                            <ExternalLink className="w-3.5 h-3.5 mr-1" />{" "}
+                            {t("ui.view")}
+                          </Button>
+                        </Link>
+                      </div>
+
+                      {/* Metrics Stack for this Destination */}
+                      <div className="space-y-2.5 pt-2 border-t border-slate-200/80 dark:border-slate-800/80">
+                        {/* Est. Budget */}
+                        <div className="bg-white dark:bg-slate-900 p-2.5 rounded-xl border border-slate-200/80 dark:border-slate-800 flex items-center justify-between">
+                          <span className="text-[11px] font-bold text-slate-500 dark:text-slate-300 uppercase">
+                            {t("compare.budget")}
+                          </span>
+                          <div className="flex items-center gap-1.5">
+                            {budgetValue(idx)}
+                          </div>
+                        </div>
+
+                        {/* Travel Time */}
+                        <div className="bg-white dark:bg-slate-900 p-2.5 rounded-xl border border-slate-200/80 dark:border-slate-800 flex items-center justify-between">
+                          <span className="text-[11px] font-bold text-slate-500 dark:text-slate-300 uppercase">
+                            {t("compare.travel")}
+                          </span>
+                          <div className="flex items-center gap-1.5">
+                            {travelValue(idx)}
+                          </div>
+                        </div>
+
+                        {/* Walking */}
+                        <div className="bg-white dark:bg-slate-900 p-2.5 rounded-xl border border-slate-200/80 dark:border-slate-800 flex items-center justify-between">
+                          <span className="text-[11px] font-bold text-slate-500 dark:text-slate-300 uppercase">
+                            {t("compare.walk")}
+                          </span>
+                          <WalkingIntensityBadge
+                            level={getWalkingIntensity(dest)}
+                            locale={locale}
+                            className="text-[10px] px-2 py-0"
+                          />
+                        </div>
+
+                        {/* Couple Rating */}
+                        <div className="bg-white dark:bg-slate-900 p-2.5 rounded-xl border border-slate-200/80 dark:border-slate-800 flex items-center justify-between">
+                          <span className="text-[11px] font-bold text-slate-500 dark:text-slate-300 uppercase">
+                            {t("compare.couple")}
+                          </span>
+                          <div className="flex items-center gap-1.5">
+                            {coupleValue(idx)}
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+              <p className="mt-3 text-xs text-slate-500 dark:text-slate-300">
+                {t("compare.coupleExplain")}
+              </p>
+            </>
           )}
         </div>
       </div>

@@ -5,6 +5,7 @@ import {
   buildPrerenderOutputs,
   renderSitemap,
 } from "../../../src/seo/prerender";
+import { JA_SEO_LANDING_PAGES } from "../../../src/seo/jaLandingPages";
 import type { Destination } from "../../../src/shared/types/destination";
 
 /**
@@ -32,9 +33,15 @@ describe("KAI-97 catalogue publication parity", () => {
     }
     // Exactly: EN+JA destination pages + EN/JA homes (2) + EN/JA empty SPA
     // shells (2) + EN/JA home Markdown (2) + static trust/docs HTML & Markdown
-    // (4 × 4) + sitemap + manifest — no extras.
+    // (4 × 4) + JA seasonal guides (KAI-389) + sitemap + manifest — no extras.
     expect(outputs.size).toBe(
-      ids.length * 2 + 2 + 2 + 2 + STATIC_PAGE_SLUGS.length * 4 + 2,
+      ids.length * 2 +
+        2 +
+        2 +
+        2 +
+        STATIC_PAGE_SLUGS.length * 4 +
+        JA_SEO_LANDING_PAGES.length +
+        2,
     );
   });
 
