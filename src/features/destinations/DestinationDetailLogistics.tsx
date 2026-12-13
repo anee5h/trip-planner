@@ -193,12 +193,9 @@ export function DestinationDetailPlanTrip({
         >
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
             <div>
-              <span className="text-xs font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-300">
-                {locale === "ja" ? "旅行計画ツール" : "Planning Tools"}
-              </span>
               <h2
                 id="plan-this-trip-heading"
-                className="text-2xl font-extrabold text-slate-900 dark:text-white mt-0.5"
+                className="text-2xl font-extrabold text-slate-900 dark:text-white"
               >
                 {isHub
                   ? locale === "ja"
