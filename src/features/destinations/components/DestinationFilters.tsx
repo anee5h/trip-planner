@@ -64,7 +64,13 @@ import type { TripDuration } from "@/shared/types/tripDuration";
 import { isOvernightDuration } from "@/shared/types/tripDuration";
 import { formatTravelDateShort } from "@/shared/utils/recommendationLabels";
 import type { DayForecastData } from "@/shared/services/weather/WeatherTabService";
-import WhereLocationPicker from "./WhereLocationPicker";
+import {
+  formatPrefecture,
+  localizePlaceLabel,
+} from "@/shared/utils/placeLabels";
+import WhereLocationPicker, {
+  REGION_PREFECTURES_MAP,
+} from "./WhereLocationPicker";
 import TravelDatePicker from "@/shared/components/travel/TravelDatePicker";
 interface DestinationFiltersProps {
   searchQuery: string;
@@ -367,16 +373,30 @@ export default function DestinationFilters({
   selectedRegions.forEach((r) =>
     activeChips.push({
       id: `region-${r}`,
-      label: isJa ? `${r}地方` : `${r} Region`,
-      onRemove: () => setSelectedRegions((prev) => prev.filter((x) => x !== r)),
+      label: isJa ? localizePlaceLabel(r, locale) : `${r} Region`,
+      onRemove: () => {
+        const members = REGION_PREFECTURES_MAP[r] ?? [];
+        setSelectedRegions(selectedRegions.filter((region) => region !== r));
+        setSelectedPrefectures(
+          selectedPrefectures.filter((pref) => !members.includes(pref)),
+        );
+      },
     }),
   );
   selectedPrefectures.forEach((p) =>
     activeChips.push({
       id: `pref-${p}`,
-      label: p,
-      onRemove: () =>
-        setSelectedPrefectures((prev) => prev.filter((x) => x !== p)),
+      label: formatPrefecture(p, locale),
+      onRemove: () => {
+        setSelectedPrefectures(
+          selectedPrefectures.filter((pref) => pref !== p),
+        );
+        setSelectedRegions(
+          selectedRegions.filter(
+            (region) => !REGION_PREFECTURES_MAP[region]?.includes(p),
+          ),
+        );
+      },
     }),
   );
   selectedAreas.forEach((areaId) => {
