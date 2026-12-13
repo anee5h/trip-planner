@@ -197,3 +197,13 @@ test.describe("KAI-420 homepage preference cleanup", () => {
     await expect(refine).toHaveCount(0);
   });
 });
+
+test("returns focus to the trip summary after Escape", async ({ page }) => {
+  await page.goto("/");
+  const summary = page.getByTestId("home-filter-summary");
+  await summary.focus();
+  await summary.press("Enter");
+  await expect(page.getByRole("dialog", { name: /Filters ·/ })).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(summary).toBeFocused();
+});

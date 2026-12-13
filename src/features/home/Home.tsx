@@ -468,12 +468,14 @@ function HomeSurface() {
                 {renderWhenControls()}
               </div>
               <button
-                ref={refineButtonRef}
                 type="button"
                 aria-haspopup="dialog"
                 aria-expanded={refineOpen}
                 aria-controls="home-refine-panel"
-                onClick={() => setRefineOpen((open) => !open)}
+                onClick={(event) => {
+                  refineButtonRef.current = event.currentTarget;
+                  setRefineOpen((open) => !open);
+                }}
                 className="flex min-h-11 items-center justify-center gap-2 rounded-xl border border-slate-200 px-4 text-sm font-semibold text-slate-800 focus-visible:outline-2 focus-visible:outline-emerald-700 dark:border-slate-700 dark:text-white"
               >
                 <SlidersHorizontal aria-hidden="true" className="size-4" />
@@ -496,7 +498,10 @@ function HomeSurface() {
               aria-haspopup="dialog"
               aria-expanded={refineOpen}
               aria-controls="home-refine-panel"
-              onClick={() => setRefineOpen(true)}
+              onClick={(event) => {
+                refineButtonRef.current = event.currentTarget;
+                setRefineOpen(true);
+              }}
               className="mt-2 flex min-h-11 flex-wrap items-center gap-2 text-xs text-slate-700 dark:text-slate-200"
             >
               <span className="rounded-lg bg-slate-100 px-2 py-1 dark:bg-slate-800">
