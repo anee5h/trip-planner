@@ -165,8 +165,8 @@ describe("KAI-488: analytics settings directions and guest preference copy", () 
   });
 
   it.each([
-    ["en", "Settings → Account", "Settings > General"],
-    ["ja", "設定の「アカウント」", "設定 > 一般"],
+    ["en", "Settings → Account info", "Settings > General"],
+    ["ja", "設定の「アカウント情報」", "設定 > 一般"],
   ])(
     "Help Base Location instructions match real Settings sections in %s",
     async (lang, expectedSection, staleSection) => {

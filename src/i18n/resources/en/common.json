@@ -1385,7 +1385,7 @@
       "step1Title": "Discover & Bookmark",
       "step1Description": "Explore Japan sights and curated UNESCO collections. Bookmark places to your Bucket List.",
       "step2Title": "Plan Itineraries",
-      "step2Description": "Build daily travel plans in My Trips. Choose your starting point on Home, or sign in to save a default Base Location under Settings → Account.",
+      "step2Description": "Build daily travel plans in My Trips. Choose your starting point on Home, or sign in to save a default Base Location under Settings → Account info.",
       "step3Title": "Track Progression",
       "step3Description": "Log visited spots in Passport. Watch your Japan map light up and earn milestone badges."
     },
@@ -1399,7 +1399,7 @@
         },
         "baseLocation": {
           "question": "How does the Base Location setting work?",
-          "answer": "Signed-in accounts can save a default Base Location (e.g., Tokyo Station, Osaka) under Settings → Account. Guests can set or change their starting point directly on Home and Explore. Meguruto uses it to calculate travel times and daily route plans."
+          "answer": "Signed-in accounts can save a default Base Location (e.g., Tokyo Station, Osaka) under Settings → Account info. Guests can set or change their starting point directly on Home and Explore. Meguruto uses it to calculate travel times and daily route plans."
         },
         "achievements": {
           "question": "What is the difference between Achievements and Badges?",
