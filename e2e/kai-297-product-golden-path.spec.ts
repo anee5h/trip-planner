@@ -185,9 +185,19 @@ async function runConnectedGuestPath(
   await expect(
     pickerDialog.getByRole("button", { name: copy.firstTrip, exact: true }),
   ).toBeVisible();
-  await pickerDialog
-    .getByRole("button", { name: copy.close, exact: true })
-    .click();
+  const close = pickerDialog.getByRole("button", {
+    name: copy.close,
+    exact: true,
+  });
+  await expect(close).toBeFocused();
+  await page.keyboard.press("Shift+Tab");
+  await expect(
+    pickerDialog.getByRole("button", { name: copy.firstTrip, exact: true }),
+  ).toBeFocused();
+  await page.keyboard.press("Tab");
+  await expect(close).toBeFocused();
+  await page.keyboard.press("Escape");
+  await expect(page.getByRole("button", { name: copy.save })).toBeFocused();
 
   const explore = page.locator(`a[href="${copy.explorePath}"]:visible`).first();
   await expect(explore).toBeVisible();

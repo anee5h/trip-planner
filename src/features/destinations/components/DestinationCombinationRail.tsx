@@ -156,7 +156,10 @@ export function DestinationCombinationRail({
                   <Button
                     type="button"
                     variant="outline"
-                    onClick={() => onSave(combo)}
+                    onClick={(event) => {
+                      event.currentTarget.focus({ preventScroll: true });
+                      onSave(combo);
+                    }}
                     className="shrink-0 rounded-xl px-3 text-xs font-bold"
                     aria-label={`${addLabel}: ${localized.name}`}
                   >

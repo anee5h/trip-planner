@@ -396,9 +396,15 @@ export function DayPlanWidget({
       );
     }
 
-    setTimeout(() => {
-      resultRef.current?.focus();
-    }, 100);
+    const trigger = document.activeElement;
+    requestAnimationFrame(() => {
+      if (
+        document.activeElement === trigger ||
+        document.activeElement === document.body
+      ) {
+        resultRef.current?.focus();
+      }
+    });
   };
 
   useEffect(() => {
@@ -1308,7 +1314,10 @@ export function DayPlanWidget({
 
               {onSaveToItinerary && (
                 <Button
-                  onClick={handleSave}
+                  onClick={(event) => {
+                    event.currentTarget.focus({ preventScroll: true });
+                    handleSave();
+                  }}
                   className="w-full bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs px-5 py-2.5 rounded-xl flex items-center justify-center gap-2 shadow-sm min-h-[44px] sm:w-auto"
                 >
                   <Calendar className="w-4 h-4" />

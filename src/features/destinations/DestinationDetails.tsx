@@ -2034,7 +2034,10 @@ export default function DestinationDetails() {
             <div className="flex gap-2 sm:contents">
               {/* Primary CTA: Add to Itinerary (single dominant action) */}
               <button
-                onClick={handleAddToItinerary}
+                onClick={(event) => {
+                  event.currentTarget.focus({ preventScroll: true });
+                  handleAddToItinerary();
+                }}
                 className="inline-flex min-h-11 min-w-0 flex-1 items-center justify-center gap-1.5 rounded-control bg-emerald-700 px-3 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-emerald-800 active:bg-emerald-900 sm:w-auto sm:flex-none"
               >
                 <Plus className="h-4 w-4 shrink-0" />

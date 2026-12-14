@@ -319,6 +319,8 @@ function DestinationCard({
   const handleAddToItinerary = (e: React.MouseEvent) => {
     e.preventDefault();
     e.stopPropagation();
+    if (e.currentTarget instanceof HTMLElement)
+      e.currentTarget.focus({ preventScroll: true });
     setPickerOpen(true);
   };
 
