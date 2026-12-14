@@ -42,6 +42,22 @@ export default function ModalDialog({
     initialFocus?.focus();
 
     const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.defaultPrevented || event.isComposing || event.keyCode === 229)
+        return;
+      const target =
+        event.target === document ? document.activeElement : event.target;
+      if (target === document.body) {
+        if (document.querySelectorAll('[aria-modal="true"]').length !== 1)
+          return;
+        if (event.key === "Tab") {
+          event.preventDefault();
+          const controls = getFocusableElements(dialog);
+          (
+            controls[event.shiftKey ? controls.length - 1 : 0] ?? dialog
+          ).focus();
+          return;
+        }
+      } else if (target instanceof Element && !dialog.contains(target)) return;
       if (event.key === "Escape") {
         event.preventDefault();
         closeRef.current();
@@ -86,6 +102,9 @@ export default function ModalDialog({
     // their blur to any aria-modal dialog).
     <div
       data-trip-dialog-overlay
+      onPointerDown={(event) => {
+        if (event.target === event.currentTarget) event.preventDefault();
+      }}
       className="fixed inset-0 z-50 flex items-end justify-center bg-slate-950/60 p-4 sm:items-center"
     >
       <GlassSurface

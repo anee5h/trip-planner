@@ -1,3 +1,4 @@
+import { toast } from "sonner";
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -10,6 +11,7 @@ import {
 
 const authState = vi.hoisted(() => ({ user: null as unknown }));
 const storeState = vi.hoisted(() => ({
+  favorites: [] as string[],
   active: false,
   toggleFavorite: vi.fn(),
   addVisitedDate: vi.fn(),
@@ -25,6 +27,7 @@ vi.mock("@/shared/hooks/useOptionalAuth", () => ({
 }));
 vi.mock("@/shared/hooks/useTripStore", () => ({
   useTripStore: () => ({
+    favorites: storeState.favorites,
     isFavorite: () => storeState.active,
     toggleFavorite: storeState.toggleFavorite,
     addVisitedDate: storeState.addVisitedDate,
@@ -54,6 +57,7 @@ afterEach(() => {
   root = undefined;
   host = undefined;
   authState.user = null;
+  storeState.favorites = [];
   storeState.active = false;
   storeState.toggleFavorite.mockReset();
   storeState.addVisitedDate.mockReset();
@@ -70,26 +74,35 @@ function render(element: React.ReactElement) {
 }
 
 describe("KAI-259 P0 persistence entry points", () => {
-  it("uses the shared bucket-list prompt for guests and mutates directly for users", () => {
+  it("saves on this device for guests and in the account for users", () => {
     const node = render(
       <BucketListButton destinationId="ueno-zoo" destinationName="Ueno Zoo" />,
     );
     act(() => node.querySelector("button")?.click());
 
-    expect(openAuthModal).toHaveBeenCalledWith("signup", "bucket_list_save");
-    expect(peekPendingPersistenceIntent()).toMatchObject({
-      type: "bucket_list_save",
-      destinationId: "ueno-zoo",
-      sourceSurface: "bucket_list_save",
-    });
-    expect(storeState.toggleFavorite).not.toHaveBeenCalled();
+    expect(openAuthModal).not.toHaveBeenCalled();
+    expect(peekPendingPersistenceIntent()).toBeNull();
+    expect(storeState.toggleFavorite).toHaveBeenCalledWith("ueno-zoo");
+    storeState.toggleFavorite.mockClear();
 
-    clearPendingPersistenceIntent();
     authState.user = { id: "user-1" };
     act(() => root!.render(<BucketListButton destinationId="ueno-zoo" />));
     act(() => node.querySelector("button")?.click());
     expect(storeState.toggleFavorite).toHaveBeenCalledWith("ueno-zoo");
-    expect(openAuthModal).toHaveBeenCalledTimes(1);
+    expect(openAuthModal).not.toHaveBeenCalled();
+  });
+
+  it("offers optional signup on the second guest save", () => {
+    const node = render(<BucketListButton destinationId="ueno-zoo" />);
+    act(() => node.querySelector("button")?.click());
+    expect(vi.mocked(toast.success).mock.lastCall?.[1]?.action).toBeUndefined();
+    storeState.favorites = ["ueno-zoo"];
+    act(() => root!.render(<BucketListButton destinationId="ueno-park" />));
+    act(() => node.querySelector("button")?.click());
+    expect(vi.mocked(toast.success).mock.lastCall?.[1]?.action).toMatchObject({
+      label: "guestSave.sync",
+    });
+    expect(openAuthModal).not.toHaveBeenCalled();
   });
 
   it("preserves a guest Passport date through the shared prompt", () => {

@@ -85,7 +85,10 @@ export function DestinationDetailStickyBar({
         </dl>
         <button
           type="button"
-          onClick={onCta}
+          onClick={(event) => {
+            event.currentTarget.focus({ preventScroll: true });
+            onCta();
+          }}
           className="min-h-11 shrink-0 rounded-xl bg-emerald-700 px-4 text-sm font-semibold text-white hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-emerald-700"
         >
           {ctaLabel}

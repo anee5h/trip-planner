@@ -1,3 +1,6 @@
+import { copyGuestSaves } from "@/shared/services/trips/GuestImport";
+import { toast } from "sonner";
+import i18n from "@/i18n";
 import {
   createContext,
   useCallback,
@@ -7,6 +10,12 @@ import {
   useState,
 } from "react";
 import type { ReactNode } from "react";
+import {
+  useGuestList,
+  isGuestTrip,
+  isPlaceId,
+  isTripCopy,
+} from "./useGuestList";
 import { useLocalStorage } from "./useLocalStorage";
 import { useAuth } from "@/shared/hooks/useAuth";
 import { useTripSync } from "@/shared/hooks/useTripSync";
@@ -80,7 +89,10 @@ type ActiveOrigin =
 
 interface TripStoreContextType {
   favorites: string[];
-  toggleFavorite: (id: string) => void;
+  toggleFavorite: (id: string) => boolean | void;
+  importing: boolean;
+  guestSaveCount: number;
+  importGuestSaves: () => void;
   isFavorite: (id: string) => boolean;
 
   visited: string[];
@@ -296,7 +308,13 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
     clearLegacyAccountStorage();
   }, []);
 
-  const [favorites, setFavorites] = useState<string[]>([]);
+  const [accountFavorites, setAccountFavorites] = useState<string[]>([]);
+  const [guestFavorites, setGuestFavorites] = useGuestList(
+    "meguruto-guest-favorites-v1",
+    isPlaceId,
+  );
+  const favorites = user ? accountFavorites : guestFavorites;
+  const setFavorites = user ? setAccountFavorites : setGuestFavorites;
   const [visited, setVisited] = useState<string[]>([]);
   const [visitedPrefectures, setVisitedPrefectures] = useState<string[]>([]);
   const [visitedDates, setVisitedDates] = useState<
@@ -322,7 +340,13 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const [lastSyncedDate, setLastSyncedDate] = useState<string | null>(null);
-  const [trips, setTrips] = useState<Trip[]>([]);
+  const [accountTrips, setAccountTrips] = useState<Trip[]>([]);
+  const [guestTrips, setGuestTrips] = useGuestList(
+    "meguruto-guest-trips-v1",
+    isGuestTrip,
+  );
+  const trips = user ? accountTrips : guestTrips;
+  const setTrips = user ? setAccountTrips : setGuestTrips;
   const [destinationRatings, setDestinationRatingsState] = useState<
     Record<string, "up" | "down">
   >({});
@@ -357,12 +381,13 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
     tripSyncStatus,
     retryProfileHydration,
     retryTripHydration,
+    refreshAfterImport,
     persistCorrectedOrigin,
     persistSelectedOrigin,
   } = useTripSync({
     user,
-    favorites,
-    setFavorites,
+    favorites: accountFavorites,
+    setFavorites: setAccountFavorites,
     visited,
     setVisited,
     visitedPrefectures,
@@ -376,8 +401,8 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
     savedHomeStation: savedOrigin.label,
     guestOrigin,
     setActiveOrigin: setSavedActiveOrigin,
-    trips,
-    setTrips,
+    trips: accountTrips,
+    setTrips: setAccountTrips,
     destinationRatings,
     setDestinationRatings: setDestinationRatingsState,
   });
@@ -558,7 +583,7 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
 
   const toggleFavorite = (id: string) => {
     if (!canMutateProfile) return;
-    setFavorites((prev) =>
+    return setFavorites((prev) =>
       prev.includes(id) ? prev.filter((fId) => fId !== id) : [...prev, id],
     );
   };
@@ -897,10 +922,65 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
     );
   };
 
+  const pendingFavorites = guestFavorites.filter(
+    (id) => !accountFavorites.includes(id),
+  );
+  const [tripCopies, setTripCopies] = useGuestList(
+    "meguruto-guest-copies-v1",
+    isTripCopy,
+  );
+  const pendingTrips = guestTrips.filter(
+    (draft) =>
+      !tripCopies.some(
+        (item) =>
+          item.owner === user?.id &&
+          item.source === draft.id &&
+          accountTrips.some((trip) => trip.id === item.copy),
+      ),
+  );
+  const [importing, setImporting] = useState(false);
+  const importGuestSaves = async () => {
+    if (
+      !user ||
+      importing ||
+      profileSyncStatus !== "ready" ||
+      tripSyncStatus !== "ready" ||
+      !(pendingFavorites.length || pendingTrips.length)
+    )
+      return;
+    setImporting(true);
+    try {
+      const { copies, favorites: importedFavorites } = await copyGuestSaves(
+        user.id,
+        pendingFavorites,
+        pendingTrips,
+      );
+      if (copies.length)
+        setTripCopies((previous) => [
+          ...previous.filter(
+            (item) =>
+              !copies.some(
+                (copy) =>
+                  copy.owner === item.owner && copy.source === item.source,
+              ),
+          ),
+          ...copies,
+        ]);
+      refreshAfterImport(user.id, importedFavorites, copies.length > 0);
+    } catch {
+      toast.error(i18n.t("guestSave.importFailed"));
+    } finally {
+      setImporting(false);
+    }
+  };
+
   const contextValue = useMemo(
     () => ({
       favorites,
       toggleFavorite,
+      importing,
+      guestSaveCount: pendingFavorites.length + pendingTrips.length,
+      importGuestSaves,
       isFavorite,
       visited,
       visitedDates,
@@ -960,6 +1040,11 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [
       favorites,
+      guestFavorites,
+      guestTrips,
+      tripCopies,
+      importing,
+      user,
       visited,
       visitedDates,
       visitedPrefectures,

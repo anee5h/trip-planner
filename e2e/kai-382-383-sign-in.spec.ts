@@ -127,7 +127,7 @@ test("email-link callback in a second tab resumes a guest trip save", async ({
   await expect(picker.getByText("Ueno Park", { exact: true })).toBeVisible();
 });
 
-test("LINE OAuth callback signs in without an email and resumes a guest save", async ({
+test("LINE OAuth signs in without email and imports device saves on request", async ({
   page,
 }) => {
   test.skip(!lineFixture, "Requires VITE_ENABLE_LINE_LOGIN=true");
@@ -168,10 +168,9 @@ test("LINE OAuth callback signs in without an email and resumes a guest save", a
 
   const path = "/destinations/ueno-park";
   await page.goto(path);
-  await page
-    .getByRole("button", { name: "Add to bucket list", exact: true })
-    .first()
-    .click();
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await page.goto("/bucket-list");
+  await page.getByRole("button", { name: "Keep on all devices" }).click();
   const savePromise = page.waitForRequest(
     (request) =>
       request.url().startsWith(`${supabaseUrl}/rest/v1/user_data`) &&
@@ -183,5 +182,7 @@ test("LINE OAuth callback signs in without an email and resumes a guest save", a
     .getByRole("button", { name: "Log in with LINE" })
     .click();
   await expect(page.getByTestId("navbar-avatar-trigger")).toBeVisible();
+  await page.goto("/bucket-list");
+  await page.getByRole("button", { name: "Copy to my account" }).click();
   await savePromise;
 });

@@ -32,6 +32,10 @@ const mockLocalStorage = (() => {
 vi.stubGlobal("window", { localStorage: mockLocalStorage });
 vi.stubGlobal("localStorage", mockLocalStorage);
 
+const copy = vi.hoisted(() => vi.fn());
+vi.mock("@/shared/services/trips/GuestImport", () => ({
+  copyGuestSaves: copy,
+}));
 const state = vi.hoisted(() => ({
   profileSyncStatus: "ready",
   user: null as { id: string } | null,
@@ -42,7 +46,24 @@ vi.mock("@/shared/hooks/useAuth", () => ({
 }));
 
 vi.mock("@/shared/hooks/useTripSync", () => ({
-  useTripSync: () => ({
+  useTripSync: ({
+    setTrips,
+    setFavorites,
+  }: {
+    setTrips: (trips: unknown[]) => void;
+    setFavorites: (places: string[]) => void;
+  }) => ({
+    refreshAfterImport: (owner: string) => {
+      const [, places, drafts] = copy.mock.lastCall!;
+      setFavorites(places);
+      setTrips(
+        drafts.map((trip: object) => ({
+          ...trip,
+          userId: owner,
+          id: "00000000-0000-4000-8000-000000000002",
+        })),
+      );
+    },
     profileSyncStatus: state.profileSyncStatus,
     tripSyncStatus: "ready",
     retryProfileHydration: vi.fn(),
@@ -432,4 +453,76 @@ describe("TripStore — guest origin ownership (provider level)", () => {
     // Guest storage must not be modified either.
     expect(localStorage.getItem("meguruto-guest-origin")).toBeNull();
   });
+});
+
+it("copies device saves only on request and leaves account edits off the device", async () => {
+  render();
+  act(() => {
+    store.toggleFavorite("ueno-park");
+    store.addTrip("Tokyo");
+  });
+  const draft = store.trips[0];
+  state.user = { id: "00000000-0000-4000-8000-000000000001" };
+  state.profileSyncStatus = "loading";
+  render();
+  await act(async () => {
+    await store.importGuestSaves();
+  });
+  expect(store.favorites).toEqual([]);
+  expect(store.trips).toEqual([]);
+  state.profileSyncStatus = "ready";
+  render();
+  expect(store.guestSaveCount).toBe(2);
+  expect(copy).not.toHaveBeenCalled();
+  copy.mockResolvedValue({
+    favorites: ["ueno-park"],
+    copies: [
+      {
+        owner: state.user.id,
+        source: draft.id,
+        copy: "00000000-0000-4000-8000-000000000002",
+      },
+    ],
+  });
+  await act(async () => {
+    await store.importGuestSaves();
+  });
+  expect(copy).toHaveBeenCalledWith(state.user.id, ["ueno-park"], [draft]);
+  expect(store.favorites).toEqual(["ueno-park"]);
+  expect(store.trips[0]).toMatchObject({
+    title: "Tokyo",
+    userId: state.user.id,
+  });
+  expect(store.trips[0].id).not.toBe(draft.id);
+  expect(store.guestSaveCount).toBe(0);
+  act(() => {
+    store.importGuestSaves();
+    store.toggleFavorite("account-only");
+  });
+  expect(store.trips).toHaveLength(1);
+  act(() => store.deleteTrip(store.trips[0].id));
+  expect(store.guestSaveCount).toBe(1);
+  await act(async () => {
+    await store.importGuestSaves();
+  });
+  expect(copy).toHaveBeenLastCalledWith(state.user.id, [], [draft]);
+  expect(store.trips).toHaveLength(1);
+  state.user = null;
+  render();
+  expect(store.trips).toEqual([draft]);
+  expect(store.favorites).toEqual(["ueno-park"]);
+});
+
+it("ignores malformed device saves and account-owned records", () => {
+  localStorage.setItem(
+    "meguruto-guest-favorites-v1",
+    '[null, {}, "ueno-park"]',
+  );
+  localStorage.setItem(
+    "meguruto-guest-trips-v1",
+    '[{"userId":"account"}, null]',
+  );
+  render();
+  expect(store.favorites).toEqual(["ueno-park"]);
+  expect(store.trips).toEqual([]);
 });

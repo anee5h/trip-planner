@@ -1,4 +1,7 @@
-import { useState } from "react";
+import ModalDialog from "@/shared/components/ui/ModalDialog";
+import { useOptionalAuth } from "@/shared/hooks/useOptionalAuth";
+import { useOptionalAuthModal } from "@/shared/context/useOptionalAuthModal";
+import { useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useNavigate } from "react-router-dom";
 import { useTripStore } from "@/shared/hooks/useTripStore";
@@ -43,7 +46,10 @@ export function ItineraryPickerModal({
   payload,
 }: ItineraryPickerModalProps) {
   const navigate = useNavigate();
-  const { i18n } = useTranslation();
+  const closeButton = useRef<HTMLButtonElement>(null);
+  const { i18n, t } = useTranslation();
+  const auth = useOptionalAuth();
+  const modal = useOptionalAuthModal();
   const locale = i18n.language === "ja" ? "ja" : "en";
   const { trips, addTrip, updateTrip } = useTripStore();
   const [isCreating, setIsCreating] = useState(false);
@@ -57,6 +63,17 @@ export function ItineraryPickerModal({
     setIsCreating(false);
     setNewTitle("");
     onClose();
+  };
+
+  const offerPlanSync = () => {
+    if (auth?.user || !modal || payload.type !== "generated_plan") return;
+    toast(t("guestSave.device"), {
+      id: "guest-plan-sync",
+      action: {
+        label: t("guestSave.sync"),
+        onClick: () => modal.openAuthModal("signup", "trip_save"),
+      },
+    });
   };
 
   const handleSelectTrip = (tripId: string) => {
@@ -118,7 +135,7 @@ export function ItineraryPickerModal({
             id: "itinerary-add-plan-success",
             duration: 4000,
             action: {
-              label: "View Trip",
+              label: t("guestSave.view"),
               onClick: () => navigate(`/my-trips?tripId=${targetTrip.id}`),
             },
           },
@@ -160,7 +177,7 @@ export function ItineraryPickerModal({
           id: "itinerary-add-pair-success",
           duration: 4000,
           action: {
-            label: "View Trip",
+            label: t("guestSave.view"),
             onClick: () => navigate(`/my-trips?tripId=${targetTrip.id}`),
           },
         });
@@ -195,12 +212,13 @@ export function ItineraryPickerModal({
           id: "itinerary-add-success",
           duration: 4000,
           action: {
-            label: "View Trip",
+            label: t("guestSave.view"),
             onClick: () => navigate(`/my-trips?tripId=${currentTrip.id}`),
           },
         });
       }
 
+      offerPlanSync();
       handleClose();
     } catch (err) {
       toast.error("Failed to add destination to itinerary.");
@@ -272,7 +290,7 @@ export function ItineraryPickerModal({
           id: "itinerary-create-plan-success",
           duration: 4000,
           action: {
-            label: "View Trip",
+            label: t("guestSave.view"),
             onClick: () => navigate(`/my-trips?tripId=${created.id}`),
           },
         });
@@ -292,7 +310,7 @@ export function ItineraryPickerModal({
           id: "itinerary-create-pair-success",
           duration: 4000,
           action: {
-            label: "View Trip",
+            label: t("guestSave.view"),
             onClick: () => navigate(`/my-trips?tripId=${created.id}`),
           },
         });
@@ -311,13 +329,14 @@ export function ItineraryPickerModal({
             id: "itinerary-create-success",
             duration: 4000,
             action: {
-              label: "View Trip",
+              label: t("guestSave.view"),
               onClick: () => navigate(`/my-trips?tripId=${created.id}`),
             },
           },
         );
       }
 
+      offerPlanSync();
       handleClose();
     } catch (err) {
       toast.error("Failed to create itinerary.");
@@ -328,164 +347,173 @@ export function ItineraryPickerModal({
 
   const modalTitle =
     payload.type === "generated_plan"
-      ? "Save Generated Plan"
+      ? t("guestSave.plan")
       : payload.type === "destination_pair"
-        ? "Save Destination Pair"
-        : "Add Destination to Trip";
+        ? t("guestSave.pair")
+        : t("guestSave.add");
 
   const modalSubtitle =
     payload.type === "generated_plan"
-      ? payload.plan.title.en
+      ? payload.plan.title[locale]
       : payload.type === "destination_pair"
-        ? payload.group.title.en
+        ? payload.group.title[locale]
         : payload.destination.name;
 
   return createPortal(
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm animate-in fade-in duration-200">
-      <div
-        className="w-full max-w-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl shadow-2xl overflow-hidden animate-in zoom-in-95 duration-200"
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="itinerary-picker-title"
-      >
-        {/* Header */}
-        <div className="p-6 border-b border-slate-100 dark:border-slate-800/80 flex items-center justify-between bg-slate-50/70 dark:bg-slate-900/90">
-          <div className="flex items-center gap-3">
-            <div className="p-2.5 bg-emerald-50 dark:bg-emerald-950/60 rounded-2xl text-emerald-700 dark:text-emerald-300 border border-emerald-100 dark:border-emerald-900/40">
-              {payload.type === "destination" ? (
-                <Calendar className="w-5 h-5" />
-              ) : (
-                <Sparkles className="w-5 h-5" />
-              )}
+    <ModalDialog
+      titleId="itinerary-picker-title"
+      onClose={handleClose}
+      className="max-w-md p-0 sm:p-0"
+    >
+      {/* Header */}
+      <div className="p-4 sm:p-6 border-b border-slate-100 dark:border-slate-800/80 flex items-center justify-between bg-slate-50/70 dark:bg-slate-900/90">
+        <div className="flex min-w-0 items-center gap-3">
+          <div className="p-2.5 bg-emerald-50 dark:bg-emerald-950/60 rounded-2xl text-emerald-700 dark:text-emerald-300 border border-emerald-100 dark:border-emerald-900/40">
+            {payload.type === "destination" ? (
+              <Calendar className="w-5 h-5" />
+            ) : (
+              <Sparkles className="w-5 h-5" />
+            )}
+          </div>
+          <div className="min-w-0">
+            <h3
+              id="itinerary-picker-title"
+              className="font-bold text-slate-900 dark:text-white text-base"
+            >
+              {modalTitle}
+            </h3>
+            <p className="text-xs text-slate-500 dark:text-slate-300 truncate max-w-[240px]">
+              {modalSubtitle}
+            </p>
+          </div>
+        </div>
+        <button
+          onClick={handleClose}
+          disabled={isSubmitting}
+          ref={closeButton}
+          aria-label={t("guestSave.close")}
+          className="p-2 text-slate-500 hover:text-slate-600 dark:text-slate-300 dark:hover:text-slate-100 rounded-full transition-colors disabled:opacity-50 min-h-[44px] min-w-[44px] flex items-center justify-center"
+        >
+          <X className="w-5 h-5" />
+        </button>
+      </div>
+
+      {/* Content */}
+      <div className="space-y-4 px-5 pt-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))]">
+        {!auth?.user && (
+          <p className="text-sm text-slate-600 dark:text-slate-300">
+            {t("guestSave.device")}
+          </p>
+        )}
+        {trips.length === 0 && !isCreating ? (
+          <div className="text-center py-6 space-y-4">
+            <div className="w-12 h-12 bg-slate-100 dark:bg-slate-800 rounded-full flex items-center justify-center mx-auto text-slate-500">
+              <AlertCircle className="w-6 h-6" />
             </div>
             <div>
-              <h3
-                id="itinerary-picker-title"
-                className="font-bold text-slate-900 dark:text-white text-base"
-              >
-                {modalTitle}
-              </h3>
-              <p className="text-xs text-slate-500 dark:text-slate-300 truncate max-w-[240px]">
-                {modalSubtitle}
+              <p className="font-bold text-slate-800 dark:text-slate-200 text-sm">
+                {t("guestSave.empty")}
+              </p>
+              <p className="text-xs text-slate-500 mt-1">
+                {t("guestSave.firstHint", { name: modalSubtitle })}
               </p>
             </div>
+            <Button
+              onClick={() => setIsCreating(true)}
+              className="w-full bg-emerald-700 hover:bg-emerald-800 text-white font-bold rounded-xl py-2.5 text-sm"
+            >
+              {t("guestSave.first")}
+            </Button>
           </div>
-          <button
-            onClick={handleClose}
-            disabled={isSubmitting}
-            aria-label="Close modal"
-            className="p-2 text-slate-500 hover:text-slate-600 dark:text-slate-300 dark:hover:text-slate-100 rounded-full transition-colors disabled:opacity-50 min-h-[44px] min-w-[44px] flex items-center justify-center"
-          >
-            <X className="w-5 h-5" />
-          </button>
-        </div>
-
-        {/* Content */}
-        <div className="p-6 space-y-4 max-h-[60vh] overflow-y-auto">
-          {trips.length === 0 && !isCreating ? (
-            <div className="text-center py-6 space-y-4">
-              <div className="w-12 h-12 bg-slate-100 dark:bg-slate-800 rounded-full flex items-center justify-center mx-auto text-slate-500">
-                <AlertCircle className="w-6 h-6" />
-              </div>
-              <div>
-                <p className="font-bold text-slate-800 dark:text-slate-200 text-sm">
-                  No trips yet
-                </p>
-                <p className="text-xs text-slate-500 mt-1">
-                  Create your first trip to save {modalSubtitle} to your
-                  itinerary.
-                </p>
-              </div>
-              <Button
-                onClick={() => setIsCreating(true)}
-                className="w-full bg-emerald-700 hover:bg-emerald-800 text-white font-bold rounded-xl py-2.5 text-sm"
+        ) : isCreating ? (
+          <form onSubmit={handleCreateNewTrip} className="space-y-4">
+            <div className="space-y-1.5">
+              <label
+                htmlFor="itinerary-title"
+                className="block text-xs font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider"
               >
-                Create First Trip
+                {t("guestSave.title")}
+              </label>
+              <input
+                id="itinerary-title"
+                type="text"
+                value={newTitle}
+                onChange={(e) => setNewTitle(e.target.value)}
+                placeholder={modalSubtitle}
+                className="w-full px-3.5 py-2.5 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-base sm:text-sm font-medium text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                autoFocus
+              />
+            </div>
+
+            <div className="flex gap-2 pt-2">
+              <Button
+                type="button"
+                variant="outline"
+                onClick={() => {
+                  closeButton.current?.focus();
+                  setIsCreating(false);
+                }}
+                disabled={isSubmitting}
+                className="flex-1 rounded-xl text-xs font-bold"
+              >
+                {t("guestSave.back")}
+              </Button>
+              <Button
+                type="submit"
+                disabled={isSubmitting}
+                className="flex-1 bg-emerald-700 hover:bg-emerald-800 text-white rounded-xl text-xs font-bold"
+              >
+                {isSubmitting ? (
+                  <Loader2 className="w-4 h-4 animate-spin mx-auto" />
+                ) : (
+                  t("guestSave.create")
+                )}
               </Button>
             </div>
-          ) : isCreating ? (
-            <form onSubmit={handleCreateNewTrip} className="space-y-4">
-              <div className="space-y-1.5">
-                <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider">
-                  Trip Name
-                </label>
-                <input
-                  type="text"
-                  value={newTitle}
-                  onChange={(e) => setNewTitle(e.target.value)}
-                  placeholder={modalSubtitle}
-                  className="w-full px-3.5 py-2.5 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-base sm:text-sm font-medium text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
-                  autoFocus
-                />
-              </div>
+          </form>
+        ) : (
+          <>
+            <div className="flex items-center justify-between">
+              <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                {t("guestSave.select")}
+              </span>
+              <button
+                onClick={() => setIsCreating(true)}
+                className="text-xs font-bold text-emerald-700 dark:text-emerald-300 hover:underline flex items-center gap-1"
+              >
+                <Plus className="w-3.5 h-3.5" />
+                {t("guestSave.new")}
+              </button>
+            </div>
 
-              <div className="flex gap-2 pt-2">
-                <Button
-                  type="button"
-                  variant="outline"
-                  onClick={() => setIsCreating(false)}
-                  disabled={isSubmitting}
-                  className="flex-1 rounded-xl text-xs font-bold"
-                >
-                  Back
-                </Button>
-                <Button
-                  type="submit"
-                  disabled={isSubmitting}
-                  className="flex-1 bg-emerald-700 hover:bg-emerald-800 text-white rounded-xl text-xs font-bold"
-                >
-                  {isSubmitting ? (
-                    <Loader2 className="w-4 h-4 animate-spin mx-auto" />
-                  ) : (
-                    "Create & Add"
-                  )}
-                </Button>
-              </div>
-            </form>
-          ) : (
-            <>
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                  Select a Trip
-                </span>
+            <div className="space-y-2">
+              {trips.map((t) => (
                 <button
-                  onClick={() => setIsCreating(true)}
-                  className="text-xs font-bold text-emerald-700 dark:text-emerald-300 hover:underline flex items-center gap-1"
+                  key={t.id}
+                  onClick={() => handleSelectTrip(t.id)}
+                  disabled={isSubmitting}
+                  className="w-full flex items-center justify-between p-3.5 rounded-2xl border border-slate-200 dark:border-slate-800 hover:border-emerald-700 dark:hover:border-emerald-700 bg-white dark:bg-slate-900 transition-all text-left group disabled:opacity-50"
                 >
-                  <Plus className="w-3.5 h-3.5" />
-                  New Trip
-                </button>
-              </div>
-
-              <div className="space-y-2">
-                {trips.map((t) => (
-                  <button
-                    key={t.id}
-                    onClick={() => handleSelectTrip(t.id)}
-                    disabled={isSubmitting}
-                    className="w-full flex items-center justify-between p-3.5 rounded-2xl border border-slate-200 dark:border-slate-800 hover:border-emerald-700 dark:hover:border-emerald-700 bg-white dark:bg-slate-900 transition-all text-left group disabled:opacity-50"
-                  >
-                    <div className="flex items-center gap-3 min-w-0 pr-2">
-                      <MapPin className="w-4 h-4 text-slate-500 group-hover:text-emerald-500 shrink-0" />
-                      <div className="min-w-0">
-                        <p className="font-bold text-sm text-slate-900 dark:text-white truncate">
-                          {t.title}
-                        </p>
-                        <p className="text-xs text-slate-500">
-                          {t.stops.length}{" "}
-                          {t.stops.length === 1 ? "stop" : "stops"}
-                        </p>
-                      </div>
+                  <div className="flex items-center gap-3 min-w-0 pr-2">
+                    <MapPin className="w-4 h-4 text-slate-500 group-hover:text-emerald-500 shrink-0" />
+                    <div className="min-w-0">
+                      <p className="font-bold text-sm text-slate-900 dark:text-white truncate">
+                        {t.title}
+                      </p>
+                      <p className="text-xs text-slate-500">
+                        {t.stops.length}{" "}
+                        {t.stops.length === 1 ? "stop" : "stops"}
+                      </p>
                     </div>
-                    <ChevronRight className="w-4 h-4 text-slate-500 group-hover:text-emerald-500 shrink-0" />
-                  </button>
-                ))}
-              </div>
-            </>
-          )}
-        </div>
+                  </div>
+                  <ChevronRight className="w-4 h-4 text-slate-500 group-hover:text-emerald-500 shrink-0" />
+                </button>
+              ))}
+            </div>
+          </>
+        )}
       </div>
-    </div>,
+    </ModalDialog>,
     document.body,
   );
 }

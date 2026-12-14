@@ -206,7 +206,7 @@ for (const [locale, label] of [
   ["en", "Save"],
   ["ja", "保存"],
 ] as const) {
-  test(`KAI-503: guest Save stays visible and restores keyboard focus in ${locale}`, async ({
+  test(`KAI-503: guest Save keeps focus and survives reload in ${locale}`, async ({
     page,
   }) => {
     await page.emulateMedia({ reducedMotion: "reduce" });
@@ -219,11 +219,17 @@ for (const [locale, label] of [
     expect(size?.height).toBeGreaterThanOrEqual(44);
     await save.focus();
     await page.keyboard.press("Enter");
-    const modal = page.getByTestId("auth-modal-card");
-    await expect(modal).toBeVisible();
-    await page.keyboard.press("Escape");
-    await expect(modal).toBeHidden();
-    await expect(save).toBeFocused();
+    await expect(page.getByTestId("auth-modal-card")).toHaveCount(0);
+    const pressed = page
+      .locator('main button[aria-pressed="true"]')
+      .filter({ has: page.locator(".lucide-bookmark") })
+      .first();
+    await expect(pressed).toBeFocused();
+    await page.reload();
+    await expect(pressed).toBeVisible();
+    await pressed.click();
+    await expect(save).toHaveAttribute("aria-pressed", "false");
+    await page.reload();
     await expect(save).toHaveAttribute("aria-pressed", "false");
   });
 }

@@ -11,7 +11,6 @@ import { useAuthModal } from "@/shared/context/AuthModalContext";
 import {
   discardPendingPersistenceIntent,
   peekPendingPersistenceIntent,
-  setPendingPersistenceIntent,
 } from "@/shared/services/auth/PendingPersistenceIntent";
 import { stripJaPrefix } from "@/shared/utils/localePath";
 import { useCatalogue } from "@/shared/hooks/useCatalogue";
@@ -91,6 +90,11 @@ export default function MyTrips() {
   const location = useLocation();
   const {
     favorites,
+    guestSaveCount,
+    importing,
+    importGuestSaves,
+    profileSyncStatus,
+    tripSyncStatus,
     trips,
     setTrips,
     addTrip,
@@ -130,15 +134,6 @@ export default function MyTrips() {
   const [fitsTrip, setFitsTrip] = useState(false);
 
   const requestNewTrip = (opener: HTMLButtonElement) => {
-    if (!user) {
-      setPendingPersistenceIntent({
-        type: "my_trips",
-        returnPath: `${window.location.pathname}${window.location.search}${window.location.hash}`,
-        sourceSurface: "my_trips",
-      });
-      openAuthModal("signup", "my_trips");
-      return;
-    }
     setNewTripOpener(opener);
     setIsAddingTrip(true);
   };
@@ -403,6 +398,37 @@ export default function MyTrips() {
     <div
       className={`container mx-auto max-w-7xl px-4 ${isBucketList ? "space-y-5 py-6 sm:space-y-6 sm:py-8" : "space-y-8 py-12"}`}
     >
+      {!authLoading &&
+        ((user && guestSaveCount > 0) ||
+          (!user && (trips.length || favorites.length) > 0)) && (
+          <div className="flex flex-wrap items-center justify-between gap-2 rounded-card bg-emerald-50 px-4 py-2 text-sm text-emerald-950 dark:bg-emerald-950 dark:text-emerald-100">
+            <span>
+              {user
+                ? t("guestSave.importHint", { count: guestSaveCount })
+                : t("guestSave.device")}
+            </span>
+            <button
+              type="button"
+              className="min-h-11 font-semibold underline disabled:opacity-60"
+              disabled={
+                !!user &&
+                (importing ||
+                  profileSyncStatus !== "ready" ||
+                  tripSyncStatus !== "ready")
+              }
+              onClick={() =>
+                user
+                  ? importGuestSaves()
+                  : openAuthModal(
+                      "signup",
+                      isBucketList ? "bucket_list_save" : "trip_save",
+                    )
+              }
+            >
+              {user ? t("guestSave.import") : t("guestSave.sync")}
+            </button>
+          </div>
+        )}
       {/* Shared Trips Sub-Navigation */}
       <div className="flex items-center gap-2 border-b border-slate-200 pb-2 dark:border-slate-800 sm:pb-3">
         <Link
