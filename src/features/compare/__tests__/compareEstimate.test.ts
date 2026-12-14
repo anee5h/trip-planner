@@ -49,6 +49,40 @@ describe("resolveCompareEstimate", () => {
     expect(actual.completeness).toBe(expected.completeness);
   });
 
+  it("preserves preset budgetTier in Compare without filtering out selected modes", () => {
+    const kyoto = destinations.find(
+      (destination) => destination.id === "kyoto-city",
+    );
+    expect(kyoto).toBeDefined();
+    const economyContext: TripContext = {
+      ...contextFor(2, ["shinkansen"]),
+      budget: { kind: "preset", preset: "economy" },
+    };
+    const comfortableContext: TripContext = {
+      ...contextFor(2, ["shinkansen"]),
+      budget: { kind: "preset", preset: "comfortable" },
+    };
+
+    const economy = resolveCompareEstimate(kyoto!, economyContext, true);
+    const comfortable = resolveCompareEstimate(
+      kyoto!,
+      comfortableContext,
+      true,
+    );
+    const expectedEconomy = calculateTripEstimate({
+      dest: kyoto!,
+      duration: "2d1n",
+      partySize: 2,
+      mode: "shinkansen",
+      budgetTier: "economy",
+      homeCoords: economyContext.origin?.coordinates,
+      includeOriginTravel: true,
+    });
+
+    expect(economy.total).toEqual(expectedEconomy.total);
+    expect(economy.total!.max).toBeLessThan(comfortable.total!.max);
+  });
+
   it("keeps Ueno party size 4 and train context on the canonical engine", () => {
     const ueno = destinations.find(
       (destination) => destination.id === "ueno-zoo",
