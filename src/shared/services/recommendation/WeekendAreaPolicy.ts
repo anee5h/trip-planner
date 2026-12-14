@@ -255,9 +255,12 @@ export function formatWeekendMinutes(
   minutes: number | undefined,
   locale: "en" | "ja" = "en",
 ): string {
-  if (minutes === undefined) return "";
-  const hours = Math.floor(minutes / 60);
-  const rest = minutes % 60;
+  if (minutes === undefined || !Number.isFinite(minutes) || minutes < 0) {
+    return "";
+  }
+  const rounded = Math.round(minutes);
+  const hours = Math.floor(rounded / 60);
+  const rest = rounded % 60;
   if (locale === "ja") {
     if (hours === 0) return `${rest}分`;
     if (rest === 0) return `${hours}時間`;
