@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { Destination } from "@/shared/types/destination";
 import { getSafeGroundEstimate } from "../SafeGroundEstimateService";
+import { estimateCarFallback } from "../GroundFallbackModel";
 
 function makeDestination(
   coords: { lat: number; lng: number },
@@ -71,5 +72,17 @@ describe("SafeGroundEstimateService per-mode distance ceilings", () => {
       authorizedModes: ["train", "bus"],
     });
     expect(withTrain?.mode).not.toBe("bus");
+  });
+
+  it("does not double-count car overhead in GroundFallbackModel diagnostics", () => {
+    const result = estimateCarFallback(tokyo, { lat: 35.9, lng: 139.48 });
+    const { inVehicleMinutes, destinationAccessMinutes } =
+      result.diagnostics.components;
+    expect(inVehicleMinutes[0] + destinationAccessMinutes[0]).toBe(
+      result.timeRange[0],
+    );
+    expect(inVehicleMinutes[1] + destinationAccessMinutes[1]).toBe(
+      result.timeRange[1],
+    );
   });
 });
