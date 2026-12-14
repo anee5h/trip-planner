@@ -31,6 +31,15 @@ test("desktop switches between full list and the linked split map", async ({
   await page.getByTestId("explore-view-grid").click();
   await expect(page.getByTestId("explore-split-map")).toHaveCount(0);
   await expect(page.getByTestId("destination-card").first()).toBeVisible();
+  await page.locator('a[href^="/destinations/"]').first().click();
+  await expect(page).toHaveURL(/\/destinations\/[^/?]+/);
+  await page.getByRole("link", { name: "Back", exact: true }).click();
+  await expect(page).toHaveURL(/\/destinations\?.*layout=list/);
+  await expect(page.getByTestId("explore-split-map")).toHaveCount(0);
+  await expect(page.getByTestId("explore-view-grid")).toHaveAttribute(
+    "aria-pressed",
+    "true",
+  );
   await page.getByTestId("explore-view-map").click();
   await expect(page.getByTestId("explore-split-map")).toBeVisible();
   await expect(page.locator(".leaflet-marker-icon").first()).toBeVisible();

@@ -279,7 +279,9 @@ export default function Destinations() {
   // KAI-442: split view needs room; below lg it falls back to the list, so
   // small screens never load the map unless the traveller asks for it.
   const isLargeScreen = useIsLargeScreen();
-  const [desktopListOnly, setDesktopListOnly] = useState(false);
+  const [desktopListOnly, setDesktopListOnly] = useState(
+    initialExplorerState.desktopListOnly,
+  );
   const effectiveView = isLargeScreen
     ? desktopListOnly
       ? "grid"
@@ -406,6 +408,7 @@ export default function Destinations() {
     setSuitabilities(restored.suitabilities);
     setInterests(restored.interests);
     setViewMode(restored.viewMode);
+    setDesktopListOnly(restored.desktopListOnly);
     setCurrentPage(restored.currentPage);
     lastWrittenSearchRef.current = currentSearch;
   }, [searchParams]);
@@ -439,6 +442,7 @@ export default function Destinations() {
       suitabilities,
       interests,
       viewMode,
+      desktopListOnly,
       currentPage,
     }).toString();
 
@@ -469,6 +473,7 @@ export default function Destinations() {
     suitabilities,
     interests,
     viewMode,
+    desktopListOnly,
     currentPage,
     setSearchParams,
   ]);
