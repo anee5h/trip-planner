@@ -14,6 +14,9 @@ const store = vi.hoisted(() => ({
   visitedPrefectures: [] as string[],
 }));
 
+vi.mock("@react-map/japan", () => ({
+  default: () => <svg data-testid="preview-map" />,
+}));
 vi.mock("react-i18next", () => ({
   useTranslation: () => ({
     t: (key: string, o?: Record<string, unknown>) =>
@@ -26,6 +29,7 @@ vi.mock("@/shared/context/LocaleContext", () => ({
   useLocale: () => ({ locale: "en" }),
 }));
 vi.mock("@/shared/hooks/useTripStore", () => ({
+  formatPrefectureId: (value: string) => value,
   useTripStore: () => ({
     visited: store.visited,
     visitedPrefectures: store.visitedPrefectures,
@@ -87,6 +91,9 @@ describe("PassportOverview (KAI-465)", () => {
     const numbers = host.querySelector(
       '[data-testid="passport-overview-numbers"]',
     );
+    expect(
+      host.querySelector('button[aria-label="passport.overview.seeMap"] svg'),
+    ).not.toBeNull();
     expect(numbers?.querySelectorAll("dt").length).toBe(3);
     expect(numbers?.textContent).toContain("2");
 

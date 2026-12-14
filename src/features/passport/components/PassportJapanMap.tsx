@@ -29,9 +29,9 @@ export function PassportJapanMap() {
   const count = visited.length;
   const ids = Object.keys(colors);
   return (
-    <section className="rounded-card border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900 sm:p-8">
+    <section className="py-1 sm:py-3">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h2 className="text-xl font-bold">
+        <h2 className="text-xl font-bold sm:text-3xl">
           {t("travelLog.prefecturesVisited")}{" "}
           <span className="text-emerald-700 dark:text-emerald-300">
             {count} / 47
@@ -88,7 +88,26 @@ export function PassportJapanMap() {
               : t("travelLog.mapHint")}
           </p>
         </div>
-        <div className="grid grid-cols-2 gap-5 md:grid-cols-1">
+        <div className="grid grid-cols-2 gap-x-5 gap-y-7">
+          <div className="col-span-2 flex flex-wrap gap-6 text-sm">
+            {["visited", "notVisited"].map((key, index) => (
+              <span key={key} className="inline-flex items-center gap-2">
+                <span
+                  className={
+                    index === 0
+                      ? "size-3 rounded bg-emerald-500"
+                      : "size-3 rounded bg-slate-400"
+                  }
+                />
+                {index === 0
+                  ? t("travelLog.visited")
+                  : t("travelLog.notVisited")}
+              </span>
+            ))}
+          </div>
+          <h3 className="col-span-2 text-xl font-bold">
+            {t("passport.overview.byRegion")}
+          </h3>
           {REGIONS.map((region) => {
             const n = region.prefectures.filter(hasVisited).length;
             return (

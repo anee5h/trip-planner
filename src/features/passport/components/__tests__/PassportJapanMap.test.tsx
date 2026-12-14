@@ -79,7 +79,11 @@ describe("PassportJapanMap Hokkaido normalization", () => {
       mockState.onSelect?.("Hokkaido\x8D");
     });
 
-    expect(host.textContent).toContain("travelLog.visited");
-    expect(host.textContent).not.toContain("travelLog.notVisited");
+    expect(host.querySelector("[aria-live]")?.textContent).toContain(
+      "travelLog.visited",
+    );
+    expect(host.querySelector("[aria-live]")?.textContent).not.toContain(
+      "travelLog.notVisited",
+    );
   });
 });

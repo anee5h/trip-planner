@@ -1,7 +1,8 @@
+import Japan from "@react-map/japan";
 import { japaneseBadge } from "../data/passportJa";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { useTripStore } from "@/shared/hooks/useTripStore";
+import { formatPrefectureId, useTripStore } from "@/shared/hooks/useTripStore";
 import { useCatalogue } from "@/shared/hooks/useCatalogue";
 import { useLocale } from "@/shared/context/LocaleContext";
 import { LazyImage } from "@/shared/components/ui/LazyImage";
@@ -125,9 +126,9 @@ export function PassportOverview({ onSelectTab }: PassportOverviewProps) {
       value: String(visited.length),
     },
     {
-      label: t("passport.overview.prefectures"),
-      value: `${visitedPrefectures.length}`,
-      of: t("passport.overview.ofTotal", { total: 47 }),
+      label: t("passport.overview.regions"),
+      value: String(regions.filter((region) => region.visited > 0).length),
+      of: t("passport.overview.ofTotal", { total: regions.length }),
     },
     {
       label: t("passport.overview.badges"),
@@ -138,27 +139,165 @@ export function PassportOverview({ onSelectTab }: PassportOverviewProps) {
 
   return (
     <div className="space-y-8 animate-in fade-in duration-200">
-      <dl
-        data-testid="passport-overview-numbers"
-        className="grid grid-cols-3 gap-3 border-b border-slate-200 pb-6 dark:border-slate-800"
-      >
-        {numbers.map((item) => (
-          <div key={item.label}>
-            <dt className="text-xs font-semibold text-slate-600 dark:text-slate-300 sm:text-sm">
-              {item.label}
-            </dt>
-            <dd className="mt-1 text-2xl font-extrabold text-slate-900 dark:text-white sm:text-3xl">
-              {item.value}
-              {item.of && (
-                <span className="ml-1 text-sm font-semibold text-slate-500 dark:text-slate-300">
-                  {item.of}
-                </span>
+      <div className="grid grid-cols-[1fr_42%] items-center gap-y-4 rounded-3xl bg-slate-100 p-5 sm:px-10 sm:py-7 dark:bg-slate-900">
+        <div>
+          <h2 className="font-semibold text-emerald-800 dark:text-emerald-300">
+            {t("passport.overview.explored")}
+          </h2>
+          <p className="my-2 text-3xl font-bold tracking-tight tabular-nums sm:text-5xl">
+            {t("passport.overview.regionValue", {
+              visited: regions.reduce((sum, r) => sum + r.visited, 0),
+              total: 47,
+            })}
+          </p>
+          <p className="text-sm text-slate-600 sm:text-lg dark:text-slate-300">
+            {t("travelLog.prefecturesVisited")}
+          </p>
+        </div>
+        <button
+          type="button"
+          aria-label={t("passport.overview.seeMap")}
+          onClick={() => onSelectTab("japan-map")}
+          className="mx-auto w-full max-w-56 rounded-card sm:row-span-2"
+        >
+          <span
+            aria-hidden="true"
+            className="pointer-events-none block [&_.map]:!w-full [&_svg]:block [&_svg]:w-full"
+          >
+            <Japan
+              type="select-single"
+              size={224}
+              disableClick
+              disableHover
+              hints={false}
+              strokeColor="#fff"
+              strokeWidth={1.4}
+              mapColor="#94a3b8"
+              cityColors={Object.fromEntries(
+                visitedPrefectures.map((name) => [
+                  formatPrefectureId(name),
+                  "#10b981",
+                ]),
               )}
-            </dd>
+            />
+          </span>
+        </button>
+        <dl
+          data-testid="passport-overview-numbers"
+          className="col-span-2 grid grid-cols-3 gap-2 border-t border-slate-200 pt-5 sm:col-span-1 dark:border-slate-700"
+        >
+          {numbers.map((item) => (
+            <div key={item.label}>
+              <dt className="text-xs font-semibold text-slate-600 dark:text-slate-300 sm:text-sm">
+                {item.label}
+              </dt>
+              <dd className="mt-1 text-2xl font-extrabold text-slate-900 dark:text-white sm:text-3xl">
+                {item.value}
+                {item.of && (
+                  <span className="ml-1 text-sm font-semibold text-slate-500 dark:text-slate-300">
+                    {item.of}
+                  </span>
+                )}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+      <div className="grid gap-8 lg:grid-cols-[3fr_2fr] lg:gap-16">
+        {" "}
+        <section aria-labelledby="passport-recent-heading">
+          <div className="flex items-baseline justify-between gap-3">
+            <h2
+              id="passport-recent-heading"
+              className="text-lg font-extrabold text-slate-900 dark:text-white"
+            >
+              {t("passport.overview.recent")}
+            </h2>
+            <button
+              type="button"
+              onClick={() => onSelectTab("timeline")}
+              className="min-h-11 text-sm font-semibold text-emerald-800 hover:underline focus-visible:outline-2 focus-visible:outline-emerald-700 dark:text-emerald-300"
+            >
+              {t("passport.overview.allVisits")}
+            </button>
           </div>
-        ))}
-      </dl>
-
+          <ul className="mt-3 divide-y divide-slate-200 dark:divide-slate-800">
+            {recent.map(({ destination, date }) => {
+              const when = date ? formatVisitDate(date, locale) : undefined;
+              return (
+                <li key={destination.id}>
+                  <Link
+                    to={`/destinations/${destination.id}`}
+                    className="flex items-center gap-4 rounded-control py-3 hover:bg-slate-100 dark:hover:bg-slate-900"
+                  >
+                    <LazyImage
+                      src={destination.heroImage}
+                      alt=""
+                      responsive
+                      className="size-20 shrink-0 rounded-image object-cover"
+                    />
+                    <span className="min-w-0">
+                      <span className="block break-words text-base font-semibold text-slate-900 dark:text-white">
+                        {formatPlaceName(
+                          {
+                            ...destination,
+                            name:
+                              locale === "ja"
+                                ? (destination.nameJa ?? destination.name)
+                                : destination.name,
+                          },
+                          locale,
+                        )}
+                      </span>
+                      {when && (
+                        <span className="block text-xs text-slate-600 dark:text-slate-300">
+                          {t("passport.overview.visitedOn", { date: when })}
+                        </span>
+                      )}
+                    </span>
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+        {locked.length > 0 && (
+          <section aria-labelledby="passport-badges-heading">
+            <div className="flex items-baseline justify-between gap-3">
+              <h2
+                id="passport-badges-heading"
+                className="text-lg font-extrabold text-slate-900 dark:text-white"
+              >
+                {t("passport.overview.nextBadges")}
+              </h2>
+              <button
+                type="button"
+                onClick={() => onSelectTab("badges")}
+                className="min-h-11 text-sm font-semibold text-emerald-800 hover:underline focus-visible:outline-2 focus-visible:outline-emerald-700 dark:text-emerald-300"
+              >
+                {t("passport.overview.allBadges")}
+              </button>
+            </div>
+            <ul className="mt-3 space-y-2">
+              {locked.map((badge) => (
+                <li
+                  key={badge.id}
+                  className="border-b border-slate-200 py-3 dark:border-slate-800"
+                >
+                  <span className="block text-sm font-semibold text-slate-900 dark:text-white">
+                    {locale === "ja" ? japaneseBadge(badge).name : badge.name}
+                  </span>
+                  <span className="block text-sm text-slate-600 dark:text-slate-300">
+                    {locale === "ja"
+                      ? japaneseBadge(badge).howToEarn
+                      : badge.howToEarn}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+      </div>{" "}
       <section aria-labelledby="passport-regions-heading">
         <div className="flex items-baseline justify-between gap-3">
           <h2
@@ -175,7 +314,7 @@ export function PassportOverview({ onSelectTab }: PassportOverviewProps) {
             {t("passport.overview.seeMap")}
           </button>
         </div>
-        <ul className="mt-3 space-y-3">
+        <ul className="mt-3 grid gap-x-8 gap-y-4 sm:grid-cols-2 lg:grid-cols-4">
           {regions.map((region) => (
             <li key={region.name}>
               <div className="flex items-baseline justify-between text-sm">
@@ -212,100 +351,6 @@ export function PassportOverview({ onSelectTab }: PassportOverviewProps) {
           ))}
         </ul>
       </section>
-
-      <section aria-labelledby="passport-recent-heading">
-        <div className="flex items-baseline justify-between gap-3">
-          <h2
-            id="passport-recent-heading"
-            className="text-lg font-extrabold text-slate-900 dark:text-white"
-          >
-            {t("passport.overview.recent")}
-          </h2>
-          <button
-            type="button"
-            onClick={() => onSelectTab("timeline")}
-            className="min-h-11 text-sm font-semibold text-emerald-800 hover:underline focus-visible:outline-2 focus-visible:outline-emerald-700 dark:text-emerald-300"
-          >
-            {t("passport.overview.allVisits")}
-          </button>
-        </div>
-        <ul className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
-          {recent.map(({ destination, date }) => {
-            const when = date ? formatVisitDate(date, locale) : undefined;
-            return (
-              <li key={destination.id}>
-                <Link
-                  to={`/destinations/${destination.id}`}
-                  className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-2 hover:border-emerald-300 focus-visible:outline-2 focus-visible:outline-emerald-700 dark:border-slate-800 dark:bg-slate-900"
-                >
-                  <LazyImage
-                    src={destination.heroImage}
-                    alt=""
-                    responsive
-                    className="size-16 shrink-0 rounded-lg object-cover"
-                  />
-                  <span className="min-w-0">
-                    <span className="block truncate text-sm font-semibold text-slate-900 dark:text-white">
-                      {formatPlaceName(
-                        {
-                          ...destination,
-                          name:
-                            locale === "ja"
-                              ? (destination.nameJa ?? destination.name)
-                              : destination.name,
-                        },
-                        locale,
-                      )}
-                    </span>
-                    {when && (
-                      <span className="block text-xs text-slate-600 dark:text-slate-300">
-                        {t("passport.overview.visitedOn", { date: when })}
-                      </span>
-                    )}
-                  </span>
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-
-      {locked.length > 0 && (
-        <section aria-labelledby="passport-badges-heading">
-          <div className="flex items-baseline justify-between gap-3">
-            <h2
-              id="passport-badges-heading"
-              className="text-lg font-extrabold text-slate-900 dark:text-white"
-            >
-              {t("passport.overview.nextBadges")}
-            </h2>
-            <button
-              type="button"
-              onClick={() => onSelectTab("badges")}
-              className="min-h-11 text-sm font-semibold text-emerald-800 hover:underline focus-visible:outline-2 focus-visible:outline-emerald-700 dark:text-emerald-300"
-            >
-              {t("passport.overview.allBadges")}
-            </button>
-          </div>
-          <ul className="mt-3 space-y-2">
-            {locked.map((badge) => (
-              <li
-                key={badge.id}
-                className="rounded-xl border border-slate-200 bg-white p-3 dark:border-slate-800 dark:bg-slate-900"
-              >
-                <span className="block text-sm font-semibold text-slate-900 dark:text-white">
-                  {locale === "ja" ? japaneseBadge(badge).name : badge.name}
-                </span>
-                <span className="block text-sm text-slate-600 dark:text-slate-300">
-                  {locale === "ja"
-                    ? japaneseBadge(badge).howToEarn
-                    : badge.howToEarn}
-                </span>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
     </div>
   );
 }
