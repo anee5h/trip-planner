@@ -651,62 +651,63 @@ export function DestinationPlanningSection({
           )}
         </fieldset>
       )}
-
-      {/* Unified Progressive Day Plan Generator */}
-      <DayPlanWidget
-        destination={destination}
-        locale={locale}
-        duration={duration}
-        travelDate={travelDate}
-        admissionSelection={activeAdmissionSelection}
-        scheduledOriginProductId={scheduledOriginProductId}
-        partySize={activePartySize}
-        onPartySizeChange={handlePartySizeChange}
-        eligible={eligible}
-        requiresWiderArea={requiresWiderArea}
-        catalogueReady={catalogueReady}
-        onRequestCatalogue={() => setCatalogueRequested(true)}
-        catalogueLoading={catalogueLoading}
-        catalogueError={catalogueError}
-        onRetryCatalogue={retryCatalogue}
-        defaultPlanType={fullDayDisabled ? "half_day" : undefined}
-        fullDayDisabled={fullDayDisabled}
-        onSaveToItinerary={() => onSaveToItinerary(livePlan ?? undefined)}
-        onPlanGenerated={handlePlanGenerated}
-      />
-
-      <p
-        data-testid="planner-transport-scope"
-        className="px-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300"
-      >
-        {getPlannerTransportScopeNotice(locale, Boolean(homeCoords))}
-      </p>
-
-      {/* Progressive Cost Breakdown */}
-      <TripCostBreakdownWidget
-        destination={destination}
-        locale={locale}
-        partySize={activePartySize}
-        homeCoords={homeCoords}
-        activeTransportMode={selectedTransport}
-        carRoute={carRoute}
-        carCostOptions={carCostOptions}
-        compactUnavailableCost={compactUnavailableCost}
-        ferryTemporal={ferryTemporal}
-        carMode={carMode}
-        publicModes={publicModes}
-        budget={budget}
-        travelDate={travelDate}
-        childCount={liveChildCount ?? childCount}
-        duration={duration}
-        budgetTier={budgetTier}
-        visitDate={costContextVisitDate}
-        admissionSelection={primaryAdmissionSelection}
-        hasGeneratedPlan={hasValidGeneratedPlan}
-        planCostBreakdown={costBreakdown}
-        catalogue={catalogueReady ? fullPlaces : undefined}
-        onExpand={() => setCatalogueRequested(true)}
-      />
+      <div className="grid items-start gap-6 xl:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
+        <div className="min-w-0">
+          <DayPlanWidget
+            destination={destination}
+            locale={locale}
+            duration={duration}
+            travelDate={travelDate}
+            admissionSelection={activeAdmissionSelection}
+            scheduledOriginProductId={scheduledOriginProductId}
+            partySize={activePartySize}
+            onPartySizeChange={handlePartySizeChange}
+            eligible={eligible}
+            requiresWiderArea={requiresWiderArea}
+            catalogueReady={catalogueReady}
+            onRequestCatalogue={() => setCatalogueRequested(true)}
+            catalogueLoading={catalogueLoading}
+            catalogueError={catalogueError}
+            onRetryCatalogue={retryCatalogue}
+            defaultPlanType={fullDayDisabled ? "half_day" : undefined}
+            fullDayDisabled={fullDayDisabled}
+            onSaveToItinerary={() => onSaveToItinerary(livePlan ?? undefined)}
+            onPlanGenerated={handlePlanGenerated}
+          />
+        </div>
+        <div className="min-w-0 space-y-4">
+          <TripCostBreakdownWidget
+            destination={destination}
+            locale={locale}
+            partySize={activePartySize}
+            homeCoords={homeCoords}
+            activeTransportMode={selectedTransport}
+            carRoute={carRoute}
+            carCostOptions={carCostOptions}
+            compactUnavailableCost={compactUnavailableCost}
+            ferryTemporal={ferryTemporal}
+            carMode={carMode}
+            publicModes={publicModes}
+            budget={budget}
+            travelDate={travelDate}
+            childCount={liveChildCount ?? childCount}
+            duration={duration}
+            budgetTier={budgetTier}
+            visitDate={costContextVisitDate}
+            admissionSelection={primaryAdmissionSelection}
+            hasGeneratedPlan={hasValidGeneratedPlan}
+            planCostBreakdown={costBreakdown}
+            catalogue={catalogueReady ? fullPlaces : undefined}
+            onExpand={() => setCatalogueRequested(true)}
+          />
+          <p
+            data-testid="planner-transport-scope"
+            className="px-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300"
+          >
+            {getPlannerTransportScopeNotice(locale, Boolean(homeCoords))}
+          </p>
+        </div>
+      </div>{" "}
     </div>
   );
 }

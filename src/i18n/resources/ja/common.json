@@ -967,6 +967,8 @@
       "mixed": "{{day}}の出発地予報・{{month}}の平年並みの気候"
     },
     "tabs": {
+      "openPlan": "日程プランを見る",
+      "estimate": "{{count}}人分の旅行費用の目安",
       "label": "目的地のセクション",
       "overview": "概要",
       "cost": "行き方と費用",

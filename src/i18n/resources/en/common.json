@@ -967,6 +967,8 @@
       "mixed": "Origin forecast for {{day}} · typical conditions for {{month}}"
     },
     "tabs": {
+      "openPlan": "View day plan",
+      "estimate": "Trip estimate for {{count}}",
       "label": "Destination sections",
       "overview": "Overview",
       "cost": "Getting there & cost",
