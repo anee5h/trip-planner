@@ -20,8 +20,8 @@ describe("getTransportDisplayCost", () => {
 
     expect(estimate.total).toEqual({
       kind: "bounded",
-      min: 36000,
-      max: 72800,
+      min: 46000,
+      max: 94800,
     });
     expect(getTransportDisplayCost(estimate, "train", 4)).toEqual({
       range: [300, 1000],

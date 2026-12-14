@@ -28,7 +28,7 @@ Runtime estimates are range-first:
 - missing fare, toll, admission, or local access evidence creates an unavailable or partial component; and
 - a complete result may carry a bounded total, while partial or unavailable results do not carry a definite total.
 
-The trip engine includes origin travel, local transport, admission, meals, and, for overnight planning, a party-total accommodation allowance. It deliberately excludes shopping, souvenirs, optional activities, snacks/cafes, parking, and contingency uplifts from the canonical estimate.
+The trip engine includes origin travel, local transport, admission, meals, and, for overnight planning, a room-scaled accommodation allowance (`ceil(partySize / 2)` rooms per night). It deliberately excludes shopping, souvenirs, optional activities, snacks/cafes, parking, and contingency uplifts from the canonical estimate.
 
 ## Reasons
 

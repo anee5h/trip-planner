@@ -205,8 +205,8 @@ describe("KAI-281 canonical car option and display path", () => {
 
     expect(origin.cost.kind).toBe("bounded");
     if (origin.cost.kind === "bounded") {
-      expect(origin.cost.min).toBe(3250);
-      expect(origin.cost.max).toBeCloseTo(6350, 10);
+      expect(origin.cost.min).toBe(2750);
+      expect(origin.cost.max).toBeCloseTo(4750, 10);
     }
     expect(origin.evidence.tollsExcluded).toBe(true);
     expect(estimate.completeness).toBe("partial");

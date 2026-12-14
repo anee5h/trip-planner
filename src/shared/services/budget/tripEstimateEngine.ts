@@ -14,7 +14,7 @@
  *
  * Included in the traveller estimate:
  *   day trip: origin travel + local transport + admission + meals
- *   overnight: the same + party-total accommodation × nights
+ *   overnight: the same + room-scaled accommodation (ceil(party / 2) rooms) × nights
  *
  * Excluded: shopping, souvenirs, optional activities, cafe/snack buckets,
  * parking and contingency uplifts.
@@ -170,7 +170,7 @@ export const LOCAL_TRANSPORT_PROFILES = {
   special_access: [2000, 8000],
 } as const satisfies Record<string, PriceRange>;
 
-/** Party-total, per-night defaults. Lodging is never multiplied by party size. */
+/** Per-room, per-night defaults (1–2 travellers per room; scaled by rooms needed). */
 export const ACCOMMODATION_PROFILES = {
   economy: [6000, 12000],
   standard: [10000, 22000],
@@ -971,6 +971,7 @@ function mealsComponent(
 function accommodationComponent(
   nights: number,
   tier: BudgetTier,
+  partySize: number,
 ): { component: TripCostComponent; allowance?: AccommodationAllowance } {
   if (nights === 0) {
     return {
@@ -983,9 +984,13 @@ function accommodationComponent(
   }
 
   const range = ACCOMMODATION_PROFILES[tier];
+  const rooms = Math.max(1, Math.ceil(partySize / 2));
   const derivation = "model_estimate" as const;
 
-  const total: PriceRange = [range[0] * nights, range[1] * nights];
+  const total: PriceRange = [
+    range[0] * rooms * nights,
+    range[1] * rooms * nights,
+  ];
   return {
     component: component(
       { kind: "bounded", min: total[0], max: total[1] },
@@ -997,9 +1002,8 @@ function accommodationComponent(
         reason: "insufficient_model_evidence" as const,
       },
     ),
-    // The allowance is retained as the per-night party total. Do not put the
-    // multiplied party amount here: the number is already party-total.
-    allowance: { perNight: range[0], nights },
+    // The allowance is retained as the per-night room-scaled party total.
+    allowance: { perNight: range[0] * rooms, nights },
   };
 }
 
@@ -1172,7 +1176,7 @@ function calculate(context: TripEstimateContext): TripEstimateResult {
     partySize,
     mealDurationHours(context),
   );
-  const accommodation = accommodationComponent(nights, estimateTier);
+  const accommodation = accommodationComponent(nights, estimateTier, partySize);
   const components = [
     origin,
     admission,

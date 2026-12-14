@@ -275,7 +275,9 @@ export function calculatePersonalCarCost(
     ...(inputs.toll ? { toll: inputs.toll } : {}),
     parking: inputs.parking,
   };
-  const knownCost = sumRanges(inputs.fuel, inputs.parking);
+  // Parking is retained in `breakdown.parking` for optional reference only and
+  // is never folded into required `origin_travel` totals (exclusion policy).
+  const knownCost = inputs.fuel;
   const assumptionProvenance =
     options.assumptionProvenance ?? DEFAULT_PERSONAL_CAR_ASSUMPTION_PROVENANCE;
   if (!inputs.toll) {
@@ -294,7 +296,7 @@ export function calculatePersonalCarCost(
       tollsExcluded: true,
     };
   }
-  const total = sumRanges(inputs.fuel, inputs.toll, inputs.parking);
+  const total = sumRanges(inputs.fuel, inputs.toll);
   return {
     cost: { kind: "bounded", min: total[0], max: total[1] },
     breakdown,
@@ -358,12 +360,9 @@ export function calculateRentalCarCost(
     parking: inputs.parking,
     applicableFees,
   };
-  const knownCost = sumRanges(
-    rental,
-    inputs.fuel,
-    inputs.parking,
-    applicableFees,
-  );
+  // Parking is retained in `breakdown.parking` for optional reference only and
+  // is never folded into required `origin_travel` totals (exclusion policy).
+  const knownCost = sumRanges(rental, inputs.fuel, applicableFees);
   const assumptionProvenance =
     options.assumptionProvenance ?? DEFAULT_CAR_ASSUMPTION_PROVENANCE;
   if (!inputs.toll) {
@@ -383,13 +382,7 @@ export function calculateRentalCarCost(
       tollsExcluded: true,
     };
   }
-  const total = sumRanges(
-    rental,
-    inputs.fuel,
-    inputs.toll,
-    inputs.parking,
-    applicableFees,
-  );
+  const total = sumRanges(rental, inputs.fuel, inputs.toll, applicableFees);
   return {
     cost: { kind: "bounded", min: total[0], max: total[1] },
     breakdown,
