@@ -29,8 +29,8 @@ for (const route of ["/", "/ja/"]) {
         page.locator('[data-testid="home-value-proposition"] span.sm\\:hidden'),
       ).toHaveText(
         route === "/ja/"
-          ? "2泊3日まで。電車・バス・車で、移動時間と費用を見て選べます。"
-          : "Up to 3 days, by train, bus or car, with the real travel time and cost.",
+          ? "2泊3日まで。電車・バス・車で、移動時間と費用の目安を見て選べます。"
+          : "Estimate time and cost for up to 3 days by train, bus or car.",
       );
       await expect(
         page.locator('[data-testid="home-brand-association"]'),
@@ -94,3 +94,27 @@ for (const route of ["/", "/ja/"]) {
     }
   });
 }
+
+test("seasonal artwork leaves the phone planner clear and keeps its space on image failure", async ({
+  page,
+}) => {
+  const images: string[] = [];
+  await page.route("**/home/*.jpg", (route) => {
+    images.push(route.request().url());
+    return route.abort();
+  });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  const photo = page.locator("[data-season]");
+  await expect(photo).toBeHidden();
+  const date = page.locator("[data-home-date-control] button").first();
+  await expect(date).toHaveAccessibleName(/Choose travel date/);
+  await expect(date).toHaveCSS("width", "44px");
+  expect(images).toHaveLength(0);
+  await page.setViewportSize({ width: 1440, height: 960 });
+  await expect(photo).toBeVisible();
+  await expect.poll(() => images.length).toBe(1);
+  await expect(
+    page.getByRole("button", { name: "Find trips", exact: true }),
+  ).toBeInViewport();
+});
