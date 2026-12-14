@@ -15,6 +15,7 @@ import {
 } from "@/shared/services/budget/BudgetService";
 import { NoTripsMatch } from "./NoTripsMatch";
 import type { PlannerControlsState } from "@/shared/types/homePlannerState";
+import { formatOriginLocation } from "@/shared/utils/formatOriginLocation";
 import { useLocale } from "@/shared/context/LocaleContext";
 
 interface TopMatchesSectionProps {
@@ -44,10 +45,14 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
   const topMatches = recommendations.slice(0, 10);
   const isOvernight = isOvernightDuration(appliedState.tripDuration);
 
+  const station =
+    originLabel && locale === "ja"
+      ? formatOriginLocation(originLabel, locale).stationName
+      : originLabel;
   const headingText = originLabel
     ? t("home.resultsFromOrigin", {
         duration: t(`home.durations.${appliedState.tripDuration}`),
-        origin: originLabel,
+        origin: station === "現在地" ? originLabel : station,
       })
     : t("home.topMatchesForYou", {
         defaultValue: hasUserApplied

@@ -502,7 +502,7 @@ function HomeSurface() {
                   if (refineOpen) closeRefine();
                   else setRefineOpen(true);
                 }}
-                className="flex min-h-11 items-center justify-center gap-2 rounded-control border border-slate-200 px-4 text-sm font-semibold text-slate-800 focus-visible:outline-2 focus-visible:outline-emerald-700 dark:border-slate-700 dark:text-white"
+                className="flex min-h-11 items-center justify-center gap-1 whitespace-nowrap rounded-control border border-slate-200 px-1 text-[13px] sm:gap-2 sm:px-4 sm:text-sm font-semibold text-slate-800 focus-visible:outline-2 focus-visible:outline-emerald-700 dark:border-slate-700 dark:text-white"
               >
                 <SlidersHorizontal aria-hidden="true" className="size-4" />
                 {t("home.refine.button", { count: activeFilterCount })}

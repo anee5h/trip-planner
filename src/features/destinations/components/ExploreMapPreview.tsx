@@ -168,7 +168,7 @@ export default function ExploreMapPreview({
               destinationId={place.id}
               destinationName={name}
               variant="button"
-              className="h-8 text-xs font-semibold"
+              className="min-h-11 text-sm font-semibold"
               addLabel={t("ui.mapPreview.save")}
               removeLabel={t("ui.mapPreview.unsave")}
             />
