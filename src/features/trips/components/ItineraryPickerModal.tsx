@@ -375,7 +375,7 @@ export function ItineraryPickerModal({
       {/* Header */}
       <div className="p-4 sm:p-6 border-b border-slate-100 dark:border-slate-800/80 flex items-center justify-between bg-slate-50/70 dark:bg-slate-900/90">
         <div className="flex min-w-0 items-center gap-3">
-          <div className="p-2.5 bg-emerald-50 dark:bg-emerald-950/60 rounded-2xl text-emerald-700 dark:text-emerald-300 border border-emerald-100 dark:border-emerald-900/40">
+          <div className="p-2.5 bg-emerald-50 dark:bg-emerald-950/60 rounded-control text-emerald-700 dark:text-emerald-300 border border-emerald-100 dark:border-emerald-900/40">
             {payload.type === "destination" ? (
               <Calendar className="w-5 h-5" />
             ) : (
@@ -471,7 +471,7 @@ export function ItineraryPickerModal({
                 className="flex-1 bg-emerald-700 hover:bg-emerald-800 text-white rounded-xl text-xs font-bold"
               >
                 {isSubmitting ? (
-                  <Loader2 className="w-4 h-4 animate-spin mx-auto" />
+                  <Loader2 className="w-4 h-4 motion-safe:animate-spin mx-auto" />
                 ) : (
                   t("guestSave.create")
                 )}
@@ -499,7 +499,7 @@ export function ItineraryPickerModal({
                   key={trip.id}
                   onClick={() => handleSelectTrip(trip.id)}
                   disabled={isSubmitting}
-                  className="w-full flex items-center justify-between p-3.5 rounded-2xl border border-slate-200 dark:border-slate-800 hover:border-emerald-700 dark:hover:border-emerald-700 bg-white dark:bg-slate-900 transition-all text-left group disabled:opacity-50"
+                  className="w-full flex items-center justify-between p-3.5 rounded-control border border-slate-200 dark:border-slate-800 hover:border-emerald-700 dark:hover:border-emerald-700 bg-white dark:bg-slate-900 transition-colors text-left group disabled:opacity-50"
                 >
                   <div className="flex items-center gap-3 min-w-0 pr-2">
                     <MapPin className="w-4 h-4 text-slate-500 group-hover:text-emerald-500 shrink-0" />
