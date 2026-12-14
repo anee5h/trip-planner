@@ -142,6 +142,7 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
                 <HomeMatchCard
                   destination={dest}
                   rank={index + 1}
+                  isTopMatch
                   showRank={false}
                   featured={index === 0}
                   partySize={appliedState.partySize}

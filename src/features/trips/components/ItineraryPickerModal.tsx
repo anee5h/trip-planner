@@ -35,12 +35,14 @@ export type PendingItinerarySave =
 
 export interface ItineraryPickerModalProps {
   isOpen: boolean;
+  onTripCreated?: (destinationIds: string[]) => void;
   onClose: () => void;
   payload: PendingItinerarySave | null;
 }
 
 export function ItineraryPickerModal({
   isOpen,
+  onTripCreated,
   onClose,
   payload,
 }: ItineraryPickerModalProps) {
@@ -319,13 +321,13 @@ export function ItineraryPickerModal({
           },
         });
       } else {
-        const updated = addStopToTrip(created, {
+        currentTrip = addStopToTrip(created, {
           name: payload.destination.name,
           type: "destination",
           destinationId: payload.destination.id,
         });
 
-        updateTrip(created.id, { stops: updated.stops });
+        updateTrip(created.id, { stops: currentTrip.stops });
 
         toast.success(
           t("guestSave.added", {
@@ -343,6 +345,11 @@ export function ItineraryPickerModal({
         );
       }
 
+      onTripCreated?.(
+        currentTrip.stops.flatMap((stop) =>
+          stop.destinationId ? [stop.destinationId] : [],
+        ),
+      );
       offerPlanSync();
       handleClose();
     } catch (err) {

@@ -1,4 +1,9 @@
 import {
+  recordRecommendationAction,
+  recordRankedTripCreation,
+  type RankedPlace,
+} from "@/shared/services/analytics/RecommendationActions";
+import {
   DestinationDetailOverview,
   DestinationDetailHubDiscovery,
   DestinationDetailGoNext,
@@ -336,6 +341,7 @@ export default function DestinationDetails() {
     updateTripContext,
   } = useOptionalTripContext();
   const navState = location.state as {
+    rankedPlace?: RankedPlace;
     carMode?: string;
     publicModes?: string[];
     transportMode?: string;
@@ -356,6 +362,8 @@ export default function DestinationDetails() {
     /** Route-scoped origin forwarded from seasonal guides (never overwrites saved home station). */
     originOverride?: { name: string; lat: number; lng: number };
   } | null;
+  const rankedPlace =
+    navState?.rankedPlace?.placeId === id ? navState?.rankedPlace : undefined;
   const [partySizeOverride, setPartySizeOverride] = useState<{
     destinationId: string;
     value: number;
@@ -2044,6 +2052,7 @@ export default function DestinationDetails() {
                 {copy.addToItinerary}
               </button>
               <BucketListButton
+                onSaved={() => recordRecommendationAction("save", rankedPlace)}
                 destinationId={destination.id}
                 destinationName={localizedDestination?.name || destination.name}
                 variant="chip"
@@ -2369,6 +2378,9 @@ export default function DestinationDetails() {
       {destination && (
         <>
           <ItineraryPickerModal
+            onTripCreated={(destinationIds) =>
+              recordRankedTripCreation(rankedPlace, destinationIds)
+            }
             isOpen={pendingSave !== null}
             onClose={() => setPendingSave(null)}
             payload={pendingSave}
