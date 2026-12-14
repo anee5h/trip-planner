@@ -348,4 +348,94 @@ describe("TripDetails — Japanese Localization", () => {
     });
     expect(onUpdateTrip).toHaveBeenCalledWith({ title: "Tokyo Weekend Trip" });
   });
+
+  it("preserves unsaved journal drafts when renaming the same trip and ignores IME composition keys", () => {
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    let currentTrip: Trip = {
+      ...mockTrip,
+      title: "Weekend",
+      journalNotes: "",
+    };
+    const renderTrip = () => {
+      root!.render(
+        <MemoryRouter>
+          <TripDetails
+            trip={currentTrip}
+            onBack={vi.fn()}
+            onUpdateTrip={(updates) => {
+              currentTrip = { ...currentTrip, ...updates };
+              renderTrip();
+            }}
+            onAddStop={vi.fn()}
+            onRemoveStop={vi.fn()}
+            onReorderStops={vi.fn()}
+          />
+        </MemoryRouter>,
+      );
+    };
+
+    act(() => renderTrip());
+
+    const textarea = host!.querySelector<HTMLTextAreaElement>("textarea")!;
+    expect(textarea).not.toBeNull();
+    const setTextareaValue = Object.getOwnPropertyDescriptor(
+      HTMLTextAreaElement.prototype,
+      "value",
+    )!.set!;
+    act(() => {
+      setTextareaValue.call(textarea, "Shinkansen seat 4E");
+      textarea.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+    expect(textarea.value).toBe("Shinkansen seat 4E");
+
+    act(() => {
+      host!
+        .querySelector<HTMLButtonElement>('button[aria-label="名前を変更"]')!
+        .click();
+    });
+    const titleInput = host!.querySelector<HTMLInputElement>(
+      "#trip-details-title",
+    )!;
+    const setInputValue = Object.getOwnPropertyDescriptor(
+      HTMLInputElement.prototype,
+      "value",
+    )!.set!;
+    act(() => {
+      setInputValue.call(titleInput, "京都の週末");
+      titleInput.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+
+    // IME Enter/Escape must not commit or cancel the title edit.
+    act(() => {
+      titleInput.dispatchEvent(
+        new KeyboardEvent("keydown", {
+          key: "Enter",
+          isComposing: true,
+          bubbles: true,
+        }),
+      );
+      titleInput.dispatchEvent(
+        new KeyboardEvent("keydown", {
+          key: "Escape",
+          isComposing: true,
+          bubbles: true,
+        }),
+      );
+    });
+    expect(host!.querySelector("#trip-details-title")).not.toBeNull();
+    expect(currentTrip.title).toBe("Weekend");
+
+    // Non-composing Enter commits the rename without clearing the journal draft.
+    act(() => {
+      titleInput.dispatchEvent(
+        new KeyboardEvent("keydown", { key: "Enter", bubbles: true }),
+      );
+    });
+    expect(currentTrip.title).toBe("京都の週末");
+    expect(host!.querySelector<HTMLTextAreaElement>("textarea")!.value).toBe(
+      "Shinkansen seat 4E",
+    );
+  });
 });

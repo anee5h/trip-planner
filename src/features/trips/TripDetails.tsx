@@ -73,9 +73,12 @@ export default function TripDetails({
 
   useEffect(() => {
     setTitleInput(trip.title);
-    setJournal(trip.journalNotes || "");
     setIsEditingTitle(false);
-  }, [trip.id, trip.title, trip.journalNotes]);
+  }, [trip.id, trip.title]);
+
+  useEffect(() => {
+    setJournal(trip.journalNotes || "");
+  }, [trip.id, trip.journalNotes]);
 
   useEffect(() => {
     if (!isMoreActionsOpen) return;
@@ -242,6 +245,11 @@ export default function TripDetails({
                 value={titleInput}
                 onChange={(e) => setTitleInput(e.target.value)}
                 onKeyDown={(e) => {
+                  if (
+                    e.nativeEvent.isComposing ||
+                    e.nativeEvent.keyCode === 229
+                  )
+                    return;
                   if (e.key === "Enter") {
                     e.preventDefault();
                     handleSaveTitle();
