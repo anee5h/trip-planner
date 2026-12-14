@@ -25,7 +25,6 @@ const JOURNEY_COPY: Record<
     topMatches: string;
     duration: string;
     overnight: string;
-    logistics: string;
     customize: RegExp;
     generate: RegExp;
     save: RegExp;
@@ -40,7 +39,6 @@ const JOURNEY_COPY: Record<
     topMatches: "Top matches for you",
     duration: "Duration",
     overnight: "2 days / 1 night",
-    logistics: "Logistics",
     customize: /Customize/,
     generate: /Generate Plan/,
     save: /Save Plan to Itinerary/,
@@ -54,7 +52,6 @@ const JOURNEY_COPY: Record<
     topMatches: "あなたへのおすすめ",
     duration: "時間",
     overnight: "1泊2日",
-    logistics: "交通・行き方",
     customize: /カスタマイズ/,
     generate: /プランを生成/,
     save: /旅程に登録/,
@@ -140,9 +137,7 @@ async function generateItinerary(page: Page, locale: Locale) {
   // KAI-439b: transport sits in the cost tab; the cost breakdown and planner
   // sit in the Day plan tab.
   await page.locator("#detail-tab-cost").click();
-  await expect(
-    page.getByRole("tabpanel", { name: copy.logistics, exact: true }),
-  ).toBeVisible();
+  await expect(page.locator("#detail-panel-cost")).toBeVisible();
   await page.locator("#detail-tab-plan").click();
   await expect(page.getByTestId("trip-cost-breakdown")).toBeVisible();
 

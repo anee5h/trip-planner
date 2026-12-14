@@ -41,12 +41,9 @@ test("KAI-278 Personal Car handoff uses the displayed driving journey endpoint",
   expect(url.searchParams.get("destination")).toBe("35.2324,139.1069");
 
   await page.locator("#detail-tab-cost").click();
-  const logistics = page.getByRole("tabpanel", {
-    name: "Logistics",
-    exact: true,
-  });
+  const costPanel = page.locator("#detail-panel-cost");
   await expect(
-    logistics.getByText("Personal Car", { exact: true }),
+    costPanel.getByText("Personal Car", { exact: true }),
   ).toBeVisible();
 });
 

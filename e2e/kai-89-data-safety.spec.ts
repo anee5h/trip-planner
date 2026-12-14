@@ -224,20 +224,29 @@ test.describe("KAI-89 rendered data safety", () => {
     }
   });
 
-  test("verified rating evidence keeps the experience tab but no overall score", async ({
+  test("verified rating evidence keeps the Getting there & cost section free of subjective ratings tabs and overall score", async ({
     page,
   }) => {
-    // yokohama-city has ratingMetadata high/manual: the legacy experience
-    // ratings tab (a separate evidence family) stays visible, while the
-    // overall destination score is hidden.
     await page.goto("/destinations/yokohama-city");
     await expect(page.locator("main")).toBeVisible();
+    await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
     await expect(
       page.locator('[data-testid="destination-detail-score"]'),
     ).toHaveCount(0);
     await page.locator("#detail-tab-cost").click();
+    await expect(page.locator("#detail-tab-cost")).toHaveAttribute(
+      "aria-selected",
+      "true",
+    );
     await expect(
       page.getByRole("tab", { name: "Detailed Ratings" }),
+    ).toHaveCount(0);
+    await expect(
+      page.getByRole("tab", { name: "Why This Matches You" }),
+    ).toHaveCount(0);
+    await expect(page.getByRole("tab", { name: "Logistics" })).toHaveCount(0);
+    await expect(
+      page.getByText("More practical information", { exact: true }),
     ).toBeVisible();
     await assertVisibleDataIsSafe(page);
   });

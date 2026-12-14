@@ -22,7 +22,6 @@ const COPY = {
   bus: "Bus",
   rentalCar: "Rental Car",
   travelTime: "Travel time",
-  logistics: "Logistics",
 } as const;
 
 async function mockWeather(page: Page) {
@@ -192,15 +191,12 @@ test("KAI-275 Personal-Car-only survives Home → View more → Explore → Dest
   await page.waitForURL(/\/destinations\/[^?]/);
   await page.locator("#detail-tab-cost").click();
 
-  // 5. The Logistics travel-time panel preserves the Personal-Car-only
+  // 5. The Getting there & cost panel preserves the Personal-Car-only
   //    universe: Personal Car row present (rough estimate), and no
   //    Train/Shinkansen/Bus/Rental Car rows.
-  const logisticsPanel = page.getByRole("tabpanel", {
-    name: COPY.logistics,
-    exact: true,
-  });
+  const costPanel = page.locator("#detail-panel-cost");
   await expect(
-    logisticsPanel.getByText(COPY.personalCar, { exact: true }),
+    costPanel.getByText(COPY.personalCar, { exact: true }),
   ).toBeVisible();
   for (const absent of [
     COPY.train,
@@ -208,8 +204,6 @@ test("KAI-275 Personal-Car-only survives Home → View more → Explore → Dest
     COPY.bus,
     COPY.rentalCar,
   ]) {
-    await expect(logisticsPanel.getByText(absent, { exact: true })).toHaveCount(
-      0,
-    );
+    await expect(costPanel.getByText(absent, { exact: true })).toHaveCount(0);
   }
 });
