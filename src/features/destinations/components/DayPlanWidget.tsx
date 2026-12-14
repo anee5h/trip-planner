@@ -21,6 +21,8 @@ import {
 } from "@/shared/services/recommendation/DayPlanGeneratorService";
 import { toast } from "sonner";
 import { Card, CardContent } from "@/shared/components/ui/card";
+import { getPhotoCredit } from "@/shared/utils/photoCredit";
+import { PhotoCredit } from "./PhotoCredit";
 import { Button } from "@/shared/components/ui/button";
 import { Badge } from "@/shared/components/ui/badge";
 import {
@@ -565,7 +567,7 @@ export function DayPlanWidget({
     : t("destination.dayPlan.visitDurationUnavailable", { lng: locale });
 
   return (
-    <Card className="w-full border-0 bg-transparent shadow-none dark:bg-transparent focus:outline-none focus:ring-2 focus:ring-emerald-500/50">
+    <Card className="w-full overflow-hidden border-0 bg-transparent shadow-none dark:bg-transparent focus:outline-none focus:ring-2 focus:ring-emerald-500/50">
       {hasGenerated && generatedPlan && !generatedPlan.isUnfeasible && (
         <div className="flex items-center gap-2 border-b border-slate-100 bg-slate-50/80 px-5 py-3 text-xs font-bold text-slate-700 dark:border-slate-800 dark:bg-slate-950/80 dark:text-slate-300 sm:px-6">
           <Clock className="size-4 text-emerald-700 dark:text-emerald-300" />
@@ -1151,6 +1153,18 @@ export function DayPlanWidget({
                         .findIndex((s: DayPlanStep) => s.id === step.id);
 
                       if (step.type === "destination") {
+                        const stopPhotoUrl = step.destination?.heroImage;
+                        const stopPhotoCredit = stopPhotoUrl
+                          ? getPhotoCredit(
+                              step.destination?.imageMetadata,
+                              stopPhotoUrl,
+                            )
+                          : null;
+                        const showStopPhoto = Boolean(
+                          stopPhotoUrl &&
+                          (stopPhotoCredit ||
+                            !stopPhotoUrl.includes("wikimedia.org")),
+                        );
                         return (
                           <div
                             key={step.id}
@@ -1160,12 +1174,12 @@ export function DayPlanWidget({
                               <span className="text-sm tabular-nums font-semibold text-slate-600 dark:text-slate-300 shrink-0">
                                 {step.startTime}
                               </span>
-                              {step.destination?.heroImage && (
+                              {showStopPhoto && stopPhotoUrl && (
                                 <img
                                   loading="lazy"
                                   className="size-12 rounded-control object-cover sm:size-16"
                                   alt=""
-                                  src={step.destination.heroImage}
+                                  src={stopPhotoUrl}
                                 />
                               )}
                               <div className="space-y-1 min-w-0 flex-1">
@@ -1219,6 +1233,12 @@ export function DayPlanWidget({
                                     )}
                                     locale={locale}
                                     className="mt-1"
+                                  />
+                                )}
+                                {showStopPhoto && stopPhotoCredit && (
+                                  <PhotoCredit
+                                    credit={stopPhotoCredit}
+                                    tone="surface"
                                   />
                                 )}
                               </div>

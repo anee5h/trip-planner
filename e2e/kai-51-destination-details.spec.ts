@@ -280,3 +280,15 @@ test("Hino shows local sights in Overview and neighboring hubs and sights on its
     await expect(map.getByAltText(name, { exact: true })).toHaveCount(1);
   }
 });
+
+test("a sight keeps the day plan link without a destination-wide estimate", async ({
+  page,
+}) => {
+  await page.goto("/destinations/tama-zoological-park");
+  await page.locator("#detail-tab-cost").click();
+  const panel = page.locator("#detail-panel-cost");
+  await expect(
+    panel.getByRole("button", { name: "View day plan" }),
+  ).toBeVisible();
+  await expect(panel.getByText(/Trip estimate for/)).toHaveCount(0);
+});

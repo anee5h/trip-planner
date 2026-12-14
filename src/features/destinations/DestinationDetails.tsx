@@ -2257,7 +2257,7 @@ export default function DestinationDetails() {
             <DestinationDetailBeforeYouGo
               tripSummary={
                 <div className="flex min-w-0 flex-col gap-4 self-start rounded-card bg-slate-100 p-5 dark:bg-slate-900 sm:p-7">
-                  {heroCostLabel && (
+                  {!isPlace && heroCostLabel && (
                     <div>
                       <p className="text-sm font-semibold">
                         {t("destination.tabs.estimate", { count: partySize })}

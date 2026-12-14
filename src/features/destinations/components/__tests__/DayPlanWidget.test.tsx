@@ -249,6 +249,63 @@ describe("DayPlanGeneratorService - Disclosures & Hub Routing", () => {
     expect(host.textContent).not.toContain("Approx. ¥3.2k–7.2k");
   });
 
+  it("renders photo credit for attributed Wikimedia stop photos and omits unattributed Wikimedia photos", () => {
+    const creditedUrl =
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Ueno_Park.jpg/800px-Ueno_Park.jpg";
+    const creditedPoi = {
+      ...mockPoi1,
+      heroImage: creditedUrl,
+      imageMetadata: {
+        attribution: "Taro Yamada",
+        license: "CC BY-SA 4.0",
+        sourceUrl: "https://commons.wikimedia.org/wiki/File:Ueno_Park.jpg",
+      },
+    } as Destination;
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    act(() => {
+      root!.render(
+        <MemoryRouter>
+          <DayPlanWidget destination={creditedPoi} />
+        </MemoryRouter>,
+      );
+    });
+    act(() => {
+      Array.from(host!.querySelectorAll("button"))
+        .find((button) => button.textContent?.includes("Create day plan"))
+        ?.click();
+    });
+
+    expect(host.querySelector(`img[src="${creditedUrl}"]`)).not.toBeNull();
+    const credit = host.querySelector("[data-photo-credit]");
+    expect(credit?.textContent).toContain("Taro Yamada");
+    expect(credit?.textContent).toContain("CC BY-SA 4.0");
+
+    const uncreditedUrl =
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Uncredited.jpg/800px-Uncredited.jpg";
+    const uncreditedPoi = {
+      ...mockPoi1,
+      id: "poi-uncredited",
+      heroImage: uncreditedUrl,
+      imageMetadata: undefined,
+    } as Destination;
+    act(() => {
+      root!.render(
+        <MemoryRouter>
+          <DayPlanWidget destination={uncreditedPoi} />
+        </MemoryRouter>,
+      );
+    });
+    act(() => {
+      Array.from(host!.querySelectorAll("button"))
+        .find((button) => button.textContent?.includes("Create day plan"))
+        ?.click();
+    });
+
+    expect(host.querySelector(`img[src="${uncreditedUrl}"]`)).toBeNull();
+  });
+
   it("shows visit duration as unavailable when curated hours are missing", () => {
     const destinationWithoutHours = {
       ...mockPoi1,
