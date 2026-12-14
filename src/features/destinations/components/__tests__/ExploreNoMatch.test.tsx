@@ -40,7 +40,7 @@ function render(count: number) {
 }
 
 describe("ExploreNoMatch closest match", () => {
-  it("says 'place' for one and 'places' for several, and keeps the query on the link", async () => {
+  it("says 'place' for one and 'places' for several, and keeps the URL clean (query rides in router state)", async () => {
     await i18n.changeLanguage("en");
     const one = render(1);
     expect(one.textContent).toContain(
@@ -51,6 +51,6 @@ describe("ExploreNoMatch closest match", () => {
       "7 places match if you clear the search",
     );
     const link = many.querySelector("a")!;
-    expect(link.getAttribute("href")).toBe("/destinations/ueno-zoo?q=zzz");
+    expect(link.getAttribute("href")).toBe("/destinations/ueno-zoo");
   });
 });

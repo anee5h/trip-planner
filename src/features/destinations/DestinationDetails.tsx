@@ -8,6 +8,7 @@ import {
   DestinationDetailHubDiscovery,
   DestinationDetailGoNext,
 } from "./DestinationDetailOverview";
+import { exploreSearchOf } from "@/features/destinations/destinationSearchParams";
 import {
   DestinationDetailPlanTrip,
   DestinationDetailBeforeYouGo,
@@ -349,7 +350,10 @@ export default function DestinationDetails() {
     duration?: TripDuration;
     /** Route-scoped origin forwarded from seasonal guides (never overwrites saved home station). */
     originOverride?: { name: string; lat: number; lng: number };
+    /** Explore filter query to restore on Back (kept out of the URL). */
+    exploreSearch?: string;
   } | null;
+  const exploreSearch = exploreSearchOf(location);
   const rankedPlace =
     navState?.rankedPlace?.placeId === id ? navState?.rankedPlace : undefined;
   const [partySizeOverride, setPartySizeOverride] = useState<{
@@ -1521,7 +1525,7 @@ export default function DestinationDetails() {
     return (
       <div className="container mx-auto px-4 py-20 text-center">
         <h1 className="text-3xl font-bold mb-4">{copy.notFound}</h1>
-        <Link to={{ pathname: "/destinations", search: location.search }}>
+        <Link to={{ pathname: "/destinations", search: exploreSearch }}>
           <Button>{copy.back}</Button>
         </Link>
       </div>
@@ -1768,7 +1772,7 @@ export default function DestinationDetails() {
           {/* Top Header Bar for Back & Action Buttons */}
           <div className="absolute top-0 left-0 right-0 p-4 z-20 flex items-center justify-between pointer-events-none">
             <Link
-              to={{ pathname: "/destinations", search: location.search }}
+              to={{ pathname: "/destinations", search: exploreSearch }}
               className="hidden md:inline-flex pointer-events-auto items-center text-xs font-semibold px-3 py-1.5 rounded-full bg-black/50 hover:bg-black/70 text-slate-100 backdrop-blur-md border border-white/20 transition-all shadow-md"
             >
               <ArrowLeft className="w-3.5 h-3.5 mr-1" />
@@ -1911,8 +1915,8 @@ export default function DestinationDetails() {
             <Link
               to={{
                 pathname: `/destinations/${placeParent.id}`,
-                search: location.search,
               }}
+              state={{ exploreSearch }}
               data-testid="destination-part-of"
               className="mb-3 inline-flex min-h-8 items-center text-sm font-semibold text-emerald-700 dark:text-emerald-300 underline underline-offset-2 focus-visible:outline-2 focus-visible:outline-emerald-300"
             >
@@ -2211,9 +2215,9 @@ export default function DestinationDetails() {
               <Link
                 to={{
                   pathname: `/destinations/${placeParent.id}`,
-                  search: location.search,
                   hash: "#plan-this-trip",
                 }}
+                state={{ exploreSearch }}
                 data-testid="destination-make-it-a-day"
                 className="block rounded-xl border border-slate-200 bg-white p-4 hover:border-emerald-300 focus-visible:outline-2 focus-visible:outline-emerald-700 dark:border-slate-800 dark:bg-slate-900"
               >

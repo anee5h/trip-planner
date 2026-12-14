@@ -158,4 +158,58 @@ describe("DestinationCard New Year closure notices (KAI-330)", () => {
       travelDate: "2026-12-28",
     });
   });
+  it("keeps the destination URL clean and forwards the Explore query through a hub (second click)", async () => {
+    let seen: {
+      path: string;
+      state: { exploreSearch?: string } | null;
+    } | null = null;
+    function CaptureDetails() {
+      const location = useLocation();
+      seen = {
+        path: `${location.pathname}${location.search}`,
+        state: location.state as { exploreSearch?: string } | null,
+      };
+      return <div data-testid="details-route" />;
+    }
+
+    // Arrived at a hub from Explore: URL query is empty, query rides in state.
+    await act(async () => {
+      root.render(
+        <MemoryRouter
+          initialEntries={[
+            {
+              pathname: "/destinations/some-hub",
+              state: { exploreSearch: "?city=kyoto" },
+            },
+          ]}
+        >
+          <Routes>
+            <Route
+              path="/destinations/some-hub"
+              element={
+                <DestinationCard
+                  destination={museumDestination}
+                  duration="fullDay"
+                />
+              }
+            />
+            <Route path="/destinations/:id" element={<CaptureDetails />} />
+          </Routes>
+        </MemoryRouter>,
+      );
+    });
+
+    await act(async () => {
+      host
+        .querySelector<HTMLAnchorElement>(
+          'a[href="/destinations/test-museum"]',
+        )!
+        .click();
+    });
+
+    expect(seen).toEqual({
+      path: "/destinations/test-museum",
+      state: expect.objectContaining({ exploreSearch: "?city=kyoto" }),
+    });
+  });
 });
