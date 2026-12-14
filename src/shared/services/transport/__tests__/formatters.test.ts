@@ -64,6 +64,8 @@ describe("formatTravelEstimateLabel", () => {
       formatTransportTime([42.333333333333336, 42.333333333333336], "en"),
     ).toBe("42 min");
     expect(formatTransportTime([59.6, 59.6], "en")).toBe("1h");
+    expect(formatTransportTime([0.3, 0.3], "en")).toBe("1 min");
+    expect(formatTransportTime([0.3, 0.3], "ja")).toBe("1分");
     expect(formatTransportTime([25.4, 48.7], "en")).toBe("25–49 min");
     expect(formatWeekendMinutes(131.53833333333333, "en")).toBe("2h 12m");
     expect(formatWeekendMinutes(131.53833333333333, "ja")).toBe("2時間12分");

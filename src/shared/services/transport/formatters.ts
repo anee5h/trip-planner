@@ -16,8 +16,10 @@ export function formatTransportTime(
     return isJa ? "所要時間不明" : "Travel time unavailable";
   }
 
-  const min = Math.round(range[0]);
-  const max = Math.max(min, Math.round(range[1]));
+  const roundMinutes = (value: number): number =>
+    value > 0 ? Math.max(1, Math.round(value)) : 0;
+  const min = roundMinutes(range[0]);
+  const max = Math.max(min, roundMinutes(range[1]));
 
   const formatSingle = (mins: number): string => {
     if (mins < 60) {

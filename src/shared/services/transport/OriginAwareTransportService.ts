@@ -842,13 +842,11 @@ export function getOriginAwareTransportEstimate(
         hasUsableCarRoute(route) &&
         hasUsableCarRoute(returnRoute)
       ) {
-        const outboundMinutes = Math.round(route.durationMinutes!);
-        const roundTripMinutes = Math.round(
-          route.durationMinutes! + returnRoute.durationMinutes!,
-        );
+        const roundTripMinutes =
+          route.durationMinutes! + returnRoute.durationMinutes!;
         estimate = {
           mode: mode as TransportMode,
-          timeRange: [outboundMinutes, outboundMinutes],
+          timeRange: [route.durationMinutes!, route.durationMinutes!],
           roundTripTimeRange: [roundTripMinutes, roundTripMinutes],
           source: "verified_car_route",
           estimateSource: "routed",
