@@ -23,7 +23,7 @@ export function localePathPrefix(locale: PageLocale): string {
 
 /** The app shell defaults (index.html) — restored when leaving a
  *  destination so stale localized metadata never outlives the route. */
-export const DEFAULT_PAGE_TITLE = "Meguruto: めぐると、見つかる。";
+export const DEFAULT_PAGE_TITLE = "Meguruto（メグルト）| Japan trip planner";
 export const DEFAULT_PAGE_DESCRIPTION =
   "Discover short outings and overnight trips that fit your time, budget, weather, and travel style.";
 

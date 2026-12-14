@@ -3,6 +3,7 @@ import {
   DEFAULT_DESTINATION_EXPLORER_STATE,
   applyTripContextBudgetToExplorerState,
   budgetParamsPresent,
+  exploreSearchOf,
   hasRestrictedTransportSelection,
   parseDestinationSearchParams,
   serializeDestinationSearchParams,
@@ -649,5 +650,17 @@ describe("KAI-279 Explore budget hydration from TripContext", () => {
     });
     expect(hydrated.budgetTier).toBe("any");
     expect(hydrated.budgetKind).toBe("preset");
+  });
+});
+
+describe("exploreSearchOf", () => {
+  it("prefers the router-state query and falls back to the URL query", () => {
+    expect(
+      exploreSearchOf({ search: "", state: { exploreSearch: "?city=tokyo" } }),
+    ).toBe("?city=tokyo");
+    expect(exploreSearchOf({ search: "?q=a", state: null })).toBe("?q=a");
+    expect(exploreSearchOf({ search: "?q=a", state: { exploreSearch: 1 } })).toBe(
+      "?q=a",
+    );
   });
 });

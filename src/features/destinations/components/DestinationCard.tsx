@@ -1296,12 +1296,13 @@ function DestinationCard({
               ? virtualGroup.href
               : wardGroup
                 ? buildTokyoWardsLink(wardGroup.wardHubIds, duration)
-                : {
-                    pathname: `/destinations/${destination.id}`,
-                    search: location.search,
-                  }
+                : `/destinations/${destination.id}`
           }
-          state={linkState}
+          state={
+            virtualGroup || wardGroup || !location.search
+              ? linkState
+              : { ...linkState, exploreSearch: location.search }
+          }
           className="ml-auto"
           onClick={() =>
             recommendationAnalytics.trackClick(destination.id, rank)

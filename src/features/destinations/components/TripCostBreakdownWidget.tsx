@@ -46,6 +46,7 @@ import type {
 import { getTripNights, type TripDuration } from "@/shared/types/tripDuration";
 import { photoSubject } from "@/shared/utils/photoCredit";
 import type { BudgetTier } from "@/shared/types/planner";
+import { exploreSearchOf } from "@/features/destinations/destinationSearchParams";
 
 export interface TripCostBreakdownWidgetProps {
   destination: Destination;
@@ -1121,9 +1122,9 @@ export function TripCostBreakdownWidget({
                         key={alt.id}
                         to={{
                           pathname: `/destinations/${alt.id}`,
-                          search: location.search,
                         }}
                         state={{
+                          exploreSearch: exploreSearchOf(location),
                           ...(carMode !== undefined ? { carMode } : {}),
                           ...(publicModes !== undefined ? { publicModes } : {}),
                           ...(activeTransportMode

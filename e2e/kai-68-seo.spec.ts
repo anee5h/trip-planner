@@ -91,7 +91,7 @@ test.describe("KAI-68 destination deep-link + title sync", () => {
     await page.goto("/");
     await expect
       .poll(() => page.title())
-      .toBe("Meguruto: めぐると、見つかる。");
+      .toBe("Meguruto（メグルト）| Japan trip planner");
 
     // Client-side navigation (React Router) into a destination sets
     // localized metadata.
@@ -101,7 +101,7 @@ test.describe("KAI-68 destination deep-link + title sync", () => {
     await expect(page).toHaveURL(/\/destinations\/.+/);
     await expect
       .poll(() => page.title())
-      .not.toBe("Meguruto: めぐると、見つかる。");
+      .not.toBe("Meguruto（メグルト）| Japan trip planner");
     await expect.poll(() => page.title()).toContain("| Meguruto");
     const destinationDescription = await page
       .locator('meta[name="description"]')
@@ -116,7 +116,7 @@ test.describe("KAI-68 destination deep-link + title sync", () => {
     await expect(page).toHaveURL(/\/$/);
     await expect
       .poll(() => page.title())
-      .toBe("Meguruto: めぐると、見つかる。");
+      .toBe("Meguruto（メグルト）| Japan trip planner");
     const description = await page
       .locator('meta[name="description"]')
       .getAttribute("content");

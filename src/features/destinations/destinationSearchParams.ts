@@ -413,3 +413,18 @@ export function serializePlannerSearchParams(input: {
   if (input.date) params.set("date", input.date);
   return params.toString();
 }
+
+/**
+ * Explore filter query a destination link came from. Destination URLs stay
+ * clean (no filter query string for crawlers to enumerate); the filter query
+ * rides in router state so "Back" can still restore the Explore filters.
+ */
+export function exploreSearchOf(location: {
+  search: string;
+  state?: unknown;
+}): string {
+  const state = location.state as { exploreSearch?: unknown } | null;
+  return typeof state?.exploreSearch === "string"
+    ? state.exploreSearch
+    : location.search;
+}
