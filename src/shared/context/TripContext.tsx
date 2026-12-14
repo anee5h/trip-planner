@@ -334,7 +334,15 @@ export function tripContextFromRouteState(state: unknown): TripContextPatch {
   ) {
     patch.carMode = source.carMode;
   }
-  if (source.budget !== undefined) {
+  if (
+    source.budgetTier === "economy" ||
+    source.budgetTier === "standard" ||
+    source.budgetTier === "comfortable"
+  ) {
+    patch.budget = { kind: "preset", preset: source.budgetTier };
+  } else if (source.budgetTier === "luxury") {
+    patch.budget = { kind: "none" };
+  } else if (source.budget !== undefined) {
     patch.budget = normalizeTripBudget(source.budget);
   }
   if (typeof source.destinationId === "string")

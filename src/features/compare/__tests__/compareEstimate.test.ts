@@ -1,7 +1,10 @@
 import { beforeAll, describe, expect, it } from "vitest";
 import { loadDestinationsIndex } from "@/shared/services/place/PlaceCatalog";
 import { calculateTripEstimate } from "@/shared/services/budget/tripEstimateEngine";
-import type { TripContext } from "@/shared/context/TripContext";
+import {
+  tripContextFromRouteState,
+  type TripContext,
+} from "@/shared/context/TripContext";
 import { resolveCompareEstimate } from "../compareEstimate";
 import { resolveChildCount } from "@/shared/utils/tripComposition";
 
@@ -81,6 +84,25 @@ describe("resolveCompareEstimate", () => {
 
     expect(economy.total).toEqual(expectedEconomy.total);
     expect(economy.total!.max).toBeLessThan(comfortable.total!.max);
+  });
+
+  it("tripContextFromRouteState preserves preset budgetTier without misclassifying equal custom caps", () => {
+    const presetPatch = tripContextFromRouteState({
+      budgetTier: "comfortable",
+      budget: 200000,
+    });
+    expect(presetPatch.budget).toEqual({
+      kind: "preset",
+      preset: "comfortable",
+    });
+
+    const customPatch = tripContextFromRouteState({
+      budget: 200000,
+    });
+    expect(customPatch.budget).toEqual({
+      kind: "custom",
+      cap: 200000,
+    });
   });
 
   it("keeps Ueno party size 4 and train context on the canonical engine", () => {
