@@ -8,20 +8,12 @@ import type { BudgetTier } from "@/shared/types/planner";
 import { type PendingItinerarySave } from "@/features/trips/components/ItineraryPickerModal";
 import { DestinationPlanningSection } from "./components/DestinationPlanningSection";
 import { JAPAN_TIME_ZONE } from "@/shared/utils/season";
-import {
-  WalkingIntensityRow,
-  WalkabilityRatingItem,
-} from "./components/DestinationWalkingRatings";
+import { WalkingIntensityRow } from "./components/DestinationWalkingRatings";
 import {
   Clock,
-  JapaneseYen,
   ThermometerSun,
-  Heart,
   Umbrella,
-  Camera,
-  Coffee,
   Info,
-  Utensils,
   Cloud,
   CloudRain,
   CloudSnow,
@@ -35,26 +27,8 @@ import {
   CheckCircle2,
   ChevronDown,
   Plane,
-  Users,
-  Leaf,
-  Landmark,
-  Flower2,
-  Snowflake,
 } from "lucide-react";
 import { formatTravelEstimateLabel } from "@/shared/services/transport/formatters";
-import { useLocale } from "@/shared/context/LocaleContext";
-import { localizePlaceLabel } from "@/shared/utils/placeLabels";
-import {
-  localizeRecommendationPreference,
-  localizeRecommendationReason,
-} from "@/shared/utils/recommendationLabels";
-import { Badge } from "@/shared/components/ui/badge";
-import {
-  Tabs,
-  TabsContent,
-  TabsList,
-  TabsTrigger,
-} from "@/shared/components/ui/tabs";
 import { Card, CardContent } from "@/shared/components/ui/card";
 import { getWeatherDescription } from "@/shared/hooks/useWeather";
 import RainPlanBRecommendations from "./components/RainPlanBRecommendations";
@@ -62,7 +36,6 @@ import type { AppLocale } from "@/shared/context/LocaleContext";
 import type { Dispatch, SetStateAction } from "react";
 import type { CarRoundTripRoute } from "@/shared/services/transport/CarRouteProvider";
 import type { PersonalCarCostOptions } from "@/shared/services/transport/carCostV2";
-import type { RecommendationMatch } from "@/shared/services/recommendation/RecommendationTypes";
 import type { EstimatedTransportEstimate } from "@/shared/services/transport/OriginAwareTransportService";
 import type { Journey } from "@/shared/types/journey";
 import type { TransportEstimate } from "@/shared/services/transport/types";
@@ -97,29 +70,6 @@ function comfortFieldIsDerived(
   return meta?.derivedFields === undefined
     ? true
     : meta.derivedFields.includes(field);
-}
-
-function RatingItem({
-  icon: Icon,
-  label,
-  value,
-}: {
-  icon: any;
-  label: string;
-  value: number;
-}) {
-  const { locale } = useLocale();
-  return (
-    <div className="flex flex-col items-center text-center p-4 rounded-xl bg-slate-50 dark:bg-slate-800/50">
-      <Icon className="w-6 h-6 text-emerald-700 mb-2" />
-      <span className="text-sm font-medium text-slate-500 dark:text-slate-300">
-        {localizePlaceLabel(label, locale)}
-      </span>
-      <span className="text-xl font-bold text-slate-900 dark:text-white mt-1">
-        {value}/10
-      </span>
-    </div>
-  );
 }
 
 interface DestinationDetailPlanTripProps {
@@ -285,8 +235,6 @@ export function DestinationDetailPlanTrip({
 interface DestinationDetailBeforeYouGoProps {
   locale: AppLocale;
   copy: DetailCopy;
-  showRatingsTab: boolean;
-  matchDetails: RecommendationMatch | null;
   availableModes: string[];
   hasDisplayableTravelTime: boolean;
   selectedTransport: string | null;
@@ -306,7 +254,6 @@ interface DestinationDetailBeforeYouGoProps {
   budgetFitNote: string | null;
   destination: Destination;
   t: TFunction<"common", undefined>;
-  getDestinationRating: (id: string) => "up" | "down" | null;
   localizedDestination: Destination | null;
   loading: boolean;
   partialForecast?: boolean;
@@ -318,8 +265,6 @@ interface DestinationDetailBeforeYouGoProps {
 export function DestinationDetailBeforeYouGo({
   locale,
   copy,
-  showRatingsTab,
-  matchDetails,
   availableModes,
   hasDisplayableTravelTime,
   selectedTransport,
@@ -339,7 +284,6 @@ export function DestinationDetailBeforeYouGo({
   budgetFitNote,
   destination,
   t,
-  getDestinationRating,
   localizedDestination,
   loading,
   partialForecast,
@@ -350,6 +294,20 @@ export function DestinationDetailBeforeYouGo({
   const selectedRoadMode =
     (selectedTransport === "car" || selectedTransport === "my_car") &&
     availableModes.includes(selectedTransport);
+  const modeRowClass = (mode: string) =>
+    `flex items-center justify-between gap-3 rounded-xl px-3 py-2.5 text-sm transition-colors ${
+      selectedTransport === mode
+        ? "bg-emerald-50/70 dark:bg-emerald-950/30"
+        : ""
+    }`;
+  const reservationText =
+    locale === "ja"
+      ? destination.content?.ja?.reservation || destination.reservationJa
+      : destination.content?.en?.reservation || destination.reservation;
+  const parkingText =
+    locale === "ja"
+      ? destination.content?.ja?.parking || destination.parkingJa
+      : destination.content?.en?.parking || destination.parking;
 
   return (
     <>
@@ -357,570 +315,356 @@ export function DestinationDetailBeforeYouGo({
         id="before-you-go"
         data-section="before-you-go"
         aria-labelledby="before-you-go-heading"
-        className="space-y-5"
+        className="space-y-6"
       >
         <div>
           <h2
             id="before-you-go-heading"
-            className="mt-1 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white"
+            className="text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white"
           >
             {copy.beforeYouGo}
           </h2>
         </div>
         <div className="space-y-6">
-          <Tabs defaultValue="logistics" className="w-full">
-            <TabsList className="max-w-full w-fit justify-start h-auto p-1 bg-slate-100 dark:bg-slate-800 rounded-card overflow-x-auto gap-1">
-              <TabsTrigger
-                value="logistics"
-                className="rounded-control min-h-11 py-2 px-4 font-semibold text-sm transition-colors text-slate-600 dark:text-slate-300 aria-selected:bg-white dark:aria-selected:bg-slate-900 aria-selected:text-emerald-700 dark:aria-selected:text-emerald-400 aria-selected:shadow-sm"
-              >
-                {copy.logistics}
-              </TabsTrigger>
-              {showRatingsTab && (
-                <TabsTrigger
-                  value="ratings"
-                  className="rounded-control min-h-11 py-2 px-4 font-semibold text-sm transition-colors text-slate-600 dark:text-slate-300 aria-selected:bg-white dark:aria-selected:bg-slate-900 aria-selected:text-emerald-700 dark:aria-selected:text-emerald-400 aria-selected:shadow-sm"
-                >
-                  {copy.ratings}
-                </TabsTrigger>
-              )}
-              {matchDetails && (
-                <TabsTrigger
-                  value="match"
-                  className="rounded-control min-h-11 py-2 px-4 font-semibold text-sm transition-colors text-slate-600 dark:text-slate-300 aria-selected:bg-white dark:aria-selected:bg-slate-900 aria-selected:text-emerald-700 dark:aria-selected:text-emerald-400 aria-selected:shadow-sm"
-                >
-                  {copy.match}
-                </TabsTrigger>
-              )}
-            </TabsList>
-
-            <TabsContent value="logistics" className="mt-4">
-              <div className="grid gap-4 sm:grid-cols-[repeat(auto-fit,minmax(min(100%,19rem),1fr))]">
-                <Card>
-                  <CardContent className="p-5 flex flex-col h-full">
-                    <div className="flex items-center gap-3 mb-4">
-                      <div className="bg-emerald-100 dark:bg-emerald-900/30 p-2.5 rounded-full text-emerald-700">
-                        <Clock className="w-5 h-5" />
-                      </div>
-                      <h4 className="font-bold text-slate-900 dark:text-white">
-                        {copy.travelTime}
-                      </h4>
+          <div
+            className={
+              destination.comfort
+                ? "grid gap-5 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]"
+                : "grid gap-5"
+            }
+          >
+            <Card className="rounded-card border-slate-200/90 shadow-xs dark:border-slate-800">
+              <CardContent className="flex h-full flex-col p-5 sm:p-6">
+                <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+                  <div className="flex items-center gap-3">
+                    <div className="rounded-xl bg-emerald-50 p-2.5 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300">
+                      <Clock className="h-5 w-5" />
                     </div>
-                    {availableModes.length > 1 && (
-                      <div className="mb-3 flex flex-wrap gap-1.5">
-                        {availableModes.map((mode) => {
-                          const names: Record<string, string> = {
-                            train: locale === "ja" ? "電車" : "Train",
-                            shinkansen:
-                              locale === "ja" ? "新幹線" : "Shinkansen",
-                            car: locale === "ja" ? "レンタカー" : "Rental Car",
-                            my_car:
-                              locale === "ja" ? "マイカー" : "Personal Car",
-                            bus: locale === "ja" ? "バス" : "Bus",
-                            flight: locale === "ja" ? "飛行機" : "Flight",
-                            ferry: locale === "ja" ? "フェリー" : "Ferry",
-                          };
-                          const selected = selectedTransport === mode;
-                          return (
-                            <button
-                              key={mode}
-                              type="button"
-                              onClick={() => setSelectedTransport(mode)}
-                              aria-pressed={selected}
-                              className={`rounded-full px-2.5 py-1 text-xs font-semibold transition-colors ${
-                                selected
-                                  ? "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300"
-                                  : "bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
-                              }`}
-                            >
-                              {names[mode] || mode}
-                            </button>
-                          );
-                        })}
-                      </div>
-                    )}
-                    <div className="space-y-2 flex-grow">
-                      {sameOriginAnchorDestination ? (
-                        <div className="py-2 text-sm text-slate-500 dark:text-slate-300">
-                          <span className="font-semibold text-slate-700 dark:text-slate-300">
-                            {copy.alreadyThere}
-                          </span>
-                        </div>
-                      ) : (
-                        <>
-                          {(!hasDisplayableTravelTime ||
-                            availableModes.length === 0) &&
-                            !selectedRoadMode &&
-                            (localDisplayEstimate ? (
-                              <div className="py-2 text-sm text-slate-500 dark:text-slate-300">
+                    <h3 className="text-base font-bold text-slate-900 dark:text-white">
+                      {copy.travelTime}
+                    </h3>
+                  </div>
+                  {availableModes.length > 1 && (
+                    <div className="inline-flex flex-wrap gap-1 rounded-xl bg-slate-100 p-1 dark:bg-slate-800/80">
+                      {availableModes.map((mode) => {
+                        const names: Record<string, string> = {
+                          train: locale === "ja" ? "電車" : "Train",
+                          shinkansen: locale === "ja" ? "新幹線" : "Shinkansen",
+                          car: locale === "ja" ? "レンタカー" : "Rental Car",
+                          my_car: locale === "ja" ? "マイカー" : "Personal Car",
+                          bus: locale === "ja" ? "バス" : "Bus",
+                          flight: locale === "ja" ? "飛行機" : "Flight",
+                          ferry: locale === "ja" ? "フェリー" : "Ferry",
+                        };
+                        const selected = selectedTransport === mode;
+                        return (
+                          <button
+                            key={mode}
+                            type="button"
+                            onClick={() => setSelectedTransport(mode)}
+                            aria-pressed={selected}
+                            className={`min-h-9 rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
+                              selected
+                                ? "bg-white text-emerald-700 shadow-xs dark:bg-slate-900 dark:text-emerald-300"
+                                : "text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
+                            }`}
+                          >
+                            {names[mode] || mode}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  )}
+                </div>
+                <div className="flex-grow divide-y divide-slate-100 dark:divide-slate-800/80">
+                  {sameOriginAnchorDestination ? (
+                    <div className="py-2 text-sm text-slate-500 dark:text-slate-300">
+                      <span className="font-semibold text-slate-700 dark:text-slate-300">
+                        {copy.alreadyThere}
+                      </span>
+                    </div>
+                  ) : (
+                    <>
+                      {(!hasDisplayableTravelTime ||
+                        availableModes.length === 0) &&
+                        !selectedRoadMode &&
+                        (localDisplayEstimate ? (
+                          <div className="py-2 text-sm text-slate-500 dark:text-slate-300">
+                            <div className="font-semibold text-slate-700 dark:text-slate-300">
+                              {formatTravelEstimateLabel(
+                                localDisplayEstimate,
+                                locale,
+                              )}
+                            </div>
+                            <div className="text-xs text-slate-500 dark:text-slate-300">
+                              {copy.localRouteUnverified}
+                            </div>
+                          </div>
+                        ) : (
+                          <div className="py-2 text-sm text-slate-500 dark:text-slate-300">
+                            {partialLocalJourney ? (
+                              <>
                                 <div className="font-semibold text-slate-700 dark:text-slate-300">
-                                  {formatTravelEstimateLabel(
-                                    localDisplayEstimate,
-                                    locale,
-                                  )}
+                                  {locale === "ja"
+                                    ? "出発地からの旅程は利用できません"
+                                    : "Origin journey unavailable"}
                                 </div>
                                 <div className="text-xs text-slate-500 dark:text-slate-300">
-                                  {copy.localRouteUnverified}
+                                  {locale === "ja"
+                                    ? `既知の現地アクセス: ${partialLocalJourney.legs.map((leg) => leg.mode).join("・")}`
+                                    : `Known local access: ${partialLocalJourney.legs.map((leg) => leg.mode).join(" / ")}`}
                                 </div>
-                              </div>
+                              </>
+                            ) : ferryRouteKnown ? (
+                              copy.ferryRouteUnestimated
+                            ) : localAccessKnown ? (
+                              copy.localAccessUnestimated
                             ) : (
-                              <div className="py-2 text-sm text-slate-500 dark:text-slate-300">
-                                {partialLocalJourney ? (
-                                  <>
-                                    <div className="font-semibold text-slate-700 dark:text-slate-300">
-                                      {locale === "ja"
-                                        ? "出発地からの旅程は利用できません"
-                                        : "Origin journey unavailable"}
-                                    </div>
-                                    <div className="text-xs text-slate-500 dark:text-slate-300">
-                                      {locale === "ja"
-                                        ? `既知の現地アクセス: ${partialLocalJourney.legs.map((leg) => leg.mode).join("・")}`
-                                        : `Known local access: ${partialLocalJourney.legs.map((leg) => leg.mode).join(" / ")}`}
-                                    </div>
-                                  </>
-                                ) : ferryRouteKnown ? (
-                                  copy.ferryRouteUnestimated
-                                ) : localAccessKnown ? (
-                                  copy.localAccessUnestimated
-                                ) : (
-                                  <span className="text-xs text-slate-500 dark:text-slate-400">
-                                    {copy.transportUnavailable}
-                                  </span>
-                                )}
-                              </div>
-                            ))}
-                          {isModeVisible("train") &&
-                            groundMinutesFor("train") !== undefined && (
-                              <div className="flex justify-between items-center text-sm border-b border-slate-100 dark:border-slate-800 pb-2">
-                                <span className="text-slate-500 flex items-center">
-                                  <Train className="w-4 h-4 mr-1.5" />{" "}
-                                  {locale === "ja" ? "電車" : "Train"}
-                                </span>
-                                <div className="text-right">
-                                  <div className="font-semibold text-slate-700 dark:text-slate-300">
-                                    {formatGroundTime("train")}
-                                  </div>
-                                  <div className="text-xs text-slate-500">
-                                    {formatGroundCost("train")}
-                                  </div>
-                                </div>
-                              </div>
+                              <span className="text-xs text-slate-500 dark:text-slate-400">
+                                {copy.transportUnavailable}
+                              </span>
                             )}
-                          {isModeVisible("shinkansen") &&
-                            groundMinutesFor("shinkansen") !== undefined && (
-                              <div className="flex justify-between items-center text-sm border-b border-slate-100 dark:border-slate-800 pb-2">
-                                <span className="text-slate-500 flex items-center">
-                                  <TrainFront className="w-4 h-4 mr-1.5" />{" "}
-                                  {locale === "ja" ? "新幹線" : "Shinkansen"}
-                                </span>
-                                <div className="text-right">
-                                  <div className="font-semibold text-slate-700 dark:text-slate-300">
-                                    {formatGroundTime("shinkansen")}
-                                  </div>
-                                  <div className="text-xs text-slate-500">
-                                    {formatGroundCost("shinkansen")}
-                                  </div>
-                                </div>
+                          </div>
+                        ))}
+                      {isModeVisible("train") &&
+                        groundMinutesFor("train") !== undefined && (
+                          <div className={modeRowClass("train")}>
+                            <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
+                              <Train className="mr-2 h-4 w-4 text-slate-400" />{" "}
+                              {locale === "ja" ? "電車" : "Train"}
+                            </span>
+                            <div className="text-right tabular-nums">
+                              <div className="font-semibold text-slate-900 dark:text-slate-100">
+                                {formatGroundTime("train")}
                               </div>
-                            )}
-                          {isModeVisible("bus") &&
-                            groundMinutesFor("bus") !== undefined && (
-                              <div className="flex justify-between items-center text-sm border-b border-slate-100 dark:border-slate-800 pb-2">
-                                <span className="text-slate-500 flex items-center">
-                                  <Bus className="w-4 h-4 mr-1.5" />{" "}
-                                  {locale === "ja" ? "バス" : "Bus"}
-                                </span>
-                                <div className="text-right">
-                                  <div className="font-semibold text-slate-700 dark:text-slate-300">
-                                    {formatGroundTime("bus")}
-                                  </div>
-                                  <div className="text-xs text-slate-500">
-                                    {formatGroundCost("bus")}
-                                  </div>
-                                </div>
-                              </div>
-                            )}
-                          {isModeVisible("car") && (
-                            <div className="flex justify-between items-center text-sm border-b border-slate-100 dark:border-slate-800 pb-2">
-                              <span className="text-slate-500 flex items-center">
-                                <Car className="w-4 h-4 mr-1.5" />{" "}
-                                {locale === "ja" ? "レンタカー" : "Rental Car"}
-                              </span>
-                              <div className="min-w-0 text-right">
-                                <div className="font-semibold text-slate-700 dark:text-slate-300">
-                                  {formatGroundTime("car")}
-                                </div>
-                                <div className="text-xs text-slate-500">
-                                  {formatGroundCost("car")}
-                                </div>
+                              <div className="text-xs text-slate-500 dark:text-slate-400">
+                                {formatGroundCost("train")}
                               </div>
                             </div>
-                          )}
-                          {isModeVisible("my_car") && (
-                            <div className="flex justify-between items-center text-sm border-b border-slate-100 dark:border-slate-800 pb-2">
-                              <span className="text-slate-500 flex items-center">
-                                <Car className="w-4 h-4 mr-1.5" />{" "}
-                                {locale === "ja" ? "マイカー" : "Personal Car"}
-                              </span>
-                              <div className="min-w-0 text-right">
-                                <div className="font-semibold text-slate-700 dark:text-slate-300">
-                                  {formatGroundTime("my_car")}
-                                </div>
-                                <div className="text-xs text-slate-500">
-                                  {formatGroundCost("my_car")}
-                                </div>
+                          </div>
+                        )}
+                      {isModeVisible("shinkansen") &&
+                        groundMinutesFor("shinkansen") !== undefined && (
+                          <div className={modeRowClass("shinkansen")}>
+                            <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
+                              <TrainFront className="mr-2 h-4 w-4 text-slate-400" />{" "}
+                              {locale === "ja" ? "新幹線" : "Shinkansen"}
+                            </span>
+                            <div className="text-right tabular-nums">
+                              <div className="font-semibold text-slate-900 dark:text-slate-100">
+                                {formatGroundTime("shinkansen")}
+                              </div>
+                              <div className="text-xs text-slate-500 dark:text-slate-400">
+                                {formatGroundCost("shinkansen")}
                               </div>
                             </div>
-                          )}
-                          {ferryEstimate && isModeVisible("ferry") && (
-                            <div className="flex justify-between items-center text-sm border-b border-slate-100 dark:border-slate-800 pb-2">
-                              <span className="text-slate-500 flex items-center">
-                                <Ship className="w-4 h-4 mr-1.5 text-sky-500" />{" "}
-                                {locale === "ja" ? "フェリー" : "Ferry"}
-                              </span>
-                              <div className="text-right">
-                                <div className="font-semibold text-slate-700 dark:text-slate-300">
-                                  <span className="truncate">
-                                    {formatTravelEstimateLabel(
-                                      {
-                                        ...ferryEstimate,
-                                        evidence: "estimated",
-                                      },
-                                      locale,
-                                    )}
-                                  </span>
-                                </div>
-                                <div className="text-xs text-slate-500">
-                                  {formatTransportRowCost("ferry")}
-                                </div>
+                          </div>
+                        )}
+                      {isModeVisible("bus") &&
+                        groundMinutesFor("bus") !== undefined && (
+                          <div className={modeRowClass("bus")}>
+                            <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
+                              <Bus className="mr-2 h-4 w-4 text-slate-400" />{" "}
+                              {locale === "ja" ? "バス" : "Bus"}
+                            </span>
+                            <div className="text-right tabular-nums">
+                              <div className="font-semibold text-slate-900 dark:text-slate-100">
+                                {formatGroundTime("bus")}
+                              </div>
+                              <div className="text-xs text-slate-500 dark:text-slate-400">
+                                {formatGroundCost("bus")}
                               </div>
                             </div>
-                          )}
-                          {flightEstimate && isModeVisible("flight") && (
-                            <div className="flex justify-between items-center text-sm border-b border-slate-100 dark:border-slate-800 pb-2">
-                              <span className="text-slate-500 flex items-center">
-                                <Plane className="w-4 h-4 mr-1.5 text-sky-500" />{" "}
-                                {locale === "ja" ? "飛行機" : "Flight"}
-                              </span>
-                              <div className="text-right">
-                                <div className="font-semibold text-slate-700 dark:text-slate-300">
-                                  {formatTravelEstimateLabel(
-                                    {
-                                      ...flightEstimate,
-                                      evidence: "estimated",
-                                    },
-                                    locale,
-                                  )}
-                                </div>
-                                <div
-                                  data-testid="mode-estimate-flight"
-                                  className="text-xs text-slate-500"
-                                >
-                                  {formatTransportRowCost("flight")}
-                                </div>
-                              </div>
+                          </div>
+                        )}
+                      {isModeVisible("car") && (
+                        <div className={modeRowClass("car")}>
+                          <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
+                            <Car className="mr-2 h-4 w-4 text-slate-400" />{" "}
+                            {locale === "ja" ? "レンタカー" : "Rental Car"}
+                          </span>
+                          <div className="min-w-0 text-right tabular-nums">
+                            <div className="font-semibold text-slate-900 dark:text-slate-100">
+                              {formatGroundTime("car")}
                             </div>
-                          )}
-                        </>
+                            <div className="text-xs text-slate-500 dark:text-slate-400">
+                              {formatGroundCost("car")}
+                            </div>
+                          </div>
+                        </div>
                       )}
-                    </div>
-                    {budgetFitNote && (
-                      <p
-                        data-testid="budget-fit-note"
-                        className="mt-3 rounded-lg bg-slate-50 px-3 py-2 text-[11px] font-semibold text-slate-600 dark:bg-slate-800/60 dark:text-slate-300"
-                      >
-                        {budgetFitNote}
-                      </p>
-                    )}
-                  </CardContent>
-                </Card>
+                      {isModeVisible("my_car") && (
+                        <div className={modeRowClass("my_car")}>
+                          <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
+                            <Car className="mr-2 h-4 w-4 text-slate-400" />{" "}
+                            {locale === "ja" ? "マイカー" : "Personal Car"}
+                          </span>
+                          <div className="min-w-0 text-right tabular-nums">
+                            <div className="font-semibold text-slate-900 dark:text-slate-100">
+                              {formatGroundTime("my_car")}
+                            </div>
+                            <div className="text-xs text-slate-500 dark:text-slate-400">
+                              {formatGroundCost("my_car")}
+                            </div>
+                          </div>
+                        </div>
+                      )}
+                      {ferryEstimate && isModeVisible("ferry") && (
+                        <div className={modeRowClass("ferry")}>
+                          <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
+                            <Ship className="mr-2 h-4 w-4 text-sky-500" />{" "}
+                            {locale === "ja" ? "フェリー" : "Ferry"}
+                          </span>
+                          <div className="text-right tabular-nums">
+                            <div className="font-semibold text-slate-900 dark:text-slate-100">
+                              <span className="truncate">
+                                {formatTravelEstimateLabel(
+                                  {
+                                    ...ferryEstimate,
+                                    evidence: "estimated",
+                                  },
+                                  locale,
+                                )}
+                              </span>
+                            </div>
+                            <div className="text-xs text-slate-500 dark:text-slate-400">
+                              {formatTransportRowCost("ferry")}
+                            </div>
+                          </div>
+                        </div>
+                      )}
+                      {flightEstimate && isModeVisible("flight") && (
+                        <div className={modeRowClass("flight")}>
+                          <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
+                            <Plane className="mr-2 h-4 w-4 text-sky-500" />{" "}
+                            {locale === "ja" ? "飛行機" : "Flight"}
+                          </span>
+                          <div className="text-right tabular-nums">
+                            <div className="font-semibold text-slate-900 dark:text-slate-100">
+                              {formatTravelEstimateLabel(
+                                {
+                                  ...flightEstimate,
+                                  evidence: "estimated",
+                                },
+                                locale,
+                              )}
+                            </div>
+                            <div
+                              data-testid="mode-estimate-flight"
+                              className="text-xs text-slate-500 dark:text-slate-400"
+                            >
+                              {formatTransportRowCost("flight")}
+                            </div>
+                          </div>
+                        </div>
+                      )}
+                    </>
+                  )}
+                </div>
+                {budgetFitNote && (
+                  <p
+                    data-testid="budget-fit-note"
+                    className="mt-4 rounded-xl bg-slate-50 px-3.5 py-2.5 text-xs font-semibold text-slate-600 dark:bg-slate-800/60 dark:text-slate-300"
+                  >
+                    {budgetFitNote}
+                  </p>
+                )}
+              </CardContent>
+            </Card>
 
-                {destination.comfort && (
-                  <Card>
-                    <CardContent className="p-5 flex flex-col h-full">
-                      <div className="flex items-center gap-3 mb-4">
-                        <div className="bg-emerald-100 dark:bg-emerald-900/30 p-2.5 rounded-full text-emerald-700">
-                          <ThermometerSun className="w-5 h-5" />
-                        </div>
-                        <h4 className="font-bold text-slate-900 dark:text-white">
-                          {copy.comfortMetrics}
-                        </h4>
-                      </div>
-                      <div className="space-y-2 flex-grow">
-                        <div className="flex justify-between items-center text-sm border-b border-slate-100 dark:border-slate-800 pb-2">
-                          <span className="text-slate-500 flex items-center gap-1.5">
-                            <Sun className="w-3.5 h-3.5 text-amber-500 shrink-0" />{" "}
-                            {t("ui.heatTolerance")}
-                          </span>
-                          <span className="font-semibold text-slate-700 dark:text-slate-300">
-                            {destination.comfort.heatTolerance}/10
-                            {destination.comfortMetadata?.method === "model" &&
-                              comfortFieldIsDerived(
-                                destination.comfortMetadata,
-                                "heatTolerance",
-                              ) && (
-                                <span className="ml-1 text-[10px] font-normal uppercase text-slate-500">
-                                  {copy.estimated}
-                                </span>
-                              )}
-                          </span>
-                        </div>
-                        <div className="flex justify-between items-center text-sm border-b border-slate-100 dark:border-slate-800 pb-2">
-                          <span className="text-slate-500 flex items-center gap-1.5">
-                            <Umbrella className="w-3.5 h-3.5 text-blue-500 shrink-0" />{" "}
-                            {t("ui.rainFriendly")}
-                          </span>
-                          <span className="font-semibold text-slate-700 dark:text-slate-300">
-                            {destination.comfort.rainFriendly}/10
-                            {destination.comfortMetadata?.method === "model" &&
-                              comfortFieldIsDerived(
-                                destination.comfortMetadata,
-                                "rainFriendly",
-                              ) && (
-                                <span className="ml-1 text-[10px] font-normal uppercase text-slate-500">
-                                  {copy.estimated}
-                                </span>
-                              )}
-                          </span>
-                        </div>
-                        {(() => {
-                          const walkScore =
-                            destination.comfort?.walkingIntensity;
-                          const walkEstimated =
-                            destination.comfortMetadata?.method === "model" &&
+            {destination.comfort && (
+              <Card className="rounded-card border-slate-200/90 shadow-xs dark:border-slate-800">
+                <CardContent className="flex h-full flex-col p-5 sm:p-6">
+                  <div className="mb-4 flex items-center gap-3">
+                    <div className="rounded-xl bg-emerald-50 p-2.5 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300">
+                      <ThermometerSun className="h-5 w-5" />
+                    </div>
+                    <h3 className="text-base font-bold text-slate-900 dark:text-white">
+                      {copy.comfortMetrics}
+                    </h3>
+                  </div>
+                  <div className="flex-grow space-y-4">
+                    <div className="space-y-1.5">
+                      <div className="flex items-center justify-between text-sm">
+                        <span className="flex items-center gap-1.5 font-medium text-slate-600 dark:text-slate-300">
+                          <Sun className="h-3.5 w-3.5 shrink-0 text-amber-500" />{" "}
+                          {t("ui.heatTolerance")}
+                        </span>
+                        <span className="font-semibold tabular-nums text-slate-900 dark:text-slate-100">
+                          {destination.comfort.heatTolerance}/10
+                          {destination.comfortMetadata?.method === "model" &&
                             comfortFieldIsDerived(
                               destination.comfortMetadata,
-                              "walkingIntensity",
-                            );
-                          return (
-                            <WalkingIntensityRow
-                              intensity={walkScore}
-                              estimated={walkEstimated}
-                            />
+                              "heatTolerance",
+                            ) && (
+                              <span className="ml-1.5 text-[10px] font-normal uppercase text-slate-500">
+                                {copy.estimated}
+                              </span>
+                            )}
+                        </span>
+                      </div>
+                      <div className="h-1.5 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
+                        <div
+                          className="h-full rounded-full bg-amber-500/80"
+                          style={{
+                            width: `${Math.min(100, Math.max(0, destination.comfort.heatTolerance * 10))}%`,
+                          }}
+                        />
+                      </div>
+                    </div>
+                    <div className="space-y-1.5">
+                      <div className="flex items-center justify-between text-sm">
+                        <span className="flex items-center gap-1.5 font-medium text-slate-600 dark:text-slate-300">
+                          <Umbrella className="h-3.5 w-3.5 shrink-0 text-blue-500" />{" "}
+                          {t("ui.rainFriendly")}
+                        </span>
+                        <span className="font-semibold tabular-nums text-slate-900 dark:text-slate-100">
+                          {destination.comfort.rainFriendly}/10
+                          {destination.comfortMetadata?.method === "model" &&
+                            comfortFieldIsDerived(
+                              destination.comfortMetadata,
+                              "rainFriendly",
+                            ) && (
+                              <span className="ml-1.5 text-[10px] font-normal uppercase text-slate-500">
+                                {copy.estimated}
+                              </span>
+                            )}
+                        </span>
+                      </div>
+                      <div className="h-1.5 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
+                        <div
+                          className="h-full rounded-full bg-blue-500/80"
+                          style={{
+                            width: `${Math.min(100, Math.max(0, destination.comfort.rainFriendly * 10))}%`,
+                          }}
+                        />
+                      </div>
+                    </div>
+                    <div className="border-t border-slate-100 pt-2 dark:border-slate-800">
+                      {(() => {
+                        const walkScore = destination.comfort?.walkingIntensity;
+                        const walkEstimated =
+                          destination.comfortMetadata?.method === "model" &&
+                          comfortFieldIsDerived(
+                            destination.comfortMetadata,
+                            "walkingIntensity",
                           );
-                        })()}
-                      </div>
-                    </CardContent>
-                  </Card>
-                )}
-              </div>
-            </TabsContent>
-
-            <TabsContent value="ratings" className="mt-4 space-y-4">
-              {/* KAI-89 rubric v2: the legacy experience-ratings grid is a
-                    separate evidence family, gated by rating-vector
-                    confidence (isRatingVerified); otherwise the tab explains
-                    the overall-score state. */}
-              {showRatingsTab ? (
-                <>
-                  {/* Experience Ratings */}
-                  <Card>
-                    <CardContent className="p-6">
-                      <h4 className="font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider text-xs mb-4">
-                        {copy.experienceRatings}
-                      </h4>
-                      <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                        <RatingItem
-                          icon={Heart}
-                          label={t("destination.ratings.couple")}
-                          value={destination.ratings.couple}
-                        />
-                        {destination.ratings.family !== undefined && (
-                          <RatingItem
-                            icon={Users}
-                            label={t("destination.ratings.family")}
-                            value={destination.ratings.family}
+                        return (
+                          <WalkingIntensityRow
+                            intensity={walkScore}
+                            estimated={walkEstimated}
                           />
-                        )}
-                        <RatingItem
-                          icon={Camera}
-                          label={t("destination.ratings.photography")}
-                          value={destination.ratings.photography}
-                        />
-                        <RatingItem
-                          icon={Utensils}
-                          label={t("destination.ratings.food")}
-                          value={destination.ratings.food}
-                        />
-                        <RatingItem
-                          icon={JapaneseYen}
-                          label={t("destination.ratings.value")}
-                          value={destination.ratings.value}
-                        />
-                        <WalkabilityRatingItem
-                          walkability={destination.ratings.walkability}
-                        />
-                        {destination.ratings.accessibility !== undefined && (
-                          <RatingItem
-                            icon={Train}
-                            label={t("destination.ratings.accessibility")}
-                            value={destination.ratings.accessibility}
-                          />
-                        )}
-                        {destination.ratings.nature !== undefined && (
-                          <RatingItem
-                            icon={Leaf}
-                            label={t("destination.ratings.nature")}
-                            value={destination.ratings.nature}
-                          />
-                        )}
-                        {destination.ratings.historyAndCulture !==
-                          undefined && (
-                          <RatingItem
-                            icon={Landmark}
-                            label={t("destination.ratings.historyCulture")}
-                            value={destination.ratings.historyAndCulture}
-                          />
-                        )}
-                        <RatingItem
-                          icon={Coffee}
-                          label={t("destination.ratings.relaxation")}
-                          value={destination.ratings.relaxation}
-                        />
-                      </div>
-                    </CardContent>
-                  </Card>
-
-                  {/* Seasonal Ratings */}
-                  <Card>
-                    <CardContent className="p-6">
-                      <h4 className="font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider text-xs mb-4">
-                        {copy.seasonalRatings}
-                      </h4>
-                      <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                        {destination.ratings.spring !== undefined && (
-                          <RatingItem
-                            icon={Flower2}
-                            label="Spring"
-                            value={destination.ratings.spring}
-                          />
-                        )}
-                        <RatingItem
-                          icon={ThermometerSun}
-                          label="Summer"
-                          value={destination.ratings.summer}
-                        />
-                        {destination.ratings.autumn !== undefined && (
-                          <RatingItem
-                            icon={Leaf}
-                            label="Autumn"
-                            value={destination.ratings.autumn}
-                          />
-                        )}
-                        <RatingItem
-                          icon={Snowflake}
-                          label="Winter"
-                          value={destination.ratings.winter}
-                        />
-                        <RatingItem
-                          icon={Umbrella}
-                          label="Rainy Day"
-                          value={destination.ratings.rain}
-                        />
-                      </div>
-                    </CardContent>
-                  </Card>
-                </>
-              ) : null}
-            </TabsContent>
-
-            <TabsContent value="match" className="mt-4">
-              {getDestinationRating(destination?.id || "") === "down" ? (
-                <Card>
-                  <CardContent className="p-6 text-center text-slate-500 italic">
-                    You've marked this destination as not interested.
-                  </CardContent>
-                </Card>
-              ) : (
-                matchDetails && (
-                  <Card>
-                    <CardContent className="p-6 space-y-6">
-                      <div className="flex flex-col md:flex-row items-center justify-between gap-6 pb-6 border-b border-slate-100 dark:border-slate-800">
-                        <div>
-                          <h4 className="text-xl font-bold mb-1">
-                            {t("recommendation.matchConfidence")}
-                          </h4>
-                          <p className="text-slate-500 dark:text-slate-300 text-sm">
-                            {locale === "ja"
-                              ? "現在の旅行プラン条件との適合度です。"
-                              : "How well this destination fits your active planner criteria."}
-                          </p>
-                        </div>
-                        <div className="flex items-center gap-3">
-                          <span className="text-4xl font-extrabold text-emerald-500">
-                            {matchDetails.confidence}%
-                          </span>
-                          <div className="w-24 h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden shrink-0">
-                            <div
-                              className="h-full bg-emerald-700 rounded-full"
-                              style={{
-                                width: `${matchDetails.confidence}%`,
-                              }}
-                            />
-                          </div>
-                        </div>
-                      </div>
-
-                      <div className="space-y-4">
-                        <h5 className="font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider text-xs">
-                          {t("recommendation.matchReasons")}
-                        </h5>
-                        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                          {matchDetails.reasons.map((r, idx) => (
-                            <div
-                              key={idx}
-                              className="flex items-start gap-3 p-4 bg-slate-50 dark:bg-slate-900 rounded-xl border border-slate-100 dark:border-slate-800"
-                            >
-                              <CheckCircle2 className="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" />
-                              <div>
-                                <span className="font-bold text-sm block text-slate-900 dark:text-slate-100">
-                                  {
-                                    localizeRecommendationReason(r, locale)
-                                      .title
-                                  }
-                                </span>
-                                {r.description && (
-                                  <span className="text-xs text-slate-500 dark:text-slate-300">
-                                    {
-                                      localizeRecommendationReason(r, locale)
-                                        .description
-                                    }
-                                  </span>
-                                )}
-                              </div>
-                            </div>
-                          ))}
-                        </div>
-                      </div>
-
-                      {matchDetails.matchedPreferences.length > 0 && (
-                        <div className="pt-4 border-t border-slate-100 dark:border-slate-800">
-                          <span className="text-xs font-bold text-slate-500 uppercase tracking-wider block mb-2">
-                            {t("recommendation.matchedPreferences")}
-                          </span>
-                          <div className="flex flex-wrap gap-2">
-                            {matchDetails.matchedPreferences.map((pref) => (
-                              <Badge
-                                key={pref}
-                                variant="secondary"
-                                className="bg-emerald-50 text-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800 font-semibold inline-flex items-center gap-1"
-                              >
-                                <CheckCircle2 className="w-3 h-3" />{" "}
-                                {localizeRecommendationPreference(pref, locale)}
-                              </Badge>
-                            ))}
-                          </div>
-                        </div>
-                      )}
-                    </CardContent>
-                  </Card>
-                )
-              )}
-            </TabsContent>
-          </Tabs>
+                        );
+                      })()}
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            )}
+          </div>
           {/* Supporting details stay available without competing with the primary planner. */}
           {/* prettier-ignore */}
-          <details open className="group">
+          <details open className="group border-t border-slate-200/80 pt-4 dark:border-slate-800">
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-3 py-3 text-lg font-bold text-slate-900 marker:hidden dark:text-white [&::-webkit-details-marker]:hidden">
                   <span>
                     {locale === "ja"
@@ -1083,51 +827,37 @@ export function DestinationDetailBeforeYouGo({
                   />
                 )}
 
-                <Card>
-                  <CardContent className="p-4 space-y-4">
-                    <h3 className="font-bold text-slate-900 dark:text-white">
-                      {locale === "ja"
-                        ? "基本情報・アクセス"
-                        : "Practical Information"}
-                    </h3>
-
-
-                    {(locale === "en"
-                      ? destination.reservation
-                      : destination.content?.ja?.reservation ||
-                        destination.reservationJa) && (
-                      <div>
-                        <h4 className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">
-                          {copy.reservation}
-                        </h4>
-                        <p className="text-sm font-medium text-slate-700 dark:text-slate-200">
-                          {locale === "ja"
-                            ? destination.content?.ja?.reservation ||
-                              destination.reservationJa
-                            : destination.content?.en?.reservation ||
-                              destination.reservation}
-                        </p>
-                      </div>
-                    )}
-                    {(locale === "en"
-                      ? destination.parking
-                      : destination.content?.ja?.parking ||
-                        destination.parkingJa) && (
-                      <div>
-                        <h4 className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">
-                          {copy.parkingLabel}
-                        </h4>
-                        <p className="text-sm font-medium text-slate-700 dark:text-slate-200">
-                          {locale === "ja"
-                            ? destination.content?.ja?.parking ||
-                              destination.parkingJa
-                            : destination.content?.en?.parking ||
-                              destination.parking}
-                        </p>
-                      </div>
-                    )}
-                  </CardContent>
-                </Card>
+                {(reservationText || parkingText) && (
+                  <Card>
+                    <CardContent className="p-4 space-y-4">
+                      <h3 className="font-bold text-slate-900 dark:text-white">
+                        {locale === "ja"
+                          ? "基本情報・アクセス"
+                          : "Practical Information"}
+                      </h3>
+                      {reservationText && (
+                        <div>
+                          <h4 className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">
+                            {copy.reservation}
+                          </h4>
+                          <p className="text-sm font-medium text-slate-700 dark:text-slate-200">
+                            {reservationText}
+                          </p>
+                        </div>
+                      )}
+                      {parkingText && (
+                        <div>
+                          <h4 className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">
+                            {copy.parkingLabel}
+                          </h4>
+                          <p className="text-sm font-medium text-slate-700 dark:text-slate-200">
+                            {parkingText}
+                          </p>
+                        </div>
+                      )}
+                    </CardContent>
+                  </Card>
+                )}
                   </div>
                 </div>
               </details>

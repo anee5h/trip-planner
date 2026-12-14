@@ -940,4 +940,19 @@ describe("DestinationDetails UI polish (home/destination polish)", () => {
     expect(host.textContent).toContain("Ghibli Park");
     expect(host.textContent).not.toContain("destination.heroFacts.entry");
   });
+
+  it("renders a single Getting there & cost section with More practical information and no nested Logistics/Ratings/Match tabs", async () => {
+    localeState.locale = "en";
+    render("/destinations/yokohama-city");
+    await act(async () => {
+      await flush(220);
+    });
+    const beforeYouGo = host.querySelector('[data-section="before-you-go"]');
+    expect(beforeYouGo).not.toBeNull();
+    expect(beforeYouGo?.querySelector('[role="tablist"]')).toBeNull();
+    expect(beforeYouGo?.textContent).not.toContain("Detailed Ratings");
+    expect(beforeYouGo?.textContent).not.toContain("Why This Matches You");
+    expect(beforeYouGo?.textContent).toContain("Travel Time");
+    expect(beforeYouGo?.textContent).toContain("More practical information");
+  });
 });

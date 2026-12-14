@@ -69,11 +69,6 @@ import {
   resolveOriginTransportZone,
 } from "@/shared/services/transport/TransportTopologyService";
 import type { TransportZoneId } from "@/shared/types/transportTopology";
-import {
-  calculateScore,
-  isRatingVerified,
-} from "@/shared/services/recommendation/RecommendationScorer";
-import { createRecommendationMatch } from "@/shared/services/recommendation/RecommendationExplainability";
 import { buildRecommendationCandidate } from "@/shared/services/recommendation/RecommendationPipeline";
 import {
   findNearbyCombinations,
@@ -180,10 +175,7 @@ const DETAIL_COPY = {
     highlights: "Highlights",
     weather: "Upcoming Weekend Weather",
     parking: "Parking",
-    logistics: "Logistics",
-    ratings: "Detailed Ratings",
     food: "Food & Drink",
-    match: "Why This Matches You",
     suggested: "Suggested Visit",
     bestSeason: "Best Season",
     nearby: "Nearby Attractions",
@@ -200,8 +192,6 @@ const DETAIL_COPY = {
     tollsExcludedSuffix: " (tolls excluded)",
     partialCostSuffix: " + unresolved cost",
     comfortMetrics: "Comfort Metrics",
-    experienceRatings: "Experience Ratings",
-    seasonalRatings: "Seasonal Ratings",
     recommendedDuration: "Recommended Duration",
     estimated: "est.",
     tickets: "Tickets",
@@ -240,10 +230,7 @@ const DETAIL_COPY = {
     highlights: "見どころ",
     weather: "今週末の天気",
     parking: "駐車場",
-    logistics: "交通・行き方",
-    ratings: "詳細評価",
     food: "食事・カフェ",
-    match: "おすすめの理由",
     suggested: "おすすめの滞在",
     bestSeason: "ベストシーズン",
     nearby: "近くの見どころ",
@@ -260,8 +247,6 @@ const DETAIL_COPY = {
     tollsExcludedSuffix: "（通行料は含まれません）",
     partialCostSuffix: " + 未確定の費用",
     comfortMetrics: "快適性",
-    experienceRatings: "体験評価",
-    seasonalRatings: "季節評価",
     recommendedDuration: "おすすめの滞在時間",
     estimated: "目安",
     tickets: "チケット",
@@ -508,7 +493,6 @@ export default function DestinationDetails() {
     homeStationCoords: storeHomeStationCoords,
     homeStationTransportZoneId: storeHomeStationTransportZoneId,
     scheduledTransitOriginProductId: storeScheduledTransitOriginProductId,
-    getDestinationRating,
     isComparing,
     toggleCompare,
     compareList,
@@ -742,53 +726,6 @@ export default function DestinationDetails() {
     if (!travelDate) return undefined;
     return { travelDate: new Date(`${travelDate}T12:00:00`) };
   }, [activeTravelDate]);
-
-  const matchDetails = useMemo(() => {
-    if (!destination) return null;
-    const userPrefs = user?.user_metadata?.preferences ?? {};
-    const vibe =
-      navState?.vibe ??
-      navState?.tripType ??
-      userPrefs.vibe ??
-      userPrefs.tripType ??
-      "any";
-    const budget = activeBudget;
-    const carMode = activeCarMode;
-    const publicModes = activePublicModes;
-    const activePartySize = partySize;
-
-    // Match Home & Explore: never inject live origin/weekend forecast into
-    // calculateScore; forward tripDuration and ferryTemporal so match reasons
-    // and budget fit align with the active trip context.
-    const context = {
-      vibe,
-      budget,
-      tripDuration: duration,
-      carMode,
-      publicModes,
-      partySize: activePartySize,
-      ferryTemporal,
-      visitedIds: [],
-      homeStationCoords: homeStationCoords || undefined,
-      originZoneId: homeStationTransportZoneId,
-    };
-
-    const candidate = buildRecommendationCandidate(destination, context);
-    const { score } = calculateScore(candidate, context);
-    return createRecommendationMatch(candidate, context, score);
-  }, [
-    destination,
-    navState,
-    user,
-    duration,
-    ferryTemporal,
-    homeStationCoords,
-    homeStationTransportZoneId,
-    activeBudget,
-    activeCarMode,
-    activePublicModes,
-    partySize,
-  ]);
 
   // KAI-226 intent-triggered ORS: the deterministic estimate renders
   // immediately; this refinement requests the provider only because the
@@ -1591,10 +1528,7 @@ export default function DestinationDetails() {
 
   // Beta product decision (KAI-89): the overall destination score is hidden
   // from all user-facing surfaces; scoreMetadata stays internal (rubric,
-  // provenance, gates) and never affects ranking. The Detailed Ratings tab
-  // is the LEGACY ratings evidence family, gated by rating-vector confidence
-  // (isRatingVerified), independent of the hidden overall-score state.
-  const showRatingsTab = isRatingVerified(destination);
+  // provenance, gates) and never affects ranking.
   const heroImage = getWikimediaResponsiveImage(destination.heroImage);
   const photoCredit =
     failedHeroImage === destination.heroImage
@@ -2302,8 +2236,6 @@ export default function DestinationDetails() {
             <DestinationDetailBeforeYouGo
               locale={locale}
               copy={copy}
-              showRatingsTab={showRatingsTab}
-              matchDetails={matchDetails}
               availableModes={availableModes}
               hasDisplayableTravelTime={hasDisplayableTravelTime}
               selectedTransport={selectedTransport}
@@ -2323,7 +2255,6 @@ export default function DestinationDetails() {
               budgetFitNote={budgetFitNote}
               destination={destination}
               t={t}
-              getDestinationRating={getDestinationRating}
               localizedDestination={localizedDestination}
               loading={loading}
               partialForecast={partialForecast}
