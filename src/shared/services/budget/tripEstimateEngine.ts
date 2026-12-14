@@ -14,7 +14,7 @@
  *
  * Included in the traveller estimate:
  *   day trip: origin travel + local transport + admission + meals
- *   overnight: the same + party-total accommodation × nights
+ *   overnight: the same + room-scaled accommodation (ceil(party / 2) rooms) × nights
  *
  * Excluded: shopping, souvenirs, optional activities, cafe/snack buckets,
  * parking and contingency uplifts.
