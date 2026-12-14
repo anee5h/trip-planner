@@ -1,4 +1,5 @@
 import { toast } from "sonner";
+import { exploreSearchOf } from "@/features/destinations/destinationSearchParams";
 import { lazy, memo, useMemo, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
@@ -390,6 +391,8 @@ function DestinationCard({
   const budgetMode = resolvedBudgetEstimate?.mode;
   const displayedBudgetMode =
     budgetMode && validModes.includes(budgetMode) ? budgetMode : undefined;
+  // Cards on a hub page forward the Explore query that reached the hub.
+  const exploreSearch = exploreSearchOf(location);
   const linkState = useMemo(() => {
     const hasTransport = carMode !== undefined || publicModes !== undefined;
     const travelDate =
@@ -1299,9 +1302,9 @@ function DestinationCard({
                 : `/destinations/${destination.id}`
           }
           state={
-            virtualGroup || wardGroup || !location.search
+            virtualGroup || wardGroup || !exploreSearch
               ? linkState
-              : { ...linkState, exploreSearch: location.search }
+              : { ...linkState, exploreSearch }
           }
           className="ml-auto"
           onClick={() =>
