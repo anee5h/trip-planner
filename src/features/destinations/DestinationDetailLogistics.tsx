@@ -666,11 +666,7 @@ export function DestinationDetailBeforeYouGo({
           {/* prettier-ignore */}
           <details open className="group border-t border-slate-200/80 pt-4 dark:border-slate-800">
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-3 py-3 text-lg font-bold text-slate-900 marker:hidden dark:text-white [&::-webkit-details-marker]:hidden">
-                  <span>
-                    {locale === "ja"
-                      ? "その他の旅行情報"
-                      : "More practical information"}
-                  </span>
+                  <span>{copy.morePracticalInfo}</span>
                   <ChevronDown className="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open:rotate-180" />
                 </summary>
                 <div className="pt-1">
