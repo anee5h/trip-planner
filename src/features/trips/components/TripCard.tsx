@@ -15,6 +15,7 @@ import { LazyImage } from "@/shared/components/ui/LazyImage";
 
 interface TripCardProps {
   trip: Trip;
+  japaneseNames?: ReadonlyMap<string, string>;
   onSelect: (tripId: string) => void;
   onDelete: (tripId: string) => void;
   onRename?: (tripId: string, opener?: HTMLElement) => void;
@@ -25,6 +26,7 @@ interface TripCardProps {
 
 export default function TripCard({
   trip,
+  japaneseNames,
   onSelect,
   onDelete,
   onRename,
@@ -37,7 +39,13 @@ export default function TripCard({
   const actionsRef = useRef<HTMLDivElement>(null);
   const actionsTriggerRef = useRef<HTMLButtonElement>(null);
   const stopsCount = trip.stops.length;
-  const stopNames = trip.stops.slice(0, 3).map((stop) => stop.name);
+  const stopNames = trip.stops
+    .slice(0, 3)
+    .map((stop) =>
+      i18n.language === "ja" && stop.destinationId
+        ? (japaneseNames?.get(stop.destinationId) ?? stop.name)
+        : stop.name,
+    );
   const locale = i18n.language === "ja" ? "ja" : "en";
   const dateLabel = formatTripDateRange(trip.startDate, trip.endDate, locale);
   const hasCanonicalDates = Boolean(trip.startDate);

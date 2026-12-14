@@ -309,7 +309,6 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
           );
           const practicalDetails = heading?.closest("details");
           expect(practicalDetails).toBeTruthy();
-          act(() => practicalDetails?.querySelector("summary")?.click());
           expect(practicalDetails?.open).toBe(true);
           expect(heading?.parentElement?.textContent).toContain(expected);
           expect(heading?.parentElement?.textContent).not.toContain(
@@ -662,7 +661,7 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
     expect(host.textContent).toContain("Explore by area");
   });
 
-  it("renders Otsu's existing child and area relationship sections after planning", async () => {
+  it("renders Otsu's existing child and area relationship sections in Overview", async () => {
     render("/destinations/otsu-city");
     await act(async () => {
       await flush(220);
@@ -700,7 +699,10 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
       sections.indexOf("before-you-go"),
     );
     expect(sections.indexOf("top-sights")).toBeGreaterThan(
-      sections.indexOf("plan-your-visit"),
+      sections.indexOf("overview"),
+    );
+    expect(sections.indexOf("top-sights")).toBeLessThan(
+      sections.indexOf("before-you-go"),
     );
     expect(text).toContain("この街を計画");
   });

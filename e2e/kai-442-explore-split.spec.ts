@@ -87,3 +87,19 @@ test("mobile map: a pin opens a swipeable preview that steps through places", as
   await preview.getByRole("button", { name: "Close preview" }).click();
   await expect(preview).toHaveCount(0);
 });
+
+test("Explore recomputes its pin limit after zooming", async ({
+  page,
+}, testInfo) => {
+  test.skip(testInfo.project.name.includes("mobile"), "desktop map");
+  await page.goto("/destinations");
+  const map = page.getByTestId("explore-split-map");
+  const limit = map.getByText(/Showing 150 of .*places in view/);
+  await expect(limit).toBeVisible();
+  const initial = await limit.textContent();
+  for (let i = 0; i < 4; i++) {
+    await map.locator(".leaflet-control-zoom-in").click();
+    await expect(map.locator(".leaflet-zoom-anim")).toHaveCount(0);
+  }
+  await expect.poll(() => limit.allTextContents()).not.toEqual([initial]);
+});

@@ -147,6 +147,10 @@ export default function ItineraryPlanner({
     () => new Map(destinations.map((d) => [d.id, d])),
     [destinations],
   );
+  const displayName = (stop: TripStop) =>
+    locale === "ja" && stop.destinationId
+      ? (destinationsById.get(stop.destinationId)?.nameJa ?? stop.name)
+      : stop.name;
   const stopGroups = useMemo(
     () => groupItineraryStops(trip.stops),
     [trip.stops],
@@ -270,8 +274,8 @@ export default function ItineraryPlanner({
   const announceMove = (stop: TripStop, endIndex: number) => {
     setAnnouncement(
       locale === "ja"
-        ? `${stop.name}を${endIndex + 1}番目に移動しました`
-        : `${stop.name} moved to position ${endIndex + 1}`,
+        ? `${displayName(stop)}を${endIndex + 1}番目に移動しました`
+        : `${displayName(stop)} moved to position ${endIndex + 1}`,
     );
   };
 
@@ -765,14 +769,14 @@ export default function ItineraryPlanner({
                                 WebkitLineClamp: 2,
                               }}
                             >
-                              {stop.name}
+                              {displayName(stop)}
                             </Link>
                           ) : (
                             <span
                               data-stop-title
                               className="block break-words py-0.5 text-sm font-extrabold leading-5 text-slate-900 dark:text-white"
                             >
-                              {stop.name}
+                              {displayName(stop)}
                             </span>
                           )}
                           {stop.notes && (
@@ -802,8 +806,8 @@ export default function ItineraryPlanner({
                             data-drag-handle
                             aria-label={
                               locale === "ja"
-                                ? `${stop.name}の並べ替えハンドル`
-                                : `Reorder ${stop.name}`
+                                ? `${displayName(stop)}の並べ替えハンドル`
+                                : `Reorder ${displayName(stop)}`
                             }
                             aria-grabbed={isDragging}
                             onPointerDown={(event) =>

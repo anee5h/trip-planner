@@ -1,3 +1,4 @@
+import { rarityJa } from "../data/passportJa";
 import { useEffect, useRef } from "react";
 import { useTranslation } from "react-i18next";
 import type { Badge } from "../types/badge";
@@ -24,7 +25,8 @@ export function BadgeDetailModal({
   onClose,
   opener: openerTarget,
 }: BadgeDetailModalProps) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const ja = i18n?.language === "ja";
   const dialogRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef(onClose);
   useEffect(() => {
@@ -128,7 +130,7 @@ export function BadgeDetailModal({
               {badge.categoryLabel}
             </span>
             <span className="text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
-              {badge.rarity}
+              {ja ? rarityJa[badge.rarity] : badge.rarity}
             </span>
           </div>
 
@@ -142,13 +144,15 @@ export function BadgeDetailModal({
           <div className="p-3.5 rounded-2xl bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800 text-emerald-800 dark:text-emerald-300 text-xs font-bold flex items-center justify-center gap-2">
             <CheckCircle2 className="w-4 h-4 text-emerald-500" />
             <span>
-              Unlocked {earnedAt ? `on ${earnedAt}` : "in Travel History"}
+              {earnedAt
+                ? t("travelLog.earned", { date: earnedAt })
+                : t("travelLog.earnedInHistory")}
             </span>
           </div>
         ) : (
           <div className="p-3.5 rounded-2xl bg-slate-100 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-300 text-xs font-semibold flex items-center justify-center gap-2">
             <Lock className="w-4 h-4" />
-            <span>Locked — Complete criteria to earn</span>
+            <span>{t("travelLog.lockedHint")}</span>
           </div>
         )}
 
@@ -156,7 +160,7 @@ export function BadgeDetailModal({
         <div className="space-y-3 text-left p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/40 border border-slate-100 dark:border-slate-800">
           <div>
             <span className="block text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-0.5">
-              Description
+              {t("travelLog.description")}
             </span>
             <p className="text-xs text-slate-700 dark:text-slate-300 font-medium leading-relaxed">
               {badge.description}
@@ -165,7 +169,7 @@ export function BadgeDetailModal({
 
           <div className="pt-2 border-t border-slate-200/60 dark:border-slate-700/60">
             <span className="block text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-0.5">
-              How to Earn
+              {t("travelLog.howToEarn")}
             </span>
             <p className="text-xs text-emerald-700 dark:text-emerald-300 font-bold">
               {badge.howToEarn}
@@ -184,14 +188,16 @@ export function BadgeDetailModal({
               <Star
                 className={`w-3.5 h-3.5 ${isFavorite ? "fill-amber-500 text-amber-500" : ""}`}
               />
-              {isFavorite ? "Remove from Showcase" : "Add to Showcase"}
+              {isFavorite
+                ? t("travelLog.removeShowcase")
+                : t("travelLog.addShowcase")}
             </Button>
           )}
           <Button
             onClick={onClose}
             className="flex-1 bg-slate-900 dark:bg-white text-white dark:text-slate-900 hover:bg-slate-800 dark:hover:bg-slate-100 rounded-2xl text-xs font-bold"
           >
-            Close
+            {t("actions.close")}
           </Button>
         </div>
       </div>

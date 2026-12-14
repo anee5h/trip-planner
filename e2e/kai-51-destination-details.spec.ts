@@ -63,8 +63,7 @@ test("standard detail pages keep the planner and supporting details in a compact
     .locator("details")
     .filter({ hasText: "More practical information" });
   await page.locator("#detail-tab-cost").click();
-  await expect(supportingDetails).toHaveJSProperty("open", false);
-  await supportingDetails.locator("summary").click();
+  await expect(supportingDetails).toHaveJSProperty("open", true);
   await expect(
     supportingDetails.getByRole("heading", {
       name: "Practical Information",
@@ -75,9 +74,13 @@ test("standard detail pages keep the planner and supporting details in a compact
 
 test("Rich destination details render discovery rails", async ({ page }) => {
   await page.goto("/destinations/kyoto-city");
+  await expect(page.locator("#top-sights")).toBeVisible();
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   await page.locator("#detail-tab-map").click();
-  await expect(page.locator("[data-rail]").first()).toBeVisible();
+  await expect(page.locator("#top-sights")).toBeHidden();
+  await expect(
+    page.locator("#detail-panel-map .leaflet-container"),
+  ).toBeVisible();
 });
 
 test("destination and hub pages expose a compact section jump rail in EN and JA", async ({
@@ -233,3 +236,40 @@ for (const [locale, label] of [
     await expect(save).toHaveAttribute("aria-pressed", "false");
   });
 }
+
+test("DisneySea shows variable admission and stays in Saved across language changes", async ({
+  page,
+}) => {
+  await page.goto("/destinations/disneysea");
+  await expect(
+    page.getByText(/Entry · ¥17,800–24,800 for 2 .*variable/).first(),
+  ).toBeVisible();
+  await page.locator("#detail-tab-plan").click();
+  await expect(page.getByTestId("party-cost-components")).toContainText(
+    "Admission / Tickets",
+  );
+  await page.locator("#detail-tab-overview").click();
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await page.goto("/ja/bucket-list");
+  await expect(
+    page.getByText("東京ディズニーシー", { exact: true }).first(),
+  ).toBeVisible();
+  await page.reload();
+  await expect(
+    page.getByText("東京ディズニーシー", { exact: true }).first(),
+  ).toBeVisible();
+});
+
+test("Hino shows local sights in Overview and neighboring hubs and sights on its map", async ({
+  page,
+}) => {
+  await page.goto("/destinations/hino-city");
+  await expect(page.locator("#top-sights")).toContainText(
+    "Tama Zoological Park",
+  );
+  await page.locator("#detail-tab-map").click();
+  const map = page.locator("#detail-panel-map .leaflet-marker-pane");
+  for (const name of ["Tama Zoological Park", "Hachioji City", "Mount Takao"]) {
+    await expect(map.getByAltText(name, { exact: true })).toHaveCount(1);
+  }
+});

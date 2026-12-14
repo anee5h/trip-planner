@@ -1478,20 +1478,7 @@ export default function Destinations() {
     filteredAndSortedDestinations.length / ITEMS_PER_PAGE,
   );
 
-  // The places on the phone map, in list order: those with a usable pin, up to
-  // the same 150 the map draws.
-  const mapPreviewPlaces = useMemo(
-    () =>
-      filteredAndSortedDestinations
-        .filter(
-          (d) =>
-            d.coordinates &&
-            Number.isFinite(d.coordinates.lat) &&
-            Number.isFinite(d.coordinates.lng),
-        )
-        .slice(0, 150),
-    [filteredAndSortedDestinations],
-  );
+  const [mapPreviewPlaces, setMapPreviewPlaces] = useState<Destination[]>([]);
 
   // A failed summary load is NOT ready — surface an explicit
   // error/retry state instead of an empty grid that looks like a real
@@ -1779,6 +1766,7 @@ export default function Destinations() {
             locale={locale}
             highlightedId={highlightedId}
             onSelect={setHighlightedId}
+            onVisiblePlaces={setMapPreviewPlaces}
             previewDrawer
           />
         </Suspense>

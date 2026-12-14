@@ -108,6 +108,7 @@ interface HarnessValue {
   sync: UseTripSyncReturn;
   favorites: string[];
   visited: string[];
+  setVisited: Dispatch<SetStateAction<string[]>>;
   setFavorites: Dispatch<SetStateAction<string[]>>;
 }
 
@@ -148,7 +149,7 @@ function Harness({ user }: { user: User | null }) {
     setDestinationRatings,
   });
 
-  latest = { sync, favorites, visited, setFavorites };
+  latest = { sync, favorites, visited, setFavorites, setVisited };
   return null;
 }
 
@@ -359,6 +360,24 @@ describe("useTripSync JWT-future recovery — hydration", () => {
 });
 
 describe("useTripSync JWT-future recovery — profile save", () => {
+  it("does not overwrite cloud bookmarks when only a visit changes", async () => {
+    mocks.maybeSingle.mockResolvedValueOnce({ data: CLOUD_ROW, error: null });
+    await act(async () => {
+      render(user);
+      await Promise.resolve();
+    });
+    await act(async () => {
+      latest.setVisited(["disneysea"]);
+    });
+    await act(async () => {
+      vi.advanceTimersByTime(1100);
+      await Promise.resolve();
+    });
+    expect(mocks.upsert.mock.calls[0][0]).toMatchObject({
+      visited: expect.arrayContaining(["disneysea"]),
+    });
+    expect(mocks.upsert.mock.calls[0][0]).not.toHaveProperty("favorites");
+  });
   it("recovers a transient PGRST303 on the user_data upsert", async () => {
     mocks.maybeSingle.mockResolvedValueOnce({ data: CLOUD_ROW, error: null });
     mocks.upsert

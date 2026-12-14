@@ -92,11 +92,11 @@ export function getPlannerTransportScopeNotice(
 ): string {
   if (locale === "ja") {
     return hasOrigin
-      ? "計画時間には最初のスポットまでの移動時間を含みません。下の費用内訳で旅行全体の費用範囲を確認できます。"
+      ? "所要時間は最初の立ち寄り先からです。出発地からの交通費は費用内訳で確認できます。"
       : "計画時間には最初のスポットまでの移動時間を含みません。現地費用の目安です。出発地を設定すると交通費も含まれます。";
   }
   return hasOrigin
-    ? "Planning time excludes travel to the first stop. See the breakdown below for the canonical trip-cost scope."
+    ? "Your plan starts at the first stop. See the cost breakdown for travel from your starting point."
     : "Planning time excludes travel to the first stop. On-site estimate — set an origin to include travel.";
 }
 
@@ -677,7 +677,7 @@ export function DestinationPlanningSection({
 
       <p
         data-testid="planner-transport-scope"
-        className="rounded-xl border border-slate-200/80 bg-slate-50 px-3 py-2 text-xs font-medium leading-relaxed text-slate-600 dark:border-slate-700/60 dark:bg-slate-800/60 dark:text-slate-300"
+        className="px-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300"
       >
         {getPlannerTransportScopeNotice(locale, Boolean(homeCoords))}
       </p>

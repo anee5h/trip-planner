@@ -898,7 +898,14 @@ export function useTripSync({
 
       const payload = {
         id: userId,
-        favorites: normalizedFavorites,
+        // An unrelated edit in an older tab must not replace newer cloud saves.
+        ...(lastSyncedProfileRef.current &&
+        JSON.stringify(
+          (JSON.parse(lastSyncedProfileRef.current) as ProfileSnapshot)
+            .favorites,
+        ) === JSON.stringify(normalizedFavorites)
+          ? {}
+          : { favorites: normalizedFavorites }),
         visited: safeVisited,
         visited_prefectures: safePrefectures,
         visited_dates: normalizedVisitedDates,

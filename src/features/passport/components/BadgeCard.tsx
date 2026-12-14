@@ -1,3 +1,5 @@
+import { useTranslation } from "react-i18next";
+import { rarityJa } from "../data/passportJa";
 import type { Badge } from "../types/badge";
 import { BadgeIllustration } from "./BadgeIllustration";
 import { Star, CheckCircle2, Lock } from "lucide-react";
@@ -43,11 +45,17 @@ export function BadgeCard({
   onToggleFavorite,
   onClick,
 }: BadgeCardProps) {
+  const { t, i18n } = useTranslation();
+  const ja = i18n?.language === "ja";
   const rarityConfig = RARITY_LABELS[badge.rarity];
 
   return (
     <div
-      title={isUnlocked && earnedAt ? `Unlocked on ${earnedAt}` : undefined}
+      title={
+        isUnlocked && earnedAt
+          ? t("travelLog.earned", { date: earnedAt })
+          : undefined
+      }
       className={`group relative flex flex-col items-center text-center p-4 rounded-2xl transition-all duration-300 cursor-pointer border ${
         isUnlocked
           ? "bg-white dark:bg-slate-900 border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-md hover:-translate-y-0.5"
@@ -79,7 +87,7 @@ export function BadgeCard({
         </h4>
 
         {/* Description Snippet */}
-        <p className="mb-3 line-clamp-2 text-xs leading-snug text-slate-500 dark:text-slate-300">
+        <p className="mb-3 text-xs leading-snug text-slate-500 dark:text-slate-300">
           {badge.description}
         </p>
 
@@ -88,15 +96,15 @@ export function BadgeCard({
           <span
             className={`rounded-full border px-2 py-0.5 text-xs font-bold ${rarityConfig.style}`}
           >
-            {rarityConfig.label}
+            {ja ? rarityJa[badge.rarity] : rarityConfig.label}
           </span>
           {isUnlocked ? (
             <span className="inline-flex items-center gap-1 text-xs font-extrabold text-emerald-700 dark:text-emerald-300">
-              <CheckCircle2 className="h-3 w-3" /> Unlocked
+              <CheckCircle2 className="h-3 w-3" /> {t("travelLog.unlocked")}
             </span>
           ) : (
             <span className="inline-flex items-center gap-1 text-xs font-medium text-slate-500">
-              <Lock className="h-3 w-3" /> Locked
+              <Lock className="h-3 w-3" /> {t("travelLog.locked")}
             </span>
           )}
         </div>
@@ -112,7 +120,11 @@ export function BadgeCard({
               ? "bg-amber-100 text-amber-600 dark:bg-amber-950 dark:text-amber-400"
               : "bg-slate-100 dark:bg-slate-800 text-slate-500 opacity-0 group-hover:opacity-100"
           }`}
-          title={isFavorite ? "Remove from Showcase" : "Add to Showcase"}
+          title={
+            isFavorite
+              ? t("travelLog.removeShowcase")
+              : t("travelLog.addShowcase")
+          }
         >
           <Star
             className={`w-3.5 h-3.5 ${isFavorite ? "fill-amber-500" : ""}`}

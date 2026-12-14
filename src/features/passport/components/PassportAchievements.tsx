@@ -1,9 +1,13 @@
+import { useTranslation } from "react-i18next";
+import { milestones } from "../data/passportJa";
 import { useTripStore } from "@/shared/hooks/useTripStore";
 import { ACHIEVEMENTS_CATALOG } from "../data/achievements";
 import { AchievementEngine } from "../services/AchievementEngine";
 import { Trophy, CheckCircle2, Lock } from "lucide-react";
 
 export function PassportAchievements() {
+  const { t, i18n } = useTranslation();
+  const ja = i18n?.language === "ja";
   const { visited, visitedPrefectures, trips } = useTripStore();
 
   const evaluationContext = {
@@ -26,20 +30,19 @@ export function PassportAchievements() {
         <div className="space-y-1">
           <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400">
             <Trophy className="w-4 h-4" />
-            Major Travel Milestones
+            {t("travelLog.majorTravelMilestones")}
           </div>
           <h2 className="text-xl md:text-2xl font-extrabold text-slate-900 dark:text-white">
-            Travel Accomplishments & Heritage Goals
+            {t("travelLog.goals")}
           </h2>
           <p className="text-xs text-slate-500 dark:text-slate-300">
-            Permanent milestone awards unlocked as you complete collections and
-            reach travel benchmarks.
+            {t("travelLog.earnAwards")}
           </p>
         </div>
 
         <div className="px-4 py-2 rounded-2xl bg-amber-50 dark:bg-amber-950/60 border border-amber-200 dark:border-amber-800 shrink-0 text-center md:text-right">
           <div className="text-xs font-bold text-slate-500 dark:text-slate-300 uppercase tracking-wider">
-            Unlocked
+            {t("travelLog.milestoneUnlocked")}
           </div>
           <div className="text-xl font-extrabold text-amber-600 dark:text-amber-400">
             {totalUnlocked}{" "}
@@ -78,7 +81,11 @@ export function PassportAchievements() {
                 <div className="flex-1 min-w-0 space-y-1">
                   <div className="flex items-center justify-between gap-2">
                     <span className="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
-                      {ach.category}
+                      {ja
+                        ? ach.category === "Collections"
+                          ? "コレクション"
+                          : "旅の節目"
+                        : ach.category}
                     </span>
                     {status.isUnlocked ? (
                       <span className="inline-flex items-center gap-1 text-[11px] font-extrabold text-amber-600 dark:text-amber-400">
@@ -92,11 +99,13 @@ export function PassportAchievements() {
                   </div>
 
                   <h3 className="text-base font-extrabold text-slate-900 dark:text-white pt-1">
-                    {ach.title}
+                    {ja ? (milestones[ach.id]?.[0] ?? ach.title) : ach.title}
                   </h3>
 
                   <p className="text-xs text-slate-500 dark:text-slate-300 leading-relaxed">
-                    {ach.description}
+                    {ja
+                      ? (milestones[ach.id]?.[1] ?? ach.description)
+                      : ach.description}
                   </p>
                 </div>
               </div>

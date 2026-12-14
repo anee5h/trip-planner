@@ -565,7 +565,7 @@ export function DayPlanWidget({
     : t("destination.dayPlan.visitDurationUnavailable", { lng: locale });
 
   return (
-    <Card className="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden rounded-2xl focus:outline-none focus:ring-2 focus:ring-emerald-500/50">
+    <Card className="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden rounded-card focus:outline-none focus:ring-2 focus:ring-emerald-500/50">
       {hasGenerated && generatedPlan && !generatedPlan.isUnfeasible && (
         <div className="flex items-center gap-2 border-b border-slate-100 bg-slate-50/80 px-5 py-3 text-xs font-bold text-slate-700 dark:border-slate-800 dark:bg-slate-950/80 dark:text-slate-300 sm:px-6">
           <Clock className="size-4 text-emerald-700 dark:text-emerald-300" />
@@ -580,7 +580,7 @@ export function DayPlanWidget({
         {/* DEFAULT COMPACT ENTRY STATE */}
         {!hasGenerated && !showConfig && (
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-            <div className="space-y-1.5 max-w-xl text-xs text-slate-600 dark:text-slate-300">
+            <div className="space-y-2 max-w-xl text-base text-slate-600 dark:text-slate-300">
               {catalogueError ? (
                 <p className="leading-relaxed flex items-center gap-1">
                   {locale === "ja"
@@ -606,21 +606,23 @@ export function DayPlanWidget({
                 <>
                   <p className="leading-relaxed">
                     {isHubOrCity
-                      ? locale === "ja"
-                        ? `${localizedDestination.name}周辺で、移動時間と滞在バランスを最適化した1日・半日コースを作成します。`
-                        : `Create a customized itinerary combining ${destination.name} with nearby highlights and dining.`
-                      : locale === "ja"
-                        ? `${localizedDestination.name}への訪問を中心に、徒歩・ローカル移動圏内の周辺スポットを組み立てます。`
-                        : `Build a personalized schedule around ${destination.name} with optimal visit durations.`}
+                      ? t("travelLog.areaPlan", {
+                          name: localizedDestination.name,
+                          lng: locale,
+                        })
+                      : t("travelLog.dayPlan", {
+                          name: localizedDestination.name,
+                          lng: locale,
+                        })}
                   </p>
-                  <div className="flex flex-wrap items-center gap-2 pt-1 text-[11px] font-semibold text-slate-500 dark:text-slate-300">
+                  <div className="flex flex-wrap items-center gap-x-4 gap-y-2 pt-1 text-sm font-semibold text-slate-500 dark:text-slate-300">
                     <span className="flex items-center gap-1">
                       <Clock className="w-3.5 h-3.5 text-emerald-500" />
                       {suitableDurationLabel}
                     </span>
                     <span
                       data-testid="planner-default-summary"
-                      className="rounded-full bg-slate-100 dark:bg-slate-800 px-2 py-1"
+                      className="text-slate-700 dark:text-slate-200"
                     >
                       {locale === "ja"
                         ? `${planType === "half_day" ? "半日" : "1日"}・標準・${partySize}人`
@@ -638,13 +640,13 @@ export function DayPlanWidget({
             </div>
 
             {eligible && (
-              <div className="flex w-full shrink-0 flex-col gap-2 sm:w-auto sm:min-w-[190px]">
+              <div className="flex w-full flex-wrap items-center gap-2 sm:w-auto sm:justify-end">
                 <Button
                   onClick={() => {
                     trackCreationStarted(false);
                     handleGeneratePlan();
                   }}
-                  className="w-full min-h-[44px] bg-emerald-700 px-5 text-white font-semibold rounded-control shadow-sm flex items-center justify-center gap-2"
+                  className="flex-1 whitespace-nowrap min-h-[44px] bg-emerald-700 px-5 text-white font-semibold rounded-control shadow-sm flex items-center justify-center gap-2"
                 >
                   <Plus className="w-4 h-4" />
                   <span>
@@ -664,7 +666,7 @@ export function DayPlanWidget({
                   variant="ghost"
                   onClick={handleCustomize}
                   aria-expanded={showConfig}
-                  className="w-full min-h-[44px] rounded-control text-xs font-bold text-slate-600 dark:text-slate-300"
+                  className="min-h-[44px] rounded-control text-sm font-bold text-slate-600 dark:text-slate-300"
                 >
                   <SlidersHorizontal className="w-3.5 h-3.5 mr-1.5" />
                   {locale === "ja" ? "カスタマイズ" : "Customize"}
@@ -700,7 +702,7 @@ export function DayPlanWidget({
             >
               {/* Arrive at First Stop */}
               <div>
-                <label className="block font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">
+                <label className="block font-bold text-slate-700 dark:text-slate-300 mb-1.5 text-sm">
                   {locale === "ja"
                     ? "最初のスポットに到着"
                     : "Arrive at first stop"}
@@ -726,7 +728,7 @@ export function DayPlanWidget({
 
               {/* Time Available */}
               <div>
-                <label className="block font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">
+                <label className="block font-bold text-slate-700 dark:text-slate-300 mb-1.5 text-sm">
                   {locale === "ja" ? "滞在可能時間" : "Time available"}
                 </label>
                 <select
@@ -792,7 +794,7 @@ export function DayPlanWidget({
 
               {/* Pace */}
               <div>
-                <label className="block font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">
+                <label className="block font-bold text-slate-700 dark:text-slate-300 mb-1.5 text-sm">
                   {locale === "ja" ? "ペース" : "Pace"}
                 </label>
                 <select
@@ -834,7 +836,7 @@ export function DayPlanWidget({
                 className="grid grid-cols-1 gap-4 border-l-2 border-slate-100 pl-3 text-xs dark:border-slate-800 sm:grid-cols-2 md:col-span-3 md:grid-cols-3"
               >
                 <div>
-                  <label className="block font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">
+                  <label className="block font-bold text-slate-700 dark:text-slate-300 mb-1.5 text-sm">
                     {locale === "ja" ? "終了地点" : "Finish at"}
                   </label>
                   <select
@@ -854,7 +856,7 @@ export function DayPlanWidget({
                 </div>
 
                 <div>
-                  <label className="block font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">
+                  <label className="block font-bold text-slate-700 dark:text-slate-300 mb-1.5 text-sm">
                     {locale === "ja" ? "検索範囲" : "Area Catchment"}
                   </label>
                   <select
@@ -879,7 +881,7 @@ export function DayPlanWidget({
                 </div>
 
                 <div>
-                  <label className="block font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">
+                  <label className="block font-bold text-slate-700 dark:text-slate-300 mb-1.5 text-sm">
                     {locale === "ja" ? "人数" : "Party Size"}
                   </label>
                   <select

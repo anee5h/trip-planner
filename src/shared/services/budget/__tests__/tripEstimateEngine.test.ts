@@ -726,3 +726,29 @@ describe("evaluateBudgetAffordability (Explore restricted-tier filter)", () => {
     );
   });
 });
+
+it.each(["disneyland", "disneysea"])(
+  "includes the published adult ticket range exactly once for %s",
+  (id) => {
+    const dest = catalogue.find((item) => item.id === id) as Destination;
+    const estimate = (place: Destination) =>
+      calculateTripEstimateForVisit({
+        dest: place,
+        duration: "fullDay",
+        partySize: 2,
+        mode: "train",
+        homeCoords: origin,
+        includeOriginTravel: true,
+      });
+    const result = estimate(dest);
+    const without = estimate({ ...dest, admission: undefined });
+    expect(component(result, "admission").cost).toEqual({
+      kind: "bounded",
+      min: 17800,
+      max: 24800,
+    });
+    expect(
+      result.knownSubtotal.map((n, i) => n - without.knownSubtotal[i]),
+    ).toEqual([17800, 24800]);
+  },
+);

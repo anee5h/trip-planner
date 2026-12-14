@@ -1,3 +1,4 @@
+import { japaneseBadge } from "../data/passportJa";
 import { useRef, useState } from "react";
 import { useTripStore } from "@/shared/hooks/useTripStore";
 import { useCatalogue } from "@/shared/hooks/useCatalogue";
@@ -13,7 +14,8 @@ import { useTranslation } from "react-i18next";
 import { Layers, Train, Heart, MapPin, Sparkles } from "lucide-react";
 
 export function PassportBadges() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const ja = i18n?.language === "ja";
   const { visited, visitedPrefectures, trips } = useTripStore();
   // KAI-132: load the lite catalogue at the passport feature boundary;
   // BadgeEngine stays synchronous and receives the loaded catalogue. A
@@ -114,7 +116,7 @@ export function PassportBadges() {
             {t("ui.badges")}
           </h2>
           <p className="text-xs text-slate-500 dark:text-slate-300">
-            Badges earned by visiting destinations across Japan.
+            {t("travelLog.badgesHint")}
           </p>
         </div>
 
@@ -135,10 +137,18 @@ export function PassportBadges() {
       <div className="flex items-center gap-1.5">
         {[
           { id: "all", label: t("ui.collections"), Icon: Layers },
-          { id: "travel-style", label: "Travel Style", Icon: Train },
-          { id: "interests", label: "Interests", Icon: Heart },
-          { id: "regional", label: "Regional", Icon: MapPin },
-          { id: "experience", label: "Experience", Icon: Sparkles },
+          {
+            id: "travel-style",
+            label: t("travelLog.travelStyle"),
+            Icon: Train,
+          },
+          { id: "interests", label: t("travelLog.interests"), Icon: Heart },
+          { id: "regional", label: t("travelLog.regional"), Icon: MapPin },
+          {
+            id: "experience",
+            label: t("travelLog.experience"),
+            Icon: Sparkles,
+          },
         ].map((cat) => {
           const isActive = activeCategory === cat.id;
           const Icon = cat.Icon;
@@ -174,7 +184,7 @@ export function PassportBadges() {
           return (
             <BadgeCard
               key={badge.id}
-              badge={badge}
+              badge={ja ? japaneseBadge(badge) : badge}
               isUnlocked={status.isUnlocked}
               earnedAt={status.earnedAt}
               isFavorite={isFav}
