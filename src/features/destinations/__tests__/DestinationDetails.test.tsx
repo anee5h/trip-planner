@@ -919,4 +919,25 @@ describe("DestinationDetails UI polish (home/destination polish)", () => {
 
     weatherState.loading = false;
   });
+
+  it("shows general-entry variable ticket prices in the hero (DisneySea)", async () => {
+    localeState.locale = "en";
+    render("/destinations/disneysea");
+    await act(async () => {
+      await flush(220);
+    });
+    expect(host.textContent).toContain("destination.heroFacts.entry");
+    expect(host.textContent).toContain("¥17,800–24,800");
+    expect(host.textContent).toContain("travelLog.variable");
+  });
+
+  it("omits scoped partial passes from the generic hero entry headline (Ghibli Park)", async () => {
+    localeState.locale = "en";
+    render("/destinations/ghibli-park-nagakute");
+    await act(async () => {
+      await flush(220);
+    });
+    expect(host.textContent).toContain("Ghibli Park");
+    expect(host.textContent).not.toContain("destination.heroFacts.entry");
+  });
 });

@@ -142,7 +142,7 @@ test("Japanese Passport shows progress and shares a count without private detail
   page,
 }) => {
   test.skip(!RUN, "requires isolated auth");
-  await signInAsTestUser(page, ["Hokkaido", "Tokyo"]);
+  await signInAsTestUser(page, ["Hokkaido\x8D", "Tokyo"]);
   await page.goto("/ja/passport");
   await page.getByRole("button", { name: "日本地図", exact: true }).click();
   await expect(

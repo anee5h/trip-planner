@@ -435,6 +435,17 @@ export function useTripSync({
   latestTripsRef.current = trips;
   const tripWriteChainRef = useRef<Promise<void>>(Promise.resolve());
   const lastSyncedProfileRef = useRef<string | null>(null);
+  const profileWriteInFlightRef = useRef<boolean>(false);
+  const pendingProfileWriteRef = useRef<{
+    userId: string;
+    snapshot: string;
+    normalizedFavorites: string[];
+    safeVisited: string[];
+    safePrefectures: string[];
+    normalizedVisitedDates: VisitDates;
+    normalizedRatings: DestinationRatings;
+    savedHomeStation: string;
+  } | null>(null);
   const explicitOriginMutationRef = useRef<{
     userId: string;
     label: string;
@@ -474,6 +485,8 @@ export function useTripSync({
       explicitOriginMutationRef.current = null;
       hydratedUserIdRef.current = null;
       lastSyncedProfileRef.current = null;
+      pendingProfileWriteRef.current = null;
+      profileWriteInFlightRef.current = false;
       hydrationVersionRef.current += 1;
 
       if (profileSyncTimeoutRef.current) {
@@ -857,7 +870,11 @@ export function useTripSync({
       homeStation: savedHomeStation,
     });
 
-    if (lastSyncedProfileRef.current === snapshot) return;
+    if (
+      !profileWriteInFlightRef.current &&
+      lastSyncedProfileRef.current === snapshot
+    )
+      return;
 
     // home_station is owned by the explicit account-origin mutation. While it
     // is in flight, the generic debounce must not send a stale profile.
@@ -878,7 +895,11 @@ export function useTripSync({
         profileSyncTimeoutRef.current = null;
       }
       if (explicitOriginMutation.status === "pending") return;
-      if (lastSyncedProfileRef.current === snapshot) return;
+      if (
+        !profileWriteInFlightRef.current &&
+        lastSyncedProfileRef.current === snapshot
+      )
+        return;
     }
 
     if (profileSyncTimeoutRef.current) {
@@ -893,63 +914,104 @@ export function useTripSync({
         return;
       }
 
-      setProfileSyncStatus("saving");
-      const updatedAt = new Date().toISOString();
-
-      const payload = {
-        id: userId,
-        // An unrelated edit in an older tab must not replace newer cloud saves.
-        ...(lastSyncedProfileRef.current &&
-        JSON.stringify(
-          (JSON.parse(lastSyncedProfileRef.current) as ProfileSnapshot)
-            .favorites,
-        ) === JSON.stringify(normalizedFavorites)
-          ? {}
-          : { favorites: normalizedFavorites }),
-        visited: safeVisited,
-        visited_prefectures: safePrefectures,
-        visited_dates: normalizedVisitedDates,
-        destination_ratings: normalizedRatings,
-        home_station: savedHomeStation,
-        updated_at: updatedAt,
+      pendingProfileWriteRef.current = {
+        userId,
+        snapshot,
+        normalizedFavorites,
+        safeVisited,
+        safePrefectures,
+        normalizedVisitedDates,
+        normalizedRatings,
+        savedHomeStation,
       };
 
-      void (async () => {
-        const { error } = await withJwtFutureRecovery(
-          client,
-          () => client.from("user_data").upsert(payload),
-          {
-            phase: "user_data.save",
-            isStillCurrent: () =>
-              previousUserIdRef.current === userId &&
-              hydratedUserIdRef.current === userId,
-            userId,
-          },
-        );
+      if (profileWriteInFlightRef.current) {
+        return;
+      }
 
-        if (
-          previousUserIdRef.current !== userId ||
-          hydratedUserIdRef.current !== userId
-        ) {
-          return;
-        }
+      const flushProfileWrites = async () => {
+        profileWriteInFlightRef.current = true;
+        try {
+          while (pendingProfileWriteRef.current) {
+            const next = pendingProfileWriteRef.current;
+            pendingProfileWriteRef.current = null;
 
-        if (error) {
-          console.error("[Meguruto Sync] Failed to sync user_data:", error);
-          setProfileSyncStatus("error");
-          toast.error("Failed to sync profile to cloud.", {
-            id: "user-data-sync-error",
-          });
-          return;
-        }
+            if (
+              previousUserIdRef.current !== next.userId ||
+              hydratedUserIdRef.current !== next.userId
+            ) {
+              return;
+            }
 
-        lastSyncedProfileRef.current = snapshot;
-        setProfileSyncStatus("ready");
-        const syncedDate = getDatePart(updatedAt);
-        if (syncedDate) {
-          setLastSyncedDate?.(syncedDate);
+            if (lastSyncedProfileRef.current === next.snapshot) {
+              setProfileSyncStatus("ready");
+              continue;
+            }
+
+            setProfileSyncStatus("saving");
+            const updatedAt = new Date().toISOString();
+
+            const payload = {
+              id: next.userId,
+              // An unrelated edit in an older tab must not replace newer cloud saves.
+              ...(lastSyncedProfileRef.current &&
+              JSON.stringify(
+                (JSON.parse(lastSyncedProfileRef.current) as ProfileSnapshot)
+                  .favorites,
+              ) === JSON.stringify(next.normalizedFavorites)
+                ? {}
+                : { favorites: next.normalizedFavorites }),
+              visited: next.safeVisited,
+              visited_prefectures: next.safePrefectures,
+              visited_dates: next.normalizedVisitedDates,
+              destination_ratings: next.normalizedRatings,
+              home_station: next.savedHomeStation,
+              updated_at: updatedAt,
+            };
+
+            const { error } = await withJwtFutureRecovery(
+              client,
+              () => client.from("user_data").upsert(payload),
+              {
+                phase: "user_data.save",
+                isStillCurrent: () =>
+                  previousUserIdRef.current === next.userId &&
+                  hydratedUserIdRef.current === next.userId,
+                userId: next.userId,
+              },
+            );
+
+            if (
+              previousUserIdRef.current !== next.userId ||
+              hydratedUserIdRef.current !== next.userId
+            ) {
+              return;
+            }
+
+            if (error) {
+              console.error("[Meguruto Sync] Failed to sync user_data:", error);
+              setProfileSyncStatus("error");
+              toast.error("Failed to sync profile to cloud.", {
+                id: "user-data-sync-error",
+              });
+              return;
+            }
+
+            lastSyncedProfileRef.current = next.snapshot;
+            if (!pendingProfileWriteRef.current) {
+              setProfileSyncStatus("ready");
+            }
+            const syncedDate = getDatePart(updatedAt);
+            if (syncedDate) {
+              setLastSyncedDate?.(syncedDate);
+            }
+          }
+        } finally {
+          profileWriteInFlightRef.current = false;
         }
-      })();
+      };
+
+      void flushProfileWrites();
     }, 1000);
 
     return () => {

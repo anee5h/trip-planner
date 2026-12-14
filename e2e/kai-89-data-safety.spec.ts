@@ -27,7 +27,9 @@ const DESTINATION_MATRIX = [
 ] as const;
 
 async function expandDetailsForSafety(page: Page) {
-  for (const summary of await page.locator("details > summary").all()) {
+  for (const summary of await page
+    .locator("details:not([open]) > summary")
+    .all()) {
     if (await summary.isVisible()) {
       await summary.click();
     }
@@ -266,7 +268,10 @@ test.describe("KAI-89 rendered data safety", () => {
     for (const id of ["otsu-city", "tottori-city", "beppu-city"]) {
       await page.goto(`/destinations/${id}`);
       await page.locator("#detail-tab-plan").click();
-      const duration = page.getByText(/Visit duration:/).first();
+      const duration = page
+        .locator("#plan-this-trip")
+        .getByText(/Visit duration:/)
+        .first();
       await expect(duration).toBeVisible();
       const text = await duration.innerText();
       expect(text).not.toContain("~");

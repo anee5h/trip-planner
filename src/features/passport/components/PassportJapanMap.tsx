@@ -2,7 +2,7 @@ import { useTranslation } from "react-i18next";
 import { useRef, useState } from "react";
 import Japan from "@react-map/japan";
 import { Download, Share2 } from "lucide-react";
-import { useTripStore } from "@/shared/hooks/useTripStore";
+import { formatPrefectureId, useTripStore } from "@/shared/hooks/useTripStore";
 import { useLocale } from "@/shared/context/LocaleContext";
 import {
   localizePlaceLabel,
@@ -18,15 +18,12 @@ export function PassportJapanMap() {
   const [sharing, setSharing] = useState(false);
   const [selected, setSelected] = useState<string | null>(null);
   const map = useRef<HTMLDivElement>(null);
-  const visited = REGIONS.flatMap((r) => r.prefectures).filter((p) =>
-    isPrefectureVisited(p),
-  );
+  const hasVisited = (name: string) =>
+    isPrefectureVisited(name) || isPrefectureVisited(formatPrefectureId(name));
+  const visited = REGIONS.flatMap((r) => r.prefectures).filter(hasVisited);
   // @react-map/japan 1.0.10 appends a control character to Hokkaido.
   const colors = Object.fromEntries(
-    visited.map((name) => [
-      name === "Hokkaido" ? "Hokkaido\x8d" : name,
-      "#10b981",
-    ]),
+    visited.map((name) => [formatPrefectureId(name), "#10b981"]),
   );
   const count = visited.length;
   const message = t("travelLog.shareProgress", { count });
@@ -151,7 +148,7 @@ export function PassportJapanMap() {
             {selected
               ? formatPrefecture(selected, locale) +
                 " · " +
-                (isPrefectureVisited(selected)
+                (hasVisited(selected)
                   ? t("travelLog.visited")
                   : t("travelLog.notVisited"))
               : t("travelLog.mapHint")}
@@ -159,9 +156,7 @@ export function PassportJapanMap() {
         </div>
         <div className="grid grid-cols-2 gap-5 md:grid-cols-1">
           {REGIONS.map((region) => {
-            const n = region.prefectures.filter((p) =>
-              isPrefectureVisited(p),
-            ).length;
+            const n = region.prefectures.filter(hasVisited).length;
             return (
               <div key={region.name}>
                 <div className="mb-2 flex justify-between gap-2 text-sm font-semibold">

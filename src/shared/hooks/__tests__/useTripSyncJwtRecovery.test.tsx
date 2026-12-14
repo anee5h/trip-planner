@@ -378,6 +378,63 @@ describe("useTripSync JWT-future recovery — profile save", () => {
     });
     expect(mocks.upsert.mock.calls[0][0]).not.toHaveProperty("favorites");
   });
+
+  it("sends the removed bookmark when a bookmark is added, then removed with a visit before the first write returns", async () => {
+    mocks.maybeSingle.mockResolvedValueOnce({ data: CLOUD_ROW, error: null });
+    let resolveFirstWrite!: (value: { data: null; error: null }) => void;
+    const firstWritePromise = new Promise<{ data: null; error: null }>(
+      (resolve) => {
+        resolveFirstWrite = resolve;
+      },
+    );
+    mocks.upsert
+      .mockReturnValueOnce(firstWritePromise)
+      .mockResolvedValueOnce({ data: null, error: null });
+
+    await act(async () => {
+      render(user);
+      await Promise.resolve();
+    });
+
+    // Step 1: add disneysea and start the first profile write (still pending).
+    await act(async () => {
+      latest.setFavorites(["kyoto-city", "disneysea"]);
+    });
+    await act(async () => {
+      vi.advanceTimersByTime(1100);
+      await Promise.resolve();
+    });
+    expect(mocks.upsert).toHaveBeenCalledTimes(1);
+    expect(mocks.upsert.mock.calls[0][0]).toMatchObject({
+      favorites: ["kyoto-city", "disneysea"],
+    });
+
+    // Step 2: remove disneysea and record a visit while the first write is still in flight.
+    await act(async () => {
+      latest.setFavorites(["kyoto-city"]);
+      latest.setVisited(["disneysea"]);
+    });
+    await act(async () => {
+      vi.advanceTimersByTime(1100);
+      await Promise.resolve();
+    });
+    // Serialized: second write waits until the first write completes.
+    expect(mocks.upsert).toHaveBeenCalledTimes(1);
+
+    // Step 3: first write returns; queued second write runs and MUST include the removed favorite.
+    await act(async () => {
+      resolveFirstWrite({ data: null, error: null });
+      await Promise.resolve();
+      await Promise.resolve();
+    });
+
+    expect(mocks.upsert).toHaveBeenCalledTimes(2);
+    expect(mocks.upsert.mock.calls[1][0]).toMatchObject({
+      favorites: ["kyoto-city"],
+      visited: expect.arrayContaining(["disneysea"]),
+    });
+    expect(latest.sync.profileSyncStatus).toBe("ready");
+  });
   it("recovers a transient PGRST303 on the user_data upsert", async () => {
     mocks.maybeSingle.mockResolvedValueOnce({ data: CLOUD_ROW, error: null });
     mocks.upsert

@@ -1741,14 +1741,20 @@ export default function DestinationDetails() {
           duration,
         }).components.find((item) => item.evidence.scope === "admission")
       : undefined;
-  // Only a reviewed admission fact is shown as the entry fee. A category
-  // default or modelled estimate is not this place's fee, and a zero is never
-  // read as free.
+  // Only a reviewed general-entry admission fact is shown as the hero entry
+  // fee. Scoped/partial passes (e.g. main_site_only, open_area, per_activity)
+  // stay in the full cost breakdown where their coverage is explained.
   const placeEntry = (() => {
     const component = placeEntryComponent;
     if (!component) return undefined;
+    const scope = destination.admission?.scope;
+    const isGeneralScope =
+      !scope || scope === "general_entry" || scope === "whole_area";
     if (component.evidence.state === "verified_free")
-      return { label: t("destination.heroFacts.free"), estimated: false };
+      return isGeneralScope
+        ? { label: t("destination.heroFacts.free"), estimated: false }
+        : undefined;
+    if (!isGeneralScope) return undefined;
     const variable =
       component.evidence.state === "variable_price" &&
       component.evidence.derivation === "source_fact";

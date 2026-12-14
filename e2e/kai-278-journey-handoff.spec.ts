@@ -58,8 +58,9 @@ test("KAI-278 Kyoto child cards explicitly represent local access", async ({
     page.getByRole("heading", { name: /Kyoto City/i }).first(),
   ).toBeVisible();
 
-  await page.locator("#detail-tab-map").click();
-  const localScopes = page.locator('[data-testid="journey-scope"]');
+  const localScopes = page.locator(
+    '[data-section="top-sights"] [data-testid="journey-scope"]',
+  );
   await expect(localScopes.first()).toBeVisible();
   await expect(localScopes.first()).toContainText("Local access");
   await expect(localScopes.first()).not.toContainText("Tokyo");
