@@ -58,7 +58,7 @@ const personalAssumptions = {
 };
 
 describe("carCostV2", () => {
-  it("calculates personal car fuel + toll + parking from routed km", () => {
+  it("calculates personal car fuel + toll from routed km without folding parking into totals", () => {
     const result = calculatePersonalCarCost(route, personalAssumptions);
     expect(result.routedDistanceKm).toBe(210);
     expect(result.vehiclesNeeded).toBe(1);
@@ -67,7 +67,7 @@ describe("carCostV2", () => {
       toll: [6200, 6200],
       parking: [500, 1000],
     });
-    expect(result.cost).toEqual({ kind: "bounded", min: 7750, max: 11400 });
+    expect(result.cost).toEqual({ kind: "bounded", min: 7250, max: 10400 });
   });
 
   it("does not multiply one vehicle cost by two travellers", () => {
@@ -86,10 +86,10 @@ describe("carCostV2", () => {
       partySize: 6,
     });
     expect(result.vehiclesNeeded).toBe(2);
-    expect(result.cost).toEqual({ kind: "bounded", min: 15500, max: 22800 });
+    expect(result.cost).toEqual({ kind: "bounded", min: 14500, max: 20800 });
   });
 
-  it("returns bounded fuel and parking with an explicit toll exclusion", () => {
+  it("returns bounded fuel with an explicit toll exclusion and excludes parking", () => {
     const unknownToll = {
       ...route,
       outbound: {
@@ -98,7 +98,8 @@ describe("carCostV2", () => {
       },
     };
     const result = calculatePersonalCarCost(unknownToll, personalAssumptions);
-    expect(result.cost).toEqual({ kind: "bounded", min: 1550, max: 5200 });
+    expect(result.cost).toEqual({ kind: "bounded", min: 1050, max: 4200 });
+    expect(result.breakdown?.parking).toEqual([500, 1000]);
     expect(result.reason).toBe("toll_unknown");
     expect(result.tollsExcluded).toBe(true);
   });
@@ -138,16 +139,16 @@ describe("carCostV2", () => {
     expect(day.rentalDays).toBe(1);
     expect(twoNights.rentalDays).toBe(2);
     expect(threeNights.rentalDays).toBe(3);
-    expect(twoNights.cost).toEqual({ kind: "bounded", min: 19750, max: 31400 });
+    expect(twoNights.cost).toEqual({ kind: "bounded", min: 19250, max: 30400 });
     expect(threeNights.cost).toEqual({
       kind: "bounded",
-      min: 25750,
-      max: 41400,
+      min: 25250,
+      max: 40400,
     });
     expect(day.vehiclesNeeded).toBe(1);
   });
 
-  it("retains partial fuel and parking when one toll is unknown", () => {
+  it("retains partial fuel when one toll is unknown without folding parking", () => {
     const partialRoute = {
       ...route,
       returnRoute: {
@@ -157,19 +158,19 @@ describe("carCostV2", () => {
     };
     const result = calculatePersonalCarCost(partialRoute, personalAssumptions);
 
-    expect(result.cost).toEqual({ kind: "bounded", min: 1550, max: 5200 });
+    expect(result.cost).toEqual({ kind: "bounded", min: 1050, max: 4200 });
     expect(result.reason).toBe("toll_unknown");
     expect(result.tollsExcluded).toBe(true);
     expect(result.breakdown?.fuel).toEqual([1050, 4200]);
     expect(result.breakdown?.parking).toEqual([500, 1000]);
     expect(result.breakdown?.toll).toBeUndefined();
-    expect(result.knownCost).toEqual([1550, 5200]);
+    expect(result.knownCost).toEqual([1050, 4200]);
     expect(result.assumptionProvenance).toEqual(
       DEFAULT_PERSONAL_CAR_ASSUMPTION_PROVENANCE,
     );
   });
 
-  it("returns rental plus fuel and parking when tolls are excluded", () => {
+  it("returns rental plus fuel when tolls are excluded without folding parking", () => {
     const unknownToll = {
       ...route,
       returnRoute: {
@@ -183,7 +184,8 @@ describe("carCostV2", () => {
       vehicleClass: "compact",
       dailyRentalChargeJPY: DEFAULT_RENTAL_DAILY_CHARGES,
     });
-    expect(result.cost).toEqual({ kind: "bounded", min: 7550, max: 15200 });
+    expect(result.cost).toEqual({ kind: "bounded", min: 7050, max: 14200 });
+    expect(result.breakdown?.parking).toEqual([500, 1000]);
     expect(result.reason).toBe("toll_unknown");
     expect(result.tollsExcluded).toBe(true);
   });

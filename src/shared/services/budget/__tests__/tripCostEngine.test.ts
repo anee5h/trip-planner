@@ -280,7 +280,7 @@ describe("KAI-217A engine — accommodation", () => {
     expect(r.accommodation).toEqual({ perNight: 0, nights: 0 });
   });
 
-  it("2D1N → 1 night × per-night allowance (never × party)", () => {
+  it("2D1N → 1 night × room-scaled allowance (2 rooms for party of 4, never × party)", () => {
     const r = calculateTripCost(
       ctx({
         duration: "2d1n",
@@ -288,9 +288,9 @@ describe("KAI-217A engine — accommodation", () => {
       }),
     );
     const c = byScope(r, "accommodation")!;
-    expect(r.accommodation).toEqual({ perNight: 10000, nights: 1 });
-    expect(accommodationTotal(r.accommodation!)).toBe(10000);
-    expect(c.cost).toEqual({ kind: "bounded", min: 10000, max: 22000 });
+    expect(r.accommodation).toEqual({ perNight: 20000, nights: 1 });
+    expect(accommodationTotal(r.accommodation!)).toBe(20000);
+    expect(c.cost).toEqual({ kind: "bounded", min: 20000, max: 44000 });
     expect(c.evidence.derivation).toBe("model_estimate");
   });
 
@@ -306,15 +306,27 @@ describe("KAI-217A engine — accommodation", () => {
     expect(c.cost).toEqual({ kind: "bounded", min: 40000, max: 88000 });
   });
 
-  it("accommodation is party-total per night — NEVER multiplies by party size", () => {
-    const r = calculateTripCost(
-      ctx({
-        duration: "3d2n",
-        partySize: 4,
-      }),
+  it("accommodation scales by rooms needed (ceil(partySize / 2)), not flat or per-person", () => {
+    const one = calculateTripCost(ctx({ duration: "2d1n", partySize: 1 }));
+    const two = calculateTripCost(ctx({ duration: "2d1n", partySize: 2 }));
+    const four = calculateTripCost(ctx({ duration: "3d2n", partySize: 4 }));
+    const six = calculateTripCost(ctx({ duration: "2d1n", partySize: 6 }));
+
+    expect(byScope(one, "accommodation")!.cost).toEqual({
+      kind: "bounded",
+      min: 10000,
+      max: 22000,
+    });
+    expect(byScope(two, "accommodation")!.cost).toEqual(
+      byScope(one, "accommodation")!.cost,
     );
-    expect(accommodationTotal(r.accommodation!)).toBe(20000);
-    expect(accommodationTotal(r.accommodation!)).not.toBe(20000 * 4);
+    expect(accommodationTotal(four.accommodation!)).toBe(40000);
+    expect(accommodationTotal(four.accommodation!)).not.toBe(20000 * 4);
+    expect(byScope(six, "accommodation")!.cost).toEqual({
+      kind: "bounded",
+      min: 30000,
+      max: 66000,
+    });
   });
 
   it("uses the standard overnight default when allowance is absent", () => {
