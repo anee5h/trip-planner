@@ -85,7 +85,7 @@ export function PassportTimelineCalendar() {
   const { locale } = useLocale();
   const { t } = useTranslation();
   const ja = locale === "ja";
-  const { visited, getVisitedDates, trips, lastSyncedDate } = useTripStore();
+  const { visited, getVisitedDates, trips } = useTripStore();
   const { places: catalogue } = useCatalogue({ need: "summary" });
 
   const [filterType, setFilterType] = useState<"all" | "visited" | "trips">(
@@ -107,8 +107,8 @@ export function PassportTimelineCalendar() {
       const dest = catalogue.find((d) => d.id === vId);
       if (dest) {
         const dates = getVisitedDates(vId);
-        const fallbackDate = lastSyncedDate || "";
-        const datesToProcess = dates.length > 0 ? dates : [fallbackDate];
+
+        const datesToProcess = dates.length > 0 ? dates : [""];
 
         datesToProcess.forEach((dateStr, idx) => {
           let year = "Undated";
@@ -130,7 +130,7 @@ export function PassportTimelineCalendar() {
             id: `visited-${vId}-${idx}`,
             type: "visited",
             title: getLocalizedPlace(dest, locale).name,
-            dateStr: dates.length ? dateStr : "",
+            dateStr,
             year,
             monthKey,
             prefecture: dest.prefecture,
@@ -179,7 +179,7 @@ export function PassportTimelineCalendar() {
     });
 
     return events;
-  }, [visited, getVisitedDates, trips, lastSyncedDate, catalogue, locale, t]);
+  }, [visited, getVisitedDates, trips, catalogue, locale]);
 
   // Filter events
   const filteredEvents = useMemo(() => {
@@ -305,16 +305,24 @@ export function PassportTimelineCalendar() {
               0,
             );
 
-            const monthKeys = Object.keys(monthsMap).sort((a, b) =>
-              b.localeCompare(a),
-            );
+            const monthKeys = Object.keys(monthsMap).sort((a, b) => {
+              if (a === "Undated") return 1;
+              if (b === "Undated") return -1;
+              return b.localeCompare(a);
+            });
 
             // Active month inside year (null/undefined means "All")
             const selected = selectedMonthKey[yearStr];
             const activeMonthKey =
               selected && monthsMap[selected] ? selected : null;
             const displayMonth =
-              activeMonthKey ?? monthKeys.find((key) => key !== "Undated");
+              activeMonthKey ??
+              monthKeys.find((key) =>
+                monthsMap[key].some((event) =>
+                  /^\d{4}[-/]\d{2}[-/]\d{2}/.test(event.dateStr.trim()),
+                ),
+              ) ??
+              monthKeys.find((key) => key !== "Undated");
             const showCalendar =
               displayMonth && /^\d{4}-(0[1-9]|1[0-2])$/.test(displayMonth);
 
