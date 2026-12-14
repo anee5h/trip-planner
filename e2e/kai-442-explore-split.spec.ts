@@ -29,6 +29,7 @@ test("desktop switches between full list and the linked split map", async ({
     "true",
   );
   await page.getByTestId("explore-view-grid").click();
+  await expect(page).toHaveURL(/\/destinations\?.*layout=list/);
   await expect(page.getByTestId("explore-split-map")).toHaveCount(0);
   await expect(page.getByTestId("destination-card").first()).toBeVisible();
   await page.locator('a[href^="/destinations/"]').first().click();

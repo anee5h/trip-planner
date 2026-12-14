@@ -400,7 +400,7 @@ function HomeSurface() {
     >
       <section className="home-compact-surface relative bg-white py-3 sm:py-6 lg:py-8 dark:bg-slate-950">
         <div className="container mx-auto max-w-6xl px-4">
-          <div className="home-compact-heading mb-5 flex items-center justify-between gap-6 sm:mb-7 lg:gap-14">
+          <div className="home-compact-heading mb-4 flex items-center justify-between gap-6 sm:mb-6 lg:gap-14">
             <div>
               <h1
                 data-testid="home-headline"
@@ -427,7 +427,7 @@ function HomeSurface() {
             <div
               aria-hidden="true"
               data-season={getFixedSeason()}
-              className="home-season-photo hidden h-52 w-1/2 shrink-0 rounded-3xl xl:h-60 bg-cover bg-center lg:block"
+              className="home-season-photo hidden h-44 w-1/2 shrink-0 rounded-3xl xl:h-52 bg-cover bg-center lg:block"
             />
           </div>
 
