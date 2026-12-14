@@ -74,7 +74,7 @@ export function DestinationDetailOverview({
         className="py-1 sm:py-2"
       >
         <div className="flex items-center justify-between gap-3">
-          <h2 className="text-xl font-bold tracking-tight text-slate-900 dark:text-white">
+          <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
             {copy.atAGlance}
           </h2>
           {wikiSummary && !localizedDestination?.description && (
@@ -96,7 +96,7 @@ export function DestinationDetailOverview({
         {/* Primary Description */}
         {(localizedDestination?.description ||
           (locale === "en" ? destination.notes : destination.notesJa)) && (
-          <p className="mb-4 max-w-3xl text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+          <p className="my-4 max-w-3xl text-base leading-relaxed text-slate-600 dark:text-slate-300">
             {localizedDestination?.description ||
               (locale === "en" ? destination.notes : destination.notesJa)}
           </p>
@@ -145,7 +145,7 @@ export function DestinationDetailOverview({
               onClick={handleToggleWikipedia}
               aria-expanded={isWikiExpanded}
               data-testid="wikipedia-toggle"
-              className="inline-flex min-h-9 items-center gap-1.5 rounded-lg px-1.5 py-1 text-xs font-bold text-emerald-700 transition-colors hover:bg-emerald-50/70 hover:text-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 dark:text-emerald-300 dark:hover:bg-emerald-950/40 dark:hover:text-emerald-200"
+              className="inline-flex min-h-11 items-center gap-1.5 rounded-lg px-1.5 py-1 text-xs font-bold text-emerald-700 transition-colors hover:bg-emerald-50/70 hover:text-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 dark:text-emerald-300 dark:hover:bg-emerald-950/40 dark:hover:text-emerald-200"
             >
               <BookOpen className="w-3.5 h-3.5" />
               <span>
@@ -297,7 +297,7 @@ export function DestinationDetailHubDiscovery({
           <div>
             <h2
               id="hub-discovery-heading"
-              className="mt-1 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white"
+              className="mt-6 text-2xl font-bold tracking-tight text-slate-900 dark:text-white"
             >
               {locale === "ja"
                 ? `${localizedDestination?.name || destination.name}の見どころ`
@@ -419,7 +419,7 @@ export function DestinationDetailGoNext({
             </p>
             <h2
               id="go-next-heading"
-              className="mt-1 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white"
+              className="mt-6 text-2xl font-bold tracking-tight text-slate-900 dark:text-white"
             >
               {locale === "ja" ? "次に見る" : "Go next"}
             </h2>
@@ -488,7 +488,7 @@ export function DestinationDetailGoNext({
             </p>
             <h2
               id="related-places-heading"
-              className="mt-1 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white"
+              className="mt-6 text-2xl font-bold tracking-tight text-slate-900 dark:text-white"
             >
               {locale === "ja"
                 ? "この旅の周辺スポット"

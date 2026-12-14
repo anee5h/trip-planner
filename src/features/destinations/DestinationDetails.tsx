@@ -1660,6 +1660,20 @@ export default function DestinationDetails() {
       return cost?.completeness !== "unavailable" && cost?.tollsExcluded;
     })(),
   );
+  const planLink = (
+    <button
+      type="button"
+      className="inline-flex min-h-11 items-center justify-center rounded-control bg-emerald-700 px-6 font-semibold text-white hover:bg-emerald-800"
+      onClick={() => {
+        setActiveTab("plan");
+        requestAnimationFrame(() =>
+          document.getElementById("detail-tab-plan")?.focus(),
+        );
+      }}
+    >
+      {t("destination.tabs.openPlan")}
+    </button>
+  );
   // KAI-464: a single place answers "is it open, and what does entry cost?".
   const isPlace = destination.role === "poi";
   const placeHoursText =
@@ -2196,6 +2210,7 @@ export default function DestinationDetails() {
               isWikiExpanded={isWikiExpanded}
               isWikiLoading={isWikiLoading}
             />
+            <div className="flex flex-col sm:items-start">{planLink}</div>
             <DestinationDetailHubDiscovery
               hasHubDiscovery={hasHubDiscovery}
               locale={locale}
@@ -2240,6 +2255,26 @@ export default function DestinationDetails() {
             className="space-y-6 sm:space-y-8"
           >
             <DestinationDetailBeforeYouGo
+              tripSummary={
+                <div className="flex min-w-0 flex-col gap-4 self-start rounded-card bg-slate-100 p-5 dark:bg-slate-900 sm:p-7">
+                  {!isPlace && heroCostLabel && (
+                    <div>
+                      <p className="text-sm font-semibold">
+                        {t("destination.tabs.estimate", { count: partySize })}
+                      </p>
+                      <p className="mt-2 text-2xl font-bold tracking-tight tabular-nums">
+                        {heroCostLabel}
+                      </p>
+                      {heroCostPartial && (
+                        <p className="mt-1 font-semibold text-amber-800 dark:text-amber-200">
+                          {t("destination.heroFacts.partial")}
+                        </p>
+                      )}
+                    </div>
+                  )}
+                  {planLink}
+                </div>
+              }
               locale={locale}
               copy={copy}
               availableModes={availableModes}

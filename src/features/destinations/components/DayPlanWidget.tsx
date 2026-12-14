@@ -21,6 +21,8 @@ import {
 } from "@/shared/services/recommendation/DayPlanGeneratorService";
 import { toast } from "sonner";
 import { Card, CardContent } from "@/shared/components/ui/card";
+import { getPhotoCredit } from "@/shared/utils/photoCredit";
+import { PhotoCredit } from "./PhotoCredit";
 import { Button } from "@/shared/components/ui/button";
 import { Badge } from "@/shared/components/ui/badge";
 import {
@@ -565,7 +567,7 @@ export function DayPlanWidget({
     : t("destination.dayPlan.visitDurationUnavailable", { lng: locale });
 
   return (
-    <Card className="w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden rounded-card focus:outline-none focus:ring-2 focus:ring-emerald-500/50">
+    <Card className="w-full overflow-hidden border-0 bg-transparent shadow-none dark:bg-transparent focus:outline-none focus:ring-2 focus:ring-emerald-500/50">
       {hasGenerated && generatedPlan && !generatedPlan.isUnfeasible && (
         <div className="flex items-center gap-2 border-b border-slate-100 bg-slate-50/80 px-5 py-3 text-xs font-bold text-slate-700 dark:border-slate-800 dark:bg-slate-950/80 dark:text-slate-300 sm:px-6">
           <Clock className="size-4 text-emerald-700 dark:text-emerald-300" />
@@ -576,7 +578,7 @@ export function DayPlanWidget({
         </div>
       )}
 
-      <CardContent className="p-4 sm:p-5 space-y-4">
+      <CardContent className="p-0 space-y-4">
         {/* DEFAULT COMPACT ENTRY STATE */}
         {!hasGenerated && !showConfig && (
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
@@ -1151,15 +1153,35 @@ export function DayPlanWidget({
                         .findIndex((s: DayPlanStep) => s.id === step.id);
 
                       if (step.type === "destination") {
+                        const stopPhotoUrl = step.destination?.heroImage;
+                        const stopPhotoCredit = stopPhotoUrl
+                          ? getPhotoCredit(
+                              step.destination?.imageMetadata,
+                              stopPhotoUrl,
+                            )
+                          : null;
+                        const showStopPhoto = Boolean(
+                          stopPhotoUrl &&
+                          (stopPhotoCredit ||
+                            !stopPhotoUrl.includes("wikimedia.org")),
+                        );
                         return (
                           <div
                             key={step.id}
-                            className="flex items-start justify-between gap-2 p-2.5 sm:p-3 bg-slate-50 dark:bg-slate-800/60 rounded-xl border border-slate-200/80 dark:border-slate-700/80 hover:border-emerald-700/50 transition-all group"
+                            className="relative flex flex-col gap-2 py-4 pl-3 sm:flex-row sm:items-start before:absolute before:-left-[17px] before:top-6 before:size-3 before:rounded-full before:bg-emerald-600"
                           >
                             <div className="flex items-start gap-3 flex-1 min-w-0">
-                              <span className="text-xs font-mono font-bold text-slate-500 shrink-0 mt-0.5">
+                              <span className="text-sm tabular-nums font-semibold text-slate-600 dark:text-slate-300 shrink-0">
                                 {step.startTime}
                               </span>
+                              {showStopPhoto && stopPhotoUrl && (
+                                <img
+                                  loading="lazy"
+                                  className="size-12 rounded-control object-cover sm:size-16"
+                                  alt=""
+                                  src={stopPhotoUrl}
+                                />
+                              )}
                               <div className="space-y-1 min-w-0 flex-1">
                                 <div className="flex items-center gap-2 flex-wrap">
                                   {generatedPlan.dayCount &&
@@ -1213,11 +1235,17 @@ export function DayPlanWidget({
                                     className="mt-1"
                                   />
                                 )}
+                                {showStopPhoto && stopPhotoCredit && (
+                                  <PhotoCredit
+                                    credit={stopPhotoCredit}
+                                    tone="surface"
+                                  />
+                                )}
                               </div>
                             </div>
 
                             {/* Reorder / Remove Controls */}
-                            <div className="flex items-center gap-1 opacity-80 group-hover:opacity-100 shrink-0">
+                            <div className="flex items-center gap-1 self-end sm:self-start shrink-0">
                               {destinationIndex > 0 && (
                                 <button
                                   type="button"
@@ -1281,7 +1309,7 @@ export function DayPlanWidget({
                       return (
                         <div
                           key={step.id}
-                          className="p-2 text-[11px] text-slate-500 dark:text-slate-300 flex items-center gap-2"
+                          className="p-2 text-sm text-slate-600 dark:text-slate-300 flex items-center gap-2"
                         >
                           <span className="font-mono">{step.startTime}</span>
                           <span>• {step.title[locale]}</span>

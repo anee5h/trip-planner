@@ -627,10 +627,10 @@ export function TripCostBreakdownWidget({
   return (
     <Card
       data-testid="trip-cost-breakdown"
-      className="overflow-hidden border border-slate-200 dark:border-slate-800 shadow-sm bg-white dark:bg-slate-900"
+      className="min-w-0 rounded-card border-0 shadow-none bg-slate-100 dark:bg-slate-900"
     >
       <CardContent className="p-4 sm:p-5 space-y-4">
-        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div className="flex flex-col items-start gap-4">
           <div>
             <div className="flex items-center gap-2 flex-wrap mb-1">
               <h3 className="text-lg font-extrabold text-slate-900 dark:text-white flex items-center gap-2">
@@ -667,15 +667,15 @@ export function TripCostBreakdownWidget({
 
           <div
             data-testid="trip-cost-actions"
-            className="flex w-full flex-col items-stretch gap-2 self-stretch sm:w-auto sm:flex-row sm:items-center sm:gap-3 sm:self-auto"
+            className="flex w-full flex-col items-stretch gap-2 self-stretch sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:gap-3"
           >
-            <div className="text-left sm:text-right">
+            <div className="text-left">
               <div className="text-xs text-slate-500 font-semibold uppercase">
                 {locale === "ja" ? "概算合計" : "Est. Range"}
               </div>
               <div
                 data-testid="trip-cost-total"
-                className="text-base font-extrabold text-slate-900 dark:text-white"
+                className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white"
               >
                 {partialHeadline || partialPlanLabel || enginePartialLabel
                   ? (partialHeadline ?? partialPlanLabel ?? enginePartialLabel)

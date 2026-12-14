@@ -16,7 +16,14 @@ test("Destination details render hero, tabs and cost breakdown for sparse destin
   await expect(page.getByTestId("destination-at-a-glance")).toBeVisible();
   // KAI-260: sparse hubs now receive a bounded planning estimate instead of
   // the retired unavailable-only compact state.
-  await page.locator("#detail-tab-plan").click();
+  await page.getByRole("button", { name: "View day plan" }).click();
+  await expect(page.locator("#detail-tab-plan")).toBeFocused();
+  await page.locator("#detail-tab-cost").click();
+  await expect(page.locator("#before-you-go details").first()).toHaveAttribute(
+    "open",
+    "",
+  );
+  await page.getByRole("button", { name: "View day plan" }).click();
   await expect(
     page.getByRole("heading", { name: "Estimated trip total", exact: true }),
   ).toHaveCount(1);
@@ -272,4 +279,16 @@ test("Hino shows local sights in Overview and neighboring hubs and sights on its
   for (const name of ["Tama Zoological Park", "Hachioji City", "Mount Takao"]) {
     await expect(map.getByAltText(name, { exact: true })).toHaveCount(1);
   }
+});
+
+test("a sight keeps the day plan link without a destination-wide estimate", async ({
+  page,
+}) => {
+  await page.goto("/destinations/tama-zoological-park");
+  await page.locator("#detail-tab-cost").click();
+  const panel = page.locator("#detail-panel-cost");
+  await expect(
+    panel.getByRole("button", { name: "View day plan" }),
+  ).toBeVisible();
+  await expect(panel.getByText(/Trip estimate for/)).toHaveCount(0);
 });
