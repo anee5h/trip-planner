@@ -32,8 +32,8 @@ async function assertHierarchy(page: Parameters<typeof test>[0]["page"]) {
   await expect(page.getByTestId("trip-cost-breakdown")).toHaveCount(1);
   await expect(
     page.locator("details").filter({ hasText: "More practical information" }),
-  ).toHaveJSProperty("open", false);
-  await openTab(page, "map");
+  ).toHaveJSProperty("open", true);
+  await openTab(page, "overview");
   await expect(
     page.getByRole("heading", {
       name: "Top sights in Kyoto City",
@@ -41,10 +41,11 @@ async function assertHierarchy(page: Parameters<typeof test>[0]["page"]) {
     }),
   ).toBeVisible();
   await expect(
-    page.getByRole("heading", { name: "Go next", exact: true }),
-  ).toBeVisible();
-  await expect(
     page.getByRole("heading", { name: "More things to do", exact: true }),
+  ).toBeVisible();
+  await openTab(page, "map");
+  await expect(
+    page.getByRole("heading", { name: "Go next", exact: true }),
   ).toBeVisible();
 
   const sectionNames = await page
@@ -53,12 +54,12 @@ async function assertHierarchy(page: Parameters<typeof test>[0]["page"]) {
       sections.map((section) => section.getAttribute("data-section")),
     );
   const indexOf = (name: string) => sectionNames.indexOf(name);
-  // Panels follow the tab order: overview, cost, plan, map.
+  // Panels follow the tab order: overview (including top-sights), cost, plan, map.
   expect(indexOf("overview")).toBeGreaterThanOrEqual(0);
-  expect(indexOf("before-you-go")).toBeGreaterThan(indexOf("overview"));
+  expect(indexOf("top-sights")).toBeGreaterThan(indexOf("overview"));
+  expect(indexOf("before-you-go")).toBeGreaterThan(indexOf("top-sights"));
   expect(indexOf("plan-your-visit")).toBeGreaterThan(indexOf("before-you-go"));
-  expect(indexOf("top-sights")).toBeGreaterThan(indexOf("plan-your-visit"));
-  expect(indexOf("go-next")).toBeGreaterThan(indexOf("top-sights"));
+  expect(indexOf("go-next")).toBeGreaterThan(indexOf("plan-your-visit"));
 
   await expect(
     page.getByText("Places to add to your plan", { exact: true }),
@@ -119,7 +120,7 @@ test.describe("KAI-206 detail-page information architecture", () => {
   }) => {
     await waitForHub(page, RICH_HUB);
     await assertHierarchy(page);
-    await openTab(page, "map");
+    await openTab(page, "overview");
     await assertTopRailResponsive(page);
   });
 
@@ -195,17 +196,17 @@ test.describe("KAI-206 detail-page information architecture", () => {
   }) => {
     await page.goto(`/ja/destinations/${RICH_HUB}`);
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
-    await openTab(page, "plan");
-    await expect(
-      page.getByRole("heading", { name: "この街を計画", exact: true }),
-    ).toBeVisible();
-    await openTab(page, "map");
     await expect(
       page.getByRole("heading", {
         name: "京都の見どころ",
         exact: true,
       }),
     ).toBeVisible();
+    await openTab(page, "plan");
+    await expect(
+      page.getByRole("heading", { name: "この街を計画", exact: true }),
+    ).toBeVisible();
+    await openTab(page, "map");
     await expect(
       page.getByRole("heading", { name: "次に見る", exact: true }),
     ).toBeVisible();
