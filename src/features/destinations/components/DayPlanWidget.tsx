@@ -171,7 +171,7 @@ export function DayPlanWidget({
   const finishTime = useMemo(() => {
     const [h, m] = startTime.split(":").map(Number);
     const startTotal = (h || 9) * 60 + (m || 0);
-    const endTotal = startTotal + availableMinutes;
+    const endTotal = Math.round(startTotal + availableMinutes);
     const endH = Math.floor(endTotal / 60) % 24;
     const endM = endTotal % 60;
     return `${String(endH).padStart(2, "0")}:${String(endM).padStart(2, "0")}${endTotal >= 24 * 60 ? " (+1 day)" : ""}`;

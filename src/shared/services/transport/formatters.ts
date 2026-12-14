@@ -16,6 +16,11 @@ export function formatTransportTime(
     return isJa ? "所要時間不明" : "Travel time unavailable";
   }
 
+  const roundMinutes = (value: number): number =>
+    value > 0 ? Math.max(1, Math.round(value)) : 0;
+  const min = roundMinutes(range[0]);
+  const max = Math.max(min, roundMinutes(range[1]));
+
   const formatSingle = (mins: number): string => {
     if (mins < 60) {
       return isJa ? `${mins}分` : `${mins} min`;
@@ -30,16 +35,16 @@ export function formatTransportTime(
     }
   };
 
-  const minStr = formatSingle(range[0]);
-  const maxStr = formatSingle(range[1]);
+  const minStr = formatSingle(min);
+  const maxStr = formatSingle(max);
 
   if (minStr === maxStr) {
     return minStr;
   }
 
   // If both are in minutes, combine nicely: e.g. "45–60 min" or "45–60分"
-  if (range[0] < 60 && range[1] < 60) {
-    return isJa ? `${range[0]}–${range[1]}分` : `${range[0]}–${range[1]} min`;
+  if (min < 60 && max < 60) {
+    return isJa ? `${min}–${max}分` : `${min}–${max} min`;
   }
 
   return `${minStr} – ${maxStr}`;
