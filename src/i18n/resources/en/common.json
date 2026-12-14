@@ -765,7 +765,6 @@
     "viewAllUnexploredNearby": "View all nearby unexplored places",
     "continueExploring": "Continue exploring",
     "continueExploringDescription": "Pick up where you left off.",
-    "viewAllContinueExploring": "View all recently viewed destinations",
     "seasonalTitles": {
       "spring": "Best places to visit this spring",
       "summer": "Best places to visit this summer",
@@ -795,6 +794,7 @@
       "sourceLabel": "Source"
     },
     "viewAllTopMatches": "View all top matches",
+    "continueTrip": "Continue trip",
     "viewAllBucketList": "View all saved destinations",
     "collectionTitles": {
       "originalCastles": "Original Castles",

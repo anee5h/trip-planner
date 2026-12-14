@@ -1,3 +1,5 @@
+import { getJapanDateIso } from "@/shared/utils/season";
+import { ChevronRight } from "lucide-react";
 import { preferredScrollBehavior } from "@/shared/utils/scrollBehavior";
 import { Link } from "react-router-dom";
 import { useEffect, useMemo, useState } from "react";
@@ -19,7 +21,10 @@ import BucketListRail from "./components/BucketListRail";
 import CollectionsRail from "./components/CollectionsRail";
 import RecentlyViewedRail from "./components/RecentlyViewedRail";
 import DeferredDiscoveryRails from "./components/DeferredDiscoveryRails";
-import { selectPersonalRail } from "./services/HomeRailService";
+import {
+  selectPersonalRail,
+  selectTripToResume,
+} from "./services/HomeRailService";
 import { useTranslation } from "react-i18next";
 import { getFixedSeason } from "@/shared/utils/season";
 import type { HomePendingAction } from "./state/HomeAction";
@@ -50,14 +55,20 @@ export default function HeavyHome({
   const liteReady = catalogueStatus === "ready";
   const allDestinations = cataloguePlaces as Destination[];
 
-  const { user } = useAuth();
+  const { user, loading: authLoading } = useAuth();
   const {
     homeStation,
     homeStationCoords,
     homeStationTransportZoneId,
     isVisited,
     favorites,
+    trips = [],
+    tripSyncStatus,
   } = useTripStore();
+  const resumeTrip =
+    authLoading || (user && tripSyncStatus !== "ready")
+      ? undefined
+      : selectTripToResume(trips, user?.id ?? "guest", getJapanDateIso());
   const { updateTripContext } = useOptionalTripContext();
 
   const { weatherContext, currentTab, customDate, forecastSelection } =
@@ -211,6 +222,7 @@ export default function HeavyHome({
         recentDestinations.map((place) => place.id),
         recommendedDestinations,
         topMatchIds,
+        1,
       ),
     [recentDestinations, recommendedDestinations, topMatchIds],
   );
@@ -274,6 +286,21 @@ export default function HeavyHome({
         expansion={rouletteExpansion}
       />
 
+      {resumeTrip && (
+        <div className="container mx-auto max-w-6xl px-4 pt-3">
+          <Link
+            to={`/my-trips?tripId=${resumeTrip.id}`}
+            className="flex min-h-12 items-center gap-3 rounded-control bg-emerald-50 px-4 py-2 text-sm text-emerald-950 hover:bg-emerald-100 dark:bg-emerald-950 dark:text-emerald-50 dark:hover:bg-emerald-900"
+          >
+            <span className="shrink-0 font-semibold">
+              {t("home.continueTrip")}
+            </span>
+            <span className="min-w-0 flex-1 truncate">{resumeTrip.title}</span>
+            <ChevronRight aria-hidden className="size-4 shrink-0" />
+          </Link>
+        </div>
+      )}
+
       {/* Section 1: Top Matches Section */}
       {liteReady ? (
         <TopMatchesSection
@@ -335,7 +362,7 @@ export default function HeavyHome({
               {Array.from({ length: 5 }).map((_, i) => (
                 <div
                   key={i}
-                  className="h-40 w-[46vw] min-w-[160px] max-w-[180px] shrink-0 animate-pulse rounded-2xl bg-slate-200/60 dark:bg-slate-800/60 sm:w-[250px] sm:min-w-[250px] sm:max-w-[250px]"
+                  className="h-40 w-[46vw] min-w-[160px] max-w-[180px] shrink-0 motion-safe:animate-pulse rounded-2xl bg-slate-200/60 dark:bg-slate-800/60 sm:w-[250px] sm:min-w-[250px] sm:max-w-[250px]"
                 />
               ))}
             </div>
@@ -358,10 +385,11 @@ export default function HeavyHome({
       {/* Bucket List remains conditional and keeps its existing user-data semantics. */}
       {hasSavedItems && saved.length === 0 && liteReady && (
         <Link
-          className="mx-auto block w-fit py-3 text-sm underline"
+          className="mx-auto flex min-h-11 w-fit items-center gap-2 rounded-control px-4 text-sm font-semibold text-emerald-800 hover:bg-emerald-50 dark:text-emerald-300 dark:hover:bg-emerald-950"
           to="/bucket-list"
         >
-          {t("home.viewAllBucketList")}
+          {t("home.viewAllBucketList")}{" "}
+          <ChevronRight aria-hidden className="size-4" />
         </Link>
       )}
       {saved.length > 0 && (

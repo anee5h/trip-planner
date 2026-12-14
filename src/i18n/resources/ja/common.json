@@ -765,7 +765,6 @@
     "viewAllUnexploredNearby": "近くの未訪問スポットをすべて見る",
     "continueExploring": "続きを見る",
     "continueExploringDescription": "最近見た目的地から、旅の計画を続けられます。",
-    "viewAllContinueExploring": "最近見た目的地をすべて見る",
     "seasonalTitles": {
       "spring": "この春に訪れたい場所",
       "summer": "この夏に訪れたい場所",
@@ -795,6 +794,7 @@
       "sourceLabel": "情報源"
     },
     "viewAllTopMatches": "おすすめをすべて見る",
+    "continueTrip": "旅の計画を続ける",
     "viewAllBucketList": "保存した目的地をすべて見る",
     "collectionTitles": {
       "originalCastles": "現存12天守",
