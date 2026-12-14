@@ -1,9 +1,11 @@
 import { describe, expect, it, vi } from "vitest";
 import {
+  formatTransportTime,
   formatTravelEstimateLabel,
   getFirstDisplayableTravelEstimate,
   isTravelEstimateDisplayable,
 } from "../formatters";
+import { formatWeekendMinutes } from "@/shared/services/recommendation/WeekendAreaPolicy";
 
 describe("formatTravelEstimateLabel", () => {
   it("labels rough fallback ranges instead of pretending they are routed", () => {
@@ -49,6 +51,23 @@ describe("formatTravelEstimateLabel", () => {
         confidence: "low",
       }),
     ).toBe(false);
+  });
+
+  it("rounds fractional provider durations (e.g. ORS seconds / 60) cleanly without decimal minutes", () => {
+    expect(
+      formatTransportTime([131.53833333333333, 131.53833333333333], "en"),
+    ).toBe("2h 12m");
+    expect(
+      formatTransportTime([131.53833333333333, 131.53833333333333], "ja"),
+    ).toBe("2時間12分");
+    expect(
+      formatTransportTime([42.333333333333336, 42.333333333333336], "en"),
+    ).toBe("42 min");
+    expect(formatTransportTime([59.6, 59.6], "en")).toBe("1h");
+    expect(formatTransportTime([25.4, 48.7], "en")).toBe("25–49 min");
+    expect(formatWeekendMinutes(131.53833333333333, "en")).toBe("2h 12m");
+    expect(formatWeekendMinutes(131.53833333333333, "ja")).toBe("2時間12分");
+    expect(formatWeekendMinutes(59.6, "en")).toBe("1h");
   });
 
   it("keeps routed estimates authoritative without the rough prefix", () => {
