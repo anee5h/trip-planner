@@ -47,9 +47,10 @@ test("an empty search names the closest place when one filter is dropped", async
   // The URL stays clean; the Explore query rides in router state so Back
   // restores the filters.
   await expect(page).toHaveURL(/\/destinations\/[a-z0-9-]+$/);
-  await page
-    .getByRole("link", { name: /^(Back|戻る)$/ })
-    .first()
-    .click();
+  // The in-page Back link (the router-state path) is desktop-only; mobile
+  // uses browser Back.
+  const back = page.getByRole("link", { name: /^(Back|戻る)$/ }).first();
+  if (await back.isVisible()) await back.click();
+  else await page.goBack();
   await expect(page).toHaveURL(/\/destinations\?.*q=kai467/);
 });
