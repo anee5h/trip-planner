@@ -167,7 +167,11 @@ describe("[[path]] catch-all Function: Markdown negotiation & prerendered pages"
 
     const ja = await (
       await onRequest(
-        makeContext("https://meguruto.app/ja/collections/onsen", "text/html", assets),
+        makeContext(
+          "https://meguruto.app/ja/collections/onsen",
+          "text/html",
+          assets,
+        ),
       )
     ).text();
     expect(ja).toContain(

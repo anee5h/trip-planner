@@ -659,8 +659,8 @@ describe("exploreSearchOf", () => {
       exploreSearchOf({ search: "", state: { exploreSearch: "?city=tokyo" } }),
     ).toBe("?city=tokyo");
     expect(exploreSearchOf({ search: "?q=a", state: null })).toBe("?q=a");
-    expect(exploreSearchOf({ search: "?q=a", state: { exploreSearch: 1 } })).toBe(
-      "?q=a",
-    );
+    expect(
+      exploreSearchOf({ search: "?q=a", state: { exploreSearch: 1 } }),
+    ).toBe("?q=a");
   });
 });
