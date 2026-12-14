@@ -84,6 +84,36 @@ describe("destinationSearchParams", () => {
     expect(view("map")).toBe("map");
   });
 
+  it("round-trips layout=list for desktopListOnly and omits layout by default", () => {
+    const defaultParsed = parseDestinationSearchParams(new URLSearchParams(""));
+    expect(defaultParsed.desktopListOnly).toBe(false);
+    expect(serializeDestinationSearchParams(defaultParsed).has("layout")).toBe(
+      false,
+    );
+
+    const legacyGrid = parseDestinationSearchParams(
+      new URLSearchParams("view=grid"),
+    );
+    expect(legacyGrid.viewMode).toBe("split");
+    expect(legacyGrid.desktopListOnly).toBe(false);
+
+    const listParsed = parseDestinationSearchParams(
+      new URLSearchParams("layout=list"),
+    );
+    expect(listParsed.desktopListOnly).toBe(true);
+    expect(serializeDestinationSearchParams(listParsed).get("layout")).toBe(
+      "list",
+    );
+
+    const unknownLayout = parseDestinationSearchParams(
+      new URLSearchParams("layout=unknown"),
+    );
+    expect(unknownLayout.desktopListOnly).toBe(false);
+    expect(serializeDestinationSearchParams(unknownLayout).has("layout")).toBe(
+      false,
+    );
+  });
+
   it("normalizes legacy and unknown score sorts to Recommended", () => {
     expect(
       parseDestinationSearchParams(new URLSearchParams("sort=overall")).sortBy,
