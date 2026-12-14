@@ -159,18 +159,65 @@ test("Japanese Passport shows progress and shares a count without private detail
       "rgb(16, 185, 129)",
     );
   }
+  await page.evaluate(() =>
+    Object.defineProperty(navigator, "canShare", {
+      configurable: true,
+      value: () => false,
+    }),
+  );
+  await page.context().setOffline(true);
   await page.getByRole("button", { name: "シェア", exact: true }).click();
-  for (const name of ["X", "LINE", "WhatsApp"]) {
-    const url = await page
-      .getByRole("link", { name, exact: true })
-      .getAttribute("href");
-    const text = new URL(url!).searchParams.get("text");
-    expect(text).toContain("2か所");
-    expect(text).not.toMatch(/Tokyo|Hokkaido|@|passport/);
-  }
+  const preview = page.getByRole("img", { name: "訪れた都道府県" });
+  await expect(preview).toBeVisible();
+  await expect(page.getByText(/画像を保存し、X/)).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: "地図を画像で保存" }),
+  ).toBeVisible();
+  await expect(page.getByText(/2か所.*meguruto.app/)).toBeVisible();
+  await page.evaluate(() => {
+    Object.defineProperties(navigator, {
+      canShare: {
+        configurable: true,
+        value: ({ files }: ShareData) => files?.[0]?.type === "image/png",
+      },
+      share: {
+        configurable: true,
+        value: async ({ files, text }: ShareData) => {
+          const file = files![0];
+          const bitmap = await createImageBitmap(file);
+          document.body.dataset.shared = JSON.stringify({
+            text,
+            name: file.name,
+            width: bitmap.width,
+            height: bitmap.height,
+          });
+          bitmap.close();
+        },
+      },
+    });
+  });
+  await page.getByRole("button", { name: "シェア", exact: true }).click();
+  await page.getByRole("button", { name: "シェア", exact: true }).click();
+  await page.getByRole("button", { name: "画像と文章をシェア" }).click();
+  await expect(page.locator("body")).toHaveAttribute(
+    "data-shared",
+    /meguruto-japan/,
+  );
+  const data = JSON.parse(
+    (await page.locator("body").getAttribute("data-shared"))!,
+  );
+  expect(data).toMatchObject({
+    name: "meguruto-japan.png",
+    width: 1080,
+    height: 1350,
+  });
+  expect(data.text).toContain("2か所");
+  expect(data.text).toContain("https://meguruto.app/");
+  expect(data.text).not.toMatch(/Tokyo|Hokkaido|@|passport/);
   const download = page.waitForEvent("download");
-  await page.getByRole("button", { name: "地図を画像で保存" }).click();
+  await page.getByRole("link", { name: "地図を画像で保存" }).click();
   expect((await download).suggestedFilename()).toBe("meguruto-japan.png");
+  await page.context().setOffline(false);
   await page.getByRole("button", { name: "バッジ", exact: true }).click();
   await page.getByRole("button", { name: "鉄道の旅", exact: true }).click();
   await expect(page.getByRole("dialog")).toContainText(

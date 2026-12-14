@@ -1,5 +1,14 @@
 {
   "travelLog": {
+    "shareImage": "画像と文章をシェア",
+    "shareHint": "X、LINE、WhatsAppなどを選んでください。文章が反映されない場合は、投稿前に貼り付けてください。",
+    "manualHint": "画像を保存し、X、LINE、WhatsAppなどで画像を添付して文章を貼り付けてください。",
+    "copyCaption": "文章をコピー",
+    "captionCopied": "文章をコピーしました",
+    "copyError": "上の文章を選択してコピーしてください。",
+    "mapError": "画像を作成できませんでした。シェア画面を開き直してください。",
+    "shareError": "シェアできませんでした。画像を保存し、文章をコピーしてください。",
+    "preparing": "地図を作成中…",
     "shareProgress": "日本全国47都道府県のうち、{{count}}か所を訪れました！ #めぐると",
     "prefecturesVisited": "訪れた都道府県",
     "share": "シェア",

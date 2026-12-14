@@ -1,7 +1,8 @@
 import { useTranslation } from "react-i18next";
 import { useRef, useState } from "react";
 import Japan from "@react-map/japan";
-import { Download, Share2 } from "lucide-react";
+import { PassportShare } from "./PassportShare";
+import { Share2 } from "lucide-react";
 import { formatPrefectureId, useTripStore } from "@/shared/hooks/useTripStore";
 import { useLocale } from "@/shared/context/LocaleContext";
 import {
@@ -26,55 +27,7 @@ export function PassportJapanMap() {
     visited.map((name) => [formatPrefectureId(name), "#10b981"]),
   );
   const count = visited.length;
-  const message = t("travelLog.shareProgress", { count });
-  const text = encodeURIComponent(message + " https://meguruto.app/");
-  const links = [
-    ["X", "https://twitter.com/intent/tweet?text="],
-    ["LINE", "https://line.me/R/share?text="],
-    ["WhatsApp", "https://wa.me/?text="],
-  ];
-  function download() {
-    const svg = map.current?.querySelector("svg")?.cloneNode(true) as
-      SVGSVGElement | undefined;
-    if (!svg) return;
-    // Hover and selection use inline fills that should never change the exported visit record.
-    svg.querySelectorAll("path").forEach((path) => {
-      path.style.fill = colors[path.id.split("-")[0]] ?? "#94a3b8";
-    });
-    svg.setAttribute("width", "900");
-    svg.setAttribute("height", "1100");
-    svg.setAttribute("stroke", "#fff");
-    svg.setAttribute("stroke-width", "1.5");
-    const image = new Image();
-    image.onload = () => {
-      const canvas = document.createElement("canvas");
-      canvas.width = 1080;
-      canvas.height = 1350;
-      const ctx = canvas.getContext("2d");
-      if (!ctx) return;
-      ctx.fillStyle = "#0f172a";
-      ctx.fillRect(0, 0, 1080, 1350);
-      ctx.fillStyle = "#fff";
-      ctx.font = "bold 48px sans-serif";
-      ctx.textAlign = "center";
-      ctx.fillText(
-        t("travelLog.prefecturesVisited") + " · " + count + " / 47",
-        540,
-        95,
-      );
-      ctx.drawImage(image, 90, 135);
-      ctx.fillStyle = "#6ee7b7";
-      ctx.font = "bold 36px sans-serif";
-      ctx.fillText("meguruto.app", 540, 1300);
-      const a = document.createElement("a");
-      a.download = "meguruto-japan.png";
-      a.href = canvas.toDataURL();
-      a.click();
-    };
-    image.src =
-      "data:image/svg+xml;charset=utf-8," +
-      encodeURIComponent(new XMLSerializer().serializeToString(svg));
-  }
+  const ids = Object.keys(colors);
   return (
     <section className="rounded-card border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900 sm:p-8">
       <div className="flex flex-wrap items-center justify-between gap-3">
@@ -95,30 +48,11 @@ export function PassportJapanMap() {
         </button>
       </div>
       {sharing && (
-        <div className="mt-4 rounded-control bg-slate-50 p-4 text-sm dark:bg-slate-800">
-          <p>{message} meguruto.app</p>
-          <div className="mt-2 flex flex-wrap gap-3 font-semibold text-emerald-700 dark:text-emerald-300">
-            {links.map(([label, url]) => (
-              <a
-                key={label}
-                href={url + text}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex min-h-11 items-center px-2 underline"
-              >
-                {label}
-              </a>
-            ))}
-            <button
-              type="button"
-              onClick={download}
-              className="inline-flex min-h-11 items-center gap-2"
-            >
-              <Download size={16} />
-              {t("travelLog.download")}
-            </button>
-          </div>
-        </div>
+        <PassportShare
+          key={JSON.stringify([ids, locale])}
+          map={map}
+          visitedIds={ids}
+        />
       )}
       <div className="mt-6 grid items-center gap-6 md:grid-cols-[3fr_2fr] md:gap-12">
         <div>

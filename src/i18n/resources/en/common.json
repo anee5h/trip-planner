@@ -1,5 +1,14 @@
 {
   "travelLog": {
+    "shareImage": "Share image and caption",
+    "shareHint": "Choose X, LINE or WhatsApp. If the caption is missing, paste it before posting.",
+    "manualHint": "Save the image, then attach it and paste the caption in X, LINE or WhatsApp.",
+    "copyCaption": "Copy caption",
+    "captionCopied": "Caption copied",
+    "copyError": "Select the caption above to copy it.",
+    "mapError": "Could not create the image. Close and reopen Share to retry.",
+    "shareError": "Sharing failed. Save the image and copy the caption instead.",
+    "preparing": "Preparing your map…",
     "shareProgress": "I've visited {{count}} of Japan’s 47 prefectures! #Meguruto",
     "prefecturesVisited": "Prefectures visited",
     "share": "Share",
