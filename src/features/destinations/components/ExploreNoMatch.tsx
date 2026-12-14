@@ -71,10 +71,8 @@ export function ExploreNoMatch({
             change: t(`ui.noMatch.closestChange.${closest.kind}`),
           })}{" "}
           <Link
-            to={{
-              pathname: `/destinations/${closest.id}`,
-              search: closest.search,
-            }}
+            to={`/destinations/${closest.id}`}
+            state={{ exploreSearch: closest.search }}
             className="font-semibold text-emerald-800 underline underline-offset-2 dark:text-emerald-300"
           >
             {closest.name}

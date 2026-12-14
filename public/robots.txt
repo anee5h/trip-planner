@@ -16,6 +16,13 @@
 User-agent: *
 Allow: /
 
+# Explore filter state (?city=&budget=&sort=...) is a client view, not a
+# separate page: every such URL canonicalises to its clean path. Keep
+# crawlers off the combinatorial query space (internal links are clean now).
+Disallow: /*?*city=
+Disallow: /*?*budget=
+Disallow: /*?*sort=
+
 # Explicitly allow major AI search and user-triggered agent crawlers.
 User-agent: OAI-SearchBot
 Allow: /

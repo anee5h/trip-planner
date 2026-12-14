@@ -479,8 +479,10 @@ describe("TripCostBreakdownWidget canonical duration", () => {
     const linkTo = JSON.parse(
       link?.getAttribute("data-destination-link") ?? "{}",
     ) as { search: string; state: Record<string, unknown> };
-    expect(linkTo.search).toBe("?budgetTier=comfortable&duration=2d1n");
+    // Filter query stays out of the crawlable URL; it rides in router state.
+    expect(linkTo.search).toBeUndefined();
     expect(linkTo.state).toMatchObject({
+      exploreSearch: "?budgetTier=comfortable&duration=2d1n",
       carMode: "none",
       publicModes: ["train", "shinkansen"],
       transportMode: "train",

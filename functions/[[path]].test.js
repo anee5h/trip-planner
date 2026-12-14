@@ -134,6 +134,54 @@ describe("[[path]] catch-all Function: Markdown negotiation & prerendered pages"
     expect(jaColBody).not.toContain("<h1>メグルト</h1>");
   });
 
+  it("pins canonical, og:url and hreflang to the route's own clean URL on SPA shells", async () => {
+    const head =
+      '<link rel="canonical" href="https://meguruto.app/" /><meta property="og:url" content="https://meguruto.app/" />' +
+      '<link rel="alternate" hreflang="en" href="https://meguruto.app/" /><link rel="alternate" hreflang="ja" href="https://meguruto.app/ja/" />' +
+      '<link rel="alternate" hreflang="x-default" href="https://meguruto.app/" />';
+    const assets = {
+      "/data/spa-shell-en.html": `<html><head>${head}</head><body><div id="root"></div></body></html>`,
+      "/data/spa-shell-ja.html": `<html><head>${head}</head><body><div id="root"></div></body></html>`,
+    };
+    const en = await (
+      await onRequest(
+        makeContext(
+          "https://meguruto.app/destinations?city=tokyo&sort=recommended",
+          "text/html",
+          assets,
+        ),
+      )
+    ).text();
+    expect(en).toContain(
+      '<link rel="canonical" href="https://meguruto.app/destinations" />',
+    );
+    expect(en).toContain(
+      '<meta property="og:url" content="https://meguruto.app/destinations" />',
+    );
+    expect(en).toContain(
+      '<link rel="alternate" hreflang="ja" href="https://meguruto.app/ja/destinations" />',
+    );
+    expect(en).toContain(
+      '<link rel="alternate" hreflang="x-default" href="https://meguruto.app/destinations" />',
+    );
+
+    const ja = await (
+      await onRequest(
+        makeContext(
+          "https://meguruto.app/ja/collections/onsen",
+          "text/html",
+          assets,
+        ),
+      )
+    ).text();
+    expect(ja).toContain(
+      '<link rel="canonical" href="https://meguruto.app/ja/collections/onsen" />',
+    );
+    expect(ja).toContain(
+      '<link rel="alternate" hreflang="en" href="https://meguruto.app/collections/onsen" />',
+    );
+  });
+
   it("returns Markdown 404 with Vary: Accept and helpful links for Accept: text/markdown", async () => {
     const ctx = makeContext(
       "https://meguruto.app/__ora-404-probe-test",

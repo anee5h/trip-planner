@@ -219,20 +219,17 @@ test("KAI-279: Custom ¥80,000 party-total survives Home->Explore->Detail; party
     .locator("main a[href^='/destinations/']")
     .filter({ visible: true });
   await expect(detailLinks.first()).toBeVisible();
-  const candidateUrls: string[] = [];
   const count = Math.min(await detailLinks.count(), 5);
-  for (let i = 0; i < count; i += 1) {
-    const u = await detailLinks.nth(i).getAttribute("href");
-    if (u) candidateUrls.push(u);
-  }
-  expect(candidateUrls.length).toBeGreaterThan(0);
-  // The card link inherits the applied custom cap into the detail context.
-  expect(candidateUrls[0]).toContain("budgetKind=custom");
-  expect(candidateUrls[0]).toContain("budget=80000");
+  expect(count).toBeGreaterThan(0);
+  // The card href stays clean (no crawlable filter query); the applied custom
+  // cap reaches the detail context through router state when the card is used.
+  expect(await detailLinks.first().getAttribute("href")).not.toContain("?");
 
   let verifiedCapNote = false;
-  for (const detailUrl of candidateUrls) {
-    await page.goto(detailUrl);
+  for (let i = 0; i < count; i += 1) {
+    await page.goto(href!);
+    await expect(detailLinks.first()).toBeVisible();
+    await detailLinks.nth(i).click();
     await expect(page.locator("h1").first()).toBeVisible();
     await page.locator("#detail-tab-cost").click();
     const note = page.getByTestId("budget-fit-note");
@@ -313,16 +310,20 @@ test("KAI-279 review fix: Explore preserves the session Custom ¥80,000 when the
   );
   await page.keyboard.press("Escape");
 
-  // A destination Detail link inherits the preserved Custom cap.
+  // A destination Detail link stays clean; Back from Detail returns to the
+  // Explore URL still carrying the preserved Custom cap.
   const detailLink = page
     .locator("main a[href^='/destinations/']")
     .filter({ visible: true })
     .first();
   await expect(detailLink).toBeVisible();
-  const detailHref = await detailLink.getAttribute("href");
-  expect(detailHref).not.toBeNull();
-  expect(detailHref).toContain("budget=80000");
-  expect(detailHref).toContain("budgetKind=custom");
+  expect(await detailLink.getAttribute("href")).not.toContain("?");
+  await detailLink.click();
+  await expect(page).toHaveURL(/\/destinations\/[a-z0-9-]+$/);
+  // Browser Back (the in-page Back link is desktop-only).
+  await page.goBack();
+  await expect(page).toHaveURL(/budget=80000/);
+  await expect(page).toHaveURL(/budgetKind=custom/);
 });
 
 test("KAI-279 review fix: plain /destinations preserves a session Economy preset", async ({

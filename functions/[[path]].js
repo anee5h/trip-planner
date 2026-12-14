@@ -9,7 +9,7 @@
  * assets and unknown asset-like URLs fall through to a real 404.
  */
 import { handleSharedTrip } from "./_shared-trip-handler.js";
-import { SECURITY_HEADERS } from "../src/seo/meta.js";
+import { SECURITY_HEADERS, SITE_URL } from "../src/seo/meta.js";
 import { JA_SEO_LANDING_PAGE_SLUGS } from "../src/seo/jaLandingPages.js";
 
 const EXACT_SPA_ROUTES = new Set([
@@ -196,6 +196,26 @@ function prefersJson(acceptHeader) {
   );
 }
 
+/**
+ * The generic SPA shell carries the homepage canonical/og:url/hreflang. Pin
+ * them to the requested route's own clean URL (query string dropped) so
+ * /destinations?city=... consolidates onto /destinations, not the homepage.
+ */
+function pinShellUrls(html, locale, path) {
+  const en = `${SITE_URL}${path}`;
+  const ja = `${SITE_URL}/ja${path}`;
+  const self = locale === "ja" ? ja : en;
+  return html
+    .replace(/(<link rel="canonical" href=")[^"]*/, `$1${self}`)
+    .replace(/(<meta property="og:url" content=")[^"]*/, `$1${self}`)
+    .replace(/(<link rel="alternate" hreflang="en" href=")[^"]*/, `$1${en}`)
+    .replace(/(<link rel="alternate" hreflang="ja" href=")[^"]*/, `$1${ja}`)
+    .replace(
+      /(<link rel="alternate" hreflang="x-default" href=")[^"]*/,
+      `$1${en}`,
+    );
+}
+
 function notFoundMarkdown(locale, pathname) {
   const isJa = locale === "ja";
   if (isJa) {
@@ -332,6 +352,14 @@ export const onRequest = async (context) => {
     );
     if (supportsMarkdown) appendVaryAccept(headers);
     if (path === "/poll") headers.set("Referrer-Policy", "no-referrer");
+    if (shellPath.startsWith("/data/spa-shell-") && shell.ok) {
+      headers.delete("Content-Length");
+      headers.delete("ETag");
+      return new Response(pinShellUrls(await shell.text(), locale, path), {
+        status: 200,
+        headers,
+      });
+    }
     return new Response(shell.body, { status: 200, headers });
   }
 

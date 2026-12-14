@@ -4,6 +4,7 @@ import { useTranslation } from "react-i18next";
 import { X } from "lucide-react";
 import { readLanguagePreference, writeLanguagePreference } from "@/i18n";
 import { isJaPath, withLocalePrefix } from "@/shared/utils/localePath";
+import { markPostHogLocaleReload } from "@/shared/services/analytics/PostHogAnalytics";
 
 const DISMISSED_KEY = "meguruto-ja-locale-banner-dismissed";
 
@@ -62,7 +63,26 @@ export default function JaLocaleBanner() {
       <div className="flex shrink-0 items-center gap-1">
         <a
           href={href}
-          onClick={() => writeLanguagePreference("ja")}
+          onClick={(event) => {
+            writeLanguagePreference("ja");
+            if (
+              event.button !== 0 ||
+              event.metaKey ||
+              event.ctrlKey ||
+              event.shiftKey ||
+              event.altKey
+            ) {
+              return;
+            }
+            // Same as LocaleProvider: replaceState keeps history.state (router
+            // state such as the Explore filters) on the switched entry.
+            event.preventDefault();
+            markPostHogLocaleReload(
+              new URL(href, window.location.origin).pathname,
+            );
+            window.history.replaceState(window.history.state, "", href);
+            window.location.reload();
+          }}
           className="rounded-control bg-emerald-700 px-3 py-1.5 font-semibold text-white hover:bg-emerald-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-800 focus-visible:ring-offset-2"
         >
           {t("localeBanner.switch")}

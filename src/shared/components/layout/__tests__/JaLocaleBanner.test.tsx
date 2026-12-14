@@ -43,6 +43,27 @@ describe("JaLocaleBanner", () => {
     );
   });
 
+  it("switches in place and keeps router history state (Explore filters for Back)", () => {
+    const reload = vi.fn();
+    vi.stubGlobal("location", { ...window.location, reload });
+    const replaceState = vi.spyOn(window.history, "replaceState");
+    window.history.replaceState({ usr: { exploreSearch: "?city=kyoto" } }, "");
+    const node = render("/destinations/ueno-park");
+    const link = node.querySelector("a")!;
+    const click = new MouseEvent("click", { bubbles: true, cancelable: true });
+    act(() => {
+      link.dispatchEvent(click);
+    });
+    expect(click.defaultPrevented).toBe(true);
+    expect(replaceState).toHaveBeenLastCalledWith(
+      { usr: { exploreSearch: "?city=kyoto" } },
+      "",
+      "/ja/destinations/ueno-park",
+    );
+    expect(reload).toHaveBeenCalledOnce();
+    replaceState.mockRestore();
+  });
+
   it("stays dismissed on a later mount", () => {
     const node = render("/");
     act(() => node.querySelector("button")?.click());

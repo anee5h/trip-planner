@@ -42,6 +42,9 @@ describe("KAI-68 private-route indexing policy", () => {
       "utf8",
     );
     expect(robots).toContain("Allow: /");
+    for (const param of ["city", "budget", "sort"]) {
+      expect(robots).toContain(`Disallow: /*?*${param}=`);
+    }
     expect(robots).toContain("Sitemap: https://meguruto.app/sitemap.xml");
     for (const route of PRIVATE_ROUTES) {
       expect(robots, route).not.toContain(`Disallow: ${route}`);
