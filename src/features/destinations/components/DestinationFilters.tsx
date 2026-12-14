@@ -632,7 +632,7 @@ export default function DestinationFilters({
                 ? "目的地、キーワードで検索..."
                 : "Search destination, keyword..."
             }
-            className="no-native-search-cancel pl-10 pr-11 h-11 bg-slate-50 dark:bg-[hsl(var(--surface-overlay))] border-slate-200 dark:border-[hsl(var(--border-subtle))] focus-visible:ring-emerald-500 rounded-control text-base md:text-base lg:text-xs font-medium"
+            className="no-native-search-cancel pl-10 pr-11 h-11 bg-slate-100 dark:bg-[hsl(var(--surface-overlay))] border-transparent dark:border-[hsl(var(--border-subtle))] focus-visible:ring-emerald-500 rounded-control text-base md:text-base lg:text-xs font-medium"
             value={searchQuery}
             onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
               setSearchQuery(e.target.value)
@@ -671,7 +671,7 @@ export default function DestinationFilters({
             <button
               type="button"
               onClick={() => setCollectionPopoverOpen(!collectionPopoverOpen)}
-              className={`flex h-11 w-full items-center justify-between gap-1.5 rounded-control border px-3 text-xs font-medium transition-all sm:w-auto ${
+              className={`flex h-11 w-full items-center justify-between gap-1.5 rounded-control border px-3 text-sm font-medium transition-colors sm:w-auto ${
                 selectedCollections.length > 0
                   ? "border-emerald-700 bg-emerald-50 text-emerald-700 dark:bg-emerald-500/30 dark:text-emerald-200 dark:ring-1 dark:ring-emerald-400/50 font-bold"
                   : "border-slate-200 dark:border-[hsl(var(--border-subtle))] bg-slate-50 dark:bg-[hsl(var(--surface-overlay))] text-slate-700 dark:text-slate-300 hover:border-emerald-700"

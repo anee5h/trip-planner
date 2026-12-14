@@ -462,10 +462,10 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
         ...(effectiveVibe !== undefined ? { vibe: effectiveVibe } : {}),
         ...(budget !== undefined ? { budget } : {}),
       }}
-      className={`group relative flex h-full flex-1 cursor-pointer flex-col overflow-hidden rounded-card border border-slate-200/80 bg-white shadow-card transition-shadow hover:shadow-hover dark:border-slate-800 dark:bg-slate-900 ${featured ? "md:flex-row" : ""}`}
+      className={`group relative flex h-full flex-1 cursor-pointer flex-col overflow-hidden rounded-card bg-transparent ${featured ? "md:flex-row" : ""}`}
     >
       <div
-        className={`relative aspect-[16/10] w-full shrink-0 overflow-hidden bg-slate-100 dark:bg-slate-800 ${featured ? "md:aspect-auto md:h-[272px] md:w-1/2" : "sm:h-48 sm:aspect-auto"}`}
+        className={`relative aspect-[16/10] w-full shrink-0 overflow-hidden rounded-image bg-slate-100 dark:bg-slate-800 ${featured ? "md:aspect-auto md:h-[272px] md:w-1/2" : "sm:h-48 sm:aspect-auto"}`}
       >
         <LazyImage
           src={destination.heroImage}
@@ -524,11 +524,11 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
       </div>
 
       <div
-        className={`flex flex-1 flex-col ${featured ? "p-5 md:justify-center md:p-7" : "p-4"}`}
+        className={`flex flex-1 flex-col ${featured ? "py-4 md:justify-center md:px-7" : "py-4"}`}
       >
-        <div className="flex flex-col min-h-[2.5rem] sm:min-h-[3.25rem]">
+        <div className="flex flex-col">
           <h3
-            className={`${featured ? "text-xl md:text-3xl" : "text-lg"} font-extrabold text-slate-900 dark:text-white line-clamp-2 leading-tight group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition-colors`}
+            className={`${featured ? "text-xl md:text-3xl" : "text-lg"} font-bold text-slate-900 dark:text-white break-words leading-tight group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition-colors`}
           >
             {title}
           </h3>
@@ -544,7 +544,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
         >
           {/* Trip-area line: wards · places · capacity */}
           {(isOvernight || wardGroup) && (
-            <p className="mt-1 line-clamp-1 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300 sm:text-xs">
+            <p className="mt-1 text-xs font-medium text-emerald-700 dark:text-emerald-300 sm:text-xs">
               {[
                 wardGroup &&
                   t("destination.tokyoWardsCount", {
@@ -572,7 +572,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
           {/* A travel reason repeats the detailed row below, so keep only
               distinct weekend explanations such as weather guidance. */}
           {showOvernightReason && overnightReason && (
-            <p className="mt-1 line-clamp-1 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300 sm:text-xs">
+            <p className="mt-1 text-xs font-medium text-emerald-700 dark:text-emerald-300 sm:text-xs">
               {t(`recommendation.reasons.${overnightReason.code}.title`, {
                 ...(overnightReason.params ?? {}),
               })}
@@ -583,7 +583,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
               planned dates — never shown as a forecast when seasonal. */}
           {conditionLine && (
             <p
-              className={`mt-1 line-clamp-1 text-[11px] font-semibold text-slate-500 dark:text-slate-300 sm:text-xs ${hasCriticalCondition ? "" : "hidden sm:block"}`}
+              className={`mt-1 text-xs font-medium text-slate-500 dark:text-slate-300 sm:text-xs ${hasCriticalCondition ? "" : "hidden sm:block"}`}
               title={conditionLine}
             >
               {conditionLine}
@@ -615,7 +615,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
             />
           )}
 
-          <p className="flex items-center gap-1 line-clamp-1 text-xs font-semibold text-slate-500 dark:text-slate-300 sm:text-sm">
+          <p className="flex items-center gap-1 text-xs font-semibold text-slate-500 dark:text-slate-300 sm:text-sm">
             <MapPin className="size-3.5 shrink-0" aria-hidden="true" />
             {areaAndCategory}
           </p>

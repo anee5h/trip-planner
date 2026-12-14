@@ -675,7 +675,8 @@
     "cancel": "Cancel"
   },
   "home": {
-    "headline": "Where will you go next?",
+    "headline": "Where will you",
+    "headlineAccent": "go next?",
     "valueProposition": "Compare estimated travel times and costs for trips of up to 3 days by train, bus or car.",
     "valuePropositionMobile": "Estimate time and cost for up to 3 days by train, bus or car.",
     "whereFrom": "Where from",
