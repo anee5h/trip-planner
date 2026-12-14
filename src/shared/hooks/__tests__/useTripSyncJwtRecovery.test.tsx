@@ -435,6 +435,142 @@ describe("useTripSync JWT-future recovery — profile save", () => {
     });
     expect(latest.sync.profileSyncStatus).toBe("ready");
   });
+
+  it("omits stale home_station from a queued visit write while persistSelectedOrigin is in flight", async () => {
+    mocks.maybeSingle.mockResolvedValueOnce({ data: CLOUD_ROW, error: null });
+    let resolveBookmarkWrite!: (value: { data: null; error: null }) => void;
+    let resolveOriginWrite!: (value: { data: null; error: null }) => void;
+    const bookmarkWrite = new Promise<{ data: null; error: null }>(
+      (resolve) => {
+        resolveBookmarkWrite = resolve;
+      },
+    );
+    const originWrite = new Promise<{ data: null; error: null }>((resolve) => {
+      resolveOriginWrite = resolve;
+    });
+    mocks.upsert
+      .mockReturnValueOnce(bookmarkWrite)
+      .mockReturnValueOnce(originWrite)
+      .mockResolvedValueOnce({ data: null, error: null });
+
+    await act(async () => {
+      render(user);
+      await Promise.resolve();
+    });
+
+    // Step 1: start a bookmark write (still in flight).
+    await act(async () => {
+      latest.setFavorites(["kyoto-city", "disneysea"]);
+    });
+    await act(async () => {
+      vi.advanceTimersByTime(1100);
+      await Promise.resolve();
+    });
+
+    // Step 2: queue a visit save with the old home_station ("Kyoto Station").
+    await act(async () => {
+      latest.setVisited(["disneysea"]);
+    });
+    await act(async () => {
+      vi.advanceTimersByTime(1100);
+      await Promise.resolve();
+    });
+
+    // Step 3: user selects a new origin before the bookmark write finishes.
+    const originPromise = latest.sync.persistSelectedOrigin({
+      label: "Nakayama Station",
+      coordinates: { lat: 35.514, lng: 139.539 },
+      source: "station",
+    });
+
+    // Step 4: bookmark write finishes and releases the queued visit write while origin write is still pending.
+    await act(async () => {
+      resolveBookmarkWrite({ data: null, error: null });
+      await Promise.resolve();
+      await Promise.resolve();
+    });
+
+    expect(mocks.upsert).toHaveBeenCalledTimes(3);
+    expect(mocks.upsert.mock.calls[1][0]).toMatchObject({
+      home_station: "Nakayama Station",
+    });
+    expect(mocks.upsert.mock.calls[2][0]).toMatchObject({
+      visited: expect.arrayContaining(["disneysea"]),
+    });
+    expect(mocks.upsert.mock.calls[2][0]).not.toHaveProperty("home_station");
+
+    await act(async () => {
+      resolveOriginWrite({ data: null, error: null });
+      await originPromise;
+    });
+  });
+
+  it("retries queued profile edits on save error instead of wiping them with cloud hydration", async () => {
+    mocks.maybeSingle.mockResolvedValueOnce({ data: CLOUD_ROW, error: null });
+    let resolveFirstWrite!: (value: {
+      data: null;
+      error: { code: string; message: string };
+    }) => void;
+    const firstWrite = new Promise<{
+      data: null;
+      error: { code: string; message: string };
+    }>((resolve) => {
+      resolveFirstWrite = resolve;
+    });
+    mocks.upsert
+      .mockReturnValueOnce(firstWrite)
+      .mockResolvedValueOnce({ data: null, error: null });
+
+    await act(async () => {
+      render(user);
+      await Promise.resolve();
+    });
+
+    // Step 1: start a bookmark save.
+    await act(async () => {
+      latest.setFavorites(["kyoto-city", "nara-city"]);
+    });
+    await act(async () => {
+      vi.advanceTimersByTime(1100);
+      await Promise.resolve();
+    });
+
+    // Step 2: queue a visit while the first write is pending.
+    await act(async () => {
+      latest.setVisited(["disneysea"]);
+    });
+    await act(async () => {
+      vi.advanceTimersByTime(1100);
+      await Promise.resolve();
+    });
+
+    // Step 3: first write fails.
+    await act(async () => {
+      resolveFirstWrite({
+        data: null,
+        error: { code: "NETWORK_ERROR", message: "offline" },
+      });
+      await Promise.resolve();
+      await Promise.resolve();
+    });
+    expect(latest.sync.profileSyncStatus).toBe("error");
+    expect(mocks.maybeSingle).toHaveBeenCalledTimes(1);
+
+    // Step 4: user clicks Retry -> flushes the queued visit instead of re-hydrating over it.
+    await act(async () => {
+      latest.sync.retryProfileHydration();
+      await Promise.resolve();
+      await Promise.resolve();
+    });
+
+    expect(mocks.maybeSingle).toHaveBeenCalledTimes(1);
+    expect(mocks.upsert).toHaveBeenCalledTimes(2);
+    expect(mocks.upsert.mock.calls[1][0]).toMatchObject({
+      favorites: ["kyoto-city", "nara-city"],
+      visited: expect.arrayContaining(["disneysea"]),
+    });
+    expect(latest.sync.profileSyncStatus).toBe("ready");
+  });
   it("recovers a transient PGRST303 on the user_data upsert", async () => {
     mocks.maybeSingle.mockResolvedValueOnce({ data: CLOUD_ROW, error: null });
     mocks.upsert

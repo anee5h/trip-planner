@@ -435,7 +435,10 @@ export function useTripSync({
   latestTripsRef.current = trips;
   const tripWriteChainRef = useRef<Promise<void>>(Promise.resolve());
   const lastSyncedProfileRef = useRef<string | null>(null);
+  const latestSavedHomeStationRef = useRef<string>(savedHomeStation);
+  latestSavedHomeStationRef.current = savedHomeStation;
   const activeProfileWriteTokenRef = useRef<symbol | null>(null);
+  const flushProfileWritesRef = useRef<(() => Promise<void>) | null>(null);
   const pendingProfileWriteRef = useRef<{
     userId: string;
     snapshot: string;
@@ -469,6 +472,7 @@ export function useTripSync({
     explicitOriginMutationRef.current = null;
     pendingProfileWriteRef.current = null;
     activeProfileWriteTokenRef.current = null;
+    flushProfileWritesRef.current = null;
     renderedUserIdRef.current = user?.id;
   }
 
@@ -489,6 +493,7 @@ export function useTripSync({
       lastSyncedProfileRef.current = null;
       pendingProfileWriteRef.current = null;
       activeProfileWriteTokenRef.current = null;
+      flushProfileWritesRef.current = null;
       hydrationVersionRef.current += 1;
 
       if (profileSyncTimeoutRef.current) {
@@ -934,6 +939,9 @@ export function useTripSync({
       }
 
       const flushProfileWrites = async () => {
+        if (activeProfileWriteTokenRef.current) {
+          return;
+        }
         const flushToken = Symbol("profileWrite");
         activeProfileWriteTokenRef.current = flushToken;
         try {
@@ -956,21 +964,31 @@ export function useTripSync({
             setProfileSyncStatus("saving");
             const updatedAt = new Date().toISOString();
 
+            const lastSyncedSnapshot = lastSyncedProfileRef.current
+              ? (JSON.parse(lastSyncedProfileRef.current) as ProfileSnapshot)
+              : null;
+            const originMutationInFlight =
+              explicitOriginMutationRef.current?.userId === next.userId &&
+              explicitOriginMutationRef.current.status === "pending";
+            const omitHomeStation =
+              originMutationInFlight ||
+              next.savedHomeStation !== latestSavedHomeStationRef.current;
+
             const payload = {
               id: next.userId,
               // An unrelated edit in an older tab must not replace newer cloud saves.
-              ...(lastSyncedProfileRef.current &&
-              JSON.stringify(
-                (JSON.parse(lastSyncedProfileRef.current) as ProfileSnapshot)
-                  .favorites,
-              ) === JSON.stringify(next.normalizedFavorites)
+              ...(lastSyncedSnapshot &&
+              JSON.stringify(lastSyncedSnapshot.favorites) ===
+                JSON.stringify(next.normalizedFavorites)
                 ? {}
                 : { favorites: next.normalizedFavorites }),
               visited: next.safeVisited,
               visited_prefectures: next.safePrefectures,
               visited_dates: next.normalizedVisitedDates,
               destination_ratings: next.normalizedRatings,
-              home_station: next.savedHomeStation,
+              ...(omitHomeStation
+                ? {}
+                : { home_station: next.savedHomeStation }),
               updated_at: updatedAt,
             };
 
@@ -995,6 +1013,9 @@ export function useTripSync({
 
             if (error) {
               console.error("[Meguruto Sync] Failed to sync user_data:", error);
+              if (!pendingProfileWriteRef.current) {
+                pendingProfileWriteRef.current = next;
+              }
               setProfileSyncStatus("error");
               toast.error("Failed to sync profile to cloud.", {
                 id: "user-data-sync-error",
@@ -1002,7 +1023,17 @@ export function useTripSync({
               return;
             }
 
-            lastSyncedProfileRef.current = next.snapshot;
+            lastSyncedProfileRef.current = omitHomeStation
+              ? serializeProfileSnapshot({
+                  favorites: next.normalizedFavorites,
+                  visited: next.safeVisited,
+                  visitedPrefectures: next.safePrefectures,
+                  visitedDates: next.normalizedVisitedDates,
+                  destinationRatings: next.normalizedRatings,
+                  homeStation:
+                    lastSyncedSnapshot?.homeStation ?? next.savedHomeStation,
+                })
+              : next.snapshot;
             if (!pendingProfileWriteRef.current) {
               setProfileSyncStatus("ready");
             }
@@ -1018,6 +1049,7 @@ export function useTripSync({
         }
       };
 
+      flushProfileWritesRef.current = flushProfileWrites;
       void flushProfileWrites();
     }, 1000);
 
@@ -1172,6 +1204,15 @@ export function useTripSync({
       (profileSyncStatus !== "error" && profileSyncStatus !== "origin_error")
     )
       return;
+    if (
+      profileSyncStatus === "error" &&
+      hydratedUserIdRef.current === user.id &&
+      pendingProfileWriteRef.current?.userId === user.id &&
+      flushProfileWritesRef.current
+    ) {
+      void flushProfileWritesRef.current();
+      return;
+    }
     pendingOriginRepairUserIdRef.current = null;
     setRetryProfileTrigger((prev: number) => prev + 1);
   };
