@@ -474,13 +474,16 @@ it("copies device saves only on request and leaves account edits off the device"
   render();
   expect(store.guestSaveCount).toBe(2);
   expect(copy).not.toHaveBeenCalled();
-  copy.mockResolvedValue([
-    {
-      owner: state.user.id,
-      source: draft.id,
-      copy: "00000000-0000-4000-8000-000000000002",
-    },
-  ]);
+  copy.mockResolvedValue({
+    favorites: ["ueno-park"],
+    copies: [
+      {
+        owner: state.user.id,
+        source: draft.id,
+        copy: "00000000-0000-4000-8000-000000000002",
+      },
+    ],
+  });
   await act(async () => {
     await store.importGuestSaves();
   });
@@ -496,6 +499,13 @@ it("copies device saves only on request and leaves account edits off the device"
     store.importGuestSaves();
     store.toggleFavorite("account-only");
   });
+  expect(store.trips).toHaveLength(1);
+  act(() => store.deleteTrip(store.trips[0].id));
+  expect(store.guestSaveCount).toBe(1);
+  await act(async () => {
+    await store.importGuestSaves();
+  });
+  expect(copy).toHaveBeenLastCalledWith(state.user.id, [], [draft]);
   expect(store.trips).toHaveLength(1);
   state.user = null;
   render();

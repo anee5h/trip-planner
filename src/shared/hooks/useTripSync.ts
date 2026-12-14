@@ -91,7 +91,11 @@ export type ProfileSyncStatus =
 export type TripSyncStatus = "idle" | "loading" | "ready" | "saving" | "error";
 
 export interface UseTripSyncReturn {
-  refreshAfterImport: (owner: string) => void;
+  refreshAfterImport: (
+    owner: string,
+    importedFavorites: string[] | undefined,
+    copiedTrips: boolean,
+  ) => void;
   profileSyncStatus: ProfileSyncStatus;
   isRepairingOrigin: boolean;
   tripSyncStatus: TripSyncStatus;
@@ -1269,10 +1273,31 @@ export function useTripSync({
   };
 
   return {
-    refreshAfterImport: (owner: string) => {
+    refreshAfterImport: (
+      owner: string,
+      importedFavorites: string[] | undefined,
+      copiedTrips: boolean,
+    ) => {
       if (renderedUserIdRef.current !== owner) return;
-      setRetryProfileTrigger((value) => value + 1);
-      setRetryTripTrigger((value) => value + 1);
+      // Rehydrating the entire profile would replace a runtime origin with the saved station.
+      if (importedFavorites && lastSyncedProfileRef.current) {
+        const baseline = JSON.parse(
+          lastSyncedProfileRef.current,
+        ) as ProfileSnapshot;
+        lastSyncedProfileRef.current = serializeProfileSnapshot({
+          ...baseline,
+          favorites: importedFavorites,
+        });
+        setFavorites((current) => [
+          ...new Set([
+            ...importedFavorites.filter(
+              (id) => !baseline.favorites.includes(id) || current.includes(id),
+            ),
+            ...current.filter((id) => !baseline.favorites.includes(id)),
+          ]),
+        ]);
+      }
+      if (copiedTrips) setRetryTripTrigger((value) => value + 1);
     },
     profileSyncStatus: !user?.id
       ? "idle"

@@ -22,7 +22,11 @@ it("re-reads newer account bookmarks on a concurrent edit and writes only favori
     select: () => ({ eq: () => ({ maybeSingle }) }),
     update,
   });
-  await copyGuestSaves("a", ["ueno"], []);
+  expect((await copyGuestSaves("a", ["ueno"], [])).favorites).toEqual([
+    "kyoto",
+    "osaka",
+    "ueno",
+  ]);
   expect(update).toHaveBeenLastCalledWith({
     favorites: ["kyoto", "osaka", "ueno"],
     updated_at: expect.any(String),
@@ -41,9 +45,9 @@ it("uses the same insert-only key across tabs and different keys across owners",
     ["a", "a", "b"].map((owner) => copyGuestSaves(owner, [], [draft])),
   );
   expect(first).toEqual(second);
-  expect(first[0].copy).not.toBe(other[0].copy);
+  expect(first.copies[0].copy).not.toBe(other.copies[0].copy);
   expect(upsert).toHaveBeenCalledWith(
-    [expect.objectContaining({ id: first[0].copy, user_id: "a" })],
+    [expect.objectContaining({ id: first.copies[0].copy, user_id: "a" })],
     { onConflict: "id", ignoreDuplicates: true },
   );
 });

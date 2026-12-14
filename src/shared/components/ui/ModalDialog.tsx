@@ -42,6 +42,11 @@ export default function ModalDialog({
     initialFocus?.focus();
 
     const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.defaultPrevented || event.isComposing || event.keyCode === 229)
+        return;
+      const target =
+        event.target === document ? document.activeElement : event.target;
+      if (target instanceof Element && !dialog.contains(target)) return;
       if (event.key === "Escape") {
         event.preventDefault();
         closeRef.current();

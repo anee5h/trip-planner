@@ -932,7 +932,10 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
   const pendingTrips = guestTrips.filter(
     (draft) =>
       !tripCopies.some(
-        (item) => item.owner === user?.id && item.source === draft.id,
+        (item) =>
+          item.owner === user?.id &&
+          item.source === draft.id &&
+          accountTrips.some((trip) => trip.id === item.copy),
       ),
   );
   const [importing, setImporting] = useState(false);
@@ -947,7 +950,7 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
       return;
     setImporting(true);
     try {
-      const copies = await copyGuestSaves(
+      const { copies, favorites: importedFavorites } = await copyGuestSaves(
         user.id,
         pendingFavorites,
         pendingTrips,
@@ -963,7 +966,7 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
           ),
           ...copies,
         ]);
-      refreshAfterImport(user.id);
+      refreshAfterImport(user.id, importedFavorites, copies.length > 0);
     } catch {
       toast.error(i18n.t("guestSave.importFailed"));
     } finally {

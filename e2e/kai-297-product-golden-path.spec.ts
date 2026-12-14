@@ -196,6 +196,15 @@ async function runConnectedGuestPath(
   ).toBeFocused();
   await page.keyboard.press("Tab");
   await expect(close).toBeFocused();
+  await page.keyboard.press("Tab");
+  await page.keyboard.press("Enter");
+  await expect(pickerDialog.getByRole("textbox")).toBeFocused();
+  await page.keyboard.press("Tab");
+  await expect(
+    pickerDialog.getByRole("button", { name: /^(Back|戻る)$/ }),
+  ).toBeFocused();
+  await page.keyboard.press("Enter");
+  await expect(close).toBeFocused();
   await page.keyboard.press("Escape");
   await expect(page.getByRole("button", { name: copy.save })).toBeFocused();
 

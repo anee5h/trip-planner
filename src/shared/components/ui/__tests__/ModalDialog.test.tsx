@@ -82,6 +82,25 @@ describe("ModalDialog", () => {
     expect(opener).not.toBe(document.activeElement);
   });
 
+  it("leaves composition, consumed keys and an overlaid search alone", () => {
+    const { opener, onClose } = renderDialog();
+    const input = host!.querySelector("input")!;
+    const options = { key: "Escape", bubbles: true, cancelable: true };
+    input.dispatchEvent(
+      new KeyboardEvent("keydown", { ...options, isComposing: true }),
+    );
+    const consumed = new KeyboardEvent("keydown", options);
+    consumed.preventDefault();
+    input.dispatchEvent(consumed);
+    const search = document.createElement("input");
+    document.body.appendChild(search);
+    search.focus();
+    search.dispatchEvent(new KeyboardEvent("keydown", options));
+    expect(onClose).not.toHaveBeenCalled();
+    search.remove();
+    opener.remove();
+  });
+
   it("closes on Escape and returns focus to the opener", () => {
     const { opener, onClose } = renderDialog();
 

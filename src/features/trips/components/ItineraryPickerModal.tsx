@@ -1,7 +1,7 @@
 import ModalDialog from "@/shared/components/ui/ModalDialog";
 import { useOptionalAuth } from "@/shared/hooks/useOptionalAuth";
 import { useOptionalAuthModal } from "@/shared/context/useOptionalAuthModal";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useNavigate } from "react-router-dom";
 import { useTripStore } from "@/shared/hooks/useTripStore";
@@ -46,6 +46,7 @@ export function ItineraryPickerModal({
   payload,
 }: ItineraryPickerModalProps) {
   const navigate = useNavigate();
+  const closeButton = useRef<HTMLButtonElement>(null);
   const { i18n, t } = useTranslation();
   const auth = useOptionalAuth();
   const modal = useOptionalAuthModal();
@@ -389,6 +390,7 @@ export function ItineraryPickerModal({
         <button
           onClick={handleClose}
           disabled={isSubmitting}
+          ref={closeButton}
           aria-label={t("guestSave.close")}
           className="p-2 text-slate-500 hover:text-slate-600 dark:text-slate-300 dark:hover:text-slate-100 rounded-full transition-colors disabled:opacity-50 min-h-[44px] min-w-[44px] flex items-center justify-center"
         >
@@ -447,7 +449,10 @@ export function ItineraryPickerModal({
               <Button
                 type="button"
                 variant="outline"
-                onClick={() => setIsCreating(false)}
+                onClick={() => {
+                  closeButton.current?.focus();
+                  setIsCreating(false);
+                }}
                 disabled={isSubmitting}
                 className="flex-1 rounded-xl text-xs font-bold"
               >

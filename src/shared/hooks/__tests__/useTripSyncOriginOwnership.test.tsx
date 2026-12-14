@@ -660,6 +660,18 @@ describe("useTripSync — origin ownership integration", () => {
     });
 
     expect(latest.activeOrigin.label).toBe("Current location");
+    mocks.maybeSingle.mockClear();
+    await act(async () =>
+      latest.sync.refreshAfterImport(userB.id, undefined, true),
+    );
+    await act(async () =>
+      latest.sync.refreshAfterImport(userB.id, ["ueno-park"], false),
+    );
+    await act(async () => {
+      vi.advanceTimersByTime(1100);
+    });
+    expect(mocks.maybeSingle).not.toHaveBeenCalled();
+    expect(latest.activeOrigin.label).toBe("Current location");
     expect(mocks.upsert).not.toHaveBeenCalled();
   });
 

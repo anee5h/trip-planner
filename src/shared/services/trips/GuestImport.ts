@@ -37,6 +37,7 @@ export async function copyGuestSaves(
       copy: await guestCopyId(owner, draft.id),
     })),
   );
+  let favorites: string[] | undefined;
   if (places.length) {
     for (let attempt = 0; attempt < 3; attempt++) {
       const { data, error } = await client
@@ -46,7 +47,7 @@ export async function copyGuestSaves(
         .maybeSingle();
       if (error) throw error;
       const existing: string[] = data?.favorites ?? [];
-      const favorites = [...new Set([...existing, ...places])];
+      favorites = [...new Set([...existing, ...places])];
       if (places.every((id) => existing.includes(id))) break;
       if (!data) {
         const result = await client
@@ -83,5 +84,5 @@ export async function copyGuestSaves(
     );
     if (error) throw error;
   }
-  return copies;
+  return { copies, favorites };
 }
