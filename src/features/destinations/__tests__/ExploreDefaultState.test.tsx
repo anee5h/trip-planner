@@ -86,6 +86,7 @@ vi.mock("react-i18next", () => ({
           localeMock.language === "ja"
             ? "マップ表示に切り替え"
             : "Switch to map view",
+        "ui.list": localeMock.language === "ja" ? "リスト" : "List",
         "ui.grid": localeMock.language === "ja" ? "グリッド" : "Grid",
         "ui.map": localeMock.language === "ja" ? "マップ" : "Map",
         "ui.destinationsMatching":
@@ -237,8 +238,7 @@ describe("Fresh Explore — no origin, no URL params", () => {
 
     expect(text).toContain("目的地");
     expect(text).toContain("日本全国の旅先を探してみましょう。");
-    // One layout (list beside the map): no Grid/Map toggle. The map pill is
-    // the phone entry point.
+    expect(text).toContain("リスト");
     expect(text).not.toContain("グリッド");
     expect(text).toContain("マップ");
     expect(text).toMatch(/該当する目的地：\d+件/);
@@ -249,14 +249,19 @@ describe("Fresh Explore — no origin, no URL params", () => {
       container.querySelector('[data-testid="explore-view-toggle"]'),
     ).toBeNull();
     expect(
-      container.querySelector('[data-testid="explore-map-pill"]'),
+      container.querySelector('[data-testid="explore-view-map"]'),
     ).not.toBeNull();
   });
 
-  it("pads the page end on phones so the last result clears the floating Map pill", async () => {
+  it("places the view switch in the results header and preserves bottom navigation space", async () => {
     const container = await renderDestinations("/destinations");
     expect(
-      container.querySelector('[data-testid="explore-map-pill"]'),
+      container.querySelector('[data-testid="explore-view-map"]'),
+    ).not.toBeNull();
+    expect(
+      container.querySelector(
+        "#results-grid [data-testid=explore-mobile-views]",
+      ),
     ).not.toBeNull();
     const page = container.querySelector("div.container");
     expect(page?.className).toContain("pb-24");
@@ -273,13 +278,17 @@ describe("Fresh Explore — no origin, no URL params", () => {
   it("hides the legend in phone map view, where no prices are listed", async () => {
     const container = await renderDestinations("/destinations");
     const pill = container.querySelector<HTMLButtonElement>(
-      '[data-testid="explore-map-pill"]',
+      '[data-testid="explore-view-map"]',
     )!;
     await act(async () => pill.click());
     expect(
       container.querySelector('[data-testid="explore-estimate-legend"]'),
     ).toBeNull();
-    await act(async () => pill.click());
+    await act(async () =>
+      container
+        .querySelector<HTMLButtonElement>('[data-testid="explore-view-grid"]')!
+        .click(),
+    );
     expect(
       container.querySelector('[data-testid="explore-estimate-legend"]'),
     ).not.toBeNull();

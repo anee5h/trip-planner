@@ -1,6 +1,6 @@
 import { expect, test } from "./fixtures";
 
-// KAI-442: desktop split view and the mobile floating Map pill.
+// KAI-442: desktop split view and the mobile results switch.
 test("a cold phone Explore list paint does not load the map", async ({
   page,
 }, testInfo) => {
@@ -24,7 +24,7 @@ test("desktop opens one layout: the list beside the map, linked by hover and cli
   await page.goto("/destinations");
   // No Grid / Split / Map toggle: there is one layout.
   await expect(page.getByTestId("explore-view-toggle")).toHaveCount(0);
-  await expect(page.getByTestId("explore-map-pill")).toBeHidden();
+  await expect(page.getByTestId("explore-view-map")).toBeHidden();
   await expect(page.getByTestId("explore-split-map")).toBeVisible();
   await expect(page.locator(".leaflet-marker-icon").first()).toBeVisible();
   // Old view=grid links land on the same layout.
@@ -47,19 +47,20 @@ test("desktop opens one layout: the list beside the map, linked by hover and cli
   await expect(page.locator('[id^="explore-card-"].ring-2')).toHaveCount(1);
 });
 
-test("mobile shows a floating Map pill and a way back", async ({
+test("mobile switches between list and map from the results header", async ({
   page,
 }, testInfo) => {
   test.skip(!testInfo.project.name.includes("mobile"), "mobile only");
   await page.goto("/destinations");
   await expect(page.getByTestId("destination-card").first()).toBeVisible();
   await expect(page.getByTestId("explore-view-toggle")).toHaveCount(0);
-  const pill = page.getByTestId("explore-map-pill");
+  const pill = page.locator("#results-grid").getByTestId("explore-view-map");
   await expect(pill).toBeVisible();
   await pill.click();
   await expect(page.locator(".leaflet-container")).toBeVisible();
-  await expect(pill).toContainText(/Grid|List/i);
-  await pill.click();
+  await expect(pill).toHaveAttribute("aria-pressed", "true");
+  await page.getByTestId("explore-view-grid").click();
+  await expect(pill).toHaveAttribute("aria-pressed", "false");
   await expect(page.getByTestId("destination-card").first()).toBeVisible();
 });
 
@@ -68,7 +69,7 @@ test("mobile map: a pin opens a swipeable preview that steps through places", as
 }, testInfo) => {
   test.skip(!testInfo.project.name.includes("mobile"), "mobile only");
   await page.goto("/destinations");
-  await page.getByTestId("explore-map-pill").click();
+  await page.getByTestId("explore-view-map").click();
   await expect(page.locator(".leaflet-container")).toBeVisible();
   await expect(page.getByTestId("explore-map-preview")).toHaveCount(0);
 

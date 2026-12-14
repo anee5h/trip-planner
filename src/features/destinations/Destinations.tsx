@@ -17,7 +17,7 @@ const DestinationMap = lazy(
 );
 import {
   Map as MapIcon,
-  Grid,
+  List,
   ChevronLeft,
   ChevronRight,
   CalendarDays,
@@ -280,7 +280,7 @@ export default function Destinations() {
   // small screens never load the map unless the traveller asks for it.
   const isLargeScreen = useIsLargeScreen();
   // One layout on desktop: the list beside the map. On a phone the list is the
-  // default and a floating pill opens the full-screen map.
+  // default and the results header switches views.
   const effectiveView = isLargeScreen
     ? "split"
     : viewMode === "map"
@@ -1539,17 +1539,15 @@ export default function Destinations() {
     );
   };
 
-  const showMapPill =
+  const showViewSwitch =
     filteredAndSortedDestinations.length > 0 &&
     (effectiveView === "grid" || effectiveView === "map");
   const comparing = (compareList?.length ?? 0) > 0;
 
   return (
     <div
-      // The fixed Map pill (and the compare bar above it) float over the page
-      // on phones; pad the end so the last result scrolls clear of both.
       className={`container mx-auto px-4 pt-8 max-w-7xl ${
-        showMapPill ? (comparing ? "pb-40" : "pb-24") : "pb-8"
+        comparing ? "pb-40" : "pb-24"
       } lg:pb-8`}
     >
       <PageHeader
@@ -1645,7 +1643,7 @@ export default function Destinations() {
         id="results-grid"
         className="mb-6 flex min-w-0 flex-wrap items-center justify-between gap-3 text-slate-600 dark:text-slate-300 font-medium scroll-mt-24"
       >
-        <div className="flex min-w-0 items-center gap-2">
+        <div className="flex min-w-0 flex-wrap items-center gap-2">
           <span className="whitespace-nowrap text-xs font-semibold text-slate-500 dark:text-slate-400">
             {catalogueStillLoading && allDestinations.length === 0
               ? locale === "ja"
@@ -1678,6 +1676,33 @@ export default function Destinations() {
             </span>
           )}
         </div>
+        {showViewSwitch && (
+          <div
+            data-testid="explore-mobile-views"
+            className="inline-flex rounded-control bg-slate-100 p-1 dark:bg-slate-800 lg:hidden"
+          >
+            {(["grid", "map"] as const).map((view) => {
+              const Icon = view === "map" ? MapIcon : List;
+              return (
+                <button
+                  key={view}
+                  type="button"
+                  data-testid={`explore-view-${view}`}
+                  aria-pressed={effectiveView === view}
+                  onClick={() => {
+                    if (effectiveView === view) return;
+                    setHighlightedId(null);
+                    setViewMode(view === "map" ? "map" : "split");
+                  }}
+                  className="inline-flex min-h-11 items-center gap-1.5 rounded-lg px-3 text-sm font-semibold focus-visible:outline-2 focus-visible:outline-emerald-600 aria-pressed:bg-white aria-pressed:text-emerald-800 aria-pressed:shadow-sm dark:aria-pressed:bg-slate-950 dark:aria-pressed:text-emerald-300"
+                >
+                  <Icon className="size-4" aria-hidden="true" />
+                  {view === "map" ? t("ui.map") : t("ui.list")}
+                </button>
+              );
+            })}
+          </div>
+        )}
       </div>
       {filteredAndSortedDestinations.length > 0 && effectiveView !== "map" && (
         <p
@@ -1964,30 +1989,6 @@ export default function Destinations() {
             raised={(compareList?.length ?? 0) > 0}
           />
         )}
-      {/* Mobile: floating pill above the glass nav switches List and Map. */}
-      {showMapPill && (
-        <button
-          type="button"
-          data-testid="explore-map-pill"
-          onClick={() => {
-            setHighlightedId(null);
-            setViewMode(effectiveView === "map" ? "split" : "map");
-          }}
-          // Clears the nav, and the consent bar while it is showing (KAI-454).
-          className={`fixed left-1/2 z-30 ${
-            comparing
-              ? "bottom-[calc(var(--bottom-nav-offset)+var(--consent-banner-offset,0px)+5.5rem)]"
-              : "bottom-[calc(var(--bottom-nav-offset)+var(--consent-banner-offset,0px)+0.5rem)]"
-          } inline-flex min-h-11 -translate-x-1/2 items-center gap-2 rounded-full bg-slate-900 px-5 text-sm font-semibold text-white shadow-lg focus-visible:outline-2 focus-visible:outline-emerald-400 lg:hidden`}
-        >
-          {effectiveView === "map" ? (
-            <Grid className="size-4" aria-hidden="true" />
-          ) : (
-            <MapIcon className="size-4" aria-hidden="true" />
-          )}
-          {effectiveView === "map" ? t("ui.grid") : t("ui.map")}
-        </button>
-      )}
     </div>
   );
 }
