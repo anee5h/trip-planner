@@ -435,7 +435,7 @@ export function useTripSync({
   latestTripsRef.current = trips;
   const tripWriteChainRef = useRef<Promise<void>>(Promise.resolve());
   const lastSyncedProfileRef = useRef<string | null>(null);
-  const profileWriteInFlightRef = useRef<boolean>(false);
+  const activeProfileWriteTokenRef = useRef<symbol | null>(null);
   const pendingProfileWriteRef = useRef<{
     userId: string;
     snapshot: string;
@@ -467,6 +467,8 @@ export function useTripSync({
     originPersistenceQueueRef.current.pending = null;
     queuedOrigin?.resolve(false);
     explicitOriginMutationRef.current = null;
+    pendingProfileWriteRef.current = null;
+    activeProfileWriteTokenRef.current = null;
     renderedUserIdRef.current = user?.id;
   }
 
@@ -486,7 +488,7 @@ export function useTripSync({
       hydratedUserIdRef.current = null;
       lastSyncedProfileRef.current = null;
       pendingProfileWriteRef.current = null;
-      profileWriteInFlightRef.current = false;
+      activeProfileWriteTokenRef.current = null;
       hydrationVersionRef.current += 1;
 
       if (profileSyncTimeoutRef.current) {
@@ -871,10 +873,11 @@ export function useTripSync({
     });
 
     if (
-      !profileWriteInFlightRef.current &&
+      !activeProfileWriteTokenRef.current &&
       lastSyncedProfileRef.current === snapshot
-    )
+    ) {
       return;
+    }
 
     // home_station is owned by the explicit account-origin mutation. While it
     // is in flight, the generic debounce must not send a stale profile.
@@ -896,10 +899,11 @@ export function useTripSync({
       }
       if (explicitOriginMutation.status === "pending") return;
       if (
-        !profileWriteInFlightRef.current &&
+        !activeProfileWriteTokenRef.current &&
         lastSyncedProfileRef.current === snapshot
-      )
+      ) {
         return;
+      }
     }
 
     if (profileSyncTimeoutRef.current) {
@@ -925,12 +929,13 @@ export function useTripSync({
         savedHomeStation,
       };
 
-      if (profileWriteInFlightRef.current) {
+      if (activeProfileWriteTokenRef.current) {
         return;
       }
 
       const flushProfileWrites = async () => {
-        profileWriteInFlightRef.current = true;
+        const flushToken = Symbol("profileWrite");
+        activeProfileWriteTokenRef.current = flushToken;
         try {
           while (pendingProfileWriteRef.current) {
             const next = pendingProfileWriteRef.current;
@@ -1007,7 +1012,9 @@ export function useTripSync({
             }
           }
         } finally {
-          profileWriteInFlightRef.current = false;
+          if (activeProfileWriteTokenRef.current === flushToken) {
+            activeProfileWriteTokenRef.current = null;
+          }
         }
       };
 
