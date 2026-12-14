@@ -1,6 +1,15 @@
 {
   "guestSave": {
     "importFailed": "Couldn’t finish copying. Your device saves are still here. Try again.",
+    "pairAdded": "Saved both places to “{{title}}”.",
+    "oneAdded": "Added {{name}} to “{{title}}”. {{other}} was already there.",
+    "bothExist": "Both places are already in “{{title}}”.",
+    "planAdded": "Saved the plan to “{{title}}”. New stops: {{count}}.",
+    "exists": "This place is already in “{{title}}”.",
+    "added": "Added {{name}} to “{{title}}”.",
+    "createdPlan": "Created “{{title}}” with your plan.",
+    "failed": "Couldn’t save the trip. Please try again.",
+    "stops": "Stops: {{count}}",
     "saved": "Saved on this device",
     "device": "Only on this device. Clearing browser data removes local saves.",
     "sync": "Keep on all devices",

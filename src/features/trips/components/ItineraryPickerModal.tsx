@@ -22,7 +22,6 @@ import {
   Plus,
   X,
   ChevronRight,
-  AlertCircle,
   MapPin,
   Loader2,
   Sparkles,
@@ -130,7 +129,10 @@ export function ItineraryPickerModal({
         saveItineraryGroup(targetTrip.id, groupToSave);
 
         toast.success(
-          `Saved full model plan (${addedCount} stops) to "${targetTrip.title}"`,
+          t("guestSave.planAdded", {
+            title: targetTrip.title,
+            count: addedCount,
+          }),
           {
             id: "itinerary-add-plan-success",
             duration: 4000,
@@ -164,14 +166,16 @@ export function ItineraryPickerModal({
         updateTrip(targetTrip.id, { stops: currentTrip.stops });
         saveItineraryGroup(targetTrip.id, group);
 
-        let msg = `Saved pair to "${targetTrip.title}"`;
-        if (addedNames.length === 2) {
-          msg = `Added ${addedNames[0]} & ${addedNames[1]} to "${targetTrip.title}"`;
-        } else if (addedNames.length === 1) {
-          msg = `Added ${addedNames[0]} to "${targetTrip.title}" (${existingNames[0]} already in trip)`;
-        } else if (existingNames.length === 2) {
-          msg = `Saved pair to "${targetTrip.title}" (both spots already in trip)`;
-        }
+        const msg =
+          addedNames.length === 2
+            ? t("guestSave.pairAdded", { title: targetTrip.title })
+            : addedNames.length === 1
+              ? t("guestSave.oneAdded", {
+                  name: addedNames[0],
+                  other: existingNames[0],
+                  title: targetTrip.title,
+                })
+              : t("guestSave.bothExist", { title: targetTrip.title });
 
         toast.success(msg, {
           id: "itinerary-add-pair-success",
@@ -189,12 +193,9 @@ export function ItineraryPickerModal({
         );
 
         if (isDuplicate) {
-          toast.warning(
-            `Destination already exists in "${currentTrip.title}"`,
-            {
-              id: "itinerary-duplicate-warning",
-            },
-          );
+          toast.warning(t("guestSave.exists", { title: currentTrip.title }), {
+            id: "itinerary-duplicate-warning",
+          });
           setIsSubmitting(false);
           onClose();
           return;
@@ -208,20 +209,23 @@ export function ItineraryPickerModal({
 
         updateTrip(currentTrip.id, { stops: updated.stops });
 
-        toast.success(`Added ${dest.name} to "${currentTrip.title}"`, {
-          id: "itinerary-add-success",
-          duration: 4000,
-          action: {
-            label: t("guestSave.view"),
-            onClick: () => navigate(`/my-trips?tripId=${currentTrip.id}`),
+        toast.success(
+          t("guestSave.added", { name: dest.name, title: currentTrip.title }),
+          {
+            id: "itinerary-add-success",
+            duration: 4000,
+            action: {
+              label: t("guestSave.view"),
+              onClick: () => navigate(`/my-trips?tripId=${currentTrip.id}`),
+            },
           },
-        });
+        );
       }
 
       offerPlanSync();
       handleClose();
     } catch (err) {
-      toast.error("Failed to add destination to itinerary.");
+      toast.error(t("guestSave.failed"));
     } finally {
       setIsSubmitting(false);
     }
@@ -286,7 +290,7 @@ export function ItineraryPickerModal({
           createdAt: new Date().toISOString(),
         });
 
-        toast.success(`Created "${created.title}" & saved plan!`, {
+        toast.success(t("guestSave.createdPlan", { title: created.title }), {
           id: "itinerary-create-plan-success",
           duration: 4000,
           action: {
@@ -306,7 +310,7 @@ export function ItineraryPickerModal({
         updateTrip(created.id, { stops: currentTrip.stops });
         saveItineraryGroup(created.id, payload.group);
 
-        toast.success(`Created "${created.title}" & saved pair!`, {
+        toast.success(t("guestSave.pairAdded", { title: created.title }), {
           id: "itinerary-create-pair-success",
           duration: 4000,
           action: {
@@ -324,7 +328,10 @@ export function ItineraryPickerModal({
         updateTrip(created.id, { stops: updated.stops });
 
         toast.success(
-          `Created "${created.title}" & added ${payload.destination.name}!`,
+          t("guestSave.added", {
+            name: payload.destination.name,
+            title: created.title,
+          }),
           {
             id: "itinerary-create-success",
             duration: 4000,
@@ -339,7 +346,7 @@ export function ItineraryPickerModal({
       offerPlanSync();
       handleClose();
     } catch (err) {
-      toast.error("Failed to create itinerary.");
+      toast.error(t("guestSave.failed"));
     } finally {
       setIsSubmitting(false);
     }
@@ -408,7 +415,7 @@ export function ItineraryPickerModal({
         {trips.length === 0 && !isCreating ? (
           <div className="text-center py-6 space-y-4">
             <div className="w-12 h-12 bg-slate-100 dark:bg-slate-800 rounded-full flex items-center justify-center mx-auto text-slate-500">
-              <AlertCircle className="w-6 h-6" />
+              <MapPin className="w-6 h-6" />
             </div>
             <div>
               <p className="font-bold text-slate-800 dark:text-slate-200 text-sm">
@@ -474,12 +481,12 @@ export function ItineraryPickerModal({
         ) : (
           <>
             <div className="flex items-center justify-between">
-              <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
+              <span className="text-sm font-semibold text-slate-600 dark:text-slate-300">
                 {t("guestSave.select")}
               </span>
               <button
                 onClick={() => setIsCreating(true)}
-                className="text-xs font-bold text-emerald-700 dark:text-emerald-300 hover:underline flex items-center gap-1"
+                className="min-h-11 text-sm font-semibold text-emerald-700 dark:text-emerald-300 hover:underline flex items-center gap-1"
               >
                 <Plus className="w-3.5 h-3.5" />
                 {t("guestSave.new")}
@@ -487,10 +494,10 @@ export function ItineraryPickerModal({
             </div>
 
             <div className="space-y-2">
-              {trips.map((t) => (
+              {trips.map((trip) => (
                 <button
-                  key={t.id}
-                  onClick={() => handleSelectTrip(t.id)}
+                  key={trip.id}
+                  onClick={() => handleSelectTrip(trip.id)}
                   disabled={isSubmitting}
                   className="w-full flex items-center justify-between p-3.5 rounded-2xl border border-slate-200 dark:border-slate-800 hover:border-emerald-700 dark:hover:border-emerald-700 bg-white dark:bg-slate-900 transition-all text-left group disabled:opacity-50"
                 >
@@ -498,11 +505,10 @@ export function ItineraryPickerModal({
                     <MapPin className="w-4 h-4 text-slate-500 group-hover:text-emerald-500 shrink-0" />
                     <div className="min-w-0">
                       <p className="font-bold text-sm text-slate-900 dark:text-white truncate">
-                        {t.title}
+                        {trip.title}
                       </p>
                       <p className="text-xs text-slate-500">
-                        {t.stops.length}{" "}
-                        {t.stops.length === 1 ? "stop" : "stops"}
+                        {t("guestSave.stops", { count: trip.stops.length })}
                       </p>
                     </div>
                   </div>
