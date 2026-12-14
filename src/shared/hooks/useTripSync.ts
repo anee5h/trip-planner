@@ -976,16 +976,33 @@ export function useTripSync({
 
             const payload = {
               id: next.userId,
-              // An unrelated edit in an older tab must not replace newer cloud saves.
+              // Only send fields changed since the last acknowledged snapshot so
+              // an unrelated edit or retry never overwrites newer saves from another tab/device.
               ...(lastSyncedSnapshot &&
               JSON.stringify(lastSyncedSnapshot.favorites) ===
                 JSON.stringify(next.normalizedFavorites)
                 ? {}
                 : { favorites: next.normalizedFavorites }),
-              visited: next.safeVisited,
-              visited_prefectures: next.safePrefectures,
-              visited_dates: next.normalizedVisitedDates,
-              destination_ratings: next.normalizedRatings,
+              ...(lastSyncedSnapshot &&
+              JSON.stringify(lastSyncedSnapshot.visited) ===
+                JSON.stringify(next.safeVisited)
+                ? {}
+                : { visited: next.safeVisited }),
+              ...(lastSyncedSnapshot &&
+              JSON.stringify(lastSyncedSnapshot.visitedPrefectures) ===
+                JSON.stringify(next.safePrefectures)
+                ? {}
+                : { visited_prefectures: next.safePrefectures }),
+              ...(lastSyncedSnapshot &&
+              JSON.stringify(lastSyncedSnapshot.visitedDates) ===
+                JSON.stringify(next.normalizedVisitedDates)
+                ? {}
+                : { visited_dates: next.normalizedVisitedDates }),
+              ...(lastSyncedSnapshot &&
+              JSON.stringify(lastSyncedSnapshot.destinationRatings) ===
+                JSON.stringify(next.normalizedRatings)
+                ? {}
+                : { destination_ratings: next.normalizedRatings }),
               ...(omitHomeStation
                 ? {}
                 : { home_station: next.savedHomeStation }),

@@ -571,6 +571,51 @@ describe("useTripSync JWT-future recovery — profile save", () => {
     });
     expect(latest.sync.profileSyncStatus).toBe("ready");
   });
+
+  it("omits unchanged visit fields when retrying a failed bookmark-only save", async () => {
+    mocks.maybeSingle.mockResolvedValueOnce({ data: CLOUD_ROW, error: null });
+    mocks.upsert
+      .mockResolvedValueOnce({
+        data: null,
+        error: { code: "NETWORK_ERROR", message: "offline" },
+      })
+      .mockResolvedValueOnce({ data: null, error: null });
+
+    await act(async () => {
+      render(user);
+      await Promise.resolve();
+    });
+
+    await act(async () => {
+      latest.setFavorites(["kyoto-city", "nara-city"]);
+    });
+    await act(async () => {
+      vi.advanceTimersByTime(1100);
+      await Promise.resolve();
+      await Promise.resolve();
+    });
+    expect(latest.sync.profileSyncStatus).toBe("error");
+
+    await act(async () => {
+      latest.sync.retryProfileHydration();
+      await Promise.resolve();
+      await Promise.resolve();
+    });
+
+    expect(mocks.upsert).toHaveBeenCalledTimes(2);
+    expect(mocks.upsert.mock.calls[1][0]).toMatchObject({
+      favorites: ["kyoto-city", "nara-city"],
+    });
+    expect(mocks.upsert.mock.calls[1][0]).not.toHaveProperty("visited");
+    expect(mocks.upsert.mock.calls[1][0]).not.toHaveProperty(
+      "visited_prefectures",
+    );
+    expect(mocks.upsert.mock.calls[1][0]).not.toHaveProperty("visited_dates");
+    expect(mocks.upsert.mock.calls[1][0]).not.toHaveProperty(
+      "destination_ratings",
+    );
+    expect(latest.sync.profileSyncStatus).toBe("ready");
+  });
   it("recovers a transient PGRST303 on the user_data upsert", async () => {
     mocks.maybeSingle.mockResolvedValueOnce({ data: CLOUD_ROW, error: null });
     mocks.upsert
