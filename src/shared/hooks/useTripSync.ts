@@ -91,6 +91,7 @@ export type ProfileSyncStatus =
 export type TripSyncStatus = "idle" | "loading" | "ready" | "saving" | "error";
 
 export interface UseTripSyncReturn {
+  refreshAfterImport: (owner: string) => void;
   profileSyncStatus: ProfileSyncStatus;
   isRepairingOrigin: boolean;
   tripSyncStatus: TripSyncStatus;
@@ -1027,9 +1028,16 @@ export function useTripSync({
               const deleteRequests = deletedTrips.map((trip) =>
                 tripRepository.deleteTrip(trip.id),
               );
-              const saveRequests = currentTrips.map((trip) =>
-                tripRepository.saveTrip(trip, userId),
+              const previous = new Map(
+                previousTripsRef.current.map((trip) => [trip.id, trip]),
               );
+              const saveRequests = currentTrips
+                .filter(
+                  (trip) =>
+                    JSON.stringify(previous.get(trip.id)) !==
+                    JSON.stringify(trip),
+                )
+                .map((trip) => tripRepository.saveTrip(trip, userId));
               await Promise.all([...deleteRequests, ...saveRequests]);
               committedTrips = currentTrips;
               return { data: null, error: null };
@@ -1261,6 +1269,11 @@ export function useTripSync({
   };
 
   return {
+    refreshAfterImport: (owner: string) => {
+      if (renderedUserIdRef.current !== owner) return;
+      setRetryProfileTrigger((value) => value + 1);
+      setRetryTripTrigger((value) => value + 1);
+    },
     profileSyncStatus: !user?.id
       ? "idle"
       : profileStatusUserId === user.id

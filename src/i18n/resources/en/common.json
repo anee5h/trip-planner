@@ -1,5 +1,6 @@
 {
   "guestSave": {
+    "importFailed": "Couldn’t finish copying. Your device saves are still here. Try again.",
     "saved": "Saved on this device",
     "device": "Only on this device. Clearing browser data removes local saves.",
     "sync": "Keep on all devices",

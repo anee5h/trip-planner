@@ -1,3 +1,6 @@
+import { copyGuestSaves } from "@/shared/services/trips/GuestImport";
+import { toast } from "sonner";
+import i18n from "@/i18n";
 import {
   createContext,
   useCallback,
@@ -87,6 +90,7 @@ type ActiveOrigin =
 interface TripStoreContextType {
   favorites: string[];
   toggleFavorite: (id: string) => boolean | void;
+  importing: boolean;
   guestSaveCount: number;
   importGuestSaves: () => void;
   isFavorite: (id: string) => boolean;
@@ -377,6 +381,7 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
     tripSyncStatus,
     retryProfileHydration,
     retryTripHydration,
+    refreshAfterImport,
     persistCorrectedOrigin,
     persistSelectedOrigin,
   } = useTripSync({
@@ -927,49 +932,50 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
   const pendingTrips = guestTrips.filter(
     (draft) =>
       !tripCopies.some(
-        (item) =>
-          item.owner === user?.id &&
-          item.source === draft.id &&
-          accountTrips.some((trip) => trip.id === item.copy),
+        (item) => item.owner === user?.id && item.source === draft.id,
       ),
   );
-  const importGuestSaves = () => {
-    if (!user || profileSyncStatus !== "ready" || tripSyncStatus !== "ready")
+  const [importing, setImporting] = useState(false);
+  const importGuestSaves = async () => {
+    if (
+      !user ||
+      importing ||
+      profileSyncStatus !== "ready" ||
+      tripSyncStatus !== "ready" ||
+      !(pendingFavorites.length || pendingTrips.length)
+    )
       return;
-    if (pendingFavorites.length)
-      setAccountFavorites((previous) => [
-        ...new Set([...previous, ...pendingFavorites]),
-      ]);
-    if (!pendingTrips.length) return;
-    // A device draft can be copied to separate accounts. Never upsert its local ID.
-    const copies = pendingTrips.map((draft) => ({
-      owner: user.id,
-      source: draft.id,
-      copy: generateUUID(),
-    }));
-    setTripCopies((previous) => [
-      ...previous.filter(
-        (item) =>
-          !copies.some(
-            (copy) => copy.source === item.source && copy.owner === item.owner,
+    setImporting(true);
+    try {
+      const copies = await copyGuestSaves(
+        user.id,
+        pendingFavorites,
+        pendingTrips,
+      );
+      if (copies.length)
+        setTripCopies((previous) => [
+          ...previous.filter(
+            (item) =>
+              !copies.some(
+                (copy) =>
+                  copy.owner === item.owner && copy.source === item.source,
+              ),
           ),
-      ),
-      ...copies,
-    ]);
-    setAccountTrips((previous) => [
-      ...previous,
-      ...pendingTrips.map((draft, index) => ({
-        ...draft,
-        id: copies[index].copy,
-        userId: user.id,
-      })),
-    ]);
+          ...copies,
+        ]);
+      refreshAfterImport(user.id);
+    } catch {
+      toast.error(i18n.t("guestSave.importFailed"));
+    } finally {
+      setImporting(false);
+    }
   };
 
   const contextValue = useMemo(
     () => ({
       favorites,
       toggleFavorite,
+      importing,
       guestSaveCount: pendingFavorites.length + pendingTrips.length,
       importGuestSaves,
       isFavorite,
@@ -1034,6 +1040,7 @@ export function TripStoreProvider({ children }: { children: ReactNode }) {
       guestFavorites,
       guestTrips,
       tripCopies,
+      importing,
       user,
       visited,
       visitedDates,

@@ -91,6 +91,7 @@ export default function MyTrips() {
   const {
     favorites,
     guestSaveCount,
+    importing,
     importGuestSaves,
     profileSyncStatus,
     tripSyncStatus,
@@ -411,7 +412,9 @@ export default function MyTrips() {
               className="min-h-11 font-semibold underline disabled:opacity-60"
               disabled={
                 !!user &&
-                (profileSyncStatus !== "ready" || tripSyncStatus !== "ready")
+                (importing ||
+                  profileSyncStatus !== "ready" ||
+                  tripSyncStatus !== "ready")
               }
               onClick={() =>
                 user

@@ -32,6 +32,10 @@ const mockLocalStorage = (() => {
 vi.stubGlobal("window", { localStorage: mockLocalStorage });
 vi.stubGlobal("localStorage", mockLocalStorage);
 
+const copy = vi.hoisted(() => vi.fn());
+vi.mock("@/shared/services/trips/GuestImport", () => ({
+  copyGuestSaves: copy,
+}));
 const state = vi.hoisted(() => ({
   profileSyncStatus: "ready",
   user: null as { id: string } | null,
@@ -42,7 +46,24 @@ vi.mock("@/shared/hooks/useAuth", () => ({
 }));
 
 vi.mock("@/shared/hooks/useTripSync", () => ({
-  useTripSync: () => ({
+  useTripSync: ({
+    setTrips,
+    setFavorites,
+  }: {
+    setTrips: (trips: unknown[]) => void;
+    setFavorites: (places: string[]) => void;
+  }) => ({
+    refreshAfterImport: (owner: string) => {
+      const [, places, drafts] = copy.mock.lastCall!;
+      setFavorites(places);
+      setTrips(
+        drafts.map((trip: object) => ({
+          ...trip,
+          userId: owner,
+          id: "00000000-0000-4000-8000-000000000002",
+        })),
+      );
+    },
     profileSyncStatus: state.profileSyncStatus,
     tripSyncStatus: "ready",
     retryProfileHydration: vi.fn(),
@@ -434,7 +455,7 @@ describe("TripStore — guest origin ownership (provider level)", () => {
   });
 });
 
-it("copies device saves only on request and leaves account edits off the device", () => {
+it("copies device saves only on request and leaves account edits off the device", async () => {
   render();
   act(() => {
     store.toggleFavorite("ueno-park");
@@ -444,13 +465,26 @@ it("copies device saves only on request and leaves account edits off the device"
   state.user = { id: "00000000-0000-4000-8000-000000000001" };
   state.profileSyncStatus = "loading";
   render();
-  act(() => store.importGuestSaves());
+  await act(async () => {
+    await store.importGuestSaves();
+  });
   expect(store.favorites).toEqual([]);
   expect(store.trips).toEqual([]);
   state.profileSyncStatus = "ready";
   render();
   expect(store.guestSaveCount).toBe(2);
-  act(() => store.importGuestSaves());
+  expect(copy).not.toHaveBeenCalled();
+  copy.mockResolvedValue([
+    {
+      owner: state.user.id,
+      source: draft.id,
+      copy: "00000000-0000-4000-8000-000000000002",
+    },
+  ]);
+  await act(async () => {
+    await store.importGuestSaves();
+  });
+  expect(copy).toHaveBeenCalledWith(state.user.id, ["ueno-park"], [draft]);
   expect(store.favorites).toEqual(["ueno-park"]);
   expect(store.trips[0]).toMatchObject({
     title: "Tokyo",
