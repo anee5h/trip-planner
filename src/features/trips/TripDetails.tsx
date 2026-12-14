@@ -72,6 +72,15 @@ export default function TripDetails({
   const hasCanonicalTripDates = Boolean(trip.startDate);
 
   useEffect(() => {
+    setTitleInput(trip.title);
+    setIsEditingTitle(false);
+  }, [trip.id, trip.title]);
+
+  useEffect(() => {
+    setJournal(trip.journalNotes || "");
+  }, [trip.id, trip.journalNotes]);
+
+  useEffect(() => {
     if (!isMoreActionsOpen) return;
     const handlePointerDown = (event: PointerEvent) => {
       if (
@@ -169,7 +178,7 @@ export default function TripDetails({
                       className="flex min-h-11 w-full items-center gap-3 rounded-xl p-2.5 text-left text-sm font-semibold text-slate-800 transition-colors hover:bg-slate-50 dark:text-slate-200 dark:hover:bg-slate-900"
                     >
                       <Calendar className="size-4 text-blue-600" />
-                      <span>{t("ui.addToItinerary")}</span>
+                      <span>{t("trips.addToGoogleCalendar")}</span>
                     </button>
                     <button
                       type="button"
@@ -180,7 +189,7 @@ export default function TripDetails({
                       className="flex min-h-11 w-full items-center gap-3 rounded-xl p-2.5 text-left text-sm font-semibold text-slate-800 transition-colors hover:bg-slate-50 dark:text-slate-200 dark:hover:bg-slate-900"
                     >
                       <Calendar className="size-4 text-purple-600" />
-                      <span>{t("ui.dataExport")}</span>
+                      <span>{t("trips.downloadIcs")}</span>
                     </button>
                   </div>
                 </>
@@ -235,6 +244,21 @@ export default function TripDetails({
                 type="text"
                 value={titleInput}
                 onChange={(e) => setTitleInput(e.target.value)}
+                onKeyDown={(e) => {
+                  if (
+                    e.nativeEvent.isComposing ||
+                    e.nativeEvent.keyCode === 229
+                  )
+                    return;
+                  if (e.key === "Enter") {
+                    e.preventDefault();
+                    handleSaveTitle();
+                  } else if (e.key === "Escape") {
+                    e.preventDefault();
+                    setTitleInput(trip.title);
+                    setIsEditingTitle(false);
+                  }
+                }}
                 className="min-h-11 min-w-0 max-w-full flex-1 border-b border-slate-300 bg-transparent text-2xl font-extrabold text-slate-900 focus:outline-none focus:ring-2 focus:ring-emerald-600/30 dark:border-slate-700 dark:text-white sm:text-3xl"
               />
               <Button

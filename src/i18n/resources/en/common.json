@@ -1299,6 +1299,8 @@
   },
   "trips": {
     "exportCalendar": "Export to calendar",
+    "addToGoogleCalendar": "Add to Google Calendar",
+    "downloadIcs": "Download .ics file",
     "printTrip": "Print trip",
     "copyTripLink": "Copy trip link",
     "linkCopied": "Trip link copied to clipboard!",

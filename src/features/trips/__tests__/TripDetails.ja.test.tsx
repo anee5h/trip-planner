@@ -50,8 +50,11 @@ vi.mock("react-i18next", () => ({
           "予約確認、電車のリンク、チケット情報などを入力...",
         "trips.saveJournal": "メモを保存",
         "trips.exportCalendar": "カレンダーに出力",
+        "trips.addToGoogleCalendar": "Googleカレンダーに追加",
+        "trips.downloadIcs": ".icsファイルをダウンロード",
         "trips.printTrip": "旅程を印刷",
         "tripSharing.title": "旅程を共有",
+        "ui.rename": "名前を変更",
         "ui.noDatesSet": "日程未設定",
         "ui.back": "戻る",
         "ui.setDates": "日程を設定",
@@ -278,5 +281,161 @@ describe("TripDetails — Japanese Localization", () => {
     expect(menu).not.toBeNull();
     expect(menu?.textContent).toContain("旅程を印刷");
     expect(menu?.textContent).toContain("旅程を共有");
+  });
+
+  it("shows explicit calendar export labels and handles Enter/Escape title editing", () => {
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    const onUpdateTrip = vi.fn();
+    const datedTrip: Trip = {
+      ...mockTrip,
+      startDate: "2026-08-08",
+      endDate: "2026-08-09",
+    };
+
+    act(() => {
+      root!.render(
+        <MemoryRouter>
+          <TripDetails
+            trip={datedTrip}
+            onBack={vi.fn()}
+            onUpdateTrip={onUpdateTrip}
+            onAddStop={vi.fn()}
+            onRemoveStop={vi.fn()}
+            onReorderStops={vi.fn()}
+          />
+        </MemoryRouter>,
+      );
+    });
+
+    const calendarBtn = host!.querySelector<HTMLButtonElement>(
+      'button[aria-label="カレンダーに出力"]',
+    )!;
+    act(() => calendarBtn.click());
+    expect(host!.textContent).toContain("Googleカレンダーに追加");
+    expect(host!.textContent).toContain(".icsファイルをダウンロード");
+
+    const renameBtn = host!.querySelector<HTMLButtonElement>(
+      'button[aria-label="名前を変更"]',
+    )!;
+    act(() => renameBtn.click());
+    const input = host!.querySelector<HTMLInputElement>("#trip-details-title")!;
+    expect(input).not.toBeNull();
+
+    // Escape cancels inline edit
+    act(() => {
+      input.dispatchEvent(
+        new KeyboardEvent("keydown", { key: "Escape", bubbles: true }),
+      );
+    });
+    expect(host!.querySelector("#trip-details-title")).toBeNull();
+    expect(onUpdateTrip).not.toHaveBeenCalled();
+
+    // Reopen and save with Enter
+    act(() => {
+      host!
+        .querySelector<HTMLButtonElement>('button[aria-label="名前を変更"]')!
+        .click();
+    });
+    const nextInput = host!.querySelector<HTMLInputElement>(
+      "#trip-details-title",
+    )!;
+    act(() => {
+      nextInput.dispatchEvent(
+        new KeyboardEvent("keydown", { key: "Enter", bubbles: true }),
+      );
+    });
+    expect(onUpdateTrip).toHaveBeenCalledWith({ title: "Tokyo Weekend Trip" });
+  });
+
+  it("preserves unsaved journal drafts when renaming the same trip and ignores IME composition keys", () => {
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    let currentTrip: Trip = {
+      ...mockTrip,
+      title: "Weekend",
+      journalNotes: "",
+    };
+    const renderTrip = () => {
+      root!.render(
+        <MemoryRouter>
+          <TripDetails
+            trip={currentTrip}
+            onBack={vi.fn()}
+            onUpdateTrip={(updates) => {
+              currentTrip = { ...currentTrip, ...updates };
+              renderTrip();
+            }}
+            onAddStop={vi.fn()}
+            onRemoveStop={vi.fn()}
+            onReorderStops={vi.fn()}
+          />
+        </MemoryRouter>,
+      );
+    };
+
+    act(() => renderTrip());
+
+    const textarea = host!.querySelector<HTMLTextAreaElement>("textarea")!;
+    expect(textarea).not.toBeNull();
+    const setTextareaValue = Object.getOwnPropertyDescriptor(
+      HTMLTextAreaElement.prototype,
+      "value",
+    )!.set!;
+    act(() => {
+      setTextareaValue.call(textarea, "Shinkansen seat 4E");
+      textarea.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+    expect(textarea.value).toBe("Shinkansen seat 4E");
+
+    act(() => {
+      host!
+        .querySelector<HTMLButtonElement>('button[aria-label="名前を変更"]')!
+        .click();
+    });
+    const titleInput = host!.querySelector<HTMLInputElement>(
+      "#trip-details-title",
+    )!;
+    const setInputValue = Object.getOwnPropertyDescriptor(
+      HTMLInputElement.prototype,
+      "value",
+    )!.set!;
+    act(() => {
+      setInputValue.call(titleInput, "京都の週末");
+      titleInput.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+
+    // IME Enter/Escape must not commit or cancel the title edit.
+    act(() => {
+      titleInput.dispatchEvent(
+        new KeyboardEvent("keydown", {
+          key: "Enter",
+          isComposing: true,
+          bubbles: true,
+        }),
+      );
+      titleInput.dispatchEvent(
+        new KeyboardEvent("keydown", {
+          key: "Escape",
+          isComposing: true,
+          bubbles: true,
+        }),
+      );
+    });
+    expect(host!.querySelector("#trip-details-title")).not.toBeNull();
+    expect(currentTrip.title).toBe("Weekend");
+
+    // Non-composing Enter commits the rename without clearing the journal draft.
+    act(() => {
+      titleInput.dispatchEvent(
+        new KeyboardEvent("keydown", { key: "Enter", bubbles: true }),
+      );
+    });
+    expect(currentTrip.title).toBe("京都の週末");
+    expect(host!.querySelector<HTMLTextAreaElement>("textarea")!.value).toBe(
+      "Shinkansen seat 4E",
+    );
   });
 });
