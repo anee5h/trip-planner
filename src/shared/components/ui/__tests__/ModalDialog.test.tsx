@@ -101,6 +101,28 @@ describe("ModalDialog", () => {
     opener.remove();
   });
 
+  it("recovers body focus only when the picker is the sole modal", () => {
+    const { opener, onClose } = renderDialog();
+    const input = host!.querySelector("input")!;
+    input.blur();
+    const overlay = document.createElement("div");
+    overlay.setAttribute("aria-modal", "true");
+    document.body.appendChild(overlay);
+    const press = (key: string) =>
+      document.body.dispatchEvent(
+        new KeyboardEvent("keydown", { key, bubbles: true, cancelable: true }),
+      );
+    press("Escape");
+    expect(onClose).not.toHaveBeenCalled();
+    overlay.remove();
+    press("Tab");
+    expect(document.activeElement).toBe(input);
+    input.blur();
+    press("Escape");
+    expect(onClose).toHaveBeenCalledTimes(1);
+    opener.remove();
+  });
+
   it("closes on Escape and returns focus to the opener", () => {
     const { opener, onClose } = renderDialog();
 

@@ -205,6 +205,10 @@ async function runConnectedGuestPath(
   ).toBeFocused();
   await page.keyboard.press("Enter");
   await expect(close).toBeFocused();
+  await page
+    .locator("[data-trip-dialog-overlay]")
+    .click({ position: { x: 5, y: 5 } });
+  await expect(close).toBeFocused({ timeout: 1500 });
   await page.keyboard.press("Escape");
   await expect(page.getByRole("button", { name: copy.save })).toBeFocused();
 
