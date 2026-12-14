@@ -16,15 +16,32 @@ test("a cold phone Explore list paint does not load the map", async ({
   expect(mapRequests).toEqual([]);
 });
 
-test("desktop opens one layout: the list beside the map, linked by hover and click", async ({
+test("desktop switches between full list and the linked split map", async ({
   page,
 }, testInfo) => {
   test.skip(testInfo.project.name.includes("mobile"), "split is lg and up");
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto("/destinations");
-  // No Grid / Split / Map toggle: there is one layout.
+  // The desktop Map option preserves linked list and pin interactions.
   await expect(page.getByTestId("explore-view-toggle")).toHaveCount(0);
-  await expect(page.getByTestId("explore-view-map")).toBeHidden();
+  await expect(page.getByTestId("explore-view-map")).toHaveAttribute(
+    "aria-pressed",
+    "true",
+  );
+  await page.getByTestId("explore-view-grid").click();
+  await expect(page).toHaveURL(/\/destinations\?.*layout=list/);
+  await expect(page.getByTestId("explore-split-map")).toHaveCount(0);
+  await expect(page.getByTestId("destination-card").first()).toBeVisible();
+  await page.locator('a[href^="/destinations/"]').first().click();
+  await expect(page).toHaveURL(/\/destinations\/[^/?]+/);
+  await page.getByRole("link", { name: "Back", exact: true }).click();
+  await expect(page).toHaveURL(/\/destinations\?.*layout=list/);
+  await expect(page.getByTestId("explore-split-map")).toHaveCount(0);
+  await expect(page.getByTestId("explore-view-grid")).toHaveAttribute(
+    "aria-pressed",
+    "true",
+  );
+  await page.getByTestId("explore-view-map").click();
   await expect(page.getByTestId("explore-split-map")).toBeVisible();
   await expect(page.locator(".leaflet-marker-icon").first()).toBeVisible();
   // Old view=grid links land on the same layout.

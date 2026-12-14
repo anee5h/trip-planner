@@ -675,7 +675,8 @@
     "cancel": "キャンセル"
   },
   "home": {
-    "headline": "次はどこへ行きますか？",
+    "headline": "次はどこへ",
+    "headlineAccent": "行きますか？",
     "valueProposition": "日帰りから2泊3日まで、電車・バス・車で。移動時間と費用の目安を見てから行き先を選べます。",
     "valuePropositionMobile": "2泊3日まで。電車・バス・車で、移動時間と費用の目安を見て選べます。",
     "whereFrom": "出発地",

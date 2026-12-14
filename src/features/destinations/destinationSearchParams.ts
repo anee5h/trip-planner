@@ -46,6 +46,7 @@ export const DEFAULT_DESTINATION_EXPLORER_STATE = {
   // Explore has one layout (list beside the map); "map" is the phone-only
   // full-screen map. Old view=grid and view=split links land on the default.
   viewMode: "split" as "split" | "map",
+  desktopListOnly: false,
   currentPage: 1,
 };
 
@@ -302,6 +303,7 @@ export function parseDestinationSearchParams(
     suitabilities: params.getAll("suitability"),
     interests: params.getAll("interest"),
     viewMode: view === "map" ? "map" : "split",
+    desktopListOnly: params.get("layout") === "list",
     currentPage: Math.max(
       1,
       Math.floor(parseNumber(params.get("page"), defaults.currentPage)),
@@ -356,6 +358,7 @@ export function serializeDestinationSearchParams(
   appendAll("suitability", state.suitabilities);
   appendAll("interest", state.interests);
   params.set("view", state.viewMode);
+  if (state.desktopListOnly) params.set("layout", "list");
   params.set("page", String(state.currentPage));
   return params;
 }

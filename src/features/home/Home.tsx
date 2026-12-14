@@ -10,6 +10,7 @@ import {
   CalendarDays,
   Car,
   JapaneseYen,
+  Search,
   SlidersHorizontal,
   Timer,
   Train,
@@ -399,17 +400,21 @@ function HomeSurface() {
     >
       <section className="home-compact-surface relative bg-white py-3 sm:py-6 lg:py-8 dark:bg-slate-950">
         <div className="container mx-auto max-w-6xl px-4">
-          <div className="home-compact-heading mb-3 flex items-center justify-between gap-6 sm:mb-6">
+          <div className="home-compact-heading mb-4 flex items-center justify-between gap-6 sm:mb-6 lg:gap-14">
             <div>
               <h1
                 data-testid="home-headline"
-                className="text-[28px] font-bold leading-tight tracking-tight text-slate-900 dark:text-white sm:text-4xl lg:text-[44px]"
+                className="text-[28px] font-bold leading-tight tracking-tight text-slate-900 dark:text-white sm:text-4xl lg:text-5xl xl:text-[54px]"
               >
                 {t("home.headline")}
+                {locale === "en" ? " " : null}
+                <span className="text-emerald-700 dark:text-emerald-300 lg:block">
+                  {t("home.headlineAccent")}
+                </span>
               </h1>
               <p
                 data-testid="home-value-proposition"
-                className="home-value-proposition mt-1.5 text-sm leading-snug text-slate-600 dark:text-slate-300 sm:mt-3 sm:text-base"
+                className="home-value-proposition max-w-md mt-1.5 text-sm leading-snug text-slate-600 dark:text-slate-300 sm:mt-3 sm:text-base"
               >
                 <span className="hidden sm:inline">
                   {t("home.valueProposition")}
@@ -422,7 +427,7 @@ function HomeSurface() {
             <div
               aria-hidden="true"
               data-season={getFixedSeason()}
-              className="home-season-photo hidden h-28 w-1/3 shrink-0 rounded-image bg-cover bg-center lg:block"
+              className="home-season-photo hidden h-44 w-1/2 shrink-0 rounded-3xl xl:h-52 bg-cover bg-center lg:block"
             />
           </div>
 
@@ -453,7 +458,7 @@ function HomeSurface() {
                 >
                   <SelectTrigger
                     aria-label={t("home.duration")}
-                    className="w-full border border-slate-200 bg-white px-3 font-bold text-slate-900 shadow-none dark:border-slate-800 dark:bg-slate-900 dark:text-white"
+                    className="min-h-11 w-full border-transparent bg-slate-100 px-3 font-semibold text-slate-900 shadow-none dark:border-transparent dark:bg-slate-900 dark:text-white"
                   >
                     <Timer
                       aria-hidden="true"
@@ -513,8 +518,9 @@ function HomeSurface() {
                   applyPlannerState();
                   requestAction("find");
                 }}
-                className="min-h-11 rounded-control bg-emerald-700 px-6 text-sm font-bold text-white hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-emerald-700"
+                className="inline-flex min-h-11 items-center justify-center gap-2 rounded-control bg-emerald-700 px-3 sm:px-6 text-sm font-bold text-white hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-emerald-700"
               >
+                <Search className="size-4" aria-hidden="true" />
                 {t("home.findTrips")}
               </button>
             </div>

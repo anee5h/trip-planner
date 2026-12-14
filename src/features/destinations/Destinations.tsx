@@ -279,10 +279,13 @@ export default function Destinations() {
   // KAI-442: split view needs room; below lg it falls back to the list, so
   // small screens never load the map unless the traveller asks for it.
   const isLargeScreen = useIsLargeScreen();
-  // One layout on desktop: the list beside the map. On a phone the list is the
-  // default and the results header switches views.
+  const [desktopListOnly, setDesktopListOnly] = useState(
+    initialExplorerState.desktopListOnly,
+  );
   const effectiveView = isLargeScreen
-    ? "split"
+    ? desktopListOnly
+      ? "grid"
+      : "split"
     : viewMode === "map"
       ? "map"
       : "grid";
@@ -405,6 +408,7 @@ export default function Destinations() {
     setSuitabilities(restored.suitabilities);
     setInterests(restored.interests);
     setViewMode(restored.viewMode);
+    setDesktopListOnly(restored.desktopListOnly);
     setCurrentPage(restored.currentPage);
     lastWrittenSearchRef.current = currentSearch;
   }, [searchParams]);
@@ -438,6 +442,7 @@ export default function Destinations() {
       suitabilities,
       interests,
       viewMode,
+      desktopListOnly,
       currentPage,
     }).toString();
 
@@ -468,6 +473,7 @@ export default function Destinations() {
     suitabilities,
     interests,
     viewMode,
+    desktopListOnly,
     currentPage,
     setSearchParams,
   ]);
@@ -1526,9 +1532,7 @@ export default function Destinations() {
     );
   };
 
-  const showViewSwitch =
-    filteredAndSortedDestinations.length > 0 &&
-    (effectiveView === "grid" || effectiveView === "map");
+  const showViewSwitch = filteredAndSortedDestinations.length > 0;
   const comparing = (compareList?.length ?? 0) > 0;
 
   return (
@@ -1545,11 +1549,11 @@ export default function Destinations() {
       />
       <Link
         to="/collections"
-        className="inline-flex min-h-11 items-center text-sm font-semibold text-emerald-800 underline dark:text-emerald-300"
+        className="inline-flex min-h-11 items-center text-sm font-semibold text-emerald-800 hover:underline dark:text-emerald-300"
       >
         {t("ui.curatedCollections")}
       </Link>
-      <div className="mt-2 mb-6">
+      <div className="mb-3 max-w-lg">
         <StationInput />
       </div>
 
@@ -1631,7 +1635,7 @@ export default function Destinations() {
         className="mb-6 flex min-w-0 flex-wrap items-center justify-between gap-3 text-slate-600 dark:text-slate-300 font-medium scroll-mt-24"
       >
         <div className="flex min-w-0 flex-wrap items-center gap-2">
-          <span className="whitespace-nowrap text-xs font-semibold text-slate-500 dark:text-slate-400">
+          <span className="whitespace-nowrap text-base font-bold tracking-tight text-slate-900 sm:text-xl dark:text-white">
             {catalogueStillLoading && allDestinations.length === 0
               ? locale === "ja"
                 ? "目的地を準備中…"
@@ -1665,21 +1669,28 @@ export default function Destinations() {
         </div>
         {showViewSwitch && (
           <div
-            data-testid="explore-mobile-views"
-            className="inline-flex rounded-control bg-slate-100 p-1 dark:bg-slate-800 lg:hidden"
+            data-testid={
+              isLargeScreen ? "explore-desktop-views" : "explore-mobile-views"
+            }
+            className="inline-flex rounded-control bg-slate-100 p-1 dark:bg-slate-800"
           >
             {(["grid", "map"] as const).map((view) => {
               const Icon = view === "map" ? MapIcon : List;
+              const active =
+                view === "grid"
+                  ? effectiveView === "grid"
+                  : effectiveView !== "grid";
               return (
                 <button
                   key={view}
                   type="button"
                   data-testid={`explore-view-${view}`}
-                  aria-pressed={effectiveView === view}
+                  aria-pressed={active}
                   onClick={() => {
-                    if (effectiveView === view) return;
+                    if (active) return;
                     setHighlightedId(null);
-                    setViewMode(view === "map" ? "map" : "split");
+                    if (isLargeScreen) setDesktopListOnly(view === "grid");
+                    else setViewMode(view === "map" ? "map" : "split");
                   }}
                   className="inline-flex min-h-11 items-center gap-1.5 rounded-lg px-3 text-sm font-semibold focus-visible:outline-2 focus-visible:outline-emerald-600 aria-pressed:bg-white aria-pressed:text-emerald-800 aria-pressed:shadow-sm dark:aria-pressed:bg-slate-950 dark:aria-pressed:text-emerald-300"
                 >
@@ -1782,9 +1793,7 @@ export default function Destinations() {
             <>
               <div
                 className={`grid grid-cols-1 gap-6 md:grid-cols-2 ${
-                  effectiveView === "split"
-                    ? ""
-                    : "lg:grid-cols-3 xl:grid-cols-4"
+                  effectiveView === "split" ? "" : "lg:grid-cols-3"
                 }`}
               >
                 {filteredAndSortedDestinations

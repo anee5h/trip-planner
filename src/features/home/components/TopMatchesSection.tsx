@@ -101,7 +101,7 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
     <section
       id="recommendations"
       tabIndex={-1}
-      className={`scroll-mt-14 bg-slate-50 md:scroll-mt-18 ${HOME_RAIL_SECTION_SPACING} dark:bg-slate-950`}
+      className={`scroll-mt-14 bg-white md:scroll-mt-18 ${HOME_RAIL_SECTION_SPACING} dark:bg-slate-950`}
     >
       <div className="container mx-auto px-4 max-w-6xl">
         {/* Section Header */}
@@ -132,19 +132,23 @@ export const TopMatchesSection: React.FC<TopMatchesSectionProps> = ({
           <div
             role="region"
             aria-label={t("home.topMatchesForYou")}
-            className="grid gap-4 md:grid-cols-3 md:gap-5"
+            className="grid gap-4 md:grid-cols-3 md:gap-7"
           >
             {topMatches.map((dest, index) => (
               <div
                 key={dest.id}
-                className={index === 0 ? "md:col-span-3" : "h-full"}
+                className={
+                  index === 0 && topMatches.length % 3 === 1
+                    ? "md:col-span-3"
+                    : "h-full"
+                }
               >
                 <HomeMatchCard
                   destination={dest}
                   rank={index + 1}
                   isTopMatch
                   showRank={false}
-                  featured={index === 0}
+                  featured={index === 0 && topMatches.length % 3 === 1}
                   partySize={appliedState.partySize}
                   carMode={appliedState.carMode}
                   publicModes={appliedState.publicModes}

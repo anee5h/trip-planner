@@ -614,11 +614,11 @@ function DestinationCard({
     <Card
       data-testid="destination-card"
       data-card-variant={variant}
-      className={`relative overflow-hidden h-full group rounded-card shadow-card hover:shadow-hover motion-safe:hover:-translate-y-0.5 motion-safe:transition-all duration-300 border-slate-200 dark:border-slate-800 ${isSavedVariant ? "grid grid-cols-[128px_minmax(0,1fr)] grid-rows-[auto_auto_auto] md:flex md:flex-col" : "flex flex-col"} ${compact ? "rounded-xl" : ""}`}
+      className={`relative overflow-hidden h-full group rounded-card shadow-none motion-safe:hover:-translate-y-0.5 motion-safe:transition-transform duration-300 border-slate-100 dark:border-slate-800 ${isSavedVariant ? "grid grid-cols-[128px_minmax(0,1fr)] grid-rows-[auto_auto_auto] md:flex md:flex-col" : "flex flex-col"} ${compact ? "rounded-xl" : ""}`}
     >
       <div
         data-testid="destination-card-image"
-        className={`relative overflow-hidden ${isSavedVariant ? "col-start-1 row-start-1 h-[100px] p-2 md:col-auto md:row-auto md:h-[160px] md:min-h-0 md:p-0" : compact ? "h-[112px] sm:h-[128px] md:h-[132px]" : "h-[145px] sm:h-[155px] md:h-[160px]"}`}
+        className={`relative overflow-hidden ${isSavedVariant ? "col-start-1 row-start-1 h-[100px] p-2 md:col-auto md:row-auto md:h-[160px] md:min-h-0 md:p-0" : compact ? "h-[112px] sm:h-[128px] md:h-[132px]" : "aspect-[16/9] w-full"}`}
       >
         <LazyImage
           src={localizedDestination.heroImage}
