@@ -178,9 +178,13 @@ export function estimateCarFallback(
   const overhead: [number, number] = difficultTopology
     ? [baseOverhead[0] + 8, baseOverhead[1] + 14]
     : baseOverhead;
+  const inVehicleMinutes = range(
+    (roadDistanceKm / effectiveSpeedKmH[1]) * 60,
+    (roadDistanceKm / effectiveSpeedKmH[0]) * 60,
+  );
   const timeRange = range(
-    overhead[0] + (roadDistanceKm / effectiveSpeedKmH[1]) * 60,
-    overhead[1] + (roadDistanceKm / effectiveSpeedKmH[0]) * 60,
+    overhead[0] + inVehicleMinutes[0],
+    overhead[1] + inVehicleMinutes[1],
   );
 
   return {
@@ -190,7 +194,13 @@ export function estimateCarFallback(
     diagnostics: {
       straightLineDistanceKm,
       modelClass,
-      components: emptyComponents([0, 0], [0, 0], timeRange, [0, 0], overhead),
+      components: emptyComponents(
+        [0, 0],
+        [0, 0],
+        inVehicleMinutes,
+        [0, 0],
+        overhead,
+      ),
       fallbackReason: "car_provider_unavailable_or_unusable",
       detourFactor,
       roadDistanceKm,
