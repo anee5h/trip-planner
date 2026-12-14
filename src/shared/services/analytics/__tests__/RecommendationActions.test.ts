@@ -1,5 +1,8 @@
 import { afterEach, expect, it, vi } from "vitest";
-import { recordRecommendationAction } from "../RecommendationActions";
+import {
+  recordRecommendationAction,
+  recordRankedTripCreation,
+} from "../RecommendationActions";
 import { ANALYTICS_CONSENT_STORAGE_KEY } from "../AnalyticsConsent";
 
 afterEach(() => vi.unstubAllGlobals());
@@ -61,4 +64,21 @@ it("ignores unknown attribution and isolates provider errors", () => {
     throw new Error("blocked");
   });
   expect(() => recordRecommendationAction("save", place)).not.toThrow();
+});
+
+it("ignores unrelated destination pairs and restored drafts and counts a matching plan once", () => {
+  const gtag = setup();
+  localStorage.setItem(ANALYTICS_CONSENT_STORAGE_KEY, "granted");
+  recordRankedTripCreation(place, ["ginza", "shinjuku"]);
+  recordRankedTripCreation(place, ["ginza"]);
+  recordRankedTripCreation(undefined, [place.placeId]);
+  expect(gtag).not.toHaveBeenCalled();
+  recordRankedTripCreation(place, ["ginza", place.placeId, place.placeId]);
+  expect(gtag.mock.calls).toEqual([
+    [
+      "event",
+      "recommendation_trip_created",
+      { place_id: place.placeId, rank: 2, audience_category: "pair" },
+    ],
+  ]);
 });

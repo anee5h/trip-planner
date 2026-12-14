@@ -35,3 +35,12 @@ export function recordRecommendationAction(
     // A blocked analytics script must not interrupt navigation or saving.
   }
 }
+
+export function recordRankedTripCreation(
+  place: RankedPlace | undefined,
+  destinationIds: readonly string[],
+) {
+  if (place && destinationIds.includes(place.placeId)) {
+    recordRecommendationAction("trip_created", place);
+  }
+}

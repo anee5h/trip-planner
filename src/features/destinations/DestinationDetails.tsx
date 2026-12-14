@@ -1,5 +1,6 @@
 import {
   recordRecommendationAction,
+  recordRankedTripCreation,
   type RankedPlace,
 } from "@/shared/services/analytics/RecommendationActions";
 import {
@@ -2377,8 +2378,8 @@ export default function DestinationDetails() {
       {destination && (
         <>
           <ItineraryPickerModal
-            onTripCreated={() =>
-              recordRecommendationAction("trip_created", rankedPlace)
+            onTripCreated={(destinationIds) =>
+              recordRankedTripCreation(rankedPlace, destinationIds)
             }
             isOpen={pendingSave !== null}
             onClose={() => setPendingSave(null)}
