@@ -1394,6 +1394,8 @@
   },
   "passport": {
     "overview": {
+      "explored": "日本の旅の記録",
+      "regions": "地方",
       "places": "訪れた場所",
       "prefectures": "都道府県",
       "badges": "バッジ",

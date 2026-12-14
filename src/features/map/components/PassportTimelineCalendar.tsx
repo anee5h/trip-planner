@@ -10,10 +10,8 @@ import { formatVisitedDate } from "@/shared/utils/date";
 import { photoSubject } from "@/shared/utils/photoCredit";
 
 import {
-  Calendar as CalendarIcon,
   ChevronDown,
   ChevronRight,
-  Clock,
   Compass,
   ArrowRight,
   Luggage,
@@ -35,6 +33,54 @@ interface ActivityEvent {
   subtitle?: string;
 }
 
+function ActivityMonth({
+  month,
+  events,
+  locale,
+}: {
+  month: string;
+  events: ActivityEvent[];
+  locale: string;
+}) {
+  const [year, index] = month.split("-").map(Number);
+  const first = new Date(year, index - 1, 1);
+  const days = new Date(year, index, 0).getDate();
+  const marked = new Set(
+    events.map((e) =>
+      Number(e.dateStr.trim().replaceAll("/", "-").slice(8, 10)),
+    ),
+  );
+  const weekday = new Intl.DateTimeFormat(locale, { weekday: "short" });
+  return (
+    <div aria-hidden="true" className="mx-auto w-full max-w-md">
+      <h3 className="mb-5 text-xl font-bold">
+        {first.toLocaleDateString(locale, { month: "long", year: "numeric" })}
+      </h3>
+      <div className="grid grid-cols-7 justify-items-center gap-y-2 text-sm tabular-nums">
+        {Array.from({ length: 7 }, (_, i) => (
+          <span
+            key={i}
+            className="mb-1 text-xs font-semibold text-slate-500 dark:text-slate-300"
+          >
+            {weekday.format(new Date(2024, 0, 7 + i))}
+          </span>
+        ))}
+        {Array.from({ length: days }, (_, i) => (
+          <span
+            key={i}
+            style={
+              i === 0 ? { gridColumnStart: first.getDay() + 1 } : undefined
+            }
+            className={`grid size-9 place-items-center rounded-full ${marked.has(i + 1) ? "bg-emerald-700 font-bold text-white" : ""}`}
+          >
+            {i + 1}
+          </span>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export function PassportTimelineCalendar() {
   const { locale } = useLocale();
   const { t } = useTranslation();
@@ -45,9 +91,9 @@ export function PassportTimelineCalendar() {
   const [filterType, setFilterType] = useState<"all" | "visited" | "trips">(
     "all",
   );
-  const [expandedYears, setExpandedYears] = useState<Record<string, boolean>>({
-    [String(new Date().getFullYear())]: true,
-  });
+  const [expandedYears, setExpandedYears] = useState<Record<string, boolean>>(
+    {},
+  );
   const [selectedMonthKey, setSelectedMonthKey] = useState<
     Record<string, string | null>
   >({});
@@ -84,7 +130,7 @@ export function PassportTimelineCalendar() {
             id: `visited-${vId}-${idx}`,
             type: "visited",
             title: getLocalizedPlace(dest, locale).name,
-            dateStr: dateStr,
+            dateStr: dates.length ? dateStr : "",
             year,
             monthKey,
             prefecture: dest.prefecture,
@@ -173,7 +219,10 @@ export function PassportTimelineCalendar() {
   }, [filteredEvents]);
 
   const toggleYear = (y: string) => {
-    setExpandedYears((prev) => ({ ...prev, [y]: !prev[y] }));
+    setExpandedYears((prev) => ({
+      ...prev,
+      [y]: !(prev[y] ?? y === yearGroups.sortedYears[0]),
+    }));
   };
 
   const getMonthName = (mKey: string) => {
@@ -184,12 +233,11 @@ export function PassportTimelineCalendar() {
   };
 
   return (
-    <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 md:p-8 shadow-sm space-y-6">
+    <div className="space-y-5">
       {/* Section Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-100 dark:border-slate-800">
         <div>
           <h2 className="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-2.5">
-            <Clock className="w-6 h-6 text-emerald-700 dark:text-emerald-300" />
             {t("travelLog.travelActivityLog")}
           </h2>
           <p className="text-slate-600 dark:text-slate-300 text-sm mt-1">
@@ -201,7 +249,7 @@ export function PassportTimelineCalendar() {
         <div className="flex items-center p-1 bg-slate-100 dark:bg-slate-800 rounded-2xl border border-slate-200/60 dark:border-slate-700/60 self-start sm:self-auto">
           <button
             onClick={() => setFilterType("all")}
-            className={`px-3 py-1.5 text-xs font-bold rounded-xl transition-all ${
+            className={`min-h-11 px-3 py-1.5 text-xs font-bold rounded-xl transition-colors ${
               filterType === "all"
                 ? "bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm"
                 : "text-slate-500 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white"
@@ -211,7 +259,7 @@ export function PassportTimelineCalendar() {
           </button>
           <button
             onClick={() => setFilterType("visited")}
-            className={`px-3 py-1.5 text-xs font-bold rounded-xl transition-all ${
+            className={`min-h-11 px-3 py-1.5 text-xs font-bold rounded-xl transition-colors ${
               filterType === "visited"
                 ? "bg-emerald-700 text-white shadow-sm"
                 : "text-slate-500 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white"
@@ -221,7 +269,7 @@ export function PassportTimelineCalendar() {
           </button>
           <button
             onClick={() => setFilterType("trips")}
-            className={`px-3 py-1.5 text-xs font-bold rounded-xl transition-all ${
+            className={`min-h-11 px-3 py-1.5 text-xs font-bold rounded-xl transition-colors ${
               filterType === "trips"
                 ? "bg-blue-500 text-white shadow-sm"
                 : "text-slate-500 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white"
@@ -248,7 +296,8 @@ export function PassportTimelineCalendar() {
         <div className="space-y-4">
           {yearGroups.sortedYears.map((yearStr) => {
             const monthsMap = yearGroups.map[yearStr];
-            const isYearExpanded = expandedYears[yearStr] ?? false;
+            const isYearExpanded =
+              expandedYears[yearStr] ?? yearStr === yearGroups.sortedYears[0];
 
             // Total events in this year
             const yearEventsCount = Object.values(monthsMap).reduce(
@@ -261,45 +310,41 @@ export function PassportTimelineCalendar() {
             );
 
             // Active month inside year (null/undefined means "All")
-            const activeMonthKey = selectedMonthKey[yearStr] ?? null;
+            const selected = selectedMonthKey[yearStr];
+            const activeMonthKey =
+              selected && monthsMap[selected] ? selected : null;
+            const displayMonth =
+              activeMonthKey ?? monthKeys.find((key) => key !== "Undated");
+            const showCalendar =
+              displayMonth && /^\d{4}-(0[1-9]|1[0-2])$/.test(displayMonth);
 
             const activeEvents = activeMonthKey
               ? monthsMap[activeMonthKey] || []
-              : Object.values(monthsMap).flat();
+              : monthKeys.flatMap((key) => monthsMap[key]);
 
             return (
               <div
                 key={yearStr}
-                className="border border-slate-200 dark:border-slate-800 rounded-2xl overflow-hidden bg-slate-50/50 dark:bg-slate-800/30 transition-all shadow-sm"
+                className="border-b border-slate-200 pb-4 dark:border-slate-800"
               >
-                {/* Year Header Button */}
                 <button
+                  type="button"
+                  aria-expanded={isYearExpanded}
                   onClick={() => toggleYear(yearStr)}
-                  className="w-full flex items-center justify-between p-4 bg-white dark:bg-slate-800/90 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors text-left"
+                  className="flex min-h-12 w-full items-center justify-between text-left"
                 >
-                  <div className="flex items-center gap-3">
-                    <div className="p-2 rounded-xl bg-emerald-100 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300 font-extrabold text-base shadow-sm">
-                      <CalendarIcon className="w-5 h-5 inline mr-1" />
+                  <div>
+                    <h3 className="text-base font-extrabold text-slate-900 dark:text-white">
                       {yearStr === "Undated"
-                        ? t("travelLog.generalUndated")
-                        : yearStr}
-                    </div>
-                    <div>
-                      <h3 className="text-base font-extrabold text-slate-900 dark:text-white">
-                        {yearStr === "Undated"
-                          ? t("travelLog.undatedMemories")
-                          : t("travelLog.year", { year: yearStr })}
-                      </h3>
-                      <p className="text-xs text-slate-500 dark:text-slate-300">
-                        {t("travelLog.records", { count: yearEventsCount })}
-                      </p>
-                    </div>
+                        ? t("travelLog.undatedMemories")
+                        : t("travelLog.year", { year: yearStr })}
+                    </h3>
+                    <p className="text-xs text-slate-500 dark:text-slate-300">
+                      {t("travelLog.records", { count: yearEventsCount })}
+                    </p>
                   </div>
 
                   <div className="flex items-center gap-2">
-                    <span className="text-xs font-bold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300">
-                      {yearEventsCount}
-                    </span>
                     {isYearExpanded ? (
                       <ChevronDown className="w-5 h-5 text-slate-500" />
                     ) : (
@@ -310,7 +355,7 @@ export function PassportTimelineCalendar() {
 
                 {/* Expanded Months & Activity Panel */}
                 {isYearExpanded && (
-                  <div className="p-5 border-t border-slate-200/80 dark:border-slate-700/60 bg-white dark:bg-slate-900 space-y-4 animate-in fade-in duration-200">
+                  <div className="mt-5 space-y-6">
                     {/* Month Selector Pills */}
                     {monthKeys.length > 1 && (
                       <div className="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-none">
@@ -321,8 +366,8 @@ export function PassportTimelineCalendar() {
                               [yearStr]: null,
                             }))
                           }
-                          className={`px-3 py-1.5 rounded-xl text-xs font-bold shrink-0 transition-all ${
-                            selectedMonthKey[yearStr] == null
+                          className={`min-h-11 px-3 py-1.5 rounded-xl text-xs font-bold shrink-0 transition-colors ${
+                            activeMonthKey == null
                               ? "bg-emerald-700 text-white shadow-sm"
                               : "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700"
                           }`}
@@ -342,7 +387,7 @@ export function PassportTimelineCalendar() {
                                   [yearStr]: mKey,
                                 }))
                               }
-                              className={`px-3 py-1.5 rounded-xl text-xs font-bold shrink-0 transition-all flex items-center gap-1.5 ${
+                              className={`min-h-11 px-3 py-1.5 rounded-xl text-xs font-bold shrink-0 transition-colors flex items-center gap-1.5 ${
                                 isSelected
                                   ? "bg-emerald-700 text-white shadow-sm"
                                   : "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700"
@@ -365,66 +410,81 @@ export function PassportTimelineCalendar() {
                     )}
 
                     {/* Activity Cards List */}
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-                      {activeEvents.map((ev) => (
-                        <div
-                          key={ev.id}
-                          className="flex items-center gap-3 p-3 rounded-2xl border bg-slate-50/60 dark:bg-slate-800/60 border-slate-200/80 dark:border-slate-700/60 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all shadow-sm group"
-                        >
-                          {ev.heroImage ? (
-                            <img
-                              src={ev.heroImage}
-                              alt={ev.heroImageAlt ?? ev.title}
-                              className="w-12 h-12 rounded-xl object-cover shrink-0 shadow-sm group-hover:scale-105 transition-transform"
-                            />
-                          ) : (
-                            <div className="w-12 h-12 rounded-xl bg-blue-100 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0 shadow-sm">
-                              <Luggage className="w-5 h-5" />
-                            </div>
-                          )}
+                    <div
+                      className={
+                        showCalendar
+                          ? "grid gap-8 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:gap-16"
+                          : ""
+                      }
+                    >
+                      {showCalendar && (
+                        <ActivityMonth
+                          month={displayMonth}
+                          events={monthsMap[displayMonth]}
+                          locale={locale}
+                        />
+                      )}
+                      <div className="divide-y divide-slate-200 dark:divide-slate-800">
+                        {activeEvents.map((ev) => (
+                          <div
+                            key={ev.id}
+                            className="flex items-center gap-3 py-4"
+                          >
+                            {ev.heroImage ? (
+                              <img
+                                src={ev.heroImage}
+                                alt={ev.heroImageAlt ?? ev.title}
+                                className="size-16 rounded-image object-cover shrink-0 sm:size-20"
+                              />
+                            ) : (
+                              <div className="w-12 h-12 rounded-xl bg-blue-100 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0 shadow-sm">
+                                <Luggage className="w-5 h-5" />
+                              </div>
+                            )}
 
-                          <div className="min-w-0 flex-1">
-                            <div className="flex items-center gap-1.5 mb-0.5">
-                              <Badge
-                                className={`text-[9px] px-1.5 py-0 border-none ${
-                                  ev.type === "visited"
-                                    ? "bg-emerald-700 text-white"
-                                    : "bg-blue-500 text-white"
-                                }`}
-                              >
-                                {ev.type === "visited"
-                                  ? t("travelLog.visited")
-                                  : t("travelLog.trip")}
-                              </Badge>
-                              {ev.dateStr && (
-                                <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-300 truncate">
-                                  {formatVisitedDate(ev.dateStr, locale)}
-                                </span>
+                            <div className="min-w-0 flex-1">
+                              <div className="flex items-center gap-1.5 mb-0.5">
+                                <Badge
+                                  className={`text-[9px] px-1.5 py-0 border-none ${
+                                    ev.type === "visited"
+                                      ? "bg-emerald-700 text-white"
+                                      : "bg-blue-500 text-white"
+                                  }`}
+                                >
+                                  {ev.type === "visited"
+                                    ? t("travelLog.visited")
+                                    : t("travelLog.trip")}
+                                </Badge>
+                                {ev.dateStr && (
+                                  <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-300 truncate">
+                                    {formatVisitedDate(ev.dateStr, locale)}
+                                  </span>
+                                )}
+                              </div>
+
+                              <div className="text-sm font-bold text-slate-900 dark:text-white break-words">
+                                {ev.title}
+                              </div>
+
+                              {ev.subtitle && (
+                                <div className="text-xs text-slate-500 dark:text-slate-300 truncate mt-0.5">
+                                  {ev.subtitle}
+                                </div>
                               )}
                             </div>
 
-                            <div className="text-sm font-bold text-slate-900 dark:text-white truncate">
-                              {ev.title}
-                            </div>
-
-                            {ev.subtitle && (
-                              <div className="text-xs text-slate-500 dark:text-slate-300 truncate mt-0.5">
-                                {ev.subtitle}
-                              </div>
+                            {ev.destinationId && (
+                              <Link
+                                to={`/destinations/${ev.destinationId}`}
+                                className="grid size-11 place-items-center text-slate-500 hover:text-emerald-700 dark:hover:text-emerald-400 transition-colors shrink-0"
+                                aria-label={ev.title}
+                              >
+                                <ArrowRight className="w-4 h-4" />
+                              </Link>
                             )}
                           </div>
-
-                          {ev.destinationId && (
-                            <Link
-                              to={`/destinations/${ev.destinationId}`}
-                              className="p-1.5 text-slate-500 hover:text-emerald-700 dark:hover:text-emerald-400 transition-colors shrink-0"
-                              title="View Details"
-                            >
-                              <ArrowRight className="w-4 h-4" />
-                            </Link>
-                          )}
-                        </div>
-                      ))}
+                        ))}
+                      </div>
                     </div>
                   </div>
                 )}

@@ -59,7 +59,8 @@ async function signInAsTestUser(
               {
                 id: user.id,
                 visited_prefectures: visited,
-                visited: [],
+                visited: ["hino-city"],
+                visited_dates: { "hino-city": ["2026-04-12"] },
                 favorites: [],
               },
             ])
@@ -144,6 +145,20 @@ test("Japanese Passport shows progress and shares a count without private detail
   test.skip(!RUN, "requires isolated auth");
   await signInAsTestUser(page, ["Hokkaido\x8D", "Tokyo"]);
   await page.goto("/ja/passport");
+  const summary = page
+    .getByRole("button", { name: "地図を見る", exact: true })
+    .filter({ has: page.locator("svg") });
+  await expect(summary.locator("path")).toHaveCount(47);
+  await page.getByTitle("タイムライン", { exact: true }).click();
+  await expect(page.getByText("2026年4月", { exact: true })).toBeVisible();
+  await expect(page.getByText("12", { exact: true })).toHaveClass(
+    /bg-emerald-700/,
+  );
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= window.innerWidth,
+    ),
+  ).toBe(true);
   await page.getByRole("button", { name: "日本地図", exact: true }).click();
   await expect(
     page.getByRole("heading", { name: /訪れた都道府県.*2 \/ 47/ }),

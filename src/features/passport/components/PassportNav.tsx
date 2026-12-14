@@ -18,12 +18,11 @@ export function PassportNav({ activeTab, onSelectTab }: PassportNavProps) {
     statistics: t("ui.statistics"),
   } as const;
   return (
-    <div className="sticky top-16 z-30 bg-background/95 backdrop-blur-md py-2 border-b border-slate-200/80 dark:border-slate-800/80">
-      {/* Mobile: icon-only tabs except the active one; sm+: icon + label. No scrolling. */}
-      <div className="flex items-center gap-1.5">
+    <div className="sticky top-14 md:top-18 z-30 bg-background/95 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80">
+      <div className="flex items-center gap-5 overflow-x-auto sm:gap-9">
         {PASSPORT_SECTIONS.map((section) => {
           const isActive = activeTab === section.id;
-          const Icon = section.icon;
+
           const label = labels[section.id];
           return (
             <button
@@ -31,15 +30,10 @@ export function PassportNav({ activeTab, onSelectTab }: PassportNavProps) {
               onClick={() => onSelectTab(section.id)}
               title={label}
               aria-label={label}
-              className={`flex items-center justify-center gap-1.5 px-3.5 py-2.5 sm:py-2 min-h-[44px] sm:min-h-[36px] rounded-xl font-semibold text-xs sm:text-sm shrink-0 transition-all ${
-                isActive
-                  ? "border border-emerald-700 bg-emerald-50 text-emerald-900 dark:border-emerald-500 dark:bg-emerald-950 dark:text-emerald-100"
-                  : "border border-transparent text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800"
-              }`}
+              aria-pressed={isActive}
+              className={`min-h-12 shrink-0 border-b-2 text-sm font-semibold transition-colors sm:text-base ${isActive ? "border-emerald-700 text-emerald-800 dark:border-emerald-400 dark:text-emerald-300" : "border-transparent text-slate-600 hover:text-slate-950 dark:text-slate-300 dark:hover:text-white"}`}
             >
-              <Icon className="h-4 w-4" aria-hidden="true" />
-              <span className="hidden sm:inline">{label}</span>
-              {isActive && <span className="sm:hidden">{label}</span>}
+              {label}
             </button>
           );
         })}

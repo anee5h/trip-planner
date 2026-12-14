@@ -1394,6 +1394,8 @@
   },
   "passport": {
     "overview": {
+      "explored": "Japan explored",
+      "regions": "Regions",
       "places": "Places visited",
       "prefectures": "Prefectures",
       "badges": "Badges",
