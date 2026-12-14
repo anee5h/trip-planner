@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import type { SavedOriginLocation } from "@/shared/hooks/useTripStore";
 import type { TransportZoneId } from "@/shared/types/transportTopology";
 import { useTripStore } from "@/shared/hooks/useTripStore";
-import { Button } from "@/shared/components/ui/button";
+import { Button, buttonVariants } from "@/shared/components/ui/button";
 import {
   Table,
   TableBody,
@@ -42,6 +42,7 @@ import { resolveOriginTransportZone } from "@/shared/services/transport/OriginTr
 
 import { getWalkingIntensity } from "@/shared/utils/walking";
 import { PageHeader } from "@/shared/components/ui/PageHeader";
+import { EmptyState } from "@/shared/components/ui/EmptyState";
 import { useComparedDestinations } from "./useComparedDestinations";
 import { photoSubject } from "@/shared/utils/photoCredit";
 
@@ -280,23 +281,24 @@ export default function Compare() {
     return (
       <div className={COMPARE_PAGE_CLASS}>
         <PageHeader title={`${t("ui.compare")} ${t("ui.destinations")}`} />
-        <div className="flex flex-col items-center justify-center py-20 bg-slate-50 dark:bg-slate-900 rounded-card border border-slate-200 dark:border-slate-800">
-          <div className="w-16 h-16 bg-emerald-100 text-emerald-700 rounded-full flex items-center justify-center mb-4">
-            <Map className="w-8 h-8" />
-          </div>
-          <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2">
-            {t("ui.nothingToCompare")}
-          </h3>
-          <p className="text-slate-500 mb-6 text-center max-w-md">
-            {t("ui.compareHint")}
-          </p>
-          <Link to="/destinations">
-            <Button className="bg-emerald-700 hover:bg-emerald-800">
-              <PlusSquare className="w-4 h-4 mr-2" />{" "}
+        <EmptyState
+          icon={Map}
+          title={t("ui.nothingToCompare")}
+          description={t("ui.compareHint")}
+          actions={
+            <Link
+              to="/destinations"
+              className={buttonVariants({
+                size: "lg",
+                className:
+                  "rounded-control bg-emerald-700 px-6 font-bold text-white shadow-sm hover:bg-emerald-800",
+              })}
+            >
+              <PlusSquare className="mr-2 size-4" />
               {t("ui.exploreDestinations")}
-            </Button>
-          </Link>
-        </div>
+            </Link>
+          }
+        />
       </div>
     );
   }

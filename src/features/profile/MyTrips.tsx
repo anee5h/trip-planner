@@ -43,6 +43,7 @@ import {
   localizePlaceLabel,
 } from "@/shared/utils/placeLabels";
 import { PageHeader } from "@/shared/components/ui/PageHeader";
+import { EmptyState } from "@/shared/components/ui/EmptyState";
 import ModalDialog from "@/shared/components/ui/ModalDialog";
 import { useTranslation } from "react-i18next";
 
@@ -487,44 +488,45 @@ export default function MyTrips() {
       {activeTab === "planned" && (
         <div className="space-y-6">
           {trips.length === 0 ? (
-            <div className="mx-auto max-w-2xl rounded-card border border-dashed border-slate-200 bg-slate-50 px-5 py-12 text-center dark:border-slate-800 dark:bg-slate-900/50">
-              <Calendar className="mx-auto mb-5 size-14 text-slate-300 dark:text-slate-700" />
-              <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-3">
-                {t("ui.noItineraries")}
-              </h3>
-              <p className="text-slate-500 dark:text-slate-300 text-sm max-w-md mx-auto mb-8 leading-relaxed">
-                {t("ui.noItinerariesHint")}
-              </p>
-              <div className="flex flex-col justify-center gap-2 sm:flex-row sm:flex-wrap">
-                <Button
-                  onClick={(event) => requestNewTrip(event.currentTarget)}
-                  size="lg"
-                  className="rounded-control bg-emerald-700 px-6 font-bold text-white shadow-sm hover:bg-emerald-800"
-                >
-                  <Plus className="mr-2 size-4" />
-                  {t("ui.planFirstTrip")}
-                </Button>
-                <Link
-                  to="/"
-                  className={buttonVariants({ variant: "outline", size: "lg" })}
-                >
-                  <Compass className="mr-2 size-4" />
-                  {t("ui.startFromRecommendations")}
-                </Link>
-                {favorites.length > 0 && (
+            <EmptyState
+              icon={Calendar}
+              title={t("ui.noItineraries")}
+              description={t("ui.noItinerariesHint")}
+              actions={
+                <>
+                  <Button
+                    onClick={(event) => requestNewTrip(event.currentTarget)}
+                    size="lg"
+                    className="rounded-control bg-emerald-700 px-6 font-bold text-white shadow-sm hover:bg-emerald-800"
+                  >
+                    <Plus className="mr-2 size-4" />
+                    {t("ui.planFirstTrip")}
+                  </Button>
                   <Link
-                    to="/bucket-list"
+                    to="/"
                     className={buttonVariants({
                       variant: "outline",
                       size: "lg",
                     })}
                   >
-                    <Bookmark className="mr-2 size-4" />
-                    {t("ui.buildFromSavedDestination")}
+                    <Compass className="mr-2 size-4" />
+                    {t("ui.startFromRecommendations")}
                   </Link>
-                )}
-              </div>
-            </div>
+                  {favorites.length > 0 && (
+                    <Link
+                      to="/bucket-list"
+                      className={buttonVariants({
+                        variant: "outline",
+                        size: "lg",
+                      })}
+                    >
+                      <Bookmark className="mr-2 size-4" />
+                      {t("ui.buildFromSavedDestination")}
+                    </Link>
+                  )}
+                </>
+              }
+            />
           ) : (
             <>
               {tripGroups.map(({ key, items }) => (
@@ -606,21 +608,24 @@ export default function MyTrips() {
             </div>
           )}
           {favoriteDestinations.length === 0 ? (
-            <div className="text-center py-20 bg-slate-50 dark:bg-slate-900/50 rounded-card border border-dashed border-slate-200 dark:border-slate-800 max-w-2xl mx-auto">
-              <Bookmark className="w-16 h-16 mx-auto text-slate-300 dark:text-slate-700 mb-6" />
-              <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-3">
-                {t("ui.emptyBucketList")}
-              </h3>
-              <p className="text-slate-500 dark:text-slate-300 text-sm max-w-md mx-auto mb-8 leading-relaxed">
-                {t("ui.emptyBucketListHint")}
-              </p>
-              <Link to="/destinations">
-                <Button className="bg-emerald-700 hover:bg-emerald-800 text-white rounded-control font-semibold px-8 shadow-sm">
-                  <Sparkles className="w-4 h-4 mr-2" />
+            <EmptyState
+              icon={Bookmark}
+              title={t("ui.emptyBucketList")}
+              description={t("ui.emptyBucketListHint")}
+              actions={
+                <Link
+                  to="/destinations"
+                  className={buttonVariants({
+                    size: "lg",
+                    className:
+                      "rounded-control bg-emerald-700 px-6 font-bold text-white shadow-sm hover:bg-emerald-800",
+                  })}
+                >
+                  <Sparkles className="mr-2 size-4" />
                   {t("ui.exploreDestinations")}
-                </Button>
-              </Link>
-            </div>
+                </Link>
+              }
+            />
           ) : filteredFavoriteDestinations.length === 0 ? (
             <div
               role="status"

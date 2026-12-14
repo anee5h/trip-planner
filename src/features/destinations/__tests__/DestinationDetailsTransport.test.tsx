@@ -1421,7 +1421,7 @@ describe("DestinationDetails transport rows", () => {
     });
     const text = host.textContent ?? "";
     expect(text).toContain("Flight");
-    expect(text).toContain("est.");
+    expect(text).toContain("Rough estimate:");
     expect(text).not.toContain("On-site budget (transport excluded)");
     expect(text).not.toContain("Couple Budget");
     expect(text).not.toContain("Solo Budget");
@@ -1438,7 +1438,7 @@ describe("DestinationDetails transport rows", () => {
     });
     const text = host.textContent ?? "";
     expect(text).toContain("飛行機");
-    expect(text).toContain("目安");
+    expect(text).toContain("概算：");
     expect(text).not.toContain("現地予算（往復交通費を除く）");
     expect(text).not.toContain("カップル予算");
     expect(text).not.toContain("グループ予算");

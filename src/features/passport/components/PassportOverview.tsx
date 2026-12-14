@@ -1,7 +1,10 @@
 import Japan from "@react-map/japan";
 import { japaneseBadge } from "../data/passportJa";
 import { Link } from "react-router-dom";
+import { Compass } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import { EmptyState } from "@/shared/components/ui/EmptyState";
+import { buttonVariants } from "@/shared/components/ui/button";
 import { formatPrefectureId, useTripStore } from "@/shared/hooks/useTripStore";
 import { useCatalogue } from "@/shared/hooks/useCatalogue";
 import { useLocale } from "@/shared/context/LocaleContext";
@@ -100,23 +103,24 @@ export function PassportOverview({ onSelectTab }: PassportOverviewProps) {
 
   if (visited.length === 0) {
     return (
-      <div
-        data-testid="passport-overview-empty"
-        className="mx-auto max-w-md rounded-card border border-slate-200 bg-white p-8 text-center dark:border-slate-800 dark:bg-slate-900"
-      >
-        <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
-          {t("passport.overview.emptyTitle")}
-        </h2>
-        <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">
-          {t("passport.overview.emptyBody")}
-        </p>
-        <Link
-          to="/destinations"
-          className="mt-5 inline-flex min-h-11 items-center rounded-control bg-emerald-700 px-5 text-sm font-semibold text-white hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-emerald-700"
-        >
-          {t("passport.overview.browse")}
-        </Link>
-      </div>
+      <EmptyState
+        testId="passport-overview-empty"
+        icon={Compass}
+        title={t("passport.overview.emptyTitle")}
+        description={t("passport.overview.emptyBody")}
+        actions={
+          <Link
+            to="/destinations"
+            className={buttonVariants({
+              size: "lg",
+              className:
+                "rounded-control bg-emerald-700 px-6 font-bold text-white shadow-sm hover:bg-emerald-800",
+            })}
+          >
+            {t("passport.overview.browse")}
+          </Link>
+        }
+      />
     );
   }
 

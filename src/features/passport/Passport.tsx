@@ -9,6 +9,7 @@ import { PassportAchievements } from "./components/PassportAchievements";
 import { PassportBadges } from "./components/PassportBadges";
 
 import { PageHeader } from "@/shared/components/ui/PageHeader";
+import { EmptyState } from "@/shared/components/ui/EmptyState";
 import { Button } from "@/shared/components/ui/button";
 import { useAuth } from "@/shared/hooks/useAuth";
 import { useTripStore } from "@/shared/hooks/useTripStore";
@@ -47,16 +48,20 @@ export default function Passport() {
           </p>
         </div>
       ) : isSignedOut ? (
-        <div className="flex min-h-64 flex-col items-center justify-center gap-3 text-center">
-          <LogIn className="size-6 text-slate-500" />
-          <p className="font-semibold text-slate-700 dark:text-slate-200">
-            {t("passport.signedOutTitle")}
-          </p>
-          <p className="text-sm text-slate-500 dark:text-slate-300 max-w-sm">
-            {t("passport.signedOutDescription")}
-          </p>
-          <Button onClick={() => openAuthModal()}>{t("actions.signIn")}</Button>
-        </div>
+        <EmptyState
+          icon={LogIn}
+          title={t("passport.signedOutTitle")}
+          description={t("passport.signedOutDescription")}
+          actions={
+            <Button
+              size="lg"
+              className="rounded-control bg-emerald-700 px-6 font-bold text-white shadow-sm hover:bg-emerald-800"
+              onClick={() => openAuthModal()}
+            >
+              {t("actions.signIn")}
+            </Button>
+          }
+        />
       ) : hasHydrationError ? (
         <div
           className="flex min-h-64 flex-col items-center justify-center gap-3 text-center"

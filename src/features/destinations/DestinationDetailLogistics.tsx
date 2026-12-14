@@ -8,11 +8,9 @@ import type { BudgetTier } from "@/shared/types/planner";
 import { type PendingItinerarySave } from "@/features/trips/components/ItineraryPickerModal";
 import { DestinationPlanningSection } from "./components/DestinationPlanningSection";
 import { JAPAN_TIME_ZONE } from "@/shared/utils/season";
-import { WalkingIntensityRow } from "./components/DestinationWalkingRatings";
 import {
   Clock,
   ThermometerSun,
-  Umbrella,
   Info,
   Cloud,
   CloudRain,
@@ -52,24 +50,6 @@ function WeatherIcon({ type }: { type: string }) {
   if (type === "storm")
     return <CloudLightning className="w-6 h-6 text-indigo-600" />;
   return <Sun className="w-6 h-6 text-amber-500" />;
-}
-
-function comfortFieldIsDerived(
-  meta:
-    | {
-        derivedFields?: Array<
-          "heatTolerance" | "rainFriendly" | "walkingIntensity"
-        >;
-      }
-    | undefined,
-  field: "heatTolerance" | "rainFriendly" | "walkingIntensity",
-): boolean {
-  // Absent derivedFields = the WHOLE vector is model output (every field
-  // derived); present = only the listed fields are model output. Callers
-  // additionally require comfortMetadata.method === "model".
-  return meta?.derivedFields === undefined
-    ? true
-    : meta.derivedFields.includes(field);
 }
 
 interface DestinationDetailPlanTripProps {
@@ -759,95 +739,6 @@ export function DestinationDetailBeforeYouGo({
                 )}
                   </div>
                 </div>
-            {destination.comfort && (
-              <Card className="mt-4 rounded-card border-0 bg-slate-50 shadow-none dark:bg-slate-900">
-                <CardContent className="flex h-full flex-col p-5 sm:p-6">
-                  <div className="mb-4 flex items-center gap-3">
-                    <div className="rounded-xl bg-emerald-50 p-2.5 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300">
-                      <ThermometerSun className="h-5 w-5" />
-                    </div>
-                    <h3 className="text-base font-bold text-slate-900 dark:text-white">
-                      {copy.comfortMetrics}
-                    </h3>
-                  </div>
-                  <div className="flex-grow space-y-4">
-                    <div className="space-y-1.5">
-                      <div className="flex items-center justify-between text-sm">
-                        <span className="flex items-center gap-1.5 font-medium text-slate-600 dark:text-slate-300">
-                          <Sun className="h-3.5 w-3.5 shrink-0 text-amber-500" />{" "}
-                          {t("ui.heatTolerance")}
-                        </span>
-                        <span className="font-semibold tabular-nums text-slate-900 dark:text-slate-100">
-                          {destination.comfort.heatTolerance}/10
-                          {destination.comfortMetadata?.method === "model" &&
-                            comfortFieldIsDerived(
-                              destination.comfortMetadata,
-                              "heatTolerance",
-                            ) && (
-                              <span className="ml-1.5 text-[10px] font-normal uppercase text-slate-500">
-                                {copy.estimated}
-                              </span>
-                            )}
-                        </span>
-                      </div>
-                      <div className="h-1.5 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
-                        <div
-                          className="h-full rounded-full bg-amber-500/80"
-                          style={{
-                            width: `${Math.min(100, Math.max(0, destination.comfort.heatTolerance * 10))}%`,
-                          }}
-                        />
-                      </div>
-                    </div>
-                    <div className="space-y-1.5">
-                      <div className="flex items-center justify-between text-sm">
-                        <span className="flex items-center gap-1.5 font-medium text-slate-600 dark:text-slate-300">
-                          <Umbrella className="h-3.5 w-3.5 shrink-0 text-blue-500" />{" "}
-                          {t("ui.rainFriendly")}
-                        </span>
-                        <span className="font-semibold tabular-nums text-slate-900 dark:text-slate-100">
-                          {destination.comfort.rainFriendly}/10
-                          {destination.comfortMetadata?.method === "model" &&
-                            comfortFieldIsDerived(
-                              destination.comfortMetadata,
-                              "rainFriendly",
-                            ) && (
-                              <span className="ml-1.5 text-[10px] font-normal uppercase text-slate-500">
-                                {copy.estimated}
-                              </span>
-                            )}
-                        </span>
-                      </div>
-                      <div className="h-1.5 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
-                        <div
-                          className="h-full rounded-full bg-blue-500/80"
-                          style={{
-                            width: `${Math.min(100, Math.max(0, destination.comfort.rainFriendly * 10))}%`,
-                          }}
-                        />
-                      </div>
-                    </div>
-                    <div className="border-t border-slate-100 pt-2 dark:border-slate-800">
-                      {(() => {
-                        const walkScore = destination.comfort?.walkingIntensity;
-                        const walkEstimated =
-                          destination.comfortMetadata?.method === "model" &&
-                          comfortFieldIsDerived(
-                            destination.comfortMetadata,
-                            "walkingIntensity",
-                          );
-                        return (
-                          <WalkingIntensityRow
-                            intensity={walkScore}
-                            estimated={walkEstimated}
-                          />
-                        );
-                      })()}
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            )}
               </details>
         </div>
       </section>
