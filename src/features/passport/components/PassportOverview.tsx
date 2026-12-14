@@ -1,3 +1,4 @@
+import { japaneseBadge } from "../data/passportJa";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { useTripStore } from "@/shared/hooks/useTripStore";
@@ -245,7 +246,16 @@ export function PassportOverview({ onSelectTab }: PassportOverviewProps) {
                   />
                   <span className="min-w-0">
                     <span className="block truncate text-sm font-semibold text-slate-900 dark:text-white">
-                      {formatPlaceName(destination, locale)}
+                      {formatPlaceName(
+                        {
+                          ...destination,
+                          name:
+                            locale === "ja"
+                              ? (destination.nameJa ?? destination.name)
+                              : destination.name,
+                        },
+                        locale,
+                      )}
                     </span>
                     {when && (
                       <span className="block text-xs text-slate-600 dark:text-slate-300">
@@ -284,10 +294,12 @@ export function PassportOverview({ onSelectTab }: PassportOverviewProps) {
                 className="rounded-xl border border-slate-200 bg-white p-3 dark:border-slate-800 dark:bg-slate-900"
               >
                 <span className="block text-sm font-semibold text-slate-900 dark:text-white">
-                  {badge.name}
+                  {locale === "ja" ? japaneseBadge(badge).name : badge.name}
                 </span>
                 <span className="block text-sm text-slate-600 dark:text-slate-300">
-                  {badge.howToEarn}
+                  {locale === "ja"
+                    ? japaneseBadge(badge).howToEarn
+                    : badge.howToEarn}
                 </span>
               </li>
             ))}

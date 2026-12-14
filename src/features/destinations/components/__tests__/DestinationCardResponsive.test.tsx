@@ -144,7 +144,7 @@ describe("DestinationCard responsive content", () => {
         ?.getAttribute("sizes"),
     ).toBe("(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw");
     const defaultBookmark = host.querySelector(
-      'button[aria-label="Add to bucket list"]',
+      'button[aria-label="travelLog.addToBucketList"]',
     );
     expect(defaultBookmark?.className).toContain("size-11");
     expect(defaultBookmark?.parentElement?.className).toContain("right-3");
@@ -212,7 +212,7 @@ describe("DestinationCard responsive content", () => {
     ).toContain("col-span-2");
 
     const bookmark = host.querySelector(
-      'button[aria-label="Add to bucket list"]',
+      'button[aria-label="travelLog.addToBucketList"]',
     );
     expect(bookmark?.parentElement?.className).toContain("absolute");
     expect(bookmark?.className).toContain("size-11");
@@ -792,7 +792,7 @@ describe("DestinationCard responsive content", () => {
     ).toBe(true);
     expect(
       host.querySelector<HTMLButtonElement>(
-        'button[aria-label="Add to bucket list"]',
+        'button[aria-label="travelLog.addToBucketList"]',
       )?.disabled,
     ).toBe(false);
     expect(
@@ -807,7 +807,7 @@ describe("DestinationCard responsive content", () => {
     render();
 
     const bucketButton = host.querySelector(
-      'button[aria-label="Add to bucket list"]',
+      'button[aria-label="travelLog.addToBucketList"]',
     );
     expect(bucketButton?.querySelector(".lucide-bookmark")).not.toBeNull();
     expect(bucketButton?.parentElement?.className).toContain("absolute");
@@ -828,7 +828,7 @@ describe("DestinationCard responsive content", () => {
     render();
 
     const bookmark = host.querySelector(
-      'button[aria-label="Remove from bucket list"] .lucide-bookmark',
+      'button[aria-label="travelLog.removeFromBucketList"] .lucide-bookmark',
     );
     expect(bookmark?.getAttribute("class")).toContain("fill-current");
     expect(bookmark?.getAttribute("class")).toContain("text-emerald-500");

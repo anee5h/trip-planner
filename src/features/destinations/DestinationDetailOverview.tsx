@@ -1,4 +1,3 @@
-import { lazy, Suspense } from "react";
 import { Link } from "react-router-dom";
 import { getCityArea } from "@/shared/data/cityAreas";
 import { type Destination } from "@/shared/types/destination";
@@ -22,8 +21,6 @@ import type { DetailRailComposition } from "@/shared/services/recommendation/Rai
 import type { TFunction } from "i18next";
 import type { WikipediaPanelState } from "./DestinationDetails";
 import type { DetailCopy } from "./DestinationDetails";
-
-const DestinationMap = lazy(() => import("./components/DestinationMap"));
 
 interface DestinationDetailOverviewProps {
   copy: DetailCopy;
@@ -298,9 +295,6 @@ export function DestinationDetailHubDiscovery({
           className="space-y-4"
         >
           <div>
-            <p className="text-xs font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-300">
-              {locale === "ja" ? "ハブを探す" : "Explore the hub"}
-            </p>
             <h2
               id="hub-discovery-heading"
               className="mt-1 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white"
@@ -371,22 +365,6 @@ export function DestinationDetailHubDiscovery({
                   nextLabel={copy.scrollRight}
                 />
               )}
-
-              <Suspense
-                fallback={
-                  <div className="flex h-[280px] w-full items-center justify-center rounded-xl bg-slate-100 text-xs text-slate-500 dark:bg-slate-800 sm:h-[320px]">
-                    {locale === "ja" ? "地図を読み込み中…" : "Loading map…"}
-                  </div>
-                }
-              >
-                <DestinationMap
-                  destinations={childDestinations}
-                  locale={locale}
-                  carMode={activeCarMode}
-                  publicModes={activePublicModes}
-                  className="h-[280px] w-full overflow-hidden rounded-xl shadow-inner sm:h-[320px]"
-                />
-              </Suspense>
             </div>
           )}
         </section>

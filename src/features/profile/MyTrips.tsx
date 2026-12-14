@@ -168,6 +168,13 @@ export default function MyTrips() {
   } = useCatalogue({ need: "summary" });
   const allDestinations = cataloguePlaces as Destination[];
 
+  const namesById = useMemo(
+    () =>
+      new Map(
+        cataloguePlaces.map((place) => [place.id, place.nameJa ?? place.name]),
+      ),
+    [cataloguePlaces],
+  );
   const favoriteDestinations = allDestinations.filter((d) =>
     favorites.includes(d.id),
   );
@@ -458,7 +465,7 @@ export default function MyTrips() {
       <PageHeader
         title={
           activeTab === "bucketlist"
-            ? `${t("ui.bucketList")} (${activeCount})`
+            ? `${t("ui.bucketList")} (${favoriteDestinations.length})`
             : `${t("ui.itineraries")} (${trips.length})`
         }
         actions={
@@ -538,6 +545,7 @@ export default function MyTrips() {
                         key={trip.id}
                         trip={trip}
                         previewImage={previewImageFor(trip)}
+                        japaneseNames={namesById}
                         onSelect={() => {
                           setSelectedTripId(trip.id);
                           const nextSearchParams = new URLSearchParams(

@@ -774,11 +774,6 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
               </div>
             )}
           </div>
-          {localized.description?.trim() && (
-            <p className="mt-3 line-clamp-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300 sm:text-sm">
-              {localized.description}
-            </p>
-          )}
         </div>
       </div>
     </Link>

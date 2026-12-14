@@ -282,7 +282,7 @@ describe("Bucket List destination-card density", () => {
     state.visited = ["saved-1"];
     rerender();
 
-    expect(host.querySelector("h1")?.textContent).toContain("(1)");
+    expect(host.querySelector("h1")?.textContent).toContain("(2)");
     const visited = host.querySelector("#bucket-list-visited-title");
     expect(visited?.textContent).toContain("(1)");
     expect(host.textContent).toContain("ui.bucketListVisitedReason");

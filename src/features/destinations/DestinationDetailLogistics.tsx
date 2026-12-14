@@ -189,7 +189,7 @@ export function DestinationDetailPlanTrip({
         <section
           id="plan-this-trip"
           aria-labelledby="plan-this-trip-heading"
-          className="space-y-5 rounded-2xl border border-slate-200 bg-white p-3 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-6"
+          className="space-y-4 py-2"
         >
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
             <div>
@@ -268,7 +268,7 @@ export function DestinationDetailPlanTrip({
                   <Link
                     key={duration}
                     to={`/destinations?city=${destination.id}&duration=${duration}`}
-                    className="rounded-control border border-slate-200 px-3 py-1.5 text-xs font-bold text-slate-700 hover:border-emerald-700 dark:border-slate-700 dark:text-slate-200"
+                    className="inline-flex min-h-11 items-center rounded-control bg-slate-100 px-4 text-sm font-semibold dark:bg-slate-800 text-slate-700 hover:border-emerald-700 dark:border-slate-700 dark:text-slate-200"
                   >
                     {label}
                   </Link>
@@ -360,9 +360,6 @@ export function DestinationDetailBeforeYouGo({
         className="space-y-5"
       >
         <div>
-          <p className="text-xs font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-300">
-            {locale === "ja" ? "旅行前の確認" : "Planning notes"}
-          </p>
           <h2
             id="before-you-go-heading"
             className="mt-1 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white"
@@ -372,17 +369,17 @@ export function DestinationDetailBeforeYouGo({
         </div>
         <div className="space-y-6">
           <Tabs defaultValue="logistics" className="w-full">
-            <TabsList className="w-full justify-start h-auto p-1.5 bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/60 rounded-2xl overflow-x-auto gap-1">
+            <TabsList className="max-w-full w-fit justify-start h-auto p-1 bg-slate-100 dark:bg-slate-800 rounded-card overflow-x-auto gap-1">
               <TabsTrigger
                 value="logistics"
-                className="rounded-xl py-2.5 px-5 font-bold text-xs transition-all text-slate-600 dark:text-slate-300 aria-selected:bg-white dark:aria-selected:bg-slate-900 aria-selected:text-emerald-700 dark:aria-selected:text-emerald-400 aria-selected:shadow-sm"
+                className="rounded-control min-h-11 py-2 px-4 font-semibold text-sm transition-colors text-slate-600 dark:text-slate-300 aria-selected:bg-white dark:aria-selected:bg-slate-900 aria-selected:text-emerald-700 dark:aria-selected:text-emerald-400 aria-selected:shadow-sm"
               >
                 {copy.logistics}
               </TabsTrigger>
               {showRatingsTab && (
                 <TabsTrigger
                   value="ratings"
-                  className="rounded-xl py-2.5 px-5 font-bold text-xs transition-all text-slate-600 dark:text-slate-300 aria-selected:bg-white dark:aria-selected:bg-slate-900 aria-selected:text-emerald-700 dark:aria-selected:text-emerald-400 aria-selected:shadow-sm"
+                  className="rounded-control min-h-11 py-2 px-4 font-semibold text-sm transition-colors text-slate-600 dark:text-slate-300 aria-selected:bg-white dark:aria-selected:bg-slate-900 aria-selected:text-emerald-700 dark:aria-selected:text-emerald-400 aria-selected:shadow-sm"
                 >
                   {copy.ratings}
                 </TabsTrigger>
@@ -390,7 +387,7 @@ export function DestinationDetailBeforeYouGo({
               {matchDetails && (
                 <TabsTrigger
                   value="match"
-                  className="rounded-xl py-2.5 px-5 font-bold text-xs transition-all text-slate-600 dark:text-slate-300 aria-selected:bg-white dark:aria-selected:bg-slate-900 aria-selected:text-emerald-700 dark:aria-selected:text-emerald-400 aria-selected:shadow-sm"
+                  className="rounded-control min-h-11 py-2 px-4 font-semibold text-sm transition-colors text-slate-600 dark:text-slate-300 aria-selected:bg-white dark:aria-selected:bg-slate-900 aria-selected:text-emerald-700 dark:aria-selected:text-emerald-400 aria-selected:shadow-sm"
                 >
                   {copy.match}
                 </TabsTrigger>
@@ -398,7 +395,7 @@ export function DestinationDetailBeforeYouGo({
             </TabsList>
 
             <TabsContent value="logistics" className="mt-4">
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div className="grid gap-4 sm:grid-cols-[repeat(auto-fit,minmax(min(100%,19rem),1fr))]">
                 <Card>
                   <CardContent className="p-5 flex flex-col h-full">
                     <div className="flex items-center gap-3 mb-4">
@@ -923,8 +920,8 @@ export function DestinationDetailBeforeYouGo({
           </Tabs>
           {/* Supporting details stay available without competing with the primary planner. */}
           {/* prettier-ignore */}
-          <details className="group rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 text-sm font-extrabold text-slate-900 marker:hidden dark:text-white [&::-webkit-details-marker]:hidden">
+          <details open className="group">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-3 py-3 text-lg font-bold text-slate-900 marker:hidden dark:text-white [&::-webkit-details-marker]:hidden">
                   <span>
                     {locale === "ja"
                       ? "その他の旅行情報"
@@ -932,8 +929,8 @@ export function DestinationDetailBeforeYouGo({
                   </span>
                   <ChevronDown className="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open:rotate-180" />
                 </summary>
-                <div className="border-t border-slate-100 p-3 dark:border-slate-800 sm:p-4">
-                  <div className="grid grid-cols-1 items-start gap-3 md:grid-cols-2 lg:grid-cols-3">
+                <div className="pt-1">
+                  <div className="grid gap-4 sm:grid-cols-[repeat(auto-fit,minmax(min(100%,18rem),1fr))]">
                 {(() => {
                   const notesText =
                     locale === "ja"

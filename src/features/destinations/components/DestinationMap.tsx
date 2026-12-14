@@ -1,9 +1,10 @@
-import { useMemo, useRef } from "react";
+import { useTranslation } from "react-i18next";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { MapContainer, TileLayer, Marker, Popup, useMap } from "react-leaflet";
-import { useEffect } from "react";
 import L from "leaflet";
 import type { Destination } from "@/shared/types/destination";
+import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
 import { formatPlaceName } from "@/shared/utils/placeLabels";
 import { Compass } from "lucide-react";
 import { Button } from "@/shared/components/ui/button";
@@ -97,6 +98,7 @@ export interface DestinationMapProps {
   /** Phone map: a preview drawer shows the place, so pins open no popup and
    *  the map pans to the highlighted pin. */
   previewDrawer?: boolean;
+  onVisiblePlaces?: (places: Destination[]) => void;
 }
 
 const highlightedMarkerIcon = L.icon({
@@ -113,6 +115,23 @@ const highlightedMarkerIcon = L.icon({
 
 const MAX_MAP_MARKERS = 150;
 
+function ObserveViewport({
+  onChange,
+}: {
+  onChange: (bounds: L.LatLngBounds) => void;
+}) {
+  const map = useMap();
+  useEffect(() => {
+    const update = () => onChange(map.getBounds());
+    update();
+    map.on("moveend resize", update);
+    return () => {
+      map.off("moveend resize", update);
+    };
+  }, [map, onChange]);
+  return null;
+}
+
 export default function DestinationMap({
   destinations,
   centerLat = 35.6762,
@@ -123,8 +142,10 @@ export default function DestinationMap({
   highlightedId = null,
   onSelect,
   previewDrawer = false,
+  onVisiblePlaces,
 }: DestinationMapProps) {
   const location = useLocation();
+  const { t } = useTranslation();
 
   const validDestinations = useMemo(() => {
     return destinations.filter(
@@ -150,18 +171,37 @@ export default function DestinationMap({
     [location.pathname, location.search],
   );
 
-  const visibleDestinations =
-    validDestinations.length > MAX_MAP_MARKERS
-      ? validDestinations.slice(0, MAX_MAP_MARKERS)
-      : validDestinations;
+  const [bounds, setBounds] = useState<L.LatLngBounds>();
+  const inView = useMemo(
+    () =>
+      validDestinations.filter(
+        (place) =>
+          !bounds ||
+          (place.coordinates &&
+            bounds.contains([place.coordinates.lat, place.coordinates.lng])),
+      ),
+    [bounds, validDestinations],
+  );
+  const visibleDestinations = useMemo(() => {
+    const pins = inView.slice(0, MAX_MAP_MARKERS);
+    const active =
+      highlightedId && inView.find((place) => place.id === highlightedId);
+    if (active && !pins.includes(active)) pins[pins.length - 1] = active;
+    return pins;
+  }, [inView, highlightedId]);
+  useEffect(() => {
+    onVisiblePlaces?.(visibleDestinations);
+  }, [onVisiblePlaces, visibleDestinations]);
 
   return (
     <div className={`relative isolate ${className}`}>
-      {validDestinations.length > MAX_MAP_MARKERS && (
-        <div className="pointer-events-none absolute left-3 top-3 z-[400] rounded-full bg-slate-900/85 px-3 py-1 text-xs font-semibold text-white shadow">
-          {locale === "ja"
-            ? `上位${MAX_MAP_MARKERS}件を表示中（全${validDestinations.length}件・条件で絞り込めます）`
-            : `Showing top ${MAX_MAP_MARKERS} of ${validDestinations.length} places — refine filters to narrow`}
+      {inView.length > MAX_MAP_MARKERS && (
+        <div className="pointer-events-none absolute left-14 top-3 right-3 w-fit z-[400] rounded-full bg-slate-900/85 px-3 py-1 text-xs font-semibold text-white shadow">
+          {t("travelLog.visiblePins", {
+            limit: MAX_MAP_MARKERS,
+            total: inView.length,
+            lng: locale,
+          })}
         </div>
       )}
       <MapContainer
@@ -170,10 +210,11 @@ export default function DestinationMap({
         scrollWheelZoom={false}
         className="h-full w-full z-0"
       >
-        <FitDestinations destinations={visibleDestinations} />
+        <FitDestinations destinations={validDestinations} />
+        <ObserveViewport onChange={setBounds} />
         {previewDrawer && (
           <PanToHighlighted
-            destinations={visibleDestinations}
+            destinations={validDestinations}
             highlightedId={highlightedId}
           />
         )}
@@ -184,11 +225,15 @@ export default function DestinationMap({
 
         {visibleDestinations.map((dest) => {
           if (!dest.coordinates) return null;
-          const placeName = formatPlaceName(dest, locale);
+          const placeName = formatPlaceName(
+            getLocalizedPlace(dest, locale),
+            locale,
+          );
 
           return (
             <Marker
               key={dest.id}
+              alt={placeName}
               position={[dest.coordinates.lat, dest.coordinates.lng]}
               icon={
                 highlightedId === dest.id
@@ -206,18 +251,9 @@ export default function DestinationMap({
                       alt={photoSubject(dest, locale) ?? placeName}
                       className="w-full h-28 object-cover rounded-md mb-2"
                     />
-                    <h3 className="font-bold text-base text-slate-900 dark:text-white mb-0.5 truncate">
+                    <h3 className="font-bold text-base text-slate-900 dark:text-white mb-2 break-words">
                       {placeName}
                     </h3>
-                    {/* Beta product decision (KAI-89): the overall destination
-                      score is hidden from all surfaces; the popup shows only
-                      factual info (description + actions). */}
-                    <p className="text-xs text-slate-500 line-clamp-2 mb-3">
-                      {dest.description
-                        ? `${dest.description.slice(0, 60)}...`
-                        : dest.categories?.join(" • ")}
-                    </p>
-
                     {/* Action Bar with Explore and Save (Bucket List) buttons */}
                     <div className="flex items-center gap-2 pt-2 border-t border-slate-100 dark:border-slate-800">
                       <Link
@@ -227,7 +263,7 @@ export default function DestinationMap({
                       >
                         <Button
                           size="sm"
-                          className="w-full bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-xs px-2 h-8"
+                          className="w-full bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-xs px-2 min-h-11"
                         >
                           <Compass className="w-3.5 h-3.5 mr-1 shrink-0" />
                           <span className="truncate">
@@ -241,7 +277,7 @@ export default function DestinationMap({
                           destinationId={dest.id}
                           destinationName={placeName}
                           variant="button"
-                          className="w-full h-8 text-xs font-semibold"
+                          className="w-full min-h-11 text-xs font-semibold"
                           addLabel={locale === "ja" ? "お気に入り" : "Save"}
                           removeLabel={
                             locale === "ja" ? "お気に入りから削除" : "Remove"

@@ -435,6 +435,20 @@ export function useTripSync({
   latestTripsRef.current = trips;
   const tripWriteChainRef = useRef<Promise<void>>(Promise.resolve());
   const lastSyncedProfileRef = useRef<string | null>(null);
+  const latestSavedHomeStationRef = useRef<string>(savedHomeStation);
+  latestSavedHomeStationRef.current = savedHomeStation;
+  const activeProfileWriteTokenRef = useRef<symbol | null>(null);
+  const flushProfileWritesRef = useRef<(() => Promise<void>) | null>(null);
+  const pendingProfileWriteRef = useRef<{
+    userId: string;
+    snapshot: string;
+    normalizedFavorites: string[];
+    safeVisited: string[];
+    safePrefectures: string[];
+    normalizedVisitedDates: VisitDates;
+    normalizedRatings: DestinationRatings;
+    savedHomeStation: string;
+  } | null>(null);
   const explicitOriginMutationRef = useRef<{
     userId: string;
     label: string;
@@ -456,6 +470,9 @@ export function useTripSync({
     originPersistenceQueueRef.current.pending = null;
     queuedOrigin?.resolve(false);
     explicitOriginMutationRef.current = null;
+    pendingProfileWriteRef.current = null;
+    activeProfileWriteTokenRef.current = null;
+    flushProfileWritesRef.current = null;
     renderedUserIdRef.current = user?.id;
   }
 
@@ -474,6 +491,9 @@ export function useTripSync({
       explicitOriginMutationRef.current = null;
       hydratedUserIdRef.current = null;
       lastSyncedProfileRef.current = null;
+      pendingProfileWriteRef.current = null;
+      activeProfileWriteTokenRef.current = null;
+      flushProfileWritesRef.current = null;
       hydrationVersionRef.current += 1;
 
       if (profileSyncTimeoutRef.current) {
@@ -857,7 +877,12 @@ export function useTripSync({
       homeStation: savedHomeStation,
     });
 
-    if (lastSyncedProfileRef.current === snapshot) return;
+    if (
+      !activeProfileWriteTokenRef.current &&
+      lastSyncedProfileRef.current === snapshot
+    ) {
+      return;
+    }
 
     // home_station is owned by the explicit account-origin mutation. While it
     // is in flight, the generic debounce must not send a stale profile.
@@ -878,7 +903,12 @@ export function useTripSync({
         profileSyncTimeoutRef.current = null;
       }
       if (explicitOriginMutation.status === "pending") return;
-      if (lastSyncedProfileRef.current === snapshot) return;
+      if (
+        !activeProfileWriteTokenRef.current &&
+        lastSyncedProfileRef.current === snapshot
+      ) {
+        return;
+      }
     }
 
     if (profileSyncTimeoutRef.current) {
@@ -893,56 +923,158 @@ export function useTripSync({
         return;
       }
 
-      setProfileSyncStatus("saving");
-      const updatedAt = new Date().toISOString();
-
-      const payload = {
-        id: userId,
-        favorites: normalizedFavorites,
-        visited: safeVisited,
-        visited_prefectures: safePrefectures,
-        visited_dates: normalizedVisitedDates,
-        destination_ratings: normalizedRatings,
-        home_station: savedHomeStation,
-        updated_at: updatedAt,
+      pendingProfileWriteRef.current = {
+        userId,
+        snapshot,
+        normalizedFavorites,
+        safeVisited,
+        safePrefectures,
+        normalizedVisitedDates,
+        normalizedRatings,
+        savedHomeStation,
       };
 
-      void (async () => {
-        const { error } = await withJwtFutureRecovery(
-          client,
-          () => client.from("user_data").upsert(payload),
-          {
-            phase: "user_data.save",
-            isStillCurrent: () =>
-              previousUserIdRef.current === userId &&
-              hydratedUserIdRef.current === userId,
-            userId,
-          },
-        );
+      if (activeProfileWriteTokenRef.current) {
+        return;
+      }
 
-        if (
-          previousUserIdRef.current !== userId ||
-          hydratedUserIdRef.current !== userId
-        ) {
+      const flushProfileWrites = async () => {
+        if (activeProfileWriteTokenRef.current) {
           return;
         }
+        const flushToken = Symbol("profileWrite");
+        activeProfileWriteTokenRef.current = flushToken;
+        try {
+          while (pendingProfileWriteRef.current) {
+            const next = pendingProfileWriteRef.current;
+            pendingProfileWriteRef.current = null;
 
-        if (error) {
-          console.error("[Meguruto Sync] Failed to sync user_data:", error);
-          setProfileSyncStatus("error");
-          toast.error("Failed to sync profile to cloud.", {
-            id: "user-data-sync-error",
-          });
-          return;
-        }
+            if (
+              previousUserIdRef.current !== next.userId ||
+              hydratedUserIdRef.current !== next.userId
+            ) {
+              return;
+            }
 
-        lastSyncedProfileRef.current = snapshot;
-        setProfileSyncStatus("ready");
-        const syncedDate = getDatePart(updatedAt);
-        if (syncedDate) {
-          setLastSyncedDate?.(syncedDate);
+            if (lastSyncedProfileRef.current === next.snapshot) {
+              setProfileSyncStatus("ready");
+              continue;
+            }
+
+            setProfileSyncStatus("saving");
+            const updatedAt = new Date().toISOString();
+
+            const lastSyncedSnapshot = lastSyncedProfileRef.current
+              ? (JSON.parse(lastSyncedProfileRef.current) as ProfileSnapshot)
+              : null;
+            const originMutationInFlight =
+              explicitOriginMutationRef.current?.userId === next.userId &&
+              explicitOriginMutationRef.current.status === "pending";
+            const omitHomeStation =
+              originMutationInFlight ||
+              next.savedHomeStation !== latestSavedHomeStationRef.current;
+
+            const visitedChanged =
+              !lastSyncedSnapshot ||
+              JSON.stringify(lastSyncedSnapshot.visited) !==
+                JSON.stringify(next.safeVisited);
+            const visitedPrefecturesChanged =
+              !lastSyncedSnapshot ||
+              visitedChanged ||
+              JSON.stringify(lastSyncedSnapshot.visitedPrefectures) !==
+                JSON.stringify(next.safePrefectures);
+            const visitedDatesChanged =
+              !lastSyncedSnapshot ||
+              visitedChanged ||
+              JSON.stringify(lastSyncedSnapshot.visitedDates) !==
+                JSON.stringify(next.normalizedVisitedDates);
+
+            const payload = {
+              id: next.userId,
+              // Only send fields changed since the last acknowledged snapshot so
+              // an unrelated edit or retry never overwrites newer saves from another tab/device.
+              ...(lastSyncedSnapshot &&
+              JSON.stringify(lastSyncedSnapshot.favorites) ===
+                JSON.stringify(next.normalizedFavorites)
+                ? {}
+                : { favorites: next.normalizedFavorites }),
+              ...(visitedChanged ? { visited: next.safeVisited } : {}),
+              ...(visitedPrefecturesChanged
+                ? { visited_prefectures: next.safePrefectures }
+                : {}),
+              ...(visitedDatesChanged
+                ? { visited_dates: next.normalizedVisitedDates }
+                : {}),
+              ...(lastSyncedSnapshot &&
+              JSON.stringify(lastSyncedSnapshot.destinationRatings) ===
+                JSON.stringify(next.normalizedRatings)
+                ? {}
+                : { destination_ratings: next.normalizedRatings }),
+              ...(omitHomeStation
+                ? {}
+                : { home_station: next.savedHomeStation }),
+              updated_at: updatedAt,
+            };
+
+            const { error } = await withJwtFutureRecovery(
+              client,
+              () => client.from("user_data").upsert(payload),
+              {
+                phase: "user_data.save",
+                isStillCurrent: () =>
+                  previousUserIdRef.current === next.userId &&
+                  hydratedUserIdRef.current === next.userId,
+                userId: next.userId,
+              },
+            );
+
+            if (
+              previousUserIdRef.current !== next.userId ||
+              hydratedUserIdRef.current !== next.userId
+            ) {
+              return;
+            }
+
+            if (error) {
+              console.error("[Meguruto Sync] Failed to sync user_data:", error);
+              if (!pendingProfileWriteRef.current) {
+                pendingProfileWriteRef.current = next;
+              }
+              setProfileSyncStatus("error");
+              toast.error("Failed to sync profile to cloud.", {
+                id: "user-data-sync-error",
+              });
+              return;
+            }
+
+            lastSyncedProfileRef.current = omitHomeStation
+              ? serializeProfileSnapshot({
+                  favorites: next.normalizedFavorites,
+                  visited: next.safeVisited,
+                  visitedPrefectures: next.safePrefectures,
+                  visitedDates: next.normalizedVisitedDates,
+                  destinationRatings: next.normalizedRatings,
+                  homeStation:
+                    lastSyncedSnapshot?.homeStation ?? next.savedHomeStation,
+                })
+              : next.snapshot;
+            if (!pendingProfileWriteRef.current) {
+              setProfileSyncStatus("ready");
+            }
+            const syncedDate = getDatePart(updatedAt);
+            if (syncedDate) {
+              setLastSyncedDate?.(syncedDate);
+            }
+          }
+        } finally {
+          if (activeProfileWriteTokenRef.current === flushToken) {
+            activeProfileWriteTokenRef.current = null;
+          }
         }
-      })();
+      };
+
+      flushProfileWritesRef.current = flushProfileWrites;
+      void flushProfileWrites();
     }, 1000);
 
     return () => {
@@ -1096,6 +1228,15 @@ export function useTripSync({
       (profileSyncStatus !== "error" && profileSyncStatus !== "origin_error")
     )
       return;
+    if (
+      profileSyncStatus === "error" &&
+      hydratedUserIdRef.current === user.id &&
+      pendingProfileWriteRef.current?.userId === user.id &&
+      flushProfileWritesRef.current
+    ) {
+      void flushProfileWritesRef.current();
+      return;
+    }
     pendingOriginRepairUserIdRef.current = null;
     setRetryProfileTrigger((prev: number) => prev + 1);
   };

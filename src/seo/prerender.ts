@@ -858,7 +858,7 @@ export function buildShellPage(shell: string, locale: PageLocale): string {
     shell,
     homeHead(locale),
     locale,
-    prerenderedHomeBody(locale),
+    `<noscript>${prerenderedHomeBody(locale)}</noscript>`,
   );
 }
 

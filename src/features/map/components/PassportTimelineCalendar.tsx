@@ -1,3 +1,6 @@
+import { useTranslation } from "react-i18next";
+import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
+import { formatPrefecture } from "@/shared/utils/placeLabels";
 import { useState, useMemo } from "react";
 import { Link } from "react-router-dom";
 import { useTripStore } from "@/shared/hooks/useTripStore";
@@ -34,6 +37,8 @@ interface ActivityEvent {
 
 export function PassportTimelineCalendar() {
   const { locale } = useLocale();
+  const { t } = useTranslation();
+  const ja = locale === "ja";
   const { visited, getVisitedDates, trips, lastSyncedDate } = useTripStore();
   const { places: catalogue } = useCatalogue({ need: "summary" });
 
@@ -78,7 +83,7 @@ export function PassportTimelineCalendar() {
           events.push({
             id: `visited-${vId}-${idx}`,
             type: "visited",
-            title: dest.name,
+            title: getLocalizedPlace(dest, locale).name,
             dateStr: dateStr,
             year,
             monthKey,
@@ -86,7 +91,10 @@ export function PassportTimelineCalendar() {
             heroImage: dest.heroImage,
             heroImageAlt: photoSubject(dest, locale) ?? dest.name,
             destinationId: dest.id,
-            subtitle: `${dest.prefecture}, Japan`,
+            subtitle:
+              locale === "ja"
+                ? formatPrefecture(dest.prefecture, locale)
+                : `${dest.prefecture}, Japan`,
           });
         });
       }
@@ -115,14 +123,17 @@ export function PassportTimelineCalendar() {
           dateStr: trip.startDate,
           year,
           monthKey,
-          subtitle: `${trip.stops.length} stop${trip.stops.length === 1 ? "" : "s"}`,
+          subtitle:
+            locale === "ja"
+              ? `${trip.stops.length}か所`
+              : `${trip.stops.length} stop${trip.stops.length === 1 ? "" : "s"}`,
           tripId: trip.id,
         });
       }
     });
 
     return events;
-  }, [visited, getVisitedDates, trips, lastSyncedDate, catalogue, locale]);
+  }, [visited, getVisitedDates, trips, lastSyncedDate, catalogue, locale, t]);
 
   // Filter events
   const filteredEvents = useMemo(() => {
@@ -166,10 +177,10 @@ export function PassportTimelineCalendar() {
   };
 
   const getMonthName = (mKey: string) => {
-    if (mKey === "Undated") return "General / Undated";
+    if (mKey === "Undated") return t("travelLog.generalUndated");
     const [y, m] = mKey.split("-");
     const d = new Date(Number(y), Number(m) - 1, 1);
-    return d.toLocaleDateString("en-US", { month: "long" });
+    return d.toLocaleDateString(ja ? "ja-JP" : "en-US", { month: "long" });
   };
 
   return (
@@ -179,11 +190,10 @@ export function PassportTimelineCalendar() {
         <div>
           <h2 className="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-2.5">
             <Clock className="w-6 h-6 text-emerald-700 dark:text-emerald-300" />
-            Travel Activity Log
+            {t("travelLog.travelActivityLog")}
           </h2>
           <p className="text-slate-600 dark:text-slate-300 text-sm mt-1">
-            Expand any year to view monthly visits & itinerary activities across
-            Japan
+            {t("travelLog.timelineHint")}
           </p>
         </div>
 
@@ -197,7 +207,7 @@ export function PassportTimelineCalendar() {
                 : "text-slate-500 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white"
             }`}
           >
-            All ({allEvents.length})
+            {t("travelLog.all")} ({allEvents.length})
           </button>
           <button
             onClick={() => setFilterType("visited")}
@@ -207,7 +217,7 @@ export function PassportTimelineCalendar() {
                 : "text-slate-500 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white"
             }`}
           >
-            Visited ({visited.length})
+            {t("travelLog.visited")} ({visited.length})
           </button>
           <button
             onClick={() => setFilterType("trips")}
@@ -217,7 +227,7 @@ export function PassportTimelineCalendar() {
                 : "text-slate-500 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white"
             }`}
           >
-            Trips ({trips.length})
+            {t("travelLog.trips")} ({trips.length})
           </button>
         </div>
       </div>
@@ -227,11 +237,10 @@ export function PassportTimelineCalendar() {
         <div className="text-center py-10 bg-slate-50 dark:bg-slate-800/40 border border-dashed border-slate-200 dark:border-slate-800 rounded-2xl">
           <Compass className="w-10 h-10 text-slate-300 dark:text-slate-600 mx-auto mb-2" />
           <p className="text-sm font-semibold text-slate-700 dark:text-slate-300">
-            No activities recorded yet
+            {t("travelLog.noActivitiesRecordedYet")}
           </p>
           <p className="text-xs text-slate-500 dark:text-slate-300 mt-1">
-            Mark destinations as visited or create a trip itinerary to start
-            building your travel log!
+            {t("travelLog.startLog")}
           </p>
         </div>
       ) : (
@@ -271,17 +280,18 @@ export function PassportTimelineCalendar() {
                   <div className="flex items-center gap-3">
                     <div className="p-2 rounded-xl bg-emerald-100 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300 font-extrabold text-base shadow-sm">
                       <CalendarIcon className="w-5 h-5 inline mr-1" />
-                      {yearStr}
+                      {yearStr === "Undated"
+                        ? t("travelLog.generalUndated")
+                        : yearStr}
                     </div>
                     <div>
                       <h3 className="text-base font-extrabold text-slate-900 dark:text-white">
                         {yearStr === "Undated"
-                          ? "Undated Memories"
-                          : `${yearStr} Travel Activity`}
+                          ? t("travelLog.undatedMemories")
+                          : t("travelLog.year", { year: yearStr })}
                       </h3>
                       <p className="text-xs text-slate-500 dark:text-slate-300">
-                        {yearEventsCount} entry
-                        {yearEventsCount === 1 ? "" : "ies"} recorded
+                        {t("travelLog.records", { count: yearEventsCount })}
                       </p>
                     </div>
                   </div>
@@ -317,7 +327,7 @@ export function PassportTimelineCalendar() {
                               : "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700"
                           }`}
                         >
-                          All ({yearEventsCount})
+                          {t("travelLog.all")} ({yearEventsCount})
                         </button>
 
                         {monthKeys.map((mKey) => {
@@ -382,11 +392,13 @@ export function PassportTimelineCalendar() {
                                     : "bg-blue-500 text-white"
                                 }`}
                               >
-                                {ev.type === "visited" ? "Visited" : "Trip"}
+                                {ev.type === "visited"
+                                  ? t("travelLog.visited")
+                                  : t("travelLog.trip")}
                               </Badge>
                               {ev.dateStr && (
                                 <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-300 truncate">
-                                  {formatVisitedDate(ev.dateStr)}
+                                  {formatVisitedDate(ev.dateStr, locale)}
                                 </span>
                               )}
                             </div>

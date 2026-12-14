@@ -589,6 +589,7 @@ describe("KAI-68 prerender: localized home shell", () => {
     );
     expect(html).toContain(`<link rel="canonical" href="${SITE_URL}/ja/" />`);
     expect(html).toContain(`<meta property="og:locale" content="ja_JP" />`);
+    expect(html).toContain("<noscript><main");
     // The shell mount survives with prerendered no-JS homepage content.
     expect(html).toContain(`<div id="root">`);
     expect(html).toContain(`<h1 `);

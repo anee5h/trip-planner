@@ -1,3 +1,4 @@
+import { useCatalogue } from "@/shared/hooks/useCatalogue";
 import ModalDialog from "@/shared/components/ui/ModalDialog";
 import { useOptionalAuth } from "@/shared/hooks/useOptionalAuth";
 import { useOptionalAuthModal } from "@/shared/context/useOptionalAuthModal";
@@ -51,6 +52,14 @@ export function ItineraryPickerModal({
   const { i18n, t } = useTranslation();
   const auth = useOptionalAuth();
   const modal = useOptionalAuthModal();
+  const { places } = useCatalogue({
+    need: "summary",
+    enabled: isOpen && i18n.language === "ja",
+  });
+  const displayName = (dest: { id: string; name: string }) =>
+    i18n.language === "ja"
+      ? (places.find((place) => place.id === dest.id)?.nameJa ?? dest.name)
+      : dest.name;
   const locale = i18n.language === "ja" ? "ja" : "en";
   const { trips, addTrip, updateTrip } = useTripStore();
   const [isCreating, setIsCreating] = useState(false);
@@ -159,9 +168,9 @@ export function ItineraryPickerModal({
               type: "destination",
               destinationId: dest.id,
             });
-            addedNames.push(dest.name);
+            addedNames.push(displayName(dest));
           } else {
-            existingNames.push(dest.name);
+            existingNames.push(displayName(dest));
           }
         });
 
@@ -212,7 +221,10 @@ export function ItineraryPickerModal({
         updateTrip(currentTrip.id, { stops: updated.stops });
 
         toast.success(
-          t("guestSave.added", { name: dest.name, title: currentTrip.title }),
+          t("guestSave.added", {
+            name: displayName(dest),
+            title: currentTrip.title,
+          }),
           {
             id: "itinerary-add-success",
             duration: 4000,
@@ -241,7 +253,7 @@ export function ItineraryPickerModal({
     const defaultTitle =
       payload.type === "destination"
         ? locale === "ja"
-          ? `${payload.destination.name}への旅`
+          ? `${displayName(payload.destination)}への旅`
           : `Trip to ${payload.destination.name}`
         : payload.type === "destination_pair"
           ? payload.group.title[locale]
@@ -371,7 +383,7 @@ export function ItineraryPickerModal({
       ? payload.plan.title[locale]
       : payload.type === "destination_pair"
         ? payload.group.title[locale]
-        : payload.destination.name;
+        : displayName(payload.destination);
 
   return createPortal(
     <ModalDialog

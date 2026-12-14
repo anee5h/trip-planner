@@ -13,7 +13,7 @@ import {
   DestinationDetailBeforeYouGo,
 } from "./DestinationDetailLogistics";
 import DestinationShareDialog from "./components/DestinationShareDialog";
-import { useState, useEffect, useMemo, useRef } from "react";
+import { lazy, Suspense, useState, useEffect, useMemo, useRef } from "react";
 import { ImageFallback } from "@/shared/components/brand/ImageFallback";
 import { useTranslation } from "react-i18next";
 import { useOptionalTripContext } from "@/shared/context/TripContext";
@@ -300,12 +300,13 @@ export type GroundMode = "train" | "shinkansen" | "bus" | "car" | "my_car";
 export type WikipediaPanelState =
   "idle" | "loading" | "success" | "unavailable" | "error";
 
+const HubMap = lazy(() => import("./components/DestinationMap"));
 export type DetailTabId = "overview" | "cost" | "plan" | "map";
 const DETAIL_TAB_FOR_SECTION: Record<string, DetailTabId> = {
   overview: "overview",
   "before-you-go": "cost",
   "plan-this-trip": "plan",
-  "top-sights": "map",
+  "top-sights": "overview",
   "go-next": "map",
   "related-places": "map",
 };
@@ -1505,6 +1506,35 @@ export default function DestinationDetails() {
   };
 
   const [activeTab, setActiveTab] = useState<DetailTabId>("overview");
+  const hubMapPlaces = useMemo(() => {
+    if (
+      !relationshipCatalogueReady ||
+      destination?.role !== "hub" ||
+      activeTab !== "map"
+    )
+      return [];
+    const hubs = nearbyHubs.slice(0, 6);
+    const places = [
+      ...childDestinations,
+      ...hubs,
+      ...hubs.flatMap((hub) =>
+        DestinationRelationshipService.getChildDestinations(hub.id).filter(
+          (place) => isPlaceAvailableInLocale(place, locale),
+        ),
+      ),
+    ];
+    return Array.from(
+      new Map(places.map((place) => [place.id, place])).values(),
+    );
+  }, [
+    relationshipCatalogueReady,
+    destination,
+    activeTab,
+    nearbyHubs,
+    childDestinations,
+    locale,
+  ]);
+
   const [heroElement, setHeroElement] = useState<HTMLDivElement | null>(null);
   const [stickyTop, setStickyTop] = useState<number | null>(null);
   // A new destination starts on Overview; the page instance is reused when
@@ -1700,28 +1730,35 @@ export default function DestinationDetails() {
   // hours, so Japanese shows hero hours only when it is derived from them.
   const placeHours =
     locale === "ja" && destination.openingHoursJa ? undefined : placeHoursText;
-  const placeEntryComponent = isPlace
-    ? calculateTripEstimateForVisit({
-        dest: destination,
-        mode: "train",
-        partySize,
-        visitDate: estimateVisitDate,
-        admissionSelection: activeAdmissionSelection,
-        duration,
-      }).components.find((item) => item.evidence.scope === "admission")
-    : undefined;
-  // Only a reviewed admission fact is shown as the entry fee. A category
-  // default or modelled estimate is not this place's fee, and a zero is never
-  // read as free.
+  const placeEntryComponent =
+    isPlace || destination.admission
+      ? calculateTripEstimateForVisit({
+          dest: destination,
+          mode: "train",
+          partySize,
+          visitDate: estimateVisitDate,
+          admissionSelection: activeAdmissionSelection,
+          duration,
+        }).components.find((item) => item.evidence.scope === "admission")
+      : undefined;
+  // Only a reviewed general-entry admission fact is shown as the hero entry
+  // fee. Scoped/partial passes (e.g. main_site_only, open_area, per_activity)
+  // stay in the full cost breakdown where their coverage is explained.
   const placeEntry = (() => {
     const component = placeEntryComponent;
     if (!component) return undefined;
+    const scope = destination.admission?.scope;
+    const isGeneralScope =
+      !scope || scope === "general_entry" || scope === "whole_area";
     if (component.evidence.state === "verified_free")
-      return { label: t("destination.heroFacts.free"), estimated: false };
-    // KAI-464: verified only when the admission state is verified. Variable,
-    // documented-estimate and model amounts stay out of the headline; the
-    // planner and cost breakdown still show them with their evidence.
-    const verified = component.evidence.state === "verified_paid";
+      return isGeneralScope
+        ? { label: t("destination.heroFacts.free"), estimated: false }
+        : undefined;
+    if (!isGeneralScope) return undefined;
+    const variable =
+      component.evidence.state === "variable_price" &&
+      component.evidence.derivation === "source_fact";
+    const verified = component.evidence.state === "verified_paid" || variable;
     if (
       !verified ||
       component.cost.kind !== "bounded" ||
@@ -1730,7 +1767,7 @@ export default function DestinationDetails() {
       return undefined;
     const range = formatJPYRange([component.cost.min, component.cost.max]);
     return {
-      label: `${range} ${t("destination.heroFacts.costForParty", { count: partySize })}`,
+      label: `${t("destination.heroFacts.entry")} · ${range} ${t("destination.heroFacts.costForParty", { count: partySize })}${variable ? t("travelLog.variable") : ""}`,
       estimated: false,
     };
   })();
@@ -2219,6 +2256,21 @@ export default function DestinationDetails() {
               isWikiExpanded={isWikiExpanded}
               isWikiLoading={isWikiLoading}
             />
+            <DestinationDetailHubDiscovery
+              hasHubDiscovery={hasHubDiscovery}
+              locale={locale}
+              localizedDestination={localizedDestination}
+              destination={destination}
+              composedDetailRails={composedDetailRails}
+              partySize={partySize}
+              estimateVisitDate={estimateVisitDate}
+              childCount={childCount}
+              activeCarMode={activeCarMode}
+              activePublicModes={activePublicModes}
+              copy={copy}
+              childDestinations={childDestinations}
+              areaGroups={areaGroups}
+            />
             {placeParent && (
               <Link
                 to={{
@@ -2322,21 +2374,17 @@ export default function DestinationDetails() {
               aria-labelledby="detail-tab-map"
               className="space-y-6 sm:space-y-8"
             >
-              <DestinationDetailHubDiscovery
-                hasHubDiscovery={hasHubDiscovery}
-                locale={locale}
-                localizedDestination={localizedDestination}
-                destination={destination}
-                composedDetailRails={composedDetailRails}
-                partySize={partySize}
-                estimateVisitDate={estimateVisitDate}
-                childCount={childCount}
-                activeCarMode={activeCarMode}
-                activePublicModes={activePublicModes}
-                copy={copy}
-                childDestinations={childDestinations}
-                areaGroups={areaGroups}
-              />
+              {hubMapPlaces.length > 0 && (
+                <Suspense fallback={<div className="h-80" />}>
+                  <HubMap
+                    destinations={hubMapPlaces}
+                    locale={locale}
+                    carMode={activeCarMode}
+                    publicModes={activePublicModes}
+                    className="h-[360px] w-full overflow-hidden rounded-card sm:h-[460px]"
+                  />
+                </Suspense>
+              )}
               <DestinationDetailGoNext
                 hasGoNext={hasGoNext}
                 locale={locale}

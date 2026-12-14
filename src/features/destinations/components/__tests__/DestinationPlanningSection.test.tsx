@@ -268,15 +268,17 @@ describe("DestinationPlanningSection", () => {
     expect(saved.at(-1)).not.toHaveProperty("admissionSelection");
   });
 
-  it("points saved-origin travellers to the canonical cost breakdown", () => {
+  it("points travellers with a saved origin to the travel cost breakdown", () => {
     const notice = getPlannerTransportScopeNotice("en", true);
-    expect(notice).toContain("excludes travel to the first stop");
-    expect(notice).toContain("canonical trip-cost scope");
+    expect(notice).toContain("starts at the first stop");
+    expect(notice).toContain(
+      "cost breakdown for travel from your starting point",
+    );
   });
 
   it("keeps the Japanese origin notice aligned with the breakdown", () => {
     const notice = getPlannerTransportScopeNotice("ja", true);
-    expect(notice).toContain("費用内訳で旅行全体の費用範囲を確認できます");
+    expect(notice).toContain("出発地からの交通費は費用内訳で確認できます");
   });
 
   it("does not imply origin cost when no origin is saved, in EN and JA", () => {

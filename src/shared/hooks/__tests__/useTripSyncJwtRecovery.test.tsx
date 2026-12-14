@@ -108,6 +108,7 @@ interface HarnessValue {
   sync: UseTripSyncReturn;
   favorites: string[];
   visited: string[];
+  setVisited: Dispatch<SetStateAction<string[]>>;
   setFavorites: Dispatch<SetStateAction<string[]>>;
 }
 
@@ -148,7 +149,7 @@ function Harness({ user }: { user: User | null }) {
     setDestinationRatings,
   });
 
-  latest = { sync, favorites, visited, setFavorites };
+  latest = { sync, favorites, visited, setFavorites, setVisited };
   return null;
 }
 
@@ -359,6 +360,290 @@ describe("useTripSync JWT-future recovery — hydration", () => {
 });
 
 describe("useTripSync JWT-future recovery — profile save", () => {
+  it("does not overwrite cloud bookmarks when only a visit changes", async () => {
+    mocks.maybeSingle.mockResolvedValueOnce({ data: CLOUD_ROW, error: null });
+    await act(async () => {
+      render(user);
+      await Promise.resolve();
+    });
+    await act(async () => {
+      latest.setVisited(["disneysea"]);
+    });
+    await act(async () => {
+      vi.advanceTimersByTime(1100);
+      await Promise.resolve();
+    });
+    expect(mocks.upsert.mock.calls[0][0]).toMatchObject({
+      visited: expect.arrayContaining(["disneysea"]),
+    });
+    expect(mocks.upsert.mock.calls[0][0]).not.toHaveProperty("favorites");
+  });
+
+  it("sends the removed bookmark when a bookmark is added, then removed with a visit before the first write returns", async () => {
+    mocks.maybeSingle.mockResolvedValueOnce({ data: CLOUD_ROW, error: null });
+    let resolveFirstWrite!: (value: { data: null; error: null }) => void;
+    const firstWritePromise = new Promise<{ data: null; error: null }>(
+      (resolve) => {
+        resolveFirstWrite = resolve;
+      },
+    );
+    mocks.upsert
+      .mockReturnValueOnce(firstWritePromise)
+      .mockResolvedValueOnce({ data: null, error: null });
+
+    await act(async () => {
+      render(user);
+      await Promise.resolve();
+    });
+
+    // Step 1: add disneysea and start the first profile write (still pending).
+    await act(async () => {
+      latest.setFavorites(["kyoto-city", "disneysea"]);
+    });
+    await act(async () => {
+      vi.advanceTimersByTime(1100);
+      await Promise.resolve();
+    });
+    expect(mocks.upsert).toHaveBeenCalledTimes(1);
+    expect(mocks.upsert.mock.calls[0][0]).toMatchObject({
+      favorites: ["kyoto-city", "disneysea"],
+    });
+
+    // Step 2: remove disneysea and record a visit while the first write is still in flight.
+    await act(async () => {
+      latest.setFavorites(["kyoto-city"]);
+      latest.setVisited(["disneysea"]);
+    });
+    await act(async () => {
+      vi.advanceTimersByTime(1100);
+      await Promise.resolve();
+    });
+    // Serialized: second write waits until the first write completes.
+    expect(mocks.upsert).toHaveBeenCalledTimes(1);
+
+    // Step 3: first write returns; queued second write runs and MUST include the removed favorite.
+    await act(async () => {
+      resolveFirstWrite({ data: null, error: null });
+      await Promise.resolve();
+      await Promise.resolve();
+    });
+
+    expect(mocks.upsert).toHaveBeenCalledTimes(2);
+    expect(mocks.upsert.mock.calls[1][0]).toMatchObject({
+      favorites: ["kyoto-city"],
+      visited: expect.arrayContaining(["disneysea"]),
+    });
+    expect(latest.sync.profileSyncStatus).toBe("ready");
+  });
+
+  it("omits stale home_station from a queued visit write while persistSelectedOrigin is in flight", async () => {
+    mocks.maybeSingle.mockResolvedValueOnce({ data: CLOUD_ROW, error: null });
+    let resolveBookmarkWrite!: (value: { data: null; error: null }) => void;
+    let resolveOriginWrite!: (value: { data: null; error: null }) => void;
+    const bookmarkWrite = new Promise<{ data: null; error: null }>(
+      (resolve) => {
+        resolveBookmarkWrite = resolve;
+      },
+    );
+    const originWrite = new Promise<{ data: null; error: null }>((resolve) => {
+      resolveOriginWrite = resolve;
+    });
+    mocks.upsert
+      .mockReturnValueOnce(bookmarkWrite)
+      .mockReturnValueOnce(originWrite)
+      .mockResolvedValueOnce({ data: null, error: null });
+
+    await act(async () => {
+      render(user);
+      await Promise.resolve();
+    });
+
+    // Step 1: start a bookmark write (still in flight).
+    await act(async () => {
+      latest.setFavorites(["kyoto-city", "disneysea"]);
+    });
+    await act(async () => {
+      vi.advanceTimersByTime(1100);
+      await Promise.resolve();
+    });
+
+    // Step 2: queue a visit save with the old home_station ("Kyoto Station").
+    await act(async () => {
+      latest.setVisited(["disneysea"]);
+    });
+    await act(async () => {
+      vi.advanceTimersByTime(1100);
+      await Promise.resolve();
+    });
+
+    // Step 3: user selects a new origin before the bookmark write finishes.
+    const originPromise = latest.sync.persistSelectedOrigin({
+      label: "Nakayama Station",
+      coordinates: { lat: 35.514, lng: 139.539 },
+      source: "station",
+    });
+
+    // Step 4: bookmark write finishes and releases the queued visit write while origin write is still pending.
+    await act(async () => {
+      resolveBookmarkWrite({ data: null, error: null });
+      await Promise.resolve();
+      await Promise.resolve();
+    });
+
+    expect(mocks.upsert).toHaveBeenCalledTimes(3);
+    expect(mocks.upsert.mock.calls[1][0]).toMatchObject({
+      home_station: "Nakayama Station",
+    });
+    expect(mocks.upsert.mock.calls[2][0]).toMatchObject({
+      visited: expect.arrayContaining(["disneysea"]),
+    });
+    expect(mocks.upsert.mock.calls[2][0]).not.toHaveProperty("home_station");
+
+    await act(async () => {
+      resolveOriginWrite({ data: null, error: null });
+      await originPromise;
+    });
+  });
+
+  it("retries queued profile edits on save error instead of wiping them with cloud hydration", async () => {
+    mocks.maybeSingle.mockResolvedValueOnce({ data: CLOUD_ROW, error: null });
+    let resolveFirstWrite!: (value: {
+      data: null;
+      error: { code: string; message: string };
+    }) => void;
+    const firstWrite = new Promise<{
+      data: null;
+      error: { code: string; message: string };
+    }>((resolve) => {
+      resolveFirstWrite = resolve;
+    });
+    mocks.upsert
+      .mockReturnValueOnce(firstWrite)
+      .mockResolvedValueOnce({ data: null, error: null });
+
+    await act(async () => {
+      render(user);
+      await Promise.resolve();
+    });
+
+    // Step 1: start a bookmark save.
+    await act(async () => {
+      latest.setFavorites(["kyoto-city", "nara-city"]);
+    });
+    await act(async () => {
+      vi.advanceTimersByTime(1100);
+      await Promise.resolve();
+    });
+
+    // Step 2: queue a visit while the first write is pending.
+    await act(async () => {
+      latest.setVisited(["disneysea"]);
+    });
+    await act(async () => {
+      vi.advanceTimersByTime(1100);
+      await Promise.resolve();
+    });
+
+    // Step 3: first write fails.
+    await act(async () => {
+      resolveFirstWrite({
+        data: null,
+        error: { code: "NETWORK_ERROR", message: "offline" },
+      });
+      await Promise.resolve();
+      await Promise.resolve();
+    });
+    expect(latest.sync.profileSyncStatus).toBe("error");
+    expect(mocks.maybeSingle).toHaveBeenCalledTimes(1);
+
+    // Step 4: user clicks Retry -> flushes the queued visit instead of re-hydrating over it.
+    await act(async () => {
+      latest.sync.retryProfileHydration();
+      await Promise.resolve();
+      await Promise.resolve();
+    });
+
+    expect(mocks.maybeSingle).toHaveBeenCalledTimes(1);
+    expect(mocks.upsert).toHaveBeenCalledTimes(2);
+    expect(mocks.upsert.mock.calls[1][0]).toMatchObject({
+      favorites: ["kyoto-city", "nara-city"],
+      visited: expect.arrayContaining(["disneysea"]),
+    });
+    expect(latest.sync.profileSyncStatus).toBe("ready");
+  });
+
+  it("omits unchanged visit fields when retrying a failed bookmark-only save", async () => {
+    mocks.maybeSingle.mockResolvedValueOnce({ data: CLOUD_ROW, error: null });
+    mocks.upsert
+      .mockResolvedValueOnce({
+        data: null,
+        error: { code: "NETWORK_ERROR", message: "offline" },
+      })
+      .mockResolvedValueOnce({ data: null, error: null });
+
+    await act(async () => {
+      render(user);
+      await Promise.resolve();
+    });
+
+    await act(async () => {
+      latest.setFavorites(["kyoto-city", "nara-city"]);
+    });
+    await act(async () => {
+      vi.advanceTimersByTime(1100);
+      await Promise.resolve();
+      await Promise.resolve();
+    });
+    expect(latest.sync.profileSyncStatus).toBe("error");
+
+    await act(async () => {
+      latest.sync.retryProfileHydration();
+      await Promise.resolve();
+      await Promise.resolve();
+    });
+
+    expect(mocks.upsert).toHaveBeenCalledTimes(2);
+    expect(mocks.upsert.mock.calls[1][0]).toMatchObject({
+      favorites: ["kyoto-city", "nara-city"],
+    });
+    expect(mocks.upsert.mock.calls[1][0]).not.toHaveProperty("visited");
+    expect(mocks.upsert.mock.calls[1][0]).not.toHaveProperty(
+      "visited_prefectures",
+    );
+    expect(mocks.upsert.mock.calls[1][0]).not.toHaveProperty("visited_dates");
+    expect(mocks.upsert.mock.calls[1][0]).not.toHaveProperty(
+      "destination_ratings",
+    );
+    expect(latest.sync.profileSyncStatus).toBe("ready");
+  });
+
+  it("includes visited_dates when unmarking an undated visit so cloud dates do not resurrect it", async () => {
+    mocks.maybeSingle.mockResolvedValueOnce({
+      data: { ...CLOUD_ROW, visited: ["sapporo-city"], visited_dates: {} },
+      error: null,
+    });
+    mocks.upsert.mockResolvedValueOnce({ data: null, error: null });
+
+    await act(async () => {
+      render(user);
+      await Promise.resolve();
+    });
+
+    await act(async () => {
+      latest.setVisited([]);
+    });
+    await act(async () => {
+      vi.advanceTimersByTime(1100);
+      await Promise.resolve();
+    });
+
+    expect(mocks.upsert).toHaveBeenCalledTimes(1);
+    expect(mocks.upsert.mock.calls[0][0]).toMatchObject({
+      visited: [],
+      visited_dates: {},
+    });
+    expect(mocks.upsert.mock.calls[0][0]).not.toHaveProperty("favorites");
+  });
   it("recovers a transient PGRST303 on the user_data upsert", async () => {
     mocks.maybeSingle.mockResolvedValueOnce({ data: CLOUD_ROW, error: null });
     mocks.upsert

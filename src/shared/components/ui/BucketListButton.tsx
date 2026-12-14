@@ -73,8 +73,8 @@ export function BucketListButton({
     ? removeLabel || t("ui.onBucketList")
     : addLabel || t("ui.bucketList");
   const currentAriaLabel = active
-    ? removeLabel || "Remove from bucket list"
-    : addLabel || "Add to bucket list";
+    ? removeLabel || t("travelLog.removeFromBucketList")
+    : addLabel || t("travelLog.addToBucketList");
 
   if (variant === "button") {
     return (
