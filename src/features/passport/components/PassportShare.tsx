@@ -1,3 +1,4 @@
+import { MEGURUTO_MARK_PATH } from "@/shared/components/brand/markPath";
 import { useEffect, useState, type RefObject } from "react";
 import { useTranslation } from "react-i18next";
 import { Download, Share2 } from "lucide-react";
@@ -8,9 +9,6 @@ async function renderMap(
   heading: string,
 ) {
   if (!svg) throw new Error("Missing map");
-  const logo = new Image();
-  logo.src = "/favicon.svg";
-  await logo.decode();
   const canvas = document.createElement("canvas");
   canvas.width = 1080;
   canvas.height = 1350;
@@ -18,7 +16,19 @@ async function renderMap(
   if (!ctx) throw new Error("Canvas unavailable");
   ctx.fillStyle = "#0f172a";
   ctx.fillRect(0, 0, 1080, 1350);
-  ctx.drawImage(logo, 64, 56, 80, 80);
+  // Draw the bundled brand mark even when the traveler has lost connectivity.
+  ctx.save();
+  ctx.translate(64, 56);
+  ctx.scale(80 / 64, 80 / 64);
+  ctx.fillStyle = "#243C58";
+  ctx.beginPath();
+  ctx.roundRect(0, 0, 64, 64, 14);
+  ctx.fill();
+  ctx.translate(5, 52);
+  ctx.scale(0.054, -0.054);
+  ctx.fillStyle = "#fff";
+  ctx.fill(new Path2D(MEGURUTO_MARK_PATH));
+  ctx.restore();
   ctx.fillStyle = "#fff";
   ctx.font = "bold 44px sans-serif";
   ctx.fillText("Meguruto", 164, 112);

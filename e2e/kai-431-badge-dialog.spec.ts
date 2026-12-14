@@ -165,6 +165,7 @@ test("Japanese Passport shows progress and shares a count without private detail
       value: () => false,
     }),
   );
+  await page.context().setOffline(true);
   await page.getByRole("button", { name: "シェア", exact: true }).click();
   const preview = page.getByRole("img", { name: "訪れた都道府県" });
   await expect(preview).toBeVisible();
@@ -216,6 +217,7 @@ test("Japanese Passport shows progress and shares a count without private detail
   const download = page.waitForEvent("download");
   await page.getByRole("link", { name: "地図を画像で保存" }).click();
   expect((await download).suggestedFilename()).toBe("meguruto-japan.png");
+  await page.context().setOffline(false);
   await page.getByRole("button", { name: "バッジ", exact: true }).click();
   await page.getByRole("button", { name: "鉄道の旅", exact: true }).click();
   await expect(page.getByRole("dialog")).toContainText(
