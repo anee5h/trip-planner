@@ -616,6 +616,34 @@ describe("useTripSync JWT-future recovery — profile save", () => {
     );
     expect(latest.sync.profileSyncStatus).toBe("ready");
   });
+
+  it("includes visited_dates when unmarking an undated visit so cloud dates do not resurrect it", async () => {
+    mocks.maybeSingle.mockResolvedValueOnce({
+      data: { ...CLOUD_ROW, visited: ["sapporo-city"], visited_dates: {} },
+      error: null,
+    });
+    mocks.upsert.mockResolvedValueOnce({ data: null, error: null });
+
+    await act(async () => {
+      render(user);
+      await Promise.resolve();
+    });
+
+    await act(async () => {
+      latest.setVisited([]);
+    });
+    await act(async () => {
+      vi.advanceTimersByTime(1100);
+      await Promise.resolve();
+    });
+
+    expect(mocks.upsert).toHaveBeenCalledTimes(1);
+    expect(mocks.upsert.mock.calls[0][0]).toMatchObject({
+      visited: [],
+      visited_dates: {},
+    });
+    expect(mocks.upsert.mock.calls[0][0]).not.toHaveProperty("favorites");
+  });
   it("recovers a transient PGRST303 on the user_data upsert", async () => {
     mocks.maybeSingle.mockResolvedValueOnce({ data: CLOUD_ROW, error: null });
     mocks.upsert

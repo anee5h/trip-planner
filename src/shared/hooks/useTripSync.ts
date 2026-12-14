@@ -974,6 +974,21 @@ export function useTripSync({
               originMutationInFlight ||
               next.savedHomeStation !== latestSavedHomeStationRef.current;
 
+            const visitedChanged =
+              !lastSyncedSnapshot ||
+              JSON.stringify(lastSyncedSnapshot.visited) !==
+                JSON.stringify(next.safeVisited);
+            const visitedPrefecturesChanged =
+              !lastSyncedSnapshot ||
+              visitedChanged ||
+              JSON.stringify(lastSyncedSnapshot.visitedPrefectures) !==
+                JSON.stringify(next.safePrefectures);
+            const visitedDatesChanged =
+              !lastSyncedSnapshot ||
+              visitedChanged ||
+              JSON.stringify(lastSyncedSnapshot.visitedDates) !==
+                JSON.stringify(next.normalizedVisitedDates);
+
             const payload = {
               id: next.userId,
               // Only send fields changed since the last acknowledged snapshot so
@@ -983,21 +998,13 @@ export function useTripSync({
                 JSON.stringify(next.normalizedFavorites)
                 ? {}
                 : { favorites: next.normalizedFavorites }),
-              ...(lastSyncedSnapshot &&
-              JSON.stringify(lastSyncedSnapshot.visited) ===
-                JSON.stringify(next.safeVisited)
-                ? {}
-                : { visited: next.safeVisited }),
-              ...(lastSyncedSnapshot &&
-              JSON.stringify(lastSyncedSnapshot.visitedPrefectures) ===
-                JSON.stringify(next.safePrefectures)
-                ? {}
-                : { visited_prefectures: next.safePrefectures }),
-              ...(lastSyncedSnapshot &&
-              JSON.stringify(lastSyncedSnapshot.visitedDates) ===
-                JSON.stringify(next.normalizedVisitedDates)
-                ? {}
-                : { visited_dates: next.normalizedVisitedDates }),
+              ...(visitedChanged ? { visited: next.safeVisited } : {}),
+              ...(visitedPrefecturesChanged
+                ? { visited_prefectures: next.safePrefectures }
+                : {}),
+              ...(visitedDatesChanged
+                ? { visited_dates: next.normalizedVisitedDates }
+                : {}),
               ...(lastSyncedSnapshot &&
               JSON.stringify(lastSyncedSnapshot.destinationRatings) ===
                 JSON.stringify(next.normalizedRatings)
