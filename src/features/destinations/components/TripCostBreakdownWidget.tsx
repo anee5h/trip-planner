@@ -355,23 +355,22 @@ export function TripCostBreakdownWidget({
   const accommodationAllowanceRange: [number, number] = accommodationRange ?? [
     0, 0,
   ];
-  const visiblePartyRanges = planCostBreakdown
+  const nonMealVisiblePartyRanges = planCostBreakdown
     ? [
         ...(originTransportRange ? [originTransportRange] : []),
         ...(localTransportRange ? [localTransportRange] : []),
         ...(admissionRange ? [admissionRange] : []),
-        ...(defaultMealsRange ? [defaultMealsRange] : []),
         ...(hasAccommodationAllowance ? [accommodationAllowanceRange] : []),
       ]
     : [];
-  const effectiveVisiblePartyRanges = planCostBreakdown
+  const visiblePartyRanges = planCostBreakdown
     ? [
-        ...(originTransportRange ? [originTransportRange] : []),
-        ...(localTransportRange ? [localTransportRange] : []),
-        ...(admissionRange ? [admissionRange] : []),
-        ...(mealsRange ? [mealsRange] : []),
-        ...(hasAccommodationAllowance ? [accommodationAllowanceRange] : []),
+        ...nonMealVisiblePartyRanges,
+        ...(defaultMealsRange ? [defaultMealsRange] : []),
       ]
+    : [];
+  const effectiveVisiblePartyRanges = planCostBreakdown
+    ? [...nonMealVisiblePartyRanges, ...(mealsRange ? [mealsRange] : [])]
     : [];
   // KAI-217B round-5: localized scope names for the missing-component list.
   const scopeLabel = (scope: string): string => {
@@ -518,42 +517,6 @@ export function TripCostBreakdownWidget({
             [0, 0],
           )))
     : engineTotal;
-  const totalRange: [number, number] | undefined = baseTotalRange
-    ? applyMealDelta(baseTotalRange)
-    : undefined;
-  const adjustedKnownSubtotal: [number, number] | undefined =
-    planCostBreakdown?.completeness === "partial"
-      ? applyMealDelta(planCostBreakdown.knownSubtotal)
-      : !planCostBreakdown && engineResult?.completeness === "partial"
-        ? applyMealDelta(engineResult.knownSubtotal)
-        : undefined;
-  const adjustedPartialPlanLabel: string | undefined =
-    planCostBreakdown?.completeness === "partial" && adjustedKnownSubtotal
-      ? `${t("planner.budgetEstimate.knownSubtotal")} ${formatLocalizedJPYRange(
-          adjustedKnownSubtotal,
-          locale,
-        )}`
-      : partialPlanLabel;
-  const adjustedEnginePartialLabel: string | undefined =
-    !planCostBreakdown &&
-    engineResult?.completeness === "partial" &&
-    adjustedKnownSubtotal
-      ? `${t("planner.budgetEstimate.knownSubtotal")} ${formatLocalizedJPYRange(
-          adjustedKnownSubtotal,
-          locale,
-        )}`
-      : enginePartialLabel;
-  const adjustedExpandedPartialSubtotal: [number, number] | undefined =
-    adjustedKnownSubtotal
-      ? displayRange(adjustedKnownSubtotal)
-      : expandedPartialSubtotal;
-  const adjustedExpandedPartialLabel: string | undefined =
-    adjustedExpandedPartialSubtotal
-      ? `${t("planner.budgetEstimate.knownSubtotal")} ${formatLocalizedJPYRange(
-          adjustedExpandedPartialSubtotal,
-          locale,
-        )}`
-      : expandedPartialLabel;
   const rawBaseForSplit =
     baseTotalRange ??
     (planCostBreakdown?.completeness === "partial"
@@ -568,22 +531,90 @@ export function TripCostBreakdownWidget({
           Math.max(0, rawBaseForSplit[1] - defaultMealsRange[1]),
         ]
       : undefined;
-  const displayedTotalRange: [number, number] | undefined =
-    viewMode === "party"
-      ? totalRange
-      : planCostBreakdown
-        ? effectiveVisiblePartyRanges
+  const hasNonMealPricedCost =
+    nonMealSubtotal !== undefined &&
+    (nonMealSubtotal[0] > 0 || nonMealSubtotal[1] > 0);
+  // Unknown is not zero: if meals were the only priced component and the user
+  // excludes them, do not render ¥0 or "Known subtotal ¥0".
+  const noRemainingNumericCost =
+    Boolean(defaultMealsRange) && !mealsIncluded && !hasNonMealPricedCost;
+  const hasEffectiveKnownCost = hasKnownCost && !noRemainingNumericCost;
+  const totalRange: [number, number] | undefined =
+    baseTotalRange && !noRemainingNumericCost
+      ? applyMealDelta(baseTotalRange)
+      : undefined;
+  const adjustedKnownSubtotal: [number, number] | undefined =
+    noRemainingNumericCost
+      ? undefined
+      : planCostBreakdown?.completeness === "partial"
+        ? applyMealDelta(planCostBreakdown.knownSubtotal)
+        : !planCostBreakdown && engineResult?.completeness === "partial"
+          ? applyMealDelta(engineResult.knownSubtotal)
+          : undefined;
+  const adjustedPartialPlanLabel: string | undefined = noRemainingNumericCost
+    ? undefined
+    : planCostBreakdown?.completeness === "partial" && adjustedKnownSubtotal
+      ? `${t("planner.budgetEstimate.knownSubtotal")} ${formatLocalizedJPYRange(
+          adjustedKnownSubtotal,
+          locale,
+        )}`
+      : partialPlanLabel;
+  const adjustedEnginePartialLabel: string | undefined = noRemainingNumericCost
+    ? undefined
+    : !planCostBreakdown &&
+        engineResult?.completeness === "partial" &&
+        adjustedKnownSubtotal
+      ? `${t("planner.budgetEstimate.knownSubtotal")} ${formatLocalizedJPYRange(
+          adjustedKnownSubtotal,
+          locale,
+        )}`
+      : enginePartialLabel;
+  const adjustedExpandedPartialSubtotal: [number, number] | undefined =
+    noRemainingNumericCost
+      ? undefined
+      : adjustedKnownSubtotal
+        ? displayRange(adjustedKnownSubtotal)
+        : expandedPartialSubtotal;
+  const adjustedExpandedPartialLabel: string | undefined =
+    noRemainingNumericCost
+      ? undefined
+      : adjustedExpandedPartialSubtotal
+        ? `${t("planner.budgetEstimate.knownSubtotal")} ${formatLocalizedJPYRange(
+            adjustedExpandedPartialSubtotal,
+            locale,
+          )}`
+        : expandedPartialLabel;
+  const displayedNonMealSubtotal: [number, number] | undefined =
+    !nonMealSubtotal || !hasNonMealPricedCost
+      ? undefined
+      : viewMode === "perPerson" &&
+          planCostBreakdown &&
+          planCostBreakdown.completeness !== "partial"
+        ? nonMealVisiblePartyRanges
             .map(displayRange)
             .reduce<[number, number]>(
               (total, range) => [total[0] + range[0], total[1] + range[1]],
               [0, 0],
             )
-        : totalRange
-          ? [
-              Math.round(totalRange[0] / partySize),
-              Math.round(totalRange[1] / partySize),
-            ]
-          : undefined;
+        : displayRange(nonMealSubtotal);
+  const displayedTotalRange: [number, number] | undefined =
+    noRemainingNumericCost
+      ? undefined
+      : viewMode === "party"
+        ? totalRange
+        : planCostBreakdown
+          ? effectiveVisiblePartyRanges
+              .map(displayRange)
+              .reduce<[number, number]>(
+                (total, range) => [total[0] + range[0], total[1] + range[1]],
+                [0, 0],
+              )
+          : totalRange
+            ? [
+                Math.round(totalRange[0] / partySize),
+                Math.round(totalRange[1] / partySize),
+              ]
+            : undefined;
 
   const headerTitle = hasGeneratedPlan
     ? locale === "ja"
@@ -784,12 +815,16 @@ export function TripCostBreakdownWidget({
                   : // KAI-219A final N/A guard: a COMPLETE plan with no
                     // numeric cost claim (all-N/A) shows an honest
                     // non-numeric summary — never an overall ¥0.
-                    planCostBreakdown?.completeness === "complete" &&
-                      planCostBreakdown.hasNumericTotal === false
+                    (planCostBreakdown?.completeness === "complete" &&
+                        (planCostBreakdown.hasNumericTotal === false ||
+                          noRemainingNumericCost)) ||
+                      (!planCostBreakdown &&
+                        engineResult?.completeness === "complete" &&
+                        noRemainingNumericCost)
                     ? locale === "ja"
                       ? "対象となる料金項目なし"
                       : "No applicable priced components"
-                    : hasKnownCost
+                    : hasEffectiveKnownCost
                       ? formatTravellerEstimateRange(
                           totalRange,
                           estimateQuality,
@@ -965,12 +1000,16 @@ export function TripCostBreakdownWidget({
                     : // KAI-219A final N/A guard: a COMPLETE plan with no
                       // numeric cost claim shows the honest non-numeric
                       // summary — never an overall ¥0.
-                      planCostBreakdown?.completeness === "complete" &&
-                        planCostBreakdown.hasNumericTotal === false
+                      (planCostBreakdown?.completeness === "complete" &&
+                          (planCostBreakdown.hasNumericTotal === false ||
+                            noRemainingNumericCost)) ||
+                        (!planCostBreakdown &&
+                          engineResult?.completeness === "complete" &&
+                          noRemainingNumericCost)
                       ? locale === "ja"
                         ? "対象となる料金項目なし"
                         : "No applicable priced components"
-                      : hasKnownCost
+                      : hasEffectiveKnownCost
                         ? formatTravellerEstimateRange(
                             displayedTotalRange,
                             estimateQuality,
@@ -980,7 +1019,7 @@ export function TripCostBreakdownWidget({
                           ? "料金不明"
                           : "Cost unavailable"}
                 </div>
-                {defaultMealsRange && nonMealSubtotal && (
+                {defaultMealsRange && displayedNonMealSubtotal && (
                   <div
                     data-testid="meal-split-summary"
                     className="mt-1.5 flex flex-wrap gap-x-3 gap-y-0.5 text-[11px] text-slate-600 dark:text-slate-300"
@@ -990,7 +1029,7 @@ export function TripCostBreakdownWidget({
                         ? t("planner.budgetEstimate.travelEntryAndStay")
                         : t("planner.budgetEstimate.travelAndEntry")}{" "}
                       {formatLocalizedJPYRange(
-                        displayRange(nonMealSubtotal),
+                        displayedNonMealSubtotal,
                         locale,
                       )}
                     </span>
