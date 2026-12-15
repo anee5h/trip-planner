@@ -38,6 +38,7 @@ export function useDestinationCarRouteRefinement(
     readonly carMode: string | undefined;
     readonly homeStationCoords: { lat: number; lng: number } | null;
     readonly homeStationTransportZoneId: TransportZoneId | undefined;
+    readonly authScope?: "auth" | "guest";
   },
 ): CarRouteRefinement {
   const [routes, setRoutes] = useState<CarRoundTripRoute | undefined>(
@@ -46,7 +47,8 @@ export function useDestinationCarRouteRefinement(
   const [status, setStatus] = useState<CarRouteRefinementStatus>("idle");
   const [failureCode, setFailureCode] = useState<string | undefined>(undefined);
 
-  const { carMode, homeStationCoords, homeStationTransportZoneId } = options;
+  const { carMode, homeStationCoords, homeStationTransportZoneId, authScope } =
+    options;
   const carSelected =
     carMode === "my_car" ||
     carMode === "car" ||
@@ -89,6 +91,7 @@ export function useDestinationCarRouteRefinement(
       destination,
       homeStationCoords,
       getRoutableCarAccessAnchors(destination).map((anchor) => anchor.id),
+      authScope,
     );
     if (cached) {
       setRoutes(cached as CarRoundTripRoute);
@@ -140,7 +143,7 @@ export function useDestinationCarRouteRefinement(
       cancelled = true;
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [destination?.id, carSelected, homeStationCoords, destination]);
+  }, [destination?.id, carSelected, homeStationCoords, destination, authScope]);
 
   return { routes, status, failureCode };
 }

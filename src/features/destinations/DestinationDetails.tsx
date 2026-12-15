@@ -754,6 +754,7 @@ export default function DestinationDetails() {
       carMode: detailCarMode,
       homeStationCoords: homeStationCoords ?? null,
       homeStationTransportZoneId: homeStationTransportZoneId ?? undefined,
+      authScope: user ? "auth" : "guest",
     },
   );
 

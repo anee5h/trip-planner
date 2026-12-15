@@ -161,10 +161,24 @@ describe("CarRouteApiProvider", () => {
   });
 
   it("serves repeat identical requests from the bounded cache without refetching", async () => {
-    const fetchMock = fetchMockFor(
-      async () =>
-        new Response(JSON.stringify(canonicalBody()), { status: 200 }),
-    );
+    const fetchMock = fetchMockFor(async (_url, init) => {
+      const sent = JSON.parse(String(init?.body ?? "{}"));
+      return new Response(
+        JSON.stringify(
+          canonicalBody(
+            sent.direction === "return"
+              ? {
+                  direction: "return",
+                  origin: anchor.coordinates,
+                  originEndpoint: anchor,
+                  destination: origin,
+                }
+              : {},
+          ),
+        ),
+        { status: 200 },
+      );
+    });
     const provider = new CarRouteApiProvider({ fetchImpl: fetchMock });
     await provider.route(request());
     await provider.route(request());
@@ -173,15 +187,89 @@ describe("CarRouteApiProvider", () => {
   });
 
   it("never reuses a route across destinations (cache key includes anchor id)", async () => {
-    const fetchMock = fetchMockFor(
-      async () =>
-        new Response(JSON.stringify(canonicalBody()), { status: 200 }),
-    );
+    const fetchMock = fetchMockFor(async (_url, init) => {
+      const sent = JSON.parse(String(init?.body ?? "{}"));
+      return new Response(
+        JSON.stringify(
+          canonicalBody(
+            sent.direction === "return"
+              ? {
+                  direction: "return",
+                  origin: anchor.coordinates,
+                  originEndpoint: anchor,
+                  destination: origin,
+                }
+              : {},
+          ),
+        ),
+        { status: 200 },
+      );
+    });
     const provider = new CarRouteApiProvider({ fetchImpl: fetchMock });
     await provider.route(request());
     await provider.route(request({ destination: otherAnchor }));
     await provider.route(request({ direction: "return" }));
     expect(fetchMock).toHaveBeenCalledTimes(3);
+  });
+
+  it("forwards Authorization Bearer token when signed in and separates auth/guest cache entries", async () => {
+    const fetchMock = fetchMockFor(async (_url, init) => {
+      const sent = JSON.parse(String(init?.body ?? "{}"));
+      return new Response(
+        JSON.stringify(
+          canonicalBody(
+            sent.direction === "return"
+              ? {
+                  direction: "return",
+                  origin: anchor.coordinates,
+                  originEndpoint: anchor,
+                  destination: origin,
+                }
+              : {},
+          ),
+        ),
+        { status: 200 },
+      );
+    });
+    let token: string | null = null;
+    const provider = new CarRouteApiProvider({
+      fetchImpl: fetchMock,
+      getAccessToken: async () => token,
+    });
+
+    await provider.route(request());
+    expect(
+      (fetchMock.mock.calls[0]?.[1]?.headers as Record<string, string>)
+        ?.Authorization,
+    ).toBeUndefined();
+
+    token = "test-access-token";
+    await provider.route(request());
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+    expect(
+      (fetchMock.mock.calls[1]?.[1]?.headers as Record<string, string>)
+        ?.Authorization,
+    ).toBe("Bearer test-access-token");
+
+    // Cache guest return leg too, then verify authScope="auth" does not return guest pair
+    token = null;
+    await provider.route(request({ direction: "return" }));
+    expect(
+      peekCachedCarRoundTrip(
+        { id: "hakone" },
+        origin.coordinates,
+        [anchor.id],
+        "guest",
+      ),
+    ).toBeDefined();
+    expect(
+      peekCachedCarRoundTrip(
+        { id: "hakone" },
+        origin.coordinates,
+        [anchor.id],
+        "auth",
+      ),
+    ).toBeUndefined();
   });
 
   it("maps server failure codes to canonical error results", async () => {

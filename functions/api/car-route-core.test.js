@@ -2,8 +2,11 @@
 import { describe, expect, it } from "vitest";
 import {
   routeCar,
+  routeCarGoogle,
   validateCarRouteRequest,
   ORS_DRIVING_CAR_URL,
+  GOOGLE_ROUTES_URL,
+  GOOGLE_ROUTES_FIELD_MASK,
 } from "./car-route-core.js";
 
 const BODY = {
@@ -340,5 +343,132 @@ describe("routeCar canonical mapping", () => {
     const nullResult = await routeCar(null, ENV, undefined, NOW);
     expect(nullResult.availability).toBe("error");
     expect(nullResult.errorCode).toBe("invalid_request_invalid_json");
+  });
+});
+
+describe("routeCarGoogle", () => {
+  const GOOGLE_ENV = { GOOGLE_ROUTES_API_KEY: "fixture-google-key" };
+
+  it("requests strictly Pro-tier fields and parses priced JPY tolls", async () => {
+    const calls = [];
+    const fetchMock = async (url, init) => {
+      calls.push({ url, init });
+      return jsonResponse({
+        routes: [
+          {
+            distanceMeters: 85_400,
+            duration: "5100s",
+            travelAdvisory: {
+              tollInfo: {
+                estimatedPrice: [{ currencyCode: "JPY", units: "2350" }],
+              },
+            },
+          },
+        ],
+      });
+    };
+
+    const result = await routeCarGoogle(BODY, GOOGLE_ENV, fetchMock, NOW);
+    expect(calls).toHaveLength(1);
+    expect(calls[0].url).toBe(GOOGLE_ROUTES_URL);
+    expect(calls[0].init.headers["X-Goog-Api-Key"]).toBe("fixture-google-key");
+    expect(calls[0].init.headers["X-Goog-FieldMask"]).toBe(
+      GOOGLE_ROUTES_FIELD_MASK,
+    );
+    expect(result).toMatchObject({
+      availability: "available",
+      provider: "google-routes",
+      distanceKm: 85.4,
+      durationMinutes: 85,
+      toll: {
+        state: "priced",
+        amountJPY: 2350,
+        basis: "general",
+        sourceUrl: GOOGLE_ROUTES_URL,
+      },
+      confidence: "estimated",
+      completeness: "complete",
+    });
+  });
+
+  it("keeps omitted tollInfo, empty tollInfo, and zero-yen entries as unknown (never coerced to free)", async () => {
+    const omittedRes = await routeCarGoogle(
+      BODY,
+      GOOGLE_ENV,
+      async () =>
+        jsonResponse({
+          routes: [{ distanceMeters: 80_000, duration: "5400s" }],
+        }),
+      NOW,
+    );
+    expect(omittedRes.toll).toEqual({
+      state: "unknown",
+      basis: "unspecified",
+    });
+
+    const emptyTollRes = await routeCarGoogle(
+      BODY,
+      GOOGLE_ENV,
+      async () =>
+        jsonResponse({
+          routes: [
+            {
+              distanceMeters: 80_000,
+              duration: "5400s",
+              travelAdvisory: { tollInfo: {} },
+            },
+          ],
+        }),
+      NOW,
+    );
+    expect(emptyTollRes.toll).toEqual({
+      state: "unknown",
+      basis: "unspecified",
+    });
+
+    const zeroYenRes = await routeCarGoogle(
+      BODY,
+      GOOGLE_ENV,
+      async () =>
+        jsonResponse({
+          routes: [
+            {
+              distanceMeters: 80_000,
+              duration: "5400s",
+              travelAdvisory: {
+                tollInfo: {
+                  estimatedPrice: [{ currencyCode: "JPY", units: "0" }],
+                },
+              },
+            },
+          ],
+        }),
+      NOW,
+    );
+    expect(zeroYenRes.toll).toEqual({
+      state: "unknown",
+      basis: "unspecified",
+    });
+  });
+
+  it("classifies 429 as quota_exceeded and missing key as provider_not_configured", async () => {
+    const missing = await routeCarGoogle(BODY, {}, undefined, NOW);
+    expect(missing).toMatchObject({
+      availability: "error",
+      errorCode: "provider_not_configured",
+      provider: "google-routes",
+    });
+
+    const limited = await routeCarGoogle(
+      BODY,
+      GOOGLE_ENV,
+      async () => new Response("rate limited", { status: 429 }),
+      NOW,
+    );
+    expect(limited).toMatchObject({
+      availability: "error",
+      errorCode: "quota_exceeded",
+      provider: "google-routes",
+    });
   });
 });
