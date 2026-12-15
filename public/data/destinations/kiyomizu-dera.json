@@ -147,6 +147,18 @@
         "url": "https://kyoto.travel/en/areas/gion-kiyomizu/",
         "title": "Kyoto Travel Gion and Kiyomizu area",
         "accessedAt": "2026-08-22"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://ja.kyoto.travel/times/morning/article/single.php?id=84",
+        "title": "Kyoto City Official Travel Guide: Kiyomizu-dera ordinary admission",
+        "accessedAt": "2026-12-15"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kiyomizudera.or.jp/access.php#worship",
+        "title": "Kiyomizu-dera official worship hours",
+        "accessedAt": "2026-12-15"
       }
     ],
     "fieldSources": {

@@ -13282,7 +13282,7 @@
         "url": "https://github.com/anee5h/trip-planner/pull/724"
       },
       "beforeCanonicalSha256": "113b68f30b5ff4837f2722e0ba52cf6acf3d4e6c4dbd14e359a65eea63cad6b7",
-      "afterCanonicalSha256": "bce32ebcdc2e96b284064d6ff042cab49f8301bd76ebaf9c35b4c9e7e0cc9940",
+      "afterCanonicalSha256": "b897bf76ec406bb79712fba188206355e8065600f729b7f3584dfd2b283a482a",
       "validation": {
         "automated": [
           "npm run audit:kai-306 verified exact frozen replay and the 15-entry follow-up chain.",
@@ -13307,7 +13307,8 @@
             "admission.checkedAt",
             "editorial.checkedAt",
             "editorial.reviewedAt",
-            "editorial.changeSummary"
+            "editorial.changeSummary",
+            "editorial.sources"
           ],
           "sources": [
             {
@@ -13369,6 +13370,63 @@
               "before": "Added current, source-verified Kyoto City depth coverage.",
               "afterPresent": true,
               "after": "Verified ordinary daytime adult admission (¥500) on Kyoto City Official Travel Guide and clarified scope excludes special night viewings (KAI-306)."
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.kiyomizudera.or.jp/en/location/",
+                  "title": "Kiyomizu-dera official location and access",
+                  "accessedAt": "2026-08-22"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.kiyomizudera.or.jp/en/visit/",
+                  "title": "Kiyomizu-dera official grounds and visitor guidance",
+                  "accessedAt": "2026-08-22"
+                },
+                {
+                  "type": "tourism_board",
+                  "url": "https://kyoto.travel/en/areas/gion-kiyomizu/",
+                  "title": "Kyoto Travel Gion and Kiyomizu area",
+                  "accessedAt": "2026-08-22"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.kiyomizudera.or.jp/en/location/",
+                  "title": "Kiyomizu-dera official location and access",
+                  "accessedAt": "2026-08-22"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.kiyomizudera.or.jp/en/visit/",
+                  "title": "Kiyomizu-dera official grounds and visitor guidance",
+                  "accessedAt": "2026-08-22"
+                },
+                {
+                  "type": "tourism_board",
+                  "url": "https://kyoto.travel/en/areas/gion-kiyomizu/",
+                  "title": "Kyoto Travel Gion and Kiyomizu area",
+                  "accessedAt": "2026-08-22"
+                },
+                {
+                  "type": "tourism_board",
+                  "url": "https://ja.kyoto.travel/times/morning/article/single.php?id=84",
+                  "title": "Kyoto City Official Travel Guide: Kiyomizu-dera ordinary admission",
+                  "accessedAt": "2026-12-15"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.kiyomizudera.or.jp/access.php#worship",
+                  "title": "Kiyomizu-dera official worship hours",
+                  "accessedAt": "2026-12-15"
+                }
+              ]
             }
           ]
         },
@@ -13386,7 +13444,8 @@
             "openingHoursMetadata.verifiedAt",
             "editorial.checkedAt",
             "editorial.reviewedAt",
-            "editorial.changeSummary"
+            "editorial.changeSummary",
+            "editorial.sources"
           ],
           "sources": [
             {
@@ -13448,6 +13507,51 @@
               "beforePresent": false,
               "afterPresent": true,
               "after": "Clarified Main Tower museum hours vs free park entry with separate facility charges and updated openingHoursMetadata.verifiedAt (KAI-306)."
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.osakacastle.net/",
+                  "title": "Osaka Castle (Osaka-jo)",
+                  "accessedAt": "2026-08-13"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.osakacastle.net/guide/",
+                  "title": "Osaka Castle Main Tower museum visitor guide",
+                  "accessedAt": "2026-12-08"
+                },
+                {
+                  "type": "tourism_board",
+                  "url": "https://osaka-info.jp/en/spot/osaka-castle-park/",
+                  "title": "Osaka Info: Osaka Castle Park",
+                  "accessedAt": "2026-12-08"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.osakacastle.net/",
+                  "title": "Osaka Castle (Osaka-jo)",
+                  "accessedAt": "2026-08-13"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.osakacastle.net/guide/",
+                  "title": "Osaka Castle Main Tower museum visitor guide",
+                  "accessedAt": "2026-12-15"
+                },
+                {
+                  "type": "tourism_board",
+                  "url": "https://osaka-info.jp/en/spot/osaka-castle-park/",
+                  "title": "Osaka Info: Osaka Castle Park",
+                  "accessedAt": "2026-12-08"
+                }
+              ]
             }
           ]
         }
