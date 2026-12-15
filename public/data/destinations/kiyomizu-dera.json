@@ -125,10 +125,10 @@
   "editorial": {
     "lifecycle": "approved",
     "freshness": "current",
-    "checkedAt": "2026-08-22",
-    "reviewedAt": "2026-08-22",
+    "checkedAt": "2026-12-15",
+    "reviewedAt": "2026-12-15",
     "reviewedBy": "Meguruto editorial",
-    "changeSummary": "Added current, source-verified Kyoto City depth coverage.",
+    "changeSummary": "Verified ordinary daytime adult admission (¥500) on Kyoto City Official Travel Guide and clarified scope excludes special night viewings (KAI-306).",
     "sources": [
       {
         "type": "official",
@@ -147,6 +147,18 @@
         "url": "https://kyoto.travel/en/areas/gion-kiyomizu/",
         "title": "Kyoto Travel Gion and Kiyomizu area",
         "accessedAt": "2026-08-22"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://ja.kyoto.travel/times/morning/article/single.php?id=84",
+        "title": "Kyoto City Official Travel Guide: Kiyomizu-dera ordinary admission",
+        "accessedAt": "2026-12-15"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kiyomizudera.or.jp/access.php#worship",
+        "title": "Kiyomizu-dera official worship hours",
+        "accessedAt": "2026-12-15"
       }
     ],
     "fieldSources": {
@@ -271,9 +283,11 @@
       "max": 500
     },
     "scope": "whole_area",
-    "basis": "Official temple site (and Kyoto tourism): adult worship fee ¥500; fixed general admission.",
-    "sourceUrls": ["https://www.kiyomizudera.or.jp/"],
-    "checkedAt": "2026-08-27",
+    "basis": "Kyoto City Official Travel Guide (ja.kyoto.travel/times/morning/article/single.php?id=84) publishes the ordinary daytime adult admission fee verbatim (通常拝観料: 大人500円／小中学生200円); special night viewings and optional events are excluded from this scope.",
+    "sourceUrls": [
+      "https://ja.kyoto.travel/times/morning/article/single.php?id=84"
+    ],
+    "checkedAt": "2026-12-15",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

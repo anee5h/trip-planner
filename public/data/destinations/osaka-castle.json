@@ -90,7 +90,7 @@
   "placeType": "destination",
   "areaId": "osaka-castle",
   "officialWebsite": "https://www.osakacastle.net/",
-  "businessHours": "Castle museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1.",
+  "businessHours": "Main Tower museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1 (park entry free; individual facilities charge separately).",
   "nearHubs": ["osaka-city"],
   "editorial": {
     "rating": 4.8,
@@ -108,7 +108,7 @@
         "type": "official",
         "url": "https://www.osakacastle.net/guide/",
         "title": "Osaka Castle Main Tower museum visitor guide",
-        "accessedAt": "2026-12-08"
+        "accessedAt": "2026-12-15"
       },
       {
         "type": "tourism_board",
@@ -117,8 +117,8 @@
         "accessedAt": "2026-12-08"
       }
     ],
-    "reviewedAt": "2026-12-08T00:00:00Z",
-    "checkedAt": "2026-12-08T00:00:00Z",
+    "reviewedAt": "2026-12-15T00:00:00Z",
+    "checkedAt": "2026-12-15T00:00:00Z",
     "freshness": "current",
     "fieldSources": {
       "comfort": [
@@ -153,12 +153,13 @@
           "accessedAt": "2026-08-14"
         }
       ]
-    }
+    },
+    "changeSummary": "Clarified Main Tower museum hours vs free park entry with separate facility charges and updated openingHoursMetadata.verifiedAt (KAI-306)."
   },
   "notesJa": "天守閣の通常入館料は大人1,200円です。大阪城公園の入園は無料で、園内の各施設は別途料金が必要です。",
   "reservationJa": "【予約】一般参拝・見学は事前予約不要です。",
   "parkingJa": "【駐車場】近隣に有料駐車場およびコインパーキングが完備されています。",
-  "openingHoursJa": "天守閣は9:00〜18:00（最終入館17:30）。12月28日〜1月1日は休館。",
+  "openingHoursJa": "天守閣は9:00〜18:00（最終入館17:30）。12月28日〜1月1日は休館（大阪城公園の入園は無料、園内各施設は別途有料）。",
   "content": {
     "en": {
       "name": "Osaka Castle (Osaka-jo)",
@@ -246,9 +247,9 @@
       "checkedOn": "2026-12-02"
     }
   ],
-  "openingHours": "Castle museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1.",
+  "openingHours": "Main Tower museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1 (park entry free; individual facilities charge separately).",
   "openingHoursMetadata": {
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-15",
     "sourceUrl": "https://osakacastle.net/guide/",
     "lastAdmission": "17:30",
     "closedDays": "Dec 28–Jan 1"

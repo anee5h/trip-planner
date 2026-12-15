@@ -73206,7 +73206,7 @@
     "placeType": "destination",
     "areaId": "osaka-castle",
     "officialWebsite": "https://www.osakacastle.net/",
-    "businessHours": "Castle museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1.",
+    "businessHours": "Main Tower museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1 (park entry free; individual facilities charge separately).",
     "nearHubs": [
       "osaka-city"
     ],
@@ -73226,7 +73226,7 @@
           "type": "official",
           "url": "https://www.osakacastle.net/guide/",
           "title": "Osaka Castle Main Tower museum visitor guide",
-          "accessedAt": "2026-12-08"
+          "accessedAt": "2026-12-15"
         },
         {
           "type": "tourism_board",
@@ -73235,8 +73235,8 @@
           "accessedAt": "2026-12-08"
         }
       ],
-      "reviewedAt": "2026-12-08T00:00:00Z",
-      "checkedAt": "2026-12-08T00:00:00Z",
+      "reviewedAt": "2026-12-15T00:00:00Z",
+      "checkedAt": "2026-12-15T00:00:00Z",
       "freshness": "current",
       "fieldSources": {
         "comfort": [
@@ -73271,12 +73271,13 @@
             "accessedAt": "2026-08-14"
           }
         ]
-      }
+      },
+      "changeSummary": "Clarified Main Tower museum hours vs free park entry with separate facility charges and updated openingHoursMetadata.verifiedAt (KAI-306)."
     },
     "notesJa": "天守閣の通常入館料は大人1,200円です。大阪城公園の入園は無料で、園内の各施設は別途料金が必要です。",
     "reservationJa": "【予約】一般参拝・見学は事前予約不要です。",
     "parkingJa": "【駐車場】近隣に有料駐車場およびコインパーキングが完備されています。",
-    "openingHoursJa": "天守閣は9:00〜18:00（最終入館17:30）。12月28日〜1月1日は休館。",
+    "openingHoursJa": "天守閣は9:00〜18:00（最終入館17:30）。12月28日〜1月1日は休館（大阪城公園の入園は無料、園内各施設は別途有料）。",
     "content": {
       "en": {
         "name": "Osaka Castle (Osaka-jo)",
@@ -73368,9 +73369,9 @@
         "checkedOn": "2026-12-02"
       }
     ],
-    "openingHours": "Castle museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1.",
+    "openingHours": "Main Tower museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1 (park entry free; individual facilities charge separately).",
     "openingHoursMetadata": {
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-15",
       "sourceUrl": "https://osakacastle.net/guide/",
       "lastAdmission": "17:30",
       "closedDays": "Dec 28–Jan 1"
@@ -208078,10 +208079,10 @@
     "editorial": {
       "lifecycle": "approved",
       "freshness": "current",
-      "checkedAt": "2026-08-22",
-      "reviewedAt": "2026-08-22",
+      "checkedAt": "2026-12-15",
+      "reviewedAt": "2026-12-15",
       "reviewedBy": "Meguruto editorial",
-      "changeSummary": "Added current, source-verified Kyoto City depth coverage.",
+      "changeSummary": "Verified ordinary daytime adult admission (¥500) on Kyoto City Official Travel Guide and clarified scope excludes special night viewings (KAI-306).",
       "sources": [
         {
           "type": "official",
@@ -208100,6 +208101,18 @@
           "url": "https://kyoto.travel/en/areas/gion-kiyomizu/",
           "title": "Kyoto Travel Gion and Kiyomizu area",
           "accessedAt": "2026-08-22"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://ja.kyoto.travel/times/morning/article/single.php?id=84",
+          "title": "Kyoto City Official Travel Guide: Kiyomizu-dera ordinary admission",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "type": "official",
+          "url": "https://www.kiyomizudera.or.jp/access.php#worship",
+          "title": "Kiyomizu-dera official worship hours",
+          "accessedAt": "2026-12-15"
         }
       ],
       "fieldSources": {
@@ -208224,11 +208237,11 @@
         "max": 500
       },
       "scope": "whole_area",
-      "basis": "Official temple site (and Kyoto tourism): adult worship fee ¥500; fixed general admission.",
+      "basis": "Kyoto City Official Travel Guide (ja.kyoto.travel/times/morning/article/single.php?id=84) publishes the ordinary daytime adult admission fee verbatim (通常拝観料: 大人500円／小中学生200円); special night viewings and optional events are excluded from this scope.",
       "sourceUrls": [
-        "https://www.kiyomizudera.or.jp/"
+        "https://ja.kyoto.travel/times/morning/article/single.php?id=84"
       ],
-      "checkedAt": "2026-08-27",
+      "checkedAt": "2026-12-15",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
