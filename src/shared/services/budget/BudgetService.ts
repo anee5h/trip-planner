@@ -390,28 +390,49 @@ export function getAdjustedBudget(
 ): number | null {
   if (!isFiniteNonNegative(partySize)) return null;
   const explicitMode = activeMode !== "all" && activeMode !== "any";
-  const mode = explicitMode
-    ? activeMode
-    : Object.keys(dest.transportOptions ?? {}).find(
-        (candidate) =>
-          dest.transportOptions[
-            candidate as keyof Destination["transportOptions"]
-          ] !== undefined,
-      );
-  const result = calculateTripEstimate({
-    dest,
-    mode,
-    partySize,
-    homeCoords,
-    duration: "fullDay",
-    ferryTemporal,
-    // No origin context means this compatibility API returns the bounded
-    // on-site estimate, not an origin-travel unknown.
-    includeOriginTravel: Boolean(homeCoords),
-  });
-  // This scalar is a compatibility ceiling only. New UI and ranking code
-  // consumes result.total as a range and never uses this projection.
-  return result.total?.max ?? null;
+  if (explicitMode) {
+    const result = calculateTripEstimate({
+      dest,
+      mode: activeMode,
+      partySize,
+      homeCoords,
+      duration: "fullDay",
+      ferryTemporal,
+      // No origin context means this compatibility API returns the bounded
+      // on-site estimate, not an origin-travel unknown.
+      includeOriginTravel: Boolean(homeCoords),
+    });
+    // This scalar is a compatibility ceiling only. New UI and ranking code
+    // consumes result.total as a range and never uses this projection.
+    return result.total?.max ?? null;
+  }
+
+  const candidateModes = Object.keys(dest.transportOptions ?? {}).filter(
+    (candidate) =>
+      dest.transportOptions[
+        candidate as keyof Destination["transportOptions"]
+      ] !== undefined,
+  );
+  const modesToCheck: Array<string | undefined> =
+    candidateModes.length > 0 ? candidateModes : [undefined];
+
+  let cheapest: number | null = null;
+  for (const mode of modesToCheck) {
+    const result = calculateTripEstimate({
+      dest,
+      mode,
+      partySize,
+      homeCoords,
+      duration: "fullDay",
+      ferryTemporal,
+      includeOriginTravel: Boolean(homeCoords),
+    });
+    const max = result.total?.max;
+    if (max !== undefined && (cheapest === null || max < cheapest)) {
+      cheapest = max;
+    }
+  }
+  return cheapest;
 }
 
 export function getEffectiveBudgetBreakdown(dest: Destination): {

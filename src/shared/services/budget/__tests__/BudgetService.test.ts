@@ -1435,4 +1435,28 @@ describe("KAI-204 positive trust contract — hubs (Phase 3 blocker)", () => {
       hasKnownBudgetRange(verifiedAlt) && verifiedAlt.budgetMin === 0;
     expect(verifiedRendersFree).toBe(true);
   });
+
+  it("getAdjustedBudget with 'all' picks the cheapest bounded mode instead of the first key", () => {
+    const dest = {
+      id: "multi-mode-cheapest",
+      name: "Multi Mode",
+      kind: "city",
+      role: "hub",
+      coordinates: { lat: 35.4437, lng: 139.638 },
+      transportOptions: { flight: 120, train: 30 },
+      transportFares: {
+        flight: { min: 20000, max: 35000 },
+        train: { min: 500, max: 1000 },
+      },
+    } as unknown as Destination;
+    const tokyo = { lat: 35.6812, lng: 139.7671 };
+    const allBudget = getAdjustedBudget(dest, "all", 1, tokyo);
+    const trainBudget = getAdjustedBudget(dest, "train", 1, tokyo);
+    const flightBudget = getAdjustedBudget(dest, "flight", 1, tokyo);
+    expect(allBudget).not.toBeNull();
+    expect(trainBudget).not.toBeNull();
+    expect(flightBudget).not.toBeNull();
+    expect(allBudget).toBe(trainBudget);
+    expect(allBudget!).toBeLessThan(flightBudget!);
+  });
 });
