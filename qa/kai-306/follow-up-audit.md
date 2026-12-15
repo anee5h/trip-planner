@@ -6,8 +6,8 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ## Current adjudicated state
 
-- Public-fact gate: **20 PASS / 0 FAIL** (2026-10-08 frozen result: 8 PASS / 12 FAIL).
-- Still FAIL: none.
+- Public-fact gate: **19 PASS / 1 FAIL** (2026-10-08 frozen result: 8 PASS / 12 FAIL).
+- Still FAIL: `osaka-castle`.
 - KAI-306 is **not** complete: the 20-destination gate has not been independently reassessed.
 
 ## 1. PR A — operational facts, hours and localized copy (7 destinations)
@@ -886,8 +886,8 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ## 15. KAI-306 — Resolve final two golden-dataset holds (kiyomizu-dera, osaka-castle)
 
 - Date: 2026-12-15 · sources checked: 2026-12-15 · base `095afc00`
-- Related PR: undefined (undefined).
-- Canonical SHA-256: `113b68f30b5f` → `8c20aca627a4`.
+- Related PR: [#724](https://github.com/anee5h/trip-planner/pull/724) (Open for review).
+- Canonical SHA-256: `113b68f30b5f` → `a2ee55ed2d88`.
 
 **Automated validation**
 
@@ -897,7 +897,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 **Manual review**
 
 - Verified Kiyomizu-dera ¥500 ordinary adult admission live on Kyoto City Official Travel Guide (ja.kyoto.travel/times/morning/article/single.php?id=84) and 2026 hours on kiyomizudera.or.jp/access.php#worship.
-- Verified Osaka Castle Main Tower ¥1,200 ordinary adult admission, 09:00–18:00 hours, and park-grounds scope live on osakacastle.net/guide/. Manual adjudication is now 20 PASS / 0 FAIL.
+- Verified Osaka Castle Main Tower ¥1,200 ordinary adult admission, 09:00–18:00 hours, and park-grounds scope live on osakacastle.net/guide/; kept Osaka Castle FAIL until admission.scope moves from general_entry to main_site_only under KAI-324/KAI-325 governance. Manual adjudication is now 19 PASS / 1 FAIL.
 
 ### kiyomizu-dera: FAIL → PASS
 
@@ -909,11 +909,12 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Source (2026-12-15): [https://www.kiyomizudera.or.jp/access.php#worship](https://www.kiyomizudera.or.jp/access.php#worship) — Official temple worship guide confirms 2026 opening hours (06:00–18:00 regular, 06:00–18:30 summer, 06:00–21:30 special night viewing).
 - Residual: Official temple site (kiyomizudera.or.jp) still does not print the ¥500 yen figure in HTML; municipal tourism authority (ja.kyoto.travel) serves as the verified page-level source.
 
-### osaka-castle: FAIL → PASS
+### osaka-castle: FAIL → FAIL
 
 - Original finding: Generic highlights remained and the paid Main Tower fee/hours did not explicitly state their scope relative to the free Osaka Castle Park grounds.
 - Observation at check time: Official Osaka Castle Museum guide (osakacastle.net/guide/) confirms Main Tower (大阪城天守閣) ordinary adult admission ¥1,200 (includes Toyotomi Stone Wall Museum), hours 09:00–18:00 (last entry 17:30), closed Dec 28–Jan 1. Highlights already describe the Main Tower museum, Otemon Gate, and Osaka Castle Park.
-- Corrected fields: `openingHours`, `businessHours`.
-- Adjudication (manual): Clarified Main Tower museum hours vs free Osaka Castle Park grounds directly in openingHours/businessHours based on live osakacastle.net/guide/ verification (2026-12-15), while preserving the KAI-323/324 baseline admission snapshot (¥1,200 Main Tower adult fee).
+- Corrected fields: `openingHours`, `businessHours`, `openingHoursJa`.
+- Adjudication (manual): Clarified Main Tower museum hours vs free Osaka Castle Park grounds in EN and JA hours based on live osakacastle.net/guide/ verification (2026-12-15), while keeping Osaka Castle at FAIL until structured admission.scope is promoted from general_entry to main_site_only through KAI-324/KAI-325 governance.
 - Source (2026-12-15): [https://www.osakacastle.net/guide/](https://www.osakacastle.net/guide/) — Official Main Tower guide confirms 大人 1,200円, 9:00–18:00 (last entry 17:30), closed Dec 28–Jan 1; surrounding park grounds are free.
+- Residual: Structured admission.scope remains general_entry (preserving the KAI-323/324 baseline snapshot) and must be promoted to main_site_only through KAI-324/KAI-325 governance before marking PASS.
 - Residual: Hero image metadata (Osaka-zu byobu Wikimedia Commons credit) remains tracked separately under media hygiene.
