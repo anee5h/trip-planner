@@ -25,6 +25,10 @@ export function resolveCompareEstimate(
     const ferryTemporal = tripContext.travelDate
       ? { travelDate: travelDateToDate(tripContext.travelDate) }
       : undefined;
+    const budgetTier =
+      tripContext.budget.kind === "preset"
+        ? tripContext.budget.preset
+        : undefined;
     const resolved = resolveExploreBudgetEstimate(destination, {
       originCoords: tripContext.origin?.coordinates,
       originZoneId: tripContext.origin?.transportZoneId,
@@ -34,12 +38,14 @@ export function resolveCompareEstimate(
       duration: tripContext.duration,
       // Compare keeps saved destinations independent of Explore eligibility.
       filterModesByDuration: false,
+      // A finite cap remains context for affordability; it must not filter
+      // away the user's explicitly selected mode before it is displayed, while
+      // still pricing meals and lodging with the active preset tier.
+      filterModesByBudget: false,
       visitDate,
       ferryTemporal,
       childCount,
-      // A finite cap remains context for affordability; it must not filter
-      // away the user's explicitly selected mode before it is displayed.
-      budgetTier: undefined,
+      budgetTier,
     });
     if (resolved) return resolved.estimate;
 
@@ -47,6 +53,7 @@ export function resolveCompareEstimate(
       dest: destination,
       duration: tripContext.duration,
       partySize: tripContext.partySize,
+      budgetTier,
       visitDate,
       ferryTemporal,
       childCount,

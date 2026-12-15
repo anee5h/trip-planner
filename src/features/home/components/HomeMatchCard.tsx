@@ -81,6 +81,7 @@ interface HomeMatchCardProps {
   carMode?: string;
   publicModes?: string[];
   budgetTier?: BudgetTier;
+  budgetKind?: "preset" | "custom";
   /** Planned travel date (ISO) forwarded to the destination details page. */
   travelDate?: string;
   duration?: TripDuration;
@@ -133,6 +134,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
   carMode = "none",
   publicModes = ALL_PUBLIC_MODES,
   budgetTier,
+  budgetKind,
   travelDate,
   duration = "fullDay",
   budget,
@@ -455,6 +457,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
         ...(displayTransport?.mode
           ? { transportMode: displayTransport.mode }
           : {}),
+        ...(budgetKind ? { budgetKind } : {}),
         ...(budgetTier ? { budgetTier } : {}),
         partySize,
         ...(travelDate ? { travelDate } : {}),

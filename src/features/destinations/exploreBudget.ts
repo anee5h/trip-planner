@@ -23,6 +23,8 @@ export interface ExploreBudgetContext {
   duration: TripDuration;
   /** Whether Explore's duration selection also gates estimate modes. */
   filterModesByDuration?: boolean;
+  /** Whether budgetTier also filters candidate modes (default true). */
+  filterModesByBudget?: boolean;
   visitDate?: string;
   childCount?: number;
   admissionSelection?: AdmissionPriceSelection;
@@ -121,7 +123,7 @@ export function resolveExploreBudgetEstimate(
     context.carMode,
     [...context.publicModes],
     originCoords,
-    context.budgetTier,
+    context.filterModesByBudget === false ? undefined : context.budgetTier,
     context.originZoneId,
     context.ferryTemporal,
   );
