@@ -375,6 +375,10 @@ describe("routeCarGoogle", () => {
     expect(calls[0].init.headers["X-Goog-FieldMask"]).toBe(
       GOOGLE_ROUTES_FIELD_MASK,
     );
+    expect(JSON.parse(calls[0].init.body).routeModifiers).toEqual({
+      vehicleInfo: { emissionType: "GASOLINE" },
+      tollPasses: ["JP_ETC"],
+    });
     expect(result).toMatchObject({
       availability: "available",
       provider: "google-routes",
@@ -383,7 +387,7 @@ describe("routeCarGoogle", () => {
       toll: {
         state: "priced",
         amountJPY: 2350,
-        basis: "general",
+        basis: "ETC",
         sourceUrl: GOOGLE_ROUTES_URL,
       },
       confidence: "estimated",
@@ -446,6 +450,74 @@ describe("routeCarGoogle", () => {
       NOW,
     );
     expect(zeroYenRes.toll).toEqual({
+      state: "unknown",
+      basis: "unspecified",
+    });
+  });
+
+  it("falls back to leg-level tollInfo only when every leg has a positive JPY estimate", async () => {
+    const legPricedRes = await routeCarGoogle(
+      BODY,
+      GOOGLE_ENV,
+      async () =>
+        jsonResponse({
+          routes: [
+            {
+              distanceMeters: 80_000,
+              duration: "5400s",
+              legs: [
+                {
+                  travelAdvisory: {
+                    tollInfo: {
+                      estimatedPrice: [{ currencyCode: "JPY", units: "1500" }],
+                    },
+                  },
+                },
+                {
+                  travelAdvisory: {
+                    tollInfo: {
+                      estimatedPrice: [{ currencyCode: "JPY", units: "850" }],
+                    },
+                  },
+                },
+              ],
+            },
+          ],
+        }),
+      NOW,
+    );
+    expect(legPricedRes.toll).toEqual({
+      state: "priced",
+      amountJPY: 2350,
+      basis: "ETC",
+      sourceUrl: GOOGLE_ROUTES_URL,
+    });
+
+    const partialLegRes = await routeCarGoogle(
+      BODY,
+      GOOGLE_ENV,
+      async () =>
+        jsonResponse({
+          routes: [
+            {
+              distanceMeters: 80_000,
+              duration: "5400s",
+              legs: [
+                {
+                  travelAdvisory: {
+                    tollInfo: {
+                      estimatedPrice: [{ currencyCode: "JPY", units: "1500" }],
+                    },
+                  },
+                },
+                { travelAdvisory: { tollInfo: {} } },
+              ],
+            },
+          ],
+        }),
+      NOW,
+    );
+    expect(partialLegRes.toll).toEqual({
       state: "unknown",
       basis: "unspecified",
     });

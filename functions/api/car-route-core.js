@@ -23,7 +23,7 @@ export const GOOGLE_ROUTES_URL =
 // Strictly Pro-tier field mask (5,000 free requests/month). Never add
 // Enterprise-only fields (e.g. routeLabels/fuelConsumption/high-res polyline).
 export const GOOGLE_ROUTES_FIELD_MASK =
-  "routes.distanceMeters,routes.duration,routes.travelAdvisory.tollInfo";
+  "routes.distanceMeters,routes.duration,routes.travelAdvisory.tollInfo,routes.legs.travelAdvisory.tollInfo";
 
 export const CAR_ROUTE_FETCH_TIMEOUT_MS = 10_000;
 
@@ -422,25 +422,20 @@ function parseGoogleDurationSeconds(duration) {
   return Number.isFinite(seconds) && seconds > 0 ? seconds : undefined;
 }
 
-function parseGoogleToll(route) {
-  const tollInfo = route?.travelAdvisory?.tollInfo;
-  // Unknown is never zero: an omitted tollInfo, missing estimatedPrice, or ¥0
-  // entry cannot distinguish "verified toll-free" from "tolls not computed"
-  // without positive toll-free evidence, so only positive JPY estimates map
-  // to state: "priced".
+function parseGoogleTollAmount(tollInfo) {
   if (tollInfo === undefined || tollInfo === null) {
-    return { state: "unknown", basis: "unspecified" };
+    return undefined;
   }
   const prices = tollInfo.estimatedPrice;
   if (!Array.isArray(prices) || prices.length === 0) {
-    return { state: "unknown", basis: "unspecified" };
+    return undefined;
   }
   const jpy = prices.find(
     (entry) =>
       entry && typeof entry === "object" && entry.currencyCode === "JPY",
   );
   if (!jpy) {
-    return { state: "unknown", basis: "unspecified" };
+    return undefined;
   }
   const hasUnits =
     jpy.units !== undefined &&
@@ -451,23 +446,56 @@ function parseGoogleToll(route) {
     Number.isFinite(jpy.nanos) &&
     jpy.nanos >= 0;
   if (!hasUnits && !hasNanos) {
-    return { state: "unknown", basis: "unspecified" };
+    return undefined;
   }
   const units = hasUnits ? parseInt(String(jpy.units), 10) : 0;
   if (!Number.isFinite(units) || units < 0) {
-    return { state: "unknown", basis: "unspecified" };
+    return undefined;
   }
   const nanosFraction = hasNanos ? jpy.nanos / 1e9 : 0;
   const amountJPY = Math.round(units + nanosFraction);
   if (!Number.isFinite(amountJPY) || amountJPY <= 0) {
-    return { state: "unknown", basis: "unspecified" };
+    return undefined;
   }
-  return {
-    state: "priced",
-    amountJPY,
-    basis: "general",
-    sourceUrl: GOOGLE_ROUTES_URL,
-  };
+  return amountJPY;
+}
+
+function parseGoogleToll(route) {
+  // Unknown is never zero: an omitted tollInfo, missing estimatedPrice, or ¥0
+  // entry cannot distinguish "verified toll-free" from "tolls not computed"
+  // without positive toll-free evidence, so only positive JPY estimates map
+  // to state: "priced".
+  const routeAmount = parseGoogleTollAmount(route?.travelAdvisory?.tollInfo);
+  if (routeAmount !== undefined) {
+    return {
+      state: "priced",
+      amountJPY: routeAmount,
+      basis: "ETC",
+      sourceUrl: GOOGLE_ROUTES_URL,
+    };
+  }
+  // Fall back to leg-level tollInfo only when every leg has a valid positive
+  // JPY estimate (never partial-sum across legs with missing tolls).
+  const legs = route?.legs;
+  if (Array.isArray(legs) && legs.length > 0) {
+    let total = 0;
+    for (const leg of legs) {
+      const legAmount = parseGoogleTollAmount(leg?.travelAdvisory?.tollInfo);
+      if (legAmount === undefined) {
+        return { state: "unknown", basis: "unspecified" };
+      }
+      total += legAmount;
+    }
+    if (total > 0) {
+      return {
+        state: "priced",
+        amountJPY: total,
+        basis: "ETC",
+        sourceUrl: GOOGLE_ROUTES_URL,
+      };
+    }
+  }
+  return { state: "unknown", basis: "unspecified" };
 }
 
 function canonicalGoogleFailure(requestBody, errorCode, availability, now) {
@@ -553,6 +581,7 @@ export async function routeCarGoogle(
         extraComputations: ["TOLLS"],
         routeModifiers: {
           vehicleInfo: { emissionType: "GASOLINE" },
+          tollPasses: ["JP_ETC"],
         },
       }),
       signal: controller.signal,
