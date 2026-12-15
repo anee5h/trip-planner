@@ -20,6 +20,7 @@
  * parking and contingency uplifts.
  */
 
+import { resolveCarAccess } from "../transport/CarAccessService";
 import type {
   AdmissionPriceSelection,
   Destination,
@@ -1172,12 +1173,25 @@ function calculate(context: TripEstimateContext): TripEstimateResult {
     localAccess?.kind === "verified_required_access" &&
     localAccess.access === "rail" &&
     localAccess.coverage === "all_required_access";
-  const local = localRailCovered
-    ? component(
-        { kind: "not_applicable" },
-        { scope: "local_transport", derivation: "computed" },
-      )
-    : localTransportComponent(context.dest, partySize);
+  // Driving routes terminate at the destination, bypassing the catalogue's
+  // station transfer. Ferry crossings can still be necessary for drivers.
+  const drivingBypassesTransfer =
+    (context.mode === "car" || context.mode === "my_car") &&
+    (localAccess?.kind === "verified_required_access" ||
+      localAccess?.kind === "bounded_defensible_access") &&
+    localAccess.coverage === "all_required_access" &&
+    localAccess.access !== "ferry" &&
+    resolveCarAccess(context.dest).anchors.some(
+      (anchor) =>
+        anchor.kind !== "station_parking" && anchor.kind !== "ferry_terminal",
+    );
+  const local =
+    localRailCovered || drivingBypassesTransfer
+      ? component(
+          { kind: "not_applicable" },
+          { scope: "local_transport", derivation: "computed" },
+        )
+      : localTransportComponent(context.dest, partySize);
   const estimateTier = estimateTierForBudget(context.budgetTier);
   const meals = mealsComponent(
     context.dest,

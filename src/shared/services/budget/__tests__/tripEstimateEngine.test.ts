@@ -829,8 +829,8 @@ it("counts only the adults’ verified share of a family ferry estimate", () => 
 it("keeps the adult share of verified entry and local fares without counting estimates", () => {
   const result = calculateTripEstimateForVisit({
     dest: destination({ localTransport: verifiedLocal }),
-    mode: "my_car",
-    homeCoords: origin,
+    mode: "train",
+    includeOriginTravel: true,
     partySize: 3,
     childCount: 1,
     duration: "fullDay",
@@ -840,3 +840,37 @@ it("keeps the adult share of verified entry and local fares without counting est
   expect(classifyBudgetFit(result, 2599)).toBe("above");
   expect(classifyBudgetFit(result, 2600)).toBe("uncertain");
 });
+
+it.each(["car", "my_car"])(
+  "excludes Atsuta station fares for %s without hiding missing driving costs",
+  (mode) => {
+    const dest = catalogue.find(
+      (d) => d.id === "atsuta-shrine-nagoya",
+    ) as Destination;
+    for (const childCount of [0, 1]) {
+      const input = {
+        dest,
+        mode,
+        homeCoords: origin,
+        partySize: 3,
+        childCount,
+        duration: "fullDay",
+      } as const;
+      const drive = calculateTripEstimateForVisit(input);
+      expect(drive.completeness).toBe("partial");
+      expect(classifyBudgetFit(drive, 999)).toBe("uncertain");
+      expect(component(drive, "local_transport").cost.kind).toBe(
+        "not_applicable",
+      );
+      const transit = calculateTripEstimateForVisit({
+        ...input,
+        mode: "train",
+      });
+      expect(component(transit, "local_transport").cost).toEqual({
+        kind: "bounded",
+        min: 1500,
+        max: 1500,
+      });
+    }
+  },
+);
