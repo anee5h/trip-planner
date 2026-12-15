@@ -6,6 +6,7 @@ import type { TransportZoneId } from "../../types/transportTopology";
 import { getBestEstimateBetween, getDistanceKm } from "./TransportEstimator";
 import {
   getAirportZone,
+  getEligibleOriginModes,
   resolveDestinationTransportZone,
   resolveOriginTransportZone,
 } from "./TransportTopologyService";
@@ -209,8 +210,56 @@ export function getFlightTransportEstimate(
     costUnavailable: boolean;
   } | null = null;
 
+  const roadConnectedZones =
+    originZoneId === destinationZoneId ||
+    (originZoneId !== "unknown" &&
+      getEligibleOriginModes({
+        originZoneId,
+        destinationZoneId,
+        destination: dest,
+      }).crossZoneModes.includes("car"));
+  const directDistanceKm = getDistanceKm(
+    homeCoords.lat,
+    homeCoords.lng,
+    dest.coordinates.lat,
+    dest.coordinates.lng,
+  );
+  const originToArrivalAirportKm = getDistanceKm(
+    homeCoords.lat,
+    homeCoords.lng,
+    arrAirport.coordinates.lat,
+    arrAirport.coordinates.lng,
+  );
+
+  // For road-connected trips (same zone or bridge-linked zones) where the
+  // origin is already local to the destination's arrival airport (e.g.,
+  // Fukuoka -> Dazaifu near FUK, or Hakodate -> Goryokaku near HKD), do not
+  // fall back to a distant airport just to fly back to the same gateway. Never
+  // apply straight-line proximity across water without road access (e.g.,
+  // Cape Sata -> Yakushima island or Kuji -> Hokkaido across Tsugaru Strait).
+  if (
+    roadConnectedZones &&
+    originToArrivalAirportKm <= 80 &&
+    directDistanceKm <= 100
+  ) {
+    return null;
+  }
+
   for (const depAirport of candidateDepAirports) {
     if (depAirport.code === arrAirport.code) continue; // Same airport
+
+    if (roadConnectedZones) {
+      const originToDepAirportKm = getDistanceKm(
+        homeCoords.lat,
+        homeCoords.lng,
+        depAirport.coordinates.lat,
+        depAirport.coordinates.lng,
+      );
+      // Reject fallback departure airports on road-connected corridors that
+      // require travelling farther to reach the airport than the direct trip
+      // to the destination (e.g., Tokushima -> Matsuyama Airport to reach Osaka).
+      if (originToDepAirportKm >= directDistanceKm) continue;
+    }
 
     const route = getFlightRoute(depAirport.code, arrAirport.code);
     if (!route) continue;

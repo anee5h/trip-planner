@@ -1543,13 +1543,16 @@ describe("DestinationDetails transport rows", () => {
     );
     const labels = buttons.map((b) => b.textContent?.trim());
     expect(labels).toContain("Shinkansen");
+    expect(labels).toContain("Flight");
     expect(labels).toContain("Bus");
     expect(labels).not.toContain("Train");
     expect(labels).not.toContain("Personal Car");
 
-    // Initially only the active Shinkansen row is rendered (no duplicate Bus row)
+    // Initially only the active Shinkansen row is rendered (verified-fare ground
+    // route stays the default over unverified-fare Flight; no duplicate rows).
     const rowsContainer = beforeYouGo.querySelector(".divide-y")!;
     expect(rowsContainer.textContent).toContain("Shinkansen");
+    expect(rowsContainer.textContent).not.toContain("Flight");
     expect(rowsContainer.textContent).not.toContain("Bus");
 
     // Clicking Bus switches the active selector button and replaces the displayed row
@@ -1560,6 +1563,7 @@ describe("DestinationDetails transport rows", () => {
     });
     expect(busBtn.getAttribute("aria-pressed")).toBe("true");
     expect(rowsContainer.textContent).toContain("Bus");
+    expect(rowsContainer.textContent).not.toContain("Flight");
     expect(rowsContainer.textContent).not.toContain("Shinkansen");
   });
 
@@ -1591,5 +1595,15 @@ describe("DestinationDetails transport rows", () => {
     expect(rentalBtn.getAttribute("aria-pressed")).toBe("true");
     expect(rowsContainer.textContent).toContain("Rental Car");
     expect(rowsContainer.textContent).not.toContain("Shinkansen");
+  });
+
+  it("keeps substantially faster Flight as default on long-haul Tokyo -> Fukuoka even when Shinkansen has a known fare", async () => {
+    render("/destinations/fukuoka-city");
+    await act(async () => {
+      await flush(80);
+    });
+    const beforeYouGo = host.querySelector('[data-section="before-you-go"]')!;
+    const rowsContainer = beforeYouGo.querySelector(".divide-y")!;
+    expect(rowsContainer.textContent).toContain("Flight");
   });
 });
