@@ -90,7 +90,29 @@ vi.mock("react-i18next", () => ({
         "planner.budgetEstimate.mealAllowance": ja
           ? "食費の目安（合計に含む）"
           : "Meal allowance included",
+        "planner.budgetEstimate.mealAllowanceCustom": ja
+          ? "食費（カスタム）"
+          : "Meal allowance (custom)",
         "planner.budgetEstimate.meals": ja ? "食費" : "Meals",
+        "planner.budgetEstimate.includeMeals": ja
+          ? "食費を含める"
+          : "Include meals",
+        "planner.budgetEstimate.mealsExcluded": ja ? "除外" : "Excluded",
+        "planner.budgetEstimate.mealsExcludedNote": ja
+          ? "食費は合計から除外中"
+          : "Meals excluded from total",
+        "planner.budgetEstimate.customMealsPartyYen": ja
+          ? "グループ全員の食費（円）"
+          : "Custom meals for group (¥)",
+        "planner.budgetEstimate.resetMealAllowance": ja
+          ? "目安に戻す"
+          : "Reset to estimate",
+        "planner.budgetEstimate.travelAndEntry": ja
+          ? "交通費・入場料"
+          : "Travel & entry",
+        "planner.budgetEstimate.travelEntryAndStay": ja
+          ? "交通費・入場料・宿泊費"
+          : "Travel, entry & stay",
         "planner.budgetEstimate.accommodation": ja ? "宿泊費" : "Accommodation",
         "planner.budgetEstimate.admissionUnavailable": ja
           ? "入場料不明・未算入"
@@ -1180,5 +1202,219 @@ describe("TripCostBreakdownWidget generated-plan admission semantics", () => {
     const japanese = renderPlanWidget(plan, "ja");
     expect(japanese).toContain("部分合計");
     expect(japanese).toContain("入場料不明・未算入");
+  });
+});
+
+describe("KAI-512 user-controlled meal allowance", () => {
+  let root: Root | null = null;
+  let host: HTMLDivElement | null = null;
+
+  const setInputValue = (input: HTMLInputElement, value: string) => {
+    const setter = Object.getOwnPropertyDescriptor(
+      HTMLInputElement.prototype,
+      "value",
+    )?.set;
+    act(() => {
+      setter?.call(input, value);
+      input.dispatchEvent(new Event("input", { bubbles: true }));
+      input.dispatchEvent(new Event("change", { bubbles: true }));
+    });
+  };
+
+  afterEach(() => {
+    if (root) {
+      act(() => root?.unmount());
+      root = null;
+    }
+    host?.remove();
+    host = null;
+  });
+
+  const completePlanWithMeals = (): GeneratedPlanCostResult => ({
+    completeness: "complete",
+    hasNumericTotal: true,
+    totalRange: [12000, 18000],
+    knownSubtotal: [12000, 18000],
+    originTransport: {
+      min: 4000,
+      max: 4000,
+      source: "curated",
+      applicable: true,
+      satisfied: true,
+      knownNumeric: true,
+    },
+    localTransit: {
+      min: 800,
+      max: 800,
+      source: "curated",
+      applicable: true,
+      satisfied: true,
+      knownNumeric: true,
+    },
+    admission: {
+      min: 1200,
+      max: 1200,
+      source: "curated",
+      applicable: true,
+      satisfied: true,
+      knownNumeric: true,
+      semanticState: "paid",
+    },
+    meals: {
+      min: 6000,
+      max: 12000,
+      source: "estimated",
+      applicable: true,
+      satisfied: true,
+      knownNumeric: true,
+    },
+    parking: {
+      min: 0,
+      max: 0,
+      source: "unknown",
+      applicable: false,
+      satisfied: true,
+      knownNumeric: false,
+    },
+    confidence: "estimated",
+    estimateQuality: "estimated",
+    assumptions: [],
+  });
+
+  const renderWidget = (
+    plan: GeneratedPlanCostResult,
+    destinationId = "test-dest",
+    locale: "en" | "ja" = "en",
+  ) => {
+    translationState.locale = locale;
+    if (!host) {
+      host = document.createElement("div");
+      document.body.appendChild(host);
+      root = createRoot(host);
+    }
+    act(() => {
+      root!.render(
+        <TripCostBreakdownWidget
+          destination={{
+            ...testDestination,
+            id: destinationId,
+          }}
+          locale={locale}
+          partySize={2}
+          defaultExpanded
+          hasGeneratedPlan
+          planCostBreakdown={plan}
+        />,
+      );
+    });
+    return host!;
+  };
+
+  it("shows Travel & entry + Meals split and lets users toggle meals off/on", () => {
+    const el = renderWidget(completePlanWithMeals());
+    const split = el.querySelector('[data-testid="meal-split-summary"]');
+    expect(split?.textContent).toContain("Travel & entry ¥6,000");
+    expect(split?.textContent).toContain("Meals ¥6,000");
+    expect(
+      el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
+    ).toContain("12,000");
+
+    const toggle = el.querySelector(
+      '[data-testid="toggle-meals-included"]',
+    ) as HTMLInputElement;
+    expect(toggle.checked).toBe(true);
+
+    act(() => toggle.click());
+    expect(toggle.checked).toBe(false);
+    expect(
+      el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
+    ).toContain("6,000");
+    expect(split?.textContent).toContain("Meals Excluded");
+    expect(el.textContent).toContain("Meals excluded from total");
+
+    act(() => toggle.click());
+    expect(toggle.checked).toBe(true);
+    expect(
+      el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
+    ).toContain("12,000");
+  });
+
+  it("applies custom meal allowance, validates input, and resets on request or destination change", () => {
+    const plan = completePlanWithMeals();
+    const el = renderWidget(plan, "dest-a");
+    const input = el.querySelector(
+      '[data-testid="custom-meals-input"]',
+    ) as HTMLInputElement;
+
+    setInputValue(input, "4000");
+    expect(
+      el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
+    ).toContain("10,000");
+    expect(el.textContent).toContain("Meal allowance (custom)");
+
+    // Invalid input shows error and falls back to the modelled allowance.
+    setInputValue(input, "-50");
+    expect(
+      el.querySelector('[data-testid="custom-meals-error"]')?.textContent,
+    ).toContain("invalidReserve");
+    expect(
+      el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
+    ).toContain("12,000");
+
+    // Valid again, then reset via button.
+    setInputValue(input, "4000");
+    const resetBtn = el.querySelector(
+      '[data-testid="reset-meal-allowance"]',
+    ) as HTMLButtonElement;
+    act(() => resetBtn.click());
+    expect(input.value).toBe("");
+    expect(
+      el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
+    ).toContain("12,000");
+
+    // Changing destination resets custom override.
+    setInputValue(input, "3000");
+    expect(
+      el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
+    ).toContain("9,000");
+    renderWidget(plan, "dest-b");
+    expect(
+      el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
+    ).toContain("12,000");
+  });
+
+  it("keeps partial totals visibly partial when meals are excluded or customized", () => {
+    const partialPlan: GeneratedPlanCostResult = {
+      ...completePlanWithMeals(),
+      completeness: "partial",
+      totalRange: undefined,
+      knownSubtotal: [10800, 16800],
+      admission: {
+        min: 0,
+        max: 0,
+        source: "unknown",
+        applicable: true,
+        satisfied: false,
+        knownNumeric: false,
+        semanticState: "unknown",
+      },
+    };
+    const el = renderWidget(partialPlan, "dest-partial");
+    expect(
+      el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
+    ).toContain("Partial total");
+
+    const toggle = el.querySelector(
+      '[data-testid="toggle-meals-included"]',
+    ) as HTMLInputElement;
+    act(() => toggle.click());
+    expect(
+      el.querySelector('[data-testid="meal-split-summary"]')?.textContent,
+    ).toContain("Travel & entry ¥4,800");
+    expect(
+      el.querySelector('[data-testid="meal-split-summary"]')?.textContent,
+    ).toContain("Meals Excluded");
+    expect(el.textContent).toContain("Known subtotal ¥4,800");
+    expect(el.textContent).toContain("Missing:");
   });
 });
