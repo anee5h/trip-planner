@@ -276,7 +276,7 @@ export function DestinationDetailBeforeYouGo({
   const activeRowMode =
     selectedTransport && availableModes.includes(selectedTransport)
       ? selectedTransport
-      : (availableModes[0] ?? null);
+      : null;
   const showModeRow = (mode: string) =>
     isModeVisible(mode) && activeRowMode === mode;
   const modeRowClass = (mode: string) =>

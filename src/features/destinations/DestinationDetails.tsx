@@ -1188,7 +1188,11 @@ export default function DestinationDetails() {
     const hasExplicitModeFilter = activeModes !== null;
     const modes: string[] = [];
     for (const mode of ordered) {
-      if (!eligibleModes.includes(mode)) continue;
+      const roadEligible =
+        mode === "my_car"
+          ? eligibleModes.includes("my_car") || eligibleModes.includes("car")
+          : eligibleModes.includes(mode);
+      if (!roadEligible) continue;
       if (hasExplicitModeFilter && !isModeAllowedByIntent(mode)) continue;
       if (mode === "flight") {
         if (
@@ -1239,11 +1243,10 @@ export default function DestinationDetails() {
 
   const isModeVisible = (mode: string) => {
     // Deny-all: an empty eligible set hides every mode.
-    if (eligibleModes.length === 0 || !eligibleModes.includes(mode as never)) {
+    if (eligibleModes.length === 0) {
       return false;
     }
-    if (!selectorModes.includes(mode)) return false;
-    return true;
+    return selectorModes.includes(mode);
   };
 
   const availableModes = useMemo(() => {
@@ -1359,7 +1362,7 @@ export default function DestinationDetails() {
     selectedTransportState && selectorModes.includes(selectedTransportState)
       ? selectedTransportState
       : navState?.transportMode &&
-          availableModes.includes(navState.transportMode)
+          selectorModes.includes(navState.transportMode)
         ? navState.transportMode
         : defaultMode && selectorModes.includes(defaultMode)
           ? defaultMode

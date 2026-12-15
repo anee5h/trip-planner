@@ -1388,11 +1388,18 @@ describe("DestinationDetails transport rows", () => {
       await flush(80);
     });
     const text = host.textContent ?? "";
+    const beforeYouGo = host.querySelector('[data-section="before-you-go"]');
+    expect(beforeYouGo).not.toBeNull();
+    const pressedBusButton = Array.from(
+      beforeYouGo!.querySelectorAll<HTMLButtonElement>("button[aria-pressed]"),
+    ).find((b) => b.textContent?.trim() === "Bus");
+    expect(pressedBusButton?.getAttribute("aria-pressed")).toBe("true");
+    const travelRowsText =
+      beforeYouGo!.querySelector(".divide-y")?.textContent ?? "";
+    expect(travelRowsText).toContain("Bus");
+    expect(travelRowsText).toContain("est.");
     expect(text).not.toContain("Train");
     expect(text).not.toContain("Shinkansen");
-    expect(text).toContain("Travel Time");
-    expect(text).toContain("Bus");
-    expect(text).toContain("est.");
     expect(text).not.toContain(
       "Intercity fare only; local access cost is not modeled",
     );
@@ -1532,8 +1539,9 @@ describe("DestinationDetails transport rows", () => {
       await flush(80);
     });
 
+    const beforeYouGo = host.querySelector('[data-section="before-you-go"]')!;
     const buttons = Array.from(
-      host.querySelectorAll<HTMLButtonElement>("button[aria-pressed]"),
+      beforeYouGo.querySelectorAll<HTMLButtonElement>("button[aria-pressed]"),
     );
     const labels = buttons.map((b) => b.textContent?.trim());
     expect(labels).toContain("Shinkansen");
@@ -1542,7 +1550,13 @@ describe("DestinationDetails transport rows", () => {
     expect(labels).toContain("Personal Car");
     expect(labels).not.toContain("Train");
 
-    // Clicking Rental Car switches the active selector button and displayed row
+    // Initially only the active Shinkansen row is rendered (no duplicate Bus/Car rows)
+    const rowsContainer = beforeYouGo.querySelector(".divide-y")!;
+    expect(rowsContainer.textContent).toContain("Shinkansen");
+    expect(rowsContainer.textContent).not.toContain("Bus");
+    expect(rowsContainer.textContent).not.toContain("Rental Car");
+
+    // Clicking Rental Car switches the active selector button and replaces the displayed row
     const rentalBtn = buttons.find(
       (b) => b.textContent?.trim() === "Rental Car",
     )!;
@@ -1551,5 +1565,21 @@ describe("DestinationDetails transport rows", () => {
       await flush(40);
     });
     expect(rentalBtn.getAttribute("aria-pressed")).toBe("true");
+    expect(rowsContainer.textContent).toContain("Rental Car");
+    expect(rowsContainer.textContent).not.toContain("Shinkansen");
+    expect(rowsContainer.textContent).not.toContain("Bus");
+  });
+
+  it("includes both Rental Car and Personal Car on cross-zone road corridors (Tokyo -> Fukuoka)", async () => {
+    render("/destinations/fukuoka-city");
+    await act(async () => {
+      await flush(80);
+    });
+    const beforeYouGo = host.querySelector('[data-section="before-you-go"]')!;
+    const labels = Array.from(
+      beforeYouGo.querySelectorAll<HTMLButtonElement>("button[aria-pressed]"),
+    ).map((b) => b.textContent?.trim());
+    expect(labels).toContain("Rental Car");
+    expect(labels).toContain("Personal Car");
   });
 });
