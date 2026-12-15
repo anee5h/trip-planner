@@ -152,10 +152,6 @@ async function consumeGoogleDailyBudget(now, env) {
     kv && typeof kv.get === "function" && typeof kv.put === "function";
   const limit = resolveGoogleDailyLimit(env, hasSharedKv);
 
-  if (!consumeIsolateGoogleDailyBudget(now, limit)) {
-    return false;
-  }
-
   if (hasSharedKv) {
     const dayKey = `google-routes:${new Date(now).toISOString().slice(0, 10)}`;
     try {
@@ -164,15 +160,17 @@ async function consumeGoogleDailyBudget(now, env) {
       const safeCurrent =
         Number.isInteger(current) && current >= 0 ? current : 0;
       if (safeCurrent >= limit) return false;
+      if (!consumeIsolateGoogleDailyBudget(now, limit)) return false;
       await kv.put(dayKey, String(safeCurrent + 1), {
         expirationTtl: GOOGLE_KV_TTL_SECONDS,
       });
+      return true;
     } catch {
       // Fail closed on KV quota read/write error so Google is never over-called.
       return false;
     }
   }
-  return true;
+  return consumeIsolateGoogleDailyBudget(now, limit);
 }
 
 function resolveGoogleDailyLimit(env, hasSharedKv) {
