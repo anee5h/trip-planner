@@ -13282,7 +13282,7 @@
         "url": "https://github.com/anee5h/trip-planner/pull/724"
       },
       "beforeCanonicalSha256": "113b68f30b5ff4837f2722e0ba52cf6acf3d4e6c4dbd14e359a65eea63cad6b7",
-      "afterCanonicalSha256": "a2ee55ed2d88b2c1679d4f2f2f390e21815507b92374a0658ccd0ecdadfee1b4",
+      "afterCanonicalSha256": "fffba77ac37e19c7bfeca1538696442b2e8557b8ac258cb520629eb37317a652",
       "validation": {
         "automated": [
           "npm run audit:kai-306 verified exact frozen replay and the 15-entry follow-up chain.",
@@ -13359,7 +13359,8 @@
           "correctedFields": [
             "openingHours",
             "businessHours",
-            "openingHoursJa"
+            "openingHoursJa",
+            "openingHoursMetadata.verifiedAt"
           ],
           "sources": [
             {
@@ -13394,6 +13395,13 @@
               "before": "Castle museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1.",
               "afterPresent": true,
               "after": "Main Tower museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1; park grounds free."
+            },
+            {
+              "path": ["openingHoursMetadata", "verifiedAt"],
+              "beforePresent": true,
+              "before": "2026-12-08",
+              "afterPresent": true,
+              "after": "2026-12-15"
             }
           ]
         }

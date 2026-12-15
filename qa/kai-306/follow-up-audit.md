@@ -887,7 +887,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Date: 2026-12-15 · sources checked: 2026-12-15 · base `095afc00`
 - Related PR: [#724](https://github.com/anee5h/trip-planner/pull/724) (Open for review).
-- Canonical SHA-256: `113b68f30b5f` → `a2ee55ed2d88`.
+- Canonical SHA-256: `113b68f30b5f` → `fffba77ac37e`.
 
 **Automated validation**
 
@@ -913,7 +913,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Original finding: Generic highlights remained and the paid Main Tower fee/hours did not explicitly state their scope relative to the free Osaka Castle Park grounds.
 - Observation at check time: Official Osaka Castle Museum guide (osakacastle.net/guide/) confirms Main Tower (大阪城天守閣) ordinary adult admission ¥1,200 (includes Toyotomi Stone Wall Museum), hours 09:00–18:00 (last entry 17:30), closed Dec 28–Jan 1. Highlights already describe the Main Tower museum, Otemon Gate, and Osaka Castle Park.
-- Corrected fields: `openingHours`, `businessHours`, `openingHoursJa`.
+- Corrected fields: `openingHours`, `businessHours`, `openingHoursJa`, `openingHoursMetadata.verifiedAt`.
 - Adjudication (manual): Clarified Main Tower museum hours vs free Osaka Castle Park grounds in EN and JA hours based on live osakacastle.net/guide/ verification (2026-12-15), while keeping Osaka Castle at FAIL until structured admission.scope is promoted from general_entry to main_site_only through KAI-324/KAI-325 governance.
 - Source (2026-12-15): [https://www.osakacastle.net/guide/](https://www.osakacastle.net/guide/) — Official Main Tower guide confirms 大人 1,200円, 9:00–18:00 (last entry 17:30), closed Dec 28–Jan 1; surrounding park grounds are free.
 - Residual: Structured admission.scope remains general_entry (preserving the KAI-323/324 baseline snapshot) and must be promoted to main_site_only through KAI-324/KAI-325 governance before marking PASS.
