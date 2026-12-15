@@ -96,9 +96,10 @@ export interface BusRoute {
    *  for browsing, never gated as day). */
   servicePeriod?: "day" | "night" | "mixed";
   reservationRequired: boolean;
-  /** Verified one-way adult fare. The upper bound may be null for dynamic
-   *  "from ¥X" fares (FARE_POLICY §3); null = no verified standard fare. */
-  fare: [number, number | null] | null;
+  /** Only complete ranges belong in the registry's fare field. */
+  fare: [number, number] | null;
+  fareFrom?: number;
+  fareStatus?: "unavailable" | "verified_free";
   fareVariability?: "fixed" | "range" | "variable" | "dynamic" | null;
   sourceUrl: string;
   checkedAt: string;
@@ -248,7 +249,10 @@ function toBusRouteEstimate(match: BusRoute): BusRouteEstimate {
     operator: match.operator,
     servicePeriod: match.servicePeriod,
     reservationRequired: match.reservationRequired,
-    fare: match.fare,
+    // Preserve open-ended prices for existing consumers without inventing a ceiling.
+    fare:
+      match.fare ??
+      (match.fareFrom !== undefined ? [match.fareFrom, null] : null),
     fareVariability: match.fareVariability,
     sourceUrl: match.sourceUrl,
     checkedAt: match.checkedAt,

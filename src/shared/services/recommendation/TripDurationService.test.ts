@@ -6,11 +6,14 @@ import {
   getBand,
   getDerivedTripDurationHours,
   getDayTripAvailableTimeHours,
+  getDayTripTravelDurationEvidence,
   getDayTripTravelEfficiency,
+  getTravelDurationEvidence,
   getVisitBand,
   matchesPersonalizedDayTripDuration,
   matchesVisitDuration,
 } from "./TripDurationService";
+import { evaluateDestinationTripFacts } from "./DestinationTripFactsService";
 import type { Destination } from "@/shared/types/destination";
 
 const destination = {
@@ -555,5 +558,100 @@ describe("TripDurationService", () => {
     expect(longVisit.travelHours).toBe(shortVisit.travelHours);
     expect(longVisit.travelEnvelopeShare).toBe(shortVisit.travelEnvelopeShare);
     expect(longVisit.contribution).toBeGreaterThan(shortVisit.contribution);
+  });
+
+  it("prefers a daytime-capable bus over a faster night-only coach for day-trip checks (KAI-510)", () => {
+    // Tokyo → Kyoto has a JR night bus ([426, 472], midpoint 449) and a Willer
+    // mixed service ([432, 468], midpoint 450). Day-trip evidence must retry
+    // without night-only coaches instead of hiding the valid daytime option.
+    const kyoto: Destination = {
+      ...destination,
+      id: "kyoto-city",
+      name: "Kyoto",
+      prefecture: "Kyoto",
+      municipalityId: "Kyoto:kyoto",
+      coordinates: { lat: 34.9858, lng: 135.7588 },
+    };
+    const tokyo = { lat: 35.6812, lng: 139.7671 };
+
+    const general = getTravelDurationEvidence(
+      kyoto,
+      { homeStationCoords: tokyo },
+      ["bus"],
+    );
+    expect(general.estimate?.mode).toBe("bus");
+    expect(
+      general.estimate && "servicePeriod" in general.estimate
+        ? general.estimate.servicePeriod
+        : undefined,
+    ).toBe("night");
+
+    const dayTrip = getDayTripTravelDurationEvidence(
+      kyoto,
+      { homeStationCoords: tokyo },
+      ["bus"],
+    );
+    expect(dayTrip.estimate?.mode).toBe("bus");
+    expect(
+      dayTrip.estimate && "servicePeriod" in dayTrip.estimate
+        ? dayTrip.estimate.servicePeriod
+        : undefined,
+    ).toBe("mixed");
+
+    // Catchment origin (Shinagawa, ~6 km from Tokyo Station): modeled terminal
+    // access marks the combined journey "estimated", yet the underlying Willer
+    // corridor is still verified and must not be discarded back to night-only.
+    const shinagawa = { lat: 35.6284, lng: 139.7387 };
+    const catchmentDayTrip = getDayTripTravelDurationEvidence(
+      kyoto,
+      { homeStationCoords: shinagawa },
+      ["bus"],
+    );
+    expect(catchmentDayTrip.estimate?.mode).toBe("bus");
+    expect(catchmentDayTrip.evidence).toBe("estimated");
+    expect(
+      catchmentDayTrip.estimate && "servicePeriod" in catchmentDayTrip.estimate
+        ? catchmentDayTrip.estimate.servicePeriod
+        : undefined,
+    ).toBe("mixed");
+  });
+
+  it("prices the selected daytime coach rather than an overnight JR coach in DestinationTripFacts (KAI-510)", () => {
+    const tokyoDest: Destination = {
+      ...destination,
+      id: "tokyo-station-test",
+      name: "Tokyo Station",
+      prefecture: "Tokyo",
+      municipalityId: "Tokyo:chiyoda",
+      coordinates: { lat: 35.6812, lng: 139.7671 },
+    };
+    const kyotoStation = { lat: 34.9858, lng: 135.7588 };
+
+    const facts = evaluateDestinationTripFacts({
+      destination: tokyoDest,
+      mode: "bus",
+      modes: ["bus"],
+      homeStationCoords: kyotoStation,
+      partySize: 1,
+      duration: "fullDay",
+    });
+
+    expect(facts.travel.estimate?.mode).toBe("bus");
+    expect(
+      facts.travel.estimate && "servicePeriod" in facts.travel.estimate
+        ? facts.travel.estimate.servicePeriod
+        : undefined,
+    ).toBe("mixed");
+    const originTravel = facts.cost.components.find(
+      (c) => c.evidence.scope === "origin_travel",
+    );
+    // Willer Tokyo⇔Kyoto is dynamic "from ¥3,900" (modelled as open-ended
+    // variable-by-product from Willer's URL), NOT the overnight JR bounded
+    // source_fact range (¥3,300–12,500 from nishinihonjrbus.co.jp).
+    expect(originTravel?.evidence.derivation).toBe("model_estimate");
+    expect(originTravel?.evidence.reason).toBe("price_variable_by_product");
+    expect(originTravel?.evidence.sourceUrls).toContain(
+      "https://travel.willer.co.jp/bus_search/tokyo/shinjuku/kyoto/kyoto/",
+    );
   });
 });

@@ -503,10 +503,10 @@ describe("getOriginAwareTransportEstimate — 50 km bus catchment (KAI-12)", () 
     expect(estimate!.mode).toBe("bus");
     expect(estimate!.evidence).toBe("estimated");
     expect(estimate!.corridorEvidence).toBe("verified");
-    expect(estimate!.timeRange[0]).toBeGreaterThan(438);
-    expect(estimate!.timeRange[1]).toBeGreaterThan(498);
+    expect(estimate!.timeRange[0]).toBeGreaterThan(420);
+    expect(estimate!.timeRange[1]).toBeGreaterThan(540);
     expect(estimate!.accessDistanceKm?.origin).toBeGreaterThan(0);
-    expect(estimate!.fare).toEqual([3300, 19000]);
+    expect(estimate!.fare).toEqual([4000, 7500]);
   });
 
   it("origin within 50 km of a terminal uses its corridors (Omiya → Sendai bus)", () => {
@@ -596,7 +596,7 @@ describe("getOriginAwareTransportEstimate — 50 km bus catchment (KAI-12)", () 
     );
     expect(estimate).not.toBeNull();
     expect(estimate!.evidence).toBe("verified");
-    expect(estimate!.timeRange).toEqual([438, 498]);
+    expect(estimate!.timeRange).toEqual([420, 540]);
     expect(estimate!.accessDistanceKm).toBeUndefined();
   });
 
@@ -878,23 +878,55 @@ describe("getOriginAwareTransportEstimate — KAI-63 bus eligibility regressions
   });
 
   it("a corridor with a known route but unknown fare stays eligible (fare null ≠ no route)", () => {
-    // オレンジライナーえひめ (osaka⇔matsuyama) has a verified timetable but
-    // no verified standard fare. Missing fare evidence must not exclude the
-    // destination: the estimate exists and carries fare null.
+    // Naha Bus 95 (naha-airport⇔dmm) has a verified timetable on the facility
+    // access page but no published fare there. Missing fare evidence must not
+    // exclude the destination: the estimate exists and carries fare null.
+    const dmm = dest({
+      id: "dmm-kariyushi-aquarium",
+      prefecture: "Okinawa",
+      municipalityId: "Okinawa:tomigusuku",
+      coordinates: { lat: 26.1566, lng: 127.6505 },
+    });
+    const estimate = getOriginAwareTransportEstimate(
+      dmm,
+      { homeStationCoords: { lat: 26.1958, lng: 127.6461 } },
+      ["bus"],
+    );
+    expect(estimate).not.toBeNull();
+    expect(estimate!.fare).toBeNull();
+    expect(estimate!.fareVariability).toBeNull();
+  });
+
+  it("Osaka → Matsuyama and Tokyo → Sendai propagate verified operator fares (KAI-510)", () => {
     const matsuyama = dest({
       id: "matsuyama-city",
       prefecture: "Ehime",
       municipalityId: "Ehime:matsuyama",
       coordinates: { lat: 33.8404, lng: 132.7657 },
     });
-    const estimate = getOriginAwareTransportEstimate(
+    const matsuyamaEstimate = getOriginAwareTransportEstimate(
       matsuyama,
       { homeStationCoords: OSAKA },
       ["bus"],
     );
-    expect(estimate).not.toBeNull();
-    expect(estimate!.fare).toBeNull();
-    expect(estimate!.fareVariability).toBeNull();
+    expect(matsuyamaEstimate).not.toBeNull();
+    expect(matsuyamaEstimate!.fare).toEqual([7500, 7500]);
+    expect(matsuyamaEstimate!.fareVariability).toBe("fixed");
+
+    const sendai = dest({
+      id: "sendai-city",
+      prefecture: "Miyagi",
+      municipalityId: "Miyagi:sendai",
+      coordinates: { lat: 38.268, lng: 140.87 },
+    });
+    const sendaiEstimate = getOriginAwareTransportEstimate(
+      sendai,
+      { homeStationCoords: TOKYO },
+      ["bus"],
+    );
+    expect(sendaiEstimate).not.toBeNull();
+    expect(sendaiEstimate!.fare).toEqual([3700, 5900]);
+    expect(sendaiEstimate!.fareVariability).toBe("variable");
   });
 
   it("night-only highway coaches keep an estimate but never a same-day day trip", () => {
@@ -1143,14 +1175,15 @@ describe("getOriginAwareTransportEstimate — Shinkansen access hubs", () => {
     );
     expect(estimate).not.toBeNull();
     expect(estimate!.timeRange[0]).toBeLessThan(500);
-    // The selected corridor is the fast tokyo→osaka JR row: its fare must be
-    // the JR row's fare ([3300,19000]), not the ikebukuro night bus's.
-    expect(estimate!.fare).toEqual([3300, 19000]);
+    // The selected corridor is the fastest tokyo→osaka row (Willer [420,540],
+    // midpoint 480 vs JR Grand Dream [470,516], midpoint 493): its fare must
+    // match that selected row ([4000,7500]), not the ikebukuro night bus's.
+    expect(estimate!.fare).toEqual([4000, 7500]);
   });
 
   it("duration and fare always come from the same selected corridor row", () => {
     // KAI-12 invariant: the returned duration and fare describe one product.
-    // Tokyo→Osaka has a JR row ([438,498], ¥3,300–19,000) and a Willer row
+    // Tokyo→Osaka has JR night rows ([470,516] / [470,539]) and a Willer row
     // ([420,540], ¥4,000–7,500). Whatever row the candidate selection picks,
     // the fare must be that row's fare — never a mix.
     const osaka = dest({
@@ -1165,9 +1198,9 @@ describe("getOriginAwareTransportEstimate — Shinkansen access hubs", () => {
       ["bus"],
     );
     expect(estimate).not.toBeNull();
-    // Midpoint comparison favors the JR row (468 vs 480 for Willer).
-    expect(estimate!.fare).toEqual([3300, 19000]);
-    expect(estimate!.timeRange).toEqual([438, 498]);
+    // Midpoint comparison favors Willer (480 vs 493 for JR Grand Dream).
+    expect(estimate!.fare).toEqual([4000, 7500]);
+    expect(estimate!.timeRange).toEqual([420, 540]);
   });
 });
 

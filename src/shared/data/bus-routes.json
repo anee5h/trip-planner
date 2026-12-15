@@ -6,30 +6,90 @@
       "to": "kyoto",
       "bidirectional": true,
       "mode": "bus",
-      "serviceName": "青春エコドリーム号/グランドリーム号/ドリームルリエ号",
+      "serviceName": "青春エコドリーム号（4列シート）",
       "operator": "JR Bus Kanto + West JR Bus",
-      "durationMinutes": [438, 498],
+      "durationMinutes": [426, 472],
       "reservationRequired": true,
-      "fare": [3300, 19000],
+      "fare": [3300, 12500],
       "fareVariability": "variable",
       "sourceUrl": "https://timetable.nishinihonjrbus.co.jp/faretable/1-2-N.html",
-      "checkedAt": "2026-08-10",
-      "servicePeriod": "mixed"
+      "checkedAt": "2026-12-16",
+      "servicePeriod": "night"
+    },
+    {
+      "from": "tokyo",
+      "to": "kyoto",
+      "bidirectional": true,
+      "mode": "bus",
+      "serviceName": "グランドリーム号（3列シート）",
+      "operator": "JR Bus Kanto + West JR Bus",
+      "durationMinutes": [436, 467],
+      "reservationRequired": true,
+      "fare": [5000, 14500],
+      "fareVariability": "variable",
+      "sourceUrl": "https://timetable.nishinihonjrbus.co.jp/faretable/1-2-N.html",
+      "checkedAt": "2026-12-16",
+      "servicePeriod": "night"
     },
     {
       "from": "tokyo",
       "to": "osaka",
       "bidirectional": true,
       "mode": "bus",
-      "serviceName": "青春エコドリーム号/グランドリーム号/ドリームルリエ号",
+      "serviceName": "青春エコドリーム号（4列シート）",
       "operator": "JR Bus Kanto + West JR Bus",
-      "durationMinutes": [438, 498],
+      "durationMinutes": [470, 539],
       "reservationRequired": true,
-      "fare": [3300, 19000],
+      "fare": [3300, 12500],
       "fareVariability": "variable",
       "sourceUrl": "https://timetable.nishinihonjrbus.co.jp/faretable/1-2-N.html",
-      "checkedAt": "2026-08-10",
-      "servicePeriod": "mixed"
+      "checkedAt": "2026-12-16",
+      "servicePeriod": "night"
+    },
+    {
+      "from": "tokyo",
+      "to": "osaka",
+      "bidirectional": true,
+      "mode": "bus",
+      "serviceName": "グランドリーム号（3列シート）",
+      "operator": "JR Bus Kanto + West JR Bus",
+      "durationMinutes": [470, 516],
+      "reservationRequired": true,
+      "fare": [5000, 14500],
+      "fareVariability": "variable",
+      "sourceUrl": "https://timetable.nishinihonjrbus.co.jp/faretable/1-2-N.html",
+      "checkedAt": "2026-12-16",
+      "servicePeriod": "night"
+    },
+    {
+      "from": "tokyo",
+      "to": "osaka",
+      "bidirectional": true,
+      "mode": "bus",
+      "serviceName": "ドリームルリエ号（アドバンスクラス）",
+      "operator": "JR Bus Kanto + West JR Bus",
+      "durationMinutes": [499, 511],
+      "reservationRequired": true,
+      "fare": [11000, 15000],
+      "fareVariability": "variable",
+      "sourceUrl": "https://timetable.nishinihonjrbus.co.jp/faretable/1-2-N.html",
+      "checkedAt": "2026-12-16",
+      "servicePeriod": "night"
+    },
+    {
+      "from": "tokyo",
+      "to": "osaka",
+      "bidirectional": true,
+      "mode": "bus",
+      "serviceName": "ドリームルリエ号（プレシャスクラス）",
+      "operator": "JR Bus Kanto + West JR Bus",
+      "durationMinutes": [499, 511],
+      "reservationRequired": true,
+      "fare": [15000, 19000],
+      "fareVariability": "variable",
+      "sourceUrl": "https://timetable.nishinihonjrbus.co.jp/faretable/1-2-N.html",
+      "checkedAt": "2026-12-16",
+      "servicePeriod": "night"
     },
     {
       "from": "tokyo",
@@ -40,11 +100,13 @@
       "operator": "Willer Express",
       "durationMinutes": [432, 468],
       "reservationRequired": true,
-      "fare": [3900, null],
+      "fare": null,
       "fareVariability": "dynamic",
       "sourceUrl": "https://travel.willer.co.jp/bus_search/tokyo/shinjuku/kyoto/kyoto/",
       "checkedAt": "2026-08-10",
-      "servicePeriod": "mixed"
+      "servicePeriod": "mixed",
+      "fareFrom": 3900,
+      "fareStatus": "unavailable"
     },
     {
       "from": "tokyo",
@@ -130,11 +192,13 @@
       "operator": "Willer Express",
       "durationMinutes": [360, 360],
       "reservationRequired": true,
-      "fare": [7200, null],
+      "fare": null,
       "fareVariability": "dynamic",
       "sourceUrl": "https://travel.willer.co.jp/wex/",
       "checkedAt": "2026-08-10",
-      "servicePeriod": "mixed"
+      "servicePeriod": "mixed",
+      "fareFrom": 7200,
+      "fareStatus": "unavailable"
     },
     {
       "from": "tokyo",
@@ -160,10 +224,10 @@
       "operator": "JR Bus Tohoku",
       "durationMinutes": [330, 342],
       "reservationRequired": true,
-      "fare": [3000, null],
+      "fare": [3700, 5900],
       "fareVariability": "variable",
-      "sourceUrl": "https://www.jrbustohoku.co.jp/express/52/454/",
-      "checkedAt": "2026-08-11",
+      "sourceUrl": "https://www.jrbustohoku.co.jp/express/52/470/",
+      "checkedAt": "2026-12-16",
       "servicePeriod": "day"
     },
     {
@@ -175,10 +239,10 @@
       "operator": "JR Bus Tohoku",
       "durationMinutes": [360, 366],
       "reservationRequired": true,
-      "fare": [3000, null],
+      "fare": [5000, 7400],
       "fareVariability": "variable",
-      "sourceUrl": "https://www.jrbustohoku.co.jp/express/52/454/",
-      "checkedAt": "2026-08-11",
+      "sourceUrl": "https://www.jrbustohoku.co.jp/express/52/470/",
+      "checkedAt": "2026-12-16",
       "servicePeriod": "night"
     },
     {
@@ -473,12 +537,12 @@
       "mode": "bus",
       "serviceName": "オレンジライナーえひめ",
       "operator": "Iyotetsu",
-      "durationMinutes": [342, 342],
+      "durationMinutes": [340, 340],
       "reservationRequired": true,
-      "fare": null,
-      "fareVariability": null,
-      "sourceUrl": "https://www.iyotetsu.co.jp/sp/bus/kousoku/osaka.html",
-      "checkedAt": "2026-08-10",
+      "fare": [7500, 7500],
+      "fareVariability": "fixed",
+      "sourceUrl": "https://www.iyotetsu.co.jp/bus/kousoku/osaka.html",
+      "checkedAt": "2026-12-16",
       "servicePeriod": "day"
     },
     {
@@ -670,11 +734,13 @@
       "operator": "Alpico/Keio/Nagaden",
       "durationMinutes": [240, 330],
       "reservationRequired": true,
-      "fare": [3500, null],
+      "fare": null,
       "fareVariability": "dynamic",
       "sourceUrl": "https://www.alpico.co.jp/traffic/express/nagano_shinjuku/",
-      "checkedAt": "2026-08-10",
-      "servicePeriod": "mixed"
+      "checkedAt": "2026-12-16",
+      "servicePeriod": "mixed",
+      "fareFrom": 3500,
+      "fareStatus": "unavailable"
     },
     {
       "from": "tokyo",
@@ -822,9 +888,10 @@
       "reservationRequired": false,
       "fare": [0, 0],
       "fareVariability": "fixed",
-      "sourceUrl": "https://www.junglia.jp/en/access",
-      "checkedAt": "2026-08-22",
-      "servicePeriod": "day"
+      "sourceUrl": "https://support.junglia.jp/hc/ja/articles/48234523434393",
+      "checkedAt": "2026-12-15",
+      "servicePeriod": "day",
+      "fareStatus": "verified_free"
     },
     {
       "from": "naha-airport",
@@ -839,7 +906,8 @@
       "fareVariability": null,
       "sourceUrl": "https://kariyushi-aquarium.com/access/",
       "checkedAt": "2026-08-22",
-      "servicePeriod": "day"
+      "servicePeriod": "day",
+      "fareStatus": "unavailable"
     },
     {
       "from": "naha",
@@ -854,7 +922,8 @@
       "fareVariability": null,
       "sourceUrl": "https://kariyushi-aquarium.com/access/",
       "checkedAt": "2026-08-22",
-      "servicePeriod": "day"
+      "servicePeriod": "day",
+      "fareStatus": "unavailable"
     }
   ]
 }
