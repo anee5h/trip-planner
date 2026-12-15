@@ -27,6 +27,7 @@ import {
   Plane,
 } from "lucide-react";
 import { formatTravelEstimateLabel } from "@/shared/services/transport/formatters";
+import { buildTransferBreakdown } from "@/shared/services/transport/transferBreakdown";
 import { Card, CardContent } from "@/shared/components/ui/card";
 import { getWeatherDescription } from "@/shared/hooks/useWeather";
 import RainPlanBRecommendations from "./components/RainPlanBRecommendations";
@@ -276,6 +277,27 @@ export function DestinationDetailBeforeYouGo({
   const selectedRoadMode =
     (selectedTransport === "car" || selectedTransport === "my_car") &&
     availableModes.includes(selectedTransport);
+  const hasVisibleSelectedMode =
+    selectedTransport !== null &&
+    isModeVisible(selectedTransport) &&
+    ((selectedTransport === "flight" && Boolean(flightEstimate)) ||
+      (selectedTransport === "ferry" && Boolean(ferryEstimate)) ||
+      ((selectedTransport === "train" ||
+        selectedTransport === "shinkansen" ||
+        selectedTransport === "bus") &&
+        groundMinutesFor(selectedTransport) !== undefined));
+  const selectedTransferBreakdown =
+    !sameOriginAnchorDestination &&
+    hasDisplayableTravelTime &&
+    hasVisibleSelectedMode
+      ? buildTransferBreakdown({
+          mode: selectedTransport,
+          destination,
+          flightEstimate,
+          ferryEstimate,
+          locale,
+        })
+      : null;
   const modeRowClass = (mode: string) =>
     `flex items-center justify-between gap-3 rounded-control px-3 py-4 text-sm transition-colors ${
       selectedTransport === mode ? "bg-emerald-50 dark:bg-emerald-950/60" : ""
@@ -534,6 +556,25 @@ export function DestinationDetailBeforeYouGo({
                   </>
                 )}
               </div>
+              {selectedTransferBreakdown && (
+                <div
+                  aria-label={
+                    locale === "ja"
+                      ? "乗換・路線内訳"
+                      : "Route and transfer breakdown"
+                  }
+                  className="mt-2.5 rounded-xl bg-slate-50/80 px-3.5 py-2 text-xs text-slate-600 dark:bg-slate-800/40 dark:text-slate-300"
+                >
+                  <div className="font-medium text-slate-700 dark:text-slate-200">
+                    {selectedTransferBreakdown.legChain}
+                  </div>
+                  {selectedTransferBreakdown.serviceNote && (
+                    <div className="mt-0.5 text-slate-500 dark:text-slate-400">
+                      {selectedTransferBreakdown.serviceNote}
+                    </div>
+                  )}
+                </div>
+              )}
               {budgetFitNote && (
                 <p
                   data-testid="budget-fit-note"
