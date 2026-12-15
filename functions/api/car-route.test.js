@@ -295,43 +295,20 @@ describe("POST /api/car-route boundary", () => {
     });
   });
 
-  it("rejects expired JWTs immediately even if cached and respects shared KV quota", async () => {
+  it("rejects expired JWTs immediately before calling GoTrue or Google Routes", async () => {
     const expiredPayload = Buffer.from(
       JSON.stringify({ exp: Math.floor(Date.now() / 1000) - 10 }),
     ).toString("base64url");
     const expiredJwt = `hdr.${expiredPayload}.sig`;
 
-    const kvStore = new Map();
-    const sharedKv = {
-      get: vi.fn(async (k) => kvStore.get(k) ?? null),
-      put: vi.fn(async (k, v) => {
-        kvStore.set(k, v);
-      }),
-    };
-    const kvEnv = {
+    const authEnv = {
       OPENROUTESERVICE_API_KEY: "fixture-ors-key",
       GOOGLE_ROUTES_API_KEY: "fixture-google-key",
       SUPABASE_URL: "https://example.supabase.co",
       SUPABASE_PUBLISHABLE_KEY: "fixture-anon-key",
-      CAR_ROUTE_QUOTA_KV: sharedKv,
-      GOOGLE_ROUTES_DAILY_LIMIT: "1",
     };
 
-    const fetchMock = vi.fn(async (url) => {
-      if (String(url).includes("/auth/v1/user")) {
-        return new Response(JSON.stringify({ id: "user-123" }), {
-          status: 200,
-          headers: { "Content-Type": "application/json" },
-        });
-      }
-      if (String(url).includes("routes.googleapis.com")) {
-        return new Response(
-          JSON.stringify({
-            routes: [{ distanceMeters: 88_000, duration: "5280s" }],
-          }),
-          { status: 200, headers: { "Content-Type": "application/json" } },
-        );
-      }
+    const fetchMock = vi.fn(async () => {
       return new Response(
         JSON.stringify({
           routes: [{ summary: { distance: 160_000, duration: 9_000 } }],
@@ -341,58 +318,20 @@ describe("POST /api/car-route boundary", () => {
     });
     vi.stubGlobal("fetch", fetchMock);
 
-    // Expired JWT is rejected before calling GoTrue or Google
     const expiredRes = await onRequest(
       makeContext({
-        env: kvEnv,
+        env: authEnv,
         extraHeaders: { Authorization: `Bearer ${expiredJwt}` },
       }),
     );
     const expiredJson = await expiredRes.json();
     expect(expiredJson.provider).toBe("openrouteservice");
     expect(
-      fetchMock.mock.calls.some(([u]) =>
-        String(u).includes("routes.googleapis.com"),
+      fetchMock.mock.calls.some(
+        ([u]) =>
+          String(u).includes("/auth/v1/user") ||
+          String(u).includes("routes.googleapis.com"),
       ),
     ).toBe(false);
-
-    // Valid future JWT uses shared KV counter and enforces cap across isolates
-    const validPayload = Buffer.from(
-      JSON.stringify({ exp: Math.floor(Date.now() / 1000) + 3600 }),
-    ).toString("base64url");
-    const validJwt = `hdr.${validPayload}.sig`;
-
-    const firstAuth = await (
-      await onRequest(
-        makeContext({
-          env: kvEnv,
-          extraHeaders: { Authorization: `Bearer ${validJwt}` },
-        }),
-      )
-    ).json();
-    expect(firstAuth.provider).toBe("google-routes");
-    expect(sharedKv.put).toHaveBeenCalledTimes(1);
-
-    // Simulate a fresh isolate (reset in-memory counters, keep shared KV)
-    __resetCarRouteServerState();
-    const secondIsolate = await (
-      await onRequest(
-        makeContext({
-          env: kvEnv,
-          extraHeaders: { Authorization: `Bearer ${validJwt}` },
-          body: {
-            ...VALID_BODY,
-            target: {
-              ...VALID_BODY.target,
-              id: "nikko-parking",
-              lat: 36.75,
-              lng: 139.6,
-            },
-          },
-        }),
-      )
-    ).json();
-    // Shared KV cap (1) blocks Google in the fresh isolate -> falls back to ORS
-    expect(secondIsolate.provider).toBe("openrouteservice");
   });
 });

@@ -38,14 +38,10 @@ const CACHE_TTL_MS = 30 * 60 * 1000;
 const CACHE_MAX_ENTRIES = 512;
 const PROVIDER_BUDGET_LIMIT = 400;
 const PROVIDER_BUDGET_WINDOW_MS = 60 * 60 * 1000;
-// Conservative per-isolate daily cap for Google Routes Pro when no shared KV
-// binding (`CAR_ROUTE_QUOTA_KV`) is configured. With a shared KV binding,
-// `GOOGLE_SHARED_DAILY_BUDGET_LIMIT` (150/day × 31 = 4,650/month) applies
-// globally across isolates.
+// Conservative per-isolate UTC-day cap for Google Routes Pro (matches the
+// per-isolate pattern of PROVIDER_BUDGET_LIMIT above; hard account-level
+// billing caps live in Google Cloud Console / Free Trial).
 const GOOGLE_ISOLATE_DAILY_BUDGET_LIMIT = 30;
-const GOOGLE_SHARED_DAILY_BUDGET_LIMIT = 150;
-const GOOGLE_DAILY_BUDGET_WINDOW_MS = 24 * 60 * 60 * 1000;
-const GOOGLE_KV_TTL_SECONDS = 48 * 60 * 60;
 const AUTH_VERIFY_TIMEOUT_MS = 4000;
 const AUTH_CACHE_TTL_MS = 60 * 1000;
 const AUTH_CACHE_MAX_ENTRIES = 128;
@@ -57,7 +53,6 @@ let budgetWindowStart = 0;
 let budgetUsed = 0;
 let googleBudgetDay = "";
 let googleBudgetUsed = 0;
-let googleQuotaChain = Promise.resolve();
 
 function routeCacheKey(body, providerTier) {
   return JSON.stringify([
@@ -137,8 +132,10 @@ function decodeJwtExpMs(token) {
   }
 }
 
-function consumeIsolateGoogleDailyBudget(utcDay, limit) {
-  if (googleBudgetDay !== utcDay) {
+function consumeGoogleDailyBudget(env) {
+  const utcDay = new Date().toISOString().slice(0, 10);
+  const limit = resolveGoogleDailyLimit(env);
+  if (utcDay > googleBudgetDay) {
     googleBudgetDay = utcDay;
     googleBudgetUsed = 0;
   }
@@ -147,67 +144,15 @@ function consumeIsolateGoogleDailyBudget(utcDay, limit) {
   return true;
 }
 
-function parseKvCounter(raw) {
-  if (!raw) return 0;
-  const parsed = parseInt(String(raw), 10);
-  return Number.isInteger(parsed) && parsed >= 0 ? parsed : 0;
-}
-
-async function consumeGoogleDailyBudgetInternal(now, env, direction) {
-  const kv = env?.CAR_ROUTE_QUOTA_KV;
-  const hasSharedKv =
-    kv && typeof kv.get === "function" && typeof kv.put === "function";
-  const limit = resolveGoogleDailyLimit(env, hasSharedKv);
-  const utcDay = new Date(now).toISOString().slice(0, 10);
-
-  if (hasSharedKv) {
-    // Shard KV writes by direction ("outbound" vs "return") so concurrent
-    // round-trip legs never hit Cloudflare KV's 1-write/sec per-key limit,
-    // while still summing both legs against the shared UTC-day limit.
-    const ownKey = `google-routes:${utcDay}:${direction}`;
-    const otherKey = `google-routes:${utcDay}:${direction === "return" ? "outbound" : "return"}`;
-    try {
-      const [ownRaw, otherRaw] = await Promise.all([
-        kv.get(ownKey),
-        kv.get(otherKey),
-      ]);
-      const ownCount = parseKvCounter(ownRaw);
-      const otherCount = parseKvCounter(otherRaw);
-      if (ownCount + otherCount >= limit) return false;
-      if (!consumeIsolateGoogleDailyBudget(utcDay, limit)) return false;
-      await kv.put(ownKey, String(ownCount + 1), {
-        expirationTtl: GOOGLE_KV_TTL_SECONDS,
-      });
-      return true;
-    } catch {
-      // Fail closed on KV quota read/write error so Google is never over-called.
-      return false;
-    }
-  }
-  return consumeIsolateGoogleDailyBudget(utcDay, limit);
-}
-
-function consumeGoogleDailyBudget(now, env, direction) {
-  const next = googleQuotaChain.then(() =>
-    consumeGoogleDailyBudgetInternal(now, env, direction),
-  );
-  googleQuotaChain = next.then(
-    () => undefined,
-    () => undefined,
-  );
-  return next;
-}
-
-function resolveGoogleDailyLimit(env, hasSharedKv) {
-  const fallback = hasSharedKv
-    ? GOOGLE_SHARED_DAILY_BUDGET_LIMIT
-    : GOOGLE_ISOLATE_DAILY_BUDGET_LIMIT;
+function resolveGoogleDailyLimit(env) {
   const raw = env?.GOOGLE_ROUTES_DAILY_LIMIT;
   if (raw === undefined || raw === null || String(raw).trim() === "") {
-    return fallback;
+    return GOOGLE_ISOLATE_DAILY_BUDGET_LIMIT;
   }
   const parsed = parseInt(String(raw), 10);
-  return Number.isInteger(parsed) && parsed > 0 ? parsed : fallback;
+  return Number.isInteger(parsed) && parsed > 0
+    ? parsed
+    : GOOGLE_ISOLATE_DAILY_BUDGET_LIMIT;
 }
 
 async function verifySignedInUser(request, env, now) {
@@ -324,7 +269,6 @@ export function __resetCarRouteServerState() {
   budgetUsed = 0;
   googleBudgetDay = "";
   googleBudgetUsed = 0;
-  googleQuotaChain = Promise.resolve();
 }
 
 export const onRequest = versionedApi(async (context) => {
@@ -398,9 +342,7 @@ async function handlePost(context) {
       ) {
         return apiJson(pendingResult, 200);
       }
-    } else if (
-      await consumeGoogleDailyBudget(now, env, validated.body.direction)
-    ) {
+    } else if (consumeGoogleDailyBudget(env)) {
       const googleWork = routeCarGoogle(validated.body, env)
         .then((result) => {
           writeCachedRoute(googleKey, result, Date.now());
