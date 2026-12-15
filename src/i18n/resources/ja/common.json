@@ -1590,5 +1590,13 @@
     "relatedAria": "ほかの出発地・季節のガイド",
     "relatedHeading": "ほかの出発地・季節のガイド",
     "relatedLink": "{{origin}}発・{{season}}のおすすめ"
+  },
+  "transportBreakdown": {
+    "ariaLabel": "乗換・区間内訳",
+    "originAirportAccess": "空港アクセス",
+    "originPortAccess": "港アクセス",
+    "localAccess": "現地アクセス",
+    "flightSegment": "{{departure}} ✈ {{arrival}}",
+    "ferrySegment": "{{departure}} → {{arrival}}"
   }
 }

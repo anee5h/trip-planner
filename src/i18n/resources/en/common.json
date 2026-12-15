@@ -1590,5 +1590,13 @@
     "relatedAria": "Other origin and season guides",
     "relatedHeading": "More origin & season guides",
     "relatedLink": "{{origin}} · {{season}} picks"
+  },
+  "transportBreakdown": {
+    "ariaLabel": "Route and transfer breakdown",
+    "originAirportAccess": "Airport access",
+    "originPortAccess": "Port access",
+    "localAccess": "local access",
+    "flightSegment": "{{departure}} ✈ {{arrival}}",
+    "ferrySegment": "{{departure}} → {{arrival}}"
   }
 }
