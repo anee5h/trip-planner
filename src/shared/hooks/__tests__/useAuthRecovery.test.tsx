@@ -108,6 +108,29 @@ afterEach(() => {
 });
 
 describe("AuthProvider sign-in methods", () => {
+  it("keeps iOS Home Screen LINE login on the web", async () => {
+    vi.stubGlobal(
+      "navigator",
+      Object.assign(Object.create(navigator), {
+        standalone: true,
+      }),
+    );
+    authMock.signInWithOAuth.mockResolvedValueOnce({ error: null });
+    try {
+      await render();
+      await latestAuth!.signInWithLine();
+      expect(authMock.signInWithOAuth).toHaveBeenLastCalledWith({
+        provider: "custom:line",
+        options: {
+          redirectTo: `${window.location.origin}/`,
+          queryParams: { disable_auto_login: "true" },
+        },
+      });
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  });
+
   it("uses Supabase’s custom LINE provider and the Japanese app return URL", async () => {
     const previous = window.location.pathname;
     window.history.replaceState(null, "", "/ja/destinations");
