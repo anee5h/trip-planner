@@ -2,7 +2,7 @@
 
 Catalogue base: `c25fb10ad594b539799d23e1edc7cd60f3051393` (verified: no)
 KAI-323 artifact base: `a94556fcf2718a05a90c69df878c7c2b44779492`
-Catalogue snapshot SHA-256: `113b68f30b5ff4837f2722e0ba52cf6acf3d4e6c4dbd14e359a65eea63cad6b7`
+Catalogue snapshot SHA-256: `9fa45f900725855845fd8d386ae4234d9158dd702adbd42a7a4f7fd89a760743`
 KAI-323 validated artifacts: 25/25/25/25 records; accepted/manual: 8
 
 This is a deterministic, read-only evaluation. It does not mutate the canonical catalogue, derived assets, Supabase, budget calculations, or production services.

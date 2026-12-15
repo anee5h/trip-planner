@@ -73233,6 +73233,12 @@
           "url": "https://osaka-info.jp/en/spot/osaka-castle-park/",
           "title": "Osaka Info: Osaka Castle Park",
           "accessedAt": "2026-12-08"
+        },
+        {
+          "type": "official",
+          "url": "https://www.osakacastlepark.jp/",
+          "title": "Osaka Castle Park official site",
+          "accessedAt": "2026-12-15"
         }
       ],
       "reviewedAt": "2026-12-15T00:00:00Z",
@@ -73272,7 +73278,7 @@
           }
         ]
       },
-      "changeSummary": "Clarified Main Tower museum hours vs free park entry with separate facility charges and updated openingHoursMetadata.verifiedAt (KAI-306)."
+      "changeSummary": "Promoted Osaka Castle admission.scope to main_site_only (¥1,200 Main Tower vs free park entry with separate facility charges) and updated admission.checkedAt to 2026-12-15 (KAI-306 / KAI-325)."
     },
     "notesJa": "天守閣の通常入館料は大人1,200円です。大阪城公園の入園は無料で、園内の各施設は別途料金が必要です。",
     "reservationJa": "【予約】一般参拝・見学は事前予約不要です。",
@@ -73343,12 +73349,12 @@
         "min": 1200,
         "max": 1200
       },
-      "scope": "general_entry",
-      "basis": "Official Osaka Castle fee table lists ordinary adult admission at ¥1,200; student and group rates excluded.",
+      "scope": "main_site_only",
+      "basis": "Official Osaka Castle Main Tower guide (osakacastle.net/guide/) lists ordinary adult Main Tower admission at ¥1,200 (includes Toyotomi Stone Wall Museum; Osaka Castle Park entry is free while individual facilities charge separately; student and group rates excluded).",
       "sourceUrls": [
         "https://www.osakacastle.net/guide/"
       ],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-15",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
