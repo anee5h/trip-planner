@@ -148,6 +148,16 @@ export function classifyBudgetFit(
         cost.min <= cost.max
       ) {
         confirmedMinimum += cost.min;
+      } else if (
+        cost.kind === "bounded" &&
+        evidence.scope === "origin_travel" &&
+        evidence.fareScope === "corridor_only" &&
+        evidence.verifiedCorridorMinimum !== undefined &&
+        Number.isFinite(evidence.verifiedCorridorMinimum) &&
+        evidence.verifiedCorridorMinimum > 0 &&
+        evidence.verifiedCorridorMinimum <= cost.min
+      ) {
+        confirmedMinimum += evidence.verifiedCorridorMinimum;
       }
     }
     return confirmedMinimum > cap ? "above" : "uncertain";

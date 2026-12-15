@@ -9,6 +9,7 @@ import {
   evaluateBudgetAffordability,
   estimateQualityLabel,
 } from "../tripEstimateEngine";
+import { classifyBudgetFit } from "../budgetConstraint";
 import { formatLocalizedJPYRange } from "../BudgetService";
 
 const origin = { lat: 35.6812, lng: 139.7671 };
@@ -752,3 +753,28 @@ it.each(["disneyland", "disneysea"])(
     ).toEqual([17800, 24800]);
   },
 );
+
+it("counts a verified intercity fare but excludes modeled access on a partial trip", () => {
+  const dest = catalogue.find(
+    (item) => item.id === "nakanoshima-museum-art-osaka",
+  ) as Destination;
+  const input = {
+    dest,
+    mode: "bus",
+    homeCoords: origin,
+    duration: "fullDay",
+    partySize: 2,
+  } as const;
+  const result = calculateTripEstimate(input);
+  expect(result.completeness).toBe("partial");
+  const travel = component(result, "origin_travel");
+  expect(travel.evidence.derivation).toBe("model_estimate");
+  // Tokyo–Osaka, ¥3,300 each way for two adults. Access is extra.
+  expect(classifyBudgetFit(result, 13199)).toBe("above");
+  expect(classifyBudgetFit(result, 13200)).toBe("uncertain");
+  const modeled = calculateTripEstimate({
+    ...input,
+    dest: { ...dest, transportFares: { bus: 3300 } },
+  });
+  expect(classifyBudgetFit(modeled, 13199)).toBe("uncertain");
+});

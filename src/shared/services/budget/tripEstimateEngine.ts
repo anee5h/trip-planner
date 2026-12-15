@@ -761,6 +761,16 @@ function originComponent(
   const baseEvidence = {
     scope: "origin_travel" as const,
     fareScope: transport.evidence.fareScope,
+    ...(transport.evidence.fareScope === "corridor_only" &&
+    transport.evidence.derivation === "source_fact" &&
+    (transport.cost.kind === "bounded" || transport.cost.kind === "open_ended")
+      ? {
+          verifiedCorridorMinimum:
+            transport.cost.kind === "bounded"
+              ? transport.cost.min
+              : transport.cost.from,
+        }
+      : {}),
     sourceUrls: urls,
     assumptionProvenance: transport.evidence.assumptionProvenance,
     ...(transport.incompleteReason
