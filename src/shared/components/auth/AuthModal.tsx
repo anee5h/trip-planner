@@ -253,6 +253,7 @@ export function AuthModal({
 
   const handleSocial = async (
     provider: Extract<SignupAuthProvider, "google" | "line">,
+    method?: "web",
   ) => {
     setError("");
     setSuccess("");
@@ -264,8 +265,9 @@ export function AuthModal({
       isSignup ? "signup" : "signin",
     );
     try {
-      const signIn = provider === "line" ? signInWithLine : signInWithGoogle;
-      const result = await signIn();
+      const result = await (provider === "line"
+        ? signInWithLine(method)
+        : signInWithGoogle());
       if (!result) throw new Error("OAuth provider unavailable");
       if (result.error) throw result.error;
     } catch (err: unknown) {
@@ -489,6 +491,19 @@ export function AuthModal({
                   {t("auth.lineAccountCreationCancel")}
                 </button>
               </div>
+              {"standalone" in navigator && navigator.standalone === true && (
+                <button
+                  type="button"
+                  disabled={loading}
+                  onClick={() => {
+                    setLineAccountDisclosure(false);
+                    void handleSocial("line", "web");
+                  }}
+                  className="min-h-11 text-left underline disabled:opacity-50"
+                >
+                  {t("auth.lineWebLogin")}
+                </button>
+              )}
             </div>
           )}
 

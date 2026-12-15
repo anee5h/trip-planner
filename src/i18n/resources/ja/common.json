@@ -333,6 +333,7 @@
     "continueWithLine": "LINEでログイン",
     "linkExistingLine": "Megurutoのアカウントをお持ちの場合は、いつもの方法でログインし、設定からLINEを連携してください。",
     "lineAccountCreationNotice": "このLINEアカウントがMegurutoアカウントに連携されていない場合、続行すると新しいMegurutoアカウントが作成されます。",
+    "lineWebLogin": "Safariが開いた場合は、LINEのメールアドレスとパスワードで続ける",
     "lineAccountCreationContinue": "理解してLINEで続ける",
     "lineAccountCreationCancel": "戻る",
     "sendMagicLink": "ログインリンクをメールで送る",

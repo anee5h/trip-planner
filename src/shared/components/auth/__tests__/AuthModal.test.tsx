@@ -183,6 +183,27 @@ describe("AuthModal", () => {
     );
   });
 
+  it("offers web login after the LINE disclosure in standalone iOS", async () => {
+    vi.stubGlobal(
+      "navigator",
+      Object.assign(Object.create(navigator), { standalone: true }),
+    );
+    try {
+      authMock.signInWithLine.mockResolvedValueOnce({ error: null });
+      renderAuthModal("signin");
+      const button = (key: string) =>
+        Array.from(document.querySelectorAll("button")).find(
+          (el) => el.textContent === key,
+        );
+      expect(button("auth.lineWebLogin")).toBeUndefined();
+      await act(async () => button("auth.continueWithLine")?.click());
+      await act(async () => button("auth.lineWebLogin")?.click());
+      expect(authMock.signInWithLine).toHaveBeenCalledWith("web");
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  });
+
   it("submits forgot-password email without sending password data", async () => {
     authMock.resetPasswordForEmail.mockResolvedValueOnce({
       data: {},
