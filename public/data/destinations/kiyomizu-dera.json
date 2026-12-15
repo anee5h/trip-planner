@@ -271,10 +271,9 @@
       "max": 500
     },
     "scope": "whole_area",
-    "basis": "Kyoto City Official Travel Guide (ja.kyoto.travel) confirms ordinary adult admission ¥500 (elementary/junior high ¥200); temple hours verified on kiyomizudera.or.jp/access.php#worship.",
+    "basis": "Kyoto City Official Travel Guide (ja.kyoto.travel/times/morning/article/single.php?id=84) publishes the ordinary daytime adult admission fee verbatim (通常拝観料: 大人500円／小中学生200円); special night viewings and optional events are excluded from this scope.",
     "sourceUrls": [
-      "https://ja.kyoto.travel/times/morning/article/single.php?id=84",
-      "https://www.kiyomizudera.or.jp/access.php#worship"
+      "https://ja.kyoto.travel/times/morning/article/single.php?id=84"
     ],
     "checkedAt": "2026-12-15",
     "reviewIntervalMonths": 12

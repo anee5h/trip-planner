@@ -887,7 +887,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Date: 2026-12-15 · sources checked: 2026-12-15 · base `095afc00`
 - Related PR: [#724](https://github.com/anee5h/trip-planner/pull/724) (Open for review).
-- Canonical SHA-256: `113b68f30b5f` → `fffba77ac37e`.
+- Canonical SHA-256: `113b68f30b5f` → `c606a710c3c9`.
 
 **Automated validation**
 
