@@ -29,7 +29,6 @@ describe("Domestic flight route expansion", () => {
       ["ITM", "KMJ"],
       ["NGO", "KOJ"],
       ["FUK", "CTS"],
-      ["FUK", "KOJ"],
       ["HIJ", "CTS"],
       ["CTS", "HKD"],
     ];
@@ -76,20 +75,30 @@ describe("Domestic flight route expansion", () => {
       } as unknown as Destination);
     expect(getFlightTransportEstimate(dazaifu, HAKATA_STATION)).toBeNull();
 
-    const fukToKoj = getFlightTransportEstimate(
-      byId("kagoshima-city"),
-      HAKATA_STATION,
-    );
-    expect(fukToKoj).not.toBeNull();
-    expect(fukToKoj?.details?.departureAirportCode).toBe("FUK");
-    expect(fukToKoj?.details?.arrivalAirportCode).toBe("KOJ");
-
     // Bridge-connected cross-zone trips (Tokushima -> Osaka) must not backtrack
     // to a distant airport (Matsuyama) farther than the destination itself.
     const tokushimaStation = { lat: 34.0746, lng: 134.5515 };
     expect(
       getFlightTransportEstimate(byId("osaka-city"), tokushimaStation),
     ).toBeNull();
+
+    // Rail-only strait crossing (Kuji in Iwate -> Cape Erimo in Hokkaido) must
+    // preserve the scheduled SDJ -> CTS flight rather than comparing against
+    // straight-line distance across the Tsugaru Strait.
+    const kujiStation = { lat: 40.1904, lng: 141.7705 };
+    const capeErimo =
+      all.find((d) => d.id.includes("erimo")) ??
+      ({
+        id: "erimo-test",
+        name: "Hidakasanmyaku-Erimo-Tokachi National Park",
+        region: "Hokkaido",
+        prefecture: "Hokkaido",
+        coordinates: { lat: 42.067, lng: 143.249 },
+      } as unknown as Destination);
+    const kujiToErimo = getFlightTransportEstimate(capeErimo, kujiStation);
+    expect(kujiToErimo).not.toBeNull();
+    expect(kujiToErimo?.details?.departureAirportCode).toBe("SDJ");
+    expect(kujiToErimo?.details?.arrivalAirportCode).toBe("CTS");
 
     // Cross-water proximity (Cape Sata in Kyushu -> Yakushima island) must
     // still offer the scheduled KOJ -> KUM flight.

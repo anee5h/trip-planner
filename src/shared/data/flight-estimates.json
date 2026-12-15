@@ -393,21 +393,12 @@
       "checkedAt": "2026-12-15"
     },
     {
-      "from": "NRT",
-      "to": "ITM",
-      "flightTime": [70, 95],
-      "fare": null,
-      "fareStatus": "unverified",
-      "sourceUrl": "https://www.osaka-airport.co.jp/en/flight/annual",
-      "checkedAt": "2026-12-15"
-    },
-    {
       "from": "ITM",
       "to": "FUK",
       "flightTime": [65, 85],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.osaka-airport.co.jp/en/flight/annual",
+      "sourceUrl": "https://www.fukuoka-airport.jp/en/flight/schedule.html",
       "checkedAt": "2026-12-15"
     },
     {
@@ -471,15 +462,6 @@
       "fare": null,
       "fareStatus": "unverified",
       "sourceUrl": "https://www.matsuyama-airport.co.jp/flight/",
-      "checkedAt": "2026-12-15"
-    },
-    {
-      "from": "FUK",
-      "to": "KOJ",
-      "flightTime": [45, 55],
-      "fare": null,
-      "fareStatus": "unverified",
-      "sourceUrl": "https://www.fukuoka-airport.jp/en/flight/schedule.html",
       "checkedAt": "2026-12-15"
     },
     {

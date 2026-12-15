@@ -210,14 +210,14 @@ export function getFlightTransportEstimate(
     costUnavailable: boolean;
   } | null = null;
 
-  const groundConnectedZones =
+  const roadConnectedZones =
     originZoneId === destinationZoneId ||
     (originZoneId !== "unknown" &&
       getEligibleOriginModes({
         originZoneId,
         destinationZoneId,
         destination: dest,
-      }).crossZoneModes.length > 0);
+      }).crossZoneModes.includes("car"));
   const directDistanceKm = getDistanceKm(
     homeCoords.lat,
     homeCoords.lng,
@@ -231,14 +231,14 @@ export function getFlightTransportEstimate(
     arrAirport.coordinates.lng,
   );
 
-  // For ground-connected trips (same zone or bridge/tunnel-linked zones) where
-  // the origin is already local to the destination's arrival airport (e.g.,
+  // For road-connected trips (same zone or bridge-linked zones) where the
+  // origin is already local to the destination's arrival airport (e.g.,
   // Fukuoka -> Dazaifu near FUK, or Hakodate -> Goryokaku near HKD), do not
   // fall back to a distant airport just to fly back to the same gateway. Never
-  // apply straight-line proximity across water without ground access (e.g.,
-  // Cape Sata in Kyushu -> Yakushima island).
+  // apply straight-line proximity across water without road access (e.g.,
+  // Cape Sata -> Yakushima island or Kuji -> Hokkaido across Tsugaru Strait).
   if (
-    groundConnectedZones &&
+    roadConnectedZones &&
     originToArrivalAirportKm <= 80 &&
     directDistanceKm <= 100
   ) {
@@ -248,14 +248,14 @@ export function getFlightTransportEstimate(
   for (const depAirport of candidateDepAirports) {
     if (depAirport.code === arrAirport.code) continue; // Same airport
 
-    if (groundConnectedZones) {
+    if (roadConnectedZones) {
       const originToDepAirportKm = getDistanceKm(
         homeCoords.lat,
         homeCoords.lng,
         depAirport.coordinates.lat,
         depAirport.coordinates.lng,
       );
-      // Reject fallback departure airports on ground-connected corridors that
+      // Reject fallback departure airports on road-connected corridors that
       // require travelling farther to reach the airport than the direct trip
       // to the destination (e.g., Tokushima -> Matsuyama Airport to reach Osaka).
       if (originToDepAirportKm >= directDistanceKm) continue;
