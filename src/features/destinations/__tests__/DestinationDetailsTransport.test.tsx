@@ -1596,4 +1596,14 @@ describe("DestinationDetails transport rows", () => {
     expect(rowsContainer.textContent).toContain("Rental Car");
     expect(rowsContainer.textContent).not.toContain("Shinkansen");
   });
+
+  it("keeps substantially faster Flight as default on long-haul Tokyo -> Fukuoka even when Shinkansen has a known fare", async () => {
+    render("/destinations/fukuoka-city");
+    await act(async () => {
+      await flush(80);
+    });
+    const beforeYouGo = host.querySelector('[data-section="before-you-go"]')!;
+    const rowsContainer = beforeYouGo.querySelector(".divide-y")!;
+    expect(rowsContainer.textContent).toContain("Flight");
+  });
 });

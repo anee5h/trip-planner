@@ -1345,9 +1345,6 @@ export default function DestinationDetails() {
         estimate.fareScope !== "unknown",
       );
     };
-    const preferredModes = availableModes.filter(hasKnownFare);
-    const candidateModes =
-      preferredModes.length > 0 ? preferredModes : availableModes;
     const oneWayMinutesFor = (mode: string): number => {
       if (mode === "flight" || mode === "ferry") {
         const estimate = mode === "flight" ? flightEstimate : ferryEstimate;
@@ -1361,10 +1358,27 @@ export default function DestinationDetails() {
         ) ?? Infinity
       );
     };
-    const entries = candidateModes.map(
-      (mode) => [mode, oneWayMinutesFor(mode)] as [string, number],
+    const entries = availableModes.map(
+      (mode) =>
+        [mode, oneWayMinutesFor(mode), hasKnownFare(mode)] as [
+          string,
+          number,
+          boolean,
+        ],
     );
-    return entries.reduce((min, curr) => (curr[1] < min[1] ? curr : min))[0];
+    const fastest = entries.reduce((min, curr) =>
+      curr[1] < min[1] ? curr : min,
+    );
+    // Prefer a known-fare mode when its travel time is close to an unpriced
+    // fastest option (e.g. Tokyo -> Osaka Shinkansen vs unverified-fare Flight),
+    // while letting substantially faster flights win on long-haul corridors.
+    if (!fastest[2]) {
+      const closeKnownFare = entries
+        .filter((entry) => entry[2] && entry[1] - fastest[1] <= 45)
+        .sort((a, b) => a[1] - b[1])[0];
+      if (closeKnownFare) return closeKnownFare[0];
+    }
+    return fastest[0];
   }, [
     destination,
     availableModes,
