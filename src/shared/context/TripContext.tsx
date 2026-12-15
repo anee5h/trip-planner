@@ -335,12 +335,14 @@ export function tripContextFromRouteState(state: unknown): TripContextPatch {
     patch.carMode = source.carMode;
   }
   if (
-    source.budgetTier === "economy" ||
-    source.budgetTier === "standard" ||
-    source.budgetTier === "comfortable"
+    (source.budgetTier === "economy" ||
+      source.budgetTier === "standard" ||
+      source.budgetTier === "comfortable") &&
+    (source.budget === undefined ||
+      source.budget === BUDGET_TIER_LIMITS[source.budgetTier])
   ) {
     patch.budget = { kind: "preset", preset: source.budgetTier };
-  } else if (source.budgetTier === "luxury") {
+  } else if (source.budgetTier === "luxury" && source.budget === undefined) {
     patch.budget = { kind: "none" };
   } else if (source.budget !== undefined) {
     patch.budget = normalizeTripBudget(source.budget);

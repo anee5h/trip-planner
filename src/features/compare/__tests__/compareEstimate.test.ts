@@ -103,6 +103,20 @@ describe("resolveCompareEstimate", () => {
       kind: "custom",
       cap: 200000,
     });
+
+    // HomeMatchCard can carry both a stale budgetTier and a custom numeric cap;
+    // a custom cap differing from the preset ceiling must stay custom.
+    expect(
+      tripContextFromRouteState({ budgetTier: "economy", budget: 75000 })
+        .budget,
+    ).toEqual({ kind: "custom", cap: 75000 });
+    expect(
+      tripContextFromRouteState({ budgetTier: "standard", budget: 60000 })
+        .budget,
+    ).toEqual({ kind: "custom", cap: 60000 });
+    expect(
+      tripContextFromRouteState({ budgetTier: "luxury", budget: 50000 }).budget,
+    ).toEqual({ kind: "custom", cap: 50000 });
   });
 
   it("keeps Ueno party size 4 and train context on the canonical engine", () => {
