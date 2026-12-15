@@ -9,6 +9,7 @@ import {
   evaluateBudgetAffordability,
   estimateQualityLabel,
 } from "../tripEstimateEngine";
+import { classifyBudgetFit } from "../budgetConstraint";
 import { formatLocalizedJPYRange } from "../BudgetService";
 
 const origin = { lat: 35.6812, lng: 139.7671 };
@@ -750,5 +751,126 @@ it.each(["disneyland", "disneysea"])(
     expect(
       result.knownSubtotal.map((n, i) => n - without.knownSubtotal[i]),
     ).toEqual([17800, 24800]);
+  },
+);
+
+it("counts a verified intercity fare but excludes modeled access on a partial trip", () => {
+  const dest = catalogue.find(
+    (item) => item.id === "nakanoshima-museum-art-osaka",
+  ) as Destination;
+  const input = {
+    dest,
+    mode: "bus",
+    homeCoords: origin,
+    duration: "fullDay",
+    partySize: 2,
+  } as const;
+  const result = calculateTripEstimate(input);
+  expect(result.completeness).toBe("partial");
+  const travel = component(result, "origin_travel");
+  expect(travel.evidence.derivation).toBe("model_estimate");
+  // Tokyo–Osaka, ¥3,300 each way for two adults. Access is extra.
+  expect(classifyBudgetFit(result, 13199)).toBe("above");
+  expect(classifyBudgetFit(result, 13200)).toBe("uncertain");
+  const modeled = calculateTripEstimate({
+    ...input,
+    dest: { ...dest, transportFares: { bus: 3300 } },
+  });
+  expect(classifyBudgetFit(modeled, 13199)).toBe("uncertain");
+});
+
+it("counts only the adults’ verified share of a family ferry estimate", () => {
+  const dest = catalogue.find(
+    (d) => d.id === "chikubushima-island",
+  ) as Destination;
+  const input = {
+    dest: {
+      ...dest,
+      admission: undefined,
+      admissionApplicability: "applicable" as const,
+    },
+    mode: "ferry",
+    partySize: 2,
+    duration: "fullDay",
+    homeCoords: { lat: 35.375, lng: 136.26 },
+  } as const;
+  const adults = calculateTripEstimateForVisit({ ...input, childCount: 0 });
+  const family = calculateTripEstimateForVisit({ ...input, childCount: 1 });
+  expect(adults.completeness).toBe("partial");
+  expect(
+    component(adults, "origin_travel").evidence.verifiedCorridorMinimum,
+  ).toBe(7600);
+  expect(classifyBudgetFit(adults, 7000)).toBe("above");
+  expect(family.completeness).toBe("partial");
+  expect(classifyBudgetFit(family, 7000)).toBe("uncertain");
+  expect(classifyBudgetFit(family, 3799)).toBe("above");
+  expect(classifyBudgetFit(family, 3800)).toBe("uncertain");
+  const larger = calculateTripEstimateForVisit({
+    ...input,
+    partySize: 4,
+    childCount: 2,
+  });
+  expect(classifyBudgetFit(larger, 7599)).toBe("above");
+  expect(classifyBudgetFit(larger, 7600)).toBe("uncertain");
+  const children = calculateTripEstimateForVisit({ ...input, childCount: 2 });
+  expect(classifyBudgetFit(children, 1)).toBe("uncertain");
+  expect(
+    component(family, "origin_travel").evidence.verifiedCorridorMinimum,
+  ).toBeUndefined();
+  expect(
+    component(
+      calculateTripEstimateForVisit({ ...input, dest, childCount: 1 }),
+      "admission",
+    ).evidence.derivation,
+  ).toBe("model_estimate");
+  expect(family.knownSubtotal).toEqual(adults.knownSubtotal);
+});
+
+it("keeps the adult share of verified entry and local fares without counting estimates", () => {
+  const result = calculateTripEstimateForVisit({
+    dest: destination({ localTransport: verifiedLocal }),
+    mode: "train",
+    includeOriginTravel: true,
+    partySize: 3,
+    childCount: 1,
+    duration: "fullDay",
+  });
+  expect(result.completeness).toBe("partial");
+  // Two adults, each paying at least ¥1,000 entry and ¥300 local travel.
+  expect(classifyBudgetFit(result, 2599)).toBe("above");
+  expect(classifyBudgetFit(result, 2600)).toBe("uncertain");
+});
+
+it.each(["car", "my_car"])(
+  "excludes Atsuta station fares for %s without hiding missing driving costs",
+  (mode) => {
+    const dest = catalogue.find(
+      (d) => d.id === "atsuta-shrine-nagoya",
+    ) as Destination;
+    for (const childCount of [0, 1]) {
+      const input = {
+        dest,
+        mode,
+        homeCoords: origin,
+        partySize: 3,
+        childCount,
+        duration: "fullDay",
+      } as const;
+      const drive = calculateTripEstimateForVisit(input);
+      expect(drive.completeness).toBe("partial");
+      expect(classifyBudgetFit(drive, 999)).toBe("uncertain");
+      expect(component(drive, "local_transport").cost.kind).toBe(
+        "not_applicable",
+      );
+      const transit = calculateTripEstimateForVisit({
+        ...input,
+        mode: "train",
+      });
+      expect(component(transit, "local_transport").cost).toEqual({
+        kind: "bounded",
+        min: 1500,
+        max: 1500,
+      });
+    }
   },
 );

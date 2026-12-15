@@ -423,12 +423,9 @@ test("PR A: Hakone keeps its estimate but discloses uncertain affordability in E
   for (const [path, expected] of [
     [
       "/destinations/hakone-open-air-museum",
-      "Budget fit uncertain — some required costs are unavailable",
+      "Travel cost is a rough estimate.",
     ],
-    [
-      "/ja/destinations/hakone-open-air-museum",
-      "予算内か不明 — 必須費用の一部が利用できません",
-    ],
+    ["/ja/destinations/hakone-open-air-museum", "往復の交通費は概算です。"],
   ] as const) {
     await page.goto(path);
     await page.locator("#detail-tab-cost").click();

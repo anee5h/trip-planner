@@ -20,6 +20,7 @@
  * parking and contingency uplifts.
  */
 
+import { resolveCarAccess } from "../transport/CarAccessService";
 import type {
   AdmissionPriceSelection,
   Destination,
@@ -761,6 +762,16 @@ function originComponent(
   const baseEvidence = {
     scope: "origin_travel" as const,
     fareScope: transport.evidence.fareScope,
+    ...(transport.evidence.fareScope === "corridor_only" &&
+    transport.evidence.derivation === "source_fact" &&
+    (transport.cost.kind === "bounded" || transport.cost.kind === "open_ended")
+      ? {
+          verifiedCorridorMinimum:
+            transport.cost.kind === "bounded"
+              ? transport.cost.min
+              : transport.cost.from,
+        }
+      : {}),
     sourceUrls: urls,
     assumptionProvenance: transport.evidence.assumptionProvenance,
     ...(transport.incompleteReason
@@ -1162,12 +1173,25 @@ function calculate(context: TripEstimateContext): TripEstimateResult {
     localAccess?.kind === "verified_required_access" &&
     localAccess.access === "rail" &&
     localAccess.coverage === "all_required_access";
-  const local = localRailCovered
-    ? component(
-        { kind: "not_applicable" },
-        { scope: "local_transport", derivation: "computed" },
-      )
-    : localTransportComponent(context.dest, partySize);
+  // Driving routes terminate at the destination, bypassing the catalogue's
+  // station transfer. Ferry crossings can still be necessary for drivers.
+  const drivingBypassesTransfer =
+    (context.mode === "car" || context.mode === "my_car") &&
+    (localAccess?.kind === "verified_required_access" ||
+      localAccess?.kind === "bounded_defensible_access") &&
+    localAccess.coverage === "all_required_access" &&
+    localAccess.access !== "ferry" &&
+    resolveCarAccess(context.dest).anchors.some(
+      (anchor) =>
+        anchor.kind !== "station_parking" && anchor.kind !== "ferry_terminal",
+    );
+  const local =
+    localRailCovered || drivingBypassesTransfer
+      ? component(
+          { kind: "not_applicable" },
+          { scope: "local_transport", derivation: "computed" },
+        )
+      : localTransportComponent(context.dest, partySize);
   const estimateTier = estimateTierForBudget(context.budgetTier);
   const meals = mealsComponent(
     context.dest,
@@ -1177,10 +1201,44 @@ function calculate(context: TripEstimateContext): TripEstimateResult {
     mealDurationHours(context),
   );
   const accommodation = accommodationComponent(nights, estimateTier, partySize);
+  const party = selectionForPartySize(context.admissionSelection, partySize);
+  // The planning range uses adult rates for everyone. Only the adults' share
+  // is confirmed when we lack composition-specific pricing.
+  function forParty(item: TripCostComponent): TripCostComponent {
+    const { evidence, cost } = item;
+    if (
+      !party?.childCount ||
+      party.adultCount === undefined ||
+      cost.kind !== "bounded" ||
+      cost.max === 0 ||
+      evidence.admissionPriceOptionsBacked ||
+      (evidence.derivation !== "source_fact" &&
+        evidence.verifiedCorridorMinimum === undefined)
+    )
+      return item;
+    const { verifiedCorridorMinimum, ...rest } = evidence;
+    // Corridor prices are already round-trip party amounts before modeled access.
+    const pricedMinimum = verifiedCorridorMinimum ?? cost.min;
+    const adultMinimum = (pricedMinimum / partySize) * party.adultCount;
+    return {
+      ...item,
+      evidence: {
+        ...rest,
+        ...(adultMinimum > 0 &&
+        evidence.provenance !== "model" &&
+        !evidence.admissionCompositionAssumed
+          ? { verifiedAdultMinimum: adultMinimum }
+          : {}),
+        derivation: "model_estimate",
+        provenance: "model",
+        reason: "insufficient_model_evidence",
+      },
+    };
+  }
   const components = [
-    origin,
-    admission,
-    local,
+    forParty(origin),
+    forParty(admission),
+    forParty(local),
     meals,
     accommodation.component,
   ] as const;

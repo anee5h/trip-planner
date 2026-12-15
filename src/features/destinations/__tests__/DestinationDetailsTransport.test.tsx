@@ -1123,6 +1123,34 @@ describe("DestinationDetails transport rows", () => {
     expect(partialCost?.parentElement?.className).toContain("min-w-0");
   });
 
+  it.each([
+    ["en", 100000, "Tolls excluded"],
+    ["ja", 100000, "通行料は含まれていません"],
+    ["en", 100, "Known costs alone exceed your ¥100 budget"],
+    ["ja", 100, "判明している費用だけで予算の¥100を超えています"],
+  ] as const)(
+    "explains a partial car estimate in %s with a cap of %i",
+    async (locale, budget, expected) => {
+      carRefinementState.routes = providerCarRouteUnknownToll;
+      carRefinementState.status = "provider-backed";
+      localeState.locale = locale;
+      render("/destinations/national-museum-western-art-tokyo", {
+        carMode: "my_car",
+        transportMode: "my_car",
+        publicModes: [],
+        partySize: 2,
+        duration: "fullDay",
+        budget,
+      });
+      await act(async () => {
+        await flush(80);
+      });
+      expect(
+        host.querySelector('[data-testid="budget-fit-note"]')?.textContent,
+      ).toBe(expected);
+    },
+  );
+
   it("renders a personal-car subtotal with unresolved toll in Japanese", async () => {
     carRefinementState.routes = providerCarRouteUnknownToll;
     carRefinementState.status = "provider-backed";

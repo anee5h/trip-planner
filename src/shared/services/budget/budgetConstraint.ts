@@ -1,6 +1,9 @@
 import { BUDGET_TIER_LIMITS, type BudgetTier } from "@/shared/types/planner";
 import type { TripBudget } from "@/shared/context/TripContext";
-import type { AffordabilityEstimate } from "./tripEstimateEngine";
+import type {
+  AffordabilityEstimate,
+  TripEstimateResult,
+} from "./tripEstimateEngine";
 import { evaluateAffordability } from "./tripEstimateEngine";
 
 /**
@@ -112,20 +115,58 @@ export type BudgetFitState = "within" | "may_exceed" | "above" | "uncertain";
  * KAI-279 Blocker-2 fix: classify affordability from the estimate of ONE
  * mode — the mode the traveller is actually viewing/selected. This function
  * deliberately receives a single estimate: it never scans alternate modes, so
- * a selected mode with partial/unresolved required costs stays UNCERTAIN even
+ * a partial estimate cannot claim a fit even
  * when another (unselected) mode would fit the cap (KAI-277 preserved).
  *
  *   complete total, max <= cap          -> within
  *   complete total, min <= cap < max    -> may_exceed
  *   complete total, min > cap           -> above
- *   no complete total (partial/unavail) -> uncertain (never a within claim)
+ *   partial -> above only if the known minimum exceeds the cap
  */
 export function classifyBudgetFit(
-  estimate: AffordabilityEstimate | undefined | null,
+  estimate:
+    | (AffordabilityEstimate &
+        Partial<Pick<TripEstimateResult, "components" | "completeness">>)
+    | undefined
+    | null,
   cap: number | undefined,
 ): BudgetFitState {
   if (cap === undefined || !Number.isFinite(cap)) return "uncertain";
-  if (!estimate?.total) return "uncertain";
+  if (!estimate?.total) {
+    if (cap < 0 || estimate?.completeness !== "partial") return "uncertain";
+    // knownSubtotal also includes allowances and rough fare profiles. Only
+    // source-backed prices can prove an overrun before all costs are known.
+    let confirmedMinimum = 0;
+    for (const { cost, evidence } of estimate.components ?? []) {
+      if (
+        cost.kind === "bounded" &&
+        evidence.derivation === "source_fact" &&
+        evidence.provenance !== "model" &&
+        !evidence.admissionCompositionAssumed &&
+        Number.isFinite(cost.min) &&
+        cost.min >= 0 &&
+        cost.min <= cost.max
+      ) {
+        confirmedMinimum += cost.min;
+        continue;
+      }
+      if (cost.kind !== "bounded") continue;
+      const minimum =
+        evidence.verifiedAdultMinimum ??
+        (evidence.scope === "origin_travel" &&
+        evidence.fareScope === "corridor_only"
+          ? evidence.verifiedCorridorMinimum
+          : undefined);
+      if (
+        minimum !== undefined &&
+        Number.isFinite(minimum) &&
+        minimum > 0 &&
+        minimum <= cost.min
+      )
+        confirmedMinimum += minimum;
+    }
+    return confirmedMinimum > cap ? "above" : "uncertain";
+  }
   const state = evaluateAffordability(estimate, cap);
   if (state === "fits") return "within";
   if (state === "may_exceed") return "may_exceed";

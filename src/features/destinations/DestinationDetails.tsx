@@ -208,9 +208,22 @@ const DETAIL_COPY = {
     costUnavailable: "Cost unavailable",
     budgetWithin: "Within your ¥{{amount}} total budget",
     budgetMayExceed: "May exceed your ¥{{amount}} total budget",
+    partialAbove: "Known costs alone exceed your ¥{{amount}} budget",
     budgetAbove: "Above your ¥{{amount}} total budget",
-    budgetUncertain:
-      "Budget fit uncertain — some required costs are unavailable",
+    budgetUncertain: "This estimate is too rough to confirm a budget fit.",
+    missingCosts: {
+      toll_unknown: "Tolls excluded",
+      origin_travel: "Travel cost unconfirmed",
+      train: "Train fare unconfirmed",
+      bus: "Bus fare unconfirmed",
+      admission: "Admission cost unconfirmed",
+      local_transport: "Local transport cost unconfirmed",
+      accommodation: "Accommodation cost unconfirmed",
+      meals: "Meal cost unconfirmed",
+      other: "Additional cost unconfirmed",
+    },
+    roughLocal: "Local transport is a rough estimate.",
+    roughTravel: "Travel cost is a rough estimate.",
     corridorFareOnly: "Intercity fare only; local access cost is not modeled",
     localBoundedFare: "Local fare estimate (bounded)",
     atAGlance: "At a glance",
@@ -262,8 +275,22 @@ const DETAIL_COPY = {
     costUnavailable: "料金不明",
     budgetWithin: "合計 ¥{{amount}} の予算内に収まる見込み",
     budgetMayExceed: "合計 ¥{{amount}} の予算を超える可能性があります",
+    partialAbove: "判明している費用だけで予算の¥{{amount}}を超えています",
     budgetAbove: "合計 ¥{{amount}} の予算を超えています",
-    budgetUncertain: "予算内か不明 — 必須費用の一部が利用できません",
+    budgetUncertain: "概算のため、予算内かどうかは判断できません。",
+    missingCosts: {
+      toll_unknown: "通行料は含まれていません",
+      origin_travel: "往復の交通費は未確認です",
+      train: "鉄道運賃は未確認です",
+      bus: "バス運賃は未確認です",
+      admission: "入場料は未確認です",
+      local_transport: "現地の交通費は未確認です",
+      accommodation: "宿泊費は未確認です",
+      meals: "食費は未確認です",
+      other: "その他の費用は未確認です",
+    },
+    roughLocal: "現地の交通費は概算です。",
+    roughTravel: "往復の交通費は概算です。",
     corridorFareOnly: "都市間交通の料金のみ（現地アクセス費は未算出）",
     localBoundedFare: "近距離運賃の概算（範囲推定）",
     atAGlance: "概要",
@@ -1436,8 +1463,7 @@ export default function DestinationDetails() {
   // KAI-279 (review fix): affordability classification against the ACTIVE
   // flat party-total cap, evaluated on the estimate of the mode the traveller
   // is actually viewing/has selected — NEVER a scan across alternate modes.
-  // A selected mode with partial/unresolved required costs stays UNCERTAIN
-  // even when another mode would fit (KAI-277 preserved).
+  // A partial subtotal can prove the cap is exceeded, never that it fits.
   const budgetFitNote = useMemo(() => {
     const cap = activeBudget;
     if (cap === undefined || !Number.isFinite(cap)) return null;
@@ -1450,10 +1476,42 @@ export default function DestinationDetails() {
     if (state === "may_exceed")
       return copy.budgetMayExceed.replace("{{amount}}", amount);
     if (state === "above")
-      return copy.budgetAbove.replace("{{amount}}", amount);
-    return copy.budgetUncertain.replace("{{amount}}", amount);
+      return (
+        result?.completeness === "partial"
+          ? copy.partialAbove
+          : copy.budgetAbove
+      ).replace("{{amount}}", amount);
+    if (result?.missingComponents.length) {
+      return result.missingComponents
+        .map(({ scope, reason }) => {
+          if (reason === "toll_unknown") return copy.missingCosts.toll_unknown;
+          if (scope === "origin_travel") {
+            if (
+              selectedTransport === "train" ||
+              selectedTransport === "shinkansen"
+            )
+              return copy.missingCosts.train;
+            if (selectedTransport === "bus") return copy.missingCosts.bus;
+          }
+          return copy.missingCosts[scope];
+        })
+        .join(" · ");
+    }
+    const rough = result?.components.find(
+      ({ evidence }) =>
+        evidence.reason === "insufficient_model_evidence" &&
+        (evidence.scope === "local_transport" ||
+          evidence.scope === "origin_travel"),
+    );
+    if (rough)
+      return rough.evidence.scope === "local_transport"
+        ? copy.roughLocal
+        : copy.roughTravel;
+    return copy.budgetUncertain;
   }, [
     activeBudget,
+    activeBudgetTier,
+    homeStationTransportZoneId,
     destination,
     selectedTransport,
     copy,
