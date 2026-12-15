@@ -46,139 +46,87 @@ function makeFerryEstimate(
 }
 
 describe("buildTransferBreakdown", () => {
-  it("returns Tokaido/Sanyo Shinkansen service classes and transfer legs in EN and JA", () => {
-    const en = buildTransferBreakdown({
-      mode: "shinkansen",
-      destination: { prefecture: "Osaka" },
-      flightEstimate: null,
-      ferryEstimate: null,
-      locale: "en",
-    });
-    expect(en).toEqual({
-      legChain: "Station access → Shinkansen → local access",
-      serviceNote: "Tokaido / Sanyo Shinkansen · Nozomi · Hikari · Kodama",
+  it("returns structured airport pair and airport names for verified flight estimates", () => {
+    expect(
+      buildTransferBreakdown({
+        mode: "flight",
+        flightEstimate: makeFlightEstimate(),
+        ferryEstimate: null,
+      }),
+    ).toEqual({
+      kind: "flight",
+      departure: "HND",
+      arrival: "ITM",
+      serviceNote: "Haneda Airport → Osaka Itami Airport",
     });
 
-    const ja = buildTransferBreakdown({
-      mode: "shinkansen",
-      destination: { prefecture: "Osaka Prefecture" },
-      flightEstimate: null,
-      ferryEstimate: null,
-      locale: "ja",
-    });
-    expect(ja).toEqual({
-      legChain: "出発駅アクセス → 新幹線 → 現地アクセス",
-      serviceNote: "東海道・山陽新幹線・のぞみ・ひかり・こだま",
-    });
-  });
-
-  it("maps Tohoku, Hokuriku, Joetsu, and Kyushu Shinkansen corridors accurately", () => {
-    const sendai = buildTransferBreakdown({
-      mode: "shinkansen",
-      destination: { prefecture: "Miyagi" },
-      flightEstimate: null,
-      ferryEstimate: null,
-      locale: "en",
-    });
-    expect(sendai?.serviceNote).toContain("Hayabusa");
-
-    const kanazawa = buildTransferBreakdown({
-      mode: "shinkansen",
-      destination: { prefecture: "Ishikawa" },
-      flightEstimate: null,
-      ferryEstimate: null,
-      locale: "en",
-    });
-    expect(kanazawa?.serviceNote).toContain("Kagayaki");
-
-    const niigata = buildTransferBreakdown({
-      mode: "shinkansen",
-      destination: { prefecture: "Niigata" },
-      flightEstimate: null,
-      ferryEstimate: null,
-      locale: "en",
-    });
-    expect(niigata?.serviceNote).toContain("Toki");
-
-    const kumamoto = buildTransferBreakdown({
-      mode: "shinkansen",
-      destination: { prefecture: "Kumamoto" },
-      flightEstimate: null,
-      ferryEstimate: null,
-      locale: "en",
-    });
-    expect(kumamoto?.serviceNote).toContain("Mizuho");
-  });
-
-  it("omits corridor serviceNote when prefecture is ambiguous (e.g. Tokyo hub)", () => {
-    const tokyo = buildTransferBreakdown({
-      mode: "shinkansen",
-      destination: { prefecture: "Tokyo" },
-      flightEstimate: null,
-      ferryEstimate: null,
-      locale: "en",
-    });
-    expect(tokyo).toEqual({
-      legChain: "Station access → Shinkansen → local access",
+    expect(
+      buildTransferBreakdown({
+        mode: "flight",
+        flightEstimate: makeFlightEstimate({
+          departureAirportName: undefined,
+          arrivalAirportName: undefined,
+        }),
+        ferryEstimate: null,
+      }),
+    ).toEqual({
+      kind: "flight",
+      departure: "HND",
+      arrival: "ITM",
       serviceNote: undefined,
     });
   });
 
-  it("returns airport-to-airport leg chain and airport names for flight mode", () => {
-    const flight = buildTransferBreakdown({
-      mode: "flight",
-      destination: { prefecture: "Osaka" },
-      flightEstimate: makeFlightEstimate(),
-      ferryEstimate: null,
-      locale: "en",
-    });
-    expect(flight).toEqual({
-      legChain: "Airport access → HND ✈ ITM → local access",
-      serviceNote: "Haneda Airport → Osaka Itami Airport",
-    });
+  it("returns null for flight when origin/arrival airport codes are missing", () => {
+    expect(
+      buildTransferBreakdown({
+        mode: "flight",
+        flightEstimate: null,
+        ferryEstimate: null,
+      }),
+    ).toBeNull();
 
-    const missingCodes = buildTransferBreakdown({
-      mode: "flight",
-      destination: { prefecture: "Osaka" },
-      flightEstimate: null,
-      ferryEstimate: null,
-      locale: "en",
-    });
-    expect(missingCodes).toBeNull();
+    expect(
+      buildTransferBreakdown({
+        mode: "flight",
+        flightEstimate: makeFlightEstimate({ departureAirportCode: undefined }),
+        ferryEstimate: null,
+      }),
+    ).toBeNull();
   });
 
-  it("returns port-to-port leg chain and operator note for ferry mode", () => {
-    const ferry = buildTransferBreakdown({
-      mode: "ferry",
-      destination: { prefecture: "Niigata" },
-      flightEstimate: null,
-      ferryEstimate: makeFerryEstimate(),
-      locale: "en",
-    });
-    expect(ferry).toEqual({
-      legChain: "Port access → Niigata Port → Ryotsu Port → local access",
+  it("returns structured port pair and operator note for verified ferry estimates", () => {
+    expect(
+      buildTransferBreakdown({
+        mode: "ferry",
+        flightEstimate: null,
+        ferryEstimate: makeFerryEstimate(),
+      }),
+    ).toEqual({
+      kind: "ferry",
+      departure: "Niigata Port",
+      arrival: "Ryotsu Port",
       serviceNote: "Sado Kisen · Jetfoil",
     });
+
+    expect(
+      buildTransferBreakdown({
+        mode: "ferry",
+        flightEstimate: null,
+        ferryEstimate: makeFerryEstimate({ departurePortName: undefined }),
+      }),
+    ).toBeNull();
   });
 
-  it("returns null for door-to-door driving modes (car, my_car)", () => {
-    expect(
-      buildTransferBreakdown({
-        mode: "car",
-        destination: { prefecture: "Osaka" },
-        flightEstimate: null,
-        ferryEstimate: null,
-        locale: "en",
-      }),
-    ).toBeNull();
-    expect(
-      buildTransferBreakdown({
-        mode: "my_car",
-        destination: { prefecture: "Osaka" },
-        flightEstimate: null,
-        ferryEstimate: null,
-        locale: "en",
-      }),
-    ).toBeNull();
+  it("returns null for modes without origin-aware terminal-pair details", () => {
+    for (const mode of ["shinkansen", "train", "bus", "car", "my_car", null]) {
+      expect(
+        buildTransferBreakdown({
+          mode,
+          flightEstimate: makeFlightEstimate(),
+          ferryEstimate: makeFerryEstimate(),
+        }),
+      ).toBeNull();
+    }
   });
 });

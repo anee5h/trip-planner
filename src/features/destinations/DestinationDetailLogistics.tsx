@@ -281,21 +281,15 @@ export function DestinationDetailBeforeYouGo({
     selectedTransport !== null &&
     isModeVisible(selectedTransport) &&
     ((selectedTransport === "flight" && Boolean(flightEstimate)) ||
-      (selectedTransport === "ferry" && Boolean(ferryEstimate)) ||
-      ((selectedTransport === "train" ||
-        selectedTransport === "shinkansen" ||
-        selectedTransport === "bus") &&
-        groundMinutesFor(selectedTransport) !== undefined));
+      (selectedTransport === "ferry" && Boolean(ferryEstimate)));
   const selectedTransferBreakdown =
     !sameOriginAnchorDestination &&
     hasDisplayableTravelTime &&
     hasVisibleSelectedMode
       ? buildTransferBreakdown({
           mode: selectedTransport,
-          destination,
           flightEstimate,
           ferryEstimate,
-          locale,
         })
       : null;
   const modeRowClass = (mode: string) =>
@@ -558,15 +552,19 @@ export function DestinationDetailBeforeYouGo({
               </div>
               {selectedTransferBreakdown && (
                 <div
-                  aria-label={
-                    locale === "ja"
-                      ? "乗換・路線内訳"
-                      : "Route and transfer breakdown"
-                  }
+                  aria-label={t("transportBreakdown.ariaLabel")}
                   className="mt-2.5 rounded-xl bg-slate-50/80 px-3.5 py-2 text-xs text-slate-600 dark:bg-slate-800/40 dark:text-slate-300"
                 >
                   <div className="font-medium text-slate-700 dark:text-slate-200">
-                    {selectedTransferBreakdown.legChain}
+                    {t(
+                      selectedTransferBreakdown.kind === "flight"
+                        ? "transportBreakdown.flightLegChain"
+                        : "transportBreakdown.ferryLegChain",
+                      {
+                        departure: selectedTransferBreakdown.departure,
+                        arrival: selectedTransferBreakdown.arrival,
+                      },
+                    )}
                   </div>
                   {selectedTransferBreakdown.serviceNote && (
                     <div className="mt-0.5 text-slate-500 dark:text-slate-400">
