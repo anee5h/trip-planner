@@ -6,6 +6,7 @@ import type { TransportZoneId } from "../../types/transportTopology";
 import { getBestEstimateBetween, getDistanceKm } from "./TransportEstimator";
 import {
   getAirportZone,
+  getEligibleOriginModes,
   resolveDestinationTransportZone,
   resolveOriginTransportZone,
 } from "./TransportTopologyService";
@@ -209,7 +210,14 @@ export function getFlightTransportEstimate(
     costUnavailable: boolean;
   } | null = null;
 
-  const sameTransportZone = originZoneId === destinationZoneId;
+  const groundConnectedZones =
+    originZoneId === destinationZoneId ||
+    (originZoneId !== "unknown" &&
+      getEligibleOriginModes({
+        originZoneId,
+        destinationZoneId,
+        destination: dest,
+      }).crossZoneModes.length > 0);
   const directDistanceKm = getDistanceKm(
     homeCoords.lat,
     homeCoords.lng,
@@ -223,13 +231,14 @@ export function getFlightTransportEstimate(
     arrAirport.coordinates.lng,
   );
 
-  // For same-zone ground-connected trips where the origin is already local to
-  // the destination's arrival airport (e.g., Fukuoka -> Dazaifu near FUK, or
-  // Hakodate -> Goryokaku near HKD), do not fall back to a distant airport just
-  // to fly back to the same gateway. Never apply straight-line proximity across
-  // water (e.g., Cape Sata in Kyushu -> Yakushima island).
+  // For ground-connected trips (same zone or bridge/tunnel-linked zones) where
+  // the origin is already local to the destination's arrival airport (e.g.,
+  // Fukuoka -> Dazaifu near FUK, or Hakodate -> Goryokaku near HKD), do not
+  // fall back to a distant airport just to fly back to the same gateway. Never
+  // apply straight-line proximity across water without ground access (e.g.,
+  // Cape Sata in Kyushu -> Yakushima island).
   if (
-    sameTransportZone &&
+    groundConnectedZones &&
     originToArrivalAirportKm <= 80 &&
     directDistanceKm <= 100
   ) {
@@ -239,15 +248,16 @@ export function getFlightTransportEstimate(
   for (const depAirport of candidateDepAirports) {
     if (depAirport.code === arrAirport.code) continue; // Same airport
 
-    if (sameTransportZone) {
+    if (groundConnectedZones) {
       const originToDepAirportKm = getDistanceKm(
         homeCoords.lat,
         homeCoords.lng,
         depAirport.coordinates.lat,
         depAirport.coordinates.lng,
       );
-      // Reject same-zone fallback departure airports that require travelling
-      // farther to reach the airport than the direct trip to the destination.
+      // Reject fallback departure airports on ground-connected corridors that
+      // require travelling farther to reach the airport than the direct trip
+      // to the destination (e.g., Tokushima -> Matsuyama Airport to reach Osaka).
       if (originToDepAirportKm >= directDistanceKm) continue;
     }
 

@@ -84,6 +84,13 @@ describe("Domestic flight route expansion", () => {
     expect(fukToKoj?.details?.departureAirportCode).toBe("FUK");
     expect(fukToKoj?.details?.arrivalAirportCode).toBe("KOJ");
 
+    // Bridge-connected cross-zone trips (Tokushima -> Osaka) must not backtrack
+    // to a distant airport (Matsuyama) farther than the destination itself.
+    const tokushimaStation = { lat: 34.0746, lng: 134.5515 };
+    expect(
+      getFlightTransportEstimate(byId("osaka-city"), tokushimaStation),
+    ).toBeNull();
+
     // Cross-water proximity (Cape Sata in Kyushu -> Yakushima island) must
     // still offer the scheduled KOJ -> KUM flight.
     const capeSata = { lat: 31.001, lng: 130.661 };
