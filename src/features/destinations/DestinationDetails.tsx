@@ -735,10 +735,19 @@ export default function DestinationDetails() {
     return { travelDate: new Date(`${travelDate}T12:00:00`) };
   }, [activeTravelDate]);
 
+  const [selectedTransportState, setSelectedTransport] = useState<
+    string | null
+  >(null);
+
   // KAI-226 intent-triggered ORS: the deterministic estimate renders
   // immediately; this refinement requests the provider only because the
   // destination was opened (max one round-trip pair; cache-first).
-  const detailCarMode = activeCarMode;
+  const detailCarMode =
+    selectedTransportState === "car"
+      ? "rental"
+      : selectedTransportState === "my_car"
+        ? "my_car"
+        : activeCarMode;
   const carRefinement = useDestinationCarRouteRefinement(
     destination ?? undefined,
     {
@@ -1166,41 +1175,76 @@ export default function DestinationDetails() {
       activeCarMode,
     );
 
+  const selectorModes = useMemo(() => {
+    const ordered: string[] = [
+      "train",
+      "shinkansen",
+      "flight",
+      "bus",
+      "car",
+      "my_car",
+      "ferry",
+    ];
+    const hasExplicitModeFilter = activeModes !== null;
+    const modes: string[] = [];
+    for (const mode of ordered) {
+      if (!eligibleModes.includes(mode)) continue;
+      if (hasExplicitModeFilter && !isModeAllowedByIntent(mode)) continue;
+      if (mode === "flight") {
+        if (
+          flightEstimate &&
+          isTravelEstimateDisplayable({
+            ...flightEstimate,
+            evidence: "estimated",
+          })
+        ) {
+          modes.push(mode);
+        }
+        continue;
+      }
+      if (mode === "ferry") {
+        if (
+          ferryEstimate &&
+          isTravelEstimateDisplayable({
+            ...ferryEstimate,
+            evidence: "estimated",
+          })
+        ) {
+          modes.push(mode);
+        }
+        continue;
+      }
+      if (mode === "car" || mode === "my_car") {
+        if (isModeAllowedByIntent(mode) || displayableGroundEstimateFor(mode)) {
+          modes.push(mode);
+        }
+        continue;
+      }
+      if (
+        displayableGroundEstimateFor(mode as "train" | "shinkansen" | "bus")
+      ) {
+        modes.push(mode);
+      }
+    }
+    return modes;
+  }, [
+    destination,
+    eligibleModes,
+    activeModes,
+    activePublicModes,
+    activeCarMode,
+    homeStationCoords,
+    flightEstimate,
+    ferryEstimate,
+    carRefinement,
+  ]);
+
   const isModeVisible = (mode: string) => {
     // Deny-all: an empty eligible set hides every mode.
-    if (
-      eligibleModes.length === 0 ||
-      !eligibleModes.includes(mode as never) ||
-      !isModeAllowedByIntent(mode)
-    ) {
+    if (eligibleModes.length === 0) {
       return false;
     }
-    if (mode === "flight") {
-      return Boolean(
-        flightEstimate &&
-        isTravelEstimateDisplayable({
-          ...flightEstimate,
-          evidence: "estimated",
-        }),
-      );
-    }
-    if (mode === "ferry") {
-      return Boolean(
-        ferryEstimate &&
-        isTravelEstimateDisplayable({
-          ...ferryEstimate,
-          evidence: "estimated",
-        }),
-      );
-    }
-    const hasGroundEstimate = Boolean(
-      displayableGroundEstimateFor(
-        mode as "train" | "shinkansen" | "bus" | "car" | "my_car",
-      ),
-    );
-    const isExplicitRoadSelection =
-      (mode === "car" || mode === "my_car") && isModeAllowedByIntent(mode);
-    return hasGroundEstimate || isExplicitRoadSelection;
+    return selectorModes.includes(mode);
   };
 
   const availableModes = useMemo(() => {
@@ -1312,16 +1356,16 @@ export default function DestinationDetails() {
     ferryEstimate,
   ]);
 
-  const [selectedTransportState, setSelectedTransport] = useState<
-    string | null
-  >(null);
   const selectedTransport =
-    selectedTransportState && availableModes.includes(selectedTransportState)
+    selectedTransportState && selectorModes.includes(selectedTransportState)
       ? selectedTransportState
       : navState?.transportMode &&
-          availableModes.includes(navState.transportMode)
+          selectorModes.includes(navState.transportMode)
         ? navState.transportMode
-        : defaultMode;
+        : defaultMode && selectorModes.includes(defaultMode)
+          ? defaultMode
+          : (selectorModes.find((mode) => availableModes.includes(mode)) ??
+            defaultMode);
 
   const planningCarCostOptions = useMemo(() => {
     if (selectedTransport === "car") {
@@ -2279,7 +2323,7 @@ export default function DestinationDetails() {
               }
               locale={locale}
               copy={copy}
-              availableModes={availableModes}
+              availableModes={selectorModes}
               hasDisplayableTravelTime={hasDisplayableTravelTime}
               selectedTransport={selectedTransport}
               setSelectedTransport={setSelectedTransport}
