@@ -78,6 +78,8 @@ const busRoutes = (
       sourceUrl?: string;
       checkedAt?: string;
       fare?: [number, number | null] | null;
+      fareStatus?: string;
+      fareFrom?: number;
       fareVariability?: string;
       operator?: string;
       serviceName?: string;
@@ -232,8 +234,10 @@ describe("KAI-12 transport registry invariants", () => {
   it("bus fares are valid ranges or null with variability", () => {
     for (const route of busRoutes) {
       if (route.fare !== null) {
-        // Dynamic fares may have a null upper bound ("from ¥X"); a range
-        // must never be empty or negative, and never have a null lower bound.
+        expect(route.fare![1]).not.toBeNull();
+        expect(route.fareFrom).toBeUndefined();
+        if (route.fare![0] === 0)
+          expect(route.fareStatus).toBe("verified_free");
         expect(route.fare!.length).toBe(2);
         expect(route.fare![0]).not.toBeNull();
         expect(route.fare![0]!).toBeGreaterThanOrEqual(0);
@@ -241,6 +245,10 @@ describe("KAI-12 transport registry invariants", () => {
           expect(route.fare![1]).toBeGreaterThanOrEqual(route.fare![0]!);
         }
         expect(route.fareVariability).toBeTruthy();
+      } else {
+        expect(route.fareStatus).toBe("unavailable");
+        if (route.fareFrom !== undefined)
+          expect(route.fareFrom).toBeGreaterThan(0);
       }
     }
   });

@@ -6,7 +6,9 @@ import {
   getBand,
   getDerivedTripDurationHours,
   getDayTripAvailableTimeHours,
+  getDayTripTravelDurationEvidence,
   getDayTripTravelEfficiency,
+  getTravelDurationEvidence,
   getVisitBand,
   matchesPersonalizedDayTripDuration,
   matchesVisitDuration,
@@ -555,5 +557,44 @@ describe("TripDurationService", () => {
     expect(longVisit.travelHours).toBe(shortVisit.travelHours);
     expect(longVisit.travelEnvelopeShare).toBe(shortVisit.travelEnvelopeShare);
     expect(longVisit.contribution).toBeGreaterThan(shortVisit.contribution);
+  });
+
+  it("prefers a daytime-capable bus over a faster night-only coach for day-trip checks (KAI-510)", () => {
+    // Tokyo → Kyoto has a JR night bus ([426, 472], midpoint 449) and a Willer
+    // mixed service ([432, 468], midpoint 450). Day-trip evidence must retry
+    // without night-only coaches instead of hiding the valid daytime option.
+    const kyoto: Destination = {
+      ...destination,
+      id: "kyoto-city",
+      name: "Kyoto",
+      prefecture: "Kyoto",
+      municipalityId: "Kyoto:kyoto",
+      coordinates: { lat: 34.9858, lng: 135.7588 },
+    };
+    const tokyo = { lat: 35.6812, lng: 139.7671 };
+
+    const general = getTravelDurationEvidence(
+      kyoto,
+      { homeStationCoords: tokyo },
+      ["bus"],
+    );
+    expect(general.estimate?.mode).toBe("bus");
+    expect(
+      general.estimate && "servicePeriod" in general.estimate
+        ? general.estimate.servicePeriod
+        : undefined,
+    ).toBe("night");
+
+    const dayTrip = getDayTripTravelDurationEvidence(
+      kyoto,
+      { homeStationCoords: tokyo },
+      ["bus"],
+    );
+    expect(dayTrip.estimate?.mode).toBe("bus");
+    expect(
+      dayTrip.estimate && "servicePeriod" in dayTrip.estimate
+        ? dayTrip.estimate.servicePeriod
+        : undefined,
+    ).toBe("mixed");
   });
 });
