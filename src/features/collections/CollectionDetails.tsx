@@ -1,6 +1,7 @@
 import { useCatalogue } from "@/shared/hooks/useCatalogue";
 import { useParams, Link, useSearchParams } from "react-router-dom";
 import { useTripStore } from "@/shared/hooks/useTripStore";
+import { useAuth } from "@/shared/hooks/useAuth";
 import { getCollectionBySlug } from "@/shared/data/collections";
 import {
   getCollectionDestinationGroups,
@@ -33,6 +34,7 @@ export default function CollectionDetails() {
   const unvisitedFirst = searchParams.get("sort") === "unvisited";
   const collection = slug ? getCollectionBySlug(slug) : undefined;
   const { visited } = useTripStore();
+  const { user } = useAuth();
   const { locale } = useLocale();
   const { t } = useTranslation();
 
@@ -140,27 +142,29 @@ export default function CollectionDetails() {
           {content.description}
         </p>
 
-        {/* Progress Tracker */}
-        <div className="mb-5 max-w-xl">
-          <div className="flex justify-between items-center text-sm font-bold mb-2">
-            <span className="text-slate-800 dark:text-slate-200 flex items-center gap-2">
-              <CheckCircle2 className="w-4 h-4 text-emerald-500" />
-              {progress.visited} / {progress.total}{" "}
-              {isUNESCOCollection
-                ? t("ui.unescoVisited").toLowerCase()
-                : t("ui.visited").toLowerCase()}
-            </span>
-            <span className="text-emerald-700 dark:text-emerald-300">
-              {progress.percent}%
-            </span>
+        {/* Progress Tracker — hidden for signed-out guests with 0 visits (KAI-476) */}
+        {(Boolean(user) || progress.visited > 0) && (
+          <div className="mb-5 max-w-xl">
+            <div className="flex justify-between items-center text-sm font-bold mb-2">
+              <span className="text-slate-800 dark:text-slate-200 flex items-center gap-2">
+                <CheckCircle2 className="w-4 h-4 text-emerald-500" />
+                {progress.visited} / {progress.total}{" "}
+                {isUNESCOCollection
+                  ? t("ui.unescoVisited").toLowerCase()
+                  : t("ui.visited").toLowerCase()}
+              </span>
+              <span className="text-emerald-700 dark:text-emerald-300">
+                {progress.percent}%
+              </span>
+            </div>
+            <div className="w-full h-2.5 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
+              <div
+                className="h-full bg-emerald-700 transition-all duration-500 rounded-full"
+                style={{ width: `${progress.percent}%` }}
+              />
+            </div>
           </div>
-          <div className="w-full h-2.5 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
-            <div
-              className="h-full bg-emerald-700 transition-all duration-500 rounded-full"
-              style={{ width: `${progress.percent}%` }}
-            />
-          </div>
-        </div>
+        )}
 
         {collection.metadata && (
           <details className="border-t border-slate-200 pt-4 text-xs text-slate-500 dark:border-slate-800 dark:text-slate-300">
