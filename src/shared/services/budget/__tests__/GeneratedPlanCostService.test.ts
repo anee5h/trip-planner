@@ -437,7 +437,7 @@ describe("GeneratedPlanCostService", () => {
     });
   });
 
-  it("infers one party-level accommodation range from 3D2N", () => {
+  it("infers room-scaled accommodation range from 3D2N for party of 4", () => {
     const cost = calculateGeneratedPlanCost(
       makePlan(BASE_DEST, "3d2n"),
       4,
@@ -446,12 +446,12 @@ describe("GeneratedPlanCostService", () => {
     );
 
     expect(cost.accommodation).toMatchObject({
-      min: 20000,
-      max: 44000,
+      min: 40000,
+      max: 88000,
       source: "estimated",
       applicable: true,
     });
-    expect(cost.knownSubtotal[0]).toBeGreaterThanOrEqual(20000);
+    expect(cost.knownSubtotal[0]).toBeGreaterThanOrEqual(40000);
   });
 
   it("models absent-metadata admission without consuming it as trusted legacy data", () => {

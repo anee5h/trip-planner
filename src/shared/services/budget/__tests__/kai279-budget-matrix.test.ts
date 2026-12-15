@@ -191,9 +191,9 @@ describe("KAI-279 overnight / duration semantics", () => {
     expect(budgetCapYen(ctx2d.budget)).toBe(100000);
   });
 
-  it("accommodation stays canonical party-total-per-night, never doubled by party", () => {
-    // ACCOMMODATION_PROFILES is a party-total per-night profile and remains
-    // untouched by KAI-279 (no hotel-cost selector, no per-person scaling).
+  it("accommodation profiles stay canonical per-room-per-night rates (scaled by rooms, not per person)", () => {
+    // ACCOMMODATION_PROFILES holds per-room, per-night rates (scaled by
+    // ceil(partySize / 2) rooms in accommodationComponent, never per-person).
     expect(ACCOMMODATION_PROFILES.standard).toEqual([10000, 22000]);
     expect(ACCOMMODATION_PROFILES.economy).toEqual([6000, 12000]);
     expect(ACCOMMODATION_PROFILES.comfortable).toEqual([18000, 40000]);

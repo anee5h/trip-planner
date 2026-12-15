@@ -116,7 +116,7 @@ describe("TripEstimateEngine canonical car integration", () => {
       carRoute: route,
       carCostOptions: costOptions,
     });
-    expect(canonical.cost).toEqual({ kind: "bounded", min: 11440, max: 17160 });
+    expect(canonical.cost).toEqual({ kind: "bounded", min: 10940, max: 16160 });
     expect(result.components[0].cost).toEqual(canonical.cost);
     expect(result.journey?.cost).toEqual({
       currency: "JPY",
@@ -138,7 +138,7 @@ describe("TripEstimateEngine canonical car integration", () => {
     );
   });
 
-  it("includes bounded fuel and parking when toll evidence is unknown", () => {
+  it("includes bounded fuel without folding parking when toll evidence is unknown", () => {
     const partialRoute = {
       ...route,
       returnRoute: {
@@ -161,15 +161,15 @@ describe("TripEstimateEngine canonical car integration", () => {
     expect(result.total).toBeUndefined();
     expect(origin.cost.kind).toBe("bounded");
     if (origin.cost.kind === "bounded") {
-      expect(origin.cost.min).toBe(2240);
-      expect(origin.cost.max).toBeCloseTo(7960, 10);
+      expect(origin.cost.min).toBeCloseTo(1740, 10);
+      expect(origin.cost.max).toBeCloseTo(6960, 10);
     }
     expect(origin.evidence.tollsExcluded).toBe(true);
     expect(result.missingComponents).toContainEqual({
       scope: "origin_travel",
       reason: "toll_unknown",
     });
-    expect(result.knownSubtotal[0]).toBeGreaterThanOrEqual(2240);
+    expect(result.knownSubtotal[0]).toBeGreaterThanOrEqual(1739);
     expect(result.knownSubtotal[1]).toBeGreaterThan(result.knownSubtotal[0]);
     expect(
       evaluateBudgetAffordability(result, result.knownSubtotal[1] + 1),

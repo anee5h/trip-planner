@@ -401,8 +401,8 @@ describe("BudgetService", () => {
         duration: "3d2n",
         budgetTier: "standard",
       });
-      expect(oneNight.accommodationAllowance).toBe(22000);
-      expect(twoNights.accommodationAllowance).toBe(44000);
+      expect(oneNight.accommodationAllowance).toBe(44000);
+      expect(twoNights.accommodationAllowance).toBe(88000);
       expect(twoNights.accommodationAllowance).not.toBe(44000 * 4);
     });
   });
