@@ -126,21 +126,31 @@ export type BudgetFitState = "within" | "may_exceed" | "above" | "uncertain";
 export function classifyBudgetFit(
   estimate:
     | (AffordabilityEstimate &
-        Partial<Pick<TripEstimateResult, "knownSubtotal" | "completeness">>)
+        Partial<Pick<TripEstimateResult, "components" | "completeness">>)
     | undefined
     | null,
   cap: number | undefined,
 ): BudgetFitState {
   if (cap === undefined || !Number.isFinite(cap)) return "uncertain";
   if (!estimate?.total) {
-    const minimum = estimate?.knownSubtotal?.[0];
-    return cap >= 0 &&
-      estimate?.completeness === "partial" &&
-      minimum !== undefined &&
-      Number.isFinite(minimum) &&
-      minimum > cap
-      ? "above"
-      : "uncertain";
+    if (cap < 0 || estimate?.completeness !== "partial") return "uncertain";
+    // knownSubtotal also includes allowances and rough fare profiles. Only
+    // source-backed prices can prove an overrun before all costs are known.
+    let confirmedMinimum = 0;
+    for (const { cost, evidence } of estimate.components ?? []) {
+      if (
+        cost.kind === "bounded" &&
+        evidence.derivation === "source_fact" &&
+        evidence.provenance !== "model" &&
+        !evidence.admissionCompositionAssumed &&
+        Number.isFinite(cost.min) &&
+        cost.min >= 0 &&
+        cost.min <= cost.max
+      ) {
+        confirmedMinimum += cost.min;
+      }
+    }
+    return confirmedMinimum > cap ? "above" : "uncertain";
   }
   const state = evaluateAffordability(estimate, cap);
   if (state === "fits") return "within";

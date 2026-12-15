@@ -234,11 +234,29 @@ describe("KAI-279 review regression: affordability follows the ACTIVE mode", () 
   });
 });
 
-it("uses only the partial minimum to prove a cap is exceeded", () => {
+it("requires confirmed prices alone to exceed a partial trip cap", () => {
   const estimate = {
     completeness: "partial",
     estimateQuality: "rough",
-    knownSubtotal: [20001, 30000],
+    knownSubtotal: [30001, 40000],
+    components: [
+      {
+        cost: { kind: "bounded", min: 20001, max: 30000 },
+        evidence: {
+          scope: "admission",
+          derivation: "source_fact",
+          provenance: "verified_source",
+        },
+      },
+      {
+        cost: { kind: "bounded", min: 10000, max: 10000 },
+        evidence: {
+          scope: "meals",
+          derivation: "model_estimate",
+          provenance: "model",
+        },
+      },
+    ],
   } as const;
   expect(classifyBudgetFit(estimate, 20000)).toBe("above");
   expect(classifyBudgetFit(estimate, 20001)).toBe("uncertain");
@@ -246,4 +264,27 @@ it("uses only the partial minimum to prove a cap is exceeded", () => {
   expect(
     classifyBudgetFit({ ...estimate, completeness: "unavailable" }, 20000),
   ).toBe("uncertain");
+});
+
+it("never proves a partial overrun with modeled costs or allowances alone", () => {
+  const estimate = {
+    completeness: "partial",
+    estimateQuality: "rough",
+    knownSubtotal: [18000, 26000],
+    components: [
+      {
+        cost: { kind: "bounded", min: 3000, max: 5000 },
+        evidence: { scope: "meals", derivation: "model_estimate" },
+      },
+      {
+        cost: { kind: "bounded", min: 5000, max: 9000 },
+        evidence: { scope: "local_transport", derivation: "model_estimate" },
+      },
+      {
+        cost: { kind: "bounded", min: 10000, max: 12000 },
+        evidence: { scope: "accommodation", derivation: "user_allowance" },
+      },
+    ],
+  } as const;
+  expect(classifyBudgetFit(estimate, 1000)).toBe("uncertain");
 });
