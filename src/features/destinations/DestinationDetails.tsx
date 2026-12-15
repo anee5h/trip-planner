@@ -1342,7 +1342,7 @@ export default function DestinationDetails() {
         estimate &&
         "fare" in estimate &&
         estimate.fare !== undefined &&
-        estimate.fareScope !== "unknown",
+        (estimate.fareScope === undefined || estimate.fareScope === "complete"),
       );
     };
     const oneWayMinutesFor = (mode: string): number => {
