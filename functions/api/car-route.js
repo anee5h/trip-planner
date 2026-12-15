@@ -55,7 +55,7 @@ const inFlight = new Map();
 const authVerifyCache = new Map();
 let budgetWindowStart = 0;
 let budgetUsed = 0;
-let googleBudgetWindowStart = 0;
+let googleBudgetDay = "";
 let googleBudgetUsed = 0;
 let googleQuotaChain = Promise.resolve();
 
@@ -137,9 +137,9 @@ function decodeJwtExpMs(token) {
   }
 }
 
-function consumeIsolateGoogleDailyBudget(now, limit) {
-  if (now - googleBudgetWindowStart >= GOOGLE_DAILY_BUDGET_WINDOW_MS) {
-    googleBudgetWindowStart = now;
+function consumeIsolateGoogleDailyBudget(utcDay, limit) {
+  if (googleBudgetDay !== utcDay) {
+    googleBudgetDay = utcDay;
     googleBudgetUsed = 0;
   }
   if (googleBudgetUsed >= limit) return false;
@@ -147,26 +147,35 @@ function consumeIsolateGoogleDailyBudget(now, limit) {
   return true;
 }
 
-async function consumeGoogleDailyBudgetInternal(now, env) {
+function parseKvCounter(raw) {
+  if (!raw) return 0;
+  const parsed = parseInt(String(raw), 10);
+  return Number.isInteger(parsed) && parsed >= 0 ? parsed : 0;
+}
+
+async function consumeGoogleDailyBudgetInternal(now, env, direction) {
   const kv = env?.CAR_ROUTE_QUOTA_KV;
   const hasSharedKv =
     kv && typeof kv.get === "function" && typeof kv.put === "function";
   const limit = resolveGoogleDailyLimit(env, hasSharedKv);
+  const utcDay = new Date(now).toISOString().slice(0, 10);
 
   if (hasSharedKv) {
-    // Note: Cloudflare KV is eventually consistent across isolates, so this
-    // provides a best-effort shared daily cap (serialized within each isolate
-    // to avoid local read-modify-write races); hard billing enforcement lives
-    // in Google Cloud Console quotas / Free Trial.
-    const dayKey = `google-routes:${new Date(now).toISOString().slice(0, 10)}`;
+    // Shard KV writes by direction ("outbound" vs "return") so concurrent
+    // round-trip legs never hit Cloudflare KV's 1-write/sec per-key limit,
+    // while still summing both legs against the shared UTC-day limit.
+    const ownKey = `google-routes:${utcDay}:${direction}`;
+    const otherKey = `google-routes:${utcDay}:${direction === "return" ? "outbound" : "return"}`;
     try {
-      const raw = await kv.get(dayKey);
-      const current = raw ? parseInt(String(raw), 10) : 0;
-      const safeCurrent =
-        Number.isInteger(current) && current >= 0 ? current : 0;
-      if (safeCurrent >= limit) return false;
-      if (!consumeIsolateGoogleDailyBudget(now, limit)) return false;
-      await kv.put(dayKey, String(safeCurrent + 1), {
+      const [ownRaw, otherRaw] = await Promise.all([
+        kv.get(ownKey),
+        kv.get(otherKey),
+      ]);
+      const ownCount = parseKvCounter(ownRaw);
+      const otherCount = parseKvCounter(otherRaw);
+      if (ownCount + otherCount >= limit) return false;
+      if (!consumeIsolateGoogleDailyBudget(utcDay, limit)) return false;
+      await kv.put(ownKey, String(ownCount + 1), {
         expirationTtl: GOOGLE_KV_TTL_SECONDS,
       });
       return true;
@@ -175,12 +184,12 @@ async function consumeGoogleDailyBudgetInternal(now, env) {
       return false;
     }
   }
-  return consumeIsolateGoogleDailyBudget(now, limit);
+  return consumeIsolateGoogleDailyBudget(utcDay, limit);
 }
 
-function consumeGoogleDailyBudget(now, env) {
+function consumeGoogleDailyBudget(now, env, direction) {
   const next = googleQuotaChain.then(() =>
-    consumeGoogleDailyBudgetInternal(now, env),
+    consumeGoogleDailyBudgetInternal(now, env, direction),
   );
   googleQuotaChain = next.then(
     () => undefined,
@@ -313,7 +322,7 @@ export function __resetCarRouteServerState() {
   authVerifyCache.clear();
   budgetWindowStart = 0;
   budgetUsed = 0;
-  googleBudgetWindowStart = 0;
+  googleBudgetDay = "";
   googleBudgetUsed = 0;
   googleQuotaChain = Promise.resolve();
 }
@@ -389,7 +398,9 @@ async function handlePost(context) {
       ) {
         return apiJson(pendingResult, 200);
       }
-    } else if (await consumeGoogleDailyBudget(now, env)) {
+    } else if (
+      await consumeGoogleDailyBudget(now, env, validated.body.direction)
+    ) {
       const googleWork = routeCarGoogle(validated.body, env)
         .then((result) => {
           writeCachedRoute(googleKey, result, Date.now());
