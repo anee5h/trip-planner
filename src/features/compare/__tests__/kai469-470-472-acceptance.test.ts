@@ -307,41 +307,5 @@ describe("KAI-469 / KAI-470 / KAI-472 P0 acceptance verification", () => {
         expect(isTravelEstimateDisplayable(estimate!)).toBe(false);
       }
     });
-
-    it("resolves verified Tokyo-to-Hyogo shinkansen corridor time and JR Central fare for Himeji Castle (KAI-336)", () => {
-      const himeji = destinations.find((d) => d.id === "himeji-castle");
-      expect(himeji).toBeDefined();
-
-      const estimate = getOriginAwareTransportEstimate(
-        himeji!,
-        {
-          homeStationCoords: TOKYO_STATION,
-          originZoneId: "mainland-honshu",
-        },
-        ["shinkansen"],
-      );
-      expect(estimate).not.toBeNull();
-      expect(isTravelEstimateDisplayable(estimate!)).toBe(true);
-      expect(estimate!.timeRange[0]).toBeGreaterThanOrEqual(156);
-
-      const cost = calculateTripEstimate({
-        dest: himeji!,
-        duration: "2d1n",
-        partySize: 2,
-        mode: "shinkansen",
-        budgetTier: "standard",
-        homeCoords: TOKYO_STATION,
-        includeOriginTravel: true,
-      });
-      const travel = cost.components.find(
-        (c) => c.evidence.scope === "origin_travel",
-      );
-      expect(travel?.cost.kind).toBe("bounded");
-      if (travel?.cost.kind === "bounded") {
-        // 2 travellers round-trip of ¥14,960–¥16,370 reserved one-way fare
-        expect(travel.cost.min).toBeGreaterThanOrEqual(14960 * 4);
-        expect(travel.cost.max).toBeGreaterThanOrEqual(16370 * 4);
-      }
-    });
   });
 });

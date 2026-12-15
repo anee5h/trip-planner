@@ -1429,18 +1429,6 @@
       "checkedAt": "2026-09-05",
       "authority": "NEXCO East driveplaza toll-road travel-time library",
       "basis": "Fukuoka origin: Chugoku expressway standard times (Hiroshima axis)."
-    },
-    {
-      "from": "tokyo",
-      "to": "hyogo",
-      "bidirectional": true,
-      "mode": "shinkansen",
-      "timeRange": [156, 210],
-      "sourceUrl": "https://global.jr-central.co.jp/en/info/timetable/index.html",
-      "checkedAt": "2026-12-15",
-      "fare": [14960, 16370],
-      "fareBasis": "reserved",
-      "fareSourceUrl": "https://global.jr-central.co.jp/en/tickets/"
     }
   ],
   "municipalityRoutes": [
