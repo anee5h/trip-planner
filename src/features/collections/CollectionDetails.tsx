@@ -34,7 +34,7 @@ export default function CollectionDetails() {
   const unvisitedFirst = searchParams.get("sort") === "unvisited";
   const collection = slug ? getCollectionBySlug(slug) : undefined;
   const { visited } = useTripStore();
-  const { user } = useAuth();
+  const { user, loading: authLoading } = useAuth();
   const { locale } = useLocale();
   const { t } = useTranslation();
 
@@ -143,7 +143,7 @@ export default function CollectionDetails() {
         </p>
 
         {/* Progress Tracker — hidden for signed-out guests with 0 visits (KAI-476) */}
-        {(Boolean(user) || progress.visited > 0) && (
+        {(Boolean(user) || authLoading || progress.visited > 0) && (
           <div className="mb-5 max-w-xl">
             <div className="flex justify-between items-center text-sm font-bold mb-2">
               <span className="text-slate-800 dark:text-slate-200 flex items-center gap-2">

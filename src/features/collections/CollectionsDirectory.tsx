@@ -29,7 +29,7 @@ export default function CollectionsDirectory() {
   const liteReady = catalogueStatus === "ready";
   const collections = getCollections();
   const { visited } = useTripStore();
-  const { user } = useAuth();
+  const { user, loading: authLoading } = useAuth();
   const { locale } = useLocale();
   const { t } = useTranslation();
   const availableCollections = liteReady
@@ -138,7 +138,7 @@ export default function CollectionsDirectory() {
                   </p>
 
                   <div className="mt-auto pt-5">
-                    {(Boolean(user) || progress.visited > 0) && (
+                    {(Boolean(user) || authLoading || progress.visited > 0) && (
                       <>
                         <div className="mb-2 flex items-center justify-between text-xs font-bold md:text-[13px]">
                           <span className="flex items-center gap-1.5 text-slate-700 dark:text-slate-300">

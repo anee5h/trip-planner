@@ -18,10 +18,11 @@ vi.mock("@/shared/context/LocaleContext", () => ({
 }));
 
 let mockUser: { id: string } | null = null;
+let mockAuthLoading = false;
 let mockVisited: string[] = [];
 
 vi.mock("@/shared/hooks/useAuth", () => ({
-  useAuth: () => ({ user: mockUser }),
+  useAuth: () => ({ user: mockUser, loading: mockAuthLoading }),
 }));
 
 vi.mock("@/shared/hooks/useTripStore", () => ({
@@ -77,6 +78,7 @@ afterEach(() => {
   root = undefined;
   host = undefined;
   mockUser = null;
+  mockAuthLoading = false;
   mockVisited = [];
 });
 
@@ -235,6 +237,21 @@ describe("CollectionDetails — UNESCO property groups", () => {
     expect(guestDetail.textContent).not.toContain("0%");
     act(() => root?.unmount());
     host?.remove();
+
+    mockAuthLoading = true;
+    const loadingDir = await renderAt("/collections", <CollectionsDirectory />);
+    expect(loadingDir.textContent).toContain("0%");
+    act(() => root?.unmount());
+    host?.remove();
+
+    const loadingDetail = await renderAt(
+      "/collections/japan-top-castles",
+      <CollectionDetails />,
+    );
+    expect(loadingDetail.textContent).toContain("0%");
+    act(() => root?.unmount());
+    host?.remove();
+    mockAuthLoading = false;
 
     mockUser = { id: "user-1" };
     const authDir = await renderAt("/collections", <CollectionsDirectory />);
