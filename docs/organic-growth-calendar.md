@@ -32,3 +32,13 @@ Review indexed coverage, impressions and clicks by query at each checkpoint.
 
 Use unavailable for missing metrics or zero denominators. Keep the weekly
 snapshot once the underlying sources have been checked.
+
+## Checkpoints
+
+### 2026-12-15 (interim pre-holiday checkpoint)
+- **Window:** Dec 13–15 JST
+- **Seasonal content (KAI-505):** In progress (seasonal shortlist and Dec 24 / Dec 29 drafts tracked in KAI-505, not yet published or recorded in repo).
+- **Organic visits / consented signup conversion (GA4):** `unavailable` (pending authenticated GA4 Admin + live production verification in KAI-443/KAI-504).
+- **Search Console clicks / indexed queries:** `unavailable` (pending authenticated Search Console dashboard check in KAI-504).
+- **Accounts (provisional Dec 13 Supabase snapshot, before test exclusions):** 9 accounts created, 4 returning (`44.4%` provisional cumulative return rate; exclusions pending in KAI-444).
+- **Next content decision:** Finalize owner sign-off on KAI-505 seasonal picks, publish Dec 24 and Dec 29 posts (`KAI-446`), and record the Dec 20 JST checkpoint with live GA4/Search Console numbers.
