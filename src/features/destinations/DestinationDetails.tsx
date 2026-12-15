@@ -1188,11 +1188,7 @@ export default function DestinationDetails() {
     const hasExplicitModeFilter = activeModes !== null;
     const modes: string[] = [];
     for (const mode of ordered) {
-      const roadEligible =
-        mode === "my_car"
-          ? eligibleModes.includes("my_car") || eligibleModes.includes("car")
-          : eligibleModes.includes(mode);
-      if (!roadEligible) continue;
+      if (!eligibleModes.includes(mode)) continue;
       if (hasExplicitModeFilter && !isModeAllowedByIntent(mode)) continue;
       if (mode === "flight") {
         if (
@@ -1219,7 +1215,9 @@ export default function DestinationDetails() {
         continue;
       }
       if (mode === "car" || mode === "my_car") {
-        modes.push(mode);
+        if (isModeAllowedByIntent(mode) || displayableGroundEstimateFor(mode)) {
+          modes.push(mode);
+        }
         continue;
       }
       if (
