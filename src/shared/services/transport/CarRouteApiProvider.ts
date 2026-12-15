@@ -94,6 +94,7 @@ export function peekCachedCarRoundTrip(
   destination: { readonly id: string },
   origin: { lat: number; lng: number },
   anchorIds: readonly string[],
+  authScope?: "auth" | "guest",
 ): { outbound: CarRouteResult; returnRoute: CarRouteResult } | undefined {
   const ids = new Set([destination.id, ...anchorIds]);
   const rounded = roundCarRouteOrigin(origin);
@@ -101,12 +102,16 @@ export function peekCachedCarRoundTrip(
   const originLng = String(rounded.lng);
   const now = Date.now();
   let outbound: CarRouteResult | undefined;
+  let outboundScope: "auth" | "guest" | undefined;
   let returnRoute: CarRouteResult | undefined;
+  let returnScope: "auth" | "guest" | undefined;
   for (const [key, entry] of routeCache) {
     if (now - entry.cachedAt > CAR_ROUTE_CACHE_TTL_MS) continue;
     const parts = key.split("|");
     if (parts.length !== 7 && parts.length !== 8) continue;
     if (entry.result.availability !== "available") continue;
+    const entryScope: "auth" | "guest" = parts[7] === "auth" ? "auth" : "guest";
+    if (authScope && entryScope !== authScope) continue;
     const reqOriginLat = parts[0];
     const reqOriginLng = parts[1];
     const reqDestId = parts[2];
@@ -124,7 +129,10 @@ export function peekCachedCarRoundTrip(
       ) {
         continue;
       }
-      outbound = entry.result;
+      if (!outbound || (outboundScope !== "auth" && entryScope === "auth")) {
+        outbound = entry.result;
+        outboundScope = entryScope;
+      }
     } else if (direction === "return") {
       // Production return requests set origin = anchor, destination = home ("origin").
       const canonicalReturnMatch =
@@ -139,7 +147,10 @@ export function peekCachedCarRoundTrip(
         reqOriginLng === originLng &&
         (ids.has(reqDestId) || ids.has(reqAnchorId));
       if (!canonicalReturnMatch && !legacyReturnMatch) continue;
-      returnRoute = entry.result;
+      if (!returnRoute || (returnScope !== "auth" && entryScope === "auth")) {
+        returnRoute = entry.result;
+        returnScope = entryScope;
+      }
     }
   }
   return outbound && returnRoute ? { outbound, returnRoute } : undefined;

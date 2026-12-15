@@ -38,10 +38,14 @@ const CACHE_TTL_MS = 30 * 60 * 1000;
 const CACHE_MAX_ENTRIES = 512;
 const PROVIDER_BUDGET_LIMIT = 400;
 const PROVIDER_BUDGET_WINDOW_MS = 60 * 60 * 1000;
-// Hard server-side cap for Google Routes Pro (150/day × 31 = 4,650/month,
-// safely below the 5,000/month free tier).
-const GOOGLE_DAILY_BUDGET_LIMIT = 150;
+// Conservative per-isolate daily cap for Google Routes Pro when no shared KV
+// binding (`CAR_ROUTE_QUOTA_KV`) is configured. With a shared KV binding,
+// `GOOGLE_SHARED_DAILY_BUDGET_LIMIT` (150/day × 31 = 4,650/month) applies
+// globally across isolates.
+const GOOGLE_ISOLATE_DAILY_BUDGET_LIMIT = 30;
+const GOOGLE_SHARED_DAILY_BUDGET_LIMIT = 150;
 const GOOGLE_DAILY_BUDGET_WINDOW_MS = 24 * 60 * 60 * 1000;
+const GOOGLE_KV_TTL_SECONDS = 48 * 60 * 60;
 const AUTH_VERIFY_TIMEOUT_MS = 4000;
 const AUTH_CACHE_TTL_MS = 60 * 1000;
 const AUTH_CACHE_MAX_ENTRIES = 128;
@@ -108,7 +112,31 @@ function resolveBudgetLimit(env) {
     : PROVIDER_BUDGET_LIMIT;
 }
 
-function consumeGoogleDailyBudget(now, limit) {
+function decodeJwtExpMs(token) {
+  try {
+    const section = token.split(".")[1];
+    if (!section) return null;
+    const base64 = section
+      .replace(/-/g, "+")
+      .replace(/_/g, "/")
+      .padEnd(Math.ceil(section.length / 4) * 4, "=");
+    const bytes = Uint8Array.from(atob(base64), (c) => c.charCodeAt(0));
+    const parsed = JSON.parse(new TextDecoder().decode(bytes));
+    if (
+      parsed &&
+      typeof parsed === "object" &&
+      typeof parsed.exp === "number" &&
+      Number.isFinite(parsed.exp)
+    ) {
+      return parsed.exp * 1000;
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
+function consumeIsolateGoogleDailyBudget(now, limit) {
   if (now - googleBudgetWindowStart >= GOOGLE_DAILY_BUDGET_WINDOW_MS) {
     googleBudgetWindowStart = now;
     googleBudgetUsed = 0;
@@ -118,20 +146,59 @@ function consumeGoogleDailyBudget(now, limit) {
   return true;
 }
 
-function resolveGoogleDailyLimit(env) {
+async function consumeGoogleDailyBudget(now, env) {
+  const kv = env?.CAR_ROUTE_QUOTA_KV;
+  const hasSharedKv =
+    kv && typeof kv.get === "function" && typeof kv.put === "function";
+  const limit = resolveGoogleDailyLimit(env, hasSharedKv);
+
+  if (!consumeIsolateGoogleDailyBudget(now, limit)) {
+    return false;
+  }
+
+  if (hasSharedKv) {
+    const dayKey = `google-routes:${new Date(now).toISOString().slice(0, 10)}`;
+    try {
+      const raw = await kv.get(dayKey);
+      const current = raw ? parseInt(String(raw), 10) : 0;
+      const safeCurrent =
+        Number.isInteger(current) && current >= 0 ? current : 0;
+      if (safeCurrent >= limit) return false;
+      await kv.put(dayKey, String(safeCurrent + 1), {
+        expirationTtl: GOOGLE_KV_TTL_SECONDS,
+      });
+    } catch {
+      // Fail closed on KV quota read/write error so Google is never over-called.
+      return false;
+    }
+  }
+  return true;
+}
+
+function resolveGoogleDailyLimit(env, hasSharedKv) {
+  const fallback = hasSharedKv
+    ? GOOGLE_SHARED_DAILY_BUDGET_LIMIT
+    : GOOGLE_ISOLATE_DAILY_BUDGET_LIMIT;
   const raw = env?.GOOGLE_ROUTES_DAILY_LIMIT;
   if (raw === undefined || raw === null || String(raw).trim() === "") {
-    return GOOGLE_DAILY_BUDGET_LIMIT;
+    return fallback;
   }
   const parsed = parseInt(String(raw), 10);
-  return Number.isInteger(parsed) && parsed > 0
-    ? parsed
-    : GOOGLE_DAILY_BUDGET_LIMIT;
+  return Number.isInteger(parsed) && parsed > 0 ? parsed : fallback;
 }
 
 async function verifySignedInUser(request, env, now) {
   const authHeader = request.headers.get("Authorization");
   if (!authHeader || !authHeader.startsWith("Bearer ")) return false;
+  const accessToken = authHeader.slice("Bearer ".length).trim();
+  if (!accessToken) return false;
+
+  const expMs = decodeJwtExpMs(accessToken);
+  if (expMs !== null && expMs <= now) {
+    authVerifyCache.delete(authHeader);
+    return false;
+  }
+
   const supabaseUrl = env?.SUPABASE_URL?.trim();
   const apiKey =
     env?.SUPABASE_PUBLISHABLE_KEY?.trim() ||
@@ -159,14 +226,20 @@ async function verifySignedInUser(request, env, now) {
       user && typeof user.id === "string" && user.id.length > 0,
     );
     if (valid) {
-      if (authVerifyCache.size >= AUTH_CACHE_MAX_ENTRIES) {
-        const oldest = authVerifyCache.keys().next().value;
-        if (oldest !== undefined) authVerifyCache.delete(oldest);
+      const cacheExpiry =
+        expMs !== null
+          ? Math.min(now + AUTH_CACHE_TTL_MS, expMs)
+          : now + AUTH_CACHE_TTL_MS;
+      if (cacheExpiry > now) {
+        if (authVerifyCache.size >= AUTH_CACHE_MAX_ENTRIES) {
+          const oldest = authVerifyCache.keys().next().value;
+          if (oldest !== undefined) authVerifyCache.delete(oldest);
+        }
+        authVerifyCache.set(authHeader, {
+          valid: true,
+          expiresAt: cacheExpiry,
+        });
       }
-      authVerifyCache.set(authHeader, {
-        valid: true,
-        expiresAt: now + AUTH_CACHE_TTL_MS,
-      });
     }
     return valid;
   } catch {
@@ -301,7 +374,7 @@ async function handlePost(context) {
       ) {
         return apiJson(pendingResult, 200);
       }
-    } else if (consumeGoogleDailyBudget(now, resolveGoogleDailyLimit(env))) {
+    } else if (await consumeGoogleDailyBudget(now, env)) {
       const googleWork = routeCarGoogle(validated.body, env)
         .then((result) => {
           writeCachedRoute(googleKey, result, Date.now());
