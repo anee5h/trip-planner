@@ -64,7 +64,7 @@ describe("Domestic flight route expansion", () => {
     expect(route?.flightTime[1]).toBeGreaterThanOrEqual(180);
   });
 
-  it("rejects local airport-backtrack detours (Fukuoka -> Dazaifu) while preserving intercity FUK -> KOJ", () => {
+  it("rejects same-zone local airport-backtrack detours (Fukuoka -> Dazaifu) while preserving FUK -> KOJ and cross-water Cape Sata -> Yakushima", () => {
     const dazaifu =
       all.find((d) => d.id.includes("dazaifu")) ??
       ({
@@ -83,6 +83,17 @@ describe("Domestic flight route expansion", () => {
     expect(fukToKoj).not.toBeNull();
     expect(fukToKoj?.details?.departureAirportCode).toBe("FUK");
     expect(fukToKoj?.details?.arrivalAirportCode).toBe("KOJ");
+
+    // Cross-water proximity (Cape Sata in Kyushu -> Yakushima island) must
+    // still offer the scheduled KOJ -> KUM flight.
+    const capeSata = { lat: 31.001, lng: 130.661 };
+    const yakushima =
+      all.find((d) => d.id === "yakushima-town") ??
+      all.find((d) => d.id.includes("yakushima"))!;
+    const capeToYakushima = getFlightTransportEstimate(yakushima, capeSata);
+    expect(capeToYakushima).not.toBeNull();
+    expect(capeToYakushima?.details?.departureAirportCode).toBe("KOJ");
+    expect(capeToYakushima?.details?.arrivalAirportCode).toBe("KUM");
   });
 
   it("returns Tokyo <-> Osaka HND/ITM flight estimate and keeps fare unavailable in budget evaluation (never ¥0)", () => {

@@ -209,6 +209,7 @@ export function getFlightTransportEstimate(
     costUnavailable: boolean;
   } | null = null;
 
+  const sameTransportZone = originZoneId === destinationZoneId;
   const directDistanceKm = getDistanceKm(
     homeCoords.lat,
     homeCoords.lng,
@@ -222,25 +223,33 @@ export function getFlightTransportEstimate(
     arrAirport.coordinates.lng,
   );
 
-  // If the origin is already local to the destination's arrival airport
-  // (e.g., Fukuoka -> Dazaifu near FUK, or Hakodate -> Goryokaku near HKD),
-  // do not fall back to a distant airport just to fly back to the same gateway.
-  if (originToArrivalAirportKm <= 80 && directDistanceKm <= 100) {
+  // For same-zone ground-connected trips where the origin is already local to
+  // the destination's arrival airport (e.g., Fukuoka -> Dazaifu near FUK, or
+  // Hakodate -> Goryokaku near HKD), do not fall back to a distant airport just
+  // to fly back to the same gateway. Never apply straight-line proximity across
+  // water (e.g., Cape Sata in Kyushu -> Yakushima island).
+  if (
+    sameTransportZone &&
+    originToArrivalAirportKm <= 80 &&
+    directDistanceKm <= 100
+  ) {
     return null;
   }
 
   for (const depAirport of candidateDepAirports) {
     if (depAirport.code === arrAirport.code) continue; // Same airport
 
-    const originToDepAirportKm = getDistanceKm(
-      homeCoords.lat,
-      homeCoords.lng,
-      depAirport.coordinates.lat,
-      depAirport.coordinates.lng,
-    );
-    // Reject fallback departure airports that require travelling farther to
-    // reach the airport than the direct trip to the destination itself.
-    if (originToDepAirportKm >= directDistanceKm) continue;
+    if (sameTransportZone) {
+      const originToDepAirportKm = getDistanceKm(
+        homeCoords.lat,
+        homeCoords.lng,
+        depAirport.coordinates.lat,
+        depAirport.coordinates.lng,
+      );
+      // Reject same-zone fallback departure airports that require travelling
+      // farther to reach the airport than the direct trip to the destination.
+      if (originToDepAirportKm >= directDistanceKm) continue;
+    }
 
     const route = getFlightRoute(depAirport.code, arrAirport.code);
     if (!route) continue;
