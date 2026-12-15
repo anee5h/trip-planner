@@ -1337,7 +1337,13 @@ export default function DestinationDetails() {
       if (mode === "ferry") {
         return Boolean(ferryEstimate && !ferryEstimate.costUnavailable);
       }
-      return true;
+      const estimate = groundEstimateFor(mode as GroundMode);
+      return Boolean(
+        estimate &&
+        "fare" in estimate &&
+        estimate.fare !== undefined &&
+        estimate.fareScope !== "unknown",
+      );
     };
     const preferredModes = availableModes.filter(hasKnownFare);
     const candidateModes =
