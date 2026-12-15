@@ -144,9 +144,18 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       return { data: { provider, url: null }, error: unconfiguredAuthError() };
     }
     await restoreIssuedPersistenceHandoff();
+    // LINE app auto-login can return to Safari, outside the iOS
+    // Home Screen app's session storage.
+    const useLineWebLogin =
+      provider === LINE_AUTH_PROVIDER &&
+      "standalone" in navigator &&
+      navigator.standalone === true;
     const result = await supabase.auth.signInWithOAuth({
       provider,
-      options: { redirectTo },
+      options: {
+        redirectTo,
+        ...(useLineWebLogin && { queryParams: { disable_auto_login: "true" } }),
+      },
     });
     if (result.error) reportAuthFailureIfOperational(result.error, phase);
     return result;
