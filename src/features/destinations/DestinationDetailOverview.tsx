@@ -6,13 +6,7 @@ import { type DestinationCombo } from "@/shared/services/recommendation/Destinat
 import { DestinationAtAGlance } from "./components/DestinationAtAGlance";
 import { DestinationCombinationRail } from "./components/DestinationCombinationRail";
 import { DestinationDetailRail } from "./components/DestinationDetailRail";
-import {
-  Info,
-  ExternalLink,
-  BookOpen,
-  ChevronDown,
-  ChevronUp,
-} from "lucide-react";
+import { ExternalLink, BookOpen, ChevronDown, ChevronUp } from "lucide-react";
 import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
 import { type WikipediaSummary } from "@/shared/services/wikipedia/WikipediaService";
 import { RecommendationFeedbackControl } from "@/features/recommendations/components/RecommendationFeedbackControl";
@@ -176,14 +170,6 @@ export function DestinationDetailOverview({
             compact
           />
         </div>
-
-        {/* Reassuring Beta Travel Estimate Calibration Notice */}
-        {destination.travelEstimate?.confidence === "beta" && (
-          <div className="bg-amber-500/10 border border-amber-500/30 text-amber-900 dark:text-amber-200 p-3.5 rounded-xl text-xs font-semibold flex items-center gap-2.5 mb-6">
-            <Info className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0" />
-            <span>{t("destination.betaConfidenceDisclaimer")}</span>
-          </div>
-        )}
 
         {/* Wikipedia Reference Box */}
         {(isWikiExpanded || isWikiLoading || wikiSummary) && (
