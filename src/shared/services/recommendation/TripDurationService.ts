@@ -291,7 +291,9 @@ export function getDayTripTravelDurationEvidence(
     travel.estimate.servicePeriod !== "night"
   )
     return travel;
-  // Do not replace a known night-only route with a rough ground fallback.
+  // Do not replace a known night-only route with a rough ground fallback,
+  // but accept a verified daytime corridor even when terminal access marks
+  // the combined journey as estimated.
   const alternative = getTravelDurationEvidence(
     destination,
     context,
@@ -299,9 +301,12 @@ export function getDayTripTravelDurationEvidence(
     [],
     true,
   );
-  return alternative.estimate && alternative.evidence !== "estimated"
-    ? alternative
-    : travel;
+  const hasVerifiedCorridor =
+    alternative.estimate !== undefined &&
+    (alternative.evidence !== "estimated" ||
+      ("corridorEvidence" in alternative.estimate &&
+        alternative.estimate.corridorEvidence === "verified"));
+  return hasVerifiedCorridor ? alternative : travel;
 }
 
 /**

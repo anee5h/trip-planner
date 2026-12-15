@@ -41,6 +41,7 @@ import {
 import {
   getDecisionOneWayMinutes,
   getOriginAwareTransportEstimate,
+  type OriginAwareTransportEstimate,
 } from "@/shared/services/transport/OriginAwareTransportService";
 import type { CarRoundTripRoute } from "@/shared/services/transport/CarRouteProvider";
 import {
@@ -95,6 +96,8 @@ export interface TripEstimateContext {
   readonly carCostOptions?: PersonalCarCostOptions | RentalCarCostOptions;
   /** false means this is an on-site-only estimate (Compare/detail widgets). */
   readonly includeOriginTravel?: boolean;
+  /** Pre-selected origin-aware corridor estimate so fare matches displayed duration. */
+  readonly selectedGroundEstimate?: OriginAwareTransportEstimate;
 }
 
 /** Backwards-compatible context name for callers being migrated. */
@@ -730,6 +733,7 @@ function originComponent(
   ferryTemporal: FerryTemporalContext | undefined,
   carRoute: CarRoundTripRoute | undefined,
   carCostOptions: PersonalCarCostOptions | RentalCarCostOptions | undefined,
+  selectedGroundEstimate: OriginAwareTransportEstimate | undefined,
 ): TripCostComponent {
   if (!mode || mode === "all" || mode === "any" || !homeCoords) {
     return component(SOURCE_MISSING, {
@@ -757,6 +761,7 @@ function originComponent(
     ferryTemporal,
     scopedCarRoute,
     effectiveCarCostOptions,
+    selectedGroundEstimate,
   );
   const urls = sourceUrlsForTransport(transport);
   const baseEvidence = {
@@ -1158,6 +1163,7 @@ function calculate(context: TripEstimateContext): TripEstimateResult {
         context.ferryTemporal,
         scopedCarRoute,
         context.carCostOptions,
+        context.selectedGroundEstimate,
       );
   const admission = admissionComponent(
     context.dest,

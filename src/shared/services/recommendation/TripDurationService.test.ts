@@ -13,6 +13,7 @@ import {
   matchesPersonalizedDayTripDuration,
   matchesVisitDuration,
 } from "./TripDurationService";
+import { evaluateDestinationTripFacts } from "./DestinationTripFactsService";
 import type { Destination } from "@/shared/types/destination";
 
 const destination = {
@@ -596,5 +597,61 @@ describe("TripDurationService", () => {
         ? dayTrip.estimate.servicePeriod
         : undefined,
     ).toBe("mixed");
+
+    // Catchment origin (Shinagawa, ~6 km from Tokyo Station): modeled terminal
+    // access marks the combined journey "estimated", yet the underlying Willer
+    // corridor is still verified and must not be discarded back to night-only.
+    const shinagawa = { lat: 35.6284, lng: 139.7387 };
+    const catchmentDayTrip = getDayTripTravelDurationEvidence(
+      kyoto,
+      { homeStationCoords: shinagawa },
+      ["bus"],
+    );
+    expect(catchmentDayTrip.estimate?.mode).toBe("bus");
+    expect(catchmentDayTrip.evidence).toBe("estimated");
+    expect(
+      catchmentDayTrip.estimate && "servicePeriod" in catchmentDayTrip.estimate
+        ? catchmentDayTrip.estimate.servicePeriod
+        : undefined,
+    ).toBe("mixed");
+  });
+
+  it("prices the selected daytime coach rather than an overnight JR coach in DestinationTripFacts (KAI-510)", () => {
+    const tokyoDest: Destination = {
+      ...destination,
+      id: "tokyo-station-test",
+      name: "Tokyo Station",
+      prefecture: "Tokyo",
+      municipalityId: "Tokyo:chiyoda",
+      coordinates: { lat: 35.6812, lng: 139.7671 },
+    };
+    const kyotoStation = { lat: 34.9858, lng: 135.7588 };
+
+    const facts = evaluateDestinationTripFacts({
+      destination: tokyoDest,
+      mode: "bus",
+      modes: ["bus"],
+      homeStationCoords: kyotoStation,
+      partySize: 1,
+      duration: "fullDay",
+    });
+
+    expect(facts.travel.estimate?.mode).toBe("bus");
+    expect(
+      facts.travel.estimate && "servicePeriod" in facts.travel.estimate
+        ? facts.travel.estimate.servicePeriod
+        : undefined,
+    ).toBe("mixed");
+    const originTravel = facts.cost.components.find(
+      (c) => c.evidence.scope === "origin_travel",
+    );
+    // Willer Tokyo⇔Kyoto is dynamic "from ¥3,900" (modelled as open-ended
+    // variable-by-product from Willer's URL), NOT the overnight JR bounded
+    // source_fact range (¥3,300–12,500 from nishinihonjrbus.co.jp).
+    expect(originTravel?.evidence.derivation).toBe("model_estimate");
+    expect(originTravel?.evidence.reason).toBe("price_variable_by_product");
+    expect(originTravel?.evidence.sourceUrls).toContain(
+      "https://travel.willer.co.jp/bus_search/tokyo/shinjuku/kyoto/kyoto/",
+    );
   });
 });

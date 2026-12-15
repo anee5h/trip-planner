@@ -36,7 +36,10 @@
 
 import type { Destination, BudgetReasonCode } from "@/shared/types/destination";
 import type { FerryTemporalContext, TransportMode } from "./types";
-import { getOriginAwareTransportEstimate } from "./OriginAwareTransportService";
+import {
+  getOriginAwareTransportEstimate,
+  type OriginAwareTransportEstimate,
+} from "./OriginAwareTransportService";
 import { getFlightTransportEstimate } from "./FlightTransportEstimator";
 import { getFerryTransportEstimate } from "./FerryTransportEstimator";
 import { getLocalBoundedRailFareEstimate } from "./LocalBoundedFareEstimator";
@@ -263,6 +266,7 @@ export function getCanonicalTransportCost(
   ferryTemporal?: FerryTemporalContext,
   carRoute?: CarRoundTripRoute,
   carCostOptions?: PersonalCarCostOptions | RentalCarCostOptions,
+  selectedGroundEstimate?: OriginAwareTransportEstimate,
 ): TransportCostResult {
   if (!isFinitePartySize(partySize)) {
     return {
@@ -347,11 +351,14 @@ export function getCanonicalTransportCost(
     homeCoords &&
     (mode === "train" || mode === "shinkansen" || mode === "bus")
   ) {
-    const estimate = getOriginAwareTransportEstimate(
-      dest,
-      { homeStationCoords: homeCoords, ferryTemporal },
-      [mode as TransportMode],
-    );
+    const estimate =
+      selectedGroundEstimate && selectedGroundEstimate.mode === mode
+        ? selectedGroundEstimate
+        : getOriginAwareTransportEstimate(
+            dest,
+            { homeStationCoords: homeCoords, ferryTemporal },
+            [mode as TransportMode],
+          );
     if (estimate?.fare) {
       const lower = estimate.fare[0];
       const upper = estimate.fare[1];
