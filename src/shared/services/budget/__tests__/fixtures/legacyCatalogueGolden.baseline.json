@@ -4,33 +4,14 @@
   "inputSpec": {
     "admissionSelection": "omitted",
     "childCount": "omitted",
-    "durations": [
-      "fullDay",
-      "2d1n",
-      "3d2n"
-    ],
-    "modes": [
-      "train",
-      "shinkansen",
-      "car",
-      "my_car",
-      "bus",
-      "flight",
-      "ferry"
-    ],
+    "durations": ["fullDay", "2d1n", "3d2n"],
+    "modes": ["train", "shinkansen", "car", "my_car", "bus", "flight", "ferry"],
     "origin": {
       "lat": 35.6812,
       "lng": 139.7671
     },
-    "partySizes": [
-      1,
-      2,
-      4
-    ],
-    "planCostModes": [
-      "car",
-      "train"
-    ],
+    "partySizes": [1, 2, 4],
+    "planCostModes": ["car", "train"],
     "repeatPlans": "same destination on day 1 and day 2 (or day 3 for 3d2n)",
     "runtimeCatalogueLoader": "Vitest setup: loadLiteIndex and loadRelationshipIndex",
     "visitDate": "2026-11-02"
@@ -32847,10 +32828,7 @@
             }
           }
         ],
-        "knownSubtotal": [
-          15600,
-          52600
-        ],
+        "knownSubtotal": [15600, 52600],
         "missingComponents": [],
         "estimateQuality": "rough",
         "accommodation": {
@@ -32948,10 +32926,7 @@
             }
           }
         ],
-        "knownSubtotal": [
-          98400,
-          282400
-        ],
+        "knownSubtotal": [98400, 282400],
         "missingComponents": [],
         "estimateQuality": "rough",
         "accommodation": {
@@ -33025,10 +33000,7 @@
           "semanticState": "not_applicable"
         },
         "completeness": "partial",
-        "knownSubtotal": [
-          7200,
-          15200
-        ],
+        "knownSubtotal": [7200, 15200],
         "hasNumericTotal": false,
         "confidence": "estimated",
         "estimateQuality": "estimated",
@@ -33108,14 +33080,8 @@
           "semanticState": "not_applicable"
         },
         "completeness": "complete",
-        "knownSubtotal": [
-          128000,
-          348800
-        ],
-        "totalRange": [
-          128000,
-          348800
-        ],
+        "knownSubtotal": [128000, 348800],
+        "totalRange": [128000, 348800],
         "hasNumericTotal": true,
         "confidence": "estimated",
         "estimateQuality": "estimated",
