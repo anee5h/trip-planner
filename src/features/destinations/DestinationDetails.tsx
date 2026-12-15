@@ -44,6 +44,7 @@ import {
   type TripDuration,
 } from "@/shared/types/tripDuration";
 import { deriveTripDates } from "@/shared/services/recommendation/TravelConditions";
+import { normalizeTransportPreferences } from "@/shared/utils/transportPreferences";
 import { BUDGET_TIER_LIMITS, type BudgetTier } from "@/shared/types/planner";
 import type { Collection } from "@/shared/types/collection";
 import CollectionBadge from "@/shared/components/ui/CollectionBadge";
@@ -445,26 +446,38 @@ export default function DestinationDetails() {
     savedDuration ??
     "fullDay";
 
+  const savedTransportPrefs = useMemo(() => {
+    const prefs = user?.user_metadata?.preferences;
+    if (
+      !prefs ||
+      (prefs.publicTransport === undefined &&
+        prefs.carMode === undefined &&
+        prefs.publicModes === undefined)
+    ) {
+      return null;
+    }
+    return normalizeTransportPreferences(prefs);
+  }, [user?.user_metadata?.preferences]);
+
   const activeCarMode =
     navState?.carMode ??
     (hasExplicitTransportIntent ? tripContext.carMode : undefined) ??
-    user?.user_metadata?.preferences?.carMode ??
+    savedTransportPrefs?.carMode ??
     "none";
   const activePublicModes = useMemo(
     () =>
       navState?.publicModes ??
       (hasExplicitTransportIntent ? tripContext.publicModes : undefined) ??
-      user?.user_metadata?.preferences?.publicModes ?? [
-        "train",
-        "shinkansen",
-        "bus",
-        "flight",
-      ],
+      (savedTransportPrefs
+        ? savedTransportPrefs.publicTransport
+          ? savedTransportPrefs.publicModes
+          : []
+        : ["train", "shinkansen", "bus", "flight"]),
     [
       hasExplicitTransportIntent,
       navState,
       tripContext.publicModes,
-      user?.user_metadata?.preferences?.publicModes,
+      savedTransportPrefs,
     ],
   );
   const hasLinkedBudget =
@@ -987,15 +1000,13 @@ export default function DestinationDetails() {
         ferryTemporal,
       );
     }
-    const userPrefs = user?.user_metadata?.preferences;
-    if (
-      userPrefs &&
-      (userPrefs.carMode !== undefined || userPrefs.publicModes !== undefined)
-    ) {
+    if (savedTransportPrefs) {
       return getValidModes(
         destination,
-        userPrefs.carMode,
-        userPrefs.publicModes,
+        savedTransportPrefs.carMode,
+        savedTransportPrefs.publicTransport
+          ? savedTransportPrefs.publicModes
+          : [],
         homeStationCoords || undefined,
         activeBudgetTier,
         homeStationTransportZoneId,
@@ -1013,7 +1024,7 @@ export default function DestinationDetails() {
     homeStationCoords,
     homeStationTransportZoneId,
     ferryTemporal,
-    user,
+    savedTransportPrefs,
   ]);
 
   // Origin-aware ground durations: with an explicit origin, rows show the

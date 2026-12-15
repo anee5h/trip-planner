@@ -335,5 +335,14 @@ describe("Settings travel preferences confirmation and error handling", () => {
         }),
       }),
     );
+
+    // Clicking a single public submode while public transit is off enables only that submode.
+    const trainBtn = findButton("home.transportModes.train")!;
+    act(() => trainBtn.click());
+    expect(publicBtn().getAttribute("aria-pressed")).toBe("true");
+    expect(trainBtn.getAttribute("aria-pressed")).toBe("true");
+    expect(
+      findButton("home.transportModes.bus")!.getAttribute("aria-pressed"),
+    ).toBe("false");
   });
 });

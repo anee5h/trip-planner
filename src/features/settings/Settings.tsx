@@ -292,7 +292,7 @@ export default function Settings() {
   const togglePublicMode = (mode: string) => {
     if (!publicTransport) {
       setPublicTransport(true);
-      setPublicModes((prev) => (prev.includes(mode) ? prev : [...prev, mode]));
+      setPublicModes([mode]);
       setIsDirty(true);
       return;
     }

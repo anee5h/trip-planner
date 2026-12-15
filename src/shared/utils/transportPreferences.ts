@@ -56,7 +56,12 @@ export function normalizeTransportPreferences(
       : publicModes.length > 0;
 
   if (!publicTransport && carMode === "none") {
-    return { publicTransport: true, carMode, publicModes };
+    return {
+      publicTransport: true,
+      carMode,
+      publicModes:
+        publicModes.length > 0 ? publicModes : [...DEFAULT_PUBLIC_MODES],
+    };
   }
 
   // Public transit without a visible submode is not a meaningful saved
