@@ -89,8 +89,6 @@ vi.mock("react-i18next", () => ({
     t: (key: string, opts?: Record<string, any>) => {
       const jaMap: Record<string, string> = {
         "destination.wikipediaAttributionTooltip": `${opts?.source ?? "Wikipedia"}（${opts?.license ?? "CC BY-SA 4.0"}ライセンス）に基づく概要`,
-        "destination.betaConfidenceDisclaimer":
-          "この地域の移動目安時間は現在調整中です。実際の所要時間と若干異なる場合があります。",
         "destination.wikipediaLoading": "Wikipediaの概要を読み込み中…",
         "destination.wikipediaSummary": "Wikipedia概要",
         "destination.wikipediaUnavailable":
@@ -164,7 +162,7 @@ afterEach(() => {
 });
 
 describe("DestinationDetails Japanese Localization Regression", () => {
-  it("renders localized beta confidence disclaimer when confidence is beta", async () => {
+  it("does not render a beta confidence disclaimer when confidence is beta", async () => {
     const betaDest = Array.from(records.values()).find(
       (d: any) => d.travelEstimate?.confidence === "beta",
     ) ?? {
@@ -189,9 +187,7 @@ describe("DestinationDetails Japanese Localization Regression", () => {
     });
 
     const text = host.textContent ?? "";
-    expect(text).toContain(
-      "この地域の移動目安時間は現在調整中です。実際の所要時間と若干異なる場合があります。",
-    );
+    expect(text).not.toContain("この地域の移動目安時間は現在調整中です");
     expect(text).not.toContain(
       "Travel estimates for this region are still being refined",
     );
