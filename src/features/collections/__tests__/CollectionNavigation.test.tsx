@@ -3,6 +3,7 @@ import { createRoot, type Root } from "react-dom/client";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import CollectionDetails from "../CollectionDetails";
+import CollectionsDirectory from "../CollectionsDirectory";
 
 // react-dom 19 requires this flag for act(); existing component tests set it
 // at module scope (e.g. Home.test.tsx). The global is not typed, so assign
@@ -16,8 +17,16 @@ vi.mock("@/shared/context/LocaleContext", () => ({
   useLocale: () => ({ locale: "en", setLocale: vi.fn() }),
 }));
 
+let mockUser: { id: string } | null = null;
+let mockAuthLoading = false;
+let mockVisited: string[] = [];
+
+vi.mock("@/shared/hooks/useAuth", () => ({
+  useAuth: () => ({ user: mockUser, loading: mockAuthLoading }),
+}));
+
 vi.mock("@/shared/hooks/useTripStore", () => ({
-  useTripStore: () => ({ visited: [] }),
+  useTripStore: () => ({ visited: mockVisited }),
 }));
 
 vi.mock("react-i18next", () => ({
@@ -68,6 +77,9 @@ afterEach(() => {
   host?.remove();
   root = undefined;
   host = undefined;
+  mockUser = null;
+  mockAuthLoading = false;
+  mockVisited = [];
 });
 
 async function renderAt(entry: string, element: ReactNode) {
@@ -78,6 +90,7 @@ async function renderAt(entry: string, element: ReactNode) {
     root!.render(
       <MemoryRouter initialEntries={[entry]}>
         <Routes>
+          <Route path="/collections" element={element} />
           <Route path="/collections/:slug" element={element} />
         </Routes>
       </MemoryRouter>,
@@ -209,5 +222,47 @@ describe("CollectionDetails — UNESCO property groups", () => {
       cardIds(host).every((id) => !id.startsWith("unesco-property-")),
     ).toBe(true);
     expect(host.querySelectorAll('[data-testid="group-link"]')).toHaveLength(0);
+  });
+
+  it("hides 0% progress bars for signed-out guests with no visits and shows them for signed-in users (KAI-476)", async () => {
+    const guestDir = await renderAt("/collections", <CollectionsDirectory />);
+    expect(guestDir.textContent).not.toContain("0%");
+    act(() => root?.unmount());
+    host?.remove();
+
+    const guestDetail = await renderAt(
+      "/collections/japan-top-castles",
+      <CollectionDetails />,
+    );
+    expect(guestDetail.textContent).not.toContain("0%");
+    act(() => root?.unmount());
+    host?.remove();
+
+    mockAuthLoading = true;
+    const loadingDir = await renderAt("/collections", <CollectionsDirectory />);
+    expect(loadingDir.textContent).toContain("0%");
+    act(() => root?.unmount());
+    host?.remove();
+
+    const loadingDetail = await renderAt(
+      "/collections/japan-top-castles",
+      <CollectionDetails />,
+    );
+    expect(loadingDetail.textContent).toContain("0%");
+    act(() => root?.unmount());
+    host?.remove();
+    mockAuthLoading = false;
+
+    mockUser = { id: "user-1" };
+    const authDir = await renderAt("/collections", <CollectionsDirectory />);
+    expect(authDir.textContent).toContain("0%");
+    act(() => root?.unmount());
+    host?.remove();
+
+    const authDetail = await renderAt(
+      "/collections/japan-top-castles",
+      <CollectionDetails />,
+    );
+    expect(authDetail.textContent).toContain("0%");
   });
 });

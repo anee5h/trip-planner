@@ -4,6 +4,7 @@ import { PhotoCredit } from "@/features/destinations/components/PhotoCredit";
 import { Link } from "react-router-dom";
 import { CheckCircle2, ArrowRight } from "lucide-react";
 import { useTripStore } from "@/shared/hooks/useTripStore";
+import { useAuth } from "@/shared/hooks/useAuth";
 import { getCollections } from "@/shared/data/collections";
 import {
   getCollectionDestinationGroups,
@@ -28,6 +29,7 @@ export default function CollectionsDirectory() {
   const liteReady = catalogueStatus === "ready";
   const collections = getCollections();
   const { visited } = useTripStore();
+  const { user, loading: authLoading } = useAuth();
   const { locale } = useLocale();
   const { t } = useTranslation();
   const availableCollections = liteReady
@@ -136,25 +138,29 @@ export default function CollectionsDirectory() {
                   </p>
 
                   <div className="mt-auto pt-5">
-                    <div className="mb-2 flex items-center justify-between text-xs font-bold md:text-[13px]">
-                      <span className="flex items-center gap-1.5 text-slate-700 dark:text-slate-300">
-                        <CheckCircle2 className="h-3.5 w-3.5 text-emerald-500" />
-                        {progress.visited} / {progress.total}{" "}
-                        {isUNESCOCollection
-                          ? t("ui.unescoVisited").toLowerCase()
-                          : t("ui.visited").toLowerCase()}
-                      </span>
-                      <span className="text-emerald-700 dark:text-emerald-300">
-                        {progress.percent}%
-                      </span>
-                    </div>
-                    <div className="h-1.5 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
-                      <div
-                        className="h-full rounded-full bg-emerald-700 transition-all duration-500"
-                        style={{ width: `${progress.percent}%` }}
-                      />
-                    </div>
-                    <div className="mt-4 flex items-center justify-between text-xs font-bold text-emerald-700 dark:text-emerald-300 md:text-[13px]">
+                    {(Boolean(user) || authLoading || progress.visited > 0) && (
+                      <>
+                        <div className="mb-2 flex items-center justify-between text-xs font-bold md:text-[13px]">
+                          <span className="flex items-center gap-1.5 text-slate-700 dark:text-slate-300">
+                            <CheckCircle2 className="h-3.5 w-3.5 text-emerald-500" />
+                            {progress.visited} / {progress.total}{" "}
+                            {isUNESCOCollection
+                              ? t("ui.unescoVisited").toLowerCase()
+                              : t("ui.visited").toLowerCase()}
+                          </span>
+                          <span className="text-emerald-700 dark:text-emerald-300">
+                            {progress.percent}%
+                          </span>
+                        </div>
+                        <div className="mb-4 h-1.5 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
+                          <div
+                            className="h-full rounded-full bg-emerald-700 transition-all duration-500"
+                            style={{ width: `${progress.percent}%` }}
+                          />
+                        </div>
+                      </>
+                    )}
+                    <div className="flex items-center justify-between text-xs font-bold text-emerald-700 dark:text-emerald-300 md:text-[13px]">
                       <span>
                         {isUNESCOCollection
                           ? t("ui.unescoSummary", {
