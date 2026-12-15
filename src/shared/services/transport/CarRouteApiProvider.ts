@@ -5,6 +5,7 @@ import {
   type CarRouteResult,
 } from "./CarRouteProvider";
 import { roundCarRouteOrigin } from "./carRouteOriginPrecision";
+import { supabase } from "@/lib/supabase";
 
 /**
  * Browser-side adapter for the Meguruto server endpoint /api/car-route.
@@ -66,7 +67,10 @@ function normalizeUserEndpoint(request: CarRouteRequest): CarRouteRequest {
   };
 }
 
-function cacheKey(request: CarRouteRequest): string {
+function cacheKey(
+  request: CarRouteRequest,
+  authScope: "auth" | "guest",
+): string {
   return [
     request.origin.coordinates.lat,
     request.origin.coordinates.lng,
@@ -75,6 +79,7 @@ function cacheKey(request: CarRouteRequest): string {
     request.destination.coordinates.lng,
     request.destination.accessAnchorId ?? "",
     request.direction,
+    authScope,
   ].join("|");
 }
 
@@ -100,7 +105,7 @@ export function peekCachedCarRoundTrip(
   for (const [key, entry] of routeCache) {
     if (now - entry.cachedAt > CAR_ROUTE_CACHE_TTL_MS) continue;
     const parts = key.split("|");
-    if (parts.length !== 7) continue;
+    if (parts.length !== 7 && parts.length !== 8) continue;
     if (entry.result.availability !== "available") continue;
     const reqOriginLat = parts[0];
     const reqOriginLng = parts[1];
@@ -226,12 +231,22 @@ function parseResult(value: unknown, request: CarRouteRequest): CarRouteResult {
 /**
  * AsyncCarRouteProvider backed by the server-side /api/car-route endpoint.
  */
+async function defaultGetAccessToken(): Promise<string | null> {
+  try {
+    const sessionRes = await supabase?.auth.getSession();
+    return sessionRes?.data?.session?.access_token ?? null;
+  } catch {
+    return null;
+  }
+}
+
 export class CarRouteApiProvider implements AsyncCarRouteProvider {
   private readonly endpoint: string;
   private readonly fetchImpl: (
     input: string,
     init?: RequestInit,
   ) => Promise<Response>;
+  private readonly getAccessToken: () => Promise<string | null>;
 
   constructor(
     options: {
@@ -240,22 +255,26 @@ export class CarRouteApiProvider implements AsyncCarRouteProvider {
         input: string,
         init?: RequestInit,
       ) => Promise<Response>;
+      readonly getAccessToken?: () => Promise<string | null>;
     } = {},
   ) {
     this.endpoint = options.endpoint ?? CAR_ROUTE_API_ENDPOINT;
     this.fetchImpl = options.fetchImpl ?? ((input, init) => fetch(input, init));
+    this.getAccessToken = options.getAccessToken ?? defaultGetAccessToken;
   }
 
   async route(request: CarRouteRequest): Promise<CarRouteResult> {
     const normalized = normalizeUserEndpoint(request);
-    const key = cacheKey(normalized);
+    const accessToken = await this.getAccessToken();
+    const authScope = accessToken ? "auth" : "guest";
+    const key = cacheKey(normalized, authScope);
     const cached = routeCache.get(key);
     if (cached && Date.now() - cached.cachedAt <= CAR_ROUTE_CACHE_TTL_MS) {
       return cached.result;
     }
 
     evictExpired();
-    const result = await this.fetchRoute(normalized);
+    const result = await this.fetchRoute(normalized, accessToken);
 
     // Only provider-backed success is cached. Error results (quota,
     // network, timeout, 5xx) are never cached so an ORS outage recovers
@@ -272,7 +291,10 @@ export class CarRouteApiProvider implements AsyncCarRouteProvider {
     return result;
   }
 
-  private async fetchRoute(request: CarRouteRequest): Promise<CarRouteResult> {
+  private async fetchRoute(
+    request: CarRouteRequest,
+    accessToken: string | null,
+  ): Promise<CarRouteResult> {
     let response: Response;
     const controller = new AbortController();
     const timeout = setTimeout(
@@ -292,6 +314,7 @@ export class CarRouteApiProvider implements AsyncCarRouteProvider {
         headers: {
           "Content-Type": "application/json",
           Accept: "application/json",
+          ...(accessToken ? { Authorization: `Bearer ${accessToken}` } : {}),
         },
         body: JSON.stringify({
           origin: {

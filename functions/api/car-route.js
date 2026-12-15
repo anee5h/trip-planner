@@ -20,6 +20,7 @@ import {
 import {
   ORS_DRIVING_CAR_URL,
   routeCar,
+  routeCarGoogle,
   validateCarRouteRequest,
 } from "./car-route-core.js";
 
@@ -36,14 +37,22 @@ const CACHE_TTL_MS = 30 * 60 * 1000;
 const CACHE_MAX_ENTRIES = 512;
 const PROVIDER_BUDGET_LIMIT = 400;
 const PROVIDER_BUDGET_WINDOW_MS = 60 * 60 * 1000;
+// Hard server-side cap for Google Routes Pro (150/day × 31 = 4,650/month,
+// safely below the 5,000/month free tier).
+const GOOGLE_DAILY_BUDGET_LIMIT = 150;
+const GOOGLE_DAILY_BUDGET_WINDOW_MS = 24 * 60 * 60 * 1000;
+const AUTH_VERIFY_TIMEOUT_MS = 4000;
 
 const routeCache = new Map();
 const inFlight = new Map();
 let budgetWindowStart = 0;
 let budgetUsed = 0;
+let googleBudgetWindowStart = 0;
+let googleBudgetUsed = 0;
 
-function routeCacheKey(body) {
+function routeCacheKey(body, providerTier) {
   return JSON.stringify([
+    providerTier,
     body.direction,
     body.origin.lat,
     body.origin.lng,
@@ -95,11 +104,63 @@ function resolveBudgetLimit(env) {
     : PROVIDER_BUDGET_LIMIT;
 }
 
+function consumeGoogleDailyBudget(now, limit) {
+  if (now - googleBudgetWindowStart >= GOOGLE_DAILY_BUDGET_WINDOW_MS) {
+    googleBudgetWindowStart = now;
+    googleBudgetUsed = 0;
+  }
+  if (googleBudgetUsed >= limit) return false;
+  googleBudgetUsed += 1;
+  return true;
+}
+
+function resolveGoogleDailyLimit(env) {
+  const raw = env?.GOOGLE_ROUTES_DAILY_LIMIT;
+  if (raw === undefined || raw === null || String(raw).trim() === "") {
+    return GOOGLE_DAILY_BUDGET_LIMIT;
+  }
+  const parsed = parseInt(String(raw), 10);
+  return Number.isInteger(parsed) && parsed > 0
+    ? parsed
+    : GOOGLE_DAILY_BUDGET_LIMIT;
+}
+
+async function verifySignedInUser(request, env) {
+  const authHeader = request.headers.get("Authorization");
+  if (!authHeader || !authHeader.startsWith("Bearer ")) return false;
+  const supabaseUrl = env?.SUPABASE_URL?.trim();
+  const apiKey =
+    env?.SUPABASE_PUBLISHABLE_KEY?.trim() ||
+    env?.SUPABASE_SERVICE_ROLE_KEY?.trim();
+  if (!supabaseUrl || !apiKey) return false;
+
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), AUTH_VERIFY_TIMEOUT_MS);
+  try {
+    const res = await fetch(`${supabaseUrl}/auth/v1/user`, {
+      headers: {
+        Authorization: authHeader,
+        apikey: apiKey,
+      },
+      signal: controller.signal,
+    });
+    if (!res.ok) return false;
+    const user = await res.json();
+    return Boolean(user && typeof user.id === "string" && user.id.length > 0);
+  } catch {
+    return false;
+  } finally {
+    clearTimeout(timeout);
+  }
+}
+
 export function __resetCarRouteServerState() {
   routeCache.clear();
   inFlight.clear();
   budgetWindowStart = 0;
   budgetUsed = 0;
+  googleBudgetWindowStart = 0;
+  googleBudgetUsed = 0;
 }
 
 export const onRequest = versionedApi(async (context) => {
@@ -146,14 +207,64 @@ async function handlePost(context) {
     return apiJson({ ok: false, error: validated.error }, 400);
   }
 
-  // Never serve a cached result when the credential is missing.
-  if (!env?.OPENROUTESERVICE_API_KEY?.trim()) {
+  const hasGoogleKey = Boolean(env?.GOOGLE_ROUTES_API_KEY?.trim());
+  const hasOrsKey = Boolean(env?.OPENROUTESERVICE_API_KEY?.trim());
+  const isSignedIn = hasGoogleKey
+    ? await verifySignedInUser(request, env)
+    : false;
+
+  const now = Date.now();
+
+  // Signed-in users with GOOGLE_ROUTES_API_KEY configured get Google Routes
+  // Pro (with Japan expressway tolls), capped at 150/day server-side, with
+  // automatic fallback to ORS on quota exhaustion or upstream failure.
+  if (isSignedIn && hasGoogleKey) {
+    const googleKey = routeCacheKey(validated.body, "google");
+    const cachedGoogle = readCachedRoute(googleKey, now);
+    if (cachedGoogle) {
+      return apiJson(cachedGoogle, 200);
+    }
+
+    const pendingGoogle = inFlight.get(googleKey);
+    if (pendingGoogle) {
+      const pendingResult = await pendingGoogle;
+      if (
+        pendingResult.availability === "available" ||
+        pendingResult.availability === "no_route"
+      ) {
+        return apiJson(pendingResult, 200);
+      }
+    } else if (consumeGoogleDailyBudget(now, resolveGoogleDailyLimit(env))) {
+      const googleWork = routeCarGoogle(validated.body, env)
+        .then((result) => {
+          writeCachedRoute(googleKey, result, Date.now());
+          return result;
+        })
+        .finally(() => {
+          inFlight.delete(googleKey);
+        });
+      inFlight.set(googleKey, googleWork);
+      const googleResult = await googleWork;
+      if (
+        googleResult.availability === "available" ||
+        googleResult.availability === "no_route"
+      ) {
+        return apiJson(googleResult, 200);
+      }
+      // Fall through to ORS if Google errored or hit quota and ORS is configured.
+      if (!hasOrsKey) {
+        return apiJson(googleResult, 200);
+      }
+    }
+  }
+
+  // Never serve a cached ORS result when the ORS credential is missing.
+  if (!hasOrsKey) {
     const result = await routeCar(validated.body, env);
     return apiJson(result, 200);
   }
 
-  const now = Date.now();
-  const key = routeCacheKey(validated.body);
+  const key = routeCacheKey(validated.body, "ors");
   const cached = readCachedRoute(key, now);
   if (cached) {
     return apiJson(cached, 200);

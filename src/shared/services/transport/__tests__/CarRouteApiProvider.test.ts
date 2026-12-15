@@ -184,6 +184,32 @@ describe("CarRouteApiProvider", () => {
     expect(fetchMock).toHaveBeenCalledTimes(3);
   });
 
+  it("forwards Authorization Bearer token when signed in and separates auth/guest cache entries", async () => {
+    const fetchMock = fetchMockFor(
+      async () =>
+        new Response(JSON.stringify(canonicalBody()), { status: 200 }),
+    );
+    let token: string | null = null;
+    const provider = new CarRouteApiProvider({
+      fetchImpl: fetchMock,
+      getAccessToken: async () => token,
+    });
+
+    await provider.route(request());
+    expect(
+      (fetchMock.mock.calls[0]?.[1]?.headers as Record<string, string>)
+        ?.Authorization,
+    ).toBeUndefined();
+
+    token = "test-access-token";
+    await provider.route(request());
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+    expect(
+      (fetchMock.mock.calls[1]?.[1]?.headers as Record<string, string>)
+        ?.Authorization,
+    ).toBe("Bearer test-access-token");
+  });
+
   it("maps server failure codes to canonical error results", async () => {
     const fetchMock = fetchMockFor(
       async () =>

@@ -183,4 +183,85 @@ describe("POST /api/car-route boundary", () => {
       [139.54, 35.53],
     ]);
   });
+
+  it("uses Google Routes with tolls only for verified signed-in users, keeping guests on ORS", async () => {
+    const dualEnv = {
+      OPENROUTESERVICE_API_KEY: "fixture-ors-key",
+      GOOGLE_ROUTES_API_KEY: "fixture-google-key",
+      SUPABASE_URL: "https://example.supabase.co",
+      SUPABASE_PUBLISHABLE_KEY: "fixture-anon-key",
+      GOOGLE_ROUTES_DAILY_LIMIT: "1",
+    };
+
+    const fetchMock = vi.fn(async (url) => {
+      if (String(url).includes("/auth/v1/user")) {
+        return new Response(JSON.stringify({ id: "user-123" }), {
+          status: 200,
+          headers: { "Content-Type": "application/json" },
+        });
+      }
+      if (String(url).includes("routes.googleapis.com")) {
+        return new Response(
+          JSON.stringify({
+            routes: [
+              {
+                distanceMeters: 88_000,
+                duration: "5280s",
+                travelAdvisory: {
+                  tollInfo: {
+                    estimatedPrice: [{ currencyCode: "JPY", units: "2100" }],
+                  },
+                },
+              },
+            ],
+          }),
+          { status: 200, headers: { "Content-Type": "application/json" } },
+        );
+      }
+      return new Response(
+        JSON.stringify({
+          routes: [{ summary: { distance: 160_000, duration: 9_000 } }],
+        }),
+        { status: 200, headers: { "Content-Type": "application/json" } },
+      );
+    });
+    vi.stubGlobal("fetch", fetchMock);
+
+    // 1. Guest request never touches Google Routes API
+    const guestRes = await onRequest(makeContext({ env: dualEnv }));
+    const guestJson = await guestRes.json();
+    expect(guestJson.provider).toBe("openrouteservice");
+    expect(guestJson.toll.state).toBe("unknown");
+
+    // 2. Signed-in user gets Google Routes API with priced JPY toll
+    const authRes = await onRequest(
+      makeContext({
+        env: dualEnv,
+        extraHeaders: { Authorization: "Bearer valid-jwt" },
+      }),
+    );
+    const authJson = await authRes.json();
+    expect(authJson.provider).toBe("google-routes");
+    expect(authJson.toll).toMatchObject({ state: "priced", amountJPY: 2100 });
+
+    // 3. Exceeding GOOGLE_ROUTES_DAILY_LIMIT (1) falls back cleanly to ORS
+    const overCapRes = await onRequest(
+      makeContext({
+        env: dualEnv,
+        extraHeaders: { Authorization: "Bearer valid-jwt" },
+        body: {
+          ...VALID_BODY,
+          target: {
+            ...VALID_BODY.target,
+            id: "nikko-parking",
+            lat: 36.75,
+            lng: 139.6,
+          },
+        },
+      }),
+    );
+    const overCapJson = await overCapRes.json();
+    expect(overCapJson.availability).toBe("available");
+    expect(overCapJson.provider).toBe("openrouteservice");
+  });
 });

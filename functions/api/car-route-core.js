@@ -17,6 +17,14 @@ import {
 export const ORS_DRIVING_CAR_URL =
   "https://api.heigit.org/openrouteservice/v2/directions/driving-car/json";
 
+export const GOOGLE_ROUTES_URL =
+  "https://routes.googleapis.com/directions/v2:computeRoutes";
+
+// Strictly Pro-tier field mask (5,000 free requests/month). Never add
+// Enterprise-only fields (e.g. routeLabels/fuelConsumption/high-res polyline).
+export const GOOGLE_ROUTES_FIELD_MASK =
+  "routes.distanceMeters,routes.duration,routes.travelAdvisory.tollInfo";
+
 export const CAR_ROUTE_FETCH_TIMEOUT_MS = 10_000;
 
 const DIRECTIONS = new Set(["outbound", "return"]);
@@ -401,6 +409,269 @@ export async function routeCar(
     toll: { state: "unknown", basis: "unspecified" },
     // Origin is rounded to ~1 km before routing for privacy (HeiGIT terms), so
     // the route is an approximate-origin estimate rather than an exact-point route.
+    confidence: "estimated",
+    completeness: "complete",
+  };
+}
+
+function parseGoogleDurationSeconds(duration) {
+  if (typeof duration !== "string") return undefined;
+  const match = /^(\d+(?:\.\d+)?)s$/.exec(duration.trim());
+  if (!match) return undefined;
+  const seconds = parseFloat(match[1]);
+  return Number.isFinite(seconds) && seconds > 0 ? seconds : undefined;
+}
+
+function parseGoogleToll(route) {
+  const tollInfo = route?.travelAdvisory?.tollInfo;
+  // When Google Routes API computes a toll-free route, travelAdvisory.tollInfo
+  // is omitted. When tollInfo is present without a valid JPY estimatedPrice,
+  // keep the toll unknown rather than coercing an unknown toll to ¥0.
+  if (tollInfo === undefined || tollInfo === null) {
+    return {
+      state: "free",
+      basis: "unspecified",
+      sourceUrl: GOOGLE_ROUTES_URL,
+    };
+  }
+  const prices = tollInfo.estimatedPrice;
+  if (!Array.isArray(prices) || prices.length === 0) {
+    return { state: "unknown", basis: "unspecified" };
+  }
+  const jpy = prices.find(
+    (entry) =>
+      entry && typeof entry === "object" && entry.currencyCode === "JPY",
+  );
+  if (!jpy) {
+    return { state: "unknown", basis: "unspecified" };
+  }
+  const hasUnits =
+    jpy.units !== undefined &&
+    jpy.units !== null &&
+    String(jpy.units).trim() !== "";
+  const hasNanos =
+    typeof jpy.nanos === "number" &&
+    Number.isFinite(jpy.nanos) &&
+    jpy.nanos >= 0;
+  if (!hasUnits && !hasNanos) {
+    return { state: "unknown", basis: "unspecified" };
+  }
+  const units = hasUnits ? parseInt(String(jpy.units), 10) : 0;
+  if (!Number.isFinite(units) || units < 0) {
+    return { state: "unknown", basis: "unspecified" };
+  }
+  const nanosFraction = hasNanos ? jpy.nanos / 1e9 : 0;
+  const amountJPY = Math.round(units + nanosFraction);
+  if (!Number.isFinite(amountJPY) || amountJPY < 0) {
+    return { state: "unknown", basis: "unspecified" };
+  }
+  if (amountJPY === 0) {
+    return {
+      state: "free",
+      basis: "unspecified",
+      sourceUrl: GOOGLE_ROUTES_URL,
+    };
+  }
+  return {
+    state: "priced",
+    amountJPY,
+    basis: "general",
+    sourceUrl: GOOGLE_ROUTES_URL,
+  };
+}
+
+function canonicalGoogleFailure(requestBody, errorCode, availability, now) {
+  return {
+    ...canonicalFailure(requestBody, errorCode, availability, now),
+    provider: "google-routes",
+    sourceUrl: GOOGLE_ROUTES_URL,
+  };
+}
+
+/**
+ * Runs one route request against Google Maps Routes API (Pro tier with TOLLS)
+ * and returns Meguruto's canonical normalized CarRouteResult.
+ *
+ * @param {{origin:{lat:number,lng:number},target:{lat:number,lng:number,id:string,label?:string},direction:"outbound"|"return",departureAt?:string}} requestBody
+ * @param {{GOOGLE_ROUTES_API_KEY?:string}} env
+ * @param {(url:string, init?:RequestInit)=>Promise<Response>} [fetchImpl]
+ * @param {()=>string} [now]
+ */
+export async function routeCarGoogle(
+  requestBody,
+  env,
+  fetchImpl,
+  now = () => new Date().toISOString(),
+) {
+  const validated = validateCarRouteRequest(requestBody);
+  if (!validated.ok) {
+    return canonicalGoogleFailure(
+      requestBody,
+      `invalid_request_${validated.error}`,
+      "error",
+      now,
+    );
+  }
+  const body = validated.body;
+  const fetchFn = fetchImpl ?? globalThis.fetch;
+  const apiKey = env?.GOOGLE_ROUTES_API_KEY?.trim();
+
+  if (!apiKey) {
+    return canonicalGoogleFailure(
+      body,
+      "provider_not_configured",
+      "error",
+      now,
+    );
+  }
+  if (typeof fetchFn !== "function") {
+    return canonicalGoogleFailure(body, "network_error", "error", now);
+  }
+
+  const outbound = body.direction === "outbound";
+  const from = outbound ? body.origin : body.target;
+  const to = outbound ? body.target : body.origin;
+
+  const controller = new AbortController();
+  const timeout = setTimeout(
+    () => controller.abort(),
+    CAR_ROUTE_FETCH_TIMEOUT_MS,
+  );
+  let response;
+  try {
+    response = await fetchFn(GOOGLE_ROUTES_URL, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json",
+        "X-Goog-Api-Key": apiKey,
+        "X-Goog-FieldMask": GOOGLE_ROUTES_FIELD_MASK,
+      },
+      body: JSON.stringify({
+        origin: {
+          location: {
+            latLng: { latitude: from.lat, longitude: from.lng },
+          },
+        },
+        destination: {
+          location: {
+            latLng: { latitude: to.lat, longitude: to.lng },
+          },
+        },
+        travelMode: "DRIVE",
+        routingPreference: "TRAFFIC_UNAWARE",
+        extraComputations: ["TOLLS"],
+        routeModifiers: {
+          vehicleInfo: { emissionType: "GASOLINE" },
+        },
+      }),
+      signal: controller.signal,
+    });
+  } catch {
+    return canonicalGoogleFailure(body, "network_error", "error", now);
+  } finally {
+    clearTimeout(timeout);
+  }
+
+  if (response.status === 429) {
+    return canonicalGoogleFailure(body, "quota_exceeded", "error", now);
+  }
+  if (response.status === 401 || response.status === 403) {
+    return canonicalGoogleFailure(
+      body,
+      "provider_authorization_error",
+      "error",
+      now,
+    );
+  }
+
+  let payload;
+  try {
+    payload = await response.json();
+  } catch {
+    return canonicalGoogleFailure(
+      body,
+      response.ok
+        ? "invalid_provider_response"
+        : `provider_http_${response.status}`,
+      "error",
+      now,
+    );
+  }
+
+  if (!response.ok) {
+    if (response.status === 404 || isUnroutableBody(payload)) {
+      return canonicalGoogleFailure(body, "unroutable", "no_route", now);
+    }
+    return canonicalGoogleFailure(
+      body,
+      `provider_http_${response.status}`,
+      "error",
+      now,
+    );
+  }
+
+  const routes = payload?.routes;
+  if (!Array.isArray(routes) || routes.length === 0) {
+    return canonicalGoogleFailure(body, "unroutable", "no_route", now);
+  }
+  const route = routes[0];
+  const distanceMeters = route?.distanceMeters;
+  const durationSeconds = parseGoogleDurationSeconds(route?.duration);
+  if (!isFiniteNumber(distanceMeters) || distanceMeters <= 0) {
+    return canonicalGoogleFailure(body, "malformed_distance", "error", now);
+  }
+  if (durationSeconds === undefined) {
+    return canonicalGoogleFailure(body, "malformed_duration", "error", now);
+  }
+
+  const sanityError = routeSanityError(
+    { distance: distanceMeters, duration: durationSeconds },
+    from,
+    to,
+  );
+  if (sanityError) {
+    return canonicalGoogleFailure(body, sanityError, "error", now);
+  }
+
+  const fromCoords = toLatLng(from);
+  const toCoords = toLatLng(to);
+  return {
+    availability: "available",
+    origin: fromCoords,
+    originEndpoint: outbound
+      ? {
+          id: "origin",
+          label: "Trip origin",
+          kind: "origin",
+          coordinates: fromCoords,
+        }
+      : {
+          id: body.target.id,
+          label: body.target.label ?? body.target.id,
+          kind: "documented_endpoint",
+          coordinates: fromCoords,
+        },
+    destination: outbound
+      ? {
+          id: body.target.id,
+          label: body.target.label ?? body.target.id,
+          kind: "documented_endpoint",
+          coordinates: toCoords,
+        }
+      : {
+          id: "origin",
+          label: "Trip origin",
+          kind: "origin",
+          coordinates: toCoords,
+        },
+    provider: "google-routes",
+    direction: body.direction,
+    retrievedAt: now(),
+    sourceUrl: GOOGLE_ROUTES_URL,
+    distanceKm: distanceMeters / 1000,
+    durationMinutes: durationSeconds / 60,
+    toll: parseGoogleToll(route),
     confidence: "estimated",
     completeness: "complete",
   };
