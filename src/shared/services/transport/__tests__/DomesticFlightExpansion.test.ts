@@ -5,49 +5,126 @@ import {
   getFlightRoute,
   getFlightTransportEstimate,
 } from "../FlightTransportEstimator";
+import { evaluateDestinationTripFacts } from "../../recommendation/DestinationTripFactsService";
 
 const all = destinationsData as unknown as Destination[];
-const TOKYO = { lat: 35.6812, lng: 139.7671 };
-const OSAKA = { lat: 34.7025, lng: 135.4959 };
+const TOKYO_STATION = { lat: 35.6812, lng: 139.7671 };
+const OSAKA_STATION = { lat: 34.7025, lng: 135.4959 };
+const HAKATA_STATION = { lat: 33.5902, lng: 130.4207 };
+const SAPPORO_STATION = { lat: 43.0687, lng: 141.3508 };
+
+const byId = (id: string): Destination => {
+  const found = all.find((d) => d.id === id);
+  if (!found) throw new Error(`Missing destination ${id}`);
+  return found;
+};
 
 describe("Domestic flight route expansion", () => {
-  it("resolves bidirectional routes across major Tokyo, Kansai, Nagoya, Fukuoka, and Hokkaido corridors", () => {
+  it("resolves major newly added domestic trunk pairs bidirectionally with unverified fares", () => {
     const pairs: Array<[string, string]> = [
       ["HND", "ITM"],
       ["HND", "KIX"],
       ["HND", "UKB"],
-      ["NRT", "KIX"],
       ["ITM", "FUK"],
       ["ITM", "KOJ"],
-      ["ITM", "MYJ"],
+      ["KIX", "MMY"],
       ["NGO", "KOJ"],
-      ["NGO", "HKD"],
+      ["NGO", "ISG"],
       ["FUK", "CTS"],
+      ["FUK", "KOJ"],
       ["HIJ", "CTS"],
       ["CTS", "HKD"],
     ];
+
     for (const [from, to] of pairs) {
-      expect(getFlightRoute(from, to), `${from}→${to}`).not.toBeNull();
-      expect(getFlightRoute(to, from), `${to}→${from}`).not.toBeNull();
+      const forward = getFlightRoute(from, to);
+      const reverse = getFlightRoute(to, from);
+      expect(forward, `${from}->${to}`).not.toBeNull();
+      expect(reverse, `${to}->${from}`).not.toBeNull();
+      expect(forward?.fare).toBeNull();
+      expect(forward?.fareStatus).toBe("unverified");
+      expect(forward?.sourceUrl).toMatch(/^https:\/\//);
     }
   });
 
-  it("makes Osaka flight-reachable from Tokyo via HND→ITM without inventing an unverified fare", () => {
-    const osaka = all.find((d) => d.id === "osaka-city")!;
-    const est = getFlightTransportEstimate(osaka, TOKYO);
-    expect(est).not.toBeNull();
-    expect(est?.mode).toBe("flight");
-    expect(est?.details?.departureAirportCode).toBe("HND");
-    expect(est?.details?.arrivalAirportCode).toBe("ITM");
-    expect(est?.costUnavailable).toBe(true);
-    expect(est?.details?.verifiedFare).toBeNull();
+  it("brackets both directions on asymmetric routes like FUK<->CTS", () => {
+    const fukToCts = getFlightTransportEstimate(
+      byId("sapporo-city"),
+      HAKATA_STATION,
+    );
+    const ctsToFuk = getFlightTransportEstimate(
+      byId("fukuoka-city"),
+      SAPPORO_STATION,
+    );
+    expect(fukToCts?.details?.departureAirportCode).toBe("FUK");
+    expect(fukToCts?.details?.arrivalAirportCode).toBe("CTS");
+    expect(ctsToFuk?.details?.departureAirportCode).toBe("CTS");
+    expect(ctsToFuk?.details?.arrivalAirportCode).toBe("FUK");
+
+    const route = getFlightRoute("FUK", "CTS");
+    expect(route?.flightTime[0]).toBeLessThanOrEqual(135);
+    expect(route?.flightTime[1]).toBeGreaterThanOrEqual(180);
   });
 
-  it("makes Fukuoka flight-reachable from Osaka via ITM→FUK", () => {
-    const fukuoka = all.find((d) => d.id === "fukuoka-city")!;
-    const est = getFlightTransportEstimate(fukuoka, OSAKA);
-    expect(est).not.toBeNull();
-    expect(est?.details?.departureAirportCode).toBe("ITM");
-    expect(est?.details?.arrivalAirportCode).toBe("FUK");
+  it("rejects local airport-backtrack detours (Fukuoka -> Dazaifu) while preserving intercity FUK -> KOJ", () => {
+    const dazaifu =
+      all.find((d) => d.id.includes("dazaifu")) ??
+      ({
+        id: "dazaifu-test",
+        name: "Dazaifu Tenmangu",
+        region: "Kyushu",
+        prefecture: "Fukuoka",
+        coordinates: { lat: 33.5215, lng: 130.5349 },
+      } as unknown as Destination);
+    expect(getFlightTransportEstimate(dazaifu, HAKATA_STATION)).toBeNull();
+
+    const fukToKoj = getFlightTransportEstimate(
+      byId("kagoshima-city"),
+      HAKATA_STATION,
+    );
+    expect(fukToKoj).not.toBeNull();
+    expect(fukToKoj?.details?.departureAirportCode).toBe("FUK");
+    expect(fukToKoj?.details?.arrivalAirportCode).toBe("KOJ");
+  });
+
+  it("returns Tokyo <-> Osaka HND/ITM flight estimate and keeps fare unavailable in budget evaluation (never ¥0)", () => {
+    const osaka = byId("osaka-city");
+    const estimate = getFlightTransportEstimate(osaka, TOKYO_STATION);
+    expect(estimate).not.toBeNull();
+    expect(estimate?.details?.departureAirportCode).toBe("HND");
+    expect(estimate?.details?.arrivalAirportCode).toBe("ITM");
+    expect(estimate?.costUnavailable).toBe(true);
+    expect(estimate?.details?.verifiedFare).toBeNull();
+
+    const facts = evaluateDestinationTripFacts({
+      destination: osaka,
+      mode: "flight",
+      modes: ["flight"],
+      homeStationCoords: TOKYO_STATION,
+      partySize: 2,
+      duration: "2d1n",
+    });
+    const travelComponent = facts.cost.components.find(
+      (c) => c.evidence.scope === "origin_travel",
+    );
+    expect(travelComponent?.evidence.fareScope).toBe("unknown");
+    if (travelComponent?.cost.kind === "bounded") {
+      // Never treats fare: null / costUnavailable [0, 0] as ¥0 free
+      expect(travelComponent.cost.min).toBeGreaterThan(0);
+    } else {
+      expect(
+        facts.cost.missingComponents.some((m) => m.scope === "origin_travel"),
+      ).toBe(true);
+    }
+  });
+
+  it("returns Osaka -> Fukuoka flight estimate using ITM -> FUK", () => {
+    const estimate = getFlightTransportEstimate(
+      byId("fukuoka-city"),
+      OSAKA_STATION,
+    );
+    expect(estimate).not.toBeNull();
+    expect(estimate?.details?.departureAirportCode).toBe("ITM");
+    expect(estimate?.details?.arrivalAirportCode).toBe("FUK");
   });
 });

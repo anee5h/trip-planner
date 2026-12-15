@@ -368,7 +368,7 @@
     {
       "from": "HND",
       "to": "ITM",
-      "flightTime": [65, 75],
+      "flightTime": [65, 80],
       "fare": null,
       "fareStatus": "unverified",
       "sourceUrl": "https://www.osaka-airport.co.jp/flight/search",
@@ -377,7 +377,7 @@
     {
       "from": "HND",
       "to": "KIX",
-      "flightTime": [75, 85],
+      "flightTime": [70, 90],
       "fare": null,
       "fareStatus": "unverified",
       "sourceUrl": "https://www.kansai-airport.or.jp/flight/kix_search",
@@ -386,7 +386,7 @@
     {
       "from": "HND",
       "to": "UKB",
-      "flightTime": [70, 80],
+      "flightTime": [65, 85],
       "fare": null,
       "fareStatus": "unverified",
       "sourceUrl": "https://www.kairport.co.jp/flight/",
@@ -395,7 +395,7 @@
     {
       "from": "NRT",
       "to": "KIX",
-      "flightTime": [85, 95],
+      "flightTime": [75, 100],
       "fare": null,
       "fareStatus": "unverified",
       "sourceUrl": "https://www.kansai-airport.or.jp/flight/kix_search",
@@ -404,7 +404,7 @@
     {
       "from": "NRT",
       "to": "ITM",
-      "flightTime": [75, 85],
+      "flightTime": [70, 95],
       "fare": null,
       "fareStatus": "unverified",
       "sourceUrl": "https://www.osaka-airport.co.jp/flight/search",
@@ -413,7 +413,7 @@
     {
       "from": "ITM",
       "to": "FUK",
-      "flightTime": [70, 85],
+      "flightTime": [65, 85],
       "fare": null,
       "fareStatus": "unverified",
       "sourceUrl": "https://www.osaka-airport.co.jp/flight/search",
@@ -422,7 +422,7 @@
     {
       "from": "ITM",
       "to": "KOJ",
-      "flightTime": [70, 85],
+      "flightTime": [65, 85],
       "fare": null,
       "fareStatus": "unverified",
       "sourceUrl": "https://www.osaka-airport.co.jp/flight/search",
@@ -431,34 +431,25 @@
     {
       "from": "ITM",
       "to": "KMJ",
-      "flightTime": [70, 80],
+      "flightTime": [65, 85],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.osaka-airport.co.jp/flight/search",
+      "sourceUrl": "https://www.kumamoto-airport.co.jp/timetable-dom/",
       "checkedAt": "2026-12-15"
     },
     {
       "from": "ITM",
       "to": "MYJ",
-      "flightTime": [50, 60],
+      "flightTime": [45, 60],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.osaka-airport.co.jp/flight/search",
-      "checkedAt": "2026-12-15"
-    },
-    {
-      "from": "ITM",
-      "to": "HKD",
-      "flightTime": [95, 110],
-      "fare": null,
-      "fareStatus": "unverified",
-      "sourceUrl": "https://www.osaka-airport.co.jp/flight/search",
+      "sourceUrl": "https://www.matsuyama-airport.co.jp/flight/",
       "checkedAt": "2026-12-15"
     },
     {
       "from": "KIX",
       "to": "FUK",
-      "flightTime": [75, 85],
+      "flightTime": [65, 85],
       "fare": null,
       "fareStatus": "unverified",
       "sourceUrl": "https://www.kansai-airport.or.jp/flight/kix_search",
@@ -467,25 +458,25 @@
     {
       "from": "KIX",
       "to": "MMY",
-      "flightTime": [145, 165],
+      "flightTime": [120, 165],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.kansai-airport.or.jp/flight/kix_search",
+      "sourceUrl": "https://miyakoap.co.jp/schedule/",
       "checkedAt": "2026-12-15"
     },
     {
       "from": "UKB",
       "to": "CTS",
-      "flightTime": [110, 125],
+      "flightTime": [110, 145],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.kairport.co.jp/flight/",
+      "sourceUrl": "https://www.hokkaido-airports.com/ja/new-chitose/airport/time/",
       "checkedAt": "2026-12-15"
     },
     {
       "from": "UKB",
       "to": "OKA",
-      "flightTime": [125, 140],
+      "flightTime": [115, 145],
       "fare": null,
       "fareStatus": "unverified",
       "sourceUrl": "https://www.kairport.co.jp/flight/",
@@ -494,7 +485,7 @@
     {
       "from": "UKB",
       "to": "KOJ",
-      "flightTime": [70, 80],
+      "flightTime": [65, 85],
       "fare": null,
       "fareStatus": "unverified",
       "sourceUrl": "https://www.kairport.co.jp/flight/",
@@ -503,7 +494,7 @@
     {
       "from": "NGO",
       "to": "KOJ",
-      "flightTime": [80, 95],
+      "flightTime": [70, 95],
       "fare": null,
       "fareStatus": "unverified",
       "sourceUrl": "https://www.centrair.jp/flight/",
@@ -512,34 +503,25 @@
     {
       "from": "NGO",
       "to": "KMJ",
-      "flightTime": [80, 95],
+      "flightTime": [70, 95],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.centrair.jp/flight/",
+      "sourceUrl": "https://www.kumamoto-airport.co.jp/timetable-dom/",
       "checkedAt": "2026-12-15"
     },
     {
       "from": "NGO",
       "to": "MYJ",
-      "flightTime": [65, 75],
+      "flightTime": [55, 75],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.centrair.jp/flight/",
-      "checkedAt": "2026-12-15"
-    },
-    {
-      "from": "NGO",
-      "to": "HKD",
-      "flightTime": [90, 105],
-      "fare": null,
-      "fareStatus": "unverified",
-      "sourceUrl": "https://www.centrair.jp/flight/",
+      "sourceUrl": "https://www.matsuyama-airport.co.jp/flight/",
       "checkedAt": "2026-12-15"
     },
     {
       "from": "NGO",
       "to": "ISG",
-      "flightTime": [165, 185],
+      "flightTime": [140, 185],
       "fare": null,
       "fareStatus": "unverified",
       "sourceUrl": "https://www.centrair.jp/flight/",
@@ -548,19 +530,19 @@
     {
       "from": "FUK",
       "to": "CTS",
-      "flightTime": [135, 155],
+      "flightTime": [135, 180],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.fukuoka-airport.jp/flight/",
+      "sourceUrl": "https://www.hokkaido-airports.com/ja/new-chitose/airport/time/",
       "checkedAt": "2026-12-15"
     },
     {
       "from": "FUK",
       "to": "MYJ",
-      "flightTime": [45, 55],
+      "flightTime": [40, 55],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.fukuoka-airport.jp/flight/",
+      "sourceUrl": "https://www.matsuyama-airport.co.jp/flight/",
       "checkedAt": "2026-12-15"
     },
     {
@@ -575,34 +557,34 @@
     {
       "from": "NRT",
       "to": "KMJ",
-      "flightTime": [115, 130],
+      "flightTime": [100, 140],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.narita-airport.jp/en/flight/",
+      "sourceUrl": "https://www.kumamoto-airport.co.jp/timetable-dom/",
       "checkedAt": "2026-12-15"
     },
     {
       "from": "NRT",
       "to": "KOJ",
-      "flightTime": [120, 135],
+      "flightTime": [105, 140],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.narita-airport.jp/en/flight/",
+      "sourceUrl": "https://www.koj-ab.co.jp/flight/monthly/nrt_a.html",
       "checkedAt": "2026-12-15"
     },
     {
       "from": "NRT",
       "to": "MYJ",
-      "flightTime": [95, 110],
+      "flightTime": [85, 120],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.narita-airport.jp/en/flight/",
+      "sourceUrl": "https://www.matsuyama-airport.co.jp/flight/narita/",
       "checkedAt": "2026-12-15"
     },
     {
       "from": "NRT",
       "to": "TAK",
-      "flightTime": [90, 105],
+      "flightTime": [75, 105],
       "fare": null,
       "fareStatus": "unverified",
       "sourceUrl": "https://www.narita-airport.jp/en/flight/",
@@ -611,19 +593,19 @@
     {
       "from": "HIJ",
       "to": "CTS",
-      "flightTime": [120, 135],
+      "flightTime": [110, 135],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://hij.airport.jp/flight/",
+      "sourceUrl": "https://www.hij.airport.jp/flight/kokunai/sapporo.html",
       "checkedAt": "2026-12-15"
     },
     {
       "from": "HIJ",
       "to": "OKA",
-      "flightTime": [110, 125],
+      "flightTime": [100, 125],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://hij.airport.jp/flight/",
+      "sourceUrl": "https://www.hij.airport.jp/flight/",
       "checkedAt": "2026-12-15"
     },
     {
@@ -632,7 +614,7 @@
       "flightTime": [40, 50],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.hokkaido-airports.com/ja/new-chitose/",
+      "sourceUrl": "https://www.hokkaido-airports.com/ja/new-chitose/airport/time/",
       "checkedAt": "2026-12-15"
     }
   ]

@@ -209,6 +209,15 @@ export function getFlightTransportEstimate(
     costUnavailable: boolean;
   } | null = null;
 
+  // If the origin's nearest in-zone gateway is already the destination's
+  // arrival airport (e.g., Fukuoka -> Dazaifu both closest to FUK, or
+  // Hakodate -> Goryokaku both closest to HKD), this is a local trip served
+  // by the same gateway; do not fall back to a distant airport just to fly
+  // back to the origin's own airport.
+  if (candidateDepAirports[0]?.code === arrAirport.code) {
+    return null;
+  }
+
   for (const depAirport of candidateDepAirports) {
     if (depAirport.code === arrAirport.code) continue; // Same airport
 
