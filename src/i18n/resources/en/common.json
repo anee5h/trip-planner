@@ -619,7 +619,7 @@
       "partialOriginUnavailable": "Partial estimate — origin travel cost unavailable.",
       "tollsLabel": "Tolls",
       "tollsIncluded": "Tolls included",
-      "tollsIncludedAmount": "Tolls included ({{amount}})",
+      "tollsIncludedAmount": "Tolls included ({{amount}} / car)",
       "tollFree": "Toll-free",
       "tollsExcludedBadge": "Tolls excluded",
       "etcBadge": "ETC",

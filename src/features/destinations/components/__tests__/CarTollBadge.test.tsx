@@ -10,7 +10,7 @@ vi.mock("react-i18next", () => ({
         "planner.budgetEstimate.etcBadge": "ETC",
         "planner.budgetEstimate.etc2Badge": "ETC 2.0",
         "planner.budgetEstimate.tollsIncluded": "Tolls included",
-        "planner.budgetEstimate.tollsIncludedAmount": `Tolls included (${opts?.amount ?? ""})`,
+        "planner.budgetEstimate.tollsIncludedAmount": `Tolls included (${opts?.amount ?? ""} / car)`,
         "planner.budgetEstimate.tollFree": "Toll-free",
         "planner.budgetEstimate.tollsExcludedBadge": "Tolls excluded",
       };
@@ -50,7 +50,7 @@ function makeRoute(
 }
 
 describe("CarTollBadge", () => {
-  it("renders ETC emblem and included toll total when both legs are ETC-priced", () => {
+  it("renders ETC emblem and per-car included toll total when both legs are ETC-priced", () => {
     const route = makeRoute(
       { state: "priced", amountJPY: 12640, basis: "ETC" },
       { state: "priced", amountJPY: 12640, basis: "ETC" },
@@ -61,7 +61,7 @@ describe("CarTollBadge", () => {
     expect(html).toContain('data-toll-status="included"');
     expect(html).toContain('data-testid="car-toll-etc-badge"');
     expect(html).toContain("ETC");
-    expect(html).toContain("Tolls included (¥25,280)");
+    expect(html).toContain("Tolls included (¥25,280 / car)");
   });
 
   it("renders ETC 2.0 emblem when both legs use ETC2 basis", () => {

@@ -619,7 +619,7 @@
       "partialOriginUnavailable": "部分見積もり — 出発地からの交通費は利用できません。",
       "tollsLabel": "高速料金",
       "tollsIncluded": "高速料金込み",
-      "tollsIncludedAmount": "高速料金込み（{{amount}}）",
+      "tollsIncludedAmount": "高速料金込み（{{amount}}／車）",
       "tollFree": "通行料無料",
       "tollsExcludedBadge": "通行料別",
       "etcBadge": "ETC",
