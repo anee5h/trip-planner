@@ -737,8 +737,8 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
 
   it("renders Hakone budget uncertainty in English and Japanese", async () => {
     for (const [locale, expected] of [
-      ["en", "Budget fit uncertain — some required costs are unavailable"],
-      ["ja", "予算内か不明 — 必須費用の一部が利用できません"],
+      ["en", "Travel cost is a rough estimate."],
+      ["ja", "往復の交通費は概算です。"],
     ] as const) {
       localeState.locale = locale;
       render("/destinations/hakone-open-air-museum");

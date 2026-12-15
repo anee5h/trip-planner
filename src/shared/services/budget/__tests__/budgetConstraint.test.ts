@@ -233,3 +233,17 @@ describe("KAI-279 review regression: affordability follows the ACTIVE mode", () 
     }
   });
 });
+
+it("uses only the partial minimum to prove a cap is exceeded", () => {
+  const estimate = {
+    completeness: "partial",
+    estimateQuality: "rough",
+    knownSubtotal: [20001, 30000],
+  } as const;
+  expect(classifyBudgetFit(estimate, 20000)).toBe("above");
+  expect(classifyBudgetFit(estimate, 20001)).toBe("uncertain");
+  expect(classifyBudgetFit(estimate, 50000)).toBe("uncertain");
+  expect(
+    classifyBudgetFit({ ...estimate, completeness: "unavailable" }, 20000),
+  ).toBe("uncertain");
+});

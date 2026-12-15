@@ -1,6 +1,9 @@
 import { BUDGET_TIER_LIMITS, type BudgetTier } from "@/shared/types/planner";
 import type { TripBudget } from "@/shared/context/TripContext";
-import type { AffordabilityEstimate } from "./tripEstimateEngine";
+import type {
+  AffordabilityEstimate,
+  TripEstimateResult,
+} from "./tripEstimateEngine";
 import { evaluateAffordability } from "./tripEstimateEngine";
 
 /**
@@ -112,20 +115,33 @@ export type BudgetFitState = "within" | "may_exceed" | "above" | "uncertain";
  * KAI-279 Blocker-2 fix: classify affordability from the estimate of ONE
  * mode — the mode the traveller is actually viewing/selected. This function
  * deliberately receives a single estimate: it never scans alternate modes, so
- * a selected mode with partial/unresolved required costs stays UNCERTAIN even
+ * a partial estimate cannot claim a fit even
  * when another (unselected) mode would fit the cap (KAI-277 preserved).
  *
  *   complete total, max <= cap          -> within
  *   complete total, min <= cap < max    -> may_exceed
  *   complete total, min > cap           -> above
- *   no complete total (partial/unavail) -> uncertain (never a within claim)
+ *   partial -> above only if the known minimum exceeds the cap
  */
 export function classifyBudgetFit(
-  estimate: AffordabilityEstimate | undefined | null,
+  estimate:
+    | (AffordabilityEstimate &
+        Partial<Pick<TripEstimateResult, "knownSubtotal" | "completeness">>)
+    | undefined
+    | null,
   cap: number | undefined,
 ): BudgetFitState {
   if (cap === undefined || !Number.isFinite(cap)) return "uncertain";
-  if (!estimate?.total) return "uncertain";
+  if (!estimate?.total) {
+    const minimum = estimate?.knownSubtotal?.[0];
+    return cap >= 0 &&
+      estimate?.completeness === "partial" &&
+      minimum !== undefined &&
+      Number.isFinite(minimum) &&
+      minimum > cap
+      ? "above"
+      : "uncertain";
+  }
   const state = evaluateAffordability(estimate, cap);
   if (state === "fits") return "within";
   if (state === "may_exceed") return "may_exceed";
