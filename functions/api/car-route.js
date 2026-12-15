@@ -57,6 +57,7 @@ let budgetWindowStart = 0;
 let budgetUsed = 0;
 let googleBudgetWindowStart = 0;
 let googleBudgetUsed = 0;
+let googleQuotaChain = Promise.resolve();
 
 function routeCacheKey(body, providerTier) {
   return JSON.stringify([
@@ -146,13 +147,17 @@ function consumeIsolateGoogleDailyBudget(now, limit) {
   return true;
 }
 
-async function consumeGoogleDailyBudget(now, env) {
+async function consumeGoogleDailyBudgetInternal(now, env) {
   const kv = env?.CAR_ROUTE_QUOTA_KV;
   const hasSharedKv =
     kv && typeof kv.get === "function" && typeof kv.put === "function";
   const limit = resolveGoogleDailyLimit(env, hasSharedKv);
 
   if (hasSharedKv) {
+    // Note: Cloudflare KV is eventually consistent across isolates, so this
+    // provides a best-effort shared daily cap (serialized within each isolate
+    // to avoid local read-modify-write races); hard billing enforcement lives
+    // in Google Cloud Console quotas / Free Trial.
     const dayKey = `google-routes:${new Date(now).toISOString().slice(0, 10)}`;
     try {
       const raw = await kv.get(dayKey);
@@ -171,6 +176,17 @@ async function consumeGoogleDailyBudget(now, env) {
     }
   }
   return consumeIsolateGoogleDailyBudget(now, limit);
+}
+
+function consumeGoogleDailyBudget(now, env) {
+  const next = googleQuotaChain.then(() =>
+    consumeGoogleDailyBudgetInternal(now, env),
+  );
+  googleQuotaChain = next.then(
+    () => undefined,
+    () => undefined,
+  );
+  return next;
 }
 
 function resolveGoogleDailyLimit(env, hasSharedKv) {
@@ -299,6 +315,7 @@ export function __resetCarRouteServerState() {
   budgetUsed = 0;
   googleBudgetWindowStart = 0;
   googleBudgetUsed = 0;
+  googleQuotaChain = Promise.resolve();
 }
 
 export const onRequest = versionedApi(async (context) => {
