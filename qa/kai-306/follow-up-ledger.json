@@ -13565,8 +13565,9 @@
       "title": "KAI-306 — Promote Osaka Castle admission.scope to main_site_only (20/20 PASS)",
       "baseCommit": "ab906f54",
       "pr": {
-        "label": "pending",
-        "status": "Open for review"
+        "label": "#726",
+        "status": "Open for review",
+        "url": "https://github.com/anee5h/trip-planner/pull/726"
       },
       "beforeCanonicalSha256": "b897bf76ec406bb79712fba188206355e8065600f729b7f3584dfd2b283a482a",
       "afterCanonicalSha256": "9fa45f900725855845fd8d386ae4234d9158dd702adbd42a7a4f7fd89a760743",

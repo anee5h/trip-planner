@@ -922,7 +922,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ## 16. KAI-306 — Promote Osaka Castle admission.scope to main_site_only (20/20 PASS)
 
 - Date: 2026-12-15 · sources checked: 2026-12-15 · base `ab906f54`
-- Related PR: pending (Open for review).
+- Related PR: [#726](https://github.com/anee5h/trip-planner/pull/726) (Open for review).
 - Canonical SHA-256: `b897bf76ec40` → `9fa45f900725`.
 
 **Automated validation**
