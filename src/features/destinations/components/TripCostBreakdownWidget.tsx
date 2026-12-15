@@ -364,6 +364,15 @@ export function TripCostBreakdownWidget({
         ...(hasAccommodationAllowance ? [accommodationAllowanceRange] : []),
       ]
     : [];
+  const effectiveVisiblePartyRanges = planCostBreakdown
+    ? [
+        ...(originTransportRange ? [originTransportRange] : []),
+        ...(localTransportRange ? [localTransportRange] : []),
+        ...(admissionRange ? [admissionRange] : []),
+        ...(mealsRange ? [mealsRange] : []),
+        ...(hasAccommodationAllowance ? [accommodationAllowanceRange] : []),
+      ]
+    : [];
   // KAI-217B round-5: localized scope names for the missing-component list.
   const scopeLabel = (scope: string): string => {
     switch (scope) {
@@ -562,12 +571,19 @@ export function TripCostBreakdownWidget({
   const displayedTotalRange: [number, number] | undefined =
     viewMode === "party"
       ? totalRange
-      : totalRange
-        ? [
-            Math.round(totalRange[0] / partySize),
-            Math.round(totalRange[1] / partySize),
-          ]
-        : undefined;
+      : planCostBreakdown
+        ? effectiveVisiblePartyRanges
+            .map(displayRange)
+            .reduce<[number, number]>(
+              (total, range) => [total[0] + range[0], total[1] + range[1]],
+              [0, 0],
+            )
+        : totalRange
+          ? [
+              Math.round(totalRange[0] / partySize),
+              Math.round(totalRange[1] / partySize),
+            ]
+          : undefined;
 
   const headerTitle = hasGeneratedPlan
     ? locale === "ja"
@@ -642,9 +658,10 @@ export function TripCostBreakdownWidget({
     ? t("planner.budgetEstimate.admissionUnavailable")
     : undefined;
   const partialHeadline =
-    mandatoryAdmissionUnresolved && (partialPlanLabel || enginePartialLabel)
+    mandatoryAdmissionUnresolved &&
+    (adjustedPartialPlanLabel || adjustedEnginePartialLabel)
       ? t("planner.budgetEstimate.partialTotalDetails", {
-          details: partialPlanLabel ?? enginePartialLabel,
+          details: adjustedPartialPlanLabel ?? adjustedEnginePartialLabel,
         })
       : undefined;
   const budgetScopeNotice = originIsOnSiteOnly

@@ -1285,6 +1285,7 @@ describe("KAI-512 user-controlled meal allowance", () => {
     plan: GeneratedPlanCostResult,
     destinationId = "test-dest",
     locale: "en" | "ja" = "en",
+    partySize = 2,
   ) => {
     translationState.locale = locale;
     if (!host) {
@@ -1300,7 +1301,7 @@ describe("KAI-512 user-controlled meal allowance", () => {
             id: destinationId,
           }}
           locale={locale}
-          partySize={2}
+          partySize={partySize}
           defaultExpanded
           hasGeneratedPlan
           planCostBreakdown={plan}
@@ -1409,6 +1410,9 @@ describe("KAI-512 user-controlled meal allowance", () => {
     ) as HTMLInputElement;
     act(() => toggle.click());
     expect(
+      el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
+    ).toContain("4,800");
+    expect(
       el.querySelector('[data-testid="meal-split-summary"]')?.textContent,
     ).toContain("Travel & entry ¥4,800");
     expect(
@@ -1416,5 +1420,71 @@ describe("KAI-512 user-controlled meal allowance", () => {
     ).toContain("Meals Excluded");
     expect(el.textContent).toContain("Known subtotal ¥4,800");
     expect(el.textContent).toContain("Missing:");
+
+    // Re-enable meals and customize: header partial headline updates too.
+    act(() => toggle.click());
+    const input = el.querySelector(
+      '[data-testid="custom-meals-input"]',
+    ) as HTMLInputElement;
+    setInputValue(input, "4000");
+    expect(
+      el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
+    ).toContain("8,800");
+    expect(el.textContent).toContain("Known subtotal ¥8,800");
+  });
+
+  it("keeps per-person generated-plan headline equal to the sum of rounded rows", () => {
+    const plan: GeneratedPlanCostResult = {
+      ...completePlanWithMeals(),
+      totalRange: [3000, 3000],
+      knownSubtotal: [3000, 3000],
+      originTransport: {
+        min: 1000,
+        max: 1000,
+        source: "curated",
+        applicable: true,
+        satisfied: true,
+        knownNumeric: true,
+      },
+      localTransit: {
+        min: 1000,
+        max: 1000,
+        source: "curated",
+        applicable: true,
+        satisfied: true,
+        knownNumeric: true,
+      },
+      admission: {
+        min: 0,
+        max: 0,
+        source: "curated",
+        applicable: false,
+        satisfied: true,
+        knownNumeric: false,
+        semanticState: "not_applicable",
+      },
+      meals: {
+        min: 1000,
+        max: 1000,
+        source: "estimated",
+        applicable: true,
+        satisfied: true,
+        knownNumeric: true,
+      },
+    };
+    const el = renderWidget(plan, "dest-party-3", "en", 3);
+    const perPersonBtn = Array.from(el.querySelectorAll("button")).find((btn) =>
+      btn.textContent?.includes("Per Person"),
+    );
+    act(() => perPersonBtn?.click());
+    // 3 rows of ¥1,000 / 3 = ¥333 each → sum is ¥999 (not round(3000/3) = ¥1,000).
+    expect(el.textContent).toContain("¥999");
+
+    // Excluding meals drops the per-person total to ¥333 + ¥333 = ¥666.
+    const toggle = el.querySelector(
+      '[data-testid="toggle-meals-included"]',
+    ) as HTMLInputElement;
+    act(() => toggle.click());
+    expect(el.textContent).toContain("¥666");
   });
 });
