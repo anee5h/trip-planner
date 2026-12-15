@@ -779,7 +779,7 @@ it("counts a verified intercity fare but excludes modeled access on a partial tr
   expect(classifyBudgetFit(modeled, 13199)).toBe("uncertain");
 });
 
-it("does not use adult-only ferry and admission rates to prove a family overrun", () => {
+it("counts only the adults’ verified share of a family ferry estimate", () => {
   const dest = catalogue.find(
     (d) => d.id === "chikubushima-island",
   ) as Destination;
@@ -803,6 +803,17 @@ it("does not use adult-only ferry and admission rates to prove a family overrun"
   expect(classifyBudgetFit(adults, 7000)).toBe("above");
   expect(family.completeness).toBe("partial");
   expect(classifyBudgetFit(family, 7000)).toBe("uncertain");
+  expect(classifyBudgetFit(family, 3799)).toBe("above");
+  expect(classifyBudgetFit(family, 3800)).toBe("uncertain");
+  const larger = calculateTripEstimateForVisit({
+    ...input,
+    partySize: 4,
+    childCount: 2,
+  });
+  expect(classifyBudgetFit(larger, 7599)).toBe("above");
+  expect(classifyBudgetFit(larger, 7600)).toBe("uncertain");
+  const children = calculateTripEstimateForVisit({ ...input, childCount: 2 });
+  expect(classifyBudgetFit(children, 1)).toBe("uncertain");
   expect(
     component(family, "origin_travel").evidence.verifiedCorridorMinimum,
   ).toBeUndefined();
@@ -813,4 +824,19 @@ it("does not use adult-only ferry and admission rates to prove a family overrun"
     ).evidence.derivation,
   ).toBe("model_estimate");
   expect(family.knownSubtotal).toEqual(adults.knownSubtotal);
+});
+
+it("keeps the adult share of verified entry and local fares without counting estimates", () => {
+  const result = calculateTripEstimateForVisit({
+    dest: destination({ localTransport: verifiedLocal }),
+    mode: "my_car",
+    homeCoords: origin,
+    partySize: 3,
+    childCount: 1,
+    duration: "fullDay",
+  });
+  expect(result.completeness).toBe("partial");
+  // Two adults, each paying at least ¥1,000 entry and ¥300 local travel.
+  expect(classifyBudgetFit(result, 2599)).toBe("above");
+  expect(classifyBudgetFit(result, 2600)).toBe("uncertain");
 });

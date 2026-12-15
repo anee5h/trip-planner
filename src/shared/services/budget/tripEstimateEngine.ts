@@ -1187,17 +1187,14 @@ function calculate(context: TripEstimateContext): TripEstimateResult {
     mealDurationHours(context),
   );
   const accommodation = accommodationComponent(nights, estimateTier, partySize);
-  const childCount = selectionForPartySize(
-    context.admissionSelection,
-    partySize,
-  )?.childCount;
-  const hasChildren = childCount !== undefined && childCount > 0;
-  // Per-person catalogue prices assume adults. Keep the planning range, but
-  // only composition-aware ticket prices can prove a family overrun.
+  const party = selectionForPartySize(context.admissionSelection, partySize);
+  // The planning range uses adult rates for everyone. Only the adults' share
+  // is confirmed when we lack composition-specific pricing.
   function forParty(item: TripCostComponent): TripCostComponent {
     const { evidence, cost } = item;
     if (
-      !hasChildren ||
+      !party?.childCount ||
+      party.adultCount === undefined ||
       cost.kind !== "bounded" ||
       cost.max === 0 ||
       evidence.admissionPriceOptionsBacked ||
@@ -1205,11 +1202,19 @@ function calculate(context: TripEstimateContext): TripEstimateResult {
         evidence.verifiedCorridorMinimum === undefined)
     )
       return item;
-    const { verifiedCorridorMinimum: _adultMinimum, ...rest } = evidence;
+    const { verifiedCorridorMinimum, ...rest } = evidence;
+    // Corridor prices are already round-trip party amounts before modeled access.
+    const pricedMinimum = verifiedCorridorMinimum ?? cost.min;
+    const adultMinimum = (pricedMinimum / partySize) * party.adultCount;
     return {
       ...item,
       evidence: {
         ...rest,
+        ...(adultMinimum > 0 &&
+        evidence.provenance !== "model" &&
+        !evidence.admissionCompositionAssumed
+          ? { verifiedAdultMinimum: adultMinimum }
+          : {}),
         derivation: "model_estimate",
         provenance: "model",
         reason: "insufficient_model_evidence",

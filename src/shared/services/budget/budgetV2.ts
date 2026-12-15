@@ -148,6 +148,8 @@ export interface ComponentEvidence {
   readonly fareScope?: TransportFareScope;
   /** Party round-trip floor already included in travel, excluding modeled access. */
   readonly verifiedCorridorMinimum?: number;
+  /** Verified adult share of a mixed party's estimated total, excluding children and access models. */
+  readonly verifiedAdultMinimum?: number;
   /**
    * KAI-219A contract: the local-transport coverage carried by a
    * local_transport component. "all_required_access" = the fare covers ALL
