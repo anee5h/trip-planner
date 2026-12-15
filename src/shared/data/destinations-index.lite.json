@@ -30275,17 +30275,16 @@
       "train": 203
     },
     "admission": {
-      "state": "verified_paid",
+      "state": "not_applicable",
       "provenance": "verified_source",
+      "reasonCode": "no_single_admission_product",
       "cost": {
-        "kind": "bounded",
-        "min": 2100,
-        "max": 2100
+        "kind": "not_applicable"
       },
-      "scope": "main_site_only",
-      "basis": "Official Sapporo Mt. Moiwa Ropeway guide (mt-moiwa.jp/guide/) lists adult round-trip Ropeway + Mini Cable Car summit set at ¥2,100 (child ¥1,050; hiking trails remain free; group and discount rates excluded).",
-      "sourceUrls": ["https://mt-moiwa.jp/guide/"],
-      "checkedAt": "2026-12-15",
+      "scope": "open_area",
+      "basis": "The catalogue identity represents Mount Moiwa as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
+      "sourceUrls": ["https://mt-moiwa.jp/"],
+      "checkedAt": "2026-08-28",
       "reviewIntervalMonths": 12
     },
     "localTransport": {
