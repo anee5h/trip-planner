@@ -1435,9 +1435,12 @@
       "to": "hyogo",
       "bidirectional": true,
       "mode": "shinkansen",
-      "timeRange": [175, 200],
-      "sourceUrl": "https://en.wikipedia.org/wiki/Sanyo_Shinkansen",
-      "checkedAt": "2026-12-15"
+      "timeRange": [156, 210],
+      "sourceUrl": "https://global.jr-central.co.jp/en/info/timetable/index.html",
+      "checkedAt": "2026-12-15",
+      "fare": [14960, 16370],
+      "fareBasis": "reserved",
+      "fareSourceUrl": "https://global.jr-central.co.jp/en/tickets/"
     }
   ],
   "municipalityRoutes": [
