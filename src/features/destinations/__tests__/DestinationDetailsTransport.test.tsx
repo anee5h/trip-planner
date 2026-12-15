@@ -1543,13 +1543,16 @@ describe("DestinationDetails transport rows", () => {
     );
     const labels = buttons.map((b) => b.textContent?.trim());
     expect(labels).toContain("Shinkansen");
+    expect(labels).toContain("Flight");
     expect(labels).toContain("Bus");
     expect(labels).not.toContain("Train");
     expect(labels).not.toContain("Personal Car");
 
-    // Initially only the active Shinkansen row is rendered (no duplicate Bus row)
+    // Initially only the active Flight row is rendered (HND -> ITM is the fastest
+    // midpoint from Tokyo to Osaka; no duplicate Shinkansen or Bus rows).
     const rowsContainer = beforeYouGo.querySelector(".divide-y")!;
-    expect(rowsContainer.textContent).toContain("Shinkansen");
+    expect(rowsContainer.textContent).toContain("Flight");
+    expect(rowsContainer.textContent).not.toContain("Shinkansen");
     expect(rowsContainer.textContent).not.toContain("Bus");
 
     // Clicking Bus switches the active selector button and replaces the displayed row
@@ -1560,6 +1563,7 @@ describe("DestinationDetails transport rows", () => {
     });
     expect(busBtn.getAttribute("aria-pressed")).toBe("true");
     expect(rowsContainer.textContent).toContain("Bus");
+    expect(rowsContainer.textContent).not.toContain("Flight");
     expect(rowsContainer.textContent).not.toContain("Shinkansen");
   });
 
