@@ -1187,10 +1187,39 @@ function calculate(context: TripEstimateContext): TripEstimateResult {
     mealDurationHours(context),
   );
   const accommodation = accommodationComponent(nights, estimateTier, partySize);
+  const childCount = selectionForPartySize(
+    context.admissionSelection,
+    partySize,
+  )?.childCount;
+  const hasChildren = childCount !== undefined && childCount > 0;
+  // Per-person catalogue prices assume adults. Keep the planning range, but
+  // only composition-aware ticket prices can prove a family overrun.
+  function forParty(item: TripCostComponent): TripCostComponent {
+    const { evidence, cost } = item;
+    if (
+      !hasChildren ||
+      cost.kind !== "bounded" ||
+      cost.max === 0 ||
+      evidence.admissionPriceOptionsBacked ||
+      (evidence.derivation !== "source_fact" &&
+        evidence.verifiedCorridorMinimum === undefined)
+    )
+      return item;
+    const { verifiedCorridorMinimum: _adultMinimum, ...rest } = evidence;
+    return {
+      ...item,
+      evidence: {
+        ...rest,
+        derivation: "model_estimate",
+        provenance: "model",
+        reason: "insufficient_model_evidence",
+      },
+    };
+  }
   const components = [
-    origin,
-    admission,
-    local,
+    forParty(origin),
+    forParty(admission),
+    forParty(local),
     meals,
     accommodation.component,
   ] as const;

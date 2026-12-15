@@ -778,3 +778,39 @@ it("counts a verified intercity fare but excludes modeled access on a partial tr
   });
   expect(classifyBudgetFit(modeled, 13199)).toBe("uncertain");
 });
+
+it("does not use adult-only ferry and admission rates to prove a family overrun", () => {
+  const dest = catalogue.find(
+    (d) => d.id === "chikubushima-island",
+  ) as Destination;
+  const input = {
+    dest: {
+      ...dest,
+      admission: undefined,
+      admissionApplicability: "applicable" as const,
+    },
+    mode: "ferry",
+    partySize: 2,
+    duration: "fullDay",
+    homeCoords: { lat: 35.375, lng: 136.26 },
+  } as const;
+  const adults = calculateTripEstimateForVisit({ ...input, childCount: 0 });
+  const family = calculateTripEstimateForVisit({ ...input, childCount: 1 });
+  expect(adults.completeness).toBe("partial");
+  expect(
+    component(adults, "origin_travel").evidence.verifiedCorridorMinimum,
+  ).toBe(7600);
+  expect(classifyBudgetFit(adults, 7000)).toBe("above");
+  expect(family.completeness).toBe("partial");
+  expect(classifyBudgetFit(family, 7000)).toBe("uncertain");
+  expect(
+    component(family, "origin_travel").evidence.verifiedCorridorMinimum,
+  ).toBeUndefined();
+  expect(
+    component(
+      calculateTripEstimateForVisit({ ...input, dest, childCount: 1 }),
+      "admission",
+    ).evidence.derivation,
+  ).toBe("model_estimate");
+  expect(family.knownSubtotal).toEqual(adults.knownSubtotal);
+});
