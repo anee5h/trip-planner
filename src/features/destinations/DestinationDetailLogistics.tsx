@@ -273,9 +273,12 @@ export function DestinationDetailBeforeYouGo({
   forecast,
   activeTravelDate,
 }: DestinationDetailBeforeYouGoProps) {
-  const selectedRoadMode =
-    (selectedTransport === "car" || selectedTransport === "my_car") &&
-    availableModes.includes(selectedTransport);
+  const activeRowMode =
+    selectedTransport && availableModes.includes(selectedTransport)
+      ? selectedTransport
+      : (availableModes[0] ?? null);
+  const showModeRow = (mode: string) =>
+    isModeVisible(mode) && activeRowMode === mode;
   const modeRowClass = (mode: string) =>
     `flex items-center justify-between gap-3 rounded-control px-3 py-4 text-sm transition-colors ${
       selectedTransport === mode ? "bg-emerald-50 dark:bg-emerald-950/60" : ""
@@ -360,7 +363,11 @@ export function DestinationDetailBeforeYouGo({
                   <>
                     {(!hasDisplayableTravelTime ||
                       availableModes.length === 0) &&
-                      !selectedRoadMode &&
+                      !(
+                        (selectedTransport === "car" ||
+                          selectedTransport === "my_car") &&
+                        availableModes.includes(selectedTransport)
+                      ) &&
                       (localDisplayEstimate ? (
                         <div className="py-2 text-sm text-slate-500 dark:text-slate-300">
                           <div className="font-semibold text-slate-700 dark:text-slate-300">
@@ -399,7 +406,7 @@ export function DestinationDetailBeforeYouGo({
                           )}
                         </div>
                       ))}
-                    {isModeVisible("train") &&
+                    {showModeRow("train") &&
                       groundMinutesFor("train") !== undefined && (
                         <div className={modeRowClass("train")}>
                           <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
@@ -416,7 +423,7 @@ export function DestinationDetailBeforeYouGo({
                           </div>
                         </div>
                       )}
-                    {isModeVisible("shinkansen") &&
+                    {showModeRow("shinkansen") &&
                       groundMinutesFor("shinkansen") !== undefined && (
                         <div className={modeRowClass("shinkansen")}>
                           <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
@@ -433,7 +440,7 @@ export function DestinationDetailBeforeYouGo({
                           </div>
                         </div>
                       )}
-                    {isModeVisible("bus") &&
+                    {showModeRow("bus") &&
                       groundMinutesFor("bus") !== undefined && (
                         <div className={modeRowClass("bus")}>
                           <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
@@ -450,7 +457,7 @@ export function DestinationDetailBeforeYouGo({
                           </div>
                         </div>
                       )}
-                    {isModeVisible("car") && (
+                    {showModeRow("car") && (
                       <div className={modeRowClass("car")}>
                         <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
                           <Car className="mr-2 h-4 w-4 text-slate-400" />{" "}
@@ -466,7 +473,7 @@ export function DestinationDetailBeforeYouGo({
                         </div>
                       </div>
                     )}
-                    {isModeVisible("my_car") && (
+                    {showModeRow("my_car") && (
                       <div className={modeRowClass("my_car")}>
                         <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
                           <Car className="mr-2 h-4 w-4 text-slate-400" />{" "}
@@ -482,7 +489,7 @@ export function DestinationDetailBeforeYouGo({
                         </div>
                       </div>
                     )}
-                    {ferryEstimate && isModeVisible("ferry") && (
+                    {ferryEstimate && showModeRow("ferry") && (
                       <div className={modeRowClass("ferry")}>
                         <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
                           <Ship className="mr-2 h-4 w-4 text-sky-500" />{" "}
@@ -506,7 +513,7 @@ export function DestinationDetailBeforeYouGo({
                         </div>
                       </div>
                     )}
-                    {flightEstimate && isModeVisible("flight") && (
+                    {flightEstimate && showModeRow("flight") && (
                       <div className={modeRowClass("flight")}>
                         <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
                           <Plane className="mr-2 h-4 w-4 text-sky-500" />{" "}

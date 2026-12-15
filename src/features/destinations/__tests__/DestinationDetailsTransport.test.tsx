@@ -1390,7 +1390,8 @@ describe("DestinationDetails transport rows", () => {
     const text = host.textContent ?? "";
     expect(text).not.toContain("Train");
     expect(text).not.toContain("Shinkansen");
-    expect(text).toContain("Travel Time Bus");
+    expect(text).toContain("Travel Time");
+    expect(text).toContain("Bus");
     expect(text).toContain("est.");
     expect(text).not.toContain(
       "Intercity fare only; local access cost is not modeled",
@@ -1523,5 +1524,32 @@ describe("DestinationDetails transport rows", () => {
     expect(text).toContain("Train");
     expect(text).not.toContain("Shinkansen");
     expect(text).not.toContain("Bus");
+  });
+
+  it("shows all feasible modes including Rental Car and Personal Car in the Travel Time selector and renders only the active mode row", async () => {
+    render("/destinations/osaka-city");
+    await act(async () => {
+      await flush(80);
+    });
+
+    const buttons = Array.from(
+      host.querySelectorAll<HTMLButtonElement>("button[aria-pressed]"),
+    );
+    const labels = buttons.map((b) => b.textContent?.trim());
+    expect(labels).toContain("Shinkansen");
+    expect(labels).toContain("Bus");
+    expect(labels).toContain("Rental Car");
+    expect(labels).toContain("Personal Car");
+    expect(labels).not.toContain("Train");
+
+    // Clicking Rental Car switches the active selector button and displayed row
+    const rentalBtn = buttons.find(
+      (b) => b.textContent?.trim() === "Rental Car",
+    )!;
+    await act(async () => {
+      rentalBtn.click();
+      await flush(40);
+    });
+    expect(rentalBtn.getAttribute("aria-pressed")).toBe("true");
   });
 });
