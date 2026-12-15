@@ -17,7 +17,7 @@ const homeMocks = vi.hoisted(() => ({
     vibe: "any",
     budget: 30000,
     budgetTier: "standard",
-    customBudgetCap: undefined,
+    customBudgetCap: undefined as number | undefined,
     carMode: "none",
     publicModes: [],
   },
@@ -27,7 +27,7 @@ const homeMocks = vi.hoisted(() => ({
     vibe: "any",
     budget: 30000,
     budgetTier: "standard",
-    customBudgetCap: undefined,
+    customBudgetCap: undefined as number | undefined,
     carMode: "none",
     publicModes: [],
   },
@@ -43,6 +43,7 @@ const homeMocks = vi.hoisted(() => ({
     rouletteCandidates: [] as unknown[],
     rouletteExpansion: "exact" as const,
   },
+  useTripRecommendations: vi.fn(),
 }));
 
 vi.mock("react-i18next", () => ({
@@ -101,7 +102,10 @@ vi.mock("@/features/home/state/HomeDateStateContext", () => ({
 }));
 
 vi.mock("@/features/home/hooks/useTripRecommendations", () => ({
-  useTripRecommendations: () => homeMocks.recommendations,
+  useTripRecommendations: (args: unknown) => {
+    homeMocks.useTripRecommendations(args);
+    return homeMocks.recommendations;
+  },
 }));
 
 vi.mock("@/features/home/components/RouletteModal", () => ({
@@ -145,6 +149,7 @@ beforeEach(() => {
   homeMocks.originSource = "saved";
   homeMocks.hasExplicitSavedOrigin = false;
   homeMocks.updateTripContext.mockClear();
+  homeMocks.useTripRecommendations.mockClear();
   homeMocks.applied = {
     partySize: 2,
     tripDuration: "fullDay",
@@ -180,6 +185,7 @@ describe("HeavyHome trip context sync", () => {
   it("writes a party change once while context catches up", () => {
     renderHeavyHome();
     homeMocks.updateTripContext.mockClear();
+    homeMocks.useTripRecommendations.mockClear();
 
     homeMocks.applied = { ...homeMocks.applied, partySize: 3 };
     homeMocks.planner = { ...homeMocks.planner, partySize: 3 };
@@ -196,5 +202,24 @@ describe("HeavyHome trip context sync", () => {
     homeMocks.tripContext = { partySize: 3 };
     renderHeavyHome();
     expect(homeMocks.updateTripContext).toHaveBeenCalledTimes(1);
+  });
+
+  it("uses standard pricing tier for custom budget caps so Home matches Detail", () => {
+    homeMocks.applied = {
+      ...homeMocks.applied,
+      budgetTier: "economy",
+      budget: 100000,
+      customBudgetCap: 100000,
+    };
+    homeMocks.planner = { ...homeMocks.applied };
+
+    renderHeavyHome();
+
+    expect(homeMocks.useTripRecommendations).toHaveBeenCalledWith(
+      expect.objectContaining({
+        budget: 100000,
+        budgetTier: "standard",
+      }),
+    );
   });
 });
