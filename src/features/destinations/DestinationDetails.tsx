@@ -1363,7 +1363,8 @@ export default function DestinationDetails() {
         ? navState.transportMode
         : defaultMode && selectorModes.includes(defaultMode)
           ? defaultMode
-          : (selectorModes[0] ?? defaultMode);
+          : (selectorModes.find((mode) => availableModes.includes(mode)) ??
+            defaultMode);
 
   const planningCarCostOptions = useMemo(() => {
     if (selectedTransport === "car") {
