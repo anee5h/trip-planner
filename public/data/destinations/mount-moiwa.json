@@ -102,11 +102,17 @@
         "url": "https://mt-moiwa.jp/",
         "title": "Official website for Mount Moiwa",
         "accessedAt": "2026-07-29"
+      },
+      {
+        "type": "official",
+        "url": "https://mt-moiwa.jp/guide/",
+        "title": "Sapporo Mt. Moiwa Ropeway official hours and fares",
+        "accessedAt": "2026-12-15"
       }
     ],
-    "checkedAt": "2026-07-29",
+    "checkedAt": "2026-12-15",
     "freshness": "review_due",
-    "changeSummary": "v1.9.3 semantic audit; awaiting individual editorial review",
+    "changeSummary": "Verified Mount Moiwa adult round-trip Ropeway + Mini Cable Car summit set at ¥2,100 (main_site_only; hiking trails free) on mt-moiwa.jp/guide/ (KAI-325).",
     "fieldSources": {
       "ratings": [
         {
@@ -170,7 +176,8 @@
         "summary": "Canonicalized type, localized categories, budgets, ratings, and transport semantics",
         "method": "assisted"
       }
-    ]
+    ],
+    "reviewedAt": "2026-12-15"
   },
   "ratingMetadata": {
     "rubricVersion": 1,
@@ -217,16 +224,17 @@
     "noteKey": "destination.scoreEstimatedNote"
   },
   "admission": {
-    "state": "not_applicable",
+    "state": "verified_paid",
     "provenance": "verified_source",
-    "reasonCode": "no_single_admission_product",
     "cost": {
-      "kind": "not_applicable"
+      "kind": "bounded",
+      "min": 2100,
+      "max": 2100
     },
-    "scope": "open_area",
-    "basis": "The catalogue identity represents Mount Moiwa as an open area, aggregate, worship site, transport facility, or event venue rather than one coherent required admission product. Optional rides, transport, events, donations, purchases, and separate facilities are excluded.",
-    "sourceUrls": ["https://mt-moiwa.jp/"],
-    "checkedAt": "2026-08-28",
+    "scope": "main_site_only",
+    "basis": "Official Sapporo Mt. Moiwa Ropeway guide (mt-moiwa.jp/guide/) lists adult round-trip Ropeway + Mini Cable Car summit set at ¥2,100 (child ¥1,050; hiking trails remain free; group and discount rates excluded).",
+    "sourceUrls": ["https://mt-moiwa.jp/guide/"],
+    "checkedAt": "2026-12-15",
     "reviewIntervalMonths": 12
   },
   "localTransport": {

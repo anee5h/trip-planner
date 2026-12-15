@@ -32,3 +32,13 @@ Review indexed coverage, impressions and clicks by query at each checkpoint.
 
 Use unavailable for missing metrics or zero denominators. Keep the weekly
 snapshot once the underlying sources have been checked.
+
+## Checkpoints
+
+### 2026-12-15 (interim pre-holiday checkpoint)
+- **Window:** Dec 13–15 JST
+- **Seasonal content ready (KAI-505):** Verified 20 Hatsumode, 10 First Sunrise, and 15 Winter Day Trips with live `2026-12-15` official winter/New Year operator hours (`meijijingu.or.jp`, `sumiyoshitaisha.net`, `kiyomizudera.or.jp`, `toshogu.jp`, `onsen-kusatsu.com`, `ginzanonsen.jp` Dec 19–Mar 7 shuttle requirement) and drafted EN/JA posts for Dec 24 and Dec 29.
+- **Organic visits / consented signup conversion (GA4):** `unavailable` (pending authenticated GA4 Admin + live production verification in KAI-443/KAI-504).
+- **Search Console clicks / indexed queries:** `unavailable` (public `sitemap.xml` verified at 1,147 URLs including `/ja/guides/*` on `meguruto.app`; Search Console dashboard check pending in KAI-504).
+- **Accounts (provisional Dec 13 Supabase snapshot, before test exclusions):** 9 accounts created, 4 returning (`44.4%` provisional cumulative return rate; exclusions pending in KAI-444).
+- **Next content decision:** Publish Dec 24 Winter Day Trips post and Dec 29 Hatsumode & First Sunrise post (`KAI-446`), then record the Dec 20 JST checkpoint with live GA4/Search Console numbers.

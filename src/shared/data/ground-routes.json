@@ -1429,6 +1429,15 @@
       "checkedAt": "2026-09-05",
       "authority": "NEXCO East driveplaza toll-road travel-time library",
       "basis": "Fukuoka origin: Chugoku expressway standard times (Hiroshima axis)."
+    },
+    {
+      "from": "tokyo",
+      "to": "hyogo",
+      "bidirectional": true,
+      "mode": "shinkansen",
+      "timeRange": [175, 200],
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sanyo_Shinkansen",
+      "checkedAt": "2026-12-15"
     }
   ],
   "municipalityRoutes": [
