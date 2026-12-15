@@ -338,7 +338,7 @@ describe("Compare Page & Modal — Japanese Localization", () => {
   });
 
   it("hides unsupported regional route times and modes in Compare", async () => {
-    compareState.compareList = ["himeji-castle"];
+    compareState.compareList = ["ise-grand-shrine"];
     compareState.homeStationCoords = { lat: 35.6812, lng: 139.7671 };
     compareState.homeStationTransportZoneId = "mainland-honshu";
     host = document.createElement("div");

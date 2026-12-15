@@ -175,11 +175,13 @@ describe("virtual group inherited-metadata suppression", () => {
     // as authoritative (REC-002), but non-rating facts remain.
     const score = host.querySelector('[data-testid="meguruto-score"]');
     expect(score).toBeNull();
-    // Himeji's current origin result is a low-confidence regional model, so
-    // the route time is omitted under KAI-472 rather than shown as a warning.
-    expect(
-      host.querySelector('[data-testid="destination-card-travel-time"]'),
-    ).toBeNull();
+    // Himeji is now flight-reachable from Tokyo via HND -> UKB, so its
+    // supported travel time renders without any low-confidence warning.
+    const travel = host.querySelector(
+      '[data-testid="destination-card-travel-time"]',
+    );
+    expect(travel).not.toBeNull();
+    expect(travel?.textContent).toContain("home.transportModes.flight");
     expect(
       host.querySelector('[data-testid="destination-card-visit-duration"]'),
     ).not.toBeNull();
