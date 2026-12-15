@@ -24,12 +24,10 @@ describe("Domestic flight route expansion", () => {
     const pairs: Array<[string, string]> = [
       ["HND", "ITM"],
       ["HND", "KIX"],
-      ["HND", "UKB"],
       ["ITM", "FUK"],
       ["ITM", "KOJ"],
-      ["KIX", "MMY"],
+      ["ITM", "KMJ"],
       ["NGO", "KOJ"],
-      ["NGO", "ISG"],
       ["FUK", "CTS"],
       ["FUK", "KOJ"],
       ["HIJ", "CTS"],

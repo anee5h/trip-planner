@@ -384,15 +384,6 @@
       "checkedAt": "2026-12-15"
     },
     {
-      "from": "HND",
-      "to": "UKB",
-      "flightTime": [65, 85],
-      "fare": null,
-      "fareStatus": "unverified",
-      "sourceUrl": "https://www.kairport.co.jp/en/flight/schedule",
-      "checkedAt": "2026-12-15"
-    },
-    {
       "from": "NRT",
       "to": "KIX",
       "flightTime": [75, 100],
@@ -447,66 +438,12 @@
       "checkedAt": "2026-12-15"
     },
     {
-      "from": "KIX",
-      "to": "FUK",
-      "flightTime": [65, 85],
-      "fare": null,
-      "fareStatus": "unverified",
-      "sourceUrl": "https://www.kansai-airport.or.jp/en/flight/schedule",
-      "checkedAt": "2026-12-15"
-    },
-    {
-      "from": "KIX",
-      "to": "MMY",
-      "flightTime": [120, 165],
-      "fare": null,
-      "fareStatus": "unverified",
-      "sourceUrl": "https://miyakoap.co.jp/schedule/",
-      "checkedAt": "2026-12-15"
-    },
-    {
-      "from": "UKB",
-      "to": "CTS",
-      "flightTime": [110, 145],
-      "fare": null,
-      "fareStatus": "unverified",
-      "sourceUrl": "https://www.hokkaido-airports.com/ja/new-chitose/airport/time/",
-      "checkedAt": "2026-12-15"
-    },
-    {
-      "from": "UKB",
-      "to": "OKA",
-      "flightTime": [115, 145],
-      "fare": null,
-      "fareStatus": "unverified",
-      "sourceUrl": "https://www.kairport.co.jp/en/flight/schedule",
-      "checkedAt": "2026-12-15"
-    },
-    {
-      "from": "UKB",
-      "to": "KOJ",
-      "flightTime": [65, 85],
-      "fare": null,
-      "fareStatus": "unverified",
-      "sourceUrl": "https://www.kairport.co.jp/en/flight/schedule",
-      "checkedAt": "2026-12-15"
-    },
-    {
       "from": "NGO",
       "to": "KOJ",
       "flightTime": [70, 95],
       "fare": null,
       "fareStatus": "unverified",
       "sourceUrl": "https://www.centrair.jp/en/flight/search/",
-      "checkedAt": "2026-12-15"
-    },
-    {
-      "from": "NGO",
-      "to": "KMJ",
-      "flightTime": [70, 95],
-      "fare": null,
-      "fareStatus": "unverified",
-      "sourceUrl": "https://www.kumamoto-airport.co.jp/timetable-dom/",
       "checkedAt": "2026-12-15"
     },
     {
@@ -516,15 +453,6 @@
       "fare": null,
       "fareStatus": "unverified",
       "sourceUrl": "https://www.matsuyama-airport.co.jp/flight/",
-      "checkedAt": "2026-12-15"
-    },
-    {
-      "from": "NGO",
-      "to": "ISG",
-      "flightTime": [140, 185],
-      "fare": null,
-      "fareStatus": "unverified",
-      "sourceUrl": "https://www.centrair.jp/en/flight/search/",
       "checkedAt": "2026-12-15"
     },
     {

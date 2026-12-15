@@ -209,17 +209,38 @@ export function getFlightTransportEstimate(
     costUnavailable: boolean;
   } | null = null;
 
-  // If the origin's nearest in-zone gateway is already the destination's
-  // arrival airport (e.g., Fukuoka -> Dazaifu both closest to FUK, or
-  // Hakodate -> Goryokaku both closest to HKD), this is a local trip served
-  // by the same gateway; do not fall back to a distant airport just to fly
-  // back to the origin's own airport.
-  if (candidateDepAirports[0]?.code === arrAirport.code) {
+  const directDistanceKm = getDistanceKm(
+    homeCoords.lat,
+    homeCoords.lng,
+    dest.coordinates.lat,
+    dest.coordinates.lng,
+  );
+  const originToArrivalAirportKm = getDistanceKm(
+    homeCoords.lat,
+    homeCoords.lng,
+    arrAirport.coordinates.lat,
+    arrAirport.coordinates.lng,
+  );
+
+  // If the origin is already local to the destination's arrival airport
+  // (e.g., Fukuoka -> Dazaifu near FUK, or Hakodate -> Goryokaku near HKD),
+  // do not fall back to a distant airport just to fly back to the same gateway.
+  if (originToArrivalAirportKm <= 80 && directDistanceKm <= 100) {
     return null;
   }
 
   for (const depAirport of candidateDepAirports) {
     if (depAirport.code === arrAirport.code) continue; // Same airport
+
+    const originToDepAirportKm = getDistanceKm(
+      homeCoords.lat,
+      homeCoords.lng,
+      depAirport.coordinates.lat,
+      depAirport.coordinates.lng,
+    );
+    // Reject fallback departure airports that require travelling farther to
+    // reach the airport than the direct trip to the destination itself.
+    if (originToDepAirportKm >= directDistanceKm) continue;
 
     const route = getFlightRoute(depAirport.code, arrAirport.code);
     if (!route) continue;
