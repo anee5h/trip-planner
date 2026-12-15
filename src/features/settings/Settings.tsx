@@ -56,7 +56,12 @@ const BUDGET_PRESETS = [
   { id: "luxury", key: "home.budgets.luxury" },
 ] as const;
 
-import { normalizeCarMode, type CarMode } from "@/shared/utils/carMode";
+import type { CarMode } from "@/shared/utils/carMode";
+import {
+  DEFAULT_PUBLIC_MODES,
+  normalizeTransportPreferences,
+  serializeTransportPreferences,
+} from "@/shared/utils/transportPreferences";
 
 const ALL_MODES = [
   { id: "train", key: "home.transportModes.train" as const },
@@ -111,17 +116,15 @@ export default function Settings() {
   const [baseLocation, setBaseLocation] = useState(
     savedHomeStation || user?.user_metadata?.base_location || "Tokyo Station",
   );
-  const [carMode, setCarMode] = useState(
-    normalizeCarMode(user?.user_metadata?.preferences?.carMode),
+  const initialTransport = normalizeTransportPreferences(
+    user?.user_metadata?.preferences,
   );
+  const [publicTransport, setPublicTransport] = useState<boolean>(
+    initialTransport.publicTransport,
+  );
+  const [carMode, setCarMode] = useState<CarMode>(initialTransport.carMode);
   const [publicModes, setPublicModes] = useState<string[]>(
-    user?.user_metadata?.preferences?.publicModes || [
-      "train",
-      "shinkansen",
-      "bus",
-      "flight",
-      "ferry",
-    ],
+    initialTransport.publicModes,
   );
   const [partySize, setPartySize] = useState(
     user?.user_metadata?.preferences?.partySize || 2,
@@ -187,16 +190,12 @@ export default function Settings() {
       setEmailNotifications(user.user_metadata.emailNotifications === true);
       setEmailNotificationsTouched(false);
       if (user.user_metadata.preferences) {
-        setCarMode(normalizeCarMode(user.user_metadata.preferences.carMode));
-        setPublicModes(
-          user.user_metadata.preferences.publicModes || [
-            "train",
-            "shinkansen",
-            "bus",
-            "flight",
-            "ferry",
-          ],
+        const normalized = normalizeTransportPreferences(
+          user.user_metadata.preferences,
         );
+        setPublicTransport(normalized.publicTransport);
+        setCarMode(normalized.carMode);
+        setPublicModes(normalized.publicModes);
         setPartySize(user.user_metadata.preferences.partySize || 2);
         setBudget(user.user_metadata.preferences.budget || "standard");
       }
@@ -216,8 +215,11 @@ export default function Settings() {
         ...(emailNotificationsTouched ? { emailNotifications } : {}),
         theme,
         preferences: {
-          carMode,
-          publicModes,
+          ...serializeTransportPreferences({
+            publicTransport,
+            carMode,
+            publicModes,
+          }),
           partySize,
           budget,
           preferences_set: true,
@@ -262,14 +264,52 @@ export default function Settings() {
     setIsDirty(true);
   };
 
-  const togglePublicMode = (mode: string) => {
-    setPublicModes((prev) => {
-      const next = prev.includes(mode)
-        ? prev.filter((m) => m !== mode)
-        : [...prev, mode];
+  const togglePrimaryPublic = () => {
+    if (publicTransport) {
+      if (carMode === "none") return;
+      setPublicTransport(false);
       setIsDirty(true);
-      return next;
-    });
+      return;
+    }
+    setPublicTransport(true);
+    if (publicModes.length === 0) {
+      setPublicModes([...DEFAULT_PUBLIC_MODES]);
+    }
+    setIsDirty(true);
+  };
+
+  const togglePrimaryCar = (target: "rental" | "my_car") => {
+    if (carMode === target) {
+      if (!publicTransport) return;
+      setCarMode("none");
+      setIsDirty(true);
+      return;
+    }
+    setCarMode(target);
+    setIsDirty(true);
+  };
+
+  const togglePublicMode = (mode: string) => {
+    if (!publicTransport) {
+      setPublicTransport(true);
+      setPublicModes((prev) => (prev.includes(mode) ? prev : [...prev, mode]));
+      setIsDirty(true);
+      return;
+    }
+    if (publicModes.includes(mode)) {
+      const next = publicModes.filter((m) => m !== mode);
+      if (next.length === 0) {
+        if (carMode === "none") return;
+        setPublicTransport(false);
+        setIsDirty(true);
+        return;
+      }
+      setPublicModes(next);
+      setIsDirty(true);
+      return;
+    }
+    setPublicModes([...publicModes, mode]);
+    setIsDirty(true);
   };
 
   const handleExportData = () => {
@@ -286,6 +326,7 @@ export default function Settings() {
       },
       preferences: {
         base_location: savedHomeStation || baseLocation,
+        publicTransport,
         carMode,
         publicModes,
         partySize,
@@ -644,32 +685,40 @@ export default function Settings() {
 
                       {/* Primary transport */}
                       <div>
-                        <label className="block text-sm font-semibold text-slate-700 dark:text-slate-200 mb-2">
+                        <label className="block text-sm font-semibold text-slate-700 dark:text-slate-200 mb-1">
                           {t("settings.primaryTransport")}
                         </label>
+                        <p className="text-xs text-slate-500 dark:text-slate-400 mb-2">
+                          {t("settings.primaryTransportHelp")}
+                        </p>
                         <div className="grid grid-cols-3 gap-1.5">
                           {[
                             {
-                              id: "none",
+                              id: "public",
                               label: t("home.transportOptions.public"),
+                              active: publicTransport,
+                              onClick: togglePrimaryPublic,
                             },
                             {
                               id: "rental",
                               label: t("home.transportOptions.rentalCar"),
+                              active: carMode === "rental",
+                              onClick: () => togglePrimaryCar("rental"),
                             },
                             {
                               id: "my_car",
                               label: t("home.transportOptions.myCar"),
+                              active: carMode === "my_car",
+                              onClick: () => togglePrimaryCar("my_car"),
                             },
                           ].map((m) => (
                             <button
                               key={m.id}
                               type="button"
-                              onClick={() =>
-                                handleFieldChange(setCarMode, m.id as CarMode)
-                              }
+                              aria-pressed={m.active}
+                              onClick={m.onClick}
                               className={`${btnBase} text-center ${
-                                carMode === m.id
+                                m.active
                                   ? "border-emerald-700 bg-emerald-50 text-emerald-900 dark:border-emerald-500 dark:bg-emerald-950 dark:text-emerald-100"
                                   : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
                               }`}
@@ -686,20 +735,25 @@ export default function Settings() {
                           {t("settings.publicTransportModes")}
                         </label>
                         <div className="grid grid-cols-3 sm:grid-cols-5 gap-1.5">
-                          {ALL_MODES.map((tm) => (
-                            <button
-                              key={tm.id}
-                              type="button"
-                              onClick={() => togglePublicMode(tm.id)}
-                              className={`${btnBase} text-center ${
-                                publicModes.includes(tm.id)
-                                  ? "border-emerald-700 bg-emerald-50 text-emerald-900 dark:border-emerald-500 dark:bg-emerald-950 dark:text-emerald-100"
-                                  : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
-                              }`}
-                            >
-                              {t(tm.key)}
-                            </button>
-                          ))}
+                          {ALL_MODES.map((tm) => {
+                            const active =
+                              publicTransport && publicModes.includes(tm.id);
+                            return (
+                              <button
+                                key={tm.id}
+                                type="button"
+                                aria-pressed={active}
+                                onClick={() => togglePublicMode(tm.id)}
+                                className={`${btnBase} text-center ${
+                                  active
+                                    ? "border-emerald-700 bg-emerald-50 text-emerald-900 dark:border-emerald-500 dark:bg-emerald-950 dark:text-emerald-100"
+                                    : "bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
+                                }`}
+                              >
+                                {t(tm.key)}
+                              </button>
+                            );
+                          })}
                         </div>
                       </div>
 

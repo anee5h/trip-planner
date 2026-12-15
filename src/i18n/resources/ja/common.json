@@ -1371,6 +1371,7 @@
     "guestSignInAction": "ログイン",
     "travelDescription": "旅行プラン生成に使用するデフォルトの予算・交通手段・人数です。",
     "primaryTransport": "主な交通手段",
+    "primaryTransportHelp": "公共交通のみ、車のみ、または公共交通とレンタカー・マイカーの組み合わせを選択できます。",
     "publicTransportModes": "公共交通機関",
     "deleteAccountTitle": "アカウントを削除",
     "deleteAccountDescription": "アカウント、保存した旅行プラン、訪問履歴、プロフィールデータを完全に削除します。この操作は取り消せません。",

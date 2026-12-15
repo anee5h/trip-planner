@@ -269,4 +269,71 @@ describe("Settings travel preferences confirmation and error handling", () => {
       state: null,
     });
   });
+
+  it("supports combining public transit with rental or personal car while keeping car options mutually exclusive and non-empty", async () => {
+    renderSettings({
+      pathname: "/settings",
+      search: "?section=travel",
+    });
+
+    const findButton = (label: string) =>
+      Array.from(container.querySelectorAll('button[type="button"]')).find(
+        (btn) => btn.textContent?.trim() === label,
+      ) as HTMLButtonElement | undefined;
+
+    const publicBtn = () => findButton("home.transportOptions.public")!;
+    const rentalBtn = () => findButton("home.transportOptions.rentalCar")!;
+    const myCarBtn = () => findButton("home.transportOptions.myCar")!;
+
+    // Default: public transit only; clicking it cannot deselect the last mode.
+    expect(publicBtn().getAttribute("aria-pressed")).toBe("true");
+    expect(rentalBtn().getAttribute("aria-pressed")).toBe("false");
+    expect(myCarBtn().getAttribute("aria-pressed")).toBe("false");
+    act(() => publicBtn().click());
+    expect(publicBtn().getAttribute("aria-pressed")).toBe("true");
+
+    // Combine public transit + rental car.
+    act(() => rentalBtn().click());
+    expect(publicBtn().getAttribute("aria-pressed")).toBe("true");
+    expect(rentalBtn().getAttribute("aria-pressed")).toBe("true");
+    expect(myCarBtn().getAttribute("aria-pressed")).toBe("false");
+
+    // Switch car choice to public transit + personal car (rental turns off).
+    act(() => myCarBtn().click());
+    expect(publicBtn().getAttribute("aria-pressed")).toBe("true");
+    expect(rentalBtn().getAttribute("aria-pressed")).toBe("false");
+    expect(myCarBtn().getAttribute("aria-pressed")).toBe("true");
+
+    await act(async () => {
+      findSaveButton()?.click();
+    });
+    expect(mocks.updateUserProfile).toHaveBeenLastCalledWith(
+      expect.objectContaining({
+        preferences: expect.objectContaining({
+          publicTransport: true,
+          carMode: "my_car",
+          publicModes: ["train", "shinkansen", "bus", "flight", "ferry"],
+        }),
+      }),
+    );
+
+    // Turn off public transit -> personal car only; personal car cannot now be deselected.
+    act(() => publicBtn().click());
+    expect(publicBtn().getAttribute("aria-pressed")).toBe("false");
+    expect(myCarBtn().getAttribute("aria-pressed")).toBe("true");
+    act(() => myCarBtn().click());
+    expect(myCarBtn().getAttribute("aria-pressed")).toBe("true");
+
+    await act(async () => {
+      findSaveButton()?.click();
+    });
+    expect(mocks.updateUserProfile).toHaveBeenLastCalledWith(
+      expect.objectContaining({
+        preferences: expect.objectContaining({
+          publicTransport: false,
+          carMode: "my_car",
+        }),
+      }),
+    );
+  });
 });
