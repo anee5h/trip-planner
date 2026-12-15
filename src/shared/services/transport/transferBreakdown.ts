@@ -5,20 +5,24 @@ export type TransferBreakdown =
       kind: "flight";
       departure: string;
       arrival: string;
+      hasOriginAccess: boolean;
+      hasDestAccess: boolean;
       serviceNote?: string;
     }
   | {
       kind: "ferry";
       departure: string;
       arrival: string;
+      hasOriginAccess: boolean;
+      hasDestAccess: boolean;
       serviceNote?: string;
     };
 
 /**
  * Derives a structured, origin-aware transfer breakdown solely from verified
  * route details produced by the canonical transport services (flight airport
- * pairs and ferry port pairs). Returns null when no origin-aware terminal pair
- * is available so the UI never presents static or invented leg chains.
+ * pairs and ferry port pairs). Access-leg flags are only true when the
+ * corresponding `*AccessTimeRange` is actually present on `estimate.details`.
  */
 export function buildTransferBreakdown(params: {
   mode: string | null;
@@ -39,6 +43,8 @@ export function buildTransferBreakdown(params: {
       kind: "flight",
       departure: depCode,
       arrival: arrCode,
+      hasOriginAccess: Boolean(flightEstimate?.details?.originAccessTimeRange),
+      hasDestAccess: Boolean(flightEstimate?.details?.destAccessTimeRange),
       serviceNote: depName && arrName ? `${depName} → ${arrName}` : undefined,
     };
   }
@@ -59,6 +65,8 @@ export function buildTransferBreakdown(params: {
       kind: "ferry",
       departure: depPort,
       arrival: arrPort,
+      hasOriginAccess: Boolean(ferryEstimate?.details?.originAccessTimeRange),
+      hasDestAccess: Boolean(ferryEstimate?.details?.destAccessTimeRange),
       serviceNote: serviceNote || undefined,
     };
   }

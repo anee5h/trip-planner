@@ -556,15 +556,29 @@ export function DestinationDetailBeforeYouGo({
                   className="mt-2.5 rounded-xl bg-slate-50/80 px-3.5 py-2 text-xs text-slate-600 dark:bg-slate-800/40 dark:text-slate-300"
                 >
                   <div className="font-medium text-slate-700 dark:text-slate-200">
-                    {t(
-                      selectedTransferBreakdown.kind === "flight"
-                        ? "transportBreakdown.flightLegChain"
-                        : "transportBreakdown.ferryLegChain",
-                      {
-                        departure: selectedTransferBreakdown.departure,
-                        arrival: selectedTransferBreakdown.arrival,
-                      },
-                    )}
+                    {[
+                      ...(selectedTransferBreakdown.hasOriginAccess
+                        ? [
+                            t(
+                              selectedTransferBreakdown.kind === "flight"
+                                ? "transportBreakdown.originAirportAccess"
+                                : "transportBreakdown.originPortAccess",
+                            ),
+                          ]
+                        : []),
+                      t(
+                        selectedTransferBreakdown.kind === "flight"
+                          ? "transportBreakdown.flightSegment"
+                          : "transportBreakdown.ferrySegment",
+                        {
+                          departure: selectedTransferBreakdown.departure,
+                          arrival: selectedTransferBreakdown.arrival,
+                        },
+                      ),
+                      ...(selectedTransferBreakdown.hasDestAccess
+                        ? [t("transportBreakdown.localAccess")]
+                        : []),
+                    ].join(" → ")}
                   </div>
                   {selectedTransferBreakdown.serviceNote && (
                     <div className="mt-0.5 text-slate-500 dark:text-slate-400">

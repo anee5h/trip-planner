@@ -19,6 +19,8 @@ function makeFlightEstimate(
       departureAirportName: "Haneda Airport",
       arrivalAirportCode: "ITM",
       arrivalAirportName: "Osaka Itami Airport",
+      originAccessTimeRange: [25, 40],
+      destAccessTimeRange: [20, 35],
       ...overrides,
     },
   };
@@ -46,7 +48,7 @@ function makeFerryEstimate(
 }
 
 describe("buildTransferBreakdown", () => {
-  it("returns structured airport pair and airport names for verified flight estimates", () => {
+  it("returns structured airport pair and access-leg flags when access ranges are present", () => {
     expect(
       buildTransferBreakdown({
         mode: "flight",
@@ -57,13 +59,19 @@ describe("buildTransferBreakdown", () => {
       kind: "flight",
       departure: "HND",
       arrival: "ITM",
+      hasOriginAccess: true,
+      hasDestAccess: true,
       serviceNote: "Haneda Airport → Osaka Itami Airport",
     });
+  });
 
+  it("sets access-leg flags false when a terminal pair has no access ranges", () => {
     expect(
       buildTransferBreakdown({
         mode: "flight",
         flightEstimate: makeFlightEstimate({
+          originAccessTimeRange: undefined,
+          destAccessTimeRange: undefined,
           departureAirportName: undefined,
           arrivalAirportName: undefined,
         }),
@@ -73,6 +81,8 @@ describe("buildTransferBreakdown", () => {
       kind: "flight",
       departure: "HND",
       arrival: "ITM",
+      hasOriginAccess: false,
+      hasDestAccess: false,
       serviceNote: undefined,
     });
   });
@@ -95,7 +105,7 @@ describe("buildTransferBreakdown", () => {
     ).toBeNull();
   });
 
-  it("returns structured port pair and operator note for verified ferry estimates", () => {
+  it("returns structured port pair with access flags derived from estimate details for ferry", () => {
     expect(
       buildTransferBreakdown({
         mode: "ferry",
@@ -106,6 +116,8 @@ describe("buildTransferBreakdown", () => {
       kind: "ferry",
       departure: "Niigata Port",
       arrival: "Ryotsu Port",
+      hasOriginAccess: false,
+      hasDestAccess: false,
       serviceNote: "Sado Kisen · Jetfoil",
     });
 

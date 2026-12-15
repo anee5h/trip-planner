@@ -1593,7 +1593,10 @@
   },
   "transportBreakdown": {
     "ariaLabel": "Route and transfer breakdown",
-    "flightLegChain": "Airport access → {{departure}} ✈ {{arrival}} → local access",
-    "ferryLegChain": "Port access → {{departure}} → {{arrival}} → local access"
+    "originAirportAccess": "Airport access",
+    "originPortAccess": "Port access",
+    "localAccess": "local access",
+    "flightSegment": "{{departure}} ✈ {{arrival}}",
+    "ferrySegment": "{{departure}} → {{arrival}}"
   }
 }

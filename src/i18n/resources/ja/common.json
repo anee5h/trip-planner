@@ -1593,7 +1593,10 @@
   },
   "transportBreakdown": {
     "ariaLabel": "乗換・区間内訳",
-    "flightLegChain": "空港アクセス → {{departure}} ✈ {{arrival}} → 現地アクセス",
-    "ferryLegChain": "港アクセス → {{departure}} → {{arrival}} → 現地アクセス"
+    "originAirportAccess": "空港アクセス",
+    "originPortAccess": "港アクセス",
+    "localAccess": "現地アクセス",
+    "flightSegment": "{{departure}} ✈ {{arrival}}",
+    "ferrySegment": "{{departure}} → {{arrival}}"
   }
 }
