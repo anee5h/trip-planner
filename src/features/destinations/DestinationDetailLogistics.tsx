@@ -7,6 +7,7 @@ import { type TripDuration } from "@/shared/types/tripDuration";
 import type { BudgetTier } from "@/shared/types/planner";
 import { type PendingItinerarySave } from "@/features/trips/components/ItineraryPickerModal";
 import { DestinationPlanningSection } from "./components/DestinationPlanningSection";
+import { CarTollBadge } from "./components/CarTollBadge";
 import { JAPAN_TIME_ZONE } from "@/shared/utils/season";
 import {
   Clock,
@@ -233,6 +234,7 @@ interface DestinationDetailBeforeYouGoProps {
   ferryEstimate: TransportEstimate | null;
   formatTransportRowCost: (mode: "flight" | "ferry" | GroundMode) => string;
   flightEstimate: TransportEstimate | null;
+  carRoute?: CarRoundTripRoute;
   budgetFitNote: string | null;
   destination: Destination;
   t: TFunction<"common", undefined>;
@@ -264,6 +266,7 @@ export function DestinationDetailBeforeYouGo({
   ferryEstimate,
   formatTransportRowCost,
   flightEstimate,
+  carRoute,
   budgetFitNote,
   destination,
   t,
@@ -475,38 +478,60 @@ export function DestinationDetailBeforeYouGo({
                           </div>
                         </div>
                       )}
-                    {showModeRow("car") && (
-                      <div className={modeRowClass("car")}>
-                        <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
-                          <Car className="mr-2 h-4 w-4 text-slate-400" />{" "}
-                          {locale === "ja" ? "レンタカー" : "Rental Car"}
-                        </span>
-                        <div className="min-w-0 text-right tabular-nums">
-                          <div className="font-semibold text-slate-900 dark:text-slate-100">
-                            {formatGroundTime("car")}
+                    {showModeRow("car") &&
+                      (() => {
+                        const carCostText = formatGroundCost("car");
+                        return (
+                          <div className={modeRowClass("car")}>
+                            <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
+                              <Car className="mr-2 h-4 w-4 text-slate-400" />{" "}
+                              {locale === "ja" ? "レンタカー" : "Rental Car"}
+                            </span>
+                            <div className="min-w-0 text-right tabular-nums">
+                              <div className="font-semibold text-slate-900 dark:text-slate-100">
+                                {formatGroundTime("car")}
+                              </div>
+                              <div className="text-xs text-slate-500 dark:text-slate-400">
+                                {carCostText}
+                              </div>
+                              {carCostText !== copy.costUnavailable && (
+                                <CarTollBadge
+                                  carRoute={carRoute}
+                                  align="right"
+                                  showAmount
+                                />
+                              )}
+                            </div>
                           </div>
-                          <div className="text-xs text-slate-500 dark:text-slate-400">
-                            {formatGroundCost("car")}
+                        );
+                      })()}
+                    {showModeRow("my_car") &&
+                      (() => {
+                        const myCarCostText = formatGroundCost("my_car");
+                        return (
+                          <div className={modeRowClass("my_car")}>
+                            <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
+                              <Car className="mr-2 h-4 w-4 text-slate-400" />{" "}
+                              {locale === "ja" ? "マイカー" : "Personal Car"}
+                            </span>
+                            <div className="min-w-0 text-right tabular-nums">
+                              <div className="font-semibold text-slate-900 dark:text-slate-100">
+                                {formatGroundTime("my_car")}
+                              </div>
+                              <div className="text-xs text-slate-500 dark:text-slate-400">
+                                {myCarCostText}
+                              </div>
+                              {myCarCostText !== copy.costUnavailable && (
+                                <CarTollBadge
+                                  carRoute={carRoute}
+                                  align="right"
+                                  showAmount
+                                />
+                              )}
+                            </div>
                           </div>
-                        </div>
-                      </div>
-                    )}
-                    {showModeRow("my_car") && (
-                      <div className={modeRowClass("my_car")}>
-                        <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
-                          <Car className="mr-2 h-4 w-4 text-slate-400" />{" "}
-                          {locale === "ja" ? "マイカー" : "Personal Car"}
-                        </span>
-                        <div className="min-w-0 text-right tabular-nums">
-                          <div className="font-semibold text-slate-900 dark:text-slate-100">
-                            {formatGroundTime("my_car")}
-                          </div>
-                          <div className="text-xs text-slate-500 dark:text-slate-400">
-                            {formatGroundCost("my_car")}
-                          </div>
-                        </div>
-                      </div>
-                    )}
+                        );
+                      })()}
                     {ferryEstimate && showModeRow("ferry") && (
                       <div className={modeRowClass("ferry")}>
                         <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">

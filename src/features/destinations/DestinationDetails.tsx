@@ -2372,6 +2372,7 @@ export default function DestinationDetails() {
               ferryEstimate={ferryEstimate}
               formatTransportRowCost={formatTransportRowCost}
               flightEstimate={flightEstimate}
+              carRoute={planningCarRoute}
               budgetFitNote={budgetFitNote}
               destination={destination}
               t={t}
