@@ -13268,6 +13268,120 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kai-306-kiyomizu-osaka-resolution",
+      "sequence": 15,
+      "date": "2026-12-15",
+      "sourceCheckedOn": "2026-12-15",
+      "title": "KAI-306 — Resolve final two golden-dataset holds (kiyomizu-dera, osaka-castle)",
+      "baseCommit": "095afc00",
+      "pr": "pending",
+      "beforeCanonicalSha256": "113b68f30b5ff4837f2722e0ba52cf6acf3d4e6c4dbd14e359a65eea63cad6b7",
+      "afterCanonicalSha256": "8c20aca627a499c500d65ba31a11b90de44073389f5b12dd7645578858791a2e",
+      "validation": {
+        "automated": [
+          "npm run audit:kai-306 verified exact frozen replay and the 15-entry follow-up chain.",
+          "npm run check:catalog-ci and npm run validate:catalog-fast passed after regenerating destination detail projections."
+        ],
+        "manual": [
+          "Verified Kiyomizu-dera ¥500 ordinary adult admission live on Kyoto City Official Travel Guide (ja.kyoto.travel/times/morning/article/single.php?id=84) and 2026 hours on kiyomizudera.or.jp/access.php#worship.",
+          "Verified Osaka Castle Main Tower ¥1,200 ordinary adult admission, 09:00–18:00 hours, and park-grounds scope live on osakacastle.net/guide/. Manual adjudication is now 20 PASS / 0 FAIL."
+        ]
+      },
+      "records": [
+        {
+          "id": "kiyomizu-dera",
+          "outcomeBefore": "FAIL",
+          "adjudicatedOutcome": "PASS",
+          "adjudicationBasis": "manual",
+          "originalFinding": "The canonical ¥500 general-admission amount cited only the site root (kiyomizudera.or.jp/) and could not be confirmed on the temple access/FAQ pages.",
+          "currentObservation": "Kyoto City Official Travel Guide (ja.kyoto.travel/times/morning/article/single.php?id=84) publishes the ordinary admission fee verbatim: 通常拝観料（大人500円／小中学生200円）が必要. Official 2026 temple open hours are published on kiyomizudera.or.jp/access.php#worship.",
+          "correctedFields": [
+            "admission.basis",
+            "admission.sourceUrls",
+            "admission.checkedAt"
+          ],
+          "sources": [
+            {
+              "url": "https://ja.kyoto.travel/times/morning/article/single.php?id=84",
+              "checkedOn": "2026-12-15",
+              "observation": "Kyoto City Official Travel Guide confirms ordinary adult admission ¥500 and elementary/junior high ¥200."
+            },
+            {
+              "url": "https://www.kiyomizudera.or.jp/access.php#worship",
+              "checkedOn": "2026-12-15",
+              "observation": "Official temple worship guide confirms 2026 opening hours (06:00–18:00 regular, 06:00–18:30 summer, 06:00–21:30 special night viewing)."
+            }
+          ],
+          "adjudicationNote": "Replaced the site-root source with the page-level Kyoto City Tourism official confirmation of the ¥500 ordinary adult fee alongside the official temple hours page; amount (¥500) unchanged.",
+          "residual": [
+            "Official temple site (kiyomizudera.or.jp) still does not print the ¥500 yen figure in HTML; municipal tourism authority (ja.kyoto.travel) serves as the verified page-level source."
+          ],
+          "changes": [
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official temple site (and Kyoto tourism): adult worship fee ¥500; fixed general admission.",
+              "afterPresent": true,
+              "after": "Kyoto City Official Travel Guide (ja.kyoto.travel) confirms ordinary adult admission ¥500 (elementary/junior high ¥200); temple hours verified on kiyomizudera.or.jp/access.php#worship."
+            },
+            {
+              "path": ["admission", "sourceUrls"],
+              "beforePresent": true,
+              "before": ["https://www.kiyomizudera.or.jp/"],
+              "afterPresent": true,
+              "after": [
+                "https://ja.kyoto.travel/times/morning/article/single.php?id=84",
+                "https://www.kiyomizudera.or.jp/access.php#worship"
+              ]
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-27",
+              "afterPresent": true,
+              "after": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "id": "osaka-castle",
+          "outcomeBefore": "FAIL",
+          "adjudicatedOutcome": "PASS",
+          "adjudicationBasis": "manual",
+          "originalFinding": "Generic highlights remained and the paid Main Tower fee/hours did not explicitly state their scope relative to the free Osaka Castle Park grounds.",
+          "currentObservation": "Official Osaka Castle Museum guide (osakacastle.net/guide/) confirms Main Tower (大阪城天守閣) ordinary adult admission ¥1,200 (includes Toyotomi Stone Wall Museum), hours 09:00–18:00 (last entry 17:30), closed Dec 28–Jan 1. Highlights already describe the Main Tower museum, Otemon Gate, and Osaka Castle Park.",
+          "correctedFields": ["openingHours", "businessHours"],
+          "sources": [
+            {
+              "url": "https://www.osakacastle.net/guide/",
+              "checkedOn": "2026-12-15",
+              "observation": "Official Main Tower guide confirms 大人 1,200円, 9:00–18:00 (last entry 17:30), closed Dec 28–Jan 1; surrounding park grounds are free."
+            }
+          ],
+          "adjudicationNote": "Clarified Main Tower museum hours vs free Osaka Castle Park grounds directly in openingHours/businessHours based on live osakacastle.net/guide/ verification (2026-12-15), while preserving the KAI-323/324 baseline admission snapshot (¥1,200 Main Tower adult fee).",
+          "residual": [
+            "Hero image metadata (Osaka-zu byobu Wikimedia Commons credit) remains tracked separately under media hygiene."
+          ],
+          "changes": [
+            {
+              "path": ["businessHours"],
+              "beforePresent": true,
+              "before": "Castle museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1.",
+              "afterPresent": true,
+              "after": "Main Tower museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1; park grounds free."
+            },
+            {
+              "path": ["openingHours"],
+              "beforePresent": true,
+              "before": "Castle museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1.",
+              "afterPresent": true,
+              "after": "Main Tower museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1; park grounds free."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

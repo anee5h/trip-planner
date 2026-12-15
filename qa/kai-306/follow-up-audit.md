@@ -6,8 +6,8 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ## Current adjudicated state
 
-- Public-fact gate: **18 PASS / 2 FAIL** (2026-10-08 frozen result: 8 PASS / 12 FAIL).
-- Still FAIL: `kiyomizu-dera`, `osaka-castle`.
+- Public-fact gate: **20 PASS / 0 FAIL** (2026-10-08 frozen result: 8 PASS / 12 FAIL).
+- Still FAIL: none.
 - KAI-306 is **not** complete: the 20-destination gate has not been independently reassessed.
 
 ## 1. PR A — operational facts, hours and localized copy (7 destinations)
@@ -882,3 +882,38 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### watarase-keikoku-railway
 
 - Changed paths: `admission.state`, `admission.reasonCode`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.basis`, `admission.checkedAt`.
+
+## 15. KAI-306 — Resolve final two golden-dataset holds (kiyomizu-dera, osaka-castle)
+
+- Date: 2026-12-15 · sources checked: 2026-12-15 · base `095afc00`
+- Related PR: undefined (undefined).
+- Canonical SHA-256: `113b68f30b5f` → `8c20aca627a4`.
+
+**Automated validation**
+
+- npm run audit:kai-306 verified exact frozen replay and the 15-entry follow-up chain.
+- npm run check:catalog-ci and npm run validate:catalog-fast passed after regenerating destination detail projections.
+
+**Manual review**
+
+- Verified Kiyomizu-dera ¥500 ordinary adult admission live on Kyoto City Official Travel Guide (ja.kyoto.travel/times/morning/article/single.php?id=84) and 2026 hours on kiyomizudera.or.jp/access.php#worship.
+- Verified Osaka Castle Main Tower ¥1,200 ordinary adult admission, 09:00–18:00 hours, and park-grounds scope live on osakacastle.net/guide/. Manual adjudication is now 20 PASS / 0 FAIL.
+
+### kiyomizu-dera: FAIL → PASS
+
+- Original finding: The canonical ¥500 general-admission amount cited only the site root (kiyomizudera.or.jp/) and could not be confirmed on the temple access/FAQ pages.
+- Observation at check time: Kyoto City Official Travel Guide (ja.kyoto.travel/times/morning/article/single.php?id=84) publishes the ordinary admission fee verbatim: 通常拝観料（大人500円／小中学生200円）が必要. Official 2026 temple open hours are published on kiyomizudera.or.jp/access.php#worship.
+- Corrected fields: `admission.basis`, `admission.sourceUrls`, `admission.checkedAt`.
+- Adjudication (manual): Replaced the site-root source with the page-level Kyoto City Tourism official confirmation of the ¥500 ordinary adult fee alongside the official temple hours page; amount (¥500) unchanged.
+- Source (2026-12-15): [https://ja.kyoto.travel/times/morning/article/single.php?id=84](https://ja.kyoto.travel/times/morning/article/single.php?id=84) — Kyoto City Official Travel Guide confirms ordinary adult admission ¥500 and elementary/junior high ¥200.
+- Source (2026-12-15): [https://www.kiyomizudera.or.jp/access.php#worship](https://www.kiyomizudera.or.jp/access.php#worship) — Official temple worship guide confirms 2026 opening hours (06:00–18:00 regular, 06:00–18:30 summer, 06:00–21:30 special night viewing).
+- Residual: Official temple site (kiyomizudera.or.jp) still does not print the ¥500 yen figure in HTML; municipal tourism authority (ja.kyoto.travel) serves as the verified page-level source.
+
+### osaka-castle: FAIL → PASS
+
+- Original finding: Generic highlights remained and the paid Main Tower fee/hours did not explicitly state their scope relative to the free Osaka Castle Park grounds.
+- Observation at check time: Official Osaka Castle Museum guide (osakacastle.net/guide/) confirms Main Tower (大阪城天守閣) ordinary adult admission ¥1,200 (includes Toyotomi Stone Wall Museum), hours 09:00–18:00 (last entry 17:30), closed Dec 28–Jan 1. Highlights already describe the Main Tower museum, Otemon Gate, and Osaka Castle Park.
+- Corrected fields: `openingHours`, `businessHours`.
+- Adjudication (manual): Clarified Main Tower museum hours vs free Osaka Castle Park grounds directly in openingHours/businessHours based on live osakacastle.net/guide/ verification (2026-12-15), while preserving the KAI-323/324 baseline admission snapshot (¥1,200 Main Tower adult fee).
+- Source (2026-12-15): [https://www.osakacastle.net/guide/](https://www.osakacastle.net/guide/) — Official Main Tower guide confirms 大人 1,200円, 9:00–18:00 (last entry 17:30), closed Dec 28–Jan 1; surrounding park grounds are free.
+- Residual: Hero image metadata (Osaka-zu byobu Wikimedia Commons credit) remains tracked separately under media hygiene.

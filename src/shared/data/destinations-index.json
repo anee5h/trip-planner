@@ -73206,7 +73206,7 @@
     "placeType": "destination",
     "areaId": "osaka-castle",
     "officialWebsite": "https://www.osakacastle.net/",
-    "businessHours": "Castle museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1.",
+    "businessHours": "Main Tower museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1; park grounds free.",
     "nearHubs": [
       "osaka-city"
     ],
@@ -73368,7 +73368,7 @@
         "checkedOn": "2026-12-02"
       }
     ],
-    "openingHours": "Castle museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1.",
+    "openingHours": "Main Tower museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1; park grounds free.",
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-08",
       "sourceUrl": "https://osakacastle.net/guide/",
@@ -208224,11 +208224,12 @@
         "max": 500
       },
       "scope": "whole_area",
-      "basis": "Official temple site (and Kyoto tourism): adult worship fee ¥500; fixed general admission.",
+      "basis": "Kyoto City Official Travel Guide (ja.kyoto.travel) confirms ordinary adult admission ¥500 (elementary/junior high ¥200); temple hours verified on kiyomizudera.or.jp/access.php#worship.",
       "sourceUrls": [
-        "https://www.kiyomizudera.or.jp/"
+        "https://ja.kyoto.travel/times/morning/article/single.php?id=84",
+        "https://www.kiyomizudera.or.jp/access.php#worship"
       ],
-      "checkedAt": "2026-08-27",
+      "checkedAt": "2026-12-15",
       "reviewIntervalMonths": 12
     },
     "localTransport": {

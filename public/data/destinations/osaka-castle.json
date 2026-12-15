@@ -90,7 +90,7 @@
   "placeType": "destination",
   "areaId": "osaka-castle",
   "officialWebsite": "https://www.osakacastle.net/",
-  "businessHours": "Castle museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1.",
+  "businessHours": "Main Tower museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1; park grounds free.",
   "nearHubs": ["osaka-city"],
   "editorial": {
     "rating": 4.8,
@@ -246,7 +246,7 @@
       "checkedOn": "2026-12-02"
     }
   ],
-  "openingHours": "Castle museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1.",
+  "openingHours": "Main Tower museum 09:00–18:00 (last admission 17:30); closed Dec 28–Jan 1; park grounds free.",
   "openingHoursMetadata": {
     "verifiedAt": "2026-12-08",
     "sourceUrl": "https://osakacastle.net/guide/",
