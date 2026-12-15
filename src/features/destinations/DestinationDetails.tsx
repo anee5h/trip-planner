@@ -1330,6 +1330,18 @@ export default function DestinationDetails() {
 
   const defaultMode = useMemo(() => {
     if (availableModes.length === 0) return null;
+    const hasKnownFare = (mode: string): boolean => {
+      if (mode === "flight") {
+        return Boolean(flightEstimate && !flightEstimate.costUnavailable);
+      }
+      if (mode === "ferry") {
+        return Boolean(ferryEstimate && !ferryEstimate.costUnavailable);
+      }
+      return true;
+    };
+    const preferredModes = availableModes.filter(hasKnownFare);
+    const candidateModes =
+      preferredModes.length > 0 ? preferredModes : availableModes;
     const oneWayMinutesFor = (mode: string): number => {
       if (mode === "flight" || mode === "ferry") {
         const estimate = mode === "flight" ? flightEstimate : ferryEstimate;
@@ -1343,7 +1355,7 @@ export default function DestinationDetails() {
         ) ?? Infinity
       );
     };
-    const entries = availableModes.map(
+    const entries = candidateModes.map(
       (mode) => [mode, oneWayMinutesFor(mode)] as [string, number],
     );
     return entries.reduce((min, curr) => (curr[1] < min[1] ? curr : min))[0];

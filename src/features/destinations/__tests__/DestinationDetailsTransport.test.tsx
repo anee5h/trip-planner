@@ -1548,11 +1548,11 @@ describe("DestinationDetails transport rows", () => {
     expect(labels).not.toContain("Train");
     expect(labels).not.toContain("Personal Car");
 
-    // Initially only the active Flight row is rendered (HND -> ITM is the fastest
-    // midpoint from Tokyo to Osaka; no duplicate Shinkansen or Bus rows).
+    // Initially only the active Shinkansen row is rendered (verified-fare ground
+    // route stays the default over unverified-fare Flight; no duplicate rows).
     const rowsContainer = beforeYouGo.querySelector(".divide-y")!;
-    expect(rowsContainer.textContent).toContain("Flight");
-    expect(rowsContainer.textContent).not.toContain("Shinkansen");
+    expect(rowsContainer.textContent).toContain("Shinkansen");
+    expect(rowsContainer.textContent).not.toContain("Flight");
     expect(rowsContainer.textContent).not.toContain("Bus");
 
     // Clicking Bus switches the active selector button and replaces the displayed row
