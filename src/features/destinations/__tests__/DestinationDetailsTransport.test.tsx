@@ -1606,4 +1606,27 @@ describe("DestinationDetails transport rows", () => {
     const rowsContainer = beforeYouGo.querySelector(".divide-y")!;
     expect(rowsContainer.textContent).toContain("Flight");
   });
+
+  it("honors saved car-only profile preferences (publicTransport: false) even when publicModes are remembered", async () => {
+    authState.user = {
+      id: "user-car-only",
+      user_metadata: {
+        preferences: {
+          publicTransport: false,
+          carMode: "rental",
+          publicModes: ["train", "shinkansen", "bus"],
+        },
+      },
+    };
+    render("/destinations/osaka-city");
+    await act(async () => {
+      await flush(80);
+    });
+    const beforeYouGo = host.querySelector('[data-section="before-you-go"]')!;
+    const rowsContainer = beforeYouGo.querySelector(".divide-y")!;
+    expect(rowsContainer.textContent).toContain("Rental Car");
+    expect(rowsContainer.textContent).not.toContain("Shinkansen");
+    expect(rowsContainer.textContent).not.toContain("Train");
+    expect(rowsContainer.textContent).not.toContain("Bus");
+  });
 });

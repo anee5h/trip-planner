@@ -63,6 +63,19 @@ describe("transport preferences", () => {
     ]);
   });
 
+  it("repairs legacy public-only profiles with empty publicModes to default submodes", () => {
+    expect(
+      normalizeTransportPreferences({
+        carMode: "none",
+        publicModes: [],
+      }),
+    ).toEqual({
+      publicTransport: true,
+      carMode: "none",
+      publicModes: DEFAULT_PUBLIC_MODES,
+    });
+  });
+
   it("hydrates legacy public-mode-only preferences", () => {
     expect(normalizeTransportPreferences({})).toEqual({
       publicTransport: true,

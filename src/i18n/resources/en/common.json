@@ -1371,6 +1371,7 @@
     "guestSignInAction": "Sign in",
     "travelDescription": "Default budget, transport, and party size for trip generation.",
     "primaryTransport": "Primary transport",
+    "primaryTransportHelp": "Choose public transit, a car option, or combine public transit with rental or personal car.",
     "publicTransportModes": "Public transport modes",
     "deleteAccountTitle": "Delete account",
     "deleteAccountDescription": "Permanently delete your account, saved trips, visited history and profile data. This cannot be undone.",
