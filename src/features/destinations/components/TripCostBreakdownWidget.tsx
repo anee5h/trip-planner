@@ -12,6 +12,7 @@ import { Card, CardContent } from "@/shared/components/ui/card";
 import { Badge } from "@/shared/components/ui/badge";
 import { EvidenceStateBadge } from "@/shared/components/ui/EvidenceStateBadge";
 import { ProvenanceBadge } from "@/shared/components/ui/ProvenanceBadge";
+import { CarTollBadge } from "./CarTollBadge";
 import { Button } from "@/shared/components/ui/button";
 import {
   JapaneseYen,
@@ -923,6 +924,15 @@ export function TripCostBreakdownWidget({
                       {t("planner.budgetEstimate.partialOriginUnavailable")}
                     </div>
                   )}
+                  {(activeTransportMode === "car" ||
+                    activeTransportMode === "my_car") &&
+                    (hasOriginTransport || originTollsExcluded) && (
+                      <CarTollBadge
+                        carRoute={carRoute}
+                        tollsExcluded={originTollsExcluded}
+                        align="left"
+                      />
+                    )}
                   {originTollsExcluded && (
                     <div className="text-[10px] font-semibold text-slate-500 dark:text-slate-300">
                       {t("planner.budgetEstimate.tollsExcluded")}

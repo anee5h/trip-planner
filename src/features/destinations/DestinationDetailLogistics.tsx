@@ -7,6 +7,7 @@ import { type TripDuration } from "@/shared/types/tripDuration";
 import type { BudgetTier } from "@/shared/types/planner";
 import { type PendingItinerarySave } from "@/features/trips/components/ItineraryPickerModal";
 import { DestinationPlanningSection } from "./components/DestinationPlanningSection";
+import { CarTollBadge } from "./components/CarTollBadge";
 import { JAPAN_TIME_ZONE } from "@/shared/utils/season";
 import {
   Clock,
@@ -233,6 +234,7 @@ interface DestinationDetailBeforeYouGoProps {
   ferryEstimate: TransportEstimate | null;
   formatTransportRowCost: (mode: "flight" | "ferry" | GroundMode) => string;
   flightEstimate: TransportEstimate | null;
+  carRoute?: CarRoundTripRoute;
   budgetFitNote: string | null;
   destination: Destination;
   t: TFunction<"common", undefined>;
@@ -264,6 +266,7 @@ export function DestinationDetailBeforeYouGo({
   ferryEstimate,
   formatTransportRowCost,
   flightEstimate,
+  carRoute,
   budgetFitNote,
   destination,
   t,
@@ -488,6 +491,11 @@ export function DestinationDetailBeforeYouGo({
                           <div className="text-xs text-slate-500 dark:text-slate-400">
                             {formatGroundCost("car")}
                           </div>
+                          <CarTollBadge
+                            carRoute={carRoute}
+                            align="right"
+                            showAmount
+                          />
                         </div>
                       </div>
                     )}
@@ -504,6 +512,11 @@ export function DestinationDetailBeforeYouGo({
                           <div className="text-xs text-slate-500 dark:text-slate-400">
                             {formatGroundCost("my_car")}
                           </div>
+                          <CarTollBadge
+                            carRoute={carRoute}
+                            align="right"
+                            showAmount
+                          />
                         </div>
                       </div>
                     )}
