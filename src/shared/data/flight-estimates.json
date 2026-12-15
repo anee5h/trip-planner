@@ -371,7 +371,7 @@
       "flightTime": [65, 80],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.osaka-airport.co.jp/flight/search",
+      "sourceUrl": "https://www.osaka-airport.co.jp/en/flight/annual",
       "checkedAt": "2026-12-15"
     },
     {
@@ -380,7 +380,7 @@
       "flightTime": [70, 90],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.kansai-airport.or.jp/flight/kix_search",
+      "sourceUrl": "https://www.kansai-airport.or.jp/en/flight/schedule",
       "checkedAt": "2026-12-15"
     },
     {
@@ -389,7 +389,7 @@
       "flightTime": [65, 85],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.kairport.co.jp/flight/",
+      "sourceUrl": "https://www.kairport.co.jp/en/flight/schedule",
       "checkedAt": "2026-12-15"
     },
     {
@@ -398,7 +398,7 @@
       "flightTime": [75, 100],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.kansai-airport.or.jp/flight/kix_search",
+      "sourceUrl": "https://www.kansai-airport.or.jp/en/flight/schedule",
       "checkedAt": "2026-12-15"
     },
     {
@@ -407,7 +407,7 @@
       "flightTime": [70, 95],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.osaka-airport.co.jp/flight/search",
+      "sourceUrl": "https://www.osaka-airport.co.jp/en/flight/annual",
       "checkedAt": "2026-12-15"
     },
     {
@@ -416,7 +416,7 @@
       "flightTime": [65, 85],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.osaka-airport.co.jp/flight/search",
+      "sourceUrl": "https://www.osaka-airport.co.jp/en/flight/annual",
       "checkedAt": "2026-12-15"
     },
     {
@@ -425,7 +425,7 @@
       "flightTime": [65, 85],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.osaka-airport.co.jp/flight/search",
+      "sourceUrl": "https://www.osaka-airport.co.jp/en/flight/annual",
       "checkedAt": "2026-12-15"
     },
     {
@@ -452,7 +452,7 @@
       "flightTime": [65, 85],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.kansai-airport.or.jp/flight/kix_search",
+      "sourceUrl": "https://www.kansai-airport.or.jp/en/flight/schedule",
       "checkedAt": "2026-12-15"
     },
     {
@@ -479,7 +479,7 @@
       "flightTime": [115, 145],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.kairport.co.jp/flight/",
+      "sourceUrl": "https://www.kairport.co.jp/en/flight/schedule",
       "checkedAt": "2026-12-15"
     },
     {
@@ -488,7 +488,7 @@
       "flightTime": [65, 85],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.kairport.co.jp/flight/",
+      "sourceUrl": "https://www.kairport.co.jp/en/flight/schedule",
       "checkedAt": "2026-12-15"
     },
     {
@@ -497,7 +497,7 @@
       "flightTime": [70, 95],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.centrair.jp/flight/",
+      "sourceUrl": "https://www.centrair.jp/en/flight/search/",
       "checkedAt": "2026-12-15"
     },
     {
@@ -524,7 +524,7 @@
       "flightTime": [140, 185],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.centrair.jp/flight/",
+      "sourceUrl": "https://www.centrair.jp/en/flight/search/",
       "checkedAt": "2026-12-15"
     },
     {
@@ -551,7 +551,7 @@
       "flightTime": [45, 55],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.fukuoka-airport.jp/flight/",
+      "sourceUrl": "https://www.fukuoka-airport.jp/en/flight/schedule.html",
       "checkedAt": "2026-12-15"
     },
     {
@@ -584,10 +584,10 @@
     {
       "from": "NRT",
       "to": "TAK",
-      "flightTime": [75, 105],
+      "flightTime": [75, 110],
       "fare": null,
       "fareStatus": "unverified",
-      "sourceUrl": "https://www.narita-airport.jp/en/flight/",
+      "sourceUrl": "https://www.takamatsu-airport.com/flight/",
       "checkedAt": "2026-12-15"
     },
     {

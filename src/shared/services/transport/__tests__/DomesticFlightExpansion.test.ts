@@ -108,14 +108,12 @@ describe("Domestic flight route expansion", () => {
       (c) => c.evidence.scope === "origin_travel",
     );
     expect(travelComponent?.evidence.fareScope).toBe("unknown");
-    if (travelComponent?.cost.kind === "bounded") {
-      // Never treats fare: null / costUnavailable [0, 0] as ¥0 free
-      expect(travelComponent.cost.min).toBeGreaterThan(0);
-    } else {
-      expect(
-        facts.cost.missingComponents.some((m) => m.scope === "origin_travel"),
-      ).toBe(true);
-    }
+    expect(travelComponent?.cost.kind).toBe("bounded");
+    // Unverified flight fares use the wide modelled flight range (¥10k–50k/person),
+    // never ¥0 free from costUnavailable totalCostRange [0, 0].
+    expect(
+      travelComponent?.cost.kind === "bounded" ? travelComponent.cost.min : 0,
+    ).toBeGreaterThanOrEqual(20000);
   });
 
   it("returns Osaka -> Fukuoka flight estimate using ITM -> FUK", () => {
