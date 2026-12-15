@@ -125,10 +125,10 @@
   "editorial": {
     "lifecycle": "approved",
     "freshness": "current",
-    "checkedAt": "2026-08-22",
-    "reviewedAt": "2026-08-22",
+    "checkedAt": "2026-12-15",
+    "reviewedAt": "2026-12-15",
     "reviewedBy": "Meguruto editorial",
-    "changeSummary": "Added current, source-verified Kyoto City depth coverage.",
+    "changeSummary": "Verified ordinary daytime adult admission (¥500) on Kyoto City Official Travel Guide and clarified scope excludes special night viewings (KAI-306).",
     "sources": [
       {
         "type": "official",

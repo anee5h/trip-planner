@@ -117,8 +117,8 @@
         "accessedAt": "2026-12-08"
       }
     ],
-    "reviewedAt": "2026-12-08T00:00:00Z",
-    "checkedAt": "2026-12-08T00:00:00Z",
+    "reviewedAt": "2026-12-15T00:00:00Z",
+    "checkedAt": "2026-12-15T00:00:00Z",
     "freshness": "current",
     "fieldSources": {
       "comfort": [
@@ -153,7 +153,8 @@
           "accessedAt": "2026-08-14"
         }
       ]
-    }
+    },
+    "changeSummary": "Clarified Main Tower museum hours vs free park entry with separate facility charges and updated openingHoursMetadata.verifiedAt (KAI-306)."
   },
   "notesJa": "天守閣の通常入館料は大人1,200円です。大阪城公園の入園は無料で、園内の各施設は別途料金が必要です。",
   "reservationJa": "【予約】一般参拝・見学は事前予約不要です。",

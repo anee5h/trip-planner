@@ -13282,7 +13282,7 @@
         "url": "https://github.com/anee5h/trip-planner/pull/724"
       },
       "beforeCanonicalSha256": "113b68f30b5ff4837f2722e0ba52cf6acf3d4e6c4dbd14e359a65eea63cad6b7",
-      "afterCanonicalSha256": "c606a710c3c96aaff19111be5cfb72c30a7b0f06ebcb23e0d2e25d4813f38bae",
+      "afterCanonicalSha256": "bce32ebcdc2e96b284064d6ff042cab49f8301bd76ebaf9c35b4c9e7e0cc9940",
       "validation": {
         "automated": [
           "npm run audit:kai-306 verified exact frozen replay and the 15-entry follow-up chain.",
@@ -13304,7 +13304,10 @@
           "correctedFields": [
             "admission.basis",
             "admission.sourceUrls",
-            "admission.checkedAt"
+            "admission.checkedAt",
+            "editorial.checkedAt",
+            "editorial.reviewedAt",
+            "editorial.changeSummary"
           ],
           "sources": [
             {
@@ -13345,6 +13348,27 @@
               "before": "2026-08-27",
               "afterPresent": true,
               "after": "2026-12-15"
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-22",
+              "afterPresent": true,
+              "after": "2026-12-15"
+            },
+            {
+              "path": ["editorial", "reviewedAt"],
+              "beforePresent": true,
+              "before": "2026-08-22",
+              "afterPresent": true,
+              "after": "2026-12-15"
+            },
+            {
+              "path": ["editorial", "changeSummary"],
+              "beforePresent": true,
+              "before": "Added current, source-verified Kyoto City depth coverage.",
+              "afterPresent": true,
+              "after": "Verified ordinary daytime adult admission (¥500) on Kyoto City Official Travel Guide and clarified scope excludes special night viewings (KAI-306)."
             }
           ]
         },
@@ -13359,7 +13383,10 @@
             "openingHours",
             "businessHours",
             "openingHoursJa",
-            "openingHoursMetadata.verifiedAt"
+            "openingHoursMetadata.verifiedAt",
+            "editorial.checkedAt",
+            "editorial.reviewedAt",
+            "editorial.changeSummary"
           ],
           "sources": [
             {
@@ -13401,6 +13428,26 @@
               "before": "2026-12-08",
               "afterPresent": true,
               "after": "2026-12-15"
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-12-08T00:00:00Z",
+              "afterPresent": true,
+              "after": "2026-12-15T00:00:00Z"
+            },
+            {
+              "path": ["editorial", "reviewedAt"],
+              "beforePresent": true,
+              "before": "2026-12-08T00:00:00Z",
+              "afterPresent": true,
+              "after": "2026-12-15T00:00:00Z"
+            },
+            {
+              "path": ["editorial", "changeSummary"],
+              "beforePresent": false,
+              "afterPresent": true,
+              "after": "Clarified Main Tower museum hours vs free park entry with separate facility charges and updated openingHoursMetadata.verifiedAt (KAI-306)."
             }
           ]
         }
