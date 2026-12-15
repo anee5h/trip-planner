@@ -6,8 +6,8 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 ## Current adjudicated state
 
-- Public-fact gate: **19 PASS / 1 FAIL** (2026-10-08 frozen result: 8 PASS / 12 FAIL).
-- Still FAIL: `osaka-castle`.
+- Public-fact gate: **20 PASS / 0 FAIL** (2026-10-08 frozen result: 8 PASS / 12 FAIL).
+- Still FAIL: none.
 - KAI-306 is **not** complete: the 20-destination gate has not been independently reassessed.
 
 ## 1. PR A — operational facts, hours and localized copy (7 destinations)
@@ -917,4 +917,29 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Adjudication (manual): Clarified Main Tower museum hours vs free Osaka Castle Park grounds in EN and JA hours based on live osakacastle.net/guide/ verification (2026-12-15), while keeping Osaka Castle at FAIL until structured admission.scope is promoted from general_entry to main_site_only through KAI-324/KAI-325 governance.
 - Source (2026-12-15): [https://www.osakacastle.net/guide/](https://www.osakacastle.net/guide/) — Official Main Tower guide confirms 大人 1,200円, 9:00–18:00 (last entry 17:30), closed Dec 28–Jan 1; surrounding park grounds are free.
 - Residual: Structured admission.scope remains general_entry (preserving the KAI-323/324 baseline snapshot) and must be promoted to main_site_only through KAI-324/KAI-325 governance before marking PASS.
+- Residual: Hero image metadata (Osaka-zu byobu Wikimedia Commons credit) remains tracked separately under media hygiene.
+
+## 16. KAI-306 — Promote Osaka Castle admission.scope to main_site_only (20/20 PASS)
+
+- Date: 2026-12-15 · sources checked: 2026-12-15 · base `ab906f54`
+- Related PR: [#726](https://github.com/anee5h/trip-planner/pull/726) (Open for review).
+- Canonical SHA-256: `b897bf76ec40` → `9fa45f900725`.
+
+**Automated validation**
+
+- npm run audit:kai-306 verified exact frozen replay and the 16-entry follow-up chain.
+- npx tsx scripts/check-catalog-sync.ts, legacyCatalogueGolden.test.ts, and kai-324-admission-governance.test.ts passed.
+
+**Manual review**
+
+- Promoted osaka-castle admission.scope from general_entry to main_site_only (¥1,200 Main Tower museum ordinary adult fee verified on osakacastle.net/guide/; Osaka Castle Park entry free with separate facility charges per osakacastlepark.jp). Manual adjudication reaches 20 PASS / 0 FAIL.
+
+### osaka-castle: FAIL → PASS
+
+- Original finding: Paid Main Tower fee/hours did not scope admission to the Main Tower separately from free Osaka Castle Park entry.
+- Observation at check time: Official Osaka Castle Main Tower guide (osakacastle.net/guide/) confirms ¥1,200 ordinary adult Main Tower admission; osakacastlepark.jp confirms park entry is free while individual facilities charge separately. Structured admission.scope is now main_site_only.
+- Corrected fields: `admission.scope`, `admission.basis`, `admission.checkedAt`, `editorial.changeSummary`, `editorial.sources`.
+- Adjudication (manual): Promoted structured admission.scope from general_entry to main_site_only with updated basis and 2026-12-15 checkedAt, resolving the final KAI-306 hold to 20 PASS / 0 FAIL.
+- Source (2026-12-15): [https://www.osakacastle.net/guide/](https://www.osakacastle.net/guide/) — Official Main Tower guide confirms 大人 1,200円 (includes Toyotomi Stone Wall Museum), 09:00–18:00 (last entry 17:30), closed Dec 28–Jan 1.
+- Source (2026-12-15): [https://www.osakacastlepark.jp/](https://www.osakacastlepark.jp/) — Official Osaka Castle Park site confirms park grounds entry is free while individual facilities inside the park charge separately.
 - Residual: Hero image metadata (Osaka-zu byobu Wikimedia Commons credit) remains tracked separately under media hygiene.

@@ -38143,10 +38143,10 @@
         "min": 1200,
         "max": 1200
       },
-      "scope": "general_entry",
-      "basis": "Official Osaka Castle fee table lists ordinary adult admission at ¥1,200; student and group rates excluded.",
+      "scope": "main_site_only",
+      "basis": "Official Osaka Castle Main Tower guide (osakacastle.net/guide/) lists ordinary adult Main Tower admission at ¥1,200 (includes Toyotomi Stone Wall Museum; Osaka Castle Park entry is free while individual facilities charge separately; student and group rates excluded).",
       "sourceUrls": ["https://www.osakacastle.net/guide/"],
-      "checkedAt": "2026-08-28",
+      "checkedAt": "2026-12-15",
       "reviewIntervalMonths": 12
     },
     "localTransport": {

@@ -13556,6 +13556,144 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kai-306-osaka-castle-scope-resolution",
+      "sequence": 16,
+      "date": "2026-12-15",
+      "sourceCheckedOn": "2026-12-15",
+      "title": "KAI-306 — Promote Osaka Castle admission.scope to main_site_only (20/20 PASS)",
+      "baseCommit": "ab906f54",
+      "pr": {
+        "label": "#726",
+        "status": "Open for review",
+        "url": "https://github.com/anee5h/trip-planner/pull/726"
+      },
+      "beforeCanonicalSha256": "b897bf76ec406bb79712fba188206355e8065600f729b7f3584dfd2b283a482a",
+      "afterCanonicalSha256": "9fa45f900725855845fd8d386ae4234d9158dd702adbd42a7a4f7fd89a760743",
+      "validation": {
+        "automated": [
+          "npm run audit:kai-306 verified exact frozen replay and the 16-entry follow-up chain.",
+          "npx tsx scripts/check-catalog-sync.ts, legacyCatalogueGolden.test.ts, and kai-324-admission-governance.test.ts passed."
+        ],
+        "manual": [
+          "Promoted osaka-castle admission.scope from general_entry to main_site_only (¥1,200 Main Tower museum ordinary adult fee verified on osakacastle.net/guide/; Osaka Castle Park entry free with separate facility charges per osakacastlepark.jp). Manual adjudication reaches 20 PASS / 0 FAIL."
+        ]
+      },
+      "records": [
+        {
+          "id": "osaka-castle",
+          "outcomeBefore": "FAIL",
+          "adjudicatedOutcome": "PASS",
+          "adjudicationBasis": "manual",
+          "originalFinding": "Paid Main Tower fee/hours did not scope admission to the Main Tower separately from free Osaka Castle Park entry.",
+          "currentObservation": "Official Osaka Castle Main Tower guide (osakacastle.net/guide/) confirms ¥1,200 ordinary adult Main Tower admission; osakacastlepark.jp confirms park entry is free while individual facilities charge separately. Structured admission.scope is now main_site_only.",
+          "correctedFields": [
+            "admission.scope",
+            "admission.basis",
+            "admission.checkedAt",
+            "editorial.changeSummary",
+            "editorial.sources"
+          ],
+          "sources": [
+            {
+              "url": "https://www.osakacastle.net/guide/",
+              "checkedOn": "2026-12-15",
+              "observation": "Official Main Tower guide confirms 大人 1,200円 (includes Toyotomi Stone Wall Museum), 09:00–18:00 (last entry 17:30), closed Dec 28–Jan 1."
+            },
+            {
+              "url": "https://www.osakacastlepark.jp/",
+              "checkedOn": "2026-12-15",
+              "observation": "Official Osaka Castle Park site confirms park grounds entry is free while individual facilities inside the park charge separately."
+            }
+          ],
+          "adjudicationNote": "Promoted structured admission.scope from general_entry to main_site_only with updated basis and 2026-12-15 checkedAt, resolving the final KAI-306 hold to 20 PASS / 0 FAIL.",
+          "residual": [
+            "Hero image metadata (Osaka-zu byobu Wikimedia Commons credit) remains tracked separately under media hygiene."
+          ],
+          "changes": [
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "main_site_only"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Osaka Castle fee table lists ordinary adult admission at ¥1,200; student and group rates excluded.",
+              "afterPresent": true,
+              "after": "Official Osaka Castle Main Tower guide (osakacastle.net/guide/) lists ordinary adult Main Tower admission at ¥1,200 (includes Toyotomi Stone Wall Museum; Osaka Castle Park entry is free while individual facilities charge separately; student and group rates excluded)."
+            },
+            {
+              "path": ["admission", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-28",
+              "afterPresent": true,
+              "after": "2026-12-15"
+            },
+            {
+              "path": ["editorial", "changeSummary"],
+              "beforePresent": true,
+              "before": "Clarified Main Tower museum hours vs free park entry with separate facility charges and updated openingHoursMetadata.verifiedAt (KAI-306).",
+              "afterPresent": true,
+              "after": "Promoted Osaka Castle admission.scope to main_site_only (¥1,200 Main Tower vs free park entry with separate facility charges) and updated admission.checkedAt to 2026-12-15 (KAI-306 / KAI-325)."
+            },
+            {
+              "path": ["editorial", "sources"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "official",
+                  "url": "https://www.osakacastle.net/",
+                  "title": "Osaka Castle (Osaka-jo)",
+                  "accessedAt": "2026-08-13"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.osakacastle.net/guide/",
+                  "title": "Osaka Castle Main Tower museum visitor guide",
+                  "accessedAt": "2026-12-15"
+                },
+                {
+                  "type": "tourism_board",
+                  "url": "https://osaka-info.jp/en/spot/osaka-castle-park/",
+                  "title": "Osaka Info: Osaka Castle Park",
+                  "accessedAt": "2026-12-08"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.osakacastle.net/",
+                  "title": "Osaka Castle (Osaka-jo)",
+                  "accessedAt": "2026-08-13"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.osakacastle.net/guide/",
+                  "title": "Osaka Castle Main Tower museum visitor guide",
+                  "accessedAt": "2026-12-15"
+                },
+                {
+                  "type": "tourism_board",
+                  "url": "https://osaka-info.jp/en/spot/osaka-castle-park/",
+                  "title": "Osaka Info: Osaka Castle Park",
+                  "accessedAt": "2026-12-08"
+                },
+                {
+                  "type": "official",
+                  "url": "https://www.osakacastlepark.jp/",
+                  "title": "Osaka Castle Park official site",
+                  "accessedAt": "2026-12-15"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
