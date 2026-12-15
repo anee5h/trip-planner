@@ -27,6 +27,7 @@ import {
   Plane,
 } from "lucide-react";
 import { formatTravelEstimateLabel } from "@/shared/services/transport/formatters";
+import { buildTransferBreakdown } from "@/shared/services/transport/transferBreakdown";
 import { Card, CardContent } from "@/shared/components/ui/card";
 import { getWeatherDescription } from "@/shared/hooks/useWeather";
 import RainPlanBRecommendations from "./components/RainPlanBRecommendations";
@@ -279,6 +280,23 @@ export function DestinationDetailBeforeYouGo({
       : null;
   const showModeRow = (mode: string) =>
     isModeVisible(mode) && activeRowMode === mode;
+  const hasVisibleSelectedMode =
+    (activeRowMode === "flight" &&
+      showModeRow("flight") &&
+      Boolean(flightEstimate)) ||
+    (activeRowMode === "ferry" &&
+      showModeRow("ferry") &&
+      Boolean(ferryEstimate));
+  const selectedTransferBreakdown =
+    !sameOriginAnchorDestination &&
+    hasDisplayableTravelTime &&
+    hasVisibleSelectedMode
+      ? buildTransferBreakdown({
+          mode: activeRowMode,
+          flightEstimate,
+          ferryEstimate,
+        })
+      : null;
   const modeRowClass = (mode: string) =>
     `flex items-center justify-between gap-3 rounded-control px-3 py-4 text-sm transition-colors ${
       selectedTransport === mode ? "bg-emerald-50 dark:bg-emerald-950/60" : ""
@@ -541,6 +559,43 @@ export function DestinationDetailBeforeYouGo({
                   </>
                 )}
               </div>
+              {selectedTransferBreakdown && (
+                <div
+                  aria-label={t("transportBreakdown.ariaLabel")}
+                  className="mt-2.5 rounded-xl bg-slate-50/80 px-3.5 py-2 text-xs text-slate-600 dark:bg-slate-800/40 dark:text-slate-300"
+                >
+                  <div className="font-medium text-slate-700 dark:text-slate-200">
+                    {[
+                      ...(selectedTransferBreakdown.hasOriginAccess
+                        ? [
+                            t(
+                              selectedTransferBreakdown.kind === "flight"
+                                ? "transportBreakdown.originAirportAccess"
+                                : "transportBreakdown.originPortAccess",
+                            ),
+                          ]
+                        : []),
+                      t(
+                        selectedTransferBreakdown.kind === "flight"
+                          ? "transportBreakdown.flightSegment"
+                          : "transportBreakdown.ferrySegment",
+                        {
+                          departure: selectedTransferBreakdown.departure,
+                          arrival: selectedTransferBreakdown.arrival,
+                        },
+                      ),
+                      ...(selectedTransferBreakdown.hasDestAccess
+                        ? [t("transportBreakdown.localAccess")]
+                        : []),
+                    ].join(" → ")}
+                  </div>
+                  {selectedTransferBreakdown.serviceNote && (
+                    <div className="mt-0.5 text-slate-500 dark:text-slate-400">
+                      {selectedTransferBreakdown.serviceNote}
+                    </div>
+                  )}
+                </div>
+              )}
               {budgetFitNote && (
                 <p
                   data-testid="budget-fit-note"
