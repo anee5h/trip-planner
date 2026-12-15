@@ -478,7 +478,11 @@ export default function DestinationDetails() {
       ? budgetCapYen(tripContext.budget)
       : (user?.user_metadata?.preferences?.budget ??
         BUDGET_TIER_LIMITS.standard);
-  const activeBudgetTier = navState?.budgetTier;
+  const activeBudgetTier =
+    navState?.budgetTier ??
+    (hasExplicitTripContext && tripContext.budget.kind === "preset"
+      ? tripContext.budget.preset
+      : undefined);
   const activeTravelDate =
     navState?.travelDate ??
     (hasExplicitTripContext
