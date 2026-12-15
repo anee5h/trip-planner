@@ -168,6 +168,7 @@ export function getTravelDurationEvidence(
   context: TripDurationContext | RecommendationContext,
   modes: readonly string[],
   estimatedGroundModes: readonly string[] = modes,
+  excludeNightBus = false,
 ): DayTripTravelDurationEvidence {
   // An absent origin is not a Tokyo-origin request. Every origin-aware
   // estimator requires coordinates so its route evidence can be scoped.
@@ -208,6 +209,7 @@ export function getTravelDurationEvidence(
         "originZoneId" in context ? context.originZoneId : undefined,
       ferryTemporal: context.ferryTemporal,
       carRoute: usableCarRoute,
+      excludeNightBus,
     },
     modes,
   );
@@ -276,13 +278,35 @@ export function getTravelDurationEvidence(
   return { evidence: "unknown" };
 }
 
-/** Day-trip alias retained for callers whose policy is day-trip-specific. */
+/** Try daytime alternatives before rejecting a night-only coach. */
 export function getDayTripTravelDurationEvidence(
   destination: Destination,
   context: TripDurationContext | RecommendationContext,
   modes: readonly string[],
 ): DayTripTravelDurationEvidence {
-  return getTravelDurationEvidence(destination, context, modes);
+  const travel = getTravelDurationEvidence(destination, context, modes);
+  if (
+    travel.estimate?.mode !== "bus" ||
+    !("servicePeriod" in travel.estimate) ||
+    travel.estimate.servicePeriod !== "night"
+  )
+    return travel;
+  // Do not replace a known night-only route with a rough ground fallback,
+  // but accept a verified daytime corridor even when terminal access marks
+  // the combined journey as estimated.
+  const alternative = getTravelDurationEvidence(
+    destination,
+    context,
+    modes,
+    [],
+    true,
+  );
+  const hasVerifiedCorridor =
+    alternative.estimate !== undefined &&
+    (alternative.evidence !== "estimated" ||
+      ("corridorEvidence" in alternative.estimate &&
+        alternative.estimate.corridorEvidence === "verified"));
+  return hasVerifiedCorridor ? alternative : travel;
 }
 
 /**

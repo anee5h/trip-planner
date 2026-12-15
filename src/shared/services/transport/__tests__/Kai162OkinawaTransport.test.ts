@@ -56,7 +56,9 @@ describe("KAI-162 Okinawa origin-aware transport", () => {
       fare: [0, 0],
       reservationRequired: false,
     });
-    expect(estimate!.sourceUrl).toBe("https://www.junglia.jp/en/access");
+    expect(estimate!.sourceUrl).toBe(
+      "https://support.junglia.jp/hc/ja/articles/48234523434393",
+    );
   });
 
   it("routes Naha Airport and Naha Bus Terminal to DMM without inventing a fare", () => {

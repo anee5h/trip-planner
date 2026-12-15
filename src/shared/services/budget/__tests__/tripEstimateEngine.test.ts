@@ -769,14 +769,14 @@ it("counts a verified intercity fare but excludes modeled access on a partial tr
   expect(result.completeness).toBe("partial");
   const travel = component(result, "origin_travel");
   expect(travel.evidence.derivation).toBe("model_estimate");
-  // Tokyo–Osaka, ¥3,300 each way for two adults. Access is extra.
-  expect(classifyBudgetFit(result, 13199)).toBe("above");
-  expect(classifyBudgetFit(result, 13200)).toBe("uncertain");
+  // Tokyo–Osaka (Willer), ¥4,000 each way for two adults. Access is extra.
+  expect(classifyBudgetFit(result, 15999)).toBe("above");
+  expect(classifyBudgetFit(result, 16000)).toBe("uncertain");
   const modeled = calculateTripEstimate({
     ...input,
-    dest: { ...dest, transportFares: { bus: 3300 } },
+    dest: { ...dest, transportFares: { bus: 4000 } },
   });
-  expect(classifyBudgetFit(modeled, 13199)).toBe("uncertain");
+  expect(classifyBudgetFit(modeled, 15999)).toBe("uncertain");
 });
 
 it("counts only the adults’ verified share of a family ferry estimate", () => {

@@ -474,7 +474,7 @@ describe("BudgetService", () => {
     it("catchment bus fare stays corridor-only and never includes access cost", () => {
       const osaka = dest("osaka-dest", "Osaka", "Osaka:osaka");
       const cost = getTransportCost(osaka, "bus", 1, SHINAGAWA_COORDS);
-      expect(cost).toBe(Math.floor(((3300 + 19000) / 2) * 2));
+      expect(cost).toBe(Math.floor(((4000 + 7500) / 2) * 2));
       expect(
         getEstimatedBudgetRange(
           {
@@ -491,7 +491,7 @@ describe("BudgetService", () => {
 
     it("canonical catchment mode stays transport-visible when budget is unknown", () => {
       const osaka = dest("osaka-dest", "Osaka", "Osaka:osaka");
-      const corridorFare = Math.floor(((3300 + 19000) / 2) * 2);
+      const corridorFare = Math.floor(((4000 + 7500) / 2) * 2);
 
       expect(getTransportCost(osaka, "bus", 1, SHINAGAWA_COORDS)).toBe(
         corridorFare,

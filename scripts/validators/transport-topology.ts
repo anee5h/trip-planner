@@ -107,6 +107,8 @@ const busRoutes = (
       durationMinutes?: [number, number];
       reservationRequired?: boolean;
       fare?: [number, number | null] | null;
+      fareFrom?: number;
+      fareStatus?: string;
       fareVariability?: string;
       servicePeriod?: string;
       sourceUrl?: string;
@@ -625,20 +627,30 @@ export const transportTopologyValidator: ValidatorModule = {
           message: `Bus route ${route.from}→${route.to} requires reservationRequired`,
         });
       }
-      if (route.fare !== null && Array.isArray(route.fare)) {
-        if (
-          typeof route.fare[0] !== "number" ||
-          route.fare[0] < 0 ||
-          (route.fare[1] !== null &&
-            (typeof route.fare[1] !== "number" ||
-              route.fare[1] < route.fare[0]))
-        ) {
-          issues.push({
-            severity: "error",
-            code: "invalid_bus_fare",
-            message: `Bus route ${route.from}→${route.to} has an invalid fare range`,
-          });
-        }
+      const validFare =
+        route.fare === null
+          ? route.fareStatus === "unavailable" &&
+            (route.fareFrom === undefined ||
+              (Number.isSafeInteger(route.fareFrom) &&
+                route.fareFrom > 0 &&
+                !!route.fareVariability))
+          : Array.isArray(route.fare) &&
+            route.fare.length === 2 &&
+            route.fareFrom === undefined &&
+            route.fare.every(Number.isSafeInteger) &&
+            route.fare[1] !== null &&
+            route.fare[1] >= route.fare[0] &&
+            (route.fare[0] > 0
+              ? route.fareStatus === undefined
+              : route.fare[0] === 0 &&
+                route.fare[1] === 0 &&
+                route.fareStatus === "verified_free");
+      if (!validFare) {
+        issues.push({
+          severity: "error",
+          code: "invalid_bus_fare",
+          message: `Bus route ${route.from}→${route.to} has an invalid fare range or status`,
+        });
       }
       if (
         route.fareVariability !== undefined &&

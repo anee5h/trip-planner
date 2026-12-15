@@ -191,6 +191,7 @@ export type TravelDurationEstimate =
   OriginAwareTransportEstimate | EstimatedTransportEstimate;
 
 export interface OriginAwareEstimateContext {
+  excludeNightBus?: boolean;
   homeStationCoords?: { lat: number; lng: number } | null;
   /** Island-level topology zone of the origin, when known. */
   originZoneId?: TransportZoneId;
@@ -535,7 +536,10 @@ function getGroundEstimate(
       originLocation: context.homeStationCoords ?? undefined,
       destinationLocation: destination.coordinates,
       routesFor: (fromEndpoint, toEndpoint) =>
-        getBusRoutes(fromEndpoint, toEndpoint),
+        getBusRoutes(fromEndpoint, toEndpoint).filter(
+          (route) =>
+            !context.excludeNightBus || route.servicePeriod !== "night",
+        ),
     });
     if (!selected) return null;
     const adjusted = applyAccessOverhead(
@@ -770,6 +774,7 @@ function buildEstimateCacheKey(
     context.originZoneId ?? "",
     context.originPrefecture ?? "",
     context.originMunicipalityId ?? "",
+    context.excludeNightBus ? "day-bus" : "",
     travelDate,
     context.ferryTemporal?.season ?? "",
     context.carRoute?.outbound.provider ?? "",

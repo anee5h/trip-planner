@@ -76,6 +76,12 @@ export function evaluateDestinationTripFacts(
       )
     : { evidence: "unknown" as const };
   const mode = context.mode ?? travel.estimate?.mode;
+  const selectedGroundEstimate =
+    travel.estimate &&
+    travel.estimate.source === "verified_ground_route" &&
+    (!mode || travel.estimate.mode === mode)
+      ? travel.estimate
+      : undefined;
   const cost = calculateTripEstimateForVisit({
     dest: context.destination,
     ...(mode ? { mode } : {}),
@@ -89,6 +95,7 @@ export function evaluateDestinationTripFacts(
     ferryTemporal: context.ferryTemporal,
     carRoute: context.carRoute,
     carCostOptions: context.carCostOptions,
+    selectedGroundEstimate,
     includeOriginTravel:
       context.includeOriginTravel ?? Boolean(context.homeStationCoords),
   });
