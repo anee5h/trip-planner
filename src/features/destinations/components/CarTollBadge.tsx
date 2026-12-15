@@ -18,8 +18,21 @@ export type CarTollBadgeInfo =
       readonly kind: "excluded";
     };
 
+function isPricedRouteLeg(leg: CarRouteResult | undefined): boolean {
+  return Boolean(
+    leg &&
+    leg.availability === "available" &&
+    Number.isFinite(leg.distanceKm) &&
+    (leg.distanceKm ?? -1) >= 0 &&
+    Number.isFinite(leg.durationMinutes) &&
+    (leg.durationMinutes ?? -1) >= 0 &&
+    leg.confidence !== "unknown" &&
+    leg.completeness === "complete",
+  );
+}
+
 function legTollAmount(leg: CarRouteResult | undefined): number | undefined {
-  if (!leg || leg.availability !== "available" || !leg.toll) return undefined;
+  if (!isPricedRouteLeg(leg) || !leg?.toll) return undefined;
   if (leg.toll.state === "free") return 0;
   if (
     leg.toll.state === "priced" &&
@@ -34,16 +47,17 @@ function legTollAmount(leg: CarRouteResult | undefined): number | undefined {
 
 /**
  * Derive honest toll badge provenance from a canonical round-trip car route.
- * Never claims "tolls included" or "ETC" unless both legs have verified
- * matching toll facts; unknown on either leg stays visibly "excluded".
+ * Mirrors carCostV2's route eligibility so we never claim "tolls included" or
+ * "ETC" when the cost model treats the route as unavailable; unknown toll on
+ * either eligible leg stays visibly "excluded".
  */
 export function getCarTollBadgeInfo(
   carRoute: CarRoundTripRoute | undefined,
 ): CarTollBadgeInfo | null {
   if (
     !carRoute ||
-    carRoute.outbound?.availability !== "available" ||
-    carRoute.returnRoute?.availability !== "available"
+    !isPricedRouteLeg(carRoute.outbound) ||
+    !isPricedRouteLeg(carRoute.returnRoute)
   ) {
     return null;
   }

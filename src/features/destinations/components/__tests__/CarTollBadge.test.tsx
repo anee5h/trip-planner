@@ -108,6 +108,31 @@ describe("CarTollBadge", () => {
     expect(html).not.toContain("ETC");
   });
 
+  it("returns null when either leg fails carCostV2 route eligibility", () => {
+    const base = makeRoute(
+      { state: "priced", amountJPY: 3000, basis: "ETC" },
+      { state: "priced", amountJPY: 3000, basis: "ETC" },
+    );
+    expect(
+      getCarTollBadgeInfo({
+        ...base,
+        outbound: { ...base.outbound, completeness: "partial" },
+      }),
+    ).toBeNull();
+    expect(
+      getCarTollBadgeInfo({
+        ...base,
+        returnRoute: { ...base.returnRoute, confidence: "unknown" },
+      }),
+    ).toBeNull();
+    expect(
+      getCarTollBadgeInfo({
+        ...base,
+        outbound: { ...base.outbound, distanceKm: undefined },
+      }),
+    ).toBeNull();
+  });
+
   it("renders nothing when carRoute is absent and tollsExcluded is false", () => {
     expect(renderToStaticMarkup(<CarTollBadge />)).toBe("");
     const excludedHtml = renderToStaticMarkup(<CarTollBadge tollsExcluded />);
