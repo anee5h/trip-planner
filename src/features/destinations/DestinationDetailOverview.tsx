@@ -6,12 +6,7 @@ import { type DestinationCombo } from "@/shared/services/recommendation/Destinat
 import { DestinationAtAGlance } from "./components/DestinationAtAGlance";
 import { DestinationCombinationRail } from "./components/DestinationCombinationRail";
 import { DestinationDetailRail } from "./components/DestinationDetailRail";
-import {
-  ExternalLink,
-  BookOpen,
-  ChevronDown,
-  ChevronUp,
-} from "lucide-react";
+import { ExternalLink, BookOpen, ChevronDown, ChevronUp } from "lucide-react";
 import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
 import { type WikipediaSummary } from "@/shared/services/wikipedia/WikipediaService";
 import { RecommendationFeedbackControl } from "@/features/recommendations/components/RecommendationFeedbackControl";
