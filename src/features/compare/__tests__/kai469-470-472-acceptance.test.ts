@@ -5,6 +5,14 @@ import { resolveExploreBudgetEstimate } from "@/features/destinations/exploreBud
 import { resolveCompareEstimate } from "../compareEstimate";
 import { getOriginAwareTransportEstimate } from "@/shared/services/transport/OriginAwareTransportService";
 import { isTravelEstimateDisplayable } from "@/shared/services/transport/formatters";
+import {
+  calculatePersonalCarCost,
+  calculateRentalCarCost,
+  DEFAULT_FUEL_ECONOMY_KM_PER_L,
+  DEFAULT_FUEL_PRICE_JPY_PER_L,
+  DEFAULT_RENTAL_DAILY_CHARGES,
+} from "@/shared/services/transport/carCostV2";
+import type { CarRoundTripRoute } from "@/shared/services/transport/CarRouteProvider";
 import type { TripContext } from "@/shared/context/TripContext";
 import type { Destination } from "@/shared/types/destination";
 
@@ -122,6 +130,101 @@ describe("KAI-469 / KAI-470 / KAI-472 P0 acceptance verification", () => {
         includeOriginTravel: true,
       });
 
+      // Parking is retained in breakdown.parking for optional reference only
+      // and strictly excluded from car origin_travel totals for 1 and 6 travellers.
+      const accessAnchor = {
+        id: "nikko-parking",
+        label: "Nikko parking",
+        kind: "official_parking" as const,
+        coordinates: { lat: 36.758, lng: 139.598 },
+        accessAnchorId: "nikko-parking",
+        sourceUrls: ["https://www.openstreetmap.org/way/1"],
+      };
+      const carRoute: CarRoundTripRoute = {
+        outbound: {
+          availability: "available",
+          origin: TOKYO_STATION,
+          destination: accessAnchor,
+          accessAnchor,
+          provider: "fixture-route-provider",
+          direction: "outbound",
+          distanceKm: 150,
+          durationMinutes: 130,
+          toll: { state: "priced", amountJPY: 3000, basis: "ETC" },
+          confidence: "verified",
+          completeness: "complete",
+        },
+        returnRoute: {
+          availability: "available",
+          origin: accessAnchor.coordinates,
+          destination: {
+            id: "origin",
+            label: "Tokyo Station",
+            coordinates: TOKYO_STATION,
+          },
+          accessAnchor,
+          provider: "fixture-route-provider",
+          direction: "return",
+          distanceKm: 150,
+          durationMinutes: 130,
+          toll: { state: "priced", amountJPY: 3000, basis: "ETC" },
+          confidence: "verified",
+          completeness: "complete",
+        },
+      };
+
+      for (const partySize of [1, 6]) {
+        const personal = calculatePersonalCarCost(carRoute, {
+          partySize,
+          vehicleCapacity: 5,
+          fuelEconomyKmPerL: DEFAULT_FUEL_ECONOMY_KM_PER_L,
+          fuelPriceJPYPerL: DEFAULT_FUEL_PRICE_JPY_PER_L,
+          parkingCostJPY: [2000, 3000],
+        });
+        expect(personal.cost.kind).toBe("bounded");
+        expect(personal.breakdown?.toll).toBeDefined();
+        if (personal.cost.kind === "bounded" && personal.breakdown?.toll) {
+          expect(personal.breakdown.parking[0]).toBeGreaterThan(0);
+          expect(personal.cost.min).toBe(
+            personal.breakdown.fuel[0] + personal.breakdown.toll[0],
+          );
+          expect(personal.cost.max).toBe(
+            personal.breakdown.fuel[1] + personal.breakdown.toll[1],
+          );
+        }
+
+        const rental = calculateRentalCarCost(carRoute, {
+          partySize,
+          vehicleCapacity: 5,
+          duration: "2d1n",
+          vehicleClass: "standard",
+          dailyRentalChargeJPY: DEFAULT_RENTAL_DAILY_CHARGES,
+          fuelEconomyKmPerL: DEFAULT_FUEL_ECONOMY_KM_PER_L,
+          fuelPriceJPYPerL: DEFAULT_FUEL_PRICE_JPY_PER_L,
+          parkingCostJPY: [2000, 3000],
+        });
+        expect(rental.cost.kind).toBe("bounded");
+        expect(rental.breakdown?.rental).toBeDefined();
+        expect(rental.breakdown?.toll).toBeDefined();
+        if (
+          rental.cost.kind === "bounded" &&
+          rental.breakdown?.rental &&
+          rental.breakdown?.toll
+        ) {
+          expect(rental.breakdown.parking[0]).toBeGreaterThan(0);
+          expect(rental.cost.min).toBe(
+            rental.breakdown.fuel[0] +
+              rental.breakdown.toll[0] +
+              rental.breakdown.rental[0],
+          );
+          expect(rental.cost.max).toBe(
+            rental.breakdown.fuel[1] +
+              rental.breakdown.toll[1] +
+              rental.breakdown.rental[1],
+          );
+        }
+      }
+
       // 1 traveller = 1 room, 6 travellers = 3 rooms (exact 3x lodging range)
       const soloLodging = solo.components.find(
         (c) => c.evidence.scope === "accommodation",
@@ -199,9 +302,9 @@ describe("KAI-469 / KAI-470 / KAI-472 P0 acceptance verification", () => {
           },
           ["train"],
         );
-        if (estimate && estimate.confidence === "low") {
-          expect(isTravelEstimateDisplayable(estimate)).toBe(false);
-        }
+        expect(estimate).not.toBeNull();
+        expect(estimate!.confidence).toBe("low");
+        expect(isTravelEstimateDisplayable(estimate!)).toBe(false);
       }
     });
   });
