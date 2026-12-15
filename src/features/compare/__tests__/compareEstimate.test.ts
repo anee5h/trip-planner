@@ -117,6 +117,13 @@ describe("resolveCompareEstimate", () => {
     expect(
       tripContextFromRouteState({ budgetTier: "luxury", budget: 50000 }).budget,
     ).toEqual({ kind: "custom", cap: 50000 });
+    expect(
+      tripContextFromRouteState({
+        budgetKind: "custom",
+        budgetTier: "standard",
+        budget: 100000,
+      }).budget,
+    ).toEqual({ kind: "custom", cap: 100000 });
   });
 
   it("keeps Ueno party size 4 and train context on the canonical engine", () => {

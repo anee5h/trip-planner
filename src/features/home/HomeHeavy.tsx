@@ -416,7 +416,11 @@ export default function HeavyHome({
           homeStationTransportZoneId={homeStationTransportZoneId}
           carMode={resolvedApplied.carMode}
           publicModes={resolvedApplied.publicModes}
-          budgetTier={resolvedApplied.budgetTier}
+          budgetTier={
+            resolvedApplied.customBudgetCap !== undefined
+              ? undefined
+              : resolvedApplied.budgetTier
+          }
           ferryTemporal={ferryTemporal}
           visitedIds={visitedIds}
           tripDuration={resolvedApplied.tripDuration}
