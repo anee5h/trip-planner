@@ -391,8 +391,8 @@ describe("routeCarGoogle", () => {
     });
   });
 
-  it("marks routes without tollInfo as free and tollInfo without JPY price as unknown", async () => {
-    const freeRes = await routeCarGoogle(
+  it("keeps omitted tollInfo, empty tollInfo, and zero-yen entries as unknown (never coerced to free)", async () => {
+    const omittedRes = await routeCarGoogle(
       BODY,
       GOOGLE_ENV,
       async () =>
@@ -401,9 +401,12 @@ describe("routeCarGoogle", () => {
         }),
       NOW,
     );
-    expect(freeRes.toll).toMatchObject({ state: "free" });
+    expect(omittedRes.toll).toEqual({
+      state: "unknown",
+      basis: "unspecified",
+    });
 
-    const unknownTollRes = await routeCarGoogle(
+    const emptyTollRes = await routeCarGoogle(
       BODY,
       GOOGLE_ENV,
       async () =>
@@ -418,7 +421,31 @@ describe("routeCarGoogle", () => {
         }),
       NOW,
     );
-    expect(unknownTollRes.toll).toEqual({
+    expect(emptyTollRes.toll).toEqual({
+      state: "unknown",
+      basis: "unspecified",
+    });
+
+    const zeroYenRes = await routeCarGoogle(
+      BODY,
+      GOOGLE_ENV,
+      async () =>
+        jsonResponse({
+          routes: [
+            {
+              distanceMeters: 80_000,
+              duration: "5400s",
+              travelAdvisory: {
+                tollInfo: {
+                  estimatedPrice: [{ currencyCode: "JPY", units: "0" }],
+                },
+              },
+            },
+          ],
+        }),
+      NOW,
+    );
+    expect(zeroYenRes.toll).toEqual({
       state: "unknown",
       basis: "unspecified",
     });

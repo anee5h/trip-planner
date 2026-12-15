@@ -263,5 +263,35 @@ describe("POST /api/car-route boundary", () => {
     const overCapJson = await overCapRes.json();
     expect(overCapJson.availability).toBe("available");
     expect(overCapJson.provider).toBe("openrouteservice");
+
+    // 4. When ORS is not configured and Google daily cap is exhausted, return
+    // Google's quota_exceeded error (not provider_not_configured).
+    const googleOnlyEnv = {
+      GOOGLE_ROUTES_API_KEY: "fixture-google-key",
+      SUPABASE_URL: "https://example.supabase.co",
+      SUPABASE_PUBLISHABLE_KEY: "fixture-anon-key",
+      GOOGLE_ROUTES_DAILY_LIMIT: "1",
+    };
+    const googleQuotaRes = await onRequest(
+      makeContext({
+        env: googleOnlyEnv,
+        extraHeaders: { Authorization: "Bearer valid-jwt" },
+        body: {
+          ...VALID_BODY,
+          target: {
+            ...VALID_BODY.target,
+            id: "karuizawa-parking",
+            lat: 36.34,
+            lng: 138.63,
+          },
+        },
+      }),
+    );
+    const googleQuotaJson = await googleQuotaRes.json();
+    expect(googleQuotaJson).toMatchObject({
+      availability: "error",
+      errorCode: "quota_exceeded",
+      provider: "google-routes",
+    });
   });
 });

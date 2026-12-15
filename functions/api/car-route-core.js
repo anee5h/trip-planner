@@ -424,15 +424,12 @@ function parseGoogleDurationSeconds(duration) {
 
 function parseGoogleToll(route) {
   const tollInfo = route?.travelAdvisory?.tollInfo;
-  // When Google Routes API computes a toll-free route, travelAdvisory.tollInfo
-  // is omitted. When tollInfo is present without a valid JPY estimatedPrice,
-  // keep the toll unknown rather than coercing an unknown toll to ¥0.
+  // Unknown is never zero: an omitted tollInfo, missing estimatedPrice, or ¥0
+  // entry cannot distinguish "verified toll-free" from "tolls not computed"
+  // without positive toll-free evidence, so only positive JPY estimates map
+  // to state: "priced".
   if (tollInfo === undefined || tollInfo === null) {
-    return {
-      state: "free",
-      basis: "unspecified",
-      sourceUrl: GOOGLE_ROUTES_URL,
-    };
+    return { state: "unknown", basis: "unspecified" };
   }
   const prices = tollInfo.estimatedPrice;
   if (!Array.isArray(prices) || prices.length === 0) {
@@ -462,15 +459,8 @@ function parseGoogleToll(route) {
   }
   const nanosFraction = hasNanos ? jpy.nanos / 1e9 : 0;
   const amountJPY = Math.round(units + nanosFraction);
-  if (!Number.isFinite(amountJPY) || amountJPY < 0) {
+  if (!Number.isFinite(amountJPY) || amountJPY <= 0) {
     return { state: "unknown", basis: "unspecified" };
-  }
-  if (amountJPY === 0) {
-    return {
-      state: "free",
-      basis: "unspecified",
-      sourceUrl: GOOGLE_ROUTES_URL,
-    };
   }
   return {
     state: "priced",

@@ -18,6 +18,7 @@ import {
   withApiQuota,
 } from "../_request-guards.js";
 import {
+  GOOGLE_ROUTES_URL,
   ORS_DRIVING_CAR_URL,
   routeCar,
   routeCarGoogle,
@@ -42,9 +43,12 @@ const PROVIDER_BUDGET_WINDOW_MS = 60 * 60 * 1000;
 const GOOGLE_DAILY_BUDGET_LIMIT = 150;
 const GOOGLE_DAILY_BUDGET_WINDOW_MS = 24 * 60 * 60 * 1000;
 const AUTH_VERIFY_TIMEOUT_MS = 4000;
+const AUTH_CACHE_TTL_MS = 60 * 1000;
+const AUTH_CACHE_MAX_ENTRIES = 128;
 
 const routeCache = new Map();
 const inFlight = new Map();
+const authVerifyCache = new Map();
 let budgetWindowStart = 0;
 let budgetUsed = 0;
 let googleBudgetWindowStart = 0;
@@ -125,7 +129,7 @@ function resolveGoogleDailyLimit(env) {
     : GOOGLE_DAILY_BUDGET_LIMIT;
 }
 
-async function verifySignedInUser(request, env) {
+async function verifySignedInUser(request, env, now) {
   const authHeader = request.headers.get("Authorization");
   if (!authHeader || !authHeader.startsWith("Bearer ")) return false;
   const supabaseUrl = env?.SUPABASE_URL?.trim();
@@ -133,6 +137,11 @@ async function verifySignedInUser(request, env) {
     env?.SUPABASE_PUBLISHABLE_KEY?.trim() ||
     env?.SUPABASE_SERVICE_ROLE_KEY?.trim();
   if (!supabaseUrl || !apiKey) return false;
+
+  const cached = authVerifyCache.get(authHeader);
+  if (cached && cached.expiresAt > now) {
+    return cached.valid;
+  }
 
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), AUTH_VERIFY_TIMEOUT_MS);
@@ -146,7 +155,20 @@ async function verifySignedInUser(request, env) {
     });
     if (!res.ok) return false;
     const user = await res.json();
-    return Boolean(user && typeof user.id === "string" && user.id.length > 0);
+    const valid = Boolean(
+      user && typeof user.id === "string" && user.id.length > 0,
+    );
+    if (valid) {
+      if (authVerifyCache.size >= AUTH_CACHE_MAX_ENTRIES) {
+        const oldest = authVerifyCache.keys().next().value;
+        if (oldest !== undefined) authVerifyCache.delete(oldest);
+      }
+      authVerifyCache.set(authHeader, {
+        valid: true,
+        expiresAt: now + AUTH_CACHE_TTL_MS,
+      });
+    }
+    return valid;
   } catch {
     return false;
   } finally {
@@ -154,9 +176,54 @@ async function verifySignedInUser(request, env) {
   }
 }
 
+function buildQuotaExceededResponse(body, now, provider, sourceUrl) {
+  const outbound = body.direction === "outbound";
+  const from = outbound ? body.origin : body.target;
+  const to = outbound ? body.target : body.origin;
+  return {
+    availability: "error",
+    errorCode: "quota_exceeded",
+    origin: { lat: from.lat, lng: from.lng },
+    originEndpoint: outbound
+      ? {
+          id: "origin",
+          label: "Trip origin",
+          kind: "origin",
+          coordinates: { lat: from.lat, lng: from.lng },
+        }
+      : {
+          id: body.target.id,
+          label: body.target.label ?? body.target.id,
+          kind: "documented_endpoint",
+          coordinates: { lat: from.lat, lng: from.lng },
+        },
+    destination: outbound
+      ? {
+          id: body.target.id,
+          label: body.target.label ?? body.target.id,
+          kind: "documented_endpoint",
+          coordinates: { lat: to.lat, lng: to.lng },
+        }
+      : {
+          id: "origin",
+          label: "Trip origin",
+          kind: "origin",
+          coordinates: { lat: to.lat, lng: to.lng },
+        },
+    provider,
+    direction: body.direction,
+    retrievedAt: new Date(now).toISOString(),
+    sourceUrl,
+    toll: { state: "unknown", basis: "unspecified" },
+    confidence: "unknown",
+    completeness: "unknown",
+  };
+}
+
 export function __resetCarRouteServerState() {
   routeCache.clear();
   inFlight.clear();
+  authVerifyCache.clear();
   budgetWindowStart = 0;
   budgetUsed = 0;
   googleBudgetWindowStart = 0;
@@ -209,11 +276,10 @@ async function handlePost(context) {
 
   const hasGoogleKey = Boolean(env?.GOOGLE_ROUTES_API_KEY?.trim());
   const hasOrsKey = Boolean(env?.OPENROUTESERVICE_API_KEY?.trim());
-  const isSignedIn = hasGoogleKey
-    ? await verifySignedInUser(request, env)
-    : false;
-
   const now = Date.now();
+  const isSignedIn = hasGoogleKey
+    ? await verifySignedInUser(request, env, now)
+    : false;
 
   // Signed-in users with GOOGLE_ROUTES_API_KEY configured get Google Routes
   // Pro (with Japan expressway tolls), capped at 150/day server-side, with
@@ -230,7 +296,8 @@ async function handlePost(context) {
       const pendingResult = await pendingGoogle;
       if (
         pendingResult.availability === "available" ||
-        pendingResult.availability === "no_route"
+        pendingResult.availability === "no_route" ||
+        !hasOrsKey
       ) {
         return apiJson(pendingResult, 200);
       }
@@ -247,14 +314,21 @@ async function handlePost(context) {
       const googleResult = await googleWork;
       if (
         googleResult.availability === "available" ||
-        googleResult.availability === "no_route"
+        googleResult.availability === "no_route" ||
+        !hasOrsKey
       ) {
         return apiJson(googleResult, 200);
       }
-      // Fall through to ORS if Google errored or hit quota and ORS is configured.
-      if (!hasOrsKey) {
-        return apiJson(googleResult, 200);
-      }
+    } else if (!hasOrsKey) {
+      return apiJson(
+        buildQuotaExceededResponse(
+          validated.body,
+          now,
+          "google-routes",
+          GOOGLE_ROUTES_URL,
+        ),
+        200,
+      );
     }
   }
 
