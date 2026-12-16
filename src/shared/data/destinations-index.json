@@ -216415,7 +216415,9 @@
     "transportOptions": {},
     "localAccessModes": [
       "train",
-      "bus"
+      "bus",
+      "car",
+      "my_car"
     ],
     "localAccessUnestimated": true,
     "transportMetadata": {

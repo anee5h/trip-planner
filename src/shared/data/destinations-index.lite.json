@@ -108640,7 +108640,7 @@
       "confidence": "beta"
     },
     "transportOptions": {},
-    "localAccessModes": ["train", "bus"],
+    "localAccessModes": ["train", "bus", "car", "my_car"],
     "localAccessUnestimated": true,
     "admission": {
       "state": "variable_price",

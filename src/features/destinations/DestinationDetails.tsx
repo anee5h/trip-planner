@@ -775,19 +775,17 @@ export default function DestinationDetails() {
     return { travelDate: new Date(`${travelDate}T12:00:00`) };
   }, [activeTravelDate]);
 
-  const [selectedTransportState, setSelectedTransport] = useState<
-    string | null
-  >(null);
-
-  // KAI-226 intent-triggered ORS: the deterministic estimate renders
-  // immediately; this refinement requests the provider only because the
-  // destination was opened (max one round-trip pair; cache-first).
+  // Saved preferences expose the option. Only a tap on this destination
+  // authorizes a route request, including when car is the sole option.
+  const [selection, setSelection] = useState<{ id?: string; mode: string }>();
+  const selectedTransportState =
+    selection?.id === id ? selection?.mode : undefined;
   const detailCarMode =
     selectedTransportState === "car"
       ? "rental"
       : selectedTransportState === "my_car"
         ? "my_car"
-        : activeCarMode;
+        : undefined;
   const carRefinement = useDestinationCarRouteRefinement(
     destination ?? undefined,
     {
@@ -998,6 +996,8 @@ export default function DestinationDetails() {
         ? result.localModes
         : result.crossZoneModes;
     const authorized = [...modes];
+    if (modes.includes("car") && !modes.includes("my_car"))
+      authorized.push("my_car");
     if (flightEstimate) authorized.push("flight");
     if (ferryEstimate) authorized.push("ferry");
     return authorized;
@@ -2428,7 +2428,10 @@ export default function DestinationDetails() {
               availableModes={selectorModes}
               hasDisplayableTravelTime={hasDisplayableTravelTime}
               selectedTransport={selectedTransport}
-              setSelectedTransport={setSelectedTransport}
+              setSelectedTransport={(mode) => setSelection({ id, mode })}
+              carCostOptions={planningCarCostOptions}
+              routeRequested={Boolean(detailCarMode)}
+              routeLoading={carRefinement.status === "loading"}
               sameOriginAnchorDestination={sameOriginAnchorDestination}
               localDisplayEstimate={localDisplayEstimate}
               partialLocalJourney={partialLocalJourney}

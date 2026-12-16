@@ -1,0 +1,49 @@
+[
+  {
+    "destinationId": "shibuya-sky-shibuya",
+    "anchorId": "shibuya-hikarie-parking",
+    "changeSummary": "Add parking and walking access via Shibuya Hikarie partner parking",
+    "lifecycle": "in_review",
+    "reviewer": "Codex",
+    "reviewedAt": "2026-12-16",
+    "checkedAt": "2026-12-16",
+    "freshness": "current",
+    "officialAccess": {
+      "sources": ["https://www.shibuya-scramble-square.com/sky/access/"],
+      "observation": "Shibuya Sky lists 渋谷ヒカリエ under 提携先駐車場情報. Use the partner lot because Shibuya Scramble Square has no dedicated parking and the rooftop observatory is not a road endpoint."
+    },
+    "coordinates": {
+      "provider": "NAVITIME",
+      "source": "https://www.navitime.co.jp/poi?spot=60004-TKL00075",
+      "value": {
+        "lat": 35.659495,
+        "lng": 139.70468
+      }
+    }
+  },
+  {
+    "destinationId": "ghibli-park-nagakute",
+    "anchorId": "moricoro-north-1",
+    "changeSummary": "Add parking and walking access via Moricoro Park North 1 parking",
+    "lifecycle": "in_review",
+    "reviewer": "Codex",
+    "reviewedAt": "2026-12-16",
+    "checkedAt": "2026-12-16",
+    "freshness": "current",
+    "officialAccess": {
+      "sources": [
+        "https://ghibli-park.jp/access",
+        "https://www.aichi-koen.com/moricoro/access/"
+      ],
+      "observation": "Ghibli Park directs drivers to Moricoro Park. The park lists 北１駐車場. Use this lot as a walking access point, subject to availability."
+    },
+    "coordinates": {
+      "provider": "NAVITIME",
+      "source": "https://www.navitime.co.jp/poi?spot=60004-NTPK1453",
+      "value": {
+        "lat": 35.176299,
+        "lng": 137.086292
+      }
+    }
+  }
+]

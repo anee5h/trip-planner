@@ -139,7 +139,7 @@ function validRange(range: readonly number[] | undefined): boolean {
   );
 }
 
-function isRentalCarCostOptions(
+export function isRentalCarCostOptions(
   options: PersonalCarCostOptions | RentalCarCostOptions,
 ): options is RentalCarCostOptions {
   return (

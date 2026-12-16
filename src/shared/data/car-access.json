@@ -1,4 +1,56 @@
 {
+  "shibuya-sky-shibuya": {
+    "state": "parking_walk",
+    "eligibility": "eligible",
+    "anchors": [
+      {
+        "id": "shibuya-hikarie-parking",
+        "label": "Shibuya Hikarie partner parking",
+        "kind": "official_parking",
+        "coordinates": {
+          "lat": 35.659495,
+          "lng": 139.70468
+        },
+        "sourceUrls": [
+          "https://www.shibuya-scramble-square.com/sky/access/",
+          "https://www.navitime.co.jp/poi?spot=60004-TKL00075"
+        ],
+        "notes": "Shibuya Sky lists 渋谷ヒカリエ under 提携先駐車場情報. Use the partner lot because Shibuya Scramble Square has no dedicated parking and the rooftop observatory is not a road endpoint. NAVITIME supplies the lot coordinates. Walk from the lot to the attraction."
+      }
+    ],
+    "evidence": "official",
+    "sourceUrls": ["https://www.shibuya-scramble-square.com/sky/access/"],
+    "checkedAt": "2026-12-16",
+    "reason": "Visitor guidance identifies nearby parking. Availability and walking time are not guaranteed."
+  },
+  "ghibli-park-nagakute": {
+    "state": "parking_walk",
+    "eligibility": "eligible",
+    "anchors": [
+      {
+        "id": "moricoro-north-1",
+        "label": "Moricoro Park North 1 parking",
+        "kind": "official_parking",
+        "coordinates": {
+          "lat": 35.176299,
+          "lng": 137.086292
+        },
+        "sourceUrls": [
+          "https://ghibli-park.jp/access",
+          "https://www.aichi-koen.com/moricoro/access/",
+          "https://www.navitime.co.jp/poi?spot=60004-NTPK1453"
+        ],
+        "notes": "Ghibli Park directs drivers to Moricoro Park. The park lists 北１駐車場. Use this lot as a walking access point, subject to availability. NAVITIME supplies the lot coordinates. Walk from the lot to the attraction."
+      }
+    ],
+    "evidence": "official",
+    "sourceUrls": [
+      "https://ghibli-park.jp/access",
+      "https://www.aichi-koen.com/moricoro/access/"
+    ],
+    "checkedAt": "2026-12-16",
+    "reason": "Visitor guidance identifies nearby parking. Availability and walking time are not guaranteed."
+  },
   "karuizawa-town": {
     "state": "parking_walk",
     "eligibility": "eligible",
