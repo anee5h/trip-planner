@@ -1,0 +1,328 @@
+{
+  "id": "abashiri-prison-museum",
+  "name": "Abashiri Prison Museum",
+  "nameJa": "博物館 網走監獄",
+  "aliases": [
+    "博物館 網走監獄",
+    "網走監獄",
+    "はくぶつかんあばしりかんごく",
+    "Museum Abashiri Prison",
+    "Abashiri Prison Open-Air Museum",
+    "博物館網走監獄"
+  ],
+  "prefecture": "Hokkaido",
+  "region": "Hokkaido",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Hokkaido:abashiri",
+  "coordinates": {
+    "lat": 43.996766,
+    "lng": 144.229598
+  },
+  "categories": ["Museum", "History", "Heritage", "Outdoor", "Photography"],
+  "tags": [
+    "Abashiri Prison Museum",
+    "博物館 網走監獄",
+    "Abashiri",
+    "Hokkaido",
+    "Museum",
+    "Prison",
+    "Heritage",
+    "Okhotsk",
+    "History"
+  ],
+  "description": "Open-air historical museum displaying relocated and restored wooden buildings of the former Abashiri Prison on the Tenkyozan hillside beside Lake Abashiri.",
+  "highlights": [
+    "Preserved wooden prison buildings, including nationally designated cultural properties",
+    "About 1 hour for a quick visit or 2 hours at an unhurried pace",
+    "Free on-site parking for about 400 cars on the Tenkyozan hillside"
+  ],
+  "notes": "Opening hours are posted as 09:00–17:00 with last admission at 16:00, and the museum is closed December 31 and January 1; no seasonal hours change is listed on the official basic-information page, so check official notices for temporary changes. The grounds are an outdoor hillside site, so allow extra time and wear warm, slip-resistant footwear in winter; rain is manageable but the exhibits are mostly open-air. The official FAQ suggests about 1 hour for a quick visit and about 2 hours for a thorough one. From JR Abashiri Station the museum is about 4 km away: roughly 40 minutes on foot, about 7 minutes by car or taxi, or about 10 minutes by bus (check Abashiri Bus timetables); from Memanbetsu Airport take the bus to JR Abashiri Station and change to a local bus, as there is no direct airport bus to the museum. Parking is free (about 400 cars plus bus spaces). Same-day re-entry is allowed with the ticket, pets are not allowed except assistance dogs, and the site is sloped with some steps and barrier-free improvements.",
+  "notesJa": "開館時間は9:00〜17:00（入館受付は16:00まで）、休館日は12月31日と1月1日です。公式の基本情報ページに季節による開館時間の変更は記載されていないため、臨時変更は最新のお知らせを確認してください。屋外展示を中心とした傾斜地の資料館なので、冬は防寒と滑りにくい靴が必要です。公式FAQでは、短時間で回る場合は約1時間、じっくり見る場合は約2時間が目安とされています。JR網走駅から約4kmで、徒歩約40分、車・タクシー約7分、バス約10分です（網走バスの最新時刻表を確認）。女満別空港からはJR網走駅行きのバスに乗り、網走駅で路線バスに乗り換えます（空港から当館への直通バスはありません）。駐車場は無料で、乗用車約400台とバス用スペースがあります。当日に限り入場券提示で再入場可能で、補助犬を除くペットの同伴はできません。園内は傾斜があり、一部に段差やスロープがあります。",
+  "parking": "Free on-site parking at two lots on the grounds, with about 400 car spaces, bus bays and accessible spaces; the site is on a slope.",
+  "parkingJa": "敷地内の第1・第2駐車場は無料で、乗用車約400台、バス専用スペース、身障者用スペースがあります。敷地は傾斜地にあります。",
+  "openingHours": "09:00–17:00 (last admission 16:00); closed December 31 and January 1. No seasonal hours change is listed on the official basic-information page; check official notices for temporary changes.",
+  "openingHoursJa": "9:00〜17:00（最終入館16:00）。12月31日・1月1日休館。公式の基本情報ページに季節ごとの時間変更の記載はなく、臨時変更は最新のお知らせを確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.kangoku.jp/info/visit"
+  },
+  "content": {
+    "en": {
+      "name": "Abashiri Prison Museum",
+      "description": "Open-air historical museum displaying relocated and restored wooden buildings of the former Abashiri Prison on the Tenkyozan hillside beside Lake Abashiri.",
+      "highlights": [
+        "Preserved wooden prison buildings, including nationally designated cultural properties",
+        "About 1 hour for a quick visit or 2 hours at an unhurried pace",
+        "Free on-site parking for about 400 cars on the Tenkyozan hillside"
+      ],
+      "notes": "Opening hours are posted as 09:00–17:00 with last admission at 16:00, and the museum is closed December 31 and January 1; no seasonal hours change is listed on the official basic-information page, so check official notices for temporary changes. The grounds are an outdoor hillside site, so allow extra time and wear warm, slip-resistant footwear in winter; rain is manageable but the exhibits are mostly open-air. The official FAQ suggests about 1 hour for a quick visit and about 2 hours for a thorough one. From JR Abashiri Station the museum is about 4 km away: roughly 40 minutes on foot, about 7 minutes by car or taxi, or about 10 minutes by bus (check Abashiri Bus timetables); from Memanbetsu Airport take the bus to JR Abashiri Station and change to a local bus, as there is no direct airport bus to the museum. Parking is free (about 400 cars plus bus spaces). Same-day re-entry is allowed with the ticket, pets are not allowed except assistance dogs, and the site is sloped with some steps and barrier-free improvements.",
+      "parking": "Free on-site parking at two lots on the grounds, with about 400 car spaces, bus bays and accessible spaces; the site is on a slope.",
+      "openingHours": "09:00–17:00 (last admission 16:00); closed December 31 and January 1. No seasonal hours change is listed on the official basic-information page; check official notices for temporary changes."
+    },
+    "ja": {
+      "name": "博物館 網走監獄",
+      "description": "網走湖を見下ろす天都山の斜面に、旧網走刑務所の木造施設を移築・復原して保存公開する野外歴史博物館。重要文化財の舎房や見張所などを含みます。",
+      "highlights": [
+        "重要文化財を含む旧網走刑務所の木造建造物を保存公開",
+        "見学の目安は短時間で約1時間、じっくりで約2時間",
+        "天都山の敷地内に乗用車約400台の無料駐車場"
+      ],
+      "notes": "開館時間は9:00〜17:00（入館受付は16:00まで）、休館日は12月31日と1月1日です。公式の基本情報ページに季節による開館時間の変更は記載されていないため、臨時変更は最新のお知らせを確認してください。屋外展示を中心とした傾斜地の資料館なので、冬は防寒と滑りにくい靴が必要です。公式FAQでは、短時間で回る場合は約1時間、じっくり見る場合は約2時間が目安とされています。JR網走駅から約4kmで、徒歩約40分、車・タクシー約7分、バス約10分です（網走バスの最新時刻表を確認）。女満別空港からはJR網走駅行きのバスに乗り、網走駅で路線バスに乗り換えます（空港から当館への直通バスはありません）。駐車場は無料で、乗用車約400台とバス用スペースがあります。当日に限り入場券提示で再入場可能で、補助犬を除くペットの同伴はできません。園内は傾斜があり、一部に段差やスロープがあります。",
+      "parking": "敷地内の第1・第2駐車場は無料で、乗用車約400台、バス専用スペース、身障者用スペースがあります。敷地は傾斜地にあります。",
+      "openingHours": "9:00〜17:00（最終入館16:00）。12月31日・1月1日休館。公式の基本情報ページに季節ごとの時間変更の記載はなく、臨時変更は最新のお知らせを確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.kangoku.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/130713_Abashiri_Prison_Museum_Abashiri_Hokkaido_Japan01n.jpg/1280px-130713_Abashiri_Prison_Museum_Abashiri_Hokkaido_Japan01n.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/130713_Abashiri_Prison_Museum_Abashiri_Hokkaido_Japan01n.jpg/1280px-130713_Abashiri_Prison_Museum_Abashiri_Hokkaido_Japan01n.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "663highland, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:130713_Abashiri_Prison_Museum_Abashiri_Hokkaido_Japan01n.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Official FAQ gives about 1 hour for a quick visit and about 2 hours for a thorough visit of the outdoor museum."
+  },
+  "walkingMin": 90,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking between the outdoor prison buildings and exhibit halls on the sloped grounds."
+  },
+  "indoorPercent": 20,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 5,
+    "walkingIntensity": 4
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Outdoor hillside museum with several indoor exhibit buildings but walking between them in weather."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.8,
+    "couple": 8.6,
+    "summer": 8.8,
+    "winter": 8.6,
+    "rain": 7.2,
+    "food": 5.5,
+    "photography": 8.8,
+    "relaxation": 8.2,
+    "value": 8.8,
+    "uniqueness": 9.5
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.6,
+    "summer": 8.8,
+    "autumn": 8.8,
+    "winter": 8.2
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Open year-round on a posted daily schedule; late spring through autumn are milder for walking the grounds, while winter brings snow scenery and cold outdoor paths."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 1500,
+      "max": 1500
+    },
+    "scope": "general_entry",
+    "basis": "Official museum basic-information page lists ordinary adult admission at ¥1,500 (tax included); high school students ¥1,000, elementary and junior high school students ¥750; group, welfare and Abashiri citizen discounts are separate.",
+    "sourceUrls": ["https://www.kangoku.jp/info/visit"],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official museum access page states JR Abashiri Station is about 4 km from the museum: about 40 minutes on foot, about 7 minutes by car or taxi, or about 10 minutes by bus (check Abashiri Bus timetables).",
+    "walkingMinutes": 40,
+    "sourceUrls": ["https://www.kangoku.jp/info/visit"],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "abashiri-city",
+    "nearbyDestinationIds": [
+      "abashiri-city",
+      "abashiri-drift-ice-aurora",
+      "abashiri",
+      "shiretoko-national-park-hokkaido"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-523: added Abashiri Prison Museum as an Abashiri City museum sight with verified hours, adult admission, walking/bus access, free parking and winter/outdoor caveats.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.kangoku.jp/",
+        "title": "Abashiri Prison Museum official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kangoku.jp/info/visit",
+        "title": "Abashiri Prison Museum: basic information, hours, admission, access and parking",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kangoku.jp/faq",
+        "title": "Abashiri Prison Museum: FAQ",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kangoku.jp/info/facilities",
+        "title": "Abashiri Prison Museum: facilities and accessibility",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8D%9A%E7%89%A9%E9%A4%A8%E7%B6%B2%E8%B5%B0%E7%9B%A3%E7%8D%84",
+        "title": "Japanese Wikipedia: 博物館 網走監獄",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:130713_Abashiri_Prison_Museum_Abashiri_Hokkaido_Japan01n.jpg",
+        "title": "Wikimedia Commons: Abashiri Prison Museum",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.kangoku.jp/info/visit",
+          "title": "Abashiri Prison Museum: basic information",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.kangoku.jp/",
+          "title": "Abashiri Prison Museum official site",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.kangoku.jp/info/visit",
+          "title": "Abashiri Prison Museum: basic information and access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.kangoku.jp/faq",
+          "title": "Abashiri Prison Museum: FAQ",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.kangoku.jp/info/facilities",
+          "title": "Abashiri Prison Museum: facilities",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.kangoku.jp/info/visit",
+          "title": "Abashiri Prison Museum: basic information",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.kangoku.jp/info/visit",
+          "title": "Abashiri Prison Museum: basic information and admission",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=43.996766&mlon=144.229598#map=17/43.996766/144.229598",
+          "title": "OpenStreetMap coordinates for 博物館 網走監獄",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.kangoku.jp/info/visit",
+          "title": "Abashiri Prison Museum: address 網走市字呼人1-1",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.kangoku.jp/info/visit",
+          "title": "Abashiri Prison Museum: access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

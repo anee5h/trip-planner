@@ -1108,6 +1108,11 @@
       "category": "B",
       "action": "confidence-gated",
       "reason": "KAI-521/522 reviewed the open-walk comfort vector shared by Otaru Canal, Ueno Farm and Akiyoshidai Plateau (7/4/3). The shared vector is low-confidence editorial comfort evidence only; keep it confidence gated."
+    },
+    "comfort:8099d3b2b5aa": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-523 reviewed the indoor/covered-visit comfort vector shared by Furano Cheese Factory, Kushiro Washo Market, Karato Market and Matsue Vogel Park (7/8/2). The shared vector is low-confidence editorial comfort evidence only; keep it confidence gated."
     }
   }
 }

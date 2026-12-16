@@ -50,12 +50,22 @@
   },
   "collections": [],
   "relationships": {
-    "featuredDestinationIds": ["hakodate-night-view"],
-    "nearbyDestinationIds": ["sapporo-city", "otaru-city", "asahikawa-city"]
+    "featuredDestinationIds": [
+      "hakodate-night-view",
+      "goryokaku",
+      "hakodate-morning-market"
+    ],
+    "nearbyDestinationIds": [
+      "sapporo-city",
+      "onuma",
+      "hakodate-night-view",
+      "goryokaku",
+      "hakodate-morning-market"
+    ]
   },
   "walkingIntensity": "high",
   "recommendedVisitHours": {
-    "min": 7,
+    "min": 8,
     "max": 12
   },
   "businessHours": "Open access",
@@ -71,7 +81,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance major, 1 children, metro=false"
+    "basis": "hub exploration window: importance major, 3 children, metro=false"
   },
   "walkingMetadata": {
     "method": "model",

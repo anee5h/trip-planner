@@ -1,0 +1,340 @@
+{
+  "id": "hakodate-morning-market",
+  "name": "Hakodate Morning Market",
+  "nameJa": "函館朝市",
+  "aliases": [
+    "函館朝市",
+    "はこだてあさいち",
+    "Hakodate Asaichi",
+    "Hakodate Asa-ichi",
+    "Asaichi",
+    "函館朝市ひろば"
+  ],
+  "prefecture": "Hokkaido",
+  "region": "Hokkaido",
+  "kind": "market",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Hokkaido:hakodate",
+  "coordinates": {
+    "lat": 41.772239,
+    "lng": 140.724817
+  },
+  "categories": ["Food", "Market", "Seafood", "Shopping", "Morning Market"],
+  "tags": [
+    "Hakodate Morning Market",
+    "函館朝市",
+    "Hakodate",
+    "Hokkaido",
+    "Market",
+    "Seafood",
+    "Morning Market",
+    "Food"
+  ],
+  "description": "A roughly 3-hectare morning market area beside JR Hakodate Station, where about 250 shops sell Hakodate seafood, produce and souvenirs and restaurants serve seafood rice bowls.",
+  "highlights": [
+    "About 250 shops across a 3-hectare area near JR Hakodate Station",
+    "Seasonal seafood, crab, salmon, produce and seafood rice bowls",
+    "About 1 minute on foot from JR Hakodate Station; hours vary by shop"
+  ],
+  "notes": "The market is an open shopping area with hours that vary by shop: the official site posts January–April 06:00 to after 14:00 and May–December 05:00 to after 14:00, open year-round but shop-dependent. Individual meals, purchases and parking are separate; there is no admission ticket. Access is about 1 minute on foot from JR Hakodate Station or about 2 minutes from the Hakodate Station tram stop; the airport shuttle takes about 20 minutes to the Hakodate Station bus terminal and the ferry terminal shuttle about 30 minutes, followed by about 2 minutes on foot. Parking is available for about 350 cars around the market and nearby; the posted rate is ¥100 per 20 minutes, with 60 minutes free when spending ¥2,200 or more at one member shop (offers cannot be combined across shops). Look for the recommended-shop mark at federation member shops.",
+  "notesJa": "店舗ごとに営業時間が異なり、公式サイトでは1月〜4月が6:00〜14:00過ぎ、5月〜12月が5:00〜14:00過ぎ、年中無休（店舗により異なる）と案内されています。見学は無料で入場券はなく、食事・買い物・駐車場は別料金です。アクセスはJR函館駅から徒歩約1分、函館駅前電停から徒歩約2分。空港シャトルバスは函館駅前バスターミナルまで約20分、フェリーターミナルからのシャトルは約30分で、いずれも徒歩約2分です。朝市駐車場・駅前駐車場など周辺に約350台を収容し、通常20分100円、連合会加盟店で1店舗2,200円以上利用すると60分無料（複数店舗の合算は不可）です。連合会加盟店では推奨店マークが目印です。",
+  "parking": "About 350 cars around the market, including the station-front and market lots; posted rate ¥100 per 20 minutes, with 60 minutes free for spending ¥2,200 or more at one federation member shop (cannot be combined across shops).",
+  "parkingJa": "朝市駐車場・駅前駐車場など周辺に約350台。通常20分100円で、連合会加盟店1店舗で2,200円以上利用すると60分無料（複数店舗の合算不可）。",
+  "openingHours": "January–April 06:00–after 14:00; May–December 05:00–after 14:00; hours vary by shop. Open year-round but individual shops may differ.",
+  "openingHoursJa": "1月〜4月 6:00〜14:00過ぎ、5月〜12月 5:00〜14:00過ぎ。店舗ごとに営業時間が異なります。年中無休（店舗により異なる）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.hakodate-asaichi.com/about/"
+  },
+  "content": {
+    "en": {
+      "name": "Hakodate Morning Market",
+      "description": "A roughly 3-hectare morning market area beside JR Hakodate Station, where about 250 shops sell Hakodate seafood, produce and souvenirs and restaurants serve seafood rice bowls.",
+      "highlights": [
+        "About 250 shops across a 3-hectare area near JR Hakodate Station",
+        "Seasonal seafood, crab, salmon, produce and seafood rice bowls",
+        "About 1 minute on foot from JR Hakodate Station; hours vary by shop"
+      ],
+      "notes": "The market is an open shopping area with hours that vary by shop: the official site posts January–April 06:00 to after 14:00 and May–December 05:00 to after 14:00, open year-round but shop-dependent. Individual meals, purchases and parking are separate; there is no admission ticket. Access is about 1 minute on foot from JR Hakodate Station or about 2 minutes from the Hakodate Station tram stop; the airport shuttle takes about 20 minutes to the Hakodate Station bus terminal and the ferry terminal shuttle about 30 minutes, followed by about 2 minutes on foot. Parking is available for about 350 cars around the market and nearby; the posted rate is ¥100 per 20 minutes, with 60 minutes free when spending ¥2,200 or more at one member shop (offers cannot be combined across shops). Look for the recommended-shop mark at federation member shops.",
+      "parking": "About 350 cars around the market, including the station-front and market lots; posted rate ¥100 per 20 minutes, with 60 minutes free for spending ¥2,200 or more at one federation member shop (cannot be combined across shops).",
+      "openingHours": "January–April 06:00–after 14:00; May–December 05:00–after 14:00; hours vary by shop. Open year-round but individual shops may differ."
+    },
+    "ja": {
+      "name": "函館朝市",
+      "description": "JR函館駅前すぐに広がる約3ヘクタールの朝市エリア。約250店舗が海産物や農産物、お土産を販売し、食堂では海鮮丼など函館らしい朝ごはんを楽しめます。",
+      "highlights": [
+        "JR函館駅前の約3ヘクタールに約250店舗が集まる朝市",
+        "函館の海産物やカニ・鮭、農産物、海鮮丼",
+        "JR函館駅から徒歩約1分、店舗ごとに営業時間が異なる"
+      ],
+      "notes": "店舗ごとに営業時間が異なり、公式サイトでは1月〜4月が6:00〜14:00過ぎ、5月〜12月が5:00〜14:00過ぎ、年中無休（店舗により異なる）と案内されています。見学は無料で入場券はなく、食事・買い物・駐車場は別料金です。アクセスはJR函館駅から徒歩約1分、函館駅前電停から徒歩約2分。空港シャトルバスは函館駅前バスターミナルまで約20分、フェリーターミナルからのシャトルは約30分で、いずれも徒歩約2分です。朝市駐車場・駅前駐車場など周辺に約350台を収容し、通常20分100円、連合会加盟店で1店舗2,200円以上利用すると60分無料（複数店舗の合算は不可）です。連合会加盟店では推奨店マークが目印です。",
+      "parking": "朝市駐車場・駅前駐車場など周辺に約350台。通常20分100円で、連合会加盟店1店舗で2,200円以上利用すると60分無料（複数店舗の合算不可）。",
+      "openingHours": "1月〜4月 6:00〜14:00過ぎ、5月〜12月 5:00〜14:00過ぎ。店舗ごとに営業時間が異なります。年中無休（店舗により異なる）。"
+    }
+  },
+  "officialWebsite": "https://www.hakodate-asaichi.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Hakodate_Asaichi_Hokkaido_Japan08s3.jpg/1280px-Hakodate_Asaichi_Hokkaido_Japan08s3.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Hakodate_Asaichi_Hokkaido_Japan08s3.jpg/1280px-Hakodate_Asaichi_Hokkaido_Japan08s3.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "663highland, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hakodate_Asaichi_Hokkaido_Japan08s3.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for walking the market streets and having a seafood breakfast or early lunch."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for strolling the roughly 3-hectare market area and nearby station blocks."
+  },
+  "indoorPercent": 55,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 6,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Partly covered market stalls and restaurants with open street sections near the station."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.4,
+    "couple": 8.3,
+    "summer": 8.4,
+    "winter": 8.2,
+    "rain": 6.8,
+    "food": 9.3,
+    "photography": 7.8,
+    "relaxation": 7.3,
+    "value": 8.7,
+    "uniqueness": 8.4
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.4,
+    "summer": 8.5,
+    "autumn": 8.6,
+    "winter": 8.2
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Open year-round; seafood and crab are highlights in winter, while summer and autumn offer different catches."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Hakodate Morning Market pages describe the market as an open shopping and dining area with no single admission ticket; individual meals and purchases are separate, and parking is paid with a shop-spend validation.",
+    "sourceUrls": [
+      "https://www.hakodate-asaichi.com/",
+      "https://www.hakodate-asaichi.com/about/",
+      "https://www.hakodate-asaichi.com/access/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Meals and shopping at individual shops (prices vary)",
+        "sourceUrl": "https://www.hakodate-asaichi.com/about/"
+      },
+      {
+        "name": "Market parking (¥100 per 20 minutes; 60 minutes free with ¥2,200+ purchase at one member shop)",
+        "sourceUrl": "https://www.hakodate-asaichi.com/access/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official market access page states about 1 minute on foot from JR Hakodate Station (JR函館駅より徒歩約1分) and about 2 minutes on foot from the Hakodate Station tram stop (函館駅前電停より徒歩約2分).",
+    "walkingMinutes": 1,
+    "sourceUrls": ["https://www.hakodate-asaichi.com/access/"],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "hakodate-city",
+    "nearbyDestinationIds": [
+      "hakodate-city",
+      "hakodate-night-view",
+      "goryokaku",
+      "onuma"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-523: added Hakodate Morning Market as a Hakodate City market sight with official hours/shop caveat, open-area admission scope, station/tram walking evidence and parking notes.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.hakodate-asaichi.com/",
+        "title": "Hakodate Morning Market official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.hakodate-asaichi.com/about/",
+        "title": "Hakodate Morning Market: about, hours and shops",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.hakodate-asaichi.com/access/",
+        "title": "Hakodate Morning Market: access and parking",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E6%9C%9D%E5%B8%82",
+        "title": "Japanese Wikipedia: 函館朝市",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Hakodate_Asaichi_Hokkaido_Japan08s3.jpg",
+        "title": "Wikimedia Commons: Hakodate Morning Market",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.hakodate-asaichi.com/about/",
+          "title": "Hakodate Morning Market: about",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.hakodate-asaichi.com/",
+          "title": "Hakodate Morning Market official site",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.hakodate-asaichi.com/about/",
+          "title": "Hakodate Morning Market: about and hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.hakodate-asaichi.com/access/",
+          "title": "Hakodate Morning Market: access and parking",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.hakodate-asaichi.com/about/",
+          "title": "Hakodate Morning Market: about and hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.hakodate-asaichi.com/access/",
+          "title": "Hakodate Morning Market: hours",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.hakodate-asaichi.com/about/",
+          "title": "Hakodate Morning Market: about",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.hakodate-asaichi.com/access/",
+          "title": "Hakodate Morning Market: access and parking",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.hakodate-asaichi.com/access/",
+          "title": "Hakodate Morning Market: address 函館市若松町9-19",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=41.772239&mlon=140.724817#map=17/41.772239/140.724817",
+          "title": "OpenStreetMap coordinates for 函館朝市",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.hakodate-asaichi.com/access/",
+          "title": "Hakodate Morning Market: access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

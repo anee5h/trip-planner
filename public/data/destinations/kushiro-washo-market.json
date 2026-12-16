@@ -1,0 +1,359 @@
+{
+  "id": "kushiro-washo-market",
+  "name": "Kushiro Washo Market",
+  "nameJa": "釧路和商市場",
+  "aliases": [
+    "釧路和商市場",
+    "和商市場",
+    "わしょういちば",
+    "Washo Market",
+    "Kushiro Washo Ichiba",
+    "釧路和商協同組合"
+  ],
+  "prefecture": "Hokkaido",
+  "region": "Hokkaido",
+  "kind": "market",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Hokkaido:kushiro",
+  "coordinates": {
+    "lat": 42.989329,
+    "lng": 144.379879
+  },
+  "categories": ["Food", "Market", "Seafood", "Shopping", "Local Food"],
+  "tags": [
+    "Kushiro Washo Market",
+    "釧路和商市場",
+    "和商市場",
+    "Kushiro",
+    "Hokkaido",
+    "Market",
+    "Seafood",
+    "Kattedon",
+    "Local Food",
+    "Shopping"
+  ],
+  "description": "Kushiro's historic public market, founded in 1954, with about 50 stalls selling fresh fish, crab, dried seafood, produce and prepared foods, and the make-your-own Kattedon seafood bowl experience.",
+  "highlights": [
+    "About 50 shops selling fresh seafood, crab, produce and local foods",
+    "Kattedon: buy a bowl of rice, then choose seafood toppings from participating stalls",
+    "About 5 minutes on foot from JR Kushiro Station"
+  ],
+  "notes": "Officially posted market hours are 08:00–17:00, with Sundays closed except occasional temporary openings; check the day's business notice on the official site before visiting, and note that individual shops and eateries sell separately. The market is free to enter; Kattedon requires buying rice and choosing toppings from participating shops, and meals and shopping are paid separately. Parking is available at the underground lot (first 2 hours free, then ¥110 per 30 minutes) and the Kushiro Station West Shopping Street lot (first 30 minutes free, then ¥110 per 30 minutes); large buses and campervans need a reservation. General visitors may take photos freely; media need permission from the second-floor office. From JR Kushiro Station and the station bus terminal it is about 5 minutes on foot or 2 minutes by car, and the airport bus to Kushiro Station takes about 45 minutes.",
+  "notesJa": "公式の営業時間は8:00〜17:00で、日曜定休（臨時営業あり）。最新の「本日の営業のおしらせ」を確認してから訪れてください。店舗や飲食はそれぞれ別料金です。市場の見学は無料で、勝手丼はご飯と好きなネタを各店で購入して作ります。駐車場は地下駐車場（最初の2時間無料、以降30分110円）と釧路駅西商店街駐車場（最初の30分無料、以降30分110円）を利用でき、大型バス・キャンピングカーは事前予約が必要です。一般客の写真撮影は自由で、取材は2階事務局の許可が必要です。JR釧路駅・駅前バスターミナルから徒歩約5分、車で約2分、空港連絡バスは釧路駅まで約45分です。",
+  "parking": "Underground parking first 2 hours free, then ¥110 per 30 minutes; Kushiro Station West Shopping Street lot first 30 minutes free, then ¥110 per 30 minutes. Large buses and campervans require a reservation (¥600 per hour; overnight ¥3,000).",
+  "parkingJa": "地下駐車場は最初の2時間無料、以降30分110円。釧路駅西商店街駐車場は最初の30分無料、以降30分110円。大型バス・キャンピングカーは事前予約制（1時間600円、宿泊3,000円）。",
+  "openingHours": "08:00–17:00; closed Sundays (occasional temporary openings); check the official daily business notice, as individual shops sell separately.",
+  "openingHoursJa": "8:00〜17:00、日曜定休（臨時営業あり）。店舗ごとの営業は異なるため、公式の本日の営業案内を確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.washoichiba.com/access/"
+  },
+  "content": {
+    "en": {
+      "name": "Kushiro Washo Market",
+      "description": "Kushiro's historic public market, founded in 1954, with about 50 stalls selling fresh fish, crab, dried seafood, produce and prepared foods, and the make-your-own Kattedon seafood bowl experience.",
+      "highlights": [
+        "About 50 shops selling fresh seafood, crab, produce and local foods",
+        "Kattedon: buy a bowl of rice, then choose seafood toppings from participating stalls",
+        "About 5 minutes on foot from JR Kushiro Station"
+      ],
+      "notes": "Officially posted market hours are 08:00–17:00, with Sundays closed except occasional temporary openings; check the day's business notice on the official site before visiting, and note that individual shops and eateries sell separately. The market is free to enter; Kattedon requires buying rice and choosing toppings from participating shops, and meals and shopping are paid separately. Parking is available at the underground lot (first 2 hours free, then ¥110 per 30 minutes) and the Kushiro Station West Shopping Street lot (first 30 minutes free, then ¥110 per 30 minutes); large buses and campervans need a reservation. General visitors may take photos freely; media need permission from the second-floor office. From JR Kushiro Station and the station bus terminal it is about 5 minutes on foot or 2 minutes by car, and the airport bus to Kushiro Station takes about 45 minutes.",
+      "parking": "Underground parking first 2 hours free, then ¥110 per 30 minutes; Kushiro Station West Shopping Street lot first 30 minutes free, then ¥110 per 30 minutes. Large buses and campervans require a reservation (¥600 per hour; overnight ¥3,000).",
+      "openingHours": "08:00–17:00; closed Sundays (occasional temporary openings); check the official daily business notice, as individual shops sell separately."
+    },
+    "ja": {
+      "name": "釧路和商市場",
+      "description": "1954年創業の釧路を代表する市民の台所。鮮魚やカニ、塩干物、青果、精肉、総菜など約50店舗が並び、ご飯と好きな海鮮のネタを選んで自分だけの「勝手丼」を作れます。",
+      "highlights": [
+        "鮮魚・カニ・塩干物・青果・総菜など約50店舗が集う市場",
+        "ご飯を購入して好きなネタを選ぶ「勝手丼」",
+        "JR釧路駅から徒歩約5分"
+      ],
+      "notes": "公式の営業時間は8:00〜17:00で、日曜定休（臨時営業あり）。最新の「本日の営業のおしらせ」を確認してから訪れてください。店舗や飲食はそれぞれ別料金です。市場の見学は無料で、勝手丼はご飯と好きなネタを各店で購入して作ります。駐車場は地下駐車場（最初の2時間無料、以降30分110円）と釧路駅西商店街駐車場（最初の30分無料、以降30分110円）を利用でき、大型バス・キャンピングカーは事前予約が必要です。一般客の写真撮影は自由で、取材は2階事務局の許可が必要です。JR釧路駅・駅前バスターミナルから徒歩約5分、車で約2分、空港連絡バスは釧路駅まで約45分です。",
+      "parking": "地下駐車場は最初の2時間無料、以降30分110円。釧路駅西商店街駐車場は最初の30分無料、以降30分110円。大型バス・キャンピングカーは事前予約制（1時間600円、宿泊3,000円）。",
+      "openingHours": "8:00〜17:00、日曜定休（臨時営業あり）。店舗ごとの営業は異なるため、公式の本日の営業案内を確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.washoichiba.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Washo.JPG/1280px-Washo.JPG",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Washo.JPG/1280px-Washo.JPG",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Asasa198, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washo.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for browsing the roughly 50 stalls and building or eating a Kattedon bowl."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking through the market aisles and the nearby station area."
+  },
+  "indoorPercent": 85,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 8,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Mostly covered indoor market arcade with compact walking and nearby parking."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.2,
+    "summer": 8.3,
+    "winter": 8.6,
+    "rain": 7.8,
+    "food": 9.4,
+    "photography": 7.6,
+    "relaxation": 7.2,
+    "value": 8.8,
+    "uniqueness": 8.5
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.4,
+    "summer": 8.3,
+    "autumn": 8.7,
+    "winter": 8.8
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Open year-round; winter brings crab and seafood, while summer and autumn offer other catches."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Washo Market pages describe the market as a public shopping arcade with no admission ticket; individual shop purchases, Kattedon ingredients and meals are separate paid components, and parking is free only for the posted initial period.",
+    "sourceUrls": [
+      "https://www.washoichiba.com/",
+      "https://www.washoichiba.com/info/",
+      "https://www.washoichiba.com/access/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Kattedon ingredients and meals at individual shops/restaurants (prices vary)",
+        "sourceUrl": "https://www.washoichiba.com/info/"
+      },
+      {
+        "name": "Parking after the free period (underground ¥110/30 min after 2 hours; west lot ¥110/30 min after 30 minutes)",
+        "sourceUrl": "https://www.washoichiba.com/access/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official Washo Market access page states about 5 minutes on foot from JR Kushiro Station and the Kushiro Station bus terminal (徒歩で約5分; 車で約2分).",
+    "walkingMinutes": 5,
+    "sourceUrls": ["https://www.washoichiba.com/access/"],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "kushiro-city",
+    "nearbyDestinationIds": [
+      "kushiro-city",
+      "kushiro-marsh-observatory",
+      "kushiro-shitsugen"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-523: added Kushiro Washo Market as a Kushiro City market sight with verified market hours and Sunday caveat, open-area admission scope, Kattedon/meal separation and walking/parking access.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.washoichiba.com/",
+        "title": "Kushiro Washo Market official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.washoichiba.com/info/",
+        "title": "Kushiro Washo Market: market information",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.washoichiba.com/access/",
+        "title": "Kushiro Washo Market: access and parking",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.washoichiba.com/history/",
+        "title": "Kushiro Washo Market: history",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%87%A7%E8%B7%AF%E5%92%8C%E5%95%86%E5%B8%82%E5%A0%B4",
+        "title": "Japanese Wikipedia: 釧路和商市場",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Washo.JPG",
+        "title": "Wikimedia Commons: Washo Market",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.washoichiba.com/info/",
+          "title": "Kushiro Washo Market: market information",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.washoichiba.com/history/",
+          "title": "Kushiro Washo Market: history",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.washoichiba.com/",
+          "title": "Kushiro Washo Market official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.washoichiba.com/info/",
+          "title": "Kushiro Washo Market: market information",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.washoichiba.com/access/",
+          "title": "Kushiro Washo Market: access and parking",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.washoichiba.com/access/",
+          "title": "Kushiro Washo Market: access and hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.washoichiba.com/info/",
+          "title": "Kushiro Washo Market: market information",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.washoichiba.com/",
+          "title": "Kushiro Washo Market official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.washoichiba.com/info/",
+          "title": "Kushiro Washo Market: market information",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.washoichiba.com/access/",
+          "title": "Kushiro Washo Market: parking",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.washoichiba.com/access/",
+          "title": "Kushiro Washo Market: address 釧路市黒金町13丁目25",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=42.989329&mlon=144.379879#map=17/42.989329/144.379879",
+          "title": "OpenStreetMap coordinates for 和商市場",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.washoichiba.com/access/",
+          "title": "Kushiro Washo Market: access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

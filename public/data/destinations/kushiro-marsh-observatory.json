@@ -1,0 +1,334 @@
+{
+  "id": "kushiro-marsh-observatory",
+  "name": "Kushiro Marsh Observatory",
+  "nameJa": "釧路市湿原展望台",
+  "aliases": [
+    "釧路市湿原展望台",
+    "くしろししつげんてんぼうだい",
+    "Kushiro City Marsh Observatory",
+    "Kushiro Shitsugen Observatory",
+    "Kushiro-shi Shitsugen Tembodai",
+    "釧路湿原展望台"
+  ],
+  "prefecture": "Hokkaido",
+  "region": "Hokkaido",
+  "kind": "observation",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Hokkaido:kushiro",
+  "coordinates": {
+    "lat": 43.073896,
+    "lng": 144.320606
+  },
+  "categories": ["Scenery", "Nature", "Observation", "Museum", "Photography"],
+  "tags": [
+    "Kushiro Marsh Observatory",
+    "釧路市湿原展望台",
+    "Kushiro",
+    "Hokkaido",
+    "Kushiro Marsh",
+    "Wetland",
+    "Observation",
+    "Boardwalk",
+    "Wildlife"
+  ],
+  "description": "Municipal observatory and exhibition facility on the western edge of Kushiro Marsh, with a yachibozu-inspired building, marsh displays, an upper observation room and rooftop, and a boardwalk trail to a satellite lookout.",
+  "highlights": [
+    "Third-floor observation room and rooftop views across Kushiro Marsh",
+    "Marsh diorama and wildlife exhibits on the paid second floor; ground-floor shop and restaurant are free",
+    "About 2.5 km boardwalk loop to a satellite observatory, with roughly 1 km barrier-free"
+  ],
+  "notes": "The observatory is open year-round: April–September 08:30–18:00 and October–March 09:00–17:00, closed December 31–January 3. The ground-floor shop and restaurant are free to enter; the paid exhibition, observation room and rooftop use the general admission ticket (adult ¥480, high school ¥250, elementary/junior high ¥120; annual pass and discounts separate). The roughly 2.5 km boardwalk trail starts at the observatory and reaches a satellite observatory in about 1 hour; about 1 km on the clockwise side is barrier-free. The trail is outdoors and can be wet, snowy or icy, so wear suitable footwear and check weather and trail conditions before setting out; the observatory building is a rain-friendly fallback. Parking is available (about 108 cars, 7 large buses and 3 accessible spaces). From JR Kushiro Station it is about 30 minutes by car; Akan Bus Tsurui or Hororo line services stop at Shitsugen Tembodai bus stop about 1 minute on foot, but check current timetables and fares.",
+  "notesJa": "通年開館で、4月〜9月は8:30〜18:00、10月〜3月は9:00〜17:00、12月31日〜1月3日休館です。1階のショップとレストランは入場無料で、2階の有料展示や展望室・屋上は入館料（大人480円、高校生250円、小・中学生120円、年間パスポートや割引制度は別）が必要です。展望台を起点とする約2.5kmの遊歩道は一周約1時間で、途中にサテライト展望台があり、右回りの約1kmはバリアフリーです。屋外の木道は雨や雪・凍結で滑りやすいため、歩きやすい靴と最新の天候・遊歩道情報を確認してください。屋内施設は雨天時の代替にもなります。駐車場は普通車約108台・大型バス7台・身障者用3台があります。JR釧路駅から車で約30分、阿寒バス鶴居線・幌呂線の「湿原展望台」バス停下車徒歩約1分ですが、最新の時刻表と運賃を確認してください。",
+  "parking": "Free parking on site for about 108 cars, 7 large buses and 3 accessible spaces.",
+  "parkingJa": "敷地内に無料駐車場があり、普通車約108台、大型バス7台、身障者用3台分があります。",
+  "openingHours": "April–September 08:30–18:00; October–March 09:00–17:00; closed December 31–January 3.",
+  "openingHoursJa": "4月〜9月 8:30〜18:00、10月〜3月 9:00〜17:00、12月31日〜1月3日休館。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.kushiro-shitsugen-np.jp/tenbou/shitugen/"
+  },
+  "content": {
+    "en": {
+      "name": "Kushiro Marsh Observatory",
+      "description": "Municipal observatory and exhibition facility on the western edge of Kushiro Marsh, with a yachibozu-inspired building, marsh displays, an upper observation room and rooftop, and a boardwalk trail to a satellite lookout.",
+      "highlights": [
+        "Third-floor observation room and rooftop views across Kushiro Marsh",
+        "Marsh diorama and wildlife exhibits on the paid second floor; ground-floor shop and restaurant are free",
+        "About 2.5 km boardwalk loop to a satellite observatory, with roughly 1 km barrier-free"
+      ],
+      "notes": "The observatory is open year-round: April–September 08:30–18:00 and October–March 09:00–17:00, closed December 31–January 3. The ground-floor shop and restaurant are free to enter; the paid exhibition, observation room and rooftop use the general admission ticket (adult ¥480, high school ¥250, elementary/junior high ¥120; annual pass and discounts separate). The roughly 2.5 km boardwalk trail starts at the observatory and reaches a satellite observatory in about 1 hour; about 1 km on the clockwise side is barrier-free. The trail is outdoors and can be wet, snowy or icy, so wear suitable footwear and check weather and trail conditions before setting out; the observatory building is a rain-friendly fallback. Parking is available (about 108 cars, 7 large buses and 3 accessible spaces). From JR Kushiro Station it is about 30 minutes by car; Akan Bus Tsurui or Hororo line services stop at Shitsugen Tembodai bus stop about 1 minute on foot, but check current timetables and fares.",
+      "parking": "Free parking on site for about 108 cars, 7 large buses and 3 accessible spaces.",
+      "openingHours": "April–September 08:30–18:00; October–March 09:00–17:00; closed December 31–January 3."
+    },
+    "ja": {
+      "name": "釧路市湿原展望台",
+      "description": "釧路湿原西側の高台にある釧路市の展望・展示施設。湿原に生えるヤチボウズをモチーフにした建物で、湿原のジオラマや動植物の展示、最上階の展望室・屋上からの眺望、サテライト展望台へ至る木道散策を楽しめます。",
+      "highlights": [
+        "3階展望室と屋上から釧路湿原の広がりを一望",
+        "2階の有料展示は湿原のジオラマや動植物を紹介（1階のショップ・レストランは無料）",
+        "サテライト展望台へ至る約2.5kmの木道、右回り約1kmはバリアフリー"
+      ],
+      "notes": "通年開館で、4月〜9月は8:30〜18:00、10月〜3月は9:00〜17:00、12月31日〜1月3日休館です。1階のショップとレストランは入場無料で、2階の有料展示や展望室・屋上は入館料（大人480円、高校生250円、小・中学生120円、年間パスポートや割引制度は別）が必要です。展望台を起点とする約2.5kmの遊歩道は一周約1時間で、途中にサテライト展望台があり、右回りの約1kmはバリアフリーです。屋外の木道は雨や雪・凍結で滑りやすいため、歩きやすい靴と最新の天候・遊歩道情報を確認してください。屋内施設は雨天時の代替にもなります。駐車場は普通車約108台・大型バス7台・身障者用3台があります。JR釧路駅から車で約30分、阿寒バス鶴居線・幌呂線の「湿原展望台」バス停下車徒歩約1分ですが、最新の時刻表と運賃を確認してください。",
+      "parking": "敷地内に無料駐車場があり、普通車約108台、大型バス7台、身障者用3台分があります。",
+      "openingHours": "4月〜9月 8:30〜18:00、10月〜3月 9:00〜17:00、12月31日〜1月3日休館。"
+    }
+  },
+  "officialWebsite": "https://www.kushiro-shitsugen-np.jp/tenbou/shitugen/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Kushiro_Marsh_Wetland_Hokkaido_Panorama_2014.png/1280px-Kushiro_Marsh_Wetland_Hokkaido_Panorama_2014.png",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Kushiro_Marsh_Wetland_Hokkaido_Panorama_2014.png/1280px-Kushiro_Marsh_Wetland_Hokkaido_Panorama_2014.png",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "attribution": "Kzaral, CC BY 2.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kushiro_Marsh_Wetland_Hokkaido_Panorama_2014.png"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Official boardwalk guide gives about 1 hour for the trail; editorial estimate adds 30–90 minutes for the exhibition and observation room."
+  },
+  "walkingMin": 90,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for the exhibition and the roughly 2.5 km boardwalk loop to the satellite observatory."
+  },
+  "indoorPercent": 40,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 6,
+    "walkingIntensity": 4
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Indoor exhibition and observation floors plus an exposed outdoor boardwalk across wet marshland."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.6,
+    "couple": 8.8,
+    "summer": 8.8,
+    "winter": 7.4,
+    "rain": 6.2,
+    "food": 6,
+    "photography": 8.8,
+    "relaxation": 8.6,
+    "value": 8.6,
+    "uniqueness": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 7.8,
+    "summer": 9,
+    "autumn": 8.8,
+    "winter": 6.2
+  },
+  "bestMonths": [5, 6, 7, 8, 9, 10],
+  "bestSeason": "Summer & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Open year-round, with green marsh and boardwalk walking best from late spring through autumn; winter offers snowy views but icy trails."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 480,
+      "max": 480
+    },
+    "scope": "general_entry",
+    "basis": "Kushiro Marsh National Park Liaison Council and Kushiro tourism official pages list adult admission ¥480 per visit (high school ¥250, elementary/junior high ¥120); annual pass, group and resident/disability exemptions are separate. The ground-floor shop and restaurant are free; the paid ticket covers the second-floor exhibition, observation room and rooftop.",
+    "sourceUrls": [
+      "https://www.kushiro-shitsugen-np.jp/tenbou/shitugen/",
+      "https://ja.kushiro-lakeakan.com/things_to_do/3639/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Kushiro Marsh National Park Liaison Council and Kushiro tourism pages place the observatory about 30 minutes by car from JR Kushiro Station (about 18 minutes by car from Kushiro Airport); Akan Bus Tsurui/Hororo line services stop at Shitsugen Tembodai bus stop about 1 minute on foot, but no single adult fare or station walking time is published on the reviewed pages, so local transport is unavailable."
+  },
+  "relationships": {
+    "parentDestinationId": "kushiro-city",
+    "nearbyDestinationIds": [
+      "kushiro-city",
+      "kushiro-washo-market",
+      "kushiro-shitsugen",
+      "akan-mashu"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-523: added Kushiro Marsh Observatory as a Kushiro City observation/museum sight with verified seasonal hours, adult admission, boardwalk trail and weather caveats, parking and bus-stop access.",
+    "sources": [
+      {
+        "type": "government",
+        "url": "https://www.kushiro-shitsugen-np.jp/tenbou/shitugen/",
+        "title": "Kushiro Marsh National Park Liaison Council: 釧路市湿原展望台",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://www.kushiro-shitsugen-np.jp/sansaku/shitugentembo/",
+        "title": "Kushiro Marsh National Park Liaison Council: 釧路市湿原展望台の遊歩道",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://ja.kushiro-lakeakan.com/things_to_do/3639/",
+        "title": "Kushiro/Lake Akan official tourism site: 釧路市湿原展望台",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Kushiro_Marsh_Wetland_Hokkaido_Panorama_2014.png",
+        "title": "Wikimedia Commons: Kushiro Marsh panorama",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "government",
+          "url": "https://www.kushiro-shitsugen-np.jp/tenbou/shitugen/",
+          "title": "Kushiro Marsh National Park Liaison Council: 釧路市湿原展望台",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://ja.kushiro-lakeakan.com/things_to_do/3639/",
+          "title": "Kushiro/Lake Akan official tourism site: 釧路市湿原展望台",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "government",
+          "url": "https://www.kushiro-shitsugen-np.jp/tenbou/shitugen/",
+          "title": "Kushiro Marsh National Park Liaison Council: 釧路市湿原展望台",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.kushiro-shitsugen-np.jp/sansaku/shitugentembo/",
+          "title": "Kushiro Marsh National Park Liaison Council: boardwalk trail",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://ja.kushiro-lakeakan.com/things_to_do/3639/",
+          "title": "Kushiro/Lake Akan official tourism site: 釧路市湿原展望台",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "government",
+          "url": "https://www.kushiro-shitsugen-np.jp/tenbou/shitugen/",
+          "title": "Kushiro Marsh National Park Liaison Council: hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://ja.kushiro-lakeakan.com/things_to_do/3639/",
+          "title": "Kushiro/Lake Akan official tourism site: hours",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "government",
+          "url": "https://www.kushiro-shitsugen-np.jp/tenbou/shitugen/",
+          "title": "Kushiro Marsh National Park Liaison Council: admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://ja.kushiro-lakeakan.com/things_to_do/3639/",
+          "title": "Kushiro/Lake Akan official tourism site: admission",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://ja.kushiro-lakeakan.com/things_to_do/3639/",
+          "title": "Kushiro/Lake Akan official tourism site: address 釧路市北斗6-11",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=43.073896&mlon=144.320606#map=17/43.073896/144.320606",
+          "title": "OpenStreetMap coordinates for 釧路市湿原展望台",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "government",
+          "url": "https://www.kushiro-shitsugen-np.jp/tenbou/shitugen/",
+          "title": "Kushiro Marsh National Park Liaison Council: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://ja.kushiro-lakeakan.com/things_to_do/3639/",
+          "title": "Kushiro/Lake Akan official tourism site: access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

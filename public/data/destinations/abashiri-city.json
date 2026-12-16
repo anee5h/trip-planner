@@ -55,8 +55,18 @@
   },
   "collections": [],
   "relationships": {
-    "featuredDestinationIds": [],
-    "nearbyDestinationIds": ["sapporo-city", "otaru-city", "hakodate-city"]
+    "featuredDestinationIds": [
+      "abashiri-prison-museum",
+      "abashiri-drift-ice-aurora"
+    ],
+    "nearbyDestinationIds": [
+      "shiretoko-national-park-hokkaido",
+      "asahikawa-city",
+      "kushiro-city",
+      "abashiri",
+      "abashiri-prison-museum",
+      "abashiri-drift-ice-aurora"
+    ]
   },
   "walkingIntensity": "high",
   "recommendedVisitHours": {
@@ -82,7 +92,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance notable, 0 children, metro=false"
+    "basis": "hub exploration window: importance notable, 2 children, metro=false"
   },
   "walkingMetadata": {
     "method": "model",
