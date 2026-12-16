@@ -1,0 +1,349 @@
+{
+  "id": "minatopia-niigata-history-museum",
+  "name": "Minatopia Niigata City History Museum",
+  "nameJa": "新潟市歴史博物館 みなとぴあ",
+  "aliases": [
+    "新潟市歴史博物館 みなとぴあ",
+    "新潟市歴史博物館",
+    "みなとぴあ",
+    "みなとぴあ（新潟市歴史博物館）",
+    "Minatopia",
+    "Niigata City History Museum",
+    "Minatopia Niigata City History Museum"
+  ],
+  "prefecture": "Niigata",
+  "region": "Chubu",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Niigata:niigata",
+  "coordinates": {
+    "lat": 37.929819,
+    "lng": 139.057797
+  },
+  "categories": ["Museum", "History", "Architecture", "Heritage"],
+  "tags": [
+    "Minatopia",
+    "みなとぴあ",
+    "Niigata City History Museum",
+    "新潟市歴史博物館",
+    "Niigata City",
+    "Niigata",
+    "Museum",
+    "History",
+    "Port City",
+    "Former Niigata Customs House"
+  ],
+  "description": "Niigata City's history museum in a reproduced early-20th-century city hall building beside the Shinano River and former Niigata Customs House, presenting the port city's history, folk culture and changing exhibitions.",
+  "highlights": [
+    "Permanent and special exhibitions on Niigata's port-city history, folk culture and dioramas",
+    "Former Niigata Customs House and Former Fourth Bank Sumiyoshi-cho Branch on the same grounds",
+    "Main building closed September 1, 2026–end of June 2027 (planned) for HVAC work; historic buildings and lawn remain open"
+  ],
+  "notes": "The official homepage announces that the main museum building is closed for HVAC construction for about 10 months, from September 1, 2026 through the end of June 2027 (planned); the Former Niigata Customs House and Former Fourth Bank Sumiyoshi-cho Branch remain open during the closure (facility rental at the former bank is suspended), while the outdoor lawn and those historic buildings are free to visit. When the main building is open, hours are 09:30–17:00 with ticket sales until 16:30; it closes Mondays (or the next day when Monday is a holiday), the day after a holiday (Tuesday when the holiday falls on Saturday or Sunday), December 28–January 3, and fumigation/maintenance periods. Ordinary permanent-exhibition admission is ¥390 for adults (¥310 for groups of 20+), including the museum theater; university/high-school students ¥260 (¥200 group), junior-high/elementary students ¥130 (¥100 group, free on weekends and holidays), with special exhibitions priced separately and exemption rules posted by the museum. Access from JR Niigata Station Bandai exit includes Niigata Kotsu buses: Bandai Bridge Line toward Aoyama to Honcho (about 6 minutes) then about 5 minutes on foot; Tobori-dori Line from Tobori-dori 7-chome about 8 minutes to Rekishi Hakubutsukan-mae; Ryuto Ohashi Line toward Irisu office about 12 minutes to Minatomachi-dori 2-chome then about 8 minutes on foot; the sightseeing loop bus takes about 40 minutes to Rekishi Hakubutsukan-mae; taxi about 10 minutes; bicycle about 20 minutes; on foot about 40 minutes from JR Niigata Station or about 30 minutes from Furumachi. On-site parking has 66 car spaces and 7 bus spaces, and can fill on busy days.",
+  "notesJa": "公式サイトでは、博物館本館は空調工事のため2026年9月1日から2027年6月末（予定）まで約10か月長期休館すると案内されています。休館中も旧新潟税関庁舎と旧第四銀行住吉町支店は開館しています（旧第四銀行住吉町支店の施設貸出は停止中）。屋外芝生広場とこれらの歴史的建造物は無料で見学・入場できます。本館開館時の開館時間は9:30〜17:00（観覧券販売は閉館30分前まで）で、休館日は月曜（月曜が休日の場合はその翌日）、休日の翌日（休日が土曜・日曜の場合は火曜）、年末年始（12月28日〜1月3日）、館内燻蒸・施設メンテナンス期間です。常設展示の通常観覧料は一般390円（20名以上の団体310円、ミュージアムシアター観覧料を含む）、大学生・高校生260円（団体200円）、中学生・小学生130円（団体100円、土日祝日無料）で、企画展は別料金、免除規定は公式ページに案内されています。アクセスはJR新潟駅万代口バスターミナルから路線バス「萬代橋ライン－青山方面行」で「本町」下車・乗り換え徒歩約5分、「東堀通線－入船営業所行」で「東堀通七番町」から乗車約8分の「歴史博物館前」下車すぐ、「柳都大橋線－入船営業所行」で「湊町通二ノ町」下車徒歩約8分、観光循環バスで約40分の「歴史博物館前」下車すぐです。タクシー約10分、自転車約20分、徒歩約40分（古町からは徒歩約30分）です。敷地内駐車場は乗用車66台・バス7台分で、混雑時は満車になることがあります。",
+  "parking": "On-site parking for 66 cars and 7 buses; the official access page does not list parking fees, and the lot can fill on busy days.",
+  "parkingJa": "敷地内に乗用車66台・バス7台分の駐車場があります。公式アクセスに料金の記載はなく、混雑時は満車になることがあります。",
+  "openingHours": "Main museum building closed September 1, 2026–end of June 2027 (planned) for HVAC work; Former Niigata Customs House, Former Fourth Bank Sumiyoshi-cho Branch and outdoor grounds remain open. Normal museum hours when open: 09:30–17:00 (ticket sales until 16:30); closed Mondays (or next day if Monday is a holiday), day after holidays, December 28–January 3 and maintenance periods.",
+  "openingHoursJa": "博物館本館は空調工事のため2026年9月1日〜2027年6月末（予定）長期休館中。旧新潟税関庁舎・旧第四銀行住吉町支店・屋外芝生広場は開館しています。本館開館時の通常時間は9:30〜17:00（観覧券販売は16:30まで）。休館日は月曜（祝日の場合は翌日）、休日の翌日、12月28日〜1月3日、館内燻蒸・メンテナンス期間です。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.nchm.jp/?page_id=246"
+  },
+  "content": {
+    "en": {
+      "name": "Minatopia Niigata City History Museum",
+      "description": "Niigata City's history museum in a reproduced early-20th-century city hall building beside the Shinano River and former Niigata Customs House, presenting the port city's history, folk culture and changing exhibitions.",
+      "highlights": [
+        "Permanent and special exhibitions on Niigata's port-city history, folk culture and dioramas",
+        "Former Niigata Customs House and Former Fourth Bank Sumiyoshi-cho Branch on the same grounds",
+        "Main building closed September 1, 2026–end of June 2027 (planned) for HVAC work; historic buildings and lawn remain open"
+      ],
+      "notes": "The official homepage announces that the main museum building is closed for HVAC construction for about 10 months, from September 1, 2026 through the end of June 2027 (planned); the Former Niigata Customs House and Former Fourth Bank Sumiyoshi-cho Branch remain open during the closure (facility rental at the former bank is suspended), while the outdoor lawn and those historic buildings are free to visit. When the main building is open, hours are 09:30–17:00 with ticket sales until 16:30; it closes Mondays (or the next day when Monday is a holiday), the day after a holiday (Tuesday when the holiday falls on Saturday or Sunday), December 28–January 3, and fumigation/maintenance periods. Ordinary permanent-exhibition admission is ¥390 for adults (¥310 for groups of 20+), including the museum theater; university/high-school students ¥260 (¥200 group), junior-high/elementary students ¥130 (¥100 group, free on weekends and holidays), with special exhibitions priced separately and exemption rules posted by the museum. Access from JR Niigata Station Bandai exit includes Niigata Kotsu buses: Bandai Bridge Line toward Aoyama to Honcho (about 6 minutes) then about 5 minutes on foot; Tobori-dori Line from Tobori-dori 7-chome about 8 minutes to Rekishi Hakubutsukan-mae; Ryuto Ohashi Line toward Irisu office about 12 minutes to Minatomachi-dori 2-chome then about 8 minutes on foot; the sightseeing loop bus takes about 40 minutes to Rekishi Hakubutsukan-mae; taxi about 10 minutes; bicycle about 20 minutes; on foot about 40 minutes from JR Niigata Station or about 30 minutes from Furumachi. On-site parking has 66 car spaces and 7 bus spaces, and can fill on busy days.",
+      "parking": "On-site parking for 66 cars and 7 buses; the official access page does not list parking fees, and the lot can fill on busy days.",
+      "openingHours": "Main museum building closed September 1, 2026–end of June 2027 (planned) for HVAC work; Former Niigata Customs House, Former Fourth Bank Sumiyoshi-cho Branch and outdoor grounds remain open. Normal museum hours when open: 09:30–17:00 (ticket sales until 16:30); closed Mondays (or next day if Monday is a holiday), day after holidays, December 28–January 3 and maintenance periods."
+    },
+    "ja": {
+      "name": "新潟市歴史博物館 みなとぴあ",
+      "description": "信濃川河口の柳島町に建つ新潟市の歴史博物館。旧新潟税関庁舎や旧第四銀行住吉町支店が残る敷地で、港町新潟の歴史・民俗文化・企画展を紹介します。",
+      "highlights": [
+        "新潟の港町の歴史や民俗文化、展示を紹介する常設展・企画展",
+        "同じ敷地内に残る旧新潟税関庁舎と旧第四銀行住吉町支店",
+        "本館は空調工事のため2026年9月1日〜2027年6月末（予定）長期休館中。歴史的建造物と芝生広場は開館"
+      ],
+      "notes": "公式サイトでは、博物館本館は空調工事のため2026年9月1日から2027年6月末（予定）まで約10か月長期休館すると案内されています。休館中も旧新潟税関庁舎と旧第四銀行住吉町支店は開館しています（旧第四銀行住吉町支店の施設貸出は停止中）。屋外芝生広場とこれらの歴史的建造物は無料で見学・入場できます。本館開館時の開館時間は9:30〜17:00（観覧券販売は閉館30分前まで）で、休館日は月曜（月曜が休日の場合はその翌日）、休日の翌日（休日が土曜・日曜の場合は火曜）、年末年始（12月28日〜1月3日）、館内燻蒸・施設メンテナンス期間です。常設展示の通常観覧料は一般390円（20名以上の団体310円、ミュージアムシアター観覧料を含む）、大学生・高校生260円（団体200円）、中学生・小学生130円（団体100円、土日祝日無料）で、企画展は別料金、免除規定は公式ページに案内されています。アクセスはJR新潟駅万代口バスターミナルから路線バス「萬代橋ライン－青山方面行」で「本町」下車・乗り換え徒歩約5分、「東堀通線－入船営業所行」で「東堀通七番町」から乗車約8分の「歴史博物館前」下車すぐ、「柳都大橋線－入船営業所行」で「湊町通二ノ町」下車徒歩約8分、観光循環バスで約40分の「歴史博物館前」下車すぐです。タクシー約10分、自転車約20分、徒歩約40分（古町からは徒歩約30分）です。敷地内駐車場は乗用車66台・バス7台分で、混雑時は満車になることがあります。",
+      "parking": "敷地内に乗用車66台・バス7台分の駐車場があります。公式アクセスに料金の記載はなく、混雑時は満車になることがあります。",
+      "openingHours": "博物館本館は空調工事のため2026年9月1日〜2027年6月末（予定）長期休館中。旧新潟税関庁舎・旧第四銀行住吉町支店・屋外芝生広場は開館しています。本館開館時の通常時間は9:30〜17:00（観覧券販売は16:30まで）。休館日は月曜（祝日の場合は翌日）、休日の翌日、12月28日〜1月3日、館内燻蒸・メンテナンス期間です。"
+    }
+  },
+  "officialWebsite": "https://www.nchm.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Minatopia007.JPG/1280px-Minatopia007.JPG",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Minatopia007.JPG/1280px-Minatopia007.JPG",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.1 jp",
+    "attribution": "新潟市 地域・魅力創造部広報課, CC BY-SA 2.1 jp, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minatopia007.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the permanent exhibition, museum theater and grounds; while the main building is closed, the open historic buildings and lawn take less time."
+  },
+  "walkingMin": 50,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for the museum galleries, grounds and historic buildings; official station-to-museum walking time is about 40 minutes."
+  },
+  "indoorPercent": 70,
+  "comfort": {
+    "heatTolerance": 9,
+    "rainFriendly": 8,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Museum and historic buildings are indoor, with a flat outdoor lawn and short walks between buildings."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.4,
+    "summer": 8.3,
+    "winter": 8,
+    "rain": 8.8,
+    "food": 7.2,
+    "photography": 8.7,
+    "relaxation": 8.3,
+    "value": 9,
+    "uniqueness": 8.6
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.4,
+    "summer": 8.3,
+    "autumn": 8.5,
+    "winter": 8.1
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor museum and year-round historic buildings; the main building is closed through June 2027 for HVAC work, so confirm reopening before a special trip."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 390,
+      "max": 390
+    },
+    "scope": "general_entry",
+    "basis": "Official Minatopia guide lists ordinary permanent-exhibition general/adult admission at ¥390 (groups of 20 or more ¥310), including the museum theater; university/high-school students ¥260, junior-high/elementary students ¥130, special exhibitions priced separately, and the Former Niigata Customs House, Former Fourth Bank Sumiyoshi-cho Branch and outdoor lawn free. The main museum building is closed for HVAC work from September 1, 2026 to the end of June 2027 (planned), so confirm reopening before relying on the paid museum visit.",
+    "sourceUrls": ["https://www.nchm.jp/?page_id=246", "https://www.nchm.jp/"],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 3
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official Minatopia access page states the museum is about 40 minutes on foot from JR Niigata Station (徒歩約40分), about 30 minutes on foot from Furumachi (古町から徒歩約30分) and about 25 minutes from Bandai City, and also lists route buses, a sightseeing loop bus, taxi about 10 minutes and bicycle about 20 minutes.",
+    "walkingMinutes": 40,
+    "sourceUrls": ["https://www.nchm.jp/?page_id=258"],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "niigata-city",
+    "nearbyDestinationIds": [
+      "niigata-city",
+      "toki-messe-tower-niigata",
+      "pia-bandai",
+      "furumachi-geigi-district",
+      "northern-culture-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-524: added Minatopia Niigata City History Museum as a Niigata City museum sight with official hours, closed days, ordinary adult admission, main-building HVAC closure notice, access/parking caveats and a licensed Wikimedia Commons hero image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.nchm.jp/",
+        "title": "Niigata City History Museum Minatopia official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.nchm.jp/?page_id=246",
+        "title": "Minatopia: visitor guide, hours and admission",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.nchm.jp/?page_id=258",
+        "title": "Minatopia: access and parking",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.nchm.jp/wp-content/uploads/2026/08/2c3fa5b1e1bd13ae024022bbdb0e1641.pdf",
+        "title": "Minatopia: main-building long-term closure notice (PDF)",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://niigata-kankou.or.jp/spot/detail_5609.html",
+        "title": "Niigata tourism: Niigata City History Museum Minatopia",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E5%B8%82%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "title": "Japanese Wikipedia: 新潟市歴史博物館",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Minatopia007.JPG",
+        "title": "Wikimedia Commons: Minatopia007",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.nchm.jp/",
+          "title": "Niigata City History Museum Minatopia official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://niigata-kankou.or.jp/spot/detail_5609.html",
+          "title": "Niigata tourism: Minatopia",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.nchm.jp/?page_id=246",
+          "title": "Minatopia: visitor guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.nchm.jp/?page_id=258",
+          "title": "Minatopia: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.nchm.jp/",
+          "title": "Minatopia: main-building closure notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.nchm.jp/?page_id=246",
+          "title": "Minatopia: hours and closed days",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.nchm.jp/",
+          "title": "Minatopia: main-building long-term closure notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.nchm.jp/?page_id=246",
+          "title": "Minatopia: admission fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.nchm.jp/",
+          "title": "Minatopia: closure notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.nchm.jp/",
+          "title": "Minatopia: address 新潟市中央区柳島町2-10",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=37.929819&mlon=139.057797#map=17/37.929819/139.057797",
+          "title": "OpenStreetMap coordinates for 新潟市歴史博物館",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.nchm.jp/?page_id=258",
+          "title": "Minatopia: access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

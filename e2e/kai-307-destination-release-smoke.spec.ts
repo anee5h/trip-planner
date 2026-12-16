@@ -844,6 +844,54 @@ for (const [ticket, id, name, description] of [
     "Niseko Annupuri Gondola",
     /seasonal six-seater summer gondola/,
   ],
+  [
+    "KAI-524",
+    "northern-culture-museum",
+    "Northern Culture Museum",
+    /former Ito family estate/,
+  ],
+  [
+    "KAI-524",
+    "pia-bandai",
+    "Pia Bandai",
+    /waterfront food market on Bandaijima/,
+  ],
+  [
+    "KAI-524",
+    "minatopia-niigata-history-museum",
+    "Minatopia Niigata City History Museum",
+    /reproduced early-20th-century city hall/,
+  ],
+  [
+    "KAI-524",
+    "furumachi-geigi-district",
+    "Niigata Furumachi Geigi District",
+    /surviving historic geigi district/,
+  ],
+  [
+    "KAI-524",
+    "sado-kinzan-gold-mine",
+    "Sado Kinzan Gold Mine",
+    /Historic Site Sado Gold Mine visitor complex/,
+  ],
+  [
+    "KAI-524",
+    "shukunegi-historic-district",
+    "Shukunegi Historic District",
+    /preserved former Kitamaebune port town/,
+  ],
+  [
+    "KAI-524",
+    "sado-toki-forest-park",
+    "Sado Toki Forest Park",
+    /municipal conservation park in central Sado/,
+  ],
+  [
+    "KAI-524",
+    "ponshukan-echigo-yuzawa",
+    "Ponshukan Echigo-Yuzawa",
+    /Niigata sake, rice and local-food complex/,
+  ],
 ] as const) {
   test(
     ticket + " guest can find " + name + " and add/save it",

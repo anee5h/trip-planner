@@ -89,7 +89,14 @@
     }
   ],
   "relationships": {
-    "parentDestinationId": "niigata-city"
+    "parentDestinationId": "niigata-city",
+    "nearbyDestinationIds": [
+      "niigata-city",
+      "pia-bandai",
+      "minatopia-niigata-history-museum",
+      "furumachi-geigi-district",
+      "northern-culture-museum"
+    ]
   },
   "walkingIntensity": "medium",
   "ratingsSchemaVersion": 2,

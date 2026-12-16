@@ -2551,6 +2551,25 @@
     }
   },
   {
+    "id": "furumachi-geigi-district",
+    "name": "Niigata Furumachi Geigi District",
+    "prefecture": "Niigata",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "historic_town",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "niigata-city",
+      "nearbyDestinationIds": [
+        "niigata-city",
+        "toki-messe-tower-niigata",
+        "pia-bandai",
+        "minatopia-niigata-history-museum",
+        "northern-culture-museum"
+      ]
+    }
+  },
+  {
     "id": "fushimi-inari-taisha",
     "name": "Fushimi Inari Taisha",
     "prefecture": "Kyoto",
@@ -2570,7 +2589,12 @@
     "role": "standalone",
     "kind": "attraction",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "ponshukan-echigo-yuzawa",
+        "kiyotsu-gorge-niigata"
+      ]
+    }
   },
   {
     "id": "gansho-in-temple",
@@ -6061,7 +6085,7 @@
     "status": "beta",
     "relationships": {
       "featuredDestinationIds": [],
-      "nearbyDestinationIds": []
+      "nearbyDestinationIds": ["ponshukan-echigo-yuzawa", "gala-yuzawa"]
     }
   },
   {
@@ -7759,6 +7783,25 @@
     }
   },
   {
+    "id": "minatopia-niigata-history-museum",
+    "name": "Minatopia Niigata City History Museum",
+    "prefecture": "Niigata",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "niigata-city",
+      "nearbyDestinationIds": [
+        "niigata-city",
+        "toki-messe-tower-niigata",
+        "pia-bandai",
+        "furumachi-geigi-district",
+        "northern-culture-museum"
+      ]
+    }
+  },
+  {
     "id": "mine-city",
     "name": "Mine City",
     "prefecture": "Yamaguchi",
@@ -9263,7 +9306,24 @@
     "role": "hub",
     "kind": "attraction",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "featuredDestinationIds": [
+        "toki-messe-tower-niigata",
+        "northern-culture-museum",
+        "pia-bandai",
+        "minatopia-niigata-history-museum",
+        "furumachi-geigi-district"
+      ],
+      "nearbyDestinationIds": [
+        "toki-messe-tower-niigata",
+        "northern-culture-museum",
+        "pia-bandai",
+        "minatopia-niigata-history-museum",
+        "furumachi-geigi-district",
+        "shibata-castle",
+        "sado-island"
+      ]
+    }
   },
   {
     "id": "nijigen-no-mori-awaji",
@@ -9495,6 +9555,25 @@
     "status": "verified",
     "relationships": {
       "parentDestinationId": "nagoya-city"
+    }
+  },
+  {
+    "id": "northern-culture-museum",
+    "name": "Northern Culture Museum",
+    "prefecture": "Niigata",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "niigata-city",
+      "nearbyDestinationIds": [
+        "niigata-city",
+        "toki-messe-tower-niigata",
+        "pia-bandai",
+        "minatopia-niigata-history-museum",
+        "furumachi-geigi-district"
+      ]
     }
   },
   {
@@ -10632,6 +10711,25 @@
     }
   },
   {
+    "id": "pia-bandai",
+    "name": "Pia Bandai",
+    "prefecture": "Niigata",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "market",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "niigata-city",
+      "nearbyDestinationIds": [
+        "niigata-city",
+        "toki-messe-tower-niigata",
+        "minatopia-niigata-history-museum",
+        "furumachi-geigi-district",
+        "northern-culture-museum"
+      ]
+    }
+  },
+  {
     "id": "play-museum-tachikawa",
     "name": "PLAY! Museum",
     "prefecture": "Tokyo",
@@ -10653,6 +10751,18 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "tachikawa-tokyo"
+    }
+  },
+  {
+    "id": "ponshukan-echigo-yuzawa",
+    "name": "Ponshukan Echigo-Yuzawa",
+    "prefecture": "Niigata",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "shopping",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": ["gala-yuzawa", "kiyotsu-gorge-niigata"]
     }
   },
   {
@@ -10817,7 +10927,44 @@
     "kind": "island",
     "status": "verified",
     "relationships": {
-      "gatewayHubId": "niigata-city"
+      "gatewayHubId": "niigata-city",
+      "nearbyDestinationIds": [
+        "sado-kinzan-gold-mine",
+        "shukunegi-historic-district",
+        "sado-toki-forest-park"
+      ]
+    }
+  },
+  {
+    "id": "sado-kinzan-gold-mine",
+    "name": "Sado Kinzan Gold Mine",
+    "prefecture": "Niigata",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "sado-island",
+        "shukunegi-historic-district",
+        "sado-toki-forest-park"
+      ]
+    }
+  },
+  {
+    "id": "sado-toki-forest-park",
+    "name": "Sado Toki Forest Park",
+    "prefecture": "Niigata",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "sado-island",
+        "sado-kinzan-gold-mine",
+        "shukunegi-historic-district"
+      ]
     }
   },
   {
@@ -12152,6 +12299,22 @@
     }
   },
   {
+    "id": "shukunegi-historic-district",
+    "name": "Shukunegi Historic District",
+    "prefecture": "Niigata",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "historic_town",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "sado-island",
+        "sado-kinzan-gold-mine",
+        "sado-toki-forest-park"
+      ]
+    }
+  },
+  {
     "id": "shuri-castle-okinawa",
     "name": "Shuri Castle & Ryukyu Gusuku Sites",
     "prefecture": "Okinawa",
@@ -13234,7 +13397,14 @@
     "kind": "attraction",
     "status": "verified",
     "relationships": {
-      "parentDestinationId": "niigata-city"
+      "parentDestinationId": "niigata-city",
+      "nearbyDestinationIds": [
+        "niigata-city",
+        "pia-bandai",
+        "minatopia-niigata-history-museum",
+        "furumachi-geigi-district",
+        "northern-culture-museum"
+      ]
     }
   },
   {

@@ -54,7 +54,9 @@
     "confidence": "beta"
   },
   "collections": [],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": ["ponshukan-echigo-yuzawa", "kiyotsu-gorge-niigata"]
+  },
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/F8_Tanigawa_79_Gala-Yuzawa_20060115.JPG",
   "bestSeason": "Winter",
   "weatherDependence": "moderate",

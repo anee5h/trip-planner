@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "auditedAt": "2026-08-13",
   "rule": "Exact canonical-value clusters with at least 3 records; absent values are excluded (empty transportOptions {} is excluded as the honest no-data state). Clusters indicate review risk, not proof that every repeated value is wrong. Disposition per cluster is reviewed in scripts/audit/kai-89-dispositions.json.",
-  "totalRecords": 1180,
+  "totalRecords": 1188,
   "summary": {
     "categoryCount": 8,
     "clusterCount": 208,
-    "affectedRecordCount": 1178,
+    "affectedRecordCount": 1186,
     "affectedIds": [
       "abashiri",
       "abashiri-city",
@@ -205,6 +205,7 @@
       "funai-castle",
       "furano-cheese-factory",
       "furano-city",
+      "furumachi-geigi-district",
       "fushimi-inari-taisha",
       "gala-yuzawa",
       "gansho-in-temple",
@@ -608,6 +609,7 @@
       "minami-boso",
       "minato-city",
       "minato-mirai-yokohama",
+      "minatopia-niigata-history-museum",
       "mine-city",
       "minowa-castle",
       "mirai-tower-nagoya",
@@ -746,6 +748,7 @@
       "nisshinkan",
       "nokonoshima-island-park",
       "noritake-garden",
+      "northern-culture-museum",
       "noto",
       "noto-hanto",
       "nozuta-park",
@@ -836,8 +839,10 @@
       "oze-national-park",
       "ozu-castle",
       "philosopher-s-walk",
+      "pia-bandai",
       "play-museum-tachikawa",
       "polar-science-museum",
+      "ponshukan-echigo-yuzawa",
       "raikyuji-temple",
       "rainbow-bridge",
       "rakuten-mobile-park-miyagi",
@@ -852,6 +857,8 @@
       "ryugado-cave-kochi",
       "ryusendo-cave-iwate",
       "sado-island",
+      "sado-kinzan-gold-mine",
+      "sado-toki-forest-park",
       "sado-yahiko-yoneyama",
       "saga-castle",
       "sagamihara-city",
@@ -958,6 +965,7 @@
       "shoryu-cave",
       "showa-kinen-park",
       "shukkeien",
+      "shukunegi-historic-district",
       "shuri-castle-okinawa",
       "shuzenji-onsen",
       "sobo-katamuki",
@@ -1556,14 +1564,14 @@
     },
     "remainingManualDebt": {
       "genericTemplateCopyRecords": 0,
-      "missingBudgetRecords": 670,
+      "missingBudgetRecords": 678,
       "missingSeasonRecords": 0,
       "explicitlyUnknownBudget": 0,
       "explicitlyUnknownSeason": 346
     },
     "publishedScoreStates": {
       "verified": 17,
-      "estimated": 738,
+      "estimated": 746,
       "unavailable": 27
     },
     "dispositionCounts": {
@@ -3558,7 +3566,7 @@
       "category": "visitDuration",
       "severity": "review",
       "clusterCount": 30,
-      "affectedRecordCount": 1143,
+      "affectedRecordCount": 1151,
       "affectedIds": [
         "abashiri",
         "abashiri-city",
@@ -3749,6 +3757,7 @@
         "funai-castle",
         "furano-cheese-factory",
         "furano-city",
+        "furumachi-geigi-district",
         "fushimi-inari-taisha",
         "gala-yuzawa",
         "gansho-in-temple",
@@ -4143,6 +4152,7 @@
         "minami-boso",
         "minato-city",
         "minato-mirai-yokohama",
+        "minatopia-niigata-history-museum",
         "mine-city",
         "minowa-castle",
         "mirai-tower-nagoya",
@@ -4279,6 +4289,7 @@
         "nisshinkan",
         "nokonoshima-island-park",
         "noritake-garden",
+        "northern-culture-museum",
         "noto",
         "noto-hanto",
         "nozuta-park",
@@ -4366,8 +4377,10 @@
         "oze-national-park",
         "ozu-castle",
         "philosopher-s-walk",
+        "pia-bandai",
         "play-museum-tachikawa",
         "polar-science-museum",
+        "ponshukan-echigo-yuzawa",
         "rainbow-bridge",
         "rakuten-mobile-park-miyagi",
         "renkeiji",
@@ -4381,6 +4394,8 @@
         "ryugado-cave-kochi",
         "ryusendo-cave-iwate",
         "sado-island",
+        "sado-kinzan-gold-mine",
+        "sado-toki-forest-park",
         "sado-yahiko-yoneyama",
         "saga-castle",
         "sagamihara-city",
@@ -4483,6 +4498,7 @@
         "shoryu-cave",
         "showa-kinen-park",
         "shukkeien",
+        "shukunegi-historic-district",
         "shuri-castle-okinawa",
         "shuzenji-onsen",
         "sobo-katamuki",
@@ -4900,7 +4916,7 @@
         {
           "id": "1c84ff3f729a",
           "severity": "review",
-          "count": 161,
+          "count": 166,
           "ids": [
             "abashiri-prison-museum",
             "aizu-bukeyashiki",
@@ -4935,6 +4951,7 @@
             "fukushuen-garden-naha",
             "fukuurajima",
             "furano-cheese-factory",
+            "furumachi-geigi-district",
             "gansho-in-temple",
             "gessho-ji-temple-matsue",
             "hakodate-morning-market",
@@ -4992,6 +5009,7 @@
             "matsushima-bay-cruise",
             "miharu-takizakura",
             "miho-no-matsubara",
+            "minatopia-niigata-history-museum",
             "mishima-skywalk",
             "miyajima-gojunoto",
             "miyajima-omotesando",
@@ -5009,6 +5027,7 @@
             "nippara-cave",
             "niseko-annupuri-gondola",
             "nisshinkan",
+            "northern-culture-museum",
             "numazu-port-market",
             "oboke-koboke-gorge",
             "oga-namahage-kan",
@@ -5016,6 +5035,8 @@
             "omi-hachiman-canal",
             "omicho-market",
             "orient-museum",
+            "pia-bandai",
+            "ponshukan-echigo-yuzawa",
             "ritsuunkyo-viewpoint",
             "ryozen-ji-naruto",
             "sainokawara-park",
@@ -5372,7 +5393,7 @@
         {
           "id": "807f7cbc4b49",
           "severity": "review",
-          "count": 65,
+          "count": 66,
           "ids": [
             "abashiri-drift-ice-aurora",
             "aoba-castle-museum",
@@ -5426,6 +5447,7 @@
             "sendai-city-museum",
             "sengan-en-garden-kagoshima",
             "shikoku-mura",
+            "shukunegi-historic-district",
             "suizenji-garden-kumamoto",
             "sun-messe-nichinan",
             "tanabe-museum-matsue",
@@ -5859,7 +5881,7 @@
         {
           "id": "b745c8933575",
           "severity": "review",
-          "count": 24,
+          "count": 25,
           "ids": [
             "adachi-museum-of-art",
             "ainokura-gassho-village",
@@ -5880,6 +5902,7 @@
             "nintendo-museum-uji",
             "nokonoshima-island-park",
             "owase",
+            "sado-kinzan-gold-mine",
             "tojinbo-cliffs-fukui",
             "toyama-city-folkcraft-village",
             "yamanaka-onsen",
@@ -5992,7 +6015,7 @@
         {
           "id": "9bf072f0ba51",
           "severity": "review",
-          "count": 13,
+          "count": 14,
           "ids": [
             "hamamatsu-museum-of-musical-instruments",
             "hotaruika-museum",
@@ -6002,6 +6025,7 @@
             "national-crafts-museum-kanazawa",
             "numazu-deep-sea-aquarium",
             "okunoin-cemetery-koyasan",
+            "sado-toki-forest-park",
             "shiroyama-park-tateyama",
             "suganuma-gassho-village",
             "sumoto-castle-awaji",
@@ -6240,7 +6264,7 @@
       "category": "walking",
       "severity": "review",
       "clusterCount": 30,
-      "affectedRecordCount": 1141,
+      "affectedRecordCount": 1149,
       "affectedIds": [
         "abashiri",
         "abashiri-city",
@@ -6435,6 +6459,7 @@
         "funai-castle",
         "furano-cheese-factory",
         "furano-city",
+        "furumachi-geigi-district",
         "fushimi-inari-taisha",
         "gansho-in-temple",
         "gassantoda-castle",
@@ -6822,6 +6847,7 @@
         "minami-boso",
         "minato-city",
         "minato-mirai-yokohama",
+        "minatopia-niigata-history-museum",
         "mine-city",
         "minowa-castle",
         "mirai-tower-nagoya",
@@ -6956,6 +6982,7 @@
         "nisshinkan",
         "nokonoshima-island-park",
         "noritake-garden",
+        "northern-culture-museum",
         "noto",
         "noto-hanto",
         "nozuta-park",
@@ -7043,8 +7070,10 @@
         "oze-national-park",
         "ozu-castle",
         "philosopher-s-walk",
+        "pia-bandai",
         "play-museum-tachikawa",
         "polar-science-museum",
+        "ponshukan-echigo-yuzawa",
         "raikyuji-temple",
         "rainbow-bridge",
         "rakuten-mobile-park-miyagi",
@@ -7058,6 +7087,8 @@
         "ryozen-ji-naruto",
         "ryugado-cave-kochi",
         "sado-island",
+        "sado-kinzan-gold-mine",
+        "sado-toki-forest-park",
         "sado-yahiko-yoneyama",
         "saga-castle",
         "sagamihara-city",
@@ -7157,6 +7188,7 @@
         "shoryu-cave",
         "showa-kinen-park",
         "shukkeien",
+        "shukunegi-historic-district",
         "shuri-castle-okinawa",
         "shuzenji-onsen",
         "sobo-katamuki",
@@ -7388,7 +7420,7 @@
         {
           "id": "2da3e147dbe3",
           "severity": "review",
-          "count": 189,
+          "count": 192,
           "ids": [
             "aizu-bukeyashiki",
             "akihabara-chiyoda",
@@ -7421,6 +7453,7 @@
             "former-mikasa-hotel",
             "fudaten-shrine",
             "fukagawa-edo-museum",
+            "furumachi-geigi-district",
             "ginza-urban",
             "golden-gai",
             "gotoku-ji",
@@ -7504,6 +7537,7 @@
             "nasu-steam-onsen",
             "nihon-minka-en",
             "nihonbashi",
+            "northern-culture-museum",
             "nozuta-park",
             "odaiba-minato",
             "okage-yokocho-oharai-machi",
@@ -7517,6 +7551,7 @@
             "polar-science-museum",
             "renkeiji",
             "ryogoku-kokugikan-sumo-museum",
+            "sado-toki-forest-park",
             "saitama-city",
             "saitama-shintoshin",
             "saitama-stadium-2002",
@@ -7585,6 +7620,108 @@
             "category": "B",
             "action": "manual-review",
             "reason": "pipeline.cjs 60/40 derivation: sun=0.6*walkingMin, shade=0.4*walkingMin. 1h total is a plausible attraction convention but the split is formula-produced (135 members)."
+          }
+        },
+        {
+          "id": "3d368f449db1",
+          "severity": "review",
+          "count": 89,
+          "ids": [
+            "abashiri-prison-museum",
+            "ainokura-gassho-village",
+            "aomori-museum-of-art",
+            "canal-city-hakata",
+            "chinatown-nagasaki",
+            "dejima-nagasaki",
+            "dotonbori",
+            "engyo-ji-mount-shosha",
+            "former-hokkaido-government-office",
+            "fukuoka-castle-ruins",
+            "fukuoka-tower",
+            "fukuoka-yatai",
+            "fushimi-inari-taisha",
+            "gifu-castle-gifu",
+            "gifu-gujo-hachiman",
+            "hikone-castle-shiga",
+            "hiroshima-museum-art",
+            "honmaru-palace",
+            "ibaraki-hitachi-seaside-park",
+            "ikaho-stone-steps",
+            "ikuno-silver-mine",
+            "jigokudani-monkey-park",
+            "jogasaki-coast-kadowaki",
+            "jozenji-dori",
+            "kanazawa-castle-ishikawa",
+            "kannawa-onsen-district",
+            "kitano-ijinkan",
+            "kobe-animal-kingdom",
+            "kobe-harborland",
+            "kobe-port-tower",
+            "kurokabe-square-nagahama",
+            "kuromon-market",
+            "kushiro-marsh-observatory",
+            "kyoto-imperial-palace",
+            "kyu-karuizawa-ginza",
+            "matsumoto-nakamachi-nawate",
+            "miho-museum-koka",
+            "mikuni-port-fukui",
+            "miyama-kayabuki-no-sato",
+            "mount-moiwa",
+            "nakagusuku-castle",
+            "nakanoshima-museum-art-osaka",
+            "nakasu",
+            "nankinmachi-chinatown",
+            "national-museum-japanese-history-sakura",
+            "niigata-city",
+            "nijo-market",
+            "nintendo-museum-uji",
+            "nishiki-market",
+            "nunobiki-falls",
+            "nunobiki-ropeway",
+            "ochiai-folk-village",
+            "okama-crater-yamagata",
+            "okonomimura",
+            "onta-pottery-village",
+            "osaka-central-public-hall",
+            "osaka-station-city",
+            "oshino-hakkai",
+            "osu-kannon",
+            "osu-shopping-district",
+            "owase",
+            "philosopher-s-walk",
+            "sado-kinzan-gold-mine",
+            "sakai-city-museum",
+            "sakaimachi-street",
+            "sanjusangen-do",
+            "sapporo-clock-tower",
+            "sapporo-tv-tower",
+            "sendai-asaichi-morning-market",
+            "sendai-city",
+            "shikoku-mura",
+            "shinsaibashi",
+            "shinsekai",
+            "sumoto-castle-awaji",
+            "sun-messe-nichinan",
+            "susukino",
+            "takeo-onsen",
+            "tanukikoji-shopping-street",
+            "tenjin",
+            "tenjinbashi-suji-shopping-street",
+            "tokyo-hinohara",
+            "towada-art-center",
+            "tsutenkaku",
+            "umeda-sky-building",
+            "universal-studios-japan",
+            "yonago",
+            "yunomine-onsen",
+            "zao-fox-village-miyagi",
+            "zuihoden"
+          ],
+          "value": { "walkingMin": 90 },
+          "disposition": {
+            "category": "B",
+            "action": "manual-review",
+            "reason": "expand-major-city-catalog.ts outdoor-POI formula (indoor<70 -> 6500/4000/2500), metres; all 74 assisted."
           }
         },
         {
@@ -7687,107 +7824,6 @@
             "category": "E",
             "action": "manual-review",
             "reason": "unclassified by KAI-89 audit agents; requires editorial review"
-          }
-        },
-        {
-          "id": "3d368f449db1",
-          "severity": "review",
-          "count": 88,
-          "ids": [
-            "abashiri-prison-museum",
-            "ainokura-gassho-village",
-            "aomori-museum-of-art",
-            "canal-city-hakata",
-            "chinatown-nagasaki",
-            "dejima-nagasaki",
-            "dotonbori",
-            "engyo-ji-mount-shosha",
-            "former-hokkaido-government-office",
-            "fukuoka-castle-ruins",
-            "fukuoka-tower",
-            "fukuoka-yatai",
-            "fushimi-inari-taisha",
-            "gifu-castle-gifu",
-            "gifu-gujo-hachiman",
-            "hikone-castle-shiga",
-            "hiroshima-museum-art",
-            "honmaru-palace",
-            "ibaraki-hitachi-seaside-park",
-            "ikaho-stone-steps",
-            "ikuno-silver-mine",
-            "jigokudani-monkey-park",
-            "jogasaki-coast-kadowaki",
-            "jozenji-dori",
-            "kanazawa-castle-ishikawa",
-            "kannawa-onsen-district",
-            "kitano-ijinkan",
-            "kobe-animal-kingdom",
-            "kobe-harborland",
-            "kobe-port-tower",
-            "kurokabe-square-nagahama",
-            "kuromon-market",
-            "kushiro-marsh-observatory",
-            "kyoto-imperial-palace",
-            "kyu-karuizawa-ginza",
-            "matsumoto-nakamachi-nawate",
-            "miho-museum-koka",
-            "mikuni-port-fukui",
-            "miyama-kayabuki-no-sato",
-            "mount-moiwa",
-            "nakagusuku-castle",
-            "nakanoshima-museum-art-osaka",
-            "nakasu",
-            "nankinmachi-chinatown",
-            "national-museum-japanese-history-sakura",
-            "niigata-city",
-            "nijo-market",
-            "nintendo-museum-uji",
-            "nishiki-market",
-            "nunobiki-falls",
-            "nunobiki-ropeway",
-            "ochiai-folk-village",
-            "okama-crater-yamagata",
-            "okonomimura",
-            "onta-pottery-village",
-            "osaka-central-public-hall",
-            "osaka-station-city",
-            "oshino-hakkai",
-            "osu-kannon",
-            "osu-shopping-district",
-            "owase",
-            "philosopher-s-walk",
-            "sakai-city-museum",
-            "sakaimachi-street",
-            "sanjusangen-do",
-            "sapporo-clock-tower",
-            "sapporo-tv-tower",
-            "sendai-asaichi-morning-market",
-            "sendai-city",
-            "shikoku-mura",
-            "shinsaibashi",
-            "shinsekai",
-            "sumoto-castle-awaji",
-            "sun-messe-nichinan",
-            "susukino",
-            "takeo-onsen",
-            "tanukikoji-shopping-street",
-            "tenjin",
-            "tenjinbashi-suji-shopping-street",
-            "tokyo-hinohara",
-            "towada-art-center",
-            "tsutenkaku",
-            "umeda-sky-building",
-            "universal-studios-japan",
-            "yonago",
-            "yunomine-onsen",
-            "zao-fox-village-miyagi",
-            "zuihoden"
-          ],
-          "value": { "walkingMin": 90 },
-          "disposition": {
-            "category": "B",
-            "action": "manual-review",
-            "reason": "expand-major-city-catalog.ts outdoor-POI formula (indoor<70 -> 6500/4000/2500), metres; all 74 assisted."
           }
         },
         {
@@ -7975,7 +8011,7 @@
         {
           "id": "79390c65d95f",
           "severity": "review",
-          "count": 65,
+          "count": 66,
           "ids": [
             "adachi-city",
             "arakawa-city",
@@ -8019,6 +8055,7 @@
             "odawara-city",
             "omiya-railway",
             "ota-city",
+            "pia-bandai",
             "sagamihara-city",
             "setagaya-city",
             "shin-yokohama-ramen-museum",
@@ -8129,7 +8166,7 @@
         {
           "id": "8184feae45ad",
           "severity": "review",
-          "count": 57,
+          "count": 58,
           "ids": [
             "adachi-museum-of-art",
             "amami-iriomote-natural-site",
@@ -8179,6 +8216,7 @@
             "shibu-onsen",
             "shirakami-sanchi-aomori",
             "shiroyama-park-tateyama",
+            "shukunegi-historic-district",
             "shuri-castle-okinawa",
             "takaragawa-onsen",
             "tokyo-okutama",
@@ -8372,7 +8410,7 @@
         {
           "id": "3c247d7c6e27",
           "severity": "review",
-          "count": 34,
+          "count": 35,
           "ids": [
             "abashiri-drift-ice-aurora",
             "ashikaga-flower-park-tochigi",
@@ -8398,6 +8436,7 @@
             "oigawa-railway-steam-train",
             "oishi-park",
             "omiya-bonsai-art-museum",
+            "ponshukan-echigo-yuzawa",
             "sunshine-60-observatory-ikebukuro",
             "sunshine-aquarium",
             "takanawa-gateway-minato",
@@ -8783,11 +8822,12 @@
         {
           "id": "faa58d4d2f61",
           "severity": "review",
-          "count": 10,
+          "count": 11,
           "ids": [
             "akasaka-minato",
             "boso-peninsula",
             "ghibli-museum",
+            "minatopia-niigata-history-museum",
             "mishima-skywalk",
             "nagamachi-samurai-district",
             "otaru-canal",
@@ -11047,7 +11087,7 @@
       "category": "comfort",
       "severity": "review",
       "clusterCount": 40,
-      "affectedRecordCount": 655,
+      "affectedRecordCount": 658,
       "affectedIds": [
         "abashiri-city",
         "abashiri-prison-museum",
@@ -11158,6 +11198,7 @@
         "funabashi-city",
         "furano-cheese-factory",
         "furano-city",
+        "furumachi-geigi-district",
         "fushimi-inari-taisha",
         "gala-yuzawa",
         "gero-city",
@@ -11461,6 +11502,7 @@
         "niseko-town",
         "nishiki-market",
         "nisshinkan",
+        "northern-culture-museum",
         "noto",
         "nozuta-park",
         "numazu-city",
@@ -11581,6 +11623,7 @@
         "shonan-kaigan-park",
         "showa-kinen-park",
         "shukkeien",
+        "shukunegi-historic-district",
         "shuri-castle-okinawa",
         "shuzenji-onsen",
         "soji-ji-yokohama",
@@ -12577,6 +12620,31 @@
           }
         },
         {
+          "id": "da1999751cb8",
+          "severity": "review",
+          "count": 8,
+          "ids": [
+            "dakigaeri-valley-akita",
+            "dazaifu-tenmangu",
+            "goshikinuma-ponds-fukushima",
+            "jodogahama-beach-iwate",
+            "lake-tazawa-akita",
+            "lake-towada-aomori",
+            "shukunegi-historic-district",
+            "taketomi-island"
+          ],
+          "value": {
+            "heatTolerance": 5,
+            "rainFriendly": 2,
+            "walkingIntensity": 8
+          },
+          "disposition": {
+            "category": "C",
+            "action": "model-estimate",
+            "reason": "KAI-89 model estimate: all members derived by the documented model (scripts/models/DESIGN.md); low-confidence provenance in editorial.fieldSources"
+          }
+        },
+        {
           "id": "4d3e2d59e09a",
           "severity": "review",
           "count": 7,
@@ -12592,30 +12660,6 @@
           "value": {
             "heatTolerance": 7,
             "rainFriendly": 1,
-            "walkingIntensity": 8
-          },
-          "disposition": {
-            "category": "C",
-            "action": "model-estimate",
-            "reason": "KAI-89 model estimate: all members derived by the documented model (scripts/models/DESIGN.md); low-confidence provenance in editorial.fieldSources"
-          }
-        },
-        {
-          "id": "da1999751cb8",
-          "severity": "review",
-          "count": 7,
-          "ids": [
-            "dakigaeri-valley-akita",
-            "dazaifu-tenmangu",
-            "goshikinuma-ponds-fukushima",
-            "jodogahama-beach-iwate",
-            "lake-tazawa-akita",
-            "lake-towada-aomori",
-            "taketomi-island"
-          ],
-          "value": {
-            "heatTolerance": 5,
-            "rainFriendly": 2,
             "walkingIntensity": 8
           },
           "disposition": {
@@ -12737,6 +12781,49 @@
           }
         },
         {
+          "id": "8d074d9cdc5d",
+          "severity": "review",
+          "count": 5,
+          "ids": [
+            "botchan-train-matsuyama",
+            "dejima-nagasaki",
+            "northern-culture-museum",
+            "saitama-city",
+            "ueno-taito"
+          ],
+          "value": {
+            "heatTolerance": 6,
+            "rainFriendly": 6,
+            "walkingIntensity": 5
+          },
+          "disposition": {
+            "category": "C",
+            "action": "model-estimate",
+            "reason": "KAI-89 model estimate: all members derived by the documented model (scripts/models/DESIGN.md); low-confidence provenance in editorial.fieldSources"
+          }
+        },
+        {
+          "id": "2ace3d5bc3c9",
+          "severity": "review",
+          "count": 4,
+          "ids": [
+            "chiringashima-island",
+            "furumachi-geigi-district",
+            "kanayamachi-casting-district",
+            "nagamachi-samurai-district"
+          ],
+          "value": {
+            "heatTolerance": 6,
+            "rainFriendly": 3,
+            "walkingIntensity": 4
+          },
+          "disposition": {
+            "category": "B",
+            "action": "confidence-gated",
+            "reason": "KAI-518 reviewed Kanayamachi Casting District's open historic-streetscape comfort estimate alongside Chiringashima and Nagamachi. The shared 6/3/4 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
+          }
+        },
+        {
           "id": "8099d3b2b5aa",
           "severity": "review",
           "count": 4,
@@ -12755,27 +12842,6 @@
             "category": "B",
             "action": "confidence-gated",
             "reason": "KAI-523 reviewed the indoor/covered-visit comfort vector shared by Furano Cheese Factory, Kushiro Washo Market, Karato Market and Matsue Vogel Park (7/8/2). The shared vector is low-confidence editorial comfort evidence only; keep it confidence gated."
-          }
-        },
-        {
-          "id": "8d074d9cdc5d",
-          "severity": "review",
-          "count": 4,
-          "ids": [
-            "botchan-train-matsuyama",
-            "dejima-nagasaki",
-            "saitama-city",
-            "ueno-taito"
-          ],
-          "value": {
-            "heatTolerance": 6,
-            "rainFriendly": 6,
-            "walkingIntensity": 5
-          },
-          "disposition": {
-            "category": "C",
-            "action": "model-estimate",
-            "reason": "KAI-89 model estimate: all members derived by the documented model (scripts/models/DESIGN.md); low-confidence provenance in editorial.fieldSources"
           }
         },
         {
@@ -12839,26 +12905,6 @@
             "category": "B",
             "action": "confidence-gated",
             "reason": "KAI-518 reviewed Kehi Jingu Shrine's open shrine-precinct comfort estimate alongside Horikawa Canal and Okama Crater. The shared 6/3/2 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
-          }
-        },
-        {
-          "id": "2ace3d5bc3c9",
-          "severity": "review",
-          "count": 3,
-          "ids": [
-            "chiringashima-island",
-            "kanayamachi-casting-district",
-            "nagamachi-samurai-district"
-          ],
-          "value": {
-            "heatTolerance": 6,
-            "rainFriendly": 3,
-            "walkingIntensity": 4
-          },
-          "disposition": {
-            "category": "B",
-            "action": "confidence-gated",
-            "reason": "KAI-518 reviewed Kanayamachi Casting District's open historic-streetscape comfort estimate alongside Chiringashima and Nagamachi. The shared 6/3/4 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
           }
         },
         {

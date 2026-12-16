@@ -61,7 +61,24 @@
       "sortOrder": 11
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "featuredDestinationIds": [
+      "toki-messe-tower-niigata",
+      "northern-culture-museum",
+      "pia-bandai",
+      "minatopia-niigata-history-museum",
+      "furumachi-geigi-district"
+    ],
+    "nearbyDestinationIds": [
+      "toki-messe-tower-niigata",
+      "northern-culture-museum",
+      "pia-bandai",
+      "minatopia-niigata-history-museum",
+      "furumachi-geigi-district",
+      "shibata-castle",
+      "sado-island"
+    ]
+  },
   "comfort": {
     "heatTolerance": 6,
     "rainFriendly": 5,

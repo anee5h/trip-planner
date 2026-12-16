@@ -1,0 +1,384 @@
+{
+  "id": "sado-kinzan-gold-mine",
+  "name": "Sado Kinzan Gold Mine",
+  "nameJa": "史跡 佐渡金山",
+  "aliases": [
+    "史跡 佐渡金山",
+    "佐渡金山",
+    "さどきんざん",
+    "佐渡金銀山",
+    "Historic Site Sado Gold Mine",
+    "Sado Gold Mine",
+    "Sado Kinzan",
+    "Sado Kinzan Gold Mine"
+  ],
+  "prefecture": "Niigata",
+  "region": "Chubu",
+  "kind": "historic",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Niigata:sado",
+  "coordinates": {
+    "lat": 38.041717,
+    "lng": 138.256102
+  },
+  "categories": [
+    "Heritage",
+    "History",
+    "Museum",
+    "Industrial Heritage",
+    "UNESCO World Heritage"
+  ],
+  "tags": [
+    "Sado Kinzan Gold Mine",
+    "史跡 佐渡金山",
+    "佐渡金山",
+    "Sado Island",
+    "Sado",
+    "Niigata",
+    "Gold Mine",
+    "UNESCO World Heritage",
+    "Historic Site",
+    "Doyu no Warito"
+  ],
+  "description": "The Historic Site Sado Gold Mine visitor complex at Aikawa on Sado Island, where the preserved Sotafu and Doyu mine tunnels, the Doyu-no-Warito open-pit fissure and mining machinery illustrate centuries of gold and silver extraction.",
+  "highlights": [
+    "Historic Sotafu and Doyu mine tunnels, mining machinery and the Doyu-no-Warito fissure",
+    "Standard no-reservation course about 60–90 minutes; adult ¥1,500 until the January 1, 2027 revision",
+    "Free parking for about 500 cars; Sado Island has no trains and is reached by ferry"
+  ],
+  "notes": "The standard no-reservation Sado Gold Mine Course (about 60–90 minutes) covers the Sotafu and Doyu tunnels, the Doyu-no-Warito fissure and the attached museum with the gold-bar touch experience. Official pricing currently lists adult (junior high school and older) ¥1,500 and elementary school ¥750; the official notice says prices rise on January 1, 2027 to ¥2,000 adult and ¥1,000 elementary, so recheck before travel. Guided Yamashi tours, the Island MIRRORGE mixed-reality course, gold-leaf workshops and other courses are separate, and some require reservations by 16:00 the previous day. Hours are 08:00–17:30 with last admission at 16:00 from April to October and 08:30–17:00 with last admission at 15:30 from November to March; the site normally operates year-round, but the November 5, 2026 winter-maintenance notice lists closures on December 2, 3, 9, 16 and 23, 2026, every Wednesday in January and February 2027, and says weather or maintenance can cause sudden changes. The Doyu-no-Warito approach path closes at 16:30 (16:00 in winter). Tunnels stay around 10°C year-round, so bring long sleeves even in summer; Sotafu has about 190 stairs and is not wheelchair accessible, while Doyu is partly accessible with a turnaround before about 30 stairs, and paths can be slippery with low ceilings in places. Parking is free for about 500 cars. Sado Island has no trains: ferries run from Niigata Port to Ryotsu Port (jetfoil about 65 minutes, car ferry about 2 hours 30 minutes) and from Naoetsu Port to Ogi Port (car ferry about 2 hours 40 minutes; check Sado Kisen timetables and fares). From Ryotsu Port the site is about 30 km/60 minutes by car (about 90 minutes via the O-Sado Skyline) or about 70 minutes by route bus to Sado Kinzan (or about 60 minutes to Aikawa then transfer about 10 minutes); from Ogi Port about 45 km/80 minutes by car or about 90 minutes by bus to Aikawa then transfer about 10 minutes; the Aikawa area loop bus costs ¥100 per ride (children junior high and under free). Check Niigata Kotsu Sado timetables and fares.",
+  "notesJa": "予約不要の基本コース「佐渡金山コース」は約60〜90分で、宗太夫坑・道遊坑、道遊の割戸、併設資料館（佐渡小判や金塊取り出し体験）を見学できます。公式料金表では現在、大人（中学生以上）1,500円、小学生750円です。2026年11月5日のお知らせにより2027年1月1日入場分から大人2,000円・小学生1,000円に改定されるため、旅行前に最新料金を確認してください。ガイド付き山師ツアー、ISLAND MIRRORGEコース、金箔貼りなどのワークショップ、その他コースは別料金で、前日16時までの予約が必要なものがあります。入館時間は4月〜10月が8:00〜17:30（最終入場16:00）、11月〜3月が8:30〜17:00（最終入場15:30）です。通常は年中営業ですが、2026年11月5日の冬季メンテナンス休業案内では2026年12月2日・3日・9日・16日・23日、2027年1月・2月の毎週水曜日が休業予定で、天候や保全工事で急な変更・中止がある場合があります。道遊の割戸の間近へ向かう通路は16:30（冬季16:00）に閉まります。坑道内は年間約10℃なので夏でも上着があると安心です。宗太夫坑は階段が約190段あり車椅子では見学できず、道遊坑は約30段の階段手前で折り返せば車椅子でも一部見学できます。坑道内は滑りやすく天井が低い場所があります。駐車場は無料で約500台分あります。佐渡島内に鉄道はなく、新潟港〜両津港はジェットフォイル約65分・カーフェリー約2時間30分、直江津港〜小木港はカーフェリー約2時間40分です（佐渡汽船の時刻表・運賃を確認）。両津港からは車で約30km・約60分（大佐渡スカイライン経由は約90分）、路線バス「佐渡金山」行きで約70分、または「相川」行き約60分→「相川」乗り換え約10分です。小木港からは車で約45km・約80分、路線バス「相川」行き約90分→乗り換え約10分です。相川地区の循環バスは1乗車100円（中学生以下無料）です。路線バスの時刻表・運賃は新潟交通佐渡で確認してください。",
+  "parking": "Free on-site parking for about 500 cars according to the official price page; check official notices for busy-period guidance.",
+  "parkingJa": "公式料金ページでは無料駐車場約500台分と案内されています。混雑時の案内は公式のお知らせを確認してください。",
+  "openingHours": "April–October 08:00–17:30 (last admission 16:00); November–March 08:30–17:00 (last admission 15:30). Normally open year-round, but the November 5, 2026 notice lists winter-maintenance closures on December 2, 3, 9, 16 and 23, 2026 and every Wednesday in January and February 2027 (no March closures planned); check latest notices for weather or maintenance changes. Doyu-no-Warito approach path closes 16:30 (16:00 in winter).",
+  "openingHoursJa": "4月〜10月 8:00〜17:30（最終入場16:00）、11月〜3月 8:30〜17:00（最終入場15:30）。通常は年中営業ですが、2026年11月5日のお知らせでは2026年12月2日・3日・9日・16日・23日と2027年1月・2月の毎週水曜日が冬季メンテナンス休業予定（3月は休業予定なし）です。天候や保全工事による変更は最新のお知らせを確認してください。道遊の割戸の間近へ向かう通路は16:30（冬季16:00）に閉まります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.sado-kinzan.com/price/"
+  },
+  "content": {
+    "en": {
+      "name": "Sado Kinzan Gold Mine",
+      "description": "The Historic Site Sado Gold Mine visitor complex at Aikawa on Sado Island, where the preserved Sotafu and Doyu mine tunnels, the Doyu-no-Warito open-pit fissure and mining machinery illustrate centuries of gold and silver extraction.",
+      "highlights": [
+        "Historic Sotafu and Doyu mine tunnels, mining machinery and the Doyu-no-Warito fissure",
+        "Standard no-reservation course about 60–90 minutes; adult ¥1,500 until the January 1, 2027 revision",
+        "Free parking for about 500 cars; Sado Island has no trains and is reached by ferry"
+      ],
+      "notes": "The standard no-reservation Sado Gold Mine Course (about 60–90 minutes) covers the Sotafu and Doyu tunnels, the Doyu-no-Warito fissure and the attached museum with the gold-bar touch experience. Official pricing currently lists adult (junior high school and older) ¥1,500 and elementary school ¥750; the official notice says prices rise on January 1, 2027 to ¥2,000 adult and ¥1,000 elementary, so recheck before travel. Guided Yamashi tours, the Island MIRRORGE mixed-reality course, gold-leaf workshops and other courses are separate, and some require reservations by 16:00 the previous day. Hours are 08:00–17:30 with last admission at 16:00 from April to October and 08:30–17:00 with last admission at 15:30 from November to March; the site normally operates year-round, but the November 5, 2026 winter-maintenance notice lists closures on December 2, 3, 9, 16 and 23, 2026, every Wednesday in January and February 2027, and says weather or maintenance can cause sudden changes. The Doyu-no-Warito approach path closes at 16:30 (16:00 in winter). Tunnels stay around 10°C year-round, so bring long sleeves even in summer; Sotafu has about 190 stairs and is not wheelchair accessible, while Doyu is partly accessible with a turnaround before about 30 stairs, and paths can be slippery with low ceilings in places. Parking is free for about 500 cars. Sado Island has no trains: ferries run from Niigata Port to Ryotsu Port (jetfoil about 65 minutes, car ferry about 2 hours 30 minutes) and from Naoetsu Port to Ogi Port (car ferry about 2 hours 40 minutes; check Sado Kisen timetables and fares). From Ryotsu Port the site is about 30 km/60 minutes by car (about 90 minutes via the O-Sado Skyline) or about 70 minutes by route bus to Sado Kinzan (or about 60 minutes to Aikawa then transfer about 10 minutes); from Ogi Port about 45 km/80 minutes by car or about 90 minutes by bus to Aikawa then transfer about 10 minutes; the Aikawa area loop bus costs ¥100 per ride (children junior high and under free). Check Niigata Kotsu Sado timetables and fares.",
+      "parking": "Free on-site parking for about 500 cars according to the official price page; check official notices for busy-period guidance.",
+      "openingHours": "April–October 08:00–17:30 (last admission 16:00); November–March 08:30–17:00 (last admission 15:30). Normally open year-round, but the November 5, 2026 notice lists winter-maintenance closures on December 2, 3, 9, 16 and 23, 2026 and every Wednesday in January and February 2027 (no March closures planned); check latest notices for weather or maintenance changes. Doyu-no-Warito approach path closes 16:30 (16:00 in winter)."
+    },
+    "ja": {
+      "name": "史跡 佐渡金山",
+      "description": "佐渡市相川にある史跡佐渡金山の観光施設。宗太夫坑・道遊坑の坑道、道遊の割戸、機械設備などを保存・公開し、江戸時代から近代まで続いた金銀採掘の歴史を伝えます。",
+      "highlights": [
+        "宗太夫坑・道遊坑の坑道、機械設備、道遊の割戸を見学",
+        "予約不要の基本コースは約60〜90分、大人1,500円（2027年1月1日改定予定）",
+        "無料駐車場は約500台分。佐渡島内に鉄道はなくフェリーでアクセス"
+      ],
+      "notes": "予約不要の基本コース「佐渡金山コース」は約60〜90分で、宗太夫坑・道遊坑、道遊の割戸、併設資料館（佐渡小判や金塊取り出し体験）を見学できます。公式料金表では現在、大人（中学生以上）1,500円、小学生750円です。2026年11月5日のお知らせにより2027年1月1日入場分から大人2,000円・小学生1,000円に改定されるため、旅行前に最新料金を確認してください。ガイド付き山師ツアー、ISLAND MIRRORGEコース、金箔貼りなどのワークショップ、その他コースは別料金で、前日16時までの予約が必要なものがあります。入館時間は4月〜10月が8:00〜17:30（最終入場16:00）、11月〜3月が8:30〜17:00（最終入場15:30）です。通常は年中営業ですが、2026年11月5日の冬季メンテナンス休業案内では2026年12月2日・3日・9日・16日・23日、2027年1月・2月の毎週水曜日が休業予定で、天候や保全工事で急な変更・中止がある場合があります。道遊の割戸の間近へ向かう通路は16:30（冬季16:00）に閉まります。坑道内は年間約10℃なので夏でも上着があると安心です。宗太夫坑は階段が約190段あり車椅子では見学できず、道遊坑は約30段の階段手前で折り返せば車椅子でも一部見学できます。坑道内は滑りやすく天井が低い場所があります。駐車場は無料で約500台分あります。佐渡島内に鉄道はなく、新潟港〜両津港はジェットフォイル約65分・カーフェリー約2時間30分、直江津港〜小木港はカーフェリー約2時間40分です（佐渡汽船の時刻表・運賃を確認）。両津港からは車で約30km・約60分（大佐渡スカイライン経由は約90分）、路線バス「佐渡金山」行きで約70分、または「相川」行き約60分→「相川」乗り換え約10分です。小木港からは車で約45km・約80分、路線バス「相川」行き約90分→乗り換え約10分です。相川地区の循環バスは1乗車100円（中学生以下無料）です。路線バスの時刻表・運賃は新潟交通佐渡で確認してください。",
+      "parking": "公式料金ページでは無料駐車場約500台分と案内されています。混雑時の案内は公式のお知らせを確認してください。",
+      "openingHours": "4月〜10月 8:00〜17:30（最終入場16:00）、11月〜3月 8:30〜17:00（最終入場15:30）。通常は年中営業ですが、2026年11月5日のお知らせでは2026年12月2日・3日・9日・16日・23日と2027年1月・2月の毎週水曜日が冬季メンテナンス休業予定（3月は休業予定なし）です。天候や保全工事による変更は最新のお知らせを確認してください。道遊の割戸の間近へ向かう通路は16:30（冬季16:00）に閉まります。"
+    }
+  },
+  "officialWebsite": "https://www.sado-kinzan.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Dohyu_no_Warito_ac_%283%29.jpg/1280px-Dohyu_no_Warito_ac_%283%29.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Dohyu_no_Warito_ac_%283%29.jpg/1280px-Dohyu_no_Warito_ac_%283%29.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Asturio Cantabrio, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dohyu_no_Warito_ac_(3).jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 2,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Official Sado Gold Mine Course takes about 60–90 minutes; editorial range adds time for the museum, grounds and photos."
+  },
+  "walkingMin": 90,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for the Sotafu and Doyu tunnels, museum and outdoor mine paths, including stairs."
+  },
+  "indoorPercent": 60,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 7,
+    "walkingIntensity": 4
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Tunnels are sheltered with temperatures around 10°C, while the Doyu-no-Warito path and grounds are outdoors; stairs and narrow passages affect walking."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.8,
+    "couple": 8.5,
+    "summer": 8.5,
+    "winter": 7.8,
+    "rain": 7.9,
+    "food": 7.5,
+    "photography": 8.9,
+    "relaxation": 7.8,
+    "value": 8.6,
+    "uniqueness": 9.2
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.8,
+    "summer": 8.5,
+    "autumn": 8.9,
+    "winter": 8
+  },
+  "bestMonths": [4, 5, 6, 7, 9, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Mine tunnels stay around 10°C year-round; spring through autumn are mildest for the outdoor Doyu-no-Warito and grounds, while winter has shorter hours and maintenance closures."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 1500,
+      "max": 1500
+    },
+    "scope": "general_entry",
+    "basis": "Official Sado Gold Mine price page lists ordinary adult (junior high school and older) admission at ¥1,500 for the standard no-reservation Sado Gold Mine Course, including the attached museum; elementary school ¥750; other courses, guided tours, workshops and reservations are separate. The official notice states adult admission rises to ¥2,000 (elementary ¥1,000) from January 1, 2027, so this fact is reviewed monthly.",
+    "sourceUrls": [
+      "https://www.sado-kinzan.com/price/",
+      "https://www.sado-kinzan.com/information/122/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 1
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Official access describes Sado Island as having no trains, with ferries from Niigata Port to Ryotsu Port (jetfoil about 65 minutes, car ferry about 2 hours 30 minutes) and Naoetsu Port to Ogi Port (car ferry about 2 hours 40 minutes), and route buses from Ryotsu or Ogi to Sado Kinzan or Aikawa with transfers (Aikawa area loop bus ¥100 per ride; children junior high and under free); timetables and fares must be checked with Sado Kisen and Niigata Kotsu Sado. The official pages do not publish an ordinary through fare or combined ferry/bus timetable for the whole journey, so numeric local transport is unavailable and ferry fares are not invented."
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "sado-island",
+      "shukunegi-historic-district",
+      "sado-toki-forest-park"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-524: added Sado Kinzan Gold Mine as a standalone Sado City heritage sight with verified seasonal hours, winter maintenance closures, ordinary adult admission and January 2027 price-revision notice, island ferry/bus access caveats and a licensed Wikimedia Commons hero image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.sado-kinzan.com/",
+        "title": "Historic Site Sado Gold Mine official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.sado-kinzan.com/price/",
+        "title": "Historic Site Sado Gold Mine: prices, hours and parking",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.sado-kinzan.com/sadogoldmine/",
+        "title": "Historic Site Sado Gold Mine: standard course",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.sado-kinzan.com/access/",
+        "title": "Historic Site Sado Gold Mine: access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.sado-kinzan.com/information/122/",
+        "title": "Historic Site Sado Gold Mine: January 2027 price revision notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.sado-kinzan.com/information/123/",
+        "title": "Historic Site Sado Gold Mine: winter maintenance closures 2026-2027",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.sado-kinzan.com/information/14/",
+        "title": "Historic Site Sado Gold Mine: winter opening-hours notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.sado-kinzan.com/en/",
+        "title": "Historic Site Sado Gold Mine: English overview",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E6%B8%A1%E9%87%91%E5%B1%B1",
+        "title": "Japanese Wikipedia: 佐渡金山",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Dohyu_no_Warito_ac_(3).jpg",
+        "title": "Wikimedia Commons: Dohyu no Warito",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.sado-kinzan.com/sadogoldmine/",
+          "title": "Historic Site Sado Gold Mine: standard course",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.sado-kinzan.com/en/",
+          "title": "Historic Site Sado Gold Mine: English overview",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.sado-kinzan.com/price/",
+          "title": "Historic Site Sado Gold Mine: prices, hours and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.sado-kinzan.com/sadogoldmine/",
+          "title": "Historic Site Sado Gold Mine: standard course details",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.sado-kinzan.com/access/",
+          "title": "Historic Site Sado Gold Mine: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.sado-kinzan.com/information/123/",
+          "title": "Historic Site Sado Gold Mine: winter maintenance closures",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.sado-kinzan.com/price/",
+          "title": "Historic Site Sado Gold Mine: hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.sado-kinzan.com/information/14/",
+          "title": "Historic Site Sado Gold Mine: winter opening-hours notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.sado-kinzan.com/information/123/",
+          "title": "Historic Site Sado Gold Mine: winter maintenance closures",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.sado-kinzan.com/price/",
+          "title": "Historic Site Sado Gold Mine: price table",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.sado-kinzan.com/information/122/",
+          "title": "Historic Site Sado Gold Mine: January 2027 price revision",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.sado-kinzan.com/access/",
+          "title": "Historic Site Sado Gold Mine: address 新潟県佐渡市下相川1305",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=38.041717&mlon=138.256102#map=17/38.041717/138.256102",
+          "title": "OpenStreetMap coordinates for 史跡 佐渡金山（相川宗徳町）",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.sado-kinzan.com/access/",
+          "title": "Historic Site Sado Gold Mine: ferry and bus access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 8.9,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-9\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  },
+  "transportZoneId": "sado"
+}

@@ -59,7 +59,7 @@
   "status": "beta",
   "relationships": {
     "featuredDestinationIds": [],
-    "nearbyDestinationIds": []
+    "nearbyDestinationIds": ["ponshukan-echigo-yuzawa", "gala-yuzawa"]
   },
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Kiyotsu_Gorge_2020-08-09_%281%29_sa.jpg/1920px-Kiyotsu_Gorge_2020-08-09_%281%29_sa.jpg",
   "walkingIntensity": "high",

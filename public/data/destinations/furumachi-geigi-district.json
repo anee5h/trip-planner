@@ -1,0 +1,379 @@
+{
+  "id": "furumachi-geigi-district",
+  "name": "Niigata Furumachi Geigi District",
+  "nameJa": "古町花街",
+  "aliases": [
+    "古町花街",
+    "ふるまちかがい",
+    "古町芸妓",
+    "古町花街の街並み",
+    "Furumachi Kagai",
+    "Furumachi Geigi",
+    "Furumachi Geigi District",
+    "Furumachi Hanamachi",
+    "Niigata Furumachi Geigi District"
+  ],
+  "prefecture": "Niigata",
+  "region": "Chubu",
+  "kind": "historic_town",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Niigata:niigata",
+  "coordinates": {
+    "lat": 37.924157,
+    "lng": 139.04595
+  },
+  "categories": [
+    "Historic District",
+    "Culture",
+    "Geigi",
+    "Architecture",
+    "Heritage"
+  ],
+  "tags": [
+    "古町花街",
+    "Niigata Furumachi Geigi District",
+    "Furumachi Kagai",
+    "Niigata City",
+    "Niigata",
+    "Geigi",
+    "Historic District",
+    "Nabechaya-dori",
+    "Hanamachi"
+  ],
+  "description": "A surviving historic geigi district in central Niigata's Furumachi, centred on the wooden ryotei and teahouse lanes around Nabechaya-dori in Furumachi 8–9 chome, where traditional geigi arts continue alongside restaurants and bars.",
+  "highlights": [
+    "Historic geigi district across Furumachi-dori, Nishibori-mae-dori and Higashi-bori-dori 8–9 chome",
+    "Good public walk endpoint: the Nabechaya-dori (Higashi-shinmichi) lane in Furumachi 8-chome",
+    "Free public street walk; meals, reserved geigi performances, tours and parking are separate"
+  ],
+  "notes": "Furumachi Kagai is a public historic street district, not a ticketed attraction. The official shopping-street guide describes the hanamachi as the lanes of Furumachi-dori, Nishibori-mae-dori and Higashi-bori-dori 8- and 9-chome, while the Niigata Sangyo Cooperative (Furumachi Kagai association) publishes the historic map and represents local ryotei and geigi. A practical public walk endpoint is the Nabechaya-dori (Higashi-shinmichi) lane in Furumachi 8-chome, where wooden ryotei walls and the Nabechaya exterior sit on a paved public street; from there walk the surrounding lanes of 8–9 chome. Many buildings remain private ryotei, ochaya, teahouses, bars and residences, so do not enter without a reservation and keep noise low. Geigi performances are not an evergreen walk-in show: they are arranged separately for specific dates through ryotei, events or current lodging packages such as NIPPONIA Niigata Furumachi Kagai (opened June 2026, where guests can watch geigi dance), with separate charges and reservation/date requirements; check current listings before planning around a performance. There is no admission ticket; meals, reserved performances, paid guided tours/events and parking are separate. The official Furumachi access page lists route buses from JR Niigata Station Bandai bus terminal to Furumachi about 7–8 minutes for ¥260 adult (¥130 child), taxi about 5 minutes, and walking about 30 minutes for the roughly 2 km to Furumachi crossroads; about 65 partner parking lots (around 3,500 cars) offer 30-minute free tickets according to purchases at participating shops.",
+  "notesJa": "古町花街は入場券のある施設ではなく、現役の花街として生活・営業が続く歴史的な街並みです。新潟ふるまち公式ガイドでは、古町通8番町・9番町、西堀前通8番町・9番町、東堀通8番町・9番町の一帯を古町花街と紹介しています。新潟三業協同組合（新潟市料理業組合・新潟芸妓置屋組合）と古町花街の会が歴史ある花街文化の継承とマップ・イベント案内を担っています。公開されている街歩きの入口としては、古町通8番町の鍋茶屋通り（東新道）が分かりやすく、板壁の料亭街と鍋茶屋の外観を公共の石畳の道から眺められます。そこから8〜9番町の小路を巡れますが、建物の多くは営業中の料亭・待合・置屋・バー・住居なので、予約なく立ち入らず静かに歩いてください。古町芸妓の踊りは通年の常設公演ではなく、料亭・イベント・宿泊プランなどで日付・予約・別料金ごとに手配されます（2026年6月開業の「NIPPONIA 新潟古町 花街」は宿泊者が芸妓の踊りを鑑賞できる分散型宿泊施設として観光案内でも紹介されています）。公演を目当てにする場合は最新の催し・予約情報を確認してください。見学自体に料金はかからず、食事、予約公演、有料ガイドツアー・イベント、駐車場は別途です。新潟ふるまち公式アクセスでは、JR新潟駅万代口バスターミナルから古町方面への路線バス約7〜8分・大人260円（こども130円）、タクシー約5分、古町十字路まで約2kmを徒歩約30分と案内されています。古町・本町提携駐車場は65か所・約3,500台で、協力店での買い物・飲食金額に応じて30分単位の無料駐車券がもらえます。",
+  "parking": "Paid partner parking around Furumachi and Honcho: about 65 lots and 3,500 cars; participating shops issue 30-minute free parking tickets according to purchase or dining spend.",
+  "parkingJa": "古町・本町提携駐車場が65か所・約3,500台分あります。協力店での買い物・飲食金額に応じて30分単位の無料駐車券が配布されます。",
+  "openingHours": "Public lanes are open to walk at any time with no gate or admission ticket. Ryotei, ochaya and teahouses are private businesses; geigi performances are arranged separately by reservation and date, not as an evergreen walk-in show, so check current event and booking listings.",
+  "openingHoursJa": "公共の街路は門や入場券がなく自由に歩けます。料亭・待合・茶屋は営業中の私的施設で、古町芸妓の踊りは通年の常設公演ではなく日付・予約ごとの別手配です。最新の催し・予約情報を確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://furumachi-sangyou.jp/kagai/"
+  },
+  "content": {
+    "en": {
+      "name": "Niigata Furumachi Geigi District",
+      "description": "A surviving historic geigi district in central Niigata's Furumachi, centred on the wooden ryotei and teahouse lanes around Nabechaya-dori in Furumachi 8–9 chome, where traditional geigi arts continue alongside restaurants and bars.",
+      "highlights": [
+        "Historic geigi district across Furumachi-dori, Nishibori-mae-dori and Higashi-bori-dori 8–9 chome",
+        "Good public walk endpoint: the Nabechaya-dori (Higashi-shinmichi) lane in Furumachi 8-chome",
+        "Free public street walk; meals, reserved geigi performances, tours and parking are separate"
+      ],
+      "notes": "Furumachi Kagai is a public historic street district, not a ticketed attraction. The official shopping-street guide describes the hanamachi as the lanes of Furumachi-dori, Nishibori-mae-dori and Higashi-bori-dori 8- and 9-chome, while the Niigata Sangyo Cooperative (Furumachi Kagai association) publishes the historic map and represents local ryotei and geigi. A practical public walk endpoint is the Nabechaya-dori (Higashi-shinmichi) lane in Furumachi 8-chome, where wooden ryotei walls and the Nabechaya exterior sit on a paved public street; from there walk the surrounding lanes of 8–9 chome. Many buildings remain private ryotei, ochaya, teahouses, bars and residences, so do not enter without a reservation and keep noise low. Geigi performances are not an evergreen walk-in show: they are arranged separately for specific dates through ryotei, events or current lodging packages such as NIPPONIA Niigata Furumachi Kagai (opened June 2026, where guests can watch geigi dance), with separate charges and reservation/date requirements; check current listings before planning around a performance. There is no admission ticket; meals, reserved performances, paid guided tours/events and parking are separate. The official Furumachi access page lists route buses from JR Niigata Station Bandai bus terminal to Furumachi about 7–8 minutes for ¥260 adult (¥130 child), taxi about 5 minutes, and walking about 30 minutes for the roughly 2 km to Furumachi crossroads; about 65 partner parking lots (around 3,500 cars) offer 30-minute free tickets according to purchases at participating shops.",
+      "parking": "Paid partner parking around Furumachi and Honcho: about 65 lots and 3,500 cars; participating shops issue 30-minute free parking tickets according to purchase or dining spend.",
+      "openingHours": "Public lanes are open to walk at any time with no gate or admission ticket. Ryotei, ochaya and teahouses are private businesses; geigi performances are arranged separately by reservation and date, not as an evergreen walk-in show, so check current event and booking listings."
+    },
+    "ja": {
+      "name": "古町花街",
+      "description": "新潟市中央区古町に残る現役の花街。古町通8・9番町の鍋茶屋通りを中心に、木造の料亭や待合、置屋の街並みと古町芸妓の伝統文化が息づき、飲食店やバーと共存しています。",
+      "highlights": [
+        "古町通・西堀前通・東堀通の8番町・9番町に広がる現役の花街",
+        "街歩きの入口にしやすい古町8番町の鍋茶屋通り（東新道）",
+        "街の見学は無料。食事・予約制の芸妓公演・ガイド・駐車場は別途"
+      ],
+      "notes": "古町花街は入場券のある施設ではなく、現役の花街として生活・営業が続く歴史的な街並みです。新潟ふるまち公式ガイドでは、古町通8番町・9番町、西堀前通8番町・9番町、東堀通8番町・9番町の一帯を古町花街と紹介しています。新潟三業協同組合（新潟市料理業組合・新潟芸妓置屋組合）と古町花街の会が歴史ある花街文化の継承とマップ・イベント案内を担っています。公開されている街歩きの入口としては、古町通8番町の鍋茶屋通り（東新道）が分かりやすく、板壁の料亭街と鍋茶屋の外観を公共の石畳の道から眺められます。そこから8〜9番町の小路を巡れますが、建物の多くは営業中の料亭・待合・置屋・バー・住居なので、予約なく立ち入らず静かに歩いてください。古町芸妓の踊りは通年の常設公演ではなく、料亭・イベント・宿泊プランなどで日付・予約・別料金ごとに手配されます（2026年6月開業の「NIPPONIA 新潟古町 花街」は宿泊者が芸妓の踊りを鑑賞できる分散型宿泊施設として観光案内でも紹介されています）。公演を目当てにする場合は最新の催し・予約情報を確認してください。見学自体に料金はかからず、食事、予約公演、有料ガイドツアー・イベント、駐車場は別途です。新潟ふるまち公式アクセスでは、JR新潟駅万代口バスターミナルから古町方面への路線バス約7〜8分・大人260円（こども130円）、タクシー約5分、古町十字路まで約2kmを徒歩約30分と案内されています。古町・本町提携駐車場は65か所・約3,500台で、協力店での買い物・飲食金額に応じて30分単位の無料駐車券がもらえます。",
+      "parking": "古町・本町提携駐車場が65か所・約3,500台分あります。協力店での買い物・飲食金額に応じて30分単位の無料駐車券が配布されます。",
+      "openingHours": "公共の街路は門や入場券がなく自由に歩けます。料亭・待合・茶屋は営業中の私的施設で、古町芸妓の踊りは通年の常設公演ではなく日付・予約ごとの別手配です。最新の催し・予約情報を確認してください。"
+    }
+  },
+  "officialWebsite": "https://furumachi-sangyou.jp/kagai/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Nabedyaya-dori_Niigata_20131021.JPG/1280px-Nabedyaya-dori_Niigata_20131021.JPG",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Nabedyaya-dori_Niigata_20131021.JPG/1280px-Nabedyaya-dori_Niigata_20131021.JPG",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "DAI-nk, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nabedyaya-dori_Niigata_20131021.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for walking the historic lanes around Nabechaya-dori and Furumachi 8–9 chome, with time for photos and a stop."
+  },
+  "walkingMin": 60,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for a self-guided walk through the hanamachi lanes and neighbouring Furumachi streets."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 3,
+    "walkingIntensity": 4
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Outdoor street walk with few sheltered stops; rain, snow and heat strongly affect comfort."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.3,
+    "couple": 8.5,
+    "summer": 8,
+    "winter": 7.8,
+    "rain": 6.5,
+    "food": 8.9,
+    "photography": 8.8,
+    "relaxation": 8,
+    "value": 8.7,
+    "uniqueness": 8.9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.5,
+    "summer": 8.1,
+    "autumn": 8.5,
+    "winter": 7.9
+  },
+  "bestMonths": [4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Public lanes can be walked year-round; spring and autumn are mildest for exploring the historic streets, while summer and winter evenings can still be atmospheric."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Furumachi shopping-street guide and Niigata Sangyo Cooperative pages describe Furumachi Kagai as a public historic street district with no single admission ticket; individual ryotei meals, reserved/dated geigi performances, separate tours/events and paid parking are optional paid components.",
+    "sourceUrls": [
+      "https://niigata-furumachi.jp/culture_cat/kagai/",
+      "https://furumachi-sangyou.jp/kagai/",
+      "https://niigata-furumachi.jp/access/access_parking/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Ryotei meals and reserved, date-specific geigi performances (reservation required; charges vary)",
+        "sourceUrl": "https://furumachi-sangyou.jp/kagai/"
+      },
+      {
+        "name": "Paid partner parking in Furumachi/Honcho (about 65 lots, 3,500 cars; 30-minute free tickets according to purchase spend)",
+        "sourceUrl": "https://niigata-furumachi.jp/access/access_parking/"
+      },
+      {
+        "name": "Separate guided tours, events and lodging/performance packages (schedule, reservation and charges vary)",
+        "sourceUrl": "https://niigata-kankou.or.jp/news/detail_108.html"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official Furumachi access page states JR Niigata Station Bandai exit to Furumachi crossroads is about 2 km and about 30 minutes on foot (徒歩約30分); it also lists route buses about 7–8 minutes for ¥260 adult (¥130 child) and taxi about 5 minutes.",
+    "walkingMinutes": 30,
+    "sourceUrls": ["https://niigata-furumachi.jp/access/"],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "niigata-city",
+    "nearbyDestinationIds": [
+      "niigata-city",
+      "toki-messe-tower-niigata",
+      "pia-bandai",
+      "minatopia-niigata-history-museum",
+      "northern-culture-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-524: added Niigata Furumachi Geigi District as a Niigata City historic-district sight with a verified public walk endpoint at Nabechaya-dori, open-area admission scope, optional/dated performance and reservation caveats, access/parking details and a licensed Wikimedia Commons hero image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://furumachi-sangyou.jp/kagai/",
+        "title": "Niigata Sangyo Cooperative / Furumachi Kagai Association: 古町花街",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://niigata-furumachi.jp/culture_cat/kagai/",
+        "title": "Niigata Furumachi official guide: 花街",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://niigata-furumachi.jp/access/",
+        "title": "Niigata Furumachi official guide: access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://niigata-furumachi.jp/access/access_parking/",
+        "title": "Niigata Furumachi official guide: partner parking",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://niigata-kankou.or.jp/news/detail_108.html",
+        "title": "Niigata tourism news: NIPPONIA Niigata Furumachi Kagai and geigi dance",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E7%94%BA%E8%8A%B1%E8%A1%97",
+        "title": "Japanese Wikipedia: 古町花街",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Nabedyaya-dori_Niigata_20131021.JPG",
+        "title": "Wikimedia Commons: Nabechaya-dori, Furumachi 8-chome",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://niigata-furumachi.jp/culture_cat/kagai/",
+          "title": "Niigata Furumachi official guide: 花街",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://furumachi-sangyou.jp/kagai/",
+          "title": "Furumachi Kagai association: 古町花街",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://furumachi-sangyou.jp/kagai/",
+          "title": "Furumachi Kagai association: history, map and events",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://niigata-furumachi.jp/access/",
+          "title": "Niigata Furumachi official guide: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://niigata-kankou.or.jp/news/detail_108.html",
+          "title": "Niigata tourism news: NIPPONIA Niigata Furumachi Kagai and geigi dance",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://niigata-furumachi.jp/culture_cat/kagai/",
+          "title": "Niigata Furumachi official guide: public hanamachi streets",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://furumachi-sangyou.jp/kagai/",
+          "title": "Furumachi Kagai association: private facilities and events",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://niigata-furumachi.jp/culture_cat/kagai/",
+          "title": "Niigata Furumachi official guide: public streets, no admission ticket",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://niigata-furumachi.jp/access/access_parking/",
+          "title": "Niigata Furumachi official guide: partner parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://furumachi-sangyou.jp/kagai/",
+          "title": "Furumachi Kagai association: ryotei and geigi",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://furumachi-sangyou.jp/kagai/",
+          "title": "Furumachi Kagai association address 新潟市中央区古町通九番町1463",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=37.924157&mlon=139.04595#map=17/37.924157/139.04595",
+          "title": "OpenStreetMap coordinates for 古町花街 / 鍋茶屋通り",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://niigata-furumachi.jp/access/",
+          "title": "Niigata Furumachi official guide: walking, bus and taxi access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

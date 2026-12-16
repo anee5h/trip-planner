@@ -1,0 +1,388 @@
+{
+  "id": "pia-bandai",
+  "name": "Pia Bandai",
+  "nameJa": "ピアBandai",
+  "aliases": [
+    "ピアBandai",
+    "ピア万代",
+    "ぴあばんだい",
+    "みなとのマルシェ ピアBandai",
+    "Pia Bandai Niigata",
+    "Minato no Marche Pia Bandai",
+    "Pia Bandai"
+  ],
+  "prefecture": "Niigata",
+  "region": "Chubu",
+  "kind": "market",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Niigata:niigata",
+  "coordinates": {
+    "lat": 37.923086,
+    "lng": 139.061185
+  },
+  "categories": ["Food", "Market", "Seafood", "Shopping", "Waterfront"],
+  "tags": [
+    "Pia Bandai",
+    "ピアBandai",
+    "ピア万代",
+    "Niigata City",
+    "Niigata",
+    "Market",
+    "Seafood",
+    "Food",
+    "Bandaijima",
+    "Local Food"
+  ],
+  "description": "A waterfront food market on Bandaijima in Niigata City, with seafood and produce shops, local sake and souvenir sellers, casual restaurants, and a seasonal outdoor BBQ terrace beside Toki Messe.",
+  "highlights": [
+    "Waterfront market with fresh Sea of Japan seafood, produce, meat, sake, wine and souvenirs",
+    "Casual restaurants, seafood rice bowls, kaiten sushi and a seasonal outdoor BBQ terrace",
+    "Free entry; 141-car parking and about 15 minutes on foot from JR Niigata Station Bandai exit"
+  ],
+  "notes": "Pia Bandai is an open waterfront market and dining complex with free entry and no single admission ticket; individual meals, shopping and seasonal BBQ are separate. Niigata tourism lists facility hours as 09:00–21:00 and no fixed closing day, but the official site and the November 24, 2026 New Year notice stress that each shop sets its own hours and closing days; the 2026 outdoor Peekan BBQ season ended October 24, so check shop listings and seasonal notices. The main parking lot has 141 standard spaces; Niigata tourism lists the first 90 minutes free with purchase-based service, and the official access page describes a QR-code discount at participating shops and paid nearby Bandai Island parking (30 minutes free plus a 30-minute coupon for spending ¥2,000 or more at Pia Bandai). Niigata Kotsu buses from JR Niigata Station Bandai bus terminal serve the market—route 17 for Toki Messe/Sado Kisen to Pia Bandai-mae, or routes 4/5 to Miyaura Chugakko-mae—and the tourist loop bus stops at Pia Bandai (not on winter weekdays). Niigata tourism gives about 15 minutes on foot from the JR Niigata Station Bandai exit or about 10 minutes from Toki Messe; the official site states Pia Bandai is about 2 km from JR Niigata Station and about 6.5 km from Niigata Airport.",
+  "notesJa": "ピアBandaiは入場無料の開かれた海鮮・食の市場施設で、単一の入館券はありません。食事・買い物・季節営業のBBQは別料金です。にいがた観光ナビでは施設の営業時間を9:00〜21:00、定休日なし（いずれも店舗により異なる）としていますが、公式サイトと2026年11月24日の年末年始案内では各店舗ごとに営業時間・休業日が異なると案内されています。2026年の屋外ピーカンBBQは10月24日でシーズン終了しているため、店舗一覧と季節のお知らせを確認してください。駐車場は普通車141台で、にいがた観光ナビでは最初の90分無料・買い物金額によるサービスありと案内されています。公式アクセスでは対象店舗のQRコードによる割引と、近隣の万代島駐車場（30分無料、ピアBandaiで2,000円以上買い物・食事をしたレシート提示で30分無料券）が案内されています。新潟交通バスはJR新潟駅バスターミナル17番線「朱鷺メッセ・佐渡汽船線」で「ピアBandai前」下車、または4番線「空港・松浜線」・5番線「河渡線」で「宮浦中学前」下車です。観光循環バスも「ピアBandai」に停車します（冬季平日を除く）。にいがた観光ナビではJR新潟駅万代口から徒歩約15分、朱鷺メッセから徒歩約10分、公式サイトではJR新潟駅から約2km・新潟空港から約6.5kmと案内されています。",
+  "parking": "141 standard parking spaces on site; Niigata tourism lists the first 90 minutes free with purchase-based service, and the official access page describes QR-code purchase discounts plus nearby Bandai Island parking (30 minutes free, plus a 30-minute free coupon for spending ¥2,000 or more at Pia Bandai).",
+  "parkingJa": "施設内に普通車141台分の駐車場があります。にいがた観光ナビでは最初の90分無料・買い物金額によるサービスありと案内され、公式アクセスでは対象店舗のQRコードによる割引と、近隣の万代島駐車場（30分無料、ピアBandaiで2,000円以上の買い物・食事で30分無料券）が案内されています。",
+  "openingHours": "Niigata tourism lists 09:00–21:00 with no fixed closing day, but individual shops set their own hours and closing days; the official site notes New Year opening with shop-specific schedules. Check shop listings and seasonal notices (the outdoor BBQ terrace is seasonal).",
+  "openingHoursJa": "にいがた観光ナビでは9:00〜21:00・定休日なし（各店舗により異なる）と案内されていますが、店舗ごとに営業時間・休業日が異なります。公式サイトでは年末年始も店舗ごとの営業時間になると案内されています。店舗一覧と季節のお知らせ（屋外BBQは季節営業）を確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://niigata-kankou.or.jp/spot/detail_10111.html"
+  },
+  "content": {
+    "en": {
+      "name": "Pia Bandai",
+      "description": "A waterfront food market on Bandaijima in Niigata City, with seafood and produce shops, local sake and souvenir sellers, casual restaurants, and a seasonal outdoor BBQ terrace beside Toki Messe.",
+      "highlights": [
+        "Waterfront market with fresh Sea of Japan seafood, produce, meat, sake, wine and souvenirs",
+        "Casual restaurants, seafood rice bowls, kaiten sushi and a seasonal outdoor BBQ terrace",
+        "Free entry; 141-car parking and about 15 minutes on foot from JR Niigata Station Bandai exit"
+      ],
+      "notes": "Pia Bandai is an open waterfront market and dining complex with free entry and no single admission ticket; individual meals, shopping and seasonal BBQ are separate. Niigata tourism lists facility hours as 09:00–21:00 and no fixed closing day, but the official site and the November 24, 2026 New Year notice stress that each shop sets its own hours and closing days; the 2026 outdoor Peekan BBQ season ended October 24, so check shop listings and seasonal notices. The main parking lot has 141 standard spaces; Niigata tourism lists the first 90 minutes free with purchase-based service, and the official access page describes a QR-code discount at participating shops and paid nearby Bandai Island parking (30 minutes free plus a 30-minute coupon for spending ¥2,000 or more at Pia Bandai). Niigata Kotsu buses from JR Niigata Station Bandai bus terminal serve the market—route 17 for Toki Messe/Sado Kisen to Pia Bandai-mae, or routes 4/5 to Miyaura Chugakko-mae—and the tourist loop bus stops at Pia Bandai (not on winter weekdays). Niigata tourism gives about 15 minutes on foot from the JR Niigata Station Bandai exit or about 10 minutes from Toki Messe; the official site states Pia Bandai is about 2 km from JR Niigata Station and about 6.5 km from Niigata Airport.",
+      "parking": "141 standard parking spaces on site; Niigata tourism lists the first 90 minutes free with purchase-based service, and the official access page describes QR-code purchase discounts plus nearby Bandai Island parking (30 minutes free, plus a 30-minute free coupon for spending ¥2,000 or more at Pia Bandai).",
+      "openingHours": "Niigata tourism lists 09:00–21:00 with no fixed closing day, but individual shops set their own hours and closing days; the official site notes New Year opening with shop-specific schedules. Check shop listings and seasonal notices (the outdoor BBQ terrace is seasonal)."
+    },
+    "ja": {
+      "name": "ピアBandai",
+      "description": "新潟市中央区万代島の水辺にある食の市場施設。日本海の鮮魚や野菜、精肉、地酒、ワイン、お土産の店が並び、回転寿司や海鮮丼などの飲食店、季節限定の屋外BBQテラスも楽しめます。",
+      "highlights": [
+        "日本海の鮮魚や野菜、肉、地酒、ワイン、お土産が集まる万代島の市場",
+        "回転寿司や海鮮丼などの飲食店、季節限定の屋外BBQテラス",
+        "入場無料、駐車場141台、JR新潟駅万代口から徒歩約15分"
+      ],
+      "notes": "ピアBandaiは入場無料の開かれた海鮮・食の市場施設で、単一の入館券はありません。食事・買い物・季節営業のBBQは別料金です。にいがた観光ナビでは施設の営業時間を9:00〜21:00、定休日なし（いずれも店舗により異なる）としていますが、公式サイトと2026年11月24日の年末年始案内では各店舗ごとに営業時間・休業日が異なると案内されています。2026年の屋外ピーカンBBQは10月24日でシーズン終了しているため、店舗一覧と季節のお知らせを確認してください。駐車場は普通車141台で、にいがた観光ナビでは最初の90分無料・買い物金額によるサービスありと案内されています。公式アクセスでは対象店舗のQRコードによる割引と、近隣の万代島駐車場（30分無料、ピアBandaiで2,000円以上買い物・食事をしたレシート提示で30分無料券）が案内されています。新潟交通バスはJR新潟駅バスターミナル17番線「朱鷺メッセ・佐渡汽船線」で「ピアBandai前」下車、または4番線「空港・松浜線」・5番線「河渡線」で「宮浦中学前」下車です。観光循環バスも「ピアBandai」に停車します（冬季平日を除く）。にいがた観光ナビではJR新潟駅万代口から徒歩約15分、朱鷺メッセから徒歩約10分、公式サイトではJR新潟駅から約2km・新潟空港から約6.5kmと案内されています。",
+      "parking": "施設内に普通車141台分の駐車場があります。にいがた観光ナビでは最初の90分無料・買い物金額によるサービスありと案内され、公式アクセスでは対象店舗のQRコードによる割引と、近隣の万代島駐車場（30分無料、ピアBandaiで2,000円以上の買い物・食事で30分無料券）が案内されています。",
+      "openingHours": "にいがた観光ナビでは9:00〜21:00・定休日なし（各店舗により異なる）と案内されていますが、店舗ごとに営業時間・休業日が異なります。公式サイトでは年末年始も店舗ごとの営業時間になると案内されています。店舗一覧と季節のお知らせ（屋外BBQは季節営業）を確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.bandai-nigiwai.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/2_Bandaijima%2C_Ch%C5%AB%C5%8D-ku%2C_Niigata-shi%2C_Niigata-ken_950-0078%2C_Japan_-_panoramio.jpg/1280px-2_Bandaijima%2C_Ch%C5%AB%C5%8D-ku%2C_Niigata-shi%2C_Niigata-ken_950-0078%2C_Japan_-_panoramio.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/2_Bandaijima%2C_Ch%C5%AB%C5%8D-ku%2C_Niigata-shi%2C_Niigata-ken_950-0078%2C_Japan_-_panoramio.jpg/1280px-2_Bandaijima%2C_Ch%C5%AB%C5%8D-ku%2C_Niigata-shi%2C_Niigata-ken_950-0078%2C_Japan_-_panoramio.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "attribution": "Fumihiko Ueno, CC BY 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2_Bandaijima,_Ch%C5%AB%C5%8D-ku,_Niigata-shi,_Niigata-ken_950-0078,_Japan_-_panoramio.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for browsing the market shops and having a meal; add time for seasonal BBQ."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking the market aisles, waterfront terrace and nearby Toki Messe area."
+  },
+  "indoorPercent": 55,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 6,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Shop buildings provide cover, but the waterfront approach and outdoor BBQ terrace are weather-exposed."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.4,
+    "couple": 8.2,
+    "summer": 8.5,
+    "winter": 8.2,
+    "rain": 7.4,
+    "food": 9.2,
+    "photography": 7.9,
+    "relaxation": 7.7,
+    "value": 8.7,
+    "uniqueness": 7.9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.4,
+    "summer": 8.6,
+    "autumn": 8.6,
+    "winter": 8.2
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Open year-round with shop-specific hours; winter brings Sea of Japan seafood, while summer and early autumn add the outdoor BBQ terrace."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Pia Bandai pages, Niigata City's project page and Niigata tourism describe the waterfront market as an open shopping and dining complex with free entry and no single admission ticket; individual meals, shopping, seasonal BBQ and parking are separate paid components.",
+    "sourceUrls": [
+      "https://www.bandai-nigiwai.jp/about/",
+      "https://www.bandai-nigiwai.jp/access/",
+      "https://niigata-kankou.or.jp/spot/detail_10111.html",
+      "https://www.city.niigata.lg.jp/kurashi/doro/port/nigiwai/nigiwai1.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Meals and shopping at individual shops and restaurants (prices vary)",
+        "sourceUrl": "https://www.bandai-nigiwai.jp/shop/"
+      },
+      {
+        "name": "Seasonal Peekan BBQ outdoor dining (separate charges; seasonal operation, 2026 season ended October 24)",
+        "sourceUrl": "https://www.bandai-nigiwai.jp/shop/621/"
+      },
+      {
+        "name": "Parking (141-car lot; Niigata tourism lists first 90 minutes free with purchase-based service)",
+        "sourceUrl": "https://niigata-kankou.or.jp/spot/detail_10111.html"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Niigata tourism lists Pia Bandai about 15 minutes on foot from the JR Niigata Station Bandai exit (JR新潟駅万代口より徒歩で約15分) and about 10 minutes from Toki Messe; the official Pia Bandai access page gives the address on Bandaijima 2, about 2 km from JR Niigata Station, with Niigata Kotsu bus routes to Pia Bandai-mae or Miyaura Chugakko-mae.",
+    "walkingMinutes": 15,
+    "sourceUrls": [
+      "https://niigata-kankou.or.jp/spot/detail_10111.html",
+      "https://www.bandai-nigiwai.jp/access/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "niigata-city",
+    "nearbyDestinationIds": [
+      "niigata-city",
+      "toki-messe-tower-niigata",
+      "minatopia-niigata-history-museum",
+      "furumachi-geigi-district",
+      "northern-culture-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-524: added Pia Bandai as a Niigata City waterfront market sight with official source, open-area admission scope, shop-hours caveat, individual meal/shopping separation, seasonal BBQ caution, station walking access and parking details.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.bandai-nigiwai.jp/",
+        "title": "Pia Bandai official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.bandai-nigiwai.jp/about/",
+        "title": "Pia Bandai: facility guide and parking",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.bandai-nigiwai.jp/access/",
+        "title": "Pia Bandai: access and parking discounts",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.bandai-nigiwai.jp/news/2730/",
+        "title": "Pia Bandai: year-end and New Year 2026-2027 hours notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://niigata-kankou.or.jp/spot/detail_10111.html",
+        "title": "Niigata tourism: Minato no Marche Pia Bandai",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://www.city.niigata.lg.jp/kurashi/doro/port/nigiwai/nigiwai1.html",
+        "title": "Niigata City: Bandaijima nigiwai project (Pia Bandai)",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%82%A2Bandai",
+        "title": "Japanese Wikipedia: ピアBandai",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:2_Bandaijima,_Ch%C5%AB%C5%8D-ku,_Niigata-shi,_Niigata-ken_950-0078,_Japan_-_panoramio.jpg",
+        "title": "Wikimedia Commons: 2 Bandaijima, Chuo-ku, Niigata",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "tourism_board",
+          "url": "https://niigata-kankou.or.jp/spot/detail_10111.html",
+          "title": "Niigata tourism: Pia Bandai",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.bandai-nigiwai.jp/about/",
+          "title": "Pia Bandai: facility guide",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.bandai-nigiwai.jp/access/",
+          "title": "Pia Bandai: access and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.bandai-nigiwai.jp/news/2730/",
+          "title": "Pia Bandai: year-end and New Year 2026-2027 hours notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://niigata-kankou.or.jp/spot/detail_10111.html",
+          "title": "Niigata tourism: Pia Bandai hours, fees and access",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "tourism_board",
+          "url": "https://niigata-kankou.or.jp/spot/detail_10111.html",
+          "title": "Niigata tourism: Pia Bandai hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.bandai-nigiwai.jp/news/2730/",
+          "title": "Pia Bandai: shop-specific year-end hours notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://niigata-kankou.or.jp/spot/detail_10111.html",
+          "title": "Niigata tourism: Pia Bandai admission free and paid options",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.bandai-nigiwai.jp/about/",
+          "title": "Pia Bandai: facility guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.niigata.lg.jp/kurashi/doro/port/nigiwai/nigiwai1.html",
+          "title": "Niigata City: Pia Bandai public market project",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.bandai-nigiwai.jp/access/",
+          "title": "Pia Bandai: address 新潟市中央区万代島2",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=37.923086&mlon=139.061185#map=17/37.923086/139.061185",
+          "title": "OpenStreetMap coordinates for ピアBandai",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "tourism_board",
+          "url": "https://niigata-kankou.or.jp/spot/detail_10111.html",
+          "title": "Niigata tourism: Pia Bandai walking access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.bandai-nigiwai.jp/access/",
+          "title": "Pia Bandai: bus access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}
