@@ -127,6 +127,23 @@ export function SearchDialog({
   const placeholderText = isMobile
     ? t("search.placeholderMobile")
     : t("search.placeholderDesktop");
+  const showsMobileSuggestions =
+    isMobile && query.trim() === "" && groups.length > 0;
+
+  // The mobile suggestion layout is made of tappable chips, rows and tiles
+  // with no selected-row highlight. Do not let Enter/arrows choose an
+  // invisible flatItems[selectedIndex] from the command-palette ordering.
+  const handleInputKeyDown = (event: React.KeyboardEvent<HTMLInputElement>) => {
+    if (
+      showsMobileSuggestions &&
+      (event.key === "Enter" ||
+        event.key === "ArrowDown" ||
+        event.key === "ArrowUp")
+    ) {
+      return;
+    }
+    onKeyDown(event);
+  };
 
   const inputElement = (
     <input
@@ -135,7 +152,7 @@ export function SearchDialog({
       aria-label={t("search.label")}
       value={query}
       onChange={(e) => onQueryChange(e.target.value)}
-      onKeyDown={onKeyDown}
+      onKeyDown={handleInputKeyDown}
       placeholder={placeholderText}
       className="min-w-0 flex-1 bg-transparent text-base font-semibold text-slate-900 truncate placeholder-slate-400 focus:outline-none dark:text-white dark:placeholder-slate-500"
     />
@@ -243,7 +260,7 @@ export function SearchDialog({
               : "min-h-0 flex-1 overflow-y-auto p-3"
           }
         >
-          {isMobile && query.trim() === "" && groups.length > 0 ? (
+          {showsMobileSuggestions ? (
             <MobileSearchEmptyState groups={groups} onSelect={onSelect} />
           ) : (
             <SearchResults

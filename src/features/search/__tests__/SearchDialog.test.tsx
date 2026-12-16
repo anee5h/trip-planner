@@ -64,6 +64,7 @@ function renderSearchDialog(
   const onClose = vi.fn();
   const onQueryChange = vi.fn();
   const onSelect = vi.fn();
+  const onKeyDown = vi.fn();
 
   const render = (open: boolean) => {
     root!.render(
@@ -77,7 +78,7 @@ function renderSearchDialog(
         selectedIndex={0}
         onSelect={onSelect}
         onHoverIndex={vi.fn()}
-        onKeyDown={vi.fn()}
+        onKeyDown={onKeyDown}
       />,
     );
   };
@@ -88,6 +89,7 @@ function renderSearchDialog(
     onClose,
     onQueryChange,
     onSelect,
+    onKeyDown,
     rerender: (open: boolean) => act(() => render(open)),
   };
 }
@@ -241,6 +243,53 @@ describe("SearchDialog Component", () => {
       "search.placeholderDesktop",
     ]) {
       expect(EN[key]).toBeDefined();
+    }
+  });
+
+  it("does not select an invisible mobile suggestion on Enter or arrows", () => {
+    const originalWidth = window.innerWidth;
+    Object.defineProperty(window, "innerWidth", {
+      configurable: true,
+      writable: true,
+      value: 390,
+    });
+    try {
+      const groups: SearchGroup[] = [
+        {
+          type: "destination",
+          label: "Popular Destinations",
+          items: [
+            {
+              id: "dest-tokyo",
+              title: "Tokyo 23 Wards",
+              subtitle: "Tokyo",
+              type: "destination",
+              url: "/destinations?wards=1",
+              keywords: [],
+            },
+          ],
+        },
+      ];
+      const { onKeyDown } = renderSearchDialog(true, "", groups);
+      const input = dialogInput();
+      for (const key of ["Enter", "ArrowDown", "ArrowUp"]) {
+        act(() => {
+          input.dispatchEvent(
+            new KeyboardEvent("keydown", {
+              key,
+              bubbles: true,
+              cancelable: true,
+            }),
+          );
+        });
+      }
+      expect(onKeyDown).not.toHaveBeenCalled();
+    } finally {
+      Object.defineProperty(window, "innerWidth", {
+        configurable: true,
+        writable: true,
+        value: originalWidth,
+      });
     }
   });
 
