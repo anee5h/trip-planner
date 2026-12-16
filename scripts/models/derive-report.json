@@ -1406,7 +1406,8 @@
       "kitakata-kura-district",
       "taketomi-island",
       "dmm-kariyushi-aquarium",
-      "mishima-skywalk"
+      "mishima-skywalk",
+      "omicho-market"
     ],
     "crowd-model-v1": [],
     "transport-access-v1": [
@@ -1961,7 +1962,7 @@
   ],
   "historyNote": "Migration evidence from applies before the KAI-89 final correction pass was overwritten by a zero-change apply; preserved evidence starts at the first non-zero apply after this fix.",
   "lastApplied": {
-    "at": "2026-12-16T14:22",
+    "at": "2026-12-16T15:03",
     "changeCount": 1,
     "byModel": [
       [
@@ -1971,10 +1972,10 @@
     ],
     "sample": [
       {
-        "id": "mishima-skywalk",
+        "id": "omicho-market",
         "model": "comfort-model-v1",
         "action": "set",
-        "reason": "derived from indoorPercent=15, kind='viewpoint', walkingMin=50"
+        "reason": "derived from indoorPercent=40, kind='market', walkingMin=45"
       }
     ]
   }

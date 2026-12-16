@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "auditedAt": "2026-08-13",
   "rule": "Exact canonical-value clusters with at least 3 records; absent values are excluded (empty transportOptions {} is excluded as the honest no-data state). Clusters indicate review risk, not proof that every repeated value is wrong. Disposition per cluster is reviewed in scripts/audit/kai-89-dispositions.json.",
-  "totalRecords": 1145,
+  "totalRecords": 1150,
   "summary": {
     "categoryCount": 8,
-    "clusterCount": 198,
-    "affectedRecordCount": 1142,
+    "clusterCount": 199,
+    "affectedRecordCount": 1147,
     "affectedIds": [
       "abashiri",
       "abashiri-city",
@@ -143,6 +143,7 @@
       "dogo-onsen-ehime",
       "dorogawa-onsen-tenkawa",
       "dotonbori",
+      "dt-suzuki-museum",
       "echigo-sanzan-tadami",
       "echizen-kaga-kaigan",
       "edo-castle-tokyo",
@@ -266,6 +267,7 @@
       "hida-kisogawa",
       "hidakasanmyaku-erimo-tokachi",
       "hiei-zan-driveway-observatory",
+      "higashi-chaya-district",
       "higashi-hennazaki-cape-miyako",
       "higashiyama-sky-tower-nagoya",
       "higashiyama-zoo-and-botanical-gardens",
@@ -647,6 +649,7 @@
       "nabana-no-sato",
       "nachi-falls-wakayama",
       "nagaike-shinsui-park",
+      "nagamachi-samurai-district",
       "nagano-bessho-onsen",
       "nagano-city",
       "nagano-kamikochi",
@@ -692,6 +695,7 @@
       "nasu",
       "nasu-kogen-highlands",
       "nasu-steam-onsen",
+      "national-crafts-museum-kanazawa",
       "national-museum-japanese-history-sakura",
       "national-museum-of-nature-and-science",
       "national-museum-western-art-tokyo",
@@ -774,6 +778,7 @@
       "ome-retro-town",
       "ome-tokyo",
       "omi-hachiman-canal",
+      "omicho-market",
       "omishima-bridge",
       "omiya-bonsai-art-museum",
       "omiya-bonsai-village",
@@ -1520,24 +1525,24 @@
     },
     "remainingManualDebt": {
       "genericTemplateCopyRecords": 0,
-      "missingBudgetRecords": 635,
+      "missingBudgetRecords": 640,
       "missingSeasonRecords": 0,
       "explicitlyUnknownBudget": 0,
       "explicitlyUnknownSeason": 346
     },
     "publishedScoreStates": {
       "verified": 17,
-      "estimated": 703,
+      "estimated": 708,
       "unavailable": 27
     },
     "dispositionCounts": {
-      "confidence-gated": 40,
+      "confidence-gated": 41,
       "corrected": 9,
       "legitimate": 17,
       "manual-review": 92,
       "model-estimate": 40
     },
-    "categoryCounts": { "C": 83, "D": 6, "B": 63, "A": 15, "E": 31 }
+    "categoryCounts": { "C": 83, "D": 6, "B": 64, "A": 15, "E": 31 }
   },
   "categories": [
     {
@@ -3522,7 +3527,7 @@
       "category": "visitDuration",
       "severity": "review",
       "clusterCount": 29,
-      "affectedRecordCount": 1107,
+      "affectedRecordCount": 1112,
       "affectedIds": [
         "abashiri",
         "abashiri-city",
@@ -3654,6 +3659,7 @@
         "dogo-onsen-ehime",
         "dorogawa-onsen-tenkawa",
         "dotonbori",
+        "dt-suzuki-museum",
         "echigo-sanzan-tadami",
         "echizen-kaga-kaigan",
         "edo-castle-tokyo",
@@ -3771,6 +3777,7 @@
         "hida-kisogawa",
         "hidakasanmyaku-erimo-tokachi",
         "hiei-zan-driveway-observatory",
+        "higashi-chaya-district",
         "higashi-hennazaki-cape-miyako",
         "higashiyama-sky-tower-nagoya",
         "higashiyama-zoo-and-botanical-gardens",
@@ -4145,6 +4152,7 @@
         "nabana-no-sato",
         "nachi-falls-wakayama",
         "nagaike-shinsui-park",
+        "nagamachi-samurai-district",
         "nagano-bessho-onsen",
         "nagano-city",
         "nagano-kamikochi",
@@ -4190,6 +4198,7 @@
         "nasu",
         "nasu-kogen-highlands",
         "nasu-steam-onsen",
+        "national-crafts-museum-kanazawa",
         "national-museum-japanese-history-sakura",
         "national-museum-of-nature-and-science",
         "national-museum-western-art-tokyo",
@@ -4269,6 +4278,7 @@
         "ome-retro-town",
         "ome-tokyo",
         "omi-hachiman-canal",
+        "omicho-market",
         "omishima-bridge",
         "omiya-bonsai-art-museum",
         "omiya-bonsai-village",
@@ -4828,7 +4838,7 @@
         {
           "id": "1c84ff3f729a",
           "severity": "review",
-          "count": 147,
+          "count": 150,
           "ids": [
             "aizu-bukeyashiki",
             "akagi-shrine",
@@ -4866,6 +4876,7 @@
             "hayashibara-museum-of-art",
             "heiwadai-park-miyazaki",
             "hida-cave",
+            "higashi-chaya-district",
             "higashi-hennazaki-cape-miyako",
             "hinomisaki-lighthouse-izumo",
             "hirome-market-kochi",
@@ -4918,6 +4929,7 @@
             "motsu-ji",
             "mt-fuji-world-heritage-centre-shizuoka",
             "myogi-shrine",
+            "nagamachi-samurai-district",
             "nakayama-hokekyoji-ichikawa",
             "nakazu-banshoen-marugame",
             "naminoue-shrine-naha",
@@ -4932,6 +4944,7 @@
             "oga-namahage-kan",
             "okage-yokocho-oharai-machi",
             "omi-hachiman-canal",
+            "omicho-market",
             "orient-museum",
             "ritsuunkyo-viewpoint",
             "ryozen-ji-naruto",
@@ -5575,7 +5588,7 @@
         {
           "id": "c7f7bd9ca006",
           "severity": "review",
-          "count": 51,
+          "count": 52,
           "ids": [
             "abashiri-city",
             "adachi-city",
@@ -5601,6 +5614,7 @@
             "itabashi-city",
             "ito-city",
             "iwakuni-city",
+            "kanazawa",
             "katori-city",
             "katsushika-city",
             "kisarazu-city",
@@ -5894,13 +5908,12 @@
         {
           "id": "480983978476",
           "severity": "review",
-          "count": 13,
+          "count": 12,
           "ids": [
             "chigasaki-city",
             "fukui",
             "funabashi-city",
             "himi",
-            "kanazawa",
             "kawaguchi-city",
             "kumano-city",
             "matsudo-city",
@@ -5943,11 +5956,12 @@
         {
           "id": "9bf072f0ba51",
           "severity": "review",
-          "count": 9,
+          "count": 10,
           "ids": [
             "hamamatsu-museum-of-musical-instruments",
             "ine-funaya-boathouses",
             "maizuru-red-brick-park",
+            "national-crafts-museum-kanazawa",
             "numazu-deep-sea-aquarium",
             "okunoin-cemetery-koyasan",
             "shiroyama-park-tateyama",
@@ -5983,6 +5997,25 @@
           }
         },
         {
+          "id": "9d14d0c7aff9",
+          "severity": "review",
+          "count": 6,
+          "ids": [
+            "dt-suzuki-museum",
+            "ibaraki-ceramic-art-museum",
+            "izanagi-jingu-awaji",
+            "kangien-academy",
+            "kumano-hongu-taisha-oyunohara",
+            "onjuku-beach"
+          ],
+          "value": { "max": 1.5, "min": 1 },
+          "disposition": {
+            "category": "A",
+            "action": "legitimate",
+            "reason": "Three distinct shrine/theater/academy visits (Izanagi Shrine, Uchiko-za, and Kangien Academy) share a reviewed {1,1.5}h pure-destination-time band; the band excludes intercity travel and remains subject to current opening or renovation status."
+          }
+        },
+        {
           "id": "99843a89b1e2",
           "severity": "review",
           "count": 5,
@@ -5998,24 +6031,6 @@
             "category": "E",
             "action": "manual-review",
             "reason": "unclassified by KAI-89 audit agents; requires editorial review"
-          }
-        },
-        {
-          "id": "9d14d0c7aff9",
-          "severity": "review",
-          "count": 5,
-          "ids": [
-            "ibaraki-ceramic-art-museum",
-            "izanagi-jingu-awaji",
-            "kangien-academy",
-            "kumano-hongu-taisha-oyunohara",
-            "onjuku-beach"
-          ],
-          "value": { "max": 1.5, "min": 1 },
-          "disposition": {
-            "category": "A",
-            "action": "legitimate",
-            "reason": "Three distinct shrine/theater/academy visits (Izanagi Shrine, Uchiko-za, and Kangien Academy) share a reviewed {1,1.5}h pure-destination-time band; the band excludes intercity travel and remains subject to current opening or renovation status."
           }
         },
         {
@@ -6119,7 +6134,7 @@
       "category": "walking",
       "severity": "review",
       "clusterCount": 30,
-      "affectedRecordCount": 1106,
+      "affectedRecordCount": 1111,
       "affectedIds": [
         "abashiri",
         "abashiri-city",
@@ -6253,6 +6268,7 @@
         "dogo-onsen-ehime",
         "dorogawa-onsen-tenkawa",
         "dotonbori",
+        "dt-suzuki-museum",
         "echigo-sanzan-tadami",
         "echizen-kaga-kaigan",
         "edo-castle-tokyo",
@@ -6369,6 +6385,7 @@
         "hida-kisogawa",
         "hidakasanmyaku-erimo-tokachi",
         "hiei-zan-driveway-observatory",
+        "higashi-chaya-district",
         "higashi-hennazaki-cape-miyako",
         "higashiyama-sky-tower-nagoya",
         "higashiyama-zoo-and-botanical-gardens",
@@ -6736,6 +6753,7 @@
         "nabana-no-sato",
         "nachi-falls-wakayama",
         "nagaike-shinsui-park",
+        "nagamachi-samurai-district",
         "nagano-bessho-onsen",
         "nagano-city",
         "nagano-kamikochi",
@@ -6781,6 +6799,7 @@
         "nasu",
         "nasu-kogen-highlands",
         "nasu-steam-onsen",
+        "national-crafts-museum-kanazawa",
         "national-museum-japanese-history-sakura",
         "national-museum-of-nature-and-science",
         "national-museum-western-art-tokyo",
@@ -6862,6 +6881,7 @@
         "ome-retro-town",
         "ome-tokyo",
         "omi-hachiman-canal",
+        "omicho-market",
         "omishima-bridge",
         "omiya-bonsai-art-museum",
         "omiya-bonsai-village",
@@ -8099,7 +8119,7 @@
         {
           "id": "0e42a5221c6a",
           "severity": "review",
-          "count": 40,
+          "count": 41,
           "ids": [
             "amanoiwato-shrine",
             "aoba-castle-museum",
@@ -8107,6 +8127,7 @@
             "fukuoka-art-museum",
             "fukuoka-city-museum",
             "hakata-machiya-folk-museum",
+            "higashi-chaya-district",
             "hita-gion-yamahoko-museum",
             "hokkaido-museum-of-modern-art",
             "izanagi-jingu-awaji",
@@ -8152,7 +8173,7 @@
         {
           "id": "154a4586dc2f",
           "severity": "review",
-          "count": 35,
+          "count": 36,
           "ids": [
             "akita-museum-of-art",
             "art-tower-mito",
@@ -8176,6 +8197,7 @@
             "lafcadio-hearn-memorial-museum",
             "marugame-uchiwa-museum",
             "naruto-german-house",
+            "national-crafts-museum-kanazawa",
             "nisshinkan",
             "oga-namahage-kan",
             "orient-museum",
@@ -8361,6 +8383,42 @@
           }
         },
         {
+          "id": "ecb6b523936d",
+          "severity": "review",
+          "count": 23,
+          "ids": [
+            "akashi-kaikyo-bridge",
+            "byobugaura-choshi",
+            "edo-castle-tokyo",
+            "horikawa-canal-nichinan",
+            "ibaraki-ceramic-art-museum",
+            "kishi-station-tama-cat",
+            "machida-tokyo",
+            "meganebashi-bridge-nagasaki",
+            "miho-no-matsubara",
+            "moa-museum-of-art",
+            "nago-pineapple-park",
+            "nakijin-castle-ruins-motobu",
+            "omicho-market",
+            "omishima-bridge",
+            "raikyuji-temple",
+            "rainbow-bridge",
+            "sakura-castle-chiba",
+            "saru-hashi",
+            "seto-ohashi-bridge",
+            "shibuya-city",
+            "tokyo-skytree-sumida",
+            "ukimido-mangetsu-ji",
+            "yagiri-no-watashi-matsudo"
+          ],
+          "value": { "walkingMin": 45 },
+          "disposition": {
+            "category": "E",
+            "action": "manual-review",
+            "reason": "unclassified by KAI-89 audit agents; requires editorial review"
+          }
+        },
+        {
           "id": "43314730306e",
           "severity": "review",
           "count": 22,
@@ -8389,41 +8447,6 @@
             "yashima-takamatsu"
           ],
           "value": { "walkingMin": 385 },
-          "disposition": {
-            "category": "E",
-            "action": "manual-review",
-            "reason": "unclassified by KAI-89 audit agents; requires editorial review"
-          }
-        },
-        {
-          "id": "ecb6b523936d",
-          "severity": "review",
-          "count": 22,
-          "ids": [
-            "akashi-kaikyo-bridge",
-            "byobugaura-choshi",
-            "edo-castle-tokyo",
-            "horikawa-canal-nichinan",
-            "ibaraki-ceramic-art-museum",
-            "kishi-station-tama-cat",
-            "machida-tokyo",
-            "meganebashi-bridge-nagasaki",
-            "miho-no-matsubara",
-            "moa-museum-of-art",
-            "nago-pineapple-park",
-            "nakijin-castle-ruins-motobu",
-            "omishima-bridge",
-            "raikyuji-temple",
-            "rainbow-bridge",
-            "sakura-castle-chiba",
-            "saru-hashi",
-            "seto-ohashi-bridge",
-            "shibuya-city",
-            "tokyo-skytree-sumida",
-            "ukimido-mangetsu-ji",
-            "yagiri-no-watashi-matsudo"
-          ],
-          "value": { "walkingMin": 45 },
           "disposition": {
             "category": "E",
             "action": "manual-review",
@@ -8595,6 +8618,28 @@
           }
         },
         {
+          "id": "faa58d4d2f61",
+          "severity": "review",
+          "count": 9,
+          "ids": [
+            "akasaka-minato",
+            "boso-peninsula",
+            "ghibli-museum",
+            "mishima-skywalk",
+            "nagamachi-samurai-district",
+            "sorakuen-garden",
+            "tachikawa-tokyo",
+            "ueno-zoo",
+            "utsunomiya-oya"
+          ],
+          "value": { "walkingMin": 50 },
+          "disposition": {
+            "category": "B",
+            "action": "manual-review",
+            "reason": "60/40 split, minutes."
+          }
+        },
+        {
           "id": "49908606ba6a",
           "severity": "review",
           "count": 8,
@@ -8616,33 +8661,13 @@
           }
         },
         {
-          "id": "faa58d4d2f61",
-          "severity": "review",
-          "count": 8,
-          "ids": [
-            "akasaka-minato",
-            "boso-peninsula",
-            "ghibli-museum",
-            "mishima-skywalk",
-            "sorakuen-garden",
-            "tachikawa-tokyo",
-            "ueno-zoo",
-            "utsunomiya-oya"
-          ],
-          "value": { "walkingMin": 50 },
-          "disposition": {
-            "category": "B",
-            "action": "manual-review",
-            "reason": "60/40 split, minutes."
-          }
-        },
-        {
           "id": "127a36315638",
           "severity": "review",
-          "count": 6,
+          "count": 7,
           "ids": [
             "beppu-tower",
             "bise-fukugi-tree-road-motobu",
+            "dt-suzuki-museum",
             "kangien-academy",
             "kirin-beer-yokohama-factory",
             "naminoue-shrine-naha",
@@ -10855,8 +10880,8 @@
     {
       "category": "comfort",
       "severity": "review",
-      "clusterCount": 31,
-      "affectedRecordCount": 615,
+      "clusterCount": 32,
+      "affectedRecordCount": 620,
       "affectedIds": [
         "abashiri-city",
         "abeno-harukas-300-osaka",
@@ -10938,6 +10963,7 @@
         "enoshima-iwaya-caves",
         "enoshima-sea-candle",
         "enoshima-shrine",
+        "entsuin",
         "former-hokkaido-government-office",
         "fudaten-shrine",
         "fuji-5-lake",
@@ -10945,6 +10971,7 @@
         "fujiko-f-fujio-museum",
         "fujinomiya-city",
         "fujisawa-city",
+        "fujita-memorial-garden",
         "fujiyoshida-city",
         "fukagawa-edo-museum",
         "fukui",
@@ -10992,6 +11019,7 @@
         "hayashibara-museum-of-art",
         "heian-jingu",
         "heiwadai-park-miyazaki",
+        "higashi-chaya-district",
         "higashiyama-sky-tower-nagoya",
         "hijikata-toshizo-museum",
         "hikone-castle-shiga",
@@ -11228,6 +11256,7 @@
         "naritasan-park",
         "naruto-city",
         "naruto-german-house",
+        "national-crafts-museum-kanazawa",
         "national-museum-of-nature-and-science",
         "national-museum-western-art-tokyo",
         "nerima-city",
@@ -11272,6 +11301,7 @@
         "ome-railway-park",
         "ome-retro-town",
         "ome-tokyo",
+        "omicho-market",
         "omiya-bonsai-art-museum",
         "omiya-bonsai-village",
         "omiya-park",
@@ -12412,6 +12442,28 @@
           }
         },
         {
+          "id": "0d2ed3dd30bd",
+          "severity": "review",
+          "count": 5,
+          "ids": [
+            "higashi-chaya-district",
+            "kusasenri-meadow-aso",
+            "oigawa-railway-steam-train",
+            "shuzenji-onsen",
+            "uzushio-cruise-naruto"
+          ],
+          "value": {
+            "heatTolerance": 7,
+            "rainFriendly": 4,
+            "walkingIntensity": 4
+          },
+          "disposition": {
+            "category": "B",
+            "action": "confidence-gated",
+            "reason": "KAI-516 reviewed Shuzenji Onsen and Oigawa Railway alongside existing outdoor and onsen records. The shared 7/4/4 vector is an editorial comfort estimate only; keep it low confidence."
+          }
+        },
+        {
           "id": "3a8e699be686",
           "severity": "review",
           "count": 5,
@@ -12434,33 +12486,13 @@
           }
         },
         {
-          "id": "0d2ed3dd30bd",
-          "severity": "review",
-          "count": 4,
-          "ids": [
-            "kusasenri-meadow-aso",
-            "oigawa-railway-steam-train",
-            "shuzenji-onsen",
-            "uzushio-cruise-naruto"
-          ],
-          "value": {
-            "heatTolerance": 7,
-            "rainFriendly": 4,
-            "walkingIntensity": 4
-          },
-          "disposition": {
-            "category": "B",
-            "action": "confidence-gated",
-            "reason": "KAI-516 reviewed Shuzenji Onsen and Oigawa Railway alongside existing outdoor and onsen records. The shared 7/4/4 vector is an editorial comfort estimate only; keep it low confidence."
-          }
-        },
-        {
           "id": "5a192b8e2a09",
           "severity": "review",
-          "count": 4,
+          "count": 5,
           "ids": [
             "akiu-onsen-miyagi",
             "mt-fuji-world-heritage-centre-shizuoka",
+            "national-crafts-museum-kanazawa",
             "numazu-deep-sea-aquarium",
             "nyuto-onsen-akita"
           ],
@@ -12555,6 +12587,22 @@
             "category": "B",
             "action": "confidence-gated",
             "reason": "KAI-516 reviewed Numazu Port Market Area as a compact dining street with some indoor shelter alongside existing records. Keep the low-confidence editorial comfort estimate."
+          }
+        },
+        {
+          "id": "a5ec21d6bc5c",
+          "severity": "review",
+          "count": 3,
+          "ids": ["entsuin", "fujita-memorial-garden", "omicho-market"],
+          "value": {
+            "heatTolerance": 5,
+            "rainFriendly": 6,
+            "walkingIntensity": 3
+          },
+          "disposition": {
+            "category": "B",
+            "action": "confidence-gated",
+            "reason": "KAI-518 reviewed Omicho Market's derived compact-arcade comfort vector alongside Ensuin and Fujita Memorial Garden. The shared 5/6/3 vector is low-confidence editorial/model comfort evidence only; keep it confidence gated."
           }
         },
         {

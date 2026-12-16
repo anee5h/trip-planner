@@ -1,0 +1,325 @@
+{
+  "id": "higashi-chaya-district",
+  "name": "Higashi Chaya District",
+  "nameJa": "ひがし茶屋街",
+  "aliases": [
+    "ひがし茶屋街",
+    "ひがしちゃやがい",
+    "東山ひがし",
+    "Higashi Chaya",
+    "Higashi Chaya-gai",
+    "Higashiyama Higashi"
+  ],
+  "prefecture": "Ishikawa",
+  "region": "Chubu",
+  "kind": "historic_town",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Ishikawa:kanazawa",
+  "coordinates": {
+    "lat": 36.57245278,
+    "lng": 136.66716389
+  },
+  "categories": [
+    "History",
+    "Culture",
+    "Architecture",
+    "Historic District",
+    "Walking"
+  ],
+  "tags": [
+    "Higashi Chaya District",
+    "ひがし茶屋街",
+    "Kanazawa",
+    "Ishikawa",
+    "Teahouse",
+    "Geisha",
+    "Gold Leaf",
+    "Historic Preservation"
+  ],
+  "description": "A preserved geisha-district streetscape in eastern Kanazawa, lined with Edo-period teahouses, lattice facades and small galleries.",
+  "highlights": [
+    "Lattice-fronted teahouses of the Higashi Chaya-gai",
+    "Shima, a nationally designated important cultural property teahouse",
+    "Cafes, gold-leaf shops and the Asano River nearby"
+  ],
+  "notes": "The district streets are open to walk at any time; there is no single admission fee. Teahouse museums such as Shima charge separate admission (adult ¥500, junior high and under ¥300), and cafes, ochaya visits and shops set their own hours and prices. From Kanazawa Station, take a Kanazawa Loop Bus, Hokutetsu local bus or West JR bus to the Hashiba-cho stop, then walk about 5 minutes; the Kanazawa Flat Bus Zaimoku route stops at Asanogawa Ohashi Bridge, also about 5 minutes on foot. Several parking lots serve the area; check local signage for fees.",
+  "notesJa": "ひがし茶屋街の街並みは終日散策でき、入館料はありません。志摩などのお茶屋建築の見学施設は別料金（大人500円、中学生以下300円）で、カフェ・お茶屋・土産店はそれぞれ営業時間と料金が異なります。金沢駅から城下まち金沢周遊バス・北鉄バス・西日本JRバスで橋場町バス停まで乗車し、徒歩約5分。金沢ふらっとバス材木ルートの浅野川大橋バス停からも徒歩約5分です。周辺に駐車場がありますので料金は現地表示をご確認ください。",
+  "parking": "Nearby sightseeing parking includes Higashiyama Sightseeing Parking (15 cars), Higashiyama Riverside Tourist Parking (11 cars) and bus lots for 5 and 4 buses; check local signage for fees.",
+  "parkingJa": "周辺の東山観光駐車場（乗用車15台）、東山河畔観光駐車場（乗用車11台）、観光バス駐車場（5台・4台）などを利用できます。料金は現地表示をご確認ください。",
+  "openingHours": "District streets are open to walk at any time. Teahouses, museums, cafes and shops keep their own hours.",
+  "openingHoursJa": "茶屋街の街路は終日散策できます。お茶屋・資料館・カフェ・店舗はそれぞれ営業時間が異なります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://visitkanazawa.jp/en/attractions/detail_10212.html"
+  },
+  "content": {
+    "en": {
+      "name": "Higashi Chaya District",
+      "description": "A preserved geisha-district streetscape in eastern Kanazawa, lined with Edo-period teahouses, lattice facades and small galleries.",
+      "highlights": [
+        "Lattice-fronted teahouses of the Higashi Chaya-gai",
+        "Shima, a nationally designated important cultural property teahouse",
+        "Cafes, gold-leaf shops and the Asano River nearby"
+      ],
+      "notes": "The district streets are open to walk at any time; there is no single admission fee. Teahouse museums such as Shima charge separate admission (adult ¥500, junior high and under ¥300), and cafes, ochaya visits and shops set their own hours and prices. From Kanazawa Station, take a Kanazawa Loop Bus, Hokutetsu local bus or West JR bus to the Hashiba-cho stop, then walk about 5 minutes; the Kanazawa Flat Bus Zaimoku route stops at Asanogawa Ohashi Bridge, also about 5 minutes on foot. Several parking lots serve the area; check local signage for fees.",
+      "parking": "Nearby sightseeing parking includes Higashiyama Sightseeing Parking (15 cars), Higashiyama Riverside Tourist Parking (11 cars) and bus lots for 5 and 4 buses; check local signage for fees.",
+      "openingHours": "District streets are open to walk at any time. Teahouses, museums, cafes and shops keep their own hours."
+    },
+    "ja": {
+      "name": "ひがし茶屋街",
+      "description": "金沢市東山にある茶屋街。江戸時代の茶屋建築や格子戸の町家が残り、お茶屋文化の面影を感じながら散策できます。",
+      "highlights": [
+        "格子戸が連なる茶屋街の町並み",
+        "国指定重要文化財の茶屋建築「志摩」",
+        "町家カフェや金箔店、浅野川沿いの散策"
+      ],
+      "notes": "ひがし茶屋街の街並みは終日散策でき、入館料はありません。志摩などのお茶屋建築の見学施設は別料金（大人500円、中学生以下300円）で、カフェ・お茶屋・土産店はそれぞれ営業時間と料金が異なります。金沢駅から城下まち金沢周遊バス・北鉄バス・西日本JRバスで橋場町バス停まで乗車し、徒歩約5分。金沢ふらっとバス材木ルートの浅野川大橋バス停からも徒歩約5分です。周辺に駐車場がありますので料金は現地表示をご確認ください。",
+      "parking": "周辺の東山観光駐車場（乗用車15台）、東山河畔観光駐車場（乗用車11台）、観光バス駐車場（5台・4台）などを利用できます。料金は現地表示をご確認ください。",
+      "openingHours": "茶屋街の街路は終日散策できます。お茶屋・資料館・カフェ・店舗はそれぞれ営業時間が異なります。"
+    }
+  },
+  "officialWebsite": "https://visitkanazawa.jp/en/attractions/detail_10212.html",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Higashiyamahigashi_2015.JPG/1920px-Higashiyamahigashi_2015.JPG",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Higashiyamahigashi_2015.JPG/1920px-Higashiyamahigashi_2015.JPG",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Kakidai, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Higashiyamahigashi_2015.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Official Kanazawa tourism guidance suggests about 60 minutes for the district; the editorial range allows for a teahouse visit or cafe stop."
+  },
+  "walkingMin": 55,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking the main lanes, side alleys and Asano River edges."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 4,
+    "walkingIntensity": 4
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for an outdoor heritage streetscape with cafes and teahouses as shelter."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.8,
+    "couple": 9,
+    "summer": 7.4,
+    "winter": 8.4,
+    "rain": 5.5,
+    "food": 8,
+    "photography": 9.4,
+    "relaxation": 8,
+    "value": 8.6,
+    "uniqueness": 9.2
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.8,
+    "summer": 7.6,
+    "autumn": 9,
+    "winter": 8.2
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial preference for spring and autumn walks through the heritage streets; the district is visitable year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-16",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Kanazawa City Tourism Association guidance describes Higashi Chaya District as an open heritage streetscape with no single admission product. Paid teahouse museums, teahouse visits, cafes and shops are optional components charged separately; Shima is listed at adult ¥500 and junior high and under ¥300.",
+    "sourceUrls": [
+      "https://visitkanazawa.jp/en/attractions/detail_10212.html",
+      "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10212.html",
+      "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10094.html"
+    ],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Shima Important Cultural Property teahouse (adult admission)",
+        "price": 500,
+        "sourceUrl": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10094.html"
+      },
+      {
+        "name": "Other teahouses, cafes and museums in the district (charges vary)",
+        "sourceUrl": "https://visitkanazawa.jp/en/attractions/detail_10212.html"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "other",
+    "detail": "From Kanazawa Station, Kanazawa Loop Bus, Hokutetsu local buses and West JR buses stop at Hashiba-cho, about 5 minutes on foot from the district; the Kanazawa Flat Bus Zaimoku route stops at Asanogawa Ohashi Bridge, also about 5 minutes on foot. Station-to-stop bus fares are not stored here."
+  },
+  "relationships": {
+    "parentDestinationId": "kanazawa",
+    "nearbyDestinationIds": [
+      "kanazawa",
+      "omicho-market",
+      "nagamachi-samurai-district",
+      "kanazawa-21",
+      "kenroku-en"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-16",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-16",
+    "freshness": "current",
+    "changeSummary": "KAI-518: added Higashi Chaya District as a Kanazawa child sight with verified official hours, admission and access notes.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://visitkanazawa.jp/en/attractions/detail_10212.html",
+        "title": "Visit Kanazawa: Higashi Chaya District",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10212.html",
+        "title": "Kanazawa City Tourism Association: Higashi Chaya District (Japanese)",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10094.html",
+        "title": "Kanazawa City Tourism Association: Shima Important Cultural Property teahouse",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B1%B1%E3%81%B2%E3%81%8C%E3%81%97",
+        "title": "Japanese Wikipedia: 東山ひがし",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.wikidata.org/wiki/Q5897562",
+        "title": "Wikidata: Higashiyama-Higashi",
+        "accessedAt": "2026-12-16"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://visitkanazawa.jp/en/attractions/detail_10212.html",
+          "title": "Visit Kanazawa: Higashi Chaya District",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://visitkanazawa.jp/en/attractions/detail_10212.html",
+          "title": "Visit Kanazawa: Higashi Chaya District",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10212.html",
+          "title": "Kanazawa City Tourism Association: Higashi Chaya District (Japanese)",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://visitkanazawa.jp/en/attractions/detail_10212.html",
+          "title": "Visit Kanazawa: Higashi Chaya District",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://visitkanazawa.jp/en/attractions/detail_10212.html",
+          "title": "Visit Kanazawa: Higashi Chaya District",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10212.html",
+          "title": "Kanazawa City Tourism Association: Higashi Chaya District (Japanese)",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10094.html",
+          "title": "Kanazawa City Tourism Association: Shima Important Cultural Property teahouse",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://www.wikidata.org/wiki/Q5897562",
+          "title": "Wikidata: Higashiyama-Higashi",
+          "accessedAt": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

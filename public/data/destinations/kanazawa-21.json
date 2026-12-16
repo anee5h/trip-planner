@@ -68,7 +68,15 @@
       "sortOrder": 9
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "parentDestinationId": "kanazawa",
+    "nearbyDestinationIds": [
+      "kanazawa",
+      "kenroku-en",
+      "dt-suzuki-museum",
+      "national-crafts-museum-kanazawa"
+    ]
+  },
   "content": {
     "en": {
       "name": "21st Century Museum of Contemporary Art",

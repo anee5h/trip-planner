@@ -1146,3 +1146,61 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### oigawa-railway-steam-train
 
 - Changed paths: `(whole destination record)`.
+
+## 22. KAI-518 add Kanazawa places and promote Kanazawa hub
+
+- Date: 2026-12-16.
+- Reason: Add the five Kanazawa candidates (Omicho Market, Higashi Chaya District, Nagamachi Samurai District, D.T. Suzuki Museum and National Crafts Museum Kanazawa), promote the existing Kanazawa city record to a hub with valid same-municipality featured sights, and repair Kenroku-en, 21st Century Museum and Kanazawa Castle containment and nearby links.
+- Related PR: KAI-518 (Local work).
+- Canonical SHA-256: `142134a3daaa` → `32d5d4fe3700`.
+- Revert: no.
+
+- Source (2026-12-16): [https://ohmicho-ichiba.com/](https://ohmicho-ichiba.com/).
+- Source (2026-12-16): [https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10030.html](https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10030.html).
+- Source (2026-12-16): [https://visitkanazawa.jp/en/attractions/detail_10212.html](https://visitkanazawa.jp/en/attractions/detail_10212.html).
+- Source (2026-12-16): [https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10094.html](https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10094.html).
+- Source (2026-12-16): [https://visitkanazawa.jp/en/attractions/detail_10195.html](https://visitkanazawa.jp/en/attractions/detail_10195.html).
+- Source (2026-12-16): [https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_50073.html](https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_50073.html).
+- Source (2026-12-16): [https://www.kanazawa-museum.jp/daisetz/](https://www.kanazawa-museum.jp/daisetz/).
+- Source (2026-12-16): [https://www.kanazawa-museum.jp/daisetz/english/about.html](https://www.kanazawa-museum.jp/daisetz/english/about.html).
+- Source (2026-12-16): [https://www.kanazawa-museum.jp/daisetz/access.html](https://www.kanazawa-museum.jp/daisetz/access.html).
+- Source (2026-12-16): [https://www.momat.go.jp/craft-museum/en](https://www.momat.go.jp/craft-museum/en).
+- Source (2026-12-16): [https://www.momat.go.jp/craft-museum/en/tickets](https://www.momat.go.jp/craft-museum/en/tickets).
+- Source (2026-12-16): [https://www.momat.go.jp/craft-museum/en/access](https://www.momat.go.jp/craft-museum/en/access).
+- Source (2026-12-16): [https://www.momat.go.jp/craft-museum/exhibitions/573](https://www.momat.go.jp/craft-museum/exhibitions/573).
+
+### kanazawa
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `role`, `recommendedVisitHours.min`, `durationMetadata.basis`, `municipalityId`.
+
+### kenroku-en
+
+- Changed paths: `relationships.nearbyDestinationIds`, `relationships.parentDestinationId`.
+
+### kanazawa-21
+
+- Changed paths: `relationships.parentDestinationId`, `relationships.nearbyDestinationIds`.
+
+### kanazawa-castle-ishikawa
+
+- Changed paths: `relationships.parentDestinationId`, `relationships.nearbyDestinationIds`, `municipalityId`.
+
+### omicho-market
+
+- Changed paths: `(whole destination record)`.
+
+### higashi-chaya-district
+
+- Changed paths: `(whole destination record)`.
+
+### nagamachi-samurai-district
+
+- Changed paths: `(whole destination record)`.
+
+### dt-suzuki-museum
+
+- Changed paths: `(whole destination record)`.
+
+### national-crafts-museum-kanazawa
+
+- Changed paths: `(whole destination record)`.

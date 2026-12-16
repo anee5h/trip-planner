@@ -74,7 +74,14 @@
     }
   ],
   "relationships": {
-    "nearbyDestinationIds": ["kanazawa-castle-ishikawa", "kanazawa"]
+    "parentDestinationId": "kanazawa",
+    "nearbyDestinationIds": [
+      "kanazawa",
+      "kanazawa-castle-ishikawa",
+      "kanazawa-21",
+      "dt-suzuki-museum",
+      "national-crafts-museum-kanazawa"
+    ]
   },
   "content": {
     "en": {

@@ -1,0 +1,344 @@
+{
+  "id": "national-crafts-museum-kanazawa",
+  "name": "National Crafts Museum Kanazawa",
+  "nameJa": "国立工芸館",
+  "aliases": [
+    "国立工芸館",
+    "こくりつこうげいかん",
+    "National Crafts Museum Kanazawa",
+    "National Crafts Museum",
+    "The National Crafts Museum",
+    "MOMAT Crafts"
+  ],
+  "prefecture": "Ishikawa",
+  "region": "Chubu",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Ishikawa:kanazawa",
+  "coordinates": {
+    "lat": 36.55916667,
+    "lng": 136.66180556
+  },
+  "categories": [
+    "Museum",
+    "Craft",
+    "Art",
+    "Culture",
+    "Architecture",
+    "Rain-friendly"
+  ],
+  "tags": [
+    "National Crafts Museum Kanazawa",
+    "国立工芸館",
+    "Kanazawa",
+    "Ishikawa",
+    "Craft",
+    "Kogei",
+    "Traditional Craft",
+    "Museum"
+  ],
+  "description": "Japan's national museum devoted to crafts, housed in restored Meiji-era military buildings in Kanazawa's cultural quarter.",
+  "highlights": [
+    "Modern and contemporary Japanese crafts and design",
+    "Restored Meiji-era former military buildings",
+    "Works by Living National Treasures"
+  ],
+  "notes": "Open 09:30–17:30 (last admission 17:00), closed Mondays (open on a holiday Monday and closed the following weekday), during exhibition-change periods and the New Year holidays. Admission varies by exhibition; the special exhibition Design Chronicle (9 October 2026–11 January 2027) charges general adults ¥1,200 (university students ¥800; high school students and under 18 free), with group and discount rates separate. Check the official tickets page before visiting because prices and exhibition periods change. From Kanazawa Station East Gate, a Hokutetsu local bus to Dewamachi takes about 12 minutes and the museum is about 5 minutes on foot; Kanazawa Loop Bus to Hirosaka, 21st Century Museum is about 7–9 minutes on foot. Parking is available at nearby prefectural museum lots.",
+  "notesJa": "開館時間は9:30〜17:30（入館は17:00まで）、月曜休館（祝休日の場合は開館し、翌平日休館）、展示替期間・年末年始休館。観覧料は展覧会により異なり、企画展「デザイン・クロニクル」展（2026年10月9日〜2027年1月11日）は一般1,200円（大学生800円、高校生以下・18歳未満無料）で、団体・割引料金は別です。会期・料金は変わるため、訪問前に公式チケットページでご確認ください。金沢駅東口から北鉄バスで出羽町バス停まで約12分、徒歩約5分。城下まち金沢周遊バスで広坂・21世紀美術館バス停まで乗車し、徒歩約7〜9分です。近隣の県立美術館駐車場などを利用できます。",
+  "parking": "Nearby prefectural museum parking: Noh Theater lot (128 cars, about 4 minutes on foot), Museum of Art lot (60 cars, about 3 minutes) and Museum of History lot (45 cars, about 1 minute); check current lot rules on site.",
+  "parkingJa": "近隣の県立施設駐車場を利用できます（県立能楽堂128台・徒歩約4分、県立美術館60台・徒歩約3分、県立歴史博物館45台・徒歩約1分）。現地の利用案内をご確認ください。",
+  "openingHours": "09:30–17:30 (last admission 17:00). Closed Mondays (or the following weekday if Monday is a holiday), exhibition-change periods and the New Year holidays; check the current exhibition calendar.",
+  "openingHoursJa": "9:30〜17:30（入館は17:00まで）。月曜休館（祝休日の場合は開館し、翌平日休館）、展示替期間・年末年始休館。現在の展覧会カレンダーをご確認ください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.momat.go.jp/craft-museum/en"
+  },
+  "content": {
+    "en": {
+      "name": "National Crafts Museum Kanazawa",
+      "description": "Japan's national museum devoted to crafts, housed in restored Meiji-era military buildings in Kanazawa's cultural quarter.",
+      "highlights": [
+        "Modern and contemporary Japanese crafts and design",
+        "Restored Meiji-era former military buildings",
+        "Works by Living National Treasures"
+      ],
+      "notes": "Open 09:30–17:30 (last admission 17:00), closed Mondays (open on a holiday Monday and closed the following weekday), during exhibition-change periods and the New Year holidays. Admission varies by exhibition; the special exhibition Design Chronicle (9 October 2026–11 January 2027) charges general adults ¥1,200 (university students ¥800; high school students and under 18 free), with group and discount rates separate. Check the official tickets page before visiting because prices and exhibition periods change. From Kanazawa Station East Gate, a Hokutetsu local bus to Dewamachi takes about 12 minutes and the museum is about 5 minutes on foot; Kanazawa Loop Bus to Hirosaka, 21st Century Museum is about 7–9 minutes on foot. Parking is available at nearby prefectural museum lots.",
+      "parking": "Nearby prefectural museum parking: Noh Theater lot (128 cars, about 4 minutes on foot), Museum of Art lot (60 cars, about 3 minutes) and Museum of History lot (45 cars, about 1 minute); check current lot rules on site.",
+      "openingHours": "09:30–17:30 (last admission 17:00). Closed Mondays (or the following weekday if Monday is a holiday), exhibition-change periods and the New Year holidays; check the current exhibition calendar."
+    },
+    "ja": {
+      "name": "国立工芸館",
+      "description": "金沢市出羽町にある工芸とデザインの国立美術館。旧陸軍第九師団司令部庁舎などの明治建築を活用し、伝統工芸から現代の工芸・デザインまでを紹介します。",
+      "highlights": [
+        "近現代の工芸とデザインのコレクション",
+        "旧陸軍第九師団司令部庁舎などの明治建築",
+        "人間国宝による工芸作品"
+      ],
+      "notes": "開館時間は9:30〜17:30（入館は17:00まで）、月曜休館（祝休日の場合は開館し、翌平日休館）、展示替期間・年末年始休館。観覧料は展覧会により異なり、企画展「デザイン・クロニクル」展（2026年10月9日〜2027年1月11日）は一般1,200円（大学生800円、高校生以下・18歳未満無料）で、団体・割引料金は別です。会期・料金は変わるため、訪問前に公式チケットページでご確認ください。金沢駅東口から北鉄バスで出羽町バス停まで約12分、徒歩約5分。城下まち金沢周遊バスで広坂・21世紀美術館バス停まで乗車し、徒歩約7〜9分です。近隣の県立美術館駐車場などを利用できます。",
+      "parking": "近隣の県立施設駐車場を利用できます（県立能楽堂128台・徒歩約4分、県立美術館60台・徒歩約3分、県立歴史博物館45台・徒歩約1分）。現地の利用案内をご確認ください。",
+      "openingHours": "9:30〜17:30（入館は17:00まで）。月曜休館（祝休日の場合は開館し、翌平日休館）、展示替期間・年末年始休館。現在の展覧会カレンダーをご確認ください。"
+    }
+  },
+  "officialWebsite": "https://www.momat.go.jp/craft-museum/en",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/National_Crafts_Museum_in_Kanazawa_20201116-001.jpg/1920px-National_Crafts_Museum_in_Kanazawa_20201116-001.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/National_Crafts_Museum_in_Kanazawa_20201116-001.jpg/1920px-National_Crafts_Museum_in_Kanazawa_20201116-001.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "J o, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Crafts_Museum_in_Kanazawa_20201116-001.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 2.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the special exhibition, collection displays and the historic buildings."
+  },
+  "walkingMin": 35,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking through the galleries and between the two historic buildings."
+  },
+  "indoorPercent": 92,
+  "comfort": {
+    "heatTolerance": 9,
+    "rainFriendly": 9,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for an indoor museum visit with lifts, seats and a shop."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.6,
+    "couple": 8.4,
+    "summer": 7.9,
+    "winter": 8.3,
+    "rain": 9,
+    "food": 5,
+    "photography": 8.6,
+    "relaxation": 8.7,
+    "value": 8.4,
+    "uniqueness": 8.9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.6,
+    "summer": 8,
+    "autumn": 8.7,
+    "winter": 8.2
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor national museum with changing exhibitions throughout the year; seasonal outdoor walks around Kenrokuen are separate."
+  },
+  "status": "published",
+  "addedAt": "2026-12-16",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "price_variable_by_product",
+    "cost": {
+      "kind": "variable"
+    },
+    "scope": "general_entry",
+    "basis": "Official National Crafts Museum exhibition page for the special exhibition Design Chronicle (9 October 2026–11 January 2027): general adult admission ¥1,200; university students ¥800; high school students and under 18 free. Admission varies by exhibition, and the official tickets page could not be reached to confirm a separate fixed collection-display fee; no single numeric general-entry price is stored. Recheck at each exhibition change.",
+    "sourceUrls": [
+      "https://www.momat.go.jp/craft-museum/exhibitions/573",
+      "https://www.momat.go.jp/craft-museum/en/tickets",
+      "https://www.momat.go.jp/craft-museum/en"
+    ],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 1
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "other",
+    "detail": "From JR Kanazawa Station East Gate bus terminal, Hokutetsu local buses to Dewamachi take about 12 minutes and the museum is about 5 minutes on foot; Kanazawa Loop Buses to Hirosaka, 21st Century Museum take about 18–20 minutes and the museum is about 7 minutes on foot. Bus fares are not stored here."
+  },
+  "relationships": {
+    "parentDestinationId": "kanazawa",
+    "nearbyDestinationIds": [
+      "kanazawa",
+      "dt-suzuki-museum",
+      "kenroku-en",
+      "kanazawa-21"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-16",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-16",
+    "freshness": "current",
+    "changeSummary": "KAI-518: added National Crafts Museum Kanazawa as a Kanazawa child sight with verified official hours, admission and access notes.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.momat.go.jp/craft-museum/en",
+        "title": "National Crafts Museum: visitor information (English)",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.momat.go.jp/craft-museum/en/tickets",
+        "title": "National Crafts Museum: tickets (English)",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.momat.go.jp/craft-museum/en/access",
+        "title": "National Crafts Museum: access (English)",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.momat.go.jp/craft-museum/exhibitions/573",
+        "title": "国立工芸館：デザイン・クロニクル展 開催概要・観覧料",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://visitkanazawa.jp/en/attractions/detail_50488.html",
+        "title": "Visit Kanazawa: National Crafts Museum",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E5%B7%A5%E8%8A%B8%E9%A4%A8",
+        "title": "Japanese Wikipedia: 国立工芸館",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.wikidata.org/wiki/Q101001030",
+        "title": "Wikidata: National Crafts Museum",
+        "accessedAt": "2026-12-16"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.momat.go.jp/craft-museum/en",
+          "title": "National Crafts Museum: visitor information (English)",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://visitkanazawa.jp/en/attractions/detail_50488.html",
+          "title": "Visit Kanazawa: National Crafts Museum",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.momat.go.jp/craft-museum/en",
+          "title": "National Crafts Museum: visitor information (English)",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://www.momat.go.jp/craft-museum/en/tickets",
+          "title": "National Crafts Museum: tickets (English)",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://www.momat.go.jp/craft-museum/en/access",
+          "title": "National Crafts Museum: access (English)",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://www.momat.go.jp/craft-museum/exhibitions/573",
+          "title": "国立工芸館：デザイン・クロニクル展 開催概要・観覧料",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.momat.go.jp/craft-museum/en",
+          "title": "National Crafts Museum: visitor information (English)",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.momat.go.jp/craft-museum/exhibitions/573",
+          "title": "国立工芸館：デザイン・クロニクル展 開催概要・観覧料",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://www.momat.go.jp/craft-museum/en/tickets",
+          "title": "National Crafts Museum: tickets (English)",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://www.momat.go.jp/craft-museum/en",
+          "title": "National Crafts Museum: visitor information (English)",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://www.wikidata.org/wiki/Q101001030",
+          "title": "Wikidata: National Crafts Museum",
+          "accessedAt": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

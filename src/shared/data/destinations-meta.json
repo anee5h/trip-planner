@@ -1635,6 +1635,25 @@
     }
   },
   {
+    "id": "dt-suzuki-museum",
+    "name": "D.T. Suzuki Museum",
+    "prefecture": "Ishikawa",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kanazawa",
+      "nearbyDestinationIds": [
+        "kanazawa",
+        "nagamachi-samurai-district",
+        "kenroku-en",
+        "kanazawa-21",
+        "national-crafts-museum-kanazawa"
+      ]
+    }
+  },
+  {
     "id": "echigo-sanzan-tadami",
     "name": "Echigo Sanzan Tadami Quasi-National Park",
     "prefecture": "Niigata",
@@ -3178,6 +3197,25 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "otsu-city"
+    }
+  },
+  {
+    "id": "higashi-chaya-district",
+    "name": "Higashi Chaya District",
+    "prefecture": "Ishikawa",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "historic_town",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kanazawa",
+      "nearbyDestinationIds": [
+        "kanazawa",
+        "omicho-market",
+        "nagamachi-samurai-district",
+        "kanazawa-21",
+        "kenroku-en"
+      ]
     }
   },
   {
@@ -4744,10 +4782,28 @@
     "name": "Kanazawa City",
     "prefecture": "Ishikawa",
     "region": "Chubu",
-    "role": "standalone",
+    "role": "hub",
     "kind": "city",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "featuredDestinationIds": [
+        "kenroku-en",
+        "kanazawa-castle-ishikawa",
+        "kanazawa-21",
+        "omicho-market",
+        "higashi-chaya-district",
+        "nagamachi-samurai-district",
+        "dt-suzuki-museum",
+        "national-crafts-museum-kanazawa"
+      ],
+      "nearbyDestinationIds": [
+        "noto",
+        "yamanaka-onsen",
+        "katayamazu-onsen",
+        "wajima-morning-market",
+        "hakusan"
+      ]
+    }
   },
   {
     "id": "kanazawa-21",
@@ -4757,7 +4813,15 @@
     "role": "standalone",
     "kind": "museum",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "kanazawa",
+      "nearbyDestinationIds": [
+        "kanazawa",
+        "kenroku-en",
+        "dt-suzuki-museum",
+        "national-crafts-museum-kanazawa"
+      ]
+    }
   },
   {
     "id": "kanazawa-castle-ishikawa",
@@ -4767,7 +4831,10 @@
     "role": "standalone",
     "kind": "attraction",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "kanazawa",
+      "nearbyDestinationIds": ["kanazawa", "kenroku-en", "kanazawa-21"]
+    }
   },
   {
     "id": "kangien-academy",
@@ -5229,7 +5296,14 @@
     "kind": "garden",
     "status": "published",
     "relationships": {
-      "nearbyDestinationIds": ["kanazawa-castle-ishikawa", "kanazawa"]
+      "parentDestinationId": "kanazawa",
+      "nearbyDestinationIds": [
+        "kanazawa",
+        "kanazawa-castle-ishikawa",
+        "kanazawa-21",
+        "dt-suzuki-museum",
+        "national-crafts-museum-kanazawa"
+      ]
     }
   },
   {
@@ -7997,6 +8071,25 @@
     }
   },
   {
+    "id": "nagamachi-samurai-district",
+    "name": "Nagamachi Samurai District",
+    "prefecture": "Ishikawa",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "historic_town",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kanazawa",
+      "nearbyDestinationIds": [
+        "kanazawa",
+        "omicho-market",
+        "kenroku-en",
+        "dt-suzuki-museum",
+        "kanazawa-21"
+      ]
+    }
+  },
+  {
     "id": "nagano-bessho-onsen",
     "name": "Bessho Onsen",
     "prefecture": "Nagano",
@@ -8571,6 +8664,24 @@
     "kind": "onsen",
     "status": "verified",
     "relationships": {}
+  },
+  {
+    "id": "national-crafts-museum-kanazawa",
+    "name": "National Crafts Museum Kanazawa",
+    "prefecture": "Ishikawa",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kanazawa",
+      "nearbyDestinationIds": [
+        "kanazawa",
+        "dt-suzuki-museum",
+        "kenroku-en",
+        "kanazawa-21"
+      ]
+    }
   },
   {
     "id": "national-museum-japanese-history-sakura",
@@ -9554,6 +9665,25 @@
     "status": "published",
     "relationships": {
       "gatewayHubId": "otsu-city"
+    }
+  },
+  {
+    "id": "omicho-market",
+    "name": "Omicho Market",
+    "prefecture": "Ishikawa",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "market",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kanazawa",
+      "nearbyDestinationIds": [
+        "kanazawa",
+        "kenroku-en",
+        "kanazawa-castle-ishikawa",
+        "higashi-chaya-district",
+        "nagamachi-samurai-district"
+      ]
     }
   },
   {
