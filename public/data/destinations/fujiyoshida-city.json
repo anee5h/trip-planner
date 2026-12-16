@@ -55,7 +55,8 @@
   "relationships": {
     "featuredDestinationIds": [
       "arakurayama-sengen-park-yamanashi",
-      "fuji-q-highland"
+      "fuji-q-highland",
+      "kitaguchi-hongu-fuji-sengen-shrine"
     ],
     "nearbyDestinationIds": [
       "fujikawaguchiko-town",
@@ -71,7 +72,7 @@
   "collections": [],
   "ratingsSchemaVersion": 2,
   "recommendedVisitHours": {
-    "min": 6,
+    "min": 7,
     "max": 12
   },
   "businessHours": "Open access",
@@ -98,7 +99,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance notable, 2 children, metro=false"
+    "basis": "hub exploration window: importance notable, 3 children, metro=false"
   },
   "comfortMetadata": {
     "method": "model",

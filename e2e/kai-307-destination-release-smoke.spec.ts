@@ -600,48 +600,59 @@ for (const runtimeCase of runtimeCases) {
   });
 }
 
-test("KAI-514 guest can find Oshino Hakkai and add/save it", async ({
-  page,
-}) => {
-  await page.goto(`/destinations?q=${encodeURIComponent("Oshino Hakkai")}`);
-  const card = page
-    .locator('main a[href="/destinations/oshino-hakkai"]')
-    .first();
-  await expect(card).toBeVisible();
-  await card.click();
-  await expect(page.getByRole("heading", { level: 1 })).toContainText(
-    "Oshino Hakkai",
+for (const [ticket, id, name, description] of [
+  ["KAI-514", "oshino-hakkai", "Oshino Hakkai", /Eight spring-fed ponds/],
+  [
+    "KAI-515",
+    "kitaguchi-hongu-fuji-sengen-shrine",
+    "Kitaguchi Hongu Fuji Sengen Shrine",
+    /cedar-lined approach/,
+  ],
+  [
+    "KAI-515",
+    "nagaike-shinsui-park",
+    "Nagaike Shinsui Park",
+    /north shore of Lake Yamanaka/,
+  ],
+] as const) {
+  test(
+    ticket + " guest can find " + name + " and add/save it",
+    async ({ page }) => {
+      await page.goto(`/destinations?q=${encodeURIComponent(name)}`);
+      const card = page.locator(`main a[href="/destinations/${id}"]`).first();
+      await expect(card).toBeVisible();
+      await card.click();
+      await expect(page.getByRole("heading", { level: 1 })).toContainText(name);
+      await expect(page.getByText(description).first()).toBeVisible();
+
+      const save = page.getByRole("button", { name: "Save", exact: true });
+      await save.click();
+      await expect(
+        page
+          .locator('main button[aria-pressed="true"]')
+          .filter({ has: page.locator(".lucide-bookmark") })
+          .first(),
+      ).toBeVisible();
+
+      await page
+        .locator("button:visible")
+        .filter({ hasText: "Add to Itinerary" })
+        .first()
+        .click();
+      const dialog = page.getByRole("dialog");
+      await expect(dialog).toBeVisible();
+      await dialog
+        .getByRole("button", { name: "Create First Trip", exact: true })
+        .click();
+      await dialog
+        .getByRole("button", { name: "Create & Add", exact: true })
+        .click();
+      await expect(dialog).toHaveCount(0);
+
+      await page.goto("/my-trips");
+      await expect(page.getByText(name).first()).toBeVisible();
+      await page.goto("/bucket-list");
+      await expect(page.getByText(name, { exact: true }).first()).toBeVisible();
+    },
   );
-  await expect(page.getByText(/Eight spring-fed ponds/).first()).toBeVisible();
-
-  const save = page.getByRole("button", { name: "Save", exact: true });
-  await save.click();
-  await expect(
-    page
-      .locator('main button[aria-pressed="true"]')
-      .filter({ has: page.locator(".lucide-bookmark") })
-      .first(),
-  ).toBeVisible();
-
-  await page
-    .locator("button:visible")
-    .filter({ hasText: "Add to Itinerary" })
-    .first()
-    .click();
-  const dialog = page.getByRole("dialog");
-  await expect(dialog).toBeVisible();
-  await dialog
-    .getByRole("button", { name: "Create First Trip", exact: true })
-    .click();
-  await dialog
-    .getByRole("button", { name: "Create & Add", exact: true })
-    .click();
-  await expect(dialog).toHaveCount(0);
-
-  await page.goto("/my-trips");
-  await expect(page.getByText(/Oshino Hakkai/).first()).toBeVisible();
-  await page.goto("/bucket-list");
-  await expect(
-    page.getByText("Oshino Hakkai", { exact: true }).first(),
-  ).toBeVisible();
-});
+}

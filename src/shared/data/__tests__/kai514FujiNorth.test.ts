@@ -310,3 +310,43 @@ describe("KAI-514 Fuji north A catalogue additions", () => {
     }
   });
 });
+
+describe("KAI-515 Fuji north B", () => {
+  const shrine = "kitaguchi-hongu-fuji-sengen-shrine";
+  const park = "nagaike-shinsui-park";
+
+  it.each([
+    [
+      shrine,
+      "Kitaguchi Hongu Fuji Sengen Shrine",
+      "北口本宮冨士浅間神社",
+      "北口本宮富士浅間神社",
+    ],
+    [park, "Nagaike Shinsui Park", "長池親水公園", "山中湖親水公園"],
+  ])(
+    "finds %s in the list and keeps public access separate from bus costs",
+    (id, en, ja, alias) => {
+      expect(searchIds(en, "en")).toContain(id);
+      expect(searchIds(ja, "ja")).toContain(id);
+      expect(searchIds(alias, "ja")).toContain(id);
+      const place = record(id);
+      expect(validateAdmissionFact(place.admission!)).toEqual({ valid: true });
+      expect(place.admission?.scope).toBe("open_area");
+      expect(place.localTransport?.kind).toBe("unavailable");
+    },
+  );
+
+  it("features the shrine in Fujiyoshida and links the separate waterfront from Oshino and Five Lakes", () => {
+    expect(
+      record("fujiyoshida-city").relationships?.featuredDestinationIds,
+    ).toContain(shrine);
+    expect(record(shrine).relationships?.parentDestinationId).toBe(
+      "fujiyoshida-city",
+    );
+    expect(record(park).municipalityId).toBe("Yamanashi:yamanakako");
+    expect(record(park).relationships?.parentDestinationId).toBeUndefined();
+    for (const id of ["oshino-hakkai", "fuji-5-lake"]) {
+      expect(record(id).relationships?.nearbyDestinationIds).toContain(park);
+    }
+  });
+});

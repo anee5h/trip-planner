@@ -1943,8 +1943,8 @@
     "comfort:541e20f7bd6c",
     "comfort:074cd025871b",
     "comfort:2be75416ddba",
-    "comfort:33ad413ebe7a",
     "comfort:1832c76e2596",
+    "comfort:33ad413ebe7a",
     "comfort:06eb44964c79",
     "comfort:20c7254a9b75",
     "comfort:4d3e2d59e09a",
@@ -1954,33 +1954,26 @@
     "comfort:3a8e699be686",
     "comfort:8d074d9cdc5d",
     "comfort:ad9e707b0c96",
-    "comfort:5017dfa271c1",
     "comfort:a627db49b646",
     "comfort:b8dd62e195da",
     "comfort:e08a042bbee9"
   ],
   "historyNote": "Migration evidence from applies before the KAI-89 final correction pass was overwritten by a zero-change apply; preserved evidence starts at the first non-zero apply after this fix.",
   "lastApplied": {
-    "at": "2026-10-16T09:47",
-    "changeCount": 2,
+    "at": "2026-12-16T11:31",
+    "changeCount": 1,
     "byModel": [
       [
-        "comfort-model-v1",
-        2
+        "hub-window-model-v1",
+        1
       ]
     ],
     "sample": [
       {
-        "id": "dotonbori",
-        "model": "comfort-model-v1",
+        "id": "fujiyoshida-city",
+        "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "derived from indoorPercent=55, kind='district', walkingMin=90"
-      },
-      {
-        "id": "fushimi-inari-taisha",
-        "model": "comfort-model-v1",
-        "action": "set",
-        "reason": "derived from indoorPercent=20, kind='shrine', walkingMin=90"
+        "reason": "hub exploration window: importance notable, 3 children, metro=false"
       }
     ]
   }

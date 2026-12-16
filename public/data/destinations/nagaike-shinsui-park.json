@@ -1,0 +1,268 @@
+{
+  "id": "nagaike-shinsui-park",
+  "name": "Nagaike Shinsui Park",
+  "nameJa": "長池親水公園",
+  "aliases": [
+    "山中湖親水公園",
+    "Nagaike Water Park",
+    "Lake Yamanaka",
+    "山中湖"
+  ],
+  "prefecture": "Yamanashi",
+  "region": "Chubu",
+  "kind": "park",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "notable",
+  "municipalityId": "Yamanashi:yamanakako",
+  "coordinates": {
+    "lat": 35.427014,
+    "lng": 138.871336
+  },
+  "categories": ["Nature", "Park", "Lakeside", "Photography"],
+  "tags": ["Mount Fuji", "Lakeside", "Photography"],
+  "description": "On the north shore of Lake Yamanaka, a short waterfront walk looks across the lake toward Mount Fuji. Calm water can mirror the summit.",
+  "highlights": [
+    "Lake Yamanaka shoreline",
+    "Reflections of Mount Fuji",
+    "Sunset views across the lake"
+  ],
+  "notes": "Take a Fujikko bus that lists Nagaike Shinsui Koen-mae. Some buses skip this shore. Check the return before leaving Fujisan Station. Clouds can hide the mountain.",
+  "notesJa": "ふじっ湖号の「長池親水公園前」に停車する便をご利用ください。北岸を通らない便もあるため、富士山駅を出る前に帰りの時刻もご確認ください。天候によっては富士山が見えません。",
+  "parking": "Parking for about 80 cars.",
+  "parkingJa": "駐車場は約80台分。",
+  "openingHours": "Open around the clock. Plan your walk in daylight.",
+  "openingHoursJa": "24時間開放。散策は明るい時間帯がおすすめです。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://fujiyamasan.com/yamanakako-shinsui-park/"
+  },
+  "content": {
+    "en": {
+      "name": "Nagaike Shinsui Park",
+      "description": "On the north shore of Lake Yamanaka, a short waterfront walk looks across the lake toward Mount Fuji. Calm water can mirror the summit.",
+      "highlights": [
+        "Lake Yamanaka shoreline",
+        "Reflections of Mount Fuji",
+        "Sunset views across the lake"
+      ],
+      "notes": "Take a Fujikko bus that lists Nagaike Shinsui Koen-mae. Some buses skip this shore. Check the return before leaving Fujisan Station. Clouds can hide the mountain.",
+      "parking": "Parking for about 80 cars.",
+      "openingHours": "Open around the clock. Plan your walk in daylight."
+    },
+    "ja": {
+      "name": "長池親水公園",
+      "description": "山中湖北岸の湖畔を歩きながら、湖越しに富士山を望めます。風が穏やかな日には逆さ富士が見えることもあります。",
+      "highlights": ["山中湖の北岸", "湖面に映る逆さ富士", "湖越しの夕景"],
+      "notes": "ふじっ湖号の「長池親水公園前」に停車する便をご利用ください。北岸を通らない便もあるため、富士山駅を出る前に帰りの時刻もご確認ください。天候によっては富士山が見えません。",
+      "parking": "駐車場は約80台分。",
+      "openingHours": "24時間開放。散策は明るい時間帯がおすすめです。"
+    }
+  },
+  "officialWebsite": "https://lake-yamanakako.com/spot/10351",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Mount_Fuji_from_Nagaikeshinsui_Park.jpg/1920px-Mount_Fuji_from_Nagaikeshinsui_Park.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Mount_Fuji_from_Nagaikeshinsui_Park.jpg/1920px-Mount_Fuji_from_Nagaikeshinsui_Park.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Alpsdake, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_from_Nagaikeshinsui_Park.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 0.5,
+    "max": 1
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for a short, exposed walk along the north shore and photo stops."
+  },
+  "walkingMin": 20,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for a short, exposed walk along the north shore and photo stops."
+  },
+  "indoorPercent": 0,
+  "comfort": {
+    "heatTolerance": 5,
+    "rainFriendly": 2,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for a short, exposed walk along the north shore and photo stops."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 7.5,
+    "couple": 8,
+    "summer": 7,
+    "winter": 8,
+    "rain": 3,
+    "food": 4,
+    "photography": 9,
+    "relaxation": 8,
+    "value": 9,
+    "uniqueness": 8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 7,
+    "summer": 7,
+    "autumn": 9,
+    "winter": 8
+  },
+  "bestMonths": [2, 11],
+  "bestSeason": "Autumn & Winter",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Local tourism guidance highlights sunset alignments in November and February."
+  },
+  "status": "published",
+  "addedAt": "2026-12-16",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "The local guide lists free park entry. This covers the public waterfront only.",
+    "sourceUrls": ["https://fujiyamasan.com/yamanakako-shinsui-park/"],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "other",
+    "detail": "Only selected Fujikko services call at Nagaike Shinsui Koen-mae. The single fare is not modelled."
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "oshino-hakkai",
+      "fuji-5-lake",
+      "kitaguchi-hongu-fuji-sengen-shrine"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-16",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-16",
+    "freshness": "current",
+    "changeSummary": "KAI-515: Nagaike Shinsui Park with visitor access, public scope and local relationships.",
+    "sources": [
+      {
+        "type": "tourism_board",
+        "url": "https://lake-yamanakako.com/spot/10351",
+        "title": "Nagaike Shinsui Park — Local tourism guide",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "manual",
+        "url": "https://fujiyamasan.com/yamanakako-shinsui-park/",
+        "title": "Nagaike Shinsui Park — Visitor information",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://bus.fujikyu.co.jp/fujitour/fujikko/",
+        "title": "Nagaike Shinsui Park — Access",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.navitime.co.jp/poi?spot=02301-4300069",
+        "title": "Nagaike Shinsui Park — NAVITIME coordinates",
+        "accessedAt": "2026-12-16"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "tourism_board",
+          "url": "https://lake-yamanakako.com/spot/10351",
+          "title": "Nagaike Shinsui Park — Local tourism guide",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "notes": [
+        {
+          "type": "manual",
+          "url": "https://fujiyamasan.com/yamanakako-shinsui-park/",
+          "title": "Nagaike Shinsui Park — Visitor information",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://bus.fujikyu.co.jp/fujitour/fujikko/",
+          "title": "Nagaike Shinsui Park — Access",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "manual",
+          "url": "https://fujiyamasan.com/yamanakako-shinsui-park/",
+          "title": "Nagaike Shinsui Park — Visitor information",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "admission": [
+        {
+          "type": "manual",
+          "url": "https://fujiyamasan.com/yamanakako-shinsui-park/",
+          "title": "Nagaike Shinsui Park — Visitor information",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://www.navitime.co.jp/poi?spot=02301-4300069",
+          "title": "Nagaike Shinsui Park — NAVITIME coordinates",
+          "accessedAt": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 6.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

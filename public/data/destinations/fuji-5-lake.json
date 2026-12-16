@@ -60,6 +60,7 @@
   "relationships": {
     "parentDestinationId": "fujikawaguchiko-town",
     "nearbyDestinationIds": [
+      "nagaike-shinsui-park",
       "oishi-park",
       "oshino-hakkai",
       "arakurayama-sengen-park-yamanashi",

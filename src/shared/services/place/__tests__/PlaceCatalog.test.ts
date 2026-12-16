@@ -33,8 +33,8 @@ describe("PlaceCatalog", () => {
 
     // KAI-258A adds thirteen canonical Nagano P0 records; keep this tied to
     // the current index.
-    expect(summary).toHaveLength(1133);
-    expect(full).toHaveLength(1133);
+    expect(summary).toHaveLength(1135);
+    expect(full).toHaveLength(1135);
     expect(summary[0].placeType).toBeTruthy();
     expect(full[0].content.en.name).toBeTruthy();
   });
@@ -47,14 +47,14 @@ describe("PlaceCatalog", () => {
 
   it("creates canonical records for the complete catalog (full index)", () => {
     const places = getFullPlaces();
-    expect(places).toHaveLength(1133);
+    expect(places).toHaveLength(1135);
     expect(places.every((place) => place.placeType)).toBe(true);
     expect(places.every((place) => Array.isArray(place.tags))).toBe(true);
   });
 
-  it("summary catalogue is complete for list surfaces (1133 records)", () => {
+  it("summary catalogue is complete for list surfaces (1135 records)", () => {
     const summary = getLoadedLitePlaces();
-    expect(summary).toHaveLength(1133);
+    expect(summary).toHaveLength(1135);
     expect(summary.every((place) => place.id)).toBe(true);
     expect(summary.every((place) => place.name)).toBe(true);
     expect(summary.every((place) => place.prefecture)).toBe(true);
@@ -75,7 +75,7 @@ describe("PlaceCatalog", () => {
     );
     expect(
       places.filter((place) => place.placeType === "destination"),
-    ).toHaveLength(970);
+    ).toHaveLength(972);
     expect(
       places
         .filter(
@@ -132,8 +132,8 @@ describe("PlaceCatalog", () => {
     const enPlaces = getAvailablePlaces("en");
     const jaPlaces = getAvailablePlaces("ja");
 
-    expect(enPlaces).toHaveLength(1133);
-    expect(jaPlaces).toHaveLength(1133);
+    expect(enPlaces).toHaveLength(1135);
+    expect(jaPlaces).toHaveLength(1135);
 
     const enIds = enPlaces.map((place) => place.id).sort();
     const jaIds = jaPlaces.map((place) => place.id).sort();

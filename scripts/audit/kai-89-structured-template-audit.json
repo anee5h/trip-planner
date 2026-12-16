@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "auditedAt": "2026-08-13",
   "rule": "Exact canonical-value clusters with at least 3 records; absent values are excluded (empty transportOptions {} is excluded as the honest no-data state). Clusters indicate review risk, not proof that every repeated value is wrong. Disposition per cluster is reviewed in scripts/audit/kai-89-dispositions.json.",
-  "totalRecords": 1133,
+  "totalRecords": 1135,
   "summary": {
     "categoryCount": 8,
-    "clusterCount": 192,
-    "affectedRecordCount": 1130,
+    "clusterCount": 194,
+    "affectedRecordCount": 1132,
     "affectedIds": [
       "abashiri",
       "abashiri-city",
@@ -450,6 +450,7 @@
       "kita-city",
       "kita-in",
       "kita-nagato-kaigan",
+      "kitaguchi-hongu-fuji-sengen-shrine",
       "kitakata-kura-district",
       "kitakyushu",
       "kitakyushu-city",
@@ -639,6 +640,7 @@
       "myoko-togakushi",
       "nabana-no-sato",
       "nachi-falls-wakayama",
+      "nagaike-shinsui-park",
       "nagano-bessho-onsen",
       "nagano-city",
       "nagano-kamikochi",
@@ -1508,24 +1510,24 @@
     },
     "remainingManualDebt": {
       "genericTemplateCopyRecords": 0,
-      "missingBudgetRecords": 623,
+      "missingBudgetRecords": 625,
       "missingSeasonRecords": 0,
       "explicitlyUnknownBudget": 0,
       "explicitlyUnknownSeason": 346
     },
     "publishedScoreStates": {
       "verified": 17,
-      "estimated": 691,
+      "estimated": 693,
       "unavailable": 27
     },
     "dispositionCounts": {
-      "confidence-gated": 36,
+      "confidence-gated": 37,
       "corrected": 9,
-      "legitimate": 15,
+      "legitimate": 16,
       "manual-review": 92,
       "model-estimate": 40
     },
-    "categoryCounts": { "C": 83, "D": 6, "B": 59, "A": 13, "E": 31 }
+    "categoryCounts": { "C": 83, "D": 6, "B": 60, "A": 14, "E": 31 }
   },
   "categories": [
     {
@@ -3509,8 +3511,8 @@
     {
       "category": "visitDuration",
       "severity": "review",
-      "clusterCount": 28,
-      "affectedRecordCount": 1093,
+      "clusterCount": 29,
+      "affectedRecordCount": 1097,
       "affectedIds": [
         "abashiri",
         "abashiri-city",
@@ -3743,6 +3745,7 @@
         "hamarikyu-gardens",
         "happo-pond",
         "harajuku-takeshita-street",
+        "harimaya-bridge-kochi",
         "harry-potter-studio",
         "haruna-shrine",
         "harunire-terrace",
@@ -3890,6 +3893,7 @@
         "karatsu-castle",
         "karatsu-city",
         "karuizawa-town",
+        "kasama-inari-shrine",
         "kasamatsu-park-view",
         "kashima-jingu",
         "kashiya-yokocho",
@@ -3937,6 +3941,7 @@
         "kita-city",
         "kita-in",
         "kita-nagato-kaigan",
+        "kitaguchi-hongu-fuji-sengen-shrine",
         "kitakata-kura-district",
         "kitakyushu",
         "kitakyushu-city",
@@ -4123,6 +4128,7 @@
         "myoko-togakushi",
         "nabana-no-sato",
         "nachi-falls-wakayama",
+        "nagaike-shinsui-park",
         "nagano-bessho-onsen",
         "nagano-city",
         "nagano-kamikochi",
@@ -5473,7 +5479,7 @@
         {
           "id": "3339bcb2ae09",
           "severity": "review",
-          "count": 54,
+          "count": 55,
           "ids": [
             "aizuwakamatsu-city",
             "aomori-city",
@@ -5483,6 +5489,7 @@
             "dazaifu-city",
             "fujikawaguchiko-town",
             "fujisawa-city",
+            "fujiyoshida-city",
             "furano-city",
             "hakodate-city",
             "hakone-town",
@@ -5540,7 +5547,7 @@
         {
           "id": "c7f7bd9ca006",
           "severity": "review",
-          "count": 52,
+          "count": 51,
           "ids": [
             "abashiri-city",
             "adachi-city",
@@ -5554,7 +5561,6 @@
             "choshi-city",
             "edogawa-city",
             "fujinomiya-city",
-            "fujiyoshida-city",
             "fukushima-city",
             "gero-city",
             "gifu-city",
@@ -5605,7 +5611,7 @@
         {
           "id": "4b9f3c3ff6be",
           "severity": "review",
-          "count": 30,
+          "count": 31,
           "ids": [
             "akashi-kaikyo-bridge",
             "amanoiwato-shrine",
@@ -5622,6 +5628,7 @@
             "kasamatsu-park-view",
             "kinrin-lake-yufuin",
             "kishi-station-tama-cat",
+            "kitaguchi-hongu-fuji-sengen-shrine",
             "koko-en-garden",
             "komyozenji-temple-dazaifu",
             "meganebashi-bridge-nagasaki",
@@ -6033,6 +6040,22 @@
           }
         },
         {
+          "id": "575defb7c1f5",
+          "severity": "review",
+          "count": 3,
+          "ids": [
+            "harimaya-bridge-kochi",
+            "kasama-inari-shrine",
+            "nagaike-shinsui-park"
+          ],
+          "value": { "max": 1, "min": 0.5 },
+          "disposition": {
+            "category": "A",
+            "action": "legitimate",
+            "reason": "KAI-515 reviewed the short visits at Harimaya Bridge, Kasama Inari and Nagaike. A 30–60 minute walk at the lake excludes travel and waiting for sunset."
+          }
+        },
+        {
           "id": "843cc3ccc08a",
           "severity": "review",
           "count": 3,
@@ -6066,7 +6089,7 @@
       "category": "walking",
       "severity": "review",
       "clusterCount": 30,
-      "affectedRecordCount": 1094,
+      "affectedRecordCount": 1096,
       "affectedIds": [
         "abashiri",
         "abashiri-city",
@@ -6493,6 +6516,7 @@
         "kita-city",
         "kita-in",
         "kita-nagato-kaigan",
+        "kitaguchi-hongu-fuji-sengen-shrine",
         "kitakata-kura-district",
         "kitakyushu",
         "kitakyushu-city",
@@ -6675,6 +6699,7 @@
         "myoko-togakushi",
         "nabana-no-sato",
         "nachi-falls-wakayama",
+        "nagaike-shinsui-park",
         "nagano-bessho-onsen",
         "nagano-city",
         "nagano-kamikochi",
@@ -8178,7 +8203,7 @@
         {
           "id": "3c247d7c6e27",
           "severity": "review",
-          "count": 25,
+          "count": 26,
           "ids": [
             "ashikaga-flower-park-tochigi",
             "busena-marine-park-nago",
@@ -8190,6 +8215,7 @@
             "harimaya-bridge-kochi",
             "iwatsuki-ningyo-museum",
             "kawagoe-festival-museum",
+            "kitaguchi-hongu-fuji-sengen-shrine",
             "museum-of-aeronautical-sciences",
             "national-museum-of-nature-and-science",
             "oarai-marine-tower",
@@ -8600,6 +8626,23 @@
           }
         },
         {
+          "id": "7100f3a0a0b9",
+          "severity": "review",
+          "count": 4,
+          "ids": [
+            "fukushuen-garden-naha",
+            "higashi-hennazaki-cape-miyako",
+            "nagaike-shinsui-park",
+            "yonehara-beach-coral-ishigaki"
+          ],
+          "value": { "walkingMin": 20 },
+          "disposition": {
+            "category": "E",
+            "action": "manual-review",
+            "reason": "unclassified by KAI-89 audit agents; requires editorial review"
+          }
+        },
+        {
           "id": "da386b1ae837",
           "severity": "review",
           "count": 4,
@@ -8610,22 +8653,6 @@
             "saitama-nagatoro"
           ],
           "value": { "walkingMin": 80 },
-          "disposition": {
-            "category": "E",
-            "action": "manual-review",
-            "reason": "unclassified by KAI-89 audit agents; requires editorial review"
-          }
-        },
-        {
-          "id": "7100f3a0a0b9",
-          "severity": "review",
-          "count": 3,
-          "ids": [
-            "fukushuen-garden-naha",
-            "higashi-hennazaki-cape-miyako",
-            "yonehara-beach-coral-ishigaki"
-          ],
-          "value": { "walkingMin": 20 },
           "disposition": {
             "category": "E",
             "action": "manual-review",
@@ -10754,8 +10781,8 @@
     {
       "category": "comfort",
       "severity": "review",
-      "clusterCount": 27,
-      "affectedRecordCount": 599,
+      "clusterCount": 28,
+      "affectedRecordCount": 602,
       "affectedIds": [
         "abashiri-city",
         "abeno-harukas-300-osaka",
@@ -10771,6 +10798,7 @@
         "aoba-castle-museum",
         "aomori-city",
         "aomori-museum-of-art",
+        "aoshima-island-miyazaki",
         "arakawa-city",
         "arakurayama-sengen-park-yamanashi",
         "arima-onsen",
@@ -10965,6 +10993,7 @@
         "katori-jingu",
         "katsurahama-beach",
         "katsushika-city",
+        "kawachi-wisteria-garden",
         "kawagoe-castle-saitama",
         "kawagoe-city",
         "kawagoe-festival-museum",
@@ -10984,6 +11013,7 @@
         "kisarazu-city",
         "kita-city",
         "kita-in",
+        "kitaguchi-hongu-fuji-sengen-shrine",
         "kitakata-kura-district",
         "kitakyushu-city",
         "kitakyushu-manga-museum",
@@ -12354,6 +12384,26 @@
             "category": "C",
             "action": "model-estimate",
             "reason": "KAI-89 model estimate: all members derived by the documented model (scripts/models/DESIGN.md); low-confidence provenance in editorial.fieldSources"
+          }
+        },
+        {
+          "id": "1c62d9301857",
+          "severity": "review",
+          "count": 3,
+          "ids": [
+            "aoshima-island-miyazaki",
+            "kawachi-wisteria-garden",
+            "kitaguchi-hongu-fuji-sengen-shrine"
+          ],
+          "value": {
+            "heatTolerance": 7,
+            "rainFriendly": 5,
+            "walkingIntensity": 4
+          },
+          "disposition": {
+            "category": "B",
+            "action": "confidence-gated",
+            "reason": "KAI-515 reviewed Aoshima, Kawachi and Kitaguchi. The shaded shrine approach still involves outdoor walking in rain. Keep the estimate low confidence."
           }
         },
         {
