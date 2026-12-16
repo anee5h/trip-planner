@@ -1503,3 +1503,105 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### shirahige-falls
 
 - Changed paths: `(whole destination record)`.
+
+## 26. KAI-523 add Abashiri and remaining Hokkaido places
+
+- Date: 2026-12-17.
+- Reason: Add the seven Hokkaido candidates (Abashiri Prison Museum, Abashiri Drift Ice Sightseeing Icebreaker Aurora, Kushiro Marsh Observatory, Kushiro Washo Market, Hakodate Morning Market, Furano Cheese Factory and Niseko Annupuri Gondola), feature valid same-municipality sights under the existing Abashiri City, Kushiro City, Hakodate City, Furano City and Niseko Town hubs, parent existing same-municipality Goryokaku under Hakodate City, keep Nakafurano's Farm Tomita outside Furano City and preserve Biei's Shikisai-no-Oka relationship, and repair same-prefecture nearby links for the touched Hokkaido records.
+- Related PR: KAI-523 (Local work).
+- Canonical SHA-256: `bd1355e32212` → `ca353def0710`.
+- Revert: no.
+
+- Source (2026-12-17): [https://www.kangoku.jp/](https://www.kangoku.jp/).
+- Source (2026-12-17): [https://www.kangoku.jp/info/visit](https://www.kangoku.jp/info/visit).
+- Source (2026-12-17): [https://www.kangoku.jp/faq](https://www.kangoku.jp/faq).
+- Source (2026-12-17): [https://www.kangoku.jp/info/facilities](https://www.kangoku.jp/info/facilities).
+- Source (2026-12-17): [https://www.ms-aurora.com/abashiri/](https://www.ms-aurora.com/abashiri/).
+- Source (2026-12-17): [https://www.ms-aurora.com/abashiri/prices/](https://www.ms-aurora.com/abashiri/prices/).
+- Source (2026-12-17): [https://www.ms-aurora.com/abashiri/access/](https://www.ms-aurora.com/abashiri/access/).
+- Source (2026-12-17): [https://www.ms-aurora.com/abashiri/faq/](https://www.ms-aurora.com/abashiri/faq/).
+- Source (2026-12-17): [https://www.ms-aurora.com/abashiri/cancel/](https://www.ms-aurora.com/abashiri/cancel/).
+- Source (2026-12-17): [https://www.kushiro-shitsugen-np.jp/tenbou/shitugen/](https://www.kushiro-shitsugen-np.jp/tenbou/shitugen/).
+- Source (2026-12-17): [https://www.kushiro-shitsugen-np.jp/sansaku/shitugentembo/](https://www.kushiro-shitsugen-np.jp/sansaku/shitugentembo/).
+- Source (2026-12-17): [https://ja.kushiro-lakeakan.com/things_to_do/3639/](https://ja.kushiro-lakeakan.com/things_to_do/3639/).
+- Source (2026-12-17): [https://www.washoichiba.com/](https://www.washoichiba.com/).
+- Source (2026-12-17): [https://www.washoichiba.com/info/](https://www.washoichiba.com/info/).
+- Source (2026-12-17): [https://www.washoichiba.com/access/](https://www.washoichiba.com/access/).
+- Source (2026-12-17): [https://www.washoichiba.com/history/](https://www.washoichiba.com/history/).
+- Source (2026-12-17): [https://www.hakodate-asaichi.com/](https://www.hakodate-asaichi.com/).
+- Source (2026-12-17): [https://www.hakodate-asaichi.com/about/](https://www.hakodate-asaichi.com/about/).
+- Source (2026-12-17): [https://www.hakodate-asaichi.com/access/](https://www.hakodate-asaichi.com/access/).
+- Source (2026-12-17): [https://www.furano-cheese.jp/](https://www.furano-cheese.jp/).
+- Source (2026-12-17): [https://www.furano-cheese.jp/html/access.html](https://www.furano-cheese.jp/html/access.html).
+- Source (2026-12-17): [https://www.furano-cheese.jp/html/taiken.html](https://www.furano-cheese.jp/html/taiken.html).
+- Source (2026-12-17): [https://www.furano-cheese.jp/html/koubou.html](https://www.furano-cheese.jp/html/koubou.html).
+- Source (2026-12-17): [https://annupuri.info/gondola/](https://annupuri.info/gondola/).
+- Source (2026-12-17): [https://annupuri.info/en/gondola/](https://annupuri.info/en/gondola/).
+- Source (2026-12-17): [https://annupuri.info/activities/](https://annupuri.info/activities/).
+- Source (2026-12-17): [https://annupuri.info/en/](https://annupuri.info/en/).
+- Source (2026-12-17): [https://annupuri.info/lift-tickets/](https://annupuri.info/lift-tickets/).
+
+### abashiri-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `durationMetadata.basis`.
+- Note: Featured the two new Abashiri City sights (abashiri-prison-museum, abashiri-drift-ice-aurora), repaired same-prefecture nearby links and let derive refresh hub window metadata for 2 children; preserved ID, official content and coordinates.
+
+### abashiri-prison-museum
+
+- Changed paths: `(whole destination record)`.
+- Note: Added the Abashiri City museum sight with verified hours, ordinary adult admission, walking/bus access, free parking and winter/outdoor caveats; licensed Wikimedia Commons hero image.
+
+### abashiri-drift-ice-aurora
+
+- Changed paths: `(whole destination record)`.
+- Note: Added the seasonal Abashiri icebreaker sailing with the distinct Ryuhyo Kaido Abashiri boarding point, variable seasonal adult fare, weather/cancellation caveats and no year-round promise; licensed Wikimedia Commons hero image.
+
+### kushiro-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `durationMetadata.basis`.
+- Note: Featured the two new Kushiro City sights (kushiro-marsh-observatory, kushiro-washo-market), repaired same-prefecture nearby links and let derive refresh hub window metadata for 2 children; preserved ID, official content and coordinates.
+
+### kushiro-marsh-observatory
+
+- Changed paths: `(whole destination record)`.
+- Note: Added the Kushiro City observation/museum sight with verified seasonal hours, ordinary adult admission, boardwalk/weather caveats, parking and bus-stop access; licensed Wikimedia Commons hero image.
+
+### kushiro-washo-market
+
+- Changed paths: `(whole destination record)`.
+- Note: Added the Kushiro City market sight with verified market hours and Sunday caveat, open-area admission scope, Kattedon/meal separation and walking/parking access; licensed Wikimedia Commons hero image.
+
+### hakodate-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `recommendedVisitHours.min`, `durationMetadata.basis`.
+- Note: Featured hakodate-night-view, existing same-municipality goryokaku and new hakodate-morning-market; repaired same-prefecture nearby links and let derive refresh hub window metadata for 3 children; preserved ID, official content and coordinates.
+
+### goryokaku
+
+- Changed paths: `relationships.parentDestinationId`, `relationships.nearbyDestinationIds`.
+- Note: Parented the existing same-municipality Goryokaku record under hakodate-city and linked it to Hakodate hub siblings; preserved ID, URL, content and coordinates.
+
+### hakodate-morning-market
+
+- Changed paths: `(whole destination record)`.
+- Note: Added the Hakodate City market sight with official hours/shop caveat, open-area admission scope, station/tram walking evidence and parking notes; licensed Wikimedia Commons hero image.
+
+### furano-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `durationMetadata.basis`.
+- Note: Featured the new furano-cheese-factory; kept Nakafurano's Farm Tomita out of featured/parentage and only as nearby; repaired same-prefecture nearby links and let derive refresh hub window metadata for 1 child; preserved ID, content and coordinates.
+
+### furano-cheese-factory
+
+- Changed paths: `(whole destination record)`.
+- Note: Added the Furano City food/craft sight with verified seasonal hours and closures, free admission/parking, paid workshop scope and access caveats; licensed Wikimedia Commons hero image.
+
+### niseko-town
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `durationMetadata.basis`.
+- Note: Featured the new niseko-annupuri-gondola, repaired same-prefecture nearby links and let derive refresh hub window metadata for 1 child; preserved ID, content and coordinates.
+
+### niseko-annupuri-gondola
+
+- Changed paths: `(whole destination record)`.
+- Note: Added the Niseko Town seasonal summer gondola with verified calendar, variable seasonal adult fare, JR Niseko Station access note and weather caveats; licensed Wikimedia Commons hero image.

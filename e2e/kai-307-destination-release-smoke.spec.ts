@@ -802,6 +802,48 @@ for (const [ticket, id, name, description] of [
     "Shirahige Falls",
     /roughly 30-metre waterfall/,
   ],
+  [
+    "KAI-523",
+    "abashiri-prison-museum",
+    "Abashiri Prison Museum",
+    /former Abashiri Prison/,
+  ],
+  [
+    "KAI-523",
+    "abashiri-drift-ice-aurora",
+    "Abashiri Drift Ice Sightseeing Icebreaker Aurora",
+    /Seasonal drift-ice sightseeing icebreaker/,
+  ],
+  [
+    "KAI-523",
+    "kushiro-marsh-observatory",
+    "Kushiro Marsh Observatory",
+    /Municipal observatory and exhibition facility/,
+  ],
+  [
+    "KAI-523",
+    "kushiro-washo-market",
+    "Kushiro Washo Market",
+    /Kushiro's historic public market/,
+  ],
+  [
+    "KAI-523",
+    "hakodate-morning-market",
+    "Hakodate Morning Market",
+    /roughly 3-hectare morning market/,
+  ],
+  [
+    "KAI-523",
+    "furano-cheese-factory",
+    "Furano Cheese Factory",
+    /free-admission cheese factory/,
+  ],
+  [
+    "KAI-523",
+    "niseko-annupuri-gondola",
+    "Niseko Annupuri Gondola",
+    /seasonal six-seater summer gondola/,
+  ],
 ] as const) {
   test(
     ticket + " guest can find " + name + " and add/save it",

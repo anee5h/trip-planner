@@ -65,7 +65,14 @@
       "sortOrder": 43
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "parentDestinationId": "hakodate-city",
+    "nearbyDestinationIds": [
+      "hakodate-city",
+      "hakodate-night-view",
+      "hakodate-morning-market"
+    ]
+  },
   "content": {
     "en": {
       "name": "Goryokaku (Star Fort)",

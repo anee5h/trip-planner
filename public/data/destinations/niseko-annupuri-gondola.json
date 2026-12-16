@@ -1,0 +1,338 @@
+{
+  "id": "niseko-annupuri-gondola",
+  "name": "Niseko Annupuri Gondola",
+  "nameJa": "ニセコアンヌプリゴンドラ",
+  "aliases": [
+    "ニセコアンヌプリゴンドラ",
+    "アンヌプリゴンドラ",
+    "にせこあんぬぷりごんどら",
+    "Niseko Annupuri Summer Gondola",
+    "Annupuri Gondola",
+    "Niseko Annupuri Gondola"
+  ],
+  "prefecture": "Hokkaido",
+  "region": "Hokkaido",
+  "kind": "viewpoint",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Hokkaido:niseko",
+  "coordinates": {
+    "lat": 42.850048,
+    "lng": 140.649447
+  },
+  "categories": ["Viewpoint", "Scenic Ride", "Nature", "Photography", "Summer"],
+  "tags": [
+    "Niseko Annupuri Gondola",
+    "ニセコアンヌプリゴンドラ",
+    "Niseko",
+    "Hokkaido",
+    "Gondola",
+    "Mt. Yotei",
+    "Viewpoint",
+    "Summer",
+    "Hiking"
+  ],
+  "description": "A seasonal six-seater summer gondola at Niseko Annupuri International Ski Area, rising about 10 minutes one way to a 1,000-metre viewpoint with views of Mount Yotei, Lake Toya and Funka Bay.",
+  "highlights": [
+    "Six-seater gondola about 10 minutes one way to the 1,000 m station",
+    "Panoramas east to Mount Yotei and over Lake Toya, Mount Usu and Funka Bay",
+    "Summer-only operation with separate seasonal fares; weather can suspend service"
+  ],
+  "notes": "Summer gondola operation is seasonal, not year-round: the posted 2026 calendar ran July 18–October 12 with regular days 09:00–16:30 (last ascent 16:00, last descent 16:30) and marked dates 09:00–18:30 (last ascent 18:00, last descent 18:30); that 2026 season has ended, so check the official calendar for the next season's dates and hours. Hours and operation can change with weather, sunset or inclement conditions, and service may be suspended in bad weather. Official summer fares are adult round trip ¥1,700 and one-way ¥1,050; elementary school children ¥850 round trip / ¥530 one-way; preschool children free; group (10+) and disability discounts are separate, and winter gondola/lift tickets are a separate product not included here. At the summit station there is an observation square and trailhead for a roughly 2-hour round-trip hike (uphill last ascent 14:15 for hikers returning by gondola); the summit station to the observation deck is not wheelchair accessible and the gondola entrance is 58 cm wide. From JR Niseko Station it is about 10 minutes by bus or taxi, and the ski area has 800 free parking spaces; parking and access are not included in the gondola fare.",
+  "notesJa": "サマーゴンドラは通年ではなく季節運航です。掲載されている2026年のカレンダーでは7月18日〜10月12日が営業期間で、通常日は9:00〜16:30（上り最終16:00／下り最終16:30）、一部の日は9:00〜18:30（上り最終18:00／下り最終18:30）でした。2026年シーズンは終了しているため、次のシーズンの営業日程・時間は公式カレンダーで確認してください。天候や日没、荒天時には運行時間が変更・運休となる場合があります。公式の料金は大人往復1,700円・片道1,050円、小学生往復850円・片道530円、未就学児無料で、10名以上の団体割引や障がい者割引は別です。冬のゴンドラ・リフト券は別商品で、この料金に含まれません。山頂駅には展望広場と登山道入口があり、ゴンドラを利用した往復約2時間の軽登山も可能です（下山にゴンドラを使う場合の上り最終は14:15）。山頂駅から展望台へは車椅子では行けず、ゴンドラ入口幅は58cmです。JRニセコ駅からバスまたはタクシーで約10分、スキー場には無料駐車場が800台分あります（駐車場・アクセスは乗車料金に含まれません）。",
+  "parking": "Free parking for about 800 cars at Niseko Annupuri International Ski Area.",
+  "parkingJa": "ニセコアンヌプリ国際スキー場に無料駐車場が約800台分あります。",
+  "openingHours": "Summer gondola operates seasonally, not year-round. Posted 2026 calendar: July 18–October 12; regular days 09:00–16:30 (last ascent 16:00 / last descent 16:30), marked dates 09:00–18:30 (last ascent 18:00 / last descent 18:30); closed outside operating days. The 2026 season has ended; check the official calendar for next season. Hours may change with weather and sunset.",
+  "openingHoursJa": "サマーゴンドラは季節運航で通年ではありません。掲載の2026年カレンダーは7月18日〜10月12日、通常日9:00〜16:30（上り最終16:00／下り最終16:30）、一部の日9:00〜18:30（上り最終18:00／下り最終18:30）、営業日以外は運休。2026年シーズンは終了しており、次シーズンは公式カレンダーを確認してください。天候や日没で時間が変更となる場合があります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://annupuri.info/gondola/"
+  },
+  "content": {
+    "en": {
+      "name": "Niseko Annupuri Gondola",
+      "description": "A seasonal six-seater summer gondola at Niseko Annupuri International Ski Area, rising about 10 minutes one way to a 1,000-metre viewpoint with views of Mount Yotei, Lake Toya and Funka Bay.",
+      "highlights": [
+        "Six-seater gondola about 10 minutes one way to the 1,000 m station",
+        "Panoramas east to Mount Yotei and over Lake Toya, Mount Usu and Funka Bay",
+        "Summer-only operation with separate seasonal fares; weather can suspend service"
+      ],
+      "notes": "Summer gondola operation is seasonal, not year-round: the posted 2026 calendar ran July 18–October 12 with regular days 09:00–16:30 (last ascent 16:00, last descent 16:30) and marked dates 09:00–18:30 (last ascent 18:00, last descent 18:30); that 2026 season has ended, so check the official calendar for the next season's dates and hours. Hours and operation can change with weather, sunset or inclement conditions, and service may be suspended in bad weather. Official summer fares are adult round trip ¥1,700 and one-way ¥1,050; elementary school children ¥850 round trip / ¥530 one-way; preschool children free; group (10+) and disability discounts are separate, and winter gondola/lift tickets are a separate product not included here. At the summit station there is an observation square and trailhead for a roughly 2-hour round-trip hike (uphill last ascent 14:15 for hikers returning by gondola); the summit station to the observation deck is not wheelchair accessible and the gondola entrance is 58 cm wide. From JR Niseko Station it is about 10 minutes by bus or taxi, and the ski area has 800 free parking spaces; parking and access are not included in the gondola fare.",
+      "parking": "Free parking for about 800 cars at Niseko Annupuri International Ski Area.",
+      "openingHours": "Summer gondola operates seasonally, not year-round. Posted 2026 calendar: July 18–October 12; regular days 09:00–16:30 (last ascent 16:00 / last descent 16:30), marked dates 09:00–18:30 (last ascent 18:00 / last descent 18:30); closed outside operating days. The 2026 season has ended; check the official calendar for next season. Hours may change with weather and sunset."
+    },
+    "ja": {
+      "name": "ニセコアンヌプリゴンドラ",
+      "description": "ニセコアンヌプリ国際スキー場の夏期限定6人乗りゴンドラ。片道約10分で標高1,000m地点へ上がり、羊蹄山や洞爺湖、有珠山、噴火湾などの展望を楽しめます。",
+      "highlights": [
+        "6人乗りゴンドラで片道約10分、標高1,000mの山頂駅へ",
+        "東に羊蹄山、眼下に洞爺湖・有珠山・噴火湾の眺望",
+        "夏期限定運航・季節料金で、荒天時は運休の場合あり"
+      ],
+      "notes": "サマーゴンドラは通年ではなく季節運航です。掲載されている2026年のカレンダーでは7月18日〜10月12日が営業期間で、通常日は9:00〜16:30（上り最終16:00／下り最終16:30）、一部の日は9:00〜18:30（上り最終18:00／下り最終18:30）でした。2026年シーズンは終了しているため、次のシーズンの営業日程・時間は公式カレンダーで確認してください。天候や日没、荒天時には運行時間が変更・運休となる場合があります。公式の料金は大人往復1,700円・片道1,050円、小学生往復850円・片道530円、未就学児無料で、10名以上の団体割引や障がい者割引は別です。冬のゴンドラ・リフト券は別商品で、この料金に含まれません。山頂駅には展望広場と登山道入口があり、ゴンドラを利用した往復約2時間の軽登山も可能です（下山にゴンドラを使う場合の上り最終は14:15）。山頂駅から展望台へは車椅子では行けず、ゴンドラ入口幅は58cmです。JRニセコ駅からバスまたはタクシーで約10分、スキー場には無料駐車場が800台分あります（駐車場・アクセスは乗車料金に含まれません）。",
+      "parking": "ニセコアンヌプリ国際スキー場に無料駐車場が約800台分あります。",
+      "openingHours": "サマーゴンドラは季節運航で通年ではありません。掲載の2026年カレンダーは7月18日〜10月12日、通常日9:00〜16:30（上り最終16:00／下り最終16:30）、一部の日9:00〜18:30（上り最終18:00／下り最終18:30）、営業日以外は運休。2026年シーズンは終了しており、次シーズンは公式カレンダーを確認してください。天候や日没で時間が変更となる場合があります。"
+    }
+  },
+  "officialWebsite": "https://annupuri.info/gondola/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Annupuri_Gondola_-_Jumbo_1st_Quad_Lift_-_Dream_1st_Quad_Lift.jpg/1280px-Annupuri_Gondola_-_Jumbo_1st_Quad_Lift_-_Dream_1st_Quad_Lift.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Annupuri_Gondola_-_Jumbo_1st_Quad_Lift_-_Dream_1st_Quad_Lift.jpg/1280px-Annupuri_Gondola_-_Jumbo_1st_Quad_Lift_-_Dream_1st_Quad_Lift.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Excellent moniteur de ski, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Annupuri_Gondola_-_Jumbo_1st_Quad_Lift_-_Dream_1st_Quad_Lift.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Official gondola ride is about 10 minutes each way; editorial estimate adds time for the observation square, and optional hiking adds about 2 hours."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking around the summit observation area; the optional hiking trail adds roughly 2 hours round trip."
+  },
+  "indoorPercent": 20,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 4,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Enclosed gondola cabin but open summit viewpoint and trails; weather and visibility strongly affect the visit."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.6,
+    "couple": 8.8,
+    "summer": 9,
+    "winter": 7.2,
+    "rain": 4.8,
+    "food": 4,
+    "photography": 9.2,
+    "relaxation": 8.4,
+    "value": 8.4,
+    "uniqueness": 8.6
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 6.5,
+    "summer": 9.2,
+    "autumn": 8.6,
+    "winter": 5.5
+  },
+  "bestMonths": [7, 8, 9, 10],
+  "bestSeason": "Summer & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Summer gondola operates roughly mid-July to mid-October, with green mountain views in summer and autumn colours later; winter ski lifts use separate tickets."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "seasonal_pricing",
+    "cost": {
+      "kind": "bounded",
+      "min": 1050,
+      "max": 1700
+    },
+    "scope": "general_entry",
+    "basis": "Official Annupuri summer gondola page (checked 2026-12-17; posted 2026 season July 18–October 12) lists adult round-trip fare ¥1,700 and adult one-way fare ¥1,050; elementary school child ¥850 round trip / ¥530 one-way; preschool free; group and disability discounts are separate. This is a seasonal summer product, not a year-round admission fee; winter gondola and lift tickets are separate and excluded.",
+    "sourceUrls": ["https://annupuri.info/gondola/"],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 3
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Official Niseko Annupuri access page states the ski area is about 10 minutes by bus or taxi from JR Niseko Station, with about 800 free parking spaces at the ski area; no local bus fare or walking route/time is published there, so local transport is unavailable."
+  },
+  "relationships": {
+    "parentDestinationId": "niseko-town",
+    "nearbyDestinationIds": [
+      "niseko-town",
+      "niseko-shakotan-otaru-kaigan",
+      "otaru-city",
+      "sapporo-city"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-523: added Niseko Annupuri Gondola as a Niseko Town summer scenic ride with verified seasonal calendar, variable seasonal adult fare, station access and weather caveats.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://annupuri.info/gondola/",
+        "title": "Niseko Annupuri summer gondola official page",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://annupuri.info/en/gondola/",
+        "title": "Niseko Annupuri summer gondola: English page",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://annupuri.info/activities/",
+        "title": "Niseko Annupuri summer activities",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://annupuri.info/en/",
+        "title": "Niseko Annupuri: access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://annupuri.info/lift-tickets/",
+        "title": "Niseko Annupuri: winter lift ticket prices",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%BB%E3%82%B3%E3%82%A2%E3%83%B3%E3%83%8C%E3%83%97%E3%83%AA",
+        "title": "Japanese Wikipedia: ニセコアンヌプリ",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Annupuri_Gondola_-_Jumbo_1st_Quad_Lift_-_Dream_1st_Quad_Lift.jpg",
+        "title": "Wikimedia Commons: Annupuri Gondola",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://annupuri.info/gondola/",
+          "title": "Niseko Annupuri summer gondola official page",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://annupuri.info/en/gondola/",
+          "title": "Niseko Annupuri summer gondola: English page",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://annupuri.info/gondola/",
+          "title": "Niseko Annupuri summer gondola: calendar and fares",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://annupuri.info/activities/",
+          "title": "Niseko Annupuri: summer activities and hiking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://annupuri.info/en/",
+          "title": "Niseko Annupuri: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://annupuri.info/lift-tickets/",
+          "title": "Niseko Annupuri: winter lift tickets",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://annupuri.info/gondola/",
+          "title": "Niseko Annupuri summer gondola: calendar and hours",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://annupuri.info/gondola/",
+          "title": "Niseko Annupuri summer gondola: fares",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://annupuri.info/en/",
+          "title": "Niseko Annupuri: address 485 Niseko, Niseko-cho",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=42.850048&mlon=140.649447#map=17/42.850048/140.649447",
+          "title": "OpenStreetMap coordinates for ニセコアンヌプリスキー場",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://annupuri.info/en/",
+          "title": "Niseko Annupuri: access from JR Niseko Station",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

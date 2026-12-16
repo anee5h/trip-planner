@@ -1963,8 +1963,8 @@
   ],
   "historyNote": "Migration evidence from applies before the KAI-89 final correction pass was overwritten by a zero-change apply; preserved evidence starts at the first non-zero apply after this fix.",
   "lastApplied": {
-    "at": "2026-12-16T17:32",
-    "changeCount": 10,
+    "at": "2026-12-16T18:03",
+    "changeCount": 12,
     "byModel": [
       [
         "score-rubric-v2",
@@ -1972,69 +1972,81 @@
       ],
       [
         "hub-window-model-v1",
-        3
+        5
       ]
     ],
     "sample": [
       {
-        "id": "asahikawa-city",
+        "id": "abashiri-city",
         "model": "hub-window-model-v1",
         "action": "set",
         "reason": "hub exploration window: importance notable, 2 children, metro=false"
       },
       {
-        "id": "biei-town",
+        "id": "furano-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance major, 1 children, metro=false"
+      },
+      {
+        "id": "hakodate-city",
         "model": "hub-window-model-v1",
         "action": "set",
         "reason": "hub exploration window: importance major, 3 children, metro=false"
       },
       {
-        "id": "otaru-city",
+        "id": "kushiro-city",
         "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "hub exploration window: importance major, 3 children, metro=false"
+        "reason": "hub exploration window: importance notable, 2 children, metro=false"
       },
       {
-        "id": "otaru-canal",
+        "id": "niseko-town",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance major, 1 children, metro=false"
+      },
+      {
+        "id": "abashiri-prison-museum",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.2"
+      },
+      {
+        "id": "abashiri-drift-ice-aurora",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.2"
+      },
+      {
+        "id": "kushiro-marsh-observatory",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.2"
+      },
+      {
+        "id": "kushiro-washo-market",
         "model": "score-rubric-v2",
         "action": "set",
         "reason": "estimated rubric score 7.1"
       },
       {
-        "id": "sakaimachi-street",
+        "id": "hakodate-morning-market",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.2"
+      },
+      {
+        "id": "furano-cheese-factory",
         "model": "score-rubric-v2",
         "action": "set",
         "reason": "estimated rubric score 7.1"
       },
       {
-        "id": "otaru-music-box-museum-main-building",
+        "id": "niseko-annupuri-gondola",
         "model": "score-rubric-v2",
         "action": "set",
-        "reason": "estimated rubric score 7.1"
-      },
-      {
-        "id": "asahiyama-zoo",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 7.1"
-      },
-      {
-        "id": "ueno-farm",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 6.2"
-      },
-      {
-        "id": "blue-pond",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 7.1"
-      },
-      {
-        "id": "shirahige-falls",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 7.1"
+        "reason": "estimated rubric score 7.2"
       }
     ]
   }

@@ -3,14 +3,16 @@
   "schemaVersion": 1,
   "auditedAt": "2026-08-13",
   "rule": "Exact canonical-value clusters with at least 3 records; absent values are excluded (empty transportOptions {} is excluded as the honest no-data state). Clusters indicate review risk, not proof that every repeated value is wrong. Disposition per cluster is reviewed in scripts/audit/kai-89-dispositions.json.",
-  "totalRecords": 1173,
+  "totalRecords": 1180,
   "summary": {
     "categoryCount": 8,
-    "clusterCount": 207,
-    "affectedRecordCount": 1171,
+    "clusterCount": 208,
+    "affectedRecordCount": 1178,
     "affectedIds": [
       "abashiri",
       "abashiri-city",
+      "abashiri-drift-ice-aurora",
+      "abashiri-prison-museum",
       "abeno-harukas-300-osaka",
       "abukuma-cave-fukushima",
       "adachi-city",
@@ -201,6 +203,7 @@
       "funabashi-andersen-park",
       "funabashi-city",
       "funai-castle",
+      "furano-cheese-factory",
       "furano-city",
       "fushimi-inari-taisha",
       "gala-yuzawa",
@@ -246,6 +249,7 @@
       "hakata-station-area",
       "hakkeijima",
       "hakodate-city",
+      "hakodate-morning-market",
       "hakodate-night-view",
       "hakone-open-air-museum",
       "hakone-town",
@@ -530,7 +534,9 @@
       "kusatsu-yubatake",
       "kushida-shrine",
       "kushiro-city",
+      "kushiro-marsh-observatory",
       "kushiro-shitsugen",
+      "kushiro-washo-market",
       "kyoto-city",
       "kyoto-imperial-palace",
       "kyoto-international-manga-museum",
@@ -732,6 +738,7 @@
       "nintendo-museum-uji",
       "nippara-cave",
       "nippo-kaigan",
+      "niseko-annupuri-gondola",
       "niseko-shakotan-otaru-kaigan",
       "niseko-town",
       "nishi-chugoku-sanchi",
@@ -1549,24 +1556,24 @@
     },
     "remainingManualDebt": {
       "genericTemplateCopyRecords": 0,
-      "missingBudgetRecords": 663,
+      "missingBudgetRecords": 670,
       "missingSeasonRecords": 0,
       "explicitlyUnknownBudget": 0,
       "explicitlyUnknownSeason": 346
     },
     "publishedScoreStates": {
       "verified": 17,
-      "estimated": 731,
+      "estimated": 738,
       "unavailable": 27
     },
     "dispositionCounts": {
-      "confidence-gated": 49,
+      "confidence-gated": 50,
       "corrected": 9,
       "legitimate": 17,
       "manual-review": 92,
       "model-estimate": 40
     },
-    "categoryCounts": { "C": 83, "D": 6, "B": 72, "A": 15, "E": 31 }
+    "categoryCounts": { "C": 83, "D": 6, "B": 73, "A": 15, "E": 31 }
   },
   "categories": [
     {
@@ -3551,10 +3558,12 @@
       "category": "visitDuration",
       "severity": "review",
       "clusterCount": 30,
-      "affectedRecordCount": 1136,
+      "affectedRecordCount": 1143,
       "affectedIds": [
         "abashiri",
         "abashiri-city",
+        "abashiri-drift-ice-aurora",
+        "abashiri-prison-museum",
         "abeno-harukas-300-osaka",
         "abukuma-cave-fukushima",
         "adachi-city",
@@ -3738,6 +3747,7 @@
         "fukuyama-castle",
         "funabashi-city",
         "funai-castle",
+        "furano-cheese-factory",
         "furano-city",
         "fushimi-inari-taisha",
         "gala-yuzawa",
@@ -3780,6 +3790,7 @@
         "hakata-machiya-folk-museum",
         "hakkeijima",
         "hakodate-city",
+        "hakodate-morning-market",
         "hakodate-night-view",
         "hakone-open-air-museum",
         "hakone-town",
@@ -4060,7 +4071,9 @@
         "kusatsu-yubatake",
         "kushida-shrine",
         "kushiro-city",
+        "kushiro-marsh-observatory",
         "kushiro-shitsugen",
+        "kushiro-washo-market",
         "kyoto-city",
         "kyoto-imperial-palace",
         "kyoto-international-manga-museum",
@@ -4258,6 +4271,7 @@
         "nintendo-museum-uji",
         "nippara-cave",
         "nippo-kaigan",
+        "niseko-annupuri-gondola",
         "niseko-shakotan-otaru-kaigan",
         "niseko-town",
         "nishi-chugoku-sanchi",
@@ -4886,8 +4900,9 @@
         {
           "id": "1c84ff3f729a",
           "severity": "review",
-          "count": 156,
+          "count": 161,
           "ids": [
+            "abashiri-prison-museum",
             "aizu-bukeyashiki",
             "akagi-shrine",
             "akita-museum-of-art",
@@ -4919,8 +4934,10 @@
             "fukushima-prefectural-museum-of-art",
             "fukushuen-garden-naha",
             "fukuurajima",
+            "furano-cheese-factory",
             "gansho-in-temple",
             "gessho-ji-temple-matsue",
+            "hakodate-morning-market",
             "hakutsuru-sake-brewery-museum",
             "harunire-terrace",
             "hayashibara-museum-of-art",
@@ -4965,6 +4982,7 @@
             "kurashiki-museum-of-folkcraft",
             "kuroshio-market-marina-city",
             "kusatsu-yubatake",
+            "kushiro-washo-market",
             "kyusendo-cave",
             "lafcadio-hearn-memorial-museum",
             "lake-biwa-shiga",
@@ -4989,6 +5007,7 @@
             "naruto-german-house",
             "nijinomatsubara-pine-grove",
             "nippara-cave",
+            "niseko-annupuri-gondola",
             "nisshinkan",
             "numazu-port-market",
             "oboke-koboke-gorge",
@@ -5351,6 +5370,84 @@
           }
         },
         {
+          "id": "807f7cbc4b49",
+          "severity": "review",
+          "count": 65,
+          "ids": [
+            "abashiri-drift-ice-aurora",
+            "aoba-castle-museum",
+            "chiba-city-folk-museum",
+            "chiba-city-museum-of-art",
+            "dejima-nagasaki",
+            "enoshima-iwaya-caves",
+            "fujiko-f-fujio-museum",
+            "fukuoka-art-museum",
+            "fukuoka-city-museum",
+            "glover-garden-nagasaki",
+            "hakata-machiya-folk-museum",
+            "hiroshima-peace-memorial",
+            "hita-gion-yamahoko-museum",
+            "hokkaido-museum-of-modern-art",
+            "ikuno-silver-mine",
+            "iwatsuki-ningyo-museum",
+            "jogasaki-coast-kadowaki",
+            "kawagoe-festival-museum",
+            "kitakyushu-manga-museum",
+            "kobe-maritime-museum",
+            "kumamoto-prefectural-art-museum",
+            "kushiro-marsh-observatory",
+            "kyoto-international-manga-museum",
+            "kyoto-national-museum",
+            "kyoto-railway-museum",
+            "kyushu-national-museum",
+            "makino-botanical-garden",
+            "miho-museum-koka",
+            "moa-museum-of-art",
+            "mount-moiwa",
+            "museum-of-aeronautical-sciences",
+            "nagoya-city-art-museum",
+            "nagoya-city-science-museum",
+            "nakatsu-gorge-kochi",
+            "national-museum-japanese-history-sakura",
+            "national-museum-of-nature-and-science",
+            "nunobiki-falls",
+            "nunobiki-herb-gardens",
+            "ohara-museum-of-art",
+            "omiya-bonsai-art-museum",
+            "onta-pottery-village",
+            "osaka-museum-of-housing-and-living",
+            "oshino-hakkai",
+            "otsuka-museum-of-art-naruto",
+            "ritsurin-garden",
+            "sakai-city-museum",
+            "sakaimachi-street",
+            "samuel-cocking-garden",
+            "sapporo-beer-museum",
+            "sendai-city-museum",
+            "sengan-en-garden-kagoshima",
+            "shikoku-mura",
+            "suizenji-garden-kumamoto",
+            "sun-messe-nichinan",
+            "tanabe-museum-matsue",
+            "taro-okamoto-museum-of-art",
+            "teamlab-borderless-azabudai",
+            "the-museum-of-modern-art-saitama",
+            "the-national-museum-of-art-osaka",
+            "tokugawa-art-museum",
+            "tokugawa-garden",
+            "tokyo-national-museum",
+            "toto-museum-kitakyushu",
+            "toyota-commemorative-museum-of-industry-and-technology",
+            "yunomine-onsen"
+          ],
+          "value": { "max": 3, "min": 1.5 },
+          "disposition": {
+            "category": "C",
+            "action": "manual-review",
+            "reason": "Museum 2-4h convention (31 museums) + 35 unknown-kind members; appears in kai-31/kai-32 script tuples."
+          }
+        },
+        {
           "id": "ce28d84e211b",
           "severity": "review",
           "count": 64,
@@ -5425,82 +5522,6 @@
             "category": "A",
             "action": "legitimate",
             "reason": "Nature-park convention: 63/64 members kind=nature."
-          }
-        },
-        {
-          "id": "807f7cbc4b49",
-          "severity": "review",
-          "count": 63,
-          "ids": [
-            "aoba-castle-museum",
-            "chiba-city-folk-museum",
-            "chiba-city-museum-of-art",
-            "dejima-nagasaki",
-            "enoshima-iwaya-caves",
-            "fujiko-f-fujio-museum",
-            "fukuoka-art-museum",
-            "fukuoka-city-museum",
-            "glover-garden-nagasaki",
-            "hakata-machiya-folk-museum",
-            "hiroshima-peace-memorial",
-            "hita-gion-yamahoko-museum",
-            "hokkaido-museum-of-modern-art",
-            "ikuno-silver-mine",
-            "iwatsuki-ningyo-museum",
-            "jogasaki-coast-kadowaki",
-            "kawagoe-festival-museum",
-            "kitakyushu-manga-museum",
-            "kobe-maritime-museum",
-            "kumamoto-prefectural-art-museum",
-            "kyoto-international-manga-museum",
-            "kyoto-national-museum",
-            "kyoto-railway-museum",
-            "kyushu-national-museum",
-            "makino-botanical-garden",
-            "miho-museum-koka",
-            "moa-museum-of-art",
-            "mount-moiwa",
-            "museum-of-aeronautical-sciences",
-            "nagoya-city-art-museum",
-            "nagoya-city-science-museum",
-            "nakatsu-gorge-kochi",
-            "national-museum-japanese-history-sakura",
-            "national-museum-of-nature-and-science",
-            "nunobiki-falls",
-            "nunobiki-herb-gardens",
-            "ohara-museum-of-art",
-            "omiya-bonsai-art-museum",
-            "onta-pottery-village",
-            "osaka-museum-of-housing-and-living",
-            "oshino-hakkai",
-            "otsuka-museum-of-art-naruto",
-            "ritsurin-garden",
-            "sakai-city-museum",
-            "sakaimachi-street",
-            "samuel-cocking-garden",
-            "sapporo-beer-museum",
-            "sendai-city-museum",
-            "sengan-en-garden-kagoshima",
-            "shikoku-mura",
-            "suizenji-garden-kumamoto",
-            "sun-messe-nichinan",
-            "tanabe-museum-matsue",
-            "taro-okamoto-museum-of-art",
-            "teamlab-borderless-azabudai",
-            "the-museum-of-modern-art-saitama",
-            "the-national-museum-of-art-osaka",
-            "tokugawa-art-museum",
-            "tokugawa-garden",
-            "tokyo-national-museum",
-            "toto-museum-kitakyushu",
-            "toyota-commemorative-museum-of-industry-and-technology",
-            "yunomine-onsen"
-          ],
-          "value": { "max": 3, "min": 1.5 },
-          "disposition": {
-            "category": "C",
-            "action": "manual-review",
-            "reason": "Museum 2-4h convention (31 museums) + 35 unknown-kind members; appears in kai-31/kai-32 script tuples."
           }
         },
         {
@@ -5643,7 +5664,7 @@
         {
           "id": "3339bcb2ae09",
           "severity": "review",
-          "count": 53,
+          "count": 52,
           "ids": [
             "aizuwakamatsu-city",
             "aomori-city",
@@ -5654,7 +5675,6 @@
             "fujisawa-city",
             "fujiyoshida-city",
             "furano-city",
-            "hakodate-city",
             "hakone-town",
             "hakuba-village",
             "hino-city",
@@ -5756,12 +5776,13 @@
         {
           "id": "a8d277c24598",
           "severity": "review",
-          "count": 31,
+          "count": 32,
           "ids": [
             "beppu-city",
             "biei-town",
             "bunkyo-city",
             "chiba-city",
+            "hakodate-city",
             "hatsukaichi-city",
             "himeji-city",
             "ishigaki-city",
@@ -6219,10 +6240,12 @@
       "category": "walking",
       "severity": "review",
       "clusterCount": 30,
-      "affectedRecordCount": 1134,
+      "affectedRecordCount": 1141,
       "affectedIds": [
         "abashiri",
         "abashiri-city",
+        "abashiri-drift-ice-aurora",
+        "abashiri-prison-museum",
         "abeno-harukas-300-osaka",
         "abukuma-cave-fukushima",
         "adachi-city",
@@ -6410,6 +6433,7 @@
         "fukuyama-castle",
         "funabashi-city",
         "funai-castle",
+        "furano-cheese-factory",
         "furano-city",
         "fushimi-inari-taisha",
         "gansho-in-temple",
@@ -6449,6 +6473,7 @@
         "hakata-station-area",
         "hakkeijima",
         "hakodate-city",
+        "hakodate-morning-market",
         "hakodate-night-view",
         "hakone-open-air-museum",
         "hakone-town",
@@ -6724,7 +6749,9 @@
         "kusatsu-yubatake",
         "kushida-shrine",
         "kushiro-city",
+        "kushiro-marsh-observatory",
         "kushiro-shitsugen",
+        "kushiro-washo-market",
         "kyoto-city",
         "kyoto-imperial-palace",
         "kyoto-international-manga-museum",
@@ -6921,6 +6948,7 @@
         "nintendo-museum-uji",
         "nippara-cave",
         "nippo-kaigan",
+        "niseko-annupuri-gondola",
         "niseko-shakotan-otaru-kaigan",
         "niseko-town",
         "nishi-chugoku-sanchi",
@@ -7664,8 +7692,9 @@
         {
           "id": "3d368f449db1",
           "severity": "review",
-          "count": 86,
+          "count": 88,
           "ids": [
+            "abashiri-prison-museum",
             "ainokura-gassho-village",
             "aomori-museum-of-art",
             "canal-city-hakata",
@@ -7697,6 +7726,7 @@
             "kobe-port-tower",
             "kurokabe-square-nagahama",
             "kuromon-market",
+            "kushiro-marsh-observatory",
             "kyoto-imperial-palace",
             "kyu-karuizawa-ginza",
             "matsumoto-nakamachi-nawate",
@@ -8342,8 +8372,9 @@
         {
           "id": "3c247d7c6e27",
           "severity": "review",
-          "count": 32,
+          "count": 34,
           "ids": [
+            "abashiri-drift-ice-aurora",
             "ashikaga-flower-park-tochigi",
             "busena-marine-park-nago",
             "chiba-city-folk-museum",
@@ -8360,6 +8391,7 @@
             "mt-fuji-world-heritage-centre-shizuoka",
             "museum-of-aeronautical-sciences",
             "national-museum-of-nature-and-science",
+            "niseko-annupuri-gondola",
             "numazu-deep-sea-aquarium",
             "numazu-port-market",
             "oarai-marine-tower",
@@ -8432,16 +8464,19 @@
         {
           "id": "ecb6b523936d",
           "severity": "review",
-          "count": 26,
+          "count": 29,
           "ids": [
             "akashi-kaikyo-bridge",
             "byobugaura-choshi",
             "edo-castle-tokyo",
             "fugan-canal-kansui-park",
+            "furano-cheese-factory",
+            "hakodate-morning-market",
             "horikawa-canal-nichinan",
             "hotaruika-museum",
             "ibaraki-ceramic-art-museum",
             "kishi-station-tama-cat",
+            "kushiro-washo-market",
             "machida-tokyo",
             "meganebashi-bridge-nagasaki",
             "miho-no-matsubara",
@@ -11011,10 +11046,11 @@
     {
       "category": "comfort",
       "severity": "review",
-      "clusterCount": 39,
-      "affectedRecordCount": 649,
+      "clusterCount": 40,
+      "affectedRecordCount": 655,
       "affectedIds": [
         "abashiri-city",
+        "abashiri-prison-museum",
         "abeno-harukas-300-osaka",
         "abukuma-cave-fukushima",
         "adachi-city",
@@ -11120,6 +11156,7 @@
         "fukushima-city",
         "fukuurajima",
         "funabashi-city",
+        "furano-cheese-factory",
         "furano-city",
         "fushimi-inari-taisha",
         "gala-yuzawa",
@@ -11228,6 +11265,7 @@
         "kanazawa-castle-ishikawa",
         "kangien-academy",
         "kannai-yokohama",
+        "karato-market-shimonoseki",
         "karatsu-castle",
         "karatsu-city",
         "karuizawa-town",
@@ -11300,6 +11338,7 @@
         "kusatsu-town",
         "kushida-shrine",
         "kushiro-city",
+        "kushiro-washo-market",
         "kyoto-city",
         "kyoto-imperial-palace",
         "kyoto-international-manga-museum",
@@ -11324,6 +11363,7 @@
         "matsudo-city",
         "matsue-castle",
         "matsue-city",
+        "matsue-vogel-park",
         "matsumoto-castle-nagano",
         "matsumoto-city",
         "matsushima-bay",
@@ -11417,6 +11457,7 @@
         "nikko-city",
         "nikko-toshogu-shrine-tochigi",
         "ninna-ji",
+        "niseko-annupuri-gondola",
         "niseko-town",
         "nishiki-market",
         "nisshinkan",
@@ -12652,6 +12693,28 @@
           }
         },
         {
+          "id": "1c62d9301857",
+          "severity": "review",
+          "count": 5,
+          "ids": [
+            "abashiri-prison-museum",
+            "aoshima-island-miyazaki",
+            "kawachi-wisteria-garden",
+            "kitaguchi-hongu-fuji-sengen-shrine",
+            "sakaimachi-street"
+          ],
+          "value": {
+            "heatTolerance": 7,
+            "rainFriendly": 5,
+            "walkingIntensity": 4
+          },
+          "disposition": {
+            "category": "B",
+            "action": "confidence-gated",
+            "reason": "KAI-515 reviewed Aoshima, Kawachi and Kitaguchi. The shaded shrine approach still involves outdoor walking in rain. Keep the estimate low confidence."
+          }
+        },
+        {
           "id": "3a8e699be686",
           "severity": "review",
           "count": 5,
@@ -12674,24 +12737,24 @@
           }
         },
         {
-          "id": "1c62d9301857",
+          "id": "8099d3b2b5aa",
           "severity": "review",
           "count": 4,
           "ids": [
-            "aoshima-island-miyazaki",
-            "kawachi-wisteria-garden",
-            "kitaguchi-hongu-fuji-sengen-shrine",
-            "sakaimachi-street"
+            "furano-cheese-factory",
+            "karato-market-shimonoseki",
+            "kushiro-washo-market",
+            "matsue-vogel-park"
           ],
           "value": {
             "heatTolerance": 7,
-            "rainFriendly": 5,
-            "walkingIntensity": 4
+            "rainFriendly": 8,
+            "walkingIntensity": 2
           },
           "disposition": {
             "category": "B",
             "action": "confidence-gated",
-            "reason": "KAI-515 reviewed Aoshima, Kawachi and Kitaguchi. The shaded shrine approach still involves outdoor walking in rain. Keep the estimate low confidence."
+            "reason": "KAI-523 reviewed the indoor/covered-visit comfort vector shared by Furano Cheese Factory, Kushiro Washo Market, Karato Market and Matsue Vogel Park (7/8/2). The shared vector is low-confidence editorial comfort evidence only; keep it confidence gated."
           }
         },
         {
@@ -12713,6 +12776,27 @@
             "category": "C",
             "action": "model-estimate",
             "reason": "KAI-89 model estimate: all members derived by the documented model (scripts/models/DESIGN.md); low-confidence provenance in editorial.fieldSources"
+          }
+        },
+        {
+          "id": "9cadbaed8f6a",
+          "severity": "review",
+          "count": 4,
+          "ids": [
+            "akiyoshidai-plateau",
+            "niseko-annupuri-gondola",
+            "otaru-canal",
+            "ueno-farm"
+          ],
+          "value": {
+            "heatTolerance": 7,
+            "rainFriendly": 4,
+            "walkingIntensity": 3
+          },
+          "disposition": {
+            "category": "B",
+            "action": "confidence-gated",
+            "reason": "KAI-521/522 reviewed the open-walk comfort vector shared by Otaru Canal, Ueno Farm and Akiyoshidai Plateau (7/4/3). The shared vector is low-confidence editorial comfort evidence only; keep it confidence gated."
           }
         },
         {
@@ -12815,22 +12899,6 @@
             "category": "B",
             "action": "confidence-gated",
             "reason": "KAI-516 reviewed Numazu Port Market Area as a compact dining street with some indoor shelter alongside existing records. Keep the low-confidence editorial comfort estimate."
-          }
-        },
-        {
-          "id": "9cadbaed8f6a",
-          "severity": "review",
-          "count": 3,
-          "ids": ["akiyoshidai-plateau", "otaru-canal", "ueno-farm"],
-          "value": {
-            "heatTolerance": 7,
-            "rainFriendly": 4,
-            "walkingIntensity": 3
-          },
-          "disposition": {
-            "category": "B",
-            "action": "confidence-gated",
-            "reason": "KAI-521/522 reviewed the open-walk comfort vector shared by Otaru Canal, Ueno Farm and Akiyoshidai Plateau (7/4/3). The shared vector is low-confidence editorial comfort evidence only; keep it confidence gated."
           }
         },
         {

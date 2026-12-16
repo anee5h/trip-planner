@@ -18,8 +18,54 @@
     "kind": "city",
     "status": "beta",
     "relationships": {
-      "featuredDestinationIds": [],
-      "nearbyDestinationIds": ["sapporo-city", "otaru-city", "hakodate-city"]
+      "featuredDestinationIds": [
+        "abashiri-prison-museum",
+        "abashiri-drift-ice-aurora"
+      ],
+      "nearbyDestinationIds": [
+        "shiretoko-national-park-hokkaido",
+        "asahikawa-city",
+        "kushiro-city",
+        "abashiri",
+        "abashiri-prison-museum",
+        "abashiri-drift-ice-aurora"
+      ]
+    }
+  },
+  {
+    "id": "abashiri-drift-ice-aurora",
+    "name": "Abashiri Drift Ice Sightseeing Icebreaker Aurora",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "cruise",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "abashiri-city",
+      "nearbyDestinationIds": [
+        "abashiri-city",
+        "abashiri-prison-museum",
+        "abashiri",
+        "shiretoko-national-park-hokkaido"
+      ]
+    }
+  },
+  {
+    "id": "abashiri-prison-museum",
+    "name": "Abashiri Prison Museum",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "abashiri-city",
+      "nearbyDestinationIds": [
+        "abashiri-city",
+        "abashiri-drift-ice-aurora",
+        "abashiri",
+        "shiretoko-national-park-hokkaido"
+      ]
     }
   },
   {
@@ -2469,6 +2515,24 @@
     "relationships": {}
   },
   {
+    "id": "furano-cheese-factory",
+    "name": "Furano Cheese Factory",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "shopping",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "furano-city",
+      "nearbyDestinationIds": [
+        "furano-city",
+        "farm-tomita",
+        "biei-town",
+        "asahikawa-city"
+      ]
+    }
+  },
+  {
     "id": "furano-city",
     "name": "Furano City",
     "prefecture": "Hokkaido",
@@ -2477,8 +2541,13 @@
     "kind": "city",
     "status": "beta",
     "relationships": {
-      "featuredDestinationIds": [],
-      "nearbyDestinationIds": ["sapporo-city", "otaru-city", "hakodate-city"]
+      "featuredDestinationIds": ["furano-cheese-factory"],
+      "nearbyDestinationIds": [
+        "asahikawa-city",
+        "biei-town",
+        "farm-tomita",
+        "furano-cheese-factory"
+      ]
     }
   },
   {
@@ -2805,7 +2874,14 @@
     "role": "standalone",
     "kind": "castle",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "hakodate-city",
+      "nearbyDestinationIds": [
+        "hakodate-city",
+        "hakodate-night-view",
+        "hakodate-morning-market"
+      ]
+    }
   },
   {
     "id": "goshikinuma-ponds-fukushima",
@@ -3012,8 +3088,36 @@
     "kind": "city",
     "status": "beta",
     "relationships": {
-      "featuredDestinationIds": ["hakodate-night-view"],
-      "nearbyDestinationIds": ["sapporo-city", "otaru-city", "asahikawa-city"]
+      "featuredDestinationIds": [
+        "hakodate-night-view",
+        "goryokaku",
+        "hakodate-morning-market"
+      ],
+      "nearbyDestinationIds": [
+        "sapporo-city",
+        "onuma",
+        "hakodate-night-view",
+        "goryokaku",
+        "hakodate-morning-market"
+      ]
+    }
+  },
+  {
+    "id": "hakodate-morning-market",
+    "name": "Hakodate Morning Market",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "market",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "hakodate-city",
+      "nearbyDestinationIds": [
+        "hakodate-city",
+        "hakodate-night-view",
+        "goryokaku",
+        "onuma"
+      ]
     }
   },
   {
@@ -6654,8 +6758,36 @@
     "kind": "city",
     "status": "beta",
     "relationships": {
-      "featuredDestinationIds": [],
-      "nearbyDestinationIds": ["sapporo-city", "otaru-city", "hakodate-city"]
+      "featuredDestinationIds": [
+        "kushiro-marsh-observatory",
+        "kushiro-washo-market"
+      ],
+      "nearbyDestinationIds": [
+        "kushiro-shitsugen",
+        "akan-mashu",
+        "nemuro-peninsula-chashi-sites",
+        "abashiri-city",
+        "kushiro-marsh-observatory",
+        "kushiro-washo-market"
+      ]
+    }
+  },
+  {
+    "id": "kushiro-marsh-observatory",
+    "name": "Kushiro Marsh Observatory",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "observation",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kushiro-city",
+      "nearbyDestinationIds": [
+        "kushiro-city",
+        "kushiro-washo-market",
+        "kushiro-shitsugen",
+        "akan-mashu"
+      ]
     }
   },
   {
@@ -6667,6 +6799,23 @@
     "kind": "nature",
     "status": "published",
     "relationships": {}
+  },
+  {
+    "id": "kushiro-washo-market",
+    "name": "Kushiro Washo Market",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "market",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kushiro-city",
+      "nearbyDestinationIds": [
+        "kushiro-city",
+        "kushiro-marsh-observatory",
+        "kushiro-shitsugen"
+      ]
+    }
   },
   {
     "id": "kyoto-city",
@@ -9247,6 +9396,24 @@
     "relationships": {}
   },
   {
+    "id": "niseko-annupuri-gondola",
+    "name": "Niseko Annupuri Gondola",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "viewpoint",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "niseko-town",
+      "nearbyDestinationIds": [
+        "niseko-town",
+        "niseko-shakotan-otaru-kaigan",
+        "otaru-city",
+        "sapporo-city"
+      ]
+    }
+  },
+  {
     "id": "niseko-shakotan-otaru-kaigan",
     "name": "Niseko-Shakotan-Otaru Kaigan Quasi-National Park",
     "prefecture": "Hokkaido",
@@ -9265,8 +9432,13 @@
     "kind": "town",
     "status": "beta",
     "relationships": {
-      "featuredDestinationIds": [],
-      "nearbyDestinationIds": ["sapporo-city", "otaru-city", "hakodate-city"]
+      "featuredDestinationIds": ["niseko-annupuri-gondola"],
+      "nearbyDestinationIds": [
+        "otaru-city",
+        "sapporo-city",
+        "niseko-shakotan-otaru-kaigan",
+        "niseko-annupuri-gondola"
+      ]
     }
   },
   {

@@ -30624,6 +30624,2872 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kai-523-hokkaido-east",
+      "sequence": 26,
+      "date": "2026-12-17",
+      "title": "KAI-523 add Abashiri and remaining Hokkaido places",
+      "baseCommit": "fe068826e059e744c32f7564f18e1c48de9678aa",
+      "pr": {
+        "label": "KAI-523",
+        "status": "Local work",
+        "url": null
+      },
+      "reason": "Add the seven Hokkaido candidates (Abashiri Prison Museum, Abashiri Drift Ice Sightseeing Icebreaker Aurora, Kushiro Marsh Observatory, Kushiro Washo Market, Hakodate Morning Market, Furano Cheese Factory and Niseko Annupuri Gondola), feature valid same-municipality sights under the existing Abashiri City, Kushiro City, Hakodate City, Furano City and Niseko Town hubs, parent existing same-municipality Goryokaku under Hakodate City, keep Nakafurano's Farm Tomita outside Furano City and preserve Biei's Shikisai-no-Oka relationship, and repair same-prefecture nearby links for the touched Hokkaido records.",
+      "sources": [
+        {
+          "url": "https://www.kangoku.jp/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.kangoku.jp/info/visit",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.kangoku.jp/faq",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.kangoku.jp/info/facilities",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.ms-aurora.com/abashiri/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.ms-aurora.com/abashiri/prices/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.ms-aurora.com/abashiri/access/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.ms-aurora.com/abashiri/faq/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.ms-aurora.com/abashiri/cancel/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.kushiro-shitsugen-np.jp/tenbou/shitugen/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.kushiro-shitsugen-np.jp/sansaku/shitugentembo/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://ja.kushiro-lakeakan.com/things_to_do/3639/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.washoichiba.com/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.washoichiba.com/info/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.washoichiba.com/access/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.washoichiba.com/history/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.hakodate-asaichi.com/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.hakodate-asaichi.com/about/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.hakodate-asaichi.com/access/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.furano-cheese.jp/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.furano-cheese.jp/html/access.html",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.furano-cheese.jp/html/taiken.html",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.furano-cheese.jp/html/koubou.html",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://annupuri.info/gondola/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://annupuri.info/en/gondola/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://annupuri.info/activities/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://annupuri.info/en/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://annupuri.info/lift-tickets/",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "validation": {
+        "automated": [
+          "Catalogue sync regenerated all 1,180 destination detail files, destinations-meta.json, destinations-index.lite.json and destination-relationships.json.",
+          "KAI-89 structured-template audit and dispositions, destination-model derivation/validation and KAI-306 ledger audit passed; no new catalogue warning fingerprints were introduced and the warning baseline was left unchanged.",
+          "Updated hardcoded catalogue counts and localization coverage tests to 1,180 records (1,176 eligible; 1,017 destinations) and regenerated the legacy golden baseline for 1,180 destinations / 109,740 cases.",
+          "Added KAI-523 Hokkaido East Vitest coverage and extended the KAI-307 guest release smoke loop for all seven additions with KAI-523 ticket prefixes; E2E shard coverage check passed.",
+          "validate-places, validate-destination-details, validate:images:changed (7/7 URLs verified) and Playwright KAI-523 guest release smoke passed; full npm run verify passed 18/18."
+        ],
+        "manual": [
+          "Reviewed official operator, municipal/council and tourism sources on 2026-12-17 for identity, opening hours/seasonal schedules, ordinary adult admission, access/parking and image licences; seasonal rides use variable_price with short review intervals.",
+          "No independent live booking check, field visit or native-Japanese sign-off was performed in this batch; uncertain local fares remain unavailable with detail."
+        ]
+      },
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "bd1355e3221219cf480637d26d75ee07d6de7a8cc873805f12f9c7829a60ca7a",
+      "afterCanonicalSha256": "ca353def0710766de36a5e77626150f7f69463411245cdcd12cb3ce096f5130f",
+      "records": [
+        {
+          "id": "abashiri-city",
+          "note": "Featured the two new Abashiri City sights (abashiri-prison-museum, abashiri-drift-ice-aurora), repaired same-prefecture nearby links and let derive refresh hub window metadata for 2 children; preserved ID, official content and coordinates.",
+          "changes": [
+            {
+              "path": ["relationships", "featuredDestinationIds"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["abashiri-prison-museum", "abashiri-drift-ice-aurora"]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": true,
+              "before": ["sapporo-city", "otaru-city", "hakodate-city"],
+              "afterPresent": true,
+              "after": [
+                "shiretoko-national-park-hokkaido",
+                "asahikawa-city",
+                "kushiro-city",
+                "abashiri",
+                "abashiri-prison-museum",
+                "abashiri-drift-ice-aurora"
+              ]
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance notable, 0 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance notable, 2 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "abashiri-prison-museum",
+          "note": "Added the Abashiri City museum sight with verified hours, ordinary adult admission, walking/bus access, free parking and winter/outdoor caveats; licensed Wikimedia Commons hero image.",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "abashiri-prison-museum",
+                "name": "Abashiri Prison Museum",
+                "nameJa": "博物館 網走監獄",
+                "aliases": [
+                  "博物館 網走監獄",
+                  "網走監獄",
+                  "はくぶつかんあばしりかんごく",
+                  "Museum Abashiri Prison",
+                  "Abashiri Prison Open-Air Museum",
+                  "博物館網走監獄"
+                ],
+                "prefecture": "Hokkaido",
+                "region": "Hokkaido",
+                "kind": "museum",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Hokkaido:abashiri",
+                "coordinates": {
+                  "lat": 43.996766,
+                  "lng": 144.229598
+                },
+                "categories": [
+                  "Museum",
+                  "History",
+                  "Heritage",
+                  "Outdoor",
+                  "Photography"
+                ],
+                "tags": [
+                  "Abashiri Prison Museum",
+                  "博物館 網走監獄",
+                  "Abashiri",
+                  "Hokkaido",
+                  "Museum",
+                  "Prison",
+                  "Heritage",
+                  "Okhotsk",
+                  "History"
+                ],
+                "description": "Open-air historical museum displaying relocated and restored wooden buildings of the former Abashiri Prison on the Tenkyozan hillside beside Lake Abashiri.",
+                "highlights": [
+                  "Preserved wooden prison buildings, including nationally designated cultural properties",
+                  "About 1 hour for a quick visit or 2 hours at an unhurried pace",
+                  "Free on-site parking for about 400 cars on the Tenkyozan hillside"
+                ],
+                "notes": "Opening hours are posted as 09:00–17:00 with last admission at 16:00, and the museum is closed December 31 and January 1; no seasonal hours change is listed on the official basic-information page, so check official notices for temporary changes. The grounds are an outdoor hillside site, so allow extra time and wear warm, slip-resistant footwear in winter; rain is manageable but the exhibits are mostly open-air. The official FAQ suggests about 1 hour for a quick visit and about 2 hours for a thorough one. From JR Abashiri Station the museum is about 4 km away: roughly 40 minutes on foot, about 7 minutes by car or taxi, or about 10 minutes by bus (check Abashiri Bus timetables); from Memanbetsu Airport take the bus to JR Abashiri Station and change to a local bus, as there is no direct airport bus to the museum. Parking is free (about 400 cars plus bus spaces). Same-day re-entry is allowed with the ticket, pets are not allowed except assistance dogs, and the site is sloped with some steps and barrier-free improvements.",
+                "notesJa": "開館時間は9:00〜17:00（入館受付は16:00まで）、休館日は12月31日と1月1日です。公式の基本情報ページに季節による開館時間の変更は記載されていないため、臨時変更は最新のお知らせを確認してください。屋外展示を中心とした傾斜地の資料館なので、冬は防寒と滑りにくい靴が必要です。公式FAQでは、短時間で回る場合は約1時間、じっくり見る場合は約2時間が目安とされています。JR網走駅から約4kmで、徒歩約40分、車・タクシー約7分、バス約10分です（網走バスの最新時刻表を確認）。女満別空港からはJR網走駅行きのバスに乗り、網走駅で路線バスに乗り換えます（空港から当館への直通バスはありません）。駐車場は無料で、乗用車約400台とバス用スペースがあります。当日に限り入場券提示で再入場可能で、補助犬を除くペットの同伴はできません。園内は傾斜があり、一部に段差やスロープがあります。",
+                "parking": "Free on-site parking at two lots on the grounds, with about 400 car spaces, bus bays and accessible spaces; the site is on a slope.",
+                "parkingJa": "敷地内の第1・第2駐車場は無料で、乗用車約400台、バス専用スペース、身障者用スペースがあります。敷地は傾斜地にあります。",
+                "openingHours": "09:00–17:00 (last admission 16:00); closed December 31 and January 1. No seasonal hours change is listed on the official basic-information page; check official notices for temporary changes.",
+                "openingHoursJa": "9:00〜17:00（最終入館16:00）。12月31日・1月1日休館。公式の基本情報ページに季節ごとの時間変更の記載はなく、臨時変更は最新のお知らせを確認してください。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://www.kangoku.jp/info/visit"
+                },
+                "content": {
+                  "en": {
+                    "name": "Abashiri Prison Museum",
+                    "description": "Open-air historical museum displaying relocated and restored wooden buildings of the former Abashiri Prison on the Tenkyozan hillside beside Lake Abashiri.",
+                    "highlights": [
+                      "Preserved wooden prison buildings, including nationally designated cultural properties",
+                      "About 1 hour for a quick visit or 2 hours at an unhurried pace",
+                      "Free on-site parking for about 400 cars on the Tenkyozan hillside"
+                    ],
+                    "notes": "Opening hours are posted as 09:00–17:00 with last admission at 16:00, and the museum is closed December 31 and January 1; no seasonal hours change is listed on the official basic-information page, so check official notices for temporary changes. The grounds are an outdoor hillside site, so allow extra time and wear warm, slip-resistant footwear in winter; rain is manageable but the exhibits are mostly open-air. The official FAQ suggests about 1 hour for a quick visit and about 2 hours for a thorough one. From JR Abashiri Station the museum is about 4 km away: roughly 40 minutes on foot, about 7 minutes by car or taxi, or about 10 minutes by bus (check Abashiri Bus timetables); from Memanbetsu Airport take the bus to JR Abashiri Station and change to a local bus, as there is no direct airport bus to the museum. Parking is free (about 400 cars plus bus spaces). Same-day re-entry is allowed with the ticket, pets are not allowed except assistance dogs, and the site is sloped with some steps and barrier-free improvements.",
+                    "parking": "Free on-site parking at two lots on the grounds, with about 400 car spaces, bus bays and accessible spaces; the site is on a slope.",
+                    "openingHours": "09:00–17:00 (last admission 16:00); closed December 31 and January 1. No seasonal hours change is listed on the official basic-information page; check official notices for temporary changes."
+                  },
+                  "ja": {
+                    "name": "博物館 網走監獄",
+                    "description": "網走湖を見下ろす天都山の斜面に、旧網走刑務所の木造施設を移築・復原して保存公開する野外歴史博物館。重要文化財の舎房や見張所などを含みます。",
+                    "highlights": [
+                      "重要文化財を含む旧網走刑務所の木造建造物を保存公開",
+                      "見学の目安は短時間で約1時間、じっくりで約2時間",
+                      "天都山の敷地内に乗用車約400台の無料駐車場"
+                    ],
+                    "notes": "開館時間は9:00〜17:00（入館受付は16:00まで）、休館日は12月31日と1月1日です。公式の基本情報ページに季節による開館時間の変更は記載されていないため、臨時変更は最新のお知らせを確認してください。屋外展示を中心とした傾斜地の資料館なので、冬は防寒と滑りにくい靴が必要です。公式FAQでは、短時間で回る場合は約1時間、じっくり見る場合は約2時間が目安とされています。JR網走駅から約4kmで、徒歩約40分、車・タクシー約7分、バス約10分です（網走バスの最新時刻表を確認）。女満別空港からはJR網走駅行きのバスに乗り、網走駅で路線バスに乗り換えます（空港から当館への直通バスはありません）。駐車場は無料で、乗用車約400台とバス用スペースがあります。当日に限り入場券提示で再入場可能で、補助犬を除くペットの同伴はできません。園内は傾斜があり、一部に段差やスロープがあります。",
+                    "parking": "敷地内の第1・第2駐車場は無料で、乗用車約400台、バス専用スペース、身障者用スペースがあります。敷地は傾斜地にあります。",
+                    "openingHours": "9:00〜17:00（最終入館16:00）。12月31日・1月1日休館。公式の基本情報ページに季節ごとの時間変更の記載はなく、臨時変更は最新のお知らせを確認してください。"
+                  }
+                },
+                "officialWebsite": "https://www.kangoku.jp/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/130713_Abashiri_Prison_Museum_Abashiri_Hokkaido_Japan01n.jpg/1280px-130713_Abashiri_Prison_Museum_Abashiri_Hokkaido_Japan01n.jpg",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/130713_Abashiri_Prison_Museum_Abashiri_Hokkaido_Japan01n.jpg/1280px-130713_Abashiri_Prison_Museum_Abashiri_Hokkaido_Japan01n.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY-SA 3.0",
+                  "attribution": "663highland, CC BY-SA 3.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:130713_Abashiri_Prison_Museum_Abashiri_Hokkaido_Japan01n.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1,
+                  "max": 2
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Official FAQ gives about 1 hour for a quick visit and about 2 hours for a thorough visit of the outdoor museum."
+                },
+                "walkingMin": 90,
+                "walkingIntensity": "medium",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for walking between the outdoor prison buildings and exhibit halls on the sloped grounds."
+                },
+                "indoorPercent": 20,
+                "comfort": {
+                  "heatTolerance": 7,
+                  "rainFriendly": 5,
+                  "walkingIntensity": 4
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Outdoor hillside museum with several indoor exhibit buildings but walking between them in weather."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "moderate",
+                "ratings": {
+                  "overall": 8.8,
+                  "couple": 8.6,
+                  "summer": 8.8,
+                  "winter": 8.6,
+                  "rain": 7.2,
+                  "food": 5.5,
+                  "photography": 8.8,
+                  "relaxation": 8.2,
+                  "value": 8.8,
+                  "uniqueness": 9.5
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8.6,
+                  "summer": 8.8,
+                  "autumn": 8.8,
+                  "winter": 8.2
+                },
+                "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+                "bestSeason": "All Year",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Open year-round on a posted daily schedule; late spring through autumn are milder for walking the grounds, while winter brings snow scenery and cold outdoor paths."
+                },
+                "status": "published",
+                "addedAt": "2026-12-17",
+                "admission": {
+                  "state": "verified_paid",
+                  "provenance": "verified_source",
+                  "cost": {
+                    "kind": "bounded",
+                    "min": 1500,
+                    "max": 1500
+                  },
+                  "scope": "general_entry",
+                  "basis": "Official museum basic-information page lists ordinary adult admission at ¥1,500 (tax included); high school students ¥1,000, elementary and junior high school students ¥750; group, welfare and Abashiri citizen discounts are separate.",
+                  "sourceUrls": ["https://www.kangoku.jp/info/visit"],
+                  "checkedAt": "2026-12-17",
+                  "reviewIntervalMonths": 12
+                },
+                "localTransport": {
+                  "kind": "verified_walking",
+                  "walkingEvidence": "Official museum access page states JR Abashiri Station is about 4 km from the museum: about 40 minutes on foot, about 7 minutes by car or taxi, or about 10 minutes by bus (check Abashiri Bus timetables).",
+                  "walkingMinutes": 40,
+                  "sourceUrls": ["https://www.kangoku.jp/info/visit"],
+                  "checkedAt": "2026-12-17",
+                  "reviewIntervalMonths": 12
+                },
+                "relationships": {
+                  "parentDestinationId": "abashiri-city",
+                  "nearbyDestinationIds": [
+                    "abashiri-city",
+                    "abashiri-drift-ice-aurora",
+                    "abashiri",
+                    "shiretoko-national-park-hokkaido"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-17",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-17",
+                  "freshness": "current",
+                  "changeSummary": "KAI-523: added Abashiri Prison Museum as an Abashiri City museum sight with verified hours, adult admission, walking/bus access, free parking and winter/outdoor caveats.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://www.kangoku.jp/",
+                      "title": "Abashiri Prison Museum official site",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.kangoku.jp/info/visit",
+                      "title": "Abashiri Prison Museum: basic information, hours, admission, access and parking",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.kangoku.jp/faq",
+                      "title": "Abashiri Prison Museum: FAQ",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.kangoku.jp/info/facilities",
+                      "title": "Abashiri Prison Museum: facilities and accessibility",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E5%8D%9A%E7%89%A9%E9%A4%A8%E7%B6%B2%E8%B5%B0%E7%9B%A3%E7%8D%84",
+                      "title": "Japanese Wikipedia: 博物館 網走監獄",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://commons.wikimedia.org/wiki/File:130713_Abashiri_Prison_Museum_Abashiri_Hokkaido_Japan01n.jpg",
+                      "title": "Wikimedia Commons: Abashiri Prison Museum",
+                      "accessedAt": "2026-12-17"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://www.kangoku.jp/info/visit",
+                        "title": "Abashiri Prison Museum: basic information",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.kangoku.jp/",
+                        "title": "Abashiri Prison Museum official site",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://www.kangoku.jp/info/visit",
+                        "title": "Abashiri Prison Museum: basic information and access",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.kangoku.jp/faq",
+                        "title": "Abashiri Prison Museum: FAQ",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.kangoku.jp/info/facilities",
+                        "title": "Abashiri Prison Museum: facilities",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://www.kangoku.jp/info/visit",
+                        "title": "Abashiri Prison Museum: basic information",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://www.kangoku.jp/info/visit",
+                        "title": "Abashiri Prison Museum: basic information and admission",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "manual",
+                        "url": "https://www.openstreetmap.org/?mlat=43.996766&mlon=144.229598#map=17/43.996766/144.229598",
+                        "title": "OpenStreetMap coordinates for 博物館 網走監獄",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.kangoku.jp/info/visit",
+                        "title": "Abashiri Prison Museum: address 網走市字呼人1-1",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "localTransport": [
+                      {
+                        "type": "official",
+                        "url": "https://www.kangoku.jp/info/visit",
+                        "title": "Abashiri Prison Museum: access",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.2,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1173
+            }
+          ]
+        },
+        {
+          "id": "abashiri-drift-ice-aurora",
+          "note": "Added the seasonal Abashiri icebreaker sailing with the distinct Ryuhyo Kaido Abashiri boarding point, variable seasonal adult fare, weather/cancellation caveats and no year-round promise; licensed Wikimedia Commons hero image.",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "abashiri-drift-ice-aurora",
+                "name": "Abashiri Drift Ice Sightseeing Icebreaker Aurora",
+                "nameJa": "網走流氷観光砕氷船おーろら",
+                "aliases": [
+                  "網走流氷観光砕氷船おーろら",
+                  "おーろら",
+                  "あばしりりゅうひょうかんこうさいひょうせんおーろら",
+                  "Aurora",
+                  "Aurora Icebreaker",
+                  "Abashiri Aurora",
+                  "Icebreaker Aurora",
+                  "Aurora Cruise Abashiri"
+                ],
+                "prefecture": "Hokkaido",
+                "region": "Hokkaido",
+                "kind": "cruise",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Hokkaido:abashiri",
+                "coordinates": {
+                  "lat": 44.02206,
+                  "lng": 144.273907
+                },
+                "categories": [
+                  "Cruise",
+                  "Scenic Ride",
+                  "Winter",
+                  "Nature",
+                  "Photography"
+                ],
+                "tags": [
+                  "Abashiri Drift Ice Sightseeing Icebreaker Aurora",
+                  "網走流氷観光砕氷船おーろら",
+                  "Abashiri",
+                  "Hokkaido",
+                  "Aurora",
+                  "Icebreaker",
+                  "Drift Ice",
+                  "Okhotsk",
+                  "Winter",
+                  "Cruise"
+                ],
+                "description": "Seasonal drift-ice sightseeing icebreaker sailings from Abashiri's Okhotsk coast, cruising from the Roadside Station Ryuhyo Kaido Abashiri boarding point in winter aboard the large icebreaker Aurora.",
+                "highlights": [
+                  "Seasonal sailings, posted January 20–March 31, from the Ryuhyo Kaido Abashiri boarding point",
+                  "About 1-hour large-ship cruise (small Aurora 3 offshore route about 2 hours, March planned)",
+                  "Drift ice, sea eagles and seals may be seen, but drift ice and wildlife are not guaranteed"
+                ],
+                "notes": "The Aurora operates only in the drift-ice season, with the official price/schedule page posting January 20–March 31 for the large ship (about 1 hour) and a March-planned offshore route for the smaller Aurora 3 (about 2 hours); there is no year-round service. Departures vary by date and include irregular sailings, and boarding is at the Roadside Station Ryuhyo Kaido Abashiri (道の駅「流氷街道網走」) boarding point, separate from the Abashiri Prison Museum. The operator decides whether to sail about 1 hour before departure and does not contact booked passengers individually, so check the day's operation status yourself. Weather, sea conditions, vessel faults or official instructions can cancel a sailing; operator cancellations are refunded in full for the fare, but transport, lodging and other incidental costs are not compensated, and routes or durations may change even after departure. Customer cancellations are free until 23:59 the day before and 100% from 00:00 on the day; missed boarding is not refunded. Boarding procedures close 20 minutes before departure (reception closes 5 minutes before). Drift ice is a natural phenomenon and is not guaranteed; when there is no drift ice the large ship becomes a marine cruise toward Cape Notoro and the small offshore boat is cancelled. The sea can be rough and decks are cold (-10 to 0°C or lower at sea), motion-sickness medicine is not sold on board, and reservations are recommended though not strictly required if space remains. Parking at the Roadside Station is free, and coin lockers are available on the first floor.",
+                "notesJa": "おーろらは流氷シーズンのみ運航し、公式の料金・時刻表ページでは大型船おーろらの運航期間を1月20日〜3月31日（所要約1時間）、小型船おーろら3の沖合航路を3月予定（所要約2時間）と案内しています。通年運航はありません。便は日付により変動し、不定期便もあります。乗船場所は道の駅「流氷街道網走」おーろら発着場で、博物館 網走監獄とは別の場所です。運航可否は出航の概ね1時間前に判断されますが、予約者への個別連絡はないため、当日はご自身で運航状況を確認してください。天候・海象・船舶故障・官公庁の指示などで欠航する場合があり、会社都合の欠航は乗船料金を全額返金しますが、現地までの交通費・宿泊費などは補償されません。出航後も船長の判断で航路変更や引き返し、運航時間短縮を行う場合があります。お客様都合のキャンセルは前日23:59まで無料、当日0:00以降は100%のキャンセル料がかかり、乗り遅れは返金されません。乗船手続きは出航20分前まで（受付は5分前に締切）です。流氷は自然現象のため必ず見られるとは限らず、流氷がない場合、大型船は能取岬までの海上遊覧となり、小型船おーろら3は運休します。船上やデッキは大変寒く（-10〜0℃程度、海上ではさらに冷え込む）、酔い止め薬の販売はありません。予約は定員に空きがあれば不要の場合もありますが、事前予約が確実です。道の駅の駐車場は無料で、1階にコインロッカーがあります。",
+                "parking": "Free parking at the Roadside Station Ryuhyo Kaido Abashiri; coin lockers are available on the first floor.",
+                "parkingJa": "道の駅「流氷街道網走」の駐車場は無料で、1階にコインロッカーがあります。",
+                "openingHours": "Seasonal operation only: posted schedule January 20–March 31 for the large Aurora (about 1 hour) and a March-planned offshore route for the small Aurora 3 (about 2 hours); departures vary by date and include irregular sailings. No year-round service; check the day's operation status.",
+                "openingHoursJa": "流氷シーズンのみの運航です。公式案内では大型船おーろらが1月20日〜3月31日（約1時間）、小型船おーろら3の沖合航路が3月予定（約2時間）。便は日付により変動し、不定期便もあります。通年運航はなく、当日の運航状況を確認してください。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://www.ms-aurora.com/abashiri/prices/"
+                },
+                "content": {
+                  "en": {
+                    "name": "Abashiri Drift Ice Sightseeing Icebreaker Aurora",
+                    "description": "Seasonal drift-ice sightseeing icebreaker sailings from Abashiri's Okhotsk coast, cruising from the Roadside Station Ryuhyo Kaido Abashiri boarding point in winter aboard the large icebreaker Aurora.",
+                    "highlights": [
+                      "Seasonal sailings, posted January 20–March 31, from the Ryuhyo Kaido Abashiri boarding point",
+                      "About 1-hour large-ship cruise (small Aurora 3 offshore route about 2 hours, March planned)",
+                      "Drift ice, sea eagles and seals may be seen, but drift ice and wildlife are not guaranteed"
+                    ],
+                    "notes": "The Aurora operates only in the drift-ice season, with the official price/schedule page posting January 20–March 31 for the large ship (about 1 hour) and a March-planned offshore route for the smaller Aurora 3 (about 2 hours); there is no year-round service. Departures vary by date and include irregular sailings, and boarding is at the Roadside Station Ryuhyo Kaido Abashiri (道の駅「流氷街道網走」) boarding point, separate from the Abashiri Prison Museum. The operator decides whether to sail about 1 hour before departure and does not contact booked passengers individually, so check the day's operation status yourself. Weather, sea conditions, vessel faults or official instructions can cancel a sailing; operator cancellations are refunded in full for the fare, but transport, lodging and other incidental costs are not compensated, and routes or durations may change even after departure. Customer cancellations are free until 23:59 the day before and 100% from 00:00 on the day; missed boarding is not refunded. Boarding procedures close 20 minutes before departure (reception closes 5 minutes before). Drift ice is a natural phenomenon and is not guaranteed; when there is no drift ice the large ship becomes a marine cruise toward Cape Notoro and the small offshore boat is cancelled. The sea can be rough and decks are cold (-10 to 0°C or lower at sea), motion-sickness medicine is not sold on board, and reservations are recommended though not strictly required if space remains. Parking at the Roadside Station is free, and coin lockers are available on the first floor.",
+                    "parking": "Free parking at the Roadside Station Ryuhyo Kaido Abashiri; coin lockers are available on the first floor.",
+                    "openingHours": "Seasonal operation only: posted schedule January 20–March 31 for the large Aurora (about 1 hour) and a March-planned offshore route for the small Aurora 3 (about 2 hours); departures vary by date and include irregular sailings. No year-round service; check the day's operation status."
+                  },
+                  "ja": {
+                    "name": "網走流氷観光砕氷船おーろら",
+                    "description": "オホーツク海の流氷を間近で楽しむ冬季限定の観光砕氷船。道の駅「流氷街道網走」おーろら発着場から大型砕氷船おーろらなどで流氷帯を目指します。",
+                    "highlights": [
+                      "公式案内の運航期間は1月20日〜3月31日、道の駅「流氷街道網走」発着場から乗船",
+                      "大型船は約1時間、小型船おーろら3の沖合航路は約2時間（3月予定）",
+                      "流氷や野生動物は自然相手で、必ず見られる保証はなし"
+                    ],
+                    "notes": "おーろらは流氷シーズンのみ運航し、公式の料金・時刻表ページでは大型船おーろらの運航期間を1月20日〜3月31日（所要約1時間）、小型船おーろら3の沖合航路を3月予定（所要約2時間）と案内しています。通年運航はありません。便は日付により変動し、不定期便もあります。乗船場所は道の駅「流氷街道網走」おーろら発着場で、博物館 網走監獄とは別の場所です。運航可否は出航の概ね1時間前に判断されますが、予約者への個別連絡はないため、当日はご自身で運航状況を確認してください。天候・海象・船舶故障・官公庁の指示などで欠航する場合があり、会社都合の欠航は乗船料金を全額返金しますが、現地までの交通費・宿泊費などは補償されません。出航後も船長の判断で航路変更や引き返し、運航時間短縮を行う場合があります。お客様都合のキャンセルは前日23:59まで無料、当日0:00以降は100%のキャンセル料がかかり、乗り遅れは返金されません。乗船手続きは出航20分前まで（受付は5分前に締切）です。流氷は自然現象のため必ず見られるとは限らず、流氷がない場合、大型船は能取岬までの海上遊覧となり、小型船おーろら3は運休します。船上やデッキは大変寒く（-10〜0℃程度、海上ではさらに冷え込む）、酔い止め薬の販売はありません。予約は定員に空きがあれば不要の場合もありますが、事前予約が確実です。道の駅の駐車場は無料で、1階にコインロッカーがあります。",
+                    "parking": "道の駅「流氷街道網走」の駐車場は無料で、1階にコインロッカーがあります。",
+                    "openingHours": "流氷シーズンのみの運航です。公式案内では大型船おーろらが1月20日〜3月31日（約1時間）、小型船おーろら3の沖合航路が3月予定（約2時間）。便は日付により変動し、不定期便もあります。通年運航はなく、当日の運航状況を確認してください。"
+                  }
+                },
+                "officialWebsite": "https://www.ms-aurora.com/abashiri/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Aurora01.JPG/1280px-Aurora01.JPG",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Aurora01.JPG/1280px-Aurora01.JPG",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "Public domain",
+                  "attribution": "221.20, Public domain, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aurora01.JPG"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1.5,
+                  "max": 3
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Official cruise durations are about 1 hour for the large Aurora and about 2 hours for the small Aurora 3 offshore route, plus boarding and buffer time."
+                },
+                "walkingMin": 30,
+                "walkingIntensity": "low",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for walking at the boarding point, ship decks and stairs, excluding the cruise duration."
+                },
+                "indoorPercent": 55,
+                "comfort": {
+                  "heatTolerance": 2,
+                  "rainFriendly": 4,
+                  "walkingIntensity": 2
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Winter maritime cruise with heated cabins but cold open decks and possible rough seas."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "high",
+                "ratings": {
+                  "overall": 8.4,
+                  "couple": 8.2,
+                  "summer": 4.5,
+                  "winter": 9.4,
+                  "rain": 4,
+                  "food": 4,
+                  "photography": 9.2,
+                  "relaxation": 7.6,
+                  "value": 7.8,
+                  "uniqueness": 9.5
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 6,
+                  "summer": 3,
+                  "autumn": 4,
+                  "winter": 10
+                },
+                "bestMonths": [1, 2, 3],
+                "bestSeason": "Winter",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Winter drift-ice season only; posted operations run from late January through March."
+                },
+                "status": "published",
+                "addedAt": "2026-12-17",
+                "admission": {
+                  "state": "variable_price",
+                  "provenance": "verified_source",
+                  "reasonCode": "seasonal_pricing",
+                  "cost": {
+                    "kind": "bounded",
+                    "min": 7000,
+                    "max": 7000
+                  },
+                  "scope": "general_entry",
+                  "basis": "Official Aurora price page (checked 2026-12-17) shows seasonal operation January 20–March 31 and lists the ordinary adult (junior high school and older) large-ship Aurora fare at ¥7,000 tax included; elementary school children ¥3,500; a ¥500 special seat is optional; the separate small Aurora 3 offshore-route adult fare is ¥9,800. Prices are seasonal and not a year-round admission fee.",
+                  "sourceUrls": ["https://www.ms-aurora.com/abashiri/prices/"],
+                  "checkedAt": "2026-12-17",
+                  "reviewIntervalMonths": 3,
+                  "optionalPaidComponents": [
+                    {
+                      "name": "Large-ship Aurora special seat (first-come on board, ¥500; no advance reservation)",
+                      "price": 500,
+                      "sourceUrl": "https://www.ms-aurora.com/abashiri/faq/"
+                    }
+                  ]
+                },
+                "localTransport": {
+                  "kind": "unavailable",
+                  "reason": "fare_not_found",
+                  "detail": "Aurora boards at the Roadside Station Ryuhyo Kaido Abashiri (道の駅「流氷街道網走」) boarding point; the official access page lists about 10 minutes by bus from JR Abashiri Station and about 8 minutes by car or taxi (about 5 minutes by car from the station), but publishes no single local bus fare, so local transport is unavailable."
+                },
+                "relationships": {
+                  "parentDestinationId": "abashiri-city",
+                  "nearbyDestinationIds": [
+                    "abashiri-city",
+                    "abashiri-prison-museum",
+                    "abashiri",
+                    "shiretoko-national-park-hokkaido"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-17",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-17",
+                  "freshness": "current",
+                  "changeSummary": "KAI-523: added the seasonal Abashiri drift-ice icebreaker Aurora with the distinct Ryuhyo Kaido Abashiri boarding point, variable seasonal adult fare, weather/cancellation caveats and no year-round promise.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://www.ms-aurora.com/abashiri/",
+                      "title": "Abashiri Drift Ice Sightseeing Icebreaker Aurora official site",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.ms-aurora.com/abashiri/prices/",
+                      "title": "Aurora: fares and timetable",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.ms-aurora.com/abashiri/access/",
+                      "title": "Aurora: access and boarding point",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.ms-aurora.com/abashiri/faq/",
+                      "title": "Aurora: FAQ and weather/boarding notes",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.ms-aurora.com/abashiri/cancel/",
+                      "title": "Aurora: cancellation and route-change policy",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E6%B5%81%E6%B0%B7%E8%A6%B3%E5%85%89%E7%A0%95%E6%B0%B7%E8%88%B9%E3%81%8A%E3%83%BC%E3%82%8D%E3%82%89",
+                      "title": "Japanese Wikipedia: 流氷観光砕氷船おーろら",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://commons.wikimedia.org/wiki/File:Aurora01.JPG",
+                      "title": "Wikimedia Commons: Aurora icebreaker",
+                      "accessedAt": "2026-12-17"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://www.ms-aurora.com/abashiri/",
+                        "title": "Aurora official site",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.ms-aurora.com/abashiri/access/",
+                        "title": "Aurora: access and boarding point",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://www.ms-aurora.com/abashiri/prices/",
+                        "title": "Aurora: fares and timetable",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.ms-aurora.com/abashiri/faq/",
+                        "title": "Aurora: FAQ",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.ms-aurora.com/abashiri/cancel/",
+                        "title": "Aurora: cancellation policy",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.ms-aurora.com/abashiri/access/",
+                        "title": "Aurora: access",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://www.ms-aurora.com/abashiri/prices/",
+                        "title": "Aurora: fares and timetable",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://www.ms-aurora.com/abashiri/prices/",
+                        "title": "Aurora: fares and timetable",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.ms-aurora.com/abashiri/faq/",
+                        "title": "Aurora: special seat FAQ",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "official",
+                        "url": "https://www.ms-aurora.com/abashiri/access/",
+                        "title": "Aurora: access map at Roadside Station Ryuhyo Kaido Abashiri",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "manual",
+                        "url": "https://www.openstreetmap.org/?mlat=44.021939&mlon=144.274275#map=17/44.021939/144.274275",
+                        "title": "OpenStreetMap coordinates for 道の駅 流氷街道網走",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "localTransport": [
+                      {
+                        "type": "official",
+                        "url": "https://www.ms-aurora.com/abashiri/access/",
+                        "title": "Aurora: access from JR Abashiri Station",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.2,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1174
+            }
+          ]
+        },
+        {
+          "id": "kushiro-city",
+          "note": "Featured the two new Kushiro City sights (kushiro-marsh-observatory, kushiro-washo-market), repaired same-prefecture nearby links and let derive refresh hub window metadata for 2 children; preserved ID, official content and coordinates.",
+          "changes": [
+            {
+              "path": ["relationships", "featuredDestinationIds"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["kushiro-marsh-observatory", "kushiro-washo-market"]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": true,
+              "before": ["sapporo-city", "otaru-city", "hakodate-city"],
+              "afterPresent": true,
+              "after": [
+                "kushiro-shitsugen",
+                "akan-mashu",
+                "nemuro-peninsula-chashi-sites",
+                "abashiri-city",
+                "kushiro-marsh-observatory",
+                "kushiro-washo-market"
+              ]
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance notable, 0 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance notable, 2 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "kushiro-marsh-observatory",
+          "note": "Added the Kushiro City observation/museum sight with verified seasonal hours, ordinary adult admission, boardwalk/weather caveats, parking and bus-stop access; licensed Wikimedia Commons hero image.",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "kushiro-marsh-observatory",
+                "name": "Kushiro Marsh Observatory",
+                "nameJa": "釧路市湿原展望台",
+                "aliases": [
+                  "釧路市湿原展望台",
+                  "くしろししつげんてんぼうだい",
+                  "Kushiro City Marsh Observatory",
+                  "Kushiro Shitsugen Observatory",
+                  "Kushiro-shi Shitsugen Tembodai",
+                  "釧路湿原展望台"
+                ],
+                "prefecture": "Hokkaido",
+                "region": "Hokkaido",
+                "kind": "observation",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Hokkaido:kushiro",
+                "coordinates": {
+                  "lat": 43.073896,
+                  "lng": 144.320606
+                },
+                "categories": [
+                  "Scenery",
+                  "Nature",
+                  "Observation",
+                  "Museum",
+                  "Photography"
+                ],
+                "tags": [
+                  "Kushiro Marsh Observatory",
+                  "釧路市湿原展望台",
+                  "Kushiro",
+                  "Hokkaido",
+                  "Kushiro Marsh",
+                  "Wetland",
+                  "Observation",
+                  "Boardwalk",
+                  "Wildlife"
+                ],
+                "description": "Municipal observatory and exhibition facility on the western edge of Kushiro Marsh, with a yachibozu-inspired building, marsh displays, an upper observation room and rooftop, and a boardwalk trail to a satellite lookout.",
+                "highlights": [
+                  "Third-floor observation room and rooftop views across Kushiro Marsh",
+                  "Marsh diorama and wildlife exhibits on the paid second floor; ground-floor shop and restaurant are free",
+                  "About 2.5 km boardwalk loop to a satellite observatory, with roughly 1 km barrier-free"
+                ],
+                "notes": "The observatory is open year-round: April–September 08:30–18:00 and October–March 09:00–17:00, closed December 31–January 3. The ground-floor shop and restaurant are free to enter; the paid exhibition, observation room and rooftop use the general admission ticket (adult ¥480, high school ¥250, elementary/junior high ¥120; annual pass and discounts separate). The roughly 2.5 km boardwalk trail starts at the observatory and reaches a satellite observatory in about 1 hour; about 1 km on the clockwise side is barrier-free. The trail is outdoors and can be wet, snowy or icy, so wear suitable footwear and check weather and trail conditions before setting out; the observatory building is a rain-friendly fallback. Parking is available (about 108 cars, 7 large buses and 3 accessible spaces). From JR Kushiro Station it is about 30 minutes by car; Akan Bus Tsurui or Hororo line services stop at Shitsugen Tembodai bus stop about 1 minute on foot, but check current timetables and fares.",
+                "notesJa": "通年開館で、4月〜9月は8:30〜18:00、10月〜3月は9:00〜17:00、12月31日〜1月3日休館です。1階のショップとレストランは入場無料で、2階の有料展示や展望室・屋上は入館料（大人480円、高校生250円、小・中学生120円、年間パスポートや割引制度は別）が必要です。展望台を起点とする約2.5kmの遊歩道は一周約1時間で、途中にサテライト展望台があり、右回りの約1kmはバリアフリーです。屋外の木道は雨や雪・凍結で滑りやすいため、歩きやすい靴と最新の天候・遊歩道情報を確認してください。屋内施設は雨天時の代替にもなります。駐車場は普通車約108台・大型バス7台・身障者用3台があります。JR釧路駅から車で約30分、阿寒バス鶴居線・幌呂線の「湿原展望台」バス停下車徒歩約1分ですが、最新の時刻表と運賃を確認してください。",
+                "parking": "Free parking on site for about 108 cars, 7 large buses and 3 accessible spaces.",
+                "parkingJa": "敷地内に無料駐車場があり、普通車約108台、大型バス7台、身障者用3台分があります。",
+                "openingHours": "April–September 08:30–18:00; October–March 09:00–17:00; closed December 31–January 3.",
+                "openingHoursJa": "4月〜9月 8:30〜18:00、10月〜3月 9:00〜17:00、12月31日〜1月3日休館。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://www.kushiro-shitsugen-np.jp/tenbou/shitugen/"
+                },
+                "content": {
+                  "en": {
+                    "name": "Kushiro Marsh Observatory",
+                    "description": "Municipal observatory and exhibition facility on the western edge of Kushiro Marsh, with a yachibozu-inspired building, marsh displays, an upper observation room and rooftop, and a boardwalk trail to a satellite lookout.",
+                    "highlights": [
+                      "Third-floor observation room and rooftop views across Kushiro Marsh",
+                      "Marsh diorama and wildlife exhibits on the paid second floor; ground-floor shop and restaurant are free",
+                      "About 2.5 km boardwalk loop to a satellite observatory, with roughly 1 km barrier-free"
+                    ],
+                    "notes": "The observatory is open year-round: April–September 08:30–18:00 and October–March 09:00–17:00, closed December 31–January 3. The ground-floor shop and restaurant are free to enter; the paid exhibition, observation room and rooftop use the general admission ticket (adult ¥480, high school ¥250, elementary/junior high ¥120; annual pass and discounts separate). The roughly 2.5 km boardwalk trail starts at the observatory and reaches a satellite observatory in about 1 hour; about 1 km on the clockwise side is barrier-free. The trail is outdoors and can be wet, snowy or icy, so wear suitable footwear and check weather and trail conditions before setting out; the observatory building is a rain-friendly fallback. Parking is available (about 108 cars, 7 large buses and 3 accessible spaces). From JR Kushiro Station it is about 30 minutes by car; Akan Bus Tsurui or Hororo line services stop at Shitsugen Tembodai bus stop about 1 minute on foot, but check current timetables and fares.",
+                    "parking": "Free parking on site for about 108 cars, 7 large buses and 3 accessible spaces.",
+                    "openingHours": "April–September 08:30–18:00; October–March 09:00–17:00; closed December 31–January 3."
+                  },
+                  "ja": {
+                    "name": "釧路市湿原展望台",
+                    "description": "釧路湿原西側の高台にある釧路市の展望・展示施設。湿原に生えるヤチボウズをモチーフにした建物で、湿原のジオラマや動植物の展示、最上階の展望室・屋上からの眺望、サテライト展望台へ至る木道散策を楽しめます。",
+                    "highlights": [
+                      "3階展望室と屋上から釧路湿原の広がりを一望",
+                      "2階の有料展示は湿原のジオラマや動植物を紹介（1階のショップ・レストランは無料）",
+                      "サテライト展望台へ至る約2.5kmの木道、右回り約1kmはバリアフリー"
+                    ],
+                    "notes": "通年開館で、4月〜9月は8:30〜18:00、10月〜3月は9:00〜17:00、12月31日〜1月3日休館です。1階のショップとレストランは入場無料で、2階の有料展示や展望室・屋上は入館料（大人480円、高校生250円、小・中学生120円、年間パスポートや割引制度は別）が必要です。展望台を起点とする約2.5kmの遊歩道は一周約1時間で、途中にサテライト展望台があり、右回りの約1kmはバリアフリーです。屋外の木道は雨や雪・凍結で滑りやすいため、歩きやすい靴と最新の天候・遊歩道情報を確認してください。屋内施設は雨天時の代替にもなります。駐車場は普通車約108台・大型バス7台・身障者用3台があります。JR釧路駅から車で約30分、阿寒バス鶴居線・幌呂線の「湿原展望台」バス停下車徒歩約1分ですが、最新の時刻表と運賃を確認してください。",
+                    "parking": "敷地内に無料駐車場があり、普通車約108台、大型バス7台、身障者用3台分があります。",
+                    "openingHours": "4月〜9月 8:30〜18:00、10月〜3月 9:00〜17:00、12月31日〜1月3日休館。"
+                  }
+                },
+                "officialWebsite": "https://www.kushiro-shitsugen-np.jp/tenbou/shitugen/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Kushiro_Marsh_Wetland_Hokkaido_Panorama_2014.png/1280px-Kushiro_Marsh_Wetland_Hokkaido_Panorama_2014.png",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Kushiro_Marsh_Wetland_Hokkaido_Panorama_2014.png/1280px-Kushiro_Marsh_Wetland_Hokkaido_Panorama_2014.png",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY 2.0",
+                  "attribution": "Kzaral, CC BY 2.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kushiro_Marsh_Wetland_Hokkaido_Panorama_2014.png"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1.5,
+                  "max": 3
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Official boardwalk guide gives about 1 hour for the trail; editorial estimate adds 30–90 minutes for the exhibition and observation room."
+                },
+                "walkingMin": 90,
+                "walkingIntensity": "medium",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for the exhibition and the roughly 2.5 km boardwalk loop to the satellite observatory."
+                },
+                "indoorPercent": 40,
+                "comfort": {
+                  "heatTolerance": 6,
+                  "rainFriendly": 6,
+                  "walkingIntensity": 4
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Indoor exhibition and observation floors plus an exposed outdoor boardwalk across wet marshland."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "high",
+                "ratings": {
+                  "overall": 8.6,
+                  "couple": 8.8,
+                  "summer": 8.8,
+                  "winter": 7.4,
+                  "rain": 6.2,
+                  "food": 6,
+                  "photography": 8.8,
+                  "relaxation": 8.6,
+                  "value": 8.6,
+                  "uniqueness": 9
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 7.8,
+                  "summer": 9,
+                  "autumn": 8.8,
+                  "winter": 6.2
+                },
+                "bestMonths": [5, 6, 7, 8, 9, 10],
+                "bestSeason": "Summer & Autumn",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Open year-round, with green marsh and boardwalk walking best from late spring through autumn; winter offers snowy views but icy trails."
+                },
+                "status": "published",
+                "addedAt": "2026-12-17",
+                "admission": {
+                  "state": "verified_paid",
+                  "provenance": "verified_source",
+                  "cost": {
+                    "kind": "bounded",
+                    "min": 480,
+                    "max": 480
+                  },
+                  "scope": "general_entry",
+                  "basis": "Kushiro Marsh National Park Liaison Council and Kushiro tourism official pages list adult admission ¥480 per visit (high school ¥250, elementary/junior high ¥120); annual pass, group and resident/disability exemptions are separate. The ground-floor shop and restaurant are free; the paid ticket covers the second-floor exhibition, observation room and rooftop.",
+                  "sourceUrls": [
+                    "https://www.kushiro-shitsugen-np.jp/tenbou/shitugen/",
+                    "https://ja.kushiro-lakeakan.com/things_to_do/3639/"
+                  ],
+                  "checkedAt": "2026-12-17",
+                  "reviewIntervalMonths": 12
+                },
+                "localTransport": {
+                  "kind": "unavailable",
+                  "reason": "fare_not_found",
+                  "detail": "Kushiro Marsh National Park Liaison Council and Kushiro tourism pages place the observatory about 30 minutes by car from JR Kushiro Station (about 18 minutes by car from Kushiro Airport); Akan Bus Tsurui/Hororo line services stop at Shitsugen Tembodai bus stop about 1 minute on foot, but no single adult fare or station walking time is published on the reviewed pages, so local transport is unavailable."
+                },
+                "relationships": {
+                  "parentDestinationId": "kushiro-city",
+                  "nearbyDestinationIds": [
+                    "kushiro-city",
+                    "kushiro-washo-market",
+                    "kushiro-shitsugen",
+                    "akan-mashu"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-17",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-17",
+                  "freshness": "current",
+                  "changeSummary": "KAI-523: added Kushiro Marsh Observatory as a Kushiro City observation/museum sight with verified seasonal hours, adult admission, boardwalk trail and weather caveats, parking and bus-stop access.",
+                  "sources": [
+                    {
+                      "type": "government",
+                      "url": "https://www.kushiro-shitsugen-np.jp/tenbou/shitugen/",
+                      "title": "Kushiro Marsh National Park Liaison Council: 釧路市湿原展望台",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "government",
+                      "url": "https://www.kushiro-shitsugen-np.jp/sansaku/shitugentembo/",
+                      "title": "Kushiro Marsh National Park Liaison Council: 釧路市湿原展望台の遊歩道",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://ja.kushiro-lakeakan.com/things_to_do/3639/",
+                      "title": "Kushiro/Lake Akan official tourism site: 釧路市湿原展望台",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://commons.wikimedia.org/wiki/File:Kushiro_Marsh_Wetland_Hokkaido_Panorama_2014.png",
+                      "title": "Wikimedia Commons: Kushiro Marsh panorama",
+                      "accessedAt": "2026-12-17"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "government",
+                        "url": "https://www.kushiro-shitsugen-np.jp/tenbou/shitugen/",
+                        "title": "Kushiro Marsh National Park Liaison Council: 釧路市湿原展望台",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://ja.kushiro-lakeakan.com/things_to_do/3639/",
+                        "title": "Kushiro/Lake Akan official tourism site: 釧路市湿原展望台",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "government",
+                        "url": "https://www.kushiro-shitsugen-np.jp/tenbou/shitugen/",
+                        "title": "Kushiro Marsh National Park Liaison Council: 釧路市湿原展望台",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "government",
+                        "url": "https://www.kushiro-shitsugen-np.jp/sansaku/shitugentembo/",
+                        "title": "Kushiro Marsh National Park Liaison Council: boardwalk trail",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://ja.kushiro-lakeakan.com/things_to_do/3639/",
+                        "title": "Kushiro/Lake Akan official tourism site: 釧路市湿原展望台",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "government",
+                        "url": "https://www.kushiro-shitsugen-np.jp/tenbou/shitugen/",
+                        "title": "Kushiro Marsh National Park Liaison Council: hours",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://ja.kushiro-lakeakan.com/things_to_do/3639/",
+                        "title": "Kushiro/Lake Akan official tourism site: hours",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "government",
+                        "url": "https://www.kushiro-shitsugen-np.jp/tenbou/shitugen/",
+                        "title": "Kushiro Marsh National Park Liaison Council: admission",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://ja.kushiro-lakeakan.com/things_to_do/3639/",
+                        "title": "Kushiro/Lake Akan official tourism site: admission",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "official",
+                        "url": "https://ja.kushiro-lakeakan.com/things_to_do/3639/",
+                        "title": "Kushiro/Lake Akan official tourism site: address 釧路市北斗6-11",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "manual",
+                        "url": "https://www.openstreetmap.org/?mlat=43.073896&mlon=144.320606#map=17/43.073896/144.320606",
+                        "title": "OpenStreetMap coordinates for 釧路市湿原展望台",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "localTransport": [
+                      {
+                        "type": "government",
+                        "url": "https://www.kushiro-shitsugen-np.jp/tenbou/shitugen/",
+                        "title": "Kushiro Marsh National Park Liaison Council: access",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://ja.kushiro-lakeakan.com/things_to_do/3639/",
+                        "title": "Kushiro/Lake Akan official tourism site: access",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.2,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1175
+            }
+          ]
+        },
+        {
+          "id": "kushiro-washo-market",
+          "note": "Added the Kushiro City market sight with verified market hours and Sunday caveat, open-area admission scope, Kattedon/meal separation and walking/parking access; licensed Wikimedia Commons hero image.",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "kushiro-washo-market",
+                "name": "Kushiro Washo Market",
+                "nameJa": "釧路和商市場",
+                "aliases": [
+                  "釧路和商市場",
+                  "和商市場",
+                  "わしょういちば",
+                  "Washo Market",
+                  "Kushiro Washo Ichiba",
+                  "釧路和商協同組合"
+                ],
+                "prefecture": "Hokkaido",
+                "region": "Hokkaido",
+                "kind": "market",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Hokkaido:kushiro",
+                "coordinates": {
+                  "lat": 42.989329,
+                  "lng": 144.379879
+                },
+                "categories": [
+                  "Food",
+                  "Market",
+                  "Seafood",
+                  "Shopping",
+                  "Local Food"
+                ],
+                "tags": [
+                  "Kushiro Washo Market",
+                  "釧路和商市場",
+                  "和商市場",
+                  "Kushiro",
+                  "Hokkaido",
+                  "Market",
+                  "Seafood",
+                  "Kattedon",
+                  "Local Food",
+                  "Shopping"
+                ],
+                "description": "Kushiro's historic public market, founded in 1954, with about 50 stalls selling fresh fish, crab, dried seafood, produce and prepared foods, and the make-your-own Kattedon seafood bowl experience.",
+                "highlights": [
+                  "About 50 shops selling fresh seafood, crab, produce and local foods",
+                  "Kattedon: buy a bowl of rice, then choose seafood toppings from participating stalls",
+                  "About 5 minutes on foot from JR Kushiro Station"
+                ],
+                "notes": "Officially posted market hours are 08:00–17:00, with Sundays closed except occasional temporary openings; check the day's business notice on the official site before visiting, and note that individual shops and eateries sell separately. The market is free to enter; Kattedon requires buying rice and choosing toppings from participating shops, and meals and shopping are paid separately. Parking is available at the underground lot (first 2 hours free, then ¥110 per 30 minutes) and the Kushiro Station West Shopping Street lot (first 30 minutes free, then ¥110 per 30 minutes); large buses and campervans need a reservation. General visitors may take photos freely; media need permission from the second-floor office. From JR Kushiro Station and the station bus terminal it is about 5 minutes on foot or 2 minutes by car, and the airport bus to Kushiro Station takes about 45 minutes.",
+                "notesJa": "公式の営業時間は8:00〜17:00で、日曜定休（臨時営業あり）。最新の「本日の営業のおしらせ」を確認してから訪れてください。店舗や飲食はそれぞれ別料金です。市場の見学は無料で、勝手丼はご飯と好きなネタを各店で購入して作ります。駐車場は地下駐車場（最初の2時間無料、以降30分110円）と釧路駅西商店街駐車場（最初の30分無料、以降30分110円）を利用でき、大型バス・キャンピングカーは事前予約が必要です。一般客の写真撮影は自由で、取材は2階事務局の許可が必要です。JR釧路駅・駅前バスターミナルから徒歩約5分、車で約2分、空港連絡バスは釧路駅まで約45分です。",
+                "parking": "Underground parking first 2 hours free, then ¥110 per 30 minutes; Kushiro Station West Shopping Street lot first 30 minutes free, then ¥110 per 30 minutes. Large buses and campervans require a reservation (¥600 per hour; overnight ¥3,000).",
+                "parkingJa": "地下駐車場は最初の2時間無料、以降30分110円。釧路駅西商店街駐車場は最初の30分無料、以降30分110円。大型バス・キャンピングカーは事前予約制（1時間600円、宿泊3,000円）。",
+                "openingHours": "08:00–17:00; closed Sundays (occasional temporary openings); check the official daily business notice, as individual shops sell separately.",
+                "openingHoursJa": "8:00〜17:00、日曜定休（臨時営業あり）。店舗ごとの営業は異なるため、公式の本日の営業案内を確認してください。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://www.washoichiba.com/access/"
+                },
+                "content": {
+                  "en": {
+                    "name": "Kushiro Washo Market",
+                    "description": "Kushiro's historic public market, founded in 1954, with about 50 stalls selling fresh fish, crab, dried seafood, produce and prepared foods, and the make-your-own Kattedon seafood bowl experience.",
+                    "highlights": [
+                      "About 50 shops selling fresh seafood, crab, produce and local foods",
+                      "Kattedon: buy a bowl of rice, then choose seafood toppings from participating stalls",
+                      "About 5 minutes on foot from JR Kushiro Station"
+                    ],
+                    "notes": "Officially posted market hours are 08:00–17:00, with Sundays closed except occasional temporary openings; check the day's business notice on the official site before visiting, and note that individual shops and eateries sell separately. The market is free to enter; Kattedon requires buying rice and choosing toppings from participating shops, and meals and shopping are paid separately. Parking is available at the underground lot (first 2 hours free, then ¥110 per 30 minutes) and the Kushiro Station West Shopping Street lot (first 30 minutes free, then ¥110 per 30 minutes); large buses and campervans need a reservation. General visitors may take photos freely; media need permission from the second-floor office. From JR Kushiro Station and the station bus terminal it is about 5 minutes on foot or 2 minutes by car, and the airport bus to Kushiro Station takes about 45 minutes.",
+                    "parking": "Underground parking first 2 hours free, then ¥110 per 30 minutes; Kushiro Station West Shopping Street lot first 30 minutes free, then ¥110 per 30 minutes. Large buses and campervans require a reservation (¥600 per hour; overnight ¥3,000).",
+                    "openingHours": "08:00–17:00; closed Sundays (occasional temporary openings); check the official daily business notice, as individual shops sell separately."
+                  },
+                  "ja": {
+                    "name": "釧路和商市場",
+                    "description": "1954年創業の釧路を代表する市民の台所。鮮魚やカニ、塩干物、青果、精肉、総菜など約50店舗が並び、ご飯と好きな海鮮のネタを選んで自分だけの「勝手丼」を作れます。",
+                    "highlights": [
+                      "鮮魚・カニ・塩干物・青果・総菜など約50店舗が集う市場",
+                      "ご飯を購入して好きなネタを選ぶ「勝手丼」",
+                      "JR釧路駅から徒歩約5分"
+                    ],
+                    "notes": "公式の営業時間は8:00〜17:00で、日曜定休（臨時営業あり）。最新の「本日の営業のおしらせ」を確認してから訪れてください。店舗や飲食はそれぞれ別料金です。市場の見学は無料で、勝手丼はご飯と好きなネタを各店で購入して作ります。駐車場は地下駐車場（最初の2時間無料、以降30分110円）と釧路駅西商店街駐車場（最初の30分無料、以降30分110円）を利用でき、大型バス・キャンピングカーは事前予約が必要です。一般客の写真撮影は自由で、取材は2階事務局の許可が必要です。JR釧路駅・駅前バスターミナルから徒歩約5分、車で約2分、空港連絡バスは釧路駅まで約45分です。",
+                    "parking": "地下駐車場は最初の2時間無料、以降30分110円。釧路駅西商店街駐車場は最初の30分無料、以降30分110円。大型バス・キャンピングカーは事前予約制（1時間600円、宿泊3,000円）。",
+                    "openingHours": "8:00〜17:00、日曜定休（臨時営業あり）。店舗ごとの営業は異なるため、公式の本日の営業案内を確認してください。"
+                  }
+                },
+                "officialWebsite": "https://www.washoichiba.com/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Washo.JPG/1280px-Washo.JPG",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Washo.JPG/1280px-Washo.JPG",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY-SA 4.0",
+                  "attribution": "Asasa198, CC BY-SA 4.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washo.JPG"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1,
+                  "max": 2
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for browsing the roughly 50 stalls and building or eating a Kattedon bowl."
+                },
+                "walkingMin": 45,
+                "walkingIntensity": "low",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for walking through the market aisles and the nearby station area."
+                },
+                "indoorPercent": 85,
+                "comfort": {
+                  "heatTolerance": 7,
+                  "rainFriendly": 8,
+                  "walkingIntensity": 2
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Mostly covered indoor market arcade with compact walking and nearby parking."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "low",
+                "ratings": {
+                  "overall": 8.5,
+                  "couple": 8.2,
+                  "summer": 8.3,
+                  "winter": 8.6,
+                  "rain": 7.8,
+                  "food": 9.4,
+                  "photography": 7.6,
+                  "relaxation": 7.2,
+                  "value": 8.8,
+                  "uniqueness": 8.5
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8.4,
+                  "summer": 8.3,
+                  "autumn": 8.7,
+                  "winter": 8.8
+                },
+                "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+                "bestSeason": "All Year",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Open year-round; winter brings crab and seafood, while summer and autumn offer other catches."
+                },
+                "status": "published",
+                "addedAt": "2026-12-17",
+                "admission": {
+                  "state": "not_applicable",
+                  "provenance": "verified_source",
+                  "reasonCode": "free_area_with_optional_paid_components",
+                  "cost": {
+                    "kind": "not_applicable"
+                  },
+                  "scope": "open_area",
+                  "basis": "Official Washo Market pages describe the market as a public shopping arcade with no admission ticket; individual shop purchases, Kattedon ingredients and meals are separate paid components, and parking is free only for the posted initial period.",
+                  "sourceUrls": [
+                    "https://www.washoichiba.com/",
+                    "https://www.washoichiba.com/info/",
+                    "https://www.washoichiba.com/access/"
+                  ],
+                  "checkedAt": "2026-12-17",
+                  "reviewIntervalMonths": 12,
+                  "optionalPaidComponents": [
+                    {
+                      "name": "Kattedon ingredients and meals at individual shops/restaurants (prices vary)",
+                      "sourceUrl": "https://www.washoichiba.com/info/"
+                    },
+                    {
+                      "name": "Parking after the free period (underground ¥110/30 min after 2 hours; west lot ¥110/30 min after 30 minutes)",
+                      "sourceUrl": "https://www.washoichiba.com/access/"
+                    }
+                  ]
+                },
+                "localTransport": {
+                  "kind": "verified_walking",
+                  "walkingEvidence": "Official Washo Market access page states about 5 minutes on foot from JR Kushiro Station and the Kushiro Station bus terminal (徒歩で約5分; 車で約2分).",
+                  "walkingMinutes": 5,
+                  "sourceUrls": ["https://www.washoichiba.com/access/"],
+                  "checkedAt": "2026-12-17",
+                  "reviewIntervalMonths": 12
+                },
+                "relationships": {
+                  "parentDestinationId": "kushiro-city",
+                  "nearbyDestinationIds": [
+                    "kushiro-city",
+                    "kushiro-marsh-observatory",
+                    "kushiro-shitsugen"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-17",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-17",
+                  "freshness": "current",
+                  "changeSummary": "KAI-523: added Kushiro Washo Market as a Kushiro City market sight with verified market hours and Sunday caveat, open-area admission scope, Kattedon/meal separation and walking/parking access.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://www.washoichiba.com/",
+                      "title": "Kushiro Washo Market official site",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.washoichiba.com/info/",
+                      "title": "Kushiro Washo Market: market information",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.washoichiba.com/access/",
+                      "title": "Kushiro Washo Market: access and parking",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.washoichiba.com/history/",
+                      "title": "Kushiro Washo Market: history",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E9%87%A7%E8%B7%AF%E5%92%8C%E5%95%86%E5%B8%82%E5%A0%B4",
+                      "title": "Japanese Wikipedia: 釧路和商市場",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://commons.wikimedia.org/wiki/File:Washo.JPG",
+                      "title": "Wikimedia Commons: Washo Market",
+                      "accessedAt": "2026-12-17"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://www.washoichiba.com/info/",
+                        "title": "Kushiro Washo Market: market information",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.washoichiba.com/history/",
+                        "title": "Kushiro Washo Market: history",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://www.washoichiba.com/",
+                        "title": "Kushiro Washo Market official site",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.washoichiba.com/info/",
+                        "title": "Kushiro Washo Market: market information",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.washoichiba.com/access/",
+                        "title": "Kushiro Washo Market: access and parking",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://www.washoichiba.com/access/",
+                        "title": "Kushiro Washo Market: access and hours",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.washoichiba.com/info/",
+                        "title": "Kushiro Washo Market: market information",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://www.washoichiba.com/",
+                        "title": "Kushiro Washo Market official site",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.washoichiba.com/info/",
+                        "title": "Kushiro Washo Market: market information",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.washoichiba.com/access/",
+                        "title": "Kushiro Washo Market: parking",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "official",
+                        "url": "https://www.washoichiba.com/access/",
+                        "title": "Kushiro Washo Market: address 釧路市黒金町13丁目25",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "manual",
+                        "url": "https://www.openstreetmap.org/?mlat=42.989329&mlon=144.379879#map=17/42.989329/144.379879",
+                        "title": "OpenStreetMap coordinates for 和商市場",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "localTransport": [
+                      {
+                        "type": "official",
+                        "url": "https://www.washoichiba.com/access/",
+                        "title": "Kushiro Washo Market: access",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.1,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1176
+            }
+          ]
+        },
+        {
+          "id": "hakodate-city",
+          "note": "Featured hakodate-night-view, existing same-municipality goryokaku and new hakodate-morning-market; repaired same-prefecture nearby links and let derive refresh hub window metadata for 3 children; preserved ID, official content and coordinates.",
+          "changes": [
+            {
+              "path": ["relationships", "featuredDestinationIds"],
+              "beforePresent": true,
+              "before": ["hakodate-night-view"],
+              "afterPresent": true,
+              "after": [
+                "hakodate-night-view",
+                "goryokaku",
+                "hakodate-morning-market"
+              ]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": true,
+              "before": ["sapporo-city", "otaru-city", "asahikawa-city"],
+              "afterPresent": true,
+              "after": [
+                "sapporo-city",
+                "onuma",
+                "hakodate-night-view",
+                "goryokaku",
+                "hakodate-morning-market"
+              ]
+            },
+            {
+              "path": ["recommendedVisitHours", "min"],
+              "beforePresent": true,
+              "before": 7,
+              "afterPresent": true,
+              "after": 8
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance major, 1 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance major, 3 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "goryokaku",
+          "note": "Parented the existing same-municipality Goryokaku record under hakodate-city and linked it to Hakodate hub siblings; preserved ID, URL, content and coordinates.",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "hakodate-city",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId", "nearbyDestinationIds"]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                "hakodate-city",
+                "hakodate-night-view",
+                "hakodate-morning-market"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hakodate-morning-market",
+          "note": "Added the Hakodate City market sight with official hours/shop caveat, open-area admission scope, station/tram walking evidence and parking notes; licensed Wikimedia Commons hero image.",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "hakodate-morning-market",
+                "name": "Hakodate Morning Market",
+                "nameJa": "函館朝市",
+                "aliases": [
+                  "函館朝市",
+                  "はこだてあさいち",
+                  "Hakodate Asaichi",
+                  "Hakodate Asa-ichi",
+                  "Asaichi",
+                  "函館朝市ひろば"
+                ],
+                "prefecture": "Hokkaido",
+                "region": "Hokkaido",
+                "kind": "market",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Hokkaido:hakodate",
+                "coordinates": {
+                  "lat": 41.772239,
+                  "lng": 140.724817
+                },
+                "categories": [
+                  "Food",
+                  "Market",
+                  "Seafood",
+                  "Shopping",
+                  "Morning Market"
+                ],
+                "tags": [
+                  "Hakodate Morning Market",
+                  "函館朝市",
+                  "Hakodate",
+                  "Hokkaido",
+                  "Market",
+                  "Seafood",
+                  "Morning Market",
+                  "Food"
+                ],
+                "description": "A roughly 3-hectare morning market area beside JR Hakodate Station, where about 250 shops sell Hakodate seafood, produce and souvenirs and restaurants serve seafood rice bowls.",
+                "highlights": [
+                  "About 250 shops across a 3-hectare area near JR Hakodate Station",
+                  "Seasonal seafood, crab, salmon, produce and seafood rice bowls",
+                  "About 1 minute on foot from JR Hakodate Station; hours vary by shop"
+                ],
+                "notes": "The market is an open shopping area with hours that vary by shop: the official site posts January–April 06:00 to after 14:00 and May–December 05:00 to after 14:00, open year-round but shop-dependent. Individual meals, purchases and parking are separate; there is no admission ticket. Access is about 1 minute on foot from JR Hakodate Station or about 2 minutes from the Hakodate Station tram stop; the airport shuttle takes about 20 minutes to the Hakodate Station bus terminal and the ferry terminal shuttle about 30 minutes, followed by about 2 minutes on foot. Parking is available for about 350 cars around the market and nearby; the posted rate is ¥100 per 20 minutes, with 60 minutes free when spending ¥2,200 or more at one member shop (offers cannot be combined across shops). Look for the recommended-shop mark at federation member shops.",
+                "notesJa": "店舗ごとに営業時間が異なり、公式サイトでは1月〜4月が6:00〜14:00過ぎ、5月〜12月が5:00〜14:00過ぎ、年中無休（店舗により異なる）と案内されています。見学は無料で入場券はなく、食事・買い物・駐車場は別料金です。アクセスはJR函館駅から徒歩約1分、函館駅前電停から徒歩約2分。空港シャトルバスは函館駅前バスターミナルまで約20分、フェリーターミナルからのシャトルは約30分で、いずれも徒歩約2分です。朝市駐車場・駅前駐車場など周辺に約350台を収容し、通常20分100円、連合会加盟店で1店舗2,200円以上利用すると60分無料（複数店舗の合算は不可）です。連合会加盟店では推奨店マークが目印です。",
+                "parking": "About 350 cars around the market, including the station-front and market lots; posted rate ¥100 per 20 minutes, with 60 minutes free for spending ¥2,200 or more at one federation member shop (cannot be combined across shops).",
+                "parkingJa": "朝市駐車場・駅前駐車場など周辺に約350台。通常20分100円で、連合会加盟店1店舗で2,200円以上利用すると60分無料（複数店舗の合算不可）。",
+                "openingHours": "January–April 06:00–after 14:00; May–December 05:00–after 14:00; hours vary by shop. Open year-round but individual shops may differ.",
+                "openingHoursJa": "1月〜4月 6:00〜14:00過ぎ、5月〜12月 5:00〜14:00過ぎ。店舗ごとに営業時間が異なります。年中無休（店舗により異なる）。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://www.hakodate-asaichi.com/about/"
+                },
+                "content": {
+                  "en": {
+                    "name": "Hakodate Morning Market",
+                    "description": "A roughly 3-hectare morning market area beside JR Hakodate Station, where about 250 shops sell Hakodate seafood, produce and souvenirs and restaurants serve seafood rice bowls.",
+                    "highlights": [
+                      "About 250 shops across a 3-hectare area near JR Hakodate Station",
+                      "Seasonal seafood, crab, salmon, produce and seafood rice bowls",
+                      "About 1 minute on foot from JR Hakodate Station; hours vary by shop"
+                    ],
+                    "notes": "The market is an open shopping area with hours that vary by shop: the official site posts January–April 06:00 to after 14:00 and May–December 05:00 to after 14:00, open year-round but shop-dependent. Individual meals, purchases and parking are separate; there is no admission ticket. Access is about 1 minute on foot from JR Hakodate Station or about 2 minutes from the Hakodate Station tram stop; the airport shuttle takes about 20 minutes to the Hakodate Station bus terminal and the ferry terminal shuttle about 30 minutes, followed by about 2 minutes on foot. Parking is available for about 350 cars around the market and nearby; the posted rate is ¥100 per 20 minutes, with 60 minutes free when spending ¥2,200 or more at one member shop (offers cannot be combined across shops). Look for the recommended-shop mark at federation member shops.",
+                    "parking": "About 350 cars around the market, including the station-front and market lots; posted rate ¥100 per 20 minutes, with 60 minutes free for spending ¥2,200 or more at one federation member shop (cannot be combined across shops).",
+                    "openingHours": "January–April 06:00–after 14:00; May–December 05:00–after 14:00; hours vary by shop. Open year-round but individual shops may differ."
+                  },
+                  "ja": {
+                    "name": "函館朝市",
+                    "description": "JR函館駅前すぐに広がる約3ヘクタールの朝市エリア。約250店舗が海産物や農産物、お土産を販売し、食堂では海鮮丼など函館らしい朝ごはんを楽しめます。",
+                    "highlights": [
+                      "JR函館駅前の約3ヘクタールに約250店舗が集まる朝市",
+                      "函館の海産物やカニ・鮭、農産物、海鮮丼",
+                      "JR函館駅から徒歩約1分、店舗ごとに営業時間が異なる"
+                    ],
+                    "notes": "店舗ごとに営業時間が異なり、公式サイトでは1月〜4月が6:00〜14:00過ぎ、5月〜12月が5:00〜14:00過ぎ、年中無休（店舗により異なる）と案内されています。見学は無料で入場券はなく、食事・買い物・駐車場は別料金です。アクセスはJR函館駅から徒歩約1分、函館駅前電停から徒歩約2分。空港シャトルバスは函館駅前バスターミナルまで約20分、フェリーターミナルからのシャトルは約30分で、いずれも徒歩約2分です。朝市駐車場・駅前駐車場など周辺に約350台を収容し、通常20分100円、連合会加盟店で1店舗2,200円以上利用すると60分無料（複数店舗の合算は不可）です。連合会加盟店では推奨店マークが目印です。",
+                    "parking": "朝市駐車場・駅前駐車場など周辺に約350台。通常20分100円で、連合会加盟店1店舗で2,200円以上利用すると60分無料（複数店舗の合算不可）。",
+                    "openingHours": "1月〜4月 6:00〜14:00過ぎ、5月〜12月 5:00〜14:00過ぎ。店舗ごとに営業時間が異なります。年中無休（店舗により異なる）。"
+                  }
+                },
+                "officialWebsite": "https://www.hakodate-asaichi.com/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Hakodate_Asaichi_Hokkaido_Japan08s3.jpg/1280px-Hakodate_Asaichi_Hokkaido_Japan08s3.jpg",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Hakodate_Asaichi_Hokkaido_Japan08s3.jpg/1280px-Hakodate_Asaichi_Hokkaido_Japan08s3.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY-SA 3.0",
+                  "attribution": "663highland, CC BY-SA 3.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hakodate_Asaichi_Hokkaido_Japan08s3.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1,
+                  "max": 2
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for walking the market streets and having a seafood breakfast or early lunch."
+                },
+                "walkingMin": 45,
+                "walkingIntensity": "low",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for strolling the roughly 3-hectare market area and nearby station blocks."
+                },
+                "indoorPercent": 55,
+                "comfort": {
+                  "heatTolerance": 7,
+                  "rainFriendly": 6,
+                  "walkingIntensity": 3
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Partly covered market stalls and restaurants with open street sections near the station."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "low",
+                "ratings": {
+                  "overall": 8.4,
+                  "couple": 8.3,
+                  "summer": 8.4,
+                  "winter": 8.2,
+                  "rain": 6.8,
+                  "food": 9.3,
+                  "photography": 7.8,
+                  "relaxation": 7.3,
+                  "value": 8.7,
+                  "uniqueness": 8.4
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8.4,
+                  "summer": 8.5,
+                  "autumn": 8.6,
+                  "winter": 8.2
+                },
+                "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+                "bestSeason": "All Year",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Open year-round; seafood and crab are highlights in winter, while summer and autumn offer different catches."
+                },
+                "status": "published",
+                "addedAt": "2026-12-17",
+                "admission": {
+                  "state": "not_applicable",
+                  "provenance": "verified_source",
+                  "reasonCode": "free_area_with_optional_paid_components",
+                  "cost": {
+                    "kind": "not_applicable"
+                  },
+                  "scope": "open_area",
+                  "basis": "Official Hakodate Morning Market pages describe the market as an open shopping and dining area with no single admission ticket; individual meals and purchases are separate, and parking is paid with a shop-spend validation.",
+                  "sourceUrls": [
+                    "https://www.hakodate-asaichi.com/",
+                    "https://www.hakodate-asaichi.com/about/",
+                    "https://www.hakodate-asaichi.com/access/"
+                  ],
+                  "checkedAt": "2026-12-17",
+                  "reviewIntervalMonths": 12,
+                  "optionalPaidComponents": [
+                    {
+                      "name": "Meals and shopping at individual shops (prices vary)",
+                      "sourceUrl": "https://www.hakodate-asaichi.com/about/"
+                    },
+                    {
+                      "name": "Market parking (¥100 per 20 minutes; 60 minutes free with ¥2,200+ purchase at one member shop)",
+                      "sourceUrl": "https://www.hakodate-asaichi.com/access/"
+                    }
+                  ]
+                },
+                "localTransport": {
+                  "kind": "verified_walking",
+                  "walkingEvidence": "Official market access page states about 1 minute on foot from JR Hakodate Station (JR函館駅より徒歩約1分) and about 2 minutes on foot from the Hakodate Station tram stop (函館駅前電停より徒歩約2分).",
+                  "walkingMinutes": 1,
+                  "sourceUrls": ["https://www.hakodate-asaichi.com/access/"],
+                  "checkedAt": "2026-12-17",
+                  "reviewIntervalMonths": 12
+                },
+                "relationships": {
+                  "parentDestinationId": "hakodate-city",
+                  "nearbyDestinationIds": [
+                    "hakodate-city",
+                    "hakodate-night-view",
+                    "goryokaku",
+                    "onuma"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-17",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-17",
+                  "freshness": "current",
+                  "changeSummary": "KAI-523: added Hakodate Morning Market as a Hakodate City market sight with official hours/shop caveat, open-area admission scope, station/tram walking evidence and parking notes.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://www.hakodate-asaichi.com/",
+                      "title": "Hakodate Morning Market official site",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.hakodate-asaichi.com/about/",
+                      "title": "Hakodate Morning Market: about, hours and shops",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.hakodate-asaichi.com/access/",
+                      "title": "Hakodate Morning Market: access and parking",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E6%9C%9D%E5%B8%82",
+                      "title": "Japanese Wikipedia: 函館朝市",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://commons.wikimedia.org/wiki/File:Hakodate_Asaichi_Hokkaido_Japan08s3.jpg",
+                      "title": "Wikimedia Commons: Hakodate Morning Market",
+                      "accessedAt": "2026-12-17"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://www.hakodate-asaichi.com/about/",
+                        "title": "Hakodate Morning Market: about",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.hakodate-asaichi.com/",
+                        "title": "Hakodate Morning Market official site",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://www.hakodate-asaichi.com/about/",
+                        "title": "Hakodate Morning Market: about and hours",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.hakodate-asaichi.com/access/",
+                        "title": "Hakodate Morning Market: access and parking",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://www.hakodate-asaichi.com/about/",
+                        "title": "Hakodate Morning Market: about and hours",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.hakodate-asaichi.com/access/",
+                        "title": "Hakodate Morning Market: hours",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://www.hakodate-asaichi.com/about/",
+                        "title": "Hakodate Morning Market: about",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.hakodate-asaichi.com/access/",
+                        "title": "Hakodate Morning Market: access and parking",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "official",
+                        "url": "https://www.hakodate-asaichi.com/access/",
+                        "title": "Hakodate Morning Market: address 函館市若松町9-19",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "manual",
+                        "url": "https://www.openstreetmap.org/?mlat=41.772239&mlon=140.724817#map=17/41.772239/140.724817",
+                        "title": "OpenStreetMap coordinates for 函館朝市",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "localTransport": [
+                      {
+                        "type": "official",
+                        "url": "https://www.hakodate-asaichi.com/access/",
+                        "title": "Hakodate Morning Market: access",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.2,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1177
+            }
+          ]
+        },
+        {
+          "id": "furano-city",
+          "note": "Featured the new furano-cheese-factory; kept Nakafurano's Farm Tomita out of featured/parentage and only as nearby; repaired same-prefecture nearby links and let derive refresh hub window metadata for 1 child; preserved ID, content and coordinates.",
+          "changes": [
+            {
+              "path": ["relationships", "featuredDestinationIds"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["furano-cheese-factory"]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": true,
+              "before": ["sapporo-city", "otaru-city", "hakodate-city"],
+              "afterPresent": true,
+              "after": [
+                "asahikawa-city",
+                "biei-town",
+                "farm-tomita",
+                "furano-cheese-factory"
+              ]
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance major, 0 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance major, 1 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "furano-cheese-factory",
+          "note": "Added the Furano City food/craft sight with verified seasonal hours and closures, free admission/parking, paid workshop scope and access caveats; licensed Wikimedia Commons hero image.",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "furano-cheese-factory",
+                "name": "Furano Cheese Factory",
+                "nameJa": "富良野チーズ工房",
+                "aliases": [
+                  "富良野チーズ工房",
+                  "ふらのちーずこうぼう",
+                  "Furano Cheese Kobo",
+                  "Furano Cheese Workshop",
+                  "Furano Cheese Factory"
+                ],
+                "prefecture": "Hokkaido",
+                "region": "Hokkaido",
+                "kind": "shopping",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Hokkaido:furano",
+                "coordinates": {
+                  "lat": 43.320668,
+                  "lng": 142.377185
+                },
+                "categories": ["Food", "Craft", "Workshop", "Dairy", "Family"],
+                "tags": [
+                  "Furano Cheese Factory",
+                  "富良野チーズ工房",
+                  "Furano",
+                  "Hokkaido",
+                  "Cheese",
+                  "Dairy",
+                  "Craft",
+                  "Workshop",
+                  "Family"
+                ],
+                "description": "A free-admission cheese factory and visitor facility in the hills outside central Furano, where visitors can watch cheese production through glass, shop and taste dairy products, and book paid hands-on butter, ice cream or cheese workshops.",
+                "highlights": [
+                  "Watch cheese-making and aging rooms through glass; free admission and parking",
+                  "Paid hands-on butter, ice cream and cheese workshops (online booking at least 4 days ahead)",
+                  "Seasonal hours: 09:00–17:00 April–October, 09:00–16:00 November–March"
+                ],
+                "notes": "The official site lists admission and parking as free (入館料・駐車場無料; about 120 parking spaces). Hours are 09:00–17:00 from April 1 to October 31 and 09:00–16:00 from November 1 to March 31; the pizza workshop runs 10:30–16:00. Closures posted are December 31–January 3, Mondays in January and February, and a planned machine-maintenance closure in the second week of November, so check the latest notices. The cheese factory has glass viewing of production and aging rooms, a second-floor direct-sale corner with tastings, a cow-milking model and cheese-history displays. Hands-on butter, ice cream and cheese workshops are paid and require an online reservation at least four days in advance (one to three days ahead is not accepted); same-day participation is possible only if space remains, and same-day cancellation incurs a 100% cancellation fee. Some adjacent workshops and cafés have their own seasonal hours or closures, so check notices. From JR Furano Station the factory is about 3.4 km: about 9 minutes by taxi or car, about 25 minutes by bicycle, and there is free parking for 120 cars; winter parking and paths can be icy or snowy.",
+                "notesJa": "公式サイトでは入館料と駐車場が無料（駐車場約120台）と案内されています。営業時間は4月1日〜10月31日が9:00〜17:00、11月1日〜3月31日が9:00〜16:00で、ピッツァ工房は10:30〜16:00です。休業日は12月31日〜1月3日、1月・2月の毎週月曜日、11月第2週の機械整備休業予定で、最新のお知らせを確認してください。チーズ工房ではガラス越しに製造室・熟成庫を見学でき、2階の直販コーナーには試食コーナーがあり、乳搾り模型やチーズの歴史コーナーもあります。バター・アイス・チーズの手作り体験は別料金で、原則ネット予約が必要です（4日前までの予約、1〜3日前は受付不可）。当日に空きがあるコースのみ当日参加可能で、当日キャンセルは100%のキャンセル料がかかります。併設のアイスミルク工房やピッツァ工房は季節営業・独自の時間帯の場合があるため、最新情報を確認してください。JR富良野駅から約3.4kmで、タクシー・自家用車で約9分、自転車で約25分、無料駐車場は120台分あります。冬は駐車場や通路が凍結・積雪することがあります。",
+                "parking": "Free on-site parking for about 120 cars; winter parking and walkways can be icy or snow-covered.",
+                "parkingJa": "無料駐車場（約120台）があります。冬は駐車場や通路が凍結・積雪することがあります。",
+                "openingHours": "April 1–October 31 09:00–17:00; November 1–March 31 09:00–16:00; pizza workshop 10:30–16:00. Closed December 31–January 3 and Mondays in January–February; a machine-maintenance closure is planned in the second week of November; check official notices for changes.",
+                "openingHoursJa": "4月1日〜10月31日 9:00〜17:00、11月1日〜3月31日 9:00〜16:00（ピッツァ工房は10:30〜16:00）。12月31日〜1月3日と1〜2月の毎週月曜日休業、11月第2週は機械整備休業予定。変更は公式のお知らせを確認してください。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://www.furano-cheese.jp/"
+                },
+                "content": {
+                  "en": {
+                    "name": "Furano Cheese Factory",
+                    "description": "A free-admission cheese factory and visitor facility in the hills outside central Furano, where visitors can watch cheese production through glass, shop and taste dairy products, and book paid hands-on butter, ice cream or cheese workshops.",
+                    "highlights": [
+                      "Watch cheese-making and aging rooms through glass; free admission and parking",
+                      "Paid hands-on butter, ice cream and cheese workshops (online booking at least 4 days ahead)",
+                      "Seasonal hours: 09:00–17:00 April–October, 09:00–16:00 November–March"
+                    ],
+                    "notes": "The official site lists admission and parking as free (入館料・駐車場無料; about 120 parking spaces). Hours are 09:00–17:00 from April 1 to October 31 and 09:00–16:00 from November 1 to March 31; the pizza workshop runs 10:30–16:00. Closures posted are December 31–January 3, Mondays in January and February, and a planned machine-maintenance closure in the second week of November, so check the latest notices. The cheese factory has glass viewing of production and aging rooms, a second-floor direct-sale corner with tastings, a cow-milking model and cheese-history displays. Hands-on butter, ice cream and cheese workshops are paid and require an online reservation at least four days in advance (one to three days ahead is not accepted); same-day participation is possible only if space remains, and same-day cancellation incurs a 100% cancellation fee. Some adjacent workshops and cafés have their own seasonal hours or closures, so check notices. From JR Furano Station the factory is about 3.4 km: about 9 minutes by taxi or car, about 25 minutes by bicycle, and there is free parking for 120 cars; winter parking and paths can be icy or snowy.",
+                    "parking": "Free on-site parking for about 120 cars; winter parking and walkways can be icy or snow-covered.",
+                    "openingHours": "April 1–October 31 09:00–17:00; November 1–March 31 09:00–16:00; pizza workshop 10:30–16:00. Closed December 31–January 3 and Mondays in January–February; a machine-maintenance closure is planned in the second week of November; check official notices for changes."
+                  },
+                  "ja": {
+                    "name": "富良野チーズ工房",
+                    "description": "富良野市街から丘陵を上がった場所にある入館無料のチーズ工房。ガラス越しの製造室・熟成庫見学、直販コーナーでの試食・買い物、有料のバター・アイス・チーズ手作り体験が楽しめます。",
+                    "highlights": [
+                      "入館料・駐車場無料で、ガラス越しにチーズの製造室・熟成庫を見学",
+                      "有料のバター・アイス・チーズ手作り体験（4日前までにネット予約）",
+                      "営業時間は4〜10月9:00〜17:00、11〜3月9:00〜16:00"
+                    ],
+                    "notes": "公式サイトでは入館料と駐車場が無料（駐車場約120台）と案内されています。営業時間は4月1日〜10月31日が9:00〜17:00、11月1日〜3月31日が9:00〜16:00で、ピッツァ工房は10:30〜16:00です。休業日は12月31日〜1月3日、1月・2月の毎週月曜日、11月第2週の機械整備休業予定で、最新のお知らせを確認してください。チーズ工房ではガラス越しに製造室・熟成庫を見学でき、2階の直販コーナーには試食コーナーがあり、乳搾り模型やチーズの歴史コーナーもあります。バター・アイス・チーズの手作り体験は別料金で、原則ネット予約が必要です（4日前までの予約、1〜3日前は受付不可）。当日に空きがあるコースのみ当日参加可能で、当日キャンセルは100%のキャンセル料がかかります。併設のアイスミルク工房やピッツァ工房は季節営業・独自の時間帯の場合があるため、最新情報を確認してください。JR富良野駅から約3.4kmで、タクシー・自家用車で約9分、自転車で約25分、無料駐車場は120台分あります。冬は駐車場や通路が凍結・積雪することがあります。",
+                    "parking": "無料駐車場（約120台）があります。冬は駐車場や通路が凍結・積雪することがあります。",
+                    "openingHours": "4月1日〜10月31日 9:00〜17:00、11月1日〜3月31日 9:00〜16:00（ピッツァ工房は10:30〜16:00）。12月31日〜1月3日と1〜2月の毎週月曜日休業、11月第2週は機械整備休業予定。変更は公式のお知らせを確認してください。"
+                  }
+                },
+                "officialWebsite": "https://www.furano-cheese.jp/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Wine_Cheddar_Brand_of_Furano_Cheese_-_Cheese_Factory_-_Furano_-_Hokkaido_-_Japan_%2848012225498%29.jpg/1280px-Wine_Cheddar_Brand_of_Furano_Cheese_-_Cheese_Factory_-_Furano_-_Hokkaido_-_Japan_%2848012225498%29.jpg",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Wine_Cheddar_Brand_of_Furano_Cheese_-_Cheese_Factory_-_Furano_-_Hokkaido_-_Japan_%2848012225498%29.jpg/1280px-Wine_Cheddar_Brand_of_Furano_Cheese_-_Cheese_Factory_-_Furano_-_Hokkaido_-_Japan_%2848012225498%29.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY-SA 2.0",
+                  "attribution": "Adam Jones, CC BY-SA 2.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wine_Cheddar_Brand_of_Furano_Cheese_-_Cheese_Factory_-_Furano_-_Hokkaido_-_Japan_(48012225498).jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1,
+                  "max": 2
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for the viewing corridor, shop and tasting corner; add workshop time if booked."
+                },
+                "walkingMin": 45,
+                "walkingIntensity": "low",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for walking through the factory viewing areas, shop and adjacent workshop buildings."
+                },
+                "indoorPercent": 85,
+                "comfort": {
+                  "heatTolerance": 7,
+                  "rainFriendly": 8,
+                  "walkingIntensity": 2
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Mostly indoor factory, shop and workshop buildings with short outdoor walks between facilities."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "low",
+                "ratings": {
+                  "overall": 8.5,
+                  "couple": 8.4,
+                  "summer": 8.6,
+                  "winter": 8.2,
+                  "rain": 8,
+                  "food": 8.8,
+                  "photography": 8,
+                  "relaxation": 8.2,
+                  "value": 9,
+                  "uniqueness": 8.4
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8.3,
+                  "summer": 8.7,
+                  "autumn": 8.6,
+                  "winter": 8
+                },
+                "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+                "bestSeason": "All Year",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Open year-round with shorter winter hours; summer and autumn are busiest, while winter visits can combine with nearby ski stays."
+                },
+                "status": "published",
+                "addedAt": "2026-12-17",
+                "admission": {
+                  "state": "verified_free",
+                  "provenance": "verified_source",
+                  "reasonCode": "free_area_with_optional_paid_components",
+                  "cost": {
+                    "kind": "bounded",
+                    "min": 0,
+                    "max": 0
+                  },
+                  "scope": "general_entry",
+                  "basis": "Official Furano Cheese Factory site states free admission (入館料 無料) and parking as free (about 120 spaces); hands-on workshops and café/shop purchases are separate optional extras.",
+                  "sourceUrls": [
+                    "https://www.furano-cheese.jp/",
+                    "https://www.furano-cheese.jp/html/access.html",
+                    "https://www.furano-cheese.jp/html/taiken.html"
+                  ],
+                  "checkedAt": "2026-12-17",
+                  "reviewIntervalMonths": 12,
+                  "optionalPaidComponents": [
+                    {
+                      "name": "Hands-on butter, ice cream or cheese workshop (paid; online reservation required at least 4 days ahead)",
+                      "sourceUrl": "https://www.furano-cheese.jp/html/taiken.html"
+                    },
+                    {
+                      "name": "Café, pizza and shop purchases (prices vary)",
+                      "sourceUrl": "https://www.furano-cheese.jp/"
+                    }
+                  ]
+                },
+                "localTransport": {
+                  "kind": "unavailable",
+                  "reason": "fare_not_found",
+                  "detail": "Official access page places Furano Cheese Factory about 3.4 km from JR Furano Station: about 9 minutes by taxi or car and about 25 minutes by bicycle, with free parking for 120 cars. No walking time or local public bus fare to the factory is published on the official access page, so local transport is unavailable."
+                },
+                "relationships": {
+                  "parentDestinationId": "furano-city",
+                  "nearbyDestinationIds": [
+                    "furano-city",
+                    "farm-tomita",
+                    "biei-town",
+                    "asahikawa-city"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-17",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-17",
+                  "freshness": "current",
+                  "changeSummary": "KAI-523: added Furano Cheese Factory as a Furano City food/craft sight with verified seasonal hours and closures, free admission/parking, paid workshop scope and access caveats.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://www.furano-cheese.jp/",
+                      "title": "Furano Cheese Factory official site",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.furano-cheese.jp/html/access.html",
+                      "title": "Furano Cheese Factory: access",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.furano-cheese.jp/html/taiken.html",
+                      "title": "Furano Cheese Factory: hands-on workshop",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.furano-cheese.jp/html/koubou.html",
+                      "title": "Furano Cheese Factory: cheese factory",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://commons.wikimedia.org/wiki/File:Wine_Cheddar_Brand_of_Furano_Cheese_-_Cheese_Factory_-_Furano_-_Hokkaido_-_Japan_(48012225498).jpg",
+                      "title": "Wikimedia Commons: Furano Cheese",
+                      "accessedAt": "2026-12-17"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://www.furano-cheese.jp/",
+                        "title": "Furano Cheese Factory official site",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.furano-cheese.jp/html/koubou.html",
+                        "title": "Furano Cheese Factory: cheese factory",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://www.furano-cheese.jp/",
+                        "title": "Furano Cheese Factory official site",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.furano-cheese.jp/html/access.html",
+                        "title": "Furano Cheese Factory: access",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.furano-cheese.jp/html/taiken.html",
+                        "title": "Furano Cheese Factory: hands-on workshop",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://www.furano-cheese.jp/",
+                        "title": "Furano Cheese Factory official site",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://www.furano-cheese.jp/",
+                        "title": "Furano Cheese Factory official site: free admission and parking",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.furano-cheese.jp/html/taiken.html",
+                        "title": "Furano Cheese Factory: paid workshop bookings",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "official",
+                        "url": "https://www.furano-cheese.jp/html/access.html",
+                        "title": "Furano Cheese Factory: address 富良野市中五区",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "manual",
+                        "url": "https://www.openstreetmap.org/?mlat=43.320668&mlon=142.377185#map=17/43.320668/142.377185",
+                        "title": "OpenStreetMap coordinates for 富良野チーズ工房",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "localTransport": [
+                      {
+                        "type": "official",
+                        "url": "https://www.furano-cheese.jp/html/access.html",
+                        "title": "Furano Cheese Factory: access",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.1,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1178
+            }
+          ]
+        },
+        {
+          "id": "niseko-town",
+          "note": "Featured the new niseko-annupuri-gondola, repaired same-prefecture nearby links and let derive refresh hub window metadata for 1 child; preserved ID, content and coordinates.",
+          "changes": [
+            {
+              "path": ["relationships", "featuredDestinationIds"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["niseko-annupuri-gondola"]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": true,
+              "before": ["sapporo-city", "otaru-city", "hakodate-city"],
+              "afterPresent": true,
+              "after": [
+                "otaru-city",
+                "sapporo-city",
+                "niseko-shakotan-otaru-kaigan",
+                "niseko-annupuri-gondola"
+              ]
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance major, 0 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance major, 1 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "niseko-annupuri-gondola",
+          "note": "Added the Niseko Town seasonal summer gondola with verified calendar, variable seasonal adult fare, JR Niseko Station access note and weather caveats; licensed Wikimedia Commons hero image.",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "niseko-annupuri-gondola",
+                "name": "Niseko Annupuri Gondola",
+                "nameJa": "ニセコアンヌプリゴンドラ",
+                "aliases": [
+                  "ニセコアンヌプリゴンドラ",
+                  "アンヌプリゴンドラ",
+                  "にせこあんぬぷりごんどら",
+                  "Niseko Annupuri Summer Gondola",
+                  "Annupuri Gondola",
+                  "Niseko Annupuri Gondola"
+                ],
+                "prefecture": "Hokkaido",
+                "region": "Hokkaido",
+                "kind": "viewpoint",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Hokkaido:niseko",
+                "coordinates": {
+                  "lat": 42.850048,
+                  "lng": 140.649447
+                },
+                "categories": [
+                  "Viewpoint",
+                  "Scenic Ride",
+                  "Nature",
+                  "Photography",
+                  "Summer"
+                ],
+                "tags": [
+                  "Niseko Annupuri Gondola",
+                  "ニセコアンヌプリゴンドラ",
+                  "Niseko",
+                  "Hokkaido",
+                  "Gondola",
+                  "Mt. Yotei",
+                  "Viewpoint",
+                  "Summer",
+                  "Hiking"
+                ],
+                "description": "A seasonal six-seater summer gondola at Niseko Annupuri International Ski Area, rising about 10 minutes one way to a 1,000-metre viewpoint with views of Mount Yotei, Lake Toya and Funka Bay.",
+                "highlights": [
+                  "Six-seater gondola about 10 minutes one way to the 1,000 m station",
+                  "Panoramas east to Mount Yotei and over Lake Toya, Mount Usu and Funka Bay",
+                  "Summer-only operation with separate seasonal fares; weather can suspend service"
+                ],
+                "notes": "Summer gondola operation is seasonal, not year-round: the posted 2026 calendar ran July 18–October 12 with regular days 09:00–16:30 (last ascent 16:00, last descent 16:30) and marked dates 09:00–18:30 (last ascent 18:00, last descent 18:30); that 2026 season has ended, so check the official calendar for the next season's dates and hours. Hours and operation can change with weather, sunset or inclement conditions, and service may be suspended in bad weather. Official summer fares are adult round trip ¥1,700 and one-way ¥1,050; elementary school children ¥850 round trip / ¥530 one-way; preschool children free; group (10+) and disability discounts are separate, and winter gondola/lift tickets are a separate product not included here. At the summit station there is an observation square and trailhead for a roughly 2-hour round-trip hike (uphill last ascent 14:15 for hikers returning by gondola); the summit station to the observation deck is not wheelchair accessible and the gondola entrance is 58 cm wide. From JR Niseko Station it is about 10 minutes by bus or taxi, and the ski area has 800 free parking spaces; parking and access are not included in the gondola fare.",
+                "notesJa": "サマーゴンドラは通年ではなく季節運航です。掲載されている2026年のカレンダーでは7月18日〜10月12日が営業期間で、通常日は9:00〜16:30（上り最終16:00／下り最終16:30）、一部の日は9:00〜18:30（上り最終18:00／下り最終18:30）でした。2026年シーズンは終了しているため、次のシーズンの営業日程・時間は公式カレンダーで確認してください。天候や日没、荒天時には運行時間が変更・運休となる場合があります。公式の料金は大人往復1,700円・片道1,050円、小学生往復850円・片道530円、未就学児無料で、10名以上の団体割引や障がい者割引は別です。冬のゴンドラ・リフト券は別商品で、この料金に含まれません。山頂駅には展望広場と登山道入口があり、ゴンドラを利用した往復約2時間の軽登山も可能です（下山にゴンドラを使う場合の上り最終は14:15）。山頂駅から展望台へは車椅子では行けず、ゴンドラ入口幅は58cmです。JRニセコ駅からバスまたはタクシーで約10分、スキー場には無料駐車場が800台分あります（駐車場・アクセスは乗車料金に含まれません）。",
+                "parking": "Free parking for about 800 cars at Niseko Annupuri International Ski Area.",
+                "parkingJa": "ニセコアンヌプリ国際スキー場に無料駐車場が約800台分あります。",
+                "openingHours": "Summer gondola operates seasonally, not year-round. Posted 2026 calendar: July 18–October 12; regular days 09:00–16:30 (last ascent 16:00 / last descent 16:30), marked dates 09:00–18:30 (last ascent 18:00 / last descent 18:30); closed outside operating days. The 2026 season has ended; check the official calendar for next season. Hours may change with weather and sunset.",
+                "openingHoursJa": "サマーゴンドラは季節運航で通年ではありません。掲載の2026年カレンダーは7月18日〜10月12日、通常日9:00〜16:30（上り最終16:00／下り最終16:30）、一部の日9:00〜18:30（上り最終18:00／下り最終18:30）、営業日以外は運休。2026年シーズンは終了しており、次シーズンは公式カレンダーを確認してください。天候や日没で時間が変更となる場合があります。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://annupuri.info/gondola/"
+                },
+                "content": {
+                  "en": {
+                    "name": "Niseko Annupuri Gondola",
+                    "description": "A seasonal six-seater summer gondola at Niseko Annupuri International Ski Area, rising about 10 minutes one way to a 1,000-metre viewpoint with views of Mount Yotei, Lake Toya and Funka Bay.",
+                    "highlights": [
+                      "Six-seater gondola about 10 minutes one way to the 1,000 m station",
+                      "Panoramas east to Mount Yotei and over Lake Toya, Mount Usu and Funka Bay",
+                      "Summer-only operation with separate seasonal fares; weather can suspend service"
+                    ],
+                    "notes": "Summer gondola operation is seasonal, not year-round: the posted 2026 calendar ran July 18–October 12 with regular days 09:00–16:30 (last ascent 16:00, last descent 16:30) and marked dates 09:00–18:30 (last ascent 18:00, last descent 18:30); that 2026 season has ended, so check the official calendar for the next season's dates and hours. Hours and operation can change with weather, sunset or inclement conditions, and service may be suspended in bad weather. Official summer fares are adult round trip ¥1,700 and one-way ¥1,050; elementary school children ¥850 round trip / ¥530 one-way; preschool children free; group (10+) and disability discounts are separate, and winter gondola/lift tickets are a separate product not included here. At the summit station there is an observation square and trailhead for a roughly 2-hour round-trip hike (uphill last ascent 14:15 for hikers returning by gondola); the summit station to the observation deck is not wheelchair accessible and the gondola entrance is 58 cm wide. From JR Niseko Station it is about 10 minutes by bus or taxi, and the ski area has 800 free parking spaces; parking and access are not included in the gondola fare.",
+                    "parking": "Free parking for about 800 cars at Niseko Annupuri International Ski Area.",
+                    "openingHours": "Summer gondola operates seasonally, not year-round. Posted 2026 calendar: July 18–October 12; regular days 09:00–16:30 (last ascent 16:00 / last descent 16:30), marked dates 09:00–18:30 (last ascent 18:00 / last descent 18:30); closed outside operating days. The 2026 season has ended; check the official calendar for next season. Hours may change with weather and sunset."
+                  },
+                  "ja": {
+                    "name": "ニセコアンヌプリゴンドラ",
+                    "description": "ニセコアンヌプリ国際スキー場の夏期限定6人乗りゴンドラ。片道約10分で標高1,000m地点へ上がり、羊蹄山や洞爺湖、有珠山、噴火湾などの展望を楽しめます。",
+                    "highlights": [
+                      "6人乗りゴンドラで片道約10分、標高1,000mの山頂駅へ",
+                      "東に羊蹄山、眼下に洞爺湖・有珠山・噴火湾の眺望",
+                      "夏期限定運航・季節料金で、荒天時は運休の場合あり"
+                    ],
+                    "notes": "サマーゴンドラは通年ではなく季節運航です。掲載されている2026年のカレンダーでは7月18日〜10月12日が営業期間で、通常日は9:00〜16:30（上り最終16:00／下り最終16:30）、一部の日は9:00〜18:30（上り最終18:00／下り最終18:30）でした。2026年シーズンは終了しているため、次のシーズンの営業日程・時間は公式カレンダーで確認してください。天候や日没、荒天時には運行時間が変更・運休となる場合があります。公式の料金は大人往復1,700円・片道1,050円、小学生往復850円・片道530円、未就学児無料で、10名以上の団体割引や障がい者割引は別です。冬のゴンドラ・リフト券は別商品で、この料金に含まれません。山頂駅には展望広場と登山道入口があり、ゴンドラを利用した往復約2時間の軽登山も可能です（下山にゴンドラを使う場合の上り最終は14:15）。山頂駅から展望台へは車椅子では行けず、ゴンドラ入口幅は58cmです。JRニセコ駅からバスまたはタクシーで約10分、スキー場には無料駐車場が800台分あります（駐車場・アクセスは乗車料金に含まれません）。",
+                    "parking": "ニセコアンヌプリ国際スキー場に無料駐車場が約800台分あります。",
+                    "openingHours": "サマーゴンドラは季節運航で通年ではありません。掲載の2026年カレンダーは7月18日〜10月12日、通常日9:00〜16:30（上り最終16:00／下り最終16:30）、一部の日9:00〜18:30（上り最終18:00／下り最終18:30）、営業日以外は運休。2026年シーズンは終了しており、次シーズンは公式カレンダーを確認してください。天候や日没で時間が変更となる場合があります。"
+                  }
+                },
+                "officialWebsite": "https://annupuri.info/gondola/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Annupuri_Gondola_-_Jumbo_1st_Quad_Lift_-_Dream_1st_Quad_Lift.jpg/1280px-Annupuri_Gondola_-_Jumbo_1st_Quad_Lift_-_Dream_1st_Quad_Lift.jpg",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Annupuri_Gondola_-_Jumbo_1st_Quad_Lift_-_Dream_1st_Quad_Lift.jpg/1280px-Annupuri_Gondola_-_Jumbo_1st_Quad_Lift_-_Dream_1st_Quad_Lift.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY-SA 4.0",
+                  "attribution": "Excellent moniteur de ski, CC BY-SA 4.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Annupuri_Gondola_-_Jumbo_1st_Quad_Lift_-_Dream_1st_Quad_Lift.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1,
+                  "max": 2
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Official gondola ride is about 10 minutes each way; editorial estimate adds time for the observation square, and optional hiking adds about 2 hours."
+                },
+                "walkingMin": 30,
+                "walkingIntensity": "medium",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for walking around the summit observation area; the optional hiking trail adds roughly 2 hours round trip."
+                },
+                "indoorPercent": 20,
+                "comfort": {
+                  "heatTolerance": 7,
+                  "rainFriendly": 4,
+                  "walkingIntensity": 3
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Enclosed gondola cabin but open summit viewpoint and trails; weather and visibility strongly affect the visit."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "high",
+                "ratings": {
+                  "overall": 8.6,
+                  "couple": 8.8,
+                  "summer": 9,
+                  "winter": 7.2,
+                  "rain": 4.8,
+                  "food": 4,
+                  "photography": 9.2,
+                  "relaxation": 8.4,
+                  "value": 8.4,
+                  "uniqueness": 8.6
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 6.5,
+                  "summer": 9.2,
+                  "autumn": 8.6,
+                  "winter": 5.5
+                },
+                "bestMonths": [7, 8, 9, 10],
+                "bestSeason": "Summer & Autumn",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Summer gondola operates roughly mid-July to mid-October, with green mountain views in summer and autumn colours later; winter ski lifts use separate tickets."
+                },
+                "status": "published",
+                "addedAt": "2026-12-17",
+                "admission": {
+                  "state": "variable_price",
+                  "provenance": "verified_source",
+                  "reasonCode": "seasonal_pricing",
+                  "cost": {
+                    "kind": "bounded",
+                    "min": 1050,
+                    "max": 1700
+                  },
+                  "scope": "general_entry",
+                  "basis": "Official Annupuri summer gondola page (checked 2026-12-17; posted 2026 season July 18–October 12) lists adult round-trip fare ¥1,700 and adult one-way fare ¥1,050; elementary school child ¥850 round trip / ¥530 one-way; preschool free; group and disability discounts are separate. This is a seasonal summer product, not a year-round admission fee; winter gondola and lift tickets are separate and excluded.",
+                  "sourceUrls": ["https://annupuri.info/gondola/"],
+                  "checkedAt": "2026-12-17",
+                  "reviewIntervalMonths": 3
+                },
+                "localTransport": {
+                  "kind": "unavailable",
+                  "reason": "fare_not_found",
+                  "detail": "Official Niseko Annupuri access page states the ski area is about 10 minutes by bus or taxi from JR Niseko Station, with about 800 free parking spaces at the ski area; no local bus fare or walking route/time is published there, so local transport is unavailable."
+                },
+                "relationships": {
+                  "parentDestinationId": "niseko-town",
+                  "nearbyDestinationIds": [
+                    "niseko-town",
+                    "niseko-shakotan-otaru-kaigan",
+                    "otaru-city",
+                    "sapporo-city"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-17",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-17",
+                  "freshness": "current",
+                  "changeSummary": "KAI-523: added Niseko Annupuri Gondola as a Niseko Town summer scenic ride with verified seasonal calendar, variable seasonal adult fare, station access and weather caveats.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://annupuri.info/gondola/",
+                      "title": "Niseko Annupuri summer gondola official page",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://annupuri.info/en/gondola/",
+                      "title": "Niseko Annupuri summer gondola: English page",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://annupuri.info/activities/",
+                      "title": "Niseko Annupuri summer activities",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://annupuri.info/en/",
+                      "title": "Niseko Annupuri: access",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://annupuri.info/lift-tickets/",
+                      "title": "Niseko Annupuri: winter lift ticket prices",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%BB%E3%82%B3%E3%82%A2%E3%83%B3%E3%83%8C%E3%83%97%E3%83%AA",
+                      "title": "Japanese Wikipedia: ニセコアンヌプリ",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://commons.wikimedia.org/wiki/File:Annupuri_Gondola_-_Jumbo_1st_Quad_Lift_-_Dream_1st_Quad_Lift.jpg",
+                      "title": "Wikimedia Commons: Annupuri Gondola",
+                      "accessedAt": "2026-12-17"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://annupuri.info/gondola/",
+                        "title": "Niseko Annupuri summer gondola official page",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://annupuri.info/en/gondola/",
+                        "title": "Niseko Annupuri summer gondola: English page",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://annupuri.info/gondola/",
+                        "title": "Niseko Annupuri summer gondola: calendar and fares",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://annupuri.info/activities/",
+                        "title": "Niseko Annupuri: summer activities and hiking",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://annupuri.info/en/",
+                        "title": "Niseko Annupuri: access",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://annupuri.info/lift-tickets/",
+                        "title": "Niseko Annupuri: winter lift tickets",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://annupuri.info/gondola/",
+                        "title": "Niseko Annupuri summer gondola: calendar and hours",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://annupuri.info/gondola/",
+                        "title": "Niseko Annupuri summer gondola: fares",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "official",
+                        "url": "https://annupuri.info/en/",
+                        "title": "Niseko Annupuri: address 485 Niseko, Niseko-cho",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "manual",
+                        "url": "https://www.openstreetmap.org/?mlat=42.850048&mlon=140.649447#map=17/42.850048/140.649447",
+                        "title": "OpenStreetMap coordinates for ニセコアンヌプリスキー場",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "localTransport": [
+                      {
+                        "type": "official",
+                        "url": "https://annupuri.info/en/",
+                        "title": "Niseko Annupuri: access from JR Niseko Station",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.2,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1179
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,339 @@
+{
+  "id": "furano-cheese-factory",
+  "name": "Furano Cheese Factory",
+  "nameJa": "富良野チーズ工房",
+  "aliases": [
+    "富良野チーズ工房",
+    "ふらのちーずこうぼう",
+    "Furano Cheese Kobo",
+    "Furano Cheese Workshop",
+    "Furano Cheese Factory"
+  ],
+  "prefecture": "Hokkaido",
+  "region": "Hokkaido",
+  "kind": "shopping",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Hokkaido:furano",
+  "coordinates": {
+    "lat": 43.320668,
+    "lng": 142.377185
+  },
+  "categories": ["Food", "Craft", "Workshop", "Dairy", "Family"],
+  "tags": [
+    "Furano Cheese Factory",
+    "富良野チーズ工房",
+    "Furano",
+    "Hokkaido",
+    "Cheese",
+    "Dairy",
+    "Craft",
+    "Workshop",
+    "Family"
+  ],
+  "description": "A free-admission cheese factory and visitor facility in the hills outside central Furano, where visitors can watch cheese production through glass, shop and taste dairy products, and book paid hands-on butter, ice cream or cheese workshops.",
+  "highlights": [
+    "Watch cheese-making and aging rooms through glass; free admission and parking",
+    "Paid hands-on butter, ice cream and cheese workshops (online booking at least 4 days ahead)",
+    "Seasonal hours: 09:00–17:00 April–October, 09:00–16:00 November–March"
+  ],
+  "notes": "The official site lists admission and parking as free (入館料・駐車場無料; about 120 parking spaces). Hours are 09:00–17:00 from April 1 to October 31 and 09:00–16:00 from November 1 to March 31; the pizza workshop runs 10:30–16:00. Closures posted are December 31–January 3, Mondays in January and February, and a planned machine-maintenance closure in the second week of November, so check the latest notices. The cheese factory has glass viewing of production and aging rooms, a second-floor direct-sale corner with tastings, a cow-milking model and cheese-history displays. Hands-on butter, ice cream and cheese workshops are paid and require an online reservation at least four days in advance (one to three days ahead is not accepted); same-day participation is possible only if space remains, and same-day cancellation incurs a 100% cancellation fee. Some adjacent workshops and cafés have their own seasonal hours or closures, so check notices. From JR Furano Station the factory is about 3.4 km: about 9 minutes by taxi or car, about 25 minutes by bicycle, and there is free parking for 120 cars; winter parking and paths can be icy or snowy.",
+  "notesJa": "公式サイトでは入館料と駐車場が無料（駐車場約120台）と案内されています。営業時間は4月1日〜10月31日が9:00〜17:00、11月1日〜3月31日が9:00〜16:00で、ピッツァ工房は10:30〜16:00です。休業日は12月31日〜1月3日、1月・2月の毎週月曜日、11月第2週の機械整備休業予定で、最新のお知らせを確認してください。チーズ工房ではガラス越しに製造室・熟成庫を見学でき、2階の直販コーナーには試食コーナーがあり、乳搾り模型やチーズの歴史コーナーもあります。バター・アイス・チーズの手作り体験は別料金で、原則ネット予約が必要です（4日前までの予約、1〜3日前は受付不可）。当日に空きがあるコースのみ当日参加可能で、当日キャンセルは100%のキャンセル料がかかります。併設のアイスミルク工房やピッツァ工房は季節営業・独自の時間帯の場合があるため、最新情報を確認してください。JR富良野駅から約3.4kmで、タクシー・自家用車で約9分、自転車で約25分、無料駐車場は120台分あります。冬は駐車場や通路が凍結・積雪することがあります。",
+  "parking": "Free on-site parking for about 120 cars; winter parking and walkways can be icy or snow-covered.",
+  "parkingJa": "無料駐車場（約120台）があります。冬は駐車場や通路が凍結・積雪することがあります。",
+  "openingHours": "April 1–October 31 09:00–17:00; November 1–March 31 09:00–16:00; pizza workshop 10:30–16:00. Closed December 31–January 3 and Mondays in January–February; a machine-maintenance closure is planned in the second week of November; check official notices for changes.",
+  "openingHoursJa": "4月1日〜10月31日 9:00〜17:00、11月1日〜3月31日 9:00〜16:00（ピッツァ工房は10:30〜16:00）。12月31日〜1月3日と1〜2月の毎週月曜日休業、11月第2週は機械整備休業予定。変更は公式のお知らせを確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.furano-cheese.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Furano Cheese Factory",
+      "description": "A free-admission cheese factory and visitor facility in the hills outside central Furano, where visitors can watch cheese production through glass, shop and taste dairy products, and book paid hands-on butter, ice cream or cheese workshops.",
+      "highlights": [
+        "Watch cheese-making and aging rooms through glass; free admission and parking",
+        "Paid hands-on butter, ice cream and cheese workshops (online booking at least 4 days ahead)",
+        "Seasonal hours: 09:00–17:00 April–October, 09:00–16:00 November–March"
+      ],
+      "notes": "The official site lists admission and parking as free (入館料・駐車場無料; about 120 parking spaces). Hours are 09:00–17:00 from April 1 to October 31 and 09:00–16:00 from November 1 to March 31; the pizza workshop runs 10:30–16:00. Closures posted are December 31–January 3, Mondays in January and February, and a planned machine-maintenance closure in the second week of November, so check the latest notices. The cheese factory has glass viewing of production and aging rooms, a second-floor direct-sale corner with tastings, a cow-milking model and cheese-history displays. Hands-on butter, ice cream and cheese workshops are paid and require an online reservation at least four days in advance (one to three days ahead is not accepted); same-day participation is possible only if space remains, and same-day cancellation incurs a 100% cancellation fee. Some adjacent workshops and cafés have their own seasonal hours or closures, so check notices. From JR Furano Station the factory is about 3.4 km: about 9 minutes by taxi or car, about 25 minutes by bicycle, and there is free parking for 120 cars; winter parking and paths can be icy or snowy.",
+      "parking": "Free on-site parking for about 120 cars; winter parking and walkways can be icy or snow-covered.",
+      "openingHours": "April 1–October 31 09:00–17:00; November 1–March 31 09:00–16:00; pizza workshop 10:30–16:00. Closed December 31–January 3 and Mondays in January–February; a machine-maintenance closure is planned in the second week of November; check official notices for changes."
+    },
+    "ja": {
+      "name": "富良野チーズ工房",
+      "description": "富良野市街から丘陵を上がった場所にある入館無料のチーズ工房。ガラス越しの製造室・熟成庫見学、直販コーナーでの試食・買い物、有料のバター・アイス・チーズ手作り体験が楽しめます。",
+      "highlights": [
+        "入館料・駐車場無料で、ガラス越しにチーズの製造室・熟成庫を見学",
+        "有料のバター・アイス・チーズ手作り体験（4日前までにネット予約）",
+        "営業時間は4〜10月9:00〜17:00、11〜3月9:00〜16:00"
+      ],
+      "notes": "公式サイトでは入館料と駐車場が無料（駐車場約120台）と案内されています。営業時間は4月1日〜10月31日が9:00〜17:00、11月1日〜3月31日が9:00〜16:00で、ピッツァ工房は10:30〜16:00です。休業日は12月31日〜1月3日、1月・2月の毎週月曜日、11月第2週の機械整備休業予定で、最新のお知らせを確認してください。チーズ工房ではガラス越しに製造室・熟成庫を見学でき、2階の直販コーナーには試食コーナーがあり、乳搾り模型やチーズの歴史コーナーもあります。バター・アイス・チーズの手作り体験は別料金で、原則ネット予約が必要です（4日前までの予約、1〜3日前は受付不可）。当日に空きがあるコースのみ当日参加可能で、当日キャンセルは100%のキャンセル料がかかります。併設のアイスミルク工房やピッツァ工房は季節営業・独自の時間帯の場合があるため、最新情報を確認してください。JR富良野駅から約3.4kmで、タクシー・自家用車で約9分、自転車で約25分、無料駐車場は120台分あります。冬は駐車場や通路が凍結・積雪することがあります。",
+      "parking": "無料駐車場（約120台）があります。冬は駐車場や通路が凍結・積雪することがあります。",
+      "openingHours": "4月1日〜10月31日 9:00〜17:00、11月1日〜3月31日 9:00〜16:00（ピッツァ工房は10:30〜16:00）。12月31日〜1月3日と1〜2月の毎週月曜日休業、11月第2週は機械整備休業予定。変更は公式のお知らせを確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.furano-cheese.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Wine_Cheddar_Brand_of_Furano_Cheese_-_Cheese_Factory_-_Furano_-_Hokkaido_-_Japan_%2848012225498%29.jpg/1280px-Wine_Cheddar_Brand_of_Furano_Cheese_-_Cheese_Factory_-_Furano_-_Hokkaido_-_Japan_%2848012225498%29.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Wine_Cheddar_Brand_of_Furano_Cheese_-_Cheese_Factory_-_Furano_-_Hokkaido_-_Japan_%2848012225498%29.jpg/1280px-Wine_Cheddar_Brand_of_Furano_Cheese_-_Cheese_Factory_-_Furano_-_Hokkaido_-_Japan_%2848012225498%29.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "attribution": "Adam Jones, CC BY-SA 2.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wine_Cheddar_Brand_of_Furano_Cheese_-_Cheese_Factory_-_Furano_-_Hokkaido_-_Japan_(48012225498).jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the viewing corridor, shop and tasting corner; add workshop time if booked."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking through the factory viewing areas, shop and adjacent workshop buildings."
+  },
+  "indoorPercent": 85,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 8,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Mostly indoor factory, shop and workshop buildings with short outdoor walks between facilities."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.4,
+    "summer": 8.6,
+    "winter": 8.2,
+    "rain": 8,
+    "food": 8.8,
+    "photography": 8,
+    "relaxation": 8.2,
+    "value": 9,
+    "uniqueness": 8.4
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.3,
+    "summer": 8.7,
+    "autumn": 8.6,
+    "winter": 8
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Open year-round with shorter winter hours; summer and autumn are busiest, while winter visits can combine with nearby ski stays."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_free",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "scope": "general_entry",
+    "basis": "Official Furano Cheese Factory site states free admission (入館料 無料) and parking as free (about 120 spaces); hands-on workshops and café/shop purchases are separate optional extras.",
+    "sourceUrls": [
+      "https://www.furano-cheese.jp/",
+      "https://www.furano-cheese.jp/html/access.html",
+      "https://www.furano-cheese.jp/html/taiken.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Hands-on butter, ice cream or cheese workshop (paid; online reservation required at least 4 days ahead)",
+        "sourceUrl": "https://www.furano-cheese.jp/html/taiken.html"
+      },
+      {
+        "name": "Café, pizza and shop purchases (prices vary)",
+        "sourceUrl": "https://www.furano-cheese.jp/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Official access page places Furano Cheese Factory about 3.4 km from JR Furano Station: about 9 minutes by taxi or car and about 25 minutes by bicycle, with free parking for 120 cars. No walking time or local public bus fare to the factory is published on the official access page, so local transport is unavailable."
+  },
+  "relationships": {
+    "parentDestinationId": "furano-city",
+    "nearbyDestinationIds": [
+      "furano-city",
+      "farm-tomita",
+      "biei-town",
+      "asahikawa-city"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-523: added Furano Cheese Factory as a Furano City food/craft sight with verified seasonal hours and closures, free admission/parking, paid workshop scope and access caveats.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.furano-cheese.jp/",
+        "title": "Furano Cheese Factory official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.furano-cheese.jp/html/access.html",
+        "title": "Furano Cheese Factory: access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.furano-cheese.jp/html/taiken.html",
+        "title": "Furano Cheese Factory: hands-on workshop",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.furano-cheese.jp/html/koubou.html",
+        "title": "Furano Cheese Factory: cheese factory",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Wine_Cheddar_Brand_of_Furano_Cheese_-_Cheese_Factory_-_Furano_-_Hokkaido_-_Japan_(48012225498).jpg",
+        "title": "Wikimedia Commons: Furano Cheese",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.furano-cheese.jp/",
+          "title": "Furano Cheese Factory official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.furano-cheese.jp/html/koubou.html",
+          "title": "Furano Cheese Factory: cheese factory",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.furano-cheese.jp/",
+          "title": "Furano Cheese Factory official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.furano-cheese.jp/html/access.html",
+          "title": "Furano Cheese Factory: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.furano-cheese.jp/html/taiken.html",
+          "title": "Furano Cheese Factory: hands-on workshop",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.furano-cheese.jp/",
+          "title": "Furano Cheese Factory official site",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.furano-cheese.jp/",
+          "title": "Furano Cheese Factory official site: free admission and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.furano-cheese.jp/html/taiken.html",
+          "title": "Furano Cheese Factory: paid workshop bookings",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.furano-cheese.jp/html/access.html",
+          "title": "Furano Cheese Factory: address 富良野市中五区",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=43.320668&mlon=142.377185#map=17/43.320668/142.377185",
+          "title": "OpenStreetMap coordinates for 富良野チーズ工房",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.furano-cheese.jp/html/access.html",
+          "title": "Furano Cheese Factory: access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

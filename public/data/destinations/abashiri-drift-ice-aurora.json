@@ -1,0 +1,354 @@
+{
+  "id": "abashiri-drift-ice-aurora",
+  "name": "Abashiri Drift Ice Sightseeing Icebreaker Aurora",
+  "nameJa": "網走流氷観光砕氷船おーろら",
+  "aliases": [
+    "網走流氷観光砕氷船おーろら",
+    "おーろら",
+    "あばしりりゅうひょうかんこうさいひょうせんおーろら",
+    "Aurora",
+    "Aurora Icebreaker",
+    "Abashiri Aurora",
+    "Icebreaker Aurora",
+    "Aurora Cruise Abashiri"
+  ],
+  "prefecture": "Hokkaido",
+  "region": "Hokkaido",
+  "kind": "cruise",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Hokkaido:abashiri",
+  "coordinates": {
+    "lat": 44.02206,
+    "lng": 144.273907
+  },
+  "categories": ["Cruise", "Scenic Ride", "Winter", "Nature", "Photography"],
+  "tags": [
+    "Abashiri Drift Ice Sightseeing Icebreaker Aurora",
+    "網走流氷観光砕氷船おーろら",
+    "Abashiri",
+    "Hokkaido",
+    "Aurora",
+    "Icebreaker",
+    "Drift Ice",
+    "Okhotsk",
+    "Winter",
+    "Cruise"
+  ],
+  "description": "Seasonal drift-ice sightseeing icebreaker sailings from Abashiri's Okhotsk coast, cruising from the Roadside Station Ryuhyo Kaido Abashiri boarding point in winter aboard the large icebreaker Aurora.",
+  "highlights": [
+    "Seasonal sailings, posted January 20–March 31, from the Ryuhyo Kaido Abashiri boarding point",
+    "About 1-hour large-ship cruise (small Aurora 3 offshore route about 2 hours, March planned)",
+    "Drift ice, sea eagles and seals may be seen, but drift ice and wildlife are not guaranteed"
+  ],
+  "notes": "The Aurora operates only in the drift-ice season, with the official price/schedule page posting January 20–March 31 for the large ship (about 1 hour) and a March-planned offshore route for the smaller Aurora 3 (about 2 hours); there is no year-round service. Departures vary by date and include irregular sailings, and boarding is at the Roadside Station Ryuhyo Kaido Abashiri (道の駅「流氷街道網走」) boarding point, separate from the Abashiri Prison Museum. The operator decides whether to sail about 1 hour before departure and does not contact booked passengers individually, so check the day's operation status yourself. Weather, sea conditions, vessel faults or official instructions can cancel a sailing; operator cancellations are refunded in full for the fare, but transport, lodging and other incidental costs are not compensated, and routes or durations may change even after departure. Customer cancellations are free until 23:59 the day before and 100% from 00:00 on the day; missed boarding is not refunded. Boarding procedures close 20 minutes before departure (reception closes 5 minutes before). Drift ice is a natural phenomenon and is not guaranteed; when there is no drift ice the large ship becomes a marine cruise toward Cape Notoro and the small offshore boat is cancelled. The sea can be rough and decks are cold (-10 to 0°C or lower at sea), motion-sickness medicine is not sold on board, and reservations are recommended though not strictly required if space remains. Parking at the Roadside Station is free, and coin lockers are available on the first floor.",
+  "notesJa": "おーろらは流氷シーズンのみ運航し、公式の料金・時刻表ページでは大型船おーろらの運航期間を1月20日〜3月31日（所要約1時間）、小型船おーろら3の沖合航路を3月予定（所要約2時間）と案内しています。通年運航はありません。便は日付により変動し、不定期便もあります。乗船場所は道の駅「流氷街道網走」おーろら発着場で、博物館 網走監獄とは別の場所です。運航可否は出航の概ね1時間前に判断されますが、予約者への個別連絡はないため、当日はご自身で運航状況を確認してください。天候・海象・船舶故障・官公庁の指示などで欠航する場合があり、会社都合の欠航は乗船料金を全額返金しますが、現地までの交通費・宿泊費などは補償されません。出航後も船長の判断で航路変更や引き返し、運航時間短縮を行う場合があります。お客様都合のキャンセルは前日23:59まで無料、当日0:00以降は100%のキャンセル料がかかり、乗り遅れは返金されません。乗船手続きは出航20分前まで（受付は5分前に締切）です。流氷は自然現象のため必ず見られるとは限らず、流氷がない場合、大型船は能取岬までの海上遊覧となり、小型船おーろら3は運休します。船上やデッキは大変寒く（-10〜0℃程度、海上ではさらに冷え込む）、酔い止め薬の販売はありません。予約は定員に空きがあれば不要の場合もありますが、事前予約が確実です。道の駅の駐車場は無料で、1階にコインロッカーがあります。",
+  "parking": "Free parking at the Roadside Station Ryuhyo Kaido Abashiri; coin lockers are available on the first floor.",
+  "parkingJa": "道の駅「流氷街道網走」の駐車場は無料で、1階にコインロッカーがあります。",
+  "openingHours": "Seasonal operation only: posted schedule January 20–March 31 for the large Aurora (about 1 hour) and a March-planned offshore route for the small Aurora 3 (about 2 hours); departures vary by date and include irregular sailings. No year-round service; check the day's operation status.",
+  "openingHoursJa": "流氷シーズンのみの運航です。公式案内では大型船おーろらが1月20日〜3月31日（約1時間）、小型船おーろら3の沖合航路が3月予定（約2時間）。便は日付により変動し、不定期便もあります。通年運航はなく、当日の運航状況を確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.ms-aurora.com/abashiri/prices/"
+  },
+  "content": {
+    "en": {
+      "name": "Abashiri Drift Ice Sightseeing Icebreaker Aurora",
+      "description": "Seasonal drift-ice sightseeing icebreaker sailings from Abashiri's Okhotsk coast, cruising from the Roadside Station Ryuhyo Kaido Abashiri boarding point in winter aboard the large icebreaker Aurora.",
+      "highlights": [
+        "Seasonal sailings, posted January 20–March 31, from the Ryuhyo Kaido Abashiri boarding point",
+        "About 1-hour large-ship cruise (small Aurora 3 offshore route about 2 hours, March planned)",
+        "Drift ice, sea eagles and seals may be seen, but drift ice and wildlife are not guaranteed"
+      ],
+      "notes": "The Aurora operates only in the drift-ice season, with the official price/schedule page posting January 20–March 31 for the large ship (about 1 hour) and a March-planned offshore route for the smaller Aurora 3 (about 2 hours); there is no year-round service. Departures vary by date and include irregular sailings, and boarding is at the Roadside Station Ryuhyo Kaido Abashiri (道の駅「流氷街道網走」) boarding point, separate from the Abashiri Prison Museum. The operator decides whether to sail about 1 hour before departure and does not contact booked passengers individually, so check the day's operation status yourself. Weather, sea conditions, vessel faults or official instructions can cancel a sailing; operator cancellations are refunded in full for the fare, but transport, lodging and other incidental costs are not compensated, and routes or durations may change even after departure. Customer cancellations are free until 23:59 the day before and 100% from 00:00 on the day; missed boarding is not refunded. Boarding procedures close 20 minutes before departure (reception closes 5 minutes before). Drift ice is a natural phenomenon and is not guaranteed; when there is no drift ice the large ship becomes a marine cruise toward Cape Notoro and the small offshore boat is cancelled. The sea can be rough and decks are cold (-10 to 0°C or lower at sea), motion-sickness medicine is not sold on board, and reservations are recommended though not strictly required if space remains. Parking at the Roadside Station is free, and coin lockers are available on the first floor.",
+      "parking": "Free parking at the Roadside Station Ryuhyo Kaido Abashiri; coin lockers are available on the first floor.",
+      "openingHours": "Seasonal operation only: posted schedule January 20–March 31 for the large Aurora (about 1 hour) and a March-planned offshore route for the small Aurora 3 (about 2 hours); departures vary by date and include irregular sailings. No year-round service; check the day's operation status."
+    },
+    "ja": {
+      "name": "網走流氷観光砕氷船おーろら",
+      "description": "オホーツク海の流氷を間近で楽しむ冬季限定の観光砕氷船。道の駅「流氷街道網走」おーろら発着場から大型砕氷船おーろらなどで流氷帯を目指します。",
+      "highlights": [
+        "公式案内の運航期間は1月20日〜3月31日、道の駅「流氷街道網走」発着場から乗船",
+        "大型船は約1時間、小型船おーろら3の沖合航路は約2時間（3月予定）",
+        "流氷や野生動物は自然相手で、必ず見られる保証はなし"
+      ],
+      "notes": "おーろらは流氷シーズンのみ運航し、公式の料金・時刻表ページでは大型船おーろらの運航期間を1月20日〜3月31日（所要約1時間）、小型船おーろら3の沖合航路を3月予定（所要約2時間）と案内しています。通年運航はありません。便は日付により変動し、不定期便もあります。乗船場所は道の駅「流氷街道網走」おーろら発着場で、博物館 網走監獄とは別の場所です。運航可否は出航の概ね1時間前に判断されますが、予約者への個別連絡はないため、当日はご自身で運航状況を確認してください。天候・海象・船舶故障・官公庁の指示などで欠航する場合があり、会社都合の欠航は乗船料金を全額返金しますが、現地までの交通費・宿泊費などは補償されません。出航後も船長の判断で航路変更や引き返し、運航時間短縮を行う場合があります。お客様都合のキャンセルは前日23:59まで無料、当日0:00以降は100%のキャンセル料がかかり、乗り遅れは返金されません。乗船手続きは出航20分前まで（受付は5分前に締切）です。流氷は自然現象のため必ず見られるとは限らず、流氷がない場合、大型船は能取岬までの海上遊覧となり、小型船おーろら3は運休します。船上やデッキは大変寒く（-10〜0℃程度、海上ではさらに冷え込む）、酔い止め薬の販売はありません。予約は定員に空きがあれば不要の場合もありますが、事前予約が確実です。道の駅の駐車場は無料で、1階にコインロッカーがあります。",
+      "parking": "道の駅「流氷街道網走」の駐車場は無料で、1階にコインロッカーがあります。",
+      "openingHours": "流氷シーズンのみの運航です。公式案内では大型船おーろらが1月20日〜3月31日（約1時間）、小型船おーろら3の沖合航路が3月予定（約2時間）。便は日付により変動し、不定期便もあります。通年運航はなく、当日の運航状況を確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.ms-aurora.com/abashiri/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Aurora01.JPG/1280px-Aurora01.JPG",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Aurora01.JPG/1280px-Aurora01.JPG",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "attribution": "221.20, Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aurora01.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Official cruise durations are about 1 hour for the large Aurora and about 2 hours for the small Aurora 3 offshore route, plus boarding and buffer time."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking at the boarding point, ship decks and stairs, excluding the cruise duration."
+  },
+  "indoorPercent": 55,
+  "comfort": {
+    "heatTolerance": 2,
+    "rainFriendly": 4,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Winter maritime cruise with heated cabins but cold open decks and possible rough seas."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.4,
+    "couple": 8.2,
+    "summer": 4.5,
+    "winter": 9.4,
+    "rain": 4,
+    "food": 4,
+    "photography": 9.2,
+    "relaxation": 7.6,
+    "value": 7.8,
+    "uniqueness": 9.5
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 6,
+    "summer": 3,
+    "autumn": 4,
+    "winter": 10
+  },
+  "bestMonths": [1, 2, 3],
+  "bestSeason": "Winter",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Winter drift-ice season only; posted operations run from late January through March."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "seasonal_pricing",
+    "cost": {
+      "kind": "bounded",
+      "min": 7000,
+      "max": 7000
+    },
+    "scope": "general_entry",
+    "basis": "Official Aurora price page (checked 2026-12-17) shows seasonal operation January 20–March 31 and lists the ordinary adult (junior high school and older) large-ship Aurora fare at ¥7,000 tax included; elementary school children ¥3,500; a ¥500 special seat is optional; the separate small Aurora 3 offshore-route adult fare is ¥9,800. Prices are seasonal and not a year-round admission fee.",
+    "sourceUrls": ["https://www.ms-aurora.com/abashiri/prices/"],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 3,
+    "optionalPaidComponents": [
+      {
+        "name": "Large-ship Aurora special seat (first-come on board, ¥500; no advance reservation)",
+        "price": 500,
+        "sourceUrl": "https://www.ms-aurora.com/abashiri/faq/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Aurora boards at the Roadside Station Ryuhyo Kaido Abashiri (道の駅「流氷街道網走」) boarding point; the official access page lists about 10 minutes by bus from JR Abashiri Station and about 8 minutes by car or taxi (about 5 minutes by car from the station), but publishes no single local bus fare, so local transport is unavailable."
+  },
+  "relationships": {
+    "parentDestinationId": "abashiri-city",
+    "nearbyDestinationIds": [
+      "abashiri-city",
+      "abashiri-prison-museum",
+      "abashiri",
+      "shiretoko-national-park-hokkaido"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-523: added the seasonal Abashiri drift-ice icebreaker Aurora with the distinct Ryuhyo Kaido Abashiri boarding point, variable seasonal adult fare, weather/cancellation caveats and no year-round promise.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.ms-aurora.com/abashiri/",
+        "title": "Abashiri Drift Ice Sightseeing Icebreaker Aurora official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.ms-aurora.com/abashiri/prices/",
+        "title": "Aurora: fares and timetable",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.ms-aurora.com/abashiri/access/",
+        "title": "Aurora: access and boarding point",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.ms-aurora.com/abashiri/faq/",
+        "title": "Aurora: FAQ and weather/boarding notes",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.ms-aurora.com/abashiri/cancel/",
+        "title": "Aurora: cancellation and route-change policy",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B5%81%E6%B0%B7%E8%A6%B3%E5%85%89%E7%A0%95%E6%B0%B7%E8%88%B9%E3%81%8A%E3%83%BC%E3%82%8D%E3%82%89",
+        "title": "Japanese Wikipedia: 流氷観光砕氷船おーろら",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Aurora01.JPG",
+        "title": "Wikimedia Commons: Aurora icebreaker",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.ms-aurora.com/abashiri/",
+          "title": "Aurora official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.ms-aurora.com/abashiri/access/",
+          "title": "Aurora: access and boarding point",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.ms-aurora.com/abashiri/prices/",
+          "title": "Aurora: fares and timetable",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.ms-aurora.com/abashiri/faq/",
+          "title": "Aurora: FAQ",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.ms-aurora.com/abashiri/cancel/",
+          "title": "Aurora: cancellation policy",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.ms-aurora.com/abashiri/access/",
+          "title": "Aurora: access",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.ms-aurora.com/abashiri/prices/",
+          "title": "Aurora: fares and timetable",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.ms-aurora.com/abashiri/prices/",
+          "title": "Aurora: fares and timetable",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.ms-aurora.com/abashiri/faq/",
+          "title": "Aurora: special seat FAQ",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.ms-aurora.com/abashiri/access/",
+          "title": "Aurora: access map at Roadside Station Ryuhyo Kaido Abashiri",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=44.021939&mlon=144.274275#map=17/44.021939/144.274275",
+          "title": "OpenStreetMap coordinates for 道の駅 流氷街道網走",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.ms-aurora.com/abashiri/access/",
+          "title": "Aurora: access from JR Abashiri Station",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}
