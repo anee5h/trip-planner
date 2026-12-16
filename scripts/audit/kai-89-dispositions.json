@@ -1093,6 +1093,11 @@
       "category": "B",
       "action": "confidence-gated",
       "reason": "KAI-518 reviewed Zuiryu-ji's temple precinct comfort estimate alongside Kujukushima and Sun Messe Nichinan. The shared 7/5/3 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
+    },
+    "comfort:fd24d568919b": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-518 reviewed Kehi Jingu Shrine's open shrine-precinct comfort estimate alongside Horikawa Canal and Okama Crater. The shared 6/3/2 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
     }
   }
 }

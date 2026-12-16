@@ -72,7 +72,14 @@
     "See the seven centuries of Zen architecture"
   ],
   "collections": [],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": [
+      "fukui",
+      "takefu-knife-village",
+      "echizen-washi-village-papyrus-house",
+      "fukui-prefectural-dinosaur-museum"
+    ]
+  },
   "imageMetadata": {
     "source": "Wikimedia Commons / Wikipedia",
     "license": "CC-BY-SA / Public Domain",

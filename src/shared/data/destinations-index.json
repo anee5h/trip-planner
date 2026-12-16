@@ -16553,17 +16553,36 @@
       "confidence": "beta"
     },
     "collections": [],
-    "relationships": {},
+    "relationships": {
+      "featuredDestinationIds": [
+        "ichijodani-castle",
+        "yokokan-garden",
+        "fukui-city-history-museum",
+        "ichijodani-asakura-family-site-museum"
+      ],
+      "nearbyDestinationIds": [
+        "eiheiji-temple",
+        "fukui-prefectural-dinosaur-museum",
+        "tojinbo-cliffs-fukui",
+        "maruoka-castle-fukui",
+        "mikuni-port-fukui",
+        "echizen-matsushima-aquarium",
+        "echizen-washi-village-papyrus-house",
+        "takefu-knife-village",
+        "tsuruga-red-brick-warehouse",
+        "kehi-jingu-shrine"
+      ]
+    },
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Skyline_of_Fukui_City02.jpg",
     "weatherDependence": "moderate",
     "reservation": "None required",
     "parking": "Available on site",
     "walkingIntensity": "high",
-    "role": "standalone",
+    "role": "hub",
     "placeType": "destination",
     "ratingsSchemaVersion": 2,
     "recommendedVisitHours": {
-      "min": 5,
+      "min": 6,
       "max": 12
     },
     "officialWebsite": "https://www.fukuikankou.jp/",
@@ -16578,7 +16597,7 @@
       "method": "model",
       "modelVersion": "hub-window-model-v1",
       "confidence": "low",
-      "basis": "hub exploration window: importance standard, 0 children, metro=false"
+      "basis": "hub exploration window: importance standard, 4 children, metro=false"
     },
     "walkingMetadata": {
       "method": "model",
@@ -16630,7 +16649,8 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "municipalityId": "Fukui:fukui"
   },
   {
     "id": "fukuoka-art-museum",
@@ -52156,7 +52176,14 @@
         "sortOrder": 16
       }
     ],
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tojinbo-cliffs-fukui",
+        "mikuni-port-fukui",
+        "echizen-matsushima-aquarium",
+        "fukui"
+      ]
+    },
     "walkingIntensity": "medium",
     "role": "standalone",
     "placeType": "destination",
@@ -52217,7 +52244,8 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
       "kind": "unavailable",
       "reason": "other"
-    }
+    },
+    "municipalityId": "Fukui:sakai"
   },
   {
     "id": "maruyama-park",
@@ -94882,7 +94910,11 @@
     ],
     "relationships": {
       "featuredDestinationIds": [],
-      "nearbyDestinationIds": []
+      "nearbyDestinationIds": [
+        "mikuni-port-fukui",
+        "maruoka-castle-fukui",
+        "echizen-matsushima-aquarium"
+      ]
     },
     "editorial": {
       "lifecycle": "approved",
@@ -176016,7 +176048,15 @@
         "sortOrder": 63
       }
     ],
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "fukui",
+      "nearbyDestinationIds": [
+        "fukui",
+        "ichijodani-asakura-family-site-museum",
+        "yokokan-garden",
+        "fukui-city-history-museum"
+      ]
+    },
     "content": {
       "en": {
         "name": "Ichijodani Castle (Asakura site)",
@@ -194120,7 +194160,14 @@
         "sortOrder": 21
       }
     ],
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tojinbo-cliffs-fukui",
+        "mikuni-port-fukui",
+        "echizen-matsushima-aquarium",
+        "fukui"
+      ]
+    },
     "content": {
       "en": {
         "name": "Echizen-Kaga Kaigan Quasi-National Park",
@@ -194335,7 +194382,13 @@
         "sortOrder": 22
       }
     ],
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tsuruga-red-brick-warehouse",
+        "kehi-jingu-shrine",
+        "fukui"
+      ]
+    },
     "content": {
       "en": {
         "name": "Wakasa Wan Quasi-National Park",
@@ -227546,7 +227599,13 @@
       "confidence": "beta"
     },
     "collections": [],
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": [
+        "eiheiji-temple",
+        "fukui",
+        "maruoka-castle-fukui"
+      ]
+    },
     "editorial": {
       "lifecycle": "approved",
       "freshness": "current",
@@ -244575,7 +244634,14 @@
       "See the seven centuries of Zen architecture"
     ],
     "collections": [],
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": [
+        "fukui",
+        "takefu-knife-village",
+        "echizen-washi-village-papyrus-house",
+        "fukui-prefectural-dinosaur-museum"
+      ]
+    },
     "imageMetadata": {
       "source": "Wikimedia Commons / Wikipedia",
       "license": "CC-BY-SA / Public Domain",
@@ -244695,7 +244761,13 @@
       "Pair with the Tojinbo cliffs & boat cruise"
     ],
     "collections": [],
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tojinbo-cliffs-fukui",
+        "maruoka-castle-fukui",
+        "echizen-matsushima-aquarium"
+      ]
+    },
     "imageMetadata": {
       "source": "Wikimedia Commons / Wikipedia",
       "license": "CC-BY-SA / Public Domain",
@@ -256522,6 +256594,2679 @@
     "scoreMetadata": {
       "state": "estimated",
       "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    }
+  },
+  {
+    "id": "yokokan-garden",
+    "name": "Yokokan Garden",
+    "nameJa": "養浩館庭園",
+    "aliases": [
+      "養浩館庭園",
+      "ようこうかんていえん",
+      "Yokokan Teien",
+      "名勝養浩館庭園",
+      "福井市養浩館庭園"
+    ],
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "kind": "garden",
+    "role": "poi",
+    "placeType": "destination",
+    "importance": "major",
+    "municipalityId": "Fukui:fukui",
+    "coordinates": {
+      "lat": 36.06845,
+      "lng": 136.224414
+    },
+    "categories": [
+      "Garden",
+      "History",
+      "Scenery",
+      "Walking",
+      "Photography"
+    ],
+    "tags": [
+      "Yokokan Garden",
+      "養浩館庭園",
+      "Fukui City",
+      "Fukui",
+      "Matsudaira Clan",
+      "Edo-period Garden",
+      "Place of Scenic Beauty",
+      "Japanese Garden",
+      "Koi Pond"
+    ],
+    "description": "An Edo-period pond garden in central Fukui City, once the villa of the Matsudaira lords of Fukui Domain and now a national Place of Scenic Beauty, with a sukiya-style pavilion set over the water.",
+    "highlights": [
+      "Pond-centered stroll garden with a sukiya-style pavilion built over the water",
+      "Views of the garden from the tatami rooms, as enjoyed by the Fukui lords",
+      "Seasonal blossoms, autumn foliage and snowy winter scenery close to Fukui Castle"
+    ],
+    "notes": "Opening hours are 09:00–19:00 from March 1 to November 5 and 09:00–17:00 from November 6 to the end of February; entry closes 30 minutes before closing time. The garden is closed December 28–January 4 and may close temporarily with advance notice. Admission is ¥220 for adults (¥160 for groups of 20 or more); the combined ticket with the Fukui City History Museum permanent exhibition is ¥350 (¥260 for groups) and is separate. Junior high school students and younger, visitors aged 70 and over, and disability certificate holders with one helper enter free. Free opening days are the third Sunday of each month (Family Day), November 3 and February 7. The garden also has seasonal early-morning free garden-only opening (east gate only, no building entry) and autumn light-ups; check the official page for dates. Some garden paths may close after sunset or in heavy snow. From JR Fukui Station it is about 15 minutes on foot through the Fukui Castle ruins/prefectural office grounds.",
+    "notesJa": "開園時間は3月1日〜11月5日が9:00〜19:00、11月6日〜2月末日が9:00〜17:00（入園は閉園30分前まで）。12月28日〜1月4日は休園し、施設管理のため事前告知のうえ臨時休園となる場合があります。入園料は一般220円（20名以上の団体160円）、福井市立郷土歴史博物館の平常展示との共通券は350円（団体260円）で別料金です。中学生以下、70歳以上、障がい者手帳をお持ちの方とその介助者1名は無料。家庭の日（毎月第3日曜日）、11月3日、2月7日は無料開放日です。季節により早朝の庭園のみ無料開園（東門のみ、建物内立入不可）や秋のライトアップがあります。日没後や積雪時は園路の一部が通行止めになる場合があります。JR福井駅から福井城本丸跡・福井県庁敷地を通り徒歩約15分です。",
+    "parking": "Free on-site parking: 10 cars by the East Gate and 10 cars plus 3 large buses by the West Gate; bus parking requires advance reservation.",
+    "parkingJa": "無料駐車場あり（東門側10台、西門側10台・大型バス3台）。バス駐車場の利用には事前予約が必要です。",
+    "openingHours": "09:00–19:00 (March 1–November 5) / 09:00–17:00 (November 6–end of February); last entry 30 minutes before closing. Closed December 28–January 4; temporary closures possible with advance notice. Seasonal early-morning garden-only free opening; check official dates.",
+    "openingHoursJa": "3月1日〜11月5日は9:00〜19:00、11月6日〜2月末日は9:00〜17:00（入園は閉園30分前まで）。12月28日〜1月4日休園、事前告知のうえ臨時休園あり。季節により早朝の庭園のみ無料開園があります（日程は公式案内で確認）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-16",
+      "sourceUrl": "https://www.city.fukui.lg.jp/kankou/bunka/sisetu/yokokangarden.html"
+    },
+    "content": {
+      "en": {
+        "name": "Yokokan Garden",
+        "description": "An Edo-period pond garden in central Fukui City, once the villa of the Matsudaira lords of Fukui Domain and now a national Place of Scenic Beauty, with a sukiya-style pavilion set over the water.",
+        "highlights": [
+          "Pond-centered stroll garden with a sukiya-style pavilion built over the water",
+          "Views of the garden from the tatami rooms, as enjoyed by the Fukui lords",
+          "Seasonal blossoms, autumn foliage and snowy winter scenery close to Fukui Castle"
+        ],
+        "notes": "Opening hours are 09:00–19:00 from March 1 to November 5 and 09:00–17:00 from November 6 to the end of February; entry closes 30 minutes before closing time. The garden is closed December 28–January 4 and may close temporarily with advance notice. Admission is ¥220 for adults (¥160 for groups of 20 or more); the combined ticket with the Fukui City History Museum permanent exhibition is ¥350 (¥260 for groups) and is separate. Junior high school students and younger, visitors aged 70 and over, and disability certificate holders with one helper enter free. Free opening days are the third Sunday of each month (Family Day), November 3 and February 7. The garden also has seasonal early-morning free garden-only opening (east gate only, no building entry) and autumn light-ups; check the official page for dates. Some garden paths may close after sunset or in heavy snow. From JR Fukui Station it is about 15 minutes on foot through the Fukui Castle ruins/prefectural office grounds.",
+        "parking": "Free on-site parking: 10 cars by the East Gate and 10 cars plus 3 large buses by the West Gate; bus parking requires advance reservation.",
+        "openingHours": "09:00–19:00 (March 1–November 5) / 09:00–17:00 (November 6–end of February); last entry 30 minutes before closing. Closed December 28–January 4; temporary closures possible with advance notice. Seasonal early-morning garden-only free opening; check official dates."
+      },
+      "ja": {
+        "name": "養浩館庭園",
+        "description": "福井市中心部にある江戸時代の池泉回遊式庭園。福井藩主松平家の別邸として整えられ、国の名勝に指定されています。池に浮かぶように建つ数寄屋造りの建物と、座敷から望む穏やかな水辺の景色が魅力です。",
+        "highlights": [
+          "池を中心に広がる回遊式庭園と、水面に浮かぶ数寄屋造りの建物",
+          "座敷からゆったりと庭を眺める、藩主ゆかりの鑑賞体験",
+          "福井城跡に近く、季節の花や紅葉、雪景色も楽しめる立地"
+        ],
+        "notes": "開園時間は3月1日〜11月5日が9:00〜19:00、11月6日〜2月末日が9:00〜17:00（入園は閉園30分前まで）。12月28日〜1月4日は休園し、施設管理のため事前告知のうえ臨時休園となる場合があります。入園料は一般220円（20名以上の団体160円）、福井市立郷土歴史博物館の平常展示との共通券は350円（団体260円）で別料金です。中学生以下、70歳以上、障がい者手帳をお持ちの方とその介助者1名は無料。家庭の日（毎月第3日曜日）、11月3日、2月7日は無料開放日です。季節により早朝の庭園のみ無料開園（東門のみ、建物内立入不可）や秋のライトアップがあります。日没後や積雪時は園路の一部が通行止めになる場合があります。JR福井駅から福井城本丸跡・福井県庁敷地を通り徒歩約15分です。",
+        "parking": "無料駐車場あり（東門側10台、西門側10台・大型バス3台）。バス駐車場の利用には事前予約が必要です。",
+        "openingHours": "3月1日〜11月5日は9:00〜19:00、11月6日〜2月末日は9:00〜17:00（入園は閉園30分前まで）。12月28日〜1月4日休園、事前告知のうえ臨時休園あり。季節により早朝の庭園のみ無料開園があります（日程は公式案内で確認）。"
+      }
+    },
+    "officialWebsite": "https://www.city.fukui.lg.jp/kankou/bunka/sisetu/yokokangarden.html",
+    "officialWebsiteRequirement": "required",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Youkoukan_Wharf.jpg/1280px-Youkoukan_Wharf.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Youkoukan_Wharf.jpg/1280px-Youkoukan_Wharf.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "attribution": "藤谷良秀 (Yoshihide Fujitani), CC BY-SA 4.0, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Youkoukan_Wharf.jpg"
+    },
+    "transportOptions": {},
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "collections": [],
+    "recommendedVisitHours": {
+      "min": 0.5,
+      "max": 1.5
+    },
+    "durationMetadata": {
+      "method": "manual",
+      "modelVersion": "duration-model-v1",
+      "confidence": "medium",
+      "basis": "Editorial estimate for viewing the garden, pavilion and surrounding paths."
+    },
+    "walkingMin": 40,
+    "walkingIntensity": "low",
+    "walkingMetadata": {
+      "method": "manual",
+      "unit": "minutes",
+      "modelVersion": "walking-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for strolling around the pond and garden paths."
+    },
+    "indoorPercent": 10,
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 4,
+      "walkingIntensity": 2
+    },
+    "comfortMetadata": {
+      "method": "manual",
+      "modelVersion": "comfort-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for an open garden with limited shelter and some uneven paths."
+    },
+    "crowdMetadata": {
+      "method": "unknown",
+      "modelVersion": "crowd-model-v1",
+      "confidence": "unknown",
+      "basis": "No stable crowd vector was verified; unknown stays unknown."
+    },
+    "weatherDependence": "moderate",
+    "ratings": {
+      "overall": 8.8,
+      "couple": 9.2,
+      "summer": 7.4,
+      "winter": 8,
+      "rain": 5,
+      "food": 5.8,
+      "photography": 9.2,
+      "relaxation": 9.4,
+      "value": 9,
+      "uniqueness": 8.6
+    },
+    "ratingsSchemaVersion": 2,
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "season": {
+      "spring": 9.2,
+      "summer": 7.5,
+      "autumn": 9,
+      "winter": 8
+    },
+    "bestMonths": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "bestSeason": "Spring & Autumn",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial preference for spring blossoms and autumn foliage around the pond; winter snow views are also a feature."
+    },
+    "status": "published",
+    "addedAt": "2026-12-17",
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 220,
+        "max": 220
+      },
+      "scope": "general_entry",
+      "basis": "Official Fukui City and Yokokan Garden fee pages: ordinary adult garden admission ¥220 (groups of 20+ ¥160); the combined ticket with the Fukui City History Museum permanent exhibition is ¥350 (groups ¥260) and is separate. Junior high school and younger, visitors aged 70 and over, and disability certificate holders with one helper are free, with free opening days. Seasonal tea ceremonies, light-ups and other events are separate.",
+      "sourceUrls": [
+        "https://www.city.fukui.lg.jp/kankou/bunka/sisetu/yokokangarden.html",
+        "http://fukuisan.jp/ja/yokokan/guide/fee.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Official Fukui City page and Yokokan Garden access page state about 15 minutes on foot from JR Fukui Station via the Fukui Castle ruins/prefectural office grounds (JR福井駅から...15分ほど; 徒歩：約15分).",
+      "walkingMinutes": 15,
+      "sourceUrls": [
+        "https://www.city.fukui.lg.jp/kankou/bunka/sisetu/yokokangarden.html",
+        "http://fukuisan.jp/ja/yokokan/other/access.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "relationships": {
+      "parentDestinationId": "fukui",
+      "nearbyDestinationIds": [
+        "fukui",
+        "fukui-city-history-museum",
+        "ichijodani-castle",
+        "ichijodani-asakura-family-site-museum"
+      ]
+    },
+    "editorial": {
+      "lifecycle": "published",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "Meguruto editorial",
+      "checkedAt": "2026-12-17",
+      "freshness": "current",
+      "changeSummary": "KAI-518: added Yokokan Garden as a Fukui City child sight with verified official hours, admission and access notes.",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.city.fukui.lg.jp/kankou/bunka/sisetu/yokokangarden.html",
+          "title": "Fukui City: Yokokan Garden facility guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "http://fukuisan.jp/ja/yokokan/guide/fee.html",
+          "title": "Yokokan Garden official site: hours and admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "http://fukuisan.jp/ja/yokokan/other/access.html",
+          "title": "Yokokan Garden official site: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%A4%8A%E6%B5%A9%E9%A4%A8%E5%BA%AD%E5%9C%92",
+          "title": "Japanese Wikipedia: 養浩館庭園",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://commons.wikimedia.org/wiki/File:Youkoukan_Wharf.jpg",
+          "title": "Wikimedia Commons: Youkoukan Wharf",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "fieldSources": {
+        "description": [
+          {
+            "type": "official",
+            "url": "https://www.city.fukui.lg.jp/kankou/bunka/sisetu/yokokangarden.html",
+            "title": "Fukui City: Yokokan Garden facility guide",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "notes": [
+          {
+            "type": "official",
+            "url": "https://www.city.fukui.lg.jp/kankou/bunka/sisetu/yokokangarden.html",
+            "title": "Fukui City: Yokokan Garden facility guide",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "http://fukuisan.jp/ja/yokokan/guide/fee.html",
+            "title": "Yokokan Garden official site: hours and admission",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://www.city.fukui.lg.jp/kankou/bunka/sisetu/yokokangarden.html",
+            "title": "Fukui City: Yokokan Garden facility guide",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "admission": [
+          {
+            "type": "official",
+            "url": "https://www.city.fukui.lg.jp/kankou/bunka/sisetu/yokokangarden.html",
+            "title": "Fukui City: Yokokan Garden facility guide",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "http://fukuisan.jp/ja/yokokan/guide/fee.html",
+            "title": "Yokokan Garden official site: hours and admission",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "official",
+            "url": "https://www.city.fukui.lg.jp/kankou/bunka/sisetu/yokokangarden.html",
+            "title": "Fukui City: Yokokan Garden facility guide (address/map)",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "localTransport": [
+          {
+            "type": "official",
+            "url": "https://www.city.fukui.lg.jp/kankou/bunka/sisetu/yokokangarden.html",
+            "title": "Fukui City: Yokokan Garden facility guide",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "http://fukuisan.jp/ja/yokokan/other/access.html",
+            "title": "Yokokan Garden official site: access",
+            "accessedAt": "2026-12-17"
+          }
+        ]
+      }
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    }
+  },
+  {
+    "id": "fukui-city-history-museum",
+    "name": "Fukui City History Museum",
+    "nameJa": "福井市立郷土歴史博物館",
+    "aliases": [
+      "福井市立郷土歴史博物館",
+      "ふくいしりつきょうどれきしはくぶつかん",
+      "Fukui History Museum",
+      "郷土歴史博物館",
+      "Fukui Kyodo Rekishi Hakubutsukan"
+    ],
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "kind": "museum",
+    "role": "poi",
+    "placeType": "destination",
+    "importance": "notable",
+    "municipalityId": "Fukui:fukui",
+    "coordinates": {
+      "lat": 36.068316,
+      "lng": 136.222897
+    },
+    "categories": [
+      "Museum",
+      "History",
+      "Culture",
+      "Rain-friendly"
+    ],
+    "tags": [
+      "Fukui City History Museum",
+      "福井市立郷土歴史博物館",
+      "Fukui City",
+      "Fukui",
+      "Fukui Castle",
+      "Matsudaira Clan",
+      "Local History",
+      "Permanent Exhibition"
+    ],
+    "description": "A city history museum beside Yokokan Garden in central Fukui, presenting the castle town, the Matsudaira clan and local life through permanent galleries, special exhibitions and the adjacent Fukui Castle guardhouse ruins.",
+    "highlights": [
+      "Permanent galleries on Fukui's castle town and the Matsudaira clan",
+      "Special exhibitions and the museum's collection gallery",
+      "Fukui Castle guardhouse ruins (Toneri-mon) on the museum grounds"
+    ],
+    "notes": "Hours are 09:00–17:00, extended to 19:00 from March 1 to November 5; last entry is 30 minutes before closing. There is no regular weekly closure, but the museum closes for the New Year holidays (December 28–January 4) and on scheduled exhibition-change and maintenance days; check the official calendar. Permanent exhibition admission is ¥220 for adults (¥160 for groups of 20 or more); the combined ticket with Yokokan Garden is ¥350 (¥260 for groups) and is separate. Special exhibitions are priced separately. Junior high school students and younger, visitors aged 70 and over, and disability certificate holders with one helper enter free; free opening days for the permanent exhibition are the third Sunday of each month, November 3 and February 7. From JR Fukui Station it is about 15 minutes on foot through the prefectural office/Fukui Castle grounds, or a short bus ride to the Kyodo Rekishi Hakubutsukan stop (Fukui Station fare is ¥100).",
+    "notesJa": "開館時間は9:00〜17:00（3月1日〜11月5日は19:00まで）、入館は閉館30分前まで。定期的な週休はありませんが、年末年始（12月28日〜1月4日）と展示替え・館内メンテナンスのため休館する日があります（公式カレンダーで確認）。平常展示観覧料は一般220円（20名以上の団体160円）、養浩館庭園との共通券は350円（団体260円）で別料金です。特別展は別料金。中学生以下、70歳以上、障がい者手帳をお持ちの方とその介助者1名は無料で、家庭の日（毎月第3日曜日）、11月3日、2月7日は平常展示の無料公開日です。JR福井駅から福井県庁・福井城本丸跡を通り徒歩約15分、またはバスで「郷土歴史博物館」下車徒歩約5分（福井駅からの運賃は100円）。",
+    "parking": "30 car spaces and 3 large-bus spaces shared with Yokokan Garden; check current lot rules on arrival.",
+    "parkingJa": "乗用車30台、大型バス3台（養浩館庭園と共用）。利用時は現地案内を確認してください。",
+    "openingHours": "09:00–17:00 (March 1–November 5: until 19:00); last entry 30 minutes before closing. Closed New Year holidays and scheduled exhibition-change/maintenance days; check the official calendar.",
+    "openingHoursJa": "9:00〜17:00（3月1日〜11月5日は19:00まで）、入館は閉館30分前まで。年末年始と展示替え・館内メンテナンスの休館日あり（公式カレンダーで確認）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-16",
+      "sourceUrl": "https://history-museum.city.fukui.lg.jp/riyo/index.html"
+    },
+    "content": {
+      "en": {
+        "name": "Fukui City History Museum",
+        "description": "A city history museum beside Yokokan Garden in central Fukui, presenting the castle town, the Matsudaira clan and local life through permanent galleries, special exhibitions and the adjacent Fukui Castle guardhouse ruins.",
+        "highlights": [
+          "Permanent galleries on Fukui's castle town and the Matsudaira clan",
+          "Special exhibitions and the museum's collection gallery",
+          "Fukui Castle guardhouse ruins (Toneri-mon) on the museum grounds"
+        ],
+        "notes": "Hours are 09:00–17:00, extended to 19:00 from March 1 to November 5; last entry is 30 minutes before closing. There is no regular weekly closure, but the museum closes for the New Year holidays (December 28–January 4) and on scheduled exhibition-change and maintenance days; check the official calendar. Permanent exhibition admission is ¥220 for adults (¥160 for groups of 20 or more); the combined ticket with Yokokan Garden is ¥350 (¥260 for groups) and is separate. Special exhibitions are priced separately. Junior high school students and younger, visitors aged 70 and over, and disability certificate holders with one helper enter free; free opening days for the permanent exhibition are the third Sunday of each month, November 3 and February 7. From JR Fukui Station it is about 15 minutes on foot through the prefectural office/Fukui Castle grounds, or a short bus ride to the Kyodo Rekishi Hakubutsukan stop (Fukui Station fare is ¥100).",
+        "parking": "30 car spaces and 3 large-bus spaces shared with Yokokan Garden; check current lot rules on arrival.",
+        "openingHours": "09:00–17:00 (March 1–November 5: until 19:00); last entry 30 minutes before closing. Closed New Year holidays and scheduled exhibition-change/maintenance days; check the official calendar."
+      },
+      "ja": {
+        "name": "福井市立郷土歴史博物館",
+        "description": "養浩館庭園の西隣に建つ福井市の歴史博物館。福井城下町や松平家、郷土の暮らしを常設展示・資料ギャラリー・企画展で紹介し、敷地内には福井城舎人門跡の遺構も残ります。",
+        "highlights": [
+          "福井の城下町と松平家を伝える常設展示室・松平家史料展示室",
+          "企画展と館蔵品ギャラリーでの季節ごとの展示",
+          "敷地内に残る福井城舎人門跡の遺構"
+        ],
+        "notes": "開館時間は9:00〜17:00（3月1日〜11月5日は19:00まで）、入館は閉館30分前まで。定期的な週休はありませんが、年末年始（12月28日〜1月4日）と展示替え・館内メンテナンスのため休館する日があります（公式カレンダーで確認）。平常展示観覧料は一般220円（20名以上の団体160円）、養浩館庭園との共通券は350円（団体260円）で別料金です。特別展は別料金。中学生以下、70歳以上、障がい者手帳をお持ちの方とその介助者1名は無料で、家庭の日（毎月第3日曜日）、11月3日、2月7日は平常展示の無料公開日です。JR福井駅から福井県庁・福井城本丸跡を通り徒歩約15分、またはバスで「郷土歴史博物館」下車徒歩約5分（福井駅からの運賃は100円）。",
+        "parking": "乗用車30台、大型バス3台（養浩館庭園と共用）。利用時は現地案内を確認してください。",
+        "openingHours": "9:00〜17:00（3月1日〜11月5日は19:00まで）、入館は閉館30分前まで。年末年始と展示替え・館内メンテナンスの休館日あり（公式カレンダーで確認）。"
+      }
+    },
+    "officialWebsite": "https://history-museum.city.fukui.lg.jp/",
+    "officialWebsiteRequirement": "required",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Fukui_City_History_Museum01nt3200.jpg/1280px-Fukui_City_History_Museum01nt3200.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Fukui_City_History_Museum01nt3200.jpg/1280px-Fukui_City_History_Museum01nt3200.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.5",
+      "attribution": "663highland, CC BY 2.5, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fukui_City_History_Museum01nt3200.jpg"
+    },
+    "transportOptions": {},
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "collections": [],
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "durationMetadata": {
+      "method": "manual",
+      "modelVersion": "duration-model-v1",
+      "confidence": "medium",
+      "basis": "Editorial estimate for the permanent galleries, collection gallery and current special exhibition."
+    },
+    "walkingMin": 40,
+    "walkingIntensity": "low",
+    "walkingMetadata": {
+      "method": "manual",
+      "unit": "minutes",
+      "modelVersion": "walking-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for walking through the galleries and adjacent castle ruins."
+    },
+    "indoorPercent": 95,
+    "comfort": {
+      "heatTolerance": 9,
+      "rainFriendly": 9,
+      "walkingIntensity": 2
+    },
+    "comfortMetadata": {
+      "method": "manual",
+      "modelVersion": "comfort-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for a mostly indoor museum with step-free exhibition rooms."
+    },
+    "crowdMetadata": {
+      "method": "unknown",
+      "modelVersion": "crowd-model-v1",
+      "confidence": "unknown",
+      "basis": "No stable crowd vector was verified; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "ratings": {
+      "overall": 8.3,
+      "couple": 8,
+      "summer": 8,
+      "winter": 8.2,
+      "rain": 9.1,
+      "food": 5.2,
+      "photography": 7.8,
+      "relaxation": 8.1,
+      "value": 9,
+      "uniqueness": 8
+    },
+    "ratingsSchemaVersion": 2,
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "season": {
+      "spring": 8.4,
+      "summer": 8.2,
+      "autumn": 8.6,
+      "winter": 8.5
+    },
+    "bestMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "bestSeason": "All Year (indoor)",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Year-round indoor museum with permanent galleries and rotating special exhibitions."
+    },
+    "status": "published",
+    "addedAt": "2026-12-17",
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 220,
+        "max": 220
+      },
+      "scope": "general_entry",
+      "basis": "Official Fukui City History Museum visitor guide: permanent exhibition (常設展示/平常展示) adult admission ¥220 (groups of 20+ ¥160); the combined permanent exhibition and Yokokan Garden ticket is ¥350 (groups ¥260) and is separate. Special exhibitions are priced separately. Junior high school students and younger, visitors aged 70 and over, and disability certificate holders with one helper are free, with free opening days for the permanent exhibition.",
+      "sourceUrls": [
+        "https://history-museum.city.fukui.lg.jp/riyo/index.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Official museum access page states about 15 minutes on foot from JR Fukui Station through the Fukui prefectural office/Fukui Castle grounds (福井駅から、福井県庁(福井城本丸跡)の中を通り抜けると、15分ほどで着きます).",
+      "walkingMinutes": 15,
+      "sourceUrls": [
+        "https://history-museum.city.fukui.lg.jp/riyo/kotsu.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "relationships": {
+      "parentDestinationId": "fukui",
+      "nearbyDestinationIds": [
+        "fukui",
+        "yokokan-garden",
+        "ichijodani-castle",
+        "ichijodani-asakura-family-site-museum"
+      ]
+    },
+    "editorial": {
+      "lifecycle": "published",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "Meguruto editorial",
+      "checkedAt": "2026-12-17",
+      "freshness": "current",
+      "changeSummary": "KAI-518: added Fukui City History Museum as a Fukui City child sight with verified official hours, separate admission and access notes.",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://history-museum.city.fukui.lg.jp/",
+          "title": "Fukui City History Museum official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://history-museum.city.fukui.lg.jp/riyo/index.html",
+          "title": "Fukui City History Museum: visitor guide and fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://history-museum.city.fukui.lg.jp/riyo/kotsu.html",
+          "title": "Fukui City History Museum: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E4%BA%95%E5%B8%82%E7%AB%8B%E9%83%B7%E5%9C%9F%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 福井市立郷土歴史博物館",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://commons.wikimedia.org/wiki/File:Fukui_City_History_Museum01nt3200.jpg",
+          "title": "Wikimedia Commons: Fukui City History Museum",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "fieldSources": {
+        "description": [
+          {
+            "type": "official",
+            "url": "https://history-museum.city.fukui.lg.jp/riyo/index.html",
+            "title": "Fukui City History Museum: visitor guide",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "notes": [
+          {
+            "type": "official",
+            "url": "https://history-museum.city.fukui.lg.jp/riyo/index.html",
+            "title": "Fukui City History Museum: visitor guide",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://history-museum.city.fukui.lg.jp/riyo/index.html",
+            "title": "Fukui City History Museum: visitor guide",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "admission": [
+          {
+            "type": "official",
+            "url": "https://history-museum.city.fukui.lg.jp/riyo/index.html",
+            "title": "Fukui City History Museum: visitor guide",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "official",
+            "url": "https://history-museum.city.fukui.lg.jp/riyo/kotsu.html",
+            "title": "Fukui City History Museum: access map",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "localTransport": [
+          {
+            "type": "official",
+            "url": "https://history-museum.city.fukui.lg.jp/riyo/kotsu.html",
+            "title": "Fukui City History Museum: access",
+            "accessedAt": "2026-12-17"
+          }
+        ]
+      }
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 6.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    }
+  },
+  {
+    "id": "ichijodani-asakura-family-site-museum",
+    "name": "Ichijodani Asakura Family Site Museum",
+    "nameJa": "福井県立一乗谷朝倉氏遺跡博物館",
+    "aliases": [
+      "福井県立一乗谷朝倉氏遺跡博物館",
+      "一乗谷朝倉氏遺跡博物館",
+      "あさみゅー",
+      "Asamyu",
+      "Asakura Family Site Museum",
+      "Ichijodani Museum"
+    ],
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "kind": "museum",
+    "role": "poi",
+    "placeType": "destination",
+    "importance": "major",
+    "municipalityId": "Fukui:fukui",
+    "coordinates": {
+      "lat": 36.015073,
+      "lng": 136.298646
+    },
+    "categories": [
+      "Museum",
+      "History",
+      "Archaeology",
+      "Culture",
+      "Rain-friendly"
+    ],
+    "tags": [
+      "Ichijodani Asakura Family Site Museum",
+      "福井県立一乗谷朝倉氏遺跡博物館",
+      "あさみゅー",
+      "Ichijodani",
+      "Asakura Clan",
+      "Sengoku Period",
+      "Castle Town",
+      "Archaeology",
+      "Fukui City",
+      "Fukui"
+    ],
+    "description": "A prefectural museum at the Ichijodani ruins in Fukui City, interpreting the Sengoku-era castle town of the Asakura clan through excavated artifacts, reconstructions and a large diorama; it is a separate facility from the adjacent ruins and restored townscape.",
+    "highlights": [
+      "Excavated artifacts and displays on the Asakura clan's castle town",
+      "Reconstructions and a large diorama of sixteenth-century Ichijodani",
+      "Separate museum admission with a combined ticket option for the restored townscape (復原町並)"
+    ],
+    "notes": "Hours are 09:00–17:00 (last admission 16:30), closed Mondays and the New Year holidays; check the official calendar because closed days may change. Basic exhibition admission is ¥700 for adults (high school ¥400, elementary/junior high ¥200, visitors aged 70 and over ¥350; groups of 20 or more receive a 20% discount). Special exhibitions and the combined ticket with the restored townscape (復原町並) are separate; the museum has its own entrance and ticket scope and is distinct from the free Ichijodani castle-ruins area. From JR Fukui Station, take the Etsumi-Hoku (Kuzuryu) Line about 15 minutes to Ichijodani Station and walk about 3 minutes; Keifuku Bus 62 takes about 25 minutes from the west exit, and the Asakura-Eiheiji Direct Bus takes about 16 minutes from the east exit. Parking is available for 140 cars, 10 large buses and 10 bicycles.",
+    "notesJa": "開館時間は9:00〜17:00（入館は16:30まで）、月曜日と年末年始が休館（休館日は変更する場合があるため公式カレンダーで確認）。基本展示観覧料は一般700円（高校生400円、小中学生200円、70歳以上350円、20名以上の団体は2割引）。特別展と復原町並との共通券は別料金です。当館は一乗谷城跡・復原町並とは別の施設で、専用の入口と観覧券の対象範囲を持ちます。JR福井駅から越美北線で約15分の一乗谷駅下車、徒歩約3分。京福バス62系統は福井駅西口から約25分、朝倉・永平寺ダイレクトバスは福井駅東口から約16分。駐車場は普通車140台、大型バス10台、駐輪場10台です。",
+    "parking": "140 car spaces, 10 large-bus spaces and 10 bicycle spaces.",
+    "parkingJa": "普通自動車140台、大型バス10台、駐輪場10台。",
+    "openingHours": "09:00–17:00 (last admission 16:30). Closed Mondays and New Year holidays; check the official calendar for changes.",
+    "openingHoursJa": "9:00〜17:00（入館は16:30まで）。月曜日と年末年始休館（変更は公式カレンダーで確認）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-16",
+      "sourceUrl": "https://asakura-museum.pref.fukui.lg.jp/about/guidance"
+    },
+    "content": {
+      "en": {
+        "name": "Ichijodani Asakura Family Site Museum",
+        "description": "A prefectural museum at the Ichijodani ruins in Fukui City, interpreting the Sengoku-era castle town of the Asakura clan through excavated artifacts, reconstructions and a large diorama; it is a separate facility from the adjacent ruins and restored townscape.",
+        "highlights": [
+          "Excavated artifacts and displays on the Asakura clan's castle town",
+          "Reconstructions and a large diorama of sixteenth-century Ichijodani",
+          "Separate museum admission with a combined ticket option for the restored townscape (復原町並)"
+        ],
+        "notes": "Hours are 09:00–17:00 (last admission 16:30), closed Mondays and the New Year holidays; check the official calendar because closed days may change. Basic exhibition admission is ¥700 for adults (high school ¥400, elementary/junior high ¥200, visitors aged 70 and over ¥350; groups of 20 or more receive a 20% discount). Special exhibitions and the combined ticket with the restored townscape (復原町並) are separate; the museum has its own entrance and ticket scope and is distinct from the free Ichijodani castle-ruins area. From JR Fukui Station, take the Etsumi-Hoku (Kuzuryu) Line about 15 minutes to Ichijodani Station and walk about 3 minutes; Keifuku Bus 62 takes about 25 minutes from the west exit, and the Asakura-Eiheiji Direct Bus takes about 16 minutes from the east exit. Parking is available for 140 cars, 10 large buses and 10 bicycles.",
+        "parking": "140 car spaces, 10 large-bus spaces and 10 bicycle spaces.",
+        "openingHours": "09:00–17:00 (last admission 16:30). Closed Mondays and New Year holidays; check the official calendar for changes."
+      },
+      "ja": {
+        "name": "福井県立一乗谷朝倉氏遺跡博物館",
+        "description": "一乗谷朝倉氏遺跡の入口に建つ福井県立博物館。戦国時代の朝倉氏城下町を、出土品や復元展示、大型ジオラマでわかりやすく紹介します。遺跡や復原町並とは別の施設で、専用の観覧券が必要です。",
+        "highlights": [
+          "朝倉氏の城下町と戦国時代の暮らしを伝える出土品・展示",
+          "一乗谷の町並みを再現した大型ジオラマと復元展示",
+          "復原町並との共通観覧券もある、独立した博物館施設"
+        ],
+        "notes": "開館時間は9:00〜17:00（入館は16:30まで）、月曜日と年末年始が休館（休館日は変更する場合があるため公式カレンダーで確認）。基本展示観覧料は一般700円（高校生400円、小中学生200円、70歳以上350円、20名以上の団体は2割引）。特別展と復原町並との共通券は別料金です。当館は一乗谷城跡・復原町並とは別の施設で、専用の入口と観覧券の対象範囲を持ちます。JR福井駅から越美北線で約15分の一乗谷駅下車、徒歩約3分。京福バス62系統は福井駅西口から約25分、朝倉・永平寺ダイレクトバスは福井駅東口から約16分。駐車場は普通車140台、大型バス10台、駐輪場10台です。",
+        "parking": "普通自動車140台、大型バス10台、駐輪場10台。",
+        "openingHours": "9:00〜17:00（入館は16:30まで）。月曜日と年末年始休館（変更は公式カレンダーで確認）。"
+      }
+    },
+    "officialWebsite": "https://asakura-museum.pref.fukui.lg.jp/",
+    "officialWebsiteRequirement": "required",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Ichijodani_Asakura_Family_Site_Museum_%28new%29.jpg/1280px-Ichijodani_Asakura_Family_Site_Museum_%28new%29.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Ichijodani_Asakura_Family_Site_Museum_%28new%29.jpg/1280px-Ichijodani_Asakura_Family_Site_Museum_%28new%29.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Yasunorihayashi, CC BY-SA 4.0, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ichijodani_Asakura_Family_Site_Museum_(new).jpg"
+    },
+    "transportOptions": {},
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "collections": [],
+    "recommendedVisitHours": {
+      "min": 1.5,
+      "max": 2.5
+    },
+    "durationMetadata": {
+      "method": "manual",
+      "modelVersion": "duration-model-v1",
+      "confidence": "medium",
+      "basis": "Editorial estimate for the basic exhibition galleries, diorama and museum shop."
+    },
+    "walkingMin": 60,
+    "walkingIntensity": "low",
+    "walkingMetadata": {
+      "method": "manual",
+      "unit": "minutes",
+      "modelVersion": "walking-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for the exhibition galleries and circulation through the museum."
+    },
+    "indoorPercent": 80,
+    "comfort": {
+      "heatTolerance": 9,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "comfortMetadata": {
+      "method": "manual",
+      "modelVersion": "comfort-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for a mostly indoor museum with accessible exhibition spaces."
+    },
+    "crowdMetadata": {
+      "method": "unknown",
+      "modelVersion": "crowd-model-v1",
+      "confidence": "unknown",
+      "basis": "No stable crowd vector was verified; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "ratings": {
+      "overall": 8.9,
+      "couple": 8.4,
+      "summer": 8.2,
+      "winter": 8.1,
+      "rain": 8.4,
+      "food": 6,
+      "photography": 8.8,
+      "relaxation": 8.2,
+      "value": 8.6,
+      "uniqueness": 9.3
+    },
+    "ratingsSchemaVersion": 2,
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "season": {
+      "spring": 8.3,
+      "summer": 8.1,
+      "autumn": 8.5,
+      "winter": 8.2
+    },
+    "bestMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "bestSeason": "All Year (indoor)",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Year-round indoor museum with changing exhibition displays."
+    },
+    "status": "published",
+    "addedAt": "2026-12-17",
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 700,
+        "max": 700
+      },
+      "scope": "general_entry",
+      "basis": "Official museum guidance page: basic exhibition (基本展示) general admission ¥700 (high school ¥400, elementary/junior high ¥200, visitors aged 70 and over ¥350; groups of 20 or more receive a 20% discount). Special exhibitions and the combined ticket with the restored townscape (復原町並) are separate. This museum is a distinct facility from the Ichijodani ruins; its ticket is separate from the free castle-ruins area.",
+      "sourceUrls": [
+        "https://asakura-museum.pref.fukui.lg.jp/about/guidance",
+        "https://asakura-museum.pref.fukui.lg.jp/about/access"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Official museum access page states about 15 minutes by train from JR Fukui Station to Ichijodani Station on the Etsumi-Hoku (Kuzuryu) Line, then about 3 minutes on foot (「一乗谷駅」下車。徒歩3分).",
+      "walkingMinutes": 3,
+      "sourceUrls": [
+        "https://asakura-museum.pref.fukui.lg.jp/about/access"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "relationships": {
+      "parentDestinationId": "fukui",
+      "nearbyDestinationIds": [
+        "fukui",
+        "ichijodani-castle",
+        "yokokan-garden",
+        "fukui-city-history-museum"
+      ]
+    },
+    "editorial": {
+      "lifecycle": "published",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "Meguruto editorial",
+      "checkedAt": "2026-12-17",
+      "freshness": "current",
+      "changeSummary": "KAI-518: added Ichijodani Asakura Family Site Museum as a Fukui City child sight, distinct from the ruins, with verified hours, separate ticket scope and access.",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://asakura-museum.pref.fukui.lg.jp/",
+          "title": "Ichijodani Asakura Family Site Museum official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://asakura-museum.pref.fukui.lg.jp/about/guidance",
+          "title": "Ichijodani Asakura Family Site Museum: visitor guide and fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://asakura-museum.pref.fukui.lg.jp/about/access",
+          "title": "Ichijodani Asakura Family Site Museum: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E4%B9%97%E8%B0%B7%E6%9C%9D%E5%80%89%E6%B0%8F%E9%81%BA%E8%B7%A1%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 一乗谷朝倉氏遺跡博物館",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://commons.wikimedia.org/wiki/File:Ichijodani_Asakura_Family_Site_Museum_(new).jpg",
+          "title": "Wikimedia Commons: Ichijodani Asakura Family Site Museum",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "fieldSources": {
+        "description": [
+          {
+            "type": "official",
+            "url": "https://asakura-museum.pref.fukui.lg.jp/about/guidance",
+            "title": "Ichijodani Asakura Family Site Museum: visitor guide",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "notes": [
+          {
+            "type": "official",
+            "url": "https://asakura-museum.pref.fukui.lg.jp/about/guidance",
+            "title": "Ichijodani Asakura Family Site Museum: visitor guide and fees",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://asakura-museum.pref.fukui.lg.jp/about/access",
+            "title": "Ichijodani Asakura Family Site Museum: access",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://asakura-museum.pref.fukui.lg.jp/about/guidance",
+            "title": "Ichijodani Asakura Family Site Museum: visitor guide",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "admission": [
+          {
+            "type": "official",
+            "url": "https://asakura-museum.pref.fukui.lg.jp/about/guidance",
+            "title": "Ichijodani Asakura Family Site Museum: visitor guide and fees",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "official",
+            "url": "https://asakura-museum.pref.fukui.lg.jp/about/access",
+            "title": "Ichijodani Asakura Family Site Museum: access map",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "localTransport": [
+          {
+            "type": "official",
+            "url": "https://asakura-museum.pref.fukui.lg.jp/about/access",
+            "title": "Ichijodani Asakura Family Site Museum: access",
+            "accessedAt": "2026-12-17"
+          }
+        ]
+      }
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    }
+  },
+  {
+    "id": "echizen-matsushima-aquarium",
+    "name": "Echizen Matsushima Aquarium",
+    "nameJa": "越前松島水族館",
+    "aliases": [
+      "越前松島水族館",
+      "えちぜんまつしますいぞくかん",
+      "Matsushima Aquarium",
+      "Echizen Aquarium"
+    ],
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "kind": "aquarium",
+    "role": "standalone",
+    "placeType": "destination",
+    "importance": "major",
+    "municipalityId": "Fukui:sakai",
+    "coordinates": {
+      "lat": 36.25255,
+      "lng": 136.146798
+    },
+    "categories": [
+      "Aquarium",
+      "Family",
+      "Marine Life",
+      "Nature"
+    ],
+    "tags": [
+      "Echizen Matsushima Aquarium",
+      "越前松島水族館",
+      "Matsushima Aquarium",
+      "Sakai City",
+      "Fukui",
+      "Tojinbo",
+      "Sea of Japan",
+      "Dolphin Show",
+      "Penguin",
+      "Family"
+    ],
+    "description": "A seaside aquarium on the Echizen coast in Sakai City, with dolphin shows, penguin walks, touch pools and exhibits of Sea of Japan marine life beside the Echizen-Kaga coastal park.",
+    "highlights": [
+      "Dolphin shows and penguin walk presentations beside the Sea of Japan",
+      "Touch pools, feeding experiences and exhibits on local marine life",
+      "Seaside location near Tojinbo and Mikuni Port, with an on-site restaurant"
+    ],
+    "notes": "Hours are normally 09:00–17:30, extended to 09:00–18:00 in summer and shortened to 09:00–16:30 in winter (November 4–end of February); on selected Golden Week and summer dates the aquarium holds night operation until 20:00. Last admission is 30 minutes before closing (60 minutes on night-operation days). The aquarium is open year-round but may close temporarily or change hours in severe weather; check the official calendar before visiting. General admission is ¥2,200 for adults, ¥1,200 for junior high and elementary students, ¥600 for children aged 3 and over and free under 3; senior, disability, night and last-hour discounts are separate. Free parking is available for 450 cars, with a free shuttle from nearby temporary parking on busy days. From Awara-Onsen Station, Keifuku Bus toward Tojinbo takes about 30 minutes to the Echizen Matsushima Aquarium-mae stop; from Fukui Station, take the Echizen Railway to Awara-Yunomachi (about 40 minutes) and change to a bus (about 15 minutes). Bus fares are not listed on the official access page.",
+    "notesJa": "営業時間は通常9:00〜17:30、夏季は9:00〜18:00、冬季（11月4日〜2月末日）は9:00〜16:30。ゴールデンウィーク・夏季の特定日は20:00までナイター営業があります。最終入館は閉館30分前（ナイター営業日は60分前）です。年中無休ですが、台風・大雪・災害等で臨時休館や時間変更となる場合があるため公式カレンダーで確認してください。一般入館料は大人2,200円、小中学生1,200円、3歳以上600円、3歳未満無料。65歳以上・障がい者・ナイター・閉館1時間前以降の割引は別料金です。無料駐車場450台があり、繁忙期は近隣の臨時駐車場から無料シャトルバスを運行します。北陸新幹線「芦原温泉」駅から京福バス東尋坊行きで約30分「越前松島水族館前」下車すぐ。福井駅からえちぜん鉄道で「あわら湯のまち」駅まで約40分、バス乗り換え約15分です。バス運賃は公式アクセスページに記載がありません。",
+    "parking": "Free parking for 450 cars; free shuttle bus from nearby temporary parking during busy periods.",
+    "parkingJa": "無料駐車場450台。繁忙期は近隣の臨時駐車場から無料シャトルバスを運行。",
+    "openingHours": "09:00–17:30 normally; 09:00–18:00 in summer; 09:00–16:30 in winter (November 4–end of February); extended night hours until 20:00 on selected Golden Week and summer dates. Last admission 30 minutes before closing (60 minutes on night-operation days). Open year-round; temporary weather or disaster closures possible; check the official calendar.",
+    "openingHoursJa": "通常9:00〜17:30、夏季9:00〜18:00、冬季（11月4日〜2月末日）9:00〜16:30。ゴールデンウィーク・夏季の特定日は20:00までナイター営業。最終入館は閉館30分前（ナイター営業日は60分前）。年中無休ですが天候・災害等による臨時休館・時間変更あり（公式カレンダーで確認）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-16",
+      "sourceUrl": "https://www.echizen-aquarium.com/information/hours.html"
+    },
+    "content": {
+      "en": {
+        "name": "Echizen Matsushima Aquarium",
+        "description": "A seaside aquarium on the Echizen coast in Sakai City, with dolphin shows, penguin walks, touch pools and exhibits of Sea of Japan marine life beside the Echizen-Kaga coastal park.",
+        "highlights": [
+          "Dolphin shows and penguin walk presentations beside the Sea of Japan",
+          "Touch pools, feeding experiences and exhibits on local marine life",
+          "Seaside location near Tojinbo and Mikuni Port, with an on-site restaurant"
+        ],
+        "notes": "Hours are normally 09:00–17:30, extended to 09:00–18:00 in summer and shortened to 09:00–16:30 in winter (November 4–end of February); on selected Golden Week and summer dates the aquarium holds night operation until 20:00. Last admission is 30 minutes before closing (60 minutes on night-operation days). The aquarium is open year-round but may close temporarily or change hours in severe weather; check the official calendar before visiting. General admission is ¥2,200 for adults, ¥1,200 for junior high and elementary students, ¥600 for children aged 3 and over and free under 3; senior, disability, night and last-hour discounts are separate. Free parking is available for 450 cars, with a free shuttle from nearby temporary parking on busy days. From Awara-Onsen Station, Keifuku Bus toward Tojinbo takes about 30 minutes to the Echizen Matsushima Aquarium-mae stop; from Fukui Station, take the Echizen Railway to Awara-Yunomachi (about 40 minutes) and change to a bus (about 15 minutes). Bus fares are not listed on the official access page.",
+        "parking": "Free parking for 450 cars; free shuttle bus from nearby temporary parking during busy periods.",
+        "openingHours": "09:00–17:30 normally; 09:00–18:00 in summer; 09:00–16:30 in winter (November 4–end of February); extended night hours until 20:00 on selected Golden Week and summer dates. Last admission 30 minutes before closing (60 minutes on night-operation days). Open year-round; temporary weather or disaster closures possible; check the official calendar."
+      },
+      "ja": {
+        "name": "越前松島水族館",
+        "description": "坂井市三国町の日本海沿いに立つ水族館。イルカショーやペンギンのお散歩、ふれあい・餌やり体験、越前・日本海の海の生き物の展示を楽しめます。東尋坊や三国湊にも近い立地です。",
+        "highlights": [
+          "日本海を望むイルカショーとペンギンのおさんぽタイム",
+          "ふれあい館や餌やり体験、越前・日本海の海洋生物展示",
+          "東尋坊・三国湊に近く、展望レストランもある海辺の水族館"
+        ],
+        "notes": "営業時間は通常9:00〜17:30、夏季は9:00〜18:00、冬季（11月4日〜2月末日）は9:00〜16:30。ゴールデンウィーク・夏季の特定日は20:00までナイター営業があります。最終入館は閉館30分前（ナイター営業日は60分前）です。年中無休ですが、台風・大雪・災害等で臨時休館や時間変更となる場合があるため公式カレンダーで確認してください。一般入館料は大人2,200円、小中学生1,200円、3歳以上600円、3歳未満無料。65歳以上・障がい者・ナイター・閉館1時間前以降の割引は別料金です。無料駐車場450台があり、繁忙期は近隣の臨時駐車場から無料シャトルバスを運行します。北陸新幹線「芦原温泉」駅から京福バス東尋坊行きで約30分「越前松島水族館前」下車すぐ。福井駅からえちぜん鉄道で「あわら湯のまち」駅まで約40分、バス乗り換え約15分です。バス運賃は公式アクセスページに記載がありません。",
+        "parking": "無料駐車場450台。繁忙期は近隣の臨時駐車場から無料シャトルバスを運行。",
+        "openingHours": "通常9:00〜17:30、夏季9:00〜18:00、冬季（11月4日〜2月末日）9:00〜16:30。ゴールデンウィーク・夏季の特定日は20:00までナイター営業。最終入館は閉館30分前（ナイター営業日は60分前）。年中無休ですが天候・災害等による臨時休館・時間変更あり（公式カレンダーで確認）。"
+      }
+    },
+    "officialWebsite": "https://www.echizen-aquarium.com/",
+    "officialWebsiteRequirement": "required",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Matsushima_Aquarium.JPG/1280px-Matsushima_Aquarium.JPG",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Matsushima_Aquarium.JPG/1280px-Matsushima_Aquarium.JPG",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Tomomori, CC BY-SA 3.0, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matsushima_Aquarium.JPG"
+    },
+    "transportOptions": {},
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "collections": [],
+    "recommendedVisitHours": {
+      "min": 2,
+      "max": 3
+    },
+    "durationMetadata": {
+      "method": "manual",
+      "modelVersion": "duration-model-v1",
+      "confidence": "medium",
+      "basis": "Official aquarium guidance estimates 60 minutes for tanks and at least 90–120 minutes with shows; editorial range allows 2–3 hours."
+    },
+    "walkingMin": 75,
+    "walkingIntensity": "low",
+    "walkingMetadata": {
+      "method": "manual",
+      "unit": "minutes",
+      "modelVersion": "walking-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for walking through indoor tanks and outdoor pools and show areas."
+    },
+    "indoorPercent": 55,
+    "comfort": {
+      "heatTolerance": 6,
+      "rainFriendly": 6,
+      "walkingIntensity": 4
+    },
+    "comfortMetadata": {
+      "method": "manual",
+      "modelVersion": "comfort-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for a mixed indoor-outdoor seaside aquarium with some exposed paths."
+    },
+    "crowdMetadata": {
+      "method": "unknown",
+      "modelVersion": "crowd-model-v1",
+      "confidence": "unknown",
+      "basis": "No stable crowd vector was verified; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "ratings": {
+      "overall": 8.7,
+      "couple": 8.6,
+      "summer": 9.2,
+      "winter": 8,
+      "rain": 7.4,
+      "food": 7,
+      "photography": 8.7,
+      "relaxation": 8.3,
+      "value": 8.4,
+      "uniqueness": 8.7
+    },
+    "ratingsSchemaVersion": 2,
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "season": {
+      "spring": 8.6,
+      "summer": 9.2,
+      "autumn": 8.2,
+      "winter": 8
+    },
+    "bestMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "bestSeason": "All Year",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Open year-round; summer shows and outdoor pools peak in warmer months while indoor tanks remain visitable in winter."
+    },
+    "status": "published",
+    "addedAt": "2026-12-17",
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 2200,
+        "max": 2200
+      },
+      "scope": "general_entry",
+      "basis": "Official aquarium general admission page: ordinary adult (一般) admission ¥2,200 (junior high/elementary ¥1,200; age 3+ ¥600; under 3 free). Senior 65+, disability discounts, night admission after 17:00 on night-operation days (¥1,760) and the last-hour discount (¥1,980) are separate conditional products and are not stored as the ordinary adult fee.",
+      "sourceUrls": [
+        "https://www.echizen-aquarium.com/information/price-general.html",
+        "https://www.echizen-aquarium.com/information/hours.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "From Awara-Onsen Station, Keifuku Bus toward Tojinbo takes about 30 minutes to the Echizen Matsushima Aquarium-mae stop; from Fukui Station, Echizen Railway to Awara-Yunomachi takes about 40 minutes followed by a bus of about 15 minutes. The official access page does not state bus fares, so no numeric local-transport fare is stored."
+    },
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tojinbo-cliffs-fukui",
+        "mikuni-port-fukui",
+        "maruoka-castle-fukui",
+        "fukui"
+      ]
+    },
+    "editorial": {
+      "lifecycle": "published",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "Meguruto editorial",
+      "checkedAt": "2026-12-17",
+      "freshness": "current",
+      "changeSummary": "KAI-518: added Echizen Matsushima Aquarium as a Sakai City standalone sight with verified official hours, ordinary adult admission and access notes.",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.echizen-aquarium.com/",
+          "title": "Echizen Matsushima Aquarium official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.echizen-aquarium.com/information/hours.html",
+          "title": "Echizen Matsushima Aquarium: opening days and hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.echizen-aquarium.com/information/price-general.html",
+          "title": "Echizen Matsushima Aquarium: general admission fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.echizen-aquarium.com/information/access.html",
+          "title": "Echizen Matsushima Aquarium: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%B6%8A%E5%89%8D%E6%9D%BE%E5%B3%B6%E6%B0%B4%E6%97%8F%E9%A4%A8",
+          "title": "Japanese Wikipedia: 越前松島水族館",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://commons.wikimedia.org/wiki/File:Matsushima_Aquarium.JPG",
+          "title": "Wikimedia Commons: Matsushima Aquarium",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "fieldSources": {
+        "description": [
+          {
+            "type": "official",
+            "url": "https://www.echizen-aquarium.com/",
+            "title": "Echizen Matsushima Aquarium official site",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "notes": [
+          {
+            "type": "official",
+            "url": "https://www.echizen-aquarium.com/information/hours.html",
+            "title": "Echizen Matsushima Aquarium: opening days and hours",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.echizen-aquarium.com/information/price-general.html",
+            "title": "Echizen Matsushima Aquarium: general admission fees",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.echizen-aquarium.com/information/access.html",
+            "title": "Echizen Matsushima Aquarium: access",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://www.echizen-aquarium.com/information/hours.html",
+            "title": "Echizen Matsushima Aquarium: opening days and hours",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "admission": [
+          {
+            "type": "official",
+            "url": "https://www.echizen-aquarium.com/information/price-general.html",
+            "title": "Echizen Matsushima Aquarium: general admission fees",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.echizen-aquarium.com/information/hours.html",
+            "title": "Echizen Matsushima Aquarium: opening days and hours",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "official",
+            "url": "https://www.echizen-aquarium.com/information/access.html",
+            "title": "Echizen Matsushima Aquarium: access map",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "localTransport": [
+          {
+            "type": "official",
+            "url": "https://www.echizen-aquarium.com/information/access.html",
+            "title": "Echizen Matsushima Aquarium: access",
+            "accessedAt": "2026-12-17"
+          }
+        ]
+      }
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    }
+  },
+  {
+    "id": "echizen-washi-village-papyrus-house",
+    "name": "Echizen Washi Village Papyrus House",
+    "nameJa": "越前和紙の里 パピルス館",
+    "aliases": [
+      "越前和紙の里 パピルス館",
+      "越前和紙の里パピルス館",
+      "パピルス館",
+      "ぱぴるすかん",
+      "Echizen Washi Village Papyrus House",
+      "Papyrus House",
+      "Echizen Washi no Sato",
+      "越前和紙の里"
+    ],
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "kind": "cultural",
+    "role": "standalone",
+    "placeType": "destination",
+    "importance": "notable",
+    "municipalityId": "Fukui:echizen",
+    "coordinates": {
+      "lat": 35.911348,
+      "lng": 136.24331
+    },
+    "categories": [
+      "Craft",
+      "Culture",
+      "Family",
+      "Rain-friendly"
+    ],
+    "tags": [
+      "Echizen Washi Village Papyrus House",
+      "越前和紙の里 パピルス館",
+      "パピルス館",
+      "Echizen Washi",
+      "Washi",
+      "Papermaking",
+      "Echizen City",
+      "Fukui",
+      "Craft Workshop",
+      "Washi Village"
+    ],
+    "description": "A hands-on papermaking facility in Echizen Washi Village, Echizen City, where visitors can make their own sheets of traditional Echizen washi with staff guidance and browse the adjoining washi shop.",
+    "highlights": [
+      "Papermaking workshops for all ages, from color-paper sheets to large tapestries (reservation required)",
+      "Pressed flowers and dyes for personalizing handmade paper",
+      "Echizen washi shop and the wider Washi Village craft facilities nearby"
+    ],
+    "notes": "Papyrus House is open 09:00–16:00 (last workshop reception 15:30, last admission 16:00; the Echizen Washi shop is listed until 16:30), closed Tuesdays and the New Year holidays; temporary closures are announced on the official site. Papermaking experiences are currently all reservation-only and take about 20–40 minutes; basic menus are priced from ¥700 (color-paper size) to ¥2,500 (large sheet), with optional menus from ¥1,300 to ¥3,800. The official page does not list a separate facility admission ticket; workshop participation is paid per activity, and the adjoining Paper and Culture Museum and Udatsu Craft Museum have separate admission. From JR Takefu Station, Fukutetsu Bus Minami-Etsu or Ikeda Line takes about 30 minutes to the Washi no Sato stop; from JR Echizen-Takefu Station, a taxi or rental car takes about 10 minutes and a rental cycle about 20 minutes. The official access page lists parking for about 60 cars and 10 buses.",
+    "notesJa": "パピルス館の開館時間は9:00〜16:00（体験最終受付15:30、最終入館16:00、和紙処えちぜんは16:30まで）。年末年始と毎週火曜日が休館で、臨時休館は公式サイトで案内されます。紙漉き体験は当面すべて予約制で所要約20〜40分、基本メニューは色紙判700円〜大判2,500円、オプションは1,300円〜3,800円です。館の入館券は公式ページに記載がなく、体験ごとの料金制です。隣接する紙の文化博物館・卯立の工芸館は別途入館料がかかります。JR武生駅から福鉄バス南越線または池田線で約30分「和紙の里」下車。JR越前たけふ駅からタクシー・レンタカーで約10分、レンタサイクルで約20分です。公式アクセスマップでは乗用車約60台・バス10台の駐車場が案内されています。",
+    "parking": "Parking for about 60 cars and 10 buses (per official access page).",
+    "parkingJa": "駐車場は乗用車約60台・バス10台（公式アクセスマップによる）。",
+    "openingHours": "09:00–16:00 (last workshop reception 15:30; last admission 16:00; Echizen Washi shop listed until 16:30). Closed Tuesdays and New Year holidays; check official notices for temporary closures.",
+    "openingHoursJa": "9:00〜16:00（体験最終受付15:30、最終入館16:00、和紙処えちぜんは16:30まで）。毎週火曜日と年末年始休館、臨時休館は公式案内で確認。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-16",
+      "sourceUrl": "https://www.echizenwashi.jp/papyrus-house/"
+    },
+    "content": {
+      "en": {
+        "name": "Echizen Washi Village Papyrus House",
+        "description": "A hands-on papermaking facility in Echizen Washi Village, Echizen City, where visitors can make their own sheets of traditional Echizen washi with staff guidance and browse the adjoining washi shop.",
+        "highlights": [
+          "Papermaking workshops for all ages, from color-paper sheets to large tapestries (reservation required)",
+          "Pressed flowers and dyes for personalizing handmade paper",
+          "Echizen washi shop and the wider Washi Village craft facilities nearby"
+        ],
+        "notes": "Papyrus House is open 09:00–16:00 (last workshop reception 15:30, last admission 16:00; the Echizen Washi shop is listed until 16:30), closed Tuesdays and the New Year holidays; temporary closures are announced on the official site. Papermaking experiences are currently all reservation-only and take about 20–40 minutes; basic menus are priced from ¥700 (color-paper size) to ¥2,500 (large sheet), with optional menus from ¥1,300 to ¥3,800. The official page does not list a separate facility admission ticket; workshop participation is paid per activity, and the adjoining Paper and Culture Museum and Udatsu Craft Museum have separate admission. From JR Takefu Station, Fukutetsu Bus Minami-Etsu or Ikeda Line takes about 30 minutes to the Washi no Sato stop; from JR Echizen-Takefu Station, a taxi or rental car takes about 10 minutes and a rental cycle about 20 minutes. The official access page lists parking for about 60 cars and 10 buses.",
+        "parking": "Parking for about 60 cars and 10 buses (per official access page).",
+        "openingHours": "09:00–16:00 (last workshop reception 15:30; last admission 16:00; Echizen Washi shop listed until 16:30). Closed Tuesdays and New Year holidays; check official notices for temporary closures."
+      },
+      "ja": {
+        "name": "越前和紙の里 パピルス館",
+        "description": "越前市新在家町の越前和紙の里にある紙漉き体験施設。スタッフの指導を受けながら自分だけの越前和紙作りに挑戦でき、押し花や染料で飾る体験や和紙ショップも楽しめます。",
+        "highlights": [
+          "色紙判から大判まで選べる、子どもから大人までの紙漉き体験（要予約）",
+          "押し花や染料を使って自分だけの和紙に仕上げる体験",
+          "併設の和紙ショップと、和紙の里内の文化施設・工房めぐり"
+        ],
+        "notes": "パピルス館の開館時間は9:00〜16:00（体験最終受付15:30、最終入館16:00、和紙処えちぜんは16:30まで）。年末年始と毎週火曜日が休館で、臨時休館は公式サイトで案内されます。紙漉き体験は当面すべて予約制で所要約20〜40分、基本メニューは色紙判700円〜大判2,500円、オプションは1,300円〜3,800円です。館の入館券は公式ページに記載がなく、体験ごとの料金制です。隣接する紙の文化博物館・卯立の工芸館は別途入館料がかかります。JR武生駅から福鉄バス南越線または池田線で約30分「和紙の里」下車。JR越前たけふ駅からタクシー・レンタカーで約10分、レンタサイクルで約20分です。公式アクセスマップでは乗用車約60台・バス10台の駐車場が案内されています。",
+        "parking": "駐車場は乗用車約60台・バス10台（公式アクセスマップによる）。",
+        "openingHours": "9:00〜16:00（体験最終受付15:30、最終入館16:00、和紙処えちぜんは16:30まで）。毎週火曜日と年末年始休館、臨時休館は公式案内で確認。"
+      }
+    },
+    "officialWebsite": "https://www.echizenwashi.jp/papyrus-house/",
+    "officialWebsiteRequirement": "required",
+    "heroImageSubject": {
+      "en": "Echizen Washi Village streetscape",
+      "ja": "越前和紙の里の町並み"
+    },
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Echizen_Washi-producing_area_of_Japan.jpg/1280px-Echizen_Washi-producing_area_of_Japan.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Echizen_Washi-producing_area_of_Japan.jpg/1280px-Echizen_Washi-producing_area_of_Japan.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "attribution": "紫煙, CC BY-SA 3.0, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Echizen_Washi-producing_area_of_Japan.jpg"
+    },
+    "transportOptions": {},
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "collections": [],
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 1.5
+    },
+    "durationMetadata": {
+      "method": "manual",
+      "modelVersion": "duration-model-v1",
+      "confidence": "medium",
+      "basis": "Editorial estimate for one papermaking workshop (about 20–40 minutes) plus shop browsing."
+    },
+    "walkingMin": 30,
+    "walkingIntensity": "low",
+    "walkingMetadata": {
+      "method": "manual",
+      "unit": "minutes",
+      "modelVersion": "walking-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for walking through the workshop, shop and neighboring village facilities."
+    },
+    "indoorPercent": 95,
+    "comfort": {
+      "heatTolerance": 9,
+      "rainFriendly": 9,
+      "walkingIntensity": 2
+    },
+    "comfortMetadata": {
+      "method": "manual",
+      "modelVersion": "comfort-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for an indoor workshop facility with covered workspaces."
+    },
+    "crowdMetadata": {
+      "method": "unknown",
+      "modelVersion": "crowd-model-v1",
+      "confidence": "unknown",
+      "basis": "No stable crowd vector was verified; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "ratings": {
+      "overall": 8.4,
+      "couple": 8.5,
+      "summer": 8.1,
+      "winter": 8.2,
+      "rain": 8.6,
+      "food": 5.4,
+      "photography": 8,
+      "relaxation": 8.4,
+      "value": 8.7,
+      "uniqueness": 8.8
+    },
+    "ratingsSchemaVersion": 2,
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "season": {
+      "spring": 8.4,
+      "summer": 8,
+      "autumn": 8.6,
+      "winter": 8.4
+    },
+    "bestMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "bestSeason": "All Year (indoor)",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor papermaking workshops and shop operate year-round, with seasonal floral materials and village scenery."
+    },
+    "status": "published",
+    "addedAt": "2026-12-17",
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "no_single_admission_product",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "per_activity",
+      "basis": "Official Echizen Washi Village Papyrus House page lists paid papermaking workshops (color-paper size ¥700 through large sheet ¥2,500, optional menus ¥1,300–¥3,800; all papermaking experiences currently reservation-only) and does not list a separate facility admission ticket. The destination is activity- and shop-based, so no single admission product or numeric admission price is stored; workshop participation is a separate optional paid activity.",
+      "sourceUrls": [
+        "https://www.echizenwashi.jp/papyrus-house/",
+        "https://www.echizenwashi.jp/access/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Papermaking workshop (basic color-paper size; reservation required)",
+          "price": 700,
+          "sourceUrl": "https://www.echizenwashi.jp/papyrus-house/"
+        },
+        {
+          "name": "Papermaking workshops (other sizes and optional menus, ¥1,100–¥3,800; reservation required)",
+          "sourceUrl": "https://www.echizenwashi.jp/papyrus-house/"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "other",
+      "detail": "From JR Takefu Station, Fukutetsu Bus Minami-Etsu or Ikeda Line takes about 30 minutes to the Washi no Sato stop; from JR Echizen-Takefu Station, a taxi or rental car takes about 10 minutes and a rental cycle about 20 minutes. The official access page does not state walking time or bus fares, so no numeric local-transport fact is stored."
+    },
+    "relationships": {
+      "nearbyDestinationIds": [
+        "takefu-knife-village",
+        "fukui",
+        "eiheiji-temple"
+      ]
+    },
+    "editorial": {
+      "lifecycle": "published",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "Meguruto editorial",
+      "checkedAt": "2026-12-17",
+      "freshness": "current",
+      "changeSummary": "KAI-518: added Echizen Washi Village Papyrus House in Echizen City with verified official hours, workshop scope and access notes.",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.echizenwashi.jp/papyrus-house/",
+          "title": "Echizen Washi Village: Papyrus House",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.echizenwashi.jp/access/",
+          "title": "Echizen Washi Village: access map",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%B6%8A%E5%89%8D%E5%92%8C%E7%B4%99%E3%81%AE%E9%87%8C",
+          "title": "Japanese Wikipedia: 越前和紙の里",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://commons.wikimedia.org/wiki/File:Echizen_Washi-producing_area_of_Japan.jpg",
+          "title": "Wikimedia Commons: Echizen Washi-producing area of Japan",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "fieldSources": {
+        "description": [
+          {
+            "type": "official",
+            "url": "https://www.echizenwashi.jp/papyrus-house/",
+            "title": "Echizen Washi Village: Papyrus House",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "notes": [
+          {
+            "type": "official",
+            "url": "https://www.echizenwashi.jp/papyrus-house/",
+            "title": "Echizen Washi Village: Papyrus House",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.echizenwashi.jp/access/",
+            "title": "Echizen Washi Village: access map",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://www.echizenwashi.jp/papyrus-house/",
+            "title": "Echizen Washi Village: Papyrus House",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "admission": [
+          {
+            "type": "official",
+            "url": "https://www.echizenwashi.jp/papyrus-house/",
+            "title": "Echizen Washi Village: Papyrus House",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "official",
+            "url": "https://www.echizenwashi.jp/access/",
+            "title": "Echizen Washi Village: access map",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "localTransport": [
+          {
+            "type": "official",
+            "url": "https://www.echizenwashi.jp/access/",
+            "title": "Echizen Washi Village: access map",
+            "accessedAt": "2026-12-17"
+          }
+        ]
+      }
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 6.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    }
+  },
+  {
+    "id": "takefu-knife-village",
+    "name": "Takefu Knife Village",
+    "nameJa": "タケフナイフビレッジ",
+    "aliases": [
+      "タケフナイフビレッジ",
+      "たけふないふびれっじ",
+      "Takefu Knife Village Assn",
+      "タケフナイフビレッジ協同組合",
+      "Echizen Uchihamono",
+      "越前打刃物"
+    ],
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "kind": "cultural",
+    "role": "standalone",
+    "placeType": "destination",
+    "importance": "notable",
+    "municipalityId": "Fukui:echizen",
+    "coordinates": {
+      "lat": 35.887989,
+      "lng": 136.236557
+    },
+    "categories": [
+      "Craft",
+      "Culture",
+      "History",
+      "Rain-friendly"
+    ],
+    "tags": [
+      "Takefu Knife Village",
+      "タケフナイフビレッジ",
+      "越前打刃物",
+      "Echizen Uchihamono",
+      "Knives",
+      "Craft Workshop",
+      "Echizen City",
+      "Fukui",
+      "Knife Making"
+    ],
+    "description": "A cooperative knife-making village in Echizen City where workshops of Echizen metalworkers share a facility with a free factory viewing gallery, a knife shop and reservation-only forging and sharpening classes.",
+    "highlights": [
+      "Free factory gallery overlooking craftsmen at work in the shared workshops",
+      "Direct shop for Echizen blades, knives and village-original products",
+      "Reservation-only knife-forging and sharpening classes with working craftsmen"
+    ],
+    "notes": "The village is open 09:00–17:00; the official access page says open year-round except the New Year holidays, while the site footer lists irregular closures, so confirm before travelling. The factory viewing gallery is free and always open, and admission is free; individual knife-making and sharpening classes are paid and require advance booking (double-bevel kitchen knife class ¥20,000, sharpening classes ¥12,000; overseas visitor courses have separate prices). Group guided tours carry a guide fee (¥3,000 per group) and group workshops are currently suspended. The shop sells knives from member makers and offers tax-free shopping with a passport. Free parking is available, including large-bus spaces. From JR Takefu Station a taxi takes about 20 minutes; from JR Echizen-Takefu Station a taxi takes about 10 minutes and a share cycle about 20 minutes; by car it is about 10 minutes from Takefu Interchange. The official access page does not list bus routes or fares.",
+    "notesJa": "営業時間は9:00〜17:00。公式アクセスページには年末年始を除き年中無休とありますが、サイト下部には不定休とも記載があるため訪問前に確認してください。工場見学は無料で常時開放、入館料も無料です。個人向けの包丁づくり・研ぎ教室は事前予約制の有料体験（両刃包丁教室20,000円、研ぎ教室12,000円、海外旅行者向けコースは別料金）です。団体ガイドは1回3,000円で、団体向け体験教室は現在休止中です。ショップでは越前打刃物やオリジナル商品を販売し、パスポート持参で免税対応があります。無料駐車場あり（大型バス可）。JR武生駅からタクシーで約20分、JR越前たけふ駅からタクシーで約10分・シェアサイクルで約20分、武生ICから車で約10分です。公式アクセスページにバス路線・運賃の記載はありません。",
+    "parking": "Free parking, including large-bus spaces (per official group-visit page).",
+    "parkingJa": "無料駐車場あり（大型バス駐車可）。",
+    "openingHours": "09:00–17:00. Official access page says open year-round except New Year holidays; site footer lists irregular closures — confirm before visiting.",
+    "openingHoursJa": "9:00〜17:00。公式アクセスページは年末年始を除き年中無休、サイト下部は不定休との記載があるため訪問前に確認。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-16",
+      "sourceUrl": "https://www.takefu-knifevillage.jp/access/"
+    },
+    "content": {
+      "en": {
+        "name": "Takefu Knife Village",
+        "description": "A cooperative knife-making village in Echizen City where workshops of Echizen metalworkers share a facility with a free factory viewing gallery, a knife shop and reservation-only forging and sharpening classes.",
+        "highlights": [
+          "Free factory gallery overlooking craftsmen at work in the shared workshops",
+          "Direct shop for Echizen blades, knives and village-original products",
+          "Reservation-only knife-forging and sharpening classes with working craftsmen"
+        ],
+        "notes": "The village is open 09:00–17:00; the official access page says open year-round except the New Year holidays, while the site footer lists irregular closures, so confirm before travelling. The factory viewing gallery is free and always open, and admission is free; individual knife-making and sharpening classes are paid and require advance booking (double-bevel kitchen knife class ¥20,000, sharpening classes ¥12,000; overseas visitor courses have separate prices). Group guided tours carry a guide fee (¥3,000 per group) and group workshops are currently suspended. The shop sells knives from member makers and offers tax-free shopping with a passport. Free parking is available, including large-bus spaces. From JR Takefu Station a taxi takes about 20 minutes; from JR Echizen-Takefu Station a taxi takes about 10 minutes and a share cycle about 20 minutes; by car it is about 10 minutes from Takefu Interchange. The official access page does not list bus routes or fares.",
+        "parking": "Free parking, including large-bus spaces (per official group-visit page).",
+        "openingHours": "09:00–17:00. Official access page says open year-round except New Year holidays; site footer lists irregular closures — confirm before visiting."
+      },
+      "ja": {
+        "name": "タケフナイフビレッジ",
+        "description": "越前市の刃物職人たちが集まる協同工房。無料で常時見学できる工場スロープから職人の作業を間近に見られ、直営ショップでは越前打刃物を購入できます。包丁づくりや研ぎの体験教室は要予約です。",
+        "highlights": [
+          "共同工房の職人作業を見られる無料の工場見学スロープ",
+          "越前打刃物やオリジナル商品が揃う直営ショップ",
+          "現役職人に教わる包丁づくり・研ぎの予約制体験教室"
+        ],
+        "notes": "営業時間は9:00〜17:00。公式アクセスページには年末年始を除き年中無休とありますが、サイト下部には不定休とも記載があるため訪問前に確認してください。工場見学は無料で常時開放、入館料も無料です。個人向けの包丁づくり・研ぎ教室は事前予約制の有料体験（両刃包丁教室20,000円、研ぎ教室12,000円、海外旅行者向けコースは別料金）です。団体ガイドは1回3,000円で、団体向け体験教室は現在休止中です。ショップでは越前打刃物やオリジナル商品を販売し、パスポート持参で免税対応があります。無料駐車場あり（大型バス可）。JR武生駅からタクシーで約20分、JR越前たけふ駅からタクシーで約10分・シェアサイクルで約20分、武生ICから車で約10分です。公式アクセスページにバス路線・運賃の記載はありません。",
+        "parking": "無料駐車場あり（大型バス駐車可）。",
+        "openingHours": "9:00〜17:00。公式アクセスページは年末年始を除き年中無休、サイト下部は不定休との記載があるため訪問前に確認。"
+      }
+    },
+    "officialWebsite": "https://www.takefu-knifevillage.jp/",
+    "officialWebsiteRequirement": "required",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/1/13/%E3%82%BF%E3%82%B1%E3%83%95%E3%83%8A%E3%82%A4%E3%83%95%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/%E3%82%BF%E3%82%B1%E3%83%95%E3%83%8A%E3%82%A4%E3%83%95%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "attribution": "池田 拓視, CC BY-SA 3.0, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E3%82%BF%E3%82%B1%E3%83%95%E3%83%8A%E3%82%A4%E3%83%95%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8.jpg"
+    },
+    "transportOptions": {},
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "collections": [],
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 1.5
+    },
+    "durationMetadata": {
+      "method": "manual",
+      "modelVersion": "duration-model-v1",
+      "confidence": "medium",
+      "basis": "Editorial estimate for the factory gallery, exhibition and shop; a knife-making class takes about 6 hours separately."
+    },
+    "walkingMin": 35,
+    "walkingIntensity": "low",
+    "walkingMetadata": {
+      "method": "manual",
+      "unit": "minutes",
+      "modelVersion": "walking-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for walking through the gallery, shop and workshop areas."
+    },
+    "indoorPercent": 85,
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 8,
+      "walkingIntensity": 2
+    },
+    "comfortMetadata": {
+      "method": "manual",
+      "modelVersion": "comfort-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for an indoor facility with workshop noise and heat near the forge area."
+    },
+    "crowdMetadata": {
+      "method": "unknown",
+      "modelVersion": "crowd-model-v1",
+      "confidence": "unknown",
+      "basis": "No stable crowd vector was verified; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "ratings": {
+      "overall": 8.6,
+      "couple": 8.3,
+      "summer": 8.2,
+      "winter": 8.3,
+      "rain": 8.5,
+      "food": 5.6,
+      "photography": 8.3,
+      "relaxation": 7.9,
+      "value": 8.9,
+      "uniqueness": 9.2
+    },
+    "ratingsSchemaVersion": 2,
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "season": {
+      "spring": 8.4,
+      "summer": 8.2,
+      "autumn": 8.6,
+      "winter": 8.5
+    },
+    "bestMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "bestSeason": "All Year (indoor)",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor workshop, gallery and shop are open year-round; weekday visits show more active forging."
+    },
+    "status": "published",
+    "addedAt": "2026-12-17",
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Takefu Knife Village pages state the factory viewing gallery is free and always open (工場見学は無料で常時開放) and the group-visit page lists admission free (入館料：無料). Individual knife-making and sharpening classes and shop purchases are optional paid components; group guided tours have a separate guide fee and group workshops are currently suspended.",
+      "sourceUrls": [
+        "https://www.takefu-knifevillage.jp/factory/",
+        "https://www.takefu-knifevillage.jp/group/",
+        "https://www.takefu-knifevillage.jp/individualws",
+        "https://www.takefu-knifevillage.jp/access/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Double-bevel kitchen knife making class (reservation required)",
+          "price": 20000,
+          "sourceUrl": "https://www.takefu-knifevillage.jp/individualws"
+        },
+        {
+          "name": "Sharpening class (reservation required)",
+          "price": 12000,
+          "sourceUrl": "https://www.takefu-knifevillage.jp/individualws"
+        },
+        {
+          "name": "Knife and craft purchases at the shop (prices vary)",
+          "sourceUrl": "https://www.takefu-knifevillage.jp/shopping/"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "other",
+      "detail": "From JR Takefu Station a taxi takes about 20 minutes; from JR Echizen-Takefu Station a taxi takes about 10 minutes and a share cycle about 20 minutes; by car it is about 10 minutes from Takefu Interchange. The official access page does not state bus routes, walking time or taxi fares, so no numeric local-transport fact is stored."
+    },
+    "relationships": {
+      "nearbyDestinationIds": [
+        "echizen-washi-village-papyrus-house",
+        "fukui",
+        "eiheiji-temple"
+      ]
+    },
+    "editorial": {
+      "lifecycle": "published",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "Meguruto editorial",
+      "checkedAt": "2026-12-17",
+      "freshness": "current",
+      "changeSummary": "KAI-518: added Takefu Knife Village as an Echizen City standalone craft sight with verified official hours, free-admission scope and workshop prices.",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.takefu-knifevillage.jp/",
+          "title": "Takefu Knife Village official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takefu-knifevillage.jp/factory/",
+          "title": "Takefu Knife Village: factory viewing",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takefu-knifevillage.jp/group/",
+          "title": "Takefu Knife Village: group visits and admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takefu-knifevillage.jp/individualws",
+          "title": "Takefu Knife Village: individual workshops",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takefu-knifevillage.jp/access/",
+          "title": "Takefu Knife Village: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%B1%E3%83%95%E3%83%8A%E3%82%A4%E3%83%95%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8",
+          "title": "Japanese Wikipedia: タケフナイフビレッジ",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://commons.wikimedia.org/wiki/File:%E3%82%BF%E3%82%B1%E3%83%95%E3%83%8A%E3%82%A4%E3%83%95%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8.jpg",
+          "title": "Wikimedia Commons: タケフナイフビレッジ",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "fieldSources": {
+        "description": [
+          {
+            "type": "official",
+            "url": "https://www.takefu-knifevillage.jp/factory/",
+            "title": "Takefu Knife Village: factory viewing",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takefu-knifevillage.jp/about/",
+            "title": "Takefu Knife Village: about",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "notes": [
+          {
+            "type": "official",
+            "url": "https://www.takefu-knifevillage.jp/factory/",
+            "title": "Takefu Knife Village: factory viewing",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takefu-knifevillage.jp/group/",
+            "title": "Takefu Knife Village: group visits",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takefu-knifevillage.jp/individualws",
+            "title": "Takefu Knife Village: individual workshops",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takefu-knifevillage.jp/access/",
+            "title": "Takefu Knife Village: access",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://www.takefu-knifevillage.jp/access/",
+            "title": "Takefu Knife Village: access",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "admission": [
+          {
+            "type": "official",
+            "url": "https://www.takefu-knifevillage.jp/factory/",
+            "title": "Takefu Knife Village: factory viewing",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takefu-knifevillage.jp/group/",
+            "title": "Takefu Knife Village: group visits and admission",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takefu-knifevillage.jp/individualws",
+            "title": "Takefu Knife Village: individual workshops",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "official",
+            "url": "https://www.takefu-knifevillage.jp/access/",
+            "title": "Takefu Knife Village: access map",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "localTransport": [
+          {
+            "type": "official",
+            "url": "https://www.takefu-knifevillage.jp/access/",
+            "title": "Takefu Knife Village: access",
+            "accessedAt": "2026-12-17"
+          }
+        ]
+      }
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 6.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    }
+  },
+  {
+    "id": "tsuruga-red-brick-warehouse",
+    "name": "Tsuruga Red Brick Warehouse",
+    "nameJa": "敦賀赤レンガ倉庫",
+    "aliases": [
+      "敦賀赤レンガ倉庫",
+      "つるがあかれんがそうこ",
+      "Tsuruga Akarenga Soko",
+      "Tsuruga Red Brick Warehouse Diorama Hall",
+      "敦賀赤レンガ"
+    ],
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "kind": "historic",
+    "role": "standalone",
+    "placeType": "destination",
+    "importance": "major",
+    "municipalityId": "Fukui:tsuruga",
+    "coordinates": {
+      "lat": 35.661894,
+      "lng": 136.074614
+    },
+    "categories": [
+      "Heritage",
+      "History",
+      "Architecture",
+      "Family",
+      "Rain-friendly",
+      "Photography"
+    ],
+    "tags": [
+      "Tsuruga Red Brick Warehouse",
+      "敦賀赤レンガ倉庫",
+      "Tsuruga",
+      "Red Brick Warehouse",
+      "Diorama",
+      "Port Town",
+      "Fukui",
+      "Meiji-era Heritage"
+    ],
+    "description": "A pair of red-brick petroleum warehouses built in 1905 at Tsuruga Port, now a waterfront heritage complex with a large diorama museum, restaurants, a shop and an open garden.",
+    "highlights": [
+      "1905 red-brick warehouses registered as a national Tangible Cultural Property",
+      "Large-scale diorama of late Meiji to early Showa Tsuruga in the North Building",
+      "Restaurants, cafes and an open garden facing Tsuruga Port"
+    ],
+    "notes": "The complex is open 09:30–22:00, while the North Building Diorama Hall is open 09:30–17:30 (last admission 17:00); restaurant hours vary by shop. The warehouse is closed Wednesdays (or the following day when Wednesday is a holiday) and December 30–January 2. Diorama Hall admission is ¥400 for adults, ¥320 for groups of 20 or more, ¥200 for elementary school students and younger, and ¥160 for groups; children under 3 are free, and disability certificate holders with one helper are free. The model-driving experience is ¥100 per 3 minutes. There is no general admission ticket for the restaurant/shop areas and open garden. From JR Tsuruga Station west exit, the Gurutto Tsuruga Sightseeing Bus stops at the Tsuruga Red Brick Warehouse; the official access page does not give walking time or fare. Parking is available for 60 cars and 3 buses, with bus spaces requiring advance reservation.",
+    "notesJa": "施設全体の開館時間は9:30〜22:00、北棟（ジオラマ館）は9:30〜17:30（最終入館17:00）。レストラン館の営業時間は店舗により異なります。水曜日（祝日の場合は翌日）と12月30日〜1月2日は休館です。ジオラマ館の観覧料は一般400円（20名以上の団体320円）、小学生以下200円（団体160円）、3歳未満無料。障がい者手帳をお持ちの方と付き添い1名は無料です。模型運転体験は1台1回100円（3分間）。レストラン館・ショップ・オープンガーデンには一般入場券がありません。JR敦賀駅西口から「ぐるっと敦賀周遊バス」で「赤レンガ倉庫」バス停下車。公式アクセスページに徒歩時間・運賃の記載はありません。駐車場は乗用車60台・バス3台（バスは要予約）です。",
+    "parking": "60 car spaces and 3 bus spaces; bus parking requires advance reservation.",
+    "parkingJa": "乗用車60台、バス3台（バスは要予約）。",
+    "openingHours": "09:30–22:00 complex hours; North Building Diorama Hall 09:30–17:30 (last admission 17:00). Closed Wednesdays (or the following day if Wednesday is a holiday) and December 30–January 2; restaurant hours vary by shop.",
+    "openingHoursJa": "施設全体9:30〜22:00、北棟（ジオラマ館）9:30〜17:30（最終入館17:00）。水曜日（祝日の場合は翌日）と12月30日〜1月2日休館、レストラン館の営業時間は店舗により異なります。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-16",
+      "sourceUrl": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=5"
+    },
+    "content": {
+      "en": {
+        "name": "Tsuruga Red Brick Warehouse",
+        "description": "A pair of red-brick petroleum warehouses built in 1905 at Tsuruga Port, now a waterfront heritage complex with a large diorama museum, restaurants, a shop and an open garden.",
+        "highlights": [
+          "1905 red-brick warehouses registered as a national Tangible Cultural Property",
+          "Large-scale diorama of late Meiji to early Showa Tsuruga in the North Building",
+          "Restaurants, cafes and an open garden facing Tsuruga Port"
+        ],
+        "notes": "The complex is open 09:30–22:00, while the North Building Diorama Hall is open 09:30–17:30 (last admission 17:00); restaurant hours vary by shop. The warehouse is closed Wednesdays (or the following day when Wednesday is a holiday) and December 30–January 2. Diorama Hall admission is ¥400 for adults, ¥320 for groups of 20 or more, ¥200 for elementary school students and younger, and ¥160 for groups; children under 3 are free, and disability certificate holders with one helper are free. The model-driving experience is ¥100 per 3 minutes. There is no general admission ticket for the restaurant/shop areas and open garden. From JR Tsuruga Station west exit, the Gurutto Tsuruga Sightseeing Bus stops at the Tsuruga Red Brick Warehouse; the official access page does not give walking time or fare. Parking is available for 60 cars and 3 buses, with bus spaces requiring advance reservation.",
+        "parking": "60 car spaces and 3 bus spaces; bus parking requires advance reservation.",
+        "openingHours": "09:30–22:00 complex hours; North Building Diorama Hall 09:30–17:30 (last admission 17:00). Closed Wednesdays (or the following day if Wednesday is a holiday) and December 30–January 2; restaurant hours vary by shop."
+      },
+      "ja": {
+        "name": "敦賀赤レンガ倉庫",
+        "description": "1905年に敦賀港に建てられた赤レンガ造りの石油倉庫を活用した港湾複合施設。北棟のジオラマ館では明治後期から昭和初期の敦賀の町並みを楽しめ、レストラン館やショップ、オープンガーデンも備えます。",
+        "highlights": [
+          "1905年建造の赤レンガ倉庫（国の登録有形文化財）",
+          "北棟ジオラマ館に広がる明治後期〜昭和初期の敦賀の町並み",
+          "敦賀港を望むオープンガーデンとレストラン・カフェ"
+        ],
+        "notes": "施設全体の開館時間は9:30〜22:00、北棟（ジオラマ館）は9:30〜17:30（最終入館17:00）。レストラン館の営業時間は店舗により異なります。水曜日（祝日の場合は翌日）と12月30日〜1月2日は休館です。ジオラマ館の観覧料は一般400円（20名以上の団体320円）、小学生以下200円（団体160円）、3歳未満無料。障がい者手帳をお持ちの方と付き添い1名は無料です。模型運転体験は1台1回100円（3分間）。レストラン館・ショップ・オープンガーデンには一般入場券がありません。JR敦賀駅西口から「ぐるっと敦賀周遊バス」で「赤レンガ倉庫」バス停下車。公式アクセスページに徒歩時間・運賃の記載はありません。駐車場は乗用車60台・バス3台（バスは要予約）です。",
+        "parking": "乗用車60台、バス3台（バスは要予約）。",
+        "openingHours": "施設全体9:30〜22:00、北棟（ジオラマ館）9:30〜17:30（最終入館17:00）。水曜日（祝日の場合は翌日）と12月30日〜1月2日休館、レストラン館の営業時間は店舗により異なります。"
+      }
+    },
+    "officialWebsite": "https://tsuruga-akarenga.jp/",
+    "officialWebsiteRequirement": "required",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Tsuruga_Red_Brick_Warehouce_ac_%281%29.jpg/1280px-Tsuruga_Red_Brick_Warehouce_ac_%281%29.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Tsuruga_Red_Brick_Warehouce_ac_%281%29.jpg/1280px-Tsuruga_Red_Brick_Warehouce_ac_%281%29.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Asturio Cantabrio, CC BY-SA 4.0, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsuruga_Red_Brick_Warehouce_ac_(1).jpg"
+    },
+    "transportOptions": {},
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "collections": [],
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "durationMetadata": {
+      "method": "manual",
+      "modelVersion": "duration-model-v1",
+      "confidence": "medium",
+      "basis": "Editorial estimate for the diorama hall, open garden and a cafe or restaurant stop."
+    },
+    "walkingMin": 45,
+    "walkingIntensity": "low",
+    "walkingMetadata": {
+      "method": "manual",
+      "unit": "minutes",
+      "modelVersion": "walking-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for walking between the North Building, restaurant hall and waterfront garden."
+    },
+    "indoorPercent": 70,
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 8,
+      "walkingIntensity": 3
+    },
+    "comfortMetadata": {
+      "method": "model",
+      "modelVersion": "comfort-model-v1",
+      "confidence": "low",
+      "basis": "derived from indoorPercent=70, kind='historic', walkingMin=45"
+    },
+    "crowdMetadata": {
+      "method": "unknown",
+      "modelVersion": "crowd-model-v1",
+      "confidence": "unknown",
+      "basis": "No stable crowd vector was verified; unknown stays unknown."
+    },
+    "weatherDependence": "moderate",
+    "ratings": {
+      "overall": 8.5,
+      "couple": 8.9,
+      "summer": 8.2,
+      "winter": 8.1,
+      "rain": 8,
+      "food": 7.8,
+      "photography": 9,
+      "relaxation": 8.6,
+      "value": 8.8,
+      "uniqueness": 8.5
+    },
+    "ratingsSchemaVersion": 2,
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "season": {
+      "spring": 8.6,
+      "summer": 8.3,
+      "autumn": 8.5,
+      "winter": 8.1
+    },
+    "bestMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "bestSeason": "All Year",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Year-round waterfront heritage complex; indoor diorama and restaurants are usable in all seasons and the port garden is pleasant in fine weather."
+    },
+    "status": "published",
+    "addedAt": "2026-12-17",
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 400,
+        "max": 400
+      },
+      "scope": "main_site_only",
+      "basis": "Official Tsuruga Red Brick Warehouse visitor guide: North Building Diorama Hall individual general admission ¥400 (groups of 20+ ¥320; elementary school and under ¥200, group ¥160; under 3 and disability certificate holder with one helper free). The Diorama Hall is the main ticketed site; the restaurant/shop buildings and open garden have no general admission ticket, and the model-driving experience (¥100 per 3 minutes) is a separate optional charge.",
+      "sourceUrls": [
+        "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=5",
+        "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=6"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "other",
+      "detail": "The official access page recommends the Gurutto Tsuruga Sightseeing Bus from JR Tsuruga Station west exit to the Tsuruga Red Brick Warehouse stop; the page does not state walking time or bus fare, so no numeric local-transport fact is stored."
+    },
+    "relationships": {
+      "nearbyDestinationIds": [
+        "kehi-jingu-shrine",
+        "fukui"
+      ]
+    },
+    "editorial": {
+      "lifecycle": "published",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "Meguruto editorial",
+      "checkedAt": "2026-12-17",
+      "freshness": "current",
+      "changeSummary": "KAI-518: added Tsuruga Red Brick Warehouse as a Tsuruga City standalone heritage sight with verified hours, Diorama Hall admission and access notes.",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://tsuruga-akarenga.jp/",
+          "title": "Tsuruga Red Brick Warehouse official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=5",
+          "title": "Tsuruga Red Brick Warehouse: visitor information and fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=6",
+          "title": "Tsuruga Red Brick Warehouse: facility guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=3",
+          "title": "Tsuruga Red Brick Warehouse: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%95%A6%E8%B3%80%E8%B5%A4%E3%83%AC%E3%83%B3%E3%82%AC%E5%80%89%E5%BA%AB",
+          "title": "Japanese Wikipedia: 敦賀赤レンガ倉庫",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://commons.wikimedia.org/wiki/File:Tsuruga_Red_Brick_Warehouce_ac_(1).jpg",
+          "title": "Wikimedia Commons: Tsuruga Red Brick Warehouse",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "fieldSources": {
+        "description": [
+          {
+            "type": "official",
+            "url": "https://tsuruga-akarenga.jp/",
+            "title": "Tsuruga Red Brick Warehouse official site",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "notes": [
+          {
+            "type": "official",
+            "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=5",
+            "title": "Tsuruga Red Brick Warehouse: visitor information and fees",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=6",
+            "title": "Tsuruga Red Brick Warehouse: facility guide",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=3",
+            "title": "Tsuruga Red Brick Warehouse: access",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=5",
+            "title": "Tsuruga Red Brick Warehouse: visitor information",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "admission": [
+          {
+            "type": "official",
+            "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=5",
+            "title": "Tsuruga Red Brick Warehouse: visitor information and fees",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=6",
+            "title": "Tsuruga Red Brick Warehouse: facility guide",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "official",
+            "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=3",
+            "title": "Tsuruga Red Brick Warehouse: access map",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "localTransport": [
+          {
+            "type": "official",
+            "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=3",
+            "title": "Tsuruga Red Brick Warehouse: access",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "comfort": [
+          {
+            "type": "calculated",
+            "url": "catalogue-model://kai-89",
+            "title": "comfort-model-v1; derived from indoorPercent=70, kind='historic', walkingMin=45",
+            "accessedAt": "2026-08-14"
+          }
+        ]
+      }
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    }
+  },
+  {
+    "id": "kehi-jingu-shrine",
+    "name": "Kehi Jingu Shrine",
+    "nameJa": "氣比神宮",
+    "aliases": [
+      "氣比神宮",
+      "気比神宮",
+      "けひじんぐう",
+      "けいさん",
+      "Kehi Jingu",
+      "Kehi Shrine",
+      "Kei Shrine"
+    ],
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "kind": "shrine",
+    "role": "standalone",
+    "placeType": "destination",
+    "importance": "major",
+    "municipalityId": "Fukui:tsuruga",
+    "coordinates": {
+      "lat": 35.654958,
+      "lng": 136.074686
+    },
+    "categories": [
+      "Shrine",
+      "History",
+      "Culture",
+      "Sacred Site",
+      "Photography"
+    ],
+    "tags": [
+      "Kehi Jingu Shrine",
+      "氣比神宮",
+      "気比神宮",
+      "Kehi Jingu",
+      "Tsuruga",
+      "Fukui",
+      "Hokuriku Ichinomiya",
+      "Great Torii",
+      "Shrine",
+      "Echizen"
+    ],
+    "description": "The head shrine of the Hokuriku region's Echizen province in Tsuruga, known for its towering wooden torii, long-life water and historic shrine grounds near the port.",
+    "highlights": [
+      "One of Japan's three great wooden torii gates at the shrine entrance",
+      "Historic shrine buildings and the sacred Chomei-sui long-life water",
+      "A short walk from JR Tsuruga Station and close to the port heritage quarter"
+    ],
+    "notes": "The grounds are open 05:00–17:00 from April to September and 06:00–17:00 from October to March; hours differ for New Year's visits. Amulets and goshuin are issued 08:45–16:45. Entry to the shrine grounds is free; there is no admission ticket. Prayers (from ¥6,000 for individuals, reception 09:00–16:00, no reservation required except special days), amulets and goshuin are separate optional services. Free parking is available for 100 cars beside the great torii and on the east side of the grounds. From JR Tsuruga Station it is about 15 minutes on foot, or about 5 minutes by community bus to the Kehi Jingu-mae stop.",
+    "notesJa": "境内の開閉門時間は4月〜9月が5:00〜17:00、10月〜3月が6:00〜17:00（初詣期間は異なります）。お守り・御朱印の授与は8:45〜16:45です。境内参拝は無料で、入場券はありません。ご祈願（個人祈祷は6,000円より、受付9:00〜16:00、特別な日を除き予約不要）、お守り・御朱印は別の任意料金です。無料駐車場100台（大鳥居わき・境内東）。JR敦賀駅から徒歩約15分、駅前からバスで約5分「氣比神宮前」下車です。",
+    "parking": "Free parking for 100 cars beside the great torii and on the east side of the grounds.",
+    "parkingJa": "無料駐車場100台（大鳥居わき・境内東）。",
+    "openingHours": "Grounds open 05:00–17:00 (April–September) and 06:00–17:00 (October–March). Amulets and goshuin issued 08:45–16:45. New Year's visiting hours differ; check official notices.",
+    "openingHoursJa": "境内は4月〜9月5:00〜17:00、10月〜3月6:00〜17:00。お守り・御朱印の授与は8:45〜16:45。初詣期間は時間が異なるため公式案内で確認。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-16",
+      "sourceUrl": "https://kehijingu.jp/"
+    },
+    "content": {
+      "en": {
+        "name": "Kehi Jingu Shrine",
+        "description": "The head shrine of the Hokuriku region's Echizen province in Tsuruga, known for its towering wooden torii, long-life water and historic shrine grounds near the port.",
+        "highlights": [
+          "One of Japan's three great wooden torii gates at the shrine entrance",
+          "Historic shrine buildings and the sacred Chomei-sui long-life water",
+          "A short walk from JR Tsuruga Station and close to the port heritage quarter"
+        ],
+        "notes": "The grounds are open 05:00–17:00 from April to September and 06:00–17:00 from October to March; hours differ for New Year's visits. Amulets and goshuin are issued 08:45–16:45. Entry to the shrine grounds is free; there is no admission ticket. Prayers (from ¥6,000 for individuals, reception 09:00–16:00, no reservation required except special days), amulets and goshuin are separate optional services. Free parking is available for 100 cars beside the great torii and on the east side of the grounds. From JR Tsuruga Station it is about 15 minutes on foot, or about 5 minutes by community bus to the Kehi Jingu-mae stop.",
+        "parking": "Free parking for 100 cars beside the great torii and on the east side of the grounds.",
+        "openingHours": "Grounds open 05:00–17:00 (April–September) and 06:00–17:00 (October–March). Amulets and goshuin issued 08:45–16:45. New Year's visiting hours differ; check official notices."
+      },
+      "ja": {
+        "name": "氣比神宮",
+        "description": "北陸道総鎮守・越前國一之宮として知られる敦賀の古社。日本三大木造鳥居のひとつ大鳥居が迎え、境内には長命水や歴史ある社殿が並びます。敦賀駅や港の歴史地区からも徒歩圏です。",
+        "highlights": [
+          "境内入口に立つ日本三大木造鳥居の大鳥居",
+          "歴史ある社殿と、長寿の御神水として親しまれる長命水",
+          "JR敦賀駅から徒歩圏で、敦賀港の歴史地区にも近い"
+        ],
+        "notes": "境内の開閉門時間は4月〜9月が5:00〜17:00、10月〜3月が6:00〜17:00（初詣期間は異なります）。お守り・御朱印の授与は8:45〜16:45です。境内参拝は無料で、入場券はありません。ご祈願（個人祈祷は6,000円より、受付9:00〜16:00、特別な日を除き予約不要）、お守り・御朱印は別の任意料金です。無料駐車場100台（大鳥居わき・境内東）。JR敦賀駅から徒歩約15分、駅前からバスで約5分「氣比神宮前」下車です。",
+        "parking": "無料駐車場100台（大鳥居わき・境内東）。",
+        "openingHours": "境内は4月〜9月5:00〜17:00、10月〜3月6:00〜17:00。お守り・御朱印の授与は8:45〜16:45。初詣期間は時間が異なるため公式案内で確認。"
+      }
+    },
+    "officialWebsite": "https://kehijingu.jp/",
+    "officialWebsiteRequirement": "required",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Kehi-jingu_otorii-2.jpg/1280px-Kehi-jingu_otorii-2.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Kehi-jingu_otorii-2.jpg/1280px-Kehi-jingu_otorii-2.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "attribution": "Saigen Jiro, CC0, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kehi-jingu_otorii-2.jpg"
+    },
+    "transportOptions": {},
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "collections": [],
+    "recommendedVisitHours": {
+      "min": 0.5,
+      "max": 1
+    },
+    "durationMetadata": {
+      "method": "manual",
+      "modelVersion": "duration-model-v1",
+      "confidence": "medium",
+      "basis": "Editorial estimate for visiting the torii, main shrine, grounds and long-life water."
+    },
+    "walkingMin": 30,
+    "walkingIntensity": "low",
+    "walkingMetadata": {
+      "method": "manual",
+      "unit": "minutes",
+      "modelVersion": "walking-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for walking through the shrine precinct."
+    },
+    "indoorPercent": 0,
+    "comfort": {
+      "heatTolerance": 6,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "comfortMetadata": {
+      "method": "manual",
+      "modelVersion": "comfort-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for an open shrine precinct with limited shelter."
+    },
+    "crowdMetadata": {
+      "method": "unknown",
+      "modelVersion": "crowd-model-v1",
+      "confidence": "unknown",
+      "basis": "No stable crowd vector was verified; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "ratings": {
+      "overall": 8.7,
+      "couple": 8.8,
+      "summer": 8.3,
+      "winter": 7.9,
+      "rain": 6.2,
+      "food": 5.6,
+      "photography": 9,
+      "relaxation": 8.9,
+      "value": 9.4,
+      "uniqueness": 8.8
+    },
+    "ratingsSchemaVersion": 2,
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "season": {
+      "spring": 9,
+      "summer": 8.2,
+      "autumn": 8.6,
+      "winter": 7.9
+    },
+    "bestMonths": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "bestSeason": "Spring & Autumn",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial preference for spring and autumn shrine visits; the grounds are open year-round with New Year crowds and summer festivals."
+    },
+    "status": "published",
+    "addedAt": "2026-12-17",
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "no_single_admission_product",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Kehi Jingu site: the grounds are open to visitors (05:00–17:00 April–September, 06:00–17:00 October–March) with free entry and free parking; no admission ticket is sold. Optional prayers (from ¥6,000 for individuals), amulets and goshuin are separate religious services or purchases.",
+      "sourceUrls": [
+        "https://kehijingu.jp/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Official Kehi Jingu site states about 15 minutes on foot from JR Tsuruga Station, or about 5 minutes by bus to the Kehi Jingu-mae stop (JR北陸本線「敦賀駅」下車 徒歩約15分 又は駅前よりバスにて約5分).",
+      "walkingMinutes": 15,
+      "sourceUrls": [
+        "https://kehijingu.jp/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tsuruga-red-brick-warehouse",
+        "fukui"
+      ]
+    },
+    "editorial": {
+      "lifecycle": "published",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "Meguruto editorial",
+      "checkedAt": "2026-12-17",
+      "freshness": "current",
+      "changeSummary": "KAI-518: added Kehi Jingu Shrine as a Tsuruga City standalone shrine with verified open grounds, free admission scope and access notes.",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://kehijingu.jp/",
+          "title": "Kehi Jingu official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B0%A3%E6%AF%94%E7%A5%9E%E5%AE%AE",
+          "title": "Japanese Wikipedia: 氣比神宮",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://commons.wikimedia.org/wiki/File:Kehi-jingu_otorii-2.jpg",
+          "title": "Wikimedia Commons: Kehi Jingu torii",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "fieldSources": {
+        "description": [
+          {
+            "type": "official",
+            "url": "https://kehijingu.jp/",
+            "title": "Kehi Jingu official site",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "notes": [
+          {
+            "type": "official",
+            "url": "https://kehijingu.jp/",
+            "title": "Kehi Jingu official site",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://kehijingu.jp/",
+            "title": "Kehi Jingu official site",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "admission": [
+          {
+            "type": "official",
+            "url": "https://kehijingu.jp/",
+            "title": "Kehi Jingu official site",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "official",
+            "url": "https://kehijingu.jp/",
+            "title": "Kehi Jingu official site (access map)",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "localTransport": [
+          {
+            "type": "official",
+            "url": "https://kehijingu.jp/",
+            "title": "Kehi Jingu official site (access)",
+            "accessedAt": "2026-12-17"
+          }
+        ]
+      }
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
       "rubricVersion": "kai-89-overall-v2",
       "confidence": "low",
       "coverage": 0.9,

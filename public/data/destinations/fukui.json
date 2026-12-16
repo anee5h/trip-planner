@@ -50,17 +50,36 @@
     "confidence": "beta"
   },
   "collections": [],
-  "relationships": {},
+  "relationships": {
+    "featuredDestinationIds": [
+      "ichijodani-castle",
+      "yokokan-garden",
+      "fukui-city-history-museum",
+      "ichijodani-asakura-family-site-museum"
+    ],
+    "nearbyDestinationIds": [
+      "eiheiji-temple",
+      "fukui-prefectural-dinosaur-museum",
+      "tojinbo-cliffs-fukui",
+      "maruoka-castle-fukui",
+      "mikuni-port-fukui",
+      "echizen-matsushima-aquarium",
+      "echizen-washi-village-papyrus-house",
+      "takefu-knife-village",
+      "tsuruga-red-brick-warehouse",
+      "kehi-jingu-shrine"
+    ]
+  },
   "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Skyline_of_Fukui_City02.jpg",
   "weatherDependence": "moderate",
   "reservation": "None required",
   "parking": "Available on site",
   "walkingIntensity": "high",
-  "role": "standalone",
+  "role": "hub",
   "placeType": "destination",
   "ratingsSchemaVersion": 2,
   "recommendedVisitHours": {
-    "min": 5,
+    "min": 6,
     "max": 12
   },
   "officialWebsite": "https://www.fukuikankou.jp/",
@@ -75,7 +94,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance standard, 0 children, metro=false"
+    "basis": "hub exploration window: importance standard, 4 children, metro=false"
   },
   "walkingMetadata": {
     "method": "model",
@@ -125,5 +144,6 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
-  }
+  },
+  "municipalityId": "Fukui:fukui"
 }

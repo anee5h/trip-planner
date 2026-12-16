@@ -1,0 +1,281 @@
+{
+  "id": "kehi-jingu-shrine",
+  "name": "Kehi Jingu Shrine",
+  "nameJa": "氣比神宮",
+  "aliases": [
+    "氣比神宮",
+    "気比神宮",
+    "けひじんぐう",
+    "けいさん",
+    "Kehi Jingu",
+    "Kehi Shrine",
+    "Kei Shrine"
+  ],
+  "prefecture": "Fukui",
+  "region": "Chubu",
+  "kind": "shrine",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Fukui:tsuruga",
+  "coordinates": {
+    "lat": 35.654958,
+    "lng": 136.074686
+  },
+  "categories": ["Shrine", "History", "Culture", "Sacred Site", "Photography"],
+  "tags": [
+    "Kehi Jingu Shrine",
+    "氣比神宮",
+    "気比神宮",
+    "Kehi Jingu",
+    "Tsuruga",
+    "Fukui",
+    "Hokuriku Ichinomiya",
+    "Great Torii",
+    "Shrine",
+    "Echizen"
+  ],
+  "description": "The head shrine of the Hokuriku region's Echizen province in Tsuruga, known for its towering wooden torii, long-life water and historic shrine grounds near the port.",
+  "highlights": [
+    "One of Japan's three great wooden torii gates at the shrine entrance",
+    "Historic shrine buildings and the sacred Chomei-sui long-life water",
+    "A short walk from JR Tsuruga Station and close to the port heritage quarter"
+  ],
+  "notes": "The grounds are open 05:00–17:00 from April to September and 06:00–17:00 from October to March; hours differ for New Year's visits. Amulets and goshuin are issued 08:45–16:45. Entry to the shrine grounds is free; there is no admission ticket. Prayers (from ¥6,000 for individuals, reception 09:00–16:00, no reservation required except special days), amulets and goshuin are separate optional services. Free parking is available for 100 cars beside the great torii and on the east side of the grounds. From JR Tsuruga Station it is about 15 minutes on foot, or about 5 minutes by community bus to the Kehi Jingu-mae stop.",
+  "notesJa": "境内の開閉門時間は4月〜9月が5:00〜17:00、10月〜3月が6:00〜17:00（初詣期間は異なります）。お守り・御朱印の授与は8:45〜16:45です。境内参拝は無料で、入場券はありません。ご祈願（個人祈祷は6,000円より、受付9:00〜16:00、特別な日を除き予約不要）、お守り・御朱印は別の任意料金です。無料駐車場100台（大鳥居わき・境内東）。JR敦賀駅から徒歩約15分、駅前からバスで約5分「氣比神宮前」下車です。",
+  "parking": "Free parking for 100 cars beside the great torii and on the east side of the grounds.",
+  "parkingJa": "無料駐車場100台（大鳥居わき・境内東）。",
+  "openingHours": "Grounds open 05:00–17:00 (April–September) and 06:00–17:00 (October–March). Amulets and goshuin issued 08:45–16:45. New Year's visiting hours differ; check official notices.",
+  "openingHoursJa": "境内は4月〜9月5:00〜17:00、10月〜3月6:00〜17:00。お守り・御朱印の授与は8:45〜16:45。初詣期間は時間が異なるため公式案内で確認。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://kehijingu.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Kehi Jingu Shrine",
+      "description": "The head shrine of the Hokuriku region's Echizen province in Tsuruga, known for its towering wooden torii, long-life water and historic shrine grounds near the port.",
+      "highlights": [
+        "One of Japan's three great wooden torii gates at the shrine entrance",
+        "Historic shrine buildings and the sacred Chomei-sui long-life water",
+        "A short walk from JR Tsuruga Station and close to the port heritage quarter"
+      ],
+      "notes": "The grounds are open 05:00–17:00 from April to September and 06:00–17:00 from October to March; hours differ for New Year's visits. Amulets and goshuin are issued 08:45–16:45. Entry to the shrine grounds is free; there is no admission ticket. Prayers (from ¥6,000 for individuals, reception 09:00–16:00, no reservation required except special days), amulets and goshuin are separate optional services. Free parking is available for 100 cars beside the great torii and on the east side of the grounds. From JR Tsuruga Station it is about 15 minutes on foot, or about 5 minutes by community bus to the Kehi Jingu-mae stop.",
+      "parking": "Free parking for 100 cars beside the great torii and on the east side of the grounds.",
+      "openingHours": "Grounds open 05:00–17:00 (April–September) and 06:00–17:00 (October–March). Amulets and goshuin issued 08:45–16:45. New Year's visiting hours differ; check official notices."
+    },
+    "ja": {
+      "name": "氣比神宮",
+      "description": "北陸道総鎮守・越前國一之宮として知られる敦賀の古社。日本三大木造鳥居のひとつ大鳥居が迎え、境内には長命水や歴史ある社殿が並びます。敦賀駅や港の歴史地区からも徒歩圏です。",
+      "highlights": [
+        "境内入口に立つ日本三大木造鳥居の大鳥居",
+        "歴史ある社殿と、長寿の御神水として親しまれる長命水",
+        "JR敦賀駅から徒歩圏で、敦賀港の歴史地区にも近い"
+      ],
+      "notes": "境内の開閉門時間は4月〜9月が5:00〜17:00、10月〜3月が6:00〜17:00（初詣期間は異なります）。お守り・御朱印の授与は8:45〜16:45です。境内参拝は無料で、入場券はありません。ご祈願（個人祈祷は6,000円より、受付9:00〜16:00、特別な日を除き予約不要）、お守り・御朱印は別の任意料金です。無料駐車場100台（大鳥居わき・境内東）。JR敦賀駅から徒歩約15分、駅前からバスで約5分「氣比神宮前」下車です。",
+      "parking": "無料駐車場100台（大鳥居わき・境内東）。",
+      "openingHours": "境内は4月〜9月5:00〜17:00、10月〜3月6:00〜17:00。お守り・御朱印の授与は8:45〜16:45。初詣期間は時間が異なるため公式案内で確認。"
+    }
+  },
+  "officialWebsite": "https://kehijingu.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Kehi-jingu_otorii-2.jpg/1280px-Kehi-jingu_otorii-2.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Kehi-jingu_otorii-2.jpg/1280px-Kehi-jingu_otorii-2.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "Saigen Jiro, CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kehi-jingu_otorii-2.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 0.5,
+    "max": 1
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting the torii, main shrine, grounds and long-life water."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking through the shrine precinct."
+  },
+  "indoorPercent": 0,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for an open shrine precinct with limited shelter."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 8.8,
+    "summer": 8.3,
+    "winter": 7.9,
+    "rain": 6.2,
+    "food": 5.6,
+    "photography": 9,
+    "relaxation": 8.9,
+    "value": 9.4,
+    "uniqueness": 8.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9,
+    "summer": 8.2,
+    "autumn": 8.6,
+    "winter": 7.9
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial preference for spring and autumn shrine visits; the grounds are open year-round with New Year crowds and summer festivals."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Kehi Jingu site: the grounds are open to visitors (05:00–17:00 April–September, 06:00–17:00 October–March) with free entry and free parking; no admission ticket is sold. Optional prayers (from ¥6,000 for individuals), amulets and goshuin are separate religious services or purchases.",
+    "sourceUrls": ["https://kehijingu.jp/"],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official Kehi Jingu site states about 15 minutes on foot from JR Tsuruga Station, or about 5 minutes by bus to the Kehi Jingu-mae stop (JR北陸本線「敦賀駅」下車 徒歩約15分 又は駅前よりバスにて約5分).",
+    "walkingMinutes": 15,
+    "sourceUrls": ["https://kehijingu.jp/"],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": ["tsuruga-red-brick-warehouse", "fukui"]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-518: added Kehi Jingu Shrine as a Tsuruga City standalone shrine with verified open grounds, free admission scope and access notes.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://kehijingu.jp/",
+        "title": "Kehi Jingu official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%A3%E6%AF%94%E7%A5%9E%E5%AE%AE",
+        "title": "Japanese Wikipedia: 氣比神宮",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Kehi-jingu_otorii-2.jpg",
+        "title": "Wikimedia Commons: Kehi Jingu torii",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://kehijingu.jp/",
+          "title": "Kehi Jingu official site",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://kehijingu.jp/",
+          "title": "Kehi Jingu official site",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://kehijingu.jp/",
+          "title": "Kehi Jingu official site",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://kehijingu.jp/",
+          "title": "Kehi Jingu official site",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://kehijingu.jp/",
+          "title": "Kehi Jingu official site (access map)",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://kehijingu.jp/",
+          "title": "Kehi Jingu official site (access)",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

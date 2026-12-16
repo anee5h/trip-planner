@@ -1407,7 +1407,8 @@
       "taketomi-island",
       "dmm-kariyushi-aquarium",
       "mishima-skywalk",
-      "omicho-market"
+      "omicho-market",
+      "tsuruga-red-brick-warehouse"
     ],
     "crowd-model-v1": [],
     "transport-access-v1": [
@@ -1962,62 +1963,20 @@
   ],
   "historyNote": "Migration evidence from applies before the KAI-89 final correction pass was overwritten by a zero-change apply; preserved evidence starts at the first non-zero apply after this fix.",
   "lastApplied": {
-    "at": "2026-12-16T15:56",
-    "changeCount": 8,
+    "at": "2026-12-16T16:52",
+    "changeCount": 1,
     "byModel": [
       [
-        "score-rubric-v2",
-        8
+        "comfort-model-v1",
+        1
       ]
     ],
     "sample": [
       {
-        "id": "fugan-canal-kansui-park",
-        "model": "score-rubric-v2",
+        "id": "tsuruga-red-brick-warehouse",
+        "model": "comfort-model-v1",
         "action": "set",
-        "reason": "estimated rubric score 7.1"
-      },
-      {
-        "id": "toyama-prefectural-museum-of-art-and-design",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 7.8"
-      },
-      {
-        "id": "toyama-city-folkcraft-village",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 7.2"
-      },
-      {
-        "id": "zuiryu-ji-takaoka",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 8.2"
-      },
-      {
-        "id": "kanayamachi-casting-district",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 7.1"
-      },
-      {
-        "id": "himi-banya-gai",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 7.2"
-      },
-      {
-        "id": "hotaruika-museum",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 7.1"
-      },
-      {
-        "id": "shinminato-kittokito-market",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 7.2"
+        "reason": "derived from indoorPercent=70, kind='historic', walkingMin=45"
       }
     ]
   }

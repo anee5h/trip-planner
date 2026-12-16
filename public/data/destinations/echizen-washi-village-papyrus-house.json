@@ -1,0 +1,309 @@
+{
+  "id": "echizen-washi-village-papyrus-house",
+  "name": "Echizen Washi Village Papyrus House",
+  "nameJa": "越前和紙の里 パピルス館",
+  "aliases": [
+    "越前和紙の里 パピルス館",
+    "越前和紙の里パピルス館",
+    "パピルス館",
+    "ぱぴるすかん",
+    "Echizen Washi Village Papyrus House",
+    "Papyrus House",
+    "Echizen Washi no Sato",
+    "越前和紙の里"
+  ],
+  "prefecture": "Fukui",
+  "region": "Chubu",
+  "kind": "cultural",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "notable",
+  "municipalityId": "Fukui:echizen",
+  "coordinates": {
+    "lat": 35.911348,
+    "lng": 136.24331
+  },
+  "categories": ["Craft", "Culture", "Family", "Rain-friendly"],
+  "tags": [
+    "Echizen Washi Village Papyrus House",
+    "越前和紙の里 パピルス館",
+    "パピルス館",
+    "Echizen Washi",
+    "Washi",
+    "Papermaking",
+    "Echizen City",
+    "Fukui",
+    "Craft Workshop",
+    "Washi Village"
+  ],
+  "description": "A hands-on papermaking facility in Echizen Washi Village, Echizen City, where visitors can make their own sheets of traditional Echizen washi with staff guidance and browse the adjoining washi shop.",
+  "highlights": [
+    "Papermaking workshops for all ages, from color-paper sheets to large tapestries (reservation required)",
+    "Pressed flowers and dyes for personalizing handmade paper",
+    "Echizen washi shop and the wider Washi Village craft facilities nearby"
+  ],
+  "notes": "Papyrus House is open 09:00–16:00 (last workshop reception 15:30, last admission 16:00; the Echizen Washi shop is listed until 16:30), closed Tuesdays and the New Year holidays; temporary closures are announced on the official site. Papermaking experiences are currently all reservation-only and take about 20–40 minutes; basic menus are priced from ¥700 (color-paper size) to ¥2,500 (large sheet), with optional menus from ¥1,300 to ¥3,800. The official page does not list a separate facility admission ticket; workshop participation is paid per activity, and the adjoining Paper and Culture Museum and Udatsu Craft Museum have separate admission. From JR Takefu Station, Fukutetsu Bus Minami-Etsu or Ikeda Line takes about 30 minutes to the Washi no Sato stop; from JR Echizen-Takefu Station, a taxi or rental car takes about 10 minutes and a rental cycle about 20 minutes. The official access page lists parking for about 60 cars and 10 buses.",
+  "notesJa": "パピルス館の開館時間は9:00〜16:00（体験最終受付15:30、最終入館16:00、和紙処えちぜんは16:30まで）。年末年始と毎週火曜日が休館で、臨時休館は公式サイトで案内されます。紙漉き体験は当面すべて予約制で所要約20〜40分、基本メニューは色紙判700円〜大判2,500円、オプションは1,300円〜3,800円です。館の入館券は公式ページに記載がなく、体験ごとの料金制です。隣接する紙の文化博物館・卯立の工芸館は別途入館料がかかります。JR武生駅から福鉄バス南越線または池田線で約30分「和紙の里」下車。JR越前たけふ駅からタクシー・レンタカーで約10分、レンタサイクルで約20分です。公式アクセスマップでは乗用車約60台・バス10台の駐車場が案内されています。",
+  "parking": "Parking for about 60 cars and 10 buses (per official access page).",
+  "parkingJa": "駐車場は乗用車約60台・バス10台（公式アクセスマップによる）。",
+  "openingHours": "09:00–16:00 (last workshop reception 15:30; last admission 16:00; Echizen Washi shop listed until 16:30). Closed Tuesdays and New Year holidays; check official notices for temporary closures.",
+  "openingHoursJa": "9:00〜16:00（体験最終受付15:30、最終入館16:00、和紙処えちぜんは16:30まで）。毎週火曜日と年末年始休館、臨時休館は公式案内で確認。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.echizenwashi.jp/papyrus-house/"
+  },
+  "content": {
+    "en": {
+      "name": "Echizen Washi Village Papyrus House",
+      "description": "A hands-on papermaking facility in Echizen Washi Village, Echizen City, where visitors can make their own sheets of traditional Echizen washi with staff guidance and browse the adjoining washi shop.",
+      "highlights": [
+        "Papermaking workshops for all ages, from color-paper sheets to large tapestries (reservation required)",
+        "Pressed flowers and dyes for personalizing handmade paper",
+        "Echizen washi shop and the wider Washi Village craft facilities nearby"
+      ],
+      "notes": "Papyrus House is open 09:00–16:00 (last workshop reception 15:30, last admission 16:00; the Echizen Washi shop is listed until 16:30), closed Tuesdays and the New Year holidays; temporary closures are announced on the official site. Papermaking experiences are currently all reservation-only and take about 20–40 minutes; basic menus are priced from ¥700 (color-paper size) to ¥2,500 (large sheet), with optional menus from ¥1,300 to ¥3,800. The official page does not list a separate facility admission ticket; workshop participation is paid per activity, and the adjoining Paper and Culture Museum and Udatsu Craft Museum have separate admission. From JR Takefu Station, Fukutetsu Bus Minami-Etsu or Ikeda Line takes about 30 minutes to the Washi no Sato stop; from JR Echizen-Takefu Station, a taxi or rental car takes about 10 minutes and a rental cycle about 20 minutes. The official access page lists parking for about 60 cars and 10 buses.",
+      "parking": "Parking for about 60 cars and 10 buses (per official access page).",
+      "openingHours": "09:00–16:00 (last workshop reception 15:30; last admission 16:00; Echizen Washi shop listed until 16:30). Closed Tuesdays and New Year holidays; check official notices for temporary closures."
+    },
+    "ja": {
+      "name": "越前和紙の里 パピルス館",
+      "description": "越前市新在家町の越前和紙の里にある紙漉き体験施設。スタッフの指導を受けながら自分だけの越前和紙作りに挑戦でき、押し花や染料で飾る体験や和紙ショップも楽しめます。",
+      "highlights": [
+        "色紙判から大判まで選べる、子どもから大人までの紙漉き体験（要予約）",
+        "押し花や染料を使って自分だけの和紙に仕上げる体験",
+        "併設の和紙ショップと、和紙の里内の文化施設・工房めぐり"
+      ],
+      "notes": "パピルス館の開館時間は9:00〜16:00（体験最終受付15:30、最終入館16:00、和紙処えちぜんは16:30まで）。年末年始と毎週火曜日が休館で、臨時休館は公式サイトで案内されます。紙漉き体験は当面すべて予約制で所要約20〜40分、基本メニューは色紙判700円〜大判2,500円、オプションは1,300円〜3,800円です。館の入館券は公式ページに記載がなく、体験ごとの料金制です。隣接する紙の文化博物館・卯立の工芸館は別途入館料がかかります。JR武生駅から福鉄バス南越線または池田線で約30分「和紙の里」下車。JR越前たけふ駅からタクシー・レンタカーで約10分、レンタサイクルで約20分です。公式アクセスマップでは乗用車約60台・バス10台の駐車場が案内されています。",
+      "parking": "駐車場は乗用車約60台・バス10台（公式アクセスマップによる）。",
+      "openingHours": "9:00〜16:00（体験最終受付15:30、最終入館16:00、和紙処えちぜんは16:30まで）。毎週火曜日と年末年始休館、臨時休館は公式案内で確認。"
+    }
+  },
+  "officialWebsite": "https://www.echizenwashi.jp/papyrus-house/",
+  "officialWebsiteRequirement": "required",
+  "heroImageSubject": {
+    "en": "Echizen Washi Village streetscape",
+    "ja": "越前和紙の里の町並み"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Echizen_Washi-producing_area_of_Japan.jpg/1280px-Echizen_Washi-producing_area_of_Japan.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Echizen_Washi-producing_area_of_Japan.jpg/1280px-Echizen_Washi-producing_area_of_Japan.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "紫煙, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Echizen_Washi-producing_area_of_Japan.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for one papermaking workshop (about 20–40 minutes) plus shop browsing."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking through the workshop, shop and neighboring village facilities."
+  },
+  "indoorPercent": 95,
+  "comfort": {
+    "heatTolerance": 9,
+    "rainFriendly": 9,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for an indoor workshop facility with covered workspaces."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.4,
+    "couple": 8.5,
+    "summer": 8.1,
+    "winter": 8.2,
+    "rain": 8.6,
+    "food": 5.4,
+    "photography": 8,
+    "relaxation": 8.4,
+    "value": 8.7,
+    "uniqueness": 8.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.4,
+    "summer": 8,
+    "autumn": 8.6,
+    "winter": 8.4
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor papermaking workshops and shop operate year-round, with seasonal floral materials and village scenery."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "per_activity",
+    "basis": "Official Echizen Washi Village Papyrus House page lists paid papermaking workshops (color-paper size ¥700 through large sheet ¥2,500, optional menus ¥1,300–¥3,800; all papermaking experiences currently reservation-only) and does not list a separate facility admission ticket. The destination is activity- and shop-based, so no single admission product or numeric admission price is stored; workshop participation is a separate optional paid activity.",
+    "sourceUrls": [
+      "https://www.echizenwashi.jp/papyrus-house/",
+      "https://www.echizenwashi.jp/access/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Papermaking workshop (basic color-paper size; reservation required)",
+        "price": 700,
+        "sourceUrl": "https://www.echizenwashi.jp/papyrus-house/"
+      },
+      {
+        "name": "Papermaking workshops (other sizes and optional menus, ¥1,100–¥3,800; reservation required)",
+        "sourceUrl": "https://www.echizenwashi.jp/papyrus-house/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "other",
+    "detail": "From JR Takefu Station, Fukutetsu Bus Minami-Etsu or Ikeda Line takes about 30 minutes to the Washi no Sato stop; from JR Echizen-Takefu Station, a taxi or rental car takes about 10 minutes and a rental cycle about 20 minutes. The official access page does not state walking time or bus fares, so no numeric local-transport fact is stored."
+  },
+  "relationships": {
+    "nearbyDestinationIds": ["takefu-knife-village", "fukui", "eiheiji-temple"]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-518: added Echizen Washi Village Papyrus House in Echizen City with verified official hours, workshop scope and access notes.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.echizenwashi.jp/papyrus-house/",
+        "title": "Echizen Washi Village: Papyrus House",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.echizenwashi.jp/access/",
+        "title": "Echizen Washi Village: access map",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%B6%8A%E5%89%8D%E5%92%8C%E7%B4%99%E3%81%AE%E9%87%8C",
+        "title": "Japanese Wikipedia: 越前和紙の里",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Echizen_Washi-producing_area_of_Japan.jpg",
+        "title": "Wikimedia Commons: Echizen Washi-producing area of Japan",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.echizenwashi.jp/papyrus-house/",
+          "title": "Echizen Washi Village: Papyrus House",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.echizenwashi.jp/papyrus-house/",
+          "title": "Echizen Washi Village: Papyrus House",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.echizenwashi.jp/access/",
+          "title": "Echizen Washi Village: access map",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.echizenwashi.jp/papyrus-house/",
+          "title": "Echizen Washi Village: Papyrus House",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.echizenwashi.jp/papyrus-house/",
+          "title": "Echizen Washi Village: Papyrus House",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.echizenwashi.jp/access/",
+          "title": "Echizen Washi Village: access map",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.echizenwashi.jp/access/",
+          "title": "Echizen Washi Village: access map",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 6.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}
