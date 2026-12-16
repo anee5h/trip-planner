@@ -108,7 +108,7 @@ afterEach(() => {
 });
 
 describe("AuthProvider sign-in methods", () => {
-  it("keeps iOS Home Screen LINE login on the web", async () => {
+  it("allows LINE app login by default and web login by choice on iOS", async () => {
     vi.stubGlobal(
       "navigator",
       Object.assign(Object.create(navigator), {
@@ -119,6 +119,12 @@ describe("AuthProvider sign-in methods", () => {
     try {
       await render();
       await latestAuth!.signInWithLine();
+      expect(authMock.signInWithOAuth).toHaveBeenLastCalledWith({
+        provider: "custom:line",
+        options: { redirectTo: `${window.location.origin}/` },
+      });
+      authMock.signInWithOAuth.mockResolvedValueOnce({ error: null });
+      await latestAuth!.signInWithLine("web");
       expect(authMock.signInWithOAuth).toHaveBeenLastCalledWith({
         provider: "custom:line",
         options: {

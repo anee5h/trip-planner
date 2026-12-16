@@ -4,7 +4,7 @@ import flightRoutesData from "@/shared/data/flight-estimates.json";
 import busRoutesData from "@/shared/data/bus-routes.json";
 import destinationsData from "@/shared/data/destinations-index.json";
 import airportsData from "@/shared/data/airports.json";
-import { MUNICIPALITY_BUS_SLUG } from "../BusRouteEstimator";
+import { getBusRoute, MUNICIPALITY_BUS_SLUG } from "../BusRouteEstimator";
 import {
   MUNICIPALITY_SHINKANSEN_HUB_IDS,
   SHINKANSEN_ACCESS_HUBS,
@@ -199,6 +199,20 @@ describe("KAI-12 transport registry invariants", () => {
     for (const route of flightRoutes) {
       expect(codes.has(route.from)).toBe(true);
       expect(codes.has(route.to)).toBe(true);
+    }
+  });
+
+  it("offers the daytime Meishin coach in both directions with advance and regular fares", () => {
+    for (const [from, to] of [
+      ["nagoya", "kyoto"],
+      ["kyoto", "nagoya"],
+    ]) {
+      expect(getBusRoute(from, to)).toMatchObject({
+        servicePeriod: "day",
+        timeRange: [135, 160],
+        fare: [1600, 2800],
+        reservationRequired: true,
+      });
     }
   });
 

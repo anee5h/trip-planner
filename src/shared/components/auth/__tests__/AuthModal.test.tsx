@@ -183,6 +183,50 @@ describe("AuthModal", () => {
     );
   });
 
+  it.each(["signin", "signup"] as const)(
+    "offers LINE web login during standalone iOS %s",
+    async (mode) => {
+      vi.stubGlobal(
+        "navigator",
+        Object.assign(Object.create(navigator), { standalone: true }),
+      );
+      try {
+        authMock.signInWithLine.mockResolvedValueOnce({ error: null });
+        renderAuthModal(mode);
+        const button = (key: string) =>
+          Array.from(document.querySelectorAll("button")).find(
+            (el) => el.textContent === key,
+          );
+        if (mode === "signin") {
+          expect(button("auth.lineWebLogin")).toBeUndefined();
+          await act(async () => button("auth.continueWithLine")?.click());
+        }
+        await act(async () => button("auth.lineWebLogin")?.click());
+        expect(authMock.signInWithLine).toHaveBeenCalledWith("web");
+        expect(analyticsMock.markPendingSignup).toHaveBeenCalledWith(
+          "line",
+          "auth_modal",
+          mode,
+        );
+      } finally {
+        vi.unstubAllGlobals();
+      }
+    },
+  );
+
+  it("closes the LINE sign-in disclosure when switching to signup", async () => {
+    renderAuthModal("signin");
+    for (const key of ["auth.continueWithLine", "actions.signUp"]) {
+      const button = Array.from(document.querySelectorAll("button")).find(
+        (el) => el.textContent === key,
+      );
+      await act(async () => button!.click());
+    }
+    expect(document.body.textContent).not.toContain(
+      "auth.lineAccountCreationNotice",
+    );
+  });
+
   it("submits forgot-password email without sending password data", async () => {
     authMock.resetPasswordForEmail.mockResolvedValueOnce({
       data: {},

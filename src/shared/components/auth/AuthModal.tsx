@@ -253,6 +253,7 @@ export function AuthModal({
 
   const handleSocial = async (
     provider: Extract<SignupAuthProvider, "google" | "line">,
+    method?: "web",
   ) => {
     setError("");
     setSuccess("");
@@ -264,8 +265,9 @@ export function AuthModal({
       isSignup ? "signup" : "signin",
     );
     try {
-      const signIn = provider === "line" ? signInWithLine : signInWithGoogle;
-      const result = await signIn();
+      const result = await (provider === "line"
+        ? signInWithLine(method)
+        : signInWithGoogle());
       if (!result) throw new Error("OAuth provider unavailable");
       if (result.error) throw result.error;
     } catch (err: unknown) {
@@ -332,6 +334,21 @@ export function AuthModal({
 
   const lineFirst =
     locale === "ja" || window.matchMedia?.("(max-width: 639px)").matches;
+  const lineWebLogin = lineLoginEnabled &&
+    "standalone" in navigator &&
+    navigator.standalone === true && (
+      <button
+        type="button"
+        disabled={loading}
+        onClick={() => {
+          setLineAccountDisclosure(false);
+          void handleSocial("line", "web");
+        }}
+        className="min-h-11 text-left underline disabled:opacity-50"
+      >
+        {t("auth.lineWebLogin")}
+      </button>
+    );
   const lineButton = lineLoginEnabled && (
     <button
       type="button"
@@ -444,6 +461,7 @@ export function AuthModal({
               {t("auth.continueWithGoogle")}
             </button>
             {!lineFirst && lineButton}
+            {mode === "signup" && lineWebLogin}
             {lineLoginEnabled && (
               <p className="text-xs text-slate-600 dark:text-slate-300">
                 {t("auth.linkExistingLine")}
@@ -489,6 +507,7 @@ export function AuthModal({
                   {t("auth.lineAccountCreationCancel")}
                 </button>
               </div>
+              {lineWebLogin}
             </div>
           )}
 
@@ -639,6 +658,7 @@ export function AuthModal({
               disabled={loading}
               onClick={() => {
                 const nextMode = mode === "signin" ? "signup" : "signin";
+                setLineAccountDisclosure(false);
                 setMode(nextMode);
                 if (nextMode === "signin") {
                   recommendationAnalytics.clearPendingSignup();
