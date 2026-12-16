@@ -596,10 +596,19 @@ describe("DestinationDetails Japanese availability parity (KAI-93)", () => {
       await flush(120);
     });
 
-    // KAI hero rework: the header now exposes one merged location line
-    // (parent, prefecture, Japan) instead of a separate "Located In" badge,
-    // and the at-a-glance facts stay free of the header's location values.
-    expect(host.textContent).toContain("Yokohama City, Kanagawa, Japan");
+    const location = host.querySelector(
+      '[data-testid="destination-part-of"]',
+    )?.parentElement;
+    expect(
+      Array.from(location?.querySelectorAll("a") ?? []).map((a) => [
+        a.textContent,
+        a.getAttribute("href"),
+      ]),
+    ).toEqual([
+      ["Yokohama City", "/destinations/yokohama-city"],
+      ["Kanagawa", "/destinations?prefecture=Kanagawa"],
+      ["Kanto", "/destinations?region=Kanto"],
+    ]);
     const atAGlance = host.querySelector(
       '[data-testid="destination-at-a-glance"]',
     );

@@ -1,3 +1,4 @@
+import { areaLinks, OverviewDiscovery } from "./OverviewDiscovery";
 import {
   recordRecommendationAction,
   recordRankedTripCreation,
@@ -133,7 +134,6 @@ import {
 } from "@/shared/services/place/PlaceCatalog";
 import {
   formatPlaceName,
-  formatPrefecture,
   isDisplayableTag,
   localizePlaceLabel,
 } from "@/shared/utils/placeLabels";
@@ -1874,12 +1874,13 @@ export default function DestinationDetails() {
     };
   })();
   const placeParent =
-    isPlace && parentDestination
+    !isHub && parentDestination
       ? {
           id: parentDestination.id,
           name: getLocalizedPlace(parentDestination, locale).name,
         }
       : undefined;
+  const areas = areaLinks(destination, locale, exploreSearch);
   const detailTabs: { id: DetailTabId; label: string }[] = [
     { id: "overview", label: t("destination.tabs.overview") },
     { id: "cost", label: t("destination.tabs.cost") },
@@ -2047,18 +2048,46 @@ export default function DestinationDetails() {
                 {locale === "ja" ? "ホームシティ" : "Home City"}
               </div>
             )}
-            <div className="flex items-center font-medium">
-              <MapPin className="w-4 h-4 mr-1 text-emerald-700 dark:text-emerald-300" />{" "}
-              {locale === "ja"
-                ? parentDestination
-                  ? `${getLocalizedPlace(parentDestination, locale).name}・${formatPrefecture(destination.prefecture, locale)}`
-                  : formatPrefecture(destination.prefecture, locale)
-                : parentDestination
-                  ? `${getLocalizedPlace(parentDestination, locale).name}, ${destination.prefecture}, Japan`
-                  : `${destination.prefecture}, Japan`}
+            <div className="flex flex-wrap items-baseline gap-x-2">
+              <MapPin
+                aria-hidden
+                className="h-4 w-4 self-center text-emerald-700 dark:text-emerald-300"
+              />
+              {placeParent && (
+                <>
+                  <Link
+                    to={`/destinations/${placeParent.id}`}
+                    state={{ exploreSearch }}
+                    data-testid="destination-part-of"
+                    aria-label={t("destination.heroFacts.partOf", {
+                      name: placeParent.name,
+                    })}
+                    className="py-2 text-lg font-bold text-emerald-700 hover:underline dark:text-emerald-300"
+                  >
+                    {placeParent.name}
+                  </Link>
+                  <span aria-hidden>·</span>
+                </>
+              )}
+              <Link
+                to={areas.prefecture.to}
+                className={`py-2 font-semibold text-emerald-700 hover:underline dark:text-emerald-300 ${placeParent ? "text-[15px]" : "text-lg"}`}
+              >
+                {areas.prefecture.label}
+              </Link>
+              {areas.region && (
+                <>
+                  <span aria-hidden>·</span>
+                  <Link
+                    to={areas.region.to}
+                    className="py-2 text-sm font-normal underline decoration-slate-400 underline-offset-4"
+                  >
+                    {areas.region.label}
+                  </Link>
+                </>
+              )}
             </div>
           </div>
-
           <DestinationHeroFacts
             travelTime={heroTravelTime}
             travelMode={
@@ -2073,24 +2102,7 @@ export default function DestinationDetails() {
             partySize={partySize}
           />
 
-          {placeParent && (
-            <Link
-              to={{
-                pathname: `/destinations/${placeParent.id}`,
-              }}
-              state={{ exploreSearch }}
-              data-testid="destination-part-of"
-              className="mb-3 inline-flex min-h-8 items-center text-sm font-semibold text-emerald-700 dark:text-emerald-300 underline underline-offset-2 focus-visible:outline-2 focus-visible:outline-emerald-300"
-            >
-              {t("destination.heroFacts.partOf", { name: placeParent.name })}
-            </Link>
-          )}
-
-          {/* 3. Badges & Category Tags Row */}
           <div className="flex flex-wrap items-center gap-2 mb-4">
-            <Badge className="bg-emerald-700 hover:bg-emerald-700 border-none shrink-0 px-2.5 py-0.5 text-xs font-semibold">
-              {localizePlaceLabel(destination.region, locale)}
-            </Badge>
             {/* Curated Collection Badges */}
             {(() => {
               const activeCols = (destination.collections || [])
@@ -2374,7 +2386,7 @@ export default function DestinationDetails() {
               childDestinations={childDestinations}
               areaGroups={areaGroups}
             />
-            {placeParent && (
+            {isPlace && placeParent && (
               <Link
                 to={{
                   pathname: `/destinations/${placeParent.id}`,
@@ -2394,6 +2406,19 @@ export default function DestinationDetails() {
                 </span>
               </Link>
             )}
+            <OverviewDiscovery
+              destination={destination}
+              rails={composedDetailRails}
+              areas={areas}
+              locale={locale}
+              exploreSearch={exploreSearch}
+              onViewAll={() => {
+                setActiveTab("map");
+                const tab = document.getElementById("detail-tab-map");
+                tab?.focus({ preventScroll: true });
+                tab?.scrollIntoView({ block: "center" });
+              }}
+            />
           </div>
           <div
             role="tabpanel"
