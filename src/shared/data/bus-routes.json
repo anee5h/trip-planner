@@ -2,6 +2,21 @@
   "transportVersion": 2,
   "routes": [
     {
+      "from": "nagoya",
+      "to": "kyoto",
+      "bidirectional": true,
+      "mode": "bus",
+      "serviceName": "名神ハイウェイバス（京都線）",
+      "operator": "Meitetsu Bus + JR Tokai Bus + West JR Bus + Meihan Kintetsu Bus",
+      "durationMinutes": [135, 160],
+      "reservationRequired": true,
+      "fare": [1600, 2800],
+      "fareVariability": "variable",
+      "sourceUrl": "https://www.meitetsu-bus.co.jp/express/kyoto",
+      "checkedAt": "2026-12-16",
+      "servicePeriod": "day"
+    },
+    {
       "from": "tokyo",
       "to": "kyoto",
       "bidirectional": true,
