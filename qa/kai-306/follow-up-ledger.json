@@ -13748,9 +13748,9 @@
       "title": "KAI-514 add Oshino Hakkai, Oishi Park and Fuji-Q Highland; repair Fuji-north links",
       "baseCommit": "08b1958f3babc2444a55b9801359343fcafd5ff2",
       "pr": {
-        "label": "KAI-514 Fuji north A",
-        "status": "Prepared for review",
-        "url": null
+        "label": "#752",
+        "status": "Open for review",
+        "url": "https://github.com/anee5h/trip-planner/pull/752"
       },
       "reason": "Add the reviewed Fuji-north pilot destinations and update the existing Fuji Five Lakes, Fujikawaguchiko and Fujiyoshida relationships and prose.",
       "sources": [

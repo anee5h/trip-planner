@@ -963,7 +963,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Date: 2026-12-16.
 - Reason: Add the reviewed Fuji-north pilot destinations and update the existing Fuji Five Lakes, Fujikawaguchiko and Fujiyoshida relationships and prose.
-- Related PR: KAI-514 Fuji north A (Prepared for review).
+- Related PR: [#752](https://github.com/anee5h/trip-planner/pull/752) (Open for review).
 - Canonical SHA-256: `86f61cf57291` → `899ad3951c45`.
 - Revert: no.
 
