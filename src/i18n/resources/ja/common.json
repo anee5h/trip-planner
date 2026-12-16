@@ -1002,6 +1002,13 @@
       "plan": "日程",
       "map": "周辺のスポット"
     },
+    "discovery": {
+      "viewAll": "すべて見る",
+      "straightLine": "直線距離",
+      "further": "ほかのエリアを探す",
+      "explore": "{{name}}を探す",
+      "about": "{{name}}について"
+    },
     "heroFacts": {
       "hours": "営業時間",
       "entry": "入場料",
