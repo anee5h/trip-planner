@@ -50,7 +50,14 @@
     "confidence": "beta"
   },
   "collections": [],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": [
+      "takaoka-daibutsu",
+      "takaoka-castle",
+      "zuiryu-ji-takaoka",
+      "kanayamachi-casting-district"
+    ]
+  },
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Takaoka_montage.JPG/330px-Takaoka_montage.JPG",
   "weatherDependence": "moderate",
   "reservation": "None required",

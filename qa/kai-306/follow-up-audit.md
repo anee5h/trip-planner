@@ -1204,3 +1204,100 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### national-crafts-museum-kanazawa
 
 - Changed paths: `(whole destination record)`.
+
+## 23. KAI-518 add Toyama places and promote Toyama hub
+
+- Date: 2026-12-17.
+- Reason: Add the eight Toyama candidates (Fugan Canal Kansui Park, Toyama Prefectural Museum of Art and Design, Toyama City Folkcraft Village, Zuiryu-ji Takaoka, Kanayamachi Casting District, Himi Banya-gai, Hotaruika Museum and Shinminato Kittokito Market), promote the existing Toyama City record to a hub with valid same-municipality featured sights, and repair same-prefecture nearby links for the touched Toyama records.
+- Related PR: KAI-518 (Local work).
+- Canonical SHA-256: `32d5d4fe3700` → `ef2d8dcb90de`.
+- Revert: no.
+
+- Source (2026-12-17): [https://www.kansui-park.jp/access/](https://www.kansui-park.jp/access/).
+- Source (2026-12-17): [https://www.kansui-park.jp/how-to-enjoy-the-park/](https://www.kansui-park.jp/how-to-enjoy-the-park/).
+- Source (2026-12-17): [https://www.info-toyama.com/attractions/11009](https://www.info-toyama.com/attractions/11009).
+- Source (2026-12-17): [https://fugan-suijo-line.jp/](https://fugan-suijo-line.jp/).
+- Source (2026-12-17): [https://tad-toyama.jp/visitor/general](https://tad-toyama.jp/visitor/general).
+- Source (2026-12-17): [https://tad-toyama.jp/visitor/access](https://tad-toyama.jp/visitor/access).
+- Source (2026-12-17): [https://tad-toyama.jp/facility/rooftop](https://tad-toyama.jp/facility/rooftop).
+- Source (2026-12-17): [https://www.info-toyama.com/attractions/80397](https://www.info-toyama.com/attractions/80397).
+- Source (2026-12-17): [https://www.city.toyama.toyama.jp/etc/minzokumingei/](https://www.city.toyama.toyama.jp/etc/minzokumingei/).
+- Source (2026-12-17): [https://www.city.toyama.toyama.jp/etc/minzokumingei/guide.html](https://www.city.toyama.toyama.jp/etc/minzokumingei/guide.html).
+- Source (2026-12-17): [https://www.toyamashi-kankoukyoukai.jp/spot/minzokumingeimura/](https://www.toyamashi-kankoukyoukai.jp/spot/minzokumingeimura/).
+- Source (2026-12-17): [https://www.info-toyama.com/attractions/11017](https://www.info-toyama.com/attractions/11017).
+- Source (2026-12-17): [https://www.zuiryuji.jp/](https://www.zuiryuji.jp/).
+- Source (2026-12-17): [https://www.info-toyama.com/attractions/21009](https://www.info-toyama.com/attractions/21009).
+- Source (2026-12-17): [https://www.takaoka.or.jp/viewpoint/detail_3197.html](https://www.takaoka.or.jp/viewpoint/detail_3197.html).
+- Source (2026-12-17): [https://www.takaoka.or.jp/viewpoint/detail_3245.html](https://www.takaoka.or.jp/viewpoint/detail_3245.html).
+- Source (2026-12-17): [https://www.info-toyama.com/attractions/21100](https://www.info-toyama.com/attractions/21100).
+- Source (2026-12-17): [https://www.info-toyama.com/attractions/21170](https://www.info-toyama.com/attractions/21170).
+- Source (2026-12-17): [https://himi-banya.jp/guide/](https://himi-banya.jp/guide/).
+- Source (2026-12-17): [https://himi-banya.jp/onsen/](https://himi-banya.jp/onsen/).
+- Source (2026-12-17): [https://www.info-toyama.com/attractions/21006](https://www.info-toyama.com/attractions/21006).
+- Source (2026-12-17): [https://hotaruikamuseum.com/museum/guide](https://hotaruikamuseum.com/museum/guide).
+- Source (2026-12-17): [https://hotaruikamuseum.com/museum/about](https://hotaruikamuseum.com/museum/about).
+- Source (2026-12-17): [https://hotaruikamuseum.com/access](https://hotaruikamuseum.com/access).
+- Source (2026-12-17): [https://www.info-toyama.com/attractions/51008](https://www.info-toyama.com/attractions/51008).
+- Source (2026-12-17): [https://www.info-toyama.com/attractions/80032](https://www.info-toyama.com/attractions/80032).
+
+### toyama-city
+
+- Changed paths: `role`, `recommendedVisitHours.min`, `durationMetadata.basis`, `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`.
+- Note: Promoted existing city record to role hub; preserved ID, URL, coordinates and content; featured four same-municipality sights and repaired same-prefecture nearby links.
+
+### toyama-glass-art-museum
+
+- Changed paths: `relationships.parentDestinationId`, `relationships.nearbyDestinationIds`.
+- Note: Existing sight repaired with Toyama City parent containment and same-municipality nearby links.
+
+### takaoka
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+- Note: Repaired same-prefecture nearby links to Takaoka and Kanayamachi sights.
+
+### takaoka-daibutsu
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+- Note: Repaired same-prefecture nearby links.
+
+### takaoka-castle
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+- Note: Repaired same-prefecture nearby links.
+
+### himi
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+- Note: Repaired same-prefecture nearby links to Himi and coastal Toyama sights.
+
+### fugan-canal-kansui-park
+
+- Changed paths: `(whole destination record)`.
+
+### toyama-prefectural-museum-of-art-and-design
+
+- Changed paths: `(whole destination record)`.
+
+### toyama-city-folkcraft-village
+
+- Changed paths: `(whole destination record)`.
+
+### zuiryu-ji-takaoka
+
+- Changed paths: `(whole destination record)`.
+
+### kanayamachi-casting-district
+
+- Changed paths: `(whole destination record)`.
+
+### himi-banya-gai
+
+- Changed paths: `(whole destination record)`.
+
+### hotaruika-museum
+
+- Changed paths: `(whole destination record)`.
+
+### shinminato-kittokito-market
+
+- Changed paths: `(whole destination record)`.

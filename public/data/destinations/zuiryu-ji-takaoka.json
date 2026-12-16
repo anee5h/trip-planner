@@ -1,0 +1,312 @@
+{
+  "id": "zuiryu-ji-takaoka",
+  "name": "Zuiryu-ji Takaoka",
+  "nameJa": "高岡山 瑞龍寺",
+  "aliases": [
+    "高岡山 瑞龍寺",
+    "高岡山瑞龍寺",
+    "瑞龍寺",
+    "ずいりゅうじ",
+    "Zuiryu-ji Takaoka",
+    "Zuiryu-ji",
+    "Zuiryuji"
+  ],
+  "prefecture": "Toyama",
+  "region": "Chubu",
+  "kind": "temple",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Toyama:takaoka",
+  "coordinates": {
+    "lat": 36.735595,
+    "lng": 137.010504
+  },
+  "categories": ["Temple", "History", "Culture", "Architecture", "Sacred Site"],
+  "tags": [
+    "Zuiryu-ji Takaoka",
+    "高岡山 瑞龍寺",
+    "瑞龍寺",
+    "Takaoka",
+    "Toyama",
+    "Soto Zen",
+    "National Treasure",
+    "Zen"
+  ],
+  "description": "A Soto Zen temple in Takaoka founded in the early Edo period as the memorial temple of the Maeda family, with a symmetrical seven-hall layout and three National Treasure buildings.",
+  "highlights": [
+    "Three National Treasure buildings: the Sanmon gate, Buddha Hall and Hatto",
+    "Symmetrical seven-hall Zen layout with covered corridors",
+    "Important Cultural Properties including the Somon gate and Zen hall"
+  ],
+  "notes": "Open 09:00–16:30 (last entry 30 minutes before closing); from December 10 to January 31 the gate closes at 16:00. Adult admission is ¥500, junior high and high school students ¥200 and elementary school students ¥100 (groups of 30 or more: ¥400/¥150/¥70). Free visiting is offered on New Year's Eve and New Year's Day. From Ainokaze Toyama Railway Takaoka Station south exit (Zuiryu-ji exit) it is about 10 minutes on foot, and about 15 minutes from JR Shin-Takaoka Station. Free parking is available for about 100 cars and 13 buses.",
+  "notesJa": "拝観時間は9:00〜16:30（閉門30分前までに入場）。12月10日〜1月31日は16:00閉門です。料金は大人500円、中高生200円、小学生100円（30名以上の団体は400円・150円・70円）。大晦日と元日は無料参拝があります。あいの風とやま鉄道高岡駅南口（瑞龍寺口）から徒歩約10分、JR新高岡駅から徒歩約15分。無料駐車場は普通車約100台・バス13台分があります。",
+  "parking": "Free parking for about 100 cars and 13 buses on site.",
+  "parkingJa": "無料駐車場（普通車約100台、バス13台）。",
+  "openingHours": "09:00–16:30 (last entry 30 minutes before closing); closes at 16:00 from December 10 to January 31.",
+  "openingHoursJa": "9:00〜16:30（閉門30分前までに入場）。12月10日〜1月31日は16:00閉門。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.zuiryuji.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Zuiryu-ji Takaoka",
+      "description": "A Soto Zen temple in Takaoka founded in the early Edo period as the memorial temple of the Maeda family, with a symmetrical seven-hall layout and three National Treasure buildings.",
+      "highlights": [
+        "Three National Treasure buildings: the Sanmon gate, Buddha Hall and Hatto",
+        "Symmetrical seven-hall Zen layout with covered corridors",
+        "Important Cultural Properties including the Somon gate and Zen hall"
+      ],
+      "notes": "Open 09:00–16:30 (last entry 30 minutes before closing); from December 10 to January 31 the gate closes at 16:00. Adult admission is ¥500, junior high and high school students ¥200 and elementary school students ¥100 (groups of 30 or more: ¥400/¥150/¥70). Free visiting is offered on New Year's Eve and New Year's Day. From Ainokaze Toyama Railway Takaoka Station south exit (Zuiryu-ji exit) it is about 10 minutes on foot, and about 15 minutes from JR Shin-Takaoka Station. Free parking is available for about 100 cars and 13 buses.",
+      "parking": "Free parking for about 100 cars and 13 buses on site.",
+      "openingHours": "09:00–16:30 (last entry 30 minutes before closing); closes at 16:00 from December 10 to January 31."
+    },
+    "ja": {
+      "name": "高岡山 瑞龍寺",
+      "description": "加賀藩前田家の菩提寺として江戸初期に建立された曹洞宗の寺院。山門・仏殿・法堂が国宝に指定され、左右対称の伽藍配置と回廊が見どころです。",
+      "highlights": [
+        "国宝の山門・仏殿・法堂",
+        "左右対称の七堂伽藍と回廊",
+        "重要文化財の総門・禅堂など江戸初期の禅宗建築"
+      ],
+      "notes": "拝観時間は9:00〜16:30（閉門30分前までに入場）。12月10日〜1月31日は16:00閉門です。料金は大人500円、中高生200円、小学生100円（30名以上の団体は400円・150円・70円）。大晦日と元日は無料参拝があります。あいの風とやま鉄道高岡駅南口（瑞龍寺口）から徒歩約10分、JR新高岡駅から徒歩約15分。無料駐車場は普通車約100台・バス13台分があります。",
+      "parking": "無料駐車場（普通車約100台、バス13台）。",
+      "openingHours": "9:00〜16:30（閉門30分前までに入場）。12月10日〜1月31日は16:00閉門。"
+    }
+  },
+  "officialWebsite": "https://www.zuiryuji.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Zuiryuji_Temple_2010-08-29_01.jpg/1280px-Zuiryuji_Temple_2010-08-29_01.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Zuiryuji_Temple_2010-08-29_01.jpg/1280px-Zuiryuji_Temple_2010-08-29_01.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "柑橘類, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zuiryuji_Temple_2010-08-29_01.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the main temple buildings, corridors and grounds."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking through the temple precinct and garden paths."
+  },
+  "indoorPercent": 60,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 5,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for a temple visit mixing halls, covered corridors and open grounds."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.8,
+    "couple": 8.4,
+    "summer": 7.7,
+    "winter": 7.9,
+    "rain": 6.4,
+    "food": 4.8,
+    "photography": 8.9,
+    "relaxation": 8.6,
+    "value": 8.7,
+    "uniqueness": 8.7
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.8,
+    "summer": 7.6,
+    "autumn": 8.7,
+    "winter": 7.7
+  },
+  "bestMonths": [3, 4, 5, 9, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial preference for spring and autumn temple visits; the temple is open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 500,
+      "max": 500
+    },
+    "scope": "general_entry",
+    "basis": "Official Zuiryu-ji temple site: adult admission ¥500 (¥400 for groups of 30 or more); junior high and high school students ¥200; elementary school students ¥100. New Year's Eve and New Year's Day free visiting and group/child rates are separate.",
+    "sourceUrls": [
+      "https://www.zuiryuji.jp/",
+      "https://www.info-toyama.com/attractions/21009"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Toyama tourism guide states about 10 minutes on foot from the south exit (Zuiryu-ji exit) of Ainokaze Toyama Railway Takaoka Station, and about 15 minutes from JR Shin-Takaoka Station (高岡駅南口から徒歩約10分 / 新高岡駅から徒歩約15分).",
+    "walkingMinutes": 10,
+    "sourceUrls": ["https://www.info-toyama.com/attractions/21009"],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "takaoka",
+      "takaoka-daibutsu",
+      "takaoka-castle",
+      "kanayamachi-casting-district"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-518: added Zuiryu-ji Takaoka as a Toyama catalogue place with verified official hours, admission and access notes.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.zuiryuji.jp/",
+        "title": "Zuiryu-ji Takaoka official site: hours and admission",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.info-toyama.com/attractions/21009",
+        "title": "Toyama Tourism: Zuiryu-ji Takaoka",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%91%9E%E9%BE%8D%E5%AF%BA_(%E9%AB%98%E5%B2%A1%E5%B8%82)",
+        "title": "Japanese Wikipedia: 瑞龍寺 (高岡市)",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.wikidata.org/wiki/Q11573977",
+        "title": "Wikidata: Zuiryu-ji Temple (Takaoka)",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.zuiryuji.jp/",
+          "title": "Zuiryu-ji Takaoka official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/21009",
+          "title": "Toyama Tourism: Zuiryu-ji Takaoka",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.zuiryuji.jp/",
+          "title": "Zuiryu-ji Takaoka official site: hours and admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/21009",
+          "title": "Toyama Tourism: Zuiryu-ji Takaoka",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.zuiryuji.jp/",
+          "title": "Zuiryu-ji Takaoka official site: hours",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.zuiryuji.jp/",
+          "title": "Zuiryu-ji Takaoka official site: admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/21009",
+          "title": "Toyama Tourism: Zuiryu-ji Takaoka",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/21009",
+          "title": "Toyama Tourism: Zuiryu-ji Takaoka map coordinates",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/21009",
+          "title": "Toyama Tourism: Zuiryu-ji Takaoka access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 8.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-7\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

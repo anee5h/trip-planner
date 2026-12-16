@@ -1,0 +1,339 @@
+{
+  "id": "toyama-city-folkcraft-village",
+  "name": "Toyama City Folkcraft Village",
+  "nameJa": "富山市民俗民芸村",
+  "aliases": [
+    "富山市民俗民芸村",
+    "とやましみんぞくみんげいむら",
+    "民俗民芸村",
+    "Toyama City Folkcraft Village",
+    "Toyama Municipal Folkcraft Village"
+  ],
+  "prefecture": "Toyama",
+  "region": "Chubu",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Toyama:toyama",
+  "coordinates": {
+    "lat": 36.710278,
+    "lng": 137.189444
+  },
+  "categories": ["Museum", "Craft", "Culture", "History", "Walking"],
+  "tags": [
+    "Toyama City Folkcraft Village",
+    "富山市民俗民芸村",
+    "民俗民芸村",
+    "Toyama",
+    "Toyama City",
+    "Folkcraft",
+    "Gassho-zukuri",
+    "Pottery",
+    "Mingei"
+  ],
+  "description": "A hillside museum village in Toyama City where seven small museums, a tea house and a clay-doll workshop occupy traditional buildings, including a relocated gassho-zukuri farmhouse.",
+  "highlights": [
+    "Seven museums covering folklore, archaeology, pottery, medicine and local art",
+    "Relocated gassho-zukuri farmhouse and traditional storehouse buildings",
+    "Pottery and clay-doll painting experiences (separate fees)"
+  ],
+  "notes": "Open 09:00–17:00 (last admission 16:30); closed December 28–January 4 and occasionally for maintenance or exhibition changes; a section of the grounds has been restricted since 13 October 2026, so check the official site before visiting. Admission is ¥100 for one building or ¥530 for the all-building pass (¥90/¥420 for groups of 20 or more); high school students and younger are free, and the tea house matcha set costs ¥700 with pottery and clay-doll painting experiences charged separately. From Toyama Station south exit bus stop 7, take a Toyama Chihou Bus bound for Shin-Sakuradani and get off at 'Toyama Shimin Minzoku Mingei Mura' or 'Anyobo', then walk about 5 minutes; by car it is about 20 minutes from the Hokuriku Expressway Toyama or Toyama-Nishi interchanges. Parking is free in several on-site lots (about 92 cars and 9 large buses).",
+  "notesJa": "開館時間は9:00〜17:00（入館は16:30まで）。12月28日〜1月4日休館、その他臨時休館や展示替えによる休館があります。2026年10月13日から一部区間が通行禁止となっているため、訪問前に公式サイトをご確認ください。観覧料は1館100円、全館券530円（20名以上の団体は90円・420円）、高校生以下無料。茶室円山庵の呈茶は700円、陶芸や土人形の絵付け体験は別料金です。富山駅南口7番のりばから地鉄バス「新桜谷町」行きに乗り、「富山市民俗民芸村」または「安養坊」下車徒歩約5分。車では北陸自動車道富山IC・富山西ICから約20分。駐車場は無料で、村内の複数箇所に普通車約92台・大型9台分があります。",
+  "parking": "Free parking in several on-site lots, including east, west, south and pottery-hall areas (about 92 cars and 9 large buses).",
+  "parkingJa": "村内の東・西・南・陶芸館前などに無料駐車場（普通車約92台、大型9台）。",
+  "openingHours": "09:00–17:00 (last admission 16:30); closed December 28–January 4 and occasionally for maintenance or exhibition changes.",
+  "openingHoursJa": "9:00〜17:00（入館は16:30まで）。12月28日〜1月4日休館、その他臨時休館・展示替え休館あり。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.city.toyama.toyama.jp/etc/minzokumingei/guide.html"
+  },
+  "content": {
+    "en": {
+      "name": "Toyama City Folkcraft Village",
+      "description": "A hillside museum village in Toyama City where seven small museums, a tea house and a clay-doll workshop occupy traditional buildings, including a relocated gassho-zukuri farmhouse.",
+      "highlights": [
+        "Seven museums covering folklore, archaeology, pottery, medicine and local art",
+        "Relocated gassho-zukuri farmhouse and traditional storehouse buildings",
+        "Pottery and clay-doll painting experiences (separate fees)"
+      ],
+      "notes": "Open 09:00–17:00 (last admission 16:30); closed December 28–January 4 and occasionally for maintenance or exhibition changes; a section of the grounds has been restricted since 13 October 2026, so check the official site before visiting. Admission is ¥100 for one building or ¥530 for the all-building pass (¥90/¥420 for groups of 20 or more); high school students and younger are free, and the tea house matcha set costs ¥700 with pottery and clay-doll painting experiences charged separately. From Toyama Station south exit bus stop 7, take a Toyama Chihou Bus bound for Shin-Sakuradani and get off at 'Toyama Shimin Minzoku Mingei Mura' or 'Anyobo', then walk about 5 minutes; by car it is about 20 minutes from the Hokuriku Expressway Toyama or Toyama-Nishi interchanges. Parking is free in several on-site lots (about 92 cars and 9 large buses).",
+      "parking": "Free parking in several on-site lots, including east, west, south and pottery-hall areas (about 92 cars and 9 large buses).",
+      "openingHours": "09:00–17:00 (last admission 16:30); closed December 28–January 4 and occasionally for maintenance or exhibition changes."
+    },
+    "ja": {
+      "name": "富山市民俗民芸村",
+      "description": "呉羽山の麓に七つの博物館と茶室、土人形工房が集まる民俗文化の里。合掌造りの民家や民具、陶磁器、売薬資料、郷土画などを通して富山の暮らしと文化を知ることができます。",
+      "highlights": [
+        "民俗・考古・陶芸・売薬・郷土画など七つの博物館",
+        "移築された合掌造りの民家や蔵の建物",
+        "陶芸や土人形の絵付け体験（別料金）"
+      ],
+      "notes": "開館時間は9:00〜17:00（入館は16:30まで）。12月28日〜1月4日休館、その他臨時休館や展示替えによる休館があります。2026年10月13日から一部区間が通行禁止となっているため、訪問前に公式サイトをご確認ください。観覧料は1館100円、全館券530円（20名以上の団体は90円・420円）、高校生以下無料。茶室円山庵の呈茶は700円、陶芸や土人形の絵付け体験は別料金です。富山駅南口7番のりばから地鉄バス「新桜谷町」行きに乗り、「富山市民俗民芸村」または「安養坊」下車徒歩約5分。車では北陸自動車道富山IC・富山西ICから約20分。駐車場は無料で、村内の複数箇所に普通車約92台・大型9台分があります。",
+      "parking": "村内の東・西・南・陶芸館前などに無料駐車場（普通車約92台、大型9台）。",
+      "openingHours": "9:00〜17:00（入館は16:30まで）。12月28日〜1月4日休館、その他臨時休館・展示替え休館あり。"
+    }
+  },
+  "officialWebsite": "https://www.city.toyama.toyama.jp/etc/minzokumingei/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Thatched_Roof_Folk_Art_Museum.jpg/1280px-Thatched_Roof_Folk_Art_Museum.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Thatched_Roof_Folk_Art_Museum.jpg/1280px-Thatched_Roof_Folk_Art_Museum.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "attribution": "tsuda, CC BY-SA 2.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thatched_Roof_Folk_Art_Museum.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 2,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting several museum buildings, the tea house and the grounds at a relaxed pace."
+  },
+  "walkingMin": 75,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking between the scattered museum buildings on the hillside site."
+  },
+  "indoorPercent": 55,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 6,
+    "walkingIntensity": 4
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for a mix of indoor museum buildings and outdoor paths between them."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.2,
+    "summer": 7.4,
+    "winter": 7.2,
+    "rain": 6,
+    "food": 5.2,
+    "photography": 8.3,
+    "relaxation": 8.5,
+    "value": 9.2,
+    "uniqueness": 8.6
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.6,
+    "summer": 7.3,
+    "autumn": 9.1,
+    "winter": 7
+  },
+  "bestMonths": [4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial preference for spring greenery and autumn foliage around the hillside museum village; facilities close for New Year."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 530,
+      "max": 530
+    },
+    "scope": "whole_area",
+    "basis": "Official Folkcraft Village guide: adult all-building pass ¥530 (¥420 for groups of 20 or more); one building ¥100 (¥90 for groups). High school students and younger are free. Tea house matcha and pottery/clay-doll experiences are charged separately and are not included.",
+    "sourceUrls": [
+      "https://www.city.toyama.toyama.jp/etc/minzokumingei/",
+      "https://www.city.toyama.toyama.jp/etc/minzokumingei/guide.html",
+      "https://www.toyamashi-kankoukyoukai.jp/spot/minzokumingeimura/",
+      "https://www.info-toyama.com/attractions/11017"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "other",
+    "detail": "From Toyama Station south exit bus stop 7, Toyama Chihou Bus bound for Shin-Sakuradani takes about 10 minutes to 'Toyama Shimin Minzoku Mingei Mura' or 'Anyobo', then about 5 minutes on foot. Bus fare is not stored here.",
+    "sourceUrls": [
+      "https://www.info-toyama.com/attractions/11017",
+      "https://www.toyamashi-kankoukyoukai.jp/spot/minzokumingeimura/"
+    ]
+  },
+  "relationships": {
+    "parentDestinationId": "toyama-city",
+    "nearbyDestinationIds": [
+      "toyama-city",
+      "toyama-glass-art-museum",
+      "fugan-canal-kansui-park",
+      "toyama-prefectural-museum-of-art-and-design"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-518: added Toyama City Folkcraft Village as a Toyama catalogue place with verified official hours, admission and access notes.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.toyama.toyama.jp/etc/minzokumingei/",
+        "title": "Toyama City Folkcraft Village official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.city.toyama.toyama.jp/etc/minzokumingei/guide.html",
+        "title": "Toyama City Folkcraft Village: visitor guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.city.toyama.toyama.jp/etc/minzokumingei/access.html",
+        "title": "Toyama City Folkcraft Village: access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.toyamashi-kankoukyoukai.jp/spot/minzokumingeimura/",
+        "title": "Toyama City Tourism: Toyama City Folkcraft Village",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.info-toyama.com/attractions/11017",
+        "title": "Toyama Tourism: Toyama City Folkcraft Village",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E5%B8%82%E6%B0%91%E4%BF%97%E6%B0%91%E8%8A%B8%E6%9D%91",
+        "title": "Japanese Wikipedia: 富山市民俗民芸村",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.toyama.toyama.jp/etc/minzokumingei/",
+          "title": "Toyama City Folkcraft Village official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.toyamashi-kankoukyoukai.jp/spot/minzokumingeimura/",
+          "title": "Toyama City Tourism: Toyama City Folkcraft Village",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.toyama.toyama.jp/etc/minzokumingei/guide.html",
+          "title": "Toyama City Folkcraft Village: visitor guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/11017",
+          "title": "Toyama Tourism: Toyama City Folkcraft Village",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.toyama.toyama.jp/etc/minzokumingei/guide.html",
+          "title": "Toyama City Folkcraft Village: visitor guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.city.toyama.toyama.jp/etc/minzokumingei/",
+          "title": "Toyama City Folkcraft Village official site",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.toyama.toyama.jp/etc/minzokumingei/",
+          "title": "Toyama City Folkcraft Village official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.city.toyama.toyama.jp/etc/minzokumingei/guide.html",
+          "title": "Toyama City Folkcraft Village: visitor guide",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.toyamashi-kankoukyoukai.jp/spot/minzokumingeimura/",
+          "title": "Toyama City Tourism: Toyama City Folkcraft Village location",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/11017",
+          "title": "Toyama Tourism: Toyama City Folkcraft Village access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.toyamashi-kankoukyoukai.jp/spot/minzokumingeimura/",
+          "title": "Toyama City Tourism: Toyama City Folkcraft Village access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

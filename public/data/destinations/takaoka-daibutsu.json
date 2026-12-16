@@ -69,7 +69,12 @@
     }
   ],
   "relationships": {
-    "nearbyDestinationIds": ["takaoka"]
+    "nearbyDestinationIds": [
+      "takaoka",
+      "takaoka-castle",
+      "zuiryu-ji-takaoka",
+      "kanayamachi-casting-district"
+    ]
   },
   "content": {
     "en": {

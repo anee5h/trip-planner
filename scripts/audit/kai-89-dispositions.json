@@ -1068,6 +1068,31 @@
       "category": "B",
       "action": "confidence-gated",
       "reason": "KAI-518 reviewed Omicho Market's derived compact-arcade comfort vector alongside Ensuin and Fujita Memorial Garden. The shared 5/6/3 vector is low-confidence editorial/model comfort evidence only; keep it confidence gated."
+    },
+    "comfort:2ace3d5bc3c9": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-518 reviewed Kanayamachi Casting District's open historic-streetscape comfort estimate alongside Chiringashima and Nagamachi. The shared 6/3/4 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
+    },
+    "comfort:586d3c475804": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-518 reviewed Shinminato Kittokito Market's indoor market-hall comfort estimate alongside Hita Onsen and Kinrin Lake. The shared 8/7/2 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
+    },
+    "comfort:bb1623f586d6": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-518 reviewed Himi Banya-gai's mostly indoor market comfort estimate alongside Sakura Castle and Shirakawa Village. The shared 8/7/3 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
+    },
+    "comfort:c4fca882073d": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-518 reviewed Fugan Canal Kansui Park's open waterfront comfort estimate alongside Ibaraki Mount Tsukuba and Miho no Matsubara. The shared 7/3/3 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
+    },
+    "comfort:eb3abaaf92d6": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-518 reviewed Zuiryu-ji's temple precinct comfort estimate alongside Kujukushima and Sun Messe Nichinan. The shared 7/5/3 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
     }
   }
 }

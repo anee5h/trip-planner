@@ -694,6 +694,49 @@ for (const [ticket, id, name, description] of [
     "National Crafts Museum Kanazawa",
     /national museum devoted to crafts/,
   ],
+  [
+    "KAI-518",
+    "fugan-canal-kansui-park",
+    "Fugan Canal Kansui Park",
+    /historic Fugan Canal/,
+  ],
+  [
+    "KAI-518",
+    "toyama-prefectural-museum-of-art-and-design",
+    "Toyama Prefectural Museum of Art and Design",
+    /prefectural art and design museum/,
+  ],
+  [
+    "KAI-518",
+    "toyama-city-folkcraft-village",
+    "Toyama City Folkcraft Village",
+    /hillside museum village/,
+  ],
+  [
+    "KAI-518",
+    "zuiryu-ji-takaoka",
+    "Zuiryu-ji Takaoka",
+    /symmetrical seven-hall/,
+  ],
+  [
+    "KAI-518",
+    "kanayamachi-casting-district",
+    "Kanayamachi Casting District",
+    /500 metres of stone-paved/,
+  ],
+  ["KAI-518", "himi-banya-gai", "Himi Banya-gai", /about 30 shops/],
+  [
+    "KAI-518",
+    "hotaruika-museum",
+    "Hotaruika Museum",
+    /firefly squid and Toyama Bay/,
+  ],
+  [
+    "KAI-518",
+    "shinminato-kittokito-market",
+    "Shinminato Kittokito Market",
+    /Shinminato fishing port/,
+  ],
 ] as const) {
   test(
     ticket + " guest can find " + name + " and add/save it",

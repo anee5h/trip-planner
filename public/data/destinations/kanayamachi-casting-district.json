@@ -1,0 +1,361 @@
+{
+  "id": "kanayamachi-casting-district",
+  "name": "Kanayamachi Casting District",
+  "nameJa": "金屋町",
+  "aliases": [
+    "金屋町",
+    "かなやまち",
+    "Kenaya-machi",
+    "Kanaya-machi",
+    "Kanayamachi",
+    "Kanayamachi Casting District",
+    "高岡市金屋町"
+  ],
+  "prefecture": "Toyama",
+  "region": "Chubu",
+  "kind": "district",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Toyama:takaoka",
+  "coordinates": {
+    "lat": 36.750576,
+    "lng": 137.0062
+  },
+  "categories": ["History", "Culture", "Craft", "Historic District", "Walking"],
+  "tags": [
+    "Kanayamachi Casting District",
+    "金屋町",
+    "高岡",
+    "Takaoka",
+    "Toyama",
+    "Takaoka Copperware",
+    "Casting",
+    "Historic Preservation"
+  ],
+  "description": "A preserved casting district in Takaoka where about 500 metres of stone-paved lanes and senbon-goshi lattice houses recall the birthplace of Takaoka copperware.",
+  "highlights": [
+    "About 500 metres of stone-paved streets and senbon-goshi lattice facades",
+    "Important Preservation District for Groups of Traditional Buildings, designated in 2012",
+    "Foundries, showrooms, the Takaoka Casting Museum and hands-on workshops"
+  ],
+  "notes": "The district streets are open to walk at any time with no single admission fee. The Takaoka Casting Museum is open 09:00–16:30 (closed Tuesdays or the next day if Tuesday is a holiday, and December 29–January 3) and charges ¥300 for high school students and older. Foundries and workshops keep their own hours and charge separate fees; Imono Kobo Risaburo offers a reserved casting experience (about 60 minutes, from ¥4,000), and other shops offer tin accessory workshops. From Ainokaze Toyama Railway Takaoka Station north exit (Jōkōen exit) it is about 20 minutes on foot; a local bus to the 'Kanaya' stop is also available. Parking is limited to a small car park (7–8 spaces) and sightseeing bus parking for 4 large buses.",
+  "notesJa": "町並みは終日散策でき、決まった入館料はありません。高岡市鋳物資料館は9:00〜16:30（火曜休館、祝日の場合は翌日、12月29日〜1月3日休館）、高校生以上300円。工房や体験店はそれぞれ営業時間・料金が異なり、鋳物工房利三郎では予約制の鋳物体験（約60分、4,000円から）が楽しめます。あいの風とやま鉄道高岡駅北口（古城公園口）から徒歩約20分、加越能バス「金屋」下車すぐ。駐車場は金屋緑地公園の7〜8台と観光バス4台分に限られます。",
+  "parking": "Limited parking at Kanaya Ryokuchi Park (about 7–8 cars) and sightseeing bus parking for 4 large buses; check local signage.",
+  "parkingJa": "金屋緑地公園駐車場（普通車7〜8台）と観光バス専用駐車場（大型4台）。現地案内をご確認ください。",
+  "openingHours": "District streets are open to walk at any time. Museums, foundries, shops and workshops keep their own hours.",
+  "openingHoursJa": "町並みは終日散策できます。資料館・工房・店舗はそれぞれ営業時間が異なります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.takaoka.or.jp/viewpoint/detail_3197.html"
+  },
+  "content": {
+    "en": {
+      "name": "Kanayamachi Casting District",
+      "description": "A preserved casting district in Takaoka where about 500 metres of stone-paved lanes and senbon-goshi lattice houses recall the birthplace of Takaoka copperware.",
+      "highlights": [
+        "About 500 metres of stone-paved streets and senbon-goshi lattice facades",
+        "Important Preservation District for Groups of Traditional Buildings, designated in 2012",
+        "Foundries, showrooms, the Takaoka Casting Museum and hands-on workshops"
+      ],
+      "notes": "The district streets are open to walk at any time with no single admission fee. The Takaoka Casting Museum is open 09:00–16:30 (closed Tuesdays or the next day if Tuesday is a holiday, and December 29–January 3) and charges ¥300 for high school students and older. Foundries and workshops keep their own hours and charge separate fees; Imono Kobo Risaburo offers a reserved casting experience (about 60 minutes, from ¥4,000), and other shops offer tin accessory workshops. From Ainokaze Toyama Railway Takaoka Station north exit (Jōkōen exit) it is about 20 minutes on foot; a local bus to the 'Kanaya' stop is also available. Parking is limited to a small car park (7–8 spaces) and sightseeing bus parking for 4 large buses.",
+      "parking": "Limited parking at Kanaya Ryokuchi Park (about 7–8 cars) and sightseeing bus parking for 4 large buses; check local signage.",
+      "openingHours": "District streets are open to walk at any time. Museums, foundries, shops and workshops keep their own hours."
+    },
+    "ja": {
+      "name": "金屋町",
+      "description": "高岡鋳物発祥の地として知られる町並み。約500メートルの石畳の道に千本格子の町家が連なり、鋳物工房や体験店、資料館が点在します。",
+      "highlights": [
+        "約500メートル続く石畳と千本格子の町家",
+        "2012年に鋳物師町として全国初の重要伝統的建造物群保存地区に選定",
+        "鋳物工房やショールーム、高岡市鋳物資料館、体験教室"
+      ],
+      "notes": "町並みは終日散策でき、決まった入館料はありません。高岡市鋳物資料館は9:00〜16:30（火曜休館、祝日の場合は翌日、12月29日〜1月3日休館）、高校生以上300円。工房や体験店はそれぞれ営業時間・料金が異なり、鋳物工房利三郎では予約制の鋳物体験（約60分、4,000円から）が楽しめます。あいの風とやま鉄道高岡駅北口（古城公園口）から徒歩約20分、加越能バス「金屋」下車すぐ。駐車場は金屋緑地公園の7〜8台と観光バス4台分に限られます。",
+      "parking": "金屋緑地公園駐車場（普通車7〜8台）と観光バス専用駐車場（大型4台）。現地案内をご確認ください。",
+      "openingHours": "町並みは終日散策できます。資料館・工房・店舗はそれぞれ営業時間が異なります。"
+    }
+  },
+  "officialWebsite": "https://www.takaoka.or.jp/viewpoint/detail_3197.html",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Kanaya-machi_in_Takaoka.jpg/1280px-Kanaya-machi_in_Takaoka.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Kanaya-machi_in_Takaoka.jpg/1280px-Kanaya-machi_in_Takaoka.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "attribution": "Miyuki Meinaka, Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanaya-machi_in_Takaoka.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for walking the historic streets and visiting one museum or workshop."
+  },
+  "walkingMin": 60,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking the stone-paved district and side lanes."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 3,
+    "walkingIntensity": 4
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for an open historic streetscape with limited indoor shelter."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.4,
+    "couple": 8.3,
+    "summer": 7.3,
+    "winter": 7.4,
+    "rain": 5.4,
+    "food": 5.8,
+    "photography": 8.6,
+    "relaxation": 8,
+    "value": 8.9,
+    "uniqueness": 8.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.4,
+    "summer": 7.2,
+    "autumn": 8.6,
+    "winter": 7.3
+  },
+  "bestMonths": [4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial preference for mild-weather walks through the lattice-house streets; the district is visitable year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Takaoka tourism and Toyama tourism guidance describe Kanayamachi as an open preservation district of streets and lattice houses with no single admission fee. The Takaoka Casting Museum, foundries and hands-on workshops charge separate fees.",
+    "sourceUrls": [
+      "https://www.takaoka.or.jp/viewpoint/detail_3197.html",
+      "https://www.info-toyama.com/attractions/21100",
+      "https://www.takaoka.or.jp/viewpoint/detail_3245.html",
+      "https://www.info-toyama.com/attractions/21170"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Takaoka Casting Museum (adult admission)",
+        "price": 300,
+        "sourceUrl": "https://www.info-toyama.com/attractions/21170"
+      },
+      {
+        "name": "Imono Kobo Risaburo casting workshop (reservation required; fares vary by craft, from ¥4,000)",
+        "sourceUrl": "https://www.takaoka.or.jp/viewpoint/detail_3245.html"
+      },
+      {
+        "name": "Tin accessory and other craft workshops in the district (charges vary)",
+        "sourceUrl": "https://www.takaoka.or.jp/viewpoint/detail_3197.html"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official Takaoka tourism and Toyama tourism guides state about 20 minutes on foot from Ainokaze Toyama Railway Takaoka Station north exit (Jōkōen exit) to Kanayamachi (高岡駅北口から徒歩約20分). A local bus to the 'Kanaya' stop is also listed; bus fare is not stored here.",
+    "walkingMinutes": 20,
+    "sourceUrls": [
+      "https://www.takaoka.or.jp/viewpoint/detail_3197.html",
+      "https://www.info-toyama.com/attractions/21100"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "takaoka",
+      "takaoka-daibutsu",
+      "takaoka-castle",
+      "zuiryu-ji-takaoka"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-518: added Kanayamachi Casting District as a Toyama catalogue place with verified official hours, admission and access notes.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.takaoka.or.jp/viewpoint/detail_3197.html",
+        "title": "Takaoka Tourism: Kanayamachi historic streetscape",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.takaoka.or.jp/viewpoint/detail_3245.html",
+        "title": "Takaoka Tourism: Imono Kobo Risaburo",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.info-toyama.com/attractions/21100",
+        "title": "Toyama Tourism: Kanayamachi streetscape",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.info-toyama.com/attractions/21170",
+        "title": "Toyama Tourism: Takaoka Casting Museum",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.wikidata.org/wiki/Q11646932",
+        "title": "Wikidata: Kanayamachi (Takaoka)",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.takaoka.or.jp/viewpoint/detail_3197.html",
+          "title": "Takaoka Tourism: Kanayamachi historic streetscape",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/21100",
+          "title": "Toyama Tourism: Kanayamachi streetscape",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.takaoka.or.jp/viewpoint/detail_3197.html",
+          "title": "Takaoka Tourism: Kanayamachi historic streetscape",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/21170",
+          "title": "Toyama Tourism: Takaoka Casting Museum",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takaoka.or.jp/viewpoint/detail_3245.html",
+          "title": "Takaoka Tourism: Imono Kobo Risaburo",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.takaoka.or.jp/viewpoint/detail_3197.html",
+          "title": "Takaoka Tourism: Kanayamachi historic streetscape",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/21100",
+          "title": "Toyama Tourism: Kanayamachi streetscape",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.takaoka.or.jp/viewpoint/detail_3197.html",
+          "title": "Takaoka Tourism: Kanayamachi historic streetscape",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/21170",
+          "title": "Toyama Tourism: Takaoka Casting Museum",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takaoka.or.jp/viewpoint/detail_3245.html",
+          "title": "Takaoka Tourism: Imono Kobo Risaburo",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.takaoka.or.jp/viewpoint/detail_3197.html",
+          "title": "Takaoka Tourism: Kanayamachi map point",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.takaoka.or.jp/viewpoint/detail_3197.html",
+          "title": "Takaoka Tourism: Kanayamachi access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/21100",
+          "title": "Toyama Tourism: Kanayamachi streetscape",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}
