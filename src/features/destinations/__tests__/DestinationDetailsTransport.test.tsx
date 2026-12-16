@@ -1639,6 +1639,7 @@ describe("DestinationDetails transport rows", () => {
       button!.click();
     });
     expect(requestedModes.at(-1)).toBe(mode);
+    expect(host.textContent).toContain("planner.budgetEstimate.parkingWalk");
   });
 
   it("includes Rental Car in the selector when rental car intent is active and switches to its row", async () => {
@@ -1670,6 +1671,9 @@ describe("DestinationDetails transport rows", () => {
     expect(requestedModes.at(-1)).toBe("rental");
     expect(rentalBtn.getAttribute("aria-pressed")).toBe("true");
     expect(rowsContainer.textContent).toContain("Rental Car");
+    expect(rowsContainer.textContent).not.toContain(
+      "planner.budgetEstimate.parkingWalk",
+    );
     expect(rowsContainer.textContent).not.toContain("Shinkansen");
     await act(async () => {
       buttons[labels.indexOf("Shinkansen")].click();

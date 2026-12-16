@@ -627,6 +627,7 @@
       "driveBefore": "Without tolls",
       "driveAfter": "With tolls",
       "driveUnknown": "Unknown",
+      "parkingWalk": "Driving time ends at the car park. Allow extra time to walk to the entrance.",
       "driveNote": "Same route. Parking excluded.",
       "tapDrive": "Tap the car option to check the route and costs.",
       "checkingDrive": "Checking the driving route…",

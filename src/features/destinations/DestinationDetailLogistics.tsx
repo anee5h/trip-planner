@@ -7,6 +7,7 @@ import { type TripDuration } from "@/shared/types/tripDuration";
 import type { BudgetTier } from "@/shared/types/planner";
 import { type PendingItinerarySave } from "@/features/trips/components/ItineraryPickerModal";
 import { DestinationPlanningSection } from "./components/DestinationPlanningSection";
+import { getCarAccess } from "@/shared/services/transport/CarAccessService";
 import { CarCostRows } from "./components/CarCostRows";
 import { CarTollBadge } from "./components/CarTollBadge";
 import { JAPAN_TIME_ZONE } from "@/shared/utils/season";
@@ -525,6 +526,12 @@ export function DestinationDetailBeforeYouGo({
                                   <span className="font-semibold">{time}</span>
                                 )}
                             </div>
+                            {getCarAccess(destination).state ===
+                              "parking_walk" && (
+                              <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">
+                                {t("planner.budgetEstimate.parkingWalk")}
+                              </p>
+                            )}
                             {(priced || (!awaitingTap && !routeLoading)) && (
                               <p className="mt-1 text-right text-xs tabular-nums">
                                 {cost}
