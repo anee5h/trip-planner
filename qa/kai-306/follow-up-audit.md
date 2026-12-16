@@ -997,3 +997,17 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### fuji-q-highland
 
 - Changed paths: `(whole destination record)`.
+
+## 19. KAI-514 model Fuji-Q as free base entry with optional paid rides
+
+- Date: 2026-12-16.
+- Reason: Address the admission review finding: keep base park entry free but record it as a free area with optional paid components instead of a verified_free ¥0 admission total, since One-day Passes and rides are separate optional purchases.
+- Related PR: [#752](https://github.com/anee5h/trip-planner/pull/752) (Open for review).
+- Canonical SHA-256: `899ad3951c45` → `354144ccedc4`.
+- Revert: no.
+
+- Source (2026-12-16): [https://www.fujiq.jp/en/ticket/index.html](https://www.fujiq.jp/en/ticket/index.html).
+
+### fuji-q-highland
+
+- Changed paths: `admission.state`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.reasonCode`, `admission.optionalPaidComponents`.

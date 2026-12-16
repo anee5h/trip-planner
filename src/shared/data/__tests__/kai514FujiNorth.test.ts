@@ -17,6 +17,7 @@ import {
   loadRelationshipIndex,
 } from "../../services/destination/DestinationRelationshipService";
 import { getOriginAwareTransportEstimate } from "../../services/transport/OriginAwareTransportService";
+import { calculateTripEstimate } from "../../services/budget/tripEstimateEngine";
 
 const destinations = destinationIndex as unknown as Destination[];
 const byId = new Map(
@@ -187,14 +188,38 @@ describe("KAI-514 Fuji north A catalogue additions", () => {
     const fujiQ = record("fuji-q-highland");
     expect(validateAdmissionFact(fujiQ.admission!)).toEqual({ valid: true });
     expect(fujiQ.admission).toMatchObject({
-      state: "verified_free",
+      state: "not_applicable",
       provenance: "verified_source",
-      scope: "general_entry",
-      cost: { kind: "bounded", min: 0, max: 0 },
+      reasonCode: "free_area_with_optional_paid_components",
+      scope: "open_area",
+      cost: { kind: "not_applicable" },
     });
     expect(fujiQ.admission?.basis).toMatch(/free admission/i);
-    expect(fujiQ.admission?.basis).toMatch(/optional purchases/i);
+    expect(fujiQ.admission?.basis).toMatch(/optional paid components/i);
+    expect(fujiQ.admission?.optionalPaidComponents).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({
+          name: expect.stringContaining("One-day Pass"),
+        }),
+      ]),
+    );
     expect(fujiQ.notes).toMatch(/¥6,000–7,900/);
+
+    const fujiQEstimate = calculateTripEstimate({
+      dest: fujiQ,
+      duration: "fullDay",
+      partySize: 2,
+      includeOriginTravel: false,
+    });
+    const fujiQAdmission = fujiQEstimate.components.find(
+      (component) => component.evidence.scope === "admission",
+    );
+    expect(fujiQAdmission?.cost).toEqual({ kind: "not_applicable" });
+    expect(fujiQAdmission?.cost).not.toEqual({
+      kind: "bounded",
+      min: 0,
+      max: 0,
+    });
   });
 
   it("publishes reviewed bilingual content, hours provenance and image credits", () => {

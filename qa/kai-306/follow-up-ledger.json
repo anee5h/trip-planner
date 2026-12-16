@@ -14878,6 +14878,133 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kai-514-fuji-q-optional-rides",
+      "sequence": 19,
+      "date": "2026-12-16",
+      "title": "KAI-514 model Fuji-Q as free base entry with optional paid rides",
+      "baseCommit": "7915d38118bfacf00f04adcbd1c7fe174886158d",
+      "pr": {
+        "label": "#752",
+        "status": "Open for review",
+        "url": "https://github.com/anee5h/trip-planner/pull/752"
+      },
+      "reason": "Address the admission review finding: keep base park entry free but record it as a free area with optional paid components instead of a verified_free ¥0 admission total, since One-day Passes and rides are separate optional purchases.",
+      "sources": [
+        {
+          "url": "https://www.fujiq.jp/en/ticket/index.html",
+          "checkedOn": "2026-12-16"
+        }
+      ],
+      "validation": {
+        "automated": [
+          "KAI-514 admission and budget test passed; legacy catalogue golden baseline updated for Fuji-Q.",
+          "check:catalog-sync and check:destination-models passed."
+        ],
+        "manual": [
+          "Reviewed official Fuji-Q ticket page: free entry, paid One-day Pass and rides separated."
+        ]
+      },
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "899ad3951c45832f2a6734e52aeeb8a2436ad40db191d7377ad8d309e16abbde",
+      "afterCanonicalSha256": "354144ccedc4c5c8aa5ff23171ec3ed801ebd9c8d6ccbeee513faaaabd5d303c",
+      "records": [
+        {
+          "id": "fuji-q-highland",
+          "changes": [
+            {
+              "path": ["admission", "state"],
+              "beforePresent": true,
+              "before": "verified_free",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": [
+                "state",
+                "provenance",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths"
+              ],
+              "afterParentKeys": [
+                "state",
+                "provenance",
+                "reasonCode",
+                "cost",
+                "scope",
+                "basis",
+                "sourceUrls",
+                "checkedAt",
+                "reviewIntervalMonths",
+                "optionalPaidComponents"
+              ]
+            },
+            {
+              "path": ["admission", "cost", "kind"],
+              "beforePresent": true,
+              "before": "bounded",
+              "afterPresent": true,
+              "after": "not_applicable",
+              "beforeParentKeys": ["kind", "min", "max"],
+              "afterParentKeys": ["kind"]
+            },
+            {
+              "path": ["admission", "cost", "min"],
+              "beforePresent": true,
+              "before": 0,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "cost", "max"],
+              "beforePresent": true,
+              "before": 0,
+              "afterPresent": false,
+              "after": null
+            },
+            {
+              "path": ["admission", "scope"],
+              "beforePresent": true,
+              "before": "general_entry",
+              "afterPresent": true,
+              "after": "open_area"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "Official Fuji-Q Highland ticket page lists Free entrance / 入園無料: general park entry is free admission with a 無料入園券 (free admission ticket). Rides and One-day Passes (adult ¥6,000–7,900 by date) are separate optional purchases and are not included.",
+              "afterPresent": true,
+              "after": "Official Fuji-Q Highland ticket page lists Free entrance / 入園無料 with a 無料入園券 (free admission ticket): park entry itself is free, while One-day Passes (adult ¥6,000–7,900 by date) and individual attraction tickets are optional paid components. This admission fact does not represent a required ticket or include those optional purchases."
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "free_area_with_optional_paid_components"
+            },
+            {
+              "path": ["admission", "optionalPaidComponents"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "name": "One-day Pass for unlimited rides (adult ¥6,000–7,900 by date; optional)",
+                  "sourceUrl": "https://www.fujiq.jp/en/ticket/index.html"
+                },
+                {
+                  "name": "Individual attraction tickets and priority tickets (optional; prices vary)",
+                  "sourceUrl": "https://www.fujiq.jp/en/ticket/index.html"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -248003,21 +248003,30 @@
     "status": "published",
     "addedAt": "2026-12-16",
     "admission": {
-      "state": "verified_free",
+      "state": "not_applicable",
       "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
       "cost": {
-        "kind": "bounded",
-        "min": 0,
-        "max": 0
+        "kind": "not_applicable"
       },
-      "scope": "general_entry",
-      "basis": "Official Fuji-Q Highland ticket page lists Free entrance / 入園無料: general park entry is free admission with a 無料入園券 (free admission ticket). Rides and One-day Passes (adult ¥6,000–7,900 by date) are separate optional purchases and are not included.",
+      "scope": "open_area",
+      "basis": "Official Fuji-Q Highland ticket page lists Free entrance / 入園無料 with a 無料入園券 (free admission ticket): park entry itself is free, while One-day Passes (adult ¥6,000–7,900 by date) and individual attraction tickets are optional paid components. This admission fact does not represent a required ticket or include those optional purchases.",
       "sourceUrls": [
         "https://www.fujiq.jp/en/ticket/index.html",
         "https://www.fujiq.jp/en/ticket/packing0320.html"
       ],
       "checkedAt": "2026-12-16",
-      "reviewIntervalMonths": 12
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "One-day Pass for unlimited rides (adult ¥6,000–7,900 by date; optional)",
+          "sourceUrl": "https://www.fujiq.jp/en/ticket/index.html"
+        },
+        {
+          "name": "Individual attraction tickets and priority tickets (optional; prices vary)",
+          "sourceUrl": "https://www.fujiq.jp/en/ticket/index.html"
+        }
+      ]
     },
     "localTransport": {
       "kind": "unavailable",
