@@ -1033,6 +1033,16 @@
       "category": "B",
       "action": "legitimate",
       "reason": "Deliberate P0-cohort per-kind transport baseline authored as a shared template ({bus:210,car:150,train:210}: 3 records across the 2026-09 P0 expansion); regional rounded values, not individually researched; accepted as inventory-aid template."
+    },
+    "visitDuration:575defb7c1f5": {
+      "category": "A",
+      "action": "legitimate",
+      "reason": "KAI-515 reviewed the short visits at Harimaya Bridge, Kasama Inari and Nagaike. A 30–60 minute walk at the lake excludes travel and waiting for sunset."
+    },
+    "comfort:1c62d9301857": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-515 reviewed Aoshima, Kawachi and Kitaguchi. The shaded shrine approach still involves outdoor walking in rain. Keep the estimate low confidence."
     }
   }
 }

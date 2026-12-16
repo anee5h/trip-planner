@@ -1011,3 +1011,35 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### fuji-q-highland
 
 - Changed paths: `admission.state`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.reasonCode`, `admission.optionalPaidComponents`.
+
+## 20. KAI-515 add Kitaguchi shrine and Nagaike waterfront
+
+- Date: 2026-12-16.
+- Reason: Add a third Fujiyoshida sight and a separate north-shore visit in Yamanakako.
+- Related PR: KAI-515 (Local work).
+- Canonical SHA-256: `354144ccedc4` → `1017083e62b8`.
+- Revert: no.
+
+- Source (2026-12-16): [https://www.fujiyoshida.net/spot/index.php?p=23](https://www.fujiyoshida.net/spot/index.php?p=23).
+- Source (2026-12-16): [https://lake-yamanakako.com/spot/10351](https://lake-yamanakako.com/spot/10351).
+- Source (2026-12-16): [https://bus.fujikyu.co.jp/fujitour/fujikko/](https://bus.fujikyu.co.jp/fujitour/fujikko/).
+
+### fuji-5-lake
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### fujiyoshida-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `recommendedVisitHours.min`, `durationMetadata.basis`.
+
+### oshino-hakkai
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### kitaguchi-hongu-fuji-sengen-shrine
+
+- Changed paths: `(whole destination record)`.
+
+### nagaike-shinsui-park
+
+- Changed paths: `(whole destination record)`.

@@ -1900,6 +1900,7 @@
     "relationships": {
       "parentDestinationId": "fujikawaguchiko-town",
       "nearbyDestinationIds": [
+        "nagaike-shinsui-park",
         "oishi-park",
         "oshino-hakkai",
         "arakurayama-sengen-park-yamanashi",
@@ -2024,7 +2025,8 @@
     "relationships": {
       "featuredDestinationIds": [
         "arakurayama-sengen-park-yamanashi",
-        "fuji-q-highland"
+        "fuji-q-highland",
+        "kitaguchi-hongu-fuji-sengen-shrine"
       ],
       "nearbyDestinationIds": [
         "fujikawaguchiko-town",
@@ -5457,6 +5459,23 @@
     "relationships": {}
   },
   {
+    "id": "kitaguchi-hongu-fuji-sengen-shrine",
+    "name": "Kitaguchi Hongu Fuji Sengen Shrine",
+    "prefecture": "Yamanashi",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "fujiyoshida-city",
+      "nearbyDestinationIds": [
+        "oshino-hakkai",
+        "arakurayama-sengen-park-yamanashi",
+        "fuji-q-highland"
+      ]
+    }
+  },
+  {
     "id": "kitakata-kura-district",
     "name": "Kitakata Kura District",
     "prefecture": "Fukushima",
@@ -7864,6 +7883,22 @@
     }
   },
   {
+    "id": "nagaike-shinsui-park",
+    "name": "Nagaike Shinsui Park",
+    "prefecture": "Yamanashi",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "oshino-hakkai",
+        "fuji-5-lake",
+        "kitaguchi-hongu-fuji-sengen-shrine"
+      ]
+    }
+  },
+  {
     "id": "nagano-bessho-onsen",
     "name": "Bessho Onsen",
     "prefecture": "Nagano",
@@ -9690,6 +9725,7 @@
     "status": "published",
     "relationships": {
       "nearbyDestinationIds": [
+        "nagaike-shinsui-park",
         "fujiyoshida-city",
         "fuji-5-lake",
         "oishi-park",

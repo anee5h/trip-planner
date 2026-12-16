@@ -192,6 +192,7 @@
   },
   "relationships": {
     "nearbyDestinationIds": [
+      "nagaike-shinsui-park",
       "fujiyoshida-city",
       "fuji-5-lake",
       "oishi-park",

@@ -1,0 +1,268 @@
+{
+  "id": "kitaguchi-hongu-fuji-sengen-shrine",
+  "name": "Kitaguchi Hongu Fuji Sengen Shrine",
+  "nameJa": "北口本宮冨士浅間神社",
+  "aliases": [
+    "北口本宮富士浅間神社",
+    "きたぐちほんぐうふじせんげんじんじゃ",
+    "Kitaguchi Hongu Fuji Sengen Jinja"
+  ],
+  "prefecture": "Yamanashi",
+  "region": "Chubu",
+  "kind": "shrine",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "notable",
+  "municipalityId": "Yamanashi:fujiyoshida",
+  "coordinates": {
+    "lat": 35.470741,
+    "lng": 138.79242
+  },
+  "categories": ["Culture", "History", "Shrine", "Nature"],
+  "tags": ["Fujiyoshida", "Mount Fuji", "Shrine"],
+  "description": "Follow the cedar-lined approach in Fujiyoshida to the shrine where pilgrims began the Yoshida ascent of Mount Fuji.",
+  "highlights": [
+    "Cedar-lined approach",
+    "Great torii gate",
+    "Historic Yoshida trailhead"
+  ],
+  "notes": "Allow about 20 minutes on foot from Fujisan Station, or take a bus toward Lake Yamanaka to Asama Jinja-mae. The visit covers the grounds only. The shrine office keeps separate hours.",
+  "notesJa": "富士山駅から徒歩約20分。山中湖方面行きのバスで「浅間神社前」下車すぐ。滞在時間は境内の参拝のみを想定しています。授与所の受付時間は別です。",
+  "parking": "Free parking at the shrine.",
+  "parkingJa": "無料駐車場あり。",
+  "openingHours": "Shrine office 08:30–17:00, with seasonal extensions. These hours apply to the office only.",
+  "openingHoursJa": "神札授与所は8時30分〜17時（夏期・年末年始は延長あり）。境内の参拝時間とは異なります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://rurubu.jp/andmore/spot/80017782"
+  },
+  "content": {
+    "en": {
+      "name": "Kitaguchi Hongu Fuji Sengen Shrine",
+      "description": "Follow the cedar-lined approach in Fujiyoshida to the shrine where pilgrims began the Yoshida ascent of Mount Fuji.",
+      "highlights": [
+        "Cedar-lined approach",
+        "Great torii gate",
+        "Historic Yoshida trailhead"
+      ],
+      "notes": "Allow about 20 minutes on foot from Fujisan Station, or take a bus toward Lake Yamanaka to Asama Jinja-mae. The visit covers the grounds only. The shrine office keeps separate hours.",
+      "parking": "Free parking at the shrine.",
+      "openingHours": "Shrine office 08:30–17:00, with seasonal extensions. These hours apply to the office only."
+    },
+    "ja": {
+      "name": "北口本宮冨士浅間神社",
+      "description": "富士吉田の杉並木の参道を進むと、富士山の吉田口登山道の起点として知られる神社に着きます。",
+      "highlights": ["杉並木の参道", "大鳥居", "吉田口登山道の起点"],
+      "notes": "富士山駅から徒歩約20分。山中湖方面行きのバスで「浅間神社前」下車すぐ。滞在時間は境内の参拝のみを想定しています。授与所の受付時間は別です。",
+      "parking": "無料駐車場あり。",
+      "openingHours": "神札授与所は8時30分〜17時（夏期・年末年始は延長あり）。境内の参拝時間とは異なります。"
+    }
+  },
+  "officialWebsite": "https://sengenjinja.jp/access/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Fuji_Sengen_Shrine,_Mt_Fuji,_Japan.jpg/1920px-Fuji_Sengen_Shrine,_Mt_Fuji,_Japan.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Fuji_Sengen_Shrine,_Mt_Fuji,_Japan.jpg/1920px-Fuji_Sengen_Shrine,_Mt_Fuji,_Japan.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "attribution": "neworion, CC BY 2.5, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fuji_Sengen_Shrine,_Mt_Fuji,_Japan.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 0.5,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the tree-lined approach and shrine grounds, excluding climbing."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for the tree-lined approach and shrine grounds, excluding climbing."
+  },
+  "indoorPercent": 0,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 5,
+    "walkingIntensity": 4
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for the tree-lined approach and shrine grounds, excluding climbing."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "medium",
+  "ratings": {
+    "overall": 8,
+    "couple": 8,
+    "summer": 8,
+    "winter": 7,
+    "rain": 6,
+    "food": 4,
+    "photography": 8,
+    "relaxation": 8,
+    "value": 9,
+    "uniqueness": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8,
+    "summer": 8,
+    "autumn": 8,
+    "winter": 7
+  },
+  "bestMonths": [4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial preference for milder walking weather along the approach."
+  },
+  "status": "published",
+  "addedAt": "2026-12-16",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Rurubu lists free access to the grounds. Optional offerings and shrine office purchases are separate.",
+    "sourceUrls": ["https://rurubu.jp/andmore/spot/80017782"],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "other",
+    "detail": "Walking from Fujisan Station is possible. An optional bus fare depends on the boarding stop."
+  },
+  "relationships": {
+    "parentDestinationId": "fujiyoshida-city",
+    "nearbyDestinationIds": [
+      "oshino-hakkai",
+      "arakurayama-sengen-park-yamanashi",
+      "fuji-q-highland"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-16",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-16",
+    "freshness": "current",
+    "changeSummary": "KAI-515: Kitaguchi Hongu Fuji Sengen Shrine with visitor access, public scope and local relationships.",
+    "sources": [
+      {
+        "type": "tourism_board",
+        "url": "https://www.fujiyoshida.net/spot/index.php?p=23",
+        "title": "Kitaguchi Hongu Fuji Sengen Shrine — Local tourism guide",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "manual",
+        "url": "https://rurubu.jp/andmore/spot/80017782",
+        "title": "Kitaguchi Hongu Fuji Sengen Shrine — Visitor information",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://sengenjinja.jp/access/",
+        "title": "Kitaguchi Hongu Fuji Sengen Shrine — Access",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.navitime.co.jp/poi?spot=02301-1300795",
+        "title": "Kitaguchi Hongu Fuji Sengen Shrine — NAVITIME coordinates",
+        "accessedAt": "2026-12-16"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.fujiyoshida.net/spot/index.php?p=23",
+          "title": "Kitaguchi Hongu Fuji Sengen Shrine — Local tourism guide",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "notes": [
+        {
+          "type": "manual",
+          "url": "https://rurubu.jp/andmore/spot/80017782",
+          "title": "Kitaguchi Hongu Fuji Sengen Shrine — Visitor information",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://sengenjinja.jp/access/",
+          "title": "Kitaguchi Hongu Fuji Sengen Shrine — Access",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "manual",
+          "url": "https://rurubu.jp/andmore/spot/80017782",
+          "title": "Kitaguchi Hongu Fuji Sengen Shrine — Visitor information",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "admission": [
+        {
+          "type": "manual",
+          "url": "https://rurubu.jp/andmore/spot/80017782",
+          "title": "Kitaguchi Hongu Fuji Sengen Shrine — Visitor information",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://www.navitime.co.jp/poi?spot=02301-1300795",
+          "title": "Kitaguchi Hongu Fuji Sengen Shrine — NAVITIME coordinates",
+          "accessedAt": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 6.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}
