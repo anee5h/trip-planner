@@ -266278,10 +266278,10 @@
       "cost": {
         "kind": "bounded",
         "min": 1500,
-        "max": 1500
+        "max": 2000
       },
       "scope": "general_entry",
-      "basis": "Official Sado Gold Mine price page lists ordinary adult (junior high school and older) admission at ¥1,500 for the standard no-reservation Sado Gold Mine Course, including the attached museum; elementary school ¥750; other courses, guided tours, workshops and reservations are separate. The official notice states adult admission rises to ¥2,000 (elementary ¥1,000) from January 1, 2027, so this fact is reviewed monthly.",
+      "basis": "Official Sado Gold Mine price page lists ordinary adult (junior high school and older) admission at ¥1,500 for the standard no-reservation Sado Gold Mine Course through 2026-12-31, including the attached museum; elementary school ¥750. The official notice states adult admission rises to ¥2,000 (elementary ¥1,000) from 2027-01-01. The bounded ¥1,500–2,000 range covers both published prices; other courses, guided tours, workshops and reservations are separate. Reviewed monthly until the new price is fully in effect.",
       "sourceUrls": [
         "https://www.sado-kinzan.com/price/",
         "https://www.sado-kinzan.com/information/122/"
@@ -267108,21 +267108,22 @@
     "status": "published",
     "addedAt": "2026-12-17",
     "admission": {
-      "state": "verified_paid",
+      "state": "variable_price",
       "provenance": "verified_source",
       "cost": {
         "kind": "bounded",
-        "min": 500,
+        "min": 0,
         "max": 500
       },
       "scope": "general_entry",
-      "basis": "Official Toki Forest Park guide lists the charge as a cooperation fee (協力費): adult high school and older ¥500, elementary and junior high school child ¥200 (revised April 1, 2025), with all proceeds going to the Sado City Toki Environment Fund; the 2026 winter notice states the fee is waived during the December 15–31, 2026 exhibition-only period.",
+      "basis": "Official Toki Forest Park guide lists the charge as a cooperation fee (協力費): adult high school and older ¥500, elementary and junior high school child ¥200 (revised April 1, 2025), with all proceeds going to the Sado City Toki Environment Fund. The 2026 winter notice waives the fee during the December 15–31, 2026 exhibition-only period; the bounded ¥0–500 range covers the waived and regular periods. Recheck after the waiver ends.",
       "sourceUrls": [
         "https://www.city.sado.niigata.jp/site/tokinomori/1161.html",
         "https://www.city.sado.niigata.jp/site/tokinomori/32239.html"
       ],
       "checkedAt": "2026-12-17",
-      "reviewIntervalMonths": 12
+      "reviewIntervalMonths": 1,
+      "reasonCode": "price_variable_by_date"
     },
     "localTransport": {
       "kind": "unavailable",

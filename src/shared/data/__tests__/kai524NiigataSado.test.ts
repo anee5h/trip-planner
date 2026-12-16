@@ -291,10 +291,12 @@ describe("KAI-524 Niigata and Sado catalogue additions", () => {
     expect(sadoKinzan.admission).toMatchObject({
       state: "verified_paid",
       scope: "general_entry",
-      cost: { kind: "bounded", min: 1500, max: 1500 },
+      cost: { kind: "bounded", min: 1500, max: 2000 },
       reviewIntervalMonths: 1,
     });
     expect(sadoKinzan.notes).toContain("January 1, 2027");
+    expect(sadoKinzan.admission?.basis).toContain("¥2,000");
+    expect(sadoKinzan.admission?.basis).toContain("2027-01-01");
     expect(record("shukunegi-historic-district").admission).toMatchObject({
       state: "not_applicable",
       reasonCode: "free_area_with_optional_paid_components",
@@ -305,10 +307,15 @@ describe("KAI-524 Niigata and Sado catalogue additions", () => {
         ?.length,
     ).toBeGreaterThan(0);
     expect(record("sado-toki-forest-park").admission).toMatchObject({
-      state: "verified_paid",
+      state: "variable_price",
+      reasonCode: "price_variable_by_date",
       scope: "general_entry",
-      cost: { kind: "bounded", min: 500, max: 500 },
+      cost: { kind: "bounded", min: 0, max: 500 },
+      reviewIntervalMonths: 1,
     });
+    expect(record("sado-toki-forest-park").admission?.basis).toContain(
+      "December 15–31, 2026",
+    );
     const ponshukan = record("ponshukan-echigo-yuzawa");
     expect(ponshukan.admission).toMatchObject({
       state: "not_applicable",

@@ -1611,7 +1611,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Date: 2026-12-17.
 - Reason: Add the eight Niigata candidates (Northern Culture Museum, Pia Bandai, Minatopia Niigata City History Museum, Niigata Furumachi Geigi District, Sado Kinzan Gold Mine, Shukunegi Historic District, Sado Toki Forest Park and Ponshukan Echigo-Yuzawa), feature the four new Niigata City sights alongside existing Befco Bakauke Observatory (Toki Messe) under the niigata-city hub, keep the three Sado POIs as Niigata:sado standalone records linked to sado-island and each other without parenting them to Niigata City, link Ponshukan Echigo-Yuzawa with nearby Yuzawa-area records, and repair same-prefecture nearby relationships for the touched Niigata records.
 - Related PR: KAI-524 (Local work).
-- Canonical SHA-256: `ca353def0710` → `b3e4fd656d63`.
+- Canonical SHA-256: `ca353def0710` → `59db20048a0f`.
 - Revert: no.
 
 - Source (2026-12-17): [https://hoppou-bunka.com/](https://hoppou-bunka.com/).
@@ -1666,64 +1666,51 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### niigata-city
 
 - Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`.
-- Note: Featured existing same-municipality toki-messe-tower-niigata plus the four new Niigata City sights and repaired same-prefecture nearby links (including shibata-castle and sado-island); preserved ID, official content and coordinates.
 
 ### toki-messe-tower-niigata
 
 - Changed paths: `relationships.nearbyDestinationIds`.
-- Note: Added same-city nearby links to the four new Niigata City sights and the hub while preserving ID, URL, content and coordinates.
 
 ### northern-culture-museum
 
 - Changed paths: `(whole destination record)`.
-- Note: Added the Niigata City museum/garden sight with verified seasonal hours and closures, ordinary adult admission, bus/taxi access caveats, free parking and a licensed Wikimedia Commons hero image.
 
 ### pia-bandai
 
 - Changed paths: `(whole destination record)`.
-- Note: Added the Niigata City waterfront market sight with official and tourism sources, open-area admission scope, shop-hours and seasonal BBQ caveats, individual meal/shopping separation, station walking access and parking details.
 
 ### minatopia-niigata-history-museum
 
 - Changed paths: `(whole destination record)`.
-- Note: Added the Niigata City history museum sight with official hours, closed days, ordinary permanent-exhibition admission, main-building HVAC closure notice through June 2027, access/parking caveats and a licensed Wikimedia Commons hero image.
 
 ### furumachi-geigi-district
 
 - Changed paths: `(whole destination record)`.
-- Note: Added the Niigata City historic-district sight with a verified public walk endpoint at Nabechaya-dori, open-area admission scope, optional/dated geigi-performance and reservation caveats, access/parking details and a licensed Wikimedia Commons hero image.
 
 ### sado-island
 
 - Changed paths: `relationships.nearbyDestinationIds`.
-- Note: Added nearby links to the three new Sado standalone records while keeping its standalone role, Niigata:sado municipality and niigata-city gatewayHubId; preserved ID, URL, content and coordinates.
 
 ### sado-kinzan-gold-mine
 
 - Changed paths: `(whole destination record)`.
-- Note: Added the standalone Sado City heritage sight with explicit sado transportZoneId, verified seasonal hours, winter maintenance closures, ordinary adult admission and January 2027 price-revision notice, island ferry/bus caveats and a licensed Wikimedia Commons hero image.
 
 ### shukunegi-historic-district
 
 - Changed paths: `(whole destination record)`.
-- Note: Added the standalone Sado City historic-town sight with explicit sado transportZoneId, open-area admission scope, separate paid preserved houses and folk museum, resident guidance, island access caveats and a licensed Wikimedia Commons hero image.
 
 ### sado-toki-forest-park
 
 - Changed paths: `(whole destination record)`.
-- Note: Added the standalone Sado City family/nature sight with explicit sado transportZoneId, official hours, winter closure dates and exhibition-only period, cooperation-fee admission scope, island access caveats and a licensed Wikimedia Commons hero image.
 
 ### gala-yuzawa
 
 - Changed paths: `relationships.nearbyDestinationIds`.
-- Note: Added same-prefecture nearby links to Ponshukan Echigo-Yuzawa and Kiyotsu Gorge while preserving ID, URL, content and coordinates.
 
 ### kiyotsu-gorge-niigata
 
 - Changed paths: `relationships.nearbyDestinationIds`.
-- Note: Replaced the empty nearby list with Ponshukan Echigo-Yuzawa and Gala Yuzawa same-prefecture links while preserving ID, URL, content and coordinates.
 
 ### ponshukan-echigo-yuzawa
 
 - Changed paths: `(whole destination record)`.
-- Note: Added the standalone Yuzawa Town food/craft sight with official seasonal hours, free entry and separate tasting/bath/product scope, station walking access, parking details and a licensed Wikimedia Commons hero image.

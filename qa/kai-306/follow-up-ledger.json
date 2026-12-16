@@ -33703,7 +33703,8 @@
           "KAI-89 structured-template audit and dispositions, destination-model derivation/validation and KAI-306 ledger audit passed; no new catalogue warning fingerprints were introduced and the warning baseline was left unchanged.",
           "Updated hardcoded catalogue counts and localization coverage tests to 1,188 records (1,184 eligible; 1,025 destinations) and regenerated the legacy golden baseline for 1,188 destinations / 110,484 cases.",
           "Added KAI-524 Niigata Sado Vitest coverage and extended the KAI-307 guest release smoke loop for all eight additions with KAI-524 ticket prefixes; E2E shard coverage check passed.",
-          "validate-places, validate-destination-details, validate:images:changed (8/8 URLs verified) and Playwright KAI-524 guest release smoke passed; full npm run verify passed 18/18."
+          "validate-places, validate-destination-details, validate:images:changed (8/8 URLs verified) and Playwright KAI-524 guest release smoke passed; full npm run verify passed 18/18.",
+          "Review fix 2026-12-17: Sado Kinzan admission bounded ¥1,500–2,000 covering the 2027-01-01 rise; Sado Toki Forest Park cooperation fee modeled as variable_price ¥0–500 covering the 15–31 Dec 2026 waiver, both with 1-month review. Golden baseline, generated outputs and ledger regenerated."
         ],
         "manual": [
           "Reviewed official operator, municipal, association and tourism sources on 2026-12-17 for identity, opening hours/seasonal schedules and closures, ordinary adult admission or open-area scope, station/bus/ferry access positions and image licences; Furumachi geigi performances remain separate/dated reservations and Sado ferry/bus fares remain unavailable rather than invented.",
@@ -33712,11 +33713,10 @@
       },
       "kind": "catalogue-maintenance",
       "beforeCanonicalSha256": "ca353def0710766de36a5e77626150f7f69463411245cdcd12cb3ce096f5130f",
-      "afterCanonicalSha256": "b3e4fd656d6302886017a75ad30a062fe4514d6a1071f6a07a86177615b3b7c9",
+      "afterCanonicalSha256": "59db20048a0f2d6be6a8d4993ed39b0f96a318644e0c7c9e029b979494e94a44",
       "records": [
         {
           "id": "niigata-city",
-          "note": "Featured existing same-municipality toki-messe-tower-niigata plus the four new Niigata City sights and repaired same-prefecture nearby links (including shibata-castle and sado-island); preserved ID, official content and coordinates.",
           "changes": [
             {
               "path": ["relationships", "featuredDestinationIds"],
@@ -33755,7 +33755,6 @@
         },
         {
           "id": "toki-messe-tower-niigata",
-          "note": "Added same-city nearby links to the four new Niigata City sights and the hub while preserving ID, URL, content and coordinates.",
           "changes": [
             {
               "path": ["relationships", "nearbyDestinationIds"],
@@ -33776,7 +33775,6 @@
         },
         {
           "id": "northern-culture-museum",
-          "note": "Added the Niigata City museum/garden sight with verified seasonal hours and closures, ordinary adult admission, bus/taxi access caveats, free parking and a licensed Wikimedia Commons hero image.",
           "changes": [
             {
               "path": [],
@@ -34149,7 +34147,6 @@
         },
         {
           "id": "pia-bandai",
-          "note": "Added the Niigata City waterfront market sight with official and tourism sources, open-area admission scope, shop-hours and seasonal BBQ caveats, individual meal/shopping separation, station walking access and parking details.",
           "changes": [
             {
               "path": [],
@@ -34556,7 +34553,6 @@
         },
         {
           "id": "minatopia-niigata-history-museum",
-          "note": "Added the Niigata City history museum sight with official hours, closed days, ordinary permanent-exhibition admission, main-building HVAC closure notice through June 2027, access/parking caveats and a licensed Wikimedia Commons hero image.",
           "changes": [
             {
               "path": [],
@@ -34921,7 +34917,6 @@
         },
         {
           "id": "furumachi-geigi-district",
-          "note": "Added the Niigata City historic-district sight with a verified public walk endpoint at Nabechaya-dori, open-area admission scope, optional/dated geigi-performance and reservation caveats, access/parking details and a licensed Wikimedia Commons hero image.",
           "changes": [
             {
               "path": [],
@@ -35313,7 +35308,6 @@
         },
         {
           "id": "sado-island",
-          "note": "Added nearby links to the three new Sado standalone records while keeping its standalone role, Niigata:sado municipality and niigata-city gatewayHubId; preserved ID, URL, content and coordinates.",
           "changes": [
             {
               "path": ["relationships", "nearbyDestinationIds"],
@@ -35332,7 +35326,6 @@
         },
         {
           "id": "sado-kinzan-gold-mine",
-          "note": "Added the standalone Sado City heritage sight with explicit sado transportZoneId, verified seasonal hours, winter maintenance closures, ordinary adult admission and January 2027 price-revision notice, island ferry/bus caveats and a licensed Wikimedia Commons hero image.",
           "changes": [
             {
               "path": [],
@@ -35518,10 +35511,10 @@
                   "cost": {
                     "kind": "bounded",
                     "min": 1500,
-                    "max": 1500
+                    "max": 2000
                   },
                   "scope": "general_entry",
-                  "basis": "Official Sado Gold Mine price page lists ordinary adult (junior high school and older) admission at ¥1,500 for the standard no-reservation Sado Gold Mine Course, including the attached museum; elementary school ¥750; other courses, guided tours, workshops and reservations are separate. The official notice states adult admission rises to ¥2,000 (elementary ¥1,000) from January 1, 2027, so this fact is reviewed monthly.",
+                  "basis": "Official Sado Gold Mine price page lists ordinary adult (junior high school and older) admission at ¥1,500 for the standard no-reservation Sado Gold Mine Course through 2026-12-31, including the attached museum; elementary school ¥750. The official notice states adult admission rises to ¥2,000 (elementary ¥1,000) from 2027-01-01. The bounded ¥1,500–2,000 range covers both published prices; other courses, guided tours, workshops and reservations are separate. Reviewed monthly until the new price is fully in effect.",
                   "sourceUrls": [
                     "https://www.sado-kinzan.com/price/",
                     "https://www.sado-kinzan.com/information/122/"
@@ -35729,7 +35722,6 @@
         },
         {
           "id": "shukunegi-historic-district",
-          "note": "Added the standalone Sado City historic-town sight with explicit sado transportZoneId, open-area admission scope, separate paid preserved houses and folk museum, resident guidance, island access caveats and a licensed Wikimedia Commons hero image.",
           "changes": [
             {
               "path": [],
@@ -36182,7 +36174,6 @@
         },
         {
           "id": "sado-toki-forest-park",
-          "note": "Added the standalone Sado City family/nature sight with explicit sado transportZoneId, official hours, winter closure dates and exhibition-only period, cooperation-fee admission scope, island access caveats and a licensed Wikimedia Commons hero image.",
           "changes": [
             {
               "path": [],
@@ -36359,21 +36350,22 @@
                 "status": "published",
                 "addedAt": "2026-12-17",
                 "admission": {
-                  "state": "verified_paid",
+                  "state": "variable_price",
                   "provenance": "verified_source",
                   "cost": {
                     "kind": "bounded",
-                    "min": 500,
+                    "min": 0,
                     "max": 500
                   },
                   "scope": "general_entry",
-                  "basis": "Official Toki Forest Park guide lists the charge as a cooperation fee (協力費): adult high school and older ¥500, elementary and junior high school child ¥200 (revised April 1, 2025), with all proceeds going to the Sado City Toki Environment Fund; the 2026 winter notice states the fee is waived during the December 15–31, 2026 exhibition-only period.",
+                  "basis": "Official Toki Forest Park guide lists the charge as a cooperation fee (協力費): adult high school and older ¥500, elementary and junior high school child ¥200 (revised April 1, 2025), with all proceeds going to the Sado City Toki Environment Fund. The 2026 winter notice waives the fee during the December 15–31, 2026 exhibition-only period; the bounded ¥0–500 range covers the waived and regular periods. Recheck after the waiver ends.",
                   "sourceUrls": [
                     "https://www.city.sado.niigata.jp/site/tokinomori/1161.html",
                     "https://www.city.sado.niigata.jp/site/tokinomori/32239.html"
                   ],
                   "checkedAt": "2026-12-17",
-                  "reviewIntervalMonths": 12
+                  "reviewIntervalMonths": 1,
+                  "reasonCode": "price_variable_by_date"
                 },
                 "localTransport": {
                   "kind": "unavailable",
@@ -36545,7 +36537,6 @@
         },
         {
           "id": "gala-yuzawa",
-          "note": "Added same-prefecture nearby links to Ponshukan Echigo-Yuzawa and Kiyotsu Gorge while preserving ID, URL, content and coordinates.",
           "changes": [
             {
               "path": ["relationships", "nearbyDestinationIds"],
@@ -36560,7 +36551,6 @@
         },
         {
           "id": "kiyotsu-gorge-niigata",
-          "note": "Replaced the empty nearby list with Ponshukan Echigo-Yuzawa and Gala Yuzawa same-prefecture links while preserving ID, URL, content and coordinates.",
           "changes": [
             {
               "path": ["relationships", "nearbyDestinationIds"],
@@ -36573,7 +36563,6 @@
         },
         {
           "id": "ponshukan-echigo-yuzawa",
-          "note": "Added the standalone Yuzawa Town food/craft sight with official seasonal hours, free entry and separate tasting/bath/product scope, station walking access, parking details and a licensed Wikimedia Commons hero image.",
           "changes": [
             {
               "path": [],

@@ -177,10 +177,10 @@
     "cost": {
       "kind": "bounded",
       "min": 1500,
-      "max": 1500
+      "max": 2000
     },
     "scope": "general_entry",
-    "basis": "Official Sado Gold Mine price page lists ordinary adult (junior high school and older) admission at ¥1,500 for the standard no-reservation Sado Gold Mine Course, including the attached museum; elementary school ¥750; other courses, guided tours, workshops and reservations are separate. The official notice states adult admission rises to ¥2,000 (elementary ¥1,000) from January 1, 2027, so this fact is reviewed monthly.",
+    "basis": "Official Sado Gold Mine price page lists ordinary adult (junior high school and older) admission at ¥1,500 for the standard no-reservation Sado Gold Mine Course through 2026-12-31, including the attached museum; elementary school ¥750. The official notice states adult admission rises to ¥2,000 (elementary ¥1,000) from 2027-01-01. The bounded ¥1,500–2,000 range covers both published prices; other courses, guided tours, workshops and reservations are separate. Reviewed monthly until the new price is fully in effect.",
     "sourceUrls": [
       "https://www.sado-kinzan.com/price/",
       "https://www.sado-kinzan.com/information/122/"
