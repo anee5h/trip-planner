@@ -334,6 +334,21 @@ export function AuthModal({
 
   const lineFirst =
     locale === "ja" || window.matchMedia?.("(max-width: 639px)").matches;
+  const lineWebLogin = lineLoginEnabled &&
+    "standalone" in navigator &&
+    navigator.standalone === true && (
+      <button
+        type="button"
+        disabled={loading}
+        onClick={() => {
+          setLineAccountDisclosure(false);
+          void handleSocial("line", "web");
+        }}
+        className="min-h-11 text-left underline disabled:opacity-50"
+      >
+        {t("auth.lineWebLogin")}
+      </button>
+    );
   const lineButton = lineLoginEnabled && (
     <button
       type="button"
@@ -446,6 +461,7 @@ export function AuthModal({
               {t("auth.continueWithGoogle")}
             </button>
             {!lineFirst && lineButton}
+            {mode === "signup" && lineWebLogin}
             {lineLoginEnabled && (
               <p className="text-xs text-slate-600 dark:text-slate-300">
                 {t("auth.linkExistingLine")}
@@ -491,19 +507,7 @@ export function AuthModal({
                   {t("auth.lineAccountCreationCancel")}
                 </button>
               </div>
-              {"standalone" in navigator && navigator.standalone === true && (
-                <button
-                  type="button"
-                  disabled={loading}
-                  onClick={() => {
-                    setLineAccountDisclosure(false);
-                    void handleSocial("line", "web");
-                  }}
-                  className="min-h-11 text-left underline disabled:opacity-50"
-                >
-                  {t("auth.lineWebLogin")}
-                </button>
-              )}
+              {lineWebLogin}
             </div>
           )}
 
@@ -654,6 +658,7 @@ export function AuthModal({
               disabled={loading}
               onClick={() => {
                 const nextMode = mode === "signin" ? "signup" : "signin";
+                setLineAccountDisclosure(false);
                 setMode(nextMode);
                 if (nextMode === "signin") {
                   recommendationAnalytics.clearPendingSignup();
