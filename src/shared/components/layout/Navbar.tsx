@@ -8,6 +8,7 @@ import {
   Compass,
   HelpCircle,
   Languages,
+  Search,
   Layers,
   LogOut,
   Map,
@@ -22,6 +23,10 @@ import { Button } from "@/shared/components/ui/button";
 import { useAuth } from "@/shared/hooks/useAuth";
 import { useAuthModal } from "@/shared/context/AuthModalContext";
 import { GlobalSearch } from "@/features/search/GlobalSearch";
+import {
+  dispatchOpenSearch,
+  SEARCH_STATE_EVENT,
+} from "@/features/search/openSearch";
 import { useOpenedOnce } from "@/shared/hooks/useOpenedOnce";
 import { ModalBoundary } from "@/shared/components/layout/ModalBoundary";
 import { useLocale } from "@/shared/context/LocaleContext";
@@ -347,11 +352,23 @@ export default function Navbar() {
   const feedbackMounted = useOpenedOnce(feedbackOpen);
   const [userMenuOpen, setUserMenuOpen] = useState(false);
   const [languageMenuOpen, setLanguageMenuOpen] = useState(false);
+  const [isSearchOpen, setIsSearchOpen] = useState(false);
   const signupImpressionTrackedRef = useRef(false);
 
   useEffect(() => {
     setUserMenuOpen(false);
   }, [location.pathname]);
+
+  useEffect(() => {
+    function handleSearchState(event: Event) {
+      const detail = (event as CustomEvent<{ isOpen?: boolean }>).detail;
+      setIsSearchOpen(detail?.isOpen === true);
+    }
+
+    window.addEventListener(SEARCH_STATE_EVENT, handleSearchState);
+    return () =>
+      window.removeEventListener(SEARCH_STATE_EVENT, handleSearchState);
+  }, []);
 
   useEffect(() => {
     if (!loading && !user && !signupImpressionTrackedRef.current) {
@@ -526,6 +543,17 @@ export default function Navbar() {
           </button>
 
           <div className="flex items-center gap-0.5 md:hidden">
+            <button
+              type="button"
+              onClick={dispatchOpenSearch}
+              aria-label={t("search.label")}
+              aria-haspopup="dialog"
+              aria-expanded={isSearchOpen}
+              data-testid="navbar-mobile-search"
+              className="flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-control p-2 text-slate-600 transition-colors hover:text-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 dark:text-slate-300"
+            >
+              <Search className="h-5 w-5" aria-hidden="true" />
+            </button>
             <button
               type="button"
               onClick={() => setLocale(locale === "en" ? "ja" : "en")}

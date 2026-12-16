@@ -12,6 +12,7 @@
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { afterEach, describe, it, expect, vi } from "vitest";
+import type { SearchGroup } from "../types";
 import { SearchDialog } from "../SearchDialog";
 
 const EN: Record<string, string> = {
@@ -51,13 +52,18 @@ afterEach(() => {
   opener = undefined;
 });
 
-function renderSearchDialog(isOpen = true, query = "") {
+function renderSearchDialog(
+  isOpen = true,
+  query = "",
+  groups: SearchGroup[] = [],
+) {
   host = document.createElement("div");
   document.body.appendChild(host);
   root = createRoot(host);
 
   const onClose = vi.fn();
   const onQueryChange = vi.fn();
+  const onSelect = vi.fn();
 
   const render = (open: boolean) => {
     root!.render(
@@ -66,10 +72,10 @@ function renderSearchDialog(isOpen = true, query = "") {
         onClose={onClose}
         query={query}
         onQueryChange={onQueryChange}
-        groups={[]}
-        flatItems={[]}
+        groups={groups}
+        flatItems={groups.flatMap((group) => group.items)}
         selectedIndex={0}
-        onSelect={vi.fn()}
+        onSelect={onSelect}
         onHoverIndex={vi.fn()}
         onKeyDown={vi.fn()}
       />,
@@ -81,6 +87,7 @@ function renderSearchDialog(isOpen = true, query = "") {
     host,
     onClose,
     onQueryChange,
+    onSelect,
     rerender: (open: boolean) => act(() => render(open)),
   };
 }
@@ -234,6 +241,80 @@ describe("SearchDialog Component", () => {
       "search.placeholderDesktop",
     ]) {
       expect(EN[key]).toBeDefined();
+    }
+  });
+
+  it("uses the full-height mobile sheet with the suggestions state", () => {
+    const originalWidth = window.innerWidth;
+    Object.defineProperty(window, "innerWidth", {
+      configurable: true,
+      writable: true,
+      value: 390,
+    });
+    try {
+      const groups: SearchGroup[] = [
+        {
+          type: "destination",
+          label: "Popular Destinations",
+          items: [
+            {
+              id: "dest-kyoto",
+              title: "Kyoto",
+              subtitle: "Kyoto",
+              type: "destination",
+              url: "/destinations/kyoto-city",
+              keywords: [],
+            },
+          ],
+        },
+        {
+          type: "collection",
+          label: "Featured Collections",
+          items: [
+            {
+              id: "col-unesco-japan",
+              title: "UNESCO World Heritage Japan",
+              subtitle: "Cultural and natural sites",
+              type: "collection",
+              url: "/collections/unesco-japan",
+              keywords: [],
+            },
+          ],
+        },
+        {
+          type: "navigation",
+          label: "Navigation & Actions",
+          items: [
+            {
+              id: "action-passport",
+              title: "Go to Passport",
+              subtitle: "View your travel progression",
+              type: "navigation",
+              url: "/passport",
+              keywords: [],
+            },
+          ],
+        },
+      ];
+      const { onSelect } = renderSearchDialog(true, "", groups);
+      const dialog = document.body.querySelector('[role="dialog"]')!;
+      expect(dialog.className).toContain("h-[calc(100dvh-1rem)]");
+      expect(dialog.className).toContain("rounded-[28px]");
+      expect(dialogInput().placeholder).toBe(EN["search.placeholderMobile"]);
+      expect(dialog.textContent).toContain("Popular Destinations");
+      expect(dialog.textContent).toContain("UNESCO World Heritage Japan");
+
+      const chip = Array.from(dialog.querySelectorAll("button")).find(
+        (button) => button.textContent === "Kyoto",
+      );
+      act(() => chip?.click());
+      expect(onSelect).toHaveBeenCalledWith(groups[0].items[0]);
+    } finally {
+      Object.defineProperty(window, "innerWidth", {
+        configurable: true,
+        writable: true,
+        value: originalWidth,
+      });
     }
   });
 });

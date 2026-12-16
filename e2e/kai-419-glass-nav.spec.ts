@@ -68,7 +68,7 @@ async function setEmulatedFeatures(
   await cdp.send("Emulation.setEmulatedMedia", { features });
 }
 
-/** Geometry and computed styles of the nav and its five targets. */
+/** Geometry and computed styles of the nav and its four targets. */
 async function readNav(page: Page) {
   return page.evaluate((selector) => {
     const nav = document.querySelector<HTMLElement>(selector)!;
@@ -237,7 +237,7 @@ test.describe("KAI-419 floating glass bottom nav", () => {
             heights.push(nav.rect.height);
 
             // Labels: 11px, one line, not truncated, in both locales.
-            expect(nav.labels).toHaveLength(5);
+            expect(nav.labels).toHaveLength(4);
             for (const label of nav.labels) {
               expect(label.fontSize).toBe("11px");
               expect(label.whiteSpace).toBe("nowrap");
@@ -245,16 +245,19 @@ test.describe("KAI-419 floating glass bottom nav", () => {
               expect(label.fits, `${label.text} is truncated`).toBe(true);
             }
 
-            // Touch targets: all five at least 44x44.
-            const targets = page.locator(`${NAV} a, ${NAV} button`);
-            await expect(targets).toHaveCount(5);
-            for (let i = 0; i < 5; i++) {
+            // Touch targets: all four at least 44x44.
+            const targets = page.locator(`${NAV} a`);
+            await expect(targets).toHaveCount(4);
+            for (let i = 0; i < 4; i++) {
               const box = (await targets.nth(i).boundingBox())!;
               expect(box.width).toBeGreaterThanOrEqual(44);
               expect(box.height).toBeGreaterThanOrEqual(44);
             }
 
-            const search = page.locator(`${NAV} button`);
+            // Search has left the bar for the mobile header.
+            await expect(page.locator(`${NAV} button`)).toHaveCount(0);
+            const search = page.getByTestId("navbar-mobile-search");
+            await expect(search).toBeVisible();
             await expect(search).toHaveAttribute(
               "aria-label",
               lang === "ja" ? "検索" : "Search",
@@ -270,10 +273,9 @@ test.describe("KAI-419 floating glass bottom nav", () => {
         }, testInfo) => {
           mobileOnly(testInfo.project.name);
           await openHome(page, "/", "en");
-          // Idle label (Explore), active item (Home) and the Search circle.
+          // Idle label (Explore) and active item (Home).
           const idleLabel = `${NAV} a[href="/destinations"]`;
           const activeItem = `${NAV} a[aria-current="page"]`;
-          const circle = `${NAV} [data-search-indicator]`;
           const idle = await luminanceOf(page, idleLabel, "color");
 
           const report: Record<string, number> = {};
@@ -289,7 +291,7 @@ test.describe("KAI-419 floating glass bottom nav", () => {
             ).toBeGreaterThanOrEqual(4.5);
           }
 
-          // Active item and Search sit on opaque fills: backdrop-independent.
+          // Active item sits on an opaque fill: backdrop-independent.
           const activeText = await luminanceOf(page, activeItem, "color");
           const activeFill = await luminanceOf(
             page,
@@ -297,9 +299,6 @@ test.describe("KAI-419 floating glass bottom nav", () => {
             "background-color",
           );
           expect(ratio(activeText, activeFill)).toBeGreaterThanOrEqual(4.5);
-          const icon = await luminanceOf(page, circle, "color");
-          const fill = await luminanceOf(page, circle, "background-color");
-          expect(ratio(icon, fill)).toBeGreaterThanOrEqual(3);
           await testInfo.attach("contrast", {
             body: JSON.stringify(report),
             contentType: "application/json",
@@ -317,7 +316,7 @@ test.describe("KAI-419 floating glass bottom nav", () => {
           await page.keyboard.press("Shift+Tab");
           await page.keyboard.press("Tab");
           const order: string[] = [];
-          for (let i = 0; i < 5; i++) {
+          for (let i = 0; i < 4; i++) {
             const focus = await page.evaluate(() => {
               const el = document.activeElement as HTMLElement;
               const cs = getComputedStyle(el);
@@ -331,12 +330,11 @@ test.describe("KAI-419 floating glass bottom nav", () => {
             order.push(focus.name ?? "");
             expect(focus.outlineStyle).toBe("solid");
             expect(focus.outlineWidth).toBeGreaterThanOrEqual(2);
-            if (i < 4) await page.keyboard.press("Tab");
+            if (i < 3) await page.keyboard.press("Tab");
           }
           expect(order).toEqual([
             "/",
             "/destinations",
-            "Search",
             "/my-trips",
             "/passport",
           ]);
@@ -411,39 +409,36 @@ test.describe("KAI-419 floating glass bottom nav", () => {
     await page.emulateMedia({ forcedColors: "none" });
   });
 
-  test("reduced motion removes press and active-item animation", async ({
+  test("reduced motion removes nav transitions and transforms", async ({
     page,
   }, testInfo) => {
     mobileOnly(testInfo.project.name);
     await openHome(page, "/", "en");
-    const circle = page.locator(`${NAV} [data-search-indicator]`);
-    const pressed = async () => {
-      const box = (await circle.boundingBox())!;
-      // Hold the press without releasing so :active applies.
-      await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
-      await page.mouse.down();
-      await page.waitForTimeout(250);
-      const style = await circle.evaluate((el) => {
-        const cs = getComputedStyle(el);
-        return {
-          transform: cs.transform,
-          scale: cs.scale,
-          duration: cs.transitionDuration,
-        };
-      });
-      await page.mouse.move(0, 0);
-      await page.mouse.up();
-      return style;
-    };
-
-    const animated = await pressed();
-    expect(`${animated.transform} ${animated.scale}`).toMatch(/0\.95/);
+    const idle = page.locator(`${NAV} a[href="/destinations"]`);
+    const animated = await idle.evaluate((el) => {
+      const cs = getComputedStyle(el);
+      return {
+        duration: parseFloat(cs.transitionDuration),
+        transform: cs.transform,
+        scale: cs.scale,
+      };
+    });
+    expect(animated.duration).toBeGreaterThan(0);
+    expect(animated.transform).toBe("none");
+    expect(animated.scale).toBe("none");
 
     await page.emulateMedia({ reducedMotion: "reduce" });
-    const still = await pressed();
+    const still = await idle.evaluate((el) => {
+      const cs = getComputedStyle(el);
+      return {
+        duration: parseFloat(cs.transitionDuration) || 0,
+        transform: cs.transform,
+        scale: cs.scale,
+      };
+    });
+    expect(still.duration).toBe(0);
     expect(still.transform).toBe("none");
     expect(still.scale).toBe("none");
-    expect(still.duration).toBe("0s");
     const activeIcon = await page
       .locator(`${NAV} a[aria-current="page"] svg`)
       .evaluate((el) => getComputedStyle(el).transform);
@@ -545,24 +540,19 @@ test.describe("KAI-419 floating glass bottom nav", () => {
     const before = await page
       .locator("[data-home-planner-ready]")
       .evaluate((el) => el.getBoundingClientRect().top);
-    await page.locator(`${NAV} button`).click();
+    const searchTrigger = page.getByTestId("navbar-mobile-search");
+    await searchTrigger.click();
     await expect(
       page.locator('[role="dialog"][aria-modal="true"]'),
     ).toBeVisible();
-    await expect(page.locator(`${NAV} button`)).toHaveAttribute(
-      "aria-expanded",
-      "true",
-    );
+    await expect(searchTrigger).toHaveAttribute("aria-expanded", "true");
     expect(await audit()).toEqual([]);
     const after = await page
       .locator("[data-home-planner-ready]")
       .evaluate((el) => el.getBoundingClientRect().top);
     expect(after).toBe(before); // opening search does not move content
     await page.keyboard.press("Escape");
-    await expect(page.locator(`${NAV} button`)).toHaveAttribute(
-      "aria-expanded",
-      "false",
-    );
+    await expect(searchTrigger).toHaveAttribute("aria-expanded", "false");
     // Focus return after closing search goes to <body> on main as well
     // (SearchDialog records the opener after its input took focus); that
     // pre-existing bug is a follow-up, not asserted here.

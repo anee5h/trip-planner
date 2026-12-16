@@ -1,7 +1,7 @@
 import {
   Compass,
   CalendarDays,
-  MapPinned,
+  Stamp,
   CircleDot,
   Map,
   History,
@@ -41,7 +41,7 @@ import {
 export const Icons = {
   discover: Compass,
   plan: CalendarDays,
-  passport: MapPinned,
+  passport: Stamp,
   overview: CircleDot,
   japanMap: Map,
   timeline: History,

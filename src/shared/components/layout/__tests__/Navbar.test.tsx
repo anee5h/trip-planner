@@ -61,6 +61,10 @@ vi.mock("@/shared/services/analytics/RecommendationAnalyticsService", () => ({
   recommendationAnalytics: analyticsMock,
 }));
 
+vi.mock("@/features/search/GlobalSearch", () => ({
+  GlobalSearch: () => null,
+}));
+
 vi.mock("react-i18next", () => ({
   useTranslation: () => ({
     t: (key: string) => {
@@ -108,6 +112,7 @@ vi.mock("react-i18next", () => ({
           ja: "テーマを切り替え",
         },
         "navigation.toggleMenu": { en: "Toggle menu", ja: "メニューを開閉" },
+        "search.label": { en: "Search", ja: "検索" },
       };
       return labels[key]?.[localeState.locale] ?? key;
     },
@@ -251,6 +256,38 @@ describe("Navbar Component", () => {
     expect(menu?.textContent).not.toContain("Trips");
     expect(menu?.textContent).toContain("Send Feedback");
     expect(menu?.textContent).toContain("Sign Out");
+  });
+
+  it("shows the mobile header search trigger and reports its open state", () => {
+    const node = renderNavbar();
+    const search = node.querySelector<HTMLButtonElement>(
+      '[data-testid="navbar-mobile-search"]',
+    );
+    expect(search).not.toBeNull();
+    expect(search?.getAttribute("aria-label")).toBe("Search");
+    expect(search?.getAttribute("aria-expanded")).toBe("false");
+
+    let opened = false;
+    const listener = (event: Event) => {
+      if (event.type === "meguruto:open-search") opened = true;
+    };
+    window.addEventListener("meguruto:open-search", listener);
+    act(() => search?.click());
+    expect(opened).toBe(true);
+    window.removeEventListener("meguruto:open-search", listener);
+
+    act(() => {
+      window.dispatchEvent(
+        new CustomEvent("meguruto:search-state", { detail: { isOpen: true } }),
+      );
+    });
+    expect(search?.getAttribute("aria-expanded")).toBe("true");
+    act(() => {
+      window.dispatchEvent(
+        new CustomEvent("meguruto:search-state", { detail: { isOpen: false } }),
+      );
+    });
+    expect(search?.getAttribute("aria-expanded")).toBe("false");
   });
 
   it("exposes language and theme toggles beside the guest CTA on mobile", () => {
