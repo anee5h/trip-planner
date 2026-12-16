@@ -9572,7 +9572,12 @@
       "walkingIntensity": 8
     },
     "businessHours": "Ski season mid-Dec to early May; summer park mid-Jul to late Sep; closed in between",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "ponshukan-echigo-yuzawa",
+        "kiyotsu-gorge-niigata"
+      ]
+    }
   },
   {
     "id": "geibikei-gorge-iwate",
@@ -22392,7 +22397,7 @@
     "businessHours": "09:00 - 17:00 (Daily)",
     "relationships": {
       "featuredDestinationIds": [],
-      "nearbyDestinationIds": []
+      "nearbyDestinationIds": ["ponshukan-echigo-yuzawa", "gala-yuzawa"]
     }
   },
   {
@@ -34562,7 +34567,24 @@
       "walkingIntensity": 5
     },
     "businessHours": "Open access",
-    "relationships": {}
+    "relationships": {
+      "featuredDestinationIds": [
+        "toki-messe-tower-niigata",
+        "northern-culture-museum",
+        "pia-bandai",
+        "minatopia-niigata-history-museum",
+        "furumachi-geigi-district"
+      ],
+      "nearbyDestinationIds": [
+        "toki-messe-tower-niigata",
+        "northern-culture-museum",
+        "pia-bandai",
+        "minatopia-niigata-history-museum",
+        "furumachi-geigi-district",
+        "shibata-castle",
+        "sado-island"
+      ]
+    }
   },
   {
     "id": "nijo-castle-kyoto",
@@ -40643,7 +40665,12 @@
     },
     "businessHours": "Open access",
     "relationships": {
-      "gatewayHubId": "niigata-city"
+      "gatewayHubId": "niigata-city",
+      "nearbyDestinationIds": [
+        "sado-kinzan-gold-mine",
+        "shukunegi-historic-district",
+        "sado-toki-forest-park"
+      ]
     }
   },
   {
@@ -49254,7 +49281,14 @@
     },
     "businessHours": "08:00 - 22:00 (Fridays until 17:00)",
     "relationships": {
-      "parentDestinationId": "niigata-city"
+      "parentDestinationId": "niigata-city",
+      "nearbyDestinationIds": [
+        "niigata-city",
+        "pia-bandai",
+        "minatopia-niigata-history-museum",
+        "furumachi-geigi-district",
+        "northern-culture-museum"
+      ]
     }
   },
   {
@@ -128444,6 +128478,1257 @@
         "otaru-city",
         "sapporo-city"
       ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "northern-culture-museum",
+    "name": "Northern Culture Museum",
+    "nameJa": "北方文化博物館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Niigata:niigata",
+    "aliases": [
+      "北方文化博物館",
+      "ほっぽうぶんかはくぶつかん",
+      "豪農の館 北方文化博物館",
+      "Northern Culture Museum Niigata",
+      "Hoppo Bunka Hakubutsukan",
+      "Northern Culture Museum"
+    ],
+    "prefecture": "Niigata",
+    "region": "Chubu",
+    "categories": ["Museum", "Garden", "History", "Heritage", "Culture"],
+    "tags": [
+      "Northern Culture Museum",
+      "北方文化博物館",
+      "Niigata City",
+      "Niigata",
+      "Museum",
+      "Garden",
+      "Historic Estate",
+      "Echigo"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Northern_Culture_Museum_Entrance_May2020.jpg/1280px-Northern_Culture_Museum_Entrance_May2020.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Northern_Culture_Museum_Entrance_May2020.jpg/1280px-Northern_Culture_Museum_Entrance_May2020.jpg",
+    "description": "A museum and garden on the former Ito family estate in Konan Ward, Niigata City, preserving a grand Echigo landowner residence, its landscaped garden, and regional art and folk collections.",
+    "highlights": [
+      "Former Ito family residence, garden and exhibition rooms on a 29,000-square-metre estate in Konan Ward",
+      "Ordinary individual adult admission ¥800; free parking for about 400 cars and 30 buses",
+      "Bus stops a 2-minute walk away, but service is infrequent; check Niigata Kotsu timetables"
+    ],
+    "coordinates": {
+      "lat": 37.829538,
+      "lng": 139.152068
+    },
+    "officialWebsite": "https://hoppou-bunka.com/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.2,
+      "summer": 8.4,
+      "autumn": 9.1,
+      "winter": 7.6
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Garden highlights include spring blossoms and autumn foliage; summer is lush and active, while winter is quieter with shorter hours."
+    },
+    "bestMonths": [4, 5, 6, 7, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 60,
+    "indoorPercent": 45,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.7,
+      "couple": 8.8,
+      "summer": 8.4,
+      "winter": 7.9,
+      "rain": 7.6,
+      "food": 8,
+      "photography": 9.1,
+      "relaxation": 8.9,
+      "value": 8.6,
+      "uniqueness": 8.7
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 800,
+        "max": 800
+      },
+      "scope": "general_entry",
+      "basis": "Official Northern Culture Museum access page lists ordinary individual adult admission at ¥800 (groups of 20 or more ¥700); individual elementary and junior high school students ¥400 (group ¥300), free on Sundays and national holidays, with preschoolers free and documented student, senior and disability discounts. Special exhibitions and restaurant use are separate.",
+      "sourceUrls": [
+        "https://hoppou-bunka.com/access/",
+        "https://hoppou-bunka.com/english/access/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Official access page places Northern Culture Museum (Kami-Somi Hakubutsukan-mae bus stop) about a 2-minute walk from the Niigata Kotsu bus from Bandai City Bus Center via Somi toward Akiha Ward Office; service is infrequent and timetables must be checked with Niigata Kotsu. By car it is about 4 km (about 7 minutes) from Niitsu IC, with free parking for about 400 cars and 30 buses. No ordinary local bus fare or station-to-museum walking route/time is published on the official pages reviewed, so numeric local transport is unavailable."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 6,
+      "rainFriendly": 6,
+      "walkingIntensity": 5
+    },
+    "openingHours": "April–November 09:00–17:00; December–March 09:00–16:30. Closed Tuesdays (open on national holidays, then closed the following day) and January 1–2; open every day in April, May, October and November. The December 2026 notice lists Tuesday closures on December 1, 8, 15, 22 and 29; check official notices for seasonal changes.",
+    "relationships": {
+      "parentDestinationId": "niigata-city",
+      "nearbyDestinationIds": [
+        "niigata-city",
+        "toki-messe-tower-niigata",
+        "pia-bandai",
+        "minatopia-niigata-history-museum",
+        "furumachi-geigi-district"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "pia-bandai",
+    "name": "Pia Bandai",
+    "nameJa": "ピアBandai",
+    "kind": "market",
+    "role": "poi",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Niigata:niigata",
+    "aliases": [
+      "ピアBandai",
+      "ピア万代",
+      "ぴあばんだい",
+      "みなとのマルシェ ピアBandai",
+      "Pia Bandai Niigata",
+      "Minato no Marche Pia Bandai",
+      "Pia Bandai"
+    ],
+    "prefecture": "Niigata",
+    "region": "Chubu",
+    "categories": ["Food", "Market", "Seafood", "Shopping", "Waterfront"],
+    "tags": [
+      "Pia Bandai",
+      "ピアBandai",
+      "ピア万代",
+      "Niigata City",
+      "Niigata",
+      "Market",
+      "Seafood",
+      "Food",
+      "Bandaijima",
+      "Local Food"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/2_Bandaijima%2C_Ch%C5%AB%C5%8D-ku%2C_Niigata-shi%2C_Niigata-ken_950-0078%2C_Japan_-_panoramio.jpg/1280px-2_Bandaijima%2C_Ch%C5%AB%C5%8D-ku%2C_Niigata-shi%2C_Niigata-ken_950-0078%2C_Japan_-_panoramio.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/2_Bandaijima%2C_Ch%C5%AB%C5%8D-ku%2C_Niigata-shi%2C_Niigata-ken_950-0078%2C_Japan_-_panoramio.jpg/1280px-2_Bandaijima%2C_Ch%C5%AB%C5%8D-ku%2C_Niigata-shi%2C_Niigata-ken_950-0078%2C_Japan_-_panoramio.jpg",
+    "description": "A waterfront food market on Bandaijima in Niigata City, with seafood and produce shops, local sake and souvenir sellers, casual restaurants, and a seasonal outdoor BBQ terrace beside Toki Messe.",
+    "highlights": [
+      "Waterfront market with fresh Sea of Japan seafood, produce, meat, sake, wine and souvenirs",
+      "Casual restaurants, seafood rice bowls, kaiten sushi and a seasonal outdoor BBQ terrace",
+      "Free entry; 141-car parking and about 15 minutes on foot from JR Niigata Station Bandai exit"
+    ],
+    "coordinates": {
+      "lat": 37.923086,
+      "lng": 139.061185
+    },
+    "officialWebsite": "https://www.bandai-nigiwai.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.4,
+      "summer": 8.6,
+      "autumn": 8.6,
+      "winter": 8.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Open year-round with shop-specific hours; winter brings Sea of Japan seafood, while summer and early autumn add the outdoor BBQ terrace."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year",
+    "weatherDependence": "moderate",
+    "walkingMin": 40,
+    "indoorPercent": 55,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.4,
+      "couple": 8.2,
+      "summer": 8.5,
+      "winter": 8.2,
+      "rain": 7.4,
+      "food": 9.2,
+      "photography": 7.9,
+      "relaxation": 7.7,
+      "value": 8.7,
+      "uniqueness": 7.9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Pia Bandai pages, Niigata City's project page and Niigata tourism describe the waterfront market as an open shopping and dining complex with free entry and no single admission ticket; individual meals, shopping, seasonal BBQ and parking are separate paid components.",
+      "sourceUrls": [
+        "https://www.bandai-nigiwai.jp/about/",
+        "https://www.bandai-nigiwai.jp/access/",
+        "https://niigata-kankou.or.jp/spot/detail_10111.html",
+        "https://www.city.niigata.lg.jp/kurashi/doro/port/nigiwai/nigiwai1.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Meals and shopping at individual shops and restaurants (prices vary)",
+          "sourceUrl": "https://www.bandai-nigiwai.jp/shop/"
+        },
+        {
+          "name": "Seasonal Peekan BBQ outdoor dining (separate charges; seasonal operation, 2026 season ended October 24)",
+          "sourceUrl": "https://www.bandai-nigiwai.jp/shop/621/"
+        },
+        {
+          "name": "Parking (141-car lot; Niigata tourism lists first 90 minutes free with purchase-based service)",
+          "sourceUrl": "https://niigata-kankou.or.jp/spot/detail_10111.html"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Niigata tourism lists Pia Bandai about 15 minutes on foot from the JR Niigata Station Bandai exit (JR新潟駅万代口より徒歩で約15分) and about 10 minutes from Toki Messe; the official Pia Bandai access page gives the address on Bandaijima 2, about 2 km from JR Niigata Station, with Niigata Kotsu bus routes to Pia Bandai-mae or Miyaura Chugakko-mae.",
+      "walkingMinutes": 15,
+      "sourceUrls": [
+        "https://niigata-kankou.or.jp/spot/detail_10111.html",
+        "https://www.bandai-nigiwai.jp/access/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 6,
+      "walkingIntensity": 2
+    },
+    "openingHours": "Niigata tourism lists 09:00–21:00 with no fixed closing day, but individual shops set their own hours and closing days; the official site notes New Year opening with shop-specific schedules. Check shop listings and seasonal notices (the outdoor BBQ terrace is seasonal).",
+    "relationships": {
+      "parentDestinationId": "niigata-city",
+      "nearbyDestinationIds": [
+        "niigata-city",
+        "toki-messe-tower-niigata",
+        "minatopia-niigata-history-museum",
+        "furumachi-geigi-district",
+        "northern-culture-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "minatopia-niigata-history-museum",
+    "name": "Minatopia Niigata City History Museum",
+    "nameJa": "新潟市歴史博物館 みなとぴあ",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Niigata:niigata",
+    "aliases": [
+      "新潟市歴史博物館 みなとぴあ",
+      "新潟市歴史博物館",
+      "みなとぴあ",
+      "みなとぴあ（新潟市歴史博物館）",
+      "Minatopia",
+      "Niigata City History Museum",
+      "Minatopia Niigata City History Museum"
+    ],
+    "prefecture": "Niigata",
+    "region": "Chubu",
+    "categories": ["Museum", "History", "Architecture", "Heritage"],
+    "tags": [
+      "Minatopia",
+      "みなとぴあ",
+      "Niigata City History Museum",
+      "新潟市歴史博物館",
+      "Niigata City",
+      "Niigata",
+      "Museum",
+      "History",
+      "Port City",
+      "Former Niigata Customs House"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Minatopia007.JPG/1280px-Minatopia007.JPG",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Minatopia007.JPG/1280px-Minatopia007.JPG",
+    "description": "Niigata City's history museum in a reproduced early-20th-century city hall building beside the Shinano River and former Niigata Customs House, presenting the port city's history, folk culture and changing exhibitions.",
+    "highlights": [
+      "Permanent and special exhibitions on Niigata's port-city history, folk culture and dioramas",
+      "Former Niigata Customs House and Former Fourth Bank Sumiyoshi-cho Branch on the same grounds",
+      "Main building closed September 1, 2026–end of June 2027 (planned) for HVAC work; historic buildings and lawn remain open"
+    ],
+    "coordinates": {
+      "lat": 37.929819,
+      "lng": 139.057797
+    },
+    "officialWebsite": "https://www.nchm.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.4,
+      "summer": 8.3,
+      "autumn": 8.5,
+      "winter": 8.1
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor museum and year-round historic buildings; the main building is closed through June 2027 for HVAC work, so confirm reopening before a special trip."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year",
+    "weatherDependence": "low",
+    "walkingMin": 50,
+    "indoorPercent": 70,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.5,
+      "couple": 8.4,
+      "summer": 8.3,
+      "winter": 8,
+      "rain": 8.8,
+      "food": 7.2,
+      "photography": 8.7,
+      "relaxation": 8.3,
+      "value": 9,
+      "uniqueness": 8.6
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 390,
+        "max": 390
+      },
+      "scope": "general_entry",
+      "basis": "Official Minatopia guide lists ordinary permanent-exhibition general/adult admission at ¥390 (groups of 20 or more ¥310), including the museum theater; university/high-school students ¥260, junior-high/elementary students ¥130, special exhibitions priced separately, and the Former Niigata Customs House, Former Fourth Bank Sumiyoshi-cho Branch and outdoor lawn free. The main museum building is closed for HVAC work from September 1, 2026 to the end of June 2027 (planned), so confirm reopening before relying on the paid museum visit.",
+      "sourceUrls": [
+        "https://www.nchm.jp/?page_id=246",
+        "https://www.nchm.jp/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 3
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Official Minatopia access page states the museum is about 40 minutes on foot from JR Niigata Station (徒歩約40分), about 30 minutes on foot from Furumachi (古町から徒歩約30分) and about 25 minutes from Bandai City, and also lists route buses, a sightseeing loop bus, taxi about 10 minutes and bicycle about 20 minutes.",
+      "walkingMinutes": 40,
+      "sourceUrls": ["https://www.nchm.jp/?page_id=258"],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 9,
+      "rainFriendly": 8,
+      "walkingIntensity": 2
+    },
+    "openingHours": "Main museum building closed September 1, 2026–end of June 2027 (planned) for HVAC work; Former Niigata Customs House, Former Fourth Bank Sumiyoshi-cho Branch and outdoor grounds remain open. Normal museum hours when open: 09:30–17:00 (ticket sales until 16:30); closed Mondays (or next day if Monday is a holiday), day after holidays, December 28–January 3 and maintenance periods.",
+    "relationships": {
+      "parentDestinationId": "niigata-city",
+      "nearbyDestinationIds": [
+        "niigata-city",
+        "toki-messe-tower-niigata",
+        "pia-bandai",
+        "furumachi-geigi-district",
+        "northern-culture-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "furumachi-geigi-district",
+    "name": "Niigata Furumachi Geigi District",
+    "nameJa": "古町花街",
+    "kind": "historic_town",
+    "role": "poi",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Niigata:niigata",
+    "aliases": [
+      "古町花街",
+      "ふるまちかがい",
+      "古町芸妓",
+      "古町花街の街並み",
+      "Furumachi Kagai",
+      "Furumachi Geigi",
+      "Furumachi Geigi District",
+      "Furumachi Hanamachi",
+      "Niigata Furumachi Geigi District"
+    ],
+    "prefecture": "Niigata",
+    "region": "Chubu",
+    "categories": [
+      "Historic District",
+      "Culture",
+      "Geigi",
+      "Architecture",
+      "Heritage"
+    ],
+    "tags": [
+      "古町花街",
+      "Niigata Furumachi Geigi District",
+      "Furumachi Kagai",
+      "Niigata City",
+      "Niigata",
+      "Geigi",
+      "Historic District",
+      "Nabechaya-dori",
+      "Hanamachi"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Nabedyaya-dori_Niigata_20131021.JPG/1280px-Nabedyaya-dori_Niigata_20131021.JPG",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Nabedyaya-dori_Niigata_20131021.JPG/1280px-Nabedyaya-dori_Niigata_20131021.JPG",
+    "description": "A surviving historic geigi district in central Niigata's Furumachi, centred on the wooden ryotei and teahouse lanes around Nabechaya-dori in Furumachi 8–9 chome, where traditional geigi arts continue alongside restaurants and bars.",
+    "highlights": [
+      "Historic geigi district across Furumachi-dori, Nishibori-mae-dori and Higashi-bori-dori 8–9 chome",
+      "Good public walk endpoint: the Nabechaya-dori (Higashi-shinmichi) lane in Furumachi 8-chome",
+      "Free public street walk; meals, reserved geigi performances, tours and parking are separate"
+    ],
+    "coordinates": {
+      "lat": 37.924157,
+      "lng": 139.04595
+    },
+    "officialWebsite": "https://furumachi-sangyou.jp/kagai/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 8.1,
+      "autumn": 8.5,
+      "winter": 7.9
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Public lanes can be walked year-round; spring and autumn are mildest for exploring the historic streets, while summer and winter evenings can still be atmospheric."
+    },
+    "bestMonths": [4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 60,
+    "indoorPercent": 10,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.3,
+      "couple": 8.5,
+      "summer": 8,
+      "winter": 7.8,
+      "rain": 6.5,
+      "food": 8.9,
+      "photography": 8.8,
+      "relaxation": 8,
+      "value": 8.7,
+      "uniqueness": 8.9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Furumachi shopping-street guide and Niigata Sangyo Cooperative pages describe Furumachi Kagai as a public historic street district with no single admission ticket; individual ryotei meals, reserved/dated geigi performances, separate tours/events and paid parking are optional paid components.",
+      "sourceUrls": [
+        "https://niigata-furumachi.jp/culture_cat/kagai/",
+        "https://furumachi-sangyou.jp/kagai/",
+        "https://niigata-furumachi.jp/access/access_parking/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Ryotei meals and reserved, date-specific geigi performances (reservation required; charges vary)",
+          "sourceUrl": "https://furumachi-sangyou.jp/kagai/"
+        },
+        {
+          "name": "Paid partner parking in Furumachi/Honcho (about 65 lots, 3,500 cars; 30-minute free tickets according to purchase spend)",
+          "sourceUrl": "https://niigata-furumachi.jp/access/access_parking/"
+        },
+        {
+          "name": "Separate guided tours, events and lodging/performance packages (schedule, reservation and charges vary)",
+          "sourceUrl": "https://niigata-kankou.or.jp/news/detail_108.html"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Official Furumachi access page states JR Niigata Station Bandai exit to Furumachi crossroads is about 2 km and about 30 minutes on foot (徒歩約30分); it also lists route buses about 7–8 minutes for ¥260 adult (¥130 child) and taxi about 5 minutes.",
+      "walkingMinutes": 30,
+      "sourceUrls": ["https://niigata-furumachi.jp/access/"],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "medium",
+    "comfort": {
+      "heatTolerance": 6,
+      "rainFriendly": 3,
+      "walkingIntensity": 4
+    },
+    "openingHours": "Public lanes are open to walk at any time with no gate or admission ticket. Ryotei, ochaya and teahouses are private businesses; geigi performances are arranged separately by reservation and date, not as an evergreen walk-in show, so check current event and booking listings.",
+    "relationships": {
+      "parentDestinationId": "niigata-city",
+      "nearbyDestinationIds": [
+        "niigata-city",
+        "toki-messe-tower-niigata",
+        "pia-bandai",
+        "minatopia-niigata-history-museum",
+        "northern-culture-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "sado-kinzan-gold-mine",
+    "name": "Sado Kinzan Gold Mine",
+    "nameJa": "史跡 佐渡金山",
+    "kind": "historic",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Niigata:sado",
+    "aliases": [
+      "史跡 佐渡金山",
+      "佐渡金山",
+      "さどきんざん",
+      "佐渡金銀山",
+      "Historic Site Sado Gold Mine",
+      "Sado Gold Mine",
+      "Sado Kinzan",
+      "Sado Kinzan Gold Mine"
+    ],
+    "prefecture": "Niigata",
+    "region": "Chubu",
+    "categories": [
+      "Heritage",
+      "History",
+      "Museum",
+      "Industrial Heritage",
+      "UNESCO World Heritage"
+    ],
+    "tags": [
+      "Sado Kinzan Gold Mine",
+      "史跡 佐渡金山",
+      "佐渡金山",
+      "Sado Island",
+      "Sado",
+      "Niigata",
+      "Gold Mine",
+      "UNESCO World Heritage",
+      "Historic Site",
+      "Doyu no Warito"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Dohyu_no_Warito_ac_%283%29.jpg/1280px-Dohyu_no_Warito_ac_%283%29.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Dohyu_no_Warito_ac_%283%29.jpg/1280px-Dohyu_no_Warito_ac_%283%29.jpg",
+    "description": "The Historic Site Sado Gold Mine visitor complex at Aikawa on Sado Island, where the preserved Sotafu and Doyu mine tunnels, the Doyu-no-Warito open-pit fissure and mining machinery illustrate centuries of gold and silver extraction.",
+    "highlights": [
+      "Historic Sotafu and Doyu mine tunnels, mining machinery and the Doyu-no-Warito fissure",
+      "Standard no-reservation course about 60–90 minutes; adult ¥1,500 until the January 1, 2027 revision",
+      "Free parking for about 500 cars; Sado Island has no trains and is reached by ferry"
+    ],
+    "coordinates": {
+      "lat": 38.041717,
+      "lng": 138.256102
+    },
+    "officialWebsite": "https://www.sado-kinzan.com/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.8,
+      "summer": 8.5,
+      "autumn": 8.9,
+      "winter": 8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Mine tunnels stay around 10°C year-round; spring through autumn are mildest for the outdoor Doyu-no-Warito and grounds, while winter has shorter hours and maintenance closures."
+    },
+    "bestMonths": [4, 5, 6, 7, 9, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 90,
+    "indoorPercent": 60,
+    "recommendedVisitHours": {
+      "min": 2,
+      "max": 3
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.8,
+      "couple": 8.5,
+      "summer": 8.5,
+      "winter": 7.8,
+      "rain": 7.9,
+      "food": 7.5,
+      "photography": 8.9,
+      "relaxation": 7.8,
+      "value": 8.6,
+      "uniqueness": 9.2
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 8.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-9\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "transportZoneId": "sado",
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 1500,
+        "max": 2000
+      },
+      "scope": "general_entry",
+      "basis": "Official Sado Gold Mine price page lists ordinary adult (junior high school and older) admission at ¥1,500 for the standard no-reservation Sado Gold Mine Course through 2026-12-31, including the attached museum; elementary school ¥750. The official notice states adult admission rises to ¥2,000 (elementary ¥1,000) from 2027-01-01. The bounded ¥1,500–2,000 range covers both published prices; other courses, guided tours, workshops and reservations are separate. Reviewed monthly until the new price is fully in effect.",
+      "sourceUrls": [
+        "https://www.sado-kinzan.com/price/",
+        "https://www.sado-kinzan.com/information/122/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 1
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Official access describes Sado Island as having no trains, with ferries from Niigata Port to Ryotsu Port (jetfoil about 65 minutes, car ferry about 2 hours 30 minutes) and Naoetsu Port to Ogi Port (car ferry about 2 hours 40 minutes), and route buses from Ryotsu or Ogi to Sado Kinzan or Aikawa with transfers (Aikawa area loop bus ¥100 per ride; children junior high and under free); timetables and fares must be checked with Sado Kisen and Niigata Kotsu Sado. The official pages do not publish an ordinary through fare or combined ferry/bus timetable for the whole journey, so numeric local transport is unavailable and ferry fares are not invented."
+    },
+    "walkingIntensity": "medium",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 4
+    },
+    "openingHours": "April–October 08:00–17:30 (last admission 16:00); November–March 08:30–17:00 (last admission 15:30). Normally open year-round, but the November 5, 2026 notice lists winter-maintenance closures on December 2, 3, 9, 16 and 23, 2026 and every Wednesday in January and February 2027 (no March closures planned); check latest notices for weather or maintenance changes. Doyu-no-Warito approach path closes 16:30 (16:00 in winter).",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "sado-island",
+        "shukunegi-historic-district",
+        "sado-toki-forest-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "shukunegi-historic-district",
+    "name": "Shukunegi Historic District",
+    "nameJa": "宿根木",
+    "kind": "historic_town",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Niigata:sado",
+    "aliases": [
+      "宿根木",
+      "しゅくねぎ",
+      "宿根木集落",
+      "宿根木町並み",
+      "Shukunegi",
+      "Shukunegi Historic District",
+      "Shukunegi Preservation District"
+    ],
+    "prefecture": "Niigata",
+    "region": "Chubu",
+    "categories": [
+      "Historic District",
+      "Heritage",
+      "Historic Town",
+      "Coastal",
+      "Culture"
+    ],
+    "tags": [
+      "Shukunegi Historic District",
+      "宿根木",
+      "佐渡島",
+      "Sado Island",
+      "Sado",
+      "Niigata",
+      "Historic District",
+      "Kitamaebune",
+      "Traditional Buildings"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Sado_Shukunegi.jpg/1280px-Sado_Shukunegi.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Sado_Shukunegi.jpg/1280px-Sado_Shukunegi.jpg",
+    "description": "A preserved former Kitamaebune port town on the southern tip of Sado Island, where more than 100 wooden houses crowd narrow lanes between the inlet and stone-roofed slopes, designated an Important Preservation District for Groups of Traditional Buildings.",
+    "highlights": [
+      "More than 100 wooden houses in a dense 1-hectare core within a 28.5-hectare preservation district",
+      "Public lanes and inlet around the symbolic Sankakuya house; residents live here, so walk respectfully",
+      "Separate paid preserved houses and Sado Ogi Folk Museum; no admission ticket for the district itself"
+    ],
+    "coordinates": {
+      "lat": 37.806998,
+      "lng": 138.243173
+    },
+    "officialWebsite": "https://shukunegi.com/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.7,
+      "summer": 8.2,
+      "autumn": 8.8,
+      "winter": 7.4
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Temperate spring and autumn are best for walking the coastal lanes; summer is green and breezy, while winter is quiet with fewer open facilities and stronger sea weather."
+    },
+    "bestMonths": [4, 5, 6, 9, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 120,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 1.5,
+      "max": 3
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.7,
+      "couple": 8.6,
+      "summer": 8.1,
+      "winter": 7.2,
+      "rain": 7,
+      "food": 7.3,
+      "photography": 9.1,
+      "relaxation": 8.4,
+      "value": 8.9,
+      "uniqueness": 9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "transportZoneId": "sado",
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Shukunegi site and Sado tourism describe the preserved townscape as a public residential district with no single admission ticket; the preserved houses (Kanekoya, Seikuro, Sankakuya), Sado Ogi Folk Museum, meals/lodging and the voluntary townscape conservation cooperation fee (about ¥100 requested) are separate components.",
+      "sourceUrls": [
+        "https://shukunegi.com/walk/",
+        "https://shukunegi.com/museum/",
+        "https://www.visitsado.com/spot/detail0121/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Preserved house Kanekoya (公開民家 金子屋), ¥300",
+          "price": 300,
+          "sourceUrl": "https://shukunegi.com/spot/kanekoya/"
+        },
+        {
+          "name": "Preserved house Seikuro (公開民家 清九郎), adult ¥400 / child ¥200",
+          "price": 400,
+          "sourceUrl": "https://shukunegi.com/spot/seikurou/"
+        },
+        {
+          "name": "Preserved house Sankakuya (公開民家 三角家), adult ¥300 / junior high and under ¥150 / preschool free",
+          "price": 300,
+          "sourceUrl": "https://shukunegi.com/spot/sankakuya/"
+        },
+        {
+          "name": "Sado Ogi Folk Museum (佐渡国小木民俗博物館), adult ¥500 / child ¥200",
+          "price": 500,
+          "sourceUrl": "https://shukunegi.com/spot/ogiminzokuhakubutsukan/"
+        },
+        {
+          "name": "Voluntary townscape conservation cooperation fee (about ¥100 requested)",
+          "sourceUrl": "https://shukunegi.com/walk/"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Official Shukunegi access and Sado tourism note Sado Island has no trains; ferries run from Niigata Port to Ryotsu Port (car ferry about 2 hours 30 minutes, jetfoil about 65 minutes), Naoetsu Port to Ogi Port (car ferry about 2 hours 40 minutes, high-speed boat about 1 hour 40 minutes) and Teradomari Port to Akadomari Port (high-speed boat about 65 minutes). From Ogi Port the district is about 10 minutes by car; the nearest Shukunegi bus stop is at or about 1 minute from the lanes, but bus service can be infrequent or require transfers and fares/timetables are not published on these pages. No through fare is invented, so numeric local transport is unavailable."
+    },
+    "walkingIntensity": "medium",
+    "comfort": {
+      "heatTolerance": 5,
+      "rainFriendly": 2,
+      "walkingIntensity": 8
+    },
+    "openingHours": "Public lanes and inlet are open year-round with no gate or admission ticket; walk quietly because residents live here. Preserved houses and the Sado Ogi Folk Museum keep separate seasonal hours and closures: Kanekoya lists 09:00–16:00 (varies by season, closed December–March); Sado Ogi Folk Museum lists 08:30–17:00 (winter Mondays closed); Seikuro and Sankakuya open on limited seasonal weekend/holiday dates—check official pages for current calendars.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "sado-island",
+        "sado-kinzan-gold-mine",
+        "sado-toki-forest-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "sado-toki-forest-park",
+    "name": "Sado Toki Forest Park",
+    "nameJa": "トキの森公園",
+    "kind": "park",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Niigata:sado",
+    "aliases": [
+      "トキの森公園",
+      "ときのもりこうえん",
+      "佐渡トキ保護センター",
+      "トキふれあいプラザ",
+      "トキ資料展示館",
+      "Toki Forest Park",
+      "Toki no Mori Park",
+      "Sado Toki Forest Park"
+    ],
+    "prefecture": "Niigata",
+    "region": "Chubu",
+    "categories": ["Nature", "Wildlife", "Family", "Conservation", "Museum"],
+    "tags": [
+      "Sado Toki Forest Park",
+      "トキの森公園",
+      "佐渡島",
+      "Sado Island",
+      "Sado",
+      "Niigata",
+      "Japanese Crested Ibis",
+      "Toki",
+      "Wildlife",
+      "Family"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Nipponia_Nippon_in_Sado_Ibis_Conservation_Center.jpg/1280px-Nipponia_Nippon_in_Sado_Ibis_Conservation_Center.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Nipponia_Nippon_in_Sado_Ibis_Conservation_Center.jpg/1280px-Nipponia_Nippon_in_Sado_Ibis_Conservation_Center.jpg",
+    "description": "A municipal conservation park in central Sado where the Toki Resource Exhibition Hall presents the history of the Japanese crested ibis and the Toki Fureai Plaza lets visitors observe ibises flying and feeding in a large naturalised flight cage.",
+    "highlights": [
+      "Observe Japanese crested ibises in the Toki Fureai Plaza flight cage and glass observation corridor",
+      "Toki Resource Exhibition Hall explains ibis conservation, breeding and wild reintroduction",
+      "Hours 08:30–17:00 (last entry 16:30); closed Mondays outside March–November and posted winter dates"
+    ],
+    "coordinates": {
+      "lat": 38.037237,
+      "lng": 138.421823
+    },
+    "officialWebsite": "https://www.city.sado.niigata.jp/site/tokinomori/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.7,
+      "summer": 8.4,
+      "autumn": 8.7,
+      "winter": 7.7
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Open year-round except posted winter closures; spring and autumn are mild for viewing the park and nearby satoyama, while the December 15–31 exhibition-only period limits the Fureai Plaza."
+    },
+    "bestMonths": [3, 4, 5, 6, 9, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 60,
+    "indoorPercent": 45,
+    "recommendedVisitHours": {
+      "min": 1.5,
+      "max": 2.5
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.6,
+      "couple": 8.3,
+      "summer": 8.2,
+      "winter": 7.6,
+      "rain": 7.4,
+      "food": 7,
+      "photography": 8.9,
+      "relaxation": 8.7,
+      "value": 8.5,
+      "uniqueness": 8.8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "transportZoneId": "sado",
+    "admission": {
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 0,
+        "max": 500
+      },
+      "scope": "general_entry",
+      "basis": "Official Toki Forest Park guide lists the charge as a cooperation fee (協力費): adult high school and older ¥500, elementary and junior high school child ¥200 (revised April 1, 2025), with all proceeds going to the Sado City Toki Environment Fund. The 2026 winter notice waives the fee during the December 15–31, 2026 exhibition-only period; the bounded ¥0–500 range covers the waived and regular periods. Recheck after the waiver ends.",
+      "sourceUrls": [
+        "https://www.city.sado.niigata.jp/site/tokinomori/1161.html",
+        "https://www.city.sado.niigata.jp/site/tokinomori/32239.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 1,
+      "reasonCode": "price_variable_by_date"
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Official Toki Forest Park access notes Sado Island has no trains and is reached by ferry; from Ryotsu Port the park is about 20 minutes by car (about 9 km) or about 20 minutes by Niigata Kotsu Sado Minami Line bus to Toki no Mori Park bus stop, then about 1 minute on foot; from Ogi or Akadomari Port about 50 minutes by car or about 60 minutes by bus with a transfer at Mano Shinmachi; from Sado Airport about 10 minutes by car/rental car or shared taxi (reservation required at the Niigata Airport counter). Bus/ferry fares and timetables are not published on the official park pages reviewed, so numeric local transport is unavailable and fares are not invented."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 6,
+      "rainFriendly": 6,
+      "walkingIntensity": 2
+    },
+    "openingHours": "08:30–17:00 (last entry 16:30). Closed Mondays (open daily March–November), year-end/New Year, and posted winter dates: December 7, 14, 21 and 28, 2026; January 1–4, 12, 18 and 25, 2027; February 1, 8, 15 and 22, 2027. From December 15–31, 2026 only the Toki Resource Exhibition Hall is open and the cooperation fee is waived; check latest notices for changes.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "sado-island",
+        "sado-kinzan-gold-mine",
+        "shukunegi-historic-district"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "ponshukan-echigo-yuzawa",
+    "name": "Ponshukan Echigo-Yuzawa",
+    "nameJa": "ぽんしゅ館 越後湯沢驛店",
+    "kind": "shopping",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Niigata:yuzawa",
+    "aliases": [
+      "ぽんしゅ館 越後湯沢驛店",
+      "ぽんしゅ館 越後湯沢駅店",
+      "ぽんしゅ館 越後湯沢",
+      "唎酒番所",
+      "Ponshukan Echigo-Yuzawa",
+      "Ponshukan Yuzawa",
+      "Ponshu Kan Echigo Yuzawa",
+      "Ponshukan"
+    ],
+    "prefecture": "Niigata",
+    "region": "Chubu",
+    "categories": ["Food", "Sake", "Tasting", "Shopping", "Station"],
+    "tags": [
+      "Ponshukan Echigo-Yuzawa",
+      "ぽんしゅ館 越後湯沢驛店",
+      "ぽんしゅ館",
+      "越後湯沢駅",
+      "Yuzawa",
+      "Niigata",
+      "Sake",
+      "Tasting",
+      "Station",
+      "Local Food"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Ponshu-kan%2C_Echigo-Yuzawa%2C_Niigata%2C_%E8%B6%8A%E5%BE%8C%E6%B9%AF%E6%B2%A2%E9%A7%85%E3%81%AE%E3%81%BD%E3%82%93%E3%81%97%E3%82%85%E9%A4%A8.jpg/1280px-Ponshu-kan%2C_Echigo-Yuzawa%2C_Niigata%2C_%E8%B6%8A%E5%BE%8C%E6%B9%AF%E6%B2%A2%E9%A7%85%E3%81%AE%E3%81%BD%E3%82%93%E3%81%97%E3%82%85%E9%A4%A8.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Ponshu-kan%2C_Echigo-Yuzawa%2C_Niigata%2C_%E8%B6%8A%E5%BE%8C%E6%B9%AF%E6%B2%A2%E9%A7%85%E3%81%AE%E3%81%BD%E3%82%93%E3%81%97%E3%82%85%E9%A4%A8.jpg/1280px-Ponshu-kan%2C_Echigo-Yuzawa%2C_Niigata%2C_%E8%B6%8A%E5%BE%8C%E6%B9%AF%E6%B2%A2%E9%A7%85%E3%81%AE%E3%81%BD%E3%82%93%E3%81%97%E3%82%85%E9%A4%A8.jpg",
+    "description": "A Niigata sake, rice and local-food complex inside CoCoLo Yuzawa at JR Echigo-Yuzawa Station, with a tasting hall for representative sake labels from breweries across Niigata, rice-ball and sweets counters, a sake bath and regional souvenir shops.",
+    "highlights": [
+      "Kikizake Bansho tasting of representative Niigata sakes: ¥1,000 for a cup and five tasting coins (adults only)",
+      "Bomb Onigiri rice balls, koji sweets, local sake and souvenir shops inside CoCoLo Yuzawa",
+      "Free entry inside JR Echigo-Yuzawa Station about 50 m from the ticket gate; separate sake bath adult ¥950"
+    ],
+    "coordinates": {
+      "lat": 36.935878,
+      "lng": 138.809423
+    },
+    "officialWebsite": "https://www.ponshukan.com/yuzawa/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.3,
+      "summer": 8.2,
+      "autumn": 8.5,
+      "winter": 8.8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor station facility with sake tasting, meals and a bath open year-round; winter hours extend around the ski season and seasonal sakes rotate."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year",
+    "weatherDependence": "low",
+    "walkingMin": 30,
+    "indoorPercent": 95,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.5,
+      "couple": 8.4,
+      "summer": 8.2,
+      "winter": 8.7,
+      "rain": 9,
+      "food": 8.9,
+      "photography": 7.7,
+      "relaxation": 8.2,
+      "value": 8.6,
+      "uniqueness": 8.5
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "whole_area",
+      "basis": "Official Ponshukan Yuzawa pages and Niigata tourism list no general admission ticket for the station food and sake shop; entry is free while the Kikizake Bansho tasting (¥1,000 for a cup and five coins), sake bath (adult ¥950 including ¥150 bathing tax), food counters and shop purchases are separate optional paid components.",
+      "sourceUrls": [
+        "https://www.ponshukan.com/yuzawa/",
+        "https://www.ponshukan.com/access/",
+        "https://niigata-kankou.or.jp/spot/detail_7110.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Kikizake Bansho sake tasting (¥1,000 for a loaned cup and five tasting coins; adults 20+ only, no accompanied children)",
+          "price": 1000,
+          "sourceUrl": "https://www.ponshukan.com/yuzawa/"
+        },
+        {
+          "name": "Sake bath (adult junior high and older ¥950 including ¥150 bathing tax; elementary ¥400; preschool free; towel set ¥200)",
+          "price": 950,
+          "sourceUrl": "https://www.ponshukan.com/yuzawa/"
+        },
+        {
+          "name": "Bomb Onigiri, Koji sweets and other food/drink purchases (prices vary)",
+          "sourceUrl": "https://www.ponshukan.com/yuzawa/"
+        },
+        {
+          "name": "Niigata sake, wine, rice and souvenir shop purchases (prices vary)",
+          "sourceUrl": "https://www.ponshukan.com/yuzawa/"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Official Ponshukan access page states the Echigo-Yuzawa store is inside CoCoLo Yuzawa about 50 m from the JR Echigo-Yuzawa Station ticket gate (越後湯沢駅 改札を出て約50m).",
+      "walkingMinutes": 1,
+      "sourceUrls": [
+        "https://www.ponshukan.com/access/",
+        "https://niigata-kankou.or.jp/spot/detail_7110.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 9,
+      "walkingIntensity": 1
+    },
+    "openingHours": "Posted December 12–March 31 schedule: store 09:30–19:00 (extended 09:00–19:30 on listed dates); Kikizake Bansho 09:30–19:00, last reception 18:45 (extended 09:00–19:30, last reception 19:15); Bomb Onigiri last order 18:30; Koji sweets 09:30–19:00 (extended 09:30–19:30); sake bath 10:30–19:00, last reception 18:30 (extended 10:30–19:30, last reception 19:00). New Year and April 1 onward hours are announced separately; check official notices.",
+    "relationships": {
+      "nearbyDestinationIds": ["gala-yuzawa", "kiyotsu-gorge-niigata"]
     },
     "editorialLifecycle": "published"
   }

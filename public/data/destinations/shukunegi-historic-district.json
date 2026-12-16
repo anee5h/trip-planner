@@ -1,0 +1,440 @@
+{
+  "id": "shukunegi-historic-district",
+  "name": "Shukunegi Historic District",
+  "nameJa": "宿根木",
+  "aliases": [
+    "宿根木",
+    "しゅくねぎ",
+    "宿根木集落",
+    "宿根木町並み",
+    "Shukunegi",
+    "Shukunegi Historic District",
+    "Shukunegi Preservation District"
+  ],
+  "prefecture": "Niigata",
+  "region": "Chubu",
+  "kind": "historic_town",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Niigata:sado",
+  "coordinates": {
+    "lat": 37.806998,
+    "lng": 138.243173
+  },
+  "categories": [
+    "Historic District",
+    "Heritage",
+    "Historic Town",
+    "Coastal",
+    "Culture"
+  ],
+  "tags": [
+    "Shukunegi Historic District",
+    "宿根木",
+    "佐渡島",
+    "Sado Island",
+    "Sado",
+    "Niigata",
+    "Historic District",
+    "Kitamaebune",
+    "Traditional Buildings"
+  ],
+  "description": "A preserved former Kitamaebune port town on the southern tip of Sado Island, where more than 100 wooden houses crowd narrow lanes between the inlet and stone-roofed slopes, designated an Important Preservation District for Groups of Traditional Buildings.",
+  "highlights": [
+    "More than 100 wooden houses in a dense 1-hectare core within a 28.5-hectare preservation district",
+    "Public lanes and inlet around the symbolic Sankakuya house; residents live here, so walk respectfully",
+    "Separate paid preserved houses and Sado Ogi Folk Museum; no admission ticket for the district itself"
+  ],
+  "notes": "Shukunegi is a living preservation district with residents, so walk quietly, stay out of private property and do not smoke or litter; a voluntary townscape conservation cooperation payment of about ¥100 is requested (not a formal admission ticket). The official site explains the district covers about 28.5 hectares with 220 buildings (107 traditional), including more than 100 densely packed wooden houses in the roughly 1-hectare core; the inlet and lanes are public. Optional paid facilities are separate: preserved house Kanekoya (¥300; listed 09:00–16:00 and closed December–March), preserved house Seikuro (adult ¥400, child ¥200; seasonal weekend/holiday opening), preserved house Sankakuya (adult ¥300, junior high and under ¥150, preschool free; seasonal weekend/holiday opening and winter closure) and the Sado Ogi Folk Museum (adult ¥500, child ¥200; 08:30–17:00, winter Mondays closed; includes the restored sengokubune Hakusan-maru). Facility hours and seasonal dates can change, so check the official pages before relying on a house being open. Sado Island has no trains; ferries run from Niigata Port to Ryotsu Port (car ferry about 2 hours 30 minutes, jetfoil about 65 minutes), from Naoetsu Port to Ogi Port (car ferry about 2 hours 40 minutes, high-speed boat about 1 hour 40 minutes) and from Teradomari Port to Akadomari Port (high-speed boat about 65 minutes); check Sado Kisen timetables and fares. From Ogi Port the district is about 10 minutes by car; the nearest bus stop Shukunegi (Ogi/Shukunegi line) is at or a minute from the lanes, but bus service may be infrequent and require transfers, so check Niigata Kotsu Sado. Designated townscape visitor parking has about 20 spaces at the Shukunegi Post Office or Sengokubune exhibition hall lots; residents' parking should not be used.",
+  "notesJa": "宿根木は住民が暮らす保存地区です。静かに歩き、私有地に入らず、ゴミのポイ捨てや歩きタバコはしないでください。町並み保全協力金（100円程度）への任意の協力がお願いされています（入場券ではありません）。公式サイトによると保存地区は面積約28.5ヘクタール、建築物220件（うち伝統的建造物107件）で、約1ヘクタールの谷あいの中心部に100棟を超える板壁の民家が密集し、入り江と小路は公共の場です。有料の公開施設は別料金で、公開民家「金子屋」（300円、9:00〜16:00・12〜3月休みの案内）、公開民家「清九郎」（大人400円・小中学生200円、季節により土日祝営業）、公開民家「三角家」（大人300円・中学生以下150円・幼児無料、季節により土日祝営業・冬期休館）、佐渡国小木民俗博物館（大人500円・小人200円、8:30〜17:00・冬期月曜休館、復元された千石船「白山丸」を公開）があります。営業時間や季節営業日は変更される場合があるため、訪問前に各公式ページを確認してください。佐渡島内に鉄道はなく、新潟港〜両津港（カーフェリー約2時間30分、ジェットフォイル約65分）、直江津港〜小木港（カーフェリー約2時間40分、高速船あかね約1時間40分）、寺泊港〜赤泊港（高速船あいびす約65分）の航路があります（佐渡汽船の時刻表・運賃を確認）。小木港から宿根木までは車で約10分、最寄りのバス停「宿根木」（小木線・宿根木線）は集落まで徒歩すぐ、または約1分です。路線バスは便数が少ない場所や乗り換えが必要な場合があるため、新潟交通佐渡の時刻表を確認してください。町並み見学用の駐車場は約20台分で、宿根木郵便局前または千石船展示館前の指定駐車場を利用し、住民の駐車場には停めないでください。",
+  "parking": "Designated townscape visitor parking has about 20 spaces; use the Shukunegi Post Office or Sengokubune exhibition hall lot rather than residents' parking. The Sado tourism listing does not post a rate.",
+  "parkingJa": "町並み見学用の駐車場は約20台分です。宿根木郵便局前または千石船展示館前の指定駐車場を利用し、住民の駐車場には停めないでください。さど観光ナビに料金の記載はありません。",
+  "openingHours": "Public lanes and inlet are open year-round with no gate or admission ticket; walk quietly because residents live here. Preserved houses and the Sado Ogi Folk Museum keep separate seasonal hours and closures: Kanekoya lists 09:00–16:00 (varies by season, closed December–March); Sado Ogi Folk Museum lists 08:30–17:00 (winter Mondays closed); Seikuro and Sankakuya open on limited seasonal weekend/holiday dates—check official pages for current calendars.",
+  "openingHoursJa": "公共の小路と入り江は通年開放で、門や入場券はありません。住民が暮らしているため静かに歩いてください。公開民家と佐渡国小木民俗博物館はそれぞれ季節営業・休館日が異なります。金子屋は9:00〜16:00（時期により異なる、12〜3月休み）の案内、佐渡国小木民俗博物館は8:30〜17:00（冬期月曜休館）、清九郎と三角家は季節により土日祝限定営業の案内です。最新の営業日は各公式ページで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://shukunegi.com/walk/"
+  },
+  "content": {
+    "en": {
+      "name": "Shukunegi Historic District",
+      "description": "A preserved former Kitamaebune port town on the southern tip of Sado Island, where more than 100 wooden houses crowd narrow lanes between the inlet and stone-roofed slopes, designated an Important Preservation District for Groups of Traditional Buildings.",
+      "highlights": [
+        "More than 100 wooden houses in a dense 1-hectare core within a 28.5-hectare preservation district",
+        "Public lanes and inlet around the symbolic Sankakuya house; residents live here, so walk respectfully",
+        "Separate paid preserved houses and Sado Ogi Folk Museum; no admission ticket for the district itself"
+      ],
+      "notes": "Shukunegi is a living preservation district with residents, so walk quietly, stay out of private property and do not smoke or litter; a voluntary townscape conservation cooperation payment of about ¥100 is requested (not a formal admission ticket). The official site explains the district covers about 28.5 hectares with 220 buildings (107 traditional), including more than 100 densely packed wooden houses in the roughly 1-hectare core; the inlet and lanes are public. Optional paid facilities are separate: preserved house Kanekoya (¥300; listed 09:00–16:00 and closed December–March), preserved house Seikuro (adult ¥400, child ¥200; seasonal weekend/holiday opening), preserved house Sankakuya (adult ¥300, junior high and under ¥150, preschool free; seasonal weekend/holiday opening and winter closure) and the Sado Ogi Folk Museum (adult ¥500, child ¥200; 08:30–17:00, winter Mondays closed; includes the restored sengokubune Hakusan-maru). Facility hours and seasonal dates can change, so check the official pages before relying on a house being open. Sado Island has no trains; ferries run from Niigata Port to Ryotsu Port (car ferry about 2 hours 30 minutes, jetfoil about 65 minutes), from Naoetsu Port to Ogi Port (car ferry about 2 hours 40 minutes, high-speed boat about 1 hour 40 minutes) and from Teradomari Port to Akadomari Port (high-speed boat about 65 minutes); check Sado Kisen timetables and fares. From Ogi Port the district is about 10 minutes by car; the nearest bus stop Shukunegi (Ogi/Shukunegi line) is at or a minute from the lanes, but bus service may be infrequent and require transfers, so check Niigata Kotsu Sado. Designated townscape visitor parking has about 20 spaces at the Shukunegi Post Office or Sengokubune exhibition hall lots; residents' parking should not be used.",
+      "parking": "Designated townscape visitor parking has about 20 spaces; use the Shukunegi Post Office or Sengokubune exhibition hall lot rather than residents' parking. The Sado tourism listing does not post a rate.",
+      "openingHours": "Public lanes and inlet are open year-round with no gate or admission ticket; walk quietly because residents live here. Preserved houses and the Sado Ogi Folk Museum keep separate seasonal hours and closures: Kanekoya lists 09:00–16:00 (varies by season, closed December–March); Sado Ogi Folk Museum lists 08:30–17:00 (winter Mondays closed); Seikuro and Sankakuya open on limited seasonal weekend/holiday dates—check official pages for current calendars."
+    },
+    "ja": {
+      "name": "宿根木",
+      "description": "佐渡島南端の小木半島にある北前船の寄港地として栄えた町並み。入り江に面した約1ヘクタールの谷あいに100棟を超える板壁の民家が密集し、国の重要伝統的建造物群保存地区に選定されています。",
+      "highlights": [
+        "面積約28.5ヘクタールの保存地区、約1ヘクタールの中心部に100棟超の木造民家が密集",
+        "三角家をはじめとする町並みと入り江の小路は見学自由。住民が暮らす場なので静かに",
+        "公開民家や佐渡国小木民俗博物館は別料金。集落全体の入場券はなし"
+      ],
+      "notes": "宿根木は住民が暮らす保存地区です。静かに歩き、私有地に入らず、ゴミのポイ捨てや歩きタバコはしないでください。町並み保全協力金（100円程度）への任意の協力がお願いされています（入場券ではありません）。公式サイトによると保存地区は面積約28.5ヘクタール、建築物220件（うち伝統的建造物107件）で、約1ヘクタールの谷あいの中心部に100棟を超える板壁の民家が密集し、入り江と小路は公共の場です。有料の公開施設は別料金で、公開民家「金子屋」（300円、9:00〜16:00・12〜3月休みの案内）、公開民家「清九郎」（大人400円・小中学生200円、季節により土日祝営業）、公開民家「三角家」（大人300円・中学生以下150円・幼児無料、季節により土日祝営業・冬期休館）、佐渡国小木民俗博物館（大人500円・小人200円、8:30〜17:00・冬期月曜休館、復元された千石船「白山丸」を公開）があります。営業時間や季節営業日は変更される場合があるため、訪問前に各公式ページを確認してください。佐渡島内に鉄道はなく、新潟港〜両津港（カーフェリー約2時間30分、ジェットフォイル約65分）、直江津港〜小木港（カーフェリー約2時間40分、高速船あかね約1時間40分）、寺泊港〜赤泊港（高速船あいびす約65分）の航路があります（佐渡汽船の時刻表・運賃を確認）。小木港から宿根木までは車で約10分、最寄りのバス停「宿根木」（小木線・宿根木線）は集落まで徒歩すぐ、または約1分です。路線バスは便数が少ない場所や乗り換えが必要な場合があるため、新潟交通佐渡の時刻表を確認してください。町並み見学用の駐車場は約20台分で、宿根木郵便局前または千石船展示館前の指定駐車場を利用し、住民の駐車場には停めないでください。",
+      "parking": "町並み見学用の駐車場は約20台分です。宿根木郵便局前または千石船展示館前の指定駐車場を利用し、住民の駐車場には停めないでください。さど観光ナビに料金の記載はありません。",
+      "openingHours": "公共の小路と入り江は通年開放で、門や入場券はありません。住民が暮らしているため静かに歩いてください。公開民家と佐渡国小木民俗博物館はそれぞれ季節営業・休館日が異なります。金子屋は9:00〜16:00（時期により異なる、12〜3月休み）の案内、佐渡国小木民俗博物館は8:30〜17:00（冬期月曜休館）、清九郎と三角家は季節により土日祝限定営業の案内です。最新の営業日は各公式ページで確認してください。"
+    }
+  },
+  "officialWebsite": "https://shukunegi.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Sado_Shukunegi.jpg/1280px-Sado_Shukunegi.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Sado_Shukunegi.jpg/1280px-Sado_Shukunegi.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "attribution": "JH0WJF",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sado_Shukunegi.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for walking the dense lanes and inlet, with optional time inside preserved houses or the folk museum."
+  },
+  "walkingMin": 120,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for a 1.5–3 hour self-guided townscape walk, including uneven lanes and optional house visits."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 5,
+    "rainFriendly": 2,
+    "walkingIntensity": 8
+  },
+  "comfortMetadata": {
+    "method": "model",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "derived from indoorPercent=15, kind='historic_town', walkingMin=120"
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 8.6,
+    "summer": 8.1,
+    "winter": 7.2,
+    "rain": 7,
+    "food": 7.3,
+    "photography": 9.1,
+    "relaxation": 8.4,
+    "value": 8.9,
+    "uniqueness": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.7,
+    "summer": 8.2,
+    "autumn": 8.8,
+    "winter": 7.4
+  },
+  "bestMonths": [4, 5, 6, 9, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Temperate spring and autumn are best for walking the coastal lanes; summer is green and breezy, while winter is quiet with fewer open facilities and stronger sea weather."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Shukunegi site and Sado tourism describe the preserved townscape as a public residential district with no single admission ticket; the preserved houses (Kanekoya, Seikuro, Sankakuya), Sado Ogi Folk Museum, meals/lodging and the voluntary townscape conservation cooperation fee (about ¥100 requested) are separate components.",
+    "sourceUrls": [
+      "https://shukunegi.com/walk/",
+      "https://shukunegi.com/museum/",
+      "https://www.visitsado.com/spot/detail0121/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Preserved house Kanekoya (公開民家 金子屋), ¥300",
+        "price": 300,
+        "sourceUrl": "https://shukunegi.com/spot/kanekoya/"
+      },
+      {
+        "name": "Preserved house Seikuro (公開民家 清九郎), adult ¥400 / child ¥200",
+        "price": 400,
+        "sourceUrl": "https://shukunegi.com/spot/seikurou/"
+      },
+      {
+        "name": "Preserved house Sankakuya (公開民家 三角家), adult ¥300 / junior high and under ¥150 / preschool free",
+        "price": 300,
+        "sourceUrl": "https://shukunegi.com/spot/sankakuya/"
+      },
+      {
+        "name": "Sado Ogi Folk Museum (佐渡国小木民俗博物館), adult ¥500 / child ¥200",
+        "price": 500,
+        "sourceUrl": "https://shukunegi.com/spot/ogiminzokuhakubutsukan/"
+      },
+      {
+        "name": "Voluntary townscape conservation cooperation fee (about ¥100 requested)",
+        "sourceUrl": "https://shukunegi.com/walk/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Official Shukunegi access and Sado tourism note Sado Island has no trains; ferries run from Niigata Port to Ryotsu Port (car ferry about 2 hours 30 minutes, jetfoil about 65 minutes), Naoetsu Port to Ogi Port (car ferry about 2 hours 40 minutes, high-speed boat about 1 hour 40 minutes) and Teradomari Port to Akadomari Port (high-speed boat about 65 minutes). From Ogi Port the district is about 10 minutes by car; the nearest Shukunegi bus stop is at or about 1 minute from the lanes, but bus service can be infrequent or require transfers and fares/timetables are not published on these pages. No through fare is invented, so numeric local transport is unavailable."
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "sado-island",
+      "sado-kinzan-gold-mine",
+      "sado-toki-forest-park"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-524: added Shukunegi Historic District as a standalone Sado City historic-town sight with open-area admission scope, separate paid preserved houses and folk museum, preservation guidance, island access caveats and a licensed Wikimedia Commons hero image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://shukunegi.com/",
+        "title": "Shukunegi official site (Shukunegi o Aisuru Kai)",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://shukunegi.com/about/",
+        "title": "Shukunegi: about the preservation district",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://shukunegi.com/walk/",
+        "title": "Shukunegi: walking map and visitor guidance",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://shukunegi.com/museum/",
+        "title": "Shukunegi: preserved houses and folk museum",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://shukunegi.com/access/",
+        "title": "Shukunegi: access to the island and district",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://shukunegi.com/spot/kanekoya/",
+        "title": "Shukunegi: preserved house Kanekoya",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://shukunegi.com/spot/seikurou/",
+        "title": "Shukunegi: preserved house Seikuro",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://shukunegi.com/spot/sankakuya/",
+        "title": "Shukunegi: preserved house Sankakuya",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://shukunegi.com/spot/ogiminzokuhakubutsukan/",
+        "title": "Shukunegi: Sado Ogi Folk Museum",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.visitsado.com/spot/detail0121/",
+        "title": "Sado tourism: 宿根木",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%AE%BF%E6%A0%B9%E6%9C%A8",
+        "title": "Japanese Wikipedia: 宿根木",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Sado_Shukunegi.jpg",
+        "title": "Wikimedia Commons: Sado Shukunegi",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://shukunegi.com/about/",
+          "title": "Shukunegi: about the preservation district",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.visitsado.com/spot/detail0121/",
+          "title": "Sado tourism: 宿根木",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://shukunegi.com/walk/",
+          "title": "Shukunegi: walking map and cooperation fee",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shukunegi.com/access/",
+          "title": "Shukunegi: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shukunegi.com/spot/ogiminzokuhakubutsukan/",
+          "title": "Shukunegi: Sado Ogi Folk Museum",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.visitsado.com/spot/detail0121/",
+          "title": "Sado tourism: 宿根木 access and parking",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://shukunegi.com/walk/",
+          "title": "Shukunegi: public lanes and visitor guidance",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shukunegi.com/spot/kanekoya/",
+          "title": "Shukunegi: Kanekoya hours and admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shukunegi.com/spot/ogiminzokuhakubutsukan/",
+          "title": "Shukunegi: Sado Ogi Folk Museum hours",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://shukunegi.com/walk/",
+          "title": "Shukunegi: public townscape and cooperation fee",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shukunegi.com/museum/",
+          "title": "Shukunegi: paid preserved houses and museum",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.visitsado.com/spot/detail0121/",
+          "title": "Sado tourism: 宿根木",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.visitsado.com/spot/detail0121/",
+          "title": "Sado tourism: 宿根木 address 新潟県佐渡市宿根木",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=37.806998&mlon=138.243173#map=17/37.806998/138.243173",
+          "title": "OpenStreetMap coordinates for 宿根木",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://shukunegi.com/access/",
+          "title": "Shukunegi: island and district access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.visitsado.com/spot/detail0121/",
+          "title": "Sado tourism: 宿根木 bus stop and access",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "comfort": [
+        {
+          "type": "calculated",
+          "url": "catalogue-model://kai-89",
+          "title": "comfort-model-v1; derived from indoorPercent=15, kind='historic_town', walkingMin=120",
+          "accessedAt": "2026-08-14"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  },
+  "transportZoneId": "sado"
+}

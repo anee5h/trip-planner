@@ -1605,3 +1605,112 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `(whole destination record)`.
 - Note: Added the Niseko Town seasonal summer gondola with verified calendar, variable seasonal adult fare, JR Niseko Station access note and weather caveats; licensed Wikimedia Commons hero image.
+
+## 27. KAI-524 add Niigata and Sado places
+
+- Date: 2026-12-17.
+- Reason: Add the eight Niigata candidates (Northern Culture Museum, Pia Bandai, Minatopia Niigata City History Museum, Niigata Furumachi Geigi District, Sado Kinzan Gold Mine, Shukunegi Historic District, Sado Toki Forest Park and Ponshukan Echigo-Yuzawa), feature the four new Niigata City sights alongside existing Befco Bakauke Observatory (Toki Messe) under the niigata-city hub, keep the three Sado POIs as Niigata:sado standalone records linked to sado-island and each other without parenting them to Niigata City, link Ponshukan Echigo-Yuzawa with nearby Yuzawa-area records, and repair same-prefecture nearby relationships for the touched Niigata records.
+- Related PR: KAI-524 (Local work).
+- Canonical SHA-256: `ca353def0710` → `59db20048a0f`.
+- Revert: no.
+
+- Source (2026-12-17): [https://hoppou-bunka.com/](https://hoppou-bunka.com/).
+- Source (2026-12-17): [https://hoppou-bunka.com/access/](https://hoppou-bunka.com/access/).
+- Source (2026-12-17): [https://hoppou-bunka.com/english/access/](https://hoppou-bunka.com/english/access/).
+- Source (2026-12-17): [https://hoppou-bunka.com/2026/11/20/%e5%86%ac%e5%ad%a3%e3%81%8a%e3%82%88%e3%81%b3%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%a1%88%e5%86%85/](https://hoppou-bunka.com/2026/11/20/%e5%86%ac%e5%ad%a3%e3%81%8a%e3%82%88%e3%81%b3%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%a1%88%e5%86%85/).
+- Source (2026-12-17): [https://www.bandai-nigiwai.jp/](https://www.bandai-nigiwai.jp/).
+- Source (2026-12-17): [https://www.bandai-nigiwai.jp/about/](https://www.bandai-nigiwai.jp/about/).
+- Source (2026-12-17): [https://www.bandai-nigiwai.jp/access/](https://www.bandai-nigiwai.jp/access/).
+- Source (2026-12-17): [https://www.bandai-nigiwai.jp/news/2730/](https://www.bandai-nigiwai.jp/news/2730/).
+- Source (2026-12-17): [https://niigata-kankou.or.jp/spot/detail_10111.html](https://niigata-kankou.or.jp/spot/detail_10111.html).
+- Source (2026-12-17): [https://www.city.niigata.lg.jp/kurashi/doro/port/nigiwai/nigiwai1.html](https://www.city.niigata.lg.jp/kurashi/doro/port/nigiwai/nigiwai1.html).
+- Source (2026-12-17): [https://www.nchm.jp/](https://www.nchm.jp/).
+- Source (2026-12-17): [https://www.nchm.jp/?page_id=246](https://www.nchm.jp/?page_id=246).
+- Source (2026-12-17): [https://www.nchm.jp/?page_id=258](https://www.nchm.jp/?page_id=258).
+- Source (2026-12-17): [https://www.nchm.jp/wp-content/uploads/2026/08/2c3fa5b1e1bd13ae024022bbdb0e1641.pdf](https://www.nchm.jp/wp-content/uploads/2026/08/2c3fa5b1e1bd13ae024022bbdb0e1641.pdf).
+- Source (2026-12-17): [https://niigata-kankou.or.jp/spot/detail_5609.html](https://niigata-kankou.or.jp/spot/detail_5609.html).
+- Source (2026-12-17): [https://furumachi-sangyou.jp/kagai/](https://furumachi-sangyou.jp/kagai/).
+- Source (2026-12-17): [https://niigata-furumachi.jp/culture_cat/kagai/](https://niigata-furumachi.jp/culture_cat/kagai/).
+- Source (2026-12-17): [https://niigata-furumachi.jp/access/](https://niigata-furumachi.jp/access/).
+- Source (2026-12-17): [https://niigata-furumachi.jp/access/access_parking/](https://niigata-furumachi.jp/access/access_parking/).
+- Source (2026-12-17): [https://niigata-kankou.or.jp/news/detail_108.html](https://niigata-kankou.or.jp/news/detail_108.html).
+- Source (2026-12-17): [https://www.sado-kinzan.com/](https://www.sado-kinzan.com/).
+- Source (2026-12-17): [https://www.sado-kinzan.com/price/](https://www.sado-kinzan.com/price/).
+- Source (2026-12-17): [https://www.sado-kinzan.com/sadogoldmine/](https://www.sado-kinzan.com/sadogoldmine/).
+- Source (2026-12-17): [https://www.sado-kinzan.com/access/](https://www.sado-kinzan.com/access/).
+- Source (2026-12-17): [https://www.sado-kinzan.com/information/122/](https://www.sado-kinzan.com/information/122/).
+- Source (2026-12-17): [https://www.sado-kinzan.com/information/123/](https://www.sado-kinzan.com/information/123/).
+- Source (2026-12-17): [https://www.sado-kinzan.com/information/14/](https://www.sado-kinzan.com/information/14/).
+- Source (2026-12-17): [https://www.sado-kinzan.com/en/](https://www.sado-kinzan.com/en/).
+- Source (2026-12-17): [https://shukunegi.com/](https://shukunegi.com/).
+- Source (2026-12-17): [https://shukunegi.com/about/](https://shukunegi.com/about/).
+- Source (2026-12-17): [https://shukunegi.com/walk/](https://shukunegi.com/walk/).
+- Source (2026-12-17): [https://shukunegi.com/museum/](https://shukunegi.com/museum/).
+- Source (2026-12-17): [https://shukunegi.com/access/](https://shukunegi.com/access/).
+- Source (2026-12-17): [https://shukunegi.com/spot/kanekoya/](https://shukunegi.com/spot/kanekoya/).
+- Source (2026-12-17): [https://shukunegi.com/spot/seikurou/](https://shukunegi.com/spot/seikurou/).
+- Source (2026-12-17): [https://shukunegi.com/spot/sankakuya/](https://shukunegi.com/spot/sankakuya/).
+- Source (2026-12-17): [https://shukunegi.com/spot/ogiminzokuhakubutsukan/](https://shukunegi.com/spot/ogiminzokuhakubutsukan/).
+- Source (2026-12-17): [https://www.visitsado.com/spot/detail0121/](https://www.visitsado.com/spot/detail0121/).
+- Source (2026-12-17): [https://www.city.sado.niigata.jp/site/tokinomori/](https://www.city.sado.niigata.jp/site/tokinomori/).
+- Source (2026-12-17): [https://www.city.sado.niigata.jp/site/tokinomori/1161.html](https://www.city.sado.niigata.jp/site/tokinomori/1161.html).
+- Source (2026-12-17): [https://www.city.sado.niigata.jp/site/tokinomori/469.html](https://www.city.sado.niigata.jp/site/tokinomori/469.html).
+- Source (2026-12-17): [https://www.city.sado.niigata.jp/site/tokinomori/32239.html](https://www.city.sado.niigata.jp/site/tokinomori/32239.html).
+- Source (2026-12-17): [https://www.city.sado.niigata.jp/site/tokinomori/1044.html](https://www.city.sado.niigata.jp/site/tokinomori/1044.html).
+- Source (2026-12-17): [https://www.ponshukan.com/](https://www.ponshukan.com/).
+- Source (2026-12-17): [https://www.ponshukan.com/yuzawa/](https://www.ponshukan.com/yuzawa/).
+- Source (2026-12-17): [https://www.ponshukan.com/access/](https://www.ponshukan.com/access/).
+- Source (2026-12-17): [https://www.ponshukan.com/en/](https://www.ponshukan.com/en/).
+- Source (2026-12-17): [https://niigata-kankou.or.jp/spot/detail_7110.html](https://niigata-kankou.or.jp/spot/detail_7110.html).
+
+### niigata-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`.
+
+### toki-messe-tower-niigata
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### northern-culture-museum
+
+- Changed paths: `(whole destination record)`.
+
+### pia-bandai
+
+- Changed paths: `(whole destination record)`.
+
+### minatopia-niigata-history-museum
+
+- Changed paths: `(whole destination record)`.
+
+### furumachi-geigi-district
+
+- Changed paths: `(whole destination record)`.
+
+### sado-island
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### sado-kinzan-gold-mine
+
+- Changed paths: `(whole destination record)`.
+
+### shukunegi-historic-district
+
+- Changed paths: `(whole destination record)`.
+
+### sado-toki-forest-park
+
+- Changed paths: `(whole destination record)`.
+
+### gala-yuzawa
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### kiyotsu-gorge-niigata
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### ponshukan-echigo-yuzawa
+
+- Changed paths: `(whole destination record)`.

@@ -1,0 +1,375 @@
+{
+  "id": "ponshukan-echigo-yuzawa",
+  "name": "Ponshukan Echigo-Yuzawa",
+  "nameJa": "ぽんしゅ館 越後湯沢驛店",
+  "aliases": [
+    "ぽんしゅ館 越後湯沢驛店",
+    "ぽんしゅ館 越後湯沢駅店",
+    "ぽんしゅ館 越後湯沢",
+    "唎酒番所",
+    "Ponshukan Echigo-Yuzawa",
+    "Ponshukan Yuzawa",
+    "Ponshu Kan Echigo Yuzawa",
+    "Ponshukan"
+  ],
+  "prefecture": "Niigata",
+  "region": "Chubu",
+  "kind": "shopping",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Niigata:yuzawa",
+  "coordinates": {
+    "lat": 36.935878,
+    "lng": 138.809423
+  },
+  "categories": ["Food", "Sake", "Tasting", "Shopping", "Station"],
+  "tags": [
+    "Ponshukan Echigo-Yuzawa",
+    "ぽんしゅ館 越後湯沢驛店",
+    "ぽんしゅ館",
+    "越後湯沢駅",
+    "Yuzawa",
+    "Niigata",
+    "Sake",
+    "Tasting",
+    "Station",
+    "Local Food"
+  ],
+  "description": "A Niigata sake, rice and local-food complex inside CoCoLo Yuzawa at JR Echigo-Yuzawa Station, with a tasting hall for representative sake labels from breweries across Niigata, rice-ball and sweets counters, a sake bath and regional souvenir shops.",
+  "highlights": [
+    "Kikizake Bansho tasting of representative Niigata sakes: ¥1,000 for a cup and five tasting coins (adults only)",
+    "Bomb Onigiri rice balls, koji sweets, local sake and souvenir shops inside CoCoLo Yuzawa",
+    "Free entry inside JR Echigo-Yuzawa Station about 50 m from the ticket gate; separate sake bath adult ¥950"
+  ],
+  "notes": "The complex is inside CoCoLo Yuzawa at JR Echigo-Yuzawa Station and has no admission ticket: entry is free, while the Kikizake Bansho tasting, sake bath, food counters and shop purchases are separate paid options. For the posted December 12–March 31 schedule, the store runs 09:30–19:00 normally with 09:00–19:30 extended hours on listed dates; the Kikizake Bansho runs 09:30–19:00 (last reception 18:45) or 09:00–19:30 (last reception 19:15) on extended dates; the Bomb Onigiri counter's last order is 18:30 and Koji sweets close 19:00/19:30; the sake bath runs 10:30–19:00 (last reception 18:30) or 10:30–19:30 (last reception 19:00) on extended dates. New Year and April 1 onward hours are announced separately, and posted dates and hours can change, so check the official site. Kikizake Bansho costs ¥1,000 for a loaned cup and five tasting coins (up to five tastings); under-20s and accompanied children cannot enter the tasting hall, and seasonal or rare labels depend on availability. The sake bath costs ¥950 for adults junior high school and older including ¥150 bathing tax, ¥400 for elementary school students, free for preschoolers, and towels cost ¥200; school-age children cannot bathe mixed-gender and must use the matching bath. The complex sells Niigata sake, wine, rice, miso, soy sauce, sweets and original goods; food, drinks and products vary by counter. Official access states the shop is about 50 m from the JR Echigo-Yuzawa ticket gate inside the station. By car it is about 1 km/5 minutes from Yuzawa IC and uses the paid Echigo-Yuzawa Station underground parking; Niigata tourism lists the first hour free, then ¥300 per 30 minutes, with a maximum of ¥2,500 per calendar day (payment by coins/¥1,000 notes and Suica).",
+  "notesJa": "JR越後湯沢駅構内のCoCoLo湯沢にある施設で、入館券はありません。入場は無料で、唎酒番所での唎酒、酒風呂、飲食カウンター、売店での買い物は別料金です。公式サイトの12月12日〜3月31日の営業案内では、物販・売店は通常9:30〜19:00、対象日は延長9:00〜19:30、唎酒番所は通常9:30〜19:00（最終受付18:45）、延長日は9:00〜19:30（最終受付19:15）、爆弾おにぎりはL.O.18:30、糀らっては19:00/19:30閉店、酒風呂は通常10:30〜19:00（最終受付18:30）、延長日は10:30〜19:30（最終受付19:00）です。年末年始と4月1日以降の営業時間は別途案内され、営業日・時間が変更される場合もあるため公式サイトを確認してください。唎酒番所は1,000円で貸出おちょこと唎酒コイン5枚を受け取り、最大5杯の唎酒を楽しめます。20歳未満の方とお子様連れの入場はできず、季節酒や希少な銘柄は入荷状況により異なります。酒風呂は大人（中学生以上）950円（入湯税150円を含む）、小学生400円、未就学児無料、貸しタオルセット200円です。小学生以上は混浴できず、男性浴場・女性浴場に分かれます。新潟の地酒・ワイン・米・味噌・醤油・洋菓子・米菓などのお土産やオリジナル商品が並び、カウンターごとにメニュー・営業時間が異なります。公式アクセスではJR越後湯沢駅改札を出て約50mと案内されています。車では関越自動車道湯沢ICから約1km・約5分で、越後湯沢駅地下駐車場（有料）を利用します。にいがた観光ナビでは最初の1時間無料、その後30分ごとに300円、最大1暦日2,500円（精算は現金の硬貨・1,000円紙幣とSuica利用可）と案内されています。",
+  "parking": "Use the paid Echigo-Yuzawa Station underground parking; Niigata tourism lists the first hour free, then ¥300 per 30 minutes, maximum ¥2,500 per calendar day, payable with coins/¥1,000 notes and Suica.",
+  "parkingJa": "越後湯沢駅地下駐車場（有料）を利用します。にいがた観光ナビでは最初の1時間無料、以降30分ごとに300円、最大1暦日2,500円（現金の硬貨・1,000円紙幣とSuica利用可）と案内されています。",
+  "openingHours": "Posted December 12–March 31 schedule: store 09:30–19:00 (extended 09:00–19:30 on listed dates); Kikizake Bansho 09:30–19:00, last reception 18:45 (extended 09:00–19:30, last reception 19:15); Bomb Onigiri last order 18:30; Koji sweets 09:30–19:00 (extended 09:30–19:30); sake bath 10:30–19:00, last reception 18:30 (extended 10:30–19:30, last reception 19:00). New Year and April 1 onward hours are announced separately; check official notices.",
+  "openingHoursJa": "12月12日〜3月31日の案内：売店は9:30〜19:00（対象日は延長9:00〜19:30）、唎酒番所は9:30〜19:00・最終受付18:45（延長日は9:00〜19:30・最終受付19:15）、爆弾おにぎりはL.O.18:30、糀らっては9:30〜19:00（延長日9:30〜19:30）、酒風呂は10:30〜19:00・最終受付18:30（延長日は10:30〜19:30・最終受付19:00）。年末年始と4月1日以降は別途案内されます。最新のお知らせを確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.ponshukan.com/yuzawa/"
+  },
+  "content": {
+    "en": {
+      "name": "Ponshukan Echigo-Yuzawa",
+      "description": "A Niigata sake, rice and local-food complex inside CoCoLo Yuzawa at JR Echigo-Yuzawa Station, with a tasting hall for representative sake labels from breweries across Niigata, rice-ball and sweets counters, a sake bath and regional souvenir shops.",
+      "highlights": [
+        "Kikizake Bansho tasting of representative Niigata sakes: ¥1,000 for a cup and five tasting coins (adults only)",
+        "Bomb Onigiri rice balls, koji sweets, local sake and souvenir shops inside CoCoLo Yuzawa",
+        "Free entry inside JR Echigo-Yuzawa Station about 50 m from the ticket gate; separate sake bath adult ¥950"
+      ],
+      "notes": "The complex is inside CoCoLo Yuzawa at JR Echigo-Yuzawa Station and has no admission ticket: entry is free, while the Kikizake Bansho tasting, sake bath, food counters and shop purchases are separate paid options. For the posted December 12–March 31 schedule, the store runs 09:30–19:00 normally with 09:00–19:30 extended hours on listed dates; the Kikizake Bansho runs 09:30–19:00 (last reception 18:45) or 09:00–19:30 (last reception 19:15) on extended dates; the Bomb Onigiri counter's last order is 18:30 and Koji sweets close 19:00/19:30; the sake bath runs 10:30–19:00 (last reception 18:30) or 10:30–19:30 (last reception 19:00) on extended dates. New Year and April 1 onward hours are announced separately, and posted dates and hours can change, so check the official site. Kikizake Bansho costs ¥1,000 for a loaned cup and five tasting coins (up to five tastings); under-20s and accompanied children cannot enter the tasting hall, and seasonal or rare labels depend on availability. The sake bath costs ¥950 for adults junior high school and older including ¥150 bathing tax, ¥400 for elementary school students, free for preschoolers, and towels cost ¥200; school-age children cannot bathe mixed-gender and must use the matching bath. The complex sells Niigata sake, wine, rice, miso, soy sauce, sweets and original goods; food, drinks and products vary by counter. Official access states the shop is about 50 m from the JR Echigo-Yuzawa ticket gate inside the station. By car it is about 1 km/5 minutes from Yuzawa IC and uses the paid Echigo-Yuzawa Station underground parking; Niigata tourism lists the first hour free, then ¥300 per 30 minutes, with a maximum of ¥2,500 per calendar day (payment by coins/¥1,000 notes and Suica).",
+      "parking": "Use the paid Echigo-Yuzawa Station underground parking; Niigata tourism lists the first hour free, then ¥300 per 30 minutes, maximum ¥2,500 per calendar day, payable with coins/¥1,000 notes and Suica.",
+      "openingHours": "Posted December 12–March 31 schedule: store 09:30–19:00 (extended 09:00–19:30 on listed dates); Kikizake Bansho 09:30–19:00, last reception 18:45 (extended 09:00–19:30, last reception 19:15); Bomb Onigiri last order 18:30; Koji sweets 09:30–19:00 (extended 09:30–19:30); sake bath 10:30–19:00, last reception 18:30 (extended 10:30–19:30, last reception 19:00). New Year and April 1 onward hours are announced separately; check official notices."
+    },
+    "ja": {
+      "name": "ぽんしゅ館 越後湯沢驛店",
+      "description": "JR越後湯沢駅構内のCoCoLo湯沢にある新潟の酒・米・食の複合施設。新潟県内の酒蔵の代表銘柄を唎酒できる唎酒番所、爆弾おにぎりや糀スイーツのカウンター、酒風呂、地酒・お土産の売店が並びます。",
+      "highlights": [
+        "新潟県内酒蔵の代表銘柄を唎酒できる唎酒番所（1,000円でおちょこ・コイン5枚、20歳以上の入場）",
+        "南魚沼産コシヒカリの爆弾おにぎり、糀スイーツ、地酒・お土産店",
+        "JR越後湯沢駅改札から約50m・入場無料。酒風呂は大人950円で別料金"
+      ],
+      "notes": "JR越後湯沢駅構内のCoCoLo湯沢にある施設で、入館券はありません。入場は無料で、唎酒番所での唎酒、酒風呂、飲食カウンター、売店での買い物は別料金です。公式サイトの12月12日〜3月31日の営業案内では、物販・売店は通常9:30〜19:00、対象日は延長9:00〜19:30、唎酒番所は通常9:30〜19:00（最終受付18:45）、延長日は9:00〜19:30（最終受付19:15）、爆弾おにぎりはL.O.18:30、糀らっては19:00/19:30閉店、酒風呂は通常10:30〜19:00（最終受付18:30）、延長日は10:30〜19:30（最終受付19:00）です。年末年始と4月1日以降の営業時間は別途案内され、営業日・時間が変更される場合もあるため公式サイトを確認してください。唎酒番所は1,000円で貸出おちょこと唎酒コイン5枚を受け取り、最大5杯の唎酒を楽しめます。20歳未満の方とお子様連れの入場はできず、季節酒や希少な銘柄は入荷状況により異なります。酒風呂は大人（中学生以上）950円（入湯税150円を含む）、小学生400円、未就学児無料、貸しタオルセット200円です。小学生以上は混浴できず、男性浴場・女性浴場に分かれます。新潟の地酒・ワイン・米・味噌・醤油・洋菓子・米菓などのお土産やオリジナル商品が並び、カウンターごとにメニュー・営業時間が異なります。公式アクセスではJR越後湯沢駅改札を出て約50mと案内されています。車では関越自動車道湯沢ICから約1km・約5分で、越後湯沢駅地下駐車場（有料）を利用します。にいがた観光ナビでは最初の1時間無料、その後30分ごとに300円、最大1暦日2,500円（精算は現金の硬貨・1,000円紙幣とSuica利用可）と案内されています。",
+      "parking": "越後湯沢駅地下駐車場（有料）を利用します。にいがた観光ナビでは最初の1時間無料、以降30分ごとに300円、最大1暦日2,500円（現金の硬貨・1,000円紙幣とSuica利用可）と案内されています。",
+      "openingHours": "12月12日〜3月31日の案内：売店は9:30〜19:00（対象日は延長9:00〜19:30）、唎酒番所は9:30〜19:00・最終受付18:45（延長日は9:00〜19:30・最終受付19:15）、爆弾おにぎりはL.O.18:30、糀らっては9:30〜19:00（延長日9:30〜19:30）、酒風呂は10:30〜19:00・最終受付18:30（延長日は10:30〜19:30・最終受付19:00）。年末年始と4月1日以降は別途案内されます。最新のお知らせを確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.ponshukan.com/yuzawa/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Ponshu-kan%2C_Echigo-Yuzawa%2C_Niigata%2C_%E8%B6%8A%E5%BE%8C%E6%B9%AF%E6%B2%A2%E9%A7%85%E3%81%AE%E3%81%BD%E3%82%93%E3%81%97%E3%82%85%E9%A4%A8.jpg/1280px-Ponshu-kan%2C_Echigo-Yuzawa%2C_Niigata%2C_%E8%B6%8A%E5%BE%8C%E6%B9%AF%E6%B2%A2%E9%A7%85%E3%81%AE%E3%81%BD%E3%82%93%E3%81%97%E3%82%85%E9%A4%A8.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Ponshu-kan%2C_Echigo-Yuzawa%2C_Niigata%2C_%E8%B6%8A%E5%BE%8C%E6%B9%AF%E6%B2%A2%E9%A7%85%E3%81%AE%E3%81%BD%E3%82%93%E3%81%97%E3%82%85%E9%A4%A8.jpg/1280px-Ponshu-kan%2C_Echigo-Yuzawa%2C_Niigata%2C_%E8%B6%8A%E5%BE%8C%E6%B9%AF%E6%B2%A2%E9%A7%85%E3%81%AE%E3%81%BD%E3%82%93%E3%81%97%E3%82%85%E9%A4%A8.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "SLIMHANNYA, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ponshu-kan,_Echigo-Yuzawa,_Niigata,_%E8%B6%8A%E5%BE%8C%E6%B9%AF%E6%B2%A2%E9%A7%85%E3%81%AE%E3%81%BD%E3%82%93%E3%81%97%E3%82%85%E9%A4%A8.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for a tasting stop, shopping and a rice-ball meal; add time if using the sake bath."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within the station complex and between the tasting hall, shops and bath."
+  },
+  "indoorPercent": 95,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 9,
+    "walkingIntensity": 1
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Entirely indoor station facility with short level walks and sheltered access from JR Echigo-Yuzawa Station."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.4,
+    "summer": 8.2,
+    "winter": 8.7,
+    "rain": 9,
+    "food": 8.9,
+    "photography": 7.7,
+    "relaxation": 8.2,
+    "value": 8.6,
+    "uniqueness": 8.5
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.3,
+    "summer": 8.2,
+    "autumn": 8.5,
+    "winter": 8.8
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor station facility with sake tasting, meals and a bath open year-round; winter hours extend around the ski season and seasonal sakes rotate."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "whole_area",
+    "basis": "Official Ponshukan Yuzawa pages and Niigata tourism list no general admission ticket for the station food and sake shop; entry is free while the Kikizake Bansho tasting (¥1,000 for a cup and five coins), sake bath (adult ¥950 including ¥150 bathing tax), food counters and shop purchases are separate optional paid components.",
+    "sourceUrls": [
+      "https://www.ponshukan.com/yuzawa/",
+      "https://www.ponshukan.com/access/",
+      "https://niigata-kankou.or.jp/spot/detail_7110.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Kikizake Bansho sake tasting (¥1,000 for a loaned cup and five tasting coins; adults 20+ only, no accompanied children)",
+        "price": 1000,
+        "sourceUrl": "https://www.ponshukan.com/yuzawa/"
+      },
+      {
+        "name": "Sake bath (adult junior high and older ¥950 including ¥150 bathing tax; elementary ¥400; preschool free; towel set ¥200)",
+        "price": 950,
+        "sourceUrl": "https://www.ponshukan.com/yuzawa/"
+      },
+      {
+        "name": "Bomb Onigiri, Koji sweets and other food/drink purchases (prices vary)",
+        "sourceUrl": "https://www.ponshukan.com/yuzawa/"
+      },
+      {
+        "name": "Niigata sake, wine, rice and souvenir shop purchases (prices vary)",
+        "sourceUrl": "https://www.ponshukan.com/yuzawa/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official Ponshukan access page states the Echigo-Yuzawa store is inside CoCoLo Yuzawa about 50 m from the JR Echigo-Yuzawa Station ticket gate (越後湯沢駅 改札を出て約50m).",
+    "walkingMinutes": 1,
+    "sourceUrls": [
+      "https://www.ponshukan.com/access/",
+      "https://niigata-kankou.or.jp/spot/detail_7110.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": ["gala-yuzawa", "kiyotsu-gorge-niigata"]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-524: added Ponshukan Echigo-Yuzawa as a Yuzawa Town food/craft sight with official seasonal hours, free entry and separate tasting/bath/product price scope, station walking access, parking details and a licensed Wikimedia Commons hero image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.ponshukan.com/",
+        "title": "Ponshukan official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.ponshukan.com/yuzawa/",
+        "title": "Ponshukan Echigo-Yuzawa: hours, tasting, bath and shops",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.ponshukan.com/access/",
+        "title": "Ponshukan: access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.ponshukan.com/en/",
+        "title": "Ponshukan: English site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://niigata-kankou.or.jp/spot/detail_7110.html",
+        "title": "Niigata tourism: Ponshukan Echigo-Yuzawa",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%B6%8A%E5%BE%8C%E6%B9%AF%E6%B2%A2%E9%A7%85",
+        "title": "Japanese Wikipedia: 越後湯沢駅",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Ponshu-kan,_Echigo-Yuzawa,_Niigata,_%E8%B6%8A%E5%BE%8C%E6%B9%AF%E6%B2%A2%E9%A7%85%E3%81%AE%E3%81%BD%E3%82%93%E3%81%97%E3%82%85%E9%A4%A8.jpg",
+        "title": "Wikimedia Commons: Ponshukan Echigo-Yuzawa",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.ponshukan.com/yuzawa/",
+          "title": "Ponshukan Echigo-Yuzawa official page",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://niigata-kankou.or.jp/spot/detail_7110.html",
+          "title": "Niigata tourism: Ponshukan Echigo-Yuzawa",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.ponshukan.com/yuzawa/",
+          "title": "Ponshukan Echigo-Yuzawa: hours, tasting and bath",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.ponshukan.com/access/",
+          "title": "Ponshukan: access and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://niigata-kankou.or.jp/spot/detail_7110.html",
+          "title": "Niigata tourism: Ponshukan Echigo-Yuzawa",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.ponshukan.com/yuzawa/",
+          "title": "Ponshukan Echigo-Yuzawa: posted hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://niigata-kankou.or.jp/spot/detail_7110.html",
+          "title": "Niigata tourism: Ponshukan hours caveat",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.ponshukan.com/yuzawa/",
+          "title": "Ponshukan Echigo-Yuzawa: tasting and bath prices",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://niigata-kankou.or.jp/spot/detail_7110.html",
+          "title": "Niigata tourism: Ponshukan fee listing",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.ponshukan.com/access/",
+          "title": "Ponshukan: address 新潟県南魚沼郡湯沢町湯沢2427-3 CoCoLo湯沢",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=36.935878&mlon=138.809423#map=17/36.935878/138.809423",
+          "title": "OpenStreetMap coordinates for 越後湯沢駅",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.ponshukan.com/access/",
+          "title": "Ponshukan: station access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://niigata-kankou.or.jp/spot/detail_7110.html",
+          "title": "Niigata tourism: Ponshukan station access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "id": "northern-culture-museum",
+  "name": "Northern Culture Museum",
+  "nameJa": "北方文化博物館",
+  "aliases": [
+    "北方文化博物館",
+    "ほっぽうぶんかはくぶつかん",
+    "豪農の館 北方文化博物館",
+    "Northern Culture Museum Niigata",
+    "Hoppo Bunka Hakubutsukan",
+    "Northern Culture Museum"
+  ],
+  "prefecture": "Niigata",
+  "region": "Chubu",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Niigata:niigata",
+  "coordinates": {
+    "lat": 37.829538,
+    "lng": 139.152068
+  },
+  "categories": ["Museum", "Garden", "History", "Heritage", "Culture"],
+  "tags": [
+    "Northern Culture Museum",
+    "北方文化博物館",
+    "Niigata City",
+    "Niigata",
+    "Museum",
+    "Garden",
+    "Historic Estate",
+    "Echigo"
+  ],
+  "description": "A museum and garden on the former Ito family estate in Konan Ward, Niigata City, preserving a grand Echigo landowner residence, its landscaped garden, and regional art and folk collections.",
+  "highlights": [
+    "Former Ito family residence, garden and exhibition rooms on a 29,000-square-metre estate in Konan Ward",
+    "Ordinary individual adult admission ¥800; free parking for about 400 cars and 30 buses",
+    "Bus stops a 2-minute walk away, but service is infrequent; check Niigata Kotsu timetables"
+  ],
+  "notes": "The official access page lists 09:00–17:00 from April to November and 09:00–16:30 from December to March. The museum closes on Tuesdays (open if Tuesday is a national holiday, then closed the following day) and January 1–2, but is open every day in April, May, October and November; the November 20, 2026 winter notice lists December 1, 8, 15, 22 and 29 as Tuesday closures and reminds visitors to check for seasonal changes. Ordinary individual adult admission is ¥800 (group of 20 or more ¥700); elementary and junior high school students are ¥400 individually or ¥300 in a group and are free on Sundays and national holidays; preschoolers are free, and students, visitors aged 70+ with ID and disabled visitors with one companion receive documented discounts that cannot be combined. The official English page also lists a reduced adult admission of ¥550 (children ¥200) in combination with Restaurant Misogura. Guided tours by museum staff last about 15 minutes and are reservation-priority. The estate includes the former Ito residence, a large landscaped garden and exhibition rooms; the official page suggests about 1 hour for a visit. From JR Niigata Station take a Niigata Kotsu bus from Bandai City Bus Center toward Akiha Ward Office via Somi and get off at Kami-Somi Hakubutsukan-mae, a 2-minute walk; service is infrequent, so check timetables (Niigata Kotsu 025-246-6333). By car the museum is about 4 km (about 7 minutes) from Niitsu IC on the Banetsu Expressway. Free parking is available for about 400 standard cars and 30 large buses at the front and west lots, though the west lot can be unavailable in snowy periods; wheelchairs, strollers and baggage storage are available.",
+  "notesJa": "公式の来館案内では、4月〜11月は9:00〜17:00、12月〜3月は9:00〜16:30です。休館日は火曜（祝日の場合は開館し、翌日休館）と1月1日〜2日ですが、4月・5月・10月・11月は無休です。2026年11月20日の冬季・年末年始案内では、12月の火曜休館日として1日・8日・15日・22日・29日が案内され、季節による変更は最新のお知らせを確認するよう促されています。個人の通常入館料は大人800円（20名以上の団体700円）、小・中学生は個人400円（団体300円）で、日曜・祝日は小・中学生無料、未就学児無料です。学生証・70歳以上の証明書・障がい者手帳と介助者1名の割引は証明書提示で適用され、重複利用はできません。公式英語ページでは、食事処みそ蔵利用との組み合わせで大人550円（小・中学生200円）の割引入館料も案内されています。館内ガイドは約15分・予約優先で案内されます。旧伊藤邸、庭園、展示室などを見学でき、公式案内では所要時間の目安は約1時間です。JR新潟駅からは新潟交通バスで万代シティバスターミナル発・沢海経由秋葉区役所行きに乗り、「上沢海博物館前」下車徒歩約2分です。運行本数が少ないため、新潟交通（025-246-6333）で時刻表を確認してください。車では磐越自動車道新津ICから約4km・約7分で、正門側と西門側に無料駐車場（普通車約400台・大型車約30台）があります。積雪期は西門駐車場が利用できない場合があります。車椅子・ベビーカーの貸出や荷物預かりもあります。",
+  "parking": "Free parking at the front and west lots for about 400 standard cars and 30 large buses; the west lot can be unavailable in snowy periods, and reception may be at only one entrance depending on season or events.",
+  "parkingJa": "正門側と西門側の駐車場は無料で、普通車約400台・大型車約30台分あります。積雪期は西門駐車場を利用できない場合があり、季節や催事により受付が一方のみになることがあります。",
+  "openingHours": "April–November 09:00–17:00; December–March 09:00–16:30. Closed Tuesdays (open on national holidays, then closed the following day) and January 1–2; open every day in April, May, October and November. The December 2026 notice lists Tuesday closures on December 1, 8, 15, 22 and 29; check official notices for seasonal changes.",
+  "openingHoursJa": "4月〜11月 9:00〜17:00、12月〜3月 9:00〜16:30。火曜休館（祝日の場合は開館し翌日休館）、1月1日〜2日休館。4月・5月・10月・11月は無休。2026年12月のお知らせでは12月1日・8日・15日・22日・29日が火曜休館予定で、季節による変更は公式のお知らせを確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://hoppou-bunka.com/access/"
+  },
+  "content": {
+    "en": {
+      "name": "Northern Culture Museum",
+      "description": "A museum and garden on the former Ito family estate in Konan Ward, Niigata City, preserving a grand Echigo landowner residence, its landscaped garden, and regional art and folk collections.",
+      "highlights": [
+        "Former Ito family residence, garden and exhibition rooms on a 29,000-square-metre estate in Konan Ward",
+        "Ordinary individual adult admission ¥800; free parking for about 400 cars and 30 buses",
+        "Bus stops a 2-minute walk away, but service is infrequent; check Niigata Kotsu timetables"
+      ],
+      "notes": "The official access page lists 09:00–17:00 from April to November and 09:00–16:30 from December to March. The museum closes on Tuesdays (open if Tuesday is a national holiday, then closed the following day) and January 1–2, but is open every day in April, May, October and November; the November 20, 2026 winter notice lists December 1, 8, 15, 22 and 29 as Tuesday closures and reminds visitors to check for seasonal changes. Ordinary individual adult admission is ¥800 (group of 20 or more ¥700); elementary and junior high school students are ¥400 individually or ¥300 in a group and are free on Sundays and national holidays; preschoolers are free, and students, visitors aged 70+ with ID and disabled visitors with one companion receive documented discounts that cannot be combined. The official English page also lists a reduced adult admission of ¥550 (children ¥200) in combination with Restaurant Misogura. Guided tours by museum staff last about 15 minutes and are reservation-priority. The estate includes the former Ito residence, a large landscaped garden and exhibition rooms; the official page suggests about 1 hour for a visit. From JR Niigata Station take a Niigata Kotsu bus from Bandai City Bus Center toward Akiha Ward Office via Somi and get off at Kami-Somi Hakubutsukan-mae, a 2-minute walk; service is infrequent, so check timetables (Niigata Kotsu 025-246-6333). By car the museum is about 4 km (about 7 minutes) from Niitsu IC on the Banetsu Expressway. Free parking is available for about 400 standard cars and 30 large buses at the front and west lots, though the west lot can be unavailable in snowy periods; wheelchairs, strollers and baggage storage are available.",
+      "parking": "Free parking at the front and west lots for about 400 standard cars and 30 large buses; the west lot can be unavailable in snowy periods, and reception may be at only one entrance depending on season or events.",
+      "openingHours": "April–November 09:00–17:00; December–March 09:00–16:30. Closed Tuesdays (open on national holidays, then closed the following day) and January 1–2; open every day in April, May, October and November. The December 2026 notice lists Tuesday closures on December 1, 8, 15, 22 and 29; check official notices for seasonal changes."
+    },
+    "ja": {
+      "name": "北方文化博物館",
+      "description": "新潟市江南区の沢海にある豪農・伊藤家の邸宅と庭園を活かした博物館。越後の大地主の屋敷、四季の庭園、美術工芸品や民俗資料の展示を公開しています。",
+      "highlights": [
+        "江南区・約29,000平方メートルの旧伊藤家邸宅と庭園、展示室を公開",
+        "個人の通常大人入館料は800円、無料駐車場は普通車約400台・大型車約30台",
+        "バス停から徒歩約2分だが運行本数が少ないため時刻表確認が必要"
+      ],
+      "notes": "公式の来館案内では、4月〜11月は9:00〜17:00、12月〜3月は9:00〜16:30です。休館日は火曜（祝日の場合は開館し、翌日休館）と1月1日〜2日ですが、4月・5月・10月・11月は無休です。2026年11月20日の冬季・年末年始案内では、12月の火曜休館日として1日・8日・15日・22日・29日が案内され、季節による変更は最新のお知らせを確認するよう促されています。個人の通常入館料は大人800円（20名以上の団体700円）、小・中学生は個人400円（団体300円）で、日曜・祝日は小・中学生無料、未就学児無料です。学生証・70歳以上の証明書・障がい者手帳と介助者1名の割引は証明書提示で適用され、重複利用はできません。公式英語ページでは、食事処みそ蔵利用との組み合わせで大人550円（小・中学生200円）の割引入館料も案内されています。館内ガイドは約15分・予約優先で案内されます。旧伊藤邸、庭園、展示室などを見学でき、公式案内では所要時間の目安は約1時間です。JR新潟駅からは新潟交通バスで万代シティバスターミナル発・沢海経由秋葉区役所行きに乗り、「上沢海博物館前」下車徒歩約2分です。運行本数が少ないため、新潟交通（025-246-6333）で時刻表を確認してください。車では磐越自動車道新津ICから約4km・約7分で、正門側と西門側に無料駐車場（普通車約400台・大型車約30台）があります。積雪期は西門駐車場が利用できない場合があります。車椅子・ベビーカーの貸出や荷物預かりもあります。",
+      "parking": "正門側と西門側の駐車場は無料で、普通車約400台・大型車約30台分あります。積雪期は西門駐車場を利用できない場合があり、季節や催事により受付が一方のみになることがあります。",
+      "openingHours": "4月〜11月 9:00〜17:00、12月〜3月 9:00〜16:30。火曜休館（祝日の場合は開館し翌日休館）、1月1日〜2日休館。4月・5月・10月・11月は無休。2026年12月のお知らせでは12月1日・8日・15日・22日・29日が火曜休館予定で、季節による変更は公式のお知らせを確認してください。"
+    }
+  },
+  "officialWebsite": "https://hoppou-bunka.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Northern_Culture_Museum_Entrance_May2020.jpg/1280px-Northern_Culture_Museum_Entrance_May2020.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Northern_Culture_Museum_Entrance_May2020.jpg/1280px-Northern_Culture_Museum_Entrance_May2020.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "attribution": "Drph17, CC BY 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_Culture_Museum_Entrance_May2020.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Official access page suggests about 1 hour for the museum and garden; editorial range allows 1–2 hours at a relaxed pace."
+  },
+  "walkingMin": 60,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for the residence, garden loop and garden paths; about 60 minutes of walking."
+  },
+  "indoorPercent": 45,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 6,
+    "walkingIntensity": 5
+  },
+  "comfortMetadata": {
+    "method": "model",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "derived from indoorPercent=45, kind='museum', walkingMin=60"
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 8.8,
+    "summer": 8.4,
+    "winter": 7.9,
+    "rain": 7.6,
+    "food": 8,
+    "photography": 9.1,
+    "relaxation": 8.9,
+    "value": 8.6,
+    "uniqueness": 8.7
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.2,
+    "summer": 8.4,
+    "autumn": 9.1,
+    "winter": 7.6
+  },
+  "bestMonths": [4, 5, 6, 7, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Garden highlights include spring blossoms and autumn foliage; summer is lush and active, while winter is quieter with shorter hours."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 800,
+      "max": 800
+    },
+    "scope": "general_entry",
+    "basis": "Official Northern Culture Museum access page lists ordinary individual adult admission at ¥800 (groups of 20 or more ¥700); individual elementary and junior high school students ¥400 (group ¥300), free on Sundays and national holidays, with preschoolers free and documented student, senior and disability discounts. Special exhibitions and restaurant use are separate.",
+    "sourceUrls": [
+      "https://hoppou-bunka.com/access/",
+      "https://hoppou-bunka.com/english/access/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Official access page places Northern Culture Museum (Kami-Somi Hakubutsukan-mae bus stop) about a 2-minute walk from the Niigata Kotsu bus from Bandai City Bus Center via Somi toward Akiha Ward Office; service is infrequent and timetables must be checked with Niigata Kotsu. By car it is about 4 km (about 7 minutes) from Niitsu IC, with free parking for about 400 cars and 30 buses. No ordinary local bus fare or station-to-museum walking route/time is published on the official pages reviewed, so numeric local transport is unavailable."
+  },
+  "relationships": {
+    "parentDestinationId": "niigata-city",
+    "nearbyDestinationIds": [
+      "niigata-city",
+      "toki-messe-tower-niigata",
+      "pia-bandai",
+      "minatopia-niigata-history-museum",
+      "furumachi-geigi-district"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-524: added Northern Culture Museum as a Niigata City museum/garden sight with verified seasonal hours and closures, ordinary adult admission, bus/taxi access caveats, free parking and a licensed Wikimedia Commons hero image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://hoppou-bunka.com/",
+        "title": "Northern Culture Museum official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://hoppou-bunka.com/access/",
+        "title": "Northern Culture Museum: hours, admission and access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://hoppou-bunka.com/english/access/",
+        "title": "Northern Culture Museum: English access information",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://hoppou-bunka.com/2026/11/20/%e5%86%ac%e5%ad%a3%e3%81%8a%e3%82%88%e3%81%b3%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%a1%88%e5%86%85/",
+        "title": "Northern Culture Museum: winter and New Year 2026 notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%96%B9%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "title": "Japanese Wikipedia: 北方文化博物館",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Northern_Culture_Museum_Entrance_May2020.jpg",
+        "title": "Wikimedia Commons: Northern Culture Museum Entrance May2020",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://hoppou-bunka.com/",
+          "title": "Northern Culture Museum official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://hoppou-bunka.com/english/access/",
+          "title": "Northern Culture Museum: English access information",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://hoppou-bunka.com/access/",
+          "title": "Northern Culture Museum: hours, admission and access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://hoppou-bunka.com/english/access/",
+          "title": "Northern Culture Museum: English access information",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://hoppou-bunka.com/2026/11/20/%e5%86%ac%e5%ad%a3%e3%81%8a%e3%82%88%e3%81%b3%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%a1%88%e5%86%85/",
+          "title": "Northern Culture Museum: winter and New Year 2026 notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://hoppou-bunka.com/access/",
+          "title": "Northern Culture Museum: hours and closed days",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://hoppou-bunka.com/2026/11/20/%e5%86%ac%e5%ad%a3%e3%81%8a%e3%82%88%e3%81%b3%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%a1%88%e5%86%85/",
+          "title": "Northern Culture Museum: winter 2026 notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://hoppou-bunka.com/access/",
+          "title": "Northern Culture Museum: admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://hoppou-bunka.com/english/access/",
+          "title": "Northern Culture Museum: English admission",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://hoppou-bunka.com/access/",
+          "title": "Northern Culture Museum: address 新潟市江南区沢海2丁目15-25",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=37.829538&mlon=139.152068#map=17/37.829538/139.152068",
+          "title": "OpenStreetMap coordinates for 北方文化博物館",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://hoppou-bunka.com/access/",
+          "title": "Northern Culture Museum: bus and car access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://hoppou-bunka.com/english/access/",
+          "title": "Northern Culture Museum: English access",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "comfort": [
+        {
+          "type": "calculated",
+          "url": "catalogue-model://kai-89",
+          "title": "comfort-model-v1; derived from indoorPercent=45, kind='museum', walkingMin=60",
+          "accessedAt": "2026-08-14"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}
