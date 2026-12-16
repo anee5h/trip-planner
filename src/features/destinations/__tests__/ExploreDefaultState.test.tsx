@@ -136,6 +136,7 @@ vi.mock("@/shared/components/StationInput", () => ({
 
 let root: Root | undefined;
 let host: HTMLDivElement | undefined;
+const originalMatchMedia = window.matchMedia;
 
 function LocationProbe() {
   const location = useLocation();
@@ -150,6 +151,14 @@ beforeAll(async () => {
 });
 
 beforeEach(() => {
+  // jsdom 31.2+ implements matchMedia for a 1024px viewport; these tests
+  // describe the phone layout, so pin a phone viewport explicitly.
+  window.matchMedia = vi.fn((query: string) => ({
+    matches: false,
+    media: query,
+    addEventListener: vi.fn(),
+    removeEventListener: vi.fn(),
+  })) as unknown as typeof window.matchMedia;
   tripStoreMock.homeStationCoords = null;
   tripStoreMock.homeStationTransportZoneId = undefined;
   authMock.user = null;
@@ -157,6 +166,7 @@ beforeEach(() => {
 });
 
 afterEach(() => {
+  window.matchMedia = originalMatchMedia;
   if (root) act(() => root!.unmount());
   host?.remove();
   root = undefined;
