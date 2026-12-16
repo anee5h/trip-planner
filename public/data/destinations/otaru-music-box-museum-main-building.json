@@ -1,0 +1,388 @@
+{
+  "id": "otaru-music-box-museum-main-building",
+  "name": "Otaru Music Box Museum Main Building",
+  "nameJa": "小樽オルゴール堂 本館",
+  "aliases": [
+    "小樽オルゴール堂 本館",
+    "小樽オルゴール堂",
+    "おたるおるごーるどう ほんかん",
+    "Otaru Orgel Doh Main Hall",
+    "Otaru Music Box Museum",
+    "Otaru Orgel Museum"
+  ],
+  "prefecture": "Hokkaido",
+  "region": "Hokkaido",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Hokkaido:otaru",
+  "coordinates": {
+    "lat": 43.190602,
+    "lng": 141.00777
+  },
+  "categories": ["Museum", "Craft", "Shopping", "History", "Rain-friendly"],
+  "tags": [
+    "Otaru Music Box Museum",
+    "小樽オルゴール堂 本館",
+    "小樽オルゴール堂",
+    "Otaru Orgel Doh",
+    "Otaru",
+    "Hokkaido",
+    "Music Box",
+    "Craft Workshop",
+    "Historic Building",
+    "Indoor"
+  ],
+  "description": "The main hall of Otaru Orgel Doh, a music-box shop and museum-like attraction in a three-storey 1915 red-brick building at the end of Sakaimachi-dori, displaying roughly 3,200 types and more than 38,000 music boxes beneath a nine-metre atrium.",
+  "highlights": [
+    "Three-storey 1915 red-brick historic building at the Sakaimachi-dori crossroads",
+    "Roughly 3,200 kinds and over 38,000 music boxes across five floor areas",
+    "Steam clock outside that releases steam and plays a melody every 15 minutes"
+  ],
+  "notes": "The main hall is a music-box shop open daily 09:00–18:00; the second and third floors close at 17:45. There is no regular closing day, but year-end and New Year hours differ: the official notice lists December 31 as 09:00–17:00 and January 1 as 10:00–16:00. The official shop listing describes the main hall as open to visitors and lists no admission ticket or general entry fee; music-box making and glass-craft workshops are paid and run separately at the You-kobo studio (reservation required; movement-assembly classes from ¥3,300; some courses have seasonal suspension periods). Purchases and workshops are not included in any admission charge. There is no on-site parking. The official site says the main hall is about 5 minutes on foot from JR Minami-Otaru Station and about 1.2 km from Otaru Canal.",
+  "notesJa": "本館は毎日9:00〜18:00営業的オルゴール専門店で、2階と3階は17:45閉館です。定休日はありませんが、年末年始は異なり、公式案内では12月31日が9:00〜17:00、1月1日が10:00〜16:00とされています。公式の店舗案内では本館は来店自由なショップとして案内され、入場券や一般入場料の記載はありません。オルゴール制作やガラス工芸の体験は別施設「遊工房」で事前予約制の有料プログラムとして行われます（ムーブメント組立は3,300円から、期間によって休止するコースあり）。商品購入や体験料は入場料には含まれません。専用駐車場はありません。公式サイトではJR南小樽駅から徒歩約5分、小樽運河から約1.2kmと案内されています。",
+  "parking": "No on-site parking. Nearby paid parking around the canal and Sakaimachi area varies by operator.",
+  "parkingJa": "専用駐車場なし。運河・堺町周辺の民間有料駐車場は事業者により異なります。",
+  "openingHours": "09:00–18:00 daily; second and third floors close at 17:45. No regular closing day. Year-end/New Year exceptions: December 31 09:00–17:00; January 1 10:00–16:00 (check current official notices).",
+  "openingHoursJa": "毎日9:00〜18:00（2階・3階は17:45閉館）。定休日なし。年末年始は12月31日9:00〜17:00、1月1日10:00〜16:00（最新の公式案内を確認）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.otaru-orgel.co.jp/shop"
+  },
+  "content": {
+    "en": {
+      "name": "Otaru Music Box Museum Main Building",
+      "description": "The main hall of Otaru Orgel Doh, a music-box shop and museum-like attraction in a three-storey 1915 red-brick building at the end of Sakaimachi-dori, displaying roughly 3,200 types and more than 38,000 music boxes beneath a nine-metre atrium.",
+      "highlights": [
+        "Three-storey 1915 red-brick historic building at the Sakaimachi-dori crossroads",
+        "Roughly 3,200 kinds and over 38,000 music boxes across five floor areas",
+        "Steam clock outside that releases steam and plays a melody every 15 minutes"
+      ],
+      "notes": "The main hall is a music-box shop open daily 09:00–18:00; the second and third floors close at 17:45. There is no regular closing day, but year-end and New Year hours differ: the official notice lists December 31 as 09:00–17:00 and January 1 as 10:00–16:00. The official shop listing describes the main hall as open to visitors and lists no admission ticket or general entry fee; music-box making and glass-craft workshops are paid and run separately at the You-kobo studio (reservation required; movement-assembly classes from ¥3,300; some courses have seasonal suspension periods). Purchases and workshops are not included in any admission charge. There is no on-site parking. The official site says the main hall is about 5 minutes on foot from JR Minami-Otaru Station and about 1.2 km from Otaru Canal.",
+      "parking": "No on-site parking. Nearby paid parking around the canal and Sakaimachi area varies by operator.",
+      "openingHours": "09:00–18:00 daily; second and third floors close at 17:45. No regular closing day. Year-end/New Year exceptions: December 31 09:00–17:00; January 1 10:00–16:00 (check current official notices)."
+    },
+    "ja": {
+      "name": "小樽オルゴール堂 本館",
+      "description": "堺町通りのメルヘン交差点に建つ、1915年築の赤レンガ三階建ての本館。約3,200種類・38,000点以上のオルゴールが並び、吹き抜けの大ホールや歴史ある建物の雰囲気を楽しめるオルゴール専門店です。",
+      "highlights": [
+        "堺町通りのメルヘン交差点に建つ1915年築の赤レンガ歴史的建造物",
+        "5つのフロアに約3,200種類・38,000点以上のオルゴールが並ぶ",
+        "15分ごとに蒸気をあげてメロディを奏でる本館前の蒸気時計"
+      ],
+      "notes": "本館は毎日9:00〜18:00営業のオルゴール専門店で、2階と3階は17:45閉館です。定休日はありませんが、年末年始は異なり、公式案内では12月31日が9:00〜17:00、1月1日が10:00〜16:00とされています。公式の店舗案内では本館は来店自由なショップとして案内され、入場券や一般入場料の記載はありません。オルゴール制作やガラス工芸の体験は別施設「遊工房」で事前予約制の有料プログラムとして行われます（ムーブメント組立は3,300円から、期間によって休止するコースあり）。商品購入や体験料は入場料には含まれません。専用駐車場はありません。公式サイトではJR南小樽駅から徒歩約5分、小樽運河から約1.2kmと案内されています。",
+      "parking": "専用駐車場なし。運河・堺町周辺の民間有料駐車場は事業者により異なります。",
+      "openingHours": "毎日9:00〜18:00（2階・3階は17:45閉館）。定休日なし。年末年始は12月31日9:00〜17:00、1月1日10:00〜16:00（最新の公式案内を確認）。"
+    }
+  },
+  "officialWebsite": "https://www.otaru-orgel.co.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Otaru_Music_Box_Museum_2014.jpg/1280px-Otaru_Music_Box_Museum_2014.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Otaru_Music_Box_Museum_2014.jpg/1280px-Otaru_Music_Box_Museum_2014.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "attribution": "Wpcpey, CC BY 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Otaru_Music_Box_Museum_2014.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 0.5,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for browsing the five floor areas, historic interior and shop; a workshop at You-kobo takes longer separately."
+  },
+  "walkingMin": 35,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking through the five floor areas and around the building."
+  },
+  "indoorPercent": 100,
+  "comfort": {
+    "heatTolerance": 9,
+    "rainFriendly": 9,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for a heated indoor shop and display floors with some stairs."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.6,
+    "couple": 8.9,
+    "summer": 8.3,
+    "winter": 8.7,
+    "rain": 9.4,
+    "food": 6.4,
+    "photography": 8.8,
+    "relaxation": 8.5,
+    "value": 8.9,
+    "uniqueness": 8.7
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.5,
+    "summer": 8.4,
+    "autumn": 8.7,
+    "winter": 8.8
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor shop open daily year-round, making it a practical stop in winter and rain; December illuminations add evening appeal."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "whole_area",
+    "basis": "Official Otaru Orgel Doh shop listing and floor guide describe the main hall as a music-box shop open to visitors (09:00–18:00, 2F/3F close 17:45) and list no admission ticket or general entry fee. Paid music-box and glass-craft workshops at the separate You-kobo studio (reservation required, separate charges) and shop purchases are optional components.",
+    "sourceUrls": [
+      "https://www.otaru-orgel.co.jp/shop",
+      "https://www.otaru-orgel.co.jp/floorguide",
+      "https://www.otaru-orgel.co.jp/craft-experience",
+      "https://otaru.gr.jp/shop/orgel-doh-mainbuilding"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Music-box movement assembly workshop at You-kobo (reservation required; from ¥3,300; seasonal suspension periods apply)",
+        "price": 3300,
+        "sourceUrl": "https://www.otaru-orgel.co.jp/craft-experience/movement"
+      },
+      {
+        "name": "Music-box and glass-craft workshops at You-kobo (prices vary; reservation required)",
+        "sourceUrl": "https://www.otaru-orgel.co.jp/craft-experience"
+      },
+      {
+        "name": "Music boxes and other shop purchases (prices vary)",
+        "sourceUrl": "https://www.otaru-orgel.co.jp/shop"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official Otaru Orgel Doh information page states the main hall is about 5 minutes on foot from JR Minami-Otaru Station (オルゴール堂本館はJR南小樽駅から徒歩約5分).",
+    "walkingMinutes": 5,
+    "sourceUrls": [
+      "https://www.otaru-orgel.co.jp/otaru-information",
+      "https://otaru.gr.jp/shop/orgel-doh-mainbuilding"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "otaru-city",
+    "nearbyDestinationIds": ["otaru-city", "sakaimachi-street", "otaru-canal"]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-521: added Otaru Music Box Museum Main Building as an Otaru City indoor craft/shop sight with verified hours, year-end exceptions, free-entry scope, separate paid workshops and walking access.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.otaru-orgel.co.jp/",
+        "title": "Otaru Orgel Doh official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.otaru-orgel.co.jp/shop",
+        "title": "Otaru Orgel Doh: shop list and main hall hours",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.otaru-orgel.co.jp/floorguide",
+        "title": "Otaru Orgel Doh: main hall floor guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.otaru-orgel.co.jp/otaru-information",
+        "title": "Otaru Orgel Doh: Otaru tourist information and access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.otaru-orgel.co.jp/craft-experience",
+        "title": "Otaru Orgel Doh: craft experience",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.otaru-orgel.co.jp/information/21997.html",
+        "title": "Otaru Orgel Doh: New Year holiday opening hours",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://otaru.gr.jp/shop/orgel-doh-mainbuilding",
+        "title": "Otaru Tourism Association: Otaru Orgel Doh Main Hall",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A8%BD%E3%82%AA%E3%83%AB%E3%82%B4%E3%83%BC%E3%83%AB%E5%A0%82",
+        "title": "Japanese Wikipedia: 小樽オルゴール堂",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Otaru_Music_Box_Museum_2014.jpg",
+        "title": "Wikimedia Commons: Otaru Music Box Museum",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.otaru-orgel.co.jp/floorguide",
+          "title": "Otaru Orgel Doh: main hall floor guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.otaru-orgel.co.jp/shop",
+          "title": "Otaru Orgel Doh: shop list and main hall hours",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.otaru-orgel.co.jp/shop",
+          "title": "Otaru Orgel Doh: shop list and main hall hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.otaru-orgel.co.jp/information/21997.html",
+          "title": "Otaru Orgel Doh: New Year holiday opening hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.otaru-orgel.co.jp/craft-experience",
+          "title": "Otaru Orgel Doh: craft experience",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.otaru-orgel.co.jp/otaru-information",
+          "title": "Otaru Orgel Doh: Otaru tourist information and access",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.otaru-orgel.co.jp/shop",
+          "title": "Otaru Orgel Doh: shop list and main hall hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.otaru-orgel.co.jp/information/21997.html",
+          "title": "Otaru Orgel Doh: New Year holiday opening hours",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.otaru-orgel.co.jp/shop",
+          "title": "Otaru Orgel Doh: shop list and main hall hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.otaru-orgel.co.jp/floorguide",
+          "title": "Otaru Orgel Doh: main hall floor guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.otaru-orgel.co.jp/craft-experience",
+          "title": "Otaru Orgel Doh: craft experience",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.otaru-orgel.co.jp/shop",
+          "title": "Otaru Orgel Doh: shop list (address)",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.otaru-orgel.co.jp/otaru-information",
+          "title": "Otaru Orgel Doh: Otaru tourist information and access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://otaru.gr.jp/shop/orgel-doh-mainbuilding",
+          "title": "Otaru Tourism Association: Otaru Orgel Doh Main Hall",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

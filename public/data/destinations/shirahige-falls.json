@@ -1,0 +1,330 @@
+{
+  "id": "shirahige-falls",
+  "name": "Shirahige Falls",
+  "nameJa": "白ひげの滝",
+  "aliases": [
+    "白ひげの滝",
+    "しらひげのたき",
+    "Shirahige-no-Taki",
+    "Shirahige Waterfall",
+    "Shirahige Falls Biei"
+  ],
+  "prefecture": "Hokkaido",
+  "region": "Hokkaido",
+  "kind": "waterfall",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Hokkaido:biei",
+  "coordinates": {
+    "lat": 43.474667,
+    "lng": 142.639194
+  },
+  "categories": ["Waterfall", "Nature", "Scenery", "Photography", "Winter"],
+  "tags": [
+    "Shirahige Falls",
+    "白ひげの滝",
+    "Biei",
+    "Hokkaido",
+    "Waterfall",
+    "Biei River",
+    "Shirogane Onsen",
+    "Winter"
+  ],
+  "description": "A roughly 30-metre waterfall in Biei's Shirogane Onsen district where groundwater seeps from natural rock faces into the cobalt-blue Biei River, seen from the bridge known as Blue River.",
+  "highlights": [
+    "About 30-metre waterfall seeping from rock faces into the blue Biei River",
+    "Viewing from the Blue River bridge, about 3 minutes on foot from the Shirogane Onsen bus stop",
+    "Winter rime and contrast of white falls, snow and dark rock; year-round evening illumination"
+  ],
+  "notes": "Viewing is from the bridge and public paths with no admission ticket; the nearby Shirogane Tourist Center public parking is free (temporary parking may operate at busy times), and the tourist center has public toilets open 24 hours. The falls are lit from sunset to 21:00 as a year-round installation and are open during winter, but roads and paths can be snowy or icy; check local conditions. Access is about 30 minutes by car or Dohoku Bus from JR Biei Station, then about 3 minutes on foot from the Shirogane Onsen bus stop. Drone flights are prohibited in Biei Town without permission. The falls are often combined with the nearby Blue Pond, about 2.5 km away.",
+  "notesJa": "橋と公共の遊歩道から見学でき、入場料はありません。白金観光センターの公共駐車場は無料（混雑時は臨時駐車場の案内がある場合があります）で、観光センター内の公共トイレは24時間利用できます。滝は通年、日没から21:00までライトアップされ、冬期も見学できますが、道路や遊歩道は積雪・凍結しやすく、現地の状況を確認してください。JR美瑛駅から車または道北バスで約30分、びえい白金温泉バス停から徒歩約3分です。美瑛町内では許可なくドローンを飛ばすことはできません。近くの青い池（約2.5km）と合わせて訪れる人も多いです。",
+  "parking": "Free public parking at Shirogane Tourist Center; temporary parking may operate at busy times. Check local notices.",
+  "parkingJa": "白金観光センターの公共駐車場が無料。混雑時は臨時駐車場が案内される場合があります。現地の案内を確認してください。",
+  "openingHours": "Viewable year-round, day and night; no gate hours. Evening illumination from sunset to 21:00 year-round. Parking at the Shirogane Tourist Center public lot is free; temporary parking arrangements may apply at busy times.",
+  "openingHoursJa": "通年・昼夜見学可能で、門の開閉時間はありません。ライトアップは通年、日没から21:00まで。白金観光センターの公共駐車場は無料で、混雑時は臨時駐車場の案内がある場合があります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.town.biei.hokkaido.jp/culture/event/illuminate.html"
+  },
+  "content": {
+    "en": {
+      "name": "Shirahige Falls",
+      "description": "A roughly 30-metre waterfall in Biei's Shirogane Onsen district where groundwater seeps from natural rock faces into the cobalt-blue Biei River, seen from the bridge known as Blue River.",
+      "highlights": [
+        "About 30-metre waterfall seeping from rock faces into the blue Biei River",
+        "Viewing from the Blue River bridge, about 3 minutes on foot from the Shirogane Onsen bus stop",
+        "Winter rime and contrast of white falls, snow and dark rock; year-round evening illumination"
+      ],
+      "notes": "Viewing is from the bridge and public paths with no admission ticket; the nearby Shirogane Tourist Center public parking is free (temporary parking may operate at busy times), and the tourist center has public toilets open 24 hours. The falls are lit from sunset to 21:00 as a year-round installation and are open during winter, but roads and paths can be snowy or icy; check local conditions. Access is about 30 minutes by car or Dohoku Bus from JR Biei Station, then about 3 minutes on foot from the Shirogane Onsen bus stop. Drone flights are prohibited in Biei Town without permission. The falls are often combined with the nearby Blue Pond, about 2.5 km away.",
+      "parking": "Free public parking at Shirogane Tourist Center; temporary parking may operate at busy times. Check local notices.",
+      "openingHours": "Viewable year-round, day and night; no gate hours. Evening illumination from sunset to 21:00 year-round. Parking at the Shirogane Tourist Center public lot is free; temporary parking arrangements may apply at busy times."
+    },
+    "ja": {
+      "name": "白ひげの滝",
+      "description": "美瑛町白金温泉にある落差約30mの滝。自然岩の間から染み出た地下水がコバルトブルーの美瑛川へ流れ落ち、通称「ブルーリバー」と呼ばれる橋から間近に見られます。",
+      "highlights": [
+        "自然岩の間から美瑛川へ流れ落ちる落差約30mの滝",
+        "びえい白金温泉バス停から徒歩約3分、通称「ブルーリバー」の橋から見学",
+        "冬は白い滝筋・雪・岩肌のコントラストと霧氷が際立ち、通年日没後にライトアップ"
+      ],
+      "notes": "橋と公共の遊歩道から見学でき、入場料はありません。白金観光センターの公共駐車場は無料（混雑時は臨時駐車場の案内がある場合があります）で、観光センター内の公共トイレは24時間利用できます。滝は通年、日没から21:00までライトアップされ、冬期も見学できますが、道路や遊歩道は積雪・凍結しやすく、現地の状況を確認してください。JR美瑛駅から車または道北バスで約30分、びえい白金温泉バス停から徒歩約3分です。美瑛町内では許可なくドローンを飛ばすことはできません。近くの青い池（約2.5km）と合わせて訪れる人も多いです。",
+      "parking": "白金観光センターの公共駐車場が無料。混雑時は臨時駐車場が案内される場合があります。現地の案内を確認してください。",
+      "openingHours": "通年・昼夜見学可能で、門の開閉時間はありません。ライトアップは通年、日没から21:00まで。白金観光センターの公共駐車場は無料で、混雑時は臨時駐車場の案内がある場合があります。"
+    }
+  },
+  "officialWebsite": "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Shirahige-no-taki_Shirogane_Onsen_Biei_Hokkaido_Japan01s3.jpg/1280px-Shirahige-no-taki_Shirogane_Onsen_Biei_Hokkaido_Japan01s3.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Shirahige-no-taki_Shirogane_Onsen_Biei_Hokkaido_Japan01s3.jpg/1280px-Shirahige-no-taki_Shirogane_Onsen_Biei_Hokkaido_Japan01s3.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "attribution": "663highland, CC BY 2.5, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shirahige-no-taki_Shirogane_Onsen_Biei_Hokkaido_Japan01s3.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 0.5,
+    "max": 1
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for viewing the falls from the bridge and short paths; allow extra time if combining with Blue Pond."
+  },
+  "walkingMin": 20,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking from the bus stop and along the bridge and nearby paths."
+  },
+  "indoorPercent": 0,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for an open waterfall viewpoint with snow and spray in winter."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.8,
+    "couple": 8.9,
+    "summer": 8.4,
+    "winter": 8.9,
+    "rain": 6.2,
+    "food": 5.5,
+    "photography": 9.3,
+    "relaxation": 8.6,
+    "value": 9.2,
+    "uniqueness": 8.9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8,
+    "summer": 8.5,
+    "autumn": 9,
+    "winter": 9.1
+  },
+  "bestMonths": [9, 10, 11, 12, 1, 2],
+  "bestSeason": "Autumn & Winter",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Year-round waterfall; autumn foliage and winter rime and snow make late autumn through winter especially photogenic."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Biei Tourism Association facility pages describe Shirahige Falls as a free open-area waterfall viewed from the bridge and public paths, with free parking at the Shirogane Tourist Center; no admission ticket is sold. Nearby onsen facilities and any temporary parking arrangements are separate.",
+    "sourceUrls": [
+      "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls",
+      "https://www.biei-hokkaido.jp/en/facility/shirahige-waterfalls",
+      "https://www.town.biei.hokkaido.jp/culture/event/illuminate.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "other",
+    "detail": "From JR Biei Station the falls are about 30 minutes by car or by Dohoku Bus to the Shirogane Onsen bus stop, then about 3 minutes on foot to the falls (official Biei Tourism Association guidance). The official pages do not state the bus fare, so no numeric local-transport fact is stored.",
+    "sourceUrls": [
+      "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls",
+      "https://www.biei-hokkaido.jp/en/facility/shirahige-waterfalls"
+    ]
+  },
+  "relationships": {
+    "parentDestinationId": "biei-town",
+    "nearbyDestinationIds": [
+      "biei-town",
+      "blue-pond",
+      "shikisai-no-oka",
+      "asahikawa-city"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-522: added Shirahige Falls as a Biei Town waterfall sight with verified free/open viewing scope, free parking, year-round illumination, access and winter caveats.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls",
+        "title": "Biei Tourism Association: Shirahige Falls",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.biei-hokkaido.jp/en/facility/shirahige-waterfalls",
+        "title": "Biei Tourism Association: Shirahige-no-Taki Falls (English)",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.town.biei.hokkaido.jp/culture/event/illuminate.html",
+        "title": "Biei Town: Blue Pond and Shirahige Falls illumination",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E3%81%B2%E3%81%92%E3%81%AE%E6%BB%9D",
+        "title": "Japanese Wikipedia: 白ひげの滝",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Shirahige-no-taki_Shirogane_Onsen_Biei_Hokkaido_Japan01s3.jpg",
+        "title": "Wikimedia Commons: Shirahige Falls",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls",
+          "title": "Biei Tourism Association: Shirahige Falls",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.biei-hokkaido.jp/en/facility/shirahige-waterfalls",
+          "title": "Biei Tourism Association: Shirahige-no-Taki Falls (English)",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls",
+          "title": "Biei Tourism Association: Shirahige Falls",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.town.biei.hokkaido.jp/culture/event/illuminate.html",
+          "title": "Biei Town: Blue Pond and Shirahige Falls illumination",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls",
+          "title": "Biei Tourism Association: Shirahige Falls",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.town.biei.hokkaido.jp/culture/event/illuminate.html",
+          "title": "Biei Town: Blue Pond and Shirahige Falls illumination",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls",
+          "title": "Biei Tourism Association: Shirahige Falls",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.biei-hokkaido.jp/en/facility/shirahige-waterfalls",
+          "title": "Biei Tourism Association: Shirahige-no-Taki Falls (English)",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls",
+          "title": "Biei Tourism Association: Shirahige Falls (address and map)",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls",
+          "title": "Biei Tourism Association: Shirahige Falls access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.biei-hokkaido.jp/en/facility/shirahige-waterfalls",
+          "title": "Biei Tourism Association: Shirahige-no-Taki Falls (English) access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

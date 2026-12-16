@@ -27616,6 +27616,3014 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kai-521-522-hokkaido-west",
+      "sequence": 25,
+      "date": "2026-12-17",
+      "title": "KAI-521/522 add Otaru and Asahikawa/Biei places",
+      "baseCommit": "b3ffd23060b79d3204dc1958ec8d4bb0ea8398a5",
+      "pr": {
+        "label": "KAI-521/KAI-522",
+        "status": "Local work",
+        "url": null
+      },
+      "reason": "Add the seven Hokkaido candidates (Otaru Canal, Sakaimachi Street, Otaru Music Box Museum Main Building, Asahiyama Zoo, Ueno Farm, Blue Pond and Shirahige Falls), feature valid same-municipality sights under the existing Otaru City, Asahikawa City and Biei Town hubs, attach shikisai-no-oka to Biei Town while keeping Farm Tomita outside Furano City, and repair same-prefecture nearby links for the touched Hokkaido records.",
+      "sources": [
+        {
+          "url": "https://www.city.otaru.lg.jp/docs/2020100900367/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://otaru.gr.jp/shop/otarucanal",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.visit-hokkaido.jp/spot/detail_10040.html",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://otaru.cc/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://otaru-sakaimachi.com/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://otaru-sakaimachi.com/about/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://otaru-sakaimachi.com/service/service_parking/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://otaru.gr.jp/shop/sakaimachidori-touristinformationcenter",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://otaru.gr.jp/project/walk-sakaimachi",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.otaru-orgel.co.jp/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.otaru-orgel.co.jp/shop",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.otaru-orgel.co.jp/floorguide",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.otaru-orgel.co.jp/otaru-information",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.otaru-orgel.co.jp/craft-experience",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.otaru-orgel.co.jp/information/21997.html",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://otaru.gr.jp/shop/orgel-doh-mainbuilding",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d052849.html",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d053767.html",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/event/event.html",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d082799.html",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d084291.html",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.asahikawa-denkikidou.jp/schedule/zoo-airport-timetable/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://uenofarm.net/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://uenofarm.net/home/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://uenofarm.net/%E5%96%B6%E6%A5%AD%E6%A1%88%E5%86%85/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://uenofarm.net/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://uenofarm.net/%E5%89%8D%E5%A3%B2%E3%82%8A%E9%9B%BB%E5%AD%90%E3%83%81%E3%82%B1%E3%83%83%E3%83%88/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://uenofarm.net/%E4%B8%8A%E9%87%8E%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%81%AE%E5%BA%AD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6new/",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.biei-hokkaido.jp/ja/shirogane-blue-pond",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.biei-hokkaido.jp/en/shirogane-blue-pond",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.biei-hokkaido.jp/ja/facility/shirogane-blue-pond",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.town.biei.hokkaido.jp/culture/event/news/bluepondpaidparking.html",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.town.biei.hokkaido.jp/culture/event/illuminate.html",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.biei-hokkaido.jp/en/facility/shirahige-waterfalls",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "validation": {
+        "automated": [
+          "Catalogue sync regenerated all 1,173 destination detail files, destinations-meta.json, destinations-index.lite.json and destination-relationships.json.",
+          "KAI-89 structured-template audit and dispositions, destination-model derivation/validation and KAI-306 ledger audit passed; no new catalogue warning fingerprints were introduced and the warning baseline was left unchanged.",
+          "Updated hardcoded catalogue counts and localization coverage tests to 1,173 records (1,169 eligible; 1,010 destinations) and regenerated the legacy golden baseline for 1,173 destinations / 109,089 cases.",
+          "Added KAI-521/522 Hokkaido West Vitest coverage and extended the KAI-307 guest release smoke loop for all seven additions with KAI-521/KAI-522 ticket prefixes; E2E shard coverage check passed.",
+          "Targeted validation checks passed: validate-places, validate-destination-details, validate:images:changed, check:catalog-warnings, check:kai-89-structured-templates and check:destination-models.",
+          "Full local verify passed 18/18."
+        ],
+        "manual": [
+          "Reviewed official Otaru City, Otaru Tourism Association, Otaru Sakaimachi Shopping Street Association, Otaru Orgel Doh, Asahikawa City/Asahiyama Zoo, Asahikawa Electric Railway, Ueno Farm, Biei Town and Biei Tourism Association pages for identity, coordinates, hours, seasonal openings, admission, parking and access on 2026-12-16 to 2026-12-17; bus/taxi fares without verified amounts remain explicit unavailable local-transport facts.",
+          "Recorded current ordinary adult general-entry prices for Asahiyama Zoo (¥1,000; scheduled revision to ¥1,400 from 2029-04-29) and Ueno Farm (¥1,200 posted for the 2026 season; 2026 season ended, next posted season April 23–October 17, 2027; short review interval), keeping workshops, advance tickets, annual passes and group rates separate. Kept Otaru Canal, Sakaimachi Street, Otaru Music Box Museum Main Building, Blue Pond and Shirahige Falls as not-applicable open/free-entry scopes with paid cruises, parking, shops and workshops separated; the Music Box Museum listing has no admission ticket.",
+          "Verified station walks: Otaru Canal about 8–10 minutes from JR Otaru Station (stored 10), Sakaimachi Street about 10 minutes from JR Otaru Station and 7 minutes from JR Minami-Otaru Station to its tourist information center, Otaru Music Box Museum Main Building about 5 minutes from JR Minami-Otaru Station. Verified Asahiyama Zoo bus access from JR Asahikawa Station bus stop 6 (route 41/47, about 40 minutes, ¥670 adult one way, last posted winter zoo departure 16:10) as verified_required_access. Kept Ueno Farm, Blue Pond and Shirahige Falls local transport unavailable where official pages did not state a fare.",
+          "Kept dated events out of evergreen claims: Otaru Snow Light Path illumination dates are separate from year-round canal gas lamps; Blue Pond winter illumination is a posted dated program and the pond freezes/snow covers the water in winter; Asahiyama Zoo seasonal hours, closures and special evening openings follow the current calendar; Ueno Farm notes the ended 2026 season and next posted dates.",
+          "Preserved existing hub IDs and content, featured only valid same-municipality sights (Otaru Canal/Sakaimachi/Music Box under Otaru; Asahiyama Zoo/Ueno Farm under Asahikawa; shikisai-no-oka/Blue Pond/Shirahige Falls under Biei), kept Biei sights out of Asahikawa, preserved Farm Tomita as unparented Nakafurano, and ensured all Hokkaido nearby links point to same-prefecture existing records."
+        ]
+      },
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "dc1a7f951e88d34891de04e37edb7e1f1e36b61e06c5bab9e0461f0b2905f09f",
+      "afterCanonicalSha256": "bd1355e3221219cf480637d26d75ee07d6de7a8cc873805f12f9c7829a60ca7a",
+      "records": [
+        {
+          "id": "otaru-city",
+          "note": "Featured the three new Otaru City sights (otaru-canal, sakaimachi-street, otaru-music-box-museum-main-building); preserved ID, official content and coordinates, repaired same-prefecture nearby links and let derive refresh hub window metadata for 3 children.",
+          "changes": [
+            {
+              "path": ["relationships", "featuredDestinationIds"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": [
+                "otaru-canal",
+                "sakaimachi-street",
+                "otaru-music-box-museum-main-building"
+              ]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": true,
+              "before": ["sapporo-city", "hakodate-city", "asahikawa-city"],
+              "afterPresent": true,
+              "after": [
+                "sapporo-city",
+                "niseko-town",
+                "otaru-canal",
+                "sakaimachi-street",
+                "otaru-music-box-museum-main-building"
+              ]
+            },
+            {
+              "path": ["recommendedVisitHours", "min"],
+              "beforePresent": true,
+              "before": 7,
+              "afterPresent": true,
+              "after": 8
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance major, 0 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance major, 3 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "asahikawa-city",
+          "note": "Featured the two same-municipality new sights (asahiyama-zoo, ueno-farm); preserved ID/content and kept Biei sights out of the Asahikawa hub; repaired same-prefecture nearby links and refreshed hub window metadata for 2 children.",
+          "changes": [
+            {
+              "path": ["relationships", "featuredDestinationIds"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["asahiyama-zoo", "ueno-farm"]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": true,
+              "before": ["sapporo-city", "otaru-city", "hakodate-city"],
+              "afterPresent": true,
+              "after": [
+                "biei-town",
+                "sapporo-city",
+                "otaru-city",
+                "asahiyama-zoo",
+                "ueno-farm"
+              ]
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance notable, 0 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance notable, 2 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "biei-town",
+          "note": "Featured Biei Town sights shikisai-no-oka, blue-pond and shirahige-falls; preserved ID/content, repaired same-prefecture nearby links and refreshed hub window metadata for 3 children.",
+          "changes": [
+            {
+              "path": ["relationships", "featuredDestinationIds"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["shikisai-no-oka", "blue-pond", "shirahige-falls"]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": true,
+              "before": ["sapporo-city", "otaru-city", "hakodate-city"],
+              "afterPresent": true,
+              "after": [
+                "asahikawa-city",
+                "furano-city",
+                "farm-tomita",
+                "shikisai-no-oka",
+                "blue-pond",
+                "shirahige-falls"
+              ]
+            },
+            {
+              "path": ["recommendedVisitHours", "min"],
+              "beforePresent": true,
+              "before": 7,
+              "afterPresent": true,
+              "after": 8
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance major, 0 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance major, 3 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "shikisai-no-oka",
+          "note": "Existing Biei flower-field ID preserved and attached to the Biei Town hub with same-prefecture nearby links; Farm Tomita remains unparented in Nakafurano.",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "biei-town",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId", "nearbyDestinationIds"]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                "biei-town",
+                "blue-pond",
+                "shirahige-falls",
+                "farm-tomita",
+                "furano-city"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "otaru-canal",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "otaru-canal",
+                "name": "Otaru Canal",
+                "nameJa": "小樽運河",
+                "aliases": [
+                  "小樽運河",
+                  "おたるうんが",
+                  "Otaru Unga",
+                  "小樽運河散策路",
+                  "Otaru Canal Promenade"
+                ],
+                "prefecture": "Hokkaido",
+                "region": "Hokkaido",
+                "kind": "historic",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Hokkaido:otaru",
+                "coordinates": {
+                  "lat": 43.199722,
+                  "lng": 141.001667
+                },
+                "categories": [
+                  "Scenery",
+                  "History",
+                  "Walking",
+                  "Photography",
+                  "Night View"
+                ],
+                "tags": [
+                  "Otaru Canal",
+                  "小樽運河",
+                  "Otaru",
+                  "Hokkaido",
+                  "Waterfront",
+                  "Canal",
+                  "Historic Warehouse",
+                  "Gas Lamp",
+                  "Winter"
+                ],
+                "description": "Otaru's 1,140-metre canal walk in the historic port district, lined with 63 gas lamps and stone warehouses built during Hokkaido's early development that now house restaurants and shops.",
+                "highlights": [
+                  "1,140-metre waterside promenade with 63 gas lamps and preserved stone warehouses",
+                  "Evening gas-lamp and warehouse illumination from sunset",
+                  "Easy walk from JR Otaru Station and close to Sakaimachi Street"
+                ],
+                "notes": "The canal promenade is open to walk year-round and has no admission ticket. Gas lamps along the canal promenade are lit from sunset to 24:00, and the stone warehouses are illuminated from sunset to 22:30. The winter Otaru Snow Light Path is a dated event, not a year-round fixture; during that event the gas lamps are lit from 15:00, and the event dates are announced separately each year. Otaru Canal Cruise boats leave from nearby Chuo Bridge and charge a separate fare. Otaru City gives about 8 minutes on foot from JR Otaru Station, while the Otaru Tourism Association gives about 10 minutes; Asakusa Bridge Garden is the classic photo spot and has a tourist information office. Paths can be icy and snowy in winter.",
+                "notesJa": "運河の散策路は通年散策でき、入場料はありません。運河散策路のガス灯は日没〜24:00、石造倉庫群のライトアップは日没〜22:30です。冬の「小樽雪あかりの路」は期間限定のイベントで通年の設備ではなく、開催期間中はガス灯が15:00から点灯します（日程は毎年別途案内）。小樽運河クルーズは中央橋付近から発着し別料金です。小樽市はJR小樽駅から徒歩約8分、小樽観光協会は徒歩約10分と案内しています。浅草橋街園は定番の撮影スポットで観光案内所もあります。冬は路面が凍結・積雪することがあります。",
+                "parking": "No dedicated canal parking; nearby private paid lots serve the canal and Sakaimachi area, with rates and hours varying by operator.",
+                "parkingJa": "運河専用の駐車場はありません。運河・堺町周辺の民間有料駐車場を利用します（料金・営業時間は各事業者により異なります）。",
+                "openingHours": "Public promenade open year-round. Gas lamps sunset–24:00; warehouse illumination sunset–22:30; during the dated Otaru Snow Light Path event gas lamps are lit from 15:00.",
+                "openingHoursJa": "散策路は通年散策可能。ガス灯は日没〜24:00、倉庫群ライトアップは日没〜22:30。小樽雪あかりの路期間中はガス灯が15:00から点灯。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://www.city.otaru.lg.jp/docs/2020100900367/"
+                },
+                "content": {
+                  "en": {
+                    "name": "Otaru Canal",
+                    "description": "Otaru's 1,140-metre canal walk in the historic port district, lined with 63 gas lamps and stone warehouses built during Hokkaido's early development that now house restaurants and shops.",
+                    "highlights": [
+                      "1,140-metre waterside promenade with 63 gas lamps and preserved stone warehouses",
+                      "Evening gas-lamp and warehouse illumination from sunset",
+                      "Easy walk from JR Otaru Station and close to Sakaimachi Street"
+                    ],
+                    "notes": "The canal promenade is open to walk year-round and has no admission ticket. Gas lamps along the canal promenade are lit from sunset to 24:00, and the stone warehouses are illuminated from sunset to 22:30. The winter Otaru Snow Light Path is a dated event, not a year-round fixture; during that event the gas lamps are lit from 15:00, and the event dates are announced separately each year. Otaru Canal Cruise boats leave from nearby Chuo Bridge and charge a separate fare. Otaru City gives about 8 minutes on foot from JR Otaru Station, while the Otaru Tourism Association gives about 10 minutes; Asakusa Bridge Garden is the classic photo spot and has a tourist information office. Paths can be icy and snowy in winter.",
+                    "parking": "No dedicated canal parking; nearby private paid lots serve the canal and Sakaimachi area, with rates and hours varying by operator.",
+                    "openingHours": "Public promenade open year-round. Gas lamps sunset–24:00; warehouse illumination sunset–22:30; during the dated Otaru Snow Light Path event gas lamps are lit from 15:00."
+                  },
+                  "ja": {
+                    "name": "小樽運河",
+                    "description": "北海道開拓の玄関口として発展した小樽港の歴史を伝える、全長1,140mの運河散策路。63基のガス灯と、レストランや店舗として再利用されている石造倉庫群が並びます。",
+                    "highlights": [
+                      "63基のガス灯と保存された石造倉庫群が続く全長1,140mの散策路",
+                      "日没後に灯るガス灯と倉庫群のライトアップ",
+                      "JR小樽駅から徒歩圏で、堺町通りにも近い"
+                    ],
+                    "notes": "運河の散策路は通年散策でき、入場料はありません。運河散策路のガス灯は日没〜24:00、石造倉庫群のライトアップは日没〜22:30です。冬の「小樽雪あかりの路」は期間限定のイベントで通年の設備ではなく、開催期間中はガス灯が15:00から点灯します（日程は毎年別途案内）。小樽運河クルーズは中央橋付近から発着し別料金です。小樽市はJR小樽駅から徒歩約8分、小樽観光協会は徒歩約10分と案内しています。浅草橋街園は定番の撮影スポットで観光案内所もあります。冬は路面が凍結・積雪することがあります。",
+                    "parking": "運河専用の駐車場はありません。運河・堺町周辺の民間有料駐車場を利用します（料金・営業時間は各事業者により異なります）。",
+                    "openingHours": "散策路は通年散策可能。ガス灯は日没〜24:00、倉庫群ライトアップは日没〜22:30。小樽雪あかりの路期間中はガス灯が15:00から点灯。"
+                  }
+                },
+                "officialWebsite": "https://www.city.otaru.lg.jp/docs/2020100900367/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Otaru_Hokkaido_Japan.jpg/1280px-Otaru_Hokkaido_Japan.jpg",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Otaru_Hokkaido_Japan.jpg/1280px-Otaru_Hokkaido_Japan.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY 2.0",
+                  "attribution": "Chi ing, CC BY 2.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Otaru_Hokkaido_Japan.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1,
+                  "max": 2.5
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for walking the central canal, Asakusa Bridge and north canal viewpoints."
+                },
+                "walkingMin": 50,
+                "walkingIntensity": "low",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for strolling the 1.14 km canal promenade and nearby streets."
+                },
+                "indoorPercent": 5,
+                "comfort": {
+                  "heatTolerance": 7,
+                  "rainFriendly": 4,
+                  "walkingIntensity": 3
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for an open paved waterside promenade with limited shelter."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "moderate",
+                "ratings": {
+                  "overall": 8.9,
+                  "couple": 9.2,
+                  "summer": 8.5,
+                  "winter": 8.8,
+                  "rain": 6.5,
+                  "food": 6.8,
+                  "photography": 9.4,
+                  "relaxation": 8.8,
+                  "value": 9.3,
+                  "uniqueness": 8.7
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8.5,
+                  "summer": 8.8,
+                  "autumn": 9,
+                  "winter": 8.2
+                },
+                "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+                "bestSeason": "All Year",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Open year-round; summer evenings, autumn clear air and winter gas-lamp illumination each have appeal, but the winter light event is dated."
+                },
+                "status": "published",
+                "addedAt": "2026-12-17",
+                "admission": {
+                  "state": "not_applicable",
+                  "provenance": "verified_source",
+                  "reasonCode": "free_area_with_optional_paid_components",
+                  "cost": {
+                    "kind": "not_applicable"
+                  },
+                  "scope": "open_area",
+                  "basis": "Official Otaru City and Otaru Tourism Association pages describe the canal promenade as a public walkway open year-round with no admission ticket. Otaru Canal Cruise (separate fare) and nearby paid parking are optional components.",
+                  "sourceUrls": [
+                    "https://www.city.otaru.lg.jp/docs/2020100900367/",
+                    "https://otaru.gr.jp/shop/otarucanal",
+                    "https://otaru.gr.jp/access-unga-sakaimachi"
+                  ],
+                  "checkedAt": "2026-12-17",
+                  "reviewIntervalMonths": 12,
+                  "optionalPaidComponents": [
+                    {
+                      "name": "Otaru Canal Cruise (separate ticket, departures from Chuo Bridge)",
+                      "sourceUrl": "https://otaru.cc/"
+                    },
+                    {
+                      "name": "Nearby private parking around the canal and Sakaimachi Street (rates vary)",
+                      "sourceUrl": "https://otaru.gr.jp/access-unga-sakaimachi"
+                    }
+                  ]
+                },
+                "localTransport": {
+                  "kind": "verified_walking",
+                  "walkingEvidence": "Otaru City states about 8 minutes on foot from JR Otaru Station (JR小樽駅から徒歩8分); the Otaru Tourism Association lists about 10 minutes (JR小樽駅から徒歩約10分).",
+                  "walkingMinutes": 10,
+                  "sourceUrls": [
+                    "https://www.city.otaru.lg.jp/docs/2020100900367/",
+                    "https://otaru.gr.jp/shop/otarucanal"
+                  ],
+                  "checkedAt": "2026-12-17",
+                  "reviewIntervalMonths": 12
+                },
+                "relationships": {
+                  "parentDestinationId": "otaru-city",
+                  "nearbyDestinationIds": [
+                    "otaru-city",
+                    "sakaimachi-street",
+                    "otaru-music-box-museum-main-building",
+                    "niseko-shakotan-otaru-kaigan"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-17",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-17",
+                  "freshness": "current",
+                  "changeSummary": "KAI-521: added Otaru Canal as an Otaru City waterside sight with verified open-access scope, illumination times, dated winter-event caution and walking access.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://www.city.otaru.lg.jp/docs/2020100900367/",
+                      "title": "Otaru City: Otaru Canal",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://otaru.gr.jp/shop/otarucanal",
+                      "title": "Otaru Tourism Association: Otaru Canal",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.visit-hokkaido.jp/spot/detail_10040.html",
+                      "title": "Hokkaido Tourism Organization: Otaru Canal",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://otaru.cc/",
+                      "title": "Otaru Canal Cruise official site",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3",
+                      "title": "Japanese Wikipedia: 小樽運河",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://commons.wikimedia.org/wiki/File:Otaru_Hokkaido_Japan.jpg",
+                      "title": "Wikimedia Commons: Otaru Canal",
+                      "accessedAt": "2026-12-17"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://www.city.otaru.lg.jp/docs/2020100900367/",
+                        "title": "Otaru City: Otaru Canal",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://otaru.gr.jp/shop/otarucanal",
+                        "title": "Otaru Tourism Association: Otaru Canal",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://www.city.otaru.lg.jp/docs/2020100900367/",
+                        "title": "Otaru City: Otaru Canal",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://otaru.gr.jp/shop/otarucanal",
+                        "title": "Otaru Tourism Association: Otaru Canal",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://otaru.gr.jp/access-unga-sakaimachi",
+                        "title": "Otaru Tourism Association: parking around the canal and Sakaimachi",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://www.city.otaru.lg.jp/docs/2020100900367/",
+                        "title": "Otaru City: Otaru Canal",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://otaru.gr.jp/shop/otarucanal",
+                        "title": "Otaru Tourism Association: Otaru Canal",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://www.city.otaru.lg.jp/docs/2020100900367/",
+                        "title": "Otaru City: Otaru Canal",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://otaru.gr.jp/shop/otarucanal",
+                        "title": "Otaru Tourism Association: Otaru Canal",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://otaru.cc/",
+                        "title": "Otaru Canal Cruise official site",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "official",
+                        "url": "https://www.city.otaru.lg.jp/docs/2020100900367/",
+                        "title": "Otaru City: Otaru Canal (address and access)",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "localTransport": [
+                      {
+                        "type": "official",
+                        "url": "https://www.city.otaru.lg.jp/docs/2020100900367/",
+                        "title": "Otaru City: Otaru Canal access",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://otaru.gr.jp/shop/otarucanal",
+                        "title": "Otaru Tourism Association: Otaru Canal access",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.1,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1166
+            }
+          ]
+        },
+        {
+          "id": "sakaimachi-street",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "sakaimachi-street",
+                "name": "Sakaimachi Street",
+                "nameJa": "堺町通り",
+                "aliases": [
+                  "堺町通り",
+                  "堺町通り商店街",
+                  "さかいまちどおり",
+                  "Sakaimachi-dori",
+                  "Sakaimachi Dori Shopping Street",
+                  "Otaru Sakaimachi"
+                ],
+                "prefecture": "Hokkaido",
+                "region": "Hokkaido",
+                "kind": "street",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Hokkaido:otaru",
+                "coordinates": {
+                  "lat": 43.1936,
+                  "lng": 141.004239
+                },
+                "categories": [
+                  "Street",
+                  "Shopping",
+                  "Food",
+                  "History",
+                  "Photography"
+                ],
+                "tags": [
+                  "Sakaimachi Street",
+                  "堺町通り",
+                  "堺町通り商店街",
+                  "Otaru",
+                  "Hokkaido",
+                  "Shopping Street",
+                  "Sweets",
+                  "Otaru Glass",
+                  "Music Box",
+                  "Historic Building"
+                ],
+                "description": "Otaru's main historic shopping street, running about 1.3 km along Sakaimachi-dori and Iroinai-dori between Otaru Canal and the city's craft studios, with roughly 120 shops and eateries in Meiji, Taisho and Showa buildings.",
+                "highlights": [
+                  "About 1.3 km of historic streets with roughly 120 shops, cafes, glass studios and music-box shops",
+                  "Seafood, sushi, sweets and Otaru craft shopping in converted Meiji–Showa buildings",
+                  "Five minutes on foot from Otaru Canal and between JR Otaru and JR Minami-Otaru stations"
+                ],
+                "notes": "The street itself is open to walk at any time and has no single admission ticket; individual shops, cafes, glass workshops and museums keep their own hours, closure days and charges, and some close or shorten hours around New Year. The official shopping-street association publishes a dated year-end and New Year schedule each year, so check current notices. Its seasonal parking lot (1 hour ¥300, day maximum ¥1,000; 2026 season April 10–November 30, 09:00–19:00 with seasonal variation) is a separate paid facility about 3 minutes on foot from the street. The street is about 10 minutes on foot from JR Otaru Station per Otaru Tourism Association walking guidance, and about 7 minutes from JR Minami-Otaru Station to the Sakaimachi-dori Shopping Street tourist information center (09:00–18:00, open daily). Otaru Canal is about 5 minutes away on foot.",
+                "notesJa": "通り自体はいつでも散策でき、単一の入場料はありません。個々の店舗・カフェ・ガラス体験工房・美術館はそれぞれ営業時間・休業日・料金が異なり、年末年始は営業時間の変更や休業があります。小樽堺町通り商店街は毎年、年末年始の営業予定を公表しているため最新のお知らせをご確認ください。商店街の季節営業の駐車場（1時間300円・1日最大1,000円、2026年度は4月10日〜11月30日、9:00〜19:00・季節変動あり）は別料金の施設で、通りから徒歩約3分です。小樽観光協会の街歩き案内ではJR小樽駅から徒歩約10分、小樽堺町通り商店街観光案内所（9:00〜18:00・無休）へはJR南小樽駅から徒歩約7分と案内されています。小樽運河からは徒歩約5分です。",
+                "parking": "Paid shopping-street parking lot (1 hour ¥300, day maximum ¥1,000; 2026 season April 10–November 30, 09:00–19:00 with seasonal variation; closed in winter). Other private lots nearby vary by operator.",
+                "parkingJa": "商店街の有料駐車場あり（1時間300円・1日最大1,000円、2026年度は4月10日〜11月30日、9:00〜19:00・季節変動あり、冬季閉鎖）。周辺の他の民間駐車場は事業者により異なります。",
+                "openingHours": "Street open to walk at any time. Individual shops, cafes, studios and museums keep their own hours; the shopping-street tourist information center is open 09:00–18:00 daily, and the association publishes year-end/New Year hours separately.",
+                "openingHoursJa": "通りはいつでも散策可能。店舗・カフェ・工房・美術館はそれぞれ営業時間が異なります。商店街観光案内所は9:00〜18:00・無休で、年末年始の営業時間は別途案内されます。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://otaru-sakaimachi.com/about/"
+                },
+                "content": {
+                  "en": {
+                    "name": "Sakaimachi Street",
+                    "description": "Otaru's main historic shopping street, running about 1.3 km along Sakaimachi-dori and Iroinai-dori between Otaru Canal and the city's craft studios, with roughly 120 shops and eateries in Meiji, Taisho and Showa buildings.",
+                    "highlights": [
+                      "About 1.3 km of historic streets with roughly 120 shops, cafes, glass studios and music-box shops",
+                      "Seafood, sushi, sweets and Otaru craft shopping in converted Meiji–Showa buildings",
+                      "Five minutes on foot from Otaru Canal and between JR Otaru and JR Minami-Otaru stations"
+                    ],
+                    "notes": "The street itself is open to walk at any time and has no single admission ticket; individual shops, cafes, glass workshops and museums keep their own hours, closure days and charges, and some close or shorten hours around New Year. The official shopping-street association publishes a dated year-end and New Year schedule each year, so check current notices. Its seasonal parking lot (1 hour ¥300, day maximum ¥1,000; 2026 season April 10–November 30, 09:00–19:00 with seasonal variation) is a separate paid facility about 3 minutes on foot from the street. The street is about 10 minutes on foot from JR Otaru Station per Otaru Tourism Association walking guidance, and about 7 minutes from JR Minami-Otaru Station to the Sakaimachi-dori Shopping Street tourist information center (09:00–18:00, open daily). Otaru Canal is about 5 minutes away on foot.",
+                    "parking": "Paid shopping-street parking lot (1 hour ¥300, day maximum ¥1,000; 2026 season April 10–November 30, 09:00–19:00 with seasonal variation; closed in winter). Other private lots nearby vary by operator.",
+                    "openingHours": "Street open to walk at any time. Individual shops, cafes, studios and museums keep their own hours; the shopping-street tourist information center is open 09:00–18:00 daily, and the association publishes year-end/New Year hours separately."
+                  },
+                  "ja": {
+                    "name": "堺町通り",
+                    "description": "小樽運河から硝子工房やスイーツ店が並ぶ界隈まで続く、小樽のメインストリート。堺町本通りと色内大通りを合わせて約1.3km、明治・大正・昭和の歴史的建造物に約120軒の店舗や飲食店が連なります。",
+                    "highlights": [
+                      "約1.3kmの通りに約120軒の店舗・カフェ・硝子工房・オルゴール店が並ぶ",
+                      "歴史的建造物を活用した店舗で海鮮・寿司・スイーツ・小樽の工芸品を楽しめる",
+                      "小樽運河から徒歩約5分、JR小樽駅とJR南小樽駅の間に位置する"
+                    ],
+                    "notes": "通り自体はいつでも散策でき、単一の入場料はありません。個々の店舗・カフェ・ガラス体験工房・美術館はそれぞれ営業時間・休業日・料金が異なり、年末年始は営業時間の変更や休業があります。小樽堺町通り商店街は毎年、年末年始の営業予定を公表しているため最新のお知らせをご確認ください。商店街の季節営業の駐車場（1時間300円・1日最大1,000円、2026年度は4月10日〜11月30日、9:00〜19:00・季節変動あり）は別料金の施設で、通りから徒歩約3分です。小樽観光協会の街歩き案内ではJR小樽駅から徒歩約10分、小樽堺町通り商店街観光案内所（9:00〜18:00・無休）へはJR南小樽駅から徒歩約7分と案内されています。小樽運河からは徒歩約5分です。",
+                    "parking": "商店街の有料駐車場あり（1時間300円・1日最大1,000円、2026年度は4月10日〜11月30日、9:00〜19:00・季節変動あり、冬季閉鎖）。周辺の他の民間駐車場は事業者により異なります。",
+                    "openingHours": "通りはいつでも散策可能。店舗・カフェ・工房・美術館はそれぞれ営業時間が異なります。商店街観光案内所は9:00〜18:00・無休で、年末年始の営業時間は別途案内されます。"
+                  }
+                },
+                "officialWebsite": "https://otaru-sakaimachi.com/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Sakaimachi_street_Otaru_Hokkaido02n.jpg/1280px-Sakaimachi_street_Otaru_Hokkaido02n.jpg",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Sakaimachi_street_Otaru_Hokkaido02n.jpg/1280px-Sakaimachi_street_Otaru_Hokkaido02n.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY 2.5",
+                  "attribution": "663highland, CC BY 2.5, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sakaimachi_street_Otaru_Hokkaido02n.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1.5,
+                  "max": 3
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for walking the shopping street, browsing shops and stopping for sweets or seafood."
+                },
+                "walkingMin": 90,
+                "walkingIntensity": "medium",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for wandering the 1.3 km shopping street on foot."
+                },
+                "indoorPercent": 15,
+                "comfort": {
+                  "heatTolerance": 7,
+                  "rainFriendly": 5,
+                  "walkingIntensity": 4
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for an outdoor shopping street where individual shops provide some shelter."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "moderate",
+                "ratings": {
+                  "overall": 8.8,
+                  "couple": 9,
+                  "summer": 8.7,
+                  "winter": 8.3,
+                  "rain": 6.8,
+                  "food": 9.1,
+                  "photography": 8.9,
+                  "relaxation": 8.4,
+                  "value": 8.7,
+                  "uniqueness": 8.5
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8.6,
+                  "summer": 8.9,
+                  "autumn": 8.8,
+                  "winter": 7.9
+                },
+                "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+                "bestSeason": "All Year",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "The street is visitable year-round; summer and autumn are most comfortable for walking, while winter is quieter and some shops shorten hours."
+                },
+                "status": "published",
+                "addedAt": "2026-12-17",
+                "admission": {
+                  "state": "not_applicable",
+                  "provenance": "verified_source",
+                  "reasonCode": "free_area_with_optional_paid_components",
+                  "cost": {
+                    "kind": "not_applicable"
+                  },
+                  "scope": "open_area",
+                  "basis": "The official Otaru Sakaimachi Shopping Street Association describes the street as an open shopping district with no single admission product. Individual shops, cafes, paid workshops, museums and the seasonal shopping-street parking lot charge separately.",
+                  "sourceUrls": [
+                    "https://otaru-sakaimachi.com/about/",
+                    "https://otaru-sakaimachi.com/service/service_parking/",
+                    "https://otaru.gr.jp/shop/sakaimachidori-touristinformationcenter"
+                  ],
+                  "checkedAt": "2026-12-17",
+                  "reviewIntervalMonths": 12,
+                  "optionalPaidComponents": [
+                    {
+                      "name": "Individual shop, cafe, museum and workshop purchases or admissions (charges vary)",
+                      "sourceUrl": "https://otaru-sakaimachi.com/about/"
+                    },
+                    {
+                      "name": "Shopping-street parking lot (first hour ¥300, day maximum ¥1,000; 2026 season April 10–November 30, 09:00–19:00 with seasonal variation)",
+                      "price": 300,
+                      "sourceUrl": "https://otaru-sakaimachi.com/service/service_parking/"
+                    }
+                  ]
+                },
+                "localTransport": {
+                  "kind": "verified_walking",
+                  "walkingEvidence": "Otaru Tourism Association walking guidance lists the street about 10 minutes on foot from JR Otaru Station (小樽駅より徒歩10分), and its tourist-information listing gives about 7 minutes on foot from JR Minami-Otaru Station to the Sakaimachi-dori Shopping Street tourist information center (JR南小樽駅から徒歩7分). The shopping-street association notes the street lies between the two stations and is about 5 minutes on foot from Otaru Canal.",
+                  "walkingMinutes": 10,
+                  "sourceUrls": [
+                    "https://otaru.gr.jp/project/walk-sakaimachi",
+                    "https://otaru.gr.jp/shop/sakaimachidori-touristinformationcenter",
+                    "https://otaru-sakaimachi.com/about/"
+                  ],
+                  "checkedAt": "2026-12-17",
+                  "reviewIntervalMonths": 12
+                },
+                "relationships": {
+                  "parentDestinationId": "otaru-city",
+                  "nearbyDestinationIds": [
+                    "otaru-city",
+                    "otaru-canal",
+                    "otaru-music-box-museum-main-building",
+                    "niseko-shakotan-otaru-kaigan"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-17",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-17",
+                  "freshness": "current",
+                  "changeSummary": "KAI-521: added Sakaimachi Street as an Otaru City shopping-street sight with verified open-street scope, individual-shop hours caveat, seasonal parking and walking access.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://otaru-sakaimachi.com/",
+                      "title": "Otaru Sakaimachi Shopping Street Association official site",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://otaru-sakaimachi.com/about/",
+                      "title": "Otaru Sakaimachi Shopping Street Association: about Sakaimachi",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://otaru-sakaimachi.com/service/service_parking/",
+                      "title": "Otaru Sakaimachi Shopping Street Association: shopping-street parking",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://otaru.gr.jp/shop/sakaimachidori-touristinformationcenter",
+                      "title": "Otaru Tourism Association: Sakaimachi-dori Shopping Street tourist information center",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://otaru.gr.jp/project/walk-sakaimachi",
+                      "title": "Otaru Tourism Association: Sakaimachi historic-building walk",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A8%BD%E5%B8%82",
+                      "title": "Japanese Wikipedia: 小樽市",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://commons.wikimedia.org/wiki/File:Sakaimachi_street_Otaru_Hokkaido02n.jpg",
+                      "title": "Wikimedia Commons: Sakaimachi Street",
+                      "accessedAt": "2026-12-17"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://otaru-sakaimachi.com/about/",
+                        "title": "Otaru Sakaimachi Shopping Street Association: about Sakaimachi",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://otaru.gr.jp/project/walk-sakaimachi",
+                        "title": "Otaru Tourism Association: Sakaimachi historic-building walk",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://otaru-sakaimachi.com/about/",
+                        "title": "Otaru Sakaimachi Shopping Street Association: about Sakaimachi",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://otaru-sakaimachi.com/service/service_parking/",
+                        "title": "Otaru Sakaimachi Shopping Street Association: shopping-street parking",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://otaru-sakaimachi.com/new-year-hours-2026-2027/",
+                        "title": "Otaru Sakaimachi Shopping Street Association: year-end and New Year hours",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://otaru.gr.jp/shop/sakaimachidori-touristinformationcenter",
+                        "title": "Otaru Tourism Association: Sakaimachi-dori Shopping Street tourist information center",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://otaru-sakaimachi.com/about/",
+                        "title": "Otaru Sakaimachi Shopping Street Association: about Sakaimachi",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://otaru.gr.jp/shop/sakaimachidori-touristinformationcenter",
+                        "title": "Otaru Tourism Association: Sakaimachi-dori Shopping Street tourist information center",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://otaru-sakaimachi.com/about/",
+                        "title": "Otaru Sakaimachi Shopping Street Association: about Sakaimachi",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://otaru-sakaimachi.com/service/service_parking/",
+                        "title": "Otaru Sakaimachi Shopping Street Association: shopping-street parking",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "official",
+                        "url": "https://otaru-sakaimachi.com/about/",
+                        "title": "Otaru Sakaimachi Shopping Street Association: about Sakaimachi (map)",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "localTransport": [
+                      {
+                        "type": "official",
+                        "url": "https://otaru.gr.jp/project/walk-sakaimachi",
+                        "title": "Otaru Tourism Association: Sakaimachi historic-building walk",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://otaru.gr.jp/shop/sakaimachidori-touristinformationcenter",
+                        "title": "Otaru Tourism Association: Sakaimachi-dori Shopping Street tourist information center",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://otaru-sakaimachi.com/about/",
+                        "title": "Otaru Sakaimachi Shopping Street Association: about Sakaimachi",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.1,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1167
+            }
+          ]
+        },
+        {
+          "id": "otaru-music-box-museum-main-building",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "otaru-music-box-museum-main-building",
+                "name": "Otaru Music Box Museum Main Building",
+                "nameJa": "小樽オルゴール堂 本館",
+                "aliases": [
+                  "小樽オルゴール堂 本館",
+                  "小樽オルゴール堂",
+                  "おたるおるごーるどう ほんかん",
+                  "Otaru Orgel Doh Main Hall",
+                  "Otaru Music Box Museum",
+                  "Otaru Orgel Museum"
+                ],
+                "prefecture": "Hokkaido",
+                "region": "Hokkaido",
+                "kind": "museum",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Hokkaido:otaru",
+                "coordinates": {
+                  "lat": 43.190602,
+                  "lng": 141.00777
+                },
+                "categories": [
+                  "Museum",
+                  "Craft",
+                  "Shopping",
+                  "History",
+                  "Rain-friendly"
+                ],
+                "tags": [
+                  "Otaru Music Box Museum",
+                  "小樽オルゴール堂 本館",
+                  "小樽オルゴール堂",
+                  "Otaru Orgel Doh",
+                  "Otaru",
+                  "Hokkaido",
+                  "Music Box",
+                  "Craft Workshop",
+                  "Historic Building",
+                  "Indoor"
+                ],
+                "description": "The main hall of Otaru Orgel Doh, a music-box shop and museum-like attraction in a three-storey 1915 red-brick building at the end of Sakaimachi-dori, displaying roughly 3,200 types and more than 38,000 music boxes beneath a nine-metre atrium.",
+                "highlights": [
+                  "Three-storey 1915 red-brick historic building at the Sakaimachi-dori crossroads",
+                  "Roughly 3,200 kinds and over 38,000 music boxes across five floor areas",
+                  "Steam clock outside that releases steam and plays a melody every 15 minutes"
+                ],
+                "notes": "The main hall is a music-box shop open daily 09:00–18:00; the second and third floors close at 17:45. There is no regular closing day, but year-end and New Year hours differ: the official notice lists December 31 as 09:00–17:00 and January 1 as 10:00–16:00. The official shop listing describes the main hall as open to visitors and lists no admission ticket or general entry fee; music-box making and glass-craft workshops are paid and run separately at the You-kobo studio (reservation required; movement-assembly classes from ¥3,300; some courses have seasonal suspension periods). Purchases and workshops are not included in any admission charge. There is no on-site parking. The official site says the main hall is about 5 minutes on foot from JR Minami-Otaru Station and about 1.2 km from Otaru Canal.",
+                "notesJa": "本館は毎日9:00〜18:00営業的オルゴール専門店で、2階と3階は17:45閉館です。定休日はありませんが、年末年始は異なり、公式案内では12月31日が9:00〜17:00、1月1日が10:00〜16:00とされています。公式の店舗案内では本館は来店自由なショップとして案内され、入場券や一般入場料の記載はありません。オルゴール制作やガラス工芸の体験は別施設「遊工房」で事前予約制の有料プログラムとして行われます（ムーブメント組立は3,300円から、期間によって休止するコースあり）。商品購入や体験料は入場料には含まれません。専用駐車場はありません。公式サイトではJR南小樽駅から徒歩約5分、小樽運河から約1.2kmと案内されています。",
+                "parking": "No on-site parking. Nearby paid parking around the canal and Sakaimachi area varies by operator.",
+                "parkingJa": "専用駐車場なし。運河・堺町周辺の民間有料駐車場は事業者により異なります。",
+                "openingHours": "09:00–18:00 daily; second and third floors close at 17:45. No regular closing day. Year-end/New Year exceptions: December 31 09:00–17:00; January 1 10:00–16:00 (check current official notices).",
+                "openingHoursJa": "毎日9:00〜18:00（2階・3階は17:45閉館）。定休日なし。年末年始は12月31日9:00〜17:00、1月1日10:00〜16:00（最新の公式案内を確認）。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://www.otaru-orgel.co.jp/shop"
+                },
+                "content": {
+                  "en": {
+                    "name": "Otaru Music Box Museum Main Building",
+                    "description": "The main hall of Otaru Orgel Doh, a music-box shop and museum-like attraction in a three-storey 1915 red-brick building at the end of Sakaimachi-dori, displaying roughly 3,200 types and more than 38,000 music boxes beneath a nine-metre atrium.",
+                    "highlights": [
+                      "Three-storey 1915 red-brick historic building at the Sakaimachi-dori crossroads",
+                      "Roughly 3,200 kinds and over 38,000 music boxes across five floor areas",
+                      "Steam clock outside that releases steam and plays a melody every 15 minutes"
+                    ],
+                    "notes": "The main hall is a music-box shop open daily 09:00–18:00; the second and third floors close at 17:45. There is no regular closing day, but year-end and New Year hours differ: the official notice lists December 31 as 09:00–17:00 and January 1 as 10:00–16:00. The official shop listing describes the main hall as open to visitors and lists no admission ticket or general entry fee; music-box making and glass-craft workshops are paid and run separately at the You-kobo studio (reservation required; movement-assembly classes from ¥3,300; some courses have seasonal suspension periods). Purchases and workshops are not included in any admission charge. There is no on-site parking. The official site says the main hall is about 5 minutes on foot from JR Minami-Otaru Station and about 1.2 km from Otaru Canal.",
+                    "parking": "No on-site parking. Nearby paid parking around the canal and Sakaimachi area varies by operator.",
+                    "openingHours": "09:00–18:00 daily; second and third floors close at 17:45. No regular closing day. Year-end/New Year exceptions: December 31 09:00–17:00; January 1 10:00–16:00 (check current official notices)."
+                  },
+                  "ja": {
+                    "name": "小樽オルゴール堂 本館",
+                    "description": "堺町通りのメルヘン交差点に建つ、1915年築の赤レンガ三階建ての本館。約3,200種類・38,000点以上のオルゴールが並び、吹き抜けの大ホールや歴史ある建物の雰囲気を楽しめるオルゴール専門店です。",
+                    "highlights": [
+                      "堺町通りのメルヘン交差点に建つ1915年築の赤レンガ歴史的建造物",
+                      "5つのフロアに約3,200種類・38,000点以上のオルゴールが並ぶ",
+                      "15分ごとに蒸気をあげてメロディを奏でる本館前の蒸気時計"
+                    ],
+                    "notes": "本館は毎日9:00〜18:00営業のオルゴール専門店で、2階と3階は17:45閉館です。定休日はありませんが、年末年始は異なり、公式案内では12月31日が9:00〜17:00、1月1日が10:00〜16:00とされています。公式の店舗案内では本館は来店自由なショップとして案内され、入場券や一般入場料の記載はありません。オルゴール制作やガラス工芸の体験は別施設「遊工房」で事前予約制の有料プログラムとして行われます（ムーブメント組立は3,300円から、期間によって休止するコースあり）。商品購入や体験料は入場料には含まれません。専用駐車場はありません。公式サイトではJR南小樽駅から徒歩約5分、小樽運河から約1.2kmと案内されています。",
+                    "parking": "専用駐車場なし。運河・堺町周辺の民間有料駐車場は事業者により異なります。",
+                    "openingHours": "毎日9:00〜18:00（2階・3階は17:45閉館）。定休日なし。年末年始は12月31日9:00〜17:00、1月1日10:00〜16:00（最新の公式案内を確認）。"
+                  }
+                },
+                "officialWebsite": "https://www.otaru-orgel.co.jp/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Otaru_Music_Box_Museum_2014.jpg/1280px-Otaru_Music_Box_Museum_2014.jpg",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Otaru_Music_Box_Museum_2014.jpg/1280px-Otaru_Music_Box_Museum_2014.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY 4.0",
+                  "attribution": "Wpcpey, CC BY 4.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Otaru_Music_Box_Museum_2014.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 0.5,
+                  "max": 1.5
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for browsing the five floor areas, historic interior and shop; a workshop at You-kobo takes longer separately."
+                },
+                "walkingMin": 35,
+                "walkingIntensity": "low",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for walking through the five floor areas and around the building."
+                },
+                "indoorPercent": 100,
+                "comfort": {
+                  "heatTolerance": 9,
+                  "rainFriendly": 9,
+                  "walkingIntensity": 2
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for a heated indoor shop and display floors with some stairs."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "low",
+                "ratings": {
+                  "overall": 8.6,
+                  "couple": 8.9,
+                  "summer": 8.3,
+                  "winter": 8.7,
+                  "rain": 9.4,
+                  "food": 6.4,
+                  "photography": 8.8,
+                  "relaxation": 8.5,
+                  "value": 8.9,
+                  "uniqueness": 8.7
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8.5,
+                  "summer": 8.4,
+                  "autumn": 8.7,
+                  "winter": 8.8
+                },
+                "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+                "bestSeason": "All Year (indoor)",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Indoor shop open daily year-round, making it a practical stop in winter and rain; December illuminations add evening appeal."
+                },
+                "status": "published",
+                "addedAt": "2026-12-17",
+                "admission": {
+                  "state": "not_applicable",
+                  "provenance": "verified_source",
+                  "reasonCode": "free_area_with_optional_paid_components",
+                  "cost": {
+                    "kind": "not_applicable"
+                  },
+                  "scope": "whole_area",
+                  "basis": "Official Otaru Orgel Doh shop listing and floor guide describe the main hall as a music-box shop open to visitors (09:00–18:00, 2F/3F close 17:45) and list no admission ticket or general entry fee. Paid music-box and glass-craft workshops at the separate You-kobo studio (reservation required, separate charges) and shop purchases are optional components.",
+                  "sourceUrls": [
+                    "https://www.otaru-orgel.co.jp/shop",
+                    "https://www.otaru-orgel.co.jp/floorguide",
+                    "https://www.otaru-orgel.co.jp/craft-experience",
+                    "https://otaru.gr.jp/shop/orgel-doh-mainbuilding"
+                  ],
+                  "checkedAt": "2026-12-17",
+                  "reviewIntervalMonths": 12,
+                  "optionalPaidComponents": [
+                    {
+                      "name": "Music-box movement assembly workshop at You-kobo (reservation required; from ¥3,300; seasonal suspension periods apply)",
+                      "price": 3300,
+                      "sourceUrl": "https://www.otaru-orgel.co.jp/craft-experience/movement"
+                    },
+                    {
+                      "name": "Music-box and glass-craft workshops at You-kobo (prices vary; reservation required)",
+                      "sourceUrl": "https://www.otaru-orgel.co.jp/craft-experience"
+                    },
+                    {
+                      "name": "Music boxes and other shop purchases (prices vary)",
+                      "sourceUrl": "https://www.otaru-orgel.co.jp/shop"
+                    }
+                  ]
+                },
+                "localTransport": {
+                  "kind": "verified_walking",
+                  "walkingEvidence": "Official Otaru Orgel Doh information page states the main hall is about 5 minutes on foot from JR Minami-Otaru Station (オルゴール堂本館はJR南小樽駅から徒歩約5分).",
+                  "walkingMinutes": 5,
+                  "sourceUrls": [
+                    "https://www.otaru-orgel.co.jp/otaru-information",
+                    "https://otaru.gr.jp/shop/orgel-doh-mainbuilding"
+                  ],
+                  "checkedAt": "2026-12-17",
+                  "reviewIntervalMonths": 12
+                },
+                "relationships": {
+                  "parentDestinationId": "otaru-city",
+                  "nearbyDestinationIds": [
+                    "otaru-city",
+                    "sakaimachi-street",
+                    "otaru-canal"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-17",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-17",
+                  "freshness": "current",
+                  "changeSummary": "KAI-521: added Otaru Music Box Museum Main Building as an Otaru City indoor craft/shop sight with verified hours, year-end exceptions, free-entry scope, separate paid workshops and walking access.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://www.otaru-orgel.co.jp/",
+                      "title": "Otaru Orgel Doh official site",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.otaru-orgel.co.jp/shop",
+                      "title": "Otaru Orgel Doh: shop list and main hall hours",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.otaru-orgel.co.jp/floorguide",
+                      "title": "Otaru Orgel Doh: main hall floor guide",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.otaru-orgel.co.jp/otaru-information",
+                      "title": "Otaru Orgel Doh: Otaru tourist information and access",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.otaru-orgel.co.jp/craft-experience",
+                      "title": "Otaru Orgel Doh: craft experience",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.otaru-orgel.co.jp/information/21997.html",
+                      "title": "Otaru Orgel Doh: New Year holiday opening hours",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://otaru.gr.jp/shop/orgel-doh-mainbuilding",
+                      "title": "Otaru Tourism Association: Otaru Orgel Doh Main Hall",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A8%BD%E3%82%AA%E3%83%AB%E3%82%B4%E3%83%BC%E3%83%AB%E5%A0%82",
+                      "title": "Japanese Wikipedia: 小樽オルゴール堂",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://commons.wikimedia.org/wiki/File:Otaru_Music_Box_Museum_2014.jpg",
+                      "title": "Wikimedia Commons: Otaru Music Box Museum",
+                      "accessedAt": "2026-12-17"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://www.otaru-orgel.co.jp/floorguide",
+                        "title": "Otaru Orgel Doh: main hall floor guide",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.otaru-orgel.co.jp/shop",
+                        "title": "Otaru Orgel Doh: shop list and main hall hours",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://www.otaru-orgel.co.jp/shop",
+                        "title": "Otaru Orgel Doh: shop list and main hall hours",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.otaru-orgel.co.jp/information/21997.html",
+                        "title": "Otaru Orgel Doh: New Year holiday opening hours",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.otaru-orgel.co.jp/craft-experience",
+                        "title": "Otaru Orgel Doh: craft experience",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.otaru-orgel.co.jp/otaru-information",
+                        "title": "Otaru Orgel Doh: Otaru tourist information and access",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://www.otaru-orgel.co.jp/shop",
+                        "title": "Otaru Orgel Doh: shop list and main hall hours",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.otaru-orgel.co.jp/information/21997.html",
+                        "title": "Otaru Orgel Doh: New Year holiday opening hours",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://www.otaru-orgel.co.jp/shop",
+                        "title": "Otaru Orgel Doh: shop list and main hall hours",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.otaru-orgel.co.jp/floorguide",
+                        "title": "Otaru Orgel Doh: main hall floor guide",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.otaru-orgel.co.jp/craft-experience",
+                        "title": "Otaru Orgel Doh: craft experience",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "official",
+                        "url": "https://www.otaru-orgel.co.jp/shop",
+                        "title": "Otaru Orgel Doh: shop list (address)",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "localTransport": [
+                      {
+                        "type": "official",
+                        "url": "https://www.otaru-orgel.co.jp/otaru-information",
+                        "title": "Otaru Orgel Doh: Otaru tourist information and access",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://otaru.gr.jp/shop/orgel-doh-mainbuilding",
+                        "title": "Otaru Tourism Association: Otaru Orgel Doh Main Hall",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.1,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1168
+            }
+          ]
+        },
+        {
+          "id": "asahiyama-zoo",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "asahiyama-zoo",
+                "name": "Asahiyama Zoo",
+                "nameJa": "旭山動物園",
+                "aliases": [
+                  "旭山動物園",
+                  "あさひやまどうぶつえん",
+                  "Asahiyama Dobutsuen",
+                  "Asahikawa City Asahiyama Zoo",
+                  "旭川市旭山動物園"
+                ],
+                "prefecture": "Hokkaido",
+                "region": "Hokkaido",
+                "kind": "zoo",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Hokkaido:asahikawa",
+                "coordinates": {
+                  "lat": 43.768051,
+                  "lng": 142.479782
+                },
+                "categories": [
+                  "Zoo",
+                  "Family",
+                  "Nature",
+                  "Photography",
+                  "Winter"
+                ],
+                "tags": [
+                  "Asahiyama Zoo",
+                  "旭山動物園",
+                  "Asahikawa",
+                  "Hokkaido",
+                  "Zoo",
+                  "Penguin",
+                  "Polar Bear",
+                  "Family",
+                  "Winter"
+                ],
+                "description": "Japan's northernmost zoo, set on the hills of Asahikawa and known for close-up behavioural exhibits such as the winter penguin walk, polar bears and seals seen through transparent tunnels.",
+                "highlights": [
+                  "Winter penguin walk and close-up exhibits for polar bears, seals and red pandas",
+                  "Seasonal hours: 09:30–17:15 in summer and 10:30–15:30 in winter (last entry 30 minutes before closing)",
+                  "About 40 minutes by direct bus from JR Asahikawa Station bus stop 6"
+                ],
+                "notes": "Opening hours vary by season. For the posted 2026–27 schedule the zoo is open 10:30–15:30 (last entry 15:00) from January 2 to April 7 and from November 11 to December 29, and 09:30–17:15 (last entry 16:00) from April 29 to October 15 and 09:30–16:30 from October 16 to November 3; it is closed December 30–January 1 and during the spring changeover (check the current opening calendar). Special evening openings are scheduled around February and mid-August; check current dates. General adult admission is ¥1,000 (junior high school and younger free); a revision to ¥1,400 for adults is scheduled from April 29, 2029. From JR Asahikawa Station bus stop 6, Asahikawa Electric Railway route 41/47 buses take about 40 minutes to the zoo and cost ¥670 one way for adults (¥340 for children, revised September 1, 2026), roughly every 30 minutes. On the posted 2026–27 winter timetable the last zoo-to-station bus departs at 16:10 and service is less frequent than summer, so check the current timetable for the return trip. Winter paths can be icy and snowy, some outdoor areas close in winter, and the west gate paid parking is free during the winter opening season. Free parking is available at the main and east gates.",
+                "notesJa": "開園時間は季節により異なります。2026〜27年度の案内では、1月2日〜4月7日と11月11日〜12月29日は10:30〜15:30（最終入園15:00）、4月29日〜10月15日は9:30〜17:15（最終入園16:00）、10月16日〜11月3日は9:30〜16:30（最終入園16:00）です。12月30日〜1月1日と春の入れ替え期間は休園します（最新の開園カレンダーを確認）。2月と8月中旬前後には特別開園が予定される年があるため日程を確認してください。一般入園料は大人1,000円（中学生以下無料）で、2029年4月29日から大人1,400円に改定予定です。JR旭川駅前バス乗り場6番から旭川電気軌道41・47番線で約40分、大人片道670円（小児340円、2026年9月1日改定）、おおむね30分間隔です。2026〜27年度冬期時刻表の動物園発最終便は16:10で夏期より本数が少ないため、帰りの便を最新時刻表で確認してください。冬は園内が凍結・積雪しやすく、一部の屋外広場は閉鎖されます。冬期開園中は西門有料駐車場が無料で、正門・東門の無料駐車場もあります。",
+                "parking": "Free on-site parking at the main gate (about 200 cars) and east gate (about 300 cars); private free and paid lots around the main and west gates total about 1,100 cars, with paid lots capped at ¥500 per day. The west gate paid lot is free during the winter opening season (November 11–April 7).",
+                "parkingJa": "正門約200台・東門約300台の無料駐車場あり。正門・西門周辺の民間無料・有料駐車場は合わせて約1,100台（有料は1日上限500円）。冬期開園期間（11月11日〜4月7日）は西門有料駐車場が無料です。",
+                "openingHours": "Winter 10:30–15:30 (last entry 15:00); summer 09:30–17:15 (last entry 16:00); October 16–November 3 09:30–16:30 (last entry 16:00). Closed December 30–January 1 and seasonal changeover days; check the official opening calendar. Special evening openings vary by year.",
+                "openingHoursJa": "冬期10:30〜15:30（最終入園15:00）、夏期9:30〜17:15（最終入園16:00）、10月16日〜11月3日は9:30〜16:30（最終入園16:00）。12月30日〜1月1日と季節の入れ替え期間は休園。最新の開園カレンダーを確認してください。特別開園の日程は年により異なります。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/event/event.html"
+                },
+                "content": {
+                  "en": {
+                    "name": "Asahiyama Zoo",
+                    "description": "Japan's northernmost zoo, set on the hills of Asahikawa and known for close-up behavioural exhibits such as the winter penguin walk, polar bears and seals seen through transparent tunnels.",
+                    "highlights": [
+                      "Winter penguin walk and close-up exhibits for polar bears, seals and red pandas",
+                      "Seasonal hours: 09:30–17:15 in summer and 10:30–15:30 in winter (last entry 30 minutes before closing)",
+                      "About 40 minutes by direct bus from JR Asahikawa Station bus stop 6"
+                    ],
+                    "notes": "Opening hours vary by season. For the posted 2026–27 schedule the zoo is open 10:30–15:30 (last entry 15:00) from January 2 to April 7 and from November 11 to December 29, and 09:30–17:15 (last entry 16:00) from April 29 to October 15 and 09:30–16:30 from October 16 to November 3; it is closed December 30–January 1 and during the spring changeover (check the current opening calendar). Special evening openings are scheduled around February and mid-August; check current dates. General adult admission is ¥1,000 (junior high school and younger free); a revision to ¥1,400 for adults is scheduled from April 29, 2029. From JR Asahikawa Station bus stop 6, Asahikawa Electric Railway route 41/47 buses take about 40 minutes to the zoo and cost ¥670 one way for adults (¥340 for children, revised September 1, 2026), roughly every 30 minutes. On the posted 2026–27 winter timetable the last zoo-to-station bus departs at 16:10 and service is less frequent than summer, so check the current timetable for the return trip. Winter paths can be icy and snowy, some outdoor areas close in winter, and the west gate paid parking is free during the winter opening season. Free parking is available at the main and east gates.",
+                    "parking": "Free on-site parking at the main gate (about 200 cars) and east gate (about 300 cars); private free and paid lots around the main and west gates total about 1,100 cars, with paid lots capped at ¥500 per day. The west gate paid lot is free during the winter opening season (November 11–April 7).",
+                    "openingHours": "Winter 10:30–15:30 (last entry 15:00); summer 09:30–17:15 (last entry 16:00); October 16–November 3 09:30–16:30 (last entry 16:00). Closed December 30–January 1 and seasonal changeover days; check the official opening calendar. Special evening openings vary by year."
+                  },
+                  "ja": {
+                    "name": "旭山動物園",
+                    "description": "旭川の丘に位置する日本最北の動物園。冬のペンギンの散歩や、ホッキョクグマ・アザラシを間近で見られる透明トンネルなど、動物の行動を引き出す展示で知られています。",
+                    "highlights": [
+                      "冬のペンギンの散歩と、ホッキョクグマ・アザラシ・レッサーパンダなどの近接展示",
+                      "季節ごとの開園時間は夏期9:30〜17:15、冬期10:30〜15:30（最終入園は閉園30分前）",
+                      "JR旭川駅前バス乗り場6番から直行バスで約40分"
+                    ],
+                    "notes": "開園時間は季節により異なります。2026〜27年度の案内では、1月2日〜4月7日と11月11日〜12月29日は10:30〜15:30（最終入園15:00）、4月29日〜10月15日は9:30〜17:15（最終入園16:00）、10月16日〜11月3日は9:30〜16:30（最終入園16:00）です。12月30日〜1月1日と春の入れ替え期間は休園します（最新の開園カレンダーを確認）。2月と8月中旬前後には特別開園が予定される年があるため日程を確認してください。一般入園料は大人1,000円（中学生以下無料）で、2029年4月29日から大人1,400円に改定予定です。JR旭川駅前バス乗り場6番から旭川電気軌道41・47番線で約40分、大人片道670円（小児340円、2026年9月1日改定）、おおむね30分間隔です。2026〜27年度冬期時刻表の動物園発最終便は16:10で夏期より本数が少ないため、帰りの便を最新時刻表で確認してください。冬は園内が凍結・積雪しやすく、一部の屋外広場は閉鎖されます。冬期開園中は西門有料駐車場が無料で、正門・東門の無料駐車場もあります。",
+                    "parking": "正門約200台・東門約300台の無料駐車場あり。正門・西門周辺の民間無料・有料駐車場は合わせて約1,100台（有料は1日上限500円）。冬期開園期間（11月11日〜4月7日）は西門有料駐車場が無料です。",
+                    "openingHours": "冬期10:30〜15:30（最終入園15:00）、夏期9:30〜17:15（最終入園16:00）、10月16日〜11月3日は9:30〜16:30（最終入園16:00）。12月30日〜1月1日と季節の入れ替え期間は休園。最新の開園カレンダーを確認してください。特別開園の日程は年により異なります。"
+                  }
+                },
+                "officialWebsite": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Asahiyama_zoo_entrance.jpg/1280px-Asahiyama_zoo_entrance.jpg",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Asahiyama_zoo_entrance.jpg/1280px-Asahiyama_zoo_entrance.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY-SA 3.0",
+                  "attribution": "欅 (Keyaki), CC BY-SA 3.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asahiyama_zoo_entrance.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 3,
+                  "max": 5
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for viewing the main animal houses and shows; winter visits are shorter because the zoo closes at 15:30."
+                },
+                "walkingMin": 180,
+                "walkingIntensity": "high",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for walking between animal houses across the hillside zoo grounds."
+                },
+                "indoorPercent": 10,
+                "comfort": {
+                  "heatTolerance": 6,
+                  "rainFriendly": 5,
+                  "walkingIntensity": 6
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for a large outdoor hillside zoo with several indoor houses but long walks between exhibits."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "moderate",
+                "ratings": {
+                  "overall": 9.2,
+                  "couple": 9,
+                  "summer": 8.9,
+                  "winter": 9.4,
+                  "rain": 6.9,
+                  "food": 7.6,
+                  "photography": 9.3,
+                  "relaxation": 8.5,
+                  "value": 9,
+                  "uniqueness": 9.4
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8.8,
+                  "summer": 9.1,
+                  "autumn": 8.9,
+                  "winter": 9.2
+                },
+                "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+                "bestSeason": "All Year",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Open year-round on a seasonal schedule; winter offers the penguin walk and snow scenes, while late spring and summer bring young animals and longer hours."
+                },
+                "status": "published",
+                "addedAt": "2026-12-17",
+                "admission": {
+                  "state": "verified_paid",
+                  "provenance": "verified_source",
+                  "cost": {
+                    "kind": "bounded",
+                    "min": 1000,
+                    "max": 1000
+                  },
+                  "scope": "general_entry",
+                  "basis": "Official Asahiyama Zoo admission page: ordinary adult one-time admission ¥1,000; junior high school students and younger free. A scheduled revision raises adult admission to ¥1,400 from April 29, 2029. Web/convenience tickets, annual passport (¥1,400) and group rates are separate products.",
+                  "sourceUrls": [
+                    "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d052849.html",
+                    "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d084291.html"
+                  ],
+                  "checkedAt": "2026-12-17",
+                  "reviewIntervalMonths": 12
+                },
+                "localTransport": {
+                  "kind": "verified_required_access",
+                  "access": "bus",
+                  "fare": [670, 670],
+                  "fareBasis": "one_way",
+                  "coverage": "all_required_access",
+                  "segmentNotes": "JR Asahikawa Station bus stop 6 to Asahiyama Zoo via Asahikawa Electric Railway route 41/47, about 40 minutes; child one-way fare ¥340.",
+                  "basis": "Official zoo access page and Asahikawa Electric Railway 2026–27 winter timetable state route 41/47 buses from JR Asahikawa Station bus stop 6 take about 40 minutes to Asahiyama Zoo and cost ¥670 one way for adults (¥340 for children, revised September 1, 2026); buses run roughly every 30 minutes. The posted winter timetable's last zoo departure is 16:10.",
+                  "sourceUrls": [
+                    "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d053767.html",
+                    "https://www.asahikawa-denkikidou.jp/schedule/zoo-airport-timetable/"
+                  ],
+                  "checkedAt": "2026-12-17",
+                  "reviewIntervalMonths": 12
+                },
+                "relationships": {
+                  "parentDestinationId": "asahikawa-city",
+                  "nearbyDestinationIds": [
+                    "asahikawa-city",
+                    "ueno-farm",
+                    "biei-town",
+                    "blue-pond"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-17",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-17",
+                  "freshness": "current",
+                  "changeSummary": "KAI-522: added Asahiyama Zoo as an Asahikawa City family/zoo sight with verified seasonal hours, current adult admission, bus fare/access and winter return caveats.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/",
+                      "title": "Asahikawa City: Asahiyama Zoo official site",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d052849.html",
+                      "title": "Asahiyama Zoo: opening periods, admission and tickets",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d053767.html",
+                      "title": "Asahiyama Zoo: access and parking",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/event/event.html",
+                      "title": "Asahiyama Zoo: event and opening calendar",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d082799.html",
+                      "title": "Asahiyama Zoo: 2026 winter opening notice",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d084291.html",
+                      "title": "Asahiyama Zoo: scheduled admission revision notice",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.asahikawa-denkikidou.jp/schedule/zoo-airport-timetable/",
+                      "title": "Asahikawa Electric Railway: JR Asahikawa Station–Asahiyama Zoo timetable",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E6%97%AD%E5%B7%9D%E5%B8%82%E6%97%AD%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92",
+                      "title": "Japanese Wikipedia: 旭川市旭山動物園",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://commons.wikimedia.org/wiki/File:Asahiyama_zoo_entrance.jpg",
+                      "title": "Wikimedia Commons: Asahiyama Zoo entrance",
+                      "accessedAt": "2026-12-17"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/",
+                        "title": "Asahikawa City: Asahiyama Zoo official site",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d082799.html",
+                        "title": "Asahiyama Zoo: 2026 winter opening notice",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d052849.html",
+                        "title": "Asahiyama Zoo: opening periods, admission and tickets",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d053767.html",
+                        "title": "Asahiyama Zoo: access and parking",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/event/event.html",
+                        "title": "Asahiyama Zoo: event and opening calendar",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d082799.html",
+                        "title": "Asahiyama Zoo: 2026 winter opening notice",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d084291.html",
+                        "title": "Asahiyama Zoo: scheduled admission revision notice",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.asahikawa-denkikidou.jp/schedule/zoo-airport-timetable/",
+                        "title": "Asahikawa Electric Railway: JR Asahikawa Station–Asahiyama Zoo timetable",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/event/event.html",
+                        "title": "Asahiyama Zoo: event and opening calendar",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d082799.html",
+                        "title": "Asahiyama Zoo: 2026 winter opening notice",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d052849.html",
+                        "title": "Asahiyama Zoo: opening periods, admission and tickets",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d084291.html",
+                        "title": "Asahiyama Zoo: scheduled admission revision notice",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "official",
+                        "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d053767.html",
+                        "title": "Asahiyama Zoo: access (location)",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "localTransport": [
+                      {
+                        "type": "official",
+                        "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d053767.html",
+                        "title": "Asahiyama Zoo: access and parking",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.asahikawa-denkikidou.jp/schedule/zoo-airport-timetable/",
+                        "title": "Asahikawa Electric Railway: JR Asahikawa Station–Asahiyama Zoo timetable",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.1,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1169
+            }
+          ]
+        },
+        {
+          "id": "ueno-farm",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "ueno-farm",
+                "name": "Ueno Farm",
+                "nameJa": "上野ファーム",
+                "aliases": [
+                  "上野ファーム",
+                  "うえのふぁーむ",
+                  "Ueno Farm Garden",
+                  "北海道ガーデン 上野ファーム"
+                ],
+                "prefecture": "Hokkaido",
+                "region": "Hokkaido",
+                "kind": "garden",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "notable",
+                "municipalityId": "Hokkaido:asahikawa",
+                "coordinates": {
+                  "lat": 43.808333,
+                  "lng": 142.48575
+                },
+                "categories": ["Garden", "Nature", "Photography", "Walking"],
+                "tags": [
+                  "Ueno Farm",
+                  "上野ファーム",
+                  "Asahikawa",
+                  "Hokkaido",
+                  "Garden",
+                  "Hokkaido Garden",
+                  "Flower Garden",
+                  "Mother's Garden"
+                ],
+                "description": "A hillside garden in Asahikawa's Nagayama district, started by a farming family around its rice fields and now known for its 'Hokkaido Garden' style of hardy perennials, winding paths and seasonal flower borders at the foot of Mt. Ite-yama.",
+                "highlights": [
+                  "Hillside 'Hokkaido Garden' with hardy perennials and winding paths around a former farm",
+                  "Seasonal garden opening from late April to mid-October, with peak summer blooms",
+                  "Garden shop and NAYA Cafe on site (cafe closed outside the garden season)"
+                ],
+                "notes": "The garden is seasonal: the 2026 season has ended, and the official homepage notice gives the next garden opening period as April 23 to October 17 (2027); hours are 10:00–17:00 during the opening period and the garden is closed in winter. General adult admission is ¥1,200 (junior high school students ¥500; elementary school and younger free; high school students pay the adult rate); groups of 10 or more receive a discount, an annual garden passport is ¥1,500, and advance online e-tickets are discounted (they do not replace the on-site ordinary price). The garden is open daily during its season; NAYA Cafe keeps the same seasonal dates. From JR Asahikawa Station, Dohoku Bus route 69 (Ueno Farm line) runs only three services a day during the garden season to the Ueno Farm stop, and the nearest city bus stop from the station is Ichijo 8-chome (stop 18 near Feel); the official access page warns that buses are few and recommends checking the return timetable in advance. No bus fare or walking time is listed on the official access page. Pets are not allowed except assistance dogs, and drone photography is prohibited.",
+                "notesJa": "庭は季節営業です。2026年度の営業は終了し、公式ホームページのお知らせでは次回の公開期間は4月23日〜10月17日（2027年）と案内されています。公開期間中の時間は10:00〜17:00で、冬期は休園します。一般大人入園料は1,200円（中学生500円、小学生以下無料、高校生以上は大人料金）。10名以上は団体割引、年間ガーデンパスポートは1,500円、前売り電子チケットは割引価格で購入できます（当日料金の代替ではありません）。公開期間中は無休で、NAYAカフェも同じ季節営業です。JR旭川駅から道北バス69番「上野ファーム線」が公開期間中に1日3本だけ上野ファーム停留所まで運行し、駅に近い市街地の停留所は1条8丁目（フィール前・18番のりば）です。公式アクセスページは本数が少ないため帰りの時刻を事前に確認するよう注意しており、バス運賃や徒歩時間の記載はありません。盲導犬・介助犬を除きペットの入園はできず、ドローン撮影も禁止されています。",
+                "openingHours": "Garden open 10:00–17:00 during its seasonal opening period; closed outside the season. The 2026 season has ended; the official homepage notice gives the next season as April 23–October 17 (2027); check the official site for current dates and hours.",
+                "openingHoursJa": "公開期間中は10:00〜17:00、期間外は休園。2026年度の営業は終了し、公式ホームページでは次回の公開期間を4月23日〜10月17日（2027年）と案内しています。最新の日程・時間は公式サイトで確認してください。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://uenofarm.net/home/"
+                },
+                "content": {
+                  "en": {
+                    "name": "Ueno Farm",
+                    "description": "A hillside garden in Asahikawa's Nagayama district, started by a farming family around its rice fields and now known for its 'Hokkaido Garden' style of hardy perennials, winding paths and seasonal flower borders at the foot of Mt. Ite-yama.",
+                    "highlights": [
+                      "Hillside 'Hokkaido Garden' with hardy perennials and winding paths around a former farm",
+                      "Seasonal garden opening from late April to mid-October, with peak summer blooms",
+                      "Garden shop and NAYA Cafe on site (cafe closed outside the garden season)"
+                    ],
+                    "notes": "The garden is seasonal: the 2026 season has ended, and the official homepage notice gives the next garden opening period as April 23 to October 17 (2027); hours are 10:00–17:00 during the opening period and the garden is closed in winter. General adult admission is ¥1,200 (junior high school students ¥500; elementary school and younger free; high school students pay the adult rate); groups of 10 or more receive a discount, an annual garden passport is ¥1,500, and advance online e-tickets are discounted (they do not replace the on-site ordinary price). The garden is open daily during its season; NAYA Cafe keeps the same seasonal dates. From JR Asahikawa Station, Dohoku Bus route 69 (Ueno Farm line) runs only three services a day during the garden season to the Ueno Farm stop, and the nearest city bus stop from the station is Ichijo 8-chome (stop 18 near Feel); the official access page warns that buses are few and recommends checking the return timetable in advance. No bus fare or walking time is listed on the official access page. Pets are not allowed except assistance dogs, and drone photography is prohibited.",
+                    "openingHours": "Garden open 10:00–17:00 during its seasonal opening period; closed outside the season. The 2026 season has ended; the official homepage notice gives the next season as April 23–October 17 (2027); check the official site for current dates and hours."
+                  },
+                  "ja": {
+                    "name": "上野ファーム",
+                    "description": "旭川市永山町の射的山のふもとにある丘陵の庭園。米農家から始まった庭で、宿根草を中心とした「北海道ガーデン」のスタイルと、季節の花が咲く曲がりくねった小道が魅力です。",
+                    "highlights": [
+                      "かつての農場を生かした、宿根草と小道が続く丘陵の「北海道ガーデン」",
+                      "4月下旬〜10月中旬の季節公開で、夏に見ごろを迎える花々",
+                      "ガーデンショップとNAYAカフェを併設（カフェは庭の季節営業に合わせて営業）"
+                    ],
+                    "notes": "庭は季節営業です。2026年度の営業は終了し、公式ホームページのお知らせでは次回の公開期間は4月23日〜10月17日（2027年）と案内されています。公開期間中の時間は10:00〜17:00で、冬期は休園します。一般大人入園料は1,200円（中学生500円、小学生以下無料、高校生以上は大人料金）。10名以上は団体割引、年間ガーデンパスポートは1,500円、前売り電子チケットは割引価格で購入できます（当日料金の代替ではありません）。公開期間中は無休で、NAYAカフェも同じ季節営業です。JR旭川駅から道北バス69番「上野ファーム線」が公開期間中に1日3本だけ上野ファーム停留所まで運行し、駅に近い市街地の停留所は1条8丁目（フィール前・18番のりば）です。公式アクセスページは本数が少ないため帰りの時刻を事前に確認するよう注意しており、バス運賃や徒歩時間の記載はありません。盲導犬・介助犬を除きペットの入園はできず、ドローン撮影も禁止されています。",
+                    "openingHours": "公開期間中は10:00〜17:00、期間外は休園。2026年度の営業は終了し、公式ホームページでは次回の公開期間を4月23日〜10月17日（2027年）と案内しています。最新の日程・時間は公式サイトで確認してください。"
+                  }
+                },
+                "officialWebsite": "https://uenofarm.net/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Ueno_Farm_%2818875643704%29.jpg/1280px-Ueno_Farm_%2818875643704%29.jpg",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Ueno_Farm_%2818875643704%29.jpg/1280px-Ueno_Farm_%2818875643704%29.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY 2.0",
+                  "attribution": "Nao Iizuka, CC BY 2.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ueno_Farm_(18875643704).jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1,
+                  "max": 2.5
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for walking the garden paths, garden shop and cafe."
+                },
+                "walkingMin": 60,
+                "walkingIntensity": "medium",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for strolling the hillside garden paths."
+                },
+                "indoorPercent": 5,
+                "comfort": {
+                  "heatTolerance": 7,
+                  "rainFriendly": 4,
+                  "walkingIntensity": 3
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for an exposed hillside garden with a cafe and shop but mostly outdoor paths."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "high",
+                "ratings": {
+                  "overall": 8.7,
+                  "couple": 9.1,
+                  "summer": 9.2,
+                  "winter": 5,
+                  "rain": 5.8,
+                  "food": 7.7,
+                  "photography": 9.2,
+                  "relaxation": 8.9,
+                  "value": 8.6,
+                  "uniqueness": 8.8
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8.4,
+                  "summer": 9.6,
+                  "autumn": 8.2,
+                  "winter": 2.5
+                },
+                "bestMonths": [6, 7, 8, 9],
+                "bestSeason": "Summer",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Seasonal garden open late April to mid-October, with peak summer blooms; closed in winter."
+                },
+                "status": "published",
+                "addedAt": "2026-12-17",
+                "admission": {
+                  "state": "verified_paid",
+                  "provenance": "verified_source",
+                  "cost": {
+                    "kind": "bounded",
+                    "min": 1200,
+                    "max": 1200
+                  },
+                  "scope": "general_entry",
+                  "basis": "Official Ueno Farm garden guidance lists ordinary adult admission at ¥1,200 (high school students and older at the adult rate; junior high school ¥500; elementary school and younger free); group discount adult ¥1,000 for groups of 10 or more; advance online e-ticket adult ¥1,080 is a separate pre-purchase option. The garden is seasonal and the 2026 season has ended; this is the posted 2026 ordinary price, so confirm the next season's rate before visiting.",
+                  "sourceUrls": [
+                    "https://uenofarm.net/%E5%96%B6%E6%A5%AD%E6%A1%88%E5%86%85/",
+                    "https://uenofarm.net/home/",
+                    "https://uenofarm.net/%E5%89%8D%E5%A3%B2%E3%82%8A%E9%9B%BB%E5%AD%90%E3%83%81%E3%82%B1%E3%83%83%E3%83%88/"
+                  ],
+                  "checkedAt": "2026-12-17",
+                  "reviewIntervalMonths": 6
+                },
+                "localTransport": {
+                  "kind": "unavailable",
+                  "reason": "other",
+                  "detail": "From JR Asahikawa Station, Dohoku Bus route 69 (Ueno Farm line) runs three services a day during the garden season to the Ueno Farm stop; the nearest city bus stop from the station is Ichijo 8-chome (stop 18 near Feel). The official access page warns that buses are few and to check return times in advance, and it does not state bus fares or walking time, so no numeric local-transport fact is stored.",
+                  "sourceUrls": [
+                    "https://uenofarm.net/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/"
+                  ]
+                },
+                "relationships": {
+                  "parentDestinationId": "asahikawa-city",
+                  "nearbyDestinationIds": [
+                    "asahikawa-city",
+                    "asahiyama-zoo",
+                    "biei-town",
+                    "blue-pond"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-17",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-17",
+                  "freshness": "current",
+                  "changeSummary": "KAI-522: added Ueno Farm as an Asahikawa City seasonal garden with verified hours, opening-season notice, ordinary adult admission, separate advance tickets and bus access caveats.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://uenofarm.net/",
+                      "title": "Ueno Farm official site",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://uenofarm.net/home/",
+                      "title": "Ueno Farm: homepage and next-season notice",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://uenofarm.net/%E5%96%B6%E6%A5%AD%E6%A1%88%E5%86%85/",
+                      "title": "Ueno Farm: garden business guide (hours and admission)",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://uenofarm.net/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/",
+                      "title": "Ueno Farm: access",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://uenofarm.net/%E5%89%8D%E5%A3%B2%E3%82%8A%E9%9B%BB%E5%AD%90%E3%83%81%E3%82%B1%E3%83%83%E3%83%88/",
+                      "title": "Ueno Farm: advance e-tickets",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://uenofarm.net/%E4%B8%8A%E9%87%8E%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%81%AE%E5%BA%AD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6new/",
+                      "title": "Ueno Farm: about the garden",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0",
+                      "title": "Japanese Wikipedia: 上野ファーム",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://commons.wikimedia.org/wiki/File:Ueno_Farm_(18875643704).jpg",
+                      "title": "Wikimedia Commons: Ueno Farm",
+                      "accessedAt": "2026-12-17"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://uenofarm.net/%E4%B8%8A%E9%87%8E%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%81%AE%E5%BA%AD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6new/",
+                        "title": "Ueno Farm: about the garden",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://uenofarm.net/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/",
+                        "title": "Ueno Farm: access",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://uenofarm.net/home/",
+                        "title": "Ueno Farm: homepage and next-season notice",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://uenofarm.net/%E5%96%B6%E6%A5%AD%E6%A1%88%E5%86%85/",
+                        "title": "Ueno Farm: garden business guide (hours and admission)",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://uenofarm.net/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/",
+                        "title": "Ueno Farm: access",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://uenofarm.net/%E5%89%8D%E5%A3%B2%E3%82%8A%E9%9B%BB%E5%AD%90%E3%83%81%E3%82%B1%E3%83%83%E3%83%88/",
+                        "title": "Ueno Farm: advance e-tickets",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://uenofarm.net/home/",
+                        "title": "Ueno Farm: homepage and next-season notice",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://uenofarm.net/%E5%96%B6%E6%A5%AD%E6%A1%88%E5%86%85/",
+                        "title": "Ueno Farm: garden business guide (hours and admission)",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://uenofarm.net/%E5%96%B6%E6%A5%AD%E6%A1%88%E5%86%85/",
+                        "title": "Ueno Farm: garden business guide (hours and admission)",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://uenofarm.net/%E5%89%8D%E5%A3%B2%E3%82%8A%E9%9B%BB%E5%AD%90%E3%83%81%E3%82%B1%E3%83%83%E3%83%88/",
+                        "title": "Ueno Farm: advance e-tickets",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "official",
+                        "url": "https://uenofarm.net/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/",
+                        "title": "Ueno Farm: access (address and map)",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "localTransport": [
+                      {
+                        "type": "official",
+                        "url": "https://uenofarm.net/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/",
+                        "title": "Ueno Farm: access",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 6.2,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1170
+            }
+          ]
+        },
+        {
+          "id": "blue-pond",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "blue-pond",
+                "name": "Blue Pond",
+                "nameJa": "白金青い池",
+                "aliases": [
+                  "白金青い池",
+                  "青い池",
+                  "あおいいけ",
+                  "Shirogane Blue Pond",
+                  "Biei Blue Pond",
+                  "白金青い池（美瑛町）"
+                ],
+                "prefecture": "Hokkaido",
+                "region": "Hokkaido",
+                "kind": "lake",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Hokkaido:biei",
+                "coordinates": {
+                  "lat": 43.493583,
+                  "lng": 142.614028
+                },
+                "categories": [
+                  "Scenery",
+                  "Nature",
+                  "Photography",
+                  "Lake",
+                  "Walking"
+                ],
+                "tags": [
+                  "Blue Pond",
+                  "白金青い池",
+                  "青い池",
+                  "Biei",
+                  "Hokkaido",
+                  "Lake",
+                  "Biei Blue",
+                  "Shirogane",
+                  "Winter"
+                ],
+                "description": "A striking cobalt-blue pond in Biei's Shirogane district, created as a by-product of erosion-control works on the Biei River, with dead larch trees standing in the water and a colour that shifts with weather and season.",
+                "highlights": [
+                  "Cobalt-blue water with standing dead larches against the Biei hills",
+                  "Seasonal colour shifts: greener in spring snowmelt, light blue in early summer, autumn foliage and a frozen snow-covered surface in winter",
+                  "Roadside walking paths and designated viewpoints; paid parking and bus access"
+                ],
+                "notes": "The pond is an open viewing area with no admission ticket; the adjacent paid parking lot is separate. Current posted parking rates effective July 1, 2026 are ¥1,000 for an ordinary car, ¥300 for a motorcycle and ¥6,000 for a large vehicle over 6 metres (free for Biei residents and some local operators). Parking hours are posted as 07:00–19:00 from April 23 to October 21 and 08:00–21:30 from October 22 to April 21 (2026–27 schedule). Access is about 20 minutes by car or Dohoku Bus from JR Biei Station; bus service and fares are not stored here. The water is less blue after spring snowmelt or heavy rain, and in winter the pond freezes and snow covers the surface, so the blue water cannot be seen. A winter illumination program runs on posted dated periods (2026–27: October 22 to April 21, sunset–21:00), with cancellations in bad weather and extended hours over New Year; treat the illumination as a seasonal event and check current dates. Do not enter the pond, stay on designated paths, and expect congestion on sunny afternoons (13:00–15:00).",
+                "notesJa": "池は入場料のない見学エリアで、隣接する有料駐車場は別料金です。2026年7月1日からの駐車料金は普通自動車1,000円、二輪300円、全長6m以上の大型車6,000円（美瑛町民や一部の町内事業者などは免除）。駐車場の利用時間は4月23日〜10月21日が7:00〜19:00、10月22日〜4月21日が8:00〜21:30（2026〜27年度の案内）。JR美瑛駅から車または道北バスで約20分ですが、バスの運行・運賃はここには保存していません。雪解けの春や大雨の後は水が濁ったり青く見えないことがあり、冬は池が凍結して雪に覆われるため青い水面は見られません。冬のライトアップは期間限定の催しで、2026〜27年度は10月22日〜4月21日の日没〜21:00（悪天候時中止、年末年始は延長あり）と案内されています。最新日程を確認し、池の中に入らず指定の場所から見学してください。晴れた日の13:00〜15:00は特に混雑します。",
+                "parking": "Paid lot adjacent (220 cars, 20 large vehicles); current posted rates from July 1, 2026: motorcycle ¥300, ordinary car ¥1,000, large vehicle over 6 m ¥6,000 per visit; free for Biei residents and certain local operators. Hours 07:00–19:00 (April 23–October 21) and 08:00–21:30 (October 22–April 21) on the posted 2026–27 schedule.",
+                "parkingJa": "隣接する有料駐車場（普通車220台・大型車20台）。2026年7月1日からの料金は二輪300円、普通自動車1,000円、全長6m超の大型車6,000円（美瑛町民・一部町内事業者などは免除）。2026〜27年度の利用時間は4月23日〜10月21日が7:00〜19:00、10月22日〜4月21日が8:00〜21:30。",
+                "openingHours": "Open to view year-round; no gate hours stated. Paid parking: 07:00–19:00 (posted April 23–October 21 period) and 08:00–21:30 (posted October 22–April 21 period). Winter illumination is a dated seasonal program (posted 2026–27: October 22–April 21, sunset–21:00, weather cancellations possible).",
+                "openingHoursJa": "見学は通年可能で、門の開閉時間は案内されていません。有料駐車場は4月23日〜10月21日が7:00〜19:00、10月22日〜4月21日が8:00〜21:30（2026〜27年度案内）。冬のライトアップは期間限定の催しで、2026〜27年度は10月22日〜4月21日の日没〜21:00（悪天候時中止の場合あり）。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://www.town.biei.hokkaido.jp/culture/event/news/bluepondpaidparking.html"
+                },
+                "content": {
+                  "en": {
+                    "name": "Blue Pond",
+                    "description": "A striking cobalt-blue pond in Biei's Shirogane district, created as a by-product of erosion-control works on the Biei River, with dead larch trees standing in the water and a colour that shifts with weather and season.",
+                    "highlights": [
+                      "Cobalt-blue water with standing dead larches against the Biei hills",
+                      "Seasonal colour shifts: greener in spring snowmelt, light blue in early summer, autumn foliage and a frozen snow-covered surface in winter",
+                      "Roadside walking paths and designated viewpoints; paid parking and bus access"
+                    ],
+                    "notes": "The pond is an open viewing area with no admission ticket; the adjacent paid parking lot is separate. Current posted parking rates effective July 1, 2026 are ¥1,000 for an ordinary car, ¥300 for a motorcycle and ¥6,000 for a large vehicle over 6 metres (free for Biei residents and some local operators). Parking hours are posted as 07:00–19:00 from April 23 to October 21 and 08:00–21:30 from October 22 to April 21 (2026–27 schedule). Access is about 20 minutes by car or Dohoku Bus from JR Biei Station; bus service and fares are not stored here. The water is less blue after spring snowmelt or heavy rain, and in winter the pond freezes and snow covers the surface, so the blue water cannot be seen. A winter illumination program runs on posted dated periods (2026–27: October 22 to April 21, sunset–21:00), with cancellations in bad weather and extended hours over New Year; treat the illumination as a seasonal event and check current dates. Do not enter the pond, stay on designated paths, and expect congestion on sunny afternoons (13:00–15:00).",
+                    "parking": "Paid lot adjacent (220 cars, 20 large vehicles); current posted rates from July 1, 2026: motorcycle ¥300, ordinary car ¥1,000, large vehicle over 6 m ¥6,000 per visit; free for Biei residents and certain local operators. Hours 07:00–19:00 (April 23–October 21) and 08:00–21:30 (October 22–April 21) on the posted 2026–27 schedule.",
+                    "openingHours": "Open to view year-round; no gate hours stated. Paid parking: 07:00–19:00 (posted April 23–October 21 period) and 08:00–21:30 (posted October 22–April 21 period). Winter illumination is a dated seasonal program (posted 2026–27: October 22–April 21, sunset–21:00, weather cancellations possible)."
+                  },
+                  "ja": {
+                    "name": "白金青い池",
+                    "description": "美瑛町白金地区にある、鮮やかなコバルトブルーの池。十勝岳の防災工事の際に堰堤にたまった水が青く見えたことから知られ、立ち枯れたカラマツが水面に立つ幻想的な風景と、天候や季節で変わる色合いが魅力です。",
+                    "highlights": [
+                      "青い水面に立ち枯れたカラマツが並ぶ美瑛の丘の風景",
+                      "雪解けの春は緑がかった色、初夏は淡い青、秋は紅葉、冬は凍結して雪に覆われるなど季節で変化",
+                      "遊歩道と指定の見学場所、有料駐車場と路線バスのアクセス"
+                    ],
+                    "notes": "池は入場料のない見学エリアで、隣接する有料駐車場は別料金です。2026年7月1日からの駐車料金は普通自動車1,000円、二輪300円、全長6m以上の大型車6,000円（美瑛町民や一部の町内事業者などは免除）。駐車場の利用時間は4月23日〜10月21日が7:00〜19:00、10月22日〜4月21日が8:00〜21:30（2026〜27年度の案内）。JR美瑛駅から車または道北バスで約20分ですが、バスの運行・運賃はここには保存していません。雪解けの春や大雨の後は水が濁ったり青く見えないことがあり、冬は池が凍結して雪に覆われるため青い水面は見られません。冬のライトアップは期間限定の催しで、2026〜27年度は10月22日〜4月21日の日没〜21:00（悪天候時中止、年末年始は延長あり）と案内されています。最新日程を確認し、池の中に入らず指定の場所から見学してください。晴れた日の13:00〜15:00は特に混雑します。",
+                    "parking": "隣接する有料駐車場（普通車220台・大型車20台）。2026年7月1日からの料金は二輪300円、普通自動車1,000円、全長6m超の大型車6,000円（美瑛町民・一部町内事業者などは免除）。2026〜27年度の利用時間は4月23日〜10月21日が7:00〜19:00、10月22日〜4月21日が8:00〜21:30。",
+                    "openingHours": "見学は通年可能で、門の開閉時間は案内されていません。有料駐車場は4月23日〜10月21日が7:00〜19:00、10月22日〜4月21日が8:00〜21:30（2026〜27年度案内）。冬のライトアップは期間限定の催しで、2026〜27年度は10月22日〜4月21日の日没〜21:00（悪天候時中止の場合あり）。"
+                  }
+                },
+                "officialWebsite": "https://www.biei-hokkaido.jp/ja/shirogane-blue-pond",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Biei_Blue-pond.jpg/1280px-Biei_Blue-pond.jpg",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Biei_Blue-pond.jpg/1280px-Biei_Blue-pond.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY-SA 4.0",
+                  "attribution": "MaedaAkihiko, CC BY-SA 4.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biei_Blue-pond.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 0.5,
+                  "max": 1.5
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for viewing the pond from the paths and viewpoints; allow extra time for traffic and parking."
+                },
+                "walkingMin": 25,
+                "walkingIntensity": "low",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for walking the short path and viewpoint loop around the pond."
+                },
+                "indoorPercent": 0,
+                "comfort": {
+                  "heatTolerance": 7,
+                  "rainFriendly": 3,
+                  "walkingIntensity": 2
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for an open roadside pond viewpoint with almost no shelter."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "high",
+                "ratings": {
+                  "overall": 9,
+                  "couple": 9.2,
+                  "summer": 9.1,
+                  "winter": 7.8,
+                  "rain": 6,
+                  "food": 5.8,
+                  "photography": 9.5,
+                  "relaxation": 8.7,
+                  "value": 9.1,
+                  "uniqueness": 9.3
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8.1,
+                  "summer": 9.2,
+                  "autumn": 9.3,
+                  "winter": 7.6
+                },
+                "bestMonths": [6, 7, 8, 9, 10],
+                "bestSeason": "Summer & Autumn",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Blue water is clearest in calm summer and autumn weather and is framed by autumn foliage; winter freezes the surface but adds a dated illumination program."
+                },
+                "status": "published",
+                "addedAt": "2026-12-17",
+                "admission": {
+                  "state": "not_applicable",
+                  "provenance": "verified_source",
+                  "reasonCode": "free_area_with_optional_paid_components",
+                  "cost": {
+                    "kind": "not_applicable"
+                  },
+                  "scope": "open_area",
+                  "basis": "Official Biei Tourism Association and Biei Town guidance describe the pond as an open viewing area with no admission ticket listed; the adjacent paid parking lot is a separate optional component (posted rates from July 1, 2026: motorcycle ¥300, ordinary car ¥1,000, large vehicle over 6 m ¥6,000; free for Biei residents and certain local operators).",
+                  "sourceUrls": [
+                    "https://www.biei-hokkaido.jp/ja/shirogane-blue-pond",
+                    "https://www.biei-hokkaido.jp/ja/facility/shirogane-blue-pond",
+                    "https://www.town.biei.hokkaido.jp/culture/event/news/bluepondpaidparking.html"
+                  ],
+                  "checkedAt": "2026-12-17",
+                  "reviewIntervalMonths": 12,
+                  "optionalPaidComponents": [
+                    {
+                      "name": "Blue Pond paid parking – ordinary car (per visit; current rate from July 1, 2026)",
+                      "price": 1000,
+                      "sourceUrl": "https://www.town.biei.hokkaido.jp/culture/event/news/bluepondpaidparking.html"
+                    },
+                    {
+                      "name": "Blue Pond paid parking – motorcycle (per visit; current rate from July 1, 2026)",
+                      "price": 300,
+                      "sourceUrl": "https://www.town.biei.hokkaido.jp/culture/event/news/bluepondpaidparking.html"
+                    },
+                    {
+                      "name": "Blue Pond paid parking – large vehicle over 6 m (per visit; current rate from July 1, 2026)",
+                      "price": 6000,
+                      "sourceUrl": "https://www.town.biei.hokkaido.jp/culture/event/news/bluepondpaidparking.html"
+                    }
+                  ]
+                },
+                "localTransport": {
+                  "kind": "unavailable",
+                  "reason": "other",
+                  "detail": "Dohoku Bus connects JR Biei Station with the Blue Pond area in about 20 minutes, and the pond is about 20 minutes by car from JR Biei Station; official pages also mention a Biei & Shirogane 1-Day Free Pass. Because the official access guidance does not state a single required bus fare and multiple bus products and boarding points apply, no numeric local-transport fact is stored.",
+                  "sourceUrls": [
+                    "https://www.biei-hokkaido.jp/ja/shirogane-blue-pond",
+                    "https://www.biei-hokkaido.jp/ja/facility/shirogane-blue-pond"
+                  ]
+                },
+                "relationships": {
+                  "parentDestinationId": "biei-town",
+                  "nearbyDestinationIds": [
+                    "biei-town",
+                    "shirahige-falls",
+                    "shikisai-no-oka",
+                    "asahikawa-city"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-17",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-17",
+                  "freshness": "current",
+                  "changeSummary": "KAI-522: added Blue Pond as a Biei Town scenic lake with verified open-viewing scope, separate paid parking, seasonal/winter conditions and dated illumination caution.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://www.biei-hokkaido.jp/ja/shirogane-blue-pond",
+                      "title": "Biei Tourism Association: Shirogane Blue Pond",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.biei-hokkaido.jp/en/shirogane-blue-pond",
+                      "title": "Biei Tourism Association: Shirogane Blue Pond (English)",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.biei-hokkaido.jp/ja/facility/shirogane-blue-pond",
+                      "title": "Biei Tourism Association: Blue Pond facility information",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.town.biei.hokkaido.jp/culture/event/news/bluepondpaidparking.html",
+                      "title": "Biei Town: Blue Pond parking notice",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.town.biei.hokkaido.jp/culture/event/illuminate.html",
+                      "title": "Biei Town: Blue Pond and Shirahige Falls illumination",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E3%81%84%E6%B1%A0",
+                      "title": "Japanese Wikipedia: 青い池",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://commons.wikimedia.org/wiki/File:Biei_Blue-pond.jpg",
+                      "title": "Wikimedia Commons: Biei Blue Pond",
+                      "accessedAt": "2026-12-17"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://www.biei-hokkaido.jp/ja/shirogane-blue-pond",
+                        "title": "Biei Tourism Association: Shirogane Blue Pond",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.biei-hokkaido.jp/ja/facility/shirogane-blue-pond",
+                        "title": "Biei Tourism Association: Blue Pond facility information",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://www.biei-hokkaido.jp/ja/shirogane-blue-pond",
+                        "title": "Biei Tourism Association: Shirogane Blue Pond",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.town.biei.hokkaido.jp/culture/event/news/bluepondpaidparking.html",
+                        "title": "Biei Town: Blue Pond parking notice",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.town.biei.hokkaido.jp/culture/event/illuminate.html",
+                        "title": "Biei Town: Blue Pond and Shirahige Falls illumination",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://www.biei-hokkaido.jp/ja/facility/shirogane-blue-pond",
+                        "title": "Biei Tourism Association: Blue Pond facility information",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.town.biei.hokkaido.jp/culture/event/news/bluepondpaidparking.html",
+                        "title": "Biei Town: Blue Pond parking notice",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://www.biei-hokkaido.jp/ja/facility/shirogane-blue-pond",
+                        "title": "Biei Tourism Association: Blue Pond facility information",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.town.biei.hokkaido.jp/culture/event/news/bluepondpaidparking.html",
+                        "title": "Biei Town: Blue Pond parking notice",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "official",
+                        "url": "https://www.biei-hokkaido.jp/ja/facility/shirogane-blue-pond",
+                        "title": "Biei Tourism Association: Blue Pond facility information (address and map)",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "localTransport": [
+                      {
+                        "type": "official",
+                        "url": "https://www.biei-hokkaido.jp/ja/shirogane-blue-pond",
+                        "title": "Biei Tourism Association: Shirogane Blue Pond access",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.biei-hokkaido.jp/ja/facility/shirogane-blue-pond",
+                        "title": "Biei Tourism Association: Blue Pond facility information",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.1,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1171
+            }
+          ]
+        },
+        {
+          "id": "shirahige-falls",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "shirahige-falls",
+                "name": "Shirahige Falls",
+                "nameJa": "白ひげの滝",
+                "aliases": [
+                  "白ひげの滝",
+                  "しらひげのたき",
+                  "Shirahige-no-Taki",
+                  "Shirahige Waterfall",
+                  "Shirahige Falls Biei"
+                ],
+                "prefecture": "Hokkaido",
+                "region": "Hokkaido",
+                "kind": "waterfall",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Hokkaido:biei",
+                "coordinates": {
+                  "lat": 43.474667,
+                  "lng": 142.639194
+                },
+                "categories": [
+                  "Waterfall",
+                  "Nature",
+                  "Scenery",
+                  "Photography",
+                  "Winter"
+                ],
+                "tags": [
+                  "Shirahige Falls",
+                  "白ひげの滝",
+                  "Biei",
+                  "Hokkaido",
+                  "Waterfall",
+                  "Biei River",
+                  "Shirogane Onsen",
+                  "Winter"
+                ],
+                "description": "A roughly 30-metre waterfall in Biei's Shirogane Onsen district where groundwater seeps from natural rock faces into the cobalt-blue Biei River, seen from the bridge known as Blue River.",
+                "highlights": [
+                  "About 30-metre waterfall seeping from rock faces into the blue Biei River",
+                  "Viewing from the Blue River bridge, about 3 minutes on foot from the Shirogane Onsen bus stop",
+                  "Winter rime and contrast of white falls, snow and dark rock; year-round evening illumination"
+                ],
+                "notes": "Viewing is from the bridge and public paths with no admission ticket; the nearby Shirogane Tourist Center public parking is free (temporary parking may operate at busy times), and the tourist center has public toilets open 24 hours. The falls are lit from sunset to 21:00 as a year-round installation and are open during winter, but roads and paths can be snowy or icy; check local conditions. Access is about 30 minutes by car or Dohoku Bus from JR Biei Station, then about 3 minutes on foot from the Shirogane Onsen bus stop. Drone flights are prohibited in Biei Town without permission. The falls are often combined with the nearby Blue Pond, about 2.5 km away.",
+                "notesJa": "橋と公共の遊歩道から見学でき、入場料はありません。白金観光センターの公共駐車場は無料（混雑時は臨時駐車場の案内がある場合があります）で、観光センター内の公共トイレは24時間利用できます。滝は通年、日没から21:00までライトアップされ、冬期も見学できますが、道路や遊歩道は積雪・凍結しやすく、現地の状況を確認してください。JR美瑛駅から車または道北バスで約30分、びえい白金温泉バス停から徒歩約3分です。美瑛町内では許可なくドローンを飛ばすことはできません。近くの青い池（約2.5km）と合わせて訪れる人も多いです。",
+                "parking": "Free public parking at Shirogane Tourist Center; temporary parking may operate at busy times. Check local notices.",
+                "parkingJa": "白金観光センターの公共駐車場が無料。混雑時は臨時駐車場が案内される場合があります。現地の案内を確認してください。",
+                "openingHours": "Viewable year-round, day and night; no gate hours. Evening illumination from sunset to 21:00 year-round. Parking at the Shirogane Tourist Center public lot is free; temporary parking arrangements may apply at busy times.",
+                "openingHoursJa": "通年・昼夜見学可能で、門の開閉時間はありません。ライトアップは通年、日没から21:00まで。白金観光センターの公共駐車場は無料で、混雑時は臨時駐車場の案内がある場合があります。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://www.town.biei.hokkaido.jp/culture/event/illuminate.html"
+                },
+                "content": {
+                  "en": {
+                    "name": "Shirahige Falls",
+                    "description": "A roughly 30-metre waterfall in Biei's Shirogane Onsen district where groundwater seeps from natural rock faces into the cobalt-blue Biei River, seen from the bridge known as Blue River.",
+                    "highlights": [
+                      "About 30-metre waterfall seeping from rock faces into the blue Biei River",
+                      "Viewing from the Blue River bridge, about 3 minutes on foot from the Shirogane Onsen bus stop",
+                      "Winter rime and contrast of white falls, snow and dark rock; year-round evening illumination"
+                    ],
+                    "notes": "Viewing is from the bridge and public paths with no admission ticket; the nearby Shirogane Tourist Center public parking is free (temporary parking may operate at busy times), and the tourist center has public toilets open 24 hours. The falls are lit from sunset to 21:00 as a year-round installation and are open during winter, but roads and paths can be snowy or icy; check local conditions. Access is about 30 minutes by car or Dohoku Bus from JR Biei Station, then about 3 minutes on foot from the Shirogane Onsen bus stop. Drone flights are prohibited in Biei Town without permission. The falls are often combined with the nearby Blue Pond, about 2.5 km away.",
+                    "parking": "Free public parking at Shirogane Tourist Center; temporary parking may operate at busy times. Check local notices.",
+                    "openingHours": "Viewable year-round, day and night; no gate hours. Evening illumination from sunset to 21:00 year-round. Parking at the Shirogane Tourist Center public lot is free; temporary parking arrangements may apply at busy times."
+                  },
+                  "ja": {
+                    "name": "白ひげの滝",
+                    "description": "美瑛町白金温泉にある落差約30mの滝。自然岩の間から染み出た地下水がコバルトブルーの美瑛川へ流れ落ち、通称「ブルーリバー」と呼ばれる橋から間近に見られます。",
+                    "highlights": [
+                      "自然岩の間から美瑛川へ流れ落ちる落差約30mの滝",
+                      "びえい白金温泉バス停から徒歩約3分、通称「ブルーリバー」の橋から見学",
+                      "冬は白い滝筋・雪・岩肌のコントラストと霧氷が際立ち、通年日没後にライトアップ"
+                    ],
+                    "notes": "橋と公共の遊歩道から見学でき、入場料はありません。白金観光センターの公共駐車場は無料（混雑時は臨時駐車場の案内がある場合があります）で、観光センター内の公共トイレは24時間利用できます。滝は通年、日没から21:00までライトアップされ、冬期も見学できますが、道路や遊歩道は積雪・凍結しやすく、現地の状況を確認してください。JR美瑛駅から車または道北バスで約30分、びえい白金温泉バス停から徒歩約3分です。美瑛町内では許可なくドローンを飛ばすことはできません。近くの青い池（約2.5km）と合わせて訪れる人も多いです。",
+                    "parking": "白金観光センターの公共駐車場が無料。混雑時は臨時駐車場が案内される場合があります。現地の案内を確認してください。",
+                    "openingHours": "通年・昼夜見学可能で、門の開閉時間はありません。ライトアップは通年、日没から21:00まで。白金観光センターの公共駐車場は無料で、混雑時は臨時駐車場の案内がある場合があります。"
+                  }
+                },
+                "officialWebsite": "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Shirahige-no-taki_Shirogane_Onsen_Biei_Hokkaido_Japan01s3.jpg/1280px-Shirahige-no-taki_Shirogane_Onsen_Biei_Hokkaido_Japan01s3.jpg",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Shirahige-no-taki_Shirogane_Onsen_Biei_Hokkaido_Japan01s3.jpg/1280px-Shirahige-no-taki_Shirogane_Onsen_Biei_Hokkaido_Japan01s3.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY 2.5",
+                  "attribution": "663highland, CC BY 2.5, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shirahige-no-taki_Shirogane_Onsen_Biei_Hokkaido_Japan01s3.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 0.5,
+                  "max": 1
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for viewing the falls from the bridge and short paths; allow extra time if combining with Blue Pond."
+                },
+                "walkingMin": 20,
+                "walkingIntensity": "low",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for walking from the bus stop and along the bridge and nearby paths."
+                },
+                "indoorPercent": 0,
+                "comfort": {
+                  "heatTolerance": 6,
+                  "rainFriendly": 3,
+                  "walkingIntensity": 2
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for an open waterfall viewpoint with snow and spray in winter."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "high",
+                "ratings": {
+                  "overall": 8.8,
+                  "couple": 8.9,
+                  "summer": 8.4,
+                  "winter": 8.9,
+                  "rain": 6.2,
+                  "food": 5.5,
+                  "photography": 9.3,
+                  "relaxation": 8.6,
+                  "value": 9.2,
+                  "uniqueness": 8.9
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8,
+                  "summer": 8.5,
+                  "autumn": 9,
+                  "winter": 9.1
+                },
+                "bestMonths": [9, 10, 11, 12, 1, 2],
+                "bestSeason": "Autumn & Winter",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Year-round waterfall; autumn foliage and winter rime and snow make late autumn through winter especially photogenic."
+                },
+                "status": "published",
+                "addedAt": "2026-12-17",
+                "admission": {
+                  "state": "not_applicable",
+                  "provenance": "verified_source",
+                  "reasonCode": "no_single_admission_product",
+                  "cost": {
+                    "kind": "not_applicable"
+                  },
+                  "scope": "open_area",
+                  "basis": "Official Biei Tourism Association facility pages describe Shirahige Falls as a free open-area waterfall viewed from the bridge and public paths, with free parking at the Shirogane Tourist Center; no admission ticket is sold. Nearby onsen facilities and any temporary parking arrangements are separate.",
+                  "sourceUrls": [
+                    "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls",
+                    "https://www.biei-hokkaido.jp/en/facility/shirahige-waterfalls",
+                    "https://www.town.biei.hokkaido.jp/culture/event/illuminate.html"
+                  ],
+                  "checkedAt": "2026-12-17",
+                  "reviewIntervalMonths": 12
+                },
+                "localTransport": {
+                  "kind": "unavailable",
+                  "reason": "other",
+                  "detail": "From JR Biei Station the falls are about 30 minutes by car or by Dohoku Bus to the Shirogane Onsen bus stop, then about 3 minutes on foot to the falls (official Biei Tourism Association guidance). The official pages do not state the bus fare, so no numeric local-transport fact is stored.",
+                  "sourceUrls": [
+                    "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls",
+                    "https://www.biei-hokkaido.jp/en/facility/shirahige-waterfalls"
+                  ]
+                },
+                "relationships": {
+                  "parentDestinationId": "biei-town",
+                  "nearbyDestinationIds": [
+                    "biei-town",
+                    "blue-pond",
+                    "shikisai-no-oka",
+                    "asahikawa-city"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-17",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-17",
+                  "freshness": "current",
+                  "changeSummary": "KAI-522: added Shirahige Falls as a Biei Town waterfall sight with verified free/open viewing scope, free parking, year-round illumination, access and winter caveats.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls",
+                      "title": "Biei Tourism Association: Shirahige Falls",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.biei-hokkaido.jp/en/facility/shirahige-waterfalls",
+                      "title": "Biei Tourism Association: Shirahige-no-Taki Falls (English)",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.town.biei.hokkaido.jp/culture/event/illuminate.html",
+                      "title": "Biei Town: Blue Pond and Shirahige Falls illumination",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E3%81%B2%E3%81%92%E3%81%AE%E6%BB%9D",
+                      "title": "Japanese Wikipedia: 白ひげの滝",
+                      "accessedAt": "2026-12-17"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://commons.wikimedia.org/wiki/File:Shirahige-no-taki_Shirogane_Onsen_Biei_Hokkaido_Japan01s3.jpg",
+                      "title": "Wikimedia Commons: Shirahige Falls",
+                      "accessedAt": "2026-12-17"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls",
+                        "title": "Biei Tourism Association: Shirahige Falls",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.biei-hokkaido.jp/en/facility/shirahige-waterfalls",
+                        "title": "Biei Tourism Association: Shirahige-no-Taki Falls (English)",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls",
+                        "title": "Biei Tourism Association: Shirahige Falls",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.town.biei.hokkaido.jp/culture/event/illuminate.html",
+                        "title": "Biei Town: Blue Pond and Shirahige Falls illumination",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls",
+                        "title": "Biei Tourism Association: Shirahige Falls",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.town.biei.hokkaido.jp/culture/event/illuminate.html",
+                        "title": "Biei Town: Blue Pond and Shirahige Falls illumination",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls",
+                        "title": "Biei Tourism Association: Shirahige Falls",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.biei-hokkaido.jp/en/facility/shirahige-waterfalls",
+                        "title": "Biei Tourism Association: Shirahige-no-Taki Falls (English)",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "official",
+                        "url": "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls",
+                        "title": "Biei Tourism Association: Shirahige Falls (address and map)",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ],
+                    "localTransport": [
+                      {
+                        "type": "official",
+                        "url": "https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls",
+                        "title": "Biei Tourism Association: Shirahige Falls access",
+                        "accessedAt": "2026-12-17"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.biei-hokkaido.jp/en/facility/shirahige-waterfalls",
+                        "title": "Biei Tourism Association: Shirahige-no-Taki Falls (English) access",
+                        "accessedAt": "2026-12-17"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.1,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1172
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1098,6 +1098,16 @@
       "category": "B",
       "action": "confidence-gated",
       "reason": "KAI-518 reviewed Kehi Jingu Shrine's open shrine-precinct comfort estimate alongside Horikawa Canal and Okama Crater. The shared 6/3/2 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
+    },
+    "visitDuration:6bbdfa97dc07": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-521/522 reviewed the 1–2.5 hour editorial visit window shared by Otaru Canal, Ueno Farm, Kanayamachi Casting District and Yufuin Floral Village. Each is a compact walk/garden/shopping stop; keep the window as a low-confidence display estimate, not a factual duration."
+    },
+    "comfort:9cadbaed8f6a": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-521/522 reviewed the open-walk comfort vector shared by Otaru Canal, Ueno Farm and Akiyoshidai Plateau (7/4/3). The shared vector is low-confidence editorial comfort evidence only; keep it confidence gated."
     }
   }
 }

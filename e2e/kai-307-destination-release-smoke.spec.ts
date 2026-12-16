@@ -780,6 +780,28 @@ for (const [ticket, id, name, description] of [
     "Kehi Jingu Shrine",
     /head shrine of the Hokuriku region/,
   ],
+  ["KAI-521", "otaru-canal", "Otaru Canal", /1,140-metre canal walk/],
+  [
+    "KAI-521",
+    "sakaimachi-street",
+    "Sakaimachi Street",
+    /main historic shopping street/,
+  ],
+  [
+    "KAI-521",
+    "otaru-music-box-museum-main-building",
+    "Otaru Music Box Museum Main Building",
+    /main hall of Otaru Orgel Doh/,
+  ],
+  ["KAI-522", "asahiyama-zoo", "Asahiyama Zoo", /northernmost zoo/],
+  ["KAI-522", "ueno-farm", "Ueno Farm", /hillside garden in Asahikawa/],
+  ["KAI-522", "blue-pond", "Blue Pond", /cobalt-blue pond/],
+  [
+    "KAI-522",
+    "shirahige-falls",
+    "Shirahige Falls",
+    /roughly 30-metre waterfall/,
+  ],
 ] as const) {
   test(
     ticket + " guest can find " + name + " and add/save it",

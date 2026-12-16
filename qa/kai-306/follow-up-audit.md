@@ -1410,3 +1410,96 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### kehi-jingu-shrine
 
 - Changed paths: `(whole destination record)`.
+
+## 25. KAI-521/522 add Otaru and Asahikawa/Biei places
+
+- Date: 2026-12-17.
+- Reason: Add the seven Hokkaido candidates (Otaru Canal, Sakaimachi Street, Otaru Music Box Museum Main Building, Asahiyama Zoo, Ueno Farm, Blue Pond and Shirahige Falls), feature valid same-municipality sights under the existing Otaru City, Asahikawa City and Biei Town hubs, attach shikisai-no-oka to Biei Town while keeping Farm Tomita outside Furano City, and repair same-prefecture nearby links for the touched Hokkaido records.
+- Related PR: KAI-521/KAI-522 (Local work).
+- Canonical SHA-256: `dc1a7f951e88` → `bd1355e32212`.
+- Revert: no.
+
+- Source (2026-12-17): [https://www.city.otaru.lg.jp/docs/2020100900367/](https://www.city.otaru.lg.jp/docs/2020100900367/).
+- Source (2026-12-17): [https://otaru.gr.jp/shop/otarucanal](https://otaru.gr.jp/shop/otarucanal).
+- Source (2026-12-17): [https://www.visit-hokkaido.jp/spot/detail_10040.html](https://www.visit-hokkaido.jp/spot/detail_10040.html).
+- Source (2026-12-17): [https://otaru.cc/](https://otaru.cc/).
+- Source (2026-12-17): [https://otaru-sakaimachi.com/](https://otaru-sakaimachi.com/).
+- Source (2026-12-17): [https://otaru-sakaimachi.com/about/](https://otaru-sakaimachi.com/about/).
+- Source (2026-12-17): [https://otaru-sakaimachi.com/service/service_parking/](https://otaru-sakaimachi.com/service/service_parking/).
+- Source (2026-12-17): [https://otaru.gr.jp/shop/sakaimachidori-touristinformationcenter](https://otaru.gr.jp/shop/sakaimachidori-touristinformationcenter).
+- Source (2026-12-17): [https://otaru.gr.jp/project/walk-sakaimachi](https://otaru.gr.jp/project/walk-sakaimachi).
+- Source (2026-12-17): [https://www.otaru-orgel.co.jp/](https://www.otaru-orgel.co.jp/).
+- Source (2026-12-17): [https://www.otaru-orgel.co.jp/shop](https://www.otaru-orgel.co.jp/shop).
+- Source (2026-12-17): [https://www.otaru-orgel.co.jp/floorguide](https://www.otaru-orgel.co.jp/floorguide).
+- Source (2026-12-17): [https://www.otaru-orgel.co.jp/otaru-information](https://www.otaru-orgel.co.jp/otaru-information).
+- Source (2026-12-17): [https://www.otaru-orgel.co.jp/craft-experience](https://www.otaru-orgel.co.jp/craft-experience).
+- Source (2026-12-17): [https://www.otaru-orgel.co.jp/information/21997.html](https://www.otaru-orgel.co.jp/information/21997.html).
+- Source (2026-12-17): [https://otaru.gr.jp/shop/orgel-doh-mainbuilding](https://otaru.gr.jp/shop/orgel-doh-mainbuilding).
+- Source (2026-12-17): [https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/](https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/).
+- Source (2026-12-17): [https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d052849.html](https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d052849.html).
+- Source (2026-12-17): [https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d053767.html](https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d053767.html).
+- Source (2026-12-17): [https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/event/event.html](https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/event/event.html).
+- Source (2026-12-17): [https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d082799.html](https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d082799.html).
+- Source (2026-12-17): [https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d084291.html](https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d084291.html).
+- Source (2026-12-17): [https://www.asahikawa-denkikidou.jp/schedule/zoo-airport-timetable/](https://www.asahikawa-denkikidou.jp/schedule/zoo-airport-timetable/).
+- Source (2026-12-17): [https://uenofarm.net/](https://uenofarm.net/).
+- Source (2026-12-17): [https://uenofarm.net/home/](https://uenofarm.net/home/).
+- Source (2026-12-17): [https://uenofarm.net/%E5%96%B6%E6%A5%AD%E6%A1%88%E5%86%85/](https://uenofarm.net/%E5%96%B6%E6%A5%AD%E6%A1%88%E5%86%85/).
+- Source (2026-12-17): [https://uenofarm.net/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/](https://uenofarm.net/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/).
+- Source (2026-12-17): [https://uenofarm.net/%E5%89%8D%E5%A3%B2%E3%82%8A%E9%9B%BB%E5%AD%90%E3%83%81%E3%82%B1%E3%83%83%E3%83%88/](https://uenofarm.net/%E5%89%8D%E5%A3%B2%E3%82%8A%E9%9B%BB%E5%AD%90%E3%83%81%E3%82%B1%E3%83%83%E3%83%88/).
+- Source (2026-12-17): [https://uenofarm.net/%E4%B8%8A%E9%87%8E%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%81%AE%E5%BA%AD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6new/](https://uenofarm.net/%E4%B8%8A%E9%87%8E%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%81%AE%E5%BA%AD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6new/).
+- Source (2026-12-17): [https://www.biei-hokkaido.jp/ja/shirogane-blue-pond](https://www.biei-hokkaido.jp/ja/shirogane-blue-pond).
+- Source (2026-12-17): [https://www.biei-hokkaido.jp/en/shirogane-blue-pond](https://www.biei-hokkaido.jp/en/shirogane-blue-pond).
+- Source (2026-12-17): [https://www.biei-hokkaido.jp/ja/facility/shirogane-blue-pond](https://www.biei-hokkaido.jp/ja/facility/shirogane-blue-pond).
+- Source (2026-12-17): [https://www.town.biei.hokkaido.jp/culture/event/news/bluepondpaidparking.html](https://www.town.biei.hokkaido.jp/culture/event/news/bluepondpaidparking.html).
+- Source (2026-12-17): [https://www.town.biei.hokkaido.jp/culture/event/illuminate.html](https://www.town.biei.hokkaido.jp/culture/event/illuminate.html).
+- Source (2026-12-17): [https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls](https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls).
+- Source (2026-12-17): [https://www.biei-hokkaido.jp/en/facility/shirahige-waterfalls](https://www.biei-hokkaido.jp/en/facility/shirahige-waterfalls).
+
+### otaru-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `recommendedVisitHours.min`, `durationMetadata.basis`.
+- Note: Featured the three new Otaru City sights (otaru-canal, sakaimachi-street, otaru-music-box-museum-main-building); preserved ID, official content and coordinates, repaired same-prefecture nearby links and let derive refresh hub window metadata for 3 children.
+
+### asahikawa-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `durationMetadata.basis`.
+- Note: Featured the two same-municipality new sights (asahiyama-zoo, ueno-farm); preserved ID/content and kept Biei sights out of the Asahikawa hub; repaired same-prefecture nearby links and refreshed hub window metadata for 2 children.
+
+### biei-town
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `recommendedVisitHours.min`, `durationMetadata.basis`.
+- Note: Featured Biei Town sights shikisai-no-oka, blue-pond and shirahige-falls; preserved ID/content, repaired same-prefecture nearby links and refreshed hub window metadata for 3 children.
+
+### shikisai-no-oka
+
+- Changed paths: `relationships.parentDestinationId`, `relationships.nearbyDestinationIds`.
+- Note: Existing Biei flower-field ID preserved and attached to the Biei Town hub with same-prefecture nearby links; Farm Tomita remains unparented in Nakafurano.
+
+### otaru-canal
+
+- Changed paths: `(whole destination record)`.
+
+### sakaimachi-street
+
+- Changed paths: `(whole destination record)`.
+
+### otaru-music-box-museum-main-building
+
+- Changed paths: `(whole destination record)`.
+
+### asahiyama-zoo
+
+- Changed paths: `(whole destination record)`.
+
+### ueno-farm
+
+- Changed paths: `(whole destination record)`.
+
+### blue-pond
+
+- Changed paths: `(whole destination record)`.
+
+### shirahige-falls
+
+- Changed paths: `(whole destination record)`.

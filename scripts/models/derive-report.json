@@ -1922,8 +1922,8 @@
     ]
   },
   "modelClusterIds": [
-    "visitDuration:3339bcb2ae09",
     "visitDuration:c7f7bd9ca006",
+    "visitDuration:3339bcb2ae09",
     "visitDuration:a8d277c24598",
     "visitDuration:0f753cf4bbb0",
     "visitDuration:4cd5ba30889e",
@@ -1963,20 +1963,78 @@
   ],
   "historyNote": "Migration evidence from applies before the KAI-89 final correction pass was overwritten by a zero-change apply; preserved evidence starts at the first non-zero apply after this fix.",
   "lastApplied": {
-    "at": "2026-12-16T16:52",
-    "changeCount": 1,
+    "at": "2026-12-16T17:32",
+    "changeCount": 10,
     "byModel": [
       [
-        "comfort-model-v1",
-        1
+        "score-rubric-v2",
+        7
+      ],
+      [
+        "hub-window-model-v1",
+        3
       ]
     ],
     "sample": [
       {
-        "id": "tsuruga-red-brick-warehouse",
-        "model": "comfort-model-v1",
+        "id": "asahikawa-city",
+        "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "derived from indoorPercent=70, kind='historic', walkingMin=45"
+        "reason": "hub exploration window: importance notable, 2 children, metro=false"
+      },
+      {
+        "id": "biei-town",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance major, 3 children, metro=false"
+      },
+      {
+        "id": "otaru-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance major, 3 children, metro=false"
+      },
+      {
+        "id": "otaru-canal",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.1"
+      },
+      {
+        "id": "sakaimachi-street",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.1"
+      },
+      {
+        "id": "otaru-music-box-museum-main-building",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.1"
+      },
+      {
+        "id": "asahiyama-zoo",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.1"
+      },
+      {
+        "id": "ueno-farm",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 6.2"
+      },
+      {
+        "id": "blue-pond",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.1"
+      },
+      {
+        "id": "shirahige-falls",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.1"
       }
     ]
   }

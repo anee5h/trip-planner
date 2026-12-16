@@ -64,7 +64,16 @@
       "sortOrder": 9
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "parentDestinationId": "biei-town",
+    "nearbyDestinationIds": [
+      "biei-town",
+      "blue-pond",
+      "shirahige-falls",
+      "farm-tomita",
+      "furano-city"
+    ]
+  },
   "content": {
     "en": {
       "name": "Shikisai-no-Oka",

@@ -508,8 +508,32 @@
     "kind": "city",
     "status": "beta",
     "relationships": {
-      "featuredDestinationIds": [],
-      "nearbyDestinationIds": ["sapporo-city", "otaru-city", "hakodate-city"]
+      "featuredDestinationIds": ["asahiyama-zoo", "ueno-farm"],
+      "nearbyDestinationIds": [
+        "biei-town",
+        "sapporo-city",
+        "otaru-city",
+        "asahiyama-zoo",
+        "ueno-farm"
+      ]
+    }
+  },
+  {
+    "id": "asahiyama-zoo",
+    "name": "Asahiyama Zoo",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "zoo",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "asahikawa-city",
+      "nearbyDestinationIds": [
+        "asahikawa-city",
+        "ueno-farm",
+        "biei-town",
+        "blue-pond"
+      ]
     }
   },
   {
@@ -807,8 +831,19 @@
     "kind": "town",
     "status": "beta",
     "relationships": {
-      "featuredDestinationIds": [],
-      "nearbyDestinationIds": ["sapporo-city", "otaru-city", "hakodate-city"]
+      "featuredDestinationIds": [
+        "shikisai-no-oka",
+        "blue-pond",
+        "shirahige-falls"
+      ],
+      "nearbyDestinationIds": [
+        "asahikawa-city",
+        "furano-city",
+        "farm-tomita",
+        "shikisai-no-oka",
+        "blue-pond",
+        "shirahige-falls"
+      ]
     }
   },
   {
@@ -867,6 +902,24 @@
     "status": "beta",
     "relationships": {
       "parentDestinationId": "tokushima-city"
+    }
+  },
+  {
+    "id": "blue-pond",
+    "name": "Blue Pond",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "lake",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "biei-town",
+      "nearbyDestinationIds": [
+        "biei-town",
+        "shirahige-falls",
+        "shikisai-no-oka",
+        "asahikawa-city"
+      ]
     }
   },
   {
@@ -10260,6 +10313,24 @@
     }
   },
   {
+    "id": "otaru-canal",
+    "name": "Otaru Canal",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "otaru-city",
+      "nearbyDestinationIds": [
+        "otaru-city",
+        "sakaimachi-street",
+        "otaru-music-box-museum-main-building",
+        "niseko-shakotan-otaru-kaigan"
+      ]
+    }
+  },
+  {
     "id": "otaru-city",
     "name": "Otaru City",
     "prefecture": "Hokkaido",
@@ -10268,12 +10339,31 @@
     "kind": "city",
     "status": "beta",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "otaru-canal",
+        "sakaimachi-street",
+        "otaru-music-box-museum-main-building"
+      ],
       "nearbyDestinationIds": [
         "sapporo-city",
-        "hakodate-city",
-        "asahikawa-city"
+        "niseko-town",
+        "otaru-canal",
+        "sakaimachi-street",
+        "otaru-music-box-museum-main-building"
       ]
+    }
+  },
+  {
+    "id": "otaru-music-box-museum-main-building",
+    "name": "Otaru Music Box Museum Main Building",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "otaru-city",
+      "nearbyDestinationIds": ["otaru-city", "sakaimachi-street", "otaru-canal"]
     }
   },
   {
@@ -10742,6 +10832,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "sakai-city"
+    }
+  },
+  {
+    "id": "sakaimachi-street",
+    "name": "Sakaimachi Street",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "street",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "otaru-city",
+      "nearbyDestinationIds": [
+        "otaru-city",
+        "otaru-canal",
+        "otaru-music-box-museum-main-building",
+        "niseko-shakotan-otaru-kaigan"
+      ]
     }
   },
   {
@@ -11351,7 +11459,16 @@
     "role": "standalone",
     "kind": "park",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "biei-town",
+      "nearbyDestinationIds": [
+        "biei-town",
+        "blue-pond",
+        "shirahige-falls",
+        "farm-tomita",
+        "furano-city"
+      ]
+    }
   },
   {
     "id": "shikoku-henro",
@@ -11605,6 +11722,24 @@
     "relationships": {
       "featuredDestinationIds": [],
       "nearbyDestinationIds": ["nachi-falls-wakayama", "wakayama-city"]
+    }
+  },
+  {
+    "id": "shirahige-falls",
+    "name": "Shirahige Falls",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "waterfall",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "biei-town",
+      "nearbyDestinationIds": [
+        "biei-town",
+        "blue-pond",
+        "shikisai-no-oka",
+        "asahikawa-city"
+      ]
     }
   },
   {
@@ -13573,6 +13708,24 @@
     "kind": "attraction",
     "status": "verified",
     "relationships": {}
+  },
+  {
+    "id": "ueno-farm",
+    "name": "Ueno Farm",
+    "prefecture": "Hokkaido",
+    "region": "Hokkaido",
+    "role": "poi",
+    "kind": "garden",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "asahikawa-city",
+      "nearbyDestinationIds": [
+        "asahikawa-city",
+        "asahiyama-zoo",
+        "biei-town",
+        "blue-pond"
+      ]
+    }
   },
   {
     "id": "ueno-park",

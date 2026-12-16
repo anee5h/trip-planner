@@ -1,0 +1,361 @@
+{
+  "id": "otaru-canal",
+  "name": "Otaru Canal",
+  "nameJa": "小樽運河",
+  "aliases": [
+    "小樽運河",
+    "おたるうんが",
+    "Otaru Unga",
+    "小樽運河散策路",
+    "Otaru Canal Promenade"
+  ],
+  "prefecture": "Hokkaido",
+  "region": "Hokkaido",
+  "kind": "historic",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Hokkaido:otaru",
+  "coordinates": {
+    "lat": 43.199722,
+    "lng": 141.001667
+  },
+  "categories": ["Scenery", "History", "Walking", "Photography", "Night View"],
+  "tags": [
+    "Otaru Canal",
+    "小樽運河",
+    "Otaru",
+    "Hokkaido",
+    "Waterfront",
+    "Canal",
+    "Historic Warehouse",
+    "Gas Lamp",
+    "Winter"
+  ],
+  "description": "Otaru's 1,140-metre canal walk in the historic port district, lined with 63 gas lamps and stone warehouses built during Hokkaido's early development that now house restaurants and shops.",
+  "highlights": [
+    "1,140-metre waterside promenade with 63 gas lamps and preserved stone warehouses",
+    "Evening gas-lamp and warehouse illumination from sunset",
+    "Easy walk from JR Otaru Station and close to Sakaimachi Street"
+  ],
+  "notes": "The canal promenade is open to walk year-round and has no admission ticket. Gas lamps along the canal promenade are lit from sunset to 24:00, and the stone warehouses are illuminated from sunset to 22:30. The winter Otaru Snow Light Path is a dated event, not a year-round fixture; during that event the gas lamps are lit from 15:00, and the event dates are announced separately each year. Otaru Canal Cruise boats leave from nearby Chuo Bridge and charge a separate fare. Otaru City gives about 8 minutes on foot from JR Otaru Station, while the Otaru Tourism Association gives about 10 minutes; Asakusa Bridge Garden is the classic photo spot and has a tourist information office. Paths can be icy and snowy in winter.",
+  "notesJa": "運河の散策路は通年散策でき、入場料はありません。運河散策路のガス灯は日没〜24:00、石造倉庫群のライトアップは日没〜22:30です。冬の「小樽雪あかりの路」は期間限定のイベントで通年の設備ではなく、開催期間中はガス灯が15:00から点灯します（日程は毎年別途案内）。小樽運河クルーズは中央橋付近から発着し別料金です。小樽市はJR小樽駅から徒歩約8分、小樽観光協会は徒歩約10分と案内しています。浅草橋街園は定番の撮影スポットで観光案内所もあります。冬は路面が凍結・積雪することがあります。",
+  "parking": "No dedicated canal parking; nearby private paid lots serve the canal and Sakaimachi area, with rates and hours varying by operator.",
+  "parkingJa": "運河専用の駐車場はありません。運河・堺町周辺の民間有料駐車場を利用します（料金・営業時間は各事業者により異なります）。",
+  "openingHours": "Public promenade open year-round. Gas lamps sunset–24:00; warehouse illumination sunset–22:30; during the dated Otaru Snow Light Path event gas lamps are lit from 15:00.",
+  "openingHoursJa": "散策路は通年散策可能。ガス灯は日没〜24:00、倉庫群ライトアップは日没〜22:30。小樽雪あかりの路期間中はガス灯が15:00から点灯。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.city.otaru.lg.jp/docs/2020100900367/"
+  },
+  "content": {
+    "en": {
+      "name": "Otaru Canal",
+      "description": "Otaru's 1,140-metre canal walk in the historic port district, lined with 63 gas lamps and stone warehouses built during Hokkaido's early development that now house restaurants and shops.",
+      "highlights": [
+        "1,140-metre waterside promenade with 63 gas lamps and preserved stone warehouses",
+        "Evening gas-lamp and warehouse illumination from sunset",
+        "Easy walk from JR Otaru Station and close to Sakaimachi Street"
+      ],
+      "notes": "The canal promenade is open to walk year-round and has no admission ticket. Gas lamps along the canal promenade are lit from sunset to 24:00, and the stone warehouses are illuminated from sunset to 22:30. The winter Otaru Snow Light Path is a dated event, not a year-round fixture; during that event the gas lamps are lit from 15:00, and the event dates are announced separately each year. Otaru Canal Cruise boats leave from nearby Chuo Bridge and charge a separate fare. Otaru City gives about 8 minutes on foot from JR Otaru Station, while the Otaru Tourism Association gives about 10 minutes; Asakusa Bridge Garden is the classic photo spot and has a tourist information office. Paths can be icy and snowy in winter.",
+      "parking": "No dedicated canal parking; nearby private paid lots serve the canal and Sakaimachi area, with rates and hours varying by operator.",
+      "openingHours": "Public promenade open year-round. Gas lamps sunset–24:00; warehouse illumination sunset–22:30; during the dated Otaru Snow Light Path event gas lamps are lit from 15:00."
+    },
+    "ja": {
+      "name": "小樽運河",
+      "description": "北海道開拓の玄関口として発展した小樽港の歴史を伝える、全長1,140mの運河散策路。63基のガス灯と、レストランや店舗として再利用されている石造倉庫群が並びます。",
+      "highlights": [
+        "63基のガス灯と保存された石造倉庫群が続く全長1,140mの散策路",
+        "日没後に灯るガス灯と倉庫群のライトアップ",
+        "JR小樽駅から徒歩圏で、堺町通りにも近い"
+      ],
+      "notes": "運河の散策路は通年散策でき、入場料はありません。運河散策路のガス灯は日没〜24:00、石造倉庫群のライトアップは日没〜22:30です。冬の「小樽雪あかりの路」は期間限定のイベントで通年の設備ではなく、開催期間中はガス灯が15:00から点灯します（日程は毎年別途案内）。小樽運河クルーズは中央橋付近から発着し別料金です。小樽市はJR小樽駅から徒歩約8分、小樽観光協会は徒歩約10分と案内しています。浅草橋街園は定番の撮影スポットで観光案内所もあります。冬は路面が凍結・積雪することがあります。",
+      "parking": "運河専用の駐車場はありません。運河・堺町周辺の民間有料駐車場を利用します（料金・営業時間は各事業者により異なります）。",
+      "openingHours": "散策路は通年散策可能。ガス灯は日没〜24:00、倉庫群ライトアップは日没〜22:30。小樽雪あかりの路期間中はガス灯が15:00から点灯。"
+    }
+  },
+  "officialWebsite": "https://www.city.otaru.lg.jp/docs/2020100900367/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Otaru_Hokkaido_Japan.jpg/1280px-Otaru_Hokkaido_Japan.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Otaru_Hokkaido_Japan.jpg/1280px-Otaru_Hokkaido_Japan.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "attribution": "Chi ing, CC BY 2.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Otaru_Hokkaido_Japan.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for walking the central canal, Asakusa Bridge and north canal viewpoints."
+  },
+  "walkingMin": 50,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for strolling the 1.14 km canal promenade and nearby streets."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 4,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for an open paved waterside promenade with limited shelter."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.9,
+    "couple": 9.2,
+    "summer": 8.5,
+    "winter": 8.8,
+    "rain": 6.5,
+    "food": 6.8,
+    "photography": 9.4,
+    "relaxation": 8.8,
+    "value": 9.3,
+    "uniqueness": 8.7
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.5,
+    "summer": 8.8,
+    "autumn": 9,
+    "winter": 8.2
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Open year-round; summer evenings, autumn clear air and winter gas-lamp illumination each have appeal, but the winter light event is dated."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Otaru City and Otaru Tourism Association pages describe the canal promenade as a public walkway open year-round with no admission ticket. Otaru Canal Cruise (separate fare) and nearby paid parking are optional components.",
+    "sourceUrls": [
+      "https://www.city.otaru.lg.jp/docs/2020100900367/",
+      "https://otaru.gr.jp/shop/otarucanal",
+      "https://otaru.gr.jp/access-unga-sakaimachi"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Otaru Canal Cruise (separate ticket, departures from Chuo Bridge)",
+        "sourceUrl": "https://otaru.cc/"
+      },
+      {
+        "name": "Nearby private parking around the canal and Sakaimachi Street (rates vary)",
+        "sourceUrl": "https://otaru.gr.jp/access-unga-sakaimachi"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Otaru City states about 8 minutes on foot from JR Otaru Station (JR小樽駅から徒歩8分); the Otaru Tourism Association lists about 10 minutes (JR小樽駅から徒歩約10分).",
+    "walkingMinutes": 10,
+    "sourceUrls": [
+      "https://www.city.otaru.lg.jp/docs/2020100900367/",
+      "https://otaru.gr.jp/shop/otarucanal"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "otaru-city",
+    "nearbyDestinationIds": [
+      "otaru-city",
+      "sakaimachi-street",
+      "otaru-music-box-museum-main-building",
+      "niseko-shakotan-otaru-kaigan"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-521: added Otaru Canal as an Otaru City waterside sight with verified open-access scope, illumination times, dated winter-event caution and walking access.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.otaru.lg.jp/docs/2020100900367/",
+        "title": "Otaru City: Otaru Canal",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://otaru.gr.jp/shop/otarucanal",
+        "title": "Otaru Tourism Association: Otaru Canal",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.visit-hokkaido.jp/spot/detail_10040.html",
+        "title": "Hokkaido Tourism Organization: Otaru Canal",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://otaru.cc/",
+        "title": "Otaru Canal Cruise official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3",
+        "title": "Japanese Wikipedia: 小樽運河",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Otaru_Hokkaido_Japan.jpg",
+        "title": "Wikimedia Commons: Otaru Canal",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.otaru.lg.jp/docs/2020100900367/",
+          "title": "Otaru City: Otaru Canal",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://otaru.gr.jp/shop/otarucanal",
+          "title": "Otaru Tourism Association: Otaru Canal",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.otaru.lg.jp/docs/2020100900367/",
+          "title": "Otaru City: Otaru Canal",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://otaru.gr.jp/shop/otarucanal",
+          "title": "Otaru Tourism Association: Otaru Canal",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://otaru.gr.jp/access-unga-sakaimachi",
+          "title": "Otaru Tourism Association: parking around the canal and Sakaimachi",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.otaru.lg.jp/docs/2020100900367/",
+          "title": "Otaru City: Otaru Canal",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://otaru.gr.jp/shop/otarucanal",
+          "title": "Otaru Tourism Association: Otaru Canal",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.otaru.lg.jp/docs/2020100900367/",
+          "title": "Otaru City: Otaru Canal",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://otaru.gr.jp/shop/otarucanal",
+          "title": "Otaru Tourism Association: Otaru Canal",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://otaru.cc/",
+          "title": "Otaru Canal Cruise official site",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.city.otaru.lg.jp/docs/2020100900367/",
+          "title": "Otaru City: Otaru Canal (address and access)",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.otaru.lg.jp/docs/2020100900367/",
+          "title": "Otaru City: Otaru Canal access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://otaru.gr.jp/shop/otarucanal",
+          "title": "Otaru Tourism Association: Otaru Canal access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}
