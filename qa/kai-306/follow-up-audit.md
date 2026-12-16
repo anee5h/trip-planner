@@ -1714,3 +1714,123 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### ponshukan-echigo-yuzawa
 
 - Changed paths: `(whole destination record)`.
+
+## 28. KAI-525 add Yamagata and Tsuruoka places
+
+- Date: 2026-12-17.
+- Reason: Add the seven Yamagata candidates (Kamo Aquarium, Chido Museum in Tsuruoka City; Sankyo Soko Rice Warehouses and Honma Museum of Art in Sakata City; Zao Ropeway Juhyo Kogen in Yamagata City; Tendo Shogi Museum in Tendo City; Yonezawa Uesugi Shrine in Yonezawa City), build out the existing yamagata-city hub by featuring valid same-municipality sights (Yamadera, Yamagata Bunshokan, Yamagata Castle and Zao Ropeway Juhyo Kogen), keep the Tsuruoka, Sakata, Tendo and Yonezawa records as standalone places without fabricating city hubs or false parents, and repair same-prefecture nearby links across all Yamagata records including removal of the stale cross-prefecture zao-fox-village-miyagi link.
+- Related PR: KAI-525 (Local work).
+- Canonical SHA-256: `59db20048a0f` → `1b479e64626e`.
+- Revert: no.
+
+- Source (2026-12-17): [https://kamo-kurage.jp/](https://kamo-kurage.jp/).
+- Source (2026-12-17): [https://kamo-kurage.jp/nyukan/](https://kamo-kurage.jp/nyukan/).
+- Source (2026-12-17): [https://kamo-kurage.jp/access/](https://kamo-kurage.jp/access/).
+- Source (2026-12-17): [https://kamo-kurage.jp/qanda/](https://kamo-kurage.jp/qanda/).
+- Source (2026-12-17): [https://kamo-kurage.jp/topics/post-kurage17074/](https://kamo-kurage.jp/topics/post-kurage17074/).
+- Source (2026-12-17): [https://kamo-kurage.jp/access/page-kurage5293/](https://kamo-kurage.jp/access/page-kurage5293/).
+- Source (2026-12-17): [https://www.shonaikotsu.jp/local_bus/unchin.html](https://www.shonaikotsu.jp/local_bus/unchin.html).
+- Source (2026-12-17): [https://www.shonaikotsu.jp/tourism/yunohama.html](https://www.shonaikotsu.jp/tourism/yunohama.html).
+- Source (2026-12-17): [https://www.shonaikotsu.jp/local_bus/t04_kamo.html](https://www.shonaikotsu.jp/local_bus/t04_kamo.html).
+- Source (2026-12-17): [https://www.chido.jp/](https://www.chido.jp/).
+- Source (2026-12-17): [https://www.chido.jp/guide-2/](https://www.chido.jp/guide-2/).
+- Source (2026-12-17): [https://www.chido.jp/access/](https://www.chido.jp/access/).
+- Source (2026-12-17): [https://www.chido.jp/about/](https://www.chido.jp/about/).
+- Source (2026-12-17): [https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html](https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html).
+- Source (2026-12-17): [https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/syounaimai_siryoukan.html](https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/syounaimai_siryoukan.html).
+- Source (2026-12-17): [https://sakata-kankou.com/spot/30159](https://sakata-kankou.com/spot/30159).
+- Source (2026-12-17): [https://sakata-kankou.com/traffic/41364](https://sakata-kankou.com/traffic/41364).
+- Source (2026-12-17): [https://www.homma-museum.or.jp/](https://www.homma-museum.or.jp/).
+- Source (2026-12-17): [https://www.homma-museum.or.jp/use/](https://www.homma-museum.or.jp/use/).
+- Source (2026-12-17): [https://www.homma-museum.or.jp/facilities/](https://www.homma-museum.or.jp/facilities/).
+- Source (2026-12-17): [https://www.homma-museum.or.jp/about/](https://www.homma-museum.or.jp/about/).
+- Source (2026-12-17): [https://sakata-kankou.com/spot/30385](https://sakata-kankou.com/spot/30385).
+- Source (2026-12-17): [https://zaoropeway.co.jp/](https://zaoropeway.co.jp/).
+- Source (2026-12-17): [https://zaoropeway.co.jp/winter/guide.php](https://zaoropeway.co.jp/winter/guide.php).
+- Source (2026-12-17): [https://zaoropeway.co.jp/summer/guide.php](https://zaoropeway.co.jp/summer/guide.php).
+- Source (2026-12-17): [https://zaoropeway.co.jp/winter/en.php](https://zaoropeway.co.jp/winter/en.php).
+- Source (2026-12-17): [https://zaoropeway.co.jp/winter/access.php](https://zaoropeway.co.jp/winter/access.php).
+- Source (2026-12-17): [https://zaoropeway.co.jp/winter/juhyo.php](https://zaoropeway.co.jp/winter/juhyo.php).
+- Source (2026-12-17): [https://zaoropeway.co.jp/winter/ticket.php](https://zaoropeway.co.jp/winter/ticket.php).
+- Source (2026-12-17): [https://zaoropeway.co.jp/winter/company.php](https://zaoropeway.co.jp/winter/company.php).
+- Source (2026-12-17): [https://www.yamagatakotsu.jp/busroute1/z90/](https://www.yamagatakotsu.jp/busroute1/z90/).
+- Source (2026-12-17): [https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html](https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html).
+- Source (2026-12-17): [https://bussan-tendo.gr.jp/museum/](https://bussan-tendo.gr.jp/museum/).
+- Source (2026-12-17): [https://www.city.tendo.yamagata.jp/tourism/shogi/](https://www.city.tendo.yamagata.jp/tourism/shogi/).
+- Source (2026-12-17): [https://uesugi-jinja.or.jp/](https://uesugi-jinja.or.jp/).
+- Source (2026-12-17): [https://uesugi-jinja.or.jp/info/](https://uesugi-jinja.or.jp/info/).
+- Source (2026-12-17): [https://uesugi-jinja.or.jp/access/](https://uesugi-jinja.or.jp/access/).
+- Source (2026-12-17): [https://uesugi-jinja.or.jp/history/](https://uesugi-jinja.or.jp/history/).
+- Source (2026-12-17): [https://uesugi-keishoden.jp/](https://uesugi-keishoden.jp/).
+- Source (2026-12-17): [https://uesugi-keishoden.jp/info/](https://uesugi-keishoden.jp/info/).
+- Source (2026-12-17): [https://uesugi-keishoden.jp/access/](https://uesugi-keishoden.jp/access/).
+- Source (2026-12-17): [https://uesugi-keishoden.jp/faq/](https://uesugi-keishoden.jp/faq/).
+- Source (2026-12-17): [https://uesugi-keishoden.jp/2026/11/25/2026%e5%b9%b4-%e7%a8%bd%e7%85%a7%e6%ae%bf%e5%86%ac%e5%ad%a3%e4%bc%91%e9%a4%a8%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/](https://uesugi-keishoden.jp/2026/11/25/2026%e5%b9%b4-%e7%a8%bd%e7%85%a7%e6%ae%bf%e5%86%ac%e5%ad%a3%e4%bc%91%e9%a4%a8%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/).
+
+### yamagata-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `editorial.fieldSources.recommendedVisitHours`, `durationMetadata.basis`.
+
+### yamagata-castle
+
+- Changed paths: `relationships.parentDestinationId`, `relationships.nearbyDestinationIds`.
+
+### yamagata-bunshokan
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### yamadera-yamagata
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### mount-zao-yamagata
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### okama-crater-yamagata
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### ginzan-onsen-yamagata
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### kaminoyama-castle-town
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### dewa-sanzan-yamagata
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### chokai
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### kamo-aquarium
+
+- Changed paths: `(whole destination record)`.
+
+### chido-museum
+
+- Changed paths: `(whole destination record)`.
+
+### sankyo-soko-rice-warehouses
+
+- Changed paths: `(whole destination record)`.
+
+### honma-museum-of-art
+
+- Changed paths: `(whole destination record)`.
+
+### zao-ropeway-juhyo-kogen
+
+- Changed paths: `(whole destination record)`.
+
+### tendo-shogi-museum
+
+- Changed paths: `(whole destination record)`.
+
+### yonezawa-uesugi-shrine
+
+- Changed paths: `(whole destination record)`.

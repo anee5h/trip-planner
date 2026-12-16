@@ -12245,7 +12245,12 @@
     "notes": "Multi-municipality pilgrimage: Haguro-san and Gassan are in Tsuruoka City, Yudono-san on the Tsuruoka/Nishikawa border. Haguro-san is the usual entry (five-story pagoda, stone steps); Gassan is climbable only in summer.",
     "status": "beta",
     "relationships": {
-      "gatewayHubId": "yamagata-city"
+      "gatewayHubId": "yamagata-city",
+      "nearbyDestinationIds": [
+        "chokai",
+        "chido-museum",
+        "kamo-aquarium"
+      ]
     },
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Torii_in_the_mist_v1.JPG/1920px-Torii_in_the_mist_v1.JPG",
     "walkingIntensity": "high",
@@ -20849,7 +20854,11 @@
     "status": "beta",
     "relationships": {
       "featuredDestinationIds": [],
-      "nearbyDestinationIds": [],
+      "nearbyDestinationIds": [
+        "yamadera-yamagata",
+        "mount-zao-yamagata",
+        "zao-ropeway-juhyo-kogen"
+      ],
       "gatewayHubId": "yamagata-city"
     },
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/%E9%8A%80%E5%B1%B1%E6%B8%A9%E6%B3%89_Ginzan_Onsen_%287809473788%29.jpg/1920px-%E9%8A%80%E5%B1%B1%E6%B8%A9%E6%B3%89_Ginzan_Onsen_%287809473788%29.jpg",
@@ -58830,8 +58839,10 @@
       "featuredDestinationIds": [],
       "nearbyDestinationIds": [
         "okama-crater-yamagata",
+        "zao-ropeway-juhyo-kogen",
         "ginzan-onsen-yamagata",
-        "zao-fox-village-miyagi"
+        "yamadera-yamagata",
+        "yamagata-city"
       ],
       "parentDestinationId": "yamagata-city"
     },
@@ -70724,7 +70735,12 @@
     "notes": "Access via Zao Echo Line toll road (closed Nov–Apr due to snow). The crater sits on the Yamagata–Miyagi prefectural border (officially listed as Kawasaki Town, Miyagi; boundary undetermined); the standard approach is the Zao Ropeway from Yamagata City's Zao Onsen. On cloudy days the lake can be completely hidden; best views are on clear summer mornings.",
     "status": "beta",
     "relationships": {
-      "gatewayHubId": "yamagata-city"
+      "gatewayHubId": "yamagata-city",
+      "nearbyDestinationIds": [
+        "mount-zao-yamagata",
+        "zao-ropeway-juhyo-kogen",
+        "ginzan-onsen-yamagata"
+      ]
     },
     "role": "standalone",
     "placeType": "destination",
@@ -104351,7 +104367,10 @@
       "featuredDestinationIds": [],
       "nearbyDestinationIds": [
         "ginzan-onsen-yamagata",
-        "mount-zao-yamagata"
+        "mount-zao-yamagata",
+        "zao-ropeway-juhyo-kogen",
+        "yamagata-castle",
+        "yamagata-bunshokan"
       ],
       "parentDestinationId": "yamagata-city"
     },
@@ -104523,7 +104542,22 @@
     "parking": "Available around major attractions; confirm local restrictions.",
     "notes": "Capital of Yamagata Prefecture; gateway to Yamadera, Zao, and the fruit orchards of the Murayama basin.",
     "relationships": {
-      "featuredDestinationIds": []
+      "featuredDestinationIds": [
+        "yamadera-yamagata",
+        "yamagata-bunshokan",
+        "yamagata-castle",
+        "zao-ropeway-juhyo-kogen"
+      ],
+      "nearbyDestinationIds": [
+        "yamadera-yamagata",
+        "yamagata-bunshokan",
+        "yamagata-castle",
+        "zao-ropeway-juhyo-kogen",
+        "mount-zao-yamagata",
+        "kaminoyama-castle-town",
+        "tendo-shogi-museum",
+        "yonezawa-uesugi-shrine"
+      ]
     },
     "status": "published",
     "travelEstimate": {
@@ -104565,7 +104599,7 @@
           {
             "type": "calculated",
             "url": "catalogue-model://kai-89",
-            "title": "hub-window-model-v1; hub exploration window: importance notable, 3 children, metro=false",
+            "title": "hub-window-model-v1; hub exploration window: importance notable, 5 children, metro=false",
             "accessedAt": "2026-08-14"
           }
         ],
@@ -104596,7 +104630,7 @@
       "method": "model",
       "modelVersion": "hub-window-model-v1",
       "confidence": "low",
-      "basis": "hub exploration window: importance notable, 3 children, metro=false"
+      "basis": "hub exploration window: importance notable, 5 children, metro=false"
     },
     "comfortMetadata": {
       "method": "model",
@@ -169319,7 +169353,13 @@
       "confidence": "low"
     },
     "relationships": {
-      "parentDestinationId": "yamagata-city"
+      "parentDestinationId": "yamagata-city",
+      "nearbyDestinationIds": [
+        "yamagata-city",
+        "yamagata-castle",
+        "yamadera-yamagata",
+        "zao-ropeway-juhyo-kogen"
+      ]
     },
     "schemaVersion": 2,
     "comfortMetadata": {
@@ -169562,7 +169602,13 @@
       "confidence": "low"
     },
     "relationships": {
-      "gatewayHubId": "yamagata-city"
+      "gatewayHubId": "yamagata-city",
+      "nearbyDestinationIds": [
+        "yamagata-city",
+        "yamagata-castle",
+        "zao-ropeway-juhyo-kogen",
+        "yamadera-yamagata"
+      ]
     },
     "schemaVersion": 2,
     "transportMetadata": {
@@ -173226,7 +173272,16 @@
         "sortOrder": 48
       }
     ],
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "yamagata-city",
+      "nearbyDestinationIds": [
+        "yamagata-city",
+        "yamagata-bunshokan",
+        "yamadera-yamagata",
+        "zao-ropeway-juhyo-kogen",
+        "kaminoyama-castle-town"
+      ]
+    },
     "content": {
       "en": {
         "name": "Yamagata Castle",
@@ -192434,7 +192489,13 @@
         "sortOrder": 12
       }
     ],
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": [
+        "dewa-sanzan-yamagata",
+        "chido-museum",
+        "kamo-aquarium"
+      ]
+    },
     "content": {
       "en": {
         "name": "Chokai Quasi-National Park",
@@ -267668,6 +267729,2767 @@
             "type": "tourism_board",
             "url": "https://niigata-kankou.or.jp/spot/detail_7110.html",
             "title": "Niigata tourism: Ponshukan station access",
+            "accessedAt": "2026-12-17"
+          }
+        ]
+      }
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    }
+  },
+  {
+    "id": "kamo-aquarium",
+    "name": "Kamo Aquarium",
+    "nameJa": "加茂水族館",
+    "aliases": [
+      "加茂水族館",
+      "鶴岡市立加茂水族館",
+      "東北エプソンアクアリウムかもすい",
+      "かもすい",
+      "かもすいぞくかん",
+      "Kamo Aquarium",
+      "Kamo Suizokukan",
+      "Tsuruoka City Kamo Aquarium"
+    ],
+    "prefecture": "Yamagata",
+    "region": "Tohoku",
+    "kind": "aquarium",
+    "role": "standalone",
+    "placeType": "destination",
+    "importance": "major",
+    "municipalityId": "Yamagata:tsuruoka",
+    "coordinates": {
+      "lat": 38.761647,
+      "lng": 139.724698
+    },
+    "categories": [
+      "Aquarium",
+      "Family",
+      "Marine Life",
+      "Nature"
+    ],
+    "tags": [
+      "Kamo Aquarium",
+      "加茂水族館",
+      "Tsuruoka City",
+      "Tsuruoka",
+      "Yamagata",
+      "Aquarium",
+      "Jellyfish",
+      "Marine Life",
+      "Family"
+    ],
+    "description": "A municipal aquarium on the Sea of Japan coast in Tsuruoka, Yamagata, known for its large jellyfish collection, with galleries displaying roughly 100 jellyfish species alongside Shonai marine life, sea lion shows and family exhibits.",
+    "highlights": [
+      "Jellyfish galleries with roughly 100 species in the Kurage Dream Hall",
+      "Ordinary adult admission ¥1,500; open year-round 09:00–17:00 with last entry 16:00",
+      "Shonai Kotsu bus from JR Tsuruoka Station takes about 40 minutes to the aquarium stop; check the last return bus"
+    ],
+    "notes": "The official hours page lists 09:00–17:00 with last admission at 16:00; the aquarium is open year-round with no fixed closing days, but its FAQ notes that temporary winter maintenance closures can be announced in advance. Ordinary individual adult admission is ¥1,500 (groups of 10 or more ¥1,350), elementary and junior high school students ¥500 individually or ¥450 in a group, preschoolers free, all tax included; annual passes (adult ¥3,000, student ¥1,250), school/group waivers, disability discounts (adult ¥500, student ¥200, one caregiver free with certificate) are separate. A December 4, 2026 notice waives elementary and junior high school admission from January 1 to February 28, 2027 (¥500/¥450 to ¥0); the ordinary adult rate is unchanged. Restaurant hours are 11:00–15:00, the shop 09:20–16:30 and the entrance snack stand 09:30–16:30, with occasional shortened hours. Access from JR Tsuruoka Station is by Shonai Kotsu bus toward Yunohama Onsen via Kamo, about 40 minutes on the aquarium's official access page (the Shonai Kotsu guide gives about 30 minutes; road conditions can lengthen the ride) to the Kamo Suizokukan stop, immediately at the aquarium; buses via Zenpoji do not stop at the aquarium. The 2026-04-01 timetable lists the last weekday bus from Kamo Suizokukan to Tsuruoka Station at 19:31 (arriving 20:00) and the last weekend/holiday bus at 17:26 (arriving 18:00), with weekend/holiday schedules on August 13–16 and December 30–January 5, so check the last return before a late visit. By taxi it is about 30 minutes from JR Tsuruoka Station; by car about 15 minutes from Tsuruoka IC. The first parking area has about 500 spaces across four areas (aquarium, Rainbow Beach, behind Kamo Fisheries High School and a temporary overflow area behind the Prefectural Fisheries Technology Center), all requiring a short walk to the aquarium with one-way traffic rules; accessible parking is available near the entrance.",
+    "notesJa": "公式の開館時間は9:00〜17:00（最終入館16:00）。年中無休ですが、公式Q&Aでは冬期間のメンテナンスで臨時休館することがあり、事前にお知らせすると案内されています。個人の通常入館料は一般1,500円（10名以上の団体1,350円）、小・中学生は個人500円（団体450円）、幼児無料（税込）。年間パスポート（一般3,000円・小中学生1,250円）、学校行事等の減免、障害者手帳提示による割引（一般500円・小中学生200円、介助者1名無料）は別途の扱いです。2026年12月4日のお知らせでは2027年1月1日〜2月28日の期間、小・中学生の入館料が無料（個人500円・団体450円が0円）となりますが、一般料金は変更されません。レストランは11:00〜15:00、ショップは9:20〜16:30、軽食売店は9:30〜16:30（時短営業の場合あり）。JR鶴岡駅からは庄内交通バス「湯野浜温泉行き（加茂経由）」で「加茂水族館」下車すぐ。公式アクセスでは約40分、庄内交通の観光案内では約30分とされ、道路状況により延びることがあります。「善宝寺経由」は加茂水族館に停車しません。令和8年4月1日改正の時刻表では、加茂水族館発の最終バスは平日19:31（鶴岡駅前20:00着）、土日祝17:26（鶴岡駅前18:00着）で、8月13日〜16日と12月30日〜1月5日は土日祝ダイヤ。遅い時間の見学では最終便を確認してください。タクシーはJR鶴岡駅から約30分、車は鶴岡ICから約15分。第1駐車場は4エリア合計約500台で、いずれも水族館まで徒歩、場内は原則一方通行です。障害者用駐車スペースもあります（冬期間は誘導員なし）。",
+    "parking": "About 500 spaces across four first-parking areas (aquarium, Rainbow Beach, behind Kamo Fisheries High School and a temporary overflow area behind the Prefectural Fisheries Technology Center); all require walking to the aquarium and one-way traffic rules apply. Accessible spaces are near the entrance.",
+    "parkingJa": "第1駐車場は4エリア（水族館、レインボービーチ、加茂水産高校裏緑地、県水産技術振興センター裏の混雑時のみ開設の臨時駐車場）合計で約500台。いずれも水族館まで徒歩で、場内は原則一方通行です。入口付近に障害者用駐車スペースがあります。",
+    "openingHours": "09:00–17:00 (last admission 16:00). Open year-round with no fixed closing days; temporary winter maintenance closures may be announced in advance.",
+    "openingHoursJa": "9:00〜17:00（最終入館16:00）。年中無休ですが、冬期間はメンテナンスのため臨時休館することがあり、事前にお知らせがあります。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-16",
+      "sourceUrl": "https://kamo-kurage.jp/nyukan/"
+    },
+    "content": {
+      "en": {
+        "name": "Kamo Aquarium",
+        "description": "A municipal aquarium on the Sea of Japan coast in Tsuruoka, Yamagata, known for its large jellyfish collection, with galleries displaying roughly 100 jellyfish species alongside Shonai marine life, sea lion shows and family exhibits.",
+        "highlights": [
+          "Jellyfish galleries with roughly 100 species in the Kurage Dream Hall",
+          "Ordinary adult admission ¥1,500; open year-round 09:00–17:00 with last entry 16:00",
+          "Shonai Kotsu bus from JR Tsuruoka Station takes about 40 minutes to the aquarium stop; check the last return bus"
+        ],
+        "notes": "The official hours page lists 09:00–17:00 with last admission at 16:00; the aquarium is open year-round with no fixed closing days, but its FAQ notes that temporary winter maintenance closures can be announced in advance. Ordinary individual adult admission is ¥1,500 (groups of 10 or more ¥1,350), elementary and junior high school students ¥500 individually or ¥450 in a group, preschoolers free, all tax included; annual passes (adult ¥3,000, student ¥1,250), school/group waivers, disability discounts (adult ¥500, student ¥200, one caregiver free with certificate) are separate. A December 4, 2026 notice waives elementary and junior high school admission from January 1 to February 28, 2027 (¥500/¥450 to ¥0); the ordinary adult rate is unchanged. Restaurant hours are 11:00–15:00, the shop 09:20–16:30 and the entrance snack stand 09:30–16:30, with occasional shortened hours. Access from JR Tsuruoka Station is by Shonai Kotsu bus toward Yunohama Onsen via Kamo, about 40 minutes on the aquarium's official access page (the Shonai Kotsu guide gives about 30 minutes; road conditions can lengthen the ride) to the Kamo Suizokukan stop, immediately at the aquarium; buses via Zenpoji do not stop at the aquarium. The 2026-04-01 timetable lists the last weekday bus from Kamo Suizokukan to Tsuruoka Station at 19:31 (arriving 20:00) and the last weekend/holiday bus at 17:26 (arriving 18:00), with weekend/holiday schedules on August 13–16 and December 30–January 5, so check the last return before a late visit. By taxi it is about 30 minutes from JR Tsuruoka Station; by car about 15 minutes from Tsuruoka IC. The first parking area has about 500 spaces across four areas (aquarium, Rainbow Beach, behind Kamo Fisheries High School and a temporary overflow area behind the Prefectural Fisheries Technology Center), all requiring a short walk to the aquarium with one-way traffic rules; accessible parking is available near the entrance.",
+        "parking": "About 500 spaces across four first-parking areas (aquarium, Rainbow Beach, behind Kamo Fisheries High School and a temporary overflow area behind the Prefectural Fisheries Technology Center); all require walking to the aquarium and one-way traffic rules apply. Accessible spaces are near the entrance.",
+        "openingHours": "09:00–17:00 (last admission 16:00). Open year-round with no fixed closing days; temporary winter maintenance closures may be announced in advance."
+      },
+      "ja": {
+        "name": "加茂水族館",
+        "description": "山形県鶴岡市の日本海沿いにある市立水族館。約100種類のクラゲを展示するクラゲドリーム館を中心に、庄内の海や川の生き物、アシカショーなども楽しめます。",
+        "highlights": [
+          "約100種類のクラゲを展示するクラゲドリーム館",
+          "一般大人の通常入館料は1,500円、通年9:00〜17:00（最終入館16:00）",
+          "JR鶴岡駅から庄内交通バスで約40分「加茂水族館」下車すぐ。最終バスの確認が必要"
+        ],
+        "notes": "公式の開館時間は9:00〜17:00（最終入館16:00）。年中無休ですが、公式Q&Aでは冬期間のメンテナンスで臨時休館することがあり、事前にお知らせすると案内されています。個人の通常入館料は一般1,500円（10名以上の団体1,350円）、小・中学生は個人500円（団体450円）、幼児無料（税込）。年間パスポート（一般3,000円・小中学生1,250円）、学校行事等の減免、障害者手帳提示による割引（一般500円・小中学生200円、介助者1名無料）は別途の扱いです。2026年12月4日のお知らせでは2027年1月1日〜2月28日の期間、小・中学生の入館料が無料（個人500円・団体450円が0円）となりますが、一般料金は変更されません。レストランは11:00〜15:00、ショップは9:20〜16:30、軽食売店は9:30〜16:30（時短営業の場合あり）。JR鶴岡駅からは庄内交通バス「湯野浜温泉行き（加茂経由）」で「加茂水族館」下車すぐ。公式アクセスでは約40分、庄内交通の観光案内では約30分とされ、道路状況により延びることがあります。「善宝寺経由」は加茂水族館に停車しません。令和8年4月1日改正の時刻表では、加茂水族館発の最終バスは平日19:31（鶴岡駅前20:00着）、土日祝17:26（鶴岡駅前18:00着）で、8月13日〜16日と12月30日〜1月5日は土日祝ダイヤ。遅い時間の見学では最終便を確認してください。タクシーはJR鶴岡駅から約30分、車は鶴岡ICから約15分。第1駐車場は4エリア合計約500台で、いずれも水族館まで徒歩、場内は原則一方通行です。障害者用駐車スペースもあります（冬期間は誘導員なし）。",
+        "parking": "第1駐車場は4エリア（水族館、レインボービーチ、加茂水産高校裏緑地、県水産技術振興センター裏の混雑時のみ開設の臨時駐車場）合計で約500台。いずれも水族館まで徒歩で、場内は原則一方通行です。入口付近に障害者用駐車スペースがあります。",
+        "openingHours": "9:00〜17:00（最終入館16:00）。年中無休ですが、冬期間はメンテナンスのため臨時休館することがあり、事前にお知らせがあります。"
+      }
+    },
+    "officialWebsite": "https://kamo-kurage.jp/",
+    "officialWebsiteRequirement": "required",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Kamo_Aquarium_20160505.jpg/1280px-Kamo_Aquarium_20160505.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Kamo_Aquarium_20160505.jpg/1280px-Kamo_Aquarium_20160505.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "attribution": "掬茶, CC BY-SA 4.0, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamo_Aquarium_20160505.jpg"
+    },
+    "transportOptions": {},
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "collections": [],
+    "recommendedVisitHours": {
+      "min": 2,
+      "max": 3
+    },
+    "durationMetadata": {
+      "method": "manual",
+      "modelVersion": "duration-model-v1",
+      "confidence": "medium",
+      "basis": "Editorial estimate for the jellyfish galleries, sea lion and local marine exhibits, plus a break; 2–3 hours at a relaxed pace."
+    },
+    "walkingMin": 75,
+    "walkingIntensity": "low",
+    "walkingMetadata": {
+      "method": "manual",
+      "unit": "minutes",
+      "modelVersion": "walking-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for walking through the multi-floor aquarium galleries and to the entrance and parking areas."
+    },
+    "indoorPercent": 80,
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 8,
+      "walkingIntensity": 2
+    },
+    "comfortMetadata": {
+      "method": "manual",
+      "modelVersion": "comfort-model-v1",
+      "confidence": "low",
+      "basis": "Mostly indoor galleries with level routes and elevators; the approach and parking are outdoors, and winter coastal weather can be cold and windy."
+    },
+    "crowdMetadata": {
+      "method": "unknown",
+      "modelVersion": "crowd-model-v1",
+      "confidence": "unknown",
+      "basis": "No stable crowd vector was verified; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "ratings": {
+      "overall": 8.7,
+      "couple": 8.5,
+      "summer": 8.4,
+      "winter": 8.5,
+      "rain": 8.6,
+      "food": 7.8,
+      "photography": 8.8,
+      "relaxation": 8.6,
+      "value": 8.4,
+      "uniqueness": 8.9,
+      "family": 9.2,
+      "accessibility": 8.4
+    },
+    "ratingsSchemaVersion": 2,
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "season": {
+      "spring": 8.4,
+      "summer": 8.3,
+      "autumn": 8.4,
+      "winter": 8.7
+    },
+    "bestMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "bestSeason": "All Year",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor jellyfish galleries make the aquarium a year-round stop; winter is quieter, while summer brings family visitors and coastal traffic."
+    },
+    "status": "published",
+    "addedAt": "2026-12-17",
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 1500,
+        "max": 1500
+      },
+      "scope": "general_entry",
+      "basis": "Official Kamo Aquarium hours and admission page lists ordinary individual adult admission at ¥1,500 (groups of 10 or more ¥1,350), elementary and junior high school students ¥500 individually or ¥450 in a group, preschoolers free, tax included; annual passes, school/group waivers, disability discounts and restaurant/shop purchases are separate. The December 4, 2026 notice waives elementary and junior high school admission from January 1 to February 28, 2027, but the ordinary adult rate is unchanged.",
+      "sourceUrls": [
+        "https://kamo-kurage.jp/nyukan/",
+        "https://kamo-kurage.jp/topics/post-kurage17074/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_required_access",
+      "access": "bus",
+      "fare": [
+        840,
+        840
+      ],
+      "fareBasis": "one_way",
+      "coverage": "all_required_access",
+      "sourceUrls": [
+        "https://www.shonaikotsu.jp/local_bus/unchin.html",
+        "https://www.shonaikotsu.jp/tourism/yunohama.html",
+        "https://kamo-kurage.jp/access/",
+        "https://www.shonaikotsu.jp/local_bus/t04_kamo.html"
+      ],
+      "basis": "JR Tsuruoka Station is the canonical arrival point. Shonai Kotsu's 2026-04-01 fare table lists the 加茂水族館 stop at ¥840 ordinary adult one-way from 鶴岡駅前, and its Tsuruoka-Yunohama line tourism guide places the aquarium immediately at that stop (about 30 minutes from the station; the aquarium's own access page says about 40 minutes because road conditions can lengthen the ride). The aquarium access page specifies the Yunohama Onsen line via Kamo and warns that buses via Zenpoji do not stop at the aquarium. The fare includes the complete bus leg; meals, shopping and optional taxi travel are separate.",
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "relationships": {
+      "nearbyDestinationIds": [
+        "chido-museum",
+        "sankyo-soko-rice-warehouses",
+        "honma-museum-of-art",
+        "dewa-sanzan-yamagata"
+      ]
+    },
+    "editorial": {
+      "lifecycle": "published",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "Meguruto editorial",
+      "checkedAt": "2026-12-17",
+      "freshness": "current",
+      "changeSummary": "KAI-525: added Kamo Aquarium as a Tsuruoka aquarium/family sight with verified year-round hours and closures, ordinary adult admission, Shonai Kotsu bus fare and last-return timetable caveats, parking details and a licensed Wikimedia Commons hero image.",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://kamo-kurage.jp/",
+          "title": "Kamo Aquarium official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://kamo-kurage.jp/nyukan/",
+          "title": "Kamo Aquarium: hours and admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://kamo-kurage.jp/access/",
+          "title": "Kamo Aquarium: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://kamo-kurage.jp/qanda/",
+          "title": "Kamo Aquarium: FAQ",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://kamo-kurage.jp/topics/post-kurage17074/",
+          "title": "Kamo Aquarium: winter 2026-2027 children's free-admission notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://kamo-kurage.jp/access/page-kurage5293/",
+          "title": "Kamo Aquarium: first parking area guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.shonaikotsu.jp/local_bus/unchin.html",
+          "title": "Shonai Kotsu: main section fares (revised 2026-04-01)",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.shonaikotsu.jp/tourism/yunohama.html",
+          "title": "Shonai Kotsu: Tsuruoka-Yunohama line sightseeing guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.shonaikotsu.jp/local_bus/t04_kamo.html",
+          "title": "Shonai Kotsu: Tsuruoka Station-Yunohama Onsen timetable (revised 2026-04-01)",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%8C%82%E6%B0%B4%E6%97%8F%E9%A4%A8",
+          "title": "Japanese Wikipedia: 鶴岡市立加茂水族館",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://commons.wikimedia.org/wiki/File:Kamo_Aquarium_20160505.jpg",
+          "title": "Wikimedia Commons: Kamo Aquarium 20160505",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "fieldSources": {
+        "description": [
+          {
+            "type": "official",
+            "url": "https://kamo-kurage.jp/",
+            "title": "Kamo Aquarium official site",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://kamo-kurage.jp/nyukan/",
+            "title": "Kamo Aquarium: hours and admission",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "notes": [
+          {
+            "type": "official",
+            "url": "https://kamo-kurage.jp/nyukan/",
+            "title": "Kamo Aquarium: hours and admission",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://kamo-kurage.jp/qanda/",
+            "title": "Kamo Aquarium: FAQ",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://kamo-kurage.jp/access/",
+            "title": "Kamo Aquarium: access",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://kamo-kurage.jp/topics/post-kurage17074/",
+            "title": "Kamo Aquarium: winter children's free-admission notice",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://kamo-kurage.jp/access/page-kurage5293/",
+            "title": "Kamo Aquarium: first parking area guide",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "manual",
+            "url": "https://www.shonaikotsu.jp/local_bus/t04_kamo.html",
+            "title": "Shonai Kotsu: Tsuruoka Station-Yunohama Onsen timetable",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://kamo-kurage.jp/nyukan/",
+            "title": "Kamo Aquarium: hours and admission",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://kamo-kurage.jp/qanda/",
+            "title": "Kamo Aquarium: FAQ",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "admission": [
+          {
+            "type": "official",
+            "url": "https://kamo-kurage.jp/nyukan/",
+            "title": "Kamo Aquarium: admission",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://kamo-kurage.jp/topics/post-kurage17074/",
+            "title": "Kamo Aquarium: winter children's free-admission notice",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "official",
+            "url": "https://kamo-kurage.jp/access/",
+            "title": "Kamo Aquarium: address 山形県鶴岡市今泉字大久保657-1",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "manual",
+            "url": "https://www.openstreetmap.org/?mlat=38.761647&mlon=139.724698#map=17/38.761647/139.724698",
+            "title": "OpenStreetMap coordinates: 38.761647, 139.724698",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "localTransport": [
+          {
+            "type": "official",
+            "url": "https://kamo-kurage.jp/access/",
+            "title": "Kamo Aquarium: bus access",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "manual",
+            "url": "https://www.shonaikotsu.jp/local_bus/unchin.html",
+            "title": "Shonai Kotsu: main section fares",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "manual",
+            "url": "https://www.shonaikotsu.jp/tourism/yunohama.html",
+            "title": "Shonai Kotsu: Tsuruoka-Yunohama line sightseeing guide",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "manual",
+            "url": "https://www.shonaikotsu.jp/local_bus/t04_kamo.html",
+            "title": "Shonai Kotsu: timetable",
+            "accessedAt": "2026-12-17"
+          }
+        ]
+      }
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    }
+  },
+  {
+    "id": "chido-museum",
+    "name": "Chido Museum",
+    "nameJa": "致道博物館",
+    "aliases": [
+      "致道博物館",
+      "ちどうはくぶつかん",
+      "Chido Museum",
+      "Chidō Museum",
+      "Tsuruoka Chido Museum",
+      "Chido Museum Tsuruoka"
+    ],
+    "prefecture": "Yamagata",
+    "region": "Tohoku",
+    "kind": "museum",
+    "role": "standalone",
+    "placeType": "destination",
+    "importance": "major",
+    "municipalityId": "Yamagata:tsuruoka",
+    "coordinates": {
+      "lat": 38.728213,
+      "lng": 139.82135
+    },
+    "categories": [
+      "Museum",
+      "History",
+      "Heritage",
+      "Architecture",
+      "Garden"
+    ],
+    "tags": [
+      "Chido Museum",
+      "致道博物館",
+      "Tsuruoka City",
+      "Tsuruoka",
+      "Yamagata",
+      "Museum",
+      "History",
+      "Heritage",
+      "Architecture",
+      "Garden"
+    ],
+    "description": "A museum beside Tsuruoka Park preserving architecture and collections from the Shonai region, including the former Nishitagawa District Office, the former Shonai lord's retreat, historic farmhouses, the Sakai Garden and folk crafts displays.",
+    "highlights": [
+      "Former Nishitagawa District Office and other relocated Meiji-era buildings",
+      "Ordinary adult admission ¥1,000; 09:00–17:00 March–November and 09:00–16:30 December–February",
+      "Shonai Kotsu route bus or Tsuruoka city loop bus from JR Tsuruoka Station drops off at the museum"
+    ],
+    "notes": "The official guide lists 09:00–17:00 from March to November (reception ends 16:30) and 09:00–16:30 from December to February (reception ends 16:00). It closes on Wednesdays and December 28–January 4, and may close some buildings for exhibition changes. Ordinary individual adult admission is ¥1,000 (groups of 20 or more ¥900), high school and university students ¥400 (group ¥300), elementary and junior high school students ¥300 (group ¥200), tax included; students should show ID, and disability certificate or Mirairo ID holders plus one companion receive half price. Special exhibitions and events may have separate conditions, so check the official calendar. Access by car is about 10 minutes from JR Tsuruoka Station and Tsuruoka IC per the official access page. Shonai Kotsu's tourism guide places the 致道博物館 bus stop immediately at the museum, about 10 minutes from Tsuruoka Station, with the route bus at ¥320 or the Tsuruoka city loop bus at ¥300 (fares revised 2026-04-01).",
+    "notesJa": "公式の館内案内では、3月〜11月は9:00〜17:00（受付終了16:30）、12月〜2月は9:00〜16:30（受付終了16:00）。休館日は水曜日と12月28日〜1月4日で、展示替えのため一部休館することがあります。個人の通常入館料は一般1,000円（20名以上の団体900円）、高大生400円（団体300円）、小・中学生300円（団体200円）で税込。学生証の提示が必要で、障害者手帳またはミライロIDの提示で本人と付添1名が半額になります。企画展示・イベントは別の条件の場合があるため公式カレンダーを確認してください。公式アクセスではJR鶴岡駅および鶴岡ICから車で約10分。庄内交通の観光案内では、鶴岡駅から約10分の「致道博物館」バス停が博物館すぐとなりにあり、路線バス320円・鶴岡市内循環バス300円（令和8年4月1日改正）と案内されています。",
+    "openingHours": "09:00–17:00 March–November (last entry 16:30); 09:00–16:30 December–February (last entry 16:00). Closed Wednesdays and December 28–January 4; some buildings may close for exhibition changes.",
+    "openingHoursJa": "3月〜11月 9:00〜17:00（受付終了16:30）、12月〜2月 9:00〜16:30（受付終了16:00）。水曜日と12月28日〜1月4日休館、展示替えで一部休館の場合あり。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-16",
+      "sourceUrl": "https://www.chido.jp/guide-2/"
+    },
+    "content": {
+      "en": {
+        "name": "Chido Museum",
+        "description": "A museum beside Tsuruoka Park preserving architecture and collections from the Shonai region, including the former Nishitagawa District Office, the former Shonai lord's retreat, historic farmhouses, the Sakai Garden and folk crafts displays.",
+        "highlights": [
+          "Former Nishitagawa District Office and other relocated Meiji-era buildings",
+          "Ordinary adult admission ¥1,000; 09:00–17:00 March–November and 09:00–16:30 December–February",
+          "Shonai Kotsu route bus or Tsuruoka city loop bus from JR Tsuruoka Station drops off at the museum"
+        ],
+        "notes": "The official guide lists 09:00–17:00 from March to November (reception ends 16:30) and 09:00–16:30 from December to February (reception ends 16:00). It closes on Wednesdays and December 28–January 4, and may close some buildings for exhibition changes. Ordinary individual adult admission is ¥1,000 (groups of 20 or more ¥900), high school and university students ¥400 (group ¥300), elementary and junior high school students ¥300 (group ¥200), tax included; students should show ID, and disability certificate or Mirairo ID holders plus one companion receive half price. Special exhibitions and events may have separate conditions, so check the official calendar. Access by car is about 10 minutes from JR Tsuruoka Station and Tsuruoka IC per the official access page. Shonai Kotsu's tourism guide places the 致道博物館 bus stop immediately at the museum, about 10 minutes from Tsuruoka Station, with the route bus at ¥320 or the Tsuruoka city loop bus at ¥300 (fares revised 2026-04-01).",
+        "openingHours": "09:00–17:00 March–November (last entry 16:30); 09:00–16:30 December–February (last entry 16:00). Closed Wednesdays and December 28–January 4; some buildings may close for exhibition changes."
+      },
+      "ja": {
+        "name": "致道博物館",
+        "description": "鶴岡公園の西隣にあり、旧西田川郡役所や旧庄内藩主御隠殿、旧渋谷家住宅、民具の蔵、酒井氏庭園など庄内の歴史・文化を伝える博物館。",
+        "highlights": [
+          "旧西田川郡役所など明治期の建築物を移築保存",
+          "一般大人の通常入館料は1,000円、3月〜11月は9:00〜17:00、12月〜2月は9:00〜16:30",
+          "JR鶴岡駅から庄内交通の路線バスまたは鶴岡市内循環バスで「致道博物館」下車すぐ"
+        ],
+        "notes": "公式の館内案内では、3月〜11月は9:00〜17:00（受付終了16:30）、12月〜2月は9:00〜16:30（受付終了16:00）。休館日は水曜日と12月28日〜1月4日で、展示替えのため一部休館することがあります。個人の通常入館料は一般1,000円（20名以上の団体900円）、高大生400円（団体300円）、小・中学生300円（団体200円）で税込。学生証の提示が必要で、障害者手帳またはミライロIDの提示で本人と付添1名が半額になります。企画展示・イベントは別の条件の場合があるため公式カレンダーを確認してください。公式アクセスではJR鶴岡駅および鶴岡ICから車で約10分。庄内交通の観光案内では、鶴岡駅から約10分の「致道博物館」バス停が博物館すぐとなりにあり、路線バス320円・鶴岡市内循環バス300円（令和8年4月1日改正）と案内されています。",
+        "openingHours": "3月〜11月 9:00〜17:00（受付終了16:30）、12月〜2月 9:00〜16:30（受付終了16:00）。水曜日と12月28日〜1月4日休館、展示替えで一部休館の場合あり。"
+      }
+    },
+    "officialWebsite": "https://www.chido.jp/",
+    "officialWebsiteRequirement": "required",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/8/85/Former_Tsuruoka_Police_Station%2C_Chid%C5%8D_Museum_01.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Former_Tsuruoka_Police_Station%2C_Chid%C5%8D_Museum_01.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.1 jp",
+      "attribution": "ひきこもりたい, CC BY-SA 2.1 jp, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Former_Tsuruoka_Police_Station,_Chid%C5%8D_Museum_01.jpg"
+    },
+    "transportOptions": {},
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "collections": [],
+    "recommendedVisitHours": {
+      "min": 2,
+      "max": 3
+    },
+    "durationMetadata": {
+      "method": "manual",
+      "modelVersion": "duration-model-v1",
+      "confidence": "medium",
+      "basis": "Editorial estimate for the main museum buildings, folk-craft storehouses, garden and special exhibition space; 2–3 hours at a relaxed pace."
+    },
+    "walkingMin": 90,
+    "walkingIntensity": "medium",
+    "walkingMetadata": {
+      "method": "manual",
+      "unit": "minutes",
+      "modelVersion": "walking-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for walking between the museum buildings, garden paths and exhibition rooms on the Tsuruoka Park site."
+    },
+    "indoorPercent": 45,
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 6,
+      "walkingIntensity": 3
+    },
+    "comfortMetadata": {
+      "method": "manual",
+      "modelVersion": "comfort-model-v1",
+      "confidence": "low",
+      "basis": "Several historic buildings provide indoor shelter, but the garden and paths between buildings are outdoors; heat and rain affect comfort."
+    },
+    "crowdMetadata": {
+      "method": "unknown",
+      "modelVersion": "crowd-model-v1",
+      "confidence": "unknown",
+      "basis": "No stable crowd vector was verified; unknown stays unknown."
+    },
+    "weatherDependence": "moderate",
+    "ratings": {
+      "overall": 8.6,
+      "couple": 8.4,
+      "summer": 8.2,
+      "winter": 7.8,
+      "rain": 7.4,
+      "food": 7.2,
+      "photography": 8.7,
+      "relaxation": 8.3,
+      "value": 8.7,
+      "uniqueness": 8.4,
+      "family": 8.2,
+      "accessibility": 7.6
+    },
+    "ratingsSchemaVersion": 2,
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "season": {
+      "spring": 8.9,
+      "summer": 8.2,
+      "autumn": 9,
+      "winter": 7.5
+    },
+    "bestMonths": [
+      4,
+      5,
+      6,
+      10,
+      11
+    ],
+    "bestSeason": "Spring & Autumn",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "The historic buildings are visitable year-round, while the garden and Tsuruoka Park setting are most pleasant in spring and autumn; winter is colder and several exhibits may change."
+    },
+    "status": "published",
+    "addedAt": "2026-12-17",
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 1000,
+        "max": 1000
+      },
+      "scope": "general_entry",
+      "basis": "Official Chido Museum guide lists ordinary individual adult admission at ¥1,000 (groups of 20 or more ¥900), high school/university students ¥400 (group ¥300), elementary/junior high school students ¥300 (group ¥200), tax included; student ID and disability certificate discounts apply, and special exhibitions/events may have separate conditions.",
+      "sourceUrls": [
+        "https://www.chido.jp/guide-2/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_required_access",
+      "access": "bus",
+      "fare": [
+        300,
+        320
+      ],
+      "fareBasis": "one_way",
+      "coverage": "all_required_access",
+      "sourceUrls": [
+        "https://www.shonaikotsu.jp/tourism/yunohama.html",
+        "https://www.shonaikotsu.jp/local_bus/unchin.html",
+        "https://www.chido.jp/access/"
+      ],
+      "basis": "JR Tsuruoka Station is the canonical arrival point. Shonai Kotsu's tourism guide lists the 致道博物館 bus stop immediately at the museum, about 10 minutes from Tsuruoka Station, with the route bus fare ¥320 or the Tsuruoka city loop bus fare ¥300 (fares revised 2026-04-01; also in the operator's fare table). The official museum access page gives about 10 minutes by car from JR Tsuruoka Station and Tsuruoka IC. The bus fare covers the complete station-to-museum leg; special exhibition tickets and meals are separate.",
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "relationships": {
+      "nearbyDestinationIds": [
+        "kamo-aquarium",
+        "sankyo-soko-rice-warehouses",
+        "honma-museum-of-art",
+        "dewa-sanzan-yamagata"
+      ]
+    },
+    "editorial": {
+      "lifecycle": "published",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "Meguruto editorial",
+      "checkedAt": "2026-12-17",
+      "freshness": "current",
+      "changeSummary": "KAI-525: added Chido Museum as a Tsuruoka museum/heritage sight with verified seasonal hours and closures, ordinary adult admission, station bus fare and stop details, official access caveats and a licensed Wikimedia Commons hero image.",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.chido.jp/",
+          "title": "Chido Museum official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.chido.jp/guide-2/",
+          "title": "Chido Museum: guide, hours and admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.chido.jp/access/",
+          "title": "Chido Museum: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.chido.jp/about/",
+          "title": "Chido Museum: history and overview",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.shonaikotsu.jp/tourism/yunohama.html",
+          "title": "Shonai Kotsu: Tsuruoka-Yunohama line sightseeing guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.shonaikotsu.jp/local_bus/unchin.html",
+          "title": "Shonai Kotsu: main section fares (revised 2026-04-01)",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%87%B4%E9%81%93%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 致道博物館",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://commons.wikimedia.org/wiki/File:Former_Tsuruoka_Police_Station,_Chid%C5%8D_Museum_01.jpg",
+          "title": "Wikimedia Commons: Former Tsuruoka Police Station, Chido Museum 01",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "fieldSources": {
+        "description": [
+          {
+            "type": "official",
+            "url": "https://www.chido.jp/about/",
+            "title": "Chido Museum: history and overview",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.chido.jp/guide-2/",
+            "title": "Chido Museum: buildings and garden",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "notes": [
+          {
+            "type": "official",
+            "url": "https://www.chido.jp/guide-2/",
+            "title": "Chido Museum: hours, closures and admission",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.chido.jp/access/",
+            "title": "Chido Museum: access",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "manual",
+            "url": "https://www.shonaikotsu.jp/tourism/yunohama.html",
+            "title": "Shonai Kotsu: Tsuruoka-Yunohama line sightseeing guide",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://www.chido.jp/guide-2/",
+            "title": "Chido Museum: hours and closed days",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "admission": [
+          {
+            "type": "official",
+            "url": "https://www.chido.jp/guide-2/",
+            "title": "Chido Museum: admission",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "official",
+            "url": "https://www.chido.jp/access/",
+            "title": "Chido Museum: address 山形県鶴岡市家中新町10番18号",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "manual",
+            "url": "https://www.openstreetmap.org/?mlat=38.728213&mlon=139.82135#map=17/38.728213/139.82135",
+            "title": "OpenStreetMap coordinates: 38.728213, 139.82135",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "localTransport": [
+          {
+            "type": "official",
+            "url": "https://www.chido.jp/access/",
+            "title": "Chido Museum: access",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "manual",
+            "url": "https://www.shonaikotsu.jp/tourism/yunohama.html",
+            "title": "Shonai Kotsu: museum stop and fares",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "manual",
+            "url": "https://www.shonaikotsu.jp/local_bus/unchin.html",
+            "title": "Shonai Kotsu: main section fares",
+            "accessedAt": "2026-12-17"
+          }
+        ]
+      }
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    }
+  },
+  {
+    "id": "sankyo-soko-rice-warehouses",
+    "name": "Sankyo Soko Rice Warehouses",
+    "nameJa": "山居倉庫",
+    "aliases": [
+      "山居倉庫",
+      "さんきょそうこ",
+      "Sankyo Soko",
+      "Sankyo Warehouse",
+      "Sankyo Soko Rice Warehouses",
+      "Sankyo Warehouses Sakata"
+    ],
+    "prefecture": "Yamagata",
+    "region": "Tohoku",
+    "kind": "historic",
+    "role": "standalone",
+    "placeType": "destination",
+    "importance": "major",
+    "municipalityId": "Yamagata:sakata",
+    "coordinates": {
+      "lat": 38.911203,
+      "lng": 139.836932
+    },
+    "categories": [
+      "Heritage",
+      "History",
+      "Architecture",
+      "Landmark",
+      "Historic Site"
+    ],
+    "tags": [
+      "Sankyo Soko",
+      "山居倉庫",
+      "Sakata City",
+      "Sakata",
+      "Yamagata",
+      "Heritage",
+      "History",
+      "Rice Warehouse",
+      "Keyaki",
+      "Historic Site"
+    ],
+    "description": "A National Historic Site on the Sakata waterfront consisting of white-walled earthen rice storehouses built in 1893 beside a keyaki tree-lined avenue, preserving the landscape of the Shonai rice port.",
+    "highlights": [
+      "Twelve white-walled rice storehouses built in 1893 beside a historic keyaki tree avenue",
+      "Exterior and grounds free to view at any time; free Sankyo Soko Information Center 09:00–16:30",
+      "National Historic Site; former rice museum is closed and the tourist shop moved to Irohagura Park in 2025"
+    ],
+    "notes": "Sakata City's official page (updated December 4, 2026) describes Sankyo Soko as a National Historic Site (designated March 2021) built in 1893 by the former Sakai lord: twelve white-walled earthen storehouses, nine used as agricultural warehouses until 2022, with a keyaki avenue and a rice capacity of 10,800 tonnes (180,000 bales). The Sankyo Soko Information Center opened on April 14, 2025 in part of warehouse 12 (the former Sakata Yume no Kura site) and explains the site's history and rice-distribution role. The exterior can be viewed at any time and is illuminated from sunset to 22:00; the information center is open 09:00–16:30 and closed December 29–January 3, but the city notice adds a temporary closure on December 28, 2026 for a warehouse environment survey, making the center closed December 28, 2026–January 3, 2027. Admission to the exterior and information center is free. Except for warehouse 12 (information center and toilets), warehouse, office and research-building interiors cannot be visited; Sakata Tourism notes the former Shonai Rice History Museum in warehouse 1 is closed indefinitely for building safety (Sakata City notice updated March 7, 2025), and the Sakata Yume no Kura shop moved to Irohagura Park in March 2025. The city warns that the keyaki avenue may close temporarily in strong wind or typhoon conditions, and tree-care barriers remain on part of the avenue between warehouses 1 and 2; pets (except assistance dogs), smoking and open flame are prohibited. Access: the city page says from Sakata Station take the municipal Runrun bus or the Sakata Station University Line 9 minutes (15 minutes on some trips) to Sankyo Soko-mae and walk immediately to the site, or about 15 minutes by car from Sakata IC; parking has 27 standard and 3 large-vehicle spaces. Sakata Tourism's Runrun Bus page states the Sakata City welfare shared bus fare is ¥200 per ride (elementary through high school ¥100, preschool free).",
+    "notesJa": "酒田市公式ページ（2026年12月4日更新）では、山居倉庫は2021年3月に国指定史跡となった明治26年（1893）築の米保管倉庫で、白壁・土蔵づくりの12棟のうち9棟が2022年まで農業倉庫として使われ、収容能力は10,800トン（18万俵）、背面のケヤキ並木と二重屋根などの工夫が伝えられています。2025年4月14日には12号棟の一部（旧酒田夢の倶楽跡地）に「山居倉庫インフォメーションセンター」が開館し、史跡の価値や米流通の歴史を解説しています。倉庫外観は終日見学でき、日没から22時までライトアップされます。インフォメーションセンターは9:00〜16:30、12月29日〜1月3日休館ですが、2026年12月28日は倉庫内部の環境調査のため臨時休館となり、2026年12月28日〜2027年1月3日は休館です。外観とインフォメーションセンターは無料です。12号棟（センター・トイレ）以外の倉庫・事務所棟・研究室棟内部は見学できません。酒田市の案内では1号棟の庄内米歴史資料館は建物の安全性確認のため当面の間閉館（2025年3月7日更新）、酒田夢の倶楽は2025年3月にいろは蔵パークへ移転しています。強風・台風接近時はケヤキ並木が一時封鎖される場合があり、1〜2号棟間の一部では樹勢回復の養生中です。敷地内はペット散歩（補助犬を除く）、喫煙、火気使用が禁止されています。アクセスは酒田駅前から市営るんるんバスまたは酒田駅大学線で9分（便により15分）「山居倉庫前」下車すぐ、車は酒田ICから約15分。駐車場は普通車27台・大型3台です。酒田観光物産協会のるんるんバス案内では1回200円（小中高生100円、就学前児童無料）と案内されています。",
+    "parking": "27 standard-vehicle spaces and 3 large-vehicle spaces; parking cannot be reserved. During busy periods large buses may be directed to Irohagura Park or Hiyoriyama Park lots.",
+    "parkingJa": "普通車27台・大型3台分の駐車場があります（予約不可）。混雑時、大型バスはいろは蔵パークや日和山公園の駐車場を案内される場合があります。",
+    "openingHours": "Exterior and keyaki avenue open to view at any time (illuminated sunset–22:00); Sankyo Soko Information Center 09:00–16:30, closed December 29–January 3 and also temporarily closed December 28, 2026 for a warehouse environment survey. Former Shonai Rice History Museum is closed indefinitely.",
+    "openingHoursJa": "倉庫外観は終日見学可（日没〜22:00ライトアップ）。山居倉庫インフォメーションセンターは9:00〜16:30、12月29日〜1月3日休館、2026年12月28日は環境調査のため臨時休館。庄内米歴史資料館は当面の間閉館中です。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-16",
+      "sourceUrl": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html"
+    },
+    "content": {
+      "en": {
+        "name": "Sankyo Soko Rice Warehouses",
+        "description": "A National Historic Site on the Sakata waterfront consisting of white-walled earthen rice storehouses built in 1893 beside a keyaki tree-lined avenue, preserving the landscape of the Shonai rice port.",
+        "highlights": [
+          "Twelve white-walled rice storehouses built in 1893 beside a historic keyaki tree avenue",
+          "Exterior and grounds free to view at any time; free Sankyo Soko Information Center 09:00–16:30",
+          "National Historic Site; former rice museum is closed and the tourist shop moved to Irohagura Park in 2025"
+        ],
+        "notes": "Sakata City's official page (updated December 4, 2026) describes Sankyo Soko as a National Historic Site (designated March 2021) built in 1893 by the former Sakai lord: twelve white-walled earthen storehouses, nine used as agricultural warehouses until 2022, with a keyaki avenue and a rice capacity of 10,800 tonnes (180,000 bales). The Sankyo Soko Information Center opened on April 14, 2025 in part of warehouse 12 (the former Sakata Yume no Kura site) and explains the site's history and rice-distribution role. The exterior can be viewed at any time and is illuminated from sunset to 22:00; the information center is open 09:00–16:30 and closed December 29–January 3, but the city notice adds a temporary closure on December 28, 2026 for a warehouse environment survey, making the center closed December 28, 2026–January 3, 2027. Admission to the exterior and information center is free. Except for warehouse 12 (information center and toilets), warehouse, office and research-building interiors cannot be visited; Sakata Tourism notes the former Shonai Rice History Museum in warehouse 1 is closed indefinitely for building safety (Sakata City notice updated March 7, 2025), and the Sakata Yume no Kura shop moved to Irohagura Park in March 2025. The city warns that the keyaki avenue may close temporarily in strong wind or typhoon conditions, and tree-care barriers remain on part of the avenue between warehouses 1 and 2; pets (except assistance dogs), smoking and open flame are prohibited. Access: the city page says from Sakata Station take the municipal Runrun bus or the Sakata Station University Line 9 minutes (15 minutes on some trips) to Sankyo Soko-mae and walk immediately to the site, or about 15 minutes by car from Sakata IC; parking has 27 standard and 3 large-vehicle spaces. Sakata Tourism's Runrun Bus page states the Sakata City welfare shared bus fare is ¥200 per ride (elementary through high school ¥100, preschool free).",
+        "parking": "27 standard-vehicle spaces and 3 large-vehicle spaces; parking cannot be reserved. During busy periods large buses may be directed to Irohagura Park or Hiyoriyama Park lots.",
+        "openingHours": "Exterior and keyaki avenue open to view at any time (illuminated sunset–22:00); Sankyo Soko Information Center 09:00–16:30, closed December 29–January 3 and also temporarily closed December 28, 2026 for a warehouse environment survey. Former Shonai Rice History Museum is closed indefinitely."
+      },
+      "ja": {
+        "name": "山居倉庫",
+        "description": "1893（明治26）年に建てられた白壁の米蔵群とケヤキ並木が残る国指定史跡。米の積出港として栄えた酒田の歴史を伝え、外観は終日見学できます。",
+        "highlights": [
+          "1893（明治26）年築の白壁の米蔵12棟とケヤキ並木",
+          "外観は終日無料で見学でき、インフォメーションセンターも無料（9:00〜16:30）",
+          "国指定史跡。旧庄内米歴史資料館は閉館中、酒田夢の倶楽は2025年にいろは蔵パークへ移転"
+        ],
+        "notes": "酒田市公式ページ（2026年12月4日更新）では、山居倉庫は2021年3月に国指定史跡となった明治26年（1893）築の米保管倉庫で、白壁・土蔵づくりの12棟のうち9棟が2022年まで農業倉庫として使われ、収容能力は10,800トン（18万俵）、背面のケヤキ並木と二重屋根などの工夫が伝えられています。2025年4月14日には12号棟の一部（旧酒田夢の倶楽跡地）に「山居倉庫インフォメーションセンター」が開館し、史跡の価値や米流通の歴史を解説しています。倉庫外観は終日見学でき、日没から22時までライトアップされます。インフォメーションセンターは9:00〜16:30、12月29日〜1月3日休館ですが、2026年12月28日は倉庫内部の環境調査のため臨時休館となり、2026年12月28日〜2027年1月3日は休館です。外観とインフォメーションセンターは無料です。12号棟（センター・トイレ）以外の倉庫・事務所棟・研究室棟内部は見学できません。酒田市の案内では1号棟の庄内米歴史資料館は建物の安全性確認のため当面の間閉館（2025年3月7日更新）、酒田夢の倶楽は2025年3月にいろは蔵パークへ移転しています。強風・台風接近時はケヤキ並木が一時封鎖される場合があり、1〜2号棟間の一部では樹勢回復の養生中です。敷地内はペット散歩（補助犬を除く）、喫煙、火気使用が禁止されています。アクセスは酒田駅前から市営るんるんバスまたは酒田駅大学線で9分（便により15分）「山居倉庫前」下車すぐ、車は酒田ICから約15分。駐車場は普通車27台・大型3台です。酒田観光物産協会のるんるんバス案内では1回200円（小中高生100円、就学前児童無料）と案内されています。",
+        "parking": "普通車27台・大型3台分の駐車場があります（予約不可）。混雑時、大型バスはいろは蔵パークや日和山公園の駐車場を案内される場合があります。",
+        "openingHours": "倉庫外観は終日見学可（日没〜22:00ライトアップ）。山居倉庫インフォメーションセンターは9:00〜16:30、12月29日〜1月3日休館、2026年12月28日は環境調査のため臨時休館。庄内米歴史資料館は当面の間閉館中です。"
+      }
+    },
+    "officialWebsite": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html",
+    "officialWebsiteRequirement": "required",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Sankyo_Warehouse_in_Sakata%2C_Yamagata%2C_16_June_2013%2C_02.jpg/1280px-Sankyo_Warehouse_in_Sakata%2C_Yamagata%2C_16_June_2013%2C_02.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Sankyo_Warehouse_in_Sakata%2C_Yamagata%2C_16_June_2013%2C_02.jpg/1280px-Sankyo_Warehouse_in_Sakata%2C_Yamagata%2C_16_June_2013%2C_02.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "attribution": "8-Forest, CC BY-SA 3.0, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sankyo_Warehouse_in_Sakata,_Yamagata,_16_June_2013,_02.jpg"
+    },
+    "transportOptions": {},
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "collections": [],
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "durationMetadata": {
+      "method": "manual",
+      "modelVersion": "duration-model-v1",
+      "confidence": "medium",
+      "basis": "Editorial estimate for the keyaki avenue, warehouse exterior and information center; 1–2 hours, longer if also visiting nearby Irohagura Park."
+    },
+    "walkingMin": 45,
+    "walkingIntensity": "low",
+    "walkingMetadata": {
+      "method": "manual",
+      "unit": "minutes",
+      "modelVersion": "walking-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for walking the length of the warehouse row, keyaki avenue and information center."
+    },
+    "indoorPercent": 10,
+    "comfort": {
+      "heatTolerance": 5,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "comfortMetadata": {
+      "method": "manual",
+      "modelVersion": "comfort-model-v1",
+      "confidence": "low",
+      "basis": "The experience is almost entirely outdoors along the warehouse row and tree avenue; sun, rain, snow and coastal wind strongly affect comfort."
+    },
+    "crowdMetadata": {
+      "method": "unknown",
+      "modelVersion": "crowd-model-v1",
+      "confidence": "unknown",
+      "basis": "No stable crowd vector was verified; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "ratings": {
+      "overall": 8.5,
+      "couple": 8.7,
+      "summer": 8.2,
+      "winter": 8.1,
+      "rain": 6.2,
+      "food": 6.5,
+      "photography": 9.2,
+      "relaxation": 8.3,
+      "value": 9.1,
+      "uniqueness": 8.6,
+      "family": 7.8,
+      "accessibility": 7.2
+    },
+    "ratingsSchemaVersion": 2,
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "season": {
+      "spring": 9,
+      "summer": 8.1,
+      "autumn": 9.1,
+      "winter": 7.6
+    },
+    "bestMonths": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "bestSeason": "Spring & Autumn",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Fresh green on the keyaki avenue is best in early May and autumn colour peaks around late October; the white storehouses are scenic year-round but winter is cold and wet."
+    },
+    "status": "published",
+    "addedAt": "2026-12-17",
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "no_single_admission_product",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Sakata City and Sakata Tourism describe the Sankyo Soko exterior and keyaki avenue as viewable at any time with no admission ticket, and the Sankyo Soko Information Center as free (09:00–16:30, closed December 29–January 3). Sakata City notes the Shonai Rice History Museum in warehouse 1 is closed indefinitely and the Sakata Yume no Kura shop moved to Irohagura Park in March 2025, so there is no current paid on-site admission product; nearby facilities, food and shopping are separate.",
+      "sourceUrls": [
+        "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html",
+        "https://sakata-kankou.com/spot/30159",
+        "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/syounaimai_siryoukan.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_required_access",
+      "access": "bus",
+      "fare": [
+        200,
+        200
+      ],
+      "fareBasis": "one_way",
+      "coverage": "all_required_access",
+      "sourceUrls": [
+        "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html",
+        "https://sakata-kankou.com/traffic/41364",
+        "https://sakata-kankou.com/spot/30159"
+      ],
+      "basis": "JR Sakata Station is the canonical arrival point. Sakata City's Sankyo Soko page says to take the municipal Runrun bus or the Sakata Station University Line from Sakata Station for 9 minutes (15 minutes on some trips) to the Sankyo Soko-mae stop, then walk immediately to the site. Sakata Tourism's Runrun Bus page states the Sakata City welfare shared bus fare is ¥200 per ride (elementary through high school ¥100, preschool free) and lists the Sankyo Soko-mae and Irohagura Park-mae stops within 10 minutes' walk of Sankyo Soko. The fare covers the complete station-to-stop bus leg; parking and any separate nearby paid facilities are excluded.",
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "relationships": {
+      "nearbyDestinationIds": [
+        "honma-museum-of-art",
+        "kamo-aquarium",
+        "chido-museum"
+      ]
+    },
+    "editorial": {
+      "lifecycle": "published",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "Meguruto editorial",
+      "checkedAt": "2026-12-17",
+      "freshness": "current",
+      "changeSummary": "KAI-525: added Sankyo Soko Rice Warehouses as a Sakata heritage sight with current Sakata City and tourism sources, open-area admission scope, information-center and temporary-closure details, station bus fare and access, parking and restrictions, and a licensed Wikimedia Commons hero image.",
+      "sources": [
+        {
+          "type": "government",
+          "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html",
+          "title": "Sakata City: Sankyo Soko (updated 2026-12-04)",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/syounaimai_siryoukan.html",
+          "title": "Sakata City: Shonai Rice History Museum closure notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://sakata-kankou.com/spot/30159",
+          "title": "Sakata Tourism: Sankyo Soko",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://sakata-kankou.com/traffic/41364",
+          "title": "Sakata Tourism: Runrun Bus (Sakata City welfare shared bus)",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%B1%85%E5%80%89%E5%BA%AB",
+          "title": "Japanese Wikipedia: 山居倉庫",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://commons.wikimedia.org/wiki/File:Sankyo_Warehouse_in_Sakata,_Yamagata,_16_June_2013,_02.jpg",
+          "title": "Wikimedia Commons: Sankyo Warehouse in Sakata, Yamagata, 16 June 2013, 02",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "fieldSources": {
+        "description": [
+          {
+            "type": "government",
+            "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html",
+            "title": "Sakata City: Sankyo Soko",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "tourism_board",
+            "url": "https://sakata-kankou.com/spot/30159",
+            "title": "Sakata Tourism: Sankyo Soko",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "notes": [
+          {
+            "type": "government",
+            "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html",
+            "title": "Sakata City: Sankyo Soko",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "government",
+            "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/syounaimai_siryoukan.html",
+            "title": "Sakata City: Shonai Rice History Museum closure",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "tourism_board",
+            "url": "https://sakata-kankou.com/spot/30159",
+            "title": "Sakata Tourism: Sankyo Soko",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "tourism_board",
+            "url": "https://sakata-kankou.com/traffic/41364",
+            "title": "Sakata Tourism: Runrun Bus",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "government",
+            "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html",
+            "title": "Sakata City: Sankyo Soko hours and closures",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "admission": [
+          {
+            "type": "government",
+            "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html",
+            "title": "Sakata City: Sankyo Soko admission",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "government",
+            "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/syounaimai_siryoukan.html",
+            "title": "Sakata City: Shonai Rice History Museum closure",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "tourism_board",
+            "url": "https://sakata-kankou.com/spot/30159",
+            "title": "Sakata Tourism: Sankyo Soko",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "government",
+            "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html",
+            "title": "Sakata City: address 酒田市山居町一丁目1番20号",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "manual",
+            "url": "https://www.openstreetmap.org/?mlat=38.911203&mlon=139.836932#map=17/38.911203/139.836932",
+            "title": "OpenStreetMap coordinates: 38.911203, 139.836932",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "localTransport": [
+          {
+            "type": "government",
+            "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html",
+            "title": "Sakata City: Sankyo Soko access",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "tourism_board",
+            "url": "https://sakata-kankou.com/traffic/41364",
+            "title": "Sakata Tourism: Runrun Bus fare and stops",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "tourism_board",
+            "url": "https://sakata-kankou.com/spot/30159",
+            "title": "Sakata Tourism: Sankyo Soko access",
+            "accessedAt": "2026-12-17"
+          }
+        ]
+      }
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.8,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-6\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    }
+  },
+  {
+    "id": "honma-museum-of-art",
+    "name": "Honma Museum of Art",
+    "nameJa": "本間美術館",
+    "aliases": [
+      "本間美術館",
+      "ほんまびじゅつかん",
+      "Homma Museum of Art",
+      "Honma Museum of Art",
+      "Homma Museum",
+      "Honma Museum",
+      "本間美術館 鶴舞園"
+    ],
+    "prefecture": "Yamagata",
+    "region": "Tohoku",
+    "kind": "museum",
+    "role": "standalone",
+    "placeType": "destination",
+    "importance": "major",
+    "municipalityId": "Yamagata:sakata",
+    "coordinates": {
+      "lat": 38.923389,
+      "lng": 139.842056
+    },
+    "categories": [
+      "Museum",
+      "Art",
+      "Garden",
+      "History",
+      "Architecture"
+    ],
+    "tags": [
+      "Honma Museum of Art",
+      "本間美術館",
+      "Sakata City",
+      "Sakata",
+      "Yamagata",
+      "Museum",
+      "Art",
+      "Garden",
+      "History",
+      "Architecture"
+    ],
+    "description": "An art museum founded in 1947 on the former Honma family villa and garden in Sakata, showing Japanese and East Asian antiques, modern art exhibitions, the Seienkaku villa and the nationally designated Kakubu-en garden.",
+    "highlights": [
+      "Held in the former Honma family villa Seienkaku and the nationally designated Kakubu-en garden",
+      "Ordinary adult admission ¥1,300 includes the garden, villa and exhibition galleries",
+      "About 5 minutes on foot from JR Sakata Station; closed Tuesdays and Wednesdays from December to February"
+    ],
+    "notes": "The official use page lists 09:00–17:00 from April to October (last entry 16:30) and 09:00–16:30 from November to March (last entry 16:00). From March to November it is open daily, though the art exhibition gallery may close for exhibition changes while the nationally designated Kakubu-en garden and Seienkaku remain viewable; from December to February it is closed on Tuesdays and Wednesdays (if a holiday, closed the following day). Ordinary individual adult admission is ¥1,300 (groups of 15 or more ¥1,170), high school and university students ¥600 (group ¥540), and elementary and junior high school students are free; the ticket includes Kakubu-en, Seienkaku and the exhibitions. A separate common ticket with the former Honma family main residence is ¥2,000; disability certificate holders receive half price (person only). The Seienkaku cafe and museum shop are separate purchases. Access is about a 5-minute walk from JR Sakata Station, and the official page also gives a Shonai Airport bus about 40 minutes to the Shonai Kotsu Bus Terminal followed by a 1-minute walk. Sakata Tourism lists parking for 30 cars and 10 buses and notes a three-museum common ticket with the Domon Ken Memorial Museum and Sakata City Museum of Art (Sakata City Museum of Art is closed for major renovation from April 2026 to July 2027).",
+    "notesJa": "公式のご利用案内では、4月〜10月は9:00〜17:00（入館は16:30まで）、11月〜3月は9:00〜16:30（入館は16:00まで）。3月〜11月は無休ですが、展示替えのため美術展覧会場が休館する場合があり、その間も国指定名勝「本間氏別邸庭園（鶴舞園）」と「清遠閣」は見学できます。12月〜2月は火・水曜日休館（祝日の場合はその翌日）。個人の通常入館料は一般1,300円（15名以上の団体1,170円）、高・大学生600円（団体540円）、小・中学生無料で、鶴舞園・清遠閣・展示会場を含みます。旧本間家本邸との2館共通券は別途2,000円、障害者手帳提示は本人のみ半額です。清遠閣喫茶室やミュージアムショップは別料金です。JR酒田駅から徒歩約5分、庄内空港から庄内交通バスで約40分の庄交バスターミナル下車徒歩約1分です。酒田観光物産協会の案内では駐車場は車30台・バス10台で、土門拳記念館・酒田市美術館との3館共通券もあります（酒田市美術館は大規模改修のため2026年4月〜2027年7月休館）。",
+    "parking": "Sakata Tourism lists 30 car spaces and 10 bus spaces; confirm availability locally during busy periods.",
+    "parkingJa": "酒田観光物産協会の案内では車30台・バス10台分の駐車場があります。混雑時の利用は現地で確認してください。",
+    "openingHours": "09:00–17:00 April–October (last entry 16:30); 09:00–16:30 November–March (last entry 16:00). Closed Tuesdays and Wednesdays from December to February (if a holiday, closed the following day); open daily March–November, though exhibition galleries may close for exhibition changes while the garden and Seienkaku remain viewable.",
+    "openingHoursJa": "4月〜10月 9:00〜17:00（入館16:30まで）、11月〜3月 9:00〜16:30（入館16:00まで）。12月〜2月は火・水曜日休館（祝日の場合は翌日）。3月〜11月は無休ですが、展示替えで美術展覧会場が休館する場合があり、鶴舞園と清遠閣は見学できます。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-16",
+      "sourceUrl": "https://www.homma-museum.or.jp/use/"
+    },
+    "content": {
+      "en": {
+        "name": "Honma Museum of Art",
+        "description": "An art museum founded in 1947 on the former Honma family villa and garden in Sakata, showing Japanese and East Asian antiques, modern art exhibitions, the Seienkaku villa and the nationally designated Kakubu-en garden.",
+        "highlights": [
+          "Held in the former Honma family villa Seienkaku and the nationally designated Kakubu-en garden",
+          "Ordinary adult admission ¥1,300 includes the garden, villa and exhibition galleries",
+          "About 5 minutes on foot from JR Sakata Station; closed Tuesdays and Wednesdays from December to February"
+        ],
+        "notes": "The official use page lists 09:00–17:00 from April to October (last entry 16:30) and 09:00–16:30 from November to March (last entry 16:00). From March to November it is open daily, though the art exhibition gallery may close for exhibition changes while the nationally designated Kakubu-en garden and Seienkaku remain viewable; from December to February it is closed on Tuesdays and Wednesdays (if a holiday, closed the following day). Ordinary individual adult admission is ¥1,300 (groups of 15 or more ¥1,170), high school and university students ¥600 (group ¥540), and elementary and junior high school students are free; the ticket includes Kakubu-en, Seienkaku and the exhibitions. A separate common ticket with the former Honma family main residence is ¥2,000; disability certificate holders receive half price (person only). The Seienkaku cafe and museum shop are separate purchases. Access is about a 5-minute walk from JR Sakata Station, and the official page also gives a Shonai Airport bus about 40 minutes to the Shonai Kotsu Bus Terminal followed by a 1-minute walk. Sakata Tourism lists parking for 30 cars and 10 buses and notes a three-museum common ticket with the Domon Ken Memorial Museum and Sakata City Museum of Art (Sakata City Museum of Art is closed for major renovation from April 2026 to July 2027).",
+        "parking": "Sakata Tourism lists 30 car spaces and 10 bus spaces; confirm availability locally during busy periods.",
+        "openingHours": "09:00–17:00 April–October (last entry 16:30); 09:00–16:30 November–March (last entry 16:00). Closed Tuesdays and Wednesdays from December to February (if a holiday, closed the following day); open daily March–November, though exhibition galleries may close for exhibition changes while the garden and Seienkaku remain viewable."
+      },
+      "ja": {
+        "name": "本間美術館",
+        "description": "酒田の豪商・本間家の別荘「清遠閣」と国指定名勝「鶴舞園」を舞台に、古美術から現代美術までを紹介する美術館。",
+        "highlights": [
+          "本間家の別荘「清遠閣」と国指定名勝「鶴舞園」で美術と庭園を鑑賞",
+          "一般大人の通常入館料は1,300円で庭園・別荘・展示会場を含む",
+          "JR酒田駅から徒歩約5分。12月〜2月は火・水曜日休館"
+        ],
+        "notes": "公式のご利用案内では、4月〜10月は9:00〜17:00（入館は16:30まで）、11月〜3月は9:00〜16:30（入館は16:00まで）。3月〜11月は無休ですが、展示替えのため美術展覧会場が休館する場合があり、その間も国指定名勝「本間氏別邸庭園（鶴舞園）」と「清遠閣」は見学できます。12月〜2月は火・水曜日休館（祝日の場合はその翌日）。個人の通常入館料は一般1,300円（15名以上の団体1,170円）、高・大学生600円（団体540円）、小・中学生無料で、鶴舞園・清遠閣・展示会場を含みます。旧本間家本邸との2館共通券は別途2,000円、障害者手帳提示は本人のみ半額です。清遠閣喫茶室やミュージアムショップは別料金です。JR酒田駅から徒歩約5分、庄内空港から庄内交通バスで約40分の庄交バスターミナル下車徒歩約1分です。酒田観光物産協会の案内では駐車場は車30台・バス10台で、土門拳記念館・酒田市美術館との3館共通券もあります（酒田市美術館は大規模改修のため2026年4月〜2027年7月休館）。",
+        "parking": "酒田観光物産協会の案内では車30台・バス10台分の駐車場があります。混雑時の利用は現地で確認してください。",
+        "openingHours": "4月〜10月 9:00〜17:00（入館16:30まで）、11月〜3月 9:00〜16:30（入館16:00まで）。12月〜2月は火・水曜日休館（祝日の場合は翌日）。3月〜11月は無休ですが、展示替えで美術展覧会場が休館する場合があり、鶴舞園と清遠閣は見学できます。"
+      }
+    },
+    "officialWebsite": "https://www.homma-museum.or.jp/",
+    "officialWebsiteRequirement": "required",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Homma_Museum_of_Art.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Homma_Museum_of_Art.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Broad-Sky in Japan, CC BY-SA 3.0, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Homma_Museum_of_Art.jpg"
+    },
+    "transportOptions": {},
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "collections": [],
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "durationMetadata": {
+      "method": "manual",
+      "modelVersion": "duration-model-v1",
+      "confidence": "medium",
+      "basis": "Editorial estimate for the exhibition galleries, Seienkaku villa and Kakubu-en garden; 1–2 hours at a relaxed pace, longer for special exhibitions."
+    },
+    "walkingMin": 45,
+    "walkingIntensity": "low",
+    "walkingMetadata": {
+      "method": "manual",
+      "unit": "minutes",
+      "modelVersion": "walking-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for walking through the museum galleries, villa and garden paths, plus the 5-minute walk from JR Sakata Station."
+    },
+    "indoorPercent": 50,
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 6,
+      "walkingIntensity": 2
+    },
+    "comfortMetadata": {
+      "method": "manual",
+      "modelVersion": "comfort-model-v1",
+      "confidence": "low",
+      "basis": "Exhibition galleries and part of Seienkaku are indoor, while the garden and approach are outdoors; rain and summer heat affect comfort."
+    },
+    "crowdMetadata": {
+      "method": "unknown",
+      "modelVersion": "crowd-model-v1",
+      "confidence": "unknown",
+      "basis": "No stable crowd vector was verified; unknown stays unknown."
+    },
+    "weatherDependence": "moderate",
+    "ratings": {
+      "overall": 8.8,
+      "couple": 8.7,
+      "summer": 8.3,
+      "winter": 8,
+      "rain": 7.5,
+      "food": 7.4,
+      "photography": 8.9,
+      "relaxation": 8.8,
+      "value": 8.3,
+      "uniqueness": 8.8,
+      "family": 8.1,
+      "accessibility": 7.8
+    },
+    "ratingsSchemaVersion": 2,
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "season": {
+      "spring": 8.9,
+      "summer": 8.2,
+      "autumn": 9,
+      "winter": 7.8
+    },
+    "bestMonths": [
+      4,
+      5,
+      6,
+      10,
+      11
+    ],
+    "bestSeason": "Spring & Autumn",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "The galleries are visitable year-round, while the Kakubu-en garden and Seienkaku are most attractive in spring and autumn; winter has shorter hours and weekday closures."
+    },
+    "status": "published",
+    "addedAt": "2026-12-17",
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 1300,
+        "max": 1300
+      },
+      "scope": "general_entry",
+      "basis": "Official Homma Museum use page lists ordinary individual adult admission at ¥1,300 (groups of 15 or more ¥1,170), high school/university students ¥600 (group ¥540), elementary/junior high school students free; the ticket includes Kakubu-en garden, Seienkaku and the exhibition galleries. The separate two-museum common ticket with the former Honma family main residence is ¥2,000; cafe/shop purchases are separate.",
+      "sourceUrls": [
+        "https://www.homma-museum.or.jp/use/",
+        "https://sakata-kankou.com/spot/30385"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "The official Homma Museum use page states the museum is about a 5-minute walk from JR Sakata Station (JR酒田駅から徒歩5分); Sakata Tourism also lists the museum about 5 minutes on foot from Sakata Station.",
+      "walkingMinutes": 5,
+      "sourceUrls": [
+        "https://www.homma-museum.or.jp/use/",
+        "https://sakata-kankou.com/spot/30385"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "relationships": {
+      "nearbyDestinationIds": [
+        "sankyo-soko-rice-warehouses",
+        "kamo-aquarium",
+        "chido-museum"
+      ]
+    },
+    "editorial": {
+      "lifecycle": "published",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "Meguruto editorial",
+      "checkedAt": "2026-12-17",
+      "freshness": "current",
+      "changeSummary": "KAI-525: added Honma Museum of Art as a Sakata art-museum sight with verified seasonal hours and closures, ordinary adult admission and separate common-ticket scope, 5-minute station walking access, parking and a licensed Wikimedia Commons hero image.",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.homma-museum.or.jp/",
+          "title": "Homma Museum of Art official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.homma-museum.or.jp/use/",
+          "title": "Homma Museum of Art: hours, admission and access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.homma-museum.or.jp/facilities/",
+          "title": "Homma Museum of Art: facilities and garden",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.homma-museum.or.jp/about/",
+          "title": "Homma Museum of Art: about the museum",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://sakata-kankou.com/spot/30385",
+          "title": "Sakata Tourism: Homma Museum of Art",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E9%96%93%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 本間美術館",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://commons.wikimedia.org/wiki/File:Homma_Museum_of_Art.jpg",
+          "title": "Wikimedia Commons: Homma Museum of Art",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "fieldSources": {
+        "description": [
+          {
+            "type": "official",
+            "url": "https://www.homma-museum.or.jp/about/",
+            "title": "Homma Museum of Art: about the museum",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.homma-museum.or.jp/facilities/",
+            "title": "Homma Museum of Art: facilities and garden",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "notes": [
+          {
+            "type": "official",
+            "url": "https://www.homma-museum.or.jp/use/",
+            "title": "Homma Museum of Art: hours, admission and access",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.homma-museum.or.jp/facilities/",
+            "title": "Homma Museum of Art: facilities",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "tourism_board",
+            "url": "https://sakata-kankou.com/spot/30385",
+            "title": "Sakata Tourism: Homma Museum of Art",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://www.homma-museum.or.jp/use/",
+            "title": "Homma Museum of Art: hours and closed days",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "admission": [
+          {
+            "type": "official",
+            "url": "https://www.homma-museum.or.jp/use/",
+            "title": "Homma Museum of Art: admission",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "tourism_board",
+            "url": "https://sakata-kankou.com/spot/30385",
+            "title": "Sakata Tourism: combined ticket note",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "official",
+            "url": "https://www.homma-museum.or.jp/use/",
+            "title": "Homma Museum of Art: address 山形県酒田市御成町7-7",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "manual",
+            "url": "https://www.openstreetmap.org/?mlat=38.923389&mlon=139.842056#map=17/38.923389/139.842056",
+            "title": "OpenStreetMap coordinates: 38.923389, 139.842056",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "localTransport": [
+          {
+            "type": "official",
+            "url": "https://www.homma-museum.or.jp/use/",
+            "title": "Homma Museum of Art: walking access",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "tourism_board",
+            "url": "https://sakata-kankou.com/spot/30385",
+            "title": "Sakata Tourism: station access",
+            "accessedAt": "2026-12-17"
+          }
+        ]
+      }
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    }
+  },
+  {
+    "id": "zao-ropeway-juhyo-kogen",
+    "name": "Zao Ropeway Juhyo Kogen",
+    "nameJa": "蔵王ロープウェイ 樹氷高原駅",
+    "aliases": [
+      "蔵王ロープウェイ 樹氷高原駅",
+      "蔵王ロープウェイ",
+      "樹氷高原駅",
+      "じゅひょうこうげんえき",
+      "Zao Ropeway Juhyo Kogen",
+      "Zao Ropeway Juhyo Kogen Station",
+      "Zao Ropeway",
+      "Juhyo Kogen Station"
+    ],
+    "prefecture": "Yamagata",
+    "region": "Tohoku",
+    "kind": "viewpoint",
+    "role": "poi",
+    "placeType": "destination",
+    "importance": "major",
+    "municipalityId": "Yamagata:yamagata",
+    "coordinates": {
+      "lat": 38.15179,
+      "lng": 140.410059
+    },
+    "categories": [
+      "Viewpoint",
+      "Scenic Ride",
+      "Nature",
+      "Winter",
+      "Mountain"
+    ],
+    "tags": [
+      "Zao Ropeway Juhyo Kogen",
+      "蔵王ロープウェイ 樹氷高原駅",
+      "Yamagata City",
+      "Yamagata",
+      "Ropeway",
+      "Viewpoint",
+      "Scenic Ride",
+      "Juhyo",
+      "Snow Monster",
+      "Winter"
+    ],
+    "description": "The mid-mountain Juhyo Kogen Station of the Zao Ropeway at 1,331 m on Mount Zao, reached by the Sanroku Line from Zao Onsen and the transfer point for the Sancho Line to Jizo Sancho Station; in winter the surrounding slopes are famous for snow-covered juhyo 'snow monsters'.",
+    "highlights": [
+      "Mid-station at 1,331 m on the Zao Ropeway with views toward Iroha-numa and Kansho-daira",
+      "Adult fare from Zao Sanroku Station ¥1,300 one-way / ¥2,300 round-trip",
+      "Winter juhyo season peaks January–February; operations can be suspended in bad weather"
+    ],
+    "notes": "The official Japanese fare and hours page lists the Sanroku Line 08:30–17:00 and the Sancho Line 08:45–16:45 (hours may change; last upbound departure from Zao Sanroku Station for a Jizo Sancho round trip is 16:00; extra services run when busy; operation may be suspended in bad weather). The official English winter page lists shorter winter hours for 11 December–31 March, 08:15–16:45 on the Sanroku Line and 08:30–16:30 on the Sancho Line, so check the official operation information on the day. The fare table lists ordinary adult fares from Zao Sanroku Station to Juhyo Kogen Station at ¥1,300 one-way or ¥2,300 round-trip, with through fares to Jizo Sancho Station at ¥2,300 one-way or ¥4,600 round-trip; child fares are lower, the ticket refund fee is ¥100 per ticket, and group (20+ reservation required), disability and child discounts are separate. Both the winter and summer Japanese fare pages checked on 2026-12-17 show the same ropeway fares, and no seasonal fare change or date-limited revision was posted. Juhyo grows from November through March and peaks in January–February; the site currently carries a snow-shortage notice for the ski area and refuses carriage of skis and snowboards, so check operation information before travel. Web booking offers priority boarding on the upbound Sanroku Line segment from Zao Sanroku Station to Juhyo Kogen Station only and is not a guaranteed departure time; the Juhyo viewing ticket covers the four sections between Zao Sanroku and Jizo Sancho with transfer at Juhyo Kogen. Pets are not permitted in winter (assistance dogs free), and summer pet carriage requires a hard case at child fare. Access from Yamagata Station is by Yamako Z90/Z91 route bus to the Zao Ropeway-mae stop (the operator timetable lists the stop and notes seat-capacity limits; the Kattadake line finished its 2026 season); the reviewed official pages do not publish a numeric bus fare.",
+    "notesJa": "公式の日本語ページでは山麓線8:30〜17:00、山頂線8:45〜16:45（変更の場合あり）、地蔵山頂駅行き往復の上り最終は蔵王山麓駅発16:00、多客時は臨時運転、天候により運休することがあると案内されています。英語の冬季ページでは12月11日〜3月31日の時間として山麓線8:15〜16:45、山頂線8:30〜16:30と記載があるため、当日は公式の運行情報を確認してください。料金は蔵王山麓駅から樹氷高原駅まで大人片道1,300円・往復2,300円、地蔵山頂駅まで大人片道2,300円・往復4,600円。こども料金、払戻手数料1枚100円、20名以上の団体（要予約）・障害者・各種割引は別です。2026年12月17日に確認した冬季・夏季の日本語料金ページでロープウェイ運賃は同一で、季節改定や期間限定改定の掲載はありませんでした。樹氷は11月頃から3月頃にかけて成長し、1〜2月が見頃。現在サイトにはスキー場の積雪不足とスキー・スノーボードの持ち込み不可のお知らせがあるため、運行情報を確認してから訪れてください。Web予約の優先乗車は山麓線上り（蔵王山麓駅→樹氷高原駅）のみで、乗車時刻は保証されません。樹氷観賞券は蔵王山麓駅〜地蔵山頂駅間の4区間で、樹氷高原駅での乗り継ぎが必要です。冬期はペット同伴不可（補助犬無料）、夏期は小型種のみ硬いケースでこども料金です。山形駅からは山交バスZ90/Z91で「蔵王ロープウエイ前」下車。公式時刻表に停留所が掲載され、座席定員制で、刈田山頂線は2026年度運行終了と案内されています。確認した公式ページにはバス運賃の数値掲載がないため、ローカル交通費は推定していません。",
+    "openingHours": "Sanroku Line 08:30–17:00; Sancho Line 08:45–16:45 (hours may change; last upbound departure from Zao Sanroku Station for Jizo Sancho is 16:00). The official English winter page lists 08:15–16:45 (Sanroku) and 08:30–16:30 (Sancho) for 11 December–31 March; check official operation information. Service may be suspended in bad weather.",
+    "openingHoursJa": "山麓線 8:30〜17:00、山頂線 8:45〜16:45（変更の場合あり）、地蔵山頂駅行き往復の上り最終は蔵王山麓駅発16:00。英語冬季ページでは12月11日〜3月31日は山麓線8:15〜16:45・山頂線8:30〜16:30と案内。当日の公式運行情報を確認してください。天候により運休することがあります。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-16",
+      "sourceUrl": "https://zaoropeway.co.jp/winter/guide.php"
+    },
+    "content": {
+      "en": {
+        "name": "Zao Ropeway Juhyo Kogen",
+        "description": "The mid-mountain Juhyo Kogen Station of the Zao Ropeway at 1,331 m on Mount Zao, reached by the Sanroku Line from Zao Onsen and the transfer point for the Sancho Line to Jizo Sancho Station; in winter the surrounding slopes are famous for snow-covered juhyo 'snow monsters'.",
+        "highlights": [
+          "Mid-station at 1,331 m on the Zao Ropeway with views toward Iroha-numa and Kansho-daira",
+          "Adult fare from Zao Sanroku Station ¥1,300 one-way / ¥2,300 round-trip",
+          "Winter juhyo season peaks January–February; operations can be suspended in bad weather"
+        ],
+        "notes": "The official Japanese fare and hours page lists the Sanroku Line 08:30–17:00 and the Sancho Line 08:45–16:45 (hours may change; last upbound departure from Zao Sanroku Station for a Jizo Sancho round trip is 16:00; extra services run when busy; operation may be suspended in bad weather). The official English winter page lists shorter winter hours for 11 December–31 March, 08:15–16:45 on the Sanroku Line and 08:30–16:30 on the Sancho Line, so check the official operation information on the day. The fare table lists ordinary adult fares from Zao Sanroku Station to Juhyo Kogen Station at ¥1,300 one-way or ¥2,300 round-trip, with through fares to Jizo Sancho Station at ¥2,300 one-way or ¥4,600 round-trip; child fares are lower, the ticket refund fee is ¥100 per ticket, and group (20+ reservation required), disability and child discounts are separate. Both the winter and summer Japanese fare pages checked on 2026-12-17 show the same ropeway fares, and no seasonal fare change or date-limited revision was posted. Juhyo grows from November through March and peaks in January–February; the site currently carries a snow-shortage notice for the ski area and refuses carriage of skis and snowboards, so check operation information before travel. Web booking offers priority boarding on the upbound Sanroku Line segment from Zao Sanroku Station to Juhyo Kogen Station only and is not a guaranteed departure time; the Juhyo viewing ticket covers the four sections between Zao Sanroku and Jizo Sancho with transfer at Juhyo Kogen. Pets are not permitted in winter (assistance dogs free), and summer pet carriage requires a hard case at child fare. Access from Yamagata Station is by Yamako Z90/Z91 route bus to the Zao Ropeway-mae stop (the operator timetable lists the stop and notes seat-capacity limits; the Kattadake line finished its 2026 season); the reviewed official pages do not publish a numeric bus fare.",
+        "openingHours": "Sanroku Line 08:30–17:00; Sancho Line 08:45–16:45 (hours may change; last upbound departure from Zao Sanroku Station for Jizo Sancho is 16:00). The official English winter page lists 08:15–16:45 (Sanroku) and 08:30–16:30 (Sancho) for 11 December–31 March; check official operation information. Service may be suspended in bad weather."
+      },
+      "ja": {
+        "name": "蔵王ロープウェイ 樹氷高原駅",
+        "description": "蔵王ロープウェイの山麓線と山頂線が接続する標高1,331mの高原駅。冬は周辺のアオモリトドマツが樹氷となり、樹氷原への玄関口になります。",
+        "highlights": [
+          "標高1,331mの高原駅。いろは沼・観松平方面の眺め",
+          "蔵王山麓駅からの大人運賃は片道1,300円・往復2,300円",
+          "樹氷の見頃は1〜2月。悪天候による運休に注意"
+        ],
+        "notes": "公式の日本語ページでは山麓線8:30〜17:00、山頂線8:45〜16:45（変更の場合あり）、地蔵山頂駅行き往復の上り最終は蔵王山麓駅発16:00、多客時は臨時運転、天候により運休することがあると案内されています。英語の冬季ページでは12月11日〜3月31日の時間として山麓線8:15〜16:45、山頂線8:30〜16:30と記載があるため、当日は公式の運行情報を確認してください。料金は蔵王山麓駅から樹氷高原駅まで大人片道1,300円・往復2,300円、地蔵山頂駅まで大人片道2,300円・往復4,600円。こども料金、払戻手数料1枚100円、20名以上の団体（要予約）・障害者・各種割引は別です。2026年12月17日に確認した冬季・夏季の日本語料金ページでロープウェイ運賃は同一で、季節改定や期間限定改定の掲載はありませんでした。樹氷は11月頃から3月頃にかけて成長し、1〜2月が見頃。現在サイトにはスキー場の積雪不足とスキー・スノーボードの持ち込み不可のお知らせがあるため、運行情報を確認してから訪れてください。Web予約の優先乗車は山麓線上り（蔵王山麓駅→樹氷高原駅）のみで、乗車時刻は保証されません。樹氷観賞券は蔵王山麓駅〜地蔵山頂駅間の4区間で、樹氷高原駅での乗り継ぎが必要です。冬期はペット同伴不可（補助犬無料）、夏期は小型種のみ硬いケースでこども料金です。山形駅からは山交バスZ90/Z91で「蔵王ロープウエイ前」下車。公式時刻表に停留所が掲載され、座席定員制で、刈田山頂線は2026年度運行終了と案内されています。確認した公式ページにはバス運賃の数値掲載がないため、ローカル交通費は推定していません。",
+        "openingHours": "山麓線 8:30〜17:00、山頂線 8:45〜16:45（変更の場合あり）、地蔵山頂駅行き往復の上り最終は蔵王山麓駅発16:00。英語冬季ページでは12月11日〜3月31日は山麓線8:15〜16:45・山頂線8:30〜16:30と案内。当日の公式運行情報を確認してください。天候により運休することがあります。"
+      }
+    },
+    "officialWebsite": "https://zaoropeway.co.jp/",
+    "officialWebsiteRequirement": "required",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Snow_Monsters%2C_Zao_Onsen_Ski_Resort.jpg/1280px-Snow_Monsters%2C_Zao_Onsen_Ski_Resort.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Snow_Monsters%2C_Zao_Onsen_Ski_Resort.jpg/1280px-Snow_Monsters%2C_Zao_Onsen_Ski_Resort.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "attribution": "ZAO Ropeway / PHOTO METI PROJECT (METI), CC BY 4.0, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snow_Monsters,_Zao_Onsen_Ski_Resort.jpg"
+    },
+    "transportOptions": {},
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "collections": [],
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "durationMetadata": {
+      "method": "manual",
+      "modelVersion": "duration-model-v1",
+      "confidence": "medium",
+      "basis": "Editorial estimate for the two ropeway sections, time at Juhyo Kogen Station and juhyo viewing; 1–2 hours, longer when continuing to Jizo Sancho."
+    },
+    "walkingMin": 30,
+    "walkingIntensity": "low",
+    "walkingMetadata": {
+      "method": "manual",
+      "unit": "minutes",
+      "modelVersion": "walking-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for walking between the ropeway stations and short viewing paths at Juhyo Kogen; snow and ice can make surfaces slippery."
+    },
+    "indoorPercent": 15,
+    "comfort": {
+      "heatTolerance": 3,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "comfortMetadata": {
+      "method": "manual",
+      "modelVersion": "comfort-model-v1",
+      "confidence": "low",
+      "basis": "Gondolas are enclosed, but station platforms and juhyo viewing are outdoors in cold, windy mountain weather; winter conditions dominate."
+    },
+    "crowdMetadata": {
+      "method": "unknown",
+      "modelVersion": "crowd-model-v1",
+      "confidence": "unknown",
+      "basis": "No stable crowd vector was verified; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "ratings": {
+      "overall": 8.9,
+      "couple": 8.8,
+      "summer": 7.6,
+      "winter": 9.2,
+      "rain": 4.8,
+      "food": 6.8,
+      "photography": 9.5,
+      "relaxation": 8.1,
+      "value": 8.3,
+      "uniqueness": 9.4,
+      "family": 8.2,
+      "accessibility": 7
+    },
+    "ratingsSchemaVersion": 2,
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "season": {
+      "spring": 7.2,
+      "summer": 7.4,
+      "autumn": 8.2,
+      "winter": 9.3
+    },
+    "bestMonths": [
+      1,
+      2,
+      3,
+      12
+    ],
+    "bestSeason": "Winter Snow Season",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "The ropeway runs year-round, but the juhyo 'snow monsters' form in winter and peak in January–February; autumn also offers mountain views, while spring and summer are quieter."
+    },
+    "status": "published",
+    "addedAt": "2026-12-17",
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 1300,
+        "max": 2300
+      },
+      "scope": "general_entry",
+      "basis": "Official Zao Ropeway Japanese winter and summer fare pages (checked 2026-12-17) list ordinary adult fares from Zao Sanroku Station to Juhyo Kogen Station at ¥1,300 one-way and ¥2,300 round-trip; child fares, through fares to Jizo Sancho Station (¥2,300 one-way / ¥4,600 round-trip), group/disability discounts and the ¥100 refund fee are separate. Both seasonal pages show the same ropeway fares and no date-limited fare change was posted; the bounded range covers the one-way and round-trip ordinary adult options.",
+      "sourceUrls": [
+        "https://zaoropeway.co.jp/winter/guide.php",
+        "https://zaoropeway.co.jp/summer/guide.php",
+        "https://zaoropeway.co.jp/winter/en.php"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Yamako Z90/Z91 route buses run from Yamagata Station (stop 1) to the Zao Ropeway-mae stop serving the ropeway; the official Yamako timetable lists the stop, notes seat-capacity limits, and says the Kattadake line finished its 2026 season. The reviewed official ropeway and bus pages do not publish a numeric ordinary adult bus fare (the operator links an external fare search), so local transport cost is unavailable rather than estimated. Check Yamako timetables and fares before travel."
+    },
+    "relationships": {
+      "parentDestinationId": "yamagata-city",
+      "nearbyDestinationIds": [
+        "yamagata-city",
+        "mount-zao-yamagata",
+        "okama-crater-yamagata",
+        "yamadera-yamagata",
+        "ginzan-onsen-yamagata"
+      ]
+    },
+    "editorial": {
+      "lifecycle": "published",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "Meguruto editorial",
+      "checkedAt": "2026-12-17",
+      "freshness": "current",
+      "changeSummary": "KAI-525: added Zao Ropeway Juhyo Kogen as a Yamagata City scenic-ride sight with verified seasonal hours and weather caveats, ordinary adult one-way/round-trip fares, Yamako bus access details, winter juhyo context and a licensed Wikimedia Commons hero image.",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/",
+          "title": "Zao Ropeway official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/winter/guide.php",
+          "title": "Zao Ropeway: fares, hours and facilities",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/summer/guide.php",
+          "title": "Zao Ropeway: summer fares and hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/winter/en.php",
+          "title": "Zao Ropeway: English fares and winter hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/winter/access.php",
+          "title": "Zao Ropeway: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/winter/juhyo.php",
+          "title": "Zao Ropeway: juhyo and light-up guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/winter/ticket.php",
+          "title": "Zao Ropeway: web booking and ticket scope",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/winter/company.php",
+          "title": "Zao Ropeway: company and year-round operation",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.yamagatakotsu.jp/busroute1/z90/",
+          "title": "Yamako Bus: Z90/Z91 Yamagata Station-Zao Onsen/Kattadake timetable",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%94%B5%E7%8E%8B%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4",
+          "title": "Japanese Wikipedia: 蔵王ロープウェイ",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://commons.wikimedia.org/wiki/File:Snow_Monsters,_Zao_Onsen_Ski_Resort.jpg",
+          "title": "Wikimedia Commons: Snow Monsters, Zao Onsen Ski Resort",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "fieldSources": {
+        "description": [
+          {
+            "type": "official",
+            "url": "https://zaoropeway.co.jp/winter/guide.php",
+            "title": "Zao Ropeway: fares, hours and facilities",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://zaoropeway.co.jp/winter/juhyo.php",
+            "title": "Zao Ropeway: juhyo guide",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "notes": [
+          {
+            "type": "official",
+            "url": "https://zaoropeway.co.jp/winter/guide.php",
+            "title": "Zao Ropeway: fares and hours",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://zaoropeway.co.jp/summer/guide.php",
+            "title": "Zao Ropeway: summer fares and hours",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://zaoropeway.co.jp/winter/en.php",
+            "title": "Zao Ropeway: English winter fares and hours",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://zaoropeway.co.jp/winter/access.php",
+            "title": "Zao Ropeway: access",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://zaoropeway.co.jp/winter/juhyo.php",
+            "title": "Zao Ropeway: juhyo guide",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://zaoropeway.co.jp/winter/ticket.php",
+            "title": "Zao Ropeway: web booking and ticket scope",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "manual",
+            "url": "https://www.yamagatakotsu.jp/busroute1/z90/",
+            "title": "Yamako Bus: Z90/Z91 timetable",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://zaoropeway.co.jp/winter/guide.php",
+            "title": "Zao Ropeway: hours",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://zaoropeway.co.jp/winter/en.php",
+            "title": "Zao Ropeway: English winter hours",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "admission": [
+          {
+            "type": "official",
+            "url": "https://zaoropeway.co.jp/winter/guide.php",
+            "title": "Zao Ropeway: fares",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://zaoropeway.co.jp/summer/guide.php",
+            "title": "Zao Ropeway: summer fares",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://zaoropeway.co.jp/winter/en.php",
+            "title": "Zao Ropeway: English fares",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "manual",
+            "url": "https://www.openstreetmap.org/?mlat=38.151790&mlon=140.410059#map=17/38.151790/140.410059",
+            "title": "OpenStreetMap: 樹氷高原駅 coordinates",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "wikipedia",
+            "url": "https://ja.wikipedia.org/wiki/%E8%94%B5%E7%8E%8B%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4",
+            "title": "Japanese Wikipedia: 蔵王ロープウェイ",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "localTransport": [
+          {
+            "type": "official",
+            "url": "https://zaoropeway.co.jp/winter/access.php",
+            "title": "Zao Ropeway: access",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "manual",
+            "url": "https://www.yamagatakotsu.jp/busroute1/z90/",
+            "title": "Yamako Bus: Z90/Z91 timetable",
+            "accessedAt": "2026-12-17"
+          }
+        ]
+      }
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    }
+  },
+  {
+    "id": "tendo-shogi-museum",
+    "name": "Tendo Shogi Museum",
+    "nameJa": "天童市将棋資料館",
+    "aliases": [
+      "天童市将棋資料館",
+      "天童将棋資料館",
+      "てんどうししょうぎしりょうかん",
+      "Tendo Shogi Museum",
+      "Tendō Shogi Museum",
+      "Tendo City Shogi Museum"
+    ],
+    "prefecture": "Yamagata",
+    "region": "Tohoku",
+    "kind": "museum",
+    "role": "standalone",
+    "placeType": "destination",
+    "importance": "major",
+    "municipalityId": "Yamagata:tendo",
+    "coordinates": {
+      "lat": 38.360176,
+      "lng": 140.369721
+    },
+    "categories": [
+      "Museum",
+      "Culture",
+      "History",
+      "Family"
+    ],
+    "tags": [
+      "Tendo Shogi Museum",
+      "天童市将棋資料館",
+      "Tendo City",
+      "Tendo",
+      "Yamagata",
+      "Museum",
+      "Shogi",
+      "Shogi Pieces",
+      "Culture",
+      "History"
+    ],
+    "description": "A museum beside JR Tendo Station dedicated to shogi and Tendo's shogi-piece craft, displaying the game's history, pieces from around the world, production steps and craftsmen's works.",
+    "highlights": [
+      "Shogi history, production steps and craftsmen's piece displays next to JR Tendo Station",
+      "Ordinary adult admission ¥320; open 09:00–18:00 with last entry 17:30",
+      "Closed the third Monday (or next day if a holiday) and December 29–January 3; free on Shogi Day, November 17"
+    ],
+    "notes": "Tendo City's shogi facilities page and the Tendo Tourism museum page list hours 09:00–18:00 with last entry at 17:30; the museum is closed on the third Monday (if that Monday is a holiday, the following day) and December 29–January 3. A November 30, 2026 notice also lists December 21, 2026 and the New Year period December 29, 2026–January 3, 2027 as closures. Ordinary individual adult admission is ¥320, high school/university students ¥210 and elementary/junior high school students ¥100; group rates for 20 or more are adult ¥260, high school/university ¥160 and child ¥80. Disability certificate holders receive half price and one caregiver is free; Tendo City's page states admission is free every year on Shogi Day, November 17. The museum is at Honcho 1-1-1, adjacent to JR Tendo Station (JR天童駅隣接); the adjacent Tendo Shogi Exchange Room is a separate free facility with weekday hours 13:00–18:00 and weekend/holiday hours 10:00–18:00, closed on the same third Monday and New Year period. Special exhibitions and Tendo's human-shogi events are separate.",
+    "notesJa": "天童市の将棋施設案内と天童市観光物産協会の資料館ページでは、開館時間9:00〜18:00（入館は17:30まで）、休館日は第3月曜日（祝日の場合は翌日）と12月29日〜1月3日。2026年11月30日のお知らせでは2026年12月21日（月）と年末年始2026年12月29日〜2027年1月3日が休館として案内されています。個人の通常入館料は大人320円、高校・大学生210円、小・中学生100円、20名以上の団体は大人260円・高校大学生160円・小中学生80円。障害者手帳提示で半額、介助者1名無料、天童市の案内では毎年11月17日の「将棋の日」は無料開放となります。住所は天童市本町1-1-1でJR天童駅に隣接しています。隣接する「天童将棋交流室」は別の無料施設で、平日13:00〜18:00、土日祝10:00〜18:00、同じ第3月曜日と年末年始休館です。企画展や人間将棋などのイベントは別途の扱いです。",
+    "openingHours": "09:00–18:00 (last entry 17:30). Closed the third Monday (the following day if the third Monday is a holiday) and December 29–January 3; the November 30, 2026 notice lists December 21, 2026 and December 29, 2026–January 3, 2027 as closures.",
+    "openingHoursJa": "9:00〜18:00（入館は17:30まで）。第3月曜日（祝日の場合は翌日）と12月29日〜1月3日休館。2026年11月30日のお知らせでは2026年12月21日と2026年12月29日〜2027年1月3日が休館です。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-16",
+      "sourceUrl": "https://bussan-tendo.gr.jp/museum/"
+    },
+    "content": {
+      "en": {
+        "name": "Tendo Shogi Museum",
+        "description": "A museum beside JR Tendo Station dedicated to shogi and Tendo's shogi-piece craft, displaying the game's history, pieces from around the world, production steps and craftsmen's works.",
+        "highlights": [
+          "Shogi history, production steps and craftsmen's piece displays next to JR Tendo Station",
+          "Ordinary adult admission ¥320; open 09:00–18:00 with last entry 17:30",
+          "Closed the third Monday (or next day if a holiday) and December 29–January 3; free on Shogi Day, November 17"
+        ],
+        "notes": "Tendo City's shogi facilities page and the Tendo Tourism museum page list hours 09:00–18:00 with last entry at 17:30; the museum is closed on the third Monday (if that Monday is a holiday, the following day) and December 29–January 3. A November 30, 2026 notice also lists December 21, 2026 and the New Year period December 29, 2026–January 3, 2027 as closures. Ordinary individual adult admission is ¥320, high school/university students ¥210 and elementary/junior high school students ¥100; group rates for 20 or more are adult ¥260, high school/university ¥160 and child ¥80. Disability certificate holders receive half price and one caregiver is free; Tendo City's page states admission is free every year on Shogi Day, November 17. The museum is at Honcho 1-1-1, adjacent to JR Tendo Station (JR天童駅隣接); the adjacent Tendo Shogi Exchange Room is a separate free facility with weekday hours 13:00–18:00 and weekend/holiday hours 10:00–18:00, closed on the same third Monday and New Year period. Special exhibitions and Tendo's human-shogi events are separate.",
+        "openingHours": "09:00–18:00 (last entry 17:30). Closed the third Monday (the following day if the third Monday is a holiday) and December 29–January 3; the November 30, 2026 notice lists December 21, 2026 and December 29, 2026–January 3, 2027 as closures."
+      },
+      "ja": {
+        "name": "天童市将棋資料館",
+        "description": "JR天童駅東口に隣接する将棋の博物館。将棋の起源と日本への伝来、世界の将棋、駒の制作工程、駒工人の作品などを紹介しています。",
+        "highlights": [
+          "JR天童駅に隣接し、将棋の歴史や駒の制作工程、駒工人の作品を展示",
+          "一般大人の通常入館料は320円、開館9:00〜18:00（入館は17:30まで）",
+          "第3月曜日（祝日は翌日）と12月29日〜1月3日休館、11月17日「将棋の日」は無料"
+        ],
+        "notes": "天童市の将棋施設案内と天童市観光物産協会の資料館ページでは、開館時間9:00〜18:00（入館は17:30まで）、休館日は第3月曜日（祝日の場合は翌日）と12月29日〜1月3日。2026年11月30日のお知らせでは2026年12月21日（月）と年末年始2026年12月29日〜2027年1月3日が休館として案内されています。個人の通常入館料は大人320円、高校・大学生210円、小・中学生100円、20名以上の団体は大人260円・高校大学生160円・小中学生80円。障害者手帳提示で半額、介助者1名無料、天童市の案内では毎年11月17日の「将棋の日」は無料開放となります。住所は天童市本町1-1-1でJR天童駅に隣接しています。隣接する「天童将棋交流室」は別の無料施設で、平日13:00〜18:00、土日祝10:00〜18:00、同じ第3月曜日と年末年始休館です。企画展や人間将棋などのイベントは別途の扱いです。",
+        "openingHours": "9:00〜18:00（入館は17:30まで）。第3月曜日（祝日の場合は翌日）と12月29日〜1月3日休館。2026年11月30日のお知らせでは2026年12月21日と2026年12月29日〜2027年1月3日が休館です。"
+      }
+    },
+    "officialWebsite": "https://bussan-tendo.gr.jp/museum/",
+    "officialWebsiteRequirement": "required",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Tendo_shogi_museum.jpg/1280px-Tendo_shogi_museum.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Tendo_shogi_museum.jpg/1280px-Tendo_shogi_museum.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "attribution": "Drivephotographer, CC0, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tendo_shogi_museum.jpg"
+    },
+    "transportOptions": {},
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "collections": [],
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "durationMetadata": {
+      "method": "manual",
+      "modelVersion": "duration-model-v1",
+      "confidence": "medium",
+      "basis": "Editorial estimate for the compact museum galleries and shogi-piece displays; 1–2 hours, plus time at the adjacent free exchange room if desired."
+    },
+    "walkingMin": 30,
+    "walkingIntensity": "low",
+    "walkingMetadata": {
+      "method": "manual",
+      "unit": "minutes",
+      "modelVersion": "walking-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for walking through the museum galleries and the short station-adjacent approach; the facility is compact."
+    },
+    "indoorPercent": 100,
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 9,
+      "walkingIntensity": 1
+    },
+    "comfortMetadata": {
+      "method": "manual",
+      "modelVersion": "comfort-model-v1",
+      "confidence": "low",
+      "basis": "Entirely indoor museum beside JR Tendo Station with short level walks and shelter from rain and heat."
+    },
+    "crowdMetadata": {
+      "method": "unknown",
+      "modelVersion": "crowd-model-v1",
+      "confidence": "unknown",
+      "basis": "No stable crowd vector was verified; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "ratings": {
+      "overall": 8.3,
+      "couple": 8,
+      "summer": 8.1,
+      "winter": 8,
+      "rain": 8.8,
+      "food": 7,
+      "photography": 7.9,
+      "relaxation": 7.8,
+      "value": 8.9,
+      "uniqueness": 8.7,
+      "family": 8.8,
+      "accessibility": 8.5
+    },
+    "ratingsSchemaVersion": 2,
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "season": {
+      "spring": 8.2,
+      "summer": 8.1,
+      "autumn": 8.3,
+      "winter": 8
+    },
+    "bestMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "bestSeason": "All Year",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor museum open year-round beside JR Tendo Station; weather does not materially affect the visit, and Shogi Day on November 17 is a special free day."
+    },
+    "status": "published",
+    "addedAt": "2026-12-17",
+    "admission": {
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "price_variable_by_date",
+      "cost": {
+        "kind": "bounded",
+        "min": 0,
+        "max": 320
+      },
+      "scope": "general_entry",
+      "basis": "Tendo City's shogi facilities page and the Tendo Tourism museum page list ordinary individual adult admission at ¥320 (high school/university ¥210, elementary/junior high ¥100; group 20+ adult ¥260). Tendo City's page states admission is free every year on Shogi Day, November 17; the bounded ¥0–320 range covers the ordinary adult price and the annual free day. Disability, group and child rates, the adjacent free Shogi Exchange Room and special events are separate. Reviewed monthly to confirm the annual waiver schedule and any price change.",
+      "sourceUrls": [
+        "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
+        "https://bussan-tendo.gr.jp/museum/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 1
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Tendo City's shogi facilities page lists the museum at Honcho 1-1-1, adjacent to JR Tendo Station (JR天童駅隣接), and the Tendo Tourism museum page repeats the Honcho 1-1-1 address beside the station; the transfer is a short station-adjacent walk with no local fare.",
+      "sourceUrls": [
+        "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
+        "https://bussan-tendo.gr.jp/museum/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "relationships": {
+      "nearbyDestinationIds": [
+        "yamagata-city",
+        "zao-ropeway-juhyo-kogen",
+        "yamadera-yamagata",
+        "yonezawa-uesugi-shrine"
+      ]
+    },
+    "editorial": {
+      "lifecycle": "published",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "Meguruto editorial",
+      "checkedAt": "2026-12-17",
+      "freshness": "current",
+      "changeSummary": "KAI-525: added Tendo Shogi Museum as a Tendo museum sight with verified hours and 2026-2027 closures, ordinary adult admission modeled as a bounded variable price covering the annual Shogi Day waiver, station-adjacent walking access and a licensed Wikimedia Commons hero image.",
+      "sources": [
+        {
+          "type": "government",
+          "url": "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
+          "title": "Tendo City: shogi facilities and Tendo Shogi Museum guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://bussan-tendo.gr.jp/museum/",
+          "title": "Tendo Shogi Museum official page (Tendo Tourism & Convention Bureau)",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.tendo.yamagata.jp/tourism/shogi/",
+          "title": "Tendo City tourism: shogi",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%AB%A5%E5%B8%82",
+          "title": "Japanese Wikipedia: 天童市",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://commons.wikimedia.org/wiki/File:Tendo_shogi_museum.jpg",
+          "title": "Wikimedia Commons: Tendo shogi museum",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "fieldSources": {
+        "description": [
+          {
+            "type": "government",
+            "url": "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
+            "title": "Tendo City: museum overview",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://bussan-tendo.gr.jp/museum/",
+            "title": "Tendo Shogi Museum official page",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "notes": [
+          {
+            "type": "government",
+            "url": "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
+            "title": "Tendo City: facilities, fees and exchange room",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://bussan-tendo.gr.jp/museum/",
+            "title": "Tendo Shogi Museum: hours, fees and closure notice",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "government",
+            "url": "https://www.city.tendo.yamagata.jp/tourism/shogi/",
+            "title": "Tendo City tourism: shogi",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://bussan-tendo.gr.jp/museum/",
+            "title": "Tendo Shogi Museum: hours and closures",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "government",
+            "url": "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
+            "title": "Tendo City: museum hours and closures",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "admission": [
+          {
+            "type": "government",
+            "url": "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
+            "title": "Tendo City: museum fees and Shogi Day free admission",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://bussan-tendo.gr.jp/museum/",
+            "title": "Tendo Shogi Museum: fees",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "government",
+            "url": "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
+            "title": "Tendo City: address 天童市本町1丁目1-1",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "manual",
+            "url": "https://www.openstreetmap.org/?mlat=38.360176&mlon=140.369721#map=17/38.360176/140.369721",
+            "title": "OpenStreetMap coordinates: 38.360176, 140.369721",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "localTransport": [
+          {
+            "type": "government",
+            "url": "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
+            "title": "Tendo City: JR Tendo Station adjacency",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://bussan-tendo.gr.jp/museum/",
+            "title": "Tendo Shogi Museum: address",
+            "accessedAt": "2026-12-17"
+          }
+        ]
+      }
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    }
+  },
+  {
+    "id": "yonezawa-uesugi-shrine",
+    "name": "Yonezawa Uesugi Shrine",
+    "nameJa": "上杉神社",
+    "aliases": [
+      "上杉神社",
+      "うえすぎじんじゃ",
+      "Uesugi Shrine",
+      "Uesugi Jinja",
+      "Yonezawa Uesugi Shrine",
+      "羽前米沢 上杉神社"
+    ],
+    "prefecture": "Yamagata",
+    "region": "Tohoku",
+    "kind": "shrine",
+    "role": "standalone",
+    "placeType": "destination",
+    "importance": "major",
+    "municipalityId": "Yamagata:yonezawa",
+    "coordinates": {
+      "lat": 37.909306,
+      "lng": 140.104083
+    },
+    "categories": [
+      "Shrine",
+      "History",
+      "Culture",
+      "Sacred Site",
+      "Spiritual"
+    ],
+    "tags": [
+      "Yonezawa Uesugi Shrine",
+      "上杉神社",
+      "Yonezawa City",
+      "Yonezawa",
+      "Yamagata",
+      "Shrine",
+      "Sacred Site",
+      "Spiritual",
+      "History",
+      "Culture",
+      "Matsugasaki",
+      "Keishoden"
+    ],
+    "description": "A Shinto shrine in Yonezawa enshrining Uesugi Kenshin and Uesugi Yozan on the former Yonezawa Castle grounds, with a moat-side cherry avenue, the Matsugasaki auxiliary shrine and the separately ticketed Keishoden treasure hall.",
+    "highlights": [
+      "Shrine grounds on the former Yonezawa Castle honmaru, dedicated to Uesugi Kenshin and Uesugi Yozan",
+      "Free worship; grounds open 06:00–17:00 April–October and 07:00–17:00 November–March",
+      "Keishoden treasure hall is a separate paid, seasonal museum (adult ¥700, mid-March–November 25)"
+    ],
+    "notes": "The official shrine guide lists summer hours 06:00–17:00 (April 1–October 31) and winter hours 07:00–17:00 (November 1–March 31); after 17:00 visitors cannot proceed to the shrine pavilion, and the shrine opens at 00:00 on New Year's Day. The guide also notes that the south-gate Hishimon bridge is currently closed for repairs. Worship and the shrine grounds are free. The Keishoden treasure hall is a separate paid facility: its official site lists 09:30–16:00 (last entry 15:45), open mid-March–November 25, closed in winter from November 26 to mid-March (except open during the Uesugi Snow Lantern Festival on the second Saturday and Sunday of February), closed the second Wednesday except August and during July exhibition changeovers, and charges ordinary adult ¥700 (groups of 20+ ¥650), high school/university ¥400 (group ¥350) and elementary/junior high ¥300 (group ¥250); payment is cash only. The shrine has no dedicated visitor parking; use the municipal Omatsuri Hiroba parking north of the moat. Access from JR Yonezawa Station is by bus to the Uesugi Jinja-mae (Uesugi Jojoshi-en) stop, or about 10 minutes by taxi or car; official pages do not publish a bus fare, timetable or walking time.",
+    "notesJa": "公式のご参拝案内では、夏季（4月1日〜10月31日）は6:00〜17:00、冬季（11月1日〜3月31日）は7:00〜17:00。17時を過ぎると社殿前まで進めず、元日は午前0時開門です。南口の菱門橋は現在補修中のため使用できません。参拝・境内は無料で、稽照殿（宝物殿）は別料金の施設です。稽照殿公式案内では開館9:30〜16:00（最終入館15:45）、開館期間は3月中旬〜11月25日で、11月26日から冬季休館（2月第2土・日曜の上杉雪灯篭まつり期間は開館）。休館日は8月を除く第2水曜日と7月の展示替え期間です。拝観料は一般700円（団体650円）、高大生400円（団体350円）、小中生300円（団体250円）で現金払いのみ。神社に参拝者専用駐車場はなく、堀の北側にある市営「おまつり広場駐車場」を利用します。JR米沢駅からはバスで「上杉神社前（上杉城史苑）」下車、タクシーまたは車で約10分。公式ページにバス運賃・時刻表・徒歩時間の記載がないため、ローカル交通費は推定していません。",
+    "parking": "No dedicated visitor parking at the shrine; use the municipal Omatsuri Hiroba parking lot north of the moat. The Hishimon bridge at the south gate is closed for repairs.",
+    "parkingJa": "神社に参拝者専用駐車場はありません。堀の北側にある市営「おまつり広場駐車場」を利用してください。南口の菱門橋は補修中のため使用できません。",
+    "openingHours": "Shrine grounds 06:00–17:00 April 1–October 31 and 07:00–17:00 November 1–March 31; after 17:00 visitors cannot proceed to the shrine pavilion, and New Year's Day opens at 00:00. Keishoden treasure hall (separate admission) 09:30–16:00, last entry 15:45, open mid-March–November 25; winter closure from November 26 except the Uesugi Snow Lantern Festival second weekend of February.",
+    "openingHoursJa": "境内は4月1日〜10月31日 6:00〜17:00、11月1日〜3月31日 7:00〜17:00（17時以降は社殿前まで進めず、元日は午前0時開門）。稽照殿は9:30〜16:00（最終入館15:45）、3月中旬〜11月25日開館、11月26日から冬季休館（2月第2土・日曜の上杉雪灯篭まつり期間は開館）。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-16",
+      "sourceUrl": "https://uesugi-jinja.or.jp/info/"
+    },
+    "content": {
+      "en": {
+        "name": "Yonezawa Uesugi Shrine",
+        "description": "A Shinto shrine in Yonezawa enshrining Uesugi Kenshin and Uesugi Yozan on the former Yonezawa Castle grounds, with a moat-side cherry avenue, the Matsugasaki auxiliary shrine and the separately ticketed Keishoden treasure hall.",
+        "highlights": [
+          "Shrine grounds on the former Yonezawa Castle honmaru, dedicated to Uesugi Kenshin and Uesugi Yozan",
+          "Free worship; grounds open 06:00–17:00 April–October and 07:00–17:00 November–March",
+          "Keishoden treasure hall is a separate paid, seasonal museum (adult ¥700, mid-March–November 25)"
+        ],
+        "notes": "The official shrine guide lists summer hours 06:00–17:00 (April 1–October 31) and winter hours 07:00–17:00 (November 1–March 31); after 17:00 visitors cannot proceed to the shrine pavilion, and the shrine opens at 00:00 on New Year's Day. The guide also notes that the south-gate Hishimon bridge is currently closed for repairs. Worship and the shrine grounds are free. The Keishoden treasure hall is a separate paid facility: its official site lists 09:30–16:00 (last entry 15:45), open mid-March–November 25, closed in winter from November 26 to mid-March (except open during the Uesugi Snow Lantern Festival on the second Saturday and Sunday of February), closed the second Wednesday except August and during July exhibition changeovers, and charges ordinary adult ¥700 (groups of 20+ ¥650), high school/university ¥400 (group ¥350) and elementary/junior high ¥300 (group ¥250); payment is cash only. The shrine has no dedicated visitor parking; use the municipal Omatsuri Hiroba parking north of the moat. Access from JR Yonezawa Station is by bus to the Uesugi Jinja-mae (Uesugi Jojoshi-en) stop, or about 10 minutes by taxi or car; official pages do not publish a bus fare, timetable or walking time.",
+        "parking": "No dedicated visitor parking at the shrine; use the municipal Omatsuri Hiroba parking lot north of the moat. The Hishimon bridge at the south gate is closed for repairs.",
+        "openingHours": "Shrine grounds 06:00–17:00 April 1–October 31 and 07:00–17:00 November 1–March 31; after 17:00 visitors cannot proceed to the shrine pavilion, and New Year's Day opens at 00:00. Keishoden treasure hall (separate admission) 09:30–16:00, last entry 15:45, open mid-March–November 25; winter closure from November 26 except the Uesugi Snow Lantern Festival second weekend of February."
+      },
+      "ja": {
+        "name": "上杉神社",
+        "description": "米沢城跡本丸に鎮座し、上杉謙信公と上杉鷹山公を祀る神社。春は堀沿いの桜、冬は雪景色が美しく、境内の稽照殿（宝物殿）は別料金の季節開館です。",
+        "highlights": [
+          "米沢城跡本丸に鎮座し、上杉謙信公と上杉鷹山公を祀る",
+          "参拝無料。境内は4月〜10月6:00〜17:00、11月〜3月7:00〜17:00",
+          "稽照殿（宝物殿）は別料金の季節開館（一般700円、3月中旬〜11月25日）"
+        ],
+        "notes": "公式のご参拝案内では、夏季（4月1日〜10月31日）は6:00〜17:00、冬季（11月1日〜3月31日）は7:00〜17:00。17時を過ぎると社殿前まで進めず、元日は午前0時開門です。南口の菱門橋は現在補修中のため使用できません。参拝・境内は無料で、稽照殿（宝物殿）は別料金の施設です。稽照殿公式案内では開館9:30〜16:00（最終入館15:45）、開館期間は3月中旬〜11月25日で、11月26日から冬季休館（2月第2土・日曜の上杉雪灯篭まつり期間は開館）。休館日は8月を除く第2水曜日と7月の展示替え期間です。拝観料は一般700円（団体650円）、高大生400円（団体350円）、小中生300円（団体250円）で現金払いのみ。神社に参拝者専用駐車場はなく、堀の北側にある市営「おまつり広場駐車場」を利用します。JR米沢駅からはバスで「上杉神社前（上杉城史苑）」下車、タクシーまたは車で約10分。公式ページにバス運賃・時刻表・徒歩時間の記載がないため、ローカル交通費は推定していません。",
+        "parking": "神社に参拝者専用駐車場はありません。堀の北側にある市営「おまつり広場駐車場」を利用してください。南口の菱門橋は補修中のため使用できません。",
+        "openingHours": "境内は4月1日〜10月31日 6:00〜17:00、11月1日〜3月31日 7:00〜17:00（17時以降は社殿前まで進めず、元日は午前0時開門）。稽照殿は9:30〜16:00（最終入館15:45）、3月中旬〜11月25日開館、11月26日から冬季休館（2月第2土・日曜の上杉雪灯篭まつり期間は開館）。"
+      }
+    },
+    "officialWebsite": "https://uesugi-jinja.or.jp/",
+    "officialWebsiteRequirement": "required",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Uesugi_Shrine%2C_Yonezawa_castle_19.jpg/1280px-Uesugi_Shrine%2C_Yonezawa_castle_19.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Uesugi_Shrine%2C_Yonezawa_castle_19.jpg/1280px-Uesugi_Shrine%2C_Yonezawa_castle_19.jpg",
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "attribution": "Syced, CC0, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uesugi_Shrine,_Yonezawa_castle_19.jpg"
+    },
+    "transportOptions": {},
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "collections": [],
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "durationMetadata": {
+      "method": "manual",
+      "modelVersion": "duration-model-v1",
+      "confidence": "medium",
+      "basis": "Editorial estimate for the shrine grounds and approach; add about 45–60 minutes if visiting the separately ticketed Keishoden treasure hall."
+    },
+    "walkingMin": 60,
+    "walkingIntensity": "low",
+    "walkingMetadata": {
+      "method": "manual",
+      "unit": "minutes",
+      "modelVersion": "walking-model-v1",
+      "confidence": "low",
+      "basis": "Editorial estimate for walking the shrine grounds and moat-side approach; the Keishoden adds indoor walking."
+    },
+    "indoorPercent": 10,
+    "comfort": {
+      "heatTolerance": 6,
+      "rainFriendly": 4,
+      "walkingIntensity": 3
+    },
+    "comfortMetadata": {
+      "method": "manual",
+      "modelVersion": "comfort-model-v1",
+      "confidence": "low",
+      "basis": "The shrine grounds and approach are outdoors with little shelter; summer heat, rain and winter snow strongly affect comfort."
+    },
+    "crowdMetadata": {
+      "method": "unknown",
+      "modelVersion": "crowd-model-v1",
+      "confidence": "unknown",
+      "basis": "No stable crowd vector was verified; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "ratings": {
+      "overall": 8.8,
+      "couple": 8.6,
+      "summer": 8.2,
+      "winter": 8.5,
+      "rain": 6.6,
+      "food": 6.8,
+      "photography": 9,
+      "relaxation": 8.6,
+      "value": 9.2,
+      "uniqueness": 8.7,
+      "family": 8.3,
+      "accessibility": 7.9
+    },
+    "ratingsSchemaVersion": 2,
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "season": {
+      "spring": 9.2,
+      "summer": 8,
+      "autumn": 8.7,
+      "winter": 8.4
+    },
+    "bestMonths": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "bestSeason": "Spring & Autumn",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "The shrine grounds are open year-round; the moat-side cherry blossoms in spring and autumn foliage are highlights, while winter offers snow scenery but colder visits and the Keishoden is closed."
+    },
+    "status": "published",
+    "addedAt": "2026-12-17",
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Uesugi Shrine pages describe worship and the shrine grounds as open to visitors with no general admission fee; the Keishoden treasure hall is a separate paid facility (ordinary adult ¥700; open seasonally mid-March–November 25 and closed in winter from November 26), so the shrine itself has no single paid admission product.",
+      "sourceUrls": [
+        "https://uesugi-jinja.or.jp/info/",
+        "https://uesugi-keishoden.jp/info/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Keishoden treasure hall (adult ¥700, high school/university ¥400, elementary/junior high ¥300; open mid-March–November 25, closed winter from November 26 except the Uesugi Snow Lantern Festival weekend)",
+          "price": 700,
+          "sourceUrl": "https://uesugi-keishoden.jp/info/"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "The official shrine and Keishoden access pages say to take a bus from JR Yonezawa Station and get off at the Uesugi Jinja-mae (Uesugi Jojoshi-en) stop, or take a taxi for about 10 minutes; by car it is about 10 minutes from JR Yonezawa Station and about 15 minutes from Yonezawa Chuo, Yonezawa Kita or Yawatahara IC. There is no dedicated shrine parking; use the municipal Omatsuri Hiroba parking north of the moat. The official pages do not publish a bus fare, timetable or walking time, so numeric local transport is unavailable rather than estimated."
+    },
+    "relationships": {
+      "nearbyDestinationIds": [
+        "kaminoyama-castle-town",
+        "yamagata-city",
+        "yamagata-castle",
+        "tendo-shogi-museum"
+      ]
+    },
+    "editorial": {
+      "lifecycle": "published",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "Meguruto editorial",
+      "checkedAt": "2026-12-17",
+      "freshness": "current",
+      "changeSummary": "KAI-525: added Yonezawa Uesugi Shrine as a Yonezawa sacred-site record with verified seasonal grounds hours, open-area admission scope with separate Keishoden ticket, access and parking caveats, and a licensed Wikimedia Commons hero image.",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://uesugi-jinja.or.jp/",
+          "title": "Uesugi Shrine official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uesugi-jinja.or.jp/info/",
+          "title": "Uesugi Shrine: worship and grounds guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uesugi-jinja.or.jp/access/",
+          "title": "Uesugi Shrine: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uesugi-jinja.or.jp/history/",
+          "title": "Uesugi Shrine: history",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uesugi-keishoden.jp/",
+          "title": "Uesugi Shrine Keishoden treasure hall official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uesugi-keishoden.jp/info/",
+          "title": "Keishoden: hours, season and admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uesugi-keishoden.jp/access/",
+          "title": "Keishoden: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uesugi-keishoden.jp/faq/",
+          "title": "Keishoden: FAQ",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uesugi-keishoden.jp/2026/11/25/2026%e5%b9%b4-%e7%a8%bd%e7%85%a7%e6%ae%bf%e5%86%ac%e5%ad%a3%e4%bc%91%e9%a4%a8%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+          "title": "Keishoden: 2026 winter closure notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E6%9D%89%E7%A5%9E%E7%A4%BE",
+          "title": "Japanese Wikipedia: 上杉神社",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://commons.wikimedia.org/wiki/File:Uesugi_Shrine,_Yonezawa_castle_19.jpg",
+          "title": "Wikimedia Commons: Uesugi Shrine, Yonezawa castle 19",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "fieldSources": {
+        "description": [
+          {
+            "type": "official",
+            "url": "https://uesugi-jinja.or.jp/history/",
+            "title": "Uesugi Shrine: history",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://uesugi-jinja.or.jp/info/",
+            "title": "Uesugi Shrine: grounds guide",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "notes": [
+          {
+            "type": "official",
+            "url": "https://uesugi-jinja.or.jp/info/",
+            "title": "Uesugi Shrine: worship guide",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://uesugi-jinja.or.jp/access/",
+            "title": "Uesugi Shrine: access",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://uesugi-keishoden.jp/info/",
+            "title": "Keishoden: hours, season and admission",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://uesugi-keishoden.jp/faq/",
+            "title": "Keishoden: FAQ",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://uesugi-keishoden.jp/2026/11/25/2026%e5%b9%b4-%e7%a8%bd%e7%85%a7%e6%ae%bf%e5%86%ac%e5%ad%a3%e4%bc%91%e9%a4%a8%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+            "title": "Keishoden: 2026 winter closure notice",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://uesugi-jinja.or.jp/info/",
+            "title": "Uesugi Shrine: grounds hours",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://uesugi-keishoden.jp/info/",
+            "title": "Keishoden: hours and season",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "admission": [
+          {
+            "type": "official",
+            "url": "https://uesugi-jinja.or.jp/info/",
+            "title": "Uesugi Shrine: worship information",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://uesugi-keishoden.jp/info/",
+            "title": "Keishoden: admission",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "official",
+            "url": "https://uesugi-jinja.or.jp/access/",
+            "title": "Uesugi Shrine: address 山形県米沢市丸の内1丁目4-13",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "manual",
+            "url": "https://www.openstreetmap.org/?mlat=37.909306&mlon=140.104083#map=17/37.909306/140.104083",
+            "title": "OpenStreetMap coordinates: 37.909306, 140.104083",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "localTransport": [
+          {
+            "type": "official",
+            "url": "https://uesugi-jinja.or.jp/access/",
+            "title": "Uesugi Shrine: access",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://uesugi-keishoden.jp/access/",
+            "title": "Keishoden: access",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://uesugi-keishoden.jp/faq/",
+            "title": "Keishoden: parking FAQ",
             "accessedAt": "2026-12-17"
           }
         ]

@@ -1,0 +1,409 @@
+{
+  "id": "zao-ropeway-juhyo-kogen",
+  "name": "Zao Ropeway Juhyo Kogen",
+  "nameJa": "蔵王ロープウェイ 樹氷高原駅",
+  "aliases": [
+    "蔵王ロープウェイ 樹氷高原駅",
+    "蔵王ロープウェイ",
+    "樹氷高原駅",
+    "じゅひょうこうげんえき",
+    "Zao Ropeway Juhyo Kogen",
+    "Zao Ropeway Juhyo Kogen Station",
+    "Zao Ropeway",
+    "Juhyo Kogen Station"
+  ],
+  "prefecture": "Yamagata",
+  "region": "Tohoku",
+  "kind": "viewpoint",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Yamagata:yamagata",
+  "coordinates": {
+    "lat": 38.15179,
+    "lng": 140.410059
+  },
+  "categories": ["Viewpoint", "Scenic Ride", "Nature", "Winter", "Mountain"],
+  "tags": [
+    "Zao Ropeway Juhyo Kogen",
+    "蔵王ロープウェイ 樹氷高原駅",
+    "Yamagata City",
+    "Yamagata",
+    "Ropeway",
+    "Viewpoint",
+    "Scenic Ride",
+    "Juhyo",
+    "Snow Monster",
+    "Winter"
+  ],
+  "description": "The mid-mountain Juhyo Kogen Station of the Zao Ropeway at 1,331 m on Mount Zao, reached by the Sanroku Line from Zao Onsen and the transfer point for the Sancho Line to Jizo Sancho Station; in winter the surrounding slopes are famous for snow-covered juhyo 'snow monsters'.",
+  "highlights": [
+    "Mid-station at 1,331 m on the Zao Ropeway with views toward Iroha-numa and Kansho-daira",
+    "Adult fare from Zao Sanroku Station ¥1,300 one-way / ¥2,300 round-trip",
+    "Winter juhyo season peaks January–February; operations can be suspended in bad weather"
+  ],
+  "notes": "The official Japanese fare and hours page lists the Sanroku Line 08:30–17:00 and the Sancho Line 08:45–16:45 (hours may change; last upbound departure from Zao Sanroku Station for a Jizo Sancho round trip is 16:00; extra services run when busy; operation may be suspended in bad weather). The official English winter page lists shorter winter hours for 11 December–31 March, 08:15–16:45 on the Sanroku Line and 08:30–16:30 on the Sancho Line, so check the official operation information on the day. The fare table lists ordinary adult fares from Zao Sanroku Station to Juhyo Kogen Station at ¥1,300 one-way or ¥2,300 round-trip, with through fares to Jizo Sancho Station at ¥2,300 one-way or ¥4,600 round-trip; child fares are lower, the ticket refund fee is ¥100 per ticket, and group (20+ reservation required), disability and child discounts are separate. Both the winter and summer Japanese fare pages checked on 2026-12-17 show the same ropeway fares, and no seasonal fare change or date-limited revision was posted. Juhyo grows from November through March and peaks in January–February; the site currently carries a snow-shortage notice for the ski area and refuses carriage of skis and snowboards, so check operation information before travel. Web booking offers priority boarding on the upbound Sanroku Line segment from Zao Sanroku Station to Juhyo Kogen Station only and is not a guaranteed departure time; the Juhyo viewing ticket covers the four sections between Zao Sanroku and Jizo Sancho with transfer at Juhyo Kogen. Pets are not permitted in winter (assistance dogs free), and summer pet carriage requires a hard case at child fare. Access from Yamagata Station is by Yamako Z90/Z91 route bus to the Zao Ropeway-mae stop (the operator timetable lists the stop and notes seat-capacity limits; the Kattadake line finished its 2026 season); the reviewed official pages do not publish a numeric bus fare.",
+  "notesJa": "公式の日本語ページでは山麓線8:30〜17:00、山頂線8:45〜16:45（変更の場合あり）、地蔵山頂駅行き往復の上り最終は蔵王山麓駅発16:00、多客時は臨時運転、天候により運休することがあると案内されています。英語の冬季ページでは12月11日〜3月31日の時間として山麓線8:15〜16:45、山頂線8:30〜16:30と記載があるため、当日は公式の運行情報を確認してください。料金は蔵王山麓駅から樹氷高原駅まで大人片道1,300円・往復2,300円、地蔵山頂駅まで大人片道2,300円・往復4,600円。こども料金、払戻手数料1枚100円、20名以上の団体（要予約）・障害者・各種割引は別です。2026年12月17日に確認した冬季・夏季の日本語料金ページでロープウェイ運賃は同一で、季節改定や期間限定改定の掲載はありませんでした。樹氷は11月頃から3月頃にかけて成長し、1〜2月が見頃。現在サイトにはスキー場の積雪不足とスキー・スノーボードの持ち込み不可のお知らせがあるため、運行情報を確認してから訪れてください。Web予約の優先乗車は山麓線上り（蔵王山麓駅→樹氷高原駅）のみで、乗車時刻は保証されません。樹氷観賞券は蔵王山麓駅〜地蔵山頂駅間の4区間で、樹氷高原駅での乗り継ぎが必要です。冬期はペット同伴不可（補助犬無料）、夏期は小型種のみ硬いケースでこども料金です。山形駅からは山交バスZ90/Z91で「蔵王ロープウエイ前」下車。公式時刻表に停留所が掲載され、座席定員制で、刈田山頂線は2026年度運行終了と案内されています。確認した公式ページにはバス運賃の数値掲載がないため、ローカル交通費は推定していません。",
+  "openingHours": "Sanroku Line 08:30–17:00; Sancho Line 08:45–16:45 (hours may change; last upbound departure from Zao Sanroku Station for Jizo Sancho is 16:00). The official English winter page lists 08:15–16:45 (Sanroku) and 08:30–16:30 (Sancho) for 11 December–31 March; check official operation information. Service may be suspended in bad weather.",
+  "openingHoursJa": "山麓線 8:30〜17:00、山頂線 8:45〜16:45（変更の場合あり）、地蔵山頂駅行き往復の上り最終は蔵王山麓駅発16:00。英語冬季ページでは12月11日〜3月31日は山麓線8:15〜16:45・山頂線8:30〜16:30と案内。当日の公式運行情報を確認してください。天候により運休することがあります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://zaoropeway.co.jp/winter/guide.php"
+  },
+  "content": {
+    "en": {
+      "name": "Zao Ropeway Juhyo Kogen",
+      "description": "The mid-mountain Juhyo Kogen Station of the Zao Ropeway at 1,331 m on Mount Zao, reached by the Sanroku Line from Zao Onsen and the transfer point for the Sancho Line to Jizo Sancho Station; in winter the surrounding slopes are famous for snow-covered juhyo 'snow monsters'.",
+      "highlights": [
+        "Mid-station at 1,331 m on the Zao Ropeway with views toward Iroha-numa and Kansho-daira",
+        "Adult fare from Zao Sanroku Station ¥1,300 one-way / ¥2,300 round-trip",
+        "Winter juhyo season peaks January–February; operations can be suspended in bad weather"
+      ],
+      "notes": "The official Japanese fare and hours page lists the Sanroku Line 08:30–17:00 and the Sancho Line 08:45–16:45 (hours may change; last upbound departure from Zao Sanroku Station for a Jizo Sancho round trip is 16:00; extra services run when busy; operation may be suspended in bad weather). The official English winter page lists shorter winter hours for 11 December–31 March, 08:15–16:45 on the Sanroku Line and 08:30–16:30 on the Sancho Line, so check the official operation information on the day. The fare table lists ordinary adult fares from Zao Sanroku Station to Juhyo Kogen Station at ¥1,300 one-way or ¥2,300 round-trip, with through fares to Jizo Sancho Station at ¥2,300 one-way or ¥4,600 round-trip; child fares are lower, the ticket refund fee is ¥100 per ticket, and group (20+ reservation required), disability and child discounts are separate. Both the winter and summer Japanese fare pages checked on 2026-12-17 show the same ropeway fares, and no seasonal fare change or date-limited revision was posted. Juhyo grows from November through March and peaks in January–February; the site currently carries a snow-shortage notice for the ski area and refuses carriage of skis and snowboards, so check operation information before travel. Web booking offers priority boarding on the upbound Sanroku Line segment from Zao Sanroku Station to Juhyo Kogen Station only and is not a guaranteed departure time; the Juhyo viewing ticket covers the four sections between Zao Sanroku and Jizo Sancho with transfer at Juhyo Kogen. Pets are not permitted in winter (assistance dogs free), and summer pet carriage requires a hard case at child fare. Access from Yamagata Station is by Yamako Z90/Z91 route bus to the Zao Ropeway-mae stop (the operator timetable lists the stop and notes seat-capacity limits; the Kattadake line finished its 2026 season); the reviewed official pages do not publish a numeric bus fare.",
+      "openingHours": "Sanroku Line 08:30–17:00; Sancho Line 08:45–16:45 (hours may change; last upbound departure from Zao Sanroku Station for Jizo Sancho is 16:00). The official English winter page lists 08:15–16:45 (Sanroku) and 08:30–16:30 (Sancho) for 11 December–31 March; check official operation information. Service may be suspended in bad weather."
+    },
+    "ja": {
+      "name": "蔵王ロープウェイ 樹氷高原駅",
+      "description": "蔵王ロープウェイの山麓線と山頂線が接続する標高1,331mの高原駅。冬は周辺のアオモリトドマツが樹氷となり、樹氷原への玄関口になります。",
+      "highlights": [
+        "標高1,331mの高原駅。いろは沼・観松平方面の眺め",
+        "蔵王山麓駅からの大人運賃は片道1,300円・往復2,300円",
+        "樹氷の見頃は1〜2月。悪天候による運休に注意"
+      ],
+      "notes": "公式の日本語ページでは山麓線8:30〜17:00、山頂線8:45〜16:45（変更の場合あり）、地蔵山頂駅行き往復の上り最終は蔵王山麓駅発16:00、多客時は臨時運転、天候により運休することがあると案内されています。英語の冬季ページでは12月11日〜3月31日の時間として山麓線8:15〜16:45、山頂線8:30〜16:30と記載があるため、当日は公式の運行情報を確認してください。料金は蔵王山麓駅から樹氷高原駅まで大人片道1,300円・往復2,300円、地蔵山頂駅まで大人片道2,300円・往復4,600円。こども料金、払戻手数料1枚100円、20名以上の団体（要予約）・障害者・各種割引は別です。2026年12月17日に確認した冬季・夏季の日本語料金ページでロープウェイ運賃は同一で、季節改定や期間限定改定の掲載はありませんでした。樹氷は11月頃から3月頃にかけて成長し、1〜2月が見頃。現在サイトにはスキー場の積雪不足とスキー・スノーボードの持ち込み不可のお知らせがあるため、運行情報を確認してから訪れてください。Web予約の優先乗車は山麓線上り（蔵王山麓駅→樹氷高原駅）のみで、乗車時刻は保証されません。樹氷観賞券は蔵王山麓駅〜地蔵山頂駅間の4区間で、樹氷高原駅での乗り継ぎが必要です。冬期はペット同伴不可（補助犬無料）、夏期は小型種のみ硬いケースでこども料金です。山形駅からは山交バスZ90/Z91で「蔵王ロープウエイ前」下車。公式時刻表に停留所が掲載され、座席定員制で、刈田山頂線は2026年度運行終了と案内されています。確認した公式ページにはバス運賃の数値掲載がないため、ローカル交通費は推定していません。",
+      "openingHours": "山麓線 8:30〜17:00、山頂線 8:45〜16:45（変更の場合あり）、地蔵山頂駅行き往復の上り最終は蔵王山麓駅発16:00。英語冬季ページでは12月11日〜3月31日は山麓線8:15〜16:45・山頂線8:30〜16:30と案内。当日の公式運行情報を確認してください。天候により運休することがあります。"
+    }
+  },
+  "officialWebsite": "https://zaoropeway.co.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Snow_Monsters%2C_Zao_Onsen_Ski_Resort.jpg/1280px-Snow_Monsters%2C_Zao_Onsen_Ski_Resort.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Snow_Monsters%2C_Zao_Onsen_Ski_Resort.jpg/1280px-Snow_Monsters%2C_Zao_Onsen_Ski_Resort.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "attribution": "ZAO Ropeway / PHOTO METI PROJECT (METI), CC BY 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snow_Monsters,_Zao_Onsen_Ski_Resort.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the two ropeway sections, time at Juhyo Kogen Station and juhyo viewing; 1–2 hours, longer when continuing to Jizo Sancho."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking between the ropeway stations and short viewing paths at Juhyo Kogen; snow and ice can make surfaces slippery."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Gondolas are enclosed, but station platforms and juhyo viewing are outdoors in cold, windy mountain weather; winter conditions dominate."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.9,
+    "couple": 8.8,
+    "summer": 7.6,
+    "winter": 9.2,
+    "rain": 4.8,
+    "food": 6.8,
+    "photography": 9.5,
+    "relaxation": 8.1,
+    "value": 8.3,
+    "uniqueness": 9.4,
+    "family": 8.2,
+    "accessibility": 7
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 7.2,
+    "summer": 7.4,
+    "autumn": 8.2,
+    "winter": 9.3
+  },
+  "bestMonths": [1, 2, 3, 12],
+  "bestSeason": "Winter Snow Season",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "The ropeway runs year-round, but the juhyo 'snow monsters' form in winter and peak in January–February; autumn also offers mountain views, while spring and summer are quieter."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 1300,
+      "max": 2300
+    },
+    "scope": "general_entry",
+    "basis": "Official Zao Ropeway Japanese winter and summer fare pages (checked 2026-12-17) list ordinary adult fares from Zao Sanroku Station to Juhyo Kogen Station at ¥1,300 one-way and ¥2,300 round-trip; child fares, through fares to Jizo Sancho Station (¥2,300 one-way / ¥4,600 round-trip), group/disability discounts and the ¥100 refund fee are separate. Both seasonal pages show the same ropeway fares and no date-limited fare change was posted; the bounded range covers the one-way and round-trip ordinary adult options.",
+    "sourceUrls": [
+      "https://zaoropeway.co.jp/winter/guide.php",
+      "https://zaoropeway.co.jp/summer/guide.php",
+      "https://zaoropeway.co.jp/winter/en.php"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Yamako Z90/Z91 route buses run from Yamagata Station (stop 1) to the Zao Ropeway-mae stop serving the ropeway; the official Yamako timetable lists the stop, notes seat-capacity limits, and says the Kattadake line finished its 2026 season. The reviewed official ropeway and bus pages do not publish a numeric ordinary adult bus fare (the operator links an external fare search), so local transport cost is unavailable rather than estimated. Check Yamako timetables and fares before travel."
+  },
+  "relationships": {
+    "parentDestinationId": "yamagata-city",
+    "nearbyDestinationIds": [
+      "yamagata-city",
+      "mount-zao-yamagata",
+      "okama-crater-yamagata",
+      "yamadera-yamagata",
+      "ginzan-onsen-yamagata"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-525: added Zao Ropeway Juhyo Kogen as a Yamagata City scenic-ride sight with verified seasonal hours and weather caveats, ordinary adult one-way/round-trip fares, Yamako bus access details, winter juhyo context and a licensed Wikimedia Commons hero image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://zaoropeway.co.jp/",
+        "title": "Zao Ropeway official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://zaoropeway.co.jp/winter/guide.php",
+        "title": "Zao Ropeway: fares, hours and facilities",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://zaoropeway.co.jp/summer/guide.php",
+        "title": "Zao Ropeway: summer fares and hours",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://zaoropeway.co.jp/winter/en.php",
+        "title": "Zao Ropeway: English fares and winter hours",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://zaoropeway.co.jp/winter/access.php",
+        "title": "Zao Ropeway: access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://zaoropeway.co.jp/winter/juhyo.php",
+        "title": "Zao Ropeway: juhyo and light-up guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://zaoropeway.co.jp/winter/ticket.php",
+        "title": "Zao Ropeway: web booking and ticket scope",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://zaoropeway.co.jp/winter/company.php",
+        "title": "Zao Ropeway: company and year-round operation",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.yamagatakotsu.jp/busroute1/z90/",
+        "title": "Yamako Bus: Z90/Z91 Yamagata Station-Zao Onsen/Kattadake timetable",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%94%B5%E7%8E%8B%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4",
+        "title": "Japanese Wikipedia: 蔵王ロープウェイ",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Snow_Monsters,_Zao_Onsen_Ski_Resort.jpg",
+        "title": "Wikimedia Commons: Snow Monsters, Zao Onsen Ski Resort",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/winter/guide.php",
+          "title": "Zao Ropeway: fares, hours and facilities",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/winter/juhyo.php",
+          "title": "Zao Ropeway: juhyo guide",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/winter/guide.php",
+          "title": "Zao Ropeway: fares and hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/summer/guide.php",
+          "title": "Zao Ropeway: summer fares and hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/winter/en.php",
+          "title": "Zao Ropeway: English winter fares and hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/winter/access.php",
+          "title": "Zao Ropeway: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/winter/juhyo.php",
+          "title": "Zao Ropeway: juhyo guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/winter/ticket.php",
+          "title": "Zao Ropeway: web booking and ticket scope",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.yamagatakotsu.jp/busroute1/z90/",
+          "title": "Yamako Bus: Z90/Z91 timetable",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/winter/guide.php",
+          "title": "Zao Ropeway: hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/winter/en.php",
+          "title": "Zao Ropeway: English winter hours",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/winter/guide.php",
+          "title": "Zao Ropeway: fares",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/summer/guide.php",
+          "title": "Zao Ropeway: summer fares",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/winter/en.php",
+          "title": "Zao Ropeway: English fares",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=38.151790&mlon=140.410059#map=17/38.151790/140.410059",
+          "title": "OpenStreetMap: 樹氷高原駅 coordinates",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%94%B5%E7%8E%8B%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4",
+          "title": "Japanese Wikipedia: 蔵王ロープウェイ",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://zaoropeway.co.jp/winter/access.php",
+          "title": "Zao Ropeway: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.yamagatakotsu.jp/busroute1/z90/",
+          "title": "Yamako Bus: Z90/Z91 timetable",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

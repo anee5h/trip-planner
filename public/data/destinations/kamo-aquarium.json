@@ -1,0 +1,420 @@
+{
+  "id": "kamo-aquarium",
+  "name": "Kamo Aquarium",
+  "nameJa": "加茂水族館",
+  "aliases": [
+    "加茂水族館",
+    "鶴岡市立加茂水族館",
+    "東北エプソンアクアリウムかもすい",
+    "かもすい",
+    "かもすいぞくかん",
+    "Kamo Aquarium",
+    "Kamo Suizokukan",
+    "Tsuruoka City Kamo Aquarium"
+  ],
+  "prefecture": "Yamagata",
+  "region": "Tohoku",
+  "kind": "aquarium",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Yamagata:tsuruoka",
+  "coordinates": {
+    "lat": 38.761647,
+    "lng": 139.724698
+  },
+  "categories": ["Aquarium", "Family", "Marine Life", "Nature"],
+  "tags": [
+    "Kamo Aquarium",
+    "加茂水族館",
+    "Tsuruoka City",
+    "Tsuruoka",
+    "Yamagata",
+    "Aquarium",
+    "Jellyfish",
+    "Marine Life",
+    "Family"
+  ],
+  "description": "A municipal aquarium on the Sea of Japan coast in Tsuruoka, Yamagata, known for its large jellyfish collection, with galleries displaying roughly 100 jellyfish species alongside Shonai marine life, sea lion shows and family exhibits.",
+  "highlights": [
+    "Jellyfish galleries with roughly 100 species in the Kurage Dream Hall",
+    "Ordinary adult admission ¥1,500; open year-round 09:00–17:00 with last entry 16:00",
+    "Shonai Kotsu bus from JR Tsuruoka Station takes about 40 minutes to the aquarium stop; check the last return bus"
+  ],
+  "notes": "The official hours page lists 09:00–17:00 with last admission at 16:00; the aquarium is open year-round with no fixed closing days, but its FAQ notes that temporary winter maintenance closures can be announced in advance. Ordinary individual adult admission is ¥1,500 (groups of 10 or more ¥1,350), elementary and junior high school students ¥500 individually or ¥450 in a group, preschoolers free, all tax included; annual passes (adult ¥3,000, student ¥1,250), school/group waivers, disability discounts (adult ¥500, student ¥200, one caregiver free with certificate) are separate. A December 4, 2026 notice waives elementary and junior high school admission from January 1 to February 28, 2027 (¥500/¥450 to ¥0); the ordinary adult rate is unchanged. Restaurant hours are 11:00–15:00, the shop 09:20–16:30 and the entrance snack stand 09:30–16:30, with occasional shortened hours. Access from JR Tsuruoka Station is by Shonai Kotsu bus toward Yunohama Onsen via Kamo, about 40 minutes on the aquarium's official access page (the Shonai Kotsu guide gives about 30 minutes; road conditions can lengthen the ride) to the Kamo Suizokukan stop, immediately at the aquarium; buses via Zenpoji do not stop at the aquarium. The 2026-04-01 timetable lists the last weekday bus from Kamo Suizokukan to Tsuruoka Station at 19:31 (arriving 20:00) and the last weekend/holiday bus at 17:26 (arriving 18:00), with weekend/holiday schedules on August 13–16 and December 30–January 5, so check the last return before a late visit. By taxi it is about 30 minutes from JR Tsuruoka Station; by car about 15 minutes from Tsuruoka IC. The first parking area has about 500 spaces across four areas (aquarium, Rainbow Beach, behind Kamo Fisheries High School and a temporary overflow area behind the Prefectural Fisheries Technology Center), all requiring a short walk to the aquarium with one-way traffic rules; accessible parking is available near the entrance.",
+  "notesJa": "公式の開館時間は9:00〜17:00（最終入館16:00）。年中無休ですが、公式Q&Aでは冬期間のメンテナンスで臨時休館することがあり、事前にお知らせすると案内されています。個人の通常入館料は一般1,500円（10名以上の団体1,350円）、小・中学生は個人500円（団体450円）、幼児無料（税込）。年間パスポート（一般3,000円・小中学生1,250円）、学校行事等の減免、障害者手帳提示による割引（一般500円・小中学生200円、介助者1名無料）は別途の扱いです。2026年12月4日のお知らせでは2027年1月1日〜2月28日の期間、小・中学生の入館料が無料（個人500円・団体450円が0円）となりますが、一般料金は変更されません。レストランは11:00〜15:00、ショップは9:20〜16:30、軽食売店は9:30〜16:30（時短営業の場合あり）。JR鶴岡駅からは庄内交通バス「湯野浜温泉行き（加茂経由）」で「加茂水族館」下車すぐ。公式アクセスでは約40分、庄内交通の観光案内では約30分とされ、道路状況により延びることがあります。「善宝寺経由」は加茂水族館に停車しません。令和8年4月1日改正の時刻表では、加茂水族館発の最終バスは平日19:31（鶴岡駅前20:00着）、土日祝17:26（鶴岡駅前18:00着）で、8月13日〜16日と12月30日〜1月5日は土日祝ダイヤ。遅い時間の見学では最終便を確認してください。タクシーはJR鶴岡駅から約30分、車は鶴岡ICから約15分。第1駐車場は4エリア合計約500台で、いずれも水族館まで徒歩、場内は原則一方通行です。障害者用駐車スペースもあります（冬期間は誘導員なし）。",
+  "parking": "About 500 spaces across four first-parking areas (aquarium, Rainbow Beach, behind Kamo Fisheries High School and a temporary overflow area behind the Prefectural Fisheries Technology Center); all require walking to the aquarium and one-way traffic rules apply. Accessible spaces are near the entrance.",
+  "parkingJa": "第1駐車場は4エリア（水族館、レインボービーチ、加茂水産高校裏緑地、県水産技術振興センター裏の混雑時のみ開設の臨時駐車場）合計で約500台。いずれも水族館まで徒歩で、場内は原則一方通行です。入口付近に障害者用駐車スペースがあります。",
+  "openingHours": "09:00–17:00 (last admission 16:00). Open year-round with no fixed closing days; temporary winter maintenance closures may be announced in advance.",
+  "openingHoursJa": "9:00〜17:00（最終入館16:00）。年中無休ですが、冬期間はメンテナンスのため臨時休館することがあり、事前にお知らせがあります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://kamo-kurage.jp/nyukan/"
+  },
+  "content": {
+    "en": {
+      "name": "Kamo Aquarium",
+      "description": "A municipal aquarium on the Sea of Japan coast in Tsuruoka, Yamagata, known for its large jellyfish collection, with galleries displaying roughly 100 jellyfish species alongside Shonai marine life, sea lion shows and family exhibits.",
+      "highlights": [
+        "Jellyfish galleries with roughly 100 species in the Kurage Dream Hall",
+        "Ordinary adult admission ¥1,500; open year-round 09:00–17:00 with last entry 16:00",
+        "Shonai Kotsu bus from JR Tsuruoka Station takes about 40 minutes to the aquarium stop; check the last return bus"
+      ],
+      "notes": "The official hours page lists 09:00–17:00 with last admission at 16:00; the aquarium is open year-round with no fixed closing days, but its FAQ notes that temporary winter maintenance closures can be announced in advance. Ordinary individual adult admission is ¥1,500 (groups of 10 or more ¥1,350), elementary and junior high school students ¥500 individually or ¥450 in a group, preschoolers free, all tax included; annual passes (adult ¥3,000, student ¥1,250), school/group waivers, disability discounts (adult ¥500, student ¥200, one caregiver free with certificate) are separate. A December 4, 2026 notice waives elementary and junior high school admission from January 1 to February 28, 2027 (¥500/¥450 to ¥0); the ordinary adult rate is unchanged. Restaurant hours are 11:00–15:00, the shop 09:20–16:30 and the entrance snack stand 09:30–16:30, with occasional shortened hours. Access from JR Tsuruoka Station is by Shonai Kotsu bus toward Yunohama Onsen via Kamo, about 40 minutes on the aquarium's official access page (the Shonai Kotsu guide gives about 30 minutes; road conditions can lengthen the ride) to the Kamo Suizokukan stop, immediately at the aquarium; buses via Zenpoji do not stop at the aquarium. The 2026-04-01 timetable lists the last weekday bus from Kamo Suizokukan to Tsuruoka Station at 19:31 (arriving 20:00) and the last weekend/holiday bus at 17:26 (arriving 18:00), with weekend/holiday schedules on August 13–16 and December 30–January 5, so check the last return before a late visit. By taxi it is about 30 minutes from JR Tsuruoka Station; by car about 15 minutes from Tsuruoka IC. The first parking area has about 500 spaces across four areas (aquarium, Rainbow Beach, behind Kamo Fisheries High School and a temporary overflow area behind the Prefectural Fisheries Technology Center), all requiring a short walk to the aquarium with one-way traffic rules; accessible parking is available near the entrance.",
+      "parking": "About 500 spaces across four first-parking areas (aquarium, Rainbow Beach, behind Kamo Fisheries High School and a temporary overflow area behind the Prefectural Fisheries Technology Center); all require walking to the aquarium and one-way traffic rules apply. Accessible spaces are near the entrance.",
+      "openingHours": "09:00–17:00 (last admission 16:00). Open year-round with no fixed closing days; temporary winter maintenance closures may be announced in advance."
+    },
+    "ja": {
+      "name": "加茂水族館",
+      "description": "山形県鶴岡市の日本海沿いにある市立水族館。約100種類のクラゲを展示するクラゲドリーム館を中心に、庄内の海や川の生き物、アシカショーなども楽しめます。",
+      "highlights": [
+        "約100種類のクラゲを展示するクラゲドリーム館",
+        "一般大人の通常入館料は1,500円、通年9:00〜17:00（最終入館16:00）",
+        "JR鶴岡駅から庄内交通バスで約40分「加茂水族館」下車すぐ。最終バスの確認が必要"
+      ],
+      "notes": "公式の開館時間は9:00〜17:00（最終入館16:00）。年中無休ですが、公式Q&Aでは冬期間のメンテナンスで臨時休館することがあり、事前にお知らせすると案内されています。個人の通常入館料は一般1,500円（10名以上の団体1,350円）、小・中学生は個人500円（団体450円）、幼児無料（税込）。年間パスポート（一般3,000円・小中学生1,250円）、学校行事等の減免、障害者手帳提示による割引（一般500円・小中学生200円、介助者1名無料）は別途の扱いです。2026年12月4日のお知らせでは2027年1月1日〜2月28日の期間、小・中学生の入館料が無料（個人500円・団体450円が0円）となりますが、一般料金は変更されません。レストランは11:00〜15:00、ショップは9:20〜16:30、軽食売店は9:30〜16:30（時短営業の場合あり）。JR鶴岡駅からは庄内交通バス「湯野浜温泉行き（加茂経由）」で「加茂水族館」下車すぐ。公式アクセスでは約40分、庄内交通の観光案内では約30分とされ、道路状況により延びることがあります。「善宝寺経由」は加茂水族館に停車しません。令和8年4月1日改正の時刻表では、加茂水族館発の最終バスは平日19:31（鶴岡駅前20:00着）、土日祝17:26（鶴岡駅前18:00着）で、8月13日〜16日と12月30日〜1月5日は土日祝ダイヤ。遅い時間の見学では最終便を確認してください。タクシーはJR鶴岡駅から約30分、車は鶴岡ICから約15分。第1駐車場は4エリア合計約500台で、いずれも水族館まで徒歩、場内は原則一方通行です。障害者用駐車スペースもあります（冬期間は誘導員なし）。",
+      "parking": "第1駐車場は4エリア（水族館、レインボービーチ、加茂水産高校裏緑地、県水産技術振興センター裏の混雑時のみ開設の臨時駐車場）合計で約500台。いずれも水族館まで徒歩で、場内は原則一方通行です。入口付近に障害者用駐車スペースがあります。",
+      "openingHours": "9:00〜17:00（最終入館16:00）。年中無休ですが、冬期間はメンテナンスのため臨時休館することがあり、事前にお知らせがあります。"
+    }
+  },
+  "officialWebsite": "https://kamo-kurage.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Kamo_Aquarium_20160505.jpg/1280px-Kamo_Aquarium_20160505.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Kamo_Aquarium_20160505.jpg/1280px-Kamo_Aquarium_20160505.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "掬茶, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamo_Aquarium_20160505.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 2,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the jellyfish galleries, sea lion and local marine exhibits, plus a break; 2–3 hours at a relaxed pace."
+  },
+  "walkingMin": 75,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking through the multi-floor aquarium galleries and to the entrance and parking areas."
+  },
+  "indoorPercent": 80,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 8,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Mostly indoor galleries with level routes and elevators; the approach and parking are outdoors, and winter coastal weather can be cold and windy."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 8.5,
+    "summer": 8.4,
+    "winter": 8.5,
+    "rain": 8.6,
+    "food": 7.8,
+    "photography": 8.8,
+    "relaxation": 8.6,
+    "value": 8.4,
+    "uniqueness": 8.9,
+    "family": 9.2,
+    "accessibility": 8.4
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.4,
+    "summer": 8.3,
+    "autumn": 8.4,
+    "winter": 8.7
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor jellyfish galleries make the aquarium a year-round stop; winter is quieter, while summer brings family visitors and coastal traffic."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 1500,
+      "max": 1500
+    },
+    "scope": "general_entry",
+    "basis": "Official Kamo Aquarium hours and admission page lists ordinary individual adult admission at ¥1,500 (groups of 10 or more ¥1,350), elementary and junior high school students ¥500 individually or ¥450 in a group, preschoolers free, tax included; annual passes, school/group waivers, disability discounts and restaurant/shop purchases are separate. The December 4, 2026 notice waives elementary and junior high school admission from January 1 to February 28, 2027, but the ordinary adult rate is unchanged.",
+    "sourceUrls": [
+      "https://kamo-kurage.jp/nyukan/",
+      "https://kamo-kurage.jp/topics/post-kurage17074/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_required_access",
+    "access": "bus",
+    "fare": [840, 840],
+    "fareBasis": "one_way",
+    "coverage": "all_required_access",
+    "sourceUrls": [
+      "https://www.shonaikotsu.jp/local_bus/unchin.html",
+      "https://www.shonaikotsu.jp/tourism/yunohama.html",
+      "https://kamo-kurage.jp/access/",
+      "https://www.shonaikotsu.jp/local_bus/t04_kamo.html"
+    ],
+    "basis": "JR Tsuruoka Station is the canonical arrival point. Shonai Kotsu's 2026-04-01 fare table lists the 加茂水族館 stop at ¥840 ordinary adult one-way from 鶴岡駅前, and its Tsuruoka-Yunohama line tourism guide places the aquarium immediately at that stop (about 30 minutes from the station; the aquarium's own access page says about 40 minutes because road conditions can lengthen the ride). The aquarium access page specifies the Yunohama Onsen line via Kamo and warns that buses via Zenpoji do not stop at the aquarium. The fare includes the complete bus leg; meals, shopping and optional taxi travel are separate.",
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "chido-museum",
+      "sankyo-soko-rice-warehouses",
+      "honma-museum-of-art",
+      "dewa-sanzan-yamagata"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-525: added Kamo Aquarium as a Tsuruoka aquarium/family sight with verified year-round hours and closures, ordinary adult admission, Shonai Kotsu bus fare and last-return timetable caveats, parking details and a licensed Wikimedia Commons hero image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://kamo-kurage.jp/",
+        "title": "Kamo Aquarium official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://kamo-kurage.jp/nyukan/",
+        "title": "Kamo Aquarium: hours and admission",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://kamo-kurage.jp/access/",
+        "title": "Kamo Aquarium: access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://kamo-kurage.jp/qanda/",
+        "title": "Kamo Aquarium: FAQ",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://kamo-kurage.jp/topics/post-kurage17074/",
+        "title": "Kamo Aquarium: winter 2026-2027 children's free-admission notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://kamo-kurage.jp/access/page-kurage5293/",
+        "title": "Kamo Aquarium: first parking area guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.shonaikotsu.jp/local_bus/unchin.html",
+        "title": "Shonai Kotsu: main section fares (revised 2026-04-01)",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.shonaikotsu.jp/tourism/yunohama.html",
+        "title": "Shonai Kotsu: Tsuruoka-Yunohama line sightseeing guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.shonaikotsu.jp/local_bus/t04_kamo.html",
+        "title": "Shonai Kotsu: Tsuruoka Station-Yunohama Onsen timetable (revised 2026-04-01)",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%8C%82%E6%B0%B4%E6%97%8F%E9%A4%A8",
+        "title": "Japanese Wikipedia: 鶴岡市立加茂水族館",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Kamo_Aquarium_20160505.jpg",
+        "title": "Wikimedia Commons: Kamo Aquarium 20160505",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://kamo-kurage.jp/",
+          "title": "Kamo Aquarium official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://kamo-kurage.jp/nyukan/",
+          "title": "Kamo Aquarium: hours and admission",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://kamo-kurage.jp/nyukan/",
+          "title": "Kamo Aquarium: hours and admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://kamo-kurage.jp/qanda/",
+          "title": "Kamo Aquarium: FAQ",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://kamo-kurage.jp/access/",
+          "title": "Kamo Aquarium: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://kamo-kurage.jp/topics/post-kurage17074/",
+          "title": "Kamo Aquarium: winter children's free-admission notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://kamo-kurage.jp/access/page-kurage5293/",
+          "title": "Kamo Aquarium: first parking area guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.shonaikotsu.jp/local_bus/t04_kamo.html",
+          "title": "Shonai Kotsu: Tsuruoka Station-Yunohama Onsen timetable",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://kamo-kurage.jp/nyukan/",
+          "title": "Kamo Aquarium: hours and admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://kamo-kurage.jp/qanda/",
+          "title": "Kamo Aquarium: FAQ",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://kamo-kurage.jp/nyukan/",
+          "title": "Kamo Aquarium: admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://kamo-kurage.jp/topics/post-kurage17074/",
+          "title": "Kamo Aquarium: winter children's free-admission notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://kamo-kurage.jp/access/",
+          "title": "Kamo Aquarium: address 山形県鶴岡市今泉字大久保657-1",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=38.761647&mlon=139.724698#map=17/38.761647/139.724698",
+          "title": "OpenStreetMap coordinates: 38.761647, 139.724698",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://kamo-kurage.jp/access/",
+          "title": "Kamo Aquarium: bus access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.shonaikotsu.jp/local_bus/unchin.html",
+          "title": "Shonai Kotsu: main section fares",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.shonaikotsu.jp/tourism/yunohama.html",
+          "title": "Shonai Kotsu: Tsuruoka-Yunohama line sightseeing guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.shonaikotsu.jp/local_bus/t04_kamo.html",
+          "title": "Shonai Kotsu: timetable",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

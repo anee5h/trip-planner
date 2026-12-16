@@ -55,7 +55,13 @@
       "sortOrder": 12
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": [
+      "dewa-sanzan-yamagata",
+      "chido-museum",
+      "kamo-aquarium"
+    ]
+  },
   "content": {
     "en": {
       "name": "Chokai Quasi-National Park",

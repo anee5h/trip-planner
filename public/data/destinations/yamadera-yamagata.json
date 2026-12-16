@@ -68,7 +68,13 @@
   "status": "beta",
   "relationships": {
     "featuredDestinationIds": [],
-    "nearbyDestinationIds": ["ginzan-onsen-yamagata", "mount-zao-yamagata"],
+    "nearbyDestinationIds": [
+      "ginzan-onsen-yamagata",
+      "mount-zao-yamagata",
+      "zao-ropeway-juhyo-kogen",
+      "yamagata-castle",
+      "yamagata-bunshokan"
+    ],
     "parentDestinationId": "yamagata-city"
   },
   "role": "standalone",

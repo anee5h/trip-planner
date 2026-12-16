@@ -1,0 +1,344 @@
+{
+  "id": "tendo-shogi-museum",
+  "name": "Tendo Shogi Museum",
+  "nameJa": "天童市将棋資料館",
+  "aliases": [
+    "天童市将棋資料館",
+    "天童将棋資料館",
+    "てんどうししょうぎしりょうかん",
+    "Tendo Shogi Museum",
+    "Tendō Shogi Museum",
+    "Tendo City Shogi Museum"
+  ],
+  "prefecture": "Yamagata",
+  "region": "Tohoku",
+  "kind": "museum",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Yamagata:tendo",
+  "coordinates": {
+    "lat": 38.360176,
+    "lng": 140.369721
+  },
+  "categories": ["Museum", "Culture", "History", "Family"],
+  "tags": [
+    "Tendo Shogi Museum",
+    "天童市将棋資料館",
+    "Tendo City",
+    "Tendo",
+    "Yamagata",
+    "Museum",
+    "Shogi",
+    "Shogi Pieces",
+    "Culture",
+    "History"
+  ],
+  "description": "A museum beside JR Tendo Station dedicated to shogi and Tendo's shogi-piece craft, displaying the game's history, pieces from around the world, production steps and craftsmen's works.",
+  "highlights": [
+    "Shogi history, production steps and craftsmen's piece displays next to JR Tendo Station",
+    "Ordinary adult admission ¥320; open 09:00–18:00 with last entry 17:30",
+    "Closed the third Monday (or next day if a holiday) and December 29–January 3; free on Shogi Day, November 17"
+  ],
+  "notes": "Tendo City's shogi facilities page and the Tendo Tourism museum page list hours 09:00–18:00 with last entry at 17:30; the museum is closed on the third Monday (if that Monday is a holiday, the following day) and December 29–January 3. A November 30, 2026 notice also lists December 21, 2026 and the New Year period December 29, 2026–January 3, 2027 as closures. Ordinary individual adult admission is ¥320, high school/university students ¥210 and elementary/junior high school students ¥100; group rates for 20 or more are adult ¥260, high school/university ¥160 and child ¥80. Disability certificate holders receive half price and one caregiver is free; Tendo City's page states admission is free every year on Shogi Day, November 17. The museum is at Honcho 1-1-1, adjacent to JR Tendo Station (JR天童駅隣接); the adjacent Tendo Shogi Exchange Room is a separate free facility with weekday hours 13:00–18:00 and weekend/holiday hours 10:00–18:00, closed on the same third Monday and New Year period. Special exhibitions and Tendo's human-shogi events are separate.",
+  "notesJa": "天童市の将棋施設案内と天童市観光物産協会の資料館ページでは、開館時間9:00〜18:00（入館は17:30まで）、休館日は第3月曜日（祝日の場合は翌日）と12月29日〜1月3日。2026年11月30日のお知らせでは2026年12月21日（月）と年末年始2026年12月29日〜2027年1月3日が休館として案内されています。個人の通常入館料は大人320円、高校・大学生210円、小・中学生100円、20名以上の団体は大人260円・高校大学生160円・小中学生80円。障害者手帳提示で半額、介助者1名無料、天童市の案内では毎年11月17日の「将棋の日」は無料開放となります。住所は天童市本町1-1-1でJR天童駅に隣接しています。隣接する「天童将棋交流室」は別の無料施設で、平日13:00〜18:00、土日祝10:00〜18:00、同じ第3月曜日と年末年始休館です。企画展や人間将棋などのイベントは別途の扱いです。",
+  "openingHours": "09:00–18:00 (last entry 17:30). Closed the third Monday (the following day if the third Monday is a holiday) and December 29–January 3; the November 30, 2026 notice lists December 21, 2026 and December 29, 2026–January 3, 2027 as closures.",
+  "openingHoursJa": "9:00〜18:00（入館は17:30まで）。第3月曜日（祝日の場合は翌日）と12月29日〜1月3日休館。2026年11月30日のお知らせでは2026年12月21日と2026年12月29日〜2027年1月3日が休館です。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://bussan-tendo.gr.jp/museum/"
+  },
+  "content": {
+    "en": {
+      "name": "Tendo Shogi Museum",
+      "description": "A museum beside JR Tendo Station dedicated to shogi and Tendo's shogi-piece craft, displaying the game's history, pieces from around the world, production steps and craftsmen's works.",
+      "highlights": [
+        "Shogi history, production steps and craftsmen's piece displays next to JR Tendo Station",
+        "Ordinary adult admission ¥320; open 09:00–18:00 with last entry 17:30",
+        "Closed the third Monday (or next day if a holiday) and December 29–January 3; free on Shogi Day, November 17"
+      ],
+      "notes": "Tendo City's shogi facilities page and the Tendo Tourism museum page list hours 09:00–18:00 with last entry at 17:30; the museum is closed on the third Monday (if that Monday is a holiday, the following day) and December 29–January 3. A November 30, 2026 notice also lists December 21, 2026 and the New Year period December 29, 2026–January 3, 2027 as closures. Ordinary individual adult admission is ¥320, high school/university students ¥210 and elementary/junior high school students ¥100; group rates for 20 or more are adult ¥260, high school/university ¥160 and child ¥80. Disability certificate holders receive half price and one caregiver is free; Tendo City's page states admission is free every year on Shogi Day, November 17. The museum is at Honcho 1-1-1, adjacent to JR Tendo Station (JR天童駅隣接); the adjacent Tendo Shogi Exchange Room is a separate free facility with weekday hours 13:00–18:00 and weekend/holiday hours 10:00–18:00, closed on the same third Monday and New Year period. Special exhibitions and Tendo's human-shogi events are separate.",
+      "openingHours": "09:00–18:00 (last entry 17:30). Closed the third Monday (the following day if the third Monday is a holiday) and December 29–January 3; the November 30, 2026 notice lists December 21, 2026 and December 29, 2026–January 3, 2027 as closures."
+    },
+    "ja": {
+      "name": "天童市将棋資料館",
+      "description": "JR天童駅東口に隣接する将棋の博物館。将棋の起源と日本への伝来、世界の将棋、駒の制作工程、駒工人の作品などを紹介しています。",
+      "highlights": [
+        "JR天童駅に隣接し、将棋の歴史や駒の制作工程、駒工人の作品を展示",
+        "一般大人の通常入館料は320円、開館9:00〜18:00（入館は17:30まで）",
+        "第3月曜日（祝日は翌日）と12月29日〜1月3日休館、11月17日「将棋の日」は無料"
+      ],
+      "notes": "天童市の将棋施設案内と天童市観光物産協会の資料館ページでは、開館時間9:00〜18:00（入館は17:30まで）、休館日は第3月曜日（祝日の場合は翌日）と12月29日〜1月3日。2026年11月30日のお知らせでは2026年12月21日（月）と年末年始2026年12月29日〜2027年1月3日が休館として案内されています。個人の通常入館料は大人320円、高校・大学生210円、小・中学生100円、20名以上の団体は大人260円・高校大学生160円・小中学生80円。障害者手帳提示で半額、介助者1名無料、天童市の案内では毎年11月17日の「将棋の日」は無料開放となります。住所は天童市本町1-1-1でJR天童駅に隣接しています。隣接する「天童将棋交流室」は別の無料施設で、平日13:00〜18:00、土日祝10:00〜18:00、同じ第3月曜日と年末年始休館です。企画展や人間将棋などのイベントは別途の扱いです。",
+      "openingHours": "9:00〜18:00（入館は17:30まで）。第3月曜日（祝日の場合は翌日）と12月29日〜1月3日休館。2026年11月30日のお知らせでは2026年12月21日と2026年12月29日〜2027年1月3日が休館です。"
+    }
+  },
+  "officialWebsite": "https://bussan-tendo.gr.jp/museum/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Tendo_shogi_museum.jpg/1280px-Tendo_shogi_museum.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Tendo_shogi_museum.jpg/1280px-Tendo_shogi_museum.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "Drivephotographer, CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tendo_shogi_museum.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the compact museum galleries and shogi-piece displays; 1–2 hours, plus time at the adjacent free exchange room if desired."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking through the museum galleries and the short station-adjacent approach; the facility is compact."
+  },
+  "indoorPercent": 100,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 9,
+    "walkingIntensity": 1
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Entirely indoor museum beside JR Tendo Station with short level walks and shelter from rain and heat."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.3,
+    "couple": 8,
+    "summer": 8.1,
+    "winter": 8,
+    "rain": 8.8,
+    "food": 7,
+    "photography": 7.9,
+    "relaxation": 7.8,
+    "value": 8.9,
+    "uniqueness": 8.7,
+    "family": 8.8,
+    "accessibility": 8.5
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.2,
+    "summer": 8.1,
+    "autumn": 8.3,
+    "winter": 8
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor museum open year-round beside JR Tendo Station; weather does not materially affect the visit, and Shogi Day on November 17 is a special free day."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "price_variable_by_date",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 320
+    },
+    "scope": "general_entry",
+    "basis": "Tendo City's shogi facilities page and the Tendo Tourism museum page list ordinary individual adult admission at ¥320 (high school/university ¥210, elementary/junior high ¥100; group 20+ adult ¥260). Tendo City's page states admission is free every year on Shogi Day, November 17; the bounded ¥0–320 range covers the ordinary adult price and the annual free day. Disability, group and child rates, the adjacent free Shogi Exchange Room and special events are separate. Reviewed monthly to confirm the annual waiver schedule and any price change.",
+    "sourceUrls": [
+      "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
+      "https://bussan-tendo.gr.jp/museum/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 1
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Tendo City's shogi facilities page lists the museum at Honcho 1-1-1, adjacent to JR Tendo Station (JR天童駅隣接), and the Tendo Tourism museum page repeats the Honcho 1-1-1 address beside the station; the transfer is a short station-adjacent walk with no local fare.",
+    "sourceUrls": [
+      "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
+      "https://bussan-tendo.gr.jp/museum/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "yamagata-city",
+      "zao-ropeway-juhyo-kogen",
+      "yamadera-yamagata",
+      "yonezawa-uesugi-shrine"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-525: added Tendo Shogi Museum as a Tendo museum sight with verified hours and 2026-2027 closures, ordinary adult admission modeled as a bounded variable price covering the annual Shogi Day waiver, station-adjacent walking access and a licensed Wikimedia Commons hero image.",
+    "sources": [
+      {
+        "type": "government",
+        "url": "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
+        "title": "Tendo City: shogi facilities and Tendo Shogi Museum guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://bussan-tendo.gr.jp/museum/",
+        "title": "Tendo Shogi Museum official page (Tendo Tourism & Convention Bureau)",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://www.city.tendo.yamagata.jp/tourism/shogi/",
+        "title": "Tendo City tourism: shogi",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%AB%A5%E5%B8%82",
+        "title": "Japanese Wikipedia: 天童市",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Tendo_shogi_museum.jpg",
+        "title": "Wikimedia Commons: Tendo shogi museum",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "government",
+          "url": "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
+          "title": "Tendo City: museum overview",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://bussan-tendo.gr.jp/museum/",
+          "title": "Tendo Shogi Museum official page",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "government",
+          "url": "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
+          "title": "Tendo City: facilities, fees and exchange room",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://bussan-tendo.gr.jp/museum/",
+          "title": "Tendo Shogi Museum: hours, fees and closure notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.tendo.yamagata.jp/tourism/shogi/",
+          "title": "Tendo City tourism: shogi",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://bussan-tendo.gr.jp/museum/",
+          "title": "Tendo Shogi Museum: hours and closures",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
+          "title": "Tendo City: museum hours and closures",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "government",
+          "url": "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
+          "title": "Tendo City: museum fees and Shogi Day free admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://bussan-tendo.gr.jp/museum/",
+          "title": "Tendo Shogi Museum: fees",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "government",
+          "url": "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
+          "title": "Tendo City: address 天童市本町1丁目1-1",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=38.360176&mlon=140.369721#map=17/38.360176/140.369721",
+          "title": "OpenStreetMap coordinates: 38.360176, 140.369721",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "government",
+          "url": "https://www.city.tendo.yamagata.jp/tourism/shogi/shisetsu.html",
+          "title": "Tendo City: JR Tendo Station adjacency",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://bussan-tendo.gr.jp/museum/",
+          "title": "Tendo Shogi Museum: address",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

@@ -1,0 +1,404 @@
+{
+  "id": "yonezawa-uesugi-shrine",
+  "name": "Yonezawa Uesugi Shrine",
+  "nameJa": "上杉神社",
+  "aliases": [
+    "上杉神社",
+    "うえすぎじんじゃ",
+    "Uesugi Shrine",
+    "Uesugi Jinja",
+    "Yonezawa Uesugi Shrine",
+    "羽前米沢 上杉神社"
+  ],
+  "prefecture": "Yamagata",
+  "region": "Tohoku",
+  "kind": "shrine",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Yamagata:yonezawa",
+  "coordinates": {
+    "lat": 37.909306,
+    "lng": 140.104083
+  },
+  "categories": ["Shrine", "History", "Culture", "Sacred Site", "Spiritual"],
+  "tags": [
+    "Yonezawa Uesugi Shrine",
+    "上杉神社",
+    "Yonezawa City",
+    "Yonezawa",
+    "Yamagata",
+    "Shrine",
+    "Sacred Site",
+    "Spiritual",
+    "History",
+    "Culture",
+    "Matsugasaki",
+    "Keishoden"
+  ],
+  "description": "A Shinto shrine in Yonezawa enshrining Uesugi Kenshin and Uesugi Yozan on the former Yonezawa Castle grounds, with a moat-side cherry avenue, the Matsugasaki auxiliary shrine and the separately ticketed Keishoden treasure hall.",
+  "highlights": [
+    "Shrine grounds on the former Yonezawa Castle honmaru, dedicated to Uesugi Kenshin and Uesugi Yozan",
+    "Free worship; grounds open 06:00–17:00 April–October and 07:00–17:00 November–March",
+    "Keishoden treasure hall is a separate paid, seasonal museum (adult ¥700, mid-March–November 25)"
+  ],
+  "notes": "The official shrine guide lists summer hours 06:00–17:00 (April 1–October 31) and winter hours 07:00–17:00 (November 1–March 31); after 17:00 visitors cannot proceed to the shrine pavilion, and the shrine opens at 00:00 on New Year's Day. The guide also notes that the south-gate Hishimon bridge is currently closed for repairs. Worship and the shrine grounds are free. The Keishoden treasure hall is a separate paid facility: its official site lists 09:30–16:00 (last entry 15:45), open mid-March–November 25, closed in winter from November 26 to mid-March (except open during the Uesugi Snow Lantern Festival on the second Saturday and Sunday of February), closed the second Wednesday except August and during July exhibition changeovers, and charges ordinary adult ¥700 (groups of 20+ ¥650), high school/university ¥400 (group ¥350) and elementary/junior high ¥300 (group ¥250); payment is cash only. The shrine has no dedicated visitor parking; use the municipal Omatsuri Hiroba parking north of the moat. Access from JR Yonezawa Station is by bus to the Uesugi Jinja-mae (Uesugi Jojoshi-en) stop, or about 10 minutes by taxi or car; official pages do not publish a bus fare, timetable or walking time.",
+  "notesJa": "公式のご参拝案内では、夏季（4月1日〜10月31日）は6:00〜17:00、冬季（11月1日〜3月31日）は7:00〜17:00。17時を過ぎると社殿前まで進めず、元日は午前0時開門です。南口の菱門橋は現在補修中のため使用できません。参拝・境内は無料で、稽照殿（宝物殿）は別料金の施設です。稽照殿公式案内では開館9:30〜16:00（最終入館15:45）、開館期間は3月中旬〜11月25日で、11月26日から冬季休館（2月第2土・日曜の上杉雪灯篭まつり期間は開館）。休館日は8月を除く第2水曜日と7月の展示替え期間です。拝観料は一般700円（団体650円）、高大生400円（団体350円）、小中生300円（団体250円）で現金払いのみ。神社に参拝者専用駐車場はなく、堀の北側にある市営「おまつり広場駐車場」を利用します。JR米沢駅からはバスで「上杉神社前（上杉城史苑）」下車、タクシーまたは車で約10分。公式ページにバス運賃・時刻表・徒歩時間の記載がないため、ローカル交通費は推定していません。",
+  "parking": "No dedicated visitor parking at the shrine; use the municipal Omatsuri Hiroba parking lot north of the moat. The Hishimon bridge at the south gate is closed for repairs.",
+  "parkingJa": "神社に参拝者専用駐車場はありません。堀の北側にある市営「おまつり広場駐車場」を利用してください。南口の菱門橋は補修中のため使用できません。",
+  "openingHours": "Shrine grounds 06:00–17:00 April 1–October 31 and 07:00–17:00 November 1–March 31; after 17:00 visitors cannot proceed to the shrine pavilion, and New Year's Day opens at 00:00. Keishoden treasure hall (separate admission) 09:30–16:00, last entry 15:45, open mid-March–November 25; winter closure from November 26 except the Uesugi Snow Lantern Festival second weekend of February.",
+  "openingHoursJa": "境内は4月1日〜10月31日 6:00〜17:00、11月1日〜3月31日 7:00〜17:00（17時以降は社殿前まで進めず、元日は午前0時開門）。稽照殿は9:30〜16:00（最終入館15:45）、3月中旬〜11月25日開館、11月26日から冬季休館（2月第2土・日曜の上杉雪灯篭まつり期間は開館）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://uesugi-jinja.or.jp/info/"
+  },
+  "content": {
+    "en": {
+      "name": "Yonezawa Uesugi Shrine",
+      "description": "A Shinto shrine in Yonezawa enshrining Uesugi Kenshin and Uesugi Yozan on the former Yonezawa Castle grounds, with a moat-side cherry avenue, the Matsugasaki auxiliary shrine and the separately ticketed Keishoden treasure hall.",
+      "highlights": [
+        "Shrine grounds on the former Yonezawa Castle honmaru, dedicated to Uesugi Kenshin and Uesugi Yozan",
+        "Free worship; grounds open 06:00–17:00 April–October and 07:00–17:00 November–March",
+        "Keishoden treasure hall is a separate paid, seasonal museum (adult ¥700, mid-March–November 25)"
+      ],
+      "notes": "The official shrine guide lists summer hours 06:00–17:00 (April 1–October 31) and winter hours 07:00–17:00 (November 1–March 31); after 17:00 visitors cannot proceed to the shrine pavilion, and the shrine opens at 00:00 on New Year's Day. The guide also notes that the south-gate Hishimon bridge is currently closed for repairs. Worship and the shrine grounds are free. The Keishoden treasure hall is a separate paid facility: its official site lists 09:30–16:00 (last entry 15:45), open mid-March–November 25, closed in winter from November 26 to mid-March (except open during the Uesugi Snow Lantern Festival on the second Saturday and Sunday of February), closed the second Wednesday except August and during July exhibition changeovers, and charges ordinary adult ¥700 (groups of 20+ ¥650), high school/university ¥400 (group ¥350) and elementary/junior high ¥300 (group ¥250); payment is cash only. The shrine has no dedicated visitor parking; use the municipal Omatsuri Hiroba parking north of the moat. Access from JR Yonezawa Station is by bus to the Uesugi Jinja-mae (Uesugi Jojoshi-en) stop, or about 10 minutes by taxi or car; official pages do not publish a bus fare, timetable or walking time.",
+      "parking": "No dedicated visitor parking at the shrine; use the municipal Omatsuri Hiroba parking lot north of the moat. The Hishimon bridge at the south gate is closed for repairs.",
+      "openingHours": "Shrine grounds 06:00–17:00 April 1–October 31 and 07:00–17:00 November 1–March 31; after 17:00 visitors cannot proceed to the shrine pavilion, and New Year's Day opens at 00:00. Keishoden treasure hall (separate admission) 09:30–16:00, last entry 15:45, open mid-March–November 25; winter closure from November 26 except the Uesugi Snow Lantern Festival second weekend of February."
+    },
+    "ja": {
+      "name": "上杉神社",
+      "description": "米沢城跡本丸に鎮座し、上杉謙信公と上杉鷹山公を祀る神社。春は堀沿いの桜、冬は雪景色が美しく、境内の稽照殿（宝物殿）は別料金の季節開館です。",
+      "highlights": [
+        "米沢城跡本丸に鎮座し、上杉謙信公と上杉鷹山公を祀る",
+        "参拝無料。境内は4月〜10月6:00〜17:00、11月〜3月7:00〜17:00",
+        "稽照殿（宝物殿）は別料金の季節開館（一般700円、3月中旬〜11月25日）"
+      ],
+      "notes": "公式のご参拝案内では、夏季（4月1日〜10月31日）は6:00〜17:00、冬季（11月1日〜3月31日）は7:00〜17:00。17時を過ぎると社殿前まで進めず、元日は午前0時開門です。南口の菱門橋は現在補修中のため使用できません。参拝・境内は無料で、稽照殿（宝物殿）は別料金の施設です。稽照殿公式案内では開館9:30〜16:00（最終入館15:45）、開館期間は3月中旬〜11月25日で、11月26日から冬季休館（2月第2土・日曜の上杉雪灯篭まつり期間は開館）。休館日は8月を除く第2水曜日と7月の展示替え期間です。拝観料は一般700円（団体650円）、高大生400円（団体350円）、小中生300円（団体250円）で現金払いのみ。神社に参拝者専用駐車場はなく、堀の北側にある市営「おまつり広場駐車場」を利用します。JR米沢駅からはバスで「上杉神社前（上杉城史苑）」下車、タクシーまたは車で約10分。公式ページにバス運賃・時刻表・徒歩時間の記載がないため、ローカル交通費は推定していません。",
+      "parking": "神社に参拝者専用駐車場はありません。堀の北側にある市営「おまつり広場駐車場」を利用してください。南口の菱門橋は補修中のため使用できません。",
+      "openingHours": "境内は4月1日〜10月31日 6:00〜17:00、11月1日〜3月31日 7:00〜17:00（17時以降は社殿前まで進めず、元日は午前0時開門）。稽照殿は9:30〜16:00（最終入館15:45）、3月中旬〜11月25日開館、11月26日から冬季休館（2月第2土・日曜の上杉雪灯篭まつり期間は開館）。"
+    }
+  },
+  "officialWebsite": "https://uesugi-jinja.or.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Uesugi_Shrine%2C_Yonezawa_castle_19.jpg/1280px-Uesugi_Shrine%2C_Yonezawa_castle_19.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Uesugi_Shrine%2C_Yonezawa_castle_19.jpg/1280px-Uesugi_Shrine%2C_Yonezawa_castle_19.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "Syced, CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uesugi_Shrine,_Yonezawa_castle_19.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the shrine grounds and approach; add about 45–60 minutes if visiting the separately ticketed Keishoden treasure hall."
+  },
+  "walkingMin": 60,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking the shrine grounds and moat-side approach; the Keishoden adds indoor walking."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 4,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "The shrine grounds and approach are outdoors with little shelter; summer heat, rain and winter snow strongly affect comfort."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.8,
+    "couple": 8.6,
+    "summer": 8.2,
+    "winter": 8.5,
+    "rain": 6.6,
+    "food": 6.8,
+    "photography": 9,
+    "relaxation": 8.6,
+    "value": 9.2,
+    "uniqueness": 8.7,
+    "family": 8.3,
+    "accessibility": 7.9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.2,
+    "summer": 8,
+    "autumn": 8.7,
+    "winter": 8.4
+  },
+  "bestMonths": [4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "The shrine grounds are open year-round; the moat-side cherry blossoms in spring and autumn foliage are highlights, while winter offers snow scenery but colder visits and the Keishoden is closed."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Uesugi Shrine pages describe worship and the shrine grounds as open to visitors with no general admission fee; the Keishoden treasure hall is a separate paid facility (ordinary adult ¥700; open seasonally mid-March–November 25 and closed in winter from November 26), so the shrine itself has no single paid admission product.",
+    "sourceUrls": [
+      "https://uesugi-jinja.or.jp/info/",
+      "https://uesugi-keishoden.jp/info/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Keishoden treasure hall (adult ¥700, high school/university ¥400, elementary/junior high ¥300; open mid-March–November 25, closed winter from November 26 except the Uesugi Snow Lantern Festival weekend)",
+        "price": 700,
+        "sourceUrl": "https://uesugi-keishoden.jp/info/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "The official shrine and Keishoden access pages say to take a bus from JR Yonezawa Station and get off at the Uesugi Jinja-mae (Uesugi Jojoshi-en) stop, or take a taxi for about 10 minutes; by car it is about 10 minutes from JR Yonezawa Station and about 15 minutes from Yonezawa Chuo, Yonezawa Kita or Yawatahara IC. There is no dedicated shrine parking; use the municipal Omatsuri Hiroba parking north of the moat. The official pages do not publish a bus fare, timetable or walking time, so numeric local transport is unavailable rather than estimated."
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "kaminoyama-castle-town",
+      "yamagata-city",
+      "yamagata-castle",
+      "tendo-shogi-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-525: added Yonezawa Uesugi Shrine as a Yonezawa sacred-site record with verified seasonal grounds hours, open-area admission scope with separate Keishoden ticket, access and parking caveats, and a licensed Wikimedia Commons hero image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://uesugi-jinja.or.jp/",
+        "title": "Uesugi Shrine official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://uesugi-jinja.or.jp/info/",
+        "title": "Uesugi Shrine: worship and grounds guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://uesugi-jinja.or.jp/access/",
+        "title": "Uesugi Shrine: access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://uesugi-jinja.or.jp/history/",
+        "title": "Uesugi Shrine: history",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://uesugi-keishoden.jp/",
+        "title": "Uesugi Shrine Keishoden treasure hall official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://uesugi-keishoden.jp/info/",
+        "title": "Keishoden: hours, season and admission",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://uesugi-keishoden.jp/access/",
+        "title": "Keishoden: access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://uesugi-keishoden.jp/faq/",
+        "title": "Keishoden: FAQ",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://uesugi-keishoden.jp/2026/11/25/2026%e5%b9%b4-%e7%a8%bd%e7%85%a7%e6%ae%bf%e5%86%ac%e5%ad%a3%e4%bc%91%e9%a4%a8%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+        "title": "Keishoden: 2026 winter closure notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E6%9D%89%E7%A5%9E%E7%A4%BE",
+        "title": "Japanese Wikipedia: 上杉神社",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Uesugi_Shrine,_Yonezawa_castle_19.jpg",
+        "title": "Wikimedia Commons: Uesugi Shrine, Yonezawa castle 19",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://uesugi-jinja.or.jp/history/",
+          "title": "Uesugi Shrine: history",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uesugi-jinja.or.jp/info/",
+          "title": "Uesugi Shrine: grounds guide",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://uesugi-jinja.or.jp/info/",
+          "title": "Uesugi Shrine: worship guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uesugi-jinja.or.jp/access/",
+          "title": "Uesugi Shrine: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uesugi-keishoden.jp/info/",
+          "title": "Keishoden: hours, season and admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uesugi-keishoden.jp/faq/",
+          "title": "Keishoden: FAQ",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uesugi-keishoden.jp/2026/11/25/2026%e5%b9%b4-%e7%a8%bd%e7%85%a7%e6%ae%bf%e5%86%ac%e5%ad%a3%e4%bc%91%e9%a4%a8%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+          "title": "Keishoden: 2026 winter closure notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://uesugi-jinja.or.jp/info/",
+          "title": "Uesugi Shrine: grounds hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uesugi-keishoden.jp/info/",
+          "title": "Keishoden: hours and season",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://uesugi-jinja.or.jp/info/",
+          "title": "Uesugi Shrine: worship information",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uesugi-keishoden.jp/info/",
+          "title": "Keishoden: admission",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://uesugi-jinja.or.jp/access/",
+          "title": "Uesugi Shrine: address 山形県米沢市丸の内1丁目4-13",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=37.909306&mlon=140.104083#map=17/37.909306/140.104083",
+          "title": "OpenStreetMap coordinates: 37.909306, 140.104083",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://uesugi-jinja.or.jp/access/",
+          "title": "Uesugi Shrine: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uesugi-keishoden.jp/access/",
+          "title": "Keishoden: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uesugi-keishoden.jp/faq/",
+          "title": "Keishoden: parking FAQ",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "id": "chido-museum",
+  "name": "Chido Museum",
+  "nameJa": "致道博物館",
+  "aliases": [
+    "致道博物館",
+    "ちどうはくぶつかん",
+    "Chido Museum",
+    "Chidō Museum",
+    "Tsuruoka Chido Museum",
+    "Chido Museum Tsuruoka"
+  ],
+  "prefecture": "Yamagata",
+  "region": "Tohoku",
+  "kind": "museum",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Yamagata:tsuruoka",
+  "coordinates": {
+    "lat": 38.728213,
+    "lng": 139.82135
+  },
+  "categories": ["Museum", "History", "Heritage", "Architecture", "Garden"],
+  "tags": [
+    "Chido Museum",
+    "致道博物館",
+    "Tsuruoka City",
+    "Tsuruoka",
+    "Yamagata",
+    "Museum",
+    "History",
+    "Heritage",
+    "Architecture",
+    "Garden"
+  ],
+  "description": "A museum beside Tsuruoka Park preserving architecture and collections from the Shonai region, including the former Nishitagawa District Office, the former Shonai lord's retreat, historic farmhouses, the Sakai Garden and folk crafts displays.",
+  "highlights": [
+    "Former Nishitagawa District Office and other relocated Meiji-era buildings",
+    "Ordinary adult admission ¥1,000; 09:00–17:00 March–November and 09:00–16:30 December–February",
+    "Shonai Kotsu route bus or Tsuruoka city loop bus from JR Tsuruoka Station drops off at the museum"
+  ],
+  "notes": "The official guide lists 09:00–17:00 from March to November (reception ends 16:30) and 09:00–16:30 from December to February (reception ends 16:00). It closes on Wednesdays and December 28–January 4, and may close some buildings for exhibition changes. Ordinary individual adult admission is ¥1,000 (groups of 20 or more ¥900), high school and university students ¥400 (group ¥300), elementary and junior high school students ¥300 (group ¥200), tax included; students should show ID, and disability certificate or Mirairo ID holders plus one companion receive half price. Special exhibitions and events may have separate conditions, so check the official calendar. Access by car is about 10 minutes from JR Tsuruoka Station and Tsuruoka IC per the official access page. Shonai Kotsu's tourism guide places the 致道博物館 bus stop immediately at the museum, about 10 minutes from Tsuruoka Station, with the route bus at ¥320 or the Tsuruoka city loop bus at ¥300 (fares revised 2026-04-01).",
+  "notesJa": "公式の館内案内では、3月〜11月は9:00〜17:00（受付終了16:30）、12月〜2月は9:00〜16:30（受付終了16:00）。休館日は水曜日と12月28日〜1月4日で、展示替えのため一部休館することがあります。個人の通常入館料は一般1,000円（20名以上の団体900円）、高大生400円（団体300円）、小・中学生300円（団体200円）で税込。学生証の提示が必要で、障害者手帳またはミライロIDの提示で本人と付添1名が半額になります。企画展示・イベントは別の条件の場合があるため公式カレンダーを確認してください。公式アクセスではJR鶴岡駅および鶴岡ICから車で約10分。庄内交通の観光案内では、鶴岡駅から約10分の「致道博物館」バス停が博物館すぐとなりにあり、路線バス320円・鶴岡市内循環バス300円（令和8年4月1日改正）と案内されています。",
+  "openingHours": "09:00–17:00 March–November (last entry 16:30); 09:00–16:30 December–February (last entry 16:00). Closed Wednesdays and December 28–January 4; some buildings may close for exhibition changes.",
+  "openingHoursJa": "3月〜11月 9:00〜17:00（受付終了16:30）、12月〜2月 9:00〜16:30（受付終了16:00）。水曜日と12月28日〜1月4日休館、展示替えで一部休館の場合あり。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.chido.jp/guide-2/"
+  },
+  "content": {
+    "en": {
+      "name": "Chido Museum",
+      "description": "A museum beside Tsuruoka Park preserving architecture and collections from the Shonai region, including the former Nishitagawa District Office, the former Shonai lord's retreat, historic farmhouses, the Sakai Garden and folk crafts displays.",
+      "highlights": [
+        "Former Nishitagawa District Office and other relocated Meiji-era buildings",
+        "Ordinary adult admission ¥1,000; 09:00–17:00 March–November and 09:00–16:30 December–February",
+        "Shonai Kotsu route bus or Tsuruoka city loop bus from JR Tsuruoka Station drops off at the museum"
+      ],
+      "notes": "The official guide lists 09:00–17:00 from March to November (reception ends 16:30) and 09:00–16:30 from December to February (reception ends 16:00). It closes on Wednesdays and December 28–January 4, and may close some buildings for exhibition changes. Ordinary individual adult admission is ¥1,000 (groups of 20 or more ¥900), high school and university students ¥400 (group ¥300), elementary and junior high school students ¥300 (group ¥200), tax included; students should show ID, and disability certificate or Mirairo ID holders plus one companion receive half price. Special exhibitions and events may have separate conditions, so check the official calendar. Access by car is about 10 minutes from JR Tsuruoka Station and Tsuruoka IC per the official access page. Shonai Kotsu's tourism guide places the 致道博物館 bus stop immediately at the museum, about 10 minutes from Tsuruoka Station, with the route bus at ¥320 or the Tsuruoka city loop bus at ¥300 (fares revised 2026-04-01).",
+      "openingHours": "09:00–17:00 March–November (last entry 16:30); 09:00–16:30 December–February (last entry 16:00). Closed Wednesdays and December 28–January 4; some buildings may close for exhibition changes."
+    },
+    "ja": {
+      "name": "致道博物館",
+      "description": "鶴岡公園の西隣にあり、旧西田川郡役所や旧庄内藩主御隠殿、旧渋谷家住宅、民具の蔵、酒井氏庭園など庄内の歴史・文化を伝える博物館。",
+      "highlights": [
+        "旧西田川郡役所など明治期の建築物を移築保存",
+        "一般大人の通常入館料は1,000円、3月〜11月は9:00〜17:00、12月〜2月は9:00〜16:30",
+        "JR鶴岡駅から庄内交通の路線バスまたは鶴岡市内循環バスで「致道博物館」下車すぐ"
+      ],
+      "notes": "公式の館内案内では、3月〜11月は9:00〜17:00（受付終了16:30）、12月〜2月は9:00〜16:30（受付終了16:00）。休館日は水曜日と12月28日〜1月4日で、展示替えのため一部休館することがあります。個人の通常入館料は一般1,000円（20名以上の団体900円）、高大生400円（団体300円）、小・中学生300円（団体200円）で税込。学生証の提示が必要で、障害者手帳またはミライロIDの提示で本人と付添1名が半額になります。企画展示・イベントは別の条件の場合があるため公式カレンダーを確認してください。公式アクセスではJR鶴岡駅および鶴岡ICから車で約10分。庄内交通の観光案内では、鶴岡駅から約10分の「致道博物館」バス停が博物館すぐとなりにあり、路線バス320円・鶴岡市内循環バス300円（令和8年4月1日改正）と案内されています。",
+      "openingHours": "3月〜11月 9:00〜17:00（受付終了16:30）、12月〜2月 9:00〜16:30（受付終了16:00）。水曜日と12月28日〜1月4日休館、展示替えで一部休館の場合あり。"
+    }
+  },
+  "officialWebsite": "https://www.chido.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/8/85/Former_Tsuruoka_Police_Station%2C_Chid%C5%8D_Museum_01.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Former_Tsuruoka_Police_Station%2C_Chid%C5%8D_Museum_01.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.1 jp",
+    "attribution": "ひきこもりたい, CC BY-SA 2.1 jp, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Former_Tsuruoka_Police_Station,_Chid%C5%8D_Museum_01.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 2,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the main museum buildings, folk-craft storehouses, garden and special exhibition space; 2–3 hours at a relaxed pace."
+  },
+  "walkingMin": 90,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking between the museum buildings, garden paths and exhibition rooms on the Tsuruoka Park site."
+  },
+  "indoorPercent": 45,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 6,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Several historic buildings provide indoor shelter, but the garden and paths between buildings are outdoors; heat and rain affect comfort."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.6,
+    "couple": 8.4,
+    "summer": 8.2,
+    "winter": 7.8,
+    "rain": 7.4,
+    "food": 7.2,
+    "photography": 8.7,
+    "relaxation": 8.3,
+    "value": 8.7,
+    "uniqueness": 8.4,
+    "family": 8.2,
+    "accessibility": 7.6
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.9,
+    "summer": 8.2,
+    "autumn": 9,
+    "winter": 7.5
+  },
+  "bestMonths": [4, 5, 6, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "The historic buildings are visitable year-round, while the garden and Tsuruoka Park setting are most pleasant in spring and autumn; winter is colder and several exhibits may change."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 1000,
+      "max": 1000
+    },
+    "scope": "general_entry",
+    "basis": "Official Chido Museum guide lists ordinary individual adult admission at ¥1,000 (groups of 20 or more ¥900), high school/university students ¥400 (group ¥300), elementary/junior high school students ¥300 (group ¥200), tax included; student ID and disability certificate discounts apply, and special exhibitions/events may have separate conditions.",
+    "sourceUrls": ["https://www.chido.jp/guide-2/"],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_required_access",
+    "access": "bus",
+    "fare": [300, 320],
+    "fareBasis": "one_way",
+    "coverage": "all_required_access",
+    "sourceUrls": [
+      "https://www.shonaikotsu.jp/tourism/yunohama.html",
+      "https://www.shonaikotsu.jp/local_bus/unchin.html",
+      "https://www.chido.jp/access/"
+    ],
+    "basis": "JR Tsuruoka Station is the canonical arrival point. Shonai Kotsu's tourism guide lists the 致道博物館 bus stop immediately at the museum, about 10 minutes from Tsuruoka Station, with the route bus fare ¥320 or the Tsuruoka city loop bus fare ¥300 (fares revised 2026-04-01; also in the operator's fare table). The official museum access page gives about 10 minutes by car from JR Tsuruoka Station and Tsuruoka IC. The bus fare covers the complete station-to-museum leg; special exhibition tickets and meals are separate.",
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "kamo-aquarium",
+      "sankyo-soko-rice-warehouses",
+      "honma-museum-of-art",
+      "dewa-sanzan-yamagata"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-525: added Chido Museum as a Tsuruoka museum/heritage sight with verified seasonal hours and closures, ordinary adult admission, station bus fare and stop details, official access caveats and a licensed Wikimedia Commons hero image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.chido.jp/",
+        "title": "Chido Museum official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.chido.jp/guide-2/",
+        "title": "Chido Museum: guide, hours and admission",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.chido.jp/access/",
+        "title": "Chido Museum: access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.chido.jp/about/",
+        "title": "Chido Museum: history and overview",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.shonaikotsu.jp/tourism/yunohama.html",
+        "title": "Shonai Kotsu: Tsuruoka-Yunohama line sightseeing guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.shonaikotsu.jp/local_bus/unchin.html",
+        "title": "Shonai Kotsu: main section fares (revised 2026-04-01)",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%87%B4%E9%81%93%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "title": "Japanese Wikipedia: 致道博物館",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Former_Tsuruoka_Police_Station,_Chid%C5%8D_Museum_01.jpg",
+        "title": "Wikimedia Commons: Former Tsuruoka Police Station, Chido Museum 01",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.chido.jp/about/",
+          "title": "Chido Museum: history and overview",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.chido.jp/guide-2/",
+          "title": "Chido Museum: buildings and garden",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.chido.jp/guide-2/",
+          "title": "Chido Museum: hours, closures and admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.chido.jp/access/",
+          "title": "Chido Museum: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.shonaikotsu.jp/tourism/yunohama.html",
+          "title": "Shonai Kotsu: Tsuruoka-Yunohama line sightseeing guide",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.chido.jp/guide-2/",
+          "title": "Chido Museum: hours and closed days",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.chido.jp/guide-2/",
+          "title": "Chido Museum: admission",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.chido.jp/access/",
+          "title": "Chido Museum: address 山形県鶴岡市家中新町10番18号",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=38.728213&mlon=139.82135#map=17/38.728213/139.82135",
+          "title": "OpenStreetMap coordinates: 38.728213, 139.82135",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.chido.jp/access/",
+          "title": "Chido Museum: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.shonaikotsu.jp/tourism/yunohama.html",
+          "title": "Shonai Kotsu: museum stop and fares",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.shonaikotsu.jp/local_bus/unchin.html",
+          "title": "Shonai Kotsu: main section fares",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

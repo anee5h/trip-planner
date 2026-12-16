@@ -1,0 +1,375 @@
+{
+  "id": "sankyo-soko-rice-warehouses",
+  "name": "Sankyo Soko Rice Warehouses",
+  "nameJa": "山居倉庫",
+  "aliases": [
+    "山居倉庫",
+    "さんきょそうこ",
+    "Sankyo Soko",
+    "Sankyo Warehouse",
+    "Sankyo Soko Rice Warehouses",
+    "Sankyo Warehouses Sakata"
+  ],
+  "prefecture": "Yamagata",
+  "region": "Tohoku",
+  "kind": "historic",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Yamagata:sakata",
+  "coordinates": {
+    "lat": 38.911203,
+    "lng": 139.836932
+  },
+  "categories": [
+    "Heritage",
+    "History",
+    "Architecture",
+    "Landmark",
+    "Historic Site"
+  ],
+  "tags": [
+    "Sankyo Soko",
+    "山居倉庫",
+    "Sakata City",
+    "Sakata",
+    "Yamagata",
+    "Heritage",
+    "History",
+    "Rice Warehouse",
+    "Keyaki",
+    "Historic Site"
+  ],
+  "description": "A National Historic Site on the Sakata waterfront consisting of white-walled earthen rice storehouses built in 1893 beside a keyaki tree-lined avenue, preserving the landscape of the Shonai rice port.",
+  "highlights": [
+    "Twelve white-walled rice storehouses built in 1893 beside a historic keyaki tree avenue",
+    "Exterior and grounds free to view at any time; free Sankyo Soko Information Center 09:00–16:30",
+    "National Historic Site; former rice museum is closed and the tourist shop moved to Irohagura Park in 2025"
+  ],
+  "notes": "Sakata City's official page (updated December 4, 2026) describes Sankyo Soko as a National Historic Site (designated March 2021) built in 1893 by the former Sakai lord: twelve white-walled earthen storehouses, nine used as agricultural warehouses until 2022, with a keyaki avenue and a rice capacity of 10,800 tonnes (180,000 bales). The Sankyo Soko Information Center opened on April 14, 2025 in part of warehouse 12 (the former Sakata Yume no Kura site) and explains the site's history and rice-distribution role. The exterior can be viewed at any time and is illuminated from sunset to 22:00; the information center is open 09:00–16:30 and closed December 29–January 3, but the city notice adds a temporary closure on December 28, 2026 for a warehouse environment survey, making the center closed December 28, 2026–January 3, 2027. Admission to the exterior and information center is free. Except for warehouse 12 (information center and toilets), warehouse, office and research-building interiors cannot be visited; Sakata Tourism notes the former Shonai Rice History Museum in warehouse 1 is closed indefinitely for building safety (Sakata City notice updated March 7, 2025), and the Sakata Yume no Kura shop moved to Irohagura Park in March 2025. The city warns that the keyaki avenue may close temporarily in strong wind or typhoon conditions, and tree-care barriers remain on part of the avenue between warehouses 1 and 2; pets (except assistance dogs), smoking and open flame are prohibited. Access: the city page says from Sakata Station take the municipal Runrun bus or the Sakata Station University Line 9 minutes (15 minutes on some trips) to Sankyo Soko-mae and walk immediately to the site, or about 15 minutes by car from Sakata IC; parking has 27 standard and 3 large-vehicle spaces. Sakata Tourism's Runrun Bus page states the Sakata City welfare shared bus fare is ¥200 per ride (elementary through high school ¥100, preschool free).",
+  "notesJa": "酒田市公式ページ（2026年12月4日更新）では、山居倉庫は2021年3月に国指定史跡となった明治26年（1893）築の米保管倉庫で、白壁・土蔵づくりの12棟のうち9棟が2022年まで農業倉庫として使われ、収容能力は10,800トン（18万俵）、背面のケヤキ並木と二重屋根などの工夫が伝えられています。2025年4月14日には12号棟の一部（旧酒田夢の倶楽跡地）に「山居倉庫インフォメーションセンター」が開館し、史跡の価値や米流通の歴史を解説しています。倉庫外観は終日見学でき、日没から22時までライトアップされます。インフォメーションセンターは9:00〜16:30、12月29日〜1月3日休館ですが、2026年12月28日は倉庫内部の環境調査のため臨時休館となり、2026年12月28日〜2027年1月3日は休館です。外観とインフォメーションセンターは無料です。12号棟（センター・トイレ）以外の倉庫・事務所棟・研究室棟内部は見学できません。酒田市の案内では1号棟の庄内米歴史資料館は建物の安全性確認のため当面の間閉館（2025年3月7日更新）、酒田夢の倶楽は2025年3月にいろは蔵パークへ移転しています。強風・台風接近時はケヤキ並木が一時封鎖される場合があり、1〜2号棟間の一部では樹勢回復の養生中です。敷地内はペット散歩（補助犬を除く）、喫煙、火気使用が禁止されています。アクセスは酒田駅前から市営るんるんバスまたは酒田駅大学線で9分（便により15分）「山居倉庫前」下車すぐ、車は酒田ICから約15分。駐車場は普通車27台・大型3台です。酒田観光物産協会のるんるんバス案内では1回200円（小中高生100円、就学前児童無料）と案内されています。",
+  "parking": "27 standard-vehicle spaces and 3 large-vehicle spaces; parking cannot be reserved. During busy periods large buses may be directed to Irohagura Park or Hiyoriyama Park lots.",
+  "parkingJa": "普通車27台・大型3台分の駐車場があります（予約不可）。混雑時、大型バスはいろは蔵パークや日和山公園の駐車場を案内される場合があります。",
+  "openingHours": "Exterior and keyaki avenue open to view at any time (illuminated sunset–22:00); Sankyo Soko Information Center 09:00–16:30, closed December 29–January 3 and also temporarily closed December 28, 2026 for a warehouse environment survey. Former Shonai Rice History Museum is closed indefinitely.",
+  "openingHoursJa": "倉庫外観は終日見学可（日没〜22:00ライトアップ）。山居倉庫インフォメーションセンターは9:00〜16:30、12月29日〜1月3日休館、2026年12月28日は環境調査のため臨時休館。庄内米歴史資料館は当面の間閉館中です。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html"
+  },
+  "content": {
+    "en": {
+      "name": "Sankyo Soko Rice Warehouses",
+      "description": "A National Historic Site on the Sakata waterfront consisting of white-walled earthen rice storehouses built in 1893 beside a keyaki tree-lined avenue, preserving the landscape of the Shonai rice port.",
+      "highlights": [
+        "Twelve white-walled rice storehouses built in 1893 beside a historic keyaki tree avenue",
+        "Exterior and grounds free to view at any time; free Sankyo Soko Information Center 09:00–16:30",
+        "National Historic Site; former rice museum is closed and the tourist shop moved to Irohagura Park in 2025"
+      ],
+      "notes": "Sakata City's official page (updated December 4, 2026) describes Sankyo Soko as a National Historic Site (designated March 2021) built in 1893 by the former Sakai lord: twelve white-walled earthen storehouses, nine used as agricultural warehouses until 2022, with a keyaki avenue and a rice capacity of 10,800 tonnes (180,000 bales). The Sankyo Soko Information Center opened on April 14, 2025 in part of warehouse 12 (the former Sakata Yume no Kura site) and explains the site's history and rice-distribution role. The exterior can be viewed at any time and is illuminated from sunset to 22:00; the information center is open 09:00–16:30 and closed December 29–January 3, but the city notice adds a temporary closure on December 28, 2026 for a warehouse environment survey, making the center closed December 28, 2026–January 3, 2027. Admission to the exterior and information center is free. Except for warehouse 12 (information center and toilets), warehouse, office and research-building interiors cannot be visited; Sakata Tourism notes the former Shonai Rice History Museum in warehouse 1 is closed indefinitely for building safety (Sakata City notice updated March 7, 2025), and the Sakata Yume no Kura shop moved to Irohagura Park in March 2025. The city warns that the keyaki avenue may close temporarily in strong wind or typhoon conditions, and tree-care barriers remain on part of the avenue between warehouses 1 and 2; pets (except assistance dogs), smoking and open flame are prohibited. Access: the city page says from Sakata Station take the municipal Runrun bus or the Sakata Station University Line 9 minutes (15 minutes on some trips) to Sankyo Soko-mae and walk immediately to the site, or about 15 minutes by car from Sakata IC; parking has 27 standard and 3 large-vehicle spaces. Sakata Tourism's Runrun Bus page states the Sakata City welfare shared bus fare is ¥200 per ride (elementary through high school ¥100, preschool free).",
+      "parking": "27 standard-vehicle spaces and 3 large-vehicle spaces; parking cannot be reserved. During busy periods large buses may be directed to Irohagura Park or Hiyoriyama Park lots.",
+      "openingHours": "Exterior and keyaki avenue open to view at any time (illuminated sunset–22:00); Sankyo Soko Information Center 09:00–16:30, closed December 29–January 3 and also temporarily closed December 28, 2026 for a warehouse environment survey. Former Shonai Rice History Museum is closed indefinitely."
+    },
+    "ja": {
+      "name": "山居倉庫",
+      "description": "1893（明治26）年に建てられた白壁の米蔵群とケヤキ並木が残る国指定史跡。米の積出港として栄えた酒田の歴史を伝え、外観は終日見学できます。",
+      "highlights": [
+        "1893（明治26）年築の白壁の米蔵12棟とケヤキ並木",
+        "外観は終日無料で見学でき、インフォメーションセンターも無料（9:00〜16:30）",
+        "国指定史跡。旧庄内米歴史資料館は閉館中、酒田夢の倶楽は2025年にいろは蔵パークへ移転"
+      ],
+      "notes": "酒田市公式ページ（2026年12月4日更新）では、山居倉庫は2021年3月に国指定史跡となった明治26年（1893）築の米保管倉庫で、白壁・土蔵づくりの12棟のうち9棟が2022年まで農業倉庫として使われ、収容能力は10,800トン（18万俵）、背面のケヤキ並木と二重屋根などの工夫が伝えられています。2025年4月14日には12号棟の一部（旧酒田夢の倶楽跡地）に「山居倉庫インフォメーションセンター」が開館し、史跡の価値や米流通の歴史を解説しています。倉庫外観は終日見学でき、日没から22時までライトアップされます。インフォメーションセンターは9:00〜16:30、12月29日〜1月3日休館ですが、2026年12月28日は倉庫内部の環境調査のため臨時休館となり、2026年12月28日〜2027年1月3日は休館です。外観とインフォメーションセンターは無料です。12号棟（センター・トイレ）以外の倉庫・事務所棟・研究室棟内部は見学できません。酒田市の案内では1号棟の庄内米歴史資料館は建物の安全性確認のため当面の間閉館（2025年3月7日更新）、酒田夢の倶楽は2025年3月にいろは蔵パークへ移転しています。強風・台風接近時はケヤキ並木が一時封鎖される場合があり、1〜2号棟間の一部では樹勢回復の養生中です。敷地内はペット散歩（補助犬を除く）、喫煙、火気使用が禁止されています。アクセスは酒田駅前から市営るんるんバスまたは酒田駅大学線で9分（便により15分）「山居倉庫前」下車すぐ、車は酒田ICから約15分。駐車場は普通車27台・大型3台です。酒田観光物産協会のるんるんバス案内では1回200円（小中高生100円、就学前児童無料）と案内されています。",
+      "parking": "普通車27台・大型3台分の駐車場があります（予約不可）。混雑時、大型バスはいろは蔵パークや日和山公園の駐車場を案内される場合があります。",
+      "openingHours": "倉庫外観は終日見学可（日没〜22:00ライトアップ）。山居倉庫インフォメーションセンターは9:00〜16:30、12月29日〜1月3日休館、2026年12月28日は環境調査のため臨時休館。庄内米歴史資料館は当面の間閉館中です。"
+    }
+  },
+  "officialWebsite": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Sankyo_Warehouse_in_Sakata%2C_Yamagata%2C_16_June_2013%2C_02.jpg/1280px-Sankyo_Warehouse_in_Sakata%2C_Yamagata%2C_16_June_2013%2C_02.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Sankyo_Warehouse_in_Sakata%2C_Yamagata%2C_16_June_2013%2C_02.jpg/1280px-Sankyo_Warehouse_in_Sakata%2C_Yamagata%2C_16_June_2013%2C_02.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "8-Forest, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sankyo_Warehouse_in_Sakata,_Yamagata,_16_June_2013,_02.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the keyaki avenue, warehouse exterior and information center; 1–2 hours, longer if also visiting nearby Irohagura Park."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking the length of the warehouse row, keyaki avenue and information center."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 5,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "The experience is almost entirely outdoors along the warehouse row and tree avenue; sun, rain, snow and coastal wind strongly affect comfort."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.7,
+    "summer": 8.2,
+    "winter": 8.1,
+    "rain": 6.2,
+    "food": 6.5,
+    "photography": 9.2,
+    "relaxation": 8.3,
+    "value": 9.1,
+    "uniqueness": 8.6,
+    "family": 7.8,
+    "accessibility": 7.2
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9,
+    "summer": 8.1,
+    "autumn": 9.1,
+    "winter": 7.6
+  },
+  "bestMonths": [4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Fresh green on the keyaki avenue is best in early May and autumn colour peaks around late October; the white storehouses are scenic year-round but winter is cold and wet."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Sakata City and Sakata Tourism describe the Sankyo Soko exterior and keyaki avenue as viewable at any time with no admission ticket, and the Sankyo Soko Information Center as free (09:00–16:30, closed December 29–January 3). Sakata City notes the Shonai Rice History Museum in warehouse 1 is closed indefinitely and the Sakata Yume no Kura shop moved to Irohagura Park in March 2025, so there is no current paid on-site admission product; nearby facilities, food and shopping are separate.",
+    "sourceUrls": [
+      "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html",
+      "https://sakata-kankou.com/spot/30159",
+      "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/syounaimai_siryoukan.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_required_access",
+    "access": "bus",
+    "fare": [200, 200],
+    "fareBasis": "one_way",
+    "coverage": "all_required_access",
+    "sourceUrls": [
+      "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html",
+      "https://sakata-kankou.com/traffic/41364",
+      "https://sakata-kankou.com/spot/30159"
+    ],
+    "basis": "JR Sakata Station is the canonical arrival point. Sakata City's Sankyo Soko page says to take the municipal Runrun bus or the Sakata Station University Line from Sakata Station for 9 minutes (15 minutes on some trips) to the Sankyo Soko-mae stop, then walk immediately to the site. Sakata Tourism's Runrun Bus page states the Sakata City welfare shared bus fare is ¥200 per ride (elementary through high school ¥100, preschool free) and lists the Sankyo Soko-mae and Irohagura Park-mae stops within 10 minutes' walk of Sankyo Soko. The fare covers the complete station-to-stop bus leg; parking and any separate nearby paid facilities are excluded.",
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "honma-museum-of-art",
+      "kamo-aquarium",
+      "chido-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-525: added Sankyo Soko Rice Warehouses as a Sakata heritage sight with current Sakata City and tourism sources, open-area admission scope, information-center and temporary-closure details, station bus fare and access, parking and restrictions, and a licensed Wikimedia Commons hero image.",
+    "sources": [
+      {
+        "type": "government",
+        "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html",
+        "title": "Sakata City: Sankyo Soko (updated 2026-12-04)",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/syounaimai_siryoukan.html",
+        "title": "Sakata City: Shonai Rice History Museum closure notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://sakata-kankou.com/spot/30159",
+        "title": "Sakata Tourism: Sankyo Soko",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://sakata-kankou.com/traffic/41364",
+        "title": "Sakata Tourism: Runrun Bus (Sakata City welfare shared bus)",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%B1%85%E5%80%89%E5%BA%AB",
+        "title": "Japanese Wikipedia: 山居倉庫",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Sankyo_Warehouse_in_Sakata,_Yamagata,_16_June_2013,_02.jpg",
+        "title": "Wikimedia Commons: Sankyo Warehouse in Sakata, Yamagata, 16 June 2013, 02",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "government",
+          "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html",
+          "title": "Sakata City: Sankyo Soko",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://sakata-kankou.com/spot/30159",
+          "title": "Sakata Tourism: Sankyo Soko",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "government",
+          "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html",
+          "title": "Sakata City: Sankyo Soko",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/syounaimai_siryoukan.html",
+          "title": "Sakata City: Shonai Rice History Museum closure",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://sakata-kankou.com/spot/30159",
+          "title": "Sakata Tourism: Sankyo Soko",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://sakata-kankou.com/traffic/41364",
+          "title": "Sakata Tourism: Runrun Bus",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "government",
+          "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html",
+          "title": "Sakata City: Sankyo Soko hours and closures",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "government",
+          "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html",
+          "title": "Sakata City: Sankyo Soko admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/syounaimai_siryoukan.html",
+          "title": "Sakata City: Shonai Rice History Museum closure",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://sakata-kankou.com/spot/30159",
+          "title": "Sakata Tourism: Sankyo Soko",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "government",
+          "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html",
+          "title": "Sakata City: address 酒田市山居町一丁目1番20号",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=38.911203&mlon=139.836932#map=17/38.911203/139.836932",
+          "title": "OpenStreetMap coordinates: 38.911203, 139.836932",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "government",
+          "url": "https://www.city.sakata.lg.jp/bunka/bunkazai/bunkazaishisetsu/sankyosouko.html",
+          "title": "Sakata City: Sankyo Soko access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://sakata-kankou.com/traffic/41364",
+          "title": "Sakata Tourism: Runrun Bus fare and stops",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://sakata-kankou.com/spot/30159",
+          "title": "Sakata Tourism: Sankyo Soko access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.8,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-6\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}
