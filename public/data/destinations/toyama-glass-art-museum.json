@@ -126,7 +126,15 @@
     "confidence": "beta"
   },
   "collections": [],
-  "relationships": {},
+  "relationships": {
+    "parentDestinationId": "toyama-city",
+    "nearbyDestinationIds": [
+      "toyama-city",
+      "fugan-canal-kansui-park",
+      "toyama-prefectural-museum-of-art-and-design",
+      "toyama-city-folkcraft-village"
+    ]
+  },
   "editorial": {
     "lifecycle": "approved",
     "freshness": "current",

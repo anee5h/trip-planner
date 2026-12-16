@@ -64,7 +64,14 @@
       "sortOrder": 61
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": [
+      "takaoka",
+      "takaoka-daibutsu",
+      "zuiryu-ji-takaoka",
+      "kanayamachi-casting-district"
+    ]
+  },
   "content": {
     "en": {
       "name": "Takaoka Castle",

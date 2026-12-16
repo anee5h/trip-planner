@@ -47032,7 +47032,14 @@
       "walkingIntensity": 8
     },
     "businessHours": "No fixed hours (city area)",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "takaoka-daibutsu",
+        "takaoka-castle",
+        "zuiryu-ji-takaoka",
+        "kanayamachi-casting-district"
+      ]
+    }
   },
   {
     "id": "takato-castle-nagano",
@@ -86788,7 +86795,12 @@
     "walkingIntensity": "medium",
     "businessHours": "Open access (temple grounds)",
     "relationships": {
-      "nearbyDestinationIds": ["takaoka"]
+      "nearbyDestinationIds": [
+        "takaoka",
+        "takaoka-castle",
+        "zuiryu-ji-takaoka",
+        "kanayamachi-casting-district"
+      ]
     },
     "editorialLifecycle": "published"
   },
@@ -89242,7 +89254,14 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open access (castle ruins; see official site for seasonal hours)",
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": [
+        "takaoka",
+        "takaoka-daibutsu",
+        "zuiryu-ji-takaoka",
+        "kanayamachi-casting-district"
+      ]
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -112387,7 +112406,15 @@
       "reason": "other"
     },
     "walkingIntensity": "medium",
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "toyama-city",
+      "nearbyDestinationIds": [
+        "toyama-city",
+        "fugan-canal-kansui-park",
+        "toyama-prefectural-museum-of-art-and-design",
+        "toyama-city-folkcraft-village"
+      ]
+    },
     "editorialLifecycle": "approved"
   },
   {
@@ -119840,7 +119867,7 @@
     "name": "Toyama City",
     "nameJa": "富山市",
     "kind": "city",
-    "role": "standalone",
+    "role": "hub",
     "placeType": "destination",
     "municipalityId": "Toyama:toyama",
     "prefecture": "Toyama",
@@ -119871,7 +119898,7 @@
     "walkingMin": 240,
     "indoorPercent": 45,
     "recommendedVisitHours": {
-      "min": 5,
+      "min": 6,
       "max": 12
     },
     "collections": [],
@@ -119925,7 +119952,22 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "medium",
-    "relationships": {}
+    "relationships": {
+      "featuredDestinationIds": [
+        "toyama-glass-art-museum",
+        "fugan-canal-kansui-park",
+        "toyama-prefectural-museum-of-art-and-design",
+        "toyama-city-folkcraft-village"
+      ],
+      "nearbyDestinationIds": [
+        "toyama-alpine",
+        "kurobe-gorge",
+        "takaoka",
+        "himi",
+        "ainokura-gassho-village",
+        "suganuma-gassho-village"
+      ]
+    }
   },
   {
     "id": "himi",
@@ -120017,7 +120059,13 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "medium",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "himi-banya-gai",
+        "hotaruika-museum",
+        "shinminato-kittokito-market"
+      ]
+    }
   },
   {
     "id": "nasu",
@@ -123737,6 +123785,1231 @@
         "dt-suzuki-museum",
         "kenroku-en",
         "kanazawa-21"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "fugan-canal-kansui-park",
+    "name": "Fugan Canal Kansui Park",
+    "nameJa": "富岩運河環水公園",
+    "kind": "park",
+    "role": "poi",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Toyama:toyama",
+    "aliases": [
+      "富岩運河環水公園",
+      "ふがんうんがかんすいこうえん",
+      "環水公園",
+      "Kansui Park",
+      "Fugan Canal Park",
+      "Fugan Unga Kansui Park"
+    ],
+    "prefecture": "Toyama",
+    "region": "Chubu",
+    "categories": ["Park", "Scenery", "Waterfront", "Walking", "Photography"],
+    "tags": [
+      "Fugan Canal Kansui Park",
+      "富岩運河環水公園",
+      "環水公園",
+      "Kansui Park",
+      "Toyama",
+      "Toyama City",
+      "Tenmon-kyo Bridge",
+      "Canal",
+      "Scenery"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Fugan-unga_Kansui_Park_013.jpg/1280px-Fugan-unga_Kansui_Park_013.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Fugan-unga_Kansui_Park_013.jpg/1280px-Fugan-unga_Kansui_Park_013.jpg",
+    "description": "A canal-side park in Toyama City built around the historic Fugan Canal, with waterfront lawns, a pedestrian bridge and views toward the Tateyama mountains.",
+    "highlights": [
+      "Tenmon-kyo Bridge and its twin observation towers",
+      "Canal-side lawns and walking paths near Toyama Station",
+      "Tateyama mountain views with seasonal blossoms and autumn colours"
+    ],
+    "coordinates": {
+      "lat": 36.709414,
+      "lng": 137.21249
+    },
+    "officialWebsite": "https://www.kansui-park.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9,
+      "summer": 7.5,
+      "autumn": 8.8,
+      "winter": 7.6
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial preference for spring blossoms and autumn colours along the canal; the park is open year-round."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 45,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.6,
+      "couple": 8.9,
+      "summer": 7.6,
+      "winter": 7.8,
+      "rain": 5.2,
+      "food": 6.8,
+      "photography": 9,
+      "relaxation": 9.1,
+      "value": 9.3,
+      "uniqueness": 8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Kansui Park access and Toyama tourism guidance describe the park as open all day with no admission fee; the Tenmon-kyo observation tower is open 09:00–21:30 without a stated entry fee. On-site parking and the separately operated Fugan Suijo Line canal cruise are optional paid components.",
+      "sourceUrls": [
+        "https://www.kansui-park.jp/access/",
+        "https://www.kansui-park.jp/how-to-enjoy-the-park/",
+        "https://www.info-toyama.com/attractions/11009",
+        "https://fugan-suijo-line.jp/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "On-site parking (first 60 minutes free, then ¥110 per 30 minutes; weekday maximum ¥500, weekends and holidays ¥1,000)",
+          "sourceUrl": "https://www.kansui-park.jp/access/"
+        },
+        {
+          "name": "Fugan Suijo Line canal cruise (separate fare and seasonal schedule)",
+          "sourceUrl": "https://fugan-suijo-line.jp/"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Official Kansui Park access page states about 9 minutes on foot from Toyama Station (富山駅より9分); Toyama tourism guidance specifies the north exit and about 9 minutes (富山駅北口から徒歩約9分).",
+      "walkingMinutes": 9,
+      "sourceUrls": [
+        "https://www.kansui-park.jp/access/",
+        "https://www.info-toyama.com/attractions/11009"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 3,
+      "walkingIntensity": 3
+    },
+    "openingHours": "Park open all day; Tenmon-kyo observation tower 09:00–21:30; no closed days stated (weather and events may affect facilities).",
+    "relationships": {
+      "parentDestinationId": "toyama-city",
+      "nearbyDestinationIds": [
+        "toyama-city",
+        "toyama-glass-art-museum",
+        "toyama-prefectural-museum-of-art-and-design",
+        "toyama-city-folkcraft-village"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "toyama-prefectural-museum-of-art-and-design",
+    "name": "Toyama Prefectural Museum of Art and Design",
+    "nameJa": "富山県美術館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Toyama:toyama",
+    "aliases": [
+      "富山県美術館",
+      "とやまけんびじゅつかん",
+      "Toyama Prefectural Museum of Art and Design",
+      "Toyama Prefectural Museum of Art & Design",
+      "TAD",
+      "県美術館"
+    ],
+    "prefecture": "Toyama",
+    "region": "Chubu",
+    "categories": ["Museum", "Art", "Design", "Architecture", "Rain-friendly"],
+    "tags": [
+      "Toyama Prefectural Museum of Art and Design",
+      "富山県美術館",
+      "TAD",
+      "Toyama",
+      "Toyama City",
+      "Art",
+      "Design",
+      "Architecture",
+      "Rooftop Garden",
+      "Onomatopoeia Rooftop"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Toyama_Prefectural_Museum_of_Art_and_Design_seen_from_Fugan_Unga_Kansui_Park_20180504.jpg/1280px-Toyama_Prefectural_Museum_of_Art_and_Design_seen_from_Fugan_Unga_Kansui_Park_20180504.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Toyama_Prefectural_Museum_of_Art_and_Design_seen_from_Fugan_Unga_Kansui_Park_20180504.jpg/1280px-Toyama_Prefectural_Museum_of_Art_and_Design_seen_from_Fugan_Unga_Kansui_Park_20180504.jpg",
+    "description": "A prefectural art and design museum on the Fugan Canal waterfront in Toyama City, presenting modern and contemporary art, poster and chair design collections, and a rooftop garden.",
+    "highlights": [
+      "Modern and contemporary art, including early 20th-century works by Picasso and Chagall",
+      "Poster and chair design collections",
+      "Rooftop garden 'Onomatopoeia no Okujō' with views toward the Tateyama range"
+    ],
+    "coordinates": {
+      "lat": 36.710556,
+      "lng": 137.210122
+    },
+    "officialWebsite": "https://tad-toyama.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 8,
+      "autumn": 8.8,
+      "winter": 8.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Year-round indoor museum with changing views from the rooftop garden."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 35,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1.5,
+      "max": 2.5
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.7,
+      "couple": 8.5,
+      "summer": 7.8,
+      "winter": 8,
+      "rain": 8.9,
+      "food": 5.6,
+      "photography": 8.8,
+      "relaxation": 8.4,
+      "value": 9,
+      "uniqueness": 8.9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.8,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-6\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 350,
+        "max": 350
+      },
+      "scope": "general_entry",
+      "basis": "Official Toyama Prefectural Museum visitor guide: Collection Exhibition general admission ¥350 (¥280 for groups of 20 or more). High school students and younger, university students and visitors aged 70 and over are free for the collection; special exhibitions are priced separately and not included in this fee. Entry to the building's free spaces is free.",
+      "sourceUrls": [
+        "https://tad-toyama.jp/visitor/general",
+        "https://www.info-toyama.com/attractions/80397"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Official museum access page states about 15 minutes on foot from JR Toyama Station north exit (富山駅北口から徒歩約15分); bus stop 1 also serves the 'Toyama Prefectural Museum of Art and Design' stop. Bus fares are not stored here.",
+      "walkingMinutes": 15,
+      "sourceUrls": [
+        "https://tad-toyama.jp/visitor/access",
+        "https://www.info-toyama.com/attractions/80397"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 9,
+      "rainFriendly": 9,
+      "walkingIntensity": 2
+    },
+    "openingHours": "Museum 09:30–18:00 (last admission 17:30); closed Wednesdays (except national holidays), the day after national holidays, New Year holidays and occasional exhibition-change periods. Rooftop garden 08:00–22:00 (last entry 21:30), closed December 1–March 15 and in bad weather.",
+    "relationships": {
+      "parentDestinationId": "toyama-city",
+      "nearbyDestinationIds": [
+        "toyama-city",
+        "fugan-canal-kansui-park",
+        "toyama-glass-art-museum",
+        "toyama-city-folkcraft-village"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "toyama-city-folkcraft-village",
+    "name": "Toyama City Folkcraft Village",
+    "nameJa": "富山市民俗民芸村",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Toyama:toyama",
+    "aliases": [
+      "富山市民俗民芸村",
+      "とやましみんぞくみんげいむら",
+      "民俗民芸村",
+      "Toyama City Folkcraft Village",
+      "Toyama Municipal Folkcraft Village"
+    ],
+    "prefecture": "Toyama",
+    "region": "Chubu",
+    "categories": ["Museum", "Craft", "Culture", "History", "Walking"],
+    "tags": [
+      "Toyama City Folkcraft Village",
+      "富山市民俗民芸村",
+      "民俗民芸村",
+      "Toyama",
+      "Toyama City",
+      "Folkcraft",
+      "Gassho-zukuri",
+      "Pottery",
+      "Mingei"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Thatched_Roof_Folk_Art_Museum.jpg/1280px-Thatched_Roof_Folk_Art_Museum.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Thatched_Roof_Folk_Art_Museum.jpg/1280px-Thatched_Roof_Folk_Art_Museum.jpg",
+    "description": "A hillside museum village in Toyama City where seven small museums, a tea house and a clay-doll workshop occupy traditional buildings, including a relocated gassho-zukuri farmhouse.",
+    "highlights": [
+      "Seven museums covering folklore, archaeology, pottery, medicine and local art",
+      "Relocated gassho-zukuri farmhouse and traditional storehouse buildings",
+      "Pottery and clay-doll painting experiences (separate fees)"
+    ],
+    "coordinates": {
+      "lat": 36.710278,
+      "lng": 137.189444
+    },
+    "officialWebsite": "https://www.city.toyama.toyama.jp/etc/minzokumingei/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.6,
+      "summer": 7.3,
+      "autumn": 9.1,
+      "winter": 7
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial preference for spring greenery and autumn foliage around the hillside museum village; facilities close for New Year."
+    },
+    "bestMonths": [4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 75,
+    "indoorPercent": 55,
+    "recommendedVisitHours": {
+      "min": 2,
+      "max": 3
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.5,
+      "couple": 8.2,
+      "summer": 7.4,
+      "winter": 7.2,
+      "rain": 6,
+      "food": 5.2,
+      "photography": 8.3,
+      "relaxation": 8.5,
+      "value": 9.2,
+      "uniqueness": 8.6
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 530,
+        "max": 530
+      },
+      "scope": "whole_area",
+      "basis": "Official Folkcraft Village guide: adult all-building pass ¥530 (¥420 for groups of 20 or more); one building ¥100 (¥90 for groups). High school students and younger are free. Tea house matcha and pottery/clay-doll experiences are charged separately and are not included.",
+      "sourceUrls": [
+        "https://www.city.toyama.toyama.jp/etc/minzokumingei/",
+        "https://www.city.toyama.toyama.jp/etc/minzokumingei/guide.html",
+        "https://www.toyamashi-kankoukyoukai.jp/spot/minzokumingeimura/",
+        "https://www.info-toyama.com/attractions/11017"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "other",
+      "detail": "From Toyama Station south exit bus stop 7, Toyama Chihou Bus bound for Shin-Sakuradani takes about 10 minutes to 'Toyama Shimin Minzoku Mingei Mura' or 'Anyobo', then about 5 minutes on foot. Bus fare is not stored here.",
+      "sourceUrls": [
+        "https://www.info-toyama.com/attractions/11017",
+        "https://www.toyamashi-kankoukyoukai.jp/spot/minzokumingeimura/"
+      ]
+    },
+    "walkingIntensity": "medium",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 6,
+      "walkingIntensity": 4
+    },
+    "openingHours": "09:00–17:00 (last admission 16:30); closed December 28–January 4 and occasionally for maintenance or exhibition changes.",
+    "relationships": {
+      "parentDestinationId": "toyama-city",
+      "nearbyDestinationIds": [
+        "toyama-city",
+        "toyama-glass-art-museum",
+        "fugan-canal-kansui-park",
+        "toyama-prefectural-museum-of-art-and-design"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "zuiryu-ji-takaoka",
+    "name": "Zuiryu-ji Takaoka",
+    "nameJa": "高岡山 瑞龍寺",
+    "kind": "temple",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Toyama:takaoka",
+    "aliases": [
+      "高岡山 瑞龍寺",
+      "高岡山瑞龍寺",
+      "瑞龍寺",
+      "ずいりゅうじ",
+      "Zuiryu-ji Takaoka",
+      "Zuiryu-ji",
+      "Zuiryuji"
+    ],
+    "prefecture": "Toyama",
+    "region": "Chubu",
+    "categories": [
+      "Temple",
+      "History",
+      "Culture",
+      "Architecture",
+      "Sacred Site"
+    ],
+    "tags": [
+      "Zuiryu-ji Takaoka",
+      "高岡山 瑞龍寺",
+      "瑞龍寺",
+      "Takaoka",
+      "Toyama",
+      "Soto Zen",
+      "National Treasure",
+      "Zen"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Zuiryuji_Temple_2010-08-29_01.jpg/1280px-Zuiryuji_Temple_2010-08-29_01.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Zuiryuji_Temple_2010-08-29_01.jpg/1280px-Zuiryuji_Temple_2010-08-29_01.jpg",
+    "description": "A Soto Zen temple in Takaoka founded in the early Edo period as the memorial temple of the Maeda family, with a symmetrical seven-hall layout and three National Treasure buildings.",
+    "highlights": [
+      "Three National Treasure buildings: the Sanmon gate, Buddha Hall and Hatto",
+      "Symmetrical seven-hall Zen layout with covered corridors",
+      "Important Cultural Properties including the Somon gate and Zen hall"
+    ],
+    "coordinates": {
+      "lat": 36.735595,
+      "lng": 137.010504
+    },
+    "officialWebsite": "https://www.zuiryuji.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.8,
+      "summer": 7.6,
+      "autumn": 8.7,
+      "winter": 7.7
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial preference for spring and autumn temple visits; the temple is open year-round."
+    },
+    "bestMonths": [3, 4, 5, 9, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 40,
+    "indoorPercent": 60,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.8,
+      "couple": 8.4,
+      "summer": 7.7,
+      "winter": 7.9,
+      "rain": 6.4,
+      "food": 4.8,
+      "photography": 8.9,
+      "relaxation": 8.6,
+      "value": 8.7,
+      "uniqueness": 8.7
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 8.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-7\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 500,
+        "max": 500
+      },
+      "scope": "general_entry",
+      "basis": "Official Zuiryu-ji temple site: adult admission ¥500 (¥400 for groups of 30 or more); junior high and high school students ¥200; elementary school students ¥100. New Year's Eve and New Year's Day free visiting and group/child rates are separate.",
+      "sourceUrls": [
+        "https://www.zuiryuji.jp/",
+        "https://www.info-toyama.com/attractions/21009"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Toyama tourism guide states about 10 minutes on foot from the south exit (Zuiryu-ji exit) of Ainokaze Toyama Railway Takaoka Station, and about 15 minutes from JR Shin-Takaoka Station (高岡駅南口から徒歩約10分 / 新高岡駅から徒歩約15分).",
+      "walkingMinutes": 10,
+      "sourceUrls": ["https://www.info-toyama.com/attractions/21009"],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 5,
+      "walkingIntensity": 3
+    },
+    "openingHours": "09:00–16:30 (last entry 30 minutes before closing); closes at 16:00 from December 10 to January 31.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "takaoka",
+        "takaoka-daibutsu",
+        "takaoka-castle",
+        "kanayamachi-casting-district"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kanayamachi-casting-district",
+    "name": "Kanayamachi Casting District",
+    "nameJa": "金屋町",
+    "kind": "district",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Toyama:takaoka",
+    "aliases": [
+      "金屋町",
+      "かなやまち",
+      "Kenaya-machi",
+      "Kanaya-machi",
+      "Kanayamachi",
+      "Kanayamachi Casting District",
+      "高岡市金屋町"
+    ],
+    "prefecture": "Toyama",
+    "region": "Chubu",
+    "categories": [
+      "History",
+      "Culture",
+      "Craft",
+      "Historic District",
+      "Walking"
+    ],
+    "tags": [
+      "Kanayamachi Casting District",
+      "金屋町",
+      "高岡",
+      "Takaoka",
+      "Toyama",
+      "Takaoka Copperware",
+      "Casting",
+      "Historic Preservation"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Kanaya-machi_in_Takaoka.jpg/1280px-Kanaya-machi_in_Takaoka.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Kanaya-machi_in_Takaoka.jpg/1280px-Kanaya-machi_in_Takaoka.jpg",
+    "description": "A preserved casting district in Takaoka where about 500 metres of stone-paved lanes and senbon-goshi lattice houses recall the birthplace of Takaoka copperware.",
+    "highlights": [
+      "About 500 metres of stone-paved streets and senbon-goshi lattice facades",
+      "Important Preservation District for Groups of Traditional Buildings, designated in 2012",
+      "Foundries, showrooms, the Takaoka Casting Museum and hands-on workshops"
+    ],
+    "coordinates": {
+      "lat": 36.750576,
+      "lng": 137.0062
+    },
+    "officialWebsite": "https://www.takaoka.or.jp/viewpoint/detail_3197.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.4,
+      "summer": 7.2,
+      "autumn": 8.6,
+      "winter": 7.3
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial preference for mild-weather walks through the lattice-house streets; the district is visitable year-round."
+    },
+    "bestMonths": [4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 60,
+    "indoorPercent": 10,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2.5
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.4,
+      "couple": 8.3,
+      "summer": 7.3,
+      "winter": 7.4,
+      "rain": 5.4,
+      "food": 5.8,
+      "photography": 8.6,
+      "relaxation": 8,
+      "value": 8.9,
+      "uniqueness": 8.8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Takaoka tourism and Toyama tourism guidance describe Kanayamachi as an open preservation district of streets and lattice houses with no single admission fee. The Takaoka Casting Museum, foundries and hands-on workshops charge separate fees.",
+      "sourceUrls": [
+        "https://www.takaoka.or.jp/viewpoint/detail_3197.html",
+        "https://www.info-toyama.com/attractions/21100",
+        "https://www.takaoka.or.jp/viewpoint/detail_3245.html",
+        "https://www.info-toyama.com/attractions/21170"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Takaoka Casting Museum (adult admission)",
+          "price": 300,
+          "sourceUrl": "https://www.info-toyama.com/attractions/21170"
+        },
+        {
+          "name": "Imono Kobo Risaburo casting workshop (reservation required; fares vary by craft, from ¥4,000)",
+          "sourceUrl": "https://www.takaoka.or.jp/viewpoint/detail_3245.html"
+        },
+        {
+          "name": "Tin accessory and other craft workshops in the district (charges vary)",
+          "sourceUrl": "https://www.takaoka.or.jp/viewpoint/detail_3197.html"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Official Takaoka tourism and Toyama tourism guides state about 20 minutes on foot from Ainokaze Toyama Railway Takaoka Station north exit (Jōkōen exit) to Kanayamachi (高岡駅北口から徒歩約20分). A local bus to the 'Kanaya' stop is also listed; bus fare is not stored here.",
+      "walkingMinutes": 20,
+      "sourceUrls": [
+        "https://www.takaoka.or.jp/viewpoint/detail_3197.html",
+        "https://www.info-toyama.com/attractions/21100"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "medium",
+    "comfort": {
+      "heatTolerance": 6,
+      "rainFriendly": 3,
+      "walkingIntensity": 4
+    },
+    "openingHours": "District streets are open to walk at any time. Museums, foundries, shops and workshops keep their own hours.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "takaoka",
+        "takaoka-daibutsu",
+        "takaoka-castle",
+        "zuiryu-ji-takaoka"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "himi-banya-gai",
+    "name": "Himi Banya-gai",
+    "nameJa": "ひみ番屋街",
+    "kind": "market",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Toyama:himi",
+    "aliases": [
+      "ひみ番屋街",
+      "氷見漁港場外市場 ひみ番屋街",
+      "ひみぎょこうじょうがいちば",
+      "Himi Banya-gai",
+      "Himi Banyagai",
+      "Himi Banya Gai",
+      "Banya-gai"
+    ],
+    "prefecture": "Toyama",
+    "region": "Chubu",
+    "categories": ["Food", "Market", "Seafood", "Shopping", "Hot Spring"],
+    "tags": [
+      "Himi Banya-gai",
+      "ひみ番屋街",
+      "Himi",
+      "Toyama",
+      "Seafood",
+      "Market",
+      "Himi Udon",
+      "Onsen"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Michinoeki_Himi_ac.jpg/1280px-Michinoeki_Himi_ac.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Michinoeki_Himi_ac.jpg/1280px-Michinoeki_Himi_ac.jpg",
+    "description": "A seaside market and dining complex in Himi with about 30 shops selling Toyama Bay seafood, Himi udon and local food, alongside an adjacent hot-spring bathhouse.",
+    "highlights": [
+      "About 30 seafood, dining and souvenir shops",
+      "Seasonal Toyama Bay fish, Himi udon and Himi beef",
+      "Bay views toward the Tateyama range and the adjacent Himi Onsenkyo Soyu bathhouse"
+    ],
+    "coordinates": {
+      "lat": 36.864369,
+      "lng": 136.987247
+    },
+    "officialWebsite": "https://himi-banya.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.2,
+      "summer": 7.9,
+      "autumn": 8.5,
+      "winter": 9.1
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial preference for the winter seafood season and clear bay views toward the Tateyama range; the facility is open year-round."
+    },
+    "bestMonths": [11, 12, 1, 2, 3],
+    "bestSeason": "Winter",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 75,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.6,
+      "couple": 8.1,
+      "summer": 8.2,
+      "winter": 8.9,
+      "rain": 7.2,
+      "food": 9.4,
+      "photography": 8.4,
+      "relaxation": 8.3,
+      "value": 8.7,
+      "uniqueness": 8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Himi Banya-gai and Toyama tourism guidance describe the facility as an open market and dining complex with no single admission fee. Food, shopping and the adjacent Himi Onsenkyo Soyu bathhouse are separate optional paid components.",
+      "sourceUrls": [
+        "https://himi-banya.jp/",
+        "https://himi-banya.jp/guide/",
+        "https://www.info-toyama.com/attractions/21006",
+        "https://himi-banya.jp/onsen/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Food, drinks and shopping at individual shops (prices vary)",
+          "sourceUrl": "https://himi-banya.jp/guide/"
+        },
+        {
+          "name": "Himi Onsenkyo Soyu bathhouse (adult day-bath admission)",
+          "price": 950,
+          "sourceUrl": "https://himi-banya.jp/onsen/"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Official Himi Banya-gai access guide states about 20 minutes on foot from JR Himi Station (JR氷見駅から徒歩で約20分), with a bus taking about 12 minutes or a taxi about 5 minutes. Bus and taxi fares are not stored here.",
+      "walkingMinutes": 20,
+      "sourceUrls": [
+        "https://himi-banya.jp/guide/",
+        "https://www.info-toyama.com/attractions/21006"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 3
+    },
+    "openingHours": "Fish and retail shops and food court 08:30–18:00; restaurants 11:00–18:00; conveyor sushi 10:00–20:00. Closed January 1 and occasional maintenance days; hours vary by shop.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "himi",
+        "hotaruika-museum",
+        "shinminato-kittokito-market"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "hotaruika-museum",
+    "name": "Hotaruika Museum",
+    "nameJa": "ほたるいかミュージアム",
+    "kind": "museum",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Toyama:namerikawa",
+    "aliases": [
+      "ほたるいかミュージアム",
+      "ホタルイカミュージアム",
+      "ほたるいかみゅーじあむ",
+      "Hotaruika Museum",
+      "Firefly Squid Museum"
+    ],
+    "prefecture": "Toyama",
+    "region": "Chubu",
+    "categories": [
+      "Museum",
+      "Family",
+      "Marine Life",
+      "Science",
+      "Rain-friendly"
+    ],
+    "tags": [
+      "Hotaruika Museum",
+      "ほたるいかミュージアム",
+      "Namerikawa",
+      "Toyama",
+      "Firefly Squid",
+      "Marine Life",
+      "Family"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Hotaruika_Museum%2C_Toyama%2C_Japan.jpg/1280px-Hotaruika_Museum%2C_Toyama%2C_Japan.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Hotaruika_Museum%2C_Toyama%2C_Japan.jpg/1280px-Hotaruika_Museum%2C_Toyama%2C_Japan.jpg",
+    "description": "A family-oriented museum in Namerikawa dedicated to firefly squid and Toyama Bay's deep sea, with a live theatre, touch pool and deep-sea displays.",
+    "highlights": [
+      "Live theatre show with firefly squid in spring and luminous plankton off-season",
+      "Touch pool with Toyama Bay deep-sea water and deep-sea creatures",
+      "Displays on firefly squid ecology and giant isopods"
+    ],
+    "coordinates": {
+      "lat": 36.77444,
+      "lng": 137.34444
+    },
+    "officialWebsite": "https://hotaruikamuseum.com/museum",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.3,
+      "summer": 7.4,
+      "autumn": 7.7,
+      "winter": 7.8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial preference for the spring firefly squid season (March 20 to late May); the museum is open year-round with different displays."
+    },
+    "bestMonths": [3, 4, 5],
+    "bestSeason": "Spring",
+    "weatherDependence": "low",
+    "walkingMin": 45,
+    "indoorPercent": 85,
+    "recommendedVisitHours": {
+      "min": 1.5,
+      "max": 2.5
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.7,
+      "couple": 8,
+      "summer": 7.6,
+      "winter": 7.9,
+      "rain": 8.7,
+      "food": 6.2,
+      "photography": 7.8,
+      "relaxation": 8.1,
+      "value": 8.5,
+      "uniqueness": 9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "seasonal_pricing",
+      "cost": {
+        "kind": "bounded",
+        "min": 620,
+        "max": 820
+      },
+      "scope": "general_entry",
+      "basis": "Official museum guide: adult (high school and older) admission ¥820 from March 20 to May 31 and ¥620 from June 1 to mid-March; children aged 3 to junior high school ¥410/¥310. Group and disability discounts are separate, and the VR experience costs an additional ¥600. Seasonal prices are stored as a bounded range and should be rechecked at season changes.",
+      "sourceUrls": [
+        "https://hotaruikamuseum.com/museum/guide",
+        "https://www.info-toyama.com/attractions/51008"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 6
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Official museum access page states about 8 minutes on foot from Namerikawa Station (滑川駅から徒歩約8分), and Toyama tourism guidance confirms the same walking time from Ainokaze Toyama Railway or Toyama Chihou Railway Namerikawa Station.",
+      "walkingMinutes": 8,
+      "sourceUrls": [
+        "https://hotaruikamuseum.com/access",
+        "https://www.info-toyama.com/attractions/51008"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 9,
+      "rainFriendly": 9,
+      "walkingIntensity": 2
+    },
+    "openingHours": "09:00–17:00 (last admission 16:30). Closed Tuesdays from June 1 to mid-March (or the next day if Tuesday is a national holiday), New Year holidays, and three days from the last Monday of January; check the official calendar.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "himi",
+        "himi-banya-gai",
+        "shinminato-kittokito-market",
+        "toyama-city"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "shinminato-kittokito-market",
+    "name": "Shinminato Kittokito Market",
+    "nameJa": "新湊きっときと市場",
+    "kind": "market",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Toyama:imizu",
+    "aliases": [
+      "新湊きっときと市場",
+      "きっときと市場",
+      "しんみなときっときといちば",
+      "Shinminato Kittokito Market",
+      "Kittokito Market",
+      "新湊フィッシャーマンズワーフ"
+    ],
+    "prefecture": "Toyama",
+    "region": "Chubu",
+    "categories": ["Food", "Market", "Seafood", "Shopping", "Harbor"],
+    "tags": [
+      "Shinminato Kittokito Market",
+      "新湊きっときと市場",
+      "Imizu",
+      "Toyama",
+      "Seafood",
+      "Market",
+      "Shinminato",
+      "White Shrimp"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Toyama_New_Port_002.JPG/1280px-Toyama_New_Port_002.JPG",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Toyama_New_Port_002.JPG/1280px-Toyama_New_Port_002.JPG",
+    "description": "A seafood market and restaurant complex at Shinminato fishing port in Imizu, known for Toyama Bay white shrimp, red snow crab and firefly squid.",
+    "highlights": [
+      "Seafood market shops and restaurants including Kittokito-tei",
+      "Toyama Bay white shrimp, red snow crab and firefly squid",
+      "Views of Kaiwo Maru, Shinminato Bridge and the Tateyama range"
+    ],
+    "coordinates": {
+      "lat": 36.781367,
+      "lng": 137.099775
+    },
+    "officialWebsite": "http://kittokito-ichiba.co.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 8,
+      "autumn": 8.8,
+      "winter": 8.9
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial preference for year-round market visits, with spring white shrimp and autumn-winter crab seasons."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year",
+    "weatherDependence": "low",
+    "walkingMin": 35,
+    "indoorPercent": 70,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.4,
+      "couple": 7.9,
+      "summer": 8.1,
+      "winter": 8.6,
+      "rain": 7.1,
+      "food": 9.2,
+      "photography": 7.6,
+      "relaxation": 7.9,
+      "value": 8.6,
+      "uniqueness": 7.8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Shinminato Kittokito Market and Toyama tourism guidance describe the market as a dining and shopping facility open to visitors with no single admission fee. Food and shopping at individual shops are separate optional paid components.",
+      "sourceUrls": [
+        "http://kittokito-ichiba.co.jp/",
+        "http://kittokito-ichiba.co.jp/access",
+        "https://www.info-toyama.com/attractions/80032"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Food, drinks and shopping at individual shops and restaurants (prices vary)",
+          "sourceUrl": "https://www.info-toyama.com/attractions/80032"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "other",
+      "detail": "From Ainokaze Toyama Railway Takaoka Station, Manyosen tram to Higashi-Shinminato Station takes about 40 minutes, then about 10 minutes on foot (800 m); Toyama tourism lists a seasonal Toyama Buri Kani Bus from Toyama Station (about 45 minutes on specific days). Tram and bus fares are not stored here.",
+      "sourceUrls": [
+        "http://kittokito-ichiba.co.jp/access",
+        "https://www.info-toyama.com/attractions/80032"
+      ]
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "Generally open 09:00–17:00, with hours varying by season and individual tenants; check official notices for seasonal and New Year changes.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "himi-banya-gai",
+        "hotaruika-museum",
+        "takaoka",
+        "toyama-city"
       ]
     },
     "editorialLifecycle": "published"

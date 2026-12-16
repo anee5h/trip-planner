@@ -1024,6 +1024,15 @@ const japaneseLabels: Record<string, string> = {
   "Komo-kake": "こも掛け",
   Kogei: "工芸",
   "Food Culture": "食文化",
+  "Sacred Site": "聖地",
+  Harbor: "港",
+  "Rooftop Garden": "屋上庭園",
+  "Onomatopoeia Rooftop": "オノマトペの屋上",
+  Casting: "鋳物",
+  Mingei: "民芸",
+  "Firefly Squid": "ホタルイカ",
+  "White Shrimp": "シロエビ",
+  "Himi Udon": "氷見うどん",
 };
 
 export function formatPrefecture(prefecture: string, locale: "en" | "ja") {

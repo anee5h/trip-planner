@@ -1910,6 +1910,24 @@
     "relationships": {}
   },
   {
+    "id": "fugan-canal-kansui-park",
+    "name": "Fugan Canal Kansui Park",
+    "prefecture": "Toyama",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "toyama-city",
+      "nearbyDestinationIds": [
+        "toyama-city",
+        "toyama-glass-art-museum",
+        "toyama-prefectural-museum-of-art-and-design",
+        "toyama-city-folkcraft-village"
+      ]
+    }
+  },
+  {
     "id": "fuji-5-lake",
     "name": "Fuji Five Lakes",
     "prefecture": "Yamanashi",
@@ -3326,7 +3344,29 @@
     "role": "standalone",
     "kind": "town",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "himi-banya-gai",
+        "hotaruika-museum",
+        "shinminato-kittokito-market"
+      ]
+    }
+  },
+  {
+    "id": "himi-banya-gai",
+    "name": "Himi Banya-gai",
+    "prefecture": "Toyama",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "market",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "himi",
+        "hotaruika-museum",
+        "shinminato-kittokito-market"
+      ]
+    }
   },
   {
     "id": "hino-city",
@@ -3733,6 +3773,23 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "ikaruga-town"
+    }
+  },
+  {
+    "id": "hotaruika-museum",
+    "name": "Hotaruika Museum",
+    "prefecture": "Toyama",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "himi",
+        "himi-banya-gai",
+        "shinminato-kittokito-market",
+        "toyama-city"
+      ]
     }
   },
   {
@@ -4775,6 +4832,23 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "kawasaki-city"
+    }
+  },
+  {
+    "id": "kanayamachi-casting-district",
+    "name": "Kanayamachi Casting District",
+    "prefecture": "Toyama",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "district",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "takaoka",
+        "takaoka-daibutsu",
+        "takaoka-castle",
+        "zuiryu-ji-takaoka"
+      ]
     }
   },
   {
@@ -11315,6 +11389,23 @@
     }
   },
   {
+    "id": "shinminato-kittokito-market",
+    "name": "Shinminato Kittokito Market",
+    "prefecture": "Toyama",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "market",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "himi-banya-gai",
+        "hotaruika-museum",
+        "takaoka",
+        "toyama-city"
+      ]
+    }
+  },
+  {
     "id": "shinsaibashi",
     "name": "Shinsaibashi",
     "prefecture": "Osaka",
@@ -12158,7 +12249,14 @@
     "role": "standalone",
     "kind": "city",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "takaoka-daibutsu",
+        "takaoka-castle",
+        "zuiryu-ji-takaoka",
+        "kanayamachi-casting-district"
+      ]
+    }
   },
   {
     "id": "takaoka-castle",
@@ -12168,7 +12266,14 @@
     "role": "standalone",
     "kind": "castle",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "takaoka",
+        "takaoka-daibutsu",
+        "zuiryu-ji-takaoka",
+        "kanayamachi-casting-district"
+      ]
+    }
   },
   {
     "id": "takaoka-daibutsu",
@@ -12179,7 +12284,12 @@
     "kind": "monument",
     "status": "published",
     "relationships": {
-      "nearbyDestinationIds": ["takaoka"]
+      "nearbyDestinationIds": [
+        "takaoka",
+        "takaoka-castle",
+        "zuiryu-ji-takaoka",
+        "kanayamachi-casting-district"
+      ]
     }
   },
   {
@@ -13004,10 +13114,43 @@
     "name": "Toyama City",
     "prefecture": "Toyama",
     "region": "Chubu",
-    "role": "standalone",
+    "role": "hub",
     "kind": "city",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "featuredDestinationIds": [
+        "toyama-glass-art-museum",
+        "fugan-canal-kansui-park",
+        "toyama-prefectural-museum-of-art-and-design",
+        "toyama-city-folkcraft-village"
+      ],
+      "nearbyDestinationIds": [
+        "toyama-alpine",
+        "kurobe-gorge",
+        "takaoka",
+        "himi",
+        "ainokura-gassho-village",
+        "suganuma-gassho-village"
+      ]
+    }
+  },
+  {
+    "id": "toyama-city-folkcraft-village",
+    "name": "Toyama City Folkcraft Village",
+    "prefecture": "Toyama",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "toyama-city",
+      "nearbyDestinationIds": [
+        "toyama-city",
+        "toyama-glass-art-museum",
+        "fugan-canal-kansui-park",
+        "toyama-prefectural-museum-of-art-and-design"
+      ]
+    }
   },
   {
     "id": "toyama-glass-art-museum",
@@ -13017,7 +13160,33 @@
     "role": "standalone",
     "kind": "museum",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "toyama-city",
+      "nearbyDestinationIds": [
+        "toyama-city",
+        "fugan-canal-kansui-park",
+        "toyama-prefectural-museum-of-art-and-design",
+        "toyama-city-folkcraft-village"
+      ]
+    }
+  },
+  {
+    "id": "toyama-prefectural-museum-of-art-and-design",
+    "name": "Toyama Prefectural Museum of Art and Design",
+    "prefecture": "Toyama",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "toyama-city",
+      "nearbyDestinationIds": [
+        "toyama-city",
+        "fugan-canal-kansui-park",
+        "toyama-glass-art-museum",
+        "toyama-city-folkcraft-village"
+      ]
+    }
   },
   {
     "id": "toyooka-city",
@@ -14300,6 +14469,23 @@
     "status": "beta",
     "relationships": {
       "parentDestinationId": "sendai-city"
+    }
+  },
+  {
+    "id": "zuiryu-ji-takaoka",
+    "name": "Zuiryu-ji Takaoka",
+    "prefecture": "Toyama",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "temple",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "takaoka",
+        "takaoka-daibutsu",
+        "takaoka-castle",
+        "kanayamachi-casting-district"
+      ]
     }
   },
   {

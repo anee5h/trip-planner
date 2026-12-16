@@ -1,0 +1,344 @@
+{
+  "id": "himi-banya-gai",
+  "name": "Himi Banya-gai",
+  "nameJa": "ひみ番屋街",
+  "aliases": [
+    "ひみ番屋街",
+    "氷見漁港場外市場 ひみ番屋街",
+    "ひみぎょこうじょうがいちば",
+    "Himi Banya-gai",
+    "Himi Banyagai",
+    "Himi Banya Gai",
+    "Banya-gai"
+  ],
+  "prefecture": "Toyama",
+  "region": "Chubu",
+  "kind": "market",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Toyama:himi",
+  "coordinates": {
+    "lat": 36.864369,
+    "lng": 136.987247
+  },
+  "categories": ["Food", "Market", "Seafood", "Shopping", "Hot Spring"],
+  "tags": [
+    "Himi Banya-gai",
+    "ひみ番屋街",
+    "Himi",
+    "Toyama",
+    "Seafood",
+    "Market",
+    "Himi Udon",
+    "Onsen"
+  ],
+  "description": "A seaside market and dining complex in Himi with about 30 shops selling Toyama Bay seafood, Himi udon and local food, alongside an adjacent hot-spring bathhouse.",
+  "highlights": [
+    "About 30 seafood, dining and souvenir shops",
+    "Seasonal Toyama Bay fish, Himi udon and Himi beef",
+    "Bay views toward the Tateyama range and the adjacent Himi Onsenkyo Soyu bathhouse"
+  ],
+  "notes": "Shop hours vary: fish and retail shops and the food court are open 08:30–18:00, restaurants 11:00–18:00 and conveyor sushi 10:00–20:00; the facility is closed January 1 and occasionally for maintenance, and fish shops may finish early when sold out or around the first auction. There is no single admission fee; food and shopping are separate. The adjacent Himi Onsenkyo Soyu bathhouse is open 10:00–23:00 (last entry 22:00) and charges adult ¥950 (junior high school and older), elementary school children ¥500 and toddlers ¥100. Free parking is available for 220 cars and 10 buses. From JR Himi Station it is about 20 minutes on foot, about 12 minutes by Kaetsuno bus or about 5 minutes by taxi; by car it is about 8 minutes from the Noetsu Expressway Himi interchange.",
+  "notesJa": "営業時間は店舗により異なり、鮮魚・物販施設とフードコートは8:30〜18:00、飲食施設は11:00〜18:00、回転寿司は10:00〜20:00。1月1日休館、施設メンテナンスによる臨時休業があり、鮮魚は売り切れ次第終了、初競り市に準じる場合があります。入場料はなく、食事・買い物は別料金です。隣接する氷見温泉郷「総湯」は10:00〜23:00（最終入館22:00）、大人950円（中学生以上）、小学生500円、幼児100円。無料駐車場は普通車220台・バス10台。JR氷見駅から徒歩約20分、加越能バスで約12分、タクシーで約5分、車では能越自動車道氷見ICから約8分です。",
+  "parking": "Free parking for 220 cars and 10 buses, with a 24-hour EV charging spot.",
+  "parkingJa": "無料駐車場（普通車220台、バス10台）。EV充電スポットは24時間利用可能。",
+  "openingHours": "Fish and retail shops and food court 08:30–18:00; restaurants 11:00–18:00; conveyor sushi 10:00–20:00. Closed January 1 and occasional maintenance days; hours vary by shop.",
+  "openingHoursJa": "鮮魚・物販施設とフードコートは8:30〜18:00、飲食施設は11:00〜18:00、回転寿司は10:00〜20:00。1月1日休館、施設メンテナンスによる臨時休業あり。店舗により営業時間が異なります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://himi-banya.jp/guide/"
+  },
+  "content": {
+    "en": {
+      "name": "Himi Banya-gai",
+      "description": "A seaside market and dining complex in Himi with about 30 shops selling Toyama Bay seafood, Himi udon and local food, alongside an adjacent hot-spring bathhouse.",
+      "highlights": [
+        "About 30 seafood, dining and souvenir shops",
+        "Seasonal Toyama Bay fish, Himi udon and Himi beef",
+        "Bay views toward the Tateyama range and the adjacent Himi Onsenkyo Soyu bathhouse"
+      ],
+      "notes": "Shop hours vary: fish and retail shops and the food court are open 08:30–18:00, restaurants 11:00–18:00 and conveyor sushi 10:00–20:00; the facility is closed January 1 and occasionally for maintenance, and fish shops may finish early when sold out or around the first auction. There is no single admission fee; food and shopping are separate. The adjacent Himi Onsenkyo Soyu bathhouse is open 10:00–23:00 (last entry 22:00) and charges adult ¥950 (junior high school and older), elementary school children ¥500 and toddlers ¥100. Free parking is available for 220 cars and 10 buses. From JR Himi Station it is about 20 minutes on foot, about 12 minutes by Kaetsuno bus or about 5 minutes by taxi; by car it is about 8 minutes from the Noetsu Expressway Himi interchange.",
+      "parking": "Free parking for 220 cars and 10 buses, with a 24-hour EV charging spot.",
+      "openingHours": "Fish and retail shops and food court 08:30–18:00; restaurants 11:00–18:00; conveyor sushi 10:00–20:00. Closed January 1 and occasional maintenance days; hours vary by shop."
+    },
+    "ja": {
+      "name": "ひみ番屋街",
+      "description": "氷見漁港近くの海岸沿いにある市場・飲食施設。氷見うどんや氷見牛、鮮魚など約30店が並び、隣接する氷見温泉郷「総湯」も楽しめます。",
+      "highlights": [
+        "鮮魚・飲食・お土産店など約30店",
+        "富山湾の旬の魚介、氷見うどん、氷見牛",
+        "富山湾越しの立山連峰と隣接する氷見温泉郷「総湯」"
+      ],
+      "notes": "営業時間は店舗により異なり、鮮魚・物販施設とフードコートは8:30〜18:00、飲食施設は11:00〜18:00、回転寿司は10:00〜20:00。1月1日休館、施設メンテナンスによる臨時休業があり、鮮魚は売り切れ次第終了、初競り市に準じる場合があります。入場料はなく、食事・買い物は別料金です。隣接する氷見温泉郷「総湯」は10:00〜23:00（最終入館22:00）、大人950円（中学生以上）、小学生500円、幼児100円。無料駐車場は普通車220台・バス10台。JR氷見駅から徒歩約20分、加越能バスで約12分、タクシーで約5分、車では能越自動車道氷見ICから約8分です。",
+      "parking": "無料駐車場（普通車220台、バス10台）。EV充電スポットは24時間利用可能。",
+      "openingHours": "鮮魚・物販施設とフードコートは8:30〜18:00、飲食施設は11:00〜18:00、回転寿司は10:00〜20:00。1月1日休館、施設メンテナンスによる臨時休業あり。店舗により営業時間が異なります。"
+    }
+  },
+  "officialWebsite": "https://himi-banya.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Michinoeki_Himi_ac.jpg/1280px-Michinoeki_Himi_ac.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Michinoeki_Himi_ac.jpg/1280px-Michinoeki_Himi_ac.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Asturio Cantabrio, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michinoeki_Himi_ac.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for browsing the market, having a meal and visiting the adjacent bathhouse."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking through the market complex and along the waterfront."
+  },
+  "indoorPercent": 75,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 7,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for a mostly indoor market complex with some outdoor waterfront areas."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.6,
+    "couple": 8.1,
+    "summer": 8.2,
+    "winter": 8.9,
+    "rain": 7.2,
+    "food": 9.4,
+    "photography": 8.4,
+    "relaxation": 8.3,
+    "value": 8.7,
+    "uniqueness": 8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.2,
+    "summer": 7.9,
+    "autumn": 8.5,
+    "winter": 9.1
+  },
+  "bestMonths": [11, 12, 1, 2, 3],
+  "bestSeason": "Winter",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial preference for the winter seafood season and clear bay views toward the Tateyama range; the facility is open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Himi Banya-gai and Toyama tourism guidance describe the facility as an open market and dining complex with no single admission fee. Food, shopping and the adjacent Himi Onsenkyo Soyu bathhouse are separate optional paid components.",
+    "sourceUrls": [
+      "https://himi-banya.jp/",
+      "https://himi-banya.jp/guide/",
+      "https://www.info-toyama.com/attractions/21006",
+      "https://himi-banya.jp/onsen/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Food, drinks and shopping at individual shops (prices vary)",
+        "sourceUrl": "https://himi-banya.jp/guide/"
+      },
+      {
+        "name": "Himi Onsenkyo Soyu bathhouse (adult day-bath admission)",
+        "price": 950,
+        "sourceUrl": "https://himi-banya.jp/onsen/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official Himi Banya-gai access guide states about 20 minutes on foot from JR Himi Station (JR氷見駅から徒歩で約20分), with a bus taking about 12 minutes or a taxi about 5 minutes. Bus and taxi fares are not stored here.",
+    "walkingMinutes": 20,
+    "sourceUrls": [
+      "https://himi-banya.jp/guide/",
+      "https://www.info-toyama.com/attractions/21006"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "himi",
+      "hotaruika-museum",
+      "shinminato-kittokito-market"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-518: added Himi Banya-gai as a Toyama catalogue place with verified official hours, admission and access notes.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://himi-banya.jp/",
+        "title": "Himi Banya-gai official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://himi-banya.jp/guide/",
+        "title": "Himi Banya-gai: visitor guide and access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.info-toyama.com/attractions/21006",
+        "title": "Toyama Tourism: Himi Banya-gai",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://himi-banya.jp/onsen/",
+        "title": "Himi Onsenkyo Soyu official guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E3%81%AE%E9%A7%85%E6%B0%B7%E8%A6%8B",
+        "title": "Japanese Wikipedia: 道の駅氷見",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://himi-banya.jp/guide/",
+          "title": "Himi Banya-gai: visitor guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/21006",
+          "title": "Toyama Tourism: Himi Banya-gai",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://himi-banya.jp/guide/",
+          "title": "Himi Banya-gai: visitor guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://himi-banya.jp/onsen/",
+          "title": "Himi Onsenkyo Soyu official guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/21006",
+          "title": "Toyama Tourism: Himi Banya-gai",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://himi-banya.jp/guide/",
+          "title": "Himi Banya-gai: visitor guide",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://himi-banya.jp/guide/",
+          "title": "Himi Banya-gai: visitor guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://himi-banya.jp/onsen/",
+          "title": "Himi Onsenkyo Soyu official guide",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/21006",
+          "title": "Toyama Tourism: Himi Banya-gai map coordinates",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://himi-banya.jp/guide/",
+          "title": "Himi Banya-gai: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/21006",
+          "title": "Toyama Tourism: Himi Banya-gai",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "id": "hotaruika-museum",
+  "name": "Hotaruika Museum",
+  "nameJa": "ほたるいかミュージアム",
+  "aliases": [
+    "ほたるいかミュージアム",
+    "ホタルイカミュージアム",
+    "ほたるいかみゅーじあむ",
+    "Hotaruika Museum",
+    "Firefly Squid Museum"
+  ],
+  "prefecture": "Toyama",
+  "region": "Chubu",
+  "kind": "museum",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Toyama:namerikawa",
+  "coordinates": {
+    "lat": 36.77444,
+    "lng": 137.34444
+  },
+  "categories": ["Museum", "Family", "Marine Life", "Science", "Rain-friendly"],
+  "tags": [
+    "Hotaruika Museum",
+    "ほたるいかミュージアム",
+    "Namerikawa",
+    "Toyama",
+    "Firefly Squid",
+    "Marine Life",
+    "Family"
+  ],
+  "description": "A family-oriented museum in Namerikawa dedicated to firefly squid and Toyama Bay's deep sea, with a live theatre, touch pool and deep-sea displays.",
+  "highlights": [
+    "Live theatre show with firefly squid in spring and luminous plankton off-season",
+    "Touch pool with Toyama Bay deep-sea water and deep-sea creatures",
+    "Displays on firefly squid ecology and giant isopods"
+  ],
+  "notes": "Open 09:00–17:00 (last admission 16:30). Closed Tuesdays from June 1 to mid-March (or the next day when Tuesday is a national holiday), during New Year holidays and for three days from the last Monday of January; check the official calendar for temporary closures. Admission varies by season: adult (high school and older) ¥820 from March 20 to May 31 and ¥620 from June 1 to mid-March; children aged 3 to junior high school ¥410/¥310; group and disability discounts are available. The VR experience is an additional ¥600. Free parking at the Michi-no-Eki Wave Park Namerikawa lot has 160 spaces (10 large vehicles, 5 accessible spaces). From Namerikawa Station it is about 8 minutes on foot; by car it is about 10 minutes from the Hokuriku Expressway Namerikawa interchange.",
+  "notesJa": "開館時間は9:00〜17:00（入館は16:30まで）。6月1日〜3月中旬の火曜日（祝日の場合は翌日）、年末年始、1月の最終月曜日から3日間休館。臨時休館は公式カレンダーで確認してください。入館料は季節により異なり、3月20日〜5月31日は大人（高校生以上）820円、6月1日〜3月中旬は620円、小人（3歳〜中学生）は410円・310円。団体・障害者割引があります。VR体験は別途600円。道の駅ウェーブパークなめりかわの無料駐車場は160台（大型10台・障害者用5台）。滑川駅から徒歩約8分、車では北陸自動車道滑川ICから約10分です。",
+  "parking": "Free parking at Michi-no-Eki Wave Park Namerikawa: 160 spaces including 10 large vehicle spaces and 5 accessible spaces.",
+  "parkingJa": "道の駅ウェーブパークなめりかわの無料駐車場160台（大型10台・障害者用5台）。",
+  "openingHours": "09:00–17:00 (last admission 16:30). Closed Tuesdays from June 1 to mid-March (or the next day if Tuesday is a national holiday), New Year holidays, and three days from the last Monday of January; check the official calendar.",
+  "openingHoursJa": "9:00〜17:00（入館は16:30まで）。6月1日〜3月中旬の火曜日（祝日の場合は翌日）、年末年始、1月の最終月曜日から3日間休館。公式カレンダーで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://hotaruikamuseum.com/museum/guide"
+  },
+  "content": {
+    "en": {
+      "name": "Hotaruika Museum",
+      "description": "A family-oriented museum in Namerikawa dedicated to firefly squid and Toyama Bay's deep sea, with a live theatre, touch pool and deep-sea displays.",
+      "highlights": [
+        "Live theatre show with firefly squid in spring and luminous plankton off-season",
+        "Touch pool with Toyama Bay deep-sea water and deep-sea creatures",
+        "Displays on firefly squid ecology and giant isopods"
+      ],
+      "notes": "Open 09:00–17:00 (last admission 16:30). Closed Tuesdays from June 1 to mid-March (or the next day when Tuesday is a national holiday), during New Year holidays and for three days from the last Monday of January; check the official calendar for temporary closures. Admission varies by season: adult (high school and older) ¥820 from March 20 to May 31 and ¥620 from June 1 to mid-March; children aged 3 to junior high school ¥410/¥310; group and disability discounts are available. The VR experience is an additional ¥600. Free parking at the Michi-no-Eki Wave Park Namerikawa lot has 160 spaces (10 large vehicles, 5 accessible spaces). From Namerikawa Station it is about 8 minutes on foot; by car it is about 10 minutes from the Hokuriku Expressway Namerikawa interchange.",
+      "parking": "Free parking at Michi-no-Eki Wave Park Namerikawa: 160 spaces including 10 large vehicle spaces and 5 accessible spaces.",
+      "openingHours": "09:00–17:00 (last admission 16:30). Closed Tuesdays from June 1 to mid-March (or the next day if Tuesday is a national holiday), New Year holidays, and three days from the last Monday of January; check the official calendar."
+    },
+    "ja": {
+      "name": "ほたるいかミュージアム",
+      "description": "滑川市の道の駅ウェーブパークなめりかわ内にある体験型ミュージアム。ホタルイカの発光ショーや富山湾の深海生物に触れるタッチプール、深海生物の展示を楽しめます。",
+      "highlights": [
+        "春は生きたホタルイカ、それ以外の時期は発光プランクトンによるライブショー",
+        "富山湾の海洋深層水を使った深海生物のタッチプール",
+        "ホタルイカの生態やダイオウグソクムシの展示"
+      ],
+      "notes": "開館時間は9:00〜17:00（入館は16:30まで）。6月1日〜3月中旬の火曜日（祝日の場合は翌日）、年末年始、1月の最終月曜日から3日間休館。臨時休館は公式カレンダーで確認してください。入館料は季節により異なり、3月20日〜5月31日は大人（高校生以上）820円、6月1日〜3月中旬は620円、小人（3歳〜中学生）は410円・310円。団体・障害者割引があります。VR体験は別途600円。道の駅ウェーブパークなめりかわの無料駐車場は160台（大型10台・障害者用5台）。滑川駅から徒歩約8分、車では北陸自動車道滑川ICから約10分です。",
+      "parking": "道の駅ウェーブパークなめりかわの無料駐車場160台（大型10台・障害者用5台）。",
+      "openingHours": "9:00〜17:00（入館は16:30まで）。6月1日〜3月中旬の火曜日（祝日の場合は翌日）、年末年始、1月の最終月曜日から3日間休館。公式カレンダーで確認してください。"
+    }
+  },
+  "officialWebsite": "https://hotaruikamuseum.com/museum",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Hotaruika_Museum%2C_Toyama%2C_Japan.jpg/1280px-Hotaruika_Museum%2C_Toyama%2C_Japan.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Hotaruika_Museum%2C_Toyama%2C_Japan.jpg/1280px-Hotaruika_Museum%2C_Toyama%2C_Japan.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "tail_furry, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hotaruika_Museum,_Toyama,_Japan.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 2.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the museum galleries, live theatre show and touch pool."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking through the museum and neighbouring Michi-no-Eki facilities."
+  },
+  "indoorPercent": 85,
+  "comfort": {
+    "heatTolerance": 9,
+    "rainFriendly": 9,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for a mostly indoor museum visit with short outdoor connections."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 8,
+    "summer": 7.6,
+    "winter": 7.9,
+    "rain": 8.7,
+    "food": 6.2,
+    "photography": 7.8,
+    "relaxation": 8.1,
+    "value": 8.5,
+    "uniqueness": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.3,
+    "summer": 7.4,
+    "autumn": 7.7,
+    "winter": 7.8
+  },
+  "bestMonths": [3, 4, 5],
+  "bestSeason": "Spring",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial preference for the spring firefly squid season (March 20 to late May); the museum is open year-round with different displays."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "seasonal_pricing",
+    "cost": {
+      "kind": "bounded",
+      "min": 620,
+      "max": 820
+    },
+    "scope": "general_entry",
+    "basis": "Official museum guide: adult (high school and older) admission ¥820 from March 20 to May 31 and ¥620 from June 1 to mid-March; children aged 3 to junior high school ¥410/¥310. Group and disability discounts are separate, and the VR experience costs an additional ¥600. Seasonal prices are stored as a bounded range and should be rechecked at season changes.",
+    "sourceUrls": [
+      "https://hotaruikamuseum.com/museum/guide",
+      "https://www.info-toyama.com/attractions/51008"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 6
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official museum access page states about 8 minutes on foot from Namerikawa Station (滑川駅から徒歩約8分), and Toyama tourism guidance confirms the same walking time from Ainokaze Toyama Railway or Toyama Chihou Railway Namerikawa Station.",
+    "walkingMinutes": 8,
+    "sourceUrls": [
+      "https://hotaruikamuseum.com/access",
+      "https://www.info-toyama.com/attractions/51008"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "himi",
+      "himi-banya-gai",
+      "shinminato-kittokito-market",
+      "toyama-city"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-518: added Hotaruika Museum as a Toyama catalogue place with verified official hours, admission and access notes.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://hotaruikamuseum.com/museum/guide",
+        "title": "Hotaruika Museum: hours and admission",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://hotaruikamuseum.com/museum/about",
+        "title": "Hotaruika Museum: about the museum",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://hotaruikamuseum.com/access",
+        "title": "Hotaruika Museum: access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.info-toyama.com/attractions/51008",
+        "title": "Toyama Tourism: Hotaruika Museum",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%81%BB%E3%81%9F%E3%82%8B%E3%81%84%E3%81%8B%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+        "title": "Japanese Wikipedia: ほたるいかミュージアム",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://hotaruikamuseum.com/museum/about",
+          "title": "Hotaruika Museum: about the museum",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/51008",
+          "title": "Toyama Tourism: Hotaruika Museum",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://hotaruikamuseum.com/museum/guide",
+          "title": "Hotaruika Museum: hours and admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://hotaruikamuseum.com/access",
+          "title": "Hotaruika Museum: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/51008",
+          "title": "Toyama Tourism: Hotaruika Museum",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://hotaruikamuseum.com/museum/guide",
+          "title": "Hotaruika Museum: hours and admission",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://hotaruikamuseum.com/museum/guide",
+          "title": "Hotaruika Museum: hours and admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/51008",
+          "title": "Toyama Tourism: Hotaruika Museum",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%BB%E3%81%9F%E3%82%8B%E3%81%84%E3%81%8B%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+          "title": "Japanese Wikipedia: ほたるいかミュージアム coordinates",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://hotaruikamuseum.com/access",
+          "title": "Hotaruika Museum: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/51008",
+          "title": "Toyama Tourism: Hotaruika Museum",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

@@ -67,7 +67,13 @@
     "Walk the Uozu coastal trail"
   ],
   "collections": [],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": [
+      "himi-banya-gai",
+      "hotaruika-museum",
+      "shinminato-kittokito-market"
+    ]
+  },
   "imageMetadata": {
     "source": "Wikimedia Commons / Wikipedia",
     "license": "CC-BY-SA / Public Domain",

@@ -1,0 +1,336 @@
+{
+  "id": "shinminato-kittokito-market",
+  "name": "Shinminato Kittokito Market",
+  "nameJa": "新湊きっときと市場",
+  "aliases": [
+    "新湊きっときと市場",
+    "きっときと市場",
+    "しんみなときっときといちば",
+    "Shinminato Kittokito Market",
+    "Kittokito Market",
+    "新湊フィッシャーマンズワーフ"
+  ],
+  "prefecture": "Toyama",
+  "region": "Chubu",
+  "kind": "market",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Toyama:imizu",
+  "coordinates": {
+    "lat": 36.781367,
+    "lng": 137.099775
+  },
+  "categories": ["Food", "Market", "Seafood", "Shopping", "Harbor"],
+  "tags": [
+    "Shinminato Kittokito Market",
+    "新湊きっときと市場",
+    "Imizu",
+    "Toyama",
+    "Seafood",
+    "Market",
+    "Shinminato",
+    "White Shrimp"
+  ],
+  "description": "A seafood market and restaurant complex at Shinminato fishing port in Imizu, known for Toyama Bay white shrimp, red snow crab and firefly squid.",
+  "highlights": [
+    "Seafood market shops and restaurants including Kittokito-tei",
+    "Toyama Bay white shrimp, red snow crab and firefly squid",
+    "Views of Kaiwo Maru, Shinminato Bridge and the Tateyama range"
+  ],
+  "notes": "The market is generally open 09:00–17:00, though hours can vary by season and individual tenants may close on their own days; check official notices for seasonal and New Year changes. There is no single admission fee; food and shopping are separate. Free parking is available for 470 vehicles, including 20 large buses. From Ainokaze Toyama Railway Takaoka Station, take the Manyosen tram for about 40 minutes to Higashi-Shinminato Station, then walk about 10 minutes (800 m). A seasonal Toyama Buri Kani Bus from Toyama Station takes about 45 minutes on operating days; by car it is about 25 minutes from the Hokuriku Expressway Kosugi interchange.",
+  "notesJa": "開館時間はおおよそ9:00〜17:00（時期により変動し、店舗ごとに営業時間や休業日が異なります）。季節・年末年始の営業は公式サイトのお知らせで確認してください。入場料はなく、食事・買い物は別料金です。無料駐車場は470台（大型20台）。あいの風とやま鉄道高岡駅から万葉線で約40分、東新湊駅から徒歩約10分（800メートル）。富山駅から特定日運行の「富山ぶりかにバス」で約45分、車では北陸自動車道小杉ICから約25分です。",
+  "parking": "Free parking for 470 vehicles, including 20 large bus spaces and 365 visitor spaces.",
+  "parkingJa": "無料駐車場470台（大型20台、来客用365台）。",
+  "openingHours": "Generally open 09:00–17:00, with hours varying by season and individual tenants; check official notices for seasonal and New Year changes.",
+  "openingHoursJa": "おおよそ9:00〜17:00（時期により変動）。店舗ごとに営業時間・休業日が異なるため、季節・年末年始の案内は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.info-toyama.com/attractions/80032"
+  },
+  "content": {
+    "en": {
+      "name": "Shinminato Kittokito Market",
+      "description": "A seafood market and restaurant complex at Shinminato fishing port in Imizu, known for Toyama Bay white shrimp, red snow crab and firefly squid.",
+      "highlights": [
+        "Seafood market shops and restaurants including Kittokito-tei",
+        "Toyama Bay white shrimp, red snow crab and firefly squid",
+        "Views of Kaiwo Maru, Shinminato Bridge and the Tateyama range"
+      ],
+      "notes": "The market is generally open 09:00–17:00, though hours can vary by season and individual tenants may close on their own days; check official notices for seasonal and New Year changes. There is no single admission fee; food and shopping are separate. Free parking is available for 470 vehicles, including 20 large buses. From Ainokaze Toyama Railway Takaoka Station, take the Manyosen tram for about 40 minutes to Higashi-Shinminato Station, then walk about 10 minutes (800 m). A seasonal Toyama Buri Kani Bus from Toyama Station takes about 45 minutes on operating days; by car it is about 25 minutes from the Hokuriku Expressway Kosugi interchange.",
+      "parking": "Free parking for 470 vehicles, including 20 large bus spaces and 365 visitor spaces.",
+      "openingHours": "Generally open 09:00–17:00, with hours varying by season and individual tenants; check official notices for seasonal and New Year changes."
+    },
+    "ja": {
+      "name": "新湊きっときと市場",
+      "description": "射水市の新湊漁港近くにある海鮮市場・飲食施設。富山湾の白エビやベニズワイガニ、ホタルイカなど新鮮な魚介が並び、海鮮丼や寿司、お土産処が集まります。",
+      "highlights": [
+        "鮮魚店や海鮮レストラン「きっときと亭」など",
+        "富山湾の白エビ、ベニズワイガニ、ホタルイカ",
+        "海王丸や新湊大橋、立山連峰を望む眺望"
+      ],
+      "notes": "開館時間はおおよそ9:00〜17:00（時期により変動し、店舗ごとに営業時間や休業日が異なります）。季節・年末年始の営業は公式サイトのお知らせで確認してください。入場料はなく、食事・買い物は別料金です。無料駐車場は470台（大型20台）。あいの風とやま鉄道高岡駅から万葉線で約40分、東新湊駅から徒歩約10分（800メートル）。富山駅から特定日運行の「富山ぶりかにバス」で約45分、車では北陸自動車道小杉ICから約25分です。",
+      "parking": "無料駐車場470台（大型20台、来客用365台）。",
+      "openingHours": "おおよそ9:00〜17:00（時期により変動）。店舗ごとに営業時間・休業日が異なるため、季節・年末年始の案内は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "http://kittokito-ichiba.co.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Toyama_New_Port_002.JPG/1280px-Toyama_New_Port_002.JPG",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Toyama_New_Port_002.JPG/1280px-Toyama_New_Port_002.JPG",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "タチヤマカムイ, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyama_New_Port_002.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for browsing the market shops and having a seafood meal."
+  },
+  "walkingMin": 35,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking through the market hall and waterfront area."
+  },
+  "indoorPercent": 70,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for a mostly indoor market complex with waterfront access."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.4,
+    "couple": 7.9,
+    "summer": 8.1,
+    "winter": 8.6,
+    "rain": 7.1,
+    "food": 9.2,
+    "photography": 7.6,
+    "relaxation": 7.9,
+    "value": 8.6,
+    "uniqueness": 7.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.5,
+    "summer": 8,
+    "autumn": 8.8,
+    "winter": 8.9
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial preference for year-round market visits, with spring white shrimp and autumn-winter crab seasons."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Shinminato Kittokito Market and Toyama tourism guidance describe the market as a dining and shopping facility open to visitors with no single admission fee. Food and shopping at individual shops are separate optional paid components.",
+    "sourceUrls": [
+      "http://kittokito-ichiba.co.jp/",
+      "http://kittokito-ichiba.co.jp/access",
+      "https://www.info-toyama.com/attractions/80032"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Food, drinks and shopping at individual shops and restaurants (prices vary)",
+        "sourceUrl": "https://www.info-toyama.com/attractions/80032"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "other",
+    "detail": "From Ainokaze Toyama Railway Takaoka Station, Manyosen tram to Higashi-Shinminato Station takes about 40 minutes, then about 10 minutes on foot (800 m); Toyama tourism lists a seasonal Toyama Buri Kani Bus from Toyama Station (about 45 minutes on specific days). Tram and bus fares are not stored here.",
+    "sourceUrls": [
+      "http://kittokito-ichiba.co.jp/access",
+      "https://www.info-toyama.com/attractions/80032"
+    ]
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "himi-banya-gai",
+      "hotaruika-museum",
+      "takaoka",
+      "toyama-city"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-518: added Shinminato Kittokito Market as a Toyama catalogue place with verified official hours, admission and access notes.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "http://kittokito-ichiba.co.jp/",
+        "title": "Shinminato Kittokito Market official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "http://kittokito-ichiba.co.jp/access",
+        "title": "Shinminato Kittokito Market: access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.info-toyama.com/attractions/80032",
+        "title": "Toyama Tourism: Shinminato Kittokito Market",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%B9%8A%E3%81%8D%E3%81%A3%E3%81%A8%E3%81%8D%E3%81%A8%E5%B8%82%E5%A0%B4",
+        "title": "Japanese Wikipedia: 新湊きっときと市場",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "http://kittokito-ichiba.co.jp/",
+          "title": "Shinminato Kittokito Market official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/80032",
+          "title": "Toyama Tourism: Shinminato Kittokito Market",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "http://kittokito-ichiba.co.jp/",
+          "title": "Shinminato Kittokito Market official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "http://kittokito-ichiba.co.jp/access",
+          "title": "Shinminato Kittokito Market: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/80032",
+          "title": "Toyama Tourism: Shinminato Kittokito Market",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "http://kittokito-ichiba.co.jp/",
+          "title": "Shinminato Kittokito Market official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/80032",
+          "title": "Toyama Tourism: Shinminato Kittokito Market",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "http://kittokito-ichiba.co.jp/",
+          "title": "Shinminato Kittokito Market official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/80032",
+          "title": "Toyama Tourism: Shinminato Kittokito Market",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/80032",
+          "title": "Toyama Tourism: Shinminato Kittokito Market map coordinates",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "http://kittokito-ichiba.co.jp/access",
+          "title": "Shinminato Kittokito Market: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.info-toyama.com/attractions/80032",
+          "title": "Toyama Tourism: Shinminato Kittokito Market",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

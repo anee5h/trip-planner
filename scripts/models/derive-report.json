@@ -1962,20 +1962,62 @@
   ],
   "historyNote": "Migration evidence from applies before the KAI-89 final correction pass was overwritten by a zero-change apply; preserved evidence starts at the first non-zero apply after this fix.",
   "lastApplied": {
-    "at": "2026-12-16T15:03",
-    "changeCount": 1,
+    "at": "2026-12-16T15:56",
+    "changeCount": 8,
     "byModel": [
       [
-        "comfort-model-v1",
-        1
+        "score-rubric-v2",
+        8
       ]
     ],
     "sample": [
       {
-        "id": "omicho-market",
-        "model": "comfort-model-v1",
+        "id": "fugan-canal-kansui-park",
+        "model": "score-rubric-v2",
         "action": "set",
-        "reason": "derived from indoorPercent=40, kind='market', walkingMin=45"
+        "reason": "estimated rubric score 7.1"
+      },
+      {
+        "id": "toyama-prefectural-museum-of-art-and-design",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.8"
+      },
+      {
+        "id": "toyama-city-folkcraft-village",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.2"
+      },
+      {
+        "id": "zuiryu-ji-takaoka",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 8.2"
+      },
+      {
+        "id": "kanayamachi-casting-district",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.1"
+      },
+      {
+        "id": "himi-banya-gai",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.2"
+      },
+      {
+        "id": "hotaruika-museum",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.1"
+      },
+      {
+        "id": "shinminato-kittokito-market",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.2"
       }
     ]
   }

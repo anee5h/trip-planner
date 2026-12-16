@@ -3,7 +3,7 @@
   "name": "Toyama City",
   "nameJa": "富山市",
   "kind": "city",
-  "role": "standalone",
+  "role": "hub",
   "placeType": "destination",
   "prefecture": "Toyama",
   "region": "Chubu",
@@ -29,7 +29,7 @@
   },
   "ratingsSchemaVersion": 2,
   "recommendedVisitHours": {
-    "min": 5,
+    "min": 6,
     "max": 12
   },
   "seasonMetadata": {
@@ -42,7 +42,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance standard, 0 children, metro=false"
+    "basis": "hub exploration window: importance standard, 4 children, metro=false"
   },
   "walkingMin": 240,
   "walkingIntensity": "medium",
@@ -67,7 +67,22 @@
     "Watch the sunset over Toyama Bay"
   ],
   "collections": [],
-  "relationships": {},
+  "relationships": {
+    "featuredDestinationIds": [
+      "toyama-glass-art-museum",
+      "fugan-canal-kansui-park",
+      "toyama-prefectural-museum-of-art-and-design",
+      "toyama-city-folkcraft-village"
+    ],
+    "nearbyDestinationIds": [
+      "toyama-alpine",
+      "kurobe-gorge",
+      "takaoka",
+      "himi",
+      "ainokura-gassho-village",
+      "suganuma-gassho-village"
+    ]
+  },
   "imageMetadata": {
     "source": "Wikimedia Commons / Wikipedia",
     "license": "CC-BY-SA / Public Domain",
