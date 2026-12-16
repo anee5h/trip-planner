@@ -990,6 +990,23 @@ const japaneseLabels: Record<string, string> = {
   akita: "秋田",
   sendai: "仙台",
   tochigi: "栃木",
+  Springs: "湧水",
+  "Village Walk": "集落散策",
+  "World Heritage Site": "世界遺産",
+  "Oshino Hakkai": "忍野八海",
+  "Oshino-Hakkai": "忍野八海",
+  "Mount Fuji": "富士山",
+  Lakeside: "湖畔",
+  "Flower Garden": "花園",
+  "Oishi Park": "大石公園",
+  "Ōishi Park": "大石公園",
+  Kawaguchiko: "河口湖",
+  Lavender: "ラベンダー",
+  Kochia: "コキア",
+  "Fuji-Q Highland": "富士急ハイランド",
+  Fujiyoshida: "富士吉田",
+  "Roller Coasters": "ジェットコースター",
+  "Thomas Land": "トーマスランド",
 };
 
 export function formatPrefecture(prefecture: string, locale: "en" | "ja") {

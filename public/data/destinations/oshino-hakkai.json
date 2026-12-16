@@ -1,0 +1,319 @@
+{
+  "id": "oshino-hakkai",
+  "name": "Oshino Hakkai",
+  "nameJa": "忍野八海",
+  "aliases": ["Oshino Hakkai Springs", "Oshino-Hakkai", "おしのはっかい"],
+  "prefecture": "Yamanashi",
+  "region": "Chubu",
+  "kind": "nature",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Yamanashi:oshino",
+  "coordinates": {
+    "lat": 35.4603,
+    "lng": 138.8327
+  },
+  "categories": ["Nature", "Springs", "Village Walk", "World Heritage Site"],
+  "tags": [
+    "Oshino Hakkai",
+    "忍野八海",
+    "Oshino-Hakkai",
+    "Yamanashi",
+    "Mount Fuji",
+    "Springs",
+    "World Heritage"
+  ],
+  "description": "Eight spring-fed ponds in Oshino Village, fed by Mount Fuji snowmelt and spring water. A village walk past thatched roofs, waterwheels and clear ponds, with Mount Fuji views; part of the Mount Fuji World Heritage site.",
+  "highlights": [
+    "Eight sacred spring ponds, including Waku Pond",
+    "Thatched-roof village lanes and waterwheels",
+    "Mount Fuji views across the ponds"
+  ],
+  "notes": "Most ponds and village paths are free to visit day and night; night walking is not recommended because there are few streetlights. Sokonashi Pond is inside the Harunoki-bayashi Museum (09:00–17:00; ¥300 adult, ¥150 child, ¥100 preschool; closed days vary) and private parking lots charge separately. Fujikyu Bus runs from Fujisan Station to the Oshino Hakkai stop (about 25 minutes; the stop is about 3 minutes on foot), and direct highway buses from Shinjuku also stop at Oshino Hakkai.",
+  "notesJa": "池と集落の散策は基本的に無料で、時間制限なく見学できます（夜間は街灯が少ないため散策は控えめに）。底抜池は「榛の木林資料館」の敷地内にあり、開館時間9:00〜17:00、入館料は大人300円・小学生以下150円・幼児100円です（休館日は資料館により異なります）。周辺の駐車場は民間の有料駐車場をご利用ください。富士山駅から富士急バスで「忍野八海」バス停下車、徒歩約3分です。",
+  "reservation": "No reservation required; buses and private parking operate without booking.",
+  "reservationJa": "予約不要（バス・民間駐車場は当日利用）。",
+  "parking": "No village-operated free lot; use private paid parking around Oshino Hakkai (fees vary by lot).",
+  "parkingJa": "村営の無料駐車場はありません。忍野八海周辺の民間有料駐車場をご利用ください（料金は各駐車場により異なります）。",
+  "openingHours": "Open access (natural landscape); Sokonashi Pond follows the Harunoki-bayashi Museum's hours and requires museum admission.",
+  "openingHoursJa": "自然景観のため常時見学可能。底抜池は榛の木林資料館の開館時間に従い、入館料が必要です。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.vill.oshino.lg.jp/page/1631.html"
+  },
+  "content": {
+    "en": {
+      "name": "Oshino Hakkai",
+      "description": "Eight spring-fed ponds in Oshino Village, fed by Mount Fuji snowmelt and spring water. A village walk past thatched roofs, waterwheels and clear ponds, with Mount Fuji views; part of the Mount Fuji World Heritage site.",
+      "highlights": [
+        "Eight sacred spring ponds, including Waku Pond",
+        "Thatched-roof village lanes and waterwheels",
+        "Mount Fuji views across the ponds"
+      ],
+      "notes": "Most ponds and village paths are free to visit day and night; night walking is not recommended because there are few streetlights. Sokonashi Pond is inside the Harunoki-bayashi Museum (09:00–17:00; ¥300 adult, ¥150 child, ¥100 preschool; closed days vary) and private parking lots charge separately. Fujikyu Bus runs from Fujisan Station to the Oshino Hakkai stop (about 25 minutes; the stop is about 3 minutes on foot), and direct highway buses from Shinjuku also stop at Oshino Hakkai.",
+      "reservation": "No reservation required; buses and private parking operate without booking.",
+      "parking": "No village-operated free lot; use private paid parking around Oshino Hakkai (fees vary by lot).",
+      "openingHours": "Open access (natural landscape); Sokonashi Pond follows the Harunoki-bayashi Museum's hours and requires museum admission."
+    },
+    "ja": {
+      "name": "忍野八海",
+      "description": "富士山の伏流水が湧き出す八つの池がある忍野村の集落。茅葺き屋根の家並みや水車、澄んだ池と富士山の眺めを楽しめる散策地で、世界文化遺産「富士山」の構成資産の一つです。",
+      "highlights": [
+        "湧池など八つの霊場湧水池",
+        "茅葺き屋根の集落と水車",
+        "池越しに望む富士山"
+      ],
+      "notes": "池と集落の散策は基本的に無料で、時間制限なく見学できます（夜間は街灯が少ないため散策は控えめに）。底抜池は「榛の木林資料館」の敷地内にあり、開館時間9:00〜17:00、入館料は大人300円・小学生以下150円・幼児100円です（休館日は資料館により異なります）。周辺の駐車場は民間の有料駐車場をご利用ください。富士山駅から富士急バスで「忍野八海」バス停下車、徒歩約3分です。",
+      "reservation": "予約不要（バス・民間駐車場は当日利用）。",
+      "parking": "村営の無料駐車場はありません。忍野八海周辺の民間有料駐車場をご利用ください（料金は各駐車場により異なります）。",
+      "openingHours": "自然景観のため常時見学可能。底抜池は榛の木林資料館の開館時間に従い、入館料が必要です。"
+    }
+  },
+  "officialWebsite": "https://www.vill.oshino.lg.jp/site/kanko/1587.html",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Oshino_Hakkai_-_Oshino6878.jpg/1920px-Oshino_Hakkai_-_Oshino6878.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Oshino_Hakkai_-_Oshino6878.jpg/1920px-Oshino_Hakkai_-_Oshino6878.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "lumoplank, CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oshino_Hakkai_-_Oshino6878.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial visit range for walking the central Oshino Hakkai ponds and village paths; Deguchi Pond is a separate drive."
+  },
+  "walkingMin": 90,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for the central pond circuit and village lanes."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 4,
+    "walkingIntensity": 5
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for an outdoor village walk with limited shelter."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.8,
+    "couple": 8.5,
+    "summer": 8.2,
+    "winter": 8,
+    "rain": 6.5,
+    "food": 7.2,
+    "photography": 9.2,
+    "relaxation": 8,
+    "value": 9,
+    "uniqueness": 8.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9,
+    "summer": 7.5,
+    "autumn": 9,
+    "winter": 7.5
+  },
+  "bestMonths": [4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "medium",
+    "basis": "Official Oshino Village and JNTO pages describe year-round springs with seasonal foliage and snow views; this is an editorial seasonal vector."
+  },
+  "status": "published",
+  "addedAt": "2026-12-16",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Oshino Village official FAQ states Oshino Hakkai is a natural landscape open 24 hours for viewing, with no entrance gate per the Oshino Tourism Association Q&A; most ponds and village paths are public. Sokonashi Pond is inside the Harunoki-bayashi Museum grounds with museum admission (¥300 adult, ¥150 child, ¥100 preschool) and 09:00–17:00 museum hours; surrounding private parking is paid and varies by lot. Optional paid components are not included.",
+    "sourceUrls": [
+      "https://www.vill.oshino.lg.jp/page/1631.html",
+      "https://www.vill.oshino.lg.jp/site/kanko/1613.html",
+      "https://oshino-navi.com/archives/news/1868"
+    ],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Sokonashi Pond inside Harunoki-bayashi Museum (adult admission)",
+        "price": 300,
+        "sourceUrl": "https://www.vill.oshino.lg.jp/page/1631.html"
+      },
+      {
+        "name": "Private parking around Oshino Hakkai (fees vary by lot)",
+        "sourceUrl": "https://www.vill.oshino.lg.jp/site/kanko/1613.html"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "other",
+    "detail": "Fujikyu Bus links Fujisan Station to the Oshino Hakkai stop (about 25 minutes per Oshino Village access guidance; the stop is about 3 minutes on foot per Fujikyu Bus), the Fujikko-go loop also serves Oshino Hakkai, and direct highway buses from Shinjuku stop there. Because multiple gateways and bus products apply, a single required local-transport fare is not encoded; the shared origin-aware service returns a rough transit estimate or an unsupported car leg rather than a verified local route."
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "fujiyoshida-city",
+      "fuji-5-lake",
+      "oishi-park",
+      "fuji-q-highland"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-16",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-16",
+    "freshness": "current",
+    "changeSummary": "KAI-514: added Oshino Hakkai with verified EN/JA identity, hours, public-area and optional paid-component scope, access evidence and nearby Fuji-north links.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.vill.oshino.lg.jp/site/kanko/1587.html",
+        "title": "Oshino Village: Oshino Hakkai (World Heritage component)",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.vill.oshino.lg.jp/page/1631.html",
+        "title": "Oshino Village FAQ: Oshino Hakkai hours and Sokonashi Pond admission",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.vill.oshino.lg.jp/site/kanko/1606.html",
+        "title": "Oshino Village access guide",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.vill.oshino.lg.jp/site/kanko/1613.html",
+        "title": "Oshino Village map and parking guidance",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://oshino-navi.com/archives/news/1868",
+        "title": "Oshino Village Tourism Association Q&A",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.japan.travel/en/spot/1327/",
+        "title": "JNTO: Oshino Hakkai",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.wikidata.org/wiki/Q11072216",
+        "title": "Wikidata: Oshino Hakkai coordinates",
+        "accessedAt": "2026-12-16"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.vill.oshino.lg.jp/site/kanko/1587.html",
+          "title": "Oshino Village: Oshino Hakkai (World Heritage component)",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.vill.oshino.lg.jp/page/1631.html",
+          "title": "Oshino Village FAQ: Oshino Hakkai hours and Sokonashi Pond admission",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://www.vill.oshino.lg.jp/site/kanko/1606.html",
+          "title": "Oshino Village access guide",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.vill.oshino.lg.jp/page/1631.html",
+          "title": "Oshino Village FAQ: Oshino Hakkai hours and Sokonashi Pond admission",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.vill.oshino.lg.jp/page/1631.html",
+          "title": "Oshino Village FAQ: Oshino Hakkai hours and Sokonashi Pond admission",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://www.vill.oshino.lg.jp/site/kanko/1613.html",
+          "title": "Oshino Village map and parking guidance",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://www.wikidata.org/wiki/Q11072216",
+          "title": "Wikidata: Oshino Hakkai coordinates",
+          "accessedAt": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 8.8,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-9\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

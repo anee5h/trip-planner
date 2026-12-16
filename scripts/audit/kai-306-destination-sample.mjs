@@ -346,6 +346,52 @@ export function reconstructLedgerState(currentRaw, ledger, manifest) {
   for (const entry of [...entries].reverse()) {
     const index = byId();
     for (const record of [...entry.records].reverse()) {
+      const rootChange = record.changes.find(
+        (change) => change.path.length === 0,
+      );
+      if (rootChange) {
+        assert.equal(
+          record.changes.length,
+          1,
+          `Follow-up ${entry.id}: ${record.id} root record change must be the only change`,
+        );
+        if (!rootChange.beforePresent && rootChange.afterPresent) {
+          const position = data.findIndex((row) => row.id === record.id);
+          assert.ok(
+            position >= 0,
+            `Follow-up ledger record missing: ${record.id}`,
+          );
+          assert.ok(
+            isDeepStrictEqual(data[position], rootChange.after),
+            `Follow-up value mismatch at ${record.id}`,
+          );
+          if (Number.isInteger(rootChange.arrayIndex)) {
+            assert.equal(
+              position,
+              rootChange.arrayIndex,
+              `Follow-up array index mismatch at ${record.id}`,
+            );
+          }
+          data.splice(position, 1);
+          continue;
+        }
+        if (rootChange.beforePresent && !rootChange.afterPresent) {
+          assert.ok(
+            !data.some((row) => row.id === record.id),
+            `Follow-up record already exists: ${record.id}`,
+          );
+          const position = Number.isInteger(rootChange.arrayIndex)
+            ? rootChange.arrayIndex
+            : data.length;
+          assert.ok(
+            position >= 0 && position <= data.length,
+            `Follow-up array index out of range at ${record.id}`,
+          );
+          data.splice(position, 0, structuredClone(rootChange.before));
+          continue;
+        }
+        assert.fail(`Follow-up invalid root change at ${record.id}`);
+      }
       const target = index.get(record.id);
       assert.ok(target, `Follow-up ledger record missing: ${record.id}`);
       for (const change of record.changes) {
@@ -449,6 +495,7 @@ function validateMaintenanceChange(change, label) {
     "beforeParentKeys",
     "afterParentKeys",
     "orderOnly",
+    "arrayIndex",
   ]);
   assert.ok(
     Object.keys(change).every((key) => allowedKeys.has(key)),
@@ -456,7 +503,6 @@ function validateMaintenanceChange(change, label) {
   );
   assert.ok(
     Array.isArray(change.path) &&
-      change.path.length > 0 &&
       change.path.every(
         (segment) =>
           typeof segment === "string" &&
@@ -506,6 +552,33 @@ function validateMaintenanceChange(change, label) {
     );
   }
 
+  if (change.path.length === 0) {
+    assert.ok(
+      change.beforePresent !== change.afterPresent,
+      `${label}: whole-record change must add or remove one record`,
+    );
+    assert.ok(
+      Number.isInteger(change.arrayIndex) && change.arrayIndex >= 0,
+      `${label}: whole-record change requires arrayIndex`,
+    );
+    assert.ok(
+      !hasBeforeParentKeys && !Object.hasOwn(change, "orderOnly"),
+      `${label}: whole-record change cannot carry parent key ordering`,
+    );
+    const recordValue = change.beforePresent ? change.before : change.after;
+    assert.ok(
+      recordValue &&
+        typeof recordValue === "object" &&
+        !Array.isArray(recordValue),
+      `${label}: whole-record change requires a record object`,
+    );
+    return;
+  }
+  assert.ok(
+    !Object.hasOwn(change, "arrayIndex"),
+    `${label}: arrayIndex is only valid on whole-record changes`,
+  );
+
   const presenceOrValueChanged =
     change.beforePresent !== change.afterPresent ||
     !isDeepStrictEqual(change.before, change.after);
@@ -532,6 +605,9 @@ function inverseChange(change) {
     afterPresent: change.beforePresent,
     after: change.before,
   };
+  if (Object.hasOwn(change, "arrayIndex")) {
+    inverse.arrayIndex = change.arrayIndex;
+  }
   if (Object.hasOwn(change, "beforeParentKeys")) {
     inverse.beforeParentKeys = change.afterParentKeys;
     inverse.afterParentKeys = change.beforeParentKeys;
@@ -656,6 +732,19 @@ function validateMaintenanceEntry(entry, label, knownIds) {
         `${label}: duplicate path ${record.id}.${change.path.join(".")}`,
       );
       seenPaths.add(pathKey);
+      if (change.path.length === 0) {
+        assert.equal(
+          record.changes.length,
+          1,
+          `${label}: whole-record change must be the only change for ${record.id}`,
+        );
+        const recordValue = change.beforePresent ? change.before : change.after;
+        assert.equal(
+          recordValue.id,
+          record.id,
+          `${label}: whole-record change id mismatch for ${record.id}`,
+        );
+      }
     }
   }
 }
@@ -812,7 +901,9 @@ export function verifyFollowUps(ledger, manifest, current) {
       const detail = readJson(readFileSync(detailFile, "utf8"), detailFile);
       const canonical = byId.get(record.id);
       const fields = new Set(GENERATED_DETAIL_FIELDS);
-      for (const change of record.changes) fields.add(change.path[0]);
+      for (const change of record.changes) {
+        if (change.path.length) fields.add(change.path[0]);
+      }
       for (const field of fields) {
         const generatedField = GENERATED_DETAIL_FIELDS.includes(field);
         if (!generatedField && !Object.hasOwn(detail, field)) continue;
@@ -894,7 +985,11 @@ export function renderFollowUpMarkdown(ledger, manifest) {
       lines.push("");
       for (const record of entry.records) {
         const changedPaths = record.changes
-          .map((change) => `\`${change.path.join(".")}\``)
+          .map((change) =>
+            change.path.length
+              ? `\`${change.path.join(".")}\``
+              : "`(whole destination record)`",
+          )
           .join(", ");
         lines.push(`### ${record.id}`, "", `- Changed paths: ${changedPaths}.`);
         if (record.note) lines.push(`- Note: ${record.note}`);

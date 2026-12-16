@@ -1,0 +1,296 @@
+{
+  "id": "oishi-park",
+  "name": "Oishi Park",
+  "nameJa": "大石公園",
+  "aliases": ["Ōishi Park", "Oishi-Koen", "おおいしこうえん"],
+  "prefecture": "Yamanashi",
+  "region": "Chubu",
+  "kind": "park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "notable",
+  "municipalityId": "Yamanashi:fujikawaguchiko",
+  "coordinates": {
+    "lat": 35.5232915,
+    "lng": 138.7465298
+  },
+  "categories": ["Nature", "Park", "Lakeside", "Flower Garden"],
+  "tags": [
+    "Oishi Park",
+    "大石公園",
+    "Ōishi Park",
+    "Kawaguchiko",
+    "Mount Fuji",
+    "Lavender",
+    "Kochia"
+  ],
+  "description": "A public lakeside park on the north shore of Lake Kawaguchiko, with open views across the water to Mount Fuji, early-summer lavender, autumn kochia and a roughly 350-metre flower walk.",
+  "highlights": [
+    "Lake Kawaguchiko views of Mount Fuji",
+    "Early-summer lavender and autumn kochia",
+    "Flower-lined lakeside paths"
+  ],
+  "notes": "Park entry is free. Lavender blooms in early summer and kochia turns red in autumn; Fuji views depend on clear weather. Water fountains are off from mid-December to the end of March, and there are no trash bins; wheelchair-accessible toilets are at the adjacent Kawaguchiko Natural Living Center. From Kawaguchiko Station, take the Kawaguchiko Sightseeing Bus Red Line to the Kawaguchiko Natural Living Center (Oishi Park) stop, about 27 minutes. Parking is on site; from January 1, 2027, large buses must use the temporary Oishi Park lot about 3 minutes on foot.",
+  "notesJa": "入園無料。ラベンダーは初夏、コキアは秋に見頃を迎えます（富士山の眺めは天候次第）。水飲み場は12月中旬〜3月末日まで利用できず、ゴミ箱はありません。車いす対応トイレは隣接する河口湖自然生活館をご利用ください。河口湖駅から河口湖周遊バス（レッドライン）で約27分、「河口湖自然生活館（大石公園）」下車すぐ。駐車場は園内にありますが、2027年1月1日より大型バスは大石公園駐車場への進入・駐車が禁止となり、徒歩約3分の大石公園臨時駐車場をご利用ください。",
+  "reservation": "No reservation required; the park is always open.",
+  "reservationJa": "予約不要（公園は常時開放）。",
+  "parking": "Parking on site for regular cars; from January 1, 2027, large buses are banned from the Oishi Park lot and must use the temporary lot about 3 minutes on foot.",
+  "parkingJa": "乗用車用駐車場あり。2027年1月1日より大型バスは大石公園駐車場を利用できず、徒歩約3分の大石公園臨時駐車場へ移動します。",
+  "openingHours": "Always open (public park).",
+  "openingHoursJa": "公園のため常時開放（入園自由）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://fujisan.ne.jp/sightseeing/1652/"
+  },
+  "content": {
+    "en": {
+      "name": "Oishi Park",
+      "description": "A public lakeside park on the north shore of Lake Kawaguchiko, with open views across the water to Mount Fuji, early-summer lavender, autumn kochia and a roughly 350-metre flower walk.",
+      "highlights": [
+        "Lake Kawaguchiko views of Mount Fuji",
+        "Early-summer lavender and autumn kochia",
+        "Flower-lined lakeside paths"
+      ],
+      "notes": "Park entry is free. Lavender blooms in early summer and kochia turns red in autumn; Fuji views depend on clear weather. Water fountains are off from mid-December to the end of March, and there are no trash bins; wheelchair-accessible toilets are at the adjacent Kawaguchiko Natural Living Center. From Kawaguchiko Station, take the Kawaguchiko Sightseeing Bus Red Line to the Kawaguchiko Natural Living Center (Oishi Park) stop, about 27 minutes. Parking is on site; from January 1, 2027, large buses must use the temporary Oishi Park lot about 3 minutes on foot.",
+      "reservation": "No reservation required; the park is always open.",
+      "parking": "Parking on site for regular cars; from January 1, 2027, large buses are banned from the Oishi Park lot and must use the temporary lot about 3 minutes on foot.",
+      "openingHours": "Always open (public park)."
+    },
+    "ja": {
+      "name": "大石公園",
+      "description": "河口湖北岸にある湖畔公園。湖越しに富士山を望み、初夏のラベンダーや秋のコキア、全長約350mの花街道を楽しめます。",
+      "highlights": [
+        "河口湖越しの富士山の眺め",
+        "初夏のラベンダーと秋のコキア",
+        "湖畔の花街道"
+      ],
+      "notes": "入園無料。ラベンダーは初夏、コキアは秋に見頃を迎えます（富士山の眺めは天候次第）。水飲み場は12月中旬〜3月末日まで利用できず、ゴミ箱はありません。車いす対応トイレは隣接する河口湖自然生活館をご利用ください。河口湖駅から河口湖周遊バス（レッドライン）で約27分、「河口湖自然生活館（大石公園）」下車すぐ。駐車場は園内にありますが、2027年1月1日より大型バスは大石公園駐車場への進入・駐車が禁止となり、徒歩約3分の大石公園臨時駐車場をご利用ください。",
+      "reservation": "予約不要（公園は常時開放）。",
+      "parking": "乗用車用駐車場あり。2027年1月1日より大型バスは大石公園駐車場を利用できず、徒歩約3分の大石公園臨時駐車場へ移動します。",
+      "openingHours": "公園のため常時開放（入園自由）。"
+    }
+  },
+  "officialWebsite": "https://www.town.fujikawaguchiko.lg.jp/ka/info.php?if_id=2346",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Mount_Fuji_from_Oishi_Park.jpg/1920px-Mount_Fuji_from_Oishi_Park.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Mount_Fuji_from_Oishi_Park.jpg/1920px-Mount_Fuji_from_Oishi_Park.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Alpsdake, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_from_Oishi_Park.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 0.5,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial short-stop range for the lakeside garden, flower walk and optional visit to the adjacent Kawaguchiko Natural Living Center."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking the lakeside paths and flower walk."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 3,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for an exposed lakeside park; shelter is mainly in the adjacent facility."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.6,
+    "couple": 8.8,
+    "summer": 8.5,
+    "winter": 8,
+    "rain": 5.5,
+    "food": 6,
+    "photography": 9.4,
+    "relaxation": 8.2,
+    "value": 9,
+    "uniqueness": 8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 7,
+    "summer": 8.5,
+    "autumn": 8.5,
+    "winter": 6
+  },
+  "bestMonths": [6, 7, 10],
+  "bestSeason": "Summer & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "medium",
+    "basis": "Fujikawaguchiko Tourism official spot page identifies early-summer lavender and autumn kochia as the seasonal highlights; this is an editorial seasonal vector."
+  },
+  "status": "published",
+  "addedAt": "2026-12-16",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Fujikawaguchiko Town official park page lists Oishi Park as a public urban park; the Fujikawaguchiko Tourism official spot page states 常時開放（公園のため入園自由）— always open with free entry for a public park. There is no single admission ticket; parking and purchases at the adjacent Kawaguchiko Natural Living Center are separate.",
+    "sourceUrls": [
+      "https://www.town.fujikawaguchiko.lg.jp/ka/info.php?if_id=2346",
+      "https://fujisan.ne.jp/sightseeing/1652/"
+    ],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "other",
+    "detail": "Kawaguchiko Station is linked to the Kawaguchiko Natural Living Center (Oishi Park) stop by the Kawaguchiko Sightseeing Bus Red Line (about 27 minutes; roughly every 15 minutes from 9:00 to 17:45, last return 18:27 per the operator timetable reviewed 2026-12-16; single-ride zone fare with an adult 1-Day Pass at ¥1,500). Because the origin gateway varies and the exact single-ride fare is not stored here, a single required local-transport fare is not encoded."
+  },
+  "relationships": {
+    "parentDestinationId": "fujikawaguchiko-town",
+    "nearbyDestinationIds": [
+      "fuji-5-lake",
+      "oshino-hakkai",
+      "fuji-q-highland",
+      "arakurayama-sengen-park-yamanashi"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-16",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-16",
+    "freshness": "current",
+    "changeSummary": "KAI-514: added Oishi Park as a Fujikawaguchiko child with verified public-park scope, seasonal notes, Red Line access evidence, parking notice and nearby Fuji-north links.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.town.fujikawaguchiko.lg.jp/ka/info.php?if_id=2346",
+        "title": "Fujikawaguchiko Town: Oishi Park",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://fujisan.ne.jp/sightseeing/1652/",
+        "title": "Fujikawaguchiko Tourism: Oishi Park",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://fujisan.ne.jp/news/6809/",
+        "title": "Fujikawaguchiko Tourism: large-bus parking notice from January 1, 2027",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://bus.fujikyu.co.jp/fujitour/kawaguchiko/",
+        "title": "Fujikyu Bus: Kawaguchiko sightseeing bus timetable and fares",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.wikidata.org/wiki/Q125680709",
+        "title": "Wikidata: Oishi Park coordinates",
+        "accessedAt": "2026-12-16"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "tourism_board",
+          "url": "https://fujisan.ne.jp/sightseeing/1652/",
+          "title": "Fujikawaguchiko Tourism: Oishi Park",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.town.fujikawaguchiko.lg.jp/ka/info.php?if_id=2346",
+          "title": "Fujikawaguchiko Town: Oishi Park",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://fujisan.ne.jp/news/6809/",
+          "title": "Fujikawaguchiko Tourism: large-bus parking notice from January 1, 2027",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "tourism_board",
+          "url": "https://fujisan.ne.jp/sightseeing/1652/",
+          "title": "Fujikawaguchiko Tourism: Oishi Park",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.town.fujikawaguchiko.lg.jp/ka/info.php?if_id=2346",
+          "title": "Fujikawaguchiko Town: Oishi Park",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://fujisan.ne.jp/sightseeing/1652/",
+          "title": "Fujikawaguchiko Tourism: Oishi Park",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://www.wikidata.org/wiki/Q125680709",
+          "title": "Wikidata: Oishi Park coordinates",
+          "accessedAt": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 6.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}
