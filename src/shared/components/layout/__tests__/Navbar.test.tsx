@@ -134,13 +134,13 @@ afterEach(() => {
   vi.clearAllMocks();
 });
 
-function renderNavbar() {
+function renderNavbar(initialEntries: string[] = ["/"]) {
   host = document.createElement("div");
   document.body.appendChild(host);
   root = createRoot(host);
   act(() => {
     root!.render(
-      <MemoryRouter>
+      <MemoryRouter initialEntries={initialEntries}>
         <Navbar />
       </MemoryRouter>,
     );
@@ -180,6 +180,16 @@ describe("Navbar Component", () => {
     expect(wordmark?.className).toContain("whitespace-nowrap");
     expect(wordmark?.className).toContain("max-[379px]:hidden");
     expect(markFrame?.className).toContain("dark:ring-white/50");
+  });
+
+  it("hides the wordmark on mobile destination details so header actions fit", () => {
+    const node = renderNavbar(["/destinations/kamakura"]);
+    const wordmark = node.querySelector<HTMLElement>(
+      '[data-testid="navbar-brand-wordmark"]',
+    );
+    expect(wordmark?.className).toContain("hidden");
+    expect(wordmark?.className).toContain("md:inline");
+    expect(wordmark?.className).not.toContain("max-[379px]:hidden");
   });
 
   it("renders a left-aligned brand and a prominent guest signup CTA", () => {

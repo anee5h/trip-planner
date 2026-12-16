@@ -378,6 +378,7 @@ export default function Navbar() {
   }, [loading, locale, user]);
 
   const isDestinationsActive = location.pathname.startsWith("/destinations");
+  const isDestinationDetail = /^\/destinations\/[^/]+$/.test(location.pathname);
   const isCollectionsActive = location.pathname.startsWith("/collections");
   const isTripsActive =
     location.pathname.startsWith("/my-trips") ||
@@ -399,7 +400,7 @@ export default function Navbar() {
     >
       <div className="container mx-auto flex h-[52px] w-full items-center gap-2 px-3 md:h-[68px] md:gap-3 md:px-2 lg:gap-4 lg:px-4">
         <div className="flex min-w-0 shrink-0 items-center gap-2">
-          {/^\/destinations\/[^/]+$/.test(location.pathname) && (
+          {isDestinationDetail && (
             <button
               type="button"
               onClick={() =>
@@ -427,7 +428,9 @@ export default function Navbar() {
             </span>
             <span
               data-testid="navbar-brand-wordmark"
-              className="whitespace-nowrap text-base font-extrabold max-[379px]:hidden sm:text-lg md:text-xl"
+              className={`whitespace-nowrap text-base font-extrabold sm:text-lg md:text-xl ${
+                isDestinationDetail ? "hidden md:inline" : "max-[379px]:hidden"
+              }`}
             >
               <span className="text-emerald-700 dark:text-emerald-300">
                 Meguru
