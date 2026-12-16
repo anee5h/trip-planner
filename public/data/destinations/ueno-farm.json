@@ -1,0 +1,347 @@
+{
+  "id": "ueno-farm",
+  "name": "Ueno Farm",
+  "nameJa": "上野ファーム",
+  "aliases": [
+    "上野ファーム",
+    "うえのふぁーむ",
+    "Ueno Farm Garden",
+    "北海道ガーデン 上野ファーム"
+  ],
+  "prefecture": "Hokkaido",
+  "region": "Hokkaido",
+  "kind": "garden",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "notable",
+  "municipalityId": "Hokkaido:asahikawa",
+  "coordinates": {
+    "lat": 43.808333,
+    "lng": 142.48575
+  },
+  "categories": ["Garden", "Nature", "Photography", "Walking"],
+  "tags": [
+    "Ueno Farm",
+    "上野ファーム",
+    "Asahikawa",
+    "Hokkaido",
+    "Garden",
+    "Hokkaido Garden",
+    "Flower Garden",
+    "Mother's Garden"
+  ],
+  "description": "A hillside garden in Asahikawa's Nagayama district, started by a farming family around its rice fields and now known for its 'Hokkaido Garden' style of hardy perennials, winding paths and seasonal flower borders at the foot of Mt. Ite-yama.",
+  "highlights": [
+    "Hillside 'Hokkaido Garden' with hardy perennials and winding paths around a former farm",
+    "Seasonal garden opening from late April to mid-October, with peak summer blooms",
+    "Garden shop and NAYA Cafe on site (cafe closed outside the garden season)"
+  ],
+  "notes": "The garden is seasonal: the 2026 season has ended, and the official homepage notice gives the next garden opening period as April 23 to October 17 (2027); hours are 10:00–17:00 during the opening period and the garden is closed in winter. General adult admission is ¥1,200 (junior high school students ¥500; elementary school and younger free; high school students pay the adult rate); groups of 10 or more receive a discount, an annual garden passport is ¥1,500, and advance online e-tickets are discounted (they do not replace the on-site ordinary price). The garden is open daily during its season; NAYA Cafe keeps the same seasonal dates. From JR Asahikawa Station, Dohoku Bus route 69 (Ueno Farm line) runs only three services a day during the garden season to the Ueno Farm stop, and the nearest city bus stop from the station is Ichijo 8-chome (stop 18 near Feel); the official access page warns that buses are few and recommends checking the return timetable in advance. No bus fare or walking time is listed on the official access page. Pets are not allowed except assistance dogs, and drone photography is prohibited.",
+  "notesJa": "庭は季節営業です。2026年度の営業は終了し、公式ホームページのお知らせでは次回の公開期間は4月23日〜10月17日（2027年）と案内されています。公開期間中の時間は10:00〜17:00で、冬期は休園します。一般大人入園料は1,200円（中学生500円、小学生以下無料、高校生以上は大人料金）。10名以上は団体割引、年間ガーデンパスポートは1,500円、前売り電子チケットは割引価格で購入できます（当日料金の代替ではありません）。公開期間中は無休で、NAYAカフェも同じ季節営業です。JR旭川駅から道北バス69番「上野ファーム線」が公開期間中に1日3本だけ上野ファーム停留所まで運行し、駅に近い市街地の停留所は1条8丁目（フィール前・18番のりば）です。公式アクセスページは本数が少ないため帰りの時刻を事前に確認するよう注意しており、バス運賃や徒歩時間の記載はありません。盲導犬・介助犬を除きペットの入園はできず、ドローン撮影も禁止されています。",
+  "openingHours": "Garden open 10:00–17:00 during its seasonal opening period; closed outside the season. The 2026 season has ended; the official homepage notice gives the next season as April 23–October 17 (2027); check the official site for current dates and hours.",
+  "openingHoursJa": "公開期間中は10:00〜17:00、期間外は休園。2026年度の営業は終了し、公式ホームページでは次回の公開期間を4月23日〜10月17日（2027年）と案内しています。最新の日程・時間は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://uenofarm.net/home/"
+  },
+  "content": {
+    "en": {
+      "name": "Ueno Farm",
+      "description": "A hillside garden in Asahikawa's Nagayama district, started by a farming family around its rice fields and now known for its 'Hokkaido Garden' style of hardy perennials, winding paths and seasonal flower borders at the foot of Mt. Ite-yama.",
+      "highlights": [
+        "Hillside 'Hokkaido Garden' with hardy perennials and winding paths around a former farm",
+        "Seasonal garden opening from late April to mid-October, with peak summer blooms",
+        "Garden shop and NAYA Cafe on site (cafe closed outside the garden season)"
+      ],
+      "notes": "The garden is seasonal: the 2026 season has ended, and the official homepage notice gives the next garden opening period as April 23 to October 17 (2027); hours are 10:00–17:00 during the opening period and the garden is closed in winter. General adult admission is ¥1,200 (junior high school students ¥500; elementary school and younger free; high school students pay the adult rate); groups of 10 or more receive a discount, an annual garden passport is ¥1,500, and advance online e-tickets are discounted (they do not replace the on-site ordinary price). The garden is open daily during its season; NAYA Cafe keeps the same seasonal dates. From JR Asahikawa Station, Dohoku Bus route 69 (Ueno Farm line) runs only three services a day during the garden season to the Ueno Farm stop, and the nearest city bus stop from the station is Ichijo 8-chome (stop 18 near Feel); the official access page warns that buses are few and recommends checking the return timetable in advance. No bus fare or walking time is listed on the official access page. Pets are not allowed except assistance dogs, and drone photography is prohibited.",
+      "openingHours": "Garden open 10:00–17:00 during its seasonal opening period; closed outside the season. The 2026 season has ended; the official homepage notice gives the next season as April 23–October 17 (2027); check the official site for current dates and hours."
+    },
+    "ja": {
+      "name": "上野ファーム",
+      "description": "旭川市永山町の射的山のふもとにある丘陵の庭園。米農家から始まった庭で、宿根草を中心とした「北海道ガーデン」のスタイルと、季節の花が咲く曲がりくねった小道が魅力です。",
+      "highlights": [
+        "かつての農場を生かした、宿根草と小道が続く丘陵の「北海道ガーデン」",
+        "4月下旬〜10月中旬の季節公開で、夏に見ごろを迎える花々",
+        "ガーデンショップとNAYAカフェを併設（カフェは庭の季節営業に合わせて営業）"
+      ],
+      "notes": "庭は季節営業です。2026年度の営業は終了し、公式ホームページのお知らせでは次回の公開期間は4月23日〜10月17日（2027年）と案内されています。公開期間中の時間は10:00〜17:00で、冬期は休園します。一般大人入園料は1,200円（中学生500円、小学生以下無料、高校生以上は大人料金）。10名以上は団体割引、年間ガーデンパスポートは1,500円、前売り電子チケットは割引価格で購入できます（当日料金の代替ではありません）。公開期間中は無休で、NAYAカフェも同じ季節営業です。JR旭川駅から道北バス69番「上野ファーム線」が公開期間中に1日3本だけ上野ファーム停留所まで運行し、駅に近い市街地の停留所は1条8丁目（フィール前・18番のりば）です。公式アクセスページは本数が少ないため帰りの時刻を事前に確認するよう注意しており、バス運賃や徒歩時間の記載はありません。盲導犬・介助犬を除きペットの入園はできず、ドローン撮影も禁止されています。",
+      "openingHours": "公開期間中は10:00〜17:00、期間外は休園。2026年度の営業は終了し、公式ホームページでは次回の公開期間を4月23日〜10月17日（2027年）と案内しています。最新の日程・時間は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://uenofarm.net/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Ueno_Farm_%2818875643704%29.jpg/1280px-Ueno_Farm_%2818875643704%29.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Ueno_Farm_%2818875643704%29.jpg/1280px-Ueno_Farm_%2818875643704%29.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "attribution": "Nao Iizuka, CC BY 2.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ueno_Farm_(18875643704).jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for walking the garden paths, garden shop and cafe."
+  },
+  "walkingMin": 60,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for strolling the hillside garden paths."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 4,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for an exposed hillside garden with a cafe and shop but mostly outdoor paths."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 9.1,
+    "summer": 9.2,
+    "winter": 5,
+    "rain": 5.8,
+    "food": 7.7,
+    "photography": 9.2,
+    "relaxation": 8.9,
+    "value": 8.6,
+    "uniqueness": 8.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.4,
+    "summer": 9.6,
+    "autumn": 8.2,
+    "winter": 2.5
+  },
+  "bestMonths": [6, 7, 8, 9],
+  "bestSeason": "Summer",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Seasonal garden open late April to mid-October, with peak summer blooms; closed in winter."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 1200,
+      "max": 1200
+    },
+    "scope": "general_entry",
+    "basis": "Official Ueno Farm garden guidance lists ordinary adult admission at ¥1,200 (high school students and older at the adult rate; junior high school ¥500; elementary school and younger free); group discount adult ¥1,000 for groups of 10 or more; advance online e-ticket adult ¥1,080 is a separate pre-purchase option. The garden is seasonal and the 2026 season has ended; this is the posted 2026 ordinary price, so confirm the next season's rate before visiting.",
+    "sourceUrls": [
+      "https://uenofarm.net/%E5%96%B6%E6%A5%AD%E6%A1%88%E5%86%85/",
+      "https://uenofarm.net/home/",
+      "https://uenofarm.net/%E5%89%8D%E5%A3%B2%E3%82%8A%E9%9B%BB%E5%AD%90%E3%83%81%E3%82%B1%E3%83%83%E3%83%88/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 6
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "other",
+    "detail": "From JR Asahikawa Station, Dohoku Bus route 69 (Ueno Farm line) runs three services a day during the garden season to the Ueno Farm stop; the nearest city bus stop from the station is Ichijo 8-chome (stop 18 near Feel). The official access page warns that buses are few and to check return times in advance, and it does not state bus fares or walking time, so no numeric local-transport fact is stored.",
+    "sourceUrls": ["https://uenofarm.net/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/"]
+  },
+  "relationships": {
+    "parentDestinationId": "asahikawa-city",
+    "nearbyDestinationIds": [
+      "asahikawa-city",
+      "asahiyama-zoo",
+      "biei-town",
+      "blue-pond"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-522: added Ueno Farm as an Asahikawa City seasonal garden with verified hours, opening-season notice, ordinary adult admission, separate advance tickets and bus access caveats.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://uenofarm.net/",
+        "title": "Ueno Farm official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://uenofarm.net/home/",
+        "title": "Ueno Farm: homepage and next-season notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://uenofarm.net/%E5%96%B6%E6%A5%AD%E6%A1%88%E5%86%85/",
+        "title": "Ueno Farm: garden business guide (hours and admission)",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://uenofarm.net/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/",
+        "title": "Ueno Farm: access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://uenofarm.net/%E5%89%8D%E5%A3%B2%E3%82%8A%E9%9B%BB%E5%AD%90%E3%83%81%E3%82%B1%E3%83%83%E3%83%88/",
+        "title": "Ueno Farm: advance e-tickets",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://uenofarm.net/%E4%B8%8A%E9%87%8E%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%81%AE%E5%BA%AD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6new/",
+        "title": "Ueno Farm: about the garden",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0",
+        "title": "Japanese Wikipedia: 上野ファーム",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Ueno_Farm_(18875643704).jpg",
+        "title": "Wikimedia Commons: Ueno Farm",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://uenofarm.net/%E4%B8%8A%E9%87%8E%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%81%AE%E5%BA%AD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6new/",
+          "title": "Ueno Farm: about the garden",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uenofarm.net/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/",
+          "title": "Ueno Farm: access",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://uenofarm.net/home/",
+          "title": "Ueno Farm: homepage and next-season notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uenofarm.net/%E5%96%B6%E6%A5%AD%E6%A1%88%E5%86%85/",
+          "title": "Ueno Farm: garden business guide (hours and admission)",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uenofarm.net/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/",
+          "title": "Ueno Farm: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uenofarm.net/%E5%89%8D%E5%A3%B2%E3%82%8A%E9%9B%BB%E5%AD%90%E3%83%81%E3%82%B1%E3%83%83%E3%83%88/",
+          "title": "Ueno Farm: advance e-tickets",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://uenofarm.net/home/",
+          "title": "Ueno Farm: homepage and next-season notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uenofarm.net/%E5%96%B6%E6%A5%AD%E6%A1%88%E5%86%85/",
+          "title": "Ueno Farm: garden business guide (hours and admission)",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://uenofarm.net/%E5%96%B6%E6%A5%AD%E6%A1%88%E5%86%85/",
+          "title": "Ueno Farm: garden business guide (hours and admission)",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://uenofarm.net/%E5%89%8D%E5%A3%B2%E3%82%8A%E9%9B%BB%E5%AD%90%E3%83%81%E3%82%B1%E3%83%83%E3%83%88/",
+          "title": "Ueno Farm: advance e-tickets",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://uenofarm.net/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/",
+          "title": "Ueno Farm: access (address and map)",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://uenofarm.net/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/",
+          "title": "Ueno Farm: access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 6.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

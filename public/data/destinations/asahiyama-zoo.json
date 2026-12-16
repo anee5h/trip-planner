@@ -1,0 +1,385 @@
+{
+  "id": "asahiyama-zoo",
+  "name": "Asahiyama Zoo",
+  "nameJa": "旭山動物園",
+  "aliases": [
+    "旭山動物園",
+    "あさひやまどうぶつえん",
+    "Asahiyama Dobutsuen",
+    "Asahikawa City Asahiyama Zoo",
+    "旭川市旭山動物園"
+  ],
+  "prefecture": "Hokkaido",
+  "region": "Hokkaido",
+  "kind": "zoo",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Hokkaido:asahikawa",
+  "coordinates": {
+    "lat": 43.768051,
+    "lng": 142.479782
+  },
+  "categories": ["Zoo", "Family", "Nature", "Photography", "Winter"],
+  "tags": [
+    "Asahiyama Zoo",
+    "旭山動物園",
+    "Asahikawa",
+    "Hokkaido",
+    "Zoo",
+    "Penguin",
+    "Polar Bear",
+    "Family",
+    "Winter"
+  ],
+  "description": "Japan's northernmost zoo, set on the hills of Asahikawa and known for close-up behavioural exhibits such as the winter penguin walk, polar bears and seals seen through transparent tunnels.",
+  "highlights": [
+    "Winter penguin walk and close-up exhibits for polar bears, seals and red pandas",
+    "Seasonal hours: 09:30–17:15 in summer and 10:30–15:30 in winter (last entry 30 minutes before closing)",
+    "About 40 minutes by direct bus from JR Asahikawa Station bus stop 6"
+  ],
+  "notes": "Opening hours vary by season. For the posted 2026–27 schedule the zoo is open 10:30–15:30 (last entry 15:00) from January 2 to April 7 and from November 11 to December 29, and 09:30–17:15 (last entry 16:00) from April 29 to October 15 and 09:30–16:30 from October 16 to November 3; it is closed December 30–January 1 and during the spring changeover (check the current opening calendar). Special evening openings are scheduled around February and mid-August; check current dates. General adult admission is ¥1,000 (junior high school and younger free); a revision to ¥1,400 for adults is scheduled from April 29, 2029. From JR Asahikawa Station bus stop 6, Asahikawa Electric Railway route 41/47 buses take about 40 minutes to the zoo and cost ¥670 one way for adults (¥340 for children, revised September 1, 2026), roughly every 30 minutes. On the posted 2026–27 winter timetable the last zoo-to-station bus departs at 16:10 and service is less frequent than summer, so check the current timetable for the return trip. Winter paths can be icy and snowy, some outdoor areas close in winter, and the west gate paid parking is free during the winter opening season. Free parking is available at the main and east gates.",
+  "notesJa": "開園時間は季節により異なります。2026〜27年度の案内では、1月2日〜4月7日と11月11日〜12月29日は10:30〜15:30（最終入園15:00）、4月29日〜10月15日は9:30〜17:15（最終入園16:00）、10月16日〜11月3日は9:30〜16:30（最終入園16:00）です。12月30日〜1月1日と春の入れ替え期間は休園します（最新の開園カレンダーを確認）。2月と8月中旬前後には特別開園が予定される年があるため日程を確認してください。一般入園料は大人1,000円（中学生以下無料）で、2029年4月29日から大人1,400円に改定予定です。JR旭川駅前バス乗り場6番から旭川電気軌道41・47番線で約40分、大人片道670円（小児340円、2026年9月1日改定）、おおむね30分間隔です。2026〜27年度冬期時刻表の動物園発最終便は16:10で夏期より本数が少ないため、帰りの便を最新時刻表で確認してください。冬は園内が凍結・積雪しやすく、一部の屋外広場は閉鎖されます。冬期開園中は西門有料駐車場が無料で、正門・東門の無料駐車場もあります。",
+  "parking": "Free on-site parking at the main gate (about 200 cars) and east gate (about 300 cars); private free and paid lots around the main and west gates total about 1,100 cars, with paid lots capped at ¥500 per day. The west gate paid lot is free during the winter opening season (November 11–April 7).",
+  "parkingJa": "正門約200台・東門約300台の無料駐車場あり。正門・西門周辺の民間無料・有料駐車場は合わせて約1,100台（有料は1日上限500円）。冬期開園期間（11月11日〜4月7日）は西門有料駐車場が無料です。",
+  "openingHours": "Winter 10:30–15:30 (last entry 15:00); summer 09:30–17:15 (last entry 16:00); October 16–November 3 09:30–16:30 (last entry 16:00). Closed December 30–January 1 and seasonal changeover days; check the official opening calendar. Special evening openings vary by year.",
+  "openingHoursJa": "冬期10:30〜15:30（最終入園15:00）、夏期9:30〜17:15（最終入園16:00）、10月16日〜11月3日は9:30〜16:30（最終入園16:00）。12月30日〜1月1日と季節の入れ替え期間は休園。最新の開園カレンダーを確認してください。特別開園の日程は年により異なります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/event/event.html"
+  },
+  "content": {
+    "en": {
+      "name": "Asahiyama Zoo",
+      "description": "Japan's northernmost zoo, set on the hills of Asahikawa and known for close-up behavioural exhibits such as the winter penguin walk, polar bears and seals seen through transparent tunnels.",
+      "highlights": [
+        "Winter penguin walk and close-up exhibits for polar bears, seals and red pandas",
+        "Seasonal hours: 09:30–17:15 in summer and 10:30–15:30 in winter (last entry 30 minutes before closing)",
+        "About 40 minutes by direct bus from JR Asahikawa Station bus stop 6"
+      ],
+      "notes": "Opening hours vary by season. For the posted 2026–27 schedule the zoo is open 10:30–15:30 (last entry 15:00) from January 2 to April 7 and from November 11 to December 29, and 09:30–17:15 (last entry 16:00) from April 29 to October 15 and 09:30–16:30 from October 16 to November 3; it is closed December 30–January 1 and during the spring changeover (check the current opening calendar). Special evening openings are scheduled around February and mid-August; check current dates. General adult admission is ¥1,000 (junior high school and younger free); a revision to ¥1,400 for adults is scheduled from April 29, 2029. From JR Asahikawa Station bus stop 6, Asahikawa Electric Railway route 41/47 buses take about 40 minutes to the zoo and cost ¥670 one way for adults (¥340 for children, revised September 1, 2026), roughly every 30 minutes. On the posted 2026–27 winter timetable the last zoo-to-station bus departs at 16:10 and service is less frequent than summer, so check the current timetable for the return trip. Winter paths can be icy and snowy, some outdoor areas close in winter, and the west gate paid parking is free during the winter opening season. Free parking is available at the main and east gates.",
+      "parking": "Free on-site parking at the main gate (about 200 cars) and east gate (about 300 cars); private free and paid lots around the main and west gates total about 1,100 cars, with paid lots capped at ¥500 per day. The west gate paid lot is free during the winter opening season (November 11–April 7).",
+      "openingHours": "Winter 10:30–15:30 (last entry 15:00); summer 09:30–17:15 (last entry 16:00); October 16–November 3 09:30–16:30 (last entry 16:00). Closed December 30–January 1 and seasonal changeover days; check the official opening calendar. Special evening openings vary by year."
+    },
+    "ja": {
+      "name": "旭山動物園",
+      "description": "旭川の丘に位置する日本最北の動物園。冬のペンギンの散歩や、ホッキョクグマ・アザラシを間近で見られる透明トンネルなど、動物の行動を引き出す展示で知られています。",
+      "highlights": [
+        "冬のペンギンの散歩と、ホッキョクグマ・アザラシ・レッサーパンダなどの近接展示",
+        "季節ごとの開園時間は夏期9:30〜17:15、冬期10:30〜15:30（最終入園は閉園30分前）",
+        "JR旭川駅前バス乗り場6番から直行バスで約40分"
+      ],
+      "notes": "開園時間は季節により異なります。2026〜27年度の案内では、1月2日〜4月7日と11月11日〜12月29日は10:30〜15:30（最終入園15:00）、4月29日〜10月15日は9:30〜17:15（最終入園16:00）、10月16日〜11月3日は9:30〜16:30（最終入園16:00）です。12月30日〜1月1日と春の入れ替え期間は休園します（最新の開園カレンダーを確認）。2月と8月中旬前後には特別開園が予定される年があるため日程を確認してください。一般入園料は大人1,000円（中学生以下無料）で、2029年4月29日から大人1,400円に改定予定です。JR旭川駅前バス乗り場6番から旭川電気軌道41・47番線で約40分、大人片道670円（小児340円、2026年9月1日改定）、おおむね30分間隔です。2026〜27年度冬期時刻表の動物園発最終便は16:10で夏期より本数が少ないため、帰りの便を最新時刻表で確認してください。冬は園内が凍結・積雪しやすく、一部の屋外広場は閉鎖されます。冬期開園中は西門有料駐車場が無料で、正門・東門の無料駐車場もあります。",
+      "parking": "正門約200台・東門約300台の無料駐車場あり。正門・西門周辺の民間無料・有料駐車場は合わせて約1,100台（有料は1日上限500円）。冬期開園期間（11月11日〜4月7日）は西門有料駐車場が無料です。",
+      "openingHours": "冬期10:30〜15:30（最終入園15:00）、夏期9:30〜17:15（最終入園16:00）、10月16日〜11月3日は9:30〜16:30（最終入園16:00）。12月30日〜1月1日と季節の入れ替え期間は休園。最新の開園カレンダーを確認してください。特別開園の日程は年により異なります。"
+    }
+  },
+  "officialWebsite": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Asahiyama_zoo_entrance.jpg/1280px-Asahiyama_zoo_entrance.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Asahiyama_zoo_entrance.jpg/1280px-Asahiyama_zoo_entrance.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "欅 (Keyaki), CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asahiyama_zoo_entrance.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 3,
+    "max": 5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for viewing the main animal houses and shows; winter visits are shorter because the zoo closes at 15:30."
+  },
+  "walkingMin": 180,
+  "walkingIntensity": "high",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking between animal houses across the hillside zoo grounds."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 5,
+    "walkingIntensity": 6
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for a large outdoor hillside zoo with several indoor houses but long walks between exhibits."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 9.2,
+    "couple": 9,
+    "summer": 8.9,
+    "winter": 9.4,
+    "rain": 6.9,
+    "food": 7.6,
+    "photography": 9.3,
+    "relaxation": 8.5,
+    "value": 9,
+    "uniqueness": 9.4
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.8,
+    "summer": 9.1,
+    "autumn": 8.9,
+    "winter": 9.2
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Open year-round on a seasonal schedule; winter offers the penguin walk and snow scenes, while late spring and summer bring young animals and longer hours."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 1000,
+      "max": 1000
+    },
+    "scope": "general_entry",
+    "basis": "Official Asahiyama Zoo admission page: ordinary adult one-time admission ¥1,000; junior high school students and younger free. A scheduled revision raises adult admission to ¥1,400 from April 29, 2029. Web/convenience tickets, annual passport (¥1,400) and group rates are separate products.",
+    "sourceUrls": [
+      "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d052849.html",
+      "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d084291.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_required_access",
+    "access": "bus",
+    "fare": [670, 670],
+    "fareBasis": "one_way",
+    "coverage": "all_required_access",
+    "segmentNotes": "JR Asahikawa Station bus stop 6 to Asahiyama Zoo via Asahikawa Electric Railway route 41/47, about 40 minutes; child one-way fare ¥340.",
+    "basis": "Official zoo access page and Asahikawa Electric Railway 2026–27 winter timetable state route 41/47 buses from JR Asahikawa Station bus stop 6 take about 40 minutes to Asahiyama Zoo and cost ¥670 one way for adults (¥340 for children, revised September 1, 2026); buses run roughly every 30 minutes. The posted winter timetable's last zoo departure is 16:10.",
+    "sourceUrls": [
+      "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d053767.html",
+      "https://www.asahikawa-denkikidou.jp/schedule/zoo-airport-timetable/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "asahikawa-city",
+    "nearbyDestinationIds": [
+      "asahikawa-city",
+      "ueno-farm",
+      "biei-town",
+      "blue-pond"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-522: added Asahiyama Zoo as an Asahikawa City family/zoo sight with verified seasonal hours, current adult admission, bus fare/access and winter return caveats.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/",
+        "title": "Asahikawa City: Asahiyama Zoo official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d052849.html",
+        "title": "Asahiyama Zoo: opening periods, admission and tickets",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d053767.html",
+        "title": "Asahiyama Zoo: access and parking",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/event/event.html",
+        "title": "Asahiyama Zoo: event and opening calendar",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d082799.html",
+        "title": "Asahiyama Zoo: 2026 winter opening notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d084291.html",
+        "title": "Asahiyama Zoo: scheduled admission revision notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.asahikawa-denkikidou.jp/schedule/zoo-airport-timetable/",
+        "title": "Asahikawa Electric Railway: JR Asahikawa Station–Asahiyama Zoo timetable",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%97%AD%E5%B7%9D%E5%B8%82%E6%97%AD%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92",
+        "title": "Japanese Wikipedia: 旭川市旭山動物園",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Asahiyama_zoo_entrance.jpg",
+        "title": "Wikimedia Commons: Asahiyama Zoo entrance",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/",
+          "title": "Asahikawa City: Asahiyama Zoo official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d082799.html",
+          "title": "Asahiyama Zoo: 2026 winter opening notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d052849.html",
+          "title": "Asahiyama Zoo: opening periods, admission and tickets",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d053767.html",
+          "title": "Asahiyama Zoo: access and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/event/event.html",
+          "title": "Asahiyama Zoo: event and opening calendar",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d082799.html",
+          "title": "Asahiyama Zoo: 2026 winter opening notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d084291.html",
+          "title": "Asahiyama Zoo: scheduled admission revision notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.asahikawa-denkikidou.jp/schedule/zoo-airport-timetable/",
+          "title": "Asahikawa Electric Railway: JR Asahikawa Station–Asahiyama Zoo timetable",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/event/event.html",
+          "title": "Asahiyama Zoo: event and opening calendar",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d082799.html",
+          "title": "Asahiyama Zoo: 2026 winter opening notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d052849.html",
+          "title": "Asahiyama Zoo: opening periods, admission and tickets",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d084291.html",
+          "title": "Asahiyama Zoo: scheduled admission revision notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d053767.html",
+          "title": "Asahiyama Zoo: access (location)",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/generalinformation/d053767.html",
+          "title": "Asahiyama Zoo: access and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.asahikawa-denkikidou.jp/schedule/zoo-airport-timetable/",
+          "title": "Asahikawa Electric Railway: JR Asahikawa Station–Asahiyama Zoo timetable",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}
