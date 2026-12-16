@@ -1,5 +1,11 @@
 import type { Destination } from "@/shared/types/destination";
-import { toCanonicalPlace } from "@/shared/services/place/PlaceCatalog";
+import {
+  getFullPlaces,
+  getLoadedLitePlaces,
+  hasLoadedFullIndex,
+  hasLoadedLiteIndex,
+  toCanonicalPlace,
+} from "@/shared/services/place/PlaceCatalog";
 import { getDistance } from "@/shared/utils/distance";
 
 const RELATIONSHIP_INDEX_URL = "/data/destination-relationships.json";
@@ -82,10 +88,17 @@ export function resetRelationshipIndexForTests(): void {
 export class DestinationRelationshipService {
   private static byIdMap: Map<string, Destination> | null = null;
   private static childrenByParentMap: Map<string, Destination[]> | null = null;
-  private static indexedCatalogueSize = -1;
+  private static indexedCatalogue: Destination[] | null = null;
+
+  private static relationshipCatalogue(): Destination[] {
+    if (loadedRelationshipPlaces) return loadedRelationshipPlaces;
+    if (hasLoadedFullIndex()) return getFullPlaces();
+    if (hasLoadedLiteIndex()) return getLoadedLitePlaces();
+    return [];
+  }
 
   private static ensureIndex() {
-    const all = loadedRelationshipPlaces ?? [];
+    const all = this.relationshipCatalogue();
 
     // The detail route can render before the relationship projection has
     // resolved. Do not permanently cache that safe empty state; rebuild on
@@ -94,10 +107,10 @@ export class DestinationRelationshipService {
     if (all.length === 0) {
       this.byIdMap = null;
       this.childrenByParentMap = null;
-      this.indexedCatalogueSize = -1;
+      this.indexedCatalogue = null;
       return;
     }
-    if (this.byIdMap && this.indexedCatalogueSize === all.length) return;
+    if (this.byIdMap && this.indexedCatalogue === all) return;
 
     this.byIdMap = new Map();
     this.childrenByParentMap = new Map();
@@ -114,14 +127,14 @@ export class DestinationRelationshipService {
         this.childrenByParentMap.get(parentId)!.push(dest);
       }
     }
-    this.indexedCatalogueSize = all.length;
+    this.indexedCatalogue = all;
   }
 
   /** Resets only the derived maps; the loaded projection remains reusable. */
   static clearIndex() {
     this.byIdMap = null;
     this.childrenByParentMap = null;
-    this.indexedCatalogueSize = -1;
+    this.indexedCatalogue = null;
   }
 
   /** Returns the parent container destination. */

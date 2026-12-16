@@ -29,10 +29,8 @@ import {
 import { buildTokyoWardsLink } from "@/shared/services/recommendation/TokyoWardsConsolidation";
 import { useLocale } from "@/shared/context/LocaleContext";
 import { useTranslation } from "react-i18next";
-import {
-  formatPrefecture,
-  localizePlaceLabel,
-} from "@/shared/utils/placeLabels";
+import { localizePlaceLabel } from "@/shared/utils/placeLabels";
+import { getPlaceLocalityLabel } from "@/shared/utils/placeLocality";
 import { useTripStore } from "@/shared/hooks/useTripStore";
 import {
   ProvenanceBadge,
@@ -157,7 +155,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
     : parsedTitle.title;
   const subtitle = parsedTitle.subtitle;
   const areaAndCategory = [
-    formatPrefecture(destination.prefecture, locale),
+    getPlaceLocalityLabel(destination, locale),
     destination.categories[0] &&
       localizePlaceLabel(destination.categories[0], locale),
   ]

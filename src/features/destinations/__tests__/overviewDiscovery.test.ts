@@ -1,5 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { areaLinks, nearbyPreview } from "../OverviewDiscovery";
+import {
+  areaLinks,
+  nearbyLocationLabel,
+  nearbyPreview,
+} from "../OverviewDiscovery";
+import destinationsIndex from "@/shared/data/destinations-index.json";
 import type { Destination } from "@/shared/types/destination";
 import type { DetailRailComposition } from "@/shared/services/recommendation/RailCompositionService";
 
@@ -54,6 +59,20 @@ describe("Overview discovery", () => {
       ),
     ).toEqual([]);
   });
+  it("labels nearby places by their hub or ward instead of only the prefecture", () => {
+    const destinations = destinationsIndex as Destination[];
+    const tower = destinations.find(
+      (destination) => destination.id === "tokyo-tower-minato",
+    )!;
+    expect(nearbyLocationLabel(tower, "en")).toBe("Minato City");
+    expect(nearbyLocationLabel(tower, "ja")).toBe("港区");
+
+    const standalone = destinations.find(
+      (destination) => destination.id === "oshino-hakkai",
+    )!;
+    expect(nearbyLocationLabel(standalone, "en")).toBe("Yamanashi");
+  });
+
   it("replaces conflicting geography and retains travel parameters in Japanese", () => {
     const links = areaLinks(
       origin,

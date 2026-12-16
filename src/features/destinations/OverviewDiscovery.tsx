@@ -11,6 +11,7 @@ import {
   formatPrefecture,
   localizePlaceLabel,
 } from "@/shared/utils/placeLabels";
+import { getPlaceLocalityLabel } from "@/shared/utils/placeLocality";
 import { getWikimediaResponsiveImage } from "@/shared/utils/wikimediaImages";
 
 interface DiscoveryTrip {
@@ -118,6 +119,13 @@ export function nearbyPreview(
     .slice(0, 3);
 }
 
+export function nearbyLocationLabel(
+  place: Destination,
+  locale: AppLocale,
+): string {
+  return getPlaceLocalityLabel(place, locale);
+}
+
 export function OverviewDiscovery({
   destination,
   rails,
@@ -185,7 +193,7 @@ export function OverviewDiscovery({
                         {getLocalizedPlace(place, locale).name}
                       </span>
                       <span className="text-sm text-slate-600 dark:text-slate-300">
-                        {formatPrefecture(place.prefecture, locale)} ·{" "}
+                        {nearbyLocationLabel(place, locale)} ·{" "}
                         {km < 1
                           ? Math.round(km * 1000) + " m"
                           : km.toFixed(1) + " km"}

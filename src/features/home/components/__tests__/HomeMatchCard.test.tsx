@@ -1107,3 +1107,26 @@ describe("HomeMatchCard — canonical journey scope", () => {
     mockHomeStationCoords = YOKOHAMA;
   });
 });
+
+describe("HomeMatchCard — hub locality", () => {
+  it("shows the Tokyo ward instead of only the prefecture", async () => {
+    const tower = destinationsIndex.find(
+      (candidate) => candidate.id === "tokyo-tower-minato",
+    ) as Destination;
+    const host = document.createElement("div");
+    document.body.appendChild(host);
+    const root = createRoot(host);
+
+    await act(async () => {
+      root.render(
+        <MemoryRouter>
+          <HomeMatchCard destination={tower} rank={1} />
+        </MemoryRouter>,
+      );
+    });
+
+    expect(host.textContent).toContain("Minato City");
+    act(() => root.unmount());
+    host.remove();
+  });
+});

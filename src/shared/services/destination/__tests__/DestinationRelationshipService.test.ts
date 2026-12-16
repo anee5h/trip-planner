@@ -2,6 +2,10 @@ import { beforeAll, describe, expect, it } from "vitest";
 import destinationsIndex from "@/shared/data/destinations-index.json";
 import type { Destination } from "@/shared/types/destination";
 import {
+  resetDestinationsIndexForTests,
+  resetLiteIndexForTests,
+} from "@/shared/services/place/PlaceCatalog";
+import {
   DestinationRelationshipService,
   loadRelationshipIndex,
   resetRelationshipIndexForTests,
@@ -44,6 +48,19 @@ describe("DestinationRelationshipService", () => {
     expect(hubs).not.toContainEqual(yokohama);
   });
 
+  it("resolves a parent from the loaded summary catalogue before the relationship projection", () => {
+    resetRelationshipIndexForTests();
+    DestinationRelationshipService.clearIndex();
+    const tower = (destinationsIndex as Destination[]).find(
+      (destination) => destination.id === "tokyo-tower-minato",
+    );
+
+    expect(tower).toBeTruthy();
+    expect(
+      DestinationRelationshipService.getParentDestination(tower!)?.id,
+    ).toBe("minato-city");
+  });
+
   it("rebuilds after an initial pre-load empty relationship lookup", async () => {
     const otsu = (destinationsIndex as Destination[]).find(
       (destination) => destination.id === "otsu-city",
@@ -51,6 +68,8 @@ describe("DestinationRelationshipService", () => {
     expect(otsu).toBeTruthy();
 
     resetRelationshipIndexForTests();
+    resetLiteIndexForTests();
+    resetDestinationsIndexForTests();
     DestinationRelationshipService.clearIndex();
     expect(
       DestinationRelationshipService.getChildDestinations(otsu!.id),
