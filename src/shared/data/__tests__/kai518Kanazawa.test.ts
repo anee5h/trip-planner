@@ -227,8 +227,10 @@ describe("KAI-518 Kanazawa catalogue additions and hub promotion", () => {
       cost: { kind: "bounded", min: 310, max: 310 },
     });
     expect(record("national-crafts-museum-kanazawa").admission).toMatchObject({
-      state: "verified_paid",
-      cost: { kind: "bounded", min: 1200, max: 1200 },
+      state: "variable_price",
+      reasonCode: "price_variable_by_product",
+      cost: { kind: "variable" },
+      reviewIntervalMonths: 1,
     });
   });
 });

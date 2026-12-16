@@ -123702,22 +123702,21 @@
     },
     "transportOptions": {},
     "admission": {
-      "state": "verified_paid",
+      "state": "variable_price",
       "provenance": "verified_source",
+      "reasonCode": "price_variable_by_product",
       "cost": {
-        "kind": "bounded",
-        "min": 1200,
-        "max": 1200
+        "kind": "variable"
       },
       "scope": "general_entry",
-      "basis": "Official National Crafts Museum exhibition page for the current special exhibition (9 October 2026–11 January 2027): general adult admission ¥1,200; university students ¥800; high school students and under 18 free. Group and discount rates are separate, and admission varies by exhibition period, so check the official tickets page before visiting.",
+      "basis": "Official National Crafts Museum exhibition page for the special exhibition Design Chronicle (9 October 2026–11 January 2027): general adult admission ¥1,200; university students ¥800; high school students and under 18 free. Admission varies by exhibition, and the official tickets page could not be reached to confirm a separate fixed collection-display fee; no single numeric general-entry price is stored. Recheck at each exhibition change.",
       "sourceUrls": [
         "https://www.momat.go.jp/craft-museum/exhibitions/573",
         "https://www.momat.go.jp/craft-museum/en/tickets",
         "https://www.momat.go.jp/craft-museum/en"
       ],
       "checkedAt": "2026-12-16",
-      "reviewIntervalMonths": 12
+      "reviewIntervalMonths": 1
     },
     "localTransport": {
       "kind": "unavailable",

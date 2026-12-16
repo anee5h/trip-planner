@@ -1152,7 +1152,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Date: 2026-12-16.
 - Reason: Add the five Kanazawa candidates (Omicho Market, Higashi Chaya District, Nagamachi Samurai District, D.T. Suzuki Museum and National Crafts Museum Kanazawa), promote the existing Kanazawa city record to a hub with valid same-municipality featured sights, and repair Kenroku-en, 21st Century Museum and Kanazawa Castle containment and nearby links.
 - Related PR: KAI-518 (Local work).
-- Canonical SHA-256: `142134a3daaa` → `76641d265ae8`.
+- Canonical SHA-256: `142134a3daaa` → `32d5d4fe3700`.
 - Revert: no.
 
 - Source (2026-12-16): [https://ohmicho-ichiba.com/](https://ohmicho-ichiba.com/).
