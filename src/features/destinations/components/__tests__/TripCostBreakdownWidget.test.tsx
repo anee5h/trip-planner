@@ -1622,4 +1622,51 @@ describe("KAI-512 user-controlled meal allowance", () => {
     ).toBe("No applicable priced components");
     expect(elComplete.textContent).not.toContain("¥0");
   });
+
+  it("preserves verified ¥0 non-meal cost (e.g. verified walking) when meals are excluded", () => {
+    const walkingOnlyComplete: GeneratedPlanCostResult = {
+      ...completePlanWithMeals(),
+      totalRange: [6000, 12000],
+      knownSubtotal: [6000, 12000],
+      originTransport: {
+        min: 0,
+        max: 0,
+        source: "unknown",
+        applicable: false,
+        satisfied: true,
+        knownNumeric: false,
+      },
+      localTransit: {
+        min: 0,
+        max: 0,
+        source: "curated",
+        applicable: true,
+        satisfied: true,
+        knownNumeric: true,
+      },
+      admission: {
+        min: 0,
+        max: 0,
+        source: "unknown",
+        applicable: false,
+        satisfied: true,
+        knownNumeric: false,
+        semanticState: "not_applicable",
+      },
+    };
+    const el = renderWidget(walkingOnlyComplete, "dest-verified-walking");
+    const toggle = el.querySelector(
+      '[data-testid="toggle-meals-included"]',
+    ) as HTMLInputElement;
+    act(() => toggle.click());
+    expect(
+      el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
+    ).toContain("¥0");
+    expect(
+      el.querySelector('[data-testid="meal-split-summary"]')?.textContent,
+    ).toContain("Travel & entry ¥0");
+    expect(
+      el.querySelector('[data-testid="meal-split-summary"]')?.textContent,
+    ).toContain("Meals Excluded");
+  });
 });

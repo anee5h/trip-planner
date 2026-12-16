@@ -531,9 +531,13 @@ export function TripCostBreakdownWidget({
           Math.max(0, rawBaseForSplit[1] - defaultMealsRange[1]),
         ]
       : undefined;
+  // Distinguish applicable ¥0 components (e.g. verified walking or verified
+  // free admission) from plans where no non-meal component has a numeric cost.
   const hasNonMealPricedCost =
-    nonMealSubtotal !== undefined &&
-    (nonMealSubtotal[0] > 0 || nonMealSubtotal[1] > 0);
+    originTransportRange !== undefined ||
+    localTransportRange !== undefined ||
+    admissionRange !== undefined ||
+    hasAccommodationAllowance;
   // Unknown is not zero: if meals were the only priced component and the user
   // excludes them, do not render ¥0 or "Known subtotal ¥0".
   const noRemainingNumericCost =
