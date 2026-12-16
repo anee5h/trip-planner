@@ -57,16 +57,34 @@
     "confidence": "beta"
   },
   "collections": [],
-  "relationships": {},
+  "relationships": {
+    "featuredDestinationIds": [
+      "kenroku-en",
+      "kanazawa-castle-ishikawa",
+      "kanazawa-21",
+      "omicho-market",
+      "higashi-chaya-district",
+      "nagamachi-samurai-district",
+      "dt-suzuki-museum",
+      "national-crafts-museum-kanazawa"
+    ],
+    "nearbyDestinationIds": [
+      "noto",
+      "yamanaka-onsen",
+      "katayamazu-onsen",
+      "wajima-morning-market",
+      "hakusan"
+    ]
+  },
   "weatherDependence": "moderate",
   "reservation": "None required",
   "parking": "Available on site",
   "walkingIntensity": "high",
-  "role": "standalone",
+  "role": "hub",
   "placeType": "destination",
   "ratingsSchemaVersion": 2,
   "recommendedVisitHours": {
-    "min": 5,
+    "min": 6,
     "max": 12
   },
   "officialWebsite": "https://www.kanazawa-kankoukyoukai.or.jp/",
@@ -81,7 +99,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance standard, 0 children, metro=false"
+    "basis": "hub exploration window: importance standard, 8 children, metro=false"
   },
   "walkingMetadata": {
     "method": "model",
@@ -131,5 +149,6 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
-  }
+  },
+  "municipalityId": "Ishikawa:kanazawa"
 }

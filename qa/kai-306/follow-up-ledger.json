@@ -19105,6 +19105,2158 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kai-518-kanazawa",
+      "sequence": 22,
+      "date": "2026-12-16",
+      "title": "KAI-518 add Kanazawa places and promote Kanazawa hub",
+      "baseCommit": "05dce089fa0f0eecbc42456c0f2f87eeb2d154f8",
+      "pr": {
+        "label": "KAI-518",
+        "status": "Local work",
+        "url": null
+      },
+      "reason": "Add the five Kanazawa candidates (Omicho Market, Higashi Chaya District, Nagamachi Samurai District, D.T. Suzuki Museum and National Crafts Museum Kanazawa), promote the existing Kanazawa city record to a hub with valid same-municipality featured sights, and repair Kenroku-en, 21st Century Museum and Kanazawa Castle containment and nearby links.",
+      "sources": [
+        {
+          "url": "https://ohmicho-ichiba.com/",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10030.html",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://visitkanazawa.jp/en/attractions/detail_10212.html",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10094.html",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://visitkanazawa.jp/en/attractions/detail_10195.html",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_50073.html",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.kanazawa-museum.jp/daisetz/",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.kanazawa-museum.jp/daisetz/english/about.html",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.kanazawa-museum.jp/daisetz/access.html",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.momat.go.jp/craft-museum/en",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.momat.go.jp/craft-museum/en/tickets",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.momat.go.jp/craft-museum/en/access",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.momat.go.jp/craft-museum/exhibitions/573",
+          "checkedOn": "2026-12-16"
+        }
+      ],
+      "validation": {
+        "automated": [
+          "Catalogue sync regenerated all 1,150 destination detail files, destinations-meta.json, destinations-index.lite.json and destination-relationships.json.",
+          "Full unit suite passed (486 files, 6,821 tests passed, 1 skipped) after count, taxonomy, golden-baseline and new KAI-518 test updates.",
+          "Targeted Playwright guest find/detail/save/add-to-trip flows passed 10/10 across desktop and mobile for the five Kanazawa additions.",
+          "Changed-image validation verified 5/5 new destination image URLs by live URL checks.",
+          "Full local verify passed 18/18, including catalogue CI, build, SEO, bundle, PWA and Pages Functions checks.",
+          "KAI-89 structured-template audit, dispositions, destination-model checks and the KAI-306 ledger audit passed; no new catalogue warning instances were introduced."
+        ],
+        "manual": [
+          "Reviewed official Kanazawa City Tourism Association, Omicho Market, D.T. Suzuki Museum and National Crafts Museum pages for identity, coordinates, hours, closed days, admission and access on 2026-12-16; bus fares without a verified amount remain explicit unavailable local-transport facts.",
+          "Recorded open districts and the market as not applicable admission with separate optional paid components (Shima ¥500, Nomura ¥550, Omicho parking and purchases); confirmed D.T. Suzuki ¥310 and current National Crafts Museum exhibition adult ¥1,200.",
+          "Checked hub containment and nearby links so all featured Kanazawa sights share the Ishikawa:kanazawa municipality, Noto/Kaga destinations remain nearby rather than children, and no cross-prefecture template links remain."
+        ]
+      },
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "142134a3daaa71d2961dd4682c9f95b6582947693eb4123b8fd033760eed1fe1",
+      "afterCanonicalSha256": "76641d265ae884bad71fec1b097f53b30a0f28004ccc9d315ec735b240d7c488",
+      "records": [
+        {
+          "id": "kanazawa",
+          "changes": [
+            {
+              "path": ["relationships", "featuredDestinationIds"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                "kenroku-en",
+                "kanazawa-castle-ishikawa",
+                "kanazawa-21",
+                "omicho-market",
+                "higashi-chaya-district",
+                "nagamachi-samurai-district",
+                "dt-suzuki-museum",
+                "national-crafts-museum-kanazawa"
+              ],
+              "beforeParentKeys": [],
+              "afterParentKeys": [
+                "featuredDestinationIds",
+                "nearbyDestinationIds"
+              ]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                "noto",
+                "yamanaka-onsen",
+                "katayamazu-onsen",
+                "wajima-morning-market",
+                "hakusan"
+              ]
+            },
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "standalone",
+              "afterPresent": true,
+              "after": "hub",
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "kind",
+                "region",
+                "categories",
+                "tags",
+                "ratings",
+                "indoorPercent",
+                "coordinates",
+                "heroImage",
+                "prefecture",
+                "totalTripHours",
+                "walkingMin",
+                "comfort",
+                "transportOptions",
+                "highlights",
+                "description",
+                "notes",
+                "schemaVersion",
+                "image",
+                "imageMetadata",
+                "status",
+                "travelEstimate",
+                "collections",
+                "relationships",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "walkingIntensity",
+                "role",
+                "placeType",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "officialWebsite",
+                "businessHours",
+                "seasonMetadata",
+                "durationMetadata",
+                "walkingMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "kind",
+                "region",
+                "categories",
+                "tags",
+                "ratings",
+                "indoorPercent",
+                "coordinates",
+                "heroImage",
+                "prefecture",
+                "totalTripHours",
+                "walkingMin",
+                "comfort",
+                "transportOptions",
+                "highlights",
+                "description",
+                "notes",
+                "schemaVersion",
+                "image",
+                "imageMetadata",
+                "status",
+                "travelEstimate",
+                "collections",
+                "relationships",
+                "weatherDependence",
+                "reservation",
+                "parking",
+                "walkingIntensity",
+                "role",
+                "placeType",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "officialWebsite",
+                "businessHours",
+                "seasonMetadata",
+                "durationMetadata",
+                "walkingMetadata",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "municipalityId"
+              ]
+            },
+            {
+              "path": ["recommendedVisitHours", "min"],
+              "beforePresent": true,
+              "before": 5,
+              "afterPresent": true,
+              "after": 6
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance standard, 0 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance standard, 8 children, metro=false"
+            },
+            {
+              "path": ["municipalityId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "Ishikawa:kanazawa"
+            }
+          ]
+        },
+        {
+          "id": "kenroku-en",
+          "changes": [
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": true,
+              "before": ["kanazawa-castle-ishikawa", "kanazawa"],
+              "afterPresent": true,
+              "after": [
+                "kanazawa",
+                "kanazawa-castle-ishikawa",
+                "kanazawa-21",
+                "dt-suzuki-museum",
+                "national-crafts-museum-kanazawa"
+              ],
+              "beforeParentKeys": ["nearbyDestinationIds"],
+              "afterParentKeys": ["parentDestinationId", "nearbyDestinationIds"]
+            },
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "kanazawa"
+            }
+          ]
+        },
+        {
+          "id": "kanazawa-21",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "kanazawa",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId", "nearbyDestinationIds"]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                "kanazawa",
+                "kenroku-en",
+                "dt-suzuki-museum",
+                "national-crafts-museum-kanazawa"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kanazawa-castle-ishikawa",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "kanazawa",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId", "nearbyDestinationIds"]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["kanazawa", "kenroku-en", "kanazawa-21"]
+            },
+            {
+              "path": ["municipalityId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "Ishikawa:kanazawa",
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "prefecture",
+                "region",
+                "categories",
+                "heroImage",
+                "image",
+                "totalTripHours",
+                "walkingMin",
+                "indoorPercent",
+                "ratings",
+                "season",
+                "bestMonths",
+                "bestSeason",
+                "weatherDependence",
+                "tags",
+                "coordinates",
+                "comfort",
+                "transportOptions",
+                "highlights",
+                "description",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "imageMetadata",
+                "status",
+                "travelEstimate",
+                "collections",
+                "relationships",
+                "walkingIntensity",
+                "role",
+                "placeType",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "officialWebsite",
+                "businessHours",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "nameJa",
+                "prefecture",
+                "region",
+                "categories",
+                "heroImage",
+                "image",
+                "totalTripHours",
+                "walkingMin",
+                "indoorPercent",
+                "ratings",
+                "season",
+                "bestMonths",
+                "bestSeason",
+                "weatherDependence",
+                "tags",
+                "coordinates",
+                "comfort",
+                "transportOptions",
+                "highlights",
+                "description",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "imageMetadata",
+                "status",
+                "travelEstimate",
+                "collections",
+                "relationships",
+                "walkingIntensity",
+                "role",
+                "placeType",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "officialWebsite",
+                "businessHours",
+                "comfortMetadata",
+                "crowdMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "municipalityId"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "omicho-market",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "omicho-market",
+                "name": "Omicho Market",
+                "nameJa": "近江町市場",
+                "aliases": [
+                  "近江町市場",
+                  "おうみちょういちば",
+                  "おみちょ",
+                  "Omicho Market",
+                  "Omicho Ichiba",
+                  "Omicho-ichiba"
+                ],
+                "prefecture": "Ishikawa",
+                "region": "Chubu",
+                "kind": "market",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Ishikawa:kanazawa",
+                "coordinates": {
+                  "lat": 36.57111111,
+                  "lng": 136.65638889
+                },
+                "categories": [
+                  "Food",
+                  "Market",
+                  "Seafood",
+                  "Shopping",
+                  "Culture"
+                ],
+                "tags": [
+                  "Omicho Market",
+                  "近江町市場",
+                  "おみちょ",
+                  "Kanazawa",
+                  "Ishikawa",
+                  "Seafood",
+                  "Market",
+                  "Crab",
+                  "Food Culture"
+                ],
+                "description": "A bustling covered market in central Kanazawa, where roughly 170 stalls sell Sea of Japan seafood, produce and local specialties.",
+                "highlights": [
+                  "Roughly 170 fishmongers, grocers and food stalls",
+                  "Seasonal crab, yellowtail and shrimp from the Sea of Japan",
+                  "Seafood bowls and sushi counters around the arcade"
+                ],
+                "notes": "The arcade is open to walk without an admission fee; individual shops keep their own hours, with the market association listing roughly 09:00–16:00 (restaurants may stay open later). Many shops close on Wednesdays and January 1–4. From Kanazawa Station's Kenrokuen exit it is about a 15-minute walk, or a short Hokutetsu bus or Machi Bus ride to the Musashigatsuji stop. Paid parking is available at the attached lots, and food and shopping purchases are separate.",
+                "notesJa": "アーケードは入場無料で散策でき、各店舗の営業時間は異なります（市場案内ではおおよそ9:00〜16:00、飲食店はより遅くまで営業する場合があります）。水曜日と1月1〜4日は休業の店が多いです。金沢駅兼六園口から徒歩約15分、または北鉄バス・まちバスで武蔵ヶ辻バス停まで短時間です。近隣の有料駐車場を利用でき、食事・買い物は別料金です。",
+                "parking": "Paid market parking at nearby lots, including Omicho Ichibakan and Omicho Fureai Hall; fees vary by lot (official parking guide lists ¥100 for 30 minutes and ¥150 for 1 hour).",
+                "parkingJa": "近江町いちば館・近江町ふれあい館など近隣に有料駐車場があります（公式案内では30分100円、1時間150円など）。",
+                "openingHours": "Arcade open to walk; individual shop hours vary (market association lists roughly 09:00–16:00, restaurants may stay open later). Many shops close Wednesdays and January 1–4.",
+                "openingHoursJa": "アーケードは自由に散策できます。店舗ごとに営業時間が異なり、市場案内ではおおよそ9:00〜16:00（飲食店はより遅くまで営業の場合あり）。水曜日と1月1〜4日は休業の店が多いです。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10030.html"
+                },
+                "content": {
+                  "en": {
+                    "name": "Omicho Market",
+                    "description": "A bustling covered market in central Kanazawa, where roughly 170 stalls sell Sea of Japan seafood, produce and local specialties.",
+                    "highlights": [
+                      "Roughly 170 fishmongers, grocers and food stalls",
+                      "Seasonal crab, yellowtail and shrimp from the Sea of Japan",
+                      "Seafood bowls and sushi counters around the arcade"
+                    ],
+                    "notes": "The arcade is open to walk without an admission fee; individual shops keep their own hours, with the market association listing roughly 09:00–16:00 (restaurants may stay open later). Many shops close on Wednesdays and January 1–4. From Kanazawa Station's Kenrokuen exit it is about a 15-minute walk, or a short Hokutetsu bus or Machi Bus ride to the Musashigatsuji stop. Paid parking is available at the attached lots, and food and shopping purchases are separate.",
+                    "parking": "Paid market parking at nearby lots, including Omicho Ichibakan and Omicho Fureai Hall; fees vary by lot (official parking guide lists ¥100 for 30 minutes and ¥150 for 1 hour).",
+                    "openingHours": "Arcade open to walk; individual shop hours vary (market association lists roughly 09:00–16:00, restaurants may stay open later). Many shops close Wednesdays and January 1–4."
+                  },
+                  "ja": {
+                    "name": "近江町市場",
+                    "description": "金沢市中心部の武蔵ヶ辻にあるアーケード市場。日本海の海産物や加賀野菜、総菜など約170店が並び、市民の台所としても観光の立ち寄り先としても賑わいます。",
+                    "highlights": [
+                      "鮮魚店や青果店、飲食店など約170店",
+                      "日本海のカニ・ぶり・エビなどの旬の魚介",
+                      "アーケード周辺の海鮮丼や寿司店"
+                    ],
+                    "notes": "アーケードは入場無料で散策でき、各店舗の営業時間は異なります（市場案内ではおおよそ9:00〜16:00、飲食店はより遅くまで営業する場合があります）。水曜日と1月1〜4日は休業の店が多いです。金沢駅兼六園口から徒歩約15分、または北鉄バス・まちバスで武蔵ヶ辻バス停まで短時間です。近隣の有料駐車場を利用でき、食事・買い物は別料金です。",
+                    "parking": "近江町いちば館・近江町ふれあい館など近隣に有料駐車場があります（公式案内では30分100円、1時間150円など）。",
+                    "openingHours": "アーケードは自由に散策できます。店舗ごとに営業時間が異なり、市場案内ではおおよそ9:00〜16:00（飲食店はより遅くまで営業の場合あり）。水曜日と1月1〜4日は休業の店が多いです。"
+                  }
+                },
+                "officialWebsite": "https://ohmicho-ichiba.com/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Omicho-ichiba_%E8%BF%91%E6%B1%9F%E7%94%BA%E5%B8%82%E5%A0%B4_A091185.JPG/1280px-Omicho-ichiba_%E8%BF%91%E6%B1%9F%E7%94%BA%E5%B8%82%E5%A0%B4_A091185.JPG",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Omicho-ichiba_%E8%BF%91%E6%B1%9F%E7%94%BA%E5%B8%82%E5%A0%B4_A091185.JPG/1280px-Omicho-ichiba_%E8%BF%91%E6%B1%9F%E7%94%BA%E5%B8%82%E5%A0%B4_A091185.JPG",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY-SA 3.0",
+                  "attribution": "松岡明芳, CC BY-SA 3.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Omicho-ichiba_近江町市場_A091185.JPG"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1,
+                  "max": 2
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for browsing the arcade, buying snacks and having a meal."
+                },
+                "walkingMin": 45,
+                "walkingIntensity": "medium",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for walking through the market arcade and nearby blocks."
+                },
+                "indoorPercent": 40,
+                "comfort": {
+                  "heatTolerance": 5,
+                  "rainFriendly": 6,
+                  "walkingIntensity": 3
+                },
+                "comfortMetadata": {
+                  "method": "model",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "derived from indoorPercent=40, kind='market', walkingMin=45"
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "low",
+                "ratings": {
+                  "overall": 8.7,
+                  "couple": 8.2,
+                  "summer": 8,
+                  "winter": 8.8,
+                  "rain": 6.2,
+                  "food": 9.5,
+                  "photography": 7.6,
+                  "relaxation": 7.4,
+                  "value": 8.8,
+                  "uniqueness": 8.2
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8.4,
+                  "summer": 8,
+                  "autumn": 8.6,
+                  "winter": 8.5
+                },
+                "bestMonths": [1, 2, 3, 4, 5, 6, 9, 10, 11, 12],
+                "bestSeason": "All Year",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial preference for winter crab and seafood season, with the market open year-round."
+                },
+                "status": "published",
+                "addedAt": "2026-12-16",
+                "admission": {
+                  "state": "not_applicable",
+                  "provenance": "verified_source",
+                  "reasonCode": "free_area_with_optional_paid_components",
+                  "cost": {
+                    "kind": "not_applicable"
+                  },
+                  "scope": "open_area",
+                  "basis": "Official Kanazawa City Tourism Association and Omicho Market guidance describe the market arcade as an open shopping area with no single admission product; individual shop purchases, dining and nearby paid parking are optional and separate.",
+                  "sourceUrls": [
+                    "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10030.html",
+                    "https://ohmicho-ichiba.com/",
+                    "https://ohmicho-ichiba.com/parking/"
+                  ],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12,
+                  "optionalPaidComponents": [
+                    {
+                      "name": "Omicho Market paid parking (fees vary by lot; official guide lists ¥100 for 30 minutes and ¥150 for 1 hour)",
+                      "sourceUrl": "https://ohmicho-ichiba.com/parking/"
+                    },
+                    {
+                      "name": "Food, drinks and shopping at individual shops (prices vary)",
+                      "sourceUrl": "https://ohmicho-ichiba.com/"
+                    }
+                  ]
+                },
+                "localTransport": {
+                  "kind": "verified_walking",
+                  "walkingEvidence": "Official Omicho Market access section says the market is about 15 minutes on foot from Kanazawa Station (金沢駅より徒歩15分); Hokutetsu buses from stops 6–9 or the Machi Bus serve the nearby Musashigatsuji stop.",
+                  "walkingMinutes": 15,
+                  "sourceUrls": [
+                    "https://ohmicho-ichiba.com/",
+                    "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10030.html"
+                  ],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12
+                },
+                "relationships": {
+                  "parentDestinationId": "kanazawa",
+                  "nearbyDestinationIds": [
+                    "kanazawa",
+                    "kenroku-en",
+                    "kanazawa-castle-ishikawa",
+                    "higashi-chaya-district",
+                    "nagamachi-samurai-district"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-16",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-16",
+                  "freshness": "current",
+                  "changeSummary": "KAI-518: added Omicho Market as a Kanazawa child sight with verified official hours, admission and access notes.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10030.html",
+                      "title": "Kanazawa City Tourism Association: Omicho Market (Japanese)",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://visitkanazawa.jp/en/attractions/detail_10030.html",
+                      "title": "Visit Kanazawa: Omicho Market",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://ohmicho-ichiba.com/",
+                      "title": "Omicho Market official site",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://ohmicho-ichiba.com/parking/",
+                      "title": "Omicho Market official parking guide",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E6%B1%9F%E7%94%BA%E5%B8%82%E5%A0%B4",
+                      "title": "Japanese Wikipedia: 近江町市場",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://www.wikidata.org/wiki/Q11638507",
+                      "title": "Wikidata: Omicho Market",
+                      "accessedAt": "2026-12-16"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://visitkanazawa.jp/en/attractions/detail_10030.html",
+                        "title": "Visit Kanazawa: Omicho Market",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://ohmicho-ichiba.com/",
+                        "title": "Omicho Market official site",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10030.html",
+                        "title": "Kanazawa City Tourism Association: Omicho Market (Japanese)",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10030.html",
+                        "title": "Kanazawa City Tourism Association: Omicho Market (Japanese)",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10030.html",
+                        "title": "Kanazawa City Tourism Association: Omicho Market (Japanese)",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://ohmicho-ichiba.com/",
+                        "title": "Omicho Market official site",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://ohmicho-ichiba.com/parking/",
+                        "title": "Omicho Market official parking guide",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "manual",
+                        "url": "https://www.wikidata.org/wiki/Q11638507",
+                        "title": "Wikidata: Omicho Market",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "comfort": [
+                      {
+                        "type": "calculated",
+                        "url": "catalogue-model://kai-89",
+                        "title": "comfort-model-v1; derived from indoorPercent=40, kind='market', walkingMin=45",
+                        "accessedAt": "2026-08-14"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.2,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1145
+            }
+          ]
+        },
+        {
+          "id": "higashi-chaya-district",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "higashi-chaya-district",
+                "name": "Higashi Chaya District",
+                "nameJa": "ひがし茶屋街",
+                "aliases": [
+                  "ひがし茶屋街",
+                  "ひがしちゃやがい",
+                  "東山ひがし",
+                  "Higashi Chaya",
+                  "Higashi Chaya-gai",
+                  "Higashiyama Higashi"
+                ],
+                "prefecture": "Ishikawa",
+                "region": "Chubu",
+                "kind": "historic_town",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Ishikawa:kanazawa",
+                "coordinates": {
+                  "lat": 36.57245278,
+                  "lng": 136.66716389
+                },
+                "categories": [
+                  "History",
+                  "Culture",
+                  "Architecture",
+                  "Historic District",
+                  "Walking"
+                ],
+                "tags": [
+                  "Higashi Chaya District",
+                  "ひがし茶屋街",
+                  "Kanazawa",
+                  "Ishikawa",
+                  "Teahouse",
+                  "Geisha",
+                  "Gold Leaf",
+                  "Historic Preservation"
+                ],
+                "description": "A preserved geisha-district streetscape in eastern Kanazawa, lined with Edo-period teahouses, lattice facades and small galleries.",
+                "highlights": [
+                  "Lattice-fronted teahouses of the Higashi Chaya-gai",
+                  "Shima, a nationally designated important cultural property teahouse",
+                  "Cafes, gold-leaf shops and the Asano River nearby"
+                ],
+                "notes": "The district streets are open to walk at any time; there is no single admission fee. Teahouse museums such as Shima charge separate admission (adult ¥500, junior high and under ¥300), and cafes, ochaya visits and shops set their own hours and prices. From Kanazawa Station, take a Kanazawa Loop Bus, Hokutetsu local bus or West JR bus to the Hashiba-cho stop, then walk about 5 minutes; the Kanazawa Flat Bus Zaimoku route stops at Asanogawa Ohashi Bridge, also about 5 minutes on foot. Several parking lots serve the area; check local signage for fees.",
+                "notesJa": "ひがし茶屋街の街並みは終日散策でき、入館料はありません。志摩などのお茶屋建築の見学施設は別料金（大人500円、中学生以下300円）で、カフェ・お茶屋・土産店はそれぞれ営業時間と料金が異なります。金沢駅から城下まち金沢周遊バス・北鉄バス・西日本JRバスで橋場町バス停まで乗車し、徒歩約5分。金沢ふらっとバス材木ルートの浅野川大橋バス停からも徒歩約5分です。周辺に駐車場がありますので料金は現地表示をご確認ください。",
+                "parking": "Nearby sightseeing parking includes Higashiyama Sightseeing Parking (15 cars), Higashiyama Riverside Tourist Parking (11 cars) and bus lots for 5 and 4 buses; check local signage for fees.",
+                "parkingJa": "周辺の東山観光駐車場（乗用車15台）、東山河畔観光駐車場（乗用車11台）、観光バス駐車場（5台・4台）などを利用できます。料金は現地表示をご確認ください。",
+                "openingHours": "District streets are open to walk at any time. Teahouses, museums, cafes and shops keep their own hours.",
+                "openingHoursJa": "茶屋街の街路は終日散策できます。お茶屋・資料館・カフェ・店舗はそれぞれ営業時間が異なります。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://visitkanazawa.jp/en/attractions/detail_10212.html"
+                },
+                "content": {
+                  "en": {
+                    "name": "Higashi Chaya District",
+                    "description": "A preserved geisha-district streetscape in eastern Kanazawa, lined with Edo-period teahouses, lattice facades and small galleries.",
+                    "highlights": [
+                      "Lattice-fronted teahouses of the Higashi Chaya-gai",
+                      "Shima, a nationally designated important cultural property teahouse",
+                      "Cafes, gold-leaf shops and the Asano River nearby"
+                    ],
+                    "notes": "The district streets are open to walk at any time; there is no single admission fee. Teahouse museums such as Shima charge separate admission (adult ¥500, junior high and under ¥300), and cafes, ochaya visits and shops set their own hours and prices. From Kanazawa Station, take a Kanazawa Loop Bus, Hokutetsu local bus or West JR bus to the Hashiba-cho stop, then walk about 5 minutes; the Kanazawa Flat Bus Zaimoku route stops at Asanogawa Ohashi Bridge, also about 5 minutes on foot. Several parking lots serve the area; check local signage for fees.",
+                    "parking": "Nearby sightseeing parking includes Higashiyama Sightseeing Parking (15 cars), Higashiyama Riverside Tourist Parking (11 cars) and bus lots for 5 and 4 buses; check local signage for fees.",
+                    "openingHours": "District streets are open to walk at any time. Teahouses, museums, cafes and shops keep their own hours."
+                  },
+                  "ja": {
+                    "name": "ひがし茶屋街",
+                    "description": "金沢市東山にある茶屋街。江戸時代の茶屋建築や格子戸の町家が残り、お茶屋文化の面影を感じながら散策できます。",
+                    "highlights": [
+                      "格子戸が連なる茶屋街の町並み",
+                      "国指定重要文化財の茶屋建築「志摩」",
+                      "町家カフェや金箔店、浅野川沿いの散策"
+                    ],
+                    "notes": "ひがし茶屋街の街並みは終日散策でき、入館料はありません。志摩などのお茶屋建築の見学施設は別料金（大人500円、中学生以下300円）で、カフェ・お茶屋・土産店はそれぞれ営業時間と料金が異なります。金沢駅から城下まち金沢周遊バス・北鉄バス・西日本JRバスで橋場町バス停まで乗車し、徒歩約5分。金沢ふらっとバス材木ルートの浅野川大橋バス停からも徒歩約5分です。周辺に駐車場がありますので料金は現地表示をご確認ください。",
+                    "parking": "周辺の東山観光駐車場（乗用車15台）、東山河畔観光駐車場（乗用車11台）、観光バス駐車場（5台・4台）などを利用できます。料金は現地表示をご確認ください。",
+                    "openingHours": "茶屋街の街路は終日散策できます。お茶屋・資料館・カフェ・店舗はそれぞれ営業時間が異なります。"
+                  }
+                },
+                "officialWebsite": "https://visitkanazawa.jp/en/attractions/detail_10212.html",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Higashiyamahigashi_2015.JPG/1920px-Higashiyamahigashi_2015.JPG",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Higashiyamahigashi_2015.JPG/1920px-Higashiyamahigashi_2015.JPG",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY-SA 4.0",
+                  "attribution": "Kakidai, CC BY-SA 4.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Higashiyamahigashi_2015.JPG"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1,
+                  "max": 2
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Official Kanazawa tourism guidance suggests about 60 minutes for the district; the editorial range allows for a teahouse visit or cafe stop."
+                },
+                "walkingMin": 55,
+                "walkingIntensity": "medium",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for walking the main lanes, side alleys and Asano River edges."
+                },
+                "indoorPercent": 15,
+                "comfort": {
+                  "heatTolerance": 7,
+                  "rainFriendly": 4,
+                  "walkingIntensity": 4
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for an outdoor heritage streetscape with cafes and teahouses as shelter."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "high",
+                "ratings": {
+                  "overall": 8.8,
+                  "couple": 9,
+                  "summer": 7.4,
+                  "winter": 8.4,
+                  "rain": 5.5,
+                  "food": 8,
+                  "photography": 9.4,
+                  "relaxation": 8,
+                  "value": 8.6,
+                  "uniqueness": 9.2
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8.8,
+                  "summer": 7.6,
+                  "autumn": 9,
+                  "winter": 8.2
+                },
+                "bestMonths": [3, 4, 5, 10, 11],
+                "bestSeason": "Spring & Autumn",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial preference for spring and autumn walks through the heritage streets; the district is visitable year-round."
+                },
+                "status": "published",
+                "addedAt": "2026-12-16",
+                "admission": {
+                  "state": "not_applicable",
+                  "provenance": "verified_source",
+                  "reasonCode": "free_area_with_optional_paid_components",
+                  "cost": {
+                    "kind": "not_applicable"
+                  },
+                  "scope": "open_area",
+                  "basis": "Official Kanazawa City Tourism Association guidance describes Higashi Chaya District as an open heritage streetscape with no single admission product. Paid teahouse museums, teahouse visits, cafes and shops are optional components charged separately; Shima is listed at adult ¥500 and junior high and under ¥300.",
+                  "sourceUrls": [
+                    "https://visitkanazawa.jp/en/attractions/detail_10212.html",
+                    "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10212.html",
+                    "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10094.html"
+                  ],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12,
+                  "optionalPaidComponents": [
+                    {
+                      "name": "Shima Important Cultural Property teahouse (adult admission)",
+                      "price": 500,
+                      "sourceUrl": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10094.html"
+                    },
+                    {
+                      "name": "Other teahouses, cafes and museums in the district (charges vary)",
+                      "sourceUrl": "https://visitkanazawa.jp/en/attractions/detail_10212.html"
+                    }
+                  ]
+                },
+                "localTransport": {
+                  "kind": "unavailable",
+                  "reason": "other",
+                  "detail": "From Kanazawa Station, Kanazawa Loop Bus, Hokutetsu local buses and West JR buses stop at Hashiba-cho, about 5 minutes on foot from the district; the Kanazawa Flat Bus Zaimoku route stops at Asanogawa Ohashi Bridge, also about 5 minutes on foot. Station-to-stop bus fares are not stored here."
+                },
+                "relationships": {
+                  "parentDestinationId": "kanazawa",
+                  "nearbyDestinationIds": [
+                    "kanazawa",
+                    "omicho-market",
+                    "nagamachi-samurai-district",
+                    "kanazawa-21",
+                    "kenroku-en"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-16",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-16",
+                  "freshness": "current",
+                  "changeSummary": "KAI-518: added Higashi Chaya District as a Kanazawa child sight with verified official hours, admission and access notes.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://visitkanazawa.jp/en/attractions/detail_10212.html",
+                      "title": "Visit Kanazawa: Higashi Chaya District",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10212.html",
+                      "title": "Kanazawa City Tourism Association: Higashi Chaya District (Japanese)",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10094.html",
+                      "title": "Kanazawa City Tourism Association: Shima Important Cultural Property teahouse",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B1%B1%E3%81%B2%E3%81%8C%E3%81%97",
+                      "title": "Japanese Wikipedia: 東山ひがし",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://www.wikidata.org/wiki/Q5897562",
+                      "title": "Wikidata: Higashiyama-Higashi",
+                      "accessedAt": "2026-12-16"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://visitkanazawa.jp/en/attractions/detail_10212.html",
+                        "title": "Visit Kanazawa: Higashi Chaya District",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://visitkanazawa.jp/en/attractions/detail_10212.html",
+                        "title": "Visit Kanazawa: Higashi Chaya District",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10212.html",
+                        "title": "Kanazawa City Tourism Association: Higashi Chaya District (Japanese)",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://visitkanazawa.jp/en/attractions/detail_10212.html",
+                        "title": "Visit Kanazawa: Higashi Chaya District",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://visitkanazawa.jp/en/attractions/detail_10212.html",
+                        "title": "Visit Kanazawa: Higashi Chaya District",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10212.html",
+                        "title": "Kanazawa City Tourism Association: Higashi Chaya District (Japanese)",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10094.html",
+                        "title": "Kanazawa City Tourism Association: Shima Important Cultural Property teahouse",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "manual",
+                        "url": "https://www.wikidata.org/wiki/Q5897562",
+                        "title": "Wikidata: Higashiyama-Higashi",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.1,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1146
+            }
+          ]
+        },
+        {
+          "id": "nagamachi-samurai-district",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "nagamachi-samurai-district",
+                "name": "Nagamachi Samurai District",
+                "nameJa": "長町武家屋敷跡",
+                "aliases": [
+                  "長町武家屋敷跡",
+                  "ながまちぶけやしきあと",
+                  "長町武家屋敷跡界隈",
+                  "Nagamachi Samurai District",
+                  "Nagamachi Bukeyashiki",
+                  "Nagamachi Buke Yashiki"
+                ],
+                "prefecture": "Ishikawa",
+                "region": "Chubu",
+                "kind": "historic_town",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "notable",
+                "municipalityId": "Ishikawa:kanazawa",
+                "coordinates": {
+                  "lat": 36.56366667,
+                  "lng": 136.65069444
+                },
+                "categories": [
+                  "History",
+                  "Culture",
+                  "Historic District",
+                  "Walking",
+                  "Samurai"
+                ],
+                "tags": [
+                  "Nagamachi Samurai District",
+                  "長町武家屋敷跡",
+                  "Kanazawa",
+                  "Ishikawa",
+                  "Samurai",
+                  "Earthen Wall",
+                  "Komo-kake",
+                  "Historic Preservation"
+                ],
+                "description": "A preserved samurai-district neighbourhood in central Kanazawa, with earthen walls, narrow lanes and restored residences.",
+                "highlights": [
+                  "Earthen walls and stone-paved lanes of the samurai quarter",
+                  "Winter komo-kake straw coverings on the earthen walls",
+                  "Nomura Samurai Residence and small district museums"
+                ],
+                "notes": "The streets are open to walk at any time; there is no single admission fee. Separately paid sights include the Nomura Samurai Residence (adult ¥550, high school ¥400, junior high and elementary ¥250; scheduled to rise to adult ¥750 and children ¥350 from 1 April 2027), with its own hours and closures, and other small residences and museums that set their own charges. From Kanazawa Station, Hokutetsu local buses and West JR buses stop at Korinbo, about 5 minutes on foot; the Kanazawa Flat Bus Nagamachi route stops at Nagamachi Buke Yashiki Ato. There is no dedicated district car park, though municipal paid parking is nearby.",
+                "notesJa": "長町武家屋敷跡の街路は自由に散策でき、共通の入館料はありません。野村家は別料金（大人550円、高校生400円、小・中学生250円。2027年4月1日から大人750円、小・中学生350円に改定予定）で、開館時間・休館日は施設ごとに異なります。ほかの武家屋敷や資料館もそれぞれ料金がかかります。金沢駅から北鉄バス・西日本JRバスで香林坊バス停まで、そこから徒歩約5分。金沢ふらっとバス長町ルートの長町武家屋敷跡バス停はすぐ近くです。専用駐車場はなく、周辺に市営の有料駐車場があります。",
+                "parking": "No dedicated district car park; municipal paid tourist parking is available nearby. The Nomura Samurai Residence has a small 6-car lot and no large-bus parking.",
+                "parkingJa": "専用の駐車場はなく、周辺に市営の有料観光駐車場があります。野村家には6台分の駐車場があり、大型バスは駐車できません。",
+                "openingHours": "District streets are open to walk at any time. Residences and museums keep their own hours and closure days.",
+                "openingHoursJa": "武家屋敷跡の街路は終日散策できます。武家屋敷や資料館はそれぞれ開館時間・休館日が異なります。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://visitkanazawa.jp/en/attractions/detail_10195.html"
+                },
+                "content": {
+                  "en": {
+                    "name": "Nagamachi Samurai District",
+                    "description": "A preserved samurai-district neighbourhood in central Kanazawa, with earthen walls, narrow lanes and restored residences.",
+                    "highlights": [
+                      "Earthen walls and stone-paved lanes of the samurai quarter",
+                      "Winter komo-kake straw coverings on the earthen walls",
+                      "Nomura Samurai Residence and small district museums"
+                    ],
+                    "notes": "The streets are open to walk at any time; there is no single admission fee. Separately paid sights include the Nomura Samurai Residence (adult ¥550, high school ¥400, junior high and elementary ¥250; scheduled to rise to adult ¥750 and children ¥350 from 1 April 2027), with its own hours and closures, and other small residences and museums that set their own charges. From Kanazawa Station, Hokutetsu local buses and West JR buses stop at Korinbo, about 5 minutes on foot; the Kanazawa Flat Bus Nagamachi route stops at Nagamachi Buke Yashiki Ato. There is no dedicated district car park, though municipal paid parking is nearby.",
+                    "parking": "No dedicated district car park; municipal paid tourist parking is available nearby. The Nomura Samurai Residence has a small 6-car lot and no large-bus parking.",
+                    "openingHours": "District streets are open to walk at any time. Residences and museums keep their own hours and closure days."
+                  },
+                  "ja": {
+                    "name": "長町武家屋敷跡",
+                    "description": "金沢市中心部の香林坊近くに残る武家屋敷跡。土塀と石畳の路地が続き、藩政時代の面影を感じながら散策できます。",
+                    "highlights": [
+                      "土塀と石畳が続く武家屋敷跡の路地",
+                      "冬の風物詩・土塀のこも掛け",
+                      "武家屋敷跡 野村家と界隈の小さな資料館"
+                    ],
+                    "notes": "長町武家屋敷跡の街路は自由に散策でき、共通の入館料はありません。野村家は別料金（大人550円、高校生400円、小・中学生250円。2027年4月1日から大人750円、小・中学生350円に改定予定）で、開館時間・休館日は施設ごとに異なります。ほかの武家屋敷や資料館もそれぞれ料金がかかります。金沢駅から北鉄バス・西日本JRバスで香林坊バス停まで、そこから徒歩約5分。金沢ふらっとバス長町ルートの長町武家屋敷跡バス停はすぐ近くです。専用駐車場はなく、周辺に市営の有料駐車場があります。",
+                    "parking": "専用の駐車場はなく、周辺に市営の有料観光駐車場があります。野村家には6台分の駐車場があり、大型バスは駐車できません。",
+                    "openingHours": "武家屋敷跡の街路は終日散策できます。武家屋敷や資料館はそれぞれ開館時間・休館日が異なります。"
+                  }
+                },
+                "officialWebsite": "https://visitkanazawa.jp/en/attractions/detail_10195.html",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Nagamachi_Bukeyashiki.jpg/1280px-Nagamachi_Bukeyashiki.jpg",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Nagamachi_Bukeyashiki.jpg/1280px-Nagamachi_Bukeyashiki.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY-SA 3.0",
+                  "attribution": "Hirorinmasa, CC BY-SA 3.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nagamachi_Bukeyashiki.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1,
+                  "max": 2
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Official Kanazawa tourism guidance suggests about 60 minutes for the district; the editorial range allows for a paid residence visit."
+                },
+                "walkingMin": 50,
+                "walkingIntensity": "medium",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for walking the lanes, canals and a residence or museum."
+                },
+                "indoorPercent": 10,
+                "comfort": {
+                  "heatTolerance": 6,
+                  "rainFriendly": 3,
+                  "walkingIntensity": 4
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for an outdoor residential streetscape with limited indoor shelter."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "high",
+                "ratings": {
+                  "overall": 8.5,
+                  "couple": 8.7,
+                  "summer": 7.3,
+                  "winter": 8.7,
+                  "rain": 5,
+                  "food": 6.2,
+                  "photography": 8.9,
+                  "relaxation": 8.1,
+                  "value": 8.8,
+                  "uniqueness": 8.8
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8.5,
+                  "summer": 7.4,
+                  "autumn": 8.7,
+                  "winter": 8.6
+                },
+                "bestMonths": [1, 2, 3, 10, 11, 12],
+                "bestSeason": "Autumn & Winter",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial preference for autumn walks and the winter komo-kake straw coverings; the district is visitable year-round."
+                },
+                "status": "published",
+                "addedAt": "2026-12-16",
+                "admission": {
+                  "state": "not_applicable",
+                  "provenance": "verified_source",
+                  "reasonCode": "free_area_with_optional_paid_components",
+                  "cost": {
+                    "kind": "not_applicable"
+                  },
+                  "scope": "open_area",
+                  "basis": "Official Kanazawa City Tourism Association guidance describes Nagamachi Samurai District as an open streetscape with no single admission product. Paid residences and museums are optional components charged separately; the Nomura Samurai Residence is listed at adult ¥550, high school ¥400 and junior high/elementary ¥250.",
+                  "sourceUrls": [
+                    "https://visitkanazawa.jp/en/attractions/detail_10195.html",
+                    "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10195.html",
+                    "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_50073.html"
+                  ],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12,
+                  "optionalPaidComponents": [
+                    {
+                      "name": "Nomura Samurai Residence (adult admission; scheduled to become ¥750 from 1 April 2027)",
+                      "price": 550,
+                      "sourceUrl": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_50073.html"
+                    },
+                    {
+                      "name": "Other residences and museums in the district (charges vary)",
+                      "sourceUrl": "https://visitkanazawa.jp/en/attractions/detail_10195.html"
+                    }
+                  ]
+                },
+                "localTransport": {
+                  "kind": "unavailable",
+                  "reason": "other",
+                  "detail": "From Kanazawa Station, Hokutetsu local buses and West JR buses stop at Korinbo, about 5 minutes on foot from the district; the Kanazawa Flat Bus Nagamachi route stops at Nagamachi Buke Yashiki Ato. Station-to-stop bus fares are not stored here."
+                },
+                "relationships": {
+                  "parentDestinationId": "kanazawa",
+                  "nearbyDestinationIds": [
+                    "kanazawa",
+                    "omicho-market",
+                    "kenroku-en",
+                    "dt-suzuki-museum",
+                    "kanazawa-21"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-16",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-16",
+                  "freshness": "current",
+                  "changeSummary": "KAI-518: added Nagamachi Samurai District as a Kanazawa child sight with verified official hours, admission and access notes.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://visitkanazawa.jp/en/attractions/detail_10195.html",
+                      "title": "Visit Kanazawa: Nagamachi Samurai District",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10195.html",
+                      "title": "Kanazawa City Tourism Association: Nagamachi Samurai District (Japanese)",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_50073.html",
+                      "title": "Kanazawa City Tourism Association: Nomura Samurai Residence",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E7%94%BA%E6%AD%A6%E5%AE%B6%E5%B1%8B%E6%95%B7%E8%B7%A1",
+                      "title": "Japanese Wikipedia: 長町武家屋敷跡",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://www.wikidata.org/wiki/Q11653513",
+                      "title": "Wikidata: Nagamachi Samurai District",
+                      "accessedAt": "2026-12-16"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://visitkanazawa.jp/en/attractions/detail_10195.html",
+                        "title": "Visit Kanazawa: Nagamachi Samurai District",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://visitkanazawa.jp/en/attractions/detail_10195.html",
+                        "title": "Visit Kanazawa: Nagamachi Samurai District",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10195.html",
+                        "title": "Kanazawa City Tourism Association: Nagamachi Samurai District (Japanese)",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://visitkanazawa.jp/en/attractions/detail_10195.html",
+                        "title": "Visit Kanazawa: Nagamachi Samurai District",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://visitkanazawa.jp/en/attractions/detail_10195.html",
+                        "title": "Visit Kanazawa: Nagamachi Samurai District",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10195.html",
+                        "title": "Kanazawa City Tourism Association: Nagamachi Samurai District (Japanese)",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_50073.html",
+                        "title": "Kanazawa City Tourism Association: Nomura Samurai Residence",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "manual",
+                        "url": "https://www.wikidata.org/wiki/Q11653513",
+                        "title": "Wikidata: Nagamachi Samurai District",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 6.2,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1147
+            }
+          ]
+        },
+        {
+          "id": "dt-suzuki-museum",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "dt-suzuki-museum",
+                "name": "D.T. Suzuki Museum",
+                "nameJa": "鈴木大拙館",
+                "aliases": [
+                  "鈴木大拙館",
+                  "すずきだいせつかん",
+                  "D.T. Suzuki Museum",
+                  "D. T. Suzuki Museum",
+                  "Daisetz Suzuki Museum",
+                  "D.T. Suzuki"
+                ],
+                "prefecture": "Ishikawa",
+                "region": "Chubu",
+                "kind": "museum",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Ishikawa:kanazawa",
+                "coordinates": {
+                  "lat": 36.55763889,
+                  "lng": 136.66097222
+                },
+                "categories": [
+                  "Museum",
+                  "Culture",
+                  "Philosophy",
+                  "Architecture",
+                  "Rain-friendly"
+                ],
+                "tags": [
+                  "D.T. Suzuki Museum",
+                  "鈴木大拙館",
+                  "Kanazawa",
+                  "Ishikawa",
+                  "D.T. Suzuki",
+                  "Zen",
+                  "Philosophy",
+                  "Architecture"
+                ],
+                "description": "A contemplative museum in Kanazawa dedicated to the Buddhist philosopher D.T. Suzuki, with Taniguchi-designed galleries and gardens.",
+                "highlights": [
+                  "Exhibition and contemplative wings on D.T. Suzuki's life and thought",
+                  "Water Mirror Garden and quiet garden spaces",
+                  "Yoshio Taniguchi's restrained architecture"
+                ],
+                "notes": "Open 09:30–17:00 (last admission 16:30), closed Mondays except when Monday is a national holiday and the following weekday instead, and closed December 29–January 3; occasional exhibition-change closures are posted on the official site. Adult admission is ¥310 (¥260 for groups of 20 or more); visitors aged 65 and over or with a disability certificate pay ¥210, and high school students and younger are free. From Kanazawa Station, Hokutetsu buses and the Jokamachi Kanazawa Excursion Bus stop at Hondamachi, about 4 minutes on foot. There is no museum parking; use nearby paid lots.",
+                "notesJa": "開館時間は9:30〜17:00（最終入館16:30）、月曜休館（祝日の場合は翌平日）、年末年始（12月29日〜1月3日）休館。展示替え等による臨時休館は公式サイトで案内されます。入館料は一般310円（20名以上の団体260円）、65歳以上・障害者手帳をお持ちの方は210円、高校生以下は無料。金沢駅から北鉄バスまたは城下まち金沢周遊バスで本多町バス停まで、徒歩約4分です。駐車場はありませんので近隣の有料駐車場をご利用ください。",
+                "parking": "No museum parking; nearby paid parking is available (Kanazawa Opera House paid lot is about 4 minutes on foot).",
+                "parkingJa": "専用駐車場はありません。近隣の有料駐車場（金沢歌劇座駐車場から徒歩約4分）をご利用ください。",
+                "openingHours": "09:30–17:00 (last admission 16:30). Closed Mondays (or the following weekday if Monday is a holiday), December 29–January 3, and occasional exhibition-change periods.",
+                "openingHoursJa": "9:30〜17:00（最終入館16:30）。月曜休館（祝日の場合は翌平日）、12月29日〜1月3日、展示替え等による臨時休館あり。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://www.kanazawa-museum.jp/daisetz/access.html"
+                },
+                "content": {
+                  "en": {
+                    "name": "D.T. Suzuki Museum",
+                    "description": "A contemplative museum in Kanazawa dedicated to the Buddhist philosopher D.T. Suzuki, with Taniguchi-designed galleries and gardens.",
+                    "highlights": [
+                      "Exhibition and contemplative wings on D.T. Suzuki's life and thought",
+                      "Water Mirror Garden and quiet garden spaces",
+                      "Yoshio Taniguchi's restrained architecture"
+                    ],
+                    "notes": "Open 09:30–17:00 (last admission 16:30), closed Mondays except when Monday is a national holiday and the following weekday instead, and closed December 29–January 3; occasional exhibition-change closures are posted on the official site. Adult admission is ¥310 (¥260 for groups of 20 or more); visitors aged 65 and over or with a disability certificate pay ¥210, and high school students and younger are free. From Kanazawa Station, Hokutetsu buses and the Jokamachi Kanazawa Excursion Bus stop at Hondamachi, about 4 minutes on foot. There is no museum parking; use nearby paid lots.",
+                    "parking": "No museum parking; nearby paid parking is available (Kanazawa Opera House paid lot is about 4 minutes on foot).",
+                    "openingHours": "09:30–17:00 (last admission 16:30). Closed Mondays (or the following weekday if Monday is a holiday), December 29–January 3, and occasional exhibition-change periods."
+                  },
+                  "ja": {
+                    "name": "鈴木大拙館",
+                    "description": "金沢が生んだ仏教哲学者・鈴木大拙を紹介する博物館。谷口吉生設計の展示棟と思索空間、水鏡の庭で静かな時間を過ごせます。",
+                    "highlights": [
+                      "鈴木大拙の生涯と思想を紹介する展示棟",
+                      "水鏡の庭と静かな思索空間",
+                      "谷口吉生の端正な建築"
+                    ],
+                    "notes": "開館時間は9:30〜17:00（最終入館16:30）、月曜休館（祝日の場合は翌平日）、年末年始（12月29日〜1月3日）休館。展示替え等による臨時休館は公式サイトで案内されます。入館料は一般310円（20名以上の団体260円）、65歳以上・障害者手帳をお持ちの方は210円、高校生以下は無料。金沢駅から北鉄バスまたは城下まち金沢周遊バスで本多町バス停まで、徒歩約4分です。駐車場はありませんので近隣の有料駐車場をご利用ください。",
+                    "parking": "専用駐車場はありません。近隣の有料駐車場（金沢歌劇座駐車場から徒歩約4分）をご利用ください。",
+                    "openingHours": "9:30〜17:00（最終入館16:30）。月曜休館（祝日の場合は翌平日）、12月29日〜1月3日、展示替え等による臨時休館あり。"
+                  }
+                },
+                "officialWebsite": "https://www.kanazawa-museum.jp/daisetz/english/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/%E9%88%B4%E6%9C%A8%E5%A4%A7%E6%8B%99%E9%A4%A8001.jpg/1920px-%E9%88%B4%E6%9C%A8%E5%A4%A7%E6%8B%99%E9%A4%A8001.jpg",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/%E9%88%B4%E6%9C%A8%E5%A4%A7%E6%8B%99%E9%A4%A8001.jpg/1920px-%E9%88%B4%E6%9C%A8%E5%A4%A7%E6%8B%99%E9%A4%A8001.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY 2.1 jp",
+                  "attribution": "金沢市, CC BY 2.1 jp, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:鈴木大拙館001.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1,
+                  "max": 1.5
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for the exhibition wing, contemplative space and gardens at a quiet pace."
+                },
+                "walkingMin": 25,
+                "walkingIntensity": "low",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for walking through the museum wings and compact gardens."
+                },
+                "indoorPercent": 70,
+                "comfort": {
+                  "heatTolerance": 8,
+                  "rainFriendly": 8,
+                  "walkingIntensity": 2
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for a mostly indoor museum with covered corridors and small outdoor gardens."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "low",
+                "ratings": {
+                  "overall": 8.7,
+                  "couple": 8.6,
+                  "summer": 7.8,
+                  "winter": 8.3,
+                  "rain": 8.8,
+                  "food": 4.5,
+                  "photography": 8.8,
+                  "relaxation": 9.4,
+                  "value": 8.9,
+                  "uniqueness": 9
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8.4,
+                  "summer": 7.7,
+                  "autumn": 8.8,
+                  "winter": 8
+                },
+                "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+                "bestSeason": "All Year",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial preference for a year-round indoor museum whose gardens change with the seasons."
+                },
+                "status": "published",
+                "addedAt": "2026-12-16",
+                "admission": {
+                  "state": "verified_paid",
+                  "provenance": "verified_source",
+                  "cost": {
+                    "kind": "bounded",
+                    "min": 310,
+                    "max": 310
+                  },
+                  "scope": "general_entry",
+                  "basis": "Official D.T. Suzuki Museum guidance: general adult admission ¥310 (¥260 for groups of 20 or more); visitors aged 65 and over or with a disability certificate ¥210 (free on holidays); high school students and younger free. Combined city passes, group rates and optional purchases are separate.",
+                  "sourceUrls": [
+                    "https://www.kanazawa-museum.jp/daisetz/english/about.html",
+                    "https://www.kanazawa-museum.jp/daisetz/access.html",
+                    "https://visitkanazawa.jp/en/attractions/detail_10156.html"
+                  ],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12
+                },
+                "localTransport": {
+                  "kind": "unavailable",
+                  "reason": "other",
+                  "detail": "Hokutetsu buses and the Jokamachi Kanazawa Excursion Bus stop at Hondamachi, about 4 minutes on foot from the museum; the bus fare is not stored here. There is no museum parking."
+                },
+                "relationships": {
+                  "parentDestinationId": "kanazawa",
+                  "nearbyDestinationIds": [
+                    "kanazawa",
+                    "nagamachi-samurai-district",
+                    "kenroku-en",
+                    "kanazawa-21",
+                    "national-crafts-museum-kanazawa"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-16",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-16",
+                  "freshness": "current",
+                  "changeSummary": "KAI-518: added D.T. Suzuki Museum as a Kanazawa child sight with verified official hours, admission and access notes.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://www.kanazawa-museum.jp/daisetz/english/about.html",
+                      "title": "D.T. Suzuki Museum: facilities, hours and admission",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.kanazawa-museum.jp/daisetz/english/access.html",
+                      "title": "D.T. Suzuki Museum: access",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.kanazawa-museum.jp/daisetz/access.html",
+                      "title": "鈴木大拙館：交通案内・開館時間・入館料",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://visitkanazawa.jp/en/attractions/detail_10156.html",
+                      "title": "Visit Kanazawa: D.T. Suzuki Museum",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E5%A4%A7%E6%8B%99%E9%A4%A8",
+                      "title": "Japanese Wikipedia: 鈴木大拙館",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://www.wikidata.org/wiki/Q11648713",
+                      "title": "Wikidata: D. T. Suzuki Museum",
+                      "accessedAt": "2026-12-16"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://visitkanazawa.jp/en/attractions/detail_10156.html",
+                        "title": "Visit Kanazawa: D.T. Suzuki Museum",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.kanazawa-museum.jp/daisetz/english/about.html",
+                        "title": "D.T. Suzuki Museum: facilities, hours and admission",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://www.kanazawa-museum.jp/daisetz/english/about.html",
+                        "title": "D.T. Suzuki Museum: facilities, hours and admission",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.kanazawa-museum.jp/daisetz/access.html",
+                        "title": "鈴木大拙館：交通案内・開館時間・入館料",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.kanazawa-museum.jp/daisetz/english/access.html",
+                        "title": "D.T. Suzuki Museum: access",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://www.kanazawa-museum.jp/daisetz/english/about.html",
+                        "title": "D.T. Suzuki Museum: facilities, hours and admission",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.kanazawa-museum.jp/daisetz/access.html",
+                        "title": "鈴木大拙館：交通案内・開館時間・入館料",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://www.kanazawa-museum.jp/daisetz/english/about.html",
+                        "title": "D.T. Suzuki Museum: facilities, hours and admission",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.kanazawa-museum.jp/daisetz/access.html",
+                        "title": "鈴木大拙館：交通案内・開館時間・入館料",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "manual",
+                        "url": "https://www.wikidata.org/wiki/Q11648713",
+                        "title": "Wikidata: D. T. Suzuki Museum",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.2,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1148
+            }
+          ]
+        },
+        {
+          "id": "national-crafts-museum-kanazawa",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "national-crafts-museum-kanazawa",
+                "name": "National Crafts Museum Kanazawa",
+                "nameJa": "国立工芸館",
+                "aliases": [
+                  "国立工芸館",
+                  "こくりつこうげいかん",
+                  "National Crafts Museum Kanazawa",
+                  "National Crafts Museum",
+                  "The National Crafts Museum",
+                  "MOMAT Crafts"
+                ],
+                "prefecture": "Ishikawa",
+                "region": "Chubu",
+                "kind": "museum",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Ishikawa:kanazawa",
+                "coordinates": {
+                  "lat": 36.55916667,
+                  "lng": 136.66180556
+                },
+                "categories": [
+                  "Museum",
+                  "Craft",
+                  "Art",
+                  "Culture",
+                  "Architecture",
+                  "Rain-friendly"
+                ],
+                "tags": [
+                  "National Crafts Museum Kanazawa",
+                  "国立工芸館",
+                  "Kanazawa",
+                  "Ishikawa",
+                  "Craft",
+                  "Kogei",
+                  "Traditional Craft",
+                  "Museum"
+                ],
+                "description": "Japan's national museum devoted to crafts, housed in restored Meiji-era military buildings in Kanazawa's cultural quarter.",
+                "highlights": [
+                  "Modern and contemporary Japanese crafts and design",
+                  "Restored Meiji-era former military buildings",
+                  "Works by Living National Treasures"
+                ],
+                "notes": "Open 09:30–17:30 (last admission 17:00), closed Mondays (open on a holiday Monday and closed the following weekday), during exhibition-change periods and the New Year holidays. Admission varies by exhibition; the current special exhibition charges general adults ¥1,200 (university students ¥800; high school students and under 18 free), with group and discount rates separate. From Kanazawa Station East Gate, a Hokutetsu local bus to Dewamachi takes about 12 minutes and the museum is about 5 minutes on foot; Kanazawa Loop Bus to Hirosaka, 21st Century Museum is about 7–9 minutes on foot. Parking is available at nearby prefectural museum lots.",
+                "notesJa": "開館時間は9:30〜17:30（入館は17:00まで）、月曜休館（祝休日の場合は開館し、翌平日休館）、展示替期間・年末年始休館。観覧料は展覧会により異なり、現在の企画展は一般1,200円（大学生800円、高校生以下・18歳未満無料）で、団体・割引料金は別です。金沢駅東口から北鉄バスで出羽町バス停まで約12分、徒歩約5分。城下まち金沢周遊バスで広坂・21世紀美術館バス停まで乗車し、徒歩約7〜9分です。近隣の県立美術館駐車場などを利用できます。",
+                "parking": "Nearby prefectural museum parking: Noh Theater lot (128 cars, about 4 minutes on foot), Museum of Art lot (60 cars, about 3 minutes) and Museum of History lot (45 cars, about 1 minute); check current lot rules on site.",
+                "parkingJa": "近隣の県立施設駐車場を利用できます（県立能楽堂128台・徒歩約4分、県立美術館60台・徒歩約3分、県立歴史博物館45台・徒歩約1分）。現地の利用案内をご確認ください。",
+                "openingHours": "09:30–17:30 (last admission 17:00). Closed Mondays (or the following weekday if Monday is a holiday), exhibition-change periods and the New Year holidays; check the current exhibition calendar.",
+                "openingHoursJa": "9:30〜17:30（入館は17:00まで）。月曜休館（祝休日の場合は開館し、翌平日休館）、展示替期間・年末年始休館。現在の展覧会カレンダーをご確認ください。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://www.momat.go.jp/craft-museum/en"
+                },
+                "content": {
+                  "en": {
+                    "name": "National Crafts Museum Kanazawa",
+                    "description": "Japan's national museum devoted to crafts, housed in restored Meiji-era military buildings in Kanazawa's cultural quarter.",
+                    "highlights": [
+                      "Modern and contemporary Japanese crafts and design",
+                      "Restored Meiji-era former military buildings",
+                      "Works by Living National Treasures"
+                    ],
+                    "notes": "Open 09:30–17:30 (last admission 17:00), closed Mondays (open on a holiday Monday and closed the following weekday), during exhibition-change periods and the New Year holidays. Admission varies by exhibition; the current special exhibition charges general adults ¥1,200 (university students ¥800; high school students and under 18 free), with group and discount rates separate. From Kanazawa Station East Gate, a Hokutetsu local bus to Dewamachi takes about 12 minutes and the museum is about 5 minutes on foot; Kanazawa Loop Bus to Hirosaka, 21st Century Museum is about 7–9 minutes on foot. Parking is available at nearby prefectural museum lots.",
+                    "parking": "Nearby prefectural museum parking: Noh Theater lot (128 cars, about 4 minutes on foot), Museum of Art lot (60 cars, about 3 minutes) and Museum of History lot (45 cars, about 1 minute); check current lot rules on site.",
+                    "openingHours": "09:30–17:30 (last admission 17:00). Closed Mondays (or the following weekday if Monday is a holiday), exhibition-change periods and the New Year holidays; check the current exhibition calendar."
+                  },
+                  "ja": {
+                    "name": "国立工芸館",
+                    "description": "金沢市出羽町にある工芸とデザインの国立美術館。旧陸軍第九師団司令部庁舎などの明治建築を活用し、伝統工芸から現代の工芸・デザインまでを紹介します。",
+                    "highlights": [
+                      "近現代の工芸とデザインのコレクション",
+                      "旧陸軍第九師団司令部庁舎などの明治建築",
+                      "人間国宝による工芸作品"
+                    ],
+                    "notes": "開館時間は9:30〜17:30（入館は17:00まで）、月曜休館（祝休日の場合は開館し、翌平日休館）、展示替期間・年末年始休館。観覧料は展覧会により異なり、現在の企画展は一般1,200円（大学生800円、高校生以下・18歳未満無料）で、団体・割引料金は別です。金沢駅東口から北鉄バスで出羽町バス停まで約12分、徒歩約5分。城下まち金沢周遊バスで広坂・21世紀美術館バス停まで乗車し、徒歩約7〜9分です。近隣の県立美術館駐車場などを利用できます。",
+                    "parking": "近隣の県立施設駐車場を利用できます（県立能楽堂128台・徒歩約4分、県立美術館60台・徒歩約3分、県立歴史博物館45台・徒歩約1分）。現地の利用案内をご確認ください。",
+                    "openingHours": "9:30〜17:30（入館は17:00まで）。月曜休館（祝休日の場合は開館し、翌平日休館）、展示替期間・年末年始休館。現在の展覧会カレンダーをご確認ください。"
+                  }
+                },
+                "officialWebsite": "https://www.momat.go.jp/craft-museum/en",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/National_Crafts_Museum_in_Kanazawa_20201116-001.jpg/1920px-National_Crafts_Museum_in_Kanazawa_20201116-001.jpg",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/National_Crafts_Museum_in_Kanazawa_20201116-001.jpg/1920px-National_Crafts_Museum_in_Kanazawa_20201116-001.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY-SA 4.0",
+                  "attribution": "J o, CC BY-SA 4.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Crafts_Museum_in_Kanazawa_20201116-001.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1.5,
+                  "max": 2.5
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for the special exhibition, collection displays and the historic buildings."
+                },
+                "walkingMin": 35,
+                "walkingIntensity": "low",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for walking through the galleries and between the two historic buildings."
+                },
+                "indoorPercent": 92,
+                "comfort": {
+                  "heatTolerance": 9,
+                  "rainFriendly": 9,
+                  "walkingIntensity": 2
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for an indoor museum visit with lifts, seats and a shop."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "low",
+                "ratings": {
+                  "overall": 8.6,
+                  "couple": 8.4,
+                  "summer": 7.9,
+                  "winter": 8.3,
+                  "rain": 9,
+                  "food": 5,
+                  "photography": 8.6,
+                  "relaxation": 8.7,
+                  "value": 8.4,
+                  "uniqueness": 8.9
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8.6,
+                  "summer": 8,
+                  "autumn": 8.7,
+                  "winter": 8.2
+                },
+                "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+                "bestSeason": "All Year (indoor)",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Indoor national museum with changing exhibitions throughout the year; seasonal outdoor walks around Kenrokuen are separate."
+                },
+                "status": "published",
+                "addedAt": "2026-12-16",
+                "admission": {
+                  "state": "verified_paid",
+                  "provenance": "verified_source",
+                  "cost": {
+                    "kind": "bounded",
+                    "min": 1200,
+                    "max": 1200
+                  },
+                  "scope": "general_entry",
+                  "basis": "Official National Crafts Museum exhibition page for the current special exhibition (9 October 2026–11 January 2027): general adult admission ¥1,200; university students ¥800; high school students and under 18 free. Group and discount rates are separate, and admission varies by exhibition period, so check the official tickets page before visiting.",
+                  "sourceUrls": [
+                    "https://www.momat.go.jp/craft-museum/exhibitions/573",
+                    "https://www.momat.go.jp/craft-museum/en/tickets",
+                    "https://www.momat.go.jp/craft-museum/en"
+                  ],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12
+                },
+                "localTransport": {
+                  "kind": "unavailable",
+                  "reason": "other",
+                  "detail": "From JR Kanazawa Station East Gate bus terminal, Hokutetsu local buses to Dewamachi take about 12 minutes and the museum is about 5 minutes on foot; Kanazawa Loop Buses to Hirosaka, 21st Century Museum take about 18–20 minutes and the museum is about 7 minutes on foot. Bus fares are not stored here."
+                },
+                "relationships": {
+                  "parentDestinationId": "kanazawa",
+                  "nearbyDestinationIds": [
+                    "kanazawa",
+                    "dt-suzuki-museum",
+                    "kenroku-en",
+                    "kanazawa-21"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-16",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-16",
+                  "freshness": "current",
+                  "changeSummary": "KAI-518: added National Crafts Museum Kanazawa as a Kanazawa child sight with verified official hours, admission and access notes.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://www.momat.go.jp/craft-museum/en",
+                      "title": "National Crafts Museum: visitor information (English)",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.momat.go.jp/craft-museum/en/tickets",
+                      "title": "National Crafts Museum: tickets (English)",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.momat.go.jp/craft-museum/en/access",
+                      "title": "National Crafts Museum: access (English)",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.momat.go.jp/craft-museum/exhibitions/573",
+                      "title": "国立工芸館：デザイン・クロニクル展 開催概要・観覧料",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://visitkanazawa.jp/en/attractions/detail_50488.html",
+                      "title": "Visit Kanazawa: National Crafts Museum",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E5%B7%A5%E8%8A%B8%E9%A4%A8",
+                      "title": "Japanese Wikipedia: 国立工芸館",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://www.wikidata.org/wiki/Q101001030",
+                      "title": "Wikidata: National Crafts Museum",
+                      "accessedAt": "2026-12-16"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://www.momat.go.jp/craft-museum/en",
+                        "title": "National Crafts Museum: visitor information (English)",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://visitkanazawa.jp/en/attractions/detail_50488.html",
+                        "title": "Visit Kanazawa: National Crafts Museum",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://www.momat.go.jp/craft-museum/en",
+                        "title": "National Crafts Museum: visitor information (English)",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.momat.go.jp/craft-museum/en/tickets",
+                        "title": "National Crafts Museum: tickets (English)",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.momat.go.jp/craft-museum/en/access",
+                        "title": "National Crafts Museum: access (English)",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.momat.go.jp/craft-museum/exhibitions/573",
+                        "title": "国立工芸館：デザイン・クロニクル展 開催概要・観覧料",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://www.momat.go.jp/craft-museum/en",
+                        "title": "National Crafts Museum: visitor information (English)",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://www.momat.go.jp/craft-museum/exhibitions/573",
+                        "title": "国立工芸館：デザイン・クロニクル展 開催概要・観覧料",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.momat.go.jp/craft-museum/en/tickets",
+                        "title": "National Crafts Museum: tickets (English)",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.momat.go.jp/craft-museum/en",
+                        "title": "National Crafts Museum: visitor information (English)",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "manual",
+                        "url": "https://www.wikidata.org/wiki/Q101001030",
+                        "title": "Wikidata: National Crafts Museum",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.1,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1149
+            }
+          ]
+        }
+      ]
     }
   ]
 }

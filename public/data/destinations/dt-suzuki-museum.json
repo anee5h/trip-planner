@@ -1,0 +1,333 @@
+{
+  "id": "dt-suzuki-museum",
+  "name": "D.T. Suzuki Museum",
+  "nameJa": "鈴木大拙館",
+  "aliases": [
+    "鈴木大拙館",
+    "すずきだいせつかん",
+    "D.T. Suzuki Museum",
+    "D. T. Suzuki Museum",
+    "Daisetz Suzuki Museum",
+    "D.T. Suzuki"
+  ],
+  "prefecture": "Ishikawa",
+  "region": "Chubu",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Ishikawa:kanazawa",
+  "coordinates": {
+    "lat": 36.55763889,
+    "lng": 136.66097222
+  },
+  "categories": [
+    "Museum",
+    "Culture",
+    "Philosophy",
+    "Architecture",
+    "Rain-friendly"
+  ],
+  "tags": [
+    "D.T. Suzuki Museum",
+    "鈴木大拙館",
+    "Kanazawa",
+    "Ishikawa",
+    "D.T. Suzuki",
+    "Zen",
+    "Philosophy",
+    "Architecture"
+  ],
+  "description": "A contemplative museum in Kanazawa dedicated to the Buddhist philosopher D.T. Suzuki, with Taniguchi-designed galleries and gardens.",
+  "highlights": [
+    "Exhibition and contemplative wings on D.T. Suzuki's life and thought",
+    "Water Mirror Garden and quiet garden spaces",
+    "Yoshio Taniguchi's restrained architecture"
+  ],
+  "notes": "Open 09:30–17:00 (last admission 16:30), closed Mondays except when Monday is a national holiday and the following weekday instead, and closed December 29–January 3; occasional exhibition-change closures are posted on the official site. Adult admission is ¥310 (¥260 for groups of 20 or more); visitors aged 65 and over or with a disability certificate pay ¥210, and high school students and younger are free. From Kanazawa Station, Hokutetsu buses and the Jokamachi Kanazawa Excursion Bus stop at Hondamachi, about 4 minutes on foot. There is no museum parking; use nearby paid lots.",
+  "notesJa": "開館時間は9:30〜17:00（最終入館16:30）、月曜休館（祝日の場合は翌平日）、年末年始（12月29日〜1月3日）休館。展示替え等による臨時休館は公式サイトで案内されます。入館料は一般310円（20名以上の団体260円）、65歳以上・障害者手帳をお持ちの方は210円、高校生以下は無料。金沢駅から北鉄バスまたは城下まち金沢周遊バスで本多町バス停まで、徒歩約4分です。駐車場はありませんので近隣の有料駐車場をご利用ください。",
+  "parking": "No museum parking; nearby paid parking is available (Kanazawa Opera House paid lot is about 4 minutes on foot).",
+  "parkingJa": "専用駐車場はありません。近隣の有料駐車場（金沢歌劇座駐車場から徒歩約4分）をご利用ください。",
+  "openingHours": "09:30–17:00 (last admission 16:30). Closed Mondays (or the following weekday if Monday is a holiday), December 29–January 3, and occasional exhibition-change periods.",
+  "openingHoursJa": "9:30〜17:00（最終入館16:30）。月曜休館（祝日の場合は翌平日）、12月29日〜1月3日、展示替え等による臨時休館あり。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.kanazawa-museum.jp/daisetz/access.html"
+  },
+  "content": {
+    "en": {
+      "name": "D.T. Suzuki Museum",
+      "description": "A contemplative museum in Kanazawa dedicated to the Buddhist philosopher D.T. Suzuki, with Taniguchi-designed galleries and gardens.",
+      "highlights": [
+        "Exhibition and contemplative wings on D.T. Suzuki's life and thought",
+        "Water Mirror Garden and quiet garden spaces",
+        "Yoshio Taniguchi's restrained architecture"
+      ],
+      "notes": "Open 09:30–17:00 (last admission 16:30), closed Mondays except when Monday is a national holiday and the following weekday instead, and closed December 29–January 3; occasional exhibition-change closures are posted on the official site. Adult admission is ¥310 (¥260 for groups of 20 or more); visitors aged 65 and over or with a disability certificate pay ¥210, and high school students and younger are free. From Kanazawa Station, Hokutetsu buses and the Jokamachi Kanazawa Excursion Bus stop at Hondamachi, about 4 minutes on foot. There is no museum parking; use nearby paid lots.",
+      "parking": "No museum parking; nearby paid parking is available (Kanazawa Opera House paid lot is about 4 minutes on foot).",
+      "openingHours": "09:30–17:00 (last admission 16:30). Closed Mondays (or the following weekday if Monday is a holiday), December 29–January 3, and occasional exhibition-change periods."
+    },
+    "ja": {
+      "name": "鈴木大拙館",
+      "description": "金沢が生んだ仏教哲学者・鈴木大拙を紹介する博物館。谷口吉生設計の展示棟と思索空間、水鏡の庭で静かな時間を過ごせます。",
+      "highlights": [
+        "鈴木大拙の生涯と思想を紹介する展示棟",
+        "水鏡の庭と静かな思索空間",
+        "谷口吉生の端正な建築"
+      ],
+      "notes": "開館時間は9:30〜17:00（最終入館16:30）、月曜休館（祝日の場合は翌平日）、年末年始（12月29日〜1月3日）休館。展示替え等による臨時休館は公式サイトで案内されます。入館料は一般310円（20名以上の団体260円）、65歳以上・障害者手帳をお持ちの方は210円、高校生以下は無料。金沢駅から北鉄バスまたは城下まち金沢周遊バスで本多町バス停まで、徒歩約4分です。駐車場はありませんので近隣の有料駐車場をご利用ください。",
+      "parking": "専用駐車場はありません。近隣の有料駐車場（金沢歌劇座駐車場から徒歩約4分）をご利用ください。",
+      "openingHours": "9:30〜17:00（最終入館16:30）。月曜休館（祝日の場合は翌平日）、12月29日〜1月3日、展示替え等による臨時休館あり。"
+    }
+  },
+  "officialWebsite": "https://www.kanazawa-museum.jp/daisetz/english/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/%E9%88%B4%E6%9C%A8%E5%A4%A7%E6%8B%99%E9%A4%A8001.jpg/1920px-%E9%88%B4%E6%9C%A8%E5%A4%A7%E6%8B%99%E9%A4%A8001.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/%E9%88%B4%E6%9C%A8%E5%A4%A7%E6%8B%99%E9%A4%A8001.jpg/1920px-%E9%88%B4%E6%9C%A8%E5%A4%A7%E6%8B%99%E9%A4%A8001.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.1 jp",
+    "attribution": "金沢市, CC BY 2.1 jp, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:鈴木大拙館001.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the exhibition wing, contemplative space and gardens at a quiet pace."
+  },
+  "walkingMin": 25,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking through the museum wings and compact gardens."
+  },
+  "indoorPercent": 70,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 8,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for a mostly indoor museum with covered corridors and small outdoor gardens."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 8.6,
+    "summer": 7.8,
+    "winter": 8.3,
+    "rain": 8.8,
+    "food": 4.5,
+    "photography": 8.8,
+    "relaxation": 9.4,
+    "value": 8.9,
+    "uniqueness": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.4,
+    "summer": 7.7,
+    "autumn": 8.8,
+    "winter": 8
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial preference for a year-round indoor museum whose gardens change with the seasons."
+  },
+  "status": "published",
+  "addedAt": "2026-12-16",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 310,
+      "max": 310
+    },
+    "scope": "general_entry",
+    "basis": "Official D.T. Suzuki Museum guidance: general adult admission ¥310 (¥260 for groups of 20 or more); visitors aged 65 and over or with a disability certificate ¥210 (free on holidays); high school students and younger free. Combined city passes, group rates and optional purchases are separate.",
+    "sourceUrls": [
+      "https://www.kanazawa-museum.jp/daisetz/english/about.html",
+      "https://www.kanazawa-museum.jp/daisetz/access.html",
+      "https://visitkanazawa.jp/en/attractions/detail_10156.html"
+    ],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "other",
+    "detail": "Hokutetsu buses and the Jokamachi Kanazawa Excursion Bus stop at Hondamachi, about 4 minutes on foot from the museum; the bus fare is not stored here. There is no museum parking."
+  },
+  "relationships": {
+    "parentDestinationId": "kanazawa",
+    "nearbyDestinationIds": [
+      "kanazawa",
+      "nagamachi-samurai-district",
+      "kenroku-en",
+      "kanazawa-21",
+      "national-crafts-museum-kanazawa"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-16",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-16",
+    "freshness": "current",
+    "changeSummary": "KAI-518: added D.T. Suzuki Museum as a Kanazawa child sight with verified official hours, admission and access notes.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.kanazawa-museum.jp/daisetz/english/about.html",
+        "title": "D.T. Suzuki Museum: facilities, hours and admission",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kanazawa-museum.jp/daisetz/english/access.html",
+        "title": "D.T. Suzuki Museum: access",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.kanazawa-museum.jp/daisetz/access.html",
+        "title": "鈴木大拙館：交通案内・開館時間・入館料",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://visitkanazawa.jp/en/attractions/detail_10156.html",
+        "title": "Visit Kanazawa: D.T. Suzuki Museum",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E5%A4%A7%E6%8B%99%E9%A4%A8",
+        "title": "Japanese Wikipedia: 鈴木大拙館",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.wikidata.org/wiki/Q11648713",
+        "title": "Wikidata: D. T. Suzuki Museum",
+        "accessedAt": "2026-12-16"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://visitkanazawa.jp/en/attractions/detail_10156.html",
+          "title": "Visit Kanazawa: D.T. Suzuki Museum",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://www.kanazawa-museum.jp/daisetz/english/about.html",
+          "title": "D.T. Suzuki Museum: facilities, hours and admission",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.kanazawa-museum.jp/daisetz/english/about.html",
+          "title": "D.T. Suzuki Museum: facilities, hours and admission",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://www.kanazawa-museum.jp/daisetz/access.html",
+          "title": "鈴木大拙館：交通案内・開館時間・入館料",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://www.kanazawa-museum.jp/daisetz/english/access.html",
+          "title": "D.T. Suzuki Museum: access",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.kanazawa-museum.jp/daisetz/english/about.html",
+          "title": "D.T. Suzuki Museum: facilities, hours and admission",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://www.kanazawa-museum.jp/daisetz/access.html",
+          "title": "鈴木大拙館：交通案内・開館時間・入館料",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.kanazawa-museum.jp/daisetz/english/about.html",
+          "title": "D.T. Suzuki Museum: facilities, hours and admission",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://www.kanazawa-museum.jp/daisetz/access.html",
+          "title": "鈴木大拙館：交通案内・開館時間・入館料",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://www.wikidata.org/wiki/Q11648713",
+          "title": "Wikidata: D. T. Suzuki Museum",
+          "accessedAt": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

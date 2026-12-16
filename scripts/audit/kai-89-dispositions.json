@@ -1063,6 +1063,11 @@
       "category": "B",
       "action": "confidence-gated",
       "reason": "KAI-516 reviewed Numazu Port Market Area as a compact dining street with some indoor shelter alongside existing records. Keep the low-confidence editorial comfort estimate."
+    },
+    "comfort:a5ec21d6bc5c": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-518 reviewed Omicho Market's derived compact-arcade comfort vector alongside Ensuin and Fujita Memorial Garden. The shared 5/6/3 vector is low-confidence editorial/model comfort evidence only; keep it confidence gated."
     }
   }
 }

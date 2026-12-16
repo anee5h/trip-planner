@@ -1015,6 +1015,15 @@ const japaneseLabels: Record<string, string> = {
   Music: "音楽",
   "Scenic Ride": "景観列車",
   "Steam Train": "蒸気機関車",
+  Craft: "工芸",
+  Samurai: "侍",
+  "Earthen Wall": "土塀",
+  Philosophy: "哲学",
+  Teahouse: "茶屋",
+  Geisha: "芸妓",
+  "Komo-kake": "こも掛け",
+  Kogei: "工芸",
+  "Food Culture": "食文化",
 };
 
 export function formatPrefecture(prefecture: string, locale: "en" | "ja") {

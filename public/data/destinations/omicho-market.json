@@ -1,0 +1,339 @@
+{
+  "id": "omicho-market",
+  "name": "Omicho Market",
+  "nameJa": "近江町市場",
+  "aliases": [
+    "近江町市場",
+    "おうみちょういちば",
+    "おみちょ",
+    "Omicho Market",
+    "Omicho Ichiba",
+    "Omicho-ichiba"
+  ],
+  "prefecture": "Ishikawa",
+  "region": "Chubu",
+  "kind": "market",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Ishikawa:kanazawa",
+  "coordinates": {
+    "lat": 36.57111111,
+    "lng": 136.65638889
+  },
+  "categories": ["Food", "Market", "Seafood", "Shopping", "Culture"],
+  "tags": [
+    "Omicho Market",
+    "近江町市場",
+    "おみちょ",
+    "Kanazawa",
+    "Ishikawa",
+    "Seafood",
+    "Market",
+    "Crab",
+    "Food Culture"
+  ],
+  "description": "A bustling covered market in central Kanazawa, where roughly 170 stalls sell Sea of Japan seafood, produce and local specialties.",
+  "highlights": [
+    "Roughly 170 fishmongers, grocers and food stalls",
+    "Seasonal crab, yellowtail and shrimp from the Sea of Japan",
+    "Seafood bowls and sushi counters around the arcade"
+  ],
+  "notes": "The arcade is open to walk without an admission fee; individual shops keep their own hours, with the market association listing roughly 09:00–16:00 (restaurants may stay open later). Many shops close on Wednesdays and January 1–4. From Kanazawa Station's Kenrokuen exit it is about a 15-minute walk, or a short Hokutetsu bus or Machi Bus ride to the Musashigatsuji stop. Paid parking is available at the attached lots, and food and shopping purchases are separate.",
+  "notesJa": "アーケードは入場無料で散策でき、各店舗の営業時間は異なります（市場案内ではおおよそ9:00〜16:00、飲食店はより遅くまで営業する場合があります）。水曜日と1月1〜4日は休業の店が多いです。金沢駅兼六園口から徒歩約15分、または北鉄バス・まちバスで武蔵ヶ辻バス停まで短時間です。近隣の有料駐車場を利用でき、食事・買い物は別料金です。",
+  "parking": "Paid market parking at nearby lots, including Omicho Ichibakan and Omicho Fureai Hall; fees vary by lot (official parking guide lists ¥100 for 30 minutes and ¥150 for 1 hour).",
+  "parkingJa": "近江町いちば館・近江町ふれあい館など近隣に有料駐車場があります（公式案内では30分100円、1時間150円など）。",
+  "openingHours": "Arcade open to walk; individual shop hours vary (market association lists roughly 09:00–16:00, restaurants may stay open later). Many shops close Wednesdays and January 1–4.",
+  "openingHoursJa": "アーケードは自由に散策できます。店舗ごとに営業時間が異なり、市場案内ではおおよそ9:00〜16:00（飲食店はより遅くまで営業の場合あり）。水曜日と1月1〜4日は休業の店が多いです。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10030.html"
+  },
+  "content": {
+    "en": {
+      "name": "Omicho Market",
+      "description": "A bustling covered market in central Kanazawa, where roughly 170 stalls sell Sea of Japan seafood, produce and local specialties.",
+      "highlights": [
+        "Roughly 170 fishmongers, grocers and food stalls",
+        "Seasonal crab, yellowtail and shrimp from the Sea of Japan",
+        "Seafood bowls and sushi counters around the arcade"
+      ],
+      "notes": "The arcade is open to walk without an admission fee; individual shops keep their own hours, with the market association listing roughly 09:00–16:00 (restaurants may stay open later). Many shops close on Wednesdays and January 1–4. From Kanazawa Station's Kenrokuen exit it is about a 15-minute walk, or a short Hokutetsu bus or Machi Bus ride to the Musashigatsuji stop. Paid parking is available at the attached lots, and food and shopping purchases are separate.",
+      "parking": "Paid market parking at nearby lots, including Omicho Ichibakan and Omicho Fureai Hall; fees vary by lot (official parking guide lists ¥100 for 30 minutes and ¥150 for 1 hour).",
+      "openingHours": "Arcade open to walk; individual shop hours vary (market association lists roughly 09:00–16:00, restaurants may stay open later). Many shops close Wednesdays and January 1–4."
+    },
+    "ja": {
+      "name": "近江町市場",
+      "description": "金沢市中心部の武蔵ヶ辻にあるアーケード市場。日本海の海産物や加賀野菜、総菜など約170店が並び、市民の台所としても観光の立ち寄り先としても賑わいます。",
+      "highlights": [
+        "鮮魚店や青果店、飲食店など約170店",
+        "日本海のカニ・ぶり・エビなどの旬の魚介",
+        "アーケード周辺の海鮮丼や寿司店"
+      ],
+      "notes": "アーケードは入場無料で散策でき、各店舗の営業時間は異なります（市場案内ではおおよそ9:00〜16:00、飲食店はより遅くまで営業する場合があります）。水曜日と1月1〜4日は休業の店が多いです。金沢駅兼六園口から徒歩約15分、または北鉄バス・まちバスで武蔵ヶ辻バス停まで短時間です。近隣の有料駐車場を利用でき、食事・買い物は別料金です。",
+      "parking": "近江町いちば館・近江町ふれあい館など近隣に有料駐車場があります（公式案内では30分100円、1時間150円など）。",
+      "openingHours": "アーケードは自由に散策できます。店舗ごとに営業時間が異なり、市場案内ではおおよそ9:00〜16:00（飲食店はより遅くまで営業の場合あり）。水曜日と1月1〜4日は休業の店が多いです。"
+    }
+  },
+  "officialWebsite": "https://ohmicho-ichiba.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Omicho-ichiba_%E8%BF%91%E6%B1%9F%E7%94%BA%E5%B8%82%E5%A0%B4_A091185.JPG/1280px-Omicho-ichiba_%E8%BF%91%E6%B1%9F%E7%94%BA%E5%B8%82%E5%A0%B4_A091185.JPG",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Omicho-ichiba_%E8%BF%91%E6%B1%9F%E7%94%BA%E5%B8%82%E5%A0%B4_A091185.JPG/1280px-Omicho-ichiba_%E8%BF%91%E6%B1%9F%E7%94%BA%E5%B8%82%E5%A0%B4_A091185.JPG",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "松岡明芳, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Omicho-ichiba_近江町市場_A091185.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for browsing the arcade, buying snacks and having a meal."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking through the market arcade and nearby blocks."
+  },
+  "indoorPercent": 40,
+  "comfort": {
+    "heatTolerance": 5,
+    "rainFriendly": 6,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "model",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "derived from indoorPercent=40, kind='market', walkingMin=45"
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 8.2,
+    "summer": 8,
+    "winter": 8.8,
+    "rain": 6.2,
+    "food": 9.5,
+    "photography": 7.6,
+    "relaxation": 7.4,
+    "value": 8.8,
+    "uniqueness": 8.2
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.4,
+    "summer": 8,
+    "autumn": 8.6,
+    "winter": 8.5
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial preference for winter crab and seafood season, with the market open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-16",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Kanazawa City Tourism Association and Omicho Market guidance describe the market arcade as an open shopping area with no single admission product; individual shop purchases, dining and nearby paid parking are optional and separate.",
+    "sourceUrls": [
+      "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10030.html",
+      "https://ohmicho-ichiba.com/",
+      "https://ohmicho-ichiba.com/parking/"
+    ],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Omicho Market paid parking (fees vary by lot; official guide lists ¥100 for 30 minutes and ¥150 for 1 hour)",
+        "sourceUrl": "https://ohmicho-ichiba.com/parking/"
+      },
+      {
+        "name": "Food, drinks and shopping at individual shops (prices vary)",
+        "sourceUrl": "https://ohmicho-ichiba.com/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official Omicho Market access section says the market is about 15 minutes on foot from Kanazawa Station (金沢駅より徒歩15分); Hokutetsu buses from stops 6–9 or the Machi Bus serve the nearby Musashigatsuji stop.",
+    "walkingMinutes": 15,
+    "sourceUrls": [
+      "https://ohmicho-ichiba.com/",
+      "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10030.html"
+    ],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "kanazawa",
+    "nearbyDestinationIds": [
+      "kanazawa",
+      "kenroku-en",
+      "kanazawa-castle-ishikawa",
+      "higashi-chaya-district",
+      "nagamachi-samurai-district"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-16",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-16",
+    "freshness": "current",
+    "changeSummary": "KAI-518: added Omicho Market as a Kanazawa child sight with verified official hours, admission and access notes.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10030.html",
+        "title": "Kanazawa City Tourism Association: Omicho Market (Japanese)",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://visitkanazawa.jp/en/attractions/detail_10030.html",
+        "title": "Visit Kanazawa: Omicho Market",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://ohmicho-ichiba.com/",
+        "title": "Omicho Market official site",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://ohmicho-ichiba.com/parking/",
+        "title": "Omicho Market official parking guide",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E6%B1%9F%E7%94%BA%E5%B8%82%E5%A0%B4",
+        "title": "Japanese Wikipedia: 近江町市場",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.wikidata.org/wiki/Q11638507",
+        "title": "Wikidata: Omicho Market",
+        "accessedAt": "2026-12-16"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://visitkanazawa.jp/en/attractions/detail_10030.html",
+          "title": "Visit Kanazawa: Omicho Market",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://ohmicho-ichiba.com/",
+          "title": "Omicho Market official site",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10030.html",
+          "title": "Kanazawa City Tourism Association: Omicho Market (Japanese)",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10030.html",
+          "title": "Kanazawa City Tourism Association: Omicho Market (Japanese)",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_10030.html",
+          "title": "Kanazawa City Tourism Association: Omicho Market (Japanese)",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://ohmicho-ichiba.com/",
+          "title": "Omicho Market official site",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://ohmicho-ichiba.com/parking/",
+          "title": "Omicho Market official parking guide",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://www.wikidata.org/wiki/Q11638507",
+          "title": "Wikidata: Omicho Market",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "comfort": [
+        {
+          "type": "calculated",
+          "url": "catalogue-model://kai-89",
+          "title": "comfort-model-v1; derived from indoorPercent=40, kind='market', walkingMin=45",
+          "accessedAt": "2026-08-14"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

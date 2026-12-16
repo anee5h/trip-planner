@@ -669,6 +669,31 @@ for (const [ticket, id, name, description] of [
     "Oigawa Railway Steam Train",
     /steam-hauled railway experience/,
   ],
+  ["KAI-518", "omicho-market", "Omicho Market", /bustling covered market/],
+  [
+    "KAI-518",
+    "higashi-chaya-district",
+    "Higashi Chaya District",
+    /preserved geisha-district streetscape/,
+  ],
+  [
+    "KAI-518",
+    "nagamachi-samurai-district",
+    "Nagamachi Samurai District",
+    /earthen walls, narrow lanes/,
+  ],
+  [
+    "KAI-518",
+    "dt-suzuki-museum",
+    "D.T. Suzuki Museum",
+    /Taniguchi-designed galleries/,
+  ],
+  [
+    "KAI-518",
+    "national-crafts-museum-kanazawa",
+    "National Crafts Museum Kanazawa",
+    /national museum devoted to crafts/,
+  ],
 ] as const) {
   test(
     ticket + " guest can find " + name + " and add/save it",
