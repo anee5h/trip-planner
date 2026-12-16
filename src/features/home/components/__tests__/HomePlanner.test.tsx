@@ -1,7 +1,7 @@
 /** @vitest-environment jsdom */
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { HomePlanner } from "../HomePlanner";
 
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
@@ -48,8 +48,21 @@ vi.mock("react-i18next", () => ({
 
 let host: HTMLDivElement | undefined;
 let root: Root | undefined;
+const originalMatchMedia = window.matchMedia;
+
+beforeEach(() => {
+  // jsdom 31.2+ implements matchMedia for a 1024px viewport; these tests
+  // exercise the phone planner sheet, so pin a phone viewport explicitly.
+  window.matchMedia = vi.fn((query: string) => ({
+    matches: false,
+    media: query,
+    addEventListener: vi.fn(),
+    removeEventListener: vi.fn(),
+  })) as unknown as typeof window.matchMedia;
+});
 
 afterEach(() => {
+  window.matchMedia = originalMatchMedia;
   if (root) act(() => root?.unmount());
   host?.remove();
   root = undefined;
