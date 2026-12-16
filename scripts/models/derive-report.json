@@ -1405,7 +1405,8 @@
       "sazae-do",
       "kitakata-kura-district",
       "taketomi-island",
-      "dmm-kariyushi-aquarium"
+      "dmm-kariyushi-aquarium",
+      "mishima-skywalk"
     ],
     "crowd-model-v1": [],
     "transport-access-v1": [
@@ -1960,20 +1961,20 @@
   ],
   "historyNote": "Migration evidence from applies before the KAI-89 final correction pass was overwritten by a zero-change apply; preserved evidence starts at the first non-zero apply after this fix.",
   "lastApplied": {
-    "at": "2026-12-16T11:31",
+    "at": "2026-12-16T14:22",
     "changeCount": 1,
     "byModel": [
       [
-        "hub-window-model-v1",
+        "comfort-model-v1",
         1
       ]
     ],
     "sample": [
       {
-        "id": "fujiyoshida-city",
-        "model": "hub-window-model-v1",
+        "id": "mishima-skywalk",
+        "model": "comfort-model-v1",
         "action": "set",
-        "reason": "hub exploration window: importance notable, 3 children, metro=false"
+        "reason": "derived from indoorPercent=15, kind='viewpoint', walkingMin=50"
       }
     ]
   }

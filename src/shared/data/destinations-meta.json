@@ -652,11 +652,12 @@
     "kind": "city",
     "status": "verified",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": ["moa-museum-of-art"],
       "nearbyDestinationIds": [
-        "nagoya-city",
-        "shirakawa-village",
-        "nagano-city"
+        "ito-city",
+        "izu",
+        "numazu-city",
+        "mishima-skywalk"
       ]
     }
   },
@@ -1970,12 +1971,11 @@
     "kind": "city",
     "status": "verified",
     "relationships": {
-      "featuredDestinationIds": [],
-      "nearbyDestinationIds": [
-        "nagoya-city",
-        "shirakawa-village",
-        "nagano-city"
-      ]
+      "featuredDestinationIds": [
+        "shiraito-falls",
+        "mt-fuji-world-heritage-centre-shizuoka"
+      ],
+      "nearbyDestinationIds": ["shizuoka-city", "numazu-city", "gotemba-city"]
     }
   },
   {
@@ -2651,9 +2651,9 @@
     "relationships": {
       "featuredDestinationIds": [],
       "nearbyDestinationIds": [
-        "nagoya-city",
-        "shirakawa-village",
-        "nagano-city"
+        "fujinomiya-city",
+        "numazu-city",
+        "mishima-skywalk"
       ]
     }
   },
@@ -2938,12 +2938,28 @@
     "kind": "city",
     "status": "verified",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "hamamatsu-museum-of-musical-instruments",
+        "lake-hamanako"
+      ],
       "nearbyDestinationIds": [
-        "nagoya-city",
-        "shirakawa-village",
-        "nagano-city"
+        "shizuoka-city",
+        "numazu-city",
+        "fujinomiya-city"
       ]
+    }
+  },
+  {
+    "id": "hamamatsu-museum-of-musical-instruments",
+    "name": "Hamamatsu Museum of Musical Instruments",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "hamamatsu-city",
+      "nearbyDestinationIds": ["hamamatsu-city", "lake-hamanako"]
     }
   },
   {
@@ -4142,11 +4158,12 @@
     "kind": "city",
     "status": "verified",
     "relationships": {
-      "featuredDestinationIds": ["izu"],
+      "featuredDestinationIds": ["jogasaki-coast-kadowaki"],
       "nearbyDestinationIds": [
-        "nagoya-city",
-        "shirakawa-village",
-        "nagano-city"
+        "atami-city",
+        "izu",
+        "shuzenji-onsen",
+        "numazu-city"
       ]
     }
   },
@@ -4263,7 +4280,12 @@
     "kind": "nature",
     "status": "verified",
     "relationships": {
-      "parentDestinationId": "ito-city"
+      "nearbyDestinationIds": [
+        "ito-city",
+        "atami-city",
+        "shuzenji-onsen",
+        "jogasaki-coast-kadowaki"
+      ]
     }
   },
   {
@@ -4396,6 +4418,19 @@
       "featuredDestinationIds": [],
       "nearbyDestinationIds": ["ryusendo-cave-iwate"],
       "gatewayHubId": "morioka-city"
+    }
+  },
+  {
+    "id": "jogasaki-coast-kadowaki",
+    "name": "Jogasaki Coast Kadowaki Approach",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "cape",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "ito-city",
+      "nearbyDestinationIds": ["ito-city", "shuzenji-onsen", "izu"]
     }
   },
   {
@@ -6486,7 +6521,11 @@
     "kind": "lake",
     "status": "verified",
     "relationships": {
-      "parentDestinationId": "hamamatsu-city"
+      "parentDestinationId": "hamamatsu-city",
+      "nearbyDestinationIds": [
+        "hamamatsu-museum-of-musical-instruments",
+        "hamamatsu-city"
+      ]
     }
   },
   {
@@ -7119,6 +7158,23 @@
     }
   },
   {
+    "id": "miho-no-matsubara",
+    "name": "Miho no Matsubara",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "beach",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "shizuoka-city",
+      "nearbyDestinationIds": [
+        "sunpu-castle",
+        "shizuoka-city",
+        "mt-fuji-world-heritage-centre-shizuoka"
+      ]
+    }
+  },
+  {
     "id": "mikawa-wan",
     "name": "Mikawa Wan Quasi-National Park",
     "prefecture": "Aichi",
@@ -7269,6 +7325,18 @@
     "kind": "onsen",
     "status": "verified",
     "relationships": {}
+  },
+  {
+    "id": "mishima-skywalk",
+    "name": "Mishima Skywalk",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "viewpoint",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": ["gotemba-city", "numazu-city", "atami-city"]
+    }
   },
   {
     "id": "mitaki-dera",
@@ -7440,6 +7508,19 @@
         "mount-tsurugi-miyoshi"
       ],
       "nearbyDestinationIds": ["tokushima-city", "naruto-city"]
+    }
+  },
+  {
+    "id": "moa-museum-of-art",
+    "name": "MOA Museum of Art",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "atami-city",
+      "nearbyDestinationIds": ["atami-city", "izu", "ito-city"]
     }
   },
   {
@@ -7711,6 +7792,23 @@
     "status": "verified",
     "relationships": {
       "relatedDestinationIds": ["lake-onuma-akagi", "akagi-shrine"]
+    }
+  },
+  {
+    "id": "mt-fuji-world-heritage-centre-shizuoka",
+    "name": "Mt. Fuji World Heritage Centre, Shizuoka",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "fujinomiya-city",
+      "nearbyDestinationIds": [
+        "fujinomiya-city",
+        "shiraito-falls",
+        "miho-no-matsubara"
+      ]
     }
   },
   {
@@ -8889,13 +8987,42 @@
     "kind": "city",
     "status": "verified",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "numazu-port-market",
+        "numazu-deep-sea-aquarium"
+      ],
       "nearbyDestinationIds": [
         "fujinomiya-city",
         "atami-city",
         "ito-city",
         "izu"
       ]
+    }
+  },
+  {
+    "id": "numazu-deep-sea-aquarium",
+    "name": "Numazu Deep Sea Aquarium",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "aquarium",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "numazu-city",
+      "nearbyDestinationIds": ["numazu-city", "numazu-port-market"]
+    }
+  },
+  {
+    "id": "numazu-port-market",
+    "name": "Numazu Port Market Area",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "market",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "numazu-city",
+      "nearbyDestinationIds": ["numazu-city", "numazu-deep-sea-aquarium"]
     }
   },
   {
@@ -9162,6 +9289,18 @@
     "kind": "onsen",
     "status": "verified",
     "relationships": {}
+  },
+  {
+    "id": "oigawa-railway-steam-train",
+    "name": "Oigawa Railway Steam Train",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "station",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": ["shizuoka-city", "fujinomiya-city"]
+    }
   },
   {
     "id": "oirase-gorge-aomori",
@@ -11126,7 +11265,13 @@
     "role": "standalone",
     "kind": "waterfall",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "fujinomiya-city",
+      "nearbyDestinationIds": [
+        "mt-fuji-world-heritage-centre-shizuoka",
+        "fujinomiya-city"
+      ]
+    }
   },
   {
     "id": "shirakami-sanchi",
@@ -11242,7 +11387,7 @@
     "kind": "city",
     "status": "verified",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": ["sunpu-castle", "miho-no-matsubara"],
       "nearbyDestinationIds": [
         "fujinomiya-city",
         "atami-city",
@@ -11347,6 +11492,23 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "naha-city"
+    }
+  },
+  {
+    "id": "shuzenji-onsen",
+    "name": "Shuzenji Onsen District",
+    "prefecture": "Shizuoka",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "onsen",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "izu",
+        "jogasaki-coast-kadowaki",
+        "ito-city",
+        "atami-city"
+      ]
     }
   },
   {
@@ -11554,7 +11716,10 @@
     "role": "standalone",
     "kind": "castle",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "shizuoka-city",
+      "nearbyDestinationIds": ["miho-no-matsubara", "shizuoka-city"]
+    }
   },
   {
     "id": "sunshine-60-observatory-ikebukuro",

@@ -64,7 +64,12 @@
   },
   "collections": [],
   "relationships": {
-    "parentDestinationId": "ito-city"
+    "nearbyDestinationIds": [
+      "ito-city",
+      "atami-city",
+      "shuzenji-onsen",
+      "jogasaki-coast-kadowaki"
+    ]
   },
   "bestSeason": "Summer",
   "weatherDependence": "moderate",

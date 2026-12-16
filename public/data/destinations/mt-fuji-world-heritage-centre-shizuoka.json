@@ -1,0 +1,297 @@
+{
+  "id": "mt-fuji-world-heritage-centre-shizuoka",
+  "name": "Mt. Fuji World Heritage Centre, Shizuoka",
+  "nameJa": "静岡県富士山世界遺産センター",
+  "aliases": [
+    "Mt. Fuji World Heritage Centre Shizuoka",
+    "Mount Fuji World Heritage Centre",
+    "Fujisan World Heritage Centre",
+    "静岡県富士山世界遺産センター"
+  ],
+  "prefecture": "Shizuoka",
+  "region": "Chubu",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Shizuoka:fujinomiya",
+  "coordinates": {
+    "lat": 35.22369444,
+    "lng": 138.60883333
+  },
+  "categories": [
+    "Museum",
+    "World Heritage Site",
+    "Mount Fuji",
+    "Culture",
+    "Architecture",
+    "Rain-friendly"
+  ],
+  "tags": [
+    "Mt. Fuji World Heritage Centre",
+    "静岡県富士山世界遺産センター",
+    "Fujinomiya",
+    "Shizuoka",
+    "Mount Fuji",
+    "World Heritage",
+    "Museum"
+  ],
+  "description": "A Fujinomiya museum shaped as an inverted Mount Fuji, presenting the mountain's faith, art and natural history as a World Heritage site.",
+  "highlights": [
+    "Inverted-Fuji architecture and water basin",
+    "Mount Fuji faith, art and nature exhibits",
+    "8 minutes on foot from Fujinomiya Station"
+  ],
+  "notes": "Open 09:00–17:00 (until 18:00 in July and August), last admission 30 minutes before closing; regularly closed on the third Tuesday and other days listed on the official calendar. Adult admission ¥500; under 15, 70+, students and persons with disabilities are free. There is no on-site parking; use the adjacent paid Fujinomiya City Kanda River Tourist Parking. 8 minutes on foot from Fujinomiya Station.",
+  "notesJa": "開館時間は9:00〜17:00（7月1日〜8月31日は18:00まで）、最終入館は閉館30分前。第3火曜日および公式カレンダーに記載の日は休館です。観覧料は大人500円、15歳以下・70歳以上・学生・障がい者等は無料。敷地内に駐車場はなく、隣接する富士宮市神田川観光駐車場（有料）をご利用ください。富士宮駅から徒歩約8分です。",
+  "parking": "No on-site parking for motor vehicles. Use the adjacent Fujinomiya City Kanda River Tourist Parking (paid).",
+  "parkingJa": "敷地内に車両用駐車場はありません。隣接する富士宮市神田川観光駐車場（有料）をご利用ください。",
+  "openingHours": "09:00–17:00 (July 1–August 31: 09:00–18:00), last admission 30 minutes before closing. Closed third Tuesdays and other days listed on the official calendar.",
+  "openingHoursJa": "9:00〜17:00（7月1日〜8月31日は9:00〜18:00）、最終入館は閉館30分前。第3火曜日および公式カレンダーに記載の日は休館。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://mtfuji-whc.jp/en/centre-hours-entry-fee/"
+  },
+  "content": {
+    "en": {
+      "name": "Mt. Fuji World Heritage Centre, Shizuoka",
+      "description": "A Fujinomiya museum shaped as an inverted Mount Fuji, presenting the mountain's faith, art and natural history as a World Heritage site.",
+      "highlights": [
+        "Inverted-Fuji architecture and water basin",
+        "Mount Fuji faith, art and nature exhibits",
+        "8 minutes on foot from Fujinomiya Station"
+      ],
+      "notes": "Open 09:00–17:00 (until 18:00 in July and August), last admission 30 minutes before closing; regularly closed on the third Tuesday and other days listed on the official calendar. Adult admission ¥500; under 15, 70+, students and persons with disabilities are free. There is no on-site parking; use the adjacent paid Fujinomiya City Kanda River Tourist Parking. 8 minutes on foot from Fujinomiya Station.",
+      "parking": "No on-site parking for motor vehicles. Use the adjacent Fujinomiya City Kanda River Tourist Parking (paid).",
+      "openingHours": "09:00–17:00 (July 1–August 31: 09:00–18:00), last admission 30 minutes before closing. Closed third Tuesdays and other days listed on the official calendar."
+    },
+    "ja": {
+      "name": "静岡県富士山世界遺産センター",
+      "description": "富士宮市にある「逆さ富士」の外観で知られる博物館。世界文化遺産・富士山の信仰、芸術、自然を紹介します。",
+      "highlights": [
+        "逆さ富士の外観と水盤",
+        "富士山の信仰・芸術・自然の展示",
+        "富士宮駅から徒歩約8分"
+      ],
+      "notes": "開館時間は9:00〜17:00（7月1日〜8月31日は18:00まで）、最終入館は閉館30分前。第3火曜日および公式カレンダーに記載の日は休館です。観覧料は大人500円、15歳以下・70歳以上・学生・障がい者等は無料。敷地内に駐車場はなく、隣接する富士宮市神田川観光駐車場（有料）をご利用ください。富士宮駅から徒歩約8分です。",
+      "parking": "敷地内に車両用駐車場はありません。隣接する富士宮市神田川観光駐車場（有料）をご利用ください。",
+      "openingHours": "9:00〜17:00（7月1日〜8月31日は9:00〜18:00）、最終入館は閉館30分前。第3火曜日および公式カレンダーに記載の日は休館。"
+    }
+  },
+  "officialWebsite": "https://mtfuji-whc.jp/en/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Mt.Fuji_World_Heritage_Centre%2CShizuoka.jpg/1920px-Mt.Fuji_World_Heritage_Centre%2CShizuoka.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Sablier de Verrie, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mt.Fuji_World_Heritage_Centre,Shizuoka.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the permanent exhibits and architecture visit."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for the permanent exhibits and architecture visit."
+  },
+  "indoorPercent": 85,
+  "comfort": {
+    "heatTolerance": 9,
+    "rainFriendly": 9,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for an indoor museum visit with a short outdoor approach."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.1,
+    "couple": 8,
+    "summer": 7.9,
+    "winter": 8,
+    "rain": 8.2,
+    "food": 4.6,
+    "photography": 8,
+    "relaxation": 7.6,
+    "value": 8.4,
+    "uniqueness": 8.2
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8,
+    "summer": 8,
+    "autumn": 8,
+    "winter": 8
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor museum with year-round exhibits; the Fujinomiya Station walk and Mount Fuji views vary with weather."
+  },
+  "status": "published",
+  "addedAt": "2026-12-16",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 500,
+      "max": 500
+    },
+    "scope": "general_entry",
+    "basis": "Official centre hours/entry-fee page: permanent exhibition admission is ¥500 for adults (groups ¥400); under 15, 70+, students and persons with disabilities are free, subject to ID. Special exhibitions and optional items are separate.",
+    "sourceUrls": ["https://mtfuji-whc.jp/en/centre-hours-entry-fee/"],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official access page: 8 minutes on foot from Fujinomiya Station on the Minobu Line.",
+    "walkingMinutes": 8,
+    "sourceUrls": ["https://mtfuji-whc.jp/en/access-and-parking/"],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "fujinomiya-city",
+    "nearbyDestinationIds": [
+      "fujinomiya-city",
+      "shiraito-falls",
+      "miho-no-matsubara"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-16",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-16",
+    "freshness": "current",
+    "changeSummary": "KAI-516: added Mt. Fuji World Heritage Centre, Shizuoka as a Fujinomiya child with verified hours, admission, access and parking notes.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://mtfuji-whc.jp/en/",
+        "title": "Mt. Fuji World Heritage Centre, Shizuoka official English site",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://mtfuji-whc.jp/en/centre-hours-entry-fee/",
+        "title": "Mt. Fuji World Heritage Centre: hours and entry fee",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://mtfuji-whc.jp/en/access-and-parking/",
+        "title": "Mt. Fuji World Heritage Centre: getting here and parking",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%9D%99%E5%B2%A1%E7%9C%8C%E5%AF%8C%E5%A3%AB%E5%B1%B1%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+        "title": "Japanese Wikipedia: 静岡県富士山世界遺産センター",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.wikidata.org/wiki/Q47249898",
+        "title": "Wikidata: Mt. Fuji World Heritage Centre coordinates",
+        "accessedAt": "2026-12-16"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://mtfuji-whc.jp/en/",
+          "title": "Mt. Fuji World Heritage Centre, Shizuoka official English site",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://mtfuji-whc.jp/en/centre-hours-entry-fee/",
+          "title": "Mt. Fuji World Heritage Centre: hours and entry fee",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://mtfuji-whc.jp/en/access-and-parking/",
+          "title": "Mt. Fuji World Heritage Centre: getting here and parking",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://mtfuji-whc.jp/en/centre-hours-entry-fee/",
+          "title": "Mt. Fuji World Heritage Centre: hours and entry fee",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://mtfuji-whc.jp/en/centre-hours-entry-fee/",
+          "title": "Mt. Fuji World Heritage Centre: hours and entry fee",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://www.wikidata.org/wiki/Q47249898",
+          "title": "Wikidata: Mt. Fuji World Heritage Centre coordinates",
+          "accessedAt": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 8.8,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-9\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

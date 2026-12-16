@@ -1043,3 +1043,106 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### nagaike-shinsui-park
 
 - Changed paths: `(whole destination record)`.
+
+## 21. KAI-516 add Shizuoka places and repair hub relationships
+
+- Date: 2026-12-16.
+- Reason: Add the ten Shizuoka candidates and repair Fujinomiya, Shizuoka, Atami, Ito, Numazu and Hamamatsu Top Sights and nearby links.
+- Related PR: KAI-516 (Local work).
+- Canonical SHA-256: `1017083e62b8` → `142134a3daaa`.
+- Revert: no.
+
+- Source (2026-12-16): [https://miho-no-matsubara.jp/](https://miho-no-matsubara.jp/).
+- Source (2026-12-16): [https://itospa.com/spot/detail_54002.html](https://itospa.com/spot/detail_54002.html).
+- Source (2026-12-16): [https://www.shuzenji-kankou.com/](https://www.shuzenji-kankou.com/).
+- Source (2026-12-16): [https://www.moaart.or.jp/en/](https://www.moaart.or.jp/en/).
+- Source (2026-12-16): [https://numazuminato.com/](https://numazuminato.com/).
+- Source (2026-12-16): [https://www.numazu-deepsea.com/](https://www.numazu-deepsea.com/).
+- Source (2026-12-16): [https://mishima-skywalk.jp/](https://mishima-skywalk.jp/).
+- Source (2026-12-16): [https://www.gakkihaku.jp/](https://www.gakkihaku.jp/).
+- Source (2026-12-16): [https://mtfuji-whc.jp/en/](https://mtfuji-whc.jp/en/).
+- Source (2026-12-16): [https://daitetsu.jp/](https://daitetsu.jp/).
+
+### atami-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `durationMetadata.basis`.
+
+### fujinomiya-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `durationMetadata.basis`.
+
+### gotemba-city
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### hamamatsu-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `durationMetadata.basis`.
+
+### ito-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`.
+
+### izu
+
+- Changed paths: `relationships.parentDestinationId`, `relationships.nearbyDestinationIds`.
+
+### lake-hamanako
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### numazu-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `durationMetadata.basis`.
+
+### shizuoka-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `durationMetadata.basis`.
+
+### sunpu-castle
+
+- Changed paths: `relationships.parentDestinationId`, `relationships.nearbyDestinationIds`.
+
+### shiraito-falls
+
+- Changed paths: `relationships.parentDestinationId`, `relationships.nearbyDestinationIds`.
+
+### miho-no-matsubara
+
+- Changed paths: `(whole destination record)`.
+
+### jogasaki-coast-kadowaki
+
+- Changed paths: `(whole destination record)`.
+
+### shuzenji-onsen
+
+- Changed paths: `(whole destination record)`.
+
+### moa-museum-of-art
+
+- Changed paths: `(whole destination record)`.
+
+### numazu-port-market
+
+- Changed paths: `(whole destination record)`.
+
+### numazu-deep-sea-aquarium
+
+- Changed paths: `(whole destination record)`.
+
+### mishima-skywalk
+
+- Changed paths: `(whole destination record)`.
+
+### hamamatsu-museum-of-musical-instruments
+
+- Changed paths: `(whole destination record)`.
+
+### mt-fuji-world-heritage-centre-shizuoka
+
+- Changed paths: `(whole destination record)`.
+
+### oigawa-railway-steam-train
+
+- Changed paths: `(whole destination record)`.

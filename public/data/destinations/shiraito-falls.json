@@ -64,7 +64,13 @@
       "sortOrder": 10
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "parentDestinationId": "fujinomiya-city",
+    "nearbyDestinationIds": [
+      "mt-fuji-world-heritage-centre-shizuoka",
+      "fujinomiya-city"
+    ]
+  },
   "content": {
     "en": {
       "name": "Shiraito Falls",

@@ -50,7 +50,11 @@
   "collections": [],
   "relationships": {
     "featuredDestinationIds": [],
-    "nearbyDestinationIds": ["nagoya-city", "shirakawa-village", "nagano-city"]
+    "nearbyDestinationIds": [
+      "fujinomiya-city",
+      "numazu-city",
+      "mishima-skywalk"
+    ]
   },
   "walkingIntensity": "high",
   "ratingsSchemaVersion": 2,

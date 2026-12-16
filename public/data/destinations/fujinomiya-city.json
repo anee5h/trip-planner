@@ -49,8 +49,11 @@
   },
   "collections": [],
   "relationships": {
-    "featuredDestinationIds": [],
-    "nearbyDestinationIds": ["nagoya-city", "shirakawa-village", "nagano-city"]
+    "featuredDestinationIds": [
+      "shiraito-falls",
+      "mt-fuji-world-heritage-centre-shizuoka"
+    ],
+    "nearbyDestinationIds": ["shizuoka-city", "numazu-city", "gotemba-city"]
   },
   "walkingIntensity": "high",
   "ratingsSchemaVersion": 2,
@@ -82,7 +85,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance notable, 0 children, metro=false"
+    "basis": "hub exploration window: importance notable, 2 children, metro=false"
   },
   "walkingMetadata": {
     "method": "model",

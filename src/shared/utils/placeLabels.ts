@@ -1007,6 +1007,14 @@ const japaneseLabels: Record<string, string> = {
   Fujiyoshida: "富士吉田",
   "Roller Coasters": "ジェットコースター",
   "Thomas Land": "トーマスランド",
+  "Scenic Spot": "景勝地",
+  "Pine Grove": "松原",
+  Geopark: "ジオパーク",
+  Coelacanth: "シーラカンス",
+  "Suspension Bridge": "吊り橋",
+  Music: "音楽",
+  "Scenic Ride": "景観列車",
+  "Steam Train": "蒸気機関車",
 };
 
 export function formatPrefecture(prefecture: string, locale: "en" | "ja") {

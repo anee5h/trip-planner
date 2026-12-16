@@ -1,0 +1,272 @@
+{
+  "id": "moa-museum-of-art",
+  "name": "MOA Museum of Art",
+  "nameJa": "MOA美術館",
+  "aliases": ["MOA", "MOA美術館", "エムオーエー美術館", "MOA Museum of Art"],
+  "prefecture": "Shizuoka",
+  "region": "Chubu",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Shizuoka:atami",
+  "coordinates": {
+    "lat": 35.109313,
+    "lng": 139.075204
+  },
+  "categories": ["Museum", "Art", "Culture", "Architecture", "Rain-friendly"],
+  "tags": [
+    "MOA Museum of Art",
+    "MOA美術館",
+    "Atami",
+    "Shizuoka",
+    "Art",
+    "Museum",
+    "National Treasure"
+  ],
+  "description": "A hilltop art museum in Atami known for Japanese and East Asian art, crafts and its sea-view terrace.",
+  "highlights": [
+    "Ogata Kōrin's Red and White Plum Blossoms",
+    "Japanese and East Asian art and crafts",
+    "Tea house and sea-view terrace"
+  ],
+  "notes": "Open 09:30–16:30 (last admission 16:00), closed Thursdays except national holidays and sometimes for exhibition changes. From Atami Station bus terminal rank 8, the MOA Museum of Art-bound bus takes about 7 minutes (adult ¥220, child ¥110). Parking is free for 200 cars.",
+  "notesJa": "開館時間は9:30〜16:30（最終入館16:00）。木曜休館（祝日の場合は開館、展示替え等で臨時休館あり）。熱海駅バスターミナル8番乗り場からMOA美術館行きバスで約7分（大人220円・子ども110円）。無料駐車場200台分があります。",
+  "parking": "Free parking for 200 vehicles, open 09:00–17:00.",
+  "parkingJa": "無料駐車場200台（9:00〜17:00）。",
+  "openingHours": "09:30–16:30 (last admission 16:00). Closed Thursdays (except national holidays); may close for exhibition preparation.",
+  "openingHoursJa": "9:30〜16:30（最終入館16:00）。木曜休館（祝日の場合は開館）、展示替え等で臨時休館することがあります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.moaart.or.jp/en/guide/"
+  },
+  "content": {
+    "en": {
+      "name": "MOA Museum of Art",
+      "description": "A hilltop art museum in Atami known for Japanese and East Asian art, crafts and its sea-view terrace.",
+      "highlights": [
+        "Ogata Kōrin's Red and White Plum Blossoms",
+        "Japanese and East Asian art and crafts",
+        "Tea house and sea-view terrace"
+      ],
+      "notes": "Open 09:30–16:30 (last admission 16:00), closed Thursdays except national holidays and sometimes for exhibition changes. From Atami Station bus terminal rank 8, the MOA Museum of Art-bound bus takes about 7 minutes (adult ¥220, child ¥110). Parking is free for 200 cars.",
+      "parking": "Free parking for 200 vehicles, open 09:00–17:00.",
+      "openingHours": "09:30–16:30 (last admission 16:00). Closed Thursdays (except national holidays); may close for exhibition preparation."
+    },
+    "ja": {
+      "name": "MOA美術館",
+      "description": "熱海の高台にある美術館。日本・東洋の美術工芸品と、海を望むテラスが魅力です。",
+      "highlights": [
+        "尾形光琳「紅白梅図屏風」",
+        "日本・東洋の美術工芸品",
+        "茶室と海を望むテラス"
+      ],
+      "notes": "開館時間は9:30〜16:30（最終入館16:00）。木曜休館（祝日の場合は開館、展示替え等で臨時休館あり）。熱海駅バスターミナル8番乗り場からMOA美術館行きバスで約7分（大人220円・子ども110円）。無料駐車場200台分があります。",
+      "parking": "無料駐車場200台（9:00〜17:00）。",
+      "openingHours": "9:30〜16:30（最終入館16:00）。木曜休館（祝日の場合は開館）、展示替え等で臨時休館することがあります。"
+    }
+  },
+  "officialWebsite": "https://www.moaart.or.jp/en/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/231007_MOA_Museum_of_Art_Atami_Japan09s3.jpg/1920px-231007_MOA_Museum_of_Art_Atami_Japan09s3.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "663highland, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:231007_MOA_Museum_of_Art_Atami_Japan09s3.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the main collection, special exhibition and terrace visit."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for the main collection, special exhibition and terrace visit."
+  },
+  "indoorPercent": 85,
+  "comfort": {
+    "heatTolerance": 9,
+    "rainFriendly": 9,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for an indoor museum visit with lifts and some outdoor terraces."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.4,
+    "summer": 7.9,
+    "winter": 8.3,
+    "rain": 8.6,
+    "food": 6.8,
+    "photography": 8.1,
+    "relaxation": 8.4,
+    "value": 8,
+    "uniqueness": 8.4
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.2,
+    "summer": 7.6,
+    "autumn": 8.8,
+    "winter": 8.3
+  },
+  "bestMonths": [1, 2, 3, 10, 11],
+  "bestSeason": "Winter & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial preference for clear sea views and plum-blossom season; the museum is visitable year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-16",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 2000,
+      "max": 2000
+    },
+    "scope": "general_entry",
+    "basis": "Official MOA Museum of Art guide: individual adult admission ¥2,000; high school/college students ¥1,400; children up to junior high school free. Group, disability and optional purchases are separate.",
+    "sourceUrls": ["https://www.moaart.or.jp/en/guide/"],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_required_access",
+    "access": "bus",
+    "fare": [220, 220],
+    "fareBasis": "one_way",
+    "coverage": "all_required_access",
+    "sourceUrls": ["https://www.moaart.or.jp/en/guide/"],
+    "basis": "Official MOA access guide: from Atami Station bus terminal rank 8, the MOA Museum of Art-bound bus takes about 7 minutes to the museum and costs ¥220 for adults (¥110 for children) one-way; schedules revised from 1 April 2026.",
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "atami-city",
+    "nearbyDestinationIds": ["atami-city", "izu", "ito-city"]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-16",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-16",
+    "freshness": "current",
+    "changeSummary": "KAI-516: added MOA Museum of Art as an Atami child with verified hours, adult admission and bus access.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.moaart.or.jp/en/guide/",
+        "title": "MOA Museum of Art guide: hours, admission and access",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.moaart.or.jp/en/",
+        "title": "MOA Museum of Art official English site",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/MOA%E7%BE%8E%E8%A1%93%E9%A4%A8",
+        "title": "Japanese Wikipedia: MOA美術館",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.wikidata.org/wiki/Q843638",
+        "title": "Wikidata: MOA Museum of Art coordinates",
+        "accessedAt": "2026-12-16"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.moaart.or.jp/en/guide/",
+          "title": "MOA Museum of Art guide: hours, admission and access",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.moaart.or.jp/en/guide/",
+          "title": "MOA Museum of Art guide: hours, admission and access",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.moaart.or.jp/en/guide/",
+          "title": "MOA Museum of Art guide: hours, admission and access",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.moaart.or.jp/en/guide/",
+          "title": "MOA Museum of Art guide: hours, admission and access",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://www.wikidata.org/wiki/Q843638",
+          "title": "Wikidata: MOA Museum of Art coordinates",
+          "accessedAt": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 8.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-7\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}
