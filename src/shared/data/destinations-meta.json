@@ -1258,6 +1258,23 @@
     "relationships": {}
   },
   {
+    "id": "chido-museum",
+    "name": "Chido Museum",
+    "prefecture": "Yamagata",
+    "region": "Tohoku",
+    "role": "standalone",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "kamo-aquarium",
+        "sankyo-soko-rice-warehouses",
+        "honma-museum-of-art",
+        "dewa-sanzan-yamagata"
+      ]
+    }
+  },
+  {
     "id": "chigasaki-city",
     "name": "Chigasaki City",
     "prefecture": "Kanagawa",
@@ -1389,7 +1406,13 @@
     "role": "standalone",
     "kind": "nature",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "dewa-sanzan-yamagata",
+        "chido-museum",
+        "kamo-aquarium"
+      ]
+    }
   },
   {
     "id": "chokai-san",
@@ -1621,7 +1644,8 @@
     "kind": "attraction",
     "status": "beta",
     "relationships": {
-      "gatewayHubId": "yamagata-city"
+      "gatewayHubId": "yamagata-city",
+      "nearbyDestinationIds": ["chokai", "chido-museum", "kamo-aquarium"]
     }
   },
   {
@@ -2850,7 +2874,11 @@
     "status": "beta",
     "relationships": {
       "featuredDestinationIds": [],
-      "nearbyDestinationIds": [],
+      "nearbyDestinationIds": [
+        "yamadera-yamagata",
+        "mount-zao-yamagata",
+        "zao-ropeway-juhyo-kogen"
+      ],
       "gatewayHubId": "yamagata-city"
     }
   },
@@ -3999,6 +4027,22 @@
     }
   },
   {
+    "id": "honma-museum-of-art",
+    "name": "Honma Museum of Art",
+    "prefecture": "Yamagata",
+    "region": "Tohoku",
+    "role": "standalone",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "sankyo-soko-rice-warehouses",
+        "kamo-aquarium",
+        "chido-museum"
+      ]
+    }
+  },
+  {
     "id": "honmaru-palace",
     "name": "Honmaru Palace",
     "prefecture": "Aichi",
@@ -5096,7 +5140,30 @@
     "kind": "castle",
     "status": "beta",
     "relationships": {
-      "gatewayHubId": "yamagata-city"
+      "gatewayHubId": "yamagata-city",
+      "nearbyDestinationIds": [
+        "yamagata-city",
+        "yamagata-castle",
+        "zao-ropeway-juhyo-kogen",
+        "yamadera-yamagata"
+      ]
+    }
+  },
+  {
+    "id": "kamo-aquarium",
+    "name": "Kamo Aquarium",
+    "prefecture": "Yamagata",
+    "region": "Tohoku",
+    "role": "standalone",
+    "kind": "aquarium",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "chido-museum",
+        "sankyo-soko-rice-warehouses",
+        "honma-museum-of-art",
+        "dewa-sanzan-yamagata"
+      ]
     }
   },
   {
@@ -8298,8 +8365,10 @@
       "featuredDestinationIds": [],
       "nearbyDestinationIds": [
         "okama-crater-yamagata",
+        "zao-ropeway-juhyo-kogen",
         "ginzan-onsen-yamagata",
-        "zao-fox-village-miyagi"
+        "yamadera-yamagata",
+        "yamagata-city"
       ],
       "parentDestinationId": "yamagata-city"
     }
@@ -9993,7 +10062,12 @@
     "kind": "attraction",
     "status": "beta",
     "relationships": {
-      "gatewayHubId": "yamagata-city"
+      "gatewayHubId": "yamagata-city",
+      "nearbyDestinationIds": [
+        "mount-zao-yamagata",
+        "zao-ropeway-juhyo-kogen",
+        "ginzan-onsen-yamagata"
+      ]
     }
   },
   {
@@ -11251,6 +11325,22 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "kyoto-city"
+    }
+  },
+  {
+    "id": "sankyo-soko-rice-warehouses",
+    "name": "Sankyo Soko Rice Warehouses",
+    "prefecture": "Yamagata",
+    "region": "Tohoku",
+    "role": "standalone",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "honma-museum-of-art",
+        "kamo-aquarium",
+        "chido-museum"
+      ]
     }
   },
   {
@@ -13218,6 +13308,23 @@
     }
   },
   {
+    "id": "tendo-shogi-museum",
+    "name": "Tendo Shogi Museum",
+    "prefecture": "Yamagata",
+    "region": "Tohoku",
+    "role": "standalone",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "yamagata-city",
+        "zao-ropeway-juhyo-kogen",
+        "yamadera-yamagata",
+        "yonezawa-uesugi-shrine"
+      ]
+    }
+  },
+  {
     "id": "tenjin",
     "name": "Tenjin",
     "prefecture": "Fukuoka",
@@ -14562,7 +14669,13 @@
     "status": "beta",
     "relationships": {
       "featuredDestinationIds": [],
-      "nearbyDestinationIds": ["ginzan-onsen-yamagata", "mount-zao-yamagata"],
+      "nearbyDestinationIds": [
+        "ginzan-onsen-yamagata",
+        "mount-zao-yamagata",
+        "zao-ropeway-juhyo-kogen",
+        "yamagata-castle",
+        "yamagata-bunshokan"
+      ],
       "parentDestinationId": "yamagata-city"
     }
   },
@@ -14575,7 +14688,13 @@
     "kind": "museum",
     "status": "beta",
     "relationships": {
-      "parentDestinationId": "yamagata-city"
+      "parentDestinationId": "yamagata-city",
+      "nearbyDestinationIds": [
+        "yamagata-city",
+        "yamagata-castle",
+        "yamadera-yamagata",
+        "zao-ropeway-juhyo-kogen"
+      ]
     }
   },
   {
@@ -14586,7 +14705,16 @@
     "role": "standalone",
     "kind": "castle",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "yamagata-city",
+      "nearbyDestinationIds": [
+        "yamagata-city",
+        "yamagata-bunshokan",
+        "yamadera-yamagata",
+        "zao-ropeway-juhyo-kogen",
+        "kaminoyama-castle-town"
+      ]
+    }
   },
   {
     "id": "yamagata-city",
@@ -14597,7 +14725,22 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": []
+      "featuredDestinationIds": [
+        "yamadera-yamagata",
+        "yamagata-bunshokan",
+        "yamagata-castle",
+        "zao-ropeway-juhyo-kogen"
+      ],
+      "nearbyDestinationIds": [
+        "yamadera-yamagata",
+        "yamagata-bunshokan",
+        "yamagata-castle",
+        "zao-ropeway-juhyo-kogen",
+        "mount-zao-yamagata",
+        "kaminoyama-castle-town",
+        "tendo-shogi-museum",
+        "yonezawa-uesugi-shrine"
+      ]
     }
   },
   {
@@ -14951,6 +15094,23 @@
     }
   },
   {
+    "id": "yonezawa-uesugi-shrine",
+    "name": "Yonezawa Uesugi Shrine",
+    "prefecture": "Yamagata",
+    "region": "Tohoku",
+    "role": "standalone",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "kaminoyama-castle-town",
+        "yamagata-city",
+        "yamagata-castle",
+        "tendo-shogi-museum"
+      ]
+    }
+  },
+  {
     "id": "yoshida-koriyama-castle",
     "name": "Koriyama Castle (Yoshida-Koriyama)",
     "prefecture": "Hiroshima",
@@ -15101,6 +15261,25 @@
       "featuredDestinationIds": [],
       "nearbyDestinationIds": ["sendai-city", "mount-zao-yamagata"],
       "gatewayHubId": "sendai-city"
+    }
+  },
+  {
+    "id": "zao-ropeway-juhyo-kogen",
+    "name": "Zao Ropeway Juhyo Kogen",
+    "prefecture": "Yamagata",
+    "region": "Tohoku",
+    "role": "poi",
+    "kind": "viewpoint",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "yamagata-city",
+      "nearbyDestinationIds": [
+        "yamagata-city",
+        "mount-zao-yamagata",
+        "okama-crater-yamagata",
+        "yamadera-yamagata",
+        "ginzan-onsen-yamagata"
+      ]
     }
   },
   {

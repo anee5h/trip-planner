@@ -161,7 +161,13 @@
     "confidence": "low"
   },
   "relationships": {
-    "parentDestinationId": "yamagata-city"
+    "parentDestinationId": "yamagata-city",
+    "nearbyDestinationIds": [
+      "yamagata-city",
+      "yamagata-castle",
+      "yamadera-yamagata",
+      "zao-ropeway-juhyo-kogen"
+    ]
   },
   "schemaVersion": 2,
   "comfortMetadata": {

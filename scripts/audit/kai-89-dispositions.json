@@ -1113,6 +1113,26 @@
       "category": "B",
       "action": "confidence-gated",
       "reason": "KAI-523 reviewed the indoor/covered-visit comfort vector shared by Furano Cheese Factory, Kushiro Washo Market, Karato Market and Matsue Vogel Park (7/8/2). The shared vector is low-confidence editorial comfort evidence only; keep it confidence gated."
+    },
+    "comfort:3032733a8c73": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-525 reviewed Kamo Aquarium's mostly indoor aquarium comfort estimate alongside D.T. Suzuki Museum and Takefu Knife Village. The shared 8/8/2 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
+    },
+    "comfort:c47a1c9ccfd6": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-525 reviewed Yonezawa Uesugi Shrine's open-grounds comfort estimate alongside Godaido and Hinomisaki Lighthouse. The shared 6/4/3 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
+    },
+    "comfort:d0132b5c363f": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-525 reviewed Tendo Shogi Museum's compact indoor comfort estimate alongside Hiroshima National Peace Memorial Hall and Ponshukan Echigo-Yuzawa. The shared 8/9/1 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
+    },
+    "comfort:e25e9173fabb": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-525 reviewed Chido Museum's partly outdoor museum comfort estimate alongside Hakodate Morning Market and Suizenji Garden. The shared 7/6/3 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
     }
   }
 }

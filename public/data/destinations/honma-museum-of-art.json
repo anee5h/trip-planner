@@ -1,0 +1,354 @@
+{
+  "id": "honma-museum-of-art",
+  "name": "Honma Museum of Art",
+  "nameJa": "本間美術館",
+  "aliases": [
+    "本間美術館",
+    "ほんまびじゅつかん",
+    "Homma Museum of Art",
+    "Honma Museum of Art",
+    "Homma Museum",
+    "Honma Museum",
+    "本間美術館 鶴舞園"
+  ],
+  "prefecture": "Yamagata",
+  "region": "Tohoku",
+  "kind": "museum",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Yamagata:sakata",
+  "coordinates": {
+    "lat": 38.923389,
+    "lng": 139.842056
+  },
+  "categories": ["Museum", "Art", "Garden", "History", "Architecture"],
+  "tags": [
+    "Honma Museum of Art",
+    "本間美術館",
+    "Sakata City",
+    "Sakata",
+    "Yamagata",
+    "Museum",
+    "Art",
+    "Garden",
+    "History",
+    "Architecture"
+  ],
+  "description": "An art museum founded in 1947 on the former Honma family villa and garden in Sakata, showing Japanese and East Asian antiques, modern art exhibitions, the Seienkaku villa and the nationally designated Kakubu-en garden.",
+  "highlights": [
+    "Held in the former Honma family villa Seienkaku and the nationally designated Kakubu-en garden",
+    "Ordinary adult admission ¥1,300 includes the garden, villa and exhibition galleries",
+    "About 5 minutes on foot from JR Sakata Station; closed Tuesdays and Wednesdays from December to February"
+  ],
+  "notes": "The official use page lists 09:00–17:00 from April to October (last entry 16:30) and 09:00–16:30 from November to March (last entry 16:00). From March to November it is open daily, though the art exhibition gallery may close for exhibition changes while the nationally designated Kakubu-en garden and Seienkaku remain viewable; from December to February it is closed on Tuesdays and Wednesdays (if a holiday, closed the following day). Ordinary individual adult admission is ¥1,300 (groups of 15 or more ¥1,170), high school and university students ¥600 (group ¥540), and elementary and junior high school students are free; the ticket includes Kakubu-en, Seienkaku and the exhibitions. A separate common ticket with the former Honma family main residence is ¥2,000; disability certificate holders receive half price (person only). The Seienkaku cafe and museum shop are separate purchases. Access is about a 5-minute walk from JR Sakata Station, and the official page also gives a Shonai Airport bus about 40 minutes to the Shonai Kotsu Bus Terminal followed by a 1-minute walk. Sakata Tourism lists parking for 30 cars and 10 buses and notes a three-museum common ticket with the Domon Ken Memorial Museum and Sakata City Museum of Art (Sakata City Museum of Art is closed for major renovation from April 2026 to July 2027).",
+  "notesJa": "公式のご利用案内では、4月〜10月は9:00〜17:00（入館は16:30まで）、11月〜3月は9:00〜16:30（入館は16:00まで）。3月〜11月は無休ですが、展示替えのため美術展覧会場が休館する場合があり、その間も国指定名勝「本間氏別邸庭園（鶴舞園）」と「清遠閣」は見学できます。12月〜2月は火・水曜日休館（祝日の場合はその翌日）。個人の通常入館料は一般1,300円（15名以上の団体1,170円）、高・大学生600円（団体540円）、小・中学生無料で、鶴舞園・清遠閣・展示会場を含みます。旧本間家本邸との2館共通券は別途2,000円、障害者手帳提示は本人のみ半額です。清遠閣喫茶室やミュージアムショップは別料金です。JR酒田駅から徒歩約5分、庄内空港から庄内交通バスで約40分の庄交バスターミナル下車徒歩約1分です。酒田観光物産協会の案内では駐車場は車30台・バス10台で、土門拳記念館・酒田市美術館との3館共通券もあります（酒田市美術館は大規模改修のため2026年4月〜2027年7月休館）。",
+  "parking": "Sakata Tourism lists 30 car spaces and 10 bus spaces; confirm availability locally during busy periods.",
+  "parkingJa": "酒田観光物産協会の案内では車30台・バス10台分の駐車場があります。混雑時の利用は現地で確認してください。",
+  "openingHours": "09:00–17:00 April–October (last entry 16:30); 09:00–16:30 November–March (last entry 16:00). Closed Tuesdays and Wednesdays from December to February (if a holiday, closed the following day); open daily March–November, though exhibition galleries may close for exhibition changes while the garden and Seienkaku remain viewable.",
+  "openingHoursJa": "4月〜10月 9:00〜17:00（入館16:30まで）、11月〜3月 9:00〜16:30（入館16:00まで）。12月〜2月は火・水曜日休館（祝日の場合は翌日）。3月〜11月は無休ですが、展示替えで美術展覧会場が休館する場合があり、鶴舞園と清遠閣は見学できます。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.homma-museum.or.jp/use/"
+  },
+  "content": {
+    "en": {
+      "name": "Honma Museum of Art",
+      "description": "An art museum founded in 1947 on the former Honma family villa and garden in Sakata, showing Japanese and East Asian antiques, modern art exhibitions, the Seienkaku villa and the nationally designated Kakubu-en garden.",
+      "highlights": [
+        "Held in the former Honma family villa Seienkaku and the nationally designated Kakubu-en garden",
+        "Ordinary adult admission ¥1,300 includes the garden, villa and exhibition galleries",
+        "About 5 minutes on foot from JR Sakata Station; closed Tuesdays and Wednesdays from December to February"
+      ],
+      "notes": "The official use page lists 09:00–17:00 from April to October (last entry 16:30) and 09:00–16:30 from November to March (last entry 16:00). From March to November it is open daily, though the art exhibition gallery may close for exhibition changes while the nationally designated Kakubu-en garden and Seienkaku remain viewable; from December to February it is closed on Tuesdays and Wednesdays (if a holiday, closed the following day). Ordinary individual adult admission is ¥1,300 (groups of 15 or more ¥1,170), high school and university students ¥600 (group ¥540), and elementary and junior high school students are free; the ticket includes Kakubu-en, Seienkaku and the exhibitions. A separate common ticket with the former Honma family main residence is ¥2,000; disability certificate holders receive half price (person only). The Seienkaku cafe and museum shop are separate purchases. Access is about a 5-minute walk from JR Sakata Station, and the official page also gives a Shonai Airport bus about 40 minutes to the Shonai Kotsu Bus Terminal followed by a 1-minute walk. Sakata Tourism lists parking for 30 cars and 10 buses and notes a three-museum common ticket with the Domon Ken Memorial Museum and Sakata City Museum of Art (Sakata City Museum of Art is closed for major renovation from April 2026 to July 2027).",
+      "parking": "Sakata Tourism lists 30 car spaces and 10 bus spaces; confirm availability locally during busy periods.",
+      "openingHours": "09:00–17:00 April–October (last entry 16:30); 09:00–16:30 November–March (last entry 16:00). Closed Tuesdays and Wednesdays from December to February (if a holiday, closed the following day); open daily March–November, though exhibition galleries may close for exhibition changes while the garden and Seienkaku remain viewable."
+    },
+    "ja": {
+      "name": "本間美術館",
+      "description": "酒田の豪商・本間家の別荘「清遠閣」と国指定名勝「鶴舞園」を舞台に、古美術から現代美術までを紹介する美術館。",
+      "highlights": [
+        "本間家の別荘「清遠閣」と国指定名勝「鶴舞園」で美術と庭園を鑑賞",
+        "一般大人の通常入館料は1,300円で庭園・別荘・展示会場を含む",
+        "JR酒田駅から徒歩約5分。12月〜2月は火・水曜日休館"
+      ],
+      "notes": "公式のご利用案内では、4月〜10月は9:00〜17:00（入館は16:30まで）、11月〜3月は9:00〜16:30（入館は16:00まで）。3月〜11月は無休ですが、展示替えのため美術展覧会場が休館する場合があり、その間も国指定名勝「本間氏別邸庭園（鶴舞園）」と「清遠閣」は見学できます。12月〜2月は火・水曜日休館（祝日の場合はその翌日）。個人の通常入館料は一般1,300円（15名以上の団体1,170円）、高・大学生600円（団体540円）、小・中学生無料で、鶴舞園・清遠閣・展示会場を含みます。旧本間家本邸との2館共通券は別途2,000円、障害者手帳提示は本人のみ半額です。清遠閣喫茶室やミュージアムショップは別料金です。JR酒田駅から徒歩約5分、庄内空港から庄内交通バスで約40分の庄交バスターミナル下車徒歩約1分です。酒田観光物産協会の案内では駐車場は車30台・バス10台で、土門拳記念館・酒田市美術館との3館共通券もあります（酒田市美術館は大規模改修のため2026年4月〜2027年7月休館）。",
+      "parking": "酒田観光物産協会の案内では車30台・バス10台分の駐車場があります。混雑時の利用は現地で確認してください。",
+      "openingHours": "4月〜10月 9:00〜17:00（入館16:30まで）、11月〜3月 9:00〜16:30（入館16:00まで）。12月〜2月は火・水曜日休館（祝日の場合は翌日）。3月〜11月は無休ですが、展示替えで美術展覧会場が休館する場合があり、鶴舞園と清遠閣は見学できます。"
+    }
+  },
+  "officialWebsite": "https://www.homma-museum.or.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Homma_Museum_of_Art.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Homma_Museum_of_Art.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Broad-Sky in Japan, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Homma_Museum_of_Art.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the exhibition galleries, Seienkaku villa and Kakubu-en garden; 1–2 hours at a relaxed pace, longer for special exhibitions."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking through the museum galleries, villa and garden paths, plus the 5-minute walk from JR Sakata Station."
+  },
+  "indoorPercent": 50,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 6,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Exhibition galleries and part of Seienkaku are indoor, while the garden and approach are outdoors; rain and summer heat affect comfort."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.8,
+    "couple": 8.7,
+    "summer": 8.3,
+    "winter": 8,
+    "rain": 7.5,
+    "food": 7.4,
+    "photography": 8.9,
+    "relaxation": 8.8,
+    "value": 8.3,
+    "uniqueness": 8.8,
+    "family": 8.1,
+    "accessibility": 7.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.9,
+    "summer": 8.2,
+    "autumn": 9,
+    "winter": 7.8
+  },
+  "bestMonths": [4, 5, 6, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "The galleries are visitable year-round, while the Kakubu-en garden and Seienkaku are most attractive in spring and autumn; winter has shorter hours and weekday closures."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 1300,
+      "max": 1300
+    },
+    "scope": "general_entry",
+    "basis": "Official Homma Museum use page lists ordinary individual adult admission at ¥1,300 (groups of 15 or more ¥1,170), high school/university students ¥600 (group ¥540), elementary/junior high school students free; the ticket includes Kakubu-en garden, Seienkaku and the exhibition galleries. The separate two-museum common ticket with the former Honma family main residence is ¥2,000; cafe/shop purchases are separate.",
+    "sourceUrls": [
+      "https://www.homma-museum.or.jp/use/",
+      "https://sakata-kankou.com/spot/30385"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "The official Homma Museum use page states the museum is about a 5-minute walk from JR Sakata Station (JR酒田駅から徒歩5分); Sakata Tourism also lists the museum about 5 minutes on foot from Sakata Station.",
+    "walkingMinutes": 5,
+    "sourceUrls": [
+      "https://www.homma-museum.or.jp/use/",
+      "https://sakata-kankou.com/spot/30385"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "sankyo-soko-rice-warehouses",
+      "kamo-aquarium",
+      "chido-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-525: added Honma Museum of Art as a Sakata art-museum sight with verified seasonal hours and closures, ordinary adult admission and separate common-ticket scope, 5-minute station walking access, parking and a licensed Wikimedia Commons hero image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.homma-museum.or.jp/",
+        "title": "Homma Museum of Art official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.homma-museum.or.jp/use/",
+        "title": "Homma Museum of Art: hours, admission and access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.homma-museum.or.jp/facilities/",
+        "title": "Homma Museum of Art: facilities and garden",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.homma-museum.or.jp/about/",
+        "title": "Homma Museum of Art: about the museum",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://sakata-kankou.com/spot/30385",
+        "title": "Sakata Tourism: Homma Museum of Art",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E9%96%93%E7%BE%8E%E8%A1%93%E9%A4%A8",
+        "title": "Japanese Wikipedia: 本間美術館",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Homma_Museum_of_Art.jpg",
+        "title": "Wikimedia Commons: Homma Museum of Art",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.homma-museum.or.jp/about/",
+          "title": "Homma Museum of Art: about the museum",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.homma-museum.or.jp/facilities/",
+          "title": "Homma Museum of Art: facilities and garden",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.homma-museum.or.jp/use/",
+          "title": "Homma Museum of Art: hours, admission and access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.homma-museum.or.jp/facilities/",
+          "title": "Homma Museum of Art: facilities",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://sakata-kankou.com/spot/30385",
+          "title": "Sakata Tourism: Homma Museum of Art",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.homma-museum.or.jp/use/",
+          "title": "Homma Museum of Art: hours and closed days",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.homma-museum.or.jp/use/",
+          "title": "Homma Museum of Art: admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://sakata-kankou.com/spot/30385",
+          "title": "Sakata Tourism: combined ticket note",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.homma-museum.or.jp/use/",
+          "title": "Homma Museum of Art: address 山形県酒田市御成町7-7",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=38.923389&mlon=139.842056#map=17/38.923389/139.842056",
+          "title": "OpenStreetMap coordinates: 38.923389, 139.842056",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.homma-museum.or.jp/use/",
+          "title": "Homma Museum of Art: walking access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://sakata-kankou.com/spot/30385",
+          "title": "Sakata Tourism: station access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

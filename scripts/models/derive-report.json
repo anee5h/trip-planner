@@ -1965,26 +1965,66 @@
   ],
   "historyNote": "Migration evidence from applies before the KAI-89 final correction pass was overwritten by a zero-change apply; preserved evidence starts at the first non-zero apply after this fix.",
   "lastApplied": {
-    "at": "2026-12-16T19:14",
-    "changeCount": 2,
+    "at": "2026-12-16T20:23",
+    "changeCount": 8,
     "byModel": [
       [
-        "comfort-model-v1",
-        2
+        "score-rubric-v2",
+        7
+      ],
+      [
+        "hub-window-model-v1",
+        1
       ]
     ],
     "sample": [
       {
-        "id": "northern-culture-museum",
-        "model": "comfort-model-v1",
+        "id": "yamagata-city",
+        "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "derived from indoorPercent=45, kind='museum', walkingMin=60"
+        "reason": "hub exploration window: importance notable, 5 children, metro=false"
       },
       {
-        "id": "shukunegi-historic-district",
-        "model": "comfort-model-v1",
+        "id": "kamo-aquarium",
+        "model": "score-rubric-v2",
         "action": "set",
-        "reason": "derived from indoorPercent=15, kind='historic_town', walkingMin=120"
+        "reason": "estimated rubric score 7.2"
+      },
+      {
+        "id": "chido-museum",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.2"
+      },
+      {
+        "id": "sankyo-soko-rice-warehouses",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.8"
+      },
+      {
+        "id": "honma-museum-of-art",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.2"
+      },
+      {
+        "id": "zao-ropeway-juhyo-kogen",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.1"
+      },
+      {
+        "id": "tendo-shogi-museum",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.1"
+      },
+      {
+        "id": "yonezawa-uesugi-shrine",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.1"
       }
     ]
   }

@@ -169,7 +169,13 @@
     "confidence": "low"
   },
   "relationships": {
-    "gatewayHubId": "yamagata-city"
+    "gatewayHubId": "yamagata-city",
+    "nearbyDestinationIds": [
+      "yamagata-city",
+      "yamagata-castle",
+      "zao-ropeway-juhyo-kogen",
+      "yamadera-yamagata"
+    ]
   },
   "schemaVersion": 2,
   "transportMetadata": {

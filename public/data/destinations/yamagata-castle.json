@@ -64,7 +64,16 @@
       "sortOrder": 48
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "parentDestinationId": "yamagata-city",
+    "nearbyDestinationIds": [
+      "yamagata-city",
+      "yamagata-bunshokan",
+      "yamadera-yamagata",
+      "zao-ropeway-juhyo-kogen",
+      "kaminoyama-castle-town"
+    ]
+  },
   "content": {
     "en": {
       "name": "Yamagata Castle",

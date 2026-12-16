@@ -67,7 +67,12 @@
   "notes": "Access via Zao Echo Line toll road (closed Nov–Apr due to snow). The crater sits on the Yamagata–Miyagi prefectural border (officially listed as Kawasaki Town, Miyagi; boundary undetermined); the standard approach is the Zao Ropeway from Yamagata City's Zao Onsen. On cloudy days the lake can be completely hidden; best views are on clear summer mornings.",
   "status": "beta",
   "relationships": {
-    "gatewayHubId": "yamagata-city"
+    "gatewayHubId": "yamagata-city",
+    "nearbyDestinationIds": [
+      "mount-zao-yamagata",
+      "zao-ropeway-juhyo-kogen",
+      "ginzan-onsen-yamagata"
+    ]
   },
   "role": "standalone",
   "placeType": "destination",

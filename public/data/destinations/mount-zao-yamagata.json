@@ -77,8 +77,10 @@
     "featuredDestinationIds": [],
     "nearbyDestinationIds": [
       "okama-crater-yamagata",
+      "zao-ropeway-juhyo-kogen",
       "ginzan-onsen-yamagata",
-      "zao-fox-village-miyagi"
+      "yamadera-yamagata",
+      "yamagata-city"
     ],
     "parentDestinationId": "yamagata-city"
   },

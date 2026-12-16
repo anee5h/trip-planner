@@ -892,6 +892,43 @@ for (const [ticket, id, name, description] of [
     "Ponshukan Echigo-Yuzawa",
     /Niigata sake, rice and local-food complex/,
   ],
+  [
+    "KAI-525",
+    "kamo-aquarium",
+    "Kamo Aquarium",
+    /municipal aquarium on the Sea of Japan coast/,
+  ],
+  ["KAI-525", "chido-museum", "Chido Museum", /museum beside Tsuruoka Park/],
+  [
+    "KAI-525",
+    "sankyo-soko-rice-warehouses",
+    "Sankyo Soko Rice Warehouses",
+    /National Historic Site on the Sakata waterfront/,
+  ],
+  [
+    "KAI-525",
+    "honma-museum-of-art",
+    "Honma Museum of Art",
+    /art museum founded in 1947/,
+  ],
+  [
+    "KAI-525",
+    "zao-ropeway-juhyo-kogen",
+    "Zao Ropeway Juhyo Kogen",
+    /mid-mountain Juhyo Kogen Station/,
+  ],
+  [
+    "KAI-525",
+    "tendo-shogi-museum",
+    "Tendo Shogi Museum",
+    /museum beside JR Tendo Station/,
+  ],
+  [
+    "KAI-525",
+    "yonezawa-uesugi-shrine",
+    "Yonezawa Uesugi Shrine",
+    /Shinto shrine in Yonezawa enshrining Uesugi Kenshin/,
+  ],
 ] as const) {
   test(
     ticket + " guest can find " + name + " and add/save it",
