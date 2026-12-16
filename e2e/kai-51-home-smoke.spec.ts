@@ -37,10 +37,7 @@ test("Home search opens a destination result and navigates", async ({
 }, testInfo) => {
   await page.goto("/");
   if (testInfo.project.name.includes("mobile")) {
-    await page
-      .getByRole("navigation", { name: "Mobile Navigation" })
-      .getByRole("button", { name: "Search" })
-      .click();
+    await page.getByTestId("navbar-mobile-search").click();
   }
   const search = page.locator('input[placeholder*="Search"]:visible').first();
   await expect(search).toBeVisible();

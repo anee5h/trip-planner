@@ -238,10 +238,7 @@ test.describe("KAI-297 product golden path", () => {
   }) => {
     await page.goto("/ja/");
     if (isMobile(page)) {
-      await page
-        .locator('nav[aria-label="Mobile Navigation"]')
-        .getByRole("button", { name: "検索", exact: true })
-        .click();
+      await page.getByTestId("navbar-mobile-search").click();
     } else {
       await page.getByRole("button", { name: /^(Ctrl K|⌘K)$/ }).click();
     }
