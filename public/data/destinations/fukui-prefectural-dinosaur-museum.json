@@ -120,7 +120,9 @@
     "confidence": "beta"
   },
   "collections": [],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": ["eiheiji-temple", "fukui", "maruoka-castle-fukui"]
+  },
   "editorial": {
     "lifecycle": "approved",
     "freshness": "current",

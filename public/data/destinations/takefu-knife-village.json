@@ -1,0 +1,361 @@
+{
+  "id": "takefu-knife-village",
+  "name": "Takefu Knife Village",
+  "nameJa": "タケフナイフビレッジ",
+  "aliases": [
+    "タケフナイフビレッジ",
+    "たけふないふびれっじ",
+    "Takefu Knife Village Assn",
+    "タケフナイフビレッジ協同組合",
+    "Echizen Uchihamono",
+    "越前打刃物"
+  ],
+  "prefecture": "Fukui",
+  "region": "Chubu",
+  "kind": "cultural",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "notable",
+  "municipalityId": "Fukui:echizen",
+  "coordinates": {
+    "lat": 35.887989,
+    "lng": 136.236557
+  },
+  "categories": ["Craft", "Culture", "History", "Rain-friendly"],
+  "tags": [
+    "Takefu Knife Village",
+    "タケフナイフビレッジ",
+    "越前打刃物",
+    "Echizen Uchihamono",
+    "Knives",
+    "Craft Workshop",
+    "Echizen City",
+    "Fukui",
+    "Knife Making"
+  ],
+  "description": "A cooperative knife-making village in Echizen City where workshops of Echizen metalworkers share a facility with a free factory viewing gallery, a knife shop and reservation-only forging and sharpening classes.",
+  "highlights": [
+    "Free factory gallery overlooking craftsmen at work in the shared workshops",
+    "Direct shop for Echizen blades, knives and village-original products",
+    "Reservation-only knife-forging and sharpening classes with working craftsmen"
+  ],
+  "notes": "The village is open 09:00–17:00; the official access page says open year-round except the New Year holidays, while the site footer lists irregular closures, so confirm before travelling. The factory viewing gallery is free and always open, and admission is free; individual knife-making and sharpening classes are paid and require advance booking (double-bevel kitchen knife class ¥20,000, sharpening classes ¥12,000; overseas visitor courses have separate prices). Group guided tours carry a guide fee (¥3,000 per group) and group workshops are currently suspended. The shop sells knives from member makers and offers tax-free shopping with a passport. Free parking is available, including large-bus spaces. From JR Takefu Station a taxi takes about 20 minutes; from JR Echizen-Takefu Station a taxi takes about 10 minutes and a share cycle about 20 minutes; by car it is about 10 minutes from Takefu Interchange. The official access page does not list bus routes or fares.",
+  "notesJa": "営業時間は9:00〜17:00。公式アクセスページには年末年始を除き年中無休とありますが、サイト下部には不定休とも記載があるため訪問前に確認してください。工場見学は無料で常時開放、入館料も無料です。個人向けの包丁づくり・研ぎ教室は事前予約制の有料体験（両刃包丁教室20,000円、研ぎ教室12,000円、海外旅行者向けコースは別料金）です。団体ガイドは1回3,000円で、団体向け体験教室は現在休止中です。ショップでは越前打刃物やオリジナル商品を販売し、パスポート持参で免税対応があります。無料駐車場あり（大型バス可）。JR武生駅からタクシーで約20分、JR越前たけふ駅からタクシーで約10分・シェアサイクルで約20分、武生ICから車で約10分です。公式アクセスページにバス路線・運賃の記載はありません。",
+  "parking": "Free parking, including large-bus spaces (per official group-visit page).",
+  "parkingJa": "無料駐車場あり（大型バス駐車可）。",
+  "openingHours": "09:00–17:00. Official access page says open year-round except New Year holidays; site footer lists irregular closures — confirm before visiting.",
+  "openingHoursJa": "9:00〜17:00。公式アクセスページは年末年始を除き年中無休、サイト下部は不定休との記載があるため訪問前に確認。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.takefu-knifevillage.jp/access/"
+  },
+  "content": {
+    "en": {
+      "name": "Takefu Knife Village",
+      "description": "A cooperative knife-making village in Echizen City where workshops of Echizen metalworkers share a facility with a free factory viewing gallery, a knife shop and reservation-only forging and sharpening classes.",
+      "highlights": [
+        "Free factory gallery overlooking craftsmen at work in the shared workshops",
+        "Direct shop for Echizen blades, knives and village-original products",
+        "Reservation-only knife-forging and sharpening classes with working craftsmen"
+      ],
+      "notes": "The village is open 09:00–17:00; the official access page says open year-round except the New Year holidays, while the site footer lists irregular closures, so confirm before travelling. The factory viewing gallery is free and always open, and admission is free; individual knife-making and sharpening classes are paid and require advance booking (double-bevel kitchen knife class ¥20,000, sharpening classes ¥12,000; overseas visitor courses have separate prices). Group guided tours carry a guide fee (¥3,000 per group) and group workshops are currently suspended. The shop sells knives from member makers and offers tax-free shopping with a passport. Free parking is available, including large-bus spaces. From JR Takefu Station a taxi takes about 20 minutes; from JR Echizen-Takefu Station a taxi takes about 10 minutes and a share cycle about 20 minutes; by car it is about 10 minutes from Takefu Interchange. The official access page does not list bus routes or fares.",
+      "parking": "Free parking, including large-bus spaces (per official group-visit page).",
+      "openingHours": "09:00–17:00. Official access page says open year-round except New Year holidays; site footer lists irregular closures — confirm before visiting."
+    },
+    "ja": {
+      "name": "タケフナイフビレッジ",
+      "description": "越前市の刃物職人たちが集まる協同工房。無料で常時見学できる工場スロープから職人の作業を間近に見られ、直営ショップでは越前打刃物を購入できます。包丁づくりや研ぎの体験教室は要予約です。",
+      "highlights": [
+        "共同工房の職人作業を見られる無料の工場見学スロープ",
+        "越前打刃物やオリジナル商品が揃う直営ショップ",
+        "現役職人に教わる包丁づくり・研ぎの予約制体験教室"
+      ],
+      "notes": "営業時間は9:00〜17:00。公式アクセスページには年末年始を除き年中無休とありますが、サイト下部には不定休とも記載があるため訪問前に確認してください。工場見学は無料で常時開放、入館料も無料です。個人向けの包丁づくり・研ぎ教室は事前予約制の有料体験（両刃包丁教室20,000円、研ぎ教室12,000円、海外旅行者向けコースは別料金）です。団体ガイドは1回3,000円で、団体向け体験教室は現在休止中です。ショップでは越前打刃物やオリジナル商品を販売し、パスポート持参で免税対応があります。無料駐車場あり（大型バス可）。JR武生駅からタクシーで約20分、JR越前たけふ駅からタクシーで約10分・シェアサイクルで約20分、武生ICから車で約10分です。公式アクセスページにバス路線・運賃の記載はありません。",
+      "parking": "無料駐車場あり（大型バス駐車可）。",
+      "openingHours": "9:00〜17:00。公式アクセスページは年末年始を除き年中無休、サイト下部は不定休との記載があるため訪問前に確認。"
+    }
+  },
+  "officialWebsite": "https://www.takefu-knifevillage.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/1/13/%E3%82%BF%E3%82%B1%E3%83%95%E3%83%8A%E3%82%A4%E3%83%95%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/%E3%82%BF%E3%82%B1%E3%83%95%E3%83%8A%E3%82%A4%E3%83%95%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "池田 拓視, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E3%82%BF%E3%82%B1%E3%83%95%E3%83%8A%E3%82%A4%E3%83%95%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the factory gallery, exhibition and shop; a knife-making class takes about 6 hours separately."
+  },
+  "walkingMin": 35,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking through the gallery, shop and workshop areas."
+  },
+  "indoorPercent": 85,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 8,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for an indoor facility with workshop noise and heat near the forge area."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.6,
+    "couple": 8.3,
+    "summer": 8.2,
+    "winter": 8.3,
+    "rain": 8.5,
+    "food": 5.6,
+    "photography": 8.3,
+    "relaxation": 7.9,
+    "value": 8.9,
+    "uniqueness": 9.2
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.4,
+    "summer": 8.2,
+    "autumn": 8.6,
+    "winter": 8.5
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor workshop, gallery and shop are open year-round; weekday visits show more active forging."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Takefu Knife Village pages state the factory viewing gallery is free and always open (工場見学は無料で常時開放) and the group-visit page lists admission free (入館料：無料). Individual knife-making and sharpening classes and shop purchases are optional paid components; group guided tours have a separate guide fee and group workshops are currently suspended.",
+    "sourceUrls": [
+      "https://www.takefu-knifevillage.jp/factory/",
+      "https://www.takefu-knifevillage.jp/group/",
+      "https://www.takefu-knifevillage.jp/individualws",
+      "https://www.takefu-knifevillage.jp/access/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Double-bevel kitchen knife making class (reservation required)",
+        "price": 20000,
+        "sourceUrl": "https://www.takefu-knifevillage.jp/individualws"
+      },
+      {
+        "name": "Sharpening class (reservation required)",
+        "price": 12000,
+        "sourceUrl": "https://www.takefu-knifevillage.jp/individualws"
+      },
+      {
+        "name": "Knife and craft purchases at the shop (prices vary)",
+        "sourceUrl": "https://www.takefu-knifevillage.jp/shopping/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "other",
+    "detail": "From JR Takefu Station a taxi takes about 20 minutes; from JR Echizen-Takefu Station a taxi takes about 10 minutes and a share cycle about 20 minutes; by car it is about 10 minutes from Takefu Interchange. The official access page does not state bus routes, walking time or taxi fares, so no numeric local-transport fact is stored."
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "echizen-washi-village-papyrus-house",
+      "fukui",
+      "eiheiji-temple"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-518: added Takefu Knife Village as an Echizen City standalone craft sight with verified official hours, free-admission scope and workshop prices.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.takefu-knifevillage.jp/",
+        "title": "Takefu Knife Village official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.takefu-knifevillage.jp/factory/",
+        "title": "Takefu Knife Village: factory viewing",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.takefu-knifevillage.jp/group/",
+        "title": "Takefu Knife Village: group visits and admission",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.takefu-knifevillage.jp/individualws",
+        "title": "Takefu Knife Village: individual workshops",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.takefu-knifevillage.jp/access/",
+        "title": "Takefu Knife Village: access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%B1%E3%83%95%E3%83%8A%E3%82%A4%E3%83%95%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8",
+        "title": "Japanese Wikipedia: タケフナイフビレッジ",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:%E3%82%BF%E3%82%B1%E3%83%95%E3%83%8A%E3%82%A4%E3%83%95%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8.jpg",
+        "title": "Wikimedia Commons: タケフナイフビレッジ",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.takefu-knifevillage.jp/factory/",
+          "title": "Takefu Knife Village: factory viewing",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takefu-knifevillage.jp/about/",
+          "title": "Takefu Knife Village: about",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.takefu-knifevillage.jp/factory/",
+          "title": "Takefu Knife Village: factory viewing",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takefu-knifevillage.jp/group/",
+          "title": "Takefu Knife Village: group visits",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takefu-knifevillage.jp/individualws",
+          "title": "Takefu Knife Village: individual workshops",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takefu-knifevillage.jp/access/",
+          "title": "Takefu Knife Village: access",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.takefu-knifevillage.jp/access/",
+          "title": "Takefu Knife Village: access",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.takefu-knifevillage.jp/factory/",
+          "title": "Takefu Knife Village: factory viewing",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takefu-knifevillage.jp/group/",
+          "title": "Takefu Knife Village: group visits and admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takefu-knifevillage.jp/individualws",
+          "title": "Takefu Knife Village: individual workshops",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.takefu-knifevillage.jp/access/",
+          "title": "Takefu Knife Village: access map",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.takefu-knifevillage.jp/access/",
+          "title": "Takefu Knife Village: access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 6.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

@@ -66,7 +66,13 @@
     "Pair with the Tojinbo cliffs & boat cruise"
   ],
   "collections": [],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": [
+      "tojinbo-cliffs-fukui",
+      "maruoka-castle-fukui",
+      "echizen-matsushima-aquarium"
+    ]
+  },
   "imageMetadata": {
     "source": "Wikimedia Commons / Wikipedia",
     "license": "CC-BY-SA / Public Domain",

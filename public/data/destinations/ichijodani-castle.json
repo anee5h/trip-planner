@@ -65,7 +65,15 @@
       "sortOrder": 63
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "parentDestinationId": "fukui",
+    "nearbyDestinationIds": [
+      "fukui",
+      "ichijodani-asakura-family-site-museum",
+      "yokokan-garden",
+      "fukui-city-history-museum"
+    ]
+  },
   "content": {
     "en": {
       "name": "Ichijodani Castle (Asakura site)",

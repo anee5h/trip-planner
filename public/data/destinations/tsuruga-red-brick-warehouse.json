@@ -1,0 +1,329 @@
+{
+  "id": "tsuruga-red-brick-warehouse",
+  "name": "Tsuruga Red Brick Warehouse",
+  "nameJa": "敦賀赤レンガ倉庫",
+  "aliases": [
+    "敦賀赤レンガ倉庫",
+    "つるがあかれんがそうこ",
+    "Tsuruga Akarenga Soko",
+    "Tsuruga Red Brick Warehouse Diorama Hall",
+    "敦賀赤レンガ"
+  ],
+  "prefecture": "Fukui",
+  "region": "Chubu",
+  "kind": "historic",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Fukui:tsuruga",
+  "coordinates": {
+    "lat": 35.661894,
+    "lng": 136.074614
+  },
+  "categories": [
+    "Heritage",
+    "History",
+    "Architecture",
+    "Family",
+    "Rain-friendly",
+    "Photography"
+  ],
+  "tags": [
+    "Tsuruga Red Brick Warehouse",
+    "敦賀赤レンガ倉庫",
+    "Tsuruga",
+    "Red Brick Warehouse",
+    "Diorama",
+    "Port Town",
+    "Fukui",
+    "Meiji-era Heritage"
+  ],
+  "description": "A pair of red-brick petroleum warehouses built in 1905 at Tsuruga Port, now a waterfront heritage complex with a large diorama museum, restaurants, a shop and an open garden.",
+  "highlights": [
+    "1905 red-brick warehouses registered as a national Tangible Cultural Property",
+    "Large-scale diorama of late Meiji to early Showa Tsuruga in the North Building",
+    "Restaurants, cafes and an open garden facing Tsuruga Port"
+  ],
+  "notes": "The complex is open 09:30–22:00, while the North Building Diorama Hall is open 09:30–17:30 (last admission 17:00); restaurant hours vary by shop. The warehouse is closed Wednesdays (or the following day when Wednesday is a holiday) and December 30–January 2. Diorama Hall admission is ¥400 for adults, ¥320 for groups of 20 or more, ¥200 for elementary school students and younger, and ¥160 for groups; children under 3 are free, and disability certificate holders with one helper are free. The model-driving experience is ¥100 per 3 minutes. There is no general admission ticket for the restaurant/shop areas and open garden. From JR Tsuruga Station west exit, the Gurutto Tsuruga Sightseeing Bus stops at the Tsuruga Red Brick Warehouse; the official access page does not give walking time or fare. Parking is available for 60 cars and 3 buses, with bus spaces requiring advance reservation.",
+  "notesJa": "施設全体の開館時間は9:30〜22:00、北棟（ジオラマ館）は9:30〜17:30（最終入館17:00）。レストラン館の営業時間は店舗により異なります。水曜日（祝日の場合は翌日）と12月30日〜1月2日は休館です。ジオラマ館の観覧料は一般400円（20名以上の団体320円）、小学生以下200円（団体160円）、3歳未満無料。障がい者手帳をお持ちの方と付き添い1名は無料です。模型運転体験は1台1回100円（3分間）。レストラン館・ショップ・オープンガーデンには一般入場券がありません。JR敦賀駅西口から「ぐるっと敦賀周遊バス」で「赤レンガ倉庫」バス停下車。公式アクセスページに徒歩時間・運賃の記載はありません。駐車場は乗用車60台・バス3台（バスは要予約）です。",
+  "parking": "60 car spaces and 3 bus spaces; bus parking requires advance reservation.",
+  "parkingJa": "乗用車60台、バス3台（バスは要予約）。",
+  "openingHours": "09:30–22:00 complex hours; North Building Diorama Hall 09:30–17:30 (last admission 17:00). Closed Wednesdays (or the following day if Wednesday is a holiday) and December 30–January 2; restaurant hours vary by shop.",
+  "openingHoursJa": "施設全体9:30〜22:00、北棟（ジオラマ館）9:30〜17:30（最終入館17:00）。水曜日（祝日の場合は翌日）と12月30日〜1月2日休館、レストラン館の営業時間は店舗により異なります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=5"
+  },
+  "content": {
+    "en": {
+      "name": "Tsuruga Red Brick Warehouse",
+      "description": "A pair of red-brick petroleum warehouses built in 1905 at Tsuruga Port, now a waterfront heritage complex with a large diorama museum, restaurants, a shop and an open garden.",
+      "highlights": [
+        "1905 red-brick warehouses registered as a national Tangible Cultural Property",
+        "Large-scale diorama of late Meiji to early Showa Tsuruga in the North Building",
+        "Restaurants, cafes and an open garden facing Tsuruga Port"
+      ],
+      "notes": "The complex is open 09:30–22:00, while the North Building Diorama Hall is open 09:30–17:30 (last admission 17:00); restaurant hours vary by shop. The warehouse is closed Wednesdays (or the following day when Wednesday is a holiday) and December 30–January 2. Diorama Hall admission is ¥400 for adults, ¥320 for groups of 20 or more, ¥200 for elementary school students and younger, and ¥160 for groups; children under 3 are free, and disability certificate holders with one helper are free. The model-driving experience is ¥100 per 3 minutes. There is no general admission ticket for the restaurant/shop areas and open garden. From JR Tsuruga Station west exit, the Gurutto Tsuruga Sightseeing Bus stops at the Tsuruga Red Brick Warehouse; the official access page does not give walking time or fare. Parking is available for 60 cars and 3 buses, with bus spaces requiring advance reservation.",
+      "parking": "60 car spaces and 3 bus spaces; bus parking requires advance reservation.",
+      "openingHours": "09:30–22:00 complex hours; North Building Diorama Hall 09:30–17:30 (last admission 17:00). Closed Wednesdays (or the following day if Wednesday is a holiday) and December 30–January 2; restaurant hours vary by shop."
+    },
+    "ja": {
+      "name": "敦賀赤レンガ倉庫",
+      "description": "1905年に敦賀港に建てられた赤レンガ造りの石油倉庫を活用した港湾複合施設。北棟のジオラマ館では明治後期から昭和初期の敦賀の町並みを楽しめ、レストラン館やショップ、オープンガーデンも備えます。",
+      "highlights": [
+        "1905年建造の赤レンガ倉庫（国の登録有形文化財）",
+        "北棟ジオラマ館に広がる明治後期〜昭和初期の敦賀の町並み",
+        "敦賀港を望むオープンガーデンとレストラン・カフェ"
+      ],
+      "notes": "施設全体の開館時間は9:30〜22:00、北棟（ジオラマ館）は9:30〜17:30（最終入館17:00）。レストラン館の営業時間は店舗により異なります。水曜日（祝日の場合は翌日）と12月30日〜1月2日は休館です。ジオラマ館の観覧料は一般400円（20名以上の団体320円）、小学生以下200円（団体160円）、3歳未満無料。障がい者手帳をお持ちの方と付き添い1名は無料です。模型運転体験は1台1回100円（3分間）。レストラン館・ショップ・オープンガーデンには一般入場券がありません。JR敦賀駅西口から「ぐるっと敦賀周遊バス」で「赤レンガ倉庫」バス停下車。公式アクセスページに徒歩時間・運賃の記載はありません。駐車場は乗用車60台・バス3台（バスは要予約）です。",
+      "parking": "乗用車60台、バス3台（バスは要予約）。",
+      "openingHours": "施設全体9:30〜22:00、北棟（ジオラマ館）9:30〜17:30（最終入館17:00）。水曜日（祝日の場合は翌日）と12月30日〜1月2日休館、レストラン館の営業時間は店舗により異なります。"
+    }
+  },
+  "officialWebsite": "https://tsuruga-akarenga.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Tsuruga_Red_Brick_Warehouce_ac_%281%29.jpg/1280px-Tsuruga_Red_Brick_Warehouce_ac_%281%29.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Tsuruga_Red_Brick_Warehouce_ac_%281%29.jpg/1280px-Tsuruga_Red_Brick_Warehouce_ac_%281%29.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Asturio Cantabrio, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsuruga_Red_Brick_Warehouce_ac_(1).jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the diorama hall, open garden and a cafe or restaurant stop."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking between the North Building, restaurant hall and waterfront garden."
+  },
+  "indoorPercent": 70,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 8,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "model",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "derived from indoorPercent=70, kind='historic', walkingMin=45"
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.9,
+    "summer": 8.2,
+    "winter": 8.1,
+    "rain": 8,
+    "food": 7.8,
+    "photography": 9,
+    "relaxation": 8.6,
+    "value": 8.8,
+    "uniqueness": 8.5
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.6,
+    "summer": 8.3,
+    "autumn": 8.5,
+    "winter": 8.1
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Year-round waterfront heritage complex; indoor diorama and restaurants are usable in all seasons and the port garden is pleasant in fine weather."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 400,
+      "max": 400
+    },
+    "scope": "main_site_only",
+    "basis": "Official Tsuruga Red Brick Warehouse visitor guide: North Building Diorama Hall individual general admission ¥400 (groups of 20+ ¥320; elementary school and under ¥200, group ¥160; under 3 and disability certificate holder with one helper free). The Diorama Hall is the main ticketed site; the restaurant/shop buildings and open garden have no general admission ticket, and the model-driving experience (¥100 per 3 minutes) is a separate optional charge.",
+    "sourceUrls": [
+      "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=5",
+      "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=6"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "other",
+    "detail": "The official access page recommends the Gurutto Tsuruga Sightseeing Bus from JR Tsuruga Station west exit to the Tsuruga Red Brick Warehouse stop; the page does not state walking time or bus fare, so no numeric local-transport fact is stored."
+  },
+  "relationships": {
+    "nearbyDestinationIds": ["kehi-jingu-shrine", "fukui"]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-518: added Tsuruga Red Brick Warehouse as a Tsuruga City standalone heritage sight with verified hours, Diorama Hall admission and access notes.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://tsuruga-akarenga.jp/",
+        "title": "Tsuruga Red Brick Warehouse official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=5",
+        "title": "Tsuruga Red Brick Warehouse: visitor information and fees",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=6",
+        "title": "Tsuruga Red Brick Warehouse: facility guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=3",
+        "title": "Tsuruga Red Brick Warehouse: access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%95%A6%E8%B3%80%E8%B5%A4%E3%83%AC%E3%83%B3%E3%82%AC%E5%80%89%E5%BA%AB",
+        "title": "Japanese Wikipedia: 敦賀赤レンガ倉庫",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Tsuruga_Red_Brick_Warehouce_ac_(1).jpg",
+        "title": "Wikimedia Commons: Tsuruga Red Brick Warehouse",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://tsuruga-akarenga.jp/",
+          "title": "Tsuruga Red Brick Warehouse official site",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=5",
+          "title": "Tsuruga Red Brick Warehouse: visitor information and fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=6",
+          "title": "Tsuruga Red Brick Warehouse: facility guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=3",
+          "title": "Tsuruga Red Brick Warehouse: access",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=5",
+          "title": "Tsuruga Red Brick Warehouse: visitor information",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=5",
+          "title": "Tsuruga Red Brick Warehouse: visitor information and fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=6",
+          "title": "Tsuruga Red Brick Warehouse: facility guide",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=3",
+          "title": "Tsuruga Red Brick Warehouse: access map",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=3",
+          "title": "Tsuruga Red Brick Warehouse: access",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "comfort": [
+        {
+          "type": "calculated",
+          "url": "catalogue-model://kai-89",
+          "title": "comfort-model-v1; derived from indoorPercent=70, kind='historic', walkingMin=45",
+          "accessedAt": "2026-08-14"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

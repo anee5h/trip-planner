@@ -1,0 +1,320 @@
+{
+  "id": "echizen-matsushima-aquarium",
+  "name": "Echizen Matsushima Aquarium",
+  "nameJa": "越前松島水族館",
+  "aliases": [
+    "越前松島水族館",
+    "えちぜんまつしますいぞくかん",
+    "Matsushima Aquarium",
+    "Echizen Aquarium"
+  ],
+  "prefecture": "Fukui",
+  "region": "Chubu",
+  "kind": "aquarium",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Fukui:sakai",
+  "coordinates": {
+    "lat": 36.25255,
+    "lng": 136.146798
+  },
+  "categories": ["Aquarium", "Family", "Marine Life", "Nature"],
+  "tags": [
+    "Echizen Matsushima Aquarium",
+    "越前松島水族館",
+    "Matsushima Aquarium",
+    "Sakai City",
+    "Fukui",
+    "Tojinbo",
+    "Sea of Japan",
+    "Dolphin Show",
+    "Penguin",
+    "Family"
+  ],
+  "description": "A seaside aquarium on the Echizen coast in Sakai City, with dolphin shows, penguin walks, touch pools and exhibits of Sea of Japan marine life beside the Echizen-Kaga coastal park.",
+  "highlights": [
+    "Dolphin shows and penguin walk presentations beside the Sea of Japan",
+    "Touch pools, feeding experiences and exhibits on local marine life",
+    "Seaside location near Tojinbo and Mikuni Port, with an on-site restaurant"
+  ],
+  "notes": "Hours are normally 09:00–17:30, extended to 09:00–18:00 in summer and shortened to 09:00–16:30 in winter (November 4–end of February); on selected Golden Week and summer dates the aquarium holds night operation until 20:00. Last admission is 30 minutes before closing (60 minutes on night-operation days). The aquarium is open year-round but may close temporarily or change hours in severe weather; check the official calendar before visiting. General admission is ¥2,200 for adults, ¥1,200 for junior high and elementary students, ¥600 for children aged 3 and over and free under 3; senior, disability, night and last-hour discounts are separate. Free parking is available for 450 cars, with a free shuttle from nearby temporary parking on busy days. From Awara-Onsen Station, Keifuku Bus toward Tojinbo takes about 30 minutes to the Echizen Matsushima Aquarium-mae stop; from Fukui Station, take the Echizen Railway to Awara-Yunomachi (about 40 minutes) and change to a bus (about 15 minutes). Bus fares are not listed on the official access page.",
+  "notesJa": "営業時間は通常9:00〜17:30、夏季は9:00〜18:00、冬季（11月4日〜2月末日）は9:00〜16:30。ゴールデンウィーク・夏季の特定日は20:00までナイター営業があります。最終入館は閉館30分前（ナイター営業日は60分前）です。年中無休ですが、台風・大雪・災害等で臨時休館や時間変更となる場合があるため公式カレンダーで確認してください。一般入館料は大人2,200円、小中学生1,200円、3歳以上600円、3歳未満無料。65歳以上・障がい者・ナイター・閉館1時間前以降の割引は別料金です。無料駐車場450台があり、繁忙期は近隣の臨時駐車場から無料シャトルバスを運行します。北陸新幹線「芦原温泉」駅から京福バス東尋坊行きで約30分「越前松島水族館前」下車すぐ。福井駅からえちぜん鉄道で「あわら湯のまち」駅まで約40分、バス乗り換え約15分です。バス運賃は公式アクセスページに記載がありません。",
+  "parking": "Free parking for 450 cars; free shuttle bus from nearby temporary parking during busy periods.",
+  "parkingJa": "無料駐車場450台。繁忙期は近隣の臨時駐車場から無料シャトルバスを運行。",
+  "openingHours": "09:00–17:30 normally; 09:00–18:00 in summer; 09:00–16:30 in winter (November 4–end of February); extended night hours until 20:00 on selected Golden Week and summer dates. Last admission 30 minutes before closing (60 minutes on night-operation days). Open year-round; temporary weather or disaster closures possible; check the official calendar.",
+  "openingHoursJa": "通常9:00〜17:30、夏季9:00〜18:00、冬季（11月4日〜2月末日）9:00〜16:30。ゴールデンウィーク・夏季の特定日は20:00までナイター営業。最終入館は閉館30分前（ナイター営業日は60分前）。年中無休ですが天候・災害等による臨時休館・時間変更あり（公式カレンダーで確認）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.echizen-aquarium.com/information/hours.html"
+  },
+  "content": {
+    "en": {
+      "name": "Echizen Matsushima Aquarium",
+      "description": "A seaside aquarium on the Echizen coast in Sakai City, with dolphin shows, penguin walks, touch pools and exhibits of Sea of Japan marine life beside the Echizen-Kaga coastal park.",
+      "highlights": [
+        "Dolphin shows and penguin walk presentations beside the Sea of Japan",
+        "Touch pools, feeding experiences and exhibits on local marine life",
+        "Seaside location near Tojinbo and Mikuni Port, with an on-site restaurant"
+      ],
+      "notes": "Hours are normally 09:00–17:30, extended to 09:00–18:00 in summer and shortened to 09:00–16:30 in winter (November 4–end of February); on selected Golden Week and summer dates the aquarium holds night operation until 20:00. Last admission is 30 minutes before closing (60 minutes on night-operation days). The aquarium is open year-round but may close temporarily or change hours in severe weather; check the official calendar before visiting. General admission is ¥2,200 for adults, ¥1,200 for junior high and elementary students, ¥600 for children aged 3 and over and free under 3; senior, disability, night and last-hour discounts are separate. Free parking is available for 450 cars, with a free shuttle from nearby temporary parking on busy days. From Awara-Onsen Station, Keifuku Bus toward Tojinbo takes about 30 minutes to the Echizen Matsushima Aquarium-mae stop; from Fukui Station, take the Echizen Railway to Awara-Yunomachi (about 40 minutes) and change to a bus (about 15 minutes). Bus fares are not listed on the official access page.",
+      "parking": "Free parking for 450 cars; free shuttle bus from nearby temporary parking during busy periods.",
+      "openingHours": "09:00–17:30 normally; 09:00–18:00 in summer; 09:00–16:30 in winter (November 4–end of February); extended night hours until 20:00 on selected Golden Week and summer dates. Last admission 30 minutes before closing (60 minutes on night-operation days). Open year-round; temporary weather or disaster closures possible; check the official calendar."
+    },
+    "ja": {
+      "name": "越前松島水族館",
+      "description": "坂井市三国町の日本海沿いに立つ水族館。イルカショーやペンギンのお散歩、ふれあい・餌やり体験、越前・日本海の海の生き物の展示を楽しめます。東尋坊や三国湊にも近い立地です。",
+      "highlights": [
+        "日本海を望むイルカショーとペンギンのおさんぽタイム",
+        "ふれあい館や餌やり体験、越前・日本海の海洋生物展示",
+        "東尋坊・三国湊に近く、展望レストランもある海辺の水族館"
+      ],
+      "notes": "営業時間は通常9:00〜17:30、夏季は9:00〜18:00、冬季（11月4日〜2月末日）は9:00〜16:30。ゴールデンウィーク・夏季の特定日は20:00までナイター営業があります。最終入館は閉館30分前（ナイター営業日は60分前）です。年中無休ですが、台風・大雪・災害等で臨時休館や時間変更となる場合があるため公式カレンダーで確認してください。一般入館料は大人2,200円、小中学生1,200円、3歳以上600円、3歳未満無料。65歳以上・障がい者・ナイター・閉館1時間前以降の割引は別料金です。無料駐車場450台があり、繁忙期は近隣の臨時駐車場から無料シャトルバスを運行します。北陸新幹線「芦原温泉」駅から京福バス東尋坊行きで約30分「越前松島水族館前」下車すぐ。福井駅からえちぜん鉄道で「あわら湯のまち」駅まで約40分、バス乗り換え約15分です。バス運賃は公式アクセスページに記載がありません。",
+      "parking": "無料駐車場450台。繁忙期は近隣の臨時駐車場から無料シャトルバスを運行。",
+      "openingHours": "通常9:00〜17:30、夏季9:00〜18:00、冬季（11月4日〜2月末日）9:00〜16:30。ゴールデンウィーク・夏季の特定日は20:00までナイター営業。最終入館は閉館30分前（ナイター営業日は60分前）。年中無休ですが天候・災害等による臨時休館・時間変更あり（公式カレンダーで確認）。"
+    }
+  },
+  "officialWebsite": "https://www.echizen-aquarium.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Matsushima_Aquarium.JPG/1280px-Matsushima_Aquarium.JPG",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Matsushima_Aquarium.JPG/1280px-Matsushima_Aquarium.JPG",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Tomomori, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matsushima_Aquarium.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 2,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Official aquarium guidance estimates 60 minutes for tanks and at least 90–120 minutes with shows; editorial range allows 2–3 hours."
+  },
+  "walkingMin": 75,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking through indoor tanks and outdoor pools and show areas."
+  },
+  "indoorPercent": 55,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 6,
+    "walkingIntensity": 4
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for a mixed indoor-outdoor seaside aquarium with some exposed paths."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 8.6,
+    "summer": 9.2,
+    "winter": 8,
+    "rain": 7.4,
+    "food": 7,
+    "photography": 8.7,
+    "relaxation": 8.3,
+    "value": 8.4,
+    "uniqueness": 8.7
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.6,
+    "summer": 9.2,
+    "autumn": 8.2,
+    "winter": 8
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Open year-round; summer shows and outdoor pools peak in warmer months while indoor tanks remain visitable in winter."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 2200,
+      "max": 2200
+    },
+    "scope": "general_entry",
+    "basis": "Official aquarium general admission page: ordinary adult (一般) admission ¥2,200 (junior high/elementary ¥1,200; age 3+ ¥600; under 3 free). Senior 65+, disability discounts, night admission after 17:00 on night-operation days (¥1,760) and the last-hour discount (¥1,980) are separate conditional products and are not stored as the ordinary adult fee.",
+    "sourceUrls": [
+      "https://www.echizen-aquarium.com/information/price-general.html",
+      "https://www.echizen-aquarium.com/information/hours.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "From Awara-Onsen Station, Keifuku Bus toward Tojinbo takes about 30 minutes to the Echizen Matsushima Aquarium-mae stop; from Fukui Station, Echizen Railway to Awara-Yunomachi takes about 40 minutes followed by a bus of about 15 minutes. The official access page does not state bus fares, so no numeric local-transport fare is stored."
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "tojinbo-cliffs-fukui",
+      "mikuni-port-fukui",
+      "maruoka-castle-fukui",
+      "fukui"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-518: added Echizen Matsushima Aquarium as a Sakai City standalone sight with verified official hours, ordinary adult admission and access notes.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.echizen-aquarium.com/",
+        "title": "Echizen Matsushima Aquarium official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.echizen-aquarium.com/information/hours.html",
+        "title": "Echizen Matsushima Aquarium: opening days and hours",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.echizen-aquarium.com/information/price-general.html",
+        "title": "Echizen Matsushima Aquarium: general admission fees",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.echizen-aquarium.com/information/access.html",
+        "title": "Echizen Matsushima Aquarium: access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%B6%8A%E5%89%8D%E6%9D%BE%E5%B3%B6%E6%B0%B4%E6%97%8F%E9%A4%A8",
+        "title": "Japanese Wikipedia: 越前松島水族館",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Matsushima_Aquarium.JPG",
+        "title": "Wikimedia Commons: Matsushima Aquarium",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.echizen-aquarium.com/",
+          "title": "Echizen Matsushima Aquarium official site",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.echizen-aquarium.com/information/hours.html",
+          "title": "Echizen Matsushima Aquarium: opening days and hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.echizen-aquarium.com/information/price-general.html",
+          "title": "Echizen Matsushima Aquarium: general admission fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.echizen-aquarium.com/information/access.html",
+          "title": "Echizen Matsushima Aquarium: access",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.echizen-aquarium.com/information/hours.html",
+          "title": "Echizen Matsushima Aquarium: opening days and hours",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.echizen-aquarium.com/information/price-general.html",
+          "title": "Echizen Matsushima Aquarium: general admission fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.echizen-aquarium.com/information/hours.html",
+          "title": "Echizen Matsushima Aquarium: opening days and hours",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.echizen-aquarium.com/information/access.html",
+          "title": "Echizen Matsushima Aquarium: access map",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.echizen-aquarium.com/information/access.html",
+          "title": "Echizen Matsushima Aquarium: access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

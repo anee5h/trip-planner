@@ -59,7 +59,13 @@
       "sortOrder": 22
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": [
+      "tsuruga-red-brick-warehouse",
+      "kehi-jingu-shrine",
+      "fukui"
+    ]
+  },
   "content": {
     "en": {
       "name": "Wakasa Wan Quasi-National Park",

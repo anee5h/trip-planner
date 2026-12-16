@@ -1301,3 +1301,112 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### shinminato-kittokito-market
 
 - Changed paths: `(whole destination record)`.
+
+## 24. KAI-518 add Fukui places and promote Fukui hub
+
+- Date: 2026-12-17.
+- Reason: Add the eight Fukui candidates (Yokokan Garden, Fukui City History Museum, Ichijodani Asakura Family Site Museum, Echizen Matsushima Aquarium, Echizen Washi Village Papyrus House, Takefu Knife Village, Tsuruga Red Brick Warehouse and Kehi Jingu Shrine), promote the existing Fukui city record to a hub with valid same-municipality featured sights, and repair same-prefecture nearby links for the touched Fukui records.
+- Related PR: KAI-518 (Local work).
+- Canonical SHA-256: `ef2d8dcb90de` → `dc1a7f951e88`.
+- Revert: no.
+
+- Source (2026-12-17): [https://www.city.fukui.lg.jp/kankou/bunka/sisetu/yokokangarden.html](https://www.city.fukui.lg.jp/kankou/bunka/sisetu/yokokangarden.html).
+- Source (2026-12-17): [https://history-museum.city.fukui.lg.jp/](https://history-museum.city.fukui.lg.jp/).
+- Source (2026-12-17): [https://history-museum.city.fukui.lg.jp/riyo/index.html](https://history-museum.city.fukui.lg.jp/riyo/index.html).
+- Source (2026-12-17): [https://history-museum.city.fukui.lg.jp/riyo/kotsu.html](https://history-museum.city.fukui.lg.jp/riyo/kotsu.html).
+- Source (2026-12-17): [https://asakura-museum.pref.fukui.lg.jp/](https://asakura-museum.pref.fukui.lg.jp/).
+- Source (2026-12-17): [https://asakura-museum.pref.fukui.lg.jp/about/guidance](https://asakura-museum.pref.fukui.lg.jp/about/guidance).
+- Source (2026-12-17): [https://asakura-museum.pref.fukui.lg.jp/about/access](https://asakura-museum.pref.fukui.lg.jp/about/access).
+- Source (2026-12-17): [https://www.echizen-aquarium.com/](https://www.echizen-aquarium.com/).
+- Source (2026-12-17): [https://www.echizen-aquarium.com/information/hours.html](https://www.echizen-aquarium.com/information/hours.html).
+- Source (2026-12-17): [https://www.echizen-aquarium.com/information/price-general.html](https://www.echizen-aquarium.com/information/price-general.html).
+- Source (2026-12-17): [https://www.echizen-aquarium.com/information/access.html](https://www.echizen-aquarium.com/information/access.html).
+- Source (2026-12-17): [https://www.echizenwashi.jp/papyrus-house/](https://www.echizenwashi.jp/papyrus-house/).
+- Source (2026-12-17): [https://www.echizenwashi.jp/access/](https://www.echizenwashi.jp/access/).
+- Source (2026-12-17): [https://www.takefu-knifevillage.jp/](https://www.takefu-knifevillage.jp/).
+- Source (2026-12-17): [https://www.takefu-knifevillage.jp/factory/](https://www.takefu-knifevillage.jp/factory/).
+- Source (2026-12-17): [https://www.takefu-knifevillage.jp/group/](https://www.takefu-knifevillage.jp/group/).
+- Source (2026-12-17): [https://www.takefu-knifevillage.jp/individualws](https://www.takefu-knifevillage.jp/individualws).
+- Source (2026-12-17): [https://www.takefu-knifevillage.jp/access/](https://www.takefu-knifevillage.jp/access/).
+- Source (2026-12-17): [https://tsuruga-akarenga.jp/](https://tsuruga-akarenga.jp/).
+- Source (2026-12-17): [https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=5](https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=5).
+- Source (2026-12-17): [https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=6](https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=6).
+- Source (2026-12-17): [https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=3](https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=3).
+- Source (2026-12-17): [https://kehijingu.jp/](https://kehijingu.jp/).
+
+### fukui
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `role`, `recommendedVisitHours.min`, `durationMetadata.basis`, `municipalityId`.
+- Note: Promoted the existing city record to role hub; preserved ID, official URL, coordinates and content, added Fukui:fukui municipalityId, featured four same-municipality sights and repaired same-prefecture nearby links.
+
+### maruoka-castle-fukui
+
+- Changed paths: `relationships.nearbyDestinationIds`, `municipalityId`.
+- Note: Existing Sakai City sight assigned Fukui:sakai municipalityId and same-prefecture nearby links.
+
+### tojinbo-cliffs-fukui
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+- Note: Repaired same-prefecture nearby links to Sakai coast and Echizen Matsushima Aquarium sights.
+
+### ichijodani-castle
+
+- Changed paths: `relationships.parentDestinationId`, `relationships.nearbyDestinationIds`.
+- Note: Existing Fukui City sight attached to the promoted Fukui hub with same-municipality nearby links; kept separate from the new Ichijodani museum record.
+
+### echizen-kaga-kaigan
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+- Note: Repaired same-prefecture nearby links to Fukui coast and craft sights.
+
+### wakasa-wan
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+- Note: Repaired same-prefecture nearby links to Tsuruga and Fukui sights.
+
+### fukui-prefectural-dinosaur-museum
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+- Note: Repaired same-prefecture nearby links to Eiheiji and Fukui; remains a Katsuyama standalone branch.
+
+### eiheiji-temple
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+- Note: Repaired same-prefecture nearby links to Fukui and Echizen craft sights; remains an Eiheiji standalone branch.
+
+### mikuni-port-fukui
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+- Note: Repaired same-prefecture nearby links to Sakai coast and aquarium sights; remains standalone.
+
+### yokokan-garden
+
+- Changed paths: `(whole destination record)`.
+
+### fukui-city-history-museum
+
+- Changed paths: `(whole destination record)`.
+
+### ichijodani-asakura-family-site-museum
+
+- Changed paths: `(whole destination record)`.
+
+### echizen-matsushima-aquarium
+
+- Changed paths: `(whole destination record)`.
+
+### echizen-washi-village-papyrus-house
+
+- Changed paths: `(whole destination record)`.
+
+### takefu-knife-village
+
+- Changed paths: `(whole destination record)`.
+
+### tsuruga-red-brick-warehouse
+
+- Changed paths: `(whole destination record)`.
+
+### kehi-jingu-shrine
+
+- Changed paths: `(whole destination record)`.

@@ -59,7 +59,14 @@
       "sortOrder": 21
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": [
+      "tojinbo-cliffs-fukui",
+      "mikuni-port-fukui",
+      "echizen-matsushima-aquarium",
+      "fukui"
+    ]
+  },
   "content": {
     "en": {
       "name": "Echizen-Kaga Kaigan Quasi-National Park",

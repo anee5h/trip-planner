@@ -132,7 +132,11 @@
   ],
   "relationships": {
     "featuredDestinationIds": [],
-    "nearbyDestinationIds": []
+    "nearbyDestinationIds": [
+      "mikuni-port-fukui",
+      "maruoka-castle-fukui",
+      "echizen-matsushima-aquarium"
+    ]
   },
   "editorial": {
     "lifecycle": "approved",

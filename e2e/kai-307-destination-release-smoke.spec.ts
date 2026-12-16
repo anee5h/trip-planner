@@ -737,6 +737,49 @@ for (const [ticket, id, name, description] of [
     "Shinminato Kittokito Market",
     /Shinminato fishing port/,
   ],
+  ["KAI-518", "yokokan-garden", "Yokokan Garden", /Edo-period pond garden/],
+  [
+    "KAI-518",
+    "fukui-city-history-museum",
+    "Fukui City History Museum",
+    /city history museum beside Yokokan Garden/,
+  ],
+  [
+    "KAI-518",
+    "ichijodani-asakura-family-site-museum",
+    "Ichijodani Asakura Family Site Museum",
+    /prefectural museum at the Ichijodani ruins/,
+  ],
+  [
+    "KAI-518",
+    "echizen-matsushima-aquarium",
+    "Echizen Matsushima Aquarium",
+    /seaside aquarium on the Echizen coast/,
+  ],
+  [
+    "KAI-518",
+    "echizen-washi-village-papyrus-house",
+    "Echizen Washi Village Papyrus House",
+    /hands-on papermaking facility/,
+  ],
+  [
+    "KAI-518",
+    "takefu-knife-village",
+    "Takefu Knife Village",
+    /cooperative knife-making village/,
+  ],
+  [
+    "KAI-518",
+    "tsuruga-red-brick-warehouse",
+    "Tsuruga Red Brick Warehouse",
+    /red-brick petroleum warehouses/,
+  ],
+  [
+    "KAI-518",
+    "kehi-jingu-shrine",
+    "Kehi Jingu Shrine",
+    /head shrine of the Hokuriku region/,
+  ],
 ] as const) {
   test(
     ticket + " guest can find " + name + " and add/save it",

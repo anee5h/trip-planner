@@ -1,0 +1,296 @@
+{
+  "id": "fukui-city-history-museum",
+  "name": "Fukui City History Museum",
+  "nameJa": "福井市立郷土歴史博物館",
+  "aliases": [
+    "福井市立郷土歴史博物館",
+    "ふくいしりつきょうどれきしはくぶつかん",
+    "Fukui History Museum",
+    "郷土歴史博物館",
+    "Fukui Kyodo Rekishi Hakubutsukan"
+  ],
+  "prefecture": "Fukui",
+  "region": "Chubu",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "notable",
+  "municipalityId": "Fukui:fukui",
+  "coordinates": {
+    "lat": 36.068316,
+    "lng": 136.222897
+  },
+  "categories": ["Museum", "History", "Culture", "Rain-friendly"],
+  "tags": [
+    "Fukui City History Museum",
+    "福井市立郷土歴史博物館",
+    "Fukui City",
+    "Fukui",
+    "Fukui Castle",
+    "Matsudaira Clan",
+    "Local History",
+    "Permanent Exhibition"
+  ],
+  "description": "A city history museum beside Yokokan Garden in central Fukui, presenting the castle town, the Matsudaira clan and local life through permanent galleries, special exhibitions and the adjacent Fukui Castle guardhouse ruins.",
+  "highlights": [
+    "Permanent galleries on Fukui's castle town and the Matsudaira clan",
+    "Special exhibitions and the museum's collection gallery",
+    "Fukui Castle guardhouse ruins (Toneri-mon) on the museum grounds"
+  ],
+  "notes": "Hours are 09:00–17:00, extended to 19:00 from March 1 to November 5; last entry is 30 minutes before closing. There is no regular weekly closure, but the museum closes for the New Year holidays (December 28–January 4) and on scheduled exhibition-change and maintenance days; check the official calendar. Permanent exhibition admission is ¥220 for adults (¥160 for groups of 20 or more); the combined ticket with Yokokan Garden is ¥350 (¥260 for groups) and is separate. Special exhibitions are priced separately. Junior high school students and younger, visitors aged 70 and over, and disability certificate holders with one helper enter free; free opening days for the permanent exhibition are the third Sunday of each month, November 3 and February 7. From JR Fukui Station it is about 15 minutes on foot through the prefectural office/Fukui Castle grounds, or a short bus ride to the Kyodo Rekishi Hakubutsukan stop (Fukui Station fare is ¥100).",
+  "notesJa": "開館時間は9:00〜17:00（3月1日〜11月5日は19:00まで）、入館は閉館30分前まで。定期的な週休はありませんが、年末年始（12月28日〜1月4日）と展示替え・館内メンテナンスのため休館する日があります（公式カレンダーで確認）。平常展示観覧料は一般220円（20名以上の団体160円）、養浩館庭園との共通券は350円（団体260円）で別料金です。特別展は別料金。中学生以下、70歳以上、障がい者手帳をお持ちの方とその介助者1名は無料で、家庭の日（毎月第3日曜日）、11月3日、2月7日は平常展示の無料公開日です。JR福井駅から福井県庁・福井城本丸跡を通り徒歩約15分、またはバスで「郷土歴史博物館」下車徒歩約5分（福井駅からの運賃は100円）。",
+  "parking": "30 car spaces and 3 large-bus spaces shared with Yokokan Garden; check current lot rules on arrival.",
+  "parkingJa": "乗用車30台、大型バス3台（養浩館庭園と共用）。利用時は現地案内を確認してください。",
+  "openingHours": "09:00–17:00 (March 1–November 5: until 19:00); last entry 30 minutes before closing. Closed New Year holidays and scheduled exhibition-change/maintenance days; check the official calendar.",
+  "openingHoursJa": "9:00〜17:00（3月1日〜11月5日は19:00まで）、入館は閉館30分前まで。年末年始と展示替え・館内メンテナンスの休館日あり（公式カレンダーで確認）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://history-museum.city.fukui.lg.jp/riyo/index.html"
+  },
+  "content": {
+    "en": {
+      "name": "Fukui City History Museum",
+      "description": "A city history museum beside Yokokan Garden in central Fukui, presenting the castle town, the Matsudaira clan and local life through permanent galleries, special exhibitions and the adjacent Fukui Castle guardhouse ruins.",
+      "highlights": [
+        "Permanent galleries on Fukui's castle town and the Matsudaira clan",
+        "Special exhibitions and the museum's collection gallery",
+        "Fukui Castle guardhouse ruins (Toneri-mon) on the museum grounds"
+      ],
+      "notes": "Hours are 09:00–17:00, extended to 19:00 from March 1 to November 5; last entry is 30 minutes before closing. There is no regular weekly closure, but the museum closes for the New Year holidays (December 28–January 4) and on scheduled exhibition-change and maintenance days; check the official calendar. Permanent exhibition admission is ¥220 for adults (¥160 for groups of 20 or more); the combined ticket with Yokokan Garden is ¥350 (¥260 for groups) and is separate. Special exhibitions are priced separately. Junior high school students and younger, visitors aged 70 and over, and disability certificate holders with one helper enter free; free opening days for the permanent exhibition are the third Sunday of each month, November 3 and February 7. From JR Fukui Station it is about 15 minutes on foot through the prefectural office/Fukui Castle grounds, or a short bus ride to the Kyodo Rekishi Hakubutsukan stop (Fukui Station fare is ¥100).",
+      "parking": "30 car spaces and 3 large-bus spaces shared with Yokokan Garden; check current lot rules on arrival.",
+      "openingHours": "09:00–17:00 (March 1–November 5: until 19:00); last entry 30 minutes before closing. Closed New Year holidays and scheduled exhibition-change/maintenance days; check the official calendar."
+    },
+    "ja": {
+      "name": "福井市立郷土歴史博物館",
+      "description": "養浩館庭園の西隣に建つ福井市の歴史博物館。福井城下町や松平家、郷土の暮らしを常設展示・資料ギャラリー・企画展で紹介し、敷地内には福井城舎人門跡の遺構も残ります。",
+      "highlights": [
+        "福井の城下町と松平家を伝える常設展示室・松平家史料展示室",
+        "企画展と館蔵品ギャラリーでの季節ごとの展示",
+        "敷地内に残る福井城舎人門跡の遺構"
+      ],
+      "notes": "開館時間は9:00〜17:00（3月1日〜11月5日は19:00まで）、入館は閉館30分前まで。定期的な週休はありませんが、年末年始（12月28日〜1月4日）と展示替え・館内メンテナンスのため休館する日があります（公式カレンダーで確認）。平常展示観覧料は一般220円（20名以上の団体160円）、養浩館庭園との共通券は350円（団体260円）で別料金です。特別展は別料金。中学生以下、70歳以上、障がい者手帳をお持ちの方とその介助者1名は無料で、家庭の日（毎月第3日曜日）、11月3日、2月7日は平常展示の無料公開日です。JR福井駅から福井県庁・福井城本丸跡を通り徒歩約15分、またはバスで「郷土歴史博物館」下車徒歩約5分（福井駅からの運賃は100円）。",
+      "parking": "乗用車30台、大型バス3台（養浩館庭園と共用）。利用時は現地案内を確認してください。",
+      "openingHours": "9:00〜17:00（3月1日〜11月5日は19:00まで）、入館は閉館30分前まで。年末年始と展示替え・館内メンテナンスの休館日あり（公式カレンダーで確認）。"
+    }
+  },
+  "officialWebsite": "https://history-museum.city.fukui.lg.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Fukui_City_History_Museum01nt3200.jpg/1280px-Fukui_City_History_Museum01nt3200.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Fukui_City_History_Museum01nt3200.jpg/1280px-Fukui_City_History_Museum01nt3200.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "attribution": "663highland, CC BY 2.5, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fukui_City_History_Museum01nt3200.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the permanent galleries, collection gallery and current special exhibition."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking through the galleries and adjacent castle ruins."
+  },
+  "indoorPercent": 95,
+  "comfort": {
+    "heatTolerance": 9,
+    "rainFriendly": 9,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for a mostly indoor museum with step-free exhibition rooms."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.3,
+    "couple": 8,
+    "summer": 8,
+    "winter": 8.2,
+    "rain": 9.1,
+    "food": 5.2,
+    "photography": 7.8,
+    "relaxation": 8.1,
+    "value": 9,
+    "uniqueness": 8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.4,
+    "summer": 8.2,
+    "autumn": 8.6,
+    "winter": 8.5
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Year-round indoor museum with permanent galleries and rotating special exhibitions."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 220,
+      "max": 220
+    },
+    "scope": "general_entry",
+    "basis": "Official Fukui City History Museum visitor guide: permanent exhibition (常設展示/平常展示) adult admission ¥220 (groups of 20+ ¥160); the combined permanent exhibition and Yokokan Garden ticket is ¥350 (groups ¥260) and is separate. Special exhibitions are priced separately. Junior high school students and younger, visitors aged 70 and over, and disability certificate holders with one helper are free, with free opening days for the permanent exhibition.",
+    "sourceUrls": ["https://history-museum.city.fukui.lg.jp/riyo/index.html"],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official museum access page states about 15 minutes on foot from JR Fukui Station through the Fukui prefectural office/Fukui Castle grounds (福井駅から、福井県庁(福井城本丸跡)の中を通り抜けると、15分ほどで着きます).",
+    "walkingMinutes": 15,
+    "sourceUrls": ["https://history-museum.city.fukui.lg.jp/riyo/kotsu.html"],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "fukui",
+    "nearbyDestinationIds": [
+      "fukui",
+      "yokokan-garden",
+      "ichijodani-castle",
+      "ichijodani-asakura-family-site-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-518: added Fukui City History Museum as a Fukui City child sight with verified official hours, separate admission and access notes.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://history-museum.city.fukui.lg.jp/",
+        "title": "Fukui City History Museum official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://history-museum.city.fukui.lg.jp/riyo/index.html",
+        "title": "Fukui City History Museum: visitor guide and fees",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://history-museum.city.fukui.lg.jp/riyo/kotsu.html",
+        "title": "Fukui City History Museum: access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E4%BA%95%E5%B8%82%E7%AB%8B%E9%83%B7%E5%9C%9F%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "title": "Japanese Wikipedia: 福井市立郷土歴史博物館",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Fukui_City_History_Museum01nt3200.jpg",
+        "title": "Wikimedia Commons: Fukui City History Museum",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://history-museum.city.fukui.lg.jp/riyo/index.html",
+          "title": "Fukui City History Museum: visitor guide",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://history-museum.city.fukui.lg.jp/riyo/index.html",
+          "title": "Fukui City History Museum: visitor guide",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://history-museum.city.fukui.lg.jp/riyo/index.html",
+          "title": "Fukui City History Museum: visitor guide",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://history-museum.city.fukui.lg.jp/riyo/index.html",
+          "title": "Fukui City History Museum: visitor guide",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://history-museum.city.fukui.lg.jp/riyo/kotsu.html",
+          "title": "Fukui City History Museum: access map",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://history-museum.city.fukui.lg.jp/riyo/kotsu.html",
+          "title": "Fukui City History Museum: access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 6.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

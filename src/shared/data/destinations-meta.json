@@ -1671,7 +1671,47 @@
     "role": "standalone",
     "kind": "nature",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tojinbo-cliffs-fukui",
+        "mikuni-port-fukui",
+        "echizen-matsushima-aquarium",
+        "fukui"
+      ]
+    }
+  },
+  {
+    "id": "echizen-matsushima-aquarium",
+    "name": "Echizen Matsushima Aquarium",
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "aquarium",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tojinbo-cliffs-fukui",
+        "mikuni-port-fukui",
+        "maruoka-castle-fukui",
+        "fukui"
+      ]
+    }
+  },
+  {
+    "id": "echizen-washi-village-papyrus-house",
+    "name": "Echizen Washi Village Papyrus House",
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "cultural",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "takefu-knife-village",
+        "fukui",
+        "eiheiji-temple"
+      ]
+    }
   },
   {
     "id": "edo-castle-tokyo",
@@ -1733,7 +1773,14 @@
     "role": "standalone",
     "kind": "temple",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "fukui",
+        "takefu-knife-village",
+        "echizen-washi-village-papyrus-house",
+        "fukui-prefectural-dinosaur-museum"
+      ]
+    }
   },
   {
     "id": "engakuji",
@@ -2112,10 +2159,47 @@
     "name": "Fukui City",
     "prefecture": "Fukui",
     "region": "Chubu",
-    "role": "standalone",
+    "role": "hub",
     "kind": "city",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "featuredDestinationIds": [
+        "ichijodani-castle",
+        "yokokan-garden",
+        "fukui-city-history-museum",
+        "ichijodani-asakura-family-site-museum"
+      ],
+      "nearbyDestinationIds": [
+        "eiheiji-temple",
+        "fukui-prefectural-dinosaur-museum",
+        "tojinbo-cliffs-fukui",
+        "maruoka-castle-fukui",
+        "mikuni-port-fukui",
+        "echizen-matsushima-aquarium",
+        "echizen-washi-village-papyrus-house",
+        "takefu-knife-village",
+        "tsuruga-red-brick-warehouse",
+        "kehi-jingu-shrine"
+      ]
+    }
+  },
+  {
+    "id": "fukui-city-history-museum",
+    "name": "Fukui City History Museum",
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "fukui",
+      "nearbyDestinationIds": [
+        "fukui",
+        "yokokan-garden",
+        "ichijodani-castle",
+        "ichijodani-asakura-family-site-museum"
+      ]
+    }
   },
   {
     "id": "fukui-prefectural-dinosaur-museum",
@@ -2125,7 +2209,13 @@
     "role": "standalone",
     "kind": "museum",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "eiheiji-temple",
+        "fukui",
+        "maruoka-castle-fukui"
+      ]
+    }
   },
   {
     "id": "fukuoka-art-museum",
@@ -3884,6 +3974,24 @@
     }
   },
   {
+    "id": "ichijodani-asakura-family-site-museum",
+    "name": "Ichijodani Asakura Family Site Museum",
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "fukui",
+      "nearbyDestinationIds": [
+        "fukui",
+        "ichijodani-castle",
+        "yokokan-garden",
+        "fukui-city-history-museum"
+      ]
+    }
+  },
+  {
     "id": "ichijodani-castle",
     "name": "Ichijodani Castle (Asakura site)",
     "prefecture": "Fukui",
@@ -3891,7 +3999,15 @@
     "role": "standalone",
     "kind": "castle",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "fukui",
+      "nearbyDestinationIds": [
+        "fukui",
+        "ichijodani-asakura-family-site-museum",
+        "yokokan-garden",
+        "fukui-city-history-museum"
+      ]
+    }
   },
   {
     "id": "iga-ueno-castle",
@@ -5323,6 +5439,18 @@
       "featuredDestinationIds": [],
       "nearbyDestinationIds": [],
       "parentDestinationId": "nikko-city"
+    }
+  },
+  {
+    "id": "kehi-jingu-shrine",
+    "name": "Kehi Jingu Shrine",
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": ["tsuruga-red-brick-warehouse", "fukui"]
     }
   },
   {
@@ -6966,7 +7094,14 @@
     "role": "standalone",
     "kind": "attraction",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tojinbo-cliffs-fukui",
+        "mikuni-port-fukui",
+        "echizen-matsushima-aquarium",
+        "fukui"
+      ]
+    }
   },
   {
     "id": "maruyama-park",
@@ -7340,7 +7475,13 @@
     "role": "standalone",
     "kind": "historic",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tojinbo-cliffs-fukui",
+        "maruoka-castle-fukui",
+        "echizen-matsushima-aquarium"
+      ]
+    }
   },
   {
     "id": "mimuroto-ji-temple",
@@ -12395,6 +12536,22 @@
     }
   },
   {
+    "id": "takefu-knife-village",
+    "name": "Takefu Knife Village",
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "cultural",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "echizen-washi-village-papyrus-house",
+        "fukui",
+        "eiheiji-temple"
+      ]
+    }
+  },
+  {
     "id": "takegawara-onsen-beppu",
     "name": "Takegawara Onsen",
     "prefecture": "Oita",
@@ -12742,7 +12899,11 @@
     "status": "verified",
     "relationships": {
       "featuredDestinationIds": [],
-      "nearbyDestinationIds": []
+      "nearbyDestinationIds": [
+        "mikuni-port-fukui",
+        "maruoka-castle-fukui",
+        "echizen-matsushima-aquarium"
+      ]
     }
   },
   {
@@ -13326,6 +13487,18 @@
     }
   },
   {
+    "id": "tsuruga-red-brick-warehouse",
+    "name": "Tsuruga Red Brick Warehouse",
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": ["kehi-jingu-shrine", "fukui"]
+    }
+  },
+  {
     "id": "tsurugaoka-hachimangu",
     "name": "Tsurugaoka Hachimangu",
     "prefecture": "Kanagawa",
@@ -13743,7 +13916,13 @@
     "role": "standalone",
     "kind": "nature",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tsuruga-red-brick-warehouse",
+        "kehi-jingu-shrine",
+        "fukui"
+      ]
+    }
   },
   {
     "id": "wakayama-castle",
@@ -14195,6 +14374,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "yokohama-city"
+    }
+  },
+  {
+    "id": "yokokan-garden",
+    "name": "Yokokan Garden",
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "garden",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "fukui",
+      "nearbyDestinationIds": [
+        "fukui",
+        "fukui-city-history-museum",
+        "ichijodani-castle",
+        "ichijodani-asakura-family-site-museum"
+      ]
     }
   },
   {

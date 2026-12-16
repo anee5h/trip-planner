@@ -8345,8 +8345,9 @@
     "name": "Fukui City",
     "nameJa": "福井市",
     "kind": "city",
-    "role": "standalone",
+    "role": "hub",
     "placeType": "destination",
+    "municipalityId": "Fukui:fukui",
     "prefecture": "Fukui",
     "region": "Chubu",
     "categories": ["City", "Museum", "Coast"],
@@ -8376,7 +8377,7 @@
     "walkingMin": 360,
     "indoorPercent": 40,
     "recommendedVisitHours": {
-      "min": 5,
+      "min": 6,
       "max": 12
     },
     "collections": [],
@@ -8437,7 +8438,26 @@
       "walkingIntensity": 8
     },
     "businessHours": "09:30 - 17:00 (Closed Mondays)",
-    "relationships": {}
+    "relationships": {
+      "featuredDestinationIds": [
+        "ichijodani-castle",
+        "yokokan-garden",
+        "fukui-city-history-museum",
+        "ichijodani-asakura-family-site-museum"
+      ],
+      "nearbyDestinationIds": [
+        "eiheiji-temple",
+        "fukui-prefectural-dinosaur-museum",
+        "tojinbo-cliffs-fukui",
+        "maruoka-castle-fukui",
+        "mikuni-port-fukui",
+        "echizen-matsushima-aquarium",
+        "echizen-washi-village-papyrus-house",
+        "takefu-knife-village",
+        "tsuruga-red-brick-warehouse",
+        "kehi-jingu-shrine"
+      ]
+    }
   },
   {
     "id": "fukuoka-art-museum",
@@ -26808,6 +26828,7 @@
     "nameJa": "丸岡城（現存天守1576）",
     "role": "standalone",
     "placeType": "destination",
+    "municipalityId": "Fukui:sakai",
     "prefecture": "Fukui",
     "region": "Chubu",
     "categories": [
@@ -26928,7 +26949,14 @@
       "walkingIntensity": 5
     },
     "businessHours": "09:00 - 17:00 (Last admission 16:30)",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tojinbo-cliffs-fukui",
+        "mikuni-port-fukui",
+        "echizen-matsushima-aquarium",
+        "fukui"
+      ]
+    }
   },
   {
     "id": "maruyama-park",
@@ -49041,7 +49069,11 @@
     "walkingIntensity": "high",
     "relationships": {
       "featuredDestinationIds": [],
-      "nearbyDestinationIds": []
+      "nearbyDestinationIds": [
+        "mikuni-port-fukui",
+        "maruoka-castle-fukui",
+        "echizen-matsushima-aquarium"
+      ]
     },
     "editorialLifecycle": "approved"
   },
@@ -89463,7 +89495,15 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open daily; hours vary by season (see official site)",
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "fukui",
+      "nearbyDestinationIds": [
+        "fukui",
+        "ichijodani-asakura-family-site-museum",
+        "yokokan-garden",
+        "fukui-city-history-museum"
+      ]
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -98777,7 +98817,14 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open access (park; facility hours vary by season and area)",
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tojinbo-cliffs-fukui",
+        "mikuni-port-fukui",
+        "echizen-matsushima-aquarium",
+        "fukui"
+      ]
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -98875,7 +98922,13 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open access (park; facility hours vary by season and area)",
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tsuruga-red-brick-warehouse",
+        "kehi-jingu-shrine",
+        "fukui"
+      ]
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -112512,7 +112565,13 @@
       "reason": "other"
     },
     "walkingIntensity": "high",
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": [
+        "eiheiji-temple",
+        "fukui",
+        "maruoka-castle-fukui"
+      ]
+    },
     "editorialLifecycle": "approved"
   },
   {
@@ -118929,7 +118988,14 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open daily (temple grounds); hall tours 08:00 - 16:30 (varies by season)",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "fukui",
+        "takefu-knife-village",
+        "echizen-washi-village-papyrus-house",
+        "fukui-prefectural-dinosaur-museum"
+      ]
+    }
   },
   {
     "id": "mikuni-port-fukui",
@@ -119020,7 +119086,13 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "medium",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tojinbo-cliffs-fukui",
+        "maruoka-castle-fukui",
+        "echizen-matsushima-aquarium"
+      ]
+    }
   },
   {
     "id": "arita-porcelain-town",
@@ -125011,6 +125083,1175 @@
         "takaoka",
         "toyama-city"
       ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "yokokan-garden",
+    "name": "Yokokan Garden",
+    "nameJa": "養浩館庭園",
+    "kind": "garden",
+    "role": "poi",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Fukui:fukui",
+    "aliases": [
+      "養浩館庭園",
+      "ようこうかんていえん",
+      "Yokokan Teien",
+      "名勝養浩館庭園",
+      "福井市養浩館庭園"
+    ],
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "categories": ["Garden", "History", "Scenery", "Walking", "Photography"],
+    "tags": [
+      "Yokokan Garden",
+      "養浩館庭園",
+      "Fukui City",
+      "Fukui",
+      "Matsudaira Clan",
+      "Edo-period Garden",
+      "Place of Scenic Beauty",
+      "Japanese Garden",
+      "Koi Pond"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Youkoukan_Wharf.jpg/1280px-Youkoukan_Wharf.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Youkoukan_Wharf.jpg/1280px-Youkoukan_Wharf.jpg",
+    "description": "An Edo-period pond garden in central Fukui City, once the villa of the Matsudaira lords of Fukui Domain and now a national Place of Scenic Beauty, with a sukiya-style pavilion set over the water.",
+    "highlights": [
+      "Pond-centered stroll garden with a sukiya-style pavilion built over the water",
+      "Views of the garden from the tatami rooms, as enjoyed by the Fukui lords",
+      "Seasonal blossoms, autumn foliage and snowy winter scenery close to Fukui Castle"
+    ],
+    "coordinates": {
+      "lat": 36.06845,
+      "lng": 136.224414
+    },
+    "officialWebsite": "https://www.city.fukui.lg.jp/kankou/bunka/sisetu/yokokangarden.html",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9.2,
+      "summer": 7.5,
+      "autumn": 9,
+      "winter": 8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial preference for spring blossoms and autumn foliage around the pond; winter snow views are also a feature."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 40,
+    "indoorPercent": 10,
+    "recommendedVisitHours": {
+      "min": 0.5,
+      "max": 1.5
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.8,
+      "couple": 9.2,
+      "summer": 7.4,
+      "winter": 8,
+      "rain": 5,
+      "food": 5.8,
+      "photography": 9.2,
+      "relaxation": 9.4,
+      "value": 9,
+      "uniqueness": 8.6
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 220,
+        "max": 220
+      },
+      "scope": "general_entry",
+      "basis": "Official Fukui City and Yokokan Garden fee pages: ordinary adult garden admission ¥220 (groups of 20+ ¥160); the combined ticket with the Fukui City History Museum permanent exhibition is ¥350 (groups ¥260) and is separate. Junior high school and younger, visitors aged 70 and over, and disability certificate holders with one helper are free, with free opening days. Seasonal tea ceremonies, light-ups and other events are separate.",
+      "sourceUrls": [
+        "https://www.city.fukui.lg.jp/kankou/bunka/sisetu/yokokangarden.html",
+        "http://fukuisan.jp/ja/yokokan/guide/fee.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Official Fukui City page and Yokokan Garden access page state about 15 minutes on foot from JR Fukui Station via the Fukui Castle ruins/prefectural office grounds (JR福井駅から...15分ほど; 徒歩：約15分).",
+      "walkingMinutes": 15,
+      "sourceUrls": [
+        "https://www.city.fukui.lg.jp/kankou/bunka/sisetu/yokokangarden.html",
+        "http://fukuisan.jp/ja/yokokan/other/access.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 4,
+      "walkingIntensity": 2
+    },
+    "openingHours": "09:00–19:00 (March 1–November 5) / 09:00–17:00 (November 6–end of February); last entry 30 minutes before closing. Closed December 28–January 4; temporary closures possible with advance notice. Seasonal early-morning garden-only free opening; check official dates.",
+    "relationships": {
+      "parentDestinationId": "fukui",
+      "nearbyDestinationIds": [
+        "fukui",
+        "fukui-city-history-museum",
+        "ichijodani-castle",
+        "ichijodani-asakura-family-site-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "fukui-city-history-museum",
+    "name": "Fukui City History Museum",
+    "nameJa": "福井市立郷土歴史博物館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "notable",
+    "placeType": "destination",
+    "municipalityId": "Fukui:fukui",
+    "aliases": [
+      "福井市立郷土歴史博物館",
+      "ふくいしりつきょうどれきしはくぶつかん",
+      "Fukui History Museum",
+      "郷土歴史博物館",
+      "Fukui Kyodo Rekishi Hakubutsukan"
+    ],
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "categories": ["Museum", "History", "Culture", "Rain-friendly"],
+    "tags": [
+      "Fukui City History Museum",
+      "福井市立郷土歴史博物館",
+      "Fukui City",
+      "Fukui",
+      "Fukui Castle",
+      "Matsudaira Clan",
+      "Local History",
+      "Permanent Exhibition"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Fukui_City_History_Museum01nt3200.jpg/1280px-Fukui_City_History_Museum01nt3200.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Fukui_City_History_Museum01nt3200.jpg/1280px-Fukui_City_History_Museum01nt3200.jpg",
+    "description": "A city history museum beside Yokokan Garden in central Fukui, presenting the castle town, the Matsudaira clan and local life through permanent galleries, special exhibitions and the adjacent Fukui Castle guardhouse ruins.",
+    "highlights": [
+      "Permanent galleries on Fukui's castle town and the Matsudaira clan",
+      "Special exhibitions and the museum's collection gallery",
+      "Fukui Castle guardhouse ruins (Toneri-mon) on the museum grounds"
+    ],
+    "coordinates": {
+      "lat": 36.068316,
+      "lng": 136.222897
+    },
+    "officialWebsite": "https://history-museum.city.fukui.lg.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.4,
+      "summer": 8.2,
+      "autumn": 8.6,
+      "winter": 8.5
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Year-round indoor museum with permanent galleries and rotating special exhibitions."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 40,
+    "indoorPercent": 95,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.3,
+      "couple": 8,
+      "summer": 8,
+      "winter": 8.2,
+      "rain": 9.1,
+      "food": 5.2,
+      "photography": 7.8,
+      "relaxation": 8.1,
+      "value": 9,
+      "uniqueness": 8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 6.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 220,
+        "max": 220
+      },
+      "scope": "general_entry",
+      "basis": "Official Fukui City History Museum visitor guide: permanent exhibition (常設展示/平常展示) adult admission ¥220 (groups of 20+ ¥160); the combined permanent exhibition and Yokokan Garden ticket is ¥350 (groups ¥260) and is separate. Special exhibitions are priced separately. Junior high school students and younger, visitors aged 70 and over, and disability certificate holders with one helper are free, with free opening days for the permanent exhibition.",
+      "sourceUrls": ["https://history-museum.city.fukui.lg.jp/riyo/index.html"],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Official museum access page states about 15 minutes on foot from JR Fukui Station through the Fukui prefectural office/Fukui Castle grounds (福井駅から、福井県庁(福井城本丸跡)の中を通り抜けると、15分ほどで着きます).",
+      "walkingMinutes": 15,
+      "sourceUrls": ["https://history-museum.city.fukui.lg.jp/riyo/kotsu.html"],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 9,
+      "rainFriendly": 9,
+      "walkingIntensity": 2
+    },
+    "openingHours": "09:00–17:00 (March 1–November 5: until 19:00); last entry 30 minutes before closing. Closed New Year holidays and scheduled exhibition-change/maintenance days; check the official calendar.",
+    "relationships": {
+      "parentDestinationId": "fukui",
+      "nearbyDestinationIds": [
+        "fukui",
+        "yokokan-garden",
+        "ichijodani-castle",
+        "ichijodani-asakura-family-site-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "ichijodani-asakura-family-site-museum",
+    "name": "Ichijodani Asakura Family Site Museum",
+    "nameJa": "福井県立一乗谷朝倉氏遺跡博物館",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Fukui:fukui",
+    "aliases": [
+      "福井県立一乗谷朝倉氏遺跡博物館",
+      "一乗谷朝倉氏遺跡博物館",
+      "あさみゅー",
+      "Asamyu",
+      "Asakura Family Site Museum",
+      "Ichijodani Museum"
+    ],
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "categories": [
+      "Museum",
+      "History",
+      "Archaeology",
+      "Culture",
+      "Rain-friendly"
+    ],
+    "tags": [
+      "Ichijodani Asakura Family Site Museum",
+      "福井県立一乗谷朝倉氏遺跡博物館",
+      "あさみゅー",
+      "Ichijodani",
+      "Asakura Clan",
+      "Sengoku Period",
+      "Castle Town",
+      "Archaeology",
+      "Fukui City",
+      "Fukui"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Ichijodani_Asakura_Family_Site_Museum_%28new%29.jpg/1280px-Ichijodani_Asakura_Family_Site_Museum_%28new%29.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Ichijodani_Asakura_Family_Site_Museum_%28new%29.jpg/1280px-Ichijodani_Asakura_Family_Site_Museum_%28new%29.jpg",
+    "description": "A prefectural museum at the Ichijodani ruins in Fukui City, interpreting the Sengoku-era castle town of the Asakura clan through excavated artifacts, reconstructions and a large diorama; it is a separate facility from the adjacent ruins and restored townscape.",
+    "highlights": [
+      "Excavated artifacts and displays on the Asakura clan's castle town",
+      "Reconstructions and a large diorama of sixteenth-century Ichijodani",
+      "Separate museum admission with a combined ticket option for the restored townscape (復原町並)"
+    ],
+    "coordinates": {
+      "lat": 36.015073,
+      "lng": 136.298646
+    },
+    "officialWebsite": "https://asakura-museum.pref.fukui.lg.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.3,
+      "summer": 8.1,
+      "autumn": 8.5,
+      "winter": 8.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Year-round indoor museum with changing exhibition displays."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 60,
+    "indoorPercent": 80,
+    "recommendedVisitHours": {
+      "min": 1.5,
+      "max": 2.5
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.9,
+      "couple": 8.4,
+      "summer": 8.2,
+      "winter": 8.1,
+      "rain": 8.4,
+      "food": 6,
+      "photography": 8.8,
+      "relaxation": 8.2,
+      "value": 8.6,
+      "uniqueness": 9.3
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 700,
+        "max": 700
+      },
+      "scope": "general_entry",
+      "basis": "Official museum guidance page: basic exhibition (基本展示) general admission ¥700 (high school ¥400, elementary/junior high ¥200, visitors aged 70 and over ¥350; groups of 20 or more receive a 20% discount). Special exhibitions and the combined ticket with the restored townscape (復原町並) are separate. This museum is a distinct facility from the Ichijodani ruins; its ticket is separate from the free castle-ruins area.",
+      "sourceUrls": [
+        "https://asakura-museum.pref.fukui.lg.jp/about/guidance",
+        "https://asakura-museum.pref.fukui.lg.jp/about/access"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Official museum access page states about 15 minutes by train from JR Fukui Station to Ichijodani Station on the Etsumi-Hoku (Kuzuryu) Line, then about 3 minutes on foot (「一乗谷駅」下車。徒歩3分).",
+      "walkingMinutes": 3,
+      "sourceUrls": ["https://asakura-museum.pref.fukui.lg.jp/about/access"],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 9,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "09:00–17:00 (last admission 16:30). Closed Mondays and New Year holidays; check the official calendar for changes.",
+    "relationships": {
+      "parentDestinationId": "fukui",
+      "nearbyDestinationIds": [
+        "fukui",
+        "ichijodani-castle",
+        "yokokan-garden",
+        "fukui-city-history-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "echizen-matsushima-aquarium",
+    "name": "Echizen Matsushima Aquarium",
+    "nameJa": "越前松島水族館",
+    "kind": "aquarium",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Fukui:sakai",
+    "aliases": [
+      "越前松島水族館",
+      "えちぜんまつしますいぞくかん",
+      "Matsushima Aquarium",
+      "Echizen Aquarium"
+    ],
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "categories": ["Aquarium", "Family", "Marine Life", "Nature"],
+    "tags": [
+      "Echizen Matsushima Aquarium",
+      "越前松島水族館",
+      "Matsushima Aquarium",
+      "Sakai City",
+      "Fukui",
+      "Tojinbo",
+      "Sea of Japan",
+      "Dolphin Show",
+      "Penguin",
+      "Family"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Matsushima_Aquarium.JPG/1280px-Matsushima_Aquarium.JPG",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Matsushima_Aquarium.JPG/1280px-Matsushima_Aquarium.JPG",
+    "description": "A seaside aquarium on the Echizen coast in Sakai City, with dolphin shows, penguin walks, touch pools and exhibits of Sea of Japan marine life beside the Echizen-Kaga coastal park.",
+    "highlights": [
+      "Dolphin shows and penguin walk presentations beside the Sea of Japan",
+      "Touch pools, feeding experiences and exhibits on local marine life",
+      "Seaside location near Tojinbo and Mikuni Port, with an on-site restaurant"
+    ],
+    "coordinates": {
+      "lat": 36.25255,
+      "lng": 136.146798
+    },
+    "officialWebsite": "https://www.echizen-aquarium.com/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.6,
+      "summer": 9.2,
+      "autumn": 8.2,
+      "winter": 8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Open year-round; summer shows and outdoor pools peak in warmer months while indoor tanks remain visitable in winter."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year",
+    "weatherDependence": "high",
+    "walkingMin": 75,
+    "indoorPercent": 55,
+    "recommendedVisitHours": {
+      "min": 2,
+      "max": 3
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.7,
+      "couple": 8.6,
+      "summer": 9.2,
+      "winter": 8,
+      "rain": 7.4,
+      "food": 7,
+      "photography": 8.7,
+      "relaxation": 8.3,
+      "value": 8.4,
+      "uniqueness": 8.7
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 2200,
+        "max": 2200
+      },
+      "scope": "general_entry",
+      "basis": "Official aquarium general admission page: ordinary adult (一般) admission ¥2,200 (junior high/elementary ¥1,200; age 3+ ¥600; under 3 free). Senior 65+, disability discounts, night admission after 17:00 on night-operation days (¥1,760) and the last-hour discount (¥1,980) are separate conditional products and are not stored as the ordinary adult fee.",
+      "sourceUrls": [
+        "https://www.echizen-aquarium.com/information/price-general.html",
+        "https://www.echizen-aquarium.com/information/hours.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "From Awara-Onsen Station, Keifuku Bus toward Tojinbo takes about 30 minutes to the Echizen Matsushima Aquarium-mae stop; from Fukui Station, Echizen Railway to Awara-Yunomachi takes about 40 minutes followed by a bus of about 15 minutes. The official access page does not state bus fares, so no numeric local-transport fare is stored."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 6,
+      "rainFriendly": 6,
+      "walkingIntensity": 4
+    },
+    "openingHours": "09:00–17:30 normally; 09:00–18:00 in summer; 09:00–16:30 in winter (November 4–end of February); extended night hours until 20:00 on selected Golden Week and summer dates. Last admission 30 minutes before closing (60 minutes on night-operation days). Open year-round; temporary weather or disaster closures possible; check the official calendar.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tojinbo-cliffs-fukui",
+        "mikuni-port-fukui",
+        "maruoka-castle-fukui",
+        "fukui"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "echizen-washi-village-papyrus-house",
+    "name": "Echizen Washi Village Papyrus House",
+    "nameJa": "越前和紙の里 パピルス館",
+    "kind": "cultural",
+    "role": "standalone",
+    "importance": "notable",
+    "placeType": "destination",
+    "municipalityId": "Fukui:echizen",
+    "aliases": [
+      "越前和紙の里 パピルス館",
+      "越前和紙の里パピルス館",
+      "パピルス館",
+      "ぱぴるすかん",
+      "Echizen Washi Village Papyrus House",
+      "Papyrus House",
+      "Echizen Washi no Sato",
+      "越前和紙の里"
+    ],
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "categories": ["Craft", "Culture", "Family", "Rain-friendly"],
+    "tags": [
+      "Echizen Washi Village Papyrus House",
+      "越前和紙の里 パピルス館",
+      "パピルス館",
+      "Echizen Washi",
+      "Washi",
+      "Papermaking",
+      "Echizen City",
+      "Fukui",
+      "Craft Workshop",
+      "Washi Village"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Echizen_Washi-producing_area_of_Japan.jpg/1280px-Echizen_Washi-producing_area_of_Japan.jpg",
+    "heroImageSubject": {
+      "en": "Echizen Washi Village streetscape",
+      "ja": "越前和紙の里の町並み"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Echizen_Washi-producing_area_of_Japan.jpg/1280px-Echizen_Washi-producing_area_of_Japan.jpg",
+    "description": "A hands-on papermaking facility in Echizen Washi Village, Echizen City, where visitors can make their own sheets of traditional Echizen washi with staff guidance and browse the adjoining washi shop.",
+    "highlights": [
+      "Papermaking workshops for all ages, from color-paper sheets to large tapestries (reservation required)",
+      "Pressed flowers and dyes for personalizing handmade paper",
+      "Echizen washi shop and the wider Washi Village craft facilities nearby"
+    ],
+    "coordinates": {
+      "lat": 35.911348,
+      "lng": 136.24331
+    },
+    "officialWebsite": "https://www.echizenwashi.jp/papyrus-house/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.4,
+      "summer": 8,
+      "autumn": 8.6,
+      "winter": 8.4
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor papermaking workshops and shop operate year-round, with seasonal floral materials and village scenery."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 30,
+    "indoorPercent": 95,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 1.5
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.4,
+      "couple": 8.5,
+      "summer": 8.1,
+      "winter": 8.2,
+      "rain": 8.6,
+      "food": 5.4,
+      "photography": 8,
+      "relaxation": 8.4,
+      "value": 8.7,
+      "uniqueness": 8.8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 6.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "no_single_admission_product",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "per_activity",
+      "basis": "Official Echizen Washi Village Papyrus House page lists paid papermaking workshops (color-paper size ¥700 through large sheet ¥2,500, optional menus ¥1,300–¥3,800; all papermaking experiences currently reservation-only) and does not list a separate facility admission ticket. The destination is activity- and shop-based, so no single admission product or numeric admission price is stored; workshop participation is a separate optional paid activity.",
+      "sourceUrls": [
+        "https://www.echizenwashi.jp/papyrus-house/",
+        "https://www.echizenwashi.jp/access/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Papermaking workshop (basic color-paper size; reservation required)",
+          "price": 700,
+          "sourceUrl": "https://www.echizenwashi.jp/papyrus-house/"
+        },
+        {
+          "name": "Papermaking workshops (other sizes and optional menus, ¥1,100–¥3,800; reservation required)",
+          "sourceUrl": "https://www.echizenwashi.jp/papyrus-house/"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "other",
+      "detail": "From JR Takefu Station, Fukutetsu Bus Minami-Etsu or Ikeda Line takes about 30 minutes to the Washi no Sato stop; from JR Echizen-Takefu Station, a taxi or rental car takes about 10 minutes and a rental cycle about 20 minutes. The official access page does not state walking time or bus fares, so no numeric local-transport fact is stored."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 9,
+      "rainFriendly": 9,
+      "walkingIntensity": 2
+    },
+    "openingHours": "09:00–16:00 (last workshop reception 15:30; last admission 16:00; Echizen Washi shop listed until 16:30). Closed Tuesdays and New Year holidays; check official notices for temporary closures.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "takefu-knife-village",
+        "fukui",
+        "eiheiji-temple"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "takefu-knife-village",
+    "name": "Takefu Knife Village",
+    "nameJa": "タケフナイフビレッジ",
+    "kind": "cultural",
+    "role": "standalone",
+    "importance": "notable",
+    "placeType": "destination",
+    "municipalityId": "Fukui:echizen",
+    "aliases": [
+      "タケフナイフビレッジ",
+      "たけふないふびれっじ",
+      "Takefu Knife Village Assn",
+      "タケフナイフビレッジ協同組合",
+      "Echizen Uchihamono",
+      "越前打刃物"
+    ],
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "categories": ["Craft", "Culture", "History", "Rain-friendly"],
+    "tags": [
+      "Takefu Knife Village",
+      "タケフナイフビレッジ",
+      "越前打刃物",
+      "Echizen Uchihamono",
+      "Knives",
+      "Craft Workshop",
+      "Echizen City",
+      "Fukui",
+      "Knife Making"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/1/13/%E3%82%BF%E3%82%B1%E3%83%95%E3%83%8A%E3%82%A4%E3%83%95%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/%E3%82%BF%E3%82%B1%E3%83%95%E3%83%8A%E3%82%A4%E3%83%95%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8.jpg",
+    "description": "A cooperative knife-making village in Echizen City where workshops of Echizen metalworkers share a facility with a free factory viewing gallery, a knife shop and reservation-only forging and sharpening classes.",
+    "highlights": [
+      "Free factory gallery overlooking craftsmen at work in the shared workshops",
+      "Direct shop for Echizen blades, knives and village-original products",
+      "Reservation-only knife-forging and sharpening classes with working craftsmen"
+    ],
+    "coordinates": {
+      "lat": 35.887989,
+      "lng": 136.236557
+    },
+    "officialWebsite": "https://www.takefu-knifevillage.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.4,
+      "summer": 8.2,
+      "autumn": 8.6,
+      "winter": 8.5
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor workshop, gallery and shop are open year-round; weekday visits show more active forging."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 35,
+    "indoorPercent": 85,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 1.5
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.6,
+      "couple": 8.3,
+      "summer": 8.2,
+      "winter": 8.3,
+      "rain": 8.5,
+      "food": 5.6,
+      "photography": 8.3,
+      "relaxation": 7.9,
+      "value": 8.9,
+      "uniqueness": 9.2
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 6.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Takefu Knife Village pages state the factory viewing gallery is free and always open (工場見学は無料で常時開放) and the group-visit page lists admission free (入館料：無料). Individual knife-making and sharpening classes and shop purchases are optional paid components; group guided tours have a separate guide fee and group workshops are currently suspended.",
+      "sourceUrls": [
+        "https://www.takefu-knifevillage.jp/factory/",
+        "https://www.takefu-knifevillage.jp/group/",
+        "https://www.takefu-knifevillage.jp/individualws",
+        "https://www.takefu-knifevillage.jp/access/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Double-bevel kitchen knife making class (reservation required)",
+          "price": 20000,
+          "sourceUrl": "https://www.takefu-knifevillage.jp/individualws"
+        },
+        {
+          "name": "Sharpening class (reservation required)",
+          "price": 12000,
+          "sourceUrl": "https://www.takefu-knifevillage.jp/individualws"
+        },
+        {
+          "name": "Knife and craft purchases at the shop (prices vary)",
+          "sourceUrl": "https://www.takefu-knifevillage.jp/shopping/"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "other",
+      "detail": "From JR Takefu Station a taxi takes about 20 minutes; from JR Echizen-Takefu Station a taxi takes about 10 minutes and a share cycle about 20 minutes; by car it is about 10 minutes from Takefu Interchange. The official access page does not state bus routes, walking time or taxi fares, so no numeric local-transport fact is stored."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 8,
+      "walkingIntensity": 2
+    },
+    "openingHours": "09:00–17:00. Official access page says open year-round except New Year holidays; site footer lists irregular closures — confirm before visiting.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "echizen-washi-village-papyrus-house",
+        "fukui",
+        "eiheiji-temple"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "tsuruga-red-brick-warehouse",
+    "name": "Tsuruga Red Brick Warehouse",
+    "nameJa": "敦賀赤レンガ倉庫",
+    "kind": "historic",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Fukui:tsuruga",
+    "aliases": [
+      "敦賀赤レンガ倉庫",
+      "つるがあかれんがそうこ",
+      "Tsuruga Akarenga Soko",
+      "Tsuruga Red Brick Warehouse Diorama Hall",
+      "敦賀赤レンガ"
+    ],
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "categories": [
+      "Heritage",
+      "History",
+      "Architecture",
+      "Family",
+      "Rain-friendly",
+      "Photography"
+    ],
+    "tags": [
+      "Tsuruga Red Brick Warehouse",
+      "敦賀赤レンガ倉庫",
+      "Tsuruga",
+      "Red Brick Warehouse",
+      "Diorama",
+      "Port Town",
+      "Fukui",
+      "Meiji-era Heritage"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Tsuruga_Red_Brick_Warehouce_ac_%281%29.jpg/1280px-Tsuruga_Red_Brick_Warehouce_ac_%281%29.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Tsuruga_Red_Brick_Warehouce_ac_%281%29.jpg/1280px-Tsuruga_Red_Brick_Warehouce_ac_%281%29.jpg",
+    "description": "A pair of red-brick petroleum warehouses built in 1905 at Tsuruga Port, now a waterfront heritage complex with a large diorama museum, restaurants, a shop and an open garden.",
+    "highlights": [
+      "1905 red-brick warehouses registered as a national Tangible Cultural Property",
+      "Large-scale diorama of late Meiji to early Showa Tsuruga in the North Building",
+      "Restaurants, cafes and an open garden facing Tsuruga Port"
+    ],
+    "coordinates": {
+      "lat": 35.661894,
+      "lng": 136.074614
+    },
+    "officialWebsite": "https://tsuruga-akarenga.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.6,
+      "summer": 8.3,
+      "autumn": 8.5,
+      "winter": 8.1
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Year-round waterfront heritage complex; indoor diorama and restaurants are usable in all seasons and the port garden is pleasant in fine weather."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year",
+    "weatherDependence": "moderate",
+    "walkingMin": 45,
+    "indoorPercent": 70,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.5,
+      "couple": 8.9,
+      "summer": 8.2,
+      "winter": 8.1,
+      "rain": 8,
+      "food": 7.8,
+      "photography": 9,
+      "relaxation": 8.6,
+      "value": 8.8,
+      "uniqueness": 8.5
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 400,
+        "max": 400
+      },
+      "scope": "main_site_only",
+      "basis": "Official Tsuruga Red Brick Warehouse visitor guide: North Building Diorama Hall individual general admission ¥400 (groups of 20+ ¥320; elementary school and under ¥200, group ¥160; under 3 and disability certificate holder with one helper free). The Diorama Hall is the main ticketed site; the restaurant/shop buildings and open garden have no general admission ticket, and the model-driving experience (¥100 per 3 minutes) is a separate optional charge.",
+      "sourceUrls": [
+        "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=5",
+        "https://tsuruga-akarenga.jp/modules/info/index.php?action=PageView&page_id=6"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "other",
+      "detail": "The official access page recommends the Gurutto Tsuruga Sightseeing Bus from JR Tsuruga Station west exit to the Tsuruga Red Brick Warehouse stop; the page does not state walking time or bus fare, so no numeric local-transport fact is stored."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 8,
+      "walkingIntensity": 3
+    },
+    "openingHours": "09:30–22:00 complex hours; North Building Diorama Hall 09:30–17:30 (last admission 17:00). Closed Wednesdays (or the following day if Wednesday is a holiday) and December 30–January 2; restaurant hours vary by shop.",
+    "relationships": {
+      "nearbyDestinationIds": ["kehi-jingu-shrine", "fukui"]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kehi-jingu-shrine",
+    "name": "Kehi Jingu Shrine",
+    "nameJa": "氣比神宮",
+    "kind": "shrine",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Fukui:tsuruga",
+    "aliases": [
+      "氣比神宮",
+      "気比神宮",
+      "けひじんぐう",
+      "けいさん",
+      "Kehi Jingu",
+      "Kehi Shrine",
+      "Kei Shrine"
+    ],
+    "prefecture": "Fukui",
+    "region": "Chubu",
+    "categories": [
+      "Shrine",
+      "History",
+      "Culture",
+      "Sacred Site",
+      "Photography"
+    ],
+    "tags": [
+      "Kehi Jingu Shrine",
+      "氣比神宮",
+      "気比神宮",
+      "Kehi Jingu",
+      "Tsuruga",
+      "Fukui",
+      "Hokuriku Ichinomiya",
+      "Great Torii",
+      "Shrine",
+      "Echizen"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Kehi-jingu_otorii-2.jpg/1280px-Kehi-jingu_otorii-2.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Kehi-jingu_otorii-2.jpg/1280px-Kehi-jingu_otorii-2.jpg",
+    "description": "The head shrine of the Hokuriku region's Echizen province in Tsuruga, known for its towering wooden torii, long-life water and historic shrine grounds near the port.",
+    "highlights": [
+      "One of Japan's three great wooden torii gates at the shrine entrance",
+      "Historic shrine buildings and the sacred Chomei-sui long-life water",
+      "A short walk from JR Tsuruga Station and close to the port heritage quarter"
+    ],
+    "coordinates": {
+      "lat": 35.654958,
+      "lng": 136.074686
+    },
+    "officialWebsite": "https://kehijingu.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 9,
+      "summer": 8.2,
+      "autumn": 8.6,
+      "winter": 7.9
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Editorial preference for spring and autumn shrine visits; the grounds are open year-round with New Year crowds and summer festivals."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 30,
+    "indoorPercent": 0,
+    "recommendedVisitHours": {
+      "min": 0.5,
+      "max": 1
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.7,
+      "couple": 8.8,
+      "summer": 8.3,
+      "winter": 7.9,
+      "rain": 6.2,
+      "food": 5.6,
+      "photography": 9,
+      "relaxation": 8.9,
+      "value": 9.4,
+      "uniqueness": 8.8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "no_single_admission_product",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Kehi Jingu site: the grounds are open to visitors (05:00–17:00 April–September, 06:00–17:00 October–March) with free entry and free parking; no admission ticket is sold. Optional prayers (from ¥6,000 for individuals), amulets and goshuin are separate religious services or purchases.",
+      "sourceUrls": ["https://kehijingu.jp/"],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Official Kehi Jingu site states about 15 minutes on foot from JR Tsuruga Station, or about 5 minutes by bus to the Kehi Jingu-mae stop (JR北陸本線「敦賀駅」下車 徒歩約15分 又は駅前よりバスにて約5分).",
+      "walkingMinutes": 15,
+      "sourceUrls": ["https://kehijingu.jp/"],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 6,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "Grounds open 05:00–17:00 (April–September) and 06:00–17:00 (October–March). Amulets and goshuin issued 08:45–16:45. New Year's visiting hours differ; check official notices.",
+    "relationships": {
+      "nearbyDestinationIds": ["tsuruga-red-brick-warehouse", "fukui"]
     },
     "editorialLifecycle": "published"
   }
