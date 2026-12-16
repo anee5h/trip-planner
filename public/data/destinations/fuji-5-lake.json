@@ -58,7 +58,13 @@
   },
   "collections": [],
   "relationships": {
-    "parentDestinationId": "fujikawaguchiko-town"
+    "parentDestinationId": "fujikawaguchiko-town",
+    "nearbyDestinationIds": [
+      "oishi-park",
+      "oshino-hakkai",
+      "arakurayama-sengen-park-yamanashi",
+      "fuji-q-highland"
+    ]
   },
   "weatherDependence": "moderate",
   "reservation": "None required",

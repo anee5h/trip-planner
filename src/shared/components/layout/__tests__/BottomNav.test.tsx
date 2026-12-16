@@ -52,13 +52,15 @@ function renderBottomNav(initialEntries = ["/"]) {
 }
 
 describe("BottomNav Component", () => {
-  it("renders 5 mobile navigation items with correct labels and links", () => {
+  it("renders 4 mobile navigation items with correct labels and links", () => {
     const node = renderBottomNav(["/"]);
     const nav = node.querySelector("nav[aria-label='Mobile Navigation']");
     expect(nav).not.toBeNull();
+    expect(nav?.querySelector(".grid")?.className).toContain("grid-cols-4");
+    expect(nav?.querySelector(".grid")?.className).not.toContain("grid-cols-5");
 
     const links = node.querySelectorAll("a");
-    expect(links.length).toBe(4); // Home, Explore, Trips, Passport (Search is a button)
+    expect(links.length).toBe(4); // Home, Explore, Trips, Passport
 
     const homeLink = Array.from(links).find(
       (a) => a.getAttribute("href") === "/",
@@ -78,8 +80,8 @@ describe("BottomNav Component", () => {
     expect(tripsLink).not.toBeNull();
     expect(passportLink).not.toBeNull();
 
-    const searchButton = node.querySelector("button[aria-label='Search']");
-    expect(searchButton).not.toBeNull();
+    // Search now lives in the top header on mobile.
+    expect(nav?.querySelector("button")).toBeNull();
   });
 
   it("marks active page correctly with aria-current='page'", () => {
@@ -93,57 +95,6 @@ describe("BottomNav Component", () => {
       (a) => a.getAttribute("href") === "/",
     );
     expect(homeLink?.getAttribute("aria-current")).toBeNull();
-  });
-
-  it("dispatches the explicit open-search event on search button click", () => {
-    const node = renderBottomNav(["/"]);
-    const searchButton = node.querySelector<HTMLButtonElement>(
-      "button[aria-label='Search']",
-    );
-
-    let eventFired = false;
-    const listener = (e: Event) => {
-      if (e.type === "meguruto:open-search") {
-        eventFired = true;
-      }
-    };
-    window.addEventListener("meguruto:open-search", listener);
-
-    act(() => {
-      searchButton?.click();
-    });
-
-    expect(eventFired).toBe(true);
-    window.removeEventListener("meguruto:open-search", listener);
-  });
-
-  it("keeps inactive Search quieter than the selected destination", () => {
-    const node = renderBottomNav(["/my-trips"]);
-    const searchButton = node.querySelector<HTMLButtonElement>(
-      "button[aria-label='Search']",
-    );
-
-    expect(searchButton?.getAttribute("aria-expanded")).toBe("false");
-    const indicator = searchButton?.querySelector("[data-search-indicator]");
-    expect(indicator?.className).toContain("bg-slate-800");
-    expect(indicator?.className).not.toContain("bg-emerald-700");
-  });
-
-  it("marks Search as selected while the shared search dialog is open", () => {
-    const node = renderBottomNav(["/my-trips"]);
-    const searchButton = () =>
-      node.querySelector<HTMLButtonElement>("button[aria-label='Search']");
-
-    act(() => {
-      window.dispatchEvent(
-        new CustomEvent("meguruto:search-state", { detail: { isOpen: true } }),
-      );
-    });
-
-    expect(searchButton()?.getAttribute("aria-expanded")).toBe("true");
-    expect(
-      searchButton()?.querySelector("[data-search-indicator]")?.className,
-    ).toContain("bg-emerald-700");
   });
 
   it("keeps bottom nav visible when compareList selection tray is active", () => {
@@ -186,10 +137,17 @@ describe("BottomNav Component", () => {
     expect(passport.className).toContain("bg-emerald-50");
     expect(passport.className).toContain("forced-colors:outline-[Highlight]");
     const labels = node.querySelectorAll("nav span.text-\\[11px\\]");
-    expect(labels).toHaveLength(5);
+    expect(labels).toHaveLength(4);
     for (const label of labels) {
       expect(label.className).toContain("whitespace-nowrap");
       expect(label.className).toContain("truncate");
+      expect(label.className).toContain("font-medium");
+    }
+    // Active selection uses the capsule and colour only; bold text made
+    // long JA labels overflow their cell.
+    expect(passport.className).not.toContain("font-bold");
+    for (const label of labels) {
+      expect(label.className).not.toContain("font-bold");
     }
   });
 
@@ -207,8 +165,8 @@ describe("BottomNav Component", () => {
 
   it("uses an outline focus indicator that survives forced colors", () => {
     const node = renderBottomNav(["/"]);
-    const targets = node.querySelectorAll("nav a, nav button");
-    expect(targets).toHaveLength(5);
+    const targets = node.querySelectorAll("nav a");
+    expect(targets).toHaveLength(4);
     for (const target of targets) {
       expect(target.className).toContain("focus-visible:outline-2");
       expect(target.className).not.toContain("focus-visible:ring");
@@ -255,7 +213,7 @@ describe("BottomNav Component", () => {
       expect(node.querySelector("nav")?.hasAttribute("hidden")).toBe(false);
     });
 
-    it("stays rendered for fields inside a modal dialog (focus can return to Search)", () => {
+    it("stays rendered for fields inside a modal dialog (focus can return to the header Search button)", () => {
       mockCoarsePointer(true);
       const node = renderBottomNav(["/"]);
       const field = addField(

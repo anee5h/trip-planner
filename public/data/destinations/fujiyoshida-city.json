@@ -53,7 +53,16 @@
   "reservation": "Not usually required; reserve popular accommodation in advance.",
   "parking": "Available around major attractions; confirm local restrictions.",
   "relationships": {
-    "featuredDestinationIds": []
+    "featuredDestinationIds": [
+      "arakurayama-sengen-park-yamanashi",
+      "fuji-q-highland"
+    ],
+    "nearbyDestinationIds": [
+      "fujikawaguchiko-town",
+      "oshino-hakkai",
+      "fuji-5-lake",
+      "oishi-park"
+    ]
   },
   "status": "verified",
   "travelEstimate": {
@@ -89,7 +98,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance notable, 1 children, metro=false"
+    "basis": "hub exploration window: importance notable, 2 children, metro=false"
   },
   "comfortMetadata": {
     "method": "model",

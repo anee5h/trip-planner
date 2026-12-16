@@ -65,21 +65,61 @@ export function diffCatalogues(beforeRows, afterRows, ids) {
   const afterById = new Map(afterRows.map((row) => [row.id, row]));
   const beforeById = new Map(beforeRows.map((row) => [row.id, row]));
   for (const id of ids) {
-    if (!beforeById.has(id) || !afterById.has(id)) {
-      throw new Error(`Requested ID must exist in both snapshots: ${id}`);
+    if (!beforeById.has(id) && !afterById.has(id)) {
+      throw new Error(
+        `Requested ID must exist in at least one snapshot: ${id}`,
+      );
     }
   }
   const changedOutsideIds = afterRows
     .filter((row) => !ids.includes(row.id))
     .filter((row) => !isDeepStrictEqual(row, beforeById.get(row.id)))
     .map((row) => row.id);
-  if (changedOutsideIds.length || beforeRows.length !== afterRows.length) {
-    throw new Error(`Changes outside requested IDs: ${changedOutsideIds}`);
+  const removedOutsideIds = beforeRows
+    .filter((row) => !ids.includes(row.id))
+    .filter((row) => !afterById.has(row.id))
+    .map((row) => row.id);
+  if (changedOutsideIds.length || removedOutsideIds.length) {
+    throw new Error(
+      `Changes outside requested IDs: ${[...changedOutsideIds, ...removedOutsideIds]}`,
+    );
   }
-  return ids.map((id) => ({
-    id,
-    changes: diffPaths(beforeById.get(id), afterById.get(id)),
-  }));
+  return ids.map((id) => {
+    if (!beforeById.has(id)) {
+      return {
+        id,
+        changes: [
+          {
+            path: [],
+            beforePresent: false,
+            before: null,
+            afterPresent: true,
+            after: afterById.get(id),
+            arrayIndex: afterRows.findIndex((row) => row.id === id),
+          },
+        ],
+      };
+    }
+    if (!afterById.has(id)) {
+      return {
+        id,
+        changes: [
+          {
+            path: [],
+            beforePresent: true,
+            before: beforeById.get(id),
+            afterPresent: false,
+            after: null,
+            arrayIndex: beforeRows.findIndex((row) => row.id === id),
+          },
+        ],
+      };
+    }
+    return {
+      id,
+      changes: diffPaths(beforeById.get(id), afterById.get(id)),
+    };
+  });
 }
 
 if (process.argv[1]?.endsWith("kai-306-follow-up-diff.mjs")) {

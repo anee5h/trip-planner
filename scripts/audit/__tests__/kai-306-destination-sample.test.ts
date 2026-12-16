@@ -288,6 +288,7 @@ type LedgerChange = {
   beforePresent: boolean;
   beforeParentKeys?: string[];
   afterParentKeys?: string[];
+  arrayIndex?: number;
 };
 
 function reverseFollowUps(
@@ -300,6 +301,23 @@ function reverseFollowUps(
   const data = structuredClone(catalogue);
   for (const entry of [...ledger.entries].reverse()) {
     for (const record of [...entry.records].reverse()) {
+      const rootChange = record.changes.find(
+        (change) => change.path.length === 0,
+      );
+      if (rootChange) {
+        if (rootChange.beforePresent) {
+          const position = rootChange.arrayIndex ?? data.length;
+          data.splice(
+            position,
+            0,
+            structuredClone(rootChange.before) as Record<string, unknown>,
+          );
+        } else {
+          const position = data.findIndex((row) => row.id === record.id);
+          if (position >= 0) data.splice(position, 1);
+        }
+        continue;
+      }
       const target = data.find((row) => row.id === record.id)!;
       for (const change of [...record.changes].reverse()) {
         writePath(
@@ -594,6 +612,56 @@ describe("KAI-373 catalogue-maintenance ledger entries", () => {
     };
 
     expect(Object.keys(generated[0]!)).toEqual(["id", "changes"]);
+    expect(() => validateLedger(ledger, manifest, after)).not.toThrow();
+    expect(reconstructLedgerState(afterRaw, ledger, manifest).raw).toBe(
+      beforeRaw,
+    );
+  });
+
+  it("records whole-record additions and reverses them to the prior snapshot", () => {
+    const existing = { id: "fixture-existing", name: "Existing" };
+    const added = { id: "fixture-added", name: "Added", kind: "nature" };
+    const before = [existing];
+    const after = [existing, added];
+    const beforeRaw = `${JSON.stringify(before, null, 2)}\n`;
+    const afterRaw = `${JSON.stringify(after, null, 2)}\n`;
+    const generated = diffCatalogues(before, after, [added.id]);
+    const manifest = {
+      ...fixtureManifest,
+      sampleIds: ["audit-cohort-fixture"],
+      candidate: { canonicalSha256: fixtureSha(beforeRaw) },
+    };
+    const ledger = {
+      schemaVersion: 1,
+      ticket: "KAI-306",
+      entries: [
+        {
+          id: "fixture-maintenance-add",
+          kind: "catalogue-maintenance",
+          sequence: 1,
+          date: FIXTURE_DATE,
+          title: "Synthetic addition fixture",
+          baseCommit: "a".repeat(40),
+          pr: { label: "Synthetic fixture", status: "test only", url: null },
+          beforeCanonicalSha256: fixtureSha(beforeRaw),
+          afterCanonicalSha256: fixtureSha(afterRaw),
+          reason: "Exercise whole-record addition maintenance support.",
+          sources: [],
+          validation: {
+            automated: ["Synthetic validation."],
+            manual: ["Synthetic fixture only."],
+          },
+          records: generated,
+        },
+      ],
+    };
+
+    expect(generated[0]!.changes[0]).toMatchObject({
+      path: [],
+      beforePresent: false,
+      afterPresent: true,
+      arrayIndex: 1,
+    });
     expect(() => validateLedger(ledger, manifest, after)).not.toThrow();
     expect(reconstructLedgerState(afterRaw, ledger, manifest).raw).toBe(
       beforeRaw,

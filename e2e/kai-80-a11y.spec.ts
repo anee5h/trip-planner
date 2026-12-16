@@ -810,7 +810,7 @@ test.describe("KAI-80 visible focus (focus-visible ring present)", () => {
   }) => {
     await page.goto("/");
     await expect(page.locator("main")).toBeVisible();
-    // Mobile: BottomNav Search; Desktop: Ctrl-K chip or the theme toggle.
+    // Mobile: header Search button; Desktop: Ctrl-K chip or the theme toggle.
     // Pick the first visible keyboard control.
     const candidates = [
       page.locator('button[aria-label="Search"]').first(),
@@ -1185,7 +1185,7 @@ test.describe("KAI-419 nav reflow (320px)", () => {
           };
         }),
       );
-      expect(items).toHaveLength(5);
+      expect(items).toHaveLength(4);
       for (const item of items) {
         expect(item.w).toBeGreaterThanOrEqual(44);
         expect(item.h).toBeGreaterThanOrEqual(44);
