@@ -133,13 +133,18 @@ export function DestinationDetailOverview({
           wikiSummary ||
           wikiPanelState === "error" ||
           wikiPanelState === "unavailable") && (
-          <div className="mt-5">
+          <div className="mt-5 flex flex-wrap items-center justify-between gap-x-4 border-t border-slate-200 pt-4 dark:border-slate-800">
+            <h3 className="font-serif text-2xl font-semibold leading-tight">
+              {t("destination.discovery.about", {
+                name: localizedDestination?.name || destination.name,
+              })}
+            </h3>
             <button
               type="button"
               onClick={handleToggleWikipedia}
               aria-expanded={isWikiExpanded}
               data-testid="wikipedia-toggle"
-              className="inline-flex min-h-11 items-center gap-1.5 rounded-lg px-1.5 py-1 text-xs font-bold text-emerald-700 transition-colors hover:bg-emerald-50/70 hover:text-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 dark:text-emerald-300 dark:hover:bg-emerald-950/40 dark:hover:text-emerald-200"
+              className="inline-flex min-h-11 items-center gap-1.5 rounded-lg px-1.5 py-1 text-sm font-semibold text-emerald-700 transition-colors hover:bg-emerald-50/70 hover:text-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 dark:text-emerald-300 dark:hover:bg-emerald-950/40 dark:hover:text-emerald-200"
             >
               <BookOpen className="w-3.5 h-3.5" />
               <span>
@@ -164,13 +169,6 @@ export function DestinationDetailOverview({
           </div>
         )}
 
-        <div className="border-t border-slate-100 pt-4 dark:border-slate-800">
-          <RecommendationFeedbackControl
-            destinationId={destination.id}
-            compact
-          />
-        </div>
-
         {/* Wikipedia Reference Box */}
         {(isWikiExpanded || isWikiLoading || wikiSummary) && (
           <div
@@ -189,7 +187,7 @@ export function DestinationDetailOverview({
                   <span>{t("destination.wikipediaLoading")}</span>
                 </div>
               ) : wikiSummary ? (
-                <div className="bg-slate-50 dark:bg-slate-800/60 rounded-xl p-4 border border-slate-200/80 dark:border-slate-700/60 space-y-2 animate-in fade-in duration-150">
+                <div className="max-w-prose space-y-3 py-3">
                   <div className="flex items-center justify-between font-semibold text-xs text-slate-500 dark:text-slate-300 border-b border-slate-200/60 dark:border-slate-700/60 pb-2">
                     <div className="flex items-center gap-1.5 font-bold text-slate-700 dark:text-slate-300">
                       <BookOpen className="w-3.5 h-3.5 text-emerald-500" />
@@ -199,7 +197,7 @@ export function DestinationDetailOverview({
                       href={wikiSummary.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-[11px] text-slate-500 hover:text-emerald-700 dark:hover:text-emerald-400 transition-colors"
+                      className="inline-flex items-center gap-1 text-sm text-slate-500 hover:text-emerald-700 dark:hover:text-emerald-400 transition-colors"
                       title={t("destination.wikipediaAttributionTooltip", {
                         source: "Wikipedia",
                         license: "CC BY-SA 4.0",
@@ -209,7 +207,7 @@ export function DestinationDetailOverview({
                       4.0)
                     </a>
                   </div>
-                  <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed pt-1">
+                  <p className="text-base text-slate-600 dark:text-slate-300 leading-7">
                     {wikiSummary.extract}
                   </p>
                 </div>
@@ -235,6 +233,12 @@ export function DestinationDetailOverview({
             </div>
           </div>
         )}
+        <div className="border-t border-slate-100 pt-4 dark:border-slate-800">
+          <RecommendationFeedbackControl
+            destinationId={destination.id}
+            compact
+          />
+        </div>
       </section>
     </>
   );

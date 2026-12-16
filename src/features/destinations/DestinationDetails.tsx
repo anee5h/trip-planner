@@ -1,3 +1,5 @@
+import { useCatalogue } from "@/shared/hooks/useCatalogue";
+import { areaLinks, OverviewDiscovery } from "./OverviewDiscovery";
 import {
   recordRecommendationAction,
   recordRankedTripCreation,
@@ -130,10 +132,10 @@ import { useLocale } from "@/shared/context/LocaleContext";
 import {
   getLocalizedPlace,
   isPlaceAvailableInLocale,
+  hasLoadedFullIndex,
 } from "@/shared/services/place/PlaceCatalog";
 import {
   formatPlaceName,
-  formatPrefecture,
   isDisplayableTag,
   localizePlaceLabel,
 } from "@/shared/utils/placeLabels";
@@ -360,6 +362,7 @@ export default function DestinationDetails() {
     carMode?: string;
     publicModes?: string[];
     transportMode?: string;
+    budgetKind?: "preset" | "custom";
     budgetTier?: BudgetTier;
     partySize?: number;
     childCount?: number;
@@ -1551,10 +1554,28 @@ export default function DestinationDetails() {
     ? buildJourneyHandoff(displayedJourney)?.href
     : undefined;
 
+  // A direct detail request loads one record. Only sparse non-hubs need
+  // the summary index to supply candidates outside the relationship graph.
+  const needsNeighbors = Boolean(
+    destination &&
+    destination.role !== "hub" &&
+    destination.coordinates &&
+    relationshipCatalogueReady &&
+    !hasLoadedFullIndex() &&
+    !halfDaySiblings.length &&
+    !nearbyPlaces.some((p) => p.id !== parentDestination?.id),
+  );
+  const summary = useCatalogue({ need: "summary", enabled: needsNeighbors });
   const nearbyCombinations = useMemo(() => {
     if (!destination) return [];
-    return findNearbyCombinations(destination, undefined, 6);
-  }, [destination]);
+    return findNearbyCombinations(
+      destination,
+      undefined,
+      6,
+      "nearby",
+      needsNeighbors && summary.status === "ready" ? summary.places : undefined,
+    );
+  }, [destination, needsNeighbors, summary.status, summary.places]);
 
   const composedDetailRails = useMemo(
     () =>
@@ -1874,12 +1895,34 @@ export default function DestinationDetails() {
     };
   })();
   const placeParent =
-    isPlace && parentDestination
+    !isHub && parentDestination
       ? {
           id: parentDestination.id,
           name: getLocalizedPlace(parentDestination, locale).name,
         }
       : undefined;
+  const discoveryState = {
+    exploreSearch,
+    partySize,
+    childCount,
+    duration,
+    carMode: activeCarMode,
+    publicModes: activePublicModes,
+    travelDate: activeTravelDate,
+    originOverride: validOriginOverride,
+    vibe: navState?.vibe ?? navState?.tripType,
+    budgetTier: activeBudgetTier,
+    budgetKind: navState?.budgetKind,
+    ...(hasLinkedBudget ? { budget: navState.budget } : {}),
+  };
+  const areas = areaLinks(destination, locale, exploreSearch, {
+    ...discoveryState,
+    partySize:
+      partySizeOverride?.destinationId === id ? partySize : navState?.partySize,
+    duration: navState?.duration,
+    carMode: navState?.carMode,
+    publicModes: navState?.publicModes,
+  });
   const detailTabs: { id: DetailTabId; label: string }[] = [
     { id: "overview", label: t("destination.tabs.overview") },
     { id: "cost", label: t("destination.tabs.cost") },
@@ -2047,18 +2090,46 @@ export default function DestinationDetails() {
                 {locale === "ja" ? "ホームシティ" : "Home City"}
               </div>
             )}
-            <div className="flex items-center font-medium">
-              <MapPin className="w-4 h-4 mr-1 text-emerald-700 dark:text-emerald-300" />{" "}
-              {locale === "ja"
-                ? parentDestination
-                  ? `${getLocalizedPlace(parentDestination, locale).name}・${formatPrefecture(destination.prefecture, locale)}`
-                  : formatPrefecture(destination.prefecture, locale)
-                : parentDestination
-                  ? `${getLocalizedPlace(parentDestination, locale).name}, ${destination.prefecture}, Japan`
-                  : `${destination.prefecture}, Japan`}
+            <div className="flex flex-wrap items-baseline gap-x-2">
+              <MapPin
+                aria-hidden
+                className="h-4 w-4 self-center text-emerald-700 dark:text-emerald-300"
+              />
+              {placeParent && (
+                <>
+                  <Link
+                    to={`/destinations/${placeParent.id}`}
+                    state={discoveryState}
+                    data-testid="destination-part-of"
+                    aria-label={t("destination.heroFacts.partOf", {
+                      name: placeParent.name,
+                    })}
+                    className="py-2 text-lg font-bold text-emerald-700 hover:underline dark:text-emerald-300"
+                  >
+                    {placeParent.name}
+                  </Link>
+                  <span aria-hidden>·</span>
+                </>
+              )}
+              <Link
+                to={areas.prefecture.to}
+                className={`py-2 font-semibold text-emerald-700 hover:underline dark:text-emerald-300 ${placeParent ? "text-[15px]" : "text-lg"}`}
+              >
+                {areas.prefecture.label}
+              </Link>
+              {areas.region && (
+                <>
+                  <span aria-hidden>·</span>
+                  <Link
+                    to={areas.region.to}
+                    className="py-2 text-sm font-normal underline decoration-slate-400 underline-offset-4"
+                  >
+                    {areas.region.label}
+                  </Link>
+                </>
+              )}
             </div>
           </div>
-
           <DestinationHeroFacts
             travelTime={heroTravelTime}
             travelMode={
@@ -2073,24 +2144,7 @@ export default function DestinationDetails() {
             partySize={partySize}
           />
 
-          {placeParent && (
-            <Link
-              to={{
-                pathname: `/destinations/${placeParent.id}`,
-              }}
-              state={{ exploreSearch }}
-              data-testid="destination-part-of"
-              className="mb-3 inline-flex min-h-8 items-center text-sm font-semibold text-emerald-700 dark:text-emerald-300 underline underline-offset-2 focus-visible:outline-2 focus-visible:outline-emerald-300"
-            >
-              {t("destination.heroFacts.partOf", { name: placeParent.name })}
-            </Link>
-          )}
-
-          {/* 3. Badges & Category Tags Row */}
           <div className="flex flex-wrap items-center gap-2 mb-4">
-            <Badge className="bg-emerald-700 hover:bg-emerald-700 border-none shrink-0 px-2.5 py-0.5 text-xs font-semibold">
-              {localizePlaceLabel(destination.region, locale)}
-            </Badge>
             {/* Curated Collection Badges */}
             {(() => {
               const activeCols = (destination.collections || [])
@@ -2374,13 +2428,13 @@ export default function DestinationDetails() {
               childDestinations={childDestinations}
               areaGroups={areaGroups}
             />
-            {placeParent && (
+            {isPlace && placeParent && (
               <Link
                 to={{
                   pathname: `/destinations/${placeParent.id}`,
                   hash: "#plan-this-trip",
                 }}
-                state={{ exploreSearch }}
+                state={discoveryState}
                 data-testid="destination-make-it-a-day"
                 className="block rounded-xl border border-slate-200 bg-white p-4 hover:border-emerald-300 focus-visible:outline-2 focus-visible:outline-emerald-700 dark:border-slate-800 dark:bg-slate-900"
               >
@@ -2394,6 +2448,19 @@ export default function DestinationDetails() {
                 </span>
               </Link>
             )}
+            <OverviewDiscovery
+              destination={destination}
+              rails={composedDetailRails}
+              areas={areas}
+              locale={locale}
+              linkState={discoveryState}
+              onViewAll={() => {
+                setActiveTab("map");
+                const tab = document.getElementById("detail-tab-map");
+                tab?.focus({ preventScroll: true });
+                tab?.scrollIntoView({ block: "center" });
+              }}
+            />
           </div>
           <div
             role="tabpanel"
