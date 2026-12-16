@@ -1002,6 +1002,13 @@
       "plan": "Day plan",
       "map": "Nearby places"
     },
+    "discovery": {
+      "viewAll": "View all",
+      "straightLine": "Straight-line distances",
+      "further": "Explore further",
+      "explore": "Explore {{name}}",
+      "about": "About {{name}}"
+    },
     "heroFacts": {
       "hours": "Hours",
       "entry": "Entry",
