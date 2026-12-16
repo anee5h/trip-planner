@@ -2,13 +2,13 @@ import { expect, test } from "./fixtures";
 
 /**
  * KAI-51 J6/J9: destination detail (EN + JA) and collections.
- * Uses the public Abashiri record (canonical fixture used by kai-68).
+ * Uses the public Gotemba record as the sparse-hub fixture (Abashiri now has Top Sights).
  */
 
 test("Destination details render hero, tabs and cost breakdown for sparse destinations", async ({
   page,
 }) => {
-  await page.goto("/destinations/abashiri-city");
+  await page.goto("/destinations/gotemba-city");
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   await expect(
     page.getByRole("heading", { name: "At a glance", level: 2 }),
