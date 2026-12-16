@@ -929,6 +929,54 @@ for (const [ticket, id, name, description] of [
     "Yonezawa Uesugi Shrine",
     /Shinto shrine in Yonezawa enshrining Uesugi Kenshin/,
   ],
+  [
+    "KAI-526",
+    "sand-museum",
+    "Sand Museum",
+    /indoor museum beside the Tottori Sand Dunes/,
+  ],
+  [
+    "KAI-526",
+    "uradome-coast-island-cruise",
+    "Uradome Coast Island Cruise departure",
+    /separately ticketed sightseeing boat departure/,
+  ],
+  [
+    "KAI-526",
+    "tottori-city-history-museum-yamabikokan",
+    "Tottori City History Museum Yamabikokan",
+    /municipal history museum beside Tottori Castle/,
+  ],
+  [
+    "KAI-526",
+    "tottori-prefectural-museum-of-art-kurayoshi",
+    "Tottori Prefectural Museum of Art Kurayoshi",
+    /prefectural art museum, opened in Kurayoshi/,
+  ],
+  [
+    "KAI-526",
+    "tottori-nijisseiki-pear-museum",
+    "Tottori Nijisseiki Pear Museum",
+    /pear-themed museum inside Kurayoshi Park Square/,
+  ],
+  [
+    "KAI-526",
+    "mizuki-shigeru-road",
+    "Mizuki Shigeru Road",
+    /yokai-themed shopping street/,
+  ],
+  [
+    "KAI-526",
+    "gosho-aoyama-manga-factory",
+    "Gosho Aoyama Manga Factory",
+    /manga museum in Hokuei Town celebrating Detective Conan creator Gosho Aoyama/,
+  ],
+  [
+    "KAI-526",
+    "daisen-ji-temple-approach",
+    "Daisen-ji Temple approach",
+    /mountain temple approach leading to Daisen-ji/,
+  ],
 ] as const) {
   test(
     ticket + " guest can find " + name + " and add/save it",

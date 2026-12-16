@@ -1,0 +1,369 @@
+{
+  "id": "uradome-coast-island-cruise",
+  "name": "Uradome Coast Island Cruise departure",
+  "nameJa": "浦富海岸島めぐり遊覧船",
+  "aliases": [
+    "浦富海岸島めぐり遊覧船",
+    "うらどめかいがんしまめぐりゆうらんせん",
+    "島めぐり遊覧船",
+    "浦富海岸遊覧船",
+    "Uradome Coast Island Cruise",
+    "Uradome Coast Island Cruise departure",
+    "Uradome Coast Cruise",
+    "Uradome Island Cruise"
+  ],
+  "prefecture": "Tottori",
+  "region": "Chugoku",
+  "kind": "cruise",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "notable",
+  "municipalityId": "Tottori:iwami",
+  "coordinates": {
+    "lat": 35.578083,
+    "lng": 134.287964
+  },
+  "categories": ["Cruise", "Coast", "Nature"],
+  "tags": [
+    "浦富海岸島めぐり遊覧船",
+    "Uradome Coast",
+    "浦富海岸",
+    "Iwami",
+    "岩美町",
+    "Tottori",
+    "鳥取",
+    "Boat Tour",
+    "Cruise",
+    "San'in Kaigan Geopark",
+    "山陰海岸ジオパーク"
+  ],
+  "description": "A separately ticketed sightseeing boat departure from Uradome fishing port in Iwami, Tottori, cruising the Uradome Coast's islands, sea cliffs and sea caves for about 40 minutes with live captain commentary.",
+  "highlights": [
+    "Separately ticketed 40-minute staffed departure from Uradome fishing port (large island-cruise boat)",
+    "Seasonal operation March 1–November 30 with hourly departures 09:30–15:30; no winter service",
+    "Ordinary adult fare: ¥1,800 for the 2026 season, rising to ¥2,000 from the 2027 season; weather and wave cancellations possible"
+  ],
+  "notes": "Operated by San'in Matsushima Yuran Co., Ltd. (山陰松島遊覧株式会社) as the large-boat 'Uradome Coast Island Cruise' (浦富海岸島めぐり遊覧船). The official operator page lists four 95-passenger boats, seasonal operation March 1–November 30, hourly departures at 09:30, 10:30, 11:30, 12:30, 13:30, 14:30 and 15:30, and a cruise of about 40 minutes; additional departures are added on busy days. Individuals do not need a reservation, but tickets should be purchased at least 10 minutes before departure and boarding begins 5 minutes before. The 2026-season fare was adult (junior high school and older) ¥1,800 and child (elementary school) ¥900; the operator's current page lists 2027 fares from the 2027 season at adult ¥2,000 and child ¥1,000, with one preschool child free per adult and group discounts for 30 or more (2027: adult ¥1,600 / child ¥800). The 2026 season ended November 30; the facility is closed in winter and plans to reopen March 1, 2027. The operator warns that departures can be cancelled when waves in the route area reach about 1 metre or in heavy rain with poor visibility; rain alone does not automatically cancel the cruise, and operation status is updated on the official site around 08:30. The boarding point is at 2182 Ohtani, Iwami Town (Tottori 681-0073), with the 'Shima-meguri Yuransen Noriba-mae' bus stop directly in front, about 35–40 minutes from JR Tottori Station bus terminal stop 3 and about 15 minutes from JR Iwami Station, and there is free parking for about 100 cars. Wheelchair boarding is possible. The smaller Uradome-go boat, Splash Adventure AQUA, sunset and event cruises, and the restaurant/shop are separate products.",
+  "notesJa": "山陰松島遊覧株式会社が運航する大型船「浦富海岸島めぐり遊覧船」。公式ページでは定員95名の船4隻、運航期間3月1日〜11月30日、出航時間9:30から15:30まで毎時（9:30・10:30・11:30・12:30・13:30・14:30・15:30）、周遊時間約40分と案内されています。多客時は便数を増やします。個人は予約不要ですが、出航10分前までにチケットを購入し、乗船は5分前からです。2026年シーズンの料金は大人（中学生以上）1,800円、小人（小学生）900円。現在の公式ページでは2027年〜の料金として大人2,000円、小人1,000円が案内され、幼児は大人1名につき1名無料、30名以上の団体は大人1,600円・小人800円（2027年）です。2026年の運航は11月30日で終了し、冬季休業のうえ2027年3月1日に運航再開予定です。公式は、航路海域の波高が約1m以上になる場合や大雨で視界不良のとき運休することがあり、雨だけでは必ず欠航とは限らないとし、当日8:30頃に公式サイトで運航状況を更新すると案内しています。乗り場は鳥取県岩美郡岩美町大谷2182（〒681-0073）で、「島めぐり遊覧船のりば前」バス停が正面。JR鳥取駅バスターミナル3番乗り場から約35〜40分、JR岩美駅から約15分です。無料駐車場は約100台。車いすでの乗船も可能です。小型船「うらどめ号」、スプラッシュアドベンチャーAQUA、夕日クルーズやイベント便、食事処・売店は別商品です。",
+  "parking": "Free parking for about 100 cars at the Uradome fishing port boarding point (official FAQ).",
+  "parkingJa": "浦富漁港の乗り場に約100台の無料駐車場があります（公式FAQ）。",
+  "openingHours": "Large island cruise operates March 1–November 30 with departures hourly 09:30–15:30 (about 40 minutes per cruise); no service December–February. 2026 operations ended November 30; the 2027 season is scheduled to resume March 1, 2027. Weather and wave conditions can cancel departures.",
+  "openingHoursJa": "島めぐり遊覧船（大型船）は3月1日〜11月30日の運航で、9:30〜15:30まで毎時出航（1回約40分）。12月〜2月は運休します。2026年の運航は11月30日で終了し、2027年は3月1日運航再開予定です。天候や波の状況により欠航することがあります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://yourun1000.com/yuransen_uradome/"
+  },
+  "content": {
+    "en": {
+      "name": "Uradome Coast Island Cruise departure",
+      "description": "A separately ticketed sightseeing boat departure from Uradome fishing port in Iwami, Tottori, cruising the Uradome Coast's islands, sea cliffs and sea caves for about 40 minutes with live captain commentary.",
+      "highlights": [
+        "Separately ticketed 40-minute staffed departure from Uradome fishing port (large island-cruise boat)",
+        "Seasonal operation March 1–November 30 with hourly departures 09:30–15:30; no winter service",
+        "Ordinary adult fare: ¥1,800 for the 2026 season, rising to ¥2,000 from the 2027 season; weather and wave cancellations possible"
+      ],
+      "notes": "Operated by San'in Matsushima Yuran Co., Ltd. (山陰松島遊覧株式会社) as the large-boat 'Uradome Coast Island Cruise' (浦富海岸島めぐり遊覧船). The official operator page lists four 95-passenger boats, seasonal operation March 1–November 30, hourly departures at 09:30, 10:30, 11:30, 12:30, 13:30, 14:30 and 15:30, and a cruise of about 40 minutes; additional departures are added on busy days. Individuals do not need a reservation, but tickets should be purchased at least 10 minutes before departure and boarding begins 5 minutes before. The 2026-season fare was adult (junior high school and older) ¥1,800 and child (elementary school) ¥900; the operator's current page lists 2027 fares from the 2027 season at adult ¥2,000 and child ¥1,000, with one preschool child free per adult and group discounts for 30 or more (2027: adult ¥1,600 / child ¥800). The 2026 season ended November 30; the facility is closed in winter and plans to reopen March 1, 2027. The operator warns that departures can be cancelled when waves in the route area reach about 1 metre or in heavy rain with poor visibility; rain alone does not automatically cancel the cruise, and operation status is updated on the official site around 08:30. The boarding point is at 2182 Ohtani, Iwami Town (Tottori 681-0073), with the 'Shima-meguri Yuransen Noriba-mae' bus stop directly in front, about 35–40 minutes from JR Tottori Station bus terminal stop 3 and about 15 minutes from JR Iwami Station, and there is free parking for about 100 cars. Wheelchair boarding is possible. The smaller Uradome-go boat, Splash Adventure AQUA, sunset and event cruises, and the restaurant/shop are separate products.",
+      "parking": "Free parking for about 100 cars at the Uradome fishing port boarding point (official FAQ).",
+      "openingHours": "Large island cruise operates March 1–November 30 with departures hourly 09:30–15:30 (about 40 minutes per cruise); no service December–February. 2026 operations ended November 30; the 2027 season is scheduled to resume March 1, 2027. Weather and wave conditions can cancel departures."
+    },
+    "ja": {
+      "name": "浦富海岸島めぐり遊覧船",
+      "description": "鳥取県岩美町の浦富漁港を出航する、浦富海岸の島々や断崖、海食洞を約40分かけて巡る遊覧船。船長の生解説付きで、海から「山陰の松島」の景観を楽しめます。",
+      "highlights": [
+        "浦富漁港から出航する約40分の大型遊覧船（事前にチケット購入が必要）",
+        "3月1日〜11月30日の季節運航、9:30〜15:30まで毎時出航。冬季は運休",
+        "通常の大人運賃は2026年シーズン1,800円、2027年シーズンから2,000円。天候・波浪で欠航あり"
+      ],
+      "notes": "山陰松島遊覧株式会社が運航する大型船「浦富海岸島めぐり遊覧船」。公式ページでは定員95名の船4隻、運航期間3月1日〜11月30日、出航時間9:30から15:30まで毎時（9:30・10:30・11:30・12:30・13:30・14:30・15:30）、周遊時間約40分と案内されています。多客時は便数を増やします。個人は予約不要ですが、出航10分前までにチケットを購入し、乗船は5分前からです。2026年シーズンの料金は大人（中学生以上）1,800円、小人（小学生）900円。現在の公式ページでは2027年〜の料金として大人2,000円、小人1,000円が案内され、幼児は大人1名につき1名無料、30名以上の団体は大人1,600円・小人800円（2027年）です。2026年の運航は11月30日で終了し、冬季休業のうえ2027年3月1日に運航再開予定です。公式は、航路海域の波高が約1m以上になる場合や大雨で視界不良のとき運休することがあり、雨だけでは必ず欠航とは限らないとし、当日8:30頃に公式サイトで運航状況を更新すると案内しています。乗り場は鳥取県岩美郡岩美町大谷2182（〒681-0073）で、「島めぐり遊覧船のりば前」バス停が正面。JR鳥取駅バスターミナル3番乗り場から約35〜40分、JR岩美駅から約15分です。無料駐車場は約100台。車いすでの乗船も可能です。小型船「うらどめ号」、スプラッシュアドベンチャーAQUA、夕日クルーズやイベント便、食事処・売店は別商品です。",
+      "parking": "浦富漁港の乗り場に約100台の無料駐車場があります（公式FAQ）。",
+      "openingHours": "島めぐり遊覧船（大型船）は3月1日〜11月30日の運航で、9:30〜15:30まで毎時出航（1回約40分）。12月〜2月は運休します。2026年の運航は11月30日で終了し、2027年は3月1日運航再開予定です。天候や波の状況により欠航することがあります。"
+    }
+  },
+  "officialWebsite": "https://yourun1000.com/yuransen_uradome/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Uradome_Coast_Sengan-Matsushima.JPG/1280px-Uradome_Coast_Sengan-Matsushima.JPG",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Uradome_Coast_Sengan-Matsushima.JPG/1280px-Uradome_Coast_Sengan-Matsushima.JPG",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "attribution": "Hashi photo, CC BY 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uradome_Coast_Sengan-Matsushima.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for a 40-minute cruise plus boarding and boarding-point time; 1–2 hours total."
+  },
+  "walkingMin": 20,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Short walks at the boarding point and around Uradome fishing port; most of the visit is on the boat."
+  },
+  "indoorPercent": 20,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Open-deck boat cruise with some covered seating; exposed to wind, sun and rain and dependent on sea conditions."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.3,
+    "summer": 8.9,
+    "winter": 4.8,
+    "rain": 3.5,
+    "food": 7,
+    "photography": 9.1,
+    "relaxation": 8.5,
+    "value": 8.4,
+    "uniqueness": 8.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.4,
+    "summer": 9.2,
+    "autumn": 8.8,
+    "winter": 5
+  },
+  "bestMonths": [4, 5, 6, 7, 8, 9, 10],
+  "bestSeason": "Summer & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Seasonal boat operation runs March–November; summer and early autumn offer the calmest weather, while winter service is unavailable and weather cancellations are common."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "price_variable_by_date",
+    "cost": {
+      "kind": "bounded",
+      "min": 1800,
+      "max": 2000
+    },
+    "scope": "general_entry",
+    "basis": "The operator's archived official cruise page from July 22, 2026 listed 2026-season large-boat adult (junior high and older) fare at ¥1,800 and child (elementary) ¥900; the live official page checked 2026-12-17 lists 2027 fares from the 2027 season at adult ¥2,000 and child ¥1,000. The bounded ¥1,800–¥2,000 range covers the published ordinary adult fares across the 2026 and 2027 seasons. The 2026 season ended November 30 and 2027 service resumes March 1, 2027; group 30+ discounts, preschool fares, the smaller Uradome-go boat, AQUA, sunset and event cruises are separate. Reviewed monthly until the 2027 season is in effect.",
+    "sourceUrls": [
+      "https://yourun1000.com/yuransen_uradome/",
+      "https://web.archive.org/web/20260722135028/https://yourun1000.com/yuransen_uradome/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 1
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "The official operator access page places the boarding point at 2182 Ohtani, Iwami Town with the 'Shima-meguri Yuransen Noriba-mae' bus stop directly in front; route buses take about 35–40 minutes from JR Tottori Station bus terminal stop 3 and about 15 minutes from JR Iwami Station, and there is free parking for about 100 cars. The reviewed official access and FAQ pages do not publish a numeric ordinary adult bus fare, so local transport cost is unavailable rather than estimated."
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "uradome-coast",
+      "sand-museum",
+      "tottori-sand-dunes",
+      "sanin-kaigan",
+      "tottori-city"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-526: added the separately bookable Uradome Coast Island Cruise departure as a seasonal boat activity with verified 2026–2027 fares modeled as a date-bounded variable price, weather/cancellation caveats, boarding point and no year-round promise; kept the existing Uradome Coast record intact.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://yourun1000.com/",
+        "title": "San'in Matsushima Yuran official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://yourun1000.com/yuransen_uradome/",
+        "title": "Uradome Coast Island Cruise official page: schedule and 2027 fares",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://web.archive.org/web/20260722135028/https://yourun1000.com/yuransen_uradome/",
+        "title": "Archived official cruise page (2026-07-22): 2026-season fares",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://yourun1000.com/access/",
+        "title": "Uradome Coast Island Cruise: access and boarding point",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://yourun1000.com/faq-list/",
+        "title": "Uradome Coast Island Cruise FAQ: weather, parking and boarding",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://yourun1000.com/company/",
+        "title": "San'in Matsushima Yuran company profile",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Uradome_Coast_Sengan-Matsushima.JPG",
+        "title": "Wikimedia Commons: Uradome Coast Sengan-Matsushima",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=35.578083&mlon=134.287964#map=17/35.578083/134.287964",
+        "title": "OpenStreetMap coordinates: 35.578083, 134.287964",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://yourun1000.com/yuransen_uradome/",
+          "title": "Uradome Coast Island Cruise official page",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://yourun1000.com/company/",
+          "title": "San'in Matsushima Yuran company profile",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://yourun1000.com/yuransen_uradome/",
+          "title": "Operator schedule, fares, weather and boarding details",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://web.archive.org/web/20260722135028/https://yourun1000.com/yuransen_uradome/",
+          "title": "2026-season archived operator page",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://yourun1000.com/access/",
+          "title": "Boarding point and bus access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://yourun1000.com/faq-list/",
+          "title": "Operator FAQ",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://yourun1000.com/yuransen_uradome/",
+          "title": "Operator operating period and departure times",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://yourun1000.com/",
+          "title": "Operator winter closure notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://yourun1000.com/yuransen_uradome/",
+          "title": "Operator 2027 fares",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://web.archive.org/web/20260722135028/https://yourun1000.com/yuransen_uradome/",
+          "title": "Operator 2026 fares",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://yourun1000.com/access/",
+          "title": "Operator boarding-point address: 岩美町大谷2182",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=35.578083&mlon=134.287964#map=17/35.578083/134.287964",
+          "title": "OpenStreetMap coordinates: 35.578083, 134.287964",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://yourun1000.com/access/",
+          "title": "Operator access page: bus stops and routes",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://yourun1000.com/faq-list/",
+          "title": "Operator FAQ: parking",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.9,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

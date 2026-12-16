@@ -1,0 +1,402 @@
+{
+  "id": "daisen-ji-temple-approach",
+  "name": "Daisen-ji Temple approach",
+  "nameJa": "大山寺参道",
+  "aliases": [
+    "大山寺参道",
+    "だいせんじさんどう",
+    "大山寺",
+    "だいせんじ",
+    "Daisen-ji Temple approach",
+    "Daisenji Temple approach",
+    "Daisen-ji",
+    "Daisenji",
+    "Daisenji approach"
+  ],
+  "prefecture": "Tottori",
+  "region": "Chugoku",
+  "kind": "temple",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Tottori:daisen",
+  "coordinates": {
+    "lat": 35.391062,
+    "lng": 133.53487
+  },
+  "categories": ["Temple", "Sacred Site", "Nature", "History"],
+  "tags": [
+    "Daisen-ji Temple approach",
+    "大山寺参道",
+    "Daisen-ji",
+    "大山寺",
+    "Daisen",
+    "大山町",
+    "Tottori",
+    "鳥取",
+    "Temple",
+    "Sacred Site",
+    "Mount Daisen",
+    "大山",
+    "Autumn Foliage",
+    "History"
+  ],
+  "description": "A mountain temple approach leading to Daisen-ji, the Tendai temple on Mount Daisen's western slope, with a cedar-lined walk, temple halls, the Reihokaku treasure hall and mountain views.",
+  "highlights": [
+    "Open temple approach on Mount Daisen leading to Daisen-ji's halls and Reihokaku treasure hall",
+    "Free to walk; the worship offering including Reihokaku is a separate optional paid component (adult ¥300, April–November; Reihokaku closed December–March)",
+    "Amida-do public opening on the 18th of each month through November (¥500); winter road closures, snow and weather can change access"
+  ],
+  "notes": "Daisen-ji is a Tendai temple founded in the Nara period on Mount Daisen's western slope, with the current main hall rebuilt in 1951, the Important Cultural Property Amida-do and the Reihokaku treasure hall. Official temple notices say the approach/temple can be visited outside the offering period, while the worship offering (参拝志納金, including Reihokaku admission) is adult ¥300 and child ¥200 with reception April 1–November 30 from 09:00–16:00 (hours may vary by season); Reihokaku is closed December 1–March 31. The temple abolished group discounts for the worship offering on August 1, 2026. The Important Cultural Property Amida-do is open to the public on the 18th of each month through November from 10:00–15:00 with a ¥500 offering per person, and may be cancelled or shortened in bad weather. Daisen Tourism says route buses from JR Yonago Station to Daisen-ji take about 50 minutes on Nihon Kotsu's sightseeing-road via Hongu Daisen line; by taxi it is about 40 minutes from Yonago Station and about 70 minutes from Yonago Kitaro Airport. From December 1 several surrounding prefectural roads close for winter (some scheduled to reopen March 31, 2027), and from December 19, 2026 through the end of the ski season around late March 2027 mountain parking is paid (standard car ¥1,000/day, ¥700 from 14:00, ¥500 from 17:00; large bus ¥2,400; motorcycle ¥100; indoor parking weekday ¥1,000 / weekends, holidays and year-end ¥1,500). Makihara parking is free with a free shuttle bus to the Daisen parking area on Saturdays, Sundays and holidays from 08:00–18:00 about every 30 minutes (about 10 minutes), subject to cancellation in snow. Check current road and weather conditions before travelling.",
+  "notesJa": "大山寺は奈良時代の養老年間に開山された天台宗別格本山で、現在の本堂は昭和26年再建、国の重要文化財・阿弥陀堂や宝物館「霊宝閣」があります。公式のお知らせでは、参拝志納金の受付期間外も参拝は可能で、霊宝閣入館料を含む参拝志納金は大人300円・小人200円、受付は4月1日〜11月30日の9:00〜16:00（季節により変更有）、霊宝閣は12月1日〜3月31日休館です。2026年8月1日付で参拝志納金の団体割引は廃止されました。重要文化財「阿弥陀堂」の内部一般公開は毎月18日（11月まで）10:00〜15:00、志納金1人500円で、天候等により中止・短縮する場合があります。大山観光局の案内では、JR米子駅から日本交通バス「観光道路経由本宮大山線」で大山寺まで約50分、タクシーでは米子駅から約40分、米子鬼太郎空港から約70分です。12月1日から大山環状道路など周辺の県道が冬季通行止めとなり（一部は2027年3月31日開通予定）、2026年12月19日からスキー場営業終了日頃（2027年3月下旬）まで大山駐車場は有料（普通車1日1,000円、14時以降700円、17時以降500円、大型バス2,400円、二輪100円、屋内は平日1,000円・土日祝と年末年始1,500円）。槇原駐車場は無料で、土日祝に無料シャトルバスが8:00〜18:00まで約30分間隔（約10分）で運行しますが、積雪状況により取りやめる場合があります。訪問前に道路情報と天候を確認してください。",
+  "parking": "Mountain parking (Daisen parking areas) is paid in winter from December 19, 2026 through late March 2027 (standard car ¥1,000/day, ¥700 from 14:00, ¥500 from 17:00; indoor weekday ¥1,000 / weekend-holiday-year-end ¥1,500); Makihara parking is free with a free weekend/holiday shuttle to the Daisen parking area, subject to snow cancellations.",
+  "parkingJa": "冬季（2026年12月19日〜2027年3月下旬）は大山駐車場が有料（普通車1日1,000円、14時以降700円、17時以降500円、屋内は平日1,000円・土日祝と年末年始1,500円）。槇原駐車場は無料で、土日祝に無料シャトルバスが運行しますが積雪で運休する場合があります。",
+  "openingHours": "The temple approach and grounds can be visited on foot; there is no gate closing the approach. Reihokaku treasure hall and the worship-offering reception operate April 1–November 30, 09:00–16:00 (season may vary), and Reihokaku is closed December 1–March 31. Amida-do hall opens to the public on the 18th of each month through November, 10:00–15:00, and may be cancelled or shortened in bad weather. Winter snow and road closures affect mountain access.",
+  "openingHoursJa": "参道と境内は徒歩で参拝可能で、参道を閉鎖する門はありません。霊宝閣と参拝志納金の受付は4月1日〜11月30日の9:00〜16:00（季節により変更有）、霊宝閣は12月1日〜3月31日休館。阿弥陀堂の一般公開は毎月18日（11月まで）10:00〜15:00で、天候により中止・短縮の場合があります。冬季は積雪と道路の冬期閉鎖に注意が必要です。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://daisenji.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Daisen-ji Temple approach",
+      "description": "A mountain temple approach leading to Daisen-ji, the Tendai temple on Mount Daisen's western slope, with a cedar-lined walk, temple halls, the Reihokaku treasure hall and mountain views.",
+      "highlights": [
+        "Open temple approach on Mount Daisen leading to Daisen-ji's halls and Reihokaku treasure hall",
+        "Free to walk; the worship offering including Reihokaku is a separate optional paid component (adult ¥300, April–November; Reihokaku closed December–March)",
+        "Amida-do public opening on the 18th of each month through November (¥500); winter road closures, snow and weather can change access"
+      ],
+      "notes": "Daisen-ji is a Tendai temple founded in the Nara period on Mount Daisen's western slope, with the current main hall rebuilt in 1951, the Important Cultural Property Amida-do and the Reihokaku treasure hall. Official temple notices say the approach/temple can be visited outside the offering period, while the worship offering (参拝志納金, including Reihokaku admission) is adult ¥300 and child ¥200 with reception April 1–November 30 from 09:00–16:00 (hours may vary by season); Reihokaku is closed December 1–March 31. The temple abolished group discounts for the worship offering on August 1, 2026. The Important Cultural Property Amida-do is open to the public on the 18th of each month through November from 10:00–15:00 with a ¥500 offering per person, and may be cancelled or shortened in bad weather. Daisen Tourism says route buses from JR Yonago Station to Daisen-ji take about 50 minutes on Nihon Kotsu's sightseeing-road via Hongu Daisen line; by taxi it is about 40 minutes from Yonago Station and about 70 minutes from Yonago Kitaro Airport. From December 1 several surrounding prefectural roads close for winter (some scheduled to reopen March 31, 2027), and from December 19, 2026 through the end of the ski season around late March 2027 mountain parking is paid (standard car ¥1,000/day, ¥700 from 14:00, ¥500 from 17:00; large bus ¥2,400; motorcycle ¥100; indoor parking weekday ¥1,000 / weekends, holidays and year-end ¥1,500). Makihara parking is free with a free shuttle bus to the Daisen parking area on Saturdays, Sundays and holidays from 08:00–18:00 about every 30 minutes (about 10 minutes), subject to cancellation in snow. Check current road and weather conditions before travelling.",
+      "parking": "Mountain parking (Daisen parking areas) is paid in winter from December 19, 2026 through late March 2027 (standard car ¥1,000/day, ¥700 from 14:00, ¥500 from 17:00; indoor weekday ¥1,000 / weekend-holiday-year-end ¥1,500); Makihara parking is free with a free weekend/holiday shuttle to the Daisen parking area, subject to snow cancellations.",
+      "openingHours": "The temple approach and grounds can be visited on foot; there is no gate closing the approach. Reihokaku treasure hall and the worship-offering reception operate April 1–November 30, 09:00–16:00 (season may vary), and Reihokaku is closed December 1–March 31. Amida-do hall opens to the public on the 18th of each month through November, 10:00–15:00, and may be cancelled or shortened in bad weather. Winter snow and road closures affect mountain access."
+    },
+    "ja": {
+      "name": "大山寺参道",
+      "description": "「西の富士」とも呼ばれる大山の中腹に位置する天台宗別格本山・大山寺の参道。杉木立の道を歩いて本堂や国の重要文化財・阿弥陀堂、霊宝閣を訪ね、山の景色を楽しめます。",
+      "highlights": [
+        "大山の中腹、大山寺の堂宇と霊宝閣へ続く参道",
+        "参道散策は無料。参拝志納金（霊宝閣入館料込み・大人300円、4月〜11月）は別途の任意の有料施設",
+        "阿弥陀堂の一般公開は毎月18日（11月まで）10:00〜15:00、志納金500円。冬季は道路閉鎖・積雪に注意"
+      ],
+      "notes": "大山寺は奈良時代の養老年間に開山された天台宗別格本山で、現在の本堂は昭和26年再建、国の重要文化財・阿弥陀堂や宝物館「霊宝閣」があります。公式のお知らせでは、参拝志納金の受付期間外も参拝は可能で、霊宝閣入館料を含む参拝志納金は大人300円・小人200円、受付は4月1日〜11月30日の9:00〜16:00（季節により変更有）、霊宝閣は12月1日〜3月31日休館です。2026年8月1日付で参拝志納金の団体割引は廃止されました。重要文化財「阿弥陀堂」の内部一般公開は毎月18日（11月まで）10:00〜15:00、志納金1人500円で、天候等により中止・短縮する場合があります。大山観光局の案内では、JR米子駅から日本交通バス「観光道路経由本宮大山線」で大山寺まで約50分、タクシーでは米子駅から約40分、米子鬼太郎空港から約70分です。12月1日から大山環状道路など周辺の県道が冬季通行止めとなり（一部は2027年3月31日開通予定）、2026年12月19日からスキー場営業終了日頃（2027年3月下旬）まで大山駐車場は有料（普通車1日1,000円、14時以降700円、17時以降500円、大型バス2,400円、二輪100円、屋内は平日1,000円・土日祝と年末年始1,500円）。槇原駐車場は無料で、土日祝に無料シャトルバスが8:00〜18:00まで約30分間隔（約10分）で運行しますが、積雪状況により取りやめる場合があります。訪問前に道路情報と天候を確認してください。",
+      "parking": "冬季（2026年12月19日〜2027年3月下旬）は大山駐車場が有料（普通車1日1,000円、14時以降700円、17時以降500円、屋内は平日1,000円・土日祝と年末年始1,500円）。槇原駐車場は無料で、土日祝に無料シャトルバスが運行しますが積雪で運休する場合があります。",
+      "openingHours": "参道と境内は徒歩で参拝可能で、参道を閉鎖する門はありません。霊宝閣と参拝志納金の受付は4月1日〜11月30日の9:00〜16:00（季節により変更有）、霊宝閣は12月1日〜3月31日休館。阿弥陀堂の一般公開は毎月18日（11月まで）10:00〜15:00で、天候により中止・短縮の場合があります。冬季は積雪と道路の冬期閉鎖に注意が必要です。"
+    }
+  },
+  "officialWebsite": "https://daisenji.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Daisenji_01.jpg/1280px-Daisenji_01.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Daisenji_01.jpg/1280px-Daisenji_01.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Reggaeman, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daisenji_01.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the approach walk, main hall and Reihokaku when open; 1–2 hours, longer if continuing mountain walks."
+  },
+  "walkingMin": 90,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Walking the mountain temple approach and paths between halls, with uneven and possibly snowy or icy ground in winter."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 5,
+    "rainFriendly": 3,
+    "walkingIntensity": 6
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Open mountain approach with limited shelter; exposed to rain, cold, wind and snow/ice in winter."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.6,
+    "couple": 8.2,
+    "summer": 8.5,
+    "winter": 6.9,
+    "rain": 4.4,
+    "food": 7.2,
+    "photography": 9.2,
+    "relaxation": 8.9,
+    "value": 9,
+    "uniqueness": 8.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.4,
+    "summer": 8.8,
+    "autumn": 9.4,
+    "winter": 6.2
+  },
+  "bestMonths": [4, 5, 6, 7, 8, 9, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Mountain temple approach best from spring through autumn, with autumn foliage the highlight; winter brings snow, road closures and limited facilities."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Daisen-ji notices state the temple can be visited outside the worship-offering period and list the worship offering (参拝志納金, including Reihokaku admission) at adult ¥300 / child ¥200, reception April 1–November 30 09:00–16:00 with Reihokaku closed December 1–March 31; the Important Cultural Property Amida-do public opening is ¥500 on the 18th of each month through November. Group discounts were abolished August 1, 2026. The temple approach itself is an open walk without a single admission ticket, so paid temple facilities are kept as separate optional components.",
+    "sourceUrls": [
+      "https://daisenji.jp/",
+      "https://daisenji.jp/pages/10/",
+      "https://daisenji.jp/pages/1/detail=1/b_id=4/block4_limit=10/p4=1"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Worship offering (参拝志納金) including Reihokaku treasure hall: adult ¥300, child ¥200; reception April 1–November 30, 09:00–16:00 (season may vary); Reihokaku closed December 1–March 31; group discounts abolished August 1, 2026",
+        "price": 300,
+        "sourceUrl": "https://daisenji.jp/"
+      },
+      {
+        "name": "Amida-do Important Cultural Property public opening: ¥500 per person; monthly on the 18th through November, 10:00–15:00; may be cancelled or shortened in bad weather",
+        "price": 500,
+        "sourceUrl": "https://daisenji.jp/pages/1/detail=1/b_id=4/block4_limit=10/p4=1"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Daisen Tourism's access page says route buses from JR Yonago Station to Daisen-ji take about 50 minutes on Nihon Kotsu's sightseeing-road via Hongu Daisen line (観光道路経由本宮大山線), and a taxi takes about 40 minutes from Yonago Station or about 70 minutes from Yonago Kitaro Airport. The reviewed official temple and tourism pages do not publish a numeric ordinary adult bus fare, so local transport cost is unavailable rather than estimated. From December 19, 2026 through late March 2027 mountain parking is paid and a free weekend/holiday shuttle runs from Makihara parking, while several prefectural roads are closed for winter from December 1; check road conditions before travelling."
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "daisen-oki",
+      "yonago",
+      "misasa-onsen",
+      "kurayoshi",
+      "mizuki-shigeru-road"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-526: added the Daisen-ji Temple approach as an open mountain sacred-site walk with free approach and separate optional worship/Reihokaku and Amida-do components, verified hours, winter road closure and parking/shuttle caveats, bus access details and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://daisenji.jp/",
+        "title": "Daisen-ji official site: worship offering, hours and notices",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://daisenji.jp/pages/2/",
+        "title": "Daisen-ji temple profile and map",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://daisenji.jp/pages/10/",
+        "title": "Daisen-ji halls and Reihokaku",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://daisenji.jp/pages/1/detail=1/b_id=4/block4_limit=10/p4=1",
+        "title": "Daisen-ji notices: group discount abolition and Amida-do opening",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://tourismdaisen.com/about_daisen/access/",
+        "title": "Daisen Tourism: access to Daisen-ji by bus, taxi and car",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://tourismdaisen.com/feature/12/",
+        "title": "Daisen Tourism: Daisen-ji walk map and winter parking/shuttle",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://tourismdaisen.com/info/news/douro_joho/",
+        "title": "Daisen Tourism: winter road closures around Mount Daisen",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B1%B1%E5%AF%BA_(%E9%B3%A5%E5%8F%96%E7%9C%8C%E5%A4%A7%E5%B1%B1%E7%94%BA)",
+        "title": "Japanese Wikipedia: 大山寺 (鳥取県大山町)",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Daisenji_01.jpg",
+        "title": "Wikimedia Commons: Daisen-ji approach",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.google.com/maps/embed/v1/place?q=35.391062,133.53487",
+        "title": "Official Daisen-ji site map coordinates: 35.391062, 133.534870",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://daisenji.jp/pages/2/",
+          "title": "Daisen-ji temple profile",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://daisenji.jp/pages/10/",
+          "title": "Daisen-ji halls and Reihokaku",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://daisenji.jp/",
+          "title": "Daisen-ji worship offering and notices",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://daisenji.jp/pages/1/detail=1/b_id=4/block4_limit=10/p4=1",
+          "title": "Daisen-ji Amida-do opening and group-discount notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://tourismdaisen.com/about_daisen/access/",
+          "title": "Daisen Tourism access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://tourismdaisen.com/feature/12/",
+          "title": "Daisen Tourism winter parking and shuttle",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://tourismdaisen.com/info/news/douro_joho/",
+          "title": "Daisen Tourism winter road closures",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://daisenji.jp/",
+          "title": "Daisen-ji worship offering and Reihokaku hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://tourismdaisen.com/info/news/douro_joho/",
+          "title": "Daisen Tourism winter road closure information",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://daisenji.jp/",
+          "title": "Daisen-ji worship offering",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://daisenji.jp/pages/1/detail=1/b_id=4/block4_limit=10/p4=1",
+          "title": "Daisen-ji Amida-do opening and group discount notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://daisenji.jp/pages/2/",
+          "title": "Official Daisen-ji map coordinates",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.google.com/maps/embed/v1/place?q=35.391062,133.53487",
+          "title": "Official embedded map: 35.391062, 133.534870",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "tourism_board",
+          "url": "https://tourismdaisen.com/about_daisen/access/",
+          "title": "Daisen Tourism bus and taxi access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://tourismdaisen.com/feature/12/",
+          "title": "Daisen Tourism winter parking and shuttle",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

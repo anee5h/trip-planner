@@ -1,0 +1,335 @@
+{
+  "id": "tottori-nijisseiki-pear-museum",
+  "name": "Tottori Nijisseiki Pear Museum",
+  "nameJa": "鳥取二十世紀梨記念館 なしっこ館",
+  "aliases": [
+    "鳥取二十世紀梨記念館 なしっこ館",
+    "鳥取二十世紀梨記念館",
+    "なしっこ館",
+    "エースパックなしっこ館",
+    "とっとりにじっせいきなしきねんかん",
+    "なしっこかん",
+    "Tottori Nijisseiki Pear Museum",
+    "Tottori Nijisseiki Pear Museum Nashikkokan",
+    "Nashikkokan",
+    "Tottori 20th Century Pear Museum"
+  ],
+  "prefecture": "Tottori",
+  "region": "Chugoku",
+  "kind": "museum",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "notable",
+  "municipalityId": "Tottori:kurayoshi",
+  "coordinates": {
+    "lat": 35.431251,
+    "lng": 133.835552
+  },
+  "categories": ["Museum", "Family", "Food", "Culture"],
+  "tags": [
+    "Tottori Nijisseiki Pear Museum",
+    "鳥取二十世紀梨記念館 なしっこ館",
+    "Nashikkokan",
+    "なしっこ館",
+    "Kurayoshi",
+    "倉吉市",
+    "Tottori",
+    "鳥取",
+    "Pear",
+    "梨",
+    "Fruit",
+    "Family",
+    "Museum",
+    "Food",
+    "Culture"
+  ],
+  "description": "A pear-themed museum inside Kurayoshi Park Square introducing the Nijisseiki pear, local growing history and pear food culture through hands-on and family exhibits.",
+  "highlights": [
+    "Pear-themed museum inside Kurayoshi Park Square, the only dedicated pear museum in Japan",
+    "Ordinary adult admission ¥300 (junior high/elementary ¥150, preschoolers free) with hands-on family galleries and tasting exhibits",
+    "Open 09:00–17:00 (last entry 16:40), closed the 1st, 3rd and 5th Mondays and December 29–January 3"
+  ],
+  "notes": "The official guide lists hours 09:00–17:00 with last entry at 16:40. The museum is closed on the 1st, 3rd and 5th Mondays of each month (if that Monday is a holiday or substitute holiday, the next non-holiday day) and December 29–January 3. Ordinary individual admission is ¥300 for adults, ¥150 for junior high and elementary school students, and free for preschoolers; groups of 10–19 pay ¥270 adult / ¥130 child and groups of 20 or more pay ¥240 adult / ¥100 child. Disability certificate holders (including the Mirairo ID app) and one caregiver enter free; credit cards, electronic money and QR payments are accepted, with some exceptions. Free parking at Kurayoshi Park Square has 755 standard spaces and 13 bus spaces. From JR Kurayoshi Station bus terminal stop 2, buses for Nishikurayoshi, Ikuta Depot or Hirose take about 12 minutes to the \"Kurayoshi Park Square\" stop, or about 9 minutes to the \"Kurayoshi Park Square Kitaguchi\" stop followed by a 5-minute walk; by car it is about 10 minutes from JR Kurayoshi Station. The museum is a separate facility from the adjacent Tottori Prefectural Museum of Art and the Kurayoshi white-walled storehouse district.",
+  "notesJa": "公式のご利用案内では開館時間9:00〜17:00（入館受付は16:40まで）。休館日は毎月第1・3・5月曜日（祝日または振替休日の場合は休日でない翌日）と12月29日〜1月3日です。通常の個人入館料は大人300円、中・小学生150円、未就学児無料。10〜19名の団体は大人270円・中小学生130円、20名以上は大人240円・中小学生100円です。障害者手帳・精神障害者保健福祉手帳・療育手帳・ミライロID・要介護・要支援の介護保険手帳等の提示で本人と介助者1名が無料です。各種クレジットカード、電子マネー、コード決済が利用できます（一部非対応あり）。倉吉パークスクエアの駐車場は無料で普通車755台・バス13台。JR倉吉駅バスターミナル2番のりばから西倉吉・生田車庫・広瀬行きのバスで「倉吉パークスクエア」下車約12分、または「倉吉パークスクエア北口」下車徒歩5分（乗車約9分）。車ではJR倉吉駅から約10分です。隣接する鳥取県立美術館や倉吉の白壁土蔵群とは別施設です。",
+  "parking": "Free parking at Kurayoshi Park Square: 755 standard cars and 13 buses (official guide).",
+  "parkingJa": "倉吉パークスクエアの無料駐車場（普通車755台・バス13台）。",
+  "openingHours": "09:00–17:00 (last entry 16:40). Closed the 1st, 3rd and 5th Mondays of each month (if that Monday is a holiday or substitute holiday, the next non-holiday day) and December 29–January 3.",
+  "openingHoursJa": "9:00〜17:00（入館受付は16:40まで）。毎月第1・3・5月曜日（祝日または振替休日の場合は休日でない翌日）と12月29日〜1月3日休館。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://1174.sanin.jp/parkguide/parkinfo/"
+  },
+  "content": {
+    "en": {
+      "name": "Tottori Nijisseiki Pear Museum",
+      "description": "A pear-themed museum inside Kurayoshi Park Square introducing the Nijisseiki pear, local growing history and pear food culture through hands-on and family exhibits.",
+      "highlights": [
+        "Pear-themed museum inside Kurayoshi Park Square, the only dedicated pear museum in Japan",
+        "Ordinary adult admission ¥300 (junior high/elementary ¥150, preschoolers free) with hands-on family galleries and tasting exhibits",
+        "Open 09:00–17:00 (last entry 16:40), closed the 1st, 3rd and 5th Mondays and December 29–January 3"
+      ],
+      "notes": "The official guide lists hours 09:00–17:00 with last entry at 16:40. The museum is closed on the 1st, 3rd and 5th Mondays of each month (if that Monday is a holiday or substitute holiday, the next non-holiday day) and December 29–January 3. Ordinary individual admission is ¥300 for adults, ¥150 for junior high and elementary school students, and free for preschoolers; groups of 10–19 pay ¥270 adult / ¥130 child and groups of 20 or more pay ¥240 adult / ¥100 child. Disability certificate holders (including the Mirairo ID app) and one caregiver enter free; credit cards, electronic money and QR payments are accepted, with some exceptions. Free parking at Kurayoshi Park Square has 755 standard spaces and 13 bus spaces. From JR Kurayoshi Station bus terminal stop 2, buses for Nishikurayoshi, Ikuta Depot or Hirose take about 12 minutes to the \"Kurayoshi Park Square\" stop, or about 9 minutes to the \"Kurayoshi Park Square Kitaguchi\" stop followed by a 5-minute walk; by car it is about 10 minutes from JR Kurayoshi Station. The museum is a separate facility from the adjacent Tottori Prefectural Museum of Art and the Kurayoshi white-walled storehouse district.",
+      "parking": "Free parking at Kurayoshi Park Square: 755 standard cars and 13 buses (official guide).",
+      "openingHours": "09:00–17:00 (last entry 16:40). Closed the 1st, 3rd and 5th Mondays of each month (if that Monday is a holiday or substitute holiday, the next non-holiday day) and December 29–January 3."
+    },
+    "ja": {
+      "name": "鳥取二十世紀梨記念館 なしっこ館",
+      "description": "倉吉パークスクエア内にある、二十世紀梨と鳥取の梨づくりをテーマにした日本で唯一の梨の博物館。体験展示や試食、梨の歴史や栽培を家族で楽しめます。",
+      "highlights": [
+        "倉吉パークスクエア内にある日本で唯一の梨の博物館",
+        "通常の一般大人入館料は300円（中・小学生150円、未就学児無料）。体験展示や試食もある家族向け施設",
+        "開館9:00〜17:00（入館受付は16:40まで）、第1・3・5月曜と12月29日〜1月3日休館"
+      ],
+      "notes": "公式のご利用案内では開館時間9:00〜17:00（入館受付は16:40まで）。休館日は毎月第1・3・5月曜日（祝日または振替休日の場合は休日でない翌日）と12月29日〜1月3日です。通常の個人入館料は大人300円、中・小学生150円、未就学児無料。10〜19名の団体は大人270円・中小学生130円、20名以上は大人240円・中小学生100円です。障害者手帳・精神障害者保健福祉手帳・療育手帳・ミライロID・要介護・要支援の介護保険手帳等の提示で本人と介助者1名が無料です。各種クレジットカード、電子マネー、コード決済が利用できます（一部非対応あり）。倉吉パークスクエアの駐車場は無料で普通車755台・バス13台。JR倉吉駅バスターミナル2番のりばから西倉吉・生田車庫・広瀬行きのバスで「倉吉パークスクエア」下車約12分、または「倉吉パークスクエア北口」下車徒歩5分（乗車約9分）。車ではJR倉吉駅から約10分です。隣接する鳥取県立美術館や倉吉の白壁土蔵群とは別施設です。",
+      "parking": "倉吉パークスクエアの無料駐車場（普通車755台・バス13台）。",
+      "openingHours": "9:00〜17:00（入館受付は16:40まで）。毎月第1・3・5月曜日（祝日または振替休日の場合は休日でない翌日）と12月29日〜1月3日休館。"
+    }
+  },
+  "officialWebsite": "https://1174.sanin.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Tottori_Nijisseiki_Pear_Museum01n4592.jpg/1280px-Tottori_Nijisseiki_Pear_Museum01n4592.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Tottori_Nijisseiki_Pear_Museum01n4592.jpg/1280px-Tottori_Nijisseiki_Pear_Museum01n4592.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "attribution": "663highland, CC BY 2.5, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tottori_Nijisseiki_Pear_Museum01n4592.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the pear museum galleries and hands-on exhibits; 1–2 hours."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Indoor museum walking across compact family galleries, plus an optional walk around Kurayoshi Park Square."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 9,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Primarily indoor museum with short level walks; outdoor Park Square areas are optional."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 7.9,
+    "couple": 7.7,
+    "summer": 7.9,
+    "winter": 8,
+    "rain": 8.7,
+    "food": 8.2,
+    "photography": 7.7,
+    "relaxation": 7.8,
+    "value": 8.9,
+    "uniqueness": 8.4,
+    "family": 9.1
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8,
+    "summer": 8.1,
+    "autumn": 8.3,
+    "winter": 8
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor pear museum open year-round apart from scheduled Monday and New Year closures; weather does not materially affect the galleries."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 300,
+      "max": 300
+    },
+    "scope": "general_entry",
+    "basis": "Official museum guide lists ordinary individual adult admission at ¥300, junior high and elementary school students ¥150 and preschoolers free; group rates are ¥270 adult / ¥130 child for 10–19 people and ¥240 adult / ¥100 child for 20 or more. Disability certificate holders and one caregiver are free; group, child and discount rates are separate. The ¥300 ordinary adult general-entry fee is used here.",
+    "sourceUrls": ["https://1174.sanin.jp/parkguide/parkinfo/"],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "The official access page says from JR Kurayoshi Station bus terminal stop 2, take a bus for Nishikurayoshi, Ikuta Depot or Hirose (approx. 12 minutes) to the \"Kurayoshi Park Square\" stop, or (approx. 9 minutes) to the \"Kurayoshi Park Square Kitaguchi\" stop followed by a 5-minute walk; by car it is about 10 minutes from JR Kurayoshi Station. The official page does not publish a numeric ordinary adult bus fare, so local transport cost is unavailable rather than estimated. Free Park Square parking has 755 standard spaces and 13 bus spaces."
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "kurayoshi",
+      "tottori-prefectural-museum-of-art-kurayoshi",
+      "misasa-onsen",
+      "yonago"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-526: added the Tottori Nijisseiki Pear Museum (Nashikkokan) in Kurayoshi with verified hours, 1st/3rd/5th Monday and New Year closures, ordinary adult ¥300 admission, bus and parking details and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://1174.sanin.jp/",
+        "title": "Tottori Nijisseiki Pear Museum official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://1174.sanin.jp/parkguide/parkinfo/",
+        "title": "Nashikkokan: hours, closures, admission and parking",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://1174.sanin.jp/parkguide/accessmap/",
+        "title": "Nashikkokan: location and access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E4%BA%8C%E5%8D%81%E4%B8%96%E7%B4%80%E6%A2%A8%E8%A8%98%E5%BF%B5%E9%A4%A8",
+        "title": "Japanese Wikipedia: 鳥取二十世紀梨記念館",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Tottori_Nijisseiki_Pear_Museum01n4592.jpg",
+        "title": "Wikimedia Commons: Tottori Nijisseiki Pear Museum",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=35.431251&mlon=133.835552#map=17/35.431251/133.835552",
+        "title": "OpenStreetMap coordinates: 35.431251, 133.835552",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://1174.sanin.jp/",
+          "title": "Nashikkokan official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E4%BA%8C%E5%8D%81%E4%B8%96%E7%B4%80%E6%A2%A8%E8%A8%98%E5%BF%B5%E9%A4%A8",
+          "title": "Japanese Wikipedia: 鳥取二十世紀梨記念館",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://1174.sanin.jp/parkguide/parkinfo/",
+          "title": "Nashikkokan: hours, admission, discounts and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://1174.sanin.jp/parkguide/accessmap/",
+          "title": "Nashikkokan: bus and car access",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://1174.sanin.jp/parkguide/parkinfo/",
+          "title": "Nashikkokan: opening hours and closed days",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://1174.sanin.jp/parkguide/parkinfo/",
+          "title": "Nashikkokan: admission fees",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://1174.sanin.jp/parkguide/parkinfo/",
+          "title": "Official address: 倉吉市駄経寺町198番地4",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=35.431251&mlon=133.835552#map=17/35.431251/133.835552",
+          "title": "OpenStreetMap: Tottori Prefectural Nijisseiki Pear Museum coordinates",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://1174.sanin.jp/parkguide/accessmap/",
+          "title": "Nashikkokan: station bus and car access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://1174.sanin.jp/parkguide/parkinfo/",
+          "title": "Nashikkokan: parking",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 6.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

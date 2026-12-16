@@ -1834,3 +1834,144 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### yonezawa-uesugi-shrine
 
 - Changed paths: `(whole destination record)`.
+
+## 29. KAI-526 add Tottori places and promote hub
+
+- Date: 2026-12-17.
+- Reason: Add the eight Tottori candidates (Sand Museum, Uradome Coast Island Cruise departure and Tottori City History Museum Yamabikokan around Tottori City/Iwami; Tottori Prefectural Museum of Art Kurayoshi, Tottori Nijisseiki Pear Museum, Mizuki Shigeru Road, Gosho Aoyama Manga Factory and Daisen-ji Temple approach across Kurayoshi/Sakaiminato/Hokuei/Daisen), promote the existing tottori-city hub by featuring valid same-municipality sights (Tottori Sand Dunes, Sand Museum, Tottori Castle and Yamabikokan), keep the existing Kurayoshi white-wall district, Uradome Coast, Tottori Sand Dunes and wide Daisen-Oki/Sanin Kaigan park identities intact without duplicate cards or false parenting, and repair same-prefecture nearby links across all 17 Tottori records including removal of the stale cross-prefecture Hiroshima/Onomichi/Hatsukaichi template links from tottori-city.
+- Related PR: KAI-526 (Local work).
+- Canonical SHA-256: `1b479e64626e` → `44d582ed9971`.
+- Revert: no.
+
+- Source (2026-12-17): [https://1174.sanin.jp/](https://1174.sanin.jp/).
+- Source (2026-12-17): [https://1174.sanin.jp/parkguide/accessmap/](https://1174.sanin.jp/parkguide/accessmap/).
+- Source (2026-12-17): [https://1174.sanin.jp/parkguide/parkinfo/](https://1174.sanin.jp/parkguide/parkinfo/).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Daisenji_01.jpg](https://commons.wikimedia.org/wiki/File:Daisenji_01.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Gosho-Aoyama_Manga-Factory_Outside.jpg](https://commons.wikimedia.org/wiki/File:Gosho-Aoyama_Manga-Factory_Outside.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Mizuki_Shigeru_Road_2026.jpg](https://commons.wikimedia.org/wiki/File:Mizuki_Shigeru_Road_2026.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Tottori_City_Historical_Museum01n4350.jpg](https://commons.wikimedia.org/wiki/File:Tottori_City_Historical_Museum01n4350.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Tottori_Nijisseiki_Pear_Museum01n4592.jpg](https://commons.wikimedia.org/wiki/File:Tottori_Nijisseiki_Pear_Museum01n4592.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Tottori_Prefectural_Museum_of_Art.jpg](https://commons.wikimedia.org/wiki/File:Tottori_Prefectural_Museum_of_Art.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Tottori_Sand_Museum.jpg](https://commons.wikimedia.org/wiki/File:Tottori_Sand_Museum.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Uradome_Coast_Sengan-Matsushima.JPG](https://commons.wikimedia.org/wiki/File:Uradome_Coast_Sengan-Matsushima.JPG).
+- Source (2026-12-17): [https://daisenji.jp/](https://daisenji.jp/).
+- Source (2026-12-17): [https://daisenji.jp/pages/1/detail=1/b_id=4/block4_limit=10/p4=1](https://daisenji.jp/pages/1/detail=1/b_id=4/block4_limit=10/p4=1).
+- Source (2026-12-17): [https://daisenji.jp/pages/10/](https://daisenji.jp/pages/10/).
+- Source (2026-12-17): [https://daisenji.jp/pages/2/](https://daisenji.jp/pages/2/).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B1%B1%E5%AF%BA_(%E9%B3%A5%E5%8F%96%E7%9C%8C%E5%A4%A7%E5%B1%B1%E7%94%BA)](<https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B1%B1%E5%AF%BA_(%E9%B3%A5%E5%8F%96%E7%9C%8C%E5%A4%A7%E5%B1%B1%E7%94%BA)>).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%9C%A8%E3%81%97%E3%81%92%E3%82%8B%E3%83%AD%E3%83%BC%E3%83%89](https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%9C%A8%E3%81%97%E3%81%92%E3%82%8B%E3%83%AD%E3%83%BC%E3%83%89).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E7%A0%82%E3%81%AE%E7%BE%8E%E8%A1%93%E9%A4%A8](https://ja.wikipedia.org/wiki/%E7%A0%82%E3%81%AE%E7%BE%8E%E8%A1%93%E9%A4%A8).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E9%9D%92%E5%B1%B1%E5%89%9B%E6%98%8C%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8](https://ja.wikipedia.org/wiki/%E9%9D%92%E5%B1%B1%E5%89%9B%E6%98%8C%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E4%BA%8C%E5%8D%81%E4%B8%96%E7%B4%80%E6%A2%A8%E8%A8%98%E5%BF%B5%E9%A4%A8](https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E4%BA%8C%E5%8D%81%E4%B8%96%E7%B4%80%E6%A2%A8%E8%A8%98%E5%BF%B5%E9%A4%A8).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E5%B8%82%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8](https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E5%B8%82%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E7%9C%8C%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8](https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E7%9C%8C%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8).
+- Source (2026-12-17): [https://maps.app.goo.gl/FM9tKriGJtxBr7a58](https://maps.app.goo.gl/FM9tKriGJtxBr7a58).
+- Source (2026-12-17): [https://mizuki.sakaiminato.net/](https://mizuki.sakaiminato.net/).
+- Source (2026-12-17): [https://mizuki.sakaiminato.net/information/](https://mizuki.sakaiminato.net/information/).
+- Source (2026-12-17): [https://tottori-moa.jp/](https://tottori-moa.jp/).
+- Source (2026-12-17): [https://tottori-moa.jp/exhibition-category/special/](https://tottori-moa.jp/exhibition-category/special/).
+- Source (2026-12-17): [https://tottori-moa.jp/exhibition/view/godzilla/](https://tottori-moa.jp/exhibition/view/godzilla/).
+- Source (2026-12-17): [https://tottori-moa.jp/visit/access/](https://tottori-moa.jp/visit/access/).
+- Source (2026-12-17): [https://tottori-moa.jp/visit/info/](https://tottori-moa.jp/visit/info/).
+- Source (2026-12-17): [https://tourismdaisen.com/about_daisen/access/](https://tourismdaisen.com/about_daisen/access/).
+- Source (2026-12-17): [https://tourismdaisen.com/feature/12/](https://tourismdaisen.com/feature/12/).
+- Source (2026-12-17): [https://tourismdaisen.com/info/news/douro_joho/](https://tourismdaisen.com/info/news/douro_joho/).
+- Source (2026-12-17): [https://web.archive.org/web/20260722135028/https://yourun1000.com/yuransen_uradome/](https://web.archive.org/web/20260722135028/https://yourun1000.com/yuransen_uradome/).
+- Source (2026-12-17): [https://www.gamf.jp/](https://www.gamf.jp/).
+- Source (2026-12-17): [https://www.gamf.jp/1959.html](https://www.gamf.jp/1959.html).
+- Source (2026-12-17): [https://www.gamf.jp/42.html](https://www.gamf.jp/42.html).
+- Source (2026-12-17): [https://www.google.com/maps/embed/v1/place?q=35.391062,133.53487](https://www.google.com/maps/embed/v1/place?q=35.391062,133.53487).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=35.431251&mlon=133.835552#map=17/35.431251/133.835552](https://www.openstreetmap.org/?mlat=35.431251&mlon=133.835552#map=17/35.431251/133.835552).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=35.498182&mlon=133.761922#map=17/35.498182/133.761922](https://www.openstreetmap.org/?mlat=35.498182&mlon=133.761922#map=17/35.498182/133.761922).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=35.498991&mlon=134.244048#map=17/35.498991/134.244048](https://www.openstreetmap.org/?mlat=35.498991&mlon=134.244048#map=17/35.498991/134.244048).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=35.539653&mlon=134.238314#map=17/35.539653/134.238314](https://www.openstreetmap.org/?mlat=35.539653&mlon=134.238314#map=17/35.539653/134.238314).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=35.546124&mlon=133.228746#map=17/35.546124/133.228746](https://www.openstreetmap.org/?mlat=35.546124&mlon=133.228746#map=17/35.546124/133.228746).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=35.578083&mlon=134.287964#map=17/35.578083/134.287964](https://www.openstreetmap.org/?mlat=35.578083&mlon=134.287964#map=17/35.578083/134.287964).
+- Source (2026-12-17): [https://www.sakaiminato.net/](https://www.sakaiminato.net/).
+- Source (2026-12-17): [https://www.sakaiminato.net/about/how-to-play-mizukishigeru-road-2/](https://www.sakaiminato.net/about/how-to-play-mizukishigeru-road-2/).
+- Source (2026-12-17): [https://www.sakaiminato.net/magazine/road_202404/](https://www.sakaiminato.net/magazine/road_202404/).
+- Source (2026-12-17): [https://www.sand-museum.jp/](https://www.sand-museum.jp/).
+- Source (2026-12-17): [https://www.sand-museum.jp/access/](https://www.sand-museum.jp/access/).
+- Source (2026-12-17): [https://www.sand-museum.jp/faq/](https://www.sand-museum.jp/faq/).
+- Source (2026-12-17): [https://www.sand-museum.jp/information/](https://www.sand-museum.jp/information/).
+- Source (2026-12-17): [https://www.sand-museum.jp/news/maeuri2027si_p/](https://www.sand-museum.jp/news/maeuri2027si_p/).
+- Source (2026-12-17): [https://www.sand-museum.jp/news/osirase26_27/](https://www.sand-museum.jp/news/osirase26_27/).
+- Source (2026-12-17): [https://www.sand-museum.jp/news/subgate_osirase/](https://www.sand-museum.jp/news/subgate_osirase/).
+- Source (2026-12-17): [https://www.tbz.or.jp/yamabikokan/](https://www.tbz.or.jp/yamabikokan/).
+- Source (2026-12-17): [https://www.tbz.or.jp/yamabikokan/guide/](https://www.tbz.or.jp/yamabikokan/guide/).
+- Source (2026-12-17): [https://www.tbz.or.jp/yamabikokan/guide/access/](https://www.tbz.or.jp/yamabikokan/guide/access/).
+- Source (2026-12-17): [https://www.tbz.or.jp/yamabikokan/guide/value/](https://www.tbz.or.jp/yamabikokan/guide/value/).
+- Source (2026-12-17): [https://www.tbz.or.jp/yamabikokan/news/11022/](https://www.tbz.or.jp/yamabikokan/news/11022/).
+- Source (2026-12-17): [https://yourun1000.com/](https://yourun1000.com/).
+- Source (2026-12-17): [https://yourun1000.com/access/](https://yourun1000.com/access/).
+- Source (2026-12-17): [https://yourun1000.com/company/](https://yourun1000.com/company/).
+- Source (2026-12-17): [https://yourun1000.com/faq-list/](https://yourun1000.com/faq-list/).
+- Source (2026-12-17): [https://yourun1000.com/yuransen_uradome/](https://yourun1000.com/yuransen_uradome/).
+
+### tottori-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `recommendedVisitHours.min`, `durationMetadata.basis`.
+
+### tottori-sand-dunes
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### uradome-coast
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### tottori-castle
+
+- Changed paths: `relationships.nearbyDestinationIds`, `relationships.parentDestinationId`.
+
+### sanin-kaigan
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### daisen-oki
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### misasa-onsen
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### kurayoshi
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### yonago
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### sand-museum
+
+- Changed paths: `(whole destination record)`.
+
+### uradome-coast-island-cruise
+
+- Changed paths: `(whole destination record)`.
+
+### tottori-city-history-museum-yamabikokan
+
+- Changed paths: `(whole destination record)`.
+
+### tottori-prefectural-museum-of-art-kurayoshi
+
+- Changed paths: `(whole destination record)`.
+
+### tottori-nijisseiki-pear-museum
+
+- Changed paths: `(whole destination record)`.
+
+### mizuki-shigeru-road
+
+- Changed paths: `(whole destination record)`.
+
+### gosho-aoyama-manga-factory
+
+- Changed paths: `(whole destination record)`.
+
+### daisen-ji-temple-approach
+
+- Changed paths: `(whole destination record)`.

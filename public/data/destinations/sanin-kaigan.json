@@ -59,7 +59,14 @@
       "sortOrder": 23
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": [
+      "tottori-sand-dunes",
+      "uradome-coast",
+      "uradome-coast-island-cruise",
+      "sand-museum"
+    ]
+  },
   "content": {
     "en": {
       "name": "San'inkaigan National Park",

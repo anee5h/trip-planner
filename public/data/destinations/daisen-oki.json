@@ -59,7 +59,14 @@
       "sortOrder": 25
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": [
+      "daisen-ji-temple-approach",
+      "misasa-onsen",
+      "yonago",
+      "kurayoshi"
+    ]
+  },
   "content": {
     "en": {
       "name": "Daisen-Oki National Park",

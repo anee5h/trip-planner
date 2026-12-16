@@ -152,7 +152,14 @@
     "confidence": "low"
   },
   "relationships": {
-    "gatewayHubId": "tottori-city"
+    "gatewayHubId": "tottori-city",
+    "nearbyDestinationIds": [
+      "uradome-coast-island-cruise",
+      "sand-museum",
+      "tottori-sand-dunes",
+      "sanin-kaigan",
+      "tottori-city"
+    ]
   },
   "schemaVersion": 2,
   "durationMetadata": {

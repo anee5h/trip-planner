@@ -1,0 +1,326 @@
+{
+  "id": "gosho-aoyama-manga-factory",
+  "name": "Gosho Aoyama Manga Factory",
+  "nameJa": "青山剛昌ふるさと館",
+  "aliases": [
+    "青山剛昌ふるさと館",
+    "あおやまごうしょうふるさとかん",
+    "Gosho Aoyama Manga Factory",
+    "Gosho Aoyama Furusatokan",
+    "Aoyama Gosho Manga Factory"
+  ],
+  "prefecture": "Tottori",
+  "region": "Chugoku",
+  "kind": "museum",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Tottori:hokuei",
+  "coordinates": {
+    "lat": 35.498182,
+    "lng": 133.761922
+  },
+  "categories": ["Museum", "Anime", "Culture", "Family"],
+  "tags": [
+    "Gosho Aoyama Manga Factory",
+    "青山剛昌ふるさと館",
+    "Hokuei",
+    "北栄町",
+    "Tottori",
+    "鳥取",
+    "Anime",
+    "Manga",
+    "Detective Conan",
+    "名探偵コナン",
+    "Museum",
+    "Family"
+  ],
+  "description": "A manga museum in Hokuei Town celebrating Detective Conan creator Gosho Aoyama, with original artwork displays, recreation rooms, character exhibits and a themed shop; the current building operates through January 11, 2027 ahead of a new building opening in spring 2027.",
+  "highlights": [
+    "Manga museum celebrating Detective Conan creator Gosho Aoyama in his hometown Hokuei",
+    "Current ordinary adult admission ¥700; hours 09:30–17:30 (last entry 17:00), with listed 2026 temporary closures",
+    "Current building closes January 11, 2027; new building scheduled for spring 2027 — check updated hours and admission"
+  ],
+  "notes": "The official guide lists opening hours 09:30–17:30 with last entry at 17:00 for the current building, normally with no year-end/New Year closure; it lists 2026 closure days on January 30, February 27, May 29, June 30, August 31, September 30, October 30 and November 30, and says January 2, 2027 hours are 09:30–16:30 (last entry 16:00). The current Gosho Aoyama Manga Factory closes at the end of January 11, 2027 ahead of the new building scheduled to open in spring 2027; the museum shop (Conan Detective Agency Furusatokan shop) operates January 14–February 28, 2027. Current admission is adult (individual) ¥700, junior high/high school ¥500, elementary ¥300 and preschoolers free; groups of 20 or more are adult ¥600, junior high/high school ¥400 and elementary ¥200. Disability certificate holders receive half price and one accompanying person also receives the individual half-price rate; a passport, residence card or JR-WEST RAIL PASS gives a ¥100 individual discount; advance tickets are sold year-round and same-day re-entry is allowed with the ticket. New-building hours and admission were not yet published on the reviewed official pages. Parking is free for about 100 cars between Michi-no-Eki Daiei and the museum; the lot in front is bus-only, and the Beika shopping street parking is partly unavailable during construction from May 18, 2026. From JR Conan Station (Yura Station) it is about 20 minutes on foot or 5 minutes by taxi; buses on the Nihon Kotsu Kita-jo line and Hinomaru Bus Akasaki line also serve the museum and station stops, and winter road conditions should be checked on Tottori Yukimichi Navi.",
+  "notesJa": "公式のご利用案内では、現在の館の開館時間は9:30〜17:30（最終入館17:00）、通常は年末年始も休館なし。2026年の休館日として1月30日、2月27日、5月29日、6月30日、8月31日、9月30日、10月30日、11月30日が案内され、2027年1月2日は9:30〜16:30（最終入館16:00）です。2027年春の新館オープンに伴い、現在の青山剛昌ふるさと館は2027年1月11日（月・祝）で営業終了します。グッズショップ（コナン探偵社ふるさと館店）は2027年1月14日〜2月28日まで営業します。現在の入館料は個人で大人700円、中学生・高校生500円、小学生300円、小学生未満無料。20名以上の団体は大人600円、中高生400円、小学生200円です。障害者手帳等の提示で個人券が半額、付添いの方も障害者1名につき1名分が半額になります。パスポート・在留カード・JR-WEST RAIL PASSの提示で個人券が100円引き、前売券は通年販売、チケット提示で購入当日のみ再入館可能です。新館の開館時間・入館料は確認した公式ページでは未発表です。駐車場は道の駅大栄と当館の間に無料で約100台（当館前はバス専用、米花商店街の駐車場は2026年5月18日からの工事で一部利用不可）。JRコナン駅（由良駅）から徒歩約20分またはタクシー約5分。日本交通バス北条線・日ノ丸バス赤崎線でも駅・館周辺の停留所にアクセスでき、冬季は「とっとり雪みちNavi」等での道路確認が必要です。",
+  "parking": "Free parking for about 100 cars between Michi-no-Eki Daiei and the museum; the museum-front lot is bus-only, and Beika shopping street parking is partly unavailable during construction from May 18, 2026.",
+  "parkingJa": "道の駅大栄と当館の間に無料駐車場が約100台分。当館前はバス専用で、米花商店街の駐車場は2026年5月18日からの新築工事のため一部利用できません。",
+  "openingHours": "09:30–17:30 (last entry 17:00) for the current building through January 11, 2027; normally open during the year-end/New Year period, with listed 2026 closure days on January 30, February 27, May 29, June 30, August 31, September 30, October 30 and November 30. January 2, 2027 hours are 09:30–16:30 (last entry 16:00). The current building closes permanently on January 11, 2027; a new building is scheduled to open in spring 2027 with hours to be announced.",
+  "openingHoursJa": "現在の館は2027年1月11日まで9:30〜17:30（最終入館17:00）。通常は年末年始も営業し、2026年の休館日は1月30日・2月27日・5月29日・6月30日・8月31日・9月30日・10月30日・11月30日。2027年1月2日は9:30〜16:30（最終入館16:00）。現在の館は2027年1月11日で営業終了し、2027年春に新館が開館予定（開館時間は未発表）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.gamf.jp/42.html"
+  },
+  "content": {
+    "en": {
+      "name": "Gosho Aoyama Manga Factory",
+      "description": "A manga museum in Hokuei Town celebrating Detective Conan creator Gosho Aoyama, with original artwork displays, recreation rooms, character exhibits and a themed shop; the current building operates through January 11, 2027 ahead of a new building opening in spring 2027.",
+      "highlights": [
+        "Manga museum celebrating Detective Conan creator Gosho Aoyama in his hometown Hokuei",
+        "Current ordinary adult admission ¥700; hours 09:30–17:30 (last entry 17:00), with listed 2026 temporary closures",
+        "Current building closes January 11, 2027; new building scheduled for spring 2027 — check updated hours and admission"
+      ],
+      "notes": "The official guide lists opening hours 09:30–17:30 with last entry at 17:00 for the current building, normally with no year-end/New Year closure; it lists 2026 closure days on January 30, February 27, May 29, June 30, August 31, September 30, October 30 and November 30, and says January 2, 2027 hours are 09:30–16:30 (last entry 16:00). The current Gosho Aoyama Manga Factory closes at the end of January 11, 2027 ahead of the new building scheduled to open in spring 2027; the museum shop (Conan Detective Agency Furusatokan shop) operates January 14–February 28, 2027. Current admission is adult (individual) ¥700, junior high/high school ¥500, elementary ¥300 and preschoolers free; groups of 20 or more are adult ¥600, junior high/high school ¥400 and elementary ¥200. Disability certificate holders receive half price and one accompanying person also receives the individual half-price rate; a passport, residence card or JR-WEST RAIL PASS gives a ¥100 individual discount; advance tickets are sold year-round and same-day re-entry is allowed with the ticket. New-building hours and admission were not yet published on the reviewed official pages. Parking is free for about 100 cars between Michi-no-Eki Daiei and the museum; the lot in front is bus-only, and the Beika shopping street parking is partly unavailable during construction from May 18, 2026. From JR Conan Station (Yura Station) it is about 20 minutes on foot or 5 minutes by taxi; buses on the Nihon Kotsu Kita-jo line and Hinomaru Bus Akasaki line also serve the museum and station stops, and winter road conditions should be checked on Tottori Yukimichi Navi.",
+      "parking": "Free parking for about 100 cars between Michi-no-Eki Daiei and the museum; the museum-front lot is bus-only, and Beika shopping street parking is partly unavailable during construction from May 18, 2026.",
+      "openingHours": "09:30–17:30 (last entry 17:00) for the current building through January 11, 2027; normally open during the year-end/New Year period, with listed 2026 closure days on January 30, February 27, May 29, June 30, August 31, September 30, October 30 and November 30. January 2, 2027 hours are 09:30–16:30 (last entry 16:00). The current building closes permanently on January 11, 2027; a new building is scheduled to open in spring 2027 with hours to be announced."
+    },
+    "ja": {
+      "name": "青山剛昌ふるさと館",
+      "description": "『名探偵コナン』作者・青山剛昌のふるさと北栄町にある漫画博物館。原画展示や創作の秘密、キャラクター展示、ショップなどを楽しめます。現在の館は2027年1月11日までで、2027年春に新館が開館予定です。",
+      "highlights": [
+        "『名探偵コナン』作者・青山剛昌のふるさと北栄町にある漫画博物館",
+        "現在の通常の大人入館料は700円。開館9:30〜17:30（最終入館17:00）、2026年の休館日あり",
+        "現在の館は2027年1月11日で営業終了、2027年春に新館オープン予定。最新の開館時間・料金を確認"
+      ],
+      "notes": "公式のご利用案内では、現在の館の開館時間は9:30〜17:30（最終入館17:00）、通常は年末年始も休館なし。2026年の休館日として1月30日、2月27日、5月29日、6月30日、8月31日、9月30日、10月30日、11月30日が案内され、2027年1月2日は9:30〜16:30（最終入館16:00）です。2027年春の新館オープンに伴い、現在の青山剛昌ふるさと館は2027年1月11日（月・祝）で営業終了します。グッズショップ（コナン探偵社ふるさと館店）は2027年1月14日〜2月28日まで営業します。現在の入館料は個人で大人700円、中学生・高校生500円、小学生300円、小学生未満無料。20名以上の団体は大人600円、中高生400円、小学生200円です。障害者手帳等の提示で個人券が半額、付添いの方も障害者1名につき1名分が半額になります。パスポート・在留カード・JR-WEST RAIL PASSの提示で個人券が100円引き、前売券は通年販売、チケット提示で購入当日のみ再入館可能です。新館の開館時間・入館料は確認した公式ページでは未発表です。駐車場は道の駅大栄と当館の間に無料で約100台（当館前はバス専用、米花商店街の駐車場は2026年5月18日からの工事で一部利用不可）。JRコナン駅（由良駅）から徒歩約20分またはタクシー約5分。日本交通バス北条線・日ノ丸バス赤崎線でも駅・館周辺の停留所にアクセスでき、冬季は「とっとり雪みちNavi」等での道路確認が必要です。",
+      "parking": "道の駅大栄と当館の間に無料駐車場が約100台分。当館前はバス専用で、米花商店街の駐車場は2026年5月18日からの新築工事のため一部利用できません。",
+      "openingHours": "現在の館は2027年1月11日まで9:30〜17:30（最終入館17:00）。通常は年末年始も営業し、2026年の休館日は1月30日・2月27日・5月29日・6月30日・8月31日・9月30日・10月30日・11月30日。2027年1月2日は9:30〜16:30（最終入館16:00）。現在の館は2027年1月11日で営業終了し、2027年春に新館が開館予定（開館時間は未発表）。"
+    }
+  },
+  "officialWebsite": "https://www.gamf.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Gosho-Aoyama_Manga-Factory_Outside.jpg/1280px-Gosho-Aoyama_Manga-Factory_Outside.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Gosho-Aoyama_Manga-Factory_Outside.jpg/1280px-Gosho-Aoyama_Manga-Factory_Outside.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "MaedaAkihiko, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gosho-Aoyama_Manga-Factory_Outside.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the exhibition rooms, character displays and shop; 1–2 hours."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Museum gallery walking plus the 20-minute station approach on foot if not using a bus or taxi."
+  },
+  "indoorPercent": 100,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 9,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Entirely indoor museum with short walks inside; rain and heat do not affect the galleries."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.4,
+    "couple": 7.9,
+    "summer": 8.5,
+    "winter": 8.2,
+    "rain": 8.9,
+    "food": 7.3,
+    "photography": 8.8,
+    "relaxation": 8,
+    "value": 8.8,
+    "uniqueness": 9.1,
+    "family": 8.9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.2,
+    "summer": 8.4,
+    "autumn": 8.5,
+    "winter": 8.2
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor manga museum normally open year-round; the current building closes after January 11, 2027 and a new building is planned for spring 2027."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "price_variable_by_date",
+    "cost": {
+      "kind": "bounded",
+      "min": 700,
+      "max": 700
+    },
+    "scope": "general_entry",
+    "basis": "Official museum guide lists current ordinary individual adult admission at ¥700 (junior high/high school ¥500, elementary ¥300, preschoolers free; groups of 20+ adult ¥600). Disability and passport/residence-card/JR-WEST RAIL PASS discounts, advance tickets and event fees are separate. The current building closes permanently on 2027-01-11 and a new building is scheduled to open in spring 2027; its admission and hours were not yet published on the reviewed official pages, so the bounded ¥700-¥700 figure preserves the current published ordinary adult rate and is reviewed monthly rather than treated as a year-round flat fee.",
+    "sourceUrls": ["https://www.gamf.jp/42.html", "https://www.gamf.jp/"],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 1
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "The official access page says JR Conan Station (Yura Station) to the museum is about 20 minutes on foot or about 5 minutes by taxi (コナン駅（JR由良駅）からは徒歩約20分またはタクシー5分); local buses on the Nihon Kotsu Kita-jo line and Hinomaru Bus Akasaki line also serve museum/station stops, but walking is a complete no-fare station-to-museum leg.",
+    "walkingMinutes": 20,
+    "sourceUrls": ["https://www.gamf.jp/1959.html"],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "yonago",
+      "mizuki-shigeru-road",
+      "kurayoshi",
+      "tottori-nijisseiki-pear-museum",
+      "daisen-ji-temple-approach"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-526: added the Gosho Aoyama Manga Factory in Hokuei with verified current hours and 2026 closure days, the January 11, 2027 current-building closure and spring 2027 new-building notice, current adult ¥700 admission modeled as a date-limited monthly-reviewed price, walking access and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.gamf.jp/",
+        "title": "Gosho Aoyama Manga Factory official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.gamf.jp/42.html",
+        "title": "Museum guide: hours, closure days, fares and new-building notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.gamf.jp/1959.html",
+        "title": "Museum access: train, bus, car and winter road links",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E5%B1%B1%E5%89%9B%E6%98%8C%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8",
+        "title": "Japanese Wikipedia: 青山剛昌ふるさと館",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Gosho-Aoyama_Manga-Factory_Outside.jpg",
+        "title": "Wikimedia Commons: Gosho Aoyama Manga Factory exterior",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=35.498182&mlon=133.761922#map=17/35.498182/133.761922",
+        "title": "OpenStreetMap coordinates: 35.498182, 133.761922",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.gamf.jp/",
+          "title": "Museum official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E5%B1%B1%E5%89%9B%E6%98%8C%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8",
+          "title": "Japanese Wikipedia: 青山剛昌ふるさと館",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.gamf.jp/42.html",
+          "title": "Museum guide: hours, closures, admission, parking and building transition",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.gamf.jp/1959.html",
+          "title": "Museum access",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.gamf.jp/42.html",
+          "title": "Museum guide: hours, closure days and building closure",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.gamf.jp/42.html",
+          "title": "Museum guide: admission fees and discounts",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.gamf.jp/42.html",
+          "title": "Official address: 北栄町由良宿1414",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=35.498182&mlon=133.761922#map=17/35.498182/133.761922",
+          "title": "OpenStreetMap: Gosho Aoyama Manga Factory coordinates",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.gamf.jp/1959.html",
+          "title": "Museum access: walking and taxi times from JR Conan Station",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}
