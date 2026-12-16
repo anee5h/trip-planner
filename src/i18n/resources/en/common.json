@@ -333,6 +333,7 @@
     "continueWithLine": "Log in with LINE",
     "linkExistingLine": "Already have a Meguruto account? Sign in with your usual method, then connect LINE in Settings.",
     "lineAccountCreationNotice": "If this LINE account is not already connected to a Meguruto account, continuing will create a new Meguruto account.",
+    "lineWebLogin": "Safari opened? Continue with LINE email and password instead",
     "lineAccountCreationContinue": "I understand — continue with LINE",
     "lineAccountCreationCancel": "Go back",
     "sendMagicLink": "Email me a sign-in link",

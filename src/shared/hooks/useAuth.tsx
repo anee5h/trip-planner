@@ -139,22 +139,17 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     provider: Provider,
     phase: string,
     redirectTo = new URL("/", window.location.origin).href,
+    queryParams?: Record<string, string>,
   ) => {
     if (!supabase) {
       return { data: { provider, url: null }, error: unconfiguredAuthError() };
     }
     await restoreIssuedPersistenceHandoff();
-    // LINE app auto-login can return to Safari, outside the iOS
-    // Home Screen app's session storage.
-    const useLineWebLogin =
-      provider === LINE_AUTH_PROVIDER &&
-      "standalone" in navigator &&
-      navigator.standalone === true;
     const result = await supabase.auth.signInWithOAuth({
       provider,
       options: {
         redirectTo,
-        ...(useLineWebLogin && { queryParams: { disable_auto_login: "true" } }),
+        ...(queryParams && { queryParams }),
       },
     });
     if (result.error) reportAuthFailureIfOperational(result.error, phase);
@@ -167,11 +162,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const signInWithTwitter = () =>
     signInWithOAuthProvider("twitter", "oauth-twitter");
 
-  const signInWithLine = () =>
+  const signInWithLine = (method?: "web") =>
     signInWithOAuthProvider(
       LINE_AUTH_PROVIDER,
       "oauth-line",
       authHomeRedirect(window.location),
+      method === "web" ? { disable_auto_login: "true" } : undefined,
     );
 
   const sendMagicLink = async (
