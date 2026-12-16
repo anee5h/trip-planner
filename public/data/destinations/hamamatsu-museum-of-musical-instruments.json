@@ -1,0 +1,285 @@
+{
+  "id": "hamamatsu-museum-of-musical-instruments",
+  "name": "Hamamatsu Museum of Musical Instruments",
+  "nameJa": "浜松市楽器博物館",
+  "aliases": [
+    "Hamamatsu Museum of Musical Instruments",
+    "浜松市楽器博物館",
+    "浜松楽器博物館",
+    "楽器博物館"
+  ],
+  "prefecture": "Shizuoka",
+  "region": "Chubu",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Shizuoka:hamamatsu",
+  "coordinates": {
+    "lat": 34.706612,
+    "lng": 137.738519
+  },
+  "categories": ["Museum", "Music", "Culture", "Family", "Rain-friendly"],
+  "tags": [
+    "Hamamatsu Museum of Musical Instruments",
+    "浜松市楽器博物館",
+    "Hamamatsu",
+    "Shizuoka",
+    "Music",
+    "Museum"
+  ],
+  "description": "Japan's first municipal musical instrument museum, displaying instruments and materials from around the world in Hamamatsu, the city of music.",
+  "highlights": [
+    "Global collection of musical instruments",
+    "Listening and culture exhibits",
+    "10 minutes on foot from Hamamatsu Station"
+  ],
+  "notes": "Open 09:30–17:00; closed the 2nd and 4th Wednesdays (the next day if a national holiday), year-end/New Year and maintenance days. Adult admission ¥800, high school ¥400, junior high and younger free. No museum parking; use paid parking nearby.",
+  "notesJa": "開館時間は9:30〜17:00。毎月第2・4水曜日（祝日の場合は翌日）、年末年始、施設点検日等は休館。観覧料は大人800円、高校生400円、中学生以下無料です。専用駐車場はなく、近隣の有料駐車場をご利用ください。",
+  "parking": "No museum parking. Use paid nearby parking (Act City and station-area lots); nearby monthly parking is prohibited.",
+  "parkingJa": "博物館専用駐車場はありません。アクトシティや駅周辺の有料駐車場をご利用ください。周辺の月極駐車場への駐車は禁止されています。",
+  "openingHours": "09:30–17:00. Closed the 2nd and 4th Wednesdays (next day if a national holiday), year-end/New Year and maintenance days.",
+  "openingHoursJa": "9:30〜17:00。第2・4水曜日（祝日の場合は翌日）、年末年始、施設点検日等は休館。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.gakkihaku.jp/guide/"
+  },
+  "content": {
+    "en": {
+      "name": "Hamamatsu Museum of Musical Instruments",
+      "description": "Japan's first municipal musical instrument museum, displaying instruments and materials from around the world in Hamamatsu, the city of music.",
+      "highlights": [
+        "Global collection of musical instruments",
+        "Listening and culture exhibits",
+        "10 minutes on foot from Hamamatsu Station"
+      ],
+      "notes": "Open 09:30–17:00; closed the 2nd and 4th Wednesdays (the next day if a national holiday), year-end/New Year and maintenance days. Adult admission ¥800, high school ¥400, junior high and younger free. No museum parking; use paid parking nearby.",
+      "parking": "No museum parking. Use paid nearby parking (Act City and station-area lots); nearby monthly parking is prohibited.",
+      "openingHours": "09:30–17:00. Closed the 2nd and 4th Wednesdays (next day if a national holiday), year-end/New Year and maintenance days."
+    },
+    "ja": {
+      "name": "浜松市楽器博物館",
+      "description": "浜松市にある日本初の公立楽器博物館。世界の楽器や資料を展示し、音楽のまち浜松を体感できます。",
+      "highlights": [
+        "世界の楽器コレクション",
+        "映像・音声で学ぶ展示",
+        "浜松駅北口から徒歩約10分"
+      ],
+      "notes": "開館時間は9:30〜17:00。毎月第2・4水曜日（祝日の場合は翌日）、年末年始、施設点検日等は休館。観覧料は大人800円、高校生400円、中学生以下無料です。専用駐車場はなく、近隣の有料駐車場をご利用ください。",
+      "parking": "博物館専用駐車場はありません。アクトシティや駅周辺の有料駐車場をご利用ください。周辺の月極駐車場への駐車は禁止されています。",
+      "openingHours": "9:30〜17:00。第2・4水曜日（祝日の場合は翌日）、年末年始、施設点検日等は休館。"
+    }
+  },
+  "officialWebsite": "https://www.gakkihaku.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Hamamatsu_Museum_of_Musical_Instruments_01.JPG/1920px-Hamamatsu_Museum_of_Musical_Instruments_01.JPG",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "attribution": "Abasaa, Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamamatsu_Museum_of_Musical_Instruments_01.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 2.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the permanent collection and a temporary exhibition."
+  },
+  "walkingMin": 20,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for the permanent collection and a temporary exhibition."
+  },
+  "indoorPercent": 95,
+  "comfort": {
+    "heatTolerance": 9,
+    "rainFriendly": 10,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for an indoor museum visit with seating and nearby station facilities."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.2,
+    "couple": 8.3,
+    "summer": 8,
+    "winter": 8,
+    "rain": 8.5,
+    "food": 4.8,
+    "photography": 7.2,
+    "relaxation": 7.5,
+    "value": 8.5,
+    "uniqueness": 8.6
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8,
+    "summer": 8,
+    "autumn": 8,
+    "winter": 8
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor museum with year-round exhibits; no strong seasonal dependency."
+  },
+  "status": "published",
+  "addedAt": "2026-12-16",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 800,
+      "max": 800
+    },
+    "scope": "general_entry",
+    "basis": "Official Hamamatsu Museum of Musical Instruments guide: individual adult admission ¥800; high school ¥400; junior high school and younger free. Group and special-exhibition tickets are separate.",
+    "sourceUrls": ["https://www.gakkihaku.jp/guide/"],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official museum access page: about 10 minutes on foot from the north exit of JR Hamamatsu Station.",
+    "walkingMinutes": 10,
+    "sourceUrls": ["https://www.gakkihaku.jp/access/"],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "hamamatsu-city",
+    "nearbyDestinationIds": ["hamamatsu-city", "lake-hamanako"]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-16",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-16",
+    "freshness": "current",
+    "changeSummary": "KAI-516: added Hamamatsu Museum of Musical Instruments as a Hamamatsu child with verified hours, admission, walking access and parking notes.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.gakkihaku.jp/",
+        "title": "Hamamatsu Museum of Musical Instruments official site",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.gakkihaku.jp/guide/",
+        "title": "Hamamatsu Museum of Musical Instruments guide: hours and admission",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.gakkihaku.jp/access/",
+        "title": "Hamamatsu Museum of Musical Instruments access guide",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.gakkihaku.jp/en/",
+        "title": "Hamamatsu Museum of Musical Instruments English site",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.wikidata.org/wiki/Q109727582",
+        "title": "Wikidata: Hamamatsu Museum of Musical Instruments coordinates",
+        "accessedAt": "2026-12-16"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.gakkihaku.jp/en/",
+          "title": "Hamamatsu Museum of Musical Instruments English site",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.gakkihaku.jp/guide/",
+          "title": "Hamamatsu Museum of Musical Instruments guide: hours and admission",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://www.gakkihaku.jp/access/",
+          "title": "Hamamatsu Museum of Musical Instruments access guide",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.gakkihaku.jp/guide/",
+          "title": "Hamamatsu Museum of Musical Instruments guide: hours and admission",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.gakkihaku.jp/guide/",
+          "title": "Hamamatsu Museum of Musical Instruments guide: hours and admission",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://www.wikidata.org/wiki/Q109727582",
+          "title": "Wikidata: Hamamatsu Museum of Musical Instruments coordinates",
+          "accessedAt": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

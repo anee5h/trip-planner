@@ -1,0 +1,287 @@
+{
+  "id": "shuzenji-onsen",
+  "name": "Shuzenji Onsen District",
+  "nameJa": "修善寺温泉",
+  "aliases": ["修善寺温泉", "Shuzenji Onsen", "Shuzenji Spa"],
+  "prefecture": "Shizuoka",
+  "region": "Chubu",
+  "kind": "onsen",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Shizuoka:izu",
+  "coordinates": {
+    "lat": 34.970472,
+    "lng": 138.927528
+  },
+  "categories": ["Hot Springs", "Onsen", "Culture", "History", "Walking"],
+  "tags": [
+    "Shuzenji Onsen",
+    "修善寺温泉",
+    "Izu",
+    "Shizuoka",
+    "Hot Spring",
+    "Tokko-no-Yu",
+    "Hakoyu"
+  ],
+  "description": "A riverside hot-spring district in Izu City, centred on the Katsura River, Tokko-no-Yu and Shuzenji Temple.",
+  "highlights": [
+    "Tokko-no-Yu and riverside footbaths",
+    "Katsura River and Shuzenji Temple",
+    "Hakoyu public bath and the onsen lanes"
+  ],
+  "notes": "The district centres on the Katsura River, Tokko-no-Yu and Shuzenji Temple. From Shuzenji Station, buses reach the onsen in about 10 minutes (taxi about 10 minutes). Hakoyu is a paid public bath (adult ¥700, child ¥400; the adult price is scheduled to become ¥800 from April 2027). Check the official site for temporary closures.",
+  "notesJa": "桂川沿いに独鈷の湯や修禅寺が並びます。修善寺駅から修善寺温泉行きバスで約10分（タクシー約10分）。筥湯は有料の外湯で、大人700円・子ども400円（伊豆市の条例改定により2027年4月から大人800円予定）です。臨時休業は公式サイトでご確認ください。",
+  "openingHours": "The onsen district streets are open to walk. Check the official site for individual bath and facility hours.",
+  "openingHoursJa": "温泉街の散策は自由です。各浴場・施設の営業時間は公式サイトでご確認ください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.shuzenji-kankou.com/spa.html"
+  },
+  "content": {
+    "en": {
+      "name": "Shuzenji Onsen District",
+      "description": "A riverside hot-spring district in Izu City, centred on the Katsura River, Tokko-no-Yu and Shuzenji Temple.",
+      "highlights": [
+        "Tokko-no-Yu and riverside footbaths",
+        "Katsura River and Shuzenji Temple",
+        "Hakoyu public bath and the onsen lanes"
+      ],
+      "notes": "The district centres on the Katsura River, Tokko-no-Yu and Shuzenji Temple. From Shuzenji Station, buses reach the onsen in about 10 minutes (taxi about 10 minutes). Hakoyu is a paid public bath (adult ¥700, child ¥400; the adult price is scheduled to become ¥800 from April 2027). Check the official site for temporary closures.",
+      "openingHours": "The onsen district streets are open to walk. Check the official site for individual bath and facility hours."
+    },
+    "ja": {
+      "name": "修善寺温泉",
+      "description": "伊豆市修善寺にある温泉街。桂川沿いに独鈷の湯や修禅寺が並び、温泉情緒を楽しめます。",
+      "highlights": [
+        "独鈷の湯と川沿いの足湯",
+        "桂川と修禅寺",
+        "筥湯と温泉街の散策"
+      ],
+      "notes": "桂川沿いに独鈷の湯や修禅寺が並びます。修善寺駅から修善寺温泉行きバスで約10分（タクシー約10分）。筥湯は有料の外湯で、大人700円・子ども400円（伊豆市の条例改定により2027年4月から大人800円予定）です。臨時休業は公式サイトでご確認ください。",
+      "openingHours": "温泉街の散策は自由です。各浴場・施設の営業時間は公式サイトでご確認ください。"
+    }
+  },
+  "officialWebsite": "https://www.shuzenji-kankou.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/181124_Shuzenji_Onsen_Izu_Shizuoka_pref_Japan01s3.jpg/1920px-181124_Shuzenji_Onsen_Izu_Shizuoka_pref_Japan01s3.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "663highland, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:181124_Shuzenji_Onsen_Izu_Shizuoka_pref_Japan01s3.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 2,
+    "max": 4
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for walking the onsen lanes, visiting Shuzenji Temple and taking one public bath."
+  },
+  "walkingMin": 70,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking the onsen lanes, visiting Shuzenji Temple and taking one public bath."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 4,
+    "walkingIntensity": 4
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for a riverside town walk with some indoor baths and shops."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "medium",
+  "ratings": {
+    "overall": 8.3,
+    "couple": 8.7,
+    "summer": 7.9,
+    "winter": 8.1,
+    "rain": 5.4,
+    "food": 7.6,
+    "photography": 7.9,
+    "relaxation": 9.1,
+    "value": 8.4,
+    "uniqueness": 8.2
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.4,
+    "summer": 7.4,
+    "autumn": 9,
+    "winter": 8.1
+  },
+  "bestMonths": [3, 4, 11, 12],
+  "bestSeason": "Autumn & Winter",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial preference for autumn foliage and winter hot-spring walks; the official site highlights seasonal walks."
+  },
+  "status": "published",
+  "addedAt": "2026-12-16",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "The official Shuzenji Onsen guide describes the hot-spring district as an open town area with free footbaths and paid public baths. Hakoyu is an optional paid component: adult ¥700, child ¥400, with the adult price scheduled to become ¥800 from April 2027. Optional lodging, meals and purchases are excluded.",
+    "sourceUrls": [
+      "https://www.shuzenji-kankou.com/",
+      "https://www.shuzenji-kankou.com/spa.html"
+    ],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Hakoyu public bath (adult)",
+        "price": 700,
+        "sourceUrl": "https://www.shuzenji-kankou.com/spa.html"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "other",
+    "detail": "From Shuzenji Station, the Shuzenji Onsen-bound bus takes about 10 minutes (taxi about 10 minutes); the bus fare is not stored here."
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "izu",
+      "jogasaki-coast-kadowaki",
+      "ito-city",
+      "atami-city"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-16",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-16",
+    "freshness": "current",
+    "changeSummary": "KAI-516: added Shuzenji Onsen District as an Izu City standalone onsen area with official hours, bath pricing and access notes.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.shuzenji-kankou.com/",
+        "title": "Shuzenji Onsen official tourism site",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.shuzenji-kankou.com/spa.html",
+        "title": "Shuzenji Onsen official guide: baths and footbaths",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.shuzenji-kankou.com/access2.html",
+        "title": "Shuzenji Onsen official access guide",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BF%AE%E5%96%84%E5%AF%BA%E6%B8%A9%E6%B3%89",
+        "title": "Japanese Wikipedia: 修善寺温泉",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.wikidata.org/wiki/Q11386312",
+        "title": "Wikidata: Shuzenji Onsen coordinates",
+        "accessedAt": "2026-12-16"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.shuzenji-kankou.com/",
+          "title": "Shuzenji Onsen official tourism site",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.shuzenji-kankou.com/spa.html",
+          "title": "Shuzenji Onsen official guide: baths and footbaths",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://www.shuzenji-kankou.com/access2.html",
+          "title": "Shuzenji Onsen official access guide",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.shuzenji-kankou.com/spa.html",
+          "title": "Shuzenji Onsen official guide: baths and footbaths",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.shuzenji-kankou.com/spa.html",
+          "title": "Shuzenji Onsen official guide: baths and footbaths",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://www.wikidata.org/wiki/Q11386312",
+          "title": "Wikidata: Shuzenji Onsen coordinates",
+          "accessedAt": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

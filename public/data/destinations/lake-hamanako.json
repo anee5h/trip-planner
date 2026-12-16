@@ -51,7 +51,11 @@
   },
   "collections": [],
   "relationships": {
-    "parentDestinationId": "hamamatsu-city"
+    "parentDestinationId": "hamamatsu-city",
+    "nearbyDestinationIds": [
+      "hamamatsu-museum-of-musical-instruments",
+      "hamamatsu-city"
+    ]
   },
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Lake_Hamana_Aerial_photograph.2006.jpg/1280px-Lake_Hamana_Aerial_photograph.2006.jpg",
   "weatherDependence": "moderate",

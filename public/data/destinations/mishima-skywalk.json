@@ -1,0 +1,298 @@
+{
+  "id": "mishima-skywalk",
+  "name": "Mishima Skywalk",
+  "nameJa": "三島スカイウォーク",
+  "aliases": [
+    "箱根西麓・三島大吊橋",
+    "Mishima Skywalk",
+    "三島大吊橋",
+    "Hakone Seiroku Mishima Suspension Bridge"
+  ],
+  "prefecture": "Shizuoka",
+  "region": "Chubu",
+  "kind": "viewpoint",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "notable",
+  "municipalityId": "Shizuoka:mishima",
+  "coordinates": {
+    "lat": 35.15227778,
+    "lng": 138.98063889
+  },
+  "categories": ["Viewpoint", "Bridge", "Nature", "Family", "Photography"],
+  "tags": [
+    "Mishima Skywalk",
+    "三島スカイウォーク",
+    "Mishima",
+    "Shizuoka",
+    "Suspension Bridge",
+    "Mount Fuji"
+  ],
+  "description": "A 400-metre pedestrian suspension bridge in Mishima with Mount Fuji and Suruga Bay views.",
+  "highlights": [
+    "400-metre pedestrian suspension bridge",
+    "Mount Fuji and Suruga Bay viewpoints",
+    "On-site shops and activities"
+  ],
+  "notes": "Open 09:00–17:00, generally year-round, with weather and event changes. Bridge admission uses dynamic pricing: adults from ¥1,100, junior/senior high students from ¥500, elementary students from ¥200; activities cost extra. Take a Tokai Bus from Mishima Station (see the official access page for timetables) or drive; on-site parking is available.",
+  "notesJa": "営業時間は9:00〜17:00（年中無休、イベント・天候等で変更あり）。吊橋入場料は変動価格制で、大人1,100円〜、中高生500円〜、小学生200円〜。施設内のアクティビティは別料金です。三島駅から東海バス（時刻表は公式アクセスページ参照）または車で。駐車場があります。",
+  "parking": "On-site parking available; check the official access page for current fees and capacity.",
+  "parkingJa": "駐車場あり。料金・収容台数は公式アクセスページでご確認ください。",
+  "openingHours": "09:00–17:00, generally open year-round; hours may change for events or weather.",
+  "openingHoursJa": "9:00〜17:00（年中無休、イベントや天候により変更あり）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://mishima-skywalk.jp/guide/"
+  },
+  "content": {
+    "en": {
+      "name": "Mishima Skywalk",
+      "description": "A 400-metre pedestrian suspension bridge in Mishima with Mount Fuji and Suruga Bay views.",
+      "highlights": [
+        "400-metre pedestrian suspension bridge",
+        "Mount Fuji and Suruga Bay viewpoints",
+        "On-site shops and activities"
+      ],
+      "notes": "Open 09:00–17:00, generally year-round, with weather and event changes. Bridge admission uses dynamic pricing: adults from ¥1,100, junior/senior high students from ¥500, elementary students from ¥200; activities cost extra. Take a Tokai Bus from Mishima Station (see the official access page for timetables) or drive; on-site parking is available.",
+      "parking": "On-site parking available; check the official access page for current fees and capacity.",
+      "openingHours": "09:00–17:00, generally open year-round; hours may change for events or weather."
+    },
+    "ja": {
+      "name": "三島スカイウォーク",
+      "description": "三島市にある全長400mの人道吊り橋。橋上から富士山や駿河湾を望めます。",
+      "highlights": [
+        "全長400mの人道吊り橋",
+        "富士山と駿河湾の眺望",
+        "ショップやアクティビティ"
+      ],
+      "notes": "営業時間は9:00〜17:00（年中無休、イベント・天候等で変更あり）。吊橋入場料は変動価格制で、大人1,100円〜、中高生500円〜、小学生200円〜。施設内のアクティビティは別料金です。三島駅から東海バス（時刻表は公式アクセスページ参照）または車で。駐車場があります。",
+      "parking": "駐車場あり。料金・収容台数は公式アクセスページでご確認ください。",
+      "openingHours": "9:00〜17:00（年中無休、イベントや天候により変更あり）。"
+    }
+  },
+  "officialWebsite": "https://mishima-skywalk.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Mishima_sky_walk.jpg/1920px-Mishima_sky_walk.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "attribution": "くろふね, CC BY 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mishima_sky_walk.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for crossing the bridge, viewpoints and a short stop at the on-site facilities."
+  },
+  "walkingMin": 50,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for crossing the bridge, viewpoints and a short stop at the on-site facilities."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 5,
+    "rainFriendly": 2,
+    "walkingIntensity": 5
+  },
+  "comfortMetadata": {
+    "method": "model",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "derived from indoorPercent=15, kind='viewpoint', walkingMin=50"
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "medium",
+  "ratings": {
+    "overall": 8.1,
+    "couple": 8.3,
+    "summer": 8,
+    "winter": 8.2,
+    "rain": 4.2,
+    "food": 4.8,
+    "photography": 9.1,
+    "relaxation": 7.7,
+    "value": 7.8,
+    "uniqueness": 8.6
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.1,
+    "summer": 8.2,
+    "autumn": 8.2,
+    "winter": 8.8
+  },
+  "bestMonths": [1, 2, 4, 11, 12],
+  "bestSeason": "Spring & Winter",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial preference for clear Mount Fuji views in winter and mild spring weather."
+  },
+  "status": "published",
+  "addedAt": "2026-12-16",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "price_variable_by_date",
+    "cost": {
+      "kind": "open_ended",
+      "from": 1100
+    },
+    "scope": "general_entry",
+    "basis": "Official Mishima Skywalk hours/price page: the bridge uses date-variable pricing, with adult admission from ¥1,100, junior/senior high from ¥500 and elementary from ¥200; no upper bound is published for the ordinary adult ticket. Activities and other facilities are separate.",
+    "sourceUrls": [
+      "https://mishima-skywalk.jp/information/",
+      "https://mishima-skywalk.jp/guide/"
+    ],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "other",
+    "detail": "Take the Tokai Bus from Mishima Station toward Mishima Skywalk (see the official access page for timetables) or a taxi; the exact bus fare and travel time are not stored here."
+  },
+  "relationships": {
+    "nearbyDestinationIds": ["gotemba-city", "numazu-city", "atami-city"]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-16",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-16",
+    "freshness": "current",
+    "changeSummary": "KAI-516: added Mishima Skywalk as a Mishima standalone sight with verified hours, variable admission range and access notes.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://mishima-skywalk.jp/",
+        "title": "Mishima Skywalk official site",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://mishima-skywalk.jp/information/",
+        "title": "Mishima Skywalk information: hours and prices",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://mishima-skywalk.jp/guide/",
+        "title": "Mishima Skywalk guide: hours and prices",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://mishima-skywalk.jp/access/",
+        "title": "Mishima Skywalk access guide",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.wikidata.org/wiki/Q22119967",
+        "title": "Wikidata: Mishima Skywalk coordinates",
+        "accessedAt": "2026-12-16"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://mishima-skywalk.jp/guide/",
+          "title": "Mishima Skywalk guide: hours and prices",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://mishima-skywalk.jp/information/",
+          "title": "Mishima Skywalk information: hours and prices",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://mishima-skywalk.jp/access/",
+          "title": "Mishima Skywalk access guide",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://mishima-skywalk.jp/guide/",
+          "title": "Mishima Skywalk guide: hours and prices",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://mishima-skywalk.jp/information/",
+          "title": "Mishima Skywalk information: hours and prices",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://mishima-skywalk.jp/guide/",
+          "title": "Mishima Skywalk guide: hours and prices",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://www.wikidata.org/wiki/Q22119967",
+          "title": "Wikidata: Mishima Skywalk coordinates",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "comfort": [
+        {
+          "type": "calculated",
+          "url": "catalogue-model://kai-89",
+          "title": "comfort-model-v1; derived from indoorPercent=15, kind='viewpoint', walkingMin=50",
+          "accessedAt": "2026-08-14"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 6.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

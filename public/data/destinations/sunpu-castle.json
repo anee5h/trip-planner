@@ -65,7 +65,10 @@
       "sortOrder": 66
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "parentDestinationId": "shizuoka-city",
+    "nearbyDestinationIds": ["miho-no-matsubara", "shizuoka-city"]
+  },
   "content": {
     "en": {
       "name": "Sunpu Castle",

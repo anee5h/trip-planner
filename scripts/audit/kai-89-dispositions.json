@@ -1043,6 +1043,26 @@
       "category": "B",
       "action": "confidence-gated",
       "reason": "KAI-515 reviewed Aoshima, Kawachi and Kitaguchi. The shaded shrine approach still involves outdoor walking in rain. Keep the estimate low confidence."
+    },
+    "season:de5567e0bff9": {
+      "category": "A",
+      "action": "legitimate",
+      "reason": "KAI-516 reviewed year-round indoor Shizuoka additions (Hamamatsu Museum, Mt. Fuji World Heritage Centre, Numazu Deep Sea Aquarium) alongside Akihabara. The neutral 8/8/8/8 all-month vector records year-round availability rather than a seasonal claim."
+    },
+    "comfort:0d2ed3dd30bd": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-516 reviewed Shuzenji Onsen and Oigawa Railway alongside existing outdoor and onsen records. The shared 7/4/4 vector is an editorial comfort estimate only; keep it low confidence."
+    },
+    "comfort:5a192b8e2a09": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-516 reviewed Mt. Fuji World Heritage Centre and Numazu Deep Sea Aquarium as indoor, rain-friendly visits alongside existing indoor onsen records. Keep the editorial estimate low confidence."
+    },
+    "comfort:726c004eb8a6": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-516 reviewed Numazu Port Market Area as a compact dining street with some indoor shelter alongside existing records. Keep the low-confidence editorial comfort estimate."
     }
   }
 }

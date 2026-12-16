@@ -1,0 +1,291 @@
+{
+  "id": "numazu-deep-sea-aquarium",
+  "name": "Numazu Deep Sea Aquarium",
+  "nameJa": "沼津港深海水族館",
+  "aliases": [
+    "沼津港深海水族館 シーラカンス・ミュージアム",
+    "Numazu Deep Sea Aquarium",
+    "シーラカンス・ミュージアム"
+  ],
+  "prefecture": "Shizuoka",
+  "region": "Chubu",
+  "kind": "aquarium",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Shizuoka:numazu",
+  "coordinates": {
+    "lat": 35.08397222,
+    "lng": 138.85816667
+  },
+  "categories": [
+    "Aquarium",
+    "Family",
+    "Marine Life",
+    "Museum",
+    "Rain-friendly"
+  ],
+  "tags": [
+    "Numazu Deep Sea Aquarium",
+    "沼津港深海水族館",
+    "Numazu",
+    "Shizuoka",
+    "Aquarium",
+    "Coelacanth",
+    "Suruga Bay"
+  ],
+  "description": "A deep-sea aquarium by Numazu Port, showing Suruga Bay creatures and a frozen coelacanth specimen.",
+  "highlights": [
+    "Deep-sea creatures of Suruga Bay",
+    "Frozen coelacanth specimen",
+    "Port-area location beside Numazu Port market"
+  ],
+  "notes": "Open 10:00–18:00 (last admission 17:30) at the time of review; seasonal and maintenance changes are posted on the official site. Adult admission is ¥2,200 (high school and older), child ¥1,200 (elementary/junior high), infant 4+ ¥600. From Numazu Station south exit, buses reach Numazu Port in about 15 minutes. There is no dedicated aquarium parking; use nearby paid lots.",
+  "notesJa": "確認時の営業時間は10:00〜18:00（最終入館17:30）。季節やメンテナンスによる変更は公式サイトで案内されます。入場料は大人（高校生以上）2,200円、こども（小・中学生）1,200円、幼児（4歳以上）600円。JR沼津駅南口から沼津港までバス約15分。専用駐車場はなく、近隣の有料駐車場をご利用ください。",
+  "parking": "No dedicated aquarium parking. Nearby paid lots serve about 500 cars; aquarium tickets do not include a parking discount.",
+  "parkingJa": "専用駐車場はありません。近隣の有料駐車場（約500台）をご利用ください。水族館の駐車場割引はありません。",
+  "openingHours": "10:00–18:00 (last admission 17:30); hours change seasonally and for maintenance. Check the official site before visiting.",
+  "openingHoursJa": "10:00〜18:00（最終入館17:30）。季節やメンテナンスで変更があります。訪問前に公式サイトをご確認ください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.numazu-deepsea.com/"
+  },
+  "content": {
+    "en": {
+      "name": "Numazu Deep Sea Aquarium",
+      "description": "A deep-sea aquarium by Numazu Port, showing Suruga Bay creatures and a frozen coelacanth specimen.",
+      "highlights": [
+        "Deep-sea creatures of Suruga Bay",
+        "Frozen coelacanth specimen",
+        "Port-area location beside Numazu Port market"
+      ],
+      "notes": "Open 10:00–18:00 (last admission 17:30) at the time of review; seasonal and maintenance changes are posted on the official site. Adult admission is ¥2,200 (high school and older), child ¥1,200 (elementary/junior high), infant 4+ ¥600. From Numazu Station south exit, buses reach Numazu Port in about 15 minutes. There is no dedicated aquarium parking; use nearby paid lots.",
+      "parking": "No dedicated aquarium parking. Nearby paid lots serve about 500 cars; aquarium tickets do not include a parking discount.",
+      "openingHours": "10:00–18:00 (last admission 17:30); hours change seasonally and for maintenance. Check the official site before visiting."
+    },
+    "ja": {
+      "name": "沼津港深海水族館",
+      "description": "沼津港にある深海魚をテーマにした水族館。駿河湾の深海生物や、冷凍標本のシーラカンスを展示します。",
+      "highlights": [
+        "駿河湾の深海生物",
+        "シーラカンスの冷凍標本",
+        "沼津港の飲食店街に隣接"
+      ],
+      "notes": "確認時の営業時間は10:00〜18:00（最終入館17:30）。季節やメンテナンスによる変更は公式サイトで案内されます。入場料は大人（高校生以上）2,200円、こども（小・中学生）1,200円、幼児（4歳以上）600円。JR沼津駅南口から沼津港までバス約15分。専用駐車場はなく、近隣の有料駐車場をご利用ください。",
+      "parking": "専用駐車場はありません。近隣の有料駐車場（約500台）をご利用ください。水族館の駐車場割引はありません。",
+      "openingHours": "10:00〜18:00（最終入館17:30）。季節やメンテナンスで変更があります。訪問前に公式サイトをご確認ください。"
+    }
+  },
+  "officialWebsite": "https://www.numazu-deepsea.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Numazu_Deepblue_Aquarium_20200816_01.jpg/1920px-Numazu_Deepblue_Aquarium_20200816_01.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "先従隗始, CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Numazu_Deepblue_Aquarium_20200816_01.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 2.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the aquarium exhibits and coelacanth display at a relaxed pace."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for the aquarium exhibits and coelacanth display at a relaxed pace."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 9,
+    "rainFriendly": 9,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for an indoor aquarium visit with nearby port dining."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8,
+    "couple": 8.2,
+    "summer": 7.9,
+    "winter": 8,
+    "rain": 8.6,
+    "food": 5.4,
+    "photography": 7.6,
+    "relaxation": 7.4,
+    "value": 7.6,
+    "uniqueness": 8.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8,
+    "summer": 8,
+    "autumn": 8,
+    "winter": 8
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor aquarium with year-round exhibits; seasonal outdoor crowds and port events vary."
+  },
+  "status": "published",
+  "addedAt": "2026-12-16",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 2200,
+      "max": 2200
+    },
+    "scope": "general_entry",
+    "basis": "Official Numazu Deep Sea Aquarium access/fee page: adult (high school and older) ¥2,200; child (elementary/junior high) ¥1,200; infant 4+ ¥600. Senior, disability, group and annual-pass products are separate.",
+    "sourceUrls": ["https://www.numazu-deepsea.com/access/"],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_required_access",
+    "access": "bus",
+    "fare": [200, 200],
+    "fareBasis": "one_way",
+    "coverage": "all_required_access",
+    "sourceUrls": [
+      "https://www.numazu-deepsea.com/access/",
+      "https://numazuminato.com/access"
+    ],
+    "basis": "Official aquarium access page: from Numazu Station south exit, buses reach Numazu Port in about 15 minutes (taxi 5–10 minutes). The official Numazu Minato access page lists the bus fare at ¥200 one-way to Numazu Port.",
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "numazu-city",
+    "nearbyDestinationIds": ["numazu-city", "numazu-port-market"]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-16",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-16",
+    "freshness": "current",
+    "changeSummary": "KAI-516: added Numazu Deep Sea Aquarium as a Numazu child with verified admission, hours, access and nearby market link.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.numazu-deepsea.com/",
+        "title": "Numazu Deep Sea Aquarium official site",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.numazu-deepsea.com/access/",
+        "title": "Numazu Deep Sea Aquarium access and admission page",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B2%BC%E6%B4%A5%E6%B8%AF%E6%B7%B1%E6%B5%B7%E6%B0%B4%E6%97%8F%E9%A4%A8",
+        "title": "Japanese Wikipedia: 沼津港深海水族館",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.wikidata.org/wiki/Q11554537",
+        "title": "Wikidata: Numazu Deep Sea Aquarium coordinates",
+        "accessedAt": "2026-12-16"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.numazu-deepsea.com/",
+          "title": "Numazu Deep Sea Aquarium official site",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.numazu-deepsea.com/",
+          "title": "Numazu Deep Sea Aquarium official site",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://www.numazu-deepsea.com/access/",
+          "title": "Numazu Deep Sea Aquarium access and admission page",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.numazu-deepsea.com/",
+          "title": "Numazu Deep Sea Aquarium official site",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.numazu-deepsea.com/access/",
+          "title": "Numazu Deep Sea Aquarium access and admission page",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://www.wikidata.org/wiki/Q11554537",
+          "title": "Wikidata: Numazu Deep Sea Aquarium coordinates",
+          "accessedAt": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

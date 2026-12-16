@@ -1,0 +1,314 @@
+{
+  "id": "oigawa-railway-steam-train",
+  "name": "Oigawa Railway Steam Train",
+  "nameJa": "大井川鐵道 SL",
+  "aliases": [
+    "大井川鐵道",
+    "大井川本線",
+    "新金谷駅",
+    "Oigawa Railway",
+    "Oigawa Railway SL",
+    "SLかわね路号"
+  ],
+  "prefecture": "Shizuoka",
+  "region": "Chubu",
+  "kind": "station",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Shizuoka:shimada",
+  "coordinates": {
+    "lat": 34.82618333,
+    "lng": 138.137
+  },
+  "categories": ["Railway", "Scenic Ride", "History", "Family", "Experience"],
+  "tags": [
+    "Oigawa Railway",
+    "大井川鐵道",
+    "SL",
+    "新金谷駅",
+    "Shimada",
+    "Shizuoka",
+    "Steam Train",
+    "Thomas"
+  ],
+  "description": "A steam-hauled railway experience on the Oigawa Main Line from Shin-Kanaya Station, following the Oi River valley.",
+  "highlights": [
+    "Steam-hauled trains from Shin-Kanaya Station",
+    "Oi River valley scenery",
+    "Shin-Kanaya SL Centre and station heritage"
+  ],
+  "notes": "Steam services are currently operated as the Thomas and Percy trains on selected dates; check the official calendar and reserve tickets in advance. The 2022 typhoon damage keeps the Kawane-Onsen-Sasamado to Senzu section closed, with substitute buses from Ieyama. From JR Kanaya Station, change to the Oigawa Main Line local train for about 4 minutes to Shin-Kanaya Station. Shin-Kanaya Station parking is ¥1,000 per day for private cars.",
+  "notesJa": "蒸気機関車は現在「きかんしゃトーマス号」「きかんしゃパーシー号」として一部の運行日に運転されています。公式カレンダーと予約方法をご確認ください。2022年の台風被害により川根温泉笹間渡〜千頭間は現在も不通で、家山駅から代行バスに乗り換えが必要です。JR金谷駅から大井川本線普通列車で新金谷駅まで約4分。新金谷駅駐車場はマイカー1日1,000円です。",
+  "parking": "Shin-Kanaya Station parking: ¥1,000 per day for private cars.",
+  "parkingJa": "新金谷駅駐車場：マイカー1日1,000円。",
+  "openingHours": "Shin-Kanaya SL Centre 10:00–17:00. Train operation days and times vary; steam services currently run as Thomas/Percy trains on selected dates. Check the official calendar.",
+  "openingHoursJa": "新金谷SLセンターは10:00〜17:00。列車の運行日・時刻は変動し、蒸気機関車は現在トーマス号・パーシー号として一部日程で運行されています。公式カレンダーをご確認ください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://daitetsu.jp/access"
+  },
+  "content": {
+    "en": {
+      "name": "Oigawa Railway Steam Train",
+      "description": "A steam-hauled railway experience on the Oigawa Main Line from Shin-Kanaya Station, following the Oi River valley.",
+      "highlights": [
+        "Steam-hauled trains from Shin-Kanaya Station",
+        "Oi River valley scenery",
+        "Shin-Kanaya SL Centre and station heritage"
+      ],
+      "notes": "Steam services are currently operated as the Thomas and Percy trains on selected dates; check the official calendar and reserve tickets in advance. The 2022 typhoon damage keeps the Kawane-Onsen-Sasamado to Senzu section closed, with substitute buses from Ieyama. From JR Kanaya Station, change to the Oigawa Main Line local train for about 4 minutes to Shin-Kanaya Station. Shin-Kanaya Station parking is ¥1,000 per day for private cars.",
+      "parking": "Shin-Kanaya Station parking: ¥1,000 per day for private cars.",
+      "openingHours": "Shin-Kanaya SL Centre 10:00–17:00. Train operation days and times vary; steam services currently run as Thomas/Percy trains on selected dates. Check the official calendar."
+    },
+    "ja": {
+      "name": "大井川鐵道 SL",
+      "description": "新金谷駅を起点に大井川沿いを走る大井川鐵道の蒸気機関車体験。懐かしい客車と車窓を楽しめます。",
+      "highlights": [
+        "新金谷駅発の蒸気機関車列車",
+        "大井川沿いの車窓",
+        "新金谷SLセンターと駅舎の見学"
+      ],
+      "notes": "蒸気機関車は現在「きかんしゃトーマス号」「きかんしゃパーシー号」として一部の運行日に運転されています。公式カレンダーと予約方法をご確認ください。2022年の台風被害により川根温泉笹間渡〜千頭間は現在も不通で、家山駅から代行バスに乗り換えが必要です。JR金谷駅から大井川本線普通列車で新金谷駅まで約4分。新金谷駅駐車場はマイカー1日1,000円です。",
+      "parking": "新金谷駅駐車場：マイカー1日1,000円。",
+      "openingHours": "新金谷SLセンターは10:00〜17:00。列車の運行日・時刻は変動し、蒸気機関車は現在トーマス号・パーシー号として一部日程で運行されています。公式カレンダーをご確認ください。"
+    }
+  },
+  "officialWebsite": "https://daitetsu.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Shin-Kanaya_sta.%2CShimada-city%2CJapan.jpg/1920px-Shin-Kanaya_sta.%2CShimada-city%2CJapan.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "katorisi, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shin-Kanaya_sta.,Shimada-city,Japan.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 2,
+    "max": 4
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for a steam-train ride from Shin-Kanaya, station viewing and transfers; actual duration depends on the chosen train and destination."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for a steam-train ride from Shin-Kanaya, station viewing and transfers; actual duration depends on the chosen train and destination."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 4,
+    "walkingIntensity": 4
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for station platforms, vintage carriages and some open-air sightseeing; weather matters."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "medium",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.3,
+    "summer": 8.7,
+    "winter": 8,
+    "rain": 5.8,
+    "food": 6.2,
+    "photography": 8.8,
+    "relaxation": 8.2,
+    "value": 8,
+    "uniqueness": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.8,
+    "summer": 8.8,
+    "autumn": 8.8,
+    "winter": 7.8
+  },
+  "bestMonths": [3, 4, 5, 6, 7, 8, 9, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial preference for spring–autumn steam operating seasons and valley scenery; special winter trains run occasionally."
+  },
+  "status": "published",
+  "addedAt": "2026-12-16",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "price_variable_by_product",
+    "cost": {
+      "kind": "variable"
+    },
+    "scope": "general_entry",
+    "basis": "Official Oigawa Railway fare page lists an Oigawa Main Line 1-Day Free Ticket for SL/EL operating days at ¥4,800 adult and ¥2,400 child, covering ordinary trains and SL/EL standing/empty seats between Kanaya and Kawane-Onsen-Sasamado; reserved seats and other products cost extra. Because ride segment, date and reserved-seat product vary, and steam services currently operate as Thomas/Percy trains on selected dates, no single required fare is stored.",
+    "sourceUrls": ["https://daitetsu.jp/ft_freeticket", "https://daitetsu.jp/"],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "From JR Kanaya Station, transfer to the Oigawa Main Line local train for about 4 minutes to Shin-Kanaya Station; the local fare and the steam-train ticket are not stored in this local-transport fact."
+  },
+  "relationships": {
+    "nearbyDestinationIds": ["shizuoka-city", "fujinomiya-city"]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-16",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-16",
+    "freshness": "current",
+    "changeSummary": "KAI-516: added Oigawa Railway Steam Train as a standalone experience from Shin-Kanaya with current operation caveats, fares and access notes.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://daitetsu.jp/",
+        "title": "Oigawa Railway official site",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://daitetsu.jp/access",
+        "title": "Oigawa Railway access guide",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://daitetsu.jp/ft_freeticket",
+        "title": "Oigawa Railway: discount tickets and fares",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://daitetsu.jp/sl",
+        "title": "Oigawa Railway: SL/EL trains",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://daitetsu.jp/thomas",
+        "title": "Oigawa Railway: Thomas and Percy trains",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E9%87%91%E8%B0%B7%E9%A7%85",
+        "title": "Japanese Wikipedia: 新金谷駅",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.wikidata.org/wiki/Q7497101",
+        "title": "Wikidata: Shin-Kanaya Station coordinates",
+        "accessedAt": "2026-12-16"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://daitetsu.jp/",
+          "title": "Oigawa Railway official site",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://daitetsu.jp/",
+          "title": "Oigawa Railway official site",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://daitetsu.jp/access",
+          "title": "Oigawa Railway access guide",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://daitetsu.jp/thomas",
+          "title": "Oigawa Railway: Thomas and Percy trains",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://daitetsu.jp/access",
+          "title": "Oigawa Railway access guide",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://daitetsu.jp/",
+          "title": "Oigawa Railway official site",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://daitetsu.jp/ft_freeticket",
+          "title": "Oigawa Railway: discount tickets and fares",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://daitetsu.jp/",
+          "title": "Oigawa Railway official site",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://www.wikidata.org/wiki/Q7497101",
+          "title": "Wikidata: Shin-Kanaya Station coordinates",
+          "accessedAt": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

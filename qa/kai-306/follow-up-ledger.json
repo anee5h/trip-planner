@@ -15694,6 +15694,3417 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kai-516-shizuoka",
+      "sequence": 21,
+      "date": "2026-12-16",
+      "title": "KAI-516 add Shizuoka places and repair hub relationships",
+      "baseCommit": "9f50e2fedd5270a0b65758a0e4eb1ccd27b337a9",
+      "pr": {
+        "label": "KAI-516",
+        "status": "Local work",
+        "url": null
+      },
+      "reason": "Add the ten Shizuoka candidates and repair Fujinomiya, Shizuoka, Atami, Ito, Numazu and Hamamatsu Top Sights and nearby links.",
+      "sources": [
+        {
+          "url": "https://miho-no-matsubara.jp/",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://itospa.com/spot/detail_54002.html",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.shuzenji-kankou.com/",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.moaart.or.jp/en/",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://numazuminato.com/",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.numazu-deepsea.com/",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://mishima-skywalk.jp/",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.gakkihaku.jp/",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://mtfuji-whc.jp/en/",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://daitetsu.jp/",
+          "checkedOn": "2026-12-16"
+        }
+      ],
+      "validation": {
+        "automated": [
+          "Catalogue sync regenerated all 1,145 destination detail files, destinations-meta.json, destinations-index.lite.json and destination-relationships.json.",
+          "Full unit suite passed (485 files, 6,815 tests passed, 1 skipped) after count, taxonomy and best-season updates.",
+          "Playwright guest find/detail/save/add-to-trip flows passed 20/20 across desktop and mobile for all ten Shizuoka additions.",
+          "Full local verify passed 18/18, including catalogue CI, build, SEO, budget and Pages Functions checks.",
+          "Image validation verified all 10 changed hero image URLs; KAI-89 audit, model and KAI-306 ledger checks passed."
+        ],
+        "manual": [
+          "Reviewed official Shizuoka operator, city, museum and association pages for identity, coordinates, hours, admission and access; unknown local fares remain explicit.",
+          "Checked hub containment and nearby links so remote Izu, Mishima and Shimada records are not children of the wrong city."
+        ]
+      },
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "1017083e62b8463a7606aa83b5647b5a8907edf3d399553b8b0d7b3a56c55da1",
+      "afterCanonicalSha256": "142134a3daaa71d2961dd4682c9f95b6582947693eb4123b8fd033760eed1fe1",
+      "records": [
+        {
+          "id": "atami-city",
+          "changes": [
+            {
+              "path": ["relationships", "featuredDestinationIds"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["moa-museum-of-art"]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": true,
+              "before": ["nagoya-city", "shirakawa-village", "nagano-city"],
+              "afterPresent": true,
+              "after": ["ito-city", "izu", "numazu-city", "mishima-skywalk"]
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance notable, 0 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance notable, 1 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "fujinomiya-city",
+          "changes": [
+            {
+              "path": ["relationships", "featuredDestinationIds"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": [
+                "shiraito-falls",
+                "mt-fuji-world-heritage-centre-shizuoka"
+              ]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": true,
+              "before": ["nagoya-city", "shirakawa-village", "nagano-city"],
+              "afterPresent": true,
+              "after": ["shizuoka-city", "numazu-city", "gotemba-city"]
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance notable, 0 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance notable, 2 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "gotemba-city",
+          "changes": [
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": true,
+              "before": ["nagoya-city", "shirakawa-village", "nagano-city"],
+              "afterPresent": true,
+              "after": ["fujinomiya-city", "numazu-city", "mishima-skywalk"]
+            }
+          ]
+        },
+        {
+          "id": "hamamatsu-city",
+          "changes": [
+            {
+              "path": ["relationships", "featuredDestinationIds"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": [
+                "hamamatsu-museum-of-musical-instruments",
+                "lake-hamanako"
+              ]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": true,
+              "before": ["nagoya-city", "shirakawa-village", "nagano-city"],
+              "afterPresent": true,
+              "after": ["shizuoka-city", "numazu-city", "fujinomiya-city"]
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance notable, 1 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance notable, 2 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "ito-city",
+          "changes": [
+            {
+              "path": ["relationships", "featuredDestinationIds"],
+              "beforePresent": true,
+              "before": ["izu"],
+              "afterPresent": true,
+              "after": ["jogasaki-coast-kadowaki"]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": true,
+              "before": ["nagoya-city", "shirakawa-village", "nagano-city"],
+              "afterPresent": true,
+              "after": ["atami-city", "izu", "shuzenji-onsen", "numazu-city"]
+            }
+          ]
+        },
+        {
+          "id": "izu",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": true,
+              "before": "ito-city",
+              "afterPresent": false,
+              "after": null,
+              "beforeParentKeys": ["parentDestinationId"],
+              "afterParentKeys": ["nearbyDestinationIds"]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                "ito-city",
+                "atami-city",
+                "shuzenji-onsen",
+                "jogasaki-coast-kadowaki"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lake-hamanako",
+          "changes": [
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                "hamamatsu-museum-of-musical-instruments",
+                "hamamatsu-city"
+              ],
+              "beforeParentKeys": ["parentDestinationId"],
+              "afterParentKeys": ["parentDestinationId", "nearbyDestinationIds"]
+            }
+          ]
+        },
+        {
+          "id": "numazu-city",
+          "changes": [
+            {
+              "path": ["relationships", "featuredDestinationIds"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["numazu-port-market", "numazu-deep-sea-aquarium"]
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance standard, 0 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance standard, 2 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "shizuoka-city",
+          "changes": [
+            {
+              "path": ["relationships", "featuredDestinationIds"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["sunpu-castle", "miho-no-matsubara"]
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance notable, 0 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance notable, 2 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "sunpu-castle",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "shizuoka-city",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId", "nearbyDestinationIds"]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": ["miho-no-matsubara", "shizuoka-city"]
+            }
+          ]
+        },
+        {
+          "id": "shiraito-falls",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "fujinomiya-city",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId", "nearbyDestinationIds"]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                "mt-fuji-world-heritage-centre-shizuoka",
+                "fujinomiya-city"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "miho-no-matsubara",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "miho-no-matsubara",
+                "name": "Miho no Matsubara",
+                "nameJa": "三保の松原",
+                "aliases": [
+                  "三保松原",
+                  "みほのまつばら",
+                  "Miho-no-Matsubara",
+                  "Miho no Matsubara Pine Grove"
+                ],
+                "prefecture": "Shizuoka",
+                "region": "Chubu",
+                "kind": "beach",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Shizuoka:shizuoka",
+                "coordinates": {
+                  "lat": 34.99361111,
+                  "lng": 138.52277778
+                },
+                "categories": [
+                  "Nature",
+                  "Coast",
+                  "World Heritage Site",
+                  "Scenic Spot"
+                ],
+                "tags": [
+                  "Miho no Matsubara",
+                  "三保の松原",
+                  "Shizuoka",
+                  "Shimizu",
+                  "Mount Fuji",
+                  "Pine Grove",
+                  "World Heritage"
+                ],
+                "description": "A pine-lined Pacific shore in Shimizu, where the Hagoromo legend's sacred pine stands against Mount Fuji views.",
+                "highlights": [
+                  "Hagoromo Pine and the sacred pine grove",
+                  "Mount Fuji views across Suruga Bay",
+                  "Mihoshirube visitor centre"
+                ],
+                "notes": "Mihoshirube is open 09:00–16:30 daily with free entry. From JR Shimizu Station, a Miho-bound bus takes about 25 minutes to Miho Matsubara Iriguchi, then about 15 minutes on foot. Free parking for 173 cars is behind Mihoshirube. The pine grove and shore are open to walk; nearby paid facilities are separate.",
+                "notesJa": "「みほしるべ」は9:00〜16:30・年中無休・入館無料。JR清水駅から三保方面行きバスで約25分「三保松原入口」下車、徒歩約15分です。みほしるべ裏手に無料駐車場（173台）があります。松原と海岸は自由に散策でき、周辺の有料施設は別料金です。",
+                "parking": "Free parking: 173 cars behind Mihoshirube; free coach parking nearby (18 large buses and 4 smaller buses).",
+                "parkingJa": "みほしるべ裏手に無料駐車場（普通車173台）、近隣に無料の観光バス駐車場（大型18台・中小型4台）があります。",
+                "openingHours": "Open access along the pine grove and shore. Mihoshirube: 09:00–16:30, open daily (free entry).",
+                "openingHoursJa": "松原と海岸は自由に見学できます。みほしるべは9:00〜16:30・年中無休（入館無料）。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://miho-no-matsubara.jp/faq/"
+                },
+                "content": {
+                  "en": {
+                    "name": "Miho no Matsubara",
+                    "description": "A pine-lined Pacific shore in Shimizu, where the Hagoromo legend's sacred pine stands against Mount Fuji views.",
+                    "highlights": [
+                      "Hagoromo Pine and the sacred pine grove",
+                      "Mount Fuji views across Suruga Bay",
+                      "Mihoshirube visitor centre"
+                    ],
+                    "notes": "Mihoshirube is open 09:00–16:30 daily with free entry. From JR Shimizu Station, a Miho-bound bus takes about 25 minutes to Miho Matsubara Iriguchi, then about 15 minutes on foot. Free parking for 173 cars is behind Mihoshirube. The pine grove and shore are open to walk; nearby paid facilities are separate.",
+                    "parking": "Free parking: 173 cars behind Mihoshirube; free coach parking nearby (18 large buses and 4 smaller buses).",
+                    "openingHours": "Open access along the pine grove and shore. Mihoshirube: 09:00–16:30, open daily (free entry)."
+                  },
+                  "ja": {
+                    "name": "三保の松原",
+                    "description": "静岡市清水区の三保半島にある松原。羽衣伝説の舞台として知られ、松林ごしに富士山を望めます。",
+                    "highlights": [
+                      "羽衣の松と松林",
+                      "駿河湾ごしの富士山",
+                      "三保松原文化創造センター「みほしるべ」"
+                    ],
+                    "notes": "「みほしるべ」は9:00〜16:30・年中無休・入館無料。JR清水駅から三保方面行きバスで約25分「三保松原入口」下車、徒歩約15分です。みほしるべ裏手に無料駐車場（173台）があります。松原と海岸は自由に散策でき、周辺の有料施設は別料金です。",
+                    "parking": "みほしるべ裏手に無料駐車場（普通車173台）、近隣に無料の観光バス駐車場（大型18台・中小型4台）があります。",
+                    "openingHours": "松原と海岸は自由に見学できます。みほしるべは9:00〜16:30・年中無休（入館無料）。"
+                  }
+                },
+                "officialWebsite": "https://miho-no-matsubara.jp/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Mount_Fuji_and_Miho_no_Matsubara_20170211-8.jpg/1920px-Mount_Fuji_and_Miho_no_Matsubara_20170211-8.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY-SA 4.0",
+                  "attribution": "Suicasmo, CC BY-SA 4.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_and_Miho_no_Matsubara_20170211-8.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1,
+                  "max": 2
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Official Mihoshirube FAQ suggests 30–60 minutes for the centre and 1–1.5 hours combined with the pine grove and shore."
+                },
+                "walkingMin": 45,
+                "walkingIntensity": "medium",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Official Mihoshirube FAQ suggests 30–60 minutes for the centre and 1–1.5 hours combined with the pine grove and shore."
+                },
+                "indoorPercent": 5,
+                "comfort": {
+                  "heatTolerance": 7,
+                  "rainFriendly": 3,
+                  "walkingIntensity": 3
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for an exposed pine grove and shoreline walk with the indoor Mihoshirube centre as shelter."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "high",
+                "ratings": {
+                  "overall": 8.4,
+                  "couple": 8.6,
+                  "summer": 8.5,
+                  "winter": 7.6,
+                  "rain": 5.2,
+                  "food": 4.4,
+                  "photography": 9.2,
+                  "relaxation": 8.3,
+                  "value": 9,
+                  "uniqueness": 8.4
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8.5,
+                  "summer": 8.3,
+                  "autumn": 8.2,
+                  "winter": 7.5
+                },
+                "bestMonths": [1, 4, 5, 11, 12],
+                "bestSeason": "Spring & Winter",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial preference for clear Mount Fuji views and milder walks along the shore, with winter air often clearer."
+                },
+                "status": "published",
+                "addedAt": "2026-12-16",
+                "admission": {
+                  "state": "not_applicable",
+                  "provenance": "verified_source",
+                  "reasonCode": "no_single_admission_product",
+                  "cost": {
+                    "kind": "not_applicable"
+                  },
+                  "scope": "open_area",
+                  "basis": "Official Miho no Matsubara site: the pine grove and shore are open to visitors, and Mihoshirube is free (09:00–16:30 daily). Optional paid facilities and nearby services are separate.",
+                  "sourceUrls": [
+                    "https://miho-no-matsubara.jp/faq/",
+                    "https://miho-no-matsubara.jp/access/"
+                  ],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12
+                },
+                "localTransport": {
+                  "kind": "unavailable",
+                  "reason": "other",
+                  "detail": "JR Shimizu Station is linked to Miho Matsubara Iriguchi by a Miho-bound bus (about 25 minutes) followed by about 15 minutes on foot; the exact bus fare is not stored here."
+                },
+                "relationships": {
+                  "parentDestinationId": "shizuoka-city",
+                  "nearbyDestinationIds": [
+                    "sunpu-castle",
+                    "shizuoka-city",
+                    "mt-fuji-world-heritage-centre-shizuoka"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-16",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-16",
+                  "freshness": "current",
+                  "changeSummary": "KAI-516: added Miho no Matsubara as a Shizuoka City coastal sight with verified public access, Mihoshirube hours and nearby links.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://miho-no-matsubara.jp/",
+                      "title": "Miho no Matsubara official site",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://miho-no-matsubara.jp/about/",
+                      "title": "Miho no Matsubara: about the pine grove",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://miho-no-matsubara.jp/faq/",
+                      "title": "Miho no Matsubara FAQ: hours, admission, parking and access",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://miho-no-matsubara.jp/access/",
+                      "title": "Miho no Matsubara access guide",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BF%9D%E3%81%AE%E6%9D%BE%E5%8E%9F",
+                      "title": "Japanese Wikipedia: 三保の松原",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://www.wikidata.org/wiki/Q869275",
+                      "title": "Wikidata: Miho no Matsubara coordinates",
+                      "accessedAt": "2026-12-16"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://miho-no-matsubara.jp/about/",
+                        "title": "Miho no Matsubara: about the pine grove",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://miho-no-matsubara.jp/faq/",
+                        "title": "Miho no Matsubara FAQ: hours, admission, parking and access",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://miho-no-matsubara.jp/access/",
+                        "title": "Miho no Matsubara access guide",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://miho-no-matsubara.jp/faq/",
+                        "title": "Miho no Matsubara FAQ: hours, admission, parking and access",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://miho-no-matsubara.jp/faq/",
+                        "title": "Miho no Matsubara FAQ: hours, admission, parking and access",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "manual",
+                        "url": "https://www.wikidata.org/wiki/Q869275",
+                        "title": "Wikidata: Miho no Matsubara coordinates",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 8.8,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-9\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1135
+            }
+          ]
+        },
+        {
+          "id": "jogasaki-coast-kadowaki",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "jogasaki-coast-kadowaki",
+                "name": "Jogasaki Coast Kadowaki Approach",
+                "nameJa": "城ヶ崎海岸 門脇崎",
+                "aliases": [
+                  "Jogasaki Coast",
+                  "城ヶ崎海岸",
+                  "門脇つり橋",
+                  "Kadowaki Suspension Bridge",
+                  "門脇崎"
+                ],
+                "prefecture": "Shizuoka",
+                "region": "Chubu",
+                "kind": "cape",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Shizuoka:ito",
+                "coordinates": {
+                  "lat": 34.8905542,
+                  "lng": 139.1387408
+                },
+                "categories": [
+                  "Nature",
+                  "Coast",
+                  "Walking",
+                  "Geology",
+                  "Scenic"
+                ],
+                "tags": [
+                  "Jogasaki Coast",
+                  "城ヶ崎海岸",
+                  "Kadowaki",
+                  "門脇吊橋",
+                  "Ito",
+                  "Izu",
+                  "Geopark"
+                ],
+                "description": "A lava-rock coastline on Ito's east shore, with the Kadowaki suspension bridge and lighthouse overlooking the Pacific.",
+                "highlights": [
+                  "Kadowaki Suspension Bridge",
+                  "Kadowaki Cape Lighthouse lookout",
+                  "Picnic course and nature trail"
+                ],
+                "notes": "The Kadowaki approach is about 35 minutes on foot from Izukyu Jogasaki-Kaigan Station. Kadowaki parking has 123 car spaces and 3 microbuses spaces, free for 15 minutes and ¥500 per day after that. Trails are exposed and may be affected by weather; check local notices before setting out.",
+                "notesJa": "伊豆急行線城ヶ崎海岸駅から徒歩約35分。伊東市門脇駐車場は普通車123台・マイクロバス3台で、15分まで無料、以降1日500円です。遊歩道は海沿いで天候の影響を受けやすいため、出発前に現地の案内をご確認ください。",
+                "parking": "Kadowaki parking: 123 cars and 3 microbuses, free for the first 15 minutes, then ¥500 per day.",
+                "parkingJa": "伊東市門脇駐車場：普通車123台・マイクロバス3台、15分まで無料、以降1日500円。",
+                "openingHours": "Open coastal walking area; no posted gate hours were found. Check local trail notices and weather.",
+                "openingHoursJa": "海岸の遊歩道は自由に散策できます。門や閉鎖時間の案内は確認されていません。現地の遊歩道情報と天候をご確認ください。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://itospa.com/spot/detail_54002.html"
+                },
+                "content": {
+                  "en": {
+                    "name": "Jogasaki Coast Kadowaki Approach",
+                    "description": "A lava-rock coastline on Ito's east shore, with the Kadowaki suspension bridge and lighthouse overlooking the Pacific.",
+                    "highlights": [
+                      "Kadowaki Suspension Bridge",
+                      "Kadowaki Cape Lighthouse lookout",
+                      "Picnic course and nature trail"
+                    ],
+                    "notes": "The Kadowaki approach is about 35 minutes on foot from Izukyu Jogasaki-Kaigan Station. Kadowaki parking has 123 car spaces and 3 microbuses spaces, free for 15 minutes and ¥500 per day after that. Trails are exposed and may be affected by weather; check local notices before setting out.",
+                    "parking": "Kadowaki parking: 123 cars and 3 microbuses, free for the first 15 minutes, then ¥500 per day.",
+                    "openingHours": "Open coastal walking area; no posted gate hours were found. Check local trail notices and weather."
+                  },
+                  "ja": {
+                    "name": "城ヶ崎海岸 門脇崎",
+                    "description": "伊東市の東岸に広がる溶岩海岸。門脇つり橋と門脇埼灯台からの展望を楽しめます。",
+                    "highlights": [
+                      "門脇つり橋",
+                      "門脇埼灯台の展望台",
+                      "ピクニカルコースと自然研究路"
+                    ],
+                    "notes": "伊豆急行線城ヶ崎海岸駅から徒歩約35分。伊東市門脇駐車場は普通車123台・マイクロバス3台で、15分まで無料、以降1日500円です。遊歩道は海沿いで天候の影響を受けやすいため、出発前に現地の案内をご確認ください。",
+                    "parking": "伊東市門脇駐車場：普通車123台・マイクロバス3台、15分まで無料、以降1日500円。",
+                    "openingHours": "海岸の遊歩道は自由に散策できます。門や閉鎖時間の案内は確認されていません。現地の遊歩道情報と天候をご確認ください。"
+                  }
+                },
+                "officialWebsite": "https://itospa.com/spot/detail_54002.html",
+                "officialWebsiteRequirement": "recommended",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/J%C5%8Dgasaki_Coast_01.jpg/1920px-J%C5%8Dgasaki_Coast_01.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY 2.0",
+                  "attribution": "Tomo, CC BY 2.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:J%C5%8Dgasaki_Coast_01.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1.5,
+                  "max": 3
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for the Kadowaki suspension bridge, lighthouse lookout and a section of the coastal nature trail."
+                },
+                "walkingMin": 90,
+                "walkingIntensity": "high",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for the Kadowaki suspension bridge, lighthouse lookout and a section of the coastal nature trail."
+                },
+                "indoorPercent": 0,
+                "comfort": {
+                  "heatTolerance": 6,
+                  "rainFriendly": 2,
+                  "walkingIntensity": 7
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for an exposed cliff-side walk with stairs and uneven paths; little shelter along the trail."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "high",
+                "ratings": {
+                  "overall": 8.3,
+                  "couple": 8.2,
+                  "summer": 8.5,
+                  "winter": 7.8,
+                  "rain": 3.8,
+                  "food": 3.4,
+                  "photography": 8.9,
+                  "relaxation": 7.6,
+                  "value": 9,
+                  "uniqueness": 8
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8.3,
+                  "summer": 8.2,
+                  "autumn": 8.4,
+                  "winter": 7.6
+                },
+                "bestMonths": [4, 5, 6, 10, 11],
+                "bestSeason": "Spring & Autumn",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial preference for mild coastal walking weather; the Ito guide also notes seasonal coastal flowers."
+                },
+                "status": "published",
+                "addedAt": "2026-12-16",
+                "admission": {
+                  "state": "not_applicable",
+                  "provenance": "verified_source",
+                  "reasonCode": "free_area_with_optional_paid_components",
+                  "cost": {
+                    "kind": "not_applicable"
+                  },
+                  "scope": "open_area",
+                  "basis": "The Ito City tourism guide describes the Jogasaki Coast trails and Kadowaki suspension bridge as a free coastal walking area; Kadowaki parking is free for 15 minutes and ¥500 per day after that. Optional parking is separate.",
+                  "sourceUrls": ["https://itospa.com/spot/detail_54002.html"],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12,
+                  "optionalPaidComponents": [
+                    {
+                      "name": "Kadowaki parking after the first 15 minutes",
+                      "price": 500,
+                      "sourceUrl": "https://itospa.com/spot/detail_54002.html"
+                    }
+                  ]
+                },
+                "localTransport": {
+                  "kind": "verified_walking",
+                  "walkingEvidence": "Ito City tourism guide: about 35 minutes on foot from Izukyu Jogasaki-Kaigan Station to the Kadowaki coast area.",
+                  "walkingMinutes": 35,
+                  "sourceUrls": ["https://itospa.com/spot/detail_54002.html"],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12
+                },
+                "relationships": {
+                  "parentDestinationId": "ito-city",
+                  "nearbyDestinationIds": ["ito-city", "shuzenji-onsen", "izu"]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-16",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-16",
+                  "freshness": "current",
+                  "changeSummary": "KAI-516: added the Kadowaki approach to Jogasaki Coast with the Ito City access, parking and walking details.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://itospa.com/spot/detail_54002.html",
+                      "title": "Ito City tourism guide: 城ヶ崎海岸",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "tourism_board",
+                      "url": "https://izugeopark.org/category-a03/izu01/",
+                      "title": "Izu Peninsula Geopark: 門脇埼",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://www.openstreetmap.org/node/7802253916",
+                      "title": "OpenStreetMap: 門脇吊橋 coordinates",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E3%83%B6%E5%B4%8E%E6%B5%B7%E5%B2%B8",
+                      "title": "Japanese Wikipedia: 城ヶ崎海岸",
+                      "accessedAt": "2026-12-16"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://itospa.com/spot/detail_54002.html",
+                        "title": "Ito City tourism guide: 城ヶ崎海岸",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://itospa.com/spot/detail_54002.html",
+                        "title": "Ito City tourism guide: 城ヶ崎海岸",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://itospa.com/spot/detail_54002.html",
+                        "title": "Ito City tourism guide: 城ヶ崎海岸",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://itospa.com/spot/detail_54002.html",
+                        "title": "Ito City tourism guide: 城ヶ崎海岸",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "manual",
+                        "url": "https://www.openstreetmap.org/node/7802253916",
+                        "title": "OpenStreetMap: 門脇吊橋 coordinates",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.1,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1136
+            }
+          ]
+        },
+        {
+          "id": "shuzenji-onsen",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "shuzenji-onsen",
+                "name": "Shuzenji Onsen District",
+                "nameJa": "修善寺温泉",
+                "aliases": ["修善寺温泉", "Shuzenji Onsen", "Shuzenji Spa"],
+                "prefecture": "Shizuoka",
+                "region": "Chubu",
+                "kind": "onsen",
+                "role": "standalone",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Shizuoka:izu",
+                "coordinates": {
+                  "lat": 34.970472,
+                  "lng": 138.927528
+                },
+                "categories": [
+                  "Hot Springs",
+                  "Onsen",
+                  "Culture",
+                  "History",
+                  "Walking"
+                ],
+                "tags": [
+                  "Shuzenji Onsen",
+                  "修善寺温泉",
+                  "Izu",
+                  "Shizuoka",
+                  "Hot Spring",
+                  "Tokko-no-Yu",
+                  "Hakoyu"
+                ],
+                "description": "A riverside hot-spring district in Izu City, centred on the Katsura River, Tokko-no-Yu and Shuzenji Temple.",
+                "highlights": [
+                  "Tokko-no-Yu and riverside footbaths",
+                  "Katsura River and Shuzenji Temple",
+                  "Hakoyu public bath and the onsen lanes"
+                ],
+                "notes": "The district centres on the Katsura River, Tokko-no-Yu and Shuzenji Temple. From Shuzenji Station, buses reach the onsen in about 10 minutes (taxi about 10 minutes). Hakoyu is a paid public bath (adult ¥700, child ¥400; the adult price is scheduled to become ¥800 from April 2027). Check the official site for temporary closures.",
+                "notesJa": "桂川沿いに独鈷の湯や修禅寺が並びます。修善寺駅から修善寺温泉行きバスで約10分（タクシー約10分）。筥湯は有料の外湯で、大人700円・子ども400円（伊豆市の条例改定により2027年4月から大人800円予定）です。臨時休業は公式サイトでご確認ください。",
+                "openingHours": "The onsen district streets are open to walk. Check the official site for individual bath and facility hours.",
+                "openingHoursJa": "温泉街の散策は自由です。各浴場・施設の営業時間は公式サイトでご確認ください。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://www.shuzenji-kankou.com/spa.html"
+                },
+                "content": {
+                  "en": {
+                    "name": "Shuzenji Onsen District",
+                    "description": "A riverside hot-spring district in Izu City, centred on the Katsura River, Tokko-no-Yu and Shuzenji Temple.",
+                    "highlights": [
+                      "Tokko-no-Yu and riverside footbaths",
+                      "Katsura River and Shuzenji Temple",
+                      "Hakoyu public bath and the onsen lanes"
+                    ],
+                    "notes": "The district centres on the Katsura River, Tokko-no-Yu and Shuzenji Temple. From Shuzenji Station, buses reach the onsen in about 10 minutes (taxi about 10 minutes). Hakoyu is a paid public bath (adult ¥700, child ¥400; the adult price is scheduled to become ¥800 from April 2027). Check the official site for temporary closures.",
+                    "openingHours": "The onsen district streets are open to walk. Check the official site for individual bath and facility hours."
+                  },
+                  "ja": {
+                    "name": "修善寺温泉",
+                    "description": "伊豆市修善寺にある温泉街。桂川沿いに独鈷の湯や修禅寺が並び、温泉情緒を楽しめます。",
+                    "highlights": [
+                      "独鈷の湯と川沿いの足湯",
+                      "桂川と修禅寺",
+                      "筥湯と温泉街の散策"
+                    ],
+                    "notes": "桂川沿いに独鈷の湯や修禅寺が並びます。修善寺駅から修善寺温泉行きバスで約10分（タクシー約10分）。筥湯は有料の外湯で、大人700円・子ども400円（伊豆市の条例改定により2027年4月から大人800円予定）です。臨時休業は公式サイトでご確認ください。",
+                    "openingHours": "温泉街の散策は自由です。各浴場・施設の営業時間は公式サイトでご確認ください。"
+                  }
+                },
+                "officialWebsite": "https://www.shuzenji-kankou.com/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/181124_Shuzenji_Onsen_Izu_Shizuoka_pref_Japan01s3.jpg/1920px-181124_Shuzenji_Onsen_Izu_Shizuoka_pref_Japan01s3.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY-SA 4.0",
+                  "attribution": "663highland, CC BY-SA 4.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:181124_Shuzenji_Onsen_Izu_Shizuoka_pref_Japan01s3.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 2,
+                  "max": 4
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for walking the onsen lanes, visiting Shuzenji Temple and taking one public bath."
+                },
+                "walkingMin": 70,
+                "walkingIntensity": "medium",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for walking the onsen lanes, visiting Shuzenji Temple and taking one public bath."
+                },
+                "indoorPercent": 10,
+                "comfort": {
+                  "heatTolerance": 7,
+                  "rainFriendly": 4,
+                  "walkingIntensity": 4
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for a riverside town walk with some indoor baths and shops."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "medium",
+                "ratings": {
+                  "overall": 8.3,
+                  "couple": 8.7,
+                  "summer": 7.9,
+                  "winter": 8.1,
+                  "rain": 5.4,
+                  "food": 7.6,
+                  "photography": 7.9,
+                  "relaxation": 9.1,
+                  "value": 8.4,
+                  "uniqueness": 8.2
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8.4,
+                  "summer": 7.4,
+                  "autumn": 9,
+                  "winter": 8.1
+                },
+                "bestMonths": [3, 4, 11, 12],
+                "bestSeason": "Autumn & Winter",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial preference for autumn foliage and winter hot-spring walks; the official site highlights seasonal walks."
+                },
+                "status": "published",
+                "addedAt": "2026-12-16",
+                "admission": {
+                  "state": "not_applicable",
+                  "provenance": "verified_source",
+                  "reasonCode": "free_area_with_optional_paid_components",
+                  "cost": {
+                    "kind": "not_applicable"
+                  },
+                  "scope": "open_area",
+                  "basis": "The official Shuzenji Onsen guide describes the hot-spring district as an open town area with free footbaths and paid public baths. Hakoyu is an optional paid component: adult ¥700, child ¥400, with the adult price scheduled to become ¥800 from April 2027. Optional lodging, meals and purchases are excluded.",
+                  "sourceUrls": [
+                    "https://www.shuzenji-kankou.com/",
+                    "https://www.shuzenji-kankou.com/spa.html"
+                  ],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12,
+                  "optionalPaidComponents": [
+                    {
+                      "name": "Hakoyu public bath (adult)",
+                      "price": 700,
+                      "sourceUrl": "https://www.shuzenji-kankou.com/spa.html"
+                    }
+                  ]
+                },
+                "localTransport": {
+                  "kind": "unavailable",
+                  "reason": "other",
+                  "detail": "From Shuzenji Station, the Shuzenji Onsen-bound bus takes about 10 minutes (taxi about 10 minutes); the bus fare is not stored here."
+                },
+                "relationships": {
+                  "nearbyDestinationIds": [
+                    "izu",
+                    "jogasaki-coast-kadowaki",
+                    "ito-city",
+                    "atami-city"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-16",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-16",
+                  "freshness": "current",
+                  "changeSummary": "KAI-516: added Shuzenji Onsen District as an Izu City standalone onsen area with official hours, bath pricing and access notes.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://www.shuzenji-kankou.com/",
+                      "title": "Shuzenji Onsen official tourism site",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.shuzenji-kankou.com/spa.html",
+                      "title": "Shuzenji Onsen official guide: baths and footbaths",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.shuzenji-kankou.com/access2.html",
+                      "title": "Shuzenji Onsen official access guide",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E4%BF%AE%E5%96%84%E5%AF%BA%E6%B8%A9%E6%B3%89",
+                      "title": "Japanese Wikipedia: 修善寺温泉",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://www.wikidata.org/wiki/Q11386312",
+                      "title": "Wikidata: Shuzenji Onsen coordinates",
+                      "accessedAt": "2026-12-16"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://www.shuzenji-kankou.com/",
+                        "title": "Shuzenji Onsen official tourism site",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://www.shuzenji-kankou.com/spa.html",
+                        "title": "Shuzenji Onsen official guide: baths and footbaths",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.shuzenji-kankou.com/access2.html",
+                        "title": "Shuzenji Onsen official access guide",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://www.shuzenji-kankou.com/spa.html",
+                        "title": "Shuzenji Onsen official guide: baths and footbaths",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://www.shuzenji-kankou.com/spa.html",
+                        "title": "Shuzenji Onsen official guide: baths and footbaths",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "manual",
+                        "url": "https://www.wikidata.org/wiki/Q11386312",
+                        "title": "Wikidata: Shuzenji Onsen coordinates",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.1,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1137
+            }
+          ]
+        },
+        {
+          "id": "moa-museum-of-art",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "moa-museum-of-art",
+                "name": "MOA Museum of Art",
+                "nameJa": "MOA美術館",
+                "aliases": [
+                  "MOA",
+                  "MOA美術館",
+                  "エムオーエー美術館",
+                  "MOA Museum of Art"
+                ],
+                "prefecture": "Shizuoka",
+                "region": "Chubu",
+                "kind": "museum",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Shizuoka:atami",
+                "coordinates": {
+                  "lat": 35.109313,
+                  "lng": 139.075204
+                },
+                "categories": [
+                  "Museum",
+                  "Art",
+                  "Culture",
+                  "Architecture",
+                  "Rain-friendly"
+                ],
+                "tags": [
+                  "MOA Museum of Art",
+                  "MOA美術館",
+                  "Atami",
+                  "Shizuoka",
+                  "Art",
+                  "Museum",
+                  "National Treasure"
+                ],
+                "description": "A hilltop art museum in Atami known for Japanese and East Asian art, crafts and its sea-view terrace.",
+                "highlights": [
+                  "Ogata Kōrin's Red and White Plum Blossoms",
+                  "Japanese and East Asian art and crafts",
+                  "Tea house and sea-view terrace"
+                ],
+                "notes": "Open 09:30–16:30 (last admission 16:00), closed Thursdays except national holidays and sometimes for exhibition changes. From Atami Station bus terminal rank 8, the MOA Museum of Art-bound bus takes about 7 minutes (adult ¥220, child ¥110). Parking is free for 200 cars.",
+                "notesJa": "開館時間は9:30〜16:30（最終入館16:00）。木曜休館（祝日の場合は開館、展示替え等で臨時休館あり）。熱海駅バスターミナル8番乗り場からMOA美術館行きバスで約7分（大人220円・子ども110円）。無料駐車場200台分があります。",
+                "parking": "Free parking for 200 vehicles, open 09:00–17:00.",
+                "parkingJa": "無料駐車場200台（9:00〜17:00）。",
+                "openingHours": "09:30–16:30 (last admission 16:00). Closed Thursdays (except national holidays); may close for exhibition preparation.",
+                "openingHoursJa": "9:30〜16:30（最終入館16:00）。木曜休館（祝日の場合は開館）、展示替え等で臨時休館することがあります。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://www.moaart.or.jp/en/guide/"
+                },
+                "content": {
+                  "en": {
+                    "name": "MOA Museum of Art",
+                    "description": "A hilltop art museum in Atami known for Japanese and East Asian art, crafts and its sea-view terrace.",
+                    "highlights": [
+                      "Ogata Kōrin's Red and White Plum Blossoms",
+                      "Japanese and East Asian art and crafts",
+                      "Tea house and sea-view terrace"
+                    ],
+                    "notes": "Open 09:30–16:30 (last admission 16:00), closed Thursdays except national holidays and sometimes for exhibition changes. From Atami Station bus terminal rank 8, the MOA Museum of Art-bound bus takes about 7 minutes (adult ¥220, child ¥110). Parking is free for 200 cars.",
+                    "parking": "Free parking for 200 vehicles, open 09:00–17:00.",
+                    "openingHours": "09:30–16:30 (last admission 16:00). Closed Thursdays (except national holidays); may close for exhibition preparation."
+                  },
+                  "ja": {
+                    "name": "MOA美術館",
+                    "description": "熱海の高台にある美術館。日本・東洋の美術工芸品と、海を望むテラスが魅力です。",
+                    "highlights": [
+                      "尾形光琳「紅白梅図屏風」",
+                      "日本・東洋の美術工芸品",
+                      "茶室と海を望むテラス"
+                    ],
+                    "notes": "開館時間は9:30〜16:30（最終入館16:00）。木曜休館（祝日の場合は開館、展示替え等で臨時休館あり）。熱海駅バスターミナル8番乗り場からMOA美術館行きバスで約7分（大人220円・子ども110円）。無料駐車場200台分があります。",
+                    "parking": "無料駐車場200台（9:00〜17:00）。",
+                    "openingHours": "9:30〜16:30（最終入館16:00）。木曜休館（祝日の場合は開館）、展示替え等で臨時休館することがあります。"
+                  }
+                },
+                "officialWebsite": "https://www.moaart.or.jp/en/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/231007_MOA_Museum_of_Art_Atami_Japan09s3.jpg/1920px-231007_MOA_Museum_of_Art_Atami_Japan09s3.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY-SA 4.0",
+                  "attribution": "663highland, CC BY-SA 4.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:231007_MOA_Museum_of_Art_Atami_Japan09s3.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1.5,
+                  "max": 3
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for the main collection, special exhibition and terrace visit."
+                },
+                "walkingMin": 45,
+                "walkingIntensity": "medium",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for the main collection, special exhibition and terrace visit."
+                },
+                "indoorPercent": 85,
+                "comfort": {
+                  "heatTolerance": 9,
+                  "rainFriendly": 9,
+                  "walkingIntensity": 3
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for an indoor museum visit with lifts and some outdoor terraces."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "low",
+                "ratings": {
+                  "overall": 8.5,
+                  "couple": 8.4,
+                  "summer": 7.9,
+                  "winter": 8.3,
+                  "rain": 8.6,
+                  "food": 6.8,
+                  "photography": 8.1,
+                  "relaxation": 8.4,
+                  "value": 8,
+                  "uniqueness": 8.4
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8.2,
+                  "summer": 7.6,
+                  "autumn": 8.8,
+                  "winter": 8.3
+                },
+                "bestMonths": [1, 2, 3, 10, 11],
+                "bestSeason": "Winter & Autumn",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial preference for clear sea views and plum-blossom season; the museum is visitable year-round."
+                },
+                "status": "published",
+                "addedAt": "2026-12-16",
+                "admission": {
+                  "state": "verified_paid",
+                  "provenance": "verified_source",
+                  "cost": {
+                    "kind": "bounded",
+                    "min": 2000,
+                    "max": 2000
+                  },
+                  "scope": "general_entry",
+                  "basis": "Official MOA Museum of Art guide: individual adult admission ¥2,000; high school/college students ¥1,400; children up to junior high school free. Group, disability and optional purchases are separate.",
+                  "sourceUrls": ["https://www.moaart.or.jp/en/guide/"],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12
+                },
+                "localTransport": {
+                  "kind": "verified_required_access",
+                  "access": "bus",
+                  "fare": [220, 220],
+                  "fareBasis": "one_way",
+                  "coverage": "all_required_access",
+                  "sourceUrls": ["https://www.moaart.or.jp/en/guide/"],
+                  "basis": "Official MOA access guide: from Atami Station bus terminal rank 8, the MOA Museum of Art-bound bus takes about 7 minutes to the museum and costs ¥220 for adults (¥110 for children) one-way; schedules revised from 1 April 2026.",
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12
+                },
+                "relationships": {
+                  "parentDestinationId": "atami-city",
+                  "nearbyDestinationIds": ["atami-city", "izu", "ito-city"]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-16",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-16",
+                  "freshness": "current",
+                  "changeSummary": "KAI-516: added MOA Museum of Art as an Atami child with verified hours, adult admission and bus access.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://www.moaart.or.jp/en/guide/",
+                      "title": "MOA Museum of Art guide: hours, admission and access",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.moaart.or.jp/en/",
+                      "title": "MOA Museum of Art official English site",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/MOA%E7%BE%8E%E8%A1%93%E9%A4%A8",
+                      "title": "Japanese Wikipedia: MOA美術館",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://www.wikidata.org/wiki/Q843638",
+                      "title": "Wikidata: MOA Museum of Art coordinates",
+                      "accessedAt": "2026-12-16"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://www.moaart.or.jp/en/guide/",
+                        "title": "MOA Museum of Art guide: hours, admission and access",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://www.moaart.or.jp/en/guide/",
+                        "title": "MOA Museum of Art guide: hours, admission and access",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://www.moaart.or.jp/en/guide/",
+                        "title": "MOA Museum of Art guide: hours, admission and access",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://www.moaart.or.jp/en/guide/",
+                        "title": "MOA Museum of Art guide: hours, admission and access",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "manual",
+                        "url": "https://www.wikidata.org/wiki/Q843638",
+                        "title": "Wikidata: MOA Museum of Art coordinates",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 8.1,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-7\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1138
+            }
+          ]
+        },
+        {
+          "id": "numazu-port-market",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "numazu-port-market",
+                "name": "Numazu Port Market Area",
+                "nameJa": "沼津港飲食店街",
+                "aliases": [
+                  "ぬまづみなと商店街",
+                  "沼津港食堂街",
+                  "Numazu Port Market",
+                  "Numazu Minato Shopping Street"
+                ],
+                "prefecture": "Shizuoka",
+                "region": "Chubu",
+                "kind": "market",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "notable",
+                "municipalityId": "Shizuoka:numazu",
+                "coordinates": {
+                  "lat": 35.0825,
+                  "lng": 138.85824
+                },
+                "categories": [
+                  "Food",
+                  "Market",
+                  "Seafood",
+                  "Dining",
+                  "Shopping"
+                ],
+                "tags": [
+                  "Numazu Port",
+                  "沼津港",
+                  "ぬまづみなと商店街",
+                  "Numazu",
+                  "Shizuoka",
+                  "Seafood",
+                  "Market"
+                ],
+                "description": "A dining and souvenir street beside Numazu Port, known for seafood restaurants and market stalls.",
+                "highlights": [
+                  "Seafood restaurants beside Numazu Port",
+                  "Souvenir and market shops",
+                  "Short walk from the port promenade"
+                ],
+                "notes": "A dining and souvenir district listed by the official association with about 33 restaurants and 22 shops. From Numazu Station south exit bus stop 1, buses reach Numazu Port in 8–15 minutes for ¥200 one-way. Nearby parking is paid and varies by lot; large-bus parking requires advance booking.",
+                "notesJa": "公式の商店街案内によると、飲食店約33店・土産店約22店が並ぶ沼津港の飲食店街です。JR沼津駅南口1番乗り場から沼津港行きバスで8〜15分・片道200円。周辺駐車場は有料で料金は各駐車場により異なり、大型バスは事前予約が必要です。",
+                "parking": "Paid parking nearby (e.g. Numazu Minato Parking, 452 cars, 10:00–22:00, ¥300 first hour then ¥200/hour). Large-bus parking requires advance booking.",
+                "parkingJa": "周辺に有料駐車場（ぬまづみなとパーキング452台・10:00〜22:00・最初の1時間300円、以降1時間200円など）。大型バスは事前予約が必要です。",
+                "openingHours": "Individual shops and restaurants set their own hours; check the official site for current listings.",
+                "openingHoursJa": "各店舗の営業時間は店ごとに異なります。公式サイトで最新の店舗情報をご確認ください。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://numazuminato.com/"
+                },
+                "content": {
+                  "en": {
+                    "name": "Numazu Port Market Area",
+                    "description": "A dining and souvenir street beside Numazu Port, known for seafood restaurants and market stalls.",
+                    "highlights": [
+                      "Seafood restaurants beside Numazu Port",
+                      "Souvenir and market shops",
+                      "Short walk from the port promenade"
+                    ],
+                    "notes": "A dining and souvenir district listed by the official association with about 33 restaurants and 22 shops. From Numazu Station south exit bus stop 1, buses reach Numazu Port in 8–15 minutes for ¥200 one-way. Nearby parking is paid and varies by lot; large-bus parking requires advance booking.",
+                    "parking": "Paid parking nearby (e.g. Numazu Minato Parking, 452 cars, 10:00–22:00, ¥300 first hour then ¥200/hour). Large-bus parking requires advance booking.",
+                    "openingHours": "Individual shops and restaurants set their own hours; check the official site for current listings."
+                  },
+                  "ja": {
+                    "name": "沼津港飲食店街",
+                    "description": "沼津港の東側に広がる飲食店街。海鮮料理の店や土産物店が並び、港の散策と食事を楽しめます。",
+                    "highlights": [
+                      "沼津港沿いの海鮮料理店",
+                      "土産物・市場の店舗",
+                      "港の散策とあわせて立ち寄れる"
+                    ],
+                    "notes": "公式の商店街案内によると、飲食店約33店・土産店約22店が並ぶ沼津港の飲食店街です。JR沼津駅南口1番乗り場から沼津港行きバスで8〜15分・片道200円。周辺駐車場は有料で料金は各駐車場により異なり、大型バスは事前予約が必要です。",
+                    "parking": "周辺に有料駐車場（ぬまづみなとパーキング452台・10:00〜22:00・最初の1時間300円、以降1時間200円など）。大型バスは事前予約が必要です。",
+                    "openingHours": "各店舗の営業時間は店ごとに異なります。公式サイトで最新の店舗情報をご確認ください。"
+                  }
+                },
+                "officialWebsite": "https://numazuminato.com/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Street_at_port_of_Numazu_seefood_shop_and_restaurant.jpg/1920px-Street_at_port_of_Numazu_seefood_shop_and_restaurant.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY-SA 4.0",
+                  "attribution": "Halowand, CC BY-SA 4.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Street_at_port_of_Numazu_seefood_shop_and_restaurant.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1,
+                  "max": 2
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for a meal and a walk through the port dining and souvenir streets."
+                },
+                "walkingMin": 30,
+                "walkingIntensity": "low",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for a meal and a walk through the port dining and souvenir streets."
+                },
+                "indoorPercent": 45,
+                "comfort": {
+                  "heatTolerance": 7,
+                  "rainFriendly": 6,
+                  "walkingIntensity": 2
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for a compact port dining district with indoor restaurants and some open walkways."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "medium",
+                "ratings": {
+                  "overall": 7.6,
+                  "couple": 8,
+                  "summer": 7.9,
+                  "winter": 7.5,
+                  "rain": 5.2,
+                  "food": 9,
+                  "photography": 6.4,
+                  "relaxation": 7.1,
+                  "value": 8,
+                  "uniqueness": 7
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 7.8,
+                  "summer": 8,
+                  "autumn": 8.2,
+                  "winter": 7.6
+                },
+                "bestMonths": [1, 2, 3, 4, 5, 10, 11, 12],
+                "bestSeason": "All Year",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial preference for cooler months and seafood season; the district is open year-round."
+                },
+                "status": "published",
+                "addedAt": "2026-12-16",
+                "admission": {
+                  "state": "not_applicable",
+                  "provenance": "verified_source",
+                  "reasonCode": "no_single_admission_product",
+                  "cost": {
+                    "kind": "not_applicable"
+                  },
+                  "scope": "open_area",
+                  "basis": "The official Numazu Minato shopping street site describes an open dining and shopping district with individual shops and restaurants; there is no single admission product. Food, shopping and parking are separate purchases.",
+                  "sourceUrls": [
+                    "https://numazuminato.com/",
+                    "https://numazuminato.com/access"
+                  ],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12
+                },
+                "localTransport": {
+                  "kind": "verified_required_access",
+                  "access": "bus",
+                  "fare": [200, 200],
+                  "fareBasis": "one_way",
+                  "coverage": "all_required_access",
+                  "sourceUrls": ["https://numazuminato.com/access"],
+                  "basis": "Official Numazu Minato access page: from Numazu Station south exit bus stop 1, Tokai Bus and Izuhakone Bus services reach Numazu Port in 8–15 minutes for ¥200 one-way.",
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12
+                },
+                "relationships": {
+                  "parentDestinationId": "numazu-city",
+                  "nearbyDestinationIds": [
+                    "numazu-city",
+                    "numazu-deep-sea-aquarium"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-16",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-16",
+                  "freshness": "current",
+                  "changeSummary": "KAI-516: added Numazu Port Market Area as a Numazu child with the official district access, bus fare and parking details.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://numazuminato.com/",
+                      "title": "ぬまづみなと商店街 official site",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://numazuminato.com/access",
+                      "title": "ぬまづみなと商店街 official access and parking guide",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://numazuminatoinfo.com/",
+                      "title": "ぬまづみなと商店街 information site",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E3%81%AC%E3%81%BE%E3%81%A5%E3%81%BF%E3%81%AA%E3%81%A8%E5%95%86%E5%BA%97%E8%A1%97",
+                      "title": "Japanese Wikipedia: ぬまづみなと商店街",
+                      "accessedAt": "2026-12-16"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://numazuminato.com/",
+                        "title": "ぬまづみなと商店街 official site",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://numazuminato.com/access",
+                        "title": "ぬまづみなと商店街 official access and parking guide",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://numazuminatoinfo.com/",
+                        "title": "ぬまづみなと商店街 information site",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://numazuminato.com/",
+                        "title": "ぬまづみなと商店街 official site",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://numazuminato.com/",
+                        "title": "ぬまづみなと商店街 official site",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://numazuminato.com/access",
+                        "title": "ぬまづみなと商店街 official access and parking guide",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "wikipedia",
+                        "url": "https://ja.wikipedia.org/wiki/%E3%81%AC%E3%81%BE%E3%81%A5%E3%81%BF%E3%81%AA%E3%81%A8%E5%95%86%E5%BA%97%E8%A1%97",
+                        "title": "Japanese Wikipedia: ぬまづみなと商店街",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 6.3,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1139
+            }
+          ]
+        },
+        {
+          "id": "numazu-deep-sea-aquarium",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "numazu-deep-sea-aquarium",
+                "name": "Numazu Deep Sea Aquarium",
+                "nameJa": "沼津港深海水族館",
+                "aliases": [
+                  "沼津港深海水族館 シーラカンス・ミュージアム",
+                  "Numazu Deep Sea Aquarium",
+                  "シーラカンス・ミュージアム"
+                ],
+                "prefecture": "Shizuoka",
+                "region": "Chubu",
+                "kind": "aquarium",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Shizuoka:numazu",
+                "coordinates": {
+                  "lat": 35.08397222,
+                  "lng": 138.85816667
+                },
+                "categories": [
+                  "Aquarium",
+                  "Family",
+                  "Marine Life",
+                  "Museum",
+                  "Rain-friendly"
+                ],
+                "tags": [
+                  "Numazu Deep Sea Aquarium",
+                  "沼津港深海水族館",
+                  "Numazu",
+                  "Shizuoka",
+                  "Aquarium",
+                  "Coelacanth",
+                  "Suruga Bay"
+                ],
+                "description": "A deep-sea aquarium by Numazu Port, showing Suruga Bay creatures and a frozen coelacanth specimen.",
+                "highlights": [
+                  "Deep-sea creatures of Suruga Bay",
+                  "Frozen coelacanth specimen",
+                  "Port-area location beside Numazu Port market"
+                ],
+                "notes": "Open 10:00–18:00 (last admission 17:30) at the time of review; seasonal and maintenance changes are posted on the official site. Adult admission is ¥2,200 (high school and older), child ¥1,200 (elementary/junior high), infant 4+ ¥600. From Numazu Station south exit, buses reach Numazu Port in about 15 minutes. There is no dedicated aquarium parking; use nearby paid lots.",
+                "notesJa": "確認時の営業時間は10:00〜18:00（最終入館17:30）。季節やメンテナンスによる変更は公式サイトで案内されます。入場料は大人（高校生以上）2,200円、こども（小・中学生）1,200円、幼児（4歳以上）600円。JR沼津駅南口から沼津港までバス約15分。専用駐車場はなく、近隣の有料駐車場をご利用ください。",
+                "parking": "No dedicated aquarium parking. Nearby paid lots serve about 500 cars; aquarium tickets do not include a parking discount.",
+                "parkingJa": "専用駐車場はありません。近隣の有料駐車場（約500台）をご利用ください。水族館の駐車場割引はありません。",
+                "openingHours": "10:00–18:00 (last admission 17:30); hours change seasonally and for maintenance. Check the official site before visiting.",
+                "openingHoursJa": "10:00〜18:00（最終入館17:30）。季節やメンテナンスで変更があります。訪問前に公式サイトをご確認ください。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://www.numazu-deepsea.com/"
+                },
+                "content": {
+                  "en": {
+                    "name": "Numazu Deep Sea Aquarium",
+                    "description": "A deep-sea aquarium by Numazu Port, showing Suruga Bay creatures and a frozen coelacanth specimen.",
+                    "highlights": [
+                      "Deep-sea creatures of Suruga Bay",
+                      "Frozen coelacanth specimen",
+                      "Port-area location beside Numazu Port market"
+                    ],
+                    "notes": "Open 10:00–18:00 (last admission 17:30) at the time of review; seasonal and maintenance changes are posted on the official site. Adult admission is ¥2,200 (high school and older), child ¥1,200 (elementary/junior high), infant 4+ ¥600. From Numazu Station south exit, buses reach Numazu Port in about 15 minutes. There is no dedicated aquarium parking; use nearby paid lots.",
+                    "parking": "No dedicated aquarium parking. Nearby paid lots serve about 500 cars; aquarium tickets do not include a parking discount.",
+                    "openingHours": "10:00–18:00 (last admission 17:30); hours change seasonally and for maintenance. Check the official site before visiting."
+                  },
+                  "ja": {
+                    "name": "沼津港深海水族館",
+                    "description": "沼津港にある深海魚をテーマにした水族館。駿河湾の深海生物や、冷凍標本のシーラカンスを展示します。",
+                    "highlights": [
+                      "駿河湾の深海生物",
+                      "シーラカンスの冷凍標本",
+                      "沼津港の飲食店街に隣接"
+                    ],
+                    "notes": "確認時の営業時間は10:00〜18:00（最終入館17:30）。季節やメンテナンスによる変更は公式サイトで案内されます。入場料は大人（高校生以上）2,200円、こども（小・中学生）1,200円、幼児（4歳以上）600円。JR沼津駅南口から沼津港までバス約15分。専用駐車場はなく、近隣の有料駐車場をご利用ください。",
+                    "parking": "専用駐車場はありません。近隣の有料駐車場（約500台）をご利用ください。水族館の駐車場割引はありません。",
+                    "openingHours": "10:00〜18:00（最終入館17:30）。季節やメンテナンスで変更があります。訪問前に公式サイトをご確認ください。"
+                  }
+                },
+                "officialWebsite": "https://www.numazu-deepsea.com/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Numazu_Deepblue_Aquarium_20200816_01.jpg/1920px-Numazu_Deepblue_Aquarium_20200816_01.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC0",
+                  "attribution": "先従隗始, CC0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Numazu_Deepblue_Aquarium_20200816_01.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1.5,
+                  "max": 2.5
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for the aquarium exhibits and coelacanth display at a relaxed pace."
+                },
+                "walkingMin": 30,
+                "walkingIntensity": "low",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for the aquarium exhibits and coelacanth display at a relaxed pace."
+                },
+                "indoorPercent": 90,
+                "comfort": {
+                  "heatTolerance": 9,
+                  "rainFriendly": 9,
+                  "walkingIntensity": 2
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for an indoor aquarium visit with nearby port dining."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "low",
+                "ratings": {
+                  "overall": 8,
+                  "couple": 8.2,
+                  "summer": 7.9,
+                  "winter": 8,
+                  "rain": 8.6,
+                  "food": 5.4,
+                  "photography": 7.6,
+                  "relaxation": 7.4,
+                  "value": 7.6,
+                  "uniqueness": 8.8
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8,
+                  "summer": 8,
+                  "autumn": 8,
+                  "winter": 8
+                },
+                "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+                "bestSeason": "All Year",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Indoor aquarium with year-round exhibits; seasonal outdoor crowds and port events vary."
+                },
+                "status": "published",
+                "addedAt": "2026-12-16",
+                "admission": {
+                  "state": "verified_paid",
+                  "provenance": "verified_source",
+                  "cost": {
+                    "kind": "bounded",
+                    "min": 2200,
+                    "max": 2200
+                  },
+                  "scope": "general_entry",
+                  "basis": "Official Numazu Deep Sea Aquarium access/fee page: adult (high school and older) ¥2,200; child (elementary/junior high) ¥1,200; infant 4+ ¥600. Senior, disability, group and annual-pass products are separate.",
+                  "sourceUrls": ["https://www.numazu-deepsea.com/access/"],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12
+                },
+                "localTransport": {
+                  "kind": "verified_required_access",
+                  "access": "bus",
+                  "fare": [200, 200],
+                  "fareBasis": "one_way",
+                  "coverage": "all_required_access",
+                  "sourceUrls": [
+                    "https://www.numazu-deepsea.com/access/",
+                    "https://numazuminato.com/access"
+                  ],
+                  "basis": "Official aquarium access page: from Numazu Station south exit, buses reach Numazu Port in about 15 minutes (taxi 5–10 minutes). The official Numazu Minato access page lists the bus fare at ¥200 one-way to Numazu Port.",
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12
+                },
+                "relationships": {
+                  "parentDestinationId": "numazu-city",
+                  "nearbyDestinationIds": ["numazu-city", "numazu-port-market"]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-16",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-16",
+                  "freshness": "current",
+                  "changeSummary": "KAI-516: added Numazu Deep Sea Aquarium as a Numazu child with verified admission, hours, access and nearby market link.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://www.numazu-deepsea.com/",
+                      "title": "Numazu Deep Sea Aquarium official site",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.numazu-deepsea.com/access/",
+                      "title": "Numazu Deep Sea Aquarium access and admission page",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E6%B2%BC%E6%B4%A5%E6%B8%AF%E6%B7%B1%E6%B5%B7%E6%B0%B4%E6%97%8F%E9%A4%A8",
+                      "title": "Japanese Wikipedia: 沼津港深海水族館",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://www.wikidata.org/wiki/Q11554537",
+                      "title": "Wikidata: Numazu Deep Sea Aquarium coordinates",
+                      "accessedAt": "2026-12-16"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://www.numazu-deepsea.com/",
+                        "title": "Numazu Deep Sea Aquarium official site",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://www.numazu-deepsea.com/",
+                        "title": "Numazu Deep Sea Aquarium official site",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.numazu-deepsea.com/access/",
+                        "title": "Numazu Deep Sea Aquarium access and admission page",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://www.numazu-deepsea.com/",
+                        "title": "Numazu Deep Sea Aquarium official site",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://www.numazu-deepsea.com/access/",
+                        "title": "Numazu Deep Sea Aquarium access and admission page",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "manual",
+                        "url": "https://www.wikidata.org/wiki/Q11554537",
+                        "title": "Wikidata: Numazu Deep Sea Aquarium coordinates",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.1,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1140
+            }
+          ]
+        },
+        {
+          "id": "mishima-skywalk",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "mishima-skywalk",
+                "name": "Mishima Skywalk",
+                "nameJa": "三島スカイウォーク",
+                "aliases": [
+                  "箱根西麓・三島大吊橋",
+                  "Mishima Skywalk",
+                  "三島大吊橋",
+                  "Hakone Seiroku Mishima Suspension Bridge"
+                ],
+                "prefecture": "Shizuoka",
+                "region": "Chubu",
+                "kind": "viewpoint",
+                "role": "standalone",
+                "placeType": "destination",
+                "importance": "notable",
+                "municipalityId": "Shizuoka:mishima",
+                "coordinates": {
+                  "lat": 35.15227778,
+                  "lng": 138.98063889
+                },
+                "categories": [
+                  "Viewpoint",
+                  "Bridge",
+                  "Nature",
+                  "Family",
+                  "Photography"
+                ],
+                "tags": [
+                  "Mishima Skywalk",
+                  "三島スカイウォーク",
+                  "Mishima",
+                  "Shizuoka",
+                  "Suspension Bridge",
+                  "Mount Fuji"
+                ],
+                "description": "A 400-metre pedestrian suspension bridge in Mishima with Mount Fuji and Suruga Bay views.",
+                "highlights": [
+                  "400-metre pedestrian suspension bridge",
+                  "Mount Fuji and Suruga Bay viewpoints",
+                  "On-site shops and activities"
+                ],
+                "notes": "Open 09:00–17:00, generally year-round, with weather and event changes. Bridge admission uses dynamic pricing: adults from ¥1,100, junior/senior high students from ¥500, elementary students from ¥200; activities cost extra. Take a Tokai Bus from Mishima Station (see the official access page for timetables) or drive; on-site parking is available.",
+                "notesJa": "営業時間は9:00〜17:00（年中無休、イベント・天候等で変更あり）。吊橋入場料は変動価格制で、大人1,100円〜、中高生500円〜、小学生200円〜。施設内のアクティビティは別料金です。三島駅から東海バス（時刻表は公式アクセスページ参照）または車で。駐車場があります。",
+                "parking": "On-site parking available; check the official access page for current fees and capacity.",
+                "parkingJa": "駐車場あり。料金・収容台数は公式アクセスページでご確認ください。",
+                "openingHours": "09:00–17:00, generally open year-round; hours may change for events or weather.",
+                "openingHoursJa": "9:00〜17:00（年中無休、イベントや天候により変更あり）。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://mishima-skywalk.jp/guide/"
+                },
+                "content": {
+                  "en": {
+                    "name": "Mishima Skywalk",
+                    "description": "A 400-metre pedestrian suspension bridge in Mishima with Mount Fuji and Suruga Bay views.",
+                    "highlights": [
+                      "400-metre pedestrian suspension bridge",
+                      "Mount Fuji and Suruga Bay viewpoints",
+                      "On-site shops and activities"
+                    ],
+                    "notes": "Open 09:00–17:00, generally year-round, with weather and event changes. Bridge admission uses dynamic pricing: adults from ¥1,100, junior/senior high students from ¥500, elementary students from ¥200; activities cost extra. Take a Tokai Bus from Mishima Station (see the official access page for timetables) or drive; on-site parking is available.",
+                    "parking": "On-site parking available; check the official access page for current fees and capacity.",
+                    "openingHours": "09:00–17:00, generally open year-round; hours may change for events or weather."
+                  },
+                  "ja": {
+                    "name": "三島スカイウォーク",
+                    "description": "三島市にある全長400mの人道吊り橋。橋上から富士山や駿河湾を望めます。",
+                    "highlights": [
+                      "全長400mの人道吊り橋",
+                      "富士山と駿河湾の眺望",
+                      "ショップやアクティビティ"
+                    ],
+                    "notes": "営業時間は9:00〜17:00（年中無休、イベント・天候等で変更あり）。吊橋入場料は変動価格制で、大人1,100円〜、中高生500円〜、小学生200円〜。施設内のアクティビティは別料金です。三島駅から東海バス（時刻表は公式アクセスページ参照）または車で。駐車場があります。",
+                    "parking": "駐車場あり。料金・収容台数は公式アクセスページでご確認ください。",
+                    "openingHours": "9:00〜17:00（年中無休、イベントや天候により変更あり）。"
+                  }
+                },
+                "officialWebsite": "https://mishima-skywalk.jp/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Mishima_sky_walk.jpg/1920px-Mishima_sky_walk.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY 3.0",
+                  "attribution": "くろふね, CC BY 3.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mishima_sky_walk.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1,
+                  "max": 2
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for crossing the bridge, viewpoints and a short stop at the on-site facilities."
+                },
+                "walkingMin": 50,
+                "walkingIntensity": "medium",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for crossing the bridge, viewpoints and a short stop at the on-site facilities."
+                },
+                "indoorPercent": 15,
+                "comfort": {
+                  "heatTolerance": 5,
+                  "rainFriendly": 2,
+                  "walkingIntensity": 5
+                },
+                "comfortMetadata": {
+                  "method": "model",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "derived from indoorPercent=15, kind='viewpoint', walkingMin=50"
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "medium",
+                "ratings": {
+                  "overall": 8.1,
+                  "couple": 8.3,
+                  "summer": 8,
+                  "winter": 8.2,
+                  "rain": 4.2,
+                  "food": 4.8,
+                  "photography": 9.1,
+                  "relaxation": 7.7,
+                  "value": 7.8,
+                  "uniqueness": 8.6
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8.1,
+                  "summer": 8.2,
+                  "autumn": 8.2,
+                  "winter": 8.8
+                },
+                "bestMonths": [1, 2, 4, 11, 12],
+                "bestSeason": "Spring & Winter",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial preference for clear Mount Fuji views in winter and mild spring weather."
+                },
+                "status": "published",
+                "addedAt": "2026-12-16",
+                "admission": {
+                  "state": "variable_price",
+                  "provenance": "verified_source",
+                  "reasonCode": "price_variable_by_date",
+                  "cost": {
+                    "kind": "open_ended",
+                    "from": 1100
+                  },
+                  "scope": "general_entry",
+                  "basis": "Official Mishima Skywalk hours/price page: the bridge uses date-variable pricing, with adult admission from ¥1,100, junior/senior high from ¥500 and elementary from ¥200; no upper bound is published for the ordinary adult ticket. Activities and other facilities are separate.",
+                  "sourceUrls": [
+                    "https://mishima-skywalk.jp/information/",
+                    "https://mishima-skywalk.jp/guide/"
+                  ],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12
+                },
+                "localTransport": {
+                  "kind": "unavailable",
+                  "reason": "other",
+                  "detail": "Take the Tokai Bus from Mishima Station toward Mishima Skywalk (see the official access page for timetables) or a taxi; the exact bus fare and travel time are not stored here."
+                },
+                "relationships": {
+                  "nearbyDestinationIds": [
+                    "gotemba-city",
+                    "numazu-city",
+                    "atami-city"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-16",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-16",
+                  "freshness": "current",
+                  "changeSummary": "KAI-516: added Mishima Skywalk as a Mishima standalone sight with verified hours, variable admission range and access notes.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://mishima-skywalk.jp/",
+                      "title": "Mishima Skywalk official site",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://mishima-skywalk.jp/information/",
+                      "title": "Mishima Skywalk information: hours and prices",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://mishima-skywalk.jp/guide/",
+                      "title": "Mishima Skywalk guide: hours and prices",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://mishima-skywalk.jp/access/",
+                      "title": "Mishima Skywalk access guide",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://www.wikidata.org/wiki/Q22119967",
+                      "title": "Wikidata: Mishima Skywalk coordinates",
+                      "accessedAt": "2026-12-16"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://mishima-skywalk.jp/guide/",
+                        "title": "Mishima Skywalk guide: hours and prices",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://mishima-skywalk.jp/information/",
+                        "title": "Mishima Skywalk information: hours and prices",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://mishima-skywalk.jp/access/",
+                        "title": "Mishima Skywalk access guide",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://mishima-skywalk.jp/guide/",
+                        "title": "Mishima Skywalk guide: hours and prices",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://mishima-skywalk.jp/information/",
+                        "title": "Mishima Skywalk information: hours and prices",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://mishima-skywalk.jp/guide/",
+                        "title": "Mishima Skywalk guide: hours and prices",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "manual",
+                        "url": "https://www.wikidata.org/wiki/Q22119967",
+                        "title": "Wikidata: Mishima Skywalk coordinates",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "comfort": [
+                      {
+                        "type": "calculated",
+                        "url": "catalogue-model://kai-89",
+                        "title": "comfort-model-v1; derived from indoorPercent=15, kind='viewpoint', walkingMin=50",
+                        "accessedAt": "2026-08-14"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 6.2,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1141
+            }
+          ]
+        },
+        {
+          "id": "hamamatsu-museum-of-musical-instruments",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "hamamatsu-museum-of-musical-instruments",
+                "name": "Hamamatsu Museum of Musical Instruments",
+                "nameJa": "浜松市楽器博物館",
+                "aliases": [
+                  "Hamamatsu Museum of Musical Instruments",
+                  "浜松市楽器博物館",
+                  "浜松楽器博物館",
+                  "楽器博物館"
+                ],
+                "prefecture": "Shizuoka",
+                "region": "Chubu",
+                "kind": "museum",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Shizuoka:hamamatsu",
+                "coordinates": {
+                  "lat": 34.706612,
+                  "lng": 137.738519
+                },
+                "categories": [
+                  "Museum",
+                  "Music",
+                  "Culture",
+                  "Family",
+                  "Rain-friendly"
+                ],
+                "tags": [
+                  "Hamamatsu Museum of Musical Instruments",
+                  "浜松市楽器博物館",
+                  "Hamamatsu",
+                  "Shizuoka",
+                  "Music",
+                  "Museum"
+                ],
+                "description": "Japan's first municipal musical instrument museum, displaying instruments and materials from around the world in Hamamatsu, the city of music.",
+                "highlights": [
+                  "Global collection of musical instruments",
+                  "Listening and culture exhibits",
+                  "10 minutes on foot from Hamamatsu Station"
+                ],
+                "notes": "Open 09:30–17:00; closed the 2nd and 4th Wednesdays (the next day if a national holiday), year-end/New Year and maintenance days. Adult admission ¥800, high school ¥400, junior high and younger free. No museum parking; use paid parking nearby.",
+                "notesJa": "開館時間は9:30〜17:00。毎月第2・4水曜日（祝日の場合は翌日）、年末年始、施設点検日等は休館。観覧料は大人800円、高校生400円、中学生以下無料です。専用駐車場はなく、近隣の有料駐車場をご利用ください。",
+                "parking": "No museum parking. Use paid nearby parking (Act City and station-area lots); nearby monthly parking is prohibited.",
+                "parkingJa": "博物館専用駐車場はありません。アクトシティや駅周辺の有料駐車場をご利用ください。周辺の月極駐車場への駐車は禁止されています。",
+                "openingHours": "09:30–17:00. Closed the 2nd and 4th Wednesdays (next day if a national holiday), year-end/New Year and maintenance days.",
+                "openingHoursJa": "9:30〜17:00。第2・4水曜日（祝日の場合は翌日）、年末年始、施設点検日等は休館。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://www.gakkihaku.jp/guide/"
+                },
+                "content": {
+                  "en": {
+                    "name": "Hamamatsu Museum of Musical Instruments",
+                    "description": "Japan's first municipal musical instrument museum, displaying instruments and materials from around the world in Hamamatsu, the city of music.",
+                    "highlights": [
+                      "Global collection of musical instruments",
+                      "Listening and culture exhibits",
+                      "10 minutes on foot from Hamamatsu Station"
+                    ],
+                    "notes": "Open 09:30–17:00; closed the 2nd and 4th Wednesdays (the next day if a national holiday), year-end/New Year and maintenance days. Adult admission ¥800, high school ¥400, junior high and younger free. No museum parking; use paid parking nearby.",
+                    "parking": "No museum parking. Use paid nearby parking (Act City and station-area lots); nearby monthly parking is prohibited.",
+                    "openingHours": "09:30–17:00. Closed the 2nd and 4th Wednesdays (next day if a national holiday), year-end/New Year and maintenance days."
+                  },
+                  "ja": {
+                    "name": "浜松市楽器博物館",
+                    "description": "浜松市にある日本初の公立楽器博物館。世界の楽器や資料を展示し、音楽のまち浜松を体感できます。",
+                    "highlights": [
+                      "世界の楽器コレクション",
+                      "映像・音声で学ぶ展示",
+                      "浜松駅北口から徒歩約10分"
+                    ],
+                    "notes": "開館時間は9:30〜17:00。毎月第2・4水曜日（祝日の場合は翌日）、年末年始、施設点検日等は休館。観覧料は大人800円、高校生400円、中学生以下無料です。専用駐車場はなく、近隣の有料駐車場をご利用ください。",
+                    "parking": "博物館専用駐車場はありません。アクトシティや駅周辺の有料駐車場をご利用ください。周辺の月極駐車場への駐車は禁止されています。",
+                    "openingHours": "9:30〜17:00。第2・4水曜日（祝日の場合は翌日）、年末年始、施設点検日等は休館。"
+                  }
+                },
+                "officialWebsite": "https://www.gakkihaku.jp/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Hamamatsu_Museum_of_Musical_Instruments_01.JPG/1920px-Hamamatsu_Museum_of_Musical_Instruments_01.JPG",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "Public domain",
+                  "attribution": "Abasaa, Public domain, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamamatsu_Museum_of_Musical_Instruments_01.JPG"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1.5,
+                  "max": 2.5
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for the permanent collection and a temporary exhibition."
+                },
+                "walkingMin": 20,
+                "walkingIntensity": "low",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for the permanent collection and a temporary exhibition."
+                },
+                "indoorPercent": 95,
+                "comfort": {
+                  "heatTolerance": 9,
+                  "rainFriendly": 10,
+                  "walkingIntensity": 2
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for an indoor museum visit with seating and nearby station facilities."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "low",
+                "ratings": {
+                  "overall": 8.2,
+                  "couple": 8.3,
+                  "summer": 8,
+                  "winter": 8,
+                  "rain": 8.5,
+                  "food": 4.8,
+                  "photography": 7.2,
+                  "relaxation": 7.5,
+                  "value": 8.5,
+                  "uniqueness": 8.6
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8,
+                  "summer": 8,
+                  "autumn": 8,
+                  "winter": 8
+                },
+                "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+                "bestSeason": "All Year",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Indoor museum with year-round exhibits; no strong seasonal dependency."
+                },
+                "status": "published",
+                "addedAt": "2026-12-16",
+                "admission": {
+                  "state": "verified_paid",
+                  "provenance": "verified_source",
+                  "cost": {
+                    "kind": "bounded",
+                    "min": 800,
+                    "max": 800
+                  },
+                  "scope": "general_entry",
+                  "basis": "Official Hamamatsu Museum of Musical Instruments guide: individual adult admission ¥800; high school ¥400; junior high school and younger free. Group and special-exhibition tickets are separate.",
+                  "sourceUrls": ["https://www.gakkihaku.jp/guide/"],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12
+                },
+                "localTransport": {
+                  "kind": "verified_walking",
+                  "walkingEvidence": "Official museum access page: about 10 minutes on foot from the north exit of JR Hamamatsu Station.",
+                  "walkingMinutes": 10,
+                  "sourceUrls": ["https://www.gakkihaku.jp/access/"],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12
+                },
+                "relationships": {
+                  "parentDestinationId": "hamamatsu-city",
+                  "nearbyDestinationIds": ["hamamatsu-city", "lake-hamanako"]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-16",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-16",
+                  "freshness": "current",
+                  "changeSummary": "KAI-516: added Hamamatsu Museum of Musical Instruments as a Hamamatsu child with verified hours, admission, walking access and parking notes.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://www.gakkihaku.jp/",
+                      "title": "Hamamatsu Museum of Musical Instruments official site",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.gakkihaku.jp/guide/",
+                      "title": "Hamamatsu Museum of Musical Instruments guide: hours and admission",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.gakkihaku.jp/access/",
+                      "title": "Hamamatsu Museum of Musical Instruments access guide",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.gakkihaku.jp/en/",
+                      "title": "Hamamatsu Museum of Musical Instruments English site",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://www.wikidata.org/wiki/Q109727582",
+                      "title": "Wikidata: Hamamatsu Museum of Musical Instruments coordinates",
+                      "accessedAt": "2026-12-16"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://www.gakkihaku.jp/en/",
+                        "title": "Hamamatsu Museum of Musical Instruments English site",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://www.gakkihaku.jp/guide/",
+                        "title": "Hamamatsu Museum of Musical Instruments guide: hours and admission",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.gakkihaku.jp/access/",
+                        "title": "Hamamatsu Museum of Musical Instruments access guide",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://www.gakkihaku.jp/guide/",
+                        "title": "Hamamatsu Museum of Musical Instruments guide: hours and admission",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://www.gakkihaku.jp/guide/",
+                        "title": "Hamamatsu Museum of Musical Instruments guide: hours and admission",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "manual",
+                        "url": "https://www.wikidata.org/wiki/Q109727582",
+                        "title": "Wikidata: Hamamatsu Museum of Musical Instruments coordinates",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.1,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1142
+            }
+          ]
+        },
+        {
+          "id": "mt-fuji-world-heritage-centre-shizuoka",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "mt-fuji-world-heritage-centre-shizuoka",
+                "name": "Mt. Fuji World Heritage Centre, Shizuoka",
+                "nameJa": "静岡県富士山世界遺産センター",
+                "aliases": [
+                  "Mt. Fuji World Heritage Centre Shizuoka",
+                  "Mount Fuji World Heritage Centre",
+                  "Fujisan World Heritage Centre",
+                  "静岡県富士山世界遺産センター"
+                ],
+                "prefecture": "Shizuoka",
+                "region": "Chubu",
+                "kind": "museum",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Shizuoka:fujinomiya",
+                "coordinates": {
+                  "lat": 35.22369444,
+                  "lng": 138.60883333
+                },
+                "categories": [
+                  "Museum",
+                  "World Heritage Site",
+                  "Mount Fuji",
+                  "Culture",
+                  "Architecture",
+                  "Rain-friendly"
+                ],
+                "tags": [
+                  "Mt. Fuji World Heritage Centre",
+                  "静岡県富士山世界遺産センター",
+                  "Fujinomiya",
+                  "Shizuoka",
+                  "Mount Fuji",
+                  "World Heritage",
+                  "Museum"
+                ],
+                "description": "A Fujinomiya museum shaped as an inverted Mount Fuji, presenting the mountain's faith, art and natural history as a World Heritage site.",
+                "highlights": [
+                  "Inverted-Fuji architecture and water basin",
+                  "Mount Fuji faith, art and nature exhibits",
+                  "8 minutes on foot from Fujinomiya Station"
+                ],
+                "notes": "Open 09:00–17:00 (until 18:00 in July and August), last admission 30 minutes before closing; regularly closed on the third Tuesday and other days listed on the official calendar. Adult admission ¥500; under 15, 70+, students and persons with disabilities are free. There is no on-site parking; use the adjacent paid Fujinomiya City Kanda River Tourist Parking. 8 minutes on foot from Fujinomiya Station.",
+                "notesJa": "開館時間は9:00〜17:00（7月1日〜8月31日は18:00まで）、最終入館は閉館30分前。第3火曜日および公式カレンダーに記載の日は休館です。観覧料は大人500円、15歳以下・70歳以上・学生・障がい者等は無料。敷地内に駐車場はなく、隣接する富士宮市神田川観光駐車場（有料）をご利用ください。富士宮駅から徒歩約8分です。",
+                "parking": "No on-site parking for motor vehicles. Use the adjacent Fujinomiya City Kanda River Tourist Parking (paid).",
+                "parkingJa": "敷地内に車両用駐車場はありません。隣接する富士宮市神田川観光駐車場（有料）をご利用ください。",
+                "openingHours": "09:00–17:00 (July 1–August 31: 09:00–18:00), last admission 30 minutes before closing. Closed third Tuesdays and other days listed on the official calendar.",
+                "openingHoursJa": "9:00〜17:00（7月1日〜8月31日は9:00〜18:00）、最終入館は閉館30分前。第3火曜日および公式カレンダーに記載の日は休館。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://mtfuji-whc.jp/en/centre-hours-entry-fee/"
+                },
+                "content": {
+                  "en": {
+                    "name": "Mt. Fuji World Heritage Centre, Shizuoka",
+                    "description": "A Fujinomiya museum shaped as an inverted Mount Fuji, presenting the mountain's faith, art and natural history as a World Heritage site.",
+                    "highlights": [
+                      "Inverted-Fuji architecture and water basin",
+                      "Mount Fuji faith, art and nature exhibits",
+                      "8 minutes on foot from Fujinomiya Station"
+                    ],
+                    "notes": "Open 09:00–17:00 (until 18:00 in July and August), last admission 30 minutes before closing; regularly closed on the third Tuesday and other days listed on the official calendar. Adult admission ¥500; under 15, 70+, students and persons with disabilities are free. There is no on-site parking; use the adjacent paid Fujinomiya City Kanda River Tourist Parking. 8 minutes on foot from Fujinomiya Station.",
+                    "parking": "No on-site parking for motor vehicles. Use the adjacent Fujinomiya City Kanda River Tourist Parking (paid).",
+                    "openingHours": "09:00–17:00 (July 1–August 31: 09:00–18:00), last admission 30 minutes before closing. Closed third Tuesdays and other days listed on the official calendar."
+                  },
+                  "ja": {
+                    "name": "静岡県富士山世界遺産センター",
+                    "description": "富士宮市にある「逆さ富士」の外観で知られる博物館。世界文化遺産・富士山の信仰、芸術、自然を紹介します。",
+                    "highlights": [
+                      "逆さ富士の外観と水盤",
+                      "富士山の信仰・芸術・自然の展示",
+                      "富士宮駅から徒歩約8分"
+                    ],
+                    "notes": "開館時間は9:00〜17:00（7月1日〜8月31日は18:00まで）、最終入館は閉館30分前。第3火曜日および公式カレンダーに記載の日は休館です。観覧料は大人500円、15歳以下・70歳以上・学生・障がい者等は無料。敷地内に駐車場はなく、隣接する富士宮市神田川観光駐車場（有料）をご利用ください。富士宮駅から徒歩約8分です。",
+                    "parking": "敷地内に車両用駐車場はありません。隣接する富士宮市神田川観光駐車場（有料）をご利用ください。",
+                    "openingHours": "9:00〜17:00（7月1日〜8月31日は9:00〜18:00）、最終入館は閉館30分前。第3火曜日および公式カレンダーに記載の日は休館。"
+                  }
+                },
+                "officialWebsite": "https://mtfuji-whc.jp/en/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Mt.Fuji_World_Heritage_Centre%2CShizuoka.jpg/1920px-Mt.Fuji_World_Heritage_Centre%2CShizuoka.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY-SA 4.0",
+                  "attribution": "Sablier de Verrie, CC BY-SA 4.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mt.Fuji_World_Heritage_Centre,Shizuoka.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1,
+                  "max": 2
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for the permanent exhibits and architecture visit."
+                },
+                "walkingMin": 30,
+                "walkingIntensity": "low",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for the permanent exhibits and architecture visit."
+                },
+                "indoorPercent": 85,
+                "comfort": {
+                  "heatTolerance": 9,
+                  "rainFriendly": 9,
+                  "walkingIntensity": 2
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for an indoor museum visit with a short outdoor approach."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "low",
+                "ratings": {
+                  "overall": 8.1,
+                  "couple": 8,
+                  "summer": 7.9,
+                  "winter": 8,
+                  "rain": 8.2,
+                  "food": 4.6,
+                  "photography": 8,
+                  "relaxation": 7.6,
+                  "value": 8.4,
+                  "uniqueness": 8.2
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8,
+                  "summer": 8,
+                  "autumn": 8,
+                  "winter": 8
+                },
+                "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+                "bestSeason": "All Year",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Indoor museum with year-round exhibits; the Fujinomiya Station walk and Mount Fuji views vary with weather."
+                },
+                "status": "published",
+                "addedAt": "2026-12-16",
+                "admission": {
+                  "state": "verified_paid",
+                  "provenance": "verified_source",
+                  "cost": {
+                    "kind": "bounded",
+                    "min": 500,
+                    "max": 500
+                  },
+                  "scope": "general_entry",
+                  "basis": "Official centre hours/entry-fee page: permanent exhibition admission is ¥500 for adults (groups ¥400); under 15, 70+, students and persons with disabilities are free, subject to ID. Special exhibitions and optional items are separate.",
+                  "sourceUrls": [
+                    "https://mtfuji-whc.jp/en/centre-hours-entry-fee/"
+                  ],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12
+                },
+                "localTransport": {
+                  "kind": "verified_walking",
+                  "walkingEvidence": "Official access page: 8 minutes on foot from Fujinomiya Station on the Minobu Line.",
+                  "walkingMinutes": 8,
+                  "sourceUrls": [
+                    "https://mtfuji-whc.jp/en/access-and-parking/"
+                  ],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12
+                },
+                "relationships": {
+                  "parentDestinationId": "fujinomiya-city",
+                  "nearbyDestinationIds": [
+                    "fujinomiya-city",
+                    "shiraito-falls",
+                    "miho-no-matsubara"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-16",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-16",
+                  "freshness": "current",
+                  "changeSummary": "KAI-516: added Mt. Fuji World Heritage Centre, Shizuoka as a Fujinomiya child with verified hours, admission, access and parking notes.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://mtfuji-whc.jp/en/",
+                      "title": "Mt. Fuji World Heritage Centre, Shizuoka official English site",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://mtfuji-whc.jp/en/centre-hours-entry-fee/",
+                      "title": "Mt. Fuji World Heritage Centre: hours and entry fee",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://mtfuji-whc.jp/en/access-and-parking/",
+                      "title": "Mt. Fuji World Heritage Centre: getting here and parking",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E9%9D%99%E5%B2%A1%E7%9C%8C%E5%AF%8C%E5%A3%AB%E5%B1%B1%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+                      "title": "Japanese Wikipedia: 静岡県富士山世界遺産センター",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://www.wikidata.org/wiki/Q47249898",
+                      "title": "Wikidata: Mt. Fuji World Heritage Centre coordinates",
+                      "accessedAt": "2026-12-16"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://mtfuji-whc.jp/en/",
+                        "title": "Mt. Fuji World Heritage Centre, Shizuoka official English site",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://mtfuji-whc.jp/en/centre-hours-entry-fee/",
+                        "title": "Mt. Fuji World Heritage Centre: hours and entry fee",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://mtfuji-whc.jp/en/access-and-parking/",
+                        "title": "Mt. Fuji World Heritage Centre: getting here and parking",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://mtfuji-whc.jp/en/centre-hours-entry-fee/",
+                        "title": "Mt. Fuji World Heritage Centre: hours and entry fee",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://mtfuji-whc.jp/en/centre-hours-entry-fee/",
+                        "title": "Mt. Fuji World Heritage Centre: hours and entry fee",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "manual",
+                        "url": "https://www.wikidata.org/wiki/Q47249898",
+                        "title": "Wikidata: Mt. Fuji World Heritage Centre coordinates",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 8.8,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-9\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1143
+            }
+          ]
+        },
+        {
+          "id": "oigawa-railway-steam-train",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "oigawa-railway-steam-train",
+                "name": "Oigawa Railway Steam Train",
+                "nameJa": "大井川鐵道 SL",
+                "aliases": [
+                  "大井川鐵道",
+                  "大井川本線",
+                  "新金谷駅",
+                  "Oigawa Railway",
+                  "Oigawa Railway SL",
+                  "SLかわね路号"
+                ],
+                "prefecture": "Shizuoka",
+                "region": "Chubu",
+                "kind": "station",
+                "role": "standalone",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Shizuoka:shimada",
+                "coordinates": {
+                  "lat": 34.82618333,
+                  "lng": 138.137
+                },
+                "categories": [
+                  "Railway",
+                  "Scenic Ride",
+                  "History",
+                  "Family",
+                  "Experience"
+                ],
+                "tags": [
+                  "Oigawa Railway",
+                  "大井川鐵道",
+                  "SL",
+                  "新金谷駅",
+                  "Shimada",
+                  "Shizuoka",
+                  "Steam Train",
+                  "Thomas"
+                ],
+                "description": "A steam-hauled railway experience on the Oigawa Main Line from Shin-Kanaya Station, following the Oi River valley.",
+                "highlights": [
+                  "Steam-hauled trains from Shin-Kanaya Station",
+                  "Oi River valley scenery",
+                  "Shin-Kanaya SL Centre and station heritage"
+                ],
+                "notes": "Steam services are currently operated as the Thomas and Percy trains on selected dates; check the official calendar and reserve tickets in advance. The 2022 typhoon damage keeps the Kawane-Onsen-Sasamado to Senzu section closed, with substitute buses from Ieyama. From JR Kanaya Station, change to the Oigawa Main Line local train for about 4 minutes to Shin-Kanaya Station. Shin-Kanaya Station parking is ¥1,000 per day for private cars.",
+                "notesJa": "蒸気機関車は現在「きかんしゃトーマス号」「きかんしゃパーシー号」として一部の運行日に運転されています。公式カレンダーと予約方法をご確認ください。2022年の台風被害により川根温泉笹間渡〜千頭間は現在も不通で、家山駅から代行バスに乗り換えが必要です。JR金谷駅から大井川本線普通列車で新金谷駅まで約4分。新金谷駅駐車場はマイカー1日1,000円です。",
+                "parking": "Shin-Kanaya Station parking: ¥1,000 per day for private cars.",
+                "parkingJa": "新金谷駅駐車場：マイカー1日1,000円。",
+                "openingHours": "Shin-Kanaya SL Centre 10:00–17:00. Train operation days and times vary; steam services currently run as Thomas/Percy trains on selected dates. Check the official calendar.",
+                "openingHoursJa": "新金谷SLセンターは10:00〜17:00。列車の運行日・時刻は変動し、蒸気機関車は現在トーマス号・パーシー号として一部日程で運行されています。公式カレンダーをご確認ください。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://daitetsu.jp/access"
+                },
+                "content": {
+                  "en": {
+                    "name": "Oigawa Railway Steam Train",
+                    "description": "A steam-hauled railway experience on the Oigawa Main Line from Shin-Kanaya Station, following the Oi River valley.",
+                    "highlights": [
+                      "Steam-hauled trains from Shin-Kanaya Station",
+                      "Oi River valley scenery",
+                      "Shin-Kanaya SL Centre and station heritage"
+                    ],
+                    "notes": "Steam services are currently operated as the Thomas and Percy trains on selected dates; check the official calendar and reserve tickets in advance. The 2022 typhoon damage keeps the Kawane-Onsen-Sasamado to Senzu section closed, with substitute buses from Ieyama. From JR Kanaya Station, change to the Oigawa Main Line local train for about 4 minutes to Shin-Kanaya Station. Shin-Kanaya Station parking is ¥1,000 per day for private cars.",
+                    "parking": "Shin-Kanaya Station parking: ¥1,000 per day for private cars.",
+                    "openingHours": "Shin-Kanaya SL Centre 10:00–17:00. Train operation days and times vary; steam services currently run as Thomas/Percy trains on selected dates. Check the official calendar."
+                  },
+                  "ja": {
+                    "name": "大井川鐵道 SL",
+                    "description": "新金谷駅を起点に大井川沿いを走る大井川鐵道の蒸気機関車体験。懐かしい客車と車窓を楽しめます。",
+                    "highlights": [
+                      "新金谷駅発の蒸気機関車列車",
+                      "大井川沿いの車窓",
+                      "新金谷SLセンターと駅舎の見学"
+                    ],
+                    "notes": "蒸気機関車は現在「きかんしゃトーマス号」「きかんしゃパーシー号」として一部の運行日に運転されています。公式カレンダーと予約方法をご確認ください。2022年の台風被害により川根温泉笹間渡〜千頭間は現在も不通で、家山駅から代行バスに乗り換えが必要です。JR金谷駅から大井川本線普通列車で新金谷駅まで約4分。新金谷駅駐車場はマイカー1日1,000円です。",
+                    "parking": "新金谷駅駐車場：マイカー1日1,000円。",
+                    "openingHours": "新金谷SLセンターは10:00〜17:00。列車の運行日・時刻は変動し、蒸気機関車は現在トーマス号・パーシー号として一部日程で運行されています。公式カレンダーをご確認ください。"
+                  }
+                },
+                "officialWebsite": "https://daitetsu.jp/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Shin-Kanaya_sta.%2CShimada-city%2CJapan.jpg/1920px-Shin-Kanaya_sta.%2CShimada-city%2CJapan.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY-SA 3.0",
+                  "attribution": "katorisi, CC BY-SA 3.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shin-Kanaya_sta.,Shimada-city,Japan.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 2,
+                  "max": 4
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial estimate for a steam-train ride from Shin-Kanaya, station viewing and transfers; actual duration depends on the chosen train and destination."
+                },
+                "walkingMin": 30,
+                "walkingIntensity": "low",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for a steam-train ride from Shin-Kanaya, station viewing and transfers; actual duration depends on the chosen train and destination."
+                },
+                "indoorPercent": 10,
+                "comfort": {
+                  "heatTolerance": 7,
+                  "rainFriendly": 4,
+                  "walkingIntensity": 4
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for station platforms, vintage carriages and some open-air sightseeing; weather matters."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "medium",
+                "ratings": {
+                  "overall": 8.5,
+                  "couple": 8.3,
+                  "summer": 8.7,
+                  "winter": 8,
+                  "rain": 5.8,
+                  "food": 6.2,
+                  "photography": 8.8,
+                  "relaxation": 8.2,
+                  "value": 8,
+                  "uniqueness": 9
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8.8,
+                  "summer": 8.8,
+                  "autumn": 8.8,
+                  "winter": 7.8
+                },
+                "bestMonths": [3, 4, 5, 6, 7, 8, 9, 10, 11],
+                "bestSeason": "Spring & Autumn",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial preference for spring–autumn steam operating seasons and valley scenery; special winter trains run occasionally."
+                },
+                "status": "published",
+                "addedAt": "2026-12-16",
+                "admission": {
+                  "state": "variable_price",
+                  "provenance": "verified_source",
+                  "reasonCode": "price_variable_by_product",
+                  "cost": {
+                    "kind": "variable"
+                  },
+                  "scope": "general_entry",
+                  "basis": "Official Oigawa Railway fare page lists an Oigawa Main Line 1-Day Free Ticket for SL/EL operating days at ¥4,800 adult and ¥2,400 child, covering ordinary trains and SL/EL standing/empty seats between Kanaya and Kawane-Onsen-Sasamado; reserved seats and other products cost extra. Because ride segment, date and reserved-seat product vary, and steam services currently operate as Thomas/Percy trains on selected dates, no single required fare is stored.",
+                  "sourceUrls": [
+                    "https://daitetsu.jp/ft_freeticket",
+                    "https://daitetsu.jp/"
+                  ],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12
+                },
+                "localTransport": {
+                  "kind": "unavailable",
+                  "reason": "fare_not_found",
+                  "detail": "From JR Kanaya Station, transfer to the Oigawa Main Line local train for about 4 minutes to Shin-Kanaya Station; the local fare and the steam-train ticket are not stored in this local-transport fact."
+                },
+                "relationships": {
+                  "nearbyDestinationIds": ["shizuoka-city", "fujinomiya-city"]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-16",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-16",
+                  "freshness": "current",
+                  "changeSummary": "KAI-516: added Oigawa Railway Steam Train as a standalone experience from Shin-Kanaya with current operation caveats, fares and access notes.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://daitetsu.jp/",
+                      "title": "Oigawa Railway official site",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://daitetsu.jp/access",
+                      "title": "Oigawa Railway access guide",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://daitetsu.jp/ft_freeticket",
+                      "title": "Oigawa Railway: discount tickets and fares",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://daitetsu.jp/sl",
+                      "title": "Oigawa Railway: SL/EL trains",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://daitetsu.jp/thomas",
+                      "title": "Oigawa Railway: Thomas and Percy trains",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "wikipedia",
+                      "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E9%87%91%E8%B0%B7%E9%A7%85",
+                      "title": "Japanese Wikipedia: 新金谷駅",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://www.wikidata.org/wiki/Q7497101",
+                      "title": "Wikidata: Shin-Kanaya Station coordinates",
+                      "accessedAt": "2026-12-16"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://daitetsu.jp/",
+                        "title": "Oigawa Railway official site",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://daitetsu.jp/",
+                        "title": "Oigawa Railway official site",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://daitetsu.jp/access",
+                        "title": "Oigawa Railway access guide",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://daitetsu.jp/thomas",
+                        "title": "Oigawa Railway: Thomas and Percy trains",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://daitetsu.jp/access",
+                        "title": "Oigawa Railway access guide",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://daitetsu.jp/",
+                        "title": "Oigawa Railway official site",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://daitetsu.jp/ft_freeticket",
+                        "title": "Oigawa Railway: discount tickets and fares",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://daitetsu.jp/",
+                        "title": "Oigawa Railway official site",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "manual",
+                        "url": "https://www.wikidata.org/wiki/Q7497101",
+                        "title": "Wikidata: Shin-Kanaya Station coordinates",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.1,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1144
+            }
+          ]
+        }
+      ]
     }
   ]
 }

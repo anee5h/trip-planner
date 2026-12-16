@@ -1,0 +1,281 @@
+{
+  "id": "jogasaki-coast-kadowaki",
+  "name": "Jogasaki Coast Kadowaki Approach",
+  "nameJa": "城ヶ崎海岸 門脇崎",
+  "aliases": [
+    "Jogasaki Coast",
+    "城ヶ崎海岸",
+    "門脇つり橋",
+    "Kadowaki Suspension Bridge",
+    "門脇崎"
+  ],
+  "prefecture": "Shizuoka",
+  "region": "Chubu",
+  "kind": "cape",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Shizuoka:ito",
+  "coordinates": {
+    "lat": 34.8905542,
+    "lng": 139.1387408
+  },
+  "categories": ["Nature", "Coast", "Walking", "Geology", "Scenic"],
+  "tags": [
+    "Jogasaki Coast",
+    "城ヶ崎海岸",
+    "Kadowaki",
+    "門脇吊橋",
+    "Ito",
+    "Izu",
+    "Geopark"
+  ],
+  "description": "A lava-rock coastline on Ito's east shore, with the Kadowaki suspension bridge and lighthouse overlooking the Pacific.",
+  "highlights": [
+    "Kadowaki Suspension Bridge",
+    "Kadowaki Cape Lighthouse lookout",
+    "Picnic course and nature trail"
+  ],
+  "notes": "The Kadowaki approach is about 35 minutes on foot from Izukyu Jogasaki-Kaigan Station. Kadowaki parking has 123 car spaces and 3 microbuses spaces, free for 15 minutes and ¥500 per day after that. Trails are exposed and may be affected by weather; check local notices before setting out.",
+  "notesJa": "伊豆急行線城ヶ崎海岸駅から徒歩約35分。伊東市門脇駐車場は普通車123台・マイクロバス3台で、15分まで無料、以降1日500円です。遊歩道は海沿いで天候の影響を受けやすいため、出発前に現地の案内をご確認ください。",
+  "parking": "Kadowaki parking: 123 cars and 3 microbuses, free for the first 15 minutes, then ¥500 per day.",
+  "parkingJa": "伊東市門脇駐車場：普通車123台・マイクロバス3台、15分まで無料、以降1日500円。",
+  "openingHours": "Open coastal walking area; no posted gate hours were found. Check local trail notices and weather.",
+  "openingHoursJa": "海岸の遊歩道は自由に散策できます。門や閉鎖時間の案内は確認されていません。現地の遊歩道情報と天候をご確認ください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://itospa.com/spot/detail_54002.html"
+  },
+  "content": {
+    "en": {
+      "name": "Jogasaki Coast Kadowaki Approach",
+      "description": "A lava-rock coastline on Ito's east shore, with the Kadowaki suspension bridge and lighthouse overlooking the Pacific.",
+      "highlights": [
+        "Kadowaki Suspension Bridge",
+        "Kadowaki Cape Lighthouse lookout",
+        "Picnic course and nature trail"
+      ],
+      "notes": "The Kadowaki approach is about 35 minutes on foot from Izukyu Jogasaki-Kaigan Station. Kadowaki parking has 123 car spaces and 3 microbuses spaces, free for 15 minutes and ¥500 per day after that. Trails are exposed and may be affected by weather; check local notices before setting out.",
+      "parking": "Kadowaki parking: 123 cars and 3 microbuses, free for the first 15 minutes, then ¥500 per day.",
+      "openingHours": "Open coastal walking area; no posted gate hours were found. Check local trail notices and weather."
+    },
+    "ja": {
+      "name": "城ヶ崎海岸 門脇崎",
+      "description": "伊東市の東岸に広がる溶岩海岸。門脇つり橋と門脇埼灯台からの展望を楽しめます。",
+      "highlights": [
+        "門脇つり橋",
+        "門脇埼灯台の展望台",
+        "ピクニカルコースと自然研究路"
+      ],
+      "notes": "伊豆急行線城ヶ崎海岸駅から徒歩約35分。伊東市門脇駐車場は普通車123台・マイクロバス3台で、15分まで無料、以降1日500円です。遊歩道は海沿いで天候の影響を受けやすいため、出発前に現地の案内をご確認ください。",
+      "parking": "伊東市門脇駐車場：普通車123台・マイクロバス3台、15分まで無料、以降1日500円。",
+      "openingHours": "海岸の遊歩道は自由に散策できます。門や閉鎖時間の案内は確認されていません。現地の遊歩道情報と天候をご確認ください。"
+    }
+  },
+  "officialWebsite": "https://itospa.com/spot/detail_54002.html",
+  "officialWebsiteRequirement": "recommended",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/J%C5%8Dgasaki_Coast_01.jpg/1920px-J%C5%8Dgasaki_Coast_01.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "attribution": "Tomo, CC BY 2.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:J%C5%8Dgasaki_Coast_01.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the Kadowaki suspension bridge, lighthouse lookout and a section of the coastal nature trail."
+  },
+  "walkingMin": 90,
+  "walkingIntensity": "high",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for the Kadowaki suspension bridge, lighthouse lookout and a section of the coastal nature trail."
+  },
+  "indoorPercent": 0,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 2,
+    "walkingIntensity": 7
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for an exposed cliff-side walk with stairs and uneven paths; little shelter along the trail."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.3,
+    "couple": 8.2,
+    "summer": 8.5,
+    "winter": 7.8,
+    "rain": 3.8,
+    "food": 3.4,
+    "photography": 8.9,
+    "relaxation": 7.6,
+    "value": 9,
+    "uniqueness": 8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.3,
+    "summer": 8.2,
+    "autumn": 8.4,
+    "winter": 7.6
+  },
+  "bestMonths": [4, 5, 6, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial preference for mild coastal walking weather; the Ito guide also notes seasonal coastal flowers."
+  },
+  "status": "published",
+  "addedAt": "2026-12-16",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "The Ito City tourism guide describes the Jogasaki Coast trails and Kadowaki suspension bridge as a free coastal walking area; Kadowaki parking is free for 15 minutes and ¥500 per day after that. Optional parking is separate.",
+    "sourceUrls": ["https://itospa.com/spot/detail_54002.html"],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Kadowaki parking after the first 15 minutes",
+        "price": 500,
+        "sourceUrl": "https://itospa.com/spot/detail_54002.html"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Ito City tourism guide: about 35 minutes on foot from Izukyu Jogasaki-Kaigan Station to the Kadowaki coast area.",
+    "walkingMinutes": 35,
+    "sourceUrls": ["https://itospa.com/spot/detail_54002.html"],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "ito-city",
+    "nearbyDestinationIds": ["ito-city", "shuzenji-onsen", "izu"]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-16",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-16",
+    "freshness": "current",
+    "changeSummary": "KAI-516: added the Kadowaki approach to Jogasaki Coast with the Ito City access, parking and walking details.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://itospa.com/spot/detail_54002.html",
+        "title": "Ito City tourism guide: 城ヶ崎海岸",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://izugeopark.org/category-a03/izu01/",
+        "title": "Izu Peninsula Geopark: 門脇埼",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/node/7802253916",
+        "title": "OpenStreetMap: 門脇吊橋 coordinates",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E3%83%B6%E5%B4%8E%E6%B5%B7%E5%B2%B8",
+        "title": "Japanese Wikipedia: 城ヶ崎海岸",
+        "accessedAt": "2026-12-16"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://itospa.com/spot/detail_54002.html",
+          "title": "Ito City tourism guide: 城ヶ崎海岸",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://itospa.com/spot/detail_54002.html",
+          "title": "Ito City tourism guide: 城ヶ崎海岸",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://itospa.com/spot/detail_54002.html",
+          "title": "Ito City tourism guide: 城ヶ崎海岸",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://itospa.com/spot/detail_54002.html",
+          "title": "Ito City tourism guide: 城ヶ崎海岸",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/node/7802253916",
+          "title": "OpenStreetMap: 門脇吊橋 coordinates",
+          "accessedAt": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

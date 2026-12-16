@@ -49,8 +49,13 @@
   },
   "collections": [],
   "relationships": {
-    "featuredDestinationIds": ["izu"],
-    "nearbyDestinationIds": ["nagoya-city", "shirakawa-village", "nagano-city"]
+    "featuredDestinationIds": ["jogasaki-coast-kadowaki"],
+    "nearbyDestinationIds": [
+      "atami-city",
+      "izu",
+      "shuzenji-onsen",
+      "numazu-city"
+    ]
   },
   "walkingIntensity": "high",
   "ratingsSchemaVersion": 2,

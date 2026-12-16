@@ -1,0 +1,295 @@
+{
+  "id": "miho-no-matsubara",
+  "name": "Miho no Matsubara",
+  "nameJa": "三保の松原",
+  "aliases": [
+    "三保松原",
+    "みほのまつばら",
+    "Miho-no-Matsubara",
+    "Miho no Matsubara Pine Grove"
+  ],
+  "prefecture": "Shizuoka",
+  "region": "Chubu",
+  "kind": "beach",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Shizuoka:shizuoka",
+  "coordinates": {
+    "lat": 34.99361111,
+    "lng": 138.52277778
+  },
+  "categories": ["Nature", "Coast", "World Heritage Site", "Scenic Spot"],
+  "tags": [
+    "Miho no Matsubara",
+    "三保の松原",
+    "Shizuoka",
+    "Shimizu",
+    "Mount Fuji",
+    "Pine Grove",
+    "World Heritage"
+  ],
+  "description": "A pine-lined Pacific shore in Shimizu, where the Hagoromo legend's sacred pine stands against Mount Fuji views.",
+  "highlights": [
+    "Hagoromo Pine and the sacred pine grove",
+    "Mount Fuji views across Suruga Bay",
+    "Mihoshirube visitor centre"
+  ],
+  "notes": "Mihoshirube is open 09:00–16:30 daily with free entry. From JR Shimizu Station, a Miho-bound bus takes about 25 minutes to Miho Matsubara Iriguchi, then about 15 minutes on foot. Free parking for 173 cars is behind Mihoshirube. The pine grove and shore are open to walk; nearby paid facilities are separate.",
+  "notesJa": "「みほしるべ」は9:00〜16:30・年中無休・入館無料。JR清水駅から三保方面行きバスで約25分「三保松原入口」下車、徒歩約15分です。みほしるべ裏手に無料駐車場（173台）があります。松原と海岸は自由に散策でき、周辺の有料施設は別料金です。",
+  "parking": "Free parking: 173 cars behind Mihoshirube; free coach parking nearby (18 large buses and 4 smaller buses).",
+  "parkingJa": "みほしるべ裏手に無料駐車場（普通車173台）、近隣に無料の観光バス駐車場（大型18台・中小型4台）があります。",
+  "openingHours": "Open access along the pine grove and shore. Mihoshirube: 09:00–16:30, open daily (free entry).",
+  "openingHoursJa": "松原と海岸は自由に見学できます。みほしるべは9:00〜16:30・年中無休（入館無料）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://miho-no-matsubara.jp/faq/"
+  },
+  "content": {
+    "en": {
+      "name": "Miho no Matsubara",
+      "description": "A pine-lined Pacific shore in Shimizu, where the Hagoromo legend's sacred pine stands against Mount Fuji views.",
+      "highlights": [
+        "Hagoromo Pine and the sacred pine grove",
+        "Mount Fuji views across Suruga Bay",
+        "Mihoshirube visitor centre"
+      ],
+      "notes": "Mihoshirube is open 09:00–16:30 daily with free entry. From JR Shimizu Station, a Miho-bound bus takes about 25 minutes to Miho Matsubara Iriguchi, then about 15 minutes on foot. Free parking for 173 cars is behind Mihoshirube. The pine grove and shore are open to walk; nearby paid facilities are separate.",
+      "parking": "Free parking: 173 cars behind Mihoshirube; free coach parking nearby (18 large buses and 4 smaller buses).",
+      "openingHours": "Open access along the pine grove and shore. Mihoshirube: 09:00–16:30, open daily (free entry)."
+    },
+    "ja": {
+      "name": "三保の松原",
+      "description": "静岡市清水区の三保半島にある松原。羽衣伝説の舞台として知られ、松林ごしに富士山を望めます。",
+      "highlights": [
+        "羽衣の松と松林",
+        "駿河湾ごしの富士山",
+        "三保松原文化創造センター「みほしるべ」"
+      ],
+      "notes": "「みほしるべ」は9:00〜16:30・年中無休・入館無料。JR清水駅から三保方面行きバスで約25分「三保松原入口」下車、徒歩約15分です。みほしるべ裏手に無料駐車場（173台）があります。松原と海岸は自由に散策でき、周辺の有料施設は別料金です。",
+      "parking": "みほしるべ裏手に無料駐車場（普通車173台）、近隣に無料の観光バス駐車場（大型18台・中小型4台）があります。",
+      "openingHours": "松原と海岸は自由に見学できます。みほしるべは9:00〜16:30・年中無休（入館無料）。"
+    }
+  },
+  "officialWebsite": "https://miho-no-matsubara.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Mount_Fuji_and_Miho_no_Matsubara_20170211-8.jpg/1920px-Mount_Fuji_and_Miho_no_Matsubara_20170211-8.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Suicasmo, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_and_Miho_no_Matsubara_20170211-8.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Official Mihoshirube FAQ suggests 30–60 minutes for the centre and 1–1.5 hours combined with the pine grove and shore."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Official Mihoshirube FAQ suggests 30–60 minutes for the centre and 1–1.5 hours combined with the pine grove and shore."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 3,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for an exposed pine grove and shoreline walk with the indoor Mihoshirube centre as shelter."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.4,
+    "couple": 8.6,
+    "summer": 8.5,
+    "winter": 7.6,
+    "rain": 5.2,
+    "food": 4.4,
+    "photography": 9.2,
+    "relaxation": 8.3,
+    "value": 9,
+    "uniqueness": 8.4
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.5,
+    "summer": 8.3,
+    "autumn": 8.2,
+    "winter": 7.5
+  },
+  "bestMonths": [1, 4, 5, 11, 12],
+  "bestSeason": "Spring & Winter",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial preference for clear Mount Fuji views and milder walks along the shore, with winter air often clearer."
+  },
+  "status": "published",
+  "addedAt": "2026-12-16",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Miho no Matsubara site: the pine grove and shore are open to visitors, and Mihoshirube is free (09:00–16:30 daily). Optional paid facilities and nearby services are separate.",
+    "sourceUrls": [
+      "https://miho-no-matsubara.jp/faq/",
+      "https://miho-no-matsubara.jp/access/"
+    ],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "other",
+    "detail": "JR Shimizu Station is linked to Miho Matsubara Iriguchi by a Miho-bound bus (about 25 minutes) followed by about 15 minutes on foot; the exact bus fare is not stored here."
+  },
+  "relationships": {
+    "parentDestinationId": "shizuoka-city",
+    "nearbyDestinationIds": [
+      "sunpu-castle",
+      "shizuoka-city",
+      "mt-fuji-world-heritage-centre-shizuoka"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-16",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-16",
+    "freshness": "current",
+    "changeSummary": "KAI-516: added Miho no Matsubara as a Shizuoka City coastal sight with verified public access, Mihoshirube hours and nearby links.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://miho-no-matsubara.jp/",
+        "title": "Miho no Matsubara official site",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://miho-no-matsubara.jp/about/",
+        "title": "Miho no Matsubara: about the pine grove",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://miho-no-matsubara.jp/faq/",
+        "title": "Miho no Matsubara FAQ: hours, admission, parking and access",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://miho-no-matsubara.jp/access/",
+        "title": "Miho no Matsubara access guide",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%BF%9D%E3%81%AE%E6%9D%BE%E5%8E%9F",
+        "title": "Japanese Wikipedia: 三保の松原",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.wikidata.org/wiki/Q869275",
+        "title": "Wikidata: Miho no Matsubara coordinates",
+        "accessedAt": "2026-12-16"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://miho-no-matsubara.jp/about/",
+          "title": "Miho no Matsubara: about the pine grove",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://miho-no-matsubara.jp/faq/",
+          "title": "Miho no Matsubara FAQ: hours, admission, parking and access",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://miho-no-matsubara.jp/access/",
+          "title": "Miho no Matsubara access guide",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://miho-no-matsubara.jp/faq/",
+          "title": "Miho no Matsubara FAQ: hours, admission, parking and access",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://miho-no-matsubara.jp/faq/",
+          "title": "Miho no Matsubara FAQ: hours, admission, parking and access",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://www.wikidata.org/wiki/Q869275",
+          "title": "Wikidata: Miho no Matsubara coordinates",
+          "accessedAt": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 8.8,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-9\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

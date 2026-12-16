@@ -49,7 +49,10 @@
   },
   "collections": [],
   "relationships": {
-    "featuredDestinationIds": [],
+    "featuredDestinationIds": [
+      "numazu-port-market",
+      "numazu-deep-sea-aquarium"
+    ],
     "nearbyDestinationIds": ["fujinomiya-city", "atami-city", "ito-city", "izu"]
   },
   "walkingIntensity": "high",
@@ -76,7 +79,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance standard, 0 children, metro=false"
+    "basis": "hub exploration window: importance standard, 2 children, metro=false"
   },
   "walkingMetadata": {
     "method": "model",

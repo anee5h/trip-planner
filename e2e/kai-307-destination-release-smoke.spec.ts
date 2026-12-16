@@ -614,6 +614,61 @@ for (const [ticket, id, name, description] of [
     "Nagaike Shinsui Park",
     /north shore of Lake Yamanaka/,
   ],
+  [
+    "KAI-516",
+    "miho-no-matsubara",
+    "Miho no Matsubara",
+    /Hagoromo legend's sacred pine/,
+  ],
+  [
+    "KAI-516",
+    "jogasaki-coast-kadowaki",
+    "Jogasaki Coast Kadowaki Approach",
+    /Kadowaki suspension bridge/,
+  ],
+  [
+    "KAI-516",
+    "shuzenji-onsen",
+    "Shuzenji Onsen District",
+    /riverside hot-spring district/,
+  ],
+  ["KAI-516", "moa-museum-of-art", "MOA Museum of Art", /hilltop art museum/],
+  [
+    "KAI-516",
+    "numazu-port-market",
+    "Numazu Port Market Area",
+    /dining and souvenir street/,
+  ],
+  [
+    "KAI-516",
+    "numazu-deep-sea-aquarium",
+    "Numazu Deep Sea Aquarium",
+    /deep-sea aquarium/,
+  ],
+  [
+    "KAI-516",
+    "mishima-skywalk",
+    "Mishima Skywalk",
+    /400-metre pedestrian suspension bridge/,
+  ],
+  [
+    "KAI-516",
+    "hamamatsu-museum-of-musical-instruments",
+    "Hamamatsu Museum of Musical Instruments",
+    /first municipal musical instrument museum/,
+  ],
+  [
+    "KAI-516",
+    "mt-fuji-world-heritage-centre-shizuoka",
+    "Mt. Fuji World Heritage Centre, Shizuoka",
+    /inverted Mount Fuji/,
+  ],
+  [
+    "KAI-516",
+    "oigawa-railway-steam-train",
+    "Oigawa Railway Steam Train",
+    /steam-hauled railway experience/,
+  ],
 ] as const) {
   test(
     ticket + " guest can find " + name + " and add/save it",
