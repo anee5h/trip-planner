@@ -13694,6 +13694,52 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ghibli-park-parking-access",
+      "sequence": 17,
+      "date": "2026-12-16",
+      "title": "Allow rental and personal cars to Moricoro Park parking",
+      "baseCommit": "f55def5b1eee95bfed1dfcdf1d88cc794c3e8d86",
+      "pr": {
+        "label": "fix/detail-car-intent",
+        "status": "Prepared for review",
+        "url": null
+      },
+      "reason": "Ghibli Park directs drivers to the surrounding park parking facilities. Route to North 1 and continue on foot.",
+      "sources": [
+        {
+          "url": "https://ghibli-park.jp/access",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.aichi-koen.com/moricoro/access/",
+          "checkedOn": "2026-12-16"
+        }
+      ],
+      "validation": {
+        "automated": [
+          "DestinationDetailsTransport tests passed for rental and personal cars."
+        ],
+        "manual": ["Checked visitor guidance and parking location."]
+      },
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "9fa45f900725855845fd8d386ae4234d9158dd702adbd42a7a4f7fd89a760743",
+      "afterCanonicalSha256": "86f61cf572911b2d18d43e99600c74f31572214262712920b0df558577ba887a",
+      "records": [
+        {
+          "id": "ghibli-park-nagakute",
+          "changes": [
+            {
+              "path": ["localAccessModes"],
+              "beforePresent": true,
+              "before": ["train", "bus"],
+              "afterPresent": true,
+              "after": ["train", "bus", "car", "my_car"]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

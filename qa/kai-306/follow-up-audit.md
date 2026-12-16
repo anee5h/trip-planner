@@ -943,3 +943,18 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 - Source (2026-12-15): [https://www.osakacastle.net/guide/](https://www.osakacastle.net/guide/) — Official Main Tower guide confirms 大人 1,200円 (includes Toyotomi Stone Wall Museum), 09:00–18:00 (last entry 17:30), closed Dec 28–Jan 1.
 - Source (2026-12-15): [https://www.osakacastlepark.jp/](https://www.osakacastlepark.jp/) — Official Osaka Castle Park site confirms park grounds entry is free while individual facilities inside the park charge separately.
 - Residual: Hero image metadata (Osaka-zu byobu Wikimedia Commons credit) remains tracked separately under media hygiene.
+
+## 17. Allow rental and personal cars to Moricoro Park parking
+
+- Date: 2026-12-16.
+- Reason: Ghibli Park directs drivers to the surrounding park parking facilities. Route to North 1 and continue on foot.
+- Related PR: fix/detail-car-intent (Prepared for review).
+- Canonical SHA-256: `9fa45f900725` → `86f61cf57291`.
+- Revert: no.
+
+- Source (2026-12-16): [https://ghibli-park.jp/access](https://ghibli-park.jp/access).
+- Source (2026-12-16): [https://www.aichi-koen.com/moricoro/access/](https://www.aichi-koen.com/moricoro/access/).
+
+### ghibli-park-nagakute
+
+- Changed paths: `localAccessModes`.
