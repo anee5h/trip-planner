@@ -1898,7 +1898,13 @@
     "kind": "lake",
     "status": "verified",
     "relationships": {
-      "parentDestinationId": "fujikawaguchiko-town"
+      "parentDestinationId": "fujikawaguchiko-town",
+      "nearbyDestinationIds": [
+        "oishi-park",
+        "oshino-hakkai",
+        "arakurayama-sengen-park-yamanashi",
+        "fuji-q-highland"
+      ]
     }
   },
   {
@@ -1912,6 +1918,24 @@
     "relationships": {}
   },
   {
+    "id": "fuji-q-highland",
+    "name": "Fuji-Q Highland",
+    "prefecture": "Yamanashi",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "theme_park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "fujiyoshida-city",
+      "nearbyDestinationIds": [
+        "arakurayama-sengen-park-yamanashi",
+        "oshino-hakkai",
+        "oishi-park",
+        "fuji-5-lake"
+      ]
+    }
+  },
+  {
     "id": "fujikawaguchiko-town",
     "name": "Fujikawaguchiko Town",
     "prefecture": "Yamanashi",
@@ -1920,12 +1944,8 @@
     "kind": "town",
     "status": "verified",
     "relationships": {
-      "featuredDestinationIds": ["fuji-5-lake"],
-      "nearbyDestinationIds": [
-        "nagoya-city",
-        "shirakawa-village",
-        "nagano-city"
-      ]
+      "featuredDestinationIds": ["fuji-5-lake", "oishi-park"],
+      "nearbyDestinationIds": ["fujiyoshida-city", "oshino-hakkai", "kofu-city"]
     }
   },
   {
@@ -2002,7 +2022,16 @@
     "kind": "city",
     "status": "verified",
     "relationships": {
-      "featuredDestinationIds": []
+      "featuredDestinationIds": [
+        "arakurayama-sengen-park-yamanashi",
+        "fuji-q-highland"
+      ],
+      "nearbyDestinationIds": [
+        "fujikawaguchiko-town",
+        "oshino-hakkai",
+        "fuji-5-lake",
+        "oishi-park"
+      ]
     }
   },
   {
@@ -9112,6 +9141,24 @@
     }
   },
   {
+    "id": "oishi-park",
+    "name": "Oishi Park",
+    "prefecture": "Yamanashi",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "fujikawaguchiko-town",
+      "nearbyDestinationIds": [
+        "fuji-5-lake",
+        "oshino-hakkai",
+        "fuji-q-highland",
+        "arakurayama-sengen-park-yamanashi"
+      ]
+    }
+  },
+  {
     "id": "oka-castle-oita",
     "name": "Oka Castle",
     "prefecture": "Oita",
@@ -9631,6 +9678,23 @@
     "status": "beta",
     "relationships": {
       "parentDestinationId": "matsushima-town"
+    }
+  },
+  {
+    "id": "oshino-hakkai",
+    "name": "Oshino Hakkai",
+    "prefecture": "Yamanashi",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "nature",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "fujiyoshida-city",
+        "fuji-5-lake",
+        "oishi-park",
+        "fuji-q-highland"
+      ]
     }
   },
   {

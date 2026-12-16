@@ -13740,6 +13740,1144 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kai-514-fuji-north-a",
+      "sequence": 18,
+      "date": "2026-12-16",
+      "title": "KAI-514 add Oshino Hakkai, Oishi Park and Fuji-Q Highland; repair Fuji-north links",
+      "baseCommit": "08b1958f3babc2444a55b9801359343fcafd5ff2",
+      "pr": {
+        "label": "KAI-514 Fuji north A",
+        "status": "Prepared for review",
+        "url": null
+      },
+      "reason": "Add the reviewed Fuji-north pilot destinations and update the existing Fuji Five Lakes, Fujikawaguchiko and Fujiyoshida relationships and prose.",
+      "sources": [
+        {
+          "url": "https://www.vill.oshino.lg.jp/page/1631.html",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.vill.oshino.lg.jp/site/kanko/1606.html",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.town.fujikawaguchiko.lg.jp/ka/info.php?if_id=2346",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://fujisan.ne.jp/sightseeing/1652/",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.fujiq.jp/en/ticket/index.html",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.fujiq.jp/en/company/index.html",
+          "checkedOn": "2026-12-16"
+        }
+      ],
+      "validation": {
+        "automated": [
+          "KAI-514 data/search/relationship/admission tests passed.",
+          "check:catalog-ci, validate:catalog-fast, check:catalog-sync and validate:images:changed passed."
+        ],
+        "manual": [
+          "Checked official Oshino Village, Fujikawaguchiko Town/Tourism, Fujikyu Bus and Fuji-Q pages on 2026-12-16.",
+          "Reviewed EN/JA copy, image licences and hub relationships."
+        ]
+      },
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "86f61cf572911b2d18d43e99600c74f31572214262712920b0df558577ba887a",
+      "afterCanonicalSha256": "899ad3951c45832f2a6734e52aeeb8a2436ad40db191d7377ad8d309e16abbde",
+      "records": [
+        {
+          "id": "fuji-5-lake",
+          "changes": [
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                "oishi-park",
+                "oshino-hakkai",
+                "arakurayama-sengen-park-yamanashi",
+                "fuji-q-highland"
+              ],
+              "beforeParentKeys": ["parentDestinationId"],
+              "afterParentKeys": ["parentDestinationId", "nearbyDestinationIds"]
+            }
+          ]
+        },
+        {
+          "id": "fujikawaguchiko-town",
+          "changes": [
+            {
+              "path": ["description"],
+              "beforePresent": true,
+              "before": "Premier Mount Fuji viewing resort town centered around Lake Kawaguchiko, Chureito Pagoda, and Fuji-Q Highland.",
+              "afterPresent": true,
+              "after": "Premier Mount Fuji viewing resort town centered on Lake Kawaguchiko, Oishi Park, and the Fuji Five Lakes."
+            },
+            {
+              "path": ["relationships", "featuredDestinationIds"],
+              "beforePresent": true,
+              "before": ["fuji-5-lake"],
+              "afterPresent": true,
+              "after": ["fuji-5-lake", "oishi-park"]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": true,
+              "before": ["nagoya-city", "shirakawa-village", "nagano-city"],
+              "afterPresent": true,
+              "after": ["fujiyoshida-city", "oshino-hakkai", "kofu-city"]
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance major, 1 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance major, 2 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "fujiyoshida-city",
+          "changes": [
+            {
+              "path": ["relationships", "featuredDestinationIds"],
+              "beforePresent": true,
+              "before": [],
+              "afterPresent": true,
+              "after": ["arakurayama-sengen-park-yamanashi", "fuji-q-highland"],
+              "beforeParentKeys": ["featuredDestinationIds"],
+              "afterParentKeys": [
+                "featuredDestinationIds",
+                "nearbyDestinationIds"
+              ]
+            },
+            {
+              "path": ["relationships", "nearbyDestinationIds"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                "fujikawaguchiko-town",
+                "oshino-hakkai",
+                "fuji-5-lake",
+                "oishi-park"
+              ]
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance notable, 1 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance notable, 2 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "oshino-hakkai",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "oshino-hakkai",
+                "name": "Oshino Hakkai",
+                "nameJa": "忍野八海",
+                "aliases": [
+                  "Oshino Hakkai Springs",
+                  "Oshino-Hakkai",
+                  "おしのはっかい"
+                ],
+                "prefecture": "Yamanashi",
+                "region": "Chubu",
+                "kind": "nature",
+                "role": "standalone",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Yamanashi:oshino",
+                "coordinates": {
+                  "lat": 35.4603,
+                  "lng": 138.8327
+                },
+                "categories": [
+                  "Nature",
+                  "Springs",
+                  "Village Walk",
+                  "World Heritage Site"
+                ],
+                "tags": [
+                  "Oshino Hakkai",
+                  "忍野八海",
+                  "Oshino-Hakkai",
+                  "Yamanashi",
+                  "Mount Fuji",
+                  "Springs",
+                  "World Heritage"
+                ],
+                "description": "Eight spring-fed ponds in Oshino Village, fed by Mount Fuji snowmelt and spring water. A village walk past thatched roofs, waterwheels and clear ponds, with Mount Fuji views; part of the Mount Fuji World Heritage site.",
+                "highlights": [
+                  "Eight sacred spring ponds, including Waku Pond",
+                  "Thatched-roof village lanes and waterwheels",
+                  "Mount Fuji views across the ponds"
+                ],
+                "notes": "Most ponds and village paths are free to visit day and night; night walking is not recommended because there are few streetlights. Sokonashi Pond is inside the Harunoki-bayashi Museum (09:00–17:00; ¥300 adult, ¥150 child, ¥100 preschool; closed days vary) and private parking lots charge separately. Fujikyu Bus runs from Fujisan Station to the Oshino Hakkai stop (about 25 minutes; the stop is about 3 minutes on foot), and direct highway buses from Shinjuku also stop at Oshino Hakkai.",
+                "notesJa": "池と集落の散策は基本的に無料で、時間制限なく見学できます（夜間は街灯が少ないため散策は控えめに）。底抜池は「榛の木林資料館」の敷地内にあり、開館時間9:00〜17:00、入館料は大人300円・小学生以下150円・幼児100円です（休館日は資料館により異なります）。周辺の駐車場は民間の有料駐車場をご利用ください。富士山駅から富士急バスで「忍野八海」バス停下車、徒歩約3分です。",
+                "reservation": "No reservation required; buses and private parking operate without booking.",
+                "reservationJa": "予約不要（バス・民間駐車場は当日利用）。",
+                "parking": "No village-operated free lot; use private paid parking around Oshino Hakkai (fees vary by lot).",
+                "parkingJa": "村営の無料駐車場はありません。忍野八海周辺の民間有料駐車場をご利用ください（料金は各駐車場により異なります）。",
+                "openingHours": "Open access (natural landscape); Sokonashi Pond follows the Harunoki-bayashi Museum's hours and requires museum admission.",
+                "openingHoursJa": "自然景観のため常時見学可能。底抜池は榛の木林資料館の開館時間に従い、入館料が必要です。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://www.vill.oshino.lg.jp/page/1631.html"
+                },
+                "content": {
+                  "en": {
+                    "name": "Oshino Hakkai",
+                    "description": "Eight spring-fed ponds in Oshino Village, fed by Mount Fuji snowmelt and spring water. A village walk past thatched roofs, waterwheels and clear ponds, with Mount Fuji views; part of the Mount Fuji World Heritage site.",
+                    "highlights": [
+                      "Eight sacred spring ponds, including Waku Pond",
+                      "Thatched-roof village lanes and waterwheels",
+                      "Mount Fuji views across the ponds"
+                    ],
+                    "notes": "Most ponds and village paths are free to visit day and night; night walking is not recommended because there are few streetlights. Sokonashi Pond is inside the Harunoki-bayashi Museum (09:00–17:00; ¥300 adult, ¥150 child, ¥100 preschool; closed days vary) and private parking lots charge separately. Fujikyu Bus runs from Fujisan Station to the Oshino Hakkai stop (about 25 minutes; the stop is about 3 minutes on foot), and direct highway buses from Shinjuku also stop at Oshino Hakkai.",
+                    "reservation": "No reservation required; buses and private parking operate without booking.",
+                    "parking": "No village-operated free lot; use private paid parking around Oshino Hakkai (fees vary by lot).",
+                    "openingHours": "Open access (natural landscape); Sokonashi Pond follows the Harunoki-bayashi Museum's hours and requires museum admission."
+                  },
+                  "ja": {
+                    "name": "忍野八海",
+                    "description": "富士山の伏流水が湧き出す八つの池がある忍野村の集落。茅葺き屋根の家並みや水車、澄んだ池と富士山の眺めを楽しめる散策地で、世界文化遺産「富士山」の構成資産の一つです。",
+                    "highlights": [
+                      "湧池など八つの霊場湧水池",
+                      "茅葺き屋根の集落と水車",
+                      "池越しに望む富士山"
+                    ],
+                    "notes": "池と集落の散策は基本的に無料で、時間制限なく見学できます（夜間は街灯が少ないため散策は控えめに）。底抜池は「榛の木林資料館」の敷地内にあり、開館時間9:00〜17:00、入館料は大人300円・小学生以下150円・幼児100円です（休館日は資料館により異なります）。周辺の駐車場は民間の有料駐車場をご利用ください。富士山駅から富士急バスで「忍野八海」バス停下車、徒歩約3分です。",
+                    "reservation": "予約不要（バス・民間駐車場は当日利用）。",
+                    "parking": "村営の無料駐車場はありません。忍野八海周辺の民間有料駐車場をご利用ください（料金は各駐車場により異なります）。",
+                    "openingHours": "自然景観のため常時見学可能。底抜池は榛の木林資料館の開館時間に従い、入館料が必要です。"
+                  }
+                },
+                "officialWebsite": "https://www.vill.oshino.lg.jp/site/kanko/1587.html",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Oshino_Hakkai_-_Oshino6878.jpg/1920px-Oshino_Hakkai_-_Oshino6878.jpg",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Oshino_Hakkai_-_Oshino6878.jpg/1920px-Oshino_Hakkai_-_Oshino6878.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC0",
+                  "attribution": "lumoplank, CC0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oshino_Hakkai_-_Oshino6878.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 1.5,
+                  "max": 3
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial visit range for walking the central Oshino Hakkai ponds and village paths; Deguchi Pond is a separate drive."
+                },
+                "walkingMin": 90,
+                "walkingIntensity": "medium",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for the central pond circuit and village lanes."
+                },
+                "indoorPercent": 10,
+                "comfort": {
+                  "heatTolerance": 6,
+                  "rainFriendly": 4,
+                  "walkingIntensity": 5
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for an outdoor village walk with limited shelter."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "moderate",
+                "ratings": {
+                  "overall": 8.8,
+                  "couple": 8.5,
+                  "summer": 8.2,
+                  "winter": 8,
+                  "rain": 6.5,
+                  "food": 7.2,
+                  "photography": 9.2,
+                  "relaxation": 8,
+                  "value": 9,
+                  "uniqueness": 8.8
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 9,
+                  "summer": 7.5,
+                  "autumn": 9,
+                  "winter": 7.5
+                },
+                "bestMonths": [4, 5, 10, 11],
+                "bestSeason": "Spring & Autumn",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "medium",
+                  "basis": "Official Oshino Village and JNTO pages describe year-round springs with seasonal foliage and snow views; this is an editorial seasonal vector."
+                },
+                "status": "published",
+                "addedAt": "2026-12-16",
+                "admission": {
+                  "state": "not_applicable",
+                  "provenance": "verified_source",
+                  "reasonCode": "free_area_with_optional_paid_components",
+                  "cost": {
+                    "kind": "not_applicable"
+                  },
+                  "scope": "open_area",
+                  "basis": "Oshino Village official FAQ states Oshino Hakkai is a natural landscape open 24 hours for viewing, with no entrance gate per the Oshino Tourism Association Q&A; most ponds and village paths are public. Sokonashi Pond is inside the Harunoki-bayashi Museum grounds with museum admission (¥300 adult, ¥150 child, ¥100 preschool) and 09:00–17:00 museum hours; surrounding private parking is paid and varies by lot. Optional paid components are not included.",
+                  "sourceUrls": [
+                    "https://www.vill.oshino.lg.jp/page/1631.html",
+                    "https://www.vill.oshino.lg.jp/site/kanko/1613.html",
+                    "https://oshino-navi.com/archives/news/1868"
+                  ],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12,
+                  "optionalPaidComponents": [
+                    {
+                      "name": "Sokonashi Pond inside Harunoki-bayashi Museum (adult admission)",
+                      "price": 300,
+                      "sourceUrl": "https://www.vill.oshino.lg.jp/page/1631.html"
+                    },
+                    {
+                      "name": "Private parking around Oshino Hakkai (fees vary by lot)",
+                      "sourceUrl": "https://www.vill.oshino.lg.jp/site/kanko/1613.html"
+                    }
+                  ]
+                },
+                "localTransport": {
+                  "kind": "unavailable",
+                  "reason": "other",
+                  "detail": "Fujikyu Bus links Fujisan Station to the Oshino Hakkai stop (about 25 minutes per Oshino Village access guidance; the stop is about 3 minutes on foot per Fujikyu Bus), the Fujikko-go loop also serves Oshino Hakkai, and direct highway buses from Shinjuku stop there. Because multiple gateways and bus products apply, a single required local-transport fare is not encoded; the shared origin-aware service returns a rough transit estimate or an unsupported car leg rather than a verified local route."
+                },
+                "relationships": {
+                  "nearbyDestinationIds": [
+                    "fujiyoshida-city",
+                    "fuji-5-lake",
+                    "oishi-park",
+                    "fuji-q-highland"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-16",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-16",
+                  "freshness": "current",
+                  "changeSummary": "KAI-514: added Oshino Hakkai with verified EN/JA identity, hours, public-area and optional paid-component scope, access evidence and nearby Fuji-north links.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://www.vill.oshino.lg.jp/site/kanko/1587.html",
+                      "title": "Oshino Village: Oshino Hakkai (World Heritage component)",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.vill.oshino.lg.jp/page/1631.html",
+                      "title": "Oshino Village FAQ: Oshino Hakkai hours and Sokonashi Pond admission",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.vill.oshino.lg.jp/site/kanko/1606.html",
+                      "title": "Oshino Village access guide",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.vill.oshino.lg.jp/site/kanko/1613.html",
+                      "title": "Oshino Village map and parking guidance",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "tourism_board",
+                      "url": "https://oshino-navi.com/archives/news/1868",
+                      "title": "Oshino Village Tourism Association Q&A",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "tourism_board",
+                      "url": "https://www.japan.travel/en/spot/1327/",
+                      "title": "JNTO: Oshino Hakkai",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://www.wikidata.org/wiki/Q11072216",
+                      "title": "Wikidata: Oshino Hakkai coordinates",
+                      "accessedAt": "2026-12-16"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://www.vill.oshino.lg.jp/site/kanko/1587.html",
+                        "title": "Oshino Village: Oshino Hakkai (World Heritage component)",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://www.vill.oshino.lg.jp/page/1631.html",
+                        "title": "Oshino Village FAQ: Oshino Hakkai hours and Sokonashi Pond admission",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.vill.oshino.lg.jp/site/kanko/1606.html",
+                        "title": "Oshino Village access guide",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://www.vill.oshino.lg.jp/page/1631.html",
+                        "title": "Oshino Village FAQ: Oshino Hakkai hours and Sokonashi Pond admission",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://www.vill.oshino.lg.jp/page/1631.html",
+                        "title": "Oshino Village FAQ: Oshino Hakkai hours and Sokonashi Pond admission",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.vill.oshino.lg.jp/site/kanko/1613.html",
+                        "title": "Oshino Village map and parking guidance",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "manual",
+                        "url": "https://www.wikidata.org/wiki/Q11072216",
+                        "title": "Wikidata: Oshino Hakkai coordinates",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 8.8,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-9\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1130
+            }
+          ]
+        },
+        {
+          "id": "oishi-park",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "oishi-park",
+                "name": "Oishi Park",
+                "nameJa": "大石公園",
+                "aliases": ["Ōishi Park", "Oishi-Koen", "おおいしこうえん"],
+                "prefecture": "Yamanashi",
+                "region": "Chubu",
+                "kind": "park",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "notable",
+                "municipalityId": "Yamanashi:fujikawaguchiko",
+                "coordinates": {
+                  "lat": 35.5232915,
+                  "lng": 138.7465298
+                },
+                "categories": ["Nature", "Park", "Lakeside", "Flower Garden"],
+                "tags": [
+                  "Oishi Park",
+                  "大石公園",
+                  "Ōishi Park",
+                  "Kawaguchiko",
+                  "Mount Fuji",
+                  "Lavender",
+                  "Kochia"
+                ],
+                "description": "A public lakeside park on the north shore of Lake Kawaguchiko, with open views across the water to Mount Fuji, early-summer lavender, autumn kochia and a roughly 350-metre flower walk.",
+                "highlights": [
+                  "Lake Kawaguchiko views of Mount Fuji",
+                  "Early-summer lavender and autumn kochia",
+                  "Flower-lined lakeside paths"
+                ],
+                "notes": "Park entry is free. Lavender blooms in early summer and kochia turns red in autumn; Fuji views depend on clear weather. Water fountains are off from mid-December to the end of March, and there are no trash bins; wheelchair-accessible toilets are at the adjacent Kawaguchiko Natural Living Center. From Kawaguchiko Station, take the Kawaguchiko Sightseeing Bus Red Line to the Kawaguchiko Natural Living Center (Oishi Park) stop, about 27 minutes. Parking is on site; from January 1, 2027, large buses must use the temporary Oishi Park lot about 3 minutes on foot.",
+                "notesJa": "入園無料。ラベンダーは初夏、コキアは秋に見頃を迎えます（富士山の眺めは天候次第）。水飲み場は12月中旬〜3月末日まで利用できず、ゴミ箱はありません。車いす対応トイレは隣接する河口湖自然生活館をご利用ください。河口湖駅から河口湖周遊バス（レッドライン）で約27分、「河口湖自然生活館（大石公園）」下車すぐ。駐車場は園内にありますが、2027年1月1日より大型バスは大石公園駐車場への進入・駐車が禁止となり、徒歩約3分の大石公園臨時駐車場をご利用ください。",
+                "reservation": "No reservation required; the park is always open.",
+                "reservationJa": "予約不要（公園は常時開放）。",
+                "parking": "Parking on site for regular cars; from January 1, 2027, large buses are banned from the Oishi Park lot and must use the temporary lot about 3 minutes on foot.",
+                "parkingJa": "乗用車用駐車場あり。2027年1月1日より大型バスは大石公園駐車場を利用できず、徒歩約3分の大石公園臨時駐車場へ移動します。",
+                "openingHours": "Always open (public park).",
+                "openingHoursJa": "公園のため常時開放（入園自由）。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://fujisan.ne.jp/sightseeing/1652/"
+                },
+                "content": {
+                  "en": {
+                    "name": "Oishi Park",
+                    "description": "A public lakeside park on the north shore of Lake Kawaguchiko, with open views across the water to Mount Fuji, early-summer lavender, autumn kochia and a roughly 350-metre flower walk.",
+                    "highlights": [
+                      "Lake Kawaguchiko views of Mount Fuji",
+                      "Early-summer lavender and autumn kochia",
+                      "Flower-lined lakeside paths"
+                    ],
+                    "notes": "Park entry is free. Lavender blooms in early summer and kochia turns red in autumn; Fuji views depend on clear weather. Water fountains are off from mid-December to the end of March, and there are no trash bins; wheelchair-accessible toilets are at the adjacent Kawaguchiko Natural Living Center. From Kawaguchiko Station, take the Kawaguchiko Sightseeing Bus Red Line to the Kawaguchiko Natural Living Center (Oishi Park) stop, about 27 minutes. Parking is on site; from January 1, 2027, large buses must use the temporary Oishi Park lot about 3 minutes on foot.",
+                    "reservation": "No reservation required; the park is always open.",
+                    "parking": "Parking on site for regular cars; from January 1, 2027, large buses are banned from the Oishi Park lot and must use the temporary lot about 3 minutes on foot.",
+                    "openingHours": "Always open (public park)."
+                  },
+                  "ja": {
+                    "name": "大石公園",
+                    "description": "河口湖北岸にある湖畔公園。湖越しに富士山を望み、初夏のラベンダーや秋のコキア、全長約350mの花街道を楽しめます。",
+                    "highlights": [
+                      "河口湖越しの富士山の眺め",
+                      "初夏のラベンダーと秋のコキア",
+                      "湖畔の花街道"
+                    ],
+                    "notes": "入園無料。ラベンダーは初夏、コキアは秋に見頃を迎えます（富士山の眺めは天候次第）。水飲み場は12月中旬〜3月末日まで利用できず、ゴミ箱はありません。車いす対応トイレは隣接する河口湖自然生活館をご利用ください。河口湖駅から河口湖周遊バス（レッドライン）で約27分、「河口湖自然生活館（大石公園）」下車すぐ。駐車場は園内にありますが、2027年1月1日より大型バスは大石公園駐車場への進入・駐車が禁止となり、徒歩約3分の大石公園臨時駐車場をご利用ください。",
+                    "reservation": "予約不要（公園は常時開放）。",
+                    "parking": "乗用車用駐車場あり。2027年1月1日より大型バスは大石公園駐車場を利用できず、徒歩約3分の大石公園臨時駐車場へ移動します。",
+                    "openingHours": "公園のため常時開放（入園自由）。"
+                  }
+                },
+                "officialWebsite": "https://www.town.fujikawaguchiko.lg.jp/ka/info.php?if_id=2346",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Mount_Fuji_from_Oishi_Park.jpg/1920px-Mount_Fuji_from_Oishi_Park.jpg",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Mount_Fuji_from_Oishi_Park.jpg/1920px-Mount_Fuji_from_Oishi_Park.jpg",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY-SA 4.0",
+                  "attribution": "Alpsdake, CC BY-SA 4.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_from_Oishi_Park.jpg"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 0.5,
+                  "max": 1.5
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial short-stop range for the lakeside garden, flower walk and optional visit to the adjacent Kawaguchiko Natural Living Center."
+                },
+                "walkingMin": 30,
+                "walkingIntensity": "medium",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for walking the lakeside paths and flower walk."
+                },
+                "indoorPercent": 5,
+                "comfort": {
+                  "heatTolerance": 6,
+                  "rainFriendly": 3,
+                  "walkingIntensity": 3
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for an exposed lakeside park; shelter is mainly in the adjacent facility."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "high",
+                "ratings": {
+                  "overall": 8.6,
+                  "couple": 8.8,
+                  "summer": 8.5,
+                  "winter": 8,
+                  "rain": 5.5,
+                  "food": 6,
+                  "photography": 9.4,
+                  "relaxation": 8.2,
+                  "value": 9,
+                  "uniqueness": 8
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 7,
+                  "summer": 8.5,
+                  "autumn": 8.5,
+                  "winter": 6
+                },
+                "bestMonths": [6, 7, 10],
+                "bestSeason": "Summer & Autumn",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "medium",
+                  "basis": "Fujikawaguchiko Tourism official spot page identifies early-summer lavender and autumn kochia as the seasonal highlights; this is an editorial seasonal vector."
+                },
+                "status": "published",
+                "addedAt": "2026-12-16",
+                "admission": {
+                  "state": "not_applicable",
+                  "provenance": "verified_source",
+                  "reasonCode": "no_single_admission_product",
+                  "cost": {
+                    "kind": "not_applicable"
+                  },
+                  "scope": "open_area",
+                  "basis": "Fujikawaguchiko Town official park page lists Oishi Park as a public urban park; the Fujikawaguchiko Tourism official spot page states 常時開放（公園のため入園自由）— always open with free entry for a public park. There is no single admission ticket; parking and purchases at the adjacent Kawaguchiko Natural Living Center are separate.",
+                  "sourceUrls": [
+                    "https://www.town.fujikawaguchiko.lg.jp/ka/info.php?if_id=2346",
+                    "https://fujisan.ne.jp/sightseeing/1652/"
+                  ],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12
+                },
+                "localTransport": {
+                  "kind": "unavailable",
+                  "reason": "other",
+                  "detail": "Kawaguchiko Station is linked to the Kawaguchiko Natural Living Center (Oishi Park) stop by the Kawaguchiko Sightseeing Bus Red Line (about 27 minutes; roughly every 15 minutes from 9:00 to 17:45, last return 18:27 per the operator timetable reviewed 2026-12-16; single-ride zone fare with an adult 1-Day Pass at ¥1,500). Because the origin gateway varies and the exact single-ride fare is not stored here, a single required local-transport fare is not encoded."
+                },
+                "relationships": {
+                  "parentDestinationId": "fujikawaguchiko-town",
+                  "nearbyDestinationIds": [
+                    "fuji-5-lake",
+                    "oshino-hakkai",
+                    "fuji-q-highland",
+                    "arakurayama-sengen-park-yamanashi"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-16",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-16",
+                  "freshness": "current",
+                  "changeSummary": "KAI-514: added Oishi Park as a Fujikawaguchiko child with verified public-park scope, seasonal notes, Red Line access evidence, parking notice and nearby Fuji-north links.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://www.town.fujikawaguchiko.lg.jp/ka/info.php?if_id=2346",
+                      "title": "Fujikawaguchiko Town: Oishi Park",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "tourism_board",
+                      "url": "https://fujisan.ne.jp/sightseeing/1652/",
+                      "title": "Fujikawaguchiko Tourism: Oishi Park",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "tourism_board",
+                      "url": "https://fujisan.ne.jp/news/6809/",
+                      "title": "Fujikawaguchiko Tourism: large-bus parking notice from January 1, 2027",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "tourism_board",
+                      "url": "https://bus.fujikyu.co.jp/fujitour/kawaguchiko/",
+                      "title": "Fujikyu Bus: Kawaguchiko sightseeing bus timetable and fares",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://www.wikidata.org/wiki/Q125680709",
+                      "title": "Wikidata: Oishi Park coordinates",
+                      "accessedAt": "2026-12-16"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "tourism_board",
+                        "url": "https://fujisan.ne.jp/sightseeing/1652/",
+                        "title": "Fujikawaguchiko Tourism: Oishi Park",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://www.town.fujikawaguchiko.lg.jp/ka/info.php?if_id=2346",
+                        "title": "Fujikawaguchiko Town: Oishi Park",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "tourism_board",
+                        "url": "https://fujisan.ne.jp/news/6809/",
+                        "title": "Fujikawaguchiko Tourism: large-bus parking notice from January 1, 2027",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "tourism_board",
+                        "url": "https://fujisan.ne.jp/sightseeing/1652/",
+                        "title": "Fujikawaguchiko Tourism: Oishi Park",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://www.town.fujikawaguchiko.lg.jp/ka/info.php?if_id=2346",
+                        "title": "Fujikawaguchiko Town: Oishi Park",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "tourism_board",
+                        "url": "https://fujisan.ne.jp/sightseeing/1652/",
+                        "title": "Fujikawaguchiko Tourism: Oishi Park",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "manual",
+                        "url": "https://www.wikidata.org/wiki/Q125680709",
+                        "title": "Wikidata: Oishi Park coordinates",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 6.2,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1131
+            }
+          ]
+        },
+        {
+          "id": "fuji-q-highland",
+          "changes": [
+            {
+              "path": [],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "id": "fuji-q-highland",
+                "name": "Fuji-Q Highland",
+                "nameJa": "富士急ハイランド",
+                "aliases": [
+                  "Fuji Q Highland",
+                  "Fujikyu Highland",
+                  "富士急",
+                  "ふじきゅうハイランド"
+                ],
+                "prefecture": "Yamanashi",
+                "region": "Chubu",
+                "kind": "theme_park",
+                "role": "poi",
+                "placeType": "destination",
+                "importance": "major",
+                "municipalityId": "Yamanashi:fujiyoshida",
+                "coordinates": {
+                  "lat": 35.4893,
+                  "lng": 138.7819
+                },
+                "categories": [
+                  "Theme Park",
+                  "Family",
+                  "Amusement Park",
+                  "Entertainment"
+                ],
+                "tags": [
+                  "Fuji-Q Highland",
+                  "富士急ハイランド",
+                  "Fuji-Q",
+                  "Yamanashi",
+                  "Fujiyoshida",
+                  "Theme Park",
+                  "Roller Coasters",
+                  "Thomas Land"
+                ],
+                "description": "A large Fuji foothills theme park in Fujiyoshida with record-holding roller coasters, Thomas Land, anime and family attractions. Park admission is free; rides are paid individually or with a One-day Pass.",
+                "highlights": [
+                  "Roller coasters including Fujiyama",
+                  "Thomas Land and family attractions",
+                  "Free park admission with optional ride passes"
+                ],
+                "notes": "Park admission is free (a free admission ticket is issued); rides are paid separately or with a One-day Pass, which costs ¥6,000–7,900 for adults (18–64) depending on the date. Parking is charged separately: 90 minutes are free for park users under the standard scheme, while event days may be prepaid with no free period. Nearest rail station: Fujikyu-Highland Station on the Fujikyuko Line; buses stop near the park.",
+                "notesJa": "入園は無料（無料入園券を発行）。アトラクションは都度料金またはワンデイパス（大人18〜64歳：6,000〜7,900円、日付により変動）で利用します。駐車場は別料金で、通常は入場ゲート通過から90分以内無料です（イベント日は前払いで無料時間がない場合があります）。最寄り駅は富士急行線「富士急ハイランド駅」で、バスも園の周辺に停車します。",
+                "reservation": "No reservation needed for entry; One-day Passes and other tickets can be bought online and prices vary by date.",
+                "reservationJa": "入園の予約は不要。ワンデイパス等はオンラインでも購入でき、料金は日付により異なります。",
+                "parking": "Paid parking on site; 90 minutes free for park users under the standard scheme (event days may be prepaid with no free period).",
+                "parkingJa": "園内駐車場は有料。通常は入園ゲート通過から90分以内無料（イベント日は前払いで無料時間がない場合があります）。",
+                "openingHours": "Hours vary by date; the park also has scheduled closed days. Check the official park calendar before visiting.",
+                "openingHoursJa": "営業時間は日付により異なり、休園日もあります。訪問前に公式カレンダーをご確認ください。",
+                "openingHoursMetadata": {
+                  "verifiedAt": "2026-12-16",
+                  "sourceUrl": "https://www.fujiq.jp/en/schedule/index.html"
+                },
+                "content": {
+                  "en": {
+                    "name": "Fuji-Q Highland",
+                    "description": "A large Fuji foothills theme park in Fujiyoshida with record-holding roller coasters, Thomas Land, anime and family attractions. Park admission is free; rides are paid individually or with a One-day Pass.",
+                    "highlights": [
+                      "Roller coasters including Fujiyama",
+                      "Thomas Land and family attractions",
+                      "Free park admission with optional ride passes"
+                    ],
+                    "notes": "Park admission is free (a free admission ticket is issued); rides are paid separately or with a One-day Pass, which costs ¥6,000–7,900 for adults (18–64) depending on the date. Parking is charged separately: 90 minutes are free for park users under the standard scheme, while event days may be prepaid with no free period. Nearest rail station: Fujikyu-Highland Station on the Fujikyuko Line; buses stop near the park.",
+                    "reservation": "No reservation needed for entry; One-day Passes and other tickets can be bought online and prices vary by date.",
+                    "parking": "Paid parking on site; 90 minutes free for park users under the standard scheme (event days may be prepaid with no free period).",
+                    "openingHours": "Hours vary by date; the park also has scheduled closed days. Check the official park calendar before visiting."
+                  },
+                  "ja": {
+                    "name": "富士急ハイランド",
+                    "description": "富士吉田市にある富士山麓の大型テーマパーク。世界記録を持つ絶叫コースターやトーマスランド、アニメ・ファミリー向けアトラクションが集まります。入園は無料で、アトラクションは都度料金またはワンデイパスで利用します。",
+                    "highlights": [
+                      "フジヤマなど絶叫コースター",
+                      "トーマスランドとファミリー向け施設",
+                      "入園無料・乗り物は別料金"
+                    ],
+                    "notes": "入園は無料（無料入園券を発行）。アトラクションは都度料金またはワンデイパス（大人18〜64歳：6,000〜7,900円、日付により変動）で利用します。駐車場は別料金で、通常は入場ゲート通過から90分以内無料です（イベント日は前払いで無料時間がない場合があります）。最寄り駅は富士急行線「富士急ハイランド駅」で、バスも園の周辺に停車します。",
+                    "reservation": "入園の予約は不要。ワンデイパス等はオンラインでも購入でき、料金は日付により異なります。",
+                    "parking": "園内駐車場は有料。通常は入園ゲート通過から90分以内無料（イベント日は前払いで無料時間がない場合があります）。",
+                    "openingHours": "営業時間は日付により異なり、休園日もあります。訪問前に公式カレンダーをご確認ください。"
+                  }
+                },
+                "officialWebsite": "https://www.fujiq.jp/en/",
+                "officialWebsiteRequirement": "required",
+                "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/FujiQ_Highland_MainGate.JPG/1920px-FujiQ_Highland_MainGate.JPG",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/FujiQ_Highland_MainGate.JPG/1920px-FujiQ_Highland_MainGate.JPG",
+                "imageMetadata": {
+                  "source": "Wikimedia Commons",
+                  "license": "CC BY-SA 3.0",
+                  "attribution": "Nayvik, CC BY-SA 3.0, via Wikimedia Commons",
+                  "sourceUrl": "https://commons.wikimedia.org/wiki/File:FujiQ_Highland_MainGate.JPG"
+                },
+                "transportOptions": {},
+                "travelEstimate": {
+                  "confidence": "beta"
+                },
+                "collections": [],
+                "recommendedVisitHours": {
+                  "min": 4,
+                  "max": 8
+                },
+                "durationMetadata": {
+                  "method": "manual",
+                  "modelVersion": "duration-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial theme-park day range including rides, meals and queues; not a fixed ride schedule."
+                },
+                "walkingMin": 210,
+                "walkingIntensity": "high",
+                "walkingMetadata": {
+                  "method": "manual",
+                  "unit": "minutes",
+                  "modelVersion": "walking-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for walking between attractions and queues across the park."
+                },
+                "indoorPercent": 20,
+                "comfort": {
+                  "heatTolerance": 6,
+                  "rainFriendly": 5,
+                  "walkingIntensity": 7
+                },
+                "comfortMetadata": {
+                  "method": "manual",
+                  "modelVersion": "comfort-model-v1",
+                  "confidence": "low",
+                  "basis": "Editorial estimate for an outdoor theme park with some indoor shows and restaurants."
+                },
+                "crowdMetadata": {
+                  "method": "unknown",
+                  "modelVersion": "crowd-model-v1",
+                  "confidence": "unknown",
+                  "basis": "No stable crowd vector was verified; unknown stays unknown."
+                },
+                "weatherDependence": "high",
+                "ratings": {
+                  "overall": 8.7,
+                  "couple": 8.5,
+                  "summer": 8.8,
+                  "winter": 7.8,
+                  "rain": 5.5,
+                  "food": 7,
+                  "photography": 8.5,
+                  "relaxation": 6.5,
+                  "value": 7.8,
+                  "uniqueness": 9.2
+                },
+                "ratingsSchemaVersion": 2,
+                "ratingMetadata": {
+                  "rubricVersion": 2,
+                  "method": "manual",
+                  "confidence": "low"
+                },
+                "season": {
+                  "spring": 8,
+                  "summer": 8,
+                  "autumn": 8.5,
+                  "winter": 6.5
+                },
+                "bestMonths": [4, 5, 10, 11],
+                "bestSeason": "Spring & Autumn",
+                "seasonMetadata": {
+                  "method": "manual",
+                  "modelVersion": "season-model-v1",
+                  "confidence": "medium",
+                  "basis": "Editorial theme-park seasonal preference for milder spring and autumn weather; outdoor rides are weather-dependent."
+                },
+                "status": "published",
+                "addedAt": "2026-12-16",
+                "admission": {
+                  "state": "verified_free",
+                  "provenance": "verified_source",
+                  "cost": {
+                    "kind": "bounded",
+                    "min": 0,
+                    "max": 0
+                  },
+                  "scope": "general_entry",
+                  "basis": "Official Fuji-Q Highland ticket page lists Free entrance / 入園無料: general park entry is free admission with a 無料入園券 (free admission ticket). Rides and One-day Passes (adult ¥6,000–7,900 by date) are separate optional purchases and are not included.",
+                  "sourceUrls": [
+                    "https://www.fujiq.jp/en/ticket/index.html",
+                    "https://www.fujiq.jp/en/ticket/packing0320.html"
+                  ],
+                  "checkedAt": "2026-12-16",
+                  "reviewIntervalMonths": 12
+                },
+                "localTransport": {
+                  "kind": "unavailable",
+                  "reason": "other",
+                  "detail": "Nearest rail access is Fujikyu-Highland Station on the Fujikyuko Line, and Fujikyu Bus also serves the park. Official sources reviewed 2026-12-16 confirm the station and bus access but do not provide a single station-to-gate fare and walking time suitable for a verified required-access fact, so the shared origin-aware service's unsupported car leg and rough transit results remain explicit."
+                },
+                "relationships": {
+                  "parentDestinationId": "fujiyoshida-city",
+                  "nearbyDestinationIds": [
+                    "arakurayama-sengen-park-yamanashi",
+                    "oshino-hakkai",
+                    "oishi-park",
+                    "fuji-5-lake"
+                  ]
+                },
+                "editorial": {
+                  "lifecycle": "published",
+                  "reviewedAt": "2026-12-16",
+                  "reviewedBy": "Meguruto editorial",
+                  "checkedAt": "2026-12-16",
+                  "freshness": "current",
+                  "changeSummary": "KAI-514: added Fuji-Q Highland as a Fujiyoshida child with verified free base admission, separate optional ride/pass costs, locality, hours, access evidence and nearby Fuji-north links.",
+                  "sources": [
+                    {
+                      "type": "official",
+                      "url": "https://www.fujiq.jp/en/ticket/index.html",
+                      "title": "Fuji-Q Highland tickets and prices",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.fujiq.jp/en/schedule/index.html",
+                      "title": "Fuji-Q Highland park hours and operating calendar",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.fujiq.jp/en/access/index.html",
+                      "title": "Fuji-Q Highland directions to the park",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.fujiq.jp/en/ticket/packing0320.html",
+                      "title": "Fuji-Q Highland parking use and fees",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.fujiq.jp/en/company/index.html",
+                      "title": "Fuji-Q Highland company profile and Fujiyoshida address",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.fujiq.jp/en/specific-trade-law/specific-trade-law.html",
+                      "title": "Fuji-Q Highland specified commercial transactions notice",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "manual",
+                      "url": "https://www.wikidata.org/wiki/Q1192174",
+                      "title": "Wikidata: Fuji-Q Highland coordinates",
+                      "accessedAt": "2026-12-16"
+                    },
+                    {
+                      "type": "official",
+                      "url": "https://www.fujiq.jp/en/about/index.html",
+                      "title": "Fuji-Q Highland about the park",
+                      "accessedAt": "2026-12-16"
+                    }
+                  ],
+                  "fieldSources": {
+                    "description": [
+                      {
+                        "type": "official",
+                        "url": "https://www.fujiq.jp/en/about/index.html",
+                        "title": "Fuji-Q Highland about the park",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "notes": [
+                      {
+                        "type": "official",
+                        "url": "https://www.fujiq.jp/en/ticket/index.html",
+                        "title": "Fuji-Q Highland tickets and prices",
+                        "accessedAt": "2026-12-16"
+                      },
+                      {
+                        "type": "official",
+                        "url": "https://www.fujiq.jp/en/ticket/packing0320.html",
+                        "title": "Fuji-Q Highland parking use and fees",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "openingHours": [
+                      {
+                        "type": "official",
+                        "url": "https://www.fujiq.jp/en/schedule/index.html",
+                        "title": "Fuji-Q Highland park hours and operating calendar",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "admission": [
+                      {
+                        "type": "official",
+                        "url": "https://www.fujiq.jp/en/ticket/index.html",
+                        "title": "Fuji-Q Highland tickets and prices",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "municipalityId": [
+                      {
+                        "type": "official",
+                        "url": "https://www.fujiq.jp/en/company/index.html",
+                        "title": "Fuji-Q Highland company profile and Fujiyoshida address",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "coordinates": [
+                      {
+                        "type": "manual",
+                        "url": "https://www.wikidata.org/wiki/Q1192174",
+                        "title": "Wikidata: Fuji-Q Highland coordinates",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ],
+                    "relationships": [
+                      {
+                        "type": "official",
+                        "url": "https://www.fujiq.jp/en/company/index.html",
+                        "title": "Fuji-Q Highland company profile and Fujiyoshida address",
+                        "accessedAt": "2026-12-16"
+                      }
+                    ]
+                  }
+                },
+                "scoreMetadata": {
+                  "state": "estimated",
+                  "value": 7.2,
+                  "rubricVersion": "kai-89-overall-v2",
+                  "confidence": "low",
+                  "coverage": 0.9,
+                  "provenance": {
+                    "sourceClass": "model",
+                    "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+                  },
+                  "noteKey": "destination.scoreEstimatedNote"
+                }
+              },
+              "arrayIndex": 1132
+            }
+          ]
+        }
+      ]
     }
   ]
 }

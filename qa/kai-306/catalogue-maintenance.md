@@ -40,6 +40,11 @@ new entry. The audit requires it to exactly reverse the referenced record set,
 field paths, values, presence flags, and parent key order; it does not remove
 or edit the old entry.
 
+For a whole-record addition or removal, pass the added/removed ID as well. Its
+record carries one whole-record change with an empty `path`, the full record in
+`before` or `after`, and the `arrayIndex` where it sits in the added/removed
+snapshot. The reverse replay removes or reinserts the record at that index.
+
 ## KAI-338 data follow-up
 
 The next data PR should review the 11 current reservation-placeholder records

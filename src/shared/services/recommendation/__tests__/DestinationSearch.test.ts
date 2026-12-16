@@ -57,4 +57,21 @@ describe("DestinationSearch Unit Tests", () => {
     const tokensMismatch = ["hakone", "kyoto"];
     expect(matchesDestination(baseDest, tokensMismatch)).toBe(false);
   });
+
+  it("matches aliases and the Japanese name without splitting tokens", () => {
+    const aliased = {
+      ...baseDest,
+      nameJa: "箱根温泉",
+      aliases: ["Hakone-Onsen", "おんせん"],
+    } as Destination;
+
+    expect(matchesDestination(aliased, tokenizeQuery("Hakone-Onsen"))).toBe(
+      true,
+    );
+    expect(matchesDestination(aliased, tokenizeQuery("箱根温泉"))).toBe(true);
+    expect(matchesDestination(aliased, tokenizeQuery("おんせん"))).toBe(true);
+    expect(matchesDestination(aliased, tokenizeQuery("Hakone-onsen"))).toBe(
+      true,
+    );
+  });
 });

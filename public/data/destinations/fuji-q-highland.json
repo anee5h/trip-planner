@@ -1,0 +1,331 @@
+{
+  "id": "fuji-q-highland",
+  "name": "Fuji-Q Highland",
+  "nameJa": "富士急ハイランド",
+  "aliases": [
+    "Fuji Q Highland",
+    "Fujikyu Highland",
+    "富士急",
+    "ふじきゅうハイランド"
+  ],
+  "prefecture": "Yamanashi",
+  "region": "Chubu",
+  "kind": "theme_park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Yamanashi:fujiyoshida",
+  "coordinates": {
+    "lat": 35.4893,
+    "lng": 138.7819
+  },
+  "categories": ["Theme Park", "Family", "Amusement Park", "Entertainment"],
+  "tags": [
+    "Fuji-Q Highland",
+    "富士急ハイランド",
+    "Fuji-Q",
+    "Yamanashi",
+    "Fujiyoshida",
+    "Theme Park",
+    "Roller Coasters",
+    "Thomas Land"
+  ],
+  "description": "A large Fuji foothills theme park in Fujiyoshida with record-holding roller coasters, Thomas Land, anime and family attractions. Park admission is free; rides are paid individually or with a One-day Pass.",
+  "highlights": [
+    "Roller coasters including Fujiyama",
+    "Thomas Land and family attractions",
+    "Free park admission with optional ride passes"
+  ],
+  "notes": "Park admission is free (a free admission ticket is issued); rides are paid separately or with a One-day Pass, which costs ¥6,000–7,900 for adults (18–64) depending on the date. Parking is charged separately: 90 minutes are free for park users under the standard scheme, while event days may be prepaid with no free period. Nearest rail station: Fujikyu-Highland Station on the Fujikyuko Line; buses stop near the park.",
+  "notesJa": "入園は無料（無料入園券を発行）。アトラクションは都度料金またはワンデイパス（大人18〜64歳：6,000〜7,900円、日付により変動）で利用します。駐車場は別料金で、通常は入場ゲート通過から90分以内無料です（イベント日は前払いで無料時間がない場合があります）。最寄り駅は富士急行線「富士急ハイランド駅」で、バスも園の周辺に停車します。",
+  "reservation": "No reservation needed for entry; One-day Passes and other tickets can be bought online and prices vary by date.",
+  "reservationJa": "入園の予約は不要。ワンデイパス等はオンラインでも購入でき、料金は日付により異なります。",
+  "parking": "Paid parking on site; 90 minutes free for park users under the standard scheme (event days may be prepaid with no free period).",
+  "parkingJa": "園内駐車場は有料。通常は入園ゲート通過から90分以内無料（イベント日は前払いで無料時間がない場合があります）。",
+  "openingHours": "Hours vary by date; the park also has scheduled closed days. Check the official park calendar before visiting.",
+  "openingHoursJa": "営業時間は日付により異なり、休園日もあります。訪問前に公式カレンダーをご確認ください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.fujiq.jp/en/schedule/index.html"
+  },
+  "content": {
+    "en": {
+      "name": "Fuji-Q Highland",
+      "description": "A large Fuji foothills theme park in Fujiyoshida with record-holding roller coasters, Thomas Land, anime and family attractions. Park admission is free; rides are paid individually or with a One-day Pass.",
+      "highlights": [
+        "Roller coasters including Fujiyama",
+        "Thomas Land and family attractions",
+        "Free park admission with optional ride passes"
+      ],
+      "notes": "Park admission is free (a free admission ticket is issued); rides are paid separately or with a One-day Pass, which costs ¥6,000–7,900 for adults (18–64) depending on the date. Parking is charged separately: 90 minutes are free for park users under the standard scheme, while event days may be prepaid with no free period. Nearest rail station: Fujikyu-Highland Station on the Fujikyuko Line; buses stop near the park.",
+      "reservation": "No reservation needed for entry; One-day Passes and other tickets can be bought online and prices vary by date.",
+      "parking": "Paid parking on site; 90 minutes free for park users under the standard scheme (event days may be prepaid with no free period).",
+      "openingHours": "Hours vary by date; the park also has scheduled closed days. Check the official park calendar before visiting."
+    },
+    "ja": {
+      "name": "富士急ハイランド",
+      "description": "富士吉田市にある富士山麓の大型テーマパーク。世界記録を持つ絶叫コースターやトーマスランド、アニメ・ファミリー向けアトラクションが集まります。入園は無料で、アトラクションは都度料金またはワンデイパスで利用します。",
+      "highlights": [
+        "フジヤマなど絶叫コースター",
+        "トーマスランドとファミリー向け施設",
+        "入園無料・乗り物は別料金"
+      ],
+      "notes": "入園は無料（無料入園券を発行）。アトラクションは都度料金またはワンデイパス（大人18〜64歳：6,000〜7,900円、日付により変動）で利用します。駐車場は別料金で、通常は入場ゲート通過から90分以内無料です（イベント日は前払いで無料時間がない場合があります）。最寄り駅は富士急行線「富士急ハイランド駅」で、バスも園の周辺に停車します。",
+      "reservation": "入園の予約は不要。ワンデイパス等はオンラインでも購入でき、料金は日付により異なります。",
+      "parking": "園内駐車場は有料。通常は入園ゲート通過から90分以内無料（イベント日は前払いで無料時間がない場合があります）。",
+      "openingHours": "営業時間は日付により異なり、休園日もあります。訪問前に公式カレンダーをご確認ください。"
+    }
+  },
+  "officialWebsite": "https://www.fujiq.jp/en/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/FujiQ_Highland_MainGate.JPG/1920px-FujiQ_Highland_MainGate.JPG",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/FujiQ_Highland_MainGate.JPG/1920px-FujiQ_Highland_MainGate.JPG",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Nayvik, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FujiQ_Highland_MainGate.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 4,
+    "max": 8
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial theme-park day range including rides, meals and queues; not a fixed ride schedule."
+  },
+  "walkingMin": 210,
+  "walkingIntensity": "high",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking between attractions and queues across the park."
+  },
+  "indoorPercent": 20,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 5,
+    "walkingIntensity": 7
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for an outdoor theme park with some indoor shows and restaurants."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 8.5,
+    "summer": 8.8,
+    "winter": 7.8,
+    "rain": 5.5,
+    "food": 7,
+    "photography": 8.5,
+    "relaxation": 6.5,
+    "value": 7.8,
+    "uniqueness": 9.2
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8,
+    "summer": 8,
+    "autumn": 8.5,
+    "winter": 6.5
+  },
+  "bestMonths": [4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial theme-park seasonal preference for milder spring and autumn weather; outdoor rides are weather-dependent."
+  },
+  "status": "published",
+  "addedAt": "2026-12-16",
+  "admission": {
+    "state": "verified_free",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "scope": "general_entry",
+    "basis": "Official Fuji-Q Highland ticket page lists Free entrance / 入園無料: general park entry is free admission with a 無料入園券 (free admission ticket). Rides and One-day Passes (adult ¥6,000–7,900 by date) are separate optional purchases and are not included.",
+    "sourceUrls": [
+      "https://www.fujiq.jp/en/ticket/index.html",
+      "https://www.fujiq.jp/en/ticket/packing0320.html"
+    ],
+    "checkedAt": "2026-12-16",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "other",
+    "detail": "Nearest rail access is Fujikyu-Highland Station on the Fujikyuko Line, and Fujikyu Bus also serves the park. Official sources reviewed 2026-12-16 confirm the station and bus access but do not provide a single station-to-gate fare and walking time suitable for a verified required-access fact, so the shared origin-aware service's unsupported car leg and rough transit results remain explicit."
+  },
+  "relationships": {
+    "parentDestinationId": "fujiyoshida-city",
+    "nearbyDestinationIds": [
+      "arakurayama-sengen-park-yamanashi",
+      "oshino-hakkai",
+      "oishi-park",
+      "fuji-5-lake"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-16",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-16",
+    "freshness": "current",
+    "changeSummary": "KAI-514: added Fuji-Q Highland as a Fujiyoshida child with verified free base admission, separate optional ride/pass costs, locality, hours, access evidence and nearby Fuji-north links.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.fujiq.jp/en/ticket/index.html",
+        "title": "Fuji-Q Highland tickets and prices",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.fujiq.jp/en/schedule/index.html",
+        "title": "Fuji-Q Highland park hours and operating calendar",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.fujiq.jp/en/access/index.html",
+        "title": "Fuji-Q Highland directions to the park",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.fujiq.jp/en/ticket/packing0320.html",
+        "title": "Fuji-Q Highland parking use and fees",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.fujiq.jp/en/company/index.html",
+        "title": "Fuji-Q Highland company profile and Fujiyoshida address",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.fujiq.jp/en/specific-trade-law/specific-trade-law.html",
+        "title": "Fuji-Q Highland specified commercial transactions notice",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.wikidata.org/wiki/Q1192174",
+        "title": "Wikidata: Fuji-Q Highland coordinates",
+        "accessedAt": "2026-12-16"
+      },
+      {
+        "type": "official",
+        "url": "https://www.fujiq.jp/en/about/index.html",
+        "title": "Fuji-Q Highland about the park",
+        "accessedAt": "2026-12-16"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.fujiq.jp/en/about/index.html",
+          "title": "Fuji-Q Highland about the park",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.fujiq.jp/en/ticket/index.html",
+          "title": "Fuji-Q Highland tickets and prices",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "type": "official",
+          "url": "https://www.fujiq.jp/en/ticket/packing0320.html",
+          "title": "Fuji-Q Highland parking use and fees",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.fujiq.jp/en/schedule/index.html",
+          "title": "Fuji-Q Highland park hours and operating calendar",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.fujiq.jp/en/ticket/index.html",
+          "title": "Fuji-Q Highland tickets and prices",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "municipalityId": [
+        {
+          "type": "official",
+          "url": "https://www.fujiq.jp/en/company/index.html",
+          "title": "Fuji-Q Highland company profile and Fujiyoshida address",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://www.wikidata.org/wiki/Q1192174",
+          "title": "Wikidata: Fuji-Q Highland coordinates",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "relationships": [
+        {
+          "type": "official",
+          "url": "https://www.fujiq.jp/en/company/index.html",
+          "title": "Fuji-Q Highland company profile and Fujiyoshida address",
+          "accessedAt": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

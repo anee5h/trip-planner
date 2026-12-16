@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "auditedAt": "2026-08-13",
   "rule": "Exact canonical-value clusters with at least 3 records; absent values are excluded (empty transportOptions {} is excluded as the honest no-data state). Clusters indicate review risk, not proof that every repeated value is wrong. Disposition per cluster is reviewed in scripts/audit/kai-89-dispositions.json.",
-  "totalRecords": 1130,
+  "totalRecords": 1133,
   "summary": {
     "categoryCount": 8,
     "clusterCount": 192,
-    "affectedRecordCount": 1127,
+    "affectedRecordCount": 1130,
     "affectedIds": [
       "abashiri",
       "abashiri-city",
@@ -167,6 +167,7 @@
       "fuefukigawa-fruit-park",
       "fuji-5-lake",
       "fuji-hakone-izu",
+      "fuji-q-highland",
       "fujikawaguchiko-town",
       "fujiko-f-fujio-museum",
       "fujinomiya-city",
@@ -743,6 +744,7 @@
       "ohori-park",
       "oigami-onsen",
       "oirase-gorge-aomori",
+      "oishi-park",
       "oka-castle-oita",
       "okage-yokocho-oharai-machi",
       "okama-crater-yamagata",
@@ -785,6 +787,7 @@
       "osaka-station-city",
       "osaki-hachimangu",
       "oshima",
+      "oshino-hakkai",
       "osu-kannon",
       "osu-shopping-district",
       "ota-city",
@@ -1505,14 +1508,14 @@
     },
     "remainingManualDebt": {
       "genericTemplateCopyRecords": 0,
-      "missingBudgetRecords": 620,
+      "missingBudgetRecords": 623,
       "missingSeasonRecords": 0,
       "explicitlyUnknownBudget": 0,
       "explicitlyUnknownSeason": 346
     },
     "publishedScoreStates": {
       "verified": 17,
-      "estimated": 688,
+      "estimated": 691,
       "unavailable": 27
     },
     "dispositionCounts": {
@@ -3507,7 +3510,7 @@
       "category": "visitDuration",
       "severity": "review",
       "clusterCount": 28,
-      "affectedRecordCount": 1090,
+      "affectedRecordCount": 1093,
       "affectedIds": [
         "abashiri",
         "abashiri-city",
@@ -3663,6 +3666,7 @@
         "fuefukigawa-fruit-park",
         "fuji-5-lake",
         "fuji-hakone-izu",
+        "fuji-q-highland",
         "fujikawaguchiko-town",
         "fujiko-f-fujio-museum",
         "fujinomiya-city",
@@ -4222,6 +4226,7 @@
         "ohori-park",
         "oigami-onsen",
         "oirase-gorge-aomori",
+        "oishi-park",
         "oka-castle-oita",
         "okage-yokocho-oharai-machi",
         "okama-crater-yamagata",
@@ -4262,6 +4267,7 @@
         "osaka-station-city",
         "osaki-hachimangu",
         "oshima",
+        "oshino-hakkai",
         "osu-kannon",
         "osu-shopping-district",
         "ota-city",
@@ -5324,7 +5330,7 @@
         {
           "id": "807f7cbc4b49",
           "severity": "review",
-          "count": 59,
+          "count": 60,
           "ids": [
             "aoba-castle-museum",
             "chiba-city-folk-museum",
@@ -5364,6 +5370,7 @@
             "omiya-bonsai-art-museum",
             "onta-pottery-village",
             "osaka-museum-of-housing-and-living",
+            "oshino-hakkai",
             "otsuka-museum-of-art-naruto",
             "ritsurin-garden",
             "sakai-city-museum",
@@ -5396,7 +5403,7 @@
         {
           "id": "afa8461550d9",
           "severity": "review",
-          "count": 56,
+          "count": 57,
           "ids": [
             "akan-mashu",
             "amami-gunto",
@@ -5407,6 +5414,7 @@
             "daisetsuzan",
             "echigo-sanzan-tadami",
             "fuji-hakone-izu",
+            "fuji-q-highland",
             "ghibli-park-nagakute",
             "hakuba-iwatake-mountain-resort",
             "hakusan",
@@ -5597,7 +5605,7 @@
         {
           "id": "4b9f3c3ff6be",
           "severity": "review",
-          "count": 29,
+          "count": 30,
           "ids": [
             "akashi-kaikyo-bridge",
             "amanoiwato-shrine",
@@ -5618,6 +5626,7 @@
             "komyozenji-temple-dazaifu",
             "meganebashi-bridge-nagasaki",
             "miyazaki-jingu-shrine",
+            "oishi-park",
             "omishima-bridge",
             "rainbow-bridge",
             "saru-hashi",
@@ -6057,7 +6066,7 @@
       "category": "walking",
       "severity": "review",
       "clusterCount": 30,
-      "affectedRecordCount": 1091,
+      "affectedRecordCount": 1094,
       "affectedIds": [
         "abashiri",
         "abashiri-city",
@@ -6215,6 +6224,7 @@
         "fuefukigawa-fruit-park",
         "fuji-5-lake",
         "fuji-hakone-izu",
+        "fuji-q-highland",
         "fujikawaguchiko-town",
         "fujiko-f-fujio-museum",
         "fujinomiya-city",
@@ -6769,6 +6779,7 @@
         "ohori-park",
         "oigami-onsen",
         "oirase-gorge-aomori",
+        "oishi-park",
         "oka-castle-oita",
         "okage-yokocho-oharai-machi",
         "okama-crater-yamagata",
@@ -6809,6 +6820,7 @@
         "osaka-museum-of-housing-and-living",
         "osaka-station-city",
         "osaki-hachimangu",
+        "oshino-hakkai",
         "osu-kannon",
         "osu-shopping-district",
         "ota-city",
@@ -7553,7 +7565,7 @@
         {
           "id": "3d368f449db1",
           "severity": "review",
-          "count": 83,
+          "count": 84,
           "ids": [
             "ainokura-gassho-village",
             "aomori-museum-of-art",
@@ -7609,6 +7621,7 @@
             "onta-pottery-village",
             "osaka-central-public-hall",
             "osaka-station-city",
+            "oshino-hakkai",
             "osu-kannon",
             "osu-shopping-district",
             "owase",
@@ -8163,6 +8176,44 @@
           }
         },
         {
+          "id": "3c247d7c6e27",
+          "severity": "review",
+          "count": 25,
+          "ids": [
+            "ashikaga-flower-park-tochigi",
+            "busena-marine-park-nago",
+            "chiba-city-folk-museum",
+            "chiba-city-museum-of-art",
+            "enoshima-aquarium",
+            "fujiko-f-fujio-museum",
+            "gekkeikan-okura-sake-museum",
+            "harimaya-bridge-kochi",
+            "iwatsuki-ningyo-museum",
+            "kawagoe-festival-museum",
+            "museum-of-aeronautical-sciences",
+            "national-museum-of-nature-and-science",
+            "oarai-marine-tower",
+            "oishi-park",
+            "omiya-bonsai-art-museum",
+            "sunshine-60-observatory-ikebukuro",
+            "sunshine-aquarium",
+            "takanawa-gateway-minato",
+            "taro-okamoto-museum-of-art",
+            "teamlab-borderless-azabudai",
+            "teamlab-planets",
+            "the-museum-of-modern-art-saitama",
+            "tokyo-metropolitan-government-building-shinjuku",
+            "tokyo-national-museum",
+            "yonaha-maehama-beach-miyako"
+          ],
+          "value": { "walkingMin": 30 },
+          "disposition": {
+            "category": "B",
+            "action": "manual-review",
+            "reason": "60/40 split, minutes."
+          }
+        },
+        {
           "id": "dd90a22e6ec0",
           "severity": "review",
           "count": 25,
@@ -8235,43 +8286,6 @@
             "category": "E",
             "action": "manual-review",
             "reason": "unclassified by KAI-89 audit agents; requires editorial review"
-          }
-        },
-        {
-          "id": "3c247d7c6e27",
-          "severity": "review",
-          "count": 24,
-          "ids": [
-            "ashikaga-flower-park-tochigi",
-            "busena-marine-park-nago",
-            "chiba-city-folk-museum",
-            "chiba-city-museum-of-art",
-            "enoshima-aquarium",
-            "fujiko-f-fujio-museum",
-            "gekkeikan-okura-sake-museum",
-            "harimaya-bridge-kochi",
-            "iwatsuki-ningyo-museum",
-            "kawagoe-festival-museum",
-            "museum-of-aeronautical-sciences",
-            "national-museum-of-nature-and-science",
-            "oarai-marine-tower",
-            "omiya-bonsai-art-museum",
-            "sunshine-60-observatory-ikebukuro",
-            "sunshine-aquarium",
-            "takanawa-gateway-minato",
-            "taro-okamoto-museum-of-art",
-            "teamlab-borderless-azabudai",
-            "teamlab-planets",
-            "the-museum-of-modern-art-saitama",
-            "tokyo-metropolitan-government-building-shinjuku",
-            "tokyo-national-museum",
-            "yonaha-maehama-beach-miyako"
-          ],
-          "value": { "walkingMin": 30 },
-          "disposition": {
-            "category": "B",
-            "action": "manual-review",
-            "reason": "60/40 split, minutes."
           }
         },
         {
@@ -8509,10 +8523,11 @@
         {
           "id": "49908606ba6a",
           "severity": "review",
-          "count": 7,
+          "count": 8,
           "ids": [
             "akiu-onsen-miyagi",
             "asamushi-onsen",
+            "fuji-q-highland",
             "ghibli-park-nagakute",
             "iizaka-onsen",
             "nasu-kogen-highlands",
