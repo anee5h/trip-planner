@@ -13,6 +13,10 @@ import * as TripEstimateEngine from "@/shared/services/budget/tripEstimateEngine
 import { formatTravelEstimateLabel } from "@/shared/services/transport/formatters";
 import * as TripDurationService from "@/shared/services/recommendation/TripDurationService";
 import DestinationCard from "../DestinationCard";
+import {
+  loadRelationshipIndex,
+  resetRelationshipIndexForTests,
+} from "@/shared/services/destination/DestinationRelationshipService";
 import type { ExploreBudgetEstimate } from "../../exploreBudget";
 
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
@@ -1136,6 +1140,28 @@ describe("KAI-89 3-state score presentation on the card", () => {
         `${id}: unavailable chip hidden`,
       ).toBeNull();
       expect(h.textContent).not.toContain("9.5");
+    }
+  });
+});
+
+describe("DestinationCard hub labels", () => {
+  it("resolves a Tokyo ward from the summary catalogue without the relationship projection", async () => {
+    resetRelationshipIndexForTests();
+    const tower = destinations.find(
+      (candidate) => candidate.id === "tokyo-tower-minato",
+    ) as Destination;
+    try {
+      act(() =>
+        root.render(
+          <MemoryRouter>
+            <DestinationCard destination={tower} />
+          </MemoryRouter>,
+        ),
+      );
+      const location = host.querySelector("h3 + div span[title]");
+      expect(location?.textContent).toBe("Minato City");
+    } finally {
+      await loadRelationshipIndex();
     }
   });
 });
