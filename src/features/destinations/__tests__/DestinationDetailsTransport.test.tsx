@@ -80,6 +80,7 @@ vi.mock("react-leaflet", () => ({
   Popup: ({ children }: { children: React.ReactNode }) => <div>{children}</div>,
 }));
 
+const requestedModes = vi.hoisted(() => [] as (string | undefined)[]);
 const carRefinementState = vi.hoisted(() => ({
   routes: undefined as CarRoundTripRoute | undefined,
   status: "idle" as "idle" | "provider-backed",
@@ -87,7 +88,13 @@ const carRefinementState = vi.hoisted(() => ({
 }));
 
 vi.mock("../hooks/useDestinationCarRouteRefinement", () => ({
-  useDestinationCarRouteRefinement: () => carRefinementState,
+  useDestinationCarRouteRefinement: (
+    _: unknown,
+    options: { carMode?: string },
+  ) => {
+    requestedModes.push(options.carMode);
+    return carRefinementState;
+  },
 }));
 
 const authState = vi.hoisted(() => ({
@@ -393,6 +400,7 @@ beforeEach(() => {
   storeState.homeStationCoords = { lat: 35.6812, lng: 139.7671 };
   storeState.homeStationTransportZoneId = "mainland-honshu";
   localeState.locale = "en";
+  requestedModes.length = 0;
   carRefinementState.routes = undefined;
   carRefinementState.status = "idle";
   carRefinementState.failureCode = undefined;
@@ -1051,6 +1059,14 @@ describe("DestinationDetails transport rows", () => {
       await flush(80);
     });
 
+    expect(host.textContent).toContain("planner.budgetEstimate.tapDrive");
+    await act(async () => {
+      host
+        .querySelector<HTMLButtonElement>(
+          '[data-section="before-you-go"] button[aria-pressed]',
+        )!
+        .click();
+    });
     const text = host.textContent ?? "";
     expect(text).toContain("Rental Car");
     expect(text.match(/No route estimate from this origin/g)).toHaveLength(1);
@@ -1073,6 +1089,9 @@ describe("DestinationDetails transport rows", () => {
     expect(text).toContain("Rental Car");
     expect(text).not.toContain("Cost unavailable");
     expect(text).toContain("/ car, round trip");
+    expect(text).toContain("planner.budgetEstimate.driveBefore¥6,220–¥10,380");
+    expect(text).toContain("planner.budgetEstimate.driveAfter¥7,820–¥11,980");
+    expect(text).toContain("¥1,600");
   });
 
   it("projects a provider-backed personal-car cost through the production seam", async () => {
@@ -1092,6 +1111,9 @@ describe("DestinationDetails transport rows", () => {
     expect(text).toContain("Personal Car");
     expect(text).not.toContain("Cost unavailable");
     expect(text).toContain("/ car, round trip");
+    expect(text).toContain("planner.budgetEstimate.driveBefore");
+    expect(text).toContain("planner.budgetEstimate.driveAfter");
+    expect(text).toContain("¥1,600");
   });
 
   it("renders a rental-car subtotal with unresolved toll in English", async () => {
@@ -1107,6 +1129,9 @@ describe("DestinationDetails transport rows", () => {
       await flush(80);
     });
 
+    expect(host.textContent).toContain(
+      "planner.budgetEstimate.driveAfterplanner.budgetEstimate.driveUnknown",
+    );
     expect(planningState.carRoute).toBe(providerCarRouteUnknownToll);
     expect(planningState.carCostOptions).toMatchObject({
       partySize: 2,
@@ -1595,6 +1620,27 @@ describe("DestinationDetails transport rows", () => {
     expect(rowsContainer.textContent).not.toContain("Shinkansen");
   });
 
+  it.each([
+    ["shibuya-sky-shibuya", "rental", "Rental Car"],
+    ["shibuya-sky-shibuya", "my_car", "Personal Car"],
+    ["ghibli-park-nagakute", "rental", "Rental Car"],
+    ["ghibli-park-nagakute", "my_car", "Personal Car"],
+  ])("waits for an explicit car tap at %s for %s", async (id, mode, label) => {
+    render("/destinations/" + id, { carMode: mode, publicModes: [] });
+    await act(async () => {
+      await flush(80);
+    });
+    const button = host.querySelector<HTMLButtonElement>(
+      '[data-section="before-you-go"] button[aria-pressed]',
+    );
+    expect(button?.textContent).toBe(label);
+    expect(requestedModes.every((mode) => mode === undefined)).toBe(true);
+    await act(async () => {
+      button!.click();
+    });
+    expect(requestedModes.at(-1)).toBe(mode);
+  });
+
   it("includes Rental Car in the selector when rental car intent is active and switches to its row", async () => {
     render("/destinations/osaka-city", {
       carMode: "rental",
@@ -1609,6 +1655,7 @@ describe("DestinationDetails transport rows", () => {
     );
     const labels = buttons.map((b) => b.textContent?.trim());
     expect(labels).toContain("Shinkansen");
+    expect(requestedModes.every((mode) => mode === undefined)).toBe(true);
     expect(labels).toContain("Rental Car");
     expect(labels).not.toContain("Personal Car");
 
@@ -1620,9 +1667,14 @@ describe("DestinationDetails transport rows", () => {
       rentalBtn.click();
       await flush(40);
     });
+    expect(requestedModes.at(-1)).toBe("rental");
     expect(rentalBtn.getAttribute("aria-pressed")).toBe("true");
     expect(rowsContainer.textContent).toContain("Rental Car");
     expect(rowsContainer.textContent).not.toContain("Shinkansen");
+    await act(async () => {
+      buttons[labels.indexOf("Shinkansen")].click();
+    });
+    expect(requestedModes.at(-1)).toBeUndefined();
   });
 
   it("keeps substantially faster Flight as default on long-haul Tokyo -> Fukuoka even when Shinkansen has a known fare", async () => {

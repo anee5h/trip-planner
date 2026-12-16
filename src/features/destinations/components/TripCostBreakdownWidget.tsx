@@ -12,6 +12,7 @@ import { Card, CardContent } from "@/shared/components/ui/card";
 import { Badge } from "@/shared/components/ui/badge";
 import { EvidenceStateBadge } from "@/shared/components/ui/EvidenceStateBadge";
 import { ProvenanceBadge } from "@/shared/components/ui/ProvenanceBadge";
+import { CarCostRows } from "./CarCostRows";
 import { CarTollBadge } from "./CarTollBadge";
 import { Button } from "@/shared/components/ui/button";
 import {
@@ -927,11 +928,18 @@ export function TripCostBreakdownWidget({
                   {(activeTransportMode === "car" ||
                     activeTransportMode === "my_car") &&
                     (hasOriginTransport || originTollsExcluded) && (
-                      <CarTollBadge
-                        carRoute={carRoute}
-                        tollsExcluded={originTollsExcluded}
-                        align="left"
-                      />
+                      <>
+                        <CarCostRows
+                          route={carRoute}
+                          options={carCostOptions}
+                          locale={locale}
+                        />
+                        <CarTollBadge
+                          carRoute={carRoute}
+                          tollsExcluded={originTollsExcluded}
+                          align="left"
+                        />
+                      </>
                     )}
                   {originTollsExcluded && (
                     <div className="text-[10px] font-semibold text-slate-500 dark:text-slate-300">

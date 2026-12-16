@@ -7,6 +7,7 @@ import { type TripDuration } from "@/shared/types/tripDuration";
 import type { BudgetTier } from "@/shared/types/planner";
 import { type PendingItinerarySave } from "@/features/trips/components/ItineraryPickerModal";
 import { DestinationPlanningSection } from "./components/DestinationPlanningSection";
+import { CarCostRows } from "./components/CarCostRows";
 import { CarTollBadge } from "./components/CarTollBadge";
 import { JAPAN_TIME_ZONE } from "@/shared/utils/season";
 import {
@@ -35,7 +36,10 @@ import RainPlanBRecommendations from "./components/RainPlanBRecommendations";
 import type { AppLocale } from "@/shared/context/LocaleContext";
 import type { Dispatch, SetStateAction } from "react";
 import type { CarRoundTripRoute } from "@/shared/services/transport/CarRouteProvider";
-import type { PersonalCarCostOptions } from "@/shared/services/transport/carCostV2";
+import type {
+  PersonalCarCostOptions,
+  RentalCarCostOptions,
+} from "@/shared/services/transport/carCostV2";
 import type { EstimatedTransportEstimate } from "@/shared/services/transport/OriginAwareTransportService";
 import type { Journey } from "@/shared/types/journey";
 import type { TransportEstimate } from "@/shared/services/transport/types";
@@ -221,7 +225,10 @@ interface DestinationDetailBeforeYouGoProps {
   availableModes: string[];
   hasDisplayableTravelTime: boolean;
   selectedTransport: string | null;
-  setSelectedTransport: Dispatch<SetStateAction<string | null>>;
+  setSelectedTransport: (mode: string) => void;
+  carCostOptions?: PersonalCarCostOptions | RentalCarCostOptions;
+  routeRequested?: boolean;
+  routeLoading?: boolean;
   sameOriginAnchorDestination: boolean;
   localDisplayEstimate: EstimatedTransportEstimate | null;
   partialLocalJourney: Journey | null;
@@ -254,6 +261,9 @@ export function DestinationDetailBeforeYouGo({
   hasDisplayableTravelTime,
   selectedTransport,
   setSelectedTransport,
+  carCostOptions,
+  routeRequested,
+  routeLoading,
   sameOriginAnchorDestination,
   localDisplayEstimate,
   partialLocalJourney,
@@ -277,6 +287,8 @@ export function DestinationDetailBeforeYouGo({
   forecast,
   activeTravelDate,
 }: DestinationDetailBeforeYouGoProps) {
+  const carSelected =
+    selectedTransport === "car" || selectedTransport === "my_car";
   const activeRowMode =
     selectedTransport && availableModes.includes(selectedTransport)
       ? selectedTransport
@@ -341,37 +353,43 @@ export function DestinationDetailBeforeYouGo({
                     {copy.travelTime}
                   </h3>
                 </div>
-                {availableModes.length > 1 && (
-                  <div className="inline-flex flex-wrap gap-1 rounded-xl bg-slate-100 p-1 dark:bg-slate-800/80">
-                    {availableModes.map((mode) => {
-                      const names: Record<string, string> = {
-                        train: locale === "ja" ? "電車" : "Train",
-                        shinkansen: locale === "ja" ? "新幹線" : "Shinkansen",
-                        car: locale === "ja" ? "レンタカー" : "Rental Car",
-                        my_car: locale === "ja" ? "マイカー" : "Personal Car",
-                        bus: locale === "ja" ? "バス" : "Bus",
-                        flight: locale === "ja" ? "飛行機" : "Flight",
-                        ferry: locale === "ja" ? "フェリー" : "Ferry",
-                      };
-                      const selected = selectedTransport === mode;
-                      return (
-                        <button
-                          key={mode}
-                          type="button"
-                          onClick={() => setSelectedTransport(mode)}
-                          aria-pressed={selected}
-                          className={`min-h-11 rounded-control px-3 py-1.5 text-xs font-semibold transition-colors ${
-                            selected
-                              ? "bg-white text-emerald-700 shadow-xs dark:bg-slate-900 dark:text-emerald-300"
-                              : "text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
-                          }`}
-                        >
-                          {names[mode] || mode}
-                        </button>
-                      );
-                    })}
-                  </div>
-                )}
+                {!sameOriginAnchorDestination &&
+                  (availableModes.length > 1 ||
+                    availableModes.some(
+                      (mode) => mode === "car" || mode === "my_car",
+                    )) && (
+                    <div className="inline-flex flex-wrap gap-1 rounded-xl bg-slate-100 p-1 dark:bg-slate-800/80">
+                      {availableModes.map((mode) => {
+                        const names: Record<string, string> = {
+                          train: locale === "ja" ? "電車" : "Train",
+                          shinkansen: locale === "ja" ? "新幹線" : "Shinkansen",
+                          car: locale === "ja" ? "レンタカー" : "Rental Car",
+                          my_car: locale === "ja" ? "マイカー" : "Personal Car",
+                          bus: locale === "ja" ? "バス" : "Bus",
+                          flight: locale === "ja" ? "飛行機" : "Flight",
+                          ferry: locale === "ja" ? "フェリー" : "Ferry",
+                        };
+                        const selected =
+                          selectedTransport === mode &&
+                          (!carSelected || Boolean(routeRequested));
+                        return (
+                          <button
+                            key={mode}
+                            type="button"
+                            onClick={() => setSelectedTransport(mode)}
+                            aria-pressed={selected}
+                            className={`min-h-11 rounded-control px-3 py-1.5 text-xs font-semibold transition-colors ${
+                              selected
+                                ? "bg-white text-emerald-700 shadow-xs dark:bg-slate-900 dark:text-emerald-300"
+                                : "text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
+                            }`}
+                          >
+                            {names[mode] || mode}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  )}
               </div>
               <div className="flex-grow divide-y divide-slate-100 dark:divide-slate-800/80">
                 {sameOriginAnchorDestination ? (
@@ -478,57 +496,64 @@ export function DestinationDetailBeforeYouGo({
                           </div>
                         </div>
                       )}
-                    {showModeRow("car") &&
+                    {carSelected &&
+                      showModeRow(selectedTransport) &&
                       (() => {
-                        const carCostText = formatGroundCost("car");
+                        const cost = formatGroundCost(selectedTransport);
+                        const time = formatGroundTime(selectedTransport);
+                        const awaitingTap = !routeRequested && !carRoute;
+                        const priced = cost !== copy.costUnavailable;
                         return (
-                          <div className={modeRowClass("car")}>
-                            <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
-                              <Car className="mr-2 h-4 w-4 text-slate-400" />{" "}
-                              {locale === "ja" ? "レンタカー" : "Rental Car"}
-                            </span>
-                            <div className="min-w-0 text-right tabular-nums">
-                              <div className="font-semibold text-slate-900 dark:text-slate-100">
-                                {formatGroundTime("car")}
-                              </div>
-                              <div className="text-xs text-slate-500 dark:text-slate-400">
-                                {carCostText}
-                              </div>
-                              {carCostText !== copy.costUnavailable && (
-                                <CarTollBadge
-                                  carRoute={carRoute}
-                                  align="right"
-                                  showAmount
-                                />
-                              )}
+                          <div
+                            aria-live="polite"
+                            className="min-w-0 rounded-control bg-emerald-50 px-3 py-3 text-sm dark:bg-emerald-950/60"
+                          >
+                            <div className="flex flex-wrap items-center justify-between gap-2 font-medium">
+                              <span className="flex items-center gap-2">
+                                <Car className="h-4 w-4 text-slate-400" />
+                                {selectedTransport === "car"
+                                  ? locale === "ja"
+                                    ? "レンタカー"
+                                    : "Rental Car"
+                                  : locale === "ja"
+                                    ? "マイカー"
+                                    : "Personal Car"}
+                              </span>
+                              {(!awaitingTap ||
+                                time !== copy.transportUnavailable) &&
+                                !routeLoading && (
+                                  <span className="font-semibold">{time}</span>
+                                )}
                             </div>
-                          </div>
-                        );
-                      })()}
-                    {showModeRow("my_car") &&
-                      (() => {
-                        const myCarCostText = formatGroundCost("my_car");
-                        return (
-                          <div className={modeRowClass("my_car")}>
-                            <span className="flex items-center font-medium text-slate-600 dark:text-slate-300">
-                              <Car className="mr-2 h-4 w-4 text-slate-400" />{" "}
-                              {locale === "ja" ? "マイカー" : "Personal Car"}
-                            </span>
-                            <div className="min-w-0 text-right tabular-nums">
-                              <div className="font-semibold text-slate-900 dark:text-slate-100">
-                                {formatGroundTime("my_car")}
-                              </div>
-                              <div className="text-xs text-slate-500 dark:text-slate-400">
-                                {myCarCostText}
-                              </div>
-                              {myCarCostText !== copy.costUnavailable && (
-                                <CarTollBadge
-                                  carRoute={carRoute}
-                                  align="right"
-                                  showAmount
-                                />
-                              )}
-                            </div>
+                            {(priced || (!awaitingTap && !routeLoading)) && (
+                              <p className="mt-1 text-right text-xs tabular-nums">
+                                {cost}
+                              </p>
+                            )}
+                            {routeLoading || awaitingTap ? (
+                              <p className="mt-2 text-xs">
+                                {t(
+                                  routeLoading
+                                    ? "planner.budgetEstimate.checkingDrive"
+                                    : "planner.budgetEstimate.tapDrive",
+                                )}
+                              </p>
+                            ) : (
+                              priced && (
+                                <>
+                                  <CarCostRows
+                                    route={carRoute}
+                                    options={carCostOptions}
+                                    locale={locale}
+                                  />
+                                  <CarTollBadge
+                                    carRoute={carRoute}
+                                    align="right"
+                                    showAmount
+                                  />
+                                </>
+                              )
+                            )}
                           </div>
                         );
                       })()}
