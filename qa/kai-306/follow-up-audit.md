@@ -958,3 +958,56 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### ghibli-park-nagakute
 
 - Changed paths: `localAccessModes`.
+
+## 18. KAI-514 add Oshino Hakkai, Oishi Park and Fuji-Q Highland; repair Fuji-north links
+
+- Date: 2026-12-16.
+- Reason: Add the reviewed Fuji-north pilot destinations and update the existing Fuji Five Lakes, Fujikawaguchiko and Fujiyoshida relationships and prose.
+- Related PR: [#752](https://github.com/anee5h/trip-planner/pull/752) (Open for review).
+- Canonical SHA-256: `86f61cf57291` → `899ad3951c45`.
+- Revert: no.
+
+- Source (2026-12-16): [https://www.vill.oshino.lg.jp/page/1631.html](https://www.vill.oshino.lg.jp/page/1631.html).
+- Source (2026-12-16): [https://www.vill.oshino.lg.jp/site/kanko/1606.html](https://www.vill.oshino.lg.jp/site/kanko/1606.html).
+- Source (2026-12-16): [https://www.town.fujikawaguchiko.lg.jp/ka/info.php?if_id=2346](https://www.town.fujikawaguchiko.lg.jp/ka/info.php?if_id=2346).
+- Source (2026-12-16): [https://fujisan.ne.jp/sightseeing/1652/](https://fujisan.ne.jp/sightseeing/1652/).
+- Source (2026-12-16): [https://www.fujiq.jp/en/ticket/index.html](https://www.fujiq.jp/en/ticket/index.html).
+- Source (2026-12-16): [https://www.fujiq.jp/en/company/index.html](https://www.fujiq.jp/en/company/index.html).
+
+### fuji-5-lake
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### fujikawaguchiko-town
+
+- Changed paths: `description`, `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `durationMetadata.basis`.
+
+### fujiyoshida-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `durationMetadata.basis`.
+
+### oshino-hakkai
+
+- Changed paths: `(whole destination record)`.
+
+### oishi-park
+
+- Changed paths: `(whole destination record)`.
+
+### fuji-q-highland
+
+- Changed paths: `(whole destination record)`.
+
+## 19. KAI-514 model Fuji-Q as free base entry with optional paid rides
+
+- Date: 2026-12-16.
+- Reason: Address the admission review finding: keep base park entry free but record it as a free area with optional paid components instead of a verified_free ¥0 admission total, since One-day Passes and rides are separate optional purchases.
+- Related PR: [#752](https://github.com/anee5h/trip-planner/pull/752) (Open for review).
+- Canonical SHA-256: `899ad3951c45` → `354144ccedc4`.
+- Revert: no.
+
+- Source (2026-12-16): [https://www.fujiq.jp/en/ticket/index.html](https://www.fujiq.jp/en/ticket/index.html).
+
+### fuji-q-highland
+
+- Changed paths: `admission.state`, `admission.cost.kind`, `admission.cost.min`, `admission.cost.max`, `admission.scope`, `admission.basis`, `admission.reasonCode`, `admission.optionalPaidComponents`.

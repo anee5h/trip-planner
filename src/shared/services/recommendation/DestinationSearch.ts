@@ -16,6 +16,8 @@ export function matchesDestination(
 
   const searchTargetText = [
     destination.name,
+    destination.nameJa || "",
+    ...(destination.aliases || []),
     destination.prefecture,
     destination.region,
     destination.notes || "",
