@@ -64,7 +64,15 @@
       "sortOrder": 79
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": [
+      "tottori-city",
+      "tottori-city-history-museum-yamabikokan",
+      "sand-museum",
+      "tottori-sand-dunes"
+    ],
+    "parentDestinationId": "tottori-city"
+  },
   "content": {
     "en": {
       "name": "Tottori Castle",

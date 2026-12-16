@@ -1,0 +1,345 @@
+{
+  "id": "tottori-prefectural-museum-of-art-kurayoshi",
+  "name": "Tottori Prefectural Museum of Art Kurayoshi",
+  "nameJa": "鳥取県立美術館",
+  "aliases": [
+    "鳥取県立美術館",
+    "とっとりけんりつびじゅつかん",
+    "Tottori Prefectural Museum of Art",
+    "Tottori Prefectural Museum of Art Kurayoshi",
+    "TMOA",
+    "ティーモア"
+  ],
+  "prefecture": "Tottori",
+  "region": "Chugoku",
+  "kind": "museum",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Tottori:kurayoshi",
+  "coordinates": {
+    "lat": 35.432418,
+    "lng": 133.83891
+  },
+  "categories": ["Art", "Museum", "Culture"],
+  "tags": [
+    "Tottori Prefectural Museum of Art",
+    "鳥取県立美術館",
+    "TMOA",
+    "Kurayoshi",
+    "倉吉市",
+    "Tottori",
+    "鳥取",
+    "Art Museum",
+    "Museum",
+    "Culture"
+  ],
+  "description": "Tottori's prefectural art museum, opened in Kurayoshi in March 2025, presenting collection exhibitions alongside changing special exhibitions and learning spaces.",
+  "highlights": [
+    "Prefectural art museum that opened in Kurayoshi in March 2025, with collection galleries and changing special exhibitions",
+    "Admission to the building is free; collection exhibition general admission ¥400, while special exhibitions are priced separately (next special exhibition general ¥1,800)",
+    "Open 09:00–17:00 (last entry 16:30), closed Mondays and December 29–January 3; about 10 minutes by bus from JR Kurayoshi Station"
+  ],
+  "notes": "The museum opened on March 30, 2025. Official visitor information lists hours 09:00–17:00 with last admission 30 minutes before closing, closed Mondays (if Monday is a holiday, the following weekday is closed), December 29–January 3 and other possible announced closures. Admission to the museum building is free; the collection exhibition is general ¥400 (groups of 20 or more ¥320), students and visitors aged 70 and over ¥200, high school students and younger free, with disability and other waivers. Special exhibitions are priced individually: the Godzilla 70th Anniversary: Godzilla THE ART Exhibition (February 11–April 11, 2027) lists general ¥1,800 (advance ¥1,450), university/college students ¥1,200 (advance ¥950), high school students ¥500 (advance ¥400) and junior high/elementary students ¥300 (advance ¥240), and its ticket includes the same-day collection exhibition. The museum also has a learning lab, museum cafe and shop. Access from JR Kurayoshi Station is about 10 minutes by bus to the \"Kenritsu Bijutsukan-mae\" stop immediately at the museum or to the \"Kurayoshi Park Square Kitaguchi\" stop followed by an 8-minute walk, or about 9 minutes by taxi; the museum pages link bus timetables. It is a separate museum from the nearby Nijisseiki Pear Museum and the Kurayoshi white-walled storehouse district.",
+  "notesJa": "2025年3月30日に開館した鳥取県立美術館。公式の来館案内では開館時間9:00〜17:00（入館は閉館30分前まで）、休館日は月曜日（祝日の場合は翌平日）、年末年始12月29日〜1月3日、その他変更の場合ありと案内されています。美術館の建物への入館は無料で、コレクション展は一般400円（20名以上の団体320円）、学生・70歳以上200円、高校生以下無料、障害のある方・難病患者・要介護者等と介護者は無料です。企画展は展覧会ごとに料金が異なり、2027年2月11日〜4月11日の「ゴジラ生誕70周年記念 ゴジラ・THE・アート展」は一般1,800円（前売1,450円）、学生1,200円（前売950円）、高校生500円（前売400円）、小中学生300円（前売240円）で、当日のコレクション展も観覧できます。館内にはアート・ラーニング・ラボやカフェ、ミュージアムショップがあります。JR倉吉駅からバスで約10分「県立美術館前」下車すぐ、または「倉吉パークスクエア北口」下車徒歩8分、タクシーで約9分です。なしっこ館や倉吉の白壁土蔵群とは別施設です。",
+  "openingHours": "09:00–17:00 (last entry 16:30). Closed Mondays (if Monday is a holiday, the following weekday is closed), December 29–January 3, and other announced closure days.",
+  "openingHoursJa": "9:00〜17:00（入館は閉館30分前の16:30まで）。月曜日（祝日の場合は翌平日）、12月29日〜1月3日、その他の休館日は休館。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://tottori-moa.jp/visit/info/"
+  },
+  "content": {
+    "en": {
+      "name": "Tottori Prefectural Museum of Art Kurayoshi",
+      "description": "Tottori's prefectural art museum, opened in Kurayoshi in March 2025, presenting collection exhibitions alongside changing special exhibitions and learning spaces.",
+      "highlights": [
+        "Prefectural art museum that opened in Kurayoshi in March 2025, with collection galleries and changing special exhibitions",
+        "Admission to the building is free; collection exhibition general admission ¥400, while special exhibitions are priced separately (next special exhibition general ¥1,800)",
+        "Open 09:00–17:00 (last entry 16:30), closed Mondays and December 29–January 3; about 10 minutes by bus from JR Kurayoshi Station"
+      ],
+      "notes": "The museum opened on March 30, 2025. Official visitor information lists hours 09:00–17:00 with last admission 30 minutes before closing, closed Mondays (if Monday is a holiday, the following weekday is closed), December 29–January 3 and other possible announced closures. Admission to the museum building is free; the collection exhibition is general ¥400 (groups of 20 or more ¥320), students and visitors aged 70 and over ¥200, high school students and younger free, with disability and other waivers. Special exhibitions are priced individually: the Godzilla 70th Anniversary: Godzilla THE ART Exhibition (February 11–April 11, 2027) lists general ¥1,800 (advance ¥1,450), university/college students ¥1,200 (advance ¥950), high school students ¥500 (advance ¥400) and junior high/elementary students ¥300 (advance ¥240), and its ticket includes the same-day collection exhibition. The museum also has a learning lab, museum cafe and shop. Access from JR Kurayoshi Station is about 10 minutes by bus to the \"Kenritsu Bijutsukan-mae\" stop immediately at the museum or to the \"Kurayoshi Park Square Kitaguchi\" stop followed by an 8-minute walk, or about 9 minutes by taxi; the museum pages link bus timetables. It is a separate museum from the nearby Nijisseiki Pear Museum and the Kurayoshi white-walled storehouse district.",
+      "openingHours": "09:00–17:00 (last entry 16:30). Closed Mondays (if Monday is a holiday, the following weekday is closed), December 29–January 3, and other announced closure days."
+    },
+    "ja": {
+      "name": "鳥取県立美術館",
+      "description": "2025年3月に倉吉市に開館した鳥取県立美術館。コレクション展と企画展を入れ替えながら開催し、アート・ラーニング・ラボやカフェなども備えています。",
+      "highlights": [
+        "2025年3月に倉吉市に開館した県立美術館。コレクション展と企画展を開催",
+        "建物への入館は無料。コレクション展は一般400円、企画展は展覧会ごとに別料金（次の企画展は一般1,800円）",
+        "開館9:00〜17:00（入館は16:30まで）、月曜と12月29日〜1月3日休館。JR倉吉駅からバスで約10分"
+      ],
+      "notes": "2025年3月30日に開館した鳥取県立美術館。公式の来館案内では開館時間9:00〜17:00（入館は閉館30分前まで）、休館日は月曜日（祝日の場合は翌平日）、年末年始12月29日〜1月3日、その他変更の場合ありと案内されています。美術館の建物への入館は無料で、コレクション展は一般400円（20名以上の団体320円）、学生・70歳以上200円、高校生以下無料、障害のある方・難病患者・要介護者等と介護者は無料です。企画展は展覧会ごとに料金が異なり、2027年2月11日〜4月11日の「ゴジラ生誕70周年記念 ゴジラ・THE・アート展」は一般1,800円（前売1,450円）、学生1,200円（前売950円）、高校生500円（前売400円）、小中学生300円（前売240円）で、当日のコレクション展も観覧できます。館内にはアート・ラーニング・ラボやカフェ、ミュージアムショップがあります。JR倉吉駅からバスで約10分「県立美術館前」下車すぐ、または「倉吉パークスクエア北口」下車徒歩8分、タクシーで約9分です。なしっこ館や倉吉の白壁土蔵群とは別施設です。",
+      "openingHours": "9:00〜17:00（入館は閉館30分前の16:30まで）。月曜日（祝日の場合は翌平日）、12月29日〜1月3日、その他の休館日は休館。"
+    }
+  },
+  "officialWebsite": "https://tottori-moa.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Tottori_Prefectural_Museum_of_Art.jpg/1280px-Tottori_Prefectural_Museum_of_Art.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Tottori_Prefectural_Museum_of_Art.jpg/1280px-Tottori_Prefectural_Museum_of_Art.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Vetalapancavimsatika, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tottori_Prefectural_Museum_of_Art.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the collection galleries plus one special exhibition; 1–2 hours."
+  },
+  "walkingMin": 60,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Museum gallery walking across the exhibition floors; the building is large but compactly arranged."
+  },
+  "indoorPercent": 100,
+  "comfort": {
+    "heatTolerance": 9,
+    "rainFriendly": 10,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Entirely indoor art museum with climate-controlled galleries and seating areas; rain and heat do not affect the visit."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.2,
+    "couple": 8.1,
+    "summer": 8.2,
+    "winter": 8.2,
+    "rain": 9,
+    "food": 7.4,
+    "photography": 8,
+    "relaxation": 8.5,
+    "value": 8.6,
+    "uniqueness": 8.6
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.1,
+    "summer": 8.1,
+    "autumn": 8.3,
+    "winter": 8.1
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor prefectural art museum with changing exhibitions year-round; weather does not materially affect the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "exhibition_dependent_pricing",
+    "cost": {
+      "kind": "bounded",
+      "min": 400,
+      "max": 1800
+    },
+    "scope": "general_entry",
+    "basis": "Official museum visitor information states that building admission is free and the collection exhibition costs ¥400 for general visitors (¥320 for groups of 20 or more; students and visitors aged 70 and over ¥200; high school students and younger free). Special exhibitions are priced individually; the next special exhibition, Godzilla 70th Anniversary: Godzilla THE ART Exhibition (2027-02-11–2027-04-11), lists general admission at ¥1,800 (advance ¥1,450) including the collection exhibition. The bounded ¥400–¥1,800 range preserves the published collection and next special-exhibition ordinary adult rates; other special exhibitions vary and are reviewed quarterly.",
+    "sourceUrls": [
+      "https://tottori-moa.jp/visit/info/",
+      "https://tottori-moa.jp/exhibition/view/godzilla/",
+      "https://tottori-moa.jp/exhibition-category/special/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 3
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "The official access page says to take a bus from JR Kurayoshi Station for about 10 minutes to the \"Kenritsu Bijutsukan-mae\" stop immediately at the museum, or to the \"Kurayoshi Park Square Kitaguchi\" stop followed by an 8-minute walk; a taxi takes about 9 minutes. The official access page links a bus timetable but does not publish a numeric ordinary adult bus fare, so local transport cost is unavailable rather than estimated."
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "kurayoshi",
+      "tottori-nijisseiki-pear-museum",
+      "misasa-onsen",
+      "yonago",
+      "tottori-city"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-526: added the Tottori Prefectural Museum of Art in Kurayoshi with verified hours, closures, collection ¥400 and next special-exhibition ¥1,800 pricing modeled as exhibition-dependent variable admission, bus access details and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://tottori-moa.jp/",
+        "title": "Tottori Prefectural Museum of Art official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://tottori-moa.jp/visit/info/",
+        "title": "Museum visitor guide: hours, closures and admission",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://tottori-moa.jp/visit/access/",
+        "title": "Museum access: station bus and taxi travel times",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://tottori-moa.jp/exhibition/view/godzilla/",
+        "title": "Special exhibition: Godzilla THE ART Exhibition admission",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://tottori-moa.jp/exhibition-category/special/",
+        "title": "Special exhibition schedule",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E7%9C%8C%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+        "title": "Japanese Wikipedia: 鳥取県立美術館",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Tottori_Prefectural_Museum_of_Art.jpg",
+        "title": "Wikimedia Commons: Tottori Prefectural Museum of Art",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://maps.app.goo.gl/FM9tKriGJtxBr7a58",
+        "title": "Official museum access page Google Maps place link: 35.432418, 133.838910",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://tottori-moa.jp/",
+          "title": "Museum official site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E7%9C%8C%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 鳥取県立美術館",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://tottori-moa.jp/visit/info/",
+          "title": "Museum visitor guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://tottori-moa.jp/visit/access/",
+          "title": "Museum access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://tottori-moa.jp/exhibition/view/godzilla/",
+          "title": "Godzilla special exhibition page",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://tottori-moa.jp/visit/info/",
+          "title": "Museum hours and closure days",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://tottori-moa.jp/visit/info/",
+          "title": "Museum collection exhibition admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://tottori-moa.jp/exhibition/view/godzilla/",
+          "title": "Next special exhibition admission",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://tottori-moa.jp/visit/access/",
+          "title": "Official address: 倉吉市駄経寺町2-3-12 and Google Maps place link",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=35.432418&mlon=133.83891#map=17/35.432418/133.83891",
+          "title": "OpenStreetMap coordinates: 35.432418, 133.838910",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://tottori-moa.jp/visit/access/",
+          "title": "Museum bus and taxi access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-6\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

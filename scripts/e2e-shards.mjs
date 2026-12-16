@@ -30,7 +30,7 @@ const WEIGHTS = {
   "kai-89-data-safety": 389,
   "kai-89-score-surfaces": 196,
   "kai-68-seo": 155,
-  "kai-307-destination-release-smoke": 100,
+  "kai-307-destination-release-smoke": 108,
   "kai-63-bus-eligibility": 142,
   "kai-74-homepage-rails": 106,
   "kai-94-beta-version-email": 81,

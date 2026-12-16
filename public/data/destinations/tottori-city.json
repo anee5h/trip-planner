@@ -48,16 +48,27 @@
   },
   "collections": [],
   "relationships": {
-    "featuredDestinationIds": ["tottori-sand-dunes"],
+    "featuredDestinationIds": [
+      "tottori-sand-dunes",
+      "sand-museum",
+      "tottori-castle",
+      "tottori-city-history-museum-yamabikokan"
+    ],
     "nearbyDestinationIds": [
-      "hiroshima-city",
-      "onomichi-city",
-      "hatsukaichi-city"
+      "tottori-sand-dunes",
+      "sand-museum",
+      "tottori-castle",
+      "tottori-city-history-museum-yamabikokan",
+      "uradome-coast",
+      "uradome-coast-island-cruise",
+      "sanin-kaigan",
+      "misasa-onsen",
+      "kurayoshi"
     ]
   },
   "walkingIntensity": "high",
   "recommendedVisitHours": {
-    "min": 6,
+    "min": 7,
     "max": 12
   },
   "businessHours": "Open access",
@@ -80,7 +91,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance notable, 1 children, metro=false"
+    "basis": "hub exploration window: importance notable, 4 children, metro=false"
   },
   "walkingMetadata": {
     "method": "model",

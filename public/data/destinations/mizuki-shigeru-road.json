@@ -1,0 +1,374 @@
+{
+  "id": "mizuki-shigeru-road",
+  "name": "Mizuki Shigeru Road",
+  "nameJa": "水木しげるロード",
+  "aliases": [
+    "水木しげるロード",
+    "みずきしげるろーど",
+    "水木ロード",
+    "Mizuki Shigeru Road",
+    "Mizuki Road"
+  ],
+  "prefecture": "Tottori",
+  "region": "Chugoku",
+  "kind": "street",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Tottori:sakaiminato",
+  "coordinates": {
+    "lat": 35.546124,
+    "lng": 133.228746
+  },
+  "categories": ["Anime", "District", "Culture", "Family"],
+  "tags": [
+    "Mizuki Shigeru Road",
+    "水木しげるロード",
+    "Sakaiminato",
+    "境港市",
+    "Tottori",
+    "鳥取",
+    "Anime",
+    "Manga",
+    "Yokai",
+    "妖怪",
+    "Bronze Statue",
+    "Shopping Street",
+    "Illumination"
+  ],
+  "description": "A roughly 800-metre yokai-themed shopping street running east from JR Sakaiminato Station to the Mizuki Shigeru Memorial Museum, lined with more than 170 bronze yokai statues, character shops and evening illumination.",
+  "highlights": [
+    "Open street lined with bronze yokai statues from JR Sakaiminato Station to the Mizuki Shigeru Memorial Museum",
+    "Free to walk at any time; the paid Mizuki Shigeru Memorial Museum (ordinary adult ¥1,000) and the ¥600 stamp-rally guidebook are separate",
+    "Evening illumination and shadow-art lighting daily from sunset to 22:00"
+  ],
+  "notes": "Sakaiminato's official tourism guide describes Mizuki Shigeru Road as an approximately 800-metre street from JR Sakaiminato Station east to the Mizuki Shigeru Memorial Museum, lined with bronze yokai statues, shops and character-themed facilities; the guide lists the street as open to walk and notes evening illumination and shadow-art lighting every day from sunset to 22:00 (some seasonal or event variations). The Mizuki Shigeru Memorial Museum at the east end is a separate paid facility: official museum information lists 09:30–17:00 with last entry 16:30, open year-round, ordinary adult admission ¥1,000, junior high/high school students ¥500, elementary school students ¥300, disability certificate holders ¥300 and preschoolers free (group rates for 20 or more; atlas/ID required for disability discount; some wait times possible). The tourism association's stamp-rally guidebook is ¥600 and shops, food and character goods are separate. The museum has no dedicated parking; nearby city lots include Hinode, Sakaiminato Station and Taisho-cho parking, with a large-bus area north of Taisho-cho parking. The museum says it is about 10 minutes on foot from JR Sakaiminato Station, and the station sits at the west end of the street. The tourism association notes that photographs of the bronze statues and character artwork are copyrighted and should not be copied or reused without permission.",
+  "notesJa": "境港観光協会の公式ガイドでは、水木しげるロードはJR境港駅から水木しげる記念館付近まで東へ約800m続く商店街で、妖怪のブロンズ像や店舗、キャラクター施設が並ぶと案内されています。散策は自由で、夜間演出照明「妖怪たちの時間」は毎日日没〜午後10時まで（季節やイベントで内容が変わる場合あり）です。東端の水木しげる記念館は別途有料の施設で、公式情報では開館9:30〜17:00（最終入館16:30）、年中無休、一般1,000円、中高生500円、小学生300円、障害者300円、未就学児無料（20名以上は団体料金、障害者割引は手帳等の提示が必要、混雑時は入館待ちの場合あり）と案内されています。観光協会の妖怪スタンプラリーの妖怪ガイドブックは600円、飲食店やお土産・キャラクターグッズは別途です。記念館に専用駐車場はなく、日ノ出駐車場・境港駅前駐車場・大正町駐車場などの市営駐車場を利用します（大型バスは大正町駐車場北側のバス専用駐車場）。記念館公式はJR境港駅から徒歩約10分と案内し、駅が通りの西端に位置します。境港観光協会は、ブロンズ像やキャラクターなどの写真・イラストは著作物であり、無断でのコピー・複製・転載は避けるよう注意しています。",
+  "parking": "No dedicated museum parking; use Sakaiminato city lots (Hinode, Sakaiminato Station, Taisho-cho; fees apply) and the Taisho-cho north bus parking.",
+  "parkingJa": "記念館の専用駐車場はなく、日ノ出駐車場・境港駅前駐車場・大正町駐車場などの市営駐車場（有料）を利用します。大型バスは大正町駐車場北側のバス専用駐車場です。",
+  "openingHours": "Street open to walk at any time; evening illumination daily from sunset to 22:00 (content can vary by season and events). Mizuki Shigeru Memorial Museum: 09:30–17:00 (last entry 16:30), open year-round.",
+  "openingHoursJa": "通りは終日散策自由。夜間演出照明は毎日日没〜22:00まで（季節・イベントで内容が変わる場合あり）。水木しげる記念館は9:30〜17:00（最終入館16:30）、年中無休。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.sakaiminato.net/about/how-to-play-mizukishigeru-road-2/"
+  },
+  "content": {
+    "en": {
+      "name": "Mizuki Shigeru Road",
+      "description": "A roughly 800-metre yokai-themed shopping street running east from JR Sakaiminato Station to the Mizuki Shigeru Memorial Museum, lined with more than 170 bronze yokai statues, character shops and evening illumination.",
+      "highlights": [
+        "Open street lined with bronze yokai statues from JR Sakaiminato Station to the Mizuki Shigeru Memorial Museum",
+        "Free to walk at any time; the paid Mizuki Shigeru Memorial Museum (ordinary adult ¥1,000) and the ¥600 stamp-rally guidebook are separate",
+        "Evening illumination and shadow-art lighting daily from sunset to 22:00"
+      ],
+      "notes": "Sakaiminato's official tourism guide describes Mizuki Shigeru Road as an approximately 800-metre street from JR Sakaiminato Station east to the Mizuki Shigeru Memorial Museum, lined with bronze yokai statues, shops and character-themed facilities; the guide lists the street as open to walk and notes evening illumination and shadow-art lighting every day from sunset to 22:00 (some seasonal or event variations). The Mizuki Shigeru Memorial Museum at the east end is a separate paid facility: official museum information lists 09:30–17:00 with last entry 16:30, open year-round, ordinary adult admission ¥1,000, junior high/high school students ¥500, elementary school students ¥300, disability certificate holders ¥300 and preschoolers free (group rates for 20 or more; atlas/ID required for disability discount; some wait times possible). The tourism association's stamp-rally guidebook is ¥600 and shops, food and character goods are separate. The museum has no dedicated parking; nearby city lots include Hinode, Sakaiminato Station and Taisho-cho parking, with a large-bus area north of Taisho-cho parking. The museum says it is about 10 minutes on foot from JR Sakaiminato Station, and the station sits at the west end of the street. The tourism association notes that photographs of the bronze statues and character artwork are copyrighted and should not be copied or reused without permission.",
+      "parking": "No dedicated museum parking; use Sakaiminato city lots (Hinode, Sakaiminato Station, Taisho-cho; fees apply) and the Taisho-cho north bus parking.",
+      "openingHours": "Street open to walk at any time; evening illumination daily from sunset to 22:00 (content can vary by season and events). Mizuki Shigeru Memorial Museum: 09:30–17:00 (last entry 16:30), open year-round."
+    },
+    "ja": {
+      "name": "水木しげるロード",
+      "description": "JR境港駅から水木しげる記念館まで東へ約800m続く妖怪テーマの商店街。170体以上の妖怪ブロンズ像が並び、日没から午後10時までは妖怪の影絵やライトアップが楽しめます。",
+      "highlights": [
+        "JR境港駅から水木しげる記念館まで続く通りに、妖怪ブロンズ像が点在",
+        "散策は終日無料。有料の水木しげる記念館（一般1,000円）や妖怪ガイドブック（600円）は別途",
+        "夜間演出照明は毎日日没〜22:00まで"
+      ],
+      "notes": "境港観光協会の公式ガイドでは、水木しげるロードはJR境港駅から水木しげる記念館付近まで東へ約800m続く商店街で、妖怪のブロンズ像や店舗、キャラクター施設が並ぶと案内されています。散策は自由で、夜間演出照明「妖怪たちの時間」は毎日日没〜午後10時まで（季節やイベントで内容が変わる場合あり）です。東端の水木しげる記念館は別途有料の施設で、公式情報では開館9:30〜17:00（最終入館16:30）、年中無休、一般1,000円、中高生500円、小学生300円、障害者300円、未就学児無料（20名以上は団体料金、障害者割引は手帳等の提示が必要、混雑時は入館待ちの場合あり）と案内されています。観光協会の妖怪スタンプラリーの妖怪ガイドブックは600円、飲食店やお土産・キャラクターグッズは別途です。記念館に専用駐車場はなく、日ノ出駐車場・境港駅前駐車場・大正町駐車場などの市営駐車場を利用します（大型バスは大正町駐車場北側のバス専用駐車場）。記念館公式はJR境港駅から徒歩約10分と案内し、駅が通りの西端に位置します。境港観光協会は、ブロンズ像やキャラクターなどの写真・イラストは著作物であり、無断でのコピー・複製・転載は避けるよう注意しています。",
+      "parking": "記念館の専用駐車場はなく、日ノ出駐車場・境港駅前駐車場・大正町駐車場などの市営駐車場（有料）を利用します。大型バスは大正町駐車場北側のバス専用駐車場です。",
+      "openingHours": "通りは終日散策自由。夜間演出照明は毎日日没〜22:00まで（季節・イベントで内容が変わる場合あり）。水木しげる記念館は9:30〜17:00（最終入館16:30）、年中無休。"
+    }
+  },
+  "officialWebsite": "https://www.sakaiminato.net/about/how-to-play-mizukishigeru-road-2/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Mizuki_Shigeru_Road_2026.jpg/1280px-Mizuki_Shigeru_Road_2026.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Mizuki_Shigeru_Road_2026.jpg/1280px-Mizuki_Shigeru_Road_2026.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Vetalapancavimsatika, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mizuki_Shigeru_Road_2026.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for walking the 800-metre street and browsing shops/statues without entering paid facilities; 1–2 hours."
+  },
+  "walkingMin": 60,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Walking the roughly 800-metre street and browsing shops and statues; the street is level."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 5,
+    "rainFriendly": 4,
+    "walkingIntensity": 4
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Open-air street with shops and some covered arcades/overhangs; exposed to rain, summer heat and winter wind."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 8.3,
+    "summer": 8.2,
+    "winter": 7.8,
+    "rain": 6,
+    "food": 8,
+    "photography": 9.3,
+    "relaxation": 8.2,
+    "value": 9.3,
+    "uniqueness": 9.4,
+    "family": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.6,
+    "summer": 7.8,
+    "autumn": 8.8,
+    "winter": 8
+  },
+  "bestMonths": [3, 4, 5, 6, 9, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Open street walkable year-round, with spring and autumn the most comfortable weather; evening illumination runs daily and winter can be cold and windy."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Sakaiminato's official tourism guide presents Mizuki Shigeru Road as an open ~800-metre shopping street with no admission ticket. The Mizuki Shigeru Memorial Museum at the east end is a separate paid facility (ordinary adult ¥1,000; junior high/high school ¥500, elementary ¥300, preschool free) and the tourism association's stamp-rally guidebook is ¥600; shops, food and character goods are separate. The street itself therefore has no single admission product.",
+    "sourceUrls": [
+      "https://www.sakaiminato.net/about/how-to-play-mizukishigeru-road-2/",
+      "https://www.sakaiminato.net/magazine/road_202404/",
+      "https://mizuki.sakaiminato.net/information/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Mizuki Shigeru Memorial Museum (ordinary adult ¥1,000; junior high/high school ¥500, elementary ¥300, preschool free; 09:30–17:00 with last entry 16:30, open year-round)",
+        "price": 1000,
+        "sourceUrl": "https://mizuki.sakaiminato.net/information/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "JR Sakaiminato Station sits at the west end of the roughly 800-metre Mizuki Shigeru Road described by the Sakaiminato tourism association, and the Mizuki Shigeru Memorial Museum official information page says the museum is about 10 minutes on foot from JR Sakaiminato Station.",
+    "walkingMinutes": 10,
+    "sourceUrls": [
+      "https://www.sakaiminato.net/about/how-to-play-mizukishigeru-road-2/",
+      "https://mizuki.sakaiminato.net/information/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "yonago",
+      "gosho-aoyama-manga-factory",
+      "daisen-ji-temple-approach",
+      "daisen-oki"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-526: added Mizuki Shigeru Road as a free open-area Sakaiminato street with the paid Mizuki Shigeru Memorial Museum and stamp-rally guidebook kept as separate optional components, evening illumination hours, station-adjacent walking access and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "tourism_board",
+        "url": "https://www.sakaiminato.net/",
+        "title": "Sakaiminato Tourism Guide official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.sakaiminato.net/about/how-to-play-mizukishigeru-road-2/",
+        "title": "Sakaiminato Tourism: how to enjoy Mizuki Shigeru Road",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.sakaiminato.net/magazine/road_202404/",
+        "title": "Sakaiminato Tourism: Mizuki Shigeru Road guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://mizuki.sakaiminato.net/",
+        "title": "Mizuki Shigeru Memorial Museum official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://mizuki.sakaiminato.net/information/",
+        "title": "Mizuki Shigeru Memorial Museum: hours, admission and access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%9C%A8%E3%81%97%E3%81%92%E3%82%8B%E3%83%AD%E3%83%BC%E3%83%89",
+        "title": "Japanese Wikipedia: 水木しげるロード",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Mizuki_Shigeru_Road_2026.jpg",
+        "title": "Wikimedia Commons: Mizuki Shigeru Road 2026",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=35.546124&mlon=133.228746#map=17/35.546124/133.228746",
+        "title": "OpenStreetMap coordinates: 35.546124, 133.228746",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.sakaiminato.net/about/how-to-play-mizukishigeru-road-2/",
+          "title": "Sakaiminato Tourism: Mizuki Shigeru Road overview",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%9C%A8%E3%81%97%E3%81%92%E3%82%8B%E3%83%AD%E3%83%BC%E3%83%89",
+          "title": "Japanese Wikipedia: 水木しげるロード",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.sakaiminato.net/about/how-to-play-mizukishigeru-road-2/",
+          "title": "Sakaiminato Tourism: road rules, illumination and stamp rally",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.sakaiminato.net/magazine/road_202404/",
+          "title": "Sakaiminato Tourism: road and museum guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mizuki.sakaiminato.net/information/",
+          "title": "Mizuki Shigeru Memorial Museum: hours, admission, parking and access",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.sakaiminato.net/about/how-to-play-mizukishigeru-road-2/",
+          "title": "Sakaiminato Tourism: illumination hours and open street",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mizuki.sakaiminato.net/information/",
+          "title": "Mizuki Shigeru Memorial Museum: opening hours",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.sakaiminato.net/about/how-to-play-mizukishigeru-road-2/",
+          "title": "Sakaiminato Tourism: open street and separate stamp-rally guidebook",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mizuki.sakaiminato.net/information/",
+          "title": "Mizuki Shigeru Memorial Museum: admission fees",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.sakaiminato.net/about/how-to-play-mizukishigeru-road-2/",
+          "title": "Official description of the ~800 m street from JR Sakaiminato Station",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=35.546124&mlon=133.228746#map=17/35.546124/133.228746",
+          "title": "OpenStreetMap: Mizuki Shigeru Road coordinates",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.sakaiminato.net/about/how-to-play-mizukishigeru-road-2/",
+          "title": "Sakaiminato Tourism: road starts at JR Sakaiminato Station",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mizuki.sakaiminato.net/information/",
+          "title": "Mizuki Shigeru Memorial Museum: about 10 minutes on foot from JR Sakaiminato Station",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

@@ -110,7 +110,7 @@ describe("KAI-525 Yamagata and Tsuruoka catalogue additions", () => {
     expect(
       new Set(destinations.map((destination) => destination.id)).size,
     ).toBe(destinations.length);
-    expect(destinations).toHaveLength(1195);
+    expect(destinations).toHaveLength(1203);
     for (const id of NEW_IDS) {
       expect(
         destinations.filter((destination) => destination.id === id),

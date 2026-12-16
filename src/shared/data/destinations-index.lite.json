@@ -51035,7 +51035,7 @@
     "walkingMin": 360,
     "indoorPercent": 50,
     "recommendedVisitHours": {
-      "min": 6,
+      "min": 7,
       "max": 12
     },
     "collections": [],
@@ -51091,11 +51091,22 @@
     },
     "businessHours": "Open access",
     "relationships": {
-      "featuredDestinationIds": ["tottori-sand-dunes"],
+      "featuredDestinationIds": [
+        "tottori-sand-dunes",
+        "sand-museum",
+        "tottori-castle",
+        "tottori-city-history-museum-yamabikokan"
+      ],
       "nearbyDestinationIds": [
-        "hiroshima-city",
-        "onomichi-city",
-        "hatsukaichi-city"
+        "tottori-sand-dunes",
+        "sand-museum",
+        "tottori-castle",
+        "tottori-city-history-museum-yamabikokan",
+        "uradome-coast",
+        "uradome-coast-island-cruise",
+        "sanin-kaigan",
+        "misasa-onsen",
+        "kurayoshi"
       ]
     }
   },
@@ -51200,7 +51211,15 @@
     "businessHours": "Open access (24 hours); the adjacent Sand Museum has its own hours (approx 09:00–17:00).",
     "relationships": {
       "featuredDestinationIds": [],
-      "nearbyDestinationIds": [],
+      "nearbyDestinationIds": [
+        "tottori-city",
+        "sand-museum",
+        "tottori-castle",
+        "tottori-city-history-museum-yamabikokan",
+        "uradome-coast",
+        "uradome-coast-island-cruise",
+        "sanin-kaigan"
+      ],
       "parentDestinationId": "tottori-city"
     }
   },
@@ -81827,7 +81846,14 @@
     },
     "businessHours": "Open access (coast); boats seasonal",
     "relationships": {
-      "gatewayHubId": "tottori-city"
+      "gatewayHubId": "tottori-city",
+      "nearbyDestinationIds": [
+        "uradome-coast-island-cruise",
+        "sand-museum",
+        "tottori-sand-dunes",
+        "sanin-kaigan",
+        "tottori-city"
+      ]
     },
     "editorialLifecycle": "published"
   },
@@ -91324,7 +91350,15 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open access (castle ruins; see official site for seasonal hours)",
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tottori-city",
+        "tottori-city-history-museum-yamabikokan",
+        "sand-museum",
+        "tottori-sand-dunes"
+      ],
+      "parentDestinationId": "tottori-city"
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -95621,7 +95655,14 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open access (park; facility hours vary by season and area)",
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tottori-sand-dunes",
+        "uradome-coast",
+        "uradome-coast-island-cruise",
+        "sand-museum"
+      ]
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -95825,7 +95866,14 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open access (park; facility hours vary by season and area)",
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": [
+        "daisen-ji-temple-approach",
+        "misasa-onsen",
+        "yonago",
+        "kurayoshi"
+      ]
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -119636,7 +119684,15 @@
     },
     "walkingIntensity": "medium",
     "businessHours": "Public bathhouse open daily; hours vary by facility",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "kurayoshi",
+        "tottori-prefectural-museum-of-art-kurayoshi",
+        "tottori-nijisseiki-pear-museum",
+        "daisen-ji-temple-approach",
+        "daisen-oki"
+      ]
+    }
   },
   {
     "id": "kurayoshi",
@@ -119727,7 +119783,15 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "medium",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tottori-prefectural-museum-of-art-kurayoshi",
+        "tottori-nijisseiki-pear-museum",
+        "misasa-onsen",
+        "yonago",
+        "tottori-city"
+      ]
+    }
   },
   {
     "id": "yonago",
@@ -119818,7 +119882,15 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "medium",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "mizuki-shigeru-road",
+        "gosho-aoyama-manga-factory",
+        "daisen-ji-temple-approach",
+        "daisen-oki",
+        "kurayoshi"
+      ]
+    }
   },
   {
     "id": "yamanaka-onsen",
@@ -130848,6 +130920,1200 @@
         "yamagata-city",
         "yamagata-castle",
         "tendo-shogi-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "sand-museum",
+    "name": "Sand Museum",
+    "nameJa": "砂の美術館",
+    "kind": "museum",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Tottori:tottori",
+    "aliases": [
+      "砂の美術館",
+      "すなのびじゅつかん",
+      "The Sand Museum",
+      "Tottori Sand Museum",
+      "鳥取砂丘 砂の美術館"
+    ],
+    "prefecture": "Tottori",
+    "region": "Chugoku",
+    "categories": ["Art", "Museum", "Family"],
+    "tags": [
+      "Sand Museum",
+      "砂の美術館",
+      "Tottori Sand Museum",
+      "Tottori Sand Dunes",
+      "Tottori City",
+      "Tottori",
+      "Sand Sculpture",
+      "砂像",
+      "Museum",
+      "Art",
+      "Family"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Tottori_Sand_Museum.jpg/1280px-Tottori_Sand_Museum.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Tottori_Sand_Museum.jpg/1280px-Tottori_Sand_Museum.jpg",
+    "description": "An indoor museum beside the Tottori Sand Dunes displaying large-scale sand sculptures created around a new theme each exhibition period, with the 17th exhibition 'Spain' running through January 3, 2027.",
+    "highlights": [
+      "Large-scale sand sculptures created for a new annual theme, displayed indoors beside the Tottori Sand Dunes",
+      "17th exhibition 'Spain' runs April 24, 2026–January 3, 2027; the museum then closes January 4–April 22, 2027 for sculpture production and maintenance",
+      "Ordinary adult admission ¥800; open 09:00–18:00 (last entry 17:30) during exhibition periods"
+    ],
+    "coordinates": {
+      "lat": 35.539653,
+      "lng": 134.238314
+    },
+    "officialWebsite": "https://www.sand-museum.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.1,
+      "summer": 8.8,
+      "autumn": 9,
+      "winter": 7.4
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor museum open from late April through early January; summer and autumn are the main exhibition months, while winter access closes after January 3."
+    },
+    "bestMonths": [4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "Summer & Autumn",
+    "weatherDependence": "low",
+    "walkingMin": 30,
+    "indoorPercent": 100,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.4,
+      "couple": 7.8,
+      "summer": 8.5,
+      "winter": 7.9,
+      "rain": 8.9,
+      "food": 7.4,
+      "photography": 9.2,
+      "relaxation": 8.3,
+      "value": 8.6,
+      "uniqueness": 9.5
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 6.7,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "seasonal_pricing",
+      "cost": {
+        "kind": "bounded",
+        "min": 800,
+        "max": 800
+      },
+      "scope": "general_entry",
+      "basis": "Official information and exhibition notices list ordinary individual adult admission at ¥800 during open exhibition periods (elementary/junior high/high school ¥400, preschoolers free; groups of 20+ ¥600 adult / ¥300 child), with the 17th exhibition closing January 3, 2027 and the museum closed January 4–April 22, 2027; the 18th exhibition starts April 23, 2027 with the same ¥800 regular adult rate. The separate 17th-exhibition passport (¥1,400 general), 18th-exhibition advance ticket (¥600 general through April 22, 2027), school-group reductions and disability waivers are separate. Because admission is only sold during seasonal exhibition periods, it is modeled as a seasonal bounded price reviewed quarterly rather than a year-round flat fee.",
+      "sourceUrls": [
+        "https://www.sand-museum.jp/information/",
+        "https://www.sand-museum.jp/news/osirase26_27/",
+        "https://www.sand-museum.jp/news/maeuri2027si_p/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 3
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "The official access page says route buses from JR Tottori Station bus terminal take about 21 minutes to the 'Suna-no-Bijutsukan-mae' stop (1 minute walk) or to 'Sakyu-Higashiguchi' (5 minutes walk); the Loop Kirin-jishi sightseeing bus takes about 20 minutes and runs only on weekends and holidays, and a taxi takes about 20 minutes. The reviewed official museum and Tottori tourism pages do not publish a numeric ordinary adult bus fare, so local transport cost is unavailable rather than estimated. Free parking is available at the museum."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 9,
+      "walkingIntensity": 2
+    },
+    "openingHours": "09:00–18:00 (last entry 17:30) during exhibition periods. Closed January 4–April 22, 2027 between exhibitions; open through January 3, 2027 including the year-end and New Year period.",
+    "relationships": {
+      "parentDestinationId": "tottori-city",
+      "nearbyDestinationIds": [
+        "tottori-city",
+        "tottori-sand-dunes",
+        "tottori-castle",
+        "tottori-city-history-museum-yamabikokan",
+        "uradome-coast-island-cruise",
+        "sanin-kaigan"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "uradome-coast-island-cruise",
+    "name": "Uradome Coast Island Cruise departure",
+    "nameJa": "浦富海岸島めぐり遊覧船",
+    "kind": "cruise",
+    "role": "standalone",
+    "importance": "notable",
+    "placeType": "destination",
+    "municipalityId": "Tottori:iwami",
+    "aliases": [
+      "浦富海岸島めぐり遊覧船",
+      "うらどめかいがんしまめぐりゆうらんせん",
+      "島めぐり遊覧船",
+      "浦富海岸遊覧船",
+      "Uradome Coast Island Cruise",
+      "Uradome Coast Island Cruise departure",
+      "Uradome Coast Cruise",
+      "Uradome Island Cruise"
+    ],
+    "prefecture": "Tottori",
+    "region": "Chugoku",
+    "categories": ["Cruise", "Coast", "Nature"],
+    "tags": [
+      "浦富海岸島めぐり遊覧船",
+      "Uradome Coast",
+      "浦富海岸",
+      "Iwami",
+      "岩美町",
+      "Tottori",
+      "鳥取",
+      "Boat Tour",
+      "Cruise",
+      "San'in Kaigan Geopark",
+      "山陰海岸ジオパーク"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Uradome_Coast_Sengan-Matsushima.JPG/1280px-Uradome_Coast_Sengan-Matsushima.JPG",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Uradome_Coast_Sengan-Matsushima.JPG/1280px-Uradome_Coast_Sengan-Matsushima.JPG",
+    "description": "A separately ticketed sightseeing boat departure from Uradome fishing port in Iwami, Tottori, cruising the Uradome Coast's islands, sea cliffs and sea caves for about 40 minutes with live captain commentary.",
+    "highlights": [
+      "Separately ticketed 40-minute staffed departure from Uradome fishing port (large island-cruise boat)",
+      "Seasonal operation March 1–November 30 with hourly departures 09:30–15:30; no winter service",
+      "Ordinary adult fare: ¥1,800 for the 2026 season, rising to ¥2,000 from the 2027 season; weather and wave cancellations possible"
+    ],
+    "coordinates": {
+      "lat": 35.578083,
+      "lng": 134.287964
+    },
+    "officialWebsite": "https://yourun1000.com/yuransen_uradome/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.4,
+      "summer": 9.2,
+      "autumn": 8.8,
+      "winter": 5
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Seasonal boat operation runs March–November; summer and early autumn offer the calmest weather, while winter service is unavailable and weather cancellations are common."
+    },
+    "bestMonths": [4, 5, 6, 7, 8, 9, 10],
+    "bestSeason": "Summer & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 20,
+    "indoorPercent": 20,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.5,
+      "couple": 8.3,
+      "summer": 8.9,
+      "winter": 4.8,
+      "rain": 3.5,
+      "food": 7,
+      "photography": 9.1,
+      "relaxation": 8.5,
+      "value": 8.4,
+      "uniqueness": 8.8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.9,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "price_variable_by_date",
+      "cost": {
+        "kind": "bounded",
+        "min": 1800,
+        "max": 2000
+      },
+      "scope": "general_entry",
+      "basis": "The operator's archived official cruise page from July 22, 2026 listed 2026-season large-boat adult (junior high and older) fare at ¥1,800 and child (elementary) ¥900; the live official page checked 2026-12-17 lists 2027 fares from the 2027 season at adult ¥2,000 and child ¥1,000. The bounded ¥1,800–¥2,000 range covers the published ordinary adult fares across the 2026 and 2027 seasons. The 2026 season ended November 30 and 2027 service resumes March 1, 2027; group 30+ discounts, preschool fares, the smaller Uradome-go boat, AQUA, sunset and event cruises are separate. Reviewed monthly until the 2027 season is in effect.",
+      "sourceUrls": [
+        "https://yourun1000.com/yuransen_uradome/",
+        "https://web.archive.org/web/20260722135028/https://yourun1000.com/yuransen_uradome/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 1
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "The official operator access page places the boarding point at 2182 Ohtani, Iwami Town with the 'Shima-meguri Yuransen Noriba-mae' bus stop directly in front; route buses take about 35–40 minutes from JR Tottori Station bus terminal stop 3 and about 15 minutes from JR Iwami Station, and there is free parking for about 100 cars. The reviewed official access and FAQ pages do not publish a numeric ordinary adult bus fare, so local transport cost is unavailable rather than estimated."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 6,
+      "rainFriendly": 3,
+      "walkingIntensity": 2
+    },
+    "openingHours": "Large island cruise operates March 1–November 30 with departures hourly 09:30–15:30 (about 40 minutes per cruise); no service December–February. 2026 operations ended November 30; the 2027 season is scheduled to resume March 1, 2027. Weather and wave conditions can cancel departures.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "uradome-coast",
+        "sand-museum",
+        "tottori-sand-dunes",
+        "sanin-kaigan",
+        "tottori-city"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "tottori-city-history-museum-yamabikokan",
+    "name": "Tottori City History Museum Yamabikokan",
+    "nameJa": "鳥取市歴史博物館 やまびこ館",
+    "kind": "museum",
+    "role": "standalone",
+    "importance": "notable",
+    "placeType": "destination",
+    "municipalityId": "Tottori:tottori",
+    "aliases": [
+      "鳥取市歴史博物館 やまびこ館",
+      "鳥取市歴史博物館",
+      "やまびこ館",
+      "とっとりしれきしはくぶつかん やまびこかん",
+      "Tottori City History Museum Yamabikokan",
+      "Tottori City History Museum",
+      "Yamabikokan"
+    ],
+    "prefecture": "Tottori",
+    "region": "Chugoku",
+    "categories": ["Museum", "History", "Culture"],
+    "tags": [
+      "Tottori City History Museum Yamabikokan",
+      "鳥取市歴史博物館 やまびこ館",
+      "Yamabikokan",
+      "やまびこ館",
+      "Tottori City",
+      "Tottori",
+      "Museum",
+      "History",
+      "Culture",
+      "Local History"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Tottori_City_Historical_Museum01n4350.jpg/1280px-Tottori_City_Historical_Museum01n4350.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Tottori_City_Historical_Museum01n4350.jpg/1280px-Tottori_City_Historical_Museum01n4350.jpg",
+    "description": "A municipal history museum beside Tottori Castle and Tottori Toshogu, presenting the castle town, Inaba and Tottori City history through permanent, planned and special exhibitions.",
+    "highlights": [
+      "Local history galleries covering the Tottori castle town and Inaba region, next to Tottori Castle and Tottori Toshogu",
+      "Ordinary adult admission ¥300 for permanent and planned exhibitions; special exhibitions ¥500; high school students and younger free",
+      "Open 09:00–17:00 (last entry 16:30), closed Mondays and the New Year period; about 25 minutes on foot from JR Tottori Station"
+    ],
+    "coordinates": {
+      "lat": 35.498991,
+      "lng": 134.244048
+    },
+    "officialWebsite": "https://www.tbz.or.jp/yamabikokan/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8,
+      "summer": 8,
+      "autumn": 8.2,
+      "winter": 8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor local-history museum open year-round apart from regular Monday and New Year closures; weather does not materially affect the galleries."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year",
+    "weatherDependence": "low",
+    "walkingMin": 45,
+    "indoorPercent": 95,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 7.7,
+      "couple": 7.6,
+      "summer": 7.7,
+      "winter": 7.8,
+      "rain": 8.4,
+      "food": 7,
+      "photography": 7.4,
+      "relaxation": 7.5,
+      "value": 8.7,
+      "uniqueness": 7.8,
+      "family": 8.2
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 5.8,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 300,
+        "max": 300
+      },
+      "scope": "general_entry",
+      "basis": "Official museum guide lists ordinary adult admission at ¥300 for permanent and planned exhibitions, with high school students and younger free; special exhibitions are priced at ¥500 and are separate. Visitors aged 70 and over (currently 65 and over under the HOT Triangle scheme), disability and other qualifying certificate holders and eligible caregivers are free, and some co-hosted exhibitions follow different rules. Group rates and event fees are separate. The ¥300 ordinary general-entry fee is used here.",
+      "sourceUrls": [
+        "https://www.tbz.or.jp/yamabikokan/guide/",
+        "https://www.tbz.or.jp/yamabikokan/guide/value/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "The museum's official access page lists JR Tottori Station to Yamabikokan as about 25 minutes on foot (徒歩25分), about 5 minutes by taxi/car, or about 20 minutes on the ¥100 loop bus 'Kururi' red course to the 'Tsukidani Koen Yamabikokan-mae' stop; walking is a complete no-fare local leg from the station.",
+      "walkingMinutes": 25,
+      "sourceUrls": ["https://www.tbz.or.jp/yamabikokan/guide/access/"],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 9,
+      "walkingIntensity": 2
+    },
+    "openingHours": "09:00–17:00 (last entry 16:30). Closed Mondays (open if Monday is a holiday, with the following Tuesday closed), the day after a holiday unless it falls on Saturday, Sunday or a holiday, December 29–January 3, and about three temporary maintenance days per year. The December 9, 2026 notice lists the year-end closure as December 28, 2026–January 4, 2027, reopening January 5, 2027.",
+    "relationships": {
+      "parentDestinationId": "tottori-city",
+      "nearbyDestinationIds": [
+        "tottori-city",
+        "tottori-castle",
+        "tottori-sand-dunes",
+        "sand-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "tottori-prefectural-museum-of-art-kurayoshi",
+    "name": "Tottori Prefectural Museum of Art Kurayoshi",
+    "nameJa": "鳥取県立美術館",
+    "kind": "museum",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Tottori:kurayoshi",
+    "aliases": [
+      "鳥取県立美術館",
+      "とっとりけんりつびじゅつかん",
+      "Tottori Prefectural Museum of Art",
+      "Tottori Prefectural Museum of Art Kurayoshi",
+      "TMOA",
+      "ティーモア"
+    ],
+    "prefecture": "Tottori",
+    "region": "Chugoku",
+    "categories": ["Art", "Museum", "Culture"],
+    "tags": [
+      "Tottori Prefectural Museum of Art",
+      "鳥取県立美術館",
+      "TMOA",
+      "Kurayoshi",
+      "倉吉市",
+      "Tottori",
+      "鳥取",
+      "Art Museum",
+      "Museum",
+      "Culture"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Tottori_Prefectural_Museum_of_Art.jpg/1280px-Tottori_Prefectural_Museum_of_Art.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Tottori_Prefectural_Museum_of_Art.jpg/1280px-Tottori_Prefectural_Museum_of_Art.jpg",
+    "description": "Tottori's prefectural art museum, opened in Kurayoshi in March 2025, presenting collection exhibitions alongside changing special exhibitions and learning spaces.",
+    "highlights": [
+      "Prefectural art museum that opened in Kurayoshi in March 2025, with collection galleries and changing special exhibitions",
+      "Admission to the building is free; collection exhibition general admission ¥400, while special exhibitions are priced separately (next special exhibition general ¥1,800)",
+      "Open 09:00–17:00 (last entry 16:30), closed Mondays and December 29–January 3; about 10 minutes by bus from JR Kurayoshi Station"
+    ],
+    "coordinates": {
+      "lat": 35.432418,
+      "lng": 133.83891
+    },
+    "officialWebsite": "https://tottori-moa.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.1,
+      "summer": 8.1,
+      "autumn": 8.3,
+      "winter": 8.1
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor prefectural art museum with changing exhibitions year-round; weather does not materially affect the visit."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year",
+    "weatherDependence": "low",
+    "walkingMin": 60,
+    "indoorPercent": 100,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.2,
+      "couple": 8.1,
+      "summer": 8.2,
+      "winter": 8.2,
+      "rain": 9,
+      "food": 7.4,
+      "photography": 8,
+      "relaxation": 8.5,
+      "value": 8.6,
+      "uniqueness": 8.6
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-6\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "exhibition_dependent_pricing",
+      "cost": {
+        "kind": "bounded",
+        "min": 400,
+        "max": 1800
+      },
+      "scope": "general_entry",
+      "basis": "Official museum visitor information states that building admission is free and the collection exhibition costs ¥400 for general visitors (¥320 for groups of 20 or more; students and visitors aged 70 and over ¥200; high school students and younger free). Special exhibitions are priced individually; the next special exhibition, Godzilla 70th Anniversary: Godzilla THE ART Exhibition (2027-02-11–2027-04-11), lists general admission at ¥1,800 (advance ¥1,450) including the collection exhibition. The bounded ¥400–¥1,800 range preserves the published collection and next special-exhibition ordinary adult rates; other special exhibitions vary and are reviewed quarterly.",
+      "sourceUrls": [
+        "https://tottori-moa.jp/visit/info/",
+        "https://tottori-moa.jp/exhibition/view/godzilla/",
+        "https://tottori-moa.jp/exhibition-category/special/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 3
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "The official access page says to take a bus from JR Kurayoshi Station for about 10 minutes to the \"Kenritsu Bijutsukan-mae\" stop immediately at the museum, or to the \"Kurayoshi Park Square Kitaguchi\" stop followed by an 8-minute walk; a taxi takes about 9 minutes. The official access page links a bus timetable but does not publish a numeric ordinary adult bus fare, so local transport cost is unavailable rather than estimated."
+    },
+    "walkingIntensity": "medium",
+    "comfort": {
+      "heatTolerance": 9,
+      "rainFriendly": 10,
+      "walkingIntensity": 3
+    },
+    "openingHours": "09:00–17:00 (last entry 16:30). Closed Mondays (if Monday is a holiday, the following weekday is closed), December 29–January 3, and other announced closure days.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "kurayoshi",
+        "tottori-nijisseiki-pear-museum",
+        "misasa-onsen",
+        "yonago",
+        "tottori-city"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "tottori-nijisseiki-pear-museum",
+    "name": "Tottori Nijisseiki Pear Museum",
+    "nameJa": "鳥取二十世紀梨記念館 なしっこ館",
+    "kind": "museum",
+    "role": "standalone",
+    "importance": "notable",
+    "placeType": "destination",
+    "municipalityId": "Tottori:kurayoshi",
+    "aliases": [
+      "鳥取二十世紀梨記念館 なしっこ館",
+      "鳥取二十世紀梨記念館",
+      "なしっこ館",
+      "エースパックなしっこ館",
+      "とっとりにじっせいきなしきねんかん",
+      "なしっこかん",
+      "Tottori Nijisseiki Pear Museum",
+      "Tottori Nijisseiki Pear Museum Nashikkokan",
+      "Nashikkokan",
+      "Tottori 20th Century Pear Museum"
+    ],
+    "prefecture": "Tottori",
+    "region": "Chugoku",
+    "categories": ["Museum", "Family", "Food", "Culture"],
+    "tags": [
+      "Tottori Nijisseiki Pear Museum",
+      "鳥取二十世紀梨記念館 なしっこ館",
+      "Nashikkokan",
+      "なしっこ館",
+      "Kurayoshi",
+      "倉吉市",
+      "Tottori",
+      "鳥取",
+      "Pear",
+      "梨",
+      "Fruit",
+      "Family",
+      "Museum",
+      "Food",
+      "Culture"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Tottori_Nijisseiki_Pear_Museum01n4592.jpg/1280px-Tottori_Nijisseiki_Pear_Museum01n4592.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Tottori_Nijisseiki_Pear_Museum01n4592.jpg/1280px-Tottori_Nijisseiki_Pear_Museum01n4592.jpg",
+    "description": "A pear-themed museum inside Kurayoshi Park Square introducing the Nijisseiki pear, local growing history and pear food culture through hands-on and family exhibits.",
+    "highlights": [
+      "Pear-themed museum inside Kurayoshi Park Square, the only dedicated pear museum in Japan",
+      "Ordinary adult admission ¥300 (junior high/elementary ¥150, preschoolers free) with hands-on family galleries and tasting exhibits",
+      "Open 09:00–17:00 (last entry 16:40), closed the 1st, 3rd and 5th Mondays and December 29–January 3"
+    ],
+    "coordinates": {
+      "lat": 35.431251,
+      "lng": 133.835552
+    },
+    "officialWebsite": "https://1174.sanin.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8,
+      "summer": 8.1,
+      "autumn": 8.3,
+      "winter": 8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor pear museum open year-round apart from scheduled Monday and New Year closures; weather does not materially affect the galleries."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year",
+    "weatherDependence": "low",
+    "walkingMin": 45,
+    "indoorPercent": 90,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 7.9,
+      "couple": 7.7,
+      "summer": 7.9,
+      "winter": 8,
+      "rain": 8.7,
+      "food": 8.2,
+      "photography": 7.7,
+      "relaxation": 7.8,
+      "value": 8.9,
+      "uniqueness": 8.4,
+      "family": 9.1
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 6.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 300,
+        "max": 300
+      },
+      "scope": "general_entry",
+      "basis": "Official museum guide lists ordinary individual adult admission at ¥300, junior high and elementary school students ¥150 and preschoolers free; group rates are ¥270 adult / ¥130 child for 10–19 people and ¥240 adult / ¥100 child for 20 or more. Disability certificate holders and one caregiver are free; group, child and discount rates are separate. The ¥300 ordinary adult general-entry fee is used here.",
+      "sourceUrls": ["https://1174.sanin.jp/parkguide/parkinfo/"],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "The official access page says from JR Kurayoshi Station bus terminal stop 2, take a bus for Nishikurayoshi, Ikuta Depot or Hirose (approx. 12 minutes) to the \"Kurayoshi Park Square\" stop, or (approx. 9 minutes) to the \"Kurayoshi Park Square Kitaguchi\" stop followed by a 5-minute walk; by car it is about 10 minutes from JR Kurayoshi Station. The official page does not publish a numeric ordinary adult bus fare, so local transport cost is unavailable rather than estimated. Free Park Square parking has 755 standard spaces and 13 bus spaces."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 9,
+      "walkingIntensity": 2
+    },
+    "openingHours": "09:00–17:00 (last entry 16:40). Closed the 1st, 3rd and 5th Mondays of each month (if that Monday is a holiday or substitute holiday, the next non-holiday day) and December 29–January 3.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "kurayoshi",
+        "tottori-prefectural-museum-of-art-kurayoshi",
+        "misasa-onsen",
+        "yonago"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "mizuki-shigeru-road",
+    "name": "Mizuki Shigeru Road",
+    "nameJa": "水木しげるロード",
+    "kind": "street",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Tottori:sakaiminato",
+    "aliases": [
+      "水木しげるロード",
+      "みずきしげるろーど",
+      "水木ロード",
+      "Mizuki Shigeru Road",
+      "Mizuki Road"
+    ],
+    "prefecture": "Tottori",
+    "region": "Chugoku",
+    "categories": ["Anime", "District", "Culture", "Family"],
+    "tags": [
+      "Mizuki Shigeru Road",
+      "水木しげるロード",
+      "Sakaiminato",
+      "境港市",
+      "Tottori",
+      "鳥取",
+      "Anime",
+      "Manga",
+      "Yokai",
+      "妖怪",
+      "Bronze Statue",
+      "Shopping Street",
+      "Illumination"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Mizuki_Shigeru_Road_2026.jpg/1280px-Mizuki_Shigeru_Road_2026.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Mizuki_Shigeru_Road_2026.jpg/1280px-Mizuki_Shigeru_Road_2026.jpg",
+    "description": "A roughly 800-metre yokai-themed shopping street running east from JR Sakaiminato Station to the Mizuki Shigeru Memorial Museum, lined with more than 170 bronze yokai statues, character shops and evening illumination.",
+    "highlights": [
+      "Open street lined with bronze yokai statues from JR Sakaiminato Station to the Mizuki Shigeru Memorial Museum",
+      "Free to walk at any time; the paid Mizuki Shigeru Memorial Museum (ordinary adult ¥1,000) and the ¥600 stamp-rally guidebook are separate",
+      "Evening illumination and shadow-art lighting daily from sunset to 22:00"
+    ],
+    "coordinates": {
+      "lat": 35.546124,
+      "lng": 133.228746
+    },
+    "officialWebsite": "https://www.sakaiminato.net/about/how-to-play-mizukishigeru-road-2/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.6,
+      "summer": 7.8,
+      "autumn": 8.8,
+      "winter": 8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Open street walkable year-round, with spring and autumn the most comfortable weather; evening illumination runs daily and winter can be cold and windy."
+    },
+    "bestMonths": [3, 4, 5, 6, 9, 10, 11, 12],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 60,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.7,
+      "couple": 8.3,
+      "summer": 8.2,
+      "winter": 7.8,
+      "rain": 6,
+      "food": 8,
+      "photography": 9.3,
+      "relaxation": 8.2,
+      "value": 9.3,
+      "uniqueness": 9.4,
+      "family": 9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Sakaiminato's official tourism guide presents Mizuki Shigeru Road as an open ~800-metre shopping street with no admission ticket. The Mizuki Shigeru Memorial Museum at the east end is a separate paid facility (ordinary adult ¥1,000; junior high/high school ¥500, elementary ¥300, preschool free) and the tourism association's stamp-rally guidebook is ¥600; shops, food and character goods are separate. The street itself therefore has no single admission product.",
+      "sourceUrls": [
+        "https://www.sakaiminato.net/about/how-to-play-mizukishigeru-road-2/",
+        "https://www.sakaiminato.net/magazine/road_202404/",
+        "https://mizuki.sakaiminato.net/information/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Mizuki Shigeru Memorial Museum (ordinary adult ¥1,000; junior high/high school ¥500, elementary ¥300, preschool free; 09:30–17:00 with last entry 16:30, open year-round)",
+          "price": 1000,
+          "sourceUrl": "https://mizuki.sakaiminato.net/information/"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "JR Sakaiminato Station sits at the west end of the roughly 800-metre Mizuki Shigeru Road described by the Sakaiminato tourism association, and the Mizuki Shigeru Memorial Museum official information page says the museum is about 10 minutes on foot from JR Sakaiminato Station.",
+      "walkingMinutes": 10,
+      "sourceUrls": [
+        "https://www.sakaiminato.net/about/how-to-play-mizukishigeru-road-2/",
+        "https://mizuki.sakaiminato.net/information/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "medium",
+    "comfort": {
+      "heatTolerance": 5,
+      "rainFriendly": 4,
+      "walkingIntensity": 4
+    },
+    "openingHours": "Street open to walk at any time; evening illumination daily from sunset to 22:00 (content can vary by season and events). Mizuki Shigeru Memorial Museum: 09:30–17:00 (last entry 16:30), open year-round.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "yonago",
+        "gosho-aoyama-manga-factory",
+        "daisen-ji-temple-approach",
+        "daisen-oki"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "gosho-aoyama-manga-factory",
+    "name": "Gosho Aoyama Manga Factory",
+    "nameJa": "青山剛昌ふるさと館",
+    "kind": "museum",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Tottori:hokuei",
+    "aliases": [
+      "青山剛昌ふるさと館",
+      "あおやまごうしょうふるさとかん",
+      "Gosho Aoyama Manga Factory",
+      "Gosho Aoyama Furusatokan",
+      "Aoyama Gosho Manga Factory"
+    ],
+    "prefecture": "Tottori",
+    "region": "Chugoku",
+    "categories": ["Museum", "Anime", "Culture", "Family"],
+    "tags": [
+      "Gosho Aoyama Manga Factory",
+      "青山剛昌ふるさと館",
+      "Hokuei",
+      "北栄町",
+      "Tottori",
+      "鳥取",
+      "Anime",
+      "Manga",
+      "Detective Conan",
+      "名探偵コナン",
+      "Museum",
+      "Family"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Gosho-Aoyama_Manga-Factory_Outside.jpg/1280px-Gosho-Aoyama_Manga-Factory_Outside.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Gosho-Aoyama_Manga-Factory_Outside.jpg/1280px-Gosho-Aoyama_Manga-Factory_Outside.jpg",
+    "description": "A manga museum in Hokuei Town celebrating Detective Conan creator Gosho Aoyama, with original artwork displays, recreation rooms, character exhibits and a themed shop; the current building operates through January 11, 2027 ahead of a new building opening in spring 2027.",
+    "highlights": [
+      "Manga museum celebrating Detective Conan creator Gosho Aoyama in his hometown Hokuei",
+      "Current ordinary adult admission ¥700; hours 09:30–17:30 (last entry 17:00), with listed 2026 temporary closures",
+      "Current building closes January 11, 2027; new building scheduled for spring 2027 — check updated hours and admission"
+    ],
+    "coordinates": {
+      "lat": 35.498182,
+      "lng": 133.761922
+    },
+    "officialWebsite": "https://www.gamf.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.2,
+      "summer": 8.4,
+      "autumn": 8.5,
+      "winter": 8.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor manga museum normally open year-round; the current building closes after January 11, 2027 and a new building is planned for spring 2027."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year",
+    "weatherDependence": "low",
+    "walkingMin": 45,
+    "indoorPercent": 100,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.4,
+      "couple": 7.9,
+      "summer": 8.5,
+      "winter": 8.2,
+      "rain": 8.9,
+      "food": 7.3,
+      "photography": 8.8,
+      "relaxation": 8,
+      "value": 8.8,
+      "uniqueness": 9.1,
+      "family": 8.9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "price_variable_by_date",
+      "cost": {
+        "kind": "bounded",
+        "min": 700,
+        "max": 700
+      },
+      "scope": "general_entry",
+      "basis": "Official museum guide lists current ordinary individual adult admission at ¥700 (junior high/high school ¥500, elementary ¥300, preschoolers free; groups of 20+ adult ¥600). Disability and passport/residence-card/JR-WEST RAIL PASS discounts, advance tickets and event fees are separate. The current building closes permanently on 2027-01-11 and a new building is scheduled to open in spring 2027; its admission and hours were not yet published on the reviewed official pages, so the bounded ¥700-¥700 figure preserves the current published ordinary adult rate and is reviewed monthly rather than treated as a year-round flat fee.",
+      "sourceUrls": ["https://www.gamf.jp/42.html", "https://www.gamf.jp/"],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 1
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "The official access page says JR Conan Station (Yura Station) to the museum is about 20 minutes on foot or about 5 minutes by taxi (コナン駅（JR由良駅）からは徒歩約20分またはタクシー5分); local buses on the Nihon Kotsu Kita-jo line and Hinomaru Bus Akasaki line also serve museum/station stops, but walking is a complete no-fare station-to-museum leg.",
+      "walkingMinutes": 20,
+      "sourceUrls": ["https://www.gamf.jp/1959.html"],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 9,
+      "walkingIntensity": 2
+    },
+    "openingHours": "09:30–17:30 (last entry 17:00) for the current building through January 11, 2027; normally open during the year-end/New Year period, with listed 2026 closure days on January 30, February 27, May 29, June 30, August 31, September 30, October 30 and November 30. January 2, 2027 hours are 09:30–16:30 (last entry 16:00). The current building closes permanently on January 11, 2027; a new building is scheduled to open in spring 2027 with hours to be announced.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "yonago",
+        "mizuki-shigeru-road",
+        "kurayoshi",
+        "tottori-nijisseiki-pear-museum",
+        "daisen-ji-temple-approach"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "daisen-ji-temple-approach",
+    "name": "Daisen-ji Temple approach",
+    "nameJa": "大山寺参道",
+    "kind": "temple",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Tottori:daisen",
+    "aliases": [
+      "大山寺参道",
+      "だいせんじさんどう",
+      "大山寺",
+      "だいせんじ",
+      "Daisen-ji Temple approach",
+      "Daisenji Temple approach",
+      "Daisen-ji",
+      "Daisenji",
+      "Daisenji approach"
+    ],
+    "prefecture": "Tottori",
+    "region": "Chugoku",
+    "categories": ["Temple", "Sacred Site", "Nature", "History"],
+    "tags": [
+      "Daisen-ji Temple approach",
+      "大山寺参道",
+      "Daisen-ji",
+      "大山寺",
+      "Daisen",
+      "大山町",
+      "Tottori",
+      "鳥取",
+      "Temple",
+      "Sacred Site",
+      "Mount Daisen",
+      "大山",
+      "Autumn Foliage",
+      "History"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Daisenji_01.jpg/1280px-Daisenji_01.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Daisenji_01.jpg/1280px-Daisenji_01.jpg",
+    "description": "A mountain temple approach leading to Daisen-ji, the Tendai temple on Mount Daisen's western slope, with a cedar-lined walk, temple halls, the Reihokaku treasure hall and mountain views.",
+    "highlights": [
+      "Open temple approach on Mount Daisen leading to Daisen-ji's halls and Reihokaku treasure hall",
+      "Free to walk; the worship offering including Reihokaku is a separate optional paid component (adult ¥300, April–November; Reihokaku closed December–March)",
+      "Amida-do public opening on the 18th of each month through November (¥500); winter road closures, snow and weather can change access"
+    ],
+    "coordinates": {
+      "lat": 35.391062,
+      "lng": 133.53487
+    },
+    "officialWebsite": "https://daisenji.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.4,
+      "summer": 8.8,
+      "autumn": 9.4,
+      "winter": 6.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Mountain temple approach best from spring through autumn, with autumn foliage the highlight; winter brings snow, road closures and limited facilities."
+    },
+    "bestMonths": [4, 5, 6, 7, 8, 9, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 90,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.6,
+      "couple": 8.2,
+      "summer": 8.5,
+      "winter": 6.9,
+      "rain": 4.4,
+      "food": 7.2,
+      "photography": 9.2,
+      "relaxation": 8.9,
+      "value": 9,
+      "uniqueness": 8.8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Daisen-ji notices state the temple can be visited outside the worship-offering period and list the worship offering (参拝志納金, including Reihokaku admission) at adult ¥300 / child ¥200, reception April 1–November 30 09:00–16:00 with Reihokaku closed December 1–March 31; the Important Cultural Property Amida-do public opening is ¥500 on the 18th of each month through November. Group discounts were abolished August 1, 2026. The temple approach itself is an open walk without a single admission ticket, so paid temple facilities are kept as separate optional components.",
+      "sourceUrls": [
+        "https://daisenji.jp/",
+        "https://daisenji.jp/pages/10/",
+        "https://daisenji.jp/pages/1/detail=1/b_id=4/block4_limit=10/p4=1"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Worship offering (参拝志納金) including Reihokaku treasure hall: adult ¥300, child ¥200; reception April 1–November 30, 09:00–16:00 (season may vary); Reihokaku closed December 1–March 31; group discounts abolished August 1, 2026",
+          "price": 300,
+          "sourceUrl": "https://daisenji.jp/"
+        },
+        {
+          "name": "Amida-do Important Cultural Property public opening: ¥500 per person; monthly on the 18th through November, 10:00–15:00; may be cancelled or shortened in bad weather",
+          "price": 500,
+          "sourceUrl": "https://daisenji.jp/pages/1/detail=1/b_id=4/block4_limit=10/p4=1"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Daisen Tourism's access page says route buses from JR Yonago Station to Daisen-ji take about 50 minutes on Nihon Kotsu's sightseeing-road via Hongu Daisen line (観光道路経由本宮大山線), and a taxi takes about 40 minutes from Yonago Station or about 70 minutes from Yonago Kitaro Airport. The reviewed official temple and tourism pages do not publish a numeric ordinary adult bus fare, so local transport cost is unavailable rather than estimated. From December 19, 2026 through late March 2027 mountain parking is paid and a free weekend/holiday shuttle runs from Makihara parking, while several prefectural roads are closed for winter from December 1; check road conditions before travelling."
+    },
+    "walkingIntensity": "medium",
+    "comfort": {
+      "heatTolerance": 5,
+      "rainFriendly": 3,
+      "walkingIntensity": 6
+    },
+    "openingHours": "The temple approach and grounds can be visited on foot; there is no gate closing the approach. Reihokaku treasure hall and the worship-offering reception operate April 1–November 30, 09:00–16:00 (season may vary), and Reihokaku is closed December 1–March 31. Amida-do hall opens to the public on the 18th of each month through November, 10:00–15:00, and may be cancelled or shortened in bad weather. Winter snow and road closures affect mountain access.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "daisen-oki",
+        "yonago",
+        "misasa-onsen",
+        "kurayoshi",
+        "mizuki-shigeru-road"
       ]
     },
     "editorialLifecycle": "published"

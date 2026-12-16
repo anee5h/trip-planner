@@ -66,7 +66,15 @@
     "Hop to the Sakaiminato manga-bronze streets"
   ],
   "collections": [],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": [
+      "mizuki-shigeru-road",
+      "gosho-aoyama-manga-factory",
+      "daisen-ji-temple-approach",
+      "daisen-oki",
+      "kurayoshi"
+    ]
+  },
   "imageMetadata": {
     "source": "Wikimedia Commons / Wikipedia",
     "license": "CC-BY-SA / Public Domain",

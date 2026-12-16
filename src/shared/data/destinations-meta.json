@@ -1539,6 +1539,24 @@
     "relationships": {}
   },
   {
+    "id": "daisen-ji-temple-approach",
+    "name": "Daisen-ji Temple approach",
+    "prefecture": "Tottori",
+    "region": "Chugoku",
+    "role": "standalone",
+    "kind": "temple",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "daisen-oki",
+        "yonago",
+        "misasa-onsen",
+        "kurayoshi",
+        "mizuki-shigeru-road"
+      ]
+    }
+  },
+  {
     "id": "daisen-oki",
     "name": "Daisen-Oki National Park",
     "prefecture": "Tottori",
@@ -1546,7 +1564,14 @@
     "role": "standalone",
     "kind": "nature",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "daisen-ji-temple-approach",
+        "misasa-onsen",
+        "yonago",
+        "kurayoshi"
+      ]
+    }
   },
   {
     "id": "daisetsuzan",
@@ -2946,6 +2971,24 @@
     "relationships": {
       "gatewayHubId": "aizuwakamatsu-city",
       "nearbyDestinationIds": ["mount-bandai-fukushima"]
+    }
+  },
+  {
+    "id": "gosho-aoyama-manga-factory",
+    "name": "Gosho Aoyama Manga Factory",
+    "prefecture": "Tottori",
+    "region": "Chugoku",
+    "role": "standalone",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "yonago",
+        "mizuki-shigeru-road",
+        "kurayoshi",
+        "tottori-nijisseiki-pear-museum",
+        "daisen-ji-temple-approach"
+      ]
     }
   },
   {
@@ -6735,7 +6778,15 @@
     "role": "standalone",
     "kind": "historic",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tottori-prefectural-museum-of-art-kurayoshi",
+        "tottori-nijisseiki-pear-museum",
+        "misasa-onsen",
+        "yonago",
+        "tottori-city"
+      ]
+    }
   },
   {
     "id": "kurikoma",
@@ -7925,7 +7976,15 @@
     "role": "standalone",
     "kind": "onsen",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "kurayoshi",
+        "tottori-prefectural-museum-of-art-kurayoshi",
+        "tottori-nijisseiki-pear-museum",
+        "daisen-ji-temple-approach",
+        "daisen-oki"
+      ]
+    }
   },
   {
     "id": "mishima-skywalk",
@@ -8109,6 +8168,23 @@
         "mount-tsurugi-miyoshi"
       ],
       "nearbyDestinationIds": ["tokushima-city", "naruto-city"]
+    }
+  },
+  {
+    "id": "mizuki-shigeru-road",
+    "name": "Mizuki Shigeru Road",
+    "prefecture": "Tottori",
+    "region": "Chugoku",
+    "role": "standalone",
+    "kind": "street",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "yonago",
+        "gosho-aoyama-manga-factory",
+        "daisen-ji-temple-approach",
+        "daisen-oki"
+      ]
     }
   },
   {
@@ -11306,6 +11382,26 @@
     }
   },
   {
+    "id": "sand-museum",
+    "name": "Sand Museum",
+    "prefecture": "Tottori",
+    "region": "Chugoku",
+    "role": "standalone",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "tottori-city",
+      "nearbyDestinationIds": [
+        "tottori-city",
+        "tottori-sand-dunes",
+        "tottori-castle",
+        "tottori-city-history-museum-yamabikokan",
+        "uradome-coast-island-cruise",
+        "sanin-kaigan"
+      ]
+    }
+  },
+  {
     "id": "sanin-kaigan",
     "name": "San'inkaigan National Park",
     "prefecture": "Tottori",
@@ -11313,7 +11409,14 @@
     "role": "standalone",
     "kind": "nature",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tottori-sand-dunes",
+        "uradome-coast",
+        "uradome-coast-island-cruise",
+        "sand-museum"
+      ]
+    }
   },
   {
     "id": "sanjusangen-do",
@@ -13789,7 +13892,15 @@
     "role": "standalone",
     "kind": "castle",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "tottori-city",
+        "tottori-city-history-museum-yamabikokan",
+        "sand-museum",
+        "tottori-sand-dunes"
+      ],
+      "parentDestinationId": "tottori-city"
+    }
   },
   {
     "id": "tottori-city",
@@ -13800,11 +13911,75 @@
     "kind": "city",
     "status": "beta",
     "relationships": {
-      "featuredDestinationIds": ["tottori-sand-dunes"],
+      "featuredDestinationIds": [
+        "tottori-sand-dunes",
+        "sand-museum",
+        "tottori-castle",
+        "tottori-city-history-museum-yamabikokan"
+      ],
       "nearbyDestinationIds": [
-        "hiroshima-city",
-        "onomichi-city",
-        "hatsukaichi-city"
+        "tottori-sand-dunes",
+        "sand-museum",
+        "tottori-castle",
+        "tottori-city-history-museum-yamabikokan",
+        "uradome-coast",
+        "uradome-coast-island-cruise",
+        "sanin-kaigan",
+        "misasa-onsen",
+        "kurayoshi"
+      ]
+    }
+  },
+  {
+    "id": "tottori-city-history-museum-yamabikokan",
+    "name": "Tottori City History Museum Yamabikokan",
+    "prefecture": "Tottori",
+    "region": "Chugoku",
+    "role": "standalone",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "tottori-city",
+      "nearbyDestinationIds": [
+        "tottori-city",
+        "tottori-castle",
+        "tottori-sand-dunes",
+        "sand-museum"
+      ]
+    }
+  },
+  {
+    "id": "tottori-nijisseiki-pear-museum",
+    "name": "Tottori Nijisseiki Pear Museum",
+    "prefecture": "Tottori",
+    "region": "Chugoku",
+    "role": "standalone",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "kurayoshi",
+        "tottori-prefectural-museum-of-art-kurayoshi",
+        "misasa-onsen",
+        "yonago"
+      ]
+    }
+  },
+  {
+    "id": "tottori-prefectural-museum-of-art-kurayoshi",
+    "name": "Tottori Prefectural Museum of Art Kurayoshi",
+    "prefecture": "Tottori",
+    "region": "Chugoku",
+    "role": "standalone",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "kurayoshi",
+        "tottori-nijisseiki-pear-museum",
+        "misasa-onsen",
+        "yonago",
+        "tottori-city"
       ]
     }
   },
@@ -13818,7 +13993,15 @@
     "status": "beta",
     "relationships": {
       "featuredDestinationIds": [],
-      "nearbyDestinationIds": [],
+      "nearbyDestinationIds": [
+        "tottori-city",
+        "sand-museum",
+        "tottori-castle",
+        "tottori-city-history-museum-yamabikokan",
+        "uradome-coast",
+        "uradome-coast-island-cruise",
+        "sanin-kaigan"
+      ],
       "parentDestinationId": "tottori-city"
     }
   },
@@ -14304,7 +14487,32 @@
     "kind": "nature",
     "status": "published",
     "relationships": {
-      "gatewayHubId": "tottori-city"
+      "gatewayHubId": "tottori-city",
+      "nearbyDestinationIds": [
+        "uradome-coast-island-cruise",
+        "sand-museum",
+        "tottori-sand-dunes",
+        "sanin-kaigan",
+        "tottori-city"
+      ]
+    }
+  },
+  {
+    "id": "uradome-coast-island-cruise",
+    "name": "Uradome Coast Island Cruise departure",
+    "prefecture": "Tottori",
+    "region": "Chugoku",
+    "role": "standalone",
+    "kind": "cruise",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "uradome-coast",
+        "sand-museum",
+        "tottori-sand-dunes",
+        "sanin-kaigan",
+        "tottori-city"
+      ]
     }
   },
   {
@@ -15067,7 +15275,15 @@
     "role": "standalone",
     "kind": "town",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "mizuki-shigeru-road",
+        "gosho-aoyama-manga-factory",
+        "daisen-ji-temple-approach",
+        "daisen-oki",
+        "kurayoshi"
+      ]
+    }
   },
   {
     "id": "yonaha-maehama-beach-miyako",

@@ -72,7 +72,15 @@
     "Stroll the riverside onsen street"
   ],
   "collections": [],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": [
+      "kurayoshi",
+      "tottori-prefectural-museum-of-art-kurayoshi",
+      "tottori-nijisseiki-pear-museum",
+      "daisen-ji-temple-approach",
+      "daisen-oki"
+    ]
+  },
   "imageMetadata": {
     "source": "Wikimedia Commons / Wikipedia",
     "license": "CC-BY-SA / Public Domain",

@@ -1,0 +1,387 @@
+{
+  "id": "sand-museum",
+  "name": "Sand Museum",
+  "nameJa": "砂の美術館",
+  "aliases": [
+    "砂の美術館",
+    "すなのびじゅつかん",
+    "The Sand Museum",
+    "Tottori Sand Museum",
+    "鳥取砂丘 砂の美術館"
+  ],
+  "prefecture": "Tottori",
+  "region": "Chugoku",
+  "kind": "museum",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Tottori:tottori",
+  "coordinates": {
+    "lat": 35.539653,
+    "lng": 134.238314
+  },
+  "categories": ["Art", "Museum", "Family"],
+  "tags": [
+    "Sand Museum",
+    "砂の美術館",
+    "Tottori Sand Museum",
+    "Tottori Sand Dunes",
+    "Tottori City",
+    "Tottori",
+    "Sand Sculpture",
+    "砂像",
+    "Museum",
+    "Art",
+    "Family"
+  ],
+  "description": "An indoor museum beside the Tottori Sand Dunes displaying large-scale sand sculptures created around a new theme each exhibition period, with the 17th exhibition 'Spain' running through January 3, 2027.",
+  "highlights": [
+    "Large-scale sand sculptures created for a new annual theme, displayed indoors beside the Tottori Sand Dunes",
+    "17th exhibition 'Spain' runs April 24, 2026–January 3, 2027; the museum then closes January 4–April 22, 2027 for sculpture production and maintenance",
+    "Ordinary adult admission ¥800; open 09:00–18:00 (last entry 17:30) during exhibition periods"
+  ],
+  "notes": "The official information page lists 09:00–18:00 with last admission at 17:30. The 17th exhibition 'Sand Travel Around the World: Spain' runs April 24, 2026–January 3, 2027 and is open through the year-end and New Year period with no closure days; the museum then closes January 4–April 22, 2027 for the next sculpture production and building maintenance. The 18th exhibition 'Sand Travel Around the World: Silk Road' is scheduled for April 23, 2027–January 3, 2028. Ordinary individual admission is ¥800 for adults and ¥400 for elementary, junior high and high school students, tax included, with preschoolers free; groups of 20 or more pay ¥600 adult and ¥300 child. The separate 17th-exhibition passport is ¥1,400 general / ¥700 child, the 18th-exhibition advance ticket is ¥600 general / ¥300 child through April 22, 2027, and disability certificate holders plus one caregiver enter free; school-group reductions and events are separate. The subgate on the observation-parking side is open weekdays 10:00–15:00 and Saturdays, Sundays and holidays 09:00–16:00 (hours may change for events) and is cashless, while cash payments are accepted at the main gate. Parking is free. From JR Tottori Station bus terminal, route buses take about 21 minutes to the 'Suna-no-Bijutsukan-mae' stop (1 minute walk) or to 'Sakyu-Higashiguchi' (5 minutes walk); the Loop Kirin-jishi sightseeing bus takes about 20 minutes and runs on weekends and holidays only; a taxi takes about 20 minutes. The official FAQ notes the nearest bus stop is 'Suna-no-Bijutsukan-mae' and that there is no regular direct bus from Tottori Sand Dunes Conan Airport.",
+  "notesJa": "公式の営業案内では開館時間9:00〜18:00（最終入館17:30）。第17期展示「砂で世界旅行・スペイン」は2026年4月24日〜2027年1月3日まで開催され、年末年始も休まず開館します。2027年1月4日〜4月22日は第18期「砂で世界旅行・シルクロード」の砂像制作と館内整備のため休館し、第18期は2027年4月23日〜2028年1月3日の予定です。通常の個人入館料は一般800円、小・中・高校生400円（税込）、未就学児無料。20名以上の団体は一般600円、小・中・高校生300円です。第17期鑑賞パスポート（一般1,400円・小中高生700円）や第18期前売券（一般600円・小中高生300円、2027年4月22日まで販売）、障害者手帳等の本人と介助者1名の無料、学校団体の減免は別途の扱いです。サブゲート（展望駐車場側）は平日10:00〜15:00、土日祝9:00〜16:00（イベント時等変更あり）でキャッシュレス決済のみ、現金はメインゲートで扱います。駐車場は無料です。JR鳥取駅バスターミナルから路線バスで約21分、「砂の美術館前」下車徒歩1分、または「砂丘東口」下車徒歩5分。観光周遊バス「ループ麒麟獅子」は土日祝のみ運行で約20分、タクシーで約20分です。公式FAQでは最寄りバス停は「砂の美術館前」で、鳥取砂丘コナン空港からの定期直行バスはないと案内されています。",
+  "parking": "Free parking at the museum; the official FAQ notes the nearby Tottori Sand Dunes municipal parking is managed separately.",
+  "parkingJa": "美術館の駐車場は無料。公式FAQでは鳥取砂丘の市営駐車場は別管理と案内されています。",
+  "openingHours": "09:00–18:00 (last entry 17:30) during exhibition periods. Closed January 4–April 22, 2027 between exhibitions; open through January 3, 2027 including the year-end and New Year period.",
+  "openingHoursJa": "展覧会開催期間中は9:00〜18:00（最終入館17:30）。2027年1月4日〜4月22日は展示入替・館内整備のため休館。2027年1月3日までは年末年始も含め無休です。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-16",
+    "sourceUrl": "https://www.sand-museum.jp/information/"
+  },
+  "content": {
+    "en": {
+      "name": "Sand Museum",
+      "description": "An indoor museum beside the Tottori Sand Dunes displaying large-scale sand sculptures created around a new theme each exhibition period, with the 17th exhibition 'Spain' running through January 3, 2027.",
+      "highlights": [
+        "Large-scale sand sculptures created for a new annual theme, displayed indoors beside the Tottori Sand Dunes",
+        "17th exhibition 'Spain' runs April 24, 2026–January 3, 2027; the museum then closes January 4–April 22, 2027 for sculpture production and maintenance",
+        "Ordinary adult admission ¥800; open 09:00–18:00 (last entry 17:30) during exhibition periods"
+      ],
+      "notes": "The official information page lists 09:00–18:00 with last admission at 17:30. The 17th exhibition 'Sand Travel Around the World: Spain' runs April 24, 2026–January 3, 2027 and is open through the year-end and New Year period with no closure days; the museum then closes January 4–April 22, 2027 for the next sculpture production and building maintenance. The 18th exhibition 'Sand Travel Around the World: Silk Road' is scheduled for April 23, 2027–January 3, 2028. Ordinary individual admission is ¥800 for adults and ¥400 for elementary, junior high and high school students, tax included, with preschoolers free; groups of 20 or more pay ¥600 adult and ¥300 child. The separate 17th-exhibition passport is ¥1,400 general / ¥700 child, the 18th-exhibition advance ticket is ¥600 general / ¥300 child through April 22, 2027, and disability certificate holders plus one caregiver enter free; school-group reductions and events are separate. The subgate on the observation-parking side is open weekdays 10:00–15:00 and Saturdays, Sundays and holidays 09:00–16:00 (hours may change for events) and is cashless, while cash payments are accepted at the main gate. Parking is free. From JR Tottori Station bus terminal, route buses take about 21 minutes to the 'Suna-no-Bijutsukan-mae' stop (1 minute walk) or to 'Sakyu-Higashiguchi' (5 minutes walk); the Loop Kirin-jishi sightseeing bus takes about 20 minutes and runs on weekends and holidays only; a taxi takes about 20 minutes. The official FAQ notes the nearest bus stop is 'Suna-no-Bijutsukan-mae' and that there is no regular direct bus from Tottori Sand Dunes Conan Airport.",
+      "parking": "Free parking at the museum; the official FAQ notes the nearby Tottori Sand Dunes municipal parking is managed separately.",
+      "openingHours": "09:00–18:00 (last entry 17:30) during exhibition periods. Closed January 4–April 22, 2027 between exhibitions; open through January 3, 2027 including the year-end and New Year period."
+    },
+    "ja": {
+      "name": "砂の美術館",
+      "description": "鳥取砂丘の一角にある屋内型の砂像美術館。毎年テーマを変えて、世界の砂像作家が制作した大規模な砂の彫刻を展示しています。第17期「砂で世界旅行・スペイン」は2027年1月3日まで開催中です。",
+      "highlights": [
+        "鳥取砂丘のすぐそばで、毎年テーマを変えた大規模な砂像を屋内展示",
+        "第17期「砂で世界旅行・スペイン」は2026年4月24日〜2027年1月3日。2027年1月4日〜4月22日は次回制作・館内整備のため休館",
+        "通常の一般大人入館料は800円、開館は9:00〜18:00（最終入館17:30）"
+      ],
+      "notes": "公式の営業案内では開館時間9:00〜18:00（最終入館17:30）。第17期展示「砂で世界旅行・スペイン」は2026年4月24日〜2027年1月3日まで開催され、年末年始も休まず開館します。2027年1月4日〜4月22日は第18期「砂で世界旅行・シルクロード」の砂像制作と館内整備のため休館し、第18期は2027年4月23日〜2028年1月3日の予定です。通常の個人入館料は一般800円、小・中・高校生400円（税込）、未就学児無料。20名以上の団体は一般600円、小・中・高校生300円です。第17期鑑賞パスポート（一般1,400円・小中高生700円）や第18期前売券（一般600円・小中高生300円、2027年4月22日まで販売）、障害者手帳等の本人と介助者1名の無料、学校団体の減免は別途の扱いです。サブゲート（展望駐車場側）は平日10:00〜15:00、土日祝9:00〜16:00（イベント時等変更あり）でキャッシュレス決済のみ、現金はメインゲートで扱います。駐車場は無料です。JR鳥取駅バスターミナルから路線バスで約21分、「砂の美術館前」下車徒歩1分、または「砂丘東口」下車徒歩5分。観光周遊バス「ループ麒麟獅子」は土日祝のみ運行で約20分、タクシーで約20分です。公式FAQでは最寄りバス停は「砂の美術館前」で、鳥取砂丘コナン空港からの定期直行バスはないと案内されています。",
+      "parking": "美術館の駐車場は無料。公式FAQでは鳥取砂丘の市営駐車場は別管理と案内されています。",
+      "openingHours": "展覧会開催期間中は9:00〜18:00（最終入館17:30）。2027年1月4日〜4月22日は展示入替・館内整備のため休館。2027年1月3日までは年末年始も含め無休です。"
+    }
+  },
+  "officialWebsite": "https://www.sand-museum.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Tottori_Sand_Museum.jpg/1280px-Tottori_Sand_Museum.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Tottori_Sand_Museum.jpg/1280px-Tottori_Sand_Museum.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "Drivephotographer, CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tottori_Sand_Museum.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the indoor exhibition galleries; 1–2 hours, plus time at the shop or adjoining dunes if desired."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking through the indoor exhibition and short walks from the bus stop or parking area."
+  },
+  "indoorPercent": 100,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 9,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Entirely indoor, climate-controlled museum beside the dunes with short walks from the bus stop or parking area."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.4,
+    "couple": 7.8,
+    "summer": 8.5,
+    "winter": 7.9,
+    "rain": 8.9,
+    "food": 7.4,
+    "photography": 9.2,
+    "relaxation": 8.3,
+    "value": 8.6,
+    "uniqueness": 9.5
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.1,
+    "summer": 8.8,
+    "autumn": 9,
+    "winter": 7.4
+  },
+  "bestMonths": [4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "Summer & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor museum open from late April through early January; summer and autumn are the main exhibition months, while winter access closes after January 3."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "seasonal_pricing",
+    "cost": {
+      "kind": "bounded",
+      "min": 800,
+      "max": 800
+    },
+    "scope": "general_entry",
+    "basis": "Official information and exhibition notices list ordinary individual adult admission at ¥800 during open exhibition periods (elementary/junior high/high school ¥400, preschoolers free; groups of 20+ ¥600 adult / ¥300 child), with the 17th exhibition closing January 3, 2027 and the museum closed January 4–April 22, 2027; the 18th exhibition starts April 23, 2027 with the same ¥800 regular adult rate. The separate 17th-exhibition passport (¥1,400 general), 18th-exhibition advance ticket (¥600 general through April 22, 2027), school-group reductions and disability waivers are separate. Because admission is only sold during seasonal exhibition periods, it is modeled as a seasonal bounded price reviewed quarterly rather than a year-round flat fee.",
+    "sourceUrls": [
+      "https://www.sand-museum.jp/information/",
+      "https://www.sand-museum.jp/news/osirase26_27/",
+      "https://www.sand-museum.jp/news/maeuri2027si_p/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 3
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "The official access page says route buses from JR Tottori Station bus terminal take about 21 minutes to the 'Suna-no-Bijutsukan-mae' stop (1 minute walk) or to 'Sakyu-Higashiguchi' (5 minutes walk); the Loop Kirin-jishi sightseeing bus takes about 20 minutes and runs only on weekends and holidays, and a taxi takes about 20 minutes. The reviewed official museum and Tottori tourism pages do not publish a numeric ordinary adult bus fare, so local transport cost is unavailable rather than estimated. Free parking is available at the museum."
+  },
+  "relationships": {
+    "parentDestinationId": "tottori-city",
+    "nearbyDestinationIds": [
+      "tottori-city",
+      "tottori-sand-dunes",
+      "tottori-castle",
+      "tottori-city-history-museum-yamabikokan",
+      "uradome-coast-island-cruise",
+      "sanin-kaigan"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-526: added the Sand Museum as a Tottori City art museum sight with verified exhibition periods, 2026–2028 closures, ordinary adult admission modeled as a seasonal bounded price, bus/taxi access details, and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.sand-museum.jp/",
+        "title": "Sand Museum official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.sand-museum.jp/information/",
+        "title": "Sand Museum: opening hours, exhibition period and admission",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.sand-museum.jp/access/",
+        "title": "Sand Museum: access and transport",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.sand-museum.jp/news/osirase26_27/",
+        "title": "Sand Museum: year-end opening and January 4 closure notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.sand-museum.jp/news/maeuri2027si_p/",
+        "title": "Sand Museum: 18th exhibition dates, regular and advance fares",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.sand-museum.jp/news/subgate_osirase/",
+        "title": "Sand Museum: subgate hours and cashless notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.sand-museum.jp/faq/",
+        "title": "Sand Museum FAQ: bus stop, parking and access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A0%82%E3%81%AE%E7%BE%8E%E8%A1%93%E9%A4%A8",
+        "title": "Japanese Wikipedia: 砂の美術館",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Tottori_Sand_Museum.jpg",
+        "title": "Wikimedia Commons: Tottori Sand Museum",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=35.539653&mlon=134.238314#map=17/35.539653/134.238314",
+        "title": "OpenStreetMap coordinates: 35.539653, 134.238314",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.sand-museum.jp/information/",
+          "title": "Sand Museum: exhibition and facility overview",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%A0%82%E3%81%AE%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 砂の美術館",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.sand-museum.jp/information/",
+          "title": "Sand Museum: hours, admission and exhibition details",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.sand-museum.jp/news/osirase26_27/",
+          "title": "Sand Museum: year-end opening and closure notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.sand-museum.jp/news/maeuri2027si_p/",
+          "title": "Sand Museum: next exhibition and advance ticket details",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.sand-museum.jp/faq/",
+          "title": "Sand Museum FAQ",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.sand-museum.jp/access/",
+          "title": "Sand Museum: access",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.sand-museum.jp/information/",
+          "title": "Sand Museum: opening hours and exhibition calendar",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.sand-museum.jp/news/osirase26_27/",
+          "title": "Sand Museum: year-end opening and 2027 closure dates",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.sand-museum.jp/information/",
+          "title": "Sand Museum: ordinary admission fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.sand-museum.jp/news/maeuri2027si_p/",
+          "title": "Sand Museum: 18th exhibition regular and advance fares",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=35.539653&mlon=134.238314#map=17/35.539653/134.238314",
+          "title": "OpenStreetMap: Sand Museum building coordinates",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%A0%82%E3%81%AE%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: coordinates",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.sand-museum.jp/access/",
+          "title": "Sand Museum: public transport access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.sand-museum.jp/faq/",
+          "title": "Sand Museum FAQ: nearest bus stop and access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 6.7,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}
