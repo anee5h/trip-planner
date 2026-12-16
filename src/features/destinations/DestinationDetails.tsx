@@ -1,3 +1,4 @@
+import { useCatalogue } from "@/shared/hooks/useCatalogue";
 import { areaLinks, OverviewDiscovery } from "./OverviewDiscovery";
 import {
   recordRecommendationAction,
@@ -131,6 +132,7 @@ import { useLocale } from "@/shared/context/LocaleContext";
 import {
   getLocalizedPlace,
   isPlaceAvailableInLocale,
+  hasLoadedFullIndex,
 } from "@/shared/services/place/PlaceCatalog";
 import {
   formatPlaceName,
@@ -360,6 +362,7 @@ export default function DestinationDetails() {
     carMode?: string;
     publicModes?: string[];
     transportMode?: string;
+    budgetKind?: "preset" | "custom";
     budgetTier?: BudgetTier;
     partySize?: number;
     childCount?: number;
@@ -1551,10 +1554,28 @@ export default function DestinationDetails() {
     ? buildJourneyHandoff(displayedJourney)?.href
     : undefined;
 
+  // A direct detail request loads one record. Only sparse non-hubs need
+  // the summary index to supply candidates outside the relationship graph.
+  const needsNeighbors = Boolean(
+    destination &&
+    destination.role !== "hub" &&
+    destination.coordinates &&
+    relationshipCatalogueReady &&
+    !hasLoadedFullIndex() &&
+    !halfDaySiblings.length &&
+    !nearbyPlaces.some((p) => p.id !== parentDestination?.id),
+  );
+  const summary = useCatalogue({ need: "summary", enabled: needsNeighbors });
   const nearbyCombinations = useMemo(() => {
     if (!destination) return [];
-    return findNearbyCombinations(destination, undefined, 6);
-  }, [destination]);
+    return findNearbyCombinations(
+      destination,
+      undefined,
+      6,
+      "nearby",
+      needsNeighbors && summary.status === "ready" ? summary.places : undefined,
+    );
+  }, [destination, needsNeighbors, summary.status, summary.places]);
 
   const composedDetailRails = useMemo(
     () =>
@@ -1880,7 +1901,28 @@ export default function DestinationDetails() {
           name: getLocalizedPlace(parentDestination, locale).name,
         }
       : undefined;
-  const areas = areaLinks(destination, locale, exploreSearch);
+  const discoveryState = {
+    exploreSearch,
+    partySize,
+    childCount,
+    duration,
+    carMode: activeCarMode,
+    publicModes: activePublicModes,
+    travelDate: activeTravelDate,
+    originOverride: validOriginOverride,
+    vibe: navState?.vibe ?? navState?.tripType,
+    budgetTier: activeBudgetTier,
+    budgetKind: navState?.budgetKind,
+    ...(hasLinkedBudget ? { budget: navState.budget } : {}),
+  };
+  const areas = areaLinks(destination, locale, exploreSearch, {
+    ...discoveryState,
+    partySize:
+      partySizeOverride?.destinationId === id ? partySize : navState?.partySize,
+    duration: navState?.duration,
+    carMode: navState?.carMode,
+    publicModes: navState?.publicModes,
+  });
   const detailTabs: { id: DetailTabId; label: string }[] = [
     { id: "overview", label: t("destination.tabs.overview") },
     { id: "cost", label: t("destination.tabs.cost") },
@@ -2057,7 +2099,7 @@ export default function DestinationDetails() {
                 <>
                   <Link
                     to={`/destinations/${placeParent.id}`}
-                    state={{ exploreSearch }}
+                    state={discoveryState}
                     data-testid="destination-part-of"
                     aria-label={t("destination.heroFacts.partOf", {
                       name: placeParent.name,
@@ -2392,7 +2434,7 @@ export default function DestinationDetails() {
                   pathname: `/destinations/${placeParent.id}`,
                   hash: "#plan-this-trip",
                 }}
-                state={{ exploreSearch }}
+                state={discoveryState}
                 data-testid="destination-make-it-a-day"
                 className="block rounded-xl border border-slate-200 bg-white p-4 hover:border-emerald-300 focus-visible:outline-2 focus-visible:outline-emerald-700 dark:border-slate-800 dark:bg-slate-900"
               >
@@ -2411,7 +2453,7 @@ export default function DestinationDetails() {
               rails={composedDetailRails}
               areas={areas}
               locale={locale}
-              exploreSearch={exploreSearch}
+              linkState={discoveryState}
               onViewAll={() => {
                 setActiveTab("map");
                 const tab = document.getElementById("detail-tab-map");

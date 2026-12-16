@@ -1,3 +1,4 @@
+import { partyProfileForSize } from "@/shared/types/planner";
 import { Link } from "react-router-dom";
 import { ArrowRight, ChevronRight } from "lucide-react";
 import { useTranslation } from "react-i18next";
@@ -12,14 +13,55 @@ import {
 } from "@/shared/utils/placeLabels";
 import { getWikimediaResponsiveImage } from "@/shared/utils/wikimediaImages";
 
+interface DiscoveryTrip {
+  partySize?: number;
+  childCount?: number;
+  duration?: string;
+  carMode?: string;
+  publicModes?: readonly string[];
+  travelDate?: string;
+  vibe?: string;
+  budget?: number | null;
+  budgetKind?: "custom" | "preset";
+  budgetTier?: string;
+  originOverride?: { name: string; lat: number; lng: number } | null;
+}
+
 export function areaLinks(
   destination: Destination,
   locale: AppLocale,
   search: string,
+  trip: DiscoveryTrip = {},
 ) {
   const params = new URLSearchParams(search);
   for (const key of ["q", "city", "area", "region", "prefecture", "page"])
     params.delete(key);
+  if (trip.partySize !== undefined) {
+    params.set("partySize", String(trip.partySize));
+    params.set("party", partyProfileForSize(trip.partySize));
+  }
+  if (trip.duration) params.set("duration", trip.duration);
+  if (trip.carMode) params.set("car", trip.carMode);
+  if (trip.publicModes) {
+    params.delete("mode");
+    for (const mode of trip.publicModes.length ? trip.publicModes : ["none"])
+      params.append("mode", mode);
+  }
+  if (trip.travelDate) params.set("date", trip.travelDate);
+  if (trip.vibe) params.set("vibe", trip.vibe);
+  if (!params.has("budget") && !params.has("budgetTier")) {
+    if (trip.budgetTier) params.set("budgetTier", trip.budgetTier);
+    if (trip.budget !== undefined)
+      params.set(
+        "budget",
+        trip.budget === null
+          ? "any"
+          : Number.isFinite(trip.budget)
+            ? String(trip.budget)
+            : "flexible",
+      );
+    if (trip.budgetKind === "custom") params.set("budgetKind", "custom");
+  }
   const link = (key: "prefecture" | "region", label: string) => {
     const next = new URLSearchParams(params);
     next.set(key, destination[key]);
@@ -80,14 +122,14 @@ export function OverviewDiscovery({
   destination,
   rails,
   locale,
-  exploreSearch,
+  linkState,
   areas,
   onViewAll,
 }: {
   destination: Destination;
   rails: DetailRailComposition;
   locale: AppLocale;
-  exploreSearch: string;
+  linkState: DiscoveryTrip & { exploreSearch: string };
   areas: ReturnType<typeof areaLinks>;
   onViewAll: () => void;
 }) {
@@ -122,7 +164,7 @@ export function OverviewDiscovery({
                 <li key={place.id}>
                   <Link
                     to={`/destinations/${place.id}`}
-                    state={{ exploreSearch }}
+                    state={linkState}
                     className="group flex items-center gap-3 py-3"
                   >
                     {photo && (

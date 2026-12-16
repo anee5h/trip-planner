@@ -292,3 +292,75 @@ test("a sight keeps the day plan link without a destination-wide estimate", asyn
   ).toBeVisible();
   await expect(panel.getByText(/Trip estimate for/)).toHaveCount(0);
 });
+
+test("a direct Kasama visit discovers the ceramic museum without the full index", async ({
+  page,
+}) => {
+  const full: string[] = [];
+  page.on("request", (r) => {
+    if (r.url().includes("/data/destinations-index.json")) full.push(r.url());
+  });
+  await page.goto("/destinations/kasama-inari-shrine");
+  const preview = page.locator('section[aria-labelledby="overview-nearby"]');
+  await expect(
+    preview.locator('a[href="/destinations/ibaraki-ceramic-art-museum"]'),
+  ).toBeVisible();
+  await preview.getByRole("button", { name: "View all" }).click();
+  await expect(page.locator("#detail-tab-map")).toBeFocused();
+  expect(full).toEqual([]);
+});
+
+test("nearby and area links carry the incoming planner choices without forwarding the original rank", async ({
+  page,
+}) => {
+  const trip = {
+    partySize: 5,
+    childCount: 1,
+    duration: "fullDay",
+    carMode: "rental",
+    publicModes: ["bus"],
+    travelDate: "2027-04-10",
+    budget: 45000,
+    budgetKind: "custom",
+  };
+  await page.goto("/destinations/takahata-fudoson");
+  await page.evaluate(
+    (settings) =>
+      history.replaceState(
+        {
+          ...history.state,
+          usr: {
+            ...settings,
+            rankedPlace: { placeId: "takahata-fudoson", rank: 3 },
+          },
+        },
+        "",
+      ),
+    trip,
+  );
+  await page.reload();
+  const area = page
+    .locator('section[aria-labelledby="overview-further"] a')
+    .first();
+  const params = new URL(
+    await area.evaluate((a) => (a as HTMLAnchorElement).href),
+  ).searchParams;
+  expect(Object.fromEntries(params)).toMatchObject({
+    partySize: "5",
+    car: "rental",
+    mode: "bus",
+    date: "2027-04-10",
+    duration: "fullDay",
+    budget: "45000",
+    budgetKind: "custom",
+    prefecture: "Tokyo",
+  });
+  await page
+    .locator('section[aria-labelledby="overview-nearby"] a')
+    .first()
+    .click();
+  await expect(page).not.toHaveURL(/takahata-fudoson/);
+  const state = await page.evaluate(() => history.state.usr);
+  expect(state).toMatchObject(trip);
+  expect(state).not.toHaveProperty("rankedPlace");
+});
