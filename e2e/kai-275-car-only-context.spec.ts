@@ -196,7 +196,16 @@ test("KAI-275 Personal-Car-only survives Home → View more → Explore → Dest
   //    Train/Shinkansen/Bus/Rental Car rows.
   const costPanel = page.locator("#detail-panel-cost");
   await expect(
-    costPanel.getByText(COPY.personalCar, { exact: true }),
+    costPanel.getByRole("button", {
+      name: COPY.personalCar,
+      exact: true,
+      pressed: false,
+    }),
+  ).toBeVisible();
+  await expect(
+    costPanel
+      .locator('[aria-live="polite"]')
+      .getByText(COPY.personalCar, { exact: true }),
   ).toBeVisible();
   for (const absent of [
     COPY.train,
