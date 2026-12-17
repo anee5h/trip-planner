@@ -116,7 +116,7 @@ export function hasShowableOpenEndedAdmission(
     fact.provenance === "verified_source" &&
     fact.cost.kind === "open_ended" &&
     fact.cost.from > 0 &&
-    (fact.sourceUrls?.length ?? 0) > 0 &&
+    Boolean(fact.sourceUrls?.length) &&
     isValidCheckedAtDate(fact.checkedAt)
   );
 }
