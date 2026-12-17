@@ -217,6 +217,32 @@ export class DestinationRelationshipService {
     );
   }
 
+  /**
+   * The city/ward/town/village hub for a municipality and how many sights sit
+   * in it. Hubs are never counted as sights, so a ward holding only its own
+   * hub reports 0. Null until the relationship index has loaded.
+   */
+  static getMunicipalityGroup(
+    municipalityId: string | undefined,
+  ): { hub: Destination; sights: number } | null {
+    if (!municipalityId) return null;
+    let hub: Destination | undefined;
+    let sights = 0;
+    for (const place of this.relationshipCatalogue()) {
+      if (place.municipalityId !== municipalityId) continue;
+      if (place.role !== "hub") sights += 1;
+      else if (
+        !hub &&
+        (place.kind === "ward" ||
+          place.kind === "city" ||
+          place.kind === "town" ||
+          place.kind === "village")
+      )
+        hub = place;
+    }
+    return hub ? { hub, sights } : null;
+  }
+
   /** Returns city hubs within a straight-line radius, ordered nearest first. */
   static getNearbyHubs(
     destination: Destination,

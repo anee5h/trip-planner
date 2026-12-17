@@ -340,7 +340,9 @@ test("nearby and area links carry the incoming planner choices without forwardin
   );
   await page.reload();
   const area = page
-    .locator('section[aria-labelledby="overview-further"] a')
+    .locator(
+      'section[aria-labelledby="overview-further"] a[href*="prefecture="]',
+    )
     .first();
   const params = new URL(
     await area.evaluate((a) => (a as HTMLAnchorElement).href),
@@ -350,11 +352,21 @@ test("nearby and area links carry the incoming planner choices without forwardin
     car: "rental",
     mode: "bus",
     date: "2027-04-10",
-    duration: "fullDay",
     budget: "45000",
     budgetKind: "custom",
     prefecture: "Tokyo",
   });
+  // The planner's duration cap must not follow the traveller into an area.
+  expect(params.has("duration")).toBe(false);
+  const hino = page
+    .locator('section[aria-labelledby="overview-further"] a')
+    .filter({ hasText: "Explore Hino city" });
+  await expect(hino).toHaveCount(1);
+  expect(
+    new URL(
+      await hino.evaluate((a) => (a as HTMLAnchorElement).href),
+    ).searchParams.get("city"),
+  ).toBe("Tokyo:hino");
   await page
     .locator('section[aria-labelledby="overview-nearby"] a')
     .first()
