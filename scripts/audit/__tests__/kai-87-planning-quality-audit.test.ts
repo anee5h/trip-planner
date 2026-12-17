@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { beforeAll, describe, expect, it } from "vitest";
 import destinationsData from "@/shared/data/destinations-index.json";
 import { getValidModes } from "@/shared/services/recommendation/RecommendationScorer";
 import { resolveOriginTransportZone } from "@/shared/services/transport/TransportTopologyService";
@@ -160,41 +160,76 @@ describe("KAI-87 planning-quality audit contract", () => {
     expect(normalized.excludedDimensions).toEqual(["budget"]);
   });
 
-  it("keeps the KAI-87 P0 cohort clear of normalized critical defects", () => {
-    const report = buildPlanningAudit(destinationsData as Destination[]);
-    const previousP0 = [
-      "inujima",
-      "ogijima",
-      "shodoshima",
-      "ne-castle-hachinohe",
-      "nemuro-peninsula-chashi-sites",
-      "shimokita-hanto",
-      "towada-hachimantai",
-      "tsugaru",
-      "tsuyama-castle",
-      "noto",
-      "awaji-farm-park-england-hill",
-      "iki-tsushima",
-      "izanagi-jingu-awaji",
-      "kerama-shoto",
-      "koshikijima",
-      "nijigen-no-mori-awaji",
-      "noto-hanto",
-      "rishiri-rebun-sarobetsu",
-      "sumoto-castle-awaji",
-      "towada-art-center",
-      "hirosaki-castle",
-      "kabushima-shrine",
-      "lake-towada-aomori",
-      "tomogashima-islands",
-      "amami-iriomote-natural-site",
-    ];
+  describe("full catalogue", () => {
+    let report: ReturnType<typeof buildPlanningAudit>;
 
-    expect(report.priority.P0).toEqual([]);
-    expect(
-      previousP0.filter((id) => report.destinations[id].priority === "P0"),
-    ).toEqual([]);
-  }, 30_000);
+    beforeAll(() => {
+      report = buildPlanningAudit(destinationsData as Destination[]);
+    }, 30_000);
+
+    it("keeps the KAI-87 P0 cohort clear of normalized critical defects", () => {
+      const previousP0 = [
+        "inujima",
+        "ogijima",
+        "shodoshima",
+        "ne-castle-hachinohe",
+        "nemuro-peninsula-chashi-sites",
+        "shimokita-hanto",
+        "towada-hachimantai",
+        "tsugaru",
+        "tsuyama-castle",
+        "noto",
+        "awaji-farm-park-england-hill",
+        "iki-tsushima",
+        "izanagi-jingu-awaji",
+        "kerama-shoto",
+        "koshikijima",
+        "nijigen-no-mori-awaji",
+        "noto-hanto",
+        "rishiri-rebun-sarobetsu",
+        "sumoto-castle-awaji",
+        "towada-art-center",
+        "hirosaki-castle",
+        "kabushima-shrine",
+        "lake-towada-aomori",
+        "tomogashima-islands",
+        "amami-iriomote-natural-site",
+      ];
+
+      expect(report.priority.P0).toEqual([]);
+      expect(
+        previousP0.filter((id) => report.destinations[id].priority === "P0"),
+      ).toEqual([]);
+    });
+
+    it("keeps the KAI-87 P1 parking cohort schema-valid", () => {
+      const p1ParkingIds = [
+        "fukiware-falls",
+        "onioshidashi-park",
+        "shorinzan-darumaji",
+        "usui-third-bridge",
+        "haruna-shrine",
+        "kusatsu-yubatake",
+        "lake-haruna",
+        "lake-okushima",
+        "mt-tanigawa",
+        "sainokawara-park",
+        "takaragawa-onsen",
+      ];
+
+      for (const id of p1ParkingIds) {
+        const destination = destinationsData.find((item) => item.id === id);
+        expect(destination).toBeDefined();
+        expect(typeof destination?.parking).toBe("string");
+        expect(
+          report.destinations[id].classification.destinationDataDefects,
+        ).not.toContain("transport:parking_availability_malformed");
+      }
+      expect(report.priority.P1).not.toEqual(
+        expect.arrayContaining(p1ParkingIds),
+      );
+    });
+  });
 
   it("keeps each repaired P0 destination recommendation-reachable", () => {
     const previousP0 = [
@@ -278,35 +313,6 @@ describe("KAI-87 planning-quality audit contract", () => {
         .destinationDataDefects,
     ).toContain("logistics:reservation_malformed");
     expect(report.destinations["malformed-reservation"].priority).toBe("P1");
-  });
-
-  it("keeps the KAI-87 P1 parking cohort schema-valid", () => {
-    const report = buildPlanningAudit(destinationsData as Destination[]);
-    const p1ParkingIds = [
-      "fukiware-falls",
-      "onioshidashi-park",
-      "shorinzan-darumaji",
-      "usui-third-bridge",
-      "haruna-shrine",
-      "kusatsu-yubatake",
-      "lake-haruna",
-      "lake-okushima",
-      "mt-tanigawa",
-      "sainokawara-park",
-      "takaragawa-onsen",
-    ];
-
-    for (const id of p1ParkingIds) {
-      const destination = destinationsData.find((item) => item.id === id);
-      expect(destination).toBeDefined();
-      expect(typeof destination?.parking).toBe("string");
-      expect(
-        report.destinations[id].classification.destinationDataDefects,
-      ).not.toContain("transport:parking_availability_malformed");
-    }
-    expect(report.priority.P1).not.toEqual(
-      expect.arrayContaining(p1ParkingIds),
-    );
   });
 
   it("produces deterministic scores and reports", () => {
