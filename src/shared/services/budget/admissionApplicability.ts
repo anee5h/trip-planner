@@ -1,4 +1,5 @@
 import type { Destination } from "@/shared/types/destination";
+import { isValidCheckedAtDate } from "./factValidation";
 
 export type ResolvedAdmissionApplicability =
   "applicable" | "not_applicable" | "unknown";
@@ -76,4 +77,46 @@ export function resolveAdmissionApplicability(
   }
 
   return "unknown";
+}
+
+const TICKETED_ATTRACTION_CATEGORIES = new Set([
+  "theme park",
+  "amusement park",
+  "aquarium",
+  "zoo",
+]);
+
+/**
+ * True when the record is a ticketed attraction whose tickets are sold per
+ * attraction (no single admission), so its rough cost leaves them out.
+ * Castles, museums and onsen stay out: their grounds are often free.
+ */
+export function hasUnpricedTicketedAttractions(
+  destination: Destination,
+): boolean {
+  return (
+    destination.admission?.reasonCode === "no_single_admission_product" &&
+    (destination.categories ?? []).some((category) =>
+      TICKETED_ATTRACTION_CATEGORIES.has(category.trim().toLowerCase()),
+    )
+  );
+}
+
+/**
+ * True when an open-ended admission fact is safe to show as "from ¥X": a
+ * source-backed, dated, non-zero lower bound. Anything weaker stays hidden so
+ * "from ¥0" can never read as free.
+ */
+export function hasShowableOpenEndedAdmission(
+  destination: Destination,
+): boolean {
+  const fact = destination.admission;
+  return (
+    fact?.state === "variable_price" &&
+    fact.provenance === "verified_source" &&
+    fact.cost.kind === "open_ended" &&
+    fact.cost.from > 0 &&
+    Boolean(fact.sourceUrls?.length) &&
+    isValidCheckedAtDate(fact.checkedAt)
+  );
 }

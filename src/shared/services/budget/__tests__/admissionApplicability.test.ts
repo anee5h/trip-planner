@@ -1,6 +1,10 @@
 import { describe, expect, it } from "vitest";
 import type { Destination } from "@/shared/types/destination";
-import { resolveAdmissionApplicability } from "../admissionApplicability";
+import {
+  hasShowableOpenEndedAdmission,
+  hasUnpricedTicketedAttractions,
+  resolveAdmissionApplicability,
+} from "../admissionApplicability";
 
 function destination(overrides: Partial<Destination> = {}): Destination {
   return {
@@ -189,5 +193,71 @@ describe("KAI-285 admission applicability boundary", () => {
         }),
       ),
     ).toBe("applicable");
+  });
+});
+
+describe("hasUnpricedTicketedAttractions", () => {
+  it("flags per-attraction ticketing on theme parks, aquariums and zoos", () => {
+    for (const category of ["Theme Park", "Aquarium", "Zoo", "Amusement Park"])
+      expect(
+        hasUnpricedTicketedAttractions(
+          destination({ categories: [category], admission: notApplicable }),
+        ),
+      ).toBe(true);
+  });
+
+  it("leaves free-ground castles and areas, and priced attractions, alone", () => {
+    expect(
+      hasUnpricedTicketedAttractions(
+        destination({ categories: ["Castle"], admission: notApplicable }),
+      ),
+    ).toBe(false);
+    expect(
+      hasUnpricedTicketedAttractions(
+        destination({
+          categories: ["Theme Park"],
+          admission: {
+            ...notApplicable,
+            reasonCode: "hub_budget_not_applicable",
+          },
+        }),
+      ),
+    ).toBe(false);
+    expect(
+      hasUnpricedTicketedAttractions(
+        destination({ categories: ["Theme Park"] }),
+      ),
+    ).toBe(false);
+  });
+});
+
+describe("hasShowableOpenEndedAdmission", () => {
+  const openEnded = {
+    state: "variable_price",
+    provenance: "verified_source",
+    reasonCode: "price_variable_by_product",
+    cost: { kind: "open_ended", from: 850 },
+    scope: "general_entry",
+    basis: "Fixture open-ended fee.",
+    sourceUrls: ["https://example.test/fees"],
+    checkedAt: "2026-08-28",
+  } as const;
+  const check = (fact: Record<string, unknown>) =>
+    hasShowableOpenEndedAdmission(
+      destination({ admission: { ...openEnded, ...fact } as never }),
+    );
+
+  it("accepts a sourced, dated, non-zero lower bound", () => {
+    expect(check({})).toBe(true);
+  });
+
+  it("hides a zero lower bound, missing sources, a bad date or a non-verified source", () => {
+    expect(check({ cost: { kind: "open_ended", from: 0 } })).toBe(false);
+    expect(check({ sourceUrls: [] })).toBe(false);
+    expect(check({ checkedAt: "2026-02-30" })).toBe(false);
+    expect(check({ provenance: "model" })).toBe(false);
+    expect(check({ cost: { kind: "bounded", min: 850, max: 1200 } })).toBe(
+      false,
+    );
   });
 });
