@@ -187,10 +187,10 @@ export function addGeneratedPlanToTrip(
   let addedCount = 0;
   const stops = [...trip.stops];
   const seenDestinations = new Set<string>();
-  const existingEndDate = trip.endDate ?? trip.startDate;
   const isWithinExistingTripRange = (date: string | undefined) => {
-    if (!date || !trip.startDate || !existingEndDate) return true;
-    return date >= trip.startDate && date <= existingEndDate;
+    if (!date || !trip.startDate) return true;
+    if (!trip.endDate) return date >= trip.startDate;
+    return date >= trip.startDate && date <= trip.endDate;
   };
 
   for (const step of plan.steps.filter(isRealPlanStop)) {

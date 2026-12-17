@@ -216,6 +216,59 @@ describe("TripService Unit Tests", () => {
     expect(saved.trip.stops[0].departureTime).toBe("10:30");
   });
 
+  it("keeps multi-day plan stop dates when an existing trip has only a start date", () => {
+    const startOnlyTrip = {
+      ...mockTrip,
+      startDate: "2026-12-19",
+      endDate: undefined,
+      stops: [],
+    };
+    const destination = (id: string, name: string) =>
+      ({ id, name }) as unknown as Destination;
+    const plan = {
+      id: "plan-open-ended",
+      travelDate: "2026-12-19",
+      dayCount: 2,
+      title: { en: "Plan", ja: "プラン" },
+      steps: [
+        {
+          id: "step-1",
+          type: "destination",
+          timeBlock: "morning",
+          startTime: "09:00",
+          endTime: "10:00",
+          durationMinutes: 60,
+          day: 1,
+          destination: destination("ginza-urban", "Ginza"),
+          title: { en: "Ginza", ja: "銀座" },
+        },
+        {
+          id: "step-2",
+          type: "destination",
+          timeBlock: "morning",
+          startTime: "09:00",
+          endTime: "10:00",
+          durationMinutes: 60,
+          day: 2,
+          destination: destination("seiko-museum-ginza", "Seiko Museum"),
+          title: { en: "Seiko Museum", ja: "セイコーミュージアム" },
+        },
+      ],
+      totalDurationMinutes: 120,
+      isOverfilled: false,
+      uncertainHoursDisclosures: [],
+    } as unknown as DayPlan;
+
+    const saved = addGeneratedPlanToTrip(startOnlyTrip, plan);
+
+    expect(saved.trip.startDate).toBe("2026-12-19");
+    expect(saved.trip.endDate).toBe("2026-12-20");
+    expect(saved.trip.stops.map((stop) => stop.date)).toEqual([
+      "2026-12-19",
+      "2026-12-20",
+    ]);
+  });
+
   it("removes a stop from trip itinerary", () => {
     const next = removeStopFromTrip(mockTrip, "stop-1");
     expect(next.stops.length).toBe(1);
