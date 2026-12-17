@@ -173,11 +173,16 @@ export function applyTripContextToExplorerState(
   if (!budgetParamsPresent(params)) {
     next = applyTripContextBudgetToExplorerState(next, context.budget);
   }
-  if (!params.has("party") && !params.has("partySize")) {
-    const partySize =
-      Number.isFinite(context.partySize) && context.partySize >= 1
-        ? Math.min(8, Math.floor(context.partySize))
-        : next.partySize;
+  if (
+    !params.has("party") &&
+    !params.has("partySize") &&
+    Number.isFinite(context.partySize) &&
+    context.partySize >= 1 &&
+    context.partySize !== 2
+  ) {
+    // 2 is also the unset/default trip size; leave it to the saved-preference
+    // fallback unless the context carries a deliberate non-default party.
+    const partySize = Math.min(8, Math.floor(context.partySize));
     next = {
       ...next,
       partySize,

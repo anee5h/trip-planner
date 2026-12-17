@@ -71,8 +71,9 @@ vi.mock("@/shared/hooks/useTripStore", () => ({
   useTripStore: () => tripStoreMock,
 }));
 
+const authMock = vi.hoisted(() => ({ user: null as unknown }));
 vi.mock("@/shared/hooks/useAuth", () => ({
-  useAuth: () => ({ user: null, loading: false }),
+  useAuth: () => ({ user: authMock.user, loading: false }),
 }));
 
 vi.mock("@/shared/context/LocaleContext", () => ({
@@ -87,6 +88,7 @@ let root: Root | undefined;
 let host: HTMLDivElement | undefined;
 
 beforeEach(() => {
+  authMock.user = null;
   weatherMock.forecastMap = undefined;
   tripStoreMock.homeStationCoords = { lat: 35.6812, lng: 139.7671 };
   tripStoreMock.homeStationTransportZoneId = "zone-1";
@@ -117,7 +119,13 @@ function renderDestinations(entry = "/destinations") {
   return host;
 }
 
-function renderDestinationsWithContext(travelDate: string, partySize = 2) {
+function renderDestinationsWithContext(
+  travelDate: string | null,
+  partySize = 2,
+  budget: { kind: "none" } | { kind: "custom"; cap: number } = {
+    kind: "none",
+  },
+) {
   sessionStorage.setItem(
     "meguruto-active-trip-context",
     JSON.stringify({
@@ -125,8 +133,8 @@ function renderDestinationsWithContext(travelDate: string, partySize = 2) {
       explicitContext: true,
       explicitTransportIntent: false,
       context: {
-        budget: { kind: "none" },
-        dateSemantics: "custom",
+        budget,
+        dateSemantics: travelDate ? "custom" : "any",
         duration: "2d1n",
         partySize,
         travelDate,
@@ -329,6 +337,21 @@ describe("Destinations date filter", () => {
         ([, context]) => context.visitDate === "2030-06-15",
       ),
     ).toBe(true);
+  }, 20000);
+
+  it("keeps a saved party preference when the context only sets another field", async () => {
+    authMock.user = {
+      id: "user-1",
+      user_metadata: { preferences: { partySize: 4 } },
+    };
+    const container = renderDestinationsWithContext(null, 2, {
+      kind: "custom",
+      cap: 8000,
+    });
+    await act(async () => {
+      await new Promise((resolve) => setTimeout(resolve, 60));
+    });
+    expect(container.textContent).toContain("4 people");
   }, 20000);
 
   it("ignores an impossible context date", () => {

@@ -373,16 +373,24 @@ export default function Destinations() {
       // KAI-63: carMode and publicModes are NEVER injected from preferences.
       // Explore must open with no transport filter (showing all destinations)
       // unless explicitly selected via UI or URL param.
+      const contextSetsPartySize =
+        hasExplicitTripContext && tripContext.partySize !== 2;
       if (
         !searchParams.has("party") &&
         !searchParams.has("partySize") &&
-        !hasExplicitTripContext
+        !contextSetsPartySize
       ) {
         setPartySize(user.user_metadata.preferences.partySize || 2);
       }
     }
     setFiltersReady(true);
-  }, [authLoading, user, searchParams, hasExplicitTripContext]);
+  }, [
+    authLoading,
+    user,
+    searchParams,
+    hasExplicitTripContext,
+    tripContext.partySize,
+  ]);
 
   // Restore Explorer state when the browser navigates to a different query.
   useEffect(() => {
