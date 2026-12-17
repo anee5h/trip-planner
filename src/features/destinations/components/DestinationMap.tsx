@@ -82,6 +82,7 @@ function FitDestinations({ destinations }: { destinations: Destination[] }) {
 }
 
 export interface DestinationMapProps {
+  clusterMarkers?: boolean;
   destinations: Destination[];
   centerLat?: number;
   centerLng?: number;
@@ -213,6 +214,7 @@ export default function DestinationMap({
   locale = "en",
   highlightedId = null,
   onSelect,
+  clusterMarkers = false,
   previewDrawer = false,
   onVisiblePlaces,
 }: DestinationMapProps) {
@@ -253,6 +255,7 @@ export default function DestinationMap({
   );
   const groups = useMemo(() => {
     if (!viewport) return [];
+    if (!clusterMarkers) return inView.map((place) => [place]);
     const clusters: { anchor: L.Point; places: Destination[] }[] = [];
     const singles: Destination[][] = [];
     for (const place of inView) {
@@ -271,7 +274,7 @@ export default function DestinationMap({
       else clusters.push({ anchor: point, places: [place] });
     }
     return [...singles, ...clusters.map((group) => group.places)];
-  }, [inView, highlightedId, viewport]);
+  }, [clusterMarkers, inView, highlightedId, viewport]);
   useEffect(() => {
     onVisiblePlaces?.(inView);
   }, [onVisiblePlaces, inView]);
