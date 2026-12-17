@@ -69,7 +69,7 @@ export function DestinationDetailTabs<T extends string>({
             tabIndex={selected ? 0 : -1}
             onClick={() => onChange(tab.id)}
             onKeyDown={(event) => onKeyDown(event, index)}
-            className={`min-h-11 min-w-0 flex-1 basis-0 border-b-2 px-1 text-center text-sm font-semibold leading-tight motion-safe:transition-[color,border-color,transform] duration-fast motion-safe:active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-emerald-700 sm:flex-none sm:shrink-0 sm:whitespace-nowrap sm:px-4 ${
+            className={`min-h-11 min-w-0 flex-1 basis-0 border-b-2 px-0.5 text-center text-[11px] font-semibold leading-tight [word-break:keep-all] motion-safe:transition-[color,border-color,transform] duration-fast motion-safe:active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-emerald-700 sm:flex-none sm:shrink-0 sm:whitespace-nowrap sm:px-4 sm:text-sm ${
               selected
                 ? "border-emerald-700 text-emerald-800 dark:border-emerald-400 dark:text-emerald-300"
                 : "border-transparent text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"

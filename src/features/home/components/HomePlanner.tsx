@@ -500,7 +500,10 @@ function CustomBudgetEditor({
             {t("home.customBudget.scope")}
           </span>
           <span className="text-[10px] text-slate-500 dark:text-slate-300">
-            {t("home.customBudget.helper", { party: partySize })}
+            {t("home.customBudget.helper", {
+              party: partySize,
+              count: partySize,
+            })}
           </span>
         </div>
         <div className="flex items-center gap-1.5">

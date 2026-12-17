@@ -1012,9 +1012,9 @@ export function TripCostBreakdownWidget({
                       ? "判明済み小計"
                       : "Known subtotal"
                     : viewMode === "party"
-                      ? locale === "ja"
-                        ? `グループ合計 (${partySize}名)`
-                        : `Total Party Cost (${partySize} guests)`
+                      ? t("planner.budgetEstimate.totalPartyCost", {
+                          count: partySize,
+                        })
                       : locale === "ja"
                         ? "1名あたりの予想費用"
                         : "Per Person Total"}
