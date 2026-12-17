@@ -3,13 +3,14 @@
  */
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
-import { MemoryRouter } from "react-router-dom";
+import { MemoryRouter, useLocation } from "react-router-dom";
 import { afterEach, beforeEach, describe, it, expect, vi } from "vitest";
 import Destinations from "../Destinations";
 import {
   TripContextProvider,
   useTripContext,
 } from "@/shared/context/TripContext";
+import * as travelConditions from "@/shared/services/recommendation/TravelConditions";
 import * as exploreBudget from "../exploreBudget";
 import { localizeDateConditionSummary } from "@/shared/utils/recommendationLabels";
 
@@ -119,12 +120,18 @@ function renderDestinations(entry = "/destinations") {
   return host;
 }
 
+function LocationProbe() {
+  const location = useLocation();
+  return <output data-testid="location-search">{location.search}</output>;
+}
+
 function renderDestinationsWithContext(
   travelDate: string | null,
   partySize = 2,
   budget: { kind: "none" } | { kind: "custom"; cap: number } = {
     kind: "none",
   },
+  partySizeExplicit?: boolean,
 ) {
   sessionStorage.setItem(
     "meguruto-active-trip-context",
@@ -137,6 +144,7 @@ function renderDestinationsWithContext(
         dateSemantics: travelDate ? "custom" : "any",
         duration: "2d1n",
         partySize,
+        ...(partySizeExplicit !== undefined ? { partySizeExplicit } : {}),
         travelDate,
       },
     }),
@@ -149,6 +157,7 @@ function renderDestinationsWithContext(
       <MemoryRouter initialEntries={["/destinations"]}>
         <TripContextProvider>
           <Destinations />
+          <LocationProbe />
         </TripContextProvider>
       </MemoryRouter>,
     );
@@ -324,6 +333,7 @@ describe("Destinations date filter", () => {
   }, 20000);
 
   it("inherits an explicit trip date and party size from context", async () => {
+    const conditionSpy = vi.spyOn(travelConditions, "evaluateTravelConditions");
     const budgetSpy = vi.spyOn(exploreBudget, "resolveExploreBudgetEstimate");
     const container = renderDestinationsWithContext("2030-06-15", 1);
     await act(async () => {
@@ -332,6 +342,15 @@ describe("Destinations date filter", () => {
 
     expect(dateFilterButton(container)?.textContent).toContain("Jun 15");
     expect(container.textContent).toContain("1 people");
+    expect(
+      conditionSpy.mock.calls.some(([, dates]) =>
+        JSON.stringify(dates).includes("2030-06-15"),
+      ),
+    ).toBe(true);
+    expect(
+      container.querySelector('[data-testid="location-search"]')?.textContent ??
+        "",
+    ).toContain("date=2030-06-15");
     expect(
       budgetSpy.mock.calls.some(
         ([, context]) => context.visitDate === "2030-06-15",
@@ -352,6 +371,27 @@ describe("Destinations date filter", () => {
       await new Promise((resolve) => setTimeout(resolve, 60));
     });
     expect(container.textContent).toContain("4 people");
+  }, 20000);
+
+  it("keeps a deliberate 2-person trip choice over a saved preference", async () => {
+    authMock.user = {
+      id: "user-1",
+      user_metadata: { preferences: { partySize: 4 } },
+    };
+    const container = renderDestinationsWithContext(
+      null,
+      2,
+      { kind: "custom", cap: 8000 },
+      true,
+    );
+    await act(async () => {
+      await new Promise((resolve) => setTimeout(resolve, 60));
+    });
+    expect(container.textContent).not.toContain("4 people");
+    expect(
+      container.querySelector('[data-testid="location-search"]')?.textContent ??
+        "",
+    ).toContain("partySize=2");
   }, 20000);
 
   it("ignores an impossible context date", () => {

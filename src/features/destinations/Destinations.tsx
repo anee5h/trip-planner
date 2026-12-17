@@ -374,7 +374,8 @@ export default function Destinations() {
       // Explore must open with no transport filter (showing all destinations)
       // unless explicitly selected via UI or URL param.
       const contextSetsPartySize =
-        hasExplicitTripContext && tripContext.partySize !== 2;
+        hasExplicitTripContext &&
+        (tripContext.partySizeExplicit ?? tripContext.partySize !== 2);
       if (
         !searchParams.has("party") &&
         !searchParams.has("partySize") &&
@@ -390,6 +391,7 @@ export default function Destinations() {
     searchParams,
     hasExplicitTripContext,
     tripContext.partySize,
+    tripContext.partySizeExplicit,
   ]);
 
   // Restore Explorer state when the browser navigates to a different query.

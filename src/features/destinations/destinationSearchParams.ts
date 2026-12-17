@@ -166,22 +166,25 @@ export function applyTripContextBudgetToExplorerState(
  */
 export function applyTripContextToExplorerState(
   state: DestinationExplorerState,
-  context: Pick<TripContext, "budget" | "partySize" | "travelDate">,
+  context: Pick<
+    TripContext,
+    "budget" | "partySize" | "partySizeExplicit" | "travelDate"
+  >,
   params: URLSearchParams,
 ): DestinationExplorerState {
   let next = state;
   if (!budgetParamsPresent(params)) {
     next = applyTripContextBudgetToExplorerState(next, context.budget);
   }
+  const partySizeExplicit =
+    context.partySizeExplicit ?? context.partySize !== 2;
   if (
     !params.has("party") &&
     !params.has("partySize") &&
     Number.isFinite(context.partySize) &&
     context.partySize >= 1 &&
-    context.partySize !== 2
+    partySizeExplicit
   ) {
-    // 2 is also the unset/default trip size; leave it to the saved-preference
-    // fallback unless the context carries a deliberate non-default party.
     const partySize = Math.min(8, Math.floor(context.partySize));
     next = {
       ...next,

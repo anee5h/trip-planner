@@ -44,6 +44,9 @@ export interface TripContext {
   dateSemantics: TripDateSemantics;
   duration: TripDuration;
   partySize: number;
+  /** Whether partySize was deliberately chosen (Home distinguishes it from
+   *  the default 2 when trading off against saved account preferences). */
+  partySizeExplicit?: boolean;
   /** Optional ticket-age composition; adults are derived from partySize. */
   childCount?: number;
   publicModes: string[];
@@ -315,6 +318,8 @@ export function tripContextFromRouteState(state: unknown): TripContextPatch {
     patch.duration = source.duration as TripDuration;
   }
   if (typeof source.partySize === "number") patch.partySize = source.partySize;
+  if (typeof source.partySizeExplicit === "boolean")
+    patch.partySizeExplicit = source.partySizeExplicit;
   if (
     typeof source.childCount === "number" &&
     Number.isSafeInteger(source.childCount) &&
