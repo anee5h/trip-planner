@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "auditedAt": "2026-08-13",
   "rule": "Exact canonical-value clusters with at least 3 records; absent values are excluded (empty transportOptions {} is excluded as the honest no-data state). Clusters indicate review risk, not proof that every repeated value is wrong. Disposition per cluster is reviewed in scripts/audit/kai-89-dispositions.json.",
-  "totalRecords": 1225,
+  "totalRecords": 1231,
   "summary": {
     "categoryCount": 8,
     "clusterCount": 218,
-    "affectedRecordCount": 1222,
+    "affectedRecordCount": 1228,
     "affectedIds": [
       "abashiri",
       "abashiri-city",
@@ -389,6 +389,7 @@
       "jindai-botanical-gardens",
       "jindai-zakura",
       "jindaiji",
+      "jmsdf-kure-museum",
       "jochi-ji",
       "jodogahama-beach-iwate",
       "jogasaki-coast-kadowaki",
@@ -826,6 +827,8 @@
       "onjuku-beach",
       "ono-castle-dazaifu",
       "onomichi-city",
+      "onomichi-city-museum-art",
+      "onomichi-port-shimanami-cycling-segment",
       "onta-pottery-village",
       "ontakesan",
       "onuma",
@@ -934,6 +937,7 @@
       "senjojiki-cirque",
       "senjojiki-sandanbeki-cliffs",
       "senjokaku",
+      "senkoji-temple-onomichi",
       "serigaya-park",
       "setagaya-city",
       "seto-ohashi-bridge",
@@ -1046,6 +1050,7 @@
       "takeda-castle-yamanashi",
       "takefu-knife-village",
       "takegawara-onsen-beppu",
+      "takehara-townscape-preservation-district",
       "takeo-onsen",
       "taketomi-island",
       "takkoku-no-iwa",
@@ -1186,6 +1191,7 @@
       "yamanashi-shosenkyo-gorge",
       "yamashita-park-yokohama",
       "yamato-aogaki",
+      "yamato-museum",
       "yambaru",
       "yanagawa-canal-cruise",
       "yanagimachi-street-ueda",
@@ -1600,14 +1606,14 @@
     },
     "remainingManualDebt": {
       "genericTemplateCopyRecords": 0,
-      "missingBudgetRecords": 715,
+      "missingBudgetRecords": 721,
       "missingSeasonRecords": 0,
       "explicitlyUnknownBudget": 0,
       "explicitlyUnknownSeason": 346
     },
     "publishedScoreStates": {
       "verified": 17,
-      "estimated": 783,
+      "estimated": 789,
       "unavailable": 27
     },
     "dispositionCounts": {
@@ -3602,7 +3608,7 @@
       "category": "visitDuration",
       "severity": "review",
       "clusterCount": 30,
-      "affectedRecordCount": 1186,
+      "affectedRecordCount": 1192,
       "affectedIds": [
         "abashiri",
         "abashiri-city",
@@ -3971,6 +3977,7 @@
         "jindai-botanical-gardens",
         "jindai-zakura",
         "jindaiji",
+        "jmsdf-kure-museum",
         "jochi-ji",
         "jodogahama-beach-iwate",
         "jogasaki-coast-kadowaki",
@@ -4401,6 +4408,8 @@
         "onjuku-beach",
         "ono-castle-dazaifu",
         "onomichi-city",
+        "onomichi-city-museum-art",
+        "onomichi-port-shimanami-cycling-segment",
         "onta-pottery-village",
         "onuma",
         "orient-museum",
@@ -4506,6 +4515,7 @@
         "senjojiki-cirque",
         "senjojiki-sandanbeki-cliffs",
         "senjokaku",
+        "senkoji-temple-onomichi",
         "serigaya-park",
         "setagaya-city",
         "seto-ohashi-bridge",
@@ -4611,6 +4621,7 @@
         "takeda-castle-yamanashi",
         "takefu-knife-village",
         "takegawara-onsen-beppu",
+        "takehara-townscape-preservation-district",
         "takeo-onsen",
         "taketomi-island",
         "takkoku-no-iwa",
@@ -4746,6 +4757,7 @@
         "yamanashi-shosenkyo-gorge",
         "yamashita-park-yokohama",
         "yamato-aogaki",
+        "yamato-museum",
         "yambaru",
         "yanagawa-canal-cruise",
         "yanagimachi-street-ueda",
@@ -4795,7 +4807,7 @@
         {
           "id": "1c84ff3f729a",
           "severity": "review",
-          "count": 189,
+          "count": 190,
           "ids": [
             "abashiri-prison-museum",
             "aizu-bukeyashiki",
@@ -4923,6 +4935,7 @@
             "okage-yokocho-oharai-machi",
             "omi-hachiman-canal",
             "omicho-market",
+            "onomichi-city-museum-art",
             "orient-museum",
             "pia-bandai",
             "ponshukan-echigo-yuzawa",
@@ -5189,7 +5202,7 @@
         {
           "id": "bb109b6c5b53",
           "severity": "review",
-          "count": 111,
+          "count": 112,
           "ids": [
             "abeno-harukas-300-osaka",
             "art-tower-mito",
@@ -5257,6 +5270,7 @@
             "oigawa-railway-steam-train",
             "omiya-park",
             "onioshidashi-park",
+            "onomichi-port-shimanami-cycling-segment",
             "osaka-aquarium-kaiyukan",
             "osaka-castle-park",
             "ouchi-juku-fukushima",
@@ -5488,7 +5502,7 @@
         {
           "id": "807f7cbc4b49",
           "severity": "review",
-          "count": 68,
+          "count": 69,
           "ids": [
             "abashiri-drift-ice-aurora",
             "aoba-castle-museum",
@@ -5543,6 +5557,7 @@
             "sekigahara-battlefield-memorial-museum",
             "sendai-city-museum",
             "sengan-en-garden-kagoshima",
+            "senkoji-temple-onomichi",
             "shikoku-mura",
             "shukunegi-historic-district",
             "suizenji-garden-kumamoto",
@@ -5940,7 +5955,7 @@
         {
           "id": "b745c8933575",
           "severity": "review",
-          "count": 31,
+          "count": 32,
           "ids": [
             "adachi-museum-of-art",
             "ainokura-gassho-village",
@@ -5967,6 +5982,7 @@
             "sado-kinzan-gold-mine",
             "senjogahara-boardwalk-akanuma",
             "shinhotaka-ropeway",
+            "takehara-townscape-preservation-district",
             "toba-aquarium",
             "tojinbo-cliffs-fukui",
             "toyama-city-folkcraft-village",
@@ -6118,7 +6134,7 @@
         {
           "id": "9bf072f0ba51",
           "severity": "review",
-          "count": 14,
+          "count": 15,
           "ids": [
             "hamamatsu-museum-of-musical-instruments",
             "hotaruika-museum",
@@ -6133,7 +6149,8 @@
             "suganuma-gassho-village",
             "sumoto-castle-awaji",
             "toyama-glass-art-museum",
-            "toyama-prefectural-museum-of-art-and-design"
+            "toyama-prefectural-museum-of-art-and-design",
+            "yamato-museum"
           ],
           "value": { "max": 2.5, "min": 1.5 },
           "disposition": {
@@ -6191,12 +6208,13 @@
         {
           "id": "9d14d0c7aff9",
           "severity": "review",
-          "count": 9,
+          "count": 10,
           "ids": [
             "dt-suzuki-museum",
             "echizen-washi-village-papyrus-house",
             "ibaraki-ceramic-art-museum",
             "izanagi-jingu-awaji",
+            "jmsdf-kure-museum",
             "kangien-academy",
             "kumano-hongu-taisha-oyunohara",
             "onjuku-beach",
@@ -6370,7 +6388,7 @@
       "category": "walking",
       "severity": "review",
       "clusterCount": 31,
-      "affectedRecordCount": 1187,
+      "affectedRecordCount": 1193,
       "affectedIds": [
         "abashiri",
         "abashiri-city",
@@ -6741,6 +6759,7 @@
         "jindai-botanical-gardens",
         "jindai-zakura",
         "jindaiji",
+        "jmsdf-kure-museum",
         "jochi-ji",
         "jodogahama-beach-iwate",
         "jogasaki-coast-kadowaki",
@@ -7167,6 +7186,8 @@
         "onjuku-beach",
         "ono-castle-dazaifu",
         "onomichi-city",
+        "onomichi-city-museum-art",
+        "onomichi-port-shimanami-cycling-segment",
         "onta-pottery-village",
         "ontakesan",
         "onuma",
@@ -7269,6 +7290,7 @@
         "senjogahara-boardwalk-akanuma",
         "senjojiki-cirque",
         "senjojiki-sandanbeki-cliffs",
+        "senkoji-temple-onomichi",
         "serigaya-park",
         "setagaya-city",
         "seto-ohashi-bridge",
@@ -7376,6 +7398,7 @@
         "takeda-castle-yamanashi",
         "takefu-knife-village",
         "takegawara-onsen-beppu",
+        "takehara-townscape-preservation-district",
         "takeo-onsen",
         "taketomi-island",
         "takkoku-no-iwa",
@@ -7514,6 +7537,7 @@
         "yamanashi-shosenkyo-gorge",
         "yamashita-park-yokohama",
         "yamato-aogaki",
+        "yamato-museum",
         "yambaru",
         "yanagawa-canal-cruise",
         "yanagimachi-street-ueda",
@@ -7564,7 +7588,7 @@
         {
           "id": "2da3e147dbe3",
           "severity": "review",
-          "count": 200,
+          "count": 202,
           "ids": [
             "aizu-bukeyashiki",
             "akihabara-chiyoda",
@@ -7694,6 +7718,7 @@
             "omiya-bonsai-village",
             "omiya-park",
             "omoide-yokocho",
+            "onomichi-port-shimanami-cycling-segment",
             "play-museum-tachikawa",
             "polar-science-museum",
             "renkeiji",
@@ -7752,6 +7777,7 @@
             "uzushio-cruise-naruto",
             "wajima-morning-market",
             "yakushi-ike-park",
+            "yamato-museum",
             "yanagimachi-street-ueda",
             "yanaka",
             "yobuko-morning-market",
@@ -7777,7 +7803,7 @@
         {
           "id": "3d368f449db1",
           "severity": "review",
-          "count": 94,
+          "count": 95,
           "ids": [
             "abashiri-prison-museum",
             "ainokura-gassho-village",
@@ -7853,6 +7879,7 @@
             "sapporo-tv-tower",
             "sendai-asaichi-morning-market",
             "sendai-city",
+            "senkoji-temple-onomichi",
             "shikoku-mura",
             "shinsaibashi",
             "shinsekai",
@@ -8324,7 +8351,7 @@
         {
           "id": "8184feae45ad",
           "severity": "review",
-          "count": 59,
+          "count": 60,
           "ids": [
             "adachi-museum-of-art",
             "amami-iriomote-natural-site",
@@ -8378,6 +8405,7 @@
             "shukunegi-historic-district",
             "shuri-castle-okinawa",
             "takaragawa-onsen",
+            "takehara-townscape-preservation-district",
             "tokyo-okutama",
             "tomioka-silk-mill-gunma",
             "tsuruga-castle-fukushima",
@@ -8974,6 +9002,32 @@
           }
         },
         {
+          "id": "faa58d4d2f61",
+          "severity": "review",
+          "count": 13,
+          "ids": [
+            "akasaka-minato",
+            "boso-peninsula",
+            "ghibli-museum",
+            "jmsdf-kure-museum",
+            "minatopia-niigata-history-museum",
+            "mishima-skywalk",
+            "nagamachi-samurai-district",
+            "onomichi-city-museum-art",
+            "otaru-canal",
+            "sorakuen-garden",
+            "tachikawa-tokyo",
+            "ueno-zoo",
+            "utsunomiya-oya"
+          ],
+          "value": { "walkingMin": 50 },
+          "disposition": {
+            "category": "B",
+            "action": "manual-review",
+            "reason": "60/40 split, minutes."
+          }
+        },
+        {
           "id": "a632295bef14",
           "severity": "review",
           "count": 11,
@@ -8995,30 +9049,6 @@
             "category": "E",
             "action": "manual-review",
             "reason": "unclassified by KAI-89 audit agents; requires editorial review"
-          }
-        },
-        {
-          "id": "faa58d4d2f61",
-          "severity": "review",
-          "count": 11,
-          "ids": [
-            "akasaka-minato",
-            "boso-peninsula",
-            "ghibli-museum",
-            "minatopia-niigata-history-museum",
-            "mishima-skywalk",
-            "nagamachi-samurai-district",
-            "otaru-canal",
-            "sorakuen-garden",
-            "tachikawa-tokyo",
-            "ueno-zoo",
-            "utsunomiya-oya"
-          ],
-          "value": { "walkingMin": 50 },
-          "disposition": {
-            "category": "B",
-            "action": "manual-review",
-            "reason": "60/40 split, minutes."
           }
         },
         {
@@ -11282,7 +11312,7 @@
       "category": "comfort",
       "severity": "review",
       "clusterCount": 49,
-      "affectedRecordCount": 696,
+      "affectedRecordCount": 698,
       "affectedIds": [
         "abashiri-city",
         "abashiri-prison-museum",
@@ -11494,6 +11524,7 @@
         "izumo-taisha",
         "jindai-botanical-gardens",
         "jindaiji",
+        "jmsdf-kure-museum",
         "jochi-ji",
         "jodogahama-beach-iwate",
         "jogashima",
@@ -11754,6 +11785,7 @@
         "omiya-park",
         "omoide-yokocho",
         "onomichi-city",
+        "onomichi-city-museum-art",
         "onta-pottery-village",
         "orient-museum",
         "orizuru-tower",
@@ -12748,6 +12780,35 @@
           }
         },
         {
+          "id": "5a192b8e2a09",
+          "severity": "review",
+          "count": 12,
+          "ids": [
+            "akiu-onsen-miyagi",
+            "echizen-washi-village-papyrus-house",
+            "fukui-city-history-museum",
+            "hotaruika-museum",
+            "jmsdf-kure-museum",
+            "kirasse-gyoza-food-hall",
+            "mt-fuji-world-heritage-centre-shizuoka",
+            "national-crafts-museum-kanazawa",
+            "numazu-deep-sea-aquarium",
+            "nyuto-onsen-akita",
+            "otaru-music-box-museum-main-building",
+            "toyama-prefectural-museum-of-art-and-design"
+          ],
+          "value": {
+            "heatTolerance": 9,
+            "rainFriendly": 9,
+            "walkingIntensity": 2
+          },
+          "disposition": {
+            "category": "B",
+            "action": "confidence-gated",
+            "reason": "KAI-516 reviewed Mt. Fuji World Heritage Centre and Numazu Deep Sea Aquarium as indoor, rain-friendly visits alongside existing indoor onsen records; KAI-530 reviewed JMSDF Kure Museum joining the same indoor 9/9/2 cluster. Keep the editorial estimate low confidence."
+          }
+        },
+        {
           "id": "1832c76e2596",
           "severity": "review",
           "count": 11,
@@ -12773,34 +12834,6 @@
             "category": "C",
             "action": "model-estimate",
             "reason": "KAI-89 model estimate: all members derived by the documented model (scripts/models/DESIGN.md); low-confidence provenance in editorial.fieldSources"
-          }
-        },
-        {
-          "id": "5a192b8e2a09",
-          "severity": "review",
-          "count": 11,
-          "ids": [
-            "akiu-onsen-miyagi",
-            "echizen-washi-village-papyrus-house",
-            "fukui-city-history-museum",
-            "hotaruika-museum",
-            "kirasse-gyoza-food-hall",
-            "mt-fuji-world-heritage-centre-shizuoka",
-            "national-crafts-museum-kanazawa",
-            "numazu-deep-sea-aquarium",
-            "nyuto-onsen-akita",
-            "otaru-music-box-museum-main-building",
-            "toyama-prefectural-museum-of-art-and-design"
-          ],
-          "value": {
-            "heatTolerance": 9,
-            "rainFriendly": 9,
-            "walkingIntensity": 2
-          },
-          "disposition": {
-            "category": "B",
-            "action": "confidence-gated",
-            "reason": "KAI-516 reviewed Mt. Fuji World Heritage Centre and Numazu Deep Sea Aquarium as indoor, rain-friendly visits alongside existing indoor onsen records. Keep the editorial estimate low confidence."
           }
         },
         {
@@ -12901,6 +12934,29 @@
             "category": "C",
             "action": "model-estimate",
             "reason": "KAI-89 model estimate: all members derived by the documented model (scripts/models/DESIGN.md); low-confidence provenance in editorial.fieldSources"
+          }
+        },
+        {
+          "id": "580c158ce395",
+          "severity": "review",
+          "count": 6,
+          "ids": [
+            "gosho-aoyama-manga-factory",
+            "hondori",
+            "onomichi-city-museum-art",
+            "sand-museum",
+            "tottori-city-history-museum-yamabikokan",
+            "tottori-nijisseiki-pear-museum"
+          ],
+          "value": {
+            "heatTolerance": 8,
+            "rainFriendly": 9,
+            "walkingIntensity": 2
+          },
+          "disposition": {
+            "category": "B",
+            "action": "confidence-gated",
+            "reason": "KAI-526 reviewed the indoor museum/arcade comfort estimate shared by Sand Museum, Yamabikokan, Nijisseiki Pear Museum, Gosho Aoyama Manga Factory and Hondori; KAI-530 reviewed Onomichi City Museum of Art joining the same 8/9/2 cluster. The shared 8/9/2 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
           }
         },
         {
@@ -13059,28 +13115,6 @@
             "category": "C",
             "action": "model-estimate",
             "reason": "KAI-89 model estimate: all members derived by the documented model (scripts/models/DESIGN.md); low-confidence provenance in editorial.fieldSources"
-          }
-        },
-        {
-          "id": "580c158ce395",
-          "severity": "review",
-          "count": 5,
-          "ids": [
-            "gosho-aoyama-manga-factory",
-            "hondori",
-            "sand-museum",
-            "tottori-city-history-museum-yamabikokan",
-            "tottori-nijisseiki-pear-museum"
-          ],
-          "value": {
-            "heatTolerance": 8,
-            "rainFriendly": 9,
-            "walkingIntensity": 2
-          },
-          "disposition": {
-            "category": "B",
-            "action": "confidence-gated",
-            "reason": "KAI-526 reviewed the indoor museum/arcade comfort estimate shared by Sand Museum, Yamabikokan, Nijisseiki Pear Museum, Gosho Aoyama Manga Factory and Hondori. The shared 8/9/2 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
           }
         },
         {

@@ -71,7 +71,9 @@
     "nearbyDestinationIds": [
       "onomichi-city",
       "hatsukaichi-city",
-      "okayama-city"
+      "yamato-museum",
+      "jmsdf-kure-museum",
+      "takehara-townscape-preservation-district"
     ]
   },
   "walkingIntensity": "high",

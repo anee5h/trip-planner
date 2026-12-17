@@ -1,0 +1,417 @@
+{
+  "id": "jmsdf-kure-museum",
+  "name": "JMSDF Kure Museum",
+  "nameJa": "海上自衛隊呉史料館 てつのくじら館",
+  "aliases": [
+    "海上自衛隊呉史料館 てつのくじら館",
+    "海上自衛隊呉史料館",
+    "てつのくじら館",
+    "てつくじ",
+    "てつのくじらかん",
+    "JMSDF Kure Museum",
+    "JMSDF Kure Museum (Tetsu no Kujira-kan)",
+    "Iron Whale Museum"
+  ],
+  "prefecture": "Hiroshima",
+  "region": "Chugoku",
+  "kind": "museum",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Hiroshima:kure",
+  "coordinates": {
+    "lat": 34.242222,
+    "lng": 132.555389
+  },
+  "categories": ["Museum", "Maritime", "History", "Indoor", "Family"],
+  "tags": [
+    "JMSDF Kure Museum",
+    "海上自衛隊呉史料館 てつのくじら館",
+    "Tetsu no Kujira-kan",
+    "てつのくじら館",
+    "JMSDF",
+    "海上自衛隊",
+    "Submarine",
+    "潜水艦",
+    "Minesweeping",
+    "掃海",
+    "Maritime",
+    "海事",
+    "Museum",
+    "博物館",
+    "History",
+    "歴史",
+    "Kure",
+    "呉",
+    "Hiroshima",
+    "広島",
+    "Indoor",
+    "屋内",
+    "Family",
+    "家族"
+  ],
+  "description": "A free museum in Kure built around the retired JMSDF submarine Akishio, presenting Japan's minesweeping and submarine operations with exhibits and a walk-through submarine interior.",
+  "highlights": [
+    "Walk through the full-scale retired submarine Akishio, including its narrow interior compartments",
+    "Exhibits on minesweeping, mines and the history of the Japan Maritime Self-Defense Force",
+    "Free admission and a short walk from JR Kure Station; combine with the adjacent Yamato Museum"
+  ],
+  "notes": "Official hours are 10:00–18:00 (last admission 17:30); the shop is 10:00–18:00 and the cafe 11:00–18:00 (last order 17:00). Closed Tuesdays (if Tuesday is a national holiday, the next weekday), and December 29–January 3; the November 28, 2026 notice lists December 1, 8, 15, 22, 29, 30 and 31 as December 2026 closures. Admission is free (入場料無料); the shop, cafe and any special events are separate, and no reservation is required. The official guide suggests 40–60 minutes inside. The building is barrier-free with elevators, but the submarine interior is very narrow: strollers are checked at the submarine entrance and a small wheelchair is available there for inside visits; regular wheelchairs cannot pass through the submarine. Photography is allowed except in posted areas, without flash or tripods; pets are not allowed (service dogs excepted). There is no dedicated parking; use nearby paid lots (wheelchair parking is available by asking at reception). From JR Kure Station it is about 8 minutes on foot and about 3 minutes from Kure Central Pier according to the official access page; Kure City's official tourism guide lists about 5 minutes from JR Kure Station. Combine with the adjacent Yamato Museum.",
+  "notesJa": "公式の開館時間は10:00〜18:00（展示室入館は17:30まで）、ショップは10:00〜18:00、カフェは11:00〜18:00（ラストオーダー17:00）です。休館日は火曜日（祝日の場合は翌日）と12月29日〜1月3日で、2026年11月28日のお知らせでは2026年12月の休館日が1日・8日・15日・22日・29日・30日・31日と案内されています。入場料は無料（入場料無料）で、ショップ・カフェ・特別イベントは別、予約は不要です。公式案内では見学の目安は40〜60分です。館内はエレベーターがありバリアフリーですが、潜水艦内部は非常に狭く、ベビーカーは潜水艦入口で預かり、車いすの方は内部見学用の小さな車いすに乗り換えて見学します（通常の車いすでは内部に入れません）。写真撮影は一部禁止箇所を除き可能ですが、フラッシュ・三脚は禁止。ペットは盲導犬・介助犬・聴導犬を除き入館できません。専用駐車場はなく、周辺の有料駐車場を利用します（車いす専用駐車場は受付に申し出）。JR呉駅から徒歩約8分、呉中央桟橋から徒歩約3分と公式アクセスに記載され、呉市公式観光サイトではJR呉駅から徒歩約5分と案内されています。隣接する大和ミュージアムとあわせて訪問できます。",
+  "parking": "No dedicated parking; use nearby paid parking lots. A wheelchair-only parking space is available by asking at reception. No dedicated bicycle or motorcycle parking is listed.",
+  "parkingJa": "専用駐車場はありません。近隣の有料駐車場を利用してください。車いす専用駐車場は受付に申し出ると利用できます。自転車・自動二輪の専用駐輪場の案内はありません。",
+  "openingHours": "10:00–18:00 (last admission 17:30); shop 10:00–18:00, cafe 11:00–18:00 (last order 17:00). Closed Tuesdays (if Tuesday is a national holiday, the next weekday) and December 29–January 3; posted December 2026 closures are December 1, 8, 15, 22, 29, 30 and 31. Check official notices for temporary changes.",
+  "openingHoursJa": "10:00〜18:00（展示室入館は17:30まで）。ショップ10:00〜18:00、カフェ11:00〜18:00（ラストオーダー17:00）。休館日は火曜日（祝日の場合は翌日）と12月29日〜1月3日で、2026年12月の休館日は1日・8日・15日・22日・29日・30日・31日と案内されています。臨時変更は公式のお知らせを確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.jmsdf-kure-museum.go.jp/guide"
+  },
+  "content": {
+    "en": {
+      "name": "JMSDF Kure Museum",
+      "description": "A free museum in Kure built around the retired JMSDF submarine Akishio, presenting Japan's minesweeping and submarine operations with exhibits and a walk-through submarine interior.",
+      "highlights": [
+        "Walk through the full-scale retired submarine Akishio, including its narrow interior compartments",
+        "Exhibits on minesweeping, mines and the history of the Japan Maritime Self-Defense Force",
+        "Free admission and a short walk from JR Kure Station; combine with the adjacent Yamato Museum"
+      ],
+      "notes": "Official hours are 10:00–18:00 (last admission 17:30); the shop is 10:00–18:00 and the cafe 11:00–18:00 (last order 17:00). Closed Tuesdays (if Tuesday is a national holiday, the next weekday), and December 29–January 3; the November 28, 2026 notice lists December 1, 8, 15, 22, 29, 30 and 31 as December 2026 closures. Admission is free (入場料無料); the shop, cafe and any special events are separate, and no reservation is required. The official guide suggests 40–60 minutes inside. The building is barrier-free with elevators, but the submarine interior is very narrow: strollers are checked at the submarine entrance and a small wheelchair is available there for inside visits; regular wheelchairs cannot pass through the submarine. Photography is allowed except in posted areas, without flash or tripods; pets are not allowed (service dogs excepted). There is no dedicated parking; use nearby paid lots (wheelchair parking is available by asking at reception). From JR Kure Station it is about 8 minutes on foot and about 3 minutes from Kure Central Pier according to the official access page; Kure City's official tourism guide lists about 5 minutes from JR Kure Station. Combine with the adjacent Yamato Museum.",
+      "parking": "No dedicated parking; use nearby paid parking lots. A wheelchair-only parking space is available by asking at reception. No dedicated bicycle or motorcycle parking is listed.",
+      "openingHours": "10:00–18:00 (last admission 17:30); shop 10:00–18:00, cafe 11:00–18:00 (last order 17:00). Closed Tuesdays (if Tuesday is a national holiday, the next weekday) and December 29–January 3; posted December 2026 closures are December 1, 8, 15, 22, 29, 30 and 31. Check official notices for temporary changes."
+    },
+    "ja": {
+      "name": "海上自衛隊呉史料館 てつのくじら館",
+      "description": "呉にある入館無料の海事史料館。実際に運用された潜水艦「あきしお」の内部見学と、海上自衛隊の掃海・潜水艦の歴史を紹介します。",
+      "highlights": [
+        "実際に運用された潜水艦「あきしお」の内部を見学（狭い区画に注意）",
+        "掃海・機雷と海上自衛隊の歴史を紹介する展示",
+        "入館無料でJR呉駅から徒歩圏内。隣接する大和ミュージアムとあわせて訪問"
+      ],
+      "notes": "公式の開館時間は10:00〜18:00（展示室入館は17:30まで）、ショップは10:00〜18:00、カフェは11:00〜18:00（ラストオーダー17:00）です。休館日は火曜日（祝日の場合は翌日）と12月29日〜1月3日で、2026年11月28日のお知らせでは2026年12月の休館日が1日・8日・15日・22日・29日・30日・31日と案内されています。入場料は無料（入場料無料）で、ショップ・カフェ・特別イベントは別、予約は不要です。公式案内では見学の目安は40〜60分です。館内はエレベーターがありバリアフリーですが、潜水艦内部は非常に狭く、ベビーカーは潜水艦入口で預かり、車いすの方は内部見学用の小さな車いすに乗り換えて見学します（通常の車いすでは内部に入れません）。写真撮影は一部禁止箇所を除き可能ですが、フラッシュ・三脚は禁止。ペットは盲導犬・介助犬・聴導犬を除き入館できません。専用駐車場はなく、周辺の有料駐車場を利用します（車いす専用駐車場は受付に申し出）。JR呉駅から徒歩約8分、呉中央桟橋から徒歩約3分と公式アクセスに記載され、呉市公式観光サイトではJR呉駅から徒歩約5分と案内されています。隣接する大和ミュージアムとあわせて訪問できます。",
+      "parking": "専用駐車場はありません。近隣の有料駐車場を利用してください。車いす専用駐車場は受付に申し出ると利用できます。自転車・自動二輪の専用駐輪場の案内はありません。",
+      "openingHours": "10:00〜18:00（展示室入館は17:30まで）。ショップ10:00〜18:00、カフェ11:00〜18:00（ラストオーダー17:00）。休館日は火曜日（祝日の場合は翌日）と12月29日〜1月3日で、2026年12月の休館日は1日・8日・15日・22日・29日・30日・31日と案内されています。臨時変更は公式のお知らせを確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.jmsdf-kure-museum.go.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/JMSDF-KureMuseum.jpg/1280px-JMSDF-KureMuseum.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/JMSDF-KureMuseum.jpg/1280px-JMSDF-KureMuseum.jpg",
+  "heroImageSubject": {
+    "en": "Akishio submarine on static display at JMSDF Kure Museum",
+    "ja": "海上自衛隊呉史料館（てつのくじら館）の展示潜水艦あきしお"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Fuji-s, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JMSDF-KureMuseum.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Official guide suggests 40–60 minutes inside; allow 1–1.5 hours including the submarine interior and exhibits."
+  },
+  "walkingMin": 50,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Compact indoor museum with elevators and narrow submarine passages; allow about 45–60 minutes on foot during the visit, plus the walk from JR Kure Station."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 9,
+    "rainFriendly": 9,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Indoor air-conditioned museum with elevators and a cafe; the submarine interior is cramped and narrow, with limited accessibility inside."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.9,
+    "couple": 8.5,
+    "summer": 8.4,
+    "winter": 8.6,
+    "rain": 9.4,
+    "food": 7.2,
+    "photography": 8.8,
+    "relaxation": 8.1,
+    "value": 9.5,
+    "uniqueness": 9.2,
+    "family": 8.8,
+    "historyAndCulture": 9.3,
+    "walkability": 8.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.7,
+    "summer": 8.4,
+    "autumn": 8.8,
+    "winter": 8.6
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor museum open year-round and free; spring and autumn are most comfortable for walking the Kure waterfront, while the museum is a practical rainy-day stop."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_free",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "scope": "general_entry",
+    "basis": "Official JMSDF Kure Museum guide lists admission as free (入場料 無料) for the exhibition halls; the museum is free admission with no general ticket, and the shop, cafe and any special events are separate. FREE_ENTRY confirmed by the official guide and Kure City tourism listing.",
+    "sourceUrls": [
+      "https://www.jmsdf-kure-museum.go.jp/guide",
+      "https://www.jmsdf-kure-museum.go.jp/en",
+      "https://kure-trip.jp/spots/15"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "The official museum access page lists JR Kure Station about 8 minutes on foot and Kure Central Pier about 3 minutes; Kure City's official tourism guide lists about 5 minutes from JR Kure Station. There is no dedicated parking, so use nearby paid lots.",
+    "walkingMinutes": 8,
+    "sourceUrls": [
+      "https://www.jmsdf-kure-museum.go.jp/guide",
+      "https://kure-trip.jp/spots/15"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "yamato-museum",
+      "takehara-townscape-preservation-district",
+      "hiroshima-city"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-530: added JMSDF Kure Museum (Tetsu no Kujira-kan) in Kure City with official hours, Tuesday/year-end and December 2026 closure notices, verified free general admission, 8-minute station walk, submarine accessibility caveats, and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.jmsdf-kure-museum.go.jp/",
+        "title": "JMSDF Kure Museum official website",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.jmsdf-kure-museum.go.jp/guide",
+        "title": "JMSDF Kure Museum: visitor guide, hours, admission and access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.jmsdf-kure-museum.go.jp/en",
+        "title": "JMSDF Kure Museum: English guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.jmsdf-kure-museum.go.jp/exhibition/",
+        "title": "JMSDF Kure Museum: exhibition rooms",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.jmsdf-kure-museum.go.jp/whatsnew/12%e6%9c%88%e4%bc%91%e9%a4%a8%e6%97%a5%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-7/",
+        "title": "JMSDF Kure Museum: December 2026 closure notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://kure-trip.jp/spots/15",
+        "title": "Kure City official tourism site: JMSDF Kure Museum",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E4%B8%8A%E8%87%AA%E8%A1%9B%E9%9A%8A%E5%91%89%E5%8F%B2%E6%96%99%E9%A4%A8",
+        "title": "Japanese Wikipedia: 海上自衛隊呉史料館",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:JMSDF-KureMuseum.jpg",
+        "title": "Wikimedia Commons: JMSDF Kure Museum",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%91%89%E5%B8%82%E5%AE%9D%E7%94%BA5-32",
+        "title": "GSI address search: 広島県呉市宝町5-32",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=34.242222&mlon=132.555389#map=17/34.242222/132.555389",
+        "title": "OpenStreetMap coordinates: 34.242222, 132.555389",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.jmsdf-kure-museum.go.jp/",
+          "title": "JMSDF Kure Museum official website",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.jmsdf-kure-museum.go.jp/guide",
+          "title": "JMSDF Kure Museum: visitor guide, hours, admission and access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.jmsdf-kure-museum.go.jp/en",
+          "title": "JMSDF Kure Museum: English guide",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.jmsdf-kure-museum.go.jp/guide",
+          "title": "JMSDF Kure Museum: visitor guide, hours, admission and access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.jmsdf-kure-museum.go.jp/en",
+          "title": "JMSDF Kure Museum: English guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.jmsdf-kure-museum.go.jp/whatsnew/12%e6%9c%88%e4%bc%91%e9%a4%a8%e6%97%a5%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-7/",
+          "title": "JMSDF Kure Museum: December 2026 closure notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://kure-trip.jp/spots/15",
+          "title": "Kure City official tourism site: JMSDF Kure Museum",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.jmsdf-kure-museum.go.jp/guide",
+          "title": "JMSDF Kure Museum: visitor guide, hours, admission and access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.jmsdf-kure-museum.go.jp/whatsnew/12%e6%9c%88%e4%bc%91%e9%a4%a8%e6%97%a5%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-7/",
+          "title": "JMSDF Kure Museum: December 2026 closure notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.jmsdf-kure-museum.go.jp/guide",
+          "title": "JMSDF Kure Museum: visitor guide, hours, admission and access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.jmsdf-kure-museum.go.jp/en",
+          "title": "JMSDF Kure Museum: English guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://kure-trip.jp/spots/15",
+          "title": "Kure City official tourism site: JMSDF Kure Museum",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%91%89%E5%B8%82%E5%AE%9D%E7%94%BA5-32",
+          "title": "GSI address search: 広島県呉市宝町5-32",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=34.242222&mlon=132.555389#map=17/34.242222/132.555389",
+          "title": "OpenStreetMap coordinates: 34.242222, 132.555389",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.jmsdf-kure-museum.go.jp/guide",
+          "title": "JMSDF Kure Museum: visitor guide, hours, admission and access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://kure-trip.jp/spots/15",
+          "title": "Kure City official tourism site: JMSDF Kure Museum",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

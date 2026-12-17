@@ -1,0 +1,450 @@
+{
+  "id": "yamato-museum",
+  "name": "Yamato Museum",
+  "nameJa": "大和ミュージアム",
+  "aliases": [
+    "大和ミュージアム",
+    "呉市海事歴史科学館",
+    "呉市海事歴史科学館 大和ミュージアム",
+    "やまとみゅーじあむ",
+    "Yamato Museum",
+    "Kure Maritime Museum",
+    "The Yamato Museum",
+    "Kure Maritime History and Science Museum"
+  ],
+  "prefecture": "Hiroshima",
+  "region": "Chugoku",
+  "kind": "museum",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Hiroshima:kure",
+  "coordinates": {
+    "lat": 34.241136,
+    "lng": 132.555806
+  },
+  "categories": [
+    "Museum",
+    "Maritime",
+    "History",
+    "Science",
+    "Indoor",
+    "Family",
+    "Japan Heritage"
+  ],
+  "tags": [
+    "Yamato Museum",
+    "大和ミュージアム",
+    "Kure Maritime Museum",
+    "呉市海事歴史科学館",
+    "Kure",
+    "呉",
+    "Hiroshima",
+    "広島",
+    "Museum",
+    "博物館",
+    "Maritime",
+    "海事",
+    "History",
+    "歴史",
+    "Science",
+    "科学",
+    "Indoor",
+    "屋内",
+    "Family",
+    "家族",
+    "Japan Heritage",
+    "日本遺産",
+    "Battleship Yamato",
+    "戦艦大和",
+    "Shipbuilding",
+    "造船"
+  ],
+  "description": "Kure's maritime history museum, built around a 26.3-metre 1/10-scale reconstruction of the battleship Yamato and exhibits on Kure Naval Arsenal, shipbuilding, science and the city's wartime and postwar history.",
+  "highlights": [
+    "Walk around the 26.3-metre 1/10-scale battleship Yamato model in the Yamato Hiroba",
+    "Exhibits on Kure Naval Arsenal, shipbuilding and technology, with large wartime artifacts including a Zero fighter and Kaiten",
+    "Fourth-floor Kure Port observation terrace and outdoor displays of former naval arsenal machinery"
+  ],
+  "notes": "Official hours are 09:00–18:00 (last admission 17:30); the museum shop is 09:00–18:00 and the library 09:00–17:00. Closed Tuesdays (if Tuesday is a national holiday, the next non-holiday weekday), open every day April 29–May 5, July 21–August 31 and December 29–January 3; temporary closures may be announced for disasters or other emergencies, and the opening calendar showed the 2026 renewal reopening and maintenance closures. Permanent exhibition admission for non-Kure residents is ordinary adult (university student and older) ¥1,000, group (20+) ¥800, high school ¥300, elementary/junior high ¥200, preschool free; Kure residents pay ¥500 adult with address verification, and Kure residents/students at city schools have free high school and younger admission. Special exhibitions are priced separately, the combined ticket with Irifuneyama Memorial Museum is non-Kure adult ¥1,050, and a same-day museum ticket includes the Yamato Museum Satellite (the calendar notes the satellite closes December 20, 2026). The museum is in Kure's port area: Kure City's official tourism guide lists about a 5-minute walk from JR Kure Station, while the museum's access page notes a taxi takes about 8 minutes and recommends public transport because on-site parking is limited; nearby city parking lots have a visitor discount, and there is no dedicated bicycle or motorcycle parking. Allow about 60–90 minutes for the main exhibits, or 90 minutes–2 hours at a slower pace.",
+  "notesJa": "公式の開館時間は9:00〜18:00（展示室入館は17:30まで）、ミュージアムショップは9:00〜18:00、ライブラリーは9:00〜17:00です。休館日は火曜日（祝日の場合は翌非祝日）、4月29日〜5月5日・7月21日〜8月31日・12月29日〜1月3日は無休。災害等による臨時休館があり、開館日カレンダーでは2026年のリニューアル再開とメンテナンス休館が案内されています。常設展の観覧料は呉市外の一般（大学生以上）1,000円、団体（20名以上）800円、高校生300円、小・中学生200円、未就学児無料。呉市民は住所確認のうえ一般500円、呉市在住・在学の高校生以下は無料です。特別展は別料金、入船山記念館との共通券は呉市外一般1,050円、当日の観覧券で大和ミュージアムサテライトも無料（カレンダーではサテライトは2026年12月20日で閉館と案内）。呉市公式観光サイトではJR呉駅から徒歩約5分、博物館のアクセスページではタクシー約8分、館の駐車場は台数が限られるため公共交通機関の利用が勧められています。周辺の市営駐車場には割引があり、自転車・自動二輪の専用駐輪場はありません。見学は主要展示で約60〜90分、じっくり見る場合は90分〜2時間が目安です。",
+  "parking": "Limited on-site parking; the official access page recommends public transport and notes nearby paid parking (city lots at Kure Station West, Kuramoto and Hondori have a discount posted separately). No dedicated bicycle or motorcycle parking; use nearby public cycle parking. Parking is not included in admission.",
+  "parkingJa": "館の駐車場は台数に限りがあり、公式アクセスページでは公共交通機関の利用と周辺の有料駐車場（呉駅西・蔵本・本通の市営駐車場に割引あり）が案内されています。自転車・自動二輪の専用駐輪場はなく、周辺の公共駐輪場を利用します。駐車料金は入館料に含みません。",
+  "openingHours": "09:00–18:00 (last admission 17:30); museum shop 09:00–18:00, library 09:00–17:00. Closed Tuesdays (if Tuesday is a national holiday, the next non-holiday weekday), except open daily April 29–May 5, July 21–August 31 and December 29–January 3. Special exhibitions may alter hours; check the official calendar for temporary closures and maintenance dates.",
+  "openingHoursJa": "9:00〜18:00（展示室入館は17:30まで）。ミュージアムショップ9:00〜18:00、ライブラリー9:00〜17:00。休館日は火曜日（祝日の場合は翌非祝日）ですが、4月29日〜5月5日・7月21日〜8月31日・12月29日〜1月3日は無休。特別展で時間が変わる場合があり、臨時休館・メンテナンス休館は公式カレンダーを確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e3%81%94%e5%88%a9%e7%94%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/"
+  },
+  "content": {
+    "en": {
+      "name": "Yamato Museum",
+      "description": "Kure's maritime history museum, built around a 26.3-metre 1/10-scale reconstruction of the battleship Yamato and exhibits on Kure Naval Arsenal, shipbuilding, science and the city's wartime and postwar history.",
+      "highlights": [
+        "Walk around the 26.3-metre 1/10-scale battleship Yamato model in the Yamato Hiroba",
+        "Exhibits on Kure Naval Arsenal, shipbuilding and technology, with large wartime artifacts including a Zero fighter and Kaiten",
+        "Fourth-floor Kure Port observation terrace and outdoor displays of former naval arsenal machinery"
+      ],
+      "notes": "Official hours are 09:00–18:00 (last admission 17:30); the museum shop is 09:00–18:00 and the library 09:00–17:00. Closed Tuesdays (if Tuesday is a national holiday, the next non-holiday weekday), open every day April 29–May 5, July 21–August 31 and December 29–January 3; temporary closures may be announced for disasters or other emergencies, and the opening calendar showed the 2026 renewal reopening and maintenance closures. Permanent exhibition admission for non-Kure residents is ordinary adult (university student and older) ¥1,000, group (20+) ¥800, high school ¥300, elementary/junior high ¥200, preschool free; Kure residents pay ¥500 adult with address verification, and Kure residents/students at city schools have free high school and younger admission. Special exhibitions are priced separately, the combined ticket with Irifuneyama Memorial Museum is non-Kure adult ¥1,050, and a same-day museum ticket includes the Yamato Museum Satellite (the calendar notes the satellite closes December 20, 2026). The museum is in Kure's port area: Kure City's official tourism guide lists about a 5-minute walk from JR Kure Station, while the museum's access page notes a taxi takes about 8 minutes and recommends public transport because on-site parking is limited; nearby city parking lots have a visitor discount, and there is no dedicated bicycle or motorcycle parking. Allow about 60–90 minutes for the main exhibits, or 90 minutes–2 hours at a slower pace.",
+      "parking": "Limited on-site parking; the official access page recommends public transport and notes nearby paid parking (city lots at Kure Station West, Kuramoto and Hondori have a discount posted separately). No dedicated bicycle or motorcycle parking; use nearby public cycle parking. Parking is not included in admission.",
+      "openingHours": "09:00–18:00 (last admission 17:30); museum shop 09:00–18:00, library 09:00–17:00. Closed Tuesdays (if Tuesday is a national holiday, the next non-holiday weekday), except open daily April 29–May 5, July 21–August 31 and December 29–January 3. Special exhibitions may alter hours; check the official calendar for temporary closures and maintenance dates."
+    },
+    "ja": {
+      "name": "大和ミュージアム",
+      "description": "呉の海事歴史科学館。全長26.3mの10分の1戦艦「大和」を中心に、呉海軍工廠と造船・科学技術、戦時から戦後の呉の歩みを紹介します。",
+      "highlights": [
+        "大和ひろばに展示された全長26.3mの10分の1戦艦「大和」",
+        "呉海軍工廠や造船・科学技術の展示と、零戦・回天などの大型資料",
+        "4階の呉港展望テラスと屋外の旧海軍工廠大型旋盤などの展示"
+      ],
+      "notes": "公式の開館時間は9:00〜18:00（展示室入館は17:30まで）、ミュージアムショップは9:00〜18:00、ライブラリーは9:00〜17:00です。休館日は火曜日（祝日の場合は翌非祝日）、4月29日〜5月5日・7月21日〜8月31日・12月29日〜1月3日は無休。災害等による臨時休館があり、開館日カレンダーでは2026年のリニューアル再開とメンテナンス休館が案内されています。常設展の観覧料は呉市外の一般（大学生以上）1,000円、団体（20名以上）800円、高校生300円、小・中学生200円、未就学児無料。呉市民は住所確認のうえ一般500円、呉市在住・在学の高校生以下は無料です。特別展は別料金、入船山記念館との共通券は呉市外一般1,050円、当日の観覧券で大和ミュージアムサテライトも無料（カレンダーではサテライトは2026年12月20日で閉館と案内）。呉市公式観光サイトではJR呉駅から徒歩約5分、博物館のアクセスページではタクシー約8分、館の駐車場は台数が限られるため公共交通機関の利用が勧められています。周辺の市営駐車場には割引があり、自転車・自動二輪の専用駐輪場はありません。見学は主要展示で約60〜90分、じっくり見る場合は90分〜2時間が目安です。",
+      "parking": "館の駐車場は台数に限りがあり、公式アクセスページでは公共交通機関の利用と周辺の有料駐車場（呉駅西・蔵本・本通の市営駐車場に割引あり）が案内されています。自転車・自動二輪の専用駐輪場はなく、周辺の公共駐輪場を利用します。駐車料金は入館料に含みません。",
+      "openingHours": "9:00〜18:00（展示室入館は17:30まで）。ミュージアムショップ9:00〜18:00、ライブラリー9:00〜17:00。休館日は火曜日（祝日の場合は翌非祝日）ですが、4月29日〜5月5日・7月21日〜8月31日・12月29日〜1月3日は無休。特別展で時間が変わる場合があり、臨時休館・メンテナンス休館は公式カレンダーを確認してください。"
+    }
+  },
+  "officialWebsite": "https://yamato-museum.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Kure_Yamato_Museum_2013-08F.JPG/1280px-Kure_Yamato_Museum_2013-08F.JPG",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Kure_Yamato_Museum_2013-08F.JPG/1280px-Kure_Yamato_Museum_2013-08F.JPG",
+  "heroImageSubject": {
+    "en": "Yamato Museum exterior in Kure",
+    "ja": "呉市海事歴史科学館（大和ミュージアム）の外観"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "At by At, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kure_Yamato_Museum_2013-08F.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 2.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Kure City tourism guidance estimates about 60–90 minutes for the main exhibits, and 90 minutes–2 hours for a slower visit; allow 1.5–2.5 hours."
+  },
+  "walkingMin": 60,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Indoor museum with elevators, level routes and an observation terrace; allow about 60 minutes on foot during a 1.5–2.5 hour visit, plus the short walk from JR Kure Station."
+  },
+  "indoorPercent": 95,
+  "comfort": {
+    "heatTolerance": 9,
+    "rainFriendly": 9,
+    "walkingIntensity": 1
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Fully indoor air-conditioned museum with seating, elevators and accessible toilets; good shelter from rain, heat and cold."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 9.2,
+    "couple": 8.8,
+    "summer": 8.6,
+    "winter": 8.8,
+    "rain": 9.3,
+    "food": 7.2,
+    "photography": 9,
+    "relaxation": 8.2,
+    "value": 9,
+    "uniqueness": 9.1,
+    "family": 9,
+    "historyAndCulture": 9.6,
+    "walkability": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.8,
+    "summer": 8.6,
+    "autumn": 8.9,
+    "winter": 8.7
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor museum open year-round; spring and autumn are most comfortable for walking the surrounding Kure waterfront, while the museum itself is a practical rainy-day or winter stop."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 1000,
+      "max": 1000
+    },
+    "scope": "general_entry",
+    "basis": "Official Yamato Museum hours and fees page lists permanent exhibition admission for non-Kure residents at ordinary adult (university student and older) ¥1,000, group (20+) ¥800, high school ¥300, elementary/junior high ¥200, and preschool children free; Kure City residents pay ¥500 adult with address verification, and Kure City high school and younger students are free. Special exhibitions are priced separately for each exhibition, the combined ticket with Irifuneyama Memorial Museum is non-Kure adult ¥1,050, and a same-day museum ticket includes the Yamato Museum Satellite (closing December 20, 2026 per the calendar). Parking is separate and limited. The ordinary adult permanent-exhibition fee is stored; special exhibitions and combined tickets are separate.",
+    "sourceUrls": [
+      "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e3%81%94%e5%88%a9%e7%94%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+      "https://yamato-museum.com/en-lp/",
+      "https://kure-trip.jp/spots/16"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Yamato Museum and Irifuneyama Memorial Museum combined ticket (non-Kure adult)",
+        "price": 1050,
+        "sourceUrl": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e3%81%94%e5%88%a9%e7%94%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/"
+      },
+      {
+        "name": "Special exhibitions (priced separately per exhibition; see official pages)",
+        "sourceUrl": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Kure City's official tourism guide lists Yamato Museum about 5 minutes on foot from JR Kure Station; the museum's official access page also notes a taxi takes about 8 minutes and recommends public transport because on-site parking is limited.",
+    "walkingMinutes": 5,
+    "sourceUrls": [
+      "https://kure-trip.jp/spots/16",
+      "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e4%ba%a4%e9%80%9a%e6%a1%88%e5%86%85%ef%bc%88%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%ef%bc%89/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "jmsdf-kure-museum",
+      "takehara-townscape-preservation-district",
+      "hiroshima-city"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-530: added Yamato Museum in Kure City with official hours, Tuesday/holiday and year-end closures, verified non-Kure adult ¥1,000 permanent-exhibition admission with separate special/combined tickets, 5-minute station walk, limited-parking caveats, and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://yamato-museum.com/",
+        "title": "Yamato Museum official website",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://yamato-museum.com/en-lp/",
+        "title": "Yamato Museum: English visitor guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/",
+        "title": "Yamato Museum: visitor information",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e3%81%94%e5%88%a9%e7%94%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+        "title": "Yamato Museum: hours, closures and admission fees",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e4%ba%a4%e9%80%9a%e6%a1%88%e5%86%85%ef%bc%88%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%ef%bc%89/",
+        "title": "Yamato Museum: access and parking",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/calendar/",
+        "title": "Yamato Museum: opening calendar",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://kure-trip.jp/spots/16",
+        "title": "Kure City official tourism site: Yamato Museum",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%91%89%E5%B8%82%E6%B5%B7%E4%BA%8B%E6%AD%B4%E5%8F%B2%E7%A7%91%E5%AD%A6%E9%A4%A8",
+        "title": "Japanese Wikipedia: 呉市海事歴史科学館",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Kure_Yamato_Museum_2013-08F.JPG",
+        "title": "Wikimedia Commons: Kure Yamato Museum 2013-08F",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%91%89%E5%B8%82%E5%AE%9D%E7%94%BA5-20",
+        "title": "GSI address search: 広島県呉市宝町5-20",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=34.241136&mlon=132.555806#map=17/34.241136/132.555806",
+        "title": "OpenStreetMap coordinates: 34.241136, 132.555806",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://yamato-museum.com/",
+          "title": "Yamato Museum official website",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://yamato-museum.com/en-lp/",
+          "title": "Yamato Museum: English visitor guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://kure-trip.jp/spots/16",
+          "title": "Kure City official tourism site: Yamato Museum",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e3%81%94%e5%88%a9%e7%94%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+          "title": "Yamato Museum: hours, closures and admission fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e4%ba%a4%e9%80%9a%e6%a1%88%e5%86%85%ef%bc%88%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%ef%bc%89/",
+          "title": "Yamato Museum: access and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/calendar/",
+          "title": "Yamato Museum: opening calendar",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://kure-trip.jp/spots/16",
+          "title": "Kure City official tourism site: Yamato Museum",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://yamato-museum.com/en-lp/",
+          "title": "Yamato Museum: English visitor guide",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e3%81%94%e5%88%a9%e7%94%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+          "title": "Yamato Museum: hours, closures and admission fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/calendar/",
+          "title": "Yamato Museum: opening calendar",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e3%81%94%e5%88%a9%e7%94%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+          "title": "Yamato Museum: hours, closures and admission fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://yamato-museum.com/en-lp/",
+          "title": "Yamato Museum: English visitor guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://kure-trip.jp/spots/16",
+          "title": "Kure City official tourism site: Yamato Museum",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%91%89%E5%B8%82%E5%AE%9D%E7%94%BA5-20",
+          "title": "GSI address search: 広島県呉市宝町5-20",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=34.241136&mlon=132.555806#map=17/34.241136/132.555806",
+          "title": "OpenStreetMap coordinates: 34.241136, 132.555806",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e4%ba%a4%e9%80%9a%e6%a1%88%e5%86%85%ef%bc%88%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%ef%bc%89/",
+          "title": "Yamato Museum: access and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://kure-trip.jp/spots/16",
+          "title": "Kure City official tourism site: Yamato Museum",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 8.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-7\",\"richness\":\"categories-7\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

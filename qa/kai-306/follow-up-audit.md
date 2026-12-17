@@ -2500,3 +2500,127 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### suzuka-circuit-park
 
 - Changed paths: `openingHoursMetadata.closureNotice`, `editorial.changeSummary`.
+
+## 34. KAI-530 add Onomichi, Kure and Takehara places
+
+- Date: 2026-12-17.
+- Reason: Add the six Hiroshima candidates (Senkoji Temple Onomichi and Onomichi City Museum of Art in Onomichi City; a named Onomichi Port/Onomichi Station Front Shimanami cycling segment using the rental terminal; Yamato Museum and JMSDF Kure Museum in Kure City; and Takehara Townscape Preservation District in Takehara City), repair and feature valid same-municipality sights under the existing Onomichi City hub, keep Kure/Takehara/cycling segment records scoped without fabricating new city hubs or duplicate Shimanami routes, preserve existing IDs/URLs/content and broad park records, and repair same-prefecture nearby links in the Hiroshima cluster while removing stale cross-prefecture template nearby links.
+- Related PR: KAI-530 (Local work).
+- Canonical SHA-256: `64cc80ef1965` → `9dd98aab979d`.
+- Revert: no.
+
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Innoshima_Bridge_from_Innoshima_Bridge_Memorial_Park.jpg](https://commons.wikimedia.org/wiki/File:Innoshima_Bridge_from_Innoshima_Bridge_Memorial_Park.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:JMSDF-KureMuseum.jpg](https://commons.wikimedia.org/wiki/File:JMSDF-KureMuseum.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Kure_Yamato_Museum_2013-08F.JPG](https://commons.wikimedia.org/wiki/File:Kure_Yamato_Museum_2013-08F.JPG).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Onomichi_City_Museum_of_Art01s3200.jpg](https://commons.wikimedia.org/wiki/File:Onomichi_City_Museum_of_Art01s3200.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Senkoji_Onomichi16s3872.jpg](https://commons.wikimedia.org/wiki/File:Senkoji_Onomichi16s3872.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Taketsuru_house_Takehara.jpg](https://commons.wikimedia.org/wiki/File:Taketsuru_house_Takehara.jpg).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E5%8D%83%E5%85%89%E5%AF%BA_(%E5%B0%BE%E9%81%93%E5%B8%82)](<https://ja.wikipedia.org/wiki/%E5%8D%83%E5%85%89%E5%AF%BA_(%E5%B0%BE%E9%81%93%E5%B8%82)>).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E5%91%89%E5%B8%82%E6%B5%B7%E4%BA%8B%E6%AD%B4%E5%8F%B2%E7%A7%91%E5%AD%A6%E9%A4%A8](https://ja.wikipedia.org/wiki/%E5%91%89%E5%B8%82%E6%B5%B7%E4%BA%8B%E6%AD%B4%E5%8F%B2%E7%A7%91%E5%AD%A6%E9%A4%A8).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E5%B0%BE%E9%81%93%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8](https://ja.wikipedia.org/wiki/%E5%B0%BE%E9%81%93%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E6%B5%B7%E4%B8%8A%E8%87%AA%E8%A1%9B%E9%9A%8A%E5%91%89%E5%8F%B2%E6%96%99%E9%A4%A8](https://ja.wikipedia.org/wiki/%E6%B5%B7%E4%B8%8A%E8%87%AA%E8%A1%9B%E9%9A%8A%E5%91%89%E5%8F%B2%E6%96%99%E9%A4%A8).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%8E%9F%E5%B8%82](https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%8E%9F%E5%B8%82).
+- Source (2026-12-17): [https://kure-trip.jp/spots/15](https://kure-trip.jp/spots/15).
+- Source (2026-12-17): [https://kure-trip.jp/spots/16](https://kure-trip.jp/spots/16).
+- Source (2026-12-17): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%91%89%E5%B8%82%E5%AE%9D%E7%94%BA5-20](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%91%89%E5%B8%82%E5%AE%9D%E7%94%BA5-20).
+- Source (2026-12-17): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%91%89%E5%B8%82%E5%AE%9D%E7%94%BA5-32](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%91%89%E5%B8%82%E5%AE%9D%E7%94%BA5-32).
+- Source (2026-12-17): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%B0%BE%E9%81%93%E5%B8%82%E6%9D%B1%E5%9C%9F%E5%A0%82%E7%94%BA15-1](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%B0%BE%E9%81%93%E5%B8%82%E6%9D%B1%E5%9C%9F%E5%A0%82%E7%94%BA15-1).
+- Source (2026-12-17): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%B0%BE%E9%81%93%E5%B8%82%E6%9D%B1%E5%BE%A1%E6%89%80%E7%94%BA1-10](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%B0%BE%E9%81%93%E5%B8%82%E6%9D%B1%E5%BE%A1%E6%89%80%E7%94%BA1-10).
+- Source (2026-12-17): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%B0%BE%E9%81%93%E5%B8%82%E8%A5%BF%E5%9C%9F%E5%A0%82%E7%94%BA17-19](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%B0%BE%E9%81%93%E5%B8%82%E8%A5%BF%E5%9C%9F%E5%A0%82%E7%94%BA17-19).
+- Source (2026-12-17): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E7%AB%B9%E5%8E%9F%E5%B8%82%E6%9C%AC%E7%94%BA3%E4%B8%81%E7%9B%AE](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E7%AB%B9%E5%8E%9F%E5%B8%82%E6%9C%AC%E7%94%BA3%E4%B8%81%E7%9B%AE).
+- Source (2026-12-17): [https://mt-senkoji-rw.jp/](https://mt-senkoji-rw.jp/).
+- Source (2026-12-17): [https://mt-senkoji-rw.jp/access/](https://mt-senkoji-rw.jp/access/).
+- Source (2026-12-17): [https://mt-senkoji-rw.jp/fare/](https://mt-senkoji-rw.jp/fare/).
+- Source (2026-12-17): [https://mt-senkoji-rw.jp/fare/service/](https://mt-senkoji-rw.jp/fare/service/).
+- Source (2026-12-17): [https://mt-senkoji-rw.jp/news/mente-info12/](https://mt-senkoji-rw.jp/news/mente-info12/).
+- Source (2026-12-17): [https://mt-senkoji-rw.jp/schedule/](https://mt-senkoji-rw.jp/schedule/).
+- Source (2026-12-17): [https://shimanami-cycle.or.jp/rental/](https://shimanami-cycle.or.jp/rental/).
+- Source (2026-12-17): [https://shimanami-cycle.or.jp/rental/202611/9874](https://shimanami-cycle.or.jp/rental/202611/9874).
+- Source (2026-12-17): [https://shimanami-cycle.or.jp/rental/course/](https://shimanami-cycle.or.jp/rental/course/).
+- Source (2026-12-17): [https://shimanami-cycle.or.jp/rental/question/](https://shimanami-cycle.or.jp/rental/question/).
+- Source (2026-12-17): [https://shimanami-cycle.or.jp/rental/rental/](https://shimanami-cycle.or.jp/rental/rental/).
+- Source (2026-12-17): [https://shimanami-cycle.or.jp/rental/terminal/](https://shimanami-cycle.or.jp/rental/terminal/).
+- Source (2026-12-17): [https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1267.html](https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1267.html).
+- Source (2026-12-17): [https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1296.html](https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1296.html).
+- Source (2026-12-17): [https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html](https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html).
+- Source (2026-12-17): [https://www.city.onomichi.hiroshima.jp/site/onomichikanko/59215.html](https://www.city.onomichi.hiroshima.jp/site/onomichikanko/59215.html).
+- Source (2026-12-17): [https://www.city.onomichi.hiroshima.jp/soshiki/32/65681.html](https://www.city.onomichi.hiroshima.jp/soshiki/32/65681.html).
+- Source (2026-12-17): [https://www.city.onomichi.hiroshima.jp/uploaded/attachment/54618.pdf](https://www.city.onomichi.hiroshima.jp/uploaded/attachment/54618.pdf).
+- Source (2026-12-17): [https://www.jb-honshi.co.jp/shimanamicycling/bridge/](https://www.jb-honshi.co.jp/shimanamicycling/bridge/).
+- Source (2026-12-17): [https://www.jb-honshi.co.jp/shimanamicycling/howto/index02.html](https://www.jb-honshi.co.jp/shimanamicycling/howto/index02.html).
+- Source (2026-12-17): [https://www.jmsdf-kure-museum.go.jp/](https://www.jmsdf-kure-museum.go.jp/).
+- Source (2026-12-17): [https://www.jmsdf-kure-museum.go.jp/en](https://www.jmsdf-kure-museum.go.jp/en).
+- Source (2026-12-17): [https://www.jmsdf-kure-museum.go.jp/exhibition/](https://www.jmsdf-kure-museum.go.jp/exhibition/).
+- Source (2026-12-17): [https://www.jmsdf-kure-museum.go.jp/guide](https://www.jmsdf-kure-museum.go.jp/guide).
+- Source (2026-12-17): [https://www.jmsdf-kure-museum.go.jp/whatsnew/12%e6%9c%88%e4%bc%91%e9%a4%a8%e6%97%a5%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-7/](https://www.jmsdf-kure-museum.go.jp/whatsnew/12%e6%9c%88%e4%bc%91%e9%a4%a8%e6%97%a5%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-7/).
+- Source (2026-12-17): [https://www.onomichi-museum.jp/](https://www.onomichi-museum.jp/).
+- Source (2026-12-17): [https://www.onomichi-museum.jp/exhibition/now.html](https://www.onomichi-museum.jp/exhibition/now.html).
+- Source (2026-12-17): [https://www.onomichi-museum.jp/guide/](https://www.onomichi-museum.jp/guide/).
+- Source (2026-12-17): [https://www.onomichi-museum.jp/guide/info.html](https://www.onomichi-museum.jp/guide/info.html).
+- Source (2026-12-17): [https://www.onomichi-museum.jp/guide/ticket.html](https://www.onomichi-museum.jp/guide/ticket.html).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=34.241136&mlon=132.555806#map=17/34.241136/132.555806](https://www.openstreetmap.org/?mlat=34.241136&mlon=132.555806#map=17/34.241136/132.555806).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=34.242222&mlon=132.555389#map=17/34.242222/132.555389](https://www.openstreetmap.org/?mlat=34.242222&mlon=132.555389#map=17/34.242222/132.555389).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=34.346983&mlon=132.910302#map=17/34.346983/132.910302](https://www.openstreetmap.org/?mlat=34.346983&mlon=132.910302#map=17/34.346983/132.910302).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=34.404297&mlon=133.192886#map=17/34.404297/133.192886](https://www.openstreetmap.org/?mlat=34.404297&mlon=133.192886#map=17/34.404297/133.192886).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=34.409912&mlon=133.19577#map=17/34.409912/133.19577](https://www.openstreetmap.org/?mlat=34.409912&mlon=133.19577#map=17/34.409912/133.19577).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=34.410305&mlon=133.1987#map=17/34.410305/133.1987](https://www.openstreetmap.org/?mlat=34.410305&mlon=133.1987#map=17/34.410305/133.1987).
+- Source (2026-12-17): [https://www.senkouji.jp/](https://www.senkouji.jp/).
+- Source (2026-12-17): [https://www.senkouji.jp/access/](https://www.senkouji.jp/access/).
+- Source (2026-12-17): [https://www.senkouji.jp/faq/](https://www.senkouji.jp/faq/).
+- Source (2026-12-17): [https://www.senkouji.jp/history/](https://www.senkouji.jp/history/).
+- Source (2026-12-17): [https://www.takeharakankou.jp/access/parking/](https://www.takeharakankou.jp/access/parking/).
+- Source (2026-12-17): [https://www.takeharakankou.jp/access/shinai/](https://www.takeharakankou.jp/access/shinai/).
+- Source (2026-12-17): [https://www.takeharakankou.jp/beginner/historic-district/](https://www.takeharakankou.jp/beginner/historic-district/).
+- Source (2026-12-17): [https://www.takeharakankou.jp/en/spot/14635/](https://www.takeharakankou.jp/en/spot/14635/).
+- Source (2026-12-17): [https://www.takeharakankou.jp/spot/7471/](https://www.takeharakankou.jp/spot/7471/).
+- Source (2026-12-17): [https://www.takeharakankou.jp/spot/7514/](https://www.takeharakankou.jp/spot/7514/).
+- Source (2026-12-17): [https://www.takeharakankou.jp/spot/7545/](https://www.takeharakankou.jp/spot/7545/).
+- Source (2026-12-17): [https://www.takeharakankou.jp/spot/7554/](https://www.takeharakankou.jp/spot/7554/).
+- Source (2026-12-17): [https://www.takeharakankou.jp/spot/7559/](https://www.takeharakankou.jp/spot/7559/).
+- Source (2026-12-17): [https://www.takeharakankou.jp/spot/7675/](https://www.takeharakankou.jp/spot/7675/).
+- Source (2026-12-17): [https://yamato-museum.com/](https://yamato-museum.com/).
+- Source (2026-12-17): [https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/](https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/).
+- Source (2026-12-17): [https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e3%81%94%e5%88%a9%e7%94%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/](https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e3%81%94%e5%88%a9%e7%94%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/).
+- Source (2026-12-17): [https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e4%ba%a4%e9%80%9a%e6%a1%88%e5%86%85%ef%bc%88%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%ef%bc%89/](https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e4%ba%a4%e9%80%9a%e6%a1%88%e5%86%85%ef%bc%88%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%ef%bc%89/).
+- Source (2026-12-17): [https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/calendar/](https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/calendar/).
+- Source (2026-12-17): [https://yamato-museum.com/en-lp/](https://yamato-museum.com/en-lp/).
+
+### hatsukaichi-city
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### hiroshima-city
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### onomichi-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `durationMetadata.basis`.
+
+### fukuyama-castle
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### senkoji-temple-onomichi
+
+- Changed paths: `(whole destination record)`.
+
+### onomichi-city-museum-art
+
+- Changed paths: `(whole destination record)`.
+
+### onomichi-port-shimanami-cycling-segment
+
+- Changed paths: `(whole destination record)`.
+
+### yamato-museum
+
+- Changed paths: `(whole destination record)`.
+
+### jmsdf-kure-museum
+
+- Changed paths: `(whole destination record)`.
+
+### takehara-townscape-preservation-district
+
+- Changed paths: `(whole destination record)`.

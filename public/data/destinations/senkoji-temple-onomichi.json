@@ -1,0 +1,515 @@
+{
+  "id": "senkoji-temple-onomichi",
+  "name": "Senkoji Temple Onomichi",
+  "nameJa": "千光寺",
+  "aliases": [
+    "千光寺",
+    "せんこうじ",
+    "尾道 千光寺",
+    "尾道大宝山 千光寺",
+    "Senkoji Temple",
+    "Senkō-ji Temple",
+    "Senkoji Temple Onomichi",
+    "Onomichi Senkoji"
+  ],
+  "prefecture": "Hiroshima",
+  "region": "Chugoku",
+  "kind": "temple",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Hiroshima:onomichi",
+  "coordinates": {
+    "lat": 34.410305,
+    "lng": 133.1987
+  },
+  "categories": [
+    "Temple",
+    "Sacred Site",
+    "Heritage",
+    "History",
+    "Culture",
+    "Viewpoint",
+    "Walking"
+  ],
+  "tags": [
+    "Senkoji Temple",
+    "千光寺",
+    "Onomichi",
+    "尾道",
+    "Hiroshima",
+    "広島",
+    "Temple",
+    "寺院",
+    "Sacred Site",
+    "聖地",
+    "Heritage",
+    "遺産",
+    "History",
+    "歴史",
+    "Culture",
+    "文化",
+    "Viewpoint",
+    "展望",
+    "Seto Inland Sea",
+    "瀬戸内海",
+    "Ropeway",
+    "ロープウェイ"
+  ],
+  "description": "Historic Shingon temple on the wooded hillside of Mt. Senkoji above Onomichi, known for its red main hall, cliffside temple walk and wide views over Onomichi Channel and the Seto Inland Sea.",
+  "highlights": [
+    "Red main hall (Akado) and hillside temple halls with views over Onomichi Channel",
+    "Ropeway to the summit station, then a short walk along the literature path to the temple",
+    "Steep stone steps and walking paths; combine with Senkoji Park and the Onomichi City Museum of Art"
+  ],
+  "notes": "Senkoji is an open Shingon temple on the slope of Mt. Senkoji (about 140 m) in Onomichi; its official site gives worship hours 09:00–17:00 and records Kukai's founding in 806, with the red main hall rebuilt in 1686. There is no general admission ticket at the temple; goshuin stamps (納経料 ¥500 from April 1, 2026), prayers, amulets and other temple services are separate. The grounds are on a steep hillside: the temple FAQ says the walk down the stone steps to the foot takes about 10 minutes and a path via the summit station or observatory takes about 10–12 minutes (about 5 minutes more uphill); official notices describe roughly 15–30 minutes to climb from the foot depending on the route or notice. Senkoji Park is open 24 hours and the PEAK observation deck's elevator runs 09:00–17:15, but the temple is closed outside worship hours (New Year has special hours; the 2026 notice lists December 31 22:00–January 1 02:00, January 1 07:00–17:00 and January 2 onward 09:00–17:00). The Mt. Senkoji Ropeway (adult one-way ¥500 / round trip ¥700; every 15 minutes, normally 09:00–17:15; about 3–5 minutes one way) is a separate optional paid option; the ropeway is suspended December 7–25, 2026 for annual inspection, and has annual December maintenance. The temple has no parking and no toilet; use the paid Senkoji Park parking (standard car ¥800, ¥1,000 on weekends/holidays, 63 permanent spaces) or summit facilities, with a 5–10 minute steep walk from the parking area. City bus from JR Onomichi Station to Nagae-guchi takes about 3 minutes, then the ropeway; the ropeway foot station is about 15 minutes on foot from JR Onomichi Station. Check official notices for crowds, traffic restrictions and maintenance.",
+  "notesJa": "千光寺は標高約140mの千光寺山の中腹にある開かれた真言宗の寺院で、公式サイトの拝観時間は9:00〜17:00、大同元年（806年）弘法大師開基と伝え、赤い本堂は貞享3年（1686年）の再建です。通常の拝観料はなく、御朱印の納経料（2026年4月1日から500円）、祈祷、お守りなどは別です。境内は急な坂と石段があり、公式FAQでは石段を下って麓まで約10分、ロープウェイ山頂駅・展望台から文学のこみち経由で約10分（美術館脇の坂道は約12分、登りはさらに約5分）と案内されています。公式のお知らせでは麓からの登山を約15〜30分としている場合があり、経路や表示により差があります。千光寺公園は24時間開放、展望台PEAKのエレベーターは9:00〜17:15ですが、寺院自体は拝観時間外は閉門します（初詣は特別時間で、2026年のお知らせでは12月31日22:00〜1月1日2:00、1月1日7:00〜17:00、1月2日以降9:00〜17:00）。千光寺山ロープウェイ（大人片道500円・往復700円、15分間隔、通常9:00〜17:15、乗車約3〜5分）は別料金の任意手段で、2026年12月7日〜25日は年次点検のため運休、毎年12月に点検があります。寺に駐車場・トイレはなく、千光寺公園駐車場（普通車800円、土日祝1,000円、常設63台）から徒歩約5〜10分の急な坂道です。JR尾道駅から市営バスで長江口まで約3分、そこからロープウェイが案内されています。混雑や交通規制、点検は公式のお知らせを確認してください。",
+  "parking": "No temple parking. Paid Senkoji Park parking: standard car ¥800 per day (¥1,000 weekends/holidays), motorcycle over 125cc ¥400, up to 125cc ¥200, microbus ¥2,000 per day, large bus ¥3,000 per day; about 63 permanent car spaces plus temporary spaces. The walk from the parking area to the temple is steep and takes about 5–10 minutes.",
+  "parkingJa": "寺専用の駐車場はありません。千光寺公園駐車場は有料で、普通車800円（土日祝1,000円）、125cc超バイク400円、125cc以下200円、マイクロバス2,000円・大型バス3,000円（1日）、常設63台のほか臨時駐車場があります。駐車場から千光寺までは急な坂を徒歩約5〜10分です。",
+  "openingHours": "Temple worship 09:00–17:00 daily; Senkoji Park grounds and PEAK observation deck are open 24 hours (PEAK elevator 09:00–17:15). Ropeway normally 09:00–17:15 every 15 minutes, with extended service on posted dates; annual maintenance suspension December 7–25, 2026. New Year worship hours differ; check official notices for temporary changes.",
+  "openingHoursJa": "寺院の拝観は毎日9:00〜17:00。千光寺公園と展望台PEAKは24時間開放（PEAKのエレベーターは9:00〜17:15）。ロープウェイは通常9:00〜17:15、15分間隔で、延長運行日あり。2026年12月7日〜25日は年次点検で運休。初詣時間は別で、臨時変更は公式のお知らせを確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.senkouji.jp/faq/"
+  },
+  "content": {
+    "en": {
+      "name": "Senkoji Temple Onomichi",
+      "description": "Historic Shingon temple on the wooded hillside of Mt. Senkoji above Onomichi, known for its red main hall, cliffside temple walk and wide views over Onomichi Channel and the Seto Inland Sea.",
+      "highlights": [
+        "Red main hall (Akado) and hillside temple halls with views over Onomichi Channel",
+        "Ropeway to the summit station, then a short walk along the literature path to the temple",
+        "Steep stone steps and walking paths; combine with Senkoji Park and the Onomichi City Museum of Art"
+      ],
+      "notes": "Senkoji is an open Shingon temple on the slope of Mt. Senkoji (about 140 m) in Onomichi; its official site gives worship hours 09:00–17:00 and records Kukai's founding in 806, with the red main hall rebuilt in 1686. There is no general admission ticket at the temple; goshuin stamps (納経料 ¥500 from April 1, 2026), prayers, amulets and other temple services are separate. The grounds are on a steep hillside: the temple FAQ says the walk down the stone steps to the foot takes about 10 minutes and a path via the summit station or observatory takes about 10–12 minutes (about 5 minutes more uphill); official notices describe roughly 15–30 minutes to climb from the foot depending on the route or notice. Senkoji Park is open 24 hours and the PEAK observation deck's elevator runs 09:00–17:15, but the temple is closed outside worship hours (New Year has special hours; the 2026 notice lists December 31 22:00–January 1 02:00, January 1 07:00–17:00 and January 2 onward 09:00–17:00). The Mt. Senkoji Ropeway (adult one-way ¥500 / round trip ¥700; every 15 minutes, normally 09:00–17:15; about 3–5 minutes one way) is a separate optional paid option; the ropeway is suspended December 7–25, 2026 for annual inspection, and has annual December maintenance. The temple has no parking and no toilet; use the paid Senkoji Park parking (standard car ¥800, ¥1,000 on weekends/holidays, 63 permanent spaces) or summit facilities, with a 5–10 minute steep walk from the parking area. City bus from JR Onomichi Station to Nagae-guchi takes about 3 minutes, then the ropeway; the ropeway foot station is about 15 minutes on foot from JR Onomichi Station. Check official notices for crowds, traffic restrictions and maintenance.",
+      "parking": "No temple parking. Paid Senkoji Park parking: standard car ¥800 per day (¥1,000 weekends/holidays), motorcycle over 125cc ¥400, up to 125cc ¥200, microbus ¥2,000 per day, large bus ¥3,000 per day; about 63 permanent car spaces plus temporary spaces. The walk from the parking area to the temple is steep and takes about 5–10 minutes.",
+      "openingHours": "Temple worship 09:00–17:00 daily; Senkoji Park grounds and PEAK observation deck are open 24 hours (PEAK elevator 09:00–17:15). Ropeway normally 09:00–17:15 every 15 minutes, with extended service on posted dates; annual maintenance suspension December 7–25, 2026. New Year worship hours differ; check official notices for temporary changes."
+    },
+    "ja": {
+      "name": "千光寺",
+      "description": "尾道の千光寺山の中腹に建つ真言宗の古刹。赤い本堂と岩場の参道で知られ、尾道水道と瀬戸内海の島々を見渡す眺めが魅力です。",
+      "highlights": [
+        "赤い本堂（赤堂）と山腹の堂宇から尾道水道を一望",
+        "ロープウェイ山頂駅から文学のこみちを経て徒歩約5分",
+        "急な石段と坂道。千光寺公園や尾道市立美術館とあわせて散策"
+      ],
+      "notes": "千光寺は標高約140mの千光寺山の中腹にある開かれた真言宗の寺院で、公式サイトの拝観時間は9:00〜17:00、大同元年（806年）弘法大師開基と伝え、赤い本堂は貞享3年（1686年）の再建です。通常の拝観料はなく、御朱印の納経料（2026年4月1日から500円）、祈祷、お守りなどは別です。境内は急な坂と石段があり、公式FAQでは石段を下って麓まで約10分、ロープウェイ山頂駅・展望台から文学のこみち経由で約10分（美術館脇の坂道は約12分、登りはさらに約5分）と案内されています。公式のお知らせでは麓からの登山を約15〜30分としている場合があり、経路や表示により差があります。千光寺公園は24時間開放、展望台PEAKのエレベーターは9:00〜17:15ですが、寺院自体は拝観時間外は閉門します（初詣は特別時間で、2026年のお知らせでは12月31日22:00〜1月1日2:00、1月1日7:00〜17:00、1月2日以降9:00〜17:00）。千光寺山ロープウェイ（大人片道500円・往復700円、15分間隔、通常9:00〜17:15、乗車約3〜5分）は別料金の任意手段で、2026年12月7日〜25日は年次点検のため運休、毎年12月に点検があります。寺に駐車場・トイレはなく、千光寺公園駐車場（普通車800円、土日祝1,000円、常設63台）から徒歩約5〜10分の急な坂道です。JR尾道駅から市営バスで長江口まで約3分、そこからロープウェイが案内されています。混雑や交通規制、点検は公式のお知らせを確認してください。",
+      "parking": "寺専用の駐車場はありません。千光寺公園駐車場は有料で、普通車800円（土日祝1,000円）、125cc超バイク400円、125cc以下200円、マイクロバス2,000円・大型バス3,000円（1日）、常設63台のほか臨時駐車場があります。駐車場から千光寺までは急な坂を徒歩約5〜10分です。",
+      "openingHours": "寺院の拝観は毎日9:00〜17:00。千光寺公園と展望台PEAKは24時間開放（PEAKのエレベーターは9:00〜17:15）。ロープウェイは通常9:00〜17:15、15分間隔で、延長運行日あり。2026年12月7日〜25日は年次点検で運休。初詣時間は別で、臨時変更は公式のお知らせを確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.senkouji.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Senkoji_Onomichi16s3872.jpg/1280px-Senkoji_Onomichi16s3872.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Senkoji_Onomichi16s3872.jpg/1280px-Senkoji_Onomichi16s3872.jpg",
+  "heroImageSubject": {
+    "en": "Red main hall of Senkoji Temple on the hillside in Onomichi",
+    "ja": "尾道・千光寺の赤い本堂"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "attribution": "663highland, CC BY 2.5, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senkoji_Onomichi16s3872.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Official ropeway guidance suggests about 60–90 minutes for the ropeway, observatory and temple walk; allow 1.5–3 hours to explore the temple halls, grounds and nearby park on foot."
+  },
+  "walkingMin": 90,
+  "walkingIntensity": "high",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Hillside temple with stone steps and steep slopes; allow about 90 minutes on foot during the visit. From the ropeway summit station it is about 5 minutes to the temple; from the foot, official notices cite roughly 15–30 minutes uphill and the temple FAQ about 10 minutes down to the foot."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 4,
+    "walkingIntensity": 7
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Open hillside temple grounds with limited shelter, steep slopes and stone steps; rain makes paths slippery, summer is hot and humid, and winter can be cold and windy."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 9,
+    "couple": 8.8,
+    "summer": 8.2,
+    "winter": 8.2,
+    "rain": 5.8,
+    "food": 6.8,
+    "photography": 9.6,
+    "relaxation": 8.8,
+    "value": 9.4,
+    "uniqueness": 9.2,
+    "family": 8,
+    "historyAndCulture": 9.3,
+    "walkability": 7.4,
+    "nature": 8.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.2,
+    "summer": 8.2,
+    "autumn": 9.2,
+    "winter": 8
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Cherry blossoms and fresh green in spring and maple foliage in autumn are the scenic peaks; the temple is visitable year-round, while summer is hot and humid and hillside paths can be slippery in rain."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Senkoji Temple site lists worship hours 09:00–17:00 and no general admission fee; the temple is an open worship site, so there is no single admission ticket. Optional paid components are separate: Mt. Senkoji Ropeway adult ¥500 one-way / ¥700 round trip (normally 09:00–17:15, suspended December 7–25, 2026 for annual inspection), Senkoji Park parking standard car ¥800 (¥1,000 weekends/holidays), published goshuin stamp fee ¥500 from April 1, 2026, and prayers or amulets. The temple itself is free to visit; grounds are hillside with steep steps and no toilet.",
+    "sourceUrls": [
+      "https://www.senkouji.jp/",
+      "https://www.senkouji.jp/faq/",
+      "https://mt-senkoji-rw.jp/fare/",
+      "https://mt-senkoji-rw.jp/fare/service/",
+      "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Mt. Senkoji Ropeway (adult one-way; round trip ¥700; normally 09:00–17:15; suspended December 7–25, 2026 for annual inspection)",
+        "price": 500,
+        "sourceUrl": "https://mt-senkoji-rw.jp/fare/"
+      },
+      {
+        "name": "Senkoji Park parking (standard car per day; ¥1,000 on weekends and holidays)",
+        "price": 800,
+        "sourceUrl": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html"
+      },
+      {
+        "name": "Goshuin stamp (納経料; ¥500 from April 1, 2026)",
+        "price": 500,
+        "sourceUrl": "https://www.senkouji.jp/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Official Senkoji and ropeway access pages direct visitors from JR Onomichi Station by city bus about 3 minutes to Nagae-guchi, then Mt. Senkoji Ropeway about 3 minutes to the summit station and about 5 minutes on foot to the temple, or about 15 minutes on foot from JR Onomichi Station to the ropeway foot station followed by a steep hillside climb (official notices cite roughly 15–30 minutes from the foot and the temple FAQ about 10 minutes down the stone steps). The ropeway is optional and its adult fare is verified, but no single verified fare covers the complete required station-to-temple access, and walking involves steep slopes and steps; local transport cost is therefore unavailable rather than assumed zero. No temple parking or toilet."
+  },
+  "relationships": {
+    "parentDestinationId": "onomichi-city",
+    "nearbyDestinationIds": [
+      "onomichi-city",
+      "onomichi-city-museum-art",
+      "onomichi-port-shimanami-cycling-segment"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-530: added Senkoji Temple Onomichi with official worship hours, open-temple not_applicable admission with separate ropeway/parking/goshuin options, steep hillside access and December 2026 ropeway suspension caveats, and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.senkouji.jp/",
+        "title": "Senkoji Temple official website",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.senkouji.jp/history/",
+        "title": "Senkoji Temple: history",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.senkouji.jp/access/",
+        "title": "Senkoji Temple: access and parking",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.senkouji.jp/faq/",
+        "title": "Senkoji Temple: visitor FAQ",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://mt-senkoji-rw.jp/",
+        "title": "Mt. Senkoji Ropeway official website",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://mt-senkoji-rw.jp/fare/",
+        "title": "Mt. Senkoji Ropeway: fares",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://mt-senkoji-rw.jp/fare/service/",
+        "title": "Mt. Senkoji Ropeway: operating hours",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://mt-senkoji-rw.jp/access/",
+        "title": "Mt. Senkoji Ropeway: access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://mt-senkoji-rw.jp/schedule/",
+        "title": "Mt. Senkoji Ropeway: annual schedule",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://mt-senkoji-rw.jp/news/mente-info12/",
+        "title": "Mt. Senkoji Ropeway: annual inspection suspension December 7–25, 2026",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html",
+        "title": "Onomichi City: Senkoji Park",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E5%85%89%E5%AF%BA_(%E5%B0%BE%E9%81%93%E5%B8%82)",
+        "title": "Japanese Wikipedia: 千光寺 (尾道市)",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Senkoji_Onomichi16s3872.jpg",
+        "title": "Wikimedia Commons: Senkoji Onomichi16s3872",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%B0%BE%E9%81%93%E5%B8%82%E6%9D%B1%E5%9C%9F%E5%A0%82%E7%94%BA15-1",
+        "title": "GSI address search: 広島県尾道市東土堂町15-1",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=34.410305&mlon=133.1987#map=17/34.410305/133.1987",
+        "title": "OpenStreetMap coordinates: 34.410305, 133.1987",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.senkouji.jp/",
+          "title": "Senkoji Temple official website",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html",
+          "title": "Onomichi City: Senkoji Park",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.senkouji.jp/",
+          "title": "Senkoji Temple official website",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.senkouji.jp/faq/",
+          "title": "Senkoji Temple: visitor FAQ",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.senkouji.jp/access/",
+          "title": "Senkoji Temple: access and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mt-senkoji-rw.jp/fare/",
+          "title": "Mt. Senkoji Ropeway: fares",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mt-senkoji-rw.jp/fare/service/",
+          "title": "Mt. Senkoji Ropeway: operating hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mt-senkoji-rw.jp/news/mente-info12/",
+          "title": "Mt. Senkoji Ropeway: annual inspection suspension December 7–25, 2026",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html",
+          "title": "Onomichi City: Senkoji Park",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.senkouji.jp/faq/",
+          "title": "Senkoji Temple: visitor FAQ",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mt-senkoji-rw.jp/fare/service/",
+          "title": "Mt. Senkoji Ropeway: operating hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mt-senkoji-rw.jp/news/mente-info12/",
+          "title": "Mt. Senkoji Ropeway: annual inspection suspension December 7–25, 2026",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html",
+          "title": "Onomichi City: Senkoji Park",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.senkouji.jp/",
+          "title": "Senkoji Temple official website",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.senkouji.jp/faq/",
+          "title": "Senkoji Temple: visitor FAQ",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mt-senkoji-rw.jp/fare/",
+          "title": "Mt. Senkoji Ropeway: fares",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html",
+          "title": "Onomichi City: Senkoji Park",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%B0%BE%E9%81%93%E5%B8%82%E6%9D%B1%E5%9C%9F%E5%A0%82%E7%94%BA15-1",
+          "title": "GSI address search: 広島県尾道市東土堂町15-1",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=34.410305&mlon=133.1987#map=17/34.410305/133.1987",
+          "title": "OpenStreetMap coordinates: 34.410305, 133.1987",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.senkouji.jp/access/",
+          "title": "Senkoji Temple: access and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.senkouji.jp/faq/",
+          "title": "Senkoji Temple: visitor FAQ",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mt-senkoji-rw.jp/fare/",
+          "title": "Mt. Senkoji Ropeway: fares",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mt-senkoji-rw.jp/fare/service/",
+          "title": "Mt. Senkoji Ropeway: operating hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html",
+          "title": "Onomichi City: Senkoji Park",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-7\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}
