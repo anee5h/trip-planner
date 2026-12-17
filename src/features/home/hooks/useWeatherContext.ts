@@ -76,12 +76,16 @@ export function useWeatherContext(
     pendingActiveTabRef.current = nextTabId;
     if (!nextTabId.startsWith("custom_")) {
       pendingCustomDateRef.current = null;
+      selectionRef.current = { ...selectionRef.current, customDate: null };
     }
+    selectionRef.current = {
+      ...selectionRef.current,
+      activeTabId: nextTabId,
+    };
     setActiveTabIdState(nextTabId);
   };
 
   useEffect(() => {
-    const preservedSelection = selectionRef.current;
     const lat = homeStationCoords?.lat || 35.6762;
     const lng = homeStationCoords?.lng || 139.6503;
     // KAI-130: defer the weather fetch until after first paint + idle.
@@ -100,10 +104,13 @@ export function useWeatherContext(
       })
         .then((ctx) => {
           if (cancelled) return;
+          // Read the latest selection when the response resolves: the
+          // traveller can pick a new date while an origin refresh is loading.
+          const latestSelection = selectionRef.current;
           const queuedDate =
-            pendingCustomDateRef.current ?? preservedSelection.customDate;
+            pendingCustomDateRef.current ?? latestSelection.customDate;
           const queuedTab =
-            pendingActiveTabRef.current ?? preservedSelection.activeTabId;
+            pendingActiveTabRef.current ?? latestSelection.activeTabId;
           const resolved = queuedDate
             ? resolveDateTabSelection(ctx, queuedDate)
             : null;
@@ -159,6 +166,10 @@ export function useWeatherContext(
     } else {
       pendingCustomDateRef.current = selectedDate;
     }
+    selectionRef.current = {
+      activeTabId: resolved.activeTabId,
+      customDate: resolved.customDate,
+    };
     setActiveTabId(resolved.activeTabId);
     setCustomDate(resolved.customDate);
   };
