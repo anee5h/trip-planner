@@ -1094,6 +1094,30 @@ describe("DestinationDetails transport rows", () => {
     expect(text).toContain("¥1,600");
   });
 
+  it("prices a provider-backed rental-car route when detail opens with duration any", async () => {
+    carRefinementState.routes = providerCarRoute;
+    carRefinementState.status = "provider-backed";
+    render("/destinations/national-museum-western-art-tokyo", {
+      carMode: "rental",
+      publicModes: [],
+      partySize: 2,
+      duration: "any",
+    });
+    await act(async () => {
+      await flush(80);
+    });
+
+    expect(planningState.duration).toBe("fullDay");
+    expect(planningState.carCostOptions).toMatchObject({
+      partySize: 2,
+      duration: "fullDay",
+    });
+    const text = host.textContent ?? "";
+    expect(text).toContain("Rental Car");
+    expect(text).not.toContain("Cost unavailable");
+    expect(text).toContain("/ car, round trip");
+  });
+
   it("projects a provider-backed personal-car cost through the production seam", async () => {
     carRefinementState.routes = providerCarRoute;
     carRefinementState.status = "provider-backed";
