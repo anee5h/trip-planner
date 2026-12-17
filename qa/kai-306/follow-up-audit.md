@@ -2316,3 +2316,17 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### akame-48-waterfalls-walking-route
 
 - Changed paths: `(whole destination record)`.
+
+## 32. Add a dated Suzuka Circuit Park closure notice
+
+- Date: 2026-12-17.
+- Reason: Keep the bilingual closure summary with the reviewed hours and expire it after the final inspection date in Japan.
+- Related PR: [PR #769](https://github.com/anee5h/trip-planner/pull/769) (Open).
+- Canonical SHA-256: `71217b43ef80` → `3e6cb7f5cc2c`.
+- Revert: no.
+
+- Source (2026-12-17): [https://www.suzukacircuit.jp/park/fee/](https://www.suzukacircuit.jp/park/fee/).
+
+### suzuka-circuit-park
+
+- Changed paths: `openingHoursMetadata.closureNotice`, `editorial.changeSummary`.

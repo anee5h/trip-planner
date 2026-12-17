@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { ChevronDown } from "lucide-react";
+import { getJapanDateIso } from "@/shared/utils/season";
 import type { Destination } from "@/shared/types/destination";
 
 type RestrictionKind =
@@ -116,15 +117,32 @@ export function getDecisionCriticalRestrictions(
         /\b(required|mandatory)\b/i.test(sentence) &&
         !/\b(not|none) required\b/i.test(sentence),
     );
-  if (transfer) {
+  const japaneseTransfer =
+    locale === "ja"
+      ? [
+          destination.content?.ja?.reservation,
+          destination.reservationJa,
+          destination.content?.ja?.notes,
+          destination.notesJa,
+          destination.content?.ja?.parking,
+          destination.parkingJa,
+          destination.content?.ja?.openingHours,
+          destination.openingHoursJa,
+        ]
+          .flatMap((value) => value?.split(/[。！？]/) ?? [])
+          .find((sentence) =>
+            /(?:乗り換え|乗換え?|乗り継ぎ|(?:バス|タクシー)(?:の利用|に乗ること)?)(?:が|は)?(?:必須|必要(?:です|となります|$))/.test(
+              sentence,
+            ),
+          )
+      : undefined;
+  if (transfer || japaneseTransfer) {
     restrictions.push({
       kind: "required_transfer",
       detail:
-        locale === "ja" &&
-        localizedReservation &&
-        englishReservation?.includes(transfer.trim())
-          ? localizedReservation
-          : transfer.trim(),
+        locale === "ja"
+          ? (japaneseTransfer?.trim() ?? "")
+          : (transfer?.trim() ?? ""),
     });
   }
 
@@ -173,18 +191,19 @@ export function DecisionCriticalRestrictionNotice({
           required_transfer: "Required transfer",
           reservation_required: "Reservation/permit",
         };
-  // Retire the editorial summary if the catalogue changes its inspection dates.
-  const inspection =
-    destination.id === "suzuka-circuit-park" &&
-    destination.openingHours?.includes("January 2027:") &&
-    destination.openingHours.includes(
-      "closed January 12–21 and January 26–29 for facility inspection",
-    );
+  const hours = destination.openingHoursMetadata;
+  const notice = hours?.closureNotice;
+  const closure =
+    notice &&
+    hours.verifiedAt &&
+    hours.sourceUrl?.startsWith("https://") &&
+    getJapanDateIso() <= notice.validThrough &&
+    restrictions.some(({ kind }) => kind === "seasonal_closure")
+      ? notice[locale]
+      : undefined;
   const summary = restrictions
     .map(({ kind }) =>
-      kind === "seasonal_closure" && inspection
-        ? t("destination.restrictions.suzukaClosed")
-        : labels[kind],
+      kind === "seasonal_closure" && closure ? closure.summary : labels[kind],
     )
     .join(" · ");
   const source = destination.openingHoursMetadata?.sourceUrl;
@@ -199,7 +218,7 @@ export function DecisionCriticalRestrictionNotice({
         <summary className="flex min-h-14 cursor-pointer list-none flex-wrap items-center justify-between gap-x-4 gap-y-2 rounded-xl px-4 py-3 font-semibold focus-visible:ring-2 focus-visible:ring-amber-800 [&::-webkit-details-marker]:hidden">
           <span>{summary}</span>
           <span className="inline-flex items-center gap-1 text-sm text-amber-800">
-            {inspection
+            {closure
               ? t("destination.restrictions.hoursTickets")
               : t("destination.restrictions.details")}
             <ChevronDown
@@ -211,9 +230,9 @@ export function DecisionCriticalRestrictionNotice({
         <ul className="space-y-2 px-4 pb-4 text-sm leading-relaxed [overflow-wrap:anywhere]">
           {restrictions.map(({ kind, detail }) => (
             <li key={kind}>
-              {inspection && kind === "seasonal_closure" ? (
+              {closure && kind === "seasonal_closure" ? (
                 <>
-                  {t("destination.restrictions.suzukaDetails")}{" "}
+                  {closure.detail}{" "}
                   {source?.startsWith("https://") && (
                     <a className="font-semibold underline" href={source}>
                       {t("destination.restrictions.official")}
@@ -223,7 +242,9 @@ export function DecisionCriticalRestrictionNotice({
               ) : (
                 <>
                   <strong>{labels[kind]}: </strong>
-                  {detail}
+                  {kind === "required_transfer" && !detail
+                    ? t("destination.restrictions.transfer")
+                    : detail}
                 </>
               )}
             </li>

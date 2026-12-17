@@ -995,9 +995,8 @@
     },
     "restrictions": {
       "details": "Details",
+      "transfer": "Check the official access guide for the required transfer.",
       "hoursTickets": "Hours & tickets",
-      "suzukaClosed": "Closed Jan 12–21 and 26–29, 2027",
-      "suzukaDetails": "Closed for inspection. Hours vary by date. For rides, choose the Park Passport.",
       "official": "Official hours and tickets"
     },
     "tabs": {
