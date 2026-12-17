@@ -969,6 +969,8 @@
     "tokyoWardsGroup": "東京23区",
     "tokyoWardsCount": "{{count}}区",
     "tokyoWardsBadge": "23区",
+    "citySelection_one": "{{count}}か所の市区町村",
+    "citySelection_other": "{{count}}か所の市区町村",
     "tripDuration": "旅行時間",
     "timeAvailable": "期間",
     "durationOptions": {

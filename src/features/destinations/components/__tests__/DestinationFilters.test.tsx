@@ -15,8 +15,9 @@ import type { Destination } from "@/shared/types/destination";
 
 vi.mock("react-i18next", () => ({
   useTranslation: () => ({
-    t: (key: string) =>
+    t: (key: string, options?: { count?: number }) =>
       ({
+        "destination.citySelection": `${options?.count} cities & wards`,
         "search.label": "Search",
         "search.clear": "Clear search",
         "destination.tripDuration": "Trip duration",
@@ -660,6 +661,15 @@ describe("Explore city chip", () => {
     act(() => remove!.click());
     expect(setSelectedCities).toHaveBeenCalledWith([]);
     resetRelationshipIndexForTests();
+  });
+
+  it("never shows a raw id when a single municipality cannot be named", () => {
+    resetRelationshipIndexForTests();
+    const container = renderFilters({ selectedCities: ["kyoto-fushimi"] });
+    expect(container.textContent).not.toContain("kyoto-fushimi");
+    expect(
+      container.querySelector('button[title="Remove 1 cities & wards"]'),
+    ).not.toBeNull();
   });
 
   it("collapses a multi-ward filter into one removable chip", () => {

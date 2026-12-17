@@ -969,6 +969,8 @@
     "tokyoWardsGroup": "Tokyo 23 Wards",
     "tokyoWardsCount": "{{count}} wards",
     "tokyoWardsBadge": "23 Wards",
+    "citySelection_one": "{{count}} city or ward",
+    "citySelection_other": "{{count}} cities & wards",
     "tripDuration": "Trip duration",
     "timeAvailable": "Duration",
     "durationOptions": {

@@ -424,11 +424,7 @@ export default function DestinationFilters({
       id: "cities",
       label: group
         ? getMunicipalityName(group.hub, locale)
-        : selectedCities.length === 1
-          ? selectedCities[0]
-          : isJa
-            ? `${selectedCities.length}か所の市区町村`
-            : `${selectedCities.length} cities & wards`,
+        : t("destination.citySelection", { count: selectedCities.length }),
       onRemove: () => setSelectedCities([]),
     });
   }
