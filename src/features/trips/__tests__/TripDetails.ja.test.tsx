@@ -131,6 +131,8 @@ describe("TripDetails — Japanese Localization", () => {
                   id: "step-1",
                   type: "destination",
                   destination: { id: "ginza-urban", name: "Ginza" },
+                  startTime: "14:00",
+                  endTime: "15:00",
                 },
               ],
               totalDurationMinutes: 60,
@@ -150,6 +152,8 @@ describe("TripDetails — Japanese Localization", () => {
           type: "destination",
           destinationId: "ginza-urban",
           name: "Ginza",
+          arrivalTime: "14:00",
+          departureTime: "15:00",
         },
       ],
     };
@@ -177,6 +181,14 @@ describe("TripDetails — Japanese Localization", () => {
     expect(
       host.querySelector('[data-testid="trip-saved-plan-estimate"]'),
     ).not.toBeNull();
+
+    renderFor({
+      ...withStop,
+      stops: [{ ...withStop.stops[0], arrivalTime: "09:00" }],
+    });
+    expect(
+      host.querySelector('[data-testid="trip-saved-plan-estimate"]'),
+    ).toBeNull();
 
     renderFor({ ...withStop, stops: [] });
     expect(

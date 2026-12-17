@@ -31,6 +31,12 @@ import {
   hasDatedDestinationStops,
 } from "./rainPlanStops";
 
+function addIsoDays(dateStr: string, days: number): string {
+  const date = new Date(`${dateStr}T00:00:00Z`);
+  date.setUTCDate(date.getUTCDate() + days);
+  return date.toISOString().slice(0, 10);
+}
+
 interface TripDetailsProps {
   trip: Trip;
   onBack: () => void;
@@ -84,6 +90,25 @@ export default function TripDetails({
     if (planDestinationIds.size !== tripDestinationIds.size) return undefined;
     for (const destinationId of planDestinationIds) {
       if (!tripDestinationIds.has(destinationId)) return undefined;
+    }
+    for (const step of plan.steps) {
+      if (step.type !== "destination" || !step.destination?.id) continue;
+      const stop = trip.stops.find(
+        (candidate) =>
+          candidate.type === "destination" &&
+          candidate.destinationId === step.destination?.id,
+      );
+      if (!stop) return undefined;
+      const expectedDate = plan.travelDate
+        ? addIsoDays(plan.travelDate, (step.day ?? 1) - 1)
+        : undefined;
+      if (
+        (stop.date ?? undefined) !== expectedDate ||
+        (stop.arrivalTime ?? undefined) !== step.startTime ||
+        (stop.departureTime ?? undefined) !== step.endTime
+      ) {
+        return undefined;
+      }
     }
     return plan.totalBudgetRange;
   }, [trip.id, trip.stops, trip.updatedAt]);
