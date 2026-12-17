@@ -8,7 +8,10 @@ import {
   resolveDateTabSelection,
   useWeatherContext,
 } from "../useWeatherContext";
-import type { WeatherTabContext } from "@/shared/services/weather/WeatherTabService";
+import {
+  clearWeatherTabCacheForTest,
+  type WeatherTabContext,
+} from "@/shared/services/weather/WeatherTabService";
 
 (
   globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }
@@ -79,6 +82,76 @@ describe("useWeatherContext", () => {
     vi.useRealTimers();
     vi.restoreAllMocks();
     vi.unstubAllGlobals();
+    clearWeatherTabCacheForTest();
+  });
+
+  it("keeps the selected date when the origin changes", async () => {
+    vi.useFakeTimers();
+    vi.spyOn(window, "requestAnimationFrame").mockImplementation((cb) => {
+      cb(0);
+      return 1;
+    });
+    clearWeatherTabCacheForTest();
+    const today = new Date();
+    const dates = Array.from({ length: 10 }, (_, i) => {
+      const d = new Date(today);
+      d.setDate(d.getDate() + i);
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    });
+    const selectedDate = dates[2];
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(
+        async () =>
+          new Response(
+            JSON.stringify({
+              daily: {
+                time: dates,
+                weathercode: dates.map(() => 0),
+                temperature_2m_max: dates.map(() => 20),
+                temperature_2m_min: dates.map(() => 10),
+              },
+            }),
+            { status: 200, headers: { "Content-Type": "application/json" } },
+          ),
+      ),
+    );
+
+    let latest!: ReturnType<typeof useWeatherContext>;
+    function Probe({ coords }: { coords: { lat: number; lng: number } }) {
+      latest = useWeatherContext(coords);
+      return null;
+    }
+
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    act(() => {
+      root!.render(
+        createElement(Probe, { coords: { lat: 35.68, lng: 139.76 } }),
+      );
+    });
+    await act(async () => {
+      await vi.advanceTimersByTimeAsync(600);
+    });
+    expect(latest.weatherStatus).toBe("ready");
+
+    act(() => {
+      latest.handleCustomDateSelect(selectedDate);
+    });
+    expect(latest.customDate).toBe(selectedDate);
+
+    act(() => {
+      root!.render(
+        createElement(Probe, { coords: { lat: 34.69, lng: 135.5 } }),
+      );
+    });
+    await act(async () => {
+      await vi.advanceTimersByTimeAsync(600);
+    });
+    expect(latest.weatherStatus).toBe("ready");
+    expect(latest.customDate).toBe(selectedDate);
+    expect(latest.activeTabId).toBe(`custom_${selectedDate}`);
   });
 
   it("keeps custom date selection working after a weather fetch failure while hiding stale forecasts", async () => {

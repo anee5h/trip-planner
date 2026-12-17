@@ -10,9 +10,7 @@ import {
   TripContextProvider,
   useTripContext,
 } from "@/shared/context/TripContext";
-import * as travelConditions from "@/shared/services/recommendation/TravelConditions";
 import * as exploreBudget from "../exploreBudget";
-import * as exploreSorting from "../exploreSorting";
 import { localizeDateConditionSummary } from "@/shared/utils/recommendationLabels";
 
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
@@ -119,20 +117,28 @@ function renderDestinations(entry = "/destinations") {
   return host;
 }
 
-function renderDestinationsWithContext(travelDate: string) {
+function renderDestinationsWithContext(travelDate: string, partySize = 2) {
+  sessionStorage.setItem(
+    "meguruto-active-trip-context",
+    JSON.stringify({
+      version: 1,
+      explicitContext: true,
+      explicitTransportIntent: false,
+      context: {
+        budget: { kind: "none" },
+        dateSemantics: "custom",
+        duration: "2d1n",
+        partySize,
+        travelDate,
+      },
+    }),
+  );
   host = document.createElement("div");
   document.body.appendChild(host);
   root = createRoot(host);
   act(() => {
     root!.render(
-      <MemoryRouter
-        initialEntries={[
-          {
-            pathname: "/destinations",
-            state: { travelDate, duration: "2d1n", partySize: 2 },
-          },
-        ]}
-      >
+      <MemoryRouter initialEntries={["/destinations"]}>
         <TripContextProvider>
           <Destinations />
         </TripContextProvider>
@@ -309,31 +315,18 @@ describe("Destinations date filter", () => {
     expect(dateFilterButton(container)?.textContent).toContain("Any date");
   }, 20000);
 
-  it("uses a context date for admission pricing without enabling travel-date conditions", async () => {
-    const conditionSpy = vi.spyOn(travelConditions, "evaluateTravelConditions");
+  it("inherits an explicit trip date and party size from context", async () => {
     const budgetSpy = vi.spyOn(exploreBudget, "resolveExploreBudgetEstimate");
-    const sortSpy = vi.spyOn(exploreSorting, "computeExploreSortMetrics");
-    const container = renderDestinationsWithContext("2030-06-15");
+    const container = renderDestinationsWithContext("2030-06-15", 1);
     await act(async () => {
       await new Promise((resolve) => setTimeout(resolve, 60));
     });
 
-    expect(dateFilterButton(container)?.textContent).toContain("Any date");
-    expect(container.textContent).not.toContain("Typical conditions");
-    expect(conditionSpy).not.toHaveBeenCalled();
+    expect(dateFilterButton(container)?.textContent).toContain("Jun 15");
+    expect(container.textContent).toContain("1 people");
     expect(
       budgetSpy.mock.calls.some(
         ([, context]) => context.visitDate === "2030-06-15",
-      ),
-    ).toBe(true);
-    expect(
-      sortSpy.mock.calls.some(
-        ([, context]) => context.visitDate === "2030-06-15",
-      ),
-    ).toBe(true);
-    expect(
-      budgetSpy.mock.calls.every(
-        ([, context]) => context.ferryTemporal === undefined,
       ),
     ).toBe(true);
   }, 20000);

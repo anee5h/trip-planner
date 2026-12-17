@@ -65,6 +65,11 @@ export function useWeatherContext(
   const [customDate, setCustomDate] = useState<string | null>(null);
   const pendingActiveTabRef = useRef<string | null>(null);
   const pendingCustomDateRef = useRef<string | null>(null);
+  const selectionRef = useRef<{
+    activeTabId: string;
+    customDate: string | null;
+  }>({ activeTabId: "today", customDate: null });
+  selectionRef.current = { activeTabId, customDate };
   const fallbackTabs = useMemo(() => computeWeatherTabs(), []);
 
   const setActiveTabId = (nextTabId: string) => {
@@ -76,6 +81,7 @@ export function useWeatherContext(
   };
 
   useEffect(() => {
+    const preservedSelection = selectionRef.current;
     const lat = homeStationCoords?.lat || 35.6762;
     const lng = homeStationCoords?.lng || 139.6503;
     // KAI-130: defer the weather fetch until after first paint + idle.
@@ -94,8 +100,10 @@ export function useWeatherContext(
       })
         .then((ctx) => {
           if (cancelled) return;
-          const queuedDate = pendingCustomDateRef.current;
-          const queuedTab = pendingActiveTabRef.current;
+          const queuedDate =
+            pendingCustomDateRef.current ?? preservedSelection.customDate;
+          const queuedTab =
+            pendingActiveTabRef.current ?? preservedSelection.activeTabId;
           const resolved = queuedDate
             ? resolveDateTabSelection(ctx, queuedDate)
             : null;
@@ -103,9 +111,12 @@ export function useWeatherContext(
           pendingActiveTabRef.current = null;
           setWeatherContext(resolved ? { ...ctx, tabs: resolved.tabs } : ctx);
           setWeatherStatus("ready");
-          setActiveTabIdState(
-            resolved?.activeTabId ?? queuedTab ?? ctx.activeTabId,
-          );
+          const nextTab =
+            resolved?.activeTabId ??
+            (ctx.tabs.some((tab) => tab.id === queuedTab)
+              ? queuedTab
+              : ctx.activeTabId);
+          setActiveTabIdState(nextTab);
           setCustomDate(resolved?.customDate ?? null);
         })
         .catch((err) => {

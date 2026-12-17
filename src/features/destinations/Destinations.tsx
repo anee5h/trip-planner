@@ -158,10 +158,7 @@ import {
 } from "./exploreBudget";
 import { resolveChildCount } from "@/shared/utils/tripComposition";
 import { resolveEstimateVisitDate } from "@/shared/services/budget/estimateVisitDate";
-import {
-  applyTripContextBudgetToExplorerState,
-  budgetParamsPresent,
-} from "@/features/destinations/destinationSearchParams";
+import { applyTripContextToExplorerState } from "@/features/destinations/destinationSearchParams";
 import { resolvePublicTransportModes } from "@/features/home/services/TransportResolver";
 
 function useIsLargeScreen(): boolean {
@@ -187,16 +184,16 @@ function useIsLargeScreen(): boolean {
 export default function Destinations() {
   const [searchParams, setSearchParams] = useSearchParams();
   const location = useLocation();
-  // KAI-279 precedence: an explicit /destinations URL budget wins; when the
-  // URL has NO budget params and an explicit TripContext exists, hydrate
-  // Explore's budget controls FROM the context (never the Explore default,
-  // whose serializer would write budget=any back over the preserved budget).
+  // KAI-279/KAI-534 precedence: explicit /destinations URL values win; when
+  // the URL omits budget, party or date and an explicit TripContext exists,
+  // hydrate Explore FROM the context instead of writing defaults back over
+  // the trip the user just configured.
   const { tripContext, hasExplicitTripContext, updateTripContext } =
     useOptionalTripContext();
   const [initialExplorerState] = useState(() => {
     const parsed = parseDestinationSearchParams(searchParams);
-    if (!budgetParamsPresent(searchParams) && hasExplicitTripContext) {
-      return applyTripContextBudgetToExplorerState(parsed, tripContext.budget);
+    if (hasExplicitTripContext) {
+      return applyTripContextToExplorerState(parsed, tripContext, searchParams);
     }
     return parsed;
   });
@@ -376,12 +373,16 @@ export default function Destinations() {
       // KAI-63: carMode and publicModes are NEVER injected from preferences.
       // Explore must open with no transport filter (showing all destinations)
       // unless explicitly selected via UI or URL param.
-      if (!searchParams.has("party")) {
+      if (
+        !searchParams.has("party") &&
+        !searchParams.has("partySize") &&
+        !hasExplicitTripContext
+      ) {
         setPartySize(user.user_metadata.preferences.partySize || 2);
       }
     }
     setFiltersReady(true);
-  }, [authLoading, user, searchParams]);
+  }, [authLoading, user, searchParams, hasExplicitTripContext]);
 
   // Restore Explorer state when the browser navigates to a different query.
   useEffect(() => {

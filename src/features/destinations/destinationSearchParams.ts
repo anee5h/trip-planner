@@ -8,7 +8,7 @@ import {
 import type { TripDuration } from "@/shared/types/tripDuration";
 import { normalizeExplorerTripDuration } from "@/shared/types/tripDuration";
 import { normalizeTravelDateParam } from "@/shared/services/recommendation/TravelConditions";
-import type { TripBudget } from "@/shared/context/TripContext";
+import type { TripBudget, TripContext } from "@/shared/context/TripContext";
 
 /** "any" | BudgetTier, expressed via the canonical planner BudgetFilter. */
 
@@ -156,6 +156,39 @@ export function applyTripContextBudgetToExplorerState(
     budgetKind: "preset",
     maxBudget: DEFAULT_DESTINATION_EXPLORER_STATE.maxBudget,
   };
+}
+
+/**
+ * KAI-534: an Explore visit with no explicit URL party/date inherits the
+ * active trip's values, so a choice made on Home is not silently reset to
+ * "2 people" / "Any date" by navigation. Explicit URL values always win, and
+ * the budget-only hydration rule from KAI-279 is preserved.
+ */
+export function applyTripContextToExplorerState(
+  state: DestinationExplorerState,
+  context: Pick<TripContext, "budget" | "partySize" | "travelDate">,
+  params: URLSearchParams,
+): DestinationExplorerState {
+  let next = state;
+  if (!budgetParamsPresent(params)) {
+    next = applyTripContextBudgetToExplorerState(next, context.budget);
+  }
+  if (!params.has("party") && !params.has("partySize")) {
+    const partySize =
+      Number.isFinite(context.partySize) && context.partySize >= 1
+        ? Math.min(8, Math.floor(context.partySize))
+        : next.partySize;
+    next = {
+      ...next,
+      partySize,
+      partyProfile: partyProfileForSize(partySize),
+    };
+  }
+  if (!params.has("date")) {
+    const date = normalizeTravelDateParam(context.travelDate);
+    if (date) next = { ...next, date };
+  }
+  return next;
 }
 
 const parseNumber = (value: string | null, fallback: number) => {
