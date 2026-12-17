@@ -1410,7 +1410,8 @@
       "omicho-market",
       "tsuruga-red-brick-warehouse",
       "northern-culture-museum",
-      "shukunegi-historic-district"
+      "shukunegi-historic-district",
+      "utsunomiya-futaarayama-shrine"
     ],
     "crowd-model-v1": [],
     "transport-access-v1": [
@@ -1959,78 +1960,26 @@
     "comfort:3a8e699be686",
     "comfort:8d074d9cdc5d",
     "comfort:ad9e707b0c96",
-    "comfort:a627db49b646",
     "comfort:b8dd62e195da",
+    "comfort:a627db49b646",
     "comfort:e08a042bbee9"
   ],
   "historyNote": "Migration evidence from applies before the KAI-89 final correction pass was overwritten by a zero-change apply; preserved evidence starts at the first non-zero apply after this fix.",
   "lastApplied": {
-    "at": "2026-12-16T23:18",
-    "changeCount": 9,
+    "at": "2026-12-17T00:15",
+    "changeCount": 1,
     "byModel": [
       [
-        "score-rubric-v2",
-        8
-      ],
-      [
-        "hub-window-model-v1",
+        "comfort-model-v1",
         1
       ]
     ],
     "sample": [
       {
-        "id": "tottori-city",
-        "model": "hub-window-model-v1",
+        "id": "utsunomiya-futaarayama-shrine",
+        "model": "comfort-model-v1",
         "action": "set",
-        "reason": "hub exploration window: importance notable, 4 children, metro=false"
-      },
-      {
-        "id": "sand-museum",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 6.7"
-      },
-      {
-        "id": "uradome-coast-island-cruise",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 5.9"
-      },
-      {
-        "id": "tottori-city-history-museum-yamabikokan",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 5.8"
-      },
-      {
-        "id": "tottori-prefectural-museum-of-art-kurayoshi",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 7.3"
-      },
-      {
-        "id": "tottori-nijisseiki-pear-museum",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 6.2"
-      },
-      {
-        "id": "mizuki-shigeru-road",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 7.1"
-      },
-      {
-        "id": "gosho-aoyama-manga-factory",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 7.1"
-      },
-      {
-        "id": "daisen-ji-temple-approach",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 7.1"
+        "reason": "derived from indoorPercent=5, kind='shrine', walkingMin=45"
       }
     ]
   }

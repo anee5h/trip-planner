@@ -55,7 +55,15 @@
     "confidence": "high"
   },
   "relationships": {
-    "parentDestinationId": "nikko-city"
+    "parentDestinationId": "nikko-city",
+    "nearbyDestinationIds": [
+      "nikko-city",
+      "kegon-falls-nikko",
+      "lake-chuzenji-east-shore",
+      "senjogahara-boardwalk-akanuma",
+      "ryuzu-falls",
+      "tamozawa-imperial-villa-memorial-park"
+    ]
   },
   "collections": [
     {

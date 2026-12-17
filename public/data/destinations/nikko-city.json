@@ -55,9 +55,24 @@
   "relationships": {
     "featuredDestinationIds": [
       "nikko-toshogu-shrine-tochigi",
-      "kegon-falls-nikko"
+      "kegon-falls-nikko",
+      "kinugawa-onsen",
+      "lake-chuzenji-east-shore",
+      "senjogahara-boardwalk-akanuma",
+      "ryuzu-falls",
+      "tamozawa-imperial-villa-memorial-park"
     ],
-    "nearbyDestinationIds": ["shibuya-city", "hakone-town", "chiba-city"]
+    "nearbyDestinationIds": [
+      "nikko-toshogu-shrine-tochigi",
+      "kegon-falls-nikko",
+      "kinugawa-onsen",
+      "lake-chuzenji-east-shore",
+      "senjogahara-boardwalk-akanuma",
+      "ryuzu-falls",
+      "tamozawa-imperial-villa-memorial-park",
+      "nikko-national-park",
+      "utsunomiya-city"
+    ]
   },
   "walkingIntensity": "low",
   "ratingsSchemaVersion": 2,
@@ -86,7 +101,7 @@
         {
           "type": "calculated",
           "url": "catalogue-model://kai-89",
-          "title": "hub-window-model-v1; hub exploration window: importance major, 3 children, metro=false",
+          "title": "hub-window-model-v1; hub exploration window: importance major, 7 children, metro=false",
           "accessedAt": "2026-08-14"
         }
       ],
@@ -143,7 +158,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance major, 3 children, metro=false"
+    "basis": "hub exploration window: importance major, 7 children, metro=false"
   },
   "comfortMetadata": {
     "method": "model",

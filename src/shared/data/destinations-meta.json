@@ -625,7 +625,14 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": []
+      "featuredDestinationIds": [
+        "ashikaga-flower-park-tochigi",
+        "ashikaga-shi-yakata"
+      ],
+      "nearbyDestinationIds": [
+        "ashikaga-flower-park-tochigi",
+        "ashikaga-shi-yakata"
+      ]
     }
   },
   {
@@ -638,7 +645,7 @@
     "status": "published",
     "relationships": {
       "featuredDestinationIds": [],
-      "nearbyDestinationIds": [],
+      "nearbyDestinationIds": ["ashikaga-city", "ashikaga-shi-yakata"],
       "parentDestinationId": "ashikaga-city"
     }
   },
@@ -650,7 +657,10 @@
     "role": "standalone",
     "kind": "historic",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "ashikaga-city",
+      "nearbyDestinationIds": ["ashikaga-city", "ashikaga-flower-park-tochigi"]
+    }
   },
   {
     "id": "ashizuri-uwakai",
@@ -5728,7 +5738,15 @@
     "status": "published",
     "relationships": {
       "featuredDestinationIds": [],
-      "nearbyDestinationIds": [],
+      "nearbyDestinationIds": [
+        "nikko-city",
+        "nikko-toshogu-shrine-tochigi",
+        "lake-chuzenji-east-shore",
+        "senjogahara-boardwalk-akanuma",
+        "ryuzu-falls",
+        "tamozawa-imperial-villa-memorial-park",
+        "nikko-national-park"
+      ],
       "parentDestinationId": "nikko-city"
     }
   },
@@ -5924,7 +5942,30 @@
     "kind": "onsen",
     "status": "published",
     "relationships": {
-      "parentDestinationId": "nikko-city"
+      "parentDestinationId": "nikko-city",
+      "nearbyDestinationIds": [
+        "nikko-city",
+        "nikko-toshogu-shrine-tochigi",
+        "kegon-falls-nikko",
+        "nasu-steam-onsen"
+      ]
+    }
+  },
+  {
+    "id": "kirasse-gyoza-food-hall",
+    "name": "Kirasse Gyoza Food Hall",
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "market",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "utsunomiya-city",
+      "nearbyDestinationIds": [
+        "utsunomiya-city",
+        "utsunomiya-oya",
+        "utsunomiya-futaarayama-shrine"
+      ]
     }
   },
   {
@@ -7130,6 +7171,27 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "otsu-city"
+    }
+  },
+  {
+    "id": "lake-chuzenji-east-shore",
+    "name": "Lake Chuzenji east shore",
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "lake",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nikko-city",
+      "nearbyDestinationIds": [
+        "nikko-city",
+        "kegon-falls-nikko",
+        "ryuzu-falls",
+        "senjogahara-boardwalk-akanuma",
+        "tamozawa-imperial-villa-memorial-park",
+        "nikko-toshogu-shrine-tochigi",
+        "nikko-national-park"
+      ]
     }
   },
   {
@@ -9248,7 +9310,31 @@
     "role": "standalone",
     "kind": "town",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "nasu-kogen-highlands",
+        "nasu-steam-onsen",
+        "nasu-animal-kingdom",
+        "nasu-stained-glass-museum"
+      ]
+    }
+  },
+  {
+    "id": "nasu-animal-kingdom",
+    "name": "Nasu Animal Kingdom",
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "role": "standalone",
+    "kind": "zoo",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "nasu",
+        "nasu-kogen-highlands",
+        "nasu-steam-onsen",
+        "nasu-stained-glass-museum"
+      ]
+    }
   },
   {
     "id": "nasu-kogen-highlands",
@@ -9258,7 +9344,31 @@
     "role": "standalone",
     "kind": "nature",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "nasu",
+        "nasu-steam-onsen",
+        "nasu-animal-kingdom",
+        "nasu-stained-glass-museum"
+      ]
+    }
+  },
+  {
+    "id": "nasu-stained-glass-museum",
+    "name": "Nasu Stained Glass Museum",
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "role": "standalone",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "nasu",
+        "nasu-kogen-highlands",
+        "nasu-steam-onsen",
+        "nasu-animal-kingdom"
+      ]
+    }
   },
   {
     "id": "nasu-steam-onsen",
@@ -9268,7 +9378,15 @@
     "role": "standalone",
     "kind": "onsen",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "nasu",
+        "nasu-kogen-highlands",
+        "nasu-animal-kingdom",
+        "nasu-stained-glass-museum",
+        "kinugawa-onsen"
+      ]
+    }
   },
   {
     "id": "national-crafts-museum-kanazawa",
@@ -9529,9 +9647,24 @@
     "relationships": {
       "featuredDestinationIds": [
         "nikko-toshogu-shrine-tochigi",
-        "kegon-falls-nikko"
+        "kegon-falls-nikko",
+        "kinugawa-onsen",
+        "lake-chuzenji-east-shore",
+        "senjogahara-boardwalk-akanuma",
+        "ryuzu-falls",
+        "tamozawa-imperial-villa-memorial-park"
       ],
-      "nearbyDestinationIds": ["shibuya-city", "hakone-town", "chiba-city"]
+      "nearbyDestinationIds": [
+        "nikko-toshogu-shrine-tochigi",
+        "kegon-falls-nikko",
+        "kinugawa-onsen",
+        "lake-chuzenji-east-shore",
+        "senjogahara-boardwalk-akanuma",
+        "ryuzu-falls",
+        "tamozawa-imperial-villa-memorial-park",
+        "nikko-national-park",
+        "utsunomiya-city"
+      ]
     }
   },
   {
@@ -9542,7 +9675,17 @@
     "role": "standalone",
     "kind": "nature",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "nikko-city",
+        "lake-chuzenji-east-shore",
+        "senjogahara-boardwalk-akanuma",
+        "ryuzu-falls",
+        "kegon-falls-nikko",
+        "tamozawa-imperial-villa-memorial-park",
+        "nikko-toshogu-shrine-tochigi"
+      ]
+    }
   },
   {
     "id": "nikko-toshogu-shrine-tochigi",
@@ -9553,7 +9696,15 @@
     "kind": "shrine",
     "status": "published",
     "relationships": {
-      "parentDestinationId": "nikko-city"
+      "parentDestinationId": "nikko-city",
+      "nearbyDestinationIds": [
+        "nikko-city",
+        "kegon-falls-nikko",
+        "lake-chuzenji-east-shore",
+        "senjogahara-boardwalk-akanuma",
+        "ryuzu-falls",
+        "tamozawa-imperial-villa-memorial-park"
+      ]
     }
   },
   {
@@ -11069,6 +11220,27 @@
     }
   },
   {
+    "id": "ryuzu-falls",
+    "name": "Ryuzu Falls",
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "waterfall",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nikko-city",
+      "nearbyDestinationIds": [
+        "nikko-city",
+        "senjogahara-boardwalk-akanuma",
+        "lake-chuzenji-east-shore",
+        "kegon-falls-nikko",
+        "nikko-national-park",
+        "nikko-toshogu-shrine-tochigi",
+        "tamozawa-imperial-villa-memorial-park"
+      ]
+    }
+  },
+  {
     "id": "sado-island",
     "name": "Sado Island Gold Mines",
     "prefecture": "Niigata",
@@ -11803,6 +11975,27 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "kagoshima-city"
+    }
+  },
+  {
+    "id": "senjogahara-boardwalk-akanuma",
+    "name": "Senjogahara boardwalk from Akanuma",
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "nature",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nikko-city",
+      "nearbyDestinationIds": [
+        "nikko-city",
+        "ryuzu-falls",
+        "lake-chuzenji-east-shore",
+        "kegon-falls-nikko",
+        "nikko-national-park",
+        "nikko-toshogu-shrine-tochigi",
+        "tamozawa-imperial-villa-memorial-park"
+      ]
     }
   },
   {
@@ -13295,6 +13488,27 @@
     }
   },
   {
+    "id": "tamozawa-imperial-villa-memorial-park",
+    "name": "Tamozawa Imperial Villa Memorial Park",
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nikko-city",
+      "nearbyDestinationIds": [
+        "nikko-city",
+        "nikko-toshogu-shrine-tochigi",
+        "kegon-falls-nikko",
+        "lake-chuzenji-east-shore",
+        "ryuzu-falls",
+        "senjogahara-boardwalk-akanuma",
+        "nikko-national-park"
+      ]
+    }
+  },
+  {
     "id": "tanabe-museum-matsue",
     "name": "Tanabe Museum of Art",
     "prefecture": "Shimane",
@@ -14602,8 +14816,35 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": ["utsunomiya-oya"],
-      "nearbyDestinationIds": ["nikko-city", "kinugawa-onsen"]
+      "featuredDestinationIds": [
+        "utsunomiya-oya",
+        "kirasse-gyoza-food-hall",
+        "utsunomiya-futaarayama-shrine"
+      ],
+      "nearbyDestinationIds": [
+        "nikko-city",
+        "kinugawa-onsen",
+        "utsunomiya-oya",
+        "kirasse-gyoza-food-hall",
+        "utsunomiya-futaarayama-shrine"
+      ]
+    }
+  },
+  {
+    "id": "utsunomiya-futaarayama-shrine",
+    "name": "Utsunomiya Futaarayama Shrine",
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "utsunomiya-city",
+      "nearbyDestinationIds": [
+        "utsunomiya-city",
+        "utsunomiya-oya",
+        "kirasse-gyoza-food-hall"
+      ]
     }
   },
   {
@@ -14615,7 +14856,12 @@
     "kind": "attraction",
     "status": "published",
     "relationships": {
-      "parentDestinationId": "utsunomiya-city"
+      "parentDestinationId": "utsunomiya-city",
+      "nearbyDestinationIds": [
+        "utsunomiya-city",
+        "kirasse-gyoza-food-hall",
+        "utsunomiya-futaarayama-shrine"
+      ]
     }
   },
   {

@@ -1,0 +1,409 @@
+{
+  "id": "lake-chuzenji-east-shore",
+  "name": "Lake Chuzenji east shore",
+  "nameJa": "中禅寺湖 東岸",
+  "aliases": [
+    "中禅寺湖 東岸",
+    "中禅寺湖東岸",
+    "ちゅうぜんじこ ひがしぎし",
+    "Lake Chuzenji East Shore",
+    "Lake Chuzenji east shore",
+    "Chuzenji Lake east shore",
+    "Lake Chuzenji",
+    "中禅寺湖"
+  ],
+  "prefecture": "Tochigi",
+  "region": "Kanto",
+  "kind": "lake",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Tochigi:nikko",
+  "coordinates": {
+    "lat": 36.735307,
+    "lng": 139.481821
+  },
+  "categories": ["Nature", "Lake", "Scenery", "Photography"],
+  "tags": [
+    "Lake Chuzenji east shore",
+    "中禅寺湖 東岸",
+    "Lake Chuzenji",
+    "中禅寺湖",
+    "Chuzenji Onsen",
+    "中禅寺温泉",
+    "Mount Nantai",
+    "男体山",
+    "Nikko",
+    "日光",
+    "Tochigi",
+    "栃木",
+    "Lakeside Walk",
+    "湖畔散策",
+    "Autumn Foliage",
+    "紅葉",
+    "Scenery",
+    "風景"
+  ],
+  "description": "The open east-shore lakeside of Lake Chuzenji in Oku-Nikko, reached on foot from Chuzenji Onsen and visited as a distinct lakeside walk rather than as Kegon Falls or the whole national park.",
+  "highlights": [
+    "East-shore lakeside walk and open views across Lake Chuzenji toward Mount Nantai",
+    "Free public shoreline with no admission ticket; sightseeing boats, embassy villa parks and the Kegon Falls elevator are separate paid options",
+    "Early-summer rhododendron and autumn foliage are the scenic peaks, while winter snow and Irohazaka road conditions need checking"
+  ],
+  "notes": "Nikko City's official tourism site describes Lake Chuzenji as a lake at about 1,269 metres elevation, roughly 25 km around and up to 163 m deep, formed about 20,000 years ago when Mount Nantai erupted and lava dammed the valley. Its Chuzenji Onsen page places the east-shore lakeside about 5 minutes on foot from the Chuzenji Onsen bus stop, served by buses from JR Nikko and Tobu Nikko stations in about 50 minutes. The lake's public shoreline has no admission ticket: sightseeing boats (including a separate autumn foliage course), the British and Italian Embassy Villa Memorial Parks (open April–November, closed December–March, ordinary adult ¥300 each or ¥450 combined), the Kegon Falls elevator and parking are all separate paid facilities. Nearby prefectural lakeside parking costs ¥500 per entry or ¥1,000 for the common Oku-Nikko one-day pass, with 15 minutes free and a 04:00 day change. The official page notes spring rhododendron and autumn foliage as highlights; winter roads, Irohazaka congestion and slippery lakeside paths can affect the visit, so check bus and road conditions before travelling.",
+  "notesJa": "日光市公式観光サイトでは、中禅寺湖は標高約1,269m、周囲約25km、最大水深約163mの湖で、約2万年前の男体山噴火による溶岩が渓谷をせき止めてできたと案内されています。中禅寺温泉のページでは、JR日光駅・東武日光駅からバス約50分の「中禅寺温泉」バス停から湖畔まで徒歩約5分と案内しています。湖岸の散策は入場無料で、遊覧船（紅葉期の別コースあり）、英国大使館別荘記念公園・イタリア大使館別荘記念公園（4月〜11月開園、12月〜3月冬季休館、通常大人各300円・共通450円）、華厳滝エレベーター、駐車場はいずれも別料金です。近くの県営湖畔駐車場は1回500円または奥日光共通1日券1,000円で、15分以内無料、日付切替は午前4時です。公式サイトは初夏のツツジと秋の紅葉を見どころに挙げています。冬は積雪やいろは坂の渋滞、湖畔の凍結に注意が必要で、バスと道路の最新情報を確認して訪れてください。",
+  "parking": "Paid prefectural parking at nearby lakeside lots such as Kohankan Nos. 1–2 and Kegon Falls Nos. 1–2: ¥500 per entry or ¥1,000 for the common Oku-Nikko one-day pass; 15 minutes free; day changes at 04:00.",
+  "parkingJa": "近くの県営湖畔駐車場（湖畔第一・第二、華厳の滝第一・第二など）は1回500円、奥日光共通1日券1,000円。15分以内無料、日付切替は午前4時です。",
+  "openingHours": "Open to walk along the public lakeside at any time; no gate or fixed hours. Sightseeing boats, embassy villa parks and other facilities keep separate seasonal hours.",
+  "openingHoursJa": "公共の湖畔は終日散策自由で、門や閉鎖時間はありません。遊覧船や大使館別荘記念公園などは施設ごとに季節営業時間が異なります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.nikko-kankou.org/spot/12"
+  },
+  "content": {
+    "en": {
+      "name": "Lake Chuzenji east shore",
+      "description": "The open east-shore lakeside of Lake Chuzenji in Oku-Nikko, reached on foot from Chuzenji Onsen and visited as a distinct lakeside walk rather than as Kegon Falls or the whole national park.",
+      "highlights": [
+        "East-shore lakeside walk and open views across Lake Chuzenji toward Mount Nantai",
+        "Free public shoreline with no admission ticket; sightseeing boats, embassy villa parks and the Kegon Falls elevator are separate paid options",
+        "Early-summer rhododendron and autumn foliage are the scenic peaks, while winter snow and Irohazaka road conditions need checking"
+      ],
+      "notes": "Nikko City's official tourism site describes Lake Chuzenji as a lake at about 1,269 metres elevation, roughly 25 km around and up to 163 m deep, formed about 20,000 years ago when Mount Nantai erupted and lava dammed the valley. Its Chuzenji Onsen page places the east-shore lakeside about 5 minutes on foot from the Chuzenji Onsen bus stop, served by buses from JR Nikko and Tobu Nikko stations in about 50 minutes. The lake's public shoreline has no admission ticket: sightseeing boats (including a separate autumn foliage course), the British and Italian Embassy Villa Memorial Parks (open April–November, closed December–March, ordinary adult ¥300 each or ¥450 combined), the Kegon Falls elevator and parking are all separate paid facilities. Nearby prefectural lakeside parking costs ¥500 per entry or ¥1,000 for the common Oku-Nikko one-day pass, with 15 minutes free and a 04:00 day change. The official page notes spring rhododendron and autumn foliage as highlights; winter roads, Irohazaka congestion and slippery lakeside paths can affect the visit, so check bus and road conditions before travelling.",
+      "parking": "Paid prefectural parking at nearby lakeside lots such as Kohankan Nos. 1–2 and Kegon Falls Nos. 1–2: ¥500 per entry or ¥1,000 for the common Oku-Nikko one-day pass; 15 minutes free; day changes at 04:00.",
+      "openingHours": "Open to walk along the public lakeside at any time; no gate or fixed hours. Sightseeing boats, embassy villa parks and other facilities keep separate seasonal hours."
+    },
+    "ja": {
+      "name": "中禅寺湖 東岸",
+      "description": "奥日光・中禅寺湖の東岸湖畔。中禅寺温泉から徒歩でアクセスでき、華厳滝や日光国立公園全体とは別の湖畔散策・展望スポットとして訪れます。",
+      "highlights": [
+        "中禅寺湖東岸の湖畔を歩き、男体山を望む景色を楽しむ",
+        "公共の湖岸は無料。遊覧船、大使館別荘記念公園、華厳滝エレベーターは別料金",
+        "初夏のツツジや秋の紅葉が見どころ。冬は積雪やいろは坂の道路状況に注意"
+      ],
+      "notes": "日光市公式観光サイトでは、中禅寺湖は標高約1,269m、周囲約25km、最大水深約163mの湖で、約2万年前の男体山噴火による溶岩が渓谷をせき止めてできたと案内されています。中禅寺温泉のページでは、JR日光駅・東武日光駅からバス約50分の「中禅寺温泉」バス停から湖畔まで徒歩約5分と案内しています。湖岸の散策は入場無料で、遊覧船（紅葉期の別コースあり）、英国大使館別荘記念公園・イタリア大使館別荘記念公園（4月〜11月開園、12月〜3月冬季休館、通常大人各300円・共通450円）、華厳滝エレベーター、駐車場はいずれも別料金です。近くの県営湖畔駐車場は1回500円または奥日光共通1日券1,000円で、15分以内無料、日付切替は午前4時です。公式サイトは初夏のツツジと秋の紅葉を見どころに挙げています。冬は積雪やいろは坂の渋滞、湖畔の凍結に注意が必要で、バスと道路の最新情報を確認して訪れてください。",
+      "parking": "近くの県営湖畔駐車場（湖畔第一・第二、華厳の滝第一・第二など）は1回500円、奥日光共通1日券1,000円。15分以内無料、日付切替は午前4時です。",
+      "openingHours": "公共の湖畔は終日散策自由で、門や閉鎖時間はありません。遊覧船や大使館別荘記念公園などは施設ごとに季節営業時間が異なります。"
+    }
+  },
+  "officialWebsite": "https://www.nikko-kankou.org/spot/12",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Mount_nantai_and_lake_chuzenji.jpg/1280px-Mount_nantai_and_lake_chuzenji.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Mount_nantai_and_lake_chuzenji.jpg/1280px-Mount_nantai_and_lake_chuzenji.jpg",
+  "heroImageSubject": {
+    "en": "Lake Chuzenji and Mount Nantai from the lakeside",
+    "ja": "湖畔から望む中禅寺湖と男体山"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Uraomote yamaneko, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_nantai_and_lake_chuzenji.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for an east-shore lakeside walk and viewpoint stop from Chuzenji Onsen; 1–2 hours, with separate paid boats or embassy villas adding time."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking the east-shore lakeside paths and village waterfront; paths are mostly gentle but can be icy in winter."
+  },
+  "indoorPercent": 0,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 4,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Open highland lakeside at about 1,269 m; cool in summer, cold and snowy in winter, and exposed to wind and rain."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 8.8,
+    "summer": 8.6,
+    "winter": 7.8,
+    "rain": 6.5,
+    "food": 7.5,
+    "photography": 9.4,
+    "relaxation": 8.8,
+    "value": 9,
+    "uniqueness": 8.6,
+    "family": 7.8,
+    "nature": 9,
+    "walkability": 8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.5,
+    "summer": 8.8,
+    "autumn": 9.3,
+    "winter": 7.6
+  },
+  "bestMonths": [4, 5, 6, 7, 8, 9, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Open lakeside walkable from spring through autumn, with early-summer rhododendron and autumn foliage the official scenic peaks; winter is cold with snow and road cautions."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Nikko City tourism presents Lake Chuzenji as an open lake with free public lakeside viewing and no admission ticket. Sightseeing boats, the British and Italian Embassy Villa Memorial Parks (seasonal April–November, ordinary adult ¥300 each or ¥450 combined, closed December–March), the Kegon Falls elevator and parking are separate paid facilities. Nearby prefectural lakeside parking costs ¥500 per entry or ¥1,000 for the common Oku-Nikko one-day pass (15 minutes free; day changes at 04:00). The lakeshore itself therefore has no single admission product.",
+    "sourceUrls": [
+      "https://www.nikko-kankou.org/spot/12",
+      "https://www.pref.tochigi.lg.jp/d04/parkinglot.html",
+      "https://www.nikko-kankou.org/spot/1115",
+      "https://www.nikko-kankou.org/spot/117"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Prefectural lakeside parking (Kohankan Nos. 1–2, Kegon Falls Nos. 1–2 and other Oku-Nikko lots): ¥500 per entry or ¥1,000 common one-day pass; 15 minutes free; day changes at 04:00",
+        "price": 500,
+        "sourceUrl": "https://www.pref.tochigi.lg.jp/d04/parkinglot.html"
+      },
+      {
+        "name": "British Embassy Villa Memorial Park (April–November; closed December–March): ordinary adult ¥300",
+        "price": 300,
+        "sourceUrl": "https://www.nikko-kankou.org/spot/1115"
+      },
+      {
+        "name": "Italian Embassy Villa Memorial Park (April–November; closed December–March): ordinary adult ¥300; British/Italian combined ticket ¥450",
+        "price": 300,
+        "sourceUrl": "https://www.nikko-kankou.org/spot/117"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Nikko City tourism's Lake Chuzenji page lists buses from JR Nikko Station or Tobu Nikko Station toward Chuzenji Onsen taking about 50 minutes to the Chuzenji Onsen stop, then about 5 minutes on foot to the lakeside; by car it is about 20 minutes from Kiyotaki IC. The reviewed official tourism and prefecture pages do not publish a numeric ordinary bus fare, so local transport cost is unavailable rather than estimated. Nearby paid prefectural parking is separate."
+  },
+  "relationships": {
+    "parentDestinationId": "nikko-city",
+    "nearbyDestinationIds": [
+      "nikko-city",
+      "kegon-falls-nikko",
+      "ryuzu-falls",
+      "senjogahara-boardwalk-akanuma",
+      "tamozawa-imperial-villa-memorial-park",
+      "nikko-toshogu-shrine-tochigi",
+      "nikko-national-park"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-527: added Lake Chuzenji's east shore as a distinct open lakeside visit in Nikko City with verified coordinates, free public-shore scope, separate paid boat/villa/parking components, access caveats and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "tourism_board",
+        "url": "https://www.nikko-kankou.org/spot/12",
+        "title": "Nikko City tourism: Lake Chuzenji",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://www.pref.tochigi.lg.jp/d04/parkinglot.html",
+        "title": "Tochigi Prefecture: Oku-Nikko prefectural parking",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.nikko-kankou.org/spot/1115",
+        "title": "Nikko City tourism: British Embassy Villa Memorial Park",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.nikko-kankou.org/spot/117",
+        "title": "Nikko City tourism: Italian Embassy Villa Memorial Park",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.nikko-kankou.org/spot/16",
+        "title": "Nikko City tourism: Chuzenji Onsen",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E7%A6%85%E5%AF%BA%E6%B9%96",
+        "title": "Japanese Wikipedia: 中禅寺湖",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Mount_nantai_and_lake_chuzenji.jpg",
+        "title": "Wikimedia Commons: Mount Nantai and Lake Chuzenji",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=36.735307&mlon=139.481821#map=17/36.735307/139.481821",
+        "title": "OpenStreetMap coordinates: 36.735307, 139.481821",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/12",
+          "title": "Nikko City tourism: Lake Chuzenji overview",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E7%A6%85%E5%AF%BA%E6%B9%96",
+          "title": "Japanese Wikipedia: 中禅寺湖",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/12",
+          "title": "Nikko City tourism: Lake Chuzenji access and highlights",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/16",
+          "title": "Nikko City tourism: Chuzenji Onsen access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/1115",
+          "title": "Nikko City tourism: British Embassy Villa Memorial Park",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/117",
+          "title": "Nikko City tourism: Italian Embassy Villa Memorial Park",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.pref.tochigi.lg.jp/d04/parkinglot.html",
+          "title": "Tochigi Prefecture: Oku-Nikko prefectural parking fees",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/12",
+          "title": "Nikko City tourism: Lake Chuzenji open lakeside and access",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/12",
+          "title": "Nikko City tourism: Lake Chuzenji overview",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.pref.tochigi.lg.jp/d04/parkinglot.html",
+          "title": "Tochigi Prefecture: Oku-Nikko prefectural parking fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/1115",
+          "title": "Nikko City tourism: British Embassy Villa Memorial Park",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/117",
+          "title": "Nikko City tourism: Italian Embassy Villa Memorial Park",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/12",
+          "title": "Nikko City tourism map marker for Lake Chuzenji: 36.735307, 139.481821",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=36.735307&mlon=139.481821#map=17/36.735307/139.481821",
+          "title": "OpenStreetMap coordinates: 36.735307, 139.481821",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/12",
+          "title": "Nikko City tourism: Lake Chuzenji access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

@@ -57,7 +57,12 @@
   },
   "collections": [],
   "relationships": {
-    "parentDestinationId": "utsunomiya-city"
+    "parentDestinationId": "utsunomiya-city",
+    "nearbyDestinationIds": [
+      "utsunomiya-city",
+      "kirasse-gyoza-food-hall",
+      "utsunomiya-futaarayama-shrine"
+    ]
   },
   "bestSeason": "Spring & Autumn",
   "weatherDependence": "moderate",

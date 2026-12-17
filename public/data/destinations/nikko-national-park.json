@@ -59,7 +59,17 @@
       "sortOrder": 12
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": [
+      "nikko-city",
+      "lake-chuzenji-east-shore",
+      "senjogahara-boardwalk-akanuma",
+      "ryuzu-falls",
+      "kegon-falls-nikko",
+      "tamozawa-imperial-villa-memorial-park",
+      "nikko-toshogu-shrine-tochigi"
+    ]
+  },
   "content": {
     "en": {
       "name": "Nikko National Park",

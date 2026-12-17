@@ -1,0 +1,348 @@
+{
+  "id": "kirasse-gyoza-food-hall",
+  "name": "Kirasse Gyoza Food Hall",
+  "nameJa": "来らっせ 本店",
+  "aliases": [
+    "来らっせ 本店",
+    "来らっせ本店",
+    "来らっせ",
+    "きらっせ ほんてん",
+    "きらっせ",
+    "Kirasse Gyoza Food Hall",
+    "Kirasse Honten",
+    "Kirasse",
+    "Utsunomiya Gyoza Kirasse"
+  ],
+  "prefecture": "Tochigi",
+  "region": "Kanto",
+  "kind": "market",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "notable",
+  "municipalityId": "Tochigi:utsunomiya",
+  "coordinates": {
+    "lat": 36.560771,
+    "lng": 139.885246
+  },
+  "categories": ["Food", "Market", "Gyoza", "Family"],
+  "tags": [
+    "Kirasse Gyoza Food Hall",
+    "来らっせ 本店",
+    "来らっせ",
+    "宇都宮餃子",
+    "Utsunomiya Gyoza",
+    "Gyoza",
+    "餃子",
+    "Utsunomiya",
+    "宇都宮",
+    "Tochigi",
+    "栃木",
+    "Food Hall",
+    "フードホール",
+    "Local Food",
+    "ご当地グルメ",
+    "Indoor",
+    "屋内"
+  ],
+  "description": "A basement food hall run by the Utsunomiya Gyoza Association in central Utsunomiya, combining five permanent gyoza shops, a rotating daily shop and a souvenir counter.",
+  "highlights": [
+    "Five permanent gyoza shops from well-known Utsunomiya restaurants, including Utsunomiya Minmin, Menmen, Kouran, Ryumon and Satsuki",
+    "Daily-changing shop serving around 30 gyoza varieties, including mixed plates for tasting several shops at once",
+    "Souvenir corner for frozen raw gyoza and gyoza goods; no entry fee, with individual meals and purchases separate"
+  ],
+  "notes": "Utsunomiya Gyoza Association's official Kirasse page describes the main shop at 2-3-12 Baba-dori on the basement floor of MEGA Don Quijote LaPark Utsunomiya as three zones: five permanent shops (Utsunomiya Minmin, Menmen, Kouran, Ryumon and Satsuki), a daily-changing shop offering about 30 kinds of gyoza and mixed plates, and a souvenir corner with frozen raw gyoza and gyoza goods that also ships nationwide. Official hours are permanent shops Monday–Friday 11:00–20:30 (last order 20:00) and Saturdays, Sundays and holidays 11:00–21:00 (last order 20:30); the daily-changing shop is 11:00–21:00 (last order 20:30) every day; the souvenir corner is 10:00–21:00. The operator lists the hall as open year-round, notes that individual shops may keep their own closure days (its notice mentions Utsunomiya Minmin closed on Thursdays), and warns of temporary closures or shortened hours. There are about 150 seats in the permanent-shop zone and 75 in the daily shop, takeout and alcohol are available, the hall is non-smoking and has children's chairs and wheelchair access; the permanent shops do not accept credit cards while electronic money is accepted. Utsunomiya tourism lists public access as about 10 minutes on foot from JR Utsunomiya Station and notes affiliated MEGA Don Quijote parking with two hours free for purchases of ¥3,000 or more including tax. Meals, takeout and souvenirs are paid individually.",
+  "notesJa": "宇都宮餃子会公式の「来らっせ 本店」ページでは、馬場通り2-3-12、MEGAドン・キホーテ ラパーク宇都宮地下1階の店内を、常設5店（宇都宮みんみん、めんめん、香蘭、龍門、さつき）、約30種類の餃子と盛合わせを日替わりで提供する日替わり店舗、冷凍生餃子や餃子グッズを販売し全国発送も行うお土産コーナーの3ゾーンに分けて案内しています。営業時間は常設店舗が月〜金曜11:00〜20:30（L.O.20:00）、土日祝11:00〜21:00（L.O.20:30）、日替わり店舗が全日11:00〜21:00（L.O.20:30）、お土産コーナーが10:00〜21:00です。公式ページは年中無休としつつ、店舗ごとの休業（11月の案内では宇都宮みんみんが毎週木曜休業）や臨時休業・時短営業に注意を促しています。常設店舗150席・日替わり店舗75席、テイクアウト・アルコールあり、全席禁煙、お子様イス・車いす対応、常設店舗はクレジットカード不可で電子マネー可と案内されています。宇都宮観光ナビはJR宇都宮駅から徒歩約10分、MEGAドン・キホーテ提携駐車場は税込3,000円以上購入で2時間無料と案内しています。食事・持ち帰り・お土産はそれぞれ別料金です。",
+  "parking": "Use MEGA Don Quijote LaPark Utsunomiya's affiliated parking or nearby coin parking. The official Utsunomiya tourism page notes two hours free at the affiliated parking with purchases of ¥3,000 or more (tax included).",
+  "parkingJa": "MEGAドン・キホーテ ラパーク宇都宮の提携駐車場または近隣のコインパーキングを利用します。宇都宮観光ナビでは税込3,000円以上の購入で提携駐車場2時間無料と案内しています。",
+  "openingHours": "Permanent shops: Mon–Fri 11:00–20:30 (last order 20:00), Sat/Sun/holidays 11:00–21:00 (last order 20:30); daily-changing shop: 11:00–21:00 (last order 20:30); souvenir corner: 10:00–21:00. Listed as open year-round, but individual shops may keep their own closure days (the operator notes Utsunomiya Minmin is closed Thursdays in its November notice) and temporary closures or shortened hours are posted.",
+  "openingHoursJa": "常設店舗は月〜金曜11:00〜20:30（L.O.20:00）、土日祝11:00〜21:00（L.O.20:30）、日替わり店舗は11:00〜21:00（L.O.20:30）、お土産コーナーは10:00〜21:00。年中無休と案内されていますが、店舗ごとの休業（11月の案内では宇都宮みんみんが毎週木曜休業）や臨時休業・時短営業があります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.gyozakai.com/kirasse/"
+  },
+  "content": {
+    "en": {
+      "name": "Kirasse Gyoza Food Hall",
+      "description": "A basement food hall run by the Utsunomiya Gyoza Association in central Utsunomiya, combining five permanent gyoza shops, a rotating daily shop and a souvenir counter.",
+      "highlights": [
+        "Five permanent gyoza shops from well-known Utsunomiya restaurants, including Utsunomiya Minmin, Menmen, Kouran, Ryumon and Satsuki",
+        "Daily-changing shop serving around 30 gyoza varieties, including mixed plates for tasting several shops at once",
+        "Souvenir corner for frozen raw gyoza and gyoza goods; no entry fee, with individual meals and purchases separate"
+      ],
+      "notes": "Utsunomiya Gyoza Association's official Kirasse page describes the main shop at 2-3-12 Baba-dori on the basement floor of MEGA Don Quijote LaPark Utsunomiya as three zones: five permanent shops (Utsunomiya Minmin, Menmen, Kouran, Ryumon and Satsuki), a daily-changing shop offering about 30 kinds of gyoza and mixed plates, and a souvenir corner with frozen raw gyoza and gyoza goods that also ships nationwide. Official hours are permanent shops Monday–Friday 11:00–20:30 (last order 20:00) and Saturdays, Sundays and holidays 11:00–21:00 (last order 20:30); the daily-changing shop is 11:00–21:00 (last order 20:30) every day; the souvenir corner is 10:00–21:00. The operator lists the hall as open year-round, notes that individual shops may keep their own closure days (its notice mentions Utsunomiya Minmin closed on Thursdays), and warns of temporary closures or shortened hours. There are about 150 seats in the permanent-shop zone and 75 in the daily shop, takeout and alcohol are available, the hall is non-smoking and has children's chairs and wheelchair access; the permanent shops do not accept credit cards while electronic money is accepted. Utsunomiya tourism lists public access as about 10 minutes on foot from JR Utsunomiya Station and notes affiliated MEGA Don Quijote parking with two hours free for purchases of ¥3,000 or more including tax. Meals, takeout and souvenirs are paid individually.",
+      "parking": "Use MEGA Don Quijote LaPark Utsunomiya's affiliated parking or nearby coin parking. The official Utsunomiya tourism page notes two hours free at the affiliated parking with purchases of ¥3,000 or more (tax included).",
+      "openingHours": "Permanent shops: Mon–Fri 11:00–20:30 (last order 20:00), Sat/Sun/holidays 11:00–21:00 (last order 20:30); daily-changing shop: 11:00–21:00 (last order 20:30); souvenir corner: 10:00–21:00. Listed as open year-round, but individual shops may keep their own closure days (the operator notes Utsunomiya Minmin is closed Thursdays in its November notice) and temporary closures or shortened hours are posted."
+    },
+    "ja": {
+      "name": "来らっせ 本店",
+      "description": "宇都宮餃子会が運営する宇都宮市中心部の地下フードホール。常設5店、日替わり店舗、お土産コーナーで宇都宮餃子を楽しめます。",
+      "highlights": [
+        "宇都宮みんみん・めんめん・香蘭・龍門・さつきの常設5店と日替わり店舗",
+        "約30種類の餃子や5店の味を楽しめる盛合わせを提供",
+        "お土産コーナーで冷凍生餃子や餃子グッズを販売。入場無料で飲食・買い物は別料金"
+      ],
+      "notes": "宇都宮餃子会公式の「来らっせ 本店」ページでは、馬場通り2-3-12、MEGAドン・キホーテ ラパーク宇都宮地下1階の店内を、常設5店（宇都宮みんみん、めんめん、香蘭、龍門、さつき）、約30種類の餃子と盛合わせを日替わりで提供する日替わり店舗、冷凍生餃子や餃子グッズを販売し全国発送も行うお土産コーナーの3ゾーンに分けて案内しています。営業時間は常設店舗が月〜金曜11:00〜20:30（L.O.20:00）、土日祝11:00〜21:00（L.O.20:30）、日替わり店舗が全日11:00〜21:00（L.O.20:30）、お土産コーナーが10:00〜21:00です。公式ページは年中無休としつつ、店舗ごとの休業（11月の案内では宇都宮みんみんが毎週木曜休業）や臨時休業・時短営業に注意を促しています。常設店舗150席・日替わり店舗75席、テイクアウト・アルコールあり、全席禁煙、お子様イス・車いす対応、常設店舗はクレジットカード不可で電子マネー可と案内されています。宇都宮観光ナビはJR宇都宮駅から徒歩約10分、MEGAドン・キホーテ提携駐車場は税込3,000円以上購入で2時間無料と案内しています。食事・持ち帰り・お土産はそれぞれ別料金です。",
+      "parking": "MEGAドン・キホーテ ラパーク宇都宮の提携駐車場または近隣のコインパーキングを利用します。宇都宮観光ナビでは税込3,000円以上の購入で提携駐車場2時間無料と案内しています。",
+      "openingHours": "常設店舗は月〜金曜11:00〜20:30（L.O.20:00）、土日祝11:00〜21:00（L.O.20:30）、日替わり店舗は11:00〜21:00（L.O.20:30）、お土産コーナーは10:00〜21:00。年中無休と案内されていますが、店舗ごとの休業（11月の案内では宇都宮みんみんが毎週木曜休業）や臨時休業・時短営業があります。"
+    }
+  },
+  "officialWebsite": "https://www.gyozakai.com/kirasse/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Gy%C5%8Dza_001.jpg/1280px-Gy%C5%8Dza_001.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Gy%C5%8Dza_001.jpg/1280px-Gy%C5%8Dza_001.jpg",
+  "heroImageSubject": {
+    "en": "Yaki-gyoza in Utsunomiya",
+    "ja": "宇都宮の焼き餃子"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "Ocdp, CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gy%C5%8Dza_001.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for a gyoza meal and browsing the permanent, daily and souvenir sections; 1–2 hours, longer at busy meal times."
+  },
+  "walkingMin": 15,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Indoor food-hall visit with about 10 minutes on foot from JR Utsunomiya Station and short movement between seating areas and shops."
+  },
+  "indoorPercent": 100,
+  "comfort": {
+    "heatTolerance": 9,
+    "rainFriendly": 9,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Underground indoor food hall with seating, air conditioning, restrooms and wheelchair access."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.2,
+    "summer": 8.4,
+    "winter": 8.6,
+    "rain": 8.8,
+    "food": 9.6,
+    "photography": 8.2,
+    "relaxation": 8,
+    "value": 8.8,
+    "uniqueness": 8.6,
+    "family": 8.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.4,
+    "summer": 8.4,
+    "autumn": 8.6,
+    "winter": 8.6
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor basement food hall open year-round; weather has little effect on the visit, though meal-time queues vary."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Kirasse is a food hall with no entry ticket: Utsunomiya Gyoza Association presents the permanent shops, daily shop and souvenir corner as individually priced food and shopping choices. No single general admission product applies; meals, takeout and souvenirs are paid separately.",
+    "sourceUrls": [
+      "https://www.gyozakai.com/kirasse/",
+      "https://www.utsunomiya-cvb.org/spot/detail_10017.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "The official Utsunomiya Convention & Visitors Bureau page lists public-transport access to Kirasse as about 10 minutes on foot from JR Utsunomiya Station; the food hall is on the basement floor of MEGA Don Quijote LaPark Utsunomiya at 2-3-12 Baba-dori.",
+    "walkingMinutes": 10,
+    "sourceUrls": [
+      "https://www.utsunomiya-cvb.org/spot/detail_10017.html",
+      "https://www.gyozakai.com/kirasse/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "utsunomiya-city",
+    "nearbyDestinationIds": [
+      "utsunomiya-city",
+      "utsunomiya-oya",
+      "utsunomiya-futaarayama-shrine"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-527: added Kirasse Gyoza Food Hall as an indoor Utsunomiya City food hall with verified operator hours, no-admission food-hall scope, 10-minute station walking access, parking discount detail and a licensed Wikimedia Commons image of Utsunomiya yaki-gyoza.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.gyozakai.com/kirasse/",
+        "title": "Utsunomiya Gyoza Association: Kirasse main shop",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.utsunomiya-cvb.org/spot/detail_10017.html",
+        "title": "Utsunomiya Convention & Visitors Bureau: Kirasse main shop",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%A5%E3%82%89%E3%81%A3%E3%81%9B",
+        "title": "Japanese Wikipedia: 来らっせ",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Gy%C5%8Dza_001.jpg",
+        "title": "Wikimedia Commons: Yaki-gyoza in Utsunomiya",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=36.560771&mlon=139.885246#map=17/36.560771/139.885246",
+        "title": "OpenStreetMap coordinates: 36.560771, 139.885246",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.utsunomiya-cvb.org/spot/detail_10017.html",
+          "title": "Utsunomiya Convention & Visitors Bureau: Kirasse overview",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.gyozakai.com/kirasse/",
+          "title": "Utsunomiya Gyoza Association: Kirasse main shop",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.gyozakai.com/kirasse/",
+          "title": "Utsunomiya Gyoza Association: Kirasse hours, zones, facilities and closures",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.utsunomiya-cvb.org/spot/detail_10017.html",
+          "title": "Utsunomiya Convention & Visitors Bureau: Kirasse access and parking",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.gyozakai.com/kirasse/",
+          "title": "Utsunomiya Gyoza Association: Kirasse opening hours and closures",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.gyozakai.com/kirasse/",
+          "title": "Utsunomiya Gyoza Association: Kirasse zones and shopping",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.utsunomiya-cvb.org/spot/detail_10017.html",
+          "title": "Utsunomiya Convention & Visitors Bureau: Kirasse main shop",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.utsunomiya-cvb.org/spot/detail_10017.html",
+          "title": "Utsunomiya Convention & Visitors Bureau map pin: 36.560771, 139.885246",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=36.560771&mlon=139.885246#map=17/36.560771/139.885246",
+          "title": "OpenStreetMap coordinates: 36.560771, 139.885246",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.utsunomiya-cvb.org/spot/detail_10017.html",
+          "title": "Utsunomiya Convention & Visitors Bureau: walking access from JR Utsunomiya Station",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.gyozakai.com/kirasse/",
+          "title": "Utsunomiya Gyoza Association: Kirasse address",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 6.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

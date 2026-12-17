@@ -65,7 +65,10 @@
       "sortOrder": 51
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "parentDestinationId": "ashikaga-city",
+    "nearbyDestinationIds": ["ashikaga-city", "ashikaga-flower-park-tochigi"]
+  },
   "content": {
     "en": {
       "name": "Ashikaga-shi Yakata (Banna-ji)",

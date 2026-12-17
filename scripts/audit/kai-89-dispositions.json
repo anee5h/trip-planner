@@ -1143,6 +1143,11 @@
       "category": "B",
       "action": "confidence-gated",
       "reason": "KAI-526 reviewed Tottori Prefectural Museum of Art's large indoor museum comfort estimate alongside Tokyo Skytree and TOTO Museum. The shared 9/10/3 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
+    },
+    "walking:37fe81e66aaf": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-527 reviewed the 15-minute walking estimate shared by Ginza Itoya, Kabira Bay and Kirasse Gyoza Food Hall. Each is a compact urban or indoor stop where 15 minutes is a low-confidence editorial walking estimate, not verified step-free or timed route evidence; keep it confidence gated."
     }
   }
 }
