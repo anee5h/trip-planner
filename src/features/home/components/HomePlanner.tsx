@@ -156,10 +156,10 @@ function MobileOptionSheet({
       <button
         type="button"
         aria-label={title}
-        className="absolute inset-0 w-full bg-slate-950/60 backdrop-blur-sm"
+        className="absolute inset-0 w-full bg-slate-950/60 backdrop-blur-sm animate-in fade-in duration-fast"
         onClick={onClose}
       />
-      <div className="absolute inset-x-0 bottom-0 max-h-[85dvh] overflow-y-auto rounded-t-3xl border border-slate-200 bg-white p-4 pb-[env(safe-area-inset-bottom)] shadow-2xl dark:border-slate-700 dark:bg-[hsl(var(--surface-overlay))]">
+      <div className="absolute inset-x-0 bottom-0 max-h-[85dvh] overflow-y-auto rounded-t-3xl border border-slate-200 bg-white p-4 pb-[env(safe-area-inset-bottom)] shadow-2xl animate-sheet-up dark:border-slate-700 dark:bg-[hsl(var(--surface-overlay))]">
         <div className="mb-3 flex items-center justify-between">
           <h2 className="text-base font-extrabold text-slate-900 dark:text-[hsl(var(--text-primary))]">
             {title}
@@ -377,10 +377,10 @@ function TransportOptionSheet({
       <button
         type="button"
         aria-label={title}
-        className="absolute inset-0 w-full bg-slate-950/60 backdrop-blur-sm"
+        className="absolute inset-0 w-full bg-slate-950/60 backdrop-blur-sm animate-in fade-in duration-fast"
         onClick={onClose}
       />
-      <div className="absolute inset-x-0 bottom-0 max-h-[85dvh] overflow-y-auto rounded-t-3xl border border-slate-200 bg-white p-4 pb-[env(safe-area-inset-bottom)] shadow-2xl dark:border-slate-700 dark:bg-[hsl(var(--surface-overlay))]">
+      <div className="absolute inset-x-0 bottom-0 max-h-[85dvh] overflow-y-auto rounded-t-3xl border border-slate-200 bg-white p-4 pb-[env(safe-area-inset-bottom)] shadow-2xl animate-sheet-up dark:border-slate-700 dark:bg-[hsl(var(--surface-overlay))]">
         <div className="mb-3 flex items-center justify-between">
           <h2 className="text-base font-extrabold text-slate-900 dark:text-[hsl(var(--text-primary))]">
             {title}
@@ -492,7 +492,7 @@ function CustomBudgetEditor({
   return (
     <div
       data-testid="custom-budget-editor"
-      className="w-full rounded-xl border border-emerald-200 bg-emerald-50/60 px-3 py-2 dark:border-emerald-800 dark:bg-emerald-950/30"
+      className="w-full rounded-xl border border-emerald-200 bg-emerald-50/60 px-3 py-2 dark:border-emerald-800 dark:bg-emerald-950/30 animate-content-in"
     >
       <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
         <div className="flex flex-col">
@@ -997,7 +997,7 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
                 data-testid="transport-menu"
                 role="group"
                 aria-label={t("home.transport")}
-                className="absolute left-0 right-0 top-full z-30 mt-2 rounded-xl border border-slate-200 bg-white p-2 shadow-xl dark:border-[hsl(var(--border-subtle))] dark:bg-[hsl(var(--surface-overlay))]"
+                className="absolute left-0 right-0 top-full z-30 mt-2 origin-top rounded-xl border border-slate-200 bg-white p-2 shadow-xl animate-in fade-in zoom-in-95 duration-fast dark:border-[hsl(var(--border-subtle))] dark:bg-[hsl(var(--surface-overlay))]"
               >
                 <TransportToggleList
                   publicTransport={publicTransport}
@@ -1078,7 +1078,7 @@ export const HomePlanner: React.FC<HomePlannerProps> = ({
             shadow; never blurred because it scrolls with the page). */}
         <GlassSurface
           variant={mobileEditorOpen ? "sheet" : "content"}
-          className={`home-planner-card ${mobileEditorOpen ? "home-planner-filter-sheet max-h-[90dvh] w-full max-w-2xl overflow-y-auto rounded-t-3xl border p-4 pb-[env(safe-area-inset-bottom)] shadow-2xl sm:rounded-3xl" : `rounded-2xl border p-3 ${hasSearched ? "hidden" : ""}`}`}
+          className={`home-planner-card ${mobileEditorOpen ? "home-planner-filter-sheet max-h-[90dvh] w-full max-w-2xl overflow-y-auto rounded-t-3xl border p-4 pb-[env(safe-area-inset-bottom)] shadow-2xl animate-sheet-up sm:rounded-3xl" : `rounded-2xl border p-3 ${hasSearched ? "hidden" : ""}`}`}
         >
           {mobileEditorOpen && (
             <div className="mb-4 flex items-center justify-between">

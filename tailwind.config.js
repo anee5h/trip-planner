@@ -78,6 +78,18 @@ module.exports = {
         dialog: "20px",
         pill: "9999px",
       },
+      transitionDuration: {
+        press: "100ms",
+        fast: "150ms",
+        content: "180ms",
+        dialog: "200ms",
+        sheet: "250ms",
+        celebration: "400ms",
+      },
+      transitionTimingFunction: {
+        motion: "cubic-bezier(0.22, 1, 0.36, 1)",
+        "motion-out": "cubic-bezier(0, 0, 0.2, 1)",
+      },
       boxShadow: {
         card: "0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05)",
         hover:

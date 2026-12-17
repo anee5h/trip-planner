@@ -377,12 +377,12 @@ export function AuthModal({
       role="dialog"
       aria-modal="true"
       aria-label={t("auth.title", "Sign in")}
-      className="fixed inset-0 z-[100] p-4 flex items-center justify-center bg-slate-950/50 dark:bg-slate-950/75 backdrop-blur-sm animate-in fade-in duration-200"
+      className="fixed inset-0 z-[100] p-4 flex items-center justify-center bg-slate-950/50 dark:bg-slate-950/75 backdrop-blur-sm animate-in fade-in duration-dialog"
       onClick={(e) => e.target === e.currentTarget && handleCancel()}
     >
       <div
         data-testid="auth-modal-card"
-        className="relative w-full max-w-md max-h-[90vh] sm:max-h-[85vh] rounded-dialog p-6 sm:p-8 flex flex-col overflow-hidden bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl"
+        className="relative w-full max-w-md max-h-[90vh] sm:max-h-[85vh] rounded-dialog p-6 sm:p-8 flex flex-col overflow-hidden bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl animate-dialog-pop"
       >
         {/* Close */}
         <button

@@ -104,15 +104,15 @@ function HomeHeavyFallback() {
       <div className="container mx-auto px-4 max-w-6xl">
         <div className="mb-4 flex items-start justify-between gap-3 sm:mb-6">
           <div className="min-w-0">
-            <div className="h-7 w-48 animate-pulse rounded bg-slate-200/70 dark:bg-slate-800/70 sm:h-8" />
-            <div className="mt-1 h-4 w-64 animate-pulse rounded bg-slate-200/60 dark:bg-slate-800/60" />
+            <div className="h-7 w-48 motion-safe:animate-pulse rounded bg-slate-200/70 dark:bg-slate-800/70 sm:h-8" />
+            <div className="mt-1 h-4 w-64 motion-safe:animate-pulse rounded bg-slate-200/60 dark:bg-slate-800/60" />
           </div>
         </div>
         <div className="-mx-4 flex gap-3 overflow-x-hidden px-4 py-2 md:mx-0 md:px-10 sm:gap-4">
           {Array.from({ length: 5 }).map((_, index) => (
             <div
               key={index}
-              className="h-40 w-[46vw] min-w-[160px] max-w-[180px] shrink-0 animate-pulse rounded-2xl bg-slate-200/60 dark:bg-slate-800/60 sm:w-[250px] sm:min-w-[250px] sm:max-w-[250px]"
+              className="h-40 w-[46vw] min-w-[160px] max-w-[180px] shrink-0 motion-safe:animate-pulse rounded-2xl bg-slate-200/60 dark:bg-slate-800/60 sm:w-[250px] sm:min-w-[250px] sm:max-w-[250px]"
             />
           ))}
         </div>
@@ -611,7 +611,7 @@ function HomeSurface() {
                   type="button"
                   aria-label={t("home.refine.close")}
                   onClick={closeRefine}
-                  className="fixed inset-0 z-40 bg-slate-950/40 lg:bg-transparent"
+                  className="fixed inset-0 z-40 bg-slate-950/40 animate-in fade-in duration-fast lg:bg-transparent"
                 />
                 <div
                   ref={refinePanelRef}
@@ -621,7 +621,7 @@ function HomeSurface() {
                   aria-label={t("home.refine.title", {
                     count: activeFilterCount,
                   })}
-                  className="fixed inset-x-0 bottom-0 z-50 max-h-[85dvh] overflow-y-auto rounded-t-dialog bg-white p-4 shadow-xl dark:bg-slate-900 lg:max-h-none lg:overflow-visible lg:absolute lg:inset-x-auto lg:bottom-auto lg:right-0 lg:top-full lg:mt-2 lg:w-[560px] lg:rounded-dialog lg:border lg:border-slate-200"
+                  className="fixed inset-x-0 bottom-0 z-50 max-h-[85dvh] overflow-y-auto rounded-t-dialog bg-white p-4 shadow-xl animate-refine-panel dark:bg-slate-900 lg:max-h-none lg:overflow-visible lg:absolute lg:inset-x-auto lg:bottom-auto lg:right-0 lg:top-full lg:mt-2 lg:w-[560px] lg:rounded-dialog lg:border lg:border-slate-200"
                 >
                   <div className="mb-2 flex items-center justify-between">
                     <h2 className="text-base font-bold">

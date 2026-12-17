@@ -338,7 +338,7 @@ export default function TravelDatePicker({
           aria-description={descriptionText}
           className={cn(
             btnClassName,
-            "relative flex flex-col items-center justify-center h-10 w-full rounded-xl text-xs font-bold transition-all focus:outline-none focus:ring-2 focus:ring-emerald-500/50",
+            "relative flex flex-col items-center justify-center h-10 w-full rounded-xl text-xs font-bold transition-colors duration-fast focus:outline-none focus:ring-2 focus:ring-emerald-500/50",
             isSelected &&
               "bg-emerald-700 text-white shadow-sm z-10 hover:bg-emerald-800 font-extrabold",
             isTripEnd &&
@@ -405,7 +405,7 @@ export default function TravelDatePicker({
         aria-haspopup="dialog"
         aria-expanded={isOpen}
         className={cn(
-          "inline-flex h-11 w-full min-w-0 items-center justify-between gap-1.5 rounded-control border px-3 text-xs font-bold shadow-sm transition-all focus:outline-none focus:ring-2 focus:ring-emerald-500/50 sm:w-auto",
+          "inline-flex h-11 w-full min-w-0 items-center justify-between gap-1.5 rounded-control border px-3 text-xs font-bold shadow-sm transition-colors duration-fast focus:outline-none focus:ring-2 focus:ring-emerald-500/50 sm:w-auto",
           isSelectedStyle
             ? "border-emerald-700 bg-emerald-50 text-emerald-800 dark:border-emerald-700 dark:bg-emerald-950/70 dark:text-emerald-200"
             : "border-slate-200 bg-slate-50 text-slate-700 hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300",
@@ -432,7 +432,7 @@ export default function TravelDatePicker({
             aria-label={t("datePicker.close", {
               defaultValue: "Close date picker",
             })}
-            className="fixed inset-0 z-40 bg-slate-950/40 backdrop-blur-xs sm:hidden"
+            className="fixed inset-0 z-40 bg-slate-950/40 backdrop-blur-xs animate-in fade-in duration-fast sm:hidden"
             onClick={handleClose}
           />
 
@@ -443,7 +443,7 @@ export default function TravelDatePicker({
             aria-label={t("datePicker.chooseTravelDate", {
               defaultValue: "Choose travel date",
             })}
-            className="fixed inset-x-3 bottom-4 z-50 max-h-[85dvh] overflow-y-auto rounded-2xl border border-slate-200 bg-white p-3.5 shadow-2xl dark:border-slate-800 dark:bg-slate-950 sm:absolute sm:left-0 sm:right-auto sm:bottom-auto sm:top-full sm:mt-2 sm:w-[330px] sm:max-h-none sm:rounded-2xl"
+            className="fixed inset-x-3 bottom-4 z-50 max-h-[85dvh] overflow-y-auto rounded-2xl border border-slate-200 bg-white p-3.5 shadow-2xl animate-dialog-panel dark:border-slate-800 dark:bg-slate-950 sm:absolute sm:left-0 sm:right-auto sm:bottom-auto sm:top-full sm:mt-2 sm:w-[330px] sm:max-h-none sm:rounded-2xl"
           >
             {/* Popover Header */}
             <div className="flex items-center justify-between pb-2 border-b border-slate-100 dark:border-slate-800">

@@ -165,7 +165,7 @@ export function FeedbackModal({ isOpen, onClose }: FeedbackModalProps) {
   return createPortal(
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
       <div
-        className="fixed inset-0 bg-slate-900/60 backdrop-blur-sm animate-in fade-in duration-150"
+        className="fixed inset-0 bg-slate-900/60 backdrop-blur-sm animate-in fade-in duration-fast"
         onClick={handleClose}
       />
 
@@ -175,7 +175,7 @@ export function FeedbackModal({ isOpen, onClose }: FeedbackModalProps) {
         aria-modal="true"
         aria-labelledby="feedback-modal-title"
         tabIndex={-1}
-        className="relative bg-white dark:bg-slate-900 rounded-3xl shadow-2xl border border-slate-200 dark:border-slate-800 w-full max-w-md max-h-[90vh] sm:max-h-[85vh] m-4 sm:m-0 overflow-hidden animate-in fade-in zoom-in-95 duration-150 z-10 flex flex-col p-4 sm:p-6"
+        className="relative bg-white dark:bg-slate-900 rounded-3xl shadow-2xl border border-slate-200 dark:border-slate-800 w-full max-w-md max-h-[90vh] sm:max-h-[85vh] m-4 sm:m-0 overflow-hidden animate-dialog-pop z-10 flex flex-col p-4 sm:p-6"
       >
         <div className="flex items-center justify-between pb-4 border-b border-slate-100 dark:border-slate-800 shrink-0">
           <div className="flex items-center gap-2.5">
@@ -254,7 +254,7 @@ export function FeedbackModal({ isOpen, onClose }: FeedbackModalProps) {
                   <button
                     type="button"
                     onClick={() => setFeedbackType("general")}
-                    className={`flex items-center justify-center gap-1.5 py-2 px-3 rounded-2xl text-xs font-bold border transition-all ${
+                    className={`flex items-center justify-center gap-1.5 py-2 px-3 rounded-2xl text-xs font-bold border transition-colors ${
                       feedbackType === "general"
                         ? "bg-emerald-50 dark:bg-emerald-950/60 border-emerald-700/50 text-emerald-700 dark:text-emerald-300 shadow-2xs"
                         : "bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800/40"
@@ -267,7 +267,7 @@ export function FeedbackModal({ isOpen, onClose }: FeedbackModalProps) {
                   <button
                     type="button"
                     onClick={() => setFeedbackType("feature")}
-                    className={`flex items-center justify-center gap-1.5 py-2 px-3 rounded-2xl text-xs font-bold border transition-all ${
+                    className={`flex items-center justify-center gap-1.5 py-2 px-3 rounded-2xl text-xs font-bold border transition-colors ${
                       feedbackType === "feature"
                         ? "bg-emerald-50 dark:bg-emerald-950/60 border-emerald-700/50 text-emerald-700 dark:text-emerald-300 shadow-2xs"
                         : "bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800/40"
@@ -280,7 +280,7 @@ export function FeedbackModal({ isOpen, onClose }: FeedbackModalProps) {
                   <button
                     type="button"
                     onClick={() => setFeedbackType("bug")}
-                    className={`flex items-center justify-center gap-1.5 py-2 px-3 rounded-2xl text-xs font-bold border transition-all ${
+                    className={`flex items-center justify-center gap-1.5 py-2 px-3 rounded-2xl text-xs font-bold border transition-colors ${
                       feedbackType === "bug"
                         ? "bg-emerald-50 dark:bg-emerald-950/60 border-emerald-700/50 text-emerald-700 dark:text-emerald-300 shadow-2xs"
                         : "bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800/40"
@@ -303,7 +303,7 @@ export function FeedbackModal({ isOpen, onClose }: FeedbackModalProps) {
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   placeholder={t("feedbackModal.placeholder")}
-                  className="w-full p-3 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl text-base sm:text-xs placeholder:text-slate-500 focus:outline-hidden focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-700 resize-none transition-all"
+                  className="w-full p-3 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl text-base sm:text-xs placeholder:text-slate-500 focus:outline-hidden focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-700 resize-none transition-colors"
                 />
               </div>
 
@@ -320,7 +320,7 @@ export function FeedbackModal({ isOpen, onClose }: FeedbackModalProps) {
                 <Button
                   type="submit"
                   disabled={!message.trim() || isSubmitting}
-                  className="bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs rounded-2xl px-4 py-2 flex items-center gap-1.5 shadow-sm active:scale-95 transition-all"
+                  className="bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs rounded-2xl px-4 py-2 flex items-center gap-1.5 shadow-sm active:scale-95 transition-colors"
                 >
                   {isSubmitting ? (
                     <>

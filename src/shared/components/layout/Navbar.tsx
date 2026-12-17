@@ -155,7 +155,7 @@ function AccountMenu({
             <button
               type="button"
               aria-label={t("actions.close")}
-              className="fixed inset-0 z-[60] cursor-default bg-slate-950/40 backdrop-blur-[1px]"
+              className="fixed inset-0 z-[60] cursor-default bg-slate-950/40 backdrop-blur-[1px] animate-in fade-in duration-fast"
               onClick={() => {
                 onOpenChange(false);
                 triggerRef.current?.focus();
@@ -166,7 +166,7 @@ function AccountMenu({
               role="dialog"
               aria-modal="true"
               aria-labelledby={`${menuId}-title`}
-              className="fixed inset-y-0 right-0 z-[70] flex w-[min(22rem,calc(100vw-1rem))] flex-col border-l border-slate-200 bg-white shadow-2xl dark:border-slate-800 dark:bg-slate-950"
+              className="fixed inset-y-0 right-0 z-[70] flex w-[min(22rem,calc(100vw-1rem))] flex-col border-l border-slate-200 bg-white shadow-2xl animate-drawer-slide dark:border-slate-800 dark:bg-slate-950"
             >
               <div className="flex items-center justify-between border-b border-slate-200 px-5 py-4 dark:border-slate-800">
                 <h2
@@ -505,7 +505,7 @@ export default function Navbar() {
               <Languages className="h-5 w-5" aria-hidden="true" />
             </button>
             {languageMenuOpen && (
-              <div className="absolute right-0 top-[calc(100%+0.5rem)] z-[60] w-36 rounded-xl border border-slate-200 bg-white p-1 shadow-xl dark:border-slate-700 dark:bg-slate-900">
+              <div className="absolute right-0 top-[calc(100%+0.5rem)] z-[60] w-36 origin-top-right rounded-xl border border-slate-200 bg-white p-1 shadow-xl animate-in fade-in zoom-in-95 duration-fast dark:border-slate-700 dark:bg-slate-900">
                 {[
                   ["en", "English"],
                   ["ja", "日本語"],

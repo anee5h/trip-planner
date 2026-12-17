@@ -77,7 +77,7 @@ export function SearchResults({
                     key={item.id}
                     onClick={() => onSelect(item)}
                     onMouseEnter={() => onHoverIndex(globalIndex)}
-                    className={`${isHiddenOnMobile ? "hidden sm:flex" : ""} w-full flex items-center justify-between py-3.5 px-4 rounded-2xl transition-all text-left group ${
+                    className={`${isHiddenOnMobile ? "hidden sm:flex" : ""} w-full flex items-center justify-between py-3.5 px-4 rounded-2xl motion-safe:transition-[background-color,border-color,transform] duration-fast text-left group ${
                       isSelected
                         ? "bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-300 dark:border-emerald-800 shadow-sm"
                         : "hover:bg-slate-100/80 dark:hover:bg-slate-800/60 border border-transparent"
@@ -86,7 +86,7 @@ export function SearchResults({
                     <div className="flex items-center gap-3.5 min-w-0">
                       {ItemIcon && (
                         <div
-                          className={`p-2.5 rounded-xl shrink-0 transition-transform ${
+                          className={`p-2.5 rounded-xl shrink-0 motion-safe:transition-transform duration-fast ${
                             isSelected
                               ? "bg-emerald-700 text-white scale-105"
                               : "bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-300 group-hover:scale-105"

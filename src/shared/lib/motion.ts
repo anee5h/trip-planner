@@ -1,31 +1,64 @@
 /**
- * Meguruto motion system.
- * Single source of truth for animation classes.
+ * Meguruto motion system (KAI-502).
+ * Single source of truth for animation classes and canvas timings.
  *
  * Duration tiers:
- *   fast   = 150ms  (micro-interactions, hover states)
- *   normal = 250ms  (page transitions, reveals)
- *   slow   = 400ms  (celebrations, emphasis)
+ *   press       = 100ms  (button press feedback)
+ *   fast        = 150ms  (hover, selection, micro-interactions)
+ *   content     = 180ms  (fades, tab panels, content replacement)
+ *   dialog      = 200ms  (centred dialogs)
+ *   sheet       = 250ms  (bottom sheets and side drawers)
+ *   celebration = 400ms  (achievements and emphasis)
  */
 
+export const MOTION_DURATION = {
+  press: 100,
+  fast: 150,
+  content: 180,
+  dialog: 200,
+  sheet: 250,
+  celebration: 400,
+} as const;
+
+export const MOTION_EASE = "cubic-bezier(0.22, 1, 0.36, 1)";
+
 export const motion = {
-  /** Page mount: fade-in-up, normal (250ms) */
+  /** Route mount: opacity-only so fixed chrome never gets a transform ancestor. */
+  routeFade: "animate-route-fade",
+
+  /** Page mount: fade-in-up, content tier (180ms). */
   pageEnter: "animate-page-enter",
 
-  /** Card hover: shadow lift + subtle rise, fast (150ms) */
+  /** Card hover: shadow lift + subtle rise, fast (150ms). */
   cardHover:
-    "transition-all duration-150 hover:shadow-hover hover:-translate-y-0.5",
+    "motion-safe:transition-[transform,box-shadow] duration-fast hover:shadow-hover hover:-translate-y-0.5",
 
-  /** Drawer slide-in, normal (250ms) */
+  /** Dialog panel: centred pop on desktop, slide-up sheet on phones. */
+  dialogPanel: "animate-dialog-panel",
+  dialogPop: "animate-dialog-pop",
+  sheetUp: "animate-sheet-up",
   drawerSlide: "animate-drawer-slide",
 
-  /** Badge unlock: radial glow + scale pop, slow (400ms) */
-  badgeUnlock: "animate-badge-unlock",
+  /** Content and tab panel reveals, content tier (180ms). */
+  contentIn: "animate-content-in",
+  tabPanel: "animate-tab-panel",
+  listItem: "animate-list-item",
 
-  /** Progress bar fill, slow (400ms) */
+  /** Save/favourite icon pop, celebration tier. */
+  favoritePop: "animate-favorite-pop",
+
+  /** Achievement celebration, slow (400ms). */
+  badgeUnlock: "animate-badge-unlock",
   progressFill: "animate-progress-fill",
 
-  /** Stagger delay for list items */
+  /** Stagger delay for list items. */
   stagger: (index: number, baseDelay = 50) =>
     ({ style: { animationDelay: `${index * baseDelay}ms` } }) as const,
 } as const;
+
+/** True when the user asks the browser to reduce non-essential motion. */
+export function prefersReducedMotion(): boolean {
+  if (typeof window === "undefined" || typeof window.matchMedia !== "function")
+    return false;
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}

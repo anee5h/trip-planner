@@ -158,7 +158,7 @@ export default function WhereLocationPicker({
       <button
         type="button"
         onClick={() => setOpen(!open)}
-        className={`flex h-11 w-full items-center gap-1.5 rounded-control border px-3 text-xs font-medium transition-all sm:w-auto ${
+        className={`flex h-11 w-full items-center gap-1.5 rounded-control border px-3 text-xs font-medium transition-colors duration-fast sm:w-auto ${
           totalSelections > 0 || selectedRegions.length > 0
             ? "border-emerald-700 bg-emerald-50 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-300 font-bold"
             : "border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 text-slate-700 dark:text-slate-300 hover:border-emerald-700"
