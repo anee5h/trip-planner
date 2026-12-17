@@ -1631,6 +1631,11 @@ export default function Destinations() {
         partySize={partySize}
         setPartySize={(size) => {
           setPartySize(size);
+          updateTripContext({
+            partySize: size,
+            partySizeExplicit: true,
+            childCount: undefined,
+          });
         }}
         weather={weather}
         setWeather={setWeather}

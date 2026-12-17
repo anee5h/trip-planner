@@ -373,6 +373,31 @@ describe("Destinations date filter", () => {
     expect(container.textContent).toContain("4 people");
   }, 20000);
 
+  it("writes a party size chosen in Explore back to trip context as explicit", async () => {
+    const container = renderDestinationsWithContext(null, 2);
+    await act(async () => {
+      await new Promise((resolve) => setTimeout(resolve, 60));
+    });
+    const filtersButton = Array.from(container.querySelectorAll("button")).find(
+      (button) => button.textContent === "Filters",
+    );
+    expect(filtersButton).toBeDefined();
+    act(() => filtersButton!.click());
+    const increase = container.querySelector<HTMLButtonElement>(
+      'button[aria-label="Increase party size"]',
+    );
+    expect(increase).not.toBeNull();
+    act(() => increase!.click());
+    await act(async () => {
+      await new Promise((resolve) => setTimeout(resolve, 30));
+    });
+    const stored = JSON.parse(
+      sessionStorage.getItem("meguruto-active-trip-context") ?? "{}",
+    );
+    expect(stored.context?.partySize).toBe(3);
+    expect(stored.context?.partySizeExplicit).toBe(true);
+  }, 20000);
+
   it("keeps a deliberate 2-person trip choice over a saved preference", async () => {
     authMock.user = {
       id: "user-1",
