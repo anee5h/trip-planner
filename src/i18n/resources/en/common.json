@@ -993,6 +993,13 @@
       "seasonal": "Typical conditions for {{month}}",
       "mixed": "Origin forecast for {{day}} · typical conditions for {{month}}"
     },
+    "restrictions": {
+      "details": "Details",
+      "hoursTickets": "Hours & tickets",
+      "suzukaClosed": "Closed Jan 12–21 and 26–29, 2027",
+      "suzukaDetails": "Closed for inspection. Hours vary by date. For rides, choose the Park Passport.",
+      "official": "Official hours and tickets"
+    },
     "tabs": {
       "openPlan": "View day plan",
       "estimate": "Trip estimate for {{count}}",

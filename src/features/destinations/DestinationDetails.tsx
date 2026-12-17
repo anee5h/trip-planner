@@ -1973,7 +1973,7 @@ export default function DestinationDetails() {
         ref={setHeroElement}
         className="mx-auto grid w-full max-w-6xl items-center gap-5 pb-6 lg:grid-cols-2 lg:gap-10 lg:px-4 lg:pt-8"
       >
-        <div className="relative h-[clamp(210px,60vw,360px)] overflow-hidden lg:order-last lg:h-full lg:min-h-80 lg:rounded-image">
+        <div className="relative h-[clamp(210px,60vw,360px)] overflow-hidden lg:order-last lg:w-full lg:h-auto lg:aspect-[8/5] lg:rounded-image">
           {/* Top Header Bar for Back & Action Buttons */}
           <div className="absolute top-0 left-0 right-0 p-4 z-20 flex items-center justify-between pointer-events-none">
             <Link
@@ -2228,10 +2228,6 @@ export default function DestinationDetails() {
             }}
             className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center"
           >
-            <DecisionCriticalRestrictionNotice
-              destination={destination}
-              locale={locale}
-            />
             <div className="flex gap-2 sm:contents">
               {/* Primary CTA: Add to Itinerary (single dominant action) */}
               <button
@@ -2362,6 +2358,12 @@ export default function DestinationDetails() {
           </div>
         </div>
       </div>
+
+      <DecisionCriticalRestrictionNotice
+        key={destination.id}
+        destination={destination}
+        locale={locale}
+      />
 
       <DestinationDetailStickyBar
         visible={stickyTop !== null}

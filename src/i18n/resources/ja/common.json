@@ -993,6 +993,13 @@
       "seasonal": "{{month}}の平年並みの気候",
       "mixed": "{{day}}の出発地予報・{{month}}の平年並みの気候"
     },
+    "restrictions": {
+      "details": "詳細",
+      "hoursTickets": "営業時間・料金",
+      "suzukaClosed": "2027年1月12〜21日・26〜29日は休園",
+      "suzukaDetails": "施設点検のため休園します。営業時間は日によって異なります。乗り物を利用するならパークパスポートをご確認ください。",
+      "official": "公式サイトで営業時間・料金を確認"
+    },
     "tabs": {
       "openPlan": "日程プランを見る",
       "estimate": "{{count}}人分の旅行費用の目安",
