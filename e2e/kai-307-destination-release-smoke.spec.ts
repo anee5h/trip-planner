@@ -1104,6 +1104,42 @@ for (const [ticket, id, name, description] of [
     "Gujo Food Sample Workshop Sample Kobo",
     /food-sample workshop and shop in Gujo Hachiman/,
   ],
+  [
+    "KAI-530",
+    "senkoji-temple-onomichi",
+    "Senkoji Temple Onomichi",
+    /Historic Shingon temple on the wooded hillside of Mt\. Senkoji/,
+  ],
+  [
+    "KAI-530",
+    "onomichi-city-museum-art",
+    "Onomichi City Museum of Art",
+    /Municipal art museum in Senkoji Park on the hillside above Onomichi/,
+  ],
+  [
+    "KAI-530",
+    "onomichi-port-shimanami-cycling-segment",
+    "Onomichi Port Shimanami Cycling Segment",
+    /self-guided Shimanami Kaido cycling segment starting at Shimanami Japan/,
+  ],
+  [
+    "KAI-530",
+    "yamato-museum",
+    "Yamato Museum",
+    /Kure's maritime history museum, built around a 26\.3-metre 1\/10-scale/,
+  ],
+  [
+    "KAI-530",
+    "jmsdf-kure-museum",
+    "JMSDF Kure Museum",
+    /free museum in Kure built around the retired JMSDF submarine Akishio/,
+  ],
+  [
+    "KAI-530",
+    "takehara-townscape-preservation-district",
+    "Takehara Townscape Preservation District",
+    /nationally designated Important Preservation District of traditional buildings in Takehara/,
+  ],
 ] as const) {
   test(
     ticket + " guest can find " + name + " and add/save it",

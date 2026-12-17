@@ -1,0 +1,570 @@
+{
+  "id": "onomichi-port-shimanami-cycling-segment",
+  "name": "Onomichi Port Shimanami Cycling Segment",
+  "nameJa": "尾道港発 しまなみ海道サイクリング区間",
+  "aliases": [
+    "尾道港レンタサイクルターミナル",
+    "尾道港発 しまなみ海道サイクリング区間",
+    "尾道港レンタサイクルターミナル発 しまなみ海道サイクリング",
+    "尾道駅前レンタサイクル",
+    "尾道駅前レンタサイクルターミナル",
+    "しまなみ海道サイクリング（尾道〜向島・因島）",
+    "Onomichi Port Shimanami cycle terminal",
+    "Onomichi Port Shimanami Cycling Segment",
+    "Onomichi Station Front Rental Cycle Terminal",
+    "Shimanami Kaido cycling from Onomichi",
+    "因島大橋",
+    "Innoshima Bridge"
+  ],
+  "prefecture": "Hiroshima",
+  "region": "Chugoku",
+  "kind": "mixed",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Hiroshima:onomichi",
+  "coordinates": {
+    "lat": 34.404297,
+    "lng": 133.192886
+  },
+  "categories": [
+    "Cycling",
+    "Bicycle Rental",
+    "Route",
+    "Island",
+    "Bridge",
+    "Outdoor",
+    "Sports",
+    "Shimanami Kaido"
+  ],
+  "tags": [
+    "Onomichi Port Shimanami Cycling Segment",
+    "尾道港発 しまなみ海道サイクリング区間",
+    "Onomichi",
+    "尾道",
+    "Hiroshima",
+    "広島",
+    "Shimanami Kaido",
+    "しまなみ海道",
+    "Cycling",
+    "サイクリング",
+    "Bicycle Rental",
+    "レンタサイクル",
+    "Mukaishima",
+    "向島",
+    "Innoshima",
+    "因島",
+    "Innoshima Bridge",
+    "因島大橋",
+    "Bridge",
+    "橋",
+    "Island",
+    "島",
+    "Ferry",
+    "フェリー",
+    "Seto Inland Sea",
+    "瀬戸内海",
+    "Outdoor",
+    "アウトドア"
+  ],
+  "description": "A self-guided Shimanami Kaido cycling segment starting at Shimanami Japan's Onomichi rental cycle terminal, taking the ferry across Onomichi Channel to Mukaishima and riding across the island to Innoshima Bridge; official model courses cover a roughly 18 km, 2-hour Mukaishima loop or a roughly 30 km, 3–4 hour route to Ikuchijima with a Setoda ferry return.",
+  "highlights": [
+    "Start from the Onomichi Station Front rental cycle terminal (the Onomichi-side terminal listed by Shimanami Japan; older guides use the Onomichi Port terminal name)",
+    "Cross Onomichi Channel by ferry to Mukaishima and ride to the 1,270 m Innoshima Bridge on a dedicated bicycle and pedestrian path",
+    "Return to any Shimanami rental terminal for a drop-off fee, or loop back to Onomichi; check ferry timetables, winds and weather"
+  ],
+  "notes": "Official Shimanami Japan terminal information lists the Onomichi-side rental cycle terminal as No.1 Onomichi Station Front Rental Cycle (尾道駅前レンタサイクル) at 1-10 Togosho-cho, Onomichi, open 08:00–19:00 March–November and 08:00–18:00 December–February; older guides still use the former Onomichi Port rental cycle terminal name, which is kept as a search alias. Rental fees (official page checked December 17, 2026; prices subject to change): adult cross bike or city cycle ¥3,000 per day, electric-assist bicycle ¥4,000 per day, E-bike ¥8,000 per day (same-day return only, height 145 cm+), tandem ¥4,000 per day (same-day return, loan terminals only), children's bike ¥1,000 per day; drop-off at a different terminal is ¥1,000 adult / ¥500 child; helmets are lent free with a rental; multi-day rental is available for cross/city, electric-assist and children's bikes. Other terminals (Mukaishima, Innoshima, Ikuchijima/Setoda, Omishima and Imabari) generally open 09:00–17:00; the official November 20, 2026 notice lists Mukaishima and Setoda Sunset Beach closed December 29–January 3 and Setoda closed December 29–31, while terminal No.1 is open through the New Year period, so plan returns within terminal hours. Ferries are required from Onomichi to Mukaishima because the Shin-Onomichi Bridge has no bicycle/pedestrian path and the Onomichi Bridge is narrow and busy; Onomichi City lists Ekimae Ferry (adult ¥100, bicycle ¥110 per the city fare PDF) and Onomichi Ferry. Official model courses list a beginner Onomichi–Mukaishima loop of about 18 km / 2 hours and an intermediate Onomichi–Mukaishima–Innoshima–Ikuchijima route returning by ferry from Setoda at about 30 km / 3–4 hours. Innoshima Bridge is a 1,270 m suspension bridge with a 770 m central span and a cycling path about 58 m above the sea; JB Honshi warns of strong bridge winds, notes some bridge sections share space with small motorcycles, prohibits night riding and lists bicycle bridge tolls as waived until March 31, 2028 (posted tolls after that include ¥50 for Innoshima Bridge). Return options include retracing the route to Onomichi or dropping off at another Shimanami Japan terminal for the drop-off fee; check ferry and terminal hours, weather, wind warnings and rental stock, especially during Golden Week and Obon. The full Shimanami Kaido continues beyond Innoshima to Ikuchijima, Omishima and Imabari; this record stays scoped to the Onomichi-side segment and does not duplicate existing bridge or route records from the Imabari end.",
+  "notesJa": "しまなみジャパンの公式ターミナル情報では、尾道側のレンタサイクルターミナルはNo.1「尾道駅前レンタサイクル」（尾道市東御所町1-10）と案内されており、3月〜11月は8:00〜19:00、12月〜2月は8:00〜18:00です。古い案内には「尾道港レンタサイクルターミナル」の名称も残るため検索用エイリアスに含めています。料金（2026年12月17日確認、変更の場合あり）：大人のクロスバイク・シティサイクル1日3,000円、電動アシスト自転車1日4,000円、E-bike1日8,000円（当日返却のみ・身長145cm以上）、タンデム1日4,000円（当日返却のみ・貸出拠点のみ）、小学生以下のキッズバイク1日1,000円。別ターミナルへの乗捨ては大人1,000円・小学生以下500円。ヘルメットはレンタル利用者に無料貸出、クロス・シティ・電動アシスト・キッズは複数日利用可です。向島・因島・生口島（瀬戸田）・大三島・今治側の各ターミナルはおおむね9:00〜17:00で、2026年11月20日のお知らせでは向島と瀬戸田サンセットビーチが12月29日〜1月3日休業、瀬戸田町観光案内所が12月29日〜31日休業、No.1は年末年始も営業するとされています。尾道から向島へは、新尾道大橋に自転車歩行者道がなく尾道大橋も道幅が狭く交通量が多いため渡船を利用します。尾道市の案内では駅前渡船（大人100円、自転車110円、市の運賃表PDF）と尾道渡船があります。公式モデルコースでは初心者向けの尾道〜向島一周が約18km・2時間、中級の尾道〜向島〜因島〜生口島〜（フェリー）〜尾道港が約30km・3〜4時間です。因島大橋は全長1,270m・中央支間長770mの吊橋で、自転車道は海面から約58m。JB本四高速は橋上の強風、一部区間での原付との共用、夜間走行の禁止を案内し、自転車の橋梁料金は2028年3月31日まで無料（それ以降の掲載料金は因島大橋50円など）としています。帰路は同じルートを戻るか、別ターミナルへ乗捨て（別料金）が選べます。渡船・ターミナルの営業時間、天候、風、混雑期の在庫を確認してください。しまなみ海道は因島の先も生口島・大三島・今治へ続きますが、この記録は尾道側区間に限定し、今治側の既存橋梁・ルート記録と重複しません。",
+  "parking": "No dedicated free parking at the Onomichi Station Front rental terminal; the official terminal listing notes paid parking in the JR Onomichi Station/Onomichi Port area. At island terminals, Mukaishima has free parking (7:30–22:00, rental users only; closed December 29–January 3), Innoshima has paid parking, and Setoda has free parking; check each terminal page before driving.",
+  "parkingJa": "尾道駅前レンタサイクルに専用の無料駐車場はなく、公式ターミナル情報ではJR尾道駅・尾道港周辺の有料駐車場が案内されています。島側では向島が無料駐車場（7:30〜22:00、レンタル利用者のみ、12月29日〜1月3日休み）、因島が有料、瀬戸田が無料です。車で向かう場合は各ターミナルの案内を確認してください。",
+  "openingHours": "Onomichi Station Front rental terminal: 08:00–19:00 March–November; 08:00–18:00 December–February (open year-end; the official November 20, 2026 notice lists no year-end closure for terminal No.1). Other Shimanami Japan terminals generally 09:00–17:00, with Mukaishima and Setoda Sunset Beach closed December 29–January 3 and Setoda closed December 29–31. Return within terminal hours; night riding is prohibited. Ferries run separately; check timetables and weather.",
+  "openingHoursJa": "尾道駅前レンタサイクル：3月〜11月8:00〜19:00、12月〜2月8:00〜18:00（2026年11月20日のお知らせではNo.1は年末年始も休業なし）。その他ターミナルはおおむね9:00〜17:00で、向島・瀬戸田サンセットビーチは12月29日〜1月3日休業、瀬戸田町観光案内所は12月29日〜31日休業。ターミナル営業時間内に返却し、夜間走行は禁止です。渡船は別運行のため時刻表と天候を確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://shimanami-cycle.or.jp/rental/202611/9874"
+  },
+  "content": {
+    "en": {
+      "name": "Onomichi Port Shimanami Cycling Segment",
+      "description": "A self-guided Shimanami Kaido cycling segment starting at Shimanami Japan's Onomichi rental cycle terminal, taking the ferry across Onomichi Channel to Mukaishima and riding across the island to Innoshima Bridge; official model courses cover a roughly 18 km, 2-hour Mukaishima loop or a roughly 30 km, 3–4 hour route to Ikuchijima with a Setoda ferry return.",
+      "highlights": [
+        "Start from the Onomichi Station Front rental cycle terminal (the Onomichi-side terminal listed by Shimanami Japan; older guides use the Onomichi Port terminal name)",
+        "Cross Onomichi Channel by ferry to Mukaishima and ride to the 1,270 m Innoshima Bridge on a dedicated bicycle and pedestrian path",
+        "Return to any Shimanami rental terminal for a drop-off fee, or loop back to Onomichi; check ferry timetables, winds and weather"
+      ],
+      "notes": "Official Shimanami Japan terminal information lists the Onomichi-side rental cycle terminal as No.1 Onomichi Station Front Rental Cycle (尾道駅前レンタサイクル) at 1-10 Togosho-cho, Onomichi, open 08:00–19:00 March–November and 08:00–18:00 December–February; older guides still use the former Onomichi Port rental cycle terminal name, which is kept as a search alias. Rental fees (official page checked December 17, 2026; prices subject to change): adult cross bike or city cycle ¥3,000 per day, electric-assist bicycle ¥4,000 per day, E-bike ¥8,000 per day (same-day return only, height 145 cm+), tandem ¥4,000 per day (same-day return, loan terminals only), children's bike ¥1,000 per day; drop-off at a different terminal is ¥1,000 adult / ¥500 child; helmets are lent free with a rental; multi-day rental is available for cross/city, electric-assist and children's bikes. Other terminals (Mukaishima, Innoshima, Ikuchijima/Setoda, Omishima and Imabari) generally open 09:00–17:00; the official November 20, 2026 notice lists Mukaishima and Setoda Sunset Beach closed December 29–January 3 and Setoda closed December 29–31, while terminal No.1 is open through the New Year period, so plan returns within terminal hours. Ferries are required from Onomichi to Mukaishima because the Shin-Onomichi Bridge has no bicycle/pedestrian path and the Onomichi Bridge is narrow and busy; Onomichi City lists Ekimae Ferry (adult ¥100, bicycle ¥110 per the city fare PDF) and Onomichi Ferry. Official model courses list a beginner Onomichi–Mukaishima loop of about 18 km / 2 hours and an intermediate Onomichi–Mukaishima–Innoshima–Ikuchijima route returning by ferry from Setoda at about 30 km / 3–4 hours. Innoshima Bridge is a 1,270 m suspension bridge with a 770 m central span and a cycling path about 58 m above the sea; JB Honshi warns of strong bridge winds, notes some bridge sections share space with small motorcycles, prohibits night riding and lists bicycle bridge tolls as waived until March 31, 2028 (posted tolls after that include ¥50 for Innoshima Bridge). Return options include retracing the route to Onomichi or dropping off at another Shimanami Japan terminal for the drop-off fee; check ferry and terminal hours, weather, wind warnings and rental stock, especially during Golden Week and Obon. The full Shimanami Kaido continues beyond Innoshima to Ikuchijima, Omishima and Imabari; this record stays scoped to the Onomichi-side segment and does not duplicate existing bridge or route records from the Imabari end.",
+      "parking": "No dedicated free parking at the Onomichi Station Front rental terminal; the official terminal listing notes paid parking in the JR Onomichi Station/Onomichi Port area. At island terminals, Mukaishima has free parking (7:30–22:00, rental users only; closed December 29–January 3), Innoshima has paid parking, and Setoda has free parking; check each terminal page before driving.",
+      "openingHours": "Onomichi Station Front rental terminal: 08:00–19:00 March–November; 08:00–18:00 December–February (open year-end; the official November 20, 2026 notice lists no year-end closure for terminal No.1). Other Shimanami Japan terminals generally 09:00–17:00, with Mukaishima and Setoda Sunset Beach closed December 29–January 3 and Setoda closed December 29–31. Return within terminal hours; night riding is prohibited. Ferries run separately; check timetables and weather."
+    },
+    "ja": {
+      "name": "尾道港発 しまなみ海道サイクリング区間",
+      "description": "しまなみジャパンの尾道側レンタサイクルターミナルを起点に、渡船で尾道水道を渡って向島を縦断し、因島大橋へ向かうしまなみ海道のサイクリング区間。公式モデルコースでは向島一周が約18km・2時間、生口島までの往復と瀬戸田港からの渡船帰着を含む中級コースが約30km・3〜4時間です。",
+      "highlights": [
+        "しまなみジャパンの尾道側ターミナル（尾道駅前レンタサイクル）を起点に。旧尾道港ターミナル名の案内も残る",
+        "渡船で尾道水道を渡り、向島を縦断して全長1,270mの因島大橋の自転車歩行者道へ",
+        "他ターミナルへの乗捨て（別料金）や尾道への周回が可能。渡船時刻・風・天候を確認"
+      ],
+      "notes": "しまなみジャパンの公式ターミナル情報では、尾道側のレンタサイクルターミナルはNo.1「尾道駅前レンタサイクル」（尾道市東御所町1-10）と案内されており、3月〜11月は8:00〜19:00、12月〜2月は8:00〜18:00です。古い案内には「尾道港レンタサイクルターミナル」の名称も残るため検索用エイリアスに含めています。料金（2026年12月17日確認、変更の場合あり）：大人のクロスバイク・シティサイクル1日3,000円、電動アシスト自転車1日4,000円、E-bike1日8,000円（当日返却のみ・身長145cm以上）、タンデム1日4,000円（当日返却のみ・貸出拠点のみ）、小学生以下のキッズバイク1日1,000円。別ターミナルへの乗捨ては大人1,000円・小学生以下500円。ヘルメットはレンタル利用者に無料貸出、クロス・シティ・電動アシスト・キッズは複数日利用可です。向島・因島・生口島（瀬戸田）・大三島・今治側の各ターミナルはおおむね9:00〜17:00で、2026年11月20日のお知らせでは向島と瀬戸田サンセットビーチが12月29日〜1月3日休業、瀬戸田町観光案内所が12月29日〜31日休業、No.1は年末年始も営業するとされています。尾道から向島へは、新尾道大橋に自転車歩行者道がなく尾道大橋も道幅が狭く交通量が多いため渡船を利用します。尾道市の案内では駅前渡船（大人100円、自転車110円、市の運賃表PDF）と尾道渡船があります。公式モデルコースでは初心者向けの尾道〜向島一周が約18km・2時間、中級の尾道〜向島〜因島〜生口島〜（フェリー）〜尾道港が約30km・3〜4時間です。因島大橋は全長1,270m・中央支間長770mの吊橋で、自転車道は海面から約58m。JB本四高速は橋上の強風、一部区間での原付との共用、夜間走行の禁止を案内し、自転車の橋梁料金は2028年3月31日まで無料（それ以降の掲載料金は因島大橋50円など）としています。帰路は同じルートを戻るか、別ターミナルへ乗捨て（別料金）が選べます。渡船・ターミナルの営業時間、天候、風、混雑期の在庫を確認してください。しまなみ海道は因島の先も生口島・大三島・今治へ続きますが、この記録は尾道側区間に限定し、今治側の既存橋梁・ルート記録と重複しません。",
+      "parking": "尾道駅前レンタサイクルに専用の無料駐車場はなく、公式ターミナル情報ではJR尾道駅・尾道港周辺の有料駐車場が案内されています。島側では向島が無料駐車場（7:30〜22:00、レンタル利用者のみ、12月29日〜1月3日休み）、因島が有料、瀬戸田が無料です。車で向かう場合は各ターミナルの案内を確認してください。",
+      "openingHours": "尾道駅前レンタサイクル：3月〜11月8:00〜19:00、12月〜2月8:00〜18:00（2026年11月20日のお知らせではNo.1は年末年始も休業なし）。その他ターミナルはおおむね9:00〜17:00で、向島・瀬戸田サンセットビーチは12月29日〜1月3日休業、瀬戸田町観光案内所は12月29日〜31日休業。ターミナル営業時間内に返却し、夜間走行は禁止です。渡船は別運行のため時刻表と天候を確認してください。"
+    }
+  },
+  "officialWebsite": "https://shimanami-cycle.or.jp/rental/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Innoshima_Bridge_from_Innoshima_Bridge_Memorial_Park.jpg/1280px-Innoshima_Bridge_from_Innoshima_Bridge_Memorial_Park.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Innoshima_Bridge_from_Innoshima_Bridge_Memorial_Park.jpg/1280px-Innoshima_Bridge_from_Innoshima_Bridge_Memorial_Park.jpg",
+  "heroImageSubject": {
+    "en": "Innoshima Bridge seen from Innoshima Bridge Memorial Park",
+    "ja": "因島大橋記念公園から望む因島大橋"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "そらみみ, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Innoshima_Bridge_from_Innoshima_Bridge_Memorial_Park.jpg"
+  },
+  "transportOptions": {},
+  "transportZoneId": "mainland-honshu",
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 2,
+    "max": 4
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Official Shimanami Japan model courses give about 2 hours for the roughly 18 km Mukaishima loop and 3–4 hours for the roughly 30 km route to Ikuchijima with a ferry return; allow 2–4 hours."
+  },
+  "walkingMin": 60,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "This is a cycling segment; walking is limited to the terminal, ferry and sightseeing stops, but allow about an hour on foot across a 2–4 hour outing."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 5,
+    "rainFriendly": 2,
+    "walkingIntensity": 6
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Open coastal cycling route exposed to sun, rain, heat and bridge winds, with no shelter on the bridges; ferries and terminals provide limited shelter."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 9.1,
+    "couple": 9,
+    "summer": 7.8,
+    "winter": 8.2,
+    "rain": 4.8,
+    "food": 7.8,
+    "photography": 9.6,
+    "relaxation": 8.8,
+    "value": 8.4,
+    "uniqueness": 9.4,
+    "family": 8.6,
+    "nature": 9.2,
+    "walkability": 8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.2,
+    "summer": 7.8,
+    "autumn": 9.3,
+    "winter": 8
+  },
+  "bestMonths": [3, 4, 5, 9, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Spring and autumn offer comfortable temperatures and clear views; summer brings heat, humidity, typhoon risk and holiday crowds, while winter is colder and windier with shorter daylight."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "price_variable_by_product",
+    "cost": {
+      "kind": "bounded",
+      "min": 3000,
+      "max": 8000
+    },
+    "scope": "general_entry",
+    "basis": "Official Shimanami Japan rental cycle page lists ordinary adult rental prices (tax included): cross bike or city cycle ¥3,000 per day, electric-assist bicycle ¥4,000 per day, E-bike ¥8,000 per day (same-day return only), and tandem ¥4,000 per day (same-day return, loan terminals only); children's bike ¥1,000 per day. Drop-off at a different terminal is ¥1,000 adult / ¥500 child; helmets are free with a rental; the page notes prices may change. The adult rental range is therefore ¥3,000–8,000 per day and represents the bike rental, not a public-path admission fee; bringing your own bicycle avoids the rental cost. Onomichi–Mukaishima ferry fares are separate (adult ¥100 / bicycle ¥110 per the Onomichi City fare PDF), and JB Honshi lists bridge bicycle tolls as waived until March 31, 2028 (posted tolls after that include ¥50 for Innoshima Bridge).",
+    "sourceUrls": [
+      "https://shimanami-cycle.or.jp/rental/rental/",
+      "https://shimanami-cycle.or.jp/rental/terminal/",
+      "https://shimanami-cycle.or.jp/rental/202611/9874",
+      "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/54618.pdf",
+      "https://www.jb-honshi.co.jp/shimanamicycling/howto/index02.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Drop-off at a different Shimanami rental terminal (adult; child ¥500)",
+        "price": 1000,
+        "sourceUrl": "https://shimanami-cycle.or.jp/rental/rental/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_required_access",
+    "access": "ferry",
+    "fare": [100, 110],
+    "fareBasis": "one_way",
+    "coverage": "segment_only",
+    "sourceUrls": [
+      "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/59215.html",
+      "https://www.city.onomichi.hiroshima.jp/soshiki/32/65681.html",
+      "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/54618.pdf",
+      "https://www.jb-honshi.co.jp/shimanamicycling/howto/index02.html"
+    ],
+    "basis": "Onomichi City's cycling guidance directs riders to use the ferry from Onomichi to Mukaishima because Onomichi Bridge is narrow and busy and Shin-Onomichi Bridge has no bicycle/pedestrian path; the official Onomichi City fare table (Ekimae–Tomihama route) lists adult passenger ¥100 and bicycle ¥110, paid on board, with routes from the station-front pier and Tomo. This fare covers only the one-way Onomichi Channel crossing, a required segment of the route, not the rental cycle or the return crossing, so coverage is segment_only. Check the current ferry timetable and weather before departure.",
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "onomichi-city",
+      "senkoji-temple-onomichi",
+      "onomichi-city-museum-art"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-530: added the Onomichi Port Shimanami cycling segment using the official Shimanami Japan terminal/rental terms and current Onomichi Station Front address, official model-course distances, Innoshima Bridge and ferry details, honest product-range rental pricing and segment-only ferry access, with a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://shimanami-cycle.or.jp/rental/",
+        "title": "Shimanami Japan: rental cycle overview",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://shimanami-cycle.or.jp/rental/rental/",
+        "title": "Shimanami Japan: rental cycle fees and terms",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://shimanami-cycle.or.jp/rental/terminal/",
+        "title": "Shimanami Japan: terminal information and hours",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://shimanami-cycle.or.jp/rental/course/",
+        "title": "Shimanami Japan: model cycling courses",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://shimanami-cycle.or.jp/rental/question/",
+        "title": "Shimanami Japan: rental cycle FAQ",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://shimanami-cycle.or.jp/rental/202611/9874",
+        "title": "Shimanami Japan: winter hours and year-end terminal schedule (November 20, 2026)",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1267.html",
+        "title": "Onomichi City: Shimanami Kaido cycling",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1296.html",
+        "title": "Onomichi City: Shimanami cycling distance and time FAQ",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/59215.html",
+        "title": "Onomichi City: use the ferry when cycling to Mukaishima",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://www.city.onomichi.hiroshima.jp/soshiki/32/65681.html",
+        "title": "Onomichi City: ferry routes and fares",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/54618.pdf",
+        "title": "Onomichi City: ferry fare table (PDF)",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.jb-honshi.co.jp/shimanamicycling/bridge/",
+        "title": "JB Honshu-Shikoku Bridge Expressway: Shimanami cycling bridge guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.jb-honshi.co.jp/shimanamicycling/howto/index02.html",
+        "title": "JB Honshu-Shikoku Bridge Expressway: using the bicycle and pedestrian path",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Innoshima_Bridge_from_Innoshima_Bridge_Memorial_Park.jpg",
+        "title": "Wikimedia Commons: Innoshima Bridge from Innoshima Bridge Memorial Park",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%B0%BE%E9%81%93%E5%B8%82%E6%9D%B1%E5%BE%A1%E6%89%80%E7%94%BA1-10",
+        "title": "GSI address search: 広島県尾道市東御所町1-10",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=34.404297&mlon=133.192886#map=17/34.404297/133.192886",
+        "title": "OpenStreetMap coordinates: 34.404297, 133.192886",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://shimanami-cycle.or.jp/rental/rental/",
+          "title": "Shimanami Japan: rental cycle fees and terms",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shimanami-cycle.or.jp/rental/terminal/",
+          "title": "Shimanami Japan: terminal information and hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shimanami-cycle.or.jp/rental/course/",
+          "title": "Shimanami Japan: model cycling courses",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1267.html",
+          "title": "Onomichi City: Shimanami Kaido cycling",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.jb-honshi.co.jp/shimanamicycling/bridge/",
+          "title": "JB Honshu-Shikoku Bridge Expressway: Shimanami cycling bridge guide",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://shimanami-cycle.or.jp/rental/rental/",
+          "title": "Shimanami Japan: rental cycle fees and terms",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shimanami-cycle.or.jp/rental/terminal/",
+          "title": "Shimanami Japan: terminal information and hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shimanami-cycle.or.jp/rental/course/",
+          "title": "Shimanami Japan: model cycling courses",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shimanami-cycle.or.jp/rental/question/",
+          "title": "Shimanami Japan: rental cycle FAQ",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shimanami-cycle.or.jp/rental/202611/9874",
+          "title": "Shimanami Japan: winter hours and year-end terminal schedule (November 20, 2026)",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/59215.html",
+          "title": "Onomichi City: use the ferry when cycling to Mukaishima",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/soshiki/32/65681.html",
+          "title": "Onomichi City: ferry routes and fares",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/54618.pdf",
+          "title": "Onomichi City: ferry fare table (PDF)",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.jb-honshi.co.jp/shimanamicycling/bridge/",
+          "title": "JB Honshu-Shikoku Bridge Expressway: Shimanami cycling bridge guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.jb-honshi.co.jp/shimanamicycling/howto/index02.html",
+          "title": "JB Honshu-Shikoku Bridge Expressway: using the bicycle and pedestrian path",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://shimanami-cycle.or.jp/rental/terminal/",
+          "title": "Shimanami Japan: terminal information and hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shimanami-cycle.or.jp/rental/202611/9874",
+          "title": "Shimanami Japan: winter hours and year-end terminal schedule (November 20, 2026)",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://shimanami-cycle.or.jp/rental/rental/",
+          "title": "Shimanami Japan: rental cycle fees and terms",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shimanami-cycle.or.jp/rental/terminal/",
+          "title": "Shimanami Japan: terminal information and hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shimanami-cycle.or.jp/rental/course/",
+          "title": "Shimanami Japan: model cycling courses",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shimanami-cycle.or.jp/rental/202611/9874",
+          "title": "Shimanami Japan: winter hours and year-end terminal schedule (November 20, 2026)",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/soshiki/32/65681.html",
+          "title": "Onomichi City: ferry routes and fares",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/54618.pdf",
+          "title": "Onomichi City: ferry fare table (PDF)",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.jb-honshi.co.jp/shimanamicycling/howto/index02.html",
+          "title": "JB Honshu-Shikoku Bridge Expressway: using the bicycle and pedestrian path",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%B0%BE%E9%81%93%E5%B8%82%E6%9D%B1%E5%BE%A1%E6%89%80%E7%94%BA1-10",
+          "title": "GSI address search: 広島県尾道市東御所町1-10",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=34.404297&mlon=133.192886#map=17/34.404297/133.192886",
+          "title": "OpenStreetMap coordinates: 34.404297, 133.192886",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/59215.html",
+          "title": "Onomichi City: use the ferry when cycling to Mukaishima",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/soshiki/32/65681.html",
+          "title": "Onomichi City: ferry routes and fares",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/54618.pdf",
+          "title": "Onomichi City: ferry fare table (PDF)",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.jb-honshi.co.jp/shimanamicycling/howto/index02.html",
+          "title": "JB Honshu-Shikoku Bridge Expressway: using the bicycle and pedestrian path",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-8\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

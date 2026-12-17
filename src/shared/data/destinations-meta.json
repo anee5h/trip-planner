@@ -2552,7 +2552,13 @@
     "role": "standalone",
     "kind": "castle",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "takehara-townscape-preservation-district",
+        "onomichi-city",
+        "hiroshima-city"
+      ]
+    }
   },
   {
     "id": "funabashi-andersen-park",
@@ -3520,11 +3526,7 @@
         "senjokaku",
         "momijidani-park"
       ],
-      "nearbyDestinationIds": [
-        "hiroshima-city",
-        "onomichi-city",
-        "okayama-city"
-      ]
+      "nearbyDestinationIds": ["hiroshima-city", "onomichi-city"]
     }
   },
   {
@@ -3946,7 +3948,9 @@
       "nearbyDestinationIds": [
         "onomichi-city",
         "hatsukaichi-city",
-        "okayama-city"
+        "yamato-museum",
+        "jmsdf-kure-museum",
+        "takehara-townscape-preservation-district"
       ]
     }
   },
@@ -5017,6 +5021,22 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "chofu-tokyo"
+    }
+  },
+  {
+    "id": "jmsdf-kure-museum",
+    "name": "JMSDF Kure Museum",
+    "prefecture": "Hiroshima",
+    "region": "Chugoku",
+    "role": "standalone",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "yamato-museum",
+        "takehara-townscape-preservation-district",
+        "hiroshima-city"
+      ]
     }
   },
   {
@@ -10816,8 +10836,51 @@
     "kind": "city",
     "status": "beta",
     "relationships": {
-      "featuredDestinationIds": [],
-      "nearbyDestinationIds": ["miyajima-itsukushima", "hiroshima-city"]
+      "featuredDestinationIds": [
+        "senkoji-temple-onomichi",
+        "onomichi-city-museum-art"
+      ],
+      "nearbyDestinationIds": [
+        "senkoji-temple-onomichi",
+        "onomichi-city-museum-art",
+        "onomichi-port-shimanami-cycling-segment",
+        "hiroshima-city",
+        "hatsukaichi-city",
+        "takehara-townscape-preservation-district"
+      ]
+    }
+  },
+  {
+    "id": "onomichi-city-museum-art",
+    "name": "Onomichi City Museum of Art",
+    "prefecture": "Hiroshima",
+    "region": "Chugoku",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "onomichi-city",
+      "nearbyDestinationIds": [
+        "onomichi-city",
+        "senkoji-temple-onomichi",
+        "onomichi-port-shimanami-cycling-segment"
+      ]
+    }
+  },
+  {
+    "id": "onomichi-port-shimanami-cycling-segment",
+    "name": "Onomichi Port Shimanami Cycling Segment",
+    "prefecture": "Hiroshima",
+    "region": "Chugoku",
+    "role": "standalone",
+    "kind": "mixed",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "onomichi-city",
+        "senkoji-temple-onomichi",
+        "onomichi-city-museum-art"
+      ]
     }
   },
   {
@@ -12249,6 +12312,23 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "hatsukaichi-city"
+    }
+  },
+  {
+    "id": "senkoji-temple-onomichi",
+    "name": "Senkoji Temple Onomichi",
+    "prefecture": "Hiroshima",
+    "region": "Chugoku",
+    "role": "poi",
+    "kind": "temple",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "onomichi-city",
+      "nearbyDestinationIds": [
+        "onomichi-city",
+        "onomichi-city-museum-art",
+        "onomichi-port-shimanami-cycling-segment"
+      ]
     }
   },
   {
@@ -13714,6 +13794,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "beppu-city"
+    }
+  },
+  {
+    "id": "takehara-townscape-preservation-district",
+    "name": "Takehara Townscape Preservation District",
+    "prefecture": "Hiroshima",
+    "region": "Chugoku",
+    "role": "standalone",
+    "kind": "historic_town",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "fukuyama-castle",
+        "onomichi-city",
+        "hiroshima-city",
+        "yamato-museum",
+        "jmsdf-kure-museum"
+      ]
     }
   },
   {
@@ -15569,6 +15667,22 @@
     "kind": "nature",
     "status": "published",
     "relationships": {}
+  },
+  {
+    "id": "yamato-museum",
+    "name": "Yamato Museum",
+    "prefecture": "Hiroshima",
+    "region": "Chugoku",
+    "role": "standalone",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "jmsdf-kure-museum",
+        "takehara-townscape-preservation-district",
+        "hiroshima-city"
+      ]
+    }
   },
   {
     "id": "yambaru",

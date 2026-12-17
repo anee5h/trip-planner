@@ -25129,8 +25129,7 @@
       ],
       "nearbyDestinationIds": [
         "hiroshima-city",
-        "onomichi-city",
-        "okayama-city"
+        "onomichi-city"
       ]
     },
     "walkingIntensity": "high",
@@ -27359,7 +27358,9 @@
       "nearbyDestinationIds": [
         "onomichi-city",
         "hatsukaichi-city",
-        "okayama-city"
+        "yamato-museum",
+        "jmsdf-kure-museum",
+        "takehara-townscape-preservation-district"
       ]
     },
     "walkingIntensity": "high",
@@ -73010,10 +73011,17 @@
     },
     "collections": [],
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "senkoji-temple-onomichi",
+        "onomichi-city-museum-art"
+      ],
       "nearbyDestinationIds": [
-        "miyajima-itsukushima",
-        "hiroshima-city"
+        "senkoji-temple-onomichi",
+        "onomichi-city-museum-art",
+        "onomichi-port-shimanami-cycling-segment",
+        "hiroshima-city",
+        "hatsukaichi-city",
+        "takehara-townscape-preservation-district"
       ]
     },
     "walkingIntensity": "high",
@@ -73041,7 +73049,7 @@
       "method": "model",
       "modelVersion": "hub-window-model-v1",
       "confidence": "low",
-      "basis": "hub exploration window: importance notable, 0 children, metro=false"
+      "basis": "hub exploration window: importance notable, 2 children, metro=false"
     },
     "walkingMetadata": {
       "method": "model",
@@ -180452,7 +180460,13 @@
         "sortOrder": 84
       }
     ],
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": [
+        "takehara-townscape-preservation-district",
+        "onomichi-city",
+        "hiroshima-city"
+      ]
+    },
     "content": {
       "en": {
         "name": "Fukuyama Castle",
@@ -283402,6 +283416,3038 @@
       "provenance": {
         "sourceClass": "model",
         "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-7\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    }
+  },
+  {
+    "id": "senkoji-temple-onomichi",
+    "name": "Senkoji Temple Onomichi",
+    "nameJa": "千光寺",
+    "aliases": [
+      "千光寺",
+      "せんこうじ",
+      "尾道 千光寺",
+      "尾道大宝山 千光寺",
+      "Senkoji Temple",
+      "Senkō-ji Temple",
+      "Senkoji Temple Onomichi",
+      "Onomichi Senkoji"
+    ],
+    "prefecture": "Hiroshima",
+    "region": "Chugoku",
+    "kind": "temple",
+    "role": "poi",
+    "placeType": "destination",
+    "importance": "major",
+    "municipalityId": "Hiroshima:onomichi",
+    "coordinates": {
+      "lat": 34.410305,
+      "lng": 133.1987
+    },
+    "categories": [
+      "Temple",
+      "Sacred Site",
+      "Heritage",
+      "History",
+      "Culture",
+      "Viewpoint",
+      "Walking"
+    ],
+    "tags": [
+      "Senkoji Temple",
+      "千光寺",
+      "Onomichi",
+      "尾道",
+      "Hiroshima",
+      "広島",
+      "Temple",
+      "寺院",
+      "Sacred Site",
+      "聖地",
+      "Heritage",
+      "遺産",
+      "History",
+      "歴史",
+      "Culture",
+      "文化",
+      "Viewpoint",
+      "展望",
+      "Seto Inland Sea",
+      "瀬戸内海",
+      "Ropeway",
+      "ロープウェイ"
+    ],
+    "description": "Historic Shingon temple on the wooded hillside of Mt. Senkoji above Onomichi, known for its red main hall, cliffside temple walk and wide views over Onomichi Channel and the Seto Inland Sea.",
+    "highlights": [
+      "Red main hall (Akado) and hillside temple halls with views over Onomichi Channel",
+      "Ropeway to the summit station, then a short walk along the literature path to the temple",
+      "Steep stone steps and walking paths; combine with Senkoji Park and the Onomichi City Museum of Art"
+    ],
+    "notes": "Senkoji is an open Shingon temple on the slope of Mt. Senkoji (about 140 m) in Onomichi; its official site gives worship hours 09:00–17:00 and records Kukai's founding in 806, with the red main hall rebuilt in 1686. There is no general admission ticket at the temple; goshuin stamps (納経料 ¥500 from April 1, 2026), prayers, amulets and other temple services are separate. The grounds are on a steep hillside: the temple FAQ says the walk down the stone steps to the foot takes about 10 minutes and a path via the summit station or observatory takes about 10–12 minutes (about 5 minutes more uphill); official notices describe roughly 15–30 minutes to climb from the foot depending on the route or notice. Senkoji Park is open 24 hours and the PEAK observation deck's elevator runs 09:00–17:15, but the temple is closed outside worship hours (New Year has special hours; the 2026 notice lists December 31 22:00–January 1 02:00, January 1 07:00–17:00 and January 2 onward 09:00–17:00). The Mt. Senkoji Ropeway (adult one-way ¥500 / round trip ¥700; every 15 minutes, normally 09:00–17:15; about 3–5 minutes one way) is a separate optional paid option; the ropeway is suspended December 7–25, 2026 for annual inspection, and has annual December maintenance. The temple has no parking and no toilet; use the paid Senkoji Park parking (standard car ¥800, ¥1,000 on weekends/holidays, 63 permanent spaces) or summit facilities, with a 5–10 minute steep walk from the parking area. City bus from JR Onomichi Station to Nagae-guchi takes about 3 minutes, then the ropeway; the ropeway foot station is about 15 minutes on foot from JR Onomichi Station. Check official notices for crowds, traffic restrictions and maintenance.",
+    "notesJa": "千光寺は標高約140mの千光寺山の中腹にある開かれた真言宗の寺院で、公式サイトの拝観時間は9:00〜17:00、大同元年（806年）弘法大師開基と伝え、赤い本堂は貞享3年（1686年）の再建です。通常の拝観料はなく、御朱印の納経料（2026年4月1日から500円）、祈祷、お守りなどは別です。境内は急な坂と石段があり、公式FAQでは石段を下って麓まで約10分、ロープウェイ山頂駅・展望台から文学のこみち経由で約10分（美術館脇の坂道は約12分、登りはさらに約5分）と案内されています。公式のお知らせでは麓からの登山を約15〜30分としている場合があり、経路や表示により差があります。千光寺公園は24時間開放、展望台PEAKのエレベーターは9:00〜17:15ですが、寺院自体は拝観時間外は閉門します（初詣は特別時間で、2026年のお知らせでは12月31日22:00〜1月1日2:00、1月1日7:00〜17:00、1月2日以降9:00〜17:00）。千光寺山ロープウェイ（大人片道500円・往復700円、15分間隔、通常9:00〜17:15、乗車約3〜5分）は別料金の任意手段で、2026年12月7日〜25日は年次点検のため運休、毎年12月に点検があります。寺に駐車場・トイレはなく、千光寺公園駐車場（普通車800円、土日祝1,000円、常設63台）から徒歩約5〜10分の急な坂道です。JR尾道駅から市営バスで長江口まで約3分、そこからロープウェイが案内されています。混雑や交通規制、点検は公式のお知らせを確認してください。",
+    "parking": "No temple parking. Paid Senkoji Park parking: standard car ¥800 per day (¥1,000 weekends/holidays), motorcycle over 125cc ¥400, up to 125cc ¥200, microbus ¥2,000 per day, large bus ¥3,000 per day; about 63 permanent car spaces plus temporary spaces. The walk from the parking area to the temple is steep and takes about 5–10 minutes.",
+    "parkingJa": "寺専用の駐車場はありません。千光寺公園駐車場は有料で、普通車800円（土日祝1,000円）、125cc超バイク400円、125cc以下200円、マイクロバス2,000円・大型バス3,000円（1日）、常設63台のほか臨時駐車場があります。駐車場から千光寺までは急な坂を徒歩約5〜10分です。",
+    "openingHours": "Temple worship 09:00–17:00 daily; Senkoji Park grounds and PEAK observation deck are open 24 hours (PEAK elevator 09:00–17:15). Ropeway normally 09:00–17:15 every 15 minutes, with extended service on posted dates; annual maintenance suspension December 7–25, 2026. New Year worship hours differ; check official notices for temporary changes.",
+    "openingHoursJa": "寺院の拝観は毎日9:00〜17:00。千光寺公園と展望台PEAKは24時間開放（PEAKのエレベーターは9:00〜17:15）。ロープウェイは通常9:00〜17:15、15分間隔で、延長運行日あり。2026年12月7日〜25日は年次点検で運休。初詣時間は別で、臨時変更は公式のお知らせを確認してください。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-17",
+      "sourceUrl": "https://www.senkouji.jp/faq/"
+    },
+    "content": {
+      "en": {
+        "name": "Senkoji Temple Onomichi",
+        "description": "Historic Shingon temple on the wooded hillside of Mt. Senkoji above Onomichi, known for its red main hall, cliffside temple walk and wide views over Onomichi Channel and the Seto Inland Sea.",
+        "highlights": [
+          "Red main hall (Akado) and hillside temple halls with views over Onomichi Channel",
+          "Ropeway to the summit station, then a short walk along the literature path to the temple",
+          "Steep stone steps and walking paths; combine with Senkoji Park and the Onomichi City Museum of Art"
+        ],
+        "notes": "Senkoji is an open Shingon temple on the slope of Mt. Senkoji (about 140 m) in Onomichi; its official site gives worship hours 09:00–17:00 and records Kukai's founding in 806, with the red main hall rebuilt in 1686. There is no general admission ticket at the temple; goshuin stamps (納経料 ¥500 from April 1, 2026), prayers, amulets and other temple services are separate. The grounds are on a steep hillside: the temple FAQ says the walk down the stone steps to the foot takes about 10 minutes and a path via the summit station or observatory takes about 10–12 minutes (about 5 minutes more uphill); official notices describe roughly 15–30 minutes to climb from the foot depending on the route or notice. Senkoji Park is open 24 hours and the PEAK observation deck's elevator runs 09:00–17:15, but the temple is closed outside worship hours (New Year has special hours; the 2026 notice lists December 31 22:00–January 1 02:00, January 1 07:00–17:00 and January 2 onward 09:00–17:00). The Mt. Senkoji Ropeway (adult one-way ¥500 / round trip ¥700; every 15 minutes, normally 09:00–17:15; about 3–5 minutes one way) is a separate optional paid option; the ropeway is suspended December 7–25, 2026 for annual inspection, and has annual December maintenance. The temple has no parking and no toilet; use the paid Senkoji Park parking (standard car ¥800, ¥1,000 on weekends/holidays, 63 permanent spaces) or summit facilities, with a 5–10 minute steep walk from the parking area. City bus from JR Onomichi Station to Nagae-guchi takes about 3 minutes, then the ropeway; the ropeway foot station is about 15 minutes on foot from JR Onomichi Station. Check official notices for crowds, traffic restrictions and maintenance.",
+        "parking": "No temple parking. Paid Senkoji Park parking: standard car ¥800 per day (¥1,000 weekends/holidays), motorcycle over 125cc ¥400, up to 125cc ¥200, microbus ¥2,000 per day, large bus ¥3,000 per day; about 63 permanent car spaces plus temporary spaces. The walk from the parking area to the temple is steep and takes about 5–10 minutes.",
+        "openingHours": "Temple worship 09:00–17:00 daily; Senkoji Park grounds and PEAK observation deck are open 24 hours (PEAK elevator 09:00–17:15). Ropeway normally 09:00–17:15 every 15 minutes, with extended service on posted dates; annual maintenance suspension December 7–25, 2026. New Year worship hours differ; check official notices for temporary changes."
+      },
+      "ja": {
+        "name": "千光寺",
+        "description": "尾道の千光寺山の中腹に建つ真言宗の古刹。赤い本堂と岩場の参道で知られ、尾道水道と瀬戸内海の島々を見渡す眺めが魅力です。",
+        "highlights": [
+          "赤い本堂（赤堂）と山腹の堂宇から尾道水道を一望",
+          "ロープウェイ山頂駅から文学のこみちを経て徒歩約5分",
+          "急な石段と坂道。千光寺公園や尾道市立美術館とあわせて散策"
+        ],
+        "notes": "千光寺は標高約140mの千光寺山の中腹にある開かれた真言宗の寺院で、公式サイトの拝観時間は9:00〜17:00、大同元年（806年）弘法大師開基と伝え、赤い本堂は貞享3年（1686年）の再建です。通常の拝観料はなく、御朱印の納経料（2026年4月1日から500円）、祈祷、お守りなどは別です。境内は急な坂と石段があり、公式FAQでは石段を下って麓まで約10分、ロープウェイ山頂駅・展望台から文学のこみち経由で約10分（美術館脇の坂道は約12分、登りはさらに約5分）と案内されています。公式のお知らせでは麓からの登山を約15〜30分としている場合があり、経路や表示により差があります。千光寺公園は24時間開放、展望台PEAKのエレベーターは9:00〜17:15ですが、寺院自体は拝観時間外は閉門します（初詣は特別時間で、2026年のお知らせでは12月31日22:00〜1月1日2:00、1月1日7:00〜17:00、1月2日以降9:00〜17:00）。千光寺山ロープウェイ（大人片道500円・往復700円、15分間隔、通常9:00〜17:15、乗車約3〜5分）は別料金の任意手段で、2026年12月7日〜25日は年次点検のため運休、毎年12月に点検があります。寺に駐車場・トイレはなく、千光寺公園駐車場（普通車800円、土日祝1,000円、常設63台）から徒歩約5〜10分の急な坂道です。JR尾道駅から市営バスで長江口まで約3分、そこからロープウェイが案内されています。混雑や交通規制、点検は公式のお知らせを確認してください。",
+        "parking": "寺専用の駐車場はありません。千光寺公園駐車場は有料で、普通車800円（土日祝1,000円）、125cc超バイク400円、125cc以下200円、マイクロバス2,000円・大型バス3,000円（1日）、常設63台のほか臨時駐車場があります。駐車場から千光寺までは急な坂を徒歩約5〜10分です。",
+        "openingHours": "寺院の拝観は毎日9:00〜17:00。千光寺公園と展望台PEAKは24時間開放（PEAKのエレベーターは9:00〜17:15）。ロープウェイは通常9:00〜17:15、15分間隔で、延長運行日あり。2026年12月7日〜25日は年次点検で運休。初詣時間は別で、臨時変更は公式のお知らせを確認してください。"
+      }
+    },
+    "officialWebsite": "https://www.senkouji.jp/",
+    "officialWebsiteRequirement": "required",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Senkoji_Onomichi16s3872.jpg/1280px-Senkoji_Onomichi16s3872.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Senkoji_Onomichi16s3872.jpg/1280px-Senkoji_Onomichi16s3872.jpg",
+    "heroImageSubject": {
+      "en": "Red main hall of Senkoji Temple on the hillside in Onomichi",
+      "ja": "尾道・千光寺の赤い本堂"
+    },
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.5",
+      "attribution": "663highland, CC BY 2.5, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senkoji_Onomichi16s3872.jpg"
+    },
+    "transportOptions": {},
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "collections": [],
+    "recommendedVisitHours": {
+      "min": 1.5,
+      "max": 3
+    },
+    "durationMetadata": {
+      "method": "manual",
+      "modelVersion": "duration-model-v1",
+      "confidence": "medium",
+      "basis": "Official ropeway guidance suggests about 60–90 minutes for the ropeway, observatory and temple walk; allow 1.5–3 hours to explore the temple halls, grounds and nearby park on foot."
+    },
+    "walkingMin": 90,
+    "walkingIntensity": "high",
+    "walkingMetadata": {
+      "method": "manual",
+      "unit": "minutes",
+      "modelVersion": "walking-model-v1",
+      "confidence": "low",
+      "basis": "Hillside temple with stone steps and steep slopes; allow about 90 minutes on foot during the visit. From the ropeway summit station it is about 5 minutes to the temple; from the foot, official notices cite roughly 15–30 minutes uphill and the temple FAQ about 10 minutes down to the foot."
+    },
+    "indoorPercent": 10,
+    "comfort": {
+      "heatTolerance": 6,
+      "rainFriendly": 4,
+      "walkingIntensity": 7
+    },
+    "comfortMetadata": {
+      "method": "manual",
+      "modelVersion": "comfort-model-v1",
+      "confidence": "low",
+      "basis": "Open hillside temple grounds with limited shelter, steep slopes and stone steps; rain makes paths slippery, summer is hot and humid, and winter can be cold and windy."
+    },
+    "crowdMetadata": {
+      "method": "unknown",
+      "modelVersion": "crowd-model-v1",
+      "confidence": "unknown",
+      "basis": "No stable crowd vector was verified; unknown stays unknown."
+    },
+    "weatherDependence": "moderate",
+    "ratings": {
+      "overall": 9,
+      "couple": 8.8,
+      "summer": 8.2,
+      "winter": 8.2,
+      "rain": 5.8,
+      "food": 6.8,
+      "photography": 9.6,
+      "relaxation": 8.8,
+      "value": 9.4,
+      "uniqueness": 9.2,
+      "family": 8,
+      "historyAndCulture": 9.3,
+      "walkability": 7.4,
+      "nature": 8.8
+    },
+    "ratingsSchemaVersion": 2,
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "season": {
+      "spring": 9.2,
+      "summer": 8.2,
+      "autumn": 9.2,
+      "winter": 8
+    },
+    "bestMonths": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "bestSeason": "Spring & Autumn",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Cherry blossoms and fresh green in spring and maple foliage in autumn are the scenic peaks; the temple is visitable year-round, while summer is hot and humid and hillside paths can be slippery in rain."
+    },
+    "status": "published",
+    "addedAt": "2026-12-17",
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Senkoji Temple site lists worship hours 09:00–17:00 and no general admission fee; the temple is an open worship site, so there is no single admission ticket. Optional paid components are separate: Mt. Senkoji Ropeway adult ¥500 one-way / ¥700 round trip (normally 09:00–17:15, suspended December 7–25, 2026 for annual inspection), Senkoji Park parking standard car ¥800 (¥1,000 weekends/holidays), published goshuin stamp fee ¥500 from April 1, 2026, and prayers or amulets. The temple itself is free to visit; grounds are hillside with steep steps and no toilet.",
+      "sourceUrls": [
+        "https://www.senkouji.jp/",
+        "https://www.senkouji.jp/faq/",
+        "https://mt-senkoji-rw.jp/fare/",
+        "https://mt-senkoji-rw.jp/fare/service/",
+        "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Mt. Senkoji Ropeway (adult one-way; round trip ¥700; normally 09:00–17:15; suspended December 7–25, 2026 for annual inspection)",
+          "price": 500,
+          "sourceUrl": "https://mt-senkoji-rw.jp/fare/"
+        },
+        {
+          "name": "Senkoji Park parking (standard car per day; ¥1,000 on weekends and holidays)",
+          "price": 800,
+          "sourceUrl": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html"
+        },
+        {
+          "name": "Goshuin stamp (納経料; ¥500 from April 1, 2026)",
+          "price": 500,
+          "sourceUrl": "https://www.senkouji.jp/"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Official Senkoji and ropeway access pages direct visitors from JR Onomichi Station by city bus about 3 minutes to Nagae-guchi, then Mt. Senkoji Ropeway about 3 minutes to the summit station and about 5 minutes on foot to the temple, or about 15 minutes on foot from JR Onomichi Station to the ropeway foot station followed by a steep hillside climb (official notices cite roughly 15–30 minutes from the foot and the temple FAQ about 10 minutes down the stone steps). The ropeway is optional and its adult fare is verified, but no single verified fare covers the complete required station-to-temple access, and walking involves steep slopes and steps; local transport cost is therefore unavailable rather than assumed zero. No temple parking or toilet."
+    },
+    "relationships": {
+      "parentDestinationId": "onomichi-city",
+      "nearbyDestinationIds": [
+        "onomichi-city",
+        "onomichi-city-museum-art",
+        "onomichi-port-shimanami-cycling-segment"
+      ]
+    },
+    "editorial": {
+      "lifecycle": "published",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "Meguruto editorial",
+      "checkedAt": "2026-12-17",
+      "freshness": "current",
+      "changeSummary": "KAI-530: added Senkoji Temple Onomichi with official worship hours, open-temple not_applicable admission with separate ropeway/parking/goshuin options, steep hillside access and December 2026 ropeway suspension caveats, and a licensed Wikimedia Commons image.",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.senkouji.jp/",
+          "title": "Senkoji Temple official website",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.senkouji.jp/history/",
+          "title": "Senkoji Temple: history",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.senkouji.jp/access/",
+          "title": "Senkoji Temple: access and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.senkouji.jp/faq/",
+          "title": "Senkoji Temple: visitor FAQ",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mt-senkoji-rw.jp/",
+          "title": "Mt. Senkoji Ropeway official website",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mt-senkoji-rw.jp/fare/",
+          "title": "Mt. Senkoji Ropeway: fares",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mt-senkoji-rw.jp/fare/service/",
+          "title": "Mt. Senkoji Ropeway: operating hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mt-senkoji-rw.jp/access/",
+          "title": "Mt. Senkoji Ropeway: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mt-senkoji-rw.jp/schedule/",
+          "title": "Mt. Senkoji Ropeway: annual schedule",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mt-senkoji-rw.jp/news/mente-info12/",
+          "title": "Mt. Senkoji Ropeway: annual inspection suspension December 7–25, 2026",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html",
+          "title": "Onomichi City: Senkoji Park",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E5%85%89%E5%AF%BA_(%E5%B0%BE%E9%81%93%E5%B8%82)",
+          "title": "Japanese Wikipedia: 千光寺 (尾道市)",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://commons.wikimedia.org/wiki/File:Senkoji_Onomichi16s3872.jpg",
+          "title": "Wikimedia Commons: Senkoji Onomichi16s3872",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%B0%BE%E9%81%93%E5%B8%82%E6%9D%B1%E5%9C%9F%E5%A0%82%E7%94%BA15-1",
+          "title": "GSI address search: 広島県尾道市東土堂町15-1",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=34.410305&mlon=133.1987#map=17/34.410305/133.1987",
+          "title": "OpenStreetMap coordinates: 34.410305, 133.1987",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "fieldSources": {
+        "description": [
+          {
+            "type": "official",
+            "url": "https://www.senkouji.jp/",
+            "title": "Senkoji Temple official website",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "government",
+            "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html",
+            "title": "Onomichi City: Senkoji Park",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "notes": [
+          {
+            "type": "official",
+            "url": "https://www.senkouji.jp/",
+            "title": "Senkoji Temple official website",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.senkouji.jp/faq/",
+            "title": "Senkoji Temple: visitor FAQ",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.senkouji.jp/access/",
+            "title": "Senkoji Temple: access and parking",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://mt-senkoji-rw.jp/fare/",
+            "title": "Mt. Senkoji Ropeway: fares",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://mt-senkoji-rw.jp/fare/service/",
+            "title": "Mt. Senkoji Ropeway: operating hours",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://mt-senkoji-rw.jp/news/mente-info12/",
+            "title": "Mt. Senkoji Ropeway: annual inspection suspension December 7–25, 2026",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "government",
+            "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html",
+            "title": "Onomichi City: Senkoji Park",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://www.senkouji.jp/faq/",
+            "title": "Senkoji Temple: visitor FAQ",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://mt-senkoji-rw.jp/fare/service/",
+            "title": "Mt. Senkoji Ropeway: operating hours",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://mt-senkoji-rw.jp/news/mente-info12/",
+            "title": "Mt. Senkoji Ropeway: annual inspection suspension December 7–25, 2026",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "government",
+            "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html",
+            "title": "Onomichi City: Senkoji Park",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "admission": [
+          {
+            "type": "official",
+            "url": "https://www.senkouji.jp/",
+            "title": "Senkoji Temple official website",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.senkouji.jp/faq/",
+            "title": "Senkoji Temple: visitor FAQ",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://mt-senkoji-rw.jp/fare/",
+            "title": "Mt. Senkoji Ropeway: fares",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "government",
+            "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html",
+            "title": "Onomichi City: Senkoji Park",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "government",
+            "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%B0%BE%E9%81%93%E5%B8%82%E6%9D%B1%E5%9C%9F%E5%A0%82%E7%94%BA15-1",
+            "title": "GSI address search: 広島県尾道市東土堂町15-1",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "manual",
+            "url": "https://www.openstreetmap.org/?mlat=34.410305&mlon=133.1987#map=17/34.410305/133.1987",
+            "title": "OpenStreetMap coordinates: 34.410305, 133.1987",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "localTransport": [
+          {
+            "type": "official",
+            "url": "https://www.senkouji.jp/access/",
+            "title": "Senkoji Temple: access and parking",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.senkouji.jp/faq/",
+            "title": "Senkoji Temple: visitor FAQ",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://mt-senkoji-rw.jp/fare/",
+            "title": "Mt. Senkoji Ropeway: fares",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://mt-senkoji-rw.jp/fare/service/",
+            "title": "Mt. Senkoji Ropeway: operating hours",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "government",
+            "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html",
+            "title": "Onomichi City: Senkoji Park",
+            "accessedAt": "2026-12-17"
+          }
+        ]
+      }
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-7\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    }
+  },
+  {
+    "id": "onomichi-city-museum-art",
+    "name": "Onomichi City Museum of Art",
+    "nameJa": "尾道市立美術館",
+    "aliases": [
+      "尾道市立美術館",
+      "おのみちしりつびじゅつかん",
+      "尾道美術館",
+      "Onomichi City Museum of Art",
+      "Onomichi Municipal Museum of Art",
+      "Onomichi Museum of Art"
+    ],
+    "prefecture": "Hiroshima",
+    "region": "Chugoku",
+    "kind": "museum",
+    "role": "poi",
+    "placeType": "destination",
+    "importance": "notable",
+    "municipalityId": "Hiroshima:onomichi",
+    "coordinates": {
+      "lat": 34.409912,
+      "lng": 133.19577
+    },
+    "categories": [
+      "Art Museum",
+      "Art",
+      "Museum",
+      "Culture",
+      "Indoor",
+      "History"
+    ],
+    "tags": [
+      "Onomichi City Museum of Art",
+      "尾道市立美術館",
+      "Onomichi",
+      "尾道",
+      "Hiroshima",
+      "広島",
+      "Art Museum",
+      "美術館",
+      "Art",
+      "アート",
+      "Museum",
+      "博物館",
+      "Culture",
+      "文化",
+      "Indoor",
+      "屋内",
+      "Kobayashi Kazusaku",
+      "小林和作"
+    ],
+    "description": "Municipal art museum in Senkoji Park on the hillside above Onomichi, presenting rotating planned and special exhibitions centered on artists connected to the city, including its Kobayashi Kazusaku collection.",
+    "highlights": [
+      "Rotating exhibitions of Onomichi-connected art in a hilltop park setting",
+      "Collection centered on Onomichi painter Kazusaku Kobayashi",
+      "Combine with Senkoji Temple and Senkoji Park; the museum has no permanent display"
+    ],
+    "notes": "The museum's official guide says hours are 09:00–17:00 (last admission 16:30); closed Mondays (if Monday is a national holiday, the following weekday), exhibition-change periods and December 29–January 3, while Golden Week and Obon remain open; special exhibitions may change hours or closures. There is no permanent display; the museum is open only while an exhibition is running. The official ticket page lists planned/collection exhibitions (企画展) at ordinary adult ¥310, student ¥210, junior high school and under free; special exhibitions (特別展) are priced separately for each exhibition, so the adult fee is exhibition-dependent. Free admission applies to holders of disability certificates (with one companion for some certificates), visitors aged 70 and over with proof, and some school groups. The current collection exhibition runs November 28, 2026–January 11, 2027 with adult admission ¥310. Official access directs visitors from JR Onomichi Station to eastbound bus stop 1 for Nagae-guchi, then the Mt. Senkoji Ropeway to Senkoji Park; direct buses to Senkoji Park are infrequent, and a taxi from JR Onomichi Station or Shin-Onomichi Station takes about 15 minutes. The museum sits in Senkoji Park on a hillside: the ropeway summit station to the museum area is about a 12-minute downhill walk via the museum slope (about 5 minutes more uphill per the temple FAQ), and the ropeway is suspended December 7–25, 2026 for maintenance. Paid Senkoji Park parking is available, with a ¥200 discount for one visitor presenting a parking ticket at admission; parking and the ropeway are not included in admission.",
+    "notesJa": "公式のご利用案内では開館時間9:00〜17:00（入館は16:30まで）、休館日は月曜日（祝日の場合は翌日）、展示替え期間、12月29日〜1月3日で、ゴールデンウィークとお盆は開館します。特別展は時間・休館が変更になる場合があります。常設展示はなく、展覧会開催中のみ入館できます。公式チケットページでは企画展の一般310円・学生210円・中学生以下無料、特別展は展覧会ごとに料金を設定すると案内されており、大人料金は展覧会により異なります。各種障害者手帳所持者（手帳により介助者1名を含む）、70歳以上（年齢確認書類の提示）、一部の学校行事等は無料です。現在のコレクション展は2026年11月28日〜2027年1月11日で一般310円です。公式アクセスではJR尾道駅から東行きバス①番のりばで長江口下車、千光寺山ロープウェイで千光寺公園へと案内されています。美術館最寄りの「千光寺公園」行きバスは便数が少なく、JR尾道駅・新尾道駅からタクシーで約15分です。美術館は千光寺公園内の坂の上にあり、ロープウェイ山頂駅から美術館脇の坂道を下って約12分（登りは約5分追加、千光寺公式FAQ）、ロープウェイは2026年12月7日〜25日が年次点検で運休します。千光寺公園駐車場は有料で、入館時に駐車券を提示すると1名に限り200円割引があります。駐車場やロープウェイは入館料に含みません。",
+    "parking": "Paid Senkoji Park parking (standard car ¥800 per day, ¥1,000 weekends/holidays; about 63 permanent spaces plus temporary spaces); show the parking ticket at admission for a ¥200 discount for one visitor. The museum is on the hillside in Senkoji Park; walking from the parking area takes about 5–10 minutes with steep slopes. Parking is not included in admission.",
+    "parkingJa": "千光寺公園駐車場は有料（普通車1日800円、土日祝1,000円、常設63台のほか臨時駐車場）。入館時に駐車券を提示すると1名に限り200円割引があります。美術館は千光寺公園内の坂の上にあり、駐車場から徒歩約5〜10分の急な坂道です。駐車料金は入館料に含みません。",
+    "openingHours": "09:00–17:00 (last admission 16:30). Closed Mondays (if Monday is a national holiday, the following weekday), exhibition-change periods and December 29–January 3; open during Golden Week and Obon; special exhibitions may alter hours or closures. No permanent display—the museum is open only while an exhibition is running.",
+    "openingHoursJa": "9:00〜17:00（入館は16:30まで）。休館日は月曜日（祝日の場合は翌日）、展示替え期間、12月29日〜1月3日。ゴールデンウィークとお盆は開館します。特別展は時間・休館が変更になる場合があります。常設展示はなく、展覧会開催中のみ入館できます。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-17",
+      "sourceUrl": "https://www.onomichi-museum.jp/guide/info.html"
+    },
+    "content": {
+      "en": {
+        "name": "Onomichi City Museum of Art",
+        "description": "Municipal art museum in Senkoji Park on the hillside above Onomichi, presenting rotating planned and special exhibitions centered on artists connected to the city, including its Kobayashi Kazusaku collection.",
+        "highlights": [
+          "Rotating exhibitions of Onomichi-connected art in a hilltop park setting",
+          "Collection centered on Onomichi painter Kazusaku Kobayashi",
+          "Combine with Senkoji Temple and Senkoji Park; the museum has no permanent display"
+        ],
+        "notes": "The museum's official guide says hours are 09:00–17:00 (last admission 16:30); closed Mondays (if Monday is a national holiday, the following weekday), exhibition-change periods and December 29–January 3, while Golden Week and Obon remain open; special exhibitions may change hours or closures. There is no permanent display; the museum is open only while an exhibition is running. The official ticket page lists planned/collection exhibitions (企画展) at ordinary adult ¥310, student ¥210, junior high school and under free; special exhibitions (特別展) are priced separately for each exhibition, so the adult fee is exhibition-dependent. Free admission applies to holders of disability certificates (with one companion for some certificates), visitors aged 70 and over with proof, and some school groups. The current collection exhibition runs November 28, 2026–January 11, 2027 with adult admission ¥310. Official access directs visitors from JR Onomichi Station to eastbound bus stop 1 for Nagae-guchi, then the Mt. Senkoji Ropeway to Senkoji Park; direct buses to Senkoji Park are infrequent, and a taxi from JR Onomichi Station or Shin-Onomichi Station takes about 15 minutes. The museum sits in Senkoji Park on a hillside: the ropeway summit station to the museum area is about a 12-minute downhill walk via the museum slope (about 5 minutes more uphill per the temple FAQ), and the ropeway is suspended December 7–25, 2026 for maintenance. Paid Senkoji Park parking is available, with a ¥200 discount for one visitor presenting a parking ticket at admission; parking and the ropeway are not included in admission.",
+        "parking": "Paid Senkoji Park parking (standard car ¥800 per day, ¥1,000 weekends/holidays; about 63 permanent spaces plus temporary spaces); show the parking ticket at admission for a ¥200 discount for one visitor. The museum is on the hillside in Senkoji Park; walking from the parking area takes about 5–10 minutes with steep slopes. Parking is not included in admission.",
+        "openingHours": "09:00–17:00 (last admission 16:30). Closed Mondays (if Monday is a national holiday, the following weekday), exhibition-change periods and December 29–January 3; open during Golden Week and Obon; special exhibitions may alter hours or closures. No permanent display—the museum is open only while an exhibition is running."
+      },
+      "ja": {
+        "name": "尾道市立美術館",
+        "description": "千光寺公園内にある尾道市立美術館。尾道ゆかりの画家・小林和作を中心とするコレクションと、企画展・特別展を入れ替えながら開催しています。",
+        "highlights": [
+          "尾道ゆかりの作家作品を楽しむ企画展・特別展",
+          "尾道市名誉市民の洋画家・小林和作を中心とするコレクション",
+          "千光寺や千光寺公園の展望台とあわせて訪問。常設展示はありません"
+        ],
+        "notes": "公式のご利用案内では開館時間9:00〜17:00（入館は16:30まで）、休館日は月曜日（祝日の場合は翌日）、展示替え期間、12月29日〜1月3日で、ゴールデンウィークとお盆は開館します。特別展は時間・休館が変更になる場合があります。常設展示はなく、展覧会開催中のみ入館できます。公式チケットページでは企画展の一般310円・学生210円・中学生以下無料、特別展は展覧会ごとに料金を設定すると案内されており、大人料金は展覧会により異なります。各種障害者手帳所持者（手帳により介助者1名を含む）、70歳以上（年齢確認書類の提示）、一部の学校行事等は無料です。現在のコレクション展は2026年11月28日〜2027年1月11日で一般310円です。公式アクセスではJR尾道駅から東行きバス①番のりばで長江口下車、千光寺山ロープウェイで千光寺公園へと案内されています。美術館最寄りの「千光寺公園」行きバスは便数が少なく、JR尾道駅・新尾道駅からタクシーで約15分です。美術館は千光寺公園内の坂の上にあり、ロープウェイ山頂駅から美術館脇の坂道を下って約12分（登りは約5分追加、千光寺公式FAQ）、ロープウェイは2026年12月7日〜25日が年次点検で運休します。千光寺公園駐車場は有料で、入館時に駐車券を提示すると1名に限り200円割引があります。駐車場やロープウェイは入館料に含みません。",
+        "parking": "千光寺公園駐車場は有料（普通車1日800円、土日祝1,000円、常設63台のほか臨時駐車場）。入館時に駐車券を提示すると1名に限り200円割引があります。美術館は千光寺公園内の坂の上にあり、駐車場から徒歩約5〜10分の急な坂道です。駐車料金は入館料に含みません。",
+        "openingHours": "9:00〜17:00（入館は16:30まで）。休館日は月曜日（祝日の場合は翌日）、展示替え期間、12月29日〜1月3日。ゴールデンウィークとお盆は開館します。特別展は時間・休館が変更になる場合があります。常設展示はなく、展覧会開催中のみ入館できます。"
+      }
+    },
+    "officialWebsite": "https://www.onomichi-museum.jp/",
+    "officialWebsiteRequirement": "required",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Onomichi_City_Museum_of_Art01s3200.jpg/1280px-Onomichi_City_Museum_of_Art01s3200.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Onomichi_City_Museum_of_Art01s3200.jpg/1280px-Onomichi_City_Museum_of_Art01s3200.jpg",
+    "heroImageSubject": {
+      "en": "Onomichi City Museum of Art building in Senkoji Park",
+      "ja": "千光寺公園内の尾道市立美術館"
+    },
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.5",
+      "attribution": "663highland, CC BY 2.5, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onomichi_City_Museum_of_Art01s3200.jpg"
+    },
+    "transportOptions": {},
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "collections": [],
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "durationMetadata": {
+      "method": "manual",
+      "modelVersion": "duration-model-v1",
+      "confidence": "medium",
+      "basis": "Allow 1–2 hours for the current exhibition; add time for the ropeway, Senkoji Park and the walk between the summit station and museum."
+    },
+    "walkingMin": 50,
+    "walkingIntensity": "medium",
+    "walkingMetadata": {
+      "method": "manual",
+      "unit": "minutes",
+      "modelVersion": "walking-model-v1",
+      "confidence": "low",
+      "basis": "Indoor galleries with stairs and elevators; the hilltop park location adds about 5–12 minutes on foot from the ropeway summit station along slopes, and the parking area is a 5–10 minute steep walk away."
+    },
+    "indoorPercent": 90,
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 9,
+      "walkingIntensity": 2
+    },
+    "comfortMetadata": {
+      "method": "manual",
+      "modelVersion": "comfort-model-v1",
+      "confidence": "low",
+      "basis": "Indoor air-conditioned galleries with seating and good rain shelter; the hillside park access and outdoor ropeway are exposed to heat, rain and wind."
+    },
+    "crowdMetadata": {
+      "method": "unknown",
+      "modelVersion": "crowd-model-v1",
+      "confidence": "unknown",
+      "basis": "No stable crowd vector was verified; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "ratings": {
+      "overall": 8.5,
+      "couple": 8.4,
+      "summer": 8.2,
+      "winter": 8.4,
+      "rain": 9.3,
+      "food": 6.5,
+      "photography": 8.8,
+      "relaxation": 8.3,
+      "value": 8.6,
+      "uniqueness": 8.5,
+      "family": 7.8,
+      "historyAndCulture": 8.8,
+      "walkability": 8.2
+    },
+    "ratingsSchemaVersion": 2,
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "season": {
+      "spring": 8.7,
+      "summer": 8.3,
+      "autumn": 8.8,
+      "winter": 8.5
+    },
+    "bestMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "bestSeason": "All Year (indoor)",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "The galleries are indoor and open year-round during exhibitions; spring and autumn are more comfortable for the Senkoji Park and ropeway approach, while summer is humid and winter can be cold on the hill."
+    },
+    "status": "published",
+    "addedAt": "2026-12-17",
+    "admission": {
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "exhibition_dependent_pricing",
+      "cost": {
+        "kind": "open_ended",
+        "from": 310
+      },
+      "scope": "general_entry",
+      "basis": "Official Onomichi City Museum of Art ticket page lists planned/collection exhibitions (企画展) at ordinary adult ¥310 and student ¥210, junior high school and under free; special exhibitions (特別展) are priced separately for each exhibition, and the museum has no permanent display, so adult admission starts at ¥310 and the upper bound is exhibition-dependent. The current collection exhibition (November 28, 2026–January 11, 2027) is ¥310 adult. Disability-certificate holders, visitors aged 70 and over with proof, and some school groups receive free admission; special exhibition fees change, so this fact is reviewed monthly and visitors should check the current exhibition page.",
+      "sourceUrls": [
+        "https://www.onomichi-museum.jp/guide/ticket.html",
+        "https://www.onomichi-museum.jp/exhibition/now.html",
+        "https://www.onomichi-museum.jp/guide/info.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 1
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Official museum access guidance directs visitors from JR Onomichi Station to eastbound bus stop 1 for Nagae-guchi and then the Mt. Senkoji Ropeway to Senkoji Park; direct buses to Senkoji Park are infrequent, and a taxi from JR Onomichi Station or Shin-Onomichi Station takes about 15 minutes. The museum is on the hillside in Senkoji Park: the walk via the museum slope from the ropeway summit station takes about 12 minutes downhill (about 5 minutes more uphill per the temple FAQ), with steep slopes; Senkoji Park parking is paid with a ¥200 discount for one visitor. The ropeway is suspended December 7–25, 2026 for maintenance. No single verified fare covers the combined bus/ropeway hillside access, and taxi/ropeway fares are not estimated, so local transport cost is unavailable."
+    },
+    "relationships": {
+      "parentDestinationId": "onomichi-city",
+      "nearbyDestinationIds": [
+        "onomichi-city",
+        "senkoji-temple-onomichi",
+        "onomichi-port-shimanami-cycling-segment"
+      ]
+    },
+    "editorial": {
+      "lifecycle": "published",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "Meguruto editorial",
+      "checkedAt": "2026-12-17",
+      "freshness": "current",
+      "changeSummary": "KAI-530: added Onomichi City Museum of Art with official hours, Monday/year-end/exhibition-change closures, exhibition-dependent adult admission (planned exhibitions ¥310; specials priced separately), hillside bus/ropeway access caveats and a licensed Wikimedia Commons image.",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.onomichi-museum.jp/",
+          "title": "Onomichi City Museum of Art official website",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.onomichi-museum.jp/guide/info.html",
+          "title": "Onomichi City Museum of Art: visitor guide, hours and closures",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.onomichi-museum.jp/guide/ticket.html",
+          "title": "Onomichi City Museum of Art: ticket prices",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.onomichi-museum.jp/guide/",
+          "title": "Onomichi City Museum of Art: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.onomichi-museum.jp/exhibition/now.html",
+          "title": "Onomichi City Museum of Art: current exhibition",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mt-senkoji-rw.jp/fare/",
+          "title": "Mt. Senkoji Ropeway: fares",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mt-senkoji-rw.jp/fare/service/",
+          "title": "Mt. Senkoji Ropeway: operating hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mt-senkoji-rw.jp/news/mente-info12/",
+          "title": "Mt. Senkoji Ropeway: annual inspection suspension December 7–25, 2026",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html",
+          "title": "Onomichi City: Senkoji Park",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E9%81%93%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 尾道市立美術館",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://commons.wikimedia.org/wiki/File:Onomichi_City_Museum_of_Art01s3200.jpg",
+          "title": "Wikimedia Commons: Onomichi City Museum of Art01s3200",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%B0%BE%E9%81%93%E5%B8%82%E8%A5%BF%E5%9C%9F%E5%A0%82%E7%94%BA17-19",
+          "title": "GSI address search: 広島県尾道市西土堂町17-19",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=34.409912&mlon=133.19577#map=17/34.409912/133.19577",
+          "title": "OpenStreetMap coordinates: 34.409912, 133.19577",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "fieldSources": {
+        "description": [
+          {
+            "type": "official",
+            "url": "https://www.onomichi-museum.jp/",
+            "title": "Onomichi City Museum of Art official website",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.onomichi-museum.jp/guide/info.html",
+            "title": "Onomichi City Museum of Art: visitor guide, hours and closures",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "notes": [
+          {
+            "type": "official",
+            "url": "https://www.onomichi-museum.jp/guide/info.html",
+            "title": "Onomichi City Museum of Art: visitor guide, hours and closures",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.onomichi-museum.jp/guide/ticket.html",
+            "title": "Onomichi City Museum of Art: ticket prices",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.onomichi-museum.jp/guide/",
+            "title": "Onomichi City Museum of Art: access",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.onomichi-museum.jp/exhibition/now.html",
+            "title": "Onomichi City Museum of Art: current exhibition",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://mt-senkoji-rw.jp/fare/service/",
+            "title": "Mt. Senkoji Ropeway: operating hours",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://mt-senkoji-rw.jp/news/mente-info12/",
+            "title": "Mt. Senkoji Ropeway: annual inspection suspension December 7–25, 2026",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "government",
+            "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html",
+            "title": "Onomichi City: Senkoji Park",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://www.onomichi-museum.jp/guide/info.html",
+            "title": "Onomichi City Museum of Art: visitor guide, hours and closures",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.onomichi-museum.jp/exhibition/now.html",
+            "title": "Onomichi City Museum of Art: current exhibition",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "admission": [
+          {
+            "type": "official",
+            "url": "https://www.onomichi-museum.jp/guide/ticket.html",
+            "title": "Onomichi City Museum of Art: ticket prices",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.onomichi-museum.jp/exhibition/now.html",
+            "title": "Onomichi City Museum of Art: current exhibition",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.onomichi-museum.jp/guide/info.html",
+            "title": "Onomichi City Museum of Art: visitor guide, hours and closures",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "government",
+            "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%B0%BE%E9%81%93%E5%B8%82%E8%A5%BF%E5%9C%9F%E5%A0%82%E7%94%BA17-19",
+            "title": "GSI address search: 広島県尾道市西土堂町17-19",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "manual",
+            "url": "https://www.openstreetmap.org/?mlat=34.409912&mlon=133.19577#map=17/34.409912/133.19577",
+            "title": "OpenStreetMap coordinates: 34.409912, 133.19577",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "localTransport": [
+          {
+            "type": "official",
+            "url": "https://www.onomichi-museum.jp/guide/",
+            "title": "Onomichi City Museum of Art: access",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://mt-senkoji-rw.jp/fare/service/",
+            "title": "Mt. Senkoji Ropeway: operating hours",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://mt-senkoji-rw.jp/news/mente-info12/",
+            "title": "Mt. Senkoji Ropeway: annual inspection suspension December 7–25, 2026",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "government",
+            "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html",
+            "title": "Onomichi City: Senkoji Park",
+            "accessedAt": "2026-12-17"
+          }
+        ]
+      }
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 6.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    }
+  },
+  {
+    "id": "onomichi-port-shimanami-cycling-segment",
+    "name": "Onomichi Port Shimanami Cycling Segment",
+    "nameJa": "尾道港発 しまなみ海道サイクリング区間",
+    "aliases": [
+      "尾道港レンタサイクルターミナル",
+      "尾道港発 しまなみ海道サイクリング区間",
+      "尾道港レンタサイクルターミナル発 しまなみ海道サイクリング",
+      "尾道駅前レンタサイクル",
+      "尾道駅前レンタサイクルターミナル",
+      "しまなみ海道サイクリング（尾道〜向島・因島）",
+      "Onomichi Port Shimanami cycle terminal",
+      "Onomichi Port Shimanami Cycling Segment",
+      "Onomichi Station Front Rental Cycle Terminal",
+      "Shimanami Kaido cycling from Onomichi",
+      "因島大橋",
+      "Innoshima Bridge"
+    ],
+    "prefecture": "Hiroshima",
+    "region": "Chugoku",
+    "kind": "mixed",
+    "role": "standalone",
+    "placeType": "destination",
+    "importance": "major",
+    "municipalityId": "Hiroshima:onomichi",
+    "coordinates": {
+      "lat": 34.404297,
+      "lng": 133.192886
+    },
+    "categories": [
+      "Cycling",
+      "Bicycle Rental",
+      "Route",
+      "Island",
+      "Bridge",
+      "Outdoor",
+      "Sports",
+      "Shimanami Kaido"
+    ],
+    "tags": [
+      "Onomichi Port Shimanami Cycling Segment",
+      "尾道港発 しまなみ海道サイクリング区間",
+      "Onomichi",
+      "尾道",
+      "Hiroshima",
+      "広島",
+      "Shimanami Kaido",
+      "しまなみ海道",
+      "Cycling",
+      "サイクリング",
+      "Bicycle Rental",
+      "レンタサイクル",
+      "Mukaishima",
+      "向島",
+      "Innoshima",
+      "因島",
+      "Innoshima Bridge",
+      "因島大橋",
+      "Bridge",
+      "橋",
+      "Island",
+      "島",
+      "Ferry",
+      "フェリー",
+      "Seto Inland Sea",
+      "瀬戸内海",
+      "Outdoor",
+      "アウトドア"
+    ],
+    "description": "A self-guided Shimanami Kaido cycling segment starting at Shimanami Japan's Onomichi rental cycle terminal, taking the ferry across Onomichi Channel to Mukaishima and riding across the island to Innoshima Bridge; official model courses cover a roughly 18 km, 2-hour Mukaishima loop or a roughly 30 km, 3–4 hour route to Ikuchijima with a Setoda ferry return.",
+    "highlights": [
+      "Start from the Onomichi Station Front rental cycle terminal (the Onomichi-side terminal listed by Shimanami Japan; older guides use the Onomichi Port terminal name)",
+      "Cross Onomichi Channel by ferry to Mukaishima and ride to the 1,270 m Innoshima Bridge on a dedicated bicycle and pedestrian path",
+      "Return to any Shimanami rental terminal for a drop-off fee, or loop back to Onomichi; check ferry timetables, winds and weather"
+    ],
+    "notes": "Official Shimanami Japan terminal information lists the Onomichi-side rental cycle terminal as No.1 Onomichi Station Front Rental Cycle (尾道駅前レンタサイクル) at 1-10 Togosho-cho, Onomichi, open 08:00–19:00 March–November and 08:00–18:00 December–February; older guides still use the former Onomichi Port rental cycle terminal name, which is kept as a search alias. Rental fees (official page checked December 17, 2026; prices subject to change): adult cross bike or city cycle ¥3,000 per day, electric-assist bicycle ¥4,000 per day, E-bike ¥8,000 per day (same-day return only, height 145 cm+), tandem ¥4,000 per day (same-day return, loan terminals only), children's bike ¥1,000 per day; drop-off at a different terminal is ¥1,000 adult / ¥500 child; helmets are lent free with a rental; multi-day rental is available for cross/city, electric-assist and children's bikes. Other terminals (Mukaishima, Innoshima, Ikuchijima/Setoda, Omishima and Imabari) generally open 09:00–17:00; the official November 20, 2026 notice lists Mukaishima and Setoda Sunset Beach closed December 29–January 3 and Setoda closed December 29–31, while terminal No.1 is open through the New Year period, so plan returns within terminal hours. Ferries are required from Onomichi to Mukaishima because the Shin-Onomichi Bridge has no bicycle/pedestrian path and the Onomichi Bridge is narrow and busy; Onomichi City lists Ekimae Ferry (adult ¥100, bicycle ¥110 per the city fare PDF) and Onomichi Ferry. Official model courses list a beginner Onomichi–Mukaishima loop of about 18 km / 2 hours and an intermediate Onomichi–Mukaishima–Innoshima–Ikuchijima route returning by ferry from Setoda at about 30 km / 3–4 hours. Innoshima Bridge is a 1,270 m suspension bridge with a 770 m central span and a cycling path about 58 m above the sea; JB Honshi warns of strong bridge winds, notes some bridge sections share space with small motorcycles, prohibits night riding and lists bicycle bridge tolls as waived until March 31, 2028 (posted tolls after that include ¥50 for Innoshima Bridge). Return options include retracing the route to Onomichi or dropping off at another Shimanami Japan terminal for the drop-off fee; check ferry and terminal hours, weather, wind warnings and rental stock, especially during Golden Week and Obon. The full Shimanami Kaido continues beyond Innoshima to Ikuchijima, Omishima and Imabari; this record stays scoped to the Onomichi-side segment and does not duplicate existing bridge or route records from the Imabari end.",
+    "notesJa": "しまなみジャパンの公式ターミナル情報では、尾道側のレンタサイクルターミナルはNo.1「尾道駅前レンタサイクル」（尾道市東御所町1-10）と案内されており、3月〜11月は8:00〜19:00、12月〜2月は8:00〜18:00です。古い案内には「尾道港レンタサイクルターミナル」の名称も残るため検索用エイリアスに含めています。料金（2026年12月17日確認、変更の場合あり）：大人のクロスバイク・シティサイクル1日3,000円、電動アシスト自転車1日4,000円、E-bike1日8,000円（当日返却のみ・身長145cm以上）、タンデム1日4,000円（当日返却のみ・貸出拠点のみ）、小学生以下のキッズバイク1日1,000円。別ターミナルへの乗捨ては大人1,000円・小学生以下500円。ヘルメットはレンタル利用者に無料貸出、クロス・シティ・電動アシスト・キッズは複数日利用可です。向島・因島・生口島（瀬戸田）・大三島・今治側の各ターミナルはおおむね9:00〜17:00で、2026年11月20日のお知らせでは向島と瀬戸田サンセットビーチが12月29日〜1月3日休業、瀬戸田町観光案内所が12月29日〜31日休業、No.1は年末年始も営業するとされています。尾道から向島へは、新尾道大橋に自転車歩行者道がなく尾道大橋も道幅が狭く交通量が多いため渡船を利用します。尾道市の案内では駅前渡船（大人100円、自転車110円、市の運賃表PDF）と尾道渡船があります。公式モデルコースでは初心者向けの尾道〜向島一周が約18km・2時間、中級の尾道〜向島〜因島〜生口島〜（フェリー）〜尾道港が約30km・3〜4時間です。因島大橋は全長1,270m・中央支間長770mの吊橋で、自転車道は海面から約58m。JB本四高速は橋上の強風、一部区間での原付との共用、夜間走行の禁止を案内し、自転車の橋梁料金は2028年3月31日まで無料（それ以降の掲載料金は因島大橋50円など）としています。帰路は同じルートを戻るか、別ターミナルへ乗捨て（別料金）が選べます。渡船・ターミナルの営業時間、天候、風、混雑期の在庫を確認してください。しまなみ海道は因島の先も生口島・大三島・今治へ続きますが、この記録は尾道側区間に限定し、今治側の既存橋梁・ルート記録と重複しません。",
+    "parking": "No dedicated free parking at the Onomichi Station Front rental terminal; the official terminal listing notes paid parking in the JR Onomichi Station/Onomichi Port area. At island terminals, Mukaishima has free parking (7:30–22:00, rental users only; closed December 29–January 3), Innoshima has paid parking, and Setoda has free parking; check each terminal page before driving.",
+    "parkingJa": "尾道駅前レンタサイクルに専用の無料駐車場はなく、公式ターミナル情報ではJR尾道駅・尾道港周辺の有料駐車場が案内されています。島側では向島が無料駐車場（7:30〜22:00、レンタル利用者のみ、12月29日〜1月3日休み）、因島が有料、瀬戸田が無料です。車で向かう場合は各ターミナルの案内を確認してください。",
+    "openingHours": "Onomichi Station Front rental terminal: 08:00–19:00 March–November; 08:00–18:00 December–February (open year-end; the official November 20, 2026 notice lists no year-end closure for terminal No.1). Other Shimanami Japan terminals generally 09:00–17:00, with Mukaishima and Setoda Sunset Beach closed December 29–January 3 and Setoda closed December 29–31. Return within terminal hours; night riding is prohibited. Ferries run separately; check timetables and weather.",
+    "openingHoursJa": "尾道駅前レンタサイクル：3月〜11月8:00〜19:00、12月〜2月8:00〜18:00（2026年11月20日のお知らせではNo.1は年末年始も休業なし）。その他ターミナルはおおむね9:00〜17:00で、向島・瀬戸田サンセットビーチは12月29日〜1月3日休業、瀬戸田町観光案内所は12月29日〜31日休業。ターミナル営業時間内に返却し、夜間走行は禁止です。渡船は別運行のため時刻表と天候を確認してください。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-17",
+      "sourceUrl": "https://shimanami-cycle.or.jp/rental/202611/9874"
+    },
+    "content": {
+      "en": {
+        "name": "Onomichi Port Shimanami Cycling Segment",
+        "description": "A self-guided Shimanami Kaido cycling segment starting at Shimanami Japan's Onomichi rental cycle terminal, taking the ferry across Onomichi Channel to Mukaishima and riding across the island to Innoshima Bridge; official model courses cover a roughly 18 km, 2-hour Mukaishima loop or a roughly 30 km, 3–4 hour route to Ikuchijima with a Setoda ferry return.",
+        "highlights": [
+          "Start from the Onomichi Station Front rental cycle terminal (the Onomichi-side terminal listed by Shimanami Japan; older guides use the Onomichi Port terminal name)",
+          "Cross Onomichi Channel by ferry to Mukaishima and ride to the 1,270 m Innoshima Bridge on a dedicated bicycle and pedestrian path",
+          "Return to any Shimanami rental terminal for a drop-off fee, or loop back to Onomichi; check ferry timetables, winds and weather"
+        ],
+        "notes": "Official Shimanami Japan terminal information lists the Onomichi-side rental cycle terminal as No.1 Onomichi Station Front Rental Cycle (尾道駅前レンタサイクル) at 1-10 Togosho-cho, Onomichi, open 08:00–19:00 March–November and 08:00–18:00 December–February; older guides still use the former Onomichi Port rental cycle terminal name, which is kept as a search alias. Rental fees (official page checked December 17, 2026; prices subject to change): adult cross bike or city cycle ¥3,000 per day, electric-assist bicycle ¥4,000 per day, E-bike ¥8,000 per day (same-day return only, height 145 cm+), tandem ¥4,000 per day (same-day return, loan terminals only), children's bike ¥1,000 per day; drop-off at a different terminal is ¥1,000 adult / ¥500 child; helmets are lent free with a rental; multi-day rental is available for cross/city, electric-assist and children's bikes. Other terminals (Mukaishima, Innoshima, Ikuchijima/Setoda, Omishima and Imabari) generally open 09:00–17:00; the official November 20, 2026 notice lists Mukaishima and Setoda Sunset Beach closed December 29–January 3 and Setoda closed December 29–31, while terminal No.1 is open through the New Year period, so plan returns within terminal hours. Ferries are required from Onomichi to Mukaishima because the Shin-Onomichi Bridge has no bicycle/pedestrian path and the Onomichi Bridge is narrow and busy; Onomichi City lists Ekimae Ferry (adult ¥100, bicycle ¥110 per the city fare PDF) and Onomichi Ferry. Official model courses list a beginner Onomichi–Mukaishima loop of about 18 km / 2 hours and an intermediate Onomichi–Mukaishima–Innoshima–Ikuchijima route returning by ferry from Setoda at about 30 km / 3–4 hours. Innoshima Bridge is a 1,270 m suspension bridge with a 770 m central span and a cycling path about 58 m above the sea; JB Honshi warns of strong bridge winds, notes some bridge sections share space with small motorcycles, prohibits night riding and lists bicycle bridge tolls as waived until March 31, 2028 (posted tolls after that include ¥50 for Innoshima Bridge). Return options include retracing the route to Onomichi or dropping off at another Shimanami Japan terminal for the drop-off fee; check ferry and terminal hours, weather, wind warnings and rental stock, especially during Golden Week and Obon. The full Shimanami Kaido continues beyond Innoshima to Ikuchijima, Omishima and Imabari; this record stays scoped to the Onomichi-side segment and does not duplicate existing bridge or route records from the Imabari end.",
+        "parking": "No dedicated free parking at the Onomichi Station Front rental terminal; the official terminal listing notes paid parking in the JR Onomichi Station/Onomichi Port area. At island terminals, Mukaishima has free parking (7:30–22:00, rental users only; closed December 29–January 3), Innoshima has paid parking, and Setoda has free parking; check each terminal page before driving.",
+        "openingHours": "Onomichi Station Front rental terminal: 08:00–19:00 March–November; 08:00–18:00 December–February (open year-end; the official November 20, 2026 notice lists no year-end closure for terminal No.1). Other Shimanami Japan terminals generally 09:00–17:00, with Mukaishima and Setoda Sunset Beach closed December 29–January 3 and Setoda closed December 29–31. Return within terminal hours; night riding is prohibited. Ferries run separately; check timetables and weather."
+      },
+      "ja": {
+        "name": "尾道港発 しまなみ海道サイクリング区間",
+        "description": "しまなみジャパンの尾道側レンタサイクルターミナルを起点に、渡船で尾道水道を渡って向島を縦断し、因島大橋へ向かうしまなみ海道のサイクリング区間。公式モデルコースでは向島一周が約18km・2時間、生口島までの往復と瀬戸田港からの渡船帰着を含む中級コースが約30km・3〜4時間です。",
+        "highlights": [
+          "しまなみジャパンの尾道側ターミナル（尾道駅前レンタサイクル）を起点に。旧尾道港ターミナル名の案内も残る",
+          "渡船で尾道水道を渡り、向島を縦断して全長1,270mの因島大橋の自転車歩行者道へ",
+          "他ターミナルへの乗捨て（別料金）や尾道への周回が可能。渡船時刻・風・天候を確認"
+        ],
+        "notes": "しまなみジャパンの公式ターミナル情報では、尾道側のレンタサイクルターミナルはNo.1「尾道駅前レンタサイクル」（尾道市東御所町1-10）と案内されており、3月〜11月は8:00〜19:00、12月〜2月は8:00〜18:00です。古い案内には「尾道港レンタサイクルターミナル」の名称も残るため検索用エイリアスに含めています。料金（2026年12月17日確認、変更の場合あり）：大人のクロスバイク・シティサイクル1日3,000円、電動アシスト自転車1日4,000円、E-bike1日8,000円（当日返却のみ・身長145cm以上）、タンデム1日4,000円（当日返却のみ・貸出拠点のみ）、小学生以下のキッズバイク1日1,000円。別ターミナルへの乗捨ては大人1,000円・小学生以下500円。ヘルメットはレンタル利用者に無料貸出、クロス・シティ・電動アシスト・キッズは複数日利用可です。向島・因島・生口島（瀬戸田）・大三島・今治側の各ターミナルはおおむね9:00〜17:00で、2026年11月20日のお知らせでは向島と瀬戸田サンセットビーチが12月29日〜1月3日休業、瀬戸田町観光案内所が12月29日〜31日休業、No.1は年末年始も営業するとされています。尾道から向島へは、新尾道大橋に自転車歩行者道がなく尾道大橋も道幅が狭く交通量が多いため渡船を利用します。尾道市の案内では駅前渡船（大人100円、自転車110円、市の運賃表PDF）と尾道渡船があります。公式モデルコースでは初心者向けの尾道〜向島一周が約18km・2時間、中級の尾道〜向島〜因島〜生口島〜（フェリー）〜尾道港が約30km・3〜4時間です。因島大橋は全長1,270m・中央支間長770mの吊橋で、自転車道は海面から約58m。JB本四高速は橋上の強風、一部区間での原付との共用、夜間走行の禁止を案内し、自転車の橋梁料金は2028年3月31日まで無料（それ以降の掲載料金は因島大橋50円など）としています。帰路は同じルートを戻るか、別ターミナルへ乗捨て（別料金）が選べます。渡船・ターミナルの営業時間、天候、風、混雑期の在庫を確認してください。しまなみ海道は因島の先も生口島・大三島・今治へ続きますが、この記録は尾道側区間に限定し、今治側の既存橋梁・ルート記録と重複しません。",
+        "parking": "尾道駅前レンタサイクルに専用の無料駐車場はなく、公式ターミナル情報ではJR尾道駅・尾道港周辺の有料駐車場が案内されています。島側では向島が無料駐車場（7:30〜22:00、レンタル利用者のみ、12月29日〜1月3日休み）、因島が有料、瀬戸田が無料です。車で向かう場合は各ターミナルの案内を確認してください。",
+        "openingHours": "尾道駅前レンタサイクル：3月〜11月8:00〜19:00、12月〜2月8:00〜18:00（2026年11月20日のお知らせではNo.1は年末年始も休業なし）。その他ターミナルはおおむね9:00〜17:00で、向島・瀬戸田サンセットビーチは12月29日〜1月3日休業、瀬戸田町観光案内所は12月29日〜31日休業。ターミナル営業時間内に返却し、夜間走行は禁止です。渡船は別運行のため時刻表と天候を確認してください。"
+      }
+    },
+    "officialWebsite": "https://shimanami-cycle.or.jp/rental/",
+    "officialWebsiteRequirement": "required",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Innoshima_Bridge_from_Innoshima_Bridge_Memorial_Park.jpg/1280px-Innoshima_Bridge_from_Innoshima_Bridge_Memorial_Park.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Innoshima_Bridge_from_Innoshima_Bridge_Memorial_Park.jpg/1280px-Innoshima_Bridge_from_Innoshima_Bridge_Memorial_Park.jpg",
+    "heroImageSubject": {
+      "en": "Innoshima Bridge seen from Innoshima Bridge Memorial Park",
+      "ja": "因島大橋記念公園から望む因島大橋"
+    },
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "attribution": "そらみみ, CC BY-SA 4.0, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Innoshima_Bridge_from_Innoshima_Bridge_Memorial_Park.jpg"
+    },
+    "transportOptions": {},
+    "transportZoneId": "mainland-honshu",
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "collections": [],
+    "recommendedVisitHours": {
+      "min": 2,
+      "max": 4
+    },
+    "durationMetadata": {
+      "method": "manual",
+      "modelVersion": "duration-model-v1",
+      "confidence": "medium",
+      "basis": "Official Shimanami Japan model courses give about 2 hours for the roughly 18 km Mukaishima loop and 3–4 hours for the roughly 30 km route to Ikuchijima with a ferry return; allow 2–4 hours."
+    },
+    "walkingMin": 60,
+    "walkingIntensity": "medium",
+    "walkingMetadata": {
+      "method": "manual",
+      "unit": "minutes",
+      "modelVersion": "walking-model-v1",
+      "confidence": "low",
+      "basis": "This is a cycling segment; walking is limited to the terminal, ferry and sightseeing stops, but allow about an hour on foot across a 2–4 hour outing."
+    },
+    "indoorPercent": 5,
+    "comfort": {
+      "heatTolerance": 5,
+      "rainFriendly": 2,
+      "walkingIntensity": 6
+    },
+    "comfortMetadata": {
+      "method": "manual",
+      "modelVersion": "comfort-model-v1",
+      "confidence": "low",
+      "basis": "Open coastal cycling route exposed to sun, rain, heat and bridge winds, with no shelter on the bridges; ferries and terminals provide limited shelter."
+    },
+    "crowdMetadata": {
+      "method": "unknown",
+      "modelVersion": "crowd-model-v1",
+      "confidence": "unknown",
+      "basis": "No stable crowd vector was verified; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "ratings": {
+      "overall": 9.1,
+      "couple": 9,
+      "summer": 7.8,
+      "winter": 8.2,
+      "rain": 4.8,
+      "food": 7.8,
+      "photography": 9.6,
+      "relaxation": 8.8,
+      "value": 8.4,
+      "uniqueness": 9.4,
+      "family": 8.6,
+      "nature": 9.2,
+      "walkability": 8
+    },
+    "ratingsSchemaVersion": 2,
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "season": {
+      "spring": 9.2,
+      "summer": 7.8,
+      "autumn": 9.3,
+      "winter": 8
+    },
+    "bestMonths": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "bestSeason": "Spring & Autumn",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Spring and autumn offer comfortable temperatures and clear views; summer brings heat, humidity, typhoon risk and holiday crowds, while winter is colder and windier with shorter daylight."
+    },
+    "status": "published",
+    "addedAt": "2026-12-17",
+    "admission": {
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "price_variable_by_product",
+      "cost": {
+        "kind": "bounded",
+        "min": 3000,
+        "max": 8000
+      },
+      "scope": "general_entry",
+      "basis": "Official Shimanami Japan rental cycle page lists ordinary adult rental prices (tax included): cross bike or city cycle ¥3,000 per day, electric-assist bicycle ¥4,000 per day, E-bike ¥8,000 per day (same-day return only), and tandem ¥4,000 per day (same-day return, loan terminals only); children's bike ¥1,000 per day. Drop-off at a different terminal is ¥1,000 adult / ¥500 child; helmets are free with a rental; the page notes prices may change. The adult rental range is therefore ¥3,000–8,000 per day and represents the bike rental, not a public-path admission fee; bringing your own bicycle avoids the rental cost. Onomichi–Mukaishima ferry fares are separate (adult ¥100 / bicycle ¥110 per the Onomichi City fare PDF), and JB Honshi lists bridge bicycle tolls as waived until March 31, 2028 (posted tolls after that include ¥50 for Innoshima Bridge).",
+      "sourceUrls": [
+        "https://shimanami-cycle.or.jp/rental/rental/",
+        "https://shimanami-cycle.or.jp/rental/terminal/",
+        "https://shimanami-cycle.or.jp/rental/202611/9874",
+        "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/54618.pdf",
+        "https://www.jb-honshi.co.jp/shimanamicycling/howto/index02.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Drop-off at a different Shimanami rental terminal (adult; child ¥500)",
+          "price": 1000,
+          "sourceUrl": "https://shimanami-cycle.or.jp/rental/rental/"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "verified_required_access",
+      "access": "ferry",
+      "fare": [
+        100,
+        110
+      ],
+      "fareBasis": "one_way",
+      "coverage": "segment_only",
+      "sourceUrls": [
+        "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/59215.html",
+        "https://www.city.onomichi.hiroshima.jp/soshiki/32/65681.html",
+        "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/54618.pdf",
+        "https://www.jb-honshi.co.jp/shimanamicycling/howto/index02.html"
+      ],
+      "basis": "Onomichi City's cycling guidance directs riders to use the ferry from Onomichi to Mukaishima because Onomichi Bridge is narrow and busy and Shin-Onomichi Bridge has no bicycle/pedestrian path; the official Onomichi City fare table (Ekimae–Tomihama route) lists adult passenger ¥100 and bicycle ¥110, paid on board, with routes from the station-front pier and Tomo. This fare covers only the one-way Onomichi Channel crossing, a required segment of the route, not the rental cycle or the return crossing, so coverage is segment_only. Check the current ferry timetable and weather before departure.",
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "relationships": {
+      "nearbyDestinationIds": [
+        "onomichi-city",
+        "senkoji-temple-onomichi",
+        "onomichi-city-museum-art"
+      ]
+    },
+    "editorial": {
+      "lifecycle": "published",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "Meguruto editorial",
+      "checkedAt": "2026-12-17",
+      "freshness": "current",
+      "changeSummary": "KAI-530: added the Onomichi Port Shimanami cycling segment using the official Shimanami Japan terminal/rental terms and current Onomichi Station Front address, official model-course distances, Innoshima Bridge and ferry details, honest product-range rental pricing and segment-only ferry access, with a licensed Wikimedia Commons image.",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://shimanami-cycle.or.jp/rental/",
+          "title": "Shimanami Japan: rental cycle overview",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shimanami-cycle.or.jp/rental/rental/",
+          "title": "Shimanami Japan: rental cycle fees and terms",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shimanami-cycle.or.jp/rental/terminal/",
+          "title": "Shimanami Japan: terminal information and hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shimanami-cycle.or.jp/rental/course/",
+          "title": "Shimanami Japan: model cycling courses",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shimanami-cycle.or.jp/rental/question/",
+          "title": "Shimanami Japan: rental cycle FAQ",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shimanami-cycle.or.jp/rental/202611/9874",
+          "title": "Shimanami Japan: winter hours and year-end terminal schedule (November 20, 2026)",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1267.html",
+          "title": "Onomichi City: Shimanami Kaido cycling",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1296.html",
+          "title": "Onomichi City: Shimanami cycling distance and time FAQ",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/59215.html",
+          "title": "Onomichi City: use the ferry when cycling to Mukaishima",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/soshiki/32/65681.html",
+          "title": "Onomichi City: ferry routes and fares",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/54618.pdf",
+          "title": "Onomichi City: ferry fare table (PDF)",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.jb-honshi.co.jp/shimanamicycling/bridge/",
+          "title": "JB Honshu-Shikoku Bridge Expressway: Shimanami cycling bridge guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.jb-honshi.co.jp/shimanamicycling/howto/index02.html",
+          "title": "JB Honshu-Shikoku Bridge Expressway: using the bicycle and pedestrian path",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://commons.wikimedia.org/wiki/File:Innoshima_Bridge_from_Innoshima_Bridge_Memorial_Park.jpg",
+          "title": "Wikimedia Commons: Innoshima Bridge from Innoshima Bridge Memorial Park",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%B0%BE%E9%81%93%E5%B8%82%E6%9D%B1%E5%BE%A1%E6%89%80%E7%94%BA1-10",
+          "title": "GSI address search: 広島県尾道市東御所町1-10",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=34.404297&mlon=133.192886#map=17/34.404297/133.192886",
+          "title": "OpenStreetMap coordinates: 34.404297, 133.192886",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "fieldSources": {
+        "description": [
+          {
+            "type": "official",
+            "url": "https://shimanami-cycle.or.jp/rental/rental/",
+            "title": "Shimanami Japan: rental cycle fees and terms",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://shimanami-cycle.or.jp/rental/terminal/",
+            "title": "Shimanami Japan: terminal information and hours",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://shimanami-cycle.or.jp/rental/course/",
+            "title": "Shimanami Japan: model cycling courses",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "government",
+            "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1267.html",
+            "title": "Onomichi City: Shimanami Kaido cycling",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.jb-honshi.co.jp/shimanamicycling/bridge/",
+            "title": "JB Honshu-Shikoku Bridge Expressway: Shimanami cycling bridge guide",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "notes": [
+          {
+            "type": "official",
+            "url": "https://shimanami-cycle.or.jp/rental/rental/",
+            "title": "Shimanami Japan: rental cycle fees and terms",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://shimanami-cycle.or.jp/rental/terminal/",
+            "title": "Shimanami Japan: terminal information and hours",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://shimanami-cycle.or.jp/rental/course/",
+            "title": "Shimanami Japan: model cycling courses",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://shimanami-cycle.or.jp/rental/question/",
+            "title": "Shimanami Japan: rental cycle FAQ",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://shimanami-cycle.or.jp/rental/202611/9874",
+            "title": "Shimanami Japan: winter hours and year-end terminal schedule (November 20, 2026)",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "government",
+            "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/59215.html",
+            "title": "Onomichi City: use the ferry when cycling to Mukaishima",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "government",
+            "url": "https://www.city.onomichi.hiroshima.jp/soshiki/32/65681.html",
+            "title": "Onomichi City: ferry routes and fares",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "government",
+            "url": "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/54618.pdf",
+            "title": "Onomichi City: ferry fare table (PDF)",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.jb-honshi.co.jp/shimanamicycling/bridge/",
+            "title": "JB Honshu-Shikoku Bridge Expressway: Shimanami cycling bridge guide",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.jb-honshi.co.jp/shimanamicycling/howto/index02.html",
+            "title": "JB Honshu-Shikoku Bridge Expressway: using the bicycle and pedestrian path",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://shimanami-cycle.or.jp/rental/terminal/",
+            "title": "Shimanami Japan: terminal information and hours",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://shimanami-cycle.or.jp/rental/202611/9874",
+            "title": "Shimanami Japan: winter hours and year-end terminal schedule (November 20, 2026)",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "admission": [
+          {
+            "type": "official",
+            "url": "https://shimanami-cycle.or.jp/rental/rental/",
+            "title": "Shimanami Japan: rental cycle fees and terms",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://shimanami-cycle.or.jp/rental/terminal/",
+            "title": "Shimanami Japan: terminal information and hours",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://shimanami-cycle.or.jp/rental/course/",
+            "title": "Shimanami Japan: model cycling courses",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://shimanami-cycle.or.jp/rental/202611/9874",
+            "title": "Shimanami Japan: winter hours and year-end terminal schedule (November 20, 2026)",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "government",
+            "url": "https://www.city.onomichi.hiroshima.jp/soshiki/32/65681.html",
+            "title": "Onomichi City: ferry routes and fares",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "government",
+            "url": "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/54618.pdf",
+            "title": "Onomichi City: ferry fare table (PDF)",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.jb-honshi.co.jp/shimanamicycling/howto/index02.html",
+            "title": "JB Honshu-Shikoku Bridge Expressway: using the bicycle and pedestrian path",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "government",
+            "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%B0%BE%E9%81%93%E5%B8%82%E6%9D%B1%E5%BE%A1%E6%89%80%E7%94%BA1-10",
+            "title": "GSI address search: 広島県尾道市東御所町1-10",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "manual",
+            "url": "https://www.openstreetmap.org/?mlat=34.404297&mlon=133.192886#map=17/34.404297/133.192886",
+            "title": "OpenStreetMap coordinates: 34.404297, 133.192886",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "localTransport": [
+          {
+            "type": "government",
+            "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/59215.html",
+            "title": "Onomichi City: use the ferry when cycling to Mukaishima",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "government",
+            "url": "https://www.city.onomichi.hiroshima.jp/soshiki/32/65681.html",
+            "title": "Onomichi City: ferry routes and fares",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "government",
+            "url": "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/54618.pdf",
+            "title": "Onomichi City: ferry fare table (PDF)",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.jb-honshi.co.jp/shimanamicycling/howto/index02.html",
+            "title": "JB Honshu-Shikoku Bridge Expressway: using the bicycle and pedestrian path",
+            "accessedAt": "2026-12-17"
+          }
+        ]
+      }
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-8\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    }
+  },
+  {
+    "id": "yamato-museum",
+    "name": "Yamato Museum",
+    "nameJa": "大和ミュージアム",
+    "aliases": [
+      "大和ミュージアム",
+      "呉市海事歴史科学館",
+      "呉市海事歴史科学館 大和ミュージアム",
+      "やまとみゅーじあむ",
+      "Yamato Museum",
+      "Kure Maritime Museum",
+      "The Yamato Museum",
+      "Kure Maritime History and Science Museum"
+    ],
+    "prefecture": "Hiroshima",
+    "region": "Chugoku",
+    "kind": "museum",
+    "role": "standalone",
+    "placeType": "destination",
+    "importance": "major",
+    "municipalityId": "Hiroshima:kure",
+    "coordinates": {
+      "lat": 34.241136,
+      "lng": 132.555806
+    },
+    "categories": [
+      "Museum",
+      "Maritime",
+      "History",
+      "Science",
+      "Indoor",
+      "Family",
+      "Japan Heritage"
+    ],
+    "tags": [
+      "Yamato Museum",
+      "大和ミュージアム",
+      "Kure Maritime Museum",
+      "呉市海事歴史科学館",
+      "Kure",
+      "呉",
+      "Hiroshima",
+      "広島",
+      "Museum",
+      "博物館",
+      "Maritime",
+      "海事",
+      "History",
+      "歴史",
+      "Science",
+      "科学",
+      "Indoor",
+      "屋内",
+      "Family",
+      "家族",
+      "Japan Heritage",
+      "日本遺産",
+      "Battleship Yamato",
+      "戦艦大和",
+      "Shipbuilding",
+      "造船"
+    ],
+    "description": "Kure's maritime history museum, built around a 26.3-metre 1/10-scale reconstruction of the battleship Yamato and exhibits on Kure Naval Arsenal, shipbuilding, science and the city's wartime and postwar history.",
+    "highlights": [
+      "Walk around the 26.3-metre 1/10-scale battleship Yamato model in the Yamato Hiroba",
+      "Exhibits on Kure Naval Arsenal, shipbuilding and technology, with large wartime artifacts including a Zero fighter and Kaiten",
+      "Fourth-floor Kure Port observation terrace and outdoor displays of former naval arsenal machinery"
+    ],
+    "notes": "Official hours are 09:00–18:00 (last admission 17:30); the museum shop is 09:00–18:00 and the library 09:00–17:00. Closed Tuesdays (if Tuesday is a national holiday, the next non-holiday weekday), open every day April 29–May 5, July 21–August 31 and December 29–January 3; temporary closures may be announced for disasters or other emergencies, and the opening calendar showed the 2026 renewal reopening and maintenance closures. Permanent exhibition admission for non-Kure residents is ordinary adult (university student and older) ¥1,000, group (20+) ¥800, high school ¥300, elementary/junior high ¥200, preschool free; Kure residents pay ¥500 adult with address verification, and Kure residents/students at city schools have free high school and younger admission. Special exhibitions are priced separately, the combined ticket with Irifuneyama Memorial Museum is non-Kure adult ¥1,050, and a same-day museum ticket includes the Yamato Museum Satellite (the calendar notes the satellite closes December 20, 2026). The museum is in Kure's port area: Kure City's official tourism guide lists about a 5-minute walk from JR Kure Station, while the museum's access page notes a taxi takes about 8 minutes and recommends public transport because on-site parking is limited; nearby city parking lots have a visitor discount, and there is no dedicated bicycle or motorcycle parking. Allow about 60–90 minutes for the main exhibits, or 90 minutes–2 hours at a slower pace.",
+    "notesJa": "公式の開館時間は9:00〜18:00（展示室入館は17:30まで）、ミュージアムショップは9:00〜18:00、ライブラリーは9:00〜17:00です。休館日は火曜日（祝日の場合は翌非祝日）、4月29日〜5月5日・7月21日〜8月31日・12月29日〜1月3日は無休。災害等による臨時休館があり、開館日カレンダーでは2026年のリニューアル再開とメンテナンス休館が案内されています。常設展の観覧料は呉市外の一般（大学生以上）1,000円、団体（20名以上）800円、高校生300円、小・中学生200円、未就学児無料。呉市民は住所確認のうえ一般500円、呉市在住・在学の高校生以下は無料です。特別展は別料金、入船山記念館との共通券は呉市外一般1,050円、当日の観覧券で大和ミュージアムサテライトも無料（カレンダーではサテライトは2026年12月20日で閉館と案内）。呉市公式観光サイトではJR呉駅から徒歩約5分、博物館のアクセスページではタクシー約8分、館の駐車場は台数が限られるため公共交通機関の利用が勧められています。周辺の市営駐車場には割引があり、自転車・自動二輪の専用駐輪場はありません。見学は主要展示で約60〜90分、じっくり見る場合は90分〜2時間が目安です。",
+    "parking": "Limited on-site parking; the official access page recommends public transport and notes nearby paid parking (city lots at Kure Station West, Kuramoto and Hondori have a discount posted separately). No dedicated bicycle or motorcycle parking; use nearby public cycle parking. Parking is not included in admission.",
+    "parkingJa": "館の駐車場は台数に限りがあり、公式アクセスページでは公共交通機関の利用と周辺の有料駐車場（呉駅西・蔵本・本通の市営駐車場に割引あり）が案内されています。自転車・自動二輪の専用駐輪場はなく、周辺の公共駐輪場を利用します。駐車料金は入館料に含みません。",
+    "openingHours": "09:00–18:00 (last admission 17:30); museum shop 09:00–18:00, library 09:00–17:00. Closed Tuesdays (if Tuesday is a national holiday, the next non-holiday weekday), except open daily April 29–May 5, July 21–August 31 and December 29–January 3. Special exhibitions may alter hours; check the official calendar for temporary closures and maintenance dates.",
+    "openingHoursJa": "9:00〜18:00（展示室入館は17:30まで）。ミュージアムショップ9:00〜18:00、ライブラリー9:00〜17:00。休館日は火曜日（祝日の場合は翌非祝日）ですが、4月29日〜5月5日・7月21日〜8月31日・12月29日〜1月3日は無休。特別展で時間が変わる場合があり、臨時休館・メンテナンス休館は公式カレンダーを確認してください。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-17",
+      "sourceUrl": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e3%81%94%e5%88%a9%e7%94%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/"
+    },
+    "content": {
+      "en": {
+        "name": "Yamato Museum",
+        "description": "Kure's maritime history museum, built around a 26.3-metre 1/10-scale reconstruction of the battleship Yamato and exhibits on Kure Naval Arsenal, shipbuilding, science and the city's wartime and postwar history.",
+        "highlights": [
+          "Walk around the 26.3-metre 1/10-scale battleship Yamato model in the Yamato Hiroba",
+          "Exhibits on Kure Naval Arsenal, shipbuilding and technology, with large wartime artifacts including a Zero fighter and Kaiten",
+          "Fourth-floor Kure Port observation terrace and outdoor displays of former naval arsenal machinery"
+        ],
+        "notes": "Official hours are 09:00–18:00 (last admission 17:30); the museum shop is 09:00–18:00 and the library 09:00–17:00. Closed Tuesdays (if Tuesday is a national holiday, the next non-holiday weekday), open every day April 29–May 5, July 21–August 31 and December 29–January 3; temporary closures may be announced for disasters or other emergencies, and the opening calendar showed the 2026 renewal reopening and maintenance closures. Permanent exhibition admission for non-Kure residents is ordinary adult (university student and older) ¥1,000, group (20+) ¥800, high school ¥300, elementary/junior high ¥200, preschool free; Kure residents pay ¥500 adult with address verification, and Kure residents/students at city schools have free high school and younger admission. Special exhibitions are priced separately, the combined ticket with Irifuneyama Memorial Museum is non-Kure adult ¥1,050, and a same-day museum ticket includes the Yamato Museum Satellite (the calendar notes the satellite closes December 20, 2026). The museum is in Kure's port area: Kure City's official tourism guide lists about a 5-minute walk from JR Kure Station, while the museum's access page notes a taxi takes about 8 minutes and recommends public transport because on-site parking is limited; nearby city parking lots have a visitor discount, and there is no dedicated bicycle or motorcycle parking. Allow about 60–90 minutes for the main exhibits, or 90 minutes–2 hours at a slower pace.",
+        "parking": "Limited on-site parking; the official access page recommends public transport and notes nearby paid parking (city lots at Kure Station West, Kuramoto and Hondori have a discount posted separately). No dedicated bicycle or motorcycle parking; use nearby public cycle parking. Parking is not included in admission.",
+        "openingHours": "09:00–18:00 (last admission 17:30); museum shop 09:00–18:00, library 09:00–17:00. Closed Tuesdays (if Tuesday is a national holiday, the next non-holiday weekday), except open daily April 29–May 5, July 21–August 31 and December 29–January 3. Special exhibitions may alter hours; check the official calendar for temporary closures and maintenance dates."
+      },
+      "ja": {
+        "name": "大和ミュージアム",
+        "description": "呉の海事歴史科学館。全長26.3mの10分の1戦艦「大和」を中心に、呉海軍工廠と造船・科学技術、戦時から戦後の呉の歩みを紹介します。",
+        "highlights": [
+          "大和ひろばに展示された全長26.3mの10分の1戦艦「大和」",
+          "呉海軍工廠や造船・科学技術の展示と、零戦・回天などの大型資料",
+          "4階の呉港展望テラスと屋外の旧海軍工廠大型旋盤などの展示"
+        ],
+        "notes": "公式の開館時間は9:00〜18:00（展示室入館は17:30まで）、ミュージアムショップは9:00〜18:00、ライブラリーは9:00〜17:00です。休館日は火曜日（祝日の場合は翌非祝日）、4月29日〜5月5日・7月21日〜8月31日・12月29日〜1月3日は無休。災害等による臨時休館があり、開館日カレンダーでは2026年のリニューアル再開とメンテナンス休館が案内されています。常設展の観覧料は呉市外の一般（大学生以上）1,000円、団体（20名以上）800円、高校生300円、小・中学生200円、未就学児無料。呉市民は住所確認のうえ一般500円、呉市在住・在学の高校生以下は無料です。特別展は別料金、入船山記念館との共通券は呉市外一般1,050円、当日の観覧券で大和ミュージアムサテライトも無料（カレンダーではサテライトは2026年12月20日で閉館と案内）。呉市公式観光サイトではJR呉駅から徒歩約5分、博物館のアクセスページではタクシー約8分、館の駐車場は台数が限られるため公共交通機関の利用が勧められています。周辺の市営駐車場には割引があり、自転車・自動二輪の専用駐輪場はありません。見学は主要展示で約60〜90分、じっくり見る場合は90分〜2時間が目安です。",
+        "parking": "館の駐車場は台数に限りがあり、公式アクセスページでは公共交通機関の利用と周辺の有料駐車場（呉駅西・蔵本・本通の市営駐車場に割引あり）が案内されています。自転車・自動二輪の専用駐輪場はなく、周辺の公共駐輪場を利用します。駐車料金は入館料に含みません。",
+        "openingHours": "9:00〜18:00（展示室入館は17:30まで）。ミュージアムショップ9:00〜18:00、ライブラリー9:00〜17:00。休館日は火曜日（祝日の場合は翌非祝日）ですが、4月29日〜5月5日・7月21日〜8月31日・12月29日〜1月3日は無休。特別展で時間が変わる場合があり、臨時休館・メンテナンス休館は公式カレンダーを確認してください。"
+      }
+    },
+    "officialWebsite": "https://yamato-museum.com/",
+    "officialWebsiteRequirement": "required",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Kure_Yamato_Museum_2013-08F.JPG/1280px-Kure_Yamato_Museum_2013-08F.JPG",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Kure_Yamato_Museum_2013-08F.JPG/1280px-Kure_Yamato_Museum_2013-08F.JPG",
+    "heroImageSubject": {
+      "en": "Yamato Museum exterior in Kure",
+      "ja": "呉市海事歴史科学館（大和ミュージアム）の外観"
+    },
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "attribution": "At by At, CC BY-SA 3.0, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kure_Yamato_Museum_2013-08F.JPG"
+    },
+    "transportOptions": {},
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "collections": [],
+    "recommendedVisitHours": {
+      "min": 1.5,
+      "max": 2.5
+    },
+    "durationMetadata": {
+      "method": "manual",
+      "modelVersion": "duration-model-v1",
+      "confidence": "medium",
+      "basis": "Kure City tourism guidance estimates about 60–90 minutes for the main exhibits, and 90 minutes–2 hours for a slower visit; allow 1.5–2.5 hours."
+    },
+    "walkingMin": 60,
+    "walkingIntensity": "low",
+    "walkingMetadata": {
+      "method": "manual",
+      "unit": "minutes",
+      "modelVersion": "walking-model-v1",
+      "confidence": "low",
+      "basis": "Indoor museum with elevators, level routes and an observation terrace; allow about 60 minutes on foot during a 1.5–2.5 hour visit, plus the short walk from JR Kure Station."
+    },
+    "indoorPercent": 95,
+    "comfort": {
+      "heatTolerance": 9,
+      "rainFriendly": 9,
+      "walkingIntensity": 1
+    },
+    "comfortMetadata": {
+      "method": "manual",
+      "modelVersion": "comfort-model-v1",
+      "confidence": "low",
+      "basis": "Fully indoor air-conditioned museum with seating, elevators and accessible toilets; good shelter from rain, heat and cold."
+    },
+    "crowdMetadata": {
+      "method": "unknown",
+      "modelVersion": "crowd-model-v1",
+      "confidence": "unknown",
+      "basis": "No stable crowd vector was verified; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "ratings": {
+      "overall": 9.2,
+      "couple": 8.8,
+      "summer": 8.6,
+      "winter": 8.8,
+      "rain": 9.3,
+      "food": 7.2,
+      "photography": 9,
+      "relaxation": 8.2,
+      "value": 9,
+      "uniqueness": 9.1,
+      "family": 9,
+      "historyAndCulture": 9.6,
+      "walkability": 9
+    },
+    "ratingsSchemaVersion": 2,
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "season": {
+      "spring": 8.8,
+      "summer": 8.6,
+      "autumn": 8.9,
+      "winter": 8.7
+    },
+    "bestMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "bestSeason": "All Year (indoor)",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor museum open year-round; spring and autumn are most comfortable for walking the surrounding Kure waterfront, while the museum itself is a practical rainy-day or winter stop."
+    },
+    "status": "published",
+    "addedAt": "2026-12-17",
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 1000,
+        "max": 1000
+      },
+      "scope": "general_entry",
+      "basis": "Official Yamato Museum hours and fees page lists permanent exhibition admission for non-Kure residents at ordinary adult (university student and older) ¥1,000, group (20+) ¥800, high school ¥300, elementary/junior high ¥200, and preschool children free; Kure City residents pay ¥500 adult with address verification, and Kure City high school and younger students are free. Special exhibitions are priced separately for each exhibition, the combined ticket with Irifuneyama Memorial Museum is non-Kure adult ¥1,050, and a same-day museum ticket includes the Yamato Museum Satellite (closing December 20, 2026 per the calendar). Parking is separate and limited. The ordinary adult permanent-exhibition fee is stored; special exhibitions and combined tickets are separate.",
+      "sourceUrls": [
+        "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e3%81%94%e5%88%a9%e7%94%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+        "https://yamato-museum.com/en-lp/",
+        "https://kure-trip.jp/spots/16"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Yamato Museum and Irifuneyama Memorial Museum combined ticket (non-Kure adult)",
+          "price": 1050,
+          "sourceUrl": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e3%81%94%e5%88%a9%e7%94%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/"
+        },
+        {
+          "name": "Special exhibitions (priced separately per exhibition; see official pages)",
+          "sourceUrl": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Kure City's official tourism guide lists Yamato Museum about 5 minutes on foot from JR Kure Station; the museum's official access page also notes a taxi takes about 8 minutes and recommends public transport because on-site parking is limited.",
+      "walkingMinutes": 5,
+      "sourceUrls": [
+        "https://kure-trip.jp/spots/16",
+        "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e4%ba%a4%e9%80%9a%e6%a1%88%e5%86%85%ef%bc%88%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%ef%bc%89/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "relationships": {
+      "nearbyDestinationIds": [
+        "jmsdf-kure-museum",
+        "takehara-townscape-preservation-district",
+        "hiroshima-city"
+      ]
+    },
+    "editorial": {
+      "lifecycle": "published",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "Meguruto editorial",
+      "checkedAt": "2026-12-17",
+      "freshness": "current",
+      "changeSummary": "KAI-530: added Yamato Museum in Kure City with official hours, Tuesday/holiday and year-end closures, verified non-Kure adult ¥1,000 permanent-exhibition admission with separate special/combined tickets, 5-minute station walk, limited-parking caveats, and a licensed Wikimedia Commons image.",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://yamato-museum.com/",
+          "title": "Yamato Museum official website",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://yamato-museum.com/en-lp/",
+          "title": "Yamato Museum: English visitor guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/",
+          "title": "Yamato Museum: visitor information",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e3%81%94%e5%88%a9%e7%94%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+          "title": "Yamato Museum: hours, closures and admission fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e4%ba%a4%e9%80%9a%e6%a1%88%e5%86%85%ef%bc%88%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%ef%bc%89/",
+          "title": "Yamato Museum: access and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/calendar/",
+          "title": "Yamato Museum: opening calendar",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://kure-trip.jp/spots/16",
+          "title": "Kure City official tourism site: Yamato Museum",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%91%89%E5%B8%82%E6%B5%B7%E4%BA%8B%E6%AD%B4%E5%8F%B2%E7%A7%91%E5%AD%A6%E9%A4%A8",
+          "title": "Japanese Wikipedia: 呉市海事歴史科学館",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://commons.wikimedia.org/wiki/File:Kure_Yamato_Museum_2013-08F.JPG",
+          "title": "Wikimedia Commons: Kure Yamato Museum 2013-08F",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%91%89%E5%B8%82%E5%AE%9D%E7%94%BA5-20",
+          "title": "GSI address search: 広島県呉市宝町5-20",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=34.241136&mlon=132.555806#map=17/34.241136/132.555806",
+          "title": "OpenStreetMap coordinates: 34.241136, 132.555806",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "fieldSources": {
+        "description": [
+          {
+            "type": "official",
+            "url": "https://yamato-museum.com/",
+            "title": "Yamato Museum official website",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://yamato-museum.com/en-lp/",
+            "title": "Yamato Museum: English visitor guide",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "tourism_board",
+            "url": "https://kure-trip.jp/spots/16",
+            "title": "Kure City official tourism site: Yamato Museum",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "notes": [
+          {
+            "type": "official",
+            "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e3%81%94%e5%88%a9%e7%94%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+            "title": "Yamato Museum: hours, closures and admission fees",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e4%ba%a4%e9%80%9a%e6%a1%88%e5%86%85%ef%bc%88%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%ef%bc%89/",
+            "title": "Yamato Museum: access and parking",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/calendar/",
+            "title": "Yamato Museum: opening calendar",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "tourism_board",
+            "url": "https://kure-trip.jp/spots/16",
+            "title": "Kure City official tourism site: Yamato Museum",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://yamato-museum.com/en-lp/",
+            "title": "Yamato Museum: English visitor guide",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e3%81%94%e5%88%a9%e7%94%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+            "title": "Yamato Museum: hours, closures and admission fees",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/calendar/",
+            "title": "Yamato Museum: opening calendar",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "admission": [
+          {
+            "type": "official",
+            "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e3%81%94%e5%88%a9%e7%94%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+            "title": "Yamato Museum: hours, closures and admission fees",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://yamato-museum.com/en-lp/",
+            "title": "Yamato Museum: English visitor guide",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "tourism_board",
+            "url": "https://kure-trip.jp/spots/16",
+            "title": "Kure City official tourism site: Yamato Museum",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "government",
+            "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%91%89%E5%B8%82%E5%AE%9D%E7%94%BA5-20",
+            "title": "GSI address search: 広島県呉市宝町5-20",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "manual",
+            "url": "https://www.openstreetmap.org/?mlat=34.241136&mlon=132.555806#map=17/34.241136/132.555806",
+            "title": "OpenStreetMap coordinates: 34.241136, 132.555806",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "localTransport": [
+          {
+            "type": "official",
+            "url": "https://yamato-museum.com/%e6%9d%a5%e9%a4%a8%e6%a1%88%e5%86%85/%e4%ba%a4%e9%80%9a%e6%a1%88%e5%86%85%ef%bc%88%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%ef%bc%89/",
+            "title": "Yamato Museum: access and parking",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "tourism_board",
+            "url": "https://kure-trip.jp/spots/16",
+            "title": "Kure City official tourism site: Yamato Museum",
+            "accessedAt": "2026-12-17"
+          }
+        ]
+      }
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 8.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-7\",\"richness\":\"categories-7\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    }
+  },
+  {
+    "id": "jmsdf-kure-museum",
+    "name": "JMSDF Kure Museum",
+    "nameJa": "海上自衛隊呉史料館 てつのくじら館",
+    "aliases": [
+      "海上自衛隊呉史料館 てつのくじら館",
+      "海上自衛隊呉史料館",
+      "てつのくじら館",
+      "てつくじ",
+      "てつのくじらかん",
+      "JMSDF Kure Museum",
+      "JMSDF Kure Museum (Tetsu no Kujira-kan)",
+      "Iron Whale Museum"
+    ],
+    "prefecture": "Hiroshima",
+    "region": "Chugoku",
+    "kind": "museum",
+    "role": "standalone",
+    "placeType": "destination",
+    "importance": "major",
+    "municipalityId": "Hiroshima:kure",
+    "coordinates": {
+      "lat": 34.242222,
+      "lng": 132.555389
+    },
+    "categories": [
+      "Museum",
+      "Maritime",
+      "History",
+      "Indoor",
+      "Family"
+    ],
+    "tags": [
+      "JMSDF Kure Museum",
+      "海上自衛隊呉史料館 てつのくじら館",
+      "Tetsu no Kujira-kan",
+      "てつのくじら館",
+      "JMSDF",
+      "海上自衛隊",
+      "Submarine",
+      "潜水艦",
+      "Minesweeping",
+      "掃海",
+      "Maritime",
+      "海事",
+      "Museum",
+      "博物館",
+      "History",
+      "歴史",
+      "Kure",
+      "呉",
+      "Hiroshima",
+      "広島",
+      "Indoor",
+      "屋内",
+      "Family",
+      "家族"
+    ],
+    "description": "A free museum in Kure built around the retired JMSDF submarine Akishio, presenting Japan's minesweeping and submarine operations with exhibits and a walk-through submarine interior.",
+    "highlights": [
+      "Walk through the full-scale retired submarine Akishio, including its narrow interior compartments",
+      "Exhibits on minesweeping, mines and the history of the Japan Maritime Self-Defense Force",
+      "Free admission and a short walk from JR Kure Station; combine with the adjacent Yamato Museum"
+    ],
+    "notes": "Official hours are 10:00–18:00 (last admission 17:30); the shop is 10:00–18:00 and the cafe 11:00–18:00 (last order 17:00). Closed Tuesdays (if Tuesday is a national holiday, the next weekday), and December 29–January 3; the November 28, 2026 notice lists December 1, 8, 15, 22, 29, 30 and 31 as December 2026 closures. Admission is free (入場料無料); the shop, cafe and any special events are separate, and no reservation is required. The official guide suggests 40–60 minutes inside. The building is barrier-free with elevators, but the submarine interior is very narrow: strollers are checked at the submarine entrance and a small wheelchair is available there for inside visits; regular wheelchairs cannot pass through the submarine. Photography is allowed except in posted areas, without flash or tripods; pets are not allowed (service dogs excepted). There is no dedicated parking; use nearby paid lots (wheelchair parking is available by asking at reception). From JR Kure Station it is about 8 minutes on foot and about 3 minutes from Kure Central Pier according to the official access page; Kure City's official tourism guide lists about 5 minutes from JR Kure Station. Combine with the adjacent Yamato Museum.",
+    "notesJa": "公式の開館時間は10:00〜18:00（展示室入館は17:30まで）、ショップは10:00〜18:00、カフェは11:00〜18:00（ラストオーダー17:00）です。休館日は火曜日（祝日の場合は翌日）と12月29日〜1月3日で、2026年11月28日のお知らせでは2026年12月の休館日が1日・8日・15日・22日・29日・30日・31日と案内されています。入場料は無料（入場料無料）で、ショップ・カフェ・特別イベントは別、予約は不要です。公式案内では見学の目安は40〜60分です。館内はエレベーターがありバリアフリーですが、潜水艦内部は非常に狭く、ベビーカーは潜水艦入口で預かり、車いすの方は内部見学用の小さな車いすに乗り換えて見学します（通常の車いすでは内部に入れません）。写真撮影は一部禁止箇所を除き可能ですが、フラッシュ・三脚は禁止。ペットは盲導犬・介助犬・聴導犬を除き入館できません。専用駐車場はなく、周辺の有料駐車場を利用します（車いす専用駐車場は受付に申し出）。JR呉駅から徒歩約8分、呉中央桟橋から徒歩約3分と公式アクセスに記載され、呉市公式観光サイトではJR呉駅から徒歩約5分と案内されています。隣接する大和ミュージアムとあわせて訪問できます。",
+    "parking": "No dedicated parking; use nearby paid parking lots. A wheelchair-only parking space is available by asking at reception. No dedicated bicycle or motorcycle parking is listed.",
+    "parkingJa": "専用駐車場はありません。近隣の有料駐車場を利用してください。車いす専用駐車場は受付に申し出ると利用できます。自転車・自動二輪の専用駐輪場の案内はありません。",
+    "openingHours": "10:00–18:00 (last admission 17:30); shop 10:00–18:00, cafe 11:00–18:00 (last order 17:00). Closed Tuesdays (if Tuesday is a national holiday, the next weekday) and December 29–January 3; posted December 2026 closures are December 1, 8, 15, 22, 29, 30 and 31. Check official notices for temporary changes.",
+    "openingHoursJa": "10:00〜18:00（展示室入館は17:30まで）。ショップ10:00〜18:00、カフェ11:00〜18:00（ラストオーダー17:00）。休館日は火曜日（祝日の場合は翌日）と12月29日〜1月3日で、2026年12月の休館日は1日・8日・15日・22日・29日・30日・31日と案内されています。臨時変更は公式のお知らせを確認してください。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-17",
+      "sourceUrl": "https://www.jmsdf-kure-museum.go.jp/guide"
+    },
+    "content": {
+      "en": {
+        "name": "JMSDF Kure Museum",
+        "description": "A free museum in Kure built around the retired JMSDF submarine Akishio, presenting Japan's minesweeping and submarine operations with exhibits and a walk-through submarine interior.",
+        "highlights": [
+          "Walk through the full-scale retired submarine Akishio, including its narrow interior compartments",
+          "Exhibits on minesweeping, mines and the history of the Japan Maritime Self-Defense Force",
+          "Free admission and a short walk from JR Kure Station; combine with the adjacent Yamato Museum"
+        ],
+        "notes": "Official hours are 10:00–18:00 (last admission 17:30); the shop is 10:00–18:00 and the cafe 11:00–18:00 (last order 17:00). Closed Tuesdays (if Tuesday is a national holiday, the next weekday), and December 29–January 3; the November 28, 2026 notice lists December 1, 8, 15, 22, 29, 30 and 31 as December 2026 closures. Admission is free (入場料無料); the shop, cafe and any special events are separate, and no reservation is required. The official guide suggests 40–60 minutes inside. The building is barrier-free with elevators, but the submarine interior is very narrow: strollers are checked at the submarine entrance and a small wheelchair is available there for inside visits; regular wheelchairs cannot pass through the submarine. Photography is allowed except in posted areas, without flash or tripods; pets are not allowed (service dogs excepted). There is no dedicated parking; use nearby paid lots (wheelchair parking is available by asking at reception). From JR Kure Station it is about 8 minutes on foot and about 3 minutes from Kure Central Pier according to the official access page; Kure City's official tourism guide lists about 5 minutes from JR Kure Station. Combine with the adjacent Yamato Museum.",
+        "parking": "No dedicated parking; use nearby paid parking lots. A wheelchair-only parking space is available by asking at reception. No dedicated bicycle or motorcycle parking is listed.",
+        "openingHours": "10:00–18:00 (last admission 17:30); shop 10:00–18:00, cafe 11:00–18:00 (last order 17:00). Closed Tuesdays (if Tuesday is a national holiday, the next weekday) and December 29–January 3; posted December 2026 closures are December 1, 8, 15, 22, 29, 30 and 31. Check official notices for temporary changes."
+      },
+      "ja": {
+        "name": "海上自衛隊呉史料館 てつのくじら館",
+        "description": "呉にある入館無料の海事史料館。実際に運用された潜水艦「あきしお」の内部見学と、海上自衛隊の掃海・潜水艦の歴史を紹介します。",
+        "highlights": [
+          "実際に運用された潜水艦「あきしお」の内部を見学（狭い区画に注意）",
+          "掃海・機雷と海上自衛隊の歴史を紹介する展示",
+          "入館無料でJR呉駅から徒歩圏内。隣接する大和ミュージアムとあわせて訪問"
+        ],
+        "notes": "公式の開館時間は10:00〜18:00（展示室入館は17:30まで）、ショップは10:00〜18:00、カフェは11:00〜18:00（ラストオーダー17:00）です。休館日は火曜日（祝日の場合は翌日）と12月29日〜1月3日で、2026年11月28日のお知らせでは2026年12月の休館日が1日・8日・15日・22日・29日・30日・31日と案内されています。入場料は無料（入場料無料）で、ショップ・カフェ・特別イベントは別、予約は不要です。公式案内では見学の目安は40〜60分です。館内はエレベーターがありバリアフリーですが、潜水艦内部は非常に狭く、ベビーカーは潜水艦入口で預かり、車いすの方は内部見学用の小さな車いすに乗り換えて見学します（通常の車いすでは内部に入れません）。写真撮影は一部禁止箇所を除き可能ですが、フラッシュ・三脚は禁止。ペットは盲導犬・介助犬・聴導犬を除き入館できません。専用駐車場はなく、周辺の有料駐車場を利用します（車いす専用駐車場は受付に申し出）。JR呉駅から徒歩約8分、呉中央桟橋から徒歩約3分と公式アクセスに記載され、呉市公式観光サイトではJR呉駅から徒歩約5分と案内されています。隣接する大和ミュージアムとあわせて訪問できます。",
+        "parking": "専用駐車場はありません。近隣の有料駐車場を利用してください。車いす専用駐車場は受付に申し出ると利用できます。自転車・自動二輪の専用駐輪場の案内はありません。",
+        "openingHours": "10:00〜18:00（展示室入館は17:30まで）。ショップ10:00〜18:00、カフェ11:00〜18:00（ラストオーダー17:00）。休館日は火曜日（祝日の場合は翌日）と12月29日〜1月3日で、2026年12月の休館日は1日・8日・15日・22日・29日・30日・31日と案内されています。臨時変更は公式のお知らせを確認してください。"
+      }
+    },
+    "officialWebsite": "https://www.jmsdf-kure-museum.go.jp/",
+    "officialWebsiteRequirement": "required",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/JMSDF-KureMuseum.jpg/1280px-JMSDF-KureMuseum.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/JMSDF-KureMuseum.jpg/1280px-JMSDF-KureMuseum.jpg",
+    "heroImageSubject": {
+      "en": "Akishio submarine on static display at JMSDF Kure Museum",
+      "ja": "海上自衛隊呉史料館（てつのくじら館）の展示潜水艦あきしお"
+    },
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Fuji-s, CC BY-SA 3.0, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JMSDF-KureMuseum.jpg"
+    },
+    "transportOptions": {},
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "collections": [],
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 1.5
+    },
+    "durationMetadata": {
+      "method": "manual",
+      "modelVersion": "duration-model-v1",
+      "confidence": "medium",
+      "basis": "Official guide suggests 40–60 minutes inside; allow 1–1.5 hours including the submarine interior and exhibits."
+    },
+    "walkingMin": 50,
+    "walkingIntensity": "low",
+    "walkingMetadata": {
+      "method": "manual",
+      "unit": "minutes",
+      "modelVersion": "walking-model-v1",
+      "confidence": "low",
+      "basis": "Compact indoor museum with elevators and narrow submarine passages; allow about 45–60 minutes on foot during the visit, plus the walk from JR Kure Station."
+    },
+    "indoorPercent": 90,
+    "comfort": {
+      "heatTolerance": 9,
+      "rainFriendly": 9,
+      "walkingIntensity": 2
+    },
+    "comfortMetadata": {
+      "method": "manual",
+      "modelVersion": "comfort-model-v1",
+      "confidence": "low",
+      "basis": "Indoor air-conditioned museum with elevators and a cafe; the submarine interior is cramped and narrow, with limited accessibility inside."
+    },
+    "crowdMetadata": {
+      "method": "unknown",
+      "modelVersion": "crowd-model-v1",
+      "confidence": "unknown",
+      "basis": "No stable crowd vector was verified; unknown stays unknown."
+    },
+    "weatherDependence": "low",
+    "ratings": {
+      "overall": 8.9,
+      "couple": 8.5,
+      "summer": 8.4,
+      "winter": 8.6,
+      "rain": 9.4,
+      "food": 7.2,
+      "photography": 8.8,
+      "relaxation": 8.1,
+      "value": 9.5,
+      "uniqueness": 9.2,
+      "family": 8.8,
+      "historyAndCulture": 9.3,
+      "walkability": 8.8
+    },
+    "ratingsSchemaVersion": 2,
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "season": {
+      "spring": 8.7,
+      "summer": 8.4,
+      "autumn": 8.8,
+      "winter": 8.6
+    },
+    "bestMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "bestSeason": "All Year (indoor)",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor museum open year-round and free; spring and autumn are most comfortable for walking the Kure waterfront, while the museum is a practical rainy-day stop."
+    },
+    "status": "published",
+    "addedAt": "2026-12-17",
+    "admission": {
+      "state": "verified_free",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 0,
+        "max": 0
+      },
+      "scope": "general_entry",
+      "basis": "Official JMSDF Kure Museum guide lists admission as free (入場料 無料) for the exhibition halls; the museum is free admission with no general ticket, and the shop, cafe and any special events are separate. FREE_ENTRY confirmed by the official guide and Kure City tourism listing.",
+      "sourceUrls": [
+        "https://www.jmsdf-kure-museum.go.jp/guide",
+        "https://www.jmsdf-kure-museum.go.jp/en",
+        "https://kure-trip.jp/spots/15"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "The official museum access page lists JR Kure Station about 8 minutes on foot and Kure Central Pier about 3 minutes; Kure City's official tourism guide lists about 5 minutes from JR Kure Station. There is no dedicated parking, so use nearby paid lots.",
+      "walkingMinutes": 8,
+      "sourceUrls": [
+        "https://www.jmsdf-kure-museum.go.jp/guide",
+        "https://kure-trip.jp/spots/15"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "relationships": {
+      "nearbyDestinationIds": [
+        "yamato-museum",
+        "takehara-townscape-preservation-district",
+        "hiroshima-city"
+      ]
+    },
+    "editorial": {
+      "lifecycle": "published",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "Meguruto editorial",
+      "checkedAt": "2026-12-17",
+      "freshness": "current",
+      "changeSummary": "KAI-530: added JMSDF Kure Museum (Tetsu no Kujira-kan) in Kure City with official hours, Tuesday/year-end and December 2026 closure notices, verified free general admission, 8-minute station walk, submarine accessibility caveats, and a licensed Wikimedia Commons image.",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.jmsdf-kure-museum.go.jp/",
+          "title": "JMSDF Kure Museum official website",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.jmsdf-kure-museum.go.jp/guide",
+          "title": "JMSDF Kure Museum: visitor guide, hours, admission and access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.jmsdf-kure-museum.go.jp/en",
+          "title": "JMSDF Kure Museum: English guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.jmsdf-kure-museum.go.jp/exhibition/",
+          "title": "JMSDF Kure Museum: exhibition rooms",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.jmsdf-kure-museum.go.jp/whatsnew/12%e6%9c%88%e4%bc%91%e9%a4%a8%e6%97%a5%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-7/",
+          "title": "JMSDF Kure Museum: December 2026 closure notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://kure-trip.jp/spots/15",
+          "title": "Kure City official tourism site: JMSDF Kure Museum",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E4%B8%8A%E8%87%AA%E8%A1%9B%E9%9A%8A%E5%91%89%E5%8F%B2%E6%96%99%E9%A4%A8",
+          "title": "Japanese Wikipedia: 海上自衛隊呉史料館",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://commons.wikimedia.org/wiki/File:JMSDF-KureMuseum.jpg",
+          "title": "Wikimedia Commons: JMSDF Kure Museum",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%91%89%E5%B8%82%E5%AE%9D%E7%94%BA5-32",
+          "title": "GSI address search: 広島県呉市宝町5-32",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=34.242222&mlon=132.555389#map=17/34.242222/132.555389",
+          "title": "OpenStreetMap coordinates: 34.242222, 132.555389",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "fieldSources": {
+        "description": [
+          {
+            "type": "official",
+            "url": "https://www.jmsdf-kure-museum.go.jp/",
+            "title": "JMSDF Kure Museum official website",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.jmsdf-kure-museum.go.jp/guide",
+            "title": "JMSDF Kure Museum: visitor guide, hours, admission and access",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.jmsdf-kure-museum.go.jp/en",
+            "title": "JMSDF Kure Museum: English guide",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "notes": [
+          {
+            "type": "official",
+            "url": "https://www.jmsdf-kure-museum.go.jp/guide",
+            "title": "JMSDF Kure Museum: visitor guide, hours, admission and access",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.jmsdf-kure-museum.go.jp/en",
+            "title": "JMSDF Kure Museum: English guide",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.jmsdf-kure-museum.go.jp/whatsnew/12%e6%9c%88%e4%bc%91%e9%a4%a8%e6%97%a5%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-7/",
+            "title": "JMSDF Kure Museum: December 2026 closure notice",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "tourism_board",
+            "url": "https://kure-trip.jp/spots/15",
+            "title": "Kure City official tourism site: JMSDF Kure Museum",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://www.jmsdf-kure-museum.go.jp/guide",
+            "title": "JMSDF Kure Museum: visitor guide, hours, admission and access",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.jmsdf-kure-museum.go.jp/whatsnew/12%e6%9c%88%e4%bc%91%e9%a4%a8%e6%97%a5%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-7/",
+            "title": "JMSDF Kure Museum: December 2026 closure notice",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "admission": [
+          {
+            "type": "official",
+            "url": "https://www.jmsdf-kure-museum.go.jp/guide",
+            "title": "JMSDF Kure Museum: visitor guide, hours, admission and access",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.jmsdf-kure-museum.go.jp/en",
+            "title": "JMSDF Kure Museum: English guide",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "tourism_board",
+            "url": "https://kure-trip.jp/spots/15",
+            "title": "Kure City official tourism site: JMSDF Kure Museum",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "government",
+            "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%91%89%E5%B8%82%E5%AE%9D%E7%94%BA5-32",
+            "title": "GSI address search: 広島県呉市宝町5-32",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "manual",
+            "url": "https://www.openstreetmap.org/?mlat=34.242222&mlon=132.555389#map=17/34.242222/132.555389",
+            "title": "OpenStreetMap coordinates: 34.242222, 132.555389",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "localTransport": [
+          {
+            "type": "official",
+            "url": "https://www.jmsdf-kure-museum.go.jp/guide",
+            "title": "JMSDF Kure Museum: visitor guide, hours, admission and access",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "tourism_board",
+            "url": "https://kure-trip.jp/spots/15",
+            "title": "Kure City official tourism site: JMSDF Kure Museum",
+            "accessedAt": "2026-12-17"
+          }
+        ]
+      }
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    }
+  },
+  {
+    "id": "takehara-townscape-preservation-district",
+    "name": "Takehara Townscape Preservation District",
+    "nameJa": "たけはら町並み保存地区",
+    "aliases": [
+      "たけはら町並み保存地区",
+      "竹原町並み保存地区",
+      "竹原市竹原地区伝統的建造物群保存地区",
+      "たけはらまちなみほぞんちく",
+      "安芸の小京都",
+      "Takehara Townscape Preservation District",
+      "Takehara Historic Preservation District",
+      "Takehara Townscape Preservation District (Important Preservation District for Groups of Traditional Buildings)",
+      "Little Kyoto of Aki"
+    ],
+    "prefecture": "Hiroshima",
+    "region": "Chugoku",
+    "kind": "historic_town",
+    "role": "standalone",
+    "placeType": "destination",
+    "importance": "major",
+    "municipalityId": "Hiroshima:takehara",
+    "coordinates": {
+      "lat": 34.346983,
+      "lng": 132.910302
+    },
+    "categories": [
+      "Historic District",
+      "Heritage",
+      "Historic Town",
+      "Culture",
+      "Walking",
+      "Japan Heritage"
+    ],
+    "tags": [
+      "Takehara Townscape Preservation District",
+      "たけはら町並み保存地区",
+      "Takehara",
+      "竹原",
+      "Hiroshima",
+      "広島",
+      "Historic District",
+      "歴史地区",
+      "Historic Town",
+      "歴史的な町",
+      "Heritage",
+      "遺産",
+      "Japan Heritage",
+      "日本遺産",
+      "Kitamaebune",
+      "北前船",
+      "Salt",
+      "塩",
+      "Sake",
+      "酒",
+      "Traditional Buildings",
+      "伝統的建造物",
+      "Walking",
+      "散策"
+    ],
+    "description": "A nationally designated Important Preservation District of traditional buildings in Takehara, the Little Kyoto of Aki, where Edo-period salt-merchant houses, lattice windows and temple roofs line preserved streets facing the Seto Inland Sea.",
+    "highlights": [
+      "Walk public lanes lined with Edo-period merchant houses, bamboo lattices and shopfronts",
+      "Visit Saihoji Temple's Fumikaku pavilion for elevated views over the district",
+      "Optional paid houses, museum and craft workshops are separate; the streets themselves have no admission ticket"
+    ],
+    "notes": "The district is a living residential neighborhood of privately owned homes; walk quietly, keep out of private property and respect residents. Official tourism pages describe the public streets as open year-round with no admission ticket. Optional paid sites and experiences are separate: Former Matsusaka Residence (旧松阪家住宅) adult ¥300, 18 and under and Takehara residents aged 75+ free, 10:00–16:00 (last entry 15:30), closed Wednesdays (open on national holidays) and December 27–January 3 (the district access page lists Tuesday closures for some paid facilities, so check before visiting); Takehara City History and Folk Museum (竹原市歴史民俗資料館) adult ¥200, 18 and under and city residents 75+ free, 10:00–16:00 (last entry 15:30), closed Tuesdays (open on national holidays) and December 27–January 3; Machinami Bamboo Craft Workshop (まちなみ竹工房) free entry with paid bamboo craft experiences (for example basket ¥3,000 including ¥800 materials, one-tier windmill ¥2,500 and two-tier windmill ¥3,000 including materials; 09:30–16:00, irregular closures, arrive by 14:30, groups of 6+ reserve by the previous day; the official page notes the former one-day experience has ended); Townscape Preservation Center (町並み保存センター) lists free admission, 09:30–16:30, closed Wednesdays, the day after holidays and year-end, though the English tourism page marks it currently closed, so check first; Saihoji Temple and Fumikaku (西方寺・普明閣) are open 08:00–18:00 for worship with no listed admission. The district also offers a 町並み周遊券 pass for ¥900 (regular combined value ¥1,200) sold at Roadside Station Takehara 2F, covering listed paid facilities with no expiry; confirm current participating facilities. A local guided townscape walk (about 90–120 minutes, up to about 20 people per guide) costs ¥2,000 per guide and requires booking 2–3 days ahead; August guiding is planned to pause. Parking: Roadside Station Takehara free lot (48 cars, 4 buses) and Shinmachi municipal paid lot (47 cars); do not park in residents' spaces. Access: JR Kure Line Takehara Station about 15 minutes on foot (official district access page says 10–15 minutes); highway bus Kaguya-hime from JR Hiroshima Station about 80 minutes to Shinkobashi bus stop then 8 minutes on foot.",
+    "notesJa": "町並み保存地区は個人所有の家々からなる住民の生活の場です。静かに歩き、私有地に入らず、住民に配慮してください。公式観光ページでは公共の通りは通年開放で入場券は不要とされています。有料の公開施設・体験は別料金です。旧松阪家住宅は大人300円（18歳以下・市内の75歳以上無料）、10:00〜16:00（入館は15:30まで）、水曜休み（祝日は開館）・12月27日〜1月3日休館（地区のアクセスページでは一部有料施設を火曜休館とする記載もあるため事前確認を）。竹原市歴史民俗資料館は大人200円（18歳以下・市内の75歳以上無料）、10:00〜16:00（入館は15:30まで）、火曜休み（祝日は開館）・12月27日〜1月3日休館。まちなみ竹工房は入場無料で竹細工作験は別料金（四海波かご3,000円・材料費800円込み、風車一連2,500円、風車二連3,000円など、9:30〜16:00、不定休、14:30までに来店、6名以上は前日までに予約、公式ページでは「一日体験」終了の案内）。町並み保存センターは入場無料・9:30〜16:30・水曜と祝日の翌日・年末年始休みの案内ですが、英語の観光ページでは現在休館中と表示されているため事前確認が必要です。西方寺・普明閣は8:00〜18:00の参拝で入場料の記載はありません。町並み周遊券は道の駅たけはら2階で900円（通常4施設合計1,200円）で販売され、有効期限なしで対象有料施設に使えます（最新の対象施設を確認）。地元ガイドによる町並み散策は約90〜120分・1名案内で約20名まで、ガイド料2,000円、2〜3日前までの予約制で8月は休業予定です。駐車場は道の駅たけはら無料駐車場（普通車48台・バス4台）と新町市営駐車場（有料47台）。住民の駐車場には停めないでください。アクセスはJR呉線竹原駅から徒歩約15分（公式アクセスページでは10〜15分）、JR広島駅から高速バス「かぐや姫号」約80分で新港橋バス停下車徒歩約8分です。",
+    "parking": "Roadside Station Takehara free parking: 48 cars and 4 buses; Shinmachi municipal parking: 47 cars, paid (fee not posted on the reviewed tourism page). Roadside Station Takehara is about 6 minutes on foot from the district; do not use residents' parking.",
+    "parkingJa": "道の駅たけはら無料駐車場は普通車48台・バス4台、新町市営駐車場は有料47台（確認した観光ページに料金の記載はありません）。道の駅たけはらから町並みまでは徒歩約6分です。住民の駐車場には停めないでください。",
+    "openingHours": "Public streets are open year-round with no gate or admission ticket; walk quietly because residents live in the district. Optional paid facilities keep separate hours: Former Matsusaka Residence 10:00–16:00 (last entry 15:30), closed Wednesdays (open on holidays) and December 27–January 3; Takehara City History and Folk Museum 10:00–16:00 (last entry 15:30), closed Tuesdays (open on holidays) and December 27–January 3; Machinami Bamboo Craft Workshop 09:30–16:00 with irregular closures and year-end closure, arrive by 14:30 for experiences; Townscape Preservation Center lists 09:30–16:30 (closed Wednesdays, day after holidays and year-end) but the English tourism page marks it currently closed; Saihoji Temple/Fumikaku 08:00–18:00. Check official pages for temporary changes.",
+    "openingHoursJa": "公共の通りは通年開放で門や入場券はありません（住民が暮らす地区のため静かに歩いてください）。有料施設はそれぞれ営業時間が異なります。旧松阪家住宅は10:00〜16:00（入館は15:30まで）、水曜休み（祝日は開館）・12月27日〜1月3日休館。竹原市歴史民俗資料館は10:00〜16:00（入館は15:30まで）、火曜休み（祝日は開館）・12月27日〜1月3日休館。まちなみ竹工房は9:30〜16:00で不定休・年末年始休み、体験は14:30までに来店。町並み保存センターは9:30〜16:30（水曜・祝日の翌日・年末年始休み）の案内ですが英語ページでは現在休館中と表示されています。西方寺・普明閣は8:00〜18:00。臨時変更は公式ページを確認してください。",
+    "openingHoursMetadata": {
+      "verifiedAt": "2026-12-17",
+      "sourceUrl": "https://www.takeharakankou.jp/spot/7471/"
+    },
+    "content": {
+      "en": {
+        "name": "Takehara Townscape Preservation District",
+        "description": "A nationally designated Important Preservation District of traditional buildings in Takehara, the Little Kyoto of Aki, where Edo-period salt-merchant houses, lattice windows and temple roofs line preserved streets facing the Seto Inland Sea.",
+        "highlights": [
+          "Walk public lanes lined with Edo-period merchant houses, bamboo lattices and shopfronts",
+          "Visit Saihoji Temple's Fumikaku pavilion for elevated views over the district",
+          "Optional paid houses, museum and craft workshops are separate; the streets themselves have no admission ticket"
+        ],
+        "notes": "The district is a living residential neighborhood of privately owned homes; walk quietly, keep out of private property and respect residents. Official tourism pages describe the public streets as open year-round with no admission ticket. Optional paid sites and experiences are separate: Former Matsusaka Residence (旧松阪家住宅) adult ¥300, 18 and under and Takehara residents aged 75+ free, 10:00–16:00 (last entry 15:30), closed Wednesdays (open on national holidays) and December 27–January 3 (the district access page lists Tuesday closures for some paid facilities, so check before visiting); Takehara City History and Folk Museum (竹原市歴史民俗資料館) adult ¥200, 18 and under and city residents 75+ free, 10:00–16:00 (last entry 15:30), closed Tuesdays (open on national holidays) and December 27–January 3; Machinami Bamboo Craft Workshop (まちなみ竹工房) free entry with paid bamboo craft experiences (for example basket ¥3,000 including ¥800 materials, one-tier windmill ¥2,500 and two-tier windmill ¥3,000 including materials; 09:30–16:00, irregular closures, arrive by 14:30, groups of 6+ reserve by the previous day; the official page notes the former one-day experience has ended); Townscape Preservation Center (町並み保存センター) lists free admission, 09:30–16:30, closed Wednesdays, the day after holidays and year-end, though the English tourism page marks it currently closed, so check first; Saihoji Temple and Fumikaku (西方寺・普明閣) are open 08:00–18:00 for worship with no listed admission. The district also offers a 町並み周遊券 pass for ¥900 (regular combined value ¥1,200) sold at Roadside Station Takehara 2F, covering listed paid facilities with no expiry; confirm current participating facilities. A local guided townscape walk (about 90–120 minutes, up to about 20 people per guide) costs ¥2,000 per guide and requires booking 2–3 days ahead; August guiding is planned to pause. Parking: Roadside Station Takehara free lot (48 cars, 4 buses) and Shinmachi municipal paid lot (47 cars); do not park in residents' spaces. Access: JR Kure Line Takehara Station about 15 minutes on foot (official district access page says 10–15 minutes); highway bus Kaguya-hime from JR Hiroshima Station about 80 minutes to Shinkobashi bus stop then 8 minutes on foot.",
+        "parking": "Roadside Station Takehara free parking: 48 cars and 4 buses; Shinmachi municipal parking: 47 cars, paid (fee not posted on the reviewed tourism page). Roadside Station Takehara is about 6 minutes on foot from the district; do not use residents' parking.",
+        "openingHours": "Public streets are open year-round with no gate or admission ticket; walk quietly because residents live in the district. Optional paid facilities keep separate hours: Former Matsusaka Residence 10:00–16:00 (last entry 15:30), closed Wednesdays (open on holidays) and December 27–January 3; Takehara City History and Folk Museum 10:00–16:00 (last entry 15:30), closed Tuesdays (open on holidays) and December 27–January 3; Machinami Bamboo Craft Workshop 09:30–16:00 with irregular closures and year-end closure, arrive by 14:30 for experiences; Townscape Preservation Center lists 09:30–16:30 (closed Wednesdays, day after holidays and year-end) but the English tourism page marks it currently closed; Saihoji Temple/Fumikaku 08:00–18:00. Check official pages for temporary changes."
+      },
+      "ja": {
+        "name": "たけはら町並み保存地区",
+        "description": "「安芸の小京都」と呼ばれる竹原の町並み保存地区。国の重要伝統的建造物群保存地区に選定され、江戸時代の製塩・酒造で栄えた商家の町家や格子窓、寺社の瓦屋根が通り沿いに残ります。",
+        "highlights": [
+          "江戸時代の商家町家や竹原格子、店先が続く公共の通りを散策",
+          "西方寺・普明閣に上がり、町並みを見下ろす眺めを楽しむ",
+          "公開民家・資料館・竹細工体験は別料金。町並み自体に入場券はありません"
+        ],
+        "notes": "町並み保存地区は個人所有の家々からなる住民の生活の場です。静かに歩き、私有地に入らず、住民に配慮してください。公式観光ページでは公共の通りは通年開放で入場券は不要とされています。有料の公開施設・体験は別料金です。旧松阪家住宅は大人300円（18歳以下・市内の75歳以上無料）、10:00〜16:00（入館は15:30まで）、水曜休み（祝日は開館）・12月27日〜1月3日休館（地区のアクセスページでは一部有料施設を火曜休館とする記載もあるため事前確認を）。竹原市歴史民俗資料館は大人200円（18歳以下・市内の75歳以上無料）、10:00〜16:00（入館は15:30まで）、火曜休み（祝日は開館）・12月27日〜1月3日休館。まちなみ竹工房は入場無料で竹細工作験は別料金（四海波かご3,000円・材料費800円込み、風車一連2,500円、風車二連3,000円など、9:30〜16:00、不定休、14:30までに来店、6名以上は前日までに予約、公式ページでは「一日体験」終了の案内）。町並み保存センターは入場無料・9:30〜16:30・水曜と祝日の翌日・年末年始休みの案内ですが、英語の観光ページでは現在休館中と表示されているため事前確認が必要です。西方寺・普明閣は8:00〜18:00の参拝で入場料の記載はありません。町並み周遊券は道の駅たけはら2階で900円（通常4施設合計1,200円）で販売され、有効期限なしで対象有料施設に使えます（最新の対象施設を確認）。地元ガイドによる町並み散策は約90〜120分・1名案内で約20名まで、ガイド料2,000円、2〜3日前までの予約制で8月は休業予定です。駐車場は道の駅たけはら無料駐車場（普通車48台・バス4台）と新町市営駐車場（有料47台）。住民の駐車場には停めないでください。アクセスはJR呉線竹原駅から徒歩約15分（公式アクセスページでは10〜15分）、JR広島駅から高速バス「かぐや姫号」約80分で新港橋バス停下車徒歩約8分です。",
+        "parking": "道の駅たけはら無料駐車場は普通車48台・バス4台、新町市営駐車場は有料47台（確認した観光ページに料金の記載はありません）。道の駅たけはらから町並みまでは徒歩約6分です。住民の駐車場には停めないでください。",
+        "openingHours": "公共の通りは通年開放で門や入場券はありません（住民が暮らす地区のため静かに歩いてください）。有料施設はそれぞれ営業時間が異なります。旧松阪家住宅は10:00〜16:00（入館は15:30まで）、水曜休み（祝日は開館）・12月27日〜1月3日休館。竹原市歴史民俗資料館は10:00〜16:00（入館は15:30まで）、火曜休み（祝日は開館）・12月27日〜1月3日休館。まちなみ竹工房は9:30〜16:00で不定休・年末年始休み、体験は14:30までに来店。町並み保存センターは9:30〜16:30（水曜・祝日の翌日・年末年始休み）の案内ですが英語ページでは現在休館中と表示されています。西方寺・普明閣は8:00〜18:00。臨時変更は公式ページを確認してください。"
+      }
+    },
+    "officialWebsite": "https://www.takeharakankou.jp/spot/7471/",
+    "officialWebsiteRequirement": "required",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/24/Taketsuru_house_Takehara.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Taketsuru_house_Takehara.jpg",
+    "heroImageSubject": {
+      "en": "Taketsuru House brewery in the Takehara historic townscape",
+      "ja": "竹原の町並み保存地区にある竹鶴酒造の旧宅"
+    },
+    "imageMetadata": {
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.5",
+      "attribution": "K.F., CC BY 2.5, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taketsuru_house_Takehara.jpg"
+    },
+    "transportOptions": {},
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "collections": [],
+    "recommendedVisitHours": {
+      "min": 2,
+      "max": 3
+    },
+    "durationMetadata": {
+      "method": "manual",
+      "modelVersion": "duration-model-v1",
+      "confidence": "medium",
+      "basis": "Official model courses allow around 3 hours for a short visit and 5–8 hours for a fuller day; allow 2–3 hours to walk the lanes, visit one or two paid houses and stop for tea."
+    },
+    "walkingMin": 120,
+    "walkingIntensity": "medium",
+    "walkingMetadata": {
+      "method": "manual",
+      "unit": "minutes",
+      "modelVersion": "walking-model-v1",
+      "confidence": "low",
+      "basis": "Mostly flat preserved streets with some slopes and temple steps; allow about 2 hours on foot during a 2–3 hour visit. Lanes are narrow and shared with residents."
+    },
+    "indoorPercent": 5,
+    "comfort": {
+      "heatTolerance": 6,
+      "rainFriendly": 4,
+      "walkingIntensity": 4
+    },
+    "comfortMetadata": {
+      "method": "manual",
+      "modelVersion": "comfort-model-v1",
+      "confidence": "low",
+      "basis": "Open streets and temple grounds with limited shelter; rain, summer heat and winter cold affect comfort, though cafes and paid houses provide stops."
+    },
+    "crowdMetadata": {
+      "method": "unknown",
+      "modelVersion": "crowd-model-v1",
+      "confidence": "unknown",
+      "basis": "No stable crowd vector was verified; unknown stays unknown."
+    },
+    "weatherDependence": "high",
+    "ratings": {
+      "overall": 8.8,
+      "couple": 8.9,
+      "summer": 7.8,
+      "winter": 7.4,
+      "rain": 6.2,
+      "food": 7.8,
+      "photography": 9.2,
+      "relaxation": 8.8,
+      "value": 9.2,
+      "uniqueness": 9,
+      "family": 7.8,
+      "historyAndCulture": 9.3,
+      "walkability": 9
+    },
+    "ratingsSchemaVersion": 2,
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "season": {
+      "spring": 9,
+      "summer": 7.8,
+      "autumn": 9.2,
+      "winter": 7.4
+    },
+    "bestMonths": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "bestSeason": "Spring & Autumn",
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Spring and autumn are the most comfortable seasons for walking the streets; summer is hot and humid and winter is cold, while the district remains visitable year-round."
+    },
+    "status": "published",
+    "addedAt": "2026-12-17",
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Takehara tourism pages describe the preservation district as public streets with no single admission ticket; the townscape, shops and Saihoji/Fumikaku are open, while paid facilities and experiences are separate: Former Matsusaka Residence adult ¥300, Takehara City History and Folk Museum adult ¥200, Machinami Bamboo Craft Workshop bamboo craft experiences from ¥2,500 (free entry), guided townscape walk ¥2,000 per guide (reservation required), and the 町並み周遊券 pass ¥900 covering listed paid facilities for no expiry (regular combined value ¥1,200). Parking at Roadside Station Takehara is free (48 cars, 4 buses); Shinmachi municipal parking is paid (47 cars).",
+      "sourceUrls": [
+        "https://www.takeharakankou.jp/spot/7471/",
+        "https://www.takeharakankou.jp/beginner/historic-district/",
+        "https://www.takeharakankou.jp/en/spot/14635/",
+        "https://www.takeharakankou.jp/spot/7675/",
+        "https://www.takeharakankou.jp/spot/7545/",
+        "https://www.takeharakankou.jp/spot/7559/",
+        "https://www.takeharakankou.jp/access/shinai/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Former Matsusaka Residence (adult; 18 and under and city residents 75+ free)",
+          "price": 300,
+          "sourceUrl": "https://www.takeharakankou.jp/spot/7675/"
+        },
+        {
+          "name": "Takehara City History and Folk Museum (adult; 18 and under and city residents 75+ free)",
+          "price": 200,
+          "sourceUrl": "https://www.takeharakankou.jp/spot/7545/"
+        },
+        {
+          "name": "Machinami Bamboo Craft Workshop bamboo craft experience (from ¥2,500 including materials; admission free)",
+          "price": 2500,
+          "sourceUrl": "https://www.takeharakankou.jp/spot/7559/"
+        },
+        {
+          "name": "Guided townscape walk (¥2,000 per guide, up to about 20 people, about 90–120 minutes; reservation required 2–3 days ahead; August planned suspension)",
+          "price": 2000,
+          "sourceUrl": "https://www.takeharakankou.jp/beginner/historic-district/"
+        },
+        {
+          "name": "町並み周遊券 townscape pass (¥900; regular combined value ¥1,200; sold at Roadside Station Takehara 2F; no expiry)",
+          "price": 900,
+          "sourceUrl": "https://www.takeharakankou.jp/access/shinai/"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Official Takehara tourism access guidance puts JR Kure Line Takehara Station about 10–15 minutes on foot from the district (the spot page lists 15 minutes) and Roadside Station Takehara about 6 minutes on foot; highway bus Kaguya-hime from JR Hiroshima Station takes about 80 minutes to Shinkobashi bus stop, then 8 minutes on foot.",
+      "walkingMinutes": 15,
+      "sourceUrls": [
+        "https://www.takeharakankou.jp/spot/7471/",
+        "https://www.takeharakankou.jp/en/spot/14635/",
+        "https://www.takeharakankou.jp/access/shinai/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "relationships": {
+      "nearbyDestinationIds": [
+        "fukuyama-castle",
+        "onomichi-city",
+        "hiroshima-city",
+        "yamato-museum",
+        "jmsdf-kure-museum"
+      ]
+    },
+    "editorial": {
+      "lifecycle": "published",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "Meguruto editorial",
+      "checkedAt": "2026-12-17",
+      "freshness": "current",
+      "changeSummary": "KAI-530: added Takehara Townscape Preservation District with official open-street not_applicable admission, separate paid houses/museum/craft/guide/pass options, resident and accessibility caveats, station walking access, and a licensed Wikimedia Commons image.",
+      "sources": [
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7471/",
+          "title": "Hiroshima Takehara Tourism Navi: Takehara Townscape Preservation District",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/beginner/historic-district/",
+          "title": "Hiroshima Takehara Tourism Navi: Historic Townscape District guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/en/spot/14635/",
+          "title": "Visit Takehara: Takehara Townscape Preservation District (English)",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7675/",
+          "title": "Hiroshima Takehara Tourism Navi: Former Matsusaka Residence",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7545/",
+          "title": "Hiroshima Takehara Tourism Navi: Takehara City History and Folk Museum",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7559/",
+          "title": "Hiroshima Takehara Tourism Navi: Machinami Bamboo Craft Workshop",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7554/",
+          "title": "Hiroshima Takehara Tourism Navi: Townscape Preservation Center",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7514/",
+          "title": "Hiroshima Takehara Tourism Navi: Saihoji Temple and Fumikaku",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/access/shinai/",
+          "title": "Hiroshima Takehara Tourism Navi: local access and townscape pass",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/access/parking/",
+          "title": "Hiroshima Takehara Tourism Navi: parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%8E%9F%E5%B8%82",
+          "title": "Japanese Wikipedia: 竹原市",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://commons.wikimedia.org/wiki/File:Taketsuru_house_Takehara.jpg",
+          "title": "Wikimedia Commons: Taketsuru house Takehara",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E7%AB%B9%E5%8E%9F%E5%B8%82%E6%9C%AC%E7%94%BA3%E4%B8%81%E7%9B%AE",
+          "title": "GSI address search: 広島県竹原市本町3丁目",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=34.346983&mlon=132.910302#map=17/34.346983/132.910302",
+          "title": "OpenStreetMap coordinates: 34.346983, 132.910302",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "fieldSources": {
+        "description": [
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/spot/7471/",
+            "title": "Hiroshima Takehara Tourism Navi: Takehara Townscape Preservation District",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/beginner/historic-district/",
+            "title": "Hiroshima Takehara Tourism Navi: Historic Townscape District guide",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/en/spot/14635/",
+            "title": "Visit Takehara: Takehara Townscape Preservation District (English)",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "notes": [
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/spot/7471/",
+            "title": "Hiroshima Takehara Tourism Navi: Takehara Townscape Preservation District",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/beginner/historic-district/",
+            "title": "Hiroshima Takehara Tourism Navi: Historic Townscape District guide",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/en/spot/14635/",
+            "title": "Visit Takehara: Takehara Townscape Preservation District (English)",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/spot/7675/",
+            "title": "Hiroshima Takehara Tourism Navi: Former Matsusaka Residence",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/spot/7545/",
+            "title": "Hiroshima Takehara Tourism Navi: Takehara City History and Folk Museum",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/spot/7559/",
+            "title": "Hiroshima Takehara Tourism Navi: Machinami Bamboo Craft Workshop",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/spot/7554/",
+            "title": "Hiroshima Takehara Tourism Navi: Townscape Preservation Center",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/spot/7514/",
+            "title": "Hiroshima Takehara Tourism Navi: Saihoji Temple and Fumikaku",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/access/shinai/",
+            "title": "Hiroshima Takehara Tourism Navi: local access and townscape pass",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/access/parking/",
+            "title": "Hiroshima Takehara Tourism Navi: parking",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/spot/7675/",
+            "title": "Hiroshima Takehara Tourism Navi: Former Matsusaka Residence",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/spot/7545/",
+            "title": "Hiroshima Takehara Tourism Navi: Takehara City History and Folk Museum",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/spot/7559/",
+            "title": "Hiroshima Takehara Tourism Navi: Machinami Bamboo Craft Workshop",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/spot/7554/",
+            "title": "Hiroshima Takehara Tourism Navi: Townscape Preservation Center",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/spot/7514/",
+            "title": "Hiroshima Takehara Tourism Navi: Saihoji Temple and Fumikaku",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "admission": [
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/spot/7471/",
+            "title": "Hiroshima Takehara Tourism Navi: Takehara Townscape Preservation District",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/en/spot/14635/",
+            "title": "Visit Takehara: Takehara Townscape Preservation District (English)",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/spot/7675/",
+            "title": "Hiroshima Takehara Tourism Navi: Former Matsusaka Residence",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/spot/7545/",
+            "title": "Hiroshima Takehara Tourism Navi: Takehara City History and Folk Museum",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/spot/7559/",
+            "title": "Hiroshima Takehara Tourism Navi: Machinami Bamboo Craft Workshop",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/access/shinai/",
+            "title": "Hiroshima Takehara Tourism Navi: local access and townscape pass",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "government",
+            "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E7%AB%B9%E5%8E%9F%E5%B8%82%E6%9C%AC%E7%94%BA3%E4%B8%81%E7%9B%AE",
+            "title": "GSI address search: 広島県竹原市本町3丁目",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "manual",
+            "url": "https://www.openstreetmap.org/?mlat=34.346983&mlon=132.910302#map=17/34.346983/132.910302",
+            "title": "OpenStreetMap coordinates: 34.346983, 132.910302",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "localTransport": [
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/en/spot/14635/",
+            "title": "Visit Takehara: Takehara Townscape Preservation District (English)",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/spot/7471/",
+            "title": "Hiroshima Takehara Tourism Navi: Takehara Townscape Preservation District",
+            "accessedAt": "2026-12-17"
+          },
+          {
+            "type": "official",
+            "url": "https://www.takeharakankou.jp/access/shinai/",
+            "title": "Hiroshima Takehara Tourism Navi: local access and townscape pass",
+            "accessedAt": "2026-12-17"
+          }
+        ]
+      }
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 8.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-7\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
       },
       "noteKey": "destination.scoreEstimatedNote"
     }

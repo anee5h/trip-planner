@@ -64,7 +64,13 @@
       "sortOrder": 84
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": [
+      "takehara-townscape-preservation-district",
+      "onomichi-city",
+      "hiroshima-city"
+    ]
+  },
   "content": {
     "en": {
       "name": "Fukuyama Castle",

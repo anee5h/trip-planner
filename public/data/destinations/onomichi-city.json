@@ -48,8 +48,18 @@
   },
   "collections": [],
   "relationships": {
-    "featuredDestinationIds": [],
-    "nearbyDestinationIds": ["miyajima-itsukushima", "hiroshima-city"]
+    "featuredDestinationIds": [
+      "senkoji-temple-onomichi",
+      "onomichi-city-museum-art"
+    ],
+    "nearbyDestinationIds": [
+      "senkoji-temple-onomichi",
+      "onomichi-city-museum-art",
+      "onomichi-port-shimanami-cycling-segment",
+      "hiroshima-city",
+      "hatsukaichi-city",
+      "takehara-townscape-preservation-district"
+    ]
   },
   "walkingIntensity": "high",
   "recommendedVisitHours": {
@@ -76,7 +86,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance notable, 0 children, metro=false"
+    "basis": "hub exploration window: importance notable, 2 children, metro=false"
   },
   "walkingMetadata": {
     "method": "model",

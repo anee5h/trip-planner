@@ -56,7 +56,7 @@
       "senjokaku",
       "momijidani-park"
     ],
-    "nearbyDestinationIds": ["hiroshima-city", "onomichi-city", "okayama-city"]
+    "nearbyDestinationIds": ["hiroshima-city", "onomichi-city"]
   },
   "walkingIntensity": "high",
   "recommendedVisitHours": {

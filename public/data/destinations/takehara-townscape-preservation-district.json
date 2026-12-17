@@ -1,0 +1,560 @@
+{
+  "id": "takehara-townscape-preservation-district",
+  "name": "Takehara Townscape Preservation District",
+  "nameJa": "たけはら町並み保存地区",
+  "aliases": [
+    "たけはら町並み保存地区",
+    "竹原町並み保存地区",
+    "竹原市竹原地区伝統的建造物群保存地区",
+    "たけはらまちなみほぞんちく",
+    "安芸の小京都",
+    "Takehara Townscape Preservation District",
+    "Takehara Historic Preservation District",
+    "Takehara Townscape Preservation District (Important Preservation District for Groups of Traditional Buildings)",
+    "Little Kyoto of Aki"
+  ],
+  "prefecture": "Hiroshima",
+  "region": "Chugoku",
+  "kind": "historic_town",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Hiroshima:takehara",
+  "coordinates": {
+    "lat": 34.346983,
+    "lng": 132.910302
+  },
+  "categories": [
+    "Historic District",
+    "Heritage",
+    "Historic Town",
+    "Culture",
+    "Walking",
+    "Japan Heritage"
+  ],
+  "tags": [
+    "Takehara Townscape Preservation District",
+    "たけはら町並み保存地区",
+    "Takehara",
+    "竹原",
+    "Hiroshima",
+    "広島",
+    "Historic District",
+    "歴史地区",
+    "Historic Town",
+    "歴史的な町",
+    "Heritage",
+    "遺産",
+    "Japan Heritage",
+    "日本遺産",
+    "Kitamaebune",
+    "北前船",
+    "Salt",
+    "塩",
+    "Sake",
+    "酒",
+    "Traditional Buildings",
+    "伝統的建造物",
+    "Walking",
+    "散策"
+  ],
+  "description": "A nationally designated Important Preservation District of traditional buildings in Takehara, the Little Kyoto of Aki, where Edo-period salt-merchant houses, lattice windows and temple roofs line preserved streets facing the Seto Inland Sea.",
+  "highlights": [
+    "Walk public lanes lined with Edo-period merchant houses, bamboo lattices and shopfronts",
+    "Visit Saihoji Temple's Fumikaku pavilion for elevated views over the district",
+    "Optional paid houses, museum and craft workshops are separate; the streets themselves have no admission ticket"
+  ],
+  "notes": "The district is a living residential neighborhood of privately owned homes; walk quietly, keep out of private property and respect residents. Official tourism pages describe the public streets as open year-round with no admission ticket. Optional paid sites and experiences are separate: Former Matsusaka Residence (旧松阪家住宅) adult ¥300, 18 and under and Takehara residents aged 75+ free, 10:00–16:00 (last entry 15:30), closed Wednesdays (open on national holidays) and December 27–January 3 (the district access page lists Tuesday closures for some paid facilities, so check before visiting); Takehara City History and Folk Museum (竹原市歴史民俗資料館) adult ¥200, 18 and under and city residents 75+ free, 10:00–16:00 (last entry 15:30), closed Tuesdays (open on national holidays) and December 27–January 3; Machinami Bamboo Craft Workshop (まちなみ竹工房) free entry with paid bamboo craft experiences (for example basket ¥3,000 including ¥800 materials, one-tier windmill ¥2,500 and two-tier windmill ¥3,000 including materials; 09:30–16:00, irregular closures, arrive by 14:30, groups of 6+ reserve by the previous day; the official page notes the former one-day experience has ended); Townscape Preservation Center (町並み保存センター) lists free admission, 09:30–16:30, closed Wednesdays, the day after holidays and year-end, though the English tourism page marks it currently closed, so check first; Saihoji Temple and Fumikaku (西方寺・普明閣) are open 08:00–18:00 for worship with no listed admission. The district also offers a 町並み周遊券 pass for ¥900 (regular combined value ¥1,200) sold at Roadside Station Takehara 2F, covering listed paid facilities with no expiry; confirm current participating facilities. A local guided townscape walk (about 90–120 minutes, up to about 20 people per guide) costs ¥2,000 per guide and requires booking 2–3 days ahead; August guiding is planned to pause. Parking: Roadside Station Takehara free lot (48 cars, 4 buses) and Shinmachi municipal paid lot (47 cars); do not park in residents' spaces. Access: JR Kure Line Takehara Station about 15 minutes on foot (official district access page says 10–15 minutes); highway bus Kaguya-hime from JR Hiroshima Station about 80 minutes to Shinkobashi bus stop then 8 minutes on foot.",
+  "notesJa": "町並み保存地区は個人所有の家々からなる住民の生活の場です。静かに歩き、私有地に入らず、住民に配慮してください。公式観光ページでは公共の通りは通年開放で入場券は不要とされています。有料の公開施設・体験は別料金です。旧松阪家住宅は大人300円（18歳以下・市内の75歳以上無料）、10:00〜16:00（入館は15:30まで）、水曜休み（祝日は開館）・12月27日〜1月3日休館（地区のアクセスページでは一部有料施設を火曜休館とする記載もあるため事前確認を）。竹原市歴史民俗資料館は大人200円（18歳以下・市内の75歳以上無料）、10:00〜16:00（入館は15:30まで）、火曜休み（祝日は開館）・12月27日〜1月3日休館。まちなみ竹工房は入場無料で竹細工作験は別料金（四海波かご3,000円・材料費800円込み、風車一連2,500円、風車二連3,000円など、9:30〜16:00、不定休、14:30までに来店、6名以上は前日までに予約、公式ページでは「一日体験」終了の案内）。町並み保存センターは入場無料・9:30〜16:30・水曜と祝日の翌日・年末年始休みの案内ですが、英語の観光ページでは現在休館中と表示されているため事前確認が必要です。西方寺・普明閣は8:00〜18:00の参拝で入場料の記載はありません。町並み周遊券は道の駅たけはら2階で900円（通常4施設合計1,200円）で販売され、有効期限なしで対象有料施設に使えます（最新の対象施設を確認）。地元ガイドによる町並み散策は約90〜120分・1名案内で約20名まで、ガイド料2,000円、2〜3日前までの予約制で8月は休業予定です。駐車場は道の駅たけはら無料駐車場（普通車48台・バス4台）と新町市営駐車場（有料47台）。住民の駐車場には停めないでください。アクセスはJR呉線竹原駅から徒歩約15分（公式アクセスページでは10〜15分）、JR広島駅から高速バス「かぐや姫号」約80分で新港橋バス停下車徒歩約8分です。",
+  "parking": "Roadside Station Takehara free parking: 48 cars and 4 buses; Shinmachi municipal parking: 47 cars, paid (fee not posted on the reviewed tourism page). Roadside Station Takehara is about 6 minutes on foot from the district; do not use residents' parking.",
+  "parkingJa": "道の駅たけはら無料駐車場は普通車48台・バス4台、新町市営駐車場は有料47台（確認した観光ページに料金の記載はありません）。道の駅たけはらから町並みまでは徒歩約6分です。住民の駐車場には停めないでください。",
+  "openingHours": "Public streets are open year-round with no gate or admission ticket; walk quietly because residents live in the district. Optional paid facilities keep separate hours: Former Matsusaka Residence 10:00–16:00 (last entry 15:30), closed Wednesdays (open on holidays) and December 27–January 3; Takehara City History and Folk Museum 10:00–16:00 (last entry 15:30), closed Tuesdays (open on holidays) and December 27–January 3; Machinami Bamboo Craft Workshop 09:30–16:00 with irregular closures and year-end closure, arrive by 14:30 for experiences; Townscape Preservation Center lists 09:30–16:30 (closed Wednesdays, day after holidays and year-end) but the English tourism page marks it currently closed; Saihoji Temple/Fumikaku 08:00–18:00. Check official pages for temporary changes.",
+  "openingHoursJa": "公共の通りは通年開放で門や入場券はありません（住民が暮らす地区のため静かに歩いてください）。有料施設はそれぞれ営業時間が異なります。旧松阪家住宅は10:00〜16:00（入館は15:30まで）、水曜休み（祝日は開館）・12月27日〜1月3日休館。竹原市歴史民俗資料館は10:00〜16:00（入館は15:30まで）、火曜休み（祝日は開館）・12月27日〜1月3日休館。まちなみ竹工房は9:30〜16:00で不定休・年末年始休み、体験は14:30までに来店。町並み保存センターは9:30〜16:30（水曜・祝日の翌日・年末年始休み）の案内ですが英語ページでは現在休館中と表示されています。西方寺・普明閣は8:00〜18:00。臨時変更は公式ページを確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.takeharakankou.jp/spot/7471/"
+  },
+  "content": {
+    "en": {
+      "name": "Takehara Townscape Preservation District",
+      "description": "A nationally designated Important Preservation District of traditional buildings in Takehara, the Little Kyoto of Aki, where Edo-period salt-merchant houses, lattice windows and temple roofs line preserved streets facing the Seto Inland Sea.",
+      "highlights": [
+        "Walk public lanes lined with Edo-period merchant houses, bamboo lattices and shopfronts",
+        "Visit Saihoji Temple's Fumikaku pavilion for elevated views over the district",
+        "Optional paid houses, museum and craft workshops are separate; the streets themselves have no admission ticket"
+      ],
+      "notes": "The district is a living residential neighborhood of privately owned homes; walk quietly, keep out of private property and respect residents. Official tourism pages describe the public streets as open year-round with no admission ticket. Optional paid sites and experiences are separate: Former Matsusaka Residence (旧松阪家住宅) adult ¥300, 18 and under and Takehara residents aged 75+ free, 10:00–16:00 (last entry 15:30), closed Wednesdays (open on national holidays) and December 27–January 3 (the district access page lists Tuesday closures for some paid facilities, so check before visiting); Takehara City History and Folk Museum (竹原市歴史民俗資料館) adult ¥200, 18 and under and city residents 75+ free, 10:00–16:00 (last entry 15:30), closed Tuesdays (open on national holidays) and December 27–January 3; Machinami Bamboo Craft Workshop (まちなみ竹工房) free entry with paid bamboo craft experiences (for example basket ¥3,000 including ¥800 materials, one-tier windmill ¥2,500 and two-tier windmill ¥3,000 including materials; 09:30–16:00, irregular closures, arrive by 14:30, groups of 6+ reserve by the previous day; the official page notes the former one-day experience has ended); Townscape Preservation Center (町並み保存センター) lists free admission, 09:30–16:30, closed Wednesdays, the day after holidays and year-end, though the English tourism page marks it currently closed, so check first; Saihoji Temple and Fumikaku (西方寺・普明閣) are open 08:00–18:00 for worship with no listed admission. The district also offers a 町並み周遊券 pass for ¥900 (regular combined value ¥1,200) sold at Roadside Station Takehara 2F, covering listed paid facilities with no expiry; confirm current participating facilities. A local guided townscape walk (about 90–120 minutes, up to about 20 people per guide) costs ¥2,000 per guide and requires booking 2–3 days ahead; August guiding is planned to pause. Parking: Roadside Station Takehara free lot (48 cars, 4 buses) and Shinmachi municipal paid lot (47 cars); do not park in residents' spaces. Access: JR Kure Line Takehara Station about 15 minutes on foot (official district access page says 10–15 minutes); highway bus Kaguya-hime from JR Hiroshima Station about 80 minutes to Shinkobashi bus stop then 8 minutes on foot.",
+      "parking": "Roadside Station Takehara free parking: 48 cars and 4 buses; Shinmachi municipal parking: 47 cars, paid (fee not posted on the reviewed tourism page). Roadside Station Takehara is about 6 minutes on foot from the district; do not use residents' parking.",
+      "openingHours": "Public streets are open year-round with no gate or admission ticket; walk quietly because residents live in the district. Optional paid facilities keep separate hours: Former Matsusaka Residence 10:00–16:00 (last entry 15:30), closed Wednesdays (open on holidays) and December 27–January 3; Takehara City History and Folk Museum 10:00–16:00 (last entry 15:30), closed Tuesdays (open on holidays) and December 27–January 3; Machinami Bamboo Craft Workshop 09:30–16:00 with irregular closures and year-end closure, arrive by 14:30 for experiences; Townscape Preservation Center lists 09:30–16:30 (closed Wednesdays, day after holidays and year-end) but the English tourism page marks it currently closed; Saihoji Temple/Fumikaku 08:00–18:00. Check official pages for temporary changes."
+    },
+    "ja": {
+      "name": "たけはら町並み保存地区",
+      "description": "「安芸の小京都」と呼ばれる竹原の町並み保存地区。国の重要伝統的建造物群保存地区に選定され、江戸時代の製塩・酒造で栄えた商家の町家や格子窓、寺社の瓦屋根が通り沿いに残ります。",
+      "highlights": [
+        "江戸時代の商家町家や竹原格子、店先が続く公共の通りを散策",
+        "西方寺・普明閣に上がり、町並みを見下ろす眺めを楽しむ",
+        "公開民家・資料館・竹細工体験は別料金。町並み自体に入場券はありません"
+      ],
+      "notes": "町並み保存地区は個人所有の家々からなる住民の生活の場です。静かに歩き、私有地に入らず、住民に配慮してください。公式観光ページでは公共の通りは通年開放で入場券は不要とされています。有料の公開施設・体験は別料金です。旧松阪家住宅は大人300円（18歳以下・市内の75歳以上無料）、10:00〜16:00（入館は15:30まで）、水曜休み（祝日は開館）・12月27日〜1月3日休館（地区のアクセスページでは一部有料施設を火曜休館とする記載もあるため事前確認を）。竹原市歴史民俗資料館は大人200円（18歳以下・市内の75歳以上無料）、10:00〜16:00（入館は15:30まで）、火曜休み（祝日は開館）・12月27日〜1月3日休館。まちなみ竹工房は入場無料で竹細工作験は別料金（四海波かご3,000円・材料費800円込み、風車一連2,500円、風車二連3,000円など、9:30〜16:00、不定休、14:30までに来店、6名以上は前日までに予約、公式ページでは「一日体験」終了の案内）。町並み保存センターは入場無料・9:30〜16:30・水曜と祝日の翌日・年末年始休みの案内ですが、英語の観光ページでは現在休館中と表示されているため事前確認が必要です。西方寺・普明閣は8:00〜18:00の参拝で入場料の記載はありません。町並み周遊券は道の駅たけはら2階で900円（通常4施設合計1,200円）で販売され、有効期限なしで対象有料施設に使えます（最新の対象施設を確認）。地元ガイドによる町並み散策は約90〜120分・1名案内で約20名まで、ガイド料2,000円、2〜3日前までの予約制で8月は休業予定です。駐車場は道の駅たけはら無料駐車場（普通車48台・バス4台）と新町市営駐車場（有料47台）。住民の駐車場には停めないでください。アクセスはJR呉線竹原駅から徒歩約15分（公式アクセスページでは10〜15分）、JR広島駅から高速バス「かぐや姫号」約80分で新港橋バス停下車徒歩約8分です。",
+      "parking": "道の駅たけはら無料駐車場は普通車48台・バス4台、新町市営駐車場は有料47台（確認した観光ページに料金の記載はありません）。道の駅たけはらから町並みまでは徒歩約6分です。住民の駐車場には停めないでください。",
+      "openingHours": "公共の通りは通年開放で門や入場券はありません（住民が暮らす地区のため静かに歩いてください）。有料施設はそれぞれ営業時間が異なります。旧松阪家住宅は10:00〜16:00（入館は15:30まで）、水曜休み（祝日は開館）・12月27日〜1月3日休館。竹原市歴史民俗資料館は10:00〜16:00（入館は15:30まで）、火曜休み（祝日は開館）・12月27日〜1月3日休館。まちなみ竹工房は9:30〜16:00で不定休・年末年始休み、体験は14:30までに来店。町並み保存センターは9:30〜16:30（水曜・祝日の翌日・年末年始休み）の案内ですが英語ページでは現在休館中と表示されています。西方寺・普明閣は8:00〜18:00。臨時変更は公式ページを確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.takeharakankou.jp/spot/7471/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/24/Taketsuru_house_Takehara.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Taketsuru_house_Takehara.jpg",
+  "heroImageSubject": {
+    "en": "Taketsuru House brewery in the Takehara historic townscape",
+    "ja": "竹原の町並み保存地区にある竹鶴酒造の旧宅"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "attribution": "K.F., CC BY 2.5, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taketsuru_house_Takehara.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 2,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Official model courses allow around 3 hours for a short visit and 5–8 hours for a fuller day; allow 2–3 hours to walk the lanes, visit one or two paid houses and stop for tea."
+  },
+  "walkingMin": 120,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Mostly flat preserved streets with some slopes and temple steps; allow about 2 hours on foot during a 2–3 hour visit. Lanes are narrow and shared with residents."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 4,
+    "walkingIntensity": 4
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Open streets and temple grounds with limited shelter; rain, summer heat and winter cold affect comfort, though cafes and paid houses provide stops."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.8,
+    "couple": 8.9,
+    "summer": 7.8,
+    "winter": 7.4,
+    "rain": 6.2,
+    "food": 7.8,
+    "photography": 9.2,
+    "relaxation": 8.8,
+    "value": 9.2,
+    "uniqueness": 9,
+    "family": 7.8,
+    "historyAndCulture": 9.3,
+    "walkability": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9,
+    "summer": 7.8,
+    "autumn": 9.2,
+    "winter": 7.4
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Spring and autumn are the most comfortable seasons for walking the streets; summer is hot and humid and winter is cold, while the district remains visitable year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Takehara tourism pages describe the preservation district as public streets with no single admission ticket; the townscape, shops and Saihoji/Fumikaku are open, while paid facilities and experiences are separate: Former Matsusaka Residence adult ¥300, Takehara City History and Folk Museum adult ¥200, Machinami Bamboo Craft Workshop bamboo craft experiences from ¥2,500 (free entry), guided townscape walk ¥2,000 per guide (reservation required), and the 町並み周遊券 pass ¥900 covering listed paid facilities for no expiry (regular combined value ¥1,200). Parking at Roadside Station Takehara is free (48 cars, 4 buses); Shinmachi municipal parking is paid (47 cars).",
+    "sourceUrls": [
+      "https://www.takeharakankou.jp/spot/7471/",
+      "https://www.takeharakankou.jp/beginner/historic-district/",
+      "https://www.takeharakankou.jp/en/spot/14635/",
+      "https://www.takeharakankou.jp/spot/7675/",
+      "https://www.takeharakankou.jp/spot/7545/",
+      "https://www.takeharakankou.jp/spot/7559/",
+      "https://www.takeharakankou.jp/access/shinai/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Former Matsusaka Residence (adult; 18 and under and city residents 75+ free)",
+        "price": 300,
+        "sourceUrl": "https://www.takeharakankou.jp/spot/7675/"
+      },
+      {
+        "name": "Takehara City History and Folk Museum (adult; 18 and under and city residents 75+ free)",
+        "price": 200,
+        "sourceUrl": "https://www.takeharakankou.jp/spot/7545/"
+      },
+      {
+        "name": "Machinami Bamboo Craft Workshop bamboo craft experience (from ¥2,500 including materials; admission free)",
+        "price": 2500,
+        "sourceUrl": "https://www.takeharakankou.jp/spot/7559/"
+      },
+      {
+        "name": "Guided townscape walk (¥2,000 per guide, up to about 20 people, about 90–120 minutes; reservation required 2–3 days ahead; August planned suspension)",
+        "price": 2000,
+        "sourceUrl": "https://www.takeharakankou.jp/beginner/historic-district/"
+      },
+      {
+        "name": "町並み周遊券 townscape pass (¥900; regular combined value ¥1,200; sold at Roadside Station Takehara 2F; no expiry)",
+        "price": 900,
+        "sourceUrl": "https://www.takeharakankou.jp/access/shinai/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official Takehara tourism access guidance puts JR Kure Line Takehara Station about 10–15 minutes on foot from the district (the spot page lists 15 minutes) and Roadside Station Takehara about 6 minutes on foot; highway bus Kaguya-hime from JR Hiroshima Station takes about 80 minutes to Shinkobashi bus stop, then 8 minutes on foot.",
+    "walkingMinutes": 15,
+    "sourceUrls": [
+      "https://www.takeharakankou.jp/spot/7471/",
+      "https://www.takeharakankou.jp/en/spot/14635/",
+      "https://www.takeharakankou.jp/access/shinai/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "fukuyama-castle",
+      "onomichi-city",
+      "hiroshima-city",
+      "yamato-museum",
+      "jmsdf-kure-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-530: added Takehara Townscape Preservation District with official open-street not_applicable admission, separate paid houses/museum/craft/guide/pass options, resident and accessibility caveats, station walking access, and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.takeharakankou.jp/spot/7471/",
+        "title": "Hiroshima Takehara Tourism Navi: Takehara Townscape Preservation District",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.takeharakankou.jp/beginner/historic-district/",
+        "title": "Hiroshima Takehara Tourism Navi: Historic Townscape District guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.takeharakankou.jp/en/spot/14635/",
+        "title": "Visit Takehara: Takehara Townscape Preservation District (English)",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.takeharakankou.jp/spot/7675/",
+        "title": "Hiroshima Takehara Tourism Navi: Former Matsusaka Residence",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.takeharakankou.jp/spot/7545/",
+        "title": "Hiroshima Takehara Tourism Navi: Takehara City History and Folk Museum",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.takeharakankou.jp/spot/7559/",
+        "title": "Hiroshima Takehara Tourism Navi: Machinami Bamboo Craft Workshop",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.takeharakankou.jp/spot/7554/",
+        "title": "Hiroshima Takehara Tourism Navi: Townscape Preservation Center",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.takeharakankou.jp/spot/7514/",
+        "title": "Hiroshima Takehara Tourism Navi: Saihoji Temple and Fumikaku",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.takeharakankou.jp/access/shinai/",
+        "title": "Hiroshima Takehara Tourism Navi: local access and townscape pass",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.takeharakankou.jp/access/parking/",
+        "title": "Hiroshima Takehara Tourism Navi: parking",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%8E%9F%E5%B8%82",
+        "title": "Japanese Wikipedia: 竹原市",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Taketsuru_house_Takehara.jpg",
+        "title": "Wikimedia Commons: Taketsuru house Takehara",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E7%AB%B9%E5%8E%9F%E5%B8%82%E6%9C%AC%E7%94%BA3%E4%B8%81%E7%9B%AE",
+        "title": "GSI address search: 広島県竹原市本町3丁目",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=34.346983&mlon=132.910302#map=17/34.346983/132.910302",
+        "title": "OpenStreetMap coordinates: 34.346983, 132.910302",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7471/",
+          "title": "Hiroshima Takehara Tourism Navi: Takehara Townscape Preservation District",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/beginner/historic-district/",
+          "title": "Hiroshima Takehara Tourism Navi: Historic Townscape District guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/en/spot/14635/",
+          "title": "Visit Takehara: Takehara Townscape Preservation District (English)",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7471/",
+          "title": "Hiroshima Takehara Tourism Navi: Takehara Townscape Preservation District",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/beginner/historic-district/",
+          "title": "Hiroshima Takehara Tourism Navi: Historic Townscape District guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/en/spot/14635/",
+          "title": "Visit Takehara: Takehara Townscape Preservation District (English)",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7675/",
+          "title": "Hiroshima Takehara Tourism Navi: Former Matsusaka Residence",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7545/",
+          "title": "Hiroshima Takehara Tourism Navi: Takehara City History and Folk Museum",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7559/",
+          "title": "Hiroshima Takehara Tourism Navi: Machinami Bamboo Craft Workshop",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7554/",
+          "title": "Hiroshima Takehara Tourism Navi: Townscape Preservation Center",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7514/",
+          "title": "Hiroshima Takehara Tourism Navi: Saihoji Temple and Fumikaku",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/access/shinai/",
+          "title": "Hiroshima Takehara Tourism Navi: local access and townscape pass",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/access/parking/",
+          "title": "Hiroshima Takehara Tourism Navi: parking",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7675/",
+          "title": "Hiroshima Takehara Tourism Navi: Former Matsusaka Residence",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7545/",
+          "title": "Hiroshima Takehara Tourism Navi: Takehara City History and Folk Museum",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7559/",
+          "title": "Hiroshima Takehara Tourism Navi: Machinami Bamboo Craft Workshop",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7554/",
+          "title": "Hiroshima Takehara Tourism Navi: Townscape Preservation Center",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7514/",
+          "title": "Hiroshima Takehara Tourism Navi: Saihoji Temple and Fumikaku",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7471/",
+          "title": "Hiroshima Takehara Tourism Navi: Takehara Townscape Preservation District",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/en/spot/14635/",
+          "title": "Visit Takehara: Takehara Townscape Preservation District (English)",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7675/",
+          "title": "Hiroshima Takehara Tourism Navi: Former Matsusaka Residence",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7545/",
+          "title": "Hiroshima Takehara Tourism Navi: Takehara City History and Folk Museum",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7559/",
+          "title": "Hiroshima Takehara Tourism Navi: Machinami Bamboo Craft Workshop",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/access/shinai/",
+          "title": "Hiroshima Takehara Tourism Navi: local access and townscape pass",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E7%AB%B9%E5%8E%9F%E5%B8%82%E6%9C%AC%E7%94%BA3%E4%B8%81%E7%9B%AE",
+          "title": "GSI address search: 広島県竹原市本町3丁目",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=34.346983&mlon=132.910302#map=17/34.346983/132.910302",
+          "title": "OpenStreetMap coordinates: 34.346983, 132.910302",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/en/spot/14635/",
+          "title": "Visit Takehara: Takehara Townscape Preservation District (English)",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/spot/7471/",
+          "title": "Hiroshima Takehara Tourism Navi: Takehara Townscape Preservation District",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.takeharakankou.jp/access/shinai/",
+          "title": "Hiroshima Takehara Tourism Navi: local access and townscape pass",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 8.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-7\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}
