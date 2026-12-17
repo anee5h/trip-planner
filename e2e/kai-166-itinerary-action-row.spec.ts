@@ -230,8 +230,10 @@ async function assertLongStopLayout(
     const controlBox = await row.locator(selector).boundingBox();
     expect(controlBox, `${selector} must render`).not.toBeNull();
     if (controlBox) {
-      expect(controlBox.width).toBeGreaterThanOrEqual(44);
-      expect(controlBox.height).toBeGreaterThanOrEqual(44);
+      // Device-scale subpixel rounding can report 43.9999 for a 44px control.
+      const minTouchTarget = 43.9;
+      expect(controlBox.width).toBeGreaterThanOrEqual(minTouchTarget);
+      expect(controlBox.height).toBeGreaterThanOrEqual(minTouchTarget);
     }
   }
 }
