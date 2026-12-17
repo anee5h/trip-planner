@@ -1,4 +1,21 @@
+import type { Page } from "@playwright/test";
 import { expect, test } from "./fixtures";
+
+async function selectPin(page: Page) {
+  const pins = page.locator("img.leaflet-marker-icon");
+  const clusters = page.locator(".explore-cluster");
+  await expect(page.locator(".leaflet-marker-icon").first()).toBeVisible();
+  for (let step = 0; step < 8 && !(await pins.count()); step++) {
+    const counts = (await clusters.allTextContents()).map(Number);
+    await clusters
+      .nth(counts.indexOf(Math.max(...counts)))
+      .dispatchEvent("click");
+    await expect
+      .poll(() => clusters.allTextContents())
+      .not.toEqual(counts.map(String));
+  }
+  await pins.first().dispatchEvent("click");
+}
 
 // KAI-442: desktop split view and the mobile results switch.
 test("a cold phone Explore list paint does not load the map", async ({
@@ -60,7 +77,7 @@ test("desktop switches between full list and the linked split map", async ({
   ).toHaveCount(0);
 
   // Clicking a pin selects its card.
-  await page.locator(".leaflet-marker-icon").nth(1).dispatchEvent("click");
+  await selectPin(page);
   await expect(page.locator('[id^="explore-card-"].ring-2')).toHaveCount(1);
 });
 
@@ -90,7 +107,7 @@ test("mobile map: a pin opens a swipeable preview that steps through places", as
   await expect(page.locator(".leaflet-container")).toBeVisible();
   await expect(page.getByTestId("explore-map-preview")).toHaveCount(0);
 
-  await page.locator(".leaflet-marker-icon").nth(1).dispatchEvent("click");
+  await selectPin(page);
   const preview = page.getByTestId("explore-map-preview");
   await expect(preview).toBeVisible();
   const first = await preview.getByRole("link").first().textContent();
@@ -105,18 +122,21 @@ test("mobile map: a pin opens a swipeable preview that steps through places", as
   await expect(preview).toHaveCount(0);
 });
 
-test("Explore recomputes its pin limit after zooming", async ({
+test("Explore groups more than 150 places and zooms into a cluster", async ({
   page,
 }, testInfo) => {
   test.skip(testInfo.project.name.includes("mobile"), "desktop map");
   await page.goto("/destinations");
   const map = page.getByTestId("explore-split-map");
-  const limit = map.getByText(/Showing 150 of .*places in view/);
-  await expect(limit).toBeVisible();
-  const initial = await limit.textContent();
-  for (let i = 0; i < 4; i++) {
-    await map.locator(".leaflet-control-zoom-in").click();
-    await expect(map.locator(".leaflet-zoom-anim")).toHaveCount(0);
-  }
-  await expect.poll(() => limit.allTextContents()).not.toEqual([initial]);
+  const clusters = map.locator(".explore-cluster");
+  const counts = async () => (await clusters.allTextContents()).map(Number);
+  await expect
+    .poll(async () => (await counts()).reduce((a, b) => a + b, 0))
+    .toBeGreaterThan(150);
+  const initial = await counts();
+  const biggest = Math.max(...initial);
+  await clusters.nth(initial.indexOf(biggest)).click();
+  await expect
+    .poll(async () => Math.max(0, ...(await counts())))
+    .toBeLessThan(biggest);
 });

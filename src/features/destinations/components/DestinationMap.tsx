@@ -94,6 +94,7 @@ function FitDestinations({ destinations }: { destinations: Destination[] }) {
 }
 
 export interface DestinationMapProps {
+  clusterMarkers?: boolean;
   destinations: Destination[];
   centerLat?: number;
   centerLng?: number;
@@ -125,16 +126,88 @@ const highlightedMarkerIcon = L.icon({
   className: "explore-pin-active",
 });
 
-const MAX_MAP_MARKERS = 150;
+type Viewport = { bounds: L.LatLngBounds; zoom: number };
+
+function ClusterPin({
+  places,
+  locale,
+  onSelect,
+}: {
+  places: Destination[];
+  locale: DestinationMapProps["locale"];
+  onSelect: DestinationMapProps["onSelect"];
+}) {
+  const map = useMap();
+  const { t } = useTranslation();
+  const bounds = L.latLngBounds(places.map((p) => L.latLng(p.coordinates!)));
+  const label = t("travelLog.clusterPlaces", {
+    count: places.length,
+    lng: locale,
+  });
+  const atMax = map.getZoom() >= map.getMaxZoom();
+  return (
+    <Marker
+      position={bounds.getCenter()}
+      title={label}
+      icon={L.divIcon({
+        className: "explore-cluster",
+        iconSize: [44, 44],
+        html: `<span class="flex h-full w-full items-center justify-center rounded-full border-2 border-white bg-emerald-800 text-sm font-bold text-white shadow-md">${places.length}</span>`,
+      })}
+      eventHandlers={
+        atMax
+          ? {}
+          : {
+              click: () => {
+                const zoom = map.getBoundsZoom(bounds, false, L.point(90, 90));
+                map.setView(
+                  bounds.getCenter(),
+                  Math.max(map.getZoom() + 1, zoom),
+                );
+              },
+            }
+      }
+    >
+      {atMax && (
+        <Popup>
+          <div className="max-h-48 overflow-y-auto">
+            {places.map((place) => (
+              <Link
+                key={place.id}
+                className="block min-h-11 py-3"
+                to={`/destinations/${place.id}`}
+                onClick={
+                  onSelect
+                    ? (event) => {
+                        event.preventDefault();
+                        map.closePopup();
+                        onSelect(place.id);
+                      }
+                    : undefined
+                }
+              >
+                {formatPlaceName(
+                  getLocalizedPlace(place, locale ?? "en"),
+                  locale ?? "en",
+                )}
+              </Link>
+            ))}
+          </div>
+        </Popup>
+      )}
+    </Marker>
+  );
+}
 
 function ObserveViewport({
   onChange,
 }: {
-  onChange: (bounds: L.LatLngBounds) => void;
+  onChange: (viewport: Viewport) => void;
 }) {
   const map = useMap();
   useEffect(() => {
-    const update = () => onChange(map.getBounds());
+    const update = () =>
+      onChange({ bounds: map.getBounds(), zoom: map.getZoom() });
     update();
     map.on("moveend resize", update);
     return () => {
@@ -153,12 +226,11 @@ export default function DestinationMap({
   locale = "en",
   highlightedId = null,
   onSelect,
+  clusterMarkers = false,
   previewDrawer = false,
   onVisiblePlaces,
 }: DestinationMapProps) {
   const location = useLocation();
-  const { t } = useTranslation();
-
   const validDestinations = useMemo(() => {
     return destinations.filter(
       (d) =>
@@ -183,39 +255,44 @@ export default function DestinationMap({
     [location.pathname, location.search],
   );
 
-  const [bounds, setBounds] = useState<L.LatLngBounds>();
+  const [viewport, setViewport] = useState<Viewport>();
   const inView = useMemo(
     () =>
-      validDestinations.filter(
-        (place) =>
-          !bounds ||
-          (place.coordinates &&
-            bounds.contains([place.coordinates.lat, place.coordinates.lng])),
-      ),
-    [bounds, validDestinations],
+      viewport
+        ? validDestinations.filter((place) =>
+            viewport.bounds.contains(place.coordinates!),
+          )
+        : [],
+    [viewport, validDestinations],
   );
-  const visibleDestinations = useMemo(() => {
-    const pins = inView.slice(0, MAX_MAP_MARKERS);
-    const active =
-      highlightedId && inView.find((place) => place.id === highlightedId);
-    if (active && !pins.includes(active)) pins[pins.length - 1] = active;
-    return pins;
-  }, [inView, highlightedId]);
+  const groups = useMemo(() => {
+    if (!viewport) return [];
+    if (!clusterMarkers) return inView.map((place) => [place]);
+    const clusters: { anchor: L.Point; places: Destination[] }[] = [];
+    const singles: Destination[][] = [];
+    for (const place of inView) {
+      if (place.id === highlightedId) {
+        singles.push([place]);
+        continue;
+      }
+      const point = L.CRS.EPSG3857.latLngToPoint(
+        L.latLng(place.coordinates!),
+        viewport.zoom,
+      );
+      const nearby = clusters.find(
+        (group) => group.anchor.distanceTo(point) < 48,
+      );
+      if (nearby) nearby.places.push(place);
+      else clusters.push({ anchor: point, places: [place] });
+    }
+    return [...singles, ...clusters.map((group) => group.places)];
+  }, [clusterMarkers, inView, highlightedId, viewport]);
   useEffect(() => {
-    onVisiblePlaces?.(visibleDestinations);
-  }, [onVisiblePlaces, visibleDestinations]);
+    onVisiblePlaces?.(inView);
+  }, [onVisiblePlaces, inView]);
 
   return (
     <div className={`relative isolate ${className}`}>
-      {inView.length > MAX_MAP_MARKERS && (
-        <div className="pointer-events-none absolute left-14 top-3 right-3 w-fit z-[400] rounded-full bg-slate-900/85 px-3 py-1 text-xs font-semibold text-white shadow">
-          {t("travelLog.visiblePins", {
-            limit: MAX_MAP_MARKERS,
-            total: inView.length,
-            lng: locale,
-          })}
-        </div>
-      )}
       <MapContainer
         center={mapCenter}
         zoom={zoom}
@@ -223,7 +300,7 @@ export default function DestinationMap({
         className="h-full w-full z-0"
       >
         <FitDestinations destinations={validDestinations} />
-        <ObserveViewport onChange={setBounds} />
+        <ObserveViewport onChange={setViewport} />
         {previewDrawer && (
           <PanToHighlighted
             destinations={validDestinations}
@@ -235,7 +312,17 @@ export default function DestinationMap({
           url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
         />
 
-        {visibleDestinations.map((dest) => {
+        {groups.map((places) => {
+          const dest = places[0];
+          if (places.length > 1)
+            return (
+              <ClusterPin
+                key={`cluster-${dest.id}`}
+                places={places}
+                locale={locale}
+                onSelect={onSelect}
+              />
+            );
           if (!dest.coordinates) return null;
           const placeName = formatPlaceName(
             getLocalizedPlace(dest, locale),

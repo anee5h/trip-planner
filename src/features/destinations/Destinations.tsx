@@ -1799,6 +1799,7 @@ export default function Destinations() {
           }
         >
           <DestinationMap
+            clusterMarkers
             destinations={filteredAndSortedDestinations}
             carMode={carMode}
             publicModes={resolvedPublicModes}
@@ -1990,6 +1991,7 @@ export default function Destinations() {
                 }
               >
                 <DestinationMap
+                  clusterMarkers
                   destinations={filteredAndSortedDestinations}
                   carMode={carMode}
                   publicModes={resolvedPublicModes}
