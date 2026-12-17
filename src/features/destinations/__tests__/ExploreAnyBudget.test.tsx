@@ -82,6 +82,9 @@ vi.mock("react-i18next", () => ({
         // KAI-49: Explore page i18n key — required for getResultCount to
         // parse the leading digit correctly under the test mock.
         "ui.destinationsMatching": "{{count}} destinations matching",
+        "ui.budgetGuideChip": "Budget guide · ¥{{amount}} total",
+        "ui.budgetGuideNote":
+          "Known over-budget trips are hidden; rough or partial estimates may still appear above ¥{{amount}} and are marked.",
         "ui.noDestinationsFound": "No destinations match the selected filters.",
         "ui.noDestinationsFoundHint":
           "Try adjusting your search terms or clearing some filters.",
@@ -319,9 +322,26 @@ describe("KAI-91: Any budget option", () => {
     ).find(
       (btn) =>
         btn.title?.includes("Budget") ||
-        btn.textContent?.includes("Budget ≤ ¥45,000 total"),
+        btn.textContent?.includes("Budget guide · ¥45,000 total"),
     );
     expect(removeCustomBudgetChipBtn).not.toBeUndefined();
+  });
+
+  it("does not present a custom budget as a hard cap when rough results remain", async () => {
+    tripStoreMock.homeStationCoords = { lat: 35.6812, lng: 139.7671 };
+    tripStoreMock.homeStationTransportZoneId = "tokyo";
+    const container = await renderDestinations(
+      "/destinations?budget=8000&budgetKind=custom&partySize=1&party=solo",
+    );
+    expect(container.textContent).not.toContain("Budget ≤");
+    expect(container.textContent).not.toContain("APPLIED");
+    const applied = container.textContent ?? "";
+    expect(applied).toContain("Budget guide · ¥8,000 total");
+    expect(
+      container.querySelector(
+        '[data-testid="destination-card-budget-warning"]',
+      ),
+    ).not.toBeNull();
   });
 
   it("keeps Flexible and other existing budget choices valid and unchanged", () => {

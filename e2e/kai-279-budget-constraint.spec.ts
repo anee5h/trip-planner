@@ -390,7 +390,9 @@ test("KAI-279: Economy preset carries its visible ¥50,000 party-total into Expl
     await page.waitForTimeout(600);
     await expect(
       page
-        .getByRole("option", { name: /Up to ¥50,000 total|合計 ¥50,000 まで/ })
+        .getByRole("option", {
+          name: /Budget guide ¥50,000 total|予算の目安：合計 ¥50,000/,
+        })
         .first(),
     ).toBeVisible();
     await page.keyboard.press("Escape");
