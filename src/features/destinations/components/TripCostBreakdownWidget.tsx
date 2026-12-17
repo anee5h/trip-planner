@@ -638,7 +638,8 @@ export function TripCostBreakdownWidget({
     [admissionSelection],
   );
 
-  const totalRangeMin = totalRange?.[0];
+  // Candidate estimates include default meals, so compare both sides before meal edits.
+  const totalRangeMin = baseTotalRange?.[0];
   const planBudgetState = hasGeneratedPlan
     ? classifyPlanBudgetFit(planCostBreakdown, totalRange, budget)
     : null;
