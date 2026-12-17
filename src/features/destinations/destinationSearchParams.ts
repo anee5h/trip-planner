@@ -171,9 +171,10 @@ export function applyTripContextToExplorerState(
     "budget" | "partySize" | "partySizeExplicit" | "travelDate"
   >,
   params: URLSearchParams,
+  options: { includeBudget?: boolean; includeDate?: boolean } = {},
 ): DestinationExplorerState {
   let next = state;
-  if (!budgetParamsPresent(params)) {
+  if ((options.includeBudget ?? true) && !budgetParamsPresent(params)) {
     next = applyTripContextBudgetToExplorerState(next, context.budget);
   }
   const partySizeExplicit =
@@ -192,7 +193,7 @@ export function applyTripContextToExplorerState(
       partyProfile: partyProfileForSize(partySize),
     };
   }
-  if (!params.has("date")) {
+  if ((options.includeDate ?? true) && !params.has("date")) {
     const date = normalizeTravelDateParam(context.travelDate);
     if (date) next = { ...next, date };
   }

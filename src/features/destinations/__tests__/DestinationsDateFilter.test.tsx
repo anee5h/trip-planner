@@ -10,6 +10,11 @@ import {
   TripContextProvider,
   useTripContext,
 } from "@/shared/context/TripContext";
+import type { User } from "@supabase/supabase-js";
+import {
+  HomePlannerStateProvider,
+  useHomePlannerState,
+} from "@/features/home/state/HomePlannerStateContext";
 import * as travelConditions from "@/shared/services/recommendation/TravelConditions";
 import * as exploreBudget from "../exploreBudget";
 import { localizeDateConditionSummary } from "@/shared/utils/recommendationLabels";
@@ -120,6 +125,16 @@ function renderDestinations(entry = "/destinations") {
   return host;
 }
 
+function HomeProbe() {
+  const state = useHomePlannerState();
+  return (
+    <output data-testid="home-probe">
+      {state.appliedState.tripDuration}:{state.appliedState.partySize}:
+      {String(state.hasUserApplied)}
+    </output>
+  );
+}
+
 function LocationProbe() {
   const location = useLocation();
   return <output data-testid="location-search">{location.search}</output>;
@@ -132,12 +147,13 @@ function renderDestinationsWithContext(
     kind: "none",
   },
   partySizeExplicit?: boolean,
+  explicitContext = true,
 ) {
   sessionStorage.setItem(
     "meguruto-active-trip-context",
     JSON.stringify({
       version: 1,
-      explicitContext: true,
+      explicitContext,
       explicitTransportIntent: false,
       context: {
         budget,
@@ -374,7 +390,13 @@ describe("Destinations date filter", () => {
   }, 20000);
 
   it("writes a party size chosen in Explore back to trip context as explicit", async () => {
-    const container = renderDestinationsWithContext(null, 2);
+    const container = renderDestinationsWithContext(
+      null,
+      2,
+      { kind: "none" },
+      undefined,
+      false,
+    );
     await act(async () => {
       await new Promise((resolve) => setTimeout(resolve, 60));
     });
@@ -394,8 +416,62 @@ describe("Destinations date filter", () => {
     const stored = JSON.parse(
       sessionStorage.getItem("meguruto-active-trip-context") ?? "{}",
     );
+    expect(stored.explicitContext).toBe(false);
     expect(stored.context?.partySize).toBe(3);
     expect(stored.context?.partySizeExplicit).toBe(true);
+  }, 20000);
+
+  it("does not overwrite Home preferences after a party-only Explore edit", async () => {
+    authMock.user = {
+      id: "user-1",
+      user_metadata: {
+        preferences: { partySize: 4, tripDuration: "2d1n" },
+      },
+    };
+    sessionStorage.clear();
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    act(() => {
+      root!.render(
+        <MemoryRouter initialEntries={["/destinations"]}>
+          <TripContextProvider>
+            <HomePlannerStateProvider user={authMock.user as User}>
+              <Destinations />
+              <HomeProbe />
+            </HomePlannerStateProvider>
+          </TripContextProvider>
+        </MemoryRouter>,
+      );
+    });
+    await act(async () => {
+      await new Promise((resolve) => setTimeout(resolve, 200));
+    });
+    expect(host.querySelector('[data-testid="home-probe"]')?.textContent).toBe(
+      "2d1n:4:false",
+    );
+
+    const filtersButton = Array.from(host.querySelectorAll("button")).find(
+      (button) => button.textContent?.trim().startsWith("Filters"),
+    );
+    expect(filtersButton).toBeDefined();
+    act(() => filtersButton!.click());
+    const increase = host.querySelector<HTMLButtonElement>(
+      'button[aria-label="Increase party size"]',
+    );
+    act(() => increase!.click());
+    await act(async () => {
+      await new Promise((resolve) => setTimeout(resolve, 30));
+    });
+
+    const stored = JSON.parse(
+      sessionStorage.getItem("meguruto-active-trip-context") ?? "{}",
+    );
+    expect(stored.explicitContext).toBe(false);
+    expect(stored.context?.partySize).toBe(5);
+    expect(host.querySelector('[data-testid="home-probe"]')?.textContent).toBe(
+      "2d1n:4:false",
+    );
   }, 20000);
 
   it("keeps a deliberate 2-person trip choice over a saved preference", async () => {

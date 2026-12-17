@@ -192,8 +192,16 @@ export default function Destinations() {
     useOptionalTripContext();
   const [initialExplorerState] = useState(() => {
     const parsed = parseDestinationSearchParams(searchParams);
-    if (hasExplicitTripContext) {
-      return applyTripContextToExplorerState(parsed, tripContext, searchParams);
+    if (hasExplicitTripContext || tripContext.partySizeExplicit === true) {
+      return applyTripContextToExplorerState(
+        parsed,
+        tripContext,
+        searchParams,
+        {
+          includeBudget: hasExplicitTripContext,
+          includeDate: hasExplicitTripContext,
+        },
+      );
     }
     return parsed;
   });
@@ -374,8 +382,10 @@ export default function Destinations() {
       // Explore must open with no transport filter (showing all destinations)
       // unless explicitly selected via UI or URL param.
       const contextSetsPartySize =
-        hasExplicitTripContext &&
-        (tripContext.partySizeExplicit ?? tripContext.partySize !== 2);
+        tripContext.partySizeExplicit === true ||
+        (hasExplicitTripContext &&
+          tripContext.partySizeExplicit === undefined &&
+          tripContext.partySize !== 2);
       if (
         !searchParams.has("party") &&
         !searchParams.has("partySize") &&
@@ -1631,11 +1641,14 @@ export default function Destinations() {
         partySize={partySize}
         setPartySize={(size) => {
           setPartySize(size);
-          updateTripContext({
-            partySize: size,
-            partySizeExplicit: true,
-            childCount: undefined,
-          });
+          updateTripContext(
+            {
+              partySize: size,
+              partySizeExplicit: true,
+              childCount: undefined,
+            },
+            { markExplicit: false },
+          );
         }}
         weather={weather}
         setWeather={setWeather}
