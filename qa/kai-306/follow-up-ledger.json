@@ -58700,6 +58700,220 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kai-536-ginza-locale-facts",
+      "sequence": 35,
+      "date": "2026-12-17",
+      "title": "KAI-536 correct Ginza EN/JA hours, highlights and reservation facts",
+      "baseCommit": "6bad9917e313a300a813db51bebd2fd1bf8adc97",
+      "pr": {
+        "label": "KAI-536",
+        "status": "Open",
+        "url": null
+      },
+      "reason": "Align Ginza district hours, highlights and reservation copy across English and Japanese, removing venue-level closed-Monday and on-arrival ticket claims from an open shopping district while recording reviewed sources.",
+      "validation": {
+        "automated": [
+          "Catalogue sync regenerated all destination detail files, destinations-meta.json, destinations-index.lite.json and destination-relationships.json.",
+          "Added catalogue EN/JA facts consistency audit and baseline; collectLocaleConsistencyIssues tests passed."
+        ],
+        "manual": [
+          "Reviewed GO TOKYO Ginza visitor information and Ginza official website on 2026-12-17; district streets and shops do not share one opening schedule or ticket requirement. Native Japanese review pending."
+        ]
+      },
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "9dd98aab979dfcd3c003c3e869d9e0c0e619c178a02f58e5c8defd5633a7244d",
+      "afterCanonicalSha256": "9403ae00c1f41252f8c60d951be2910da853fe391d4632bae23227cc313f95b2",
+      "sources": [
+        {
+          "url": "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.ginza.jp/en/",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "records": [
+        {
+          "id": "ginza-urban",
+          "changes": [
+            {
+              "path": ["reservation"],
+              "beforePresent": true,
+              "before": "No advance reservation required; tickets available on arrival.",
+              "afterPresent": true,
+              "after": "No reservation needed to walk the district; individual museums and venues sell their own tickets."
+            },
+            {
+              "path": ["businessHours"],
+              "beforePresent": true,
+              "before": "09:30 - 17:00 (Closed Mondays)",
+              "afterPresent": true,
+              "after": "Open access; individual shops and facilities set their own hours."
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-02",
+              "afterPresent": true,
+              "after": "2026-12-17"
+            },
+            {
+              "path": ["editorial", "reviewedAt"],
+              "beforePresent": true,
+              "before": "2026-08-02",
+              "afterPresent": true,
+              "after": "2026-12-17"
+            },
+            {
+              "path": ["editorial", "changeSummary"],
+              "beforePresent": true,
+              "before": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
+              "afterPresent": true,
+              "after": "KAI-536: correct district hours, highlights and reservation copy and align EN/JA facts"
+            },
+            {
+              "path": ["editorial", "fieldSources", "highlights"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html",
+                  "title": "GO TOKYO — Ginza",
+                  "accessedAt": "2026-12-17"
+                }
+              ],
+              "beforeParentKeys": ["description"],
+              "afterParentKeys": [
+                "description",
+                "highlights",
+                "openingHours",
+                "reservation"
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "openingHours"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html",
+                  "title": "GO TOKYO — Ginza",
+                  "accessedAt": "2026-12-17"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "fieldSources", "reservation"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "official",
+                  "url": "https://www.ginza.jp/en/",
+                  "title": "Ginza official website",
+                  "accessedAt": "2026-12-17"
+                }
+              ]
+            },
+            {
+              "path": ["editorial", "changes"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "changedAt": "2026-12-13",
+                  "changedBy": "Codex",
+                  "method": "assisted",
+                  "summary": "KAI-489: checked English and Japanese introductions against official visitor information."
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "changedAt": "2026-12-13",
+                  "changedBy": "Codex",
+                  "method": "assisted",
+                  "summary": "KAI-489: checked English and Japanese introductions against official visitor information."
+                },
+                {
+                  "changedAt": "2026-12-17",
+                  "changedBy": "Pi",
+                  "method": "assisted",
+                  "summary": "KAI-536: corrected district hours, highlights and reservation copy; aligned EN/JA facts and removed venue-level ticket/hours claims."
+                }
+              ]
+            },
+            {
+              "path": ["content", "en", "reservation"],
+              "beforePresent": true,
+              "before": "No advance reservation required; tickets available on arrival.",
+              "afterPresent": true,
+              "after": "No reservation needed to walk the district; individual museums and venues sell their own tickets."
+            },
+            {
+              "path": ["content", "en", "openingHours"],
+              "beforePresent": true,
+              "before": "10:00 - 20:00",
+              "afterPresent": true,
+              "after": "Open access; individual shops and facilities set their own hours."
+            },
+            {
+              "path": ["content", "ja", "highlights"],
+              "beforePresent": true,
+              "before": ["駅散策", "美術館散策", "銀座の名所"],
+              "afterPresent": true,
+              "after": [
+                "伊東屋",
+                "セイコーミュージアム",
+                "GINZA SIX",
+                "歩行者天国（週末）"
+              ]
+            },
+            {
+              "path": ["content", "ja", "reservation"],
+              "beforePresent": true,
+              "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+              "afterPresent": true,
+              "after": "散策に予約は不要です。美術館や施設ごとに入場券が必要な場合があります。"
+            },
+            {
+              "path": ["content", "ja", "openingHours"],
+              "beforePresent": true,
+              "before": "10:00 - 20:00（店舗により異なる）",
+              "afterPresent": true,
+              "after": "散策自由（店舗・施設により営業時間が異なります）"
+            },
+            {
+              "path": ["reservationJa"],
+              "beforePresent": true,
+              "before": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+              "afterPresent": true,
+              "after": "散策に予約は不要です。美術館や施設ごとに入場券が必要な場合があります。"
+            },
+            {
+              "path": ["openingHours"],
+              "beforePresent": true,
+              "before": "10:00 - 20:00",
+              "afterPresent": true,
+              "after": "Open access; individual shops and facilities set their own hours."
+            },
+            {
+              "path": ["openingHoursJa"],
+              "beforePresent": true,
+              "before": "10:00 - 20:00（店舗により異なる）",
+              "afterPresent": true,
+              "after": "散策自由（店舗・施設により営業時間が異なります）"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

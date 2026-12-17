@@ -20647,7 +20647,7 @@
       "Pedestrian Paradise (Weekends)"
     ],
     "description": "Walk Ginza’s main street from the stationery floors of Itoya to department store food halls. On weekends and public holidays, the street opens to pedestrians for part of the day.",
-    "reservation": "No advance reservation required; tickets available on arrival.",
+    "reservation": "No reservation needed to walk the district; individual museums and venues sell their own tickets.",
     "parking": "Commercial district paid parking garages available nearby.",
     "notes": "Explore local specialty food stalls and boutique shops at a relaxed pace.",
     "schemaVersion": 2,
@@ -20674,7 +20674,7 @@
       "max": 7
     },
     "officialWebsite": "https://www.ginza.jp/",
-    "businessHours": "09:30 - 17:00 (Closed Mondays)",
+    "businessHours": "Open access; individual shops and facilities set their own hours.",
     "editorial": {
       "lifecycle": "published",
       "sources": [
@@ -20692,10 +20692,10 @@
         }
       ],
       "freshness": "current",
-      "checkedAt": "2026-08-02",
-      "reviewedAt": "2026-08-02",
+      "checkedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
       "reviewedBy": "Meguruto Editorial Reviewer",
-      "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
+      "changeSummary": "KAI-536: correct district hours, highlights and reservation copy and align EN/JA facts",
       "fieldSources": {
         "description": [
           {
@@ -20703,6 +20703,30 @@
             "url": "https://www.gotokyo.org/en/spot/43/index.html",
             "title": "GO TOKYO — Ginza Dori",
             "accessedAt": "2026-12-13"
+          }
+        ],
+        "highlights": [
+          {
+            "type": "official",
+            "url": "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html",
+            "title": "GO TOKYO — Ginza",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "openingHours": [
+          {
+            "type": "official",
+            "url": "https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html",
+            "title": "GO TOKYO — Ginza",
+            "accessedAt": "2026-12-17"
+          }
+        ],
+        "reservation": [
+          {
+            "type": "official",
+            "url": "https://www.ginza.jp/en/",
+            "title": "Ginza official website",
+            "accessedAt": "2026-12-17"
           }
         ]
       },
@@ -20712,6 +20736,12 @@
           "changedBy": "Codex",
           "method": "assisted",
           "summary": "KAI-489: checked English and Japanese introductions against official visitor information."
+        },
+        {
+          "changedAt": "2026-12-17",
+          "changedBy": "Pi",
+          "method": "assisted",
+          "summary": "KAI-536: corrected district hours, highlights and reservation copy; aligned EN/JA facts and removed venue-level ticket/hours claims."
         }
       ]
     },
@@ -20727,21 +20757,22 @@
           "Pedestrian Paradise (Weekends)"
         ],
         "notes": "Explore local specialty food stalls and boutique shops at a relaxed pace.",
-        "reservation": "No advance reservation required; tickets available on arrival.",
+        "reservation": "No reservation needed to walk the district; individual museums and venues sell their own tickets.",
         "parking": "Commercial district paid parking garages available nearby.",
-        "openingHours": "10:00 - 20:00"
+        "openingHours": "Open access; individual shops and facilities set their own hours."
       },
       "ja": {
         "name": "銀座",
         "description": "銀座通りで伊東屋の文具を見て、百貨店のデパ地下で食べ歩きのお供を探してみませんか。土日祝日には、時間を限って歩行者天国になります。",
         "highlights": [
-          "駅散策",
-          "美術館散策",
-          "銀座の名所"
+          "伊東屋",
+          "セイコーミュージアム",
+          "GINZA SIX",
+          "歩行者天国（週末）"
         ],
-        "reservation": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+        "reservation": "散策に予約は不要です。美術館や施設ごとに入場券が必要な場合があります。",
         "parking": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-        "openingHours": "10:00 - 20:00（店舗により異なる）"
+        "openingHours": "散策自由（店舗・施設により営業時間が異なります）"
       }
     },
     "ratingMetadata": {
@@ -20749,10 +20780,10 @@
       "method": "manual",
       "confidence": "high"
     },
-    "reservationJa": "事前予約不要。現地にてチケットをご購入いただくか、自由にご見学いただけます。",
+    "reservationJa": "散策に予約は不要です。美術館や施設ごとに入場券が必要な場合があります。",
     "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
-    "openingHours": "10:00 - 20:00",
-    "openingHoursJa": "10:00 - 20:00（店舗により異なる）",
+    "openingHours": "Open access; individual shops and facilities set their own hours.",
+    "openingHoursJa": "散策自由（店舗・施設により営業時間が異なります）",
     "municipalityId": "Tokyo:chuo",
     "transportMetadata": {
       "method": "legacy-fallback",
