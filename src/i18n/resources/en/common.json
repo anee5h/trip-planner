@@ -47,7 +47,7 @@
     "trip": "Trip",
     "removeFromBucketList": "Remove from bucket list",
     "addToBucketList": "Add to bucket list",
-    "visiblePins": "Showing {{limit}} of {{total}} places in view. Zoom in for more.",
+    "clusterPlaces": "{{count}} places",
     "variable": " (variable)",
     "areaPlan": "Explore {{name}} with stops for sights and meals.",
     "dayPlan": "Plan a visit to {{name}} and nearby sights."

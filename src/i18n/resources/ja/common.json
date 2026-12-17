@@ -47,7 +47,7 @@
     "trip": "旅行",
     "removeFromBucketList": "行きたい場所から削除",
     "addToBucketList": "行きたい場所に追加",
-    "visiblePins": "表示範囲内の{{total}}件中{{limit}}件を表示。拡大すると絞り込めます",
+    "clusterPlaces": "{{count}}件のスポット",
     "variable": "（料金変動あり）",
     "areaPlan": "{{name}}周辺の見どころと食事を組み合わせます。",
     "dayPlan": "{{name}}と周辺のスポットを巡ります。"
