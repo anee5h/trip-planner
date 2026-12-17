@@ -254,7 +254,7 @@ export function SearchableDestinationPicker({
         aria-controls={isMobile ? dialogId : listboxId}
         onClick={() => setIsOpen(!isOpen)}
         onKeyDown={handleKeyDown}
-        className="w-full flex items-center justify-between gap-2 px-3.5 py-2.5 bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 rounded-xl text-left text-sm font-medium text-slate-900 dark:text-white hover:border-emerald-700 focus:outline-none focus:ring-2 focus:ring-emerald-500/50 transition-all shadow-sm min-h-[44px]"
+        className="w-full flex items-center justify-between gap-2 px-3.5 py-2.5 bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 rounded-xl text-left text-sm font-medium text-slate-900 dark:text-white hover:border-emerald-700 focus:outline-none focus:ring-2 focus:ring-emerald-500/50 transition-colors duration-fast shadow-sm min-h-[44px]"
       >
         <span className="flex items-center gap-2 truncate">
           <MapPin className="w-4 h-4 text-emerald-700 dark:text-emerald-300 shrink-0" />
@@ -274,7 +274,7 @@ export function SearchableDestinationPicker({
         <>
           {/* Backdrop for mobile bottom sheet */}
           <div
-            className="sm:hidden fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-40"
+            className="sm:hidden fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-40 animate-in fade-in duration-fast"
             onClick={() => {
               closePicker();
             }}
@@ -289,7 +289,7 @@ export function SearchableDestinationPicker({
               isMobile ? "Destination search" : "Destination search options"
             }
             onKeyDown={isMobile ? handleMobileDialogKeyDown : undefined}
-            className="z-50 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xl overflow-hidden animate-in fade-in-50 duration-150 flex flex-col max-sm:fixed max-sm:inset-x-0 max-sm:bottom-0 max-sm:rounded-b-none max-sm:rounded-t-3xl max-sm:pb-[env(safe-area-inset-bottom)] max-sm:max-h-[85dvh] sm:absolute sm:left-0 sm:right-0 sm:mt-1.5 sm:rounded-2xl sm:max-h-80"
+            className="z-50 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xl overflow-hidden animate-dialog-panel flex flex-col max-sm:fixed max-sm:inset-x-0 max-sm:bottom-0 max-sm:rounded-b-none max-sm:rounded-t-3xl max-sm:pb-[env(safe-area-inset-bottom)] max-sm:max-h-[85dvh] sm:absolute sm:left-0 sm:right-0 sm:mt-1.5 sm:rounded-2xl sm:max-h-80"
           >
             {/* Header / Search Input */}
             <div className="p-3 sm:p-2.5 border-b border-slate-100 dark:border-slate-800 flex items-center gap-2 bg-slate-50/50 dark:bg-slate-850 shrink-0">
@@ -371,7 +371,7 @@ export function SearchableDestinationPicker({
                 >
                   <div
                     aria-hidden="true"
-                    className="h-8 w-8 animate-spin rounded-full border-4 border-emerald-500/30 border-t-emerald-500"
+                    className="h-8 w-8 motion-safe:animate-spin rounded-full border-4 border-emerald-500/30 border-t-emerald-500"
                   />
                   <p className="mt-3 text-xs text-slate-500 font-medium">
                     {locale === "ja"

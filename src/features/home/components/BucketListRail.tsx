@@ -88,7 +88,7 @@ export const BucketListRail: React.FC<BucketListRailProps> = ({
   // Full Rail for Signed-In Users with Saved Items (Dense ~2.2 cards visible on mobile)
   return (
     <section
-      className={`border-t border-slate-100 bg-slate-50 ${HOME_RAIL_SECTION_SPACING} dark:border-slate-800/80 dark:bg-slate-900/50`}
+      className={`border-t border-slate-100 bg-slate-50 animate-content-in ${HOME_RAIL_SECTION_SPACING} dark:border-slate-800/80 dark:bg-slate-900/50`}
     >
       <div className="container mx-auto px-4 max-w-6xl">
         {/* Section Header */}

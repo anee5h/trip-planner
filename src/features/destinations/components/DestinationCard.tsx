@@ -614,7 +614,7 @@ function DestinationCard({
     <Card
       data-testid="destination-card"
       data-card-variant={variant}
-      className={`relative overflow-hidden h-full group rounded-card shadow-none motion-safe:hover:-translate-y-0.5 motion-safe:transition-transform duration-300 border-slate-100 dark:border-slate-800 ${isSavedVariant ? "grid grid-cols-[128px_minmax(0,1fr)] grid-rows-[auto_auto_auto] md:flex md:flex-col" : "flex flex-col"} ${compact ? "rounded-xl" : ""}`}
+      className={`relative overflow-hidden h-full group rounded-card shadow-none motion-safe:transition-[transform,box-shadow] duration-fast hover:shadow-card motion-safe:hover:-translate-y-0.5 motion-safe:active:scale-[0.995] border-slate-100 dark:border-slate-800 ${isSavedVariant ? "grid grid-cols-[128px_minmax(0,1fr)] grid-rows-[auto_auto_auto] md:flex md:flex-col" : "flex flex-col"} ${compact ? "rounded-xl" : ""}`}
     >
       <div
         data-testid="destination-card-image"
@@ -633,7 +633,7 @@ function DestinationCard({
               ? "(max-width: 767px) 112px, (max-width: 1200px) 50vw, 33vw"
               : "(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           }
-          className={`w-full h-full object-cover ${isSavedVariant ? "rounded-xl" : ""} motion-safe:group-hover:scale-[1.03] motion-safe:transition-transform duration-300 ${visited ? "saturate-50 dark:saturate-100" : ""}`}
+          className={`w-full h-full object-cover ${isSavedVariant ? "rounded-xl" : ""} motion-safe:group-hover:scale-[1.03] motion-safe:transition-transform duration-sheet ease-motion ${visited ? "saturate-50 dark:saturate-100" : ""}`}
         />
         {visited && (
           // The badge stays inside the image: it wraps instead of outgrowing a
@@ -1235,7 +1235,7 @@ function DestinationCard({
             <button
               onClick={handleAddToItinerary}
               aria-label={cardCopy.add}
-              className="flex size-11 shrink-0 items-center justify-center rounded-full text-slate-600 transition-colors hover:bg-slate-100 hover:text-emerald-700 dark:text-slate-300 dark:hover:bg-slate-800"
+              className="flex size-11 shrink-0 items-center justify-center rounded-full text-slate-600 transition-colors duration-fast motion-safe:active:scale-90 hover:bg-slate-100 hover:text-emerald-700 dark:text-slate-300 dark:hover:bg-slate-800"
               title={cardCopy.add}
             >
               <Plus className="size-5" />
@@ -1247,7 +1247,7 @@ function DestinationCard({
               aria-label={
                 visited ? cardCopy.markUnvisited : cardCopy.markVisited
               }
-              className="flex size-11 shrink-0 items-center justify-center rounded-full text-slate-600 transition-colors hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800 disabled:cursor-not-allowed disabled:opacity-50"
+              className="flex size-11 shrink-0 items-center justify-center rounded-full text-slate-600 transition-colors duration-fast motion-safe:active:scale-90 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800 disabled:cursor-not-allowed disabled:opacity-50"
               title={visited ? cardCopy.markUnvisited : cardCopy.markVisited}
             >
               <CheckCircle2

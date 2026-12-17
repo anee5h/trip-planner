@@ -1,6 +1,81 @@
 @import "tailwindcss";
 @config "../tailwind.config.js";
 
+/* Motion tokens (KAI-502): fast=150ms, content=180ms, dialog=200ms,
+   sheet=250ms, celebration=400ms. Tests and helpers read the same tiers
+   from src/shared/lib/motion.ts. */
+:root {
+  --motion-press: 100ms;
+  --motion-fast: 150ms;
+  --motion-content: 180ms;
+  --motion-dialog: 200ms;
+  --motion-sheet: 250ms;
+  --motion-celebration: 400ms;
+  --motion-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --motion-ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Animate-in/out primitives used across the app (the Tailwind v4 build no
+   longer ships the old v3 animate plugin). Keep them registered as utilities
+   so data-open:/data-closed: variants still compile. */
+@utility animate-in {
+  animation-name: enter;
+  animation-duration: var(--tw-duration, var(--motion-content));
+  animation-fill-mode: both;
+  animation-timing-function: var(--tw-ease, var(--motion-ease));
+  --tw-enter-opacity: initial;
+  --tw-enter-scale: initial;
+  --tw-enter-rotate: initial;
+  --tw-enter-translate-x: initial;
+  --tw-enter-translate-y: initial;
+}
+
+@utility animate-out {
+  animation-name: exit;
+  animation-duration: var(--tw-duration, var(--motion-fast));
+  animation-fill-mode: both;
+  animation-timing-function: var(--tw-ease, var(--motion-ease));
+  --tw-exit-opacity: initial;
+  --tw-exit-scale: initial;
+  --tw-exit-rotate: initial;
+  --tw-exit-translate-x: initial;
+  --tw-exit-translate-y: initial;
+}
+
+@utility fade-in {
+  --tw-enter-opacity: 0;
+}
+@utility fade-in-0 {
+  --tw-enter-opacity: 0;
+}
+@utility fade-in-50 {
+  --tw-enter-opacity: 0.5;
+}
+@utility fade-out-0 {
+  --tw-exit-opacity: 0;
+}
+@utility zoom-in-95 {
+  --tw-enter-scale: 0.95;
+}
+@utility zoom-out-95 {
+  --tw-exit-scale: 0.95;
+}
+@utility slide-in-from-top-2 {
+  --tw-enter-translate-y: -0.5rem;
+}
+@utility slide-in-from-bottom-2 {
+  --tw-enter-translate-y: 0.5rem;
+}
+@utility slide-in-from-left-2 {
+  --tw-enter-translate-x: -0.5rem;
+}
+@utility slide-in-from-right-2 {
+  --tw-enter-translate-x: 0.5rem;
+}
+@utility slide-in-from-bottom-5 {
+  --tw-enter-translate-y: 1.25rem;
+}
+
 /* KAI-424: self-host Latin Geist subsets so the first paint does not wait on
    a third-party stylesheet. Hashed filenames use the immutable /assets cache. */
 @font-face {
@@ -354,6 +429,22 @@
 .explore-pin-active {
   filter: hue-rotate(120deg) saturate(1.4)
     drop-shadow(0 0 4px rgb(4 120 87 / 0.9));
+  transform-origin: bottom center;
+  animation: pin-pop var(--motion-sheet) var(--motion-ease-spring) both;
+}
+
+/* Leaflet positions marker icons with an inline transform; animating the
+   independent `scale` property composes without fighting that transform. */
+@keyframes pin-pop {
+  0% {
+    scale: 1;
+  }
+  45% {
+    scale: 1.18;
+  }
+  100% {
+    scale: 1;
+  }
 }
 
 .custom-popup .leaflet-popup-content-wrapper {
@@ -363,6 +454,10 @@
   box-shadow:
     0 10px 25px -5px rgba(0, 0, 0, 0.1),
     0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+.custom-popup .leaflet-popup-content-wrapper {
+  animation: dialog-pop var(--motion-fast) var(--motion-ease) both;
+  transform-origin: bottom center;
 }
 
 .custom-popup .leaflet-popup-content {
@@ -453,7 +548,34 @@
     display: none;
   }
 
-  /* Duration tiers: fast=150ms, normal=250ms, slow=400ms */
+  /* Shared motion primitives. Keep the keyframes here so every class below
+     and the animate-in utilities above resolve from one stylesheet. */
+
+  @keyframes enter {
+    from {
+      opacity: var(--tw-enter-opacity, 1);
+      transform: translate3d(
+          var(--tw-enter-translate-x, 0),
+          var(--tw-enter-translate-y, 0),
+          0
+        )
+        scale3d(var(--tw-enter-scale, 1), var(--tw-enter-scale, 1), 1)
+        rotate(var(--tw-enter-rotate, 0));
+    }
+  }
+
+  @keyframes exit {
+    to {
+      opacity: var(--tw-exit-opacity, 1);
+      transform: translate3d(
+          var(--tw-exit-translate-x, 0),
+          var(--tw-exit-translate-y, 0),
+          0
+        )
+        scale3d(var(--tw-exit-scale, 1), var(--tw-exit-scale, 1), 1)
+        rotate(var(--tw-exit-rotate, 0));
+    }
+  }
 
   @keyframes page-enter {
     from {
@@ -462,7 +584,83 @@
     }
     to {
       opacity: 1;
-      transform: translateY(0);
+      transform: none;
+    }
+  }
+
+  @keyframes route-fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes dialog-pop {
+    from {
+      opacity: 0;
+      transform: translateY(4px) scale(0.97);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes sheet-up {
+    from {
+      opacity: 0;
+      transform: translateY(28px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes content-in {
+    from {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes result-swap {
+    from {
+      opacity: 0.45;
+      transform: translateY(2px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes list-item-in {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes favorite-pop {
+    0% {
+      transform: scale(1);
+    }
+    45% {
+      transform: scale(1.28);
+    }
+    100% {
+      transform: scale(1);
     }
   }
 
@@ -496,26 +694,82 @@
   }
 
   .animate-page-enter {
-    animation: page-enter 250ms ease-out both;
+    animation: page-enter var(--motion-content) var(--motion-ease) both;
+  }
+  .animate-route-fade {
+    animation: route-fade var(--motion-content) var(--motion-ease) both;
+  }
+  .animate-dialog-pop {
+    animation: dialog-pop var(--motion-dialog) var(--motion-ease) both;
+  }
+  .animate-dialog-panel {
+    animation: dialog-pop var(--motion-dialog) var(--motion-ease) both;
+  }
+  .animate-sheet-up {
+    animation: sheet-up var(--motion-sheet) var(--motion-ease) both;
+  }
+  .animate-refine-panel {
+    animation: dialog-pop var(--motion-dialog) var(--motion-ease) both;
+  }
+  .animate-content-in {
+    animation: content-in var(--motion-content) var(--motion-ease) both;
+  }
+  .animate-tab-panel {
+    animation: content-in var(--motion-content) var(--motion-ease) both;
+  }
+  .animate-list-item {
+    animation: list-item-in var(--motion-content) var(--motion-ease) both;
+  }
+  .animate-result-swap {
+    animation: result-swap 140ms var(--motion-ease) both;
+  }
+  .animate-favorite-pop {
+    animation: favorite-pop 300ms var(--motion-ease-spring) both;
   }
   .animate-badge-unlock {
-    animation: badge-unlock 400ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+    animation: badge-unlock var(--motion-celebration) var(--motion-ease-spring)
+      both;
   }
   .animate-drawer-slide {
-    animation: drawer-slide 250ms ease-out both;
+    animation: drawer-slide var(--motion-sheet) var(--motion-ease) both;
   }
   .animate-progress-fill {
-    animation: progress-fill 400ms ease-out both;
+    animation: progress-fill var(--motion-celebration) var(--motion-ease) both;
   }
 }
 
+@media (width < 40rem) {
+  .animate-dialog-panel {
+    animation-name: sheet-up;
+    animation-duration: var(--motion-sheet);
+  }
+}
+
+@media (width < 64rem) {
+  .animate-refine-panel {
+    animation-name: sheet-up;
+    animation-duration: var(--motion-sheet);
+  }
+}
+
+/* Expandable sections share one reveal. */
+details[open] > :not(summary) {
+  animation: content-in var(--motion-content) var(--motion-ease) both;
+}
+
+/* One complete reduced-motion fallback: neutrally disable every entrance,
+   celebration, transition and smooth scroll, including utilities declared
+   by packages that use motion-safe only. */
 @media (prefers-reduced-motion: reduce) {
-  .animate-in,
-  .animate-page-enter,
-  .animate-badge-unlock,
-  .animate-drawer-slide,
-  .animate-progress-fill {
-    animation: none !important;
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+    scroll-behavior: auto !important;
   }
 }
 

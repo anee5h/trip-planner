@@ -137,7 +137,7 @@ export function LazyImage({
       )}
     >
       {!isLoaded && !failed && (
-        <div className="absolute inset-0 bg-slate-200/80 dark:bg-slate-800/80 animate-pulse pointer-events-none z-0" />
+        <div className="absolute inset-0 bg-slate-200/80 dark:bg-slate-800/80 motion-safe:animate-pulse pointer-events-none z-0" />
       )}
       {failed && <ImageFallback region={fallbackRegion} />}
       <img
@@ -159,7 +159,7 @@ export function LazyImage({
           onError?.(e);
         }}
         className={cn(
-          "w-full h-full object-cover transition-opacity duration-300 ease-out z-10 relative",
+          "w-full h-full object-cover transition-opacity duration-sheet ease-motion z-10 relative",
           isLoaded ? "opacity-100" : "opacity-0",
         )}
         {...props}

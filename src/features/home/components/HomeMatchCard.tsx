@@ -463,7 +463,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
         ...(effectiveVibe !== undefined ? { vibe: effectiveVibe } : {}),
         ...(budget !== undefined ? { budget } : {}),
       }}
-      className={`group relative flex h-full flex-1 cursor-pointer flex-col overflow-hidden rounded-card bg-transparent ${featured ? "md:flex-row" : ""}`}
+      className={`group relative flex h-full flex-1 cursor-pointer flex-col overflow-hidden rounded-card bg-transparent motion-safe:transition-transform duration-fast motion-safe:active:scale-[0.995] ${featured ? "md:flex-row" : ""}`}
     >
       <div
         className={`relative aspect-[16/10] w-full shrink-0 overflow-hidden rounded-image bg-slate-100 dark:bg-slate-800 ${featured ? "md:aspect-auto md:h-[272px] md:w-1/2" : "sm:h-48 sm:aspect-auto"}`}
@@ -484,7 +484,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
               ? "(min-width: 1024px) 560px, (min-width: 768px) 50vw, 100vw"
               : "(min-width: 1024px) 370px, (min-width: 640px) 50vw, 100vw"
           }
-          className="w-full h-full object-cover motion-safe:group-hover:scale-[1.03] motion-safe:transition-transform duration-300"
+          className="w-full h-full object-cover motion-safe:group-hover:scale-[1.03] motion-safe:transition-transform duration-sheet ease-motion"
         />
 
         {/* Rank + overnight badge - stacked in one flex column */}

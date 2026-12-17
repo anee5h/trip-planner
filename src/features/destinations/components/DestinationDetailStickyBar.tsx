@@ -33,7 +33,7 @@ export function DestinationDetailStickyBar({
     <div
       data-testid="destination-sticky-bar"
       style={{ top }}
-      className="fixed inset-x-0 z-40 border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-950"
+      className="fixed inset-x-0 z-40 border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-950 animate-in fade-in slide-in-from-top-2 duration-fast"
     >
       <div className="container mx-auto flex max-w-6xl items-center gap-3 px-4 py-2">
         <dl className="flex min-w-0 flex-1 flex-col text-xs font-semibold text-slate-900 dark:text-white sm:flex-row sm:items-center sm:gap-5 sm:text-sm">

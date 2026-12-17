@@ -1,4 +1,9 @@
 import { preferredScrollBehavior } from "@/shared/utils/scrollBehavior";
+import {
+  MOTION_DURATION,
+  MOTION_EASE,
+  prefersReducedMotion,
+} from "@/shared/lib/motion";
 import { getCollectionById } from "@/shared/data/collections";
 import { hasKnownFerryConnection } from "@/shared/services/transport/FerryTransportEstimator";
 import { lazy, Suspense, useState, useMemo, useEffect, useRef } from "react";
@@ -1484,6 +1489,29 @@ export default function Destinations() {
     filteredAndSortedDestinations.length / ITEMS_PER_PAGE,
   );
 
+  const resultsGridRef = useRef<HTMLDivElement>(null);
+  const hasRenderedResultsRef = useRef(false);
+  const resultSignature = `${currentPage}:${filteredAndSortedDestinations
+    .map((destination) => destination.id)
+    .join(",")}`;
+  useEffect(() => {
+    if (!hasRenderedResultsRef.current) {
+      hasRenderedResultsRef.current = true;
+      return;
+    }
+    const grid = resultsGridRef.current;
+    if (!grid || prefersReducedMotion() || typeof grid.animate !== "function") {
+      return;
+    }
+    grid.animate(
+      [
+        { opacity: 0.65, transform: "translateY(2px)" },
+        { opacity: 1, transform: "translateY(0)" },
+      ],
+      { duration: MOTION_DURATION.content, easing: MOTION_EASE },
+    );
+  }, [resultSignature]);
+
   const [mapPreviewPlaces, setMapPreviewPlaces] = useState<Destination[]>([]);
 
   // A failed summary load is NOT ready — surface an explicit
@@ -1792,6 +1820,7 @@ export default function Destinations() {
           <div className="min-w-0">
             <>
               <div
+                ref={resultsGridRef}
                 className={`grid grid-cols-1 gap-6 md:grid-cols-2 ${
                   effectiveView === "split" ? "" : "lg:grid-cols-3"
                 }`}

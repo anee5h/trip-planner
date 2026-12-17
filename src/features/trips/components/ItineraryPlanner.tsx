@@ -25,6 +25,7 @@ import {
   type ItineraryStopGroup,
 } from "./ItineraryPlannerModel";
 import { NewYearClosureNotice } from "@/shared/components/travel/NewYearClosureNotice";
+import { useFlipList } from "@/shared/hooks/useFlipList";
 
 interface ItineraryPlannerProps {
   trip: Trip;
@@ -123,6 +124,12 @@ export default function ItineraryPlanner({
   const { favorites } = useTripStore();
   const recentDestinations = useRecentlyViewedDestinations();
   const rowRefs = useRef<Record<string, HTMLDivElement | null>>({});
+  const plannerRootRef = useRef<HTMLDivElement>(null);
+  useFlipList(
+    plannerRootRef,
+    trip.stops.map((stop) => stop.id).join(","),
+    "data-stop-id",
+  );
   const dragRef = useRef<{
     stopId: string;
     startIndex: number;
@@ -467,7 +474,7 @@ export default function ItineraryPlanner({
   }
 
   return (
-    <div className="space-y-8">
+    <div ref={plannerRootRef} className="space-y-8">
       {/* Add Stop Form */}
       <form
         data-add-stop-form
@@ -527,7 +534,7 @@ export default function ItineraryPlanner({
             <button
               type="button"
               onClick={() => setStopType("destination")}
-              className={`px-4 py-1.5 rounded-full text-xs font-bold transition-all border ${
+              className={`px-4 py-1.5 rounded-full text-xs font-bold transition-colors duration-fast border ${
                 stopType === "destination"
                   ? "bg-slate-900 text-white dark:bg-emerald-600 border-transparent shadow-sm"
                   : "bg-white dark:bg-slate-950 border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300"
@@ -538,7 +545,7 @@ export default function ItineraryPlanner({
             <button
               type="button"
               onClick={() => setStopType("custom")}
-              className={`px-4 py-1.5 rounded-full text-xs font-bold transition-all border ${
+              className={`px-4 py-1.5 rounded-full text-xs font-bold transition-colors duration-fast border ${
                 stopType === "custom"
                   ? "bg-slate-900 text-white dark:bg-emerald-600 border-transparent shadow-sm"
                   : "bg-white dark:bg-slate-950 border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300"
@@ -601,7 +608,7 @@ export default function ItineraryPlanner({
                     key={preset.label}
                     type="button"
                     onClick={() => setStopDate(preset.date)}
-                    className={`min-h-9 rounded-md border px-2.5 py-1 text-left text-[11px] font-bold leading-4 transition-all ${
+                    className={`min-h-9 rounded-md border px-2.5 py-1 text-left text-[11px] font-bold leading-4 transition-colors duration-fast ${
                       stopDate === preset.date
                         ? "bg-emerald-700 text-white border-emerald-600 shadow-sm"
                         : "bg-white dark:bg-slate-950 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:border-slate-300"
@@ -742,7 +749,7 @@ export default function ItineraryPlanner({
                             ? "true"
                             : undefined
                         }
-                        className={`relative flex flex-wrap touch-pan-y items-start gap-1.5 rounded-2xl border bg-white px-2.5 py-2.5 shadow-sm transition-[transform,box-shadow,border-color,background-color] dark:bg-slate-900 sm:flex-nowrap sm:gap-3 sm:px-3 ${
+                        className={`relative flex flex-wrap touch-pan-y items-start gap-1.5 rounded-2xl border bg-white px-2.5 py-2.5 shadow-sm animate-list-item transition-[transform,box-shadow,border-color,background-color] dark:bg-slate-900 sm:flex-nowrap sm:gap-3 sm:px-3 ${
                           isDragging
                             ? "scale-[1.01] border-emerald-500 bg-emerald-50 opacity-90 shadow-lg ring-2 ring-emerald-500/30 dark:bg-emerald-950/30"
                             : "border-slate-200 dark:border-slate-800"
@@ -856,7 +863,7 @@ export default function ItineraryPlanner({
                             {openMenuId === stop.id && (
                               <div
                                 role="menu"
-                                className="absolute right-0 top-12 z-50 min-w-44 rounded-xl border border-slate-200 bg-white p-1.5 shadow-xl dark:border-slate-700 dark:bg-slate-950"
+                                className="absolute right-0 top-12 z-50 min-w-44 origin-top-right rounded-xl border border-slate-200 bg-white p-1.5 shadow-xl animate-in fade-in zoom-in-95 duration-fast dark:border-slate-700 dark:bg-slate-950"
                               >
                                 <button
                                   type="button"
