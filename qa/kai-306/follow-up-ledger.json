@@ -58914,6 +58914,280 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kai-541-yomiuriland-winter-photo",
+      "sequence": 36,
+      "date": "2026-12-18",
+      "title": "KAI-541 replace Yomiuriland spring blossom photo with winter Jewellumination image",
+      "baseCommit": "c4fffcf0f82cd1dda1fa4873780c5be24d661734",
+      "pr": {
+        "label": "KAI-541",
+        "status": "Open",
+        "url": null
+      },
+      "reason": "Replace Yomiuriland's spring cherry-blossom photo with a CC0 winter Jewellumination image that matches the November–February best months and illumination highlight, while recording image provenance and subject.",
+      "validation": {
+        "automated": [
+          "Catalogue sync regenerated destination detail files, destinations-meta.json, destinations-index.lite.json and destination-relationships.json.",
+          "npm run audit:kai-306 passed after adding this maintenance ledger entry."
+        ],
+        "manual": [
+          "Checked Wikimedia Commons file metadata and the 1280px image response on 2026-12-18; licence CC0, author lumoplank."
+        ]
+      },
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "9403ae00c1f41252f8c60d951be2910da853fe391d4632bae23227cc313f95b2",
+      "afterCanonicalSha256": "86e7abed7d88d7fe75e299930ff0b473f5aa92157d952e12f9eeef0e7237895d",
+      "sources": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg",
+          "checkedOn": "2026-12-18"
+        }
+      ],
+      "records": [
+        {
+          "id": "yomiuriland",
+          "changes": [
+            {
+              "path": ["heroImage"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Yomiuriland-20100411.jpg/1280px-Yomiuriland-20100411.jpg",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg/1280px-Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg",
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "prefecture",
+                "region",
+                "categories",
+                "heroImage",
+                "totalTripHours",
+                "walkingMin",
+                "indoorPercent",
+                "ratings",
+                "crowd",
+                "season",
+                "bestMonths",
+                "tags",
+                "coordinates",
+                "comfort",
+                "image",
+                "transportOptions",
+                "highlights",
+                "description",
+                "reservation",
+                "parking",
+                "schemaVersion",
+                "imageMetadata",
+                "status",
+                "travelEstimate",
+                "collections",
+                "relationships",
+                "bestSeason",
+                "weatherDependence",
+                "walkingIntensity",
+                "role",
+                "placeType",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "officialWebsite",
+                "businessHours",
+                "editorial",
+                "nameJa",
+                "content",
+                "ratingMetadata",
+                "reservationJa",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "municipalityId",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "prefecture",
+                "region",
+                "categories",
+                "heroImage",
+                "heroImageSubject",
+                "totalTripHours",
+                "walkingMin",
+                "indoorPercent",
+                "ratings",
+                "crowd",
+                "season",
+                "bestMonths",
+                "tags",
+                "coordinates",
+                "comfort",
+                "image",
+                "transportOptions",
+                "highlights",
+                "description",
+                "reservation",
+                "parking",
+                "schemaVersion",
+                "imageMetadata",
+                "status",
+                "travelEstimate",
+                "collections",
+                "relationships",
+                "bestSeason",
+                "weatherDependence",
+                "walkingIntensity",
+                "role",
+                "placeType",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "officialWebsite",
+                "businessHours",
+                "editorial",
+                "nameJa",
+                "content",
+                "ratingMetadata",
+                "reservationJa",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "municipalityId",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId"
+              ]
+            },
+            {
+              "path": ["image"],
+              "beforePresent": true,
+              "before": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Yomiuriland-20100411.jpg/1280px-Yomiuriland-20100411.jpg",
+              "afterPresent": true,
+              "after": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg/1280px-Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg"
+            },
+            {
+              "path": ["imageMetadata", "source"],
+              "beforePresent": true,
+              "before": "Wikimedia Commons / Wikipedia",
+              "afterPresent": true,
+              "after": "Wikimedia Commons"
+            },
+            {
+              "path": ["imageMetadata", "license"],
+              "beforePresent": true,
+              "before": "CC-BY-SA / Public Domain",
+              "afterPresent": true,
+              "after": "CC0"
+            },
+            {
+              "path": ["imageMetadata", "attribution"],
+              "beforePresent": true,
+              "before": "Lead photograph of Yomiuriland via Wikipedia/Wikimedia Commons",
+              "afterPresent": true,
+              "after": "lumoplank"
+            },
+            {
+              "path": ["imageMetadata", "sourceUrl"],
+              "beforePresent": true,
+              "before": "https://en.wikipedia.org/wiki/Yomiuriland",
+              "afterPresent": true,
+              "after": "https://commons.wikimedia.org/wiki/File:Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg"
+            },
+            {
+              "path": ["editorial", "checkedAt"],
+              "beforePresent": true,
+              "before": "2026-08-02",
+              "afterPresent": true,
+              "after": "2026-12-18",
+              "beforeParentKeys": [
+                "lifecycle",
+                "sources",
+                "freshness",
+                "checkedAt",
+                "reviewedAt",
+                "reviewedBy",
+                "changeSummary"
+              ],
+              "afterParentKeys": [
+                "lifecycle",
+                "sources",
+                "freshness",
+                "checkedAt",
+                "reviewedAt",
+                "reviewedBy",
+                "changeSummary",
+                "fieldSources",
+                "changes"
+              ]
+            },
+            {
+              "path": ["editorial", "reviewedAt"],
+              "beforePresent": true,
+              "before": "2026-08-02",
+              "afterPresent": true,
+              "after": "2026-12-18"
+            },
+            {
+              "path": ["editorial", "changeSummary"],
+              "beforePresent": true,
+              "before": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
+              "afterPresent": true,
+              "after": "KAI-541: replace spring blossom hero photo with winter Jewellumination image"
+            },
+            {
+              "path": ["editorial", "fieldSources"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "heroImage": [
+                  {
+                    "type": "wikipedia",
+                    "url": "https://commons.wikimedia.org/wiki/File:Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg",
+                    "title": "Yomiuriland and Tokyo City Keiba Illuminations — Yomiuriland 11093",
+                    "accessedAt": "2026-12-18"
+                  }
+                ]
+              }
+            },
+            {
+              "path": ["editorial", "changes"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "changedAt": "2026-12-18",
+                  "changedBy": "Pi",
+                  "method": "assisted",
+                  "summary": "KAI-541: replaced spring cherry-blossom photo with CC0 winter Jewellumination image matching the Nov–Feb best months and illumination highlight."
+                }
+              ]
+            },
+            {
+              "path": ["heroImageSubject"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "en": "Jewellumination lights with the carousel, Ferris wheel and Bandit roller coaster at Yomiuriland",
+                "ja": "よみうりランドのジュエルミネーションと観覧車・コースター"
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }

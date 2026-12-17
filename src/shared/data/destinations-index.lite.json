@@ -55741,8 +55741,12 @@
     "region": "Kanto",
     "categories": ["Theme Park"],
     "tags": ["Theme Park", "Illumination", "Thrill Rides"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Yomiuriland-20100411.jpg/1280px-Yomiuriland-20100411.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Yomiuriland-20100411.jpg/1280px-Yomiuriland-20100411.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg/1280px-Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg",
+    "heroImageSubject": {
+      "en": "Jewellumination lights with the carousel, Ferris wheel and Bandit roller coaster at Yomiuriland",
+      "ja": "よみうりランドのジュエルミネーションと観覧車・コースター"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg/1280px-Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg",
     "description": "Yomiuriland is an amusement park in Inagi, Tokyo and Tama-ku, Kawasaki, Kanagawa Prefecture, Japan that first opened on 19 March 1964.  It is situated on hillsides, and features rides such as roller coasters and water flumes.",
     "highlights": [
       "Jewellumination (Winter)",
