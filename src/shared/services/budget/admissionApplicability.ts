@@ -1,4 +1,5 @@
 import type { Destination } from "@/shared/types/destination";
+import { isValidCheckedAtDate } from "./factValidation";
 
 export type ResolvedAdmissionApplicability =
   "applicable" | "not_applicable" | "unknown";
@@ -98,5 +99,24 @@ export function hasUnpricedTicketedAttractions(
     (destination.categories ?? []).some((category) =>
       TICKETED_ATTRACTION_CATEGORIES.has(category.trim().toLowerCase()),
     )
+  );
+}
+
+/**
+ * True when an open-ended admission fact is safe to show as "from ¥X": a
+ * source-backed, dated, non-zero lower bound. Anything weaker stays hidden so
+ * "from ¥0" can never read as free.
+ */
+export function hasShowableOpenEndedAdmission(
+  destination: Destination,
+): boolean {
+  const fact = destination.admission;
+  return (
+    fact?.state === "variable_price" &&
+    fact.provenance === "verified_source" &&
+    fact.cost.kind === "open_ended" &&
+    fact.cost.from > 0 &&
+    (fact.sourceUrls?.length ?? 0) > 0 &&
+    isValidCheckedAtDate(fact.checkedAt)
   );
 }

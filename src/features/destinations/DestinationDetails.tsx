@@ -152,7 +152,10 @@ import {
 import { Badge } from "@/shared/components/ui/badge";
 import { Button } from "@/shared/components/ui/button";
 import { useWeekendWeather } from "@/shared/hooks/useWeather";
-import { hasUnpricedTicketedAttractions } from "@/shared/services/budget/admissionApplicability";
+import {
+  hasShowableOpenEndedAdmission,
+  hasUnpricedTicketedAttractions,
+} from "@/shared/services/budget/admissionApplicability";
 import { calculateTripEstimateForVisit } from "@/shared/services/budget/tripEstimateEngine";
 import { evaluateDestinationTripFacts } from "@/shared/services/recommendation/DestinationTripFactsService";
 import { getDayTripTravelDurationEvidence } from "@/shared/services/recommendation/TripDurationService";
@@ -1906,8 +1909,7 @@ export default function DestinationDetails() {
     // The engine models a ceiling for open-ended facts; show only the
     // source's lower bound instead of that invented range.
     if (
-      fact?.state === "variable_price" &&
-      fact.cost.kind === "open_ended" &&
+      hasShowableOpenEndedAdmission(destination) &&
       component.cost.kind === "bounded"
     )
       return {

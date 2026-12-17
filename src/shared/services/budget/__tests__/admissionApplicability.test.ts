@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { Destination } from "@/shared/types/destination";
 import {
+  hasShowableOpenEndedAdmission,
   hasUnpricedTicketedAttractions,
   resolveAdmissionApplicability,
 } from "../admissionApplicability";
@@ -227,5 +228,36 @@ describe("hasUnpricedTicketedAttractions", () => {
         destination({ categories: ["Theme Park"] }),
       ),
     ).toBe(false);
+  });
+});
+
+describe("hasShowableOpenEndedAdmission", () => {
+  const openEnded = {
+    state: "variable_price",
+    provenance: "verified_source",
+    reasonCode: "price_variable_by_product",
+    cost: { kind: "open_ended", from: 850 },
+    scope: "general_entry",
+    basis: "Fixture open-ended fee.",
+    sourceUrls: ["https://example.test/fees"],
+    checkedAt: "2026-08-28",
+  } as const;
+  const check = (fact: Record<string, unknown>) =>
+    hasShowableOpenEndedAdmission(
+      destination({ admission: { ...openEnded, ...fact } as never }),
+    );
+
+  it("accepts a sourced, dated, non-zero lower bound", () => {
+    expect(check({})).toBe(true);
+  });
+
+  it("hides a zero lower bound, missing sources, a bad date or a non-verified source", () => {
+    expect(check({ cost: { kind: "open_ended", from: 0 } })).toBe(false);
+    expect(check({ sourceUrls: [] })).toBe(false);
+    expect(check({ checkedAt: "2026-02-30" })).toBe(false);
+    expect(check({ provenance: "model" })).toBe(false);
+    expect(check({ cost: { kind: "bounded", min: 850, max: 1200 } })).toBe(
+      false,
+    );
   });
 });
