@@ -2572,7 +2572,14 @@
     "businessHours": "Open access",
     "openingHours": "09:00 - 17:00",
     "relationships": {
-      "featuredDestinationIds": []
+      "featuredDestinationIds": [
+        "ashikaga-flower-park-tochigi",
+        "ashikaga-shi-yakata"
+      ],
+      "nearbyDestinationIds": [
+        "ashikaga-flower-park-tochigi",
+        "ashikaga-shi-yakata"
+      ]
     },
     "editorialLifecycle": "published"
   },
@@ -2688,7 +2695,7 @@
     "openingHours": "09:00 - 17:00",
     "relationships": {
       "featuredDestinationIds": [],
-      "nearbyDestinationIds": [],
+      "nearbyDestinationIds": ["ashikaga-city", "ashikaga-shi-yakata"],
       "parentDestinationId": "ashikaga-city"
     },
     "editorialLifecycle": "published"
@@ -20986,7 +20993,15 @@
     "openingHours": "09:00 - 17:00",
     "relationships": {
       "featuredDestinationIds": [],
-      "nearbyDestinationIds": [],
+      "nearbyDestinationIds": [
+        "nikko-city",
+        "nikko-toshogu-shrine-tochigi",
+        "lake-chuzenji-east-shore",
+        "senjogahara-boardwalk-akanuma",
+        "ryuzu-falls",
+        "tamozawa-imperial-villa-memorial-park",
+        "nikko-national-park"
+      ],
       "parentDestinationId": "nikko-city"
     },
     "editorialLifecycle": "published"
@@ -21554,7 +21569,13 @@
     "businessHours": "Walk-in onsen district; ryokan and public bath facilities set their own hours and fees",
     "openingHours": "09:00 - 17:00",
     "relationships": {
-      "parentDestinationId": "nikko-city"
+      "parentDestinationId": "nikko-city",
+      "nearbyDestinationIds": [
+        "nikko-city",
+        "nikko-toshogu-shrine-tochigi",
+        "kegon-falls-nikko",
+        "nasu-steam-onsen"
+      ]
     },
     "editorialLifecycle": "published"
   },
@@ -34942,9 +34963,24 @@
     "relationships": {
       "featuredDestinationIds": [
         "nikko-toshogu-shrine-tochigi",
-        "kegon-falls-nikko"
+        "kegon-falls-nikko",
+        "kinugawa-onsen",
+        "lake-chuzenji-east-shore",
+        "senjogahara-boardwalk-akanuma",
+        "ryuzu-falls",
+        "tamozawa-imperial-villa-memorial-park"
       ],
-      "nearbyDestinationIds": ["shibuya-city", "hakone-town", "chiba-city"]
+      "nearbyDestinationIds": [
+        "nikko-toshogu-shrine-tochigi",
+        "kegon-falls-nikko",
+        "kinugawa-onsen",
+        "lake-chuzenji-east-shore",
+        "senjogahara-boardwalk-akanuma",
+        "ryuzu-falls",
+        "tamozawa-imperial-villa-memorial-park",
+        "nikko-national-park",
+        "utsunomiya-city"
+      ]
     },
     "editorialLifecycle": "published"
   },
@@ -35073,7 +35109,15 @@
     "businessHours": "09:00-17:00 (Apr-Oct), 09:00-16:00 (Nov-Mar), last entry 30 min before close",
     "openingHours": "09:00-17:00 (Apr-Oct), 09:00-16:00 (Nov-Mar), last entry 30 min before close",
     "relationships": {
-      "parentDestinationId": "nikko-city"
+      "parentDestinationId": "nikko-city",
+      "nearbyDestinationIds": [
+        "nikko-city",
+        "kegon-falls-nikko",
+        "lake-chuzenji-east-shore",
+        "senjogahara-boardwalk-akanuma",
+        "ryuzu-falls",
+        "tamozawa-imperial-villa-memorial-park"
+      ]
     },
     "editorialLifecycle": "published"
   },
@@ -53425,7 +53469,7 @@
     "walkingMin": 40,
     "indoorPercent": 50,
     "recommendedVisitHours": {
-      "min": 6,
+      "min": 7,
       "max": 12
     },
     "collections": [],
@@ -53488,8 +53532,18 @@
     "businessHours": "Open access",
     "openingHours": "09:00 - 17:00",
     "relationships": {
-      "featuredDestinationIds": ["utsunomiya-oya"],
-      "nearbyDestinationIds": ["nikko-city", "kinugawa-onsen"]
+      "featuredDestinationIds": [
+        "utsunomiya-oya",
+        "kirasse-gyoza-food-hall",
+        "utsunomiya-futaarayama-shrine"
+      ],
+      "nearbyDestinationIds": [
+        "nikko-city",
+        "kinugawa-onsen",
+        "utsunomiya-oya",
+        "kirasse-gyoza-food-hall",
+        "utsunomiya-futaarayama-shrine"
+      ]
     },
     "editorialLifecycle": "published"
   },
@@ -53596,7 +53650,12 @@
     "businessHours": "09:00 - 17:00 (Daily)",
     "openingHours": "09:00 - 17:00",
     "relationships": {
-      "parentDestinationId": "utsunomiya-city"
+      "parentDestinationId": "utsunomiya-city",
+      "nearbyDestinationIds": [
+        "utsunomiya-city",
+        "kirasse-gyoza-food-hall",
+        "utsunomiya-futaarayama-shrine"
+      ]
     },
     "editorialLifecycle": "published"
   },
@@ -88424,7 +88483,10 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open daily; hours vary by season (see official site)",
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "ashikaga-city",
+      "nearbyDestinationIds": ["ashikaga-city", "ashikaga-flower-park-tochigi"]
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -94548,7 +94610,17 @@
     },
     "walkingIntensity": "low",
     "businessHours": "Open access (park; facility hours vary by season and area)",
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": [
+        "nikko-city",
+        "lake-chuzenji-east-shore",
+        "senjogahara-boardwalk-akanuma",
+        "ryuzu-falls",
+        "kegon-falls-nikko",
+        "tamozawa-imperial-villa-memorial-park",
+        "nikko-toshogu-shrine-tochigi"
+      ]
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -120474,7 +120546,14 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "medium",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "nasu-kogen-highlands",
+        "nasu-steam-onsen",
+        "nasu-animal-kingdom",
+        "nasu-stained-glass-museum"
+      ]
+    }
   },
   {
     "id": "nasu-kogen-highlands",
@@ -120565,7 +120644,14 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "high",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "nasu",
+        "nasu-steam-onsen",
+        "nasu-animal-kingdom",
+        "nasu-stained-glass-museum"
+      ]
+    }
   },
   {
     "id": "nasu-steam-onsen",
@@ -120657,7 +120743,15 @@
     },
     "walkingIntensity": "medium",
     "businessHours": "Public bathhouse open daily; hours vary by facility",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "nasu",
+        "nasu-kogen-highlands",
+        "nasu-animal-kingdom",
+        "nasu-stained-glass-museum",
+        "kinugawa-onsen"
+      ]
+    }
   },
   {
     "id": "kumano-kodo",
@@ -132114,6 +132208,1345 @@
         "misasa-onsen",
         "kurayoshi",
         "mizuki-shigeru-road"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "lake-chuzenji-east-shore",
+    "name": "Lake Chuzenji east shore",
+    "nameJa": "中禅寺湖 東岸",
+    "kind": "lake",
+    "role": "poi",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Tochigi:nikko",
+    "aliases": [
+      "中禅寺湖 東岸",
+      "中禅寺湖東岸",
+      "ちゅうぜんじこ ひがしぎし",
+      "Lake Chuzenji East Shore",
+      "Lake Chuzenji east shore",
+      "Chuzenji Lake east shore",
+      "Lake Chuzenji",
+      "中禅寺湖"
+    ],
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "categories": ["Nature", "Lake", "Scenery", "Photography"],
+    "tags": [
+      "Lake Chuzenji east shore",
+      "中禅寺湖 東岸",
+      "Lake Chuzenji",
+      "中禅寺湖",
+      "Chuzenji Onsen",
+      "中禅寺温泉",
+      "Mount Nantai",
+      "男体山",
+      "Nikko",
+      "日光",
+      "Tochigi",
+      "栃木",
+      "Lakeside Walk",
+      "湖畔散策",
+      "Autumn Foliage",
+      "紅葉",
+      "Scenery",
+      "風景"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Mount_nantai_and_lake_chuzenji.jpg/1280px-Mount_nantai_and_lake_chuzenji.jpg",
+    "heroImageSubject": {
+      "en": "Lake Chuzenji and Mount Nantai from the lakeside",
+      "ja": "湖畔から望む中禅寺湖と男体山"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Mount_nantai_and_lake_chuzenji.jpg/1280px-Mount_nantai_and_lake_chuzenji.jpg",
+    "description": "The open east-shore lakeside of Lake Chuzenji in Oku-Nikko, reached on foot from Chuzenji Onsen and visited as a distinct lakeside walk rather than as Kegon Falls or the whole national park.",
+    "highlights": [
+      "East-shore lakeside walk and open views across Lake Chuzenji toward Mount Nantai",
+      "Free public shoreline with no admission ticket; sightseeing boats, embassy villa parks and the Kegon Falls elevator are separate paid options",
+      "Early-summer rhododendron and autumn foliage are the scenic peaks, while winter snow and Irohazaka road conditions need checking"
+    ],
+    "coordinates": {
+      "lat": 36.735307,
+      "lng": 139.481821
+    },
+    "officialWebsite": "https://www.nikko-kankou.org/spot/12",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 8.8,
+      "autumn": 9.3,
+      "winter": 7.6
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Open lakeside walkable from spring through autumn, with early-summer rhododendron and autumn foliage the official scenic peaks; winter is cold with snow and road cautions."
+    },
+    "bestMonths": [4, 5, 6, 7, 8, 9, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 45,
+    "indoorPercent": 0,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.7,
+      "couple": 8.8,
+      "summer": 8.6,
+      "winter": 7.8,
+      "rain": 6.5,
+      "food": 7.5,
+      "photography": 9.4,
+      "relaxation": 8.8,
+      "value": 9,
+      "uniqueness": 8.6,
+      "family": 7.8,
+      "nature": 9,
+      "walkability": 8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Nikko City tourism presents Lake Chuzenji as an open lake with free public lakeside viewing and no admission ticket. Sightseeing boats, the British and Italian Embassy Villa Memorial Parks (seasonal April–November, ordinary adult ¥300 each or ¥450 combined, closed December–March), the Kegon Falls elevator and parking are separate paid facilities. Nearby prefectural lakeside parking costs ¥500 per entry or ¥1,000 for the common Oku-Nikko one-day pass (15 minutes free; day changes at 04:00). The lakeshore itself therefore has no single admission product.",
+      "sourceUrls": [
+        "https://www.nikko-kankou.org/spot/12",
+        "https://www.pref.tochigi.lg.jp/d04/parkinglot.html",
+        "https://www.nikko-kankou.org/spot/1115",
+        "https://www.nikko-kankou.org/spot/117"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Prefectural lakeside parking (Kohankan Nos. 1–2, Kegon Falls Nos. 1–2 and other Oku-Nikko lots): ¥500 per entry or ¥1,000 common one-day pass; 15 minutes free; day changes at 04:00",
+          "price": 500,
+          "sourceUrl": "https://www.pref.tochigi.lg.jp/d04/parkinglot.html"
+        },
+        {
+          "name": "British Embassy Villa Memorial Park (April–November; closed December–March): ordinary adult ¥300",
+          "price": 300,
+          "sourceUrl": "https://www.nikko-kankou.org/spot/1115"
+        },
+        {
+          "name": "Italian Embassy Villa Memorial Park (April–November; closed December–March): ordinary adult ¥300; British/Italian combined ticket ¥450",
+          "price": 300,
+          "sourceUrl": "https://www.nikko-kankou.org/spot/117"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Nikko City tourism's Lake Chuzenji page lists buses from JR Nikko Station or Tobu Nikko Station toward Chuzenji Onsen taking about 50 minutes to the Chuzenji Onsen stop, then about 5 minutes on foot to the lakeside; by car it is about 20 minutes from Kiyotaki IC. The reviewed official tourism and prefecture pages do not publish a numeric ordinary bus fare, so local transport cost is unavailable rather than estimated. Nearby paid prefectural parking is separate."
+    },
+    "walkingIntensity": "medium",
+    "comfort": {
+      "heatTolerance": 6,
+      "rainFriendly": 4,
+      "walkingIntensity": 3
+    },
+    "openingHours": "Open to walk along the public lakeside at any time; no gate or fixed hours. Sightseeing boats, embassy villa parks and other facilities keep separate seasonal hours.",
+    "relationships": {
+      "parentDestinationId": "nikko-city",
+      "nearbyDestinationIds": [
+        "nikko-city",
+        "kegon-falls-nikko",
+        "ryuzu-falls",
+        "senjogahara-boardwalk-akanuma",
+        "tamozawa-imperial-villa-memorial-park",
+        "nikko-toshogu-shrine-tochigi",
+        "nikko-national-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "senjogahara-boardwalk-akanuma",
+    "name": "Senjogahara boardwalk from Akanuma",
+    "nameJa": "戦場ヶ原 赤沼入口",
+    "kind": "nature",
+    "role": "poi",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Tochigi:nikko",
+    "aliases": [
+      "戦場ヶ原 赤沼入口",
+      "戦場ヶ原赤沼入口",
+      "戦場ヶ原",
+      "赤沼",
+      "赤沼自然情報センター",
+      "あかぬま",
+      "せんじょうがはら",
+      "Senjogahara Boardwalk",
+      "Senjogahara boardwalk from Akanuma",
+      "Senjogahara",
+      "Akanuma trailhead",
+      "Akanuma Nature Information Center"
+    ],
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "categories": ["Nature", "Hiking", "Wetland", "Birdwatching", "Outdoors"],
+    "tags": [
+      "Senjogahara boardwalk from Akanuma",
+      "戦場ヶ原 赤沼入口",
+      "Senjogahara",
+      "戦場ヶ原",
+      "Akanuma",
+      "赤沼",
+      "Nikko",
+      "日光",
+      "Tochigi",
+      "栃木",
+      "Wetland",
+      "湿原",
+      "Boardwalk",
+      "木道",
+      "Hiking",
+      "ハイキング",
+      "Birdwatching",
+      "バードウォッチング",
+      "Autumn Foliage",
+      "紅葉",
+      "Ramsar Site",
+      "ラムサール条約"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Senjogahara_Marsh_%40_Nikko_%289821603235%29.jpg/1280px-Senjogahara_Marsh_%40_Nikko_%289821603235%29.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Senjogahara_Marsh_%40_Nikko_%289821603235%29.jpg/1280px-Senjogahara_Marsh_%40_Nikko_%289821603235%29.jpg",
+    "description": "A flat boardwalk and nature-study loop into the roughly 400-hectare Senjogahara wetland from the Akanuma trailhead and bus stop in Oku-Nikko, at about 1,400 metres elevation.",
+    "highlights": [
+      "Boardwalk and nature-study path through the Ramsar-designated Senjogahara marsh from Akanuma",
+      "Free open wetland with paid prefectural Akanuma parking and seasonal low-pollution bus kept as separate costs",
+      "Summer flowers and late-September grass autumn colours are the seasonal peaks, with snow and cold weather cautions in winter"
+    ],
+    "coordinates": {
+      "lat": 36.769392,
+      "lng": 139.453134
+    },
+    "officialWebsite": "https://www.nikko-kankou.org/spot/10",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8,
+      "summer": 8.8,
+      "autumn": 9.2,
+      "winter": 5.5
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Official seasonal highlights are summer flowers from mid-June to early August and grass autumn colours from late September to early October; winter snow and spring thaw limit comfortable walking."
+    },
+    "bestMonths": [6, 7, 8, 9, 10],
+    "bestSeason": "Summer & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 120,
+    "indoorPercent": 0,
+    "recommendedVisitHours": {
+      "min": 2,
+      "max": 3
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.8,
+      "couple": 8.6,
+      "summer": 8.9,
+      "winter": 6.2,
+      "rain": 5,
+      "food": 6.2,
+      "photography": 9.2,
+      "relaxation": 8.8,
+      "value": 9.2,
+      "uniqueness": 8.7,
+      "family": 7.8,
+      "nature": 9.5,
+      "walkability": 8.4
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Nikko City tourism presents the Senjogahara wetland and its boardwalk/nature-study paths as an open area with no admission ticket, and lists the Akanuma Nature Information Center as free. Prefectural Akanuma parking costs ¥500 per entry or ¥1,000 for the common Oku-Nikko one-day pass (15 minutes free; day changes at 04:00), and the seasonal low-pollution bus costs ¥500 adult one way. Guided tours and bus fares are separate paid choices, so the wetland itself has no single admission product.",
+      "sourceUrls": [
+        "https://www.nikko-kankou.org/spot/10",
+        "https://www.nikko-kankou.org/spot/832",
+        "https://www.nikko-kankou.org/spot/833",
+        "https://www.pref.tochigi.lg.jp/d04/parkinglot.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Prefectural Akanuma parking: ¥500 per entry or ¥1,000 common Oku-Nikko one-day pass; 15 minutes free; day changes at 04:00",
+          "price": 500,
+          "sourceUrl": "https://www.pref.tochigi.lg.jp/d04/parkinglot.html"
+        },
+        {
+          "name": "Oku-Nikko low-pollution bus (late April–late November; 2026 service from April 25): adult ¥500 one way",
+          "price": 500,
+          "sourceUrl": "https://www.nikko-kankou.org/spot/833"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Nikko City tourism says the Akanuma stop is about 67–70 minutes by bus from JR Nikko or Tobu Nikko Station on the Yumoto Onsen service, with the Akanuma trailhead immediately at the stop (Sanbonmatsu is about 68–70 minutes and Yutaki about 75 minutes plus a 5-minute walk). By car it is about 35–40 minutes from Kiyotaki IC. The reviewed official tourism and prefecture pages do not publish a numeric ordinary bus fare, so local transport cost is unavailable rather than estimated. The low-pollution bus (late April–late November) is a separate ¥500 adult one-way service, and paid prefectural parking is available at Akanuma."
+    },
+    "walkingIntensity": "medium",
+    "comfort": {
+      "heatTolerance": 5,
+      "rainFriendly": 3,
+      "walkingIntensity": 4
+    },
+    "openingHours": "Boardwalk and wetland trails are open to walk year-round without a gate; winter snow and ice require suitable gear. Akanuma Nature Information Center is open late April–November 30: rest space 08:00–last bus arrival and exhibition space 09:00–last bus arrival; closed Mondays in April (next day if a holiday), open daily May–November, closed in winter.",
+    "relationships": {
+      "parentDestinationId": "nikko-city",
+      "nearbyDestinationIds": [
+        "nikko-city",
+        "ryuzu-falls",
+        "lake-chuzenji-east-shore",
+        "kegon-falls-nikko",
+        "nikko-national-park",
+        "nikko-toshogu-shrine-tochigi",
+        "tamozawa-imperial-villa-memorial-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "ryuzu-falls",
+    "name": "Ryuzu Falls",
+    "nameJa": "竜頭ノ滝",
+    "kind": "waterfall",
+    "role": "poi",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Tochigi:nikko",
+    "aliases": [
+      "竜頭ノ滝",
+      "竜頭の滝",
+      "竜頭滝",
+      "りゅうずのたき",
+      "Ryuzu Falls",
+      "Ryūzu Falls",
+      "Ryuzu no Taki",
+      "Ryuzu-no-Taki"
+    ],
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "categories": ["Nature", "Waterfall", "Scenery", "Photography", "Hiking"],
+    "tags": [
+      "Ryuzu Falls",
+      "竜頭ノ滝",
+      "竜頭の滝",
+      "Ryuzu no Taki",
+      "Nikko",
+      "日光",
+      "Tochigi",
+      "栃木",
+      "Oku-Nikko",
+      "奥日光",
+      "Waterfall",
+      "滝",
+      "Scenery",
+      "風景",
+      "Autumn Foliage",
+      "紅葉",
+      "Rhododendron",
+      "ツツジ",
+      "Ryuzu-no-Chaya",
+      "龍頭之茶屋"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Ryuzu_no_taki_a.jpg/1280px-Ryuzu_no_taki_a.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Ryuzu_no_taki_a.jpg/1280px-Ryuzu_no_taki_a.jpg",
+    "description": "A 210-metre-long cascade in Oku-Nikko where the Yukawa River splits around a central rock likened to a dragon's head, with free viewing paths beside the road to Yumoto Onsen.",
+    "highlights": [
+      "A 210-metre-long, roughly 10-metre-wide cascade known as one of Oku-Nikko's three famous waterfalls",
+      "Free to view from the observation deck and walking paths; the adjacent teahouse is a separate paid stop",
+      "Best in rhododendron season from May to June and during the early autumn foliage from late September"
+    ],
+    "coordinates": {
+      "lat": 36.759009,
+      "lng": 139.45133
+    },
+    "officialWebsite": "https://www.nikko-kankou.org/spot/6",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.4,
+      "summer": 8.2,
+      "autumn": 9.4,
+      "winter": 6.6
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Rhododendron peaks in May–June and autumn foliage starts in late September; winter ice and snow make walking more demanding."
+    },
+    "bestMonths": [5, 6, 9, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 30,
+    "indoorPercent": 0,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.8,
+      "couple": 8.8,
+      "summer": 8.2,
+      "winter": 9,
+      "rain": 6.5,
+      "food": 7,
+      "photography": 9.3,
+      "relaxation": 8.4,
+      "value": 9.3,
+      "uniqueness": 8.5,
+      "family": 8.2,
+      "nature": 9.2,
+      "walkability": 8.2
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Nikko City tourism presents Ryuzu Falls viewing as free, with no admission ticket for the observation deck and walking paths. Official tourism lists the Ryuzu Falls upper, middle and lower parking lots as free (no parking charge), while the adjacent Ryuzu-no-Chaya teahouse meals and snacks (for example ozoni ¥700, Shimui ¥450) and bus fares are separate paid choices. The falls itself therefore has no single admission product.",
+      "sourceUrls": [
+        "https://www.nikko-kankou.org/spot/6",
+        "https://www.nikko-kankou.org/spot/691"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Ryuzu-no-Chaya teahouse meals/snacks (e.g. ozoni ¥700, Shimui ¥450); seasonal hours and irregular closures December–April",
+          "price": 700,
+          "sourceUrl": "https://www.nikko-kankou.org/spot/691"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Nikko City tourism lists buses from JR Nikko Station or Tobu Nikko Station toward Yumoto Onsen taking about 65 minutes to the Ryuzu-no-taki stop, about 2 minutes on foot from the falls; by car it is about 30 minutes from Kiyotaki IC. The reviewed official tourism pages do not publish a numeric ordinary bus fare, so local transport cost is unavailable rather than estimated. Parking at the Ryuzu Falls lots is free, and paths or roads may be icy in winter."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 5,
+      "rainFriendly": 4,
+      "walkingIntensity": 3
+    },
+    "openingHours": "Open to view at any time; no gate or admission. Ryuzu-no-Chaya teahouse: May–November 09:00–17:00, December–April 10:00–16:00, with irregular closures in December–April. Paths may be icy or slippery in winter and after rain.",
+    "relationships": {
+      "parentDestinationId": "nikko-city",
+      "nearbyDestinationIds": [
+        "nikko-city",
+        "senjogahara-boardwalk-akanuma",
+        "lake-chuzenji-east-shore",
+        "kegon-falls-nikko",
+        "nikko-national-park",
+        "nikko-toshogu-shrine-tochigi",
+        "tamozawa-imperial-villa-memorial-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "kirasse-gyoza-food-hall",
+    "name": "Kirasse Gyoza Food Hall",
+    "nameJa": "来らっせ 本店",
+    "kind": "market",
+    "role": "poi",
+    "importance": "notable",
+    "placeType": "destination",
+    "municipalityId": "Tochigi:utsunomiya",
+    "aliases": [
+      "来らっせ 本店",
+      "来らっせ本店",
+      "来らっせ",
+      "きらっせ ほんてん",
+      "きらっせ",
+      "Kirasse Gyoza Food Hall",
+      "Kirasse Honten",
+      "Kirasse",
+      "Utsunomiya Gyoza Kirasse"
+    ],
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "categories": ["Food", "Market", "Gyoza", "Family"],
+    "tags": [
+      "Kirasse Gyoza Food Hall",
+      "来らっせ 本店",
+      "来らっせ",
+      "宇都宮餃子",
+      "Utsunomiya Gyoza",
+      "Gyoza",
+      "餃子",
+      "Utsunomiya",
+      "宇都宮",
+      "Tochigi",
+      "栃木",
+      "Food Hall",
+      "フードホール",
+      "Local Food",
+      "ご当地グルメ",
+      "Indoor",
+      "屋内"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Gy%C5%8Dza_001.jpg/1280px-Gy%C5%8Dza_001.jpg",
+    "heroImageSubject": {
+      "en": "Yaki-gyoza in Utsunomiya",
+      "ja": "宇都宮の焼き餃子"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Gy%C5%8Dza_001.jpg/1280px-Gy%C5%8Dza_001.jpg",
+    "description": "A basement food hall run by the Utsunomiya Gyoza Association in central Utsunomiya, combining five permanent gyoza shops, a rotating daily shop and a souvenir counter.",
+    "highlights": [
+      "Five permanent gyoza shops from well-known Utsunomiya restaurants, including Utsunomiya Minmin, Menmen, Kouran, Ryumon and Satsuki",
+      "Daily-changing shop serving around 30 gyoza varieties, including mixed plates for tasting several shops at once",
+      "Souvenir corner for frozen raw gyoza and gyoza goods; no entry fee, with individual meals and purchases separate"
+    ],
+    "coordinates": {
+      "lat": 36.560771,
+      "lng": 139.885246
+    },
+    "officialWebsite": "https://www.gyozakai.com/kirasse/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.4,
+      "summer": 8.4,
+      "autumn": 8.6,
+      "winter": 8.6
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor basement food hall open year-round; weather has little effect on the visit, though meal-time queues vary."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 15,
+    "indoorPercent": 100,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.5,
+      "couple": 8.2,
+      "summer": 8.4,
+      "winter": 8.6,
+      "rain": 8.8,
+      "food": 9.6,
+      "photography": 8.2,
+      "relaxation": 8,
+      "value": 8.8,
+      "uniqueness": 8.6,
+      "family": 8.8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 6.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "no_single_admission_product",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Kirasse is a food hall with no entry ticket: Utsunomiya Gyoza Association presents the permanent shops, daily shop and souvenir corner as individually priced food and shopping choices. No single general admission product applies; meals, takeout and souvenirs are paid separately.",
+      "sourceUrls": [
+        "https://www.gyozakai.com/kirasse/",
+        "https://www.utsunomiya-cvb.org/spot/detail_10017.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "The official Utsunomiya Convention & Visitors Bureau page lists public-transport access to Kirasse as about 10 minutes on foot from JR Utsunomiya Station; the food hall is on the basement floor of MEGA Don Quijote LaPark Utsunomiya at 2-3-12 Baba-dori.",
+      "walkingMinutes": 10,
+      "sourceUrls": [
+        "https://www.utsunomiya-cvb.org/spot/detail_10017.html",
+        "https://www.gyozakai.com/kirasse/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 9,
+      "rainFriendly": 9,
+      "walkingIntensity": 2
+    },
+    "openingHours": "Permanent shops: Mon–Fri 11:00–20:30 (last order 20:00), Sat/Sun/holidays 11:00–21:00 (last order 20:30); daily-changing shop: 11:00–21:00 (last order 20:30); souvenir corner: 10:00–21:00. Listed as open year-round, but individual shops may keep their own closure days (the operator notes Utsunomiya Minmin is closed Thursdays in its November notice) and temporary closures or shortened hours are posted.",
+    "relationships": {
+      "parentDestinationId": "utsunomiya-city",
+      "nearbyDestinationIds": [
+        "utsunomiya-city",
+        "utsunomiya-oya",
+        "utsunomiya-futaarayama-shrine"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "utsunomiya-futaarayama-shrine",
+    "name": "Utsunomiya Futaarayama Shrine",
+    "nameJa": "宇都宮二荒山神社",
+    "kind": "shrine",
+    "role": "poi",
+    "importance": "notable",
+    "placeType": "destination",
+    "municipalityId": "Tochigi:utsunomiya",
+    "aliases": [
+      "宇都宮二荒山神社",
+      "二荒山神社（宇都宮）",
+      "二荒山神社",
+      "ふたあらやまじんじゃ",
+      "うつのみやふたあらやまじんじゃ",
+      "ふたあらさん",
+      "Futaarayama Shrine",
+      "Utsunomiya Futaarayama Shrine",
+      "Utsunomiya Futaarayama Jinja",
+      "Futara-san"
+    ],
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "categories": ["Shrine", "History", "Culture", "City"],
+    "tags": [
+      "Utsunomiya Futaarayama Shrine",
+      "宇都宮二荒山神社",
+      "Futaarayama Shrine",
+      "二荒山神社",
+      "Futara-san",
+      "ふたあらさん",
+      "Utsunomiya",
+      "宇都宮",
+      "Tochigi",
+      "栃木",
+      "Shrine",
+      "神社",
+      "Ichinomiya",
+      "一之宮",
+      "History",
+      "歴史",
+      "Gyoza Omikuji",
+      "餃子おみくじ"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/%E5%AE%87%E9%83%BD%E5%AE%AE%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE_%E6%8B%9D%E6%AE%BF.JPG/1280px-%E5%AE%87%E9%83%BD%E5%AE%AE%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE_%E6%8B%9D%E6%AE%BF.JPG",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/%E5%AE%87%E9%83%BD%E5%AE%AE%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE_%E6%8B%9D%E6%AE%BF.JPG/1280px-%E5%AE%87%E9%83%BD%E5%AE%AE%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE_%E6%8B%9D%E6%AE%BF.JPG",
+    "description": "A historic Shinto shrine on Usagamine hill in central Utsunomiya, the former Ichinomiya of Shimotsuke Province and the spiritual centre around which the shrine town grew.",
+    "highlights": [
+      "Free shrine grounds with the main hall, 12 auxiliary shrines, stone steps and a wooded hilltop setting above the city",
+      "Historic Ichinomiya of Shimotsuke enshrining Toyokiirihiko no Mikoto, Omononushi no Mikoto and Kotoshironushi no Mikoto",
+      "Optional paid goshuin stamp, prayers and parking are separate from the free act of worship"
+    ],
+    "coordinates": {
+      "lat": 36.562652,
+      "lng": 139.885793
+    },
+    "officialWebsite": "https://futaarayamajinja.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.6,
+      "summer": 8,
+      "autumn": 8.8,
+      "winter": 8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Wooded city shrine pleasant in spring and autumn; summer is humid, winter can be cold and New Year draws large crowds."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 45,
+    "indoorPercent": 5,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.4,
+      "couple": 8.5,
+      "summer": 8,
+      "winter": 8.2,
+      "rain": 6.8,
+      "food": 7.6,
+      "photography": 8.4,
+      "relaxation": 8.5,
+      "value": 9.2,
+      "uniqueness": 8.3,
+      "family": 8,
+      "historyAndCulture": 8.9,
+      "walkability": 7.5
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 6.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "The shrine grounds are open to worship free of charge with no admission ticket. Optional paid items are separate: goshuin shrine stamps are ¥500 at the shrine office; individual prayer offerings start at ¥7,000 after the April 1, 2026 revision (prayer reception 08:30–15:50); on-site parking is ¥300 per 60 minutes or ¥1,500 maximum per 12 hours, with two hours free for worshippers booking a prayer. The shrine itself therefore has no single admission product.",
+      "sourceUrls": [
+        "https://futaarayamajinja.jp/kitou/",
+        "https://futaarayamajinja.jp/oshirase/20260331/",
+        "https://futaarayamajinja.jp/access/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Goshuin shrine stamp at the shrine office: ¥500",
+          "price": 500,
+          "sourceUrl": "https://futaarayamajinja.jp/kitou/"
+        },
+        {
+          "name": "Individual prayer offering (初穂料): from ¥7,000 after the April 1, 2026 revision; prayer reception 08:30–15:50",
+          "price": 7000,
+          "sourceUrl": "https://futaarayamajinja.jp/oshirase/20260331/"
+        },
+        {
+          "name": "On-site parking: ¥300 per 60 minutes, maximum ¥1,500 per 12 hours; two hours free for prayer visitors",
+          "price": 300,
+          "sourceUrl": "https://futaarayamajinja.jp/access/"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "The shrine's official access page lists Tobu Utsunomiya Station about 15 minutes on foot and JR Utsunomiya Station west exit about 20 minutes on foot or about 5 minutes by bus; Utsunomiya tourism also lists JR Utsunomiya Station bus access of about 5 minutes.",
+      "walkingMinutes": 15,
+      "sourceUrls": [
+        "https://futaarayamajinja.jp/access/",
+        "https://www.utsunomiya-cvb.org/spot/detail_10002.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "medium",
+    "comfort": {
+      "heatTolerance": 5,
+      "rainFriendly": 2,
+      "walkingIntensity": 3
+    },
+    "openingHours": "Grounds open 06:00–18:00 daily; shrine office and amulet counter 09:00–16:00. Prayer reception 08:30–15:50, with prayers from 09:00 every 30 minutes and the last at 16:00; hours may change for festivals and New Year, so check official notices.",
+    "relationships": {
+      "parentDestinationId": "utsunomiya-city",
+      "nearbyDestinationIds": [
+        "utsunomiya-city",
+        "utsunomiya-oya",
+        "kirasse-gyoza-food-hall"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "nasu-animal-kingdom",
+    "name": "Nasu Animal Kingdom",
+    "nameJa": "那須どうぶつ王国",
+    "kind": "zoo",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Tochigi:nasu",
+    "aliases": [
+      "那須どうぶつ王国",
+      "なすどうぶつおうこく",
+      "Nasu Animal Kingdom",
+      "Nasu Dobutsu Okoku",
+      "Nasu Kingdom"
+    ],
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "categories": ["Zoo", "Family", "Animals", "Nature"],
+    "tags": [
+      "Nasu Animal Kingdom",
+      "那須どうぶつ王国",
+      "Nasu",
+      "那須",
+      "Nasu Town",
+      "那須町",
+      "Tochigi",
+      "栃木",
+      "Zoo",
+      "動物園",
+      "Family",
+      "家族",
+      "Animals",
+      "動物",
+      "Manul",
+      "マヌルネコ",
+      "Capybara",
+      "カピバラ",
+      "Penguin",
+      "ペンギン",
+      "Winter",
+      "冬"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/JP-09_Nasu_Animal_Kingdom.jpg/1280px-JP-09_Nasu_Animal_Kingdom.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/JP-09_Nasu_Animal_Kingdom.jpg/1280px-JP-09_Nasu_Animal_Kingdom.jpg",
+    "description": "A family animal park in northern Nasu Town with an indoor Kingdom Town arcade and an outdoor Kingdom Farm, home to capybaras, penguins, manul cats and hundreds of other animals; the farm area closes in winter.",
+    "highlights": [
+      "Two park areas: the indoor-leaning Kingdom Town with WET LAND, Penguin Village, manul cats and capybara forest, and the outdoor Kingdom Farm",
+      "Ordinary adult admission is ¥2,900 in regular periods and ¥2,000 during winter operations, with a separate ¥1,000 car parking fee",
+      "Free reservation-only shuttle from Nasushiobara Station, with two round trips a day in winter; farm area closed December 18–March 15"
+    ],
+    "coordinates": {
+      "lat": 37.131104,
+      "lng": 140.037369
+    },
+    "officialWebsite": "https://nasu-oukoku.com/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.6,
+      "summer": 8.4,
+      "autumn": 8.8,
+      "winter": 7.4
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Open year-round, but the outdoor farm closes and hours shorten from December 18 to March 15; spring and autumn make the farm most comfortable."
+    },
+    "bestMonths": [3, 4, 5, 6, 9, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 180,
+    "indoorPercent": 50,
+    "recommendedVisitHours": {
+      "min": 3,
+      "max": 5
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.7,
+      "couple": 8,
+      "summer": 8.6,
+      "winter": 7.8,
+      "rain": 7.6,
+      "food": 7.6,
+      "photography": 8.8,
+      "relaxation": 8,
+      "value": 8.2,
+      "uniqueness": 8.8,
+      "family": 9.6,
+      "walkability": 7.8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "seasonal_pricing",
+      "cost": {
+        "kind": "bounded",
+        "min": 2000,
+        "max": 2900
+      },
+      "scope": "general_entry",
+      "basis": "Official fee page lists ordinary adult (junior high school and older) admission at ¥2,900 in regular periods and ¥2,000 in winter periods (winter operations December 18, 2026–March 15, 2027); children aged 3 to elementary school are ¥1,300 regular or ¥1,000 winter, under 3 free. The official price revision notice records the regular adult rate rising from ¥2,600 to ¥2,900 on March 13, 2026 while winter stayed at ¥2,000. The bounded ¥2,000–2,900 range covers the two published seasonal rates; the ¥3,900 regular combination ticket with a ¥1,200 on-site voucher, annual pass, group and disability rates, birthday free entry, feed experiences and parking are separate. Reviewed monthly while winter pricing is active.",
+      "sourceUrls": [
+        "https://nasu-oukoku.com/?p=1122",
+        "https://nasu-oukoku.com/?p=13488",
+        "https://nasu-oukoku.com/?p=7422"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 1
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "other",
+      "detail": "Official access pages direct train arrivals to Nasushiobara, Shin-Shirakawa or Kuroiso stations and give road times only (Nasushiobara about 50 minutes, Shin-Shirakawa about 30 minutes, Kuroiso about 35 minutes by car); no ordinary route-bus or taxi fare is published. A free reservation-only shuttle runs from Nasushiobara Station west exit rotary stop 2 (normally one round trip a day; two round trips during winter December 18, 2026–March 15, 2027; reserve by 17:00 the previous day, 16:00 in winter), so required local transport cannot be represented as a single verified public fare and remains unavailable."
+    },
+    "walkingIntensity": "medium",
+    "comfort": {
+      "heatTolerance": 6,
+      "rainFriendly": 7,
+      "walkingIntensity": 4
+    },
+    "openingHours": "Hours vary by date and season; check the official calendar. Regular period (for example November 26–December 17, 2026): weekdays 10:00–16:30, weekends and holidays 09:00–17:00, with posted closure days including Wednesdays and December 14–17, 2026 maintenance closures. Winter operations (December 18, 2026–March 15, 2027): 10:00–16:00, generally closed Tuesday–Thursday except posted special opening days; the farm area closes in winter and outdoor animal displays end at 15:30.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "nasu",
+        "nasu-kogen-highlands",
+        "nasu-steam-onsen",
+        "nasu-stained-glass-museum"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "nasu-stained-glass-museum",
+    "name": "Nasu Stained Glass Museum",
+    "nameJa": "那須ステンドグラス美術館",
+    "kind": "museum",
+    "role": "standalone",
+    "importance": "notable",
+    "placeType": "destination",
+    "municipalityId": "Tochigi:nasu",
+    "aliases": [
+      "那須ステンドグラス美術館",
+      "なすすてんどぐらすびじゅつかん",
+      "Nasu Stained Glass Museum",
+      "Nasu Stainedglass Museum",
+      "SGM Nasu"
+    ],
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "categories": ["Art", "Museum", "Architecture", "Family"],
+    "tags": [
+      "Nasu Stained Glass Museum",
+      "那須ステンドグラス美術館",
+      "Nasu",
+      "那須",
+      "Nasu Town",
+      "那須町",
+      "Tochigi",
+      "栃木",
+      "Stained Glass",
+      "ステンドグラス",
+      "Museum",
+      "美術館",
+      "Art",
+      "アート",
+      "Antique",
+      "アンティーク",
+      "Pipe Organ",
+      "パイプオルガン",
+      "Music Box",
+      "オルゴール",
+      "English Garden",
+      "イングリッシュガーデン"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/190725_Nasu_Stained_Glass_Museum_Nasu_Tochigi_pref_Japan02s3.jpg/1280px-190725_Nasu_Stained_Glass_Museum_Nasu_Tochigi_pref_Japan02s3.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/190725_Nasu_Stained_Glass_Museum_Nasu_Tochigi_pref_Japan02s3.jpg/1280px-190725_Nasu_Stained_Glass_Museum_Nasu_Tochigi_pref_Japan02s3.jpg",
+    "description": "An art museum in Nasu Town built in the style of an English Cotswolds manor house, displaying mainly 1800s antique stained glass with daily pipe-organ and music-box performances.",
+    "highlights": [
+      "St Raphael Chapel lined with stained glass and other antique windows set in a honey-coloured limestone manor-house building",
+      "Daily antique pipe-organ and music-box performances included with admission, plus weekend concerts and an English garden",
+      "Ordinary adult admission ¥1,600; separate stained-glass and sandblasting classes, shops and a dated official-site coupon"
+    ],
+    "coordinates": {
+      "lat": 37.065746,
+      "lng": 140.024429
+    },
+    "officialWebsite": "https://sgm-nasu.com/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.6,
+      "summer": 8.4,
+      "autumn": 9,
+      "winter": 7.8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor museum and garden open year-round except Wednesdays; spring and autumn are the most comfortable for the garden, while the interior remains a wet-weather option."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year",
+    "weatherDependence": "low",
+    "walkingMin": 45,
+    "indoorPercent": 80,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.6,
+      "couple": 8.9,
+      "summer": 8.4,
+      "winter": 8,
+      "rain": 8.5,
+      "food": 7.2,
+      "photography": 9.2,
+      "relaxation": 8.6,
+      "value": 8.2,
+      "uniqueness": 8.8,
+      "family": 8.2,
+      "historyAndCulture": 8.6
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 6.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "reasonCode": "optional_paid_experiences_only",
+      "cost": {
+        "kind": "bounded",
+        "min": 1600,
+        "max": 1600
+      },
+      "scope": "general_entry",
+      "basis": "Official access and FAQ pages list ordinary adult admission at ¥1,600 (tax included), junior high/high school ¥1,000, elementary school ¥500, preschool free and a ¥800 disability discount with certificate. The official-site-limited adult ¥100 discount coupon is valid through the end of January 2027 and advance tickets are separate; stained-glass classes (from ¥1,700), sandblasting (from ¥2,300), shops, concerts and weddings are also separate. Ordinary adult museum admission is the verified paid general-entry fact.",
+      "sourceUrls": [
+        "https://sgm-nasu.com/access/",
+        "https://sgm-nasu.com/faq/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "The museum's official access page says route buses from Nasushiobara Station toward Nasu Yumoto Onsen take about 33 minutes to the Moroko-zaka stop and buses from Kuroiso Station take about 18 minutes, followed by about 16 minutes on foot to the museum. By car or taxi it is about 18 minutes from Kuroiso Station, 30 minutes from Nasushiobara Station and 10 minutes from Nasu IC. The reviewed official and tourism pages do not publish a numeric ordinary route-bus or taxi fare, so local transport cost is unavailable rather than estimated. Parking at the museum is free (bus parking requires advance reservation)."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 8,
+      "walkingIntensity": 2
+    },
+    "openingHours": "09:30–16:30 (museum and shops; experience-class reception until 15:30). Closed Wednesdays (open if Wednesday is a national holiday). Year-end 2026–27: closed December 30, closes at 15:30 on December 31 (experience reception until 14:00), opens at 10:00 on January 1. Temporary changes possible; check official notices.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "nasu",
+        "nasu-kogen-highlands",
+        "nasu-steam-onsen",
+        "nasu-animal-kingdom"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "tamozawa-imperial-villa-memorial-park",
+    "name": "Tamozawa Imperial Villa Memorial Park",
+    "nameJa": "日光田母沢御用邸記念公園",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Tochigi:nikko",
+    "aliases": [
+      "日光田母沢御用邸記念公園",
+      "にっこうたもざわごようていきねんこうえん",
+      "田母沢御用邸",
+      "たもざわごようてい",
+      "Tamozawa Imperial Villa Memorial Park",
+      "Tamozawa Imperial Villa",
+      "Tamozawa Goyotei Memorial Park",
+      "Nikko Tamozawa Imperial Villa"
+    ],
+    "prefecture": "Tochigi",
+    "region": "Kanto",
+    "categories": ["Heritage", "Museum", "History", "Architecture", "Garden"],
+    "tags": [
+      "Tamozawa Imperial Villa Memorial Park",
+      "日光田母沢御用邸記念公園",
+      "Tamozawa Imperial Villa",
+      "田母沢御用邸",
+      "Nikko",
+      "日光",
+      "Tochigi",
+      "栃木",
+      "Heritage",
+      "遺産",
+      "Museum",
+      "美術館",
+      "History",
+      "歴史",
+      "Architecture",
+      "建築",
+      "Garden",
+      "庭園",
+      "Important Cultural Property",
+      "重要文化財",
+      "Autumn Foliage",
+      "紅葉"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Tamozawa_Imperial_Villa_2018_%28002%29.jpg/1280px-Tamozawa_Imperial_Villa_2018_%28002%29.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Tamozawa_Imperial_Villa_2018_%28002%29.jpg/1280px-Tamozawa_Imperial_Villa_2018_%28002%29.jpg",
+    "description": "A preserved former imperial villa and garden in Nikko built in 1899 for Crown Prince Yoshihito (later Emperor Taisho), with 106 rooms and Japan's largest surviving wooden former imperial villa building.",
+    "highlights": [
+      "A nearly complete Meiji-era imperial villa mixing Edo, Meiji and Taisho-period buildings, now an Important Cultural Property",
+      "106 rooms and a garden that takes about an hour to see, with a 400-year-old weeping cherry and autumn foliage",
+      "Ordinary adult admission ¥600; separate tea house, special exhibitions, parking and events"
+    ],
+    "coordinates": {
+      "lat": 36.752639,
+      "lng": 139.59147
+    },
+    "officialWebsite": "https://www.park-tochigi.com/tamozawa/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.8,
+      "summer": 8.2,
+      "autumn": 9.2,
+      "winter": 7.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Spring brings the 400-year-old weeping cherry and autumn the late-October–early-November foliage; the unheated villa is cold in winter and garden paths can freeze."
+    },
+    "bestMonths": [4, 5, 6, 7, 8, 9, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 60,
+    "indoorPercent": 60,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.7,
+      "couple": 8.8,
+      "summer": 8.2,
+      "winter": 7.2,
+      "rain": 7.4,
+      "food": 7.2,
+      "photography": 8.6,
+      "relaxation": 8.4,
+      "value": 8.4,
+      "uniqueness": 9,
+      "family": 7.6,
+      "historyAndCulture": 9.4,
+      "walkability": 8.2
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "reasonCode": "optional_paid_experiences_only",
+      "cost": {
+        "kind": "bounded",
+        "min": 600,
+        "max": 600
+      },
+      "scope": "general_entry",
+      "basis": "Official park access and FAQ pages list ordinary adult admission at ¥600 (high school and older; groups of 20 or more ¥500), elementary and junior high school students ¥300 (group ¥250; school-event support discount ¥300/¥150), with free admission for disability certificate holders and, for first-class certificates, one accompanying caregiver. Special third-floor openings, events, the tea house (closed in winter), training-room use, parking (standard car ¥300 per 2 hours, large bus ¥1,500 per 2 hours, motorcycle ¥150) and audio-guide/coin-locker items are separate. The garden also requires the normal admission fee.",
+      "sourceUrls": [
+        "https://www.park-tochigi.com/tamozawa/access",
+        "https://www.park-tochigi.com/tamozawa/faq"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "The official park access page and FAQ say Tobu buses from JR Nikko or Tobu Nikko stations toward Yumoto Onsen, Chuzenji Onsen, Oku-Hosoo or Kiyotaki take about 10 minutes to the 'Nikko Tamozawa Goyotei Kinen Koen' stop, immediately beside the park; the park is about 3 km from the stations and about 3.8 km (roughly 10 minutes) by car from Nikko IC. The reviewed official park pages do not publish a numeric ordinary bus fare, so local transport cost is unavailable rather than estimated. Paid parking across Route 120 is separate (standard car ¥300 per 2 hours, large bus ¥1,500 per 2 hours)."
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 5,
+      "rainFriendly": 6,
+      "walkingIntensity": 2
+    },
+    "openingHours": "April–October 09:00–17:00 (reception until 16:00); November–March 09:00–16:30 (reception until 15:45). Closed Tuesdays (next day if Tuesday is a national holiday) and December 29–January 1; open without closing during April 10–May 9, August 13–16, October 15–November 14, and January 2–5.",
+    "relationships": {
+      "parentDestinationId": "nikko-city",
+      "nearbyDestinationIds": [
+        "nikko-city",
+        "nikko-toshogu-shrine-tochigi",
+        "kegon-falls-nikko",
+        "lake-chuzenji-east-shore",
+        "ryuzu-falls",
+        "senjogahara-boardwalk-akanuma",
+        "nikko-national-park"
       ]
     },
     "editorialLifecycle": "published"

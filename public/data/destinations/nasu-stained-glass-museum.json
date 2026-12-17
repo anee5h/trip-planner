@@ -1,0 +1,381 @@
+{
+  "id": "nasu-stained-glass-museum",
+  "name": "Nasu Stained Glass Museum",
+  "nameJa": "那須ステンドグラス美術館",
+  "aliases": [
+    "那須ステンドグラス美術館",
+    "なすすてんどぐらすびじゅつかん",
+    "Nasu Stained Glass Museum",
+    "Nasu Stainedglass Museum",
+    "SGM Nasu"
+  ],
+  "prefecture": "Tochigi",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "notable",
+  "municipalityId": "Tochigi:nasu",
+  "coordinates": {
+    "lat": 37.065746,
+    "lng": 140.024429
+  },
+  "categories": ["Art", "Museum", "Architecture", "Family"],
+  "tags": [
+    "Nasu Stained Glass Museum",
+    "那須ステンドグラス美術館",
+    "Nasu",
+    "那須",
+    "Nasu Town",
+    "那須町",
+    "Tochigi",
+    "栃木",
+    "Stained Glass",
+    "ステンドグラス",
+    "Museum",
+    "美術館",
+    "Art",
+    "アート",
+    "Antique",
+    "アンティーク",
+    "Pipe Organ",
+    "パイプオルガン",
+    "Music Box",
+    "オルゴール",
+    "English Garden",
+    "イングリッシュガーデン"
+  ],
+  "description": "An art museum in Nasu Town built in the style of an English Cotswolds manor house, displaying mainly 1800s antique stained glass with daily pipe-organ and music-box performances.",
+  "highlights": [
+    "St Raphael Chapel lined with stained glass and other antique windows set in a honey-coloured limestone manor-house building",
+    "Daily antique pipe-organ and music-box performances included with admission, plus weekend concerts and an English garden",
+    "Ordinary adult admission ¥1,600; separate stained-glass and sandblasting classes, shops and a dated official-site coupon"
+  ],
+  "notes": "Nasu Stained Glass Museum's official site describes a building modelled on an English Cotswolds manor house, built with honey-coloured limestone and displaying antique stained glass mainly from the 1800s, including the wall-wide windows of St Raphael Chapel and the St Gabriel and St Uriel chapels, a pipe organ built in 1800s Yorkshire and a German antique music box. Daily performances are included with admission: the pipe organ plays hourly at :30 from 10:30 to 15:30 plus a short 16:10 performance, and the music box plays hourly at :00 from 10:00 to 15:00 plus a short 16:00 performance; weekend concerts feature other instruments. Admission is ¥1,600 adult, ¥1,000 junior high/high school, ¥500 elementary, free for preschool children and ¥800 with a disability certificate. The official-site-limited coupon gives ¥100 off adult admission through the end of January 2027; advance tickets, group bookings and wedding use are separate. Stained-glass classes start at ¥1,700 and sandblasting at ¥2,300, with same-day first-come reception 09:30–15:30 (children under 11 need a guardian); the outside shop and classes can be used without museum admission. Hours are 09:30–16:30, closed Wednesdays (open if Wednesday is a national holiday); the year-end 2026–27 notice sets December 30 closed, December 31 closing at 15:30 (class reception until 14:00) and January 1 opening at 10:00. Route buses from Nasushiobara Station take about 33 minutes and from Kuroiso Station about 18 minutes to the Moroko-zaka stop, then about 16 minutes on foot; by car or taxi it is about 18 minutes from Kuroiso Station, 30 minutes from Nasushiobara Station and 10 minutes from Nasu IC. Parking at the museum's first to third lots is free, bus parking is free but requires advance reservation, and the building has many stairs and is not fully barrier-free (the first floor is partly accessible).",
+  "notesJa": "那須ステンドグラス美術館の公式サイトでは、英国コッツウォルズのマナーハウスを模したはちみつ色の石灰岩の建物に、1800年代中心のアンティークステンドグラスを展示し、壁一面のステンドグラスが広がるセント・ラファエル礼拝堂のほか、セント・ガブリエル礼拝堂、セント・ウリエル礼拝堂、1800年代ヨークシャー製のパイプオルガン、ドイツのアンティークオルゴールを紹介しています。パイプオルガンは10:30〜15:30の毎時30分と16:10の短い演奏、オルゴールは10:00〜15:00の毎時00分と16:00の短い演奏が入館料に含まれ、週末には別の楽器のコンサートもあります。入館料は大人1,600円、中高生1,000円、小学生500円、幼児無料、障がい者割引800円。公式サイト限定クーポンは2027年1月末まで大人100円引きで、前売り券・団体・ウエディングは別扱いです。ステンドグラス体験教室は1,700円から、サンドブラスト体験教室は2,300円からで、当日先着順の受付9:30〜15:30（11歳未満は保護者同伴）、館外ショップと体験教室は入館料なしで利用できます。営業時間は9:30〜16:30、水曜休館（祝日の場合は開館）。年末年始は2026年12月30日休館、12月31日は15:30閉館（体験教室最終受付14:00）、2027年1月1日は10:00開館と案内されています。那須塩原駅から路線バス約33分、黒磯駅から約18分の「守子坂」バス停から徒歩約16分、車・タクシーでは黒磯駅約18分、那須塩原駅約30分、那須IC約10分。第1〜第3駐車場とバス駐車場は無料（バスは事前予約制）ですが、館内は段差や階段が多くバリアフリー施設ではなく、1階の一部のみ利用可能です。",
+  "parking": "Free parking in the museum's first to third lots; bus parking is free but requires advance reservation.",
+  "parkingJa": "第1〜第3駐車場は無料。バス駐車場も無料ですが事前予約が必要です。",
+  "openingHours": "09:30–16:30 (museum and shops; experience-class reception until 15:30). Closed Wednesdays (open if Wednesday is a national holiday). Year-end 2026–27: closed December 30, closes at 15:30 on December 31 (experience reception until 14:00), opens at 10:00 on January 1. Temporary changes possible; check official notices.",
+  "openingHoursJa": "9:30〜16:30（美術館・ショップ、体験教室受付は15:30まで）。水曜休館（祝日の場合は開館）。2026〜27年の年末年始は12月30日休館、12月31日は15:30閉館（体験教室受付14:00まで）、1月1日は10:00開館です。臨時変更があるため公式のお知らせを確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://sgm-nasu.com/access/"
+  },
+  "content": {
+    "en": {
+      "name": "Nasu Stained Glass Museum",
+      "description": "An art museum in Nasu Town built in the style of an English Cotswolds manor house, displaying mainly 1800s antique stained glass with daily pipe-organ and music-box performances.",
+      "highlights": [
+        "St Raphael Chapel lined with stained glass and other antique windows set in a honey-coloured limestone manor-house building",
+        "Daily antique pipe-organ and music-box performances included with admission, plus weekend concerts and an English garden",
+        "Ordinary adult admission ¥1,600; separate stained-glass and sandblasting classes, shops and a dated official-site coupon"
+      ],
+      "notes": "Nasu Stained Glass Museum's official site describes a building modelled on an English Cotswolds manor house, built with honey-coloured limestone and displaying antique stained glass mainly from the 1800s, including the wall-wide windows of St Raphael Chapel and the St Gabriel and St Uriel chapels, a pipe organ built in 1800s Yorkshire and a German antique music box. Daily performances are included with admission: the pipe organ plays hourly at :30 from 10:30 to 15:30 plus a short 16:10 performance, and the music box plays hourly at :00 from 10:00 to 15:00 plus a short 16:00 performance; weekend concerts feature other instruments. Admission is ¥1,600 adult, ¥1,000 junior high/high school, ¥500 elementary, free for preschool children and ¥800 with a disability certificate. The official-site-limited coupon gives ¥100 off adult admission through the end of January 2027; advance tickets, group bookings and wedding use are separate. Stained-glass classes start at ¥1,700 and sandblasting at ¥2,300, with same-day first-come reception 09:30–15:30 (children under 11 need a guardian); the outside shop and classes can be used without museum admission. Hours are 09:30–16:30, closed Wednesdays (open if Wednesday is a national holiday); the year-end 2026–27 notice sets December 30 closed, December 31 closing at 15:30 (class reception until 14:00) and January 1 opening at 10:00. Route buses from Nasushiobara Station take about 33 minutes and from Kuroiso Station about 18 minutes to the Moroko-zaka stop, then about 16 minutes on foot; by car or taxi it is about 18 minutes from Kuroiso Station, 30 minutes from Nasushiobara Station and 10 minutes from Nasu IC. Parking at the museum's first to third lots is free, bus parking is free but requires advance reservation, and the building has many stairs and is not fully barrier-free (the first floor is partly accessible).",
+      "parking": "Free parking in the museum's first to third lots; bus parking is free but requires advance reservation.",
+      "openingHours": "09:30–16:30 (museum and shops; experience-class reception until 15:30). Closed Wednesdays (open if Wednesday is a national holiday). Year-end 2026–27: closed December 30, closes at 15:30 on December 31 (experience reception until 14:00), opens at 10:00 on January 1. Temporary changes possible; check official notices."
+    },
+    "ja": {
+      "name": "那須ステンドグラス美術館",
+      "description": "那須町にある英国コッツウォルズのマナーハウスを模した美術館。1800年代中心のアンティークステンドグラスを展示し、毎日パイプオルガンとオルゴールの演奏を楽しめます。",
+      "highlights": [
+        "壁一面のステンドグラスが広がるセント・ラファエル礼拝堂と、はちみつ色の石灰岩の館",
+        "毎日のアンティークパイプオルガン・オルゴール演奏は入館料に含まれる",
+        "通常大人入館料1,600円。体験教室・ショップ・期間限定クーポンは別扱い"
+      ],
+      "notes": "那須ステンドグラス美術館の公式サイトでは、英国コッツウォルズのマナーハウスを模したはちみつ色の石灰岩の建物に、1800年代中心のアンティークステンドグラスを展示し、壁一面のステンドグラスが広がるセント・ラファエル礼拝堂のほか、セント・ガブリエル礼拝堂、セント・ウリエル礼拝堂、1800年代ヨークシャー製のパイプオルガン、ドイツのアンティークオルゴールを紹介しています。パイプオルガンは10:30〜15:30の毎時30分と16:10の短い演奏、オルゴールは10:00〜15:00の毎時00分と16:00の短い演奏が入館料に含まれ、週末には別の楽器のコンサートもあります。入館料は大人1,600円、中高生1,000円、小学生500円、幼児無料、障がい者割引800円。公式サイト限定クーポンは2027年1月末まで大人100円引きで、前売り券・団体・ウエディングは別扱いです。ステンドグラス体験教室は1,700円から、サンドブラスト体験教室は2,300円からで、当日先着順の受付9:30〜15:30（11歳未満は保護者同伴）、館外ショップと体験教室は入館料なしで利用できます。営業時間は9:30〜16:30、水曜休館（祝日の場合は開館）。年末年始は2026年12月30日休館、12月31日は15:30閉館（体験教室最終受付14:00）、2027年1月1日は10:00開館と案内されています。那須塩原駅から路線バス約33分、黒磯駅から約18分の「守子坂」バス停から徒歩約16分、車・タクシーでは黒磯駅約18分、那須塩原駅約30分、那須IC約10分。第1〜第3駐車場とバス駐車場は無料（バスは事前予約制）ですが、館内は段差や階段が多くバリアフリー施設ではなく、1階の一部のみ利用可能です。",
+      "parking": "第1〜第3駐車場は無料。バス駐車場も無料ですが事前予約が必要です。",
+      "openingHours": "9:30〜16:30（美術館・ショップ、体験教室受付は15:30まで）。水曜休館（祝日の場合は開館）。2026〜27年の年末年始は12月30日休館、12月31日は15:30閉館（体験教室受付14:00まで）、1月1日は10:00開館です。臨時変更があるため公式のお知らせを確認してください。"
+    }
+  },
+  "officialWebsite": "https://sgm-nasu.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/190725_Nasu_Stained_Glass_Museum_Nasu_Tochigi_pref_Japan02s3.jpg/1280px-190725_Nasu_Stained_Glass_Museum_Nasu_Tochigi_pref_Japan02s3.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/190725_Nasu_Stained_Glass_Museum_Nasu_Tochigi_pref_Japan02s3.jpg/1280px-190725_Nasu_Stained_Glass_Museum_Nasu_Tochigi_pref_Japan02s3.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "663highland, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:190725_Nasu_Stained_Glass_Museum_Nasu_Tochigi_pref_Japan02s3.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Official FAQ estimates about one hour for the museum and hourly performances, or about 1.5 hours at a relaxed pace; 1–2 hours including the garden and shop."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Museum visit with short walks through chapels and gardens; about 16 minutes on foot from the Moroko-zaka bus stop, with many indoor stairs."
+  },
+  "indoorPercent": 80,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 8,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Mostly indoor stone museum with a garden; sheltered from rain and summer heat but the chapel and circulation areas can be cool, and many stairs limit mobility."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.6,
+    "couple": 8.9,
+    "summer": 8.4,
+    "winter": 8,
+    "rain": 8.5,
+    "food": 7.2,
+    "photography": 9.2,
+    "relaxation": 8.6,
+    "value": 8.2,
+    "uniqueness": 8.8,
+    "family": 8.2,
+    "historyAndCulture": 8.6
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.6,
+    "summer": 8.4,
+    "autumn": 9,
+    "winter": 7.8
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor museum and garden open year-round except Wednesdays; spring and autumn are the most comfortable for the garden, while the interior remains a wet-weather option."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "reasonCode": "optional_paid_experiences_only",
+    "cost": {
+      "kind": "bounded",
+      "min": 1600,
+      "max": 1600
+    },
+    "scope": "general_entry",
+    "basis": "Official access and FAQ pages list ordinary adult admission at ¥1,600 (tax included), junior high/high school ¥1,000, elementary school ¥500, preschool free and a ¥800 disability discount with certificate. The official-site-limited adult ¥100 discount coupon is valid through the end of January 2027 and advance tickets are separate; stained-glass classes (from ¥1,700), sandblasting (from ¥2,300), shops, concerts and weddings are also separate. Ordinary adult museum admission is the verified paid general-entry fact.",
+    "sourceUrls": ["https://sgm-nasu.com/access/", "https://sgm-nasu.com/faq/"],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "The museum's official access page says route buses from Nasushiobara Station toward Nasu Yumoto Onsen take about 33 minutes to the Moroko-zaka stop and buses from Kuroiso Station take about 18 minutes, followed by about 16 minutes on foot to the museum. By car or taxi it is about 18 minutes from Kuroiso Station, 30 minutes from Nasushiobara Station and 10 minutes from Nasu IC. The reviewed official and tourism pages do not publish a numeric ordinary route-bus or taxi fare, so local transport cost is unavailable rather than estimated. Parking at the museum is free (bus parking requires advance reservation)."
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "nasu",
+      "nasu-kogen-highlands",
+      "nasu-steam-onsen",
+      "nasu-animal-kingdom"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-527: added Nasu Stained Glass Museum in Nasu Town with official hours and year-end closure notice, verified ordinary adult admission, separate classes/shops/coupon scope, bus/taxi access details, free parking and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://sgm-nasu.com/",
+        "title": "Nasu Stained Glass Museum official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://sgm-nasu.com/access/",
+        "title": "Nasu Stained Glass Museum: hours, admission and access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://sgm-nasu.com/faq/",
+        "title": "Nasu Stained Glass Museum: FAQ, parking, classes and visit time",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://sgm-nasu.com/news/opentime2026-2027/",
+        "title": "Nasu Stained Glass Museum: year-end 2026–2027 hours and closures",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://sgm-nasu.com/about/",
+        "title": "Nasu Stained Glass Museum: collection and chapels",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.nasukogen.org/spotsearch/detail.php?id=100121227",
+        "title": "Nasu Tourism Association: Nasu Stained Glass Museum",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%82%A3%E9%A0%88%E7%94%BA%E9%AB%98%E4%B9%85%E4%B8%991790",
+        "title": "GSI Japan address search: 那須町高久丙1790",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:190725_Nasu_Stained_Glass_Museum_Nasu_Tochigi_pref_Japan02s3.jpg",
+        "title": "Wikimedia Commons: Nasu Stained Glass Museum",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=37.065746&mlon=140.024429#map=17/37.065746/140.024429",
+        "title": "OpenStreetMap coordinates: 37.065746, 140.024429",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://sgm-nasu.com/about/",
+          "title": "Nasu Stained Glass Museum: about the museum",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.nasukogen.org/spotsearch/detail.php?id=100121227",
+          "title": "Nasu Tourism Association: museum overview",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://sgm-nasu.com/about/",
+          "title": "Nasu Stained Glass Museum: collection, chapels and performances",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://sgm-nasu.com/access/",
+          "title": "Nasu Stained Glass Museum: hours, admission and access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://sgm-nasu.com/faq/",
+          "title": "Nasu Stained Glass Museum: parking, accessibility, classes and visit time",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://sgm-nasu.com/news/opentime2026-2027/",
+          "title": "Nasu Stained Glass Museum: year-end notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://sgm-nasu.com/access/",
+          "title": "Nasu Stained Glass Museum: hours and closed days",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://sgm-nasu.com/news/opentime2026-2027/",
+          "title": "Nasu Stained Glass Museum: year-end hours notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://sgm-nasu.com/access/",
+          "title": "Nasu Stained Glass Museum: admission fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://sgm-nasu.com/faq/",
+          "title": "Nasu Stained Glass Museum: classes and shops without admission",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%82%A3%E9%A0%88%E7%94%BA%E9%AB%98%E4%B9%85%E4%B8%991790",
+          "title": "GSI Japan address search for 栃木県那須町高久丙1790: 37.065746, 140.024429",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://sgm-nasu.com/access/",
+          "title": "Nasu Stained Glass Museum: official address",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=37.065746&mlon=140.024429#map=17/37.065746/140.024429",
+          "title": "OpenStreetMap coordinates: 37.065746, 140.024429",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://sgm-nasu.com/access/",
+          "title": "Nasu Stained Glass Museum: train, bus, taxi and car access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 6.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

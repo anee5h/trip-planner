@@ -62,7 +62,13 @@
     }
   ],
   "relationships": {
-    "parentDestinationId": "nikko-city"
+    "parentDestinationId": "nikko-city",
+    "nearbyDestinationIds": [
+      "nikko-city",
+      "nikko-toshogu-shrine-tochigi",
+      "kegon-falls-nikko",
+      "nasu-steam-onsen"
+    ]
   },
   "weatherDependence": "moderate",
   "reservation": "No advance reservation required; tickets available on arrival.",

@@ -71,7 +71,15 @@
     "Pair with the nearby Nasu ropeway"
   ],
   "collections": [],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": [
+      "nasu",
+      "nasu-kogen-highlands",
+      "nasu-animal-kingdom",
+      "nasu-stained-glass-museum",
+      "kinugawa-onsen"
+    ]
+  },
   "imageMetadata": {
     "source": "Wikimedia Commons / Wikipedia",
     "license": "CC-BY-SA / Public Domain",

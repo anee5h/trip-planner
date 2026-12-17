@@ -1,0 +1,414 @@
+{
+  "id": "senjogahara-boardwalk-akanuma",
+  "name": "Senjogahara boardwalk from Akanuma",
+  "nameJa": "戦場ヶ原 赤沼入口",
+  "aliases": [
+    "戦場ヶ原 赤沼入口",
+    "戦場ヶ原赤沼入口",
+    "戦場ヶ原",
+    "赤沼",
+    "赤沼自然情報センター",
+    "あかぬま",
+    "せんじょうがはら",
+    "Senjogahara Boardwalk",
+    "Senjogahara boardwalk from Akanuma",
+    "Senjogahara",
+    "Akanuma trailhead",
+    "Akanuma Nature Information Center"
+  ],
+  "prefecture": "Tochigi",
+  "region": "Kanto",
+  "kind": "nature",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Tochigi:nikko",
+  "coordinates": {
+    "lat": 36.769392,
+    "lng": 139.453134
+  },
+  "categories": ["Nature", "Hiking", "Wetland", "Birdwatching", "Outdoors"],
+  "tags": [
+    "Senjogahara boardwalk from Akanuma",
+    "戦場ヶ原 赤沼入口",
+    "Senjogahara",
+    "戦場ヶ原",
+    "Akanuma",
+    "赤沼",
+    "Nikko",
+    "日光",
+    "Tochigi",
+    "栃木",
+    "Wetland",
+    "湿原",
+    "Boardwalk",
+    "木道",
+    "Hiking",
+    "ハイキング",
+    "Birdwatching",
+    "バードウォッチング",
+    "Autumn Foliage",
+    "紅葉",
+    "Ramsar Site",
+    "ラムサール条約"
+  ],
+  "description": "A flat boardwalk and nature-study loop into the roughly 400-hectare Senjogahara wetland from the Akanuma trailhead and bus stop in Oku-Nikko, at about 1,400 metres elevation.",
+  "highlights": [
+    "Boardwalk and nature-study path through the Ramsar-designated Senjogahara marsh from Akanuma",
+    "Free open wetland with paid prefectural Akanuma parking and seasonal low-pollution bus kept as separate costs",
+    "Summer flowers and late-September grass autumn colours are the seasonal peaks, with snow and cold weather cautions in winter"
+  ],
+  "notes": "Nikko City tourism describes Senjogahara as a roughly 400-hectare wetland at about 1,390–1,400 metres, formed about 20,000 years ago by Mount Nantai's eruption and now a Ramsar-designated marsh with around 350 plant species and many wild birds. The Akanuma trailhead is the start of the boardwalk and the nature-study route around the wetland; the official guide estimates the loop at about two hours and names Akanuma, Sanbonmatsu and Yutaki as the three access bases. The Akanuma Nature Information Center is open late April–November 30 with a rest space from 08:00 and exhibition space from 09:00 until the last bus arrives, closed on Mondays in April (next day if a holiday), open daily May–November and closed in winter; admission is free. The low-pollution bus runs from late April to late November (2026 service begins April 25) and costs ¥500 adult one way; Akanuma prefectural parking costs ¥500 per entry or ¥1,000 for the common one-day pass, with 15 minutes free. Buses from JR Nikko and Tobu Nikko stations toward Yumoto Onsen take about 67–70 minutes to Akanuma, while the official tourism pages do not publish a numeric ordinary bus fare. Flowers such as watasuge and hosakisomotsuke peak from mid-June to early August, and grass autumn colours from late September to early October; winter snow and ice require warm weatherproof gear and careful route planning, and visitors should stay on the boardwalk to protect the wetland.",
+  "notesJa": "日光市公式観光サイトでは、戦場ヶ原は標高約1,390〜1,400m、面積約400haの湿原で、約2万年前の男体山噴火によって形成され、約350種類の植物と多くの野鳥が生息するラムサール条約登録湿地と案内されています。赤沼は木道と自然研究路の入口で、公式ガイドは湿地を巡るコースを約2時間とし、赤沼・三本松・湯滝を3つの拠点として紹介しています。赤沼自然情報センターは4月下旬〜11月30日の営業で、休憩スペースは8:00から、展示スペースは9:00から最終バス到着まで、4月は月曜休業（祝日の場合は翌日に振替）、5月〜11月は無休、冬期休館で、利用は無料です。低公害バスは4月下旬〜11月下旬（2026年は4月25日運行開始）で大人500円（片道）。赤沼県営駐車場は1回500円または共通1日券1,000円で15分以内無料です。JR日光駅・東武日光駅から湯元温泉行きバスの赤沼停留所までは約67〜70分ですが、公式観光ページに通常バスの運賃記載はありません。ワタスゲやホザキシモツケの見頃は6月中旬〜8月上旬、草紅葉は9月下旬〜10月上旬です。冬は積雪や凍結に備えた装備と行程確認が必要で、湿原保護のため木道から外れないよう注意してください。",
+  "parking": "Paid prefectural Akanuma parking: ¥500 per entry or ¥1,000 for the common Oku-Nikko one-day pass; 15 minutes free; day changes at 04:00.",
+  "parkingJa": "県営赤沼駐車場は1回500円、奥日光共通1日券1,000円。15分以内無料、日付切替は午前4時です。",
+  "openingHours": "Boardwalk and wetland trails are open to walk year-round without a gate; winter snow and ice require suitable gear. Akanuma Nature Information Center is open late April–November 30: rest space 08:00–last bus arrival and exhibition space 09:00–last bus arrival; closed Mondays in April (next day if a holiday), open daily May–November, closed in winter.",
+  "openingHoursJa": "木道と湿原の散策路は門がなく通年散策可能ですが、冬は積雪・凍結に備えた装備が必要です。赤沼自然情報センターは4月下旬〜11月30日営業で、休憩スペース8:00〜最終バス到着、展示スペース9:00〜最終バス到着。4月は月曜休業（祝日の場合は翌日）、5月〜11月は無休、冬期休館です。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.nikko-kankou.org/spot/832"
+  },
+  "content": {
+    "en": {
+      "name": "Senjogahara boardwalk from Akanuma",
+      "description": "A flat boardwalk and nature-study loop into the roughly 400-hectare Senjogahara wetland from the Akanuma trailhead and bus stop in Oku-Nikko, at about 1,400 metres elevation.",
+      "highlights": [
+        "Boardwalk and nature-study path through the Ramsar-designated Senjogahara marsh from Akanuma",
+        "Free open wetland with paid prefectural Akanuma parking and seasonal low-pollution bus kept as separate costs",
+        "Summer flowers and late-September grass autumn colours are the seasonal peaks, with snow and cold weather cautions in winter"
+      ],
+      "notes": "Nikko City tourism describes Senjogahara as a roughly 400-hectare wetland at about 1,390–1,400 metres, formed about 20,000 years ago by Mount Nantai's eruption and now a Ramsar-designated marsh with around 350 plant species and many wild birds. The Akanuma trailhead is the start of the boardwalk and the nature-study route around the wetland; the official guide estimates the loop at about two hours and names Akanuma, Sanbonmatsu and Yutaki as the three access bases. The Akanuma Nature Information Center is open late April–November 30 with a rest space from 08:00 and exhibition space from 09:00 until the last bus arrives, closed on Mondays in April (next day if a holiday), open daily May–November and closed in winter; admission is free. The low-pollution bus runs from late April to late November (2026 service begins April 25) and costs ¥500 adult one way; Akanuma prefectural parking costs ¥500 per entry or ¥1,000 for the common one-day pass, with 15 minutes free. Buses from JR Nikko and Tobu Nikko stations toward Yumoto Onsen take about 67–70 minutes to Akanuma, while the official tourism pages do not publish a numeric ordinary bus fare. Flowers such as watasuge and hosakisomotsuke peak from mid-June to early August, and grass autumn colours from late September to early October; winter snow and ice require warm weatherproof gear and careful route planning, and visitors should stay on the boardwalk to protect the wetland.",
+      "parking": "Paid prefectural Akanuma parking: ¥500 per entry or ¥1,000 for the common Oku-Nikko one-day pass; 15 minutes free; day changes at 04:00.",
+      "openingHours": "Boardwalk and wetland trails are open to walk year-round without a gate; winter snow and ice require suitable gear. Akanuma Nature Information Center is open late April–November 30: rest space 08:00–last bus arrival and exhibition space 09:00–last bus arrival; closed Mondays in April (next day if a holiday), open daily May–November, closed in winter."
+    },
+    "ja": {
+      "name": "戦場ヶ原 赤沼入口",
+      "description": "奥日光の赤沼入口から木道と自然研究路で入る戦場ヶ原湿原。標高約1,400m、面積約400haのラムサール条約登録湿地です。",
+      "highlights": [
+        "赤沼から戦場ヶ原の木道・自然研究路を歩く",
+        "湿地の散策は無料。県営赤沼駐車場と季節運行の低公害バスは別料金",
+        "夏の花と9月下旬の草紅葉が見どころ。冬は積雪・寒冷への備えが必要"
+      ],
+      "notes": "日光市公式観光サイトでは、戦場ヶ原は標高約1,390〜1,400m、面積約400haの湿原で、約2万年前の男体山噴火によって形成され、約350種類の植物と多くの野鳥が生息するラムサール条約登録湿地と案内されています。赤沼は木道と自然研究路の入口で、公式ガイドは湿地を巡るコースを約2時間とし、赤沼・三本松・湯滝を3つの拠点として紹介しています。赤沼自然情報センターは4月下旬〜11月30日の営業で、休憩スペースは8:00から、展示スペースは9:00から最終バス到着まで、4月は月曜休業（祝日の場合は翌日に振替）、5月〜11月は無休、冬期休館で、利用は無料です。低公害バスは4月下旬〜11月下旬（2026年は4月25日運行開始）で大人500円（片道）。赤沼県営駐車場は1回500円または共通1日券1,000円で15分以内無料です。JR日光駅・東武日光駅から湯元温泉行きバスの赤沼停留所までは約67〜70分ですが、公式観光ページに通常バスの運賃記載はありません。ワタスゲやホザキシモツケの見頃は6月中旬〜8月上旬、草紅葉は9月下旬〜10月上旬です。冬は積雪や凍結に備えた装備と行程確認が必要で、湿原保護のため木道から外れないよう注意してください。",
+      "parking": "県営赤沼駐車場は1回500円、奥日光共通1日券1,000円。15分以内無料、日付切替は午前4時です。",
+      "openingHours": "木道と湿原の散策路は門がなく通年散策可能ですが、冬は積雪・凍結に備えた装備が必要です。赤沼自然情報センターは4月下旬〜11月30日営業で、休憩スペース8:00〜最終バス到着、展示スペース9:00〜最終バス到着。4月は月曜休業（祝日の場合は翌日）、5月〜11月は無休、冬期休館です。"
+    }
+  },
+  "officialWebsite": "https://www.nikko-kankou.org/spot/10",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Senjogahara_Marsh_%40_Nikko_%289821603235%29.jpg/1280px-Senjogahara_Marsh_%40_Nikko_%289821603235%29.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Senjogahara_Marsh_%40_Nikko_%289821603235%29.jpg/1280px-Senjogahara_Marsh_%40_Nikko_%289821603235%29.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "attribution": "Guilhem Vellut d'Annecy, France, CC BY 2.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senjogahara_Marsh_@_Nikko_(9821603235).jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 2,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Two to three hours for the boardwalk and nature-study loop from Akanuma and return, based on the official tourism page's roughly 2-hour hiking course plus time at the trailhead."
+  },
+  "walkingMin": 120,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Flat wetland boardwalk and nature-study path with about two hours of walking on the official loop; wet boards, roots and winter ice can slow progress."
+  },
+  "indoorPercent": 0,
+  "comfort": {
+    "heatTolerance": 5,
+    "rainFriendly": 3,
+    "walkingIntensity": 4
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Exposed highland wetland at about 1,400 m with little shelter; cool even in summer, wet underfoot and cold or snowy in winter."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.8,
+    "couple": 8.6,
+    "summer": 8.9,
+    "winter": 6.2,
+    "rain": 5,
+    "food": 6.2,
+    "photography": 9.2,
+    "relaxation": 8.8,
+    "value": 9.2,
+    "uniqueness": 8.7,
+    "family": 7.8,
+    "nature": 9.5,
+    "walkability": 8.4
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8,
+    "summer": 8.8,
+    "autumn": 9.2,
+    "winter": 5.5
+  },
+  "bestMonths": [6, 7, 8, 9, 10],
+  "bestSeason": "Summer & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Official seasonal highlights are summer flowers from mid-June to early August and grass autumn colours from late September to early October; winter snow and spring thaw limit comfortable walking."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Nikko City tourism presents the Senjogahara wetland and its boardwalk/nature-study paths as an open area with no admission ticket, and lists the Akanuma Nature Information Center as free. Prefectural Akanuma parking costs ¥500 per entry or ¥1,000 for the common Oku-Nikko one-day pass (15 minutes free; day changes at 04:00), and the seasonal low-pollution bus costs ¥500 adult one way. Guided tours and bus fares are separate paid choices, so the wetland itself has no single admission product.",
+    "sourceUrls": [
+      "https://www.nikko-kankou.org/spot/10",
+      "https://www.nikko-kankou.org/spot/832",
+      "https://www.nikko-kankou.org/spot/833",
+      "https://www.pref.tochigi.lg.jp/d04/parkinglot.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Prefectural Akanuma parking: ¥500 per entry or ¥1,000 common Oku-Nikko one-day pass; 15 minutes free; day changes at 04:00",
+        "price": 500,
+        "sourceUrl": "https://www.pref.tochigi.lg.jp/d04/parkinglot.html"
+      },
+      {
+        "name": "Oku-Nikko low-pollution bus (late April–late November; 2026 service from April 25): adult ¥500 one way",
+        "price": 500,
+        "sourceUrl": "https://www.nikko-kankou.org/spot/833"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Nikko City tourism says the Akanuma stop is about 67–70 minutes by bus from JR Nikko or Tobu Nikko Station on the Yumoto Onsen service, with the Akanuma trailhead immediately at the stop (Sanbonmatsu is about 68–70 minutes and Yutaki about 75 minutes plus a 5-minute walk). By car it is about 35–40 minutes from Kiyotaki IC. The reviewed official tourism and prefecture pages do not publish a numeric ordinary bus fare, so local transport cost is unavailable rather than estimated. The low-pollution bus (late April–late November) is a separate ¥500 adult one-way service, and paid prefectural parking is available at Akanuma."
+  },
+  "relationships": {
+    "parentDestinationId": "nikko-city",
+    "nearbyDestinationIds": [
+      "nikko-city",
+      "ryuzu-falls",
+      "lake-chuzenji-east-shore",
+      "kegon-falls-nikko",
+      "nikko-national-park",
+      "nikko-toshogu-shrine-tochigi",
+      "tamozawa-imperial-villa-memorial-park"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-527: added the Senjogahara boardwalk from Akanuma as an open wetland hike in Nikko City with official coordinates and access, free-area scope, separate parking/low-pollution-bus components, seasonal caveats and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "tourism_board",
+        "url": "https://www.nikko-kankou.org/spot/10",
+        "title": "Nikko City tourism: Senjogahara",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.nikko-kankou.org/features/66",
+        "title": "Nikko City tourism: Senjogahara access and seasonal guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.nikko-kankou.org/spot/832",
+        "title": "Nikko City tourism: Akanuma Nature Information Center",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.nikko-kankou.org/spot/833",
+        "title": "Nikko City tourism: Oku-Nikko low-pollution bus",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://www.pref.tochigi.lg.jp/d04/parkinglot.html",
+        "title": "Tochigi Prefecture: Oku-Nikko prefectural parking",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%88%A6%E5%A0%B4%E3%83%B6%E5%8E%9F",
+        "title": "Japanese Wikipedia: 戦場ヶ原",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Senjogahara_Marsh_@_Nikko_(9821603235).jpg",
+        "title": "Wikimedia Commons: Senjogahara Marsh",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=36.769392&mlon=139.453134#map=17/36.769392/139.453134",
+        "title": "OpenStreetMap coordinates: 36.769392, 139.453134",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/10",
+          "title": "Nikko City tourism: Senjogahara overview",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%88%A6%E5%A0%B4%E3%83%B6%E5%8E%9F",
+          "title": "Japanese Wikipedia: 戦場ヶ原",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/10",
+          "title": "Nikko City tourism: Senjogahara highlights and loop",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/features/66",
+          "title": "Nikko City tourism: Senjogahara access and seasons",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/832",
+          "title": "Nikko City tourism: Akanuma Nature Information Center",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/833",
+          "title": "Nikko City tourism: low-pollution bus",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.pref.tochigi.lg.jp/d04/parkinglot.html",
+          "title": "Tochigi Prefecture: Oku-Nikko prefectural parking fees",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/832",
+          "title": "Nikko City tourism: Akanuma Nature Information Center hours",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/10",
+          "title": "Nikko City tourism: Senjogahara",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/832",
+          "title": "Nikko City tourism: Akanuma Nature Information Center",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/833",
+          "title": "Nikko City tourism: low-pollution bus fare",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.pref.tochigi.lg.jp/d04/parkinglot.html",
+          "title": "Tochigi Prefecture: Oku-Nikko prefectural parking fees",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/832",
+          "title": "Nikko City tourism map marker for Akanuma Nature Information Center: 36.769392, 139.453134",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=36.769392&mlon=139.453134#map=17/36.769392/139.453134",
+          "title": "OpenStreetMap coordinates: 36.769392, 139.453134",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/features/66",
+          "title": "Nikko City tourism: Senjogahara bus and car access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/10",
+          "title": "Nikko City tourism: Senjogahara access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

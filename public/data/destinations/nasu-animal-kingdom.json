@@ -1,0 +1,421 @@
+{
+  "id": "nasu-animal-kingdom",
+  "name": "Nasu Animal Kingdom",
+  "nameJa": "那須どうぶつ王国",
+  "aliases": [
+    "那須どうぶつ王国",
+    "なすどうぶつおうこく",
+    "Nasu Animal Kingdom",
+    "Nasu Dobutsu Okoku",
+    "Nasu Kingdom"
+  ],
+  "prefecture": "Tochigi",
+  "region": "Kanto",
+  "kind": "zoo",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Tochigi:nasu",
+  "coordinates": {
+    "lat": 37.131104,
+    "lng": 140.037369
+  },
+  "categories": ["Zoo", "Family", "Animals", "Nature"],
+  "tags": [
+    "Nasu Animal Kingdom",
+    "那須どうぶつ王国",
+    "Nasu",
+    "那須",
+    "Nasu Town",
+    "那須町",
+    "Tochigi",
+    "栃木",
+    "Zoo",
+    "動物園",
+    "Family",
+    "家族",
+    "Animals",
+    "動物",
+    "Manul",
+    "マヌルネコ",
+    "Capybara",
+    "カピバラ",
+    "Penguin",
+    "ペンギン",
+    "Winter",
+    "冬"
+  ],
+  "description": "A family animal park in northern Nasu Town with an indoor Kingdom Town arcade and an outdoor Kingdom Farm, home to capybaras, penguins, manul cats and hundreds of other animals; the farm area closes in winter.",
+  "highlights": [
+    "Two park areas: the indoor-leaning Kingdom Town with WET LAND, Penguin Village, manul cats and capybara forest, and the outdoor Kingdom Farm",
+    "Ordinary adult admission is ¥2,900 in regular periods and ¥2,000 during winter operations, with a separate ¥1,000 car parking fee",
+    "Free reservation-only shuttle from Nasushiobara Station, with two round trips a day in winter; farm area closed December 18–March 15"
+  ],
+  "notes": "Nasu Animal Kingdom's official fee page lists ordinary adult (junior high school and older) admission at ¥2,900 in regular periods and ¥2,000 in winter periods, children aged 3 to elementary school ¥1,300 regular or ¥1,000 winter, and children under 3 free; a price revision notice records the regular adult rate rising from ¥2,600 to ¥2,900 on March 13, 2026 while the winter rate stayed at ¥2,000. The winter operations notice gives December 18, 2026–March 15, 2027, with 10:00–16:00 hours, the outdoor farm area closed (so dogs are not admitted in winter), animal displays until 15:30 and closures generally Tuesday–Thursday except special opening days on the official calendar; regular-period hours also vary by date and day type, with weekly closure days posted on the calendar. Parking is ¥1,000 per car (motorcycles free), paid cashless before entry or in cash at the front desk, and EV charging is available. A combination ticket with a ¥1,200 on-site voucher is ¥3,900 regular, annual passes are ¥10,000 adult / ¥5,000 child, disability discounts and birthday free entry have conditions, and feed experiences (for example penguin feeding ¥200, seal feeding ¥300) are separate. Train access is by car or taxi from Nasushiobara Station (about 50 minutes), Shin-Shirakawa Station (about 30 minutes) or Kuroiso Station (about 35 minutes); a free reservation-only shuttle runs from Nasushiobara Station west exit rotary stop 2, normally one round trip a day and two round trips during winter, with reservations required by 17:00 the previous day (16:00 in winter).",
+  "notesJa": "那須どうぶつ王国の公式入国料金ページでは、通常期間の大人（中学生以上）2,900円・こども（3歳〜小学生）1,300円、冬季期間の大人2,000円・こども1,000円、3歳未満無料と案内されています。料金改定のお知らせでは2026年3月13日から通常大人が2,600円から2,900円に上がり、冬季料金は2,000円のまま据え置かれました。冬季営業案内では2026年12月18日〜2027年3月15日を冬季期間とし、10:00〜16:00、ファームエリアは閉鎖（冬季は愛犬入場不可）、動物展示は15:30まで、原則火〜木曜休国（特別営業日は公式カレンダー参照）と案内されています。通常期間も日付・曜日により営業時間と休国日が変わるため公式カレンダーの確認が必要です。駐車場は乗用車1,000円（バイク無料）で入場前のキャッシュレス精算またはフロントで現金精算、EV充電器あり。入国＋1,200円分金券付きセット券は通常大人3,900円、年間パスポートは大人10,000円・こども5,000円、障がい者割引や誕生日無料入国は条件付きで、餌やり体験（ペンギン200円、アザラシ300円など）は別料金です。電車の場合は那須塩原駅から車約50分、新白河駅から約30分、黒磯駅から約35分と案内され、那須塩原駅西口バスロータリー2番から完全予約制の無料シャトルバスが通常1日1往復、冬季は2往復運行されます（前日17:00まで、冬季は16:00までに予約）。",
+  "parking": "Paid parking ¥1,000 per car (motorcycles free); cashless payment at the parking machine or QR before entry, or cash at the front desk; EV charging available; temporary overflow lots with a free shuttle when the main lot is full.",
+  "parkingJa": "駐車場は乗用車1,000円（バイク無料）。入場前にキャッシュレス精算機またはQRで支払うか、フロントで現金精算します。EV充電器あり。満車時は臨時駐車場から無料シャトルバスを運行します。",
+  "openingHours": "Hours vary by date and season; check the official calendar. Regular period (for example November 26–December 17, 2026): weekdays 10:00–16:30, weekends and holidays 09:00–17:00, with posted closure days including Wednesdays and December 14–17, 2026 maintenance closures. Winter operations (December 18, 2026–March 15, 2027): 10:00–16:00, generally closed Tuesday–Thursday except posted special opening days; the farm area closes in winter and outdoor animal displays end at 15:30.",
+  "openingHoursJa": "営業時間は日付と季節により異なるため公式カレンダーを確認してください。通常期間（例：2026年11月26日〜12月17日）は平日10:00〜16:30、土日祝9:00〜17:00で、水曜日や2026年12月14日〜17日のメンテナンス休国日が案内されています。冬季営業（2026年12月18日〜2027年3月15日）は10:00〜16:00、原則火〜木曜休国ですが特別営業日が設定され、ファームエリアは閉鎖、屋外動物展示は15:30までです。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://nasu-oukoku.com/?calendar=%e9%96%8b%e5%9b%bd%e6%97%a5%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc"
+  },
+  "content": {
+    "en": {
+      "name": "Nasu Animal Kingdom",
+      "description": "A family animal park in northern Nasu Town with an indoor Kingdom Town arcade and an outdoor Kingdom Farm, home to capybaras, penguins, manul cats and hundreds of other animals; the farm area closes in winter.",
+      "highlights": [
+        "Two park areas: the indoor-leaning Kingdom Town with WET LAND, Penguin Village, manul cats and capybara forest, and the outdoor Kingdom Farm",
+        "Ordinary adult admission is ¥2,900 in regular periods and ¥2,000 during winter operations, with a separate ¥1,000 car parking fee",
+        "Free reservation-only shuttle from Nasushiobara Station, with two round trips a day in winter; farm area closed December 18–March 15"
+      ],
+      "notes": "Nasu Animal Kingdom's official fee page lists ordinary adult (junior high school and older) admission at ¥2,900 in regular periods and ¥2,000 in winter periods, children aged 3 to elementary school ¥1,300 regular or ¥1,000 winter, and children under 3 free; a price revision notice records the regular adult rate rising from ¥2,600 to ¥2,900 on March 13, 2026 while the winter rate stayed at ¥2,000. The winter operations notice gives December 18, 2026–March 15, 2027, with 10:00–16:00 hours, the outdoor farm area closed (so dogs are not admitted in winter), animal displays until 15:30 and closures generally Tuesday–Thursday except special opening days on the official calendar; regular-period hours also vary by date and day type, with weekly closure days posted on the calendar. Parking is ¥1,000 per car (motorcycles free), paid cashless before entry or in cash at the front desk, and EV charging is available. A combination ticket with a ¥1,200 on-site voucher is ¥3,900 regular, annual passes are ¥10,000 adult / ¥5,000 child, disability discounts and birthday free entry have conditions, and feed experiences (for example penguin feeding ¥200, seal feeding ¥300) are separate. Train access is by car or taxi from Nasushiobara Station (about 50 minutes), Shin-Shirakawa Station (about 30 minutes) or Kuroiso Station (about 35 minutes); a free reservation-only shuttle runs from Nasushiobara Station west exit rotary stop 2, normally one round trip a day and two round trips during winter, with reservations required by 17:00 the previous day (16:00 in winter).",
+      "parking": "Paid parking ¥1,000 per car (motorcycles free); cashless payment at the parking machine or QR before entry, or cash at the front desk; EV charging available; temporary overflow lots with a free shuttle when the main lot is full.",
+      "openingHours": "Hours vary by date and season; check the official calendar. Regular period (for example November 26–December 17, 2026): weekdays 10:00–16:30, weekends and holidays 09:00–17:00, with posted closure days including Wednesdays and December 14–17, 2026 maintenance closures. Winter operations (December 18, 2026–March 15, 2027): 10:00–16:00, generally closed Tuesday–Thursday except posted special opening days; the farm area closes in winter and outdoor animal displays end at 15:30."
+    },
+    "ja": {
+      "name": "那須どうぶつ王国",
+      "description": "那須町北部の家族向け動物園。屋内回廊のある王国タウンと屋外の王国ファームに分かれ、カピバラ、ペンギン、マヌルネコなど約600頭の動物を飼育しています。冬季はファームエリアが閉鎖されます。",
+      "highlights": [
+        "屋内施設中心の王国タウン（WET LAND、ペンギンビレッジ、マヌルネコ等）と屋外の王国ファーム",
+        "通常期間の大人入国料2,900円、冬季期間（12月18日〜3月15日）は2,000円。駐車場は別途1,000円",
+        "那須塩原駅から予約制の無料シャトルバス。冬季は1日2往復、ファームエリアは閉鎖"
+      ],
+      "notes": "那須どうぶつ王国の公式入国料金ページでは、通常期間の大人（中学生以上）2,900円・こども（3歳〜小学生）1,300円、冬季期間の大人2,000円・こども1,000円、3歳未満無料と案内されています。料金改定のお知らせでは2026年3月13日から通常大人が2,600円から2,900円に上がり、冬季料金は2,000円のまま据え置かれました。冬季営業案内では2026年12月18日〜2027年3月15日を冬季期間とし、10:00〜16:00、ファームエリアは閉鎖（冬季は愛犬入場不可）、動物展示は15:30まで、原則火〜木曜休国（特別営業日は公式カレンダー参照）と案内されています。通常期間も日付・曜日により営業時間と休国日が変わるため公式カレンダーの確認が必要です。駐車場は乗用車1,000円（バイク無料）で入場前のキャッシュレス精算またはフロントで現金精算、EV充電器あり。入国＋1,200円分金券付きセット券は通常大人3,900円、年間パスポートは大人10,000円・こども5,000円、障がい者割引や誕生日無料入国は条件付きで、餌やり体験（ペンギン200円、アザラシ300円など）は別料金です。電車の場合は那須塩原駅から車約50分、新白河駅から約30分、黒磯駅から約35分と案内され、那須塩原駅西口バスロータリー2番から完全予約制の無料シャトルバスが通常1日1往復、冬季は2往復運行されます（前日17:00まで、冬季は16:00までに予約）。",
+      "parking": "駐車場は乗用車1,000円（バイク無料）。入場前にキャッシュレス精算機またはQRで支払うか、フロントで現金精算します。EV充電器あり。満車時は臨時駐車場から無料シャトルバスを運行します。",
+      "openingHours": "営業時間は日付と季節により異なるため公式カレンダーを確認してください。通常期間（例：2026年11月26日〜12月17日）は平日10:00〜16:30、土日祝9:00〜17:00で、水曜日や2026年12月14日〜17日のメンテナンス休国日が案内されています。冬季営業（2026年12月18日〜2027年3月15日）は10:00〜16:00、原則火〜木曜休国ですが特別営業日が設定され、ファームエリアは閉鎖、屋外動物展示は15:30までです。"
+    }
+  },
+  "officialWebsite": "https://nasu-oukoku.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/JP-09_Nasu_Animal_Kingdom.jpg/1280px-JP-09_Nasu_Animal_Kingdom.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/JP-09_Nasu_Animal_Kingdom.jpg/1280px-JP-09_Nasu_Animal_Kingdom.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "attribution": "yoppy (Flickr), CC BY 2.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JP-09_Nasu_Animal_Kingdom.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 3,
+    "max": 5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for exploring both Kingdom Town and Kingdom Farm, animal displays and performances; 3–5 hours, with a shorter winter visit when the farm is closed."
+  },
+  "walkingMin": 180,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Large hillside park spread across Kingdom Town and Kingdom Farm with internal shuttle buses; expect substantial walking between animal areas."
+  },
+  "indoorPercent": 50,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 7,
+    "walkingIntensity": 4
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Kingdom Town has covered arcades and indoor animal houses while Kingdom Farm is open and exposed; winter cold and summer heat still matter."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 8,
+    "summer": 8.6,
+    "winter": 7.8,
+    "rain": 7.6,
+    "food": 7.6,
+    "photography": 8.8,
+    "relaxation": 8,
+    "value": 8.2,
+    "uniqueness": 8.8,
+    "family": 9.6,
+    "walkability": 7.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.6,
+    "summer": 8.4,
+    "autumn": 8.8,
+    "winter": 7.4
+  },
+  "bestMonths": [3, 4, 5, 6, 9, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Open year-round, but the outdoor farm closes and hours shorten from December 18 to March 15; spring and autumn make the farm most comfortable."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "seasonal_pricing",
+    "cost": {
+      "kind": "bounded",
+      "min": 2000,
+      "max": 2900
+    },
+    "scope": "general_entry",
+    "basis": "Official fee page lists ordinary adult (junior high school and older) admission at ¥2,900 in regular periods and ¥2,000 in winter periods (winter operations December 18, 2026–March 15, 2027); children aged 3 to elementary school are ¥1,300 regular or ¥1,000 winter, under 3 free. The official price revision notice records the regular adult rate rising from ¥2,600 to ¥2,900 on March 13, 2026 while winter stayed at ¥2,000. The bounded ¥2,000–2,900 range covers the two published seasonal rates; the ¥3,900 regular combination ticket with a ¥1,200 on-site voucher, annual pass, group and disability rates, birthday free entry, feed experiences and parking are separate. Reviewed monthly while winter pricing is active.",
+    "sourceUrls": [
+      "https://nasu-oukoku.com/?p=1122",
+      "https://nasu-oukoku.com/?p=13488",
+      "https://nasu-oukoku.com/?p=7422"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 1
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "other",
+    "detail": "Official access pages direct train arrivals to Nasushiobara, Shin-Shirakawa or Kuroiso stations and give road times only (Nasushiobara about 50 minutes, Shin-Shirakawa about 30 minutes, Kuroiso about 35 minutes by car); no ordinary route-bus or taxi fare is published. A free reservation-only shuttle runs from Nasushiobara Station west exit rotary stop 2 (normally one round trip a day; two round trips during winter December 18, 2026–March 15, 2027; reserve by 17:00 the previous day, 16:00 in winter), so required local transport cannot be represented as a single verified public fare and remains unavailable."
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "nasu",
+      "nasu-kogen-highlands",
+      "nasu-steam-onsen",
+      "nasu-stained-glass-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-527: added Nasu Animal Kingdom as a family zoo in Nasu Town with official seasonal hours and operations, ordinary adult admission modeled as a seasonal bounded price covering the ¥2,000 winter and ¥2,900 regular rates, station/shuttle access details, separate parking and feed costs, and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://nasu-oukoku.com/",
+        "title": "Nasu Animal Kingdom official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://nasu-oukoku.com/?p=1122",
+        "title": "Nasu Animal Kingdom: admission and parking fees",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://nasu-oukoku.com/?p=13488",
+        "title": "Nasu Animal Kingdom: winter operations notice 2026–2027",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://nasu-oukoku.com/?p=7422",
+        "title": "Nasu Animal Kingdom: price revision and parking notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://nasu-oukoku.com/?p=1900",
+        "title": "Nasu Animal Kingdom: train access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://nasu-oukoku.com/?p=1607",
+        "title": "Nasu Animal Kingdom: free shuttle bus",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://nasu-oukoku.com/?p=14274",
+        "title": "Nasu Animal Kingdom: winter shuttle increase notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%82%A3%E9%A0%88%E7%94%BA%E5%A4%A7%E5%B3%B61042-1",
+        "title": "GSI Japan address search: 那須町大島1042-1",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:JP-09_Nasu_Animal_Kingdom.jpg",
+        "title": "Wikimedia Commons: Nasu Animal Kingdom",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=37.131104&mlon=140.037369#map=17/37.131104/140.037369",
+        "title": "OpenStreetMap coordinates: 37.131104, 140.037369",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://nasu-oukoku.com/?p=1122",
+          "title": "Nasu Animal Kingdom: fee page",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E9%A0%88%E3%81%A9%E3%81%86%E3%81%B6%E3%81%A4%E7%8E%8B%E5%9B%BD",
+          "title": "Japanese Wikipedia: 那須どうぶつ王国",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://nasu-oukoku.com/?p=1122",
+          "title": "Nasu Animal Kingdom: admission, combination tickets, annual pass and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://nasu-oukoku.com/?p=13488",
+          "title": "Nasu Animal Kingdom: winter operations notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://nasu-oukoku.com/?p=7422",
+          "title": "Nasu Animal Kingdom: price revision notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://nasu-oukoku.com/?p=1900",
+          "title": "Nasu Animal Kingdom: train access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://nasu-oukoku.com/?p=1607",
+          "title": "Nasu Animal Kingdom: shuttle bus",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://nasu-oukoku.com/?p=14274",
+          "title": "Nasu Animal Kingdom: winter shuttle schedule",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://nasu-oukoku.com/?calendar=%e9%96%8b%e5%9b%bd%e6%97%a5%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc",
+          "title": "Nasu Animal Kingdom: official opening calendar",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://nasu-oukoku.com/?p=13488",
+          "title": "Nasu Animal Kingdom: winter operations notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://nasu-oukoku.com/?p=1122",
+          "title": "Nasu Animal Kingdom: admission fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://nasu-oukoku.com/?p=13488",
+          "title": "Nasu Animal Kingdom: winter fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://nasu-oukoku.com/?p=7422",
+          "title": "Nasu Animal Kingdom: price revision notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%82%A3%E9%A0%88%E7%94%BA%E5%A4%A7%E5%B3%B61042-1",
+          "title": "GSI Japan address search for 栃木県那須町大島1042: 37.131104, 140.037369",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://nasu-oukoku.com/",
+          "title": "Nasu Animal Kingdom: official address (栃木県那須町大島1042-1)",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=37.131104&mlon=140.037369#map=17/37.131104/140.037369",
+          "title": "OpenStreetMap coordinates: 37.131104, 140.037369",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://nasu-oukoku.com/?p=1900",
+          "title": "Nasu Animal Kingdom: train access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://nasu-oukoku.com/?p=1607",
+          "title": "Nasu Animal Kingdom: free reservation shuttle timetable and booking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://nasu-oukoku.com/?p=14274",
+          "title": "Nasu Animal Kingdom: winter shuttle increase notice",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

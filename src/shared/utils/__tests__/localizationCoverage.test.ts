@@ -29,9 +29,9 @@ describe("Japanese localization coverage guard (KAI-141)", () => {
   it("records current catalogue coverage without treating Latin names as missing prose", () => {
     const coverage = summarizeJapaneseCoverage(getFullPlaces());
     expect(coverage).toEqual({
-      name: 1203,
-      description: 1046,
-      highlights: 1046,
+      name: 1211,
+      description: 1054,
+      highlights: 1054,
     });
   });
 

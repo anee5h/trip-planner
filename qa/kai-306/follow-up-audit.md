@@ -1975,3 +1975,160 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### daisen-ji-temple-approach
 
 - Changed paths: `(whole destination record)`.
+
+## 30. KAI-527 add Tochigi and Lake Chuzenji places
+
+- Date: 2026-12-17.
+- Reason: Add the eight Tochigi candidates (Lake Chuzenji east shore, Senjogahara boardwalk from Akanuma and Ryuzu Falls in Oku-Nikko/Nikko City; Kirasse Gyoza Food Hall and Utsunomiya Futaarayama Shrine in Utsunomiya City; Nasu Animal Kingdom and Nasu Stained Glass Museum in Nasu Town; Tamozawa Imperial Villa Memorial Park in Nikko City), repair and feature the existing same-municipality sights under the Nikko City, Utsunomiya City and Ashikaga City hubs while keeping the broad Nikko National Park record and Nasu town standalone without false parenting or a duplicate Lake Chuzenji overview, and convert stale cross-prefecture nearby links across Nikko City into same-prefecture Tochigi links.
+- Related PR: KAI-527 (Local work).
+- Canonical SHA-256: `44d582ed9971` → `c6acb6bc5e52`.
+- Revert: no.
+
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:%E5%AE%87%E9%83%BD%E5%AE%AE%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE_%E6%8B%9D%E6%AE%BF.JPG](https://commons.wikimedia.org/wiki/File:%E5%AE%87%E9%83%BD%E5%AE%AE%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE_%E6%8B%9D%E6%AE%BF.JPG).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:190725_Nasu_Stained_Glass_Museum_Nasu_Tochigi_pref_Japan02s3.jpg](https://commons.wikimedia.org/wiki/File:190725_Nasu_Stained_Glass_Museum_Nasu_Tochigi_pref_Japan02s3.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Gy%C5%8Dza_001.jpg](https://commons.wikimedia.org/wiki/File:Gy%C5%8Dza_001.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:JP-09_Nasu_Animal_Kingdom.jpg](https://commons.wikimedia.org/wiki/File:JP-09_Nasu_Animal_Kingdom.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Mount_nantai_and_lake_chuzenji.jpg](https://commons.wikimedia.org/wiki/File:Mount_nantai_and_lake_chuzenji.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Ryuzu_no_taki_a.jpg](https://commons.wikimedia.org/wiki/File:Ryuzu_no_taki_a.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Senjogahara_Marsh_@_Nikko_(9821603235).jpg](<https://commons.wikimedia.org/wiki/File:Senjogahara_Marsh_@_Nikko_(9821603235).jpg>).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Tamozawa_Imperial_Villa_2018_(002).jpg](<https://commons.wikimedia.org/wiki/File:Tamozawa_Imperial_Villa_2018_(002).jpg>).
+- Source (2026-12-17): [https://futaarayamajinja.jp/](https://futaarayamajinja.jp/).
+- Source (2026-12-17): [https://futaarayamajinja.jp/access/](https://futaarayamajinja.jp/access/).
+- Source (2026-12-17): [https://futaarayamajinja.jp/keidai/](https://futaarayamajinja.jp/keidai/).
+- Source (2026-12-17): [https://futaarayamajinja.jp/kitou/](https://futaarayamajinja.jp/kitou/).
+- Source (2026-12-17): [https://futaarayamajinja.jp/oshirase/030802jikan/](https://futaarayamajinja.jp/oshirase/030802jikan/).
+- Source (2026-12-17): [https://futaarayamajinja.jp/oshirase/20260331/](https://futaarayamajinja.jp/oshirase/20260331/).
+- Source (2026-12-17): [https://futaarayamajinja.jp/yuisyo/](https://futaarayamajinja.jp/yuisyo/).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E4%B8%AD%E7%A6%85%E5%AF%BA%E6%B9%96](https://ja.wikipedia.org/wiki/%E4%B8%AD%E7%A6%85%E5%AF%BA%E6%B9%96).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E5%AE%87%E9%83%BD%E5%AE%AE%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE](https://ja.wikipedia.org/wiki/%E5%AE%87%E9%83%BD%E5%AE%AE%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E6%88%A6%E5%A0%B4%E3%83%B6%E5%8E%9F](https://ja.wikipedia.org/wiki/%E6%88%A6%E5%A0%B4%E3%83%B6%E5%8E%9F).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E7%94%B0%E6%AF%8D%E6%B2%A2%E5%BE%A1%E7%94%A8%E9%82%B8%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E7%94%B0%E6%AF%8D%E6%B2%A2%E5%BE%A1%E7%94%A8%E9%82%B8%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E6%9D%A5%E3%82%89%E3%81%A3%E3%81%9B](https://ja.wikipedia.org/wiki/%E6%9D%A5%E3%82%89%E3%81%A3%E3%81%9B).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E7%AB%9C%E9%A0%AD%E3%81%AE%E6%BB%9D](https://ja.wikipedia.org/wiki/%E7%AB%9C%E9%A0%AD%E3%81%AE%E6%BB%9D).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E9%82%A3%E9%A0%88%E3%81%A9%E3%81%86%E3%81%B6%E3%81%A4%E7%8E%8B%E5%9B%BD](https://ja.wikipedia.org/wiki/%E9%82%A3%E9%A0%88%E3%81%A9%E3%81%86%E3%81%B6%E3%81%A4%E7%8E%8B%E5%9B%BD).
+- Source (2026-12-17): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%82%A3%E9%A0%88%E7%94%BA%E5%A4%A7%E5%B3%B61042-1](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%82%A3%E9%A0%88%E7%94%BA%E5%A4%A7%E5%B3%B61042-1).
+- Source (2026-12-17): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%82%A3%E9%A0%88%E7%94%BA%E9%AB%98%E4%B9%85%E4%B8%991790](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%82%A3%E9%A0%88%E7%94%BA%E9%AB%98%E4%B9%85%E4%B8%991790).
+- Source (2026-12-17): [https://nasu-oukoku.com/](https://nasu-oukoku.com/).
+- Source (2026-12-17): [https://nasu-oukoku.com/?calendar=%e9%96%8b%e5%9b%bd%e6%97%a5%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc](https://nasu-oukoku.com/?calendar=%e9%96%8b%e5%9b%bd%e6%97%a5%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc).
+- Source (2026-12-17): [https://nasu-oukoku.com/?p=1122](https://nasu-oukoku.com/?p=1122).
+- Source (2026-12-17): [https://nasu-oukoku.com/?p=13488](https://nasu-oukoku.com/?p=13488).
+- Source (2026-12-17): [https://nasu-oukoku.com/?p=14274](https://nasu-oukoku.com/?p=14274).
+- Source (2026-12-17): [https://nasu-oukoku.com/?p=1607](https://nasu-oukoku.com/?p=1607).
+- Source (2026-12-17): [https://nasu-oukoku.com/?p=1900](https://nasu-oukoku.com/?p=1900).
+- Source (2026-12-17): [https://nasu-oukoku.com/?p=7422](https://nasu-oukoku.com/?p=7422).
+- Source (2026-12-17): [https://sgm-nasu.com/](https://sgm-nasu.com/).
+- Source (2026-12-17): [https://sgm-nasu.com/about/](https://sgm-nasu.com/about/).
+- Source (2026-12-17): [https://sgm-nasu.com/access/](https://sgm-nasu.com/access/).
+- Source (2026-12-17): [https://sgm-nasu.com/faq/](https://sgm-nasu.com/faq/).
+- Source (2026-12-17): [https://sgm-nasu.com/news/opentime2026-2027/](https://sgm-nasu.com/news/opentime2026-2027/).
+- Source (2026-12-17): [https://www.gyozakai.com/kirasse/](https://www.gyozakai.com/kirasse/).
+- Source (2026-12-17): [https://www.nasukogen.org/spotsearch/detail.php?id=100121227](https://www.nasukogen.org/spotsearch/detail.php?id=100121227).
+- Source (2026-12-17): [https://www.nikko-kankou.org/features/66](https://www.nikko-kankou.org/features/66).
+- Source (2026-12-17): [https://www.nikko-kankou.org/spot/10](https://www.nikko-kankou.org/spot/10).
+- Source (2026-12-17): [https://www.nikko-kankou.org/spot/1115](https://www.nikko-kankou.org/spot/1115).
+- Source (2026-12-17): [https://www.nikko-kankou.org/spot/117](https://www.nikko-kankou.org/spot/117).
+- Source (2026-12-17): [https://www.nikko-kankou.org/spot/12](https://www.nikko-kankou.org/spot/12).
+- Source (2026-12-17): [https://www.nikko-kankou.org/spot/16](https://www.nikko-kankou.org/spot/16).
+- Source (2026-12-17): [https://www.nikko-kankou.org/spot/18](https://www.nikko-kankou.org/spot/18).
+- Source (2026-12-17): [https://www.nikko-kankou.org/spot/6](https://www.nikko-kankou.org/spot/6).
+- Source (2026-12-17): [https://www.nikko-kankou.org/spot/691](https://www.nikko-kankou.org/spot/691).
+- Source (2026-12-17): [https://www.nikko-kankou.org/spot/832](https://www.nikko-kankou.org/spot/832).
+- Source (2026-12-17): [https://www.nikko-kankou.org/spot/833](https://www.nikko-kankou.org/spot/833).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=36.560771&mlon=139.885246#map=17/36.560771/139.885246](https://www.openstreetmap.org/?mlat=36.560771&mlon=139.885246#map=17/36.560771/139.885246).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=36.562652&mlon=139.885793#map=17/36.562652/139.885793](https://www.openstreetmap.org/?mlat=36.562652&mlon=139.885793#map=17/36.562652/139.885793).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=36.735307&mlon=139.481821#map=17/36.735307/139.481821](https://www.openstreetmap.org/?mlat=36.735307&mlon=139.481821#map=17/36.735307/139.481821).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=36.752639&mlon=139.59147#map=17/36.752639/139.59147](https://www.openstreetmap.org/?mlat=36.752639&mlon=139.59147#map=17/36.752639/139.59147).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=36.759009&mlon=139.45133#map=17/36.759009/139.45133](https://www.openstreetmap.org/?mlat=36.759009&mlon=139.45133#map=17/36.759009/139.45133).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=36.769392&mlon=139.453134#map=17/36.769392/139.453134](https://www.openstreetmap.org/?mlat=36.769392&mlon=139.453134#map=17/36.769392/139.453134).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=37.065746&mlon=140.024429#map=17/37.065746/140.024429](https://www.openstreetmap.org/?mlat=37.065746&mlon=140.024429#map=17/37.065746/140.024429).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=37.131104&mlon=140.037369#map=17/37.131104/140.037369](https://www.openstreetmap.org/?mlat=37.131104&mlon=140.037369#map=17/37.131104/140.037369).
+- Source (2026-12-17): [https://www.park-tochigi.com/tamozawa/](https://www.park-tochigi.com/tamozawa/).
+- Source (2026-12-17): [https://www.park-tochigi.com/tamozawa/access](https://www.park-tochigi.com/tamozawa/access).
+- Source (2026-12-17): [https://www.park-tochigi.com/tamozawa/faq](https://www.park-tochigi.com/tamozawa/faq).
+- Source (2026-12-17): [https://www.pref.tochigi.lg.jp/d04/parkinglot.html](https://www.pref.tochigi.lg.jp/d04/parkinglot.html).
+- Source (2026-12-17): [https://www.utsunomiya-cvb.org/spot/detail_10002.html](https://www.utsunomiya-cvb.org/spot/detail_10002.html).
+- Source (2026-12-17): [https://www.utsunomiya-cvb.org/spot/detail_10017.html](https://www.utsunomiya-cvb.org/spot/detail_10017.html).
+
+### ashikaga-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `editorial.fieldSources.recommendedVisitHours`, `durationMetadata.basis`.
+
+### ashikaga-flower-park-tochigi
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### kegon-falls-nikko
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### kinugawa-onsen
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### nikko-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `editorial.fieldSources.recommendedVisitHours`, `durationMetadata.basis`.
+
+### nikko-toshogu-shrine-tochigi
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### utsunomiya-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `recommendedVisitHours.min`, `editorial.fieldSources.recommendedVisitHours`, `durationMetadata.basis`.
+
+### utsunomiya-oya
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### ashikaga-shi-yakata
+
+- Changed paths: `relationships.parentDestinationId`, `relationships.nearbyDestinationIds`.
+
+### nikko-national-park
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### nasu
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### nasu-kogen-highlands
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### nasu-steam-onsen
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### lake-chuzenji-east-shore
+
+- Changed paths: `(whole destination record)`.
+
+### senjogahara-boardwalk-akanuma
+
+- Changed paths: `(whole destination record)`.
+
+### ryuzu-falls
+
+- Changed paths: `(whole destination record)`.
+
+### kirasse-gyoza-food-hall
+
+- Changed paths: `(whole destination record)`.
+
+### utsunomiya-futaarayama-shrine
+
+- Changed paths: `(whole destination record)`.
+
+### nasu-animal-kingdom
+
+- Changed paths: `(whole destination record)`.
+
+### nasu-stained-glass-museum
+
+- Changed paths: `(whole destination record)`.
+
+### tamozawa-imperial-villa-memorial-park
+
+- Changed paths: `(whole destination record)`.

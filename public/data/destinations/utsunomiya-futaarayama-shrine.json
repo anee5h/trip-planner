@@ -1,0 +1,434 @@
+{
+  "id": "utsunomiya-futaarayama-shrine",
+  "name": "Utsunomiya Futaarayama Shrine",
+  "nameJa": "宇都宮二荒山神社",
+  "aliases": [
+    "宇都宮二荒山神社",
+    "二荒山神社（宇都宮）",
+    "二荒山神社",
+    "ふたあらやまじんじゃ",
+    "うつのみやふたあらやまじんじゃ",
+    "ふたあらさん",
+    "Futaarayama Shrine",
+    "Utsunomiya Futaarayama Shrine",
+    "Utsunomiya Futaarayama Jinja",
+    "Futara-san"
+  ],
+  "prefecture": "Tochigi",
+  "region": "Kanto",
+  "kind": "shrine",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "notable",
+  "municipalityId": "Tochigi:utsunomiya",
+  "coordinates": {
+    "lat": 36.562652,
+    "lng": 139.885793
+  },
+  "categories": ["Shrine", "History", "Culture", "City"],
+  "tags": [
+    "Utsunomiya Futaarayama Shrine",
+    "宇都宮二荒山神社",
+    "Futaarayama Shrine",
+    "二荒山神社",
+    "Futara-san",
+    "ふたあらさん",
+    "Utsunomiya",
+    "宇都宮",
+    "Tochigi",
+    "栃木",
+    "Shrine",
+    "神社",
+    "Ichinomiya",
+    "一之宮",
+    "History",
+    "歴史",
+    "Gyoza Omikuji",
+    "餃子おみくじ"
+  ],
+  "description": "A historic Shinto shrine on Usagamine hill in central Utsunomiya, the former Ichinomiya of Shimotsuke Province and the spiritual centre around which the shrine town grew.",
+  "highlights": [
+    "Free shrine grounds with the main hall, 12 auxiliary shrines, stone steps and a wooded hilltop setting above the city",
+    "Historic Ichinomiya of Shimotsuke enshrining Toyokiirihiko no Mikoto, Omononushi no Mikoto and Kotoshironushi no Mikoto",
+    "Optional paid goshuin stamp, prayers and parking are separate from the free act of worship"
+  ],
+  "notes": "Utsunomiya Futaarayama Shrine's official history describes its hilltop site on Usagamine in central Utsunomiya, its origins in the legendary founding of Shimotsuke Province, its move to the present site in 838, its status as the province's Ichinomiya and its record in the 927 Engishiki register. The present hall was rebuilt in 1877 after the Boshin War, and the grounds include 12 auxiliary shrines, 95 stone steps and a wooded precinct with ginkgo, cherry and maple trees; the shrine is also associated with the city's name and with the nearby Gyoza Omikuji fortune slip. Official access information lists the grounds open 06:00–18:00, the shrine office and amulet counter 09:00–16:00, and prayer reception 08:30–15:50 with prayers from 09:00 every 30 minutes and the last at 16:00. The official prayer page lists individual prayer offerings from ¥7,000 after the April 1, 2026 revision, and goshuin stamps at ¥500. On-site parking has up to 300 spaces, costs ¥300 for 60 minutes or a maximum ¥1,500 for 12 hours, is open 08:00–21:00 and gives two hours free within those hours to worshippers booking a prayer; accessible spaces are on the east side of the grounds. Access is about 15 minutes on foot from Tobu Utsunomiya Station and about 20 minutes on foot or 5 minutes by bus from JR Utsunomiya Station's west exit. Hours and events may change for festivals and New Year, so check official notices.",
+  "notesJa": "宇都宮二荒山神社の公式由緒では、宇都宮市中心部の臼ヶ峰に鎮座し、下野国造の祖神を祀ったことに始まると伝えられ、承和5年（838年）に現在地へ遷座、延長5年（927年）の延喜式神名帳に名神大社として記載された下野国一之宮とされています。現在の社殿は戊辰戦争後の明治10年（1877年）の再建で、境内には十二の末社、95段の石段、イチョウ・桜・モミジなどの木々があり、地名「宇都宮」や「しあわせ餃子おみくじ」でも知られます。公式アクセス情報では境内6:00〜18:00、社務所・授与所9:00〜16:00、祈祷受付8:30〜15:50、祈祷は9:00から30分ごとで最終16:00と案内されています。祈祷ページでは令和8年4月1日改定後の個人祈祷初穂料7,000円から、御朱印は500円と案内されています。境内駐車場は最大300台、8:00〜21:00、60分300円・最大12時間1,500円で、祈祷申込者は利用時間内2時間無料、境内東側に車椅子駐車スペースがあります。アクセスは東武宇都宮駅から徒歩約15分、JR宇都宮駅西口から徒歩約20分またはバス約5分です。祭事や年末年始は時間が変わる場合があるため、公式のお知らせを確認してください。",
+  "parking": "Paid on-site parking for up to 300 cars: ¥300 per 60 minutes, maximum ¥1,500 per 12 hours; open 08:00–21:00; two hours free within those hours for visitors booking a prayer; wheelchair spaces on the east side of the grounds.",
+  "parkingJa": "境内駐車場（最大300台）は8:00〜21:00、60分300円・最大12時間1,500円。祈祷申込者は利用時間内2時間無料、境内東側に車椅子駐車スペースがあります。",
+  "openingHours": "Grounds open 06:00–18:00 daily; shrine office and amulet counter 09:00–16:00. Prayer reception 08:30–15:50, with prayers from 09:00 every 30 minutes and the last at 16:00; hours may change for festivals and New Year, so check official notices.",
+  "openingHoursJa": "境内は毎日6:00〜18:00、社務所・授与所は9:00〜16:00。祈祷受付は8:30〜15:50、祈祷は9:00から30分ごとで最終16:00です。祭事や年末年始は変更の場合があるため公式のお知らせを確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://futaarayamajinja.jp/oshirase/030802jikan/"
+  },
+  "content": {
+    "en": {
+      "name": "Utsunomiya Futaarayama Shrine",
+      "description": "A historic Shinto shrine on Usagamine hill in central Utsunomiya, the former Ichinomiya of Shimotsuke Province and the spiritual centre around which the shrine town grew.",
+      "highlights": [
+        "Free shrine grounds with the main hall, 12 auxiliary shrines, stone steps and a wooded hilltop setting above the city",
+        "Historic Ichinomiya of Shimotsuke enshrining Toyokiirihiko no Mikoto, Omononushi no Mikoto and Kotoshironushi no Mikoto",
+        "Optional paid goshuin stamp, prayers and parking are separate from the free act of worship"
+      ],
+      "notes": "Utsunomiya Futaarayama Shrine's official history describes its hilltop site on Usagamine in central Utsunomiya, its origins in the legendary founding of Shimotsuke Province, its move to the present site in 838, its status as the province's Ichinomiya and its record in the 927 Engishiki register. The present hall was rebuilt in 1877 after the Boshin War, and the grounds include 12 auxiliary shrines, 95 stone steps and a wooded precinct with ginkgo, cherry and maple trees; the shrine is also associated with the city's name and with the nearby Gyoza Omikuji fortune slip. Official access information lists the grounds open 06:00–18:00, the shrine office and amulet counter 09:00–16:00, and prayer reception 08:30–15:50 with prayers from 09:00 every 30 minutes and the last at 16:00. The official prayer page lists individual prayer offerings from ¥7,000 after the April 1, 2026 revision, and goshuin stamps at ¥500. On-site parking has up to 300 spaces, costs ¥300 for 60 minutes or a maximum ¥1,500 for 12 hours, is open 08:00–21:00 and gives two hours free within those hours to worshippers booking a prayer; accessible spaces are on the east side of the grounds. Access is about 15 minutes on foot from Tobu Utsunomiya Station and about 20 minutes on foot or 5 minutes by bus from JR Utsunomiya Station's west exit. Hours and events may change for festivals and New Year, so check official notices.",
+      "parking": "Paid on-site parking for up to 300 cars: ¥300 per 60 minutes, maximum ¥1,500 per 12 hours; open 08:00–21:00; two hours free within those hours for visitors booking a prayer; wheelchair spaces on the east side of the grounds.",
+      "openingHours": "Grounds open 06:00–18:00 daily; shrine office and amulet counter 09:00–16:00. Prayer reception 08:30–15:50, with prayers from 09:00 every 30 minutes and the last at 16:00; hours may change for festivals and New Year, so check official notices."
+    },
+    "ja": {
+      "name": "宇都宮二荒山神社",
+      "description": "宇都宮市中心部の臼ヶ峰に鎮座する歴史ある神社。下野国一之宮として、門前町宇都宮の発展の中心となった場所です。",
+      "highlights": [
+        "無料の境内に本殿・拝殿、十二の末社、95段の石段と木立が広がる",
+        "下野国一之宮として豊城入彦命・大物主命・事代主命を祀る",
+        "御朱印・祈祷・駐車場は境内の自由参拝とは別の任意料金"
+      ],
+      "notes": "宇都宮二荒山神社の公式由緒では、宇都宮市中心部の臼ヶ峰に鎮座し、下野国造の祖神を祀ったことに始まると伝えられ、承和5年（838年）に現在地へ遷座、延長5年（927年）の延喜式神名帳に名神大社として記載された下野国一之宮とされています。現在の社殿は戊辰戦争後の明治10年（1877年）の再建で、境内には十二の末社、95段の石段、イチョウ・桜・モミジなどの木々があり、地名「宇都宮」や「しあわせ餃子おみくじ」でも知られます。公式アクセス情報では境内6:00〜18:00、社務所・授与所9:00〜16:00、祈祷受付8:30〜15:50、祈祷は9:00から30分ごとで最終16:00と案内されています。祈祷ページでは令和8年4月1日改定後の個人祈祷初穂料7,000円から、御朱印は500円と案内されています。境内駐車場は最大300台、8:00〜21:00、60分300円・最大12時間1,500円で、祈祷申込者は利用時間内2時間無料、境内東側に車椅子駐車スペースがあります。アクセスは東武宇都宮駅から徒歩約15分、JR宇都宮駅西口から徒歩約20分またはバス約5分です。祭事や年末年始は時間が変わる場合があるため、公式のお知らせを確認してください。",
+      "parking": "境内駐車場（最大300台）は8:00〜21:00、60分300円・最大12時間1,500円。祈祷申込者は利用時間内2時間無料、境内東側に車椅子駐車スペースがあります。",
+      "openingHours": "境内は毎日6:00〜18:00、社務所・授与所は9:00〜16:00。祈祷受付は8:30〜15:50、祈祷は9:00から30分ごとで最終16:00です。祭事や年末年始は変更の場合があるため公式のお知らせを確認してください。"
+    }
+  },
+  "officialWebsite": "https://futaarayamajinja.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/%E5%AE%87%E9%83%BD%E5%AE%AE%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE_%E6%8B%9D%E6%AE%BF.JPG/1280px-%E5%AE%87%E9%83%BD%E5%AE%AE%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE_%E6%8B%9D%E6%AE%BF.JPG",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/%E5%AE%87%E9%83%BD%E5%AE%AE%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE_%E6%8B%9D%E6%AE%BF.JPG/1280px-%E5%AE%87%E9%83%BD%E5%AE%AE%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE_%E6%8B%9D%E6%AE%BF.JPG",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "attribution": "Saigen Jiro, Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%AE%87%E9%83%BD%E5%AE%AE%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE_%E6%8B%9D%E6%AE%BF.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for worshipping at the main hall, walking the auxiliary shrines and taking in the hilltop view; 1–2 hours."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Visit includes 95 stone steps to the main precinct and paths around the auxiliary shrines; station access is 15–20 minutes on foot from nearby stations."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 5,
+    "rainFriendly": 2,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "model",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "derived from indoorPercent=5, kind='shrine', walkingMin=45"
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.4,
+    "couple": 8.5,
+    "summer": 8,
+    "winter": 8.2,
+    "rain": 6.8,
+    "food": 7.6,
+    "photography": 8.4,
+    "relaxation": 8.5,
+    "value": 9.2,
+    "uniqueness": 8.3,
+    "family": 8,
+    "historyAndCulture": 8.9,
+    "walkability": 7.5
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.6,
+    "summer": 8,
+    "autumn": 8.8,
+    "winter": 8
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Wooded city shrine pleasant in spring and autumn; summer is humid, winter can be cold and New Year draws large crowds."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "The shrine grounds are open to worship free of charge with no admission ticket. Optional paid items are separate: goshuin shrine stamps are ¥500 at the shrine office; individual prayer offerings start at ¥7,000 after the April 1, 2026 revision (prayer reception 08:30–15:50); on-site parking is ¥300 per 60 minutes or ¥1,500 maximum per 12 hours, with two hours free for worshippers booking a prayer. The shrine itself therefore has no single admission product.",
+    "sourceUrls": [
+      "https://futaarayamajinja.jp/kitou/",
+      "https://futaarayamajinja.jp/oshirase/20260331/",
+      "https://futaarayamajinja.jp/access/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Goshuin shrine stamp at the shrine office: ¥500",
+        "price": 500,
+        "sourceUrl": "https://futaarayamajinja.jp/kitou/"
+      },
+      {
+        "name": "Individual prayer offering (初穂料): from ¥7,000 after the April 1, 2026 revision; prayer reception 08:30–15:50",
+        "price": 7000,
+        "sourceUrl": "https://futaarayamajinja.jp/oshirase/20260331/"
+      },
+      {
+        "name": "On-site parking: ¥300 per 60 minutes, maximum ¥1,500 per 12 hours; two hours free for prayer visitors",
+        "price": 300,
+        "sourceUrl": "https://futaarayamajinja.jp/access/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "The shrine's official access page lists Tobu Utsunomiya Station about 15 minutes on foot and JR Utsunomiya Station west exit about 20 minutes on foot or about 5 minutes by bus; Utsunomiya tourism also lists JR Utsunomiya Station bus access of about 5 minutes.",
+    "walkingMinutes": 15,
+    "sourceUrls": [
+      "https://futaarayamajinja.jp/access/",
+      "https://www.utsunomiya-cvb.org/spot/detail_10002.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "utsunomiya-city",
+    "nearbyDestinationIds": [
+      "utsunomiya-city",
+      "utsunomiya-oya",
+      "kirasse-gyoza-food-hall"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-527: added Utsunomiya Futaarayama Shrine as an open shrine precinct in Utsunomiya City with official history, hours and access, free-grounds scope, separate goshuin/prayer/parking components, 15-minute walking access and a public-domain Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://futaarayamajinja.jp/",
+        "title": "Utsunomiya Futaarayama Shrine official site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://futaarayamajinja.jp/access/",
+        "title": "Utsunomiya Futaarayama Shrine: access and parking",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://futaarayamajinja.jp/kitou/",
+        "title": "Utsunomiya Futaarayama Shrine: worship, prayers, goshuin and hours",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://futaarayamajinja.jp/oshirase/20260331/",
+        "title": "Utsunomiya Futaarayama Shrine: prayer fee revision notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://futaarayamajinja.jp/oshirase/030802jikan/",
+        "title": "Utsunomiya Futaarayama Shrine: opening and closing hours notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.utsunomiya-cvb.org/spot/detail_10002.html",
+        "title": "Utsunomiya Convention & Visitors Bureau: Utsunomiya Futaarayama Shrine",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E9%83%BD%E5%AE%AE%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE",
+        "title": "Japanese Wikipedia: 宇都宮二荒山神社",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:%E5%AE%87%E9%83%BD%E5%AE%AE%E4%BA%8C%E8%8D%92%E5%B1%B1%E7%A5%9E%E7%A4%BE_%E6%8B%9D%E6%AE%BF.JPG",
+        "title": "Wikimedia Commons: Utsunomiya Futaarayama Shrine hall",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=36.562652&mlon=139.885793#map=17/36.562652/139.885793",
+        "title": "OpenStreetMap coordinates: 36.562652, 139.885793",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://futaarayamajinja.jp/yuisyo/",
+          "title": "Utsunomiya Futaarayama Shrine: history",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.utsunomiya-cvb.org/spot/detail_10002.html",
+          "title": "Utsunomiya Convention & Visitors Bureau: shrine overview",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://futaarayamajinja.jp/yuisyo/",
+          "title": "Utsunomiya Futaarayama Shrine: history",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://futaarayamajinja.jp/keidai/",
+          "title": "Utsunomiya Futaarayama Shrine: grounds guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://futaarayamajinja.jp/kitou/",
+          "title": "Utsunomiya Futaarayama Shrine: prayers and goshuin",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://futaarayamajinja.jp/access/",
+          "title": "Utsunomiya Futaarayama Shrine: access and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.utsunomiya-cvb.org/spot/detail_10002.html",
+          "title": "Utsunomiya Convention & Visitors Bureau: shrine hours and events",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://futaarayamajinja.jp/oshirase/030802jikan/",
+          "title": "Utsunomiya Futaarayama Shrine: opening and closing hours notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.utsunomiya-cvb.org/spot/detail_10002.html",
+          "title": "Utsunomiya Convention & Visitors Bureau: shrine hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://futaarayamajinja.jp/kitou/",
+          "title": "Utsunomiya Futaarayama Shrine: prayer reception hours",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://futaarayamajinja.jp/kitou/",
+          "title": "Utsunomiya Futaarayama Shrine: prayers and goshuin",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://futaarayamajinja.jp/oshirase/20260331/",
+          "title": "Utsunomiya Futaarayama Shrine: prayer fee revision",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://futaarayamajinja.jp/access/",
+          "title": "Utsunomiya Futaarayama Shrine: parking fees",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.utsunomiya-cvb.org/spot/detail_10002.html",
+          "title": "Utsunomiya Convention & Visitors Bureau map pin: 36.562652, 139.885793",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=36.562652&mlon=139.885793#map=17/36.562652/139.885793",
+          "title": "OpenStreetMap coordinates: 36.562652, 139.885793",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://futaarayamajinja.jp/access/",
+          "title": "Utsunomiya Futaarayama Shrine: train, bus and walking access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.utsunomiya-cvb.org/spot/detail_10002.html",
+          "title": "Utsunomiya Convention & Visitors Bureau: public-transport access",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "comfort": [
+        {
+          "type": "calculated",
+          "url": "catalogue-model://kai-89",
+          "title": "comfort-model-v1; derived from indoorPercent=5, kind='shrine', walkingMin=45",
+          "accessedAt": "2026-08-14"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 6.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

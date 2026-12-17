@@ -977,6 +977,54 @@ for (const [ticket, id, name, description] of [
     "Daisen-ji Temple approach",
     /mountain temple approach leading to Daisen-ji/,
   ],
+  [
+    "KAI-527",
+    "lake-chuzenji-east-shore",
+    "Lake Chuzenji east shore",
+    /open east-shore lakeside of Lake Chuzenji/,
+  ],
+  [
+    "KAI-527",
+    "senjogahara-boardwalk-akanuma",
+    "Senjogahara boardwalk from Akanuma",
+    /flat boardwalk and nature-study loop into the roughly 400-hectare Senjogahara/,
+  ],
+  [
+    "KAI-527",
+    "ryuzu-falls",
+    "Ryuzu Falls",
+    /210-metre-long cascade in Oku-Nikko/,
+  ],
+  [
+    "KAI-527",
+    "kirasse-gyoza-food-hall",
+    "Kirasse Gyoza Food Hall",
+    /basement food hall run by the Utsunomiya Gyoza Association/,
+  ],
+  [
+    "KAI-527",
+    "utsunomiya-futaarayama-shrine",
+    "Utsunomiya Futaarayama Shrine",
+    /historic Shinto shrine on Usagamine hill/,
+  ],
+  [
+    "KAI-527",
+    "nasu-animal-kingdom",
+    "Nasu Animal Kingdom",
+    /family animal park in northern Nasu Town/,
+  ],
+  [
+    "KAI-527",
+    "nasu-stained-glass-museum",
+    "Nasu Stained Glass Museum",
+    /art museum in Nasu Town built in the style of an English Cotswolds manor house/,
+  ],
+  [
+    "KAI-527",
+    "tamozawa-imperial-villa-memorial-park",
+    "Tamozawa Imperial Villa Memorial Park",
+    /preserved former imperial villa and garden in Nikko/,
+  ],
 ] as const) {
   test(
     ticket + " guest can find " + name + " and add/save it",

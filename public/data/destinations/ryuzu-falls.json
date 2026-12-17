@@ -1,0 +1,353 @@
+{
+  "id": "ryuzu-falls",
+  "name": "Ryuzu Falls",
+  "nameJa": "竜頭ノ滝",
+  "aliases": [
+    "竜頭ノ滝",
+    "竜頭の滝",
+    "竜頭滝",
+    "りゅうずのたき",
+    "Ryuzu Falls",
+    "Ryūzu Falls",
+    "Ryuzu no Taki",
+    "Ryuzu-no-Taki"
+  ],
+  "prefecture": "Tochigi",
+  "region": "Kanto",
+  "kind": "waterfall",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Tochigi:nikko",
+  "coordinates": {
+    "lat": 36.759009,
+    "lng": 139.45133
+  },
+  "categories": ["Nature", "Waterfall", "Scenery", "Photography", "Hiking"],
+  "tags": [
+    "Ryuzu Falls",
+    "竜頭ノ滝",
+    "竜頭の滝",
+    "Ryuzu no Taki",
+    "Nikko",
+    "日光",
+    "Tochigi",
+    "栃木",
+    "Oku-Nikko",
+    "奥日光",
+    "Waterfall",
+    "滝",
+    "Scenery",
+    "風景",
+    "Autumn Foliage",
+    "紅葉",
+    "Rhododendron",
+    "ツツジ",
+    "Ryuzu-no-Chaya",
+    "龍頭之茶屋"
+  ],
+  "description": "A 210-metre-long cascade in Oku-Nikko where the Yukawa River splits around a central rock likened to a dragon's head, with free viewing paths beside the road to Yumoto Onsen.",
+  "highlights": [
+    "A 210-metre-long, roughly 10-metre-wide cascade known as one of Oku-Nikko's three famous waterfalls",
+    "Free to view from the observation deck and walking paths; the adjacent teahouse is a separate paid stop",
+    "Best in rhododendron season from May to June and during the early autumn foliage from late September"
+  ],
+  "notes": "Nikko City tourism describes Ryuzu Falls as a roughly 210-metre-long, 10-metre-wide cascade over stepped rock formed by lava from Mount Nantai, with the two central streams resembling a dragon's head and whiskers. It is counted among Oku-Nikko's three famous waterfalls alongside Kegon Falls and Yutaki, and the official page highlights the red-purple rhododendron from May to June and autumn foliage beginning in late September, said to be the earliest in Nikko City. Viewing is free from the observation deck and paths. The adjacent Ryuzu-no-Chaya teahouse is listed as open May–November 09:00–17:00 and December–April 10:00–16:00, with irregular closures in December–April; meals and snacks such as ozoni (¥700) and Shimui (¥450) are separate. Official tourism lists the Ryuzu Falls upper, middle and lower parking areas as free (16 large-bus spaces at the upper lot, plus middle and lower standard and large-bus spaces), though the lower lot near the fish pond can close in winter. Buses from JR Nikko and Tobu Nikko stations take about 65 minutes to the Ryuzu-no-taki stop, two minutes on foot from the falls, and the official tourism pages do not publish a numeric ordinary bus fare. Paths and roads can be icy or slippery in winter and after rain.",
+  "notesJa": "日光市公式観光サイトでは、竜頭滝は男体山の噴火による溶岩の上を約210m、幅約10mにわたって流れ落ちる渓流瀑で、滝つぼ近くが大きな岩によって二分され、その様子が竜の頭に見えることから名付けられたと案内されています。華厳滝、湯滝とともに奥日光三名瀑の一つとされ、5月〜6月のトウゴクミツバツツジと、日光市内で最も早いといわれる9月下旬ごろからの紅葉が見どころです。観瀑台と散策路からの見学は無料です。隣接する龍頭之茶屋は5月〜11月9:00〜17:00、12月〜4月10:00〜16:00で、12月〜4月は不定休、おぞう煮700円や施無畏450円などの飲食は別料金です。日光市観光協会は竜頭の滝上・中・下の駐車場を無料と案内し、上に大型16台、中・下にも普通車・大型車のスペースがあるとしていますが、養魚場前の下駐車場は冬季閉鎖となる場合があります。JR日光駅・東武日光駅からバス約65分の「竜頭の滝」バス停から徒歩約2分ですが、公式観光ページに通常バスの運賃記載はありません。冬や雨の後は遊歩道と道路の凍結・ぬかるみに注意してください。",
+  "parking": "Free parking at the Ryuzu Falls upper, middle and lower lots (Nikko City tourism lists 16 large-bus spaces at the upper lot, and standard and large-bus spaces at the middle and lower lots); the lower lot near the fish pond may close in winter.",
+  "parkingJa": "竜頭の滝上・中・下の駐車場は無料（上は大型16台、中・下にも普通車・大型車のスペース）。養魚場前の下駐車場は冬季閉鎖となる場合があります。",
+  "openingHours": "Open to view at any time; no gate or admission. Ryuzu-no-Chaya teahouse: May–November 09:00–17:00, December–April 10:00–16:00, with irregular closures in December–April. Paths may be icy or slippery in winter and after rain.",
+  "openingHoursJa": "見学は終日可能で、門や入場料はありません。龍頭之茶屋は5月〜11月9:00〜17:00、12月〜4月10:00〜16:00（12月〜4月は不定休）。冬や雨の後は遊歩道が凍結・ぬかるみやすいので注意してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.nikko-kankou.org/spot/6"
+  },
+  "content": {
+    "en": {
+      "name": "Ryuzu Falls",
+      "description": "A 210-metre-long cascade in Oku-Nikko where the Yukawa River splits around a central rock likened to a dragon's head, with free viewing paths beside the road to Yumoto Onsen.",
+      "highlights": [
+        "A 210-metre-long, roughly 10-metre-wide cascade known as one of Oku-Nikko's three famous waterfalls",
+        "Free to view from the observation deck and walking paths; the adjacent teahouse is a separate paid stop",
+        "Best in rhododendron season from May to June and during the early autumn foliage from late September"
+      ],
+      "notes": "Nikko City tourism describes Ryuzu Falls as a roughly 210-metre-long, 10-metre-wide cascade over stepped rock formed by lava from Mount Nantai, with the two central streams resembling a dragon's head and whiskers. It is counted among Oku-Nikko's three famous waterfalls alongside Kegon Falls and Yutaki, and the official page highlights the red-purple rhododendron from May to June and autumn foliage beginning in late September, said to be the earliest in Nikko City. Viewing is free from the observation deck and paths. The adjacent Ryuzu-no-Chaya teahouse is listed as open May–November 09:00–17:00 and December–April 10:00–16:00, with irregular closures in December–April; meals and snacks such as ozoni (¥700) and Shimui (¥450) are separate. Official tourism lists the Ryuzu Falls upper, middle and lower parking areas as free (16 large-bus spaces at the upper lot, plus middle and lower standard and large-bus spaces), though the lower lot near the fish pond can close in winter. Buses from JR Nikko and Tobu Nikko stations take about 65 minutes to the Ryuzu-no-taki stop, two minutes on foot from the falls, and the official tourism pages do not publish a numeric ordinary bus fare. Paths and roads can be icy or slippery in winter and after rain.",
+      "parking": "Free parking at the Ryuzu Falls upper, middle and lower lots (Nikko City tourism lists 16 large-bus spaces at the upper lot, and standard and large-bus spaces at the middle and lower lots); the lower lot near the fish pond may close in winter.",
+      "openingHours": "Open to view at any time; no gate or admission. Ryuzu-no-Chaya teahouse: May–November 09:00–17:00, December–April 10:00–16:00, with irregular closures in December–April. Paths may be icy or slippery in winter and after rain."
+    },
+    "ja": {
+      "name": "竜頭ノ滝",
+      "description": "奥日光・湯元温泉方面へ向かう国道沿いにある滝。湯川が中央の岩を挟んで二股に落ちる約210mの渓流瀑で、竜の頭に例えられています。",
+      "highlights": [
+        "長さ約210m・幅約10mの滝を、観瀑台と遊歩道から無料で見学",
+        "隣接する龍頭之茶屋の飲食は別料金。滝上・中・下の駐車場は無料",
+        "5月〜6月のトウゴクミツバツツジと9月下旬からの早い紅葉が見どころ"
+      ],
+      "notes": "日光市公式観光サイトでは、竜頭滝は男体山の噴火による溶岩の上を約210m、幅約10mにわたって流れ落ちる渓流瀑で、滝つぼ近くが大きな岩によって二分され、その様子が竜の頭に見えることから名付けられたと案内されています。華厳滝、湯滝とともに奥日光三名瀑の一つとされ、5月〜6月のトウゴクミツバツツジと、日光市内で最も早いといわれる9月下旬ごろからの紅葉が見どころです。観瀑台と散策路からの見学は無料です。隣接する龍頭之茶屋は5月〜11月9:00〜17:00、12月〜4月10:00〜16:00で、12月〜4月は不定休、おぞう煮700円や施無畏450円などの飲食は別料金です。日光市観光協会は竜頭の滝上・中・下の駐車場を無料と案内し、上に大型16台、中・下にも普通車・大型車のスペースがあるとしていますが、養魚場前の下駐車場は冬季閉鎖となる場合があります。JR日光駅・東武日光駅からバス約65分の「竜頭の滝」バス停から徒歩約2分ですが、公式観光ページに通常バスの運賃記載はありません。冬や雨の後は遊歩道と道路の凍結・ぬかるみに注意してください。",
+      "parking": "竜頭の滝上・中・下の駐車場は無料（上は大型16台、中・下にも普通車・大型車のスペース）。養魚場前の下駐車場は冬季閉鎖となる場合があります。",
+      "openingHours": "見学は終日可能で、門や入場料はありません。龍頭之茶屋は5月〜11月9:00〜17:00、12月〜4月10:00〜16:00（12月〜4月は不定休）。冬や雨の後は遊歩道が凍結・ぬかるみやすいので注意してください。"
+    }
+  },
+  "officialWebsite": "https://www.nikko-kankou.org/spot/6",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Ryuzu_no_taki_a.jpg/1280px-Ryuzu_no_taki_a.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Ryuzu_no_taki_a.jpg/1280px-Ryuzu_no_taki_a.jpg",
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "SS-707, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ryuzu_no_taki_a.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for viewing the falls from the observation deck and walking paths, plus an optional teahouse stop; 1–2 hours."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Short walk from the Ryuzu-no-taki bus stop and parking lots to the observation deck and path; steps and wet or icy surfaces require care."
+  },
+  "indoorPercent": 0,
+  "comfort": {
+    "heatTolerance": 5,
+    "rainFriendly": 4,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Open highland waterfall viewpoint with spray and shade; cold in winter and slippery in rain or snow."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.8,
+    "couple": 8.8,
+    "summer": 8.2,
+    "winter": 9,
+    "rain": 6.5,
+    "food": 7,
+    "photography": 9.3,
+    "relaxation": 8.4,
+    "value": 9.3,
+    "uniqueness": 8.5,
+    "family": 8.2,
+    "nature": 9.2,
+    "walkability": 8.2
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.4,
+    "summer": 8.2,
+    "autumn": 9.4,
+    "winter": 6.6
+  },
+  "bestMonths": [5, 6, 9, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Rhododendron peaks in May–June and autumn foliage starts in late September; winter ice and snow make walking more demanding."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Nikko City tourism presents Ryuzu Falls viewing as free, with no admission ticket for the observation deck and walking paths. Official tourism lists the Ryuzu Falls upper, middle and lower parking lots as free (no parking charge), while the adjacent Ryuzu-no-Chaya teahouse meals and snacks (for example ozoni ¥700, Shimui ¥450) and bus fares are separate paid choices. The falls itself therefore has no single admission product.",
+    "sourceUrls": [
+      "https://www.nikko-kankou.org/spot/6",
+      "https://www.nikko-kankou.org/spot/691"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Ryuzu-no-Chaya teahouse meals/snacks (e.g. ozoni ¥700, Shimui ¥450); seasonal hours and irregular closures December–April",
+        "price": 700,
+        "sourceUrl": "https://www.nikko-kankou.org/spot/691"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Nikko City tourism lists buses from JR Nikko Station or Tobu Nikko Station toward Yumoto Onsen taking about 65 minutes to the Ryuzu-no-taki stop, about 2 minutes on foot from the falls; by car it is about 30 minutes from Kiyotaki IC. The reviewed official tourism pages do not publish a numeric ordinary bus fare, so local transport cost is unavailable rather than estimated. Parking at the Ryuzu Falls lots is free, and paths or roads may be icy in winter."
+  },
+  "relationships": {
+    "parentDestinationId": "nikko-city",
+    "nearbyDestinationIds": [
+      "nikko-city",
+      "senjogahara-boardwalk-akanuma",
+      "lake-chuzenji-east-shore",
+      "kegon-falls-nikko",
+      "nikko-national-park",
+      "nikko-toshogu-shrine-tochigi",
+      "tamozawa-imperial-villa-memorial-park"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-527: added Ryuzu Falls as an open waterfall viewpoint in Nikko City with official coordinates and access, free-viewing/parking scope, separate teahouse costs, seasonal caveats and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "tourism_board",
+        "url": "https://www.nikko-kankou.org/spot/6",
+        "title": "Nikko City tourism: Ryuzu Falls",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.nikko-kankou.org/spot/691",
+        "title": "Nikko City tourism: Ryuzu-no-Chaya",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%AB%9C%E9%A0%AD%E3%81%AE%E6%BB%9D",
+        "title": "Japanese Wikipedia: 竜頭の滝",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Ryuzu_no_taki_a.jpg",
+        "title": "Wikimedia Commons: Ryuzu Falls",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=36.759009&mlon=139.45133#map=17/36.759009/139.45133",
+        "title": "OpenStreetMap coordinates: 36.759009, 139.45133",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/6",
+          "title": "Nikko City tourism: Ryuzu Falls overview",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%AB%9C%E9%A0%AD%E3%81%AE%E6%BB%9D",
+          "title": "Japanese Wikipedia: 竜頭の滝",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/6",
+          "title": "Nikko City tourism: Ryuzu Falls highlights and access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/691",
+          "title": "Nikko City tourism: Ryuzu-no-Chaya hours, menu and free parking",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/6",
+          "title": "Nikko City tourism: Ryuzu Falls",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/691",
+          "title": "Nikko City tourism: Ryuzu-no-Chaya hours",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/6",
+          "title": "Nikko City tourism: Ryuzu Falls",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/691",
+          "title": "Nikko City tourism: Ryuzu-no-Chaya prices and free parking",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/6",
+          "title": "Nikko City tourism map marker for Ryuzu Falls: 36.759009, 139.45133",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=36.759009&mlon=139.45133#map=17/36.759009/139.45133",
+          "title": "OpenStreetMap coordinates: 36.759009, 139.45133",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.nikko-kankou.org/spot/6",
+          "title": "Nikko City tourism: Ryuzu Falls access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}
