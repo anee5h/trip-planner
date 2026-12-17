@@ -1,3 +1,4 @@
+import { classifyPlanBudgetFit } from "@/shared/services/budget/budgetConstraint";
 import { useState, useMemo } from "react";
 import type {
   AdmissionPriceSelection,
@@ -67,6 +68,7 @@ export interface TripCostBreakdownWidgetProps {
   visitDate?: string;
   admissionSelection?: AdmissionPriceSelection;
   defaultExpanded?: boolean;
+  planStopIds?: readonly string[];
   hasGeneratedPlan?: boolean;
   planCostBreakdown?: GeneratedPlanCostResult;
   duration?: TripDuration;
@@ -113,6 +115,7 @@ export function TripCostBreakdownWidget({
   visitDate,
   admissionSelection,
   defaultExpanded = false,
+  planStopIds,
   hasGeneratedPlan = false,
   planCostBreakdown,
   duration = "fullDay",
@@ -635,7 +638,11 @@ export function TripCostBreakdownWidget({
     [admissionSelection],
   );
 
+  // Candidate estimates include default meals, so compare both sides before meal edits.
   const totalRangeMin = baseTotalRange?.[0];
+  const planBudgetState = hasGeneratedPlan
+    ? classifyPlanBudgetFit(planCostBreakdown, totalRange, budget)
+    : null;
   const lowerCostAlternatives = useMemo(() => {
     if (!isExpanded) return [];
     const candidates = findLowerCostAlternativeCandidates(
@@ -656,7 +663,9 @@ export function TripCostBreakdownWidget({
           duration,
           partySize,
           budgetTier,
-        }).total?.min,
+        }).total?.max,
+      2,
+      planStopIds,
     );
   }, [
     isExpanded,
@@ -667,6 +676,7 @@ export function TripCostBreakdownWidget({
     activeTransportMode,
     duration,
     totalRangeMin,
+    planStopIds,
     visitDate,
     alternativeAdmissionSelection,
     shouldIncludeOriginTravel,
@@ -793,6 +803,16 @@ export function TripCostBreakdownWidget({
               )}
             </div>
             <p className="text-xs text-slate-500 dark:text-slate-300">
+              {planBudgetState && budget != null && (
+                <span
+                  data-testid="plan-budget-fit"
+                  className="block font-semibold"
+                >
+                  {t(`planner.budgetEstimate.${planBudgetState}`, {
+                    amount: budget.toLocaleString("en-US"),
+                  })}
+                </span>
+              )}
               {mandatoryAdmissionDisclosure
                 ? `${t("planner.budgetEstimate.partialTotal")} — ${mandatoryAdmissionDisclosure}`
                 : budgetScopeNotice}

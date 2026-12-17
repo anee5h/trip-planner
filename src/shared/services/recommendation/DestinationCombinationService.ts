@@ -280,17 +280,19 @@ export function findLowerCostAlternativeCandidates(
  * Applies the canonical cheaper-than-current predicate to the complete
  * semantically eligible pool, then applies the UI display cap.
  */
-export function selectLowerCostAlternatives<T>(
+export function selectLowerCostAlternatives<T extends { id: string }>(
   candidates: readonly T[],
   currentMinimum: number | undefined,
-  candidateMinimum: (candidate: T) => number | undefined,
+  candidateMaximum: (candidate: T) => number | undefined,
   displayCap: number = 2,
+  excludedIds: readonly string[] = [],
 ): T[] {
   if (currentMinimum === undefined || displayCap <= 0) return [];
   return candidates
     .filter((candidate) => {
-      const minimum = candidateMinimum(candidate);
-      return minimum !== undefined && minimum <= currentMinimum;
+      if (excludedIds.includes(candidate.id)) return false;
+      const maximum = candidateMaximum(candidate);
+      return maximum !== undefined && maximum < currentMinimum;
     })
     .slice(0, displayCap);
 }

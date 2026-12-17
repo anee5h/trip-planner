@@ -61,6 +61,14 @@ const PREFECTURES = [
   "Okinawa",
 ];
 
+function stationSearchKey(name: string) {
+  return name
+    .normalize("NFKD")
+    .toLowerCase()
+    .replace(/[\u0300-\u036f\s-]/g, "")
+    .replace(/ou/g, "o");
+}
+
 interface StationInputProps {
   embedded?: boolean;
   allowCurrentLocation?: boolean;
@@ -95,6 +103,7 @@ export default function StationInput({
   );
   const [mode, setMode] = useState<"station" | "zip">("station");
   const [selectedPref, setSelectedPref] = useState<string>("Tokyo");
+  const [stationQuery, setStationQuery] = useState("");
   const [selectedStation, setSelectedStation] = useState<string>("");
   const [zipCode, setZipCode] = useState<string>("");
   const [isFetchingZip, setIsFetchingZip] = useState(false);
@@ -138,6 +147,7 @@ export default function StationInput({
   }, [embedded, isEditing, stationsLoaded]);
 
   useEffect(() => {
+    setStationQuery("");
     if (!savedOriginLabel) return;
 
     if (
@@ -165,6 +175,7 @@ export default function StationInput({
 
   const handlePrefChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
     const p = e.target.value;
+    setStationQuery("");
     setSelectedPref(p);
     setSelectedStation("");
   };
@@ -280,6 +291,11 @@ export default function StationInput({
     return stationsByPref[selectedPref] || [];
   }, [stationsByPref, selectedPref]);
 
+  const query = stationSearchKey(stationQuery);
+  const matches = query
+    ? stations.filter((st) => stationSearchKey(st.name).includes(query))
+    : stations;
+
   if (!isEditing && homeStation && !embedded) {
     return (
       <OriginLocationDisplay
@@ -359,20 +375,40 @@ export default function StationInput({
                 ))}
               </select>
 
-              <select
-                value={selectedStation}
-                onChange={handleStationChange}
-                aria-label={t("origin.station", "Station")}
-                className="bg-white dark:bg-slate-900 text-slate-800 dark:text-white border border-slate-300 dark:border-slate-700 rounded-lg px-2.5 py-2 text-base sm:text-sm font-semibold focus:outline-none focus:border-emerald-700 w-full sm:w-64"
-                disabled={stations.length === 0}
-              >
-                <option value="">{t("origin.selectStation")}</option>
-                {stations.map((st) => (
-                  <option key={st.name} value={st.name}>
-                    {getLocalizedStationNameOnly(st.name, locale)}
-                  </option>
-                ))}
-              </select>
+              <div className="flex min-w-0 flex-col gap-2 sm:w-64">
+                <input
+                  type="search"
+                  aria-label={t("origin.searchStations")}
+                  placeholder={t("origin.searchStations")}
+                  value={stationQuery}
+                  onChange={(event) => {
+                    setStationQuery(event.target.value);
+                    setSelectedStation("");
+                  }}
+                  className="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-base dark:border-slate-700 dark:bg-slate-900"
+                />
+                <span
+                  role="status"
+                  className={matches.length ? "sr-only" : "text-sm"}
+                >
+                  {stationsLoaded &&
+                    t("origin.stationMatches", { count: matches.length })}
+                </span>
+                <select
+                  value={selectedStation}
+                  onChange={handleStationChange}
+                  aria-label={t("origin.station", "Station")}
+                  className="bg-white dark:bg-slate-900 text-slate-800 dark:text-white border border-slate-300 dark:border-slate-700 rounded-lg px-2.5 py-2 text-base sm:text-sm font-semibold focus:outline-none focus:border-emerald-700 w-full sm:w-64"
+                  disabled={matches.length === 0}
+                >
+                  <option value="">{t("origin.selectStation")}</option>
+                  {matches.map((st) => (
+                    <option key={st.name} value={st.name}>
+                      {getLocalizedStationNameOnly(st.name, locale)}
+                    </option>
+                  ))}
+                </select>
+              </div>
             </div>
           ) : (
             <div className="flex flex-col gap-1">
