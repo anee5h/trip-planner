@@ -489,11 +489,15 @@ export default function DestinationDetails() {
       user?.user_metadata?.preferences?.duration ??
       user?.user_metadata?.preferences?.tripMode,
   );
-  const duration =
+  const requestedDuration =
     navState?.duration ??
     (hasExplicitTripContext ? tripContext.duration : undefined) ??
     savedDuration ??
     "fullDay";
+  // Explore's "any" is a browse filter, not a concrete trip length. Detail
+  // estimates (notably rental-car days) need a concrete day-trip duration.
+  const duration: TripDuration =
+    requestedDuration === "any" ? "fullDay" : requestedDuration;
 
   const savedTransportPrefs = useMemo(() => {
     const prefs = user?.user_metadata?.preferences;
