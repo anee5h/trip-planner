@@ -613,6 +613,10 @@
       "invalidCount": "有効な子どもの人数を入力してください。"
     },
     "budgetEstimate": {
+      "within": "予算¥{{amount}}以内の見込み",
+      "above": "予算¥{{amount}}を超える見込み",
+      "may_exceed": "予算¥{{amount}}を超える可能性があります",
+      "uncertain": "予算¥{{amount}}に収まるかは未確定です",
       "estimatedTripTotal": "旅行全体の概算",
       "onSiteEstimate": "現地費用の目安です。出発地を設定すると交通費も含まれます。",
       "onSiteShort": "現地のみ",
