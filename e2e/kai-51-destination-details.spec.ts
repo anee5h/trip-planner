@@ -310,7 +310,7 @@ test("a direct Kasama visit discovers the ceramic museum without the full index"
   expect(full).toEqual([]);
 });
 
-test("nearby and area links carry the incoming planner choices without forwarding the original rank", async ({
+test("nearby keeps planner choices without rank and guest area links clear transport", async ({
   page,
 }) => {
   const trip = {
@@ -349,8 +349,6 @@ test("nearby and area links carry the incoming planner choices without forwardin
   ).searchParams;
   expect(Object.fromEntries(params)).toMatchObject({
     partySize: "5",
-    car: "rental",
-    mode: "bus",
     date: "2027-04-10",
     budget: "45000",
     budgetKind: "custom",
@@ -358,6 +356,8 @@ test("nearby and area links carry the incoming planner choices without forwardin
   });
   // The planner's duration cap must not follow the traveller into an area.
   expect(params.has("duration")).toBe(false);
+  expect(params.has("car")).toBe(false);
+  expect(params.has("mode")).toBe(false);
   const hino = page
     .locator('section[aria-labelledby="overview-further"] a')
     .filter({ hasText: "Explore Hino city" });
