@@ -62,10 +62,31 @@ export default function TripDetails({
     [cataloguePlaces, trip.stops],
   );
   const savedPlanEstimate = useMemo(() => {
-    const groups = getItineraryGroups(trip.id);
-    return groups.find((group) => group.type === "generated_plan" && group.plan)
-      ?.plan?.totalBudgetRange;
-  }, [trip.id]);
+    const plan = getItineraryGroups(trip.id).find(
+      (group) => group.type === "generated_plan" && group.plan,
+    )?.plan;
+    if (!plan?.totalBudgetRange) return undefined;
+    const planDestinationIds = new Set(
+      plan.steps.flatMap((step) =>
+        step.type === "destination" && step.destination?.id
+          ? [step.destination.id]
+          : [],
+      ),
+    );
+    const tripDestinationIds = new Set(
+      trip.stops.flatMap((stop) =>
+        stop.type === "destination" && stop.destinationId
+          ? [stop.destinationId]
+          : [],
+      ),
+    );
+    if (planDestinationIds.size === 0) return undefined;
+    if (planDestinationIds.size !== tripDestinationIds.size) return undefined;
+    for (const destinationId of planDestinationIds) {
+      if (!tripDestinationIds.has(destinationId)) return undefined;
+    }
+    return plan.totalBudgetRange;
+  }, [trip.id, trip.stops, trip.updatedAt]);
   const [journal, setJournal] = useState(trip.journalNotes || "");
   const [isEditingTitle, setIsEditingTitle] = useState(false);
   const [titleInput, setTitleInput] = useState(trip.title);
