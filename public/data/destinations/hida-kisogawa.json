@@ -59,7 +59,9 @@
       "sortOrder": 27
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": ["iwamura-castle", "gifu-magome-juku"]
+  },
   "content": {
     "en": {
       "name": "Hida-Kisogawa Quasi-National Park",

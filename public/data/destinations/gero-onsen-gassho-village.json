@@ -1,0 +1,435 @@
+{
+  "id": "gero-onsen-gassho-village",
+  "name": "Gero Onsen Gassho Village",
+  "nameJa": "下呂温泉合掌村",
+  "aliases": [
+    "下呂温泉合掌村",
+    "げろおんせんがっしょうむら",
+    "Gero Onsen Gassho Village",
+    "Gassho Village",
+    "Gero Gassho-mura",
+    "下呂温泉 合掌村"
+  ],
+  "prefecture": "Gifu",
+  "region": "Chubu",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Gifu:gero",
+  "coordinates": {
+    "lat": 35.808399,
+    "lng": 137.250092
+  },
+  "categories": [
+    "Museum",
+    "Open-air Museum",
+    "Heritage",
+    "History",
+    "Culture",
+    "Nature",
+    "Family"
+  ],
+  "tags": [
+    "Gero Onsen Gassho Village",
+    "下呂温泉合掌村",
+    "Gero",
+    "下呂",
+    "Gifu",
+    "岐阜",
+    "Gassho-zukuri",
+    "合掌造り",
+    "Open-air Museum",
+    "野外博物館",
+    "Heritage",
+    "遺産",
+    "Museum",
+    "博物館",
+    "Onsen",
+    "温泉",
+    "Family",
+    "家族",
+    "Old Odo House",
+    "旧大戸家住宅"
+  ],
+  "description": "An open-air museum in Gero Onsen with ten relocated gassho-zukuri houses centred on the nationally important Old Odo House, a folk museum, craft workshops, a hillside seasonal garden and footbath, about 6 minutes by bus or 20 minutes on foot from JR Gero Station.",
+  "highlights": [
+    "Explore ten relocated gassho-zukuri farmhouses, including the National Important Cultural Property Old Odo House",
+    "Walk the seasonal garden of cherry and maple trees, try the footbath and visit the folk museum and craft studios",
+    "Family stop with a 175-metre roller slide (¥100) and hands-on pottery, painting and washi experiences separate from admission"
+  ],
+  "notes": "Gero Onsen Gassho Village is at 2369 Mori, Gero City, Gifu Prefecture. The official guide lists 08:30–17:00 (last entry 16:30), open year-round except some facilities may close temporarily; on December 31 and January 1–2 the hours are 09:00–16:00. The village is made up of ten gassho-zukuri buildings moved mainly from Shirakawa-go and Gokayama, centred on the nationally important Old Odo House (built 1833–1846 and moved here in 1963), with a folk museum, the Endo collection, a frog shrine, footbath, the 175-metre forest slide (¥100 per ride, age 3+), and the seasonal garden. Admission is ¥800 for adults (high school and older), ¥400 for elementary and junior high school students, with group rates for 20+ (¥720/¥360), 50+ (¥640/¥320) and 100+ (¥560/¥280); disability certificate holders and one caregiver pay half price. Separate craft experiences include pottery from ¥2,800, painting from ¥900 and washi papermaking from ¥1,100 (shipping separate). Free parking has 150 spaces around the village (Gifu Prefecture tourism lists 92 standard and 2 large-bus spaces); wheelchairs and strollers can be borrowed free at the village, and there is a baby room. Outside food is not allowed except for school groups, pets must be carried or caged, and smoking is restricted to designated areas. The official access page says the Nohi Bus Gassho-mura line runs from JR Gero Station to the Gassho-mura stop in about 6 minutes (adult one-way ¥100, child ¥50; timetable marked as of October 8, 2023, so recheck current service), or it is about 20 minutes on foot; by car it is about 1 hour from Takayama via Route 41 and about 5 minutes from Gero IC.",
+  "notesJa": "下呂温泉合掌村は岐阜県下呂市森2369にあります。公式案内では8:30〜17:00（最終入場16:30）、年中無休（一部施設は臨時休業あり）、12月31日・1月1日・2日は9:00〜16:00です。白川郷や五箇山から移築された10棟の合掌造り家屋を中心に、国指定重要文化財の旧大戸家住宅、民俗資料館、円空館、かえる神社、合掌の足湯、全長175mの森の滑り台（1回100円・3歳以上）、歳時記の森などがあります。入場料は大人（高校生以上）800円、小中学生400円、20名以上は大人720円・小人360円、50名以上は640円・320円、100名以上は560円・280円、身体・療育・精神手帳受給者と介助者1名は半額です。別料金の体験として陶芸体験2,800円〜、絵付け体験900円〜、絵漉き体験1,100円〜（作品の送料別）があります。駐車場は周辺に150台（岐阜県観光公式サイトでは普通車92台・大型バス2台）があり無料、車椅子・ベビーカーは無料貸出し、赤ちゃん休憩室があります。保育園・小学校等の見学以外は弁当等の持ち込み飲食不可、ペットはケージ・抱っこでの入場（飲食店・売店・飛騨工房は不可）、喫煙は指定場所のみです。公式アクセスではJR下呂駅前から濃飛バス合掌村線で約6分「合掌村」下車すぐ（大人片道100円・小人50円、時刻表はR5.10.8現在のため最新運行を確認）、または徒歩約20分、車は高山から国道41号で約1時間、下呂ICから約5分と案内されています。",
+  "parking": "Free parking for 150 cars in municipal lots around the village (Gifu Prefecture tourism lists 92 standard spaces and 2 large-bus spaces); large buses are asked to use the Gassho-mura-mae lot. Parking is separate from admission.",
+  "parkingJa": "合掌村周辺の市営駐車場は無料で150台（岐阜県観光公式サイトでは普通車92台・大型バス2台）。大型バスは合掌村前駐車場を利用します。駐車料金は入場料と別です。",
+  "openingHours": "08:30–17:00 (last entry 16:30), open year-round except some facilities may close temporarily; December 31 and January 1–2 hours are 09:00–16:00. Allow about 60 minutes for the village, plus time for craft experiences.",
+  "openingHoursJa": "8:30〜17:00（最終入場16:30）、年中無休（一部施設は臨時休業あり）。12月31日・1月1日・2日は9:00〜16:00。村内見学の目安は約60分（体験時間別）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.gero-gassho.jp/info/"
+  },
+  "content": {
+    "en": {
+      "name": "Gero Onsen Gassho Village",
+      "description": "An open-air museum in Gero Onsen with ten relocated gassho-zukuri houses centred on the nationally important Old Odo House, a folk museum, craft workshops, a hillside seasonal garden and footbath, about 6 minutes by bus or 20 minutes on foot from JR Gero Station.",
+      "highlights": [
+        "Explore ten relocated gassho-zukuri farmhouses, including the National Important Cultural Property Old Odo House",
+        "Walk the seasonal garden of cherry and maple trees, try the footbath and visit the folk museum and craft studios",
+        "Family stop with a 175-metre roller slide (¥100) and hands-on pottery, painting and washi experiences separate from admission"
+      ],
+      "notes": "Gero Onsen Gassho Village is at 2369 Mori, Gero City, Gifu Prefecture. The official guide lists 08:30–17:00 (last entry 16:30), open year-round except some facilities may close temporarily; on December 31 and January 1–2 the hours are 09:00–16:00. The village is made up of ten gassho-zukuri buildings moved mainly from Shirakawa-go and Gokayama, centred on the nationally important Old Odo House (built 1833–1846 and moved here in 1963), with a folk museum, the Endo collection, a frog shrine, footbath, the 175-metre forest slide (¥100 per ride, age 3+), and the seasonal garden. Admission is ¥800 for adults (high school and older), ¥400 for elementary and junior high school students, with group rates for 20+ (¥720/¥360), 50+ (¥640/¥320) and 100+ (¥560/¥280); disability certificate holders and one caregiver pay half price. Separate craft experiences include pottery from ¥2,800, painting from ¥900 and washi papermaking from ¥1,100 (shipping separate). Free parking has 150 spaces around the village (Gifu Prefecture tourism lists 92 standard and 2 large-bus spaces); wheelchairs and strollers can be borrowed free at the village, and there is a baby room. Outside food is not allowed except for school groups, pets must be carried or caged, and smoking is restricted to designated areas. The official access page says the Nohi Bus Gassho-mura line runs from JR Gero Station to the Gassho-mura stop in about 6 minutes (adult one-way ¥100, child ¥50; timetable marked as of October 8, 2023, so recheck current service), or it is about 20 minutes on foot; by car it is about 1 hour from Takayama via Route 41 and about 5 minutes from Gero IC.",
+      "parking": "Free parking for 150 cars in municipal lots around the village (Gifu Prefecture tourism lists 92 standard spaces and 2 large-bus spaces); large buses are asked to use the Gassho-mura-mae lot. Parking is separate from admission.",
+      "openingHours": "08:30–17:00 (last entry 16:30), open year-round except some facilities may close temporarily; December 31 and January 1–2 hours are 09:00–16:00. Allow about 60 minutes for the village, plus time for craft experiences."
+    },
+    "ja": {
+      "name": "下呂温泉合掌村",
+      "description": "岐阜県下呂市森にある野外博物館。白川郷などから移築された10棟の合掌造り家屋と国指定重要文化財の旧大戸家住宅、民俗資料館、体験工房、歳時記の森、足湯などを楽しめます。JR下呂駅からバス約6分・徒歩約20分です。",
+      "highlights": [
+        "国指定重要文化財の旧大戸家住宅を中心に10棟の合掌造り家屋を散策",
+        "桜や紅葉の歳時記の森、合掌の足湯、民俗資料館、飛騨工房の体験",
+        "1回100円の森の滑り台や絵付け・陶芸・紙漉き体験（別料金）もある家族向けスポット"
+      ],
+      "notes": "下呂温泉合掌村は岐阜県下呂市森2369にあります。公式案内では8:30〜17:00（最終入場16:30）、年中無休（一部施設は臨時休業あり）、12月31日・1月1日・2日は9:00〜16:00です。白川郷や五箇山から移築された10棟の合掌造り家屋を中心に、国指定重要文化財の旧大戸家住宅、民俗資料館、円空館、かえる神社、合掌の足湯、全長175mの森の滑り台（1回100円・3歳以上）、歳時記の森などがあります。入場料は大人（高校生以上）800円、小中学生400円、20名以上は大人720円・小人360円、50名以上は640円・320円、100名以上は560円・280円、身体・療育・精神手帳受給者と介助者1名は半額です。別料金の体験として陶芸体験2,800円〜、絵付け体験900円〜、絵漉き体験1,100円〜（作品の送料別）があります。駐車場は周辺に150台（岐阜県観光公式サイトでは普通車92台・大型バス2台）があり無料、車椅子・ベビーカーは無料貸出し、赤ちゃん休憩室があります。保育園・小学校等の見学以外は弁当等の持ち込み飲食不可、ペットはケージ・抱っこでの入場（飲食店・売店・飛騨工房は不可）、喫煙は指定場所のみです。公式アクセスではJR下呂駅前から濃飛バス合掌村線で約6分「合掌村」下車すぐ（大人片道100円・小人50円、時刻表はR5.10.8現在のため最新運行を確認）、または徒歩約20分、車は高山から国道41号で約1時間、下呂ICから約5分と案内されています。",
+      "parking": "合掌村周辺の市営駐車場は無料で150台（岐阜県観光公式サイトでは普通車92台・大型バス2台）。大型バスは合掌村前駐車場を利用します。駐車料金は入場料と別です。",
+      "openingHours": "8:30〜17:00（最終入場16:30）、年中無休（一部施設は臨時休業あり）。12月31日・1月1日・2日は9:00〜16:00。村内見学の目安は約60分（体験時間別）。"
+    }
+  },
+  "officialWebsite": "https://www.gero-gassho.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Gero_Onsen_Gassho-mura_1.jpg/1280px-Gero_Onsen_Gassho-mura_1.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Gero_Onsen_Gassho-mura_1.jpg/1280px-Gero_Onsen_Gassho-mura_1.jpg",
+  "heroImageSubject": {
+    "en": "Gassho-zukuri houses at Gero Onsen Gassho Village",
+    "ja": "下呂温泉合掌村の合掌造り家屋"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Miyuki Meinaka, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gero_Onsen_Gassho-mura_1.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Official guide estimates about 60 minutes for the village; allow 1.5–3 hours including the seasonal garden, museum and a craft experience."
+  },
+  "walkingMin": 90,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Hillside village with slopes, steps and paths through the gassho houses and seasonal garden; allow about 60–90 minutes on foot during the visit. Free wheelchairs and strollers are available at the village."
+  },
+  "indoorPercent": 25,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 4,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Open-air hillside village with some house interiors and covered areas; rain makes paths slippery, summer is warm and humid, and winter is cold with snow possible."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.6,
+    "couple": 8.7,
+    "summer": 8.2,
+    "winter": 7.6,
+    "rain": 6.4,
+    "food": 7.4,
+    "photography": 9,
+    "relaxation": 8.8,
+    "value": 8.4,
+    "uniqueness": 8.8,
+    "family": 9,
+    "historyAndCulture": 9,
+    "walkability": 8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.8,
+    "summer": 8.3,
+    "autumn": 9,
+    "winter": 7.4
+  },
+  "bestMonths": [4, 5, 6, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Cherry blossoms in early April, fresh green, and maple foliage from early November are the scenic peaks; the village is open year-round but summer is humid and winter can bring snow and cold."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 800,
+      "max": 800
+    },
+    "scope": "general_entry",
+    "basis": "Official Gero Onsen Gassho Village guide lists ordinary adult (high school and older) admission at ¥800, elementary and junior high school children ¥400, group rates for 20+ (adult ¥720 / child ¥360), 50+ (¥640 / ¥320) and 100+ (¥560 / ¥280), and half price for disability certificate holders and one caregiver. The 175-metre forest slide (¥100 per ride, age 3+) and craft experiences (pottery from ¥2,800, painting from ¥900, washi papermaking from ¥1,100, shipping separate) are additional paid options; parking is free. No date-limited change to the ordinary adult admission is posted.",
+    "sourceUrls": [
+      "https://www.gero-gassho.jp/info/",
+      "https://www.kankou-gifu.jp/spot/detail_1200.html",
+      "https://www.gero-gassho.jp/gassho/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Forest slide (per ride, age 3+)",
+        "price": 100,
+        "sourceUrl": "https://www.gero-gassho.jp/info/"
+      },
+      {
+        "name": "Craft experience: painting / washi papermaking / pottery (from ¥900 / ¥1,100 / ¥2,800; shipping separate)",
+        "price": 900,
+        "sourceUrl": "https://www.kankou-gifu.jp/spot/detail_1200.html"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "The official Gifu Prefecture tourism page says Gero Onsen Gassho Village is about 20 minutes on foot or about 6 minutes by Nohi Bus Gassho-mura line from JR Gero Station. The village access page lists the Gassho-mura stop right at the site, with adult one-way bus fare ¥100 / child ¥50 and a timetable marked as of October 8, 2023, so check current service; free parking is available around the village.",
+    "walkingMinutes": 20,
+    "sourceUrls": [
+      "https://www.kankou-gifu.jp/spot/detail_1200.html",
+      "https://www.gero-gassho.jp/access/",
+      "https://www.gero-gassho.jp/info/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "gero-city",
+    "nearbyDestinationIds": ["gero-city", "gero-onsen", "takayama-city"]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-529: added Gero Onsen Gassho Village in Gero City with official hours, New Year special hours and temporary-closure caveat, verified adult ¥800 admission with separate slide/craft prices and free parking, 20-minute station walk with dated bus-fare caveat, and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.gero-gassho.jp/",
+        "title": "Gero Onsen Gassho Village official website",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.gero-gassho.jp/info/",
+        "title": "Gero Onsen Gassho Village: general information, hours and fees",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.gero-gassho.jp/access/",
+        "title": "Gero Onsen Gassho Village: access and bus timetable",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.gero-gassho.jp/gassho/",
+        "title": "Gero Onsen Gassho Village: Gassho no Sato guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.kankou-gifu.jp/spot/detail_1200.html",
+        "title": "Gifu Prefecture Tourism: Gero Onsen Gassho Village",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.gero-spa.com/spot/detail_12.html",
+        "title": "Gero Onsen Tourism Association: Gassho Village",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%91%82%E6%B8%A9%E6%B3%89%E5%90%88%E6%8E%8C%E6%9D%91",
+        "title": "Japanese Wikipedia: 下呂温泉合掌村",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Gero_Onsen_Gassho-mura_1.jpg",
+        "title": "Wikimedia Commons: Gero Onsen Gassho-mura 1",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E4%B8%8B%E5%91%82%E5%B8%82%E6%A3%AE2369",
+        "title": "GSI address search: 岐阜県下呂市森2369",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=35.808399&mlon=137.250092#map=17/35.808399/137.250092",
+        "title": "OpenStreetMap coordinates: 35.808399, 137.250092",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.gero-gassho.jp/info/",
+          "title": "Gero Onsen Gassho Village: overview and zones",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.gero-gassho.jp/gassho/",
+          "title": "Gero Onsen Gassho Village: Gassho no Sato",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.gero-gassho.jp/info/",
+          "title": "Gero Onsen Gassho Village: hours, fees and visitor guidance",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.gero-gassho.jp/access/",
+          "title": "Gero Onsen Gassho Village: access and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.kankou-gifu.jp/spot/detail_1200.html",
+          "title": "Gifu Prefecture Tourism: fees and access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.gero-spa.com/spot/detail_12.html",
+          "title": "Gero Onsen Tourism Association: Gassho Village",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%91%82%E6%B8%A9%E6%B3%89%E5%90%88%E6%8E%8C%E6%9D%91",
+          "title": "Japanese Wikipedia: 下呂温泉合掌村",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.gero-gassho.jp/info/",
+          "title": "Gero Onsen Gassho Village: hours and closures",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.kankou-gifu.jp/spot/detail_1200.html",
+          "title": "Gifu Prefecture Tourism: hours",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.gero-gassho.jp/info/",
+          "title": "Gero Onsen Gassho Village: admission fees and slide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.gero-gassho.jp/gassho/",
+          "title": "Gero Onsen Gassho Village: facilities",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.kankou-gifu.jp/spot/detail_1200.html",
+          "title": "Gifu Prefecture Tourism: admission and experiences",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E4%B8%8B%E5%91%82%E5%B8%82%E6%A3%AE2369",
+          "title": "GSI address search: 岐阜県下呂市森2369",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=35.808399&mlon=137.250092#map=17/35.808399/137.250092",
+          "title": "OpenStreetMap coordinates: 35.808399, 137.250092",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.gero-gassho.jp/access/",
+          "title": "Gero Onsen Gassho Village: access and bus fare",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.kankou-gifu.jp/spot/detail_1200.html",
+          "title": "Gifu Prefecture Tourism: station walk and bus",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.gero-gassho.jp/info/",
+          "title": "Gero Onsen Gassho Village: general information",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-7\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

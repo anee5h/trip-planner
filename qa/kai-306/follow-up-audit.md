@@ -2316,3 +2316,173 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### akame-48-waterfalls-walking-route
 
 - Changed paths: `(whole destination record)`.
+
+## 32. KAI-529 add Gifu places and repair hubs
+
+- Date: 2026-12-17.
+- Reason: Add the seven Gifu candidates (Hida no Sato, Miyagawa Morning Market and Takayama Jinya in Takayama City; Shinhotaka Ropeway in the remote Okuhida area of Takayama City; Sekigahara Battlefield Memorial Museum in Sekigahara Town; Gero Onsen Gassho Village in Gero City; and Gujo Food Sample Workshop Sample Kobo in Gujo City), repair and feature valid same-municipality sights under the existing Takayama City, Gero City and Gifu City hubs, keep remote Okuhida/Shinhotaka and Shirakawa-go region-scoped without false old-town parentage, preserve existing IDs/URLs/content and broad park records, and remove stale cross-prefecture template nearby links across the Gifu cluster while repairing same-prefecture nearby links.
+- Related PR: KAI-529 (Local work).
+- Canonical SHA-256: `71217b43ef80` → `afdc1025fc83`.
+- Revert: no.
+
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:2002-10-13_Hida_Folk_Village_House1.jpg](https://commons.wikimedia.org/wiki/File:2002-10-13_Hida_Folk_Village_House1.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:2016-06-29_Gujo-Hachiman_Old_Street%EF%BC%88%E9%83%A1%E4%B8%8A%E5%85%AB%E5%B9%A1%E3%81%AE%E4%BC%9D%E7%B5%B1%E7%9A%84%E7%94%BA%E4%B8%A6%E3%81%BF%EF%BC%89DSCF7822.jpg](https://commons.wikimedia.org/wiki/File:2016-06-29_Gujo-Hachiman_Old_Street%EF%BC%88%E9%83%A1%E4%B8%8A%E5%85%AB%E5%B9%A1%E3%81%AE%E4%BC%9D%E7%B5%B1%E7%9A%84%E7%94%BA%E4%B8%A6%E3%81%BF%EF%BC%89DSCF7822.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:2024-10-27_Takayama_Jinya.jpg](https://commons.wikimedia.org/wiki/File:2024-10-27_Takayama_Jinya.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Gero_Onsen_Gassho-mura_1.jpg](https://commons.wikimedia.org/wiki/File:Gero_Onsen_Gassho-mura_1.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Gifu_Sekigahara_Battlefield_Memorial_Museum.jpg](https://commons.wikimedia.org/wiki/File:Gifu_Sekigahara_Battlefield_Memorial_Museum.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Hida-Takayama_Miyagawa_Morning_Market_(15668520238).jpg](<https://commons.wikimedia.org/wiki/File:Hida-Takayama_Miyagawa_Morning_Market_(15668520238).jpg>).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Shinhotaka_Ropeway_002.jpg](https://commons.wikimedia.org/wiki/File:Shinhotaka_Ropeway_002.jpg).
+- Source (2026-12-17): [https://hidanosato.com/](https://hidanosato.com/).
+- Source (2026-12-17): [https://hidanosato.com/access/](https://hidanosato.com/access/).
+- Source (2026-12-17): [https://hidanosato.com/english12.htm](https://hidanosato.com/english12.htm).
+- Source (2026-12-17): [https://hidanosato.com/facility-introduction/](https://hidanosato.com/facility-introduction/).
+- Source (2026-12-17): [https://hidanosato.com/faq/](https://hidanosato.com/faq/).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%91%82%E6%B8%A9%E6%B3%89%E5%90%88%E6%8E%8C%E6%9D%91](https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%91%82%E6%B8%A9%E6%B3%89%E5%90%88%E6%8E%8C%E6%9D%91).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B7%9D%E6%9C%9D%E5%B8%82](https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B7%9D%E6%9C%9D%E5%B8%82).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E5%B2%90%E9%98%9C%E9%96%A2%E3%82%B1%E5%8E%9F%E5%8F%A4%E6%88%A6%E5%A0%B4%E8%A8%98%E5%BF%B5%E9%A4%A8](https://ja.wikipedia.org/wiki/%E5%B2%90%E9%98%9C%E9%96%A2%E3%82%B1%E5%8E%9F%E5%8F%A4%E6%88%A6%E5%A0%B4%E8%A8%98%E5%BF%B5%E9%A4%A8).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E6%96%B0%E7%A9%82%E9%AB%98%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4](https://ja.wikipedia.org/wiki/%E6%96%B0%E7%A9%82%E9%AB%98%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E9%A3%9B%E9%A8%A8%E6%B0%91%E4%BF%97%E6%9D%91](https://ja.wikipedia.org/wiki/%E9%A3%9B%E9%A8%A8%E6%B0%91%E4%BF%97%E6%9D%91).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E9%99%A3%E5%B1%8B](https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E9%99%A3%E5%B1%8B).
+- Source (2026-12-17): [https://jinya.gifu.jp/](https://jinya.gifu.jp/).
+- Source (2026-12-17): [https://jinya.gifu.jp/about/](https://jinya.gifu.jp/about/).
+- Source (2026-12-17): [https://jinya.gifu.jp/guide/access/](https://jinya.gifu.jp/guide/access/).
+- Source (2026-12-17): [https://jinya.gifu.jp/guide/info/](https://jinya.gifu.jp/guide/info/).
+- Source (2026-12-17): [https://jinya.gifu.jp/highlight/](https://jinya.gifu.jp/highlight/).
+- Source (2026-12-17): [https://jinya.gifu.jp/news/%e3%81%9d%e3%81%ae%e4%bb%96/p713/](https://jinya.gifu.jp/news/%e3%81%9d%e3%81%ae%e4%bb%96/p713/).
+- Source (2026-12-17): [https://jinya.gifu.jp/news/information/p642/](https://jinya.gifu.jp/news/information/p642/).
+- Source (2026-12-17): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E4%B8%8B%E5%91%82%E5%B8%82%E6%A3%AE2369](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E4%B8%8B%E5%91%82%E5%B8%82%E6%A3%AE2369).
+- Source (2026-12-17): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E4%B8%8D%E7%A0%B4%E9%83%A1%E9%96%A2%E3%82%B1%E5%8E%9F%E7%94%BA%E9%96%A2%E3%82%B1%E5%8E%9F894-55](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E4%B8%8D%E7%A0%B4%E9%83%A1%E9%96%A2%E3%82%B1%E5%8E%9F%E7%94%BA%E9%96%A2%E3%82%B1%E5%8E%9F894-55).
+- Source (2026-12-17): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E9%83%A1%E4%B8%8A%E5%B8%82%E5%85%AB%E5%B9%A1%E7%94%BA%E6%A9%8B%E6%9C%AC%E7%94%BA956](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E9%83%A1%E4%B8%8A%E5%B8%82%E5%85%AB%E5%B9%A1%E7%94%BA%E6%A9%8B%E6%9C%AC%E7%94%BA956).
+- Source (2026-12-17): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E9%AB%98%E5%B1%B1%E5%B8%82%E4%B8%8A%E5%B2%A1%E6%9C%AC%E7%94%BA1-590](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E9%AB%98%E5%B1%B1%E5%B8%82%E4%B8%8A%E5%B2%A1%E6%9C%AC%E7%94%BA1-590).
+- Source (2026-12-17): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E9%AB%98%E5%B1%B1%E5%B8%82%E4%B8%8B%E4%B8%89%E4%B9%8B%E7%94%BA](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E9%AB%98%E5%B1%B1%E5%B8%82%E4%B8%8B%E4%B8%89%E4%B9%8B%E7%94%BA).
+- Source (2026-12-17): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E9%AB%98%E5%B1%B1%E5%B8%82%E5%85%AB%E8%BB%92%E7%94%BA1-5](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E9%AB%98%E5%B1%B1%E5%B8%82%E5%85%AB%E8%BB%92%E7%94%BA1-5).
+- Source (2026-12-17): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%96%B0%E7%A9%82%E9%AB%98%E6%B8%A9%E6%B3%89%E9%A7%85](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%96%B0%E7%A9%82%E9%AB%98%E6%B8%A9%E6%B3%89%E9%A7%85).
+- Source (2026-12-17): [https://samplekobo.com/](https://samplekobo.com/).
+- Source (2026-12-17): [https://samplekobo.com/about/](https://samplekobo.com/about/).
+- Source (2026-12-17): [https://samplekobo.com/access/](https://samplekobo.com/access/).
+- Source (2026-12-17): [https://samplekobo.com/experience/](https://samplekobo.com/experience/).
+- Source (2026-12-17): [https://samplekobo.com/experience/kojin/](https://samplekobo.com/experience/kojin/).
+- Source (2026-12-17): [https://samplekobo.com/information/1697.html](https://samplekobo.com/information/1697.html).
+- Source (2026-12-17): [https://samplekobo.com/information/1708.html](https://samplekobo.com/information/1708.html).
+- Source (2026-12-17): [https://samplekobo.com/shop/](https://samplekobo.com/shop/).
+- Source (2026-12-17): [https://samplekobo.com/shop/museum/](https://samplekobo.com/shop/museum/).
+- Source (2026-12-17): [https://sekigahara.pref.gifu.lg.jp/](https://sekigahara.pref.gifu.lg.jp/).
+- Source (2026-12-17): [https://sekigahara.pref.gifu.lg.jp/guide/](https://sekigahara.pref.gifu.lg.jp/guide/).
+- Source (2026-12-17): [https://sekigahara.pref.gifu.lg.jp/reservation/](https://sekigahara.pref.gifu.lg.jp/reservation/).
+- Source (2026-12-17): [https://shinhotaka-ropeway.jp/](https://shinhotaka-ropeway.jp/).
+- Source (2026-12-17): [https://shinhotaka-ropeway.jp/about/](https://shinhotaka-ropeway.jp/about/).
+- Source (2026-12-17): [https://shinhotaka-ropeway.jp/access/](https://shinhotaka-ropeway.jp/access/).
+- Source (2026-12-17): [https://shinhotaka-ropeway.jp/en/access/](https://shinhotaka-ropeway.jp/en/access/).
+- Source (2026-12-17): [https://shinhotaka-ropeway.jp/en/price/](https://shinhotaka-ropeway.jp/en/price/).
+- Source (2026-12-17): [https://shinhotaka-ropeway.jp/info01/](https://shinhotaka-ropeway.jp/info01/).
+- Source (2026-12-17): [https://shinhotaka-ropeway.jp/price/](https://shinhotaka-ropeway.jp/price/).
+- Source (2026-12-17): [https://shinhotaka-ropeway.jp/season/](https://shinhotaka-ropeway.jp/season/).
+- Source (2026-12-17): [https://www.asaichi.net/](https://www.asaichi.net/).
+- Source (2026-12-17): [https://www.asaichi.net/access/index.html](https://www.asaichi.net/access/index.html).
+- Source (2026-12-17): [https://www.asaichi.net/information/index.html](https://www.asaichi.net/information/index.html).
+- Source (2026-12-17): [https://www.asaichi.net/language/english.html](https://www.asaichi.net/language/english.html).
+- Source (2026-12-17): [https://www.gero-gassho.jp/](https://www.gero-gassho.jp/).
+- Source (2026-12-17): [https://www.gero-gassho.jp/access/](https://www.gero-gassho.jp/access/).
+- Source (2026-12-17): [https://www.gero-gassho.jp/gassho/](https://www.gero-gassho.jp/gassho/).
+- Source (2026-12-17): [https://www.gero-gassho.jp/info/](https://www.gero-gassho.jp/info/).
+- Source (2026-12-17): [https://www.gero-spa.com/spot/detail_12.html](https://www.gero-spa.com/spot/detail_12.html).
+- Source (2026-12-17): [https://www.hidatakayama.or.jp/spot/detail_1104.html](https://www.hidatakayama.or.jp/spot/detail_1104.html).
+- Source (2026-12-17): [https://www.hidatakayama.or.jp/spot/detail_1127.html](https://www.hidatakayama.or.jp/spot/detail_1127.html).
+- Source (2026-12-17): [https://www.kankou-gifu.jp/spot/detail_1136.html](https://www.kankou-gifu.jp/spot/detail_1136.html).
+- Source (2026-12-17): [https://www.kankou-gifu.jp/spot/detail_1200.html](https://www.kankou-gifu.jp/spot/detail_1200.html).
+- Source (2026-12-17): [https://www.kankou-gifu.jp/spot/detail_7168.html](https://www.kankou-gifu.jp/spot/detail_7168.html).
+- Source (2026-12-17): [https://www.nouhibus.co.jp/route_bus/shinhotaka-line-en/](https://www.nouhibus.co.jp/route_bus/shinhotaka-line-en/).
+- Source (2026-12-17): [https://www.nouhibus.co.jp/route_bus/shinhotaka-line/](https://www.nouhibus.co.jp/route_bus/shinhotaka-line/).
+- Source (2026-12-17): [https://www.nouhibus.co.jp/route_bus/takayama_city_line/](https://www.nouhibus.co.jp/route_bus/takayama_city_line/).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=35.367092&mlon=136.465561#map=17/35.367092/136.465561](https://www.openstreetmap.org/?mlat=35.367092&mlon=136.465561#map=17/35.367092/136.465561).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=35.749203&mlon=136.955249#map=17/35.749203/136.955249](https://www.openstreetmap.org/?mlat=35.749203&mlon=136.955249#map=17/35.749203/136.955249).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=35.808399&mlon=137.250092#map=17/35.808399/137.250092](https://www.openstreetmap.org/?mlat=35.808399&mlon=137.250092#map=17/35.808399/137.250092).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=36.131779&mlon=137.235794#map=17/36.131779/137.235794](https://www.openstreetmap.org/?mlat=36.131779&mlon=137.235794#map=17/36.131779/137.235794).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=36.139629&mlon=137.25769#map=17/36.139629/137.25769](https://www.openstreetmap.org/?mlat=36.139629&mlon=137.25769#map=17/36.139629/137.25769).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=36.144694&mlon=137.257852#map=17/36.144694/137.257852](https://www.openstreetmap.org/?mlat=36.144694&mlon=137.257852#map=17/36.144694/137.257852).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=36.285882&mlon=137.575698#map=17/36.285882/137.575698](https://www.openstreetmap.org/?mlat=36.285882&mlon=137.575698#map=17/36.285882/137.575698).
+- Source (2026-12-17): [https://www.sekigahara1600.com/spot/kinenkan.html](https://www.sekigahara1600.com/spot/kinenkan.html).
+
+### gero-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `durationMetadata.basis`.
+
+### gero-onsen
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### gifu-castle-gifu
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### gifu-city
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### gifu-gujo-hachiman
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### gifu-magome-juku
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### okuhida
+
+- Changed paths: `relationships.parentDestinationId`, `relationships.nearbyDestinationIds`.
+
+### shirakawa-village
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### takayama-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`, `recommendedVisitHours.min`, `durationMetadata.basis`.
+
+### iwamura-castle
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### ibi-sekigahara-yoro
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### hida-kisogawa
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### takayama-sanmachi
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### hida-cave
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### hida-no-sato
+
+- Changed paths: `(whole destination record)`.
+
+### miyagawa-morning-market
+
+- Changed paths: `(whole destination record)`.
+
+### takayama-jinya
+
+- Changed paths: `(whole destination record)`.
+
+### shinhotaka-ropeway
+
+- Changed paths: `(whole destination record)`.
+
+### sekigahara-battlefield-memorial-museum
+
+- Changed paths: `(whole destination record)`.
+
+### gero-onsen-gassho-village
+
+- Changed paths: `(whole destination record)`.
+
+### gujo-sample-kobo
+
+- Changed paths: `(whole destination record)`.

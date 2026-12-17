@@ -61,7 +61,8 @@
   },
   "collections": [],
   "relationships": {
-    "gatewayHubId": "gifu-city"
+    "gatewayHubId": "gifu-city",
+    "nearbyDestinationIds": ["iwamura-castle", "hida-kisogawa", "gifu-city"]
   },
   "walkingIntensity": "low",
   "role": "standalone",

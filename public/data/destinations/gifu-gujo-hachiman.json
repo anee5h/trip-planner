@@ -69,7 +69,8 @@
   },
   "collections": [],
   "relationships": {
-    "gatewayHubId": "gifu-city"
+    "gatewayHubId": "gifu-city",
+    "nearbyDestinationIds": ["gujo-sample-kobo", "gifu-city", "gero-city"]
   },
   "walkingIntensity": "low",
   "role": "standalone",

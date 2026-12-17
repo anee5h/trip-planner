@@ -64,7 +64,9 @@
       "sortOrder": 6
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": ["okuhida", "shinhotaka-ropeway", "takayama-city"]
+  },
   "content": {
     "en": {
       "name": "Hida Great Limestone Cave",

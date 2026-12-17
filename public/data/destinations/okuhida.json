@@ -51,7 +51,7 @@
   },
   "collections": [],
   "relationships": {
-    "parentDestinationId": "takayama-city"
+    "nearbyDestinationIds": ["shinhotaka-ropeway", "hida-cave", "takayama-city"]
   },
   "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/YariKamikohchiTagged.jpg",
   "weatherDependence": "moderate",

@@ -1067,6 +1067,43 @@ for (const [ticket, id, name, description] of [
     "Akame 48 Waterfalls walking route",
     /roughly 3.3-kilometre walking route through the Taki River gorge/,
   ],
+  [
+    "KAI-529",
+    "hida-no-sato",
+    "Hida no Sato",
+    /open-air museum in Takayama City/,
+  ],
+  [
+    "KAI-529",
+    "miyagawa-morning-market",
+    "Miyagawa Morning Market",
+    /daily riverside morning market/,
+  ],
+  ["KAI-529", "takayama-jinya", "Takayama Jinya", /only surviving Edo-period/],
+  [
+    "KAI-529",
+    "shinhotaka-ropeway",
+    "Shinhotaka Ropeway",
+    /year-round two-stage ropeway/,
+  ],
+  [
+    "KAI-529",
+    "sekigahara-battlefield-memorial-museum",
+    "Sekigahara Battlefield Memorial Museum",
+    /modern museum in Sekigahara Town/,
+  ],
+  [
+    "KAI-529",
+    "gero-onsen-gassho-village",
+    "Gero Onsen Gassho Village",
+    /open-air museum in Gero Onsen/,
+  ],
+  [
+    "KAI-529",
+    "gujo-sample-kobo",
+    "Gujo Food Sample Workshop Sample Kobo",
+    /food-sample workshop and shop in Gujo Hachiman/,
+  ],
 ] as const) {
   test(
     ticket + " guest can find " + name + " and add/save it",
