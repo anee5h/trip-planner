@@ -1006,7 +1006,15 @@
       "viewAll": "すべて見る",
       "straightLine": "直線距離",
       "further": "ほかのエリアを探す",
-      "explore": "{{name}}を探す",
+      "explore": {
+        "ward": "{{name}}を探す",
+        "city": "{{name}}を探す",
+        "town": "{{name}}を探す",
+        "village": "{{name}}を探す",
+        "prefecture": "{{name}}を探す",
+        "metropolis": "{{name}}を探す",
+        "region": "{{name}}を探す"
+      },
       "about": "{{name}}について"
     },
     "heroFacts": {

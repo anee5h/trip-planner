@@ -16,3 +16,12 @@ export function getPlaceLocalityLabel(
     ? getLocalizedPlace(parent, locale).name
     : formatPrefecture(place.prefecture, locale);
 }
+
+/** A city/ward/town/village hub's name without the English "City" suffix. */
+export function getMunicipalityName(
+  hub: Destination,
+  locale: "en" | "ja",
+): string {
+  const name = getLocalizedPlace(hub, locale).name;
+  return locale === "en" ? name.replace(/ (City|Town|Village)$/, "") : name;
+}

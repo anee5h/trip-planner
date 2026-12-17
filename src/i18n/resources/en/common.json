@@ -1006,7 +1006,15 @@
       "viewAll": "View all",
       "straightLine": "Straight-line distances",
       "further": "Explore further",
-      "explore": "Explore {{name}}",
+      "explore": {
+        "ward": "Explore {{name}} ward",
+        "city": "Explore {{name}} city",
+        "town": "Explore {{name}} town",
+        "village": "Explore {{name}} village",
+        "prefecture": "Explore {{name}} prefecture",
+        "metropolis": "Explore {{name}} Metropolis",
+        "region": "Explore {{name}} region"
+      },
       "about": "About {{name}}"
     },
     "heroFacts": {

@@ -5,6 +5,11 @@ import { act, useState } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import DestinationFilters from "../DestinationFilters";
+import {
+  loadRelationshipIndex,
+  resetRelationshipIndexForTests,
+} from "@/shared/services/destination/DestinationRelationshipService";
+import type { Destination } from "@/shared/types/destination";
 
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
 
@@ -627,4 +632,47 @@ describe("Explore location chips", () => {
       expect(setSelectedPrefectures).toHaveBeenCalledWith(remaining);
     },
   );
+});
+
+describe("Explore city chip", () => {
+  it("names a single municipality and removes the whole city filter", async () => {
+    resetRelationshipIndexForTests();
+    await loadRelationshipIndex([
+      {
+        id: "minato-city",
+        name: "Minato City",
+        role: "hub",
+        kind: "ward",
+        municipalityId: "Tokyo:minato",
+        prefecture: "Tokyo",
+        region: "Kanto",
+      } as Destination,
+    ]);
+    const setSelectedCities = vi.fn();
+    const container = renderFilters({
+      selectedCities: ["Tokyo:minato"],
+      setSelectedCities,
+    });
+    const remove = container.querySelector<HTMLButtonElement>(
+      'button[title="Remove Minato"]',
+    );
+    expect(remove).not.toBeNull();
+    act(() => remove!.click());
+    expect(setSelectedCities).toHaveBeenCalledWith([]);
+    resetRelationshipIndexForTests();
+  });
+
+  it("collapses a multi-ward filter into one removable chip", () => {
+    const setSelectedCities = vi.fn();
+    const container = renderFilters({
+      selectedCities: ["a-city", "b-city", "c-city"],
+      setSelectedCities,
+    });
+    const remove = container.querySelector<HTMLButtonElement>(
+      'button[title="Remove 3 cities & wards"]',
+    );
+    expect(remove).not.toBeNull();
+    act(() => remove!.click());
+    expect(setSelectedCities).toHaveBeenCalledWith([]);
+  });
 });
