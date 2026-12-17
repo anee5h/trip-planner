@@ -1,0 +1,425 @@
+{
+  "id": "yokoyama-observatory-ago-bay",
+  "name": "Yokoyama Observatory Ago Bay",
+  "nameJa": "横山展望台",
+  "aliases": [
+    "横山展望台",
+    "よこやまてんぼうだい",
+    "Yokoyama Observatory",
+    "Yokoyama Observatory Ago Bay",
+    "横山天空カフェテラス",
+    "Mirador Shima",
+    "ミラドール志摩"
+  ],
+  "prefecture": "Mie",
+  "region": "Kansai",
+  "kind": "viewpoint",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Mie:shima",
+  "coordinates": {
+    "lat": 34.3321095,
+    "lng": 136.7989806
+  },
+  "categories": [
+    "Viewpoint",
+    "Observation Deck",
+    "Nature",
+    "Scenery",
+    "Photography",
+    "Hiking"
+  ],
+  "tags": [
+    "Yokoyama Observatory",
+    "横山展望台",
+    "Ago Bay",
+    "英虞湾",
+    "Yokoyama Sky Cafe Terrace",
+    "横山天空カフェテラス",
+    "Mirador Shima",
+    "ミラドール志摩",
+    "志摩",
+    "Mie",
+    "三重",
+    "Ise-Shima",
+    "伊勢志摩",
+    "Observation Deck",
+    "展望台",
+    "Sunset",
+    "夕景"
+  ],
+  "description": "A free hilltop observation complex above Ago Bay in Shima City, with several decks and walking paths looking over the bay's 60 islands and ria coastline.",
+  "highlights": [
+    "Panoramic views over Ago Bay's roughly 60 islands from decks around 140–180 m elevation",
+    "Open-air observation area with free parking; Mirador Shima cafe and visitor-center experiences are separate paid options",
+    "Check construction notices: a detour of about 15–20 minutes with roughly 400 wooden steps and no slope is in place November 24, 2026–March 1, 2027 (planned)"
+  ],
+  "notes": "Yokoyama Observatory sits on a hill in Ago-cho, Shima City, overlooking Ago Bay's roughly 60 islands and ria coast. The official Ise-Shima tourism page describes the Sky Cafe Terrace at about 140 metres and the official Shima tourism page lists five observatories and terraces connected by walking paths: Yokoyama Sky Cafe Terrace (about 140 m), Komorebi Terrace, Soyokaze Terrace (about 170 m), Miharashi Observatory (about 180 m) and Ago Bay Observatory (about 177 m); the site is noted in the Michelin Green Guide Japan. The Ministry of the Environment's Yokoyama Visitor Center page lists the visitor center and Sky Cafe Terrace as open year-round 09:00–16:30; Shima tourism lists stormy-day closure for the facility. Admission is free and there is no single ticket; free parking is available in three lots, with the nearest Yokoyama Observatory lot holding 28 cars, and the visitor center lot about 15 minutes on foot from the observatory; large/medium buses, motorcycles and bicycles cannot use the observatory lot and should use the visitor center or Sozo no Mori Yokoyama lots. Mirador Shima cafe, visitor-center craft and pearl-accessory experiences, and the Yokoyama VIEW taxi (flat ¥1,000 one way from Kintetsu Ugata Station in 2026) are separate paid options. Official construction notice: from November 24, 2026 to March 1, 2027 (planned, weather-dependent), the road and sidewalk between the visitor center and observatory parking are closed; use the detour walking path (about 15–20 minutes, unpaved mountain path, no slope, about 400 wooden steps, slippery when wet, limited mobile signal) and Sozo no Mori Yokoyama parking; the observatory lot is restricted and the VIEW taxi runs only to the visitor center during the works. Access: Kintetsu Ugata Station about 40 minutes on foot or about 5 minutes by taxi; bus to Yokoyama Tozanguchi then about 45 minutes on foot (2.2 km); Kintetsu Shima-Yokoyama Station about 45 minutes on foot (2.2 km); by car about 25–26 minutes from Shiraki IC via the Second Ise Road. Check weather and construction notices before visiting.",
+  "notesJa": "横山展望台は志摩市阿児町鵜方の丘陵にあり、英虞湾の約60の島々とリアス海岸を見渡せます。伊勢志摩観光ナビでは標高約140mの横山天空カフェテラスを案内し、志摩市観光協会のページでは遊歩道で結ばれた5つの展望台・テラス（横山天空カフェテラス約140m、木もれびテラス、そよ風テラス約170m、みはらし展望台約180m、英虞湾展望台約177m）が紹介されています。ミシュラン・グリーンガイド・ジャポンで一つ星を獲得しています。環境省の横山ビジターセンターページではビジターセンターと横山天空カフェテラスを年中無休・9:00〜16:30と案内し、志摩市観光協会は荒天日を定休日としています。入場は無料で単一の入場券はなく、無料駐車場が3か所あります。最も近い横山展望台駐車場は28台で、ビジターセンター駐車場から展望台までは徒歩約15分です。大型・中型バス、二輪車（自転車含む）は横山展望台駐車場を利用できず、ビジターセンター駐車場または創造の森横山駐車場を利用します。ミラドール志摩（横山天空カフェテラス）のカフェ、ビジターセンターのクラフト・真珠アクセサリー体験、横山VIEWタクシー（2026年度は近鉄鵜方駅から片道1,000円）は別料金です。公式の工事案内では、2026年11月24日〜2027年3月1日（予定・天候により変更あり）、ビジターセンターから横山展望台駐車場までの車道・歩道が通行止めとなり、迂回歩道（徒歩約15〜20分、未舗装の山道、スロープなし、木製階段約400段、雨天時は滑りやすく一部で携帯電話の電波が届かない）を利用し、創造の森横山駐車場を利用するよう案内しています。工事中は展望台駐車場が制限され、横山VIEWタクシーはビジターセンターまでの運行です。アクセスは、近鉄鵜方駅から徒歩約40分またはタクシー約5分、バスで「横山登山口」下車後徒歩約45分（約2.2km）、近鉄志摩横山駅から徒歩約45分（約2.2km）、車は第二伊勢道路 白木ICから約25〜26分です。天候と工事のお知らせを確認して訪れてください。",
+  "parking": "Three free parking areas around Yokoyama; the closest Yokoyama Observatory lot has 28 spaces and the Yokoyama Visitor Center lot is about 15 minutes on foot from the observatory. Large/medium buses, motorcycles and bicycles cannot use the observatory lot and should use the visitor center or Sozo no Mori Yokoyama lots. During construction from November 24, 2026 to March 1, 2027 (planned), use Sozo no Mori Yokoyama parking and expect restrictions on the observatory lot.",
+  "parkingJa": "横山周辺に無料駐車場が3か所。最も近い横山展望台駐車場は28台、横山ビジターセンター駐車場から展望台までは徒歩約15分です。大型・中型バス、二輪車（自転車含む）は横山展望台駐車場を利用できず、ビジターセンター駐車場または創造の森横山駐車場を利用します。2026年11月24日〜2027年3月1日（予定）の工事期間中は創造の森横山駐車場を利用し、横山展望台駐車場は利用制限があります。",
+  "openingHours": "Observation decks and walking paths are open-air with no gate or admission ticket; check weather and construction notices. Yokoyama Visitor Center and Mirador Shima cafe list year-round 09:00–16:30; Shima tourism lists stormy-day closure for the facility. Construction November 24, 2026–March 1, 2027 (planned) closes the road and sidewalk between the visitor center and observatory parking; use the 15–20 minute detour on foot (about 400 wooden steps, no slope) and Sozo no Mori Yokoyama parking.",
+  "openingHoursJa": "展望台と遊歩道は屋外で、門や入場券はありません。天候・工事のお知らせを確認してください。横山ビジターセンターとミラドール志摩（横山天空カフェテラス）は年中無休・9:00〜16:30と案内され、志摩市観光協会は荒天日を定休日としています。2026年11月24日〜2027年3月1日（予定）の工事期間中は、ビジターセンターから横山展望台駐車場までの車道・歩道が通行止めとなり、徒歩約15〜20分の迂回歩道（木製階段約400段、スロープなし）と創造の森横山駐車場を利用します。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://chubu.env.go.jp/nature/yokoyama/"
+  },
+  "content": {
+    "en": {
+      "name": "Yokoyama Observatory Ago Bay",
+      "description": "A free hilltop observation complex above Ago Bay in Shima City, with several decks and walking paths looking over the bay's 60 islands and ria coastline.",
+      "highlights": [
+        "Panoramic views over Ago Bay's roughly 60 islands from decks around 140–180 m elevation",
+        "Open-air observation area with free parking; Mirador Shima cafe and visitor-center experiences are separate paid options",
+        "Check construction notices: a detour of about 15–20 minutes with roughly 400 wooden steps and no slope is in place November 24, 2026–March 1, 2027 (planned)"
+      ],
+      "notes": "Yokoyama Observatory sits on a hill in Ago-cho, Shima City, overlooking Ago Bay's roughly 60 islands and ria coast. The official Ise-Shima tourism page describes the Sky Cafe Terrace at about 140 metres and the official Shima tourism page lists five observatories and terraces connected by walking paths: Yokoyama Sky Cafe Terrace (about 140 m), Komorebi Terrace, Soyokaze Terrace (about 170 m), Miharashi Observatory (about 180 m) and Ago Bay Observatory (about 177 m); the site is noted in the Michelin Green Guide Japan. The Ministry of the Environment's Yokoyama Visitor Center page lists the visitor center and Sky Cafe Terrace as open year-round 09:00–16:30; Shima tourism lists stormy-day closure for the facility. Admission is free and there is no single ticket; free parking is available in three lots, with the nearest Yokoyama Observatory lot holding 28 cars, and the visitor center lot about 15 minutes on foot from the observatory; large/medium buses, motorcycles and bicycles cannot use the observatory lot and should use the visitor center or Sozo no Mori Yokoyama lots. Mirador Shima cafe, visitor-center craft and pearl-accessory experiences, and the Yokoyama VIEW taxi (flat ¥1,000 one way from Kintetsu Ugata Station in 2026) are separate paid options. Official construction notice: from November 24, 2026 to March 1, 2027 (planned, weather-dependent), the road and sidewalk between the visitor center and observatory parking are closed; use the detour walking path (about 15–20 minutes, unpaved mountain path, no slope, about 400 wooden steps, slippery when wet, limited mobile signal) and Sozo no Mori Yokoyama parking; the observatory lot is restricted and the VIEW taxi runs only to the visitor center during the works. Access: Kintetsu Ugata Station about 40 minutes on foot or about 5 minutes by taxi; bus to Yokoyama Tozanguchi then about 45 minutes on foot (2.2 km); Kintetsu Shima-Yokoyama Station about 45 minutes on foot (2.2 km); by car about 25–26 minutes from Shiraki IC via the Second Ise Road. Check weather and construction notices before visiting.",
+      "parking": "Three free parking areas around Yokoyama; the closest Yokoyama Observatory lot has 28 spaces and the Yokoyama Visitor Center lot is about 15 minutes on foot from the observatory. Large/medium buses, motorcycles and bicycles cannot use the observatory lot and should use the visitor center or Sozo no Mori Yokoyama lots. During construction from November 24, 2026 to March 1, 2027 (planned), use Sozo no Mori Yokoyama parking and expect restrictions on the observatory lot.",
+      "openingHours": "Observation decks and walking paths are open-air with no gate or admission ticket; check weather and construction notices. Yokoyama Visitor Center and Mirador Shima cafe list year-round 09:00–16:30; Shima tourism lists stormy-day closure for the facility. Construction November 24, 2026–March 1, 2027 (planned) closes the road and sidewalk between the visitor center and observatory parking; use the 15–20 minute detour on foot (about 400 wooden steps, no slope) and Sozo no Mori Yokoyama parking."
+    },
+    "ja": {
+      "name": "横山展望台",
+      "description": "三重県志摩市の高台にある無料の展望施設。英虞湾の約60の島々とリアス海岸を見渡す複数の展望台・テラスと遊歩道があります。",
+      "highlights": [
+        "標高約140〜180mの展望台・テラスから英虞湾の約60の島々を一望",
+        "屋外の展望エリアは無料・無料駐車場あり。ミラドール志摩のカフェやビジターセンターの体験は別料金",
+        "2026年11月24日〜2027年3月1日（予定）は工事のため、徒歩約15〜20分・木製階段約400段・スロープなしの迂回路に注意"
+      ],
+      "notes": "横山展望台は志摩市阿児町鵜方の丘陵にあり、英虞湾の約60の島々とリアス海岸を見渡せます。伊勢志摩観光ナビでは標高約140mの横山天空カフェテラスを案内し、志摩市観光協会のページでは遊歩道で結ばれた5つの展望台・テラス（横山天空カフェテラス約140m、木もれびテラス、そよ風テラス約170m、みはらし展望台約180m、英虞湾展望台約177m）が紹介されています。ミシュラン・グリーンガイド・ジャポンで一つ星を獲得しています。環境省の横山ビジターセンターページではビジターセンターと横山天空カフェテラスを年中無休・9:00〜16:30と案内し、志摩市観光協会は荒天日を定休日としています。入場は無料で単一の入場券はなく、無料駐車場が3か所あります。最も近い横山展望台駐車場は28台で、ビジターセンター駐車場から展望台までは徒歩約15分です。大型・中型バス、二輪車（自転車含む）は横山展望台駐車場を利用できず、ビジターセンター駐車場または創造の森横山駐車場を利用します。ミラドール志摩（横山天空カフェテラス）のカフェ、ビジターセンターのクラフト・真珠アクセサリー体験、横山VIEWタクシー（2026年度は近鉄鵜方駅から片道1,000円）は別料金です。公式の工事案内では、2026年11月24日〜2027年3月1日（予定・天候により変更あり）、ビジターセンターから横山展望台駐車場までの車道・歩道が通行止めとなり、迂回歩道（徒歩約15〜20分、未舗装の山道、スロープなし、木製階段約400段、雨天時は滑りやすく一部で携帯電話の電波が届かない）を利用し、創造の森横山駐車場を利用するよう案内しています。工事中は展望台駐車場が制限され、横山VIEWタクシーはビジターセンターまでの運行です。アクセスは、近鉄鵜方駅から徒歩約40分またはタクシー約5分、バスで「横山登山口」下車後徒歩約45分（約2.2km）、近鉄志摩横山駅から徒歩約45分（約2.2km）、車は第二伊勢道路 白木ICから約25〜26分です。天候と工事のお知らせを確認して訪れてください。",
+      "parking": "横山周辺に無料駐車場が3か所。最も近い横山展望台駐車場は28台、横山ビジターセンター駐車場から展望台までは徒歩約15分です。大型・中型バス、二輪車（自転車含む）は横山展望台駐車場を利用できず、ビジターセンター駐車場または創造の森横山駐車場を利用します。2026年11月24日〜2027年3月1日（予定）の工事期間中は創造の森横山駐車場を利用し、横山展望台駐車場は利用制限があります。",
+      "openingHours": "展望台と遊歩道は屋外で、門や入場券はありません。天候・工事のお知らせを確認してください。横山ビジターセンターとミラドール志摩（横山天空カフェテラス）は年中無休・9:00〜16:30と案内され、志摩市観光協会は荒天日を定休日としています。2026年11月24日〜2027年3月1日（予定）の工事期間中は、ビジターセンターから横山展望台駐車場までの車道・歩道が通行止めとなり、徒歩約15〜20分の迂回歩道（木製階段約400段、スロープなし）と創造の森横山駐車場を利用します。"
+    }
+  },
+  "officialWebsite": "https://chubu.env.go.jp/nature/yokoyama/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Yokoyama_Viewpoint_001.jpg/1280px-Yokoyama_Viewpoint_001.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Yokoyama_Viewpoint_001.jpg/1280px-Yokoyama_Viewpoint_001.jpg",
+  "heroImageSubject": {
+    "en": "Yokoyama Sky Cafe Terrace and Ago Bay view",
+    "ja": "横山天空カフェテラスと英虞湾の眺望"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Naokijp, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yokoyama_Viewpoint_001.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for a walk between the main observatory and terraces plus a cafe or visitor-center stop; 1–2 hours, longer if hiking the surrounding paths or during the construction detour."
+  },
+  "walkingMin": 75,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Hilltop park with paths between several terraces and a 15–20 minute detour with about 400 wooden steps during the 2026–27 construction; stairs and unsealed sections make walking moderate."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 5,
+    "rainFriendly": 3,
+    "walkingIntensity": 4
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Mostly open hilltop decks and walking paths exposed to sun, wind and rain, with limited indoor shelter at the visitor center and cafe; the construction detour is an unpaved, steep-stair mountain path."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.9,
+    "couple": 9.2,
+    "summer": 8.6,
+    "winter": 8,
+    "rain": 5.8,
+    "food": 7.4,
+    "photography": 9.7,
+    "relaxation": 9.1,
+    "value": 9.8,
+    "uniqueness": 8.9,
+    "family": 8.2,
+    "nature": 9.4,
+    "walkability": 8.4
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.8,
+    "summer": 8.3,
+    "autumn": 9,
+    "winter": 7.8
+  },
+  "bestMonths": [3, 4, 5, 9, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Open year-round but spring and autumn are the most comfortable for the exposed observation decks, with clear air and mild temperatures; summer is hot and humid and winter can be windy and cold."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official Ise-Shima and Shima tourism pages present Yokoyama Observatory and its walking paths as a free open-area viewpoint with free parking (three lots; nearest observatory lot 28 cars; large/medium buses, motorcycles and bicycles cannot use the observatory lot). The visitor center exhibits and craft/pearl-accessory experiences, Mirador Shima cafe, and Yokoyama VIEW taxi are separate paid options; the taxi is listed at a flat ¥1,000 one way from Kintetsu Ugata Station (2026 service, and during the November 24, 2026–March 1, 2027 construction it runs only to the visitor center). No single general admission product applies.",
+    "sourceUrls": [
+      "https://chubu.env.go.jp/nature/yokoyama/",
+      "https://www.iseshima-kanko.jp/spot/1249",
+      "https://www.kanko-shima.com/purpose/965/",
+      "https://www.kanko-shima.com/20018/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 3,
+    "optionalPaidComponents": [
+      {
+        "name": "Yokoyama VIEW taxi from Kintetsu Ugata Station to Yokoyama (one way; 2026 service; during November 24, 2026–March 1, 2027 construction, to Yokoyama Visitor Center only)",
+        "price": 1000,
+        "sourceUrl": "https://www.iseshima-kanko.jp/spot/1249"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Ise-Shima tourism lists Kintetsu Ugata Station about 40 minutes on foot (or about 5 minutes by taxi); Shima City tourism adds a bus to Yokoyama Tozanguchi then about 45 minutes on foot (2.2 km), or about 45 minutes from Kintetsu Shima-Yokoyama Station. During the November 24, 2026–March 1, 2027 construction, the visitor-center-to-observatory road and sidewalk are closed and visitors walk a 15–20 minute detour with about 400 wooden steps and no slope.",
+    "walkingMinutes": 40,
+    "sourceUrls": [
+      "https://www.iseshima-kanko.jp/spot/1249",
+      "https://www.kanko-shima.com/purpose/965/",
+      "https://www.kanko-shima.com/20018/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 3
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "shima-spain-village",
+      "ise-shima",
+      "toba-aquarium",
+      "mikimoto-pearl-island"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-528: added Yokoyama Observatory Ago Bay in Shima City as a free open-area viewpoint with open-area admission scope, separate cafe/taxi/visitor-center options, free parking and access details, current construction detour caveats, and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "government",
+        "url": "https://chubu.env.go.jp/nature/yokoyama/",
+        "title": "Ministry of the Environment: Yokoyama Observatory and Visitor Center",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.iseshima-kanko.jp/spot/1249",
+        "title": "Ise-Shima tourism: Yokoyama Observatory",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.kanko-shima.com/purpose/965/",
+        "title": "Shima City tourism: Yokoyama Observatory",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.kanko-shima.com/20018/",
+        "title": "Shima City tourism: Yokoyama VIEW taxi during construction",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E5%B1%B1%E5%B1%95%E6%9C%9B%E5%8F%B0",
+        "title": "Japanese Wikipedia: 横山展望台",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Yokoyama_Viewpoint_001.jpg",
+        "title": "Wikimedia Commons: Yokoyama Viewpoint 001",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=34.3321095&mlon=136.7989806#map=17/34.3321095/136.7989806",
+        "title": "OpenStreetMap coordinates: 34.3321095, 136.7989806",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.iseshima-kanko.jp/spot/1249",
+          "title": "Ise-Shima tourism: Yokoyama Observatory",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.kanko-shima.com/purpose/965/",
+          "title": "Shima City tourism: Yokoyama Observatory",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "government",
+          "url": "https://chubu.env.go.jp/nature/yokoyama/",
+          "title": "Ministry of the Environment: Yokoyama Visitor Center and cafe",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.iseshima-kanko.jp/spot/1249",
+          "title": "Ise-Shima tourism: Yokoyama Observatory access and construction notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.kanko-shima.com/purpose/965/",
+          "title": "Shima City tourism: Yokoyama Observatory details",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.kanko-shima.com/20018/",
+          "title": "Shima City tourism: construction-period taxi notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E5%B1%B1%E5%B1%95%E6%9C%9B%E5%8F%B0",
+          "title": "Japanese Wikipedia: 横山展望台",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "government",
+          "url": "https://chubu.env.go.jp/nature/yokoyama/",
+          "title": "Ministry of the Environment: visitor center and cafe hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.iseshima-kanko.jp/spot/1249",
+          "title": "Ise-Shima tourism: current construction notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.kanko-shima.com/purpose/965/",
+          "title": "Shima City tourism: facility details",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.iseshima-kanko.jp/spot/1249",
+          "title": "Ise-Shima tourism: free parking and taxi",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.kanko-shima.com/purpose/965/",
+          "title": "Shima City tourism: free area and visitor center",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.kanko-shima.com/20018/",
+          "title": "Shima City tourism: Yokoyama VIEW taxi fare",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://chubu.env.go.jp/nature/yokoyama/",
+          "title": "Ministry of the Environment: visitor center",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.iseshima-kanko.jp/spot/1249",
+          "title": "Ise-Shima tourism map marker: 34.3321095, 136.7989806",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=34.3321095&mlon=136.7989806#map=17/34.3321095/136.7989806",
+          "title": "OpenStreetMap coordinates: 34.3321095, 136.7989806",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.iseshima-kanko.jp/spot/1249",
+          "title": "Ise-Shima tourism: walking and taxi access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.kanko-shima.com/purpose/965/",
+          "title": "Shima City tourism: bus, train and taxi access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.kanko-shima.com/20018/",
+          "title": "Shima City tourism: construction-period detour",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

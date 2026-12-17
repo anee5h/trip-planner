@@ -16259,7 +16259,21 @@
     },
     "businessHours": "Open access",
     "relationships": {
-      "featuredDestinationIds": []
+      "featuredDestinationIds": [
+        "ise-grand-shrine",
+        "okage-yokocho-oharai-machi",
+        "meoto-iwa-wedded-rocks"
+      ],
+      "nearbyDestinationIds": [
+        "ise-grand-shrine",
+        "okage-yokocho-oharai-machi",
+        "meoto-iwa-wedded-rocks",
+        "ise-shima",
+        "toba-aquarium",
+        "mikimoto-pearl-island",
+        "yokoyama-observatory-ago-bay",
+        "shima-spain-village"
+      ]
     },
     "editorialLifecycle": "published"
   },
@@ -16372,7 +16386,12 @@
     "businessHours": "05:00 - 18:00 (Varies seasonally)",
     "relationships": {
       "featuredDestinationIds": [],
-      "nearbyDestinationIds": ["naha-city", "nago-city", "motobu-town"],
+      "nearbyDestinationIds": [
+        "ise-city",
+        "okage-yokocho-oharai-machi",
+        "meoto-iwa-wedded-rocks",
+        "ise-shima"
+      ],
       "parentDestinationId": "ise-city"
     },
     "editorialLifecycle": "published"
@@ -64841,7 +64860,13 @@
     "businessHours": "Open access (street); individual shops have their own hours",
     "openingHours": "09:30 - 17:00",
     "relationships": {
-      "parentDestinationId": "ise-city"
+      "parentDestinationId": "ise-city",
+      "nearbyDestinationIds": [
+        "ise-city",
+        "ise-grand-shrine",
+        "meoto-iwa-wedded-rocks",
+        "ise-shima"
+      ]
     },
     "editorialLifecycle": "published"
   },
@@ -65399,7 +65424,13 @@
     "walkingIntensity": "low",
     "openingHours": "24 hours",
     "relationships": {
-      "parentDestinationId": "ise-city"
+      "parentDestinationId": "ise-city",
+      "nearbyDestinationIds": [
+        "ise-city",
+        "ise-grand-shrine",
+        "okage-yokocho-oharai-machi",
+        "ise-shima"
+      ]
     },
     "editorialLifecycle": "published"
   },
@@ -90389,7 +90420,13 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open daily; hours vary by season (see official site)",
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": [
+        "iga-ryu-ninja-museum",
+        "muro-akame-aoyama",
+        "akame-48-waterfalls-walking-route"
+      ]
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -90497,7 +90534,14 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open access (castle ruins; see official site for seasonal hours)",
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": [
+        "ise-city",
+        "ise-grand-shrine",
+        "okage-yokocho-oharai-machi",
+        "iga-ueno-castle"
+      ]
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -95519,7 +95563,16 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open access (park; facility hours vary by season and area)",
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": [
+        "ise-city",
+        "ise-grand-shrine",
+        "toba-aquarium",
+        "mikimoto-pearl-island",
+        "yokoyama-observatory-ago-bay",
+        "shima-spain-village"
+      ]
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -100111,7 +100164,9 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open access (park; facility hours vary by season and area)",
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": ["suzuka-circuit-park", "nabana-no-sato"]
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -100209,7 +100264,13 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open access (park; facility hours vary by season and area)",
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": [
+        "akame-48-waterfalls-walking-route",
+        "iga-ueno-castle",
+        "iga-ryu-ninja-museum"
+      ]
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -104800,7 +104861,9 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open daily; hours vary by season (see official site)",
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": ["suzuka-circuit-park", "suzuka"]
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -120843,7 +120906,9 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "high",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": ["owase", "kumano-city"]
+    }
   },
   {
     "id": "owase",
@@ -120934,7 +120999,9 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "medium",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": ["kumano-kodo", "kumano-city"]
+    }
   },
   {
     "id": "kumano-city",
@@ -121025,7 +121092,9 @@
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately."
     },
     "walkingIntensity": "medium",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": ["kumano-kodo", "owase"]
+    }
   },
   {
     "id": "chokai-san",
@@ -133547,6 +133616,1198 @@
         "ryuzu-falls",
         "senjogahara-boardwalk-akanuma",
         "nikko-national-park"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "toba-aquarium",
+    "name": "Toba Aquarium",
+    "nameJa": "鳥羽水族館",
+    "kind": "aquarium",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Mie:toba",
+    "aliases": [
+      "鳥羽水族館",
+      "とばすいぞくかん",
+      "Toba Aquarium",
+      "Toba Aquarium (Mie)"
+    ],
+    "prefecture": "Mie",
+    "region": "Kansai",
+    "categories": ["Aquarium", "Family", "Nature", "Indoor", "Wildlife"],
+    "tags": [
+      "Toba Aquarium",
+      "鳥羽水族館",
+      "Toba",
+      "鳥羽",
+      "Mie",
+      "三重",
+      "Aquarium",
+      "水族館",
+      "Dugong",
+      "ジュゴン",
+      "Sea Otter",
+      "ラッコ",
+      "Finless Porpoise",
+      "スナメリ",
+      "Family",
+      "家族",
+      "Indoor",
+      "屋内",
+      "Ise-Shima",
+      "伊勢志摩"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Toba_Aquarium_front_view_2019.jpg/1280px-Toba_Aquarium_front_view_2019.jpg",
+    "heroImageSubject": {
+      "en": "Toba Aquarium front view",
+      "ja": "鳥羽水族館の外観"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Toba_Aquarium_front_view_2019.jpg/1280px-Toba_Aquarium_front_view_2019.jpg",
+    "description": "A large family aquarium in Toba City on the Ise-Shima coast, displaying more than 1,200 species including a dugong and sea otters and about a 10-minute walk from JR or Kintetsu Toba Station.",
+    "highlights": [
+      "Meet the dugong Serena and the resident sea otters in one of Japan's largest aquarium collections",
+      "More than 1,200 species and an indoor route make it a practical rainy-day Ise-Shima stop",
+      "Sea lion, penguin and feeding presentations run on a daily schedule; check the official timetable on arrival"
+    ],
+    "coordinates": {
+      "lat": 34.483772,
+      "lng": 136.843826
+    },
+    "officialWebsite": "https://aquarium.co.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.6,
+      "summer": 8.8,
+      "autumn": 8.7,
+      "winter": 8.5
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor aquarium with year-round operations; summer has extended hours and family demand, while winter and rainy days are practical indoor visits."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year (indoor)",
+    "weatherDependence": "low",
+    "walkingMin": 90,
+    "indoorPercent": 85,
+    "recommendedVisitHours": {
+      "min": 2,
+      "max": 3
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.8,
+      "couple": 8.6,
+      "summer": 8.4,
+      "winter": 8.6,
+      "rain": 9.4,
+      "food": 7.5,
+      "photography": 8.6,
+      "relaxation": 8.4,
+      "value": 8.4,
+      "uniqueness": 8.9,
+      "family": 9.7,
+      "nature": 8.8,
+      "walkability": 8.2
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "reasonCode": "optional_paid_experiences_only",
+      "cost": {
+        "kind": "bounded",
+        "min": 2800,
+        "max": 2800
+      },
+      "scope": "general_entry",
+      "basis": "Official Toba Aquarium fee page lists ordinary adult (individual) admission at ¥2,800; elementary and junior high school students ¥1,600, children aged 3 and older ¥800, group (25+) adult ¥2,600, and disability discount adult ¥2,000 with certificate. The annual pass (adult ¥9,000, online-only from January 1, 2026), campaign coupons, combined tickets, special experience programs, restaurants and shops are separate. Admission covers the aquarium exhibits and scheduled presentations; the official fee page notes prices may change without notice, so this fact is reviewed annually.",
+      "sourceUrls": [
+        "https://aquarium.co.jp/ryoukin/",
+        "https://aquarium.co.jp/eigyo/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "The aquarium's official access page says JR or Kintetsu Toba Station is about 10 minutes on foot to the aquarium at 3-3-6 Toba; paid parking is separate at standard car ¥1,000 per day.",
+      "walkingMinutes": 10,
+      "sourceUrls": [
+        "https://aquarium.co.jp/eigyo/",
+        "https://aquarium.co.jp/eigyo/kuruma/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "medium",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 9,
+      "walkingIntensity": 5
+    },
+    "openingHours": "09:30–17:00 (last admission 16:00); Golden Week (May 1–5) and summer (July 24–August 25) 09:00–17:30 (last admission 16:30). Listed as open year-round; check official notices for temporary changes.",
+    "relationships": {
+      "nearbyDestinationIds": ["mikimoto-pearl-island", "ise-shima", "ise-city"]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "mikimoto-pearl-island",
+    "name": "Mikimoto Pearl Island",
+    "nameJa": "ミキモト真珠島",
+    "kind": "museum",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Mie:toba",
+    "aliases": [
+      "ミキモト真珠島",
+      "みきもとしんじゅじま",
+      "Mikimoto Pearl Island",
+      "Mikimoto Pearl Island (Toba)",
+      "真珠島"
+    ],
+    "prefecture": "Mie",
+    "region": "Kansai",
+    "categories": ["Museum", "Craft", "Culture", "Island", "Family"],
+    "tags": [
+      "Mikimoto Pearl Island",
+      "ミキモト真珠島",
+      "Mikimoto",
+      "ミキモト",
+      "Pearl",
+      "真珠",
+      "Ama",
+      "海女",
+      "Pearl Bridge",
+      "パールブリッジ",
+      "Toba",
+      "鳥羽",
+      "Mie",
+      "三重",
+      "Museum",
+      "博物館",
+      "Ise-Shima",
+      "伊勢志摩"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Mikimoto_Pearl_Island_from_Toba_Auqarium.jpg/1280px-Mikimoto_Pearl_Island_from_Toba_Auqarium.jpg",
+    "heroImageSubject": {
+      "en": "Mikimoto Pearl Island seen from Toba Aquarium",
+      "ja": "鳥羽水族館側から望むミキモト真珠島"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Mikimoto_Pearl_Island_from_Toba_Auqarium.jpg/1280px-Mikimoto_Pearl_Island_from_Toba_Auqarium.jpg",
+    "description": "A pearl-themed island attraction in Toba Bay, the birthplace of cultured pearls, with the Pearl Museum, Kokichi Mikimoto Memorial Hall and daily ama diver demonstrations.",
+    "highlights": [
+      "See the Pearl Museum and Kokichi Mikimoto Memorial Hall on the island",
+      "Watch ama divers in traditional white outfits demonstrate diving (weather permitting; check the official schedule)",
+      "Cross the Pearl Bridge on foot from Toba Station and pair with Toba Aquarium nearby"
+    ],
+    "coordinates": {
+      "lat": 34.483376,
+      "lng": 136.846786
+    },
+    "officialWebsite": "https://www.mikimoto-pearl-island.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.8,
+      "summer": 8.2,
+      "autumn": 8.8,
+      "winter": 7.6
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Open year-round except the December closure, with spring and autumn the most comfortable for the outdoor bridge, island paths and ama demonstration; summer is humid and winter can be cold and windy."
+    },
+    "bestMonths": [3, 4, 5, 9, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 75,
+    "indoorPercent": 35,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.5,
+      "couple": 8.6,
+      "summer": 8.4,
+      "winter": 8.2,
+      "rain": 7.8,
+      "food": 7.2,
+      "photography": 8.9,
+      "relaxation": 8.5,
+      "value": 8,
+      "uniqueness": 9.2,
+      "family": 8.6,
+      "historyAndCulture": 9.4,
+      "walkability": 7.8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "transportZoneId": "mainland-honshu",
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "reasonCode": "optional_paid_experiences_only",
+      "cost": {
+        "kind": "bounded",
+        "min": 1650,
+        "max": 1650
+      },
+      "scope": "general_entry",
+      "basis": "Official Mikimoto Pearl Island business-hours page lists ordinary adult (individual) island admission at ¥1,650 (tax included), which includes the ama diver demonstration; elementary/junior high school child ¥820, group (20+) adult ¥1,320, disability discount adult ¥900 with certificate. Island admission covers the Pearl Museum, Kokichi Mikimoto Memorial Hall and island facilities; shopping-only visitors still pay admission. Separate paid products include group workshops (kaleidoscope ¥900 for student groups; strap-making and hand-cream workshops ¥1,600, each requiring admission and advance reservation in spring/autumn school-trip periods), seasonal events, restaurant/shop purchases, online common tickets with Toba Aquarium or cruises, and mainland parking (standard car ¥600 per 2 hours then ¥200 per extra hour).",
+      "sourceUrls": [
+        "https://www.mikimoto-pearl-island.jp/%E5%96%B6%E6%A5%AD%E6%A1%88%E5%86%85",
+        "https://www.mikimoto-pearl-island.jp/%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F",
+        "https://www.mikimoto-pearl-island.jp/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9",
+        "https://www.mikimoto-pearl-island.jp/%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "https://www.mikimoto-pearl-island.jp/%E8%A8%98%E5%BF%B5%E9%A4%A8",
+        "https://www.kankomie.or.jp/spot/21774"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Group workshops (kaleidoscope ¥900 student groups; strap-making and hand-cream workshops ¥1,600; island admission required, advance reservation)",
+          "price": 900,
+          "sourceUrl": "https://www.kankomie.or.jp/spot/21774"
+        },
+        {
+          "name": "Mainland parking: standard car ¥600 per 2 hours, then ¥200 per additional hour",
+          "price": 600,
+          "sourceUrl": "https://www.mikimoto-pearl-island.jp/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "The official access page says Kintetsu or JR Toba Station is about 5 minutes on foot; the island is reached on foot across the Pearl Bridge from the mainland, with paid parking on the mainland. The reviewed official pages do not state step-free bridge details, so visitors with mobility needs should confirm with the operator; the ama demonstration may be cancelled in rough weather.",
+      "walkingMinutes": 5,
+      "sourceUrls": [
+        "https://www.mikimoto-pearl-island.jp/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9",
+        "https://www.mikimoto-pearl-island.jp/%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F",
+        "https://www.kankomie.or.jp/spot/21774"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 6,
+      "rainFriendly": 7,
+      "walkingIntensity": 2
+    },
+    "openingHours": "Hours vary by season and date: 2026-11-27–12-22 09:00–16:30; 2026-12-23–12-31 09:00–17:00; 2027-01-01–01-05 09:00–17:30; 2027-01-06–03-18 09:00–17:00. Last ticket sales are 60 minutes before closing. Closed for three days from the second Tuesday of December each year (2026: December 8–10); open otherwise barring posted notices.",
+    "relationships": {
+      "nearbyDestinationIds": ["toba-aquarium", "ise-shima", "ise-city"]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "yokoyama-observatory-ago-bay",
+    "name": "Yokoyama Observatory Ago Bay",
+    "nameJa": "横山展望台",
+    "kind": "viewpoint",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Mie:shima",
+    "aliases": [
+      "横山展望台",
+      "よこやまてんぼうだい",
+      "Yokoyama Observatory",
+      "Yokoyama Observatory Ago Bay",
+      "横山天空カフェテラス",
+      "Mirador Shima",
+      "ミラドール志摩"
+    ],
+    "prefecture": "Mie",
+    "region": "Kansai",
+    "categories": [
+      "Viewpoint",
+      "Observation Deck",
+      "Nature",
+      "Scenery",
+      "Photography",
+      "Hiking"
+    ],
+    "tags": [
+      "Yokoyama Observatory",
+      "横山展望台",
+      "Ago Bay",
+      "英虞湾",
+      "Yokoyama Sky Cafe Terrace",
+      "横山天空カフェテラス",
+      "Mirador Shima",
+      "ミラドール志摩",
+      "志摩",
+      "Mie",
+      "三重",
+      "Ise-Shima",
+      "伊勢志摩",
+      "Observation Deck",
+      "展望台",
+      "Sunset",
+      "夕景"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Yokoyama_Viewpoint_001.jpg/1280px-Yokoyama_Viewpoint_001.jpg",
+    "heroImageSubject": {
+      "en": "Yokoyama Sky Cafe Terrace and Ago Bay view",
+      "ja": "横山天空カフェテラスと英虞湾の眺望"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Yokoyama_Viewpoint_001.jpg/1280px-Yokoyama_Viewpoint_001.jpg",
+    "description": "A free hilltop observation complex above Ago Bay in Shima City, with several decks and walking paths looking over the bay's 60 islands and ria coastline.",
+    "highlights": [
+      "Panoramic views over Ago Bay's roughly 60 islands from decks around 140–180 m elevation",
+      "Open-air observation area with free parking; Mirador Shima cafe and visitor-center experiences are separate paid options",
+      "Check construction notices: a detour of about 15–20 minutes with roughly 400 wooden steps and no slope is in place November 24, 2026–March 1, 2027 (planned)"
+    ],
+    "coordinates": {
+      "lat": 34.3321095,
+      "lng": 136.7989806
+    },
+    "officialWebsite": "https://chubu.env.go.jp/nature/yokoyama/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.8,
+      "summer": 8.3,
+      "autumn": 9,
+      "winter": 7.8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Open year-round but spring and autumn are the most comfortable for the exposed observation decks, with clear air and mild temperatures; summer is hot and humid and winter can be windy and cold."
+    },
+    "bestMonths": [3, 4, 5, 9, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 75,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.9,
+      "couple": 9.2,
+      "summer": 8.6,
+      "winter": 8,
+      "rain": 5.8,
+      "food": 7.4,
+      "photography": 9.7,
+      "relaxation": 9.1,
+      "value": 9.8,
+      "uniqueness": 8.9,
+      "family": 8.2,
+      "nature": 9.4,
+      "walkability": 8.4
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "Official Ise-Shima and Shima tourism pages present Yokoyama Observatory and its walking paths as a free open-area viewpoint with free parking (three lots; nearest observatory lot 28 cars; large/medium buses, motorcycles and bicycles cannot use the observatory lot). The visitor center exhibits and craft/pearl-accessory experiences, Mirador Shima cafe, and Yokoyama VIEW taxi are separate paid options; the taxi is listed at a flat ¥1,000 one way from Kintetsu Ugata Station (2026 service, and during the November 24, 2026–March 1, 2027 construction it runs only to the visitor center). No single general admission product applies.",
+      "sourceUrls": [
+        "https://chubu.env.go.jp/nature/yokoyama/",
+        "https://www.iseshima-kanko.jp/spot/1249",
+        "https://www.kanko-shima.com/purpose/965/",
+        "https://www.kanko-shima.com/20018/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 3,
+      "optionalPaidComponents": [
+        {
+          "name": "Yokoyama VIEW taxi from Kintetsu Ugata Station to Yokoyama (one way; 2026 service; during November 24, 2026–March 1, 2027 construction, to Yokoyama Visitor Center only)",
+          "price": 1000,
+          "sourceUrl": "https://www.iseshima-kanko.jp/spot/1249"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "Ise-Shima tourism lists Kintetsu Ugata Station about 40 minutes on foot (or about 5 minutes by taxi); Shima City tourism adds a bus to Yokoyama Tozanguchi then about 45 minutes on foot (2.2 km), or about 45 minutes from Kintetsu Shima-Yokoyama Station. During the November 24, 2026–March 1, 2027 construction, the visitor-center-to-observatory road and sidewalk are closed and visitors walk a 15–20 minute detour with about 400 wooden steps and no slope.",
+      "walkingMinutes": 40,
+      "sourceUrls": [
+        "https://www.iseshima-kanko.jp/spot/1249",
+        "https://www.kanko-shima.com/purpose/965/",
+        "https://www.kanko-shima.com/20018/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 3
+    },
+    "walkingIntensity": "medium",
+    "comfort": {
+      "heatTolerance": 5,
+      "rainFriendly": 3,
+      "walkingIntensity": 4
+    },
+    "openingHours": "Observation decks and walking paths are open-air with no gate or admission ticket; check weather and construction notices. Yokoyama Visitor Center and Mirador Shima cafe list year-round 09:00–16:30; Shima tourism lists stormy-day closure for the facility. Construction November 24, 2026–March 1, 2027 (planned) closes the road and sidewalk between the visitor center and observatory parking; use the 15–20 minute detour on foot (about 400 wooden steps, no slope) and Sozo no Mori Yokoyama parking.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "shima-spain-village",
+        "ise-shima",
+        "toba-aquarium",
+        "mikimoto-pearl-island"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "shima-spain-village",
+    "name": "Shima Spain Village",
+    "nameJa": "志摩スペイン村",
+    "kind": "theme_park",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Mie:shima",
+    "aliases": [
+      "志摩スペイン村",
+      "しますぺいんむら",
+      "Shima Spain Village",
+      "Parque España",
+      "パルケエスパーニャ",
+      "志摩スペイン村パルケエスパーニャ"
+    ],
+    "prefecture": "Mie",
+    "region": "Kansai",
+    "categories": [
+      "Theme Park",
+      "Family",
+      "Entertainment",
+      "Shows",
+      "Photography",
+      "Food"
+    ],
+    "tags": [
+      "Shima Spain Village",
+      "志摩スペイン村",
+      "Parque España",
+      "パルケエスパーニャ",
+      "志摩",
+      "Mie",
+      "三重",
+      "Theme Park",
+      "テーマパーク",
+      "Spain",
+      "スペイン",
+      "Family",
+      "家族",
+      "Ise-Shima",
+      "伊勢志摩",
+      "Parade",
+      "パレード"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/La_Villa_Espa%C3%B1ola_de_Shima%2C_Parque_Espa%C3%B1a_-_Plaza_de_Mayor.jpg/1280px-La_Villa_Espa%C3%B1ola_de_Shima%2C_Parque_Espa%C3%B1a_-_Plaza_de_Mayor.jpg",
+    "heroImageSubject": {
+      "en": "Plaza de Mayor in Parque España, Shima Spain Village",
+      "ja": "パルケエスパーニャのマヨール広場"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/La_Villa_Espa%C3%B1ola_de_Shima%2C_Parque_Espa%C3%B1a_-_Plaza_de_Mayor.jpg/1280px-La_Villa_Espa%C3%B1ola_de_Shima%2C_Parque_Espa%C3%B1a_-_Plaza_de_Mayor.jpg",
+    "description": "A Spanish-themed family resort theme park in Shima City built around Parque España, with rides, parades and shows, plus separate hotel and hot-spring facilities.",
+    "highlights": [
+      "Spanish-themed streets, rides, parades and shows in Parque España",
+      "1-Day Passport covers park admission, free shows and most attractions; Carmen Hall, Dragon Castle's Treasure Hunt and Carnival House charge separately",
+      "Seasonal calendar and closures apply: the park is closed January 12–February 12, 2027 between winter and spring seasons"
+    ],
+    "coordinates": {
+      "lat": 34.361806,
+      "lng": 136.844278
+    },
+    "officialWebsite": "https://www.parque-net.com/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.8,
+      "summer": 8,
+      "autumn": 8.9,
+      "winter": 7.4
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Outdoor theme park with mild spring and autumn the most comfortable seasons; summer is hot and humid, winter has limited operating periods and cold weather, though seasonal events and shows continue."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 240,
+    "indoorPercent": 10,
+    "recommendedVisitHours": {
+      "min": 6,
+      "max": 8
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.1,
+      "couple": 8.2,
+      "summer": 8,
+      "winter": 7.4,
+      "rain": 4.8,
+      "food": 7.4,
+      "photography": 8.3,
+      "relaxation": 7.6,
+      "value": 7.2,
+      "uniqueness": 8.6,
+      "family": 9.5,
+      "walkability": 7.8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "price_variable_by_date",
+      "cost": {
+        "kind": "bounded",
+        "min": 5500,
+        "max": 5900
+      },
+      "scope": "general_entry",
+      "basis": "Official Shima Spain Village ticket guide lists the ordinary adult (18–64) 1-Day Passport at ¥5,900 (tax included), covering park admission, free shows and all attractions except Carmen Hall, Dragon Castle's Treasure Hunt and Carnival House, which are separately charged. The official winter notice sells an electronic-only limited discount passport for adults at ¥5,500 (regular ¥5,900) for use December 14, 2026–January 11, 2027 (sales October 15, 2026–January 10, 2027). The official November 20, 2026 price-revision notice says from February 13, 2027 the Afternoon Passport rises from ¥3,000 to ¥3,200, the annual passport from ¥19,000 to ¥20,000 (Shima-citizen annual from ¥15,000 to ¥16,000), and parking and Himawari no Yu fees change, while other passport types including the 1-Day Passport are unchanged. The bounded ¥5,500–5,900 range covers the discounted and regular adult 1-Day Passport; separate 2-Day, Moonlight, Afternoon, annual, hotel and extra-charge attraction products, parking, restaurants and shops are separate. Reviewed monthly while the limited discount and price-revision dates are active.",
+      "sourceUrls": [
+        "https://www.parque-net.com/ticket/index.html",
+        "https://www.parque-net.com/topics/detail.html?id=119",
+        "https://www.parque-net.com/topics/detail.html?id=133"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 1,
+      "optionalPaidComponents": [
+        {
+          "name": "Separately charged attractions: Carmen Hall, Dragon Castle's Treasure Hunt and Carnival House (fees not included in the 1-Day Passport)",
+          "sourceUrl": "https://www.parque-net.com/ticket/index.html"
+        },
+        {
+          "name": "Parking: first lot ¥1,300 standard / ¥1,500 on night-operation days; second and third lots ¥1,200; from 2027-02-13 first lot ¥1,500 and second/third lots ¥1,000",
+          "price": 1300,
+          "sourceUrl": "https://www.parque-net.com/topics/detail.html?id=133"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "verified_required_access",
+      "access": "bus",
+      "fare": [550, 550],
+      "fareBasis": "one_way",
+      "coverage": "all_required_access",
+      "sourceUrls": ["https://www.parque-net.com/access/access_train.html"],
+      "basis": "The official Shima Spain Village train-access page says direct buses from Kintetsu Ugata Station (bus stop 5) take about 13 minutes to Shima Spain Village, with an adult one-way fare of ¥550 (child ¥280). This is the published ordinary local-bus leg from the Kintetsu rail gateway; the separate reservation-only Pearl Shuttle connects Ise Jingu/Kashikojima but is not available from Ugata Station.",
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "medium",
+    "comfort": {
+      "heatTolerance": 5,
+      "rainFriendly": 3,
+      "walkingIntensity": 4
+    },
+    "openingHours": "Hours vary by date and season; check the official calendar. December 2026: weekdays 10:00–17:30, weekends/holidays 09:30–17:30 (December 26–31 daily 09:30–17:30). Park closed January 12–February 12, 2027; the calendar resumes February 13 with 09:30–17:00 on weekdays and 09:30–17:30 on weekends/holidays through February, and typically 09:30–17:00/17:30 in March. Hours may change without notice.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "yokoyama-observatory-ago-bay",
+        "ise-shima",
+        "toba-aquarium",
+        "mikimoto-pearl-island"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "iga-ryu-ninja-museum",
+    "name": "Iga-ryu Ninja Museum",
+    "nameJa": "伊賀流忍者博物館",
+    "kind": "museum",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Mie:iga",
+    "aliases": [
+      "伊賀流忍者博物館",
+      "いがりゅうにんじゃはくぶつかん",
+      "Iga-ryu Ninja Museum",
+      "Iga Ninja Museum",
+      "伊賀忍者博物館",
+      "Ninja Museum of Igaryu"
+    ],
+    "prefecture": "Mie",
+    "region": "Kansai",
+    "categories": ["Museum", "Family", "History", "Culture", "Experience"],
+    "tags": [
+      "Iga-ryu Ninja Museum",
+      "伊賀流忍者博物館",
+      "Ninja",
+      "忍者",
+      "Iga",
+      "伊賀",
+      "Mie",
+      "三重",
+      "Kara-kuri",
+      "からくり屋敷",
+      "Shuriken",
+      "手裏剣",
+      "Ninja Show",
+      "忍術実演ショー",
+      "Museum",
+      "博物館",
+      "Iga Ueno",
+      "伊賀上野"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Sign%2C_Ninja_MUSEUM_of_Igaryu_-_Jun_28%2C_2014.jpg/1280px-Sign%2C_Ninja_MUSEUM_of_Igaryu_-_Jun_28%2C_2014.jpg",
+    "heroImageSubject": {
+      "en": "Ninja Museum of Igaryu sign",
+      "ja": "伊賀流忍者博物館の看板"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Sign%2C_Ninja_MUSEUM_of_Igaryu_-_Jun_28%2C_2014.jpg/1280px-Sign%2C_Ninja_MUSEUM_of_Igaryu_-_Jun_28%2C_2014.jpg",
+    "description": "A ninja museum inside Ueno Park in Iga City with a kara-kuri trick house, ninja artifact exhibits and an optional ninja show and shuriken-throwing experience.",
+    "highlights": [
+      "Guided tour of the kara-kuri ninja house plus exhibits in the Ninja Experience Hall and Ninja Tradition Hall",
+      "Separate ninja demonstration show (¥600) and shuriken-throwing experience (¥300 for six throws) beside the museum",
+      "Indoor rainy-day stop beside Iga Ueno Castle in Ueno Park; strollers must be left at the entrance due to stairs"
+    ],
+    "coordinates": {
+      "lat": 34.771477,
+      "lng": 136.127136
+    },
+    "officialWebsite": "https://www.iganinja.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.4,
+      "summer": 8.2,
+      "autumn": 8.6,
+      "winter": 8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Museum buildings are open year-round and largely indoor; spring and autumn are most comfortable for the surrounding Ueno Park, while summer holidays and spring/autumn travel seasons are busier."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year",
+    "weatherDependence": "low",
+    "walkingMin": 60,
+    "indoorPercent": 75,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.6,
+      "couple": 8.4,
+      "summer": 8.2,
+      "winter": 8,
+      "rain": 8.8,
+      "food": 7.3,
+      "photography": 8.4,
+      "relaxation": 7.8,
+      "value": 8.5,
+      "uniqueness": 9.3,
+      "family": 9.2,
+      "historyAndCulture": 9.1,
+      "walkability": 8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "reasonCode": "optional_paid_experiences_only",
+      "cost": {
+        "kind": "bounded",
+        "min": 1000,
+        "max": 1000
+      },
+      "scope": "general_entry",
+      "basis": "Official museum pages list ordinary adult (high school and older) admission at ¥1,000 (tax included), child aged 4 to junior high school ¥700, group (20+) adult ¥900, and disability discount adult ¥700/child ¥500 with certificate. The ninja show is a separate ¥600 fee (requires museum admission, no group rate, has non-performance days) and shuriken throwing is ¥300 for six throws (no museum admission required, may be suspended in bad weather); stamp rallies and other events are separate. Paid municipal parking around Ueno Park is separate.",
+      "sourceUrls": [
+        "https://www.iganinja.jp/",
+        "https://www.iganinja.jp/about/index.html",
+        "https://www.iganinja.jp/faq/index.html",
+        "https://www.iganinja.jp/about/experience/index.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "The official access page says Iga Railway Uenoshi Station is immediately beside Ueno Park where the museum is located; the museum FAQ adds that the walk from Ueno Park entrance to the museum is about 5 minutes on foot. City parking around Ueno Park is paid separately.",
+      "sourceUrls": [
+        "https://www.iganinja.jp/access/index.html",
+        "https://www.iganinja.jp/faq/index.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 7,
+      "rainFriendly": 8,
+      "walkingIntensity": 2
+    },
+    "openingHours": "Weekdays 10:00–16:00 (last reception 15:30); weekends and holidays 10:00–16:30 (last reception 16:00). Closed December 29–January 1 and subject to temporary closures for exhibit changes or posted notices (including December 18, 2026); check official news.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "iga-ueno-castle",
+        "muro-akame-aoyama",
+        "akame-48-waterfalls-walking-route"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "suzuka-circuit-park",
+    "name": "Suzuka Circuit Park",
+    "nameJa": "鈴鹿サーキットパーク",
+    "kind": "theme_park",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Mie:suzuka",
+    "aliases": [
+      "鈴鹿サーキットパーク",
+      "すずかさーきっとぱーく",
+      "Suzuka Circuit Park",
+      "Suzuka Circuit",
+      "鈴鹿サーキット",
+      "Mobilityland Suzuka"
+    ],
+    "prefecture": "Mie",
+    "region": "Kansai",
+    "categories": [
+      "Theme Park",
+      "Family",
+      "Sports",
+      "Motorsports",
+      "Entertainment"
+    ],
+    "tags": [
+      "Suzuka Circuit Park",
+      "鈴鹿サーキットパーク",
+      "Suzuka Circuit",
+      "鈴鹿サーキット",
+      "Mobilityland",
+      "モビリティランド",
+      "Motorsports",
+      "モータースポーツ",
+      "Theme Park",
+      "テーマパーク",
+      "Family",
+      "家族",
+      "Honda",
+      "ホンダ",
+      "Suzuka",
+      "鈴鹿",
+      "Mie",
+      "三重",
+      "Park Passport",
+      "パークパスポート"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/SUZUKA_CIRCUIT_MAIN_GATE.jpg/1280px-SUZUKA_CIRCUIT_MAIN_GATE.jpg",
+    "heroImageSubject": {
+      "en": "Suzuka Circuit main gate",
+      "ja": "鈴鹿サーキットのメインゲート"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/SUZUKA_CIRCUIT_MAIN_GATE.jpg/1280px-SUZUKA_CIRCUIT_MAIN_GATE.jpg",
+    "description": "A motorsport-themed family park inside the Suzuka Circuit complex in Suzuka City, with rides, attractions and the Honda RACING Gallery; park entry and the all-attraction Park Passport are separate tickets.",
+    "highlights": [
+      "Family rides and motorsport attractions inside the Suzuka Circuit complex",
+      "Base park entry (入園券) does not include attractions; the all-attraction Park Passport is a separate ticket",
+      "Hours, closure days and prices vary by date; check the official park calendar before buying tickets"
+    ],
+    "coordinates": {
+      "lat": 34.842457,
+      "lng": 136.539703
+    },
+    "officialWebsite": "https://www.suzukacircuit.jp/park/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.8,
+      "summer": 8.1,
+      "autumn": 8.7,
+      "winter": 7.6
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Outdoor family park where mild spring and autumn weekends are most comfortable; summer heat and rain can suspend attractions, and winter has shorter hours and maintenance closures."
+    },
+    "bestMonths": [3, 4, 5, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 180,
+    "indoorPercent": 20,
+    "recommendedVisitHours": {
+      "min": 4,
+      "max": 6
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.4,
+      "couple": 8,
+      "summer": 8.4,
+      "winter": 7.8,
+      "rain": 6,
+      "food": 7.2,
+      "photography": 8.6,
+      "relaxation": 7.4,
+      "value": 7.6,
+      "uniqueness": 8.9,
+      "family": 9.5,
+      "walkability": 7.4
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "variable_price",
+      "provenance": "verified_source",
+      "reasonCode": "price_variable_by_date",
+      "cost": {
+        "kind": "bounded",
+        "min": 2000,
+        "max": 2900
+      },
+      "scope": "general_entry",
+      "basis": "Official Suzuka Circuit Park ticket page (as of December 1, 2026) sells park entry (入園券, no attractions) separately from the all-attraction Park Passport. For the published December 2026–February 2027 calendar, web-advance adult (high school and older) park entry is ¥2,000 on standard dates, ¥2,200 on many weekends/holidays and ¥2,400 on peak dates such as January 10, 2027; the official price tables show the gate-counter adult price is ¥500 higher than web advance (standard date ¥2,500 gate vs ¥2,000 web, and the same +¥500 relation in higher price tables). Bounded ¥2,000–2,900 covers the published web-advance and gate-counter ordinary adult park-entry range on the current calendar. Park entry excludes attractions; Park Passport (entry plus all attractions) is a separate product at web-advance adult ¥4,800–¥5,800 on this calendar (gate counter ¥500 more), an in-park Park Passport without entry starts at adult ¥4,000 (entry ticket required separately), pool tickets start at adult ¥2,000, and birthday/discount/race-day/event tickets are separate. Reviewed monthly while the current calendar applies.",
+      "sourceUrls": [
+        "https://www.suzukacircuit.jp/park/fee/",
+        "https://www.suzukacircuit.jp/park/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 1,
+      "optionalPaidComponents": [
+        {
+          "name": "Park Passport (park entry plus all attractions): adult web advance ¥4,800–¥5,800 by date; gate counter ¥500 more; not included in park entry",
+          "price": 4800,
+          "sourceUrl": "https://www.suzukacircuit.jp/park/fee/"
+        },
+        {
+          "name": "In-park Park Passport without park entry: adult from ¥4,000; park entry ticket required separately",
+          "price": 4000,
+          "sourceUrl": "https://www.suzukacircuit.jp/park/fee/"
+        },
+        {
+          "name": "Pool ticket (inside park; park entry required separately): adult from ¥2,000",
+          "price": 2000,
+          "sourceUrl": "https://www.suzukacircuit.jp/park/fee/"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "The official rail/bus access page lists Ise Railway Suzuka Circuit Ino Station about 20 minutes on foot (no transport IC cards accepted; trains can run only every 1–2 hours at some times), Kintetsu Shiroko Station about 70 minutes on foot or about 20 minutes by Mie Kotsu bus/taxi, and Kintetsu Hirata-cho Station about 15 minutes by taxi. The page recommends Shiroko Station for frequent trains; paid parking is separate.",
+      "walkingMinutes": 20,
+      "sourceUrls": ["https://www.suzukacircuit.jp/access_s/train_bus/"],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "medium",
+    "comfort": {
+      "heatTolerance": 6,
+      "rainFriendly": 4,
+      "walkingIntensity": 4
+    },
+    "openingHours": "Hours and park closure days vary by date; check the official park calendar. December 2026: open daily, 10:00–16:30 on weekdays and 10:00–17:00 on many weekends/holidays. January 2027: open January 1–11 (09:30–17:00 on January 10, otherwise 10:00–17:00), closed January 12–21 and January 26–29 for facility inspection, open January 22–25 and January 30–31. February 2027: open daily, 10:00–16:30 weekdays and 10:00–17:00 weekends. Attractions may suspend in bad weather or for maintenance; check official operation notices.",
+    "relationships": {
+      "nearbyDestinationIds": ["suzuka", "nabana-no-sato"]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "akame-48-waterfalls-walking-route",
+    "name": "Akame 48 Waterfalls walking route",
+    "nameJa": "赤目四十八滝",
+    "kind": "waterfall",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Mie:nabari",
+    "aliases": [
+      "赤目四十八滝",
+      "あかめしじゅうはちたき",
+      "Akame 48 Waterfalls",
+      "Akame 48 Waterfalls walking route",
+      "Akame Shijuhachi Falls",
+      "赤目四十八滝渓谷",
+      "赤目渓谷"
+    ],
+    "prefecture": "Mie",
+    "region": "Kansai",
+    "categories": ["Hiking", "Waterfalls", "Nature", "Scenery", "Walking"],
+    "tags": [
+      "Akame 48 Waterfalls",
+      "赤目四十八滝",
+      "Akame",
+      "赤目",
+      "Nabari",
+      "名張",
+      "Mie",
+      "三重",
+      "Waterfall",
+      "滝",
+      "Hiking",
+      "ハイキング",
+      "Valley Walk",
+      "渓谷散歩",
+      "Muro-Akame-Aoyama",
+      "室生赤目青山",
+      "Giant Salamander",
+      "オオサンショウウオ"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Akame_48_Waterfalls-Senjutaki.jpg/1280px-Akame_48_Waterfalls-Senjutaki.jpg",
+    "heroImageSubject": {
+      "en": "Senju Falls on the Akame 48 Waterfalls walking route",
+      "ja": "赤目四十八滝の千手滝"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Akame_48_Waterfalls-Senjutaki.jpg/1280px-Akame_48_Waterfalls-Senjutaki.jpg",
+    "description": "A roughly 3.3-kilometre walking route through the Taki River gorge in Nabari City, linking 23 named waterfalls and pools including the Akame Five Falls, with a paid valley preservation fee and separate Akame Falls Aquarium entry.",
+    "highlights": [
+      "Walk the valley promenade linking 23 named waterfalls and pools, including the Akame Five Falls",
+      "Full round trip takes about 3 hours; paths are slippery after rain and can be icy in winter",
+      "Valley preservation fee includes Akame Falls Aquarium; parking is free and separate from the nearby Muro-Akame-Aoyama Quasi-National Park area record"
+    ],
+    "coordinates": {
+      "lat": 34.56583,
+      "lng": 136.078857
+    },
+    "officialWebsite": "https://www.akame48taki.com/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.8,
+      "summer": 8.2,
+      "autumn": 9.3,
+      "winter": 6.8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Fresh green and autumn foliage are the scenic peaks; summer is green but humid and rainy, and winter is cold with icy paths, Thursday closures and limited daylight."
+    },
+    "bestMonths": [4, 5, 6, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 200,
+    "indoorPercent": 0,
+    "recommendedVisitHours": {
+      "min": 3,
+      "max": 4
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.9,
+      "couple": 8.7,
+      "summer": 8.2,
+      "winter": 6.8,
+      "rain": 4.9,
+      "food": 5.8,
+      "photography": 9.3,
+      "relaxation": 8.9,
+      "value": 9.4,
+      "uniqueness": 8.8,
+      "family": 7.2,
+      "nature": 9.6,
+      "walkability": 8.7
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "reasonCode": "optional_paid_experiences_only",
+      "cost": {
+        "kind": "bounded",
+        "min": 1000,
+        "max": 1000
+      },
+      "scope": "general_entry",
+      "basis": "Official Akame 48 Waterfalls About page lists the valley preservation fee (渓谷保全料), which includes Akame Falls Aquarium admission, at ¥1,000 ordinary adult and ¥500 elementary/junior high school child, with 10% group discount for 30+ and 20% for 100+. Parking is free (about 250 spaces), while ninja training, eco tours, guided walks, coin lockers (¥1,000 per item at Akame Nature History Museum) and other experiences are separate. The fee covers the walking route and Akame Falls Aquarium; Akame Nature History Museum has its own year-end closures.",
+      "sourceUrls": [
+        "https://www.akame48taki.com/about/",
+        "https://www.akame48taki.com/faq-contact/",
+        "https://www.akame48taki.com/access/",
+        "https://www.akame48taki.com/9883/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "unavailable",
+      "reason": "fare_not_found",
+      "detail": "Official access page lists Kintetsu Osaka Line Akameguchi Station, then a Mie Kotsu bus from the station to Akame Falls taking about 10 minutes (timetable posted for April 1–November 30, 2026), with free parking for about 250 cars; by car it is about 2 hours from Osaka, 2.5 hours from Nagoya and 10 minutes from Akameguchi Station. The reviewed official pages do not publish a numeric ordinary bus fare, so local transport cost is unavailable rather than estimated. Walking only is allowed inside the gorge."
+    },
+    "walkingIntensity": "high",
+    "comfort": {
+      "heatTolerance": 6,
+      "rainFriendly": 3,
+      "walkingIntensity": 5
+    },
+    "openingHours": "Summer season (second Friday of March–November 30) 08:30–17:00; winter season (December 1–second Wednesday of March) 09:00–16:30; January 1–2 09:00–15:00. Closed December 28–31 and Thursdays from January to the second Thursday of March (2027 notice: January 7–March 11 Thursdays closed, February 11 open). Akame Nature History Museum is closed December 28–January 2. Date-limited light-up evenings have separate posted hours and only the lit area is open; check official notices.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "muro-akame-aoyama",
+        "iga-ueno-castle",
+        "iga-ryu-ninja-museum"
       ]
     },
     "editorialLifecycle": "published"

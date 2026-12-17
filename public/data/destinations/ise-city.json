@@ -48,7 +48,21 @@
   "reservation": "Not usually required; reserve popular accommodation in advance.",
   "parking": "Available around major attractions; confirm local restrictions.",
   "relationships": {
-    "featuredDestinationIds": []
+    "featuredDestinationIds": [
+      "ise-grand-shrine",
+      "okage-yokocho-oharai-machi",
+      "meoto-iwa-wedded-rocks"
+    ],
+    "nearbyDestinationIds": [
+      "ise-grand-shrine",
+      "okage-yokocho-oharai-machi",
+      "meoto-iwa-wedded-rocks",
+      "ise-shima",
+      "toba-aquarium",
+      "mikimoto-pearl-island",
+      "yokoyama-observatory-ago-bay",
+      "shima-spain-village"
+    ]
   },
   "status": "published",
   "travelEstimate": {

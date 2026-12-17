@@ -1,0 +1,439 @@
+{
+  "id": "shima-spain-village",
+  "name": "Shima Spain Village",
+  "nameJa": "志摩スペイン村",
+  "aliases": [
+    "志摩スペイン村",
+    "しますぺいんむら",
+    "Shima Spain Village",
+    "Parque España",
+    "パルケエスパーニャ",
+    "志摩スペイン村パルケエスパーニャ"
+  ],
+  "prefecture": "Mie",
+  "region": "Kansai",
+  "kind": "theme_park",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Mie:shima",
+  "coordinates": {
+    "lat": 34.361806,
+    "lng": 136.844278
+  },
+  "categories": [
+    "Theme Park",
+    "Family",
+    "Entertainment",
+    "Shows",
+    "Photography",
+    "Food"
+  ],
+  "tags": [
+    "Shima Spain Village",
+    "志摩スペイン村",
+    "Parque España",
+    "パルケエスパーニャ",
+    "志摩",
+    "Mie",
+    "三重",
+    "Theme Park",
+    "テーマパーク",
+    "Spain",
+    "スペイン",
+    "Family",
+    "家族",
+    "Ise-Shima",
+    "伊勢志摩",
+    "Parade",
+    "パレード"
+  ],
+  "description": "A Spanish-themed family resort theme park in Shima City built around Parque España, with rides, parades and shows, plus separate hotel and hot-spring facilities.",
+  "highlights": [
+    "Spanish-themed streets, rides, parades and shows in Parque España",
+    "1-Day Passport covers park admission, free shows and most attractions; Carmen Hall, Dragon Castle's Treasure Hunt and Carnival House charge separately",
+    "Seasonal calendar and closures apply: the park is closed January 12–February 12, 2027 between winter and spring seasons"
+  ],
+  "notes": "Shima Spain Village is a resort complex in Sakazaki, Isobe-cho, Shima City, centered on the Parque España theme park with a hotel and Himawari no Yu hot spring. The official ticket guide lists the adult (18–64) 1-Day Passport at ¥5,900, including park admission, free shows and all attractions except Carmen Hall, Dragon Castle's Treasure Hunt and Carnival House, which require extra fees; separate 2DAY, Moonlight (night-operation days), Afternoon (after 14:00 on non-night days, electronic only), annual, hotel and disability-discount products exist. The official 2026 winter notice sells an electronic-only winter special discount passport at adult ¥5,500 (regular ¥5,900) for use December 14, 2026–January 11, 2027 (sales October 15, 2026–January 10, 2027). The November 20, 2026 price-revision notice states that from February 13, 2027 the Afternoon Passport rises from ¥3,000 to ¥3,200, the annual passport from ¥19,000 to ¥20,000 (Shima-citizen annual from ¥15,000 to ¥16,000), and parking and Himawari no Yu fees change; other passport types including the 1-Day Passport are unchanged. Opening hours vary by date and season; the official calendar shows December 2026 typically 10:00–17:30 on weekdays and 09:30–17:30 on weekends/holidays (December 26–31 09:30–17:30 daily), and the park is closed January 12–February 12, 2027 before reopening February 13. Access by train is via Kintetsu to Ugata Station, then a direct bus about 13 minutes (adult ¥550 one way, child ¥280); the separate reservation-only Pearl Shuttle links Ise Jingu and Kashikojima but is not available from Ugata Station. Parking is paid (first lot ¥1,300 standard or ¥1,500 on night-operation days, second and third lots ¥1,200; from February 13, 2027 first lot ¥1,500 and second/third lots ¥1,000). Check attraction height/age rules, seasonal closures and event dates on the official guide before travelling.",
+  "notesJa": "志摩スペイン村は三重県志摩市磯部町坂崎にあるリゾート複合施設で、テーマパーク「パルケエスパーニャ」、ホテル、伊勢志摩温泉「ひまわりの湯」で構成されます。公式チケットガイドでは、大人（18〜64歳）の1デーパスポートは5,900円で、入園、無料ショー、すべてのアトラクションに利用できますが、「カルメンホール」「ドラゴン城の宝さがし」「カーニバルハウス」は別途料金が必要です。2デーパスポート、ムーンライトパスポート（ナイター営業日16時以降）、アフタヌーンパスポート（ナイター営業日以外の14時以降、電子チケット限定）、年間パスポート、ホテル宿泊者向けパスポート、障がい者割引などは別商品です。2026年の公式冬期案内では、電子チケット限定の冬期特別割引パスポートを大人5,500円（通常5,900円）で販売し、利用期間は2026年12月14日〜2027年1月11日、販売期間は2026年10月15日〜2027年1月10日です。2026年11月20日の料金改定案内では、2027年2月13日からアフタヌーンパスポートが3,000円から3,200円、年間パスポートが19,000円から20,000円（志摩市民年間パスポートは15,000円から16,000円）になり、駐車場とひまわりの湯の料金も変更されますが、1デーパスポートを含むその他の入園パスポート料金は変更されません。営業時間は日付・季節により異なり、公式カレンダーでは2026年12月は平日10:00〜17:30、土日祝9:30〜17:30（12月26日〜31日は毎日9:30〜17:30）、2027年1月12日〜2月12日は休園し、2月13日から再開します。電車は近鉄鵜方駅から直通バス約13分（大人片道550円、小人280円）です。事前予約制のパールシャトルは伊勢神宮（内宮）・賢島方面を結びますが、鵜方駅からは利用できません。駐車場は有料（第1駐車場1,300円、ナイター営業日は1,500円、第2・第3駐車場1,200円。2027年2月13日から第1駐車場1,500円、第2・第3駐車場1,000円）。利用身長・年齢制限、季節休園、イベント日程は公式ガイドを確認してください。",
+  "parking": "Paid parking: first lot ¥1,300 standard or ¥1,500 on night-operation days; second and third lots ¥1,200. From February 13, 2027: first lot ¥1,500, second and third lots ¥1,000 (bus parking ¥2,200 unchanged).",
+  "parkingJa": "駐車場は有料。第1駐車場1,300円（ナイター営業日は1,500円）、第2・第3駐車場1,200円。2027年2月13日から第1駐車場1,500円、第2・第3駐車場1,000円（バス駐車場2,200円は変更なし）。",
+  "openingHours": "Hours vary by date and season; check the official calendar. December 2026: weekdays 10:00–17:30, weekends/holidays 09:30–17:30 (December 26–31 daily 09:30–17:30). Park closed January 12–February 12, 2027; the calendar resumes February 13 with 09:30–17:00 on weekdays and 09:30–17:30 on weekends/holidays through February, and typically 09:30–17:00/17:30 in March. Hours may change without notice.",
+  "openingHoursJa": "営業時間は日付・季節により異なるため公式カレンダーを確認してください。2026年12月は平日10:00〜17:30、土日祝9:30〜17:30（12月26日〜31日は毎日9:30〜17:30）。2027年1月12日〜2月12日は休園し、2月13日から再開、2月中は平日9:30〜17:00、土日祝9:30〜17:30、3月はおおむね9:30〜17:00または17:30です。予告なく変更される場合があります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.parque-net.com/calendar/index.html"
+  },
+  "content": {
+    "en": {
+      "name": "Shima Spain Village",
+      "description": "A Spanish-themed family resort theme park in Shima City built around Parque España, with rides, parades and shows, plus separate hotel and hot-spring facilities.",
+      "highlights": [
+        "Spanish-themed streets, rides, parades and shows in Parque España",
+        "1-Day Passport covers park admission, free shows and most attractions; Carmen Hall, Dragon Castle's Treasure Hunt and Carnival House charge separately",
+        "Seasonal calendar and closures apply: the park is closed January 12–February 12, 2027 between winter and spring seasons"
+      ],
+      "notes": "Shima Spain Village is a resort complex in Sakazaki, Isobe-cho, Shima City, centered on the Parque España theme park with a hotel and Himawari no Yu hot spring. The official ticket guide lists the adult (18–64) 1-Day Passport at ¥5,900, including park admission, free shows and all attractions except Carmen Hall, Dragon Castle's Treasure Hunt and Carnival House, which require extra fees; separate 2DAY, Moonlight (night-operation days), Afternoon (after 14:00 on non-night days, electronic only), annual, hotel and disability-discount products exist. The official 2026 winter notice sells an electronic-only winter special discount passport at adult ¥5,500 (regular ¥5,900) for use December 14, 2026–January 11, 2027 (sales October 15, 2026–January 10, 2027). The November 20, 2026 price-revision notice states that from February 13, 2027 the Afternoon Passport rises from ¥3,000 to ¥3,200, the annual passport from ¥19,000 to ¥20,000 (Shima-citizen annual from ¥15,000 to ¥16,000), and parking and Himawari no Yu fees change; other passport types including the 1-Day Passport are unchanged. Opening hours vary by date and season; the official calendar shows December 2026 typically 10:00–17:30 on weekdays and 09:30–17:30 on weekends/holidays (December 26–31 09:30–17:30 daily), and the park is closed January 12–February 12, 2027 before reopening February 13. Access by train is via Kintetsu to Ugata Station, then a direct bus about 13 minutes (adult ¥550 one way, child ¥280); the separate reservation-only Pearl Shuttle links Ise Jingu and Kashikojima but is not available from Ugata Station. Parking is paid (first lot ¥1,300 standard or ¥1,500 on night-operation days, second and third lots ¥1,200; from February 13, 2027 first lot ¥1,500 and second/third lots ¥1,000). Check attraction height/age rules, seasonal closures and event dates on the official guide before travelling.",
+      "parking": "Paid parking: first lot ¥1,300 standard or ¥1,500 on night-operation days; second and third lots ¥1,200. From February 13, 2027: first lot ¥1,500, second and third lots ¥1,000 (bus parking ¥2,200 unchanged).",
+      "openingHours": "Hours vary by date and season; check the official calendar. December 2026: weekdays 10:00–17:30, weekends/holidays 09:30–17:30 (December 26–31 daily 09:30–17:30). Park closed January 12–February 12, 2027; the calendar resumes February 13 with 09:30–17:00 on weekdays and 09:30–17:30 on weekends/holidays through February, and typically 09:30–17:00/17:30 in March. Hours may change without notice."
+    },
+    "ja": {
+      "name": "志摩スペイン村",
+      "description": "三重県志摩市のスペインをテーマにしたファミリー向けリゾートテーマパーク。パルケエスパーニャのアトラクション、パレード、ショーと、別施設のホテル・温泉があります。",
+      "highlights": [
+        "パルケエスパーニャのスペイン風の街並み、アトラクション、パレード、ショー",
+        "1デーパスポートは入園・無料ショー・ほとんどのアトラクションに対応。カルメンホール、ドラゴン城の宝さがし、カーニバルハウスは別料金",
+        "季節ごとの営業カレンダーと休園期間に注意。2027年1月12日〜2月12日は休園"
+      ],
+      "notes": "志摩スペイン村は三重県志摩市磯部町坂崎にあるリゾート複合施設で、テーマパーク「パルケエスパーニャ」、ホテル、伊勢志摩温泉「ひまわりの湯」で構成されます。公式チケットガイドでは、大人（18〜64歳）の1デーパスポートは5,900円で、入園、無料ショー、すべてのアトラクションに利用できますが、「カルメンホール」「ドラゴン城の宝さがし」「カーニバルハウス」は別途料金が必要です。2デーパスポート、ムーンライトパスポート（ナイター営業日16時以降）、アフタヌーンパスポート（ナイター営業日以外の14時以降、電子チケット限定）、年間パスポート、ホテル宿泊者向けパスポート、障がい者割引などは別商品です。2026年の公式冬期案内では、電子チケット限定の冬期特別割引パスポートを大人5,500円（通常5,900円）で販売し、利用期間は2026年12月14日〜2027年1月11日、販売期間は2026年10月15日〜2027年1月10日です。2026年11月20日の料金改定案内では、2027年2月13日からアフタヌーンパスポートが3,000円から3,200円、年間パスポートが19,000円から20,000円（志摩市民年間パスポートは15,000円から16,000円）になり、駐車場とひまわりの湯の料金も変更されますが、1デーパスポートを含むその他の入園パスポート料金は変更されません。営業時間は日付・季節により異なり、公式カレンダーでは2026年12月は平日10:00〜17:30、土日祝9:30〜17:30（12月26日〜31日は毎日9:30〜17:30）、2027年1月12日〜2月12日は休園し、2月13日から再開します。電車は近鉄鵜方駅から直通バス約13分（大人片道550円、小人280円）です。事前予約制のパールシャトルは伊勢神宮（内宮）・賢島方面を結びますが、鵜方駅からは利用できません。駐車場は有料（第1駐車場1,300円、ナイター営業日は1,500円、第2・第3駐車場1,200円。2027年2月13日から第1駐車場1,500円、第2・第3駐車場1,000円）。利用身長・年齢制限、季節休園、イベント日程は公式ガイドを確認してください。",
+      "parking": "駐車場は有料。第1駐車場1,300円（ナイター営業日は1,500円）、第2・第3駐車場1,200円。2027年2月13日から第1駐車場1,500円、第2・第3駐車場1,000円（バス駐車場2,200円は変更なし）。",
+      "openingHours": "営業時間は日付・季節により異なるため公式カレンダーを確認してください。2026年12月は平日10:00〜17:30、土日祝9:30〜17:30（12月26日〜31日は毎日9:30〜17:30）。2027年1月12日〜2月12日は休園し、2月13日から再開、2月中は平日9:30〜17:00、土日祝9:30〜17:30、3月はおおむね9:30〜17:00または17:30です。予告なく変更される場合があります。"
+    }
+  },
+  "officialWebsite": "https://www.parque-net.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/La_Villa_Espa%C3%B1ola_de_Shima%2C_Parque_Espa%C3%B1a_-_Plaza_de_Mayor.jpg/1280px-La_Villa_Espa%C3%B1ola_de_Shima%2C_Parque_Espa%C3%B1a_-_Plaza_de_Mayor.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/La_Villa_Espa%C3%B1ola_de_Shima%2C_Parque_Espa%C3%B1a_-_Plaza_de_Mayor.jpg/1280px-La_Villa_Espa%C3%B1ola_de_Shima%2C_Parque_Espa%C3%B1a_-_Plaza_de_Mayor.jpg",
+  "heroImageSubject": {
+    "en": "Plaza de Mayor in Parque España, Shima Spain Village",
+    "ja": "パルケエスパーニャのマヨール広場"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Yanajin33, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Villa_Espa%C3%B1ola_de_Shima,_Parque_Espa%C3%B1a_-_Plaza_de_Mayor.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 6,
+    "max": 8
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for a full theme-park day covering rides, parades and shows; 6–8 hours, with separate hotel and hot-spring time adding longer."
+  },
+  "walkingMin": 240,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Large outdoor theme park with walking between themed areas, queues and shows; 4 hours on foot across a full-day visit plus optional park shuttle connections."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 5,
+    "rainFriendly": 3,
+    "walkingIntensity": 4
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Mostly outdoor theme-park streets and rides exposed to sun, wind and rain; some indoor shows and dining provide shelter, but summer heat and wet weather reduce comfort."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.1,
+    "couple": 8.2,
+    "summer": 8,
+    "winter": 7.4,
+    "rain": 4.8,
+    "food": 7.4,
+    "photography": 8.3,
+    "relaxation": 7.6,
+    "value": 7.2,
+    "uniqueness": 8.6,
+    "family": 9.5,
+    "walkability": 7.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.8,
+    "summer": 8,
+    "autumn": 8.9,
+    "winter": 7.4
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Outdoor theme park with mild spring and autumn the most comfortable seasons; summer is hot and humid, winter has limited operating periods and cold weather, though seasonal events and shows continue."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "price_variable_by_date",
+    "cost": {
+      "kind": "bounded",
+      "min": 5500,
+      "max": 5900
+    },
+    "scope": "general_entry",
+    "basis": "Official Shima Spain Village ticket guide lists the ordinary adult (18–64) 1-Day Passport at ¥5,900 (tax included), covering park admission, free shows and all attractions except Carmen Hall, Dragon Castle's Treasure Hunt and Carnival House, which are separately charged. The official winter notice sells an electronic-only limited discount passport for adults at ¥5,500 (regular ¥5,900) for use December 14, 2026–January 11, 2027 (sales October 15, 2026–January 10, 2027). The official November 20, 2026 price-revision notice says from February 13, 2027 the Afternoon Passport rises from ¥3,000 to ¥3,200, the annual passport from ¥19,000 to ¥20,000 (Shima-citizen annual from ¥15,000 to ¥16,000), and parking and Himawari no Yu fees change, while other passport types including the 1-Day Passport are unchanged. The bounded ¥5,500–5,900 range covers the discounted and regular adult 1-Day Passport; separate 2-Day, Moonlight, Afternoon, annual, hotel and extra-charge attraction products, parking, restaurants and shops are separate. Reviewed monthly while the limited discount and price-revision dates are active.",
+    "sourceUrls": [
+      "https://www.parque-net.com/ticket/index.html",
+      "https://www.parque-net.com/topics/detail.html?id=119",
+      "https://www.parque-net.com/topics/detail.html?id=133"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 1,
+    "optionalPaidComponents": [
+      {
+        "name": "Separately charged attractions: Carmen Hall, Dragon Castle's Treasure Hunt and Carnival House (fees not included in the 1-Day Passport)",
+        "sourceUrl": "https://www.parque-net.com/ticket/index.html"
+      },
+      {
+        "name": "Parking: first lot ¥1,300 standard / ¥1,500 on night-operation days; second and third lots ¥1,200; from 2027-02-13 first lot ¥1,500 and second/third lots ¥1,000",
+        "price": 1300,
+        "sourceUrl": "https://www.parque-net.com/topics/detail.html?id=133"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_required_access",
+    "access": "bus",
+    "fare": [550, 550],
+    "fareBasis": "one_way",
+    "coverage": "all_required_access",
+    "sourceUrls": ["https://www.parque-net.com/access/access_train.html"],
+    "basis": "The official Shima Spain Village train-access page says direct buses from Kintetsu Ugata Station (bus stop 5) take about 13 minutes to Shima Spain Village, with an adult one-way fare of ¥550 (child ¥280). This is the published ordinary local-bus leg from the Kintetsu rail gateway; the separate reservation-only Pearl Shuttle connects Ise Jingu/Kashikojima but is not available from Ugata Station.",
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "yokoyama-observatory-ago-bay",
+      "ise-shima",
+      "toba-aquarium",
+      "mikimoto-pearl-island"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-528: added Shima Spain Village in Shima City with official seasonal calendar and 2027 closure, variable adult 1-Day Passport pricing covering the regular ¥5,900 and limited ¥5,500 winter discount, known February 13, 2027 revisions with unchanged 1-Day Passport, separate attractions/parking, Ugata Station bus fare and access, and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.parque-net.com/",
+        "title": "Shima Spain Village official website",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.parque-net.com/ticket/index.html",
+        "title": "Shima Spain Village: ticket guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.parque-net.com/calendar/index.html",
+        "title": "Shima Spain Village: operating calendar",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.parque-net.com/access/access_train.html",
+        "title": "Shima Spain Village: train access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.parque-net.com/topics/detail.html?id=133",
+        "title": "Shima Spain Village: February 13, 2027 price revision notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.parque-net.com/topics/detail.html?id=119",
+        "title": "Shima Spain Village: winter special discount passport",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.parque-net.com/information/about.html",
+        "title": "Shima Spain Village: about the resort",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%BF%97%E6%91%A9%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3%E6%9D%91",
+        "title": "Japanese Wikipedia: 志摩スペイン村",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:La_Villa_Espa%C3%B1ola_de_Shima,_Parque_Espa%C3%B1a_-_Plaza_de_Mayor.jpg",
+        "title": "Wikimedia Commons: Parque España Plaza de Mayor",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E5%BF%97%E6%91%A9%E5%B8%82%E7%A3%AF%E9%83%A8%E7%94%BA%E5%9D%82%E5%B4%8E",
+        "title": "GSI address search: 三重県志摩市磯部町坂崎",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=34.361806&mlon=136.844278#map=17/34.361806/136.844278",
+        "title": "OpenStreetMap coordinates: 34.361806, 136.844278",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.parque-net.com/information/about.html",
+          "title": "Shima Spain Village: resort overview",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.parque-net.com/ticket/index.html",
+          "title": "Shima Spain Village: Parque España ticket guide",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.parque-net.com/ticket/index.html",
+          "title": "Shima Spain Village: ticket guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.parque-net.com/calendar/index.html",
+          "title": "Shima Spain Village: operating calendar and closure",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.parque-net.com/topics/detail.html?id=119",
+          "title": "Shima Spain Village: winter discount passport",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.parque-net.com/topics/detail.html?id=133",
+          "title": "Shima Spain Village: 2027 price revision",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.parque-net.com/access/access_train.html",
+          "title": "Shima Spain Village: train and bus access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%BF%97%E6%91%A9%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3%E6%9D%91",
+          "title": "Japanese Wikipedia: 志摩スペイン村",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.parque-net.com/calendar/index.html",
+          "title": "Shima Spain Village: operating calendar",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.parque-net.com/calendar/index.html",
+          "title": "Shima Spain Village: closure notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.parque-net.com/ticket/index.html",
+          "title": "Shima Spain Village: ticket prices",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.parque-net.com/topics/detail.html?id=119",
+          "title": "Shima Spain Village: winter discount passport",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.parque-net.com/topics/detail.html?id=133",
+          "title": "Shima Spain Village: price revision notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%BF%97%E6%91%A9%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3%E6%9D%91",
+          "title": "Japanese Wikipedia coordinates: 志摩スペイン村",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=34.361806&mlon=136.844278#map=17/34.361806/136.844278",
+          "title": "OpenStreetMap coordinates: 34.361806, 136.844278",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E5%BF%97%E6%91%A9%E5%B8%82%E7%A3%AF%E9%83%A8%E7%94%BA%E5%9D%82%E5%B4%8E",
+          "title": "GSI address search: 三重県志摩市磯部町坂崎",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.parque-net.com/access/access_train.html",
+          "title": "Shima Spain Village: Ugata Station bus fare and time",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

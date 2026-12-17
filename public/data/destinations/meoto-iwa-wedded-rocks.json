@@ -72,7 +72,13 @@
     }
   },
   "relationships": {
-    "parentDestinationId": "ise-city"
+    "parentDestinationId": "ise-city",
+    "nearbyDestinationIds": [
+      "ise-city",
+      "ise-grand-shrine",
+      "okage-yokocho-oharai-machi",
+      "ise-shima"
+    ]
   },
   "status": "published",
   "ratings": {

@@ -1148,6 +1148,16 @@
       "category": "B",
       "action": "confidence-gated",
       "reason": "KAI-527 reviewed the 15-minute walking estimate shared by Ginza Itoya, Kabira Bay and Kirasse Gyoza Food Hall. Each is a compact urban or indoor stop where 15 minutes is a low-confidence editorial walking estimate, not verified step-free or timed route evidence; keep it confidence gated."
+    },
+    "comfort:b46a19f99798": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-528 reviewed Mikimoto Pearl Island's partly indoor island-and-museum comfort estimate alongside Kanrantei and Senjokaku. The shared 6/7/2 vector is low-confidence editorial comfort evidence only, not verified shelter or step-free route evidence; keep it confidence gated."
+    },
+    "comfort:bf08f8d13eb1": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-528 reviewed the exposed open-air comfort estimate shared by Senjogahara boardwalk, Shima Spain Village and Yokoyama Observatory. The shared 5/3/4 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
     }
   }
 }

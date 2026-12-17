@@ -64,7 +64,9 @@
       "sortOrder": 10
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": ["suzuka-circuit-park", "suzuka"]
+  },
   "content": {
     "en": {
       "name": "Nabana no Sato",

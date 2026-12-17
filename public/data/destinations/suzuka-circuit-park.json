@@ -1,0 +1,408 @@
+{
+  "id": "suzuka-circuit-park",
+  "name": "Suzuka Circuit Park",
+  "nameJa": "鈴鹿サーキットパーク",
+  "aliases": [
+    "鈴鹿サーキットパーク",
+    "すずかさーきっとぱーく",
+    "Suzuka Circuit Park",
+    "Suzuka Circuit",
+    "鈴鹿サーキット",
+    "Mobilityland Suzuka"
+  ],
+  "prefecture": "Mie",
+  "region": "Kansai",
+  "kind": "theme_park",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Mie:suzuka",
+  "coordinates": {
+    "lat": 34.842457,
+    "lng": 136.539703
+  },
+  "categories": [
+    "Theme Park",
+    "Family",
+    "Sports",
+    "Motorsports",
+    "Entertainment"
+  ],
+  "tags": [
+    "Suzuka Circuit Park",
+    "鈴鹿サーキットパーク",
+    "Suzuka Circuit",
+    "鈴鹿サーキット",
+    "Mobilityland",
+    "モビリティランド",
+    "Motorsports",
+    "モータースポーツ",
+    "Theme Park",
+    "テーマパーク",
+    "Family",
+    "家族",
+    "Honda",
+    "ホンダ",
+    "Suzuka",
+    "鈴鹿",
+    "Mie",
+    "三重",
+    "Park Passport",
+    "パークパスポート"
+  ],
+  "description": "A motorsport-themed family park inside the Suzuka Circuit complex in Suzuka City, with rides, attractions and the Honda RACING Gallery; park entry and the all-attraction Park Passport are separate tickets.",
+  "highlights": [
+    "Family rides and motorsport attractions inside the Suzuka Circuit complex",
+    "Base park entry (入園券) does not include attractions; the all-attraction Park Passport is a separate ticket",
+    "Hours, closure days and prices vary by date; check the official park calendar before buying tickets"
+  ],
+  "notes": "Suzuka Circuit Park is the family park within the Suzuka Circuit complex in Suzuka City. The official park ticket page (as of December 1, 2026) sells park entry (入園券) and the Park Passport containing park entry plus all attractions as separate products, with prices and hours varying by date. For the published December 2026–February 2027 calendar, web-advance adult (high school and older) park entry is ¥2,000 on standard dates, ¥2,200 on many weekends/holidays and ¥2,400 on peak dates such as January 10, 2027; the gate-counter price is ¥500 more than web advance. The Park Passport is web-advance adult ¥4,800–¥5,800 on the same calendar (gate counter ¥500 more); an in-park Park Passport without park entry starts at adult ¥4,000 (entry ticket required separately), and pool tickets are separate (adult from ¥2,000). Park hours and closure days vary: December 2026 is open daily 10:00–16:30 on weekdays and 10:00–17:00 on many weekends/holidays; January 2027 is open January 1–11 (09:30–17:00 on January 10, otherwise 10:00–17:00), closed January 12–21 and January 26–29 for facility inspection, and open January 22–25 and January 30–31; February 2027 is open daily 10:00–16:30 weekdays and 10:00–17:00 weekends. Attractions may suspend in bad weather or for maintenance; race days use separate race tickets and special passports and cause heavy road congestion. Parking is paid (standard car ¥1,000–¥2,000 per day depending on lot/gate, main-gate reservation parking from ¥2,000; 24-hour operation, ticket valid for the issue date; large vehicles not accepted). Access is via Ise Railway Suzuka Circuit Ino Station about 20 minutes on foot (no transport IC cards; trains can be 1–2 hours apart), or Kintetsu Shiroko Station with Mie Kotsu bus/taxi about 20 minutes or about 70 minutes on foot; Hirata-cho Station is about 15 minutes by taxi.",
+  "notesJa": "鈴鹿サーキットパークは、三重県鈴鹿市の鈴鹿サーキット複合施設内にあるファミリー向けパークです。公式のパークチケットページ（2026年12月1日現在）では、入園券と、入園プラス全アトラクション乗り放題のパークパスポートを別商品として販売し、料金と営業時間は日付により変動します。公開されている2026年12月〜2027年2月のカレンダーでは、大人（高校生以上）のWEB前売入園券は通常日2,000円、多くの土日祝2,200円、2027年1月10日などのピーク日2,400円で、現地チケット窓口はWEBより500円高くなります。パークパスポートは同じカレンダーでWEB前売大人4,800〜5,800円（現地窓口は500円高）、パーク内で入園券とは別に購入するパークパスポートは大人4,000円から（別途入園券が必要）、プール券は別料金（大人2,000円から）です。営業時間・休園日は日付により異なり、2026年12月は毎日営業で平日10:00〜16:30、多くの土日祝10:00〜17:00、2027年1月は1日〜11日営業（10日は9:30〜17:00、それ以外は10:00〜17:00）、12日〜21日と26日〜29日は施設点検のため休業、22日〜25日と30日〜31日は営業、2月は毎日営業で平日10:00〜16:30、土日10:00〜17:00です。悪天候や点検でアトラクションが運休する場合があり、レース開催日は別のレースチケット・特別パスポートとなり周辺道路が大変混雑します。駐車場は有料（普通車1日1,000〜2,000円、メインゲート最寄りの予約駐車場は2,000円から、24時間利用可、駐車券は発行日当日のみ有効、大型車両不可）です。アクセスは、伊勢鉄道鈴鹿サーキット稲生駅から徒歩約20分（交通系ICカード不可、時間帯により列車間隔が1〜2時間）、近鉄白子駅から三重交通バスまたはタクシーで約20分・徒歩約70分、近鉄平田町駅からタクシーで約15分です。",
+  "parking": "Paid parking: standard car ¥1,000–¥2,000 per day depending on lot/gate; main-gate reservation parking from ¥2,000; 24-hour operation, ticket valid for the issue date; large vehicles (trucks/trailers) not accepted. Race-day parking rules and prices may differ.",
+  "parkingJa": "駐車場は有料。普通車1日1,000〜2,000円（ゲート・駐車場により異なる）、メインゲート最寄りの予約駐車場は2,000円から。24時間利用可、駐車券は発行日当日のみ有効、大型車両（トラック・トレーラー等）は利用不可。レース開催日は駐車料金・販売方法が異なる場合があります。",
+  "openingHours": "Hours and park closure days vary by date; check the official park calendar. December 2026: open daily, 10:00–16:30 on weekdays and 10:00–17:00 on many weekends/holidays. January 2027: open January 1–11 (09:30–17:00 on January 10, otherwise 10:00–17:00), closed January 12–21 and January 26–29 for facility inspection, open January 22–25 and January 30–31. February 2027: open daily, 10:00–16:30 weekdays and 10:00–17:00 weekends. Attractions may suspend in bad weather or for maintenance; check official operation notices.",
+  "openingHoursJa": "営業時間と休園日は日付により異なるため公式パークカレンダーを確認してください。2026年12月は毎日営業で平日10:00〜16:30、多くの土日祝10:00〜17:00。2027年1月は1日〜11日営業（10日は9:30〜17:00、それ以外は10:00〜17:00）、12日〜21日と26日〜29日は施設点検のため休業、22日〜25日と30日〜31日は営業。2027年2月は毎日営業で平日10:00〜16:30、土日10:00〜17:00。悪天候や点検でアトラクションが運休する場合があります。公式の営業案内を確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.suzukacircuit.jp/park/fee/"
+  },
+  "content": {
+    "en": {
+      "name": "Suzuka Circuit Park",
+      "description": "A motorsport-themed family park inside the Suzuka Circuit complex in Suzuka City, with rides, attractions and the Honda RACING Gallery; park entry and the all-attraction Park Passport are separate tickets.",
+      "highlights": [
+        "Family rides and motorsport attractions inside the Suzuka Circuit complex",
+        "Base park entry (入園券) does not include attractions; the all-attraction Park Passport is a separate ticket",
+        "Hours, closure days and prices vary by date; check the official park calendar before buying tickets"
+      ],
+      "notes": "Suzuka Circuit Park is the family park within the Suzuka Circuit complex in Suzuka City. The official park ticket page (as of December 1, 2026) sells park entry (入園券) and the Park Passport containing park entry plus all attractions as separate products, with prices and hours varying by date. For the published December 2026–February 2027 calendar, web-advance adult (high school and older) park entry is ¥2,000 on standard dates, ¥2,200 on many weekends/holidays and ¥2,400 on peak dates such as January 10, 2027; the gate-counter price is ¥500 more than web advance. The Park Passport is web-advance adult ¥4,800–¥5,800 on the same calendar (gate counter ¥500 more); an in-park Park Passport without park entry starts at adult ¥4,000 (entry ticket required separately), and pool tickets are separate (adult from ¥2,000). Park hours and closure days vary: December 2026 is open daily 10:00–16:30 on weekdays and 10:00–17:00 on many weekends/holidays; January 2027 is open January 1–11 (09:30–17:00 on January 10, otherwise 10:00–17:00), closed January 12–21 and January 26–29 for facility inspection, and open January 22–25 and January 30–31; February 2027 is open daily 10:00–16:30 weekdays and 10:00–17:00 weekends. Attractions may suspend in bad weather or for maintenance; race days use separate race tickets and special passports and cause heavy road congestion. Parking is paid (standard car ¥1,000–¥2,000 per day depending on lot/gate, main-gate reservation parking from ¥2,000; 24-hour operation, ticket valid for the issue date; large vehicles not accepted). Access is via Ise Railway Suzuka Circuit Ino Station about 20 minutes on foot (no transport IC cards; trains can be 1–2 hours apart), or Kintetsu Shiroko Station with Mie Kotsu bus/taxi about 20 minutes or about 70 minutes on foot; Hirata-cho Station is about 15 minutes by taxi.",
+      "parking": "Paid parking: standard car ¥1,000–¥2,000 per day depending on lot/gate; main-gate reservation parking from ¥2,000; 24-hour operation, ticket valid for the issue date; large vehicles (trucks/trailers) not accepted. Race-day parking rules and prices may differ.",
+      "openingHours": "Hours and park closure days vary by date; check the official park calendar. December 2026: open daily, 10:00–16:30 on weekdays and 10:00–17:00 on many weekends/holidays. January 2027: open January 1–11 (09:30–17:00 on January 10, otherwise 10:00–17:00), closed January 12–21 and January 26–29 for facility inspection, open January 22–25 and January 30–31. February 2027: open daily, 10:00–16:30 weekdays and 10:00–17:00 weekends. Attractions may suspend in bad weather or for maintenance; check official operation notices."
+    },
+    "ja": {
+      "name": "鈴鹿サーキットパーク",
+      "description": "三重県鈴鹿市の鈴鹿サーキット内にあるモータースポーツをテーマにしたファミリーパーク。アトラクションやホンダレーシングギャラリーがあり、入園券とアトラクション乗り放題のパークパスポートは別商品です。",
+      "highlights": [
+        "鈴鹿サーキット複合施設内のファミリー向けアトラクションとモータースポーツ展示",
+        "入園券（パーク入場のみ）にはアトラクションを含まず、乗り放題のパークパスポートは別チケット",
+        "営業時間・休園日・料金は日付により変動。公式パークカレンダーを確認して購入"
+      ],
+      "notes": "鈴鹿サーキットパークは、三重県鈴鹿市の鈴鹿サーキット複合施設内にあるファミリー向けパークです。公式のパークチケットページ（2026年12月1日現在）では、入園券と、入園プラス全アトラクション乗り放題のパークパスポートを別商品として販売し、料金と営業時間は日付により変動します。公開されている2026年12月〜2027年2月のカレンダーでは、大人（高校生以上）のWEB前売入園券は通常日2,000円、多くの土日祝2,200円、2027年1月10日などのピーク日2,400円で、現地チケット窓口はWEBより500円高くなります。パークパスポートは同じカレンダーでWEB前売大人4,800〜5,800円（現地窓口は500円高）、パーク内で入園券とは別に購入するパークパスポートは大人4,000円から（別途入園券が必要）、プール券は別料金（大人2,000円から）です。営業時間・休園日は日付により異なり、2026年12月は毎日営業で平日10:00〜16:30、多くの土日祝10:00〜17:00、2027年1月は1日〜11日営業（10日は9:30〜17:00、それ以外は10:00〜17:00）、12日〜21日と26日〜29日は施設点検のため休業、22日〜25日と30日〜31日は営業、2月は毎日営業で平日10:00〜16:30、土日10:00〜17:00です。悪天候や点検でアトラクションが運休する場合があり、レース開催日は別のレースチケット・特別パスポートとなり周辺道路が大変混雑します。駐車場は有料（普通車1日1,000〜2,000円、メインゲート最寄りの予約駐車場は2,000円から、24時間利用可、駐車券は発行日当日のみ有効、大型車両不可）です。アクセスは、伊勢鉄道鈴鹿サーキット稲生駅から徒歩約20分（交通系ICカード不可、時間帯により列車間隔が1〜2時間）、近鉄白子駅から三重交通バスまたはタクシーで約20分・徒歩約70分、近鉄平田町駅からタクシーで約15分です。",
+      "parking": "駐車場は有料。普通車1日1,000〜2,000円（ゲート・駐車場により異なる）、メインゲート最寄りの予約駐車場は2,000円から。24時間利用可、駐車券は発行日当日のみ有効、大型車両（トラック・トレーラー等）は利用不可。レース開催日は駐車料金・販売方法が異なる場合があります。",
+      "openingHours": "営業時間と休園日は日付により異なるため公式パークカレンダーを確認してください。2026年12月は毎日営業で平日10:00〜16:30、多くの土日祝10:00〜17:00。2027年1月は1日〜11日営業（10日は9:30〜17:00、それ以外は10:00〜17:00）、12日〜21日と26日〜29日は施設点検のため休業、22日〜25日と30日〜31日は営業。2027年2月は毎日営業で平日10:00〜16:30、土日10:00〜17:00。悪天候や点検でアトラクションが運休する場合があります。公式の営業案内を確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.suzukacircuit.jp/park/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/SUZUKA_CIRCUIT_MAIN_GATE.jpg/1280px-SUZUKA_CIRCUIT_MAIN_GATE.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/SUZUKA_CIRCUIT_MAIN_GATE.jpg/1280px-SUZUKA_CIRCUIT_MAIN_GATE.jpg",
+  "heroImageSubject": {
+    "en": "Suzuka Circuit main gate",
+    "ja": "鈴鹿サーキットのメインゲート"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Tokumeigakarinoaoshima, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SUZUKA_CIRCUIT_MAIN_GATE.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 4,
+    "max": 6
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for a family visit using several attractions and shows; 4–6 hours, longer on busy days or with pool and race-day activities."
+  },
+  "walkingMin": 180,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Spread-out outdoor park with walking between ride areas and queues; about 3 hours on foot across a half-to-full-day visit, plus about 20 minutes on foot from Suzuka Circuit Ino Station."
+  },
+  "indoorPercent": 20,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 4,
+    "walkingIntensity": 4
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Mostly outdoor attractions and walkways with some indoor shows, shops and dining; rain or strong wind can suspend attractions, and summer heat raises walking fatigue."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.4,
+    "couple": 8,
+    "summer": 8.4,
+    "winter": 7.8,
+    "rain": 6,
+    "food": 7.2,
+    "photography": 8.6,
+    "relaxation": 7.4,
+    "value": 7.6,
+    "uniqueness": 8.9,
+    "family": 9.5,
+    "walkability": 7.4
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.8,
+    "summer": 8.1,
+    "autumn": 8.7,
+    "winter": 7.6
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Outdoor family park where mild spring and autumn weekends are most comfortable; summer heat and rain can suspend attractions, and winter has shorter hours and maintenance closures."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "price_variable_by_date",
+    "cost": {
+      "kind": "bounded",
+      "min": 2000,
+      "max": 2900
+    },
+    "scope": "general_entry",
+    "basis": "Official Suzuka Circuit Park ticket page (as of December 1, 2026) sells park entry (入園券, no attractions) separately from the all-attraction Park Passport. For the published December 2026–February 2027 calendar, web-advance adult (high school and older) park entry is ¥2,000 on standard dates, ¥2,200 on many weekends/holidays and ¥2,400 on peak dates such as January 10, 2027; the official price tables show the gate-counter adult price is ¥500 higher than web advance (standard date ¥2,500 gate vs ¥2,000 web, and the same +¥500 relation in higher price tables). Bounded ¥2,000–2,900 covers the published web-advance and gate-counter ordinary adult park-entry range on the current calendar. Park entry excludes attractions; Park Passport (entry plus all attractions) is a separate product at web-advance adult ¥4,800–¥5,800 on this calendar (gate counter ¥500 more), an in-park Park Passport without entry starts at adult ¥4,000 (entry ticket required separately), pool tickets start at adult ¥2,000, and birthday/discount/race-day/event tickets are separate. Reviewed monthly while the current calendar applies.",
+    "sourceUrls": [
+      "https://www.suzukacircuit.jp/park/fee/",
+      "https://www.suzukacircuit.jp/park/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 1,
+    "optionalPaidComponents": [
+      {
+        "name": "Park Passport (park entry plus all attractions): adult web advance ¥4,800–¥5,800 by date; gate counter ¥500 more; not included in park entry",
+        "price": 4800,
+        "sourceUrl": "https://www.suzukacircuit.jp/park/fee/"
+      },
+      {
+        "name": "In-park Park Passport without park entry: adult from ¥4,000; park entry ticket required separately",
+        "price": 4000,
+        "sourceUrl": "https://www.suzukacircuit.jp/park/fee/"
+      },
+      {
+        "name": "Pool ticket (inside park; park entry required separately): adult from ¥2,000",
+        "price": 2000,
+        "sourceUrl": "https://www.suzukacircuit.jp/park/fee/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "The official rail/bus access page lists Ise Railway Suzuka Circuit Ino Station about 20 minutes on foot (no transport IC cards accepted; trains can run only every 1–2 hours at some times), Kintetsu Shiroko Station about 70 minutes on foot or about 20 minutes by Mie Kotsu bus/taxi, and Kintetsu Hirata-cho Station about 15 minutes by taxi. The page recommends Shiroko Station for frequent trains; paid parking is separate.",
+    "walkingMinutes": 20,
+    "sourceUrls": ["https://www.suzukacircuit.jp/access_s/train_bus/"],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": ["suzuka", "nabana-no-sato"]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-528: added Suzuka Circuit Park in Suzuka City with official date-varying park entry and Park Passport pricing kept separate, monthly review for the current calendar, 2026–27 closure and hours details, paid parking and rail/bus access, and a licensed Wikimedia Commons image of the park main gate.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.suzukacircuit.jp/park/",
+        "title": "Suzuka Circuit Park official website",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.suzukacircuit.jp/park/fee/",
+        "title": "Suzuka Circuit Park: tickets, passports and hours",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.suzukacircuit.jp/access_s/train_bus/",
+        "title": "Suzuka Circuit: train, bus and taxi access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.suzukacircuit.jp/access_s/car/",
+        "title": "Suzuka Circuit: car access and parking",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.suzukacircuit.jp/today/",
+        "title": "Suzuka Circuit: today gate hours and closures",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E9%B9%BF%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%83%E3%83%88",
+        "title": "Japanese Wikipedia: 鈴鹿サーキット",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:SUZUKA_CIRCUIT_MAIN_GATE.jpg",
+        "title": "Wikimedia Commons: Suzuka Circuit main gate",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E9%88%B4%E9%B9%BF%E5%B8%82%E7%A8%B2%E7%94%9F%E7%94%BA7992",
+        "title": "GSI address search: 三重県鈴鹿市稲生町7992",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=34.842457&mlon=136.539703#map=17/34.842457/136.539703",
+        "title": "OpenStreetMap coordinates: 34.842457, 136.539703",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.suzukacircuit.jp/park/",
+          "title": "Suzuka Circuit Park official website",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.suzukacircuit.jp/park/fee/",
+          "title": "Suzuka Circuit Park: ticket products",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.suzukacircuit.jp/park/fee/",
+          "title": "Suzuka Circuit Park: prices and calendar",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.suzukacircuit.jp/today/",
+          "title": "Suzuka Circuit: gate open schedule and closures",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.suzukacircuit.jp/access_s/train_bus/",
+          "title": "Suzuka Circuit: rail/bus/taxi access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.suzukacircuit.jp/access_s/car/",
+          "title": "Suzuka Circuit: parking fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E9%B9%BF%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%83%E3%83%88",
+          "title": "Japanese Wikipedia: 鈴鹿サーキット",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.suzukacircuit.jp/park/fee/",
+          "title": "Suzuka Circuit Park: operating calendar",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.suzukacircuit.jp/today/",
+          "title": "Suzuka Circuit: gate open and closure schedule",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.suzukacircuit.jp/park/fee/",
+          "title": "Suzuka Circuit Park: tickets and passport prices",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.suzukacircuit.jp/park/",
+          "title": "Suzuka Circuit Park: park overview",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E9%88%B4%E9%B9%BF%E5%B8%82%E7%A8%B2%E7%94%9F%E7%94%BA7992",
+          "title": "GSI address search: 三重県鈴鹿市稲生町7992",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=34.842457&mlon=136.539703#map=17/34.842457/136.539703",
+          "title": "OpenStreetMap coordinates: 34.842457, 136.539703",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.suzukacircuit.jp/access_s/train_bus/",
+          "title": "Suzuka Circuit: train, bus and taxi access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}
