@@ -1,0 +1,446 @@
+{
+  "id": "onomichi-city-museum-art",
+  "name": "Onomichi City Museum of Art",
+  "nameJa": "尾道市立美術館",
+  "aliases": [
+    "尾道市立美術館",
+    "おのみちしりつびじゅつかん",
+    "尾道美術館",
+    "Onomichi City Museum of Art",
+    "Onomichi Municipal Museum of Art",
+    "Onomichi Museum of Art"
+  ],
+  "prefecture": "Hiroshima",
+  "region": "Chugoku",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "notable",
+  "municipalityId": "Hiroshima:onomichi",
+  "coordinates": {
+    "lat": 34.409912,
+    "lng": 133.19577
+  },
+  "categories": ["Art Museum", "Art", "Museum", "Culture", "Indoor", "History"],
+  "tags": [
+    "Onomichi City Museum of Art",
+    "尾道市立美術館",
+    "Onomichi",
+    "尾道",
+    "Hiroshima",
+    "広島",
+    "Art Museum",
+    "美術館",
+    "Art",
+    "アート",
+    "Museum",
+    "博物館",
+    "Culture",
+    "文化",
+    "Indoor",
+    "屋内",
+    "Kobayashi Kazusaku",
+    "小林和作"
+  ],
+  "description": "Municipal art museum in Senkoji Park on the hillside above Onomichi, presenting rotating planned and special exhibitions centered on artists connected to the city, including its Kobayashi Kazusaku collection.",
+  "highlights": [
+    "Rotating exhibitions of Onomichi-connected art in a hilltop park setting",
+    "Collection centered on Onomichi painter Kazusaku Kobayashi",
+    "Combine with Senkoji Temple and Senkoji Park; the museum has no permanent display"
+  ],
+  "notes": "The museum's official guide says hours are 09:00–17:00 (last admission 16:30); closed Mondays (if Monday is a national holiday, the following weekday), exhibition-change periods and December 29–January 3, while Golden Week and Obon remain open; special exhibitions may change hours or closures. There is no permanent display; the museum is open only while an exhibition is running. The official ticket page lists planned/collection exhibitions (企画展) at ordinary adult ¥310, student ¥210, junior high school and under free; special exhibitions (特別展) are priced separately for each exhibition, so the adult fee is exhibition-dependent. Free admission applies to holders of disability certificates (with one companion for some certificates), visitors aged 70 and over with proof, and some school groups. The current collection exhibition runs November 28, 2026–January 11, 2027 with adult admission ¥310. Official access directs visitors from JR Onomichi Station to eastbound bus stop 1 for Nagae-guchi, then the Mt. Senkoji Ropeway to Senkoji Park; direct buses to Senkoji Park are infrequent, and a taxi from JR Onomichi Station or Shin-Onomichi Station takes about 15 minutes. The museum sits in Senkoji Park on a hillside: the ropeway summit station to the museum area is about a 12-minute downhill walk via the museum slope (about 5 minutes more uphill per the temple FAQ), and the ropeway is suspended December 7–25, 2026 for maintenance. Paid Senkoji Park parking is available, with a ¥200 discount for one visitor presenting a parking ticket at admission; parking and the ropeway are not included in admission.",
+  "notesJa": "公式のご利用案内では開館時間9:00〜17:00（入館は16:30まで）、休館日は月曜日（祝日の場合は翌日）、展示替え期間、12月29日〜1月3日で、ゴールデンウィークとお盆は開館します。特別展は時間・休館が変更になる場合があります。常設展示はなく、展覧会開催中のみ入館できます。公式チケットページでは企画展の一般310円・学生210円・中学生以下無料、特別展は展覧会ごとに料金を設定すると案内されており、大人料金は展覧会により異なります。各種障害者手帳所持者（手帳により介助者1名を含む）、70歳以上（年齢確認書類の提示）、一部の学校行事等は無料です。現在のコレクション展は2026年11月28日〜2027年1月11日で一般310円です。公式アクセスではJR尾道駅から東行きバス①番のりばで長江口下車、千光寺山ロープウェイで千光寺公園へと案内されています。美術館最寄りの「千光寺公園」行きバスは便数が少なく、JR尾道駅・新尾道駅からタクシーで約15分です。美術館は千光寺公園内の坂の上にあり、ロープウェイ山頂駅から美術館脇の坂道を下って約12分（登りは約5分追加、千光寺公式FAQ）、ロープウェイは2026年12月7日〜25日が年次点検で運休します。千光寺公園駐車場は有料で、入館時に駐車券を提示すると1名に限り200円割引があります。駐車場やロープウェイは入館料に含みません。",
+  "parking": "Paid Senkoji Park parking (standard car ¥800 per day, ¥1,000 weekends/holidays; about 63 permanent spaces plus temporary spaces); show the parking ticket at admission for a ¥200 discount for one visitor. The museum is on the hillside in Senkoji Park; walking from the parking area takes about 5–10 minutes with steep slopes. Parking is not included in admission.",
+  "parkingJa": "千光寺公園駐車場は有料（普通車1日800円、土日祝1,000円、常設63台のほか臨時駐車場）。入館時に駐車券を提示すると1名に限り200円割引があります。美術館は千光寺公園内の坂の上にあり、駐車場から徒歩約5〜10分の急な坂道です。駐車料金は入館料に含みません。",
+  "openingHours": "09:00–17:00 (last admission 16:30). Closed Mondays (if Monday is a national holiday, the following weekday), exhibition-change periods and December 29–January 3; open during Golden Week and Obon; special exhibitions may alter hours or closures. No permanent display—the museum is open only while an exhibition is running.",
+  "openingHoursJa": "9:00〜17:00（入館は16:30まで）。休館日は月曜日（祝日の場合は翌日）、展示替え期間、12月29日〜1月3日。ゴールデンウィークとお盆は開館します。特別展は時間・休館が変更になる場合があります。常設展示はなく、展覧会開催中のみ入館できます。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.onomichi-museum.jp/guide/info.html"
+  },
+  "content": {
+    "en": {
+      "name": "Onomichi City Museum of Art",
+      "description": "Municipal art museum in Senkoji Park on the hillside above Onomichi, presenting rotating planned and special exhibitions centered on artists connected to the city, including its Kobayashi Kazusaku collection.",
+      "highlights": [
+        "Rotating exhibitions of Onomichi-connected art in a hilltop park setting",
+        "Collection centered on Onomichi painter Kazusaku Kobayashi",
+        "Combine with Senkoji Temple and Senkoji Park; the museum has no permanent display"
+      ],
+      "notes": "The museum's official guide says hours are 09:00–17:00 (last admission 16:30); closed Mondays (if Monday is a national holiday, the following weekday), exhibition-change periods and December 29–January 3, while Golden Week and Obon remain open; special exhibitions may change hours or closures. There is no permanent display; the museum is open only while an exhibition is running. The official ticket page lists planned/collection exhibitions (企画展) at ordinary adult ¥310, student ¥210, junior high school and under free; special exhibitions (特別展) are priced separately for each exhibition, so the adult fee is exhibition-dependent. Free admission applies to holders of disability certificates (with one companion for some certificates), visitors aged 70 and over with proof, and some school groups. The current collection exhibition runs November 28, 2026–January 11, 2027 with adult admission ¥310. Official access directs visitors from JR Onomichi Station to eastbound bus stop 1 for Nagae-guchi, then the Mt. Senkoji Ropeway to Senkoji Park; direct buses to Senkoji Park are infrequent, and a taxi from JR Onomichi Station or Shin-Onomichi Station takes about 15 minutes. The museum sits in Senkoji Park on a hillside: the ropeway summit station to the museum area is about a 12-minute downhill walk via the museum slope (about 5 minutes more uphill per the temple FAQ), and the ropeway is suspended December 7–25, 2026 for maintenance. Paid Senkoji Park parking is available, with a ¥200 discount for one visitor presenting a parking ticket at admission; parking and the ropeway are not included in admission.",
+      "parking": "Paid Senkoji Park parking (standard car ¥800 per day, ¥1,000 weekends/holidays; about 63 permanent spaces plus temporary spaces); show the parking ticket at admission for a ¥200 discount for one visitor. The museum is on the hillside in Senkoji Park; walking from the parking area takes about 5–10 minutes with steep slopes. Parking is not included in admission.",
+      "openingHours": "09:00–17:00 (last admission 16:30). Closed Mondays (if Monday is a national holiday, the following weekday), exhibition-change periods and December 29–January 3; open during Golden Week and Obon; special exhibitions may alter hours or closures. No permanent display—the museum is open only while an exhibition is running."
+    },
+    "ja": {
+      "name": "尾道市立美術館",
+      "description": "千光寺公園内にある尾道市立美術館。尾道ゆかりの画家・小林和作を中心とするコレクションと、企画展・特別展を入れ替えながら開催しています。",
+      "highlights": [
+        "尾道ゆかりの作家作品を楽しむ企画展・特別展",
+        "尾道市名誉市民の洋画家・小林和作を中心とするコレクション",
+        "千光寺や千光寺公園の展望台とあわせて訪問。常設展示はありません"
+      ],
+      "notes": "公式のご利用案内では開館時間9:00〜17:00（入館は16:30まで）、休館日は月曜日（祝日の場合は翌日）、展示替え期間、12月29日〜1月3日で、ゴールデンウィークとお盆は開館します。特別展は時間・休館が変更になる場合があります。常設展示はなく、展覧会開催中のみ入館できます。公式チケットページでは企画展の一般310円・学生210円・中学生以下無料、特別展は展覧会ごとに料金を設定すると案内されており、大人料金は展覧会により異なります。各種障害者手帳所持者（手帳により介助者1名を含む）、70歳以上（年齢確認書類の提示）、一部の学校行事等は無料です。現在のコレクション展は2026年11月28日〜2027年1月11日で一般310円です。公式アクセスではJR尾道駅から東行きバス①番のりばで長江口下車、千光寺山ロープウェイで千光寺公園へと案内されています。美術館最寄りの「千光寺公園」行きバスは便数が少なく、JR尾道駅・新尾道駅からタクシーで約15分です。美術館は千光寺公園内の坂の上にあり、ロープウェイ山頂駅から美術館脇の坂道を下って約12分（登りは約5分追加、千光寺公式FAQ）、ロープウェイは2026年12月7日〜25日が年次点検で運休します。千光寺公園駐車場は有料で、入館時に駐車券を提示すると1名に限り200円割引があります。駐車場やロープウェイは入館料に含みません。",
+      "parking": "千光寺公園駐車場は有料（普通車1日800円、土日祝1,000円、常設63台のほか臨時駐車場）。入館時に駐車券を提示すると1名に限り200円割引があります。美術館は千光寺公園内の坂の上にあり、駐車場から徒歩約5〜10分の急な坂道です。駐車料金は入館料に含みません。",
+      "openingHours": "9:00〜17:00（入館は16:30まで）。休館日は月曜日（祝日の場合は翌日）、展示替え期間、12月29日〜1月3日。ゴールデンウィークとお盆は開館します。特別展は時間・休館が変更になる場合があります。常設展示はなく、展覧会開催中のみ入館できます。"
+    }
+  },
+  "officialWebsite": "https://www.onomichi-museum.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Onomichi_City_Museum_of_Art01s3200.jpg/1280px-Onomichi_City_Museum_of_Art01s3200.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Onomichi_City_Museum_of_Art01s3200.jpg/1280px-Onomichi_City_Museum_of_Art01s3200.jpg",
+  "heroImageSubject": {
+    "en": "Onomichi City Museum of Art building in Senkoji Park",
+    "ja": "千光寺公園内の尾道市立美術館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "attribution": "663highland, CC BY 2.5, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onomichi_City_Museum_of_Art01s3200.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Allow 1–2 hours for the current exhibition; add time for the ropeway, Senkoji Park and the walk between the summit station and museum."
+  },
+  "walkingMin": 50,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Indoor galleries with stairs and elevators; the hilltop park location adds about 5–12 minutes on foot from the ropeway summit station along slopes, and the parking area is a 5–10 minute steep walk away."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 9,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Indoor air-conditioned galleries with seating and good rain shelter; the hillside park access and outdoor ropeway are exposed to heat, rain and wind."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.4,
+    "summer": 8.2,
+    "winter": 8.4,
+    "rain": 9.3,
+    "food": 6.5,
+    "photography": 8.8,
+    "relaxation": 8.3,
+    "value": 8.6,
+    "uniqueness": 8.5,
+    "family": 7.8,
+    "historyAndCulture": 8.8,
+    "walkability": 8.2
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.7,
+    "summer": 8.3,
+    "autumn": 8.8,
+    "winter": 8.5
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "The galleries are indoor and open year-round during exhibitions; spring and autumn are more comfortable for the Senkoji Park and ropeway approach, while summer is humid and winter can be cold on the hill."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "exhibition_dependent_pricing",
+    "cost": {
+      "kind": "open_ended",
+      "from": 310
+    },
+    "scope": "general_entry",
+    "basis": "Official Onomichi City Museum of Art ticket page lists planned/collection exhibitions (企画展) at ordinary adult ¥310 and student ¥210, junior high school and under free; special exhibitions (特別展) are priced separately for each exhibition, and the museum has no permanent display, so adult admission starts at ¥310 and the upper bound is exhibition-dependent. The current collection exhibition (November 28, 2026–January 11, 2027) is ¥310 adult. Disability-certificate holders, visitors aged 70 and over with proof, and some school groups receive free admission; special exhibition fees change, so this fact is reviewed monthly and visitors should check the current exhibition page.",
+    "sourceUrls": [
+      "https://www.onomichi-museum.jp/guide/ticket.html",
+      "https://www.onomichi-museum.jp/exhibition/now.html",
+      "https://www.onomichi-museum.jp/guide/info.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 1
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Official museum access guidance directs visitors from JR Onomichi Station to eastbound bus stop 1 for Nagae-guchi and then the Mt. Senkoji Ropeway to Senkoji Park; direct buses to Senkoji Park are infrequent, and a taxi from JR Onomichi Station or Shin-Onomichi Station takes about 15 minutes. The museum is on the hillside in Senkoji Park: the walk via the museum slope from the ropeway summit station takes about 12 minutes downhill (about 5 minutes more uphill per the temple FAQ), with steep slopes; Senkoji Park parking is paid with a ¥200 discount for one visitor. The ropeway is suspended December 7–25, 2026 for maintenance. No single verified fare covers the combined bus/ropeway hillside access, and taxi/ropeway fares are not estimated, so local transport cost is unavailable."
+  },
+  "relationships": {
+    "parentDestinationId": "onomichi-city",
+    "nearbyDestinationIds": [
+      "onomichi-city",
+      "senkoji-temple-onomichi",
+      "onomichi-port-shimanami-cycling-segment"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-530: added Onomichi City Museum of Art with official hours, Monday/year-end/exhibition-change closures, exhibition-dependent adult admission (planned exhibitions ¥310; specials priced separately), hillside bus/ropeway access caveats and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.onomichi-museum.jp/",
+        "title": "Onomichi City Museum of Art official website",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.onomichi-museum.jp/guide/info.html",
+        "title": "Onomichi City Museum of Art: visitor guide, hours and closures",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.onomichi-museum.jp/guide/ticket.html",
+        "title": "Onomichi City Museum of Art: ticket prices",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.onomichi-museum.jp/guide/",
+        "title": "Onomichi City Museum of Art: access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.onomichi-museum.jp/exhibition/now.html",
+        "title": "Onomichi City Museum of Art: current exhibition",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://mt-senkoji-rw.jp/fare/",
+        "title": "Mt. Senkoji Ropeway: fares",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://mt-senkoji-rw.jp/fare/service/",
+        "title": "Mt. Senkoji Ropeway: operating hours",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://mt-senkoji-rw.jp/news/mente-info12/",
+        "title": "Mt. Senkoji Ropeway: annual inspection suspension December 7–25, 2026",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html",
+        "title": "Onomichi City: Senkoji Park",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E9%81%93%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+        "title": "Japanese Wikipedia: 尾道市立美術館",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Onomichi_City_Museum_of_Art01s3200.jpg",
+        "title": "Wikimedia Commons: Onomichi City Museum of Art01s3200",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%B0%BE%E9%81%93%E5%B8%82%E8%A5%BF%E5%9C%9F%E5%A0%82%E7%94%BA17-19",
+        "title": "GSI address search: 広島県尾道市西土堂町17-19",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=34.409912&mlon=133.19577#map=17/34.409912/133.19577",
+        "title": "OpenStreetMap coordinates: 34.409912, 133.19577",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.onomichi-museum.jp/",
+          "title": "Onomichi City Museum of Art official website",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.onomichi-museum.jp/guide/info.html",
+          "title": "Onomichi City Museum of Art: visitor guide, hours and closures",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.onomichi-museum.jp/guide/info.html",
+          "title": "Onomichi City Museum of Art: visitor guide, hours and closures",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.onomichi-museum.jp/guide/ticket.html",
+          "title": "Onomichi City Museum of Art: ticket prices",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.onomichi-museum.jp/guide/",
+          "title": "Onomichi City Museum of Art: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.onomichi-museum.jp/exhibition/now.html",
+          "title": "Onomichi City Museum of Art: current exhibition",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mt-senkoji-rw.jp/fare/service/",
+          "title": "Mt. Senkoji Ropeway: operating hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mt-senkoji-rw.jp/news/mente-info12/",
+          "title": "Mt. Senkoji Ropeway: annual inspection suspension December 7–25, 2026",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html",
+          "title": "Onomichi City: Senkoji Park",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.onomichi-museum.jp/guide/info.html",
+          "title": "Onomichi City Museum of Art: visitor guide, hours and closures",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.onomichi-museum.jp/exhibition/now.html",
+          "title": "Onomichi City Museum of Art: current exhibition",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.onomichi-museum.jp/guide/ticket.html",
+          "title": "Onomichi City Museum of Art: ticket prices",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.onomichi-museum.jp/exhibition/now.html",
+          "title": "Onomichi City Museum of Art: current exhibition",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.onomichi-museum.jp/guide/info.html",
+          "title": "Onomichi City Museum of Art: visitor guide, hours and closures",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%B0%BE%E9%81%93%E5%B8%82%E8%A5%BF%E5%9C%9F%E5%A0%82%E7%94%BA17-19",
+          "title": "GSI address search: 広島県尾道市西土堂町17-19",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=34.409912&mlon=133.19577#map=17/34.409912/133.19577",
+          "title": "OpenStreetMap coordinates: 34.409912, 133.19577",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.onomichi-museum.jp/guide/",
+          "title": "Onomichi City Museum of Art: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mt-senkoji-rw.jp/fare/service/",
+          "title": "Mt. Senkoji Ropeway: operating hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://mt-senkoji-rw.jp/news/mente-info12/",
+          "title": "Mt. Senkoji Ropeway: annual inspection suspension December 7–25, 2026",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://www.city.onomichi.hiroshima.jp/site/onomichikanko/1316.html",
+          "title": "Onomichi City: Senkoji Park",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 6.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

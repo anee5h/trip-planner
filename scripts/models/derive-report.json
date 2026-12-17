@@ -1967,72 +1967,60 @@
   ],
   "historyNote": "Migration evidence from applies before the KAI-89 final correction pass was overwritten by a zero-change apply; preserved evidence starts at the first non-zero apply after this fix.",
   "lastApplied": {
-    "at": "2026-12-17T01:55",
-    "changeCount": 9,
+    "at": "2026-12-17T03:01",
+    "changeCount": 7,
     "byModel": [
       [
         "score-rubric-v2",
-        7
+        6
       ],
       [
         "hub-window-model-v1",
-        2
+        1
       ]
     ],
     "sample": [
       {
-        "id": "gero-city",
+        "id": "onomichi-city",
         "model": "hub-window-model-v1",
         "action": "set",
         "reason": "hub exploration window: importance notable, 2 children, metro=false"
       },
       {
-        "id": "takayama-city",
-        "model": "hub-window-model-v1",
-        "action": "set",
-        "reason": "hub exploration window: importance major, 4 children, metro=false"
-      },
-      {
-        "id": "hida-no-sato",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 7.2"
-      },
-      {
-        "id": "miyagawa-morning-market",
+        "id": "senkoji-temple-onomichi",
         "model": "score-rubric-v2",
         "action": "set",
         "reason": "estimated rubric score 7.1"
       },
       {
-        "id": "takayama-jinya",
+        "id": "onomichi-city-museum-art",
         "model": "score-rubric-v2",
         "action": "set",
-        "reason": "estimated rubric score 7.8"
+        "reason": "estimated rubric score 6.2"
       },
       {
-        "id": "shinhotaka-ropeway",
+        "id": "onomichi-port-shimanami-cycling-segment",
         "model": "score-rubric-v2",
         "action": "set",
         "reason": "estimated rubric score 7.1"
       },
       {
-        "id": "sekigahara-battlefield-memorial-museum",
+        "id": "yamato-museum",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 8.1"
+      },
+      {
+        "id": "jmsdf-kure-museum",
         "model": "score-rubric-v2",
         "action": "set",
         "reason": "estimated rubric score 7.1"
       },
       {
-        "id": "gero-onsen-gassho-village",
+        "id": "takehara-townscape-preservation-district",
         "model": "score-rubric-v2",
         "action": "set",
-        "reason": "estimated rubric score 7.2"
-      },
-      {
-        "id": "gujo-sample-kobo",
-        "model": "score-rubric-v2",
-        "action": "set",
-        "reason": "estimated rubric score 6.3"
+        "reason": "estimated rubric score 8.1"
       }
     ]
   }
