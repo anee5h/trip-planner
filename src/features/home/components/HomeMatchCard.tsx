@@ -602,7 +602,7 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
               })}
             </p>
           )}
-          {isOvernight && !showOvernightReason && (
+          {isOvernight && !overnightReason && (
             <p
               data-testid="home-card-match-reason"
               className="mt-1 flex min-w-0 items-center gap-1 text-[11px] font-medium text-slate-500 dark:text-slate-300 sm:text-xs"

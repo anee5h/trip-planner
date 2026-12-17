@@ -959,6 +959,41 @@ describe("HomeMatchCard — canonical travel-time truth", () => {
     expect(host.textContent).not.toContain("Highly Rated Choice");
   });
 
+  it("does not claim no match reason when the only overnight reason is a hidden travel reason", async () => {
+    const { HomeMatchCard } = await import("../HomeMatchCard");
+    const scored = {
+      ...seikoMuseum,
+      match: {
+        confidence: 82,
+        reasons: [
+          {
+            type: "Weekend",
+            code: "weekendTravelStrong",
+            title: "Good for a Longer Journey",
+          },
+        ],
+      },
+      overnight: {
+        travelFit: { oneWayMinutes: 120 },
+        capacity: { activityMinutes: 720 },
+        weatherDays: [],
+        estimatedCostTransportIncluded: true,
+        placeCount: 4,
+      },
+    } as unknown as Destination;
+
+    await act(async () => {
+      root.render(
+        <HomeMatchCard destination={scored} rank={1} duration="2d1n" />,
+      );
+    });
+
+    expect(host.textContent).not.toContain("ui.noSpecificMatchReason");
+    expect(
+      host.querySelector('[data-testid="home-card-match-reason"]'),
+    ).toBeNull();
+  });
+
   it("keeps weekend area capacity and transport-excluded warning visible", async () => {
     const { HomeMatchCard } = await import("../HomeMatchCard");
     const scoredWeekend = {
