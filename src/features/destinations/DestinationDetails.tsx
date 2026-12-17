@@ -1953,13 +1953,19 @@ export default function DestinationDetails() {
     budgetKind: navState?.budgetKind,
     ...(hasLinkedBudget ? { budget: navState.budget } : {}),
   };
-  const areas = areaLinks(destination, locale, exploreSearch, {
-    ...discoveryState,
-    partySize:
-      partySizeOverride?.destinationId === id ? partySize : navState?.partySize,
-    carMode: navState?.carMode,
-    publicModes: navState?.publicModes,
-  });
+  const areas = areaLinks(
+    destination,
+    locale,
+    exploreSearch,
+    {
+      ...discoveryState,
+      partySize:
+        partySizeOverride?.destinationId === id
+          ? partySize
+          : navState?.partySize,
+    },
+    savedTransportPrefs,
+  );
   const detailTabs: { id: DetailTabId; label: string }[] = [
     { id: "overview", label: t("destination.tabs.overview") },
     { id: "cost", label: t("destination.tabs.cost") },

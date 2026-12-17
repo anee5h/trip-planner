@@ -77,7 +77,7 @@ describe("Overview discovery", () => {
     expect(nearbyLocationLabel(standalone, "en")).toBe("Yamanashi");
   });
 
-  it("replaces conflicting geography and retains travel parameters in Japanese", () => {
+  it("replaces conflicting geography and retains party size but clears transport in Japanese", () => {
     const links = areaLinks(
       origin,
       "ja",
@@ -85,12 +85,8 @@ describe("Overview discovery", () => {
     );
     expect(links.prefecture.label).toBe("東京都");
     expect(links.region?.label).toBe("関東");
-    expect(links.prefecture.to.search).toBe(
-      "partySize=2&mode=bus&mode=train&prefecture=Tokyo",
-    );
-    expect(links.region?.to.search).toBe(
-      "partySize=2&mode=bus&mode=train&region=Kanto",
-    );
+    expect(links.prefecture.to.search).toBe("partySize=2&prefecture=Tokyo");
+    expect(links.region?.to.search).toBe("partySize=2&region=Kanto");
     expect(
       areaLinks(
         { ...origin, prefecture: "Hokkaido", region: "Hokkaido" },
@@ -99,6 +95,28 @@ describe("Overview discovery", () => {
       ).region,
     ).toBeNull();
   });
+
+  it.each([
+    ["rental", false, ["none"]],
+    ["my_car", true, ["train", "bus"]],
+    ["none", true, ["train", "bus"]],
+  ] as const)(
+    "uses saved %s transport over the planner and URL",
+    (carMode, publicTransport, modes) => {
+      const links = areaLinks(
+        origin,
+        "en",
+        "?car=rental&mode=flight&mode=bus",
+        { carMode: "none", publicModes: ["flight"] },
+        { carMode, publicTransport, publicModes: ["train", "bus"] },
+      );
+      for (const link of [links.prefecture, links.region!]) {
+        const params = new URLSearchParams(link.to.search);
+        expect(params.getAll("car")).toEqual([carMode]);
+        expect(params.getAll("mode")).toEqual(modes);
+      }
+    },
+  );
 
   it("does not carry the planner duration into area links", () => {
     const links = areaLinks(origin, "en", "", {

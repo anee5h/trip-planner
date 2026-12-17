@@ -1,3 +1,4 @@
+import type { TransportPreferences } from "@/shared/utils/transportPreferences";
 import { partyProfileForSize } from "@/shared/types/planner";
 import { Link } from "react-router-dom";
 import { ArrowRight, ChevronRight } from "lucide-react";
@@ -43,6 +44,7 @@ export function areaLinks(
   locale: AppLocale,
   search: string,
   trip: DiscoveryTrip = {},
+  primaryTransport?: TransportPreferences | null,
 ) {
   const params = new URLSearchParams(search);
   for (const key of ["q", "city", "area", "region", "prefecture", "page"])
@@ -53,11 +55,17 @@ export function areaLinks(
   }
   // Duration is deliberately not carried over: Home defaults to a full-day cap,
   // and browsing an area should not silently hide places beyond it.
-  if (trip.carMode) params.set("car", trip.carMode);
-  if (trip.publicModes) {
-    params.delete("mode");
-    for (const mode of trip.publicModes.length ? trip.publicModes : ["none"])
-      params.append("mode", mode);
+  // Area browsing starts from Settings, even when Explore supplied the old URL.
+  params.delete("car");
+  params.delete("mode");
+  if (primaryTransport) {
+    params.set("car", primaryTransport.carMode);
+    if (primaryTransport.publicTransport) {
+      for (const mode of primaryTransport.publicModes)
+        params.append("mode", mode);
+    } else {
+      params.set("mode", "none");
+    }
   }
   if (trip.travelDate) params.set("date", trip.travelDate);
   if (trip.vibe) params.set("vibe", trip.vibe);
