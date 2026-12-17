@@ -9,6 +9,14 @@ import {
 import { getCollections } from "@/shared/data/collections";
 
 describe("localized collection membership", () => {
+  it("labels the mixed night-view collection without claiming a top-three designation", () => {
+    const views = getCollections().find(
+      (collection) => collection.id === "great-night-views",
+    )!;
+    expect(getCollectionContent(views, "ja").name).toBe("日本の夜景スポット");
+    expect(views.nameJa).toBe(getCollectionContent(views, "ja").name);
+  });
+
   it("exposes identical collection membership in English and Japanese", () => {
     const collections = getCollections();
     for (const collection of collections) {

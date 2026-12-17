@@ -462,7 +462,7 @@
       "reviewIntervalMonths": 24,
       "expectedMembers": 14
     },
-    "nameJa": "日本三大夜景・絶景夜景",
+    "nameJa": "日本の夜景スポット",
     "descriptionJa": "函館・神戸摩耶・長崎稲佐の日本三大夜景と、新日本三大夜景、日本夜景遺産認定スポットからメグルートが厳選した14地点。",
     "content": {
       "en": {
@@ -470,7 +470,7 @@
         "description": "A Meguruto-curated selection of Japan's celebrated night views: the traditional 日本三大夜景 (Hakodate, Kobe-Maya, Nagasaki), the 2003 New Three Great Night Views, and certified 日本夜景遺産 viewpoints."
       },
       "ja": {
-        "name": "日本三大夜景・絶景夜景",
+        "name": "日本の夜景スポット",
         "description": "函館・神戸摩耶・長崎稲佐の日本三大夜景と、新日本三大夜景、日本夜景遺産認定スポットからメグルートが厳選した14地点。"
       }
     }
