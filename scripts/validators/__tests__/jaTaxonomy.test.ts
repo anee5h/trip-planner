@@ -301,6 +301,7 @@ describe("KAI-98 Japanese taxonomy coverage", () => {
     expect(localizePlaceLabel("Ropeway Observatory", "ja")).toBe(
       "ロープウェイ展望台",
     );
+    expect(localizePlaceLabel("Hachioji Castle", "ja")).toBe("八王子城");
     // English mode stays untouched.
     expect(localizePlaceLabel("Castle", "en")).toBe("Castle");
   });

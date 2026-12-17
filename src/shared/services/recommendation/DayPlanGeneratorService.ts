@@ -845,10 +845,22 @@ export function generateDayPlan(
     rawPlan.totalBudgetRange = planCost.totalRange;
   }
   if (planCost.assumptions.length > 0) {
-    rawPlan.assumptions = [
-      ...(rawPlan.assumptions || []),
-      ...planCost.assumptions,
-    ];
+    // calculateGeneratedPlanCost starts from rawPlan.assumptions and returns
+    // the merged list, so assigning avoids appending every existing line a
+    // second time. De-duplicate identical lines as a final guard (KAI-544).
+    const seen = new Set<string>();
+    rawPlan.assumptions = planCost.assumptions.filter((assumption) => {
+      const key = [
+        assumption.type,
+        assumption.destinationId ?? "",
+        assumption.costScope ?? "",
+        assumption.message.en,
+        assumption.message.ja,
+      ].join("\u0000");
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
   }
 
   return rawPlan;

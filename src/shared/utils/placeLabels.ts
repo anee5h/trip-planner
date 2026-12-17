@@ -1041,6 +1041,7 @@ const japaneseLabels: Record<string, string> = {
   "Koi Pond": "鯉の池",
   "Fukui City": "福井市",
   "Fukui Castle": "福井城",
+  "Hachioji Castle": "八王子城",
   "Local History": "郷土史",
   "Permanent Exhibition": "常設展示",
   "Asakura Clan": "朝倉氏",

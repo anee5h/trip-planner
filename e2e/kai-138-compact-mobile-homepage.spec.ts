@@ -82,6 +82,24 @@ for (const route of ["/", "/ja/"]) {
               document.documentElement.scrollWidth,
               document.body.scrollWidth,
             ) - innerWidth,
+          quickStartClipped: (() => {
+            const group = document.querySelector(
+              '[data-testid="home-quick-start"]',
+            );
+            if (!group) return true;
+            const groupRect = group.getBoundingClientRect();
+            return Array.from(group.querySelectorAll("button")).some(
+              (button) => {
+                const rect = button.getBoundingClientRect();
+                return (
+                  rect.left < groupRect.left - 1 ||
+                  rect.right > groupRect.right + 1 ||
+                  rect.right > innerWidth + 1 ||
+                  button.scrollWidth > button.clientWidth + 1
+                );
+              },
+            );
+          })(),
         };
       });
 
@@ -91,6 +109,7 @@ for (const route of ["/", "/ja/"]) {
       expect(layout.actionBottom).toBeLessThanOrEqual(layout.navTop);
       expect(layout.valuePropositionAfterHeadline).toBe(true);
       expect(layout.horizontalOverflow).toBe(0);
+      expect(layout.quickStartClipped).toBe(false);
     }
   });
 }

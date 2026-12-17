@@ -639,9 +639,9 @@ export function DayPlanWidget({
                 </>
               ) : (
                 <p className="leading-relaxed">
-                  {locale === "ja"
-                    ? `このスポット周辺には、1日・半日コースを組めるだけの近隣スポットがまだ登録されていません。`
-                    : `There aren't enough nearby places registered around ${destination.name} to build an itinerary yet.`}
+                  {t("travelLog.noNearbyPlaces", {
+                    name: localizedDestination.name,
+                  })}
                 </p>
               )}
             </div>

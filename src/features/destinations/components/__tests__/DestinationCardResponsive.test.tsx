@@ -863,6 +863,19 @@ describe("DestinationCard badges", () => {
     );
   }
 
+  it("renders Hachioji Castle's Japanese semantic tag without an English leak", () => {
+    const hachioji = destinations.find(
+      (candidate) => candidate.id === "hachioji-castle-tokyo",
+    ) as Destination;
+    state.locale = "ja";
+    renderDest(
+      hachioji as unknown as Partial<Destination> & Record<string, unknown>,
+    );
+    expect(host.textContent).toContain("八王子城跡");
+    expect(host.textContent).toContain("八王子城");
+    expect(host.textContent).not.toContain("Hachioji Castle");
+  });
+
   it("Osaka City does not show an Osaka City tag (only the title does)", () => {
     renderDest({
       id: "osaka-city",
