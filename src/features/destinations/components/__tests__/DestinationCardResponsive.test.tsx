@@ -3,7 +3,7 @@
  */
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
-import { MemoryRouter } from "react-router-dom";
+import { MemoryRouter, useLocation } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import type { Destination } from "@/shared/types/destination";
 import destinations from "@/shared/data/destinations-index.json";
@@ -1141,6 +1141,44 @@ describe("KAI-89 3-state score presentation on the card", () => {
       ).toBeNull();
       expect(h.textContent).not.toContain("9.5");
     }
+  });
+});
+
+describe("DestinationCard view details navigation", () => {
+  it("uses the latest window query for the Explore back state", () => {
+    window.history.replaceState({}, "", "/destinations");
+    let latestLocation: ReturnType<typeof useLocation> | undefined;
+    function LocationProbe() {
+      latestLocation = useLocation();
+      return null;
+    }
+    act(() => {
+      root.render(
+        <MemoryRouter initialEntries={["/destinations"]}>
+          <DestinationCard destination={destination} />
+          <LocationProbe />
+        </MemoryRouter>,
+      );
+    });
+    window.history.replaceState({}, "", "/destinations?layout=list");
+    const link = Array.from(host.querySelectorAll("a")).find((anchor) =>
+      anchor.getAttribute("href")?.startsWith("/destinations/"),
+    );
+    expect(link).toBeDefined();
+    act(() => {
+      link!.dispatchEvent(
+        new MouseEvent("click", {
+          bubbles: true,
+          cancelable: true,
+          button: 0,
+        }),
+      );
+    });
+    expect(latestLocation?.pathname).toBe(`/destinations/${destination.id}`);
+    expect(latestLocation?.state).toMatchObject({
+      exploreSearch: "?layout=list",
+    });
+    window.history.replaceState({}, "", "/");
   });
 });
 
