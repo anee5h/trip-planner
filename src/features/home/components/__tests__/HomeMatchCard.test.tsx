@@ -368,6 +368,9 @@ describe("HomeMatchCard — Tokyo 23 Wards group card", () => {
     expect(
       host.querySelector('[data-evidence-state="partial"]'),
     ).not.toBeNull();
+    expect(
+      host.querySelector('[data-evidence-state="partial"]')?.textContent,
+    ).toContain("ui.evidenceStates.partial");
     expect(host.textContent).not.toContain("ui.provenance.excludesTransport");
     act(() => root.unmount());
   });
@@ -788,6 +791,81 @@ describe("HomeMatchCard — canonical travel-time truth", () => {
 
     expect(canonicalEstimate?.fareScope).toBe("local_bounded_estimate");
     expect(canonicalEstimate?.source).toBe("rough_transit_fallback");
+  });
+
+  it("shows a concrete match reason instead of repeating the condition line", async () => {
+    const { HomeMatchCard } = await import("../HomeMatchCard");
+    const scored = {
+      ...seikoMuseum,
+      match: {
+        confidence: 88,
+        reasons: [
+          {
+            type: "Seasonal",
+            code: "conditionSeasonalMonth",
+            title: "Typical conditions for December",
+            params: { month: "December" },
+          },
+          {
+            type: "Transport",
+            code: "transportFastTrain",
+            title: "Fast Train Access",
+            params: { minutes: 12 },
+          },
+        ],
+      },
+      condition: {
+        source: "seasonal",
+        reasons: [
+          {
+            code: "conditionSeasonalMonth",
+            params: { month: "December" },
+          },
+        ],
+      },
+      estimatedCostRange: [8000, 12000],
+      estimatedCostQuality: "estimated",
+    } as unknown as Destination;
+
+    await act(async () => {
+      root.render(<HomeMatchCard destination={scored} rank={1} />);
+    });
+
+    const reason = host.querySelector('[data-testid="home-card-match-reason"]');
+    expect(reason?.textContent).toContain("Fast Train Access");
+    expect(reason?.textContent).not.toContain(
+      "Typical conditions for December",
+    );
+  });
+
+  it("says explicitly when there is no specific match reason", async () => {
+    const { HomeMatchCard } = await import("../HomeMatchCard");
+    const scored = {
+      ...seikoMuseum,
+      match: {
+        confidence: 70,
+        reasons: [
+          {
+            type: "General",
+            code: "generalHighlyRated",
+            title: "Highly Rated Choice",
+          },
+          {
+            type: "Seasonal",
+            code: "conditionUnknown",
+            title: "No forecast or seasonal guidance available",
+          },
+        ],
+      },
+    } as unknown as Destination;
+
+    await act(async () => {
+      root.render(<HomeMatchCard destination={scored} rank={1} />);
+    });
+
+    const reason = host.querySelector('[data-testid="home-card-match-reason"]');
+    expect(reason?.textContent).toContain("ui.noSpecificMatchReason");
+    expect(host.textContent).not.toContain("Highly Rated Choice");
   });
 
   it("shows the canonical strongest day-trip reason and existing estimated cost", async () => {
