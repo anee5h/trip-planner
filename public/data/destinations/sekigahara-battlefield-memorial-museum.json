@@ -1,0 +1,414 @@
+{
+  "id": "sekigahara-battlefield-memorial-museum",
+  "name": "Sekigahara Battlefield Memorial Museum",
+  "nameJa": "岐阜関ケ原古戦場記念館",
+  "aliases": [
+    "岐阜関ケ原古戦場記念館",
+    "ぎふせきがはらこせんじょうきねんかん",
+    "Gifu Sekigahara Battlefield Memorial Museum",
+    "Sekigahara Battlefield Memorial Museum",
+    "Sekigahara Memorial Museum",
+    "関ケ原古戦場記念館",
+    "関ヶ原古戦場記念館"
+  ],
+  "prefecture": "Gifu",
+  "region": "Chubu",
+  "kind": "museum",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Gifu:sekigahara",
+  "coordinates": {
+    "lat": 35.367092,
+    "lng": 136.465561
+  },
+  "categories": [
+    "Museum",
+    "History",
+    "Culture",
+    "Heritage",
+    "Indoor",
+    "Family"
+  ],
+  "tags": [
+    "Sekigahara Battlefield Memorial Museum",
+    "岐阜関ケ原古戦場記念館",
+    "Sekigahara",
+    "関ケ原",
+    "Gifu",
+    "岐阜",
+    "Battle of Sekigahara",
+    "関ケ原の戦い",
+    "Museum",
+    "博物館",
+    "History",
+    "歴史",
+    "Indoor",
+    "屋内"
+  ],
+  "description": "A modern museum in Sekigahara Town explaining the 1600 Battle of Sekigahara through the Ground Vision floor screen, a theater experience, collection exhibits and a fifth-floor observation deck, about a 10-minute walk north of JR Sekigahara Station.",
+  "highlights": [
+    "Start with the Ground Vision floor screen and theater telling the story of the Battle of Sekigahara",
+    "Explore the second-floor collection exhibits and fifth-floor observation deck over the battlefield plain",
+    "About 10 minutes on foot from JR Sekigahara Station; free parking and an adjacent café/restaurant in the annex"
+  ],
+  "notes": "The Gifu Sekigahara Battlefield Memorial Museum is at 894-55 Sekigahara, Sekigahara Town, Gifu Prefecture. The official guide lists 09:30–17:00 (last entry 16:30), closed Mondays (if Monday is a national holiday, the next weekday) and December 29–January 3. Admission is ¥500 for general individual visitors, ¥300 for high school and university students, free for junior high school students and younger, and group (20+) rates are ¥400 general / ¥240 high school and university; annual passes are ¥1,200 general / ¥800 high school and university, and holders of disability certificates or designated intractable disease recipient certificates plus one caregiver are free. Special exhibitions may have a special fee. The first-floor Ground Vision and theater are included with admission; advance reservations (from two months ahead until the previous day) get priority, while same-day tickets are distributed on arrival subject to availability. Screenings start at 09:45 and run every 15 minutes, last at 15:45; the Ground Vision lasts about 8 minutes and the theater about 9 minutes, so allow about 25 minutes and note the theater uses loud sounds, strobe effects, vibration and magnets (staff can seat pacemaker/ICD users in a non-magnetic seat). Photography is prohibited in the first-floor video area and second-floor exhibit room; lockers are available. Free parking has about 70 cars in the south lot and 30 in the north lot, with free motorcycle/bicycle parking and a separate free large-bus lot requiring advance contact; the annex has a shop and restaurant/café separate from admission. Access from JR Sekigahara Station is about 10 minutes on foot north; by car it is about 5 minutes north of Sekigahara IC.",
+  "notesJa": "岐阜関ケ原古戦場記念館は岐阜県不破郡関ケ原町関ケ原894-55にあります。公式案内では開館時間9:30〜17:00（入館は16:30まで）、休館日は毎週月曜日（祝日の場合は翌平日）と12月29日〜1月3日です。入館料は一般個人500円、高校生・大学生300円、中学生以下無料、20名以上の団体は一般400円・高校生大学生240円、年間パスポートは一般1,200円・高校生大学生800円、障害者手帳・指定難病受給者証等の提示で本人と介護者1名無料です。企画展等の開催時は特別料金となる場合があります。1階のグラウンド・ビジョンとシアターは入館料に含まれ、前日までの事前予約（2か月前から受付）が優先されますが、当日券も空き状況に応じて先着配布されます。上映は9:45開始、15分間隔で最終15:45、グラウンド・ビジョン約8分・シアター約9分で、順番案内のため約25分を見込みます。シアターは大きな音・ストロボ・振動・磁力の演出があるため、ペースメーカー等の利用者は事前に係員へ申し出てください。1階映像展示と2階展示室は撮影禁止、コインロッカーあり。駐車場は無料で南70台・北30台、二輪車・自転車は北側無料、大型バスは別場所に無料駐車場があり事前連絡が必要です。別館の売店・レストラン・カフェは入館料と別です。アクセスはJR関ケ原駅から北へ徒歩約10分、車は関ケ原ICから北へ約5分です。",
+  "parking": "Free parking: south lot about 70 cars and north lot about 30 cars; free motorcycle and bicycle parking on the north side; a separate free large-bus lot is available with advance contact. No parking fee is charged.",
+  "parkingJa": "駐車場は無料。南駐車場約70台、北駐車場約30台、二輪車・自転車は記念館北側スペースに無料で駐輪できます。大型バスは離れた無料駐車場を事前連絡のうえ利用します。",
+  "openingHours": "09:30–17:00 (last entry 16:30). Closed Mondays (if Monday is a national holiday, the next weekday) and December 29–January 3. The 1F Ground Vision and theater run from 09:45 every 15 minutes with the last show at 15:45; advance booking gets priority for guaranteed entry; check the official calendar for special openings or closures.",
+  "openingHoursJa": "9:30〜17:00（入館は16:30まで）。毎週月曜休館（祝日の場合は翌平日）、12月29日〜1月3日休館。1階のグラウンド・ビジョンとシアターは9:45開始、15分間隔で最終15:45、確実に入場するには前日までの事前予約がおすすめです。臨時開館・休館は公式カレンダーを確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://sekigahara.pref.gifu.lg.jp/guide/"
+  },
+  "content": {
+    "en": {
+      "name": "Sekigahara Battlefield Memorial Museum",
+      "description": "A modern museum in Sekigahara Town explaining the 1600 Battle of Sekigahara through the Ground Vision floor screen, a theater experience, collection exhibits and a fifth-floor observation deck, about a 10-minute walk north of JR Sekigahara Station.",
+      "highlights": [
+        "Start with the Ground Vision floor screen and theater telling the story of the Battle of Sekigahara",
+        "Explore the second-floor collection exhibits and fifth-floor observation deck over the battlefield plain",
+        "About 10 minutes on foot from JR Sekigahara Station; free parking and an adjacent café/restaurant in the annex"
+      ],
+      "notes": "The Gifu Sekigahara Battlefield Memorial Museum is at 894-55 Sekigahara, Sekigahara Town, Gifu Prefecture. The official guide lists 09:30–17:00 (last entry 16:30), closed Mondays (if Monday is a national holiday, the next weekday) and December 29–January 3. Admission is ¥500 for general individual visitors, ¥300 for high school and university students, free for junior high school students and younger, and group (20+) rates are ¥400 general / ¥240 high school and university; annual passes are ¥1,200 general / ¥800 high school and university, and holders of disability certificates or designated intractable disease recipient certificates plus one caregiver are free. Special exhibitions may have a special fee. The first-floor Ground Vision and theater are included with admission; advance reservations (from two months ahead until the previous day) get priority, while same-day tickets are distributed on arrival subject to availability. Screenings start at 09:45 and run every 15 minutes, last at 15:45; the Ground Vision lasts about 8 minutes and the theater about 9 minutes, so allow about 25 minutes and note the theater uses loud sounds, strobe effects, vibration and magnets (staff can seat pacemaker/ICD users in a non-magnetic seat). Photography is prohibited in the first-floor video area and second-floor exhibit room; lockers are available. Free parking has about 70 cars in the south lot and 30 in the north lot, with free motorcycle/bicycle parking and a separate free large-bus lot requiring advance contact; the annex has a shop and restaurant/café separate from admission. Access from JR Sekigahara Station is about 10 minutes on foot north; by car it is about 5 minutes north of Sekigahara IC.",
+      "parking": "Free parking: south lot about 70 cars and north lot about 30 cars; free motorcycle and bicycle parking on the north side; a separate free large-bus lot is available with advance contact. No parking fee is charged.",
+      "openingHours": "09:30–17:00 (last entry 16:30). Closed Mondays (if Monday is a national holiday, the next weekday) and December 29–January 3. The 1F Ground Vision and theater run from 09:45 every 15 minutes with the last show at 15:45; advance booking gets priority for guaranteed entry; check the official calendar for special openings or closures."
+    },
+    "ja": {
+      "name": "岐阜関ケ原古戦場記念館",
+      "description": "岐阜県関ケ原町にある体験型博物館。1階のグラウンド・ビジョンとシアター、2階の常設展示、5階の展望室で1600年の関ケ原の戦いを学べます。JR関ケ原駅から北へ徒歩約10分です。",
+      "highlights": [
+        "床面スクリーンのグラウンド・ビジョンと迫力あるシアターで関ケ原の戦いを体感",
+        "2階の収蔵資料展示と5階展望室から古戦場を見渡す",
+        "JR関ケ原駅から徒歩約10分。無料駐車場と別館のカフェ・レストランあり"
+      ],
+      "notes": "岐阜関ケ原古戦場記念館は岐阜県不破郡関ケ原町関ケ原894-55にあります。公式案内では開館時間9:30〜17:00（入館は16:30まで）、休館日は毎週月曜日（祝日の場合は翌平日）と12月29日〜1月3日です。入館料は一般個人500円、高校生・大学生300円、中学生以下無料、20名以上の団体は一般400円・高校生大学生240円、年間パスポートは一般1,200円・高校生大学生800円、障害者手帳・指定難病受給者証等の提示で本人と介護者1名無料です。企画展等の開催時は特別料金となる場合があります。1階のグラウンド・ビジョンとシアターは入館料に含まれ、前日までの事前予約（2か月前から受付）が優先されますが、当日券も空き状況に応じて先着配布されます。上映は9:45開始、15分間隔で最終15:45、グラウンド・ビジョン約8分・シアター約9分で、順番案内のため約25分を見込みます。シアターは大きな音・ストロボ・振動・磁力の演出があるため、ペースメーカー等の利用者は事前に係員へ申し出てください。1階映像展示と2階展示室は撮影禁止、コインロッカーあり。駐車場は無料で南70台・北30台、二輪車・自転車は北側無料、大型バスは別場所に無料駐車場があり事前連絡が必要です。別館の売店・レストラン・カフェは入館料と別です。アクセスはJR関ケ原駅から北へ徒歩約10分、車は関ケ原ICから北へ約5分です。",
+      "parking": "駐車場は無料。南駐車場約70台、北駐車場約30台、二輪車・自転車は記念館北側スペースに無料で駐輪できます。大型バスは離れた無料駐車場を事前連絡のうえ利用します。",
+      "openingHours": "9:30〜17:00（入館は16:30まで）。毎週月曜休館（祝日の場合は翌平日）、12月29日〜1月3日休館。1階のグラウンド・ビジョンとシアターは9:45開始、15分間隔で最終15:45、確実に入場するには前日までの事前予約がおすすめです。臨時開館・休館は公式カレンダーを確認してください。"
+    }
+  },
+  "officialWebsite": "https://sekigahara.pref.gifu.lg.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Gifu_Sekigahara_Battlefield_Memorial_Museum.jpg/1280px-Gifu_Sekigahara_Battlefield_Memorial_Museum.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Gifu_Sekigahara_Battlefield_Memorial_Museum.jpg/1280px-Gifu_Sekigahara_Battlefield_Memorial_Museum.jpg",
+  "heroImageSubject": {
+    "en": "Gifu Sekigahara Battlefield Memorial Museum building and annex",
+    "ja": "岐阜関ケ原古戦場記念館の本館と別館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Tuyuhun, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gifu_Sekigahara_Battlefield_Memorial_Museum.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Official guidance allows about 25 minutes for the Ground Vision and theater plus time in the second-floor exhibits and fifth-floor observation deck; 1.5–3 hours overall."
+  },
+  "walkingMin": 60,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Barrier-free indoor museum with elevators and level routes; allow about 45–60 minutes on foot during the visit plus 10 minutes from the station."
+  },
+  "indoorPercent": 95,
+  "comfort": {
+    "heatTolerance": 9,
+    "rainFriendly": 9,
+    "walkingIntensity": 1
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Fully indoor air-conditioned museum with seating, elevators, accessible toilets and rest areas; the theater uses loud sounds, strobe, vibration and magnets, which sensitive visitors should note."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.8,
+    "couple": 8.4,
+    "summer": 8.6,
+    "winter": 8.6,
+    "rain": 9.2,
+    "food": 7.4,
+    "photography": 8.2,
+    "relaxation": 8.2,
+    "value": 8.8,
+    "uniqueness": 8.8,
+    "family": 8.5,
+    "historyAndCulture": 9.4,
+    "walkability": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.7,
+    "summer": 8.6,
+    "autumn": 8.8,
+    "winter": 8.5
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "The museum is indoor and open year-round; spring and autumn are most comfortable for walking the nearby battlefield sites, while the museum itself is a practical rainy day stop."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 500,
+      "max": 500
+    },
+    "scope": "general_entry",
+    "basis": "Official museum guide lists ordinary individual general admission at ¥500 (group 20+ ¥400), high school and university students ¥300 (group ¥240), junior high school students and younger free, annual pass ¥1,200 general / ¥800 high school and university, and free admission for holders of disability certificates or designated intractable disease recipient certificates plus one caregiver. Special exhibitions may have a special fee; the first-floor Ground Vision and theater are included with admission (advance reservation recommended for guaranteed entry), while the annex shop, café/restaurant, lockers and separate large-bus arrangements are not admission charges.",
+    "sourceUrls": [
+      "https://sekigahara.pref.gifu.lg.jp/guide/",
+      "https://www.kankou-gifu.jp/spot/detail_7168.html",
+      "https://www.sekigahara1600.com/spot/kinenkan.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "The official Gifu Prefecture tourism page says the memorial museum is about 10 minutes on foot north from JR Sekigahara Station; the museum's own guide gives JR access from Nagoya to Sekigahara Station (about 45 minutes) and by car about 5 minutes north of Sekigahara IC. Free parking (about 100 cars) is available at the museum.",
+    "walkingMinutes": 10,
+    "sourceUrls": [
+      "https://www.kankou-gifu.jp/spot/detail_7168.html",
+      "https://sekigahara.pref.gifu.lg.jp/guide/",
+      "https://www.sekigahara1600.com/spot/kinenkan.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "ibi-sekigahara-yoro",
+      "gifu-city",
+      "usuzumi-zakura"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-529: added Sekigahara Battlefield Memorial Museum in Sekigahara Town with official hours, Monday and year-end closures, verified adult ¥500 admission with free child and disability provisions, 1F theater reservation notes, 10-minute station walk, free parking, and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://sekigahara.pref.gifu.lg.jp/",
+        "title": "Gifu Sekigahara Battlefield Memorial Museum official website",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://sekigahara.pref.gifu.lg.jp/guide/",
+        "title": "Sekigahara Battlefield Memorial Museum: visitor guide, hours and fees",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://sekigahara.pref.gifu.lg.jp/reservation/",
+        "title": "Sekigahara Battlefield Memorial Museum: theater reservation guidance",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.kankou-gifu.jp/spot/detail_7168.html",
+        "title": "Gifu Prefecture Tourism: Sekigahara Battlefield Memorial Museum",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.sekigahara1600.com/spot/kinenkan.html",
+        "title": "Sekigahara Tourism Guide: Sekigahara Battlefield Memorial Museum",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B2%90%E9%98%9C%E9%96%A2%E3%82%B1%E5%8E%9F%E5%8F%A4%E6%88%A6%E5%A0%B4%E8%A8%98%E5%BF%B5%E9%A4%A8",
+        "title": "Japanese Wikipedia: 岐阜関ケ原古戦場記念館",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Gifu_Sekigahara_Battlefield_Memorial_Museum.jpg",
+        "title": "Wikimedia Commons: Gifu Sekigahara Battlefield Memorial Museum",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E4%B8%8D%E7%A0%B4%E9%83%A1%E9%96%A2%E3%82%B1%E5%8E%9F%E7%94%BA%E9%96%A2%E3%82%B1%E5%8E%9F894-55",
+        "title": "GSI address search: 岐阜県不破郡関ケ原町関ケ原894-55",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=35.367092&mlon=136.465561#map=17/35.367092/136.465561",
+        "title": "OpenStreetMap coordinates: 35.367092, 136.465561",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://sekigahara.pref.gifu.lg.jp/guide/",
+          "title": "Sekigahara Battlefield Memorial Museum: visitor guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.kankou-gifu.jp/spot/detail_7168.html",
+          "title": "Gifu Prefecture Tourism: museum overview",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://sekigahara.pref.gifu.lg.jp/guide/",
+          "title": "Sekigahara Battlefield Memorial Museum: hours, fees, access and FAQ",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://sekigahara.pref.gifu.lg.jp/reservation/",
+          "title": "Sekigahara Battlefield Memorial Museum: theater reservation and show times",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.kankou-gifu.jp/spot/detail_7168.html",
+          "title": "Gifu Prefecture Tourism: hours, fees and access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.sekigahara1600.com/spot/kinenkan.html",
+          "title": "Sekigahara Tourism Guide: museum details",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B2%90%E9%98%9C%E9%96%A2%E3%82%B1%E5%8E%9F%E5%8F%A4%E6%88%A6%E5%A0%B4%E8%A8%98%E5%BF%B5%E9%A4%A8",
+          "title": "Japanese Wikipedia: 岐阜関ケ原古戦場記念館",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://sekigahara.pref.gifu.lg.jp/guide/",
+          "title": "Sekigahara Battlefield Memorial Museum: hours and closures",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://sekigahara.pref.gifu.lg.jp/reservation/",
+          "title": "Sekigahara Battlefield Memorial Museum: show schedule",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://sekigahara.pref.gifu.lg.jp/guide/",
+          "title": "Sekigahara Battlefield Memorial Museum: admission fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.kankou-gifu.jp/spot/detail_7168.html",
+          "title": "Gifu Prefecture Tourism: admission fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.sekigahara1600.com/spot/kinenkan.html",
+          "title": "Sekigahara Tourism Guide: admission fees",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E4%B8%8D%E7%A0%B4%E9%83%A1%E9%96%A2%E3%82%B1%E5%8E%9F%E7%94%BA%E9%96%A2%E3%82%B1%E5%8E%9F894-55",
+          "title": "GSI address search: 岐阜県不破郡関ケ原町関ケ原894-55",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=35.367092&mlon=136.465561#map=17/35.367092/136.465561",
+          "title": "OpenStreetMap coordinates: 35.367092, 136.465561",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.kankou-gifu.jp/spot/detail_7168.html",
+          "title": "Gifu Prefecture Tourism: station walk and access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://sekigahara.pref.gifu.lg.jp/guide/",
+          "title": "Sekigahara Battlefield Memorial Museum: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.sekigahara1600.com/spot/kinenkan.html",
+          "title": "Sekigahara Tourism Guide: museum access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

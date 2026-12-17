@@ -6,13 +6,23 @@ import type { AppLocale } from "@/shared/context/LocaleContext";
 import type { Destination } from "@/shared/types/destination";
 import type { DetailRailComposition } from "@/shared/services/recommendation/RailCompositionService";
 import { getLocalizedPlace } from "@/shared/services/place/PlaceCatalog";
+import { DestinationRelationshipService } from "@/shared/services/destination/DestinationRelationshipService";
 import { getDistance } from "@/shared/utils/distance";
 import {
   formatPrefecture,
   localizePlaceLabel,
 } from "@/shared/utils/placeLabels";
-import { getPlaceLocalityLabel } from "@/shared/utils/placeLocality";
+import {
+  getMunicipalityName,
+  getPlaceLocalityLabel,
+} from "@/shared/utils/placeLocality";
 import { getWikimediaResponsiveImage } from "@/shared/utils/wikimediaImages";
+
+type DiscoveryLevel =
+  "ward" | "city" | "town" | "village" | "prefecture" | "metropolis" | "region";
+
+/** Fewest sights (hub excluded) a city or ward needs before it gets a link. */
+const MIN_AREA_SIGHTS = 2;
 
 interface DiscoveryTrip {
   partySize?: number;
@@ -41,7 +51,8 @@ export function areaLinks(
     params.set("partySize", String(trip.partySize));
     params.set("party", partyProfileForSize(trip.partySize));
   }
-  if (trip.duration) params.set("duration", trip.duration);
+  // Duration is deliberately not carried over: Home defaults to a full-day cap,
+  // and browsing an area should not silently hide places beyond it.
   if (trip.carMode) params.set("car", trip.carMode);
   if (trip.publicModes) {
     params.delete("mode");
@@ -63,23 +74,50 @@ export function areaLinks(
       );
     if (trip.budgetKind === "custom") params.set("budgetKind", "custom");
   }
-  const link = (key: "prefecture" | "region", label: string) => {
+  const link = <L extends DiscoveryLevel>(
+    key: "prefecture" | "region" | "city",
+    value: string,
+    label: string,
+    level: L,
+  ) => {
     const next = new URLSearchParams(params);
-    next.set(key, destination[key]);
+    next.set(key, value);
     return {
       label,
+      level,
       to: { pathname: "/destinations", search: next.toString() },
     };
   };
+  const group = DestinationRelationshipService.getMunicipalityGroup(
+    destination.municipalityId,
+  );
   return {
+    // Needs at least MIN_AREA_SIGHTS sights besides the hub itself, so the
+    // link never lands on an empty container (e.g. a ward holding one place).
+    city:
+      group && group.sights >= MIN_AREA_SIGHTS
+        ? link(
+            "city",
+            destination.municipalityId!,
+            getMunicipalityName(group.hub, locale),
+            group.hub.kind as "ward" | "city" | "town" | "village",
+          )
+        : null,
     prefecture: link(
       "prefecture",
+      destination.prefecture,
       formatPrefecture(destination.prefecture, locale),
+      destination.prefecture === "Tokyo" ? "metropolis" : "prefecture",
     ),
     region:
       destination.region === destination.prefecture
         ? null
-        : link("region", localizePlaceLabel(destination.region, locale)),
+        : link(
+            "region",
+            destination.region,
+            localizePlaceLabel(destination.region, locale),
+            "region",
+          ),
   };
 }
 
@@ -214,21 +252,23 @@ export function OverviewDiscovery({
         >
           {t("destination.discovery.further")}
         </h2>
-        {[areas.prefecture, ...(areas.region ? [areas.region] : [])].map(
-          ({ label, to }) => (
-            <Link
-              key={to.search}
-              to={to}
-              className={
-                linkStyle +
-                " flex w-full justify-between border-t border-slate-200 py-3 dark:border-slate-800"
-              }
-            >
-              {t("destination.discovery.explore", { name: label })}
-              <ArrowRight size={18} />
-            </Link>
-          ),
-        )}
+        {[
+          ...(areas.city ? [areas.city] : []),
+          areas.prefecture,
+          ...(areas.region ? [areas.region] : []),
+        ].map(({ label, level, to }) => (
+          <Link
+            key={to.search}
+            to={to}
+            className={
+              linkStyle +
+              " flex w-full justify-between border-t border-slate-200 py-3 dark:border-slate-800"
+            }
+          >
+            {t(`destination.discovery.explore.${level}`, { name: label })}
+            <ArrowRight size={18} />
+          </Link>
+        ))}
       </section>
     </div>
   );

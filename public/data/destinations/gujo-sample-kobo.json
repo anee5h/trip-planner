@@ -1,0 +1,494 @@
+{
+  "id": "gujo-sample-kobo",
+  "name": "Gujo Food Sample Workshop Sample Kobo",
+  "nameJa": "さんぷる工房",
+  "aliases": [
+    "さんぷる工房",
+    "さんぷるこうぼう",
+    "Sample Kobo",
+    "Gujo Sample Kobo",
+    "Sample Kobo Gujo Hachiman",
+    "レトロアート館",
+    "Retro Art Museum",
+    "食品サンプル創作館さんぷる工房"
+  ],
+  "prefecture": "Gifu",
+  "region": "Chubu",
+  "kind": "museum",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "notable",
+  "municipalityId": "Gifu:gujo",
+  "coordinates": {
+    "lat": 35.749203,
+    "lng": 136.955249
+  },
+  "categories": [
+    "Workshop",
+    "Craft",
+    "Family",
+    "Museum",
+    "Culture",
+    "Food",
+    "Indoor"
+  ],
+  "tags": [
+    "Sample Kobo",
+    "さんぷる工房",
+    "Gujo",
+    "郡上",
+    "Gujo Hachiman",
+    "郡上八幡",
+    "Gifu",
+    "岐阜",
+    "Food Sample",
+    "食品サンプル",
+    "Workshop",
+    "ワークショップ",
+    "Craft",
+    "工芸",
+    "Family",
+    "家族",
+    "Retro Art Museum",
+    "レトロアート館"
+  ],
+  "description": "A food-sample workshop and shop in Gujo Hachiman's old town, with a free product sales corner, the paid Retro Art Museum of Showa-era objects, and hands-on food-sample making experiences from about 20–30 minutes, a short walk from Gujo-Hachiman Station.",
+  "highlights": [
+    "Make a realistic food-sample souvenir such as a spilled ice-cream or sushi smartphone stand (about 20–30 minutes; paid experience includes museum entry)",
+    "Browse the free food-sample product corner and the paid Retro Art Museum's roughly 2,500 Showa-era objects",
+    "Family-friendly indoor Gujo Hachiman stop; some experiences require phone or Jalan reservations and tempura is for ages 6+"
+  ],
+  "notes": "Sample Kobo is at 956 Hashimoto-cho, Gujo Hachiman, Gujo City, Gifu Prefecture. The product sales corner is free to enter and sells food-sample keychains, magnets and other souvenirs. The Retro Art Museum (レトロアート館), opened in 2022, displays about 2,500 Showa-era objects from the 1950s to the 1990s that visitors can view, handle and photograph; museum admission is ¥500 for adults (high school and older), ¥300 for elementary and junior high school students, free for children under elementary school, ¥400/¥200 for groups of 20+, and free for wheelchair users (part of the paid facility is accessible). The food-sample making experiences are separate paid menus and include museum admission: spilled ice-cream smartphone stand ¥1,500 adult / ¥1,300 child / ¥1,100 under elementary; spilled milk-bottle smartphone stand ¥2,000 / ¥1,800 / ¥1,600; sweets tart memo stand ¥2,000 / ¥1,800 / ¥1,600; sushi smartphone and pen stand ¥2,400 / ¥2,200 / ¥2,000; and tempura with lettuce ¥3,000 adult / ¥2,800 child (elementary school and older, two or more people, reservation required). Experiences take about 20–30 minutes; reception is 10:00–16:30 (tempura until 16:00) and phone reservations are accepted 10:00–16:00. Notice 2026-10-28 says the Retro Art Museum and sample-making are closed December 16–17, 2026 for renovation while the product sales corner stays open; the year-end notice says the whole shop is closed December 29, 2026–January 2, 2027 and reopens January 3, 2027, and that advance sample-making reservations are not accepted on December 28, 2026 and January 3, 9, 10 and 11, 2027 (same-day reception in order of arrival). Store and museum hours are 10:00–17:00 (may extend during Gujo Odori), closed only for the year-end/New Year holidays. There is no dedicated parking; use nearby paid lots. The Gifu Prefecture tourism page says Nagara River Railway Gujo-Hachiman Station is about 20 minutes on foot or 5 minutes by taxi, and Gujo-Hachiman IC is about 5 minutes by car.",
+  "notesJa": "さんぷる工房は岐阜県郡上市八幡町橋本町956にあります。入口付近の商品販売コーナーは無料で、食品サンプルのキーホルダーやマグネットなどのお土産を販売しています。2022年にオープンしたレトロアート館では昭和30年代〜平成のレトロな品々約2,500点を見て、手に取って、写真撮影を楽しめます。入館料は一般（高校生以上）500円、小中学生300円、小学生未満無料、20名以上の団体は一般400円・小中学生200円、車椅子の方は無料（有料施設の一部のみ見学可能）。食品サンプル作り体験は入館料込みの別料金メニューで、こぼしたアイスのスマホスタンド一般1,500円・子ども1,300円・小学生未満1,100円、こぼした牛乳瓶のスマホスタンド2,000円・1,800円・1,600円、スイーツタルトのメモスタンド2,000円・1,800円・1,600円、お寿司のスマホ＆ペンスタンド2,400円・2,200円・2,000円、天ぷら＆レタス3,000円・2,800円（小学生以上・2名様より・要予約）です。制作時間は約20〜30分、受付は10:00〜16:30（天ぷらは16:00まで）、電話受付は10:00〜16:00です。2026年10月28日のお知らせではレトロアート館とサンプル作り体験が2026年12月16日・17日に改修工事で休止（商品販売コーナーは通常営業）、年末年始は2026年12月29日〜2027年1月2日休館で1月3日より通常営業、2026年12月28日と2027年1月3日・9日・10日・11日はサンプル作りの事前予約を受け付けず当日来店順の受付と案内されています。店舗・レトロアート館の営業時間は10:00〜17:00（郡上おどり期間は延長の場合あり）、休館日は年末年始のみです。専用駐車場はなく近隣の有料駐車場を利用します。岐阜県観光公式サイトでは長良川鉄道郡上八幡駅から徒歩約20分またはタクシー約5分、郡上八幡ICから車で約5分と案内されています。",
+  "parking": "No dedicated parking; the official year-end notice directs drivers to nearby paid parking lots. Gujo-Hachiman IC is about 5 minutes by car, and Nagara River Railway Gujo-Hachiman Station is about 20 minutes on foot or 5 minutes by taxi.",
+  "parkingJa": "専用駐車場はありません。公式の年末年始休館のお知らせでは近隣の有料駐車場を利用するよう案内しています。郡上八幡ICから車で約5分、長良川鉄道郡上八幡駅から徒歩約20分またはタクシー約5分です。",
+  "openingHours": "10:00–17:00 for the shop and Retro Art Museum (museum hours may extend during Gujo Odori); closed for the year-end/New Year holidays (posted 2026-12-29 to 2027-01-02, reopening January 3, 2027). Sample-making reception 10:00–16:30 (tempura until 16:00; phone 10:00–16:00). Notice posted 2026-10-28: Retro Art Museum and sample-making closed December 16–17, 2026 for renovation (product sales corner open). Advance sample-making reservations are not accepted on December 28, 2026 and January 3, 9, 10 and 11, 2027; same-day reception is in arrival order.",
+  "openingHoursJa": "店舗・レトロアート館は10:00〜17:00（郡上おどり期間は延長の場合あり）。年末年始休館（2026年12月29日〜2027年1月2日休館、1月3日より通常営業）。サンプル作り体験の受付は10:00〜16:30（天ぷらは16:00まで、電話受付10:00〜16:00）。2026年10月28日のお知らせで、レトロアート館とサンプル作り体験は2026年12月16日・17日に改修工事のため休止（商品販売コーナーは通常営業）。2026年12月28日、2027年1月3日・9日・10日・11日はサンプル作りの事前予約を受け付けず、当日来店順の受付です。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://samplekobo.com/access/"
+  },
+  "content": {
+    "en": {
+      "name": "Gujo Food Sample Workshop Sample Kobo",
+      "description": "A food-sample workshop and shop in Gujo Hachiman's old town, with a free product sales corner, the paid Retro Art Museum of Showa-era objects, and hands-on food-sample making experiences from about 20–30 minutes, a short walk from Gujo-Hachiman Station.",
+      "highlights": [
+        "Make a realistic food-sample souvenir such as a spilled ice-cream or sushi smartphone stand (about 20–30 minutes; paid experience includes museum entry)",
+        "Browse the free food-sample product corner and the paid Retro Art Museum's roughly 2,500 Showa-era objects",
+        "Family-friendly indoor Gujo Hachiman stop; some experiences require phone or Jalan reservations and tempura is for ages 6+"
+      ],
+      "notes": "Sample Kobo is at 956 Hashimoto-cho, Gujo Hachiman, Gujo City, Gifu Prefecture. The product sales corner is free to enter and sells food-sample keychains, magnets and other souvenirs. The Retro Art Museum (レトロアート館), opened in 2022, displays about 2,500 Showa-era objects from the 1950s to the 1990s that visitors can view, handle and photograph; museum admission is ¥500 for adults (high school and older), ¥300 for elementary and junior high school students, free for children under elementary school, ¥400/¥200 for groups of 20+, and free for wheelchair users (part of the paid facility is accessible). The food-sample making experiences are separate paid menus and include museum admission: spilled ice-cream smartphone stand ¥1,500 adult / ¥1,300 child / ¥1,100 under elementary; spilled milk-bottle smartphone stand ¥2,000 / ¥1,800 / ¥1,600; sweets tart memo stand ¥2,000 / ¥1,800 / ¥1,600; sushi smartphone and pen stand ¥2,400 / ¥2,200 / ¥2,000; and tempura with lettuce ¥3,000 adult / ¥2,800 child (elementary school and older, two or more people, reservation required). Experiences take about 20–30 minutes; reception is 10:00–16:30 (tempura until 16:00) and phone reservations are accepted 10:00–16:00. Notice 2026-10-28 says the Retro Art Museum and sample-making are closed December 16–17, 2026 for renovation while the product sales corner stays open; the year-end notice says the whole shop is closed December 29, 2026–January 2, 2027 and reopens January 3, 2027, and that advance sample-making reservations are not accepted on December 28, 2026 and January 3, 9, 10 and 11, 2027 (same-day reception in order of arrival). Store and museum hours are 10:00–17:00 (may extend during Gujo Odori), closed only for the year-end/New Year holidays. There is no dedicated parking; use nearby paid lots. The Gifu Prefecture tourism page says Nagara River Railway Gujo-Hachiman Station is about 20 minutes on foot or 5 minutes by taxi, and Gujo-Hachiman IC is about 5 minutes by car.",
+      "parking": "No dedicated parking; the official year-end notice directs drivers to nearby paid parking lots. Gujo-Hachiman IC is about 5 minutes by car, and Nagara River Railway Gujo-Hachiman Station is about 20 minutes on foot or 5 minutes by taxi.",
+      "openingHours": "10:00–17:00 for the shop and Retro Art Museum (museum hours may extend during Gujo Odori); closed for the year-end/New Year holidays (posted 2026-12-29 to 2027-01-02, reopening January 3, 2027). Sample-making reception 10:00–16:30 (tempura until 16:00; phone 10:00–16:00). Notice posted 2026-10-28: Retro Art Museum and sample-making closed December 16–17, 2026 for renovation (product sales corner open). Advance sample-making reservations are not accepted on December 28, 2026 and January 3, 9, 10 and 11, 2027; same-day reception is in arrival order."
+    },
+    "ja": {
+      "name": "さんぷる工房",
+      "description": "岐阜県郡上市八幡町の旧市街にある食品サンプル工房・体験施設。無料の商品販売コーナー、昭和レトロ約2,500点を展示する有料のレトロアート館、約20〜30分で作れる食品サンプル作り体験があり、郡上八幡駅から徒歩約20分です。",
+      "highlights": [
+        "こぼしたアイスやお寿司のスマホスタンドなど、約20〜30分で作れる食品サンプル作り体験（入館料込み）",
+        "無料の食品サンプル販売コーナーと、昭和レトロ約2,500点を展示する有料のレトロアート館",
+        "雨の日にも便利な郡上八幡の屋内スポット。一部経験は電話・じゃらん予約制、天ぷらは小学生以上"
+      ],
+      "notes": "さんぷる工房は岐阜県郡上市八幡町橋本町956にあります。入口付近の商品販売コーナーは無料で、食品サンプルのキーホルダーやマグネットなどのお土産を販売しています。2022年にオープンしたレトロアート館では昭和30年代〜平成のレトロな品々約2,500点を見て、手に取って、写真撮影を楽しめます。入館料は一般（高校生以上）500円、小中学生300円、小学生未満無料、20名以上の団体は一般400円・小中学生200円、車椅子の方は無料（有料施設の一部のみ見学可能）。食品サンプル作り体験は入館料込みの別料金メニューで、こぼしたアイスのスマホスタンド一般1,500円・子ども1,300円・小学生未満1,100円、こぼした牛乳瓶のスマホスタンド2,000円・1,800円・1,600円、スイーツタルトのメモスタンド2,000円・1,800円・1,600円、お寿司のスマホ＆ペンスタンド2,400円・2,200円・2,000円、天ぷら＆レタス3,000円・2,800円（小学生以上・2名様より・要予約）です。制作時間は約20〜30分、受付は10:00〜16:30（天ぷらは16:00まで）、電話受付は10:00〜16:00です。2026年10月28日のお知らせではレトロアート館とサンプル作り体験が2026年12月16日・17日に改修工事で休止（商品販売コーナーは通常営業）、年末年始は2026年12月29日〜2027年1月2日休館で1月3日より通常営業、2026年12月28日と2027年1月3日・9日・10日・11日はサンプル作りの事前予約を受け付けず当日来店順の受付と案内されています。店舗・レトロアート館の営業時間は10:00〜17:00（郡上おどり期間は延長の場合あり）、休館日は年末年始のみです。専用駐車場はなく近隣の有料駐車場を利用します。岐阜県観光公式サイトでは長良川鉄道郡上八幡駅から徒歩約20分またはタクシー約5分、郡上八幡ICから車で約5分と案内されています。",
+      "parking": "専用駐車場はありません。公式の年末年始休館のお知らせでは近隣の有料駐車場を利用するよう案内しています。郡上八幡ICから車で約5分、長良川鉄道郡上八幡駅から徒歩約20分またはタクシー約5分です。",
+      "openingHours": "店舗・レトロアート館は10:00〜17:00（郡上おどり期間は延長の場合あり）。年末年始休館（2026年12月29日〜2027年1月2日休館、1月3日より通常営業）。サンプル作り体験の受付は10:00〜16:30（天ぷらは16:00まで、電話受付10:00〜16:00）。2026年10月28日のお知らせで、レトロアート館とサンプル作り体験は2026年12月16日・17日に改修工事のため休止（商品販売コーナーは通常営業）。2026年12月28日、2027年1月3日・9日・10日・11日はサンプル作りの事前予約を受け付けず、当日来店順の受付です。"
+    }
+  },
+  "officialWebsite": "https://samplekobo.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/2016-06-29_Gujo-Hachiman_Old_Street%EF%BC%88%E9%83%A1%E4%B8%8A%E5%85%AB%E5%B9%A1%E3%81%AE%E4%BC%9D%E7%B5%B1%E7%9A%84%E7%94%BA%E4%B8%A6%E3%81%BF%EF%BC%89DSCF7822.jpg/1280px-2016-06-29_Gujo-Hachiman_Old_Street%EF%BC%88%E9%83%A1%E4%B8%8A%E5%85%AB%E5%B9%A1%E3%81%AE%E4%BC%9D%E7%B5%B1%E7%9A%84%E7%94%BA%E4%B8%A6%E3%81%BF%EF%BC%89DSCF7822.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/2016-06-29_Gujo-Hachiman_Old_Street%EF%BC%88%E9%83%A1%E4%B8%8A%E5%85%AB%E5%B9%A1%E3%81%AE%E4%BC%9D%E7%B5%B1%E7%9A%84%E7%94%BA%E4%B8%A6%E3%81%BF%EF%BC%89DSCF7822.jpg/1280px-2016-06-29_Gujo-Hachiman_Old_Street%EF%BC%88%E9%83%A1%E4%B8%8A%E5%85%AB%E5%B9%A1%E3%81%AE%E4%BC%9D%E7%B5%B1%E7%9A%84%E7%94%BA%E4%B8%A6%E3%81%BF%EF%BC%89DSCF7822.jpg",
+  "heroImageSubject": {
+    "en": "Gujo Hachiman old-town streetscape near Sample Kobo",
+    "ja": "さんぷる工房周辺の郡上八幡の町並み"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "明芳 松岡, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016-06-29_Gujo-Hachiman_Old_Street%EF%BC%88%E9%83%A1%E4%B8%8A%E5%85%AB%E5%B9%A1%E3%81%AE%E4%BC%9D%E7%B5%B1%E7%9A%84%E7%94%BA%E4%B8%A6%E3%81%BF%EF%BC%89DSCF7822.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Official pages say a sample-making experience takes about 20–30 minutes; allow 1–2.5 hours including the museum, shopping and reception."
+  },
+  "walkingMin": 75,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Compact old-town shop and museum; allow about 45–60 minutes on foot during the visit, with some stairs and thresholds in the machiya building."
+  },
+  "indoorPercent": 80,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 8,
+    "walkingIntensity": 1
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Indoor shop, museum and workshop rooms in a renovated machiya; good rain shelter, though the old building can be cold in winter and has some steps and narrow passages."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.6,
+    "couple": 8.4,
+    "summer": 8.5,
+    "winter": 8.5,
+    "rain": 8.8,
+    "food": 8.2,
+    "photography": 8.8,
+    "relaxation": 8.2,
+    "value": 8.6,
+    "uniqueness": 9.2,
+    "family": 9.4,
+    "walkability": 8.4
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.5,
+    "summer": 8.6,
+    "autumn": 8.6,
+    "winter": 8.4
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor workshop and museum are open year-round; summer Gujo Odori season is busier and old-town walking is most comfortable in spring and autumn."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "The product sales corner at Sample Kobo is free to enter and sells food-sample goods; there is no single general admission fee for the shop. The Retro Art Museum is a separate paid facility: adult (high school and older) ¥500, elementary and junior high school children ¥300, under elementary school free, groups of 20+ ¥400/¥200, wheelchair users free (part of the paid facility is accessible). Food-sample making experiences are separately priced and include museum admission: adult menus ¥1,500 (spilled ice-cream smartphone stand), ¥2,000 (milk-bottle stand or sweets tart memo stand), ¥2,400 (sushi smartphone/pen stand) and ¥3,000 (tempura & lettuce, elementary school and older, two or more people, reservation required), with child and under-elementary rates and additional-item charges listed separately. The official site notes prices may change and some dates exclude advance reservations.",
+    "sourceUrls": [
+      "https://samplekobo.com/shop/museum/",
+      "https://samplekobo.com/experience/kojin/",
+      "https://samplekobo.com/experience/",
+      "https://www.kankou-gifu.jp/spot/detail_1136.html",
+      "https://samplekobo.com/information/1697.html",
+      "https://samplekobo.com/information/1708.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Retro Art Museum admission (adult high school and older; child elementary/junior high ¥300; under elementary free; group 20+ ¥400; wheelchair users free)",
+        "price": 500,
+        "sourceUrl": "https://samplekobo.com/shop/museum/"
+      },
+      {
+        "name": "Food-sample making experience (from adult menu ¥1,500 incl. museum admission; menus run up to ¥3,000 for tempura & lettuce; child prices differ)",
+        "price": 1500,
+        "sourceUrl": "https://samplekobo.com/experience/kojin/"
+      },
+      {
+        "name": "Tempura & lettuce food-sample making experience (elementary school and older, 2+ people, reservation required; adult ¥3,000 / child ¥2,800)",
+        "price": 3000,
+        "sourceUrl": "https://samplekobo.com/experience/kojin/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "The official Gifu Prefecture tourism page says Sample Kobo is about 20 minutes on foot from Nagara River Railway Gujo-Hachiman Station, or about 5 minutes by taxi, and about 5 minutes by car from Gujo-Hachiman IC. The shop states there is no dedicated parking and directs drivers to nearby paid lots; walk along the old-town streets near Miyagase Bridge.",
+    "walkingMinutes": 20,
+    "sourceUrls": [
+      "https://www.kankou-gifu.jp/spot/detail_1136.html",
+      "https://samplekobo.com/access/",
+      "https://samplekobo.com/information/1697.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": ["gifu-gujo-hachiman", "gifu-city"]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-529: added Gujo Food Sample Workshop Sample Kobo in Gujo City with official shop/museum hours, year-end and renovation closure notices, open-area not_applicable admission with separate Retro Art Museum and workshop prices, 20-minute station walk, no dedicated parking caveat, and a licensed Wikimedia Commons area image of Gujo Hachiman's old-town streetscape.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://samplekobo.com/",
+        "title": "Sample Kobo official website",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://samplekobo.com/about/",
+        "title": "Sample Kobo: about the shop and Retro Art Museum",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://samplekobo.com/access/",
+        "title": "Sample Kobo: access, hours and closure",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://samplekobo.com/shop/museum/",
+        "title": "Sample Kobo: Retro Art Museum hours and admission",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://samplekobo.com/shop/",
+        "title": "Sample Kobo: shop guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://samplekobo.com/experience/",
+        "title": "Sample Kobo: food-sample experience overview",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://samplekobo.com/experience/kojin/",
+        "title": "Sample Kobo: individual experience menus and prices",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://samplekobo.com/information/1697.html",
+        "title": "Sample Kobo: 2026–27 year-end closure notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://samplekobo.com/information/1708.html",
+        "title": "Sample Kobo: December 16–17, 2026 renovation closure notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.kankou-gifu.jp/spot/detail_1136.html",
+        "title": "Gifu Prefecture Tourism: Sample Kobo Retro Art Museum",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:2016-06-29_Gujo-Hachiman_Old_Street%EF%BC%88%E9%83%A1%E4%B8%8A%E5%85%AB%E5%B9%A1%E3%81%AE%E4%BC%9D%E7%B5%B1%E7%9A%84%E7%94%BA%E4%B8%A6%E3%81%BF%EF%BC%89DSCF7822.jpg",
+        "title": "Wikimedia Commons: Gujo-Hachiman Old Street",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E9%83%A1%E4%B8%8A%E5%B8%82%E5%85%AB%E5%B9%A1%E7%94%BA%E6%A9%8B%E6%9C%AC%E7%94%BA956",
+        "title": "GSI address search: 岐阜県郡上市八幡町橋本町956",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=35.749203&mlon=136.955249#map=17/35.749203/136.955249",
+        "title": "OpenStreetMap coordinates: 35.749203, 136.955249",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://samplekobo.com/about/",
+          "title": "Sample Kobo: shop and Retro Art Museum overview",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://samplekobo.com/experience/",
+          "title": "Sample Kobo: food-sample experiences",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.kankou-gifu.jp/spot/detail_1136.html",
+          "title": "Gifu Prefecture Tourism: Sample Kobo",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://samplekobo.com/access/",
+          "title": "Sample Kobo: hours and access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://samplekobo.com/shop/museum/",
+          "title": "Sample Kobo: Retro Art Museum hours and fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://samplekobo.com/shop/",
+          "title": "Sample Kobo: shop guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://samplekobo.com/experience/kojin/",
+          "title": "Sample Kobo: experience menus",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://samplekobo.com/information/1697.html",
+          "title": "Sample Kobo: year-end closure notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://samplekobo.com/information/1708.html",
+          "title": "Sample Kobo: renovation closure notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.kankou-gifu.jp/spot/detail_1136.html",
+          "title": "Gifu Prefecture Tourism: fees, access and parking",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://samplekobo.com/access/",
+          "title": "Sample Kobo: hours and regular closures",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://samplekobo.com/shop/museum/",
+          "title": "Sample Kobo: Retro Art Museum hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://samplekobo.com/information/1697.html",
+          "title": "Sample Kobo: 2026–27 year-end notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://samplekobo.com/information/1708.html",
+          "title": "Sample Kobo: December 2026 renovation closure notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://samplekobo.com/shop/museum/",
+          "title": "Sample Kobo: Retro Art Museum admission",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://samplekobo.com/experience/kojin/",
+          "title": "Sample Kobo: food-sample experience prices",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.kankou-gifu.jp/spot/detail_1136.html",
+          "title": "Gifu Prefecture Tourism: museum and experience fees",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://samplekobo.com/access/",
+          "title": "Sample Kobo: official access map embedding",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E9%83%A1%E4%B8%8A%E5%B8%82%E5%85%AB%E5%B9%A1%E7%94%BA%E6%A9%8B%E6%9C%AC%E7%94%BA956",
+          "title": "GSI address search: 岐阜県郡上市八幡町橋本町956",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=35.749203&mlon=136.955249#map=17/35.749203/136.955249",
+          "title": "OpenStreetMap coordinates: 35.749203, 136.955249",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.kankou-gifu.jp/spot/detail_1136.html",
+          "title": "Gifu Prefecture Tourism: station walk and taxi access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://samplekobo.com/access/",
+          "title": "Sample Kobo: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://samplekobo.com/information/1697.html",
+          "title": "Sample Kobo: no dedicated parking notice",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 6.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-7\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

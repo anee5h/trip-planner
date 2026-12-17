@@ -1122,7 +1122,7 @@
     "comfort:c47a1c9ccfd6": {
       "category": "B",
       "action": "confidence-gated",
-      "reason": "KAI-525 reviewed Yonezawa Uesugi Shrine's open-grounds comfort estimate alongside Godaido and Hinomisaki Lighthouse. The shared 6/4/3 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
+      "reason": "KAI-525 reviewed Yonezawa Uesugi Shrine's open-grounds comfort estimate alongside Godaido and Hinomisaki Lighthouse; KAI-529 reviewed Hida no Sato and Gero Onsen Gassho Village joining the cluster with Lake Chuzenji. The shared 6/4/3 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
     },
     "comfort:d0132b5c363f": {
       "category": "B",
@@ -1158,6 +1158,11 @@
       "category": "B",
       "action": "confidence-gated",
       "reason": "KAI-528 reviewed the exposed open-air comfort estimate shared by Senjogahara boardwalk, Shima Spain Village and Yokoyama Observatory. The shared 5/3/4 vector is low-confidence editorial comfort evidence only; keep it confidence gated."
+    },
+    "comfort:6854fa795c21": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-529 reviewed Miyagawa Morning Market's open riverside market comfort estimate alongside Ibaraki Hitachi Seaside Park and Inasa Beach. The shared 6/2/2 vector is low-confidence editorial comfort evidence only, reflecting minimal rain shelter and a flat riverside walk; keep it confidence gated."
     }
   }
 }

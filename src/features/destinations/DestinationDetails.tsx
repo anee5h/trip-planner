@@ -1919,7 +1919,6 @@ export default function DestinationDetails() {
     ...discoveryState,
     partySize:
       partySizeOverride?.destinationId === id ? partySize : navState?.partySize,
-    duration: navState?.duration,
     carMode: navState?.carMode,
     publicModes: navState?.publicModes,
   });

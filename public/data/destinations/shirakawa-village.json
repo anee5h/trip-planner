@@ -81,7 +81,7 @@
   ],
   "relationships": {
     "featuredDestinationIds": [],
-    "nearbyDestinationIds": ["nagoya-city", "nagano-city", "inuyama-city"],
+    "nearbyDestinationIds": ["takayama-city", "hida-no-sato"],
     "relatedDestinationIds": ["takayama-city"]
   },
   "nameJa": "白川郷・荻町合掌造り集落",

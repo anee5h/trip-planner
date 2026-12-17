@@ -1,0 +1,424 @@
+{
+  "id": "miyagawa-morning-market",
+  "name": "Miyagawa Morning Market",
+  "nameJa": "宮川朝市",
+  "aliases": [
+    "宮川朝市",
+    "みやがわあさいち",
+    "Hida-Takayama Miyagawa Morning Market",
+    "飛騨高山宮川朝市",
+    "Miyagawa Morning Market",
+    "Miyagawa Asaichi"
+  ],
+  "prefecture": "Gifu",
+  "region": "Chubu",
+  "kind": "market",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Gifu:takayama",
+  "coordinates": {
+    "lat": 36.144694,
+    "lng": 137.257852
+  },
+  "categories": [
+    "Market",
+    "Morning Market",
+    "Food",
+    "Local Food",
+    "Culture",
+    "Sightseeing"
+  ],
+  "tags": [
+    "Miyagawa Morning Market",
+    "宮川朝市",
+    "Miyagawa",
+    "宮川",
+    "Takayama",
+    "高山",
+    "Hida",
+    "飛騨",
+    "Gifu",
+    "岐阜",
+    "Morning Market",
+    "朝市",
+    "Market",
+    "市場",
+    "Local Food",
+    "ご当地グルメ",
+    "Food",
+    "グルメ"
+  ],
+  "description": "A daily riverside morning market along roughly 700 metres of the Miya River in Takayama's Shimo-Sannomachi district, with about 30 stalls selling local vegetables, fruit, pickles, snacks, flowers, crafts and souvenirs beside the old town.",
+  "highlights": [
+    "Browse roughly 30 white market tents along the Miya River between Kaji and Yayoi bridges",
+    "Shop for Hida vegetables, pickles, sarubobo crafts and seasonal flowers directly from local vendors",
+    "Pairs naturally with Takayama Sanmachi and Takayama Jinya, about 10 minutes on foot from JR Takayama Station"
+  ],
+  "notes": "The Hida-Takayama Miyagawa Morning Market is held every morning along the east bank of the Miya River in Shimo-Sannomachi, Takayama City, from Kaji Bridge to Yayoi Bridge (about 700 metres). The official market association lists 07:00–12:00 from April to November and 08:00–12:00 from December to March, held daily; set-up and clean-up happen within those hours, so visitors should arrive with time to spare. Weather can reduce the number of stalls, some stalls sell out and close early, and winter is quieter with fewer stalls and more preserved foods. The official English page describes about 30 white tents and local vegetables, fruit, pickles, crafts and direct-from-maker souvenirs; the market began as a mulberry market in the early 1800s and moved to its present riverside location in the 1960s. It is beside the old town and about 10 minutes on foot from JR Takayama Station; the city tourism guide notes there is no large parking lot nearby and recommends staying nearby and walking. The annual harvest festival is held on November 23.",
+  "notesJa": "飛騨高山宮川朝市は岐阜県高山市下三之町の宮川東岸、鍛冶橋から弥生橋までの約700mで毎朝開催されています。宮川朝市協同組合の公式案内では4月〜11月は7:00〜12:00、12月〜3月は8:00〜12:00で毎日開催とされ、開催時間内に準備・片付けも含まれるため余裕を持って訪れるよう案内されています。天候により出店数が減る日があり、売り切れで早く閉じる店もあります。冬季は出店数が少なめで保存食が中心です。公式英語ページでは白いテント約30店と地元の野菜・果物・漬物・民芸品・作家の直販を紹介し、文政年間の桑市に起源を持ち昭和37年頃に現在の宮川河畔へ移転したとしています。古い町並みに隣接し、JR高山駅から徒歩約10分です。高山市観光ガイドでは周辺に大型駐車場はなく、近隣宿泊や徒歩での来場を勧めています。毎年11月23日には収穫祭が開かれます。",
+  "parking": "No large parking lot at the market; the city tourism guide recommends staying nearby and walking from JR Takayama Station (about 10 minutes). Check the city parking availability link on the market association site for nearby paid lots.",
+  "parkingJa": "朝市周辺に大型駐車場はありません。高山市観光ガイドでは近隣に宿泊しJR高山駅から徒歩約10分での来場を勧めています。近隣の有料駐車場は朝市公式サイトの高山市街地駐車場案内から確認できます。",
+  "openingHours": "Held every morning: 07:00–12:00 April–November and 08:00–12:00 December–March. Set-up and clean-up happen within these hours, so arrive with time to spare; some stalls sell out or close early, and weather can reduce the number of stalls.",
+  "openingHoursJa": "毎朝開催。4月〜11月は7:00〜12:00、12月〜3月は8:00〜12:00。開催時間内に準備・片付けも含まれるため余裕を持って訪れてください。売り切れで早く閉じる店や、天候により出店数が減る日があります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.asaichi.net/information/index.html"
+  },
+  "content": {
+    "en": {
+      "name": "Miyagawa Morning Market",
+      "description": "A daily riverside morning market along roughly 700 metres of the Miya River in Takayama's Shimo-Sannomachi district, with about 30 stalls selling local vegetables, fruit, pickles, snacks, flowers, crafts and souvenirs beside the old town.",
+      "highlights": [
+        "Browse roughly 30 white market tents along the Miya River between Kaji and Yayoi bridges",
+        "Shop for Hida vegetables, pickles, sarubobo crafts and seasonal flowers directly from local vendors",
+        "Pairs naturally with Takayama Sanmachi and Takayama Jinya, about 10 minutes on foot from JR Takayama Station"
+      ],
+      "notes": "The Hida-Takayama Miyagawa Morning Market is held every morning along the east bank of the Miya River in Shimo-Sannomachi, Takayama City, from Kaji Bridge to Yayoi Bridge (about 700 metres). The official market association lists 07:00–12:00 from April to November and 08:00–12:00 from December to March, held daily; set-up and clean-up happen within those hours, so visitors should arrive with time to spare. Weather can reduce the number of stalls, some stalls sell out and close early, and winter is quieter with fewer stalls and more preserved foods. The official English page describes about 30 white tents and local vegetables, fruit, pickles, crafts and direct-from-maker souvenirs; the market began as a mulberry market in the early 1800s and moved to its present riverside location in the 1960s. It is beside the old town and about 10 minutes on foot from JR Takayama Station; the city tourism guide notes there is no large parking lot nearby and recommends staying nearby and walking. The annual harvest festival is held on November 23.",
+      "parking": "No large parking lot at the market; the city tourism guide recommends staying nearby and walking from JR Takayama Station (about 10 minutes). Check the city parking availability link on the market association site for nearby paid lots.",
+      "openingHours": "Held every morning: 07:00–12:00 April–November and 08:00–12:00 December–March. Set-up and clean-up happen within these hours, so arrive with time to spare; some stalls sell out or close early, and weather can reduce the number of stalls."
+    },
+    "ja": {
+      "name": "宮川朝市",
+      "description": "岐阜県高山市下三之町の宮川東岸、鍛冶橋から弥生橋までの約700mで毎朝開かれる朝市。新鮮な野菜や果物、漬物、軽食、花、民芸品など約30店の白いテントが並び、古い町並みや高山陣屋からも徒歩圏内です。",
+      "highlights": [
+        "鍛冶橋から弥生橋までの宮川沿いに並ぶ約30店の白いテントを散策",
+        "飛騨の野菜や漬物、さるぼぼ民芸品、季節の花を生産者から直接購入",
+        "JR高山駅から徒歩約10分で、高山三町や高山陣屋と組み合わせやすい立地"
+      ],
+      "notes": "飛騨高山宮川朝市は岐阜県高山市下三之町の宮川東岸、鍛冶橋から弥生橋までの約700mで毎朝開催されています。宮川朝市協同組合の公式案内では4月〜11月は7:00〜12:00、12月〜3月は8:00〜12:00で毎日開催とされ、開催時間内に準備・片付けも含まれるため余裕を持って訪れるよう案内されています。天候により出店数が減る日があり、売り切れで早く閉じる店もあります。冬季は出店数が少なめで保存食が中心です。公式英語ページでは白いテント約30店と地元の野菜・果物・漬物・民芸品・作家の直販を紹介し、文政年間の桑市に起源を持ち昭和37年頃に現在の宮川河畔へ移転したとしています。古い町並みに隣接し、JR高山駅から徒歩約10分です。高山市観光ガイドでは周辺に大型駐車場はなく、近隣宿泊や徒歩での来場を勧めています。毎年11月23日には収穫祭が開かれます。",
+      "parking": "朝市周辺に大型駐車場はありません。高山市観光ガイドでは近隣に宿泊しJR高山駅から徒歩約10分での来場を勧めています。近隣の有料駐車場は朝市公式サイトの高山市街地駐車場案内から確認できます。",
+      "openingHours": "毎朝開催。4月〜11月は7:00〜12:00、12月〜3月は8:00〜12:00。開催時間内に準備・片付けも含まれるため余裕を持って訪れてください。売り切れで早く閉じる店や、天候により出店数が減る日があります。"
+    }
+  },
+  "officialWebsite": "https://www.asaichi.net/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Hida-Takayama_Miyagawa_Morning_Market_%2815668520238%29.jpg/1280px-Hida-Takayama_Miyagawa_Morning_Market_%2815668520238%29.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Hida-Takayama_Miyagawa_Morning_Market_%2815668520238%29.jpg/1280px-Hida-Takayama_Miyagawa_Morning_Market_%2815668520238%29.jpg",
+  "heroImageSubject": {
+    "en": "Stalls at Miyagawa Morning Market beside the Miya River",
+    "ja": "宮川沿いに並ぶ宮川朝市の店舗"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "attribution": "bryan..., CC BY-SA 2.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hida-Takayama_Miyagawa_Morning_Market_(15668520238).jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for browsing the roughly 700-metre market strip, buying snacks or produce and walking from the station; 1–2 hours."
+  },
+  "walkingMin": 60,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Flat riverside market strip of about 700 metres plus the walk from JR Takayama Station; allow about 45–60 minutes on foot during the visit."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Open riverside promenade with tent stalls and some covered shops opposite; rain, snow, winter cold and summer morning heat affect comfort."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.3,
+    "summer": 8.2,
+    "winter": 7.2,
+    "rain": 4.8,
+    "food": 9.2,
+    "photography": 8.8,
+    "relaxation": 8.4,
+    "value": 9,
+    "uniqueness": 8.5,
+    "family": 8.2,
+    "walkability": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.6,
+    "summer": 8.4,
+    "autumn": 8.8,
+    "winter": 7.2
+  },
+  "bestMonths": [4, 5, 6, 9, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Spring through autumn bring the widest produce and flower selection; autumn harvest and foliage are especially strong, while winter is quieter with fewer stalls and cold mornings."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "The market is an open public riverside street area with no admission ticket; individual stalls, food, drinks, crafts and souvenirs are paid separately to each vendor. No single general admission product applies. Weather can reduce the number of stalls, and some vendors sell out or close early.",
+    "sourceUrls": [
+      "https://www.asaichi.net/information/index.html",
+      "https://www.asaichi.net/language/english.html",
+      "https://www.hidatakayama.or.jp/spot/detail_1127.html",
+      "https://www.asaichi.net/access/index.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "The official Hida-Takayama tourism guide says Miyagawa Morning Market is about 10 minutes on foot from JR Takayama Station, along the Miya River east bank between Kaji Bridge and Yayoi Bridge (about 700 metres), and notes there is no large parking lot nearby; the market association advises walking from nearby lodging and links city parking availability.",
+    "walkingMinutes": 10,
+    "sourceUrls": [
+      "https://www.hidatakayama.or.jp/spot/detail_1127.html",
+      "https://www.asaichi.net/access/index.html",
+      "https://www.asaichi.net/language/english.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "takayama-city",
+    "nearbyDestinationIds": [
+      "takayama-city",
+      "takayama-sanmachi",
+      "takayama-jinya",
+      "hida-no-sato"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-529: added Miyagawa Morning Market in Takayama City with official daily seasonal morning hours, open-area not_applicable admission, clean-up/weather/sell-out caveats, 10-minute station walk, and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.asaichi.net/",
+        "title": "Hida-Takayama Miyagawa Morning Market official website",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.asaichi.net/information/index.html",
+        "title": "Miyagawa Morning Market: operating guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.asaichi.net/access/index.html",
+        "title": "Miyagawa Morning Market: access and parking",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.asaichi.net/language/english.html",
+        "title": "Miyagawa Morning Market: English guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://www.hidatakayama.or.jp/spot/detail_1127.html",
+        "title": "Hida-Takayama Tourism Guide: Miyagawa Morning Market",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B7%9D%E6%9C%9D%E5%B8%82",
+        "title": "Japanese Wikipedia: 宮川朝市",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Hida-Takayama_Miyagawa_Morning_Market_(15668520238).jpg",
+        "title": "Wikimedia Commons: Hida-Takayama Miyagawa Morning Market",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E9%AB%98%E5%B1%B1%E5%B8%82%E4%B8%8B%E4%B8%89%E4%B9%8B%E7%94%BA",
+        "title": "GSI address search: 岐阜県高山市下三之町",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=36.144694&mlon=137.257852#map=17/36.144694/137.257852",
+        "title": "OpenStreetMap coordinates: 36.144694, 137.257852",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.asaichi.net/",
+          "title": "Miyagawa Morning Market: market overview",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.asaichi.net/language/english.html",
+          "title": "Miyagawa Morning Market: English guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.hidatakayama.or.jp/spot/detail_1127.html",
+          "title": "Hida-Takayama Tourism Guide: Miyagawa Morning Market",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.asaichi.net/information/index.html",
+          "title": "Miyagawa Morning Market: hours and weather notes",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.asaichi.net/language/english.html",
+          "title": "Miyagawa Morning Market: English guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.hidatakayama.or.jp/spot/detail_1127.html",
+          "title": "Hida-Takayama Tourism Guide: history and access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B7%9D%E6%9C%9D%E5%B8%82",
+          "title": "Japanese Wikipedia: 宮川朝市",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.asaichi.net/information/index.html",
+          "title": "Miyagawa Morning Market: operating hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.asaichi.net/language/english.html",
+          "title": "Miyagawa Morning Market: English hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.hidatakayama.or.jp/spot/detail_1127.html",
+          "title": "Hida-Takayama Tourism Guide: hours",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.asaichi.net/information/index.html",
+          "title": "Miyagawa Morning Market: open market",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.asaichi.net/language/english.html",
+          "title": "Miyagawa Morning Market: stalls and shopping",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "tourism_board",
+          "url": "https://www.hidatakayama.or.jp/spot/detail_1127.html",
+          "title": "Hida-Takayama Tourism Guide: market scope",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E9%AB%98%E5%B1%B1%E5%B8%82%E4%B8%8B%E4%B8%89%E4%B9%8B%E7%94%BA",
+          "title": "GSI address search: 岐阜県高山市下三之町",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=36.144694&mlon=137.257852#map=17/36.144694/137.257852",
+          "title": "OpenStreetMap coordinates: 36.144694, 137.257852",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "tourism_board",
+          "url": "https://www.hidatakayama.or.jp/spot/detail_1127.html",
+          "title": "Hida-Takayama Tourism Guide: station walk and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.asaichi.net/access/index.html",
+          "title": "Miyagawa Morning Market: access and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.asaichi.net/language/english.html",
+          "title": "Miyagawa Morning Market: English location",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

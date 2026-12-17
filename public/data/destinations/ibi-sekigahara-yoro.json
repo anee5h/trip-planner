@@ -59,7 +59,13 @@
       "sortOrder": 26
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": [
+      "sekigahara-battlefield-memorial-museum",
+      "gifu-city",
+      "usuzumi-zakura"
+    ]
+  },
   "content": {
     "en": {
       "name": "Ibi-Sekigahara-Yoro Quasi-National Park",

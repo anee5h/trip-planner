@@ -50,7 +50,17 @@
   "collections": [],
   "relationships": {
     "featuredDestinationIds": ["gifu-castle-gifu"],
-    "nearbyDestinationIds": ["nagoya-city", "shirakawa-village", "nagano-city"]
+    "nearbyDestinationIds": [
+      "gifu-castle-gifu",
+      "shirakawa-village",
+      "usuzumi-zakura",
+      "ibi-sekigahara-yoro",
+      "sekigahara-battlefield-memorial-museum",
+      "gifu-gujo-hachiman",
+      "gujo-sample-kobo",
+      "gifu-magome-juku",
+      "iwamura-castle"
+    ]
   },
   "walkingIntensity": "high",
   "ratingsSchemaVersion": 2,

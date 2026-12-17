@@ -78,7 +78,8 @@
     }
   ],
   "relationships": {
-    "parentDestinationId": "gifu-city"
+    "parentDestinationId": "gifu-city",
+    "nearbyDestinationIds": ["gifu-city"]
   },
   "walkingIntensity": "medium",
   "ratingsSchemaVersion": 2,

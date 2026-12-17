@@ -52,6 +52,8 @@ import {
 } from "lucide-react";
 
 import { getCityArea } from "@/shared/data/cityAreas";
+import { DestinationRelationshipService } from "@/shared/services/destination/DestinationRelationshipService";
+import { getMunicipalityName } from "@/shared/utils/placeLocality";
 import { getCollections } from "@/shared/data/collections";
 import { getCollectionContent } from "@/shared/utils/collections";
 import type { BudgetFilter } from "@/shared/types/planner";
@@ -145,8 +147,8 @@ export default function DestinationFilters({
   setSelectedPrefectures,
   selectedCollections,
   setSelectedCollections,
-  selectedCities: _selectedCities,
-  setSelectedCities: _setSelectedCities,
+  selectedCities,
+  setSelectedCities,
   selectedAreas,
   setSelectedAreas,
   indoorMin,
@@ -412,6 +414,20 @@ export default function DestinationFilters({
         setSelectedAreas(selectedAreas.filter((id) => id !== areaId)),
     });
   });
+  if (selectedCities.length > 0) {
+    // One chip for the whole filter: the Tokyo wards group link sets many ids.
+    const group =
+      selectedCities.length === 1
+        ? DestinationRelationshipService.getMunicipalityGroup(selectedCities[0])
+        : null;
+    activeChips.push({
+      id: "cities",
+      label: group
+        ? getMunicipalityName(group.hub, locale)
+        : t("destination.citySelection", { count: selectedCities.length }),
+      onRemove: () => setSelectedCities([]),
+    });
+  }
   selectedCollections.forEach((c) => {
     const colObj = availableCollections.find((x) => x.id === c);
     activeChips.push({

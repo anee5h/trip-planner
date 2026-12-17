@@ -50,13 +50,28 @@
   },
   "collections": [],
   "relationships": {
-    "featuredDestinationIds": [],
-    "nearbyDestinationIds": ["nagoya-city", "shirakawa-village", "nagano-city"]
+    "featuredDestinationIds": [
+      "takayama-sanmachi",
+      "miyagawa-morning-market",
+      "takayama-jinya",
+      "hida-no-sato"
+    ],
+    "nearbyDestinationIds": [
+      "takayama-sanmachi",
+      "miyagawa-morning-market",
+      "takayama-jinya",
+      "hida-no-sato",
+      "shirakawa-village",
+      "okuhida",
+      "hida-cave",
+      "shinhotaka-ropeway",
+      "gero-city"
+    ]
   },
   "walkingIntensity": "high",
   "ratingsSchemaVersion": 2,
   "recommendedVisitHours": {
-    "min": 7,
+    "min": 8,
     "max": 12
   },
   "businessHours": "Open access",
@@ -71,7 +86,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance major, 2 children, metro=false"
+    "basis": "hub exploration window: importance major, 4 children, metro=false"
   },
   "walkingMetadata": {
     "method": "model",
