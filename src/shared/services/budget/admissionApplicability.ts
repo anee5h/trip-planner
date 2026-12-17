@@ -77,3 +77,26 @@ export function resolveAdmissionApplicability(
 
   return "unknown";
 }
+
+const TICKETED_ATTRACTION_CATEGORIES = new Set([
+  "theme park",
+  "amusement park",
+  "aquarium",
+  "zoo",
+]);
+
+/**
+ * True when the record is a ticketed attraction whose tickets are sold per
+ * attraction (no single admission), so its rough cost leaves them out.
+ * Castles, museums and onsen stay out: their grounds are often free.
+ */
+export function hasUnpricedTicketedAttractions(
+  destination: Destination,
+): boolean {
+  return (
+    destination.admission?.reasonCode === "no_single_admission_product" &&
+    (destination.categories ?? []).some((category) =>
+      TICKETED_ATTRACTION_CATEGORIES.has(category.trim().toLowerCase()),
+    )
+  );
+}

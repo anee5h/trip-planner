@@ -1,6 +1,9 @@
 import { describe, expect, it } from "vitest";
 import type { Destination } from "@/shared/types/destination";
-import { resolveAdmissionApplicability } from "../admissionApplicability";
+import {
+  hasUnpricedTicketedAttractions,
+  resolveAdmissionApplicability,
+} from "../admissionApplicability";
 
 function destination(overrides: Partial<Destination> = {}): Destination {
   return {
@@ -189,5 +192,40 @@ describe("KAI-285 admission applicability boundary", () => {
         }),
       ),
     ).toBe("applicable");
+  });
+});
+
+describe("hasUnpricedTicketedAttractions", () => {
+  it("flags per-attraction ticketing on theme parks, aquariums and zoos", () => {
+    for (const category of ["Theme Park", "Aquarium", "Zoo", "Amusement Park"])
+      expect(
+        hasUnpricedTicketedAttractions(
+          destination({ categories: [category], admission: notApplicable }),
+        ),
+      ).toBe(true);
+  });
+
+  it("leaves free-ground castles and areas, and priced attractions, alone", () => {
+    expect(
+      hasUnpricedTicketedAttractions(
+        destination({ categories: ["Castle"], admission: notApplicable }),
+      ),
+    ).toBe(false);
+    expect(
+      hasUnpricedTicketedAttractions(
+        destination({
+          categories: ["Theme Park"],
+          admission: {
+            ...notApplicable,
+            reasonCode: "hub_budget_not_applicable",
+          },
+        }),
+      ),
+    ).toBe(false);
+    expect(
+      hasUnpricedTicketedAttractions(
+        destination({ categories: ["Theme Park"] }),
+      ),
+    ).toBe(false);
   });
 });

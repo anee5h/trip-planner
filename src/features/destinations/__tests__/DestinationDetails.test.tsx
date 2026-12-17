@@ -950,6 +950,40 @@ describe("DestinationDetails UI polish (home/destination polish)", () => {
     expect(host.textContent).not.toContain("destination.heroFacts.entry");
   });
 
+  it("shows a verified fixed price that covers only part of the site, with its scope (Osaka Castle)", async () => {
+    localeState.locale = "en";
+    render("/destinations/osaka-castle");
+    await act(async () => {
+      await flush(220);
+    });
+    const facts = host.querySelector('[data-testid="destination-hero-facts"]');
+    expect(facts?.textContent).toContain("destination.heroFacts.entry");
+    expect(facts?.textContent).toContain("¥2,400");
+    expect(facts?.textContent).toContain("destination.heroFacts.scopeMainSite");
+  });
+
+  it("shows only the source lower bound for open-ended fees, not the modelled ceiling (Makino Garden)", async () => {
+    localeState.locale = "en";
+    render("/destinations/makino-botanical-garden");
+    await act(async () => {
+      await flush(220);
+    });
+    const facts = host.querySelector('[data-testid="destination-hero-facts"]');
+    expect(facts?.textContent).toContain("destination.heroFacts.entry");
+    expect(facts?.textContent).toContain("destination.heroFacts.fromAmount");
+  });
+
+  it("marks the hero cost partial when tickets are sold per attraction (Hakkeijima)", async () => {
+    localeState.locale = "en";
+    render("/destinations/hakkeijima");
+    await act(async () => {
+      await flush(220);
+    });
+    const facts = host.querySelector('[data-testid="destination-hero-facts"]');
+    expect(facts?.textContent).not.toContain("destination.heroFacts.entry");
+    expect(facts?.textContent).toContain("destination.heroFacts.partial");
+  });
+
   it("renders a single Getting there & cost section with More practical information and no nested Logistics/Ratings/Match tabs", async () => {
     localeState.locale = "en";
     render("/destinations/yokohama-city");

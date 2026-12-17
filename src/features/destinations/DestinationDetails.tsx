@@ -36,6 +36,7 @@ import { restorePageMeta, setPageMeta, TITLE_SUFFIX } from "@/seo/meta";
 import { DestinationRelationshipService } from "@/shared/services/destination/DestinationRelationshipService";
 import type {
   AdmissionPriceSelection,
+  AdmissionScope,
   Destination,
 } from "@/shared/types/destination";
 import { getLocalizedOpeningHours } from "./destinationOpeningHours";
@@ -151,6 +152,7 @@ import {
 import { Badge } from "@/shared/components/ui/badge";
 import { Button } from "@/shared/components/ui/button";
 import { useWeekendWeather } from "@/shared/hooks/useWeather";
+import { hasUnpricedTicketedAttractions } from "@/shared/services/budget/admissionApplicability";
 import { calculateTripEstimateForVisit } from "@/shared/services/budget/tripEstimateEngine";
 import { evaluateDestinationTripFacts } from "@/shared/services/recommendation/DestinationTripFactsService";
 import { getDayTripTravelDurationEvidence } from "@/shared/services/recommendation/TripDurationService";
@@ -171,6 +173,20 @@ import {
 function getBrowserReturnPath(): string {
   return `${window.location.pathname}${window.location.search}${window.location.hash}`;
 }
+// Admission scopes whose verified fixed price is shown in the hero with a note.
+const SCOPED_ENTRY_KEYS: Partial<
+  Record<
+    AdmissionScope,
+    | "destination.heroFacts.scopeMainSite"
+    | "destination.heroFacts.scopePaidArea"
+    | "destination.heroFacts.scopePerActivity"
+  >
+> = {
+  main_site_only: "destination.heroFacts.scopeMainSite",
+  open_area: "destination.heroFacts.scopePaidArea",
+  per_activity: "destination.heroFacts.scopePerActivity",
+};
+
 const DETAIL_COPY = {
   en: {
     notFound: "Destination Not Found",
@@ -1821,6 +1837,7 @@ export default function DestinationDetails() {
       : undefined;
   const heroCostPartial = Boolean(
     heroEstimate?.completeness === "partial" ||
+    hasUnpricedTicketedAttractions(destination) ||
     (() => {
       const cost =
         heroEstimate && glanceMode
@@ -1864,20 +1881,39 @@ export default function DestinationDetails() {
           duration,
         }).components.find((item) => item.evidence.scope === "admission")
       : undefined;
-  // Only a reviewed general-entry admission fact is shown as the hero entry
-  // fee. Scoped/partial passes (e.g. main_site_only, open_area, per_activity)
-  // stay in the full cost breakdown where their coverage is explained.
+  // A reviewed admission fact is shown as the hero entry fee. General-entry
+  // facts show any verified amount; a fixed price that covers only part of the
+  // site is shown with that scope named. Scoped variable passes (Ghibli Park)
+  // and anything without a source-backed number stay in the cost breakdown.
   const placeEntry = (() => {
     const component = placeEntryComponent;
     if (!component) return undefined;
-    const scope = destination.admission?.scope;
+    const fact = destination.admission;
+    const scope = fact?.scope;
     const isGeneralScope =
       !scope || scope === "general_entry" || scope === "whole_area";
     if (component.evidence.state === "verified_free")
       return isGeneralScope
         ? { label: t("destination.heroFacts.free"), estimated: false }
         : undefined;
-    if (!isGeneralScope) return undefined;
+    const scopeKey = isGeneralScope ? undefined : SCOPED_ENTRY_KEYS[scope];
+    if (!isGeneralScope && !(scopeKey && fact?.state === "verified_paid"))
+      return undefined;
+    const forParty = t("destination.heroFacts.costForParty", {
+      count: partySize,
+    });
+    const scopeNote = scopeKey ? ` · ${t(scopeKey)}` : "";
+    // The engine models a ceiling for open-ended facts; show only the
+    // source's lower bound instead of that invented range.
+    if (
+      fact?.state === "variable_price" &&
+      fact.cost.kind === "open_ended" &&
+      component.cost.kind === "bounded"
+    )
+      return {
+        label: `${t("destination.heroFacts.entry")} · ${t("destination.heroFacts.fromAmount", { amount: formatJPYRange([component.cost.min, component.cost.min]) })} ${forParty}`,
+        estimated: false,
+      };
     const variable =
       component.evidence.state === "variable_price" &&
       component.evidence.derivation === "source_fact";
@@ -1890,7 +1926,7 @@ export default function DestinationDetails() {
       return undefined;
     const range = formatJPYRange([component.cost.min, component.cost.max]);
     return {
-      label: `${t("destination.heroFacts.entry")} · ${range} ${t("destination.heroFacts.costForParty", { count: partySize })}${variable ? t("travelLog.variable") : ""}`,
+      label: `${t("destination.heroFacts.entry")} · ${range} ${forParty}${variable ? t("travelLog.variable") : ""}${scopeNote}`,
       estimated: false,
     };
   })();
