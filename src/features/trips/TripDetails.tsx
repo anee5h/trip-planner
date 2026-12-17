@@ -21,6 +21,9 @@ import TripShareDialog from "./components/TripShareDialog";
 import { useTranslation } from "react-i18next";
 import { formatTripDateRange } from "@/shared/utils/date";
 import { getCanonicalTripDateRange } from "@/shared/services/trips/CalendarService";
+import { getItineraryGroups } from "@/shared/services/trips/ItineraryGroupService";
+import { isRealPlanStop } from "@/shared/services/trips/TripService";
+import { formatLocalizedJPYRange } from "@/shared/services/budget/BudgetService";
 import TripDatesEditor from "./components/TripDatesEditor";
 import ModalDialog from "@/shared/components/ui/ModalDialog";
 import { useCatalogue } from "@/shared/hooks/useCatalogue";
@@ -28,6 +31,12 @@ import {
   getDatedRainPlanStops,
   hasDatedDestinationStops,
 } from "./rainPlanStops";
+
+function addIsoDays(dateStr: string, days: number): string {
+  const date = new Date(`${dateStr}T00:00:00Z`);
+  date.setUTCDate(date.getUTCDate() + days);
+  return date.toISOString().slice(0, 10);
+}
 
 interface TripDetailsProps {
   trip: Trip;
@@ -59,6 +68,50 @@ export default function TripDetails({
     () => getDatedRainPlanStops(trip.stops, cataloguePlaces),
     [cataloguePlaces, trip.stops],
   );
+  const savedPlanEstimate = useMemo(() => {
+    const plan = getItineraryGroups(trip.id).find(
+      (group) => group.type === "generated_plan" && group.plan,
+    )?.plan;
+    if (!plan?.totalBudgetRange) return undefined;
+    const planStops = plan.steps.filter(isRealPlanStop);
+    const planDestinationIds = new Set(
+      planStops.flatMap((step) =>
+        step.destination?.id ? [step.destination.id] : [],
+      ),
+    );
+    const tripDestinationIds = new Set(
+      trip.stops.flatMap((stop) =>
+        stop.type === "destination" && stop.destinationId
+          ? [stop.destinationId]
+          : [],
+      ),
+    );
+    if (planDestinationIds.size === 0) return undefined;
+    if (planDestinationIds.size !== tripDestinationIds.size) return undefined;
+    for (const destinationId of planDestinationIds) {
+      if (!tripDestinationIds.has(destinationId)) return undefined;
+    }
+    for (const step of planStops) {
+      if (!step.destination?.id) continue;
+      const stop = trip.stops.find(
+        (candidate) =>
+          candidate.type === "destination" &&
+          candidate.destinationId === step.destination?.id,
+      );
+      if (!stop) return undefined;
+      const expectedDate = plan.travelDate
+        ? addIsoDays(plan.travelDate, (step.day ?? 1) - 1)
+        : undefined;
+      if (
+        (stop.date ?? undefined) !== expectedDate ||
+        (stop.arrivalTime ?? undefined) !== step.startTime ||
+        (stop.departureTime ?? undefined) !== step.endTime
+      ) {
+        return undefined;
+      }
+    }
+    return plan.totalBudgetRange;
+  }, [trip.id, trip.stops, trip.updatedAt]);
   const [journal, setJournal] = useState(trip.journalNotes || "");
   const [isEditingTitle, setIsEditingTitle] = useState(false);
   const [titleInput, setTitleInput] = useState(trip.title);
@@ -418,6 +471,16 @@ export default function TripDetails({
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-3 lg:gap-8">
         {/* Planner Left Area */}
         <div className="order-1 space-y-6 lg:col-span-2">
+          {savedPlanEstimate && (
+            <p
+              data-testid="trip-saved-plan-estimate"
+              className="rounded-xl border border-emerald-100 bg-emerald-50/70 px-3 py-2 text-xs font-semibold text-emerald-900 dark:border-emerald-900/50 dark:bg-emerald-950/30 dark:text-emerald-200"
+            >
+              {t("trips.planEstimate", {
+                range: formatLocalizedJPYRange(savedPlanEstimate, locale),
+              })}
+            </p>
+          )}
           <ItineraryPlanner
             trip={trip}
             onAddStop={onAddStop}

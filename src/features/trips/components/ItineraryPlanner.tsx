@@ -786,6 +786,17 @@ export default function ItineraryPlanner({
                               {displayName(stop)}
                             </span>
                           )}
+                          {(stop.arrivalTime || stop.departureTime) && (
+                            <p
+                              data-testid="stop-time"
+                              className="mt-0.5 text-xs font-semibold text-slate-500 dark:text-slate-300"
+                            >
+                              {stop.arrivalTime}
+                              {stop.departureTime
+                                ? `–${stop.departureTime}`
+                                : ""}
+                            </p>
+                          )}
                           {stop.notes && (
                             <p className="mt-1 max-w-full break-words whitespace-normal text-xs italic leading-5 text-slate-500 dark:text-slate-300">
                               “{stop.notes}”

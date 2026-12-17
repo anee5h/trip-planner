@@ -1,4 +1,8 @@
 import type { Trip, TripStop } from "@/shared/types/trip";
+import type {
+  DayPlan,
+  DayPlanStep,
+} from "@/shared/services/recommendation/DayPlanGeneratorService";
 import { generateUUID } from "@/shared/utils/uuid";
 import { formatTripDateRange } from "@/shared/utils/date";
 
@@ -146,6 +150,133 @@ export function reorderStops(
     ...trip,
     stops: result,
     updatedAt: new Date().toISOString(),
+  };
+}
+
+/** Mirror the plan generator's real-stop predicate without importing the
+ *  generator (which would pull it into the shared trip-store chunk). */
+export function isRealPlanStop(step: DayPlanStep): boolean {
+  const destination = step.destination;
+  if (
+    step.type !== "destination" ||
+    !destination?.id ||
+    destination.role === "hub" ||
+    destination.kind === "city"
+  ) {
+    return false;
+  }
+  return step.durationMinutes > 0;
+}
+
+function addIsoDays(dateStr: string, days: number): string {
+  const date = new Date(`${dateStr}T00:00:00Z`);
+  date.setUTCDate(date.getUTCDate() + days);
+  return date.toISOString().slice(0, 10);
+}
+
+/**
+ * KAI-535: add a generated plan's real stops to a trip while preserving the
+ * plan's calendar schedule (date, arrival/departure times). Existing stops
+ * with the same destination only receive missing schedule fields; the trip
+ * receives canonical dates when it has none yet.
+ */
+export function addGeneratedPlanToTrip(
+  trip: Trip,
+  plan: DayPlan,
+): { trip: Trip; addedCount: number } {
+  let addedCount = 0;
+  const stops = [...trip.stops];
+  const seenDestinations = new Set<string>();
+  const isWithinExistingTripRange = (date: string | undefined) => {
+    if (!date || !trip.startDate) return true;
+    if (!trip.endDate) return date >= trip.startDate;
+    return date >= trip.startDate && date <= trip.endDate;
+  };
+
+  for (const step of plan.steps.filter(isRealPlanStop)) {
+    const destination = step.destination;
+    if (!destination || seenDestinations.has(destination.id)) continue;
+    seenDestinations.add(destination.id);
+    const computedDate = plan.travelDate
+      ? addIsoDays(plan.travelDate, (step.day ?? 1) - 1)
+      : undefined;
+    // Never write a stop date outside a trip that already owns a date range.
+    const date = isWithinExistingTripRange(computedDate)
+      ? computedDate
+      : undefined;
+    const schedule = {
+      ...(date ? { date } : {}),
+      arrivalTime: step.startTime,
+      departureTime: step.endTime,
+    };
+    const existingIndex = stops.findIndex(
+      (stop) =>
+        stop.type === "destination" && stop.destinationId === destination.id,
+    );
+    if (existingIndex >= 0) {
+      const existing = stops[existingIndex];
+      // Do not mix a plan time slot with an already different stop date.
+      if (existing.date && schedule.date && existing.date !== schedule.date) {
+        continue;
+      }
+      stops[existingIndex] = {
+        ...existing,
+        date: existing.date ?? schedule.date,
+        arrivalTime: existing.arrivalTime ?? schedule.arrivalTime,
+        departureTime: existing.departureTime ?? schedule.departureTime,
+      };
+      continue;
+    }
+    stops.push({
+      id: generateUUID(),
+      type: "destination",
+      destinationId: destination.id,
+      name: destination.name,
+      ...schedule,
+    });
+    addedCount++;
+  }
+
+  const planDays = Math.max(1, plan.dayCount ?? 1);
+  const stopDates = stops.flatMap((stop) => (stop.date ? [stop.date] : []));
+  const planEnd = plan.travelDate
+    ? addIsoDays(plan.travelDate, Math.max(0, planDays - 1))
+    : undefined;
+  const startCandidates = [
+    trip.startDate,
+    plan.travelDate,
+    ...stopDates,
+  ].filter((date): date is string => Boolean(date));
+  const startDate =
+    trip.startDate ??
+    (startCandidates.length > 0
+      ? startCandidates.reduce((earliest, date) =>
+          date < earliest ? date : earliest,
+        )
+      : undefined);
+  const derivedEndFromStart = startDate
+    ? addIsoDays(startDate, Math.max(0, planDays - 1))
+    : undefined;
+  const endCandidates = [
+    trip.endDate,
+    planEnd,
+    derivedEndFromStart,
+    ...stopDates,
+  ].filter((date): date is string => Boolean(date));
+  const endDate =
+    endCandidates.length > 0
+      ? endCandidates.reduce((latest, date) => (date > latest ? date : latest))
+      : undefined;
+
+  return {
+    trip: {
+      ...trip,
+      ...(startDate ? { startDate } : {}),
+      ...(endDate ? { endDate } : {}),
+      stops,
+      updatedAt: new Date().toISOString(),
+    },
+    addedCount,
   };
 }
 

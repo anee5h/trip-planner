@@ -97,13 +97,13 @@ describe("DayPlanGeneratorService", () => {
     ).toBe(true);
   });
 
-  it("does not add admission context fields to legacy plans", () => {
+  it("keeps the travel date but not admission context fields on legacy plans", () => {
     const plan = generateDayPlan(mockDestPrimary, {
       travelDate: "2026-11-14",
       admissionSelection: { adultCount: 2, childCount: 1 },
     });
 
-    expect(plan).not.toHaveProperty("travelDate");
+    expect(plan.travelDate).toBe("2026-11-14");
     expect(plan).not.toHaveProperty("admissionSelection");
   });
 
