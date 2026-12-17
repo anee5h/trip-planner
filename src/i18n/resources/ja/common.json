@@ -1348,6 +1348,7 @@
     "plan": "出発駅からプランを作成"
   },
   "trips": {
+    "planEstimate": "保存したプランの目安：{{range}}（概算・確定額ではありません）",
     "exportCalendar": "カレンダーに出力",
     "addToGoogleCalendar": "Googleカレンダーに追加",
     "downloadIcs": ".icsファイルをダウンロード",

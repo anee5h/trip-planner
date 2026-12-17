@@ -127,6 +127,22 @@ function pointerDown(element: Element) {
 }
 
 describe("ItineraryPlanner stop interactions", () => {
+  it("shows saved arrival and departure times on stops", () => {
+    renderPlanner({
+      ...baseTrip,
+      stops: [
+        {
+          ...baseTrip.stops[0],
+          arrivalTime: "09:00",
+          departureTime: "10:30",
+        },
+      ],
+    });
+    expect(host.querySelector('[data-testid="stop-time"]')?.textContent).toBe(
+      "09:00–10:30",
+    );
+  });
+
   it("links canonical stops and leaves custom note-only stops unlinked", () => {
     renderPlanner();
 

@@ -1348,6 +1348,7 @@
     "plan": "Plan from your station"
   },
   "trips": {
+    "planEstimate": "Saved plan estimate: {{range}} · estimated, not a quoted price",
     "exportCalendar": "Export to calendar",
     "addToGoogleCalendar": "Add to Google Calendar",
     "downloadIcs": "Download .ics file",

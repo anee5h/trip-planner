@@ -21,6 +21,8 @@ import TripShareDialog from "./components/TripShareDialog";
 import { useTranslation } from "react-i18next";
 import { formatTripDateRange } from "@/shared/utils/date";
 import { getCanonicalTripDateRange } from "@/shared/services/trips/CalendarService";
+import { getItineraryGroups } from "@/shared/services/trips/ItineraryGroupService";
+import { formatLocalizedJPYRange } from "@/shared/services/budget/BudgetService";
 import TripDatesEditor from "./components/TripDatesEditor";
 import ModalDialog from "@/shared/components/ui/ModalDialog";
 import { useCatalogue } from "@/shared/hooks/useCatalogue";
@@ -59,6 +61,11 @@ export default function TripDetails({
     () => getDatedRainPlanStops(trip.stops, cataloguePlaces),
     [cataloguePlaces, trip.stops],
   );
+  const savedPlanEstimate = useMemo(() => {
+    const groups = getItineraryGroups(trip.id);
+    return groups.find((group) => group.type === "generated_plan" && group.plan)
+      ?.plan?.totalBudgetRange;
+  }, [trip.id]);
   const [journal, setJournal] = useState(trip.journalNotes || "");
   const [isEditingTitle, setIsEditingTitle] = useState(false);
   const [titleInput, setTitleInput] = useState(trip.title);
@@ -418,6 +425,16 @@ export default function TripDetails({
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-3 lg:gap-8">
         {/* Planner Left Area */}
         <div className="order-1 space-y-6 lg:col-span-2">
+          {savedPlanEstimate && (
+            <p
+              data-testid="trip-saved-plan-estimate"
+              className="rounded-xl border border-emerald-100 bg-emerald-50/70 px-3 py-2 text-xs font-semibold text-emerald-900 dark:border-emerald-900/50 dark:bg-emerald-950/30 dark:text-emerald-200"
+            >
+              {t("trips.planEstimate", {
+                range: formatLocalizedJPYRange(savedPlanEstimate, locale),
+              })}
+            </p>
+          )}
           <ItineraryPlanner
             trip={trip}
             onAddStop={onAddStop}

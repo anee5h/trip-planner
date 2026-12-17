@@ -797,9 +797,9 @@ export function generateDayPlan(
   );
 
   const rawPlan: DayPlan = {
-    ...(options?.travelDate && (dayCount > 1 || hasTicketOptions)
-      ? { travelDate: options.travelDate }
-      : {}),
+    // KAI-535: keep the selected date even for single-day legacy plans so
+    // saving a generated plan can preserve its calendar schedule.
+    ...(options?.travelDate ? { travelDate: options.travelDate } : {}),
     ...(hasTicketOptions
       ? { admissionSelection: options?.admissionSelection }
       : {}),

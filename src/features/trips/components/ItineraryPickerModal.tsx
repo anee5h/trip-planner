@@ -7,6 +7,7 @@ import { createPortal } from "react-dom";
 import { useNavigate } from "react-router-dom";
 import { useTripStore } from "@/shared/hooks/useTripStore";
 import {
+  addGeneratedPlanToTrip,
   addStopToTrip,
   buildSmartTripTitle,
 } from "@/shared/services/trips/TripService";
@@ -102,7 +103,6 @@ export function ItineraryPickerModal({
       if (payload.type === "generated_plan") {
         const plan = payload.plan;
         const destSteps = plan.steps.filter(isRealDestinationStop);
-        let addedCount = 0;
         const uniqueDests: Destination[] = [];
         const seenIds = new Set<string>();
 
@@ -113,21 +113,18 @@ export function ItineraryPickerModal({
           }
         });
 
-        uniqueDests.forEach((dest) => {
-          const isDup = currentTrip.stops.some(
-            (s) => s.destinationId === dest.id,
-          );
-          if (!isDup) {
-            currentTrip = addStopToTrip(currentTrip, {
-              name: dest.name,
-              type: "destination",
-              destinationId: dest.id,
-            });
-            addedCount++;
-          }
+        const saved = addGeneratedPlanToTrip(targetTrip, plan);
+        const addedCount = saved.addedCount;
+        currentTrip = saved.trip;
+        updateTrip(targetTrip.id, {
+          stops: currentTrip.stops,
+          ...(!targetTrip.startDate && currentTrip.startDate
+            ? { startDate: currentTrip.startDate }
+            : {}),
+          ...(!targetTrip.endDate && currentTrip.endDate
+            ? { endDate: currentTrip.endDate }
+            : {}),
         });
-
-        updateTrip(targetTrip.id, { stops: currentTrip.stops });
 
         const groupToSave: ItineraryGroup = {
           id: plan.id,
@@ -286,15 +283,15 @@ export function ItineraryPickerModal({
           }
         });
 
-        uniqueDests.forEach((dest) => {
-          currentTrip = addStopToTrip(currentTrip, {
-            name: dest.name,
-            type: "destination",
-            destinationId: dest.id,
-          });
+        const saved = addGeneratedPlanToTrip(created, payload.plan);
+        currentTrip = saved.trip;
+        updateTrip(created.id, {
+          stops: currentTrip.stops,
+          ...(currentTrip.startDate
+            ? { startDate: currentTrip.startDate }
+            : {}),
+          ...(currentTrip.endDate ? { endDate: currentTrip.endDate } : {}),
         });
-
-        updateTrip(created.id, { stops: currentTrip.stops });
         saveItineraryGroup(created.id, {
           id: payload.plan.id,
           type: "generated_plan",
