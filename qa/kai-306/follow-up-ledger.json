@@ -55179,6 +55179,69 @@
           ]
         }
       ]
+    },
+    {
+      "id": "suzuka-inspection-notice",
+      "sequence": 33,
+      "date": "2026-12-17",
+      "title": "Add a dated Suzuka Circuit Park closure notice",
+      "baseCommit": "3a171249c00ce9e3c6f1cad327fdd91f43ecd6ad",
+      "pr": {
+        "label": "PR #769",
+        "status": "Open",
+        "url": "https://github.com/anee5h/trip-planner/pull/769"
+      },
+      "reason": "Keep the bilingual closure summary with the reviewed hours and expire it after the final inspection date in Japan.",
+      "validation": {
+        "automated": [
+          "Generated catalogue sync passed. Notice tests cover both locales and expiry in Japan."
+        ],
+        "manual": [
+          "Compared both date ranges with the existing KAI-528 hours. Native Japanese review pending."
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.suzukacircuit.jp/park/fee/",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "afdc1025fc839a09b6f250cb04a937aed9d78c8e400fc3aa49398d76b159c454",
+      "afterCanonicalSha256": "64cc80ef19650a7e4addefb7e2fcf414dc6ba385523450b5fe4a7089e25ba8af",
+      "records": [
+        {
+          "id": "suzuka-circuit-park",
+          "changes": [
+            {
+              "path": ["openingHoursMetadata", "closureNotice"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "validThrough": "2027-01-29",
+                "en": {
+                  "summary": "Closed Jan 12–21 and 26–29, 2027",
+                  "detail": "Closed for inspection. Hours vary by date."
+                },
+                "ja": {
+                  "summary": "2027年1月12〜21日・26〜29日は休園",
+                  "detail": "施設点検のため休園します。営業時間は日によって異なります。"
+                }
+              },
+              "beforeParentKeys": ["verifiedAt", "sourceUrl"],
+              "afterParentKeys": ["verifiedAt", "sourceUrl", "closureNotice"]
+            },
+            {
+              "path": ["editorial", "changeSummary"],
+              "beforePresent": true,
+              "before": "KAI-528: added Suzuka Circuit Park in Suzuka City with official date-varying park entry and Park Passport pricing kept separate, monthly review for the current calendar, 2026–27 closure and hours details, paid parking and rail/bus access, and a licensed Wikimedia Commons image of the park main gate.",
+              "afterPresent": true,
+              "after": "KAI-528: added Suzuka Circuit Park in Suzuka City with official date-varying park entry and Park Passport pricing kept separate, monthly review for the current calendar, 2026–27 closure and hours details, paid parking and rail/bus access, and a licensed Wikimedia Commons image of the park main gate. Added a bilingual inspection notice from the reviewed opening hours, valid through the final closure date."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

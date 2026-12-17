@@ -32,6 +32,21 @@ describe("decision-critical destination restrictions", () => {
     ).toBe(false);
   });
 
+  it("keeps mandatory bus guidance separate from unrelated ticket rules", () => {
+    const destination = {
+      notes: "A ticket is required. Buses run daily.",
+    } as Destination;
+    expect(getDecisionCriticalRestrictions(destination)).toEqual([]);
+    expect(
+      getDecisionCriticalRestrictions({
+        ...destination,
+        notes: "Shuttle buses are mandatory. Buy tickets online.",
+      }),
+    ).toEqual([
+      { kind: "required_transfer", detail: "Shuttle buses are mandatory" },
+    ]);
+  });
+
   it("does not create a warning for ordinary unrestricted destinations", () => {
     const destination = {
       id: "ordinary-park",

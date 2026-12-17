@@ -857,6 +857,12 @@ export interface Destination {
     sourceUrl?: string;
     lastAdmission?: string;
     closedDays?: string;
+    /** One-off closure using the hours source and verification date. Expires in JST. */
+    closureNotice?: {
+      validThrough: string;
+      en: { summary: string; detail: string };
+      ja: { summary: string; detail: string };
+    };
     monthlySchedule?: readonly {
       month: number;
       opensAt: string;
