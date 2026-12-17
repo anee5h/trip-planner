@@ -147,7 +147,8 @@ export function formatOriginLocation(
   }
 
   if (locale === "ja") {
-    const stationName = jaName || "現在地";
+    const stationName =
+      jaName || (stationPart === "Current location" ? "現在地" : stationPart);
     const prefectureName = prefPart
       ? PREFECTURE_SHORT_JA[prefPart] ||
         formatPrefecture(prefPart, "ja").replace(/(県|府|都)$/, "")
@@ -170,7 +171,7 @@ export function getLocalizedStationLabel(
   locale: AppLocale,
 ): string {
   if (!origin || !origin.trim()) {
-    return locale === "ja" ? "現在地" : "your origin";
+    return locale === "ja" ? "出発地" : "your origin";
   }
   const parts = formatOriginLocation(origin, locale);
   if (locale === "ja") {
@@ -195,7 +196,7 @@ export function getLocalizedStationNameOnly(
   rawName: string | undefined | null,
   locale: AppLocale,
 ): string {
-  if (!rawName) return locale === "ja" ? "現在地" : "your origin";
+  if (!rawName) return locale === "ja" ? "出発地" : "your origin";
   const parentheticalMatch = rawName.match(
     /^(.*?)\s*\(([^()]*[\u3040-\u30ff\u3400-\u9fff][^()]*)\)$/u,
   );
@@ -209,7 +210,7 @@ export function getLocalizedStationNameOnly(
     return locale === "ja" ? known.ja : known.en;
   }
   if (locale === "ja") {
-    return /[\u3040-\u30ff\u3400-\u9fff]/.test(rawName) ? rawName : "現在地";
+    return rawName === "Current location" ? "現在地" : rawName;
   }
   return rawName;
 }

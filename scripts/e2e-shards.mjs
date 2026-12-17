@@ -28,6 +28,7 @@ const E2E_DIR = path.join(ROOT, "e2e");
  *  matters: never put the two heaviest specs in one bin. */
 const WEIGHTS = {
   "kai-89-data-safety": 389,
+  "kai-537-postal-origin": 10,
   "kai-89-score-surfaces": 196,
   "kai-68-seo": 155,
   "kai-307-destination-release-smoke": 136,
@@ -85,6 +86,7 @@ const WEIGHTS = {
 const BINS = {
   1: [
     "kai-89-data-safety",
+    "kai-537-postal-origin",
     "kai-332-analytics-consent",
     "kai-339-mobile-ui",
     "kai-382-383-sign-in",
