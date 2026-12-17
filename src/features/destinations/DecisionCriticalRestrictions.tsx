@@ -1,4 +1,6 @@
-import { AlertTriangle } from "lucide-react";
+import { useTranslation } from "react-i18next";
+import { AlertTriangle, ArrowUpRight, ChevronDown } from "lucide-react";
+import { getJapanDateIso } from "@/shared/utils/season";
 import type { Destination } from "@/shared/types/destination";
 
 type RestrictionKind =
@@ -23,7 +25,7 @@ function combinedOperationalText(destination: Destination): string {
     destination.content?.ja?.notes,
   ]
     .filter((value): value is string => Boolean(value))
-    .join(" ");
+    .join(". ");
 }
 
 function reservationIsExplicitlyNotRequired(value: string): boolean {
@@ -87,7 +89,12 @@ export function getDecisionCriticalRestrictions(
   ) {
     restrictions.push({
       kind: "seasonal_closure",
-      detail: destination.notes ?? text,
+      detail:
+        (locale === "ja"
+          ? (destination.content?.ja?.notes ?? destination.notesJa)
+          : undefined) ??
+        destination.notes ??
+        text,
     });
   }
 
@@ -97,19 +104,45 @@ export function getDecisionCriticalRestrictions(
   ) {
     restrictions.push({
       kind: "private_car_access",
-      detail: destination.reservation ?? text,
+      detail: localizedReservation ?? text,
     });
   }
 
-  if (
-    /(shuttle|bus|taxi|transfer)/i.test(lower) &&
-    /required|mandatory/i.test(lower)
-  ) {
+  // A ticket requirement and a bus in separate sentences do not imply a transfer.
+  const transfer = text
+    .split(/[.!?。]/)
+    .find(
+      (sentence) =>
+        /\b(shuttles?|bus(es)?|taxis?|transfers?)\b/i.test(sentence) &&
+        /\b(required|mandatory)\b/i.test(sentence) &&
+        !/\b(not|none) required\b/i.test(sentence),
+    );
+  const japaneseTransfer =
+    locale === "ja"
+      ? [
+          destination.content?.ja?.reservation,
+          destination.reservationJa,
+          destination.content?.ja?.notes,
+          destination.notesJa,
+          destination.content?.ja?.parking,
+          destination.parkingJa,
+          destination.content?.ja?.openingHours,
+          destination.openingHoursJa,
+        ]
+          .flatMap((value) => value?.split(/[。！？]/) ?? [])
+          .find((sentence) =>
+            /(?:乗り換え|乗換え?|乗り継ぎ|(?:バス|タクシー)(?:の利用|に乗ること)?)(?:が|は)?(?:必須|必要(?:です|となります|$))/.test(
+              sentence,
+            ),
+          )
+      : undefined;
+  if (transfer || japaneseTransfer) {
     restrictions.push({
       kind: "required_transfer",
-      detail: /private\s+cars?\s+banned/i.test(lower)
-        ? "A mandatory shuttle/bus transfer is required; private cars are banned."
-        : (destination.reservation ?? text),
+      detail:
+        locale === "ja"
+          ? (japaneseTransfer?.trim() ?? "")
+          : (transfer?.trim() ?? ""),
     });
   }
 
@@ -140,48 +173,90 @@ export function DecisionCriticalRestrictionNotice({
   destination: Destination;
   locale: "en" | "ja";
 }) {
+  const { t } = useTranslation();
   const restrictions = getDecisionCriticalRestrictions(destination, locale);
-  if (restrictions.length === 0) return null;
+  if (!restrictions.length) return null;
 
+  const labels =
+    locale === "ja"
+      ? {
+          seasonal_closure: "季節閉鎖",
+          private_car_access: "自家用車の制限",
+          required_transfer: "乗り換え必須",
+          reservation_required: "予約・許可の確認",
+        }
+      : {
+          seasonal_closure: "Seasonal closure",
+          private_car_access: "Private-car access",
+          required_transfer: "Required transfer",
+          reservation_required: "Reservation/permit",
+        };
+  const hours = destination.openingHoursMetadata;
+  const notice = hours?.closureNotice;
+  const closure =
+    notice &&
+    hours.verifiedAt &&
+    hours.sourceUrl?.startsWith("https://") &&
+    getJapanDateIso() <= notice.validThrough &&
+    restrictions.some(({ kind }) => kind === "seasonal_closure")
+      ? notice[locale]
+      : undefined;
+  const summary = restrictions
+    .map(({ kind }) =>
+      kind === "seasonal_closure" && closure ? closure.summary : labels[kind],
+    )
+    .join(" · ");
+  const source = destination.openingHoursMetadata?.sourceUrl;
   return (
     <aside
       aria-label={
         locale === "ja" ? "重要なアクセス情報" : "Important access information"
       }
-      className="mb-3 rounded-xl border border-amber-300/60 bg-amber-50/95 px-3 py-2.5 text-amber-950 shadow-sm"
+      className="mx-auto w-full max-w-6xl px-4"
     >
-      <div className="flex items-start gap-2">
-        <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-700" />
-        <div className="min-w-0">
-          <p className="text-xs font-bold uppercase tracking-wide text-amber-800">
-            {locale === "ja" ? "計画前に確認" : "Check before planning"}
-          </p>
-          <ul className="mt-1 space-y-1 text-sm">
-            {restrictions.map((restriction) => (
-              <li key={restriction.kind}>
-                <strong>
-                  {locale === "ja"
-                    ? restriction.kind === "seasonal_closure"
-                      ? "季節閉鎖"
-                      : restriction.kind === "private_car_access"
-                        ? "自家用車の制限"
-                        : restriction.kind === "required_transfer"
-                          ? "乗り換え必須"
-                          : "予約・許可の確認"
-                    : restriction.kind === "seasonal_closure"
-                      ? "Seasonal closure"
-                      : restriction.kind === "private_car_access"
-                        ? "Private-car access"
-                        : restriction.kind === "required_transfer"
-                          ? "Required transfer"
-                          : "Reservation/permit"}
-                  : {restriction.detail}
-                </strong>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </div>
+      <details className="group border-y border-border text-foreground">
+        <summary className="flex min-h-13 cursor-pointer list-none items-center gap-2.5 py-3 text-[15px] font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:text-base [&::-webkit-details-marker]:hidden">
+          <AlertTriangle
+            aria-hidden="true"
+            className="size-[18px] shrink-0 text-amber-700 dark:text-amber-400"
+          />
+          <span className="min-w-0 [overflow-wrap:anywhere]">{summary}</span>
+          <ChevronDown
+            aria-hidden="true"
+            className="size-4 shrink-0 text-muted-foreground group-open:rotate-180"
+          />
+        </summary>
+        <ul className="max-w-prose space-y-2 pb-4 pl-7 text-sm leading-relaxed text-muted-foreground [overflow-wrap:anywhere]">
+          {restrictions.map(({ kind, detail }) => (
+            <li key={kind}>
+              {closure && kind === "seasonal_closure" ? (
+                <>
+                  {closure.detail}{" "}
+                  {source?.startsWith("https://") && (
+                    <a
+                      className="mt-1 flex w-fit items-center gap-1 font-medium text-emerald-700 underline-offset-4 hover:underline sm:ml-2 sm:mt-0 sm:inline-flex dark:text-emerald-400"
+                      href={source}
+                    >
+                      {t("destination.restrictions.official")}
+                      <ArrowUpRight
+                        aria-hidden="true"
+                        className="size-4 shrink-0"
+                      />
+                    </a>
+                  )}
+                </>
+              ) : (
+                <>
+                  <strong>{labels[kind]}: </strong>
+                  {kind === "required_transfer" && !detail
+                    ? t("destination.restrictions.transfer")
+                    : detail}
+                </>
+              )}
+            </li>
+          ))}
+        </ul>
+      </details>
     </aside>
   );
 }

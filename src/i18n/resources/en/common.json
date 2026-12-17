@@ -995,6 +995,10 @@
       "seasonal": "Typical conditions for {{month}}",
       "mixed": "Origin forecast for {{day}} · typical conditions for {{month}}"
     },
+    "restrictions": {
+      "transfer": "Check the official access guide for the required transfer.",
+      "official": "Official hours and tickets"
+    },
     "tabs": {
       "openPlan": "View day plan",
       "estimate": "Trip estimate for {{count}}",

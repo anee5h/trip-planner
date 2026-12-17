@@ -279423,7 +279423,18 @@
     "openingHoursJa": "営業時間と休園日は日付により異なるため公式パークカレンダーを確認してください。2026年12月は毎日営業で平日10:00〜16:30、多くの土日祝10:00〜17:00。2027年1月は1日〜11日営業（10日は9:30〜17:00、それ以外は10:00〜17:00）、12日〜21日と26日〜29日は施設点検のため休業、22日〜25日と30日〜31日は営業。2027年2月は毎日営業で平日10:00〜16:30、土日10:00〜17:00。悪天候や点検でアトラクションが運休する場合があります。公式の営業案内を確認してください。",
     "openingHoursMetadata": {
       "verifiedAt": "2026-12-17",
-      "sourceUrl": "https://www.suzukacircuit.jp/park/fee/"
+      "sourceUrl": "https://www.suzukacircuit.jp/park/fee/",
+      "closureNotice": {
+        "validThrough": "2027-01-29",
+        "en": {
+          "summary": "Closed Jan 12–21 and 26–29, 2027",
+          "detail": "Closed for inspection. Hours vary by date."
+        },
+        "ja": {
+          "summary": "2027年1月12〜21日・26〜29日は休園",
+          "detail": "施設点検のため休園します。営業時間は日によって異なります。"
+        }
+      }
     },
     "content": {
       "en": {
@@ -279607,7 +279618,7 @@
       "reviewedBy": "Meguruto editorial",
       "checkedAt": "2026-12-17",
       "freshness": "current",
-      "changeSummary": "KAI-528: added Suzuka Circuit Park in Suzuka City with official date-varying park entry and Park Passport pricing kept separate, monthly review for the current calendar, 2026–27 closure and hours details, paid parking and rail/bus access, and a licensed Wikimedia Commons image of the park main gate.",
+      "changeSummary": "KAI-528: added Suzuka Circuit Park in Suzuka City with official date-varying park entry and Park Passport pricing kept separate, monthly review for the current calendar, 2026–27 closure and hours details, paid parking and rail/bus access, and a licensed Wikimedia Commons image of the park main gate. Added a bilingual inspection notice from the reviewed opening hours, valid through the final closure date.",
       "sources": [
         {
           "type": "official",

@@ -55181,11 +55181,74 @@
       ]
     },
     {
-      "id": "kai-530-hiroshima",
+      "id": "suzuka-inspection-notice",
       "sequence": 33,
       "date": "2026-12-17",
-      "title": "KAI-530 add Onomichi, Kure and Takehara places",
+      "title": "Add a dated Suzuka Circuit Park closure notice",
       "baseCommit": "3a171249c00ce9e3c6f1cad327fdd91f43ecd6ad",
+      "pr": {
+        "label": "PR #769",
+        "status": "Open",
+        "url": "https://github.com/anee5h/trip-planner/pull/769"
+      },
+      "reason": "Keep the bilingual closure summary with the reviewed hours and expire it after the final inspection date in Japan.",
+      "validation": {
+        "automated": [
+          "Generated catalogue sync passed. Notice tests cover both locales and expiry in Japan."
+        ],
+        "manual": [
+          "Compared both date ranges with the existing KAI-528 hours. Native Japanese review pending."
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.suzukacircuit.jp/park/fee/",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "afdc1025fc839a09b6f250cb04a937aed9d78c8e400fc3aa49398d76b159c454",
+      "afterCanonicalSha256": "64cc80ef19650a7e4addefb7e2fcf414dc6ba385523450b5fe4a7089e25ba8af",
+      "records": [
+        {
+          "id": "suzuka-circuit-park",
+          "changes": [
+            {
+              "path": ["openingHoursMetadata", "closureNotice"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "validThrough": "2027-01-29",
+                "en": {
+                  "summary": "Closed Jan 12–21 and 26–29, 2027",
+                  "detail": "Closed for inspection. Hours vary by date."
+                },
+                "ja": {
+                  "summary": "2027年1月12〜21日・26〜29日は休園",
+                  "detail": "施設点検のため休園します。営業時間は日によって異なります。"
+                }
+              },
+              "beforeParentKeys": ["verifiedAt", "sourceUrl"],
+              "afterParentKeys": ["verifiedAt", "sourceUrl", "closureNotice"]
+            },
+            {
+              "path": ["editorial", "changeSummary"],
+              "beforePresent": true,
+              "before": "KAI-528: added Suzuka Circuit Park in Suzuka City with official date-varying park entry and Park Passport pricing kept separate, monthly review for the current calendar, 2026–27 closure and hours details, paid parking and rail/bus access, and a licensed Wikimedia Commons image of the park main gate.",
+              "afterPresent": true,
+              "after": "KAI-528: added Suzuka Circuit Park in Suzuka City with official date-varying park entry and Park Passport pricing kept separate, monthly review for the current calendar, 2026–27 closure and hours details, paid parking and rail/bus access, and a licensed Wikimedia Commons image of the park main gate. Added a bilingual inspection notice from the reviewed opening hours, valid through the final closure date."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kai-530-hiroshima",
+      "sequence": 34,
+      "date": "2026-12-17",
+      "title": "KAI-530 add Onomichi, Kure and Takehara places",
+      "baseCommit": "c924300afc6c465cfa9cace0ba220f616a8b971b",
       "pr": {
         "label": "KAI-530",
         "status": "Local work",
@@ -55198,7 +55261,8 @@
           "KAI-89 structured-template audit, reviewed comfort dispositions for the joined clusters and destination-model derivation/validation passed; no new catalogue warning fingerprints were introduced and the warning baseline was left unchanged (check:catalog-warnings: no new warning instances; 492 accepted-debt warnings; baseline unchanged).",
           "Updated hardcoded catalogue counts and localization coverage tests to 1,231 records (1,227 eligible; 1,068 destinations) and regenerated the legacy golden baseline for 1,231 destinations / 114,483 cases; KAI-530 Hiroshima Vitest coverage passed (9/9) and the updated count/search/localization/corridor tests passed (80/80).",
           "Extended the KAI-307 guest release smoke loop for all six additions with KAI-530 ticket prefixes; E2E shard manifest check passed with weight 130 to 136.",
-          "validate-places (1,231 checked, 0 errors, 35 existing warnings), validate-destination-details (1,231 checked, 0 errors), check:kai-89-structured-templates, check:destination-models, validate:images:changed (6/6 URLs verified), Playwright KAI-530 guest release smoke (12/12), affected sparse-hub/detail specs (40/40) and full npm run verify (18/18) passed; npm run audit:kai-306 passed with 33 ledger entries."
+          "validate-places (1,231 checked, 0 errors, 35 existing warnings), validate-destination-details (1,231 checked, 0 errors), check:kai-89-structured-templates, check:destination-models, validate:images:changed (6/6 URLs verified), Playwright KAI-530 guest release smoke (12/12), affected sparse-hub/detail specs (40/40) and full npm run verify (18/18) passed; npm run audit:kai-306 passed with 33 ledger entries.",
+          "Branch merged main c924300a (PR #769 Suzuka notice) after PR #769/#770; KAI-530 ledger entry renumbered to 34 and hashes/records regenerated against main."
         ],
         "manual": [
           "Reviewed official operator, municipal, tourism, JB Honshi, GSI and Wikimedia Commons sources on 2026-12-17 for identity, hours, closures, ordinary adult admission or open-area scope, access and image licences; kept exhibition-dependent Onomichi museum pricing (planned exhibition ¥310; special exhibitions priced separately), optional paid facilities/workshops at the open temple and heritage district, product-range cycling rental pricing, segment-only Onomichi–Mukaishima ferry fare, and the December 2026 ropeway inspection suspension and ferry/terminal year-end caveats explicit. The Onomichi-side rental terminal is recorded at the current official Onomichi Station Front address while retaining the former Onomichi Port terminal name as a search alias; no existing Kure/Takehara hub IDs existed, so the museums and district remain standalone without creating duplicate city hubs.",
@@ -55206,8 +55270,8 @@
         ]
       },
       "kind": "catalogue-maintenance",
-      "beforeCanonicalSha256": "afdc1025fc839a09b6f250cb04a937aed9d78c8e400fc3aa49398d76b159c454",
-      "afterCanonicalSha256": "3fa94f222c2327e201ac38ac8e0add3a299a0d8ec6aa80c914430f0fe5bc8f16",
+      "beforeCanonicalSha256": "64cc80ef19650a7e4addefb7e2fcf414dc6ba385523450b5fe4a7089e25ba8af",
+      "afterCanonicalSha256": "9dd98aab979dfcd3c003c3e869d9e0c0e619c178a02f58e5c8defd5633a7244d",
       "sources": [
         {
           "url": "https://commons.wikimedia.org/wiki/File:Innoshima_Bridge_from_Innoshima_Bridge_Memorial_Park.jpg",

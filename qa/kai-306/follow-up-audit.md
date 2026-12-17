@@ -2487,12 +2487,26 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Changed paths: `(whole destination record)`.
 
-## 33. KAI-530 add Onomichi, Kure and Takehara places
+## 33. Add a dated Suzuka Circuit Park closure notice
+
+- Date: 2026-12-17.
+- Reason: Keep the bilingual closure summary with the reviewed hours and expire it after the final inspection date in Japan.
+- Related PR: [PR #769](https://github.com/anee5h/trip-planner/pull/769) (Open).
+- Canonical SHA-256: `afdc1025fc83` → `64cc80ef1965`.
+- Revert: no.
+
+- Source (2026-12-17): [https://www.suzukacircuit.jp/park/fee/](https://www.suzukacircuit.jp/park/fee/).
+
+### suzuka-circuit-park
+
+- Changed paths: `openingHoursMetadata.closureNotice`, `editorial.changeSummary`.
+
+## 34. KAI-530 add Onomichi, Kure and Takehara places
 
 - Date: 2026-12-17.
 - Reason: Add the six Hiroshima candidates (Senkoji Temple Onomichi and Onomichi City Museum of Art in Onomichi City; a named Onomichi Port/Onomichi Station Front Shimanami cycling segment using the rental terminal; Yamato Museum and JMSDF Kure Museum in Kure City; and Takehara Townscape Preservation District in Takehara City), repair and feature valid same-municipality sights under the existing Onomichi City hub, keep Kure/Takehara/cycling segment records scoped without fabricating new city hubs or duplicate Shimanami routes, preserve existing IDs/URLs/content and broad park records, and repair same-prefecture nearby links in the Hiroshima cluster while removing stale cross-prefecture template nearby links.
 - Related PR: KAI-530 (Local work).
-- Canonical SHA-256: `afdc1025fc83` → `3fa94f222c23`.
+- Canonical SHA-256: `64cc80ef1965` → `9dd98aab979d`.
 - Revert: no.
 
 - Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Innoshima_Bridge_from_Innoshima_Bridge_Memorial_Park.jpg](https://commons.wikimedia.org/wiki/File:Innoshima_Bridge_from_Innoshima_Bridge_Memorial_Park.jpg).
