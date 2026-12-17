@@ -63,7 +63,16 @@
       "sortOrder": 21
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": [
+      "ise-city",
+      "ise-grand-shrine",
+      "toba-aquarium",
+      "mikimoto-pearl-island",
+      "yokoyama-observatory-ago-bay",
+      "shima-spain-village"
+    ]
+  },
   "content": {
     "en": {
       "name": "Ise-Shima National Park",

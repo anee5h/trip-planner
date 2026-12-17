@@ -1025,6 +1025,48 @@ for (const [ticket, id, name, description] of [
     "Tamozawa Imperial Villa Memorial Park",
     /preserved former imperial villa and garden in Nikko/,
   ],
+  [
+    "KAI-528",
+    "toba-aquarium",
+    "Toba Aquarium",
+    /large family aquarium in Toba City/,
+  ],
+  [
+    "KAI-528",
+    "mikimoto-pearl-island",
+    "Mikimoto Pearl Island",
+    /pearl-themed island attraction in Toba Bay/,
+  ],
+  [
+    "KAI-528",
+    "yokoyama-observatory-ago-bay",
+    "Yokoyama Observatory Ago Bay",
+    /free hilltop observation complex above Ago Bay/,
+  ],
+  [
+    "KAI-528",
+    "shima-spain-village",
+    "Shima Spain Village",
+    /Spanish-themed family resort theme park in Shima City/,
+  ],
+  [
+    "KAI-528",
+    "iga-ryu-ninja-museum",
+    "Iga-ryu Ninja Museum",
+    /ninja museum inside Ueno Park in Iga City/,
+  ],
+  [
+    "KAI-528",
+    "suzuka-circuit-park",
+    "Suzuka Circuit Park",
+    /motorsport-themed family park inside the Suzuka Circuit complex/,
+  ],
+  [
+    "KAI-528",
+    "akame-48-waterfalls-walking-route",
+    "Akame 48 Waterfalls walking route",
+    /roughly 3.3-kilometre walking route through the Taki River gorge/,
+  ],
 ] as const) {
   test(
     ticket + " guest can find " + name + " and add/save it",

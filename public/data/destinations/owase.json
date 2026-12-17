@@ -66,7 +66,9 @@
     "Explo-the sea-washed cliffs of O-numa"
   ],
   "collections": [],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": ["kumano-kodo", "kumano-city"]
+  },
   "imageMetadata": {
     "source": "Wikimedia Commons / Wikipedia",
     "license": "CC-BY-SA / Public Domain",

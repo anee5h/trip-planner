@@ -64,7 +64,13 @@
       "sortOrder": 69
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": [
+      "iga-ryu-ninja-museum",
+      "muro-akame-aoyama",
+      "akame-48-waterfalls-walking-route"
+    ]
+  },
   "content": {
     "en": {
       "name": "Iga Ueno Castle",

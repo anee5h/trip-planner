@@ -1,0 +1,418 @@
+{
+  "id": "akame-48-waterfalls-walking-route",
+  "name": "Akame 48 Waterfalls walking route",
+  "nameJa": "赤目四十八滝",
+  "aliases": [
+    "赤目四十八滝",
+    "あかめしじゅうはちたき",
+    "Akame 48 Waterfalls",
+    "Akame 48 Waterfalls walking route",
+    "Akame Shijuhachi Falls",
+    "赤目四十八滝渓谷",
+    "赤目渓谷"
+  ],
+  "prefecture": "Mie",
+  "region": "Kansai",
+  "kind": "waterfall",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Mie:nabari",
+  "coordinates": {
+    "lat": 34.56583,
+    "lng": 136.078857
+  },
+  "categories": ["Hiking", "Waterfalls", "Nature", "Scenery", "Walking"],
+  "tags": [
+    "Akame 48 Waterfalls",
+    "赤目四十八滝",
+    "Akame",
+    "赤目",
+    "Nabari",
+    "名張",
+    "Mie",
+    "三重",
+    "Waterfall",
+    "滝",
+    "Hiking",
+    "ハイキング",
+    "Valley Walk",
+    "渓谷散歩",
+    "Muro-Akame-Aoyama",
+    "室生赤目青山",
+    "Giant Salamander",
+    "オオサンショウウオ"
+  ],
+  "description": "A roughly 3.3-kilometre walking route through the Taki River gorge in Nabari City, linking 23 named waterfalls and pools including the Akame Five Falls, with a paid valley preservation fee and separate Akame Falls Aquarium entry.",
+  "highlights": [
+    "Walk the valley promenade linking 23 named waterfalls and pools, including the Akame Five Falls",
+    "Full round trip takes about 3 hours; paths are slippery after rain and can be icy in winter",
+    "Valley preservation fee includes Akame Falls Aquarium; parking is free and separate from the nearby Muro-Akame-Aoyama Quasi-National Park area record"
+  ],
+  "notes": "Akame 48 Waterfalls is a valley walking route in Akame-cho, Nabari City, distinct from the broader Muro-Akame-Aoyama Quasi-National Park area record. The official About page describes a roughly 3.3-kilometre loop promenade along the Taki River with 23 named waterfalls including pools, and says seeing all of the falls takes about 3 hours round trip. Distances and one-way walking times from the official introduction include Fudo Falls 230 m/about 5 minutes, Senju Falls 800 m/about 20 minutes, Nunobiki Falls 900 m/about 22 minutes, Niai Falls 2,600 m/about 70 minutes and Biwa Falls 2,870 m/about 80 minutes; the route has stairs, steep sections, narrow paths and a bio-toilet near Senju Falls about 15 minutes from the entrance. The valley preservation fee (渓谷保全料), which includes Akame Falls Aquarium admission, is ¥1,000 for adults and ¥500 for elementary/junior high school children, with group discounts (10% for 30+, 20% for 100+); parking is free (about 250 spaces), while ninja training, eco tours, guided walks and coin lockers (¥1,000 per item at Akame Nature History Museum) are separate. Hours are 08:30–17:00 from the second Friday of March to November 30 and 09:00–16:30 from December 1 to the second Wednesday of March; January 1–2 are 09:00–15:00. The valley is closed December 28–31 and every Thursday from January to the second Thursday of March (the official year-end notice lists January 7–March 11, 2027 Thursdays closed and February 11 open); Akame Nature History Museum is closed December 28–January 2 and reopens January 3. Seasonal light-up events after dark are date-limited (2026: October 31–November 30 17:00–20:00; December 5, 2026–January 24, 2027 weekends/holidays 17:00–19:30, plus December 21–25; light-up closed December 28–January 2) and the valley has no lights outside those areas. The path is slippery, especially in rain or early morning; snow and frozen sections require simple crampons, and visitors should bring water, rain gear and carry out all rubbish. The official access page says Kintetsu Akameguchi Station is served by a Mie Kotsu bus to Akame Falls about 10 minutes (timetable posted for 2026-04-01–2026-11-30); no ordinary bus fare is published on the reviewed official pages.",
+  "notesJa": "赤目四十八滝は三重県名張市赤目町の滝川渓谷にある約3.3kmの回遊遊歩道で、室生赤目青山国定公園全体のレコードとは別の歩行ルートとして扱います。公式「赤目四十八滝とは」では、桜・新緑・紅葉の渓谷を滝壺を含め23瀑が見られる約3.3kmの遊歩道と案内し、すべてを楽しんでも往復3時間程度としています。公式紹介の距離と片道時間は、不動滝230m・約5分、千手滝800m・約20分、布曳滝900m・約22分、荷担滝2,600m・約70分、琵琶滝2,870m・約80分で、階段や急坡、狭い道があり、入口から約15分の千手滝付近にバイオトイレがあります。渓谷保全料（赤目滝水族館入場料込み）は大人1,000円、小人（小学生・中学生）500円で、30名以上1割引・100名以上2割引の団体割引があります。駐車場は無料（約250台）、忍者修行体験・エコツアー・ガイドツアー、赤目自然歴史博物館のコインロッカー（1点1,000円）などは別です。営業時間は3月第二金曜〜11月30日が8:30〜17:00、12月1日〜3月第二水曜が9:00〜16:30、1月1日〜2日は9:00〜15:00です。12月28日〜31日と1月〜3月第二木曜までの毎週木曜が休業で、2027年は1月7日〜3月11日の木曜が定休、2月11日は営業と案内されています。赤目自然歴史博物館は12月28日〜1月2日休館、1月3日再開です。夜間のライトアップは期間限定で（2026年は10月31日〜11月30日17:00〜20:00、12月5日〜2027年1月24日の土日祝17:00〜19:30、12月21日〜25日も開催、12月28日〜1月2日はライトアップ休止）、渓谷内に外灯はなくライトアップ時間中はライトアップエリアまでの入場となります。遊歩道は雨や早朝に特に滑りやすく、積雪・凍結時は簡易アイゼンが必要です。水分・雨具を用意し、ゴミはすべて持ち帰りましょう。公式アクセスでは近鉄赤目口駅から三重交通バスで赤目滝まで約10分（2026年4月1日〜11月30日の時刻表掲載）とされ、確認した公式ページには普通バスの運賃記載がありません。",
+  "parking": "Free parking around Akame Gorge (about 250 cars); the official FAQ says parking has become entirely free. Coin lockers are at Akame Nature History Museum (¥1,000 per item); there is no coin locker at the gorge entrance or Akame Falls Aquarium.",
+  "parkingJa": "赤目渓谷周辺の駐車場は全面無料（約250台）。公式FAQで無料化が案内されています。コインロッカーは赤目自然歴史博物館にあり1点1,000円。渓谷入口や赤目滝水族館にはありません。",
+  "openingHours": "Summer season (second Friday of March–November 30) 08:30–17:00; winter season (December 1–second Wednesday of March) 09:00–16:30; January 1–2 09:00–15:00. Closed December 28–31 and Thursdays from January to the second Thursday of March (2027 notice: January 7–March 11 Thursdays closed, February 11 open). Akame Nature History Museum is closed December 28–January 2. Date-limited light-up evenings have separate posted hours and only the lit area is open; check official notices.",
+  "openingHoursJa": "夏季（3月第二金曜〜11月30日）8:30〜17:00、冬季（12月1日〜3月第二水曜）9:00〜16:30、1月1日〜2日9:00〜15:00。12月28日〜31日と1月〜3月第二木曜までの毎週木曜が休業（2027年は1月7日〜3月11日の木曜が定休、2月11日は営業）。赤目自然歴史博物館は12月28日〜1月2日休館。期間限定のライトアップ夜間営業は別時間で、ライトアップエリアのみ入場可能。公式のお知らせを確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.akame48taki.com/about/"
+  },
+  "content": {
+    "en": {
+      "name": "Akame 48 Waterfalls walking route",
+      "description": "A roughly 3.3-kilometre walking route through the Taki River gorge in Nabari City, linking 23 named waterfalls and pools including the Akame Five Falls, with a paid valley preservation fee and separate Akame Falls Aquarium entry.",
+      "highlights": [
+        "Walk the valley promenade linking 23 named waterfalls and pools, including the Akame Five Falls",
+        "Full round trip takes about 3 hours; paths are slippery after rain and can be icy in winter",
+        "Valley preservation fee includes Akame Falls Aquarium; parking is free and separate from the nearby Muro-Akame-Aoyama Quasi-National Park area record"
+      ],
+      "notes": "Akame 48 Waterfalls is a valley walking route in Akame-cho, Nabari City, distinct from the broader Muro-Akame-Aoyama Quasi-National Park area record. The official About page describes a roughly 3.3-kilometre loop promenade along the Taki River with 23 named waterfalls including pools, and says seeing all of the falls takes about 3 hours round trip. Distances and one-way walking times from the official introduction include Fudo Falls 230 m/about 5 minutes, Senju Falls 800 m/about 20 minutes, Nunobiki Falls 900 m/about 22 minutes, Niai Falls 2,600 m/about 70 minutes and Biwa Falls 2,870 m/about 80 minutes; the route has stairs, steep sections, narrow paths and a bio-toilet near Senju Falls about 15 minutes from the entrance. The valley preservation fee (渓谷保全料), which includes Akame Falls Aquarium admission, is ¥1,000 for adults and ¥500 for elementary/junior high school children, with group discounts (10% for 30+, 20% for 100+); parking is free (about 250 spaces), while ninja training, eco tours, guided walks and coin lockers (¥1,000 per item at Akame Nature History Museum) are separate. Hours are 08:30–17:00 from the second Friday of March to November 30 and 09:00–16:30 from December 1 to the second Wednesday of March; January 1–2 are 09:00–15:00. The valley is closed December 28–31 and every Thursday from January to the second Thursday of March (the official year-end notice lists January 7–March 11, 2027 Thursdays closed and February 11 open); Akame Nature History Museum is closed December 28–January 2 and reopens January 3. Seasonal light-up events after dark are date-limited (2026: October 31–November 30 17:00–20:00; December 5, 2026–January 24, 2027 weekends/holidays 17:00–19:30, plus December 21–25; light-up closed December 28–January 2) and the valley has no lights outside those areas. The path is slippery, especially in rain or early morning; snow and frozen sections require simple crampons, and visitors should bring water, rain gear and carry out all rubbish. The official access page says Kintetsu Akameguchi Station is served by a Mie Kotsu bus to Akame Falls about 10 minutes (timetable posted for 2026-04-01–2026-11-30); no ordinary bus fare is published on the reviewed official pages.",
+      "parking": "Free parking around Akame Gorge (about 250 cars); the official FAQ says parking has become entirely free. Coin lockers are at Akame Nature History Museum (¥1,000 per item); there is no coin locker at the gorge entrance or Akame Falls Aquarium.",
+      "openingHours": "Summer season (second Friday of March–November 30) 08:30–17:00; winter season (December 1–second Wednesday of March) 09:00–16:30; January 1–2 09:00–15:00. Closed December 28–31 and Thursdays from January to the second Thursday of March (2027 notice: January 7–March 11 Thursdays closed, February 11 open). Akame Nature History Museum is closed December 28–January 2. Date-limited light-up evenings have separate posted hours and only the lit area is open; check official notices."
+    },
+    "ja": {
+      "name": "赤目四十八滝",
+      "description": "三重県名張市赤目町の滝川渓谷を歩く約3.3kmの遊歩道。赤目五瀑を含む23の名のある滝と滝壺を結び、渓谷保全料（赤目滝水族館入場込）と無料駐車場があります。",
+      "highlights": [
+        "赤目五瀑を含む23の滝と滝壺を結ぶ渓谷遊歩道",
+        "全行程の往復は約3時間。雨の後は滑りやすく、冬は凍結に注意",
+        "渓谷保全料に赤目滝水族館入場が含まれ、駐車場は無料。室生赤目青山国定公園のエリアレコードとは別の歩行ルート"
+      ],
+      "notes": "赤目四十八滝は三重県名張市赤目町の滝川渓谷にある約3.3kmの回遊遊歩道で、室生赤目青山国定公園全体のレコードとは別の歩行ルートとして扱います。公式「赤目四十八滝とは」では、桜・新緑・紅葉の渓谷を滝壺を含め23瀑が見られる約3.3kmの遊歩道と案内し、すべてを楽しんでも往復3時間程度としています。公式紹介の距離と片道時間は、不動滝230m・約5分、千手滝800m・約20分、布曳滝900m・約22分、荷担滝2,600m・約70分、琵琶滝2,870m・約80分で、階段や急坡、狭い道があり、入口から約15分の千手滝付近にバイオトイレがあります。渓谷保全料（赤目滝水族館入場料込み）は大人1,000円、小人（小学生・中学生）500円で、30名以上1割引・100名以上2割引の団体割引があります。駐車場は無料（約250台）、忍者修行体験・エコツアー・ガイドツアー、赤目自然歴史博物館のコインロッカー（1点1,000円）などは別です。営業時間は3月第二金曜〜11月30日が8:30〜17:00、12月1日〜3月第二水曜が9:00〜16:30、1月1日〜2日は9:00〜15:00です。12月28日〜31日と1月〜3月第二木曜までの毎週木曜が休業で、2027年は1月7日〜3月11日の木曜が定休、2月11日は営業と案内されています。赤目自然歴史博物館は12月28日〜1月2日休館、1月3日再開です。夜間のライトアップは期間限定で（2026年は10月31日〜11月30日17:00〜20:00、12月5日〜2027年1月24日の土日祝17:00〜19:30、12月21日〜25日も開催、12月28日〜1月2日はライトアップ休止）、渓谷内に外灯はなくライトアップ時間中はライトアップエリアまでの入場となります。遊歩道は雨や早朝に特に滑りやすく、積雪・凍結時は簡易アイゼンが必要です。水分・雨具を用意し、ゴミはすべて持ち帰りましょう。公式アクセスでは近鉄赤目口駅から三重交通バスで赤目滝まで約10分（2026年4月1日〜11月30日の時刻表掲載）とされ、確認した公式ページには普通バスの運賃記載がありません。",
+      "parking": "赤目渓谷周辺の駐車場は全面無料（約250台）。公式FAQで無料化が案内されています。コインロッカーは赤目自然歴史博物館にあり1点1,000円。渓谷入口や赤目滝水族館にはありません。",
+      "openingHours": "夏季（3月第二金曜〜11月30日）8:30〜17:00、冬季（12月1日〜3月第二水曜）9:00〜16:30、1月1日〜2日9:00〜15:00。12月28日〜31日と1月〜3月第二木曜までの毎週木曜が休業（2027年は1月7日〜3月11日の木曜が定休、2月11日は営業）。赤目自然歴史博物館は12月28日〜1月2日休館。期間限定のライトアップ夜間営業は別時間で、ライトアップエリアのみ入場可能。公式のお知らせを確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.akame48taki.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Akame_48_Waterfalls-Senjutaki.jpg/1280px-Akame_48_Waterfalls-Senjutaki.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Akame_48_Waterfalls-Senjutaki.jpg/1280px-Akame_48_Waterfalls-Senjutaki.jpg",
+  "heroImageSubject": {
+    "en": "Senju Falls on the Akame 48 Waterfalls walking route",
+    "ja": "赤目四十八滝の千手滝"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "KENPEI, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akame_48_Waterfalls-Senjutaki.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 3,
+    "max": 4
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Official About page says the full route round trip takes about 3 hours; 3–4 hours with stops for waterfalls and photos."
+  },
+  "walkingMin": 200,
+  "walkingIntensity": "high",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Valley promenade of about 3.3 km with steep sections, stairs and slippery surfaces; full round trip takes roughly 3 hours on foot."
+  },
+  "indoorPercent": 0,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 3,
+    "walkingIntensity": 5
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Open mountain gorge walk with no valley lighting; shade from trees helps in summer, but rain, snow, ice and high humidity make the trail slippery and physically demanding."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.9,
+    "couple": 8.7,
+    "summer": 8.2,
+    "winter": 6.8,
+    "rain": 4.9,
+    "food": 5.8,
+    "photography": 9.3,
+    "relaxation": 8.9,
+    "value": 9.4,
+    "uniqueness": 8.8,
+    "family": 7.2,
+    "nature": 9.6,
+    "walkability": 8.7
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.8,
+    "summer": 8.2,
+    "autumn": 9.3,
+    "winter": 6.8
+  },
+  "bestMonths": [4, 5, 6, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Fresh green and autumn foliage are the scenic peaks; summer is green but humid and rainy, and winter is cold with icy paths, Thursday closures and limited daylight."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "reasonCode": "optional_paid_experiences_only",
+    "cost": {
+      "kind": "bounded",
+      "min": 1000,
+      "max": 1000
+    },
+    "scope": "general_entry",
+    "basis": "Official Akame 48 Waterfalls About page lists the valley preservation fee (渓谷保全料), which includes Akame Falls Aquarium admission, at ¥1,000 ordinary adult and ¥500 elementary/junior high school child, with 10% group discount for 30+ and 20% for 100+. Parking is free (about 250 spaces), while ninja training, eco tours, guided walks, coin lockers (¥1,000 per item at Akame Nature History Museum) and other experiences are separate. The fee covers the walking route and Akame Falls Aquarium; Akame Nature History Museum has its own year-end closures.",
+    "sourceUrls": [
+      "https://www.akame48taki.com/about/",
+      "https://www.akame48taki.com/faq-contact/",
+      "https://www.akame48taki.com/access/",
+      "https://www.akame48taki.com/9883/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Official access page lists Kintetsu Osaka Line Akameguchi Station, then a Mie Kotsu bus from the station to Akame Falls taking about 10 minutes (timetable posted for April 1–November 30, 2026), with free parking for about 250 cars; by car it is about 2 hours from Osaka, 2.5 hours from Nagoya and 10 minutes from Akameguchi Station. The reviewed official pages do not publish a numeric ordinary bus fare, so local transport cost is unavailable rather than estimated. Walking only is allowed inside the gorge."
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "muro-akame-aoyama",
+      "iga-ueno-castle",
+      "iga-ryu-ninja-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-528: added the Akame 48 Waterfalls walking route in Nabari City as a distinct valley trail from the existing Muro-Akame-Aoyama Quasi-National Park area record, with official route length/hours, verified adult valley preservation fee including Akame Falls Aquarium, free parking, seasonal/Thursday/year-end closures, weather and light-up caveats, and a licensed Wikimedia Commons image of Senju Falls.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.akame48taki.com/",
+        "title": "Akame 48 Waterfalls official website",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.akame48taki.com/about/",
+        "title": "Akame 48 Waterfalls: about, hours, fees and light-up",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.akame48taki.com/access/",
+        "title": "Akame 48 Waterfalls: access and parking",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.akame48taki.com/faq-contact/",
+        "title": "Akame 48 Waterfalls: FAQ",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.akame48taki.com/about/manner/",
+        "title": "Akame 48 Waterfalls: visitor guidance and weather cautions",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.akame48taki.com/activity_post/%e8%b5%a4%e7%9b%ae%e5%9b%9b%e5%8d%81%e5%85%ab%e6%bb%9d%e3%81%94%e7%b4%b9%e4%bb%8b/",
+        "title": "Akame 48 Waterfalls: waterfall distances and walking times",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.akame48taki.com/9883/",
+        "title": "Akame 48 Waterfalls: year-end operating notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%9B%AE%E5%9B%9B%E5%8D%81%E5%85%AB%E6%BB%9D",
+        "title": "Japanese Wikipedia: 赤目四十八滝",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Akame_48_Waterfalls-Senjutaki.jpg",
+        "title": "Wikimedia Commons: Akame 48 Waterfalls Senjutaki",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E5%90%8D%E5%BC%B5%E5%B8%82%E8%B5%A4%E7%9B%AE%E7%94%BA%E9%95%B7%E5%9D%82671-1",
+        "title": "GSI address search: 三重県名張市赤目町長坂671-1",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=34.56583&mlon=136.078857#map=17/34.56583/136.078857",
+        "title": "OpenStreetMap coordinates: 34.56583, 136.078857",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.akame48taki.com/about/",
+          "title": "Akame 48 Waterfalls: about the route",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.akame48taki.com/activity_post/%e8%b5%a4%e7%9b%ae%e5%9b%9b%e5%8d%81%e5%85%ab%e6%bb%9d%e3%81%94%e7%b4%b9%e4%bb%8b/",
+          "title": "Akame 48 Waterfalls: named waterfalls",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.akame48taki.com/about/",
+          "title": "Akame 48 Waterfalls: route, fees and hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.akame48taki.com/access/",
+          "title": "Akame 48 Waterfalls: access and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.akame48taki.com/faq-contact/",
+          "title": "Akame 48 Waterfalls: parking and visitor FAQ",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.akame48taki.com/about/manner/",
+          "title": "Akame 48 Waterfalls: weather and hiking cautions",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.akame48taki.com/activity_post/%e8%b5%a4%e7%9b%ae%e5%9b%9b%e5%8d%81%e5%85%ab%e6%bb%9d%e3%81%94%e7%b4%b9%e4%bb%8b/",
+          "title": "Akame 48 Waterfalls: waterfall distances",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.akame48taki.com/9883/",
+          "title": "Akame 48 Waterfalls: year-end notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%9B%AE%E5%9B%9B%E5%8D%81%E5%85%AB%E6%BB%9D",
+          "title": "Japanese Wikipedia: 赤目四十八滝",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.akame48taki.com/about/",
+          "title": "Akame 48 Waterfalls: operating hours and closures",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.akame48taki.com/9883/",
+          "title": "Akame 48 Waterfalls: year-end operating notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.akame48taki.com/about/",
+          "title": "Akame 48 Waterfalls: valley preservation fee",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.akame48taki.com/faq-contact/",
+          "title": "Akame 48 Waterfalls: free parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.akame48taki.com/access/",
+          "title": "Akame 48 Waterfalls: free parking",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E5%90%8D%E5%BC%B5%E5%B8%82%E8%B5%A4%E7%9B%AE%E7%94%BA%E9%95%B7%E5%9D%82671-1",
+          "title": "GSI address search: 三重県名張市赤目町長坂671-1",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=34.56583&mlon=136.078857#map=17/34.56583/136.078857",
+          "title": "OpenStreetMap coordinates: 34.56583, 136.078857",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.akame48taki.com/access/",
+          "title": "Akame 48 Waterfalls: train, bus and parking access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

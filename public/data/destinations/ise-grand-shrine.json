@@ -53,7 +53,12 @@
   "totalTripHours": 4,
   "relationships": {
     "featuredDestinationIds": [],
-    "nearbyDestinationIds": ["naha-city", "nago-city", "motobu-town"],
+    "nearbyDestinationIds": [
+      "ise-city",
+      "okage-yokocho-oharai-machi",
+      "meoto-iwa-wedded-rocks",
+      "ise-shima"
+    ],
     "parentDestinationId": "ise-city"
   },
   "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Naiku_04.jpg",

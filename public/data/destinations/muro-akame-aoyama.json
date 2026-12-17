@@ -59,7 +59,13 @@
       "sortOrder": 32
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": [
+      "akame-48-waterfalls-walking-route",
+      "iga-ueno-castle",
+      "iga-ryu-ninja-museum"
+    ]
+  },
   "content": {
     "en": {
       "name": "Muro-Akame-Aoyama Quasi-National Park",

@@ -64,7 +64,14 @@
       "sortOrder": 70
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": [
+      "ise-city",
+      "ise-grand-shrine",
+      "okage-yokocho-oharai-machi",
+      "iga-ueno-castle"
+    ]
+  },
   "content": {
     "en": {
       "name": "Matsusaka Castle",

@@ -67,7 +67,9 @@
     "See the 800-year-old Tsukidate pines"
   ],
   "collections": [],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": ["owase", "kumano-city"]
+  },
   "imageMetadata": {
     "source": "Wikimedia Commons / Wikipedia",
     "license": "CC-BY-SA / Public Domain",

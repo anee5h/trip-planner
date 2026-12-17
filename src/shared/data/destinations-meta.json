@@ -179,6 +179,22 @@
     }
   },
   {
+    "id": "akame-48-waterfalls-walking-route",
+    "name": "Akame 48 Waterfalls walking route",
+    "prefecture": "Mie",
+    "region": "Kansai",
+    "role": "standalone",
+    "kind": "waterfall",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "muro-akame-aoyama",
+        "iga-ueno-castle",
+        "iga-ryu-ninja-museum"
+      ]
+    }
+  },
+  {
     "id": "akan-mashu",
     "name": "Akan-Mashu National Park",
     "prefecture": "Hokkaido",
@@ -4288,6 +4304,22 @@
     }
   },
   {
+    "id": "iga-ryu-ninja-museum",
+    "name": "Iga-ryu Ninja Museum",
+    "prefecture": "Mie",
+    "region": "Kansai",
+    "role": "standalone",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "iga-ueno-castle",
+        "muro-akame-aoyama",
+        "akame-48-waterfalls-walking-route"
+      ]
+    }
+  },
+  {
     "id": "iga-ueno-castle",
     "name": "Iga Ueno Castle",
     "prefecture": "Mie",
@@ -4295,7 +4327,13 @@
     "role": "standalone",
     "kind": "castle",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "iga-ryu-ninja-museum",
+        "muro-akame-aoyama",
+        "akame-48-waterfalls-walking-route"
+      ]
+    }
   },
   {
     "id": "iizaka-onsen",
@@ -4546,7 +4584,21 @@
     "kind": "city",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": []
+      "featuredDestinationIds": [
+        "ise-grand-shrine",
+        "okage-yokocho-oharai-machi",
+        "meoto-iwa-wedded-rocks"
+      ],
+      "nearbyDestinationIds": [
+        "ise-grand-shrine",
+        "okage-yokocho-oharai-machi",
+        "meoto-iwa-wedded-rocks",
+        "ise-shima",
+        "toba-aquarium",
+        "mikimoto-pearl-island",
+        "yokoyama-observatory-ago-bay",
+        "shima-spain-village"
+      ]
     }
   },
   {
@@ -4559,7 +4611,12 @@
     "status": "published",
     "relationships": {
       "featuredDestinationIds": [],
-      "nearbyDestinationIds": ["naha-city", "nago-city", "motobu-town"],
+      "nearbyDestinationIds": [
+        "ise-city",
+        "okage-yokocho-oharai-machi",
+        "meoto-iwa-wedded-rocks",
+        "ise-shima"
+      ],
       "parentDestinationId": "ise-city"
     }
   },
@@ -4571,7 +4628,16 @@
     "role": "standalone",
     "kind": "nature",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "ise-city",
+        "ise-grand-shrine",
+        "toba-aquarium",
+        "mikimoto-pearl-island",
+        "yokoyama-observatory-ago-bay",
+        "shima-spain-village"
+      ]
+    }
   },
   {
     "id": "ishidake-observatory",
@@ -6699,7 +6765,9 @@
     "role": "standalone",
     "kind": "town",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": ["kumano-kodo", "owase"]
+    }
   },
   {
     "id": "kumano-hayatama-taisha-shingu",
@@ -6729,7 +6797,9 @@
     "role": "standalone",
     "kind": "nature",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": ["owase", "kumano-city"]
+    }
   },
   {
     "id": "kumano-kodo-koya-wakayama",
@@ -7640,7 +7710,14 @@
     "role": "standalone",
     "kind": "castle",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "ise-city",
+        "ise-grand-shrine",
+        "okage-yokocho-oharai-machi",
+        "iga-ueno-castle"
+      ]
+    }
   },
   {
     "id": "matsushima-bay",
@@ -7806,7 +7883,13 @@
     "kind": "rock_formation",
     "status": "published",
     "relationships": {
-      "parentDestinationId": "ise-city"
+      "parentDestinationId": "ise-city",
+      "nearbyDestinationIds": [
+        "ise-city",
+        "ise-grand-shrine",
+        "okage-yokocho-oharai-machi",
+        "ise-shima"
+      ]
     }
   },
   {
@@ -7872,6 +7955,18 @@
     "kind": "nature",
     "status": "published",
     "relationships": {}
+  },
+  {
+    "id": "mikimoto-pearl-island",
+    "name": "Mikimoto Pearl Island",
+    "prefecture": "Mie",
+    "region": "Kansai",
+    "role": "standalone",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": ["toba-aquarium", "ise-shima", "ise-city"]
+    }
   },
   {
     "id": "mikuni-port-fukui",
@@ -8607,7 +8702,13 @@
     "role": "standalone",
     "kind": "nature",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "akame-48-waterfalls-walking-route",
+        "iga-ueno-castle",
+        "iga-ryu-ninja-museum"
+      ]
+    }
   },
   {
     "id": "muroto-anan-kaigan",
@@ -8707,7 +8808,9 @@
     "role": "standalone",
     "kind": "park",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": ["suzuka-circuit-park", "suzuka"]
+    }
   },
   {
     "id": "nachi-falls-wakayama",
@@ -10277,7 +10380,13 @@
     "kind": "historic_town",
     "status": "published",
     "relationships": {
-      "parentDestinationId": "ise-city"
+      "parentDestinationId": "ise-city",
+      "nearbyDestinationIds": [
+        "ise-city",
+        "ise-grand-shrine",
+        "meoto-iwa-wedded-rocks",
+        "ise-shima"
+      ]
     }
   },
   {
@@ -10977,7 +11086,9 @@
     "role": "standalone",
     "kind": "town",
     "status": "verified",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": ["kumano-kodo", "kumano-city"]
+    }
   },
   {
     "id": "oze-national-park",
@@ -12218,6 +12329,23 @@
     "relationships": {}
   },
   {
+    "id": "shima-spain-village",
+    "name": "Shima Spain Village",
+    "prefecture": "Mie",
+    "region": "Kansai",
+    "role": "standalone",
+    "kind": "theme_park",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "yokoyama-observatory-ago-bay",
+        "ise-shima",
+        "toba-aquarium",
+        "mikimoto-pearl-island"
+      ]
+    }
+  },
+  {
     "id": "shimabara-castle",
     "name": "Shimabara Castle",
     "prefecture": "Nagasaki",
@@ -13017,7 +13145,21 @@
     "role": "standalone",
     "kind": "nature",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": ["suzuka-circuit-park", "nabana-no-sato"]
+    }
+  },
+  {
+    "id": "suzuka-circuit-park",
+    "name": "Suzuka Circuit Park",
+    "prefecture": "Mie",
+    "region": "Kansai",
+    "role": "standalone",
+    "kind": "theme_park",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": ["suzuka", "nabana-no-sato"]
+    }
   },
   {
     "id": "tachikawa-manga-park",
@@ -13745,6 +13887,18 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "osaka-city"
+    }
+  },
+  {
+    "id": "toba-aquarium",
+    "name": "Toba Aquarium",
+    "prefecture": "Mie",
+    "region": "Kansai",
+    "role": "standalone",
+    "kind": "aquarium",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": ["mikimoto-pearl-island", "ise-shima", "ise-city"]
     }
   },
   {
@@ -15500,6 +15654,23 @@
         "yokohama-city",
         "fujisawa-city",
         "kamakura-city"
+      ]
+    }
+  },
+  {
+    "id": "yokoyama-observatory-ago-bay",
+    "name": "Yokoyama Observatory Ago Bay",
+    "prefecture": "Mie",
+    "region": "Kansai",
+    "role": "standalone",
+    "kind": "viewpoint",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "shima-spain-village",
+        "ise-shima",
+        "toba-aquarium",
+        "mikimoto-pearl-island"
       ]
     }
   },

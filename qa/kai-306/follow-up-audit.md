@@ -2132,3 +2132,187 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### tamozawa-imperial-villa-memorial-park
 
 - Changed paths: `(whole destination record)`.
+
+## 31. KAI-528 add Mie places
+
+- Date: 2026-12-17.
+- Reason: Add the seven Mie candidates (Toba Aquarium and Mikimoto Pearl Island in Toba City; Yokoyama Observatory Ago Bay and Shima Spain Village in Shima City; Iga-ryu Ninja Museum in Iga City; Suzuka Circuit Park in Suzuka City; and the distinct Akame 48 Waterfalls walking route in Nabari City), repair and feature the existing same-municipality Ise sights under the existing Ise City hub, remove stale cross-prefecture nearby links from Ise Grand Shrine, add same-prefecture Mie nearby links across the Mie cluster while keeping the Ise-Shima, Suzuka and Muro-Akame-Aoyama quasi-national park records and area entries standalone/region-scoped without fabricating city hubs, and keep the Akame walking route distinct from the broader Muro-Akame-Aoyama Quasi-National Park area record.
+- Related PR: KAI-528 (Local work).
+- Canonical SHA-256: `c6acb6bc5e52` → `71217b43ef80`.
+- Revert: no.
+
+- Source (2026-12-17): [https://aquarium.co.jp/](https://aquarium.co.jp/).
+- Source (2026-12-17): [https://aquarium.co.jp/eigyo/](https://aquarium.co.jp/eigyo/).
+- Source (2026-12-17): [https://aquarium.co.jp/eigyo/kuruma/](https://aquarium.co.jp/eigyo/kuruma/).
+- Source (2026-12-17): [https://aquarium.co.jp/en/](https://aquarium.co.jp/en/).
+- Source (2026-12-17): [https://aquarium.co.jp/ryoukin/](https://aquarium.co.jp/ryoukin/).
+- Source (2026-12-17): [https://chubu.env.go.jp/nature/yokoyama/](https://chubu.env.go.jp/nature/yokoyama/).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Ago_Bay_and_Takami_Mountains.jpg](https://commons.wikimedia.org/wiki/File:Ago_Bay_and_Takami_Mountains.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Akame48Taki_FudoTaki.jpg](https://commons.wikimedia.org/wiki/File:Akame48Taki_FudoTaki.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Akame_48_Waterfalls-Senjutaki.jpg](https://commons.wikimedia.org/wiki/File:Akame_48_Waterfalls-Senjutaki.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Iga_Ueno_Castle,_伊賀上野城_-_panoramio_(15).jpg](<https://commons.wikimedia.org/wiki/File:Iga_Ueno_Castle,_伊賀上野城_-_panoramio_(15).jpg>).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:La_Villa_Espa%C3%B1ola_de_Shima,_Parque_Espa%C3%B1a_-_Plaza_de_Mayor.jpg](https://commons.wikimedia.org/wiki/File:La_Villa_Espa%C3%B1ola_de_Shima,_Parque_Espa%C3%B1a_-_Plaza_de_Mayor.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Matsusaka_Castle,_Honmaru.jpg](https://commons.wikimedia.org/wiki/File:Matsusaka_Castle,_Honmaru.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Meoto_Iwa_(ise_Mie).JPG](<https://commons.wikimedia.org/wiki/File:Meoto_Iwa_(ise_Mie).JPG>).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Mikimoto_Pearl_Island_from_Toba_Auqarium.jpg](https://commons.wikimedia.org/wiki/File:Mikimoto_Pearl_Island_from_Toba_Auqarium.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Mount_Gozaisho_from_Mount_Amagoi_2009-10-11.jpg](https://commons.wikimedia.org/wiki/File:Mount_Gozaisho_from_Mount_Amagoi_2009-10-11.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Nabana_no_Sato_(Winter_Illumination),_Kuwana,_Mie,_Japan,_なばなの里,_三重,_三重県_-_panoramio.jpg](<https://commons.wikimedia.org/wiki/File:Nabana_no_Sato_(Winter_Illumination),_Kuwana,_Mie,_Japan,_なばなの里,_三重,_三重県_-_panoramio.jpg>).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Naiku_04.jpg](https://commons.wikimedia.org/wiki/File:Naiku_04.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Okage_yokocho_,_おかげ横丁_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:Okage_yokocho_,_おかげ横丁_-_panoramio.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:SUZUKA_CIRCUIT_MAIN_GATE.jpg](https://commons.wikimedia.org/wiki/File:SUZUKA_CIRCUIT_MAIN_GATE.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Sign,_Ninja_MUSEUM_of_Igaryu_-_Jun_28,_2014.jpg](https://commons.wikimedia.org/wiki/File:Sign,_Ninja_MUSEUM_of_Igaryu_-_Jun_28,_2014.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Toba_Aquarium_front_view_2019.jpg](https://commons.wikimedia.org/wiki/File:Toba_Aquarium_front_view_2019.jpg).
+- Source (2026-12-17): [https://commons.wikimedia.org/wiki/File:Yokoyama_Viewpoint_001.jpg](https://commons.wikimedia.org/wiki/File:Yokoyama_Viewpoint_001.jpg).
+- Source (2026-12-17): [https://en.wikipedia.org/wiki/Kumano,_Mie](https://en.wikipedia.org/wiki/Kumano,_Mie).
+- Source (2026-12-17): [https://en.wikipedia.org/wiki/Kumano_Kodō](https://en.wikipedia.org/wiki/Kumano_Kodō).
+- Source (2026-12-17): [https://en.wikipedia.org/wiki/Owase,_Mie](https://en.wikipedia.org/wiki/Owase,_Mie).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E3%83%9F%E3%82%AD%E3%83%A2%E3%83%88%E7%9C%9F%E7%8F%A0%E5%B3%B6](https://ja.wikipedia.org/wiki/%E3%83%9F%E3%82%AD%E3%83%A2%E3%83%88%E7%9C%9F%E7%8F%A0%E5%B3%B6).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%B3%80%E6%B5%81%E5%BF%8D%E8%80%85%E5%8D%9A%E7%89%A9%E9%A4%A8](https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%B3%80%E6%B5%81%E5%BF%8D%E8%80%85%E5%8D%9A%E7%89%A9%E9%A4%A8).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E5%BF%97%E6%91%A9%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3%E6%9D%91](https://ja.wikipedia.org/wiki/%E5%BF%97%E6%91%A9%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3%E6%9D%91).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E6%A8%AA%E5%B1%B1%E5%B1%95%E6%9C%9B%E5%8F%B0](https://ja.wikipedia.org/wiki/%E6%A8%AA%E5%B1%B1%E5%B1%95%E6%9C%9B%E5%8F%B0).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%9B%AE%E5%9B%9B%E5%8D%81%E5%85%AB%E6%BB%9D](https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%9B%AE%E5%9B%9B%E5%8D%81%E5%85%AB%E6%BB%9D).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E9%88%B4%E9%B9%BF%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%83%E3%83%88](https://ja.wikipedia.org/wiki/%E9%88%B4%E9%B9%BF%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%83%E3%83%88).
+- Source (2026-12-17): [https://ja.wikipedia.org/wiki/%E9%B3%A5%E7%BE%BD%E6%B0%B4%E6%97%8F%E9%A4%A8](https://ja.wikipedia.org/wiki/%E9%B3%A5%E7%BE%BD%E6%B0%B4%E6%97%8F%E9%A4%A8).
+- Source (2026-12-17): [https://jokaku.jp/business/great-castles/](https://jokaku.jp/business/great-castles/).
+- Source (2026-12-17): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E4%BC%8A%E8%B3%80%E5%B8%82%E4%B8%8A%E9%87%8E%E4%B8%B8%E4%B9%8B%E5%86%85117](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E4%BC%8A%E8%B3%80%E5%B8%82%E4%B8%8A%E9%87%8E%E4%B8%B8%E4%B9%8B%E5%86%85117).
+- Source (2026-12-17): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E5%90%8D%E5%BC%B5%E5%B8%82%E8%B5%A4%E7%9B%AE%E7%94%BA%E9%95%B7%E5%9D%82671-1](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E5%90%8D%E5%BC%B5%E5%B8%82%E8%B5%A4%E7%9B%AE%E7%94%BA%E9%95%B7%E5%9D%82671-1).
+- Source (2026-12-17): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E5%BF%97%E6%91%A9%E5%B8%82%E7%A3%AF%E9%83%A8%E7%94%BA%E5%9D%82%E5%B4%8E](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E5%BF%97%E6%91%A9%E5%B8%82%E7%A3%AF%E9%83%A8%E7%94%BA%E5%9D%82%E5%B4%8E).
+- Source (2026-12-17): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E9%88%B4%E9%B9%BF%E5%B8%82%E7%A8%B2%E7%94%9F%E7%94%BA7992](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E9%88%B4%E9%B9%BF%E5%B8%82%E7%A8%B2%E7%94%9F%E7%94%BA7992).
+- Source (2026-12-17): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E9%B3%A5%E7%BE%BD%E5%B8%82%E9%B3%A5%E7%BE%BD1-7-1](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E9%B3%A5%E7%BE%BD%E5%B8%82%E9%B3%A5%E7%BE%BD1-7-1).
+- Source (2026-12-17): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E9%B3%A5%E7%BE%BD%E5%B8%82%E9%B3%A5%E7%BE%BD3-3-6](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E9%B3%A5%E7%BE%BD%E5%B8%82%E9%B3%A5%E7%BE%BD3-3-6).
+- Source (2026-12-17): [https://okageyokocho.jp/](https://okageyokocho.jp/).
+- Source (2026-12-17): [https://www.akame48taki.com/](https://www.akame48taki.com/).
+- Source (2026-12-17): [https://www.akame48taki.com/9883/](https://www.akame48taki.com/9883/).
+- Source (2026-12-17): [https://www.akame48taki.com/about/](https://www.akame48taki.com/about/).
+- Source (2026-12-17): [https://www.akame48taki.com/about/manner/](https://www.akame48taki.com/about/manner/).
+- Source (2026-12-17): [https://www.akame48taki.com/access/](https://www.akame48taki.com/access/).
+- Source (2026-12-17): [https://www.akame48taki.com/activity_post/%e8%b5%a4%e7%9b%ae%e5%9b%9b%e5%8d%81%e5%85%ab%e6%bb%9d%e3%81%94%e7%b4%b9%e4%bb%8b/](https://www.akame48taki.com/activity_post/%e8%b5%a4%e7%9b%ae%e5%9b%9b%e5%8d%81%e5%85%ab%e6%bb%9d%e3%81%94%e7%b4%b9%e4%bb%8b/).
+- Source (2026-12-17): [https://www.akame48taki.com/faq-contact/](https://www.akame48taki.com/faq-contact/).
+- Source (2026-12-17): [https://www.city.ise.mie.jp/](https://www.city.ise.mie.jp/).
+- Source (2026-12-17): [https://www.city.matsusaka.mie.jp/](https://www.city.matsusaka.mie.jp/).
+- Source (2026-12-17): [https://www.env.go.jp/nature/nationalparks/about/quasi-national-park/](https://www.env.go.jp/nature/nationalparks/about/quasi-national-park/).
+- Source (2026-12-17): [https://www.env.go.jp/park/iseshima/index.html](https://www.env.go.jp/park/iseshima/index.html).
+- Source (2026-12-17): [https://www.env.go.jp/park/parks/index.html](https://www.env.go.jp/park/parks/index.html).
+- Source (2026-12-17): [https://www.iganinja.jp/](https://www.iganinja.jp/).
+- Source (2026-12-17): [https://www.iganinja.jp/?p=2501](https://www.iganinja.jp/?p=2501).
+- Source (2026-12-17): [https://www.iganinja.jp/about/experience/index.html](https://www.iganinja.jp/about/experience/index.html).
+- Source (2026-12-17): [https://www.iganinja.jp/about/index.html](https://www.iganinja.jp/about/index.html).
+- Source (2026-12-17): [https://www.iganinja.jp/about/museum/index.html](https://www.iganinja.jp/about/museum/index.html).
+- Source (2026-12-17): [https://www.iganinja.jp/access/index.html](https://www.iganinja.jp/access/index.html).
+- Source (2026-12-17): [https://www.iganinja.jp/faq/index.html](https://www.iganinja.jp/faq/index.html).
+- Source (2026-12-17): [https://www.igaueno-castle.jp/](https://www.igaueno-castle.jp/).
+- Source (2026-12-17): [https://www.isejingu.or.jp/](https://www.isejingu.or.jp/).
+- Source (2026-12-17): [https://www.isekanko.jp/spot/1283/](https://www.isekanko.jp/spot/1283/).
+- Source (2026-12-17): [https://www.iseshima-kanko.jp/spot/1249](https://www.iseshima-kanko.jp/spot/1249).
+- Source (2026-12-17): [https://www.kanko-shima.com/20018/](https://www.kanko-shima.com/20018/).
+- Source (2026-12-17): [https://www.kanko-shima.com/purpose/965/](https://www.kanko-shima.com/purpose/965/).
+- Source (2026-12-17): [https://www.kankomie.or.jp/special/nationalpark/index.html](https://www.kankomie.or.jp/special/nationalpark/index.html).
+- Source (2026-12-17): [https://www.kankomie.or.jp/spot/21774](https://www.kankomie.or.jp/spot/21774).
+- Source (2026-12-17): [https://www.mikimoto-pearl-island.jp/](https://www.mikimoto-pearl-island.jp/).
+- Source (2026-12-17): [https://www.mikimoto-pearl-island.jp/%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F](https://www.mikimoto-pearl-island.jp/%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F).
+- Source (2026-12-17): [https://www.mikimoto-pearl-island.jp/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9](https://www.mikimoto-pearl-island.jp/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9).
+- Source (2026-12-17): [https://www.mikimoto-pearl-island.jp/%E5%8D%9A%E7%89%A9%E9%A4%A8](https://www.mikimoto-pearl-island.jp/%E5%8D%9A%E7%89%A9%E9%A4%A8).
+- Source (2026-12-17): [https://www.mikimoto-pearl-island.jp/%E5%96%B6%E6%A5%AD%E6%A1%88%E5%86%85](https://www.mikimoto-pearl-island.jp/%E5%96%B6%E6%A5%AD%E6%A1%88%E5%86%85).
+- Source (2026-12-17): [https://www.mikimoto-pearl-island.jp/%E6%B5%B7%E5%A5%B3%E6%99%82%E9%96%93](https://www.mikimoto-pearl-island.jp/%E6%B5%B7%E5%A5%B3%E6%99%82%E9%96%93).
+- Source (2026-12-17): [https://www.mikimoto-pearl-island.jp/%E8%A8%98%E5%BF%B5%E9%A4%A8](https://www.mikimoto-pearl-island.jp/%E8%A8%98%E5%BF%B5%E9%A4%A8).
+- Source (2026-12-17): [https://www.nagashima-onsen.co.jp/nabana/](https://www.nagashima-onsen.co.jp/nabana/).
+- Source (2026-12-17): [https://www.nagashima-onsen.co.jp/nabana/info/fee.html](https://www.nagashima-onsen.co.jp/nabana/info/fee.html).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=34.3321095&mlon=136.7989806#map=17/34.3321095/136.7989806](https://www.openstreetmap.org/?mlat=34.3321095&mlon=136.7989806#map=17/34.3321095/136.7989806).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=34.361806&mlon=136.844278#map=17/34.361806/136.844278](https://www.openstreetmap.org/?mlat=34.361806&mlon=136.844278#map=17/34.361806/136.844278).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=34.483376&mlon=136.846786#map=17/34.483376/136.846786](https://www.openstreetmap.org/?mlat=34.483376&mlon=136.846786#map=17/34.483376/136.846786).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=34.483772&mlon=136.843826#map=17/34.483772/136.843826](https://www.openstreetmap.org/?mlat=34.483772&mlon=136.843826#map=17/34.483772/136.843826).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=34.56583&mlon=136.078857#map=17/34.56583/136.078857](https://www.openstreetmap.org/?mlat=34.56583&mlon=136.078857#map=17/34.56583/136.078857).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=34.771477&mlon=136.127136#map=17/34.771477/136.127136](https://www.openstreetmap.org/?mlat=34.771477&mlon=136.127136#map=17/34.771477/136.127136).
+- Source (2026-12-17): [https://www.openstreetmap.org/?mlat=34.842457&mlon=136.539703#map=17/34.842457/136.539703](https://www.openstreetmap.org/?mlat=34.842457&mlon=136.539703#map=17/34.842457/136.539703).
+- Source (2026-12-17): [https://www.parque-net.com/](https://www.parque-net.com/).
+- Source (2026-12-17): [https://www.parque-net.com/access/access_train.html](https://www.parque-net.com/access/access_train.html).
+- Source (2026-12-17): [https://www.parque-net.com/calendar/index.html](https://www.parque-net.com/calendar/index.html).
+- Source (2026-12-17): [https://www.parque-net.com/information/about.html](https://www.parque-net.com/information/about.html).
+- Source (2026-12-17): [https://www.parque-net.com/ticket/index.html](https://www.parque-net.com/ticket/index.html).
+- Source (2026-12-17): [https://www.parque-net.com/topics/detail.html?id=119](https://www.parque-net.com/topics/detail.html?id=119).
+- Source (2026-12-17): [https://www.parque-net.com/topics/detail.html?id=133](https://www.parque-net.com/topics/detail.html?id=133).
+- Source (2026-12-17): [https://www.suzukacircuit.jp/access_s/car/](https://www.suzukacircuit.jp/access_s/car/).
+- Source (2026-12-17): [https://www.suzukacircuit.jp/access_s/train_bus/](https://www.suzukacircuit.jp/access_s/train_bus/).
+- Source (2026-12-17): [https://www.suzukacircuit.jp/park/](https://www.suzukacircuit.jp/park/).
+- Source (2026-12-17): [https://www.suzukacircuit.jp/park/fee/](https://www.suzukacircuit.jp/park/fee/).
+- Source (2026-12-17): [https://www.suzukacircuit.jp/today/](https://www.suzukacircuit.jp/today/).
+
+### ise-city
+
+- Changed paths: `relationships.featuredDestinationIds`, `relationships.nearbyDestinationIds`.
+
+### ise-grand-shrine
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### okage-yokocho-oharai-machi
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### meoto-iwa-wedded-rocks
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### iga-ueno-castle
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### matsusaka-castle
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### ise-shima
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### suzuka
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### muro-akame-aoyama
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### nabana-no-sato
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### kumano-kodo
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### owase
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### kumano-city
+
+- Changed paths: `relationships.nearbyDestinationIds`.
+
+### toba-aquarium
+
+- Changed paths: `(whole destination record)`.
+
+### mikimoto-pearl-island
+
+- Changed paths: `(whole destination record)`.
+
+### yokoyama-observatory-ago-bay
+
+- Changed paths: `(whole destination record)`.
+
+### shima-spain-village
+
+- Changed paths: `(whole destination record)`.
+
+### iga-ryu-ninja-museum
+
+- Changed paths: `(whole destination record)`.
+
+### suzuka-circuit-park
+
+- Changed paths: `(whole destination record)`.
+
+### akame-48-waterfalls-walking-route
+
+- Changed paths: `(whole destination record)`.

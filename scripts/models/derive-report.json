@@ -1411,7 +1411,8 @@
       "tsuruga-red-brick-warehouse",
       "northern-culture-museum",
       "shukunegi-historic-district",
-      "utsunomiya-futaarayama-shrine"
+      "utsunomiya-futaarayama-shrine",
+      "toba-aquarium"
     ],
     "crowd-model-v1": [],
     "transport-access-v1": [
@@ -1949,8 +1950,8 @@
     "comfort:541e20f7bd6c",
     "comfort:074cd025871b",
     "comfort:2be75416ddba",
-    "comfort:1832c76e2596",
     "comfort:33ad413ebe7a",
+    "comfort:1832c76e2596",
     "comfort:06eb44964c79",
     "comfort:20c7254a9b75",
     "comfort:da1999751cb8",
@@ -1960,13 +1961,13 @@
     "comfort:3a8e699be686",
     "comfort:8d074d9cdc5d",
     "comfort:ad9e707b0c96",
-    "comfort:b8dd62e195da",
     "comfort:a627db49b646",
+    "comfort:b8dd62e195da",
     "comfort:e08a042bbee9"
   ],
   "historyNote": "Migration evidence from applies before the KAI-89 final correction pass was overwritten by a zero-change apply; preserved evidence starts at the first non-zero apply after this fix.",
   "lastApplied": {
-    "at": "2026-12-17T00:15",
+    "at": "2026-12-17T01:11",
     "changeCount": 1,
     "byModel": [
       [
@@ -1976,10 +1977,10 @@
     ],
     "sample": [
       {
-        "id": "utsunomiya-futaarayama-shrine",
+        "id": "toba-aquarium",
         "model": "comfort-model-v1",
         "action": "set",
-        "reason": "derived from indoorPercent=5, kind='shrine', walkingMin=45"
+        "reason": "derived from indoorPercent=85, kind='aquarium', walkingMin=90"
       }
     ]
   }

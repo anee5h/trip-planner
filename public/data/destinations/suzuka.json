@@ -59,7 +59,9 @@
       "sortOrder": 31
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": ["suzuka-circuit-park", "nabana-no-sato"]
+  },
   "content": {
     "en": {
       "name": "Suzuka Quasi-National Park",

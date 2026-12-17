@@ -1,0 +1,428 @@
+{
+  "id": "iga-ryu-ninja-museum",
+  "name": "Iga-ryu Ninja Museum",
+  "nameJa": "伊賀流忍者博物館",
+  "aliases": [
+    "伊賀流忍者博物館",
+    "いがりゅうにんじゃはくぶつかん",
+    "Iga-ryu Ninja Museum",
+    "Iga Ninja Museum",
+    "伊賀忍者博物館",
+    "Ninja Museum of Igaryu"
+  ],
+  "prefecture": "Mie",
+  "region": "Kansai",
+  "kind": "museum",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Mie:iga",
+  "coordinates": {
+    "lat": 34.771477,
+    "lng": 136.127136
+  },
+  "categories": ["Museum", "Family", "History", "Culture", "Experience"],
+  "tags": [
+    "Iga-ryu Ninja Museum",
+    "伊賀流忍者博物館",
+    "Ninja",
+    "忍者",
+    "Iga",
+    "伊賀",
+    "Mie",
+    "三重",
+    "Kara-kuri",
+    "からくり屋敷",
+    "Shuriken",
+    "手裏剣",
+    "Ninja Show",
+    "忍術実演ショー",
+    "Museum",
+    "博物館",
+    "Iga Ueno",
+    "伊賀上野"
+  ],
+  "description": "A ninja museum inside Ueno Park in Iga City with a kara-kuri trick house, ninja artifact exhibits and an optional ninja show and shuriken-throwing experience.",
+  "highlights": [
+    "Guided tour of the kara-kuri ninja house plus exhibits in the Ninja Experience Hall and Ninja Tradition Hall",
+    "Separate ninja demonstration show (¥600) and shuriken-throwing experience (¥300 for six throws) beside the museum",
+    "Indoor rainy-day stop beside Iga Ueno Castle in Ueno Park; strollers must be left at the entrance due to stairs"
+  ],
+  "notes": "The Iga-ryu Ninja Museum is located in Ueno Park (Iga Ueno Castle park) at Ueno Marunouchi 117, Iga City. The official site lists weekday hours 10:00–16:00 (last reception 15:30), weekends/holidays 10:00–16:30 (last reception 16:00), closed December 29–January 1, with temporary closures for exhibit changes and posted notices (including December 18, 2026). Admission for adults (high school and older) is ¥1,000, children aged 4 to junior high school ¥700, group (20+) adult ¥900, and disability discount adult ¥700/child ¥500. The ninja show is ¥600 extra (requires museum admission, no group rate, has non-performance days and takes place on an all-weather outdoor stage), and shuriken throwing is ¥300 for six throws (no museum admission required, may be suspended in bad weather). The museum has stairs and steps; strollers are stored at the entrance, a lift serves the basement ninja experience hall so wheelchair visitors can view the ninja house from the veranda, and there are no toilets or dining inside the museum (use Ueno Park facilities). Parking is paid at city lots around Ueno Park; the access page notes Iga Railway Uenoshi Station is immediately beside Ueno Park and the FAQ adds the park entrance to museum walk is about 5 minutes.",
+  "notesJa": "伊賀流忍者博物館は三重県伊賀市上野丸之内117、上野公園（伊賀上野城公園）内にあります。公式サイトでは、平日10:00〜16:00（最終受付15:30）、土日祝10:00〜16:30（最終受付16:00）、休館日は12月29日〜1月1日で、展示替えや臨時休館（2026年12月18日など）があると案内しています。入館料は大人（高校生以上）1,000円、小人（4歳〜中学生）700円、団体（20名以上）大人900円、障がい者割引は大人700円・小人500円です。忍術実演ショーは別途600円（入館が必要、団体割引なし、休演日あり、全天候型の屋外ステージ）、手裏剣打ち体験は6枚300円（入館料不要、荒天時は中止の場合あり）です。館内は段差や階段が多く、ベビーカーは入口の改札付近で預かり、車いす利用者は忍者屋敷を縁側から見学し、地下の忍術体験館へはエレベーターを利用できます。館内にトイレ・飲食はないため上野公園内の施設を利用します。駐車場は上野公園周辺の市営駐車場（有料）を利用します。公式アクセスページでは伊賀鉄道上野市駅が上野公園のすぐそばとされ、FAQでは上野公園入口から博物館まで徒歩約5分と案内しています。",
+  "parking": "No museum car park; use paid municipal parking around Ueno Park. The museum FAQ says the walk from Ueno Park entrance to the museum is about 5 minutes; strollers are stored at the entrance and there are no toilets inside the museum (use Ueno Park facilities).",
+  "parkingJa": "博物館専用の駐車場はなく、上野公園周辺の市営駐車場（有料）を利用します。博物館FAQでは上野公園入口から博物館まで徒歩約5分と案内しています。ベビーカーは入口で預かり、館内にトイレはないため上野公園内の施設を利用します。",
+  "openingHours": "Weekdays 10:00–16:00 (last reception 15:30); weekends and holidays 10:00–16:30 (last reception 16:00). Closed December 29–January 1 and subject to temporary closures for exhibit changes or posted notices (including December 18, 2026); check official news.",
+  "openingHoursJa": "平日10:00〜16:00（最終受付15:30）、土日祝10:00〜16:30（最終受付16:00）。12月29日〜1月1日休館のほか、展示替えや臨時休館があります（2026年12月18日など）。公式のお知らせを確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://www.iganinja.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Iga-ryu Ninja Museum",
+      "description": "A ninja museum inside Ueno Park in Iga City with a kara-kuri trick house, ninja artifact exhibits and an optional ninja show and shuriken-throwing experience.",
+      "highlights": [
+        "Guided tour of the kara-kuri ninja house plus exhibits in the Ninja Experience Hall and Ninja Tradition Hall",
+        "Separate ninja demonstration show (¥600) and shuriken-throwing experience (¥300 for six throws) beside the museum",
+        "Indoor rainy-day stop beside Iga Ueno Castle in Ueno Park; strollers must be left at the entrance due to stairs"
+      ],
+      "notes": "The Iga-ryu Ninja Museum is located in Ueno Park (Iga Ueno Castle park) at Ueno Marunouchi 117, Iga City. The official site lists weekday hours 10:00–16:00 (last reception 15:30), weekends/holidays 10:00–16:30 (last reception 16:00), closed December 29–January 1, with temporary closures for exhibit changes and posted notices (including December 18, 2026). Admission for adults (high school and older) is ¥1,000, children aged 4 to junior high school ¥700, group (20+) adult ¥900, and disability discount adult ¥700/child ¥500. The ninja show is ¥600 extra (requires museum admission, no group rate, has non-performance days and takes place on an all-weather outdoor stage), and shuriken throwing is ¥300 for six throws (no museum admission required, may be suspended in bad weather). The museum has stairs and steps; strollers are stored at the entrance, a lift serves the basement ninja experience hall so wheelchair visitors can view the ninja house from the veranda, and there are no toilets or dining inside the museum (use Ueno Park facilities). Parking is paid at city lots around Ueno Park; the access page notes Iga Railway Uenoshi Station is immediately beside Ueno Park and the FAQ adds the park entrance to museum walk is about 5 minutes.",
+      "parking": "No museum car park; use paid municipal parking around Ueno Park. The museum FAQ says the walk from Ueno Park entrance to the museum is about 5 minutes; strollers are stored at the entrance and there are no toilets inside the museum (use Ueno Park facilities).",
+      "openingHours": "Weekdays 10:00–16:00 (last reception 15:30); weekends and holidays 10:00–16:30 (last reception 16:00). Closed December 29–January 1 and subject to temporary closures for exhibit changes or posted notices (including December 18, 2026); check official news."
+    },
+    "ja": {
+      "name": "伊賀流忍者博物館",
+      "description": "三重県伊賀市の上野公園内にある忍者博物館。からくり忍者屋敷、忍者資料の展示に加え、別料金の忍術実演ショーや手裏剣打ち体験があります。",
+      "highlights": [
+        "からくり忍者屋敷の案内見学と、忍術体験館・忍者伝承館の資料展示",
+        "別料金の忍術実演ショー（600円）と手裏剣打ち体験（6枚300円）",
+        "上野公園・伊賀上野城の隣にあり雨の日にも便利。階段があるためベビーカーは入口で預かり"
+      ],
+      "notes": "伊賀流忍者博物館は三重県伊賀市上野丸之内117、上野公園（伊賀上野城公園）内にあります。公式サイトでは、平日10:00〜16:00（最終受付15:30）、土日祝10:00〜16:30（最終受付16:00）、休館日は12月29日〜1月1日で、展示替えや臨時休館（2026年12月18日など）があると案内しています。入館料は大人（高校生以上）1,000円、小人（4歳〜中学生）700円、団体（20名以上）大人900円、障がい者割引は大人700円・小人500円です。忍術実演ショーは別途600円（入館が必要、団体割引なし、休演日あり、全天候型の屋外ステージ）、手裏剣打ち体験は6枚300円（入館料不要、荒天時は中止の場合あり）です。館内は段差や階段が多く、ベビーカーは入口の改札付近で預かり、車いす利用者は忍者屋敷を縁側から見学し、地下の忍術体験館へはエレベーターを利用できます。館内にトイレ・飲食はないため上野公園内の施設を利用します。駐車場は上野公園周辺の市営駐車場（有料）を利用します。公式アクセスページでは伊賀鉄道上野市駅が上野公園のすぐそばとされ、FAQでは上野公園入口から博物館まで徒歩約5分と案内しています。",
+      "parking": "博物館専用の駐車場はなく、上野公園周辺の市営駐車場（有料）を利用します。博物館FAQでは上野公園入口から博物館まで徒歩約5分と案内しています。ベビーカーは入口で預かり、館内にトイレはないため上野公園内の施設を利用します。",
+      "openingHours": "平日10:00〜16:00（最終受付15:30）、土日祝10:00〜16:30（最終受付16:00）。12月29日〜1月1日休館のほか、展示替えや臨時休館があります（2026年12月18日など）。公式のお知らせを確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.iganinja.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Sign%2C_Ninja_MUSEUM_of_Igaryu_-_Jun_28%2C_2014.jpg/1280px-Sign%2C_Ninja_MUSEUM_of_Igaryu_-_Jun_28%2C_2014.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Sign%2C_Ninja_MUSEUM_of_Igaryu_-_Jun_28%2C_2014.jpg/1280px-Sign%2C_Ninja_MUSEUM_of_Igaryu_-_Jun_28%2C_2014.jpg",
+  "heroImageSubject": {
+    "en": "Ninja Museum of Igaryu sign",
+    "ja": "伊賀流忍者博物館の看板"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "attribution": "m-louis .®, CC BY-SA 2.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sign,_Ninja_MUSEUM_of_Igaryu_-_Jun_28,_2014.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for touring the kara-kuri house and exhibit halls; 1–2 hours, with the separate ninja show and shuriken experience adding time."
+  },
+  "walkingMin": 60,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Compact park museum with a short walk from Uenoshi Station and stairs inside the buildings; allow about 45–60 minutes on foot during the visit."
+  },
+  "indoorPercent": 75,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 8,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Mostly indoor museum buildings and covered show stage, making it a practical rainy-day stop; moving between buildings and the park is outdoors and the buildings have stairs and steps."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.6,
+    "couple": 8.4,
+    "summer": 8.2,
+    "winter": 8,
+    "rain": 8.8,
+    "food": 7.3,
+    "photography": 8.4,
+    "relaxation": 7.8,
+    "value": 8.5,
+    "uniqueness": 9.3,
+    "family": 9.2,
+    "historyAndCulture": 9.1,
+    "walkability": 8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.4,
+    "summer": 8.2,
+    "autumn": 8.6,
+    "winter": 8
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Museum buildings are open year-round and largely indoor; spring and autumn are most comfortable for the surrounding Ueno Park, while summer holidays and spring/autumn travel seasons are busier."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "reasonCode": "optional_paid_experiences_only",
+    "cost": {
+      "kind": "bounded",
+      "min": 1000,
+      "max": 1000
+    },
+    "scope": "general_entry",
+    "basis": "Official museum pages list ordinary adult (high school and older) admission at ¥1,000 (tax included), child aged 4 to junior high school ¥700, group (20+) adult ¥900, and disability discount adult ¥700/child ¥500 with certificate. The ninja show is a separate ¥600 fee (requires museum admission, no group rate, has non-performance days) and shuriken throwing is ¥300 for six throws (no museum admission required, may be suspended in bad weather); stamp rallies and other events are separate. Paid municipal parking around Ueno Park is separate.",
+    "sourceUrls": [
+      "https://www.iganinja.jp/",
+      "https://www.iganinja.jp/about/index.html",
+      "https://www.iganinja.jp/faq/index.html",
+      "https://www.iganinja.jp/about/experience/index.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "The official access page says Iga Railway Uenoshi Station is immediately beside Ueno Park where the museum is located; the museum FAQ adds that the walk from Ueno Park entrance to the museum is about 5 minutes on foot. City parking around Ueno Park is paid separately.",
+    "sourceUrls": [
+      "https://www.iganinja.jp/access/index.html",
+      "https://www.iganinja.jp/faq/index.html"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": [
+      "iga-ueno-castle",
+      "muro-akame-aoyama",
+      "akame-48-waterfalls-walking-route"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-528: added Iga-ryu Ninja Museum in Iga City with official hours, December 29–January 1 and temporary closure notes, verified ordinary adult admission with separate ninja show and shuriken fees, station/park walking access, accessibility and parking caveats, and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.iganinja.jp/",
+        "title": "Iga-ryu Ninja Museum official website",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.iganinja.jp/about/index.html",
+        "title": "Iga-ryu Ninja Museum: museum guide and fees",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.iganinja.jp/access/index.html",
+        "title": "Iga-ryu Ninja Museum: access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.iganinja.jp/faq/index.html",
+        "title": "Iga-ryu Ninja Museum: FAQ",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.iganinja.jp/about/museum/index.html",
+        "title": "Iga-ryu Ninja Museum: exhibit halls",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.iganinja.jp/about/experience/index.html",
+        "title": "Iga-ryu Ninja Museum: shuriken experience",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.iganinja.jp/?p=2501",
+        "title": "Iga-ryu Ninja Museum: December 18, 2026 temporary closure notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%B3%80%E6%B5%81%E5%BF%8D%E8%80%85%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "title": "Japanese Wikipedia: 伊賀流忍者博物館",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Sign,_Ninja_MUSEUM_of_Igaryu_-_Jun_28,_2014.jpg",
+        "title": "Wikimedia Commons: Ninja Museum of Igaryu sign",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E4%BC%8A%E8%B3%80%E5%B8%82%E4%B8%8A%E9%87%8E%E4%B8%B8%E4%B9%8B%E5%86%85117",
+        "title": "GSI address search: 三重県伊賀市上野丸之内117",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=34.771477&mlon=136.127136#map=17/34.771477/136.127136",
+        "title": "OpenStreetMap coordinates: 34.771477, 136.127136",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.iganinja.jp/about/index.html",
+          "title": "Iga-ryu Ninja Museum: museum guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.iganinja.jp/about/museum/index.html",
+          "title": "Iga-ryu Ninja Museum: Ninja Experience and Tradition halls",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.iganinja.jp/about/index.html",
+          "title": "Iga-ryu Ninja Museum: hours, fees and closures",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.iganinja.jp/faq/index.html",
+          "title": "Iga-ryu Ninja Museum: accessibility, toilets and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.iganinja.jp/access/index.html",
+          "title": "Iga-ryu Ninja Museum: access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.iganinja.jp/about/experience/index.html",
+          "title": "Iga-ryu Ninja Museum: shuriken experience",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.iganinja.jp/?p=2501",
+          "title": "Iga-ryu Ninja Museum: temporary closure notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%B3%80%E6%B5%81%E5%BF%8D%E8%80%85%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 伊賀流忍者博物館",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.iganinja.jp/",
+          "title": "Iga-ryu Ninja Museum: opening hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.iganinja.jp/about/index.html",
+          "title": "Iga-ryu Ninja Museum: opening hours and closures",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.iganinja.jp/?p=2501",
+          "title": "Iga-ryu Ninja Museum: December 18, 2026 closure notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.iganinja.jp/about/index.html",
+          "title": "Iga-ryu Ninja Museum: admission fees and show",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.iganinja.jp/faq/index.html",
+          "title": "Iga-ryu Ninja Museum: show and shuriken rules",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.iganinja.jp/about/experience/index.html",
+          "title": "Iga-ryu Ninja Museum: shuriken fee",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E4%BC%8A%E8%B3%80%E5%B8%82%E4%B8%8A%E9%87%8E%E4%B8%B8%E4%B9%8B%E5%86%85117",
+          "title": "GSI address search: 三重県伊賀市上野丸之内117",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=34.771477&mlon=136.127136#map=17/34.771477/136.127136",
+          "title": "OpenStreetMap coordinates: 34.771477, 136.127136",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.iganinja.jp/access/index.html",
+          "title": "Iga-ryu Ninja Museum: Uenoshi Station access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.iganinja.jp/faq/index.html",
+          "title": "Iga-ryu Ninja Museum: park entrance walk and parking",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

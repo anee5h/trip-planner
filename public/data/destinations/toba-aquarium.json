@@ -1,0 +1,395 @@
+{
+  "id": "toba-aquarium",
+  "name": "Toba Aquarium",
+  "nameJa": "鳥羽水族館",
+  "aliases": [
+    "鳥羽水族館",
+    "とばすいぞくかん",
+    "Toba Aquarium",
+    "Toba Aquarium (Mie)"
+  ],
+  "prefecture": "Mie",
+  "region": "Kansai",
+  "kind": "aquarium",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Mie:toba",
+  "coordinates": {
+    "lat": 34.483772,
+    "lng": 136.843826
+  },
+  "categories": ["Aquarium", "Family", "Nature", "Indoor", "Wildlife"],
+  "tags": [
+    "Toba Aquarium",
+    "鳥羽水族館",
+    "Toba",
+    "鳥羽",
+    "Mie",
+    "三重",
+    "Aquarium",
+    "水族館",
+    "Dugong",
+    "ジュゴン",
+    "Sea Otter",
+    "ラッコ",
+    "Finless Porpoise",
+    "スナメリ",
+    "Family",
+    "家族",
+    "Indoor",
+    "屋内",
+    "Ise-Shima",
+    "伊勢志摩"
+  ],
+  "description": "A large family aquarium in Toba City on the Ise-Shima coast, displaying more than 1,200 species including a dugong and sea otters and about a 10-minute walk from JR or Kintetsu Toba Station.",
+  "highlights": [
+    "Meet the dugong Serena and the resident sea otters in one of Japan's largest aquarium collections",
+    "More than 1,200 species and an indoor route make it a practical rainy-day Ise-Shima stop",
+    "Sea lion, penguin and feeding presentations run on a daily schedule; check the official timetable on arrival"
+  ],
+  "notes": "Toba Aquarium's official English site says the aquarium exhibits more than 1,200 species, the most numerous in Japan, with highlights including its dugong Serena, sea otters, tropical fish, Japanese giant crabs and finless porpoises. The official Japanese access page places it at 3-3-6 Toba, Toba City, about 10 minutes on foot from JR or Kintetsu Toba Station. Hours are 09:30–17:00 with last admission at 16:00, extended to 09:00–17:30 (last admission 16:30) during Golden Week (May 1–5) and summer (July 24–August 25); the aquarium lists itself as open year-round, but check official notices for temporary changes. The ordinary adult individual admission is ¥2,800; the annual pass (adult ¥9,000, online-only from January 1, 2026), discount coupons, group rates, combined tickets, experiences, restaurants and shops are separate. Parking is paid (standard cars ¥1,000 per day, C lot ¥500, motorcycles ¥500 per day; parking hours 09:30–17:15, extended on some busy dates) and is not included in admission.",
+  "notesJa": "鳥羽水族館の公式英語サイトでは、展示生物は1,200種以上で日本一とされ、ジュゴンのセレナ、ラッコ、熱帯魚、タカアシガニ、スナメリなどが見どころとして案内されています。公式の営業案内では、三重県鳥羽市鳥羽3-3-6に位置し、JR・近鉄鳥羽駅から徒歩約10分とされています。営業時間は9:30〜17:00（最終入館16:00）で、ゴールデンウィーク（5/1〜5/5）と夏季（7/24〜8/25）は9:00〜17:30（最終入館16:30）に延長されます。年中無休と案内されていますが、臨時変更は公式のお知らせを確認してください。通常の大人個人入館料は2,800円で、年間パスポート（大人9,000円、2026年1月1日からオンライン販売のみ）、割引クーポン、団体料金、共通券、体験プログラム、レストラン・売店は別です。駐車場は有料（普通車1日1,000円、Cは500円、自動二輪車1日500円、営業時間9:30〜17:15、混雑日は延長あり）で入館料に含まれません。",
+  "parking": "Paid parking: standard car ¥1,000 per day (C lot ¥500), motorcycle ¥500 per day, bus ¥1,000 per day from January 1, 2026; parking hours 09:30–17:15, extended to 09:00–17:45 during posted 2026 Golden Week, summer and Silver Week dates.",
+  "parkingJa": "駐車場は有料。普通車1日1,000円（Cは500円）、自動二輪車1日500円、観光バスは2026年1月1日から1日1,000円。駐車場営業時間は9:30〜17:15（2026年のGW・夏期・シルバーウィークの該当日は9:00〜17:45）。",
+  "openingHours": "09:30–17:00 (last admission 16:00); Golden Week (May 1–5) and summer (July 24–August 25) 09:00–17:30 (last admission 16:30). Listed as open year-round; check official notices for temporary changes.",
+  "openingHoursJa": "9:30〜17:00（最終入館16:00）。ゴールデンウィーク（5/1〜5/5）と夏季（7/24〜8/25）は9:00〜17:30（最終入館16:30）。年中無休と案内されていますが、臨時変更は公式のお知らせを確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://aquarium.co.jp/eigyo/"
+  },
+  "content": {
+    "en": {
+      "name": "Toba Aquarium",
+      "description": "A large family aquarium in Toba City on the Ise-Shima coast, displaying more than 1,200 species including a dugong and sea otters and about a 10-minute walk from JR or Kintetsu Toba Station.",
+      "highlights": [
+        "Meet the dugong Serena and the resident sea otters in one of Japan's largest aquarium collections",
+        "More than 1,200 species and an indoor route make it a practical rainy-day Ise-Shima stop",
+        "Sea lion, penguin and feeding presentations run on a daily schedule; check the official timetable on arrival"
+      ],
+      "notes": "Toba Aquarium's official English site says the aquarium exhibits more than 1,200 species, the most numerous in Japan, with highlights including its dugong Serena, sea otters, tropical fish, Japanese giant crabs and finless porpoises. The official Japanese access page places it at 3-3-6 Toba, Toba City, about 10 minutes on foot from JR or Kintetsu Toba Station. Hours are 09:30–17:00 with last admission at 16:00, extended to 09:00–17:30 (last admission 16:30) during Golden Week (May 1–5) and summer (July 24–August 25); the aquarium lists itself as open year-round, but check official notices for temporary changes. The ordinary adult individual admission is ¥2,800; the annual pass (adult ¥9,000, online-only from January 1, 2026), discount coupons, group rates, combined tickets, experiences, restaurants and shops are separate. Parking is paid (standard cars ¥1,000 per day, C lot ¥500, motorcycles ¥500 per day; parking hours 09:30–17:15, extended on some busy dates) and is not included in admission.",
+      "parking": "Paid parking: standard car ¥1,000 per day (C lot ¥500), motorcycle ¥500 per day, bus ¥1,000 per day from January 1, 2026; parking hours 09:30–17:15, extended to 09:00–17:45 during posted 2026 Golden Week, summer and Silver Week dates.",
+      "openingHours": "09:30–17:00 (last admission 16:00); Golden Week (May 1–5) and summer (July 24–August 25) 09:00–17:30 (last admission 16:30). Listed as open year-round; check official notices for temporary changes."
+    },
+    "ja": {
+      "name": "鳥羽水族館",
+      "description": "三重県鳥羽市の伊勢志摩沿岸にある大型水族館。1,200種以上を展示し、ジュゴンやラッコに会え、JR・近鉄鳥羽駅から徒歩約10分です。",
+      "highlights": [
+        "ジュゴンのセレナやラッコなど、日本最大級の展示コレクション",
+        "1,200種以上の生き物と屋内動線で雨の日の伊勢志摩観光にも便利",
+        "アシカ・ペンギン・餌やりなどのショーは毎日開催。当日の公式スケジュールを確認"
+      ],
+      "notes": "鳥羽水族館の公式英語サイトでは、展示生物は1,200種以上で日本一とされ、ジュゴンのセレナ、ラッコ、熱帯魚、タカアシガニ、スナメリなどが見どころとして案内されています。公式の営業案内では、三重県鳥羽市鳥羽3-3-6に位置し、JR・近鉄鳥羽駅から徒歩約10分とされています。営業時間は9:30〜17:00（最終入館16:00）で、ゴールデンウィーク（5/1〜5/5）と夏季（7/24〜8/25）は9:00〜17:30（最終入館16:30）に延長されます。年中無休と案内されていますが、臨時変更は公式のお知らせを確認してください。通常の大人個人入館料は2,800円で、年間パスポート（大人9,000円、2026年1月1日からオンライン販売のみ）、割引クーポン、団体料金、共通券、体験プログラム、レストラン・売店は別です。駐車場は有料（普通車1日1,000円、Cは500円、自動二輪車1日500円、営業時間9:30〜17:15、混雑日は延長あり）で入館料に含まれません。",
+      "parking": "駐車場は有料。普通車1日1,000円（Cは500円）、自動二輪車1日500円、観光バスは2026年1月1日から1日1,000円。駐車場営業時間は9:30〜17:15（2026年のGW・夏期・シルバーウィークの該当日は9:00〜17:45）。",
+      "openingHours": "9:30〜17:00（最終入館16:00）。ゴールデンウィーク（5/1〜5/5）と夏季（7/24〜8/25）は9:00〜17:30（最終入館16:30）。年中無休と案内されていますが、臨時変更は公式のお知らせを確認してください。"
+    }
+  },
+  "officialWebsite": "https://aquarium.co.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Toba_Aquarium_front_view_2019.jpg/1280px-Toba_Aquarium_front_view_2019.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Toba_Aquarium_front_view_2019.jpg/1280px-Toba_Aquarium_front_view_2019.jpg",
+  "heroImageSubject": {
+    "en": "Toba Aquarium front view",
+    "ja": "鳥羽水族館の外観"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Miyuki Meinaka, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toba_Aquarium_front_view_2019.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 2,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for seeing the main exhibit areas and one or two scheduled presentations; 2–3 hours, longer with shows or special exhibits."
+  },
+  "walkingMin": 90,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Indoor aquarium visit with about 10 minutes on foot from Toba Station; allow 60–90 minutes on foot inside the multi-floor exhibit route."
+  },
+  "indoorPercent": 85,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 9,
+    "walkingIntensity": 5
+  },
+  "comfortMetadata": {
+    "method": "model",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "derived from indoorPercent=85, kind='aquarium', walkingMin=90"
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.8,
+    "couple": 8.6,
+    "summer": 8.4,
+    "winter": 8.6,
+    "rain": 9.4,
+    "food": 7.5,
+    "photography": 8.6,
+    "relaxation": 8.4,
+    "value": 8.4,
+    "uniqueness": 8.9,
+    "family": 9.7,
+    "nature": 8.8,
+    "walkability": 8.2
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.6,
+    "summer": 8.8,
+    "autumn": 8.7,
+    "winter": 8.5
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor aquarium with year-round operations; summer has extended hours and family demand, while winter and rainy days are practical indoor visits."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "reasonCode": "optional_paid_experiences_only",
+    "cost": {
+      "kind": "bounded",
+      "min": 2800,
+      "max": 2800
+    },
+    "scope": "general_entry",
+    "basis": "Official Toba Aquarium fee page lists ordinary adult (individual) admission at ¥2,800; elementary and junior high school students ¥1,600, children aged 3 and older ¥800, group (25+) adult ¥2,600, and disability discount adult ¥2,000 with certificate. The annual pass (adult ¥9,000, online-only from January 1, 2026), campaign coupons, combined tickets, special experience programs, restaurants and shops are separate. Admission covers the aquarium exhibits and scheduled presentations; the official fee page notes prices may change without notice, so this fact is reviewed annually.",
+    "sourceUrls": [
+      "https://aquarium.co.jp/ryoukin/",
+      "https://aquarium.co.jp/eigyo/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "The aquarium's official access page says JR or Kintetsu Toba Station is about 10 minutes on foot to the aquarium at 3-3-6 Toba; paid parking is separate at standard car ¥1,000 per day.",
+    "walkingMinutes": 10,
+    "sourceUrls": [
+      "https://aquarium.co.jp/eigyo/",
+      "https://aquarium.co.jp/eigyo/kuruma/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": ["mikimoto-pearl-island", "ise-shima", "ise-city"]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-528: added Toba Aquarium in Toba City with official hours, verified ordinary adult admission, seasonal extension dates, paid parking details, 10-minute walking access from Toba Station and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://aquarium.co.jp/",
+        "title": "Toba Aquarium official website",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://aquarium.co.jp/eigyo/",
+        "title": "Toba Aquarium: hours and access",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://aquarium.co.jp/ryoukin/",
+        "title": "Toba Aquarium: admission fees and campaigns",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://aquarium.co.jp/eigyo/kuruma/",
+        "title": "Toba Aquarium: parking guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://aquarium.co.jp/en/",
+        "title": "Toba Aquarium official English site",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E7%BE%BD%E6%B0%B4%E6%97%8F%E9%A4%A8",
+        "title": "Japanese Wikipedia: 鳥羽水族館",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Toba_Aquarium_front_view_2019.jpg",
+        "title": "Wikimedia Commons: Toba Aquarium front view 2019",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E9%B3%A5%E7%BE%BD%E5%B8%82%E9%B3%A5%E7%BE%BD3-3-6",
+        "title": "GSI address search: 三重県鳥羽市鳥羽3-3-6",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=34.483772&mlon=136.843826#map=17/34.483772/136.843826",
+        "title": "OpenStreetMap coordinates: 34.483772, 136.843826",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://aquarium.co.jp/en/",
+          "title": "Toba Aquarium official English site",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://aquarium.co.jp/eigyo/",
+          "title": "Toba Aquarium: hours and access",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://aquarium.co.jp/en/",
+          "title": "Toba Aquarium official English site: highlights",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://aquarium.co.jp/eigyo/",
+          "title": "Toba Aquarium: hours and access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://aquarium.co.jp/ryoukin/",
+          "title": "Toba Aquarium: fees and annual pass",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://aquarium.co.jp/eigyo/kuruma/",
+          "title": "Toba Aquarium: parking fees and hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E7%BE%BD%E6%B0%B4%E6%97%8F%E9%A4%A8",
+          "title": "Japanese Wikipedia: 鳥羽水族館",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://aquarium.co.jp/eigyo/",
+          "title": "Toba Aquarium: hours and access",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://aquarium.co.jp/ryoukin/",
+          "title": "Toba Aquarium: admission fees",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://aquarium.co.jp/eigyo/",
+          "title": "Toba Aquarium: hours and access",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E9%B3%A5%E7%BE%BD%E5%B8%82%E9%B3%A5%E7%BE%BD3-3-6",
+          "title": "GSI address search: 三重県鳥羽市鳥羽3-3-6",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=34.483772&mlon=136.843826#map=17/34.483772/136.843826",
+          "title": "OpenStreetMap coordinates: 34.483772, 136.843826",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://aquarium.co.jp/eigyo/",
+          "title": "Toba Aquarium: access from Toba Station",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://aquarium.co.jp/eigyo/kuruma/",
+          "title": "Toba Aquarium: parking guide",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "comfort": [
+        {
+          "type": "calculated",
+          "url": "catalogue-model://kai-89",
+          "title": "comfort-model-v1; derived from indoorPercent=85, kind='aquarium', walkingMin=90",
+          "accessedAt": "2026-08-14"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

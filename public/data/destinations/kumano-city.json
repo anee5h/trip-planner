@@ -66,7 +66,9 @@
     "See the Shichiri-mihama sand strip"
   ],
   "collections": [],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": ["kumano-kodo", "owase"]
+  },
   "imageMetadata": {
     "source": "Wikimedia Commons / Wikipedia",
     "license": "CC-BY-SA / Public Domain",
