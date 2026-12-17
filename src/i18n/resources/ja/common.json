@@ -951,6 +951,7 @@
     "dayLabel": "{{day}}日目",
     "anyFutureDate": "好きな日付を選択",
     "originForecastHint": "予報は出発地付近の天気です",
+    "budgetFitTotal": "予算の目安 · 合計 ¥{{amount}}",
     "customBudget": {
       "custom": "合計予算を指定",
       "scope": "旅行全体の合計",
@@ -958,7 +959,7 @@
       "placeholder": "金額を入力（円）",
       "apply": "設定",
       "invalid": "0より大きい整数（円）で入力してください",
-      "upToTotal": "合計 ¥{{amount}} まで",
+      "upToTotal": "予算の目安：合計 ¥{{amount}}",
       "noLimit": "予算の制限なし"
     }
   },
@@ -1210,6 +1211,12 @@
     "destinationsMatching": "該当する目的地：{{count}}件",
     "destinationsMatching_one": "該当する目的地：{{count}}件",
     "destinationsMatching_other": "該当する目的地：{{count}}件",
+    "budgetGuideChip": "予算の目安 · ¥{{amount}}（合計）",
+    "budgetGuideNote": "明らかに予算を超えるスポットは除外していますが、概算・一部未確定のスポットは¥{{amount}}を超える場合があるため表示しています。",
+    "budgetStatus": {
+      "above": "予算 ¥{{amount}} を超過",
+      "mayExceed": "予算 ¥{{amount}} を超える場合があります"
+    },
     "noMatch": {
       "applied": "適用中の条件：{{filters}}",
       "filterSearch": "検索「{{query}}」",

@@ -455,9 +455,9 @@ export default function DestinationFilters({
     if (isCustomBudget && maxBudget !== undefined) {
       activeChips.push({
         id: "budget",
-        label: isJa
-          ? `予算 ≤ ¥${formatYenAmount(maxBudget)}（合計）`
-          : `Budget ≤ ¥${formatYenAmount(maxBudget)} total`,
+        label: t("ui.budgetGuideChip", {
+          amount: formatYenAmount(maxBudget),
+        }),
         onRemove: () => setBudgetTier("any"),
       });
     } else {
@@ -1140,8 +1140,8 @@ export default function DestinationFilters({
                         val: "economy",
                         label: isJa ? "エコノミー" : "Economy",
                         desc: isJa
-                          ? `合計 ¥${formatYenAmount(BUDGET_TIER_LIMITS.economy)} まで`
-                          : `Up to ¥${formatYenAmount(BUDGET_TIER_LIMITS.economy)} total`,
+                          ? `予算の目安：合計 ¥${formatYenAmount(BUDGET_TIER_LIMITS.economy)}`
+                          : `Budget guide ¥${formatYenAmount(BUDGET_TIER_LIMITS.economy)} total`,
                         icon: PiggyBank,
                         color: "text-emerald-500",
                       },
@@ -1149,8 +1149,8 @@ export default function DestinationFilters({
                         val: "standard",
                         label: isJa ? "スタンダード" : "Standard",
                         desc: isJa
-                          ? `合計 ¥${formatYenAmount(BUDGET_TIER_LIMITS.standard)} まで`
-                          : `Up to ¥${formatYenAmount(BUDGET_TIER_LIMITS.standard)} total`,
+                          ? `予算の目安：合計 ¥${formatYenAmount(BUDGET_TIER_LIMITS.standard)}`
+                          : `Budget guide ¥${formatYenAmount(BUDGET_TIER_LIMITS.standard)} total`,
                         icon: Wallet,
                         color: "text-blue-500",
                       },
@@ -1158,8 +1158,8 @@ export default function DestinationFilters({
                         val: "comfortable",
                         label: isJa ? "コンフォート" : "Comfort",
                         desc: isJa
-                          ? `合計 ¥${formatYenAmount(BUDGET_TIER_LIMITS.comfortable)} まで`
-                          : `Up to ¥${formatYenAmount(BUDGET_TIER_LIMITS.comfortable)} total`,
+                          ? `予算の目安：合計 ¥${formatYenAmount(BUDGET_TIER_LIMITS.comfortable)}`
+                          : `Budget guide ¥${formatYenAmount(BUDGET_TIER_LIMITS.comfortable)} total`,
                         icon: Armchair,
                         color: "text-violet-500",
                       },
