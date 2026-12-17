@@ -88,12 +88,14 @@ function reservationClass(
     /no advance reservation|no reservation|reservation (?:is )?not required|予約不要|事前予約不要|予約は不要/.test(
       lower,
     );
+  // Negated phrases such as "No advance reservation required" also contain
+  // the substring "reservation required"; check negation first.
+  if (notRequired) return "not_required";
   const required =
     /(?:advance )?reservation required|reservations required|予約が必要|要予約|事前予約制/.test(
       lower,
     );
-  if (notRequired && !required) return "not_required";
-  if (required && !notRequired) return "required";
+  if (required) return "required";
   return "other";
 }
 

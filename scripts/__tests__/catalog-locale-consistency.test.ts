@@ -130,6 +130,37 @@ describe("catalog locale consistency", () => {
     ).toContain("LOCALE_RESERVATION_CONFLICT:reservation-conflict");
   });
 
+  it.each([
+    ["No advance reservation required.", "要予約"],
+    ["Advance reservation required.", "事前予約不要"],
+  ])(
+    "flags reservation conflict for EN %s and JA %s",
+    (enReservation, jaReservation) => {
+      const record = destination({
+        id: "reservation-conflict-negation",
+        categories: ["Museum"],
+        kind: "museum",
+        content: {
+          en: {
+            name: "Museum",
+            description: "",
+            highlights: ["Exhibit"],
+            reservation: enReservation,
+          },
+          ja: {
+            name: "博物館",
+            description: "",
+            highlights: ["展示"],
+            reservation: jaReservation,
+          },
+        },
+      });
+      expect(
+        collectLocaleConsistencyIssues([record]).map(localeIssueFingerprint),
+      ).toContain("LOCALE_RESERVATION_CONFLICT:reservation-conflict-negation");
+    },
+  );
+
   it("allows small translation differences within the hours tolerance", () => {
     const translated = destination({
       id: "hours-tolerance",
