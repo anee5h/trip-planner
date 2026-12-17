@@ -107,6 +107,22 @@ describe("DayPlanGeneratorService", () => {
     expect(plan).not.toHaveProperty("admissionSelection");
   });
 
+  it("de-duplicates repeated assumption lines after cost calculation", () => {
+    const plan = generateDayPlan(mockDestPrimary);
+    const assumptions = plan.assumptions ?? [];
+    expect(assumptions.length).toBeGreaterThan(0);
+    const keys = assumptions.map((assumption) =>
+      [
+        assumption.type,
+        assumption.destinationId ?? "",
+        assumption.costScope ?? "",
+        assumption.message.en,
+        assumption.message.ja,
+      ].join("\u0000"),
+    );
+    expect(new Set(keys).size).toBe(keys.length);
+  });
+
   it("generates a structured day plan with minimum real stop thresholds", () => {
     const plan = generateDayPlan(mockDestPrimary);
     expect(plan).toBeDefined();

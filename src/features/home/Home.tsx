@@ -570,7 +570,8 @@ function HomeSurface() {
             </button>
             <div
               role="group"
-              className="mt-1 flex gap-2 overflow-x-auto pb-1"
+              data-testid="home-quick-start"
+              className="mt-1 flex flex-wrap gap-2 pb-1"
               aria-label={t("home.quickStart.label")}
             >
               {(
