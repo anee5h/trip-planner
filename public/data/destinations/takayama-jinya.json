@@ -1,0 +1,415 @@
+{
+  "id": "takayama-jinya",
+  "name": "Takayama Jinya",
+  "nameJa": "高山陣屋",
+  "aliases": [
+    "高山陣屋",
+    "たかやまじんや",
+    "Takayama Jinya",
+    "Takayama Jin'ya",
+    "Historic Site Takayama Jinya",
+    "国指定史跡高山陣屋"
+  ],
+  "prefecture": "Gifu",
+  "region": "Chubu",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Gifu:takayama",
+  "coordinates": {
+    "lat": 36.139629,
+    "lng": 137.25769
+  },
+  "categories": ["Museum", "Heritage", "History", "Culture", "Historic Site"],
+  "tags": [
+    "Takayama Jinya",
+    "高山陣屋",
+    "Takayama",
+    "高山",
+    "Hida",
+    "飛騨",
+    "Gifu",
+    "岐阜",
+    "Edo Period",
+    "江戸時代",
+    "Historic Site",
+    "史跡",
+    "Museum",
+    "博物館",
+    "Heritage",
+    "遺産"
+  ],
+  "description": "The only surviving Edo-period daikan/gundai government office complex in Japan, in central Takayama, with preserved courtrooms, tatami rooms, a vast rice storehouse and a garden, about 10 minutes on foot from JR Takayama Station.",
+  "highlights": [
+    "Explore the surviving Edo-period government office, including the Oshirasu hearing room, Ohroma hall and the daikan's residence",
+    "See the massive Ontsukura rice storehouse with its stone-weighted roof and the Seigaiha wave painting",
+    "Central old-town location about 10 minutes on foot from JR Takayama Station; allow about 30–60 minutes"
+  ],
+  "notes": "Takayama Jinya is at 1-5 Hachikenmachi, Takayama City. It served as the Edo shogunate's administrative office for Hida from 1692 until 1868, and its main buildings are the only surviving daikan/gundai office complex in Japan; the site is a national historic site and was restored to its Edo-period appearance in 1996. The official guide lists April 1–October 31 08:45–17:00 (last entry 16:30) and November 1–March 31 08:45–16:30 (last entry 16:00), closed during the New Year holidays and subject to temporary closure in bad weather or for facility reasons; a notice schedules an all-day closure on January 26, 2027 for maintenance and a fire drill. Admission is ¥500 for an individual adult (revised April 1, 2026), ¥450 for groups of 30 or more, free for high school students and younger (student ID may be requested), and exempt for holders of listed disability, welfare or medical certificates. Visitors remove shoes at the entrance and should bring a shoe bag (reused bags are supplied); the building has no heating, so warm socks are advised in winter. Most rooms are tatami and wheelchair access is limited: wheelchair users transfer to a venue wheelchair and need help with four entrance steps, with a ramp available on request; one multipurpose toilet is on site and another at the Jinya-mae plaza. There is no dedicated parking; use paid city lots around Hachikenmachi, including Plaza Jinya about 1 minute and Nakabashi about 3 minutes on foot. The official access page says about 10 minutes on foot from Takayama Station or Takayama Nohi Bus Center, or about 8 minutes by Machinami Bus to Takayama Jinya-mae.",
+  "notesJa": "高山陣屋は岐阜県高山市八軒町1-5にあります。1692（元禄5）年から1868（慶応4）年まで江戸幕府の飛騨支配の拠点となり、全国で唯一主要建物が現存する代官・郡代所跡として国史跡に指定され、1996（平成8）年に江戸時代の姿へ復元されました。公式案内では4月1日〜10月31日8:45〜17:00（入場は16:30まで）、11月1日〜3月31日8:45〜16:30（入場は16:00まで）、年末年始休館のほか荒天や施設管理による臨時休館があり、2027年1月26日は施設管理・消防訓練のため終日休館と案内されています。入場料は2026年4月1日改定で個人大人500円、30名以上の団体450円、高校生以下無料（学生証提示の場合あり）、各種手帳・受給者証等の提示で免除されます。建物内は土足厳禁で靴袋持参が必要（再生袋の貸出しあり）、暖房設備がないため冬は厚手の靴下が勧められています。館内は畳敷きが中心で、車椅子利用者は館内専用車椅子への乗り換えと入口4段の階段で介助が必要、スロープ設置も可能、多目的トイレは館内1か所と陣屋前広場にあります。専用駐車場はなく、プラザ陣屋約1分、中橋約3分などの市街地有料駐車場を利用します。公式アクセスページでは高山駅・高山濃飛バスセンターから徒歩約10分、まちなみバスで高山陣屋前まで約8分と案内されています。",
+  "parking": "No dedicated parking; use paid city-center lots. The official access page lists Plaza Jinya about 1 minute on foot, Nakabashi about 3 minutes, Shinmei about 5 minutes, and other city lots within 10–15 minutes; paid parking is separate from admission.",
+  "parkingJa": "専用駐車場はありません。公式アクセスページではプラザ陣屋から徒歩約1分、中橋から約3分、神明から約5分ほか、徒歩10〜15分圏内の市街地有料駐車場が案内されています。駐車料金は入場料と別です。",
+  "openingHours": "April 1–October 31 08:45–17:00 (last entry 16:30); November 1–March 31 08:45–16:30 (last entry 16:00). Closed during the New Year holidays and may close temporarily in bad weather or for facility management; a posted all-day closure is scheduled for January 26, 2027 (maintenance and fire drill).",
+  "openingHoursJa": "4月1日〜10月31日は8:45〜17:00（入場は16:30まで）、11月1日〜3月31日は8:45〜16:30（入場は16:00まで）。年末年始休館のほか、荒天や施設管理の都合により臨時休館することがあります。2027年1月26日は施設管理・消防訓練のため終日休館予定です。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://jinya.gifu.jp/guide/info/"
+  },
+  "content": {
+    "en": {
+      "name": "Takayama Jinya",
+      "description": "The only surviving Edo-period daikan/gundai government office complex in Japan, in central Takayama, with preserved courtrooms, tatami rooms, a vast rice storehouse and a garden, about 10 minutes on foot from JR Takayama Station.",
+      "highlights": [
+        "Explore the surviving Edo-period government office, including the Oshirasu hearing room, Ohroma hall and the daikan's residence",
+        "See the massive Ontsukura rice storehouse with its stone-weighted roof and the Seigaiha wave painting",
+        "Central old-town location about 10 minutes on foot from JR Takayama Station; allow about 30–60 minutes"
+      ],
+      "notes": "Takayama Jinya is at 1-5 Hachikenmachi, Takayama City. It served as the Edo shogunate's administrative office for Hida from 1692 until 1868, and its main buildings are the only surviving daikan/gundai office complex in Japan; the site is a national historic site and was restored to its Edo-period appearance in 1996. The official guide lists April 1–October 31 08:45–17:00 (last entry 16:30) and November 1–March 31 08:45–16:30 (last entry 16:00), closed during the New Year holidays and subject to temporary closure in bad weather or for facility reasons; a notice schedules an all-day closure on January 26, 2027 for maintenance and a fire drill. Admission is ¥500 for an individual adult (revised April 1, 2026), ¥450 for groups of 30 or more, free for high school students and younger (student ID may be requested), and exempt for holders of listed disability, welfare or medical certificates. Visitors remove shoes at the entrance and should bring a shoe bag (reused bags are supplied); the building has no heating, so warm socks are advised in winter. Most rooms are tatami and wheelchair access is limited: wheelchair users transfer to a venue wheelchair and need help with four entrance steps, with a ramp available on request; one multipurpose toilet is on site and another at the Jinya-mae plaza. There is no dedicated parking; use paid city lots around Hachikenmachi, including Plaza Jinya about 1 minute and Nakabashi about 3 minutes on foot. The official access page says about 10 minutes on foot from Takayama Station or Takayama Nohi Bus Center, or about 8 minutes by Machinami Bus to Takayama Jinya-mae.",
+      "parking": "No dedicated parking; use paid city-center lots. The official access page lists Plaza Jinya about 1 minute on foot, Nakabashi about 3 minutes, Shinmei about 5 minutes, and other city lots within 10–15 minutes; paid parking is separate from admission.",
+      "openingHours": "April 1–October 31 08:45–17:00 (last entry 16:30); November 1–March 31 08:45–16:30 (last entry 16:00). Closed during the New Year holidays and may close temporarily in bad weather or for facility management; a posted all-day closure is scheduled for January 26, 2027 (maintenance and fire drill)."
+    },
+    "ja": {
+      "name": "高山陣屋",
+      "description": "岐阜県高山市中心部にある江戸時代の代官・郡代所跡。全国で唯一主要建物が現存し、御白洲や大広間、御蔵、庭園などを見学できます。JR高山駅から徒歩約10分です。",
+      "highlights": [
+        "江戸時代の御白洲（裁判の場）、大広間、代官・郡代の居住空間など現存建築を見学",
+        "石置長榑葺の屋根を持つ現存最古級の米蔵「御蔵」と青海波の意匠",
+        "JR高山駅から徒歩約10分の旧市街中心部。見学の目安は約30〜60分"
+      ],
+      "notes": "高山陣屋は岐阜県高山市八軒町1-5にあります。1692（元禄5）年から1868（慶応4）年まで江戸幕府の飛騨支配の拠点となり、全国で唯一主要建物が現存する代官・郡代所跡として国史跡に指定され、1996（平成8）年に江戸時代の姿へ復元されました。公式案内では4月1日〜10月31日8:45〜17:00（入場は16:30まで）、11月1日〜3月31日8:45〜16:30（入場は16:00まで）、年末年始休館のほか荒天や施設管理による臨時休館があり、2027年1月26日は施設管理・消防訓練のため終日休館と案内されています。入場料は2026年4月1日改定で個人大人500円、30名以上の団体450円、高校生以下無料（学生証提示の場合あり）、各種手帳・受給者証等の提示で免除されます。建物内は土足厳禁で靴袋持参が必要（再生袋の貸出しあり）、暖房設備がないため冬は厚手の靴下が勧められています。館内は畳敷きが中心で、車椅子利用者は館内専用車椅子への乗り換えと入口4段の階段で介助が必要、スロープ設置も可能、多目的トイレは館内1か所と陣屋前広場にあります。専用駐車場はなく、プラザ陣屋約1分、中橋約3分などの市街地有料駐車場を利用します。公式アクセスページでは高山駅・高山濃飛バスセンターから徒歩約10分、まちなみバスで高山陣屋前まで約8分と案内されています。",
+      "parking": "専用駐車場はありません。公式アクセスページではプラザ陣屋から徒歩約1分、中橋から約3分、神明から約5分ほか、徒歩10〜15分圏内の市街地有料駐車場が案内されています。駐車料金は入場料と別です。",
+      "openingHours": "4月1日〜10月31日は8:45〜17:00（入場は16:30まで）、11月1日〜3月31日は8:45〜16:30（入場は16:00まで）。年末年始休館のほか、荒天や施設管理の都合により臨時休館することがあります。2027年1月26日は施設管理・消防訓練のため終日休館予定です。"
+    }
+  },
+  "officialWebsite": "https://jinya.gifu.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/2024-10-27_Takayama_Jinya.jpg/1280px-2024-10-27_Takayama_Jinya.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/2024-10-27_Takayama_Jinya.jpg/1280px-2024-10-27_Takayama_Jinya.jpg",
+  "heroImageSubject": {
+    "en": "Takayama Jinya historic government office",
+    "ja": "国指定史跡 高山陣屋"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "attribution": "Alexkom000, CC BY 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-10-27_Takayama_Jinya.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Official guide estimates about 30 minutes for a visit; allow 1–1.5 hours including the storehouse, garden and reading exhibits at a relaxed pace."
+  },
+  "walkingMin": 60,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Mostly tatami rooms and wooden corridors; allow about 45–60 minutes on foot during the visit. Shoes are removed at the entrance and there are four steps plus some thresholds; a venue wheelchair and ramp are available with staff help."
+  },
+  "indoorPercent": 85,
+  "comfort": {
+    "heatTolerance": 5,
+    "rainFriendly": 8,
+    "walkingIntensity": 1
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Mostly indoor historic buildings with good rain shelter, but no heating so winter visits are cold; summer is warm and humid, and the garden/grounds are outdoors."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.8,
+    "couple": 8.6,
+    "summer": 8.2,
+    "winter": 7.8,
+    "rain": 8.8,
+    "food": 6.8,
+    "photography": 8.6,
+    "relaxation": 8.4,
+    "value": 8.6,
+    "uniqueness": 9,
+    "family": 7.8,
+    "historyAndCulture": 9.5,
+    "walkability": 8.2
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.8,
+    "summer": 8.3,
+    "autumn": 8.8,
+    "winter": 7.8
+  },
+  "bestMonths": [4, 5, 6, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "The museum is visitable year-round, while the garden, old-town setting and nearby streets are most comfortable in spring and autumn; winter is cold inside the unheated building and summer can be humid."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 500,
+      "max": 500
+    },
+    "scope": "general_entry",
+    "basis": "Official Takayama Jinya guide lists individual adult admission at ¥500 (revised April 1, 2026), group (30+) adult ¥450, and free admission for high school students and younger (student ID may be requested). Holders of listed welfare, disability, mental-health, developmental, specified-disease, war-injury or atomic-bomb certificates are exempt. No date-limited change to the ordinary adult admission is posted; paid city parking, events and experiences are separate.",
+    "sourceUrls": [
+      "https://jinya.gifu.jp/guide/info/",
+      "https://jinya.gifu.jp/news/information/p642/",
+      "https://jinya.gifu.jp/guide/access/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "The official Takayama Jinya access page says Takayama Station and Takayama Nohi Bus Center are about 10 minutes on foot from the site; it also lists the Machinami Bus to Takayama Jinya-mae taking about 8 minutes. There is no dedicated parking, so paid city lots are used separately.",
+    "walkingMinutes": 10,
+    "sourceUrls": [
+      "https://jinya.gifu.jp/guide/access/",
+      "https://jinya.gifu.jp/guide/info/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "takayama-city",
+    "nearbyDestinationIds": [
+      "takayama-city",
+      "takayama-sanmachi",
+      "miyagawa-morning-market",
+      "hida-no-sato"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-529: added Takayama Jinya in Takayama City with official seasonal hours, January 26, 2027 closure notice, verified adult ¥500 admission after the April 1, 2026 revision, 10-minute station walk and accessibility/parking notes, and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://jinya.gifu.jp/",
+        "title": "Takayama Jinya official website",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://jinya.gifu.jp/guide/info/",
+        "title": "Takayama Jinya: opening hours and admission",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://jinya.gifu.jp/guide/access/",
+        "title": "Takayama Jinya: access and parking",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://jinya.gifu.jp/about/",
+        "title": "Takayama Jinya: history",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://jinya.gifu.jp/highlight/",
+        "title": "Takayama Jinya: highlights",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://jinya.gifu.jp/news/information/p642/",
+        "title": "Takayama Jinya: April 1, 2026 admission fee revision",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://jinya.gifu.jp/news/%e3%81%9d%e3%81%ae%e4%bb%96/p713/",
+        "title": "Takayama Jinya: January 26, 2027 closure notice",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E9%99%A3%E5%B1%8B",
+        "title": "Japanese Wikipedia: 高山陣屋",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:2024-10-27_Takayama_Jinya.jpg",
+        "title": "Wikimedia Commons: Takayama Jinya 2024",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E9%AB%98%E5%B1%B1%E5%B8%82%E5%85%AB%E8%BB%92%E7%94%BA1-5",
+        "title": "GSI address search: 岐阜県高山市八軒町1-5",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=36.139629&mlon=137.25769#map=17/36.139629/137.25769",
+        "title": "OpenStreetMap coordinates: 36.139629, 137.25769",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://jinya.gifu.jp/about/",
+          "title": "Takayama Jinya: history",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://jinya.gifu.jp/highlight/",
+          "title": "Takayama Jinya: highlights",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://jinya.gifu.jp/guide/info/",
+          "title": "Takayama Jinya: hours, fees and visitor requests",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://jinya.gifu.jp/guide/access/",
+          "title": "Takayama Jinya: access and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://jinya.gifu.jp/about/",
+          "title": "Takayama Jinya: history",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://jinya.gifu.jp/news/information/p642/",
+          "title": "Takayama Jinya: fee revision",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://jinya.gifu.jp/news/%e3%81%9d%e3%81%ae%e4%bb%96/p713/",
+          "title": "Takayama Jinya: closure notice",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E9%99%A3%E5%B1%8B",
+          "title": "Japanese Wikipedia: 高山陣屋",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://jinya.gifu.jp/guide/info/",
+          "title": "Takayama Jinya: opening hours and closures",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://jinya.gifu.jp/news/%e3%81%9d%e3%81%ae%e4%bb%96/p713/",
+          "title": "Takayama Jinya: January 26, 2027 closure notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://jinya.gifu.jp/guide/info/",
+          "title": "Takayama Jinya: admission fees and exemptions",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://jinya.gifu.jp/news/information/p642/",
+          "title": "Takayama Jinya: admission fee revision notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E9%AB%98%E5%B1%B1%E5%B8%82%E5%85%AB%E8%BB%92%E7%94%BA1-5",
+          "title": "GSI address search: 岐阜県高山市八軒町1-5",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=36.139629&mlon=137.25769#map=17/36.139629/137.25769",
+          "title": "OpenStreetMap coordinates: 36.139629, 137.25769",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://jinya.gifu.jp/guide/access/",
+          "title": "Takayama Jinya: station, bus and parking access",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://jinya.gifu.jp/guide/info/",
+          "title": "Takayama Jinya: visitor information",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.8,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-6\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

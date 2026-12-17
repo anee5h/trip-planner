@@ -1,0 +1,466 @@
+{
+  "id": "shinhotaka-ropeway",
+  "name": "Shinhotaka Ropeway",
+  "nameJa": "新穂高ロープウェイ",
+  "aliases": [
+    "新穂高ロープウェイ",
+    "しんほたかろーぷうぇい",
+    "Shin-Hotaka Ropeway",
+    "Shinhotaka Ropeway",
+    "新穂高温泉駅",
+    "西穂高口駅"
+  ],
+  "prefecture": "Gifu",
+  "region": "Chubu",
+  "kind": "viewpoint",
+  "role": "standalone",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Gifu:takayama",
+  "coordinates": {
+    "lat": 36.285882,
+    "lng": 137.575698
+  },
+  "categories": [
+    "Ropeway",
+    "Gondola",
+    "Viewpoint",
+    "Mountain",
+    "Nature",
+    "Photography"
+  ],
+  "tags": [
+    "Shinhotaka Ropeway",
+    "新穂高ロープウェイ",
+    "Okuhida",
+    "奥飛騨",
+    "Takayama",
+    "高山",
+    "Hida",
+    "飛騨",
+    "Gifu",
+    "岐阜",
+    "Ropeway",
+    "ロープウェイ",
+    "Gondola",
+    "ゴンドラ",
+    "Northern Alps",
+    "北アルプス",
+    "Mountain",
+    "山",
+    "Viewpoint",
+    "展望"
+  ],
+  "description": "A year-round two-stage ropeway in the Okuhida mountains of Takayama City, climbing from Shinhotaka Onsen Station (1,117 m) via Nabedaira Kogen and Shirakaba-daira to Nishi-Hotakaguchi Station (2,156 m), with a double-decker gondola and Northern Alps panoramas.",
+  "highlights": [
+    "Ride Japan's only double-decker gondola on the second stage to the 2,156 m Nishi-Hotakaguchi Station rooftop observatory",
+    "Take in 360-degree Northern Alps views including Yarigatake and Mount Kasa, and walk the Konomori nature area",
+    "Pair with Okuhida Onsen; check seasonal first/last departures and wind or maintenance suspensions before travelling"
+  ],
+  "notes": "Shinhotaka Ropeway is in Okuhida Onsenkyo, Takayama City, Gifu Prefecture (506-1421). The route has two stages: Ropeway 1 from Shinhotaka Onsen Station (1,117 m) to Nabedaira Kogen Station (1,305 m), then a short transfer to Shirakaba-daira Station (1,308 m) and Ropeway 2 to Nishi-Hotakaguchi Station (2,156 m). Ropeway 1 departs hourly at :00 and :30 and Ropeway 2 at :15 and :45; the through one-way trip takes about 25 minutes. The official site lists year-round operation but warns that service can be suspended for bad weather or scheduled inspections; on December 17, 2026 the site posted that Ropeway 2 was suspended from the first departure because of strong winds, so check live operation status before travel. Seasonal first/last departures: April 1–November 30 first 08:30 / last 16:00 up from Shinhotaka Onsen Station and first 08:45 / last 16:45 down from Nishi-Hotakaguchi; August 1–31 and October weekends/holidays first 08:00 / last 16:00 up and 08:15 / 16:45 down; December 1–March 31 first 09:00 / last 15:30 up and 09:15 / 16:15 down (Ropeway 2 intermediate departures start 15 minutes later and end 30 minutes later). Ordinary adult through fares are ¥3,800 round trip / ¥2,400 one way (elementary child ¥1,900 / ¥1,200; junior high and older pay adult fare; preschool free with an adult); first-ropeway adult fares are ¥700 round trip / ¥500 one way and second-ropeway ¥3,700 / ¥2,300. Baggage over 6 kg needs a baggage ticket; group, student-group, charter, priority-boarding (¥300) and “Otoku-pon” package products are separate, and parking is paid (Shinhotaka Onsen lot about 160 cars ¥800/6 hours, No.2 lot about 85 cars ¥2,000/day, Nabedaira Kogen about 550 cars ¥800/6 hours and closed early November–late April, reservation climbers' lot about 80 cars ¥1,000/12 hours). The Nohi Bus Shinhotaka line runs from Takayama Nohi Bus Center beside JR Takayama Station to the Shinhotaka Ropeway stop in about 1 hour 35–45 minutes (adult one-way ¥2,200, child half; roughly hourly, with road/snow delays) and ends right by the ropeway; Okuhida is a separate mountain area from Takayama's old town, so allow a half-day or more and check weather and road conditions. On-site facilities include restaurants, shops, footbaths and the Konomori nature area with a 2.3 km nature trail; the rooftop observatory is exposed to wind and cold.",
+  "notesJa": "新穂高ロープウェイは岐阜県高山市奥飛騨温泉郷新穂高温泉（〒506-1421）にあります。第1ロープウェイで新穂高温泉駅（標高1,117m）から鍋平高原駅（1,305m）へ上がり、しらかば平駅（1,308m）へ移動して第2ロープウェイで西穂高口駅（2,156m）へ至る2区間のロープウェイです。第1ロープウェイは毎時00分・30分発、第2ロープウェイは毎時15分・45分発で、乗り継ぎの片道所要時間は約25分です。公式サイトでは通年営業とされつつ、天候不良や定期点検による運休があると案内されており、2026年12月17日には強風のため第2ロープウェイが始発から運行見合わせと掲載されていました。出発前に運行情報を確認してください。季節別の始発・終発は、4月1日〜11月30日が新穂高温泉駅上り8:30〜16:00・西穂高口駅下り8:45〜16:45、8月1日〜31日と10月の土日祝が上り8:00〜16:00・下り8:15〜16:45、12月1日〜3月31日が上り9:00〜15:30・下り9:15〜16:15です（しらかば平駅上りは15分遅れ、西穂高口駅下り終発は30分遅れ）。通常運賃は大人の第1・第2連絡で往復3,800円・片道2,400円（小学生1,900円・1,200円、中学生以上は大人料金、未就学児は大人同伴で無料）、第1ロープウェイは往復700円・片道500円、第2ロープウェイは往復3,700円・片道2,300円です。6kgを超える荷物は荷物券が必要で、団体・学生団体・貸切・優先乗車（300円）・「お得〜ポン」（大人4,500円）などは別料金です。駐車場は有料で、新穂高温泉駐車場約160台（普通車800円/6時間、バス2,900円/6時間、バイク500円/6時間）、新穂高第2駐車場約85台（2,000円/1日）、鍋平高原駐車場約550台（800円/6時間、11月上旬〜4月下旬冬季閉鎖）、予約制登山者駐車場約80台（1,000円/12時間）があります。濃飛バス新穂高線はJR高山駅隣の高山濃飛バスセンターから新穂高ロープウェイ停留所まで約1時間35〜45分（大人片道2,200円、小学生半額、概ね毎時運行、積雪や道路事情で遅延あり）でロープウェイ前に到着します。奥飛騨は高山市中心部の旧市街とは別の山間エリアで、移動には時間がかかるため天候・道路状況を含めて計画してください。施設内にはレストラン・売店・足湯・全長2.3kmの自然散策路を持つ頂の森があり、屋上展望台は風と寒さへの備えが必要です。",
+  "parking": "Paid parking: Shinhotaka Onsen lot about 160 cars (standard car ¥800/6 hours, bus ¥2,900/6 hours, motorcycle ¥500/6 hours); Shinhotaka No.2 lot about 85 cars (¥2,000/day); Nabedaira Kogen lot about 550 cars (¥800/6 hours, closed early November–late April); reservation-only climbers' lot about 80 cars (¥1,000/12 hours, closed in snowy season). The Shinhotaka Onsen lot is a 2–5 minute walk from Ropeway 1 and the Nabedaira Kogen lot is a 5–10 minute walk from Ropeway 2.",
+  "parkingJa": "駐車場は有料。新穂高温泉駐車場約160台（普通車800円/6時間、バス2,900円/6時間、バイク500円/6時間）、新穂高第2駐車場約85台（2,000円/1日）、鍋平高原駐車場約550台（800円/6時間、11月上旬〜4月下旬冬季閉鎖）、予約制登山者駐車場約80台（1,000円/12時間、降雪期営業中止）。新穂高温泉駐車場から第1ロープウェイ乗場まで徒歩2〜5分、鍋平高原駐車場から第2ロープウェイ乗場まで徒歩5〜10分です。",
+  "openingHours": "Open year-round, but service may be suspended for bad weather or scheduled inspections (the official site posted a No. 2 Ropeway wind suspension on December 17, 2026). Ropeway 1 departs hourly at :00 and :30; Ropeway 2 at :15 and :45; through trip about 25 minutes. Seasonal first/last departures: April 1–November 30 first 08:30 / last 16:00 up from Shinhotaka Onsen Station and 08:45 / 16:45 down from Nishi-Hotakaguchi; August 1–31 and October weekends/holidays 08:00 / 16:00 up and 08:15 / 16:45 down; December 1–March 31 09:00 / 15:30 up and 09:15 / 16:15 down.",
+  "openingHoursJa": "通年営業ですが、天候不良や定期点検で運休することがあります（2026年12月17日は強風のため第2ロープウェイが始発から運行見合わせと公式サイトに掲載）。第1ロープウェイは毎時00分・30分発、第2ロープウェイは毎時15分・45分発、乗り継ぎ片道約25分。季節別の始発・終発は、4月1日〜11月30日が新穂高温泉駅上り8:30〜16:00・西穂高口駅下り8:45〜16:45、8月1日〜31日と10月の土日祝が上り8:00〜16:00・下り8:15〜16:45、12月1日〜3月31日が上り9:00〜15:30・下り9:15〜16:15です。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-17",
+    "sourceUrl": "https://shinhotaka-ropeway.jp/price/"
+  },
+  "content": {
+    "en": {
+      "name": "Shinhotaka Ropeway",
+      "description": "A year-round two-stage ropeway in the Okuhida mountains of Takayama City, climbing from Shinhotaka Onsen Station (1,117 m) via Nabedaira Kogen and Shirakaba-daira to Nishi-Hotakaguchi Station (2,156 m), with a double-decker gondola and Northern Alps panoramas.",
+      "highlights": [
+        "Ride Japan's only double-decker gondola on the second stage to the 2,156 m Nishi-Hotakaguchi Station rooftop observatory",
+        "Take in 360-degree Northern Alps views including Yarigatake and Mount Kasa, and walk the Konomori nature area",
+        "Pair with Okuhida Onsen; check seasonal first/last departures and wind or maintenance suspensions before travelling"
+      ],
+      "notes": "Shinhotaka Ropeway is in Okuhida Onsenkyo, Takayama City, Gifu Prefecture (506-1421). The route has two stages: Ropeway 1 from Shinhotaka Onsen Station (1,117 m) to Nabedaira Kogen Station (1,305 m), then a short transfer to Shirakaba-daira Station (1,308 m) and Ropeway 2 to Nishi-Hotakaguchi Station (2,156 m). Ropeway 1 departs hourly at :00 and :30 and Ropeway 2 at :15 and :45; the through one-way trip takes about 25 minutes. The official site lists year-round operation but warns that service can be suspended for bad weather or scheduled inspections; on December 17, 2026 the site posted that Ropeway 2 was suspended from the first departure because of strong winds, so check live operation status before travel. Seasonal first/last departures: April 1–November 30 first 08:30 / last 16:00 up from Shinhotaka Onsen Station and first 08:45 / last 16:45 down from Nishi-Hotakaguchi; August 1–31 and October weekends/holidays first 08:00 / last 16:00 up and 08:15 / 16:45 down; December 1–March 31 first 09:00 / last 15:30 up and 09:15 / 16:15 down (Ropeway 2 intermediate departures start 15 minutes later and end 30 minutes later). Ordinary adult through fares are ¥3,800 round trip / ¥2,400 one way (elementary child ¥1,900 / ¥1,200; junior high and older pay adult fare; preschool free with an adult); first-ropeway adult fares are ¥700 round trip / ¥500 one way and second-ropeway ¥3,700 / ¥2,300. Baggage over 6 kg needs a baggage ticket; group, student-group, charter, priority-boarding (¥300) and “Otoku-pon” package products are separate, and parking is paid (Shinhotaka Onsen lot about 160 cars ¥800/6 hours, No.2 lot about 85 cars ¥2,000/day, Nabedaira Kogen about 550 cars ¥800/6 hours and closed early November–late April, reservation climbers' lot about 80 cars ¥1,000/12 hours). The Nohi Bus Shinhotaka line runs from Takayama Nohi Bus Center beside JR Takayama Station to the Shinhotaka Ropeway stop in about 1 hour 35–45 minutes (adult one-way ¥2,200, child half; roughly hourly, with road/snow delays) and ends right by the ropeway; Okuhida is a separate mountain area from Takayama's old town, so allow a half-day or more and check weather and road conditions. On-site facilities include restaurants, shops, footbaths and the Konomori nature area with a 2.3 km nature trail; the rooftop observatory is exposed to wind and cold.",
+      "parking": "Paid parking: Shinhotaka Onsen lot about 160 cars (standard car ¥800/6 hours, bus ¥2,900/6 hours, motorcycle ¥500/6 hours); Shinhotaka No.2 lot about 85 cars (¥2,000/day); Nabedaira Kogen lot about 550 cars (¥800/6 hours, closed early November–late April); reservation-only climbers' lot about 80 cars (¥1,000/12 hours, closed in snowy season). The Shinhotaka Onsen lot is a 2–5 minute walk from Ropeway 1 and the Nabedaira Kogen lot is a 5–10 minute walk from Ropeway 2.",
+      "openingHours": "Open year-round, but service may be suspended for bad weather or scheduled inspections (the official site posted a No. 2 Ropeway wind suspension on December 17, 2026). Ropeway 1 departs hourly at :00 and :30; Ropeway 2 at :15 and :45; through trip about 25 minutes. Seasonal first/last departures: April 1–November 30 first 08:30 / last 16:00 up from Shinhotaka Onsen Station and 08:45 / 16:45 down from Nishi-Hotakaguchi; August 1–31 and October weekends/holidays 08:00 / 16:00 up and 08:15 / 16:45 down; December 1–March 31 09:00 / 15:30 up and 09:15 / 16:15 down."
+    },
+    "ja": {
+      "name": "新穂高ロープウェイ",
+      "description": "岐阜県高山市奥飛騨温泉郷にある通年運行の2区間ロープウェイ。新穂高温泉駅（標高1,117m）から鍋平高原・しらかば平を経て西穂高口駅（2,156m）へ上がり、2階建てゴンドラと北アルプスの大パノラマを楽しめます。",
+      "highlights": [
+        "第2ロープウェイは日本唯一の2階建てゴンドラ。標高2,156mの西穂高口駅屋上展望台へ",
+        "槍ヶ岳や笠ヶ岳など北アルプスの360度パノラマと「頂の森」の自然散策",
+        "奥飛騨温泉郷と組み合わせやすいが、季節ごとの始発・終発と強風・点検による運休を確認"
+      ],
+      "notes": "新穂高ロープウェイは岐阜県高山市奥飛騨温泉郷新穂高温泉（〒506-1421）にあります。第1ロープウェイで新穂高温泉駅（標高1,117m）から鍋平高原駅（1,305m）へ上がり、しらかば平駅（1,308m）へ移動して第2ロープウェイで西穂高口駅（2,156m）へ至る2区間のロープウェイです。第1ロープウェイは毎時00分・30分発、第2ロープウェイは毎時15分・45分発で、乗り継ぎの片道所要時間は約25分です。公式サイトでは通年営業とされつつ、天候不良や定期点検による運休があると案内されており、2026年12月17日には強風のため第2ロープウェイが始発から運行見合わせと掲載されていました。出発前に運行情報を確認してください。季節別の始発・終発は、4月1日〜11月30日が新穂高温泉駅上り8:30〜16:00・西穂高口駅下り8:45〜16:45、8月1日〜31日と10月の土日祝が上り8:00〜16:00・下り8:15〜16:45、12月1日〜3月31日が上り9:00〜15:30・下り9:15〜16:15です（しらかば平駅上りは15分遅れ、西穂高口駅下り終発は30分遅れ）。通常運賃は大人の第1・第2連絡で往復3,800円・片道2,400円（小学生1,900円・1,200円、中学生以上は大人料金、未就学児は大人同伴で無料）、第1ロープウェイは往復700円・片道500円、第2ロープウェイは往復3,700円・片道2,300円です。6kgを超える荷物は荷物券が必要で、団体・学生団体・貸切・優先乗車（300円）・「お得〜ポン」（大人4,500円）などは別料金です。駐車場は有料で、新穂高温泉駐車場約160台（普通車800円/6時間、バス2,900円/6時間、バイク500円/6時間）、新穂高第2駐車場約85台（2,000円/1日）、鍋平高原駐車場約550台（800円/6時間、11月上旬〜4月下旬冬季閉鎖）、予約制登山者駐車場約80台（1,000円/12時間）があります。濃飛バス新穂高線はJR高山駅隣の高山濃飛バスセンターから新穂高ロープウェイ停留所まで約1時間35〜45分（大人片道2,200円、小学生半額、概ね毎時運行、積雪や道路事情で遅延あり）でロープウェイ前に到着します。奥飛騨は高山市中心部の旧市街とは別の山間エリアで、移動には時間がかかるため天候・道路状況を含めて計画してください。施設内にはレストラン・売店・足湯・全長2.3kmの自然散策路を持つ頂の森があり、屋上展望台は風と寒さへの備えが必要です。",
+      "parking": "駐車場は有料。新穂高温泉駐車場約160台（普通車800円/6時間、バス2,900円/6時間、バイク500円/6時間）、新穂高第2駐車場約85台（2,000円/1日）、鍋平高原駐車場約550台（800円/6時間、11月上旬〜4月下旬冬季閉鎖）、予約制登山者駐車場約80台（1,000円/12時間、降雪期営業中止）。新穂高温泉駐車場から第1ロープウェイ乗場まで徒歩2〜5分、鍋平高原駐車場から第2ロープウェイ乗場まで徒歩5〜10分です。",
+      "openingHours": "通年営業ですが、天候不良や定期点検で運休することがあります（2026年12月17日は強風のため第2ロープウェイが始発から運行見合わせと公式サイトに掲載）。第1ロープウェイは毎時00分・30分発、第2ロープウェイは毎時15分・45分発、乗り継ぎ片道約25分。季節別の始発・終発は、4月1日〜11月30日が新穂高温泉駅上り8:30〜16:00・西穂高口駅下り8:45〜16:45、8月1日〜31日と10月の土日祝が上り8:00〜16:00・下り8:15〜16:45、12月1日〜3月31日が上り9:00〜15:30・下り9:15〜16:15です。"
+    }
+  },
+  "officialWebsite": "https://shinhotaka-ropeway.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Shinhotaka_Ropeway_002.jpg/1280px-Shinhotaka_Ropeway_002.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Shinhotaka_Ropeway_002.jpg/1280px-Shinhotaka_Ropeway_002.jpg",
+  "heroImageSubject": {
+    "en": "Second Ropeway gondola at Shinhotaka Ropeway",
+    "ja": "新穂高ロープウェイ第2ロープウェイのゴンドラ"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Naokijp, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shinhotaka_Ropeway_002.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 2,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for the round-trip ropeway ride, transfer stops, rooftop observatory and a short walk in the Konomori area; 2–3 hours, longer with hiking or dining."
+  },
+  "walkingMin": 75,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Short station-area walks, stairs and the exposed rooftop observatory and nature paths; allow about 60–90 minutes on foot during a 2–3 hour visit. Station buildings have elevators and accessible toilets."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "High-altitude mountain setting from 1,117 m to 2,156 m with wind, rain, snow and cold; gondolas and station buildings offer some shelter but the observatory and nature area are exposed."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 9.1,
+    "couple": 9.2,
+    "summer": 8.8,
+    "winter": 8.6,
+    "rain": 5.8,
+    "food": 7.4,
+    "photography": 9.7,
+    "relaxation": 8.8,
+    "value": 8.4,
+    "uniqueness": 9.3,
+    "family": 8.8,
+    "nature": 9.6,
+    "walkability": 7.4
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.6,
+    "summer": 8.8,
+    "autumn": 9.4,
+    "winter": 8.2
+  },
+  "bestMonths": [4, 5, 6, 7, 8, 9, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Autumn foliage peaks around mid-October and spring brings fresh green over the Northern Alps; summer is cooler at altitude and winter offers snow scenery, but wind, cloud and cold can affect views and service year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-17",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 2400,
+      "max": 3800
+    },
+    "scope": "general_entry",
+    "basis": "Official Shinhotaka Ropeway price page lists ordinary adult through fares (Shinhotaka Onsen–Nishi-Hotakaguchi, Ropeway 1 + 2) at ¥3,800 round trip and ¥2,400 one way; elementary child ¥1,900 round trip / ¥1,200 one way; junior high school and older pay adult fares and preschool children are free with an adult. Separate section fares are adult ¥700 round trip / ¥500 one way for Ropeway 1 and ¥3,700 / ¥2,300 for Ropeway 2. Baggage over 6 kg, group and student-group fares, charter fares, ¥300 priority boarding and the ¥4,500 adult “Otoku-pon” package are separate; parking is paid. The official seasonal timetable changes first/last departures but no date-limited change to ordinary adult through fares is posted; weather and inspection suspensions affect operation, not the fare.",
+    "sourceUrls": [
+      "https://shinhotaka-ropeway.jp/price/",
+      "https://shinhotaka-ropeway.jp/en/price/",
+      "https://shinhotaka-ropeway.jp/access/"
+    ],
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_required_access",
+    "access": "bus",
+    "fare": [2200, 2200],
+    "fareBasis": "one_way",
+    "coverage": "all_required_access",
+    "sourceUrls": [
+      "https://www.nouhibus.co.jp/route_bus/shinhotaka-line/",
+      "https://www.nouhibus.co.jp/route_bus/shinhotaka-line-en/",
+      "https://shinhotaka-ropeway.jp/access/"
+    ],
+    "basis": "Official Nohi Bus Shinhotaka line page and timetable run from Takayama Nohi Bus Center (beside JR Takayama Station) to the Shinhotaka Ropeway stop in about 1 hour 35–45 minutes (for example 08:40–10:16 and 09:40–11:16), ending directly at the ropeway. The published fare table lists Takayama Bus Terminal to Shinhotaka Ropeway at ¥2,200 ordinary adult one way (elementary school child half). Buses run roughly hourly and boarding from Takayama does not require an advance reservation (reservation is required only for boarding from the Nakaoyakedake trailhead toward the ropeway). Road conditions, snow and Takayama traffic can cause significant delays. Okuhida is a separate mountain area from Takayama's old town, so this is a 1.5–2 hour each-way bus leg, not a walkable old-town hop; on-site parking is paid separately.",
+    "checkedAt": "2026-12-17",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "nearbyDestinationIds": ["okuhida", "hida-cave", "takayama-city"]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-17",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-17",
+    "freshness": "current",
+    "changeSummary": "KAI-529: added Shinhotaka Ropeway in Okuhida, Takayama City, as a region-scoped standalone sight with official two-stage operations, seasonal first/last departures, current wind-suspension caveat, verified ordinary adult through fares ¥3,800 round trip / ¥2,400 one way, Nohi Bus ¥2,200 one-way fare from Takayama with road caveats, paid parking details, and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://shinhotaka-ropeway.jp/",
+        "title": "Shinhotaka Ropeway official website",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://shinhotaka-ropeway.jp/price/",
+        "title": "Shinhotaka Ropeway: hours, seasonal timetable and fares",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://shinhotaka-ropeway.jp/en/price/",
+        "title": "Shinhotaka Ropeway: English hours and fares",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://shinhotaka-ropeway.jp/access/",
+        "title": "Shinhotaka Ropeway: access and parking",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://shinhotaka-ropeway.jp/en/access/",
+        "title": "Shinhotaka Ropeway: English access and parking",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://shinhotaka-ropeway.jp/about/",
+        "title": "Shinhotaka Ropeway: about",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://shinhotaka-ropeway.jp/info01/",
+        "title": "Shinhotaka Ropeway: facility guide",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://shinhotaka-ropeway.jp/season/",
+        "title": "Shinhotaka Ropeway: seasonal scenery",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.nouhibus.co.jp/route_bus/shinhotaka-line/",
+        "title": "Nohi Bus: Takayama–Shinhotaka Ropeway timetable and fares",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "official",
+        "url": "https://www.nouhibus.co.jp/route_bus/shinhotaka-line-en/",
+        "title": "Nohi Bus: Takayama–Shinhotaka Ropeway English timetable",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E7%A9%82%E9%AB%98%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4",
+        "title": "Japanese Wikipedia: 新穂高ロープウェイ",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://commons.wikimedia.org/wiki/File:Shinhotaka_Ropeway_002.jpg",
+        "title": "Wikimedia Commons: Shinhotaka Ropeway 002",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "government",
+        "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%96%B0%E7%A9%82%E9%AB%98%E6%B8%A9%E6%B3%89%E9%A7%85",
+        "title": "GSI address search: 新穂高温泉駅",
+        "accessedAt": "2026-12-17"
+      },
+      {
+        "type": "manual",
+        "url": "https://www.openstreetmap.org/?mlat=36.285882&mlon=137.575698#map=17/36.285882/137.575698",
+        "title": "OpenStreetMap coordinates: 36.285882, 137.575698",
+        "accessedAt": "2026-12-17"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://shinhotaka-ropeway.jp/about/",
+          "title": "Shinhotaka Ropeway: about",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shinhotaka-ropeway.jp/info01/",
+          "title": "Shinhotaka Ropeway: facility guide",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://shinhotaka-ropeway.jp/price/",
+          "title": "Shinhotaka Ropeway: hours, fares and operation notices",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shinhotaka-ropeway.jp/access/",
+          "title": "Shinhotaka Ropeway: access and parking",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shinhotaka-ropeway.jp/info01/",
+          "title": "Shinhotaka Ropeway: facility guide",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.nouhibus.co.jp/route_bus/shinhotaka-line/",
+          "title": "Nohi Bus: Shinhotaka line timetable and fares",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.nouhibus.co.jp/route_bus/shinhotaka-line-en/",
+          "title": "Nohi Bus: English timetable and fares",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shinhotaka-ropeway.jp/season/",
+          "title": "Shinhotaka Ropeway: seasonal scenery",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E7%A9%82%E9%AB%98%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4",
+          "title": "Japanese Wikipedia: 新穂高ロープウェイ",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://shinhotaka-ropeway.jp/price/",
+          "title": "Shinhotaka Ropeway: operating hours and seasonal timetable",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shinhotaka-ropeway.jp/en/price/",
+          "title": "Shinhotaka Ropeway: English operating hours",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shinhotaka-ropeway.jp/",
+          "title": "Shinhotaka Ropeway: operation status notice",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://shinhotaka-ropeway.jp/price/",
+          "title": "Shinhotaka Ropeway: ordinary fares",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shinhotaka-ropeway.jp/en/price/",
+          "title": "Shinhotaka Ropeway: English fare table",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shinhotaka-ropeway.jp/access/",
+          "title": "Shinhotaka Ropeway: parking fees",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "government",
+          "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%96%B0%E7%A9%82%E9%AB%98%E6%B8%A9%E6%B3%89%E9%A7%85",
+          "title": "GSI address search: 新穂高温泉駅",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "manual",
+          "url": "https://www.openstreetmap.org/?mlat=36.285882&mlon=137.575698#map=17/36.285882/137.575698",
+          "title": "OpenStreetMap coordinates: 36.285882, 137.575698",
+          "accessedAt": "2026-12-17"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.nouhibus.co.jp/route_bus/shinhotaka-line/",
+          "title": "Nohi Bus: Shinhotaka line timetable and fares",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://www.nouhibus.co.jp/route_bus/shinhotaka-line-en/",
+          "title": "Nohi Bus: Shinhotaka line English timetable and fares",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "type": "official",
+          "url": "https://shinhotaka-ropeway.jp/access/",
+          "title": "Shinhotaka Ropeway: access",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

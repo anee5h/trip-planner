@@ -64,7 +64,9 @@
       "sortOrder": 64
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "nearbyDestinationIds": ["hida-kisogawa", "gifu-magome-juku", "gifu-city"]
+  },
   "content": {
     "en": {
       "name": "Iwamura Castle",

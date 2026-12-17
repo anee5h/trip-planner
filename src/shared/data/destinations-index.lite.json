@@ -9784,11 +9784,12 @@
     },
     "businessHours": "Open access",
     "relationships": {
-      "featuredDestinationIds": ["gero-onsen"],
+      "featuredDestinationIds": ["gero-onsen", "gero-onsen-gassho-village"],
       "nearbyDestinationIds": [
-        "nagoya-city",
-        "shirakawa-village",
-        "nagano-city"
+        "gero-onsen",
+        "gero-onsen-gassho-village",
+        "takayama-city",
+        "gifu-city"
       ]
     }
   },
@@ -9894,7 +9895,12 @@
     },
     "businessHours": "Open access",
     "relationships": {
-      "parentDestinationId": "gero-city"
+      "parentDestinationId": "gero-city",
+      "nearbyDestinationIds": [
+        "gero-city",
+        "gero-onsen-gassho-village",
+        "takayama-city"
+      ]
     }
   },
   {
@@ -10130,7 +10136,8 @@
     },
     "businessHours": "09:00 - 17:00 (Last admission 16:30)",
     "relationships": {
-      "parentDestinationId": "gifu-city"
+      "parentDestinationId": "gifu-city",
+      "nearbyDestinationIds": ["gifu-city"]
     }
   },
   {
@@ -10223,9 +10230,15 @@
     "relationships": {
       "featuredDestinationIds": ["gifu-castle-gifu"],
       "nearbyDestinationIds": [
-        "nagoya-city",
+        "gifu-castle-gifu",
         "shirakawa-village",
-        "nagano-city"
+        "usuzumi-zakura",
+        "ibi-sekigahara-yoro",
+        "sekigahara-battlefield-memorial-museum",
+        "gifu-gujo-hachiman",
+        "gujo-sample-kobo",
+        "gifu-magome-juku",
+        "iwamura-castle"
       ]
     }
   },
@@ -10330,7 +10343,8 @@
     },
     "businessHours": "Open access (historic town); individual facilities have their own hours",
     "relationships": {
-      "gatewayHubId": "gifu-city"
+      "gatewayHubId": "gifu-city",
+      "nearbyDestinationIds": ["gujo-sample-kobo", "gifu-city", "gero-city"]
     }
   },
   {
@@ -10432,7 +10446,8 @@
     },
     "businessHours": "Open access",
     "relationships": {
-      "gatewayHubId": "gifu-city"
+      "gatewayHubId": "gifu-city",
+      "nearbyDestinationIds": ["iwamura-castle", "hida-kisogawa", "gifu-city"]
     }
   },
   {
@@ -37409,7 +37424,11 @@
     },
     "businessHours": "Open access",
     "relationships": {
-      "parentDestinationId": "takayama-city"
+      "nearbyDestinationIds": [
+        "shinhotaka-ropeway",
+        "hida-cave",
+        "takayama-city"
+      ]
     }
   },
   {
@@ -45164,7 +45183,7 @@
     "businessHours": "Open access",
     "relationships": {
       "featuredDestinationIds": [],
-      "nearbyDestinationIds": ["nagoya-city", "nagano-city", "inuyama-city"],
+      "nearbyDestinationIds": ["takayama-city", "hida-no-sato"],
       "relatedDestinationIds": ["takayama-city"]
     }
   },
@@ -47378,7 +47397,7 @@
     "walkingMin": 360,
     "indoorPercent": 50,
     "recommendedVisitHours": {
-      "min": 7,
+      "min": 8,
       "max": 12
     },
     "collections": [],
@@ -47435,11 +47454,22 @@
     },
     "businessHours": "Open access",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "takayama-sanmachi",
+        "miyagawa-morning-market",
+        "takayama-jinya",
+        "hida-no-sato"
+      ],
       "nearbyDestinationIds": [
-        "nagoya-city",
+        "takayama-sanmachi",
+        "miyagawa-morning-market",
+        "takayama-jinya",
+        "hida-no-sato",
         "shirakawa-village",
-        "nagano-city"
+        "okuhida",
+        "hida-cave",
+        "shinhotaka-ropeway",
+        "gero-city"
       ]
     }
   },
@@ -89888,7 +89918,9 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open access (castle ruins; see official site for seasonal hours)",
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": ["hida-kisogawa", "gifu-magome-juku", "gifu-city"]
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -99669,7 +99701,13 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open access (park; facility hours vary by season and area)",
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": [
+        "sekigahara-battlefield-memorial-museum",
+        "gifu-city",
+        "usuzumi-zakura"
+      ]
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -99767,7 +99805,9 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open access (park; facility hours vary by season and area)",
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": ["iwamura-castle", "gifu-magome-juku"]
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -103093,7 +103133,13 @@
     "walkingIntensity": "medium",
     "openingHours": "Open access (streets); individual museums vary",
     "relationships": {
-      "parentDestinationId": "takayama-city"
+      "parentDestinationId": "takayama-city",
+      "nearbyDestinationIds": [
+        "takayama-city",
+        "miyagawa-morning-market",
+        "takayama-jinya",
+        "hida-no-sato"
+      ]
     },
     "editorialLifecycle": "published"
   },
@@ -103595,7 +103641,9 @@
     },
     "walkingIntensity": "medium",
     "businessHours": "Open daily; hours vary by season (see official site)",
-    "relationships": {},
+    "relationships": {
+      "nearbyDestinationIds": ["okuhida", "shinhotaka-ropeway", "takayama-city"]
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -134809,6 +134857,1241 @@
         "iga-ueno-castle",
         "iga-ryu-ninja-museum"
       ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "hida-no-sato",
+    "name": "Hida no Sato",
+    "nameJa": "飛騨の里",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Gifu:takayama",
+    "aliases": [
+      "飛騨の里",
+      "ひだのさと",
+      "Hida no Sato",
+      "Hida Folk Village",
+      "飛騨民俗村",
+      "Hida Minzoku Mura",
+      "Hida no Sato (Hida Folk Village)"
+    ],
+    "prefecture": "Gifu",
+    "region": "Chubu",
+    "categories": [
+      "Museum",
+      "Open-air Museum",
+      "Heritage",
+      "History",
+      "Culture",
+      "Family"
+    ],
+    "tags": [
+      "Hida no Sato",
+      "飛騨の里",
+      "Hida Folk Village",
+      "飛騨民俗村",
+      "Takayama",
+      "高山",
+      "Hida",
+      "飛騨",
+      "Gifu",
+      "岐阜",
+      "Open-air Museum",
+      "野外博物館",
+      "Gassho-zukuri",
+      "合掌造り",
+      "Heritage",
+      "遺産",
+      "Museum",
+      "博物館",
+      "Family",
+      "家族"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/2002-10-13_Hida_Folk_Village_House1.jpg/1280px-2002-10-13_Hida_Folk_Village_House1.jpg",
+    "heroImageSubject": {
+      "en": "Traditional thatched house at Hida no Sato",
+      "ja": "飛騨の里の茅葺き民家"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/2002-10-13_Hida_Folk_Village_House1.jpg/1280px-2002-10-13_Hida_Folk_Village_House1.jpg",
+    "description": "An open-air museum in Takayama City showing more than 30 relocated traditional Hida buildings, including thatched gassho-zukuri farmhouses, storehouses, a shrine and craft workshops, on a hillside about 10 minutes by bus from JR Takayama Station.",
+    "highlights": [
+      "Walk among more than 30 relocated traditional buildings, including gassho-zukuri farmhouses, storehouses and the Arai House",
+      "See seasonal Hida craft demonstrations and village events, and look out over the town from the hillside paths and Goami Pond",
+      "A practical rainy-day Hida stop with house interiors to explore, free umbrella loans and wheelchair or stroller loans (winter conditions apply)"
+    ],
+    "coordinates": {
+      "lat": 36.131779,
+      "lng": 137.235794
+    },
+    "officialWebsite": "https://hidanosato.com/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.8,
+      "summer": 8.4,
+      "autumn": 9.3,
+      "winter": 7.4
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Spring fresh green and autumn foliage are the strongest seasons for the outdoor village; winter illuminations are attractive but snow, cold and loan restrictions affect visits, while summer is green and humid."
+    },
+    "bestMonths": [4, 5, 6, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 90,
+    "indoorPercent": 20,
+    "recommendedVisitHours": {
+      "min": 2,
+      "max": 3
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.7,
+      "couple": 8.7,
+      "summer": 8.2,
+      "winter": 7.6,
+      "rain": 6.8,
+      "food": 6.5,
+      "photography": 9.2,
+      "relaxation": 8.8,
+      "value": 8.6,
+      "uniqueness": 9.1,
+      "family": 9,
+      "historyAndCulture": 9.3,
+      "walkability": 8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 700,
+        "max": 700
+      },
+      "scope": "general_entry",
+      "basis": "Official Hida no Sato site lists ordinary adult admission at ¥700 (tax included), elementary and junior high school children ¥200, group (20+) adult ¥600 / child ¥150, and free admission for disability-certificate holders presenting their certificate. On-site parking (standard car ¥300 per day, large bus ¥1,000 per day), the common admission ticket with Hida Takayama Museum of Art (adult ¥2,500), date-limited illumination evenings (adult ¥300 / child ¥100) and craft experiences are separate. No date-limited change to the ordinary adult admission is posted; the site notes a full charter closure May 22–23, 2027.",
+      "sourceUrls": [
+        "https://hidanosato.com/",
+        "https://hidanosato.com/access/",
+        "https://hidanosato.com/faq/",
+        "https://www.hidatakayama.or.jp/spot/detail_1104.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Hida no Sato / Hida Takayama Museum of Art common admission ticket (adult)",
+          "price": 2500,
+          "sourceUrl": "https://hidanosato.com/"
+        },
+        {
+          "name": "On-site parking (standard car per day)",
+          "price": 300,
+          "sourceUrl": "https://hidanosato.com/access/"
+        },
+        {
+          "name": "Date-limited illumination evening admission (adult; child ¥100)",
+          "price": 300,
+          "sourceUrl": "https://hidanosato.com/"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "verified_required_access",
+      "access": "bus",
+      "fare": [100, 210],
+      "fareBasis": "one_way",
+      "coverage": "all_required_access",
+      "sourceUrls": [
+        "https://hidanosato.com/access/",
+        "https://www.nouhibus.co.jp/route_bus/takayama_city_line/"
+      ],
+      "basis": "Official Hida no Sato access page places the Hida no Sato bus stop beside the site and points visitors to the city loop Sarubobo Bus from Takayama Nohi Bus Center (next to JR Takayama Station). The Nohi Bus city-loop timetable effective November 2, 2026 runs from the bus center to Hida no Sato in about 9 minutes, and its fare table lists Sarubobo Bus at ¥100–210 per ride (children half) with a ¥1,000 Hida no Sato set ticket covering the round-trip bus and admission. The official English page also mentions a 20–30 minute walk from JR Takayama Station, but the current Japanese access page directs visitors to bus or taxi; the bus fare range is stored as verified access. On-site parking is separate (standard car ¥300, large bus ¥1,000).",
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "medium",
+    "comfort": {
+      "heatTolerance": 6,
+      "rainFriendly": 4,
+      "walkingIntensity": 3
+    },
+    "openingHours": "08:30–17:00 daily, open year-round with no fixed closing days. Posted full charter closure May 22–23, 2027 for the Hida Takayama Jazz Festival (ticket holders only); date-limited illumination evenings and seasonal events have separate hours; check official notices for temporary changes.",
+    "relationships": {
+      "parentDestinationId": "takayama-city",
+      "nearbyDestinationIds": [
+        "takayama-city",
+        "takayama-sanmachi",
+        "miyagawa-morning-market",
+        "takayama-jinya"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "miyagawa-morning-market",
+    "name": "Miyagawa Morning Market",
+    "nameJa": "宮川朝市",
+    "kind": "market",
+    "role": "poi",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Gifu:takayama",
+    "aliases": [
+      "宮川朝市",
+      "みやがわあさいち",
+      "Hida-Takayama Miyagawa Morning Market",
+      "飛騨高山宮川朝市",
+      "Miyagawa Morning Market",
+      "Miyagawa Asaichi"
+    ],
+    "prefecture": "Gifu",
+    "region": "Chubu",
+    "categories": [
+      "Market",
+      "Morning Market",
+      "Food",
+      "Local Food",
+      "Culture",
+      "Sightseeing"
+    ],
+    "tags": [
+      "Miyagawa Morning Market",
+      "宮川朝市",
+      "Miyagawa",
+      "宮川",
+      "Takayama",
+      "高山",
+      "Hida",
+      "飛騨",
+      "Gifu",
+      "岐阜",
+      "Morning Market",
+      "朝市",
+      "Market",
+      "市場",
+      "Local Food",
+      "ご当地グルメ",
+      "Food",
+      "グルメ"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Hida-Takayama_Miyagawa_Morning_Market_%2815668520238%29.jpg/1280px-Hida-Takayama_Miyagawa_Morning_Market_%2815668520238%29.jpg",
+    "heroImageSubject": {
+      "en": "Stalls at Miyagawa Morning Market beside the Miya River",
+      "ja": "宮川沿いに並ぶ宮川朝市の店舗"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Hida-Takayama_Miyagawa_Morning_Market_%2815668520238%29.jpg/1280px-Hida-Takayama_Miyagawa_Morning_Market_%2815668520238%29.jpg",
+    "description": "A daily riverside morning market along roughly 700 metres of the Miya River in Takayama's Shimo-Sannomachi district, with about 30 stalls selling local vegetables, fruit, pickles, snacks, flowers, crafts and souvenirs beside the old town.",
+    "highlights": [
+      "Browse roughly 30 white market tents along the Miya River between Kaji and Yayoi bridges",
+      "Shop for Hida vegetables, pickles, sarubobo crafts and seasonal flowers directly from local vendors",
+      "Pairs naturally with Takayama Sanmachi and Takayama Jinya, about 10 minutes on foot from JR Takayama Station"
+    ],
+    "coordinates": {
+      "lat": 36.144694,
+      "lng": 137.257852
+    },
+    "officialWebsite": "https://www.asaichi.net/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.6,
+      "summer": 8.4,
+      "autumn": 8.8,
+      "winter": 7.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Spring through autumn bring the widest produce and flower selection; autumn harvest and foliage are especially strong, while winter is quieter with fewer stalls and cold mornings."
+    },
+    "bestMonths": [4, 5, 6, 9, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 60,
+    "indoorPercent": 10,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.5,
+      "couple": 8.3,
+      "summer": 8.2,
+      "winter": 7.2,
+      "rain": 4.8,
+      "food": 9.2,
+      "photography": 8.8,
+      "relaxation": 8.4,
+      "value": 9,
+      "uniqueness": 8.5,
+      "family": 8.2,
+      "walkability": 9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "The market is an open public riverside street area with no admission ticket; individual stalls, food, drinks, crafts and souvenirs are paid separately to each vendor. No single general admission product applies. Weather can reduce the number of stalls, and some vendors sell out or close early.",
+      "sourceUrls": [
+        "https://www.asaichi.net/information/index.html",
+        "https://www.asaichi.net/language/english.html",
+        "https://www.hidatakayama.or.jp/spot/detail_1127.html",
+        "https://www.asaichi.net/access/index.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "The official Hida-Takayama tourism guide says Miyagawa Morning Market is about 10 minutes on foot from JR Takayama Station, along the Miya River east bank between Kaji Bridge and Yayoi Bridge (about 700 metres), and notes there is no large parking lot nearby; the market association advises walking from nearby lodging and links city parking availability.",
+      "walkingMinutes": 10,
+      "sourceUrls": [
+        "https://www.hidatakayama.or.jp/spot/detail_1127.html",
+        "https://www.asaichi.net/access/index.html",
+        "https://www.asaichi.net/language/english.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 6,
+      "rainFriendly": 2,
+      "walkingIntensity": 2
+    },
+    "openingHours": "Held every morning: 07:00–12:00 April–November and 08:00–12:00 December–March. Set-up and clean-up happen within these hours, so arrive with time to spare; some stalls sell out or close early, and weather can reduce the number of stalls.",
+    "relationships": {
+      "parentDestinationId": "takayama-city",
+      "nearbyDestinationIds": [
+        "takayama-city",
+        "takayama-sanmachi",
+        "takayama-jinya",
+        "hida-no-sato"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "takayama-jinya",
+    "name": "Takayama Jinya",
+    "nameJa": "高山陣屋",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Gifu:takayama",
+    "aliases": [
+      "高山陣屋",
+      "たかやまじんや",
+      "Takayama Jinya",
+      "Takayama Jin'ya",
+      "Historic Site Takayama Jinya",
+      "国指定史跡高山陣屋"
+    ],
+    "prefecture": "Gifu",
+    "region": "Chubu",
+    "categories": ["Museum", "Heritage", "History", "Culture", "Historic Site"],
+    "tags": [
+      "Takayama Jinya",
+      "高山陣屋",
+      "Takayama",
+      "高山",
+      "Hida",
+      "飛騨",
+      "Gifu",
+      "岐阜",
+      "Edo Period",
+      "江戸時代",
+      "Historic Site",
+      "史跡",
+      "Museum",
+      "博物館",
+      "Heritage",
+      "遺産"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/2024-10-27_Takayama_Jinya.jpg/1280px-2024-10-27_Takayama_Jinya.jpg",
+    "heroImageSubject": {
+      "en": "Takayama Jinya historic government office",
+      "ja": "国指定史跡 高山陣屋"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/2024-10-27_Takayama_Jinya.jpg/1280px-2024-10-27_Takayama_Jinya.jpg",
+    "description": "The only surviving Edo-period daikan/gundai government office complex in Japan, in central Takayama, with preserved courtrooms, tatami rooms, a vast rice storehouse and a garden, about 10 minutes on foot from JR Takayama Station.",
+    "highlights": [
+      "Explore the surviving Edo-period government office, including the Oshirasu hearing room, Ohroma hall and the daikan's residence",
+      "See the massive Ontsukura rice storehouse with its stone-weighted roof and the Seigaiha wave painting",
+      "Central old-town location about 10 minutes on foot from JR Takayama Station; allow about 30–60 minutes"
+    ],
+    "coordinates": {
+      "lat": 36.139629,
+      "lng": 137.25769
+    },
+    "officialWebsite": "https://jinya.gifu.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.8,
+      "summer": 8.3,
+      "autumn": 8.8,
+      "winter": 7.8
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "The museum is visitable year-round, while the garden, old-town setting and nearby streets are most comfortable in spring and autumn; winter is cold inside the unheated building and summer can be humid."
+    },
+    "bestMonths": [4, 5, 6, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "low",
+    "walkingMin": 60,
+    "indoorPercent": 85,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 1.5
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.8,
+      "couple": 8.6,
+      "summer": 8.2,
+      "winter": 7.8,
+      "rain": 8.8,
+      "food": 6.8,
+      "photography": 8.6,
+      "relaxation": 8.4,
+      "value": 8.6,
+      "uniqueness": 9,
+      "family": 7.8,
+      "historyAndCulture": 9.5,
+      "walkability": 8.2
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.8,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"designation-tier-6\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 500,
+        "max": 500
+      },
+      "scope": "general_entry",
+      "basis": "Official Takayama Jinya guide lists individual adult admission at ¥500 (revised April 1, 2026), group (30+) adult ¥450, and free admission for high school students and younger (student ID may be requested). Holders of listed welfare, disability, mental-health, developmental, specified-disease, war-injury or atomic-bomb certificates are exempt. No date-limited change to the ordinary adult admission is posted; paid city parking, events and experiences are separate.",
+      "sourceUrls": [
+        "https://jinya.gifu.jp/guide/info/",
+        "https://jinya.gifu.jp/news/information/p642/",
+        "https://jinya.gifu.jp/guide/access/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "The official Takayama Jinya access page says Takayama Station and Takayama Nohi Bus Center are about 10 minutes on foot from the site; it also lists the Machinami Bus to Takayama Jinya-mae taking about 8 minutes. There is no dedicated parking, so paid city lots are used separately.",
+      "walkingMinutes": 10,
+      "sourceUrls": [
+        "https://jinya.gifu.jp/guide/access/",
+        "https://jinya.gifu.jp/guide/info/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 5,
+      "rainFriendly": 8,
+      "walkingIntensity": 1
+    },
+    "openingHours": "April 1–October 31 08:45–17:00 (last entry 16:30); November 1–March 31 08:45–16:30 (last entry 16:00). Closed during the New Year holidays and may close temporarily in bad weather or for facility management; a posted all-day closure is scheduled for January 26, 2027 (maintenance and fire drill).",
+    "relationships": {
+      "parentDestinationId": "takayama-city",
+      "nearbyDestinationIds": [
+        "takayama-city",
+        "takayama-sanmachi",
+        "miyagawa-morning-market",
+        "hida-no-sato"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "shinhotaka-ropeway",
+    "name": "Shinhotaka Ropeway",
+    "nameJa": "新穂高ロープウェイ",
+    "kind": "viewpoint",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Gifu:takayama",
+    "aliases": [
+      "新穂高ロープウェイ",
+      "しんほたかろーぷうぇい",
+      "Shin-Hotaka Ropeway",
+      "Shinhotaka Ropeway",
+      "新穂高温泉駅",
+      "西穂高口駅"
+    ],
+    "prefecture": "Gifu",
+    "region": "Chubu",
+    "categories": [
+      "Ropeway",
+      "Gondola",
+      "Viewpoint",
+      "Mountain",
+      "Nature",
+      "Photography"
+    ],
+    "tags": [
+      "Shinhotaka Ropeway",
+      "新穂高ロープウェイ",
+      "Okuhida",
+      "奥飛騨",
+      "Takayama",
+      "高山",
+      "Hida",
+      "飛騨",
+      "Gifu",
+      "岐阜",
+      "Ropeway",
+      "ロープウェイ",
+      "Gondola",
+      "ゴンドラ",
+      "Northern Alps",
+      "北アルプス",
+      "Mountain",
+      "山",
+      "Viewpoint",
+      "展望"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Shinhotaka_Ropeway_002.jpg/1280px-Shinhotaka_Ropeway_002.jpg",
+    "heroImageSubject": {
+      "en": "Second Ropeway gondola at Shinhotaka Ropeway",
+      "ja": "新穂高ロープウェイ第2ロープウェイのゴンドラ"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Shinhotaka_Ropeway_002.jpg/1280px-Shinhotaka_Ropeway_002.jpg",
+    "description": "A year-round two-stage ropeway in the Okuhida mountains of Takayama City, climbing from Shinhotaka Onsen Station (1,117 m) via Nabedaira Kogen and Shirakaba-daira to Nishi-Hotakaguchi Station (2,156 m), with a double-decker gondola and Northern Alps panoramas.",
+    "highlights": [
+      "Ride Japan's only double-decker gondola on the second stage to the 2,156 m Nishi-Hotakaguchi Station rooftop observatory",
+      "Take in 360-degree Northern Alps views including Yarigatake and Mount Kasa, and walk the Konomori nature area",
+      "Pair with Okuhida Onsen; check seasonal first/last departures and wind or maintenance suspensions before travelling"
+    ],
+    "coordinates": {
+      "lat": 36.285882,
+      "lng": 137.575698
+    },
+    "officialWebsite": "https://shinhotaka-ropeway.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.6,
+      "summer": 8.8,
+      "autumn": 9.4,
+      "winter": 8.2
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Autumn foliage peaks around mid-October and spring brings fresh green over the Northern Alps; summer is cooler at altitude and winter offers snow scenery, but wind, cloud and cold can affect views and service year-round."
+    },
+    "bestMonths": [4, 5, 6, 7, 8, 9, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "high",
+    "walkingMin": 75,
+    "indoorPercent": 15,
+    "recommendedVisitHours": {
+      "min": 2,
+      "max": 3
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 9.1,
+      "couple": 9.2,
+      "summer": 8.8,
+      "winter": 8.6,
+      "rain": 5.8,
+      "food": 7.4,
+      "photography": 9.7,
+      "relaxation": 8.8,
+      "value": 8.4,
+      "uniqueness": 9.3,
+      "family": 8.8,
+      "nature": 9.6,
+      "walkability": 7.4
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 2400,
+        "max": 3800
+      },
+      "scope": "general_entry",
+      "basis": "Official Shinhotaka Ropeway price page lists ordinary adult through fares (Shinhotaka Onsen–Nishi-Hotakaguchi, Ropeway 1 + 2) at ¥3,800 round trip and ¥2,400 one way; elementary child ¥1,900 round trip / ¥1,200 one way; junior high school and older pay adult fares and preschool children are free with an adult. Separate section fares are adult ¥700 round trip / ¥500 one way for Ropeway 1 and ¥3,700 / ¥2,300 for Ropeway 2. Baggage over 6 kg, group and student-group fares, charter fares, ¥300 priority boarding and the ¥4,500 adult “Otoku-pon” package are separate; parking is paid. The official seasonal timetable changes first/last departures but no date-limited change to ordinary adult through fares is posted; weather and inspection suspensions affect operation, not the fare.",
+      "sourceUrls": [
+        "https://shinhotaka-ropeway.jp/price/",
+        "https://shinhotaka-ropeway.jp/en/price/",
+        "https://shinhotaka-ropeway.jp/access/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_required_access",
+      "access": "bus",
+      "fare": [2200, 2200],
+      "fareBasis": "one_way",
+      "coverage": "all_required_access",
+      "sourceUrls": [
+        "https://www.nouhibus.co.jp/route_bus/shinhotaka-line/",
+        "https://www.nouhibus.co.jp/route_bus/shinhotaka-line-en/",
+        "https://shinhotaka-ropeway.jp/access/"
+      ],
+      "basis": "Official Nohi Bus Shinhotaka line page and timetable run from Takayama Nohi Bus Center (beside JR Takayama Station) to the Shinhotaka Ropeway stop in about 1 hour 35–45 minutes (for example 08:40–10:16 and 09:40–11:16), ending directly at the ropeway. The published fare table lists Takayama Bus Terminal to Shinhotaka Ropeway at ¥2,200 ordinary adult one way (elementary school child half). Buses run roughly hourly and boarding from Takayama does not require an advance reservation (reservation is required only for boarding from the Nakaoyakedake trailhead toward the ropeway). Road conditions, snow and Takayama traffic can cause significant delays. Okuhida is a separate mountain area from Takayama's old town, so this is a 1.5–2 hour each-way bus leg, not a walkable old-town hop; on-site parking is paid separately.",
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "medium",
+    "comfort": {
+      "heatTolerance": 4,
+      "rainFriendly": 3,
+      "walkingIntensity": 3
+    },
+    "openingHours": "Open year-round, but service may be suspended for bad weather or scheduled inspections (the official site posted a No. 2 Ropeway wind suspension on December 17, 2026). Ropeway 1 departs hourly at :00 and :30; Ropeway 2 at :15 and :45; through trip about 25 minutes. Seasonal first/last departures: April 1–November 30 first 08:30 / last 16:00 up from Shinhotaka Onsen Station and 08:45 / 16:45 down from Nishi-Hotakaguchi; August 1–31 and October weekends/holidays 08:00 / 16:00 up and 08:15 / 16:45 down; December 1–March 31 09:00 / 15:30 up and 09:15 / 16:15 down.",
+    "relationships": {
+      "nearbyDestinationIds": ["okuhida", "hida-cave", "takayama-city"]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "sekigahara-battlefield-memorial-museum",
+    "name": "Sekigahara Battlefield Memorial Museum",
+    "nameJa": "岐阜関ケ原古戦場記念館",
+    "kind": "museum",
+    "role": "standalone",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Gifu:sekigahara",
+    "aliases": [
+      "岐阜関ケ原古戦場記念館",
+      "ぎふせきがはらこせんじょうきねんかん",
+      "Gifu Sekigahara Battlefield Memorial Museum",
+      "Sekigahara Battlefield Memorial Museum",
+      "Sekigahara Memorial Museum",
+      "関ケ原古戦場記念館",
+      "関ヶ原古戦場記念館"
+    ],
+    "prefecture": "Gifu",
+    "region": "Chubu",
+    "categories": [
+      "Museum",
+      "History",
+      "Culture",
+      "Heritage",
+      "Indoor",
+      "Family"
+    ],
+    "tags": [
+      "Sekigahara Battlefield Memorial Museum",
+      "岐阜関ケ原古戦場記念館",
+      "Sekigahara",
+      "関ケ原",
+      "Gifu",
+      "岐阜",
+      "Battle of Sekigahara",
+      "関ケ原の戦い",
+      "Museum",
+      "博物館",
+      "History",
+      "歴史",
+      "Indoor",
+      "屋内"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Gifu_Sekigahara_Battlefield_Memorial_Museum.jpg/1280px-Gifu_Sekigahara_Battlefield_Memorial_Museum.jpg",
+    "heroImageSubject": {
+      "en": "Gifu Sekigahara Battlefield Memorial Museum building and annex",
+      "ja": "岐阜関ケ原古戦場記念館の本館と別館"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Gifu_Sekigahara_Battlefield_Memorial_Museum.jpg/1280px-Gifu_Sekigahara_Battlefield_Memorial_Museum.jpg",
+    "description": "A modern museum in Sekigahara Town explaining the 1600 Battle of Sekigahara through the Ground Vision floor screen, a theater experience, collection exhibits and a fifth-floor observation deck, about a 10-minute walk north of JR Sekigahara Station.",
+    "highlights": [
+      "Start with the Ground Vision floor screen and theater telling the story of the Battle of Sekigahara",
+      "Explore the second-floor collection exhibits and fifth-floor observation deck over the battlefield plain",
+      "About 10 minutes on foot from JR Sekigahara Station; free parking and an adjacent café/restaurant in the annex"
+    ],
+    "coordinates": {
+      "lat": 35.367092,
+      "lng": 136.465561
+    },
+    "officialWebsite": "https://sekigahara.pref.gifu.lg.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.7,
+      "summer": 8.6,
+      "autumn": 8.8,
+      "winter": 8.5
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "The museum is indoor and open year-round; spring and autumn are most comfortable for walking the nearby battlefield sites, while the museum itself is a practical rainy day stop."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year",
+    "weatherDependence": "low",
+    "walkingMin": 60,
+    "indoorPercent": 95,
+    "recommendedVisitHours": {
+      "min": 1.5,
+      "max": 3
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.8,
+      "couple": 8.4,
+      "summer": 8.6,
+      "winter": 8.6,
+      "rain": 9.2,
+      "food": 7.4,
+      "photography": 8.2,
+      "relaxation": 8.2,
+      "value": 8.8,
+      "uniqueness": 8.8,
+      "family": 8.5,
+      "historyAndCulture": 9.4,
+      "walkability": 9
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.1,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-6\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 500,
+        "max": 500
+      },
+      "scope": "general_entry",
+      "basis": "Official museum guide lists ordinary individual general admission at ¥500 (group 20+ ¥400), high school and university students ¥300 (group ¥240), junior high school students and younger free, annual pass ¥1,200 general / ¥800 high school and university, and free admission for holders of disability certificates or designated intractable disease recipient certificates plus one caregiver. Special exhibitions may have a special fee; the first-floor Ground Vision and theater are included with admission (advance reservation recommended for guaranteed entry), while the annex shop, café/restaurant, lockers and separate large-bus arrangements are not admission charges.",
+      "sourceUrls": [
+        "https://sekigahara.pref.gifu.lg.jp/guide/",
+        "https://www.kankou-gifu.jp/spot/detail_7168.html",
+        "https://www.sekigahara1600.com/spot/kinenkan.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "The official Gifu Prefecture tourism page says the memorial museum is about 10 minutes on foot north from JR Sekigahara Station; the museum's own guide gives JR access from Nagoya to Sekigahara Station (about 45 minutes) and by car about 5 minutes north of Sekigahara IC. Free parking (about 100 cars) is available at the museum.",
+      "walkingMinutes": 10,
+      "sourceUrls": [
+        "https://www.kankou-gifu.jp/spot/detail_7168.html",
+        "https://sekigahara.pref.gifu.lg.jp/guide/",
+        "https://www.sekigahara1600.com/spot/kinenkan.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 9,
+      "rainFriendly": 9,
+      "walkingIntensity": 1
+    },
+    "openingHours": "09:30–17:00 (last entry 16:30). Closed Mondays (if Monday is a national holiday, the next weekday) and December 29–January 3. The 1F Ground Vision and theater run from 09:45 every 15 minutes with the last show at 15:45; advance booking gets priority for guaranteed entry; check the official calendar for special openings or closures.",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "ibi-sekigahara-yoro",
+        "gifu-city",
+        "usuzumi-zakura"
+      ]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "gero-onsen-gassho-village",
+    "name": "Gero Onsen Gassho Village",
+    "nameJa": "下呂温泉合掌村",
+    "kind": "museum",
+    "role": "poi",
+    "importance": "major",
+    "placeType": "destination",
+    "municipalityId": "Gifu:gero",
+    "aliases": [
+      "下呂温泉合掌村",
+      "げろおんせんがっしょうむら",
+      "Gero Onsen Gassho Village",
+      "Gassho Village",
+      "Gero Gassho-mura",
+      "下呂温泉 合掌村"
+    ],
+    "prefecture": "Gifu",
+    "region": "Chubu",
+    "categories": [
+      "Museum",
+      "Open-air Museum",
+      "Heritage",
+      "History",
+      "Culture",
+      "Nature",
+      "Family"
+    ],
+    "tags": [
+      "Gero Onsen Gassho Village",
+      "下呂温泉合掌村",
+      "Gero",
+      "下呂",
+      "Gifu",
+      "岐阜",
+      "Gassho-zukuri",
+      "合掌造り",
+      "Open-air Museum",
+      "野外博物館",
+      "Heritage",
+      "遺産",
+      "Museum",
+      "博物館",
+      "Onsen",
+      "温泉",
+      "Family",
+      "家族",
+      "Old Odo House",
+      "旧大戸家住宅"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Gero_Onsen_Gassho-mura_1.jpg/1280px-Gero_Onsen_Gassho-mura_1.jpg",
+    "heroImageSubject": {
+      "en": "Gassho-zukuri houses at Gero Onsen Gassho Village",
+      "ja": "下呂温泉合掌村の合掌造り家屋"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Gero_Onsen_Gassho-mura_1.jpg/1280px-Gero_Onsen_Gassho-mura_1.jpg",
+    "description": "An open-air museum in Gero Onsen with ten relocated gassho-zukuri houses centred on the nationally important Old Odo House, a folk museum, craft workshops, a hillside seasonal garden and footbath, about 6 minutes by bus or 20 minutes on foot from JR Gero Station.",
+    "highlights": [
+      "Explore ten relocated gassho-zukuri farmhouses, including the National Important Cultural Property Old Odo House",
+      "Walk the seasonal garden of cherry and maple trees, try the footbath and visit the folk museum and craft studios",
+      "Family stop with a 175-metre roller slide (¥100) and hands-on pottery, painting and washi experiences separate from admission"
+    ],
+    "coordinates": {
+      "lat": 35.808399,
+      "lng": 137.250092
+    },
+    "officialWebsite": "https://www.gero-gassho.jp/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.8,
+      "summer": 8.3,
+      "autumn": 9,
+      "winter": 7.4
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Cherry blossoms in early April, fresh green, and maple foliage from early November are the scenic peaks; the village is open year-round but summer is humid and winter can bring snow and cold."
+    },
+    "bestMonths": [4, 5, 6, 10, 11],
+    "bestSeason": "Spring & Autumn",
+    "weatherDependence": "moderate",
+    "walkingMin": 90,
+    "indoorPercent": 25,
+    "recommendedVisitHours": {
+      "min": 1.5,
+      "max": 3
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.6,
+      "couple": 8.7,
+      "summer": 8.2,
+      "winter": 7.6,
+      "rain": 6.4,
+      "food": 7.4,
+      "photography": 9,
+      "relaxation": 8.8,
+      "value": 8.4,
+      "uniqueness": 8.8,
+      "family": 9,
+      "historyAndCulture": 9,
+      "walkability": 8
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 7.2,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-7\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "verified_paid",
+      "provenance": "verified_source",
+      "cost": {
+        "kind": "bounded",
+        "min": 800,
+        "max": 800
+      },
+      "scope": "general_entry",
+      "basis": "Official Gero Onsen Gassho Village guide lists ordinary adult (high school and older) admission at ¥800, elementary and junior high school children ¥400, group rates for 20+ (adult ¥720 / child ¥360), 50+ (¥640 / ¥320) and 100+ (¥560 / ¥280), and half price for disability certificate holders and one caregiver. The 175-metre forest slide (¥100 per ride, age 3+) and craft experiences (pottery from ¥2,800, painting from ¥900, washi papermaking from ¥1,100, shipping separate) are additional paid options; parking is free. No date-limited change to the ordinary adult admission is posted.",
+      "sourceUrls": [
+        "https://www.gero-gassho.jp/info/",
+        "https://www.kankou-gifu.jp/spot/detail_1200.html",
+        "https://www.gero-gassho.jp/gassho/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Forest slide (per ride, age 3+)",
+          "price": 100,
+          "sourceUrl": "https://www.gero-gassho.jp/info/"
+        },
+        {
+          "name": "Craft experience: painting / washi papermaking / pottery (from ¥900 / ¥1,100 / ¥2,800; shipping separate)",
+          "price": 900,
+          "sourceUrl": "https://www.kankou-gifu.jp/spot/detail_1200.html"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "The official Gifu Prefecture tourism page says Gero Onsen Gassho Village is about 20 minutes on foot or about 6 minutes by Nohi Bus Gassho-mura line from JR Gero Station. The village access page lists the Gassho-mura stop right at the site, with adult one-way bus fare ¥100 / child ¥50 and a timetable marked as of October 8, 2023, so check current service; free parking is available around the village.",
+      "walkingMinutes": 20,
+      "sourceUrls": [
+        "https://www.kankou-gifu.jp/spot/detail_1200.html",
+        "https://www.gero-gassho.jp/access/",
+        "https://www.gero-gassho.jp/info/"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "medium",
+    "comfort": {
+      "heatTolerance": 6,
+      "rainFriendly": 4,
+      "walkingIntensity": 3
+    },
+    "openingHours": "08:30–17:00 (last entry 16:30), open year-round except some facilities may close temporarily; December 31 and January 1–2 hours are 09:00–16:00. Allow about 60 minutes for the village, plus time for craft experiences.",
+    "relationships": {
+      "parentDestinationId": "gero-city",
+      "nearbyDestinationIds": ["gero-city", "gero-onsen", "takayama-city"]
+    },
+    "editorialLifecycle": "published"
+  },
+  {
+    "id": "gujo-sample-kobo",
+    "name": "Gujo Food Sample Workshop Sample Kobo",
+    "nameJa": "さんぷる工房",
+    "kind": "museum",
+    "role": "standalone",
+    "importance": "notable",
+    "placeType": "destination",
+    "municipalityId": "Gifu:gujo",
+    "aliases": [
+      "さんぷる工房",
+      "さんぷるこうぼう",
+      "Sample Kobo",
+      "Gujo Sample Kobo",
+      "Sample Kobo Gujo Hachiman",
+      "レトロアート館",
+      "Retro Art Museum",
+      "食品サンプル創作館さんぷる工房"
+    ],
+    "prefecture": "Gifu",
+    "region": "Chubu",
+    "categories": [
+      "Workshop",
+      "Craft",
+      "Family",
+      "Museum",
+      "Culture",
+      "Food",
+      "Indoor"
+    ],
+    "tags": [
+      "Sample Kobo",
+      "さんぷる工房",
+      "Gujo",
+      "郡上",
+      "Gujo Hachiman",
+      "郡上八幡",
+      "Gifu",
+      "岐阜",
+      "Food Sample",
+      "食品サンプル",
+      "Workshop",
+      "ワークショップ",
+      "Craft",
+      "工芸",
+      "Family",
+      "家族",
+      "Retro Art Museum",
+      "レトロアート館"
+    ],
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/2016-06-29_Gujo-Hachiman_Old_Street%EF%BC%88%E9%83%A1%E4%B8%8A%E5%85%AB%E5%B9%A1%E3%81%AE%E4%BC%9D%E7%B5%B1%E7%9A%84%E7%94%BA%E4%B8%A6%E3%81%BF%EF%BC%89DSCF7822.jpg/1280px-2016-06-29_Gujo-Hachiman_Old_Street%EF%BC%88%E9%83%A1%E4%B8%8A%E5%85%AB%E5%B9%A1%E3%81%AE%E4%BC%9D%E7%B5%B1%E7%9A%84%E7%94%BA%E4%B8%A6%E3%81%BF%EF%BC%89DSCF7822.jpg",
+    "heroImageSubject": {
+      "en": "Gujo Hachiman old-town streetscape near Sample Kobo",
+      "ja": "さんぷる工房周辺の郡上八幡の町並み"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/2016-06-29_Gujo-Hachiman_Old_Street%EF%BC%88%E9%83%A1%E4%B8%8A%E5%85%AB%E5%B9%A1%E3%81%AE%E4%BC%9D%E7%B5%B1%E7%9A%84%E7%94%BA%E4%B8%A6%E3%81%BF%EF%BC%89DSCF7822.jpg/1280px-2016-06-29_Gujo-Hachiman_Old_Street%EF%BC%88%E9%83%A1%E4%B8%8A%E5%85%AB%E5%B9%A1%E3%81%AE%E4%BC%9D%E7%B5%B1%E7%9A%84%E7%94%BA%E4%B8%A6%E3%81%BF%EF%BC%89DSCF7822.jpg",
+    "description": "A food-sample workshop and shop in Gujo Hachiman's old town, with a free product sales corner, the paid Retro Art Museum of Showa-era objects, and hands-on food-sample making experiences from about 20–30 minutes, a short walk from Gujo-Hachiman Station.",
+    "highlights": [
+      "Make a realistic food-sample souvenir such as a spilled ice-cream or sushi smartphone stand (about 20–30 minutes; paid experience includes museum entry)",
+      "Browse the free food-sample product corner and the paid Retro Art Museum's roughly 2,500 Showa-era objects",
+      "Family-friendly indoor Gujo Hachiman stop; some experiences require phone or Jalan reservations and tempura is for ages 6+"
+    ],
+    "coordinates": {
+      "lat": 35.749203,
+      "lng": 136.955249
+    },
+    "officialWebsite": "https://samplekobo.com/",
+    "officialWebsiteRequirement": "required",
+    "status": "published",
+    "season": {
+      "spring": 8.5,
+      "summer": 8.6,
+      "autumn": 8.6,
+      "winter": 8.4
+    },
+    "seasonMetadata": {
+      "method": "manual",
+      "modelVersion": "season-model-v1",
+      "confidence": "low",
+      "basis": "Indoor workshop and museum are open year-round; summer Gujo Odori season is busier and old-town walking is most comfortable in spring and autumn."
+    },
+    "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "bestSeason": "All Year",
+    "weatherDependence": "low",
+    "walkingMin": 75,
+    "indoorPercent": 80,
+    "recommendedVisitHours": {
+      "min": 1,
+      "max": 2.5
+    },
+    "collections": [],
+    "ratings": {
+      "overall": 8.6,
+      "couple": 8.4,
+      "summer": 8.5,
+      "winter": 8.5,
+      "rain": 8.8,
+      "food": 8.2,
+      "photography": 8.8,
+      "relaxation": 8.2,
+      "value": 8.6,
+      "uniqueness": 9.2,
+      "family": 9.4,
+      "walkability": 8.4
+    },
+    "ratingMetadata": {
+      "rubricVersion": 2,
+      "method": "manual",
+      "confidence": "low"
+    },
+    "scoreMetadata": {
+      "state": "estimated",
+      "value": 6.3,
+      "rubricVersion": "kai-89-overall-v2",
+      "confidence": "low",
+      "coverage": 0.9,
+      "provenance": {
+        "sourceClass": "model",
+        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"notable\",\"recognition\":\"no-designation\",\"richness\":\"categories-7\",\"accessibility\":\"absent\"}"
+      },
+      "noteKey": "destination.scoreEstimatedNote"
+    },
+    "travelEstimate": {
+      "confidence": "beta"
+    },
+    "transportOptions": {},
+    "admission": {
+      "state": "not_applicable",
+      "provenance": "verified_source",
+      "reasonCode": "free_area_with_optional_paid_components",
+      "cost": {
+        "kind": "not_applicable"
+      },
+      "scope": "open_area",
+      "basis": "The product sales corner at Sample Kobo is free to enter and sells food-sample goods; there is no single general admission fee for the shop. The Retro Art Museum is a separate paid facility: adult (high school and older) ¥500, elementary and junior high school children ¥300, under elementary school free, groups of 20+ ¥400/¥200, wheelchair users free (part of the paid facility is accessible). Food-sample making experiences are separately priced and include museum admission: adult menus ¥1,500 (spilled ice-cream smartphone stand), ¥2,000 (milk-bottle stand or sweets tart memo stand), ¥2,400 (sushi smartphone/pen stand) and ¥3,000 (tempura & lettuce, elementary school and older, two or more people, reservation required), with child and under-elementary rates and additional-item charges listed separately. The official site notes prices may change and some dates exclude advance reservations.",
+      "sourceUrls": [
+        "https://samplekobo.com/shop/museum/",
+        "https://samplekobo.com/experience/kojin/",
+        "https://samplekobo.com/experience/",
+        "https://www.kankou-gifu.jp/spot/detail_1136.html",
+        "https://samplekobo.com/information/1697.html",
+        "https://samplekobo.com/information/1708.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12,
+      "optionalPaidComponents": [
+        {
+          "name": "Retro Art Museum admission (adult high school and older; child elementary/junior high ¥300; under elementary free; group 20+ ¥400; wheelchair users free)",
+          "price": 500,
+          "sourceUrl": "https://samplekobo.com/shop/museum/"
+        },
+        {
+          "name": "Food-sample making experience (from adult menu ¥1,500 incl. museum admission; menus run up to ¥3,000 for tempura & lettuce; child prices differ)",
+          "price": 1500,
+          "sourceUrl": "https://samplekobo.com/experience/kojin/"
+        },
+        {
+          "name": "Tempura & lettuce food-sample making experience (elementary school and older, 2+ people, reservation required; adult ¥3,000 / child ¥2,800)",
+          "price": 3000,
+          "sourceUrl": "https://samplekobo.com/experience/kojin/"
+        }
+      ]
+    },
+    "localTransport": {
+      "kind": "verified_walking",
+      "walkingEvidence": "The official Gifu Prefecture tourism page says Sample Kobo is about 20 minutes on foot from Nagara River Railway Gujo-Hachiman Station, or about 5 minutes by taxi, and about 5 minutes by car from Gujo-Hachiman IC. The shop states there is no dedicated parking and directs drivers to nearby paid lots; walk along the old-town streets near Miyagase Bridge.",
+      "walkingMinutes": 20,
+      "sourceUrls": [
+        "https://www.kankou-gifu.jp/spot/detail_1136.html",
+        "https://samplekobo.com/access/",
+        "https://samplekobo.com/information/1697.html"
+      ],
+      "checkedAt": "2026-12-17",
+      "reviewIntervalMonths": 12
+    },
+    "walkingIntensity": "low",
+    "comfort": {
+      "heatTolerance": 8,
+      "rainFriendly": 8,
+      "walkingIntensity": 1
+    },
+    "openingHours": "10:00–17:00 for the shop and Retro Art Museum (museum hours may extend during Gujo Odori); closed for the year-end/New Year holidays (posted 2026-12-29 to 2027-01-02, reopening January 3, 2027). Sample-making reception 10:00–16:30 (tempura until 16:00; phone 10:00–16:00). Notice posted 2026-10-28: Retro Art Museum and sample-making closed December 16–17, 2026 for renovation (product sales corner open). Advance sample-making reservations are not accepted on December 28, 2026 and January 3, 9, 10 and 11, 2027; same-day reception is in arrival order.",
+    "relationships": {
+      "nearbyDestinationIds": ["gifu-gujo-hachiman", "gifu-city"]
     },
     "editorialLifecycle": "published"
   }

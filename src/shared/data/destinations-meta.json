@@ -2774,11 +2774,12 @@
     "kind": "city",
     "status": "verified",
     "relationships": {
-      "featuredDestinationIds": ["gero-onsen"],
+      "featuredDestinationIds": ["gero-onsen", "gero-onsen-gassho-village"],
       "nearbyDestinationIds": [
-        "nagoya-city",
-        "shirakawa-village",
-        "nagano-city"
+        "gero-onsen",
+        "gero-onsen-gassho-village",
+        "takayama-city",
+        "gifu-city"
       ]
     }
   },
@@ -2791,7 +2792,25 @@
     "kind": "attraction",
     "status": "verified",
     "relationships": {
-      "parentDestinationId": "gero-city"
+      "parentDestinationId": "gero-city",
+      "nearbyDestinationIds": [
+        "gero-city",
+        "gero-onsen-gassho-village",
+        "takayama-city"
+      ]
+    }
+  },
+  {
+    "id": "gero-onsen-gassho-village",
+    "name": "Gero Onsen Gassho Village",
+    "prefecture": "Gifu",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "gero-city",
+      "nearbyDestinationIds": ["gero-city", "gero-onsen", "takayama-city"]
     }
   },
   {
@@ -2835,7 +2854,8 @@
     "kind": "attraction",
     "status": "verified",
     "relationships": {
-      "parentDestinationId": "gifu-city"
+      "parentDestinationId": "gifu-city",
+      "nearbyDestinationIds": ["gifu-city"]
     }
   },
   {
@@ -2849,9 +2869,15 @@
     "relationships": {
       "featuredDestinationIds": ["gifu-castle-gifu"],
       "nearbyDestinationIds": [
-        "nagoya-city",
+        "gifu-castle-gifu",
         "shirakawa-village",
-        "nagano-city"
+        "usuzumi-zakura",
+        "ibi-sekigahara-yoro",
+        "sekigahara-battlefield-memorial-museum",
+        "gifu-gujo-hachiman",
+        "gujo-sample-kobo",
+        "gifu-magome-juku",
+        "iwamura-castle"
       ]
     }
   },
@@ -2864,7 +2890,8 @@
     "kind": "historic_town",
     "status": "verified",
     "relationships": {
-      "gatewayHubId": "gifu-city"
+      "gatewayHubId": "gifu-city",
+      "nearbyDestinationIds": ["gujo-sample-kobo", "gifu-city", "gero-city"]
     }
   },
   {
@@ -2876,7 +2903,8 @@
     "kind": "historic_town",
     "status": "verified",
     "relationships": {
-      "gatewayHubId": "gifu-city"
+      "gatewayHubId": "gifu-city",
+      "nearbyDestinationIds": ["iwamura-castle", "hida-kisogawa", "gifu-city"]
     }
   },
   {
@@ -3044,6 +3072,18 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "setagaya-city"
+    }
+  },
+  {
+    "id": "gujo-sample-kobo",
+    "name": "Gujo Food Sample Workshop Sample Kobo",
+    "prefecture": "Gifu",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": ["gifu-gujo-hachiman", "gifu-city"]
     }
   },
   {
@@ -3551,7 +3591,9 @@
     "role": "standalone",
     "kind": "nature",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": ["okuhida", "shinhotaka-ropeway", "takayama-city"]
+    }
   },
   {
     "id": "hida-kisogawa",
@@ -3561,7 +3603,27 @@
     "role": "standalone",
     "kind": "nature",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": ["iwamura-castle", "gifu-magome-juku"]
+    }
+  },
+  {
+    "id": "hida-no-sato",
+    "name": "Hida no Sato",
+    "prefecture": "Gifu",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "takayama-city",
+      "nearbyDestinationIds": [
+        "takayama-city",
+        "takayama-sanmachi",
+        "miyagawa-morning-market",
+        "takayama-jinya"
+      ]
+    }
   },
   {
     "id": "hidakasanmyaku-erimo-tokachi",
@@ -4252,7 +4314,13 @@
     "role": "standalone",
     "kind": "nature",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": [
+        "sekigahara-battlefield-memorial-museum",
+        "gifu-city",
+        "usuzumi-zakura"
+      ]
+    }
   },
   {
     "id": "ibusuki-city",
@@ -4766,7 +4834,9 @@
     "role": "standalone",
     "kind": "castle",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "nearbyDestinationIds": ["hida-kisogawa", "gifu-magome-juku", "gifu-city"]
+    }
   },
   {
     "id": "iwate-park-morioka-castle-ruins",
@@ -8207,6 +8277,24 @@
     }
   },
   {
+    "id": "miyagawa-morning-market",
+    "name": "Miyagawa Morning Market",
+    "prefecture": "Gifu",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "market",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "takayama-city",
+      "nearbyDestinationIds": [
+        "takayama-city",
+        "takayama-sanmachi",
+        "takayama-jinya",
+        "hida-no-sato"
+      ]
+    }
+  },
+  {
     "id": "miyajima-gojunoto",
     "name": "Five-Story Pagoda (Gojunoto)",
     "prefecture": "Hiroshima",
@@ -10527,7 +10615,11 @@
     "kind": "onsen",
     "status": "verified",
     "relationships": {
-      "parentDestinationId": "takayama-city"
+      "nearbyDestinationIds": [
+        "shinhotaka-ropeway",
+        "hida-cave",
+        "takayama-city"
+      ]
     }
   },
   {
@@ -11939,6 +12031,22 @@
     }
   },
   {
+    "id": "sekigahara-battlefield-memorial-museum",
+    "name": "Sekigahara Battlefield Memorial Museum",
+    "prefecture": "Gifu",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": [
+        "ibi-sekigahara-yoro",
+        "gifu-city",
+        "usuzumi-zakura"
+      ]
+    }
+  },
+  {
     "id": "semboku-city",
     "name": "Semboku City",
     "prefecture": "Akita",
@@ -12448,6 +12556,18 @@
     }
   },
   {
+    "id": "shinhotaka-ropeway",
+    "name": "Shinhotaka Ropeway",
+    "prefecture": "Gifu",
+    "region": "Chubu",
+    "role": "standalone",
+    "kind": "viewpoint",
+    "status": "published",
+    "relationships": {
+      "nearbyDestinationIds": ["okuhida", "hida-cave", "takayama-city"]
+    }
+  },
+  {
     "id": "shinjuku-city",
     "name": "Shinjuku City",
     "prefecture": "Tokyo",
@@ -12645,7 +12765,7 @@
     "status": "verified",
     "relationships": {
       "featuredDestinationIds": [],
-      "nearbyDestinationIds": ["nagoya-city", "nagano-city", "inuyama-city"],
+      "nearbyDestinationIds": ["takayama-city", "hida-no-sato"],
       "relatedDestinationIds": ["takayama-city"]
     }
   },
@@ -13487,11 +13607,40 @@
     "kind": "city",
     "status": "verified",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "takayama-sanmachi",
+        "miyagawa-morning-market",
+        "takayama-jinya",
+        "hida-no-sato"
+      ],
       "nearbyDestinationIds": [
-        "nagoya-city",
+        "takayama-sanmachi",
+        "miyagawa-morning-market",
+        "takayama-jinya",
+        "hida-no-sato",
         "shirakawa-village",
-        "nagano-city"
+        "okuhida",
+        "hida-cave",
+        "shinhotaka-ropeway",
+        "gero-city"
+      ]
+    }
+  },
+  {
+    "id": "takayama-jinya",
+    "name": "Takayama Jinya",
+    "prefecture": "Gifu",
+    "region": "Chubu",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "takayama-city",
+      "nearbyDestinationIds": [
+        "takayama-city",
+        "takayama-sanmachi",
+        "miyagawa-morning-market",
+        "hida-no-sato"
       ]
     }
   },
@@ -13504,7 +13653,13 @@
     "kind": "historic_town",
     "status": "published",
     "relationships": {
-      "parentDestinationId": "takayama-city"
+      "parentDestinationId": "takayama-city",
+      "nearbyDestinationIds": [
+        "takayama-city",
+        "miyagawa-morning-market",
+        "takayama-jinya",
+        "hida-no-sato"
+      ]
     }
   },
   {

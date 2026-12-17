@@ -68,7 +68,13 @@
     }
   },
   "relationships": {
-    "parentDestinationId": "takayama-city"
+    "parentDestinationId": "takayama-city",
+    "nearbyDestinationIds": [
+      "takayama-city",
+      "miyagawa-morning-market",
+      "takayama-jinya",
+      "hida-no-sato"
+    ]
   },
   "status": "published",
   "ratings": {
