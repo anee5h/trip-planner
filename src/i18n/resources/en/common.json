@@ -996,9 +996,7 @@
       "mixed": "Origin forecast for {{day}} · typical conditions for {{month}}"
     },
     "restrictions": {
-      "details": "Details",
       "transfer": "Check the official access guide for the required transfer.",
-      "hoursTickets": "Hours & tickets",
       "official": "Official hours and tickets"
     },
     "tabs": {
