@@ -1,7 +1,7 @@
 import { toast } from "sonner";
 import { exploreSearchOf } from "@/features/destinations/destinationSearchParams";
 import { lazy, memo, useMemo, useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { LazyImage } from "@/shared/components/ui/LazyImage";
 import { BucketListButton } from "@/shared/components/ui/BucketListButton";
@@ -195,6 +195,7 @@ function DestinationCard({
 }: DestinationCardProps) {
   const { locale } = useLocale();
   const { t } = useTranslation();
+  const navigate = useNavigate();
   const isSavedVariant = variant === "saved";
   const wardGroup = getWardGroup(destination);
   const virtualGroup = destination.virtualGroup;
@@ -394,6 +395,11 @@ function DestinationCard({
     budgetMode && validModes.includes(budgetMode) ? budgetMode : undefined;
   // Cards on a hub page forward the Explore query that reached the hub.
   const exploreSearch = exploreSearchOf(location);
+  const detailPath = virtualGroup
+    ? virtualGroup.href
+    : wardGroup
+      ? buildTokyoWardsLink(wardGroup.wardHubIds, duration)
+      : `/destinations/${destination.id}`;
   const linkState = useMemo(() => {
     const hasTransport = carMode !== undefined || publicModes !== undefined;
     const travelDate =
@@ -1327,22 +1333,42 @@ function DestinationCard({
             group opens the filtered ward list instead of a details page, and
             a virtual group opens its group target (destination or listing). */}
         <Link
-          to={
-            virtualGroup
-              ? virtualGroup.href
-              : wardGroup
-                ? buildTokyoWardsLink(wardGroup.wardHubIds, duration)
-                : `/destinations/${destination.id}`
-          }
+          to={detailPath}
           state={
             virtualGroup || wardGroup || !exploreSearch
               ? linkState
               : { ...linkState, exploreSearch }
           }
           className="ml-auto"
-          onClick={() =>
-            recommendationAnalytics.trackClick(destination.id, rank)
-          }
+          onClick={(event) => {
+            recommendationAnalytics.trackClick(destination.id, rank);
+            if (
+              virtualGroup ||
+              wardGroup ||
+              event.defaultPrevented ||
+              event.button !== 0 ||
+              event.metaKey ||
+              event.ctrlKey ||
+              event.shiftKey ||
+              event.altKey
+            ) {
+              return;
+            }
+            event.preventDefault();
+            const freshSearch = exploreSearchOf({
+              search:
+                typeof window !== "undefined"
+                  ? window.location.search
+                  : location.search,
+              state: location.state,
+            });
+            navigate(detailPath, {
+              state: {
+                ...(linkState ?? {}),
+                ...(freshSearch ? { exploreSearch: freshSearch } : {}),
+              },
+            });
+          }}
         >
           <Button
             variant="default"
