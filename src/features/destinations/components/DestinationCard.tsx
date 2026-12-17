@@ -48,6 +48,7 @@ import {
   formatLocalizedJPYRange,
   formatTravellerEstimateRange,
 } from "@/shared/services/budget/BudgetService";
+import { formatYenAmount } from "@/shared/services/budget/budgetConstraint";
 import type {
   FerryTemporalContext,
   TransportMode,
@@ -575,6 +576,21 @@ function DestinationCard({
     budgetTier,
   ]);
   const cardBudgetRange = cardEstimate?.range ?? null;
+  const cardBudgetExceedance = useMemo(() => {
+    if (
+      budgetCap === undefined ||
+      budgetCap === null ||
+      !Number.isFinite(budgetCap) ||
+      budgetCap <= 0 ||
+      !cardEstimate
+    ) {
+      return null;
+    }
+    const [min, max] = cardEstimate.range;
+    if (min > budgetCap) return "above" as const;
+    if (max > budgetCap) return "may_exceed" as const;
+    return null;
+  }, [budgetCap, cardEstimate]);
 
   const durationEst = useMemo(
     () =>
@@ -1146,6 +1162,23 @@ function DestinationCard({
                           />
                         ))}
                   </div>
+                  {cardBudgetExceedance && (
+                    <div
+                      data-testid="destination-card-budget-warning"
+                      className="col-span-2 flex min-w-0 items-center rounded-lg border border-amber-200 bg-amber-50 px-2 py-1 text-xs font-semibold text-amber-800 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-300"
+                    >
+                      <AlertTriangle className="mr-1.5 size-3.5 shrink-0" />
+                      <span>
+                        {cardBudgetExceedance === "above"
+                          ? t("ui.budgetStatus.above", {
+                              amount: formatYenAmount(budgetCap!),
+                            })
+                          : t("ui.budgetStatus.mayExceed", {
+                              amount: formatYenAmount(budgetCap!),
+                            })}
+                      </span>
+                    </div>
+                  )}
                   {(durationEst?.isBorderline || durationEst?.isImpossible) && (
                     <div
                       data-testid="destination-card-duration-warning"

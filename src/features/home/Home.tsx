@@ -548,10 +548,9 @@ function HomeSurface() {
                 </span>
               )}
               <span className="first:before:hidden before:mr-2 before:content-['·']">
-                {t("home.budget")} ·{" "}
                 {appliedState.customBudgetCap === undefined
-                  ? t(`home.budgets.${appliedState.budgetTier}`)
-                  : t("home.customBudget.upToTotal", {
+                  ? `${t("home.budget")} · ${t(`home.budgets.${appliedState.budgetTier}`)}`
+                  : t("home.budgetFitTotal", {
                       amount:
                         appliedState.customBudgetCap.toLocaleString("ja-JP"),
                     })}

@@ -85,6 +85,7 @@ import {
   type BudgetFilter,
 } from "@/shared/types/planner";
 import { evaluateBudgetAffordability } from "@/shared/services/budget/tripEstimateEngine";
+import { formatYenAmount } from "@/shared/services/budget/budgetConstraint";
 import {
   hasPersonalizedOrigin,
   matchesPersonalizedDayTripDuration,
@@ -1406,6 +1407,33 @@ export default function Destinations() {
     ],
   );
 
+  const budgetCapActive =
+    budgetTier !== "any" &&
+    budgetTier !== "luxury" &&
+    Number.isFinite(maxBudget) &&
+    maxBudget > 0;
+  const budgetMayExceedCount = useMemo(() => {
+    if (!budgetCapActive) return 0;
+    let count = 0;
+    for (const destination of filteredAndSortedDestinations) {
+      const resolved = budgetEstimatesById.get(destination.id);
+      const estimate = resolved?.facts?.cost ?? resolved?.estimate;
+      if (!estimate) {
+        count++;
+        continue;
+      }
+      if (evaluateBudgetAffordability(estimate, maxBudget) !== "fits") {
+        count++;
+      }
+    }
+    return count;
+  }, [
+    budgetCapActive,
+    filteredAndSortedDestinations,
+    budgetEstimatesById,
+    maxBudget,
+  ]);
+
   // Empty results: the first single relaxation (in the order the panel offers
   // them) that brings places back, and the best of those under the same sort.
   const closestMatch = useMemo(() => {
@@ -1677,6 +1705,14 @@ export default function Destinations() {
                     count: filteredAndSortedDestinations.length,
                   })}
           </span>
+          {budgetCapActive && budgetMayExceedCount > 0 && (
+            <span
+              data-testid="explore-budget-guide-note"
+              className="basis-full text-xs font-medium leading-snug text-amber-800 dark:text-amber-300"
+            >
+              {t("ui.budgetGuideNote", { amount: formatYenAmount(maxBudget) })}
+            </span>
+          )}
           {travelDates && (
             <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-700 dark:border-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-300">
               <CalendarDays className="h-3.5 w-3.5 shrink-0" />
