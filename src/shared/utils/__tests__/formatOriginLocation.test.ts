@@ -47,19 +47,13 @@ describe("formatOriginLocation & helpers", () => {
     expect(getLocalizedStationLabel(tokyo, "ja")).toEqual("東京・東京駅");
   });
 
-  it("Missing Japanese localization uses the translated generic origin label (Req 6)", () => {
-    const origin = "Random Unknown Station, Unknown";
-
-    // English
-    expect(getLocalizedStationLabel(origin, "en")).toEqual(
-      "Random Unknown Station, Unknown",
-    );
-
-    // Japanese
-    const jaLabel = getLocalizedStationLabel(origin, "ja");
-    expect(jaLabel).not.toContain("Random");
-    expect(jaLabel).not.toContain("Unknown");
-    expect(jaLabel).toContain("現在地"); // Fallback
+  it("reserves current location for geolocation and keeps named origins", () => {
+    expect(getLocalizedStationLabel("Current location", "ja")).toBe("現在地");
+    expect(getLocalizedStationLabel(undefined, "ja")).toBe("出発地");
+    for (const name of ["180-0004", "Musashino", "武蔵野市"]) {
+      expect(getLocalizedStationLabel(name, "ja")).toBe(name);
+      expect(getLocalizedStationNameOnly(name, "ja")).toBe(name);
+    }
   });
 
   it("getLocalizedStationNameOnly correctly extracts name only", () => {

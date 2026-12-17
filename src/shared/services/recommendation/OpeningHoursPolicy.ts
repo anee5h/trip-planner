@@ -89,7 +89,9 @@ function parseWindowText(
   text: string,
   metadataClosedDays: string,
 ): OpeningHoursWindow | null {
-  const match = text.match(TIME_RANGE_PATTERN);
+  const match = text
+    .replace(/(\d{1,2}:\d{2})\s+to\s+(?=\d{1,2}:\d{2})/gi, "$1–")
+    .match(TIME_RANGE_PATTERN);
   if (!match) return null;
   const opensAtMinutes = parseClock(match[1], match[2]);
   const closesAtMinutes = parseClock(match[3], match[4]);

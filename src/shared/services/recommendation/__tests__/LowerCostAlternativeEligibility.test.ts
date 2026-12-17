@@ -128,6 +128,17 @@ describe("lower-cost alternative eligibility", () => {
     ).toEqual(["candidate-6"]);
   });
 
+  it("excludes current stops, unpriced, equal and overlapping estimates before truncating", () => {
+    const places = ["stop", "unknown", "equal", "overlap", "cheaper"].map(
+      (id, i) => ({ id, max: [30, undefined, 100, 110, 99][i] }),
+    );
+    expect(
+      selectLowerCostAlternatives(places, 100, (place) => place.max, 1, [
+        "stop",
+      ]),
+    ).toEqual([places[4]]);
+  });
+
   it("keeps the existing nearby catchment for the alternative rail", () => {
     const primary = makeDestination({
       id: "nearby-primary",

@@ -28,6 +28,7 @@ const E2E_DIR = path.join(ROOT, "e2e");
  *  matters: never put the two heaviest specs in one bin. */
 const WEIGHTS = {
   "kai-89-data-safety": 389,
+  "kai-537-postal-origin": 10,
   "kai-89-score-surfaces": 196,
   "kai-68-seo": 155,
   "kai-307-destination-release-smoke": 136,
@@ -51,10 +52,12 @@ const WEIGHTS = {
   "kai-166-itinerary-action-row": 20,
   "kai-212-hub-discovery": 20, // discovery-first hub hierarchy (mobile + desktop)
   "kai-262-overnight-car": 20, // overnight car regression (3 scenarios)
+  "kai-538-plan-budget": 10,
   "kai-275-car-only-context": 25, // Personal-Car-only Home→Explore→detail flow
   "kai-276-trip-context": 30, // cross-surface canonical context journeys
   "kai-278-journey-handoff": 20, // canonical handoff/scope boundary
   "kai-279-budget-constraint": 20, // explicit party-total budget constraint journeys
+  "kai-539-screen-scroll": 10,
   "kai-259-signup-header": 20, // guest header + deterministic auth header flow
   "kai-429-feedback-dialog": 20, // lazy feedback dialog keyboard flow
   "kai-297-product-golden-path": 30, // connected product flow + fake auth handoff
@@ -85,6 +88,7 @@ const WEIGHTS = {
 const BINS = {
   1: [
     "kai-89-data-safety",
+    "kai-537-postal-origin",
     "kai-332-analytics-consent",
     "kai-339-mobile-ui",
     "kai-542-station-search",
@@ -101,10 +105,12 @@ const BINS = {
     "kai-63-bus-eligibility",
     "kai-74-homepage-rails",
     "kai-262-overnight-car",
+    "kai-538-plan-budget",
     "kai-275-car-only-context",
     "kai-276-trip-context",
     "kai-278-journey-handoff",
     "kai-279-budget-constraint",
+    "kai-539-screen-scroll",
     "kai-94-beta-version-email",
   ],
   4: [

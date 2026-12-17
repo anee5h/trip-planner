@@ -613,6 +613,10 @@
       "invalidCount": "Enter a valid child count."
     },
     "budgetEstimate": {
+      "within": "Estimated within ¥{{amount}}",
+      "above": "Estimated above ¥{{amount}}",
+      "may_exceed": "May exceed ¥{{amount}}",
+      "uncertain": "Cannot confirm whether this plan fits ¥{{amount}}",
       "estimatedTripTotal": "Estimated trip total",
       "onSiteEstimate": "On-site estimate — set an origin to include travel.",
       "onSiteShort": "on-site only",

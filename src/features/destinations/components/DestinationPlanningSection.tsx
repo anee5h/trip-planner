@@ -367,6 +367,13 @@ export function DestinationPlanningSection({
   const eligible = catalogueReady ? halfDay.eligible || fullDay.eligible : true;
   const fullDayDisabled = catalogueReady ? !fullDay.eligible : false;
 
+  const planStopIds = useMemo(
+    () =>
+      generatedPlan?.steps.flatMap((step) =>
+        step.destination ? [step.destination.id] : [],
+      ),
+    [generatedPlan],
+  );
   const hasValidGeneratedPlan = Boolean(
     generatedPlan && !generatedPlan.isUnfeasible,
   );
@@ -695,6 +702,7 @@ export function DestinationPlanningSection({
             budgetTier={budgetTier}
             visitDate={costContextVisitDate}
             admissionSelection={primaryAdmissionSelection}
+            planStopIds={planStopIds}
             hasGeneratedPlan={hasValidGeneratedPlan}
             planCostBreakdown={costBreakdown}
             catalogue={catalogueReady ? fullPlaces : undefined}

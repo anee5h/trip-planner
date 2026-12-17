@@ -19,6 +19,7 @@ import type { GeneratedPlanCostResult } from "@/shared/services/budget/Generated
 
 const translationState = vi.hoisted(() => ({ locale: "en" as "en" | "ja" }));
 const alternativeFixtures = vi.hoisted(() => ({
+  select: vi.fn(),
   candidates: [] as unknown[],
   selected: [] as unknown[],
 }));
@@ -317,7 +318,13 @@ vi.mock(
   "@/shared/services/recommendation/DestinationCombinationService",
   () => ({
     findLowerCostAlternativeCandidates: () => alternativeFixtures.candidates,
-    selectLowerCostAlternatives: () => alternativeFixtures.selected,
+    selectLowerCostAlternatives: (
+      _candidates: unknown[],
+      minimum: number | undefined,
+    ) => {
+      alternativeFixtures.select(minimum);
+      return alternativeFixtures.selected;
+    },
   }),
 );
 
@@ -411,6 +418,7 @@ afterEach(() => {
   root = undefined;
   host = undefined;
   vi.restoreAllMocks();
+  alternativeFixtures.select.mockClear();
   alternativeFixtures.candidates = [];
   alternativeFixtures.selected = [];
 });
@@ -1310,6 +1318,29 @@ describe("KAI-512 user-controlled meal allowance", () => {
     });
     return host!;
   };
+
+  it("compares default meal prices even after a custom allowance or exclusion", () => {
+    const el = renderWidget(completePlanWithMeals());
+    const input = el.querySelector<HTMLInputElement>(
+      '[data-testid="custom-meals-input"]',
+    )!;
+    setInputValue(input, "9000");
+    expect(
+      el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
+    ).toContain("15,000");
+    expect(alternativeFixtures.select).toHaveBeenLastCalledWith(12000);
+    act(() =>
+      el
+        .querySelector<HTMLInputElement>(
+          '[data-testid="toggle-meals-included"]',
+        )!
+        .click(),
+    );
+    expect(
+      el.querySelector('[data-testid="trip-cost-total"]')?.textContent,
+    ).toContain("6,000");
+    expect(alternativeFixtures.select).toHaveBeenLastCalledWith(12000);
+  });
 
   it("shows Travel & entry + Meals split and lets users toggle meals off/on", () => {
     const el = renderWidget(completePlanWithMeals());
