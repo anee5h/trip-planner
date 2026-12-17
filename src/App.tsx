@@ -4,8 +4,16 @@ import {
   Route,
   Navigate,
   useLocation,
+  useNavigationType,
 } from "react-router-dom";
-import { lazy, Suspense, useEffect, useRef, useState } from "react";
+import {
+  lazy,
+  Suspense,
+  useLayoutEffect,
+  useEffect,
+  useRef,
+  useState,
+} from "react";
 import { AuthProvider } from "./shared/hooks/useAuth";
 import Navbar from "./shared/components/layout/Navbar";
 import JaLocaleBanner from "./shared/components/layout/JaLocaleBanner";
@@ -238,6 +246,20 @@ function StandardShell() {
 
 function RoutedApp() {
   const location = useLocation();
+  const navigation = useNavigationType();
+  const screen =
+    location.pathname === "/my-trips"
+      ? `/my-trips:${new URLSearchParams(location.search).get("tripId") ?? ""}`
+      : location.pathname;
+  const previousScreen = useRef(screen);
+  useLayoutEffect(() => {
+    const changed = previousScreen.current !== screen;
+    previousScreen.current = screen;
+    // Leave history restoration, reloads and fragment navigation to the browser.
+    if (changed && navigation !== "POP" && !location.hash) {
+      window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    }
+  }, [screen, location.hash, navigation]);
   return isPasswordRecoveryRoute(location.pathname) ? (
     <RecoveryShell />
   ) : (

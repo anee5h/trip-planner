@@ -181,7 +181,15 @@ async function createTripWithLongStop(
   await page.goto(copy.route);
   await page.getByRole("button", { name: copy.start }).click();
   await page.getByRole("button", { name: copy.save }).click();
-  await page.getByRole("button", { name: copy.edit }).click();
+  const edit = page.getByRole("button", { name: copy.edit });
+  await edit.focus();
+  await page.evaluate(() =>
+    window.scrollTo({ top: document.body.scrollHeight, behavior: "instant" }),
+  );
+  await edit.press("Enter");
+  await expect(page).toHaveURL(/tripId=/);
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(0);
+  await expect(page.locator("h1").first()).toBeInViewport();
   await page.getByRole("button", { name: copy.custom }).click();
   await page
     .locator("[data-add-stop-form] [data-custom-stop-input]")
