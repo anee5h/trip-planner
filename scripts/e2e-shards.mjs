@@ -74,6 +74,7 @@ const WEIGHTS = {
   "kai-419-glass-nav": 40, // floating glass nav geometry, contrast, fallbacks (mobile)
   "kai-360-image-fallback": 10, // estimate: one test, 2.3s locally
   "kai-339-mobile-ui": 25, // estimate: EN/JA mobile destination and detail flows
+  "kai-542-station-search": 10,
   "kai-382-383-sign-in": 15,
   "kai-64-pwa": 0, // skips without PWA_E2E=1 (owned by the PWA job)
   "kai-64-upgrade": 0, // same
@@ -86,6 +87,7 @@ const BINS = {
     "kai-89-data-safety",
     "kai-332-analytics-consent",
     "kai-339-mobile-ui",
+    "kai-542-station-search",
     "kai-382-383-sign-in",
   ],
   2: [
