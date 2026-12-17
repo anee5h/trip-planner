@@ -22,6 +22,10 @@ export function GlobalSearch() {
   } = useSearch(isPopoverOpen);
 
   const containerRef = useRef<HTMLDivElement>(null);
+  const resultMode =
+    flatItems.length === 0
+      ? "empty"
+      : `results-${groups.map((group) => group.type).join("-")}`;
 
   // Close popover when clicking outside
   useEffect(() => {
@@ -72,7 +76,7 @@ export function GlobalSearch() {
               }
             }}
             placeholder={t("search.placeholder")}
-            className="w-full h-10 pl-[42px] pr-14 rounded-2xl bg-slate-100/90 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/80 text-xs font-semibold text-slate-900 dark:text-white placeholder-slate-500/90 dark:placeholder-slate-400/90 focus:outline-none focus:ring-2 focus:ring-emerald-500/40 focus:border-emerald-700 transition-all"
+            className="w-full h-10 pl-[42px] pr-14 rounded-2xl bg-slate-100/90 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/80 text-xs font-semibold text-slate-900 dark:text-white placeholder-slate-500/90 dark:placeholder-slate-400/90 focus:outline-none focus:ring-2 focus:ring-emerald-500/40 focus:border-emerald-700 transition-[border-color,box-shadow,background-color] duration-fast"
           />
 
           <div className="absolute right-2.5 top-1/2 -translate-y-1/2 flex items-center gap-1">
@@ -98,17 +102,19 @@ export function GlobalSearch() {
 
         {/* Desktop Inline Results Popover */}
         {isPopoverOpen && query && (
-          <div className="absolute top-full left-0 right-0 mt-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl shadow-2xl p-2 z-50 animate-in fade-in zoom-in-95 duration-150">
-            <SearchResults
-              groups={groups}
-              flatItems={flatItems}
-              selectedIndex={selectedIndex}
-              onSelect={(item) => {
-                setIsPopoverOpen(false);
-                selectItem(item);
-              }}
-              onHoverIndex={setSelectedIndex}
-            />
+          <div className="absolute top-full left-0 right-0 mt-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl shadow-2xl p-2 z-50 origin-top animate-in fade-in zoom-in-95 duration-fast">
+            <div key={resultMode} className="animate-result-swap">
+              <SearchResults
+                groups={groups}
+                flatItems={flatItems}
+                selectedIndex={selectedIndex}
+                onSelect={(item) => {
+                  setIsPopoverOpen(false);
+                  selectItem(item);
+                }}
+                onHoverIndex={setSelectedIndex}
+              />
+            </div>
           </div>
         )}
       </div>

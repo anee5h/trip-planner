@@ -1978,7 +1978,7 @@ export default function DestinationDetails() {
     ? activeTab
     : "overview";
   return (
-    <div className="bg-slate-50 dark:bg-background min-h-screen">
+    <div className="bg-slate-50 dark:bg-background min-h-screen animate-route-fade">
       {relationshipCatalogueStatus === "error" && (
         <div
           role="alert"
@@ -2021,7 +2021,7 @@ export default function DestinationDetails() {
           <div className="absolute top-0 left-0 right-0 p-4 z-20 flex items-center justify-between pointer-events-none">
             <Link
               to={{ pathname: "/destinations", search: exploreSearch }}
-              className="hidden md:inline-flex pointer-events-auto items-center text-xs font-semibold px-3 py-1.5 rounded-full bg-black/50 hover:bg-black/70 text-slate-100 backdrop-blur-md border border-white/20 transition-all shadow-md"
+              className="hidden md:inline-flex pointer-events-auto items-center text-xs font-semibold px-3 py-1.5 rounded-full bg-black/50 hover:bg-black/70 text-slate-100 backdrop-blur-md border border-white/20 transition-colors duration-fast motion-safe:active:scale-95 shadow-md"
             >
               <ArrowLeft className="w-3.5 h-3.5 mr-1" />
               {locale === "ja" ? "戻る" : "Back"}
@@ -2038,7 +2038,7 @@ export default function DestinationDetails() {
               aria-label={t("ui.shareDestination")}
               aria-haspopup="dialog"
               title={t("ui.shareDestination")}
-              className="pointer-events-auto ml-auto inline-flex size-11 items-center justify-center rounded-full bg-black/50 text-slate-100 backdrop-blur-md border border-white/20 transition-all shadow-md hover:bg-black/70 active:scale-95"
+              className="pointer-events-auto ml-auto inline-flex size-11 items-center justify-center rounded-full bg-black/50 text-slate-100 backdrop-blur-md border border-white/20 transition-colors duration-fast motion-safe:active:scale-95 shadow-md hover:bg-black/70"
             >
               <Share2 className="size-4" />
             </button>
@@ -2434,7 +2434,7 @@ export default function DestinationDetails() {
             hidden={currentTab !== "overview"}
             id="detail-panel-overview"
             aria-labelledby="detail-tab-overview"
-            className="space-y-6 sm:space-y-8"
+            className={`space-y-6 sm:space-y-8 ${currentTab === "overview" ? "animate-tab-panel" : ""}`}
           >
             <DestinationDetailOverview
               copy={copy}
@@ -2512,7 +2512,7 @@ export default function DestinationDetails() {
             hidden={currentTab !== "cost"}
             id="detail-panel-cost"
             aria-labelledby="detail-tab-cost"
-            className="space-y-6 sm:space-y-8"
+            className={`space-y-6 sm:space-y-8 ${currentTab === "cost" ? "animate-tab-panel" : ""}`}
           >
             <DestinationDetailBeforeYouGo
               tripSummary={
@@ -2573,7 +2573,7 @@ export default function DestinationDetails() {
             hidden={currentTab !== "plan"}
             id="detail-panel-plan"
             aria-labelledby="detail-tab-plan"
-            className="space-y-6 sm:space-y-8"
+            className={`space-y-6 sm:space-y-8 ${currentTab === "plan" ? "animate-tab-panel" : ""}`}
           >
             <DestinationDetailPlanTrip
               isHub={isHub}
@@ -2608,7 +2608,7 @@ export default function DestinationDetails() {
               role="tabpanel"
               id="detail-panel-map"
               aria-labelledby="detail-tab-map"
-              className="space-y-6 sm:space-y-8"
+              className="space-y-6 sm:space-y-8 animate-tab-panel"
             >
               {hubMapPlaces.length > 0 && (
                 <Suspense fallback={<div className="h-80" />}>

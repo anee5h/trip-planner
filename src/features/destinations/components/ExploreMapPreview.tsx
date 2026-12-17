@@ -75,7 +75,7 @@ export default function ExploreMapPreview({
         raised
           ? "bottom-[calc(var(--bottom-nav-offset)+var(--consent-banner-offset,0px)+9.25rem)] max-h-[calc(100dvh-var(--bottom-nav-offset)-var(--consent-banner-offset,0px)-13.25rem)]"
           : "bottom-[calc(var(--bottom-nav-offset)+var(--consent-banner-offset,0px)+4rem)] max-h-[calc(100dvh-var(--bottom-nav-offset)-var(--consent-banner-offset,0px)-8rem)]"
-      } z-30 overflow-y-auto rounded-2xl border border-slate-200 bg-white p-3 shadow-xl dark:border-slate-700 dark:bg-slate-900 lg:hidden`}
+      } z-30 overflow-y-auto rounded-2xl border border-slate-200 bg-white p-3 shadow-xl animate-sheet-up dark:border-slate-700 dark:bg-slate-900 lg:hidden`}
     >
       <div className="sticky top-0 z-10 mb-2 flex items-center justify-between gap-2 bg-white dark:bg-slate-900">
         <div className="flex items-center gap-1">
@@ -117,6 +117,7 @@ export default function ExploreMapPreview({
         </button>
       </div>
       <div
+        key={place.id}
         data-testid="explore-map-preview-card"
         style={{ touchAction: "pan-y" }}
         onPointerDown={(e) => {
@@ -137,7 +138,7 @@ export default function ExploreMapPreview({
         onPointerCancel={() => {
           startX.current = null;
         }}
-        className="flex items-center gap-3"
+        className="flex items-center gap-3 animate-content-in"
       >
         <img
           src={place.heroImage}

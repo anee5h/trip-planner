@@ -105,7 +105,7 @@ export default function ModalDialog({
       onPointerDown={(event) => {
         if (event.target === event.currentTarget) event.preventDefault();
       }}
-      className="fixed inset-0 z-50 flex items-end justify-center bg-slate-950/60 p-4 sm:items-center"
+      className="fixed inset-0 z-50 flex items-end justify-center bg-slate-950/60 p-4 animate-in fade-in duration-dialog sm:items-center"
     >
       <GlassSurface
         variant="sheet"
@@ -115,7 +115,7 @@ export default function ModalDialog({
         aria-labelledby={titleId}
         tabIndex={-1}
         data-trip-dialog
-        className={`max-h-[calc(100dvh-2rem)] w-full max-w-lg overflow-y-auto rounded-dialog border p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] focus:outline-none sm:p-6 ${className}`}
+        className={`max-h-[calc(100dvh-2rem)] w-full max-w-lg overflow-y-auto rounded-dialog border p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] focus:outline-none animate-dialog-panel sm:p-6 ${className}`}
       >
         {children}
       </GlassSurface>

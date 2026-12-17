@@ -184,7 +184,7 @@ export const CollectionsRail: React.FC<CollectionsRailProps> = ({
 
   return (
     <section
-      className={`border-t border-slate-100 bg-slate-50 ${HOME_RAIL_SECTION_SPACING} dark:border-slate-800/80 dark:bg-slate-900/50`}
+      className={`border-t border-slate-100 bg-slate-50 animate-content-in ${HOME_RAIL_SECTION_SPACING} dark:border-slate-800/80 dark:bg-slate-900/50`}
     >
       <div className="container mx-auto px-4 max-w-6xl">
         {/* Header */}
@@ -223,7 +223,7 @@ export const CollectionsRail: React.FC<CollectionsRailProps> = ({
               <Link
                 key={item.collection.id}
                 to={`/collections/${item.collection.slug}`}
-                className="group relative bg-slate-950 rounded-2xl sm:rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 flex flex-col justify-end w-[52vw] min-w-[180px] max-w-[205px] sm:w-auto sm:min-w-[280px] sm:max-w-[310px] h-56 sm:h-[350px] shrink-0 snap-start border border-slate-800"
+                className="group relative bg-slate-950 rounded-2xl sm:rounded-3xl overflow-hidden shadow-md hover:shadow-2xl motion-safe:transition-[transform,box-shadow] duration-fast motion-safe:active:scale-[0.99] flex flex-col justify-end w-[52vw] min-w-[180px] max-w-[205px] sm:w-auto sm:min-w-[280px] sm:max-w-[310px] h-56 sm:h-[350px] shrink-0 snap-start border border-slate-800"
               >
                 {/* 4:5 Background Hero Image with Smooth Zoom */}
                 <LazyImage
@@ -233,7 +233,7 @@ export const CollectionsRail: React.FC<CollectionsRailProps> = ({
                   responsive
                   deferUntilVisible
                   sizes="(min-width: 1024px) 400px, (min-width: 640px) 320px, 240px"
-                  className="absolute inset-0 w-full h-full object-cover group-hover:scale-108 transition-transform duration-700 ease-out opacity-90"
+                  className="absolute inset-0 w-full h-full object-cover group-hover:scale-108 motion-safe:transition-transform duration-700 ease-out opacity-90"
                 />
 
                 {/* Multi-Stage High Contrast Gradient Overlay */}

@@ -53,7 +53,7 @@ const JaSeasonGuidePage = lazy(
 function PageLoader() {
   return (
     <div className="flex items-center justify-center min-h-[60vh]">
-      <div className="w-8 h-8 border-4 border-emerald-700 border-t-transparent rounded-full animate-spin" />
+      <div className="w-8 h-8 border-4 border-emerald-700 border-t-transparent rounded-full motion-safe:animate-spin" />
     </div>
   );
 }
@@ -115,46 +115,49 @@ import BottomNav from "./shared/components/layout/BottomNav";
 import AnalyticsConsentBanner from "./shared/components/analytics/AnalyticsConsentBanner";
 
 function AppRoutes() {
+  const location = useLocation();
   return (
     <ErrorBoundary>
       <Suspense fallback={<RouteLoader />}>
-        <Routes>
-          <Route path="/reset-password" element={<PasswordRecoveryPage />} />
-          <Route path="/" element={<Home />} />
-          <Route path="/destinations" element={<Destinations />} />
-          <Route path="/destinations/:id" element={<DestinationDetails />} />
-          <Route path="/collections" element={<CollectionsDirectory />} />
-          <Route path="/collections/:slug" element={<CollectionDetails />} />
-          <Route path="/guides/:slug" element={<JaSeasonGuidePage />} />
-          <Route path="/compare" element={<Compare />} />
-          <Route
-            path="/favorites"
-            element={<Navigate to="/bucket-list" replace />}
-          />
-          <Route path="/bucket-list" element={<MyTrips />} />
-          <Route path="/my-trips" element={<MyTrips />} />
-          <Route path="/poll" element={<ShortlistPollPage />} />
-          <Route path="/t/:token" element={<SharedTripPage />} />
-          <Route path="/passport" element={<Passport />} />
-          <Route
-            path="/visited-map"
-            element={<Navigate to="/passport" replace />}
-          />
-          <Route
-            path="/profile"
-            element={<Navigate to="/settings?section=account" replace />}
-          />
-          <Route path="/settings" element={<Settings />} />
-          <Route path="/help" element={<Help />} />
-          <Route path="/qa" element={<QaDashboard />} />
-          <Route path="/editorial" element={<Navigate to="/qa" replace />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/contact" element={<Contact />} />
-          <Route path="/docs" element={<Docs />} />
-          <Route path="/terms" element={<Terms />} />
-          <Route path="/privacy" element={<Privacy />} />
-          <Route path="/cookies" element={<Cookies />} />
-        </Routes>
+        <div key={location.pathname} className="animate-route-fade">
+          <Routes>
+            <Route path="/reset-password" element={<PasswordRecoveryPage />} />
+            <Route path="/" element={<Home />} />
+            <Route path="/destinations" element={<Destinations />} />
+            <Route path="/destinations/:id" element={<DestinationDetails />} />
+            <Route path="/collections" element={<CollectionsDirectory />} />
+            <Route path="/collections/:slug" element={<CollectionDetails />} />
+            <Route path="/guides/:slug" element={<JaSeasonGuidePage />} />
+            <Route path="/compare" element={<Compare />} />
+            <Route
+              path="/favorites"
+              element={<Navigate to="/bucket-list" replace />}
+            />
+            <Route path="/bucket-list" element={<MyTrips />} />
+            <Route path="/my-trips" element={<MyTrips />} />
+            <Route path="/poll" element={<ShortlistPollPage />} />
+            <Route path="/t/:token" element={<SharedTripPage />} />
+            <Route path="/passport" element={<Passport />} />
+            <Route
+              path="/visited-map"
+              element={<Navigate to="/passport" replace />}
+            />
+            <Route
+              path="/profile"
+              element={<Navigate to="/settings?section=account" replace />}
+            />
+            <Route path="/settings" element={<Settings />} />
+            <Route path="/help" element={<Help />} />
+            <Route path="/qa" element={<QaDashboard />} />
+            <Route path="/editorial" element={<Navigate to="/qa" replace />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/docs" element={<Docs />} />
+            <Route path="/terms" element={<Terms />} />
+            <Route path="/privacy" element={<Privacy />} />
+            <Route path="/cookies" element={<Cookies />} />
+          </Routes>
+        </div>
       </Suspense>
     </ErrorBoundary>
   );

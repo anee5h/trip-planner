@@ -129,6 +129,11 @@ export function SearchDialog({
     : t("search.placeholderDesktop");
   const showsMobileSuggestions =
     isMobile && query.trim() === "" && groups.length > 0;
+  const resultMode = showsMobileSuggestions
+    ? "suggestions"
+    : flatItems.length === 0
+      ? "empty"
+      : `results-${groups.map((group) => group.type).join("-")}`;
 
   // The mobile suggestion layout is made of tappable chips, rows and tiles
   // with no selected-row highlight. Do not let Enter/arrows choose an
@@ -176,7 +181,7 @@ export function SearchDialog({
     <div className="fixed inset-0 z-50 flex items-start justify-center pt-2 sm:pt-16 p-2 sm:p-4">
       {/* Backdrop */}
       <div
-        className="fixed inset-0 bg-slate-900/60 backdrop-blur-sm transition-opacity animate-in fade-in duration-150"
+        className="fixed inset-0 bg-slate-900/60 backdrop-blur-sm transition-opacity animate-in fade-in duration-fast"
         onClick={onClose}
       />
 
@@ -186,7 +191,7 @@ export function SearchDialog({
         role="dialog"
         aria-modal="true"
         aria-label={t("search.title", "Search destinations")}
-        className={`relative z-10 flex w-full max-w-2xl flex-col overflow-hidden border border-slate-200/80 bg-white shadow-2xl animate-in fade-in zoom-in-95 duration-150 dark:border-slate-800 dark:bg-slate-900 ${
+        className={`relative z-10 flex w-full max-w-2xl flex-col overflow-hidden border border-slate-200/80 bg-white shadow-2xl animate-dialog-panel dark:border-slate-800 dark:bg-slate-900 ${
           isMobile
             ? "h-[calc(100dvh-1rem)] rounded-[28px]"
             : "max-h-[calc(100dvh-2rem)] rounded-3xl"
@@ -260,20 +265,22 @@ export function SearchDialog({
               : "min-h-0 flex-1 overflow-y-auto p-3"
           }
         >
-          {showsMobileSuggestions ? (
-            <MobileSearchEmptyState groups={groups} onSelect={onSelect} />
-          ) : (
-            <SearchResults
-              groups={groups}
-              flatItems={flatItems}
-              selectedIndex={selectedIndex}
-              onSelect={onSelect}
-              onHoverIndex={onHoverIndex}
-              containerClassName={
-                isMobile ? "py-1 space-y-4" : "py-2 space-y-5 pr-1"
-              }
-            />
-          )}
+          <div key={resultMode} className="animate-result-swap">
+            {showsMobileSuggestions ? (
+              <MobileSearchEmptyState groups={groups} onSelect={onSelect} />
+            ) : (
+              <SearchResults
+                groups={groups}
+                flatItems={flatItems}
+                selectedIndex={selectedIndex}
+                onSelect={onSelect}
+                onHoverIndex={onHoverIndex}
+                containerClassName={
+                  isMobile ? "py-1 space-y-4" : "py-2 space-y-5 pr-1"
+                }
+              />
+            )}
+          </div>
         </div>
 
         {/* Footer Shortcut Hints - Hidden on Mobile */}

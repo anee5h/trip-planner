@@ -707,7 +707,7 @@ export default function DestinationFilters({
             </button>
 
             {collectionPopoverOpen && (
-              <div className="absolute left-0 mt-2 w-72 max-w-[calc(100vw-2rem)] max-h-80 overflow-y-auto bg-white dark:bg-[hsl(var(--surface-overlay))] border border-slate-200 dark:border-[hsl(var(--border-subtle))] rounded-2xl shadow-xl z-50 p-3.5 space-y-3">
+              <div className="absolute left-0 mt-2 w-72 max-w-[calc(100vw-2rem)] max-h-80 overflow-y-auto bg-white dark:bg-[hsl(var(--surface-overlay))] border border-slate-200 dark:border-[hsl(var(--border-subtle))] rounded-2xl shadow-xl z-50 p-3.5 space-y-3 origin-top-left animate-in fade-in zoom-in-95 duration-fast">
                 <div className="flex items-center justify-between pb-2 border-b border-slate-100 dark:border-[hsl(var(--border-subtle))]">
                   <span className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-300">
                     {isJa ? "厳選コレクション" : "Curated Collections"}
@@ -870,7 +870,7 @@ export default function DestinationFilters({
             aria-haspopup="dialog"
             aria-expanded={modalOpen}
             aria-controls={filterDialogId}
-            className={`order-2 flex h-11 shrink-0 items-center gap-1.5 rounded-control border px-3.5 text-xs font-bold transition-all sm:order-none ${
+            className={`order-2 flex h-11 shrink-0 items-center gap-1.5 rounded-control border px-3.5 text-xs font-bold transition-colors duration-fast sm:order-none ${
               activeAdvancedCount > 0
                 ? "border-emerald-700 bg-emerald-50 text-emerald-700 dark:bg-emerald-500/30 dark:text-emerald-200 dark:ring-1 dark:ring-emerald-400/50 shadow-sm"
                 : "border-slate-200 bg-slate-50 text-slate-700 dark:border-[hsl(var(--border-subtle))] dark:bg-[hsl(var(--surface-overlay))] dark:text-slate-300 hover:border-emerald-700"
@@ -921,7 +921,7 @@ export default function DestinationFilters({
           {activeChips.map((chip) => (
             <span
               key={chip.id}
-              className={`inline-flex max-w-full items-center gap-1.5 whitespace-normal break-words rounded-lg border border-emerald-200 bg-emerald-50 pl-3 text-xs font-semibold text-emerald-800 dark:border-emerald-800 dark:bg-emerald-950/50 dark:text-emerald-300`}
+              className={`inline-flex max-w-full items-center gap-1.5 whitespace-normal break-words rounded-lg border border-emerald-200 bg-emerald-50 pl-3 text-xs font-semibold text-emerald-800 animate-content-in dark:border-emerald-800 dark:bg-emerald-950/50 dark:text-emerald-300`}
             >
               <span>{chip.label}</span>
               <button
@@ -947,7 +947,7 @@ export default function DestinationFilters({
       {/* Mobile-Friendly & Desktop-Wide "Trip preferences" Bottom Sheet / Floating Modal Window */}
       {modalOpen && (
         <div
-          className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-slate-900/60 backdrop-blur-md animate-in fade-in duration-200"
+          className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-slate-900/60 backdrop-blur-md animate-in fade-in duration-dialog"
           onClick={(e) => e.target === e.currentTarget && setModalOpen(false)}
         >
           <div
@@ -957,7 +957,7 @@ export default function DestinationFilters({
             aria-modal="true"
             aria-labelledby={filterDialogTitleId}
             tabIndex={-1}
-            className="w-full max-w-3xl max-h-[92vh] sm:max-h-[85vh] bg-white dark:bg-[hsl(var(--surface-overlay))] border border-slate-200 dark:border-[hsl(var(--border-subtle))] rounded-t-3xl sm:rounded-3xl shadow-2xl flex flex-col overflow-hidden animate-in zoom-in-95 duration-200"
+            className="w-full max-w-3xl max-h-[92vh] sm:max-h-[85vh] bg-white dark:bg-[hsl(var(--surface-overlay))] border border-slate-200 dark:border-[hsl(var(--border-subtle))] rounded-t-3xl sm:rounded-3xl shadow-2xl flex flex-col overflow-hidden animate-dialog-panel"
           >
             {/* Modal Fixed Header */}
             <div className="flex-none px-4 sm:px-6 py-3 border-b border-slate-100 dark:border-[hsl(var(--border-subtle))] bg-white dark:bg-[hsl(var(--surface-overlay))] z-20 space-y-1 shadow-sm">
@@ -1097,7 +1097,7 @@ export default function DestinationFilters({
                           key={opt.val}
                           type="button"
                           onClick={() => handleGettingAroundChange(opt.val)}
-                          className={`relative min-h-[56px] px-3 py-2 rounded-xl border text-xs font-bold text-center flex flex-col gap-1 items-center justify-center transition-all leading-tight whitespace-normal break-words ${
+                          className={`relative min-h-[56px] px-3 py-2 rounded-xl border text-xs font-bold text-center flex flex-col gap-1 items-center justify-center transition-colors duration-fast leading-tight whitespace-normal break-words ${
                             isSelected
                               ? "border-emerald-700 bg-emerald-50 text-emerald-700 shadow-sm dark:bg-emerald-500/30 dark:text-emerald-200 dark:ring-1 dark:ring-emerald-400/50"
                               : "border-slate-200 bg-white text-slate-600 hover:border-slate-300 dark:border-[hsl(var(--border-subtle))] dark:bg-[hsl(var(--surface-overlay))] dark:text-slate-300"
@@ -1207,7 +1207,7 @@ export default function DestinationFilters({
                             setBudgetKind?.("preset");
                             setBudgetTier(opt.val as BudgetFilter);
                           }}
-                          className={`min-h-[52px] px-3 py-2 rounded-xl border text-left transition-all ${
+                          className={`min-h-[52px] px-3 py-2 rounded-xl border text-left motion-safe:transition-colors duration-fast motion-safe:active:scale-[0.98] ${
                             isSelected
                               ? "border-emerald-700 bg-emerald-50 text-emerald-700 shadow-sm dark:bg-emerald-500/30 dark:text-emerald-200 dark:ring-1 dark:ring-emerald-400/50"
                               : "border-slate-200 bg-white text-slate-600 hover:border-slate-300 dark:border-[hsl(var(--border-subtle))] dark:bg-[hsl(var(--surface-overlay))] dark:text-slate-300"
@@ -1229,7 +1229,7 @@ export default function DestinationFilters({
                   {(customEditorOpen || isCustomBudget) && (
                     <div
                       data-testid="budget-custom-editor"
-                      className="mt-2 rounded-xl border border-emerald-200 bg-emerald-50/60 px-3 py-2 dark:border-emerald-800 dark:bg-emerald-950/30"
+                      className="mt-2 rounded-xl border border-emerald-200 bg-emerald-50/60 px-3 py-2 animate-content-in dark:border-emerald-800 dark:bg-emerald-950/30"
                     >
                       <div className="flex flex-wrap items-center gap-2">
                         <span className="text-xs font-bold text-slate-700 dark:text-slate-200">
@@ -1318,7 +1318,7 @@ export default function DestinationFilters({
                                 : [...prev, s.id],
                             )
                           }
-                          className={`min-h-[36px] px-3 py-1.5 rounded-xl border text-xs font-bold transition-all text-left flex items-center gap-1 leading-snug whitespace-normal break-words ${
+                          className={`min-h-[36px] px-3 py-1.5 rounded-xl border text-xs font-bold transition-colors duration-fast text-left flex items-center gap-1 leading-snug whitespace-normal break-words ${
                             active
                               ? "border-emerald-700 bg-emerald-50 text-emerald-700 dark:bg-emerald-500/30 dark:text-emerald-200 dark:ring-1 dark:ring-emerald-400/50 shadow-2xs"
                               : "bg-white dark:bg-[hsl(var(--surface-overlay))] border-slate-200 dark:border-[hsl(var(--border-subtle))] text-slate-600 dark:text-slate-300 hover:border-slate-300"
@@ -1394,7 +1394,7 @@ export default function DestinationFilters({
                             onClick={() =>
                               setTripDuration(opt.val as TripDuration)
                             }
-                            className={`min-h-[32px] px-1 py-1 rounded-xl text-xs font-bold text-center flex items-center justify-center transition-all leading-tight whitespace-normal break-words ${
+                            className={`min-h-[32px] px-1 py-1 rounded-xl text-xs font-bold text-center flex items-center justify-center transition-colors duration-fast leading-tight whitespace-normal break-words ${
                               isSelected
                                 ? "bg-white dark:bg-[hsl(var(--surface-overlay))] text-slate-950 dark:text-white shadow-xs border border-slate-200/80 dark:border-[hsl(var(--border-subtle))] font-extrabold"
                                 : "text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white"
@@ -1425,7 +1425,7 @@ export default function DestinationFilters({
                             key={opt.val}
                             type="button"
                             onClick={() => setIndoorMin(opt.val)}
-                            className={`min-h-[32px] px-2 py-1 rounded-xl text-xs font-bold text-center flex items-center justify-center transition-all leading-tight whitespace-normal break-words ${
+                            className={`min-h-[32px] px-2 py-1 rounded-xl text-xs font-bold text-center flex items-center justify-center transition-colors duration-fast leading-tight whitespace-normal break-words ${
                               isSelected
                                 ? "bg-white dark:bg-[hsl(var(--surface-overlay))] text-slate-950 dark:text-white shadow-xs border border-slate-200/80 dark:border-[hsl(var(--border-subtle))] font-extrabold"
                                 : "text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white"
@@ -1515,7 +1515,7 @@ export default function DestinationFilters({
                           key={opt.val}
                           type="button"
                           onClick={() => setVibe(opt.val)}
-                          className={`flex min-h-[36px] items-center gap-1.5 whitespace-normal rounded-xl border px-3 py-1.5 text-xs font-bold leading-snug transition-all ${
+                          className={`flex min-h-[36px] items-center gap-1.5 whitespace-normal rounded-xl border px-3 py-1.5 text-xs font-bold leading-snug transition-colors duration-fast ${
                             isSelected
                               ? "border-emerald-700 bg-emerald-50 text-emerald-700 dark:bg-emerald-500/30 dark:text-emerald-200 dark:ring-1 dark:ring-emerald-400/50 shadow-2xs"
                               : "bg-white dark:bg-[hsl(var(--surface-overlay))] border-slate-200 dark:border-[hsl(var(--border-subtle))] text-slate-600 dark:text-slate-300 hover:border-slate-300"
@@ -1570,7 +1570,7 @@ export default function DestinationFilters({
                           key={w.val}
                           type="button"
                           onClick={() => setWeather(w.val as typeof weather)}
-                          className={`flex min-h-[36px] items-center gap-1.5 whitespace-normal rounded-xl border px-3 py-1.5 text-xs font-bold leading-snug transition-all ${
+                          className={`flex min-h-[36px] items-center gap-1.5 whitespace-normal rounded-xl border px-3 py-1.5 text-xs font-bold leading-snug transition-colors duration-fast ${
                             isSelected
                               ? "border-emerald-700 bg-emerald-50 text-emerald-700 dark:bg-emerald-500/30 dark:text-emerald-200 dark:ring-1 dark:ring-emerald-400/50 shadow-2xs"
                               : "bg-white dark:bg-[hsl(var(--surface-overlay))] border-slate-200 dark:border-[hsl(var(--border-subtle))] text-slate-600 dark:text-slate-300 hover:border-slate-300"
@@ -1628,7 +1628,7 @@ export default function DestinationFilters({
                           key={w.id}
                           type="button"
                           onClick={() => setWalkingIntensity(w.id)}
-                          className={`p-2.5 rounded-2xl border text-left transition-all min-h-[64px] flex flex-col justify-center ${
+                          className={`p-2.5 rounded-2xl border text-left transition-colors duration-fast min-h-[64px] flex flex-col justify-center ${
                             isSelected
                               ? "border-emerald-700 bg-emerald-50 dark:bg-emerald-500/30 dark:ring-1 dark:ring-emerald-400/50"
                               : "border-slate-200 dark:border-[hsl(var(--border-subtle))] bg-white dark:bg-[hsl(var(--surface-overlay))] hover:border-slate-300"
@@ -1698,7 +1698,7 @@ export default function DestinationFilters({
                           key={val}
                           type="button"
                           onClick={() => setSeason(val)}
-                          className={`flex min-h-[36px] items-center gap-1.5 whitespace-normal rounded-xl border px-3 py-1.5 text-xs font-bold leading-snug transition-all ${
+                          className={`flex min-h-[36px] items-center gap-1.5 whitespace-normal rounded-xl border px-3 py-1.5 text-xs font-bold leading-snug transition-colors duration-fast ${
                             isSelected
                               ? "border-emerald-700 bg-emerald-50 text-emerald-700 dark:bg-emerald-500/30 dark:text-emerald-200 dark:ring-1 dark:ring-emerald-400/50 shadow-2xs"
                               : "bg-white dark:bg-[hsl(var(--surface-overlay))] border-slate-200 dark:border-[hsl(var(--border-subtle))] text-slate-600 dark:text-slate-300 hover:border-slate-300"
@@ -1731,7 +1731,7 @@ export default function DestinationFilters({
               <button
                 type="button"
                 onClick={() => setModalOpen(false)}
-                className="px-5 sm:px-6 py-2.5 bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold text-xs rounded-xl shadow-md hover:shadow-lg transition-all active:scale-95 whitespace-nowrap"
+                className="px-5 sm:px-6 py-2.5 bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold text-xs rounded-xl shadow-md hover:shadow-lg transition-colors duration-fast motion-safe:active:scale-95 whitespace-nowrap"
               >
                 {isOvernightDuration(tripDuration)
                   ? t("destination.tripAreas.show", {

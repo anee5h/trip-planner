@@ -23,6 +23,7 @@ import { toast } from "sonner";
 import { Card, CardContent } from "@/shared/components/ui/card";
 import { getPhotoCredit } from "@/shared/utils/photoCredit";
 import { PhotoCredit } from "./PhotoCredit";
+import { useFlipList } from "@/shared/hooks/useFlipList";
 import { Button } from "@/shared/components/ui/button";
 import { Badge } from "@/shared/components/ui/badge";
 import {
@@ -274,6 +275,10 @@ export function DayPlanWidget({
   ]);
 
   const resultRef = useRef<HTMLDivElement>(null);
+  const timelineRef = useRef<HTMLDivElement>(null);
+  const stepOrderKey =
+    generatedPlan?.steps.map((step: DayPlanStep) => step.id).join(",") ?? "";
+  useFlipList(timelineRef, stepOrderKey);
 
   const trackCreationStarted = (preferencesOpened: boolean) => {
     const analyticsDetails = {
@@ -1045,7 +1050,10 @@ export function DayPlanWidget({
         {/* GENERATED TIMELINE */}
         {hasGenerated && generatedPlan && !generatedPlan.isUnfeasible && (
           <div
-            ref={resultRef}
+            ref={(node) => {
+              resultRef.current = node;
+              timelineRef.current = node;
+            }}
             tabIndex={-1}
             data-testid="planner-generated-timeline"
             className="space-y-4 sm:space-y-5"
@@ -1168,7 +1176,8 @@ export function DayPlanWidget({
                         return (
                           <div
                             key={step.id}
-                            className="relative flex flex-col gap-2 py-4 pl-3 sm:flex-row sm:items-start before:absolute before:-left-[17px] before:top-6 before:size-3 before:rounded-full before:bg-emerald-600"
+                            data-flip-id={step.id}
+                            className="relative flex flex-col gap-2 py-4 pl-3 animate-list-item sm:flex-row sm:items-start before:absolute before:-left-[17px] before:top-6 before:size-3 before:rounded-full before:bg-emerald-600"
                           >
                             <div className="flex items-start gap-3 flex-1 min-w-0">
                               <span className="text-sm tabular-nums font-semibold text-slate-600 dark:text-slate-300 shrink-0">
@@ -1255,7 +1264,7 @@ export function DayPlanWidget({
                                       destinationIndex - 1,
                                     )
                                   }
-                                  className="p-1 text-slate-500 hover:text-slate-600 dark:hover:text-white rounded min-h-[44px] min-w-[44px] flex items-center justify-center"
+                                  className="p-1 text-slate-500 hover:text-slate-600 dark:hover:text-white rounded min-h-[44px] min-w-[44px] flex items-center justify-center motion-safe:transition-colors duration-fast motion-safe:active:scale-90"
                                   title="Move up"
                                 >
                                   <MoveUp className="w-3.5 h-3.5" />
@@ -1270,7 +1279,7 @@ export function DayPlanWidget({
                                       destinationIndex + 1,
                                     )
                                   }
-                                  className="p-1 text-slate-500 hover:text-slate-600 dark:hover:text-white rounded min-h-[44px] min-w-[44px] flex items-center justify-center"
+                                  className="p-1 text-slate-500 hover:text-slate-600 dark:hover:text-white rounded min-h-[44px] min-w-[44px] flex items-center justify-center motion-safe:transition-colors duration-fast motion-safe:active:scale-90"
                                   title="Move down"
                                 >
                                   <MoveDown className="w-3.5 h-3.5" />
@@ -1279,7 +1288,7 @@ export function DayPlanWidget({
                               <button
                                 type="button"
                                 onClick={() => handleRemoveStep(step.id)}
-                                className="p-1 text-slate-500 hover:text-rose-600 rounded min-h-[44px] min-w-[44px] flex items-center justify-center"
+                                className="p-1 text-slate-500 hover:text-rose-600 rounded min-h-[44px] min-w-[44px] flex items-center justify-center motion-safe:transition-colors duration-fast motion-safe:active:scale-90"
                                 title="Remove stop"
                               >
                                 <Trash2 className="w-3.5 h-3.5" />
@@ -1293,7 +1302,8 @@ export function DayPlanWidget({
                         return (
                           <div
                             key={step.id}
-                            className="p-2.5 bg-amber-50/50 dark:bg-amber-950/20 border border-amber-200/60 dark:border-amber-900/40 rounded-xl flex items-center justify-between text-xs"
+                            data-flip-id={step.id}
+                            className="p-2.5 bg-amber-50/50 dark:bg-amber-950/20 border border-amber-200/60 dark:border-amber-900/40 rounded-xl flex items-center justify-between text-xs animate-list-item"
                           >
                             <div className="flex items-center gap-2 text-amber-900 dark:text-amber-200 font-bold">
                               <span className="font-mono text-slate-500">
@@ -1309,7 +1319,8 @@ export function DayPlanWidget({
                       return (
                         <div
                           key={step.id}
-                          className="p-2 text-sm text-slate-600 dark:text-slate-300 flex items-center gap-2"
+                          data-flip-id={step.id}
+                          className="p-2 text-sm text-slate-600 dark:text-slate-300 flex items-center gap-2 animate-list-item"
                         >
                           <span className="font-mono">{step.startTime}</span>
                           <span>• {step.title[locale]}</span>

@@ -298,7 +298,7 @@ export default function StationInput({
         <button
           type="button"
           aria-label={t("origin.closeLocationEditor")}
-          className="fixed inset-0 z-40 bg-slate-950/60 backdrop-blur-sm"
+          className="fixed inset-0 z-40 bg-slate-950/60 backdrop-blur-sm animate-in fade-in duration-fast"
           onClick={() => setIsEditing(false)}
         />
       )}
@@ -316,7 +316,7 @@ export default function StationInput({
           className={
             embedded
               ? "contents"
-              : "pointer-events-auto flex w-full max-w-lg flex-col gap-3 rounded-t-dialog border border-slate-200 bg-white p-4 shadow-2xl dark:border-slate-800 dark:bg-slate-950 sm:rounded-2xl"
+              : "pointer-events-auto flex w-full max-w-lg flex-col gap-3 rounded-t-dialog border border-slate-200 bg-white p-4 shadow-2xl animate-dialog-panel dark:border-slate-800 dark:bg-slate-950 sm:rounded-2xl"
           }
         >
           <div className="flex flex-wrap items-center justify-between gap-2.5 sm:gap-3">

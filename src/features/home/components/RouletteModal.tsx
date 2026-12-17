@@ -239,12 +239,12 @@ export default function RouletteModal({
     >
       {/* Backdrop */}
       <div
-        className="fixed inset-0 bg-slate-950/70 backdrop-blur-sm transition-opacity"
+        className="fixed inset-0 bg-slate-950/70 backdrop-blur-sm animate-in fade-in duration-fast"
         onClick={onClose}
       />
 
       {/* Dialog */}
-      <div className="relative z-10 w-full max-w-lg overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-2xl animate-in fade-in zoom-in-95 duration-200 dark:border-[hsl(var(--border-subtle))] dark:bg-[hsl(var(--surface-overlay))]">
+      <div className="relative z-10 w-full max-w-lg overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-2xl animate-dialog-pop dark:border-[hsl(var(--border-subtle))] dark:bg-[hsl(var(--surface-overlay))]">
         {/* Header */}
         <div className="flex items-center justify-between border-b border-slate-100 p-5 dark:border-[hsl(var(--border-subtle))]">
           <div className="flex items-center gap-2.5">
@@ -281,7 +281,7 @@ export default function RouletteModal({
               )}
               {/* Card preview */}
               <div
-                className={`relative h-64 rounded-2xl overflow-hidden shadow-lg transition-all duration-150 border ${
+                className={`relative h-64 rounded-2xl overflow-hidden shadow-lg motion-safe:transition-[transform,border-color,box-shadow] duration-fast border ${
                   spinning
                     ? "scale-[0.98] border-emerald-400/50 dark:border-emerald-500/50"
                     : "scale-100 border-emerald-700 ring-2 ring-emerald-500/20"
@@ -300,13 +300,13 @@ export default function RouletteModal({
                 {/* Status overlay */}
                 {spinning ? (
                   <div className="absolute inset-0 flex flex-col items-center justify-center bg-slate-950/40 backdrop-blur-[2px] text-white">
-                    <Dices className="w-10 h-10 animate-spin text-emerald-400 mb-2" />
+                    <Dices className="w-10 h-10 motion-safe:animate-spin text-emerald-400 mb-2" />
                     <span className="text-xs font-bold uppercase tracking-widest text-emerald-300">
                       {t("home.roulette.selecting")}
                     </span>
                   </div>
                 ) : (
-                  <div className="absolute top-3 left-3 bg-emerald-700 text-white font-extrabold text-xs px-3 py-1.5 rounded-full shadow-lg flex items-center gap-1.5 animate-bounce">
+                  <div className="absolute top-3 left-3 bg-emerald-700 text-white font-extrabold text-xs px-3 py-1.5 rounded-full shadow-lg flex items-center gap-1.5 motion-safe:animate-bounce">
                     <Trophy className="w-3.5 h-3.5" />
                     <span>{t("home.roulette.match")}</span>
                   </div>

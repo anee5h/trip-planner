@@ -108,7 +108,7 @@ export const DiscoveryRail: React.FC<DiscoveryRailProps> = ({
     return null;
   return (
     <section
-      className={`border-t border-slate-100 bg-white ${HOME_RAIL_SECTION_SPACING} dark:border-slate-800/80 dark:bg-slate-950`}
+      className={`border-t border-slate-100 bg-white animate-content-in ${HOME_RAIL_SECTION_SPACING} dark:border-slate-800/80 dark:bg-slate-950`}
     >
       <div className="container mx-auto max-w-6xl px-4">
         <div className="mb-3 flex items-start justify-between gap-3 sm:mb-4">

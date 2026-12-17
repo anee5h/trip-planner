@@ -92,7 +92,7 @@ export function BadgeDetailModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm animate-in fade-in duration-200"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm animate-in fade-in duration-dialog"
       onClick={onClose}
     >
       <div
@@ -101,7 +101,7 @@ export function BadgeDetailModal({
         aria-modal="true"
         aria-label={badge.name}
         tabIndex={-1}
-        className="relative w-full max-w-md p-6 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl space-y-6 text-center"
+        className="relative w-full max-w-md p-6 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl space-y-6 text-center animate-dialog-pop"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Close Button */}

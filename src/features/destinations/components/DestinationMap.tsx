@@ -12,6 +12,7 @@ import { BucketListButton } from "@/shared/components/ui/BucketListButton";
 import "leaflet/dist/leaflet.css";
 import { photoSubject } from "@/shared/utils/photoCredit";
 import { getMapFit } from "../mapFraming";
+import { MOTION_DURATION, prefersReducedMotion } from "@/shared/lib/motion";
 
 // Fix default Leaflet icon paths
 delete (L.Icon.Default.prototype as unknown as Record<string, unknown>)
@@ -49,7 +50,10 @@ function PanToHighlighted({
   useEffect(() => {
     const target = destinationsRef.current.find((d) => d.id === highlightedId);
     if (target?.coordinates) {
-      map.panTo([target.coordinates.lat, target.coordinates.lng]);
+      map.panTo([target.coordinates.lat, target.coordinates.lng], {
+        animate: !prefersReducedMotion(),
+        duration: MOTION_DURATION.sheet / 1000,
+      });
     }
   }, [highlightedId, map]);
   return null;
@@ -60,20 +64,28 @@ function FitDestinations({ destinations }: { destinations: Destination[] }) {
   // Refit only when the set of places changes, not when the array is rebuilt
   // (for example while a card is hovered in the split view).
   const key = destinations.map((d) => d.id).join(",");
+  const hasFittedRef = useRef(false);
   useEffect(() => {
     // The phone map can mount while its container is still sizing; fitting
-    // against a stale size is what zoomed out to East Asia.
+    // against a stale size is what zoomed out to East Asia. Later fits (after
+    // a filter change) animate unless the user prefers reduced motion.
     map.invalidateSize();
     const fit = getMapFit(
       destinations.flatMap((d) => (d.coordinates ? [d.coordinates] : [])),
     );
+    const animate = hasFittedRef.current && !prefersReducedMotion();
+    hasFittedRef.current = true;
     if (fit.kind === "point") {
-      map.setView([...fit.center], 14, { animate: false });
+      map.setView([...fit.center], 14, {
+        animate,
+        duration: animate ? MOTION_DURATION.sheet / 1000 : undefined,
+      });
     } else {
       map.fitBounds([[...fit.southWest], [...fit.northEast]], {
         padding: [50, 50],
         maxZoom: 15,
-        animate: false,
+        animate,
+        duration: animate ? MOTION_DURATION.sheet / 1000 : undefined,
       });
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps

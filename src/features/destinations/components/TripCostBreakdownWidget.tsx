@@ -959,7 +959,7 @@ export function TripCostBreakdownWidget({
               <div className="flex items-center gap-1 bg-slate-100 dark:bg-slate-800 p-1 rounded-lg text-xs font-semibold">
                 <button
                   onClick={() => setViewMode("party")}
-                  className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md min-h-[36px] transition-all ${
+                  className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md min-h-[36px] transition-colors duration-fast ${
                     viewMode === "party"
                       ? "bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm font-bold"
                       : "text-slate-500 hover:text-slate-800 dark:hover:text-slate-200"
@@ -972,7 +972,7 @@ export function TripCostBreakdownWidget({
                 </button>
                 <button
                   onClick={() => setViewMode("perPerson")}
-                  className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md min-h-[36px] transition-all ${
+                  className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md min-h-[36px] transition-colors duration-fast ${
                     viewMode === "perPerson"
                       ? "bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm font-bold"
                       : "text-slate-500 hover:text-slate-800 dark:hover:text-slate-200"
@@ -1118,7 +1118,7 @@ export function TripCostBreakdownWidget({
                   )}
                   <div className="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
                     <div
-                      className="h-full bg-emerald-700 rounded-full transition-all"
+                      className="h-full bg-emerald-700 rounded-full transition-[width] duration-celebration ease-motion"
                       style={{
                         width: `${getCategoryWidth(
                           displayRangeOrUndefined(originTransportRange)?.[1] ??
@@ -1146,7 +1146,7 @@ export function TripCostBreakdownWidget({
                   </div>
                   <div className="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
                     <div
-                      className="h-full bg-emerald-500 rounded-full transition-all"
+                      className="h-full bg-emerald-500 rounded-full transition-[width] duration-celebration ease-motion"
                       style={{
                         width: `${getCategoryWidth(
                           displayRangeOrUndefined(localTransportRange)?.[1] ??
@@ -1200,7 +1200,7 @@ export function TripCostBreakdownWidget({
                   )}
                   <div className="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
                     <div
-                      className="h-full bg-purple-500 rounded-full transition-all"
+                      className="h-full bg-purple-500 rounded-full transition-[width] duration-celebration ease-motion"
                       style={{
                         width: `${isFreeAdmission ? 0 : getCategoryWidth(displayRangeOrUndefined(admissionRange)?.[1] ?? 0)}%`,
                       }}
@@ -1235,7 +1235,7 @@ export function TripCostBreakdownWidget({
                   </div>
                   <div className="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-xl overflow-hidden">
                     <div
-                      className="h-full bg-orange-500 rounded-xl transition-all"
+                      className="h-full bg-orange-500 rounded-xl transition-[width] duration-celebration ease-motion"
                       style={{
                         width: `${
                           mealsRange
@@ -1350,7 +1350,7 @@ export function TripCostBreakdownWidget({
                   </div>
                   <div className="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
                     <div
-                      className="h-full bg-teal-500 rounded-full transition-all"
+                      className="h-full bg-teal-500 rounded-full transition-[width] duration-celebration ease-motion"
                       style={{
                         width: `${getCategoryWidth(
                           viewMode === "party"
@@ -1418,7 +1418,7 @@ export function TripCostBreakdownWidget({
                             ? { estimateVisitDate: visitDate }
                             : {}),
                         }}
-                        className="flex items-center gap-3 p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-emerald-700/50 transition-all group bg-slate-50/50 dark:bg-slate-800/40"
+                        className="flex items-center gap-3 p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-emerald-700/50 transition-colors duration-fast group bg-slate-50/50 dark:bg-slate-800/40"
                       >
                         <img
                           src={altLocalized.heroImage}

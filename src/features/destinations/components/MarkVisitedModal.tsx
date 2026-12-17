@@ -90,14 +90,14 @@ export function MarkVisitedModal({
 
   const modalContent = (
     <div
-      className="fixed inset-0 z-[9999] flex items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4 animate-in fade-in duration-200"
+      className="fixed inset-0 z-[9999] flex items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4 animate-in fade-in duration-dialog"
       onClick={(e) => {
         e.stopPropagation();
         onClose();
       }}
     >
       <div
-        className="w-full max-w-md max-h-[90vh] sm:max-h-[85vh] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl shadow-2xl overflow-hidden animate-page-enter flex flex-col"
+        className="w-full max-w-md max-h-[90vh] sm:max-h-[85vh] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl shadow-2xl overflow-hidden animate-dialog-pop flex flex-col"
         role="dialog"
         aria-modal="true"
         aria-labelledby="mark-visited-modal-title"
@@ -144,7 +144,7 @@ export function MarkVisitedModal({
               <button
                 type="button"
                 onClick={() => setPrecision("exact")}
-                className={`py-1.5 text-xs font-bold rounded-lg transition-all ${
+                className={`py-1.5 text-xs font-bold rounded-lg transition-colors ${
                   precision === "exact"
                     ? "bg-white dark:bg-slate-700 text-emerald-700 dark:text-emerald-300 shadow-sm"
                     : "text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white"
@@ -155,7 +155,7 @@ export function MarkVisitedModal({
               <button
                 type="button"
                 onClick={() => setPrecision("month")}
-                className={`py-1.5 text-xs font-bold rounded-lg transition-all ${
+                className={`py-1.5 text-xs font-bold rounded-lg transition-colors ${
                   precision === "month"
                     ? "bg-white dark:bg-slate-700 text-emerald-700 dark:text-emerald-300 shadow-sm"
                     : "text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white"
@@ -166,7 +166,7 @@ export function MarkVisitedModal({
               <button
                 type="button"
                 onClick={() => setPrecision("year")}
-                className={`py-1.5 text-xs font-bold rounded-lg transition-all ${
+                className={`py-1.5 text-xs font-bold rounded-lg transition-colors ${
                   precision === "year"
                     ? "bg-white dark:bg-slate-700 text-emerald-700 dark:text-emerald-300 shadow-sm"
                     : "text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white"
@@ -247,7 +247,7 @@ export function MarkVisitedModal({
                 <button
                   type="button"
                   onClick={() => setPresetDate(0)}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition-all ${
+                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition-colors ${
                     exactDate === getTodayStr()
                       ? "bg-emerald-100 text-emerald-800 border-emerald-300 dark:bg-emerald-950/60 dark:text-emerald-300 dark:border-emerald-800"
                       : "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-transparent hover:bg-slate-200 dark:hover:bg-slate-700"
@@ -258,14 +258,14 @@ export function MarkVisitedModal({
                 <button
                   type="button"
                   onClick={() => setPresetDate(1)}
-                  className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-transparent hover:bg-slate-200 dark:hover:bg-slate-700 transition-all"
+                  className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-transparent hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors"
                 >
                   Yesterday
                 </button>
                 <button
                   type="button"
                   onClick={() => setPresetDate(7)}
-                  className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-transparent hover:bg-slate-200 dark:hover:bg-slate-700 transition-all"
+                  className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-transparent hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors"
                 >
                   1 Week Ago
                 </button>
