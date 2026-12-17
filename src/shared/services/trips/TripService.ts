@@ -215,6 +215,10 @@ export function addGeneratedPlanToTrip(
     );
     if (existingIndex >= 0) {
       const existing = stops[existingIndex];
+      // Do not mix a plan time slot with an already different stop date.
+      if (existing.date && schedule.date && existing.date !== schedule.date) {
+        continue;
+      }
       stops[existingIndex] = {
         ...existing,
         date: existing.date ?? schedule.date,
@@ -233,15 +237,36 @@ export function addGeneratedPlanToTrip(
     addedCount++;
   }
 
-  const hasDatedStop = stops.some((stop) => Boolean(stop.date));
+  const planDays = Math.max(1, plan.dayCount ?? 1);
+  const stopDates = stops.flatMap((stop) => (stop.date ? [stop.date] : []));
+  const planEnd = plan.travelDate
+    ? addIsoDays(plan.travelDate, Math.max(0, planDays - 1))
+    : undefined;
+  const startCandidates = [
+    trip.startDate,
+    plan.travelDate,
+    ...stopDates,
+  ].filter((date): date is string => Boolean(date));
   const startDate =
     trip.startDate ??
-    plan.travelDate ??
-    (hasDatedStop ? stops.find((stop) => stop.date)?.date : undefined);
-  const planDays = Math.max(1, plan.dayCount ?? 1);
+    (startCandidates.length > 0
+      ? startCandidates.reduce((earliest, date) =>
+          date < earliest ? date : earliest,
+        )
+      : undefined);
+  const derivedEndFromStart = startDate
+    ? addIsoDays(startDate, Math.max(0, planDays - 1))
+    : undefined;
+  const endCandidates = [
+    trip.endDate,
+    planEnd,
+    derivedEndFromStart,
+    ...stopDates,
+  ].filter((date): date is string => Boolean(date));
   const endDate =
-    trip.endDate ??
-    (startDate ? addIsoDays(startDate, Math.max(0, planDays - 1)) : undefined);
+    endCandidates.length > 0
+      ? endCandidates.reduce((latest, date) => (date > latest ? date : latest))
+      : undefined;
 
   return {
     trip: {

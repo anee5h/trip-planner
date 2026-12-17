@@ -269,6 +269,110 @@ describe("TripService Unit Tests", () => {
     ]);
   });
 
+  it("expands an empty trip range to include existing dated stops", () => {
+    const undatedRangeTrip = {
+      ...mockTrip,
+      startDate: undefined,
+      endDate: undefined,
+      stops: [
+        {
+          id: "s1",
+          type: "custom" as const,
+          name: "Old stop",
+          date: "2026-01-10",
+        },
+        {
+          id: "s2",
+          type: "custom" as const,
+          name: "Old stop 2",
+          date: "2026-01-12",
+        },
+      ],
+    };
+    const plan = {
+      id: "plan-expand",
+      travelDate: "2026-01-15",
+      dayCount: 1,
+      title: { en: "Plan", ja: "プラン" },
+      steps: [
+        {
+          id: "step-1",
+          type: "destination",
+          timeBlock: "morning",
+          startTime: "09:00",
+          endTime: "10:00",
+          durationMinutes: 60,
+          destination: {
+            id: "ginza-urban",
+            name: "Ginza",
+          } as unknown as Destination,
+          title: { en: "Ginza", ja: "銀座" },
+        },
+      ],
+      totalDurationMinutes: 60,
+      isOverfilled: false,
+      uncertainHoursDisclosures: [],
+    } as unknown as DayPlan;
+
+    const saved = addGeneratedPlanToTrip(undatedRangeTrip, plan);
+
+    expect(saved.trip.startDate).toBe("2026-01-10");
+    expect(saved.trip.endDate).toBe("2026-01-15");
+    expect(saved.trip.stops.find((stop) => stop.id === "s1")?.date).toBe(
+      "2026-01-10",
+    );
+  });
+
+  it("does not add plan times to an existing stop on a different date", () => {
+    const tripWithDatedStop = {
+      ...mockTrip,
+      startDate: undefined,
+      endDate: undefined,
+      stops: [
+        {
+          id: "stop-1",
+          type: "destination" as const,
+          destinationId: "ginza-urban",
+          name: "Ginza",
+          date: "2026-01-10",
+        },
+      ],
+    };
+    const plan = {
+      id: "plan-conflict",
+      travelDate: "2026-01-15",
+      dayCount: 1,
+      title: { en: "Plan", ja: "プラン" },
+      steps: [
+        {
+          id: "step-1",
+          type: "destination",
+          timeBlock: "morning",
+          startTime: "09:00",
+          endTime: "10:00",
+          durationMinutes: 60,
+          destination: {
+            id: "ginza-urban",
+            name: "Ginza",
+          } as unknown as Destination,
+          title: { en: "Ginza", ja: "銀座" },
+        },
+      ],
+      totalDurationMinutes: 60,
+      isOverfilled: false,
+      uncertainHoursDisclosures: [],
+    } as unknown as DayPlan;
+
+    const saved = addGeneratedPlanToTrip(tripWithDatedStop, plan);
+
+    expect(saved.addedCount).toBe(0);
+    expect(saved.trip.stops[0].date).toBe("2026-01-10");
+    expect(saved.trip.stops[0].arrivalTime).toBeUndefined();
+    expect(saved.trip.stops[0].departureTime).toBeUndefined();
+    expect(saved.trip.startDate).toBe("2026-01-10");
+    expect(saved.trip.endDate).toBe("2026-01-15");
+  });
+
   it("removes a stop from trip itinerary", () => {
     const next = removeStopFromTrip(mockTrip, "stop-1");
     expect(next.stops.length).toBe(1);
