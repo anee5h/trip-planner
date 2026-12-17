@@ -695,6 +695,9 @@ export function DestinationPlanningSection({
             budgetTier={budgetTier}
             visitDate={costContextVisitDate}
             admissionSelection={primaryAdmissionSelection}
+            planStopIds={generatedPlan?.steps.flatMap((step) =>
+              step.destination ? [step.destination.id] : [],
+            )}
             hasGeneratedPlan={hasValidGeneratedPlan}
             planCostBreakdown={costBreakdown}
             catalogue={catalogueReady ? fullPlaces : undefined}

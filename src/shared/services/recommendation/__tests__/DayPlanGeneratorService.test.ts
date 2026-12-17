@@ -143,6 +143,27 @@ describe("DayPlanGeneratorService", () => {
     });
   });
 
+  it("waits for verified openings written with a word separator", () => {
+    const catalogue = destinationIndex as unknown as Destination[];
+    const zoo = catalogue.find((place) => place.id === "ueno-zoo")!;
+    const venue = {
+      ...zoo,
+      businessHours: "09:45 to 17:00",
+      openingHours: "09:45 to 17:00",
+    };
+    const plan = generateDayPlan(venue, {
+      planType: "full_day",
+      startTime: "09:00",
+      availableMinutes: 540,
+      catalogue: catalogue.map((place) =>
+        place.id === venue.id ? venue : place,
+      ),
+    });
+    expect(
+      plan.steps.find((step) => step.destination?.id === venue.id)?.startTime,
+    ).toBe("09:45");
+  });
+
   it("does not schedule Ueno Zoo before its verified opening or after closing", () => {
     const catalogue = destinationIndex as unknown as Destination[];
     const ueno = catalogue.find(

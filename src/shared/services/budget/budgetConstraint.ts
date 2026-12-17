@@ -1,3 +1,4 @@
+import type { GeneratedPlanCostResult } from "./GeneratedPlanCostService";
 import { BUDGET_TIER_LIMITS, type BudgetTier } from "@/shared/types/planner";
 import type { TripBudget } from "@/shared/context/TripContext";
 import type {
@@ -172,4 +173,36 @@ export function classifyBudgetFit(
   if (state === "may_exceed") return "may_exceed";
   if (state === "over") return "above";
   return "uncertain";
+}
+
+/** Compare the displayed (meal-adjusted) range. Allowances cannot prove a partial plan is over budget. */
+export function classifyPlanBudgetFit(
+  plan: GeneratedPlanCostResult | undefined,
+  range: [number, number] | undefined,
+  cap: number | null | undefined,
+): BudgetFitState | null {
+  if (cap == null || !Number.isFinite(cap) || cap <= 0) return null;
+  if (plan?.completeness === "partial") {
+    const confirmed = [plan.originTransport, plan.localTransit, plan.admission]
+      .filter(
+        (item) =>
+          item.applicable &&
+          item.knownNumeric &&
+          item.source === "curated" &&
+          !item.admissionCompositionAssumed &&
+          Number.isFinite(item.min) &&
+          item.min >= 0 &&
+          item.min <= item.max,
+      )
+      .reduce((sum, item) => sum + item.min, 0);
+    return confirmed > cap ? "above" : "uncertain";
+  }
+  if (plan?.completeness !== "complete" || !range) return "uncertain";
+  return classifyBudgetFit(
+    {
+      total: { kind: "bounded", min: range[0], max: range[1] },
+      estimateQuality: plan.estimateQuality,
+    },
+    cap,
+  );
 }

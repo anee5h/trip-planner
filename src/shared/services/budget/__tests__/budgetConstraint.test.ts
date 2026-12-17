@@ -6,6 +6,7 @@ import {
   budgetCapYen,
   budgetConstraintKey,
   classifyBudgetFit,
+  classifyPlanBudgetFit,
   parseCustomBudgetInput,
   presetCapYen,
   resolveBudgetConstraint,
@@ -287,4 +288,61 @@ it("never proves a partial overrun with modeled costs or allowances alone", () =
     ],
   } as const;
   expect(classifyBudgetFit(estimate, 1000)).toBe("uncertain");
+});
+
+describe("generated plan budget", () => {
+  const absent = {
+    min: 0,
+    max: 0,
+    source: "unknown",
+    applicable: false,
+  } as const;
+  const plan = {
+    originTransport: absent,
+    localTransit: absent,
+    meals: absent,
+    parking: absent,
+    admission: {
+      min: 6000,
+      max: 11000,
+      applicable: true,
+      source: "curated",
+      knownNumeric: true,
+    },
+    completeness: "complete",
+    knownSubtotal: [6000, 11000],
+    hasNumericTotal: true,
+    confidence: "estimated",
+    estimateQuality: "estimated",
+    assumptions: [],
+  } satisfies import("../GeneratedPlanCostService").GeneratedPlanCostResult;
+  it("uses the displayed range and omits uncapped comparisons", () => {
+    expect(classifyPlanBudgetFit(plan, [6000, 11000], 5000)).toBe("above");
+    expect(classifyPlanBudgetFit(plan, [6000, 11000], 8000)).toBe("may_exceed");
+    expect(classifyPlanBudgetFit(plan, [6000, 8000], 8000)).toBe("within");
+    expect(classifyPlanBudgetFit(plan, [6000, 11000], null)).toBeNull();
+    expect(classifyPlanBudgetFit(plan, undefined, 8000)).toBe("uncertain");
+  });
+  it("only confirmed minimums can establish a partial overrun", () => {
+    const partial = { ...plan, completeness: "partial" as const };
+    expect(classifyPlanBudgetFit(partial, undefined, 8000)).toBe("uncertain");
+    expect(classifyPlanBudgetFit(partial, undefined, 5000)).toBe("above");
+    expect(
+      classifyPlanBudgetFit(
+        {
+          ...partial,
+          admission: { ...plan.admission, admissionCompositionAssumed: true },
+        },
+        undefined,
+        5000,
+      ),
+    ).toBe("uncertain");
+    expect(
+      classifyPlanBudgetFit(
+        { ...partial, admission: { ...plan.admission, source: "estimated" } },
+        undefined,
+        5000,
+      ),
+    ).toBe("uncertain");
+  });
 });
