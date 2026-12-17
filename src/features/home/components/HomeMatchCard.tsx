@@ -43,6 +43,7 @@ import {
   formatTravellerEstimateRange,
   isValidPriceRange,
 } from "@/shared/services/budget/BudgetService";
+import { formatYenAmount } from "@/shared/services/budget/budgetConstraint";
 import { estimateQualityLabel } from "@/shared/services/budget/tripEstimateEngine";
 import type { TravelConditionEvaluation } from "@/shared/services/recommendation/TravelConditions";
 import {
@@ -281,6 +282,20 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
   const subtotalLabel = partialCost
     ? t("home.knownCosts", { count: partySize })
     : undefined;
+  const budgetExceedance = useMemo(() => {
+    if (
+      budget === undefined ||
+      !Number.isFinite(budget) ||
+      budget <= 0 ||
+      !displayCostRange ||
+      !isValidPriceRange(displayCostRange)
+    ) {
+      return null;
+    }
+    if (displayCostRange[0] > budget) return "above" as const;
+    if (displayCostRange[1] > budget) return "may_exceed" as const;
+    return null;
+  }, [budget, displayCostRange]);
   const hasUnsupportedTransport =
     !displayTransport && candidateDisplayTransports.some(Boolean);
   // KAI-278: same-origin destinations are already reached; never show an
@@ -773,6 +788,23 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
                     </span>
                   )}
               </div>
+            )}
+            {budgetExceedance && (
+              <span
+                data-testid="home-card-budget-warning"
+                className="inline-flex w-fit items-center gap-1 rounded-lg border border-amber-200 bg-amber-50 px-2 py-1 text-[11px] font-semibold text-amber-800 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-300 sm:text-xs"
+              >
+                <AlertTriangle className="size-3 shrink-0" aria-hidden="true" />
+                <span>
+                  {budgetExceedance === "above"
+                    ? t("ui.budgetStatus.above", {
+                        amount: formatYenAmount(budget!),
+                      })
+                    : t("ui.budgetStatus.mayExceed", {
+                        amount: formatYenAmount(budget!),
+                      })}
+                </span>
+              </span>
             )}
           </div>
         </div>

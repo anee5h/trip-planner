@@ -713,6 +713,7 @@ describe("DestinationDetails transport rows", () => {
     });
     expect(tripContextUpdates.calls).toContainEqual({
       partySize: 3,
+      partySizeExplicit: true,
       childCount: undefined,
     });
 

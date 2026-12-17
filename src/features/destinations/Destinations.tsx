@@ -85,6 +85,7 @@ import {
   type BudgetFilter,
 } from "@/shared/types/planner";
 import { evaluateBudgetAffordability } from "@/shared/services/budget/tripEstimateEngine";
+import { formatYenAmount } from "@/shared/services/budget/budgetConstraint";
 import {
   hasPersonalizedOrigin,
   matchesPersonalizedDayTripDuration,
@@ -158,10 +159,7 @@ import {
 } from "./exploreBudget";
 import { resolveChildCount } from "@/shared/utils/tripComposition";
 import { resolveEstimateVisitDate } from "@/shared/services/budget/estimateVisitDate";
-import {
-  applyTripContextBudgetToExplorerState,
-  budgetParamsPresent,
-} from "@/features/destinations/destinationSearchParams";
+import { applyTripContextToExplorerState } from "@/features/destinations/destinationSearchParams";
 import { resolvePublicTransportModes } from "@/features/home/services/TransportResolver";
 
 function useIsLargeScreen(): boolean {
@@ -187,16 +185,24 @@ function useIsLargeScreen(): boolean {
 export default function Destinations() {
   const [searchParams, setSearchParams] = useSearchParams();
   const location = useLocation();
-  // KAI-279 precedence: an explicit /destinations URL budget wins; when the
-  // URL has NO budget params and an explicit TripContext exists, hydrate
-  // Explore's budget controls FROM the context (never the Explore default,
-  // whose serializer would write budget=any back over the preserved budget).
+  // KAI-279/KAI-534 precedence: explicit /destinations URL values win; when
+  // the URL omits budget, party or date and an explicit TripContext exists,
+  // hydrate Explore FROM the context instead of writing defaults back over
+  // the trip the user just configured.
   const { tripContext, hasExplicitTripContext, updateTripContext } =
     useOptionalTripContext();
   const [initialExplorerState] = useState(() => {
     const parsed = parseDestinationSearchParams(searchParams);
-    if (!budgetParamsPresent(searchParams) && hasExplicitTripContext) {
-      return applyTripContextBudgetToExplorerState(parsed, tripContext.budget);
+    if (hasExplicitTripContext || tripContext.partySizeExplicit === true) {
+      return applyTripContextToExplorerState(
+        parsed,
+        tripContext,
+        searchParams,
+        {
+          includeBudget: hasExplicitTripContext,
+          includeDate: hasExplicitTripContext,
+        },
+      );
     }
     return parsed;
   });
@@ -376,12 +382,28 @@ export default function Destinations() {
       // KAI-63: carMode and publicModes are NEVER injected from preferences.
       // Explore must open with no transport filter (showing all destinations)
       // unless explicitly selected via UI or URL param.
-      if (!searchParams.has("party")) {
+      const contextSetsPartySize =
+        tripContext.partySizeExplicit === true ||
+        (hasExplicitTripContext &&
+          tripContext.partySizeExplicit === undefined &&
+          tripContext.partySize !== 2);
+      if (
+        !searchParams.has("party") &&
+        !searchParams.has("partySize") &&
+        !contextSetsPartySize
+      ) {
         setPartySize(user.user_metadata.preferences.partySize || 2);
       }
     }
     setFiltersReady(true);
-  }, [authLoading, user, searchParams]);
+  }, [
+    authLoading,
+    user,
+    searchParams,
+    hasExplicitTripContext,
+    tripContext.partySize,
+    tripContext.partySizeExplicit,
+  ]);
 
   // Restore Explorer state when the browser navigates to a different query.
   useEffect(() => {
@@ -1406,6 +1428,33 @@ export default function Destinations() {
     ],
   );
 
+  const budgetCapActive =
+    budgetTier !== "any" &&
+    budgetTier !== "luxury" &&
+    Number.isFinite(maxBudget) &&
+    maxBudget > 0;
+  const budgetMayExceedCount = useMemo(() => {
+    if (!budgetCapActive) return 0;
+    let count = 0;
+    for (const destination of filteredAndSortedDestinations) {
+      const resolved = budgetEstimatesById.get(destination.id);
+      const estimate = resolved?.facts?.cost ?? resolved?.estimate;
+      if (!estimate) {
+        count++;
+        continue;
+      }
+      if (evaluateBudgetAffordability(estimate, maxBudget) !== "fits") {
+        count++;
+      }
+    }
+    return count;
+  }, [
+    budgetCapActive,
+    filteredAndSortedDestinations,
+    budgetEstimatesById,
+    maxBudget,
+  ]);
+
   // Empty results: the first single relaxation (in the order the panel offers
   // them) that brings places back, and the best of those under the same sort.
   const closestMatch = useMemo(() => {
@@ -1620,6 +1669,14 @@ export default function Destinations() {
         partySize={partySize}
         setPartySize={(size) => {
           setPartySize(size);
+          updateTripContext(
+            {
+              partySize: size,
+              partySizeExplicit: true,
+              childCount: undefined,
+            },
+            { markExplicit: false },
+          );
         }}
         weather={weather}
         setWeather={setWeather}
@@ -1677,6 +1734,14 @@ export default function Destinations() {
                     count: filteredAndSortedDestinations.length,
                   })}
           </span>
+          {budgetCapActive && budgetMayExceedCount > 0 && (
+            <span
+              data-testid="explore-budget-guide-note"
+              className="basis-full text-xs font-medium leading-snug text-amber-800 dark:text-amber-300"
+            >
+              {t("ui.budgetGuideNote", { amount: formatYenAmount(maxBudget) })}
+            </span>
+          )}
           {travelDates && (
             <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-700 dark:border-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-300">
               <CalendarDays className="h-3.5 w-3.5 shrink-0" />

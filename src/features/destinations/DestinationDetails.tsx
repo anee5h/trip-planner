@@ -465,7 +465,11 @@ export default function DestinationDetails() {
       setPartySizeOverride({ destinationId: id ?? "", value: nextPartySize });
       setChildCountOverride({ destinationId: id ?? "", value: undefined });
       if (hasExplicitTripContext) {
-        updateTripContext({ partySize: nextPartySize, childCount: undefined });
+        updateTripContext({
+          partySize: nextPartySize,
+          partySizeExplicit: true,
+          childCount: undefined,
+        });
       }
     }
   };

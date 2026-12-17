@@ -277,6 +277,70 @@ describe("HomeMatchCard — Tokyo 23 Wards group card", () => {
     },
   );
 
+  it("marks a card whose estimate exceeds the applied budget", async () => {
+    const host = document.createElement("div");
+    document.body.appendChild(host);
+    const root = createRoot(host);
+    await act(async () => {
+      root.render(
+        <MemoryRouter>
+          <HomeMatchCard
+            destination={
+              {
+                ...seikoMuseum,
+                estimatedCostRange: [13000, 24000],
+                estimatedCostQuality: "estimated",
+              } as Destination
+            }
+            rank={1}
+            publicModes={[]}
+            partySize={1}
+            duration="fullDay"
+            budget={8000}
+          />
+        </MemoryRouter>,
+      );
+    });
+    const warning = host.querySelector(
+      '[data-testid="home-card-budget-warning"]',
+    );
+    expect(warning).not.toBeNull();
+    expect(warning?.textContent).toContain("ui.budgetStatus.above");
+    act(() => root.unmount());
+    host.remove();
+  });
+
+  it("does not mark a card whose estimate fits the applied budget", async () => {
+    const host = document.createElement("div");
+    document.body.appendChild(host);
+    const root = createRoot(host);
+    await act(async () => {
+      root.render(
+        <MemoryRouter>
+          <HomeMatchCard
+            destination={
+              {
+                ...seikoMuseum,
+                estimatedCostRange: [3000, 7000],
+                estimatedCostQuality: "estimated",
+              } as Destination
+            }
+            rank={1}
+            publicModes={[]}
+            partySize={1}
+            duration="fullDay"
+            budget={8000}
+          />
+        </MemoryRouter>,
+      );
+    });
+    expect(
+      host.querySelector('[data-testid="home-card-budget-warning"]'),
+    ).toBeNull();
+    act(() => root.unmount());
+    host.remove();
+  });
+
   it("marks known travel-inclusive subtotals partial without claiming transport is excluded", async () => {
     const host = document.createElement("div");
     const root = createRoot(host);

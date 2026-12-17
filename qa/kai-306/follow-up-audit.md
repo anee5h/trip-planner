@@ -2624,3 +2624,18 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### takehara-townscape-preservation-district
 
 - Changed paths: `(whole destination record)`.
+
+## 35. KAI-536 correct Ginza EN/JA hours, highlights and reservation facts
+
+- Date: 2026-12-17.
+- Reason: Align Ginza district hours, highlights and reservation copy across English and Japanese, removing venue-level closed-Monday and on-arrival ticket claims from an open shopping district while recording reviewed sources.
+- Related PR: KAI-536 (Open).
+- Canonical SHA-256: `9dd98aab979d` → `9403ae00c1f4`.
+- Revert: no.
+
+- Source (2026-12-17): [https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html](https://www.gotokyo.org/en/destinations/central-tokyo/ginza/index.html).
+- Source (2026-12-17): [https://www.ginza.jp/en/](https://www.ginza.jp/en/).
+
+### ginza-urban
+
+- Changed paths: `reservation`, `businessHours`, `editorial.checkedAt`, `editorial.reviewedAt`, `editorial.changeSummary`, `editorial.fieldSources.highlights`, `editorial.fieldSources.openingHours`, `editorial.fieldSources.reservation`, `editorial.changes`, `content.en.reservation`, `content.en.openingHours`, `content.ja.highlights`, `content.ja.reservation`, `content.ja.openingHours`, `reservationJa`, `openingHours`, `openingHoursJa`.

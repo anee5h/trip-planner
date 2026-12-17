@@ -10671,8 +10671,8 @@
       "rainFriendly": 8,
       "walkingIntensity": 7
     },
-    "businessHours": "09:30 - 17:00 (Closed Mondays)",
-    "openingHours": "10:00 - 20:00",
+    "businessHours": "Open access; individual shops and facilities set their own hours.",
+    "openingHours": "Open access; individual shops and facilities set their own hours.",
     "relationships": {
       "parentDestinationId": "chuo-city"
     },

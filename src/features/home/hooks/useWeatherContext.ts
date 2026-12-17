@@ -65,13 +65,23 @@ export function useWeatherContext(
   const [customDate, setCustomDate] = useState<string | null>(null);
   const pendingActiveTabRef = useRef<string | null>(null);
   const pendingCustomDateRef = useRef<string | null>(null);
+  const selectionRef = useRef<{
+    activeTabId: string;
+    customDate: string | null;
+  }>({ activeTabId: "today", customDate: null });
+  selectionRef.current = { activeTabId, customDate };
   const fallbackTabs = useMemo(() => computeWeatherTabs(), []);
 
   const setActiveTabId = (nextTabId: string) => {
     pendingActiveTabRef.current = nextTabId;
     if (!nextTabId.startsWith("custom_")) {
       pendingCustomDateRef.current = null;
+      selectionRef.current = { ...selectionRef.current, customDate: null };
     }
+    selectionRef.current = {
+      ...selectionRef.current,
+      activeTabId: nextTabId,
+    };
     setActiveTabIdState(nextTabId);
   };
 
@@ -94,8 +104,13 @@ export function useWeatherContext(
       })
         .then((ctx) => {
           if (cancelled) return;
-          const queuedDate = pendingCustomDateRef.current;
-          const queuedTab = pendingActiveTabRef.current;
+          // Read the latest selection when the response resolves: the
+          // traveller can pick a new date while an origin refresh is loading.
+          const latestSelection = selectionRef.current;
+          const queuedDate =
+            pendingCustomDateRef.current ?? latestSelection.customDate;
+          const queuedTab =
+            pendingActiveTabRef.current ?? latestSelection.activeTabId;
           const resolved = queuedDate
             ? resolveDateTabSelection(ctx, queuedDate)
             : null;
@@ -103,9 +118,12 @@ export function useWeatherContext(
           pendingActiveTabRef.current = null;
           setWeatherContext(resolved ? { ...ctx, tabs: resolved.tabs } : ctx);
           setWeatherStatus("ready");
-          setActiveTabIdState(
-            resolved?.activeTabId ?? queuedTab ?? ctx.activeTabId,
-          );
+          const nextTab =
+            resolved?.activeTabId ??
+            (ctx.tabs.some((tab) => tab.id === queuedTab)
+              ? queuedTab
+              : ctx.activeTabId);
+          setActiveTabIdState(nextTab);
           setCustomDate(resolved?.customDate ?? null);
         })
         .catch((err) => {
@@ -148,6 +166,10 @@ export function useWeatherContext(
     } else {
       pendingCustomDateRef.current = selectedDate;
     }
+    selectionRef.current = {
+      activeTabId: resolved.activeTabId,
+      customDate: resolved.customDate,
+    };
     setActiveTabId(resolved.activeTabId);
     setCustomDate(resolved.customDate);
   };

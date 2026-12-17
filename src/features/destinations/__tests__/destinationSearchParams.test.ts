@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   DEFAULT_DESTINATION_EXPLORER_STATE,
   applyTripContextBudgetToExplorerState,
+  applyTripContextToExplorerState,
   budgetParamsPresent,
   exploreSearchOf,
   hasRestrictedTransportSelection,
@@ -680,6 +681,62 @@ describe("KAI-279 Explore budget hydration from TripContext", () => {
     });
     expect(hydrated.budgetTier).toBe("any");
     expect(hydrated.budgetKind).toBe("preset");
+  });
+});
+
+describe("applyTripContextToExplorerState", () => {
+  it("inherits party size and date when the URL omits them", () => {
+    const parsed = parseDestinationSearchParams(new URLSearchParams(""));
+    const hydrated = applyTripContextToExplorerState(
+      parsed,
+      {
+        budget: { kind: "custom", cap: 8000 },
+        partySize: 1,
+        travelDate: "2026-12-19",
+      },
+      new URLSearchParams(""),
+    );
+    expect(hydrated.partySize).toBe(1);
+    expect(hydrated.partyProfile).toBe("solo");
+    expect(hydrated.date).toBe("2026-12-19");
+    expect(hydrated.budgetKind).toBe("custom");
+    expect(hydrated.maxBudget).toBe(8000);
+    const serialized = serializeDestinationSearchParams(hydrated).toString();
+    expect(serialized).toContain("partySize=1");
+    expect(serialized).toContain("date=2026-12-19");
+  });
+
+  it("lets explicit URL budget, party and date values win", () => {
+    const params = new URLSearchParams(
+      "budgetTier=economy&party=group&partySize=4&date=2026-12-20",
+    );
+    const parsed = parseDestinationSearchParams(params);
+    const hydrated = applyTripContextToExplorerState(
+      parsed,
+      {
+        budget: { kind: "custom", cap: 8000 },
+        partySize: 1,
+        travelDate: "2026-12-19",
+      },
+      params,
+    );
+    expect(hydrated.partySize).toBe(4);
+    expect(hydrated.date).toBe("2026-12-20");
+    expect(hydrated.budgetTier).toBe("economy");
+  });
+
+  it("does not invent a date from a null context", () => {
+    const parsed = parseDestinationSearchParams(new URLSearchParams(""));
+    const hydrated = applyTripContextToExplorerState(
+      parsed,
+      {
+        budget: { kind: "none" },
+        partySize: 2,
+        travelDate: null,
+      },
+      new URLSearchParams(""),
+    );
+    expect(hydrated.date).toBe("");
   });
 });
 

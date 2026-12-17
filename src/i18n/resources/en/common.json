@@ -951,6 +951,7 @@
     "dayLabel": "Day {{day}}",
     "anyFutureDate": "Any future date",
     "originForecastHint": "Forecast shows weather near your origin",
+    "budgetFitTotal": "Budget fit · ¥{{amount}} total",
     "customBudget": {
       "custom": "Custom total",
       "scope": "Trip total",
@@ -958,7 +959,7 @@
       "placeholder": "Enter yen amount",
       "apply": "Set",
       "invalid": "Enter a whole-yen amount above 0",
-      "upToTotal": "Up to ¥{{amount}} total",
+      "upToTotal": "Budget guide ¥{{amount}} total",
       "noLimit": "No budget limit"
     }
   },
@@ -1210,6 +1211,12 @@
     "destinationsMatching": "{{count}} destinations matching",
     "destinationsMatching_one": "{{count}} destination matching",
     "destinationsMatching_other": "{{count}} destinations matching",
+    "budgetGuideChip": "Budget guide · ¥{{amount}} total",
+    "budgetGuideNote": "Known over-budget trips are hidden; rough or partial estimates may still appear above ¥{{amount}} and are marked.",
+    "budgetStatus": {
+      "above": "Above ¥{{amount}} budget",
+      "mayExceed": "May exceed ¥{{amount}} budget"
+    },
     "noMatch": {
       "applied": "Applied: {{filters}}",
       "filterSearch": "search “{{query}}”",

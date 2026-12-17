@@ -16,6 +16,7 @@
 import { getChangedCatalogueScope } from "./cli/changed-scope.js";
 import { runWarningsCheck } from "./check-catalog-warnings.js";
 import { runSyncCheck } from "./check-catalog-sync.js";
+import { runLocaleConsistencyCheck } from "./check-catalog-locale-consistency.js";
 
 async function main(): Promise<void> {
   const scope = getChangedCatalogueScope();
@@ -37,7 +38,8 @@ async function main(): Promise<void> {
   );
   const warningsCode = await runWarningsCheck();
   const syncCode = await runSyncCheck();
-  process.exit(Math.max(warningsCode, syncCode));
+  const localeCode = await runLocaleConsistencyCheck();
+  process.exit(Math.max(warningsCode, syncCode, localeCode));
 }
 
 main();

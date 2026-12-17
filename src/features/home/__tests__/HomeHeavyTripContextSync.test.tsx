@@ -18,6 +18,7 @@ const homeMocks = vi.hoisted(() => ({
     budget: 30000,
     budgetTier: "standard",
     customBudgetCap: undefined as number | undefined,
+    partySizeExplicit: false as boolean,
     carMode: "none",
     publicModes: [],
   },
@@ -28,6 +29,7 @@ const homeMocks = vi.hoisted(() => ({
     budget: 30000,
     budgetTier: "standard",
     customBudgetCap: undefined as number | undefined,
+    partySizeExplicit: false as boolean,
     carMode: "none",
     publicModes: [],
   },
@@ -157,6 +159,7 @@ beforeEach(() => {
     budget: 30000,
     budgetTier: "standard",
     customBudgetCap: undefined,
+    partySizeExplicit: false,
     carMode: "none",
     publicModes: [],
   };
@@ -202,6 +205,21 @@ describe("HeavyHome trip context sync", () => {
     homeMocks.tripContext = { partySize: 3 };
     renderHeavyHome();
     expect(homeMocks.updateTripContext).toHaveBeenCalledTimes(1);
+  });
+
+  it("writes an explicit party choice (including 2) into trip context", () => {
+    homeMocks.applied = {
+      ...homeMocks.applied,
+      partySize: 2,
+      partySizeExplicit: true,
+    };
+    homeMocks.planner = { ...homeMocks.applied };
+
+    renderHeavyHome();
+
+    expect(homeMocks.updateTripContext).toHaveBeenCalledWith(
+      expect.objectContaining({ partySize: 2, partySizeExplicit: true }),
+    );
   });
 
   it("uses standard pricing tier for custom budget caps so Home matches Detail", () => {
