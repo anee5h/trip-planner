@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import { ChevronDown } from "lucide-react";
+import { AlertTriangle, ArrowUpRight, ChevronDown } from "lucide-react";
 import { getJapanDateIso } from "@/shared/utils/season";
 import type { Destination } from "@/shared/types/destination";
 
@@ -214,28 +214,34 @@ export function DecisionCriticalRestrictionNotice({
       }
       className="mx-auto w-full max-w-6xl px-4"
     >
-      <details className="group rounded-xl border-l-4 border-amber-500 bg-amber-50 text-amber-950">
-        <summary className="flex min-h-14 cursor-pointer list-none flex-wrap items-center justify-between gap-x-4 gap-y-2 rounded-xl px-4 py-3 font-semibold focus-visible:ring-2 focus-visible:ring-amber-800 [&::-webkit-details-marker]:hidden">
-          <span>{summary}</span>
-          <span className="inline-flex items-center gap-1 text-sm text-amber-800">
-            {closure
-              ? t("destination.restrictions.hoursTickets")
-              : t("destination.restrictions.details")}
-            <ChevronDown
-              aria-hidden="true"
-              className="size-4 group-open:rotate-180"
-            />
-          </span>
+      <details className="group border-y border-border text-foreground">
+        <summary className="flex min-h-13 cursor-pointer list-none items-center gap-2.5 py-3 text-[15px] font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:text-base [&::-webkit-details-marker]:hidden">
+          <AlertTriangle
+            aria-hidden="true"
+            className="size-[18px] shrink-0 text-amber-700 dark:text-amber-400"
+          />
+          <span className="min-w-0 [overflow-wrap:anywhere]">{summary}</span>
+          <ChevronDown
+            aria-hidden="true"
+            className="size-4 shrink-0 text-muted-foreground group-open:rotate-180"
+          />
         </summary>
-        <ul className="space-y-2 px-4 pb-4 text-sm leading-relaxed [overflow-wrap:anywhere]">
+        <ul className="max-w-prose space-y-2 pb-4 pl-7 text-sm leading-relaxed text-muted-foreground [overflow-wrap:anywhere]">
           {restrictions.map(({ kind, detail }) => (
             <li key={kind}>
               {closure && kind === "seasonal_closure" ? (
                 <>
                   {closure.detail}{" "}
                   {source?.startsWith("https://") && (
-                    <a className="font-semibold underline" href={source}>
+                    <a
+                      className="mt-1 flex w-fit items-center gap-1 font-medium text-emerald-700 underline-offset-4 hover:underline sm:ml-2 sm:mt-0 sm:inline-flex dark:text-emerald-400"
+                      href={source}
+                    >
                       {t("destination.restrictions.official")}
+                      <ArrowUpRight
+                        aria-hidden="true"
+                        className="size-4 shrink-0"
+                      />
                     </a>
                   )}
                 </>

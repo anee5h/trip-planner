@@ -48,14 +48,17 @@ describe("destination notices", () => {
       const details = host.querySelector("details")!;
       expect(details.open).toBe(false);
       const summary = details.querySelector("summary")!;
-      expect(summary.textContent).toContain(dates);
+      expect(summary.textContent).toBe(dates);
       expect(summary.textContent!.length).toBeLessThan(60);
       summary.click();
       expect(details.open).toBe(true);
       expect(details.querySelector("a")?.href).toBe(
         park.openingHoursMetadata?.sourceUrl,
       );
+      expect(details.querySelectorAll("a")).toHaveLength(1);
       expect(details.textContent).not.toContain(park.notes);
+      summary.click();
+      expect(details.open).toBe(false);
     },
   );
   it("drops superseded dates and retains the full fallback note", () => {
@@ -64,9 +67,7 @@ describe("destination notices", () => {
       openingHoursMetadata: undefined,
       notes: "Winter closure. " + "More information. ".repeat(100),
     });
-    expect(host.querySelector("summary")?.textContent).toBe(
-      "Seasonal closureDetails",
-    );
+    expect(host.querySelector("summary")?.textContent).toBe("Seasonal closure");
     expect(host.querySelector("li")?.textContent).toContain(
       "More information.",
     );
