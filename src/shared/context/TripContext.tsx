@@ -264,7 +264,12 @@ export function tripContextFromSearchParams(
     patch.duration = rawDuration as TripDuration;
   }
   const partySize = parsePartySize(params.get("partySize"));
-  if (partySize !== undefined) patch.partySize = partySize;
+  if (partySize !== undefined) {
+    patch.partySize = partySize;
+    // The Explore serializer always writes the default 2; only a
+    // non-default URL value proves a deliberate party choice.
+    if (partySize !== 2) patch.partySizeExplicit = true;
+  }
   const childCount = parseChildCount(params.get("childCount"));
   if (childCount !== undefined) patch.childCount = childCount;
   if (params.has("mode")) {
