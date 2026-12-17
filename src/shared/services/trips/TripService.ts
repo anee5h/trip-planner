@@ -187,13 +187,22 @@ export function addGeneratedPlanToTrip(
   let addedCount = 0;
   const stops = [...trip.stops];
   const seenDestinations = new Set<string>();
+  const existingEndDate = trip.endDate ?? trip.startDate;
+  const isWithinExistingTripRange = (date: string | undefined) => {
+    if (!date || !trip.startDate || !existingEndDate) return true;
+    return date >= trip.startDate && date <= existingEndDate;
+  };
 
   for (const step of plan.steps.filter(isRealPlanStop)) {
     const destination = step.destination;
     if (!destination || seenDestinations.has(destination.id)) continue;
     seenDestinations.add(destination.id);
-    const date = plan.travelDate
+    const computedDate = plan.travelDate
       ? addIsoDays(plan.travelDate, (step.day ?? 1) - 1)
+      : undefined;
+    // Never write a stop date outside a trip that already owns a date range.
+    const date = isWithinExistingTripRange(computedDate)
+      ? computedDate
       : undefined;
     const schedule = {
       ...(date ? { date } : {}),

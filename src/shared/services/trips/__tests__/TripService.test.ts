@@ -140,7 +140,7 @@ describe("TripService Unit Tests", () => {
     };
     const plan = {
       id: "plan-hakone",
-      travelDate: "2026-12-19",
+      travelDate: "2026-10-02",
       dayCount: 1,
       title: { en: "Hakone", ja: "箱根" },
       steps: [
@@ -167,11 +167,53 @@ describe("TripService Unit Tests", () => {
 
     expect(saved.addedCount).toBe(0);
     expect(saved.trip.stops[0]).toMatchObject({
-      date: "2026-12-19",
+      date: "2026-10-02",
       arrivalTime: "09:00",
       departureTime: "10:30",
     });
     expect(saved.trip.startDate).toBe("2026-10-01");
+  });
+
+  it("does not put plan stop dates outside an existing trip date range", () => {
+    const datedTrip = {
+      ...mockTrip,
+      startDate: "2027-01-05",
+      endDate: "2027-01-07",
+      stops: [],
+    };
+    const plan = {
+      id: "plan-outside-range",
+      travelDate: "2026-12-19",
+      dayCount: 1,
+      title: { en: "Ginza", ja: "銀座" },
+      steps: [
+        {
+          id: "step-1",
+          type: "destination",
+          timeBlock: "morning",
+          startTime: "09:00",
+          endTime: "10:30",
+          durationMinutes: 90,
+          destination: {
+            id: "ginza-urban",
+            name: "Ginza",
+          } as unknown as Destination,
+          title: { en: "Ginza", ja: "銀座" },
+        },
+      ],
+      totalDurationMinutes: 90,
+      isOverfilled: false,
+      uncertainHoursDisclosures: [],
+    } as unknown as DayPlan;
+
+    const saved = addGeneratedPlanToTrip(datedTrip, plan);
+
+    expect(saved.addedCount).toBe(1);
+    expect(saved.trip.startDate).toBe("2027-01-05");
+    expect(saved.trip.endDate).toBe("2027-01-07");
+    expect(saved.trip.stops[0].date).toBeUndefined();
+    expect(saved.trip.stops[0].arrivalTime).toBe("09:00");
+    expect(saved.trip.stops[0].departureTime).toBe("10:30");
   });
 
   it("removes a stop from trip itinerary", () => {
