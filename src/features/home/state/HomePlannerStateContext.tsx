@@ -178,6 +178,7 @@ export function HomePlannerStateProvider({
       carMode: userCarMode,
       publicTransport: userPublicTransport,
       partySize: userPartySize,
+      partySizeExplicit: false,
       ...(migratedDuration ? { tripDuration: migratedDuration } : {}),
     }));
     setAppliedState((previous) => ({
@@ -188,6 +189,7 @@ export function HomePlannerStateProvider({
       carMode: userCarMode,
       publicTransport: userPublicTransport,
       partySize: userPartySize,
+      partySizeExplicit: false,
       ...(migratedDuration ? { tripDuration: migratedDuration } : {}),
     }));
   }, [user, urlDuration]);
@@ -215,6 +217,7 @@ export function HomePlannerStateProvider({
     const controls = {
       tripDuration: normalizedDuration ?? "fullDay",
       partySize: tripContext.partySize,
+      partySizeExplicit: tripContext.partySizeExplicit,
       publicModes:
         tripContext.publicModes.length > 0
           ? [...tripContext.publicModes]
@@ -326,6 +329,7 @@ export function HomePlannerStateProvider({
       ...previous,
       vibe: "any",
       partySize: 2,
+      partySizeExplicit: false,
       budgetTier: DEFAULT_PLANNER_BUDGET_TIER,
       customBudgetCap: undefined,
       publicModes: [...DEFAULT_PUBLIC_MODES],
@@ -380,11 +384,19 @@ export function HomePlannerStateProvider({
 
   const applyPlannerChange = useCallback(
     (fields: Partial<PlannerControlsState>) => {
-      const next: PlannerControlsState = { ...appliedState, ...fields };
-      setDraftState((previous) => ({ ...previous, ...fields }));
+      const normalizedFields =
+        fields.partySize !== undefined
+          ? { ...fields, partySizeExplicit: true }
+          : fields;
+      const next: PlannerControlsState = {
+        ...appliedState,
+        ...normalizedFields,
+      };
+      setDraftState((previous) => ({ ...previous, ...normalizedFields }));
       setAppliedState(next);
       setHasUserApplied(true);
-      if (fields.tripDuration) saveLastDuration(fields.tripDuration);
+      if (normalizedFields.tripDuration)
+        saveLastDuration(normalizedFields.tripDuration);
       if (
         fields.publicTransport !== undefined ||
         fields.carMode !== undefined ||
@@ -419,7 +431,11 @@ export function HomePlannerStateProvider({
   );
   const setPartySize = useCallback((partySize: number) => {
     const clamped = Math.max(1, Math.min(8, partySize));
-    setDraftState((previous) => ({ ...previous, partySize: clamped }));
+    setDraftState((previous) => ({
+      ...previous,
+      partySize: clamped,
+      partySizeExplicit: true,
+    }));
   }, []);
   const setBudgetTier = useCallback((budgetTier: BudgetTier) => {
     setDraftState((previous) => ({ ...previous, budgetTier }));

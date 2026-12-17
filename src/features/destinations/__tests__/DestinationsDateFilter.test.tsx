@@ -3,16 +3,20 @@
  */
 import { act } from "react";
 import { createRoot, type Root } from "react-dom/client";
-import { MemoryRouter } from "react-router-dom";
+import { MemoryRouter, useLocation } from "react-router-dom";
 import { afterEach, beforeEach, describe, it, expect, vi } from "vitest";
 import Destinations from "../Destinations";
 import {
   TripContextProvider,
   useTripContext,
 } from "@/shared/context/TripContext";
+import type { User } from "@supabase/supabase-js";
+import {
+  HomePlannerStateProvider,
+  useHomePlannerState,
+} from "@/features/home/state/HomePlannerStateContext";
 import * as travelConditions from "@/shared/services/recommendation/TravelConditions";
 import * as exploreBudget from "../exploreBudget";
-import * as exploreSorting from "../exploreSorting";
 import { localizeDateConditionSummary } from "@/shared/utils/recommendationLabels";
 
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
@@ -73,8 +77,9 @@ vi.mock("@/shared/hooks/useTripStore", () => ({
   useTripStore: () => tripStoreMock,
 }));
 
+const authMock = vi.hoisted(() => ({ user: null as unknown }));
 vi.mock("@/shared/hooks/useAuth", () => ({
-  useAuth: () => ({ user: null, loading: false }),
+  useAuth: () => ({ user: authMock.user, loading: false }),
 }));
 
 vi.mock("@/shared/context/LocaleContext", () => ({
@@ -89,6 +94,7 @@ let root: Root | undefined;
 let host: HTMLDivElement | undefined;
 
 beforeEach(() => {
+  authMock.user = null;
   weatherMock.forecastMap = undefined;
   tripStoreMock.homeStationCoords = { lat: 35.6812, lng: 139.7671 };
   tripStoreMock.homeStationTransportZoneId = "zone-1";
@@ -119,22 +125,55 @@ function renderDestinations(entry = "/destinations") {
   return host;
 }
 
-function renderDestinationsWithContext(travelDate: string) {
+function HomeProbe() {
+  const state = useHomePlannerState();
+  return (
+    <output data-testid="home-probe">
+      {state.appliedState.tripDuration}:{state.appliedState.partySize}:
+      {String(state.hasUserApplied)}
+    </output>
+  );
+}
+
+function LocationProbe() {
+  const location = useLocation();
+  return <output data-testid="location-search">{location.search}</output>;
+}
+
+function renderDestinationsWithContext(
+  travelDate: string | null,
+  partySize = 2,
+  budget: { kind: "none" } | { kind: "custom"; cap: number } = {
+    kind: "none",
+  },
+  partySizeExplicit?: boolean,
+  explicitContext = true,
+) {
+  sessionStorage.setItem(
+    "meguruto-active-trip-context",
+    JSON.stringify({
+      version: 1,
+      explicitContext,
+      explicitTransportIntent: false,
+      context: {
+        budget,
+        dateSemantics: travelDate ? "custom" : "any",
+        duration: "2d1n",
+        partySize,
+        ...(partySizeExplicit !== undefined ? { partySizeExplicit } : {}),
+        travelDate,
+      },
+    }),
+  );
   host = document.createElement("div");
   document.body.appendChild(host);
   root = createRoot(host);
   act(() => {
     root!.render(
-      <MemoryRouter
-        initialEntries={[
-          {
-            pathname: "/destinations",
-            state: { travelDate, duration: "2d1n", partySize: 2 },
-          },
-        ]}
-      >
+      <MemoryRouter initialEntries={["/destinations"]}>
         <TripContextProvider>
           <Destinations />
+          <LocationProbe />
         </TripContextProvider>
       </MemoryRouter>,
     );
@@ -309,33 +348,151 @@ describe("Destinations date filter", () => {
     expect(dateFilterButton(container)?.textContent).toContain("Any date");
   }, 20000);
 
-  it("uses a context date for admission pricing without enabling travel-date conditions", async () => {
+  it("inherits an explicit trip date and party size from context", async () => {
     const conditionSpy = vi.spyOn(travelConditions, "evaluateTravelConditions");
     const budgetSpy = vi.spyOn(exploreBudget, "resolveExploreBudgetEstimate");
-    const sortSpy = vi.spyOn(exploreSorting, "computeExploreSortMetrics");
-    const container = renderDestinationsWithContext("2030-06-15");
+    const container = renderDestinationsWithContext("2030-06-15", 1);
     await act(async () => {
       await new Promise((resolve) => setTimeout(resolve, 60));
     });
 
-    expect(dateFilterButton(container)?.textContent).toContain("Any date");
-    expect(container.textContent).not.toContain("Typical conditions");
-    expect(conditionSpy).not.toHaveBeenCalled();
+    expect(dateFilterButton(container)?.textContent).toContain("Jun 15");
+    expect(container.textContent).toContain("1 people");
+    expect(
+      conditionSpy.mock.calls.some(([, dates]) =>
+        JSON.stringify(dates).includes("2030-06-15"),
+      ),
+    ).toBe(true);
+    expect(
+      container.querySelector('[data-testid="location-search"]')?.textContent ??
+        "",
+    ).toContain("date=2030-06-15");
     expect(
       budgetSpy.mock.calls.some(
         ([, context]) => context.visitDate === "2030-06-15",
       ),
     ).toBe(true);
+  }, 20000);
+
+  it("keeps a saved party preference when the context only sets another field", async () => {
+    authMock.user = {
+      id: "user-1",
+      user_metadata: { preferences: { partySize: 4 } },
+    };
+    const container = renderDestinationsWithContext(null, 2, {
+      kind: "custom",
+      cap: 8000,
+    });
+    await act(async () => {
+      await new Promise((resolve) => setTimeout(resolve, 60));
+    });
+    expect(container.textContent).toContain("4 people");
+  }, 20000);
+
+  it("writes a party size chosen in Explore back to trip context as explicit", async () => {
+    const container = renderDestinationsWithContext(
+      null,
+      2,
+      { kind: "none" },
+      undefined,
+      false,
+    );
+    await act(async () => {
+      await new Promise((resolve) => setTimeout(resolve, 60));
+    });
+    const filtersButton = Array.from(container.querySelectorAll("button")).find(
+      (button) => button.textContent === "Filters",
+    );
+    expect(filtersButton).toBeDefined();
+    act(() => filtersButton!.click());
+    const increase = container.querySelector<HTMLButtonElement>(
+      'button[aria-label="Increase party size"]',
+    );
+    expect(increase).not.toBeNull();
+    act(() => increase!.click());
+    await act(async () => {
+      await new Promise((resolve) => setTimeout(resolve, 30));
+    });
+    const stored = JSON.parse(
+      sessionStorage.getItem("meguruto-active-trip-context") ?? "{}",
+    );
+    expect(stored.explicitContext).toBe(false);
+    expect(stored.context?.partySize).toBe(3);
+    expect(stored.context?.partySizeExplicit).toBe(true);
+  }, 20000);
+
+  it("does not overwrite Home preferences after a party-only Explore edit", async () => {
+    authMock.user = {
+      id: "user-1",
+      user_metadata: {
+        preferences: { partySize: 4, tripDuration: "2d1n" },
+      },
+    };
+    sessionStorage.clear();
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    act(() => {
+      root!.render(
+        <MemoryRouter initialEntries={["/destinations"]}>
+          <TripContextProvider>
+            <HomePlannerStateProvider user={authMock.user as User}>
+              <Destinations />
+              <HomeProbe />
+            </HomePlannerStateProvider>
+          </TripContextProvider>
+        </MemoryRouter>,
+      );
+    });
+    await act(async () => {
+      await new Promise((resolve) => setTimeout(resolve, 200));
+    });
+    expect(host.querySelector('[data-testid="home-probe"]')?.textContent).toBe(
+      "2d1n:4:false",
+    );
+
+    const filtersButton = Array.from(host.querySelectorAll("button")).find(
+      (button) => button.textContent?.trim().startsWith("Filters"),
+    );
+    expect(filtersButton).toBeDefined();
+    act(() => filtersButton!.click());
+    const increase = host.querySelector<HTMLButtonElement>(
+      'button[aria-label="Increase party size"]',
+    );
+    act(() => increase!.click());
+    await act(async () => {
+      await new Promise((resolve) => setTimeout(resolve, 30));
+    });
+
+    const stored = JSON.parse(
+      sessionStorage.getItem("meguruto-active-trip-context") ?? "{}",
+    );
+    expect(stored.explicitContext).toBe(false);
+    expect(stored.context?.partySize).toBe(5);
+    expect(host.querySelector('[data-testid="home-probe"]')?.textContent).toBe(
+      "2d1n:4:false",
+    );
+  }, 20000);
+
+  it("keeps a deliberate 2-person trip choice over a saved preference", async () => {
+    authMock.user = {
+      id: "user-1",
+      user_metadata: { preferences: { partySize: 4 } },
+    };
+    const container = renderDestinationsWithContext(
+      null,
+      2,
+      { kind: "custom", cap: 8000 },
+      true,
+    );
+    await act(async () => {
+      await new Promise((resolve) => setTimeout(resolve, 60));
+    });
+    expect(container.textContent).not.toContain("4 people");
     expect(
-      sortSpy.mock.calls.some(
-        ([, context]) => context.visitDate === "2030-06-15",
-      ),
-    ).toBe(true);
-    expect(
-      budgetSpy.mock.calls.every(
-        ([, context]) => context.ferryTemporal === undefined,
-      ),
-    ).toBe(true);
+      container.querySelector('[data-testid="location-search"]')?.textContent ??
+        "",
+    ).toContain("partySize=2");
   }, 20000);
 
   it("ignores an impossible context date", () => {

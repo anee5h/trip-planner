@@ -23,6 +23,9 @@ export interface PlannerControlsState extends PlannerTransportSelection {
   vibe: string;
   tripDuration: HomepageTripDuration;
   partySize: number;
+  /** True once the traveller edits the party size for this trip, so Explore
+   *  can distinguish a deliberate 2 from the unset default. */
+  partySizeExplicit?: boolean;
   budgetTier: BudgetTier;
   /** KAI-279: exact user-entered whole-trip party-total cap (yen) when the
    *  traveller chose Custom total. Absent/undefined for presets and Any. The

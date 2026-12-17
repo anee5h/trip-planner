@@ -126,6 +126,7 @@ export default function HeavyHome({
       dateSemantics: forecastSelection.type,
       duration: resolvedApplied.tripDuration,
       partySize: resolvedApplied.partySize,
+      partySizeExplicit: resolvedApplied.partySizeExplicit === true,
       publicModes: resolvedApplied.publicModes,
       carMode: resolvedApplied.carMode,
       // KAI-279: write the canonical explicit budget kind — a Custom

@@ -4,6 +4,7 @@ import {
   useContext,
   useEffect,
   useMemo,
+  useRef,
   useState,
 } from "react";
 import { BUDGET_TIER_LIMITS } from "@/shared/types/planner";
@@ -44,6 +45,9 @@ export interface TripContext {
   dateSemantics: TripDateSemantics;
   duration: TripDuration;
   partySize: number;
+  /** Whether partySize was deliberately chosen (Home distinguishes it from
+   *  the default 2 when trading off against saved account preferences). */
+  partySizeExplicit?: boolean;
   /** Optional ticket-age composition; adults are derived from partySize. */
   childCount?: number;
   publicModes: string[];
@@ -261,7 +265,12 @@ export function tripContextFromSearchParams(
     patch.duration = rawDuration as TripDuration;
   }
   const partySize = parsePartySize(params.get("partySize"));
-  if (partySize !== undefined) patch.partySize = partySize;
+  if (partySize !== undefined) {
+    patch.partySize = partySize;
+    // The Explore serializer always writes the default 2; only a
+    // non-default URL value proves a deliberate party choice.
+    if (partySize !== 2) patch.partySizeExplicit = true;
+  }
   const childCount = parseChildCount(params.get("childCount"));
   if (childCount !== undefined) patch.childCount = childCount;
   if (params.has("mode")) {
@@ -315,6 +324,8 @@ export function tripContextFromRouteState(state: unknown): TripContextPatch {
     patch.duration = source.duration as TripDuration;
   }
   if (typeof source.partySize === "number") patch.partySize = source.partySize;
+  if (typeof source.partySizeExplicit === "boolean")
+    patch.partySizeExplicit = source.partySizeExplicit;
   if (
     typeof source.childCount === "number" &&
     Number.isSafeInteger(source.childCount) &&
@@ -358,7 +369,10 @@ interface TripContextValue {
   tripContext: TripContext;
   hasExplicitTripContext: boolean;
   hasExplicitTransportIntent: boolean;
-  updateTripContext: (patch: TripContextPatch) => void;
+  updateTripContext: (
+    patch: TripContextPatch,
+    options?: { markExplicit?: boolean },
+  ) => void;
 }
 
 const TripContextReact = createContext<TripContextValue | null>(null);
@@ -534,6 +548,8 @@ export function TripContextProvider({
   const [hasExplicitTripContext, setHasExplicitTripContext] = useState(
     storedContext.explicitContext,
   );
+  const hasExplicitTripContextRef = useRef(hasExplicitTripContext);
+  hasExplicitTripContextRef.current = hasExplicitTripContext;
   const [hasExplicitTransportIntent, setHasExplicitTransportIntent] = useState(
     storedContext.explicitTransportIntent,
   );
@@ -573,8 +589,20 @@ export function TripContextProvider({
         ? { destinationId: decodeURIComponent(destinationMatch[1]) }
         : {}),
     };
+    // Explore serializes its defaults into /destinations?…; those query
+    // values are browse state, not an explicit multi-field trip context.
+    // Without an existing explicit context, do not let them flip the global
+    // flag (a party-only edit is stored via the non-explicit setter instead).
+    const destinationQueryOnly =
+      location.pathname === "/destinations" &&
+      Object.keys(queryPatch).length > 0 &&
+      Object.keys(statePatch).length === 0 &&
+      !destinationMatch;
     if (Object.keys(routePatch).length > 0) {
-      if (hasExplicitTripContextPatch(routePatch)) {
+      if (
+        !(destinationQueryOnly && !hasExplicitTripContextRef.current) &&
+        hasExplicitTripContextPatch(routePatch)
+      ) {
         setHasExplicitTripContext(true);
       }
       if (hasExplicitTransportIntentPatch(routePatch)) {
@@ -585,15 +613,17 @@ export function TripContextProvider({
   }, [location.pathname, location.search, location.state]);
 
   useEffect(() => {
-    if (!hasExplicitTripContext) return;
+    if (!hasExplicitTripContext && !tripContext.partySizeExplicit) return;
     try {
       window.sessionStorage.setItem(
         TRIP_CONTEXT_STORAGE_KEY,
         JSON.stringify({
           version: TRIP_CONTEXT_STORAGE_VERSION,
-          explicit: true,
-          explicitContext: true,
-          explicitTransportIntent: hasExplicitTransportIntent,
+          explicit: hasExplicitTripContext,
+          explicitContext: hasExplicitTripContext,
+          explicitTransportIntent: hasExplicitTripContext
+            ? hasExplicitTransportIntent
+            : false,
           context: tripContext,
         }),
       );
@@ -602,13 +632,16 @@ export function TripContextProvider({
     }
   }, [tripContext, hasExplicitTripContext, hasExplicitTransportIntent]);
 
-  const updateTripContext = useCallback((patch: TripContextPatch) => {
-    setHasExplicitTripContext(true);
-    if (hasExplicitTransportIntentPatch(patch)) {
-      setHasExplicitTransportIntent(true);
-    }
-    setTripContext((current) => mergeTripContext(current, patch));
-  }, []);
+  const updateTripContext = useCallback(
+    (patch: TripContextPatch, options?: { markExplicit?: boolean }) => {
+      if (options?.markExplicit !== false) setHasExplicitTripContext(true);
+      if (hasExplicitTransportIntentPatch(patch)) {
+        setHasExplicitTransportIntent(true);
+      }
+      setTripContext((current) => mergeTripContext(current, patch));
+    },
+    [],
+  );
   const value = useMemo<TripContextValue>(
     () => ({
       tripContext,

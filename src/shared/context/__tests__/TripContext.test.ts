@@ -107,6 +107,15 @@ describe("TripContext contract", () => {
     });
   });
 
+  it("marks a non-default URL party size as explicit", () => {
+    expect(
+      tripContextFromSearchParams(new URLSearchParams("partySize=4")),
+    ).toMatchObject({ partySize: 4, partySizeExplicit: true });
+    expect(
+      tripContextFromSearchParams(new URLSearchParams("partySize=2")),
+    ).not.toHaveProperty("partySizeExplicit");
+  });
+
   it("does not replace an existing field when a route omits it", () => {
     const current: TripContext = {
       ...createDefaultTripContext(),
