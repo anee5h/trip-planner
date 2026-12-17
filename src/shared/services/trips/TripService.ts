@@ -155,7 +155,7 @@ export function reorderStops(
 
 /** Mirror the plan generator's real-stop predicate without importing the
  *  generator (which would pull it into the shared trip-store chunk). */
-function isRealPlanStop(step: DayPlanStep): boolean {
+export function isRealPlanStop(step: DayPlanStep): boolean {
   const destination = step.destination;
   if (
     step.type !== "destination" ||

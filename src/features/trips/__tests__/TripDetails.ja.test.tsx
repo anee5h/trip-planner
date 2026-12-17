@@ -130,6 +130,7 @@ describe("TripDetails — Japanese Localization", () => {
                 {
                   id: "step-1",
                   type: "destination",
+                  durationMinutes: 60,
                   destination: { id: "ginza-urban", name: "Ginza" },
                   startTime: "14:00",
                   endTime: "15:00",
@@ -194,6 +195,88 @@ describe("TripDetails — Japanese Localization", () => {
     expect(
       host.querySelector('[data-testid="trip-saved-plan-estimate"]'),
     ).toBeNull();
+  });
+
+  it("shows the saved estimate for a hub-primary plan", () => {
+    localStorage.setItem(
+      "tabimap_itinerary_groups_v1",
+      JSON.stringify({
+        "test-trip-1": [
+          {
+            id: "plan-1",
+            type: "generated_plan",
+            title: { en: "Ginza", ja: "銀座" },
+            destinations: [],
+            createdAt: "2026-12-17T00:00:00Z",
+            plan: {
+              id: "plan-1",
+              dayCount: 1,
+              title: { en: "Ginza", ja: "銀座" },
+              steps: [
+                {
+                  id: "step-hub",
+                  type: "destination",
+                  durationMinutes: 480,
+                  destination: {
+                    id: "ginza-hub",
+                    name: "Ginza",
+                    role: "hub",
+                    kind: "city",
+                  },
+                  startTime: "09:00",
+                  endTime: "17:00",
+                },
+                {
+                  id: "step-real",
+                  type: "destination",
+                  durationMinutes: 60,
+                  destination: { id: "ginza-urban", name: "Ginza" },
+                  startTime: "14:00",
+                  endTime: "15:00",
+                },
+              ],
+              totalDurationMinutes: 480,
+              totalBudgetRange: [6000, 11000],
+              isOverfilled: false,
+              uncertainHoursDisclosures: [],
+            },
+          },
+        ],
+      }),
+    );
+    const trip: Trip = {
+      ...mockTrip,
+      stops: [
+        {
+          id: "stop-1",
+          type: "destination",
+          destinationId: "ginza-urban",
+          name: "Ginza",
+          arrivalTime: "14:00",
+          departureTime: "15:00",
+        },
+      ],
+    };
+    host = document.createElement("div");
+    document.body.appendChild(host);
+    root = createRoot(host);
+    act(() => {
+      root!.render(
+        <MemoryRouter>
+          <TripDetails
+            trip={trip}
+            onBack={vi.fn()}
+            onUpdateTrip={vi.fn()}
+            onAddStop={vi.fn()}
+            onRemoveStop={vi.fn()}
+            onReorderStops={vi.fn()}
+          />
+        </MemoryRouter>,
+      );
+    });
+    expect(
+      host.querySelector('[data-testid="trip-saved-plan-estimate"]'),
+    ).not.toBeNull();
   });
 
   it("uses the canonical trip date range in the editor", () => {

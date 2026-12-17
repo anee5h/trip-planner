@@ -22,6 +22,7 @@ import { useTranslation } from "react-i18next";
 import { formatTripDateRange } from "@/shared/utils/date";
 import { getCanonicalTripDateRange } from "@/shared/services/trips/CalendarService";
 import { getItineraryGroups } from "@/shared/services/trips/ItineraryGroupService";
+import { isRealPlanStop } from "@/shared/services/trips/TripService";
 import { formatLocalizedJPYRange } from "@/shared/services/budget/BudgetService";
 import TripDatesEditor from "./components/TripDatesEditor";
 import ModalDialog from "@/shared/components/ui/ModalDialog";
@@ -72,11 +73,10 @@ export default function TripDetails({
       (group) => group.type === "generated_plan" && group.plan,
     )?.plan;
     if (!plan?.totalBudgetRange) return undefined;
+    const planStops = plan.steps.filter(isRealPlanStop);
     const planDestinationIds = new Set(
-      plan.steps.flatMap((step) =>
-        step.type === "destination" && step.destination?.id
-          ? [step.destination.id]
-          : [],
+      planStops.flatMap((step) =>
+        step.destination?.id ? [step.destination.id] : [],
       ),
     );
     const tripDestinationIds = new Set(
@@ -91,8 +91,8 @@ export default function TripDetails({
     for (const destinationId of planDestinationIds) {
       if (!tripDestinationIds.has(destinationId)) return undefined;
     }
-    for (const step of plan.steps) {
-      if (step.type !== "destination" || !step.destination?.id) continue;
+    for (const step of planStops) {
+      if (!step.destination?.id) continue;
       const stop = trip.stops.find(
         (candidate) =>
           candidate.type === "destination" &&
