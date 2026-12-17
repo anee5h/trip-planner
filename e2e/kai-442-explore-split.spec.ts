@@ -47,13 +47,6 @@ test("desktop switches between full list and the linked split map", async ({
   );
   await page.getByTestId("explore-view-grid").click();
   await expect(page).toHaveURL(/\/destinations\?.*layout=list/);
-  // The URL updates just before React commits the new location; reload so
-  // card links capture the layout=list query before navigating to detail.
-  await page.reload();
-  await expect(page.getByTestId("explore-view-grid")).toHaveAttribute(
-    "aria-pressed",
-    "true",
-  );
   await expect(page.getByTestId("explore-split-map")).toHaveCount(0);
   await expect(page.getByTestId("destination-card").first()).toBeVisible();
   await page.locator('a[href^="/destinations/"]').first().click();
