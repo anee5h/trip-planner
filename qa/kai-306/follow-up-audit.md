@@ -3285,3 +3285,20 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### yokohama-zoorasia
 
 - Changed paths: `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+## 42. KAI-555 update the Wajima Morning Market record for its post-earthquake location, hours and map pin
+
+- Date: 2026-12-18.
+- Reason: The record described the pre-2024 street market (open daily 8:00 to 12:00, "runs every day") and never mentioned the January 2024 earthquake and fire. The market association now lists the market as the travelling market (出張輪島朝市（常設）) inside Power City Wajima Wai Plaza, 輪島市宅田町41, 9:00 to 13:00, closed Wednesdays. Description, notes, hours, hours source and official website are updated to match. The coordinates move to that address (about 1.0 km from the old street) so map pins and routes target where the market is, and the parking text no longer claims lots near the old street. The admission block is deliberately not changed here: it predates this change, and changing it moves the Wajima budget estimate, which is a separate decision.
+- Related PR: KAI-555 (Open).
+- Canonical SHA-256: `b433faa2328a` → `70319615dc31`.
+- Revert: no.
+
+- Source (2026-12-18): [https://asaichi.info/](https://asaichi.info/).
+- Source (2026-12-18): [https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E8%BC%AA%E5%B3%B6%E5%B8%82%E5%AE%85%E7%94%B0%E7%94%BA41](https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E8%BC%AA%E5%B3%B6%E5%B8%82%E5%AE%85%E7%94%B0%E7%94%BA41).
+- Source (2026-12-18): [https://sato-umi.com/wajima-morning-market/](https://sato-umi.com/wajima-morning-market/).
+- Source (2026-12-18): [https://www.japan-guide.com/ad/travel-in-noto-peninsula-after-earthquake/](https://www.japan-guide.com/ad/travel-in-noto-peninsula-after-earthquake/).
+
+### wajima-morning-market
+
+- Changed paths: `coordinates.lat`, `coordinates.lng`, `parking`, `officialWebsite`, `businessHours`, `openingHoursMetadata.sourceUrl`, `openingHoursMetadata.verifiedAt`, `description`, `notes`.

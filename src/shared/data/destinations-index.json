@@ -246576,8 +246576,8 @@
       "Morning Market"
     ],
     "coordinates": {
-      "lat": 37.3945,
-      "lng": 136.9007
+      "lat": 37.386,
+      "lng": 136.9048
     },
     "municipalityId": "Ishikawa:wajima",
     "status": "verified",
@@ -246634,15 +246634,15 @@
       "confidence": "beta"
     },
     "reservation": "None required",
-    "parking": "Public lots near the market",
-    "officialWebsite": "https://www.noto-wajima.jp/",
-    "businessHours": "Open daily 08:00 - 12:00 (variable in winter; check official notice)",
+    "parking": "Parking at Wai Plaza is not confirmed; ask the market association (0768-22-7653).",
+    "officialWebsite": "https://asaichi.info/",
+    "businessHours": "Open 09:00 - 13:00, closed Wednesdays (irregular closures possible); temporary market at Power City Wajima Wai Plaza. Check with the market association before visiting.",
     "openingHoursMetadata": {
-      "sourceUrl": "https://www.noto-wajima.jp/",
-      "verifiedAt": "2026-09-05"
+      "sourceUrl": "https://asaichi.info/",
+      "verifiedAt": "2026-12-18"
     },
-    "description": "One of Japan's three great morning markets — a centuries-old Noto street of stalls selling craft, seafood and the region's famous lacquerware.",
-    "notes": "The Wajima asaichi runs every day regardless of weather; pair it with the Wajima-nuri lacquer studios and the morning catch direct from the port.",
+    "description": "One of Japan's three great morning markets: a centuries-old Noto street of stalls selling craft, seafood and the region's famous lacquerware. The street burned in the January 2024 earthquake fires. The market now runs as a smaller \"travelling\" market inside Power City Wajima Wai Plaza while the old street area is being restored.",
+    "notes": "Go to the temporary market at Wai Plaza, not Asaichi-dori, which is still a restoration area. It is open 9:00 to 13:00 and closed on Wednesdays, with occasional other closures; call the market association on 0768-22-7653 before travelling. Pair it with the Wajima-nuri lacquer studios and the morning catch direct from the port.",
     "highlights": [
       "Haggle for morning-fresh Noto seafood",
       "Buy Wajima-nuri lacquerware from the makers",
