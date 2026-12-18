@@ -65,7 +65,9 @@
       "sortOrder": 55
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "parentDestinationId": "odawara-city"
+  },
   "content": {
     "en": {
       "name": "Odawara Castle",

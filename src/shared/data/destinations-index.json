@@ -1540,7 +1540,7 @@
           {
             "type": "calculated",
             "url": "catalogue-model://kai-89",
-            "title": "hub-window-model-v1; hub exploration window: importance notable, 1 children, metro=false",
+            "title": "hub-window-model-v1; hub exploration window: importance notable, 2 children, metro=false",
             "accessedAt": "2026-08-14"
           }
         ],
@@ -1577,7 +1577,7 @@
       "method": "model",
       "modelVersion": "hub-window-model-v1",
       "confidence": "low",
-      "basis": "hub exploration window: importance notable, 1 children, metro=false"
+      "basis": "hub exploration window: importance notable, 2 children, metro=false"
     },
     "comfortMetadata": {
       "method": "model",
@@ -17369,7 +17369,7 @@
           {
             "type": "calculated",
             "url": "catalogue-model://kai-89",
-            "title": "hub-window-model-v1; hub exploration window: importance major, 16 children, metro=true",
+            "title": "hub-window-model-v1; hub exploration window: importance major, 17 children, metro=true",
             "accessedAt": "2026-08-14"
           }
         ],
@@ -17415,7 +17415,7 @@
       "method": "model",
       "modelVersion": "hub-window-model-v1",
       "confidence": "low",
-      "basis": "hub exploration window: importance major, 16 children, metro=true"
+      "basis": "hub exploration window: importance major, 17 children, metro=true"
     },
     "comfortMetadata": {
       "method": "model",
@@ -22843,7 +22843,7 @@
     "collections": [],
     "ratingsSchemaVersion": 2,
     "recommendedVisitHours": {
-      "min": 6,
+      "min": 7,
       "max": 12
     },
     "businessHours": "Open access",
@@ -22876,7 +22876,7 @@
           {
             "type": "calculated",
             "url": "catalogue-model://kai-89",
-            "title": "hub-window-model-v1; hub exploration window: importance notable, 2 children, metro=false",
+            "title": "hub-window-model-v1; hub exploration window: importance notable, 3 children, metro=false",
             "accessedAt": "2026-08-14"
           }
         ],
@@ -22913,7 +22913,7 @@
       "method": "model",
       "modelVersion": "hub-window-model-v1",
       "confidence": "low",
-      "basis": "hub exploration window: importance notable, 2 children, metro=false"
+      "basis": "hub exploration window: importance notable, 3 children, metro=false"
     },
     "comfortMetadata": {
       "method": "model",
@@ -24263,7 +24263,7 @@
           {
             "type": "calculated",
             "url": "catalogue-model://kai-89",
-            "title": "hub-window-model-v1; hub exploration window: importance major, 0 children, metro=false",
+            "title": "hub-window-model-v1; hub exploration window: importance major, 1 children, metro=false",
             "accessedAt": "2026-08-14"
           }
         ],
@@ -24318,7 +24318,7 @@
       "method": "model",
       "modelVersion": "hub-window-model-v1",
       "confidence": "low",
-      "basis": "hub exploration window: importance major, 0 children, metro=false"
+      "basis": "hub exploration window: importance major, 1 children, metro=false"
     },
     "comfortMetadata": {
       "method": "model",
@@ -34915,7 +34915,7 @@
           {
             "type": "calculated",
             "url": "catalogue-model://kai-89",
-            "title": "hub-window-model-v1; hub exploration window: importance major, 3 children, metro=false",
+            "title": "hub-window-model-v1; hub exploration window: importance major, 4 children, metro=false",
             "accessedAt": "2026-08-14"
           }
         ],
@@ -34959,7 +34959,7 @@
       "method": "model",
       "modelVersion": "hub-window-model-v1",
       "confidence": "low",
-      "basis": "hub exploration window: importance major, 3 children, metro=false"
+      "basis": "hub exploration window: importance major, 4 children, metro=false"
     },
     "comfortMetadata": {
       "method": "model",
@@ -42968,7 +42968,7 @@
           {
             "type": "calculated",
             "url": "catalogue-model://kai-89",
-            "title": "hub-window-model-v1; hub exploration window: importance notable, 4 children, metro=false",
+            "title": "hub-window-model-v1; hub exploration window: importance notable, 5 children, metro=false",
             "accessedAt": "2026-08-14"
           }
         ],
@@ -43012,7 +43012,7 @@
       "method": "model",
       "modelVersion": "hub-window-model-v1",
       "confidence": "low",
-      "basis": "hub exploration window: importance notable, 4 children, metro=false"
+      "basis": "hub exploration window: importance notable, 5 children, metro=false"
     },
     "comfortMetadata": {
       "method": "model",
@@ -45345,7 +45345,7 @@
     "walkingIntensity": "high",
     "ratingsSchemaVersion": 2,
     "recommendedVisitHours": {
-      "min": 6,
+      "min": 7,
       "max": 12
     },
     "businessHours": "Open access",
@@ -45372,7 +45372,7 @@
       "method": "model",
       "modelVersion": "hub-window-model-v1",
       "confidence": "low",
-      "basis": "hub exploration window: importance notable, 2 children, metro=false"
+      "basis": "hub exploration window: importance notable, 3 children, metro=false"
     },
     "walkingMetadata": {
       "method": "model",
@@ -60309,7 +60309,7 @@
     "walkingIntensity": "high",
     "ratingsSchemaVersion": 2,
     "recommendedVisitHours": {
-      "min": 7,
+      "min": 8,
       "max": 12
     },
     "businessHours": "Open access",
@@ -60324,7 +60324,7 @@
       "method": "model",
       "modelVersion": "hub-window-model-v1",
       "confidence": "low",
-      "basis": "hub exploration window: importance major, 2 children, metro=false"
+      "basis": "hub exploration window: importance major, 4 children, metro=false"
     },
     "walkingMetadata": {
       "method": "model",
@@ -63739,7 +63739,7 @@
           {
             "type": "calculated",
             "url": "catalogue-model://kai-89",
-            "title": "hub-window-model-v1; hub exploration window: importance major, 5 children, metro=false",
+            "title": "hub-window-model-v1; hub exploration window: importance major, 6 children, metro=false",
             "accessedAt": "2026-08-14"
           }
         ],
@@ -63806,7 +63806,7 @@
       "method": "model",
       "modelVersion": "hub-window-model-v1",
       "confidence": "low",
-      "basis": "hub exploration window: importance major, 5 children, metro=false"
+      "basis": "hub exploration window: importance major, 6 children, metro=false"
     },
     "comfortMetadata": {
       "method": "model",
@@ -69944,7 +69944,7 @@
           {
             "type": "calculated",
             "url": "catalogue-model://kai-89",
-            "title": "hub-window-model-v1; hub exploration window: importance notable, 0 children, metro=false",
+            "title": "hub-window-model-v1; hub exploration window: importance notable, 1 children, metro=false",
             "accessedAt": "2026-08-14"
           }
         ],
@@ -70005,7 +70005,7 @@
       "method": "model",
       "modelVersion": "hub-window-model-v1",
       "confidence": "low",
-      "basis": "hub exploration window: importance notable, 0 children, metro=false"
+      "basis": "hub exploration window: importance notable, 1 children, metro=false"
     },
     "comfortMetadata": {
       "method": "model",
@@ -71223,7 +71223,7 @@
       "method": "model",
       "modelVersion": "hub-window-model-v1",
       "confidence": "low",
-      "basis": "hub exploration window: importance notable, 5 children, metro=false"
+      "basis": "hub exploration window: importance notable, 6 children, metro=false"
     },
     "walkingMetadata": {
       "method": "model",
@@ -71372,7 +71372,7 @@
       "method": "model",
       "modelVersion": "hub-window-model-v1",
       "confidence": "low",
-      "basis": "hub exploration window: importance notable, 0 children, metro=false"
+      "basis": "hub exploration window: importance notable, 1 children, metro=false"
     },
     "walkingMetadata": {
       "method": "model",
@@ -81545,7 +81545,7 @@
       "method": "model",
       "modelVersion": "hub-window-model-v1",
       "confidence": "low",
-      "basis": "hub exploration window: importance major, 12 children, metro=true"
+      "basis": "hub exploration window: importance major, 13 children, metro=true"
     },
     "walkingMetadata": {
       "method": "model",
@@ -90959,7 +90959,7 @@
       "method": "model",
       "modelVersion": "hub-window-model-v1",
       "confidence": "low",
-      "basis": "hub exploration window: importance major, 5 children, metro=false"
+      "basis": "hub exploration window: importance major, 6 children, metro=false"
     },
     "walkingMetadata": {
       "method": "model",
@@ -141325,7 +141325,7 @@
           {
             "type": "calculated",
             "url": "catalogue-model://kai-89",
-            "title": "hub-window-model-v1; hub exploration window: importance notable, 4 children, metro=false",
+            "title": "hub-window-model-v1; hub exploration window: importance notable, 5 children, metro=false",
             "accessedAt": "2026-08-14"
           }
         ],
@@ -141383,7 +141383,7 @@
       "method": "model",
       "modelVersion": "hub-window-model-v1",
       "confidence": "low",
-      "basis": "hub exploration window: importance notable, 4 children, metro=false"
+      "basis": "hub exploration window: importance notable, 5 children, metro=false"
     },
     "comfortMetadata": {
       "method": "model",
@@ -155411,7 +155411,7 @@
       "method": "model",
       "modelVersion": "hub-window-model-v1",
       "confidence": "low",
-      "basis": "hub exploration window: importance notable, 4 children, metro=false"
+      "basis": "hub exploration window: importance notable, 6 children, metro=false"
     },
     "walkingMetadata": {
       "method": "model",
@@ -173135,7 +173135,9 @@
         "sortOrder": 45
       }
     ],
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "hachinohe-city"
+    },
     "content": {
       "en": {
         "name": "Ne Castle",
@@ -173542,7 +173544,9 @@
         "sortOrder": 47
       }
     ],
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "akita-city"
+    },
     "content": {
       "en": {
         "name": "Kubota Castle",
@@ -175095,7 +175099,9 @@
         "sortOrder": 55
       }
     ],
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "odawara-city"
+    },
     "content": {
       "en": {
         "name": "Odawara Castle",
@@ -175297,7 +175303,9 @@
         "sortOrder": 56
       }
     ],
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "kofu-city"
+    },
     "content": {
       "en": {
         "name": "Kofu Castle",
@@ -175496,7 +175504,9 @@
         "sortOrder": 57
       }
     ],
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "nagano-city"
+    },
     "content": {
       "en": {
         "name": "Matsushiro Castle",
@@ -177456,7 +177466,9 @@
         "sortOrder": 67
       }
     ],
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "okazaki-city"
+    },
     "content": {
       "en": {
         "name": "Okazaki Castle",
@@ -182154,7 +182166,9 @@
         "sortOrder": 91
       }
     ],
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "karatsu-city"
+    },
     "content": {
       "en": {
         "name": "Nagoya Castle (Hizen)",
@@ -183698,7 +183712,9 @@
         "sortOrder": 99
       }
     ],
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "kagoshima-city"
+    },
     "content": {
       "en": {
         "name": "Kagoshima Castle",
@@ -202729,7 +202745,9 @@
         "sortOrder": 12
       }
     ],
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "kitakyushu-city"
+    },
     "content": {
       "en": {
         "name": "Mount Sarakura",
@@ -203092,7 +203110,9 @@
         "sortOrder": 14
       }
     ],
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "nara-city"
+    },
     "content": {
       "en": {
         "name": "Mount Wakakusa",
@@ -206743,7 +206763,9 @@
         "sortOrder": 6
       }
     ],
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "okayama-city"
+    },
     "content": {
       "en": {
         "name": "Inujima Island",
@@ -206960,7 +206982,9 @@
         "sortOrder": 7
       }
     ],
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "hakone-town"
+    },
     "content": {
       "en": {
         "name": "Hakone Open-Air Museum",
@@ -207212,7 +207236,9 @@
         "sortOrder": 8
       }
     ],
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "sapporo-city"
+    },
     "content": {
       "en": {
         "name": "Sapporo Art Park",
@@ -207620,7 +207646,9 @@
         "sortOrder": 10
       }
     ],
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "takamatsu-city"
+    },
     "content": {
       "en": {
         "name": "Ogijima Island",
@@ -220648,7 +220676,9 @@
       "confidence": "beta"
     },
     "collections": [],
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "fukuoka-city"
+    },
     "editorial": {
       "lifecycle": "approved",
       "freshness": "current",
@@ -225973,7 +226003,9 @@
       "confidence": "beta"
     },
     "collections": [],
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "miyoshi-city"
+    },
     "editorial": {
       "lifecycle": "approved",
       "freshness": "current",
@@ -226257,7 +226289,9 @@
       "confidence": "beta"
     },
     "collections": [],
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "miyoshi-city"
+    },
     "editorial": {
       "lifecycle": "approved",
       "freshness": "current",
@@ -239386,7 +239420,8 @@
     "relationships": {
       "relatedDestinationIds": [
         "togakushi-shrine"
-      ]
+      ],
+      "parentDestinationId": "nagano-city"
     },
     "editorial": {
       "lifecycle": "approved",

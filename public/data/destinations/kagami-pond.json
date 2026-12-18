@@ -99,7 +99,8 @@
   },
   "collections": [],
   "relationships": {
-    "relatedDestinationIds": ["togakushi-shrine"]
+    "relatedDestinationIds": ["togakushi-shrine"],
+    "parentDestinationId": "nagano-city"
   },
   "editorial": {
     "lifecycle": "approved",

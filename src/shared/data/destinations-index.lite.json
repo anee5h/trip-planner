@@ -11746,7 +11746,7 @@
     "walkingMin": 70,
     "indoorPercent": 35,
     "recommendedVisitHours": {
-      "min": 6,
+      "min": 7,
       "max": 12
     },
     "collections": [],
@@ -23466,7 +23466,7 @@
     "walkingMin": 360,
     "indoorPercent": 50,
     "recommendedVisitHours": {
-      "min": 6,
+      "min": 7,
       "max": 12
     },
     "collections": [],
@@ -31427,7 +31427,7 @@
     "walkingMin": 360,
     "indoorPercent": 50,
     "recommendedVisitHours": {
-      "min": 7,
+      "min": 8,
       "max": 12
     },
     "collections": [],
@@ -88064,7 +88064,9 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open access (castle ruins; see official site for seasonal hours)",
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "hachinohe-city"
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -88275,7 +88277,9 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open daily; hours vary by season (see official site)",
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "akita-city"
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -89110,7 +89114,9 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open daily; hours vary by season (see official site)",
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "odawara-city"
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -89218,7 +89224,9 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open daily; hours vary by season (see official site)",
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "kofu-city"
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -89326,7 +89334,9 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open daily; hours vary by season (see official site)",
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "nagano-city"
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -90387,7 +90397,9 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open daily; hours vary by season (see official site)",
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "okazaki-city"
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -92908,7 +92920,9 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open daily; hours vary by season (see official site)",
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "karatsu-city"
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -93743,7 +93757,9 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open access (castle ruins; see official site for seasonal hours)",
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "kagoshima-city"
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -103398,7 +103414,9 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open daily; hours vary by season (see official site)",
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "kitakyushu-city"
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -103599,7 +103617,9 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open daily; hours vary by season (see official site)",
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "nara-city"
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -105603,7 +105623,9 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open daily; hours vary by season (see official site)",
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "okayama-city"
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -105712,7 +105734,9 @@
     "walkingIntensity": "high",
     "businessHours": "09:00–17:00 year-round (last admission 16:30).",
     "openingHours": "09:00–17:00 year-round (last admission 16:30).",
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "hakone-town"
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -105811,7 +105835,9 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open daily; hours vary by season (see official site)",
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "sapporo-city"
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -106035,7 +106061,9 @@
     },
     "walkingIntensity": "high",
     "businessHours": "Open daily; hours vary by season (see official site)",
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "takamatsu-city"
+    },
     "editorialLifecycle": "published"
   },
   {
@@ -110488,7 +110516,9 @@
       "reason": "fare_not_found"
     },
     "walkingIntensity": "high",
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "fukuoka-city"
+    },
     "editorialLifecycle": "approved"
   },
   {
@@ -112293,7 +112323,9 @@
       "reason": "other"
     },
     "walkingIntensity": "medium",
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "miyoshi-city"
+    },
     "editorialLifecycle": "approved"
   },
   {
@@ -112400,7 +112432,9 @@
       "reason": "other"
     },
     "walkingIntensity": "high",
-    "relationships": {},
+    "relationships": {
+      "parentDestinationId": "miyoshi-city"
+    },
     "editorialLifecycle": "approved"
   },
   {
@@ -117053,7 +117087,8 @@
     },
     "walkingIntensity": "medium",
     "relationships": {
-      "relatedDestinationIds": ["togakushi-shrine"]
+      "relatedDestinationIds": ["togakushi-shrine"],
+      "parentDestinationId": "nagano-city"
     },
     "editorialLifecycle": "approved"
   },

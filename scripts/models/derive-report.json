@@ -1967,60 +1967,110 @@
   ],
   "historyNote": "Migration evidence from applies before the KAI-89 final correction pass was overwritten by a zero-change apply; preserved evidence starts at the first non-zero apply after this fix.",
   "lastApplied": {
-    "at": "2026-12-17T03:01",
-    "changeCount": 7,
+    "at": "2026-12-18T04:58",
+    "changeCount": 16,
     "byModel": [
       [
-        "score-rubric-v2",
-        6
-      ],
-      [
         "hub-window-model-v1",
-        1
+        16
       ]
     ],
     "sample": [
       {
-        "id": "onomichi-city",
+        "id": "akita-city",
         "model": "hub-window-model-v1",
         "action": "set",
         "reason": "hub exploration window: importance notable, 2 children, metro=false"
       },
       {
-        "id": "senkoji-temple-onomichi",
-        "model": "score-rubric-v2",
+        "id": "fukuoka-city",
+        "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "estimated rubric score 7.1"
+        "reason": "hub exploration window: importance major, 17 children, metro=true"
       },
       {
-        "id": "onomichi-city-museum-art",
-        "model": "score-rubric-v2",
+        "id": "hachinohe-city",
+        "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "estimated rubric score 6.2"
+        "reason": "hub exploration window: importance notable, 3 children, metro=false"
       },
       {
-        "id": "onomichi-port-shimanami-cycling-segment",
-        "model": "score-rubric-v2",
+        "id": "hakone-town",
+        "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "estimated rubric score 7.1"
+        "reason": "hub exploration window: importance major, 1 children, metro=false"
       },
       {
-        "id": "yamato-museum",
-        "model": "score-rubric-v2",
+        "id": "kagoshima-city",
+        "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "estimated rubric score 8.1"
+        "reason": "hub exploration window: importance major, 4 children, metro=false"
       },
       {
-        "id": "jmsdf-kure-museum",
-        "model": "score-rubric-v2",
+        "id": "kitakyushu-city",
+        "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "estimated rubric score 7.1"
+        "reason": "hub exploration window: importance notable, 5 children, metro=false"
       },
       {
-        "id": "takehara-townscape-preservation-district",
-        "model": "score-rubric-v2",
+        "id": "kofu-city",
+        "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "estimated rubric score 8.1"
+        "reason": "hub exploration window: importance notable, 3 children, metro=false"
+      },
+      {
+        "id": "nagano-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance major, 4 children, metro=false"
+      },
+      {
+        "id": "nara-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance major, 6 children, metro=false"
+      },
+      {
+        "id": "odawara-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 1 children, metro=false"
+      },
+      {
+        "id": "okayama-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 6 children, metro=false"
+      },
+      {
+        "id": "okazaki-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 1 children, metro=false"
+      },
+      {
+        "id": "sapporo-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance major, 13 children, metro=true"
+      },
+      {
+        "id": "takamatsu-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance major, 6 children, metro=false"
+      },
+      {
+        "id": "karatsu-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 5 children, metro=false"
+      },
+      {
+        "id": "miyoshi-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 6 children, metro=false"
       }
     ]
   }

@@ -87,7 +87,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance notable, 5 children, metro=false"
+    "basis": "hub exploration window: importance notable, 6 children, metro=false"
   },
   "walkingMetadata": {
     "method": "model",

@@ -55,7 +55,7 @@
   "walkingIntensity": "high",
   "ratingsSchemaVersion": 2,
   "recommendedVisitHours": {
-    "min": 6,
+    "min": 7,
     "max": 12
   },
   "businessHours": "Open access",
@@ -82,7 +82,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance notable, 2 children, metro=false"
+    "basis": "hub exploration window: importance notable, 3 children, metro=false"
   },
   "walkingMetadata": {
     "method": "model",

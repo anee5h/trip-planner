@@ -67432,6 +67432,694 @@
           ]
         }
       ]
+    },
+    {
+      "id": "hub-poi-relationships-audit",
+      "sequence": 39,
+      "date": "2026-12-18",
+      "title": "Link 18 contained attractions to their city hubs and refresh 16 hub window models",
+      "baseCommit": "9a2e1a7cf7f5ca09eafa499936be006f9e1896de",
+      "pr": {
+        "label": "hub POI relationship audit",
+        "status": "Local change; PR not opened",
+        "url": null
+      },
+      "reason": "Audit of all hub-POI links found 18 contained attractions whose municipality matched an existing hub but had no parentDestinationId (including Odawara Castle and Odawara City), while 35 regional, national/quasi-national park and region-scoped standalones are deliberate. Added the missing parent links; KAI-89 hub-window models refreshed for the 16 affected hubs.",
+      "validation": {
+        "automated": [
+          "npm run sync-destination-details regenerated 1,231 detail files, destinations-meta.json, destinations-index.lite.json and destination-relationships.json; npm run check:catalog-sync passed (byte-identical, idempotent).",
+          "npm run derive:destination-models:apply refreshed 16 hub-window-model-v1 outputs; npm run check:destination-models passed all gates.",
+          "npm run audit:kai-89-structured-templates refreshed the structured-template audit; npm run check:kai-89-structured-templates passed.",
+          "npm run validate-relationships passed with 0 errors (26 existing warnings); the new hubPoiRelationships test and KAI-257/KAI-516/527/528/529/530 tests passed (67 tests).",
+          "npm run check:catalog-warnings passed with 469 accepted warnings and no new instances; npm run audit:kai-306 passed after adding this maintenance ledger entry."
+        ],
+        "manual": [
+          "Classified every unparented non-hub record whose municipality matches an existing hub: 18 contained POIs linked, 35 deliberate multi-municipality, national/quasi-national park or explicitly region-scoped standalones left parent-free."
+        ]
+      },
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "a46fff90b970562c158e6fdd79467a1119c59391b5caacbe1d57baa44ab67713",
+      "afterCanonicalSha256": "7368bbebb4fa591980a8ab5487e0d8439722d1f49a9c19ed7c34c776b0fd9cd3",
+      "records": [
+        {
+          "id": "akita-city",
+          "changes": [
+            {
+              "path": ["editorial", "fieldSources", "recommendedVisitHours"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "calculated",
+                  "url": "catalogue-model://kai-89",
+                  "title": "hub-window-model-v1; hub exploration window: importance notable, 1 children, metro=false",
+                  "accessedAt": "2026-08-14"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "calculated",
+                  "url": "catalogue-model://kai-89",
+                  "title": "hub-window-model-v1; hub exploration window: importance notable, 2 children, metro=false",
+                  "accessedAt": "2026-08-14"
+                }
+              ]
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance notable, 1 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance notable, 2 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "fukuoka-city",
+          "changes": [
+            {
+              "path": ["editorial", "fieldSources", "recommendedVisitHours"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "calculated",
+                  "url": "catalogue-model://kai-89",
+                  "title": "hub-window-model-v1; hub exploration window: importance major, 16 children, metro=true",
+                  "accessedAt": "2026-08-14"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "calculated",
+                  "url": "catalogue-model://kai-89",
+                  "title": "hub-window-model-v1; hub exploration window: importance major, 17 children, metro=true",
+                  "accessedAt": "2026-08-14"
+                }
+              ]
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance major, 16 children, metro=true",
+              "afterPresent": true,
+              "after": "hub exploration window: importance major, 17 children, metro=true"
+            }
+          ]
+        },
+        {
+          "id": "hachinohe-city",
+          "changes": [
+            {
+              "path": ["recommendedVisitHours", "min"],
+              "beforePresent": true,
+              "before": 6,
+              "afterPresent": true,
+              "after": 7
+            },
+            {
+              "path": ["editorial", "fieldSources", "recommendedVisitHours"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "calculated",
+                  "url": "catalogue-model://kai-89",
+                  "title": "hub-window-model-v1; hub exploration window: importance notable, 2 children, metro=false",
+                  "accessedAt": "2026-08-14"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "calculated",
+                  "url": "catalogue-model://kai-89",
+                  "title": "hub-window-model-v1; hub exploration window: importance notable, 3 children, metro=false",
+                  "accessedAt": "2026-08-14"
+                }
+              ]
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance notable, 2 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance notable, 3 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "hakone-town",
+          "changes": [
+            {
+              "path": ["editorial", "fieldSources", "recommendedVisitHours"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "calculated",
+                  "url": "catalogue-model://kai-89",
+                  "title": "hub-window-model-v1; hub exploration window: importance major, 0 children, metro=false",
+                  "accessedAt": "2026-08-14"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "calculated",
+                  "url": "catalogue-model://kai-89",
+                  "title": "hub-window-model-v1; hub exploration window: importance major, 1 children, metro=false",
+                  "accessedAt": "2026-08-14"
+                }
+              ]
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance major, 0 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance major, 1 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "kagoshima-city",
+          "changes": [
+            {
+              "path": ["editorial", "fieldSources", "recommendedVisitHours"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "calculated",
+                  "url": "catalogue-model://kai-89",
+                  "title": "hub-window-model-v1; hub exploration window: importance major, 3 children, metro=false",
+                  "accessedAt": "2026-08-14"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "calculated",
+                  "url": "catalogue-model://kai-89",
+                  "title": "hub-window-model-v1; hub exploration window: importance major, 4 children, metro=false",
+                  "accessedAt": "2026-08-14"
+                }
+              ]
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance major, 3 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance major, 4 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "kitakyushu-city",
+          "changes": [
+            {
+              "path": ["editorial", "fieldSources", "recommendedVisitHours"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "calculated",
+                  "url": "catalogue-model://kai-89",
+                  "title": "hub-window-model-v1; hub exploration window: importance notable, 4 children, metro=false",
+                  "accessedAt": "2026-08-14"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "calculated",
+                  "url": "catalogue-model://kai-89",
+                  "title": "hub-window-model-v1; hub exploration window: importance notable, 5 children, metro=false",
+                  "accessedAt": "2026-08-14"
+                }
+              ]
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance notable, 4 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance notable, 5 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "kofu-city",
+          "changes": [
+            {
+              "path": ["recommendedVisitHours", "min"],
+              "beforePresent": true,
+              "before": 6,
+              "afterPresent": true,
+              "after": 7
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance notable, 2 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance notable, 3 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "nagano-city",
+          "changes": [
+            {
+              "path": ["recommendedVisitHours", "min"],
+              "beforePresent": true,
+              "before": 7,
+              "afterPresent": true,
+              "after": 8
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance major, 2 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance major, 4 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "nara-city",
+          "changes": [
+            {
+              "path": ["editorial", "fieldSources", "recommendedVisitHours"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "calculated",
+                  "url": "catalogue-model://kai-89",
+                  "title": "hub-window-model-v1; hub exploration window: importance major, 5 children, metro=false",
+                  "accessedAt": "2026-08-14"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "calculated",
+                  "url": "catalogue-model://kai-89",
+                  "title": "hub-window-model-v1; hub exploration window: importance major, 6 children, metro=false",
+                  "accessedAt": "2026-08-14"
+                }
+              ]
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance major, 5 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance major, 6 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "odawara-city",
+          "changes": [
+            {
+              "path": ["editorial", "fieldSources", "recommendedVisitHours"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "calculated",
+                  "url": "catalogue-model://kai-89",
+                  "title": "hub-window-model-v1; hub exploration window: importance notable, 0 children, metro=false",
+                  "accessedAt": "2026-08-14"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "calculated",
+                  "url": "catalogue-model://kai-89",
+                  "title": "hub-window-model-v1; hub exploration window: importance notable, 1 children, metro=false",
+                  "accessedAt": "2026-08-14"
+                }
+              ]
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance notable, 0 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance notable, 1 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "okayama-city",
+          "changes": [
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance notable, 5 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance notable, 6 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "okazaki-city",
+          "changes": [
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance notable, 0 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance notable, 1 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "sapporo-city",
+          "changes": [
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance major, 12 children, metro=true",
+              "afterPresent": true,
+              "after": "hub exploration window: importance major, 13 children, metro=true"
+            }
+          ]
+        },
+        {
+          "id": "takamatsu-city",
+          "changes": [
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance major, 5 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance major, 6 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "karatsu-city",
+          "changes": [
+            {
+              "path": ["editorial", "fieldSources", "recommendedVisitHours"],
+              "beforePresent": true,
+              "before": [
+                {
+                  "type": "calculated",
+                  "url": "catalogue-model://kai-89",
+                  "title": "hub-window-model-v1; hub exploration window: importance notable, 4 children, metro=false",
+                  "accessedAt": "2026-08-14"
+                }
+              ],
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "calculated",
+                  "url": "catalogue-model://kai-89",
+                  "title": "hub-window-model-v1; hub exploration window: importance notable, 5 children, metro=false",
+                  "accessedAt": "2026-08-14"
+                }
+              ]
+            },
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance notable, 4 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance notable, 5 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "miyoshi-city",
+          "changes": [
+            {
+              "path": ["durationMetadata", "basis"],
+              "beforePresent": true,
+              "before": "hub exploration window: importance notable, 4 children, metro=false",
+              "afterPresent": true,
+              "after": "hub exploration window: importance notable, 6 children, metro=false"
+            }
+          ]
+        },
+        {
+          "id": "ne-castle-hachinohe",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "hachinohe-city",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId"]
+            }
+          ]
+        },
+        {
+          "id": "kubota-castle",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "akita-city",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId"]
+            }
+          ]
+        },
+        {
+          "id": "odawara-castle",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "odawara-city",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId"]
+            }
+          ]
+        },
+        {
+          "id": "kofu-castle",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "kofu-city",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId"]
+            }
+          ]
+        },
+        {
+          "id": "matsushiro-castle",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "nagano-city",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId"]
+            }
+          ]
+        },
+        {
+          "id": "okazaki-castle",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "okazaki-city",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId"]
+            }
+          ]
+        },
+        {
+          "id": "hizen-nagoya-castle",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "karatsu-city",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId"]
+            }
+          ]
+        },
+        {
+          "id": "kagoshima-castle",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "kagoshima-city",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId"]
+            }
+          ]
+        },
+        {
+          "id": "sarakurayama",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "kitakyushu-city",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId"]
+            }
+          ]
+        },
+        {
+          "id": "wakakusayama",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "nara-city",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId"]
+            }
+          ]
+        },
+        {
+          "id": "inujima",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "okayama-city",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId"]
+            }
+          ]
+        },
+        {
+          "id": "hakone-open-air-museum",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "hakone-town",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId"]
+            }
+          ]
+        },
+        {
+          "id": "sapporo-art-park",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "sapporo-city",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId"]
+            }
+          ]
+        },
+        {
+          "id": "ogijima",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "takamatsu-city",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId"]
+            }
+          ]
+        },
+        {
+          "id": "nokonoshima-island-park",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "fukuoka-city",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId"]
+            }
+          ]
+        },
+        {
+          "id": "iya-no-kazurabashi-tokushima",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "miyoshi-city",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId"]
+            }
+          ]
+        },
+        {
+          "id": "oboke-koboke-gorges-tokushima",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "miyoshi-city",
+              "beforeParentKeys": [],
+              "afterParentKeys": ["parentDestinationId"]
+            }
+          ]
+        },
+        {
+          "id": "kagami-pond",
+          "changes": [
+            {
+              "path": ["relationships", "parentDestinationId"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "nagano-city",
+              "beforeParentKeys": ["relatedDestinationIds"],
+              "afterParentKeys": [
+                "relatedDestinationIds",
+                "parentDestinationId"
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": []
     }
   ]
 }
