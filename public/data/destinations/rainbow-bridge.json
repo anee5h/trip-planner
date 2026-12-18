@@ -6,7 +6,7 @@
   "prefecture": "Tokyo",
   "region": "Kanto",
   "kind": "bridge",
-  "role": "standalone",
+  "role": "poi",
   "placeType": "destination",
   "coordinates": {
     "lat": 35.637,
@@ -64,7 +64,9 @@
       "sortOrder": 9
     }
   ],
-  "relationships": {},
+  "relationships": {
+    "parentDestinationId": "minato-city"
+  },
   "content": {
     "en": {
       "name": "Rainbow Bridge",
@@ -91,7 +93,7 @@
   },
   "editorial": {
     "lifecycle": "published",
-    "reviewedAt": "2026-08-12",
+    "reviewedAt": "2026-12-18",
     "reviewedBy": "Meguruto editorial",
     "sources": [
       {
@@ -99,11 +101,17 @@
         "url": "https://www.shutoko.jp/",
         "title": "Rainbow Bridge official page",
         "accessedAt": "2026-08-12"
+      },
+      {
+        "type": "tourism_board",
+        "url": "https://visit-minato-city.tokyo/en/articles/603",
+        "title": "Minato City Tourism Association – Rainbow Bridge Walkway",
+        "accessedAt": "2026-12-18"
       }
     ],
-    "checkedAt": "2026-08-12",
+    "checkedAt": "2026-12-18",
     "freshness": "current",
-    "changeSummary": "PR E thematic audit: new curated member record",
+    "changeSummary": "KAI-558–561: linked Rainbow Bridge directly to Minato City ward with Minato City Tourism Association source.",
     "fieldSources": {
       "walkingMin": [
         {

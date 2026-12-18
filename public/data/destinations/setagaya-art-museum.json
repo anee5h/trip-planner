@@ -1,0 +1,332 @@
+{
+  "id": "setagaya-art-museum",
+  "name": "Setagaya Art Museum",
+  "nameJa": "世田谷美術館",
+  "aliases": ["世田谷美術館", "Setagaya Bijutsukan"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Tokyo:setagaya",
+  "coordinates": {
+    "lat": 35.63158889,
+    "lng": 139.62189722
+  },
+  "categories": ["Museum", "Art", "Culture", "Indoor"],
+  "tags": [
+    "Setagaya Art Museum",
+    "世田谷美術館",
+    "Setagaya City",
+    "世田谷区",
+    "Tokyo",
+    "東京",
+    "Museum",
+    "Art",
+    "Culture",
+    "Indoor"
+  ],
+  "description": "A municipal art museum set in Kinuta Park, presenting special exhibitions and a collection focused on modern and contemporary art in a building integrated with the surrounding greenery.",
+  "highlights": [
+    "Special exhibitions ranging from modern art to design and photography",
+    "Collection displays drawn from the museum's modern art holdings",
+    "Park setting and museum cafe in Kinuta Park"
+  ],
+  "notes": "Official information lists opening 10:00–18:00 (exhibition entry until 17:30), closed Mondays (if a Monday is a holiday, closed the next weekday) and December 29–January 3, with possible closures during exhibition changes. Admission varies by exhibition and whether it is a special exhibition or collection display; check the current exhibition page before visiting. It is in Kinuta Park and reachable by bus or about 15 minutes on foot from Yoga Station.",
+  "notesJa": "公式情報では開館時間10:00〜18:00（展覧会入場は17:30まで）、休館日は月曜（祝日の場合は翌平日）と12月29日〜1月3日で、展示替え期間に休館する場合があります。観覧料は企画展・コレクション展や開催内容により異なるため、最新の展覧会情報を確認してください。砧公園内にあり、用賀駅から徒歩約15分またはバスでアクセスできます。",
+  "parking": "Paid parking at Kinuta Park (about ¥400 per hour, daily maximum ¥1,600; separate accessible spaces).",
+  "parkingJa": "砧公園駐車場（有料、1時間まで400円、入庫後12時間最大1,600円、別途身障者用スペースあり）を利用できます。",
+  "openingHours": "10:00–18:00 (exhibition entry until 17:30); closed Mondays (next weekday if Monday is a holiday), December 29–January 3, and possibly during exhibition changes.",
+  "openingHoursJa": "10:00〜18:00（展覧会入場は17:30まで）。月曜休館（祝日の場合は翌平日）、12月29日〜1月3日、展示替え期間に休館の場合あり。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.setagayaartmuseum.or.jp/guide/open/"
+  },
+  "content": {
+    "en": {
+      "name": "Setagaya Art Museum",
+      "description": "A municipal art museum set in Kinuta Park, presenting special exhibitions and a collection focused on modern and contemporary art in a building integrated with the surrounding greenery.",
+      "highlights": [
+        "Special exhibitions ranging from modern art to design and photography",
+        "Collection displays drawn from the museum's modern art holdings",
+        "Park setting and museum cafe in Kinuta Park"
+      ],
+      "notes": "Official information lists opening 10:00–18:00 (exhibition entry until 17:30), closed Mondays (if a Monday is a holiday, closed the next weekday) and December 29–January 3, with possible closures during exhibition changes. Admission varies by exhibition and whether it is a special exhibition or collection display; check the current exhibition page before visiting. It is in Kinuta Park and reachable by bus or about 15 minutes on foot from Yoga Station.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Paid parking at Kinuta Park (about ¥400 per hour, daily maximum ¥1,600; separate accessible spaces).",
+      "openingHours": "10:00–18:00 (exhibition entry until 17:30); closed Mondays (next weekday if Monday is a holiday), December 29–January 3, and possibly during exhibition changes."
+    },
+    "ja": {
+      "name": "世田谷美術館",
+      "description": "砧公園の中にある区立美術館。緑と一体になった建築の中で、企画展と近現代美術を中心としたコレクション展を開催しています。",
+      "highlights": [
+        "近現代美術からデザイン・写真まで幅広い企画展",
+        "近代美術コレクションによる所蔵品展",
+        "砧公園の緑と一体になった美術館建築とカフェ"
+      ],
+      "notes": "公式情報では開館時間10:00〜18:00（展覧会入場は17:30まで）、休館日は月曜（祝日の場合は翌平日）と12月29日〜1月3日で、展示替え期間に休館する場合があります。観覧料は企画展・コレクション展や開催内容により異なるため、最新の展覧会情報を確認してください。砧公園内にあり、用賀駅から徒歩約15分またはバスでアクセスできます。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "砧公園駐車場（有料、1時間まで400円、入庫後12時間最大1,600円、別途身障者用スペースあり）を利用できます。",
+      "openingHours": "10:00〜18:00（展覧会入場は17:30まで）。月曜休館（祝日の場合は翌平日）、12月29日〜1月3日、展示替え期間に休館の場合あり。"
+    }
+  },
+  "officialWebsite": "https://www.setagayaartmuseum.or.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Setagaya_Art_Museum.jpg/1280px-Setagaya_Art_Museum.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Setagaya_Art_Museum.jpg/1280px-Setagaya_Art_Museum.jpg",
+  "heroImageSubject": {
+    "en": "Setagaya Art Museum",
+    "ja": "世田谷美術館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Wiiii, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Setagaya_Art_Museum.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 2.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Setagaya Art Museum; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Setagaya Art Museum and around its main sights."
+  },
+  "indoorPercent": 85,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 6,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 85% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 8.8,
+    "summer": 7.6,
+    "winter": 8,
+    "rain": 8.1,
+    "food": 6.9,
+    "photography": 8.6,
+    "relaxation": 8.8,
+    "value": 8.8,
+    "uniqueness": 8.3,
+    "family": 7.8,
+    "historyAndCulture": 8.3,
+    "walkability": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.6,
+    "summer": 8.5,
+    "autumn": 8.6,
+    "winter": 8.2
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "price_variable_by_product",
+    "cost": {
+      "kind": "variable"
+    },
+    "scope": "general_entry",
+    "basis": "Official ticket page states that admission varies by special exhibition and collection display; separate tickets are sold for each exhibition.",
+    "sourceUrls": [
+      "https://www.setagayaartmuseum.or.jp/",
+      "https://www.setagayaartmuseum.or.jp/guide/open/"
+    ],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official access page places the museum about 15 minutes on foot from Yoga Station, with bus alternatives and paid park parking.",
+    "walkingMinutes": 15,
+    "sourceUrls": [
+      "https://www.setagayaartmuseum.or.jp/",
+      "https://www.setagayaartmuseum.or.jp/guide/open/"
+    ],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "setagaya-city",
+    "nearbyDestinationIds": [
+      "gotoku-ji",
+      "shimokitazawa-vintage-shopping-district",
+      "kinuta-park",
+      "shoin-shrine"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-558: added Setagaya Art Museum to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.setagayaartmuseum.or.jp/",
+        "title": "Setagaya Art Museum official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "official",
+        "url": "https://www.setagayaartmuseum.or.jp/guide/open/",
+        "title": "Setagaya Art Museum: visitor hours and access",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E7%BE%8E%E8%A1%93%E9%A4%A8",
+        "title": "Japanese Wikipedia: 世田谷美術館",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.setagayaartmuseum.or.jp/",
+          "title": "Setagaya Art Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 世田谷美術館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.setagayaartmuseum.or.jp/",
+          "title": "Setagaya Art Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 世田谷美術館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.setagayaartmuseum.or.jp/",
+          "title": "Setagaya Art Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "official",
+          "url": "https://www.setagayaartmuseum.or.jp/guide/open/",
+          "title": "Setagaya Art Museum: visitor hours and access",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.setagayaartmuseum.or.jp/guide/open/",
+          "title": "Setagaya Art Museum: visitor hours and access",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.setagayaartmuseum.or.jp/",
+          "title": "Setagaya Art Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "official",
+          "url": "https://www.setagayaartmuseum.or.jp/guide/open/",
+          "title": "Setagaya Art Museum: visitor hours and access",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.setagayaartmuseum.or.jp/",
+          "title": "Setagaya Art Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "official",
+          "url": "https://www.setagayaartmuseum.or.jp/guide/open/",
+          "title": "Setagaya Art Museum: visitor hours and access",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 世田谷美術館",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

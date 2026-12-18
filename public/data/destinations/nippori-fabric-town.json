@@ -1,0 +1,306 @@
+{
+  "id": "nippori-fabric-town",
+  "name": "Nippori Fabric Town",
+  "nameJa": "日暮里繊維街",
+  "aliases": [
+    "日暮里繊維街",
+    "Nippori Textile Town",
+    "日暮里ファブリックタウン"
+  ],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "shopping",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:arakawa",
+  "coordinates": {
+    "lat": 35.7286078,
+    "lng": 139.7754846
+  },
+  "categories": ["Shopping", "Craft", "Culture", "Walking"],
+  "tags": [
+    "Nippori Fabric Town",
+    "日暮里繊維街",
+    "Arakawa City",
+    "荒川区",
+    "Tokyo",
+    "東京",
+    "Shopping",
+    "Craft",
+    "Culture",
+    "Walking"
+  ],
+  "description": "A roughly one-kilometre stretch of textile wholesalers and fabric shops east of Nippori Station, selling fabrics, buttons, leather and sewing supplies at competitive prices.",
+  "highlights": [
+    "Dozens of fabric, textile and craft supply shops",
+    "Discount fabric bins along the main street",
+    "Easy walk from Nippori Station and close to Yanaka"
+  ],
+  "notes": "The street is a free public shopping area; individual shops generally open around 10:00–18:00, many are closed on Sundays and holidays, and some close earlier on Saturdays. It is about 2 minutes on foot from Nippori Station. Check individual shop signs or the association site for holidays.",
+  "notesJa": "通りは無料の公共商店街です。店舗はおおむね10:00〜18:00で、日曜・祝日休みの店が多く、土曜は早めに閉まる場合があります。日暮里駅から徒歩約2分です。各店舗の休業日は公式情報で確認してください。",
+  "parking": "No dedicated parking; use nearby paid parking or public transport.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+  "openingHours": "Public street open at all times; shops generally around 10:00–18:00, many closed Sundays and holidays.",
+  "openingHoursJa": "通りは終日通行可能。店舗はおおむね10:00〜18:00で、日曜・祝日休みの店が多いです。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.nippori-senigai.com/"
+  },
+  "content": {
+    "en": {
+      "name": "Nippori Fabric Town",
+      "description": "A roughly one-kilometre stretch of textile wholesalers and fabric shops east of Nippori Station, selling fabrics, buttons, leather and sewing supplies at competitive prices.",
+      "highlights": [
+        "Dozens of fabric, textile and craft supply shops",
+        "Discount fabric bins along the main street",
+        "Easy walk from Nippori Station and close to Yanaka"
+      ],
+      "notes": "The street is a free public shopping area; individual shops generally open around 10:00–18:00, many are closed on Sundays and holidays, and some close earlier on Saturdays. It is about 2 minutes on foot from Nippori Station. Check individual shop signs or the association site for holidays.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated parking; use nearby paid parking or public transport.",
+      "openingHours": "Public street open at all times; shops generally around 10:00–18:00, many closed Sundays and holidays."
+    },
+    "ja": {
+      "name": "日暮里繊維街",
+      "description": "日暮里駅東側に約1キロ続く繊維問屋街。布地やボタン、革、手芸用品を扱う専門店が並び、素材探しに訪れる人でにぎわいます。",
+      "highlights": [
+        "布地・繊維・手芸用品の専門店が集積",
+        "通り沿いの特価生地ワゴン",
+        "日暮里駅から徒歩すぐ、谷中方面にも近い"
+      ],
+      "notes": "通りは無料の公共商店街です。店舗はおおむね10:00〜18:00で、日曜・祝日休みの店が多く、土曜は早めに閉まる場合があります。日暮里駅から徒歩約2分です。各店舗の休業日は公式情報で確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+      "openingHours": "通りは終日通行可能。店舗はおおむね10:00〜18:00で、日曜・祝日休みの店が多いです。"
+    }
+  },
+  "officialWebsite": "https://www.nippori-senigai.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Nippori_Fabric_Street_%40_Tokyo_%2810621441695%29.jpg/1280px-Nippori_Fabric_Street_%40_Tokyo_%2810621441695%29.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Nippori_Fabric_Street_%40_Tokyo_%2810621441695%29.jpg/1280px-Nippori_Fabric_Street_%40_Tokyo_%2810621441695%29.jpg",
+  "heroImageSubject": {
+    "en": "Nippori Fabric Town",
+    "ja": "日暮里繊維街"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "attribution": "Guilhem Vellut from Annecy, France, CC BY 2.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nippori_Fabric_Street_%40_Tokyo_(10621441695).jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Nippori Fabric Town; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Nippori Fabric Town and around its main sights."
+  },
+  "indoorPercent": 40,
+  "comfort": {
+    "heatTolerance": 5,
+    "rainFriendly": 4,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 40% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.1,
+    "summer": 8.1,
+    "winter": 7.9,
+    "rain": 7.2,
+    "food": 6.5,
+    "photography": 8.9,
+    "relaxation": 8.4,
+    "value": 9,
+    "uniqueness": 8.9,
+    "family": 7.8,
+    "historyAndCulture": 7.9,
+    "walkability": 9.1
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.7,
+    "summer": 7.7,
+    "autumn": 8.7,
+    "winter": 8
+  },
+  "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable and winter illuminations add appeal."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Nippori Fabric Town is a free public shopping street; fabrics, craft supplies and purchases are optional paid components.",
+    "sourceUrls": ["https://www.nippori-senigai.com/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Nippori Fabric Town begins about 2 minutes on foot from Nippori Station.",
+    "walkingMinutes": 2,
+    "sourceUrls": ["https://www.nippori-senigai.com/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "arakawa-city",
+    "nearbyDestinationIds": [
+      "arakawa-yuen",
+      "arakawa-nature-park",
+      "shioiri-park",
+      "arakawa-furusato-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-560: added Nippori Fabric Town to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.nippori-senigai.com/",
+        "title": "Nippori Fabric Town official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%9D%E3%82%AB%E3%82%B8",
+        "title": "Japanese Wikipedia: ニポカジ",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.nippori-senigai.com/",
+          "title": "Nippori Fabric Town official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%9D%E3%82%AB%E3%82%B8",
+          "title": "Japanese Wikipedia: ニポカジ",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.nippori-senigai.com/",
+          "title": "Nippori Fabric Town official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%9D%E3%82%AB%E3%82%B8",
+          "title": "Japanese Wikipedia: ニポカジ",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.nippori-senigai.com/",
+          "title": "Nippori Fabric Town official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.nippori-senigai.com/",
+          "title": "Nippori Fabric Town official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.nippori-senigai.com/",
+          "title": "Nippori Fabric Town official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.nippori-senigai.com/",
+          "title": "Nippori Fabric Town official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%9D%E3%82%AB%E3%82%B8",
+          "title": "Japanese Wikipedia: ニポカジ",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.4,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "id": "nakano-shiki-no-mori-park",
+  "name": "Nakano Shiki no Mori Park",
+  "nameJa": "中野四季の森公園",
+  "aliases": ["中野四季の森公園", "Nakano Shiki no Mori Koen"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:nakano",
+  "coordinates": {
+    "lat": 35.7078015,
+    "lng": 139.6613697
+  },
+  "categories": ["Park", "Nature", "Family", "Walking"],
+  "tags": [
+    "Nakano Shiki no Mori Park",
+    "中野四季の森公園",
+    "Nakano City",
+    "中野区",
+    "Tokyo",
+    "東京",
+    "Park",
+    "Nature",
+    "Family",
+    "Walking"
+  ],
+  "description": "An open green park in the Nakano Shiki no Machi redevelopment west of Nakano Station, with lawns, play areas and paths used by families and local residents.",
+  "highlights": [
+    "Open lawns and play equipment for families",
+    "Wide paths suited to a relaxed walk",
+    "Near Nakano Central Park and the station redevelopment area"
+  ],
+  "notes": "The park is free to enter and open daily. It is about 8 to 10 minutes on foot from the north or west side of Nakano Station. Some areas may be affected by events or maintenance; check local notices for current conditions.",
+  "notesJa": "公園は無料で毎日利用できます。中野駅北口・西側から徒歩約8〜10分です。イベントや保守作業により一部エリアが制限される場合があるため、現地の案内を確認してください。",
+  "parking": "No dedicated parking; use nearby paid parking.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場をご利用ください。",
+  "openingHours": "Park open daily; check local notices for seasonal hours and facility conditions.",
+  "openingHoursJa": "公園は毎日開園。季節の開園時間や施設状況は現地案内で確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.city.tokyo-nakano.lg.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Nakano Shiki no Mori Park",
+      "description": "An open green park in the Nakano Shiki no Machi redevelopment west of Nakano Station, with lawns, play areas and paths used by families and local residents.",
+      "highlights": [
+        "Open lawns and play equipment for families",
+        "Wide paths suited to a relaxed walk",
+        "Near Nakano Central Park and the station redevelopment area"
+      ],
+      "notes": "The park is free to enter and open daily. It is about 8 to 10 minutes on foot from the north or west side of Nakano Station. Some areas may be affected by events or maintenance; check local notices for current conditions.",
+      "reservation": "No reservation required; this is a free public area.",
+      "parking": "No dedicated parking; use nearby paid parking.",
+      "openingHours": "Park open daily; check local notices for seasonal hours and facility conditions."
+    },
+    "ja": {
+      "name": "中野四季の森公園",
+      "description": "中野駅西側の「中野四季の都市」にある開放的な公園。芝生広場や遊具、散策路があり、家族連れや地域の人の憩いの場になっています。",
+      "highlights": [
+        "家族連れに人気の芝生広場と遊具",
+        "ゆったり歩ける広い園路",
+        "中野セントラルパークや駅周辺再開発エリアに近接"
+      ],
+      "notes": "公園は無料で毎日利用できます。中野駅北口・西側から徒歩約8〜10分です。イベントや保守作業により一部エリアが制限される場合があるため、現地の案内を確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場をご利用ください。",
+      "openingHours": "公園は毎日開園。季節の開園時間や施設状況は現地案内で確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.city.tokyo-nakano.lg.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Nakano_central_park_entrance_tokyo_2014.jpg/1280px-Nakano_central_park_entrance_tokyo_2014.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Nakano_central_park_entrance_tokyo_2014.jpg/1280px-Nakano_central_park_entrance_tokyo_2014.jpg",
+  "heroImageSubject": {
+    "en": "Nakano Shiki no Mori Park",
+    "ja": "中野四季の森公園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Kentin, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nakano_central_park_entrance_tokyo_2014.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Nakano Shiki no Mori Park; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 35,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Nakano Shiki no Mori Park and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.4,
+    "summer": 7.7,
+    "winter": 8,
+    "rain": 6.4,
+    "food": 6.6,
+    "photography": 8.8,
+    "relaxation": 8.5,
+    "value": 8.6,
+    "uniqueness": 8.1,
+    "family": 8,
+    "historyAndCulture": 7.9,
+    "walkability": 9.3
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.2,
+    "summer": 7.8,
+    "autumn": 8.7,
+    "winter": 7
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_free",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "scope": "general_entry",
+    "basis": "Nakano City presents the park as a free public park with no admission fee.",
+    "sourceUrls": ["https://www.city.tokyo-nakano.lg.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "The park is about 8 to 10 minutes on foot from Nakano Station on the west side of the redevelopment area.",
+    "walkingMinutes": 8,
+    "sourceUrls": ["https://www.city.tokyo-nakano.lg.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "nakano-city",
+    "nearbyDestinationIds": [
+      "nakano-broadway",
+      "araiyakushi-baishoin",
+      "tetsugakudo-park",
+      "nakano-sun-mall"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-558: added Nakano Shiki no Mori Park to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.tokyo-nakano.lg.jp/",
+        "title": "Nakano Shiki no Mori Park official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E5%9B%9B%E5%AD%A3%E3%81%AE%E9%83%BD%E5%B8%82",
+        "title": "Japanese Wikipedia: 中野四季の都市",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.tokyo-nakano.lg.jp/",
+          "title": "Nakano Shiki no Mori Park official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E5%9B%9B%E5%AD%A3%E3%81%AE%E9%83%BD%E5%B8%82",
+          "title": "Japanese Wikipedia: 中野四季の都市",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.tokyo-nakano.lg.jp/",
+          "title": "Nakano Shiki no Mori Park official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E5%9B%9B%E5%AD%A3%E3%81%AE%E9%83%BD%E5%B8%82",
+          "title": "Japanese Wikipedia: 中野四季の都市",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.tokyo-nakano.lg.jp/",
+          "title": "Nakano Shiki no Mori Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.tokyo-nakano.lg.jp/",
+          "title": "Nakano Shiki no Mori Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.tokyo-nakano.lg.jp/",
+          "title": "Nakano Shiki no Mori Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.tokyo-nakano.lg.jp/",
+          "title": "Nakano Shiki no Mori Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E5%9B%9B%E5%AD%A3%E3%81%AE%E9%83%BD%E5%B8%82",
+          "title": "Japanese Wikipedia: 中野四季の都市",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

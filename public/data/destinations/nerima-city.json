@@ -52,7 +52,13 @@
   },
   "collections": [],
   "relationships": {
-    "featuredDestinationIds": [],
+    "featuredDestinationIds": [
+      "harry-potter-studio",
+      "shakujii-park",
+      "toei-animation-museum",
+      "chihiro-art-museum-tokyo",
+      "hikarigaoka-park"
+    ],
     "nearbyDestinationIds": [
       "shibuya-city",
       "shinjuku-city",
@@ -63,7 +69,7 @@
   "walkingIntensity": "low",
   "ratingsSchemaVersion": 2,
   "recommendedVisitHours": {
-    "min": 6,
+    "min": 7,
     "max": 12
   },
   "businessHours": "Open access",
@@ -78,10 +84,10 @@
       }
     ],
     "freshness": "current",
-    "checkedAt": "2026-08-02",
-    "reviewedAt": "2026-08-02",
-    "reviewedBy": "Meguruto Editorial Reviewer",
-    "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
+    "checkedAt": "2026-12-18",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "changeSummary": "KAI-558–561: added new Nerima City places and refreshed the ward's featured sights.",
     "fieldSources": {
       "comfort": [
         {
@@ -95,7 +101,7 @@
         {
           "type": "calculated",
           "url": "catalogue-model://kai-89",
-          "title": "hub-window-model-v1; hub exploration window: importance standard, 1 children, metro=true",
+          "title": "hub-window-model-v1; hub exploration window: importance standard, 5 children, metro=true",
           "accessedAt": "2026-08-14"
         }
       ]
@@ -156,7 +162,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance standard, 1 children, metro=true"
+    "basis": "hub exploration window: importance standard, 5 children, metro=true"
   },
   "comfortMetadata": {
     "method": "model",

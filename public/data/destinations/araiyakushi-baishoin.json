@@ -1,0 +1,301 @@
+{
+  "id": "araiyakushi-baishoin",
+  "name": "Araiyakushi Baishoin",
+  "nameJa": "梅照院（新井薬師）",
+  "aliases": ["梅照院（新井薬師）", "Araiyakushi", "新井薬師", "梅照院"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "temple",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:nakano",
+  "coordinates": {
+    "lat": 35.71413889,
+    "lng": 139.66755556
+  },
+  "categories": ["Temple", "History", "Culture"],
+  "tags": [
+    "Araiyakushi Baishoin",
+    "梅照院（新井薬師）",
+    "Nakano City",
+    "中野区",
+    "Tokyo",
+    "東京",
+    "Temple",
+    "History",
+    "Culture"
+  ],
+  "description": "A Shingon temple known affectionately as Araiyakushi, traditionally visited for eye health and child-rearing prayers, with a quiet precinct and seasonal festivals.",
+  "highlights": [
+    "Historic temple halls in a residential Nakano neighborhood",
+    "Monthly and seasonal fair days around the temple",
+    "A short walk from Araiyakushi-mae Station"
+  ],
+  "notes": "Official information lists visiting hours 09:00–16:00. The grounds are free to enter; prayers and amulets are separate optional items. It is about 2 minutes on foot from Araiyakushi-mae Station. Check the official site for event days and temporary changes.",
+  "notesJa": "公式情報では参詣時間は9:00〜16:00です。境内は無料で、御祈祷や授与品は別途の任意となります。新井薬師前駅から徒歩約2分です。行事日程や臨時変更は公式サイトで確認してください。",
+  "parking": "No dedicated parking; use nearby paid parking.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場をご利用ください。",
+  "openingHours": "09:00–16:00 (visiting hours); grounds may be accessible outside office hours.",
+  "openingHoursJa": "参詣時間9:00〜16:00（境内は時間外も参拝可能な場合があります）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.araiyakushi.or.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Araiyakushi Baishoin",
+      "description": "A Shingon temple known affectionately as Araiyakushi, traditionally visited for eye health and child-rearing prayers, with a quiet precinct and seasonal festivals.",
+      "highlights": [
+        "Historic temple halls in a residential Nakano neighborhood",
+        "Monthly and seasonal fair days around the temple",
+        "A short walk from Araiyakushi-mae Station"
+      ],
+      "notes": "Official information lists visiting hours 09:00–16:00. The grounds are free to enter; prayers and amulets are separate optional items. It is about 2 minutes on foot from Araiyakushi-mae Station. Check the official site for event days and temporary changes.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated parking; use nearby paid parking.",
+      "openingHours": "09:00–16:00 (visiting hours); grounds may be accessible outside office hours."
+    },
+    "ja": {
+      "name": "梅照院（新井薬師）",
+      "description": "「新井薬師」の名で親しまれる真言宗の寺院。眼病平癒や子育ての信仰を集め、静かな境内と季節の縁日が楽しめます。",
+      "highlights": [
+        "中野の住宅街にたたずむ歴史ある堂宇",
+        "縁日や季節の行事",
+        "新井薬師前駅から徒歩すぐのアクセス"
+      ],
+      "notes": "公式情報では参詣時間は9:00〜16:00です。境内は無料で、御祈祷や授与品は別途の任意となります。新井薬師前駅から徒歩約2分です。行事日程や臨時変更は公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場をご利用ください。",
+      "openingHours": "参詣時間9:00〜16:00（境内は時間外も参拝可能な場合があります）。"
+    }
+  },
+  "officialWebsite": "https://www.araiyakushi.or.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Arai_yakushi_baisyoin_nakan_tokyo_2015.jpg/1280px-Arai_yakushi_baisyoin_nakan_tokyo_2015.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Arai_yakushi_baisyoin_nakan_tokyo_2015.jpg/1280px-Arai_yakushi_baisyoin_nakan_tokyo_2015.jpg",
+  "heroImageSubject": {
+    "en": "Araiyakushi Baishoin",
+    "ja": "梅照院（新井薬師）"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Kentin, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arai_yakushi_baisyoin_nakan_tokyo_2015.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Araiyakushi Baishoin; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Araiyakushi Baishoin and around its main sights."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 10% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.2,
+    "couple": 8.1,
+    "summer": 7.6,
+    "winter": 7.9,
+    "rain": 6.8,
+    "food": 6.8,
+    "photography": 8.8,
+    "relaxation": 8.5,
+    "value": 8.8,
+    "uniqueness": 8.9,
+    "family": 7.9,
+    "historyAndCulture": 7.7,
+    "walkability": 8.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.9,
+    "summer": 7.7,
+    "autumn": 8.7,
+    "winter": 7.9
+  },
+  "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for shrine visits; plum and cherry seasons and the New Year period are highlights, and the grounds are open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Temple worship is free; prayers, amulets and festival offerings are optional separate items with no single required admission product.",
+    "sourceUrls": ["https://www.araiyakushi.or.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official access information places the temple about 2 minutes on foot from Araiyakushi-mae Station.",
+    "walkingMinutes": 2,
+    "sourceUrls": ["https://www.araiyakushi.or.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "nakano-city",
+    "nearbyDestinationIds": [
+      "nakano-broadway",
+      "tetsugakudo-park",
+      "nakano-sun-mall",
+      "nakano-shiki-no-mori-park"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-558: added Araiyakushi Baishoin to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.araiyakushi.or.jp/",
+        "title": "Araiyakushi Baishoin official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%A2%85%E7%85%A7%E9%99%A2",
+        "title": "Japanese Wikipedia: 梅照院",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.araiyakushi.or.jp/",
+          "title": "Araiyakushi Baishoin official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A2%85%E7%85%A7%E9%99%A2",
+          "title": "Japanese Wikipedia: 梅照院",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.araiyakushi.or.jp/",
+          "title": "Araiyakushi Baishoin official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A2%85%E7%85%A7%E9%99%A2",
+          "title": "Japanese Wikipedia: 梅照院",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.araiyakushi.or.jp/",
+          "title": "Araiyakushi Baishoin official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.araiyakushi.or.jp/",
+          "title": "Araiyakushi Baishoin official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.araiyakushi.or.jp/",
+          "title": "Araiyakushi Baishoin official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.araiyakushi.or.jp/",
+          "title": "Araiyakushi Baishoin official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A2%85%E7%85%A7%E9%99%A2",
+          "title": "Japanese Wikipedia: 梅照院",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 4.9,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

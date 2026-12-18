@@ -1,0 +1,304 @@
+{
+  "id": "arakawa-nature-park",
+  "name": "Arakawa Nature Park",
+  "nameJa": "荒川自然公園",
+  "aliases": ["荒川自然公園", "Arakawa Shizen Koen"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:arakawa",
+  "coordinates": {
+    "lat": 35.74069444,
+    "lng": 139.78558333
+  },
+  "categories": ["Park", "Nature", "Family", "Sports", "Walking"],
+  "tags": [
+    "Arakawa Nature Park",
+    "荒川自然公園",
+    "Arakawa City",
+    "荒川区",
+    "Tokyo",
+    "東京",
+    "Park",
+    "Nature",
+    "Family",
+    "Sports",
+    "Walking"
+  ],
+  "description": "A ward park in northern Arakawa with ponds, woods, sports facilities and play areas, offering a green escape between the Sumida River and Nippori.",
+  "highlights": [
+    "Ponds, trees and walking paths",
+    "Sports facilities and children's play areas",
+    "Quiet local park close to Arakawa-Kuyakusho-Mae Station"
+  ],
+  "notes": "The park is free to enter and open daily; some sports facilities may require fees or reservations. It is about 3 minutes on foot from Arakawa-Kuyakusho-Mae Station on the Toden Arakawa Line. Check with the park office for facility hours.",
+  "notesJa": "公園は無料で毎日利用できます。スポーツ施設の一部は有料または予約制の場合があります。都電荒川線「荒川区役所前」駅から徒歩約3分です。施設の利用時間は公園案内で確認してください。",
+  "parking": "No dedicated parking; use nearby paid parking.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場をご利用ください。",
+  "openingHours": "Park open daily; sports facilities keep separate hours.",
+  "openingHoursJa": "公園は毎日開園。スポーツ施設は別途の利用時間があります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "http://arakawasizen-koen.com/"
+  },
+  "content": {
+    "en": {
+      "name": "Arakawa Nature Park",
+      "description": "A ward park in northern Arakawa with ponds, woods, sports facilities and play areas, offering a green escape between the Sumida River and Nippori.",
+      "highlights": [
+        "Ponds, trees and walking paths",
+        "Sports facilities and children's play areas",
+        "Quiet local park close to Arakawa-Kuyakusho-Mae Station"
+      ],
+      "notes": "The park is free to enter and open daily; some sports facilities may require fees or reservations. It is about 3 minutes on foot from Arakawa-Kuyakusho-Mae Station on the Toden Arakawa Line. Check with the park office for facility hours.",
+      "reservation": "No reservation required; this is a free public area.",
+      "parking": "No dedicated parking; use nearby paid parking.",
+      "openingHours": "Park open daily; sports facilities keep separate hours."
+    },
+    "ja": {
+      "name": "荒川自然公園",
+      "description": "荒川区にある区立公園。池や雑木林、スポーツ施設、遊具が整い、隅田川と日暮里のあいだに広がる緑の憩いの場です。",
+      "highlights": [
+        "池と木々、散策路",
+        "スポーツ施設と子どもの遊び場",
+        "荒川区役所前駅から近い静かな公園"
+      ],
+      "notes": "公園は無料で毎日利用できます。スポーツ施設の一部は有料または予約制の場合があります。都電荒川線「荒川区役所前」駅から徒歩約3分です。施設の利用時間は公園案内で確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場をご利用ください。",
+      "openingHours": "公園は毎日開園。スポーツ施設は別途の利用時間があります。"
+    }
+  },
+  "officialWebsite": "http://arakawasizen-koen.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Arakawa_Nature_Park.JPG/1280px-Arakawa_Nature_Park.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Arakawa_Nature_Park.JPG/1280px-Arakawa_Nature_Park.JPG",
+  "heroImageSubject": {
+    "en": "Arakawa Nature Park",
+    "ja": "荒川自然公園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "attribution": "Abasaa, Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arakawa_Nature_Park.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Arakawa Nature Park; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Arakawa Nature Park and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.3,
+    "couple": 8.2,
+    "summer": 8.2,
+    "winter": 8,
+    "rain": 6.4,
+    "food": 6.5,
+    "photography": 8.8,
+    "relaxation": 8.1,
+    "value": 8.6,
+    "uniqueness": 8.6,
+    "family": 8,
+    "historyAndCulture": 7.8,
+    "walkability": 8.9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9,
+    "summer": 7.7,
+    "autumn": 8.9,
+    "winter": 7.1
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_free",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "scope": "general_entry",
+    "basis": "Arakawa City presents Arakawa Nature Park as a free public park with no admission fee.",
+    "sourceUrls": ["http://arakawasizen-koen.com/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Arakawa Nature Park is about 3 minutes on foot from Arakawa-Kuyakusho-Mae Station on the Toden Arakawa Line.",
+    "walkingMinutes": 3,
+    "sourceUrls": ["http://arakawasizen-koen.com/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "arakawa-city",
+    "nearbyDestinationIds": [
+      "nippori-fabric-town",
+      "arakawa-yuen",
+      "shioiri-park",
+      "arakawa-furusato-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-560: added Arakawa Nature Park to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "http://arakawasizen-koen.com/",
+        "title": "Arakawa Nature Park official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%8D%92%E5%B7%9D%E8%87%AA%E7%84%B6%E5%85%AC%E5%9C%92",
+        "title": "Japanese Wikipedia: 荒川自然公園",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "http://arakawasizen-koen.com/",
+          "title": "Arakawa Nature Park official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%8D%92%E5%B7%9D%E8%87%AA%E7%84%B6%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 荒川自然公園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "http://arakawasizen-koen.com/",
+          "title": "Arakawa Nature Park official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%8D%92%E5%B7%9D%E8%87%AA%E7%84%B6%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 荒川自然公園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "http://arakawasizen-koen.com/",
+          "title": "Arakawa Nature Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "http://arakawasizen-koen.com/",
+          "title": "Arakawa Nature Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "http://arakawasizen-koen.com/",
+          "title": "Arakawa Nature Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "http://arakawasizen-koen.com/",
+          "title": "Arakawa Nature Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%8D%92%E5%B7%9D%E8%87%AA%E7%84%B6%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 荒川自然公園",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

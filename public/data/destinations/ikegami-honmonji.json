@@ -1,0 +1,303 @@
+{
+  "id": "ikegami-honmonji",
+  "name": "Ikegami Honmonji",
+  "nameJa": "池上本門寺",
+  "aliases": ["池上本門寺", "Honmonji"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "temple",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Tokyo:ota",
+  "coordinates": {
+    "lat": 35.57888889,
+    "lng": 139.70516667
+  },
+  "categories": ["Temple", "History", "Culture", "Photography", "Walking"],
+  "tags": [
+    "Ikegami Honmonji",
+    "池上本門寺",
+    "Ota City",
+    "大田区",
+    "Tokyo",
+    "東京",
+    "Temple",
+    "History",
+    "Culture",
+    "Photography",
+    "Walking"
+  ],
+  "description": "A major Nichiren Buddhist head temple on a wooded hill in Ota, associated with the death of Nichiren and approached by a long stepped avenue lined with historic stone lanterns.",
+  "highlights": [
+    "Long stone-step approach lined with lanterns and trees",
+    "Historic halls, pagoda and mausoleum precinct",
+    "Oeshiki festival in October with thousands of lanterns"
+  ],
+  "notes": "The temple grounds are free to enter and open daily; halls and the temple office keep daytime hours. It is about 10 to 12 minutes on foot from Ikegami Station on the Tokyu Ikegami Line, or about 15 minutes from Nishi-Magome Station. Some events, especially the October Oeshiki, draw large crowds; check the official site for details.",
+  "notesJa": "境内は無料で毎日参拝できます。堂宇や寺務所は昼間の対応です。東急池上線池上駅から徒歩約10〜12分、西馬込駅から徒歩約15分です。10月の御会式は特に混雑するため、詳細は公式サイトで確認してください。",
+  "parking": "Paid parking available near the temple; public transport is recommended during festivals.",
+  "parkingJa": "寺院周辺に有料駐車場があります。祭事期間は公共交通機関の利用がおすすめです。",
+  "openingHours": "Grounds open daily; temple halls and office keep daytime hours; check the official site for event schedules.",
+  "openingHoursJa": "境内は毎日参拝可能。堂宇・寺務所は昼間の対応です。行事日程は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://honmonji.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Ikegami Honmonji",
+      "description": "A major Nichiren Buddhist head temple on a wooded hill in Ota, associated with the death of Nichiren and approached by a long stepped avenue lined with historic stone lanterns.",
+      "highlights": [
+        "Long stone-step approach lined with lanterns and trees",
+        "Historic halls, pagoda and mausoleum precinct",
+        "Oeshiki festival in October with thousands of lanterns"
+      ],
+      "notes": "The temple grounds are free to enter and open daily; halls and the temple office keep daytime hours. It is about 10 to 12 minutes on foot from Ikegami Station on the Tokyu Ikegami Line, or about 15 minutes from Nishi-Magome Station. Some events, especially the October Oeshiki, draw large crowds; check the official site for details.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Paid parking available near the temple; public transport is recommended during festivals.",
+      "openingHours": "Grounds open daily; temple halls and office keep daytime hours; check the official site for event schedules."
+    },
+    "ja": {
+      "name": "池上本門寺",
+      "description": "大田区の池上にある日蓮宗の大本山。日蓮が入滅した霊場として知られ、石段と石灯籠の続く参道や歴史ある堂宇が並びます。",
+      "highlights": [
+        "石段と石灯籠が続く長い参道",
+        "歴史ある堂宇や五重塔、霊跡の境内",
+        "10月の御会式で提灯が並ぶ賑わい"
+      ],
+      "notes": "境内は無料で毎日参拝できます。堂宇や寺務所は昼間の対応です。東急池上線池上駅から徒歩約10〜12分、西馬込駅から徒歩約15分です。10月の御会式は特に混雑するため、詳細は公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "寺院周辺に有料駐車場があります。祭事期間は公共交通機関の利用がおすすめです。",
+      "openingHours": "境内は毎日参拝可能。堂宇・寺務所は昼間の対応です。行事日程は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://honmonji.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Ikegami_Honmonji_Soshi-do_%281%29_2024-05-04.jpg/1280px-Ikegami_Honmonji_Soshi-do_%281%29_2024-05-04.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Ikegami_Honmonji_Soshi-do_%281%29_2024-05-04.jpg/1280px-Ikegami_Honmonji_Soshi-do_%281%29_2024-05-04.jpg",
+  "heroImageSubject": {
+    "en": "Ikegami Honmonji",
+    "ja": "池上本門寺"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "Asanagi, CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ikegami_Honmonji_Soshi-do_(1)_2024-05-04.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Ikegami Honmonji; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 50,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Ikegami Honmonji and around its main sights."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 3,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 15% indoor exposure and a medium walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.4,
+    "summer": 7.9,
+    "winter": 8.4,
+    "rain": 7,
+    "food": 7.1,
+    "photography": 9,
+    "relaxation": 8.5,
+    "value": 8.7,
+    "uniqueness": 8.8,
+    "family": 7.8,
+    "historyAndCulture": 7.7,
+    "walkability": 8.6
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.9,
+    "summer": 7.7,
+    "autumn": 8.8,
+    "winter": 8.1
+  },
+  "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for shrine visits; plum and cherry seasons and the New Year period are highlights, and the grounds are open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "The temple grounds are open for free worship; prayers, amulets and seasonal events are optional separate items with no single required admission product.",
+    "sourceUrls": ["https://honmonji.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official access information places Ikegami Honmonji about 10 to 12 minutes on foot from Ikegami Station.",
+    "walkingMinutes": 12,
+    "sourceUrls": ["https://honmonji.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "ota-city",
+    "nearbyDestinationIds": [
+      "haneda-airport-terminal-3-observation-deck",
+      "senzokuike-park",
+      "anamori-inari-shrine",
+      "omori-nori-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-559: added Ikegami Honmonji to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://honmonji.jp/",
+        "title": "Ikegami Honmonji official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E4%B8%8A%E6%9C%AC%E9%96%80%E5%AF%BA",
+        "title": "Japanese Wikipedia: 池上本門寺",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://honmonji.jp/",
+          "title": "Ikegami Honmonji official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E4%B8%8A%E6%9C%AC%E9%96%80%E5%AF%BA",
+          "title": "Japanese Wikipedia: 池上本門寺",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://honmonji.jp/",
+          "title": "Ikegami Honmonji official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E4%B8%8A%E6%9C%AC%E9%96%80%E5%AF%BA",
+          "title": "Japanese Wikipedia: 池上本門寺",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://honmonji.jp/",
+          "title": "Ikegami Honmonji official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://honmonji.jp/",
+          "title": "Ikegami Honmonji official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://honmonji.jp/",
+          "title": "Ikegami Honmonji official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://honmonji.jp/",
+          "title": "Ikegami Honmonji official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E4%B8%8A%E6%9C%AC%E9%96%80%E5%AF%BA",
+          "title": "Japanese Wikipedia: 池上本門寺",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

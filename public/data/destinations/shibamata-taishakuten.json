@@ -1,0 +1,309 @@
+{
+  "id": "shibamata-taishakuten",
+  "name": "Shibamata Taishakuten",
+  "nameJa": "柴又帝釈天",
+  "aliases": ["柴又帝釈天", "Taishakuten Daikyoji", "題経寺"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "temple",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Tokyo:katsushika",
+  "coordinates": {
+    "lat": 35.7584,
+    "lng": 139.8782
+  },
+  "categories": ["Temple", "History", "Culture", "Photography", "Garden"],
+  "tags": [
+    "Shibamata Taishakuten",
+    "柴又帝釈天",
+    "Katsushika City",
+    "葛飾区",
+    "Tokyo",
+    "東京",
+    "Temple",
+    "History",
+    "Culture",
+    "Photography",
+    "Garden"
+  ],
+  "description": "A Nichiren temple in Shibamata with a long approach through the old shopping street, celebrated for its carved wooden reliefs and the tranquil garden and treasure gallery behind the main hall.",
+  "highlights": [
+    "Intricately carved reliefs on the Taishakuten hall",
+    "Shibamata approach lined with traditional shops and sweets",
+    "Garden and carving gallery behind the main hall (separate admission)"
+  ],
+  "notes": "Official temple information lists the gate open 05:00–20:00 and the Taishakuten hall 05:00–17:00 (from 05:00 on weekends and holidays); the garden and carving gallery keep separate daytime hours and charge admission. The grounds are free, and the temple is about 2 minutes on foot from Shibamata Station. Check the official site for garden fees and temporary closures.",
+  "notesJa": "公式情報では開門時間5:00〜20:00、帝釈堂は5:00〜17:00（土日祝は5:00から）と案内されています。庭園・彫刻ギャラリーは別途の昼間拝観で入場料が必要です。境内は無料で、柴又駅から徒歩約2分です。庭園拝観料や臨時休館は公式サイトで確認してください。",
+  "parking": "No temple parking for general visitors; use paid parking around Shibamata.",
+  "parkingJa": "一般参拝者用の駐車場はありません。柴又周辺の有料駐車場をご利用ください。",
+  "openingHours": "Gate 05:00–20:00; Taishakuten hall 05:00–17:00 (weekends and holidays from 05:00); garden and carving gallery have separate daytime hours.",
+  "openingHoursJa": "開門5:00〜20:00、帝釈堂5:00〜17:00（土日祝は5:00から）。庭園・彫刻ギャラリーは別途昼間の拝観時間があります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.taishakuten.com/"
+  },
+  "content": {
+    "en": {
+      "name": "Shibamata Taishakuten",
+      "description": "A Nichiren temple in Shibamata with a long approach through the old shopping street, celebrated for its carved wooden reliefs and the tranquil garden and treasure gallery behind the main hall.",
+      "highlights": [
+        "Intricately carved reliefs on the Taishakuten hall",
+        "Shibamata approach lined with traditional shops and sweets",
+        "Garden and carving gallery behind the main hall (separate admission)"
+      ],
+      "notes": "Official temple information lists the gate open 05:00–20:00 and the Taishakuten hall 05:00–17:00 (from 05:00 on weekends and holidays); the garden and carving gallery keep separate daytime hours and charge admission. The grounds are free, and the temple is about 2 minutes on foot from Shibamata Station. Check the official site for garden fees and temporary closures.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No temple parking for general visitors; use paid parking around Shibamata.",
+      "openingHours": "Gate 05:00–20:00; Taishakuten hall 05:00–17:00 (weekends and holidays from 05:00); garden and carving gallery have separate daytime hours."
+    },
+    "ja": {
+      "name": "柴又帝釈天",
+      "description": "柴又の古い商店街の参道を進んだ先にある日蓮宗の寺院。見事な彫刻が施された帝釈堂と、奥の静かな庭園・彫刻ギャラリーで知られます。",
+      "highlights": [
+        "帝釈堂を飾る見事な木彫りの彫刻",
+        "老舗や和菓子店が並ぶ柴又の参道",
+        "本堂裏の庭園・彫刻ギャラリー（別途拝観料）"
+      ],
+      "notes": "公式情報では開門時間5:00〜20:00、帝釈堂は5:00〜17:00（土日祝は5:00から）と案内されています。庭園・彫刻ギャラリーは別途の昼間拝観で入場料が必要です。境内は無料で、柴又駅から徒歩約2分です。庭園拝観料や臨時休館は公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "一般参拝者用の駐車場はありません。柴又周辺の有料駐車場をご利用ください。",
+      "openingHours": "開門5:00〜20:00、帝釈堂5:00〜17:00（土日祝は5:00から）。庭園・彫刻ギャラリーは別途昼間の拝観時間があります。"
+    }
+  },
+  "officialWebsite": "https://www.taishakuten.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Shibamata_Taishakuten_March_11_2021_various_20_44_16_882000.jpeg/1280px-Shibamata_Taishakuten_March_11_2021_various_20_44_16_882000.jpeg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Shibamata_Taishakuten_March_11_2021_various_20_44_16_882000.jpeg/1280px-Shibamata_Taishakuten_March_11_2021_various_20_44_16_882000.jpeg",
+  "heroImageSubject": {
+    "en": "Shibamata Taishakuten",
+    "ja": "柴又帝釈天"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "attribution": "Nesnad, CC BY 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shibamata_Taishakuten_March_11_2021_various_20_44_16_882000.jpeg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Shibamata Taishakuten; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Shibamata Taishakuten and around its main sights."
+  },
+  "indoorPercent": 20,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 20% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 8.5,
+    "summer": 8.1,
+    "winter": 7.8,
+    "rain": 6.5,
+    "food": 7.2,
+    "photography": 9.2,
+    "relaxation": 8.8,
+    "value": 8.4,
+    "uniqueness": 8.1,
+    "family": 8,
+    "historyAndCulture": 8.3,
+    "walkability": 9.1
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9,
+    "summer": 7.8,
+    "autumn": 8.9,
+    "winter": 7.9
+  },
+  "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for shrine visits; plum and cherry seasons and the New Year period are highlights, and the grounds are open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "The temple grounds are free to visit; the garden and carving gallery are optional paid components with separate admission.",
+    "sourceUrls": ["https://www.taishakuten.com/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Garden and carving gallery",
+        "sourceUrl": "https://www.taishakuten.com/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Shibamata Taishakuten is about 2 minutes on foot from Shibamata Station on the Keisei Kanamachi Line.",
+    "walkingMinutes": 2,
+    "sourceUrls": ["https://www.taishakuten.com/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "katsushika-city",
+    "nearbyDestinationIds": [
+      "mizumoto-park",
+      "tora-san-museum",
+      "yamamoto-tei",
+      "horikiri-irish-garden"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-559: added Shibamata Taishakuten to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.taishakuten.com/",
+        "title": "Shibamata Taishakuten official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9F%B4%E5%8F%88%E5%B8%9D%E9%87%88%E5%A4%A9",
+        "title": "Japanese Wikipedia: 柴又帝釈天",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.taishakuten.com/",
+          "title": "Shibamata Taishakuten official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9F%B4%E5%8F%88%E5%B8%9D%E9%87%88%E5%A4%A9",
+          "title": "Japanese Wikipedia: 柴又帝釈天",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.taishakuten.com/",
+          "title": "Shibamata Taishakuten official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9F%B4%E5%8F%88%E5%B8%9D%E9%87%88%E5%A4%A9",
+          "title": "Japanese Wikipedia: 柴又帝釈天",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.taishakuten.com/",
+          "title": "Shibamata Taishakuten official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.taishakuten.com/",
+          "title": "Shibamata Taishakuten official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.taishakuten.com/",
+          "title": "Shibamata Taishakuten official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.taishakuten.com/",
+          "title": "Shibamata Taishakuten official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9F%B4%E5%8F%88%E5%B8%9D%E9%87%88%E5%A4%A9",
+          "title": "Japanese Wikipedia: 柴又帝釈天",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

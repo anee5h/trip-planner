@@ -1,0 +1,313 @@
+{
+  "id": "asukayama-park",
+  "name": "Asukayama Park",
+  "nameJa": "飛鳥山公園",
+  "aliases": ["飛鳥山公園", "Asukayama Koen"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Tokyo:kita",
+  "coordinates": {
+    "lat": 35.75056,
+    "lng": 139.73889
+  },
+  "categories": ["Park", "History", "Nature", "Family", "Photography"],
+  "tags": [
+    "Asukayama Park",
+    "飛鳥山公園",
+    "Kita City",
+    "北区",
+    "Tokyo",
+    "東京",
+    "Park",
+    "History",
+    "Nature",
+    "Family",
+    "Photography"
+  ],
+  "description": "One of Japan's earliest designated public parks, a wooded hill in Kita famous for its cherry blossoms, with museums, historic buildings and a monorail playground.",
+  "highlights": [
+    "Cherry-blossom avenues and spring picnic lawns",
+    "Historic Shibusawa Eiichi residence buildings and museums",
+    "Free children's monorail and large play equipment"
+  ],
+  "notes": "The park is free to enter and open daily; the three museums on the hill and the historic buildings may have separate hours or admission. It is about 2 minutes on foot from Asukayama Station and about 5 minutes from Oji Station. Check the official Kita City page for museum hours and seasonal notices.",
+  "notesJa": "公園は無料で毎日利用できます。園内の3つの博物館や歴史的建造物は別途の開館時間・料金の場合があります。飛鳥山駅から徒歩約2分、王子駅から徒歩約5分です。博物館の開館時間や季節のお知らせは北区公式ページで確認してください。",
+  "parking": "No dedicated park parking; use nearby paid parking or public transport.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+  "openingHours": "Park open daily; museums and historic buildings keep separate hours.",
+  "openingHoursJa": "公園は毎日開園。博物館や歴史的建造物は別途の開館時間です。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm"
+  },
+  "content": {
+    "en": {
+      "name": "Asukayama Park",
+      "description": "One of Japan's earliest designated public parks, a wooded hill in Kita famous for its cherry blossoms, with museums, historic buildings and a monorail playground.",
+      "highlights": [
+        "Cherry-blossom avenues and spring picnic lawns",
+        "Historic Shibusawa Eiichi residence buildings and museums",
+        "Free children's monorail and large play equipment"
+      ],
+      "notes": "The park is free to enter and open daily; the three museums on the hill and the historic buildings may have separate hours or admission. It is about 2 minutes on foot from Asukayama Station and about 5 minutes from Oji Station. Check the official Kita City page for museum hours and seasonal notices.",
+      "reservation": "No reservation required; this is a free public area.",
+      "parking": "No dedicated park parking; use nearby paid parking or public transport.",
+      "openingHours": "Park open daily; museums and historic buildings keep separate hours."
+    },
+    "ja": {
+      "name": "飛鳥山公園",
+      "description": "明治6年に日本最初の公園のひとつとして指定された北区の公園。桜の名所として知られ、博物館や歴史的建物、モノレール型の遊具もあります。",
+      "highlights": [
+        "桜並木と春の花見広場",
+        "渋沢栄一ゆかりの晩香廬・青淵文庫と博物館群",
+        "無料のモノレール型遊具と大型遊具"
+      ],
+      "notes": "公園は無料で毎日利用できます。園内の3つの博物館や歴史的建造物は別途の開館時間・料金の場合があります。飛鳥山駅から徒歩約2分、王子駅から徒歩約5分です。博物館の開館時間や季節のお知らせは北区公式ページで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+      "openingHours": "公園は毎日開園。博物館や歴史的建造物は別途の開館時間です。"
+    }
+  },
+  "officialWebsite": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Asukayama_Park.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Asukayama_Park.jpg",
+  "heroImageSubject": {
+    "en": "Asukayama Park",
+    "ja": "飛鳥山公園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "↑ＰＯＮ, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asukayama_Park.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Asukayama Park; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Asukayama Park and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 8.4,
+    "summer": 7.7,
+    "winter": 8,
+    "rain": 6.3,
+    "food": 7.5,
+    "photography": 8.6,
+    "relaxation": 8.1,
+    "value": 8.8,
+    "uniqueness": 8.6,
+    "family": 8.1,
+    "historyAndCulture": 7.8,
+    "walkability": 9.1
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.1,
+    "summer": 7.6,
+    "autumn": 8.7,
+    "winter": 7.1
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Kita City presents Asukayama Park as a free public park; nearby museums and some facilities are optional paid components.",
+    "sourceUrls": [
+      "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm"
+    ],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Museums on the hill (separate admission)",
+        "sourceUrl": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Asukayama Park is about 2 minutes on foot from Asukayama Station on the Toden Arakawa Line and about 5 minutes from Oji Station.",
+    "walkingMinutes": 2,
+    "sourceUrls": [
+      "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm"
+    ],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "kita-city",
+    "nearbyDestinationIds": [
+      "kyu-furukawa-gardens",
+      "oji-inari-shrine",
+      "paper-museum",
+      "akabane-ichibangai"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-560: added Asukayama Park to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
+        "title": "Asukayama Park official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%A3%9B%E9%B3%A5%E5%B1%B1%E5%85%AC%E5%9C%92",
+        "title": "Japanese Wikipedia: 飛鳥山公園",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
+          "title": "Asukayama Park official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%A3%9B%E9%B3%A5%E5%B1%B1%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 飛鳥山公園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
+          "title": "Asukayama Park official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%A3%9B%E9%B3%A5%E5%B1%B1%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 飛鳥山公園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
+          "title": "Asukayama Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
+          "title": "Asukayama Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
+          "title": "Asukayama Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm",
+          "title": "Asukayama Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E9%A3%9B%E9%B3%A5%E5%B1%B1%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 飛鳥山公園",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

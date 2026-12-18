@@ -1,0 +1,308 @@
+{
+  "id": "kanda-myojin",
+  "name": "Kanda Myojin",
+  "nameJa": "神田明神（神田神社）",
+  "aliases": [
+    "神田明神（神田神社）",
+    "Kanda Shrine",
+    "Kanda Jinja",
+    "神田明神",
+    "神田神社"
+  ],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "shrine",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Tokyo:chiyoda",
+  "coordinates": {
+    "lat": 35.70202778,
+    "lng": 139.76788889
+  },
+  "categories": ["Shrine", "History", "Culture", "Photography"],
+  "tags": [
+    "Kanda Myojin",
+    "神田明神（神田神社）",
+    "Chiyoda City",
+    "千代田区",
+    "Tokyo",
+    "東京",
+    "Shrine",
+    "History",
+    "Culture",
+    "Photography"
+  ],
+  "description": "A major Shinto shrine near Akihabara and Ochanomizu, guardian of Kanda and 108 surrounding neighborhoods, famed for the Kanda Matsuri festival and modern pop-culture amulets.",
+  "highlights": [
+    "Grand vermilion shrine buildings and Daikoku-sama plaza",
+    "Kanda Matsuri, one of Tokyo's major festivals (May)",
+    "Popular pop-culture and IT safety amulets at the shrine"
+  ],
+  "notes": "The shrine grounds are free to enter and open daily; the shrine office keeps daytime hours, and the on-site museum has separate admission and hours. It is about 5 minutes on foot from Ochanomizu Station, Shin-Ochanomizu Station and Suidobashi Station, and about 7 minutes from Akihabara Station. Check the official site for festival schedules and New Year hours.",
+  "notesJa": "境内は無料で毎日参拝できます。社務所は昼間の対応で、境内の資料館は別途入館料・開館時間があります。御茶ノ水駅・新御茶ノ水駅・水道橋駅から徒歩約5分、秋葉原駅から徒歩約7分です。祭事日程や年末年始の時間は公式サイトで確認してください。",
+  "parking": "Paid parking available on the shrine grounds (limited spaces); public transport is recommended during festivals.",
+  "parkingJa": "境内に有料駐車場があります（台数に限りあり）。祭事期間は公共交通機関の利用がおすすめです。",
+  "openingHours": "Grounds open daily; shrine office and museum keep daytime hours (check the official site for festival and New Year schedules).",
+  "openingHoursJa": "境内は毎日参拝可能。社務所や資料館は昼間の対応です（祭事・年末年始の日程は公式サイトで確認）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.kandamyoujin.or.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Kanda Myojin",
+      "description": "A major Shinto shrine near Akihabara and Ochanomizu, guardian of Kanda and 108 surrounding neighborhoods, famed for the Kanda Matsuri festival and modern pop-culture amulets.",
+      "highlights": [
+        "Grand vermilion shrine buildings and Daikoku-sama plaza",
+        "Kanda Matsuri, one of Tokyo's major festivals (May)",
+        "Popular pop-culture and IT safety amulets at the shrine"
+      ],
+      "notes": "The shrine grounds are free to enter and open daily; the shrine office keeps daytime hours, and the on-site museum has separate admission and hours. It is about 5 minutes on foot from Ochanomizu Station, Shin-Ochanomizu Station and Suidobashi Station, and about 7 minutes from Akihabara Station. Check the official site for festival schedules and New Year hours.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Paid parking available on the shrine grounds (limited spaces); public transport is recommended during festivals.",
+      "openingHours": "Grounds open daily; shrine office and museum keep daytime hours (check the official site for festival and New Year schedules)."
+    },
+    "ja": {
+      "name": "神田明神（神田神社）",
+      "description": "秋葉原・御茶ノ水に近い歴史ある神社。神田の総氏神として108の町会を氏子に持ち、神田祭や話題の授与品・御守でも知られています。",
+      "highlights": [
+        "朱色の社殿と大国様の像",
+        "東京の代表的祭礼「神田祭」（5月）",
+        "IT情報安全守護や話題の授与品・御守"
+      ],
+      "notes": "境内は無料で毎日参拝できます。社務所は昼間の対応で、境内の資料館は別途入館料・開館時間があります。御茶ノ水駅・新御茶ノ水駅・水道橋駅から徒歩約5分、秋葉原駅から徒歩約7分です。祭事日程や年末年始の時間は公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "境内に有料駐車場があります（台数に限りあり）。祭事期間は公共交通機関の利用がおすすめです。",
+      "openingHours": "境内は毎日参拝可能。社務所や資料館は昼間の対応です（祭事・年末年始の日程は公式サイトで確認）。"
+    }
+  },
+  "officialWebsite": "https://www.kandamyoujin.or.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Kanda-Myojin_2012.JPG/1280px-Kanda-Myojin_2012.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Kanda-Myojin_2012.JPG/1280px-Kanda-Myojin_2012.JPG",
+  "heroImageSubject": {
+    "en": "Kanda Myojin",
+    "ja": "神田明神（神田神社）"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Kakidai, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanda-Myojin_2012.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Kanda Myojin; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Kanda Myojin and around its main sights."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 10% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.5,
+    "summer": 7.8,
+    "winter": 7.9,
+    "rain": 6.6,
+    "food": 7.4,
+    "photography": 8.7,
+    "relaxation": 8.2,
+    "value": 8.4,
+    "uniqueness": 8.1,
+    "family": 8,
+    "historyAndCulture": 7.7,
+    "walkability": 8.9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.9,
+    "summer": 7.8,
+    "autumn": 8.7,
+    "winter": 7.9
+  },
+  "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for shrine visits; plum and cherry seasons and the New Year period are highlights, and the grounds are open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Shrine worship is free; prayers, amulets, the museum and seasonal events are optional separate items with no single required admission product.",
+    "sourceUrls": ["https://www.kandamyoujin.or.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Shrine access information places Kanda Myojin about 5 minutes on foot from Ochanomizu, Shin-Ochanomizu and Suidobashi stations.",
+    "walkingMinutes": 5,
+    "sourceUrls": ["https://www.kandamyoujin.or.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "chiyoda-city",
+    "nearbyDestinationIds": [
+      "akihabara-chiyoda",
+      "edo-castle-tokyo",
+      "imperial-palace-chiyoda",
+      "tokyo-station-chiyoda"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-561: added Kanda Myojin to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.kandamyoujin.or.jp/",
+        "title": "Kanda Myojin official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%94%B0%E6%98%8E%E7%A5%9E",
+        "title": "Japanese Wikipedia: 神田明神",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.kandamyoujin.or.jp/",
+          "title": "Kanda Myojin official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%94%B0%E6%98%8E%E7%A5%9E",
+          "title": "Japanese Wikipedia: 神田明神",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.kandamyoujin.or.jp/",
+          "title": "Kanda Myojin official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%94%B0%E6%98%8E%E7%A5%9E",
+          "title": "Japanese Wikipedia: 神田明神",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.kandamyoujin.or.jp/",
+          "title": "Kanda Myojin official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.kandamyoujin.or.jp/",
+          "title": "Kanda Myojin official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.kandamyoujin.or.jp/",
+          "title": "Kanda Myojin official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.kandamyoujin.or.jp/",
+          "title": "Kanda Myojin official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%94%B0%E6%98%8E%E7%A5%9E",
+          "title": "Japanese Wikipedia: 神田明神",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

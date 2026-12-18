@@ -1,0 +1,304 @@
+{
+  "id": "tetsugakudo-park",
+  "name": "Tetsugakudo Park",
+  "nameJa": "哲学堂公園",
+  "aliases": ["哲学堂公園", "Philosophy Hall Park"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:nakano",
+  "coordinates": {
+    "lat": 35.72222222,
+    "lng": 139.67416667
+  },
+  "categories": ["Park", "History", "Culture", "Nature", "Walking"],
+  "tags": [
+    "Tetsugakudo Park",
+    "哲学堂公園",
+    "Nakano City",
+    "中野区",
+    "Tokyo",
+    "東京",
+    "Park",
+    "History",
+    "Culture",
+    "Nature",
+    "Walking"
+  ],
+  "description": "A ward park in Nakano created around the philosophical hall founded by Inoue Enryo, with quiet wooded paths and distinctive temple-like buildings designated a national Place of Scenic Beauty.",
+  "highlights": [
+    "Philosophy Hall and historical park buildings",
+    "Wooded walking paths and seasonal greenery",
+    "A calm escape in northern Nakano"
+  ],
+  "notes": "The park is free to enter and open daily during park hours; some facilities may have separate schedules. It is about 10 minutes on foot from Ochiai-minami-nagasaki Station and about 13 minutes from Araiyakushi-mae Station. Check the official site for event days and facility closures.",
+  "notesJa": "公園は無料で、開園時間内に毎日利用できます。一部施設は別スケジュールの場合があります。落合南長崎駅から徒歩約10分、新井薬師前駅から徒歩約13分です。イベントや施設休止は公式サイトで確認してください。",
+  "parking": "No dedicated visitor parking listed; use nearby paid parking.",
+  "parkingJa": "専用駐車場の案内はありません。周辺の有料駐車場をご利用ください。",
+  "openingHours": "Park open daily; check the official site for current opening hours and facility closures.",
+  "openingHoursJa": "公園は毎日開園。最新の開園時間や施設休止は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.tetsugakudo.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Tetsugakudo Park",
+      "description": "A ward park in Nakano created around the philosophical hall founded by Inoue Enryo, with quiet wooded paths and distinctive temple-like buildings designated a national Place of Scenic Beauty.",
+      "highlights": [
+        "Philosophy Hall and historical park buildings",
+        "Wooded walking paths and seasonal greenery",
+        "A calm escape in northern Nakano"
+      ],
+      "notes": "The park is free to enter and open daily during park hours; some facilities may have separate schedules. It is about 10 minutes on foot from Ochiai-minami-nagasaki Station and about 13 minutes from Araiyakushi-mae Station. Check the official site for event days and facility closures.",
+      "reservation": "No reservation required; this is a free public area.",
+      "parking": "No dedicated visitor parking listed; use nearby paid parking.",
+      "openingHours": "Park open daily; check the official site for current opening hours and facility closures."
+    },
+    "ja": {
+      "name": "哲学堂公園",
+      "description": "井上円了が創設した哲学館に由来する中野区立公園。木々に囲まれた園路と独特の建築群があり、国の名勝に指定されています。",
+      "highlights": [
+        "哲学堂をはじめとする歴史的建造物",
+        "緑豊かな散策路と季節の自然",
+        "中野区北部の落ち着いた憩いの場"
+      ],
+      "notes": "公園は無料で、開園時間内に毎日利用できます。一部施設は別スケジュールの場合があります。落合南長崎駅から徒歩約10分、新井薬師前駅から徒歩約13分です。イベントや施設休止は公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場の案内はありません。周辺の有料駐車場をご利用ください。",
+      "openingHours": "公園は毎日開園。最新の開園時間や施設休止は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.tetsugakudo.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Tetsugakudoukouen_Shiseidou.jpg/1280px-Tetsugakudoukouen_Shiseidou.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Tetsugakudoukouen_Shiseidou.jpg/1280px-Tetsugakudoukouen_Shiseidou.jpg",
+  "heroImageSubject": {
+    "en": "Tetsugakudo Park",
+    "ja": "哲学堂公園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 2.5",
+    "attribution": "No machine-readable author provided. Suisui assumed (based on copyright claims)., CC BY-SA 2.5, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tetsugakudoukouen_Shiseidou.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Tetsugakudo Park; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Tetsugakudo Park and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.6,
+    "couple": 7.9,
+    "summer": 8.1,
+    "winter": 8,
+    "rain": 6.6,
+    "food": 6.8,
+    "photography": 8.9,
+    "relaxation": 8.1,
+    "value": 9,
+    "uniqueness": 8.8,
+    "family": 8,
+    "historyAndCulture": 8,
+    "walkability": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.2,
+    "summer": 7.6,
+    "autumn": 8.9,
+    "winter": 7.1
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_free",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "scope": "general_entry",
+    "basis": "Nakano City presents Tetsugakudo Park as a free public park with no admission fee.",
+    "sourceUrls": ["https://www.tetsugakudo.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official access guidance places the park about 10 minutes on foot from Ochiai-minami-nagasaki Station.",
+    "walkingMinutes": 10,
+    "sourceUrls": ["https://www.tetsugakudo.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "nakano-city",
+    "nearbyDestinationIds": [
+      "nakano-broadway",
+      "araiyakushi-baishoin",
+      "nakano-sun-mall",
+      "nakano-shiki-no-mori-park"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-558: added Tetsugakudo Park to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.tetsugakudo.jp/",
+        "title": "Tetsugakudo Park official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%93%B2%E5%AD%A6%E5%A0%82%E5%85%AC%E5%9C%92",
+        "title": "Japanese Wikipedia: 哲学堂公園",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.tetsugakudo.jp/",
+          "title": "Tetsugakudo Park official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%93%B2%E5%AD%A6%E5%A0%82%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 哲学堂公園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.tetsugakudo.jp/",
+          "title": "Tetsugakudo Park official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%93%B2%E5%AD%A6%E5%A0%82%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 哲学堂公園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.tetsugakudo.jp/",
+          "title": "Tetsugakudo Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.tetsugakudo.jp/",
+          "title": "Tetsugakudo Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.tetsugakudo.jp/",
+          "title": "Tetsugakudo Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.tetsugakudo.jp/",
+          "title": "Tetsugakudo Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%93%B2%E5%AD%A6%E5%A0%82%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 哲学堂公園",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

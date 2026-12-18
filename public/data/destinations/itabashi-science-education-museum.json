@@ -1,0 +1,338 @@
+{
+  "id": "itabashi-science-education-museum",
+  "name": "Itabashi Science and Education Museum",
+  "nameJa": "板橋区立教育科学館",
+  "aliases": ["板橋区立教育科学館", "Itabashi Kyoritsu Kyoiku Kagakukan"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:itabashi",
+  "coordinates": {
+    "lat": 35.76340556,
+    "lng": 139.67957222
+  },
+  "categories": ["Science", "Family", "Indoor", "Education"],
+  "tags": [
+    "Itabashi Science and Education Museum",
+    "板橋区立教育科学館",
+    "Itabashi City",
+    "板橋区",
+    "Tokyo",
+    "東京",
+    "Science",
+    "Family",
+    "Indoor",
+    "Education"
+  ],
+  "description": "A hands-on science center in Itabashi with experiments on electricity, sound, light and space, plus a planetarium and seasonal programming for families and school groups.",
+  "highlights": [
+    "Interactive science exhibits and experiment corners",
+    "Planetarium programs with live commentary",
+    "Weekend workshops and family events (some booked in advance)"
+  ],
+  "notes": "Official museum information lists opening 09:00–16:30 (until 17:00 during Itabashi public elementary and junior high school summer holidays), closed Mondays (next weekday if Monday is a holiday) and December 29–January 3. General admission is free; some planetarium programs and workshops may require fees or reservations. It is about 4 minutes on foot from Tokiwadai Station.",
+  "notesJa": "公式情報では開館時間9:00〜16:30（板橋区立小中学校の夏休み期間は17:00まで）、休館日は月曜（祝日の場合は翌平日）と12月29日〜1月3日です。入館無料で、プラネタリウムやワークショップの一部は有料・予約制の場合があります。ときわ台駅から徒歩約4分です。",
+  "parking": "No dedicated parking; use nearby paid parking or public transport.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+  "openingHours": "09:00–16:30 (until 17:00 during Itabashi public elementary and junior high school summer holidays); closed Mondays (next weekday if a holiday) and December 29–January 3.",
+  "openingHoursJa": "9:00〜16:30（板橋区立小中学校の夏休み期間は17:00まで）。月曜休館（祝日の場合は翌平日）、12月29日〜1月3日休館。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.itbs-sem.jp/guide/halltime-free/"
+  },
+  "content": {
+    "en": {
+      "name": "Itabashi Science and Education Museum",
+      "description": "A hands-on science center in Itabashi with experiments on electricity, sound, light and space, plus a planetarium and seasonal programming for families and school groups.",
+      "highlights": [
+        "Interactive science exhibits and experiment corners",
+        "Planetarium programs with live commentary",
+        "Weekend workshops and family events (some booked in advance)"
+      ],
+      "notes": "Official museum information lists opening 09:00–16:30 (until 17:00 during Itabashi public elementary and junior high school summer holidays), closed Mondays (next weekday if Monday is a holiday) and December 29–January 3. General admission is free; some planetarium programs and workshops may require fees or reservations. It is about 4 minutes on foot from Tokiwadai Station.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated parking; use nearby paid parking or public transport.",
+      "openingHours": "09:00–16:30 (until 17:00 during Itabashi public elementary and junior high school summer holidays); closed Mondays (next weekday if a holiday) and December 29–January 3."
+    },
+    "ja": {
+      "name": "板橋区立教育科学館",
+      "description": "板橋区の常盤台にある体験型の科学館。電気・音・光・宇宙などの実験展示に加え、プラネタリウムや家族向けのワークショップを開催しています。",
+      "highlights": [
+        "体験しながら学べる科学展示と実験コーナー",
+        "生解説付きのプラネタリウム",
+        "週末のワークショップや親子向けイベント（事前申込制あり）"
+      ],
+      "notes": "公式情報では開館時間9:00〜16:30（板橋区立小中学校の夏休み期間は17:00まで）、休館日は月曜（祝日の場合は翌平日）と12月29日〜1月3日です。入館無料で、プラネタリウムやワークショップの一部は有料・予約制の場合があります。ときわ台駅から徒歩約4分です。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+      "openingHours": "9:00〜16:30（板橋区立小中学校の夏休み期間は17:00まで）。月曜休館（祝日の場合は翌平日）、12月29日〜1月3日休館。"
+    }
+  },
+  "officialWebsite": "https://www.itbs-sem.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Itabashi_Science_and_Education_Hall.JPG/1280px-Itabashi_Science_and_Education_Hall.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Itabashi_Science_and_Education_Hall.JPG/1280px-Itabashi_Science_and_Education_Hall.JPG",
+  "heroImageSubject": {
+    "en": "Itabashi Science and Education Museum",
+    "ja": "板橋区立教育科学館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "attribution": "あばさー (Abasaa), Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Itabashi_Science_and_Education_Hall.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Itabashi Science and Education Museum; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Itabashi Science and Education Museum and around its main sights."
+  },
+  "indoorPercent": 95,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 8,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 95% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 8.3,
+    "summer": 7.7,
+    "winter": 8,
+    "rain": 8.5,
+    "food": 6.8,
+    "photography": 8.9,
+    "relaxation": 8.2,
+    "value": 8.4,
+    "uniqueness": 8.4,
+    "family": 7.8,
+    "historyAndCulture": 8.5,
+    "walkability": 9.2
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.7,
+    "summer": 8.5,
+    "autumn": 8.6,
+    "winter": 8.2
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official museum page lists general admission as free; some planetarium programs and workshops are optional paid components.",
+    "sourceUrls": [
+      "https://www.itbs-sem.jp/",
+      "https://www.itbs-sem.jp/guide/halltime-free/"
+    ],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Some planetarium programs and workshops",
+        "sourceUrl": "https://www.itbs-sem.jp/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official access page places the science museum about 4 minutes on foot from Tokiwadai Station.",
+    "walkingMinutes": 4,
+    "sourceUrls": [
+      "https://www.itbs-sem.jp/",
+      "https://www.itbs-sem.jp/guide/halltime-free/"
+    ],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "itabashi-city",
+    "nearbyDestinationIds": [
+      "tokyo-daibutsu-jorenji",
+      "akatsuka-botanical-garden",
+      "itabashi-art-museum",
+      "itabashi-tropical-environment-greenhouse-dome"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-560: added Itabashi Science and Education Museum to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.itbs-sem.jp/",
+        "title": "Itabashi Science and Education Museum official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "official",
+        "url": "https://www.itbs-sem.jp/guide/halltime-free/",
+        "title": "Itabashi Science and Education Museum: visitor hours and access",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E6%95%99%E8%82%B2%E7%A7%91%E5%AD%A6%E9%A4%A8",
+        "title": "Japanese Wikipedia: 板橋区立教育科学館",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.itbs-sem.jp/",
+          "title": "Itabashi Science and Education Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E6%95%99%E8%82%B2%E7%A7%91%E5%AD%A6%E9%A4%A8",
+          "title": "Japanese Wikipedia: 板橋区立教育科学館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.itbs-sem.jp/",
+          "title": "Itabashi Science and Education Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E6%95%99%E8%82%B2%E7%A7%91%E5%AD%A6%E9%A4%A8",
+          "title": "Japanese Wikipedia: 板橋区立教育科学館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.itbs-sem.jp/",
+          "title": "Itabashi Science and Education Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "official",
+          "url": "https://www.itbs-sem.jp/guide/halltime-free/",
+          "title": "Itabashi Science and Education Museum: visitor hours and access",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.itbs-sem.jp/guide/halltime-free/",
+          "title": "Itabashi Science and Education Museum: visitor hours and access",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.itbs-sem.jp/",
+          "title": "Itabashi Science and Education Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "official",
+          "url": "https://www.itbs-sem.jp/guide/halltime-free/",
+          "title": "Itabashi Science and Education Museum: visitor hours and access",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.itbs-sem.jp/",
+          "title": "Itabashi Science and Education Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "official",
+          "url": "https://www.itbs-sem.jp/guide/halltime-free/",
+          "title": "Itabashi Science and Education Museum: visitor hours and access",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E6%95%99%E8%82%B2%E7%A7%91%E5%AD%A6%E9%A4%A8",
+          "title": "Japanese Wikipedia: 板橋区立教育科学館",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

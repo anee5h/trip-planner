@@ -37,7 +37,6 @@
     "lat": 35.6267,
     "lng": 139.7758
   },
-  "areaId": "odaiba",
   "comfort": {
     "heatTolerance": 9.3,
     "rainFriendly": 9,
@@ -62,7 +61,7 @@
   },
   "collections": [],
   "relationships": {
-    "parentDestinationId": "koto-city"
+    "parentDestinationId": "minato-city"
   },
   "bestSeason": "All Year (indoor)",
   "weatherDependence": "moderate",
@@ -82,13 +81,19 @@
         "url": "https://tokyo-joypolis.com/",
         "title": "Joypolis Odaiba official website",
         "accessedAt": "2026-08-02"
+      },
+      {
+        "type": "official",
+        "url": "https://tokyo-joypolis.com/language/english/index.html",
+        "title": "Tokyo Joypolis address",
+        "accessedAt": "2026-12-18"
       }
     ],
     "freshness": "current",
-    "checkedAt": "2026-08-02",
-    "reviewedAt": "2026-08-02",
-    "reviewedBy": "Meguruto Editorial Reviewer",
-    "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
+    "checkedAt": "2026-12-18",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "changeSummary": "KAI-558–561: verified Joypolis Odaiba address is in Minato City and linked it directly to Minato City ward instead of Koto City.",
     "fieldSources": {
       "season": [
         {
@@ -144,7 +149,7 @@
   "parkingJa": "周辺の有料駐車場または公共駐車場をご利用いただけます。",
   "openingHours": "09:00 - 17:00",
   "openingHoursJa": "09:00 - 17:00",
-  "municipalityId": "Tokyo:koto",
+  "municipalityId": "Tokyo:minato",
   "seasonMetadata": {
     "method": "model",
     "modelVersion": "season-model-v1",
@@ -187,5 +192,6 @@
     "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",
     "kind": "unavailable",
     "reason": "other"
-  }
+  },
+  "role": "poi"
 }

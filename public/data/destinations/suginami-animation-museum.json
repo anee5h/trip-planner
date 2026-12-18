@@ -1,0 +1,307 @@
+{
+  "id": "suginami-animation-museum",
+  "name": "Suginami Animation Museum",
+  "nameJa": "杉並アニメーションミュージアム",
+  "aliases": [
+    "杉並アニメーションミュージアム",
+    "Tokyo Kogei University Suginami Animation Museum"
+  ],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:suginami",
+  "coordinates": {
+    "lat": 35.71044444,
+    "lng": 139.60777778
+  },
+  "categories": ["Museum", "Anime", "Culture", "Family", "Indoor"],
+  "tags": [
+    "Suginami Animation Museum",
+    "杉並アニメーションミュージアム",
+    "Suginami City",
+    "杉並区",
+    "Tokyo",
+    "東京",
+    "Museum",
+    "Anime",
+    "Culture",
+    "Family",
+    "Indoor"
+  ],
+  "description": "A municipal animation museum in Suginami Kaikan tracing the history and production of Japanese animation with exhibits, a theatre, workshops and a library.",
+  "highlights": [
+    "Displays on the history of Japanese animation and production techniques",
+    "Screening theatre and changing exhibition corner",
+    "Hands-on workshops and a reference library for animation fans"
+  ],
+  "notes": "Official museum information lists opening 10:00–18:00 (last entry 17:30), closed Mondays (open if Monday is a holiday, then closed the next weekday) and December 28–January 4. Admission is free. It is about 10 minutes on foot from Ogikubo Station. Check the official site for workshop bookings and exhibition-change closures.",
+  "notesJa": "公式情報では開館時間10:00〜18:00（最終入館17:30）、休館日は月曜（祝日の場合は開館し翌平日休館）と12月28日〜1月4日、入館無料です。荻窪駅から徒歩約10分です。ワークショップの申込や展示替え休館は公式サイトで確認してください。",
+  "parking": "No dedicated parking; use nearby paid parking or public transport.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+  "openingHours": "10:00–18:00 (last entry 17:30); closed Mondays (open if a holiday, then closed next weekday) and December 28–January 4.",
+  "openingHoursJa": "10:00〜18:00（最終入館17:30）。月曜休館（祝日の場合は開館し翌平日休館）、12月28日〜1月4日休館。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://sam.or.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Suginami Animation Museum",
+      "description": "A municipal animation museum in Suginami Kaikan tracing the history and production of Japanese animation with exhibits, a theatre, workshops and a library.",
+      "highlights": [
+        "Displays on the history of Japanese animation and production techniques",
+        "Screening theatre and changing exhibition corner",
+        "Hands-on workshops and a reference library for animation fans"
+      ],
+      "notes": "Official museum information lists opening 10:00–18:00 (last entry 17:30), closed Mondays (open if Monday is a holiday, then closed the next weekday) and December 28–January 4. Admission is free. It is about 10 minutes on foot from Ogikubo Station. Check the official site for workshop bookings and exhibition-change closures.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated parking; use nearby paid parking or public transport.",
+      "openingHours": "10:00–18:00 (last entry 17:30); closed Mondays (open if a holiday, then closed next weekday) and December 28–January 4."
+    },
+    "ja": {
+      "name": "杉並アニメーションミュージアム",
+      "description": "杉並会館内にあるアニメの総合博物館。日本のアニメーションの歴史や制作過程を展示し、シアターやワークショップ、図書コーナーを備えています。",
+      "highlights": [
+        "日本アニメの歴史と制作技法を紹介する展示",
+        "上映シアターと企画展示コーナー",
+        "体験ワークショップとアニメの図書コーナー"
+      ],
+      "notes": "公式情報では開館時間10:00〜18:00（最終入館17:30）、休館日は月曜（祝日の場合は開館し翌平日休館）と12月28日〜1月4日、入館無料です。荻窪駅から徒歩約10分です。ワークショップの申込や展示替え休館は公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+      "openingHours": "10:00〜18:00（最終入館17:30）。月曜休館（祝日の場合は開館し翌平日休館）、12月28日〜1月4日休館。"
+    }
+  },
+  "officialWebsite": "https://sam.or.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Suginami_Kaikan_2024-08-26.jpg/1280px-Suginami_Kaikan_2024-08-26.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Suginami_Kaikan_2024-08-26.jpg/1280px-Suginami_Kaikan_2024-08-26.jpg",
+  "heroImageSubject": {
+    "en": "Suginami Animation Museum",
+    "ja": "杉並アニメーションミュージアム"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "Asanagi, CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suginami_Kaikan_2024-08-26.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Suginami Animation Museum; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 35,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Suginami Animation Museum and around its main sights."
+  },
+  "indoorPercent": 95,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 95% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.4,
+    "couple": 8,
+    "summer": 7.6,
+    "winter": 8.3,
+    "rain": 8.9,
+    "food": 7.5,
+    "photography": 9,
+    "relaxation": 8.3,
+    "value": 8.7,
+    "uniqueness": 8.8,
+    "family": 7.9,
+    "historyAndCulture": 8.4,
+    "walkability": 8.7
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.6,
+    "summer": 8.3,
+    "autumn": 8.6,
+    "winter": 8.4
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_free",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "scope": "general_entry",
+    "basis": "Official museum information lists admission as free (入館無料). Free admission (FREE_ENTRY) for general entry.",
+    "sourceUrls": ["https://sam.or.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Museum access information places the museum about 10 minutes on foot from Ogikubo Station.",
+    "walkingMinutes": 10,
+    "sourceUrls": ["https://sam.or.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "suginami-city",
+    "nearbyDestinationIds": [
+      "otaguro-park",
+      "koenji-pal-shopping-street",
+      "zenpukuji-park",
+      "asagaya-pearl-center"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-561: added Suginami Animation Museum to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://sam.or.jp/",
+        "title": "Suginami Animation Museum official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%89%E4%B8%A6%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+        "title": "Japanese Wikipedia: 杉並アニメーションミュージアム",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://sam.or.jp/",
+          "title": "Suginami Animation Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%89%E4%B8%A6%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+          "title": "Japanese Wikipedia: 杉並アニメーションミュージアム",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://sam.or.jp/",
+          "title": "Suginami Animation Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%89%E4%B8%A6%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+          "title": "Japanese Wikipedia: 杉並アニメーションミュージアム",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://sam.or.jp/",
+          "title": "Suginami Animation Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://sam.or.jp/",
+          "title": "Suginami Animation Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://sam.or.jp/",
+          "title": "Suginami Animation Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://sam.or.jp/",
+          "title": "Suginami Animation Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%89%E4%B8%A6%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+          "title": "Japanese Wikipedia: 杉並アニメーションミュージアム",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

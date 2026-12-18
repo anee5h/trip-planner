@@ -107,7 +107,7 @@ describe("KAI-528 Mie catalogue additions and existing-ID repairs", () => {
     expect(
       new Set(destinations.map((destination) => destination.id)).size,
     ).toBe(destinations.length);
-    expect(destinations).toHaveLength(1230);
+    expect(destinations).toHaveLength(1299);
     for (const id of NEW_IDS) {
       expect(
         destinations.filter((destination) => destination.id === id),
@@ -230,7 +230,7 @@ describe("KAI-528 Mie catalogue additions and existing-ID repairs", () => {
       "muro-akame-aoyama",
     );
     expect(
-      destinations.filter((destination) => /akame/i.test(destination.id)),
+      destinations.filter((destination) => /(^|-)akame/i.test(destination.id)),
     ).toHaveLength(2);
 
     expect(record("iga-ueno-castle").role).toBe("standalone");

@@ -1,0 +1,302 @@
+{
+  "id": "nishiarai-daishi",
+  "name": "Nishiarai Daishi",
+  "nameJa": "西新井大師（總持寺）",
+  "aliases": ["西新井大師（總持寺）", "Soji-ji", "總持寺", "西新井大師"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "temple",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Tokyo:adachi",
+  "coordinates": {
+    "lat": 35.78013889,
+    "lng": 139.78
+  },
+  "categories": ["Temple", "History", "Culture", "Photography"],
+  "tags": [
+    "Nishiarai Daishi",
+    "西新井大師（總持寺）",
+    "Adachi City",
+    "足立区",
+    "Tokyo",
+    "東京",
+    "Temple",
+    "History",
+    "Culture",
+    "Photography"
+  ],
+  "description": "A major Shingon temple in Adachi widely known as Nishiarai Daishi, famous for its plum blossoms, Daruma market and monthly fair days at the end of the formal approach.",
+  "highlights": [
+    "Historic temple halls and pagoda precinct",
+    "Plum blossom garden in late winter and early spring",
+    "Daruma dolls and lively fair days on the 21st of each month"
+  ],
+  "notes": "The temple grounds are free to enter and open daily; the main hall and temple office keep daytime hours. It is about 10 minutes on foot from Nishi-Arai Station or a short bus ride to the Nishi-Arai-Daishi stop. Check the official site for fair dates and seasonal events.",
+  "notesJa": "境内は無料で毎日参拝できます。本堂や寺務所は昼間の対応です。西新井駅から徒歩約10分、または「西新井大師」バス停から徒歩すぐです。縁日や季節の行事は公式サイトで確認してください。",
+  "parking": "Paid parking available near the temple; the area is busy on fair days.",
+  "parkingJa": "寺院周辺に有料駐車場があります。縁日は混雑します。",
+  "openingHours": "Grounds open daily; main hall and temple office daytime hours (check the official site for events).",
+  "openingHoursJa": "境内は毎日参拝可能。本堂・寺務所は昼間の対応です（行事は公式サイトで確認）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.nishiaraidaishi.or.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Nishiarai Daishi",
+      "description": "A major Shingon temple in Adachi widely known as Nishiarai Daishi, famous for its plum blossoms, Daruma market and monthly fair days at the end of the formal approach.",
+      "highlights": [
+        "Historic temple halls and pagoda precinct",
+        "Plum blossom garden in late winter and early spring",
+        "Daruma dolls and lively fair days on the 21st of each month"
+      ],
+      "notes": "The temple grounds are free to enter and open daily; the main hall and temple office keep daytime hours. It is about 10 minutes on foot from Nishi-Arai Station or a short bus ride to the Nishi-Arai-Daishi stop. Check the official site for fair dates and seasonal events.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Paid parking available near the temple; the area is busy on fair days.",
+      "openingHours": "Grounds open daily; main hall and temple office daytime hours (check the official site for events)."
+    },
+    "ja": {
+      "name": "西新井大師（總持寺）",
+      "description": "足立区を代表する真言宗の大本山。「西新井大師」の名で親しまれ、梅の名所やだるま市、毎月の縁日で多くの参拝者が訪れます。",
+      "highlights": [
+        "歴史ある堂宇と境内の見どころ",
+        "晩冬から早春の梅の花",
+        "だるまや縁日でにぎわう毎月21日の縁日"
+      ],
+      "notes": "境内は無料で毎日参拝できます。本堂や寺務所は昼間の対応です。西新井駅から徒歩約10分、または「西新井大師」バス停から徒歩すぐです。縁日や季節の行事は公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "寺院周辺に有料駐車場があります。縁日は混雑します。",
+      "openingHours": "境内は毎日参拝可能。本堂・寺務所は昼間の対応です（行事は公式サイトで確認）。"
+    }
+  },
+  "officialWebsite": "https://www.nishiaraidaishi.or.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Nishiarai_Daishi.jpg/1280px-Nishiarai_Daishi.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Nishiarai_Daishi.jpg/1280px-Nishiarai_Daishi.jpg",
+  "heroImageSubject": {
+    "en": "Nishiarai Daishi",
+    "ja": "西新井大師（總持寺）"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Fred Cherrygarden, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nishiarai_Daishi.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Nishiarai Daishi; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Nishiarai Daishi and around its main sights."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 15% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.6,
+    "couple": 8.6,
+    "summer": 7.8,
+    "winter": 7.9,
+    "rain": 6.9,
+    "food": 7.4,
+    "photography": 8.6,
+    "relaxation": 8.3,
+    "value": 8.7,
+    "uniqueness": 8.4,
+    "family": 7.8,
+    "historyAndCulture": 8.3,
+    "walkability": 8.9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.9,
+    "summer": 7.9,
+    "autumn": 8.7,
+    "winter": 7.9
+  },
+  "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for shrine visits; plum and cherry seasons and the New Year period are highlights, and the grounds are open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "The temple grounds are open for free worship; prayers, amulets and seasonal fair purchases are optional separate items with no single required admission product.",
+    "sourceUrls": ["https://www.nishiaraidaishi.or.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Temple access information places Nishiarai Daishi about 10 minutes on foot from Nishi-Arai Station, with local bus service to the temple stop.",
+    "walkingMinutes": 10,
+    "sourceUrls": ["https://www.nishiaraidaishi.or.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "adachi-city",
+    "nearbyDestinationIds": [
+      "toneri-park",
+      "adachi-park-of-living-things",
+      "galaxcity",
+      "senju-shrine"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-560: added Nishiarai Daishi to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.nishiaraidaishi.or.jp/",
+        "title": "Nishiarai Daishi official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%B8%BD%E6%8C%81%E5%AF%BA_(%E8%B6%B3%E7%AB%8B%E5%8C%BA)",
+        "title": "Japanese Wikipedia: 總持寺 (足立区)",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.nishiaraidaishi.or.jp/",
+          "title": "Nishiarai Daishi official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%B8%BD%E6%8C%81%E5%AF%BA_(%E8%B6%B3%E7%AB%8B%E5%8C%BA)",
+          "title": "Japanese Wikipedia: 總持寺 (足立区)",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.nishiaraidaishi.or.jp/",
+          "title": "Nishiarai Daishi official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%B8%BD%E6%8C%81%E5%AF%BA_(%E8%B6%B3%E7%AB%8B%E5%8C%BA)",
+          "title": "Japanese Wikipedia: 總持寺 (足立区)",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.nishiaraidaishi.or.jp/",
+          "title": "Nishiarai Daishi official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.nishiaraidaishi.or.jp/",
+          "title": "Nishiarai Daishi official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.nishiaraidaishi.or.jp/",
+          "title": "Nishiarai Daishi official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.nishiaraidaishi.or.jp/",
+          "title": "Nishiarai Daishi official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%B8%BD%E6%8C%81%E5%AF%BA_(%E8%B6%B3%E7%AB%8B%E5%8C%BA)",
+          "title": "Japanese Wikipedia: 總持寺 (足立区)",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "id": "toei-animation-museum",
+  "name": "Toei Animation Museum",
+  "nameJa": "東映アニメーションミュージアム",
+  "aliases": ["東映アニメーションミュージアム", "Toei Animation Gallery"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:nerima",
+  "coordinates": {
+    "lat": 35.75202778,
+    "lng": 139.59466667
+  },
+  "categories": ["Museum", "Anime", "Culture", "Family", "Indoor"],
+  "tags": [
+    "Toei Animation Museum",
+    "東映アニメーションミュージアム",
+    "Nerima City",
+    "練馬区",
+    "Tokyo",
+    "東京",
+    "Museum",
+    "Anime",
+    "Culture",
+    "Family",
+    "Indoor"
+  ],
+  "description": "A compact animation museum at the Toei Animation Oizumi Studio, with displays on classic Toei anime series, original materials and a small shop.",
+  "highlights": [
+    "Exhibits on classic Toei Animation works and characters",
+    "Original animation materials and studio history displays",
+    "Free admission; small museum shop for character goods"
+  ],
+  "notes": "Official museum information lists opening 11:00–16:00 (last entry 15:30), closed Wednesdays and other irregular days listed on the opening calendar; admission is free. School groups of seven or more may need advance booking, and photography is restricted in some areas. It is about 5 minutes on foot from Oizumi-Gakuen Station. Always check the opening calendar before visiting.",
+  "notesJa": "公式情報では開館時間11:00〜16:00（最終入館15:30）、休館日は水曜日および開館カレンダーに記載の不定休で、入館料は無料です。7名以上の学校関係者は事前予約制の場合があり、一部エリアは撮影禁止です。大泉学園駅から徒歩約5分です。来館前に必ず開館カレンダーを確認してください。",
+  "parking": "No visitor parking; use public transport or nearby paid parking.",
+  "parkingJa": "来館者用駐車場はありません。公共交通機関または周辺の有料駐車場をご利用ください。",
+  "openingHours": "11:00–16:00 (last entry 15:30); closed Wednesdays and other irregular days shown on the official calendar.",
+  "openingHoursJa": "11:00〜16:00（最終入館15:30）。水曜休館および開館カレンダーに示す不定休あり。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://museum.toei-anim.co.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Toei Animation Museum",
+      "description": "A compact animation museum at the Toei Animation Oizumi Studio, with displays on classic Toei anime series, original materials and a small shop.",
+      "highlights": [
+        "Exhibits on classic Toei Animation works and characters",
+        "Original animation materials and studio history displays",
+        "Free admission; small museum shop for character goods"
+      ],
+      "notes": "Official museum information lists opening 11:00–16:00 (last entry 15:30), closed Wednesdays and other irregular days listed on the opening calendar; admission is free. School groups of seven or more may need advance booking, and photography is restricted in some areas. It is about 5 minutes on foot from Oizumi-Gakuen Station. Always check the opening calendar before visiting.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No visitor parking; use public transport or nearby paid parking.",
+      "openingHours": "11:00–16:00 (last entry 15:30); closed Wednesdays and other irregular days shown on the official calendar."
+    },
+    "ja": {
+      "name": "東映アニメーションミュージアム",
+      "description": "東映アニメーション大泉スタジオ内にあるアニメミュージアム。名作アニメの展示や資料、ショップを楽しめる小規模な施設です。",
+      "highlights": [
+        "東映アニメーションの名作とキャラクター展示",
+        "アニメーション資料やスタジオの歴史紹介",
+        "入館無料とキャラクターグッズのショップ"
+      ],
+      "notes": "公式情報では開館時間11:00〜16:00（最終入館15:30）、休館日は水曜日および開館カレンダーに記載の不定休で、入館料は無料です。7名以上の学校関係者は事前予約制の場合があり、一部エリアは撮影禁止です。大泉学園駅から徒歩約5分です。来館前に必ず開館カレンダーを確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "来館者用駐車場はありません。公共交通機関または周辺の有料駐車場をご利用ください。",
+      "openingHours": "11:00〜16:00（最終入館15:30）。水曜休館および開館カレンダーに示す不定休あり。"
+    }
+  },
+  "officialWebsite": "https://museum.toei-anim.co.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Toei_Animation_Museum_2024-07-21.jpg/1280px-Toei_Animation_Museum_2024-07-21.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Toei_Animation_Museum_2024-07-21.jpg/1280px-Toei_Animation_Museum_2024-07-21.jpg",
+  "heroImageSubject": {
+    "en": "Toei Animation Museum",
+    "ja": "東映アニメーションミュージアム"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "Asanagi, CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toei_Animation_Museum_2024-07-21.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 0.8,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Toei Animation Museum; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Toei Animation Museum and around its main sights."
+  },
+  "indoorPercent": 95,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 95% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.2,
+    "couple": 8.1,
+    "summer": 8.1,
+    "winter": 8.2,
+    "rain": 8.9,
+    "food": 6.8,
+    "photography": 8.7,
+    "relaxation": 8.1,
+    "value": 8.7,
+    "uniqueness": 8.7,
+    "family": 8,
+    "historyAndCulture": 7.7,
+    "walkability": 9.1
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.5,
+    "summer": 8.3,
+    "autumn": 8.8,
+    "winter": 8.3
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_free",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "scope": "general_entry",
+    "basis": "Official museum guide lists admission as free (入館料 無料). Free admission (FREE_ENTRY) for general entry.",
+    "sourceUrls": ["https://museum.toei-anim.co.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Museum access information places it about 5 minutes on foot from Oizumi-Gakuen Station.",
+    "walkingMinutes": 5,
+    "sourceUrls": ["https://museum.toei-anim.co.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "nerima-city",
+    "nearbyDestinationIds": [
+      "harry-potter-studio",
+      "shakujii-park",
+      "chihiro-art-museum-tokyo",
+      "hikarigaoka-park"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-561: added Toei Animation Museum to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://museum.toei-anim.co.jp/",
+        "title": "Toei Animation Museum official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%98%A0%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+        "title": "Japanese Wikipedia: 東映アニメーションミュージアム",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://museum.toei-anim.co.jp/",
+          "title": "Toei Animation Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%98%A0%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+          "title": "Japanese Wikipedia: 東映アニメーションミュージアム",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://museum.toei-anim.co.jp/",
+          "title": "Toei Animation Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%98%A0%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+          "title": "Japanese Wikipedia: 東映アニメーションミュージアム",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://museum.toei-anim.co.jp/",
+          "title": "Toei Animation Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://museum.toei-anim.co.jp/",
+          "title": "Toei Animation Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://museum.toei-anim.co.jp/",
+          "title": "Toei Animation Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://museum.toei-anim.co.jp/",
+          "title": "Toei Animation Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%98%A0%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0",
+          "title": "Japanese Wikipedia: 東映アニメーションミュージアム",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

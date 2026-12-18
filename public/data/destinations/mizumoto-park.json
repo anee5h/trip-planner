@@ -1,0 +1,301 @@
+{
+  "id": "mizumoto-park",
+  "name": "Mizumoto Park",
+  "nameJa": "水元公園",
+  "aliases": ["水元公園", "Mizumoto Koen"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:katsushika",
+  "coordinates": {
+    "lat": 35.786408,
+    "lng": 139.869253
+  },
+  "categories": ["Park", "Nature", "Garden", "Walking", "Photography"],
+  "tags": [
+    "Mizumoto Park",
+    "水元公園",
+    "Katsushika City",
+    "葛飾区",
+    "Tokyo",
+    "東京",
+    "Park",
+    "Nature",
+    "Garden",
+    "Walking",
+    "Photography"
+  ],
+  "description": "A spacious metropolitan park along the Koaidame reservoir in eastern Katsushika, known for its metasequoia avenues, iris gardens, birdlife and waterside paths.",
+  "highlights": [
+    "Metasequoia tree-lined avenues in autumn",
+    "Japanese iris garden and aquatic plant displays in early summer",
+    "Waterside birdwatching and cycling paths"
+  ],
+  "notes": "The park is free to enter and open daily; some facilities have separate seasonal hours. Official access guidance points to buses from Kanamachi Station and nearby stops, with the park a short walk from the Mizumoto Park bus stop. Check the official park page for current hours and event notices.",
+  "notesJa": "公園は無料で毎日開園します。一部施設は季節ごとの営業時間があります。公式アクセス案内では金町駅からバスで「水元公園」停下車、徒歩すぐと案内されています。最新の開園時間やイベントは公式ページで確認してください。",
+  "parking": "Paid parking available at the park (charges apply).",
+  "parkingJa": "園内に有料駐車場があります。",
+  "openingHours": "Park open daily; check the official park page for seasonal opening hours.",
+  "openingHoursJa": "公園は毎日開園。季節の開園時間は公式ページで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.tokyo-park.or.jp/park/format/index041.html"
+  },
+  "content": {
+    "en": {
+      "name": "Mizumoto Park",
+      "description": "A spacious metropolitan park along the Koaidame reservoir in eastern Katsushika, known for its metasequoia avenues, iris gardens, birdlife and waterside paths.",
+      "highlights": [
+        "Metasequoia tree-lined avenues in autumn",
+        "Japanese iris garden and aquatic plant displays in early summer",
+        "Waterside birdwatching and cycling paths"
+      ],
+      "notes": "The park is free to enter and open daily; some facilities have separate seasonal hours. Official access guidance points to buses from Kanamachi Station and nearby stops, with the park a short walk from the Mizumoto Park bus stop. Check the official park page for current hours and event notices.",
+      "reservation": "No reservation required; this is a free public area.",
+      "parking": "Paid parking available at the park (charges apply).",
+      "openingHours": "Park open daily; check the official park page for seasonal opening hours."
+    },
+    "ja": {
+      "name": "水元公園",
+      "description": "葛飾区東部の小合溜沿いに広がる都立公園。メタセコイア並木や水生植物園、野鳥や水辺の散策路で知られる水郷景観の公園です。",
+      "highlights": [
+        "秋のメタセコイア並木",
+        "初夏の花菖蒲と水生植物園",
+        "水辺の野鳥観察とサイクリングコース"
+      ],
+      "notes": "公園は無料で毎日開園します。一部施設は季節ごとの営業時間があります。公式アクセス案内では金町駅からバスで「水元公園」停下車、徒歩すぐと案内されています。最新の開園時間やイベントは公式ページで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "園内に有料駐車場があります。",
+      "openingHours": "公園は毎日開園。季節の開園時間は公式ページで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.tokyo-park.or.jp/park/format/index041.html",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Mizumoto_Park_2021.jpg/1280px-Mizumoto_Park_2021.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Mizumoto_Park_2021.jpg/1280px-Mizumoto_Park_2021.jpg",
+  "heroImageSubject": {
+    "en": "Mizumoto Park",
+    "ja": "水元公園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "しんぎんぐきゃっと, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mizumoto_Park_2021.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 2.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Mizumoto Park; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 60,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Mizumoto Park and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.3,
+    "couple": 8.2,
+    "summer": 8,
+    "winter": 8,
+    "rain": 6.2,
+    "food": 6.5,
+    "photography": 8.8,
+    "relaxation": 8.8,
+    "value": 8.5,
+    "uniqueness": 8.4,
+    "family": 7.8,
+    "historyAndCulture": 7.8,
+    "walkability": 8.9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.1,
+    "summer": 7.8,
+    "autumn": 9,
+    "winter": 7
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons, while summer and winter remain open-air visits."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_free",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "scope": "general_entry",
+    "basis": "Tokyo Metropolitan Park page presents Mizumoto Park as a free public park with no admission fee.",
+    "sourceUrls": ["https://www.tokyo-park.or.jp/park/format/index041.html"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Official access guidance directs visitors to local buses from Kanamachi Station to the Mizumoto Park stop; the local bus fare was not verified, so the local transport cost is unavailable rather than estimated."
+  },
+  "relationships": {
+    "parentDestinationId": "katsushika-city",
+    "nearbyDestinationIds": [
+      "shibamata-taishakuten",
+      "tora-san-museum",
+      "yamamoto-tei",
+      "horikiri-irish-garden"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-559: added Mizumoto Park to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.tokyo-park.or.jp/park/format/index041.html",
+        "title": "Mizumoto Park official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E5%85%83%E5%85%AC%E5%9C%92",
+        "title": "Japanese Wikipedia: 水元公園",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index041.html",
+          "title": "Mizumoto Park official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E5%85%83%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 水元公園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index041.html",
+          "title": "Mizumoto Park official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E5%85%83%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 水元公園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index041.html",
+          "title": "Mizumoto Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index041.html",
+          "title": "Mizumoto Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index041.html",
+          "title": "Mizumoto Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index041.html",
+          "title": "Mizumoto Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E5%85%83%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 水元公園",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

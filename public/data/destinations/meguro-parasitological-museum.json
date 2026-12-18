@@ -1,0 +1,303 @@
+{
+  "id": "meguro-parasitological-museum",
+  "name": "Meguro Parasitological Museum",
+  "nameJa": "目黒寄生虫館",
+  "aliases": ["目黒寄生虫館", "Meguro Parasitological Museum"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:meguro",
+  "coordinates": {
+    "lat": 35.6317,
+    "lng": 139.7067
+  },
+  "categories": ["Museum", "Science", "History", "Indoor"],
+  "tags": [
+    "Meguro Parasitological Museum",
+    "目黒寄生虫館",
+    "Meguro City",
+    "目黒区",
+    "Tokyo",
+    "東京",
+    "Museum",
+    "Science",
+    "History",
+    "Indoor"
+  ],
+  "description": "A small private museum devoted to parasitology, displaying preserved parasite specimens and the famous 8.8-metre tapeworm alongside accessible explanations of parasite biology.",
+  "highlights": [
+    "8.8-metre tapeworm specimen and other preserved parasites",
+    "Family-friendly exhibits on parasite life cycles and human health",
+    "Small museum shop with parasite-themed books and goods"
+  ],
+  "notes": "Official information lists opening 10:00–17:00, closed Mondays and Tuesdays (if a Monday or Tuesday is a national holiday the museum opens and closes on the nearest weekday) and over the New Year period. Admission is free, with donations welcome. The museum is about 15 minutes on foot from Meguro Station and about 12 minutes from Naka-Meguro Station; special exhibitions may change the display.",
+  "notesJa": "公式情報では開館時間10:00〜17:00、休館日は毎週月曜・火曜（祝日の場合は開館し直近の平日に休館）および年末年始です。入館料は無料で寄付を募っています。目黒駅から徒歩約15分、中目黒駅から徒歩約12分です。特別展示により内容が変わる場合があります。",
+  "parking": "No dedicated parking; use nearby paid parking.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場をご利用ください。",
+  "openingHours": "10:00–17:00; closed Mondays and Tuesdays (open when either is a national holiday, closed on the nearest weekday) and over the New Year period.",
+  "openingHoursJa": "10:00〜17:00。月曜・火曜休館（祝日の場合は開館し直近の平日に休館）、年末年始休館。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.kiseichu.org/"
+  },
+  "content": {
+    "en": {
+      "name": "Meguro Parasitological Museum",
+      "description": "A small private museum devoted to parasitology, displaying preserved parasite specimens and the famous 8.8-metre tapeworm alongside accessible explanations of parasite biology.",
+      "highlights": [
+        "8.8-metre tapeworm specimen and other preserved parasites",
+        "Family-friendly exhibits on parasite life cycles and human health",
+        "Small museum shop with parasite-themed books and goods"
+      ],
+      "notes": "Official information lists opening 10:00–17:00, closed Mondays and Tuesdays (if a Monday or Tuesday is a national holiday the museum opens and closes on the nearest weekday) and over the New Year period. Admission is free, with donations welcome. The museum is about 15 minutes on foot from Meguro Station and about 12 minutes from Naka-Meguro Station; special exhibitions may change the display.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated parking; use nearby paid parking.",
+      "openingHours": "10:00–17:00; closed Mondays and Tuesdays (open when either is a national holiday, closed on the nearest weekday) and over the New Year period."
+    },
+    "ja": {
+      "name": "目黒寄生虫館",
+      "description": "寄生虫学に特化した私立の小型博物館。8.8メートルのサナダムシ標本をはじめとする貴重な標本と、寄生虫の生態をわかりやすく紹介する展示が見どころです。",
+      "highlights": [
+        "8.8メートルのサナダムシ標本と貴重な寄生虫標本",
+        "寄生虫の生態や健康との関わりを学べる展示",
+        "寄生虫グッズや書籍が並ぶミュージアムショップ"
+      ],
+      "notes": "公式情報では開館時間10:00〜17:00、休館日は毎週月曜・火曜（祝日の場合は開館し直近の平日に休館）および年末年始です。入館料は無料で寄付を募っています。目黒駅から徒歩約15分、中目黒駅から徒歩約12分です。特別展示により内容が変わる場合があります。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場をご利用ください。",
+      "openingHours": "10:00〜17:00。月曜・火曜休館（祝日の場合は開館し直近の平日に休館）、年末年始休館。"
+    }
+  },
+  "officialWebsite": "https://www.kiseichu.org/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Meguro_parasitological_museum_shimomeguro_tokyo_2009.JPG/1280px-Meguro_parasitological_museum_shimomeguro_tokyo_2009.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Meguro_parasitological_museum_shimomeguro_tokyo_2009.JPG/1280px-Meguro_parasitological_museum_shimomeguro_tokyo_2009.JPG",
+  "heroImageSubject": {
+    "en": "Meguro Parasitological Museum",
+    "ja": "目黒寄生虫館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "User:Kentin, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meguro_parasitological_museum_shimomeguro_tokyo_2009.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Meguro Parasitological Museum; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Meguro Parasitological Museum and around its main sights."
+  },
+  "indoorPercent": 95,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 8,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 95% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.6,
+    "couple": 8.1,
+    "summer": 8.3,
+    "winter": 8.5,
+    "rain": 9,
+    "food": 6.5,
+    "photography": 8.6,
+    "relaxation": 8.4,
+    "value": 8.6,
+    "uniqueness": 8.1,
+    "family": 8.1,
+    "historyAndCulture": 8,
+    "walkability": 9.1
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.7,
+    "summer": 8.3,
+    "autumn": 8.8,
+    "winter": 8.4
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_free",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "scope": "general_entry",
+    "basis": "Official museum page lists admission as free (入館料 無料); donations are invited and the shop is optional. Free admission (FREE_ENTRY) for general entry.",
+    "sourceUrls": ["https://www.kiseichu.org/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official access guidance places the museum about 12 minutes on foot from Naka-Meguro Station.",
+    "walkingMinutes": 12,
+    "sourceUrls": ["https://www.kiseichu.org/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "meguro-city",
+    "nearbyDestinationIds": [
+      "nakameguro-riverside-walk",
+      "meguro-sky-garden",
+      "ryusenji-meguro-fudoson",
+      "japan-folk-crafts-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-558: added Meguro Parasitological Museum to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.kiseichu.org/",
+        "title": "Meguro Parasitological Museum official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%9B%AE%E9%BB%92%E5%AF%84%E7%94%9F%E8%99%AB%E9%A4%A8",
+        "title": "Japanese Wikipedia: 目黒寄生虫館",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.kiseichu.org/",
+          "title": "Meguro Parasitological Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%9B%AE%E9%BB%92%E5%AF%84%E7%94%9F%E8%99%AB%E9%A4%A8",
+          "title": "Japanese Wikipedia: 目黒寄生虫館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.kiseichu.org/",
+          "title": "Meguro Parasitological Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%9B%AE%E9%BB%92%E5%AF%84%E7%94%9F%E8%99%AB%E9%A4%A8",
+          "title": "Japanese Wikipedia: 目黒寄生虫館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.kiseichu.org/",
+          "title": "Meguro Parasitological Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.kiseichu.org/",
+          "title": "Meguro Parasitological Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.kiseichu.org/",
+          "title": "Meguro Parasitological Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.kiseichu.org/",
+          "title": "Meguro Parasitological Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%9B%AE%E9%BB%92%E5%AF%84%E7%94%9F%E8%99%AB%E9%A4%A8",
+          "title": "Japanese Wikipedia: 目黒寄生虫館",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

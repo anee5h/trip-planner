@@ -1,0 +1,301 @@
+{
+  "id": "adachi-park-of-living-things",
+  "name": "Adachi Park of Living Things",
+  "nameJa": "足立区生物園",
+  "aliases": ["足立区生物園", "Adachi Seibutsuen"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "zoo",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:adachi",
+  "coordinates": {
+    "lat": 35.79244444,
+    "lng": 139.80722222
+  },
+  "categories": ["Zoo", "Aquarium", "Family", "Nature", "Science"],
+  "tags": [
+    "Adachi Park of Living Things",
+    "足立区生物園",
+    "Adachi City",
+    "足立区",
+    "Tokyo",
+    "東京",
+    "Zoo",
+    "Aquarium",
+    "Family",
+    "Nature",
+    "Science"
+  ],
+  "description": "A compact municipal zoo and aquarium in Motofuchie Park where visitors can see insects, fish, birds and small animals up close, with a strong focus on biology education.",
+  "highlights": [
+    "Indoor and outdoor exhibits with insects, fish and small animals",
+    "Close-up feeding and observation areas for children",
+    "Located inside Motofuchie Park with play areas nearby"
+  ],
+  "notes": "Official zoo information lists opening 09:30–16:30 from November to January and 09:30–17:00 from February to October (last entry 30 minutes before closing). Closed Mondays (open when Monday is a holiday, then closed the next weekday), with longer hours on Adachi elementary school vacation days. Admission is ¥300 for adults (high school and older), ¥150 for elementary and junior high school students and free for preschoolers. It is a short bus ride from Takenotsuka Station.",
+  "notesJa": "公式情報では開園時間は11月〜1月が9:30〜16:30、2月〜10月が9:30〜17:00（最終入園は閉園30分前）です。休園日は月曜（祝日の場合は開園し翌平日休園）で、足立区立小学校の休業期間中は月曜も開園します。入園料は大人（高校生以上）300円、小・中学生150円、未就学児無料です。竹ノ塚駅からバスでアクセスできます。",
+  "parking": "No dedicated parking; use nearby paid parking or public transport.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+  "openingHours": "09:30–16:30 (November–January) and 09:30–17:00 (February–October), last entry 30 minutes before close; closed Mondays (next weekday if Monday is a holiday) and December 29–January 1.",
+  "openingHoursJa": "9:30〜16:30（11月〜1月）、9:30〜17:00（2月〜10月）、最終入園は閉園30分前。月曜休園（祝日の場合は翌平日）、12月29日〜1月1日休園。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://seibutuen.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Adachi Park of Living Things",
+      "description": "A compact municipal zoo and aquarium in Motofuchie Park where visitors can see insects, fish, birds and small animals up close, with a strong focus on biology education.",
+      "highlights": [
+        "Indoor and outdoor exhibits with insects, fish and small animals",
+        "Close-up feeding and observation areas for children",
+        "Located inside Motofuchie Park with play areas nearby"
+      ],
+      "notes": "Official zoo information lists opening 09:30–16:30 from November to January and 09:30–17:00 from February to October (last entry 30 minutes before closing). Closed Mondays (open when Monday is a holiday, then closed the next weekday), with longer hours on Adachi elementary school vacation days. Admission is ¥300 for adults (high school and older), ¥150 for elementary and junior high school students and free for preschoolers. It is a short bus ride from Takenotsuka Station.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated parking; use nearby paid parking or public transport.",
+      "openingHours": "09:30–16:30 (November–January) and 09:30–17:00 (February–October), last entry 30 minutes before close; closed Mondays (next weekday if Monday is a holiday) and December 29–January 1."
+    },
+    "ja": {
+      "name": "足立区生物園",
+      "description": "元渕江公園内にある区立の動物園・水族館。昆虫や魚、鳥、小動物を間近で観察でき、生きものの学びを重視した展示が特徴です。",
+      "highlights": [
+        "昆虫・魚・小動物を間近で観察できる屋内・屋外展示",
+        "子ども向けのふれあい・観察コーナー",
+        "元渕江公園内にあり、遊び場とあわせて利用可能"
+      ],
+      "notes": "公式情報では開園時間は11月〜1月が9:30〜16:30、2月〜10月が9:30〜17:00（最終入園は閉園30分前）です。休園日は月曜（祝日の場合は開園し翌平日休園）で、足立区立小学校の休業期間中は月曜も開園します。入園料は大人（高校生以上）300円、小・中学生150円、未就学児無料です。竹ノ塚駅からバスでアクセスできます。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+      "openingHours": "9:30〜16:30（11月〜1月）、9:30〜17:00（2月〜10月）、最終入園は閉園30分前。月曜休園（祝日の場合は翌平日）、12月29日〜1月1日休園。"
+    }
+  },
+  "officialWebsite": "https://seibutuen.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Adachi_Park_of_Living_Things.jpg/1280px-Adachi_Park_of_Living_Things.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Adachi_Park_of_Living_Things.jpg/1280px-Adachi_Park_of_Living_Things.jpg",
+  "heroImageSubject": {
+    "en": "Adachi Park of Living Things",
+    "ja": "足立区生物園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "attribution": "Souka Kinmei, CC BY 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adachi_Park_of_Living_Things.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Adachi Park of Living Things; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Adachi Park of Living Things and around its main sights."
+  },
+  "indoorPercent": 45,
+  "comfort": {
+    "heatTolerance": 5,
+    "rainFriendly": 4,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 45% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.2,
+    "couple": 7.9,
+    "summer": 8,
+    "winter": 8.4,
+    "rain": 7.1,
+    "food": 7.4,
+    "photography": 8.9,
+    "relaxation": 8.4,
+    "value": 8.6,
+    "uniqueness": 8.6,
+    "family": 8,
+    "historyAndCulture": 7.7,
+    "walkability": 8.7
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.8,
+    "summer": 8.1,
+    "autumn": 8.7,
+    "winter": 8
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for animal and aquarium visits; indoor galleries help in poor weather and the facility is open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 300,
+      "max": 300
+    },
+    "scope": "general_entry",
+    "basis": "Official zoo page lists adult (high school and older) admission at ¥300, elementary and junior high school students ¥150 and preschoolers free.",
+    "sourceUrls": ["https://seibutuen.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Official access guidance directs visitors to local buses from Takenotsuka Station to the park; the bus fare was not verified, so the local transport cost is unavailable rather than estimated."
+  },
+  "relationships": {
+    "parentDestinationId": "adachi-city",
+    "nearbyDestinationIds": [
+      "nishiarai-daishi",
+      "toneri-park",
+      "galaxcity",
+      "senju-shrine"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-560: added Adachi Park of Living Things to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://seibutuen.jp/",
+        "title": "Adachi Park of Living Things official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E7%AB%8B%E5%8C%BA%E7%94%9F%E7%89%A9%E5%9C%92",
+        "title": "Japanese Wikipedia: 足立区生物園",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://seibutuen.jp/",
+          "title": "Adachi Park of Living Things official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E7%AB%8B%E5%8C%BA%E7%94%9F%E7%89%A9%E5%9C%92",
+          "title": "Japanese Wikipedia: 足立区生物園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://seibutuen.jp/",
+          "title": "Adachi Park of Living Things official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E7%AB%8B%E5%8C%BA%E7%94%9F%E7%89%A9%E5%9C%92",
+          "title": "Japanese Wikipedia: 足立区生物園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://seibutuen.jp/",
+          "title": "Adachi Park of Living Things official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://seibutuen.jp/",
+          "title": "Adachi Park of Living Things official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://seibutuen.jp/",
+          "title": "Adachi Park of Living Things official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://seibutuen.jp/",
+          "title": "Adachi Park of Living Things official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E7%AB%8B%E5%8C%BA%E7%94%9F%E7%89%A9%E5%9C%92",
+          "title": "Japanese Wikipedia: 足立区生物園",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.4,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

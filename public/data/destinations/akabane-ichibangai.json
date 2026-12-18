@@ -1,0 +1,306 @@
+{
+  "id": "akabane-ichibangai",
+  "name": "Akabane Ichibangai",
+  "nameJa": "赤羽一番街商店街",
+  "aliases": [
+    "赤羽一番街商店街",
+    "Akabane Ichibangai Shopping Street",
+    "赤羽一番街"
+  ],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "shopping",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:kita",
+  "coordinates": {
+    "lat": 35.7814578,
+    "lng": 139.7200711
+  },
+  "categories": ["Shopping", "Food", "Culture", "Nightlife"],
+  "tags": [
+    "Akabane Ichibangai",
+    "赤羽一番街商店街",
+    "Kita City",
+    "北区",
+    "Tokyo",
+    "東京",
+    "Shopping",
+    "Food",
+    "Culture",
+    "Nightlife"
+  ],
+  "description": "A lively shopping and dining district east of Akabane Station, with covered arcades, izakaya alleys, local restaurants and everyday shops popular with commuters and locals.",
+  "highlights": [
+    "Covered shopping arcade and side alleys",
+    "Large concentration of casual izakaya and restaurants",
+    "Just east of Akabane Station, easy to combine with a meal stop"
+  ],
+  "notes": "The streets are free to walk at any time; individual shops and restaurants keep their own hours, with many eateries open into the evening and some shops closed irregularly. It is about 2 minutes on foot from the east exit of Akabane Station. Food and shopping are separate optional costs.",
+  "notesJa": "通りは終日無料で歩けます。店舗や飲食店は個別の営業時間で、夜まで営業する店が多い一方、不定休の店もあります。赤羽駅東口から徒歩約2分です。飲食・買い物は別途料金です。",
+  "parking": "No dedicated parking; use nearby paid parking or public transport.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+  "openingHours": "Public streets open at all times; individual shops and restaurants keep their own hours.",
+  "openingHoursJa": "通りは終日通行可能。店舗・飲食店は個別の営業時間によります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.city.kita.tokyo.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Akabane Ichibangai",
+      "description": "A lively shopping and dining district east of Akabane Station, with covered arcades, izakaya alleys, local restaurants and everyday shops popular with commuters and locals.",
+      "highlights": [
+        "Covered shopping arcade and side alleys",
+        "Large concentration of casual izakaya and restaurants",
+        "Just east of Akabane Station, easy to combine with a meal stop"
+      ],
+      "notes": "The streets are free to walk at any time; individual shops and restaurants keep their own hours, with many eateries open into the evening and some shops closed irregularly. It is about 2 minutes on foot from the east exit of Akabane Station. Food and shopping are separate optional costs.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated parking; use nearby paid parking or public transport.",
+      "openingHours": "Public streets open at all times; individual shops and restaurants keep their own hours."
+    },
+    "ja": {
+      "name": "赤羽一番街商店街",
+      "description": "赤羽駅東口周辺の商店街。アーケードや飲み屋街、地元の飲食店・日用品店が集まり、通勤客や地域の人でにぎわいます。",
+      "highlights": [
+        "アーケードと路地に広がる店舗群",
+        "気軽に立ち寄れる居酒屋や飲食店の多さ",
+        "赤羽駅東口からすぐの便利な立地"
+      ],
+      "notes": "通りは終日無料で歩けます。店舗や飲食店は個別の営業時間で、夜まで営業する店が多い一方、不定休の店もあります。赤羽駅東口から徒歩約2分です。飲食・買い物は別途料金です。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+      "openingHours": "通りは終日通行可能。店舗・飲食店は個別の営業時間によります。"
+    }
+  },
+  "officialWebsite": "https://www.city.kita.tokyo.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/%E8%B5%A4%E7%BE%BD%E4%B8%80%E7%95%AA%E8%A1%97_-_panoramio.jpg/1280px-%E8%B5%A4%E7%BE%BD%E4%B8%80%E7%95%AA%E8%A1%97_-_panoramio.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/%E8%B5%A4%E7%BE%BD%E4%B8%80%E7%95%AA%E8%A1%97_-_panoramio.jpg/1280px-%E8%B5%A4%E7%BE%BD%E4%B8%80%E7%95%AA%E8%A1%97_-_panoramio.jpg",
+  "heroImageSubject": {
+    "en": "Akabane Ichibangai",
+    "ja": "赤羽一番街商店街"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "kcomiida, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E8%B5%A4%E7%BE%BD%E4%B8%80%E7%95%AA%E8%A1%97_-_panoramio.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Akabane Ichibangai; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Akabane Ichibangai and around its main sights."
+  },
+  "indoorPercent": 30,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 4,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 30% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.2,
+    "couple": 8.2,
+    "summer": 8.2,
+    "winter": 8.4,
+    "rain": 7.3,
+    "food": 7.2,
+    "photography": 8.8,
+    "relaxation": 8.4,
+    "value": 8.7,
+    "uniqueness": 8.3,
+    "family": 7.8,
+    "historyAndCulture": 8.2,
+    "walkability": 8.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.5,
+    "summer": 7.8,
+    "autumn": 8.7,
+    "winter": 8.2
+  },
+  "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable and winter illuminations add appeal."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Akabane Ichibangai is a free public shopping and dining district; food, drinks and shopping are optional paid components.",
+    "sourceUrls": ["https://www.city.kita.tokyo.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Akabane Ichibangai is about 2 minutes on foot from the east exit of Akabane Station.",
+    "walkingMinutes": 2,
+    "sourceUrls": ["https://www.city.kita.tokyo.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "kita-city",
+    "nearbyDestinationIds": [
+      "asukayama-park",
+      "kyu-furukawa-gardens",
+      "oji-inari-shrine",
+      "paper-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-560: added Akabane Ichibangai to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.kita.tokyo.jp/",
+        "title": "Akabane Ichibangai official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%BE%BD",
+        "title": "Japanese Wikipedia: 赤羽",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.kita.tokyo.jp/",
+          "title": "Akabane Ichibangai official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%BE%BD",
+          "title": "Japanese Wikipedia: 赤羽",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.kita.tokyo.jp/",
+          "title": "Akabane Ichibangai official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%BE%BD",
+          "title": "Japanese Wikipedia: 赤羽",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.kita.tokyo.jp/",
+          "title": "Akabane Ichibangai official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.kita.tokyo.jp/",
+          "title": "Akabane Ichibangai official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.kita.tokyo.jp/",
+          "title": "Akabane Ichibangai official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.kita.tokyo.jp/",
+          "title": "Akabane Ichibangai official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%BE%BD",
+          "title": "Japanese Wikipedia: 赤羽",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.4,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "id": "yamamoto-tei",
+  "name": "Yamamoto-tei",
+  "nameJa": "山本亭",
+  "aliases": ["山本亭", "Yamamoto Tei"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "historic",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:katsushika",
+  "coordinates": {
+    "lat": 35.75805556,
+    "lng": 139.88
+  },
+  "categories": ["History", "Architecture", "Garden", "Culture"],
+  "tags": [
+    "Yamamoto-tei",
+    "山本亭",
+    "Katsushika City",
+    "葛飾区",
+    "Tokyo",
+    "東京",
+    "History",
+    "Architecture",
+    "Garden",
+    "Culture"
+  ],
+  "description": "A preserved 1920s Japanese-style residence with a fine contemplative garden beside the Tora-san Museum, open to visitors for a small fee and known for its peaceful tatami rooms.",
+  "highlights": [
+    "1920s Japanese-style mansion with garden-facing tatami rooms",
+    "Combination ticket available with the Tora-san Museum",
+    "Matcha and Japanese sweets available separately in the tea room"
+  ],
+  "notes": "Official visitor information lists opening hours 09:00–17:00 and admission at ¥100 per visit; junior high school students and younger and disability certificate holders with one caregiver are free. A set ticket with the Tora-san Museum is ¥50 cheaper than separate admission. It is a short walk from Shibamata Station and is adjacent to the Tora-san Museum.",
+  "notesJa": "公式案内では開館時間9:00〜17:00、入館料は1回100円です。中学生以下および障害者手帳等をお持ちの方と介護者1名は無料です。寅さん記念館とのセット券は合わせて50円引きになります。柴又駅から徒歩圏内で、寅さん記念館に隣接しています。",
+  "parking": "No dedicated parking; use nearby paid parking around Shibamata.",
+  "parkingJa": "専用駐車場はありません。柴又周辺の有料駐車場をご利用ください。",
+  "openingHours": "09:00–17:00; check the official site for temporary closures.",
+  "openingHoursJa": "9:00〜17:00。臨時休館は公式サイトで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.katsushika-kanko.com/yamamoto/"
+  },
+  "content": {
+    "en": {
+      "name": "Yamamoto-tei",
+      "description": "A preserved 1920s Japanese-style residence with a fine contemplative garden beside the Tora-san Museum, open to visitors for a small fee and known for its peaceful tatami rooms.",
+      "highlights": [
+        "1920s Japanese-style mansion with garden-facing tatami rooms",
+        "Combination ticket available with the Tora-san Museum",
+        "Matcha and Japanese sweets available separately in the tea room"
+      ],
+      "notes": "Official visitor information lists opening hours 09:00–17:00 and admission at ¥100 per visit; junior high school students and younger and disability certificate holders with one caregiver are free. A set ticket with the Tora-san Museum is ¥50 cheaper than separate admission. It is a short walk from Shibamata Station and is adjacent to the Tora-san Museum.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated parking; use nearby paid parking around Shibamata.",
+      "openingHours": "09:00–17:00; check the official site for temporary closures."
+    },
+    "ja": {
+      "name": "山本亭",
+      "description": "1920年代に建てられた近代和風建築の邸宅。寅さん記念館の裏手にあり、落ち着いた和室と手入れの行き届いた日本庭園を楽しめます。",
+      "highlights": [
+        "庭園に面した和室が続く大正末期〜昭和初期の邸宅",
+        "寅さん記念館とのお得なセット券",
+        "別料金で楽しめる呈茶（抹茶と和菓子）"
+      ],
+      "notes": "公式案内では開館時間9:00〜17:00、入館料は1回100円です。中学生以下および障害者手帳等をお持ちの方と介護者1名は無料です。寅さん記念館とのセット券は合わせて50円引きになります。柴又駅から徒歩圏内で、寅さん記念館に隣接しています。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。柴又周辺の有料駐車場をご利用ください。",
+      "openingHours": "9:00〜17:00。臨時休館は公式サイトで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.katsushika-kanko.com/yamamoto/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Yamamototei_2022.jpg/1280px-Yamamototei_2022.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Yamamototei_2022.jpg/1280px-Yamamototei_2022.jpg",
+  "heroImageSubject": {
+    "en": "Yamamoto-tei",
+    "ja": "山本亭"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "皓月旗, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yamamototei_2022.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 0.5,
+    "max": 1
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Yamamoto-tei; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 25,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Yamamoto-tei and around its main sights."
+  },
+  "indoorPercent": 50,
+  "comfort": {
+    "heatTolerance": 5,
+    "rainFriendly": 5,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 50% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.4,
+    "couple": 8.1,
+    "summer": 8.1,
+    "winter": 7.8,
+    "rain": 7.9,
+    "food": 7.5,
+    "photography": 8.6,
+    "relaxation": 8.8,
+    "value": 8.4,
+    "uniqueness": 8.4,
+    "family": 8.1,
+    "historyAndCulture": 7.8,
+    "walkability": 9.1
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.2,
+    "summer": 7.7,
+    "autumn": 9.1,
+    "winter": 6.9
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons, while summer and winter remain open-air visits."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 100,
+      "max": 100
+    },
+    "scope": "general_entry",
+    "basis": "Official visitor guide lists admission at ¥100 per visit; junior high school students and younger and disability certificate holders with one caregiver are free.",
+    "sourceUrls": ["https://www.katsushika-kanko.com/yamamoto/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official access guidance places Yamamoto-tei a short walk from Shibamata Station.",
+    "walkingMinutes": 8,
+    "sourceUrls": ["https://www.katsushika-kanko.com/yamamoto/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "katsushika-city",
+    "nearbyDestinationIds": [
+      "shibamata-taishakuten",
+      "mizumoto-park",
+      "tora-san-museum",
+      "horikiri-irish-garden"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-559: added Yamamoto-tei to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.katsushika-kanko.com/yamamoto/",
+        "title": "Yamamoto-tei official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9C%AC%E4%BA%AD",
+        "title": "Japanese Wikipedia: 山本亭",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.katsushika-kanko.com/yamamoto/",
+          "title": "Yamamoto-tei official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9C%AC%E4%BA%AD",
+          "title": "Japanese Wikipedia: 山本亭",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.katsushika-kanko.com/yamamoto/",
+          "title": "Yamamoto-tei official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9C%AC%E4%BA%AD",
+          "title": "Japanese Wikipedia: 山本亭",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.katsushika-kanko.com/yamamoto/",
+          "title": "Yamamoto-tei official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.katsushika-kanko.com/yamamoto/",
+          "title": "Yamamoto-tei official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.katsushika-kanko.com/yamamoto/",
+          "title": "Yamamoto-tei official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.katsushika-kanko.com/yamamoto/",
+          "title": "Yamamoto-tei official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9C%AC%E4%BA%AD",
+          "title": "Japanese Wikipedia: 山本亭",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.4,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

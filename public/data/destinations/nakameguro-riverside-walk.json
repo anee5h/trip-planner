@@ -1,0 +1,290 @@
+{
+  "id": "nakameguro-riverside-walk",
+  "name": "Nakameguro Riverside Walk",
+  "nameJa": "中目黒 目黒川沿い遊歩道",
+  "aliases": [
+    "中目黒 目黒川沿い遊歩道",
+    "Meguro River Nakameguro",
+    "中目黒 目黒川",
+    "目黒川沿い"
+  ],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "district",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:meguro",
+  "coordinates": {
+    "lat": 35.6418,
+    "lng": 139.7019
+  },
+  "categories": ["Walking", "Nature", "Photography", "Shopping", "Food"],
+  "tags": [
+    "Nakameguro Riverside Walk",
+    "中目黒 目黒川沿い遊歩道",
+    "Meguro City",
+    "目黒区",
+    "Tokyo",
+    "東京",
+    "Walking",
+    "Nature",
+    "Photography",
+    "Shopping",
+    "Food"
+  ],
+  "description": "A leafy promenade along the Meguro River in Nakameguro, lined with cafes, boutiques and cherry trees and especially lively during the spring blossom season.",
+  "highlights": [
+    "Cherry-blossom avenue along the Meguro River in early spring",
+    "Cafes, bakeries and small shops along the riverside streets",
+    "Evening blossom lanterns during the Nakameguro Sakura Festival"
+  ],
+  "notes": "The riverside walkway is a free public space open at all times; shops and cafes set their own hours. The area is busiest during the cherry blossom season in late March and early April. It is about 3 to 5 minutes on foot from Nakameguro Station, and food, drinks and shopping are separate optional costs.",
+  "notesJa": "目黒川沿いの遊歩道は無料の公共空間で終日散策できます。店舗やカフェの営業時間は各店により異なります。3月下旬〜4月上旬の桜シーズンは特に混雑します。中目黒駅から徒歩約3〜5分で、飲食・買い物は別途料金です。",
+  "parking": "No dedicated parking; use public transport or nearby paid parking.",
+  "parkingJa": "専用駐車場はありません。公共交通機関または周辺の有料駐車場をご利用ください。",
+  "openingHours": "Public riverside walkway open at all times; shops and cafes keep their own hours.",
+  "openingHoursJa": "遊歩道は終日散策可能。店舗・カフェの営業時間は各店により異なります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.city.meguro.tokyo.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Nakameguro Riverside Walk",
+      "description": "A leafy promenade along the Meguro River in Nakameguro, lined with cafes, boutiques and cherry trees and especially lively during the spring blossom season.",
+      "highlights": [
+        "Cherry-blossom avenue along the Meguro River in early spring",
+        "Cafes, bakeries and small shops along the riverside streets",
+        "Evening blossom lanterns during the Nakameguro Sakura Festival"
+      ],
+      "notes": "The riverside walkway is a free public space open at all times; shops and cafes set their own hours. The area is busiest during the cherry blossom season in late March and early April. It is about 3 to 5 minutes on foot from Nakameguro Station, and food, drinks and shopping are separate optional costs.",
+      "reservation": "No reservation required; this is a free public area.",
+      "parking": "No dedicated parking; use public transport or nearby paid parking.",
+      "openingHours": "Public riverside walkway open at all times; shops and cafes keep their own hours."
+    },
+    "ja": {
+      "name": "中目黒 目黒川沿い遊歩道",
+      "description": "中目黒の目黒川沿いに続く遊歩道。カフェやショップが並び、春の桜並木や夜桜のライトアップで多くの人でにぎわいます。",
+      "highlights": [
+        "早春に目黒川沿いを彩る桜並木",
+        "川沿いのカフェやベーカリー、個性的なショップ",
+        "中目黒桜まつり期間中の夜桜と提灯の灯り"
+      ],
+      "notes": "目黒川沿いの遊歩道は無料の公共空間で終日散策できます。店舗やカフェの営業時間は各店により異なります。3月下旬〜4月上旬の桜シーズンは特に混雑します。中目黒駅から徒歩約3〜5分で、飲食・買い物は別途料金です。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。公共交通機関または周辺の有料駐車場をご利用ください。",
+      "openingHours": "遊歩道は終日散策可能。店舗・カフェの営業時間は各店により異なります。"
+    }
+  },
+  "officialWebsite": "https://www.city.meguro.tokyo.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Meguro_Meguro_River_Cherry_Trees_1.JPG/1280px-Meguro_Meguro_River_Cherry_Trees_1.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Meguro_Meguro_River_Cherry_Trees_1.JPG/1280px-Meguro_Meguro_River_Cherry_Trees_1.JPG",
+  "heroImageSubject": {
+    "en": "Nakameguro Riverside Walk",
+    "ja": "中目黒 目黒川沿い遊歩道"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "京浜にけ, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meguro_Meguro_River_Cherry_Trees_1.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Nakameguro Riverside Walk; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Nakameguro Riverside Walk and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8,
+    "summer": 8.2,
+    "winter": 8.3,
+    "rain": 6.6,
+    "food": 6.8,
+    "photography": 9.2,
+    "relaxation": 8.1,
+    "value": 8.6,
+    "uniqueness": 8.2,
+    "family": 8.1,
+    "historyAndCulture": 8.4,
+    "walkability": 8.7
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.3,
+    "summer": 7.7,
+    "autumn": 9.1,
+    "winter": 7.1
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons, while summer and winter remain open-air visits."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "The Meguro River riverside walkway is a free public promenade; cafes, shops and festival stalls are optional paid components.",
+    "sourceUrls": ["https://www.city.meguro.tokyo.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Meguro City guidance places the Nakameguro riverside area about 3 to 5 minutes on foot from Nakameguro Station.",
+    "walkingMinutes": 4,
+    "sourceUrls": ["https://www.city.meguro.tokyo.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "meguro-city",
+    "nearbyDestinationIds": [
+      "meguro-parasitological-museum",
+      "meguro-sky-garden",
+      "ryusenji-meguro-fudoson",
+      "japan-folk-crafts-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-558: added Nakameguro Riverside Walk to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.meguro.tokyo.jp/",
+        "title": "Nakameguro Riverside Walk official website",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.meguro.tokyo.jp/",
+          "title": "Nakameguro Riverside Walk official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.meguro.tokyo.jp/",
+          "title": "Nakameguro Riverside Walk official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.meguro.tokyo.jp/",
+          "title": "Nakameguro Riverside Walk official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.meguro.tokyo.jp/",
+          "title": "Nakameguro Riverside Walk official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.meguro.tokyo.jp/",
+          "title": "Nakameguro Riverside Walk official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.meguro.tokyo.jp/",
+          "title": "Nakameguro Riverside Walk official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.city.meguro.tokyo.jp/",
+          "title": "Nakameguro Riverside Walk official website",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}
