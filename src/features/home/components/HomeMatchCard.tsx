@@ -12,7 +12,6 @@ import {
   TramFront,
   JapaneseYen,
   CheckCircle2,
-  Info,
   MapPin,
 } from "lucide-react";
 import type { Destination } from "@/shared/types/destination";
@@ -602,16 +601,6 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
               })}
             </p>
           )}
-          {isOvernight && !overnightReason && (
-            <p
-              data-testid="home-card-match-reason"
-              className="mt-1 flex min-w-0 items-center gap-1 text-[11px] font-medium text-slate-500 dark:text-slate-300 sm:text-xs"
-            >
-              <Info className="size-3 shrink-0" aria-hidden="true" />
-              <span className="truncate">{t("ui.noSpecificMatchReason")}</span>
-            </p>
-          )}
-
           {/* Forecast/seasonal condition line: labelled evidence for the
               planned dates — never shown as a forecast when seasonal. */}
           {conditionLine && (
@@ -663,16 +652,6 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
               <span className="truncate">{dayTripReasonLabel}</span>
             </p>
           )}
-          {!isOvernight && !dayTripReasonLabel && (
-            <p
-              data-testid="home-card-match-reason"
-              className="mt-1 flex min-w-0 items-center gap-1 text-[11px] font-medium text-slate-500 dark:text-slate-300 sm:text-xs"
-            >
-              <Info className="size-3 shrink-0" aria-hidden="true" />
-              <span className="truncate">{t("ui.noSpecificMatchReason")}</span>
-            </p>
-          )}
-
           {/* Selected trip-day weather chips */}
           {overnight?.weatherDays && overnight.weatherDays.length > 0 && (
             <div className="mt-1 hidden flex-wrap items-center gap-1.5 sm:flex">

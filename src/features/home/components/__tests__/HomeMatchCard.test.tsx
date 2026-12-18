@@ -838,7 +838,7 @@ describe("HomeMatchCard — canonical travel-time truth", () => {
     );
   });
 
-  it("says explicitly when there is no specific match reason", async () => {
+  it("omits the match-reason row when there is no concrete match reason", async () => {
     const { HomeMatchCard } = await import("../HomeMatchCard");
     const scored = {
       ...seikoMuseum,
@@ -863,8 +863,9 @@ describe("HomeMatchCard — canonical travel-time truth", () => {
       root.render(<HomeMatchCard destination={scored} rank={1} />);
     });
 
-    const reason = host.querySelector('[data-testid="home-card-match-reason"]');
-    expect(reason?.textContent).toContain("ui.noSpecificMatchReason");
+    expect(
+      host.querySelector('[data-testid="home-card-match-reason"]'),
+    ).toBeNull();
     expect(host.textContent).not.toContain("Highly Rated Choice");
   });
 
@@ -959,7 +960,7 @@ describe("HomeMatchCard — canonical travel-time truth", () => {
     expect(host.textContent).not.toContain("Highly Rated Choice");
   });
 
-  it("does not claim no match reason when the only overnight reason is a hidden travel reason", async () => {
+  it("leaves the match-reason row out when the only overnight reason is a hidden travel reason", async () => {
     const { HomeMatchCard } = await import("../HomeMatchCard");
     const scored = {
       ...seikoMuseum,
@@ -988,7 +989,6 @@ describe("HomeMatchCard — canonical travel-time truth", () => {
       );
     });
 
-    expect(host.textContent).not.toContain("ui.noSpecificMatchReason");
     expect(
       host.querySelector('[data-testid="home-card-match-reason"]'),
     ).toBeNull();
