@@ -69602,9 +69602,9 @@
       "title": "Reclassify Tokyo Station as a station POI and rename Utsunomiya & Oya to Oya",
       "baseCommit": "3094414acecc9b3230ac61aca83084a2692a93f8",
       "pr": {
-        "label": "No PR yet (branch fix/tokyo-station-poi-oya-name)",
-        "status": "Not opened",
-        "url": null
+        "label": "PR #800",
+        "status": "Open",
+        "url": "https://github.com/anee5h/trip-planner/pull/800"
       },
       "reason": "Tokyo Station is a single railway station inside Chiyoda, not a city or ward hub, so it moves from role hub to a station POI with a POI admission reason and a model-derived visit window. Utsunomiya City already exists as its own hub, so the Oya area record is named Oya and drops the city-level gyoza highlight and tag. Oya Kannon is the main image of Oya-ji Temple per Wikipedia.",
       "validation": {

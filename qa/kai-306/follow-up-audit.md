@@ -3350,7 +3350,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Date: 2026-12-18.
 - Reason: Tokyo Station is a single railway station inside Chiyoda, not a city or ward hub, so it moves from role hub to a station POI with a POI admission reason and a model-derived visit window. Utsunomiya City already exists as its own hub, so the Oya area record is named Oya and drops the city-level gyoza highlight and tag. Oya Kannon is the main image of Oya-ji Temple per Wikipedia.
-- Related PR: No PR yet (branch fix/tokyo-station-poi-oya-name) (Not opened).
+- Related PR: [PR #800](https://github.com/anee5h/trip-planner/pull/800) (Open).
 - Canonical SHA-256: `62a5ce32b223` → `68d6d64407f2`.
 - Revert: no.
 
