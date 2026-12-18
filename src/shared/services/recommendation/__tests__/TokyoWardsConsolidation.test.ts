@@ -132,7 +132,7 @@ describe("isTokyoWardHub", () => {
   it("covers every hub inside the 23 special-ward municipalities", () => {
     const catalogue = destinationsIndex as Destination[];
     const wardHubs = catalogue.filter(isTokyoWardHub);
-    // 23 ward hubs + ward-area hubs (Ueno, Odaiba).
+    // 23 ward hubs + ward-area hubs (Odaiba).
     expect(wardHubs.length).toBeGreaterThanOrEqual(23);
     expect(wardHubs.every((d) => d.role === "hub")).toBe(true);
     const wardMunicipalities = new Set(wardHubs.map((d) => d.municipalityId));
@@ -140,7 +140,6 @@ describe("isTokyoWardHub", () => {
     // Ward-area hubs are members even though their kind is not "ward".
     // Tokyo Station is a station POI inside Chiyoda, not a ward-area hub.
     expect(wardHubs.some((d) => d.id === "tokyo-station-chiyoda")).toBe(false);
-    expect(wardHubs.some((d) => d.id === "ueno-taito")).toBe(true);
     expect(wardHubs.some((d) => d.id === "odaiba-minato")).toBe(true);
   });
 
@@ -482,7 +481,7 @@ describe("computeTokyoWardStats", () => {
     ].map(wardHub);
     const extras = [
       areaHub("tokyo-station-chiyoda", "Tokyo:chiyoda"),
-      areaHub("ueno-taito", "Tokyo:taito"),
+      areaHub("taito-area-hub", "Tokyo:taito"),
       areaHub("odaiba-minato", "Tokyo:koto"),
     ];
     const stats = computeTokyoWardStats([...all23, ...extras]);
@@ -496,7 +495,7 @@ describe("computeTokyoWardStats", () => {
       wardHub("shinjuku-city"),
       wardHub("shibuya-city"),
       areaHub("tokyo-station-chiyoda", "Tokyo:chiyoda"),
-      areaHub("ueno-taito", "Tokyo:taito"),
+      areaHub("taito-area-hub", "Tokyo:taito"),
     ];
     const stats = computeTokyoWardStats(hubs, [
       wardHub("chiyoda-city"),
@@ -515,7 +514,7 @@ describe("computeTokyoWardStats", () => {
       wardHub("shibuya-city"),
       areaHub("tokyo-station-chiyoda", "Tokyo:chiyoda"),
       wardHub("taito-city"),
-      areaHub("ueno-taito", "Tokyo:taito"),
+      areaHub("taito-area-hub", "Tokyo:taito"),
       wardHub("toshima-city"),
       wardHub("chuo-city"),
       wardHub("bunkyo-city"),
@@ -563,7 +562,7 @@ describe("computeTokyoWardStats", () => {
       wardHub("shinjuku-city"),
       wardHub("shibuya-city"),
       areaHub("tokyo-station-chiyoda", "Tokyo:chiyoda"),
-      areaHub("ueno-taito", "Tokyo:taito"),
+      areaHub("taito-area-hub", "Tokyo:taito"),
     ];
     const stats = computeTokyoWardStats(hubs, [
       wardHub("chiyoda-city"),

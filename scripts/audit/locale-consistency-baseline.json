@@ -130,7 +130,6 @@
     "AREA_VENUE_CLAIM:tsujido-seaside-park",
     "AREA_VENUE_CLAIM:tsukuba-city",
     "AREA_VENUE_CLAIM:ueno-park",
-    "AREA_VENUE_CLAIM:ueno-taito",
     "AREA_VENUE_CLAIM:uji-city",
     "AREA_VENUE_CLAIM:urayasu-city",
     "AREA_VENUE_CLAIM:utsunomiya-city",
@@ -323,7 +322,6 @@
     "LOCALE_HIGHLIGHTS_GENERIC:tsujido-seaside-park",
     "LOCALE_HIGHLIGHTS_GENERIC:tsukiji-outer-market",
     "LOCALE_HIGHLIGHTS_GENERIC:tsurugaoka-hachimangu",
-    "LOCALE_HIGHLIGHTS_GENERIC:ueno-taito",
     "LOCALE_HIGHLIGHTS_GENERIC:ushiku-daibutsu",
     "LOCALE_HIGHLIGHTS_GENERIC:yakushi-ike-park",
     "LOCALE_HIGHLIGHTS_GENERIC:yamashita-park-yokohama",
@@ -425,8 +423,8 @@
     "LOCALE_RESERVATION_CONFLICT:yuigahama-beach"
   ],
   "countsByCode": {
-    "AREA_VENUE_CLAIM": 139,
-    "LOCALE_HIGHLIGHTS_GENERIC": 199,
+    "AREA_VENUE_CLAIM": 138,
+    "LOCALE_HIGHLIGHTS_GENERIC": 198,
     "LOCALE_HOURS_CONFLICT": 28,
     "LOCALE_RESERVATION_CONFLICT": 56
   }

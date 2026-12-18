@@ -33,8 +33,8 @@ describe("PlaceCatalog", () => {
 
     // KAI-258A adds thirteen canonical Nagano P0 records; keep this tied to
     // the current index.
-    expect(summary).toHaveLength(1231);
-    expect(full).toHaveLength(1231);
+    expect(summary).toHaveLength(1230);
+    expect(full).toHaveLength(1230);
     expect(summary[0].placeType).toBeTruthy();
     expect(full[0].content.en.name).toBeTruthy();
   });
@@ -47,14 +47,14 @@ describe("PlaceCatalog", () => {
 
   it("creates canonical records for the complete catalog (full index)", () => {
     const places = getFullPlaces();
-    expect(places).toHaveLength(1231);
+    expect(places).toHaveLength(1230);
     expect(places.every((place) => place.placeType)).toBe(true);
     expect(places.every((place) => Array.isArray(place.tags))).toBe(true);
   });
 
-  it("summary catalogue is complete for list surfaces (1231 records)", () => {
+  it("summary catalogue is complete for list surfaces (1230 records)", () => {
     const summary = getLoadedLitePlaces();
-    expect(summary).toHaveLength(1231);
+    expect(summary).toHaveLength(1230);
     expect(summary.every((place) => place.id)).toBe(true);
     expect(summary.every((place) => place.name)).toBe(true);
     expect(summary.every((place) => place.prefecture)).toBe(true);
@@ -71,7 +71,7 @@ describe("PlaceCatalog", () => {
   it("keeps official website links destination-only", () => {
     const places = getFullPlaces();
     expect(places.filter((place) => place.placeType === "hub")).toHaveLength(
-      162,
+      161,
     );
     expect(
       places.filter((place) => place.placeType === "destination"),
@@ -132,8 +132,8 @@ describe("PlaceCatalog", () => {
     const enPlaces = getAvailablePlaces("en");
     const jaPlaces = getAvailablePlaces("ja");
 
-    expect(enPlaces).toHaveLength(1231);
-    expect(jaPlaces).toHaveLength(1231);
+    expect(enPlaces).toHaveLength(1230);
+    expect(jaPlaces).toHaveLength(1230);
 
     const enIds = enPlaces.map((place) => place.id).sort();
     const jaIds = jaPlaces.map((place) => place.id).sort();

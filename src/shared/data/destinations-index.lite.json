@@ -52865,105 +52865,6 @@
     "editorialLifecycle": "published"
   },
   {
-    "id": "ueno-taito",
-    "name": "Ueno (Taito)",
-    "nameJa": "上野",
-    "role": "hub",
-    "municipalityId": "Tokyo:taito",
-    "prefecture": "Tokyo",
-    "region": "Kanto",
-    "categories": ["History", "Art", "Museum", "Parks"],
-    "tags": ["Museums", "Cherry Blossoms", "Street Food"],
-    "heroImage": "https://images.unsplash.com/photo-1556326059-3cfc41f90fb1?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    "image": "https://images.unsplash.com/photo-1556326059-3cfc41f90fb1?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    "description": "A cultural hub featuring a massive park, Japan's oldest zoo, major national museums, and the bustling Ameyoko market.",
-    "highlights": ["Tokyo National Museum", "Ueno Zoo", "Ameyoko Street"],
-    "coordinates": {
-      "lat": 35.7161484,
-      "lng": 139.777257
-    },
-    "status": "published",
-    "season": {
-      "spring": 10,
-      "summer": 7,
-      "autumn": 9,
-      "winter": 8
-    },
-    "bestMonths": [3, 4, 10, 11],
-    "bestSeason": "Spring & Autumn",
-    "weatherDependence": "moderate",
-    "totalTripHours": 8,
-    "walkingMin": 60,
-    "indoorPercent": 50,
-    "recommendedVisitHours": {
-      "min": 8,
-      "max": 14
-    },
-    "collections": [],
-    "ratings": {
-      "overall": 9,
-      "couple": 8.5,
-      "summer": 7,
-      "winter": 8,
-      "rain": 8.5,
-      "food": 8.5,
-      "photography": 8.5,
-      "relaxation": 8,
-      "value": 9.5,
-      "uniqueness": 9
-    },
-    "ratingMetadata": {
-      "rubricVersion": 2,
-      "method": "manual",
-      "confidence": "high"
-    },
-    "scoreMetadata": {
-      "state": "estimated",
-      "value": 5.8,
-      "rubricVersion": "kai-89-overall-v2",
-      "confidence": "low",
-      "coverage": 0.6,
-      "provenance": {
-        "sourceClass": "model",
-        "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.6,\"significance\":\"absent\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"transport-1\"}"
-      },
-      "noteKey": "destination.scoreEstimatedNote"
-    },
-    "travelEstimate": {
-      "confidence": "high"
-    },
-    "transportOptions": {
-      "train": 45
-    },
-    "admission": {
-      "state": "not_applicable",
-      "provenance": "none",
-      "reasonCode": "hub_budget_not_applicable",
-      "cost": {
-        "kind": "not_applicable"
-      },
-      "scope": "open_area",
-      "basis": "The catalogue identity is the Ueno (Taito) hub/aggregate, not one operator-controlled admission product; destination-level admission is not applicable."
-    },
-    "localTransport": {
-      "detail": "Canonical arrival Ueno Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
-      "kind": "unavailable",
-      "reason": "fare_not_found"
-    },
-    "walkingIntensity": "high",
-    "comfort": {
-      "heatTolerance": 6,
-      "rainFriendly": 6,
-      "walkingIntensity": 5
-    },
-    "businessHours": "Open access",
-    "openingHours": "09:00 - 17:00",
-    "relationships": {
-      "parentDestinationId": "taito-city"
-    },
-    "editorialLifecycle": "published"
-  },
-  {
     "id": "ueno-zoo",
     "name": "Ueno Zoo",
     "nameJa": "東京都恩賜上野動物園",
@@ -53079,7 +52980,7 @@
       }
     ],
     "relationships": {
-      "parentDestinationId": "ueno-taito"
+      "parentDestinationId": "taito-city"
     },
     "editorialLifecycle": "published"
   },

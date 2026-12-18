@@ -213,7 +213,7 @@ describe("KAI-257 Top Sights and Geographic Relationship Integrity", () => {
       expect(sightIds).toContain("bizan-ropeway-tokushima");
     });
 
-    it("City Hub: Taito City Top Sights contains POIs and excludes sub-hub ueno-taito", () => {
+    it("City Hub: Taito City Top Sights contains POIs", () => {
       const taito = byId.get("taito-city")!;
       const sights =
         DestinationRelationshipService.getFeaturedChildDestinations(taito);
@@ -222,8 +222,6 @@ describe("KAI-257 Top Sights and Geographic Relationship Integrity", () => {
       expect(sightIds).toContain("national-museum-western-art-tokyo");
       expect(sightIds).toContain("ueno-park");
       expect(sightIds).toContain("tokyo-national-museum");
-
-      expect(sightIds).not.toContain("ueno-taito");
     });
 
     it("Town Hub: Fujikawaguchiko Town contains Fuji Five Lakes, not Kofu City", () => {

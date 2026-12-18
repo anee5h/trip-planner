@@ -15026,18 +15026,6 @@
     }
   },
   {
-    "id": "ueno-taito",
-    "name": "Ueno (Taito)",
-    "prefecture": "Tokyo",
-    "region": "Kanto",
-    "role": "hub",
-    "kind": "attraction",
-    "status": "published",
-    "relationships": {
-      "parentDestinationId": "taito-city"
-    }
-  },
-  {
     "id": "ueno-zoo",
     "name": "Ueno Zoo",
     "prefecture": "Tokyo",
@@ -15046,7 +15034,7 @@
     "kind": "zoo",
     "status": "published",
     "relationships": {
-      "parentDestinationId": "ueno-taito"
+      "parentDestinationId": "taito-city"
     }
   },
   {

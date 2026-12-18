@@ -3363,3 +3363,21 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### utsunomiya-oya
 
 - Changed paths: `name`, `tags`, `highlights`, `editorial.changes`, `nameJa`, `content.en.name`, `content.en.highlights`, `content.ja.name`, `content.ja.highlights`.
+
+## 46. Merge the Ueno (Taito) area hub into the Taito City ward hub
+
+- Date: 2026-12-19.
+- Reason: ueno-taito (Ueno (Taito)) duplicated the Taito City ward hub in Tokyo:taito and read as the ward itself. The hub record is removed and its only child, ueno-zoo, is re-parented to taito-city. Ueno Park, Ueno Zoo and the other Ueno sights stay as POIs under Taito City.
+- Related PR: [PR #805](https://github.com/anee5h/trip-planner/pull/805) (Open).
+- Canonical SHA-256: `68d6d64407f2` → `0906978a2247`.
+- Revert: no.
+
+- Sources: none.
+
+### ueno-taito
+
+- Changed paths: `(whole destination record)`.
+
+### ueno-zoo
+
+- Changed paths: `relationships.parentDestinationId`.

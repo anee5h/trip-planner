@@ -16,8 +16,8 @@
     "runtimeCatalogueLoader": "Vitest setup: loadLiteIndex and loadRelationshipIndex",
     "visitDate": "2026-11-02"
   },
-  "destinationCount": 1231,
-  "caseCount": 114483,
+  "destinationCount": 1230,
+  "caseCount": 114390,
   "fieldHashes": {
     "abashiri": {
       "estimate.output.accommodation": "e33f0a81e62ab3a8da128bcbb62332e3cf8997ca82a4f47d14017f4f568eedf7",
@@ -32860,35 +32860,6 @@
       "planCost.output.totalRange": "a7c1ad2443011e83bad7c1299cfe4fcc6c2e3ff5f2532aa2e23cce6a29a9e631",
       "planCost.widgetNotes.completeness": "c40360387790c12fc8c1ee444c9abc57b775fb842b6ddb5edcac065187975025",
       "planCost.widgetNotes.quality": "309a8a3162ebefbc01ab64b475dd65f0c5a45973951eae17c381dcc8daffe86f"
-    },
-    "ueno-taito": {
-      "estimate.output.accommodation": "bcb4fcf656ee142d3fdb5a7fe821ebc4e6054aa6ecfdf0523f12cd32f075356a",
-      "estimate.output.bounded": "26e53060a86c2a785ad75a1cf0cb7f8561878905dfd99e79d765e2183d7a7a64",
-      "estimate.output.completeness": "357f42b60292e1ef8cfc702e3df018caee502200ff2df528c131368d72f593f6",
-      "estimate.output.components": "07d9c379a3fd019b14117c7a63a8a9e407cd824565e3301fcbb726513841aa93",
-      "estimate.output.estimateQuality": "3eb08a0dc0804f5560f0a30b86ea1b05fd2213c0273c4ccd4976d6a4919fd60f",
-      "estimate.output.evidenceCompleteness": "01f99bcc7981cddca2e72a8034d42df050d81d9fdd78e6c797c04a12be1dd252",
-      "estimate.output.kind": "29fe40ef96866b36b8a9d7e969c07a97475e320ad75a5ff644c94cf9e18ce87d",
-      "estimate.output.knownSubtotal": "d53e90f8deab6054e8116b010e0cb2699dd35a8abe6e61273af6fedecaab9f7f",
-      "estimate.output.missingComponents": "dfea56dc77555f592c41ba5068173ff68ea86190e5ebae8df8f5488052a06fd7",
-      "estimate.output.total": "aebafdcc35e7c1265125cfe674bb85688bcae89a1511e9d99f5a6869bc3b7308",
-      "estimate.widgetNotes.missingComponents": "dfea56dc77555f592c41ba5068173ff68ea86190e5ebae8df8f5488052a06fd7",
-      "estimate.widgetNotes.quality": "3eb08a0dc0804f5560f0a30b86ea1b05fd2213c0273c4ccd4976d6a4919fd60f",
-      "planCost.output.accommodation": "ed64a1ca05010765419793035ed752532f3015afa85505054d0c195960e622b8",
-      "planCost.output.admission": "8568cfd251fb239d46c79b5d8e0a6a8ad589eb343ed0a036afcf431945211997",
-      "planCost.output.assumptions": "ab93844051ae37e5ff491ed370ab84f0cda6207df2b30ab57799dac682e3fe8c",
-      "planCost.output.completeness": "4896586e1c21ed6b584331e4b4dc9efda3c969cad7689d06b7cb6e801c3bab4c",
-      "planCost.output.confidence": "1d3ab92e024f90c987025de15bc0012c9d0139473c4a75cee52a29c29554a222",
-      "planCost.output.estimateQuality": "1d3ab92e024f90c987025de15bc0012c9d0139473c4a75cee52a29c29554a222",
-      "planCost.output.hasNumericTotal": "0daa13ab5beb2d3c2fa6af04aec5c6eea63d4ff0bb6daee10c4a25fa1b7c0cc3",
-      "planCost.output.knownSubtotal": "42ba320301eb29ca9b0b027cc5c23c3a4545ef3935114d7efb4c355878d59f94",
-      "planCost.output.localTransit": "8568cfd251fb239d46c79b5d8e0a6a8ad589eb343ed0a036afcf431945211997",
-      "planCost.output.meals": "d4e5376836884ac7c8a6a8bc4c4b0871e64e465cebf3cf4a33fef01649780b7b",
-      "planCost.output.originTransport": "645d8042a1282370332aaba6a415f825bbb8a0d8ba01a75fe5474b5d141a9d90",
-      "planCost.output.parking": "8568cfd251fb239d46c79b5d8e0a6a8ad589eb343ed0a036afcf431945211997",
-      "planCost.output.totalRange": "e6e6069c862f9f2ce147274b805bbd03f656a30245685172fc8f7b2c3c33d36d",
-      "planCost.widgetNotes.completeness": "4896586e1c21ed6b584331e4b4dc9efda3c969cad7689d06b7cb6e801c3bab4c",
-      "planCost.widgetNotes.quality": "1d3ab92e024f90c987025de15bc0012c9d0139473c4a75cee52a29c29554a222"
     },
     "ueno-zoo": {
       "estimate.output.accommodation": "46484c561d6e844ac1de1d695c65783d34f3573c70c2f45b160b46128abb16db",

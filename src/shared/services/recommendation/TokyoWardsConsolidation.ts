@@ -33,8 +33,7 @@ export const TOKYO_WARDS_DIVERSITY_BONUS_MAX = 6;
  * The 23 special-ward municipalities, derived from the catalogue's 23
  * `kind === "ward"` hubs. Membership covers every hub inside these
  * municipalities — the ward hub itself plus ward-area hubs such as
- * `ueno-taito` (Taito). Other Tokyo
- * municipalities (Machida, Hachioji, …) are never members.
+ * `odaiba-minato` (Koto). Other Tokyo municipalities (Machida, Hachioji, …) are never members.
  */
 export const TOKYO_23_WARDS_MUNICIPALITIES: ReadonlySet<string> = new Set([
   "Tokyo:adachi",
