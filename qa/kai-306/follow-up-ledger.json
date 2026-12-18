@@ -69594,6 +69594,397 @@
           ]
         }
       ]
+    },
+    {
+      "id": "tokyo-station-poi-oya-name",
+      "sequence": 45,
+      "date": "2026-12-18",
+      "title": "Reclassify Tokyo Station as a station POI and rename Utsunomiya & Oya to Oya",
+      "baseCommit": "3094414acecc9b3230ac61aca83084a2692a93f8",
+      "pr": {
+        "label": "PR #800",
+        "status": "Open",
+        "url": "https://github.com/anee5h/trip-planner/pull/800"
+      },
+      "reason": "Tokyo Station is a single railway station inside Chiyoda, not a city or ward hub, so it moves from role hub to a station POI with a POI admission reason and a model-derived visit window. Utsunomiya City already exists as its own hub, so the Oya area record is named Oya and drops the city-level gyoza highlight and tag. Oya Kannon is the main image of Oya-ji Temple per Wikipedia.",
+      "validation": {
+        "automated": [
+          "npm run sync-destination-details",
+          "npm run audit:kai-306",
+          "npm run check:catalog-ci",
+          "Legacy catalogue budget regression test",
+          "OriginAreaService station-anchor test"
+        ],
+        "manual": [
+          "Read the English and Japanese Wikipedia pages for Oya-ji on 2026-12-18 to confirm the Oya Kannon belongs to the temple. The record's own official site (www.oya-official.jp) did not resolve from this environment on 2026-12-18, so it was not used as evidence."
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/%C5%8Cya-ji",
+          "checkedOn": "2026-12-18"
+        }
+      ],
+      "kind": "catalogue-maintenance",
+      "beforeCanonicalSha256": "62a5ce32b223b9ffa5042fbd1bc856b7950b81a162c8e737ca84d9d6e82f3166",
+      "afterCanonicalSha256": "68d6d64407f234cd66c7ab8c456d91392937525b0fda77098385195115fe5255",
+      "records": [
+        {
+          "id": "tokyo-station-chiyoda",
+          "changes": [
+            {
+              "path": ["categories"],
+              "beforePresent": true,
+              "before": ["City", "History", "Food", "Shopping"],
+              "afterPresent": true,
+              "after": ["Railway", "History", "Food", "Shopping"],
+              "beforeParentKeys": [
+                "id",
+                "name",
+                "prefecture",
+                "region",
+                "categories",
+                "heroImage",
+                "image",
+                "totalTripHours",
+                "walkingMin",
+                "indoorPercent",
+                "ratings",
+                "crowd",
+                "season",
+                "bestMonths",
+                "tags",
+                "coordinates",
+                "comfort",
+                "transportOptions",
+                "highlights",
+                "description",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "bestSeason",
+                "weatherDependence",
+                "imageMetadata",
+                "status",
+                "travelEstimate",
+                "collections",
+                "relationships",
+                "role",
+                "walkingIntensity",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "businessHours",
+                "editorial",
+                "nameJa",
+                "content",
+                "ratingMetadata",
+                "reservationJa",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "municipalityId",
+                "seasonMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId"
+              ],
+              "afterParentKeys": [
+                "id",
+                "name",
+                "prefecture",
+                "region",
+                "categories",
+                "heroImage",
+                "image",
+                "totalTripHours",
+                "walkingMin",
+                "indoorPercent",
+                "ratings",
+                "crowd",
+                "season",
+                "bestMonths",
+                "tags",
+                "coordinates",
+                "comfort",
+                "transportOptions",
+                "highlights",
+                "description",
+                "reservation",
+                "parking",
+                "notes",
+                "schemaVersion",
+                "bestSeason",
+                "weatherDependence",
+                "imageMetadata",
+                "status",
+                "travelEstimate",
+                "collections",
+                "relationships",
+                "kind",
+                "role",
+                "walkingIntensity",
+                "ratingsSchemaVersion",
+                "recommendedVisitHours",
+                "businessHours",
+                "editorial",
+                "nameJa",
+                "content",
+                "ratingMetadata",
+                "reservationJa",
+                "parkingJa",
+                "openingHours",
+                "openingHoursJa",
+                "municipalityId",
+                "seasonMetadata",
+                "scoreMetadata",
+                "admission",
+                "localTransport",
+                "wikipediaTitle",
+                "wikipediaLanguage",
+                "wikipediaUrl",
+                "wikipediaPageId",
+                "wikidataId",
+                "durationMetadata"
+              ]
+            },
+            {
+              "path": ["role"],
+              "beforePresent": true,
+              "before": "hub",
+              "afterPresent": true,
+              "after": "poi"
+            },
+            {
+              "path": ["recommendedVisitHours", "min"],
+              "beforePresent": true,
+              "before": 4,
+              "afterPresent": true,
+              "after": 0.5
+            },
+            {
+              "path": ["recommendedVisitHours", "max"],
+              "beforePresent": true,
+              "before": 10,
+              "afterPresent": true,
+              "after": 1.5
+            },
+            {
+              "path": ["editorial", "fieldSources", "recommendedVisitHours"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "type": "calculated",
+                  "url": "catalogue-model://kai-89",
+                  "title": "duration-model-v1; kind band 'station'",
+                  "accessedAt": "2026-08-14"
+                }
+              ],
+              "beforeParentKeys": ["season", "bestMonths"],
+              "afterParentKeys": [
+                "season",
+                "bestMonths",
+                "recommendedVisitHours"
+              ]
+            },
+            {
+              "path": ["editorial", "changes"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "changedAt": "2026-12-18",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Reclassified from a Chiyoda ward-area hub to a station POI inside Chiyoda; visit hours and admission reason re-derived for a POI.",
+                  "method": "assisted"
+                }
+              ],
+              "beforeParentKeys": [
+                "lifecycle",
+                "sources",
+                "freshness",
+                "checkedAt",
+                "reviewedAt",
+                "reviewedBy",
+                "changeSummary",
+                "fieldSources"
+              ],
+              "afterParentKeys": [
+                "lifecycle",
+                "sources",
+                "freshness",
+                "checkedAt",
+                "reviewedAt",
+                "reviewedBy",
+                "changeSummary",
+                "fieldSources",
+                "changes"
+              ]
+            },
+            {
+              "path": ["admission", "reasonCode"],
+              "beforePresent": true,
+              "before": "hub_budget_not_applicable",
+              "afterPresent": true,
+              "after": "no_single_admission_product"
+            },
+            {
+              "path": ["admission", "basis"],
+              "beforePresent": true,
+              "before": "The catalogue identity is the Tokyo Station hub/aggregate, not one operator-controlled admission product; destination-level admission is not applicable.",
+              "afterPresent": true,
+              "after": "The catalogue identity is Tokyo Station as a railway station and open concourse area, not one operator-controlled admission product; rail fares, shops and separate facilities are excluded."
+            },
+            {
+              "path": ["kind"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": "station"
+            },
+            {
+              "path": ["durationMetadata"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": {
+                "method": "model",
+                "modelVersion": "duration-model-v1",
+                "confidence": "medium",
+                "basis": "kind band 'station'"
+              }
+            }
+          ]
+        },
+        {
+          "id": "utsunomiya-oya",
+          "changes": [
+            {
+              "path": ["name"],
+              "beforePresent": true,
+              "before": "Utsunomiya & Oya",
+              "afterPresent": true,
+              "after": "Oya"
+            },
+            {
+              "path": ["tags"],
+              "beforePresent": true,
+              "before": ["Unique", "Foodie", "Underground"],
+              "afterPresent": true,
+              "after": ["Unique", "Underground"]
+            },
+            {
+              "path": ["highlights"],
+              "beforePresent": true,
+              "before": [
+                "Oya Underground Stone Quarry Chamber",
+                "Oya Kannon Carved Cliff Buddha",
+                "Utsunomiya Gyoza Dining"
+              ],
+              "afterPresent": true,
+              "after": [
+                "Oya Underground Stone Quarry Chamber",
+                "Oya Kannon Carved Cliff Buddha at Oya-ji Temple",
+                "Oya Stone Quarry Landscape"
+              ]
+            },
+            {
+              "path": ["editorial", "changes"],
+              "beforePresent": false,
+              "before": null,
+              "afterPresent": true,
+              "after": [
+                {
+                  "changedAt": "2026-12-18",
+                  "changedBy": "Meguruto editorial",
+                  "summary": "Renamed from Utsunomiya & Oya to Oya; removed the city-level gyoza highlight and tag, which belong to Utsunomiya City.",
+                  "method": "assisted"
+                }
+              ],
+              "beforeParentKeys": [
+                "lifecycle",
+                "sources",
+                "freshness",
+                "checkedAt",
+                "reviewedAt",
+                "reviewedBy",
+                "changeSummary",
+                "fieldSources"
+              ],
+              "afterParentKeys": [
+                "lifecycle",
+                "sources",
+                "freshness",
+                "checkedAt",
+                "reviewedAt",
+                "reviewedBy",
+                "changeSummary",
+                "fieldSources",
+                "changes"
+              ]
+            },
+            {
+              "path": ["nameJa"],
+              "beforePresent": true,
+              "before": "宇都宮・大谷エリア",
+              "afterPresent": true,
+              "after": "大谷エリア"
+            },
+            {
+              "path": ["content", "en", "name"],
+              "beforePresent": true,
+              "before": "Utsunomiya & Oya",
+              "afterPresent": true,
+              "after": "Oya"
+            },
+            {
+              "path": ["content", "en", "highlights"],
+              "beforePresent": true,
+              "before": [
+                "Oya Underground Stone Quarry Chamber",
+                "Oya Kannon Carved Cliff Buddha",
+                "Utsunomiya Gyoza Dining"
+              ],
+              "afterPresent": true,
+              "after": [
+                "Oya Underground Stone Quarry Chamber",
+                "Oya Kannon Carved Cliff Buddha at Oya-ji Temple",
+                "Oya Stone Quarry Landscape"
+              ]
+            },
+            {
+              "path": ["content", "ja", "name"],
+              "beforePresent": true,
+              "before": "宇都宮・大谷エリア",
+              "afterPresent": true,
+              "after": "大谷エリア"
+            },
+            {
+              "path": ["content", "ja", "highlights"],
+              "beforePresent": true,
+              "before": [
+                "大谷資料館の巨大地下空間",
+                "大谷観音の崖彫り仏像",
+                "宇都宮餃子食べ歩き"
+              ],
+              "afterPresent": true,
+              "after": [
+                "大谷資料館の巨大地下空間",
+                "大谷寺の大谷観音（崖彫り仏像）",
+                "大谷石の採掘跡の景観"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

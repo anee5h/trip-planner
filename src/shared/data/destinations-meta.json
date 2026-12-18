@@ -14447,8 +14447,8 @@
     "name": "Tokyo Station",
     "prefecture": "Tokyo",
     "region": "Kanto",
-    "role": "hub",
-    "kind": "attraction",
+    "role": "poi",
+    "kind": "station",
     "status": "published",
     "relationships": {
       "parentDestinationId": "chiyoda-city"
@@ -15289,7 +15289,7 @@
   },
   {
     "id": "utsunomiya-oya",
-    "name": "Utsunomiya & Oya",
+    "name": "Oya",
     "prefecture": "Tochigi",
     "region": "Kanto",
     "role": "poi",

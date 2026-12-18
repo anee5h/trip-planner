@@ -33,7 +33,7 @@ export const TOKYO_WARDS_DIVERSITY_BONUS_MAX = 6;
  * The 23 special-ward municipalities, derived from the catalogue's 23
  * `kind === "ward"` hubs. Membership covers every hub inside these
  * municipalities — the ward hub itself plus ward-area hubs such as
- * `tokyo-station-chiyoda` (Chiyoda) and `ueno-taito` (Taito). Other Tokyo
+ * `ueno-taito` (Taito). Other Tokyo
  * municipalities (Machida, Hachioji, …) are never members.
  */
 export const TOKYO_23_WARDS_MUNICIPALITIES: ReadonlySet<string> = new Set([
@@ -86,7 +86,7 @@ export function getWardGroup(
 }
 
 export interface TokyoWardsGroupMetadata {
-  /** Every grouped hub — may exceed 23 (e.g. Tokyo Station, Ueno). */
+  /** Every grouped hub — may exceed 23 (e.g. Ueno, Odaiba). */
   memberCount: number;
   /** Unique special-ward municipalities among the members — never > 23. */
   wardCount: number;
@@ -112,8 +112,8 @@ export interface TokyoWardStats {
  *
  * - wardCount: unique special-ward municipalityIds among the members
  *   (capped at 23 by TOKYO_23_WARDS_MUNICIPALITIES);
- * - memberIds: every grouped hub, including ward-area hubs such as Tokyo
- *   Station or Ueno that do not add a ward;
+ * - memberIds: every grouped hub, including ward-area hubs such as Ueno
+ *   or Odaiba that do not add a ward;
  * - wardHubIds: one canonical `kind === "ward"` hub per matching
  *   municipality, falling back to the pool's canonical hub when that
  *   municipality's own ward hub was not an eligible member.

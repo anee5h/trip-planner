@@ -171,7 +171,7 @@ export function getExperienceFamily(
 export interface DetailRailCompositionInput {
   destinationId: string;
   isHub: boolean;
-  /** Area hubs nested inside a ward/city hub (e.g. Tokyo Station) still preview nearby places. */
+  /** Area hubs nested inside a ward/city hub (e.g. Ueno) still preview nearby places. */
   isNestedAreaHub?: boolean;
   featuredChildSights: readonly Destination[];
   hubMoreDestinations: readonly Destination[];

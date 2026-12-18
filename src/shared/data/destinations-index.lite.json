@@ -50753,11 +50753,12 @@
     "id": "tokyo-station-chiyoda",
     "name": "Tokyo Station",
     "nameJa": "東京駅（丸の内赤れんが駅舎）",
-    "role": "hub",
+    "kind": "station",
+    "role": "poi",
     "municipalityId": "Tokyo:chiyoda",
     "prefecture": "Tokyo",
     "region": "Kanto",
-    "categories": ["City", "History", "Food", "Shopping"],
+    "categories": ["Railway", "History", "Food", "Shopping"],
     "tags": [
       "Iconic",
       "Historic Architecture",
@@ -50796,8 +50797,8 @@
     "walkingMin": 40,
     "indoorPercent": 85,
     "recommendedVisitHours": {
-      "min": 4,
-      "max": 10
+      "min": 0.5,
+      "max": 1.5
     },
     "collections": [],
     "ratings": {
@@ -50840,12 +50841,12 @@
     "admission": {
       "state": "not_applicable",
       "provenance": "none",
-      "reasonCode": "hub_budget_not_applicable",
+      "reasonCode": "no_single_admission_product",
       "cost": {
         "kind": "not_applicable"
       },
       "scope": "open_area",
-      "basis": "The catalogue identity is the Tokyo Station hub/aggregate, not one operator-controlled admission product; destination-level admission is not applicable."
+      "basis": "The catalogue identity is Tokyo Station as a railway station and open concourse area, not one operator-controlled admission product; rail fares, shops and separate facilities are excluded."
     },
     "localTransport": {
       "kind": "not_applicable",
@@ -53732,20 +53733,20 @@
   },
   {
     "id": "utsunomiya-oya",
-    "name": "Utsunomiya & Oya",
-    "nameJa": "宇都宮・大谷エリア",
+    "name": "Oya",
+    "nameJa": "大谷エリア",
     "municipalityId": "Tochigi:utsunomiya",
     "prefecture": "Tochigi",
     "region": "Kanto",
     "categories": ["History", "Food"],
-    "tags": ["Unique", "Foodie", "Underground"],
+    "tags": ["Unique", "Underground"],
     "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Utsunomiya_Oya-ji_Temple.JPG/1920px-Utsunomiya_Oya-ji_Temple.JPG",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Utsunomiya_Oya-ji_Temple.JPG/1920px-Utsunomiya_Oya-ji_Temple.JPG",
     "description": "A unique destination near Utsunomiya featuring Oya History Museum's vast underground stone quarry chamber and Oya Kannon Buddha.",
     "highlights": [
       "Oya Underground Stone Quarry Chamber",
-      "Oya Kannon Carved Cliff Buddha",
-      "Utsunomiya Gyoza Dining"
+      "Oya Kannon Carved Cliff Buddha at Oya-ji Temple",
+      "Oya Stone Quarry Landscape"
     ],
     "coordinates": {
       "lat": 36.5955648,
