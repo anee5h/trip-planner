@@ -4,7 +4,11 @@
   "prefecture": "Tokyo",
   "region": "Kanto",
   "categories": ["Theme Park"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Yomiuriland-20100411.jpg/1280px-Yomiuriland-20100411.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg/1280px-Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg",
+  "heroImageSubject": {
+    "en": "Jewellumination lights with the carousel, Ferris wheel and Bandit roller coaster at Yomiuriland",
+    "ja": "よみうりランドのジュエルミネーションと観覧車・コースター"
+  },
   "totalTripHours": 8,
   "walkingMin": 60,
   "indoorPercent": 20,
@@ -42,7 +46,7 @@
     "rainFriendly": 2,
     "walkingIntensity": 8
   },
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Yomiuriland-20100411.jpg/1280px-Yomiuriland-20100411.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg/1280px-Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg",
   "transportOptions": {
     "train": 60,
     "car": 60
@@ -57,10 +61,10 @@
   "parking": "Paid public parking options available nearby.",
   "schemaVersion": 2,
   "imageMetadata": {
-    "source": "Wikimedia Commons / Wikipedia",
-    "license": "CC-BY-SA / Public Domain",
-    "attribution": "Lead photograph of Yomiuriland via Wikipedia/Wikimedia Commons",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Yomiuriland"
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "lumoplank",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg"
   },
   "status": "published",
   "travelEstimate": {
@@ -91,10 +95,28 @@
       }
     ],
     "freshness": "current",
-    "checkedAt": "2026-08-02",
-    "reviewedAt": "2026-08-02",
+    "checkedAt": "2026-12-18",
+    "reviewedAt": "2026-12-18",
     "reviewedBy": "Meguruto Editorial Reviewer",
-    "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration"
+    "changeSummary": "KAI-541: replace spring blossom hero photo with winter Jewellumination image",
+    "fieldSources": {
+      "heroImage": [
+        {
+          "type": "wikipedia",
+          "url": "https://commons.wikimedia.org/wiki/File:Yomiuriland_and_Tokyo_City_Keiba_Illuminations_-_Yomiuriland_11093.jpg",
+          "title": "Yomiuriland and Tokyo City Keiba Illuminations — Yomiuriland 11093",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    },
+    "changes": [
+      {
+        "changedAt": "2026-12-18",
+        "changedBy": "Pi",
+        "method": "assisted",
+        "summary": "KAI-541: replaced spring cherry-blossom photo with CC0 winter Jewellumination image matching the Nov–Feb best months and illumination highlight."
+      }
+    ]
   },
   "nameJa": "よみうりランド",
   "content": {
