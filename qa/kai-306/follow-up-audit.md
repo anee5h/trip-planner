@@ -3368,7 +3368,7 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 
 - Date: 2026-12-19.
 - Reason: ueno-taito (Ueno (Taito)) duplicated the Taito City ward hub in Tokyo:taito and read as the ward itself. The hub record is removed and its only child, ueno-zoo, is re-parented to taito-city. Ueno Park, Ueno Zoo and the other Ueno sights stay as POIs under Taito City.
-- Related PR: Not yet opened (Local branch fix/merge-ueno-into-taito-city).
+- Related PR: [PR #805](https://github.com/anee5h/trip-planner/pull/805) (Open).
 - Canonical SHA-256: `68d6d64407f2` → `0906978a2247`.
 - Revert: no.
 

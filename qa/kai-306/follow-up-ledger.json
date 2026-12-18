@@ -69993,9 +69993,9 @@
       "title": "Merge the Ueno (Taito) area hub into the Taito City ward hub",
       "baseCommit": "43ecd8c23a4611fe6ddfe28c0139b0d58bd9846e",
       "pr": {
-        "label": "Not yet opened",
-        "status": "Local branch fix/merge-ueno-into-taito-city",
-        "url": null
+        "label": "PR #805",
+        "status": "Open",
+        "url": "https://github.com/anee5h/trip-planner/pull/805"
       },
       "reason": "ueno-taito (Ueno (Taito)) duplicated the Taito City ward hub in Tokyo:taito and read as the ward itself. The hub record is removed and its only child, ueno-zoo, is re-parented to taito-city. Ueno Park, Ueno Zoo and the other Ueno sights stay as POIs under Taito City.",
       "validation": {
