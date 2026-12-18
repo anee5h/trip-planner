@@ -301,10 +301,16 @@ function DestinationCard({
   const overnightCapacity = getOvernightCapacityThresholds(duration);
   const strongestReason = getPrimaryDisplayReason(match?.reasons ?? [], {
     overnight: isOvernight,
+    excludeCondition: true,
   });
-  const strongestReasonCopy = strongestReason
-    ? localizeRecommendationReason(strongestReason, locale)
-    : null;
+  const strongestReasonCopy =
+    strongestReason &&
+    strongestReason.code !== "generalHighlyRated" &&
+    strongestReason.code !== "generalSolidMatch" &&
+    strongestReason.code !== "editorialReviewPending" &&
+    strongestReason.code !== "weekendTransportExcluded"
+      ? localizeRecommendationReason(strongestReason, locale)
+      : null;
   const transportCostWarning = match?.reasons.find(
     (reason) => reason.code === "weekendTransportExcluded",
   );
@@ -830,14 +836,26 @@ function DestinationCard({
                   </span>
                 </div>
 
-                {strongestReasonCopy && (
-                  <div className="flex min-w-0 items-center gap-2 text-xs font-semibold text-slate-700 dark:text-slate-300">
+                {strongestReasonCopy ? (
+                  <div
+                    data-testid="destination-card-match-reason"
+                    className="flex min-w-0 items-center gap-2 text-xs font-semibold text-slate-700 dark:text-slate-300"
+                  >
                     <CheckCircle2 className="size-3.5 shrink-0 text-emerald-500" />
                     <span
                       className="truncate"
                       title={strongestReasonCopy.title}
                     >
                       {strongestReasonCopy.title}
+                    </span>
+                  </div>
+                ) : (
+                  <div
+                    data-testid="destination-card-match-reason"
+                    className="flex min-w-0 items-center gap-2 text-xs font-medium text-slate-500 dark:text-slate-300"
+                  >
+                    <span className="truncate">
+                      {t("ui.noSpecificMatchReason")}
                     </span>
                   </div>
                 )}

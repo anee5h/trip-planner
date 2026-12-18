@@ -12,6 +12,7 @@ import {
   TramFront,
   JapaneseYen,
   CheckCircle2,
+  Info,
   MapPin,
 } from "lucide-react";
 import type { Destination } from "@/shared/types/destination";
@@ -410,12 +411,16 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
     overnightReason && !overnightReason.code.startsWith("weekendTravel"),
   );
   const dayTripReason = !isOvernight
-    ? getPrimaryDisplayReason(scoredDestination.match?.reasons ?? [])
+    ? getPrimaryDisplayReason(scoredDestination.match?.reasons ?? [], {
+        excludeCondition: true,
+      })
     : undefined;
   const dayTripReasonLabel =
     dayTripReason &&
     dayTripReason.code !== "generalHighlyRated" &&
-    dayTripReason.code !== "generalSolidMatch"
+    dayTripReason.code !== "generalSolidMatch" &&
+    dayTripReason.code !== "editorialReviewPending" &&
+    dayTripReason.code !== "weekendTransportExcluded"
       ? localizeRecommendationReason(dayTripReason, locale).title
       : undefined;
   const reasonRepeatsCondition = reasonRepeatsConditionLine(
@@ -587,11 +592,23 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
 
           {/* A travel reason repeats the detailed row below, so keep only
               distinct weekend explanations such as weather guidance. */}
-          {showOvernightReason && overnightReason && (
-            <p className="mt-1 text-xs font-medium text-emerald-700 dark:text-emerald-300 sm:text-xs">
+          {isOvernight && showOvernightReason && overnightReason && (
+            <p
+              data-testid="home-card-match-reason"
+              className="mt-1 text-xs font-medium text-emerald-700 dark:text-emerald-300 sm:text-xs"
+            >
               {t(`recommendation.reasons.${overnightReason.code}.title`, {
                 ...(overnightReason.params ?? {}),
               })}
+            </p>
+          )}
+          {isOvernight && !overnightReason && (
+            <p
+              data-testid="home-card-match-reason"
+              className="mt-1 flex min-w-0 items-center gap-1 text-[11px] font-medium text-slate-500 dark:text-slate-300 sm:text-xs"
+            >
+              <Info className="size-3 shrink-0" aria-hidden="true" />
+              <span className="truncate">{t("ui.noSpecificMatchReason")}</span>
             </p>
           )}
 
@@ -636,13 +653,23 @@ export const HomeMatchCard: React.FC<HomeMatchCardProps> = ({
             {areaAndCategory}
           </p>
 
-          {dayTripReasonLabel && (
+          {!isOvernight && dayTripReasonLabel && (
             <p
+              data-testid="home-card-match-reason"
               className={`mt-1 flex min-w-0 items-center gap-1 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300 sm:text-xs ${reasonRepeatsCondition && !hasCriticalCondition ? "sm:hidden" : ""}`}
               title={dayTripReasonLabel}
             >
               <CheckCircle2 className="size-3 shrink-0" aria-hidden="true" />
               <span className="truncate">{dayTripReasonLabel}</span>
+            </p>
+          )}
+          {!isOvernight && !dayTripReasonLabel && (
+            <p
+              data-testid="home-card-match-reason"
+              className="mt-1 flex min-w-0 items-center gap-1 text-[11px] font-medium text-slate-500 dark:text-slate-300 sm:text-xs"
+            >
+              <Info className="size-3 shrink-0" aria-hidden="true" />
+              <span className="truncate">{t("ui.noSpecificMatchReason")}</span>
             </p>
           )}
 

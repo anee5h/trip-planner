@@ -930,6 +930,92 @@ describe("DestinationCard badges", () => {
     expect(badgeContainerText()).not.toContain("Shibuya Ward");
   });
 
+  it("prefers a concrete match reason over a condition-only reason", () => {
+    renderDest({
+      match: {
+        confidence: 91,
+        reasons: [
+          {
+            type: "Seasonal",
+            code: "conditionSeasonalMonth",
+            params: { month: "December" },
+            title: "Typical conditions for December",
+          },
+          {
+            type: "Transport",
+            code: "transportFastTrain",
+            params: { minutes: 12 },
+            title: "Fast Train Access",
+          },
+        ],
+      },
+    });
+
+    expect(host.textContent).toContain("Fast Train Access");
+    expect(host.textContent).not.toContain("Typical conditions for December");
+  });
+
+  it("says explicitly when a match has no specific reason", () => {
+    renderDest({
+      match: {
+        confidence: 70,
+        reasons: [
+          {
+            type: "General",
+            code: "generalHighlyRated",
+            title: "Highly Rated Choice",
+          },
+          {
+            type: "Seasonal",
+            code: "conditionUnknown",
+            title: "No forecast or seasonal guidance available",
+          },
+        ],
+      },
+    });
+
+    expect(
+      host.querySelector('[data-testid="destination-card-match-reason"]')
+        ?.textContent,
+    ).toContain("ui.noSpecificMatchReason");
+    expect(host.textContent).not.toContain("Highly Rated Choice");
+  });
+
+  it("marks an incomplete Explore estimate with a visible partial badge", () => {
+    const base = calculateTripEstimate({
+      dest: destination,
+      mode: "train",
+      homeCoords: state.homeStationCoords,
+      partySize: 2,
+      duration: "fullDay",
+    });
+    const resolvedBudgetEstimate = {
+      mode: "train",
+      validModes: ["train"],
+      estimate: {
+        ...base,
+        estimateQuality: "estimated",
+        completeness: "partial",
+      },
+    } as ExploreBudgetEstimate;
+    act(() =>
+      root.render(
+        <MemoryRouter>
+          <DestinationCard
+            destination={destination}
+            resolvedBudgetEstimate={resolvedBudgetEstimate}
+          />
+        </MemoryRouter>,
+      ),
+    );
+
+    const partial = host.querySelector('[data-evidence-state="partial"]');
+    expect(partial).not.toBeNull();
+    expect(partial?.textContent).toContain(
+      "planner.budgetEstimate.partialTotal",
+    );
+  });
+
   it("shows the canonical strongest recommendation reason without rendering the rest", () => {
     renderDest({
       match: {
