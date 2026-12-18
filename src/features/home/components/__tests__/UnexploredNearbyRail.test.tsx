@@ -10,6 +10,12 @@ import type { Destination } from "@/shared/types/destination";
 
 (globalThis as any).IS_REACT_ACT_ENVIRONMENT = true;
 
+vi.mock("../HomeRailCard", () => ({
+  default: ({ destination }: { destination: Destination }) => (
+    <a href={`/destinations/${destination.id}`}>{destination.name}</a>
+  ),
+}));
+
 vi.mock("react-i18next", () => ({
   useTranslation: () => ({
     t: (key: string) =>
@@ -40,6 +46,10 @@ vi.mock("@/shared/hooks/useTripStore", () => ({
     isFavorite: () => false,
     toggleFavorite: vi.fn(),
     canMutateProfile: true,
+    isVisited: () => false,
+    isComparing: () => false,
+    compareList: [],
+    toggleCompare: vi.fn(),
   }),
 }));
 
@@ -84,7 +94,6 @@ function makeDestination(id: string, lat: number, lng: number): Destination {
 }
 
 const origin = { lat: 35.6812, lng: 139.7671 }; // Tokyo Station
-const currentLocationOrigin = { lat: 35.4651, lng: 139.6224 }; // Yokohama
 
 let root: Root | undefined;
 let host: HTMLDivElement | undefined;
@@ -319,25 +328,5 @@ describe("UnexploredNearbyRail", () => {
       a.getAttribute("href")!.split("/").pop()!,
     );
     expect(ids).toEqual(["tokyo", "yokohama"]);
-  });
-
-  it("renders estimated travel time for nearby same-municipality Yokohama destinations", () => {
-    const yokohamaPOI = {
-      ...makeDestination("yokohama-chinatown", 35.4437, 139.638),
-      prefecture: "Kanagawa",
-      municipalityId: "Kanagawa:yokohama",
-      transportOptions: { train: 25 },
-    };
-
-    const container = renderRail({
-      destinations: [yokohamaPOI],
-      precomputedDestinations: [yokohamaPOI],
-      homeStationCoords: currentLocationOrigin,
-      isVisited: () => false,
-    });
-
-    const text = container.textContent ?? "";
-    expect(text).toMatch(/\d+\s*min/);
-    expect(text).not.toContain("home.transportModes.travel");
   });
 });

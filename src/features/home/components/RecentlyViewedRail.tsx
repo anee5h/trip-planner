@@ -3,7 +3,7 @@ import type React from "react";
 import { useTranslation } from "react-i18next";
 import type { Destination } from "@/shared/types/destination";
 import { ScrollContainer } from "@/shared/components/ui/ScrollContainer";
-import HomeMatchCard from "./HomeMatchCard";
+import HomeRailCard from "./HomeRailCard";
 import {
   HOME_RAIL_CARD_CLASS,
   HOME_RAIL_SECTION_SPACING,
@@ -75,14 +75,17 @@ export const RecentlyViewedRail: React.FC<RecentlyViewedRailProps> = ({
         >
           {destinations.map((destination) => (
             <div key={destination.id} className={HOME_RAIL_CARD_CLASS}>
-              <HomeMatchCard
+              <HomeRailCard
                 destination={destination}
                 rank={0}
-                showRank={false}
                 partySize={partySize}
                 carMode={carMode}
                 publicModes={publicModes}
-                travelDate={travelDate}
+                ferryTemporal={
+                  travelDate
+                    ? { travelDate: new Date(`${travelDate}T12:00:00`) }
+                    : undefined
+                }
                 duration={duration}
               />
             </div>

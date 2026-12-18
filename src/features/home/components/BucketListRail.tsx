@@ -7,7 +7,7 @@ import { useAuth } from "@/shared/hooks/useAuth";
 import { useAuthModal } from "@/shared/context/AuthModalContext";
 import { useTranslation } from "react-i18next";
 import { SectionViewAllLink } from "./SectionViewAllLink";
-import HomeMatchCard from "./HomeMatchCard";
+import HomeRailCard from "./HomeRailCard";
 import { ScrollContainer } from "@/shared/components/ui/ScrollContainer";
 import {
   HOME_RAIL_CARD_CLASS,
@@ -116,14 +116,17 @@ export const BucketListRail: React.FC<BucketListRailProps> = ({
         >
           {savedDestinations.map((dest, index) => (
             <div key={dest.id} className={HOME_RAIL_CARD_CLASS}>
-              <HomeMatchCard
+              <HomeRailCard
                 destination={dest}
                 rank={index + 1}
-                showRank={false}
                 partySize={partySize}
                 carMode={carMode}
                 publicModes={publicModes}
-                travelDate={travelDate}
+                ferryTemporal={
+                  travelDate
+                    ? { travelDate: new Date(`${travelDate}T12:00:00`) }
+                    : undefined
+                }
                 duration={duration}
               />
             </div>

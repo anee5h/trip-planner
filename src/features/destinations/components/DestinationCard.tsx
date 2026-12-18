@@ -155,7 +155,7 @@ interface DestinationCardProps {
   /** Detail-page rails use a denser card while retaining all actions. */
   compact?: boolean;
   /** Saved surfaces use the same card family with a mobile-only dense layout. */
-  variant?: "default" | "saved" | "browse";
+  variant?: "default" | "saved" | "browse" | "rail";
   /** Explicit current-page anchor for local/final-segment rails. */
   journeyOrigin?: Destination;
   journeyScope?: JourneyScope;
@@ -206,8 +206,10 @@ function DestinationCard({
 
   const scoredDestination = destination as Partial<ScoredDestination>;
   const match = scoredDestination.match;
+  const rail = variant === "rail" && !virtualGroup && !wardGroup;
   const browse = variant === "browse" && !virtualGroup && !wardGroup && !match;
-  const hub = browse && destination.role === "hub";
+  const compactCard = browse || rail;
+  const hub = compactCard && destination.role === "hub";
   const localizedDestination = getLocalizedPlace(destination, locale);
   const parent =
     DestinationRelationshipService.getParentDestination(destination);
@@ -494,7 +496,7 @@ function DestinationCard({
     navigateWithFreshSearch();
   };
   const handleCardClick = (event: React.MouseEvent<HTMLDivElement>) => {
-    if (!browse) return;
+    if (!compactCard) return;
     if ((event.target as Element).closest("a,button")) return;
     if (
       event.button !== 0 ||
@@ -521,7 +523,7 @@ function DestinationCard({
       undefined,
     );
   const dayTravelEstimate = useMemo(() => {
-    if (isOvernight || sameOriginAnchor) return undefined;
+    if ((isOvernight && !rail) || sameOriginAnchor) return undefined;
     const context = {
       homeStationCoords: journeyOriginCoords ?? undefined,
       originZoneId: journeyOriginZoneId,
@@ -547,6 +549,7 @@ function DestinationCard({
     );
   }, [
     isOvernight,
+    rail,
     sameOriginAnchor,
     destination,
     isLocalAccessJourney,
@@ -557,7 +560,8 @@ function DestinationCard({
     displayedBudgetMode,
     resolvedBudgetEstimate,
   ]);
-  const preferredTransport = isOvernight ? undefined : dayTravelEstimate;
+  const preferredTransport =
+    isOvernight && !rail ? undefined : dayTravelEstimate;
   // KAI-260: cards render the bounded traveller range even when the engine
   // used an explicit model/profile fallback. Evidence quality is disclosed
   // compactly, not used as a visibility gate.
@@ -700,7 +704,7 @@ function DestinationCard({
 
   const travelRow =
     !isMultiPlaceGroup &&
-    !match &&
+    (rail || !match) &&
     (() => {
       // The Tokyo wards group shows the fastest shared gateway
       // estimate across its members, not legacy transport options.
@@ -786,7 +790,7 @@ function DestinationCard({
       return (
         <div
           data-testid="destination-card-travel-time"
-          className={`flex min-w-0 flex-wrap items-start gap-x-1 gap-y-0.5 whitespace-normal ${isSavedVariant ? "text-[11px]" : ""} ${compact || browse ? "" : "md:col-span-2"}`}
+          className={`flex min-w-0 flex-wrap items-start gap-x-1 gap-y-0.5 whitespace-normal ${isSavedVariant ? "text-[11px]" : ""} ${compact || compactCard ? "" : "md:col-span-2"}`}
         >
           <Icon className="mr-0 mt-0.5 size-3.5 shrink-0 text-slate-500 md:size-4" />
           {scopeLabel && !isSameAnchor && (
@@ -811,7 +815,7 @@ function DestinationCard({
             <span
               data-testid="destination-card-transport-mode"
               className={
-                browse && mode !== "shinkansen"
+                compactCard && mode !== "shinkansen"
                   ? "sr-only"
                   : "shrink-0 text-[10px] font-bold text-slate-500 dark:text-slate-400 md:text-xs"
               }
@@ -868,7 +872,7 @@ function DestinationCard({
       )}
     </>
   );
-  const entry = browse ? cardAdmission(destination) : null;
+  const entry = compactCard ? cardAdmission(destination) : null;
   const regionLabel = [
     formatPrefecture(destination.prefecture, locale),
     localizePlaceLabel(destination.region, locale),
@@ -886,23 +890,98 @@ function DestinationCard({
             : (locale === "ja" ? "〜" : "–") + formatYenAmount(entry[1]))
         : null;
   const name = formatPlaceName(localizedDestination, locale);
+  const metaNode = hub ? (
+    <HubSummary id={destination.id} fallback={typeLabel ?? locationLabel} />
+  ) : sortedCollections.length ? (
+    <div className="relative z-10 flex min-w-0 max-w-full flex-wrap gap-1">
+      {sortedCollections.map((col) => (
+        <Link
+          key={col.id}
+          to={`/collections/${col.slug}`}
+          className="inline-flex min-h-6 max-w-full items-center"
+        >
+          <CollectionBadge collection={col} size="sm" />
+        </Link>
+      ))}
+    </div>
+  ) : (
+    <span>{typeLabel ?? locationLabel}</span>
+  );
+  const visitDurationNode =
+    hasCuratedVisitHours || (isOvernight && durationEst) ? (
+      <span
+        data-testid="destination-card-visit-duration"
+        className="ml-auto inline-flex items-center gap-1 text-right"
+      >
+        <Timer aria-hidden className="size-4 shrink-0" />
+        <span className="sr-only">{t("ui.visitTime")} </span>
+        {isOvernight && durationEst
+          ? formatTripDurationLabel(durationEst, locale)
+          : formatEffectiveVisitDuration(destination, locale)}
+      </span>
+    ) : null;
+  const entryOrRegionNode = (
+    <span
+      data-testid="destination-card-entry-or-region"
+      className="ml-auto inline-flex items-center gap-1 text-right tabular-nums"
+    >
+      {entryLabel ? (
+        <>
+          <Ticket aria-hidden className="size-4 shrink-0" />
+          <span className="sr-only">{t("ui.adultEntry")} </span>
+          {entryLabel}
+        </>
+      ) : (
+        regionLabel
+      )}
+    </span>
+  );
+  const localAccessNode = isLocalAccessJourney && (
+    <p data-testid="journey-scope">
+      {localAccessUnavailable
+        ? t("ui.noLocalAccess")
+        : t("ui.localFrom", {
+            name: localizedLocalJourneyOrigin?.name,
+          })}
+    </p>
+  );
+  const noticesNode = (
+    <>
+      {warnings}
+      {conditionLabel && (
+        <p data-testid="destination-card-condition-label">{conditionLabel}</p>
+      )}
+      {explicitTravelDate && (
+        <NewYearClosureNotice
+          destination={destination}
+          tripDate={explicitTravelDate}
+          tripEndDate={explicitTravelEndDate}
+          locale={locale}
+        />
+      )}
+    </>
+  );
   return (
     <Card
       data-testid="destination-card"
       data-card-variant={variant}
-      onClick={browse ? handleCardClick : undefined}
+      onClick={compactCard ? handleCardClick : undefined}
       className={
-        browse
-          ? `relative grid h-full min-w-0 cursor-pointer grid-cols-[clamp(72px,28%,124px)_minmax(0,1fr)] grid-rows-[1fr_auto] items-center gap-x-2 sm:gap-x-3 rounded-xl p-2 shadow-none ${hub ? "bg-emerald-50 border-emerald-100 dark:bg-emerald-950/60 dark:border-emerald-900" : "bg-white dark:bg-slate-900"}`
-          : `relative overflow-hidden h-full group rounded-card shadow-none motion-safe:transition-[transform,box-shadow] duration-fast hover:shadow-card motion-safe:hover:-translate-y-0.5 motion-safe:active:scale-[0.995] border-slate-100 dark:border-slate-800 ${isSavedVariant ? "grid grid-cols-[128px_minmax(0,1fr)] grid-rows-[auto_auto_auto] md:flex md:flex-col" : "flex flex-col"} ${compact ? "rounded-xl" : ""}`
+        rail
+          ? `relative flex h-full min-w-0 cursor-pointer flex-col overflow-hidden rounded-[14px] border shadow-none motion-safe:transition-transform duration-fast motion-safe:active:scale-[0.995] ${hub ? "border-emerald-100 bg-emerald-50 dark:border-emerald-900 dark:bg-emerald-950/60" : "border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900"}`
+          : browse
+            ? `relative grid h-full min-w-0 cursor-pointer grid-cols-[clamp(72px,28%,124px)_minmax(0,1fr)] grid-rows-[1fr_auto] items-center gap-x-2 sm:gap-x-3 rounded-xl p-2 shadow-none ${hub ? "bg-emerald-50 border-emerald-100 dark:bg-emerald-950/60 dark:border-emerald-900" : "bg-white dark:bg-slate-900"}`
+            : `relative overflow-hidden h-full group rounded-card shadow-none motion-safe:transition-[transform,box-shadow] duration-fast hover:shadow-card motion-safe:hover:-translate-y-0.5 motion-safe:active:scale-[0.995] border-slate-100 dark:border-slate-800 ${isSavedVariant ? "grid grid-cols-[128px_minmax(0,1fr)] grid-rows-[auto_auto_auto] md:flex md:flex-col" : "flex flex-col"} ${compact ? "rounded-xl" : ""}`
       }
     >
       <div
         data-testid="destination-card-image"
         className={
-          browse
-            ? "relative row-span-2 aspect-square w-full overflow-hidden rounded-lg"
-            : `relative overflow-hidden ${isSavedVariant ? "col-start-1 row-start-1 h-[100px] p-2 md:col-auto md:row-auto md:h-[160px] md:min-h-0 md:p-0" : compact ? "h-[112px] sm:h-[128px] md:h-[132px]" : "aspect-[16/9] w-full"}`
+          rail
+            ? "relative aspect-square w-full shrink-0 overflow-hidden"
+            : browse
+              ? "relative row-span-2 aspect-square w-full overflow-hidden rounded-lg"
+              : `relative overflow-hidden ${isSavedVariant ? "col-start-1 row-start-1 h-[100px] p-2 md:col-auto md:row-auto md:h-[160px] md:min-h-0 md:p-0" : compact ? "h-[112px] sm:h-[128px] md:h-[132px]" : "aspect-[16/9] w-full"}`
         }
       >
         <LazyImage
@@ -914,11 +993,13 @@ function DestinationCard({
           }
           responsive
           sizes={
-            browse
-              ? "124px"
-              : isSavedVariant
-                ? "(max-width: 767px) 112px, (max-width: 1200px) 50vw, 33vw"
-                : "(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+            rail
+              ? "252px"
+              : browse
+                ? "124px"
+                : isSavedVariant
+                  ? "(max-width: 767px) 112px, (max-width: 1200px) 50vw, 33vw"
+                  : "(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           }
           className={`w-full h-full object-cover ${isSavedVariant ? "rounded-xl" : ""} motion-safe:group-hover:scale-[1.03] motion-safe:transition-transform duration-sheet ease-motion ${visited ? "saturate-50 dark:saturate-100" : ""}`}
         />
@@ -934,7 +1015,7 @@ function DestinationCard({
             </Badge>
           </div>
         )}
-        {!browse && (
+        {!compactCard && (
           <div
             data-testid="destination-card-badges"
             className={`absolute left-2 top-2 z-20 flex flex-wrap items-center gap-1 md:left-3 md:top-3 md:gap-2 ${isSavedVariant ? "max-w-[90%]" : "right-16"}`}
@@ -1008,7 +1089,7 @@ function DestinationCard({
             )}
           </div>
         )}
-        {!browse && !isSavedVariant && !wardGroup && !virtualGroup && (
+        {!compactCard && !isSavedVariant && !wardGroup && !virtualGroup && (
           <div className="absolute right-3 top-3 z-10 flex">
             <BucketListButton
               destinationId={destination.id}
@@ -1029,12 +1110,18 @@ function DestinationCard({
         </div>
       )}
 
-      {browse ? (
+      {compactCard ? (
         <div
-          className="min-w-0 space-y-1 py-1 text-xs font-medium text-slate-600 dark:text-slate-300 sm:text-[13px]"
+          className={
+            rail
+              ? "flex min-w-0 flex-1 flex-col gap-1 px-3 pb-2 pt-3 text-xs font-medium text-slate-600 dark:text-slate-300"
+              : "min-w-0 space-y-1 py-1 text-xs font-medium text-slate-600 dark:text-slate-300 sm:text-[13px]"
+          }
           data-testid="destination-card-content"
         >
-          <h3 className="break-words text-base font-bold leading-tight text-slate-950 dark:text-white sm:text-lg">
+          <h3
+            className={`break-words text-base font-bold leading-tight text-slate-950 dark:text-white ${rail ? "" : "sm:text-lg"}`}
+          >
             <Link
               to={detailPath}
               state={linkedDetailState}
@@ -1045,79 +1132,36 @@ function DestinationCard({
               {name}
             </Link>
           </h3>
-          <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1">
-            {hub ? (
-              <HubSummary
-                id={destination.id}
-                fallback={typeLabel ?? locationLabel}
-              />
-            ) : sortedCollections.length ? (
-              <div className="relative z-10 flex min-w-0 max-w-full flex-wrap gap-1">
-                {sortedCollections.map((col) => (
-                  <Link
-                    key={col.id}
-                    to={`/collections/${col.slug}`}
-                    className="inline-flex min-h-6 max-w-full items-center"
-                  >
-                    <CollectionBadge collection={col} size="sm" />
-                  </Link>
-                ))}
+          {rail ? (
+            <>
+              <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                {metaNode}
               </div>
-            ) : (
-              <span>{typeLabel ?? locationLabel}</span>
-            )}
-            {(hasCuratedVisitHours || (isOvernight && durationEst)) && (
-              <span
-                data-testid="destination-card-visit-duration"
-                className="ml-auto inline-flex items-center gap-1 text-right"
-              >
-                <Timer aria-hidden className="size-4 shrink-0" />
-                <span className="sr-only">{t("ui.visitTime")} </span>
-                {isOvernight && durationEst
-                  ? formatTripDurationLabel(durationEst, locale)
-                  : formatEffectiveVisitDuration(destination, locale)}
-              </span>
-            )}
-          </div>
-          {isLocalAccessJourney && (
-            <p data-testid="journey-scope">
-              {localAccessUnavailable
-                ? t("ui.noLocalAccess")
-                : t("ui.localFrom", {
-                    name: localizedLocalJourneyOrigin?.name,
-                  })}
-            </p>
-          )}
-          <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1">
-            {travelRow}
-            <span
-              data-testid="destination-card-entry-or-region"
-              className="ml-auto inline-flex items-center gap-1 text-right tabular-nums"
-            >
-              {entryLabel ? (
-                <>
-                  <Ticket aria-hidden className="size-4 shrink-0" />
-                  <span className="sr-only">{t("ui.adultEntry")} </span>
-                  {entryLabel}
-                </>
-              ) : (
-                regionLabel
-              )}
-            </span>
-          </div>
-          {warnings}
-          {conditionLabel && (
-            <p data-testid="destination-card-condition-label">
-              {conditionLabel}
-            </p>
-          )}
-          {explicitTravelDate && (
-            <NewYearClosureNotice
-              destination={destination}
-              tripDate={explicitTravelDate}
-              tripEndDate={explicitTravelEndDate}
-              locale={locale}
-            />
+              {localAccessNode}
+              {noticesNode}
+              <div className="mt-auto flex flex-col gap-1 pt-2">
+                <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1">
+                  {travelRow}
+                  {visitDurationNode}
+                </div>
+                <div className="flex flex-wrap items-center justify-end gap-x-2 gap-y-1">
+                  {entryOrRegionNode}
+                </div>
+              </div>
+            </>
+          ) : (
+            <>
+              <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1">
+                {metaNode}
+                {visitDurationNode}
+              </div>
+              {localAccessNode}
+              <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1">
+                {travelRow}
+                {entryOrRegionNode}
+              </div>
+              {noticesNode}
+            </>
           )}
         </div>
       ) : (
@@ -1462,14 +1506,16 @@ function DestinationCard({
       <CardFooter
         data-testid="destination-card-footer"
         className={
-          browse
-            ? "col-start-2 flex flex-wrap items-center justify-start gap-x-0 min-[360px]:gap-x-1 border-t border-slate-300/60 p-0 dark:border-slate-700 [&>button]:relative [&>button]:z-10"
-            : isSavedVariant
-              ? "col-span-2 col-start-1 row-start-3 flex items-center justify-between gap-2 p-2 pt-1 md:col-auto md:row-auto md:p-3 md:pt-1"
-              : "flex items-center gap-1.5 p-3 pt-0 md:p-3 md:pt-0"
+          rail
+            ? "mt-auto flex w-full items-center justify-between border-t border-slate-300/60 px-1 py-2.5 dark:border-slate-700 [&>button]:relative [&>button]:z-10"
+            : browse
+              ? "col-start-2 flex flex-wrap items-center justify-start gap-x-0 min-[360px]:gap-x-1 border-t border-slate-300/60 p-0 dark:border-slate-700 [&>button]:relative [&>button]:z-10"
+              : isSavedVariant
+                ? "col-span-2 col-start-1 row-start-3 flex items-center justify-between gap-2 p-2 pt-1 md:col-auto md:row-auto md:p-3 md:pt-1"
+                : "flex items-center gap-1.5 p-3 pt-0 md:p-3 md:pt-0"
         }
       >
-        {browse && (
+        {compactCard && (
           <BucketListButton
             destinationId={destination.id}
             destinationName={localizedDestination.name}
@@ -1550,7 +1596,7 @@ function DestinationCard({
         {/* Explore - dominant CTA takes remaining space; the Tokyo 23 Wards
             group opens the filtered ward list instead of a details page, and
             a virtual group opens its group target (destination or listing). */}
-        {!browse && (
+        {!compactCard && (
           <Link
             to={detailPath}
             state={linkedDetailState}
