@@ -4,7 +4,7 @@
   "prefecture": "Tochigi",
   "region": "Kanto",
   "categories": ["History", "Food"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Utsunomiya_montage.jpg/250px-Utsunomiya_montage.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Utsunomiya_Oya-ji_Temple.JPG/1920px-Utsunomiya_Oya-ji_Temple.JPG",
   "totalTripHours": 10,
   "walkingMin": 50,
   "indoorPercent": 80,
@@ -37,7 +37,7 @@
     "rainFriendly": 8,
     "walkingIntensity": 5
   },
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Utsunomiya_montage.jpg/250px-Utsunomiya_montage.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Utsunomiya_Oya-ji_Temple.JPG/1920px-Utsunomiya_Oya-ji_Temple.JPG",
   "transportOptions": {
     "train": 100,
     "car": 150
@@ -163,5 +163,11 @@
     "detail": "Canonical arrival Utsunomiya Station is established, but destination-specific required local access and current ordinary-adult fare could not be represented from the reviewed source set. Retrieval failures are listed separately and are not treated as evidence.",
     "kind": "unavailable",
     "reason": "fare_not_found"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "attribution": "Abasaa",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Utsunomiya_Oya-ji_Temple.JPG"
   }
 }

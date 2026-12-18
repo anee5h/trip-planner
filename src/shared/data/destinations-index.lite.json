@@ -5384,8 +5384,8 @@
     "region": "Kanto",
     "categories": ["Travel Hub", "City Hub"],
     "tags": ["Chigasaki City", "Kanagawa Travel", "Regional Hub"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Chigasaki_City_Hall_20170721.JPG/3840px-Chigasaki_City_Hall_20170721.JPG",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Chigasaki_City_Hall_20170721.JPG/3840px-Chigasaki_City_Hall_20170721.JPG",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg/1920px-Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg/1920px-Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg",
     "description": "A relaxed Shonan coastal resort city known for Southern Beach Chigasaki, Eboshi Rock views, and surf culture.",
     "highlights": [
       "Southern Beach Chigasaki",
@@ -53739,8 +53739,8 @@
     "region": "Kanto",
     "categories": ["History", "Food"],
     "tags": ["Unique", "Foodie", "Underground"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Utsunomiya_montage.jpg/250px-Utsunomiya_montage.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Utsunomiya_montage.jpg/250px-Utsunomiya_montage.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Utsunomiya_Oya-ji_Temple.JPG/1920px-Utsunomiya_Oya-ji_Temple.JPG",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Utsunomiya_Oya-ji_Temple.JPG/1920px-Utsunomiya_Oya-ji_Temple.JPG",
     "description": "A unique destination near Utsunomiya featuring Oya History Museum's vast underground stone quarry chamber and Oya Kannon Buddha.",
     "highlights": [
       "Oya Underground Stone Quarry Chamber",
@@ -109221,7 +109221,8 @@
     "region": "Kansai",
     "categories": ["Theme Park", "Family", "Amusement", "Entertainment"],
     "tags": ["Theme Park", "Family", "Amusement", "Entertainment", "Hirakata"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Hirakata_park_Osaka_prefecture_Wikivoyage_banner.jpg/1280px-Hirakata_park_Osaka_prefecture_Wikivoyage_banner.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Hirakata_Park.jpg/1920px-Hirakata_Park.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Hirakata_Park.jpg/1920px-Hirakata_Park.jpg",
     "description": "A long-running family amusement park in northern Osaka operated by Keihan, with roughly 40 rides and seasonal events, about 3 minutes on foot from Keihan Hirakata-koen Station.",
     "highlights": [
       "A classic family amusement park with ~40 rides",
@@ -119407,7 +119408,8 @@
     "region": "Kanto",
     "categories": ["Railway", "Nature", "History"],
     "tags": ["Railway", "Watarase Valley", "Kiryu", "Gunma"],
-    "heroImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Watarase_Keikoku_Railway_banner_Scenery_in_Midori_City.jpg?width=1280",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/KiryuStationWataraseLine.JPG/1280px-KiryuStationWataraseLine.JPG",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/KiryuStationWataraseLine.JPG/1280px-KiryuStationWataraseLine.JPG",
     "description": "Watarase Keikoku Railway follows the Watarase Valley between Kiryu and Tochigi, adding a concrete rail-and-landscape experience to Gunma's city depth.",
     "highlights": [
       "Valley railway journey",
@@ -120466,8 +120468,12 @@
     "region": "Chubu",
     "categories": ["Market", "Food", "Culture"],
     "tags": ["Noto", "Morning Market"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Wajima_City_Hall.jpg/1280px-Wajima_City_Hall.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Wajima_City_Hall.jpg/1280px-Wajima_City_Hall.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Wajima_Asaichi_ac_%2810%29.jpg/1920px-Wajima_Asaichi_ac_%2810%29.jpg",
+    "heroImageSubject": {
+      "en": "Wajima Morning Market, before the January 2024 earthquake",
+      "ja": "輪島朝市（2024年1月の地震前）"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Wajima_Asaichi_ac_%2810%29.jpg/1920px-Wajima_Asaichi_ac_%2810%29.jpg",
     "description": "One of Japan's three great morning markets — a centuries-old Noto street of stalls selling craft, seafood and the region's famous lacquerware.",
     "highlights": [
       "Haggle for morning-fresh Noto seafood",
@@ -120678,8 +120684,8 @@
     "region": "Chubu",
     "categories": ["Town", "Coast", "Food"],
     "tags": ["Himi Sunset", "Fish Market"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Himi_city_hall.jpg/1280px-Himi_city_hall.jpg",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Himi_city_hall.jpg/1280px-Himi_city_hall.jpg",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Kubo%2C_Himi%2C_Toyama_Prefecture_935-0024%2C_Japan_-_panoramio_%2863%29.jpg/1920px-Kubo%2C_Himi%2C_Toyama_Prefecture_935-0024%2C_Japan_-_panoramio_%2863%29.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Kubo%2C_Himi%2C_Toyama_Prefecture_935-0024%2C_Japan_-_panoramio_%2863%29.jpg/1920px-Kubo%2C_Himi%2C_Toyama_Prefecture_935-0024%2C_Japan_-_panoramio_%2863%29.jpg",
     "description": "Legendary sunset town on Toyama Bay — the world-famous 'Himi Sunset Line' over Mount Tateyama and a port of hyper-fresh fish.",
     "highlights": [
       "Watch the sunset over Tateyama from Souraiyama cape",
@@ -121073,8 +121079,8 @@
     "region": "Kansai",
     "categories": ["Nature", "History", "Culture"],
     "tags": ["UNESCO", "Pilgrimage", "Iseji"],
-    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/da/Map_Kumano_Kodo.png",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Map_Kumano_Kodo.png",
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg/1920px-Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg/1920px-Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg",
     "description": "The legendary pilgrimage trail network of the Kii Peninsula, its Iseji route climbing from the Ise shrines over the passes into Kumano (UNESCO World Heritage).",
     "highlights": [
       "Walk the stone-laid Magose-toge pass",

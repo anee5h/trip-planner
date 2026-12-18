@@ -7,8 +7,8 @@
   "prefecture": "Kanagawa",
   "region": "Kanto",
   "categories": ["Travel Hub", "City Hub"],
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Chigasaki_City_Hall_20170721.JPG/3840px-Chigasaki_City_Hall_20170721.JPG",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Chigasaki_City_Hall_20170721.JPG/3840px-Chigasaki_City_Hall_20170721.JPG",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg/1920px-Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg/1920px-Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg",
   "description": "A relaxed Shonan coastal resort city known for Southern Beach Chigasaki, Eboshi Rock views, and surf culture.",
   "highlights": [
     "Southern Beach Chigasaki",
@@ -135,9 +135,9 @@
   "municipalityId": "Kanagawa:chigasaki",
   "imageMetadata": {
     "source": "Wikimedia Commons",
-    "license": "CC0",
-    "attribution": "Waka77",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chigasaki_City_Hall_20170721.JPG"
+    "license": "CC BY 4.0",
+    "attribution": "Makoto_Lab",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg"
   },
   "transportMetadata": {
     "method": "legacy-fallback",

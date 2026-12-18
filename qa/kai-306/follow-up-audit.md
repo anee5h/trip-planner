@@ -3187,3 +3187,47 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### kagami-pond
 
 - Changed paths: `relationships.parentDestinationId`.
+
+## 40. KAI-553 replace the last 7 montage, map, banner and town hall hero photos that had a good replacement
+
+- Date: 2026-12-18.
+- Reason: Seven heroes still showed a city hall or school, a route map, a montage or a website banner crop. Each is replaced by a Commons photo of the place with recorded licence and author. The Wajima Morning Market photo is from July 2022, before the January 2024 earthquake, and heroImageSubject says so.
+- Related PR: KAI-553 (Open).
+- Canonical SHA-256: `7368bbebb4fa` → `32958c6ebdd6`.
+- Revert: no.
+
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Hirakata_Park.jpg](https://commons.wikimedia.org/wiki/File:Hirakata_Park.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg](https://commons.wikimedia.org/wiki/File:Kanagawa-Mt.Fuji_and_the_sea_of_Chigasaki_in_twilight-xl.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:KiryuStationWataraseLine.JPG](https://commons.wikimedia.org/wiki/File:KiryuStationWataraseLine.JPG).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Kubo,_Himi,_Toyama_Prefecture_935-0024,_Japan_-_panoramio_(63).jpg](<https://commons.wikimedia.org/wiki/File:Kubo,_Himi,_Toyama_Prefecture_935-0024,_Japan_-_panoramio_(63).jpg>).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg](https://commons.wikimedia.org/wiki/File:Nachikatsuura_Kumano-Nachi-taisha_Hiro-jinja_Nachi_Falls_07.jpg).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Utsunomiya_Oya-ji_Temple.JPG](https://commons.wikimedia.org/wiki/File:Utsunomiya_Oya-ji_Temple.JPG).
+- Source (2026-12-18): [https://commons.wikimedia.org/wiki/File:Wajima_Asaichi_ac_(10).jpg](<https://commons.wikimedia.org/wiki/File:Wajima_Asaichi_ac_(10).jpg>).
+
+### chigasaki-city
+
+- Changed paths: `heroImage`, `image`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`.
+
+### utsunomiya-oya
+
+- Changed paths: `heroImage`, `image`, `imageMetadata`.
+
+### hirakata-park
+
+- Changed paths: `heroImage`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `image`.
+
+### watarase-keikoku-railway
+
+- Changed paths: `heroImage`, `imageMetadata.source`, `imageMetadata.sourceUrl`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.verifiedAt`, `image`.
+
+### wajima-morning-market
+
+- Changed paths: `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `imageMetadata.url`, `image`, `heroImage`, `heroImageSubject`.
+
+### himi
+
+- Changed paths: `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `imageMetadata.url`, `image`, `heroImage`.
+
+### kumano-kodo
+
+- Changed paths: `imageMetadata.source`, `imageMetadata.license`, `imageMetadata.attribution`, `imageMetadata.sourceUrl`, `imageMetadata.url`, `image`, `heroImage`.

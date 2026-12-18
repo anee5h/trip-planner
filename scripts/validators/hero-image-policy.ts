@@ -50,11 +50,4 @@ export function heroImageFileNameProblem(
  * Remove an id when its hero is replaced; do not add new ids.
  */
 export const HERO_IMAGE_PENDING_REPLACEMENT: ReadonlySet<string> =
-  new Set<string>([
-    "hirakata-park",
-    "koriyama-city",
-    "kumano-kodo",
-    "oki-islands",
-    "utsunomiya-oya",
-    "watarase-keikoku-railway",
-  ]);
+  new Set<string>(["koriyama-city", "oki-islands"]);

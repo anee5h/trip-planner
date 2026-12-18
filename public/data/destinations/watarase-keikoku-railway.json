@@ -14,13 +14,12 @@
   "region": "Kanto",
   "categories": ["Railway", "Nature", "History"],
   "tags": ["Railway", "Watarase Valley", "Kiryu", "Gunma"],
-  "heroImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Watarase_Keikoku_Railway_banner_Scenery_in_Midori_City.jpg?width=1280",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/KiryuStationWataraseLine.JPG/1280px-KiryuStationWataraseLine.JPG",
   "imageMetadata": {
-    "source": "wikimedia-commons",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Watarase_Keikoku_Railway_banner_Scenery_in_Midori_City.jpg",
-    "license": "CC BY-SA 4.0",
-    "attribution": "Raita Futo, cropped by Tmv",
-    "verifiedAt": "2026-08-31"
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "attribution": "Taketarou",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KiryuStationWataraseLine.JPG"
   },
   "coordinates": {
     "lat": 36.4113225,
@@ -206,5 +205,6 @@
       "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
     },
     "noteKey": "destination.scoreEstimatedNote"
-  }
+  },
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/KiryuStationWataraseLine.JPG/1280px-KiryuStationWataraseLine.JPG"
 }

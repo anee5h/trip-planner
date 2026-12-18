@@ -75,11 +75,10 @@
     ]
   },
   "imageMetadata": {
-    "source": "Wikimedia Commons / Wikipedia",
-    "license": "CC-BY-SA / Public Domain",
-    "attribution": "Lead photograph of Himi via Wikipedia/Wikimedia Commons",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Himi,_Toyama",
-    "url": null
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "kiwa dokokano",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kubo,_Himi,_Toyama_Prefecture_935-0024,_Japan_-_panoramio_(63).jpg"
   },
   "scoreMetadata": {
     "state": "estimated",
@@ -93,8 +92,8 @@
     },
     "noteKey": "destination.scoreEstimatedNote"
   },
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Himi_city_hall.jpg/1280px-Himi_city_hall.jpg",
-  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Himi_city_hall.jpg/1280px-Himi_city_hall.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Kubo%2C_Himi%2C_Toyama_Prefecture_935-0024%2C_Japan_-_panoramio_%2863%29.jpg/1920px-Kubo%2C_Himi%2C_Toyama_Prefecture_935-0024%2C_Japan_-_panoramio_%2863%29.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Kubo%2C_Himi%2C_Toyama_Prefecture_935-0024%2C_Japan_-_panoramio_%2863%29.jpg/1920px-Kubo%2C_Himi%2C_Toyama_Prefecture_935-0024%2C_Japan_-_panoramio_%2863%29.jpg",
   "admission": {
     "state": "not_applicable",
     "provenance": "verified_source",
