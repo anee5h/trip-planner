@@ -136,6 +136,34 @@ describe("RecommendationExplainability Unit Tests", () => {
     ]);
   });
 
+  it("can skip condition reasons so the card shows a concrete search-specific reason", () => {
+    const reasons: MatchReason[] = [
+      {
+        type: "Seasonal",
+        code: "conditionSeasonalMonth",
+        params: { month: "December" },
+        title: "Typical conditions for December",
+      },
+      {
+        type: "Transport",
+        code: "transportFastTrain",
+        title: "Fast Train Access",
+      },
+      {
+        type: "Budget",
+        code: "budgetWithin",
+        title: "Within Budget",
+      },
+    ];
+
+    expect(getPrimaryDisplayReason(reasons)?.code).toBe(
+      "conditionSeasonalMonth",
+    );
+    expect(
+      getPrimaryDisplayReason(reasons, { excludeCondition: true })?.code,
+    ).toBe("transportFastTrain");
+  });
+
   it("keeps the weekend weather, travel, capacity, ready priority", () => {
     const reasons: MatchReason[] = [
       {

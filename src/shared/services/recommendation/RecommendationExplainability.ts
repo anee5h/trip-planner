@@ -109,11 +109,17 @@ const OVERNIGHT_DISPLAY_PRIORITY: readonly RecommendationReasonCode[] = [
  */
 export function getPrimaryDisplayReason(
   reasons: readonly MatchReason[],
-  options: { overnight?: boolean } = {},
+  options: { overnight?: boolean; excludeCondition?: boolean } = {},
 ): MatchReason | undefined {
+  // Cards that already show a dedicated condition line should prefer a
+  // search-specific match reason (transport, budget, interest) instead of
+  // repeating "Typical conditions for <month>" as their only match explanation.
+  const candidates = options.excludeCondition
+    ? reasons.filter((reason) => !reason.code.startsWith("condition"))
+    : reasons;
   if (options.overnight) {
     for (const code of OVERNIGHT_DISPLAY_PRIORITY) {
-      const reason = reasons.find((candidate) => candidate.code === code);
+      const reason = candidates.find((candidate) => candidate.code === code);
       if (reason) return reason;
     }
     return undefined;
@@ -121,7 +127,7 @@ export function getPrimaryDisplayReason(
 
   let primary: MatchReason | undefined;
   let primaryRank = Number.POSITIVE_INFINITY;
-  for (const reason of reasons) {
+  for (const reason of candidates) {
     const rank = getDayTripDisplayTier(reason.code);
     if (rank >= 0 && rank < primaryRank) {
       primary = reason;
