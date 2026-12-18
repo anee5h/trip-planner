@@ -1,0 +1,307 @@
+{
+  "id": "horikiri-irish-garden",
+  "name": "Horikiri Iris Garden",
+  "nameJa": "堀切菖蒲園",
+  "aliases": ["堀切菖蒲園", "Horikiri Shobuen"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "garden",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:katsushika",
+  "coordinates": {
+    "lat": 35.742361,
+    "lng": 139.825972
+  },
+  "categories": ["Garden", "Nature", "Culture", "Photography"],
+  "tags": [
+    "Horikiri Iris Garden",
+    "堀切菖蒲園",
+    "Katsushika City",
+    "葛飾区",
+    "Tokyo",
+    "東京",
+    "Garden",
+    "Nature",
+    "Culture",
+    "Photography"
+  ],
+  "description": "A compact ward-owned iris garden in Katsushika, historically one of the area's celebrated iris viewing spots and especially colorful when the flowers bloom in early summer.",
+  "highlights": [
+    "Iris beds blooming mainly from late May to June",
+    "Traditional garden paths and rest pavilion",
+    "堀切菖蒲園駅から徒歩約10分の無料庭園"
+  ],
+  "notes": "Official Katsushika City information lists opening 09:00–17:00, closed December 29–January 3, and admission is free. There is no dedicated car park; on Saturdays, Sundays and holidays a nearby riverside parking area may be available for a fee. It is about 10 minutes on foot from Horikiri-Shobuen Station.",
+  "notesJa": "葛飾区の公式情報では開園時間9:00〜17:00、休園日は12月29日〜1月3日、入園料は無料です。専用駐車場はなく、土日祝は近くの堀切橋駐車広場が有料で利用できる場合があります。堀切菖蒲園駅から徒歩約10分です。",
+  "parking": "No garden parking; on weekends and holidays a nearby riverside paid parking area (about ¥500 per use) may be available.",
+  "parkingJa": "園内に駐車場はありません。土日祝は近くの堀切橋駐車広場（1回500円程度）が利用できる場合があります。",
+  "openingHours": "09:00–17:00; closed December 29–January 3. Hours may extend during the iris season.",
+  "openingHoursJa": "9:00〜17:00。12月29日〜1月3日休園。花菖蒲の見頃期間は延長される場合があります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.city.katsushika.lg.jp/institution/1000096/1006888.html"
+  },
+  "content": {
+    "en": {
+      "name": "Horikiri Iris Garden",
+      "description": "A compact ward-owned iris garden in Katsushika, historically one of the area's celebrated iris viewing spots and especially colorful when the flowers bloom in early summer.",
+      "highlights": [
+        "Iris beds blooming mainly from late May to June",
+        "Traditional garden paths and rest pavilion",
+        "Free admission close to Horikiri-Shobuen Station"
+      ],
+      "notes": "Official Katsushika City information lists opening 09:00–17:00, closed December 29–January 3, and admission is free. There is no dedicated car park; on Saturdays, Sundays and holidays a nearby riverside parking area may be available for a fee. It is about 10 minutes on foot from Horikiri-Shobuen Station.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No garden parking; on weekends and holidays a nearby riverside paid parking area (about ¥500 per use) may be available.",
+      "openingHours": "09:00–17:00; closed December 29–January 3. Hours may extend during the iris season."
+    },
+    "ja": {
+      "name": "堀切菖蒲園",
+      "description": "葛飾区の区立庭園。江戸時代から続く堀切の花菖蒲の名所として知られ、初夏には色とりどりの菖蒲が咲き誇ります。",
+      "highlights": [
+        "5月下旬〜6月に見頃を迎える花菖蒲",
+        "園路と休憩所を備えた落ち着いた庭園",
+        "堀切菖蒲園駅から徒歩約10分の無料庭園"
+      ],
+      "notes": "葛飾区の公式情報では開園時間9:00〜17:00、休園日は12月29日〜1月3日、入園料は無料です。専用駐車場はなく、土日祝は近くの堀切橋駐車広場が有料で利用できる場合があります。堀切菖蒲園駅から徒歩約10分です。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "園内に駐車場はありません。土日祝は近くの堀切橋駐車広場（1回500円程度）が利用できる場合があります。",
+      "openingHours": "9:00〜17:00。12月29日〜1月3日休園。花菖蒲の見頃期間は延長される場合があります。"
+    }
+  },
+  "officialWebsite": "https://www.city.katsushika.lg.jp/institution/1000096/1006888.html",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%E5%A0%80%E5%88%87%E8%8F%96%E8%92%B2%E5%9C%92_-_panoramio.jpg/1280px-%E5%A0%80%E5%88%87%E8%8F%96%E8%92%B2%E5%9C%92_-_panoramio.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%E5%A0%80%E5%88%87%E8%8F%96%E8%92%B2%E5%9C%92_-_panoramio.jpg/1280px-%E5%A0%80%E5%88%87%E8%8F%96%E8%92%B2%E5%9C%92_-_panoramio.jpg",
+  "heroImageSubject": {
+    "en": "Horikiri Iris Garden",
+    "ja": "堀切菖蒲園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "attribution": "くろふね, CC BY 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%A0%80%E5%88%87%E8%8F%96%E8%92%B2%E5%9C%92_-_panoramio.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 0.5,
+    "max": 1
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Horikiri Iris Garden; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 30,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Horikiri Iris Garden and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.3,
+    "couple": 8.5,
+    "summer": 8.3,
+    "winter": 8.5,
+    "rain": 6.6,
+    "food": 7.2,
+    "photography": 8.9,
+    "relaxation": 8.4,
+    "value": 8.7,
+    "uniqueness": 8.6,
+    "family": 8.1,
+    "historyAndCulture": 8.3,
+    "walkability": 9.3
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.1,
+    "summer": 7.9,
+    "autumn": 9.1,
+    "winter": 7.1
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons, while summer and winter remain open-air visits."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_free",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "scope": "general_entry",
+    "basis": "Official Katsushika City page lists admission as free (入園料 無料). Free admission (FREE_ENTRY) for general entry.",
+    "sourceUrls": [
+      "https://www.city.katsushika.lg.jp/institution/1000096/1006888.html"
+    ],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official city page places Horikiri Iris Garden about 10 minutes on foot from Horikiri-Shobuen Station.",
+    "walkingMinutes": 10,
+    "sourceUrls": [
+      "https://www.city.katsushika.lg.jp/institution/1000096/1006888.html"
+    ],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "katsushika-city",
+    "nearbyDestinationIds": [
+      "shibamata-taishakuten",
+      "mizumoto-park",
+      "tora-san-museum",
+      "yamamoto-tei"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-559: added Horikiri Iris Garden to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.katsushika.lg.jp/institution/1000096/1006888.html",
+        "title": "Horikiri Iris Garden official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%88%87%E8%8F%96%E8%92%B2%E5%9C%92",
+        "title": "Japanese Wikipedia: 堀切菖蒲園",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.katsushika.lg.jp/institution/1000096/1006888.html",
+          "title": "Horikiri Iris Garden official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%88%87%E8%8F%96%E8%92%B2%E5%9C%92",
+          "title": "Japanese Wikipedia: 堀切菖蒲園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.katsushika.lg.jp/institution/1000096/1006888.html",
+          "title": "Horikiri Iris Garden official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%88%87%E8%8F%96%E8%92%B2%E5%9C%92",
+          "title": "Japanese Wikipedia: 堀切菖蒲園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.katsushika.lg.jp/institution/1000096/1006888.html",
+          "title": "Horikiri Iris Garden official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.katsushika.lg.jp/institution/1000096/1006888.html",
+          "title": "Horikiri Iris Garden official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.katsushika.lg.jp/institution/1000096/1006888.html",
+          "title": "Horikiri Iris Garden official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.katsushika.lg.jp/institution/1000096/1006888.html",
+          "title": "Horikiri Iris Garden official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%88%87%E8%8F%96%E8%92%B2%E5%9C%92",
+          "title": "Japanese Wikipedia: 堀切菖蒲園",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

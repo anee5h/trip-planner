@@ -1,0 +1,304 @@
+{
+  "id": "shinagawa-aquarium",
+  "name": "Shinagawa Aquarium",
+  "nameJa": "しながわ水族館",
+  "aliases": ["しながわ水族館", "Shinagawa Suizokukan"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "aquarium",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Tokyo:shinagawa",
+  "coordinates": {
+    "lat": 35.58847222,
+    "lng": 139.7375
+  },
+  "categories": ["Aquarium", "Family", "Indoor", "Nature", "Science"],
+  "tags": [
+    "Shinagawa Aquarium",
+    "しながわ水族館",
+    "Shinagawa City",
+    "品川区",
+    "Tokyo",
+    "東京",
+    "Aquarium",
+    "Family",
+    "Indoor",
+    "Nature",
+    "Science"
+  ],
+  "description": "A family aquarium in Shinagawa Kumin Park with an underwater tunnel tank, dolphin and sea lion shows, and exhibits introducing the seas and rivers around Tokyo.",
+  "highlights": [
+    "Underwater tunnel tank with sharks and rays",
+    "Dolphin, sea lion and seal shows",
+    "Hands-on programs and seasonal exhibits for children"
+  ],
+  "notes": "Official information lists opening 10:00–17:00 (last entry 16:30). General admission is ¥1,350 for adults (high school and older), ¥600 for elementary and junior high school students, ¥300 for children aged 4 and over and ¥1,200 for visitors aged 65 and over. The aquarium is in Shinagawa Kumin Park, about 15 minutes on foot from Oimachi Station, with local bus service from Oimachi and Osaki; check the official calendar for closure days and event changes.",
+  "notesJa": "公式情報では営業時間10:00〜17:00（入館は16:30まで）です。入館料は大人（高校生以上）1,350円、小・中学生600円、幼児（4歳以上）300円、シルバー（65歳以上）1,200円です。しながわ区民公園内にあり、大井町駅から徒歩約15分、または大井町・大崎からバスでアクセスできます。休館日やイベント変更は公式カレンダーで確認してください。",
+  "parking": "Paid parking available at Shinagawa Kumin Park (charges apply).",
+  "parkingJa": "しながわ区民公園の有料駐車場を利用できます。",
+  "openingHours": "10:00–17:00 (last entry 16:30); check the official business calendar for closure days.",
+  "openingHoursJa": "10:00〜17:00（入館は16:30まで）。休館日は公式営業カレンダーで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.aquarium.gr.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Shinagawa Aquarium",
+      "description": "A family aquarium in Shinagawa Kumin Park with an underwater tunnel tank, dolphin and sea lion shows, and exhibits introducing the seas and rivers around Tokyo.",
+      "highlights": [
+        "Underwater tunnel tank with sharks and rays",
+        "Dolphin, sea lion and seal shows",
+        "Hands-on programs and seasonal exhibits for children"
+      ],
+      "notes": "Official information lists opening 10:00–17:00 (last entry 16:30). General admission is ¥1,350 for adults (high school and older), ¥600 for elementary and junior high school students, ¥300 for children aged 4 and over and ¥1,200 for visitors aged 65 and over. The aquarium is in Shinagawa Kumin Park, about 15 minutes on foot from Oimachi Station, with local bus service from Oimachi and Osaki; check the official calendar for closure days and event changes.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Paid parking available at Shinagawa Kumin Park (charges apply).",
+      "openingHours": "10:00–17:00 (last entry 16:30); check the official business calendar for closure days."
+    },
+    "ja": {
+      "name": "しながわ水族館",
+      "description": "しながわ区民公園内にある家族向けの水族館。トンネル水槽やイルカ・アシカショー、東京周辺の海と川の生きもの展示が楽しめます。",
+      "highlights": [
+        "サメやエイが泳ぐトンネル水槽",
+        "イルカ・アシカ・アザラシのショー",
+        "子ども向けの体験プログラムと季節展示"
+      ],
+      "notes": "公式情報では営業時間10:00〜17:00（入館は16:30まで）です。入館料は大人（高校生以上）1,350円、小・中学生600円、幼児（4歳以上）300円、シルバー（65歳以上）1,200円です。しながわ区民公園内にあり、大井町駅から徒歩約15分、または大井町・大崎からバスでアクセスできます。休館日やイベント変更は公式カレンダーで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "しながわ区民公園の有料駐車場を利用できます。",
+      "openingHours": "10:00〜17:00（入館は16:30まで）。休館日は公式営業カレンダーで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.aquarium.gr.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/%E3%81%97%E3%81%AA%E3%81%8C%E3%82%8F%E6%B0%B4%E6%97%8F%E9%A4%A8.jpg/1280px-%E3%81%97%E3%81%AA%E3%81%8C%E3%82%8F%E6%B0%B4%E6%97%8F%E9%A4%A8.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/%E3%81%97%E3%81%AA%E3%81%8C%E3%82%8F%E6%B0%B4%E6%97%8F%E9%A4%A8.jpg/1280px-%E3%81%97%E3%81%AA%E3%81%8C%E3%82%8F%E6%B0%B4%E6%97%8F%E9%A4%A8.jpg",
+  "heroImageSubject": {
+    "en": "Shinagawa Aquarium",
+    "ja": "しながわ水族館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "Punkssand, CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E3%81%97%E3%81%AA%E3%81%8C%E3%82%8F%E6%B0%B4%E6%97%8F%E9%A4%A8.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 2.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Shinagawa Aquarium; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 55,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Shinagawa Aquarium and around its main sights."
+  },
+  "indoorPercent": 85,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 6,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 85% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.5,
+    "summer": 7.8,
+    "winter": 8,
+    "rain": 8.5,
+    "food": 7.1,
+    "photography": 9.1,
+    "relaxation": 8.5,
+    "value": 8.7,
+    "uniqueness": 8.6,
+    "family": 8.1,
+    "historyAndCulture": 7.7,
+    "walkability": 8.9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.5,
+    "summer": 8.4,
+    "autumn": 8.6,
+    "winter": 8.3
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 1350,
+      "max": 1350
+    },
+    "scope": "general_entry",
+    "basis": "Official aquarium price page lists adult (high school and older) admission at ¥1,350, elementary and junior high school students ¥600, children aged 4 and over ¥300 and seniors 65 and over ¥1,200.",
+    "sourceUrls": ["https://www.aquarium.gr.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Aquarium access guidance places it about 15 minutes on foot from Oimachi Station, with local buses also available.",
+    "walkingMinutes": 15,
+    "sourceUrls": ["https://www.aquarium.gr.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "shinagawa-city",
+    "nearbyDestinationIds": [
+      "togoshi-ginza",
+      "shinagawa-shrine",
+      "tennozu-isle-waterfront",
+      "shinagawa-historical-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-559: added Shinagawa Aquarium to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.aquarium.gr.jp/",
+        "title": "Shinagawa Aquarium official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%81%97%E3%81%AA%E3%81%8C%E3%82%8F%E6%B0%B4%E6%97%8F%E9%A4%A8",
+        "title": "Japanese Wikipedia: しながわ水族館",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.aquarium.gr.jp/",
+          "title": "Shinagawa Aquarium official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%97%E3%81%AA%E3%81%8C%E3%82%8F%E6%B0%B4%E6%97%8F%E9%A4%A8",
+          "title": "Japanese Wikipedia: しながわ水族館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.aquarium.gr.jp/",
+          "title": "Shinagawa Aquarium official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%97%E3%81%AA%E3%81%8C%E3%82%8F%E6%B0%B4%E6%97%8F%E9%A4%A8",
+          "title": "Japanese Wikipedia: しながわ水族館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.aquarium.gr.jp/",
+          "title": "Shinagawa Aquarium official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.aquarium.gr.jp/",
+          "title": "Shinagawa Aquarium official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.aquarium.gr.jp/",
+          "title": "Shinagawa Aquarium official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.aquarium.gr.jp/",
+          "title": "Shinagawa Aquarium official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%97%E3%81%AA%E3%81%8C%E3%82%8F%E6%B0%B4%E6%97%8F%E9%A4%A8",
+          "title": "Japanese Wikipedia: しながわ水族館",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

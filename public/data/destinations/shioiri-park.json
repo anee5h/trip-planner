@@ -1,0 +1,304 @@
+{
+  "id": "shioiri-park",
+  "name": "Shioiri Park",
+  "nameJa": "汐入公園",
+  "aliases": ["汐入公園", "Shioiri Koen"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:arakawa",
+  "coordinates": {
+    "lat": 35.7374,
+    "lng": 139.7895
+  },
+  "categories": ["Park", "Waterfront", "Nature", "Family", "Photography"],
+  "tags": [
+    "Shioiri Park",
+    "汐入公園",
+    "Arakawa City",
+    "荒川区",
+    "Tokyo",
+    "東京",
+    "Park",
+    "Waterfront",
+    "Nature",
+    "Family",
+    "Photography"
+  ],
+  "description": "A metropolitan park along the Sumida River in Arakawa with open lawns, cherry trees, a playground and waterfront views toward Asakusa and Skytree.",
+  "highlights": [
+    "Sumida River waterfront and skyline views",
+    "Cherry blossoms and open lawns in spring",
+    "Large play equipment and dog run area"
+  ],
+  "notes": "The park is free to enter and open daily; hours may vary by season and area. It is about 10 minutes on foot from Minami-Senju Station and also reachable via local buses. Check the official park page for seasonal hours and event notices.",
+  "notesJa": "公園は無料で毎日開園します。季節やエリアにより利用時間が異なる場合があります。南千住駅から徒歩約10分で、バスでもアクセスできます。季節の開園時間やイベントは公式ページで確認してください。",
+  "parking": "No dedicated parking listed; use nearby paid parking or public transport.",
+  "parkingJa": "専用駐車場の案内はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+  "openingHours": "Park open daily; check the official park page for seasonal opening hours.",
+  "openingHoursJa": "公園は毎日開園。季節の開園時間は公式ページで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.tokyo-park.or.jp/park/format/index017.html"
+  },
+  "content": {
+    "en": {
+      "name": "Shioiri Park",
+      "description": "A metropolitan park along the Sumida River in Arakawa with open lawns, cherry trees, a playground and waterfront views toward Asakusa and Skytree.",
+      "highlights": [
+        "Sumida River waterfront and skyline views",
+        "Cherry blossoms and open lawns in spring",
+        "Large play equipment and dog run area"
+      ],
+      "notes": "The park is free to enter and open daily; hours may vary by season and area. It is about 10 minutes on foot from Minami-Senju Station and also reachable via local buses. Check the official park page for seasonal hours and event notices.",
+      "reservation": "No reservation required; this is a free public area.",
+      "parking": "No dedicated parking listed; use nearby paid parking or public transport.",
+      "openingHours": "Park open daily; check the official park page for seasonal opening hours."
+    },
+    "ja": {
+      "name": "汐入公園",
+      "description": "隅田川沿いに広がる荒川区の都立公園。開放的な芝生や桜並木、遊具があり、浅草やスカイツリー方面を望む水辺の景色が楽しめます。",
+      "highlights": [
+        "隅田川の水辺と街の眺望",
+        "春の桜と開放的な芝生広場",
+        "大型遊具とドッグラン"
+      ],
+      "notes": "公園は無料で毎日開園します。季節やエリアにより利用時間が異なる場合があります。南千住駅から徒歩約10分で、バスでもアクセスできます。季節の開園時間やイベントは公式ページで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場の案内はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+      "openingHours": "公園は毎日開園。季節の開園時間は公式ページで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.tokyo-park.or.jp/park/format/index017.html",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Shioiri-Park_-_sunny_day_-_may_15_2016.jpg/1280px-Shioiri-Park_-_sunny_day_-_may_15_2016.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Shioiri-Park_-_sunny_day_-_may_15_2016.jpg/1280px-Shioiri-Park_-_sunny_day_-_may_15_2016.jpg",
+  "heroImageSubject": {
+    "en": "Shioiri Park",
+    "ja": "汐入公園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "attribution": "Nesnad, CC BY 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shioiri-Park_-_sunny_day_-_may_15_2016.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Shioiri Park; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Shioiri Park and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 8.1,
+    "summer": 7.8,
+    "winter": 8.2,
+    "rain": 6.2,
+    "food": 6.9,
+    "photography": 8.8,
+    "relaxation": 8.6,
+    "value": 8.6,
+    "uniqueness": 8.8,
+    "family": 8.1,
+    "historyAndCulture": 8,
+    "walkability": 8.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.9,
+    "summer": 8.1,
+    "autumn": 8.6,
+    "winter": 7.9
+  },
+  "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial preference for waterfront views in clear spring and autumn weather; the open site is visitable year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_free",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "scope": "general_entry",
+    "basis": "Tokyo Metropolitan Park page presents Shioiri Park as a free public park with no admission fee.",
+    "sourceUrls": ["https://www.tokyo-park.or.jp/park/format/index017.html"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Park access guidance places Shioiri Park about 10 minutes on foot from Minami-Senju Station, with bus alternatives.",
+    "walkingMinutes": 10,
+    "sourceUrls": ["https://www.tokyo-park.or.jp/park/format/index017.html"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "arakawa-city",
+    "nearbyDestinationIds": [
+      "nippori-fabric-town",
+      "arakawa-yuen",
+      "arakawa-nature-park",
+      "arakawa-furusato-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-560: added Shioiri Park to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.tokyo-park.or.jp/park/format/index017.html",
+        "title": "Shioiri Park official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B1%90%E5%85%A5%E5%85%AC%E5%9C%92",
+        "title": "Japanese Wikipedia: 汐入公園",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index017.html",
+          "title": "Shioiri Park official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B1%90%E5%85%A5%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 汐入公園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index017.html",
+          "title": "Shioiri Park official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B1%90%E5%85%A5%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 汐入公園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index017.html",
+          "title": "Shioiri Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index017.html",
+          "title": "Shioiri Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index017.html",
+          "title": "Shioiri Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index017.html",
+          "title": "Shioiri Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%B1%90%E5%85%A5%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 汐入公園",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "id": "meguro-sky-garden",
+  "name": "Meguro Sky Garden",
+  "nameJa": "目黒天空庭園",
+  "aliases": ["目黒天空庭園", "Meguro Tenku Teien"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:meguro",
+  "coordinates": {
+    "lat": 35.650472,
+    "lng": 139.688
+  },
+  "categories": ["Park", "Garden", "Viewpoint", "Walking", "Photography"],
+  "tags": [
+    "Meguro Sky Garden",
+    "目黒天空庭園",
+    "Meguro City",
+    "目黒区",
+    "Tokyo",
+    "東京",
+    "Park",
+    "Garden",
+    "Viewpoint",
+    "Walking",
+    "Photography"
+  ],
+  "description": "A rooftop garden above the Ohashi Junction, looping around a large oval lawn with trees, flower beds and open sky views over Meguro.",
+  "highlights": [
+    "Circular rooftop lawn and walking loop over the expressway junction",
+    "Open-air views across the Meguro cityscape",
+    "Free relaxation space close to Shibuya and Meguro"
+  ],
+  "notes": "Meguro City lists the Sky Garden open 07:00–21:00, with the adjacent Opus Dream Plaza open 07:00–19:00 from April to October and 07:00–17:00 from November to March. Admission is free. It is about 10 minutes on foot from Ikejiri-Ohashi Station and about 8 minutes from Ohashi Station; some paths have slopes and steps.",
+  "notesJa": "目黒区の公式情報では目黒天空庭園は7:00〜21:00、隣接するオーパス夢広場は4〜10月が7:00〜19:00、11〜3月が7:00〜17:00です。入園無料です。池尻大橋駅から徒歩約10分、大橋駅から徒歩約8分で、園内には傾斜や階段があります。",
+  "parking": "No dedicated parking; use nearby paid parking or public transport.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+  "openingHours": "Area hours: 07:00–21:00; adjacent Opus Dream Plaza 07:00–19:00 (April–October) and 07:00–17:00 (November–March).",
+  "openingHoursJa": "開園・利用時間：7:00〜21:00。隣接するオーパス夢広場は4〜10月が7:00〜19:00、11〜3月が7:00〜17:00。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.city.meguro.tokyo.jp/shisetsu/shisetsu/koen/tenku.html"
+  },
+  "content": {
+    "en": {
+      "name": "Meguro Sky Garden",
+      "description": "A rooftop garden above the Ohashi Junction, looping around a large oval lawn with trees, flower beds and open sky views over Meguro.",
+      "highlights": [
+        "Circular rooftop lawn and walking loop over the expressway junction",
+        "Open-air views across the Meguro cityscape",
+        "Free relaxation space close to Shibuya and Meguro"
+      ],
+      "notes": "Meguro City lists the Sky Garden open 07:00–21:00, with the adjacent Opus Dream Plaza open 07:00–19:00 from April to October and 07:00–17:00 from November to March. Admission is free. It is about 10 minutes on foot from Ikejiri-Ohashi Station and about 8 minutes from Ohashi Station; some paths have slopes and steps.",
+      "reservation": "No reservation required; this is a free public area.",
+      "parking": "No dedicated parking; use nearby paid parking or public transport.",
+      "openingHours": "Area hours: 07:00–21:00; adjacent Opus Dream Plaza 07:00–19:00 (April–October) and 07:00–17:00 (November–March)."
+    },
+    "ja": {
+      "name": "目黒天空庭園",
+      "description": "大橋ジャンクションの屋上に整備された環状の屋上庭園。楕円形の芝生と樹木、花壇が広がり、目黒の街を見渡す開放的な空間です。",
+      "highlights": [
+        "高速ジャンクションの上に広がる環状の芝生と散策路",
+        "目黒の街並みを見渡す開放的な眺望",
+        "渋谷・目黒からアクセスしやすい無料の憩いの場"
+      ],
+      "notes": "目黒区の公式情報では目黒天空庭園は7:00〜21:00、隣接するオーパス夢広場は4〜10月が7:00〜19:00、11〜3月が7:00〜17:00です。入園無料です。池尻大橋駅から徒歩約10分、大橋駅から徒歩約8分で、園内には傾斜や階段があります。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+      "openingHours": "開園・利用時間：7:00〜21:00。隣接するオーパス夢広場は4〜10月が7:00〜19:00、11〜3月が7:00〜17:00。"
+    }
+  },
+  "officialWebsite": "https://www.city.meguro.tokyo.jp/shisetsu/shisetsu/koen/tenku.html",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Meguro_Sky_Garden_20130506_009.jpg/1280px-Meguro_Sky_Garden_20130506_009.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Meguro_Sky_Garden_20130506_009.jpg/1280px-Meguro_Sky_Garden_20130506_009.jpg",
+  "heroImageSubject": {
+    "en": "Meguro Sky Garden",
+    "ja": "目黒天空庭園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "掬茶, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meguro_Sky_Garden_20130506_009.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Meguro Sky Garden; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 35,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Meguro Sky Garden and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.6,
+    "couple": 7.9,
+    "summer": 8.1,
+    "winter": 7.8,
+    "rain": 6.6,
+    "food": 6.5,
+    "photography": 9.1,
+    "relaxation": 8.4,
+    "value": 8.4,
+    "uniqueness": 8.1,
+    "family": 8,
+    "historyAndCulture": 8,
+    "walkability": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.2,
+    "summer": 7.6,
+    "autumn": 8.9,
+    "winter": 7
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_free",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "scope": "general_entry",
+    "basis": "Meguro City page presents the Sky Garden as a free public park with no admission fee.",
+    "sourceUrls": [
+      "https://www.city.meguro.tokyo.jp/shisetsu/shisetsu/koen/tenku.html"
+    ],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Meguro City access guidance places the garden about 8 to 10 minutes on foot from Ohashi and Ikejiri-Ohashi stations.",
+    "walkingMinutes": 9,
+    "sourceUrls": [
+      "https://www.city.meguro.tokyo.jp/shisetsu/shisetsu/koen/tenku.html"
+    ],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "meguro-city",
+    "nearbyDestinationIds": [
+      "nakameguro-riverside-walk",
+      "meguro-parasitological-museum",
+      "ryusenji-meguro-fudoson",
+      "japan-folk-crafts-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-558: added Meguro Sky Garden to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.meguro.tokyo.jp/shisetsu/shisetsu/koen/tenku.html",
+        "title": "Meguro Sky Garden official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%9B%AE%E9%BB%92%E5%A4%A9%E7%A9%BA%E5%BA%AD%E5%9C%92",
+        "title": "Japanese Wikipedia: 目黒天空庭園",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.meguro.tokyo.jp/shisetsu/shisetsu/koen/tenku.html",
+          "title": "Meguro Sky Garden official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%9B%AE%E9%BB%92%E5%A4%A9%E7%A9%BA%E5%BA%AD%E5%9C%92",
+          "title": "Japanese Wikipedia: 目黒天空庭園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.meguro.tokyo.jp/shisetsu/shisetsu/koen/tenku.html",
+          "title": "Meguro Sky Garden official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%9B%AE%E9%BB%92%E5%A4%A9%E7%A9%BA%E5%BA%AD%E5%9C%92",
+          "title": "Japanese Wikipedia: 目黒天空庭園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.meguro.tokyo.jp/shisetsu/shisetsu/koen/tenku.html",
+          "title": "Meguro Sky Garden official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.meguro.tokyo.jp/shisetsu/shisetsu/koen/tenku.html",
+          "title": "Meguro Sky Garden official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.meguro.tokyo.jp/shisetsu/shisetsu/koen/tenku.html",
+          "title": "Meguro Sky Garden official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.meguro.tokyo.jp/shisetsu/shisetsu/koen/tenku.html",
+          "title": "Meguro Sky Garden official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%9B%AE%E9%BB%92%E5%A4%A9%E7%A9%BA%E5%BA%AD%E5%9C%92",
+          "title": "Japanese Wikipedia: 目黒天空庭園",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

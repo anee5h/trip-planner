@@ -1,0 +1,308 @@
+{
+  "id": "omori-nori-museum",
+  "name": "Omori Nori Museum",
+  "nameJa": "大森海苔のふるさと館",
+  "aliases": [
+    "大森海苔のふるさと館",
+    "Omori Nori no Furusato Kan",
+    "大森 海苔のふるさと館"
+  ],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:ota",
+  "coordinates": {
+    "lat": 35.57711667,
+    "lng": 139.74274722
+  },
+  "categories": ["Museum", "History", "Food", "Family", "Indoor"],
+  "tags": [
+    "Omori Nori Museum",
+    "大森海苔のふるさと館",
+    "Ota City",
+    "大田区",
+    "Tokyo",
+    "東京",
+    "Museum",
+    "History",
+    "Food",
+    "Family",
+    "Indoor"
+  ],
+  "description": "A free local museum in Ota dedicated to the history of Tokyo Bay nori seaweed cultivation, with tools, photographs and hands-on nori-making workshops.",
+  "highlights": [
+    "Exhibits on Tokyo Bay nori farming and fishing tools",
+    "Nori-making and seasonal hands-on workshops (advance booking for some)",
+    "Located in Omori Furusato no Hamabe Park near the waterfront"
+  ],
+  "notes": "Official museum information lists opening 09:00–17:00 (until 19:00 from June to August), closed the third Monday (next day if Monday is a holiday) and December 29–January 3; admission is free. It is about 15 minutes on foot from Heiwajima Station. Check the official site for workshop bookings and temporary closures.",
+  "notesJa": "公式情報では開館時間9:00〜17:00（6〜8月は19:00まで）、休館日は第3月曜（祝日の場合は翌日）と12月29日〜1月3日、入館無料です。平和島駅から徒歩約15分です。体験の申込や臨時休館は公式サイトで確認してください。",
+  "parking": "No dedicated parking; use nearby paid parking at Omori Furusato no Hamabe Park.",
+  "parkingJa": "専用駐車場はありません。大森ふるさとの浜辺公園周辺の有料駐車場をご利用ください。",
+  "openingHours": "09:00–17:00 (until 19:00 June–August); closed third Monday (next day if a holiday) and December 29–January 3.",
+  "openingHoursJa": "9:00〜17:00（6〜8月は19:00まで）。第3月曜休館（祝日の場合は翌日）、12月29日〜1月3日休館。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.norimuseum.com/"
+  },
+  "content": {
+    "en": {
+      "name": "Omori Nori Museum",
+      "description": "A free local museum in Ota dedicated to the history of Tokyo Bay nori seaweed cultivation, with tools, photographs and hands-on nori-making workshops.",
+      "highlights": [
+        "Exhibits on Tokyo Bay nori farming and fishing tools",
+        "Nori-making and seasonal hands-on workshops (advance booking for some)",
+        "Located in Omori Furusato no Hamabe Park near the waterfront"
+      ],
+      "notes": "Official museum information lists opening 09:00–17:00 (until 19:00 from June to August), closed the third Monday (next day if Monday is a holiday) and December 29–January 3; admission is free. It is about 15 minutes on foot from Heiwajima Station. Check the official site for workshop bookings and temporary closures.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated parking; use nearby paid parking at Omori Furusato no Hamabe Park.",
+      "openingHours": "09:00–17:00 (until 19:00 June–August); closed third Monday (next day if a holiday) and December 29–January 3."
+    },
+    "ja": {
+      "name": "大森海苔のふるさと館",
+      "description": "大田区にある海苔の歴史を伝える無料の博物館。東京湾の海苔養殖で使われた道具や写真、海苔すき体験を通して大森の海苔文化を紹介します。",
+      "highlights": [
+        "東京湾の海苔養殖と漁具の展示",
+        "海苔すき体験など季節のワークショップ（事前申込制のものあり）",
+        "水辺の大森ふるさとの浜辺公園内に立地"
+      ],
+      "notes": "公式情報では開館時間9:00〜17:00（6〜8月は19:00まで）、休館日は第3月曜（祝日の場合は翌日）と12月29日〜1月3日、入館無料です。平和島駅から徒歩約15分です。体験の申込や臨時休館は公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。大森ふるさとの浜辺公園周辺の有料駐車場をご利用ください。",
+      "openingHours": "9:00〜17:00（6〜8月は19:00まで）。第3月曜休館（祝日の場合は翌日）、12月29日〜1月3日休館。"
+    }
+  },
+  "officialWebsite": "https://www.norimuseum.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Omori_Nori_Museum1.JPG/1280px-Omori_Nori_Museum1.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Omori_Nori_Museum1.JPG/1280px-Omori_Nori_Museum1.JPG",
+  "heroImageSubject": {
+    "en": "Omori Nori Museum",
+    "ja": "大森海苔のふるさと館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "江戸村のとくぞう (Edomura no Tokuzo), CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Omori_Nori_Museum1.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Omori Nori Museum; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Omori Nori Museum and around its main sights."
+  },
+  "indoorPercent": 85,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 85% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.4,
+    "couple": 8.2,
+    "summer": 7.7,
+    "winter": 8.4,
+    "rain": 8.7,
+    "food": 6.5,
+    "photography": 8.8,
+    "relaxation": 8.7,
+    "value": 8.5,
+    "uniqueness": 8.1,
+    "family": 8.1,
+    "historyAndCulture": 8.3,
+    "walkability": 9.1
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.6,
+    "summer": 8.4,
+    "autumn": 8.6,
+    "winter": 8.4
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_free",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "scope": "general_entry",
+    "basis": "Official museum page lists admission as free (入館料 無料). Free admission (FREE_ENTRY) for general entry.",
+    "sourceUrls": ["https://www.norimuseum.com/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official access guidance places the museum about 15 minutes on foot from Heiwajima Station.",
+    "walkingMinutes": 15,
+    "sourceUrls": ["https://www.norimuseum.com/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "ota-city",
+    "nearbyDestinationIds": [
+      "ikegami-honmonji",
+      "haneda-airport-terminal-3-observation-deck",
+      "senzokuike-park",
+      "anamori-inari-shrine"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-559: added Omori Nori Museum to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.norimuseum.com/",
+        "title": "Omori Nori Museum official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E6%B5%B7%E8%8B%94%E3%81%AE%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8",
+        "title": "Japanese Wikipedia: 大森海苔のふるさと館",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.norimuseum.com/",
+          "title": "Omori Nori Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E6%B5%B7%E8%8B%94%E3%81%AE%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8",
+          "title": "Japanese Wikipedia: 大森海苔のふるさと館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.norimuseum.com/",
+          "title": "Omori Nori Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E6%B5%B7%E8%8B%94%E3%81%AE%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8",
+          "title": "Japanese Wikipedia: 大森海苔のふるさと館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.norimuseum.com/",
+          "title": "Omori Nori Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.norimuseum.com/",
+          "title": "Omori Nori Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.norimuseum.com/",
+          "title": "Omori Nori Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.norimuseum.com/",
+          "title": "Omori Nori Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E6%B5%B7%E8%8B%94%E3%81%AE%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8",
+          "title": "Japanese Wikipedia: 大森海苔のふるさと館",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

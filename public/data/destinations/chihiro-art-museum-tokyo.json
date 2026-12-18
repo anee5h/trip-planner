@@ -1,0 +1,334 @@
+{
+  "id": "chihiro-art-museum-tokyo",
+  "name": "Chihiro Art Museum Tokyo",
+  "nameJa": "ちひろ美術館・東京",
+  "aliases": ["ちひろ美術館・東京", "Chihiro Bijutsukan Tokyo"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:nerima",
+  "coordinates": {
+    "lat": 35.72865,
+    "lng": 139.60535
+  },
+  "categories": ["Museum", "Art", "Culture", "Family", "Indoor"],
+  "tags": [
+    "Chihiro Art Museum Tokyo",
+    "ちひろ美術館・東京",
+    "Nerima City",
+    "練馬区",
+    "Tokyo",
+    "東京",
+    "Museum",
+    "Art",
+    "Culture",
+    "Family",
+    "Indoor"
+  ],
+  "description": "A picture-book art museum in a quiet Shikujii neighborhood, displaying the gentle watercolor illustrations of Iwasaki Chihiro alongside international picture-book artists and family programs.",
+  "highlights": [
+    "Iwasaki Chihiro's watercolor illustrations in changing exhibitions",
+    "International picture-book art and a reading room",
+    "Garden, cafe and family-friendly programs"
+  ],
+  "notes": "Official visitor information lists opening 10:00–17:00 (last entry 16:30), closed Mondays (open on national holidays, then closed the next weekday), over the New Year period, and a winter closure from February 1 to February 28, 2027, plus occasional exhibition-change closures. Admission is ¥1,200 for adults and free for children and high school students aged 18 and under; visitors aged 65 and over and students with ID pay ¥900. It is about 5 minutes on foot from Kami-Igusa Station.",
+  "notesJa": "公式情報では開館時間10:00〜17:00（最終入館16:30）、休館日は月曜（祝日は開館し翌平日休館）、年末年始、2027年2月1日〜2月28日の冬期休館、展示替えによる臨時休館です。入館料は大人1,200円、18歳以下・高校生以下無料、65歳以上・学生証提示の方は900円です。上井草駅から徒歩約5分です。",
+  "parking": "No dedicated parking; use nearby paid parking or public transport.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+  "openingHours": "10:00–17:00 (last entry 16:30); closed Mondays (open on holidays, then closed the next weekday), New Year holidays, February 1–28, 2027 winter closure and occasional exhibition-change closures.",
+  "openingHoursJa": "10:00〜17:00（最終入館16:30）。月曜休館（祝日は開館し翌平日休館）、年末年始、2027年2月1日〜28日の冬期休館、展示替えによる臨時休館あり。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://chihiro.jp/tokyo/visit/"
+  },
+  "content": {
+    "en": {
+      "name": "Chihiro Art Museum Tokyo",
+      "description": "A picture-book art museum in a quiet Shikujii neighborhood, displaying the gentle watercolor illustrations of Iwasaki Chihiro alongside international picture-book artists and family programs.",
+      "highlights": [
+        "Iwasaki Chihiro's watercolor illustrations in changing exhibitions",
+        "International picture-book art and a reading room",
+        "Garden, cafe and family-friendly programs"
+      ],
+      "notes": "Official visitor information lists opening 10:00–17:00 (last entry 16:30), closed Mondays (open on national holidays, then closed the next weekday), over the New Year period, and a winter closure from February 1 to February 28, 2027, plus occasional exhibition-change closures. Admission is ¥1,200 for adults and free for children and high school students aged 18 and under; visitors aged 65 and over and students with ID pay ¥900. It is about 5 minutes on foot from Kami-Igusa Station.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated parking; use nearby paid parking or public transport.",
+      "openingHours": "10:00–17:00 (last entry 16:30); closed Mondays (open on holidays, then closed the next weekday), New Year holidays, February 1–28, 2027 winter closure and occasional exhibition-change closures."
+    },
+    "ja": {
+      "name": "ちひろ美術館・東京",
+      "description": "石神井の閑静な住宅街にある絵本美術館。いわさきちひろのやわらかな水彩画と世界各地の絵本画家の作品を紹介し、子どもと楽しめる企画展も開催します。",
+      "highlights": [
+        "いわさきちひろの水彩画を楽しめる企画展",
+        "世界各地の絵本原画と図書室",
+        "庭園やカフェ、子ども向けプログラム"
+      ],
+      "notes": "公式情報では開館時間10:00〜17:00（最終入館16:30）、休館日は月曜（祝日は開館し翌平日休館）、年末年始、2027年2月1日〜2月28日の冬期休館、展示替えによる臨時休館です。入館料は大人1,200円、18歳以下・高校生以下無料、65歳以上・学生証提示の方は900円です。上井草駅から徒歩約5分です。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+      "openingHours": "10:00〜17:00（最終入館16:30）。月曜休館（祝日は開館し翌平日休館）、年末年始、2027年2月1日〜28日の冬期休館、展示替えによる臨時休館あり。"
+    }
+  },
+  "officialWebsite": "https://chihiro.jp/tokyo/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Chihiro_Art_Museum_Tokyo_2024-12-29.jpg/1280px-Chihiro_Art_Museum_Tokyo_2024-12-29.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Chihiro_Art_Museum_Tokyo_2024-12-29.jpg/1280px-Chihiro_Art_Museum_Tokyo_2024-12-29.jpg",
+  "heroImageSubject": {
+    "en": "Chihiro Art Museum Tokyo",
+    "ja": "ちひろ美術館・東京"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "Asanagi, CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chihiro_Art_Museum_Tokyo_2024-12-29.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Chihiro Art Museum Tokyo; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 35,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Chihiro Art Museum Tokyo and around its main sights."
+  },
+  "indoorPercent": 85,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 85% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 8.5,
+    "summer": 8.2,
+    "winter": 8.3,
+    "rain": 8.2,
+    "food": 7.5,
+    "photography": 9,
+    "relaxation": 8.4,
+    "value": 8.7,
+    "uniqueness": 8.7,
+    "family": 8.1,
+    "historyAndCulture": 8.5,
+    "walkability": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.7,
+    "summer": 8.5,
+    "autumn": 8.8,
+    "winter": 8.4
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 1200,
+      "max": 1200
+    },
+    "scope": "general_entry",
+    "basis": "Official visitor page lists adult admission at ¥1,200, with visitors aged 18 and under and high school students free, and visitors aged 65 and over and students with ID at ¥900.",
+    "sourceUrls": [
+      "https://chihiro.jp/tokyo/",
+      "https://chihiro.jp/tokyo/visit/"
+    ],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Museum access information places the museum about 5 minutes on foot from Kami-Igusa Station.",
+    "walkingMinutes": 5,
+    "sourceUrls": [
+      "https://chihiro.jp/tokyo/",
+      "https://chihiro.jp/tokyo/visit/"
+    ],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "nerima-city",
+    "nearbyDestinationIds": [
+      "harry-potter-studio",
+      "shakujii-park",
+      "toei-animation-museum",
+      "hikarigaoka-park"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-561: added Chihiro Art Museum Tokyo to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://chihiro.jp/tokyo/",
+        "title": "Chihiro Art Museum Tokyo official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "official",
+        "url": "https://chihiro.jp/tokyo/visit/",
+        "title": "Chihiro Art Museum Tokyo: visitor hours and access",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%81%A1%E3%81%B2%E3%82%8D%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%83%BB%E6%9D%B1%E4%BA%AC",
+        "title": "Japanese Wikipedia: ちひろ美術館・東京",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://chihiro.jp/tokyo/",
+          "title": "Chihiro Art Museum Tokyo official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%A1%E3%81%B2%E3%82%8D%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%83%BB%E6%9D%B1%E4%BA%AC",
+          "title": "Japanese Wikipedia: ちひろ美術館・東京",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://chihiro.jp/tokyo/",
+          "title": "Chihiro Art Museum Tokyo official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%A1%E3%81%B2%E3%82%8D%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%83%BB%E6%9D%B1%E4%BA%AC",
+          "title": "Japanese Wikipedia: ちひろ美術館・東京",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://chihiro.jp/tokyo/",
+          "title": "Chihiro Art Museum Tokyo official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "official",
+          "url": "https://chihiro.jp/tokyo/visit/",
+          "title": "Chihiro Art Museum Tokyo: visitor hours and access",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://chihiro.jp/tokyo/visit/",
+          "title": "Chihiro Art Museum Tokyo: visitor hours and access",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://chihiro.jp/tokyo/",
+          "title": "Chihiro Art Museum Tokyo official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "official",
+          "url": "https://chihiro.jp/tokyo/visit/",
+          "title": "Chihiro Art Museum Tokyo: visitor hours and access",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://chihiro.jp/tokyo/",
+          "title": "Chihiro Art Museum Tokyo official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "official",
+          "url": "https://chihiro.jp/tokyo/visit/",
+          "title": "Chihiro Art Museum Tokyo: visitor hours and access",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%A1%E3%81%B2%E3%82%8D%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%83%BB%E6%9D%B1%E4%BA%AC",
+          "title": "Japanese Wikipedia: ちひろ美術館・東京",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

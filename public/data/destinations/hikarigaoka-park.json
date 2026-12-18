@@ -1,0 +1,303 @@
+{
+  "id": "hikarigaoka-park",
+  "name": "Hikarigaoka Park",
+  "nameJa": "光が丘公園",
+  "aliases": ["光が丘公園", "Hikarigaoka Koen"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:nerima",
+  "coordinates": {
+    "lat": 35.76666667,
+    "lng": 139.62916667
+  },
+  "categories": ["Park", "Nature", "Sports", "Family", "Walking"],
+  "tags": [
+    "Hikarigaoka Park",
+    "光が丘公園",
+    "Nerima City",
+    "練馬区",
+    "Tokyo",
+    "東京",
+    "Park",
+    "Nature",
+    "Sports",
+    "Family",
+    "Walking"
+  ],
+  "description": "One of Nerima's largest parks on the site of the former Hikarigaoka housing area, with broad lawns, wooded groves, sports fields, a barbecue zone and a popular dog run.",
+  "highlights": [
+    "Expansive lawns and wooded walking trails",
+    "Sports fields, tennis courts and barbecue facilities",
+    "Cherry blossoms and autumn leaves in season"
+  ],
+  "notes": "The park is free to enter and open daily; sports facilities and barbecue areas may be charged or require reservations. It is about 8 minutes on foot from Hikarigaoka Station. Check the official park page for facility hours and reservation procedures.",
+  "notesJa": "公園は無料で毎日開園します。スポーツ施設やバーベキュー広場は有料・予約制の場合があります。光が丘駅から徒歩約8分です。施設の利用時間や予約方法は公式ページで確認してください。",
+  "parking": "Paid parking available at the park (charges apply).",
+  "parkingJa": "園内に有料駐車場があります。",
+  "openingHours": "Park open daily; check the official park page for seasonal hours and sports facility schedules.",
+  "openingHoursJa": "公園は毎日開園。季節の開園時間やスポーツ施設の予定は公式ページで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.tokyo-park.or.jp/park/format/index023.html"
+  },
+  "content": {
+    "en": {
+      "name": "Hikarigaoka Park",
+      "description": "One of Nerima's largest parks on the site of the former Hikarigaoka housing area, with broad lawns, wooded groves, sports fields, a barbecue zone and a popular dog run.",
+      "highlights": [
+        "Expansive lawns and wooded walking trails",
+        "Sports fields, tennis courts and barbecue facilities",
+        "Cherry blossoms and autumn leaves in season"
+      ],
+      "notes": "The park is free to enter and open daily; sports facilities and barbecue areas may be charged or require reservations. It is about 8 minutes on foot from Hikarigaoka Station. Check the official park page for facility hours and reservation procedures.",
+      "reservation": "No reservation required; this is a free public area.",
+      "parking": "Paid parking available at the park (charges apply).",
+      "openingHours": "Park open daily; check the official park page for seasonal hours and sports facility schedules."
+    },
+    "ja": {
+      "name": "光が丘公園",
+      "description": "練馬区最大級の都立公園。広い芝生や雑木林、スポーツ施設、バーベキュー広場、ドッグランがあり、家族連れやスポーツ愛好者でにぎわいます。",
+      "highlights": [
+        "広大な芝生と雑木林の散策路",
+        "スポーツ施設やテニスコート、バーベキュー設備",
+        "季節の桜と紅葉"
+      ],
+      "notes": "公園は無料で毎日開園します。スポーツ施設やバーベキュー広場は有料・予約制の場合があります。光が丘駅から徒歩約8分です。施設の利用時間や予約方法は公式ページで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "園内に有料駐車場があります。",
+      "openingHours": "公園は毎日開園。季節の開園時間やスポーツ施設の予定は公式ページで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.tokyo-park.or.jp/park/format/index023.html",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Hikarigaoka_Park.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Hikarigaoka_Park.jpg",
+  "heroImageSubject": {
+    "en": "Hikarigaoka Park",
+    "ja": "光が丘公園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "星組背番号10, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hikarigaoka_Park.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 2.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Hikarigaoka Park; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 60,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Hikarigaoka Park and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 8.3,
+    "summer": 7.6,
+    "winter": 7.8,
+    "rain": 6.5,
+    "food": 7.1,
+    "photography": 9,
+    "relaxation": 8.8,
+    "value": 8.8,
+    "uniqueness": 8.9,
+    "family": 8,
+    "historyAndCulture": 8.5,
+    "walkability": 8.9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.2,
+    "summer": 7.8,
+    "autumn": 8.7,
+    "winter": 7
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Tokyo Metropolitan Park page presents Hikarigaoka Park as a free public park; barbecue and sports facilities are optional paid components.",
+    "sourceUrls": ["https://www.tokyo-park.or.jp/park/format/index023.html"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official park access page places Hikarigaoka Park about 8 minutes on foot from Hikarigaoka Station.",
+    "walkingMinutes": 8,
+    "sourceUrls": ["https://www.tokyo-park.or.jp/park/format/index023.html"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "nerima-city",
+    "nearbyDestinationIds": [
+      "harry-potter-studio",
+      "shakujii-park",
+      "toei-animation-museum",
+      "chihiro-art-museum-tokyo"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-561: added Hikarigaoka Park to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.tokyo-park.or.jp/park/format/index023.html",
+        "title": "Hikarigaoka Park official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%85%89%E3%81%8C%E4%B8%98%E5%85%AC%E5%9C%92",
+        "title": "Japanese Wikipedia: 光が丘公園",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index023.html",
+          "title": "Hikarigaoka Park official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%85%89%E3%81%8C%E4%B8%98%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 光が丘公園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index023.html",
+          "title": "Hikarigaoka Park official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%85%89%E3%81%8C%E4%B8%98%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 光が丘公園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index023.html",
+          "title": "Hikarigaoka Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index023.html",
+          "title": "Hikarigaoka Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index023.html",
+          "title": "Hikarigaoka Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index023.html",
+          "title": "Hikarigaoka Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%85%89%E3%81%8C%E4%B8%98%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 光が丘公園",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

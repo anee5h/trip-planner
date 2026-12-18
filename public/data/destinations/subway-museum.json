@@ -1,0 +1,304 @@
+{
+  "id": "subway-museum",
+  "name": "Subway Museum",
+  "nameJa": "地下鉄博物館",
+  "aliases": ["地下鉄博物館", "Chikatetsu Hakubutsukan", "ちかはく"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:edogawa",
+  "coordinates": {
+    "lat": 35.6635257,
+    "lng": 139.8742142
+  },
+  "categories": ["Museum", "Science", "History", "Family", "Indoor"],
+  "tags": [
+    "Subway Museum",
+    "地下鉄博物館",
+    "Edogawa City",
+    "江戸川区",
+    "Tokyo",
+    "東京",
+    "Museum",
+    "Science",
+    "History",
+    "Family",
+    "Indoor"
+  ],
+  "description": "A compact museum dedicated to Tokyo's subway system, housed under the elevated tracks at Kasai Station with vintage train cars, simulators and hands-on exhibits.",
+  "highlights": [
+    "Historic subway trains, including the first Marunouchi Line cars",
+    "Driving and fare-collection simulators",
+    "Hands-on displays explaining how subways are built and operated"
+  ],
+  "notes": "Official information lists opening 10:00–17:00 (last entry 16:30), closed Mondays (if Monday is a holiday the museum opens and closes on the next weekday) and over the New Year period. General admission is ¥220 for adults and ¥100 for children aged 4 to junior high school; check the official site for temporary closures. It is about 1 to 2 minutes on foot from Kasai Station.",
+  "notesJa": "公式情報では開館時間10:00〜17:00（最終入館16:30）、休館日は月曜（祝日の場合は翌平日）と年末年始です。入館料は大人220円、4歳〜中学生100円です。臨時休館は公式サイトで確認してください。葛西駅から徒歩約1〜2分です。",
+  "parking": "No dedicated parking; use nearby paid parking or public transport.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+  "openingHours": "10:00–17:00 (last entry 16:30); closed Mondays (next weekday if Monday is a holiday) and New Year holidays.",
+  "openingHoursJa": "10:00〜17:00（最終入館16:30）。月曜休館（祝日の場合は翌平日）、年末年始休館。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.chikahaku.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Subway Museum",
+      "description": "A compact museum dedicated to Tokyo's subway system, housed under the elevated tracks at Kasai Station with vintage train cars, simulators and hands-on exhibits.",
+      "highlights": [
+        "Historic subway trains, including the first Marunouchi Line cars",
+        "Driving and fare-collection simulators",
+        "Hands-on displays explaining how subways are built and operated"
+      ],
+      "notes": "Official information lists opening 10:00–17:00 (last entry 16:30), closed Mondays (if Monday is a holiday the museum opens and closes on the next weekday) and over the New Year period. General admission is ¥220 for adults and ¥100 for children aged 4 to junior high school; check the official site for temporary closures. It is about 1 to 2 minutes on foot from Kasai Station.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated parking; use nearby paid parking or public transport.",
+      "openingHours": "10:00–17:00 (last entry 16:30); closed Mondays (next weekday if Monday is a holiday) and New Year holidays."
+    },
+    "ja": {
+      "name": "地下鉄博物館",
+      "description": "葛西駅の高架下にある東京の地下鉄をテーマにした博物館。歴代の車両展示や運転シミュレーター、体験型の展示が楽しめます。",
+      "highlights": [
+        "丸ノ内線初期車両などの歴代地下鉄車両",
+        "運転体験や改札体験のシミュレーター",
+        "地下鉄の建設と運行の仕組みを学べる体験展示"
+      ],
+      "notes": "公式情報では開館時間10:00〜17:00（最終入館16:30）、休館日は月曜（祝日の場合は翌平日）と年末年始です。入館料は大人220円、4歳〜中学生100円です。臨時休館は公式サイトで確認してください。葛西駅から徒歩約1〜2分です。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+      "openingHours": "10:00〜17:00（最終入館16:30）。月曜休館（祝日の場合は翌平日）、年末年始休館。"
+    }
+  },
+  "officialWebsite": "https://www.chikahaku.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Chikatetsu_Museum.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Chikatetsu_Museum.jpg",
+  "heroImageSubject": {
+    "en": "Subway Museum",
+    "ja": "地下鉄博物館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "attribution": "User:Jmho, Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chikatetsu_Museum.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Subway Museum; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Subway Museum and around its main sights."
+  },
+  "indoorPercent": 95,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 8,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 95% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.7,
+    "couple": 8.1,
+    "summer": 7.8,
+    "winter": 8.2,
+    "rain": 8.8,
+    "food": 7.1,
+    "photography": 9.1,
+    "relaxation": 8.1,
+    "value": 8.5,
+    "uniqueness": 8.8,
+    "family": 7.8,
+    "historyAndCulture": 8,
+    "walkability": 8.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.7,
+    "summer": 8.3,
+    "autumn": 8.6,
+    "winter": 8.3
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 220,
+      "max": 220
+    },
+    "scope": "general_entry",
+    "basis": "Official museum guide lists adult admission at ¥220 and children aged 4 to junior high school at ¥100.",
+    "sourceUrls": ["https://www.chikahaku.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official access page places the museum about 1 to 2 minutes on foot from Kasai Station.",
+    "walkingMinutes": 2,
+    "sourceUrls": ["https://www.chikahaku.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "edogawa-city",
+    "nearbyDestinationIds": [
+      "kasai-rinkai-park",
+      "tokyo-sea-life-park",
+      "gyosen-park",
+      "shunkaen-bonsai-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-559: added Subway Museum to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.chikahaku.jp/",
+        "title": "Subway Museum official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E4%B8%8B%E9%89%84%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "title": "Japanese Wikipedia: 地下鉄博物館",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.chikahaku.jp/",
+          "title": "Subway Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E4%B8%8B%E9%89%84%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 地下鉄博物館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.chikahaku.jp/",
+          "title": "Subway Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E4%B8%8B%E9%89%84%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 地下鉄博物館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.chikahaku.jp/",
+          "title": "Subway Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.chikahaku.jp/",
+          "title": "Subway Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.chikahaku.jp/",
+          "title": "Subway Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.chikahaku.jp/",
+          "title": "Subway Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E4%B8%8B%E9%89%84%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 地下鉄博物館",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "id": "kyu-furukawa-gardens",
+  "name": "Kyu-Furukawa Gardens",
+  "nameJa": "旧古河庭園",
+  "aliases": ["旧古河庭園", "Kyu Furukawa Teien"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "garden",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Tokyo:kita",
+  "coordinates": {
+    "lat": 35.74297,
+    "lng": 139.74669
+  },
+  "categories": ["Garden", "History", "Architecture", "Nature", "Photography"],
+  "tags": [
+    "Kyu-Furukawa Gardens",
+    "旧古河庭園",
+    "Kita City",
+    "北区",
+    "Tokyo",
+    "東京",
+    "Garden",
+    "History",
+    "Architecture",
+    "Nature",
+    "Photography"
+  ],
+  "description": "A metropolitan garden in Kita combining a Western-style rose garden and brick mansion with a Japanese strolling garden, created for the Furukawa family in the early 20th century.",
+  "highlights": [
+    "Rose garden with spring and autumn bloom seasons",
+    "Western-style house (separate admission) overlooking the rose beds",
+    "Japanese pond garden and quiet wooded paths"
+  ],
+  "notes": "Official park information lists 09:00–17:00 opening (last entry 16:30), closed December 29–January 1. General admission is ¥150 and ¥70 for visitors aged 65 and over; elementary and junior high school students resident or enrolled in Tokyo are free, and the Western-style house has a separate admission fee. It is about 7 minutes on foot from Nishigahara Station.",
+  "notesJa": "公式情報では開園時間9:00〜17:00（入園は16:30まで）、休園日は12月29日〜1月1日です。入園料は一般150円、65歳以上70円、都内在住・在学の小学生以下および中学生は無料で、洋館は別途入館料が必要です。西ケ原駅から徒歩約7分です。",
+  "parking": "No visitor parking; use public transport or nearby paid parking.",
+  "parkingJa": "専用駐車場はありません。公共交通機関または周辺の有料駐車場をご利用ください。",
+  "openingHours": "09:00–17:00 (last entry 16:30); closed December 29–January 1. The Western-style house keeps separate hours.",
+  "openingHoursJa": "9:00〜17:00（入園は16:30まで）。12月29日〜1月1日休園。洋館は別途の開館時間です。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.tokyo-park.or.jp/park/format/index034.html"
+  },
+  "content": {
+    "en": {
+      "name": "Kyu-Furukawa Gardens",
+      "description": "A metropolitan garden in Kita combining a Western-style rose garden and brick mansion with a Japanese strolling garden, created for the Furukawa family in the early 20th century.",
+      "highlights": [
+        "Rose garden with spring and autumn bloom seasons",
+        "Western-style house (separate admission) overlooking the rose beds",
+        "Japanese pond garden and quiet wooded paths"
+      ],
+      "notes": "Official park information lists 09:00–17:00 opening (last entry 16:30), closed December 29–January 1. General admission is ¥150 and ¥70 for visitors aged 65 and over; elementary and junior high school students resident or enrolled in Tokyo are free, and the Western-style house has a separate admission fee. It is about 7 minutes on foot from Nishigahara Station.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No visitor parking; use public transport or nearby paid parking.",
+      "openingHours": "09:00–17:00 (last entry 16:30); closed December 29–January 1. The Western-style house keeps separate hours."
+    },
+    "ja": {
+      "name": "旧古河庭園",
+      "description": "北区にある都立庭園。洋館とバラ園の洋風庭園、そして日本庭園が調和する大正期の邸宅庭園で、春と秋のバラが見どころです。",
+      "highlights": [
+        "春と秋のバラが見頃の洋風庭園",
+        "バラ園を見下ろす洋館（別途入館料）",
+        "池を中心とした日本庭園と静かな園路"
+      ],
+      "notes": "公式情報では開園時間9:00〜17:00（入園は16:30まで）、休園日は12月29日〜1月1日です。入園料は一般150円、65歳以上70円、都内在住・在学の小学生以下および中学生は無料で、洋館は別途入館料が必要です。西ケ原駅から徒歩約7分です。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。公共交通機関または周辺の有料駐車場をご利用ください。",
+      "openingHours": "9:00〜17:00（入園は16:30まで）。12月29日〜1月1日休園。洋館は別途の開館時間です。"
+    }
+  },
+  "officialWebsite": "https://www.tokyo-park.or.jp/park/format/index034.html",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Kyu-Furukawa_Tei_%28House%292.jpg/1280px-Kyu-Furukawa_Tei_%28House%292.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Kyu-Furukawa_Tei_%28House%292.jpg/1280px-Kyu-Furukawa_Tei_%28House%292.jpg",
+  "heroImageSubject": {
+    "en": "Kyu-Furukawa Gardens",
+    "ja": "旧古河庭園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Wiiii, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kyu-Furukawa_Tei_(House)2.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Kyu-Furukawa Gardens; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Kyu-Furukawa Gardens and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.2,
+    "summer": 7.6,
+    "winter": 7.8,
+    "rain": 6.6,
+    "food": 6.9,
+    "photography": 9.1,
+    "relaxation": 8.2,
+    "value": 8.4,
+    "uniqueness": 8.8,
+    "family": 7.9,
+    "historyAndCulture": 7.7,
+    "walkability": 8.7
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.1,
+    "summer": 7.7,
+    "autumn": 8.9,
+    "winter": 6.9
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons, while summer and winter remain open-air visits."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 150,
+      "max": 150
+    },
+    "scope": "general_entry",
+    "basis": "Official Tokyo Metropolitan Park page lists general garden admission at ¥150 (65 and over ¥70; elementary and junior high school students resident or enrolled in Tokyo free); the Western-style house charges separate admission.",
+    "sourceUrls": ["https://www.tokyo-park.or.jp/park/format/index034.html"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official park access page places Kyu-Furukawa Gardens about 7 minutes on foot from Nishigahara Station.",
+    "walkingMinutes": 7,
+    "sourceUrls": ["https://www.tokyo-park.or.jp/park/format/index034.html"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "kita-city",
+    "nearbyDestinationIds": [
+      "asukayama-park",
+      "oji-inari-shrine",
+      "paper-museum",
+      "akabane-ichibangai"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-560: added Kyu-Furukawa Gardens to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.tokyo-park.or.jp/park/format/index034.html",
+        "title": "Kyu-Furukawa Gardens official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%8F%A4%E6%B2%B3%E5%BA%AD%E5%9C%92",
+        "title": "Japanese Wikipedia: 旧古河庭園",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index034.html",
+          "title": "Kyu-Furukawa Gardens official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%8F%A4%E6%B2%B3%E5%BA%AD%E5%9C%92",
+          "title": "Japanese Wikipedia: 旧古河庭園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index034.html",
+          "title": "Kyu-Furukawa Gardens official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%8F%A4%E6%B2%B3%E5%BA%AD%E5%9C%92",
+          "title": "Japanese Wikipedia: 旧古河庭園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index034.html",
+          "title": "Kyu-Furukawa Gardens official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index034.html",
+          "title": "Kyu-Furukawa Gardens official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index034.html",
+          "title": "Kyu-Furukawa Gardens official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index034.html",
+          "title": "Kyu-Furukawa Gardens official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%8F%A4%E6%B2%B3%E5%BA%AD%E5%9C%92",
+          "title": "Japanese Wikipedia: 旧古河庭園",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

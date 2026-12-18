@@ -1,0 +1,294 @@
+{
+  "id": "arakawa-furusato-museum",
+  "name": "Arakawa Furusato Museum",
+  "nameJa": "荒川区立荒川ふるさと文化館",
+  "aliases": [
+    "荒川区立荒川ふるさと文化館",
+    "Arakawa Furusato Bunkakan",
+    "荒川ふるさと文化館"
+  ],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:arakawa",
+  "coordinates": {
+    "lat": 35.73722222,
+    "lng": 139.79527778
+  },
+  "categories": ["Museum", "History", "Culture", "Family", "Indoor"],
+  "tags": [
+    "Arakawa Furusato Museum",
+    "荒川区立荒川ふるさと文化館",
+    "Arakawa City",
+    "荒川区",
+    "Tokyo",
+    "東京",
+    "Museum",
+    "History",
+    "Culture",
+    "Family",
+    "Indoor"
+  ],
+  "description": "A local history museum in Arakawa presenting the ward's Showa-era daily life, crafts and river culture through reconstructed buildings, tools and period rooms.",
+  "highlights": [
+    "Recreated Showa-era streetscape and period rooms",
+    "Exhibits on Arakawa's riverside industry and daily life",
+    "Family-friendly seasonal displays and workshops"
+  ],
+  "notes": "Official information lists opening 09:00–17:00 (last entry 16:30), closed Mondays (next weekday if Monday is a holiday) and over the New Year period; admission is free except for special exhibitions. It is about 8 minutes on foot from Machiya Station and also reachable from Minami-Senju Station. Check the official site for temporary closures and event details.",
+  "notesJa": "公式情報では開館時間9:00〜17:00（最終入館16:30）、休館日は月曜（祝日の場合は翌平日）と年末年始で、特別展を除き入館無料です。町屋駅から徒歩約8分、南千住駅からもアクセスできます。臨時休館やイベント詳細は公式サイトで確認してください。",
+  "parking": "No dedicated parking; use nearby paid parking or public transport.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+  "openingHours": "09:00–17:00 (last entry 16:30); closed Mondays (next weekday if a holiday) and New Year holidays.",
+  "openingHoursJa": "9:00〜17:00（最終入館16:30）。月曜休館（祝日の場合は翌平日）、年末年始休館。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.city.arakawa.tokyo.jp/a016/bunkageijutsu/furusato/furusato.html"
+  },
+  "content": {
+    "en": {
+      "name": "Arakawa Furusato Museum",
+      "description": "A local history museum in Arakawa presenting the ward's Showa-era daily life, crafts and river culture through reconstructed buildings, tools and period rooms.",
+      "highlights": [
+        "Recreated Showa-era streetscape and period rooms",
+        "Exhibits on Arakawa's riverside industry and daily life",
+        "Family-friendly seasonal displays and workshops"
+      ],
+      "notes": "Official information lists opening 09:00–17:00 (last entry 16:30), closed Mondays (next weekday if Monday is a holiday) and over the New Year period; admission is free except for special exhibitions. It is about 8 minutes on foot from Machiya Station and also reachable from Minami-Senju Station. Check the official site for temporary closures and event details.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated parking; use nearby paid parking or public transport.",
+      "openingHours": "09:00–17:00 (last entry 16:30); closed Mondays (next weekday if a holiday) and New Year holidays."
+    },
+    "ja": {
+      "name": "荒川区立荒川ふるさと文化館",
+      "description": "荒川区の歴史と暮らしを伝える地域博物館。昭和時代の商店や住まいの再現、生活道具、川と産業にまつわる資料を紹介しています。",
+      "highlights": [
+        "昭和時代の街並みと生活空間の再現",
+        "荒川の産業と暮らしに関する資料展示",
+        "家族向けの季節展示やワークショップ"
+      ],
+      "notes": "公式情報では開館時間9:00〜17:00（最終入館16:30）、休館日は月曜（祝日の場合は翌平日）と年末年始で、特別展を除き入館無料です。町屋駅から徒歩約8分、南千住駅からもアクセスできます。臨時休館やイベント詳細は公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+      "openingHours": "9:00〜17:00（最終入館16:30）。月曜休館（祝日の場合は翌平日）、年末年始休館。"
+    }
+  },
+  "officialWebsite": "https://www.city.arakawa.tokyo.jp/a016/bunkageijutsu/furusato/furusato.html",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Arakawa_Furusato_Bunkakan_01.jpg/1280px-Arakawa_Furusato_Bunkakan_01.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Arakawa_Furusato_Bunkakan_01.jpg/1280px-Arakawa_Furusato_Bunkakan_01.jpg",
+  "heroImageSubject": {
+    "en": "Arakawa Furusato Museum",
+    "ja": "荒川区立荒川ふるさと文化館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC0",
+    "attribution": "Higa4, CC0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arakawa_Furusato_Bunkakan_01.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Arakawa Furusato Museum; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Arakawa Furusato Museum and around its main sights."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 8,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 90% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.2,
+    "couple": 8.2,
+    "summer": 7.8,
+    "winter": 8.4,
+    "rain": 8.9,
+    "food": 6.6,
+    "photography": 8.6,
+    "relaxation": 8.5,
+    "value": 8.4,
+    "uniqueness": 8.9,
+    "family": 7.8,
+    "historyAndCulture": 7.7,
+    "walkability": 8.9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.5,
+    "summer": 8.4,
+    "autumn": 8.6,
+    "winter": 8.4
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_free",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "scope": "general_entry",
+    "basis": "Arakawa City museum information lists general admission as free (入館無料), with special exhibitions potentially charged separately. Free admission (FREE_ENTRY) for general entry.",
+    "sourceUrls": [
+      "https://www.city.arakawa.tokyo.jp/a016/bunkageijutsu/furusato/furusato.html"
+    ],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Museum access information places the museum about 8 minutes on foot from Machiya Station.",
+    "walkingMinutes": 8,
+    "sourceUrls": [
+      "https://www.city.arakawa.tokyo.jp/a016/bunkageijutsu/furusato/furusato.html"
+    ],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "arakawa-city",
+    "nearbyDestinationIds": [
+      "nippori-fabric-town",
+      "arakawa-yuen",
+      "arakawa-nature-park",
+      "shioiri-park"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-560: added Arakawa Furusato Museum to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.arakawa.tokyo.jp/a016/bunkageijutsu/furusato/furusato.html",
+        "title": "Arakawa Furusato Museum official website",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.arakawa.tokyo.jp/a016/bunkageijutsu/furusato/furusato.html",
+          "title": "Arakawa Furusato Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.arakawa.tokyo.jp/a016/bunkageijutsu/furusato/furusato.html",
+          "title": "Arakawa Furusato Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.arakawa.tokyo.jp/a016/bunkageijutsu/furusato/furusato.html",
+          "title": "Arakawa Furusato Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.arakawa.tokyo.jp/a016/bunkageijutsu/furusato/furusato.html",
+          "title": "Arakawa Furusato Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.arakawa.tokyo.jp/a016/bunkageijutsu/furusato/furusato.html",
+          "title": "Arakawa Furusato Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.arakawa.tokyo.jp/a016/bunkageijutsu/furusato/furusato.html",
+          "title": "Arakawa Furusato Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.city.arakawa.tokyo.jp/a016/bunkageijutsu/furusato/furusato.html",
+          "title": "Arakawa Furusato Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

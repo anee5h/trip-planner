@@ -1,0 +1,334 @@
+{
+  "id": "japan-folk-crafts-museum",
+  "name": "Japan Folk Crafts Museum",
+  "nameJa": "日本民藝館",
+  "aliases": ["日本民藝館", "Nihon Mingeikan"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Tokyo:meguro",
+  "coordinates": {
+    "lat": 35.6608,
+    "lng": 139.67925833
+  },
+  "categories": ["Museum", "Art", "Craft", "History", "Indoor"],
+  "tags": [
+    "Japan Folk Crafts Museum",
+    "日本民藝館",
+    "Meguro City",
+    "目黒区",
+    "Tokyo",
+    "東京",
+    "Museum",
+    "Art",
+    "Craft",
+    "History",
+    "Indoor"
+  ],
+  "description": "A museum founded by Yanagi Soetsu to celebrate the beauty of everyday folk crafts, housed in a distinctive tiled building near Komaba with changing exhibitions of ceramics, textiles and crafts.",
+  "highlights": [
+    "Historic main building and the adjacent former Yanagi residence",
+    "Changing exhibitions of Japanese and international folk crafts",
+    "Quiet residential Komaba setting near the university campus"
+  ],
+  "notes": "Official information lists opening 10:00–17:00 (last entry 16:30), closed Mondays (open if a holiday, then closed the next day), during exhibition changes and over the New Year period. Check the official calendar before visiting; admission is charged and special exhibitions may have separate conditions. The museum is about 5 minutes on foot from Komaba-Todaimae Station.",
+  "notesJa": "公式情報では開館時間10:00〜17:00（最終入館16:30）、休館日は月曜（祝日の場合は開館し翌日休館）、展示替え期間、年末年始です。開館日カレンダーを確認してください。入館料が必要で、特別展は条件が異なる場合があります。駒場東大前駅から徒歩約5分です。",
+  "parking": "No dedicated parking; use nearby paid parking or public transport.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+  "openingHours": "10:00–17:00 (last entry 16:30); closed Mondays (open if a holiday, then closed the next day), exhibition-change periods and New Year holidays.",
+  "openingHoursJa": "10:00〜17:00（最終入館16:30）。月曜休館（祝日の場合は開館し翌日休館）、展示替え期間、年末年始休館。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://mingeikan.or.jp/information/admission/"
+  },
+  "content": {
+    "en": {
+      "name": "Japan Folk Crafts Museum",
+      "description": "A museum founded by Yanagi Soetsu to celebrate the beauty of everyday folk crafts, housed in a distinctive tiled building near Komaba with changing exhibitions of ceramics, textiles and crafts.",
+      "highlights": [
+        "Historic main building and the adjacent former Yanagi residence",
+        "Changing exhibitions of Japanese and international folk crafts",
+        "Quiet residential Komaba setting near the university campus"
+      ],
+      "notes": "Official information lists opening 10:00–17:00 (last entry 16:30), closed Mondays (open if a holiday, then closed the next day), during exhibition changes and over the New Year period. Check the official calendar before visiting; admission is charged and special exhibitions may have separate conditions. The museum is about 5 minutes on foot from Komaba-Todaimae Station.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated parking; use nearby paid parking or public transport.",
+      "openingHours": "10:00–17:00 (last entry 16:30); closed Mondays (open if a holiday, then closed the next day), exhibition-change periods and New Year holidays."
+    },
+    "ja": {
+      "name": "日本民藝館",
+      "description": "柳宗悦が民藝運動の拠点として創設した美術館。瓦屋根の本館で、陶磁器や染織など暮らしの中の工芸品を季節ごとの企画展とともに紹介します。",
+      "highlights": [
+        "歴史ある本館と併設の旧柳宗悦邸",
+        "日本各地・世界各地の民藝品を紹介する企画展",
+        "駒場の落ち着いた住宅街に位置する静かな環境"
+      ],
+      "notes": "公式情報では開館時間10:00〜17:00（最終入館16:30）、休館日は月曜（祝日の場合は開館し翌日休館）、展示替え期間、年末年始です。開館日カレンダーを確認してください。入館料が必要で、特別展は条件が異なる場合があります。駒場東大前駅から徒歩約5分です。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+      "openingHours": "10:00〜17:00（最終入館16:30）。月曜休館（祝日の場合は開館し翌日休館）、展示替え期間、年末年始休館。"
+    }
+  },
+  "officialWebsite": "https://mingeikan.or.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Nihon_mingeikan_meguro_2009.JPG/1280px-Nihon_mingeikan_meguro_2009.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Nihon_mingeikan_meguro_2009.JPG/1280px-Nihon_mingeikan_meguro_2009.JPG",
+  "heroImageSubject": {
+    "en": "Japan Folk Crafts Museum",
+    "ja": "日本民藝館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Kamemaru2000, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nihon_mingeikan_meguro_2009.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Japan Folk Crafts Museum; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 35,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Japan Folk Crafts Museum and around its main sights."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 90% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 9,
+    "couple": 8.3,
+    "summer": 7.7,
+    "winter": 8,
+    "rain": 8.9,
+    "food": 7.5,
+    "photography": 9.1,
+    "relaxation": 8.2,
+    "value": 8.7,
+    "uniqueness": 8.3,
+    "family": 7.8,
+    "historyAndCulture": 8.5,
+    "walkability": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.7,
+    "summer": 8.3,
+    "autumn": 8.6,
+    "winter": 8.3
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 1200,
+      "max": 1200
+    },
+    "scope": "general_entry",
+    "basis": "Official museum admission page lists general admission for adults at ¥1,200; special exhibition conditions and accompanying visitors are listed separately.",
+    "sourceUrls": [
+      "https://mingeikan.or.jp/",
+      "https://mingeikan.or.jp/information/admission/"
+    ],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official access page places the museum about 5 minutes on foot from Komaba-Todaimae Station.",
+    "walkingMinutes": 5,
+    "sourceUrls": [
+      "https://mingeikan.or.jp/",
+      "https://mingeikan.or.jp/information/admission/"
+    ],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "meguro-city",
+    "nearbyDestinationIds": [
+      "nakameguro-riverside-walk",
+      "meguro-parasitological-museum",
+      "meguro-sky-garden",
+      "ryusenji-meguro-fudoson"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-558: added Japan Folk Crafts Museum to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://mingeikan.or.jp/",
+        "title": "Japan Folk Crafts Museum official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "official",
+        "url": "https://mingeikan.or.jp/information/admission/",
+        "title": "Japan Folk Crafts Museum: visitor hours and access",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%B0%91%E8%97%9D%E9%A4%A8",
+        "title": "Japanese Wikipedia: 日本民藝館",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://mingeikan.or.jp/",
+          "title": "Japan Folk Crafts Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%B0%91%E8%97%9D%E9%A4%A8",
+          "title": "Japanese Wikipedia: 日本民藝館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://mingeikan.or.jp/",
+          "title": "Japan Folk Crafts Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%B0%91%E8%97%9D%E9%A4%A8",
+          "title": "Japanese Wikipedia: 日本民藝館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://mingeikan.or.jp/",
+          "title": "Japan Folk Crafts Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "official",
+          "url": "https://mingeikan.or.jp/information/admission/",
+          "title": "Japan Folk Crafts Museum: visitor hours and access",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://mingeikan.or.jp/information/admission/",
+          "title": "Japan Folk Crafts Museum: visitor hours and access",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://mingeikan.or.jp/",
+          "title": "Japan Folk Crafts Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "official",
+          "url": "https://mingeikan.or.jp/information/admission/",
+          "title": "Japan Folk Crafts Museum: visitor hours and access",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://mingeikan.or.jp/",
+          "title": "Japan Folk Crafts Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "official",
+          "url": "https://mingeikan.or.jp/information/admission/",
+          "title": "Japan Folk Crafts Museum: visitor hours and access",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%B0%91%E8%97%9D%E9%A4%A8",
+          "title": "Japanese Wikipedia: 日本民藝館",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

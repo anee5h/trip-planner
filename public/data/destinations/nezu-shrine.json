@@ -1,0 +1,309 @@
+{
+  "id": "nezu-shrine",
+  "name": "Nezu Shrine",
+  "nameJa": "根津神社",
+  "aliases": ["根津神社", "Nezu Jinja"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "shrine",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Tokyo:bunkyo",
+  "coordinates": {
+    "lat": 35.72021389,
+    "lng": 139.76069444
+  },
+  "categories": ["Shrine", "History", "Culture", "Nature", "Photography"],
+  "tags": [
+    "Nezu Shrine",
+    "根津神社",
+    "Bunkyo City",
+    "文京区",
+    "Tokyo",
+    "東京",
+    "Shrine",
+    "History",
+    "Culture",
+    "Nature",
+    "Photography"
+  ],
+  "description": "One of Tokyo's oldest Shinto shrines, founded in the early Edo period and celebrated for its double-row tunnel of red torii gates and the Bunkyo Azalea Festival.",
+  "highlights": [
+    "Tunnel of red torii gates on the approach",
+    "Bunkyo Azalea Festival in spring (typically April to early May)",
+    "Otome Inari Shrine and the historic main hall complex"
+  ],
+  "notes": "The shrine grounds are free to enter and open daily; the separate azalea garden charges admission only during the flowering festival. The shrine is about 5 minutes on foot from Nezu Station and about 8 minutes from Sendagi Station. Check the official site for seasonal opening times and festival dates.",
+  "notesJa": "境内は無料で参拝でき、毎日開門しています。ツツジ園は開花期間中のみ別途入園料が必要です。根津駅から徒歩約5分、千駄木駅から徒歩約8分です。季節ごとの開門時間や祭事日程は公式サイトで確認してください。",
+  "parking": "No dedicated visitor parking; use nearby paid coin parking in Nezu.",
+  "parkingJa": "専用駐車場はありません。根津周辺の有料コインパーキングをご利用ください。",
+  "openingHours": "Grounds open daily (shrine hours vary seasonally; check the official site). Azalea garden has separate seasonal hours.",
+  "openingHoursJa": "境内は毎日参拝可能（開門時間は季節により変動するため公式サイトを確認）。ツツジ園は開花期間中のみ別途営業。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://nedujinja.or.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Nezu Shrine",
+      "description": "One of Tokyo's oldest Shinto shrines, founded in the early Edo period and celebrated for its double-row tunnel of red torii gates and the Bunkyo Azalea Festival.",
+      "highlights": [
+        "Tunnel of red torii gates on the approach",
+        "Bunkyo Azalea Festival in spring (typically April to early May)",
+        "Otome Inari Shrine and the historic main hall complex"
+      ],
+      "notes": "The shrine grounds are free to enter and open daily; the separate azalea garden charges admission only during the flowering festival. The shrine is about 5 minutes on foot from Nezu Station and about 8 minutes from Sendagi Station. Check the official site for seasonal opening times and festival dates.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated visitor parking; use nearby paid coin parking in Nezu.",
+      "openingHours": "Grounds open daily (shrine hours vary seasonally; check the official site). Azalea garden has separate seasonal hours."
+    },
+    "ja": {
+      "name": "根津神社",
+      "description": "江戸時代初期に創建された東京を代表する古社のひとつ。赤い鳥居が連なる「千本鳥居」と、文京つつじまつりで知られるツツジの名所です。",
+      "highlights": [
+        "朱色の鳥居が連なる参道の千本鳥居",
+        "春の文京つつじまつり（例年4月〜5月上旬）",
+        "乙女稲荷神社と歴史ある社殿群"
+      ],
+      "notes": "境内は無料で参拝でき、毎日開門しています。ツツジ園は開花期間中のみ別途入園料が必要です。根津駅から徒歩約5分、千駄木駅から徒歩約8分です。季節ごとの開門時間や祭事日程は公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。根津周辺の有料コインパーキングをご利用ください。",
+      "openingHours": "境内は毎日参拝可能（開門時間は季節により変動するため公式サイトを確認）。ツツジ園は開花期間中のみ別途営業。"
+    }
+  },
+  "officialWebsite": "https://nedujinja.or.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Nezu_Shrine_2010.jpg/1280px-Nezu_Shrine_2010.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Nezu_Shrine_2010.jpg/1280px-Nezu_Shrine_2010.jpg",
+  "heroImageSubject": {
+    "en": "Nezu Shrine",
+    "ja": "根津神社"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Wiiii, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nezu_Shrine_2010.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Nezu Shrine; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Nezu Shrine and around its main sights."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 4,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 10% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 9,
+    "couple": 8.2,
+    "summer": 8.3,
+    "winter": 8,
+    "rain": 6.4,
+    "food": 7.2,
+    "photography": 9.2,
+    "relaxation": 8.5,
+    "value": 9,
+    "uniqueness": 8.9,
+    "family": 7.8,
+    "historyAndCulture": 8,
+    "walkability": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.1,
+    "summer": 7.7,
+    "autumn": 8.9,
+    "winter": 8
+  },
+  "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for shrine visits; plum and cherry seasons and the New Year period are highlights, and the grounds are open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "The shrine grounds are free to enter; optional paid components are the seasonal azalea garden and amulets or offerings.",
+    "sourceUrls": ["https://nedujinja.or.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Bunkyo Azalea Festival garden admission",
+        "sourceUrl": "https://nedujinja.or.jp/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official access information places the shrine about 5 minutes on foot from Nezu Station (Tokyo Metro Chiyoda Line).",
+    "walkingMinutes": 5,
+    "sourceUrls": ["https://nedujinja.or.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "bunkyo-city",
+    "nearbyDestinationIds": [
+      "rikugien-gardens",
+      "koishikawa-korakuen",
+      "tokyo-dome-city-attractions",
+      "yushima-tenjin"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-558: added Nezu Shrine to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://nedujinja.or.jp/",
+        "title": "Nezu Shrine official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E6%B4%A5%E7%A5%9E%E7%A4%BE",
+        "title": "Japanese Wikipedia: 根津神社",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://nedujinja.or.jp/",
+          "title": "Nezu Shrine official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E6%B4%A5%E7%A5%9E%E7%A4%BE",
+          "title": "Japanese Wikipedia: 根津神社",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://nedujinja.or.jp/",
+          "title": "Nezu Shrine official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E6%B4%A5%E7%A5%9E%E7%A4%BE",
+          "title": "Japanese Wikipedia: 根津神社",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://nedujinja.or.jp/",
+          "title": "Nezu Shrine official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://nedujinja.or.jp/",
+          "title": "Nezu Shrine official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://nedujinja.or.jp/",
+          "title": "Nezu Shrine official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://nedujinja.or.jp/",
+          "title": "Nezu Shrine official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E6%B4%A5%E7%A5%9E%E7%A4%BE",
+          "title": "Japanese Wikipedia: 根津神社",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.1,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

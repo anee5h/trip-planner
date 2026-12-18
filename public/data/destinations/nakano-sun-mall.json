@@ -1,0 +1,305 @@
+{
+  "id": "nakano-sun-mall",
+  "name": "Nakano Sun Mall",
+  "nameJa": "中野サンモール商店街",
+  "aliases": [
+    "中野サンモール商店街",
+    "Nakano Sunmall Shopping Street",
+    "中野サンモール"
+  ],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "shopping",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:nakano",
+  "coordinates": {
+    "lat": 35.7075,
+    "lng": 139.6655
+  },
+  "categories": ["Shopping", "Food", "Culture"],
+  "tags": [
+    "Nakano Sun Mall",
+    "中野サンモール商店街",
+    "Nakano City",
+    "中野区",
+    "Tokyo",
+    "東京",
+    "Shopping",
+    "Food",
+    "Culture"
+  ],
+  "description": "A covered shopping arcade running north from Nakano Station, filled with restaurants, bakeries, drugstores and everyday shops under a long arched roof.",
+  "highlights": [
+    "Covered arcade directly north of Nakano Station",
+    "Local eateries, bakeries and everyday shops",
+    "Combine with Nakano Broadway and the surrounding shopping streets"
+  ],
+  "notes": "The arcade is free to walk through at any time; individual shops set their own hours, generally around 10:00–20:00, and some close irregularly. It is about 1 to 2 minutes on foot from the north exit of Nakano Station.",
+  "notesJa": "商店街は無料で終日通行できます。各店舗の営業時間はおおむね10:00〜20:00で、不定休の店もあります。中野駅北口から徒歩約1〜2分です。",
+  "parking": "No dedicated parking; use nearby paid parking around Nakano Station.",
+  "parkingJa": "専用駐車場はありません。中野駅周辺の有料駐車場をご利用ください。",
+  "openingHours": "Arcade open at all times; individual shops generally around 10:00–20:00 with some irregular closures.",
+  "openingHoursJa": "アーケードは終日通行可能。店舗はおおむね10:00〜20:00で、不定休の店があります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.city.tokyo-nakano.lg.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Nakano Sun Mall",
+      "description": "A covered shopping arcade running north from Nakano Station, filled with restaurants, bakeries, drugstores and everyday shops under a long arched roof.",
+      "highlights": [
+        "Covered arcade directly north of Nakano Station",
+        "Local eateries, bakeries and everyday shops",
+        "Combine with Nakano Broadway and the surrounding shopping streets"
+      ],
+      "notes": "The arcade is free to walk through at any time; individual shops set their own hours, generally around 10:00–20:00, and some close irregularly. It is about 1 to 2 minutes on foot from the north exit of Nakano Station.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated parking; use nearby paid parking around Nakano Station.",
+      "openingHours": "Arcade open at all times; individual shops generally around 10:00–20:00 with some irregular closures."
+    },
+    "ja": {
+      "name": "中野サンモール商店街",
+      "description": "中野駅北口から北へ伸びるアーケード商店街。飲食店やパン屋、ドラッグストア、日用品店が軒を連ね、雨の日も歩きやすいのが特徴です。",
+      "highlights": [
+        "中野駅北口から直結するアーケード",
+        "地元の飲食店やパン屋、日常使いの店舗",
+        "中野ブロードウェイや周辺商店街との散策"
+      ],
+      "notes": "商店街は無料で終日通行できます。各店舗の営業時間はおおむね10:00〜20:00で、不定休の店もあります。中野駅北口から徒歩約1〜2分です。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。中野駅周辺の有料駐車場をご利用ください。",
+      "openingHours": "アーケードは終日通行可能。店舗はおおむね10:00〜20:00で、不定休の店があります。"
+    }
+  },
+  "officialWebsite": "https://www.city.tokyo-nakano.lg.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Nakano_sunmall_shopping_street_tokyo_2009.JPG/1280px-Nakano_sunmall_shopping_street_tokyo_2009.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Nakano_sunmall_shopping_street_tokyo_2009.JPG/1280px-Nakano_sunmall_shopping_street_tokyo_2009.JPG",
+  "heroImageSubject": {
+    "en": "Nakano Sun Mall",
+    "ja": "中野サンモール商店街"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "User:Kentin, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nakano_sunmall_shopping_street_tokyo_2009.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Nakano Sun Mall; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 35,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Nakano Sun Mall and around its main sights."
+  },
+  "indoorPercent": 60,
+  "comfort": {
+    "heatTolerance": 6,
+    "rainFriendly": 6,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 60% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8,
+    "summer": 7.9,
+    "winter": 8.3,
+    "rain": 7.9,
+    "food": 7.1,
+    "photography": 8.9,
+    "relaxation": 8.6,
+    "value": 8.7,
+    "uniqueness": 8.7,
+    "family": 8.1,
+    "historyAndCulture": 8.4,
+    "walkability": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.7,
+    "summer": 7.7,
+    "autumn": 8.6,
+    "winter": 8.2
+  },
+  "bestMonths": [1, 3, 4, 5, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking a shopping or street district; spring and autumn are most comfortable and winter illuminations add appeal."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "The shopping arcade is a free public street; shop purchases and dining are optional paid components.",
+    "sourceUrls": ["https://www.city.tokyo-nakano.lg.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Nakano Sun Mall starts immediately north of Nakano Station, about 1 to 2 minutes on foot.",
+    "walkingMinutes": 1,
+    "sourceUrls": ["https://www.city.tokyo-nakano.lg.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "nakano-city",
+    "nearbyDestinationIds": [
+      "nakano-broadway",
+      "araiyakushi-baishoin",
+      "tetsugakudo-park",
+      "nakano-shiki-no-mori-park"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-558: added Nakano Sun Mall to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.tokyo-nakano.lg.jp/",
+        "title": "Nakano Sun Mall official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E3%82%B5%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E5%95%86%E5%BA%97%E8%A1%97",
+        "title": "Japanese Wikipedia: 中野サンモール商店街",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.tokyo-nakano.lg.jp/",
+          "title": "Nakano Sun Mall official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E3%82%B5%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E5%95%86%E5%BA%97%E8%A1%97",
+          "title": "Japanese Wikipedia: 中野サンモール商店街",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.tokyo-nakano.lg.jp/",
+          "title": "Nakano Sun Mall official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E3%82%B5%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E5%95%86%E5%BA%97%E8%A1%97",
+          "title": "Japanese Wikipedia: 中野サンモール商店街",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.tokyo-nakano.lg.jp/",
+          "title": "Nakano Sun Mall official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.tokyo-nakano.lg.jp/",
+          "title": "Nakano Sun Mall official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.tokyo-nakano.lg.jp/",
+          "title": "Nakano Sun Mall official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.tokyo-nakano.lg.jp/",
+          "title": "Nakano Sun Mall official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E3%82%B5%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E5%95%86%E5%BA%97%E8%A1%97",
+          "title": "Japanese Wikipedia: 中野サンモール商店街",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-3\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

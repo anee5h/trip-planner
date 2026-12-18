@@ -101,7 +101,13 @@
     "kind": "ward",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "nishiarai-daishi",
+        "toneri-park",
+        "adachi-park-of-living-things",
+        "galaxcity",
+        "senju-shrine"
+      ],
       "nearbyDestinationIds": [
         "shibuya-city",
         "shinjuku-city",
@@ -119,6 +125,24 @@
     "kind": "museum",
     "status": "verified",
     "relationships": {}
+  },
+  {
+    "id": "adachi-park-of-living-things",
+    "name": "Adachi Park of Living Things",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "zoo",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "adachi-city",
+      "nearbyDestinationIds": [
+        "nishiarai-daishi",
+        "toneri-park",
+        "galaxcity",
+        "senju-shrine"
+      ]
+    }
   },
   {
     "id": "aichi-kogen",
@@ -164,6 +188,24 @@
     "status": "published",
     "relationships": {
       "featuredDestinationIds": []
+    }
+  },
+  {
+    "id": "akabane-ichibangai",
+    "name": "Akabane Ichibangai",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shopping",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kita-city",
+      "nearbyDestinationIds": [
+        "asukayama-park",
+        "kyu-furukawa-gardens",
+        "oji-inari-shrine",
+        "paper-museum"
+      ]
     }
   },
   {
@@ -235,6 +277,24 @@
     "kind": "bridge",
     "status": "published",
     "relationships": {}
+  },
+  {
+    "id": "akatsuka-botanical-garden",
+    "name": "Akatsuka Botanical Garden",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "garden",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "itabashi-city",
+      "nearbyDestinationIds": [
+        "tokyo-daibutsu-jorenji",
+        "itabashi-art-museum",
+        "itabashi-science-education-museum",
+        "itabashi-tropical-environment-greenhouse-dome"
+      ]
+    }
   },
   {
     "id": "akebonoyama-agricultural-park-kashiwa",
@@ -412,6 +472,24 @@
     }
   },
   {
+    "id": "anamori-inari-shrine",
+    "name": "Anamori Inari Shrine",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "ota-city",
+      "nearbyDestinationIds": [
+        "ikegami-honmonji",
+        "haneda-airport-terminal-3-observation-deck",
+        "senzokuike-park",
+        "omori-nori-museum"
+      ]
+    }
+  },
+  {
     "id": "anrakuji-temple-ueda",
     "name": "Anrakuji Temple",
     "prefecture": "Nagano",
@@ -472,6 +550,24 @@
     }
   },
   {
+    "id": "araiyakushi-baishoin",
+    "name": "Araiyakushi Baishoin",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "temple",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nakano-city",
+      "nearbyDestinationIds": [
+        "nakano-broadway",
+        "tetsugakudo-park",
+        "nakano-sun-mall",
+        "nakano-shiki-no-mori-park"
+      ]
+    }
+  },
+  {
     "id": "arakawa-city",
     "name": "Arakawa City",
     "prefecture": "Tokyo",
@@ -480,12 +576,72 @@
     "kind": "ward",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "arakawa-yuen",
+        "nippori-fabric-town",
+        "arakawa-nature-park",
+        "shioiri-park",
+        "arakawa-furusato-museum"
+      ],
       "nearbyDestinationIds": [
         "shibuya-city",
         "shinjuku-city",
         "minato-city",
         "taito-city"
+      ]
+    }
+  },
+  {
+    "id": "arakawa-furusato-museum",
+    "name": "Arakawa Furusato Museum",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "arakawa-city",
+      "nearbyDestinationIds": [
+        "nippori-fabric-town",
+        "arakawa-yuen",
+        "arakawa-nature-park",
+        "shioiri-park"
+      ]
+    }
+  },
+  {
+    "id": "arakawa-nature-park",
+    "name": "Arakawa Nature Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "arakawa-city",
+      "nearbyDestinationIds": [
+        "nippori-fabric-town",
+        "arakawa-yuen",
+        "shioiri-park",
+        "arakawa-furusato-museum"
+      ]
+    }
+  },
+  {
+    "id": "arakawa-yuen",
+    "name": "Arakawa Yuen",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "amusement_park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "arakawa-city",
+      "nearbyDestinationIds": [
+        "nippori-fabric-town",
+        "arakawa-nature-park",
+        "shioiri-park",
+        "arakawa-furusato-museum"
       ]
     }
   },
@@ -547,6 +703,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "mito-city"
+    }
+  },
+  {
+    "id": "asagaya-pearl-center",
+    "name": "Asagaya Pearl Center",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shopping",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "suginami-city",
+      "nearbyDestinationIds": [
+        "suginami-animation-museum",
+        "otaguro-park",
+        "koenji-pal-shopping-street",
+        "zenpukuji-park"
+      ]
     }
   },
   {
@@ -737,6 +911,24 @@
     "status": "published",
     "relationships": {
       "gatewayHubId": "nara-city"
+    }
+  },
+  {
+    "id": "asukayama-park",
+    "name": "Asukayama Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kita-city",
+      "nearbyDestinationIds": [
+        "kyu-furukawa-gardens",
+        "oji-inari-shrine",
+        "paper-museum",
+        "akabane-ichibangai"
+      ]
     }
   },
   {
@@ -1047,7 +1239,12 @@
     "kind": "ward",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "nezu-shrine",
+        "rikugien-gardens",
+        "koishikawa-korakuen",
+        "yushima-tenjin"
+      ],
       "nearbyDestinationIds": [
         "shibuya-city",
         "shinjuku-city",
@@ -1324,6 +1521,24 @@
     "relationships": {}
   },
   {
+    "id": "chihiro-art-museum-tokyo",
+    "name": "Chihiro Art Museum Tokyo",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nerima-city",
+      "nearbyDestinationIds": [
+        "harry-potter-studio",
+        "shakujii-park",
+        "toei-animation-museum",
+        "hikarigaoka-park"
+      ]
+    }
+  },
+  {
     "id": "chikubushima-island",
     "name": "Chikubu Island (Chikubushima)",
     "prefecture": "Shiga",
@@ -1378,7 +1593,11 @@
     "kind": "ward",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": ["akihabara-chiyoda", "edo-castle-tokyo"],
+      "featuredDestinationIds": [
+        "akihabara-chiyoda",
+        "edo-castle-tokyo",
+        "kanda-myojin"
+      ],
       "nearbyDestinationIds": ["shibuya-city", "hakone-town", "chiba-city"]
     }
   },
@@ -1908,7 +2127,13 @@
     "kind": "ward",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "kasai-rinkai-park",
+        "tokyo-sea-life-park",
+        "shunkaen-bonsai-museum",
+        "subway-museum",
+        "gyosen-park"
+      ],
       "nearbyDestinationIds": [
         "shibuya-city",
         "shinjuku-city",
@@ -2678,6 +2903,24 @@
     }
   },
   {
+    "id": "galaxcity",
+    "name": "Galaxcity",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "adachi-city",
+      "nearbyDestinationIds": [
+        "nishiarai-daishi",
+        "toneri-park",
+        "adachi-park-of-living-things",
+        "senju-shrine"
+      ]
+    }
+  },
+  {
     "id": "gansho-in-temple",
     "name": "Gansho-in Temple",
     "prefecture": "Nagano",
@@ -3149,6 +3392,24 @@
     }
   },
   {
+    "id": "gyosen-park",
+    "name": "Gyosen Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "edogawa-city",
+      "nearbyDestinationIds": [
+        "kasai-rinkai-park",
+        "tokyo-sea-life-park",
+        "subway-museum",
+        "shunkaen-bonsai-museum"
+      ]
+    }
+  },
+  {
     "id": "hachigata-castle",
     "name": "Hachigata Castle",
     "prefecture": "Saitama",
@@ -3425,6 +3686,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "chuo-city"
+    }
+  },
+  {
+    "id": "haneda-airport-terminal-3-observation-deck",
+    "name": "Haneda Airport Terminal 3 Observation Deck",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "viewpoint",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "ota-city",
+      "nearbyDestinationIds": [
+        "ikegami-honmonji",
+        "senzokuike-park",
+        "anamori-inari-shrine",
+        "omori-nori-museum"
+      ]
     }
   },
   {
@@ -3716,6 +3995,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "hino-city"
+    }
+  },
+  {
+    "id": "hikarigaoka-park",
+    "name": "Hikarigaoka Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nerima-city",
+      "nearbyDestinationIds": [
+        "harry-potter-studio",
+        "shakujii-park",
+        "toei-animation-museum",
+        "chihiro-art-museum-tokyo"
+      ]
     }
   },
   {
@@ -4218,6 +4515,24 @@
     }
   },
   {
+    "id": "horikiri-irish-garden",
+    "name": "Horikiri Iris Garden",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "garden",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "katsushika-city",
+      "nearbyDestinationIds": [
+        "shibamata-taishakuten",
+        "mizumoto-park",
+        "tora-san-museum",
+        "yamamoto-tei"
+      ]
+    }
+  },
+  {
     "id": "horyuji-temple-nara",
     "name": "Buddhist Monuments in the Horyu-ji Area",
     "prefecture": "Nara",
@@ -4458,6 +4773,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "toshima-city"
+    }
+  },
+  {
+    "id": "ikegami-honmonji",
+    "name": "Ikegami Honmonji",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "temple",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "ota-city",
+      "nearbyDestinationIds": [
+        "haneda-airport-terminal-3-observation-deck",
+        "senzokuike-park",
+        "anamori-inari-shrine",
+        "omori-nori-museum"
+      ]
     }
   },
   {
@@ -4765,6 +5098,24 @@
     "relationships": {}
   },
   {
+    "id": "itabashi-art-museum",
+    "name": "Itabashi Art Museum",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "itabashi-city",
+      "nearbyDestinationIds": [
+        "tokyo-daibutsu-jorenji",
+        "akatsuka-botanical-garden",
+        "itabashi-science-education-museum",
+        "itabashi-tropical-environment-greenhouse-dome"
+      ]
+    }
+  },
+  {
     "id": "itabashi-city",
     "name": "Itabashi City",
     "prefecture": "Tokyo",
@@ -4773,12 +5124,54 @@
     "kind": "ward",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "tokyo-daibutsu-jorenji",
+        "akatsuka-botanical-garden",
+        "itabashi-art-museum",
+        "itabashi-tropical-environment-greenhouse-dome",
+        "itabashi-science-education-museum"
+      ],
       "nearbyDestinationIds": [
         "shibuya-city",
         "shinjuku-city",
         "minato-city",
         "taito-city"
+      ]
+    }
+  },
+  {
+    "id": "itabashi-science-education-museum",
+    "name": "Itabashi Science and Education Museum",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "itabashi-city",
+      "nearbyDestinationIds": [
+        "tokyo-daibutsu-jorenji",
+        "akatsuka-botanical-garden",
+        "itabashi-art-museum",
+        "itabashi-tropical-environment-greenhouse-dome"
+      ]
+    }
+  },
+  {
+    "id": "itabashi-tropical-environment-greenhouse-dome",
+    "name": "Itabashi Tropical Environment Greenhouse Dome",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "garden",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "itabashi-city",
+      "nearbyDestinationIds": [
+        "tokyo-daibutsu-jorenji",
+        "akatsuka-botanical-garden",
+        "itabashi-art-museum",
+        "itabashi-science-education-museum"
       ]
     }
   },
@@ -4985,6 +5378,24 @@
     }
   },
   {
+    "id": "japan-folk-crafts-museum",
+    "name": "Japan Folk Crafts Museum",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "meguro-city",
+      "nearbyDestinationIds": [
+        "nakameguro-riverside-walk",
+        "meguro-parasitological-museum",
+        "meguro-sky-garden",
+        "ryusenji-meguro-fudoson"
+      ]
+    }
+  },
+  {
     "id": "jigokudani-monkey-park",
     "name": "Jigokudani Monkey Park",
     "prefecture": "Nagano",
@@ -5129,7 +5540,7 @@
     "kind": "attraction",
     "status": "published",
     "relationships": {
-      "parentDestinationId": "koto-city"
+      "parentDestinationId": "minato-city"
     }
   },
   {
@@ -5495,6 +5906,24 @@
     }
   },
   {
+    "id": "kanda-myojin",
+    "name": "Kanda Myojin",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "chiyoda-city",
+      "nearbyDestinationIds": [
+        "akihabara-chiyoda",
+        "edo-castle-tokyo",
+        "imperial-palace-chiyoda",
+        "tokyo-station-chiyoda"
+      ]
+    }
+  },
+  {
     "id": "kangien-academy",
     "name": "Kangien Academy",
     "prefecture": "Oita",
@@ -5607,6 +6036,24 @@
         "nagoya-city",
         "shirakawa-village",
         "nagano-city"
+      ]
+    }
+  },
+  {
+    "id": "kasai-rinkai-park",
+    "name": "Kasai Rinkai Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "edogawa-city",
+      "nearbyDestinationIds": [
+        "tokyo-sea-life-park",
+        "subway-museum",
+        "gyosen-park",
+        "shunkaen-bonsai-museum"
       ]
     }
   },
@@ -5755,7 +6202,13 @@
     "kind": "ward",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "shibamata-taishakuten",
+        "yamamoto-tei",
+        "tora-san-museum",
+        "mizumoto-park",
+        "horikiri-irish-garden"
+      ],
       "nearbyDestinationIds": [
         "shibuya-city",
         "shinjuku-city",
@@ -6119,6 +6572,24 @@
     }
   },
   {
+    "id": "kinuta-park",
+    "name": "Kinuta Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "setagaya-city",
+      "nearbyDestinationIds": [
+        "gotoku-ji",
+        "shimokitazawa-vintage-shopping-district",
+        "setagaya-art-museum",
+        "shoin-shrine"
+      ]
+    }
+  },
+  {
     "id": "kirasse-gyoza-food-hall",
     "name": "Kirasse Gyoza Food Hall",
     "prefecture": "Tochigi",
@@ -6237,7 +6708,13 @@
     "kind": "ward",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "asukayama-park",
+        "kyu-furukawa-gardens",
+        "paper-museum",
+        "oji-inari-shrine",
+        "akabane-ichibangai"
+      ],
       "nearbyDestinationIds": [
         "shibuya-city",
         "shinjuku-city",
@@ -6553,6 +7030,24 @@
     }
   },
   {
+    "id": "koenji-pal-shopping-street",
+    "name": "Koenji PAL Shopping Street",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shopping",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "suginami-city",
+      "nearbyDestinationIds": [
+        "suginami-animation-museum",
+        "otaguro-park",
+        "zenpukuji-park",
+        "asagaya-pearl-center"
+      ]
+    }
+  },
+  {
     "id": "kofu-castle",
     "name": "Kofu Castle",
     "prefecture": "Yamanashi",
@@ -6578,6 +7073,24 @@
         "nagoya-city",
         "shirakawa-village",
         "nagano-city"
+      ]
+    }
+  },
+  {
+    "id": "koishikawa-korakuen",
+    "name": "Koishikawa Korakuen",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "garden",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "bunkyo-city",
+      "nearbyDestinationIds": [
+        "nezu-shrine",
+        "rikugien-gardens",
+        "tokyo-dome-city-attractions",
+        "yushima-tenjin"
       ]
     }
   },
@@ -6728,7 +7241,6 @@
     "status": "published",
     "relationships": {
       "featuredDestinationIds": [
-        "joypolis",
         "miraikan",
         "teamlab-planets",
         "toyosu-market",
@@ -7279,6 +7791,24 @@
     "kind": "nature",
     "status": "published",
     "relationships": {}
+  },
+  {
+    "id": "kyu-furukawa-gardens",
+    "name": "Kyu-Furukawa Gardens",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "garden",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kita-city",
+      "nearbyDestinationIds": [
+        "asukayama-park",
+        "oji-inari-shrine",
+        "paper-museum",
+        "akabane-ichibangai"
+      ]
+    }
   },
   {
     "id": "kyu-karuizawa-ginza",
@@ -7940,12 +8470,53 @@
     "kind": "ward",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "ryusenji-meguro-fudoson",
+        "meguro-parasitological-museum",
+        "japan-folk-crafts-museum",
+        "meguro-sky-garden"
+      ],
       "nearbyDestinationIds": [
         "shibuya-city",
         "shinjuku-city",
         "minato-city",
         "taito-city"
+      ]
+    }
+  },
+  {
+    "id": "meguro-parasitological-museum",
+    "name": "Meguro Parasitological Museum",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "meguro-city",
+      "nearbyDestinationIds": [
+        "nakameguro-riverside-walk",
+        "meguro-sky-garden",
+        "ryusenji-meguro-fudoson",
+        "japan-folk-crafts-museum"
+      ]
+    }
+  },
+  {
+    "id": "meguro-sky-garden",
+    "name": "Meguro Sky Garden",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "meguro-city",
+      "nearbyDestinationIds": [
+        "nakameguro-riverside-walk",
+        "meguro-parasitological-museum",
+        "ryusenji-meguro-fudoson",
+        "japan-folk-crafts-museum"
       ]
     }
   },
@@ -8147,7 +8718,9 @@
     "relationships": {
       "featuredDestinationIds": [
         "roppongi-hills-tokyo-city-view",
-        "tokyo-tower-minato"
+        "tokyo-tower-minato",
+        "joypolis",
+        "rainbow-bridge"
       ],
       "nearbyDestinationIds": ["shibuya-city", "hakone-town", "chiba-city"]
     }
@@ -8466,6 +9039,24 @@
         "gosho-aoyama-manga-factory",
         "daisen-ji-temple-approach",
         "daisen-oki"
+      ]
+    }
+  },
+  {
+    "id": "mizumoto-park",
+    "name": "Mizumoto Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "katsushika-city",
+      "nearbyDestinationIds": [
+        "shibamata-taishakuten",
+        "tora-san-museum",
+        "yamamoto-tei",
+        "horikiri-irish-garden"
       ]
     }
   },
@@ -9240,6 +9831,42 @@
     "relationships": {}
   },
   {
+    "id": "nakameguro-riverside-walk",
+    "name": "Nakameguro Riverside Walk",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "district",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "meguro-city",
+      "nearbyDestinationIds": [
+        "meguro-parasitological-museum",
+        "meguro-sky-garden",
+        "ryusenji-meguro-fudoson",
+        "japan-folk-crafts-museum"
+      ]
+    }
+  },
+  {
+    "id": "nakano-broadway",
+    "name": "Nakano Broadway",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shopping",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nakano-city",
+      "nearbyDestinationIds": [
+        "araiyakushi-baishoin",
+        "tetsugakudo-park",
+        "nakano-sun-mall",
+        "nakano-shiki-no-mori-park"
+      ]
+    }
+  },
+  {
     "id": "nakano-city",
     "name": "Nakano City",
     "prefecture": "Tokyo",
@@ -9248,12 +9875,53 @@
     "kind": "ward",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "tetsugakudo-park",
+        "nakano-broadway",
+        "araiyakushi-baishoin",
+        "nakano-shiki-no-mori-park"
+      ],
       "nearbyDestinationIds": [
         "shibuya-city",
         "shinjuku-city",
         "minato-city",
         "taito-city"
+      ]
+    }
+  },
+  {
+    "id": "nakano-shiki-no-mori-park",
+    "name": "Nakano Shiki no Mori Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nakano-city",
+      "nearbyDestinationIds": [
+        "nakano-broadway",
+        "araiyakushi-baishoin",
+        "tetsugakudo-park",
+        "nakano-sun-mall"
+      ]
+    }
+  },
+  {
+    "id": "nakano-sun-mall",
+    "name": "Nakano Sun Mall",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shopping",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nakano-city",
+      "nearbyDestinationIds": [
+        "nakano-broadway",
+        "araiyakushi-baishoin",
+        "tetsugakudo-park",
+        "nakano-shiki-no-mori-park"
       ]
     }
   },
@@ -9715,12 +10383,36 @@
     "kind": "ward",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "harry-potter-studio",
+        "shakujii-park",
+        "toei-animation-museum",
+        "chihiro-art-museum-tokyo",
+        "hikarigaoka-park"
+      ],
       "nearbyDestinationIds": [
         "shibuya-city",
         "shinjuku-city",
         "minato-city",
         "taito-city"
+      ]
+    }
+  },
+  {
+    "id": "nezu-shrine",
+    "name": "Nezu Shrine",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "bunkyo-city",
+      "nearbyDestinationIds": [
+        "rikugien-gardens",
+        "koishikawa-korakuen",
+        "tokyo-dome-city-attractions",
+        "yushima-tenjin"
       ]
     }
   },
@@ -9982,6 +10674,24 @@
     "relationships": {}
   },
   {
+    "id": "nippori-fabric-town",
+    "name": "Nippori Fabric Town",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shopping",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "arakawa-city",
+      "nearbyDestinationIds": [
+        "arakawa-yuen",
+        "arakawa-nature-park",
+        "shioiri-park",
+        "arakawa-furusato-museum"
+      ]
+    }
+  },
+  {
     "id": "niseko-annupuri-gondola",
     "name": "Niseko Annupuri Gondola",
     "prefecture": "Hokkaido",
@@ -10036,6 +10746,24 @@
     "kind": "nature",
     "status": "published",
     "relationships": {}
+  },
+  {
+    "id": "nishiarai-daishi",
+    "name": "Nishiarai Daishi",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "temple",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "adachi-city",
+      "nearbyDestinationIds": [
+        "toneri-park",
+        "adachi-park-of-living-things",
+        "galaxcity",
+        "senju-shrine"
+      ]
+    }
   },
   {
     "id": "nishiki-market",
@@ -10497,6 +11225,24 @@
     }
   },
   {
+    "id": "oji-inari-shrine",
+    "name": "Oji Inari Shrine",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kita-city",
+      "nearbyDestinationIds": [
+        "asukayama-park",
+        "kyu-furukawa-gardens",
+        "paper-museum",
+        "akabane-ichibangai"
+      ]
+    }
+  },
+  {
     "id": "oka-castle-oita",
     "name": "Oka Castle",
     "prefecture": "Oita",
@@ -10827,6 +11573,24 @@
     }
   },
   {
+    "id": "omori-nori-museum",
+    "name": "Omori Nori Museum",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "ota-city",
+      "nearbyDestinationIds": [
+        "ikegami-honmonji",
+        "haneda-airport-terminal-3-observation-deck",
+        "senzokuike-park",
+        "anamori-inari-shrine"
+      ]
+    }
+  },
+  {
     "id": "onioshidashi-park",
     "name": "Onioshidashi Park",
     "prefecture": "Gunma",
@@ -11148,12 +11912,36 @@
     "kind": "ward",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "ikegami-honmonji",
+        "anamori-inari-shrine",
+        "senzokuike-park",
+        "omori-nori-museum",
+        "haneda-airport-terminal-3-observation-deck"
+      ],
       "nearbyDestinationIds": [
         "shibuya-city",
         "shinjuku-city",
         "minato-city",
         "taito-city"
+      ]
+    }
+  },
+  {
+    "id": "otaguro-park",
+    "name": "Otaguro Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "garden",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "suginami-city",
+      "nearbyDestinationIds": [
+        "suginami-animation-museum",
+        "koenji-pal-shopping-street",
+        "zenpukuji-park",
+        "asagaya-pearl-center"
       ]
     }
   },
@@ -11295,6 +12083,24 @@
     "relationships": {}
   },
   {
+    "id": "paper-museum",
+    "name": "Paper Museum",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "kita-city",
+      "nearbyDestinationIds": [
+        "asukayama-park",
+        "kyu-furukawa-gardens",
+        "oji-inari-shrine",
+        "akabane-ichibangai"
+      ]
+    }
+  },
+  {
     "id": "philosopher-s-walk",
     "name": "Philosopher's Walk",
     "prefecture": "Kyoto",
@@ -11378,10 +12184,12 @@
     "name": "Rainbow Bridge",
     "prefecture": "Tokyo",
     "region": "Kanto",
-    "role": "standalone",
+    "role": "poi",
     "kind": "bridge",
     "status": "published",
-    "relationships": {}
+    "relationships": {
+      "parentDestinationId": "minato-city"
+    }
   },
   {
     "id": "rakuten-mobile-park-miyagi",
@@ -11405,6 +12213,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "kawagoe-city"
+    }
+  },
+  {
+    "id": "rikugien-gardens",
+    "name": "Rikugien Gardens",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "garden",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "bunkyo-city",
+      "nearbyDestinationIds": [
+        "nezu-shrine",
+        "koishikawa-korakuen",
+        "tokyo-dome-city-attractions",
+        "yushima-tenjin"
+      ]
     }
   },
   {
@@ -11512,6 +12338,24 @@
     "relationships": {
       "gatewayHubId": "morioka-city",
       "nearbyDestinationIds": ["jodogahama-beach-iwate"]
+    }
+  },
+  {
+    "id": "ryusenji-meguro-fudoson",
+    "name": "Ryusenji (Meguro Fudoson)",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "temple",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "meguro-city",
+      "nearbyDestinationIds": [
+        "nakameguro-riverside-walk",
+        "meguro-parasitological-museum",
+        "meguro-sky-garden",
+        "japan-folk-crafts-museum"
+      ]
     }
   },
   {
@@ -12348,6 +13192,24 @@
     }
   },
   {
+    "id": "senju-shrine",
+    "name": "Senju Shrine",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "adachi-city",
+      "nearbyDestinationIds": [
+        "nishiarai-daishi",
+        "toneri-park",
+        "adachi-park-of-living-things",
+        "galaxcity"
+      ]
+    }
+  },
+  {
     "id": "senkoji-temple-onomichi",
     "name": "Senkoji Temple Onomichi",
     "prefecture": "Hiroshima",
@@ -12365,6 +13227,24 @@
     }
   },
   {
+    "id": "senzokuike-park",
+    "name": "Senzokuike Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "ota-city",
+      "nearbyDestinationIds": [
+        "ikegami-honmonji",
+        "haneda-airport-terminal-3-observation-deck",
+        "anamori-inari-shrine",
+        "omori-nori-museum"
+      ]
+    }
+  },
+  {
     "id": "serigaya-park",
     "name": "Serigaya Park",
     "prefecture": "Tokyo",
@@ -12377,6 +13257,24 @@
     }
   },
   {
+    "id": "setagaya-art-museum",
+    "name": "Setagaya Art Museum",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "setagaya-city",
+      "nearbyDestinationIds": [
+        "gotoku-ji",
+        "shimokitazawa-vintage-shopping-district",
+        "kinuta-park",
+        "shoin-shrine"
+      ]
+    }
+  },
+  {
     "id": "setagaya-city",
     "name": "Setagaya City",
     "prefecture": "Tokyo",
@@ -12385,7 +13283,13 @@
     "kind": "ward",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": ["gotoku-ji"],
+      "featuredDestinationIds": [
+        "gotoku-ji",
+        "shimokitazawa-vintage-shopping-district",
+        "setagaya-art-museum",
+        "kinuta-park",
+        "shoin-shrine"
+      ],
       "nearbyDestinationIds": [
         "shibuya-city",
         "shinjuku-city",
@@ -12413,6 +13317,42 @@
     "kind": "nature",
     "status": "published",
     "relationships": {}
+  },
+  {
+    "id": "shakujii-park",
+    "name": "Shakujii Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nerima-city",
+      "nearbyDestinationIds": [
+        "harry-potter-studio",
+        "toei-animation-museum",
+        "chihiro-art-museum-tokyo",
+        "hikarigaoka-park"
+      ]
+    }
+  },
+  {
+    "id": "shibamata-taishakuten",
+    "name": "Shibamata Taishakuten",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "temple",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "katsushika-city",
+      "nearbyDestinationIds": [
+        "mizumoto-park",
+        "tora-san-museum",
+        "yamamoto-tei",
+        "horikiri-irish-garden"
+      ]
+    }
   },
   {
     "id": "shibata-castle",
@@ -12607,6 +13547,24 @@
     "relationships": {}
   },
   {
+    "id": "shimokitazawa-vintage-shopping-district",
+    "name": "Shimokitazawa Vintage Shopping District",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "district",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "setagaya-city",
+      "nearbyDestinationIds": [
+        "gotoku-ji",
+        "kinuta-park",
+        "setagaya-art-museum",
+        "shoin-shrine"
+      ]
+    }
+  },
+  {
     "id": "shimonoseki-city",
     "name": "Shimonoseki City",
     "prefecture": "Yamaguchi",
@@ -12639,6 +13597,24 @@
     }
   },
   {
+    "id": "shinagawa-aquarium",
+    "name": "Shinagawa Aquarium",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "aquarium",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "shinagawa-city",
+      "nearbyDestinationIds": [
+        "togoshi-ginza",
+        "shinagawa-shrine",
+        "tennozu-isle-waterfront",
+        "shinagawa-historical-museum"
+      ]
+    }
+  },
+  {
     "id": "shinagawa-city",
     "name": "Shinagawa City",
     "prefecture": "Tokyo",
@@ -12647,12 +13623,54 @@
     "kind": "ward",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "shinagawa-aquarium",
+        "shinagawa-shrine",
+        "togoshi-ginza",
+        "tennozu-isle-waterfront",
+        "shinagawa-historical-museum"
+      ],
       "nearbyDestinationIds": [
         "shibuya-city",
         "shinjuku-city",
         "minato-city",
         "taito-city"
+      ]
+    }
+  },
+  {
+    "id": "shinagawa-historical-museum",
+    "name": "Shinagawa Historical Museum",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "shinagawa-city",
+      "nearbyDestinationIds": [
+        "shinagawa-aquarium",
+        "togoshi-ginza",
+        "shinagawa-shrine",
+        "tennozu-isle-waterfront"
+      ]
+    }
+  },
+  {
+    "id": "shinagawa-shrine",
+    "name": "Shinagawa Shrine",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "shinagawa-city",
+      "nearbyDestinationIds": [
+        "shinagawa-aquarium",
+        "togoshi-ginza",
+        "tennozu-isle-waterfront",
+        "shinagawa-historical-museum"
       ]
     }
   },
@@ -12763,6 +13781,24 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "narita-city"
+    }
+  },
+  {
+    "id": "shioiri-park",
+    "name": "Shioiri Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "arakawa-city",
+      "nearbyDestinationIds": [
+        "nippori-fabric-town",
+        "arakawa-yuen",
+        "arakawa-nature-park",
+        "arakawa-furusato-museum"
+      ]
     }
   },
   {
@@ -12970,6 +14006,24 @@
     "relationships": {}
   },
   {
+    "id": "shoin-shrine",
+    "name": "Shoin Shrine",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "setagaya-city",
+      "nearbyDestinationIds": [
+        "gotoku-ji",
+        "shimokitazawa-vintage-shopping-district",
+        "kinuta-park",
+        "setagaya-art-museum"
+      ]
+    }
+  },
+  {
     "id": "shokanbetsu-teuri-yagishiri",
     "name": "Shokanbetsu-Teuri-Yagishiri Quasi-National Park",
     "prefecture": "Hokkaido",
@@ -13062,6 +14116,24 @@
     }
   },
   {
+    "id": "shunkaen-bonsai-museum",
+    "name": "Shunkaen Bonsai Museum",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "edogawa-city",
+      "nearbyDestinationIds": [
+        "kasai-rinkai-park",
+        "tokyo-sea-life-park",
+        "subway-museum",
+        "gyosen-park"
+      ]
+    }
+  },
+  {
     "id": "shuri-castle-okinawa",
     "name": "Shuri Castle & Ryukyu Gusuku Sites",
     "prefecture": "Okinawa",
@@ -13135,6 +14207,24 @@
     "relationships": {}
   },
   {
+    "id": "subway-museum",
+    "name": "Subway Museum",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "edogawa-city",
+      "nearbyDestinationIds": [
+        "kasai-rinkai-park",
+        "tokyo-sea-life-park",
+        "gyosen-park",
+        "shunkaen-bonsai-museum"
+      ]
+    }
+  },
+  {
     "id": "sugamo-jizo-dori",
     "name": "Sugamo Jizo-dori",
     "prefecture": "Tokyo",
@@ -13159,6 +14249,24 @@
     }
   },
   {
+    "id": "suginami-animation-museum",
+    "name": "Suginami Animation Museum",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "suginami-city",
+      "nearbyDestinationIds": [
+        "otaguro-park",
+        "koenji-pal-shopping-street",
+        "zenpukuji-park",
+        "asagaya-pearl-center"
+      ]
+    }
+  },
+  {
     "id": "suginami-city",
     "name": "Suginami City",
     "prefecture": "Tokyo",
@@ -13167,7 +14275,13 @@
     "kind": "ward",
     "status": "published",
     "relationships": {
-      "featuredDestinationIds": [],
+      "featuredDestinationIds": [
+        "otaguro-park",
+        "zenpukuji-park",
+        "suginami-animation-museum",
+        "koenji-pal-shopping-street",
+        "asagaya-pearl-center"
+      ],
       "nearbyDestinationIds": [
         "shibuya-city",
         "shinjuku-city",
@@ -14106,6 +15220,24 @@
     }
   },
   {
+    "id": "tennozu-isle-waterfront",
+    "name": "Tennozu Isle Waterfront",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "district",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "shinagawa-city",
+      "nearbyDestinationIds": [
+        "shinagawa-aquarium",
+        "togoshi-ginza",
+        "shinagawa-shrine",
+        "shinagawa-historical-museum"
+      ]
+    }
+  },
+  {
     "id": "tenryu-ji-kyoto",
     "name": "Tenryu-ji Temple",
     "prefecture": "Kyoto",
@@ -14149,6 +15281,24 @@
     "status": "beta",
     "relationships": {
       "gatewayHubId": "takamatsu-city"
+    }
+  },
+  {
+    "id": "tetsugakudo-park",
+    "name": "Tetsugakudo Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nakano-city",
+      "nearbyDestinationIds": [
+        "nakano-broadway",
+        "araiyakushi-baishoin",
+        "nakano-sun-mall",
+        "nakano-shiki-no-mori-park"
+      ]
     }
   },
   {
@@ -14212,6 +15362,24 @@
     }
   },
   {
+    "id": "toei-animation-museum",
+    "name": "Toei Animation Museum",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "nerima-city",
+      "nearbyDestinationIds": [
+        "harry-potter-studio",
+        "shakujii-park",
+        "chihiro-art-museum-tokyo",
+        "hikarigaoka-park"
+      ]
+    }
+  },
+  {
     "id": "togakushi-shrine",
     "name": "Togakushi Shrine",
     "prefecture": "Nagano",
@@ -14221,6 +15389,24 @@
     "status": "verified",
     "relationships": {
       "parentDestinationId": "nagano-city"
+    }
+  },
+  {
+    "id": "togoshi-ginza",
+    "name": "Togoshi Ginza",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shopping",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "shinagawa-city",
+      "nearbyDestinationIds": [
+        "shinagawa-aquarium",
+        "shinagawa-shrine",
+        "tennozu-isle-waterfront",
+        "shinagawa-historical-museum"
+      ]
     }
   },
   {
@@ -14375,6 +15561,42 @@
     }
   },
   {
+    "id": "tokyo-daibutsu-jorenji",
+    "name": "Tokyo Daibutsu at Jorenji",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "temple",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "itabashi-city",
+      "nearbyDestinationIds": [
+        "akatsuka-botanical-garden",
+        "itabashi-art-museum",
+        "itabashi-science-education-museum",
+        "itabashi-tropical-environment-greenhouse-dome"
+      ]
+    }
+  },
+  {
+    "id": "tokyo-dome-city-attractions",
+    "name": "Tokyo Dome City Attractions",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "amusement_park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "bunkyo-city",
+      "nearbyDestinationIds": [
+        "nezu-shrine",
+        "rikugien-gardens",
+        "koishikawa-korakuen",
+        "yushima-tenjin"
+      ]
+    }
+  },
+  {
     "id": "tokyo-hinohara",
     "name": "Hinohara",
     "prefecture": "Tokyo",
@@ -14429,6 +15651,24 @@
     "kind": "nature",
     "status": "published",
     "relationships": {}
+  },
+  {
+    "id": "tokyo-sea-life-park",
+    "name": "Tokyo Sea Life Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "aquarium",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "edogawa-city",
+      "nearbyDestinationIds": [
+        "kasai-rinkai-park",
+        "subway-museum",
+        "gyosen-park",
+        "shunkaen-bonsai-museum"
+      ]
+    }
   },
   {
     "id": "tokyo-skytree-sumida",
@@ -14486,6 +15726,42 @@
     "status": "published",
     "relationships": {
       "parentDestinationId": "wakayama-city"
+    }
+  },
+  {
+    "id": "toneri-park",
+    "name": "Toneri Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "adachi-city",
+      "nearbyDestinationIds": [
+        "nishiarai-daishi",
+        "adachi-park-of-living-things",
+        "galaxcity",
+        "senju-shrine"
+      ]
+    }
+  },
+  {
+    "id": "tora-san-museum",
+    "name": "Tora-san Museum",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "museum",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "katsushika-city",
+      "nearbyDestinationIds": [
+        "shibamata-taishakuten",
+        "mizumoto-park",
+        "yamamoto-tei",
+        "horikiri-irish-garden"
+      ]
     }
   },
   {
@@ -15628,6 +16904,24 @@
     }
   },
   {
+    "id": "yamamoto-tei",
+    "name": "Yamamoto-tei",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "historic",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "katsushika-city",
+      "nearbyDestinationIds": [
+        "shibamata-taishakuten",
+        "mizumoto-park",
+        "tora-san-museum",
+        "horikiri-irish-garden"
+      ]
+    }
+  },
+  {
     "id": "yamanaka-castle",
     "name": "Yamanaka Castle",
     "prefecture": "Shizuoka",
@@ -16153,6 +17447,24 @@
     "relationships": {}
   },
   {
+    "id": "yushima-tenjin",
+    "name": "Yushima Tenjin",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "shrine",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "bunkyo-city",
+      "nearbyDestinationIds": [
+        "nezu-shrine",
+        "rikugien-gardens",
+        "koishikawa-korakuen",
+        "tokyo-dome-city-attractions"
+      ]
+    }
+  },
+  {
     "id": "yuzuki-castle-ruins-matsuyama",
     "name": "Yuzuki Castle Ruins (Dogo Park)",
     "prefecture": "Ehime",
@@ -16229,6 +17541,24 @@
     "status": "verified",
     "relationships": {
       "parentDestinationId": "nagano-city"
+    }
+  },
+  {
+    "id": "zenpukuji-park",
+    "name": "Zenpukuji Park",
+    "prefecture": "Tokyo",
+    "region": "Kanto",
+    "role": "poi",
+    "kind": "park",
+    "status": "published",
+    "relationships": {
+      "parentDestinationId": "suginami-city",
+      "nearbyDestinationIds": [
+        "suginami-animation-museum",
+        "otaguro-park",
+        "koenji-pal-shopping-street",
+        "asagaya-pearl-center"
+      ]
     }
   },
   {

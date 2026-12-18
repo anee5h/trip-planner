@@ -3381,3 +3381,502 @@ This **append-only** ledger records source-adjudicated follow-ups for the frozen
 ### ueno-zoo
 
 - Changed paths: `relationships.parentDestinationId`.
+
+## 47. KAI-558–561 — Add 69 places across 15 Tokyo wards and verify ward links
+
+- Date: 2026-12-19.
+- Reason: Added 69 reviewed Tokyo ward destination records across Bunkyo, Meguro, Nakano, Setagaya, Edogawa, Katsushika, Shinagawa, Ota, Adachi, Arakawa, Kita, Itabashi, Nerima, Suginami and Chiyoda, refreshed each ward hub's featured sights, and linked Joypolis Odaiba and Rainbow Bridge directly to Minato City ward while removing Joypolis from Koto City featured sights. Each new record carries official and reference sources, opening hours, admission and access facts, a licensed Wikimedia Commons hero image and manual low-confidence planning metadata; derived destination models and generated detail files were regenerated.
+- Related PR: KAI-558–561 (Local work).
+- Canonical SHA-256: `0906978a2247` → `9198d859def3`.
+- Revert: no.
+
+- Source (2026-12-18): [https://chihiro.jp/tokyo/](https://chihiro.jp/tokyo/).
+- Source (2026-12-18): [https://chihiro.jp/tokyo/visit/](https://chihiro.jp/tokyo/visit/).
+- Source (2026-12-18): [https://honmonji.jp/](https://honmonji.jp/).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E3%81%82%E3%82%89%E3%81%8B%E3%82%8F%E9%81%8A%E5%9C%92](https://ja.wikipedia.org/wiki/%E3%81%82%E3%82%89%E3%81%8B%E3%82%8F%E9%81%8A%E5%9C%92).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E3%81%97%E3%81%AA%E3%81%8C%E3%82%8F%E6%B0%B4%E6%97%8F%E9%A4%A8](https://ja.wikipedia.org/wiki/%E3%81%97%E3%81%AA%E3%81%8C%E3%82%8F%E6%B0%B4%E6%97%8F%E9%A4%A8).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E3%81%A1%E3%81%B2%E3%82%8D%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%83%BB%E6%9D%B1%E4%BA%AC](https://ja.wikipedia.org/wiki/%E3%81%A1%E3%81%B2%E3%82%8D%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%83%BB%E6%9D%B1%E4%BA%AC).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E3%82%AE%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%86%E3%82%A3](https://ja.wikipedia.org/wiki/%E3%82%AE%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%86%E3%82%A3).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%9D%E3%82%AB%E3%82%B8](https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%9D%E3%82%AB%E3%82%B8).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%8C%97%E6%B2%A2](https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%8C%97%E6%B2%A2).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E7%BE%8E%E8%A1%93%E9%A4%A8](https://ja.wikipedia.org/wiki/%E4%B8%96%E7%94%B0%E8%B0%B7%E7%BE%8E%E8%A1%93%E9%A4%A8).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E3%82%B5%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E5%95%86%E5%BA%97%E8%A1%97](https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E3%82%B5%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E5%95%86%E5%BA%97%E8%A1%97).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E3%83%96%E3%83%AD%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A4](https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E3%83%96%E3%83%AD%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A4).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E5%9B%9B%E5%AD%A3%E3%81%AE%E9%83%BD%E5%B8%82](https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E5%9B%9B%E5%AD%A3%E3%81%AE%E9%83%BD%E5%B8%82).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E5%85%89%E3%81%8C%E4%B8%98%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E5%85%89%E3%81%8C%E4%B8%98%E5%85%AC%E5%9C%92).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E5%85%AD%E7%BE%A9%E5%9C%92](https://ja.wikipedia.org/wiki/%E5%85%AD%E7%BE%A9%E5%9C%92).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E7%A5%9E%E7%A4%BE](https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BD%8F%E7%A5%9E%E7%A4%BE).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E5%8C%BA%E7%AB%8B%E5%93%81%E5%B7%9D%E6%AD%B4%E5%8F%B2%E9%A4%A8](https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E5%8C%BA%E7%AB%8B%E5%93%81%E5%B7%9D%E6%AD%B4%E5%8F%B2%E9%A4%A8).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E7%A5%9E%E7%A4%BE](https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E7%A5%9E%E7%A4%BE).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E5%93%B2%E5%AD%A6%E5%A0%82%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E5%93%B2%E5%AD%A6%E5%A0%82%E5%85%AC%E5%9C%92).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E5%96%84%E7%A6%8F%E5%AF%BA%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E5%96%84%E7%A6%8F%E5%AF%BA%E5%85%AC%E5%9C%92).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E5%9C%B0%E4%B8%8B%E9%89%84%E5%8D%9A%E7%89%A9%E9%A4%A8](https://ja.wikipedia.org/wiki/%E5%9C%B0%E4%B8%8B%E9%89%84%E5%8D%9A%E7%89%A9%E9%A4%A8).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E5%A0%80%E5%88%87%E8%8F%96%E8%92%B2%E5%9C%92](https://ja.wikipedia.org/wiki/%E5%A0%80%E5%88%87%E8%8F%96%E8%92%B2%E5%9C%92).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E6%B5%B7%E8%8B%94%E3%81%AE%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8](https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E6%B5%B7%E8%8B%94%E3%81%AE%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E9%A4%A8).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%B0%E9%BB%92%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%B0%E9%BB%92%E5%85%AC%E5%9C%92).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E6%B4%B2%E3%82%A2%E3%82%A4%E3%83%AB](https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E6%B4%B2%E3%82%A2%E3%82%A4%E3%83%AB).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%9F%B3%E5%B7%9D%E5%BE%8C%E6%A5%BD%E5%9C%92](https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%9F%B3%E5%B7%9D%E5%BE%8C%E6%A5%BD%E5%9C%92).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9C%AC%E4%BA%AD](https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9C%AC%E4%BA%AD).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E6%88%B8%E8%B6%8A%E9%8A%80%E5%BA%A7](https://ja.wikipedia.org/wiki/%E6%88%B8%E8%B6%8A%E9%8A%80%E5%BA%A7).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%B0%91%E8%97%9D%E9%A4%A8](https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%B0%91%E8%97%9D%E9%A4%A8).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E6%97%A7%E5%8F%A4%E6%B2%B3%E5%BA%AD%E5%9C%92](https://ja.wikipedia.org/wiki/%E6%97%A7%E5%8F%A4%E6%B2%B3%E5%BA%AD%E5%9C%92).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E6%98%A5%E8%8A%B1%E5%9C%92BONSAI%E7%BE%8E%E8%A1%93%E9%A4%A8](https://ja.wikipedia.org/wiki/%E6%98%A5%E8%8A%B1%E5%9C%92BONSAI%E7%BE%8E%E8%A1%93%E9%A4%A8).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E6%9D%89%E4%B8%A6%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0](https://ja.wikipedia.org/wiki/%E6%9D%89%E4%B8%A6%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%89%E3%83%BC%E3%83%A0%E3%82%B7%E3%83%86%E3%82%A3%E3%82%A2%E3%83%88%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BA](https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%89%E3%83%BC%E3%83%A0%E3%82%B7%E3%83%86%E3%82%A3%E3%82%A2%E3%83%88%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BA).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E5%9B%BD%E9%9A%9B%E7%A9%BA%E6%B8%AF](https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E5%9B%BD%E9%9A%9B%E7%A9%BA%E6%B8%AF).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%98%A0%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0](https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%98%A0%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E6%9D%BE%E9%99%B0%E7%A5%9E%E7%A4%BE](https://ja.wikipedia.org/wiki/%E6%9D%BE%E9%99%B0%E7%A5%9E%E7%A4%BE).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E6%95%99%E8%82%B2%E7%A7%91%E5%AD%A6%E9%A4%A8](https://ja.wikipedia.org/wiki/%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E6%95%99%E8%82%B2%E7%A7%91%E5%AD%A6%E9%A4%A8).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E7%86%B1%E5%B8%AF%E7%92%B0%E5%A2%83%E6%A4%8D%E7%89%A9%E9%A4%A8](https://ja.wikipedia.org/wiki/%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E7%86%B1%E5%B8%AF%E7%92%B0%E5%A2%83%E6%A4%8D%E7%89%A9%E9%A4%A8).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8](https://ja.wikipedia.org/wiki/%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E6%9F%B4%E5%8F%88%E5%B8%9D%E9%87%88%E5%A4%A9](https://ja.wikipedia.org/wiki/%E6%9F%B4%E5%8F%88%E5%B8%9D%E9%87%88%E5%A4%A9).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E6%A0%B9%E6%B4%A5%E7%A5%9E%E7%A4%BE](https://ja.wikipedia.org/wiki/%E6%A0%B9%E6%B4%A5%E7%A5%9E%E7%A4%BE).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E6%A2%85%E7%85%A7%E9%99%A2](https://ja.wikipedia.org/wiki/%E6%A2%85%E7%85%A7%E9%99%A2).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E6%B0%B4%E5%85%83%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E6%B0%B4%E5%85%83%E5%85%AC%E5%9C%92).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E6%B1%90%E5%85%A5%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E6%B1%90%E5%85%A5%E5%85%AC%E5%9C%92).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E6%B1%A0%E4%B8%8A%E6%9C%AC%E9%96%80%E5%AF%BA](https://ja.wikipedia.org/wiki/%E6%B1%A0%E4%B8%8A%E6%9C%AC%E9%96%80%E5%AF%BA).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E6%B4%97%E8%B6%B3%E6%B1%A0](https://ja.wikipedia.org/wiki/%E6%B4%97%E8%B6%B3%E6%B1%A0).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E6%B9%AF%E5%B3%B6%E5%A4%A9%E6%BA%80%E5%AE%AE](https://ja.wikipedia.org/wiki/%E6%B9%AF%E5%B3%B6%E5%A4%A9%E6%BA%80%E5%AE%AE).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E7%80%A7%E6%B3%89%E5%AF%BA](https://ja.wikipedia.org/wiki/%E7%80%A7%E6%B3%89%E5%AF%BA).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E7%8E%8B%E5%AD%90%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE](https://ja.wikipedia.org/wiki/%E7%8E%8B%E5%AD%90%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E7%9B%AE%E9%BB%92%E5%A4%A9%E7%A9%BA%E5%BA%AD%E5%9C%92](https://ja.wikipedia.org/wiki/%E7%9B%AE%E9%BB%92%E5%A4%A9%E7%A9%BA%E5%BA%AD%E5%9C%92).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E7%9B%AE%E9%BB%92%E5%AF%84%E7%94%9F%E8%99%AB%E9%A4%A8](https://ja.wikipedia.org/wiki/%E7%9B%AE%E9%BB%92%E5%AF%84%E7%94%9F%E8%99%AB%E9%A4%A8).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%A5%9E%E4%BA%95%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E7%9F%B3%E7%A5%9E%E4%BA%95%E5%85%AC%E5%9C%92).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E7%A0%A7%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E7%A0%A7%E5%85%AC%E5%9C%92).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%94%B0%E6%98%8E%E7%A5%9E](https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%94%B0%E6%98%8E%E7%A5%9E).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E7%A9%B4%E5%AE%88%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE](https://ja.wikipedia.org/wiki/%E7%A9%B4%E5%AE%88%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E7%B4%99%E3%81%AE%E5%8D%9A%E7%89%A9%E9%A4%A8](https://ja.wikipedia.org/wiki/%E7%B4%99%E3%81%AE%E5%8D%9A%E7%89%A9%E9%A4%A8).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E7%B8%BD%E6%8C%81%E5%AF%BA_(%E8%B6%B3%E7%AB%8B%E5%8C%BA)](<https://ja.wikipedia.org/wiki/%E7%B8%BD%E6%8C%81%E5%AF%BA_(%E8%B6%B3%E7%AB%8B%E5%8C%BA)>).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E8%88%8E%E4%BA%BA%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E8%88%8E%E4%BA%BA%E5%85%AC%E5%9C%92).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E8%8D%92%E5%B7%9D%E8%87%AA%E7%84%B6%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E8%8D%92%E5%B7%9D%E8%87%AA%E7%84%B6%E5%85%AC%E5%9C%92).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E8%91%9B%E8%A5%BF%E8%87%A8%E6%B5%B7%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E8%91%9B%E8%A5%BF%E8%87%A8%E6%B5%B7%E5%85%AC%E5%9C%92).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E8%91%9B%E8%A5%BF%E8%87%A8%E6%B5%B7%E6%B0%B4%E6%97%8F%E5%9C%92](https://ja.wikipedia.org/wiki/%E8%91%9B%E8%A5%BF%E8%87%A8%E6%B5%B7%E6%B0%B4%E6%97%8F%E5%9C%92).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E8%91%9B%E9%A3%BE%E6%9F%B4%E5%8F%88%E5%AF%85%E3%81%95%E3%82%93%E8%A8%98%E5%BF%B5%E9%A4%A8](https://ja.wikipedia.org/wiki/%E8%91%9B%E9%A3%BE%E6%9F%B4%E5%8F%88%E5%AF%85%E3%81%95%E3%82%93%E8%A8%98%E5%BF%B5%E9%A4%A8).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E8%A1%8C%E8%88%B9%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E8%A1%8C%E8%88%B9%E5%85%AC%E5%9C%92).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%BE%BD](https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%BE%BD).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E8%B6%B3%E7%AB%8B%E5%8C%BA%E7%94%9F%E7%89%A9%E5%9C%92](https://ja.wikipedia.org/wiki/%E8%B6%B3%E7%AB%8B%E5%8C%BA%E7%94%9F%E7%89%A9%E5%9C%92).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E9%98%BF%E4%BD%90%E8%B0%B7%E3%83%91%E3%83%BC%E3%83%AB%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC](https://ja.wikipedia.org/wiki/%E9%98%BF%E4%BD%90%E8%B0%B7%E3%83%91%E3%83%BC%E3%83%AB%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E9%A3%9B%E9%B3%A5%E5%B1%B1%E5%85%AC%E5%9C%92](https://ja.wikipedia.org/wiki/%E9%A3%9B%E9%B3%A5%E5%B1%B1%E5%85%AC%E5%9C%92).
+- Source (2026-12-18): [https://ja.wikipedia.org/wiki/%E9%AB%98%E5%86%86%E5%AF%BA](https://ja.wikipedia.org/wiki/%E9%AB%98%E5%86%86%E5%AF%BA).
+- Source (2026-12-18): [https://kitsune.tokyo-oji.jp/](https://kitsune.tokyo-oji.jp/).
+- Source (2026-12-18): [https://mingeikan.or.jp/](https://mingeikan.or.jp/).
+- Source (2026-12-18): [https://mingeikan.or.jp/information/admission/](https://mingeikan.or.jp/information/admission/).
+- Source (2026-12-18): [https://museum.toei-anim.co.jp/](https://museum.toei-anim.co.jp/).
+- Source (2026-12-18): [https://nedujinja.or.jp/](https://nedujinja.or.jp/).
+- Source (2026-12-18): [https://papermuseum.jp/](https://papermuseum.jp/).
+- Source (2026-12-18): [https://papermuseum.jp/ja/guide/](https://papermuseum.jp/ja/guide/).
+- Source (2026-12-18): [https://sam.or.jp/](https://sam.or.jp/).
+- Source (2026-12-18): [https://seibutuen.jp/](https://seibutuen.jp/).
+- Source (2026-12-18): [https://shinagawajinja.tokyo/](https://shinagawajinja.tokyo/).
+- Source (2026-12-18): [https://tokyo-joypolis.com/](https://tokyo-joypolis.com/).
+- Source (2026-12-18): [https://tokyo-joypolis.com/language/english/index.html](https://tokyo-joypolis.com/language/english/index.html).
+- Source (2026-12-18): [https://visit-minato-city.tokyo/en/articles/603](https://visit-minato-city.tokyo/en/articles/603).
+- Source (2026-12-18): [https://www.aquarium.gr.jp/](https://www.aquarium.gr.jp/).
+- Source (2026-12-18): [https://www.araiyakushi.or.jp/](https://www.araiyakushi.or.jp/).
+- Source (2026-12-18): [https://www.asagaya-pearl.com/](https://www.asagaya-pearl.com/).
+- Source (2026-12-18): [https://www.at-raku.com/](https://www.at-raku.com/).
+- Source (2026-12-18): [https://www.chikahaku.jp/](https://www.chikahaku.jp/).
+- Source (2026-12-18): [https://www.city.arakawa.tokyo.jp/a016/bunkageijutsu/furusato/furusato.html](https://www.city.arakawa.tokyo.jp/a016/bunkageijutsu/furusato/furusato.html).
+- Source (2026-12-18): [https://www.city.arakawa.tokyo.jp/yuuen/](https://www.city.arakawa.tokyo.jp/yuuen/).
+- Source (2026-12-18): [https://www.city.itabashi.tokyo.jp/](https://www.city.itabashi.tokyo.jp/).
+- Source (2026-12-18): [https://www.city.itabashi.tokyo.jp/artmuseum/](https://www.city.itabashi.tokyo.jp/artmuseum/).
+- Source (2026-12-18): [https://www.city.katsushika.lg.jp/institution/1000096/1006888.html](https://www.city.katsushika.lg.jp/institution/1000096/1006888.html).
+- Source (2026-12-18): [https://www.city.kita.tokyo.jp/](https://www.city.kita.tokyo.jp/).
+- Source (2026-12-18): [https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm](https://www.city.kita.tokyo.jp/docs/facility/055/005518.htm).
+- Source (2026-12-18): [https://www.city.meguro.tokyo.jp/](https://www.city.meguro.tokyo.jp/).
+- Source (2026-12-18): [https://www.city.meguro.tokyo.jp/shisetsu/shisetsu/koen/tenku.html](https://www.city.meguro.tokyo.jp/shisetsu/shisetsu/koen/tenku.html).
+- Source (2026-12-18): [https://www.city.ota.tokyo.jp/](https://www.city.ota.tokyo.jp/).
+- Source (2026-12-18): [https://www.city.shinagawa.tokyo.jp/historyhp/index.html](https://www.city.shinagawa.tokyo.jp/historyhp/index.html).
+- Source (2026-12-18): [https://www.city.suginami.tokyo.jp/shisetsu/kouen/02/ogikubo/1007133.html](https://www.city.suginami.tokyo.jp/shisetsu/kouen/02/ogikubo/1007133.html).
+- Source (2026-12-18): [https://www.city.tokyo-nakano.lg.jp/](https://www.city.tokyo-nakano.lg.jp/).
+- Source (2026-12-18): [https://www.e-tennoz.com/](https://www.e-tennoz.com/).
+- Source (2026-12-18): [https://www.edogawa-kankyozaidan.jp/zoo/gyousen/](https://www.edogawa-kankyozaidan.jp/zoo/gyousen/).
+- Source (2026-12-18): [https://www.galaxcity.jp/](https://www.galaxcity.jp/).
+- Source (2026-12-18): [https://www.gotokyo.org/en/destinations/tokyo/index.html](https://www.gotokyo.org/en/destinations/tokyo/index.html).
+- Source (2026-12-18): [https://www.itbs-sem.jp/](https://www.itbs-sem.jp/).
+- Source (2026-12-18): [https://www.itbs-sem.jp/guide/halltime-free/](https://www.itbs-sem.jp/guide/halltime-free/).
+- Source (2026-12-18): [https://www.kandamyoujin.or.jp/](https://www.kandamyoujin.or.jp/).
+- Source (2026-12-18): [https://www.katsushika-kanko.com/tora/](https://www.katsushika-kanko.com/tora/).
+- Source (2026-12-18): [https://www.katsushika-kanko.com/yamamoto/](https://www.katsushika-kanko.com/yamamoto/).
+- Source (2026-12-18): [https://www.kiseichu.org/](https://www.kiseichu.org/).
+- Source (2026-12-18): [https://www.koenji-pal.jp/](https://www.koenji-pal.jp/).
+- Source (2026-12-18): [https://www.nbw.jp/](https://www.nbw.jp/).
+- Source (2026-12-18): [https://www.nippori-senigai.com/](https://www.nippori-senigai.com/).
+- Source (2026-12-18): [https://www.nishiaraidaishi.or.jp/](https://www.nishiaraidaishi.or.jp/).
+- Source (2026-12-18): [https://www.norimuseum.com/](https://www.norimuseum.com/).
+- Source (2026-12-18): [https://www.seibu-la.co.jp/nettaikan/](https://www.seibu-la.co.jp/nettaikan/).
+- Source (2026-12-18): [https://www.senjujinja926.com/](https://www.senjujinja926.com/).
+- Source (2026-12-18): [https://www.setagayaartmuseum.or.jp/](https://www.setagayaartmuseum.or.jp/).
+- Source (2026-12-18): [https://www.setagayaartmuseum.or.jp/guide/open/](https://www.setagayaartmuseum.or.jp/guide/open/).
+- Source (2026-12-18): [https://www.shoinjinja.org/](https://www.shoinjinja.org/).
+- Source (2026-12-18): [https://www.shutoko.jp/](https://www.shutoko.jp/).
+- Source (2026-12-18): [https://www.taishakuten.com/](https://www.taishakuten.com/).
+- Source (2026-12-18): [https://www.tetsugakudo.jp/](https://www.tetsugakudo.jp/).
+- Source (2026-12-18): [https://www.togoshiginza.jp/](https://www.togoshiginza.jp/).
+- Source (2026-12-18): [https://www.tokyo-airport-bldg.co.jp/en/](https://www.tokyo-airport-bldg.co.jp/en/).
+- Source (2026-12-18): [https://www.tokyo-daibutsu.com/](https://www.tokyo-daibutsu.com/).
+- Source (2026-12-18): [https://www.tokyo-park.or.jp/park/format/index004.html](https://www.tokyo-park.or.jp/park/format/index004.html).
+- Source (2026-12-18): [https://www.tokyo-park.or.jp/park/format/index006.html](https://www.tokyo-park.or.jp/park/format/index006.html).
+- Source (2026-12-18): [https://www.tokyo-park.or.jp/park/format/index010.html](https://www.tokyo-park.or.jp/park/format/index010.html).
+- Source (2026-12-18): [https://www.tokyo-park.or.jp/park/format/index017.html](https://www.tokyo-park.or.jp/park/format/index017.html).
+- Source (2026-12-18): [https://www.tokyo-park.or.jp/park/format/index023.html](https://www.tokyo-park.or.jp/park/format/index023.html).
+- Source (2026-12-18): [https://www.tokyo-park.or.jp/park/format/index024.html](https://www.tokyo-park.or.jp/park/format/index024.html).
+- Source (2026-12-18): [https://www.tokyo-park.or.jp/park/format/index026.html](https://www.tokyo-park.or.jp/park/format/index026.html).
+- Source (2026-12-18): [https://www.tokyo-park.or.jp/park/format/index030.html](https://www.tokyo-park.or.jp/park/format/index030.html).
+- Source (2026-12-18): [https://www.tokyo-park.or.jp/park/format/index034.html](https://www.tokyo-park.or.jp/park/format/index034.html).
+- Source (2026-12-18): [https://www.tokyo-park.or.jp/park/format/index041.html](https://www.tokyo-park.or.jp/park/format/index041.html).
+- Source (2026-12-18): [https://www.tokyo-park.or.jp/park/rikugien/](https://www.tokyo-park.or.jp/park/rikugien/).
+- Source (2026-12-18): [https://www.tokyo-zoo.net/zoo/kasai/](https://www.tokyo-zoo.net/zoo/kasai/).
+- Source (2026-12-18): [https://www.yushimatenjin.or.jp/](https://www.yushimatenjin.or.jp/).
+
+### adachi-city
+
+- Changed paths: `relationships`, `recommendedVisitHours`, `editorial`, `durationMetadata`.
+
+### arakawa-city
+
+- Changed paths: `relationships`, `recommendedVisitHours`, `editorial`, `durationMetadata`.
+
+### bunkyo-city
+
+- Changed paths: `relationships`, `recommendedVisitHours`, `editorial`, `durationMetadata`.
+
+### chiyoda-city
+
+- Changed paths: `relationships`, `editorial`, `durationMetadata`.
+
+### edogawa-city
+
+- Changed paths: `relationships`, `recommendedVisitHours`, `editorial`, `durationMetadata`.
+
+### itabashi-city
+
+- Changed paths: `relationships`, `recommendedVisitHours`, `editorial`, `durationMetadata`.
+
+### joypolis
+
+- Changed paths: `areaId`, `relationships`, `editorial`, `municipalityId`, `role`.
+
+### katsushika-city
+
+- Changed paths: `relationships`, `recommendedVisitHours`, `editorial`, `durationMetadata`.
+
+### kita-city
+
+- Changed paths: `relationships`, `recommendedVisitHours`, `editorial`, `durationMetadata`.
+
+### koto-city
+
+- Changed paths: `relationships`, `editorial`, `durationMetadata`.
+
+### meguro-city
+
+- Changed paths: `relationships`, `recommendedVisitHours`, `editorial`, `durationMetadata`.
+
+### minato-city
+
+- Changed paths: `relationships`, `editorial`, `durationMetadata`.
+
+### nakano-city
+
+- Changed paths: `relationships`, `recommendedVisitHours`, `editorial`, `durationMetadata`.
+
+### nerima-city
+
+- Changed paths: `relationships`, `recommendedVisitHours`, `editorial`, `durationMetadata`.
+
+### ota-city
+
+- Changed paths: `relationships`, `recommendedVisitHours`, `editorial`, `durationMetadata`.
+
+### setagaya-city
+
+- Changed paths: `relationships`, `recommendedVisitHours`, `editorial`, `durationMetadata`.
+
+### shinagawa-city
+
+- Changed paths: `relationships`, `recommendedVisitHours`, `editorial`, `durationMetadata`.
+
+### suginami-city
+
+- Changed paths: `relationships`, `recommendedVisitHours`, `editorial`, `durationMetadata`.
+
+### rainbow-bridge
+
+- Changed paths: `role`, `relationships`, `editorial`.
+
+### nezu-shrine
+
+- Changed paths: `(whole destination record)`.
+
+### rikugien-gardens
+
+- Changed paths: `(whole destination record)`.
+
+### koishikawa-korakuen
+
+- Changed paths: `(whole destination record)`.
+
+### tokyo-dome-city-attractions
+
+- Changed paths: `(whole destination record)`.
+
+### yushima-tenjin
+
+- Changed paths: `(whole destination record)`.
+
+### nakameguro-riverside-walk
+
+- Changed paths: `(whole destination record)`.
+
+### meguro-parasitological-museum
+
+- Changed paths: `(whole destination record)`.
+
+### meguro-sky-garden
+
+- Changed paths: `(whole destination record)`.
+
+### ryusenji-meguro-fudoson
+
+- Changed paths: `(whole destination record)`.
+
+### japan-folk-crafts-museum
+
+- Changed paths: `(whole destination record)`.
+
+### nakano-broadway
+
+- Changed paths: `(whole destination record)`.
+
+### araiyakushi-baishoin
+
+- Changed paths: `(whole destination record)`.
+
+### tetsugakudo-park
+
+- Changed paths: `(whole destination record)`.
+
+### nakano-sun-mall
+
+- Changed paths: `(whole destination record)`.
+
+### nakano-shiki-no-mori-park
+
+- Changed paths: `(whole destination record)`.
+
+### shimokitazawa-vintage-shopping-district
+
+- Changed paths: `(whole destination record)`.
+
+### kinuta-park
+
+- Changed paths: `(whole destination record)`.
+
+### setagaya-art-museum
+
+- Changed paths: `(whole destination record)`.
+
+### shoin-shrine
+
+- Changed paths: `(whole destination record)`.
+
+### kasai-rinkai-park
+
+- Changed paths: `(whole destination record)`.
+
+### tokyo-sea-life-park
+
+- Changed paths: `(whole destination record)`.
+
+### subway-museum
+
+- Changed paths: `(whole destination record)`.
+
+### gyosen-park
+
+- Changed paths: `(whole destination record)`.
+
+### shunkaen-bonsai-museum
+
+- Changed paths: `(whole destination record)`.
+
+### shibamata-taishakuten
+
+- Changed paths: `(whole destination record)`.
+
+### mizumoto-park
+
+- Changed paths: `(whole destination record)`.
+
+### tora-san-museum
+
+- Changed paths: `(whole destination record)`.
+
+### yamamoto-tei
+
+- Changed paths: `(whole destination record)`.
+
+### horikiri-irish-garden
+
+- Changed paths: `(whole destination record)`.
+
+### shinagawa-aquarium
+
+- Changed paths: `(whole destination record)`.
+
+### togoshi-ginza
+
+- Changed paths: `(whole destination record)`.
+
+### shinagawa-shrine
+
+- Changed paths: `(whole destination record)`.
+
+### tennozu-isle-waterfront
+
+- Changed paths: `(whole destination record)`.
+
+### shinagawa-historical-museum
+
+- Changed paths: `(whole destination record)`.
+
+### ikegami-honmonji
+
+- Changed paths: `(whole destination record)`.
+
+### haneda-airport-terminal-3-observation-deck
+
+- Changed paths: `(whole destination record)`.
+
+### senzokuike-park
+
+- Changed paths: `(whole destination record)`.
+
+### anamori-inari-shrine
+
+- Changed paths: `(whole destination record)`.
+
+### omori-nori-museum
+
+- Changed paths: `(whole destination record)`.
+
+### nishiarai-daishi
+
+- Changed paths: `(whole destination record)`.
+
+### toneri-park
+
+- Changed paths: `(whole destination record)`.
+
+### adachi-park-of-living-things
+
+- Changed paths: `(whole destination record)`.
+
+### galaxcity
+
+- Changed paths: `(whole destination record)`.
+
+### senju-shrine
+
+- Changed paths: `(whole destination record)`.
+
+### nippori-fabric-town
+
+- Changed paths: `(whole destination record)`.
+
+### arakawa-yuen
+
+- Changed paths: `(whole destination record)`.
+
+### arakawa-nature-park
+
+- Changed paths: `(whole destination record)`.
+
+### shioiri-park
+
+- Changed paths: `(whole destination record)`.
+
+### arakawa-furusato-museum
+
+- Changed paths: `(whole destination record)`.
+
+### asukayama-park
+
+- Changed paths: `(whole destination record)`.
+
+### kyu-furukawa-gardens
+
+- Changed paths: `(whole destination record)`.
+
+### oji-inari-shrine
+
+- Changed paths: `(whole destination record)`.
+
+### paper-museum
+
+- Changed paths: `(whole destination record)`.
+
+### akabane-ichibangai
+
+- Changed paths: `(whole destination record)`.
+
+### tokyo-daibutsu-jorenji
+
+- Changed paths: `(whole destination record)`.
+
+### akatsuka-botanical-garden
+
+- Changed paths: `(whole destination record)`.
+
+### itabashi-art-museum
+
+- Changed paths: `(whole destination record)`.
+
+### itabashi-science-education-museum
+
+- Changed paths: `(whole destination record)`.
+
+### itabashi-tropical-environment-greenhouse-dome
+
+- Changed paths: `(whole destination record)`.
+
+### shakujii-park
+
+- Changed paths: `(whole destination record)`.
+
+### toei-animation-museum
+
+- Changed paths: `(whole destination record)`.
+
+### chihiro-art-museum-tokyo
+
+- Changed paths: `(whole destination record)`.
+
+### hikarigaoka-park
+
+- Changed paths: `(whole destination record)`.
+
+### suginami-animation-museum
+
+- Changed paths: `(whole destination record)`.
+
+### otaguro-park
+
+- Changed paths: `(whole destination record)`.
+
+### koenji-pal-shopping-street
+
+- Changed paths: `(whole destination record)`.
+
+### zenpukuji-park
+
+- Changed paths: `(whole destination record)`.
+
+### asagaya-pearl-center
+
+- Changed paths: `(whole destination record)`.
+
+### kanda-myojin
+
+- Changed paths: `(whole destination record)`.

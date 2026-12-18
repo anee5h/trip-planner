@@ -1,0 +1,302 @@
+{
+  "id": "itabashi-art-museum",
+  "name": "Itabashi Art Museum",
+  "nameJa": "板橋区立美術館",
+  "aliases": ["板橋区立美術館", "Itabashi Kuritsu Bijutsukan"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:itabashi",
+  "coordinates": {
+    "lat": 35.78421355,
+    "lng": 139.64449133
+  },
+  "categories": ["Museum", "Art", "History", "Indoor"],
+  "tags": [
+    "Itabashi Art Museum",
+    "板橋区立美術館",
+    "Itabashi City",
+    "板橋区",
+    "Tokyo",
+    "東京",
+    "Museum",
+    "Art",
+    "History",
+    "Indoor"
+  ],
+  "description": "A municipal art museum beside the Akatsuka castle site in Itabashi, known for its collection of early modern Japanese painting and its annual children's and international exhibitions.",
+  "highlights": [
+    "Special exhibitions on Japanese and international art",
+    "Collection tied to Itabashi and early modern painting",
+    "Quiet park setting near Akatsuka Botanical Garden"
+  ],
+  "notes": "Official museum information lists opening 09:30–17:00 (last entry 16:30), closed Mondays (next weekday if Monday is a holiday), the day after holidays and over the New Year period. Admission is charged and varies by exhibition; check the current exhibition page. It is about 10 minutes on foot from Nishi-Takashimadaira Station and about 15 minutes from Takashimadaira Station.",
+  "notesJa": "公式情報では開館時間9:30〜17:00（最終入館16:30）、休館日は月曜（祝日の場合は翌平日）、祝日直後、年末年始です。観覧料は展覧会により異なるため最新情報を確認してください。西高島平駅から徒歩約10分、高島平駅から徒歩約15分です。",
+  "parking": "No dedicated parking; use nearby paid parking or public transport.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+  "openingHours": "09:30–17:00 (last entry 16:30); closed Mondays (next weekday if a holiday), day after holidays and New Year period.",
+  "openingHoursJa": "9:30〜17:00（最終入館16:30）。月曜休館（祝日の場合は翌平日）、祝日直後、年末年始休館。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.city.itabashi.tokyo.jp/artmuseum/"
+  },
+  "content": {
+    "en": {
+      "name": "Itabashi Art Museum",
+      "description": "A municipal art museum beside the Akatsuka castle site in Itabashi, known for its collection of early modern Japanese painting and its annual children's and international exhibitions.",
+      "highlights": [
+        "Special exhibitions on Japanese and international art",
+        "Collection tied to Itabashi and early modern painting",
+        "Quiet park setting near Akatsuka Botanical Garden"
+      ],
+      "notes": "Official museum information lists opening 09:30–17:00 (last entry 16:30), closed Mondays (next weekday if Monday is a holiday), the day after holidays and over the New Year period. Admission is charged and varies by exhibition; check the current exhibition page. It is about 10 minutes on foot from Nishi-Takashimadaira Station and about 15 minutes from Takashimadaira Station.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated parking; use nearby paid parking or public transport.",
+      "openingHours": "09:30–17:00 (last entry 16:30); closed Mondays (next weekday if a holiday), day after holidays and New Year period."
+    },
+    "ja": {
+      "name": "板橋区立美術館",
+      "description": "赤塚城跡に隣接する板橋区の区立美術館。近世絵画や板橋ゆかりの美術資料、子ども向けの展覧会や企画展を開催しています。",
+      "highlights": [
+        "日本画・洋画・国際的な企画展",
+        "板橋ゆかりの美術資料と近世絵画の所蔵品",
+        "赤塚植物園に近い静かな環境"
+      ],
+      "notes": "公式情報では開館時間9:30〜17:00（最終入館16:30）、休館日は月曜（祝日の場合は翌平日）、祝日直後、年末年始です。観覧料は展覧会により異なるため最新情報を確認してください。西高島平駅から徒歩約10分、高島平駅から徒歩約15分です。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+      "openingHours": "9:30〜17:00（最終入館16:30）。月曜休館（祝日の場合は翌平日）、祝日直後、年末年始休館。"
+    }
+  },
+  "officialWebsite": "https://www.city.itabashi.tokyo.jp/artmuseum/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Itabashi_ku_ritsu_Bijutsukan_Gaikan_20200321.jpg/1280px-Itabashi_ku_ritsu_Bijutsukan_Gaikan_20200321.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Itabashi_ku_ritsu_Bijutsukan_Gaikan_20200321.jpg/1280px-Itabashi_ku_ritsu_Bijutsukan_Gaikan_20200321.jpg",
+  "heroImageSubject": {
+    "en": "Itabashi Art Museum",
+    "ja": "板橋区立美術館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "attribution": "板橋区Open Photo, CC BY 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Itabashi_ku_ritsu_Bijutsukan_Gaikan_20200321.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Itabashi Art Museum; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Itabashi Art Museum and around its main sights."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 6,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 90% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.4,
+    "couple": 8.2,
+    "summer": 7.7,
+    "winter": 7.9,
+    "rain": 8.6,
+    "food": 7.4,
+    "photography": 9.1,
+    "relaxation": 8.4,
+    "value": 8.6,
+    "uniqueness": 8.1,
+    "family": 7.9,
+    "historyAndCulture": 8.3,
+    "walkability": 9.1
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.6,
+    "summer": 8.4,
+    "autumn": 8.6,
+    "winter": 8.2
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "price_variable_by_product",
+    "cost": {
+      "kind": "variable"
+    },
+    "scope": "general_entry",
+    "basis": "Official museum information states that admission varies by special exhibition; separate exhibition tickets apply.",
+    "sourceUrls": ["https://www.city.itabashi.tokyo.jp/artmuseum/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official access page places Itabashi Art Museum about 10 minutes on foot from Nishi-Takashimadaira Station.",
+    "walkingMinutes": 10,
+    "sourceUrls": ["https://www.city.itabashi.tokyo.jp/artmuseum/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "itabashi-city",
+    "nearbyDestinationIds": [
+      "tokyo-daibutsu-jorenji",
+      "akatsuka-botanical-garden",
+      "itabashi-science-education-museum",
+      "itabashi-tropical-environment-greenhouse-dome"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-560: added Itabashi Art Museum to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.itabashi.tokyo.jp/artmuseum/",
+        "title": "Itabashi Art Museum official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+        "title": "Japanese Wikipedia: 板橋区立美術館",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.itabashi.tokyo.jp/artmuseum/",
+          "title": "Itabashi Art Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 板橋区立美術館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.itabashi.tokyo.jp/artmuseum/",
+          "title": "Itabashi Art Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 板橋区立美術館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.itabashi.tokyo.jp/artmuseum/",
+          "title": "Itabashi Art Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.itabashi.tokyo.jp/artmuseum/",
+          "title": "Itabashi Art Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.itabashi.tokyo.jp/artmuseum/",
+          "title": "Itabashi Art Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.itabashi.tokyo.jp/artmuseum/",
+          "title": "Itabashi Art Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 板橋区立美術館",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

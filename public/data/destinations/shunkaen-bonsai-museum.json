@@ -1,0 +1,305 @@
+{
+  "id": "shunkaen-bonsai-museum",
+  "name": "Shunkaen Bonsai Museum",
+  "nameJa": "春花園BONSAI美術館",
+  "aliases": [
+    "春花園BONSAI美術館",
+    "Shunkaen Bonsai Museum",
+    "春花園盆栽美術館"
+  ],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:edogawa",
+  "coordinates": {
+    "lat": 35.70261111,
+    "lng": 139.88833333
+  },
+  "categories": ["Museum", "Garden", "Art", "Culture", "Indoor"],
+  "tags": [
+    "Shunkaen Bonsai Museum",
+    "春花園BONSAI美術館",
+    "Edogawa City",
+    "江戸川区",
+    "Tokyo",
+    "東京",
+    "Museum",
+    "Garden",
+    "Art",
+    "Culture",
+    "Indoor"
+  ],
+  "description": "A private bonsai museum founded by Kobayashi Kunio in Edogawa, displaying carefully trained bonsai in a traditional Japanese setting with garden views and guided experiences.",
+  "highlights": [
+    "Curated bonsai collection in a traditional garden setting",
+    "Demonstrations and hands-on bonsai experiences (separate booking and fees)",
+    "Quiet contrast to the surrounding eastern Tokyo neighborhoods"
+  ],
+  "notes": "Official visitor guidance lists opening 10:00–17:00, closed Mondays (open if Monday is a holiday) and December 29–January 2. Admission is ¥2,000, with junior high school students and younger admitted free when accompanied by a guardian; experiences and special guided tours are separately charged and require advance booking. It is reached by bus from Koiwa or Mizue stations and a short walk from the Kyoyo-guchi bus stop.",
+  "notesJa": "公式の来館案内では開館時間10:00〜17:00、休館日は月曜（祝日の場合は開館）と12月29日〜1月2日です。入館料は2,000円、中学生以下は保護者同伴で無料です。体験や特別ガイドツアーは別料金・事前予約制です。小岩駅・瑞江駅から京成バスで「京葉口」下車、徒歩約3分です。",
+  "parking": "No visitor parking; use public transport or nearby paid parking.",
+  "parkingJa": "来館者用駐車場はありません。公共交通機関または周辺の有料駐車場をご利用ください。",
+  "openingHours": "10:00–17:00; closed Mondays (open if Monday is a holiday) and December 29–January 2.",
+  "openingHoursJa": "10:00〜17:00。月曜休館（祝日の場合は開館）、12月29日〜1月2日休館。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "http://www.kunio-kobayashi.com/"
+  },
+  "content": {
+    "en": {
+      "name": "Shunkaen Bonsai Museum",
+      "description": "A private bonsai museum founded by Kobayashi Kunio in Edogawa, displaying carefully trained bonsai in a traditional Japanese setting with garden views and guided experiences.",
+      "highlights": [
+        "Curated bonsai collection in a traditional garden setting",
+        "Demonstrations and hands-on bonsai experiences (separate booking and fees)",
+        "Quiet contrast to the surrounding eastern Tokyo neighborhoods"
+      ],
+      "notes": "Official visitor guidance lists opening 10:00–17:00, closed Mondays (open if Monday is a holiday) and December 29–January 2. Admission is ¥2,000, with junior high school students and younger admitted free when accompanied by a guardian; experiences and special guided tours are separately charged and require advance booking. It is reached by bus from Koiwa or Mizue stations and a short walk from the Kyoyo-guchi bus stop.",
+      "reservation": "Advance booking required for museum visits and experiences; reserve through the official website.",
+      "parking": "No visitor parking; use public transport or nearby paid parking.",
+      "openingHours": "10:00–17:00; closed Mondays (open if Monday is a holiday) and December 29–January 2."
+    },
+    "ja": {
+      "name": "春花園BONSAI美術館",
+      "description": "小林國雄氏が江戸川区に開いた盆栽美術館。趣のある日本庭園と展示空間で、手入れの行き届いた盆栽を鑑賞できます。",
+      "highlights": [
+        "日本庭園に調和する盆栽コレクション",
+        "実演や盆栽体験（別料金・事前予約制）",
+        "東東京の街なかにある静かな空間"
+      ],
+      "notes": "公式の来館案内では開館時間10:00〜17:00、休館日は月曜（祝日の場合は開館）と12月29日〜1月2日です。入館料は2,000円、中学生以下は保護者同伴で無料です。体験や特別ガイドツアーは別料金・事前予約制です。小岩駅・瑞江駅から京成バスで「京葉口」下車、徒歩約3分です。",
+      "reservation": "見学・体験は事前予約制です。公式サイトから予約してください。",
+      "parking": "来館者用駐車場はありません。公共交通機関または周辺の有料駐車場をご利用ください。",
+      "openingHours": "10:00〜17:00。月曜休館（祝日の場合は開館）、12月29日〜1月2日休館。"
+    }
+  },
+  "officialWebsite": "http://www.kunio-kobayashi.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Shunkaen_Bonsai_Museum.JPG/1280px-Shunkaen_Bonsai_Museum.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Shunkaen_Bonsai_Museum.JPG/1280px-Shunkaen_Bonsai_Museum.JPG",
+  "heroImageSubject": {
+    "en": "Shunkaen Bonsai Museum",
+    "ja": "春花園BONSAI美術館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "attribution": "Abasaa, Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shunkaen_Bonsai_Museum.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Shunkaen Bonsai Museum; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Shunkaen Bonsai Museum and around its main sights."
+  },
+  "indoorPercent": 40,
+  "comfort": {
+    "heatTolerance": 5,
+    "rainFriendly": 4,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 40% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.6,
+    "couple": 8.2,
+    "summer": 7.9,
+    "winter": 8,
+    "rain": 7.5,
+    "food": 7.5,
+    "photography": 8.9,
+    "relaxation": 8.6,
+    "value": 8.7,
+    "uniqueness": 8.2,
+    "family": 7.9,
+    "historyAndCulture": 8,
+    "walkability": 9.2
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.3,
+    "summer": 7.8,
+    "autumn": 9,
+    "winter": 7
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons, while summer and winter remain open-air visits."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 2000,
+      "max": 2000
+    },
+    "scope": "general_entry",
+    "basis": "Official visitor page lists admission at ¥2,000; junior high school students and younger are free with a guardian; experiences and special tours are separate and advance-booking.",
+    "sourceUrls": ["http://www.kunio-kobayashi.com/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "unavailable",
+    "reason": "fare_not_found",
+    "detail": "Official access guidance directs visitors to local buses from Koiwa and Mizue stations to the Kyoyo-guchi stop, followed by a 3-minute walk; the local bus fare was not verified on the page, so the on-site local transport cost is unavailable rather than estimated."
+  },
+  "relationships": {
+    "parentDestinationId": "edogawa-city",
+    "nearbyDestinationIds": [
+      "kasai-rinkai-park",
+      "tokyo-sea-life-park",
+      "subway-museum",
+      "gyosen-park"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-559: added Shunkaen Bonsai Museum to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "http://www.kunio-kobayashi.com/",
+        "title": "Shunkaen Bonsai Museum official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E8%8A%B1%E5%9C%92BONSAI%E7%BE%8E%E8%A1%93%E9%A4%A8",
+        "title": "Japanese Wikipedia: 春花園BONSAI美術館",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "http://www.kunio-kobayashi.com/",
+          "title": "Shunkaen Bonsai Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E8%8A%B1%E5%9C%92BONSAI%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 春花園BONSAI美術館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "http://www.kunio-kobayashi.com/",
+          "title": "Shunkaen Bonsai Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E8%8A%B1%E5%9C%92BONSAI%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 春花園BONSAI美術館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "http://www.kunio-kobayashi.com/",
+          "title": "Shunkaen Bonsai Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "http://www.kunio-kobayashi.com/",
+          "title": "Shunkaen Bonsai Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "http://www.kunio-kobayashi.com/",
+          "title": "Shunkaen Bonsai Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "http://www.kunio-kobayashi.com/",
+          "title": "Shunkaen Bonsai Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E8%8A%B1%E5%9C%92BONSAI%E7%BE%8E%E8%A1%93%E9%A4%A8",
+          "title": "Japanese Wikipedia: 春花園BONSAI美術館",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.4,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

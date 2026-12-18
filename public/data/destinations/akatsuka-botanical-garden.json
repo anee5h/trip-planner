@@ -1,0 +1,285 @@
+{
+  "id": "akatsuka-botanical-garden",
+  "name": "Akatsuka Botanical Garden",
+  "nameJa": "赤塚植物園",
+  "aliases": ["赤塚植物園", "Akatsuka Shokubutsuen"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "garden",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:itabashi",
+  "coordinates": {
+    "lat": 35.7804111,
+    "lng": 139.6440358
+  },
+  "categories": ["Garden", "Nature", "Walking", "Photography"],
+  "tags": [
+    "Akatsuka Botanical Garden",
+    "赤塚植物園",
+    "Itabashi City",
+    "板橋区",
+    "Tokyo",
+    "東京",
+    "Garden",
+    "Nature",
+    "Walking",
+    "Photography"
+  ],
+  "description": "A quiet ward botanical garden in Itabashi with wooded paths, medicinal and wild plant collections, a greenhouse and seasonal blossoms including cherry and autumn leaves.",
+  "highlights": [
+    "Wooded walking paths and native plant collections",
+    "Greenhouse and seasonal flower displays",
+    "Adjacent to the historic Akatsuka castle site and Tokyo Daibutsu"
+  ],
+  "notes": "Official Itabashi City information lists opening 09:00–17:00 (last entry 16:30), closed Mondays (next weekday if Monday is a holiday) and over the New Year period; admission is free. It is about 10 minutes on foot from Nishi-Takashimadaira Station. Check the city page for temporary closures and seasonal events.",
+  "notesJa": "板橋区の公式情報では開園時間9:00〜17:00（最終入園16:30）、休園日は月曜（祝日の場合は翌平日）と年末年始、入園無料です。西高島平駅から徒歩約10分です。臨時休園や季節のイベントは区のページで確認してください。",
+  "parking": "No dedicated parking; use nearby paid parking or public transport.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+  "openingHours": "09:00–17:00 (last entry 16:30); closed Mondays (next weekday if Monday is a holiday) and New Year holidays.",
+  "openingHoursJa": "9:00〜17:00（最終入園16:30）。月曜休園（祝日の場合は翌平日）、年末年始休園。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.city.itabashi.tokyo.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Akatsuka Botanical Garden",
+      "description": "A quiet ward botanical garden in Itabashi with wooded paths, medicinal and wild plant collections, a greenhouse and seasonal blossoms including cherry and autumn leaves.",
+      "highlights": [
+        "Wooded walking paths and native plant collections",
+        "Greenhouse and seasonal flower displays",
+        "Adjacent to the historic Akatsuka castle site and Tokyo Daibutsu"
+      ],
+      "notes": "Official Itabashi City information lists opening 09:00–17:00 (last entry 16:30), closed Mondays (next weekday if Monday is a holiday) and over the New Year period; admission is free. It is about 10 minutes on foot from Nishi-Takashimadaira Station. Check the city page for temporary closures and seasonal events.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated parking; use nearby paid parking or public transport.",
+      "openingHours": "09:00–17:00 (last entry 16:30); closed Mondays (next weekday if Monday is a holiday) and New Year holidays."
+    },
+    "ja": {
+      "name": "赤塚植物園",
+      "description": "板橋区の赤塚にある区立植物園。雑木林の園路や薬用植物・野草の植栽、温室があり、桜や紅葉など季節の植物を静かに楽しめます。",
+      "highlights": [
+        "雑木林の散策路と野草・在来植物の植栽",
+        "温室と季節の花の展示",
+        "赤塚城跡や東京大仏に隣接"
+      ],
+      "notes": "板橋区の公式情報では開園時間9:00〜17:00（最終入園16:30）、休園日は月曜（祝日の場合は翌平日）と年末年始、入園無料です。西高島平駅から徒歩約10分です。臨時休園や季節のイベントは区のページで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+      "openingHours": "9:00〜17:00（最終入園16:30）。月曜休園（祝日の場合は翌平日）、年末年始休園。"
+    }
+  },
+  "officialWebsite": "https://www.city.itabashi.tokyo.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E8%B5%A4%E5%A1%9A%E6%A4%8D%E7%89%A9%E5%9C%92%E3%83%BB%E6%AD%A3%E9%9D%A2%E5%85%A5%E3%82%8A%E5%8F%A3.jpg/1280px-%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E8%B5%A4%E5%A1%9A%E6%A4%8D%E7%89%A9%E5%9C%92%E3%83%BB%E6%AD%A3%E9%9D%A2%E5%85%A5%E3%82%8A%E5%8F%A3.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E8%B5%A4%E5%A1%9A%E6%A4%8D%E7%89%A9%E5%9C%92%E3%83%BB%E6%AD%A3%E9%9D%A2%E5%85%A5%E3%82%8A%E5%8F%A3.jpg/1280px-%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E8%B5%A4%E5%A1%9A%E6%A4%8D%E7%89%A9%E5%9C%92%E3%83%BB%E6%AD%A3%E9%9D%A2%E5%85%A5%E3%82%8A%E5%8F%A3.jpg",
+  "heroImageSubject": {
+    "en": "Akatsuka Botanical Garden",
+    "ja": "赤塚植物園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "attribution": "Souka Kinmei, CC BY 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E8%B5%A4%E5%A1%9A%E6%A4%8D%E7%89%A9%E5%9C%92%E3%83%BB%E6%AD%A3%E9%9D%A2%E5%85%A5%E3%82%8A%E5%8F%A3.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 0.8,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Akatsuka Botanical Garden; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 35,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Akatsuka Botanical Garden and around its main sights."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 10% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.2,
+    "couple": 7.9,
+    "summer": 8.1,
+    "winter": 8.2,
+    "rain": 6.6,
+    "food": 6.5,
+    "photography": 8.8,
+    "relaxation": 8.8,
+    "value": 8.5,
+    "uniqueness": 8.4,
+    "family": 7.8,
+    "historyAndCulture": 7.7,
+    "walkability": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.1,
+    "summer": 7.7,
+    "autumn": 9.1,
+    "winter": 7
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons, while summer and winter remain open-air visits."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_free",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "scope": "general_entry",
+    "basis": "Itabashi City presents Akatsuka Botanical Garden as a free public garden with no admission fee.",
+    "sourceUrls": ["https://www.city.itabashi.tokyo.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Itabashi City access guidance places the garden about 10 minutes on foot from Nishi-Takashimadaira Station.",
+    "walkingMinutes": 10,
+    "sourceUrls": ["https://www.city.itabashi.tokyo.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "itabashi-city",
+    "nearbyDestinationIds": [
+      "tokyo-daibutsu-jorenji",
+      "itabashi-art-museum",
+      "itabashi-science-education-museum",
+      "itabashi-tropical-environment-greenhouse-dome"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-560: added Akatsuka Botanical Garden to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.itabashi.tokyo.jp/",
+        "title": "Akatsuka Botanical Garden official website",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.itabashi.tokyo.jp/",
+          "title": "Akatsuka Botanical Garden official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.itabashi.tokyo.jp/",
+          "title": "Akatsuka Botanical Garden official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.itabashi.tokyo.jp/",
+          "title": "Akatsuka Botanical Garden official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.itabashi.tokyo.jp/",
+          "title": "Akatsuka Botanical Garden official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.itabashi.tokyo.jp/",
+          "title": "Akatsuka Botanical Garden official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.itabashi.tokyo.jp/",
+          "title": "Akatsuka Botanical Garden official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.city.itabashi.tokyo.jp/",
+          "title": "Akatsuka Botanical Garden official website",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

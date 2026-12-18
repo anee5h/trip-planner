@@ -1,0 +1,304 @@
+{
+  "id": "kinuta-park",
+  "name": "Kinuta Park",
+  "nameJa": "砧公園",
+  "aliases": ["砧公園", "Kinuta Koen"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:setagaya",
+  "coordinates": {
+    "lat": 35.62902778,
+    "lng": 139.62125
+  },
+  "categories": ["Park", "Nature", "Family", "Walking", "Photography"],
+  "tags": [
+    "Kinuta Park",
+    "砧公園",
+    "Setagaya City",
+    "世田谷区",
+    "Tokyo",
+    "東京",
+    "Park",
+    "Nature",
+    "Family",
+    "Walking",
+    "Photography"
+  ],
+  "description": "A spacious metropolitan park in Setagaya with broad lawns, a cycling course, cherry trees and wooded areas, home to the Setagaya Art Museum.",
+  "highlights": [
+    "Large open lawn for picnics and play",
+    "Cherry blossoms and autumn foliage along the park paths",
+    "Family-friendly cycling course and playgrounds"
+  ],
+  "notes": "The park is free to enter and open daily; hours may vary by season and facility. Official access guidance points to buses from Yoga Station and nearby stations, and the park is about 15 minutes on foot from Yoga Station. Setagaya Art Museum and the parking areas have separate facilities and fees.",
+  "notesJa": "公園は無料で毎日開園します（季節や施設により時間が異なる場合があります）。用賀駅などからバスの案内があり、用賀駅から徒歩約15分です。世田谷美術館や駐車場は別施設・別料金です。",
+  "parking": "Paid parking available at the park (Kinuta Park parking); charges apply.",
+  "parkingJa": "園内に有料駐車場（砧公園駐車場）があります。",
+  "openingHours": "Park open daily; check the official park page for seasonal opening hours.",
+  "openingHoursJa": "公園は毎日開園。季節の開園時間は公式ページで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.tokyo-park.or.jp/park/format/index004.html"
+  },
+  "content": {
+    "en": {
+      "name": "Kinuta Park",
+      "description": "A spacious metropolitan park in Setagaya with broad lawns, a cycling course, cherry trees and wooded areas, home to the Setagaya Art Museum.",
+      "highlights": [
+        "Large open lawn for picnics and play",
+        "Cherry blossoms and autumn foliage along the park paths",
+        "Family-friendly cycling course and playgrounds"
+      ],
+      "notes": "The park is free to enter and open daily; hours may vary by season and facility. Official access guidance points to buses from Yoga Station and nearby stations, and the park is about 15 minutes on foot from Yoga Station. Setagaya Art Museum and the parking areas have separate facilities and fees.",
+      "reservation": "No reservation required; this is a free public area.",
+      "parking": "Paid parking available at the park (Kinuta Park parking); charges apply.",
+      "openingHours": "Park open daily; check the official park page for seasonal opening hours."
+    },
+    "ja": {
+      "name": "砧公園",
+      "description": "世田谷区にある都立の広域公園。広い芝生広場やサイクリングコース、桜並木、雑木林があり、世田谷美術館も園内にあります。",
+      "highlights": [
+        "ピクニックや遊びに適した広い芝生広場",
+        "園路沿いの桜と秋の紅葉",
+        "子ども向けサイクリングコースと遊具"
+      ],
+      "notes": "公園は無料で毎日開園します（季節や施設により時間が異なる場合があります）。用賀駅などからバスの案内があり、用賀駅から徒歩約15分です。世田谷美術館や駐車場は別施設・別料金です。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "園内に有料駐車場（砧公園駐車場）があります。",
+      "openingHours": "公園は毎日開園。季節の開園時間は公式ページで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.tokyo-park.or.jp/park/format/index004.html",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Kinuta_Park_04.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Kinuta_Park_04.jpg",
+  "heroImageSubject": {
+    "en": "Kinuta Park",
+    "ja": "砧公園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "koji_h, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kinuta_Park_04.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Kinuta Park; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Kinuta Park and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 2,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.6,
+    "couple": 8.4,
+    "summer": 7.7,
+    "winter": 7.9,
+    "rain": 6.4,
+    "food": 6.6,
+    "photography": 9.2,
+    "relaxation": 8.3,
+    "value": 8.8,
+    "uniqueness": 8.6,
+    "family": 8,
+    "historyAndCulture": 8,
+    "walkability": 9.3
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.2,
+    "summer": 7.8,
+    "autumn": 8.7,
+    "winter": 7
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for park walks, cherry blossoms and autumn leaves; the park stays open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_free",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "scope": "general_entry",
+    "basis": "Tokyo Metropolitan Park page presents Kinuta Park as a free public park with no admission fee.",
+    "sourceUrls": ["https://www.tokyo-park.or.jp/park/format/index004.html"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official access guidance places Kinuta Park about 15 minutes on foot from Yoga Station, with bus options as well.",
+    "walkingMinutes": 15,
+    "sourceUrls": ["https://www.tokyo-park.or.jp/park/format/index004.html"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "setagaya-city",
+    "nearbyDestinationIds": [
+      "gotoku-ji",
+      "shimokitazawa-vintage-shopping-district",
+      "setagaya-art-museum",
+      "shoin-shrine"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-558: added Kinuta Park to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.tokyo-park.or.jp/park/format/index004.html",
+        "title": "Kinuta Park official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A0%A7%E5%85%AC%E5%9C%92",
+        "title": "Japanese Wikipedia: 砧公園",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index004.html",
+          "title": "Kinuta Park official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%A0%A7%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 砧公園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index004.html",
+          "title": "Kinuta Park official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%A0%A7%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 砧公園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index004.html",
+          "title": "Kinuta Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index004.html",
+          "title": "Kinuta Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index004.html",
+          "title": "Kinuta Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-park.or.jp/park/format/index004.html",
+          "title": "Kinuta Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%A0%A7%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 砧公園",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

@@ -224,7 +224,7 @@ describe("summary catalogue sorting", () => {
     const container = await render("/destinations?sort=walking");
 
     expect(container.querySelectorAll("[data-card]")).toHaveLength(20);
-    expect(resultCount(container)).toContain("1226 destinations matching");
+    expect(resultCount(container)).toContain("1295 destinations matching");
     expect(resultCount(container)).not.toMatch(/^0 destinations/);
     expect(resultCount(container)).not.toContain("No destinations");
     expect(container.querySelector("[data-sort-loading]")).toBeNull();
@@ -242,7 +242,7 @@ describe("summary catalogue sorting", () => {
     });
 
     expect(container.querySelector("[data-sort-loading]")).toBeNull();
-    expect(resultCount(container)).toContain("1226 destinations matching");
+    expect(resultCount(container)).toContain("1295 destinations matching");
     expect(catalogueMock.fullRequestCount).toBe(0);
   });
 
@@ -255,6 +255,6 @@ describe("summary catalogue sorting", () => {
     expect(container.querySelector("[data-sort-loading]")).toBeNull();
     expect(catalogueMock.fullRequestCount).toBe(0);
     expect(container.querySelectorAll("[data-card]")).toHaveLength(20);
-    expect(resultCount(container)).toContain("1226 destinations matching");
+    expect(resultCount(container)).toContain("1295 destinations matching");
   });
 });

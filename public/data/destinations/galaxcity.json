@@ -1,0 +1,309 @@
+{
+  "id": "galaxcity",
+  "name": "Galaxcity",
+  "nameJa": "ギャラクシティ",
+  "aliases": ["ギャラクシティ", "Galaxcity", "こども未来創造館"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:adachi",
+  "coordinates": {
+    "lat": 35.77988889,
+    "lng": 139.7905
+  },
+  "categories": ["Science", "Family", "Culture", "Indoor", "Art"],
+  "tags": [
+    "Galaxcity",
+    "ギャラクシティ",
+    "Adachi City",
+    "足立区",
+    "Tokyo",
+    "東京",
+    "Science",
+    "Family",
+    "Culture",
+    "Indoor",
+    "Art"
+  ],
+  "description": "A children's discovery and culture complex beside Nishi-Arai Station, combining hands-on science and art areas, a dome theater and the Nishi-Arai Cultural Hall.",
+  "highlights": [
+    "Hands-on children's experience areas for science, art and play",
+    "Maruchi Taiken Dome and seasonal workshops",
+    "Directly accessible from Nishi-Arai Station"
+  ],
+  "notes": "Official information lists building hours 09:00–21:30 (the children's experience area is until 18:00), closed the second Monday of each month (next day if Monday is a holiday; open every Monday in August) and January 1. Many areas are free to enter, while some dome programs and events are separately charged. Check the official site for the current calendar and renovation notices.",
+  "notesJa": "公式情報では開館時間9:00〜21:30（こども体験エリアは18:00まで）、休館日は毎月第2月曜（祝日の場合は翌日、8月は休館日なし）と1月1日です。入館無料のエリアが多く、ドームプログラムやイベントは別途有料の場合があります。最新のカレンダーや改修のお知らせは公式サイトで確認してください。",
+  "parking": "No dedicated parking; use nearby paid parking or public transport.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+  "openingHours": "09:00–21:30 (children's experience area until 18:00); closed second Monday (next day if a holiday; open in August) and January 1.",
+  "openingHoursJa": "9:00〜21:30（こども体験エリアは18:00まで）。第2月曜休館（祝日の場合は翌日、8月は開館）、1月1日休館。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.galaxcity.jp/"
+  },
+  "content": {
+    "en": {
+      "name": "Galaxcity",
+      "description": "A children's discovery and culture complex beside Nishi-Arai Station, combining hands-on science and art areas, a dome theater and the Nishi-Arai Cultural Hall.",
+      "highlights": [
+        "Hands-on children's experience areas for science, art and play",
+        "Maruchi Taiken Dome and seasonal workshops",
+        "Directly accessible from Nishi-Arai Station"
+      ],
+      "notes": "Official information lists building hours 09:00–21:30 (the children's experience area is until 18:00), closed the second Monday of each month (next day if Monday is a holiday; open every Monday in August) and January 1. Many areas are free to enter, while some dome programs and events are separately charged. Check the official site for the current calendar and renovation notices.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated parking; use nearby paid parking or public transport.",
+      "openingHours": "09:00–21:30 (children's experience area until 18:00); closed second Monday (next day if a holiday; open in August) and January 1."
+    },
+    "ja": {
+      "name": "ギャラクシティ",
+      "description": "西新井駅前に位置する子ども向けの体験型文化施設。科学・アートの体験エリアやドームシアター、西新井文化ホールを備えています。",
+      "highlights": [
+        "科学・アート・遊びを体験できるこども向けエリア",
+        "まるちたいけんドームや季節のワークショップ",
+        "西新井駅からすぐのアクセス"
+      ],
+      "notes": "公式情報では開館時間9:00〜21:30（こども体験エリアは18:00まで）、休館日は毎月第2月曜（祝日の場合は翌日、8月は休館日なし）と1月1日です。入館無料のエリアが多く、ドームプログラムやイベントは別途有料の場合があります。最新のカレンダーや改修のお知らせは公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+      "openingHours": "9:00〜21:30（こども体験エリアは18:00まで）。第2月曜休館（祝日の場合は翌日、8月は開館）、1月1日休館。"
+    }
+  },
+  "officialWebsite": "https://www.galaxcity.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Gyarakusiti_adachi_2009.JPG/1280px-Gyarakusiti_adachi_2009.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Gyarakusiti_adachi_2009.JPG/1280px-Gyarakusiti_adachi_2009.JPG",
+  "heroImageSubject": {
+    "en": "Galaxcity",
+    "ja": "ギャラクシティ"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Kamemaru2000, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyarakusiti_adachi_2009.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1.5,
+    "max": 2.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Galaxcity; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Galaxcity and around its main sights."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 90% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.5,
+    "couple": 8.2,
+    "summer": 7.6,
+    "winter": 8,
+    "rain": 8.8,
+    "food": 6.9,
+    "photography": 8.9,
+    "relaxation": 8.2,
+    "value": 9,
+    "uniqueness": 8.6,
+    "family": 7.8,
+    "historyAndCulture": 7.9,
+    "walkability": 8.9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.7,
+    "summer": 8.4,
+    "autumn": 8.6,
+    "winter": 8.2
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official site presents Galaxcity as a free-entry experience complex, with some dome programs, workshops and special events charged separately.",
+    "sourceUrls": ["https://www.galaxcity.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Dome programs and special workshops",
+        "sourceUrl": "https://www.galaxcity.jp/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official access information places Galaxcity about 3 minutes on foot from Nishi-Arai Station.",
+    "walkingMinutes": 3,
+    "sourceUrls": ["https://www.galaxcity.jp/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "adachi-city",
+    "nearbyDestinationIds": [
+      "nishiarai-daishi",
+      "toneri-park",
+      "adachi-park-of-living-things",
+      "senju-shrine"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-560: added Galaxcity to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.galaxcity.jp/",
+        "title": "Galaxcity official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%AE%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%86%E3%82%A3",
+        "title": "Japanese Wikipedia: ギャラクシティ",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.galaxcity.jp/",
+          "title": "Galaxcity official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%AE%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%86%E3%82%A3",
+          "title": "Japanese Wikipedia: ギャラクシティ",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.galaxcity.jp/",
+          "title": "Galaxcity official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%AE%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%86%E3%82%A3",
+          "title": "Japanese Wikipedia: ギャラクシティ",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.galaxcity.jp/",
+          "title": "Galaxcity official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.galaxcity.jp/",
+          "title": "Galaxcity official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.galaxcity.jp/",
+          "title": "Galaxcity official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.galaxcity.jp/",
+          "title": "Galaxcity official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%AE%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%86%E3%82%A3",
+          "title": "Japanese Wikipedia: ギャラクシティ",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

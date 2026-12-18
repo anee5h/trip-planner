@@ -1,0 +1,308 @@
+{
+  "id": "ryusenji-meguro-fudoson",
+  "name": "Ryusenji (Meguro Fudoson)",
+  "nameJa": "瀧泉寺（目黒不動尊）",
+  "aliases": [
+    "瀧泉寺（目黒不動尊）",
+    "Meguro Fudoson",
+    "目黒不動",
+    "目黒不動尊",
+    "瀧泉寺"
+  ],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "temple",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:meguro",
+  "coordinates": {
+    "lat": 35.62861111,
+    "lng": 139.70805556
+  },
+  "categories": ["Temple", "History", "Culture", "Photography"],
+  "tags": [
+    "Ryusenji (Meguro Fudoson)",
+    "瀧泉寺（目黒不動尊）",
+    "Meguro City",
+    "目黒区",
+    "Tokyo",
+    "東京",
+    "Temple",
+    "History",
+    "Culture",
+    "Photography"
+  ],
+  "description": "A Tendai Buddhist temple known as Meguro Fudoson, one of the Edo Five Colors Fudo temples, with a long approach lined with shops and historic halls.",
+  "highlights": [
+    "Historic main hall and Fudo Myoo image",
+    "Approach lined with traditional shops and stone lanterns",
+    "Seasonal festivals and temple market days"
+  ],
+  "notes": "The temple grounds are free to enter and open daily; the temple office and some halls keep daytime hours. It is about 15 to 18 minutes on foot from Meguro Station, or a short walk from the Fudo-mae bus stop. Check the official site for seasonal events and hall hours.",
+  "notesJa": "境内は無料で毎日参拝できます。寺務所や一部の堂宇は昼間のみの対応です。目黒駅から徒歩約15〜18分、または「不動前」バス停から徒歩すぐです。季節の行事や堂宇の拝観時間は公式サイトで確認してください。",
+  "parking": "No dedicated visitor parking; use nearby paid parking.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場をご利用ください。",
+  "openingHours": "Grounds open daily; temple office and halls keep daytime hours (check the official site).",
+  "openingHoursJa": "境内は毎日参拝可能。寺務所・堂宇は昼間の対応です（公式サイトで確認）。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "http://park6.wakwak.com/~megurofudou/"
+  },
+  "content": {
+    "en": {
+      "name": "Ryusenji (Meguro Fudoson)",
+      "description": "A Tendai Buddhist temple known as Meguro Fudoson, one of the Edo Five Colors Fudo temples, with a long approach lined with shops and historic halls.",
+      "highlights": [
+        "Historic main hall and Fudo Myoo image",
+        "Approach lined with traditional shops and stone lanterns",
+        "Seasonal festivals and temple market days"
+      ],
+      "notes": "The temple grounds are free to enter and open daily; the temple office and some halls keep daytime hours. It is about 15 to 18 minutes on foot from Meguro Station, or a short walk from the Fudo-mae bus stop. Check the official site for seasonal events and hall hours.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated visitor parking; use nearby paid parking.",
+      "openingHours": "Grounds open daily; temple office and halls keep daytime hours (check the official site)."
+    },
+    "ja": {
+      "name": "瀧泉寺（目黒不動尊）",
+      "description": "江戸五色不動のひとつとして知られる天台宗の寺院。目黒不動尊の通称で親しまれ、門前の参道や歴史ある堂宇が並びます。",
+      "highlights": [
+        "歴史ある本堂と不動明王像",
+        "門前町の風情が残る参道と石灯籠",
+        "季節の縁日や祭事"
+      ],
+      "notes": "境内は無料で毎日参拝できます。寺務所や一部の堂宇は昼間のみの対応です。目黒駅から徒歩約15〜18分、または「不動前」バス停から徒歩すぐです。季節の行事や堂宇の拝観時間は公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場をご利用ください。",
+      "openingHours": "境内は毎日参拝可能。寺務所・堂宇は昼間の対応です（公式サイトで確認）。"
+    }
+  },
+  "officialWebsite": "http://park6.wakwak.com/~megurofudou/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/5/50/Meguro-fudou-hondou.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Meguro-fudou-hondou.jpg",
+  "heroImageSubject": {
+    "en": "Ryusenji (Meguro Fudoson)",
+    "ja": "瀧泉寺（目黒不動尊）"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "GFDL",
+    "attribution": "☆ＴＡＣ★ at Japanese Wikipedia, GFDL, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meguro-fudou-hondou.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Ryusenji (Meguro Fudoson); check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Ryusenji (Meguro Fudoson) and around its main sights."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 15% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.2,
+    "couple": 8.3,
+    "summer": 7.7,
+    "winter": 8.4,
+    "rain": 6.7,
+    "food": 7.2,
+    "photography": 8.9,
+    "relaxation": 8.2,
+    "value": 8.4,
+    "uniqueness": 8.2,
+    "family": 8.1,
+    "historyAndCulture": 8.2,
+    "walkability": 9.2
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.9,
+    "summer": 7.9,
+    "autumn": 8.7,
+    "winter": 8.1
+  },
+  "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for shrine visits; plum and cherry seasons and the New Year period are highlights, and the grounds are open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "The temple grounds are open for free worship; prayers, amulets and seasonal events are separate and there is no single required admission product.",
+    "sourceUrls": ["http://park6.wakwak.com/~megurofudou/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official access information places the temple about 15 to 18 minutes on foot from Meguro Station, with a nearby bus stop.",
+    "walkingMinutes": 18,
+    "sourceUrls": ["http://park6.wakwak.com/~megurofudou/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "meguro-city",
+    "nearbyDestinationIds": [
+      "nakameguro-riverside-walk",
+      "meguro-parasitological-museum",
+      "meguro-sky-garden",
+      "japan-folk-crafts-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-558: added Ryusenji (Meguro Fudoson) to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "http://park6.wakwak.com/~megurofudou/",
+        "title": "Ryusenji (Meguro Fudoson) official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%80%A7%E6%B3%89%E5%AF%BA",
+        "title": "Japanese Wikipedia: 瀧泉寺",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "http://park6.wakwak.com/~megurofudou/",
+          "title": "Ryusenji (Meguro Fudoson) official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%80%A7%E6%B3%89%E5%AF%BA",
+          "title": "Japanese Wikipedia: 瀧泉寺",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "http://park6.wakwak.com/~megurofudou/",
+          "title": "Ryusenji (Meguro Fudoson) official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%80%A7%E6%B3%89%E5%AF%BA",
+          "title": "Japanese Wikipedia: 瀧泉寺",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "http://park6.wakwak.com/~megurofudou/",
+          "title": "Ryusenji (Meguro Fudoson) official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "http://park6.wakwak.com/~megurofudou/",
+          "title": "Ryusenji (Meguro Fudoson) official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "http://park6.wakwak.com/~megurofudou/",
+          "title": "Ryusenji (Meguro Fudoson) official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "http://park6.wakwak.com/~megurofudou/",
+          "title": "Ryusenji (Meguro Fudoson) official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%80%A7%E6%B3%89%E5%AF%BA",
+          "title": "Japanese Wikipedia: 瀧泉寺",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

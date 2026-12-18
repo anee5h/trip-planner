@@ -8,6 +8,9 @@ const byId = new Map(
 );
 
 const CONTAINED_ATTRACTION_PARENTS = {
+  "rainbow-bridge": "minato-city",
+  joypolis: "minato-city",
+  "ueno-zoo": "taito-city",
   "ne-castle-hachinohe": "hachinohe-city",
   "kubota-castle": "akita-city",
   "odawara-castle": "odawara-city",
@@ -39,7 +42,6 @@ const DELIBERATE_STANDALONE_SAME_MUNICIPALITY = new Set([
   "shikoku-henro",
   "nichinan-kaigan-drive",
   "akashi-kaikyo-bridge",
-  "rainbow-bridge",
   "mt-rokko-kobe",
   "onomichi-port-shimanami-cycling-segment",
   "akan-mashu",

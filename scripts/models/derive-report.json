@@ -1217,7 +1217,6 @@
       "tsutenkaku",
       "ueda-castle-nagano",
       "ueno-park",
-      "ueno-taito",
       "ueno-zoo",
       "uji-city",
       "umeda-sky-building",
@@ -1664,7 +1663,6 @@
       "tsurugaoka-hachimangu",
       "tsutenkaku",
       "ueno-park",
-      "ueno-taito",
       "uji-city",
       "universal-studios-japan",
       "urayasu-city",
@@ -1969,20 +1967,168 @@
   ],
   "historyNote": "Migration evidence from applies before the KAI-89 final correction pass was overwritten by a zero-change apply; preserved evidence starts at the first non-zero apply after this fix.",
   "lastApplied": {
-    "at": "2026-12-18T09:13",
-    "changeCount": 1,
+    "at": "2026-12-18T17:51",
+    "changeCount": 86,
     "byModel": [
       [
-        "duration-model-v1",
-        1
+        "score-rubric-v2",
+        69
+      ],
+      [
+        "hub-window-model-v1",
+        17
       ]
     ],
     "sample": [
       {
-        "id": "tokyo-station-chiyoda",
-        "model": "duration-model-v1",
+        "id": "adachi-city",
+        "model": "hub-window-model-v1",
         "action": "set",
-        "reason": "kind band 'station'"
+        "reason": "hub exploration window: importance standard, 5 children, metro=true"
+      },
+      {
+        "id": "arakawa-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance standard, 5 children, metro=true"
+      },
+      {
+        "id": "bunkyo-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance major, 5 children, metro=true"
+      },
+      {
+        "id": "chiyoda-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance major, 5 children, metro=true"
+      },
+      {
+        "id": "edogawa-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance standard, 5 children, metro=true"
+      },
+      {
+        "id": "itabashi-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance standard, 5 children, metro=true"
+      },
+      {
+        "id": "katsushika-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance standard, 5 children, metro=true"
+      },
+      {
+        "id": "kita-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance standard, 5 children, metro=true"
+      },
+      {
+        "id": "koto-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance major, 7 children, metro=true"
+      },
+      {
+        "id": "meguro-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 5 children, metro=true"
+      },
+      {
+        "id": "minato-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance major, 7 children, metro=true"
+      },
+      {
+        "id": "nakano-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 5 children, metro=true"
+      },
+      {
+        "id": "nerima-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance standard, 5 children, metro=true"
+      },
+      {
+        "id": "ota-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 5 children, metro=true"
+      },
+      {
+        "id": "setagaya-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 5 children, metro=true"
+      },
+      {
+        "id": "shinagawa-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 5 children, metro=true"
+      },
+      {
+        "id": "suginami-city",
+        "model": "hub-window-model-v1",
+        "action": "set",
+        "reason": "hub exploration window: importance notable, 5 children, metro=true"
+      },
+      {
+        "id": "nezu-shrine",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.1"
+      },
+      {
+        "id": "rikugien-gardens",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.1"
+      },
+      {
+        "id": "koishikawa-korakuen",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.1"
+      },
+      {
+        "id": "tokyo-dome-city-attractions",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.2"
+      },
+      {
+        "id": "yushima-tenjin",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 7.1"
+      },
+      {
+        "id": "nakameguro-riverside-walk",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 5.3"
+      },
+      {
+        "id": "meguro-parasitological-museum",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 5.3"
+      },
+      {
+        "id": "meguro-sky-garden",
+        "model": "score-rubric-v2",
+        "action": "set",
+        "reason": "estimated rubric score 5.3"
       }
     ]
   }

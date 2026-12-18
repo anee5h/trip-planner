@@ -1,0 +1,304 @@
+{
+  "id": "gyosen-park",
+  "name": "Gyosen Park",
+  "nameJa": "行船公園",
+  "aliases": ["行船公園", "Gyosen Koen"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:edogawa",
+  "coordinates": {
+    "lat": 35.67155556,
+    "lng": 139.85802778
+  },
+  "categories": ["Park", "Nature", "Family", "Garden", "Walking"],
+  "tags": [
+    "Gyosen Park",
+    "行船公園",
+    "Edogawa City",
+    "江戸川区",
+    "Tokyo",
+    "東京",
+    "Park",
+    "Nature",
+    "Family",
+    "Garden",
+    "Walking"
+  ],
+  "description": "A ward park in Edogawa combining a Japanese garden, open lawns and the free Edogawa Natural Zoo, making it a relaxed family destination.",
+  "highlights": [
+    "Edogawa Natural Zoo with small animals and birds",
+    "Japanese garden with pond and seasonal plantings",
+    "Open lawns and play areas for children"
+  ],
+  "notes": "The park and Edogawa Natural Zoo are free to enter and open daily; hours vary by season and the zoo has its own opening calendar. It is about 10 minutes on foot from Nishi-Kasai Station and also reachable by bus. Check the official page for zoo hours and temporary closures.",
+  "notesJa": "公園と江戸川区自然動物園は無料で、毎日利用できます。開園時間は季節や動物園の開園カレンダーにより異なります。西葛西駅から徒歩約10分、またはバスでアクセスできます。動物園の開園時間や臨時休園は公式ページで確認してください。",
+  "parking": "No dedicated parking; use nearby paid parking or public transport.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+  "openingHours": "Park open daily; Edogawa Natural Zoo keeps separate seasonal hours and closure days.",
+  "openingHoursJa": "公園は毎日開園。江戸川区自然動物園は季節ごとの開園時間・休園日があります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.edogawa-kankyozaidan.jp/zoo/gyousen/"
+  },
+  "content": {
+    "en": {
+      "name": "Gyosen Park",
+      "description": "A ward park in Edogawa combining a Japanese garden, open lawns and the free Edogawa Natural Zoo, making it a relaxed family destination.",
+      "highlights": [
+        "Edogawa Natural Zoo with small animals and birds",
+        "Japanese garden with pond and seasonal plantings",
+        "Open lawns and play areas for children"
+      ],
+      "notes": "The park and Edogawa Natural Zoo are free to enter and open daily; hours vary by season and the zoo has its own opening calendar. It is about 10 minutes on foot from Nishi-Kasai Station and also reachable by bus. Check the official page for zoo hours and temporary closures.",
+      "reservation": "No reservation required; this is a free public area.",
+      "parking": "No dedicated parking; use nearby paid parking or public transport.",
+      "openingHours": "Park open daily; Edogawa Natural Zoo keeps separate seasonal hours and closure days."
+    },
+    "ja": {
+      "name": "行船公園",
+      "description": "江戸川区の区立公園。日本庭園や芝生広場に加え、無料の江戸川区自然動物園も併設され、家族連れで楽しめる場所です。",
+      "highlights": [
+        "小動物や鳥に出会える江戸川区自然動物園",
+        "池と季節の植栽を楽しめる日本庭園",
+        "子どもが遊べる芝生広場と遊具"
+      ],
+      "notes": "公園と江戸川区自然動物園は無料で、毎日利用できます。開園時間は季節や動物園の開園カレンダーにより異なります。西葛西駅から徒歩約10分、またはバスでアクセスできます。動物園の開園時間や臨時休園は公式ページで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+      "openingHours": "公園は毎日開園。江戸川区自然動物園は季節ごとの開園時間・休園日があります。"
+    }
+  },
+  "officialWebsite": "https://www.edogawa-kankyozaidan.jp/zoo/gyousen/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/20/Gyosen-park_genshin-an-house.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Gyosen-park_genshin-an-house.jpg",
+  "heroImageSubject": {
+    "en": "Gyosen Park",
+    "ja": "行船公園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Comyu, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyosen-park_genshin-an-house.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 2
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Gyosen Park; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 45,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Gyosen Park and around its main sights."
+  },
+  "indoorPercent": 5,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 5% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.4,
+    "couple": 8.1,
+    "summer": 8.3,
+    "winter": 8.2,
+    "rain": 6.4,
+    "food": 7.1,
+    "photography": 8.6,
+    "relaxation": 8.7,
+    "value": 8.7,
+    "uniqueness": 8.8,
+    "family": 7.9,
+    "historyAndCulture": 7.8,
+    "walkability": 9.1
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 9.2,
+    "summer": 7.7,
+    "autumn": 9.1,
+    "winter": 7
+  },
+  "bestMonths": [3, 4, 5, 10, 11],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial seasonal preference for garden foliage and blooms; spring and autumn are the strongest seasons, while summer and winter remain open-air visits."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_free",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "scope": "general_entry",
+    "basis": "Edogawa City park guidance lists Gyosen Park and the attached Edogawa Natural Zoo as free admission.",
+    "sourceUrls": ["https://www.edogawa-kankyozaidan.jp/zoo/gyousen/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Park access guidance places Gyosen Park about 10 minutes on foot from Nishi-Kasai Station, with bus alternatives.",
+    "walkingMinutes": 10,
+    "sourceUrls": ["https://www.edogawa-kankyozaidan.jp/zoo/gyousen/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "edogawa-city",
+    "nearbyDestinationIds": [
+      "kasai-rinkai-park",
+      "tokyo-sea-life-park",
+      "subway-museum",
+      "shunkaen-bonsai-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-559: added Gyosen Park to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.edogawa-kankyozaidan.jp/zoo/gyousen/",
+        "title": "Gyosen Park official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%A1%8C%E8%88%B9%E5%85%AC%E5%9C%92",
+        "title": "Japanese Wikipedia: 行船公園",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.edogawa-kankyozaidan.jp/zoo/gyousen/",
+          "title": "Gyosen Park official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%A1%8C%E8%88%B9%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 行船公園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.edogawa-kankyozaidan.jp/zoo/gyousen/",
+          "title": "Gyosen Park official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%A1%8C%E8%88%B9%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 行船公園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.edogawa-kankyozaidan.jp/zoo/gyousen/",
+          "title": "Gyosen Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.edogawa-kankyozaidan.jp/zoo/gyousen/",
+          "title": "Gyosen Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.edogawa-kankyozaidan.jp/zoo/gyousen/",
+          "title": "Gyosen Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.edogawa-kankyozaidan.jp/zoo/gyousen/",
+          "title": "Gyosen Park official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%A1%8C%E8%88%B9%E5%85%AC%E5%9C%92",
+          "title": "Japanese Wikipedia: 行船公園",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

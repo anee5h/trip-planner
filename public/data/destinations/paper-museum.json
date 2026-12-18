@@ -1,0 +1,334 @@
+{
+  "id": "paper-museum",
+  "name": "Paper Museum",
+  "nameJa": "紙の博物館",
+  "aliases": ["紙の博物館", "Kami no Hakubutsukan"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:kita",
+  "coordinates": {
+    "lat": 35.74986111,
+    "lng": 139.73869444
+  },
+  "categories": ["Museum", "History", "Craft", "Science", "Indoor"],
+  "tags": [
+    "Paper Museum",
+    "紙の博物館",
+    "Kita City",
+    "北区",
+    "Tokyo",
+    "東京",
+    "Museum",
+    "History",
+    "Craft",
+    "Science",
+    "Indoor"
+  ],
+  "description": "A specialist museum in Asukayama Park devoted to paper, its history and making, with displays of traditional Japanese paper, industrial papermaking and hands-on papermaking workshops.",
+  "highlights": [
+    "Exhibits on traditional washi and modern papermaking",
+    "Historic paper samples, tools and printing artifacts",
+    "Weekend and booked papermaking workshops"
+  ],
+  "notes": "Official museum information lists opening 10:00–17:00 (last entry 16:30), closed Mondays (open if Monday is a holiday, then closed the next weekday), the weekday after holidays, over the New Year period and occasional temporary closures. General admission is ¥400 and ¥200 for elementary, junior high and high school students. It is about 2 minutes on foot from Asukayama Station.",
+  "notesJa": "公式情報では開館時間10:00〜17:00（最終入館16:30）、休館日は月曜（祝日の場合は開館し翌平日休館）、祝日直後の平日、年末年始、臨時休館日です。入館料は一般400円、小中高生200円です。飛鳥山駅から徒歩約2分です。",
+  "parking": "No dedicated parking; use nearby paid parking or public transport.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+  "openingHours": "10:00–17:00 (last entry 16:30); closed Mondays (open if a holiday, then closed next weekday), day after holidays, New Year period and occasional temporary closures.",
+  "openingHoursJa": "10:00〜17:00（最終入館16:30）。月曜休館（祝日の場合は開館し翌平日休館）、祝日直後の平日、年末年始、臨時休館日あり。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://papermuseum.jp/ja/guide/"
+  },
+  "content": {
+    "en": {
+      "name": "Paper Museum",
+      "description": "A specialist museum in Asukayama Park devoted to paper, its history and making, with displays of traditional Japanese paper, industrial papermaking and hands-on papermaking workshops.",
+      "highlights": [
+        "Exhibits on traditional washi and modern papermaking",
+        "Historic paper samples, tools and printing artifacts",
+        "Weekend and booked papermaking workshops"
+      ],
+      "notes": "Official museum information lists opening 10:00–17:00 (last entry 16:30), closed Mondays (open if Monday is a holiday, then closed the next weekday), the weekday after holidays, over the New Year period and occasional temporary closures. General admission is ¥400 and ¥200 for elementary, junior high and high school students. It is about 2 minutes on foot from Asukayama Station.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated parking; use nearby paid parking or public transport.",
+      "openingHours": "10:00–17:00 (last entry 16:30); closed Mondays (open if a holiday, then closed next weekday), day after holidays, New Year period and occasional temporary closures."
+    },
+    "ja": {
+      "name": "紙の博物館",
+      "description": "飛鳥山公園内にある紙の総合博物館。和紙の歴史や製紙技術、紙にまつわる文化を紹介し、紙すき体験も楽しめます。",
+      "highlights": [
+        "和紙と近代製紙の歴史をたどる展示",
+        "貴重な紙資料や道具、印刷文化の紹介",
+        "週末・予約制の紙すき体験"
+      ],
+      "notes": "公式情報では開館時間10:00〜17:00（最終入館16:30）、休館日は月曜（祝日の場合は開館し翌平日休館）、祝日直後の平日、年末年始、臨時休館日です。入館料は一般400円、小中高生200円です。飛鳥山駅から徒歩約2分です。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+      "openingHours": "10:00〜17:00（最終入館16:30）。月曜休館（祝日の場合は開館し翌平日休館）、祝日直後の平日、年末年始、臨時休館日あり。"
+    }
+  },
+  "officialWebsite": "https://papermuseum.jp/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Paper_Museum.jpg/1280px-Paper_Museum.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Paper_Museum.jpg/1280px-Paper_Museum.jpg",
+  "heroImageSubject": {
+    "en": "Paper Museum",
+    "ja": "紙の博物館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Suikotei, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paper_Museum.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Paper Museum; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Paper Museum and around its main sights."
+  },
+  "indoorPercent": 95,
+  "comfort": {
+    "heatTolerance": 8,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 95% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.2,
+    "couple": 8.5,
+    "summer": 8.2,
+    "winter": 8.5,
+    "rain": 8.7,
+    "food": 6.5,
+    "photography": 9.1,
+    "relaxation": 8.8,
+    "value": 8.8,
+    "uniqueness": 8.9,
+    "family": 8,
+    "historyAndCulture": 8.2,
+    "walkability": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.5,
+    "summer": 8.5,
+    "autumn": 8.8,
+    "winter": 8.4
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 400,
+      "max": 400
+    },
+    "scope": "general_entry",
+    "basis": "Official museum guide lists general admission at ¥400 and elementary, junior high and high school students at ¥200.",
+    "sourceUrls": [
+      "https://papermuseum.jp/",
+      "https://papermuseum.jp/ja/guide/"
+    ],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official access page places the Paper Museum about 2 minutes on foot from Asukayama Station.",
+    "walkingMinutes": 2,
+    "sourceUrls": [
+      "https://papermuseum.jp/",
+      "https://papermuseum.jp/ja/guide/"
+    ],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "kita-city",
+    "nearbyDestinationIds": [
+      "asukayama-park",
+      "kyu-furukawa-gardens",
+      "oji-inari-shrine",
+      "akabane-ichibangai"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-560: added Paper Museum to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://papermuseum.jp/",
+        "title": "Paper Museum official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "official",
+        "url": "https://papermuseum.jp/ja/guide/",
+        "title": "Paper Museum: visitor hours and access",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%B4%99%E3%81%AE%E5%8D%9A%E7%89%A9%E9%A4%A8",
+        "title": "Japanese Wikipedia: 紙の博物館",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://papermuseum.jp/",
+          "title": "Paper Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%B4%99%E3%81%AE%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 紙の博物館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://papermuseum.jp/",
+          "title": "Paper Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%B4%99%E3%81%AE%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 紙の博物館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://papermuseum.jp/",
+          "title": "Paper Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "official",
+          "url": "https://papermuseum.jp/ja/guide/",
+          "title": "Paper Museum: visitor hours and access",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://papermuseum.jp/ja/guide/",
+          "title": "Paper Museum: visitor hours and access",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://papermuseum.jp/",
+          "title": "Paper Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "official",
+          "url": "https://papermuseum.jp/ja/guide/",
+          "title": "Paper Museum: visitor hours and access",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://papermuseum.jp/",
+          "title": "Paper Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "official",
+          "url": "https://papermuseum.jp/ja/guide/",
+          "title": "Paper Museum: visitor hours and access",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E7%B4%99%E3%81%AE%E5%8D%9A%E7%89%A9%E9%A4%A8",
+          "title": "Japanese Wikipedia: 紙の博物館",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

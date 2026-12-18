@@ -1163,6 +1163,66 @@
       "category": "B",
       "action": "confidence-gated",
       "reason": "KAI-529 reviewed Miyagawa Morning Market's open riverside market comfort estimate alongside Ibaraki Hitachi Seaside Park and Inasa Beach. The shared 6/2/2 vector is low-confidence editorial comfort evidence only, reflecting minimal rain shelter and a flat riverside walk; keep it confidence gated."
+    },
+    "visitDuration:a4f18b95ea4d": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-558–561 reviewed the compact one-hour-class visit range shared by small Tokyo ward shrines, gardens and museums. The 0.8–1.5 hour range is a low-confidence editorial planning estimate for brief local visits, not a timed route or queue measurement."
+    },
+    "visitDuration:9ef32662f293": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-558–561 reviewed the compact 0.8–1.3 hour range shared by small Tokyo ward heritage stops. It is a low-confidence editorial visit estimate and should be adjusted to the visitor's pace."
+    },
+    "season:ed381dd7d1e2": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-558–561 reviewed the spring/autumn garden season profile (spring 9.2, summer 7.8, autumn 8.7, winter 7.0) shared by three Tokyo ward gardens. The profile is a low-confidence editorial model and remains usable year-round."
+    },
+    "comfort:bec58bc0ce65": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-558–561 reviewed the low-confidence indoor/outdoor comfort vector (heatTolerance 3, rainFriendly 2, walking 2) shared by Tokyo ward records. It is an editorial estimate from indoor exposure and walking load, not verified thermal or accessibility evidence."
+    },
+    "comfort:aa0a185dfffb": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-558–561 reviewed the low-confidence indoor/outdoor comfort vector (heatTolerance 3, rainFriendly 3, walking 2) shared by Tokyo ward records. It is an editorial estimate from indoor exposure and walking load, not verified thermal or accessibility evidence."
+    },
+    "comfort:745d56836a13": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-558–561 reviewed the low-confidence indoor/outdoor comfort vector (heatTolerance 4, rainFriendly 2, walking 2) shared by Tokyo ward records. It is an editorial estimate from indoor exposure and walking load, not verified thermal or accessibility evidence."
+    },
+    "comfort:6b7f34ff0293": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-558–561 reviewed the low-confidence indoor/outdoor comfort vector (heatTolerance 4, rainFriendly 3, walking 2) shared by Tokyo ward records. It is an editorial estimate from indoor exposure and walking load, not verified thermal or accessibility evidence."
+    },
+    "comfort:88cfb1b39f51": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-558–561 reviewed the low-confidence indoor/outdoor comfort vector (heatTolerance 7, rainFriendly 7, walking 2) shared by Tokyo ward records. It is an editorial estimate from indoor exposure and walking load, not verified thermal or accessibility evidence."
+    },
+    "comfort:500ba7a65521": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-558–561 reviewed the low-confidence indoor/outdoor comfort vector (heatTolerance 6, rainFriendly 6, walking 2) shared by Tokyo ward records. It is an editorial estimate from indoor exposure and walking load, not verified thermal or accessibility evidence."
+    },
+    "comfort:07e2fceca59d": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-558–561 reviewed the low-confidence indoor/outdoor comfort vector (heatTolerance 5, rainFriendly 4, walking 2) shared by Tokyo ward records. It is an editorial estimate from indoor exposure and walking load, not verified thermal or accessibility evidence."
+    },
+    "comfort:2a7ccaf16072": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-558–561 reviewed the low-confidence indoor/outdoor comfort vector (heatTolerance 4, rainFriendly 4, walking 2) shared by Tokyo ward records. It is an editorial estimate from indoor exposure and walking load, not verified thermal or accessibility evidence."
+    },
+    "comfort:9d9f194a0704": {
+      "category": "B",
+      "action": "confidence-gated",
+      "reason": "KAI-558–561 reviewed the low-confidence indoor/outdoor comfort vector (heatTolerance 8, rainFriendly 6, walking 2) shared by Tokyo ward records. It is an editorial estimate from indoor exposure and walking load, not verified thermal or accessibility evidence."
     }
   }
 }

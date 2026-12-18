@@ -1,0 +1,313 @@
+{
+  "id": "tokyo-dome-city-attractions",
+  "name": "Tokyo Dome City Attractions",
+  "nameJa": "東京ドームシティアトラクションズ",
+  "aliases": [
+    "東京ドームシティアトラクションズ",
+    "Tokyo Dome City Attractions",
+    "後楽園ゆうえんち",
+    "TDCA"
+  ],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "amusement_park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "major",
+  "municipalityId": "Tokyo:bunkyo",
+  "coordinates": {
+    "lat": 35.70527778,
+    "lng": 139.75388889
+  },
+  "categories": ["Amusement Park", "Family", "Entertainment", "Photography"],
+  "tags": [
+    "Tokyo Dome City Attractions",
+    "東京ドームシティアトラクションズ",
+    "Bunkyo City",
+    "文京区",
+    "Tokyo",
+    "東京",
+    "Amusement Park",
+    "Family",
+    "Entertainment",
+    "Photography"
+  ],
+  "description": "An urban amusement park in central Tokyo with rides woven around Tokyo Dome and LaQua, including the Thunder Dolphin roller coaster and the Big O Ferris wheel.",
+  "highlights": [
+    "Thunder Dolphin coaster threading through the city buildings",
+    "Big O Ferris wheel with views over central Tokyo",
+    "Illuminations and seasonal events across the complex"
+  ],
+  "notes": "The attraction area is free to enter; individual rides are ticketed, with a separate free pass and seasonal event pricing. Hours vary by attraction and date, so check the official calendar before visiting. It is directly connected to Korakuen Station and Suidobashi Station, with paid parking in the surrounding Tokyo Dome City complex.",
+  "notesJa": "アトラクションエリアへの入園は無料で、各乗り物は個別料金またはフリーパス・季節イベント料金が別途必要です。営業時間はアトラクションや日付により異なるため、公式カレンダーを確認してください。後楽園駅・水道橋駅から徒歩すぐで、東京ドームシティ周辺に有料駐車場があります。",
+  "parking": "Paid parking in the Tokyo Dome City area; arriving by train is recommended.",
+  "parkingJa": "東京ドームシティ周辺に有料駐車場があります。電車での来場がおすすめです。",
+  "openingHours": "Hours vary by attraction and date; check the official calendar before visiting.",
+  "openingHoursJa": "営業時間はアトラクションや日付により異なります。公式カレンダーを確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.at-raku.com/"
+  },
+  "content": {
+    "en": {
+      "name": "Tokyo Dome City Attractions",
+      "description": "An urban amusement park in central Tokyo with rides woven around Tokyo Dome and LaQua, including the Thunder Dolphin roller coaster and the Big O Ferris wheel.",
+      "highlights": [
+        "Thunder Dolphin coaster threading through the city buildings",
+        "Big O Ferris wheel with views over central Tokyo",
+        "Illuminations and seasonal events across the complex"
+      ],
+      "notes": "The attraction area is free to enter; individual rides are ticketed, with a separate free pass and seasonal event pricing. Hours vary by attraction and date, so check the official calendar before visiting. It is directly connected to Korakuen Station and Suidobashi Station, with paid parking in the surrounding Tokyo Dome City complex.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Paid parking in the Tokyo Dome City area; arriving by train is recommended.",
+      "openingHours": "Hours vary by attraction and date; check the official calendar before visiting."
+    },
+    "ja": {
+      "name": "東京ドームシティアトラクションズ",
+      "description": "東京ドームやLaQuaに隣接する都市型遊園地。サンダードルフィンやビッグオーなどのアトラクションを都心で楽しめます。",
+      "highlights": [
+        "ビル群の間を駆け抜けるサンダードルフィン",
+        "都心を見渡す大観覧車ビッグオー",
+        "季節ごとのイルミネーションとイベント"
+      ],
+      "notes": "アトラクションエリアへの入園は無料で、各乗り物は個別料金またはフリーパス・季節イベント料金が別途必要です。営業時間はアトラクションや日付により異なるため、公式カレンダーを確認してください。後楽園駅・水道橋駅から徒歩すぐで、東京ドームシティ周辺に有料駐車場があります。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "東京ドームシティ周辺に有料駐車場があります。電車での来場がおすすめです。",
+      "openingHours": "営業時間はアトラクションや日付により異なります。公式カレンダーを確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.at-raku.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Sky-flower_from_Tokyodomecityattractions.jpg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Sky-flower_from_Tokyodomecityattractions.jpg",
+  "heroImageSubject": {
+    "en": "Tokyo Dome City Attractions",
+    "ja": "東京ドームシティアトラクションズ"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "User:ITA-ATU, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sky-flower_from_Tokyodomecityattractions.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 2,
+    "max": 4
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Tokyo Dome City Attractions; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 60,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Tokyo Dome City Attractions and around its main sights."
+  },
+  "indoorPercent": 20,
+  "comfort": {
+    "heatTolerance": 5,
+    "rainFriendly": 3,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 20% indoor exposure and a medium walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.6,
+    "couple": 8.7,
+    "summer": 8.3,
+    "winter": 7.9,
+    "rain": 6.7,
+    "food": 6.8,
+    "photography": 9,
+    "relaxation": 8.6,
+    "value": 8.7,
+    "uniqueness": 8.9,
+    "family": 8.1,
+    "historyAndCulture": 7.8,
+    "walkability": 8.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.7,
+    "summer": 8.4,
+    "autumn": 8.8,
+    "winter": 7.8
+  },
+  "bestMonths": [3, 4, 5, 7, 8, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for outdoor rides and attractions; spring, autumn and seasonal illumination periods are most comfortable."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "free_area_with_optional_paid_components",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Official site describes free entry to the attraction area, with rides sold as individual tickets or free passes separately.",
+    "sourceUrls": ["https://www.at-raku.com/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12,
+    "optionalPaidComponents": [
+      {
+        "name": "Ride tickets and free pass",
+        "sourceUrl": "https://www.at-raku.com/"
+      }
+    ]
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official access page places the attractions a short walk from Korakuen Station and Suidobashi Station.",
+    "walkingMinutes": 1,
+    "sourceUrls": ["https://www.at-raku.com/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "bunkyo-city",
+    "nearbyDestinationIds": [
+      "nezu-shrine",
+      "rikugien-gardens",
+      "koishikawa-korakuen",
+      "yushima-tenjin"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-558: added Tokyo Dome City Attractions to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.at-raku.com/",
+        "title": "Tokyo Dome City Attractions official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%89%E3%83%BC%E3%83%A0%E3%82%B7%E3%83%86%E3%82%A3%E3%82%A2%E3%83%88%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BA",
+        "title": "Japanese Wikipedia: 東京ドームシティアトラクションズ",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.at-raku.com/",
+          "title": "Tokyo Dome City Attractions official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%89%E3%83%BC%E3%83%A0%E3%82%B7%E3%83%86%E3%82%A3%E3%82%A2%E3%83%88%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BA",
+          "title": "Japanese Wikipedia: 東京ドームシティアトラクションズ",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.at-raku.com/",
+          "title": "Tokyo Dome City Attractions official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%89%E3%83%BC%E3%83%A0%E3%82%B7%E3%83%86%E3%82%A3%E3%82%A2%E3%83%88%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BA",
+          "title": "Japanese Wikipedia: 東京ドームシティアトラクションズ",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.at-raku.com/",
+          "title": "Tokyo Dome City Attractions official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.at-raku.com/",
+          "title": "Tokyo Dome City Attractions official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.at-raku.com/",
+          "title": "Tokyo Dome City Attractions official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.at-raku.com/",
+          "title": "Tokyo Dome City Attractions official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%83%89%E3%83%BC%E3%83%A0%E3%82%B7%E3%83%86%E3%82%A3%E3%82%A2%E3%83%88%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BA",
+          "title": "Japanese Wikipedia: 東京ドームシティアトラクションズ",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 7.2,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"major\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

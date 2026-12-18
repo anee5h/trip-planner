@@ -1,0 +1,290 @@
+{
+  "id": "tokyo-daibutsu-jorenji",
+  "name": "Tokyo Daibutsu at Jorenji",
+  "nameJa": "乗蓮寺（東京大仏）",
+  "aliases": [
+    "乗蓮寺（東京大仏）",
+    "Tokyo Daibutsu",
+    "乘蓮寺",
+    "東京大仏",
+    "乗蓮寺"
+  ],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "temple",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:itabashi",
+  "coordinates": {
+    "lat": 35.78180556,
+    "lng": 139.64411111
+  },
+  "categories": ["Temple", "History", "Culture", "Photography"],
+  "tags": [
+    "Tokyo Daibutsu at Jorenji",
+    "乗蓮寺（東京大仏）",
+    "Itabashi City",
+    "板橋区",
+    "Tokyo",
+    "東京",
+    "Temple",
+    "History",
+    "Culture",
+    "Photography"
+  ],
+  "description": "A Jodo Buddhist temple in Takashimadaira known for its large bronze Tokyo Daibutsu, a seated Amida Buddha completed in 1977 and one of Tokyo's most imposing outdoor Buddhist statues.",
+  "highlights": [
+    "13-metre-class bronze Tokyo Daibutsu",
+    "Quiet temple grounds with halls and garden features",
+    "Seasonal flowers and local festivals on the temple grounds"
+  ],
+  "notes": "The temple grounds and the Tokyo Daibutsu are free to view and open daily during daytime hours; the temple office and some halls have separate hours. It is about 10 minutes on foot from Nishi-Takashimadaira Station and about 15 minutes from Takashimadaira Station. Check the official site for event schedules and temporary restrictions.",
+  "notesJa": "境内と東京大仏は無料で昼間に拝観できます。寺務所や一部の堂宇は別途の時間があります。西高島平駅から徒歩約10分、高島平駅から徒歩約15分です。行事日程や臨時制限は公式サイトで確認してください。",
+  "parking": "Free parking available on the temple grounds (limited spaces); public transport is also convenient.",
+  "parkingJa": "境内に無料駐車場があります（台数に限りあり）。公共交通機関も便利です。",
+  "openingHours": "Grounds open daily during daytime hours; temple office and halls keep separate hours.",
+  "openingHoursJa": "境内は昼間に毎日拝観可能。寺務所や堂宇は別途の対応時間があります。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.tokyo-daibutsu.com/"
+  },
+  "content": {
+    "en": {
+      "name": "Tokyo Daibutsu at Jorenji",
+      "description": "A Jodo Buddhist temple in Takashimadaira known for its large bronze Tokyo Daibutsu, a seated Amida Buddha completed in 1977 and one of Tokyo's most imposing outdoor Buddhist statues.",
+      "highlights": [
+        "13-metre-class bronze Tokyo Daibutsu",
+        "Quiet temple grounds with halls and garden features",
+        "Seasonal flowers and local festivals on the temple grounds"
+      ],
+      "notes": "The temple grounds and the Tokyo Daibutsu are free to view and open daily during daytime hours; the temple office and some halls have separate hours. It is about 10 minutes on foot from Nishi-Takashimadaira Station and about 15 minutes from Takashimadaira Station. Check the official site for event schedules and temporary restrictions.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Free parking available on the temple grounds (limited spaces); public transport is also convenient.",
+      "openingHours": "Grounds open daily during daytime hours; temple office and halls keep separate hours."
+    },
+    "ja": {
+      "name": "乗蓮寺（東京大仏）",
+      "description": "高島平の赤塚にある浄土宗の寺院。1977年に完成した大きな青銅製の「東京大仏」（阿弥陀如来坐像）で知られ、迫力ある姿を間近で拝観できます。",
+      "highlights": [
+        "大きな青銅製の東京大仏",
+        "堂宇や庭園が落ち着く境内",
+        "季節の花や地域の行事"
+      ],
+      "notes": "境内と東京大仏は無料で昼間に拝観できます。寺務所や一部の堂宇は別途の時間があります。西高島平駅から徒歩約10分、高島平駅から徒歩約15分です。行事日程や臨時制限は公式サイトで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "境内に無料駐車場があります（台数に限りあり）。公共交通機関も便利です。",
+      "openingHours": "境内は昼間に毎日拝観可能。寺務所や堂宇は別途の対応時間があります。"
+    }
+  },
+  "officialWebsite": "https://www.tokyo-daibutsu.com/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Jyorenji_hondo.jpg/1280px-Jyorenji_hondo.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Jyorenji_hondo.jpg/1280px-Jyorenji_hondo.jpg",
+  "heroImageSubject": {
+    "en": "Tokyo Daibutsu at Jorenji",
+    "ja": "乗蓮寺（東京大仏）"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "attribution": "李桃桃内, CC BY-SA 4.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jyorenji_hondo.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Tokyo Daibutsu at Jorenji; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Tokyo Daibutsu at Jorenji and around its main sights."
+  },
+  "indoorPercent": 15,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 3,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 15% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "moderate",
+  "ratings": {
+    "overall": 8.2,
+    "couple": 8.3,
+    "summer": 7.6,
+    "winter": 8.2,
+    "rain": 6.8,
+    "food": 6.6,
+    "photography": 9.2,
+    "relaxation": 8.8,
+    "value": 8.6,
+    "uniqueness": 8.7,
+    "family": 8,
+    "historyAndCulture": 8.2,
+    "walkability": 8.9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.9,
+    "summer": 7.9,
+    "autumn": 8.7,
+    "winter": 8
+  },
+  "bestMonths": [1, 2, 3, 4, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for shrine visits; plum and cherry seasons and the New Year period are highlights, and the grounds are open year-round."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "not_applicable",
+    "provenance": "verified_source",
+    "reasonCode": "no_single_admission_product",
+    "cost": {
+      "kind": "not_applicable"
+    },
+    "scope": "open_area",
+    "basis": "Temple grounds and the Tokyo Daibutsu are open for free viewing; prayers, amulets and seasonal offerings are optional separate items with no single required admission product.",
+    "sourceUrls": ["https://www.tokyo-daibutsu.com/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Temple access information places Jorenji about 10 minutes on foot from Nishi-Takashimadaira Station.",
+    "walkingMinutes": 10,
+    "sourceUrls": ["https://www.tokyo-daibutsu.com/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "itabashi-city",
+    "nearbyDestinationIds": [
+      "akatsuka-botanical-garden",
+      "itabashi-art-museum",
+      "itabashi-science-education-museum",
+      "itabashi-tropical-environment-greenhouse-dome"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-560: added Tokyo Daibutsu at Jorenji to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.tokyo-daibutsu.com/",
+        "title": "Tokyo Daibutsu at Jorenji official website",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-daibutsu.com/",
+          "title": "Tokyo Daibutsu at Jorenji official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-daibutsu.com/",
+          "title": "Tokyo Daibutsu at Jorenji official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-daibutsu.com/",
+          "title": "Tokyo Daibutsu at Jorenji official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-daibutsu.com/",
+          "title": "Tokyo Daibutsu at Jorenji official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-daibutsu.com/",
+          "title": "Tokyo Daibutsu at Jorenji official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-daibutsu.com/",
+          "title": "Tokyo Daibutsu at Jorenji official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "official",
+          "url": "https://www.tokyo-daibutsu.com/",
+          "title": "Tokyo Daibutsu at Jorenji official website",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

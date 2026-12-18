@@ -1,0 +1,302 @@
+{
+  "id": "arakawa-yuen",
+  "name": "Arakawa Yuen",
+  "nameJa": "あらかわ遊園",
+  "aliases": ["あらかわ遊園", "Arakawa Yuen"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "amusement_park",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:arakawa",
+  "coordinates": {
+    "lat": 35.75361111,
+    "lng": 139.75861111
+  },
+  "categories": ["Amusement Park", "Family", "Zoo", "Culture"],
+  "tags": [
+    "Arakawa Yuen",
+    "あらかわ遊園",
+    "Arakawa City",
+    "荒川区",
+    "Tokyo",
+    "東京",
+    "Amusement Park",
+    "Family",
+    "Zoo",
+    "Culture"
+  ],
+  "description": "A beloved small amusement park in Arakawa with a retro Ferris wheel, gentle rides, a petting zoo area and seasonal illuminations, rebuilt and reopened in 2022.",
+  "highlights": [
+    "Retro Ferris wheel and small rides for children",
+    "Petting zoo and animal corners",
+    "Seasonal night openings and illuminations in winter"
+  ],
+  "notes": "Official park information lists daytime operation and separate evening openings on Fridays, Saturdays, Sundays, holidays and days before holidays (plus daily during school holidays), with illumination on night-opening days. Admission is charged; some rides and the after-4 ticket are separate. It is about 3 minutes on foot from Arakawa-Yuenchi-Mae Station on the Toden Arakawa Line. Check the official calendar for hours and closures.",
+  "notesJa": "公式案内では昼間営業のほか、金・土・日・祝日・祝前日（学校休業期間は毎日）に夜間開園を実施し、夜間開園日にイルミネーションを点灯します。入園料が必要で、乗り物やアフター4チケットは別途です。都電荒川線「荒川遊園地前」駅から徒歩約3分です。営業時間や休園日は公式カレンダーで確認してください。",
+  "parking": "Paid parking available at the park (underground parking; charges apply).",
+  "parkingJa": "園内に有料の地下駐車場があります。",
+  "openingHours": "Daytime operation with seasonal evening openings (Fridays, weekends, holidays and school holidays); check the official calendar for current hours and closures.",
+  "openingHoursJa": "昼間営業のほか、金・土・日・祝日・祝前日や学校休業期間に夜間開園あり。最新の営業時間・休園日は公式カレンダーで確認してください。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.city.arakawa.tokyo.jp/yuuen/"
+  },
+  "content": {
+    "en": {
+      "name": "Arakawa Yuen",
+      "description": "A beloved small amusement park in Arakawa with a retro Ferris wheel, gentle rides, a petting zoo area and seasonal illuminations, rebuilt and reopened in 2022.",
+      "highlights": [
+        "Retro Ferris wheel and small rides for children",
+        "Petting zoo and animal corners",
+        "Seasonal night openings and illuminations in winter"
+      ],
+      "notes": "Official park information lists daytime operation and separate evening openings on Fridays, Saturdays, Sundays, holidays and days before holidays (plus daily during school holidays), with illumination on night-opening days. Admission is charged; some rides and the after-4 ticket are separate. It is about 3 minutes on foot from Arakawa-Yuenchi-Mae Station on the Toden Arakawa Line. Check the official calendar for hours and closures.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "Paid parking available at the park (underground parking; charges apply).",
+      "openingHours": "Daytime operation with seasonal evening openings (Fridays, weekends, holidays and school holidays); check the official calendar for current hours and closures."
+    },
+    "ja": {
+      "name": "あらかわ遊園",
+      "description": "荒川区の住宅街にある親しまれてきた遊園地。レトロな観覧車や子ども向けの乗り物、動物とのふれあい、季節のイルミネーションが楽しめます。",
+      "highlights": [
+        "レトロな観覧車と子ども向けの乗り物",
+        "動物とのふれあいコーナー",
+        "冬の夜間開園とイルミネーション"
+      ],
+      "notes": "公式案内では昼間営業のほか、金・土・日・祝日・祝前日（学校休業期間は毎日）に夜間開園を実施し、夜間開園日にイルミネーションを点灯します。入園料が必要で、乗り物やアフター4チケットは別途です。都電荒川線「荒川遊園地前」駅から徒歩約3分です。営業時間や休園日は公式カレンダーで確認してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "園内に有料の地下駐車場があります。",
+      "openingHours": "昼間営業のほか、金・土・日・祝日・祝前日や学校休業期間に夜間開園あり。最新の営業時間・休園日は公式カレンダーで確認してください。"
+    }
+  },
+  "officialWebsite": "https://www.city.arakawa.tokyo.jp/yuuen/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Arakawa_yuen_wheel.jpg/1280px-Arakawa_yuen_wheel.jpg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Arakawa_yuen_wheel.jpg/1280px-Arakawa_yuen_wheel.jpg",
+  "heroImageSubject": {
+    "en": "Arakawa Yuen",
+    "ja": "あらかわ遊園"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "attribution": "jmho, Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arakawa_yuen_wheel.jpg"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 2,
+    "max": 3
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Arakawa Yuen; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 60,
+  "walkingIntensity": "medium",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Arakawa Yuen and around its main sights."
+  },
+  "indoorPercent": 10,
+  "comfort": {
+    "heatTolerance": 3,
+    "rainFriendly": 3,
+    "walkingIntensity": 3
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 10% indoor exposure and a medium walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "high",
+  "ratings": {
+    "overall": 8.2,
+    "couple": 8.5,
+    "summer": 7.9,
+    "winter": 8,
+    "rain": 6.7,
+    "food": 6.6,
+    "photography": 8.6,
+    "relaxation": 8.5,
+    "value": 8.4,
+    "uniqueness": 8.1,
+    "family": 7.9,
+    "historyAndCulture": 8.2,
+    "walkability": 8.8
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.7,
+    "summer": 8.4,
+    "autumn": 8.7,
+    "winter": 7.8
+  },
+  "bestMonths": [3, 4, 5, 7, 8, 10, 11, 12],
+  "bestSeason": "Spring & Autumn",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for outdoor rides and attractions; spring, autumn and seasonal illumination periods are most comfortable."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "variable_price",
+    "provenance": "verified_source",
+    "reasonCode": "price_variable_by_product",
+    "cost": {
+      "kind": "variable"
+    },
+    "scope": "general_entry",
+    "basis": "Official park guide lists a required admission ticket with separate pricing for ride tickets, free passes and the after-4 ticket; prices vary by ticket type and date.",
+    "sourceUrls": ["https://www.city.arakawa.tokyo.jp/yuuen/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Arakawa Yuen is about 3 minutes on foot from Arakawa-Yuenchi-Mae Station on the Toden Arakawa Line.",
+    "walkingMinutes": 3,
+    "sourceUrls": ["https://www.city.arakawa.tokyo.jp/yuuen/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "arakawa-city",
+    "nearbyDestinationIds": [
+      "nippori-fabric-town",
+      "arakawa-nature-park",
+      "shioiri-park",
+      "arakawa-furusato-museum"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-560: added Arakawa Yuen to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.arakawa.tokyo.jp/yuuen/",
+        "title": "Arakawa Yuen official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%82%89%E3%81%8B%E3%82%8F%E9%81%8A%E5%9C%92",
+        "title": "Japanese Wikipedia: あらかわ遊園",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.arakawa.tokyo.jp/yuuen/",
+          "title": "Arakawa Yuen official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%82%89%E3%81%8B%E3%82%8F%E9%81%8A%E5%9C%92",
+          "title": "Japanese Wikipedia: あらかわ遊園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.arakawa.tokyo.jp/yuuen/",
+          "title": "Arakawa Yuen official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%82%89%E3%81%8B%E3%82%8F%E9%81%8A%E5%9C%92",
+          "title": "Japanese Wikipedia: あらかわ遊園",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.arakawa.tokyo.jp/yuuen/",
+          "title": "Arakawa Yuen official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.arakawa.tokyo.jp/yuuen/",
+          "title": "Arakawa Yuen official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.arakawa.tokyo.jp/yuuen/",
+          "title": "Arakawa Yuen official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.arakawa.tokyo.jp/yuuen/",
+          "title": "Arakawa Yuen official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%82%89%E3%81%8B%E3%82%8F%E9%81%8A%E5%9C%92",
+          "title": "Japanese Wikipedia: あらかわ遊園",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

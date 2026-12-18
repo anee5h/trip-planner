@@ -1,0 +1,309 @@
+{
+  "id": "tora-san-museum",
+  "name": "Tora-san Museum",
+  "nameJa": "葛飾柴又寅さん記念館",
+  "aliases": [
+    "葛飾柴又寅さん記念館",
+    "Katsushika Shibamata Tora-san Kinenkan",
+    "寅さん記念館",
+    "山田洋次ミュージアム"
+  ],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:katsushika",
+  "coordinates": {
+    "lat": 35.75713889,
+    "lng": 139.88052778
+  },
+  "categories": ["Museum", "Culture", "Film", "Family", "Indoor"],
+  "tags": [
+    "Tora-san Museum",
+    "葛飾柴又寅さん記念館",
+    "Katsushika City",
+    "葛飾区",
+    "Tokyo",
+    "東京",
+    "Museum",
+    "Culture",
+    "Film",
+    "Family",
+    "Indoor"
+  ],
+  "description": "A museum celebrating the long-running film series Otoko wa Tsurai yo and its lovable traveling salesman Tora-san, with recreated Shibamata street sets and memorabilia.",
+  "highlights": [
+    "Recreated Shibamata street and tram sets from the films",
+    "Costumes, scripts and memorabilia from the series",
+    "Adjacent Yamada Yoji Museum included in the combined ticket"
+  ],
+  "notes": "Official visitor information lists opening 09:00–17:00 (enter by about 16:30), closed the third Tuesday (if Tuesday is a holiday, the next weekday) and the third Tuesday, Wednesday and Thursday of December; the museum is open over the New Year period. The combined ticket with the Yamada Yoji Museum is ¥500 for general visitors, ¥300 for elementary and junior high school students and ¥400 for seniors aged 65 and over. It is a short walk from Shibamata Station.",
+  "notesJa": "公式案内では開館時間9:00〜17:00（閉館30分前までに入館）、休館日は第3火曜（祝日の場合は直後の平日）と12月第3火・水・木曜で、年末年始は営業します。山田洋次ミュージアムとの共通券は一般500円、小中学生300円、シルバー（65歳以上）400円です。柴又駅から徒歩圏内です。",
+  "parking": "No dedicated parking; use nearby paid parking around Shibamata.",
+  "parkingJa": "専用駐車場はありません。柴又周辺の有料駐車場をご利用ください。",
+  "openingHours": "09:00–17:00 (last entry about 16:30); closed third Tuesday (next weekday if a holiday) and third Tuesday–Thursday in December; open over New Year.",
+  "openingHoursJa": "9:00〜17:00（閉館約30分前までに入館）。第3火曜（祝日の場合は直後の平日）と12月第3火・水・木曜休館、年末年始は営業。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.katsushika-kanko.com/tora/"
+  },
+  "content": {
+    "en": {
+      "name": "Tora-san Museum",
+      "description": "A museum celebrating the long-running film series Otoko wa Tsurai yo and its lovable traveling salesman Tora-san, with recreated Shibamata street sets and memorabilia.",
+      "highlights": [
+        "Recreated Shibamata street and tram sets from the films",
+        "Costumes, scripts and memorabilia from the series",
+        "Adjacent Yamada Yoji Museum included in the combined ticket"
+      ],
+      "notes": "Official visitor information lists opening 09:00–17:00 (enter by about 16:30), closed the third Tuesday (if Tuesday is a holiday, the next weekday) and the third Tuesday, Wednesday and Thursday of December; the museum is open over the New Year period. The combined ticket with the Yamada Yoji Museum is ¥500 for general visitors, ¥300 for elementary and junior high school students and ¥400 for seniors aged 65 and over. It is a short walk from Shibamata Station.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated parking; use nearby paid parking around Shibamata.",
+      "openingHours": "09:00–17:00 (last entry about 16:30); closed third Tuesday (next weekday if a holiday) and third Tuesday–Thursday in December; open over New Year."
+    },
+    "ja": {
+      "name": "葛飾柴又寅さん記念館",
+      "description": "映画「男はつらいよ」と寅さんを記念する博物館。柴又の街並みを再現したセットや映画の資料、山田洋次監督の展示も楽しめます。",
+      "highlights": [
+        "映画に登場する柴又の街並みや路面電車の再現セット",
+        "衣装や脚本、映画資料の数々",
+        "併設の山田洋次ミュージアムも共通券で鑑賞可能"
+      ],
+      "notes": "公式案内では開館時間9:00〜17:00（閉館30分前までに入館）、休館日は第3火曜（祝日の場合は直後の平日）と12月第3火・水・木曜で、年末年始は営業します。山田洋次ミュージアムとの共通券は一般500円、小中学生300円、シルバー（65歳以上）400円です。柴又駅から徒歩圏内です。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。柴又周辺の有料駐車場をご利用ください。",
+      "openingHours": "9:00〜17:00（閉館約30分前までに入館）。第3火曜（祝日の場合は直後の平日）と12月第3火・水・木曜休館、年末年始は営業。"
+    }
+  },
+  "officialWebsite": "https://www.katsushika-kanko.com/tora/",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Tora-san_Museum.JPG/1280px-Tora-san_Museum.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Tora-san_Museum.JPG/1280px-Tora-san_Museum.JPG",
+  "heroImageSubject": {
+    "en": "Tora-san Museum",
+    "ja": "葛飾柴又寅さん記念館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "Public domain",
+    "attribution": "Abasaa, Public domain, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tora-san_Museum.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Tora-san Museum; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 35,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Tora-san Museum and around its main sights."
+  },
+  "indoorPercent": 90,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 7,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 90% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.2,
+    "couple": 8.4,
+    "summer": 7.7,
+    "winter": 8,
+    "rain": 8.6,
+    "food": 6.9,
+    "photography": 8.9,
+    "relaxation": 8.5,
+    "value": 8.4,
+    "uniqueness": 8.7,
+    "family": 8,
+    "historyAndCulture": 7.7,
+    "walkability": 9.3
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.5,
+    "summer": 8.5,
+    "autumn": 8.6,
+    "winter": 8.2
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_paid",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 500,
+      "max": 500
+    },
+    "scope": "general_entry",
+    "basis": "Official visitor guide lists the combined ticket with the Yamada Yoji Museum at ¥500 for general visitors, ¥300 for elementary and junior high school students and ¥400 for visitors aged 65 and over.",
+    "sourceUrls": ["https://www.katsushika-kanko.com/tora/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official access guidance places the museum a short walk from Shibamata Station.",
+    "walkingMinutes": 8,
+    "sourceUrls": ["https://www.katsushika-kanko.com/tora/"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "katsushika-city",
+    "nearbyDestinationIds": [
+      "shibamata-taishakuten",
+      "mizumoto-park",
+      "yamamoto-tei",
+      "horikiri-irish-garden"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-559: added Tora-san Museum to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.katsushika-kanko.com/tora/",
+        "title": "Tora-san Museum official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%91%9B%E9%A3%BE%E6%9F%B4%E5%8F%88%E5%AF%85%E3%81%95%E3%82%93%E8%A8%98%E5%BF%B5%E9%A4%A8",
+        "title": "Japanese Wikipedia: 葛飾柴又寅さん記念館",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.katsushika-kanko.com/tora/",
+          "title": "Tora-san Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%91%9B%E9%A3%BE%E6%9F%B4%E5%8F%88%E5%AF%85%E3%81%95%E3%82%93%E8%A8%98%E5%BF%B5%E9%A4%A8",
+          "title": "Japanese Wikipedia: 葛飾柴又寅さん記念館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.katsushika-kanko.com/tora/",
+          "title": "Tora-san Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%91%9B%E9%A3%BE%E6%9F%B4%E5%8F%88%E5%AF%85%E3%81%95%E3%82%93%E8%A8%98%E5%BF%B5%E9%A4%A8",
+          "title": "Japanese Wikipedia: 葛飾柴又寅さん記念館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.katsushika-kanko.com/tora/",
+          "title": "Tora-san Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.katsushika-kanko.com/tora/",
+          "title": "Tora-san Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.katsushika-kanko.com/tora/",
+          "title": "Tora-san Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.katsushika-kanko.com/tora/",
+          "title": "Tora-san Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E8%91%9B%E9%A3%BE%E6%9F%B4%E5%8F%88%E5%AF%85%E3%81%95%E3%82%93%E8%A8%98%E5%BF%B5%E9%A4%A8",
+          "title": "Japanese Wikipedia: 葛飾柴又寅さん記念館",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-5\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}

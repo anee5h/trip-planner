@@ -53,7 +53,6 @@
   "collections": [],
   "relationships": {
     "featuredDestinationIds": [
-      "joypolis",
       "miraikan",
       "teamlab-planets",
       "toyosu-market",
@@ -86,16 +85,16 @@
       }
     ],
     "freshness": "current",
-    "checkedAt": "2026-08-02",
-    "reviewedAt": "2026-08-02",
-    "reviewedBy": "Meguruto Editorial Reviewer",
-    "changeSummary": "Stage 3 PR 12A Kanto Editorial Review & Coordinate Calibration",
+    "checkedAt": "2026-12-18",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "changeSummary": "KAI-558–561: removed Joypolis from Koto City featured sights after verifying its Minato City address.",
     "fieldSources": {
       "recommendedVisitHours": [
         {
           "type": "calculated",
           "url": "catalogue-model://kai-89",
-          "title": "hub-window-model-v1; hub exploration window: importance major, 8 children, metro=true",
+          "title": "hub-window-model-v1; hub exploration window: importance major, 7 children, metro=true",
           "accessedAt": "2026-08-14"
         }
       ],
@@ -164,7 +163,7 @@
     "method": "model",
     "modelVersion": "hub-window-model-v1",
     "confidence": "low",
-    "basis": "hub exploration window: importance major, 8 children, metro=true"
+    "basis": "hub exploration window: importance major, 7 children, metro=true"
   },
   "comfortMetadata": {
     "method": "model",

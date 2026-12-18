@@ -1,0 +1,303 @@
+{
+  "id": "shinagawa-historical-museum",
+  "name": "Shinagawa Historical Museum",
+  "nameJa": "品川区立品川歴史館",
+  "aliases": ["品川区立品川歴史館", "Shinagawa Rekishikan", "品川歴史館"],
+  "prefecture": "Tokyo",
+  "region": "Kanto",
+  "kind": "museum",
+  "role": "poi",
+  "placeType": "destination",
+  "importance": "standard",
+  "municipalityId": "Tokyo:shinagawa",
+  "coordinates": {
+    "lat": 35.59681,
+    "lng": 139.73014
+  },
+  "categories": ["Museum", "History", "Culture", "Indoor"],
+  "tags": [
+    "Shinagawa Historical Museum",
+    "品川区立品川歴史館",
+    "Shinagawa City",
+    "品川区",
+    "Tokyo",
+    "東京",
+    "Museum",
+    "History",
+    "Culture",
+    "Indoor"
+  ],
+  "description": "A local history museum in Oi presenting Shinagawa's past from the prehistoric shell mounds through the Tokaido post town to the modern city, with a historic garden and teahouse.",
+  "highlights": [
+    "Permanent and special exhibitions on Shinagawa history",
+    "Historic garden, tea house and relocated old buildings",
+    "Close to Oi shell mound and Oimachi Station area"
+  ],
+  "notes": "Official city information lists opening 09:00–17:00 and free admission; the museum closes on Mondays (or the next weekday after a holiday) and over the New Year period, with additional temporary closures such as fumigation periods. It is about 12 minutes on foot from Oimachi Station and also reachable by bus. Check the official calendar before visiting.",
+  "notesJa": "公式情報では開館時間9:00〜17:00、入館無料です。休館日は月曜（祝日の場合は翌平日）と年末年始で、燻蒸作業などの臨時休館があります。大井町駅から徒歩約12分、またはバスでアクセスできます。開館カレンダーを確認してから訪問してください。",
+  "parking": "No dedicated parking; use nearby paid parking or public transport.",
+  "parkingJa": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+  "openingHours": "09:00–17:00; closed Mondays (next weekday if Monday is a holiday), New Year holidays and occasional temporary closure periods.",
+  "openingHoursJa": "9:00〜17:00。月曜休館（祝日の場合は翌平日）、年末年始、その他臨時休館期間あり。",
+  "openingHoursMetadata": {
+    "verifiedAt": "2026-12-18",
+    "sourceUrl": "https://www.city.shinagawa.tokyo.jp/historyhp/index.html"
+  },
+  "content": {
+    "en": {
+      "name": "Shinagawa Historical Museum",
+      "description": "A local history museum in Oi presenting Shinagawa's past from the prehistoric shell mounds through the Tokaido post town to the modern city, with a historic garden and teahouse.",
+      "highlights": [
+        "Permanent and special exhibitions on Shinagawa history",
+        "Historic garden, tea house and relocated old buildings",
+        "Close to Oi shell mound and Oimachi Station area"
+      ],
+      "notes": "Official city information lists opening 09:00–17:00 and free admission; the museum closes on Mondays (or the next weekday after a holiday) and over the New Year period, with additional temporary closures such as fumigation periods. It is about 12 minutes on foot from Oimachi Station and also reachable by bus. Check the official calendar before visiting.",
+      "reservation": "No advance reservation required for general admission; check the official website for seasonal events, group bookings or temporary closures.",
+      "parking": "No dedicated parking; use nearby paid parking or public transport.",
+      "openingHours": "09:00–17:00; closed Mondays (next weekday if Monday is a holiday), New Year holidays and occasional temporary closure periods."
+    },
+    "ja": {
+      "name": "品川区立品川歴史館",
+      "description": "大井にある品川区の歴史博物館。貝塚や東海道宿場から近代都市へ至る品川の歩みを、資料や復元展示、庭園と茶室とともに紹介します。",
+      "highlights": [
+        "品川の歴史をたどる常設展・特別展",
+        "庭園や茶室、移築建造物",
+        "大井貝塚や大井町駅エリアに近接"
+      ],
+      "notes": "公式情報では開館時間9:00〜17:00、入館無料です。休館日は月曜（祝日の場合は翌平日）と年末年始で、燻蒸作業などの臨時休館があります。大井町駅から徒歩約12分、またはバスでアクセスできます。開館カレンダーを確認してから訪問してください。",
+      "reservation": "一般入場は事前予約不要です。季節のイベント、団体利用、臨時休館については公式サイトで確認してください。",
+      "parking": "専用駐車場はありません。周辺の有料駐車場または公共交通機関をご利用ください。",
+      "openingHours": "9:00〜17:00。月曜休館（祝日の場合は翌平日）、年末年始、その他臨時休館期間あり。"
+    }
+  },
+  "officialWebsite": "https://www.city.shinagawa.tokyo.jp/historyhp/index.html",
+  "officialWebsiteRequirement": "required",
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Shinagawa_historical_museum_2009.JPG/1280px-Shinagawa_historical_museum_2009.JPG",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Shinagawa_historical_museum_2009.JPG/1280px-Shinagawa_historical_museum_2009.JPG",
+  "heroImageSubject": {
+    "en": "Shinagawa Historical Museum",
+    "ja": "品川区立品川歴史館"
+  },
+  "imageMetadata": {
+    "source": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Kamemaru2000, CC BY-SA 3.0, via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shinagawa_historical_museum_2009.JPG"
+  },
+  "transportOptions": {},
+  "travelEstimate": {
+    "confidence": "beta"
+  },
+  "collections": [],
+  "recommendedVisitHours": {
+    "min": 1,
+    "max": 1.5
+  },
+  "durationMetadata": {
+    "method": "manual",
+    "modelVersion": "duration-model-v1",
+    "confidence": "medium",
+    "basis": "Editorial estimate for visiting Shinagawa Historical Museum; check official hours and seasonal notices before planning."
+  },
+  "walkingMin": 40,
+  "walkingIntensity": "low",
+  "walkingMetadata": {
+    "method": "manual",
+    "unit": "minutes",
+    "modelVersion": "walking-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate for walking within Shinagawa Historical Museum and around its main sights."
+  },
+  "indoorPercent": 85,
+  "comfort": {
+    "heatTolerance": 7,
+    "rainFriendly": 6,
+    "walkingIntensity": 2
+  },
+  "comfortMetadata": {
+    "method": "manual",
+    "modelVersion": "comfort-model-v1",
+    "confidence": "low",
+    "basis": "Editorial estimate from 85% indoor exposure and a low walking load."
+  },
+  "crowdMetadata": {
+    "method": "unknown",
+    "modelVersion": "crowd-model-v1",
+    "confidence": "unknown",
+    "basis": "No stable crowd vector was verified; unknown stays unknown."
+  },
+  "weatherDependence": "low",
+  "ratings": {
+    "overall": 8.3,
+    "couple": 8.5,
+    "summer": 8.2,
+    "winter": 8.2,
+    "rain": 8.5,
+    "food": 6.9,
+    "photography": 8.8,
+    "relaxation": 8.4,
+    "value": 8.8,
+    "uniqueness": 8.1,
+    "family": 8,
+    "historyAndCulture": 8.3,
+    "walkability": 9
+  },
+  "ratingsSchemaVersion": 2,
+  "ratingMetadata": {
+    "rubricVersion": 2,
+    "method": "manual",
+    "confidence": "low"
+  },
+  "season": {
+    "spring": 8.5,
+    "summer": 8.5,
+    "autumn": 8.8,
+    "winter": 8.3
+  },
+  "bestMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  "bestSeason": "All Year (indoor)",
+  "seasonMetadata": {
+    "method": "manual",
+    "modelVersion": "season-model-v1",
+    "confidence": "low",
+    "basis": "Indoor or largely indoor facility open through the year; weather has limited effect on the visit."
+  },
+  "status": "published",
+  "addedAt": "2026-12-18",
+  "admission": {
+    "state": "verified_free",
+    "provenance": "verified_source",
+    "cost": {
+      "kind": "bounded",
+      "min": 0,
+      "max": 0
+    },
+    "scope": "general_entry",
+    "basis": "Official Shinagawa City museum page presents admission as free (入館無料). Free admission (FREE_ENTRY) for general entry.",
+    "sourceUrls": ["https://www.city.shinagawa.tokyo.jp/historyhp/index.html"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "localTransport": {
+    "kind": "verified_walking",
+    "walkingEvidence": "Official access guidance places the museum about 12 minutes on foot from Oimachi Station, with bus alternatives.",
+    "walkingMinutes": 12,
+    "sourceUrls": ["https://www.city.shinagawa.tokyo.jp/historyhp/index.html"],
+    "checkedAt": "2026-12-18",
+    "reviewIntervalMonths": 12
+  },
+  "relationships": {
+    "parentDestinationId": "shinagawa-city",
+    "nearbyDestinationIds": [
+      "shinagawa-aquarium",
+      "togoshi-ginza",
+      "shinagawa-shrine",
+      "tennozu-isle-waterfront"
+    ]
+  },
+  "editorial": {
+    "lifecycle": "published",
+    "reviewedAt": "2026-12-18",
+    "reviewedBy": "Meguruto editorial",
+    "checkedAt": "2026-12-18",
+    "freshness": "current",
+    "changeSummary": "KAI-559: added Shinagawa Historical Museum to the Tokyo ward catalogue with official hours, admission and access notes and a licensed Wikimedia Commons image.",
+    "sources": [
+      {
+        "type": "official",
+        "url": "https://www.city.shinagawa.tokyo.jp/historyhp/index.html",
+        "title": "Shinagawa Historical Museum official website",
+        "accessedAt": "2026-12-18"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E5%8C%BA%E7%AB%8B%E5%93%81%E5%B7%9D%E6%AD%B4%E5%8F%B2%E9%A4%A8",
+        "title": "Japanese Wikipedia: 品川区立品川歴史館",
+        "accessedAt": "2026-12-18"
+      }
+    ],
+    "fieldSources": {
+      "description": [
+        {
+          "type": "official",
+          "url": "https://www.city.shinagawa.tokyo.jp/historyhp/index.html",
+          "title": "Shinagawa Historical Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E5%8C%BA%E7%AB%8B%E5%93%81%E5%B7%9D%E6%AD%B4%E5%8F%B2%E9%A4%A8",
+          "title": "Japanese Wikipedia: 品川区立品川歴史館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "highlights": [
+        {
+          "type": "official",
+          "url": "https://www.city.shinagawa.tokyo.jp/historyhp/index.html",
+          "title": "Shinagawa Historical Museum official website",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E5%8C%BA%E7%AB%8B%E5%93%81%E5%B7%9D%E6%AD%B4%E5%8F%B2%E9%A4%A8",
+          "title": "Japanese Wikipedia: 品川区立品川歴史館",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "notes": [
+        {
+          "type": "official",
+          "url": "https://www.city.shinagawa.tokyo.jp/historyhp/index.html",
+          "title": "Shinagawa Historical Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "openingHours": [
+        {
+          "type": "official",
+          "url": "https://www.city.shinagawa.tokyo.jp/historyhp/index.html",
+          "title": "Shinagawa Historical Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "admission": [
+        {
+          "type": "official",
+          "url": "https://www.city.shinagawa.tokyo.jp/historyhp/index.html",
+          "title": "Shinagawa Historical Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "localTransport": [
+        {
+          "type": "official",
+          "url": "https://www.city.shinagawa.tokyo.jp/historyhp/index.html",
+          "title": "Shinagawa Historical Museum official website",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "coordinates": [
+        {
+          "type": "wikipedia",
+          "url": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E5%8C%BA%E7%AB%8B%E5%93%81%E5%B7%9D%E6%AD%B4%E5%8F%B2%E9%A4%A8",
+          "title": "Japanese Wikipedia: 品川区立品川歴史館",
+          "accessedAt": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "scoreMetadata": {
+    "state": "estimated",
+    "value": 5.3,
+    "rubricVersion": "kai-89-overall-v2",
+    "confidence": "low",
+    "coverage": 0.9,
+    "provenance": {
+      "sourceClass": "model",
+      "basis": "{\"rubric\":\"kai-89-overall-v2\",\"coverage\":0.9,\"significance\":\"standard\",\"recognition\":\"no-designation\",\"richness\":\"categories-4\",\"accessibility\":\"absent\"}"
+    },
+    "noteKey": "destination.scoreEstimatedNote"
+  }
+}
