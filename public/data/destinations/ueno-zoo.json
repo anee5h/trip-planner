@@ -58,7 +58,7 @@
   },
   "collections": [],
   "relationships": {
-    "parentDestinationId": "ueno-taito"
+    "parentDestinationId": "taito-city"
   },
   "kind": "zoo",
   "role": "poi",

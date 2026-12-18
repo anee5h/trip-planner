@@ -6,7 +6,7 @@ const JAPANESE_ROUTES = [
   "/ja/collections",
   "/ja/collections/unesco-japan",
   "/ja/destinations/ueno-park",
-  "/ja/destinations/ueno-taito",
+  "/ja/destinations/taito-city",
   "/ja/my-trips",
   "/ja/passport",
   "/ja/settings",

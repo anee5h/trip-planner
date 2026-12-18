@@ -668,6 +668,50 @@ describe("KAI-373 catalogue-maintenance ledger entries", () => {
     );
   });
 
+  it("validates and replays a destination changed by one entry and removed by a later one", () => {
+    const rows0 = [
+      { id: "a", name: "A" },
+      { id: "b", name: "B" },
+    ];
+    const rows1 = [rows0[0]!, { id: "b", name: "B2" }];
+    const rows2 = [rows0[0]!];
+    const raw = (rows: unknown[]) => `${JSON.stringify(rows, null, 2)}\n`;
+    const entry = (
+      sequence: number,
+      before: typeof rows0,
+      after: typeof rows0,
+    ) => ({
+      id: `fixture-removal-${sequence}`,
+      kind: "catalogue-maintenance",
+      sequence,
+      date: FIXTURE_DATE,
+      title: "Synthetic entry",
+      baseCommit: "a".repeat(40),
+      pr: { label: "Synthetic fixture", status: "test only", url: null },
+      beforeCanonicalSha256: fixtureSha(raw(before)),
+      afterCanonicalSha256: fixtureSha(raw(after)),
+      reason: "Exercise a later removal of an earlier-touched destination.",
+      sources: [],
+      validation: { automated: ["Synthetic."], manual: ["Synthetic."] },
+      records: diffCatalogues(before, after, ["b"]),
+    });
+    const ledger = {
+      schemaVersion: 1,
+      ticket: "KAI-306",
+      entries: [entry(1, rows0, rows1), entry(2, rows1, rows2)],
+    };
+    const manifest = {
+      ...fixtureManifest,
+      sampleIds: ["audit-cohort-fixture"],
+      candidate: { canonicalSha256: fixtureSha(raw(rows0)) },
+    };
+
+    expect(() => validateLedger(ledger, manifest, rows2)).not.toThrow();
+    expect(reconstructLedgerState(raw(rows2), ledger, manifest).raw).toBe(
+      raw(rows0),
+    );
+  });
+
   it("accepts a non-cohort destination and reverses the maintenance patch to the pinned candidate", () => {
     const fixture = makeMaintenanceFixture();
     expect(fixtureManifest.sampleIds).not.toContain(fixture.outsideId);

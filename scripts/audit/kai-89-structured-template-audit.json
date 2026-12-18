@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "auditedAt": "2026-08-13",
   "rule": "Exact canonical-value clusters with at least 3 records; absent values are excluded (empty transportOptions {} is excluded as the honest no-data state). Clusters indicate review risk, not proof that every repeated value is wrong. Disposition per cluster is reviewed in scripts/audit/kai-89-dispositions.json.",
-  "totalRecords": 1231,
+  "totalRecords": 1230,
   "summary": {
     "categoryCount": 8,
     "clusterCount": 218,
-    "affectedRecordCount": 1228,
+    "affectedRecordCount": 1227,
     "affectedIds": [
       "abashiri",
       "abashiri-city",
@@ -1140,7 +1140,6 @@
       "ueda-castle-nagano",
       "ueno-farm",
       "ueno-park",
-      "ueno-taito",
       "ueno-zoo",
       "uji-city",
       "uji-tea-culture-center",
@@ -1613,7 +1612,7 @@
     },
     "publishedScoreStates": {
       "verified": 17,
-      "estimated": 789,
+      "estimated": 788,
       "unavailable": 27
     },
     "dispositionCounts": {
@@ -6388,7 +6387,7 @@
       "category": "walking",
       "severity": "review",
       "clusterCount": 31,
-      "affectedRecordCount": 1193,
+      "affectedRecordCount": 1192,
       "affectedIds": [
         "abashiri",
         "abashiri-city",
@@ -7487,7 +7486,6 @@
         "ueda-castle-nagano",
         "ueno-farm",
         "ueno-park",
-        "ueno-taito",
         "ueno-zoo",
         "uji-city",
         "uji-tea-culture-center",
@@ -7588,7 +7586,7 @@
         {
           "id": "2da3e147dbe3",
           "severity": "review",
-          "count": 202,
+          "count": 201,
           "ids": [
             "aizu-bukeyashiki",
             "akihabara-chiyoda",
@@ -7771,7 +7769,6 @@
             "tsurugaoka-hachimangu",
             "ueno-farm",
             "ueno-park",
-            "ueno-taito",
             "ushiku-daibutsu",
             "usui-third-bridge",
             "uzushio-cruise-naruto",
@@ -9649,7 +9646,7 @@
       "category": "transport",
       "severity": "review",
       "clusterCount": 63,
-      "affectedRecordCount": 437,
+      "affectedRecordCount": 436,
       "affectedIds": [
         "abukuma-cave-fukushima",
         "adachi-city",
@@ -10050,7 +10047,6 @@
         "tsutenkaku",
         "udo-jingu",
         "ueno-park",
-        "ueno-taito",
         "ueno-zoo",
         "uji-city",
         "umi-kirara-aquarium",
@@ -10471,27 +10467,6 @@
           }
         },
         {
-          "id": "1a09e04d146b",
-          "severity": "review",
-          "count": 8,
-          "ids": [
-            "akasaka-minato",
-            "disneyland",
-            "harry-potter-studio",
-            "hokokuji",
-            "kawagoe-castle-saitama",
-            "tama-forest-science-garden",
-            "tsurugaoka-hachimangu",
-            "ueno-taito"
-          ],
-          "value": { "train": 45 },
-          "disposition": {
-            "category": "E",
-            "action": "manual-review",
-            "reason": "mixed"
-          }
-        },
-        {
           "id": "38d800e59962",
           "severity": "review",
           "count": 8,
@@ -10572,6 +10547,26 @@
             "category": "C",
             "action": "manual-review",
             "reason": "estimated"
+          }
+        },
+        {
+          "id": "1a09e04d146b",
+          "severity": "review",
+          "count": 7,
+          "ids": [
+            "akasaka-minato",
+            "disneyland",
+            "harry-potter-studio",
+            "hokokuji",
+            "kawagoe-castle-saitama",
+            "tama-forest-science-garden",
+            "tsurugaoka-hachimangu"
+          ],
+          "value": { "train": 45 },
+          "disposition": {
+            "category": "E",
+            "action": "manual-review",
+            "reason": "mixed"
           }
         },
         {
@@ -11312,7 +11307,7 @@
       "category": "comfort",
       "severity": "review",
       "clusterCount": 49,
-      "affectedRecordCount": 698,
+      "affectedRecordCount": 697,
       "affectedIds": [
         "abashiri-city",
         "abashiri-prison-museum",
@@ -11966,7 +11961,6 @@
         "ueda-castle-nagano",
         "ueno-farm",
         "ueno-park",
-        "ueno-taito",
         "ueno-zoo",
         "uji-city",
         "umeda-sky-building",
@@ -13118,28 +13112,6 @@
           }
         },
         {
-          "id": "8d074d9cdc5d",
-          "severity": "review",
-          "count": 5,
-          "ids": [
-            "botchan-train-matsuyama",
-            "dejima-nagasaki",
-            "northern-culture-museum",
-            "saitama-city",
-            "ueno-taito"
-          ],
-          "value": {
-            "heatTolerance": 6,
-            "rainFriendly": 6,
-            "walkingIntensity": 5
-          },
-          "disposition": {
-            "category": "C",
-            "action": "model-estimate",
-            "reason": "KAI-89 model estimate: all members derived by the documented model (scripts/models/DESIGN.md); low-confidence provenance in editorial.fieldSources"
-          }
-        },
-        {
           "id": "fd24d568919b",
           "severity": "review",
           "count": 5,
@@ -13201,6 +13173,27 @@
             "category": "B",
             "action": "confidence-gated",
             "reason": "KAI-516 reviewed Numazu Port Market Area as a compact dining street with some indoor shelter alongside existing records. Keep the low-confidence editorial comfort estimate."
+          }
+        },
+        {
+          "id": "8d074d9cdc5d",
+          "severity": "review",
+          "count": 4,
+          "ids": [
+            "botchan-train-matsuyama",
+            "dejima-nagasaki",
+            "northern-culture-museum",
+            "saitama-city"
+          ],
+          "value": {
+            "heatTolerance": 6,
+            "rainFriendly": 6,
+            "walkingIntensity": 5
+          },
+          "disposition": {
+            "category": "C",
+            "action": "model-estimate",
+            "reason": "KAI-89 model estimate: all members derived by the documented model (scripts/models/DESIGN.md); low-confidence provenance in editorial.fieldSources"
           }
         },
         {

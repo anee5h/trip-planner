@@ -86,7 +86,7 @@ describe("KAI-521/522 Otaru and Asahikawa/Biei catalogue additions", () => {
     expect(
       new Set(destinations.map((destination) => destination.id)).size,
     ).toBe(destinations.length);
-    expect(destinations).toHaveLength(1231);
+    expect(destinations).toHaveLength(1230);
     for (const id of NEW_IDS) {
       expect(
         destinations.filter((destination) => destination.id === id),

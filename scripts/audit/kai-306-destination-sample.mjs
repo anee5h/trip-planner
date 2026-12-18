@@ -758,7 +758,22 @@ export function validateLedger(ledger, manifest, currentCatalogue) {
     "Current canonical catalogue missing",
   );
   const cohort = new Set(manifest.sampleIds);
-  const knownIds = new Set(currentCatalogue.map((record) => record.id));
+  // A destination later removed or added is still known to the entries that
+  // touched it, so check each entry against the IDs present before or after it.
+  const knownIdsByEntry = [];
+  let idsAfter = new Set(currentCatalogue.map((record) => record.id));
+  for (let position = ledger.entries.length - 1; position >= 0; position -= 1) {
+    const idsBefore = new Set(idsAfter);
+    for (const record of ledger.entries[position]?.records ?? []) {
+      const root = record?.changes?.find(
+        (change) => change?.path?.length === 0,
+      );
+      if (root?.afterPresent) idsBefore.delete(record.id);
+      if (root?.beforePresent) idsBefore.add(record.id);
+    }
+    knownIdsByEntry[position] = new Set([...idsBefore, ...idsAfter]);
+    idsAfter = idsBefore;
+  }
   let previousHash = manifest.candidate.canonicalSha256;
   const entryById = new Map();
   const revertedEntryIds = new Set();
@@ -784,7 +799,7 @@ export function validateLedger(ledger, manifest, currentCatalogue) {
     assert.match(entry.afterCanonicalSha256, /^[0-9a-f]{64}$/);
     previousHash = entry.afterCanonicalSha256;
     if (kind === CATALOGUE_MAINTENANCE_KIND) {
-      validateMaintenanceEntry(entry, label, knownIds);
+      validateMaintenanceEntry(entry, label, knownIdsByEntry[position]);
     } else {
       assert.ok(
         isIsoDate(entry.sourceCheckedOn),
@@ -898,8 +913,16 @@ export function verifyFollowUps(ledger, manifest, current) {
         repoRoot,
         `public/data/destinations/${record.id}.json`,
       );
-      const detail = readJson(readFileSync(detailFile, "utf8"), detailFile);
       const canonical = byId.get(record.id);
+      if (!canonical) {
+        // Removed from the catalogue by a ledgered entry: no detail file may remain.
+        assert.ok(
+          !existsSync(detailFile),
+          `Generated detail ${record.id} remains for a removed destination; delete it and run npm run sync-destination-details`,
+        );
+        continue;
+      }
+      const detail = readJson(readFileSync(detailFile, "utf8"), detailFile);
       const fields = new Set(GENERATED_DETAIL_FIELDS);
       for (const change of record.changes) {
         if (change.path.length) fields.add(change.path[0]);
