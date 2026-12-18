@@ -60480,15 +60480,14 @@
       "provenance": "verified_source",
       "cost": {
         "kind": "bounded",
-        "min": 310,
-        "max": 310
+        "min": 400,
+        "max": 400
       },
       "scope": "general_entry",
-      "basis": "Verified admission ¥310 (ledger LEDGER_VERIFIED); source: https://www.japan.travel/en/au/news-blog/keio-rail-land-railway-museum/",
-      "sourceUrls": [
-        "https://www.japan.travel/en/au/news-blog/keio-rail-land-railway-museum/"
-      ],
-      "checkedAt": "2026-08-14"
+      "basis": "Operator lists ¥400 per visitor aged one or older. Infants under one enter free. Optional activities are separate.",
+      "sourceUrls": ["https://www.keio-rail-land.jp/guide/index.html"],
+      "checkedAt": "2026-12-18",
+      "reviewIntervalMonths": 12
     },
     "localTransport": {
       "detail": "The physical canonical arrival remains unresolved in repository topology, so walking, N/A, required-access numeric, bounded, and segment-only facts cannot be truthfully selected. Source retrieval outcomes are retained separately.",

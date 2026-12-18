@@ -41,6 +41,18 @@ describe("KAI-89 final-pass regression tests", () => {
     it("verified admission prices are stored on the explicit admission axis", () => {
       for (const c of corrections.sections.budgetTicketCorrections) {
         const d = get(c.id);
+        // The operator superseded the August audit price. Preserve the
+        // historical corrections file and assert the rechecked fee and source.
+        if (c.id === "keio-rail-land") {
+          expect(d.admission).toMatchObject({
+            state: "verified_paid",
+            provenance: "verified_source",
+            cost: { kind: "bounded", min: 400, max: 400 },
+            checkedAt: "2026-12-18",
+            sourceUrls: ["https://www.keio-rail-land.jp/guide/index.html"],
+          });
+          continue;
+        }
         if (c.value === 0) {
           expect(d.admission?.state, c.id).toBe("verified_free");
         } else {

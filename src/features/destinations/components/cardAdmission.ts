@@ -25,7 +25,5 @@ export function cardAdmission(
   if (fact.state !== "verified_paid" && fact.state !== "variable_price")
     return null;
   const { min, max } = fact.cost;
-  // The operator lists ¥400. Suppress the stale ¥310 until the catalogue catches up.
-  if (destination.id === "keio-rail-land" && min === 310) return null;
   return min > 0 ? [min, max] : null;
 }
